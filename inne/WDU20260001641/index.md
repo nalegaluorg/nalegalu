@@ -1,0 +1,49 @@
+---
+title: Rozporządzenie Ministra Finansów i Gospodarki z dnia 3 grudnia 2026 r. w sprawie ustalenia obszarów i przypisania ich zarządzającym
+address: WDU20260001641
+eli: DU/2026/1641
+publisher: DU
+year: 2026
+pos: 1641
+act_type: Rozporządzenie
+status: obowiązujący
+domain: null
+source: pdf
+---
+
+# RZECZYPOSPOLITEJ POLSKIEJ Poz. 1641 ROZPORZĄDZENIE MINISTRA FINANSÓW I GOSPODARKI z dnia 3 grudnia 2026 r.
+
+| Pole | Wartość |
+|---|---|
+| Adres publikacyjny | Dz.U. 2026 poz. 1641 |
+| ISAP | WDU20260001641 |
+| Typ aktu | Rozporządzenie |
+| Status | obowiązujący |
+| W mocy | tak |
+| Data ogłoszenia | 2026-12-03 |
+| Data wydania | 2026-12-08 |
+| Wejście w życie | 2027-01-01 |
+| Ostatnia zmiana | 2026-12-09 |
+| Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001641) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/1641/text.pdf) |
+
+w sprawie ustalenia obszarów i przypisania ich zarządzającym Na podstawie art. 5 ust. 3 ustawy z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji (Dz. U. z 2025 r. poz. 469 oraz z 2026 r. poz. 1542) zarządza się, co następuje:
+§ 1. Ustala się następujące obszary, na których poszczególni zarządzający obszarami będą wykonywać zadania określone w ustawie z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji:
+1) obszar obejmujący powiaty: bieszczadzki, brzozowski, dębicki, jarosławski, jasielski, kolbuszowski, krośnieński (woj.
+podkarpackie), leski, leżajski, lubaczowski, lubartowski, lubelski, łańcucki, mielecki, przeworski, ropczycko-sędziszowski, rzeszowski, sanocki, strzyżowski, świdnicki (woj. lubelskie) oraz miasta na prawach powiatu: Lublin, Krosno, Rzeszów pozostaje we właściwości Agencji Rozwoju Przemysłu S.A. z siedzibą w Warszawie;
+2) obszar obejmujący powiaty: bialski, białobrzeski, biłgorajski, chełmski, garwoliński, grójecki, hrubieszowski, janowski, kozienicki, krasnostawski, kraśnicki, lipski, łęczyński, łukowski, miński, niżański, opolski (woj. lubelskie), parczewski, przemyski, radzyński, rycki, siedlecki, stalowowolski, tarnobrzeski, tomaszowski (woj. lubelskie), włodawski, zamojski, zwoleński oraz miasta na prawach powiatu: Biała Podlaska, Chełm, Przemyśl, Radom, Siedlce, Tarnobrzeg, Zamość pozostaje we właściwości Agencji Rozwoju Przemysłu S.A. z siedzibą w Warszawie;
+3) obszar obejmujący powiaty: będziński, bielski (woj. śląskie), bieruńsko-lędziński, cieszyński, częstochowski, gliwicki, głubczycki, kędzierzyńsko-kozielski, kłobucki, krapkowicki, lubliniecki, mikołowski, myszkowski, oleski, prudnicki, pszczyński, raciborski, rybnicki, strzelecki, tarnogórski, wodzisławski, zawierciański, żywiecki oraz miasta na prawach powiatu: Bielsko-Biała, Bytom, Chorzów, Częstochowa, Dąbrowa Górnicza, Gliwice, Jastrzębie-Zdrój, Jaworzno, Katowice, Mysłowice, Piekary Śląskie, Ruda Śląska, Rybnik, Siemianowice Śląskie, Sosnowiec, Świętochłowice, Tychy, Zabrze, Żory pozostaje we właściwości Katowickiej Specjalnej Strefy Ekonomicznej S.A. z siedzibą w Katowicach;
+4) obszar obejmujący powiaty: czarnkowsko-trzcianecki, chodzieski, choszczeński, goleniowski, gorzowski, grodziski (woj. wielkopolskie), gryficki, gryfiński, gnieźnieński, kamieński, kościański, krośnieński (woj. lubuskie), łobeski, międzychodzki, międzyrzecki, myśliborski, nowosolski, nowotomyski, obornicki, pilski, policki, poznański, pyrzycki, słubicki, stargardzki, strzelecko-drezdenecki, sulęciński, szamotulski, świebodziński, wągrowiecki, wolsztyński, wschowski, zielonogórski, żagański, żarski oraz miasta na prawach powiatu: Gorzów Wielkopolski, Poznań, Szczecin, Świnoujście, Zielona Góra pozostaje we właściwości „Kostrzyńsko-Słubickiej Specjalnej Strefy Ekonomicznej” S.A.
+z siedzibą w Kostrzynie nad Odrą;
+5) obszar obejmujący powiaty: bocheński, brzeski (woj. małopolskie), chrzanowski, dąbrowski, gorlicki, jędrzejowski, krakowski, limanowski, miechowski, myślenicki, nowosądecki, nowotarski, olkuski, oświęcimski, proszowicki, suski, tarnowski, tatrzański, wadowicki, wielicki oraz miasta na prawach powiatu: Kraków, Nowy Sącz, Tarnów pozostaje we właściwości Krakowskiego Parku Technologicznego sp. z o.o. z siedzibą w Krakowie;
+6) obszar obejmujący powiaty: głogowski, górowski, legnicki, lubiński, polkowicki, średzki (woj. dolnośląskie), wołowski, złotoryjski oraz miasto na prawach powiatu Legnica pozostaje we właściwości Legnickiej Specjalnej Strefy Ekonomicznej S.A. z siedzibą w Legnicy;
+7) obszar obejmujący powiaty: bełchatowski, brzeziński, gostyniński, grodziski (woj. mazowieckie), kaliski, kolski, koniński, kutnowski, legionowski, łaski, łęczycki, łowicki, łódzki wschodni, opoczyński, ostrzeszowski, otwocki, pabianicki, pajęczański, piaseczyński, piotrkowski, płocki, poddębicki, pruszkowski, radomszczański, rawski, sieradzki, sierpecki, skierniewicki, sochaczewski, tomaszowski (woj. łódzkie), turecki, warszawski zachodni, wieluński, wieruszowski, wołomiński, zduńskowolski, zgierski, żyrardowski oraz miasta na prawach powiatu: Kalisz, Konin, Łódź, Piotrków Trybunalski, Płock, Skierniewice, m.st. Warszawa pozostaje we właściwości Łódzkiej Specjalnej Strefy Ekonomicznej S.A. z siedzibą w Łodzi;
+8) obszar obejmujący powiaty: białogardzki, bytowski, człuchowski, drawski, kołobrzeski, koszaliński, kościerski, lęborski, sławieński, słupski, szczecinecki, świdwiński, wałecki, złotowski oraz miasta na prawach powiatu: Koszalin, Słupsk pozostaje we właściwości Pomorskiej Agencji Rozwoju Regionalnego S.A. z siedzibą w Słupsku;
+9) obszar obejmujący powiaty: aleksandrowski, brodnicki, bydgoski, chełmiński, chojnicki, gdański, golubsko-dobrzyński, grudziądzki, inowrocławski, kartuski, kwidzyński, lipnowski, malborski, mogileński, nakielski, nowodworski (woj. pomorskie), pucki, radziejowski, rypiński, sępoleński, starogardzki, sztumski, świecki, tczewski, toruński, tucholski, wąbrzeski, wejherowski, włocławski, żniński oraz miasta na prawach powiatu: Bydgoszcz, Gdańsk, Gdynia, Grudziądz, Sopot, Toruń, Włocławek pozostaje we właściwości Pomorskiej Specjalnej Strefy Ekonomicznej sp. z o.o.
+z siedzibą w Gdańsku;
+10) obszar obejmujący powiaty: bolesławiecki, kamiennogórski, karkonoski, kępiński, lubański, lwówecki, milicki, ostrowski (woj. wielkopolskie), trzebnicki, zgorzelecki oraz miasto na prawach powiatu Jelenia Góra pozostaje we właściwości „Specjalnej Strefy Ekonomicznej Małej Przedsiębiorczości” S.A. z siedzibą w Kamiennej Górze;
+11) obszar obejmujący powiaty: buski, kazimierski, kielecki, konecki, opatowski, ostrowiecki, pińczowski, przysuski, puławski, radomski, sandomierski, skarżyski, starachowicki, staszowski, szydłowiecki, włoszczowski oraz miasto na prawach powiatu Kielce pozostaje we właściwości Specjalnej Strefy Ekonomicznej „Starachowice” S.A. z siedzibą w Starachowicach;
+12) obszar obejmujący powiaty: augustowski, białostocki, bielski (woj. podlaskie), ełcki, gołdapski, grajewski, hajnowski, kolneński, łomżyński, łosicki, moniecki, ostrowski (woj. mazowieckie), sejneński, siemiatycki, sokołowski, sokólski, suwalski, węgrowski, wysokomazowiecki, zambrowski oraz miasta na prawach powiatu: Białystok, Łomża, Suwałki pozostaje we właściwości Suwalskiej Specjalnej Strefy Ekonomicznej S.A. z siedzibą w Suwałkach;
+13) obszar obejmujący powiaty: brzeski (woj. opolskie), dzierżoniowski, gostyński, jarociński, jaworski, kluczborski, kłodzki, krotoszyński, leszczyński, namysłowski, nyski, oleśnicki, oławski, opolski (woj. opolskie), pleszewski, rawicki, słupecki, strzeliński, średzki (woj. wielkopolskie), śremski, świdnicki (woj. dolnośląskie), wałbrzyski, wrocławski, wrzesiński, ząbkowicki oraz miasta na prawach powiatu: Leszno, Opole, Wałbrzych, Wrocław pozostaje we właściwości Wałbrzyskiej Specjalnej Strefy Ekonomicznej „INVEST-PARK” sp. z o.o. z siedzibą w Wałbrzychu;
+14) obszar obejmujący powiaty: bartoszycki, braniewski, ciechanowski, działdowski, elbląski, giżycki, iławski, kętrzyński, lidzbarski, makowski, mławski, mrągowski, nidzicki, nowodworski (woj. mazowieckie), nowomiejski, olecki, olsztyński, ostrołęcki, ostródzki, piski, płoński, przasnyski, pułtuski, szczycieński, węgorzewski, wyszkowski, żuromiński oraz miasta na prawach powiatu: Elbląg, Olsztyn, Ostrołęka pozostaje we właściwości Warmińsko-Mazurskiej Specjalnej Strefy Ekonomicznej S.A. z siedzibą w Olsztynie.
+§ 2. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2027 r.
+Minister Finansów i Gospodarki: A. Domański

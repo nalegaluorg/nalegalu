@@ -1,49 +1,49 @@
 {
-  "generated_at": "2026-12-21T20:51:14Z",
+  "generated_at": "2026-12-21T23:51:07Z",
   "acts": {
-    "published": 20215,
-    "rejected": 6440,
+    "published": 20712,
+    "rejected": 5943,
     "total_in_db": 32827
   },
   "content": {
-    "total_body_chars": 597473908,
-    "total_articles": 203304,
-    "avg_body_chars": 29555,
-    "avg_articles": 10.1
+    "total_body_chars": 609652787,
+    "total_articles": 203307,
+    "avg_body_chars": 29434,
+    "avg_articles": 9.8
   },
   "sources": {
-    "pdf": 20030,
+    "pdf": 20527,
     "eli-html": 185
   },
   "act_types": {
-    "Rozporządzenie": 11082,
-    "Ustawa": 4817,
-    "Obwieszczenie": 2562,
+    "Rozporządzenie": 11447,
+    "Ustawa": 4818,
+    "Obwieszczenie": 2681,
     "Orzeczenie": 1338,
-    "Umowa międzynarodowa": 358,
+    "Umowa międzynarodowa": 369,
     "Protokół": 18,
     "Dekret": 10,
     "Konwencja": 8,
     "Porozumienie": 8,
     "Postanowienie": 6,
     "Uchwała": 5,
-    "Traktat": 1,
+    "Traktat": 2,
     "Decyzja": 1,
     "Oświadczenie": 1
   },
   "statuses": {
-    "obowiązujący": 13054,
-    "akt objęty tekstem jednolitym": 5280,
+    "obowiązujący": 13544,
+    "akt objęty tekstem jednolitym": 5287,
     "akt posiada tekst jednolity": 1881
   },
   "domains": {
-    "inne": 19322,
-    "prawo-podatkowe": 203,
+    "inne": 19813,
+    "prawo-podatkowe": 208,
     "prawo-karne": 163,
     "prawo-cywilne": 140,
     "prawo-ochrony-srodowiska": 67,
     "prawo-administracyjne": 66,
-    "prawo-pracy": 61,
+    "prawo-pracy": 62,
     "prawo-budowlane": 45,
     "prawo-energetyczne": 36,
     "prawo-bankowe": 30,
@@ -56,12 +56,12 @@
     "prawo-konstytucyjne": 2
   },
   "quality": {
-    "quality_gate_blocked": 5779,
-    "original_pdf_for_unified_skipped": 263,
+    "quality_gate_blocked": 5782,
+    "original_pdf_for_unified_skipped": 0,
     "consolidated_article_coverage_checked": 697,
     "consolidated_article_coverage_with_gaps": 490,
     "consolidated_article_coverage_unexplained_gaps": 18383,
     "rejected_scans": 5446,
-    "rejected_other": 994
+    "rejected_other": 497
   }
 }

@@ -70,12 +70,12 @@ Dane aktualizują się automatycznie. Najnowszą wersję można pobrać jako [ZI
 | [Prawo konstytucyjne](prawo-konstytucyjne/README.md) | 2 | [Pełna lista aktów →](prawo-konstytucyjne/README.md) (1 z orzecznictwem) |
 | [Prawo morskie](prawo-morskie/README.md) | 7 | [Pełna lista aktów →](prawo-morskie/README.md) (2 z orzecznictwem) |
 | [Prawo ochrony środowiska](prawo-ochrony-srodowiska/README.md) | 67 | [Pełna lista aktów →](prawo-ochrony-srodowiska/README.md) (9 z orzecznictwem) |
-| [Prawo podatkowe](prawo-podatkowe/README.md) | 203 | [Pełna lista aktów →](prawo-podatkowe/README.md) (33 z orzecznictwem) |
-| [Prawo pracy](prawo-pracy/README.md) | 61 | [Pełna lista aktów →](prawo-pracy/README.md) (26 z orzecznictwem) |
+| [Prawo podatkowe](prawo-podatkowe/README.md) | 208 | [Pełna lista aktów →](prawo-podatkowe/README.md) (33 z orzecznictwem) |
+| [Prawo pracy](prawo-pracy/README.md) | 62 | [Pełna lista aktów →](prawo-pracy/README.md) (26 z orzecznictwem) |
 | [Prawo telekomunikacyjne](prawo-telekomunikacyjne/README.md) | 6 | [Pełna lista aktów →](prawo-telekomunikacyjne/README.md) (2 z orzecznictwem) |
 | [Prawo upadłościowe](prawo-upadlosciowe/README.md) | 15 | [Pełna lista aktów →](prawo-upadlosciowe/README.md) (4 z orzecznictwem) |
 | [Prawo zamówień publicznych](prawo-zamowien/README.md) | 18 | [Pełna lista aktów →](prawo-zamowien/README.md) (7 z orzecznictwem) |
-| [Inne](inne/README.md) | 19322 | [Pełna lista aktów →](inne/README.md) (1204 z orzecznictwem) |
+| [Inne](inne/README.md) | 19813 | [Pełna lista aktów →](inne/README.md) (1204 z orzecznictwem) |
 
 ## Bramka jakości
 
@@ -98,9 +98,9 @@ Każdy akt przed publikacją przechodzi automatyczną kontrolę jakości. Dokume
 
 ## Testy
 
-**PASSED** — 428 tests — 428 passed, 0 failed, 0 errors, 33 skipped
+**PASSED** — 309 tests — 309 passed, 0 failed, 0 errors, 33 skipped
 
-Ostatni przebieg: 2026-07-13 15:42 UTC. Szczegóły: [TEST_RESULTS.md](TEST_RESULTS.md).
+Ostatni przebieg: 2026-12-21 20:43 UTC. Szczegóły: [TEST_RESULTS.md](TEST_RESULTS.md).
 
 <!-- STATS:START -->
 ## Statystyki
@@ -109,21 +109,21 @@ Ostatni przebieg: 2026-07-13 15:42 UTC. Szczegóły: [TEST_RESULTS.md](TEST_RESU
 
 | | Wartość |
 |---|---:|
-| Opublikowane akty | **20,215** |
-| Odrzucone (jakość) | 6,440 |
-| Artykuły | 203,304 |
-| Znaki treści | 597.5M |
-| Śr. znaków/akt | 29,555 |
-| Śr. artykułów/akt | 10.1 |
+| Opublikowane akty | **20,712** |
+| Odrzucone (jakość) | 5,943 |
+| Artykuły | 203,307 |
+| Znaki treści | 609.7M |
+| Śr. znaków/akt | 29,434 |
+| Śr. artykułów/akt | 9.8 |
 
 **Źródła danych:**
 
-- PDF: 20,030 (99%)
+- PDF: 20,527 (99%)
 - ELI HTML: 185 (1%)
 
-*Odrzucone: 5446 skanów bez OCR, 5779 zablokowanych przez bramkę jakości, 994 inne*
+*Odrzucone: 5446 skanów bez OCR, 5782 zablokowanych przez bramkę jakości, 497 inne*
 
-*Od 2026-05-18: +6,894 aktów*
+*Od 2026-05-18: +7,391 aktów*
 
 *Ostatnia aktualizacja: 2026-12-21*
 <!-- STATS:END -->
@@ -136,4 +136,4 @@ Repozytorium zawiera obowiązujące akty prawne z Dziennika Ustaw (teksty jednol
 
 Treść aktów prawnych jest wyłączona spod ochrony prawa autorskiego na mocy art. 4 ustawy o prawie autorskim i prawach pokrewnych. Struktura i metadane: [CC0 1.0 — Public Domain](LICENSE).
 
-*20215 aktów • wygenerowano automatycznie przez [nalegalu](https://github.com/nalegaluorg/nalegalu) • źródło danych: [ISAP](https://isap.sejm.gov.pl) + [SAOS](https://www.saos.org.pl) • aktualizacja: 2026-12-21*
+*20712 aktów • wygenerowano automatycznie przez [nalegalu](https://github.com/nalegaluorg/nalegalu) • źródło danych: [ISAP](https://isap.sejm.gov.pl) + [SAOS](https://www.saos.org.pl) • aktualizacja: 2026-12-21*

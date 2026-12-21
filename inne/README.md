@@ -2,147 +2,638 @@
 
 Akty prawne z dziedziny: **Inne**.
 
-Łącznie: **19322** aktów
+Łącznie: **19813** aktów
 
 | Akt | Tytuł | Typ | Status | Orzecznictwo |
 |-----|-------|-----|--------|:---:|
 | [WDU20260001728](WDU20260001728/index.md) | Ustawa z dnia 6 listopada 2026 r. zmieniająca ustawę o zmianie ustawy - Pra | Ustawa | obowiązujący |  |
+| [WDU20260001726](WDU20260001726/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 4 grudn | Rozporządzenie | obowiązujący |  |
+| [WDU20260001725](WDU20260001725/index.md) | Rozporządzenie Rady Ministrów z dnia 14 grudnia 2026 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001723](WDU20260001723/index.md) | Rozporządzenie Ministra Infrastruktury oraz Ministra Finansów i Gospodarki  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001722](WDU20260001722/index.md) | Rozporządzenie Ministra Zdrowia z dnia 10 grudnia 2026 r. zmieniające rozpo | Rozporządzenie | obowiązujący |  |
+| [WDU20260001721](WDU20260001721/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 10 grudnia 2026 r. zmi | Rozporządzenie | obowiązujący |  |
+| [WDU20260001719](WDU20260001719/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 9 grudnia 2026 r. zmieniając | Rozporządzenie | obowiązujący |  |
+| [WDU20260001717](WDU20260001717/index.md) | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dnia 1 grudnia 20 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001716](WDU20260001716/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 3 grudnia 2 | Rozporządzenie | obowiązujący |  |
+| [WDU20260001714](WDU20260001714/index.md) | Rozporządzenie Ministra Zdrowia z dnia 10 grudnia 2026 r. zmieniające rozpo | Rozporządzenie | obowiązujący |  |
 | [WDU20260001713](WDU20260001713/index.md) | Ustawa z dnia 19 listopada 2026 r. o zmianie ustawy o świadczeniach opieki  | Ustawa | obowiązujący |  |
+| [WDU20260001710](WDU20260001710/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 4 grudnia 2026 r. w sp | Rozporządzenie | obowiązujący |  |
 | [WDU20260001709](WDU20260001709/index.md) | Ustawa z dnia 19 listopada 2026 r. o usprawnieniu procesu inwestycyjnego w  | Ustawa | obowiązujący |  |
+| [WDU20260001708](WDU20260001708/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 11 grudnia 2026 r. zmieniaj | Rozporządzenie | obowiązujący |  |
+| [WDU20260001707](WDU20260001707/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 10 grudnia 2026 r. zmi | Rozporządzenie | obowiązujący |  |
+| [WDU20260001706](WDU20260001706/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 11 grudnia 2026 r. zmi | Rozporządzenie | obowiązujący |  |
+| [WDU20260001704](WDU20260001704/index.md) | Rozporządzenie Rady Ministrów z dnia 15 grudnia 2026 r. w sprawie wydatków  | Rozporządzenie | obowiązujący |  |
 | [WDU20260001703](WDU20260001703/index.md) | Ustawa z dnia 19 listopada 2026 r. o zmianie ustawy o wychowaniu w trzeźwoś | Ustawa | obowiązujący |  |
+| [WDU20260001702](WDU20260001702/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 1 grudnia  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001701](WDU20260001701/index.md) | Obwieszczenie Ministra Spraw Zagranicznych z dnia 7 grudnia 2026 r. w spraw | Obwieszczenie | obowiązujący |  |
+| [WDU20260001700](WDU20260001700/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 9 grudnia 2 | Rozporządzenie | obowiązujący |  |
+| [WDU20260001699](WDU20260001699/index.md) | Rozporządzenie Rady Ministrów z dnia 4 grudnia 2026 r. zmieniające rozporzą | Rozporządzenie | obowiązujący |  |
+| [WDU20260001697](WDU20260001697/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 10 grudnia 2026 r. w s | Rozporządzenie | obowiązujący |  |
+| [WDU20260001694](WDU20260001694/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 2 grudnia 2026 r. zmieniające | Rozporządzenie | obowiązujący |  |
+| [WDU20260001693](WDU20260001693/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 4 grudnia 2026 r. zmieniając | Rozporządzenie | obowiązujący |  |
+| [WDU20260001692](WDU20260001692/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 4 grudnia 2026 r. w sprawie  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001691](WDU20260001691/index.md) | Rozporządzenie Rady Ministrów z dnia 10 grudnia 2026 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001690](WDU20260001690/index.md) | Rozporządzenie Rady Ministrów z dnia 8 grudnia 2026 r. zmieniające rozporzą | Rozporządzenie | obowiązujący |  |
+| [WDU20260001689](WDU20260001689/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 10 grudnia 2026 r. zmieniające | Rozporządzenie | obowiązujący |  |
+| [WDU20260001687](WDU20260001687/index.md) | Rozporządzenie Przewodniczącego Komitetu do spraw Pożytku Publicznego z dni | Rozporządzenie | obowiązujący |  |
 | [WDU20260001686](WDU20260001686/index.md) | Ustawa z dnia 19 listopada 2026 r. o zmianie ustawy o ochronie przyrody ora | Ustawa | obowiązujący |  |
+| [WDU20260001685](WDU20260001685/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 8 grudnia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001683](WDU20260001683/index.md) | Obwieszczenie Ministra Klimatu i Środowiska z dnia 27 listopada 2026 r. w s | Obwieszczenie | obowiązujący |  |
+| [WDU20260001682](WDU20260001682/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 10 grudnia 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
+| [WDU20260001681](WDU20260001681/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 10 grudnia 2026 r. w sprawie | Rozporządzenie | obowiązujący |  |
 | [WDU20260001680](WDU20260001680/index.md) | Ustawa z dnia 19 listopada 2026 r. o zmianie ustawy o finansowym wsparciu n | Ustawa | obowiązujący |  |
+| [WDU20260001678](WDU20260001678/index.md) | Rozporządzenie Ministra Energii z dnia 9 grudnia 2026 r. w sprawie warunków | Rozporządzenie | obowiązujący |  |
+| [WDU20260001677](WDU20260001677/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 27 listopada 2026 r. w sprawi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001676](WDU20260001676/index.md) | Rozporządzenie Rady Ministrów z dnia 3 grudnia 2026 r. w sprawie szczegółow | Rozporządzenie | obowiązujący |  |
+| [WDU20260001675](WDU20260001675/index.md) | Rozporządzenie Ministra Energii oraz Ministra Klimatu i Środowiska z dnia 5 | Rozporządzenie | obowiązujący |  |
+| [WDU20260001674](WDU20260001674/index.md) | Rozporządzenie Przewodniczącego Komitetu do spraw Pożytku Publicznego z dni | Rozporządzenie | obowiązujący |  |
+| [WDU20260001673](WDU20260001673/index.md) | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dnia 25 listopada | Obwieszczenie | obowiązujący |  |
+| [WDU20260001672](WDU20260001672/index.md) | Rozporządzenie Ministra Sportu i Turystyki z dnia 9 grudnia 2026 r. zmienia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001671](WDU20260001671/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 2 grudnia 2026 r. zmie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001670](WDU20260001670/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 4 grudnia 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
 | [WDU20260001668](WDU20260001668/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy o ubezpieczeniach gw | Ustawa | obowiązujący |  |
+| [WDU20260001667](WDU20260001667/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 4 grudnia 2026 r. zmie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001666](WDU20260001666/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 4 grudnia 2026 r. zmie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001663](WDU20260001663/index.md) | Rozporządzenie Ministra Spraw Zagranicznych z dnia 8 grudnia 2026 r. zmieni | Rozporządzenie | obowiązujący |  |
+| [WDU20260001662](WDU20260001662/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 4 grudnia 2026 r. zmieniając | Rozporządzenie | obowiązujący |  |
+| [WDU20260001661](WDU20260001661/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 8 grudnia 2026 r. w sp | Rozporządzenie | obowiązujący |  |
+| [WDU20260001660](WDU20260001660/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 4 grudnia 2026 r. zmie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001659](WDU20260001659/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 7 grudnia 2026 r. zmie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001658](WDU20260001658/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 3 grudnia 2026 r. w sp | Rozporządzenie | obowiązujący |  |
 | [WDU20260001656](WDU20260001656/index.md) | Ustawa z dnia 19 listopada 2026 r. o zmianie ustawy o ewidencji ludności | Ustawa | obowiązujący |  |
+| [WDU20260001655](WDU20260001655/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 22 października 2026  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001654](WDU20260001654/index.md) | Rozporządzenie Rady Ministrów z dnia 4 grudnia 2026 r. zmieniające rozporzą | Rozporządzenie | obowiązujący |  |
+| [WDU20260001653](WDU20260001653/index.md) | Rozporządzenie Ministra Zdrowia z dnia 3 grudnia 2026 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
+| [WDU20260001652](WDU20260001652/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 3 grudnia 2026 r. w sp | Rozporządzenie | obowiązujący |  |
+| [WDU20260001649](WDU20260001649/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 4 grudnia 2026 r. w  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001648](WDU20260001648/index.md) | Obwieszczenie Ministra Edukacji z dnia 25 listopada 2026 r. w sprawie ogłos | Obwieszczenie | obowiązujący |  |
+| [WDU20260001647](WDU20260001647/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 30 listopada 2026 r. w sprawie | Obwieszczenie | obowiązujący |  |
 | [WDU20260001646](WDU20260001646/index.md) | Ustawa z dnia 6 listopada 2026 r. o zmianie ustawy o Straży Granicznej oraz | Ustawa | obowiązujący |  |
+| [WDU20260001645](WDU20260001645/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 6 listopada 2026 r. w | Obwieszczenie | obowiązujący |  |
+| [WDU20260001644](WDU20260001644/index.md) | Rozporządzenie Ministra Zdrowia z dnia 1 grudnia 2026 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
+| [WDU20260001643](WDU20260001643/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 27 listopada 2026 r. w sprawi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001642](WDU20260001642/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 3 grudnia 2026 r. zmie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001641](WDU20260001641/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 3 grudnia 2026 r. w sp | Rozporządzenie | obowiązujący |  |
+| [WDU20260001640](WDU20260001640/index.md) | Rozporządzenie Ministra Zdrowia z dnia 30 listopada 2026 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001639](WDU20260001639/index.md) | Rozporządzenie Ministra Zdrowia z dnia 3 grudnia 2026 r. w sprawie rejestru | Rozporządzenie | obowiązujący |  |
+| [WDU20260001638](WDU20260001638/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 7 grudnia 2026 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001637](WDU20260001637/index.md) | Rozporządzenie Rady Ministrów z dnia 25 listopada 2026 r. zmieniające rozpo | Rozporządzenie | obowiązujący |  |
+| [WDU20260001634](WDU20260001634/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 26 listopada 2026 r.  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001633](WDU20260001633/index.md) | Obwieszczenie Ministra Nauki i Szkolnictwa Wyższego z dnia 24 listopada 202 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001631](WDU20260001631/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 26 listopada 2026 r. zmienia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001630](WDU20260001630/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 25 listopada 2026 r. z | Rozporządzenie | obowiązujący |  |
+| [WDU20260001629](WDU20260001629/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 17 listopada 2026 r. z | Rozporządzenie | obowiązujący |  |
+| [WDU20260001627](WDU20260001627/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 1 grudnia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001626](WDU20260001626/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 1 grudnia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001625](WDU20260001625/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 3 grudnia 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001624](WDU20260001624/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 27 listopada 2026 r. w sprawi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001623](WDU20260001623/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 30 listopada 2026 r. w spraw | Rozporządzenie | obowiązujący |  |
+| [WDU20260001622](WDU20260001622/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 1 grudnia | Rozporządzenie | obowiązujący |  |
 | [WDU20260001621](WDU20260001621/index.md) | Ustawa z dnia 8 października 2026 r. o zmianie ustawy - Prawo o ustroju sąd | Ustawa | obowiązujący |  |
+| [WDU20260001620](WDU20260001620/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 3 grudnia 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001619](WDU20260001619/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 2 grudnia 2026 r. w  | Rozporządzenie | obowiązujący |  |
 | [WDU20260001618](WDU20260001618/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy o świadczeniach opie | Ustawa | obowiązujący |  |
+| [WDU20260001616](WDU20260001616/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 26 listopada 2026 r. z | Rozporządzenie | obowiązujący |  |
+| [WDU20260001615](WDU20260001615/index.md) | Rozporządzenie Ministra Zdrowia z dnia 1 grudnia 2026 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
+| [WDU20260001614](WDU20260001614/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 1 grudnia 2026 r. zmie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001613](WDU20260001613/index.md) | Rozporządzenie Rady Ministrów z dnia 30 listopada 2026 r. zmieniające rozpo | Rozporządzenie | obowiązujący |  |
+| [WDU20260001612](WDU20260001612/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 30 listopada 2026 r. w sprawie | Rozporządzenie | obowiązujący |  |
 | [WDU20260001609](WDU20260001609/index.md) | Ustawa z dnia 8 października 2026 r. o pomocy beneficjentom - osobom fizycz | Ustawa | obowiązujący |  |
 | [WDU20260001607](WDU20260001607/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy o działalności leczn | Ustawa | obowiązujący |  |
+| [WDU20260001606](WDU20260001606/index.md) | Rozporządzenie Rady Ministrów z dnia 27 listopada 2026 r. zmieniające rozpo | Rozporządzenie | obowiązujący |  |
 | [WDU20260001605](WDU20260001605/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy o postępowaniu w spr | Ustawa | obowiązujący |  |
 | [WDU20260001603](WDU20260001603/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 19 listopada | Obwieszczenie | obowiązujący |  |
+| [WDU20260001602](WDU20260001602/index.md) | Obwieszczenie Ministra Zdrowia z dnia 20 listopada 2026 r. w sprawie ogłosz | Obwieszczenie | obowiązujący |  |
+| [WDU20260001598](WDU20260001598/index.md) | Rozporządzenie Rady Ministrów z dnia 29 października 2026 r. w sprawie przy | Rozporządzenie | obowiązujący |  |
+| [WDU20260001597](WDU20260001597/index.md) | Rozporządzenie Rady Ministrów z dnia 29 października 2026 r. w sprawie przy | Rozporządzenie | obowiązujący |  |
+| [WDU20260001595](WDU20260001595/index.md) | Rozporządzenie Rady Ministrów z dnia 29 października 2026 r. w sprawie przy | Rozporządzenie | obowiązujący |  |
+| [WDU20260001593](WDU20260001593/index.md) | Rozporządzenie Rady Ministrów z dnia 29 października 2026 r. zmieniające ro | Rozporządzenie | obowiązujący |  |
 | [WDU20260001591](WDU20260001591/index.md) | Ustawa z dnia 22 października 2026 r. zmieniająca ustawę o zmianie ustawy o | Ustawa | obowiązujący |  |
 | [WDU20260001590](WDU20260001590/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy o służbie zagraniczn | Ustawa | obowiązujący |  |
+| [WDU20260001589](WDU20260001589/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 19 listopada 2026 r. w spra | Rozporządzenie | obowiązujący |  |
+| [WDU20260001588](WDU20260001588/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 24 listopada 2026 r. | Rozporządzenie | obowiązujący |  |
+| [WDU20260001587](WDU20260001587/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 27 listopada 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
 | [WDU20260001584](WDU20260001584/index.md) | Ustawa z dnia 5 listopada 2026 r. o wsparciu przedsiębiorców sektorów energ | Ustawa | obowiązujący |  |
+| [WDU20260001583](WDU20260001583/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 18 listopada 2026 r. zmieniaj | Rozporządzenie | obowiązujący |  |
+| [WDU20260001582](WDU20260001582/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 18 listopada 2026 r. zmieniaj | Rozporządzenie | obowiązujący |  |
+| [WDU20260001580](WDU20260001580/index.md) | Rozporządzenie Rady Ministrów z dnia 26 listopada 2026 r. zmieniające rozpo | Rozporządzenie | obowiązujący |  |
+| [WDU20260001579](WDU20260001579/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w | Rozporządzenie | obowiązujący |  |
+| [WDU20260001578](WDU20260001578/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 25 listopada 2026 r. w | Rozporządzenie | obowiązujący |  |
+| [WDU20260001576](WDU20260001576/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 24 listopada 2026 r. z | Rozporządzenie | obowiązujący |  |
 | [WDU20260001575](WDU20260001575/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 6 listopada  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001573](WDU20260001573/index.md) | Rozporządzenie Ministra Zdrowia z dnia 25 listopada 2026 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001572](WDU20260001572/index.md) | Rozporządzenie Ministra Aktywów Państwowych z dnia 24 listopada 2026 r. zmi | Rozporządzenie | obowiązujący |  |
+| [WDU20260001571](WDU20260001571/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 25 listopada 2026 r. z | Rozporządzenie | obowiązujący |  |
+| [WDU20260001570](WDU20260001570/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 22 października 2026  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001569](WDU20260001569/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 23 listopada 2026 r. w | Rozporządzenie | obowiązujący |  |
+| [WDU20260001568](WDU20260001568/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 9 listopada 2026 r. w | Obwieszczenie | obowiązujący |  |
+| [WDU20260001567](WDU20260001567/index.md) | Rozporządzenie Ministra Zdrowia z dnia 25 listopada 2026 r. w sprawie świad | Rozporządzenie | obowiązujący |  |
+| [WDU20260001559](WDU20260001559/index.md) | Rozporządzenie Ministra Zdrowia z dnia 20 listopada 2026 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001558](WDU20260001558/index.md) | Obwieszczenie Ministra Edukacji z dnia 18 listopada 2026 r. w sprawie ogłos | Obwieszczenie | obowiązujący |  |
 | [WDU20260001557](WDU20260001557/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 3 listopada  | Obwieszczenie | obowiązujący |  |
 | [WDU20260001556](WDU20260001556/index.md) | Ustawa z dnia 22 października 2026 r. o asystencji osobistej osób z niepełn | Ustawa | obowiązujący |  |
+| [WDU20260001555](WDU20260001555/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 17 listopada 2026 r. zmienia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001554](WDU20260001554/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 17 listopada 2026 r. zmienia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001553](WDU20260001553/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 17 listopada 2026 r. zmienia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001551](WDU20260001551/index.md) | Poprawki do Załącznika do Międzynarodowej konwencji o wymaganiach w zakresi | Umowa międzynarodowa | obowiązujący |  |
+| [WDU20260001549](WDU20260001549/index.md) | Rozporządzenie Rady Ministrów z dnia 24 listopada 2026 r. w sprawie minimal | Rozporządzenie | obowiązujący |  |
+| [WDU20260001547](WDU20260001547/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 4 listopada 2026 r. w s | Obwieszczenie | obowiązujący |  |
+| [WDU20260001546](WDU20260001546/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 17 listopada 2026 r.  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001544](WDU20260001544/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 23 listopada 2026 r. w sprawie | Rozporządzenie | obowiązujący |  |
 | [WDU20260001543](WDU20260001543/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 19 listopada | Obwieszczenie | obowiązujący |  |
 | [WDU20260001542](WDU20260001542/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy o wspieraniu nowych  | Ustawa | obowiązujący |  |
 | [WDU20260001540](WDU20260001540/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy o podatku akcyzowym  | Ustawa | obowiązujący |  |
+| [WDU20260001538](WDU20260001538/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 5 listopada 2026 r. w s | Obwieszczenie | obowiązujący |  |
+| [WDU20260001536](WDU20260001536/index.md) | Rozporządzenie Ministra Zdrowia z dnia 18 listopada 2026 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001535](WDU20260001535/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 17 listopada 2026 r.  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001534](WDU20260001534/index.md) | Obwieszczenie Ministra Edukacji z dnia 12 listopada 2026 r. w sprawie ogłos | Obwieszczenie | obowiązujący |  |
 | [WDU20260001533](WDU20260001533/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 3 listopada  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001532](WDU20260001532/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 22 października 2026 r. w spr | Rozporządzenie | obowiązujący |  |
+| [WDU20260001531](WDU20260001531/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 18 listopada 2026 r. w sprawie  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001530](WDU20260001530/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 16 listopada 2026 r. w sprawie sz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001529](WDU20260001529/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 13 listopada 2026 r. | Rozporządzenie | obowiązujący |  |
+| [WDU20260001528](WDU20260001528/index.md) | Rozporządzenie Ministra Edukacji z dnia 16 listopada 2026 r. zmieniające ro | Rozporządzenie | obowiązujący |  |
 | [WDU20260001527](WDU20260001527/index.md) | Ustawa z dnia 22 października 2026 r. zmieniająca niektóre ustawy w celu wy | Ustawa | obowiązujący |  |
+| [WDU20260001526](WDU20260001526/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 15 listopada 2026 r. z | Rozporządzenie | obowiązujący |  |
+| [WDU20260001523](WDU20260001523/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 16 listopada 2026 r. w spraw | Rozporządzenie | obowiązujący |  |
 | [WDU20260001522](WDU20260001522/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy o finansowym wspiera | Ustawa | obowiązujący |  |
+| [WDU20260001521](WDU20260001521/index.md) | Rozporządzenie Ministra Zdrowia z dnia 12 listopada 2026 r. w sprawie zapot | Rozporządzenie | obowiązujący |  |
+| [WDU20260001520](WDU20260001520/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 9 listopada 2026 r.  | Rozporządzenie | obowiązujący |  |
 | [WDU20260001519](WDU20260001519/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 3 listopada  | Obwieszczenie | obowiązujący |  |
 | [WDU20260001518](WDU20260001518/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy - Prawo farmaceutycz | Ustawa | obowiązujący |  |
 | [WDU20260001517](WDU20260001517/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy o działaniach antyte | Ustawa | obowiązujący |  |
+| [WDU20260001516](WDU20260001516/index.md) | Rozporządzenie Ministra Zdrowia z dnia 12 listopada 2026 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001515](WDU20260001515/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 4 listopada 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
 | [WDU20260001514](WDU20260001514/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy o Centralnym Porcie  | Ustawa | obowiązujący |  |
+| [WDU20260001513](WDU20260001513/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 10 listopada 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
+| [WDU20260001512](WDU20260001512/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 15 października 2026 r. w spr | Obwieszczenie | obowiązujący |  |
 | [WDU20260001511](WDU20260001511/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 6 listopada  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001510](WDU20260001510/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 10 listopada 2026 r. w | Rozporządzenie | obowiązujący |  |
+| [WDU20260001508](WDU20260001508/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 9 listopada 2026 r. zmieniaj | Rozporządzenie | obowiązujący |  |
+| [WDU20260001507](WDU20260001507/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 5 listopada 2026 r. w | Obwieszczenie | obowiązujący |  |
+| [WDU20260001506](WDU20260001506/index.md) | Obwieszczenie Ministra Edukacji z dnia 29 października 2026 r. w sprawie og | Obwieszczenie | obowiązujący |  |
 | [WDU20260001505](WDU20260001505/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 3 listopada  | Obwieszczenie | obowiązujący |  |
 | [WDU20260001504](WDU20260001504/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 październi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001500](WDU20260001500/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 12 listopada 2026 r. w sprawie ro | Rozporządzenie | obowiązujący |  |
+| [WDU20260001499](WDU20260001499/index.md) | Obwieszczenie Ministra Edukacji z dnia 20 października 2026 r. w sprawie og | Obwieszczenie | obowiązujący |  |
+| [WDU20260001498](WDU20260001498/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 5 listopa | Rozporządzenie | obowiązujący |  |
+| [WDU20260001497](WDU20260001497/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 5 listopada 2026 r. w sprawie  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001496](WDU20260001496/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 5 listopada 2026 r. w sprawie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001495](WDU20260001495/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 14 października 2026 r | Rozporządzenie | obowiązujący |  |
+| [WDU20260001493](WDU20260001493/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 6 listopada 2026 r. zm | Rozporządzenie | obowiązujący |  |
 | [WDU20260001492](WDU20260001492/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 22 październ | Obwieszczenie | obowiązujący |  |
+| [WDU20260001491](WDU20260001491/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 4 listopada 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
+| [WDU20260001490](WDU20260001490/index.md) | Obwieszczenie Ministra Zdrowia z dnia 4 listopada 2026 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
+| [WDU20260001486](WDU20260001486/index.md) | Rozporządzenie Rady Ministrów z dnia 9 listopada 2026 r. w sprawie zapewnie | Rozporządzenie | obowiązujący |  |
 | [WDU20260001485](WDU20260001485/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 3 listopada  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001483](WDU20260001483/index.md) | Obwieszczenie Ministra Edukacji z dnia 28 października 2026 r. w sprawie og | Obwieszczenie | obowiązujący |  |
+| [WDU20260001482](WDU20260001482/index.md) | Rozporządzenie Rady Ministrów z dnia 5 listopada 2026 r. w sprawie Krajowej | Rozporządzenie | obowiązujący |  |
+| [WDU20260001481](WDU20260001481/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 3 listopada 2026 r. zmieniaj | Rozporządzenie | obowiązujący |  |
+| [WDU20260001480](WDU20260001480/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 4 listopa | Rozporządzenie | obowiązujący |  |
 | [WDU20260001477](WDU20260001477/index.md) | Ustawa z dnia 18 września 2026 r. o zmianie ustawy o prawie autorskim i pra | Ustawa | obowiązujący |  |
 | [WDU20260001476](WDU20260001476/index.md) | Ustawa z dnia 18 września 2026 r. o umorzeniu należności dochodzonych przez | Ustawa | obowiązujący |  |
+| [WDU20260001475](WDU20260001475/index.md) | Rozporządzenie Rady Ministrów z dnia 29 października 2026 r. w sprawie wyma | Rozporządzenie | obowiązujący |  |
 | [WDU20260001474](WDU20260001474/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 9 październi | Obwieszczenie | obowiązujący |  |
 | [WDU20260001473](WDU20260001473/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 październi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001472](WDU20260001472/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 23 września 2026 r. w sprawi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001470](WDU20260001470/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 5 listopa | Rozporządzenie | obowiązujący |  |
+| [WDU20260001468](WDU20260001468/index.md) | Poprawki do Rzymskiego Statutu Międzynarodowego Trybunału Karnego, sporządz | Umowa międzynarodowa | obowiązujący |  |
 | [WDU20260001466](WDU20260001466/index.md) | Ustawa z dnia 8 października 2026 r. o zmianie ustawy - Prawo o ruchu drogo | Ustawa | obowiązujący |  |
+| [WDU20260001465](WDU20260001465/index.md) | Rozporządzenie Ministra Zdrowia z dnia 2 listopada 2026 r. zmieniające rozp | Rozporządzenie | obowiązujący |  |
+| [WDU20260001464](WDU20260001464/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 2 listopada 2026 r. w s | Obwieszczenie | obowiązujący |  |
+| [WDU20260001463](WDU20260001463/index.md) | Rozporządzenie Ministra Edukacji z dnia 29 października 2026 r. zmieniające | Rozporządzenie | obowiązujący |  |
+| [WDU20260001461](WDU20260001461/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 21 października 2026 r. w sprawie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001459](WDU20260001459/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 28 paździ | Rozporządzenie | obowiązujący |  |
 | [WDU20260001458](WDU20260001458/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 3 listopada  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001457](WDU20260001457/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 23 października 2026 r. w sprawie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001456](WDU20260001456/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 21 października 2026 r. w spr | Obwieszczenie | obowiązujący |  |
+| [WDU20260001455](WDU20260001455/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 15 października 2026 r. w sp | Obwieszczenie | obowiązujący |  |
+| [WDU20260001454](WDU20260001454/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 30 października 2026 r. w sprawie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001451](WDU20260001451/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 28 października 2026 r | Rozporządzenie | obowiązujący |  |
+| [WDU20260001450](WDU20260001450/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 26 października 2026 r. | Rozporządzenie | obowiązujący |  |
+| [WDU20260001449](WDU20260001449/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 29 paździ | Rozporządzenie | obowiązujący |  |
+| [WDU20260001448](WDU20260001448/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 28 października 2026 r. zmie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001445](WDU20260001445/index.md) | Obwieszczenie Ministra Edukacji z dnia 22 października 2026 r. w sprawie og | Obwieszczenie | obowiązujący |  |
+| [WDU20260001443](WDU20260001443/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 28 października 2026 r. | Rozporządzenie | obowiązujący |  |
 | [WDU20260001442](WDU20260001442/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 9 październi | Obwieszczenie | obowiązujący |  |
 | [WDU20260001439](WDU20260001439/index.md) | Ustawa z dnia 18 września 2026 r. o ratyfikacji Międzynarodowej konwencji z | Ustawa | obowiązujący |  |
+| [WDU20260001438](WDU20260001438/index.md) | Obwieszczenie Ministra Zdrowia z dnia 15 października 2026 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
+| [WDU20260001437](WDU20260001437/index.md) | Rozporządzenie Rady Ministrów z dnia 23 października 2026 r. w sprawie plan | Rozporządzenie | obowiązujący |  |
 | [WDU20260001436](WDU20260001436/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 9 październi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001434](WDU20260001434/index.md) | Rozporządzenie Ministra Zdrowia z dnia 26 października 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
 | [WDU20260001433](WDU20260001433/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 październi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001431](WDU20260001431/index.md) | Rozporządzenie Ministra Zdrowia z dnia 27 października 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001430](WDU20260001430/index.md) | Rozporządzenie Rady Ministrów z dnia 27 października 2026 r. zmieniające ro | Rozporządzenie | obowiązujący |  |
 | [WDU20260001429](WDU20260001429/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 październi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001428](WDU20260001428/index.md) | Obwieszczenie Ministra Zdrowia z dnia 15 września 2026 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
+| [WDU20260001427](WDU20260001427/index.md) | Obwieszczenie Ministra Edukacji z dnia 19 października 2026 r. w sprawie og | Obwieszczenie | obowiązujący |  |
+| [WDU20260001425](WDU20260001425/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 15 października 2026 r. w spr | Obwieszczenie | obowiązujący |  |
+| [WDU20260001424](WDU20260001424/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 26 października 2026 r | Rozporządzenie | obowiązujący |  |
 | [WDU20260001422](WDU20260001422/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 9 październi | Obwieszczenie | obowiązujący |  |
 | [WDU20260001421](WDU20260001421/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 październi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001420](WDU20260001420/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 1 października 2026 r. w spra | Rozporządzenie | obowiązujący |  |
+| [WDU20260001418](WDU20260001418/index.md) | Rozporządzenie Ministra Energii z dnia 20 października 2026 r. w sprawie sp | Rozporządzenie | obowiązujący |  |
+| [WDU20260001417](WDU20260001417/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 26 października 2026 r. zmieni | Rozporządzenie | obowiązujący |  |
+| [WDU20260001416](WDU20260001416/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 21 października 2026 r. | Obwieszczenie | obowiązujący |  |
+| [WDU20260001414](WDU20260001414/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 26 października 2026 r. | Rozporządzenie | obowiązujący |  |
+| [WDU20260001413](WDU20260001413/index.md) | Obwieszczenie Ministra Zdrowia z dnia 15 października 2026 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
+| [WDU20260001412](WDU20260001412/index.md) | Rozporządzenie Ministra Zdrowia z dnia 16 października 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001411](WDU20260001411/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 22 października 2026 r. w sprawie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001410](WDU20260001410/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 16 października 2026 r. zmie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001409](WDU20260001409/index.md) | Rozporządzenie Ministra Zdrowia z dnia 16 października 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001408](WDU20260001408/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 21 października 2026 r | Rozporządzenie | obowiązujący |  |
+| [WDU20260001406](WDU20260001406/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 21 października 2026 r | Rozporządzenie | obowiązujący |  |
+| [WDU20260001405](WDU20260001405/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 21 października 2026 r. | Obwieszczenie | obowiązujący |  |
+| [WDU20260001403](WDU20260001403/index.md) | Rozporządzenie Ministra Zdrowia z dnia 22 października 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001402](WDU20260001402/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 22 października 2026 | Rozporządzenie | obowiązujący |  |
 | [WDU20260001400](WDU20260001400/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 październi | Obwieszczenie | obowiązujący |  |
 | [WDU20260001399](WDU20260001399/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 październi | Obwieszczenie | obowiązujący |  |
 | [WDU20260001398](WDU20260001398/index.md) | Ustawa z dnia 18 września 2026 r. o zmianie ustawy o podatku akcyzowym | Ustawa | obowiązujący |  |
+| [WDU20260001397](WDU20260001397/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 8 października 2026 r. w spr | Obwieszczenie | obowiązujący |  |
 | [WDU20260001396](WDU20260001396/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 9 październi | Obwieszczenie | obowiązujący |  |
 | [WDU20260001395](WDU20260001395/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 9 październi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001394](WDU20260001394/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 12 października 2026 r | Rozporządzenie | obowiązujący |  |
+| [WDU20260001392](WDU20260001392/index.md) | Rozporządzenie Rady Ministrów z dnia 19 października 2026 r. w sprawie zgła | Rozporządzenie | obowiązujący |  |
+| [WDU20260001390](WDU20260001390/index.md) | Obwieszczenie Ministra Zdrowia z dnia 15 października 2026 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
 | [WDU20260001389](WDU20260001389/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 18 września  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001388](WDU20260001388/index.md) | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dnia 13 październ | Obwieszczenie | obowiązujący |  |
+| [WDU20260001387](WDU20260001387/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 9 października 2026 r. w spraw | Obwieszczenie | obowiązujący |  |
+| [WDU20260001384](WDU20260001384/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 21 października 2026 r | Rozporządzenie | obowiązujący |  |
+| [WDU20260001381](WDU20260001381/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 2 października 2026 r. w sprawie  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001376](WDU20260001376/index.md) | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dnia 13 październ | Obwieszczenie | obowiązujący |  |
+| [WDU20260001375](WDU20260001375/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 października 2026 r | Rozporządzenie | obowiązujący |  |
+| [WDU20260001373](WDU20260001373/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 14 października 2026 r. zmie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001370](WDU20260001370/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 13 października 2026 r. zmie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001368](WDU20260001368/index.md) | Umowa między Rządem Rzeczypospolitej Polskiej a Gabinetem Ministrów Ukrainy | Umowa międzynarodowa | obowiązujący |  |
+| [WDU20260001367](WDU20260001367/index.md) | Obwieszczenie Ministra Spraw Zagranicznych z dnia 7 października 2026 r. w  | Obwieszczenie | obowiązujący |  |
 | [WDU20260001366](WDU20260001366/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 września  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001365](WDU20260001365/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 14 paździ | Rozporządzenie | obowiązujący |  |
+| [WDU20260001364](WDU20260001364/index.md) | Obwieszczenie Ministra Zdrowia z dnia 2 października 2026 r. w sprawie ogło | Obwieszczenie | obowiązujący |  |
 | [WDU20260001363](WDU20260001363/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 październi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001361](WDU20260001361/index.md) | Rozporządzenie Ministra Zdrowia z dnia 16 października 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001357](WDU20260001357/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 9 października 2026 r. w sprawie  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001356](WDU20260001356/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 12 października 2026 | Rozporządzenie | obowiązujący |  |
+| [WDU20260001355](WDU20260001355/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 7 października 2026 r. w spra | Rozporządzenie | obowiązujący |  |
 | [WDU20260001353](WDU20260001353/index.md) | Ustawa z dnia 4 września 2026 r. o zmianie ustawy o przeciwdziałaniu nieucz | Ustawa | obowiązujący |  |
+| [WDU20260001352](WDU20260001352/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 22 września 2026 r. w sprawie  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001351](WDU20260001351/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 14 października 2026 r | Rozporządzenie | obowiązujący |  |
 | [WDU20260001349](WDU20260001349/index.md) | Ustawa z dnia 4 września 2026 r. o zmianie ustawy o szczególnych rozwiązani | Ustawa | obowiązujący |  |
 | [WDU20260001347](WDU20260001347/index.md) | Ustawa z dnia 4 września 2026 r. o zmianie ustawy o odnawialnych źródłach e | Ustawa | obowiązujący |  |
+| [WDU20260001346](WDU20260001346/index.md) | Obwieszczenie Ministra Nauki i Szkolnictwa Wyższego z dnia 22 września 2026 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001344](WDU20260001344/index.md) | Traktat o wzajemnych stosunkach i współpracy w Azji Południowo-Wschodniej,  | Traktat | obowiązujący |  |
 | [WDU20260001343](WDU20260001343/index.md) | Ustawa z dnia 18 września 2026 r. o szczególnych rozwiązaniach związanych z | Ustawa | obowiązujący |  |
+| [WDU20260001341](WDU20260001341/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 29 września 2026 r. w sprawie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001339](WDU20260001339/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 13 października 2026 r. zmien | Rozporządzenie | obowiązujący |  |
 | [WDU20260001336](WDU20260001336/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 październi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001333](WDU20260001333/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 12 października 2026 r | Rozporządzenie | obowiązujący |  |
+| [WDU20260001332](WDU20260001332/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 8 października 2026 r. zmie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001331](WDU20260001331/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 12 października 2026 r | Rozporządzenie | obowiązujący |  |
+| [WDU20260001330](WDU20260001330/index.md) | Rozporządzenie Ministra Zdrowia z dnia 8 października 2026 r. zmieniające r | Rozporządzenie | obowiązujący |  |
+| [WDU20260001329](WDU20260001329/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 6 października 2026 r. w spraw | Rozporządzenie | obowiązujący |  |
 | [WDU20260001328](WDU20260001328/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001327](WDU20260001327/index.md) | Rozporządzenie Rady Ministrów z dnia 13 października 2026 r. zmieniające ro | Rozporządzenie | obowiązujący |  |
+| [WDU20260001325](WDU20260001325/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 12 października 2026 r | Rozporządzenie | obowiązujący |  |
 | [WDU20260001324](WDU20260001324/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001323](WDU20260001323/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 1 październ | Rozporządzenie | obowiązujący |  |
+| [WDU20260001322](WDU20260001322/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 22 września 2026 r. w | Obwieszczenie | obowiązujący |  |
+| [WDU20260001321](WDU20260001321/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 24 września 2026 r. w sprawie o | Obwieszczenie | obowiązujący |  |
+| [WDU20260001318](WDU20260001318/index.md) | Porozumienie wykonawcze między Rządem Rzeczypospolitej Polskiej a Rządem St | Umowa międzynarodowa | obowiązujący |  |
+| [WDU20260001317](WDU20260001317/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 2 paździe | Rozporządzenie | obowiązujący |  |
+| [WDU20260001316](WDU20260001316/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 27 wrze | Rozporządzenie | obowiązujący |  |
 | [WDU20260001315](WDU20260001315/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 4 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001314](WDU20260001314/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 1 października 2026 r.  | Rozporządzenie | obowiązujący |  |
 | [WDU20260001313](WDU20260001313/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 październi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001312](WDU20260001312/index.md) | Rozporządzenie Ministra Zdrowia z dnia 2 października 2026 r. zmieniające r | Rozporządzenie | obowiązujący |  |
 | [WDU20260001311](WDU20260001311/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001310](WDU20260001310/index.md) | Obwieszczenie Ministra Zdrowia z dnia 16 września 2026 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
+| [WDU20260001309](WDU20260001309/index.md) | Rozporządzenie Rady Ministrów z dnia 2 października 2026 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
 | [WDU20260001306](WDU20260001306/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 październi | Obwieszczenie | obowiązujący |  |
 | [WDU20260001305](WDU20260001305/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 września  | Obwieszczenie | obowiązujący |  |
 | [WDU20260001304](WDU20260001304/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 września  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001301](WDU20260001301/index.md) | Obwieszczenie Ministra Spraw Zagranicznych z dnia 30 września 2026 r. w spr | Obwieszczenie | obowiązujący |  |
+| [WDU20260001300](WDU20260001300/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 25 września 2026 r. w sprawi | Obwieszczenie | obowiązujący |  |
 | [WDU20260001299](WDU20260001299/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 4 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001298](WDU20260001298/index.md) | Obwieszczenie Ministra Spraw Zagranicznych z dnia 15 września 2026 r. w spr | Obwieszczenie | obowiązujący |  |
+| [WDU20260001297](WDU20260001297/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 24 września 2026 r. w sprawie o | Obwieszczenie | obowiązujący |  |
 | [WDU20260001296](WDU20260001296/index.md) | Ustawa z dnia 4 września 2026 r. o zmianie ustawy o świadczeniu usług drogą | Ustawa | obowiązujący |  |
+| [WDU20260001295](WDU20260001295/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 24 września 2026 r. w sprawie pos | Rozporządzenie | obowiązujący |  |
+| [WDU20260001294](WDU20260001294/index.md) | Rozporządzenie Ministra Zdrowia z dnia 23 września 2026 r. zmieniające rozp | Rozporządzenie | obowiązujący |  |
 | [WDU20260001293](WDU20260001293/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 września  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001292](WDU20260001292/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 17 września 2026 r. w s | Rozporządzenie | obowiązujący |  |
+| [WDU20260001291](WDU20260001291/index.md) | Rozporządzenie Prezydenta Rzeczypospolitej Polskiej z dnia 14 września 2026 | Rozporządzenie | obowiązujący |  |
 | [WDU20260001290](WDU20260001290/index.md) | Ustawa z dnia 4 września 2026 r. o zmianie ustawy - Prawo o adwokaturze ora | Ustawa | obowiązujący |  |
+| [WDU20260001289](WDU20260001289/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 2 października 2026 r. | Rozporządzenie | obowiązujący |  |
+| [WDU20260001288](WDU20260001288/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 2 października 2026 r. | Rozporządzenie | obowiązujący |  |
 | [WDU20260001287](WDU20260001287/index.md) | Ustawa z dnia 18 września 2026 r. o podatku od nadzwyczajnych zysków osiągn | Ustawa | obowiązujący |  |
+| [WDU20260001286](WDU20260001286/index.md) | Rozporządzenie Ministra Zdrowia z dnia 29 września 2026 r. w sprawie określ | Rozporządzenie | obowiązujący |  |
+| [WDU20260001285](WDU20260001285/index.md) | Rozporządzenie Ministra Energii oraz Ministra Klimatu i Środowiska z dnia 2 | Rozporządzenie | obowiązujący |  |
+| [WDU20260001284](WDU20260001284/index.md) | Rozporządzenie Ministra Energii z dnia 24 września 2026 r. w sprawie przyzn | Rozporządzenie | obowiązujący |  |
+| [WDU20260001283](WDU20260001283/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 23 września 2026 r. w sprawi | Obwieszczenie | obowiązujący |  |
 | [WDU20260001282](WDU20260001282/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 września  | Obwieszczenie | obowiązujący |  |
 | [WDU20260001281](WDU20260001281/index.md) | Ustawa z dnia 4 września 2026 r. o zmianie ustaw w celu wzmocnienia nadzoru | Ustawa | obowiązujący |  |
+| [WDU20260001280](WDU20260001280/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 27 września 2026 r. w  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001278](WDU20260001278/index.md) | Rozporządzenie Rady Ministrów z dnia 29 września 2026 r. w sprawie realizac | Rozporządzenie | obowiązujący |  |
+| [WDU20260001276](WDU20260001276/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 28 wrześn | Rozporządzenie | obowiązujący |  |
+| [WDU20260001275](WDU20260001275/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 24 września 2026 r. w  | Rozporządzenie | obowiązujący |  |
 | [WDU20260001274](WDU20260001274/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 4 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001272](WDU20260001272/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 25 wrześn | Rozporządzenie | obowiązujący |  |
+| [WDU20260001271](WDU20260001271/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 23 września 2026 r. w  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001269](WDU20260001269/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 23 września 2026 r. zmienia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001268](WDU20260001268/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 23 września 2026 r. w  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001267](WDU20260001267/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 23 września 2026 r. w  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001266](WDU20260001266/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 23 września 2026 r. w  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001265](WDU20260001265/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 16 września 2026 r. w sprawie szc | Rozporządzenie | obowiązujący |  |
+| [WDU20260001264](WDU20260001264/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 24 wrześn | Rozporządzenie | obowiązujący |  |
+| [WDU20260001262](WDU20260001262/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 25 września 2026 r. zm | Rozporządzenie | obowiązujący |  |
 | [WDU20260001260](WDU20260001260/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001259](WDU20260001259/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 23 września 2026 r. zm | Rozporządzenie | obowiązujący |  |
+| [WDU20260001257](WDU20260001257/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 24 września 2026 r. zm | Rozporządzenie | obowiązujący |  |
+| [WDU20260001256](WDU20260001256/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 22 wrześn | Rozporządzenie | obowiązujący |  |
+| [WDU20260001254](WDU20260001254/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 23 września 2026 r. w  | Rozporządzenie | obowiązujący |  |
 | [WDU20260001252](WDU20260001252/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001251](WDU20260001251/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 11 września 2026 r. w s | Obwieszczenie | obowiązujący |  |
+| [WDU20260001250](WDU20260001250/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 21 września 2026 r. zm | Rozporządzenie | obowiązujący |  |
+| [WDU20260001249](WDU20260001249/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 22 września 2026 r. zmienia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001248](WDU20260001248/index.md) | Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia 22 września 202 | Rozporządzenie | obowiązujący |  |
+| [WDU20260001247](WDU20260001247/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 21 września 2026 r. zm | Rozporządzenie | obowiązujący |  |
+| [WDU20260001246](WDU20260001246/index.md) | Rozporządzenie Ministra Zdrowia z dnia 21 września 2026 r. w sprawie świadc | Rozporządzenie | obowiązujący |  |
 | [WDU20260001244](WDU20260001244/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 4 września 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20260001243](WDU20260001243/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20260001242](WDU20260001242/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20260001240](WDU20260001240/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001239](WDU20260001239/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 18 września 2026 r. zm | Rozporządzenie | obowiązujący |  |
+| [WDU20260001238](WDU20260001238/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 10 września 2026 r. zm | Rozporządzenie | obowiązujący |  |
+| [WDU20260001237](WDU20260001237/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 18 września 2026 r. zm | Rozporządzenie | obowiązujący |  |
+| [WDU20260001236](WDU20260001236/index.md) | Obwieszczenie Ministra Klimatu i Środowiska z dnia 2 września 2026 r. w spr | Obwieszczenie | obowiązujący |  |
+| [WDU20260001235](WDU20260001235/index.md) | Rozporządzenie Rady Ministrów z dnia 17 września 2026 r. w sprawie ustanowi | Rozporządzenie | obowiązujący |  |
 | [WDU20260001234](WDU20260001234/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 4 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001233](WDU20260001233/index.md) | Rozporządzenie Ministra Zdrowia z dnia 17 września 2026 r. w sprawie wzoru  | Rozporządzenie | obowiązujący |  |
 | [WDU20260001231](WDU20260001231/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001230](WDU20260001230/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 10 września 2026 r. zmienia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001229](WDU20260001229/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 10 września 2026 r. zmienia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001228](WDU20260001228/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 18 września 2026 r. zm | Rozporządzenie | obowiązujący |  |
+| [WDU20260001227](WDU20260001227/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 15 września 2026 r. w  | Rozporządzenie | obowiązujący |  |
 | [WDU20260001226](WDU20260001226/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001225](WDU20260001225/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 17 września 2026 r. w sprawie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001223](WDU20260001223/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 10 września 2026 r. w s | Obwieszczenie | obowiązujący |  |
+| [WDU20260001222](WDU20260001222/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 10 września 2026 r. w s | Obwieszczenie | obowiązujący |  |
+| [WDU20260001221](WDU20260001221/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 8 września 2026 r. w sprawie prze | Rozporządzenie | obowiązujący |  |
+| [WDU20260001220](WDU20260001220/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 11 września 2026 r. w  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001219](WDU20260001219/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 11 września  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001218](WDU20260001218/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 10 wrześn | Rozporządzenie | obowiązujący |  |
+| [WDU20260001216](WDU20260001216/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 7 września 2026 r. w s | Rozporządzenie | obowiązujący |  |
+| [WDU20260001212](WDU20260001212/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 14 wrze | Rozporządzenie | obowiązujący |  |
+| [WDU20260001211](WDU20260001211/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 11 wrze | Rozporządzenie | obowiązujący |  |
 | [WDU20260001210](WDU20260001210/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001209](WDU20260001209/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 8 września 2026 r. w sprawie  | Obwieszczenie | obowiązujący |  |
 | [WDU20260001208](WDU20260001208/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001207](WDU20260001207/index.md) | Obwieszczenie Ministra Nauki i Szkolnictwa Wyższego z dnia 25 sierpnia 2026 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001205](WDU20260001205/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 7 września 2026 r. zmi | Rozporządzenie | obowiązujący |  |
+| [WDU20260001204](WDU20260001204/index.md) | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dnia 28 sierpnia  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001203](WDU20260001203/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 4 września 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
+| [WDU20260001202](WDU20260001202/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 7 lipca 2026 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
+| [WDU20260001201](WDU20260001201/index.md) | Obwieszczenie Przewodniczącego Krajowej Rady Radiofonii i Telewizji z dnia  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001200](WDU20260001200/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 13 sier | Rozporządzenie | obowiązujący |  |
+| [WDU20260001198](WDU20260001198/index.md) | Rozporządzenie Krajowej Rady Radiofonii i Telewizji z dnia 2 września 2026  | Rozporządzenie | obowiązujący |  |
 | [WDU20260001196](WDU20260001196/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 4 września 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20260001195](WDU20260001195/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 4 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001193](WDU20260001193/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 4 września 2026 r. w sprawie  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001192](WDU20260001192/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 7 września 2026 r. w s | Rozporządzenie | obowiązujący |  |
+| [WDU20260001191](WDU20260001191/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 7 września 2026 r. w s | Rozporządzenie | obowiązujący |  |
+| [WDU20260001189](WDU20260001189/index.md) | Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia 20 sierpnia 202 | Rozporządzenie | obowiązujący |  |
+| [WDU20260001188](WDU20260001188/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 4 wrześni | Rozporządzenie | obowiązujący |  |
+| [WDU20260001187](WDU20260001187/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 3 września  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001186](WDU20260001186/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 12 sierpnia 2026 r. w | Obwieszczenie | obowiązujący |  |
+| [WDU20260001185](WDU20260001185/index.md) | Rozporządzenie Rady Ministrów z dnia 2 września 2026 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001184](WDU20260001184/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 1 września 2026 r. w sprawie  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001183](WDU20260001183/index.md) | Rozporządzenie Rady Ministrów z dnia 3 września 2026 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001182](WDU20260001182/index.md) | Rozporządzenie Ministra Energii z dnia 3 września 2026 r. w sprawie sposobu | Rozporządzenie | obowiązujący |  |
+| [WDU20260001181](WDU20260001181/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 2 wrześni | Rozporządzenie | obowiązujący |  |
+| [WDU20260001180](WDU20260001180/index.md) | Rozporządzenie Rady Ministrów z dnia 3 września 2026 r. w sprawie określeni | Rozporządzenie | obowiązujący |  |
+| [WDU20260001179](WDU20260001179/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 28 sier | Rozporządzenie | obowiązujący |  |
+| [WDU20260001176](WDU20260001176/index.md) | Umowa o Międzynarodowym Funduszu Walutowym, sporządzona w Bretton Woods dni | Umowa międzynarodowa | obowiązujący |  |
+| [WDU20260001175](WDU20260001175/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 4 września 2026 r. w sprawie kata | Rozporządzenie | obowiązujący |  |
+| [WDU20260001174](WDU20260001174/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 27 sierpn | Rozporządzenie | obowiązujący |  |
+| [WDU20260001173](WDU20260001173/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 3 września 2026 r. w | Rozporządzenie | obowiązujący |  |
+| [WDU20260001172](WDU20260001172/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 1 września 2026 r. zmieniaj | Rozporządzenie | obowiązujący |  |
+| [WDU20260001171](WDU20260001171/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 26 sierpnia 2026 r.  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001170](WDU20260001170/index.md) | Obwieszczenie Ministra Zdrowia z dnia 26 sierpnia 2026 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
+| [WDU20260001169](WDU20260001169/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 31 sierpnia 2026 r. w spraw | Rozporządzenie | obowiązujący |  |
+| [WDU20260001168](WDU20260001168/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 23 sierpnia 2026 r. w s | Obwieszczenie | obowiązujący |  |
+| [WDU20260001165](WDU20260001165/index.md) | Poprawki do Załącznika VI do Międzynarodowej konwencji o zapobieganiu zanie | Umowa międzynarodowa | obowiązujący |  |
+| [WDU20260001164](WDU20260001164/index.md) | Obwieszczenie Ministra Spraw Zagranicznych z dnia 21 sierpnia 2026 r. w spr | Obwieszczenie | obowiązujący |  |
+| [WDU20260001162](WDU20260001162/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 29 sierpnia 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
+| [WDU20260001160](WDU20260001160/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 28 sierpnia 2026 r. zmieniaj | Rozporządzenie | obowiązujący |  |
 | [WDU20260001159](WDU20260001159/index.md) | Ustawa z dnia 31 lipca 2026 r. o zmianie ustawy o ochotniczych strażach poż | Ustawa | obowiązujący |  |
+| [WDU20260001158](WDU20260001158/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 31 lipca 2026 r. w spra | Obwieszczenie | obowiązujący |  |
 | [WDU20260001157](WDU20260001157/index.md) | Ustawa z dnia 31 lipca 2026 r. o zmianie ustaw w celu wsparcia zrównoważone | Ustawa | obowiązujący |  |
 | [WDU20260001155](WDU20260001155/index.md) | Ustawa z dnia 31 lipca 2026 r. o zmianie ustawy o szczególnych rozwiązaniac | Ustawa | obowiązujący |  |
 | [WDU20260001154](WDU20260001154/index.md) | Ustawa z dnia 17 lipca 2026 r. o zmianie ustawy o jakości handlowej artykuł | Ustawa | obowiązujący |  |
+| [WDU20260001153](WDU20260001153/index.md) | Rozporządzenie Rady Ministrów z dnia 28 sierpnia 2026 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
+| [WDU20260001152](WDU20260001152/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 23 sierpnia 2026 r. w s | Obwieszczenie | obowiązujący |  |
+| [WDU20260001151](WDU20260001151/index.md) | Rozporządzenie Ministra Edukacji z dnia 28 sierpnia 2026 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001150](WDU20260001150/index.md) | Rozporządzenie Ministra Sportu i Turystyki z dnia 19 sierpnia 2026 r. zmien | Rozporządzenie | obowiązujący |  |
+| [WDU20260001149](WDU20260001149/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 26 sierpnia | Rozporządzenie | akt objęty tekstem jednolitym |  |
+| [WDU20260001148](WDU20260001148/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 24 sierpn | Rozporządzenie | obowiązujący |  |
+| [WDU20260001146](WDU20260001146/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 28 sierpnia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001145](WDU20260001145/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 28 sierpnia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001144](WDU20260001144/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 7 sierpnia 2026 r. w sprawie  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001143](WDU20260001143/index.md) | Rozporządzenie Ministra Zdrowia z dnia 26 sierpnia 2026 r. zmieniające rozp | Rozporządzenie | obowiązujący |  |
+| [WDU20260001142](WDU20260001142/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 25 sierpnia 2026 r. zmienia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001141](WDU20260001141/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 24 sierpnia 2026 r. w sprawi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001140](WDU20260001140/index.md) | Obwieszczenie Ministra Zdrowia z dnia 18 sierpnia 2026 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
+| [WDU20260001139](WDU20260001139/index.md) | Rozporządzenie Ministra Edukacji z dnia 25 sierpnia 2026 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001138](WDU20260001138/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 25 sierpnia 2026 r. zmienia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001137](WDU20260001137/index.md) | Rozporządzenie Ministra Zdrowia z dnia 25 sierpnia 2026 r. zmieniające rozp | Rozporządzenie | obowiązujący |  |
+| [WDU20260001135](WDU20260001135/index.md) | Rozporządzenie Ministra Zdrowia z dnia 26 sierpnia 2026 r. w sprawie leczen | Rozporządzenie | obowiązujący |  |
+| [WDU20260001134](WDU20260001134/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 13 sierpnia 2026 r. w s | Obwieszczenie | obowiązujący |  |
+| [WDU20260001133](WDU20260001133/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 24 sierpnia 2026 r. zmienia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001132](WDU20260001132/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 20 sierpn | Rozporządzenie | obowiązujący |  |
+| [WDU20260001131](WDU20260001131/index.md) | Rozporządzenie Przewodniczącego Komitetu do spraw Pożytku Publicznego z dni | Rozporządzenie | obowiązujący |  |
+| [WDU20260001130](WDU20260001130/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 20 sierpnia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001128](WDU20260001128/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 20 sierpnia 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
+| [WDU20260001127](WDU20260001127/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 20 sierpnia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001126](WDU20260001126/index.md) | Rozporządzenie Ministra Edukacji z dnia 19 sierpnia 2026 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001125](WDU20260001125/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 20 sierpnia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001124](WDU20260001124/index.md) | Rozporządzenie Przewodniczącego Komitetu do spraw Pożytku Publicznego z dni | Rozporządzenie | obowiązujący |  |
 | [WDU20260001123](WDU20260001123/index.md) | Ustawa z dnia 31 lipca 2026 r. o zmianie ustawy o opiece nad dziećmi w wiek | Ustawa | obowiązujący |  |
+| [WDU20260001122](WDU20260001122/index.md) | Rozporządzenie Ministra Edukacji z dnia 20 sierpnia 2026 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001121](WDU20260001121/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 18 sierpnia 2026 r. zmienia | Rozporządzenie | obowiązujący |  |
+| [WDU20260001120](WDU20260001120/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 13 sierpnia 2026 r. w sprawie | Obwieszczenie | obowiązujący |  |
+| [WDU20260001118](WDU20260001118/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 19 sierpnia 2026 r. w sprawie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001117](WDU20260001117/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 19 sierpnia 2026 r. w sprawie o | Obwieszczenie | obowiązujący |  |
+| [WDU20260001116](WDU20260001116/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 8 sierpnia 2026 r. w s | Rozporządzenie | obowiązujący |  |
+| [WDU20260001115](WDU20260001115/index.md) | Rozporządzenie Ministra Zdrowia z dnia 19 sierpnia 2026 r. zmieniające rozp | Rozporządzenie | obowiązujący |  |
+| [WDU20260001114](WDU20260001114/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 18 sierpnia 2026 r. zm | Rozporządzenie | obowiązujący |  |
+| [WDU20260001113](WDU20260001113/index.md) | Rozporządzenie Ministra Zdrowia z dnia 19 sierpnia 2026 r. zmieniające rozp | Rozporządzenie | obowiązujący |  |
+| [WDU20260001112](WDU20260001112/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 19 sierpnia 2026 r. w sprawie o | Obwieszczenie | obowiązujący |  |
+| [WDU20260001111](WDU20260001111/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 10 sierpni | Obwieszczenie | obowiązujący |  |
+| [WDU20260001110](WDU20260001110/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 17 sierpnia 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
+| [WDU20260001109](WDU20260001109/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 13 sierpnia 2026 r. zmieniaj | Rozporządzenie | obowiązujący |  |
+| [WDU20260001108](WDU20260001108/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 10 sierpnia 2026 r. w sprawi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001105](WDU20260001105/index.md) | Obwieszczenie Przewodniczącego Krajowej Rady Radiofonii i Telewizji z dnia  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001104](WDU20260001104/index.md) | Obwieszczenie Przewodniczącego Krajowej Rady Radiofonii i Telewizji z dnia  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001103](WDU20260001103/index.md) | Obwieszczenie Ministra Zdrowia z dnia 10 sierpnia 2026 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
 | [WDU20260001102](WDU20260001102/index.md) | Ustawa z dnia 17 lipca 2026 r. o zmianie ustawy o rehabilitacji zawodowej i | Ustawa | obowiązujący |  |
+| [WDU20260001101](WDU20260001101/index.md) | Obwieszczenie Przewodniczącego Krajowej Rady Radiofonii i Telewizji z dnia  | Obwieszczenie | obowiązujący |  |
 | [WDU20260001100](WDU20260001100/index.md) | Ustawa z dnia 17 lipca 2026 r. o ratyfikacji Umowy między Rzecząpospolitą P | Ustawa | obowiązujący |  |
 | [WDU20260001099](WDU20260001099/index.md) | Ustawa z dnia 17 lipca 2026 r. o zmianie ustawy o nabywaniu nieruchomości p | Ustawa | obowiązujący |  |
 | [WDU20260001098](WDU20260001098/index.md) | Ustawa z dnia 3 lipca 2026 r. o osobistych kontach inwestycyjnych | Ustawa | obowiązujący |  |
 | [WDU20260001097](WDU20260001097/index.md) | Ustawa z dnia 3 lipca 2026 r. o zmianie ustawy o przygotowaniu i realizacji | Ustawa | obowiązujący |  |
+| [WDU20260001096](WDU20260001096/index.md) | Obwieszczenie Ministra Zdrowia z dnia 6 sierpnia 2026 r. w sprawie ogłoszen | Obwieszczenie | obowiązujący |  |
+| [WDU20260001095](WDU20260001095/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 13 sierpnia 2026 r. zm | Rozporządzenie | obowiązujący |  |
+| [WDU20260001094](WDU20260001094/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 6 sierpnia 2026 r. zmi | Rozporządzenie | obowiązujący |  |
+| [WDU20260001093](WDU20260001093/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 8 sierpnia 2026 r. w sp | Rozporządzenie | obowiązujący |  |
+| [WDU20260001091](WDU20260001091/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 4 sierpnia 2026 r. w  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001090](WDU20260001090/index.md) | Rozporządzenie Ministra Edukacji z dnia 10 sierpnia 2026 r. zmieniające roz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001089](WDU20260001089/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 3 lipca 2026 r. w sprawie legi | Rozporządzenie | obowiązujący |  |
+| [WDU20260001088](WDU20260001088/index.md) | Obwieszczenie Ministra Sprawiedliwości z dnia 3 sierpnia 2026 r. w sprawie  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001087](WDU20260001087/index.md) | Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia 10 sierpnia 202 | Rozporządzenie | obowiązujący |  |
+| [WDU20260001086](WDU20260001086/index.md) | Rozporządzenie Ministra Spraw Zagranicznych z dnia 10 sierpnia 2026 r. w sp | Rozporządzenie | obowiązujący |  |
+| [WDU20260001085](WDU20260001085/index.md) | Rozporządzenie Ministra Spraw Zagranicznych z dnia 10 sierpnia 2026 r. w sp | Rozporządzenie | obowiązujący |  |
+| [WDU20260001084](WDU20260001084/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 7 sierpnia 2026 r. w | Rozporządzenie | obowiązujący |  |
+| [WDU20260001083](WDU20260001083/index.md) | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dnia 7 sierpnia 2 | Rozporządzenie | obowiązujący |  |
+| [WDU20260001082](WDU20260001082/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 6 sierpnia 2026 r. w sprawie | Rozporządzenie | obowiązujący |  |
+| [WDU20260001081](WDU20260001081/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 3 sierpnia 2026 r. w sprawie u | Rozporządzenie | obowiązujący |  |
+| [WDU20260001080](WDU20260001080/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 7 sierpnia 2026 r. zmieniające | Rozporządzenie | obowiązujący |  |
 | [WDU20260001079](WDU20260001079/index.md) | Ustawa z dnia 17 lipca 2026 r. o zmianie niektórych ustaw w celu wsparcia p | Ustawa | obowiązujący |  |
+| [WDU20260001078](WDU20260001078/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 3 sierpnia 2026 r. zmieniają | Rozporządzenie | obowiązujący |  |
 | [WDU20260001077](WDU20260001077/index.md) | Ustawa z dnia 17 lipca 2026 r. o zmianie ustawy o ochronie praw nabywcy lok | Ustawa | obowiązujący |  |
+| [WDU20260001076](WDU20260001076/index.md) | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 28 lipca 2026 r. w sp | Obwieszczenie | obowiązujący |  |
+| [WDU20260001075](WDU20260001075/index.md) | Obwieszczenie Ministra Spraw Zagranicznych z dnia 5 sierpnia 2026 r. w spra | Obwieszczenie | obowiązujący |  |
 | [WDU20260001074](WDU20260001074/index.md) | Ustawa z dnia 17 lipca 2026 r. o zmianie niektórych ustaw w związku z opłat | Ustawa | obowiązujący |  |
 | [WDU20260001073](WDU20260001073/index.md) | Ustawa z dnia 17 lipca 2026 r. o zmianie ustawy o zastawie rejestrowym i re | Ustawa | obowiązujący |  |
+| [WDU20260001072](WDU20260001072/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 31 lipc | Rozporządzenie | obowiązujący |  |
+| [WDU20260001071](WDU20260001071/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 4 sierpnia | Obwieszczenie | obowiązujący |  |
 | [WDU20260001070](WDU20260001070/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 31 lipca 202 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001069](WDU20260001069/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 4 sierpnia 2026 r. w s | Rozporządzenie | obowiązujący |  |
+| [WDU20260001068](WDU20260001068/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 28 lipca 2026 r. w spr | Rozporządzenie | obowiązujący |  |
+| [WDU20260001067](WDU20260001067/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 4 sierp | Rozporządzenie | obowiązujący |  |
 | [WDU20260001066](WDU20260001066/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 31 lipca 202 | Obwieszczenie | obowiązujący |  |
 | [WDU20260001065](WDU20260001065/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 31 lipca 202 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001064](WDU20260001064/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 30 lipca 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20260001063](WDU20260001063/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 31 lipca 202 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001062](WDU20260001062/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 29 lipca 2026 r. w sprawie szczeg | Rozporządzenie | obowiązujący |  |
 | [WDU20260001061](WDU20260001061/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 31 lipca 202 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001060](WDU20260001060/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 31 lipca 2026 r. zmi | Rozporządzenie | obowiązujący |  |
+| [WDU20260001059](WDU20260001059/index.md) | Obwieszczenie Ministra Zdrowia z dnia 30 lipca 2026 r. w sprawie ogłoszenia | Obwieszczenie | obowiązujący |  |
+| [WDU20260001058](WDU20260001058/index.md) | Rozporządzenie Rady Ministrów z dnia 4 sierpnia 2026 r. w sprawie zwolnieni | Rozporządzenie | obowiązujący |  |
+| [WDU20260001057](WDU20260001057/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 3 sierpnia 2026 r. zmieniające | Rozporządzenie | obowiązujący |  |
 | [WDU20260001056](WDU20260001056/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 31 lipca 202 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001055](WDU20260001055/index.md) | Obwieszczenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 27 lipca | Obwieszczenie | obowiązujący |  |
+| [WDU20260001054](WDU20260001054/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 24 lipca 2026 r. w spr | Rozporządzenie | obowiązujący |  |
 | [WDU20260001053](WDU20260001053/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 31 lipca 202 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001051](WDU20260001051/index.md) | Umowa o Międzynarodowym Banku Odbudowy i Rozwoju, sporządzona w Bretton Woo | Umowa międzynarodowa | obowiązujący |  |
+| [WDU20260001050](WDU20260001050/index.md) | Obwieszczenie Ministra Zdrowia z dnia 28 lipca 2026 r. w sprawie ogłoszenia | Obwieszczenie | obowiązujący |  |
 | [WDU20260001049](WDU20260001049/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 31 lipca 202 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001048](WDU20260001048/index.md) | Rozporządzenie Ministra Edukacji z dnia 30 lipca 2026 r. zmieniające rozpor | Rozporządzenie | akt objęty tekstem jednolitym |  |
+| [WDU20260001047](WDU20260001047/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 31 lipca 2026 r. zmi | Rozporządzenie | obowiązujący |  |
+| [WDU20260001045](WDU20260001045/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 24 lipca 2026 r. w spr | Rozporządzenie | obowiązujący |  |
+| [WDU20260001044](WDU20260001044/index.md) | Obwieszczenie Przewodniczącego Krajowej Rady Radiofonii i Telewizji z dnia  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001042](WDU20260001042/index.md) | Rozporządzenie Rady Ministrów z dnia 29 lipca 2026 r. zmieniające rozporząd | Rozporządzenie | obowiązujący |  |
+| [WDU20260001041](WDU20260001041/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 29 lipca 2026 r. zmi | Rozporządzenie | obowiązujący |  |
 | [WDU20260001040](WDU20260001040/index.md) | Ustawa z dnia 19 czerwca 2026 r. o zmianie ustawy o działalności pożytku pu | Ustawa | obowiązujący |  |
+| [WDU20260001039](WDU20260001039/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 29 lipca 2026 r. w spr | Rozporządzenie | obowiązujący |  |
+| [WDU20260001038](WDU20260001038/index.md) | Obwieszczenie Ministra Cyfryzacji z dnia 24 lipca 2026 r. w sprawie ogłosze | Obwieszczenie | obowiązujący |  |
+| [WDU20260001037](WDU20260001037/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 24 lipca 2026 r. w spr | Rozporządzenie | obowiązujący |  |
 | [WDU20260001036](WDU20260001036/index.md) | Ustawa z dnia 3 lipca 2026 r. o zmianie ustawy - Prawo oświatowe | Ustawa | obowiązujący |  |
 | [WDU20260001034](WDU20260001034/index.md) | Ustawa z dnia 3 lipca 2026 r. o zmianie ustawy o ofercie publicznej i warun | Ustawa | obowiązujący |  |
+| [WDU20260001032](WDU20260001032/index.md) | Obwieszczenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 24 lipca | Obwieszczenie | obowiązujący |  |
+| [WDU20260001031](WDU20260001031/index.md) | Obwieszczenie Przewodniczącego Krajowej Rady Radiofonii i Telewizji z dnia  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001030](WDU20260001030/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 27 lipca 2026 r. w s | Rozporządzenie | obowiązujący |  |
+| [WDU20260001029](WDU20260001029/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 27 lipca 2026 r. zmien | Rozporządzenie | obowiązujący |  |
+| [WDU20260001028](WDU20260001028/index.md) | Rozporządzenie Ministra Edukacji z dnia 22 lipca 2026 r. w sprawie ramowych | Rozporządzenie | obowiązujący |  |
+| [WDU20260001027](WDU20260001027/index.md) | Obwieszczenie Ministra Zdrowia z dnia 21 lipca 2026 r. w sprawie ogłoszenia | Obwieszczenie | obowiązujący |  |
+| [WDU20260001026](WDU20260001026/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 29 lipca 2026 r. zmien | Rozporządzenie | obowiązujący |  |
+| [WDU20260001025](WDU20260001025/index.md) | Obwieszczenie Przewodniczącego Krajowej Rady Radiofonii i Telewizji z dnia  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001022](WDU20260001022/index.md) | Obwieszczenie Ministra Zdrowia z dnia 22 lipca 2026 r. w sprawie ogłoszenia | Obwieszczenie | obowiązujący |  |
+| [WDU20260001021](WDU20260001021/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 29 lipca 2026 r. zmien | Rozporządzenie | obowiązujący |  |
+| [WDU20260001019](WDU20260001019/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 28 lipca 2026 r. zmien | Rozporządzenie | obowiązujący |  |
+| [WDU20260001017](WDU20260001017/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 25 lipca 2026 r. w s | Rozporządzenie | obowiązujący |  |
+| [WDU20260001015](WDU20260001015/index.md) | Umowa o Międzynarodowym Stowarzyszeniu Rozwoju, sporządzona w Waszyngtonie  | Umowa międzynarodowa | obowiązujący |  |
+| [WDU20260001014](WDU20260001014/index.md) | Obwieszczenie Ministra Zdrowia z dnia 21 lipca 2026 r. w sprawie ogłoszenia | Obwieszczenie | obowiązujący |  |
+| [WDU20260001012](WDU20260001012/index.md) | Rozporządzenie Ministra Edukacji z dnia 14 lipca 2026 r. w sprawie podstawy | Rozporządzenie | obowiązujący |  |
+| [WDU20260001011](WDU20260001011/index.md) | Rozporządzenie Rady Ministrów z dnia 28 lipca 2026 r. w sprawie ustanowieni | Rozporządzenie | obowiązujący |  |
+| [WDU20260001010](WDU20260001010/index.md) | Rozporządzenie Ministra Sprawiedliwości z dnia 17 lipca 2026 r. zmieniające | Rozporządzenie | obowiązujący |  |
+| [WDU20260001009](WDU20260001009/index.md) | Rozporządzenie Ministra Edukacji z dnia 22 czerwca 2026 r. zmieniające rozp | Rozporządzenie | obowiązujący |  |
+| [WDU20260001008](WDU20260001008/index.md) | Rozporządzenie Ministra Edukacji z dnia 23 lipca 2026 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
 | [WDU20260001006](WDU20260001006/index.md) | Ustawa z dnia 3 lipca 2026 r. o zmianie ustawy o imprezach turystycznych i  | Ustawa | obowiązujący |  |
 | [WDU20260001005](WDU20260001005/index.md) | Ustawa z dnia 3 lipca 2026 r. o zmianie ustawy o ochronie zwierząt | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20260001004](WDU20260001004/index.md) | Ustawa z dnia 3 lipca 2026 r. o zmianie ustawy o przeciwdziałaniu narkomani | Ustawa | obowiązujący |  |
 | [WDU20260001003](WDU20260001003/index.md) | Ustawa z dnia 3 lipca 2026 r. o systemach sztucznej inteligencji | Ustawa | obowiązujący |  |
+| [WDU20260001002](WDU20260001002/index.md) | Rozporządzenie Ministra Klimatu i Środowiska z dnia 14 lipca 2026 r. w spra | Rozporządzenie | obowiązujący |  |
+| [WDU20260001001](WDU20260001001/index.md) | Rozporządzenie Ministra Zdrowia z dnia 23 lipca 2026 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
+| [WDU20260001000](WDU20260001000/index.md) | Rozporządzenie Ministra Cyfryzacji z dnia 21 lipca 2026 r. w sprawie sposob | Rozporządzenie | obowiązujący |  |
+| [WDU20260000999](WDU20260000999/index.md) | Obwieszczenie Ministra Infrastruktury z dnia 13 lipca 2026 r. w sprawie ogł | Obwieszczenie | obowiązujący |  |
+| [WDU20260000998](WDU20260000998/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 20 lipca 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
+| [WDU20260000997](WDU20260000997/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 21 lipca 2026 r. zmieniając | Rozporządzenie | obowiązujący |  |
+| [WDU20260000995](WDU20260000995/index.md) | Umowa o Międzynarodowej Korporacji Finansowej, sporządzona w Waszyngtonie d | Umowa międzynarodowa | obowiązujący |  |
+| [WDU20260000994](WDU20260000994/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 16 lipca 2026 r. w spr | Rozporządzenie | obowiązujący |  |
+| [WDU20260000992](WDU20260000992/index.md) | Rozporządzenie Ministra Zdrowia z dnia 21 lipca 2026 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
+| [WDU20260000991](WDU20260000991/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 17 lipca 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
+| [WDU20260000990](WDU20260000990/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 13 lipca 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
 | [WDU20260000989](WDU20260000989/index.md) | Ustawa z dnia 29 maja 2026 r. o zmianie ustawy o pracowniczych planach kapi | Ustawa | obowiązujący |  |
 | [WDU20260000986](WDU20260000986/index.md) | Ustawa z dnia 11 czerwca 2026 r. o osobach starszych i koordynacji opieki d | Ustawa | obowiązujący |  |
 | [WDU20260000985](WDU20260000985/index.md) | Ustawa z dnia 29 maja 2026 r. o szczególnych rozwiązaniach w zakresie rozpo | Ustawa | obowiązujący |  |
+| [WDU20260000983](WDU20260000983/index.md) | Rozporządzenie Ministra Zdrowia z dnia 14 lipca 2026 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
 | [WDU20260000982](WDU20260000982/index.md) | Ustawa z dnia 29 maja 2026 r. o zmianie ustawy o drogach publicznych oraz n | Ustawa | obowiązujący |  |
 | [WDU20260000980](WDU20260000980/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 16 lipca 202 | Obwieszczenie | obowiązujący |  |
+| [WDU20260000979](WDU20260000979/index.md) | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z dnia 17 lipca 20 | Rozporządzenie | akt objęty tekstem jednolitym |  |
+| [WDU20260000978](WDU20260000978/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 17 lipca 2026 r. w sprawie ut | Rozporządzenie | obowiązujący |  |
+| [WDU20260000977](WDU20260000977/index.md) | Rozporządzenie Ministra Infrastruktury z dnia 17 lipca 2026 r. zmieniające  | Rozporządzenie | obowiązujący |  |
+| [WDU20260000976](WDU20260000976/index.md) | Rozporządzenie Ministra Zdrowia z dnia 14 lipca 2026 r. zmieniające rozporz | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20260000974](WDU20260000974/index.md) | Ustawa z dnia 11 czerwca 2026 r. o zmianie ustawy o pomocy społecznej | Ustawa | obowiązujący |  |
 | [WDU20260000972](WDU20260000972/index.md) | Ustawa z dnia 19 czerwca 2026 r. o zmianie ustawy o świadczeniach opieki zd | Ustawa | obowiązujący |  |
 | [WDU20260000971](WDU20260000971/index.md) | Ustawa z dnia 29 maja 2026 r. o szczególnych rozwiązaniach związanych z wyn | Ustawa | obowiązujący |  |
+| [WDU20260000968](WDU20260000968/index.md) | Umowa między Rządem Rzeczypospolitej Polskiej a Rządem Republiki Greckiej o | Umowa międzynarodowa | obowiązujący |  |
 | [WDU20260000967](WDU20260000967/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 16 lipca 202 | Obwieszczenie | obowiązujący |  |
+| [WDU20260000966](WDU20260000966/index.md) | Rozporządzenie Ministra Edukacji z dnia 17 lipca 2026 r. w sprawie sposobu  | Rozporządzenie | obowiązujący |  |
 | [WDU20260000965](WDU20260000965/index.md) | Ustawa z dnia 11 czerwca 2026 r. o zmianie ustawy o ubezpieczeniach upraw r | Ustawa | obowiązujący |  |
+| [WDU20260000964](WDU20260000964/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 15 lipca 2026 r. zmien | Rozporządzenie | obowiązujący |  |
+| [WDU20260000963](WDU20260000963/index.md) | Rozporządzenie Ministra Zdrowia z dnia 13 lipca 2026 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
+| [WDU20260000962](WDU20260000962/index.md) | Rozporządzenie Ministra Zdrowia z dnia 14 lipca 2026 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
+| [WDU20260000961](WDU20260000961/index.md) | Obwieszczenie Ministra Funduszy i Polityki Regionalnej z dnia 13 lipca 2026 | Obwieszczenie | obowiązujący |  |
+| [WDU20260000960](WDU20260000960/index.md) | Rozporządzenie Ministra Zdrowia z dnia 14 lipca 2026 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
+| [WDU20260000959](WDU20260000959/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 10 lipca 2026 r. w spra | Obwieszczenie | obowiązujący |  |
+| [WDU20260000958](WDU20260000958/index.md) | Rozporządzenie Ministra Edukacji z dnia 8 lipca 2026 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
+| [WDU20260000957](WDU20260000957/index.md) | Rozporządzenie Rady Ministrów z dnia 13 lipca 2026 r. w sprawie wykazu doku | Rozporządzenie | obowiązujący |  |
+| [WDU20260000956](WDU20260000956/index.md) | Rozporządzenie Ministra Edukacji z dnia 10 lipca 2026 r. zmieniające rozpor | Rozporządzenie | obowiązujący |  |
+| [WDU20260000955](WDU20260000955/index.md) | Rozporządzenie Ministra Obrony Narodowej z dnia 13 lipca 2026 r. zmieniając | Rozporządzenie | obowiązujący |  |
+| [WDU20260000954](WDU20260000954/index.md) | Obwieszczenie Ministra Funduszy i Polityki Regionalnej z dnia 2 lipca 2026  | Obwieszczenie | obowiązujący |  |
+| [WDU20260000953](WDU20260000953/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 9 lipca | Rozporządzenie | obowiązujący |  |
+| [WDU20260000951](WDU20260000951/index.md) | Umowa z dnia 10 września 2025 r. między Rządem Rzeczypospolitej Polskiej a  | Umowa międzynarodowa | obowiązujący |  |
+| [WDU20260000950](WDU20260000950/index.md) | Obwieszczenie Ministra Obrony Narodowej z dnia 8 lipca 2026 r. w sprawie og | Obwieszczenie | obowiązujący |  |
+| [WDU20260000949](WDU20260000949/index.md) | Rozporządzenie Ministra Zdrowia z dnia 12 lipca 2026 r. zmieniające rozporz | Rozporządzenie | akt objęty tekstem jednolitym |  |
+| [WDU20260000948](WDU20260000948/index.md) | Obwieszczenie Prezesa Rady Ministrów z dnia 13 lipca 2026 r. w sprawie ogło | Obwieszczenie | obowiązujący |  |
+| [WDU20260000947](WDU20260000947/index.md) | Rozporządzenie Ministra Edukacji z dnia 8 lipca 2026 r. zmieniające rozporz | Rozporządzenie | obowiązujący |  |
+| [WDU20260000946](WDU20260000946/index.md) | Rozporządzenie Rady Ministrów z dnia 13 lipca 2026 r. w sprawie szczegółowe | Rozporządzenie | obowiązujący |  |
+| [WDU20260000944](WDU20260000944/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 8 lipca 20 | Obwieszczenie | obowiązujący |  |
+| [WDU20260000943](WDU20260000943/index.md) | Rozporządzenie Ministra Zdrowia z dnia 2 lipca 2026 r. zmieniające rozporzą | Rozporządzenie | akt objęty tekstem jednolitym |  |
 | [WDU20260000942](WDU20260000942/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 8 lipca 2026 | Obwieszczenie | obowiązujący |  |
+| [WDU20260000940](WDU20260000940/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 9 lipca 2026 r. w sprawie apli | Rozporządzenie | obowiązujący |  |
+| [WDU20260000939](WDU20260000939/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 10 lipca 2026 r. w sprawie dan | Rozporządzenie | obowiązujący |  |
+| [WDU20260000938](WDU20260000938/index.md) | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dnia 8 lipca 2026 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000937](WDU20260000937/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 8 lipca 2026 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000936](WDU20260000936/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 8 lipca 2026 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000935](WDU20260000935/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 8 lipca 2026 | Obwieszczenie | obowiązujący |  |
+| [WDU20260000934](WDU20260000934/index.md) | Rozporządzenie Ministra Zdrowia z dnia 7 lipca 2026 r. zmieniające rozporzą | Rozporządzenie | akt objęty tekstem jednolitym |  |
+| [WDU20260000933](WDU20260000933/index.md) | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 8 lipca 2 | Rozporządzenie | obowiązujący |  |
+| [WDU20260000932](WDU20260000932/index.md) | Rozporządzenie Rady Ministrów z dnia 10 lipca 2026 r. zmieniające rozporząd | Rozporządzenie | obowiązujący |  |
+| [WDU20260000931](WDU20260000931/index.md) | Rozporządzenie Prezydenta Rzeczypospolitej Polskiej z dnia 6 lipca 2026 r.  | Rozporządzenie | obowiązujący |  |
+| [WDU20260000930](WDU20260000930/index.md) | Obwieszczenie Ministra Spraw Zagranicznych z dnia 3 lipca 2026 r. w sprawie | Obwieszczenie | obowiązujący |  |
+| [WDU20260000929](WDU20260000929/index.md) | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z dnia 8 lipca 20 | Obwieszczenie | obowiązujący |  |
+| [WDU20260000928](WDU20260000928/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 3 lipca 2026 r. zmieni | Rozporządzenie | obowiązujący |  |
+| [WDU20260000927](WDU20260000927/index.md) | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej z dnia 9 lipca | Rozporządzenie | obowiązujący |  |
+| [WDU20260000926](WDU20260000926/index.md) | Rozporządzenie Rady Ministrów z dnia 6 lipca 2026 r. w sprawie szczegółowyc | Rozporządzenie | obowiązujący |  |
 | [WDU20260000925](WDU20260000925/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 3 lipca 2026 | Obwieszczenie | obowiązujący |  |
+| [WDU20260000924](WDU20260000924/index.md) | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 8 lipca 2026 r. zmie | Rozporządzenie | obowiązujący |  |
+| [WDU20260000923](WDU20260000923/index.md) | Rozporządzenie Rady Ministrów z dnia 6 lipca 2026 r. zmieniające rozporządz | Rozporządzenie | obowiązujący |  |
+| [WDU20260000922](WDU20260000922/index.md) | Rozporządzenie Prezesa Rady Ministrów z dnia 7 lipca 2026 r. w sprawie legi | Rozporządzenie | obowiązujący |  |
 | [WDU20260000920](WDU20260000920/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 3 lipca 2026 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000919](WDU20260000919/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 3 lipca 2026 | Obwieszczenie | obowiązujący |  |
+| [WDU20260000917](WDU20260000917/index.md) | Obwieszczenie Ministra Finansów i Gospodarki z dnia 26 czerwca 2026 r. w sp | Obwieszczenie | obowiązujący |  |
+| [WDU20260000916](WDU20260000916/index.md) | Obwieszczenie Ministra Funduszy i Polityki Regionalnej z dnia 2 lipca 2026  | Obwieszczenie | obowiązujący |  |
+| [WDU20260000915](WDU20260000915/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 30 czerwca 2026 r. zmi | Rozporządzenie | obowiązujący |  |
 | [WDU20260000914](WDU20260000914/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 3 lipca 2026 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000912](WDU20260000912/index.md) | Ustawa z dnia 11 czerwca 2026 r. o związku metropolitalnym w województwie p | Ustawa | obowiązujący |  |
 | [WDU20260000911](WDU20260000911/index.md) | Rozporządzenie Ministra Zdrowia z dnia 1 lipca 2026 r. zmieniające rozporzą | Rozporządzenie | obowiązujący |  |
@@ -19329,4 +19820,4 @@ Akty prawne z dziedziny: **Inne**.
 | [WDU19310380294](WDU19310380294/index.md) | Ustawa z dnia 17 marca 1931 r. w sprawie przystąpienia Polski do traktatu,  | Ustawa | obowiązujący |  |
 | [WDU19200310178](WDU19200310178/index.md) | Ustawa z dnia 24 marca 1920 r. o nabywaniu nieruchomości przez cudzoziemców | Ustawa | akt posiada tekst jednolity | [tak](WDU19200310178/orzecznictwo.md) |
 
-*19322 aktów • [← Powrót do spisu głównego](../README.md)*
+*19813 aktów • [← Powrót do spisu głównego](../README.md)*

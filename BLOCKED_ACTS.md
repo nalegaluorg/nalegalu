@@ -2,7 +2,7 @@
 
 Obowiązujące akty prawne, które nie zostały opublikowane z powodu problemów z jakością ekstrakcji tekstu z PDF. Pracujemy nad ich naprawą.
 
-**Łącznie:** 6440 aktów
+**Łącznie:** 5943 aktów
 
 | Adres | Tytuł | Problem |
 |-------|-------|---------|
@@ -5763,16 +5763,16 @@ Obowiązujące akty prawne, które nie zostały opublikowane z powodu problemów
 | WDU20210001778 | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z… | excessive repetition — '....................................… |
 | WDU20210001795 | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z… | character-spaced text — 1 line(s) with >30% single-letter wo… |
 | WDU20210001921 | Obwieszczenie Ministra Infrastruktury z dnia 16 września 202… | character-spaced text — 4 line(s) with >30% single-letter wo… |
-| WDU20210002024 | Rozporządzenie Ministra Finansów, Funduszy i Polityki Region… | No extracted text at <local>/extract… |
-| WDU20210002026 | Rozporządzenie Ministra Infrastruktury z dnia 22 październik… | No extracted text at <local>/extract… |
-| WDU20210002028 | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z… | No extracted text at <local>/extract… |
-| WDU20210002030 | Rozporządzenie Rady Ministrów z dnia 28 października 2021 r.… | No extracted text at <local>/extract… |
-| WDU20210002032 | Rozporządzenie Ministra Sprawiedliwości z dnia 13 październi… | No extracted text at <local>/extract… |
-| WDU20210002033 | Rozporządzenie Prezesa Rady Ministrów z dnia 5 listopada 202… | No extracted text at <local>/extract… |
-| WDU20210002035 | Rozporządzenie Ministra Klimatu i Środowiska z dnia 19 paźdz… | No extracted text at <local>/extract… |
-| WDU20210002038 | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z… | No extracted text at <local>/extract… |
-| WDU20210002040 | Rozporządzenie Ministra Finansów z dnia 29 października 2021… | No extracted text at <local>/extract… |
-| WDU20210002042 | Rozporządzenie Ministra Finansów, Funduszy i Polityki Region… | No extracted text at <local>/extract… |
+| WDU20210002024 | Rozporządzenie Ministra Finansów, Funduszy i Polityki Region… | No extracted text at <local>/extracted/DU_2021_2024.txt. Run… |
+| WDU20210002026 | Rozporządzenie Ministra Infrastruktury z dnia 22 październik… | No extracted text at <local>/extracted/DU_2021_2026.txt. Run… |
+| WDU20210002028 | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z… | No extracted text at <local>/extracted/DU_2021_2028.txt. Run… |
+| WDU20210002030 | Rozporządzenie Rady Ministrów z dnia 28 października 2021 r.… | No extracted text at <local>/extracted/DU_2021_2030.txt. Run… |
+| WDU20210002032 | Rozporządzenie Ministra Sprawiedliwości z dnia 13 październi… | No extracted text at <local>/extracted/DU_2021_2032.txt. Run… |
+| WDU20210002033 | Rozporządzenie Prezesa Rady Ministrów z dnia 5 listopada 202… | No extracted text at <local>/extracted/DU_2021_2033.txt. Run… |
+| WDU20210002035 | Rozporządzenie Ministra Klimatu i Środowiska z dnia 19 paźdz… | No extracted text at <local>/extracted/DU_2021_2035.txt. Run… |
+| WDU20210002038 | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z… | No extracted text at <local>/extracted/DU_2021_2038.txt. Run… |
+| WDU20210002040 | Rozporządzenie Ministra Finansów z dnia 29 października 2021… | No extracted text at <local>/extracted/DU_2021_2040.txt. Run… |
+| WDU20210002042 | Rozporządzenie Ministra Finansów, Funduszy i Polityki Region… | No extracted text at <local>/extracted/DU_2021_2042.txt. Run… |
 | WDU20210002088 | Rozporządzenie Ministra Rodziny i Polityki Społecznej z dnia… | character-spaced text — 1 line(s) with >30% single-letter wo… |
 | WDU20210002150 | Obwieszczenie Ministra Infrastruktury z dnia 28 października… | character-spaced text — 1 line(s) with >30% single-letter wo… |
 | WDU20210002436 | Rozporządzenie Ministra Finansów z dnia 17 grudnia 2021 r. w… | character-spaced text — 5 line(s) with >30% single-letter wo… |
@@ -5908,541 +5908,44 @@ Obowiązujące akty prawne, które nie zostały opublikowane z powodu problemów
 | WDU20260000851 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dn… | rendered round-trip failed: AST=113 rendered=113 dup_rendere… |
 | WDU20260000872 | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z… | excessive repetition — '....................................… |
 | WDU20260000881 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dn… | rendered round-trip failed: AST=299 rendered=299 dup_rendere… |
-| WDU20260000915 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 30 czer… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000916 | Obwieszczenie Ministra Funduszy i Polityki Regionalnej z dni… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000917 | Obwieszczenie Ministra Finansów i Gospodarki z dnia 26 czerw… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000918 | Rozporządzenie Ministra Infrastruktury z dnia 24 czerwca 202… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000922 | Rozporządzenie Prezesa Rady Ministrów z dnia 7 lipca 2026 r.… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000923 | Rozporządzenie Rady Ministrów z dnia 6 lipca 2026 r. zmienia… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000924 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 8 lip… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000926 | Rozporządzenie Rady Ministrów z dnia 6 lipca 2026 r. w spraw… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000927 | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000928 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 3 lipca… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000929 | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000930 | Obwieszczenie Ministra Spraw Zagranicznych z dnia 3 lipca 20… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000931 | Rozporządzenie Prezydenta Rzeczypospolitej Polskiej z dnia 6… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000932 | Rozporządzenie Rady Ministrów z dnia 10 lipca 2026 r. zmieni… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000933 | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000934 | Rozporządzenie Ministra Zdrowia z dnia 7 lipca 2026 r. zmien… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000938 | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dn… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000939 | Rozporządzenie Prezesa Rady Ministrów z dnia 10 lipca 2026 r… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000940 | Rozporządzenie Prezesa Rady Ministrów z dnia 9 lipca 2026 r.… | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000918 | Rozporządzenie Ministra Infrastruktury z dnia 24 czerwca 202… | character-spaced text — 2 line(s) with >30% single-letter wo… |
 | WDU20260000941 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dn… | rendered round-trip failed: AST=37 rendered=37 dup_rendered=… |
-| WDU20260000943 | Rozporządzenie Ministra Zdrowia z dnia 2 lipca 2026 r. zmien… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000944 | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000946 | Rozporządzenie Rady Ministrów z dnia 13 lipca 2026 r. w spra… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000947 | Rozporządzenie Ministra Edukacji z dnia 8 lipca 2026 r. zmie… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000948 | Obwieszczenie Prezesa Rady Ministrów z dnia 13 lipca 2026 r.… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000949 | Rozporządzenie Ministra Zdrowia z dnia 12 lipca 2026 r. zmie… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000950 | Obwieszczenie Ministra Obrony Narodowej z dnia 8 lipca 2026 … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000951 | Umowa z dnia 10 września 2025 r. między Rządem Rzeczypospoli… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000953 | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000954 | Obwieszczenie Ministra Funduszy i Polityki Regionalnej z dni… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000955 | Rozporządzenie Ministra Obrony Narodowej z dnia 13 lipca 202… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000956 | Rozporządzenie Ministra Edukacji z dnia 10 lipca 2026 r. zmi… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000957 | Rozporządzenie Rady Ministrów z dnia 13 lipca 2026 r. w spra… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000958 | Rozporządzenie Ministra Edukacji z dnia 8 lipca 2026 r. zmie… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000959 | Obwieszczenie Ministra Finansów i Gospodarki z dnia 10 lipca… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000960 | Rozporządzenie Ministra Zdrowia z dnia 14 lipca 2026 r. zmie… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000961 | Obwieszczenie Ministra Funduszy i Polityki Regionalnej z dni… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000962 | Rozporządzenie Ministra Zdrowia z dnia 14 lipca 2026 r. zmie… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000963 | Rozporządzenie Ministra Zdrowia z dnia 13 lipca 2026 r. zmie… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000964 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 15 lipc… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000966 | Rozporządzenie Ministra Edukacji z dnia 17 lipca 2026 r. w s… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000968 | Umowa między Rządem Rzeczypospolitej Polskiej a Rządem Repub… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000976 | Rozporządzenie Ministra Zdrowia z dnia 14 lipca 2026 r. zmie… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000977 | Rozporządzenie Ministra Infrastruktury z dnia 17 lipca 2026 … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000978 | Rozporządzenie Ministra Infrastruktury z dnia 17 lipca 2026 … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000979 | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z d… | scan only or no digital PDF; types=['I', 'O'] |
 | WDU20260000981 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dn… | rendered round-trip failed: AST=59 rendered=59 dup_rendered=… |
-| WDU20260000983 | Rozporządzenie Ministra Zdrowia z dnia 14 lipca 2026 r. zmie… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000987 | Rozporządzenie Rady Ministrów z dnia 17 lipca 2026 r. w spra… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000990 | Rozporządzenie Ministra Infrastruktury z dnia 13 lipca 2026 … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000991 | Rozporządzenie Ministra Infrastruktury z dnia 17 lipca 2026 … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000992 | Rozporządzenie Ministra Zdrowia z dnia 21 lipca 2026 r. zmie… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000994 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 16 lipc… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000995 | Umowa o Międzynarodowej Korporacji Finansowej, sporządzona w… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000997 | Rozporządzenie Ministra Obrony Narodowej z dnia 21 lipca 202… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000998 | Rozporządzenie Ministra Infrastruktury z dnia 20 lipca 2026 … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260000999 | Obwieszczenie Ministra Infrastruktury z dnia 13 lipca 2026 r… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001000 | Rozporządzenie Ministra Cyfryzacji z dnia 21 lipca 2026 r. w… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001001 | Rozporządzenie Ministra Zdrowia z dnia 23 lipca 2026 r. zmie… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001002 | Rozporządzenie Ministra Klimatu i Środowiska z dnia 14 lipca… | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000987 | Rozporządzenie Rady Ministrów z dnia 17 lipca 2026 r. w spra… | character-spaced text — 1 line(s) with >30% single-letter wo… |
 | WDU20260001007 | Ustawa z dnia 3 lipca 2026 r. o zmianie ustawy o Krajowej Si… | rendered round-trip failed: AST=14 rendered=14 dup_rendered=… |
-| WDU20260001008 | Rozporządzenie Ministra Edukacji z dnia 23 lipca 2026 r. zmi… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001009 | Rozporządzenie Ministra Edukacji z dnia 22 czerwca 2026 r. z… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001010 | Rozporządzenie Ministra Sprawiedliwości z dnia 17 lipca 2026… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001011 | Rozporządzenie Rady Ministrów z dnia 28 lipca 2026 r. w spra… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001012 | Rozporządzenie Ministra Edukacji z dnia 14 lipca 2026 r. w s… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001014 | Obwieszczenie Ministra Zdrowia z dnia 21 lipca 2026 r. w spr… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001015 | Umowa o Międzynarodowym Stowarzyszeniu Rozwoju, sporządzona … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001017 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 25 li… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001019 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 28 lipc… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001021 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 29 lipc… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001022 | Obwieszczenie Ministra Zdrowia z dnia 22 lipca 2026 r. w spr… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001025 | Obwieszczenie Przewodniczącego Krajowej Rady Radiofonii i Te… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001026 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 29 lipc… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001027 | Obwieszczenie Ministra Zdrowia z dnia 21 lipca 2026 r. w spr… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001028 | Rozporządzenie Ministra Edukacji z dnia 22 lipca 2026 r. w s… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001029 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 27 lipc… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001030 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 27 li… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001031 | Obwieszczenie Przewodniczącego Krajowej Rady Radiofonii i Te… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001032 | Obwieszczenie Ministra Rodziny, Pracy i Polityki Społecznej … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001035 | Rozporządzenie Ministra Spraw Zagranicznych z dnia 27 lipca … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001037 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 24 lipc… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001038 | Obwieszczenie Ministra Cyfryzacji z dnia 24 lipca 2026 r. w … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001039 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 29 lipc… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001041 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 29 li… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001042 | Rozporządzenie Rady Ministrów z dnia 29 lipca 2026 r. zmieni… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001043 | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 25 cze… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001044 | Obwieszczenie Przewodniczącego Krajowej Rady Radiofonii i Te… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001045 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 24 lipc… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001047 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 31 li… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001048 | Rozporządzenie Ministra Edukacji z dnia 30 lipca 2026 r. zmi… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001050 | Obwieszczenie Ministra Zdrowia z dnia 28 lipca 2026 r. w spr… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001051 | Umowa o Międzynarodowym Banku Odbudowy i Rozwoju, sporządzon… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001054 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 24 lipc… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001055 | Obwieszczenie Ministra Rodziny, Pracy i Polityki Społecznej … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001057 | Rozporządzenie Prezesa Rady Ministrów z dnia 3 sierpnia 2026… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001058 | Rozporządzenie Rady Ministrów z dnia 4 sierpnia 2026 r. w sp… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001059 | Obwieszczenie Ministra Zdrowia z dnia 30 lipca 2026 r. w spr… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001060 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 31 li… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001062 | Rozporządzenie Ministra Cyfryzacji z dnia 29 lipca 2026 r. w… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001064 | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001067 | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001068 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 28 lipc… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001069 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 4 sierp… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001071 | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001072 | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001075 | Obwieszczenie Ministra Spraw Zagranicznych z dnia 5 sierpnia… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001076 | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 28 lip… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001078 | Rozporządzenie Ministra Sprawiedliwości z dnia 3 sierpnia 20… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001080 | Rozporządzenie Prezesa Rady Ministrów z dnia 7 sierpnia 2026… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001081 | Rozporządzenie Prezesa Rady Ministrów z dnia 3 sierpnia 2026… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001082 | Rozporządzenie Ministra Sprawiedliwości z dnia 6 sierpnia 20… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001083 | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dn… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001084 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 7 sie… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001085 | Rozporządzenie Ministra Spraw Zagranicznych z dnia 10 sierpn… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001086 | Rozporządzenie Ministra Spraw Zagranicznych z dnia 10 sierpn… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001087 | Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001088 | Obwieszczenie Ministra Sprawiedliwości z dnia 3 sierpnia 202… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001089 | Rozporządzenie Prezesa Rady Ministrów z dnia 3 lipca 2026 r.… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001090 | Rozporządzenie Ministra Edukacji z dnia 10 sierpnia 2026 r. … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001091 | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 4 sier… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001093 | Rozporządzenie Ministra Klimatu i Środowiska z dnia 8 sierpn… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001094 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 6 sierp… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001095 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 13 sier… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001096 | Obwieszczenie Ministra Zdrowia z dnia 6 sierpnia 2026 r. w s… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001101 | Obwieszczenie Przewodniczącego Krajowej Rady Radiofonii i Te… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001103 | Obwieszczenie Ministra Zdrowia z dnia 10 sierpnia 2026 r. w … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001104 | Obwieszczenie Przewodniczącego Krajowej Rady Radiofonii i Te… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001105 | Obwieszczenie Przewodniczącego Krajowej Rady Radiofonii i Te… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001107 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 31 lipc… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001108 | Obwieszczenie Ministra Obrony Narodowej z dnia 10 sierpnia 2… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001109 | Rozporządzenie Ministra Sprawiedliwości z dnia 13 sierpnia 2… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001110 | Rozporządzenie Ministra Infrastruktury z dnia 17 sierpnia 20… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001111 | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001112 | Obwieszczenie Prezesa Rady Ministrów z dnia 19 sierpnia 2026… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001113 | Rozporządzenie Ministra Zdrowia z dnia 19 sierpnia 2026 r. z… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001114 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 18 sier… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001115 | Rozporządzenie Ministra Zdrowia z dnia 19 sierpnia 2026 r. z… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001116 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 8 sierp… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001117 | Obwieszczenie Prezesa Rady Ministrów z dnia 19 sierpnia 2026… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001118 | Rozporządzenie Ministra Infrastruktury z dnia 19 sierpnia 20… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001120 | Obwieszczenie Ministra Sprawiedliwości z dnia 13 sierpnia 20… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001121 | Rozporządzenie Ministra Obrony Narodowej z dnia 18 sierpnia … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001122 | Rozporządzenie Ministra Edukacji z dnia 20 sierpnia 2026 r. … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001124 | Rozporządzenie Przewodniczącego Komitetu do spraw Pożytku Pu… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001125 | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z d… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001126 | Rozporządzenie Ministra Edukacji z dnia 19 sierpnia 2026 r. … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001127 | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z d… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001128 | Rozporządzenie Ministra Infrastruktury z dnia 20 sierpnia 20… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001130 | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z d… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001131 | Rozporządzenie Przewodniczącego Komitetu do spraw Pożytku Pu… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001132 | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001133 | Rozporządzenie Ministra Obrony Narodowej z dnia 24 sierpnia … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001134 | Obwieszczenie Ministra Finansów i Gospodarki z dnia 13 sierp… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001135 | Rozporządzenie Ministra Zdrowia z dnia 26 sierpnia 2026 r. w… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001137 | Rozporządzenie Ministra Zdrowia z dnia 25 sierpnia 2026 r. z… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001138 | Rozporządzenie Ministra Obrony Narodowej z dnia 25 sierpnia … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001139 | Rozporządzenie Ministra Edukacji z dnia 25 sierpnia 2026 r. … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001140 | Obwieszczenie Ministra Zdrowia z dnia 18 sierpnia 2026 r. w … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001141 | Obwieszczenie Ministra Obrony Narodowej z dnia 24 sierpnia 2… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001142 | Rozporządzenie Ministra Obrony Narodowej z dnia 25 sierpnia … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001143 | Rozporządzenie Ministra Zdrowia z dnia 26 sierpnia 2026 r. z… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001144 | Obwieszczenie Ministra Sprawiedliwości z dnia 7 sierpnia 202… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001145 | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z d… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001146 | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z d… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001148 | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001149 | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z d… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001150 | Rozporządzenie Ministra Sportu i Turystyki z dnia 19 sierpni… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001151 | Rozporządzenie Ministra Edukacji z dnia 28 sierpnia 2026 r. … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001152 | Obwieszczenie Ministra Finansów i Gospodarki z dnia 23 sierp… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001153 | Rozporządzenie Rady Ministrów z dnia 28 sierpnia 2026 r. zmi… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001158 | Obwieszczenie Ministra Finansów i Gospodarki z dnia 31 lipca… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001160 | Rozporządzenie Ministra Sprawiedliwości z dnia 28 sierpnia 2… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001162 | Rozporządzenie Ministra Infrastruktury z dnia 29 sierpnia 20… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001164 | Obwieszczenie Ministra Spraw Zagranicznych z dnia 21 sierpni… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001165 | Poprawki do Załącznika VI do Międzynarodowej konwencji o zap… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001168 | Obwieszczenie Ministra Finansów i Gospodarki z dnia 23 sierp… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001169 | Rozporządzenie Ministra Obrony Narodowej z dnia 31 sierpnia … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001170 | Obwieszczenie Ministra Zdrowia z dnia 26 sierpnia 2026 r. w … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001171 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 26 si… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001172 | Rozporządzenie Ministra Obrony Narodowej z dnia 1 września 2… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001173 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 3 wrz… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001174 | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001175 | Rozporządzenie Ministra Cyfryzacji z dnia 4 września 2026 r.… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001176 | Umowa o Międzynarodowym Funduszu Walutowym, sporządzona w Br… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001178 | Obwieszczenie Ministra Obrony Narodowej z dnia 18 sierpnia 2… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001179 | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001180 | Rozporządzenie Rady Ministrów z dnia 3 września 2026 r. w sp… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001181 | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001182 | Rozporządzenie Ministra Energii z dnia 3 września 2026 r. w … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001183 | Rozporządzenie Rady Ministrów z dnia 3 września 2026 r. zmie… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001184 | Rozporządzenie Ministra Infrastruktury z dnia 1 września 202… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001185 | Rozporządzenie Rady Ministrów z dnia 2 września 2026 r. zmie… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001186 | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 12 sie… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001187 | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z d… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001188 | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001189 | Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001191 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 7 wrześ… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001192 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 7 wrześ… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001193 | Obwieszczenie Ministra Sprawiedliwości z dnia 4 września 202… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001197 | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001198 | Rozporządzenie Krajowej Rady Radiofonii i Telewizji z dnia 2… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001200 | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001201 | Obwieszczenie Przewodniczącego Krajowej Rady Radiofonii i Te… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001202 | Obwieszczenie Ministra Sprawiedliwości z dnia 7 lipca 2026 r… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001203 | Rozporządzenie Ministra Sprawiedliwości z dnia 4 września 20… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001204 | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dn… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001205 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 7 wrześ… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001207 | Obwieszczenie Ministra Nauki i Szkolnictwa Wyższego z dnia 2… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001209 | Obwieszczenie Ministra Sprawiedliwości z dnia 8 września 202… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001211 | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001212 | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej… | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001035 | Rozporządzenie Ministra Spraw Zagranicznych z dnia 27 lipca … | character-spaced text — 1 line(s) with >30% single-letter wo… |
+| WDU20260001043 | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 25 cze… | character-spaced text — 2 line(s) with >30% single-letter wo… |
+| WDU20260001107 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 31 lipc… | excessive repetition — '4 Obowiązek | Warunek Obligatoryjny.… |
+| WDU20260001178 | Obwieszczenie Ministra Obrony Narodowej z dnia 18 sierpnia 2… | excessive repetition — '....................................… |
+| WDU20260001197 | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z … | excessive repetition — '....................................… |
 | WDU20260001214 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dn… | rendered round-trip failed: AST=65 rendered=65 dup_rendered=… |
-| WDU20260001216 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 7 wrześ… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001218 | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001219 | Rozporządzenie Ministra Funduszy i Polityki Regionalnej z dn… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001220 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 11 wrze… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001221 | Rozporządzenie Ministra Cyfryzacji z dnia 8 września 2026 r.… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001222 | Obwieszczenie Ministra Finansów i Gospodarki z dnia 10 wrześ… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001223 | Obwieszczenie Ministra Finansów i Gospodarki z dnia 10 wrześ… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001224 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 10 wrze… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001225 | Rozporządzenie Ministra Infrastruktury z dnia 17 września 20… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001227 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 15 wrze… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001228 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 18 wrze… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001229 | Rozporządzenie Ministra Obrony Narodowej z dnia 10 września … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001230 | Rozporządzenie Ministra Obrony Narodowej z dnia 10 września … | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001224 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 10 wrze… | character-spaced text — 7 line(s) with >30% single-letter wo… |
 | WDU20260001232 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dn… | rendered round-trip failed: AST=52 rendered=52 dup_rendered=… |
-| WDU20260001233 | Rozporządzenie Ministra Zdrowia z dnia 17 września 2026 r. w… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001235 | Rozporządzenie Rady Ministrów z dnia 17 września 2026 r. w s… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001236 | Obwieszczenie Ministra Klimatu i Środowiska z dnia 2 wrześni… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001237 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 18 wrze… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001238 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 10 wrze… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001239 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 18 wrze… | scan only or no digital PDF; types=['I', 'O'] |
 | WDU20260001241 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dn… | rendered round-trip failed: AST=133 rendered=133 dup_rendere… |
 | WDU20260001245 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dn… | rendered round-trip failed: AST=492 rendered=492 empty_artic… |
-| WDU20260001246 | Rozporządzenie Ministra Zdrowia z dnia 21 września 2026 r. w… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001247 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 21 wrze… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001248 | Rozporządzenie Ministra Nauki i Szkolnictwa Wyższego z dnia … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001249 | Rozporządzenie Ministra Obrony Narodowej z dnia 22 września … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001250 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 21 wrze… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001251 | Obwieszczenie Ministra Finansów i Gospodarki z dnia 11 wrześ… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001254 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 23 wrze… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001256 | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001257 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 24 wrze… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001259 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 23 wrze… | scan only or no digital PDF; types=['I', 'O'] |
 | WDU20260001261 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dn… | rendered round-trip failed: AST=599 rendered=599 dup_rendere… |
-| WDU20260001262 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 25 wrze… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001264 | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001265 | Rozporządzenie Ministra Cyfryzacji z dnia 16 września 2026 r… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001266 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 23 wrze… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001267 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 23 wrze… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001268 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 23 wrze… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001269 | Rozporządzenie Ministra Obrony Narodowej z dnia 23 września … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001271 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 23 wrze… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001272 | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001275 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 24 wrze… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001276 | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001278 | Rozporządzenie Rady Ministrów z dnia 29 września 2026 r. w s… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001280 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 27 wrze… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001283 | Obwieszczenie Ministra Obrony Narodowej z dnia 23 września 2… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001284 | Rozporządzenie Ministra Energii z dnia 24 września 2026 r. w… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001285 | Rozporządzenie Ministra Energii oraz Ministra Klimatu i Środ… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001286 | Rozporządzenie Ministra Zdrowia z dnia 29 września 2026 r. w… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001288 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 2 paźdz… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001289 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 2 paźdz… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001291 | Rozporządzenie Prezydenta Rzeczypospolitej Polskiej z dnia 1… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001292 | Rozporządzenie Ministra Klimatu i Środowiska z dnia 17 wrześ… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001294 | Rozporządzenie Ministra Zdrowia z dnia 23 września 2026 r. z… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001295 | Rozporządzenie Ministra Cyfryzacji z dnia 24 września 2026 r… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001297 | Obwieszczenie Prezesa Rady Ministrów z dnia 24 września 2026… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001298 | Obwieszczenie Ministra Spraw Zagranicznych z dnia 15 wrześni… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001300 | Obwieszczenie Ministra Obrony Narodowej z dnia 25 września 2… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001301 | Obwieszczenie Ministra Spraw Zagranicznych z dnia 30 wrześni… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001309 | Rozporządzenie Rady Ministrów z dnia 2 października 2026 r. … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001310 | Obwieszczenie Ministra Zdrowia z dnia 16 września 2026 r. w … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001312 | Rozporządzenie Ministra Zdrowia z dnia 2 października 2026 r… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001314 | Rozporządzenie Ministra Klimatu i Środowiska z dnia 1 paździ… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001316 | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001317 | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001318 | Porozumienie wykonawcze między Rządem Rzeczypospolitej Polsk… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001320 | Rozporządzenie Ministra Klimatu i Środowiska z dnia 8 paździ… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001321 | Obwieszczenie Prezesa Rady Ministrów z dnia 24 września 2026… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001322 | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 22 wrz… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001323 | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z d… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001325 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 12 paźd… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001327 | Rozporządzenie Rady Ministrów z dnia 13 października 2026 r.… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001329 | Rozporządzenie Prezesa Rady Ministrów z dnia 6 października … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001330 | Rozporządzenie Ministra Zdrowia z dnia 8 października 2026 r… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001331 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 12 paźd… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001332 | Rozporządzenie Ministra Obrony Narodowej z dnia 8 październi… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001333 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 12 paźd… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001339 | Rozporządzenie Ministra Infrastruktury z dnia 13 październik… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001340 | Ustawa z dnia 4 września 2026 r. o zmianie ustawy o związkac… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001341 | Rozporządzenie Ministra Infrastruktury z dnia 29 września 20… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001344 | Traktat o wzajemnych stosunkach i współpracy w Azji Południo… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001346 | Obwieszczenie Ministra Nauki i Szkolnictwa Wyższego z dnia 2… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001350 | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001351 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 14 paźd… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001352 | Obwieszczenie Ministra Infrastruktury z dnia 22 września 202… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001355 | Rozporządzenie Ministra Infrastruktury z dnia 7 października… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001356 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 12 pa… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001357 | Rozporządzenie Ministra Cyfryzacji z dnia 9 października 202… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001361 | Rozporządzenie Ministra Zdrowia z dnia 16 października 2026 … | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001320 | Rozporządzenie Ministra Klimatu i Środowiska z dnia 8 paździ… | excessive repetition — '....................................… |
+| WDU20260001350 | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z… | character-spaced text — 1 line(s) with >30% single-letter wo… |
 | WDU20260001362 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dn… | rendered round-trip failed: AST=517 rendered=517 dup_rendere… |
-| WDU20260001364 | Obwieszczenie Ministra Zdrowia z dnia 2 października 2026 r.… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001365 | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001367 | Obwieszczenie Ministra Spraw Zagranicznych z dnia 7 paździer… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001368 | Umowa między Rządem Rzeczypospolitej Polskiej a Gabinetem Mi… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001370 | Rozporządzenie Ministra Sprawiedliwości z dnia 13 październi… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001373 | Rozporządzenie Ministra Sprawiedliwości z dnia 14 październi… | scan only or no digital PDF; types=['I', 'O'] |
 | WDU20260001374 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dn… | rendered round-trip failed: AST=47 rendered=47 dup_rendered=… |
-| WDU20260001375 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 paźd… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001376 | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dn… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001381 | Rozporządzenie Ministra Cyfryzacji z dnia 2 października 202… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001383 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 21 paźd… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001384 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 21 paźd… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001387 | Obwieszczenie Ministra Infrastruktury z dnia 9 października … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001388 | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dn… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001390 | Obwieszczenie Ministra Zdrowia z dnia 15 października 2026 r… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001391 | Obwieszczenie Ministra Zdrowia z dnia 4 września 2026 r. w s… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001392 | Rozporządzenie Rady Ministrów z dnia 19 października 2026 r.… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001393 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 13 paźd… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001394 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 12 paźd… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001397 | Obwieszczenie Ministra Obrony Narodowej z dnia 8 październik… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001402 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 22 pa… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001403 | Rozporządzenie Ministra Zdrowia z dnia 22 października 2026 … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001405 | Obwieszczenie Ministra Finansów i Gospodarki z dnia 21 paźdz… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001406 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 21 paźd… | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001383 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 21 paźd… | character-spaced text — 8 line(s) with >30% single-letter wo… |
+| WDU20260001391 | Obwieszczenie Ministra Zdrowia z dnia 4 września 2026 r. w s… | excessive repetition — '…………………………………………………………………………………………..… |
+| WDU20260001393 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 13 paźd… | character-spaced text — 1 line(s) with >30% single-letter wo… |
 | WDU20260001407 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dn… | rendered round-trip failed: AST=512 rendered=512 dup_rendere… |
-| WDU20260001408 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 21 paźd… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001409 | Rozporządzenie Ministra Zdrowia z dnia 16 października 2026 … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001410 | Rozporządzenie Ministra Sprawiedliwości z dnia 16 październi… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001411 | Rozporządzenie Ministra Cyfryzacji z dnia 22 października 20… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001412 | Rozporządzenie Ministra Zdrowia z dnia 16 października 2026 … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001413 | Obwieszczenie Ministra Zdrowia z dnia 15 października 2026 r… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001414 | Rozporządzenie Ministra Klimatu i Środowiska z dnia 26 paźdz… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001416 | Obwieszczenie Ministra Finansów i Gospodarki z dnia 21 paźdz… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001417 | Rozporządzenie Prezesa Rady Ministrów z dnia 26 października… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001418 | Rozporządzenie Ministra Energii z dnia 20 października 2026 … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001419 | Obwieszczenie Ministra Zdrowia z dnia 21 września 2026 r. w … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001420 | Rozporządzenie Ministra Infrastruktury z dnia 1 października… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001424 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 26 paźd… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001425 | Obwieszczenie Ministra Sprawiedliwości z dnia 15 październik… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001427 | Obwieszczenie Ministra Edukacji z dnia 19 października 2026 … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001428 | Obwieszczenie Ministra Zdrowia z dnia 15 września 2026 r. w … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001430 | Rozporządzenie Rady Ministrów z dnia 27 października 2026 r.… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001431 | Rozporządzenie Ministra Zdrowia z dnia 27 października 2026 … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001434 | Rozporządzenie Ministra Zdrowia z dnia 26 października 2026 … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001437 | Rozporządzenie Rady Ministrów z dnia 23 października 2026 r.… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001438 | Obwieszczenie Ministra Zdrowia z dnia 15 października 2026 r… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001443 | Rozporządzenie Ministra Klimatu i Środowiska z dnia 28 paźdz… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001444 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 29 paźd… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001445 | Obwieszczenie Ministra Edukacji z dnia 22 października 2026 … | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001419 | Obwieszczenie Ministra Zdrowia z dnia 21 września 2026 r. w … | character-spaced text — 1 line(s) with >30% single-letter wo… |
 | WDU20260001447 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dn… | rendered round-trip failed: AST=412 rendered=412 dup_rendere… |
-| WDU20260001448 | Rozporządzenie Ministra Sprawiedliwości z dnia 28 październi… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001449 | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001450 | Rozporządzenie Ministra Klimatu i Środowiska z dnia 26 paźdz… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001451 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 28 paźd… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001452 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 3 listo… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001454 | Rozporządzenie Ministra Cyfryzacji z dnia 30 października 20… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001455 | Obwieszczenie Ministra Obrony Narodowej z dnia 15 październi… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001456 | Obwieszczenie Ministra Sprawiedliwości z dnia 21 październik… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001457 | Rozporządzenie Ministra Cyfryzacji z dnia 23 października 20… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001459 | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001461 | Rozporządzenie Ministra Cyfryzacji z dnia 21 października 20… | scan only or no digital PDF; types=['I', 'O'] |
 | WDU20260001462 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dn… | rendered round-trip failed: AST=154 rendered=154 dup_rendere… |
-| WDU20260001463 | Rozporządzenie Ministra Edukacji z dnia 29 października 2026… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001464 | Obwieszczenie Ministra Finansów i Gospodarki z dnia 2 listop… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001465 | Rozporządzenie Ministra Zdrowia z dnia 2 listopada 2026 r. z… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001468 | Poprawki do Rzymskiego Statutu Międzynarodowego Trybunału Ka… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001470 | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001472 | Obwieszczenie Ministra Obrony Narodowej z dnia 23 września 2… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001475 | Rozporządzenie Rady Ministrów z dnia 29 października 2026 r.… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001480 | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001481 | Rozporządzenie Ministra Sprawiedliwości z dnia 3 listopada 2… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001482 | Rozporządzenie Rady Ministrów z dnia 5 listopada 2026 r. w s… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001483 | Obwieszczenie Ministra Edukacji z dnia 28 października 2026 … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001486 | Rozporządzenie Rady Ministrów z dnia 9 listopada 2026 r. w s… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001489 | Rozporządzenie Ministra Cyfryzacji z dnia 10 listopada 2026 … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001490 | Obwieszczenie Ministra Zdrowia z dnia 4 listopada 2026 r. w … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001491 | Rozporządzenie Ministra Infrastruktury z dnia 4 listopada 20… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001493 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 6 listo… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001494 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 9 listo… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001495 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 14 paźd… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001496 | Rozporządzenie Ministra Infrastruktury z dnia 5 listopada 20… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001497 | Obwieszczenie Ministra Infrastruktury z dnia 5 listopada 202… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001498 | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001499 | Obwieszczenie Ministra Edukacji z dnia 20 października 2026 … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001500 | Rozporządzenie Ministra Cyfryzacji z dnia 12 listopada 2026 … | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001489 | Rozporządzenie Ministra Cyfryzacji z dnia 10 listopada 2026 … | character-spaced text — 1 line(s) with >30% single-letter wo… |
 | WDU20260001502 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dn… | rendered round-trip failed: AST=64 rendered=64 dup_rendered=… |
-| WDU20260001506 | Obwieszczenie Ministra Edukacji z dnia 29 października 2026 … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001507 | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 5 list… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001508 | Rozporządzenie Ministra Sprawiedliwości z dnia 9 listopada 2… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001510 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 10 list… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001512 | Obwieszczenie Ministra Sprawiedliwości z dnia 15 październik… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001513 | Rozporządzenie Prezesa Rady Ministrów z dnia 10 listopada 20… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001515 | Rozporządzenie Ministra Infrastruktury z dnia 4 listopada 20… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001516 | Rozporządzenie Ministra Zdrowia z dnia 12 listopada 2026 r. … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001520 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 9 lis… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001521 | Rozporządzenie Ministra Zdrowia z dnia 12 listopada 2026 r. … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001523 | Rozporządzenie Ministra Sprawiedliwości z dnia 16 listopada … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001526 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 15 list… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001528 | Rozporządzenie Ministra Edukacji z dnia 16 listopada 2026 r.… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001529 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 13 li… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001530 | Rozporządzenie Ministra Cyfryzacji z dnia 16 listopada 2026 … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001531 | Obwieszczenie Prezesa Rady Ministrów z dnia 18 listopada 202… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001532 | Rozporządzenie Ministra Infrastruktury z dnia 22 październik… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001534 | Obwieszczenie Ministra Edukacji z dnia 12 listopada 2026 r. … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001535 | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 17 lis… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001536 | Rozporządzenie Ministra Zdrowia z dnia 18 listopada 2026 r. … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001538 | Obwieszczenie Ministra Finansów i Gospodarki z dnia 5 listop… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001544 | Rozporządzenie Prezesa Rady Ministrów z dnia 23 listopada 20… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001546 | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 17 lis… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001547 | Obwieszczenie Ministra Finansów i Gospodarki z dnia 4 listop… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001549 | Rozporządzenie Rady Ministrów z dnia 24 listopada 2026 r. w … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001551 | Poprawki do Załącznika do Międzynarodowej konwencji o wymaga… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001553 | Rozporządzenie Ministra Sprawiedliwości z dnia 17 listopada … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001554 | Rozporządzenie Ministra Sprawiedliwości z dnia 17 listopada … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001555 | Rozporządzenie Ministra Sprawiedliwości z dnia 17 listopada … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001558 | Obwieszczenie Ministra Edukacji z dnia 18 listopada 2026 r. … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001559 | Rozporządzenie Ministra Zdrowia z dnia 20 listopada 2026 r. … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001567 | Rozporządzenie Ministra Zdrowia z dnia 25 listopada 2026 r. … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001568 | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 9 list… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001569 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 23 list… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001570 | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 22 paź… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001571 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 25 list… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001572 | Rozporządzenie Ministra Aktywów Państwowych z dnia 24 listop… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001573 | Rozporządzenie Ministra Zdrowia z dnia 25 listopada 2026 r. … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001576 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 24 list… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001578 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 25 list… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001579 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 list… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001580 | Rozporządzenie Rady Ministrów z dnia 26 listopada 2026 r. zm… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001582 | Rozporządzenie Ministra Infrastruktury z dnia 18 listopada 2… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001583 | Rozporządzenie Ministra Infrastruktury z dnia 18 listopada 2… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001587 | Rozporządzenie Prezesa Rady Ministrów z dnia 27 listopada 20… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001588 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 24 li… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001589 | Rozporządzenie Ministra Obrony Narodowej z dnia 19 listopada… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001593 | Rozporządzenie Rady Ministrów z dnia 29 października 2026 r.… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001594 | Rozporządzenie Rady Ministrów z dnia 29 października 2026 r.… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001595 | Rozporządzenie Rady Ministrów z dnia 29 października 2026 r.… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001596 | Rozporządzenie Rady Ministrów z dnia 29 października 2026 r.… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001597 | Rozporządzenie Rady Ministrów z dnia 29 października 2026 r.… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001598 | Rozporządzenie Rady Ministrów z dnia 29 października 2026 r.… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001599 | Rozporządzenie Rady Ministrów z dnia 29 października 2026 r.… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001601 | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dn… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001602 | Obwieszczenie Ministra Zdrowia z dnia 20 listopada 2026 r. w… | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001594 | Rozporządzenie Rady Ministrów z dnia 29 października 2026 r.… | excessive repetition — '3) obiekty i strefy chronione ustano… |
+| WDU20260001596 | Rozporządzenie Rady Ministrów z dnia 29 października 2026 r.… | excessive repetition — '6. FUNKCJE DOPUSZCZALNE' appears 62 … |
+| WDU20260001599 | Rozporządzenie Rady Ministrów z dnia 29 października 2026 r.… | excessive repetition — '2. NUMER 3. OPIS AKWENU POŁOŻENIA' a… |
+| WDU20260001601 | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dn… | excessive repetition — 'Treści nauczania Kryteria weryfikacj… |
 | WDU20260001604 | Ustawa z dnia 22 października 2026 r. o zmianie ustawy o por… | rendered round-trip failed: AST=24 rendered=24 dup_rendered=… |
-| WDU20260001606 | Rozporządzenie Rady Ministrów z dnia 27 listopada 2026 r. zm… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001612 | Rozporządzenie Prezesa Rady Ministrów z dnia 30 listopada 20… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001613 | Rozporządzenie Rady Ministrów z dnia 30 listopada 2026 r. zm… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001614 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 1 grudn… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001615 | Rozporządzenie Ministra Zdrowia z dnia 1 grudnia 2026 r. zmi… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001616 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 26 list… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001619 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 2 gru… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001620 | Rozporządzenie Prezesa Rady Ministrów z dnia 3 grudnia 2026 … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001622 | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001623 | Rozporządzenie Ministra Sprawiedliwości z dnia 30 listopada … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001624 | Obwieszczenie Ministra Sprawiedliwości z dnia 27 listopada 2… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001625 | Rozporządzenie Prezesa Rady Ministrów z dnia 3 grudnia 2026 … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001626 | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001627 | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z… | scan only or no digital PDF; types=['I', 'O'] |
 | WDU20260001628 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dn… | rendered round-trip failed: AST=125 rendered=125 dup_rendere… |
-| WDU20260001629 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 17 list… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001630 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 25 list… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001631 | Rozporządzenie Ministra Sprawiedliwości z dnia 26 listopada … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001633 | Obwieszczenie Ministra Nauki i Szkolnictwa Wyższego z dnia 2… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001634 | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 26 lis… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001636 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 27 list… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001637 | Rozporządzenie Rady Ministrów z dnia 25 listopada 2026 r. zm… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001638 | Rozporządzenie Ministra Cyfryzacji z dnia 7 grudnia 2026 r. … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001639 | Rozporządzenie Ministra Zdrowia z dnia 3 grudnia 2026 r. w s… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001640 | Rozporządzenie Ministra Zdrowia z dnia 30 listopada 2026 r. … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001641 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 3 grudn… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001642 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 3 grudn… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001643 | Obwieszczenie Ministra Sprawiedliwości z dnia 27 listopada 2… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001644 | Rozporządzenie Ministra Zdrowia z dnia 1 grudnia 2026 r. zmi… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001645 | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 6 list… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001647 | Obwieszczenie Ministra Infrastruktury z dnia 30 listopada 20… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001648 | Obwieszczenie Ministra Edukacji z dnia 25 listopada 2026 r. … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001649 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 4 gru… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001651 | Obwieszczenie Ministra Finansów i Gospodarki z dnia 12 paźdz… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001652 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 3 grudn… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001653 | Rozporządzenie Ministra Zdrowia z dnia 3 grudnia 2026 r. zmi… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001654 | Rozporządzenie Rady Ministrów z dnia 4 grudnia 2026 r. zmien… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001655 | Obwieszczenie Ministra Rolnictwa i Rozwoju Wsi z dnia 22 paź… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001658 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 3 grudn… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001659 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 7 grudn… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001660 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 4 grudn… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001661 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 8 grudn… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001662 | Rozporządzenie Ministra Sprawiedliwości z dnia 4 grudnia 202… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001663 | Rozporządzenie Ministra Spraw Zagranicznych z dnia 8 grudnia… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001664 | Rozporządzenie Ministra Infrastruktury z dnia 29 październik… | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001651 | Obwieszczenie Ministra Finansów i Gospodarki z dnia 12 paźdz… | excessive repetition — 'b) zwiększenia (z tytułu) ...' appea… |
+| WDU20260001664 | Rozporządzenie Ministra Infrastruktury z dnia 29 październik… | excessive repetition — 'e) ciecze hydrauliczne,' appears 30 … |
 | WDU20260001665 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dn… | rendered round-trip failed: AST=644 rendered=644 dup_rendere… |
-| WDU20260001666 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 4 grudn… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001667 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 4 grudn… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001670 | Rozporządzenie Ministra Obrony Narodowej z dnia 4 grudnia 20… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001671 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 2 grudn… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001672 | Rozporządzenie Ministra Sportu i Turystyki z dnia 9 grudnia … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001673 | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dn… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001674 | Rozporządzenie Przewodniczącego Komitetu do spraw Pożytku Pu… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001675 | Rozporządzenie Ministra Energii oraz Ministra Klimatu i Środ… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001676 | Rozporządzenie Rady Ministrów z dnia 3 grudnia 2026 r. w spr… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001677 | Obwieszczenie Ministra Sprawiedliwości z dnia 27 listopada 2… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001678 | Rozporządzenie Ministra Energii z dnia 9 grudnia 2026 r. w s… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001679 | Obwieszczenie Ministra Sprawiedliwości z dnia 27 listopada 2… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001681 | Rozporządzenie Ministra Sprawiedliwości z dnia 10 grudnia 20… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001682 | Rozporządzenie Ministra Sprawiedliwości z dnia 10 grudnia 20… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001683 | Obwieszczenie Ministra Klimatu i Środowiska z dnia 27 listop… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001684 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 1 grudn… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001685 | Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001687 | Rozporządzenie Przewodniczącego Komitetu do spraw Pożytku Pu… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001689 | Rozporządzenie Prezesa Rady Ministrów z dnia 10 grudnia 2026… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001690 | Rozporządzenie Rady Ministrów z dnia 8 grudnia 2026 r. zmien… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001691 | Rozporządzenie Rady Ministrów z dnia 10 grudnia 2026 r. zmie… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001692 | Rozporządzenie Ministra Sprawiedliwości z dnia 4 grudnia 202… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001693 | Rozporządzenie Ministra Sprawiedliwości z dnia 4 grudnia 202… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001694 | Rozporządzenie Ministra Infrastruktury z dnia 2 grudnia 2026… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001695 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 10 grud… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001697 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 10 grud… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001699 | Rozporządzenie Rady Ministrów z dnia 4 grudnia 2026 r. zmien… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001700 | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z d… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001701 | Obwieszczenie Ministra Spraw Zagranicznych z dnia 7 grudnia … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001702 | Obwieszczenie Ministra Spraw Wewnętrznych i Administracji z … | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001704 | Rozporządzenie Rady Ministrów z dnia 15 grudnia 2026 r. w sp… | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001679 | Obwieszczenie Ministra Sprawiedliwości z dnia 27 listopada 2… | character-spaced text — 1 line(s) with >30% single-letter wo… |
+| WDU20260001684 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 1 grudn… | character-spaced text — 1 line(s) with >30% single-letter wo… |
 | WDU20260001705 | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dn… | rendered round-trip failed: AST=23 rendered=23 dup_rendered=… |
-| WDU20260001706 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 11 grud… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001707 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 10 grud… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001708 | Rozporządzenie Ministra Obrony Narodowej z dnia 11 grudnia 2… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001710 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 4 grudn… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001714 | Rozporządzenie Ministra Zdrowia z dnia 10 grudnia 2026 r. zm… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001716 | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego z d… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001717 | Obwieszczenie Ministra Kultury i Dziedzictwa Narodowego z dn… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001719 | Rozporządzenie Ministra Sprawiedliwości z dnia 9 grudnia 202… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001721 | Rozporządzenie Ministra Finansów i Gospodarki z dnia 10 grud… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001722 | Rozporządzenie Ministra Zdrowia z dnia 10 grudnia 2026 r. zm… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001723 | Rozporządzenie Ministra Infrastruktury oraz Ministra Finansó… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001725 | Rozporządzenie Rady Ministrów z dnia 14 grudnia 2026 r. zmie… | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20260001726 | Rozporządzenie Ministra Rodziny, Pracy i Polityki Społecznej… | scan only or no digital PDF; types=['I', 'O'] |

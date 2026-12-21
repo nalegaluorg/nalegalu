@@ -2,15 +2,20 @@
 
 Akty prawne z dziedziny: **Prawo podatkowe**.
 
-Łącznie: **203** aktów
+Łącznie: **208** aktów
 
 | Akt | Tytuł | Typ | Status | Orzecznictwo |
 |-----|-------|-----|--------|:---:|
+| [WDU20260001695](WDU20260001695/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 10 grudnia 2026 r. w s | Rozporządzenie | obowiązujący |  |
+| [WDU20260001636](WDU20260001636/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 27 listopada 2026 r. w | Rozporządzenie | obowiązujący |  |
 | [WDU20260001586](WDU20260001586/index.md) | Ustawa z dnia 5 listopada 2026 r. o zmianie ustawy o podatku dochodowym od  | Ustawa | obowiązujący |  |
 | [WDU20260001585](WDU20260001585/index.md) | Ustawa z dnia 5 listopada 2026 r. o zmianie ustawy o podatku dochodowym od  | Ustawa | obowiązujący |  |
 | [WDU20260001541](WDU20260001541/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy o podatku dochodowym | Ustawa | obowiązujący |  |
 | [WDU20260001509](WDU20260001509/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy o podatku od towarów | Ustawa | obowiązujący |  |
+| [WDU20260001494](WDU20260001494/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 9 listopada 2026 r. w  | Rozporządzenie | obowiązujący |  |
+| [WDU20260001452](WDU20260001452/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 3 listopada 2026 r. w  | Rozporządzenie | obowiązujący |  |
 | [WDU20260001446](WDU20260001446/index.md) | Ustawa z dnia 8 października 2026 r. o zmianie ustawy o podatku od towarów  | Ustawa | obowiązujący |  |
+| [WDU20260001444](WDU20260001444/index.md) | Rozporządzenie Ministra Finansów i Gospodarki z dnia 29 października 2026 r | Rozporządzenie | obowiązujący |  |
 | [WDU20260001371](WDU20260001371/index.md) | Ustawa z dnia 18 września 2026 r. o zmianie ustawy o podatku dochodowym od  | Ustawa | obowiązujący |  |
 | [WDU20260001354](WDU20260001354/index.md) | Ustawa z dnia 18 września 2026 r. o zmianie ustawy o podatkach i opłatach l | Ustawa | obowiązujący |  |
 | [WDU20260001270](WDU20260001270/index.md) | Ustawa z dnia 4 września 2026 r. o zmianie ustawy o podatku od towarów i us | Ustawa | obowiązujący |  |
@@ -210,4 +215,4 @@ Akty prawne z dziedziny: **Prawo podatkowe**.
 | [WDU19920210086](WDU19920210086/index.md) | Ustawa z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych | Ustawa | akt posiada tekst jednolity | [tak](WDU19920210086/orzecznictwo.md) |
 | [WDU19910800350](WDU19910800350/index.md) | Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych. | Ustawa | akt posiada tekst jednolity | [tak](WDU19910800350/orzecznictwo.md) |
 
-*203 aktów • [← Powrót do spisu głównego](../README.md)*
+*208 aktów • [← Powrót do spisu głównego](../README.md)*
