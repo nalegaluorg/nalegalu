@@ -166,9 +166,8 @@ source: pdf
 - **f)** uchyla się ust. 18;
 - **17)** po art. 33 dodaje się art. 33a i art. 33b w brzmieniu: „Art. 33a. Wszelkie środki finansowe pochodzące z kredytów, pożyczek i obligacji przeznaczone na cele wymienione w art. 32 ust. 2, a także środki finansowe gromadzone przez PKP SA na specjalnych rachunkach bankowych przeznaczone na spłatę tych kredytów, pożyczek i wykup obligacji, nie podlegają egzekucji.
 
-**Art. 33b.** Do przeprowadzenia emisji obligacji oraz pozyskania kredytów bankowych i pożyczek, o których mowa w art. 32 ust. 1 i ust. 6, nie stosuje się ustawy z dnia 10 czerwca 1994 r. o zamówieniach publicznych (Dz.U. z 2002 r. Nr 72, poz. 664, Nr 113, poz. 984 i Nr 197, poz. 1661 oraz z 2003 r. Nr 2, poz.
+**Art. 33b.** Do przeprowadzenia emisji obligacji oraz pozyskania kredytów bankowych i pożyczek, o których mowa w art. 32 ust. 1 i ust. 6, nie stosuje się ustawy z dnia 10 czerwca 1994 r. o zamówieniach publicznych (Dz.U. z 2002 r. Nr 72, poz. 664, Nr 113, poz. 984 i Nr 197, poz. 1661 oraz z 2003 r. Nr 2, poz. 16).”;
 
-- **16)** .”;
 - **18)** po rozdziale 4 dodaje się rozdział 4a w brzmieniu: „Rozdział 4a Restrukturyzacja finansowa zobowiązań cywilnoprawnych
 
 **Art. 33c.**

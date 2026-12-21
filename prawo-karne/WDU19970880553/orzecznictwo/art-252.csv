@@ -4,6 +4,8 @@ saos_id|date|court|case_number|type|score|saos_url
 102419|2013-07-09|SN|III KK 73/13|Postanowienie|69|https://www.saos.org.pl/judgments/102419
 95471|2011-07-21|SN|I KZP 5/11|Postanowienie|69|https://www.saos.org.pl/judgments/95471
 81298|2002-03-28|SN|I KZP 3/02|Postanowienie|69|https://www.saos.org.pl/judgments/81298
+550066|2026-02-04|SO|II AKa 298/24|Wyrok|56|https://www.saos.org.pl/judgments/550066
+549944|2025-11-27|SO|II AKa 159/25|Wyrok|56|https://www.saos.org.pl/judgments/549944
 500690|2024-03-20|SO|II AKa 225/22|Wyrok|56|https://www.saos.org.pl/judgments/500690
 501023|2024-02-22|SO|II AKa 37/24|Wyrok|56|https://www.saos.org.pl/judgments/501023
 516287|2023-09-28|SO|II AKa 279/23|Wyrok|56|https://www.saos.org.pl/judgments/516287
@@ -159,6 +161,7 @@ saos_id|date|court|case_number|type|score|saos_url
 541014|2026-01-27|SO|II AKzw 28/26|Postanowienie|47|https://www.saos.org.pl/judgments/541014
 470914|2022-08-17|SO|II AKz 548/22|Postanowienie|47|https://www.saos.org.pl/judgments/470914
 249859|2016-09-29|SO|II AKz 321/16|Postanowienie|47|https://www.saos.org.pl/judgments/249859
+554218|2026-07-29|SO|II AKa 69/26|Uzasadnienie|42|https://www.saos.org.pl/judgments/554218
 500691|2024-04-08|SO|II AKa 225/22|Uzasadnienie|42|https://www.saos.org.pl/judgments/500691
 518941|2023-10-03|SO|II AKa 141/21|Uzasadnienie|42|https://www.saos.org.pl/judgments/518941
 478591|2022-09-27|SO|II AKa 49/22|Uzasadnienie|42|https://www.saos.org.pl/judgments/478591
@@ -170,6 +173,7 @@ saos_id|date|court|case_number|type|score|saos_url
 397061|2017-06-16|SO|II AKa 192/16|Uzasadnienie|42|https://www.saos.org.pl/judgments/397061
 436663|2017-06-13|SO|II AKa 246/16|Uzasadnienie|42|https://www.saos.org.pl/judgments/436663
 314363|2016-01-18|SO|II AKa 156/15|Uzasadnienie|42|https://www.saos.org.pl/judgments/314363
+552356|2026-09-14|SO|IV K 80/26|Wyrok|40|https://www.saos.org.pl/judgments/552356
 519491|2024-09-04|SO|IV K 181/17|Wyrok|40|https://www.saos.org.pl/judgments/519491
 484642|2023-02-28|SO|IV K 19/22|Wyrok|40|https://www.saos.org.pl/judgments/484642
 487405|2022-06-14|SO|V K 305/21|Wyrok|40|https://www.saos.org.pl/judgments/487405

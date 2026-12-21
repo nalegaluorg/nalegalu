@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 6 kwietnia 1984 r. o fundacjach.*
 
 Łącznie: **23** orzeczeń
-(pominięto 30 orzeczeń sądów rejonowych)
+(pominięto 31 orzeczeń sądów rejonowych)
 
 ## art. 1 (4)
 

@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2021-05-20 |
 | Data wydania | 2021-06-30 |
-| Ostatnia zmiana | 2026-07-02 |
+| Ostatnia zmiana | 2026-12-15 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20210001177) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2021/1177/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -72,9 +72,9 @@ source: pdf
 
 **Art. 5.** Użyte w ustawie określenia oznaczają:
 
-- **1)** deweloper – przedsiębiorcę w rozumieniu art. 43 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2023 r. poz. 1610, 1615, 1890 i 1933), który w ramach prowadzonej działalności gospodarczej realizuje przedsięwzięcie deweloperskie;
-- **2)** lokal mieszkalny – samodzielny lokal mieszkalny w rozumieniu art. 2 ust. 2 ustawy z dnia 24 czerwca 1994 r. o własności lokali (Dz. U. z 2021 r. poz. 1048 oraz z 2023 r. poz. 1688), z wyłączeniem lokali o przeznaczeniu na cele inne niż mieszkalne;
-- **3)** budynek – budynek w rozumieniu art. 3 pkt 2 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2023 r. poz. 682, z późn. zm. );
+- **1)** deweloper – przedsiębiorcę w rozumieniu art. 43 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2025 r. poz. 1071, 1172 i 1508 oraz z 2026 r. poz. 184 i 507), który w ramach prowadzonej działalności gospodarczej realizuje przedsięwzięcie deweloperskie;
+- **2)** lokal mieszkalny – samodzielny lokal mieszkalny w rozumieniu art. 2 ust. 2 ustawy z dnia 24 czerwca 1994 r. o własności lokali (Dz. U. z 2026 r. poz. 232), z wyłączeniem lokali o przeznaczeniu na cele inne niż mieszkalne;
+- **3)** budynek – budynek w rozumieniu art. 3 pkt 2 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2026 r. poz. 524, 605 i 646);
 - **4)** dom jednorodzinny – budynek mieszkalny jednorodzinny w rozumieniu art. 3 pkt 2a ustawy z dnia 7 lipca 1994 r. – Prawo budowlane;
 - **5)** nabywca – osobę fizyczną, która w celu niezwiązanym bezpośrednio z jej działalnością gospodarczą lub zawodową zawiera z:
     - **a)** deweloperem jedną z umów, o których mowa w art. 2 albo art. 3, albo
@@ -82,13 +82,13 @@ source: pdf
     - **c)** deweloperem albo przedsiębiorcą innym niż deweloper umowę, o której mowa w art. 28 ust. 1;
 
 - **6)** umowa deweloperska – umowę zawartą między nabywcą a deweloperem, na podstawie której deweloper zobowiązuje się do wybudowania budynku oraz ustanowienia odrębnej własności lokalu mieszkalnego i przeniesienia własności tego lokalu oraz praw niezbędnych do korzystania z tego lokalu na nabywcę albo zabudowania nieruchomości gruntowej stanowiącej przedmiot własności lub użytkowania wieczystego domem jednorodzinnym i przeniesienia na nabywcę własności tej nieruchomości lub użytkowania wieczystego nieruchomości gruntowej i własności domu jednorodzinnego na niej posadowionego stanowiącego odrębną nieruchomość lub przeniesienia ułamkowej części własności tej nieruchomości wraz z prawem do wyłącznego korzystania z części nieruchomości służącej zaspokajaniu potrzeb mieszkaniowych, a nabywca zobowiązuje się do spełnienia świadczenia pieniężnego na poczet nabycia tego prawa;
-- **7)** przedsięwzięcie deweloperskie – proces, w wyniku realizacji którego na rzecz nabywcy zostają przeniesione prawa wynikające z umowy deweloperskiej albo jednej z umów, o których mowa w art. 2 ust. 1 pkt 2, 3 lub 5 lub ust. 2 lub art. 3, obejmujący w szczególności:
+- **7)** przedsięwzięcie deweloperskie – proces, w wyniku realizacji którego na rzecz nabywcy zostają przeniesione prawa wynikające z umowy deweloperskiej albo jednej z umów, o których mowa w art. 2 ust. 1 pkt 2, 3 lub 5 lub ust. 2 lub art. 3, obejmujący w szczególności: – Prawo budowlane oraz oddania budynku do użytkowania, a w szczególności nabycie praw do nieruchomości, na której mają być realizowane budowa lub przebudowa w rozumieniu art. 3 pkt 6 i 7a tej ustawy, przygotowanie projektu budowlanego lub nabycie praw do projektu budowlanego, nabycie materiałów budowlanych i uzyskanie wymaganych zezwoleń administracyjnych określonych odrębnymi przepisami, oraz
     - **a)** budowę lub przebudowę w rozumieniu art. 3 pkt 6 i 7a ustawy z dnia 7 lipca 1994 r. – Prawo budowlane,
-    - **b)** czynności faktyczne i prawne niezbędne do rozpoczęcia budowy lub przebudowy w rozumieniu art. 3 pkt 6 i 7a ustawy z dnia 7 lipca 1994 r. – Prawo budowlane oraz oddania budynku do użytkowania, a w szczególności nabycie praw do nieruchomości, na której mają być realizowane budowa lub przebudowa w rozumieniu art. 3 pkt 6 i 7a tej ustawy, przygotowanie projektu budowlanego lub nabycie praw do projektu budowlanego, nabycie materiałów budowlanych i uzyskanie wymaganych zezwoleń administracyjnych określonych odrębnymi przepisami, oraz
+    - **b)** czynności faktyczne i prawne niezbędne do rozpoczęcia budowy lub przebudowy w rozumieniu art. 3 pkt 6 i 7a ustawy z dnia 7 lipca 1994 r.
     - **c)** czynności faktyczne i prawne niezbędne do zawierania umów z nabywcami;
 
 - **8)** zadanie inwestycyjne – część przedsięwzięcia deweloperskiego dotyczącą jednego lub większej liczby budynków, jeżeli budynki te, zgodnie z harmonogramem przedsięwzięcia deweloperskiego, mają zostać oddane do użytku w tym samym czasie i tworzą całość architektoniczno-budowlaną;
-- **9)** otwarty mieszkaniowy rachunek powierniczy – należący do dewelopera rachunek powierniczy, o którym mowa w ustawie z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2023 r. poz. 2488) lub ustawie z dnia 5 listopada 2009 r. o spółdzielczych kasach oszczędnościowo-kredytowych (Dz. U. z 2023 r. poz. 1278, 1394, 1407, 1723 i 1843), służący gromadzeniu środków pieniężnych wpłacanych przez nabywcę na cele określone w umowie deweloperskiej albo w jednej z umów, o których mowa w art. 2 ust. 1 pkt 2, 3 lub 5 lub ust. 2, z którego wypłata zdeponowanych środków następuje zgodnie z harmonogramem przedsięwzięcia deweloperskiego lub zadania inwestycyjnego, określonym w jednej z tych umów;
+- **9)** otwarty mieszkaniowy rachunek powierniczy – należący do dewelopera rachunek powierniczy, o którym mowa w ustawie z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, 176, 331, 340 i 644) lub ustawie z dnia 5 listopada 2009 r. o spółdzielczych kasach oszczędnościowokredytowych (Dz. U. z 2026 r. poz. 595), służący gromadzeniu środków pieniężnych wpłacanych przez nabywcę na cele określone w umowie deweloperskiej albo w jednej z umów, o których mowa w art. 2 ust. 1 pkt 2, 3 lub 5 lub ust. 2, z którego wypłata zdeponowanych środków następuje zgodnie z harmonogramem przedsięwzięcia deweloperskiego lub zadania inwestycyjnego, określonym w jednej z tych umów;
 - **10)** zamknięty mieszkaniowy rachunek powierniczy – należący do dewelopera rachunek powierniczy, o którym mowa w ustawie z dnia 29 sierpnia 1997 r. – Prawo bankowe lub ustawie z dnia 5 listopada 2009 r. o spółdzielczych kasach oszczędnościowo-kredytowych, służący gromadzeniu środków pieniężnych wpłacanych przez nabywcę na cele określone w umowie deweloperskiej albo w jednej z umów, o których mowa w art. 2 ust. 1 pkt 2, 3 lub 5 lub ust. 2, z którego wypłata zdeponowanych środków następuje jednorazowo, po przeniesieniu na nabywcę każdego z praw wynikających z tych umów;
 - **11)** trwały nośnik – materiał lub narzędzie umożliwiające przechowywanie informacji w sposób umożliwiający dostęp do nich w przyszłości przez czas odpowiedni do celów, jakim te informacje służą, i pozwalające na odtworzenie przechowywanych informacji w niezmienionej postaci;
 - **12)** rozpoczęcie sprzedaży – podanie do publicznej wiadomości informacji na temat rozpoczęcia procesu oferowania lokali mieszkalnych lub domów jednorodzinnych w ramach określonego przedsięwzięcia deweloperskiego lub zadania inwestycyjnego oraz gotowości do zawierania z nabywcami umów deweloperskich albo umów, o których mowa w art. 2 ust. 1 pkt 2, 3 lub 5 lub ust. 2.
@@ -136,7 +136,7 @@ source: pdf
 
 **Art. 10.**
 
-1. W przypadku wypowiedzenia umowy mieszkaniowego rachunku powierniczego deweloper niezwłocznie zawiera z innym bankiem lub inną kasą umowę mieszkaniowego rachunku powierniczego, jednak nie później niż w terminie 60 dni od dnia wypowiedzenia tej umowy przez bank lub kasę, z zastrzeżeniem że przedmiotem zawieranej umowy jest prowadzenie takiego samego rodzaju mieszkaniowego rachunku powierniczego jak w przypadku umowy, która została wypowiedziana.
+1. W przypadku wypowiedzenia umowy mieszkaniowego rachunku powierniczego deweloper niezwłocznie zawiera z innym bankiem lub inną kasą umowę mieszkaniowego rachunku powierniczego, jednak niepóźniej niż w terminie 60 dni od dnia wypowiedzenia tej umowy przez bank lub kasę, z zastrzeżeniem że przedmiotem zawieranej umowy jest prowadzenie takiego samego rodzaju mieszkaniowego rachunku powierniczego jak w przypadku umowy, która została wypowiedziana.
 
 2. Środki zgromadzone na likwidowanym mieszkaniowym rachunku powierniczym są niezwłocznie przekazywane przez bank lub kasę, w których dotychczas prowadzono taki rachunek, na mieszkaniowy rachunek powierniczy otwarty przez dewelopera w innym banku lub innej kasie, po przedstawieniu przez dewelopera oświadczenia z tego banku lub z tej kasy potwierdzającego, że rachunek, na który mają być przekazane środki, jest mieszkaniowym rachunkiem powierniczym w rozumieniu ustawy.
 
@@ -152,7 +152,7 @@ source: pdf
 
 **Art. 12.**
 
-1. Deweloper, w terminie 30 dni od dnia podania do publicznej wiadomości informacji o spełnieniu warunku gwarancji w rozumieniu art. 2 pkt 57 lit. a, b lub c ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji (Dz. U. z 2022 r. poz. 2253 oraz z 2023 r. poz. 825, 1705, 1784 i 1843) wobec banku lub kasy prowadzących mieszkaniowy rachunek powierniczy dla przedsięwzięcia deweloperskiego lub zadania inwestycyjnego tego dewelopera, zawiera umowę mieszkaniowego rachunku powierniczego z innym bankiem lub inną kasą.
+1. Deweloper, w terminie 30 dni od dnia podania do publicznej wiadomości informacji o spełnieniu warunku gwarancji w rozumieniu art. 2 pkt 57 lit. a, b lub c ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji (Dz. U. z 2026 r. poz. 620 i 644) wobec banku lub kasy prowadzących mieszkaniowy rachunek powierniczy dla przedsięwzięcia deweloperskiego lub zadania inwestycyjnego tego dewelopera, zawiera umowę mieszkaniowego rachunku powierniczego z innym bankiem lub inną kasą.
 
 2. W terminie 10 dni od dnia zawarcia umowy mieszkaniowego rachunku powierniczego z innym bankiem lub inną kasą deweloper informuje nabywcę na papierze lub innym trwałym nośniku o dokonanej zmianie i przekazuje mu oświadczenie banku lub kasy, o którym mowa w art. 10 ust. 2.
 
@@ -170,14 +170,14 @@ source: pdf
 
 **Art. 16.**
 
-1. W związku z realizacją przez dewelopera umowy deweloperskiej lub umowy, o której mowa w art. 2 ust. 2 pkt 1 lub 3, bank lub kasa wypłaca deweloperowi środki pieniężne wpłacone przez nabywcę na otwarty mieszkaniowy rachunek powierniczy, nie wcześniej niż po 30 dniach od dnia zawarcia umowy deweloperskiej i po stwierdzeniu zakończenia danego etapu realizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego, w wysokości kwoty stanowiącej iloczyn procentu kosztów danego etapu określonego w harmonogramie przedsięwzięcia deweloperskiego lub zadania inwestycyjnego oraz:
+1. W związku z realizacją przez dewelopera umowy deweloperskiej lub umowy, o której mowa w art. 2 ust. 2 pkt 1 lub 3, bank lub kasa wypłaca deweloperowi środki pieniężne wpłacone przez nabywcę na otwarty mieszkaniowy rachunek powierniczy, niewcześniej niż po 30 dniach od dnia zawarcia umowy deweloperskiej i po stwierdzeniu zakończenia danego etapu realizacji przedsięwzięcia deweloperskiego lub zadania inwestycyjnego, w wysokości kwoty stanowiącej iloczyn procentu kosztów danego etapu określonego w harmonogramie przedsięwzięcia deweloperskiego lub zadania inwestycyjnego oraz:
 
 - **1)** ceny lokalu mieszkalnego albo domu jednorodzinnego albo
 - **2)** ceny lokalu mieszkalnego i lokalu użytkowego albo domu jednorodzinnego i lokalu użytkowego – w przypadku umowy, o której mowa w art. 2 ust. 2 pkt 1 lub 3.
 
 2. W przypadku zakończenia ostatniego etapu przedsięwzięcia deweloperskiego lub zadania inwestycyjnego, określonego w ich harmonogramach, bank lub kasa wypłaca deweloperowi pozostałe na otwartym mieszkaniowym rachunku powierniczym środki pieniężne wpłacone przez nabywcę na poczet realizacji ostatniego etapu prac po otrzymaniu wypisu aktu notarialnego umowy przenoszącej na nabywcę prawa wynikające z umowy deweloperskiej lub umowy, o której mowa w art. 2 ust. 2 pkt 1 lub 3, w stanie wolnym od obciążeń, praw i roszczeń osób trzecich, z wyjątkiem obciążeń, na które wyraził zgodę nabywca.
 
-3. W związku z realizacją przez dewelopera umowy, o której mowa w art. 2 ust. 1 pkt 2, 3 lub 5 lub ust. 2 pkt 2 lub 4, bank lub kasa wypłaca deweloperowi środki pieniężne wpłacone przez nabywcę na otwarty mieszkaniowy rachunek powierniczy, nie wcześniej niż po 30 dniach od dnia zawarcia umowy, o której mowa w art. 2 ust. 1 pkt 2, 3 lub 5, z wyjątkiem kwoty stanowiącej iloczyn procentu kosztów ostatniego etapu określonego w harmonogramie przedsięwzięcia deweloperskiego lub zadania inwestycyjnego oraz:
+3. W związku z realizacją przez dewelopera umowy, o której mowa w art. 2 ust. 1 pkt 2, 3 lub 5 lub ust. 2 pkt 2 lub 4, bank lub kasa wypłaca deweloperowi środki pieniężne wpłacone przez nabywcę na otwarty mieszkaniowy rachunek powierniczy, niewcześniej niż po 30 dniach od dnia zawarcia umowy, o której mowa w art. 2 ust. 1 pkt 2, 3 lub 5, z wyjątkiem kwoty stanowiącej iloczyn procentu kosztów ostatniego etapu określonego w harmonogramie przedsięwzięcia deweloperskiego lub zadania inwestycyjnego oraz:
 
 - **1)** ceny lokalu mieszkalnego albo domu jednorodzinnego albo
 - **2)** ceny lokalu mieszkalnego i lokalu użytkowego albo domu jednorodzinnego i lokalu użytkowego – w przypadku umowy, o której mowa w art. 2 ust. 2 pkt 2 lub 4.
@@ -232,7 +232,7 @@ source: pdf
 
 1. W przypadku odstąpienia na podstawie art. 43 od umowy deweloperskiej albo umowy, o której mowa w art. 2 ust. 1 pkt 2, 3 lub 5, przez jedną ze stron, bank lub kasa wypłaca nabywcy przypadające mu środki pieniężne pozostałe na mieszkaniowym rachunku powierniczym w nominalnej wysokości niezwłocznie po otrzymaniu oświadczenia o odstąpieniu od jednej z tych umów.
 
-2. Przepis ust. 1 stosuje się odpowiednio w przypadku odstąpienia od umowy deweloperskiej przez syndyka na podstawie art. 98 ustawy z dnia 28 lutego 2003 r. – Prawo upadłościowe (Dz. U. z 2022 r. poz. 1520 oraz z 2023 r. poz. 825, 1723, 1843 i 1860) lub przez zarządcę w trybie art. 298 ustawy z dnia 15 maja 2015 r. – Prawo restrukturyzacyjne (Dz. U. z 2022 r. poz. 2309 oraz z 2023 r. poz. 1723 i 1860).
+2. Przepis ust. 1 stosuje się odpowiednio w przypadku odstąpienia od umowy deweloperskiej przez syndyka na podstawie art. 98 ustawy z dnia 28 lutego 2003 r. – Prawo upadłościowe (Dz. U. z 2025 r. poz. 614, 1085, 1170 i 1172 oraz z 2026 r. poz. 331 i 340) lub przez zarządcę w trybie art. 298 ustawy z dnia 15 maja 2015 r. – Prawo restrukturyzacyjne (Dz. U. z 2026 r. poz. 533).
 
 **Art. 19.**
 
@@ -256,15 +256,19 @@ source: pdf
 
 4. Przepisy ust. 1–3 stosuje się odpowiednio także do deweloperów, o których mowa w art. 3 pkt 1, i przedsiębiorców, o których mowa w art. 4 pkt 1, od dnia podania do publicznej wiadomości informacji o sprzedaży przedmiotów umów, o których mowa w art. 3 pkt 1 lub art. 4 pkt 1.
 
-5. Naruszenie obowiązków określonych w ust. 1–4 stanowi praktykę naruszającą zbiorowe interesy konsumentów w rozumieniu art. 24 ust. 2 ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów (Dz. U. z 2024 r. poz. 1616).
+5. Naruszenie obowiązków określonych w ust. 1–4 stanowi praktykę naruszającą zbiorowe interesy konsumentów w rozumieniu art. 24 ust. 2 ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów (Dz. U. z 2025 r. poz. 1714).
 
 6. W przypadku rozbieżności pomiędzy ceną podaną w sposób określony w ust. 1 a ceną oferowaną przy zawarciu umowy, nabywca ma prawo żądania zawarcia umowy po cenie dla niego najkorzystniejszej.
 
 **Art. 19b.**
 
-1. Podmiot obowiązany do przekazywania informacji, o których mowa w art. 19a ust. 1 i 2, przekazuje dane zawarte w tych informacjach raz na dobę ministrowi właściwemu do spraw informatyzacji.
+1. Podmiot obowiązany do przekazywania informacji, o których mowa w art. 19a ust. 1 i 2, przekazuje dane zawarte w tych informacjach raz na dobę ministrowi właściwemu do spraw informatyzacji, w formie dokumentu elektronicznego zgodnie ze strukturą danych określoną przez tego ministra.
 
 2. Do przekazywania danych na podstawie ust. 1 stosuje się odpowiednio przepisy ustawy z dnia 11 sierpnia 2021 r. o otwartych danych i ponownym wykorzystywaniu informacji sektora publicznego (Dz. U. z 2023 r. poz. 1524).
+
+2a. Minister właściwy do spraw informatyzacji określi, w drodze rozporządzenia, strukturę danych, o której mowa w ust. 1, uwzględniając potrzebę zapewnienia jednolitości udostępniania danych w portalu danych, o którym mowa w ust. 3, i interoperacyjności wymiany danych.
+
+2b. Minister właściwy do spraw informatyzacji udostępni w portalu danych, o którym mowa w ust. 3, wzorcowe dokumenty elektroniczne służące do realizacji obowiązków, o których mowa w ust. 1 i 2.
 
 3. Minister właściwy do spraw informatyzacji publikuje dane, o których mowa w ust. 1 i 2, na portalu danych w rozumieniu art. 2 pkt 13 ustawy z dnia 11 sierpnia 2021 r. o otwartych danych i ponownym wykorzystywaniu informacji sektora publicznego. Dane te są danymi o wysokiej wartości w rozumieniu art. 2 pkt 4 tej ustawy.
 
@@ -335,7 +339,7 @@ source: pdf
 - **3)** pozwoleniem na budowę albo zgłoszeniem budowy, o którym mowa w art. 29 ust. 1 pkt 1 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, do którego organ administracji architektoniczno-budowlanej nie wniósł sprzeciwu;
 - **4)** sprawozdaniem finansowym dewelopera za ostatnie dwa lata, a w przypadku:
     - **a)** prowadzenia działalności przez okres krótszy niż dwa lata – sprawozdaniem finansowym za okres ostatniego roku,
-    - **b)** realizacji inwestycji przez spółkę celową – sprawozdaniem spółki dominującej w rozumieniu art. 4 § 1 pkt 4 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96) oraz spółki celowej;
+    - **b)** realizacji inwestycji przez spółkę celową – sprawozdaniem spółki dominującej w rozumieniu art. 4 § 1 pkt 4 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96 oraz z 2026 r. poz. 176, 187 i 644) oraz spółki celowej;
 
 - **5)** projektem budowlanym;
 - **6)** decyzją o pozwoleniu na użytkowanie budynku lub zawiadomieniem o zakończeniu budowy, do którego organ nadzoru budowlanego nie wniósł sprzeciwu;
@@ -394,9 +398,9 @@ source: pdf
 
 3. Nie dokonuje się przeniesienia na osobę trzecią wierzytelności wynikających z umowy rezerwacyjnej. Dokonanie takiego przeniesienia jest nieważne.
 
-4. W przypadku gdy rezerwujący dokonuje przeniesienia wierzytelności wynikających z umowy rezerwacyjnej na osobę zaliczaną do I albo II grupy podatkowej, o których mowa w art. 14 ust. 3 pkt 1 albo 2 ustawy z dnia 28 lipca 1983 r. o podatku od spadków i darowizn (Dz. U. z 2023 r. poz. 1774 i 1843), przepisu ust. 3 nie stosuje się.
+4. W przypadku gdy rezerwujący dokonuje przeniesienia wierzytelności wynikających z umowy rezerwacyjnej na osobę zaliczaną do I albo II grupy podatkowej, o których mowa w art. 14 ust. 3 pkt 1 albo 2 ustawy z dnia 28 lipca 1983 r. o podatku od spadków i darowizn (Dz. U. z 2026 r. poz. 478), przepisu ust. 3 nie stosuje się.
 
-**Art. 31.** Strony zawierają umowę rezerwacyjną na czas określony. W przypadku ubiegania się przez rezerwującego o kredyt czas ten powinien uwzględniać okres niezbędny do uzyskania przez rezerwującego decyzji kredytowej, o której mowa w art. 14 ust. 2 ustawy z dnia 23 marca 2017 r. o kredycie hipotecznym oraz o nadzorze nad pośrednikami kredytu hipotecznego i agentami (Dz. U. z 2022 r. poz. 2245 i 2339), lub przyrzeczenia udzielenia kredytu, o którym mowa w art. 3 ust. 1 tej ustawy.
+**Art. 31.** Strony zawierają umowę rezerwacyjną na czas określony. W przypadku ubiegania się przez rezerwującego o kredyt czas ten powinien uwzględniać okres niezbędny do uzyskania przez rezerwującego decyzji kredytowej, o której mowa w art. 14 ust. 2 ustawy z dnia 23 marca 2017 r. o kredycie hipotecznym oraz o nadzorze nad pośrednikami kredytu hipotecznego i agentami (Dz. U. z 2025 r. poz. 720), lub przyrzeczenia udzielenia kredytu, o którym mowa w art. 3 ust. 1 tej ustawy.
 
 **Art. 32.**
 
@@ -406,7 +410,7 @@ source: pdf
 
 3. Opłata rezerwacyjna jest zaliczana na poczet ceny nabycia praw wynikających z umowy deweloperskiej albo umowy, o której mowa w art. 2 ust. 1 pkt 2, 3 lub 5 lub art. 3 albo art. 4.
 
-4. W przypadku zawarcia umowy deweloperskiej albo jednej z umów, o których mowa w art. 2 ust. 1 pkt 2, 3 lub 5, deweloper przekazuje opłatę rezerwacyjną na mieszkaniowy rachunek powierniczy prowadzony dla przedsięwzięcia deweloperskiego lub zadania inwestycyjnego, nie później niż w terminie 7 dni od dnia zawarcia umowy.
+4. W przypadku zawarcia umowy deweloperskiej albo jednej z umów, o których mowa w art. 2 ust. 1 pkt 2, 3 lub 5, deweloper przekazuje opłatę rezerwacyjną na mieszkaniowy rachunek powierniczy prowadzony dla przedsięwzięcia deweloperskiego lub zadania inwestycyjnego, niepóźniej niż w terminie 7 dni od dnia zawarcia umowy.
 
 **Art. 33.**
 
@@ -477,7 +481,9 @@ source: pdf
     - **c)** wybudowania budynku i przeniesienia ułamkowej części własności lokalu użytkowego,
     - **d)** przeniesienia ułamkowej części własności lokalu użytkowego;
 
-- **11)** odpowiednio postanowienia, o których mowa w ust. 1 pkt 3, 5, 10–12 i 14–16.
+- **11)** odpowiednio postanowienia, o których mowa w ust. 1 pkt 3, 5, 10–12 i 14–
+
+16.
 
 5. Do umowy dotyczącej lokalu użytkowego, o której mowa w art. 2 ust. 2, stosuje się odpowiednio przepisy ust. 2 i 3.
 
@@ -510,7 +516,7 @@ source: pdf
 
 1. Nabywca, będący stroną umowy deweloperskiej lub umowy, o której mowa w art. 2 ust. 1 pkt 2, 3 lub 5, może dokonać przeniesienia wierzytelności wynikających z tej umowy na osobę trzecią, w przypadku gdy:
 
-- **1)** umowa ta dotyczy nie więcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego, w tym domu jednorodzinnego wraz z nieruchomością gruntową, na której jest albo ma zostać wybudowany;
+- **1)** umowa ta dotyczy niewięcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego, w tym domu jednorodzinnego wraz z nieruchomością gruntową, na której jest albo ma zostać wybudowany;
 - **2)** w okresie trzech lat poprzedzających przeniesienie tych wierzytelności nie dokonał przeniesienia wierzytelności wynikających z innej umowy deweloperskiej lub umowy, o której mowa w art. 2 ust. 1 pkt 2, 3 lub 5.
 
 2. W przypadku gdy nabywca będący stroną umowy deweloperskiej lub umowy, o której mowa w art. 2 ust. 1 pkt 2, 3 lub 5, dokonuje przeniesienia wierzytelności wynikających z tej umowy na osobę zaliczaną do I albo II grupy podatkowej, o których mowa w art. 14 ust. 3 pkt 1 albo 2 ustawy z dnia 28 lipca 1983 r. o podatku od spadków i darowizn, przepisu ust. 1 nie stosuje się.
@@ -535,7 +541,7 @@ source: pdf
 - **8)** wybudowanie budynku i przeniesienie ułamkowej części własności lokalu użytkowego w przypadku, gdy roszczenie to wynika z umowy, która jest zawierana wraz z jedną z umów, o których mowa w art. 2 ust. 1, i dotyczy tego samego przedsięwzięcia deweloperskiego lub zadania inwestycyjnego;
 - **9)** przeniesienie ułamkowej części własności lokalu użytkowego w przypadku, gdy roszczenie to wynika z umowy, która jest zawierana wraz z jedną z umów, o których mowa w art. 2 ust. 1, i dotyczy tego samego przedsięwzięcia deweloperskiego lub zadania inwestycyjnego.
 
-3. Do wpisu roszczeń, o których mowa w ust. 2, przepisu art. 19 ustawy z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece (Dz. U. z 2023 r. poz. 1984) nie stosuje się.
+3. Do wpisu roszczeń, o których mowa w ust. 2, przepisu art. 19 ustawy z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece (Dz. U. z 2025 r. poz. 341, 1669, 1792 i 1793 oraz z 2026 r. poz. 119) nie stosuje się.
 
 **Art. 39.**
 
@@ -578,9 +584,7 @@ source: pdf
 
 11. W przypadku uznania przez dewelopera wady istotnej w protokole, o którym mowa w ust. 3, stosuje się przepisy ust. 6–8, z tym że po bezskutecznym upływie terminu na usunięcie wady istotnej nabywca może odstąpić od umowy.
 
-12. W przypadku odmowy dokonania odbioru ze względu na wadę istotną strony ustalają nowy termin odbioru umożliwiający deweloperowi usunięcie tej wady przed dokonaniem powtórnego odbioru. Do powtórnego odbioru stosuje się przepisy ust. 2–
-
-9.
+12. W przypadku odmowy dokonania odbioru ze względu na wadę istotną strony ustalają nowy termin odbioru umożliwiający deweloperowi usunięcie tej wady przed dokonaniem powtórnego odbioru. Do powtórnego odbioru stosuje się przepisy ust. 2–9.
 
 13. Odmowa dokonania odbioru ze względu na wadę istotną w ramach powtórnego odbioru wymaga przedstawienia przez nabywcę opinii rzeczoznawcy budowlanego. Nabywca występuje z wnioskiem o wydanie opinii przez rzeczoznawcę budowlanego w terminie miesiąca od dnia odmowy.
 
@@ -639,9 +643,9 @@ source: pdf
 
 2. W przypadku skorzystania przez nabywcę z prawa odstąpienia, o którym mowa w art. 43 ust. 1, umowa uważana jest za niezawartą, a nabywca nie ponosi żadnych kosztów związanych z odstąpieniem od umowy.
 
-3. Deweloper ma obowiązek niezwłocznie, jednak nie później niż w terminie 30 dni od dnia otrzymania oświadczenia nabywcy o odstąpieniu od umowy, zwrócić nabywcy środki wypłacone deweloperowi przez bank lub kasę z otwartego mieszkaniowego rachunku powierniczego w związku z realizacją umowy deweloperskiej albo umowy, o której mowa w art. 2 ust. 1 pkt 2, 3 lub 5.
+3. Deweloper ma obowiązek niezwłocznie, jednak niepóźniej niż w terminie 30 dni od dnia otrzymania oświadczenia nabywcy o odstąpieniu od umowy, zwrócić nabywcy środki wypłacone deweloperowi przez bank lub kasę z otwartego mieszkaniowego rachunku powierniczego w związku z realizacją umowy deweloperskiej albo umowy, o której mowa w art. 2 ust. 1 pkt 2, 3 lub 5.
 
-4. W terminie 30 dni od dnia otrzymania oświadczenia nabywcy o odstąpieniu od umowy deweloper przekazuje do Ubezpieczeniowego Funduszu Gwarancyjnego, o którym mowa w rozdziale 7 ustawy z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (Dz. U. z 2023 r. poz. 2500), zwanego dalej „Ubezpieczeniowym Funduszem Gwarancyjnym”, w celu realizacji przez ten fundusz zwrotu wpłat nabywców w przypadku określonym w art. 48 ust. 1 pkt 6, informację o wysokości środków zwróconych nabywcy w związku z odstąpieniem przez niego od umowy i dacie dokonania zwrotu tych środków.
+4. W terminie 30 dni od dnia otrzymania oświadczenia nabywcy o odstąpieniu od umowy deweloper przekazuje do Ubezpieczeniowego Funduszu Gwarancyjnego, o którym mowa w rozdziale 7 ustawy z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (Dz. U. z 2025 r. poz. 367, z późn. zm. ), zwanego dalej „Ubezpieczeniowym Funduszem Gwarancyjnym”, w celu realizacji przez ten fundusz zwrotu wpłat nabywców w przypadku określonym w art. 48 ust. 1 pkt 6, informację o wysokości środków zwróconych nabywcy w związku z odstąpieniem przez niego od umowy i dacie dokonania zwrotu tych środków.
 
 **Art. 45.**
 
@@ -718,7 +722,7 @@ source: pdf
 
 4. Składka przekazana na Fundusz nie podlega zwrotowi.
 
-5. Deweloper dokonuje wyliczenia wysokości składki na Fundusz i wpłaca ją do banku lub kasy prowadzących mieszkaniowy rachunek powierniczy w terminie 7 dni od dnia dokonania wpłaty, o której mowa w ust. 1, i nie później niż przed wypłatą środków na rzecz dewelopera. Bank lub kasa odprowadza tę składkę do Funduszu w terminie 7 dni od dnia wpłaty składki przez dewelopera i nie później niż w dniu wypłaty środków na rzecz dewelopera.
+5. Deweloper dokonuje wyliczenia wysokości składki na Fundusz i wpłaca ją do banku lub kasy prowadzących mieszkaniowy rachunek powierniczy w terminie 7 dni od dnia dokonania wpłaty, o której mowa w ust. 1, i niepóźniej niż przed wypłatą środków na rzecz dewelopera. Bank lub kasa odprowadza tę składkę do Funduszu w terminie 7 dni od dnia wpłaty składki przez dewelopera i niepóźniej niż w dniu wypłaty środków na rzecz dewelopera.
 
 6. Wysokość składki na Fundusz jest wyliczana według stawki procentowej obowiązującej w dniu rozpoczęcia sprzedaży lokali mieszkalnych lub domów jednorodzinnych w ramach danego przedsięwzięcia deweloperskiego lub zadania inwestycyjnego.
 
@@ -750,7 +754,8 @@ source: pdf
     - **i)** informacja o wydaniu przez sędziego-komisarza postanowienia o udzieleniu zgody na zaprzestanie dalszego prowadzenia przedsięwzięcia deweloperskiego na podstawie art. 425h ust. 1 ustawy z dnia 28 lutego 2003 r. – Prawo upadłościowe wraz z informacją o dacie jego uprawomocnienia się,
     - **j)** informacja o wydaniu przez sędziego-komisarza postanowienia o wyrażeniu zgody na sprzedaż nieruchomości, na której jest prowadzone przedsięwzięcie deweloperskie, przedsiębiorcy, który zobowiąże się do kontynuacji przedsięwzięcia deweloperskiego, na podstawie art. 425l ust. 1 ustawy z dnia 28 lutego 2003 r. – Prawo upadłościowe, wraz z oznaczeniem tego przedsiębiorcy,
     - **k)** informacja o wydaniu postanowienia sądu o zatwierdzeniu układu, o którym mowa w art. 425p ustawy z dnia 28 lutego 2003 r. – Prawo upadłościowe,
-    - **l)** informacja o niewydaniu przez sędziego-komisarza postanowienia w przedmiocie dalszego prowadzenia przedsięwzięcia deweloperskiego w terminie 3 miesięcy od dnia ogłoszenia upadłości, o której mowa w art. 425e ust. 2b ustawy z dnia 28 lutego 2003 r. – Prawo upadłościowe, <m) nazwa grupy kapitałowej w rozumieniu art. 4 pkt 14 ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów, do której przynależy deweloper realizujący przedsięwzięcie deweloperskie lub zadanie inwestycyjne, oraz numer identyfikacji podatkowej (NIP), o ile taki został tej grupie kapitałowej nadany, i numer identyfikacyjny REGON, o ile ta grupa kapitałowa taki posiada;>
+    - **l)** informacja o niewydaniu przez sędziego-komisarza postanowienia w przedmiocie dalszego prowadzenia przedsięwzięcia deweloperskiego w terminie 3 miesięcy od dnia ogłoszenia upadłości, o której mowa w art. 425e ust. 2b ustawy z dnia 28 lutego 2003 r. – Prawo upadłościowe,
+    - **m)** nazwa grupy kapitałowej w rozumieniu art. 4 pkt 14 ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów, do której przynależy deweloper realizujący przedsięwzięcie deweloperskie lub zadanie inwestycyjne, oraz numer identyfikacji podatkowej (NIP), o ile taki został tej grupie kapitałowej nadany, i numer identyfikacyjny REGON, o ile ta grupa kapitałowa taki posiada;
 
 - **2)** nabywcach:
     - **a)** imię (imiona) i nazwisko,
@@ -772,7 +777,8 @@ source: pdf
     - **c)** numer księgi wieczystej nieruchomości, na której jest prowadzone przedsięwzięcie deweloperskie lub zadanie inwestycyjne, a w przypadku braku księgi wieczystej – powierzchnia działki i stan prawny nieruchomości,
     - **d)** numer pozwolenia na budowę oraz nazwa organu, który je wydał, albo numer zgłoszenia budowy, o której mowa w art. 29 ust. 1 pkt 1 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, oraz oznaczenie organu, do którego dokonano zgłoszenia, wraz z informacją o braku wniesienia sprzeciwu przez ten organ,
     - **e)** harmonogram przedsięwzięcia deweloperskiego lub zadania inwestycyjnego,
-    - **f)** rodzaj posiadanego przez dewelopera środka ochrony wpłat nabywców i nazwa banku lub kasy prowadzących mieszkaniowy rachunek powierniczy, <g) planowany termin rozpoczęcia robót budowlanych,
+    - **f)** rodzaj posiadanego przez dewelopera środka ochrony wpłat nabywców i nazwa banku lub kasy prowadzących mieszkaniowy rachunek powierniczy,
+    - **g)** planowany termin rozpoczęcia robót budowlanych,
     - **h)** planowany termin zakończenia robót budowlanych,
     - **i)** liczba lokali mieszkalnych planowanych w ramach przedsięwzięcia deweloperskiego lub zadania inwestycyjnego,
     - **j)** nazwa, pod którą jest prowadzone przedsięwzięcie deweloperskie lub zadanie inwestycyjne, o ile została nadana;
@@ -785,7 +791,8 @@ source: pdf
     - **e)** numer księgi wieczystej nieruchomości objętej umową i adres tej nieruchomości,
     - **f)** termin przeniesienia na nabywcę prawa własności nieruchomości,
     - **g)** data odstąpienia od umowy, o którym mowa w art. 43 ust. 1,
-    - **h)** wysokość środków zwróconych nabywcy, o których mowa w art. 44 ust. 3, oraz data wypłaty tych środków, <i) rodzaj obiektu będącego przedmiotem umowy przez wskazanie lokalu mieszkalnego albo domu jednorodzinnego,
+    - **h)** wysokość środków zwróconych nabywcy, o których mowa w art. 44 ust. 3, oraz data wypłaty tych środków,
+    - **i)** rodzaj obiektu będącego przedmiotem umowy przez wskazanie lokalu mieszkalnego albo domu jednorodzinnego,
     - **j)** cena lokalu mieszkalnego albo domu jednorodzinnego objętego umową,
     - **k)** powierzchnia użytkowa lokalu mieszkalnego albo domu jednorodzinnego objętego umową oraz powierzchnia nieruchomości zabudowanej domem jednorodzinnym objętym umową,
     - **l)** liczba pokoi w lokalu mieszkalnym albo domu jednorodzinnym objętym umową,
@@ -820,16 +827,17 @@ source: pdf
 
 1. Dane i informacje, o których mowa w art. 50 ust. 2, są przekazywane do Ewidencji za pośrednictwem systemu teleinformatycznego przez:
 
-- **1)** bank lub kasę prowadzące mieszkaniowy rachunek powierniczy – w zakresie określonym w art. 50 ust. 2 pkt 1 lit. a–d, f, h, i oraz l, pkt 2 lit. a oraz b, pkt 3 lit. a–d, pkt 4 lit. a, b oraz f, pkt 5 lit. a, c, [d oraz g] <d, g oraz o>, pkt 6 i 7, 2) syndyka – w zakresie określonym w art. 50 ust. 2 pkt 1 lit. e, g, j oraz k, [3) dewelopera – w zakresie określonym w art. 50 ust. 2 pkt 4 lit. c–e oraz pkt 5 lit. b, e, f oraz h]
-- **3)** dewelopera – w zakresie określonym w art. 50 ust. 2 pkt 1 lit. m, pkt 4 lit. c– e oraz g–j oraz pkt 5 lit. b, e, f oraz h–n – niezwłocznie, jednak nie później niż w terminie 7 dni od dnia zdarzenia skutkującego obowiązkiem przekazania danych do Ewidencji.
+- **1)** bank lub kasę prowadzące mieszkaniowy rachunek powierniczy – w zakresie określonym w art. 50 ust. 2 pkt 1 lit. a–d, f, h, i oraz l, pkt 2 lit. a oraz b, pkt 3 lit. a–d, pkt 4 lit. a, b oraz f, pkt 5 lit. a, c, d, g oraz o, pkt 6 i 7,
+- **2)** syndyka – w zakresie określonym w art. 50 ust. 2 pkt 1 lit. e, g, j oraz k,
+- **3)** dewelopera – w zakresie określonym w art. 50 ust. 2 pkt 1 lit. m, pkt 4 lit. c– e oraz g–j oraz pkt 5 lit. b, e, f oraz h–n – niezwłocznie, jednak niepóźniej niż w terminie 7 dni od dnia zdarzenia skutkującego obowiązkiem przekazania danych do Ewidencji.
 
 2. Dane i informacje, o których mowa w art. 50 ust. 2 pkt 2 lit. a–d, są przekazywane przez nabywcę we wniosku, o którym mowa w art. 55 ust. 7.
 
 3. Informacja, o której mowa w art. 50 ust. 2 pkt 2 lit. e, jest uzupełniana przez Ubezpieczeniowy Fundusz Gwarancyjny na podstawie danych gromadzonych w rejestrze PESEL.
 
-4. [Ubezpieczeniowy Fundusz Gwarancyjny jest uprawniony do:] <W celu realizacji zadań określonych w niniejszym rozdziale Ubezpieczeniowy Fundusz Gwarancyjny jest uprawniony do:>
+4. W celu realizacji zadań określonych w niniejszym rozdziale Ubezpieczeniowy Fundusz Gwarancyjny jest uprawniony do:
 
-- **1)** otrzymywania danych z rejestru PESEL na zasadach określonych w art. 46 ust. 1 pkt 5 i w art. 48 ustawy z dnia 24 września 2010 r. o ewidencji ludności (Dz. U. z 2022 r. poz. 1191 oraz z 2023 r. poz. 497, 1394 i 1941);
+- **1)** otrzymywania danych z rejestru PESEL na zasadach określonych w art. 46 ust. 1 pkt 5 i w art. 48 ustawy z dnia 24 września 2010 r. o ewidencji ludności (Dz. U. z 2026 r. poz. 384);
 - **2)** wyszukiwania ksiąg wieczystych w centralnej bazie danych ksiąg wieczystych na zasadach określonych w art. 36 ustawy z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece.
 
 5. Ubezpieczeniowy Fundusz Gwarancyjny oraz osoby w nim zatrudnione, którym zgodnie z ust. 1 pkt 1 udzielono informacji objętych tajemnicą bankową lub tajemnicą zawodową lub je ujawniono, mogą wykorzystać te informacje wyłącznie w celu realizacji zadań określonych w ustawie.
@@ -854,7 +862,7 @@ source: pdf
 - **2)** deweloperom – w zakresie dotyczącym umów, o których mowa w art. 2 ust. 1 i 2, których są stroną, oraz związanych z nimi mieszkaniowych rachunków powierniczych, a także realizacji obowiązków na rzecz Funduszu;
 - **3)** bankom lub kasom – w zakresie dotyczącym prowadzonych przez nie mieszkaniowych rachunków powierniczych, ich powiernika i powierzającego środki, a także realizacji obowiązków na rzecz Funduszu.
 
-**Art. 54.** Dane i informacje gromadzone w Ewidencji usuwa się po upływie 6 lat od dnia ostatniej wypłaty z mieszkaniowego rachunku powierniczego, jednak nie wcześniej niż po upływie 6 lat od dnia spełnienia warunku wypłaty środków z Funduszu, o których mowa w art. 55 ust. 1, 3 i 5.
+**Art. 54.** Dane i informacje gromadzone w Ewidencji usuwa się po upływie 6 lat od dnia ostatniej wypłaty z mieszkaniowego rachunku powierniczego, jednak niewcześniej niż po upływie 6 lat od dnia spełnienia warunku wypłaty środków z Funduszu, o których mowa w art. 55 ust. 1, 3 i 5.
 
 **Art. 55.**
 
@@ -892,12 +900,12 @@ source: pdf
 
 9. Ubezpieczeniowy Fundusz Gwarancyjny może przeprowadzić weryfikację wniosku.
 
-10. Ubezpieczeniowy Fundusz Gwarancyjny wypłaca nabywcy środki, o których mowa w ust. 1 pkt 3, ust. 3 pkt 3 lub ust. 5, nie później niż w terminie 30 dni od dnia złożenia wniosku przez nabywcę. W przypadku wystąpienia okoliczności, o których mowa w art. 43 ust. 1 pkt 11, Ubezpieczeniowy Fundusz Gwarancyjny wypłaca nabywcy środki po uprzednim przedstawieniu przez nabywcę opinii rzeczoznawcy budowlanego potwierdzającej, że zgłoszona wada jest wadą istotną.
+10. Ubezpieczeniowy Fundusz Gwarancyjny wypłaca nabywcy środki, o których mowa w ust. 1 pkt 3, ust. 3 pkt 3 lub ust. 5, niepóźniej niż w terminie 30 dni od dnia złożenia wniosku przez nabywcę. W przypadku wystąpienia okoliczności, o których mowa w art. 43 ust. 1 pkt 11, Ubezpieczeniowy Fundusz Gwarancyjny wypłaca nabywcy środki po uprzednim przedstawieniu przez nabywcę opinii rzeczoznawcy budowlanego potwierdzającej, że zgłoszona wada jest wadą istotną.
 
 11. Termin wypłaty środków, o którym mowa w ust. 10, może być przedłużony w przypadku:
 
 - **1)** konieczności przeprowadzenia przez Ubezpieczeniowy Fundusz Gwarancyjny weryfikacji wniosku, o której mowa w ust. 9, do czasu uzyskania potwierdzenia, że środki mogą zostać wypłacone,
-- **2)** niedoboru środków w Funduszu do czasu zasilenia go środkami wystarczającymi do wypłaty nabywcy środków we wnioskowanej wysokości – jednak nie więcej niż do 90 dni od dnia złożenia wniosku przez nabywcę.
+- **2)** niedoboru środków w Funduszu do czasu zasilenia go środkami wystarczającymi do wypłaty nabywcy środków we wnioskowanej wysokości – jednak niewięcej niż do 90 dni od dnia złożenia wniosku przez nabywcę.
 
 12. W przypadku, o którym mowa w ust. 11 pkt 2, wnioski o wypłatę środków są realizowane zgodnie z kolejnością ich wpływu do Funduszu.
 
@@ -926,7 +934,7 @@ source: pdf
 - **4)** o umowach odpłatnych, których przedmiotem jest:
     - **a)** przeniesienie na nabywcę własności lokalu mieszkalnego oraz praw niezbędnych do korzystania z tego lokalu,
     - **b)** przeniesienie na nabywcę własności nieruchomości zabudowanej domem jednorodzinnym lub użytkowania wieczystego nieruchomości gruntowej i własności domu jednorodzinnego na niej posadowionego stanowiącego odrębną nieruchomość lub przeniesienie ułamkowej części własności tej nieruchomości wraz z prawem do wyłącznego korzystania z części nieruchomości służącej zaspokajaniu potrzeb mieszkaniowych,
-    - **c)** przeniesienie na nabywcę spółdzielczego własnościowego prawa do lokalu mieszkalnego albo do domu jednorodzinnego – z wyłączeniem umowy o dożywocie i umowy zamiany, gromadzone na podstawie art. 84a § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111, z późn. zm. ) i udostępniane przez Szefa Krajowej Administracji Skarbowej.
+    - **c)** przeniesienie na nabywcę spółdzielczego własnościowego prawa do lokalu mieszkalnego albo do domu jednorodzinnego – z wyłączeniem umowy o dożywocie i umowy zamiany, gromadzone na podstawie art. 84a § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622) i udostępniane przez Szefa Krajowej Administracji Skarbowej.
 
 2. W przypadku, o którym mowa w:
 
@@ -952,12 +960,12 @@ source: pdf
 
 - **3)** w przypadku umów, o których mowa w ust. 1 pkt 4 – dane i informacje w zakresie określonym w pkt 2 lit. a–h oraz k, przy czym w przypadku tych umów, jeżeli nabywcy nie został nadany numer PESEL, zamiast tego numeru są gromadzone i przetwarzane dane i informacje o dacie urodzenia i państwie urodzenia nabywcy oraz o serii i numerze dokumentu potwierdzającego tożsamość osoby będącej nabywcą.
 
-4. W przypadku umowy, o której mowa w ust. 1 pkt 4, jeżeli nabywcy została udzielona bonifikata, o której mowa w art. 68 ust. 1 albo 3 albo art. 198k ust. 1 albo 2 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2024 r. poz. 1145, 1222, 1717 i 1881 oraz z 2025 r. poz. 1077 i 1080), przez cenę lokalu mieszkalnego albo domu jednorodzinnego objętego umową rozumie się cenę niepomniejszoną o wysokość bonifikaty.
+4. W przypadku umowy, o której mowa w ust. 1 pkt 4, jeżeli nabywcy została udzielona bonifikata, o której mowa w art. 68 ust. 1 albo 3 albo art. 198k ust. 1 albo 2 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2026 r. poz. 399), przez cenę lokalu mieszkalnego albo domu jednorodzinnego objętego umową rozumie się cenę niepomniejszoną o wysokość bonifikaty.
 
 **Art. 56c.** Dane i informacje:
 
-- **1)** w zakresie umów, o których mowa w art. 2 ust. 1, są przekazywane do Portalu DOM przez Ubezpieczeniowy Fundusz Gwarancyjny niezwłocznie, nie później niż w terminie 7 dni od dnia przekazania tych danych lub informacji do Ewidencji;
-- **2)** o umowach, o których mowa w art. 3 pkt 1 i art. 4 pkt 1, są przekazywane do Portalu DOM za pośrednictwem prowadzonego przez Ubezpieczeniowy Fundusz Gwarancyjny systemu teleinformatycznego przez dewelopera albo przedsiębiorcę innego niż deweloper niezwłocznie, nie później niż w terminie 7 dni od dnia zawarcia umowy, której te dane lub informacje dotyczą;
+- **1)** w zakresie umów, o których mowa w art. 2 ust. 1, są przekazywane do Portalu DOM przez Ubezpieczeniowy Fundusz Gwarancyjny niezwłocznie, niepóźniej niż w terminie 7 dni od dnia przekazania tych danych lub informacji do Ewidencji;
+- **2)** o umowach, o których mowa w art. 3 pkt 1 i art. 4 pkt 1, są przekazywane do Portalu DOM za pośrednictwem prowadzonego przez Ubezpieczeniowy Fundusz Gwarancyjny systemu teleinformatycznego przez dewelopera albo przedsiębiorcę innego niż deweloper niezwłocznie, niepóźniej niż w terminie 7 dni od dnia zawarcia umowy, której te dane lub informacje dotyczą;
 - **3)** o umowach, o których mowa w art. 56b ust. 1 pkt 4, są udostępniane do prowadzonego przez Ubezpieczeniowy Fundusz Gwarancyjny systemu teleinformatycznego przez Szefa Krajowej Administracji Skarbowej.
 
 **Art. 56d.**
@@ -1004,16 +1012,16 @@ source: pdf
 
 3. Informacje statystyczne, o których mowa w art. 56a ust. 2 pkt 2, są generowane lub opracowywane i udostępniane podmiotowi, o którym mowa w ust. 1, na jego wniosek złożony w postaci elektronicznej opatrzony kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym.
 
-4. Informacje statystyczne, o których mowa w art. 56a ust. 2 pkt 2, są udostępniane podmiotowi, o którym mowa w ust. 1 pkt 1–7, w postaci elektronicznej za pomocą środków komunikacji elektronicznej na zasadach określonych w ustawie z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2024 r. poz. 1557 i 1717 oraz z 2025 r. poz. 1006, 1019, 1158 i 1301).
+4. Informacje statystyczne, o których mowa w art. 56a ust. 2 pkt 2, są udostępniane podmiotowi, o którym mowa w ust. 1 pkt 1–7, w postaci elektronicznej za pomocą środków komunikacji elektronicznej na zasadach określonych w ustawie z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703 oraz z 2026 r. poz. 160).
 
-5. Udostępnianie informacji statystycznych, o których mowa w art. 56a ust. 2 pkt 2, podmiotowi, o którym mowa w ust. 1 pkt 8, odbywa się na zasadach określonych w art. 13 ust. 1 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2024 r. poz. 1799).
+5. Udostępnianie informacji statystycznych, o których mowa w art. 56a ust. 2 pkt 2, podmiotowi, o którym mowa w ust. 1 pkt 8, odbywa się na zasadach określonych w art. 13 ust. 1 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2024 r. poz. 1799, z 2025 r. poz. 1792 oraz z 2026 r. poz. 507 i 548).
 
 **Art. 56f.**
 
 1. Ubezpieczeniowy Fundusz Gwarancyjny upublicznia w Portalu DOM, w tym na mapie, następujące informacje statystyczne:
 
-- **1)** o średnich cenach transakcyjnych lokali mieszkalnych albo domów jednorodzinnych lub średnich cenach transakcyjnych m2 powierzchni użytkowej lokali mieszkalnych albo domów jednorodzinnych, lub medianach tych cen transakcyjnych oraz
-- **2)** o liczbie transakcji, z których pochodzą ceny transakcyjne uwzględnione przy generowaniu informacji, o których mowa w pkt 1 – z możliwością dokonania przez użytkownika Portalu DOM dyspozycji ich zawężenia do wybranej lokalizacji, charakterystyki nieruchomości lub transakcji oraz okresu nie dłuższego niż dwa lata poprzedzające dokonanie dyspozycji takiego zawężenia.
+- **1)** o średnich cenach transakcyjnych lokali mieszkalnych albo domów jednorodzinnych lub średnich cenach transakcyjnych m powierzchni użytkowej lokali mieszkalnych albo domów jednorodzinnych, lub medianach tych cen transakcyjnych oraz
+- **2)** o liczbie transakcji, z których pochodzą ceny transakcyjne uwzględnione przy generowaniu informacji, o których mowa w pkt 1 – z możliwością dokonania przez użytkownika Portalu DOM dyspozycji ich zawężenia do wybranej lokalizacji, charakterystyki nieruchomości lub transakcji oraz okresu niedłuższego niż dwa lata poprzedzające dokonanie dyspozycji takiego zawężenia.
 
 2. Położenie nieruchomości w celu upublicznienia na mapie informacji statystycznych, o których mowa w ust. 1, jest ustalane przez Ubezpieczeniowy Fundusz Gwarancyjny w szczególności na podstawie numeru działki i identyfikatora działki.
 
@@ -1021,8 +1029,8 @@ source: pdf
 
 4. Informacje statystyczne, o których mowa w ust. 1, są upubliczniane, jeżeli dla łącznie wybranych przez użytkownika Portalu DOM lokalizacji, okresu i charakterystyki nieruchomości lub transakcji są spełnione łącznie następujące warunki:
 
-- **1)** liczba lokali mieszkalnych albo domów jednorodzinnych jest nie niższa niż sześć;
-- **2)** liczba różnych nabywców jest nie niższa niż sześć.
+- **1)** liczba lokali mieszkalnych albo domów jednorodzinnych jest nieniższa niż sześć;
+- **2)** liczba różnych nabywców jest nieniższa niż sześć.
 
 5. Upublicznianie informacji statystycznych zgodnie z ust. 1 następuje w sposób, który uniemożliwia identyfikację nabywców i nieruchomości.
 
@@ -1055,7 +1063,7 @@ source: pdf
 - **3)** otwartym mieszkaniowym rachunku powierniczym bez przeprowadzenia kontroli zakończenia każdego z etapów przedsięwzięcia deweloperskiego lub zadania inwestycyjnego zgodnie z art. 17 ust. 4–6,
 - **4)** otwartym mieszkaniowym rachunku powierniczym niezgodnie z art. 17 ust. 8 – podlega grzywnie, karze ograniczenia wolności albo karze pozbawienia wolności do lat 2.
 
-**Art. 63.** Orzekanie w sprawach o czyny, o których mowa w art. 58 < i art. 60c>, następuje w trybie przepisów ustawy z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2022 r. poz. 1124 oraz z 2023 r. poz. 1963).
+**Art. 63.** Orzekanie w sprawach o czyny, o których mowa w art. 58 i art. 60c, następuje w trybie przepisów ustawy z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2025 r. poz. 860, z późn. zm. ).
 
 #### Rozdział 10 Zmiany w przepisach
 
@@ -1065,7 +1073,7 @@ source: pdf
 
 **Art. 76.**
 
-1. Do przedsięwzięć deweloperskich, w przypadku których rozpoczęcie sprzedaży nastąpiło przed dniem wejścia w życie niniejszej ustawy i przed tym dniem zawarto co najmniej jedną umowę deweloperską w rozumieniu art. 3 pkt 5 ustawy uchylanej w art. 80, w okresie 2 lat od dnia wejścia w życie niniejszej ustawy stosuje się przepisy dotychczasowe oraz przepisy art. 10 ust. 1–3, art. 11 oraz art. 43 ust. 1 pkt 7 i 9 niniejszej ustawy.
+1. Do przedsięwzięć deweloperskich, w przypadku których rozpoczęcie sprzedaży nastąpiło przed dniem wejścia w życie niniejszej ustawy i przed tym dniem zawarto co najmniej jedną umowę deweloperską w rozumieniu art. 3 pkt 5 ustawy uchylanej w art. 80, w okresie 2 lat od dnia wejścia w życie niniejszej ustawy stosuje się przepisy dotychczasowe oraz przepisy art. 10 ust. 1– 3, art. 11 oraz art. 43 ust. 1 pkt 7 i 9 niniejszej ustawy.
 
 1a. Wysokość składki na Deweloperski Fundusz Gwarancyjny dla przedsięwzięć deweloperskich, o których mowa w ust. 1, w ramach których deweloper zawiera umowy deweloperskie lub umowy, o których mowa w art. 2 ust. 1 pkt 2, 3 lub 5 lub ust. 2, jest wyliczana według stawki procentowej obowiązującej w dniu 1 lipca 2022 r.
 
@@ -1079,14 +1087,14 @@ source: pdf
 
 1. Do umów o prowadzenie mieszkaniowego rachunku powierniczego, o którym mowa w art. 5 ustawy uchylanej w art. 80, stosuje się przepisy dotychczasowe oraz przepisy art. 10 ust. 1–3 i art. 11 niniejszej ustawy.
 
-2. Do umów o prowadzenie mieszkaniowego rachunku powierniczego, o którym mowa w art. 5 ustawy uchylanej w art. 80, których stroną był bank, wobec którego przed dniem wejścia w życie niniejszej ustawy nastąpiło spełnienie warunku gwarancji w rozumieniu art. 2 pkt 57 lit. a lub b ustawy zmienianej w art. 75, w zakresie ustalania roszczeń z tytułu wypłat środków gwarantowanych, stosuje się przepisy dotychczasowe.
+2. Do umów o prowadzenie mieszkaniowego rachunku powierniczego, o którym mowa w art. 5 ustawy uchylanej w art. 80, których stroną był bank, wobec którego przed dniem wejścia w życie niniejszej ustawy nastąpiło spełnienie warunku gwarancji w rozumieniu art. 2 pkt 57 lit. a lub b ustawy zmienianej w art. 75 , w zakresie ustalania roszczeń z tytułu wypłat środków gwarantowanych, stosuje się przepisy dotychczasowe.
 
-**Art. 79.** Do roszczeń nabywcy, o których mowa w art. 19 ust. 3 ustawy zmienianej w art. 66, które:
+**Art. 79.** Do roszczeń nabywcy, o których mowa w art. 19 ust. 3 ustawy zmienianej w art. 66 , które:
 
 - **1)** powstały i zostały wpisane do księgi wieczystej przed dniem wejścia w życie niniejszej ustawy,
 - **2)** powstały przed dniem wejścia w życie niniejszej ustawy i zostały wpisane do księgi wieczystej po dniu wejścia w życie niniejszej ustawy – stosuje się przepisy ustawy zmienianej w art. 66 w brzmieniu dotychczasowym.
 
-**Art. 80.** Traci moc ustawa z dnia 16 września 2011 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego (Dz. U. z 2019 r. poz. 1805, z 2020 r. poz. 471 oraz z 2021 r. poz. 1177).
+**Art. 80.** Traci moc ustawa z dnia 16 września 2011 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego (Dz. U. z 2021 r. poz. 1445).
 
 **Art. 81.** Ustawa wchodzi w życie po upływie 12 miesięcy od dnia ogłoszenia , z wyjątkiem:
 

@@ -2,10 +2,10 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych.*
 
-Łącznie: **850** orzeczeń
-(pominięto 1074 orzeczeń sądów rejonowych)
+Łącznie: **876** orzeczeń
+(pominięto 1110 orzeczeń sądów rejonowych)
 
-## art. 1 (64)
+## art. 1 (65)
 
 - 2011-12-12 | SN | [I UZP 4/11](https://www.saos.org.pl/judgments/96556) | Uchwała ★
 - 2012-01-17 | SN | [I UK 195/11](https://www.saos.org.pl/judgments/96810) | Wyrok ★
@@ -50,6 +50,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 1997 r. o rehabilitacji zawo
 - 2012-11-29 | SO | [III AUa 553/12](https://www.saos.org.pl/judgments/3175) | Wyrok
 - 2014-06-03 | SO | [III APz 11/14](https://www.saos.org.pl/judgments/51253) | Postanowienie
 - 2021-09-24 | SO | [III AUa 595/21](https://www.saos.org.pl/judgments/451289) | Uzasadnienie
+- 2026-06-10 | SO | [VII Ua 18/26](https://www.saos.org.pl/judgments/550301) | Wyrok
 - 2021-08-04 | SO | [VII Ua 80/20](https://www.saos.org.pl/judgments/447905) | Wyrok
 - 2016-01-20 | SO | [VII U 1193/14](https://www.saos.org.pl/judgments/321037) | Wyrok
 - 2024-10-10 | SO | [VIII Ua 39/23](https://www.saos.org.pl/judgments/521977) | Uzasadnienie
@@ -128,7 +129,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 1997 r. o rehabilitacji zawo
 - 2016-02-22 | SO | [VIII U 3750/14](https://www.saos.org.pl/judgments/205073) | Zarządzenie
 - 2014-10-02 | SO | [III Ca 584/14](https://www.saos.org.pl/judgments/72189) | Uzasadnienie
 
-## art. 3 (150)
+## art. 3 (152)
 
 - 2007-10-23 | TK | [P 28/07](https://www.saos.org.pl/judgments/108114) | Wyrok ★
 - 2011-08-09 | SN | [I UK 52/11](https://www.saos.org.pl/judgments/95599) | Wyrok ★
@@ -249,6 +250,8 @@ Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 1997 r. o rehabilitacji zawo
 - 2015-10-14 | SO | [VI U 191/15](https://www.saos.org.pl/judgments/187936) | Wyrok
 - 2015-06-24 | SO | [VI U 60/15](https://www.saos.org.pl/judgments/288815) | Wyrok
 - 2015-05-18 | SO | [VI U 472/14](https://www.saos.org.pl/judgments/181063) | Wyrok
+- 2026-08-20 | SO | [VIII U 2140/26](https://www.saos.org.pl/judgments/550491) | Uzasadnienie
+- 2026-05-11 | SO | [VIII Ua 3/26](https://www.saos.org.pl/judgments/548676) | Uzasadnienie
 - 2025-11-27 | SO | [VIII Ua 47/25](https://www.saos.org.pl/judgments/539383) | Uzasadnienie
 - 2025-11-27 | SO | [VIII Ua 33/25](https://www.saos.org.pl/judgments/539382) | Uzasadnienie
 - 2025-10-27 | SO | [VIII Ua 54/25](https://www.saos.org.pl/judgments/536833) | Uzasadnienie
@@ -281,7 +284,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 1997 r. o rehabilitacji zawo
 - 2014-10-02 | SO | [III Ca 584/14](https://www.saos.org.pl/judgments/72189) | Uzasadnienie
 - 2014-05-13 | SO | [VII Ua 43/14](https://www.saos.org.pl/judgments/46533) | Uzasadnienie
 
-## art. 4 (321)
+## art. 4 (340)
 
 - 2008-07-18 | TK | [P 27/07](https://www.saos.org.pl/judgments/108582) | Wyrok ★
 - 2006-11-15 | TK | [P 23/05](https://www.saos.org.pl/judgments/107639) | Wyrok ★
@@ -302,6 +305,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 1997 r. o rehabilitacji zawo
 - 2000-12-08 | SN | [II UKN 134/00](https://www.saos.org.pl/judgments/80150) | Wyrok ★
 - 2000-01-12 | SN | [II UKN 299/99](https://www.saos.org.pl/judgments/79472) | Wyrok ★
 - 2005-12-16 | SN | [II UK 77/05](https://www.saos.org.pl/judgments/83952) | Postanowienie
+- 2025-07-18 | SO | [III AUa 23/25](https://www.saos.org.pl/judgments/551483) | Wyrok
 - 2025-07-16 | SO | [III AUa 311/25](https://www.saos.org.pl/judgments/535619) | Wyrok
 - 2025-03-20 | SO | [III AUa 175/24](https://www.saos.org.pl/judgments/531369) | Wyrok
 - 2024-05-28 | SO | [III AUa 521/23](https://www.saos.org.pl/judgments/525842) | Wyrok
@@ -347,7 +351,16 @@ Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 1997 r. o rehabilitacji zawo
 - 2012-10-05 | SO | [III AUa 467/12](https://www.saos.org.pl/judgments/2364) | Wyrok
 - 2009-05-12 | SO | [III AUa 270/09](https://www.saos.org.pl/judgments/46865) | Wyrok
 - 2018-10-31 | SO | [I ACa 504/17](https://www.saos.org.pl/judgments/396656) | Uzasadnienie
+- 2026-10-29 | SO | [IV U 11/26](https://www.saos.org.pl/judgments/556206) | Wyrok
+- 2026-09-15 | SO | [VI U 295/24](https://www.saos.org.pl/judgments/556265) | Wyrok
+- 2026-09-14 | SO | [VI U 269/24](https://www.saos.org.pl/judgments/556031) | Wyrok
+- 2026-08-07 | SO | [VI U 1/26](https://www.saos.org.pl/judgments/554967) | Wyrok
+- 2026-08-07 | SO | [VII Ua 39/26](https://www.saos.org.pl/judgments/552688) | Wyrok
+- 2026-06-25 | SO | [VI U 123/25](https://www.saos.org.pl/judgments/552273) | Wyrok
+- 2026-06-10 | SO | [VII Ua 18/26](https://www.saos.org.pl/judgments/550301) | Wyrok
 - 2026-05-13 | SO | [VII U 1319/25](https://www.saos.org.pl/judgments/547754) | Wyrok
+- 2026-05-05 | SO | [VI U 231/25](https://www.saos.org.pl/judgments/551675) | Wyrok
+- 2026-04-27 | SO | [VI U 541/25](https://www.saos.org.pl/judgments/551677) | Wyrok
 - 2026-04-13 | SO | [VII Ua 5/26](https://www.saos.org.pl/judgments/545132) | Wyrok
 - 2026-04-09 | SO | [VII U 1602/23](https://www.saos.org.pl/judgments/545237) | Wyrok
 - 2026-04-07 | SO | [VII U 1460/25](https://www.saos.org.pl/judgments/546603) | Wyrok
@@ -391,6 +404,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 1997 r. o rehabilitacji zawo
 - 2023-11-09 | SO | [VI U 165/22](https://www.saos.org.pl/judgments/511510) | Wyrok
 - 2023-11-06 | SO | [VI U 90/22](https://www.saos.org.pl/judgments/511653) | Wyrok
 - 2023-10-16 | SO | [VII Ua 11/23](https://www.saos.org.pl/judgments/512280) | Wyrok
+- 2023-09-21 | SO | [VI U 216/22](https://www.saos.org.pl/judgments/556606) | Wyrok
 - 2023-09-05 | SO | [VI U 273/21](https://www.saos.org.pl/judgments/511561) | Wyrok
 - 2023-08-08 | SO | [VI U 199/21](https://www.saos.org.pl/judgments/511525) | Wyrok
 - 2023-07-07 | SO | [VI U 499/22](https://www.saos.org.pl/judgments/511618) | Wyrok
@@ -493,6 +507,14 @@ Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 1997 r. o rehabilitacji zawo
 - 2015-05-18 | SO | [VI U 472/14](https://www.saos.org.pl/judgments/181063) | Wyrok
 - 2014-08-29 | SO | [IV Ua 22/13](https://www.saos.org.pl/judgments/73357) | Wyrok
 - 2014-04-16 | SO | [IV Ua 45/13](https://www.saos.org.pl/judgments/52342) | Wyrok
+- 2026-10-26 | SO | [VIII U 2711/26](https://www.saos.org.pl/judgments/555576) | Uzasadnienie
+- 2026-08-27 | SO | [VIII Ua 30/26](https://www.saos.org.pl/judgments/551215) | Uzasadnienie
+- 2026-08-20 | SO | [VI Ua 6/26](https://www.saos.org.pl/judgments/552013) | Uzasadnienie
+- 2026-08-20 | SO | [VIII U 2140/26](https://www.saos.org.pl/judgments/550491) | Uzasadnienie
+- 2026-08-10 | SO | [VIII Ua 36/26](https://www.saos.org.pl/judgments/550450) | Uzasadnienie
+- 2026-06-15 | SO | [VIII U 906/26](https://www.saos.org.pl/judgments/551196) | Uzasadnienie
+- 2026-05-11 | SO | [VIII Ua 3/26](https://www.saos.org.pl/judgments/548676) | Uzasadnienie
+- 2026-01-13 | SO | [VIII U 2918/25](https://www.saos.org.pl/judgments/548631) | Uzasadnienie
 - 2025-10-20 | SO | [VIII U 906/25](https://www.saos.org.pl/judgments/537027) | Uzasadnienie
 - 2025-08-19 | SO | [VIII U 1243/25](https://www.saos.org.pl/judgments/535089) | Uzasadnienie
 - 2025-04-25 | SO | [VIII Ua 94/23](https://www.saos.org.pl/judgments/529560) | Uzasadnienie
@@ -622,6 +644,10 @@ Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 1997 r. o rehabilitacji zawo
 - 2023-09-05 | SO | [VI U 273/21](https://www.saos.org.pl/judgments/511561) | Wyrok
 - 2023-08-08 | SO | [VI U 199/21](https://www.saos.org.pl/judgments/511525) | Wyrok
 
+## art. 4 § 29 (1)
+
+- 2026-05-11 | SO | [VIII Ua 3/26](https://www.saos.org.pl/judgments/548676) | Uzasadnienie
+
 ## art. 4 § 30 (4)
 
 - 2023-06-27 | SO | [VII Ua 26/23](https://www.saos.org.pl/judgments/493245) | Wyrok
@@ -629,7 +655,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 1997 r. o rehabilitacji zawo
 - 2016-09-12 | SO | [VIII Ua 35/16](https://www.saos.org.pl/judgments/246616) | Uzasadnienie
 - 2016-08-05 | SO | [VIII Ua 29/16](https://www.saos.org.pl/judgments/241823) | Uzasadnienie
 
-## art. 5 (89)
+## art. 5 (93)
 
 - 2006-03-21 | TK | [K 13/05](https://www.saos.org.pl/judgments/107587) | Wyrok ★
 - 2010-01-20 | SN | [II UK 154/09](https://www.saos.org.pl/judgments/165165) | Wyrok ★
@@ -662,6 +688,9 @@ Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 1997 r. o rehabilitacji zawo
 - 2013-06-27 | SO | [III AUa 1563/12](https://www.saos.org.pl/judgments/20119) | Wyrok
 - 2012-11-23 | SO | [III AUa 859/12](https://www.saos.org.pl/judgments/3798) | Wyrok
 - 2012-11-20 | SO | [III AUa 504/12](https://www.saos.org.pl/judgments/3422) | Wyrok
+- 2026-08-07 | SO | [VII Ua 39/26](https://www.saos.org.pl/judgments/552688) | Wyrok
+- 2026-06-10 | SO | [VII Ua 18/26](https://www.saos.org.pl/judgments/550301) | Wyrok
+- 2026-04-27 | SO | [VI U 541/25](https://www.saos.org.pl/judgments/551677) | Wyrok
 - 2026-04-09 | SO | [VII U 1602/23](https://www.saos.org.pl/judgments/545237) | Wyrok
 - 2021-08-06 | SO | [VII U 149/20](https://www.saos.org.pl/judgments/448915) | Wyrok
 - 2021-07-21 | SO | [IV U 876/20](https://www.saos.org.pl/judgments/467075) | Wyrok
@@ -682,6 +711,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 1997 r. o rehabilitacji zawo
 - 2016-01-13 | SO | [IV U 647/15](https://www.saos.org.pl/judgments/310827) | Wyrok
 - 2015-11-05 | SO | [VII U 498/15](https://www.saos.org.pl/judgments/307899) | Wyrok
 - 2014-04-16 | SO | [IV Ua 45/13](https://www.saos.org.pl/judgments/52342) | Wyrok
+- 2026-06-22 | SO | [VIII Ua 10/26](https://www.saos.org.pl/judgments/548669) | Uzasadnienie
 - 2025-07-29 | SO | [VIII U 1167/24](https://www.saos.org.pl/judgments/535085) | Uzasadnienie
 - 2024-11-27 | SO | [VIII U 296/23](https://www.saos.org.pl/judgments/517044) | Uzasadnienie
 - 2024-09-23 | SO | [VIII U 1742/23](https://www.saos.org.pl/judgments/524348) | Uzasadnienie
@@ -721,7 +751,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 1997 r. o rehabilitacji zawo
 - 2014-05-27 | SO | [VIII U 1184/13](https://www.saos.org.pl/judgments/48194) | Zarządzenie
 - 2014-03-28 | SO | [VIII U 4466/12](https://www.saos.org.pl/judgments/40627) | Uzasadnienie
 
-## art. 6 (84)
+## art. 6 (91)
 
 - 2007-10-30 | TK | [P 28/06](https://www.saos.org.pl/judgments/108113) | Wyrok ★
 - 2007-10-23 | TK | [P 28/07](https://www.saos.org.pl/judgments/108114) | Wyrok ★
@@ -741,6 +771,9 @@ Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 1997 r. o rehabilitacji zawo
 - 2013-06-27 | SO | [III AUa 1563/12](https://www.saos.org.pl/judgments/20119) | Wyrok
 - 2009-05-12 | SO | [III AUa 270/09](https://www.saos.org.pl/judgments/46865) | Wyrok
 - 2018-02-22 | SO | [I ACz 141/18](https://www.saos.org.pl/judgments/336685) | Postanowienie
+- 2026-10-29 | SO | [IV U 11/26](https://www.saos.org.pl/judgments/556206) | Wyrok
+- 2026-08-07 | SO | [VII Ua 39/26](https://www.saos.org.pl/judgments/552688) | Wyrok
+- 2026-06-10 | SO | [VII Ua 18/26](https://www.saos.org.pl/judgments/550301) | Wyrok
 - 2026-05-13 | SO | [VII U 1319/25](https://www.saos.org.pl/judgments/547754) | Wyrok
 - 2026-04-07 | SO | [VII U 1460/25](https://www.saos.org.pl/judgments/546603) | Wyrok
 - 2026-03-02 | SO | [VII U 430/25](https://www.saos.org.pl/judgments/545131) | Wyrok
@@ -788,6 +821,10 @@ Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 1997 r. o rehabilitacji zawo
 - 2015-06-24 | SO | [VI U 60/15](https://www.saos.org.pl/judgments/288815) | Wyrok
 - 2015-05-18 | SO | [VI U 472/14](https://www.saos.org.pl/judgments/181063) | Wyrok
 - 2014-04-16 | SO | [IV Ua 45/13](https://www.saos.org.pl/judgments/52342) | Wyrok
+- 2026-10-26 | SO | [VIII U 2711/26](https://www.saos.org.pl/judgments/555576) | Uzasadnienie
+- 2026-08-20 | SO | [VIII U 2140/26](https://www.saos.org.pl/judgments/550491) | Uzasadnienie
+- 2026-06-15 | SO | [VIII U 906/26](https://www.saos.org.pl/judgments/551196) | Uzasadnienie
+- 2026-04-13 | SO | [VIII U 2954/25](https://www.saos.org.pl/judgments/548893) | Uzasadnienie
 - 2025-11-27 | SO | [VIII Ua 33/25](https://www.saos.org.pl/judgments/539382) | Uzasadnienie
 - 2025-08-19 | SO | [VIII U 1243/25](https://www.saos.org.pl/judgments/535089) | Uzasadnienie
 - 2025-03-31 | SO | [VIII Ua 3/25](https://www.saos.org.pl/judgments/529465) | Uzasadnienie
@@ -1157,10 +1194,13 @@ Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 1997 r. o rehabilitacji zawo
 - 2009-01-08 | TK | [P 6/07](https://www.saos.org.pl/judgments/109010) | Wyrok ★
 - 2020-10-06 | SO | [VIII Ua 33/20](https://www.saos.org.pl/judgments/422298) | Uzasadnienie
 
-## art. 62 (4)
+## art. 62 (7)
 
 - 1998-10-27 | TK | [Ts 86/98](https://www.saos.org.pl/judgments/205886) | Postanowienie ★
 - 2019-12-17 | SO | [III AUa 724/18](https://www.saos.org.pl/judgments/408421) | Wyrok
+- 2026-08-07 | SO | [VII Ua 39/26](https://www.saos.org.pl/judgments/552688) | Wyrok
+- 2026-06-10 | SO | [VII Ua 18/26](https://www.saos.org.pl/judgments/550301) | Wyrok
+- 2026-04-27 | SO | [VI U 541/25](https://www.saos.org.pl/judgments/551677) | Wyrok
 - 2018-10-26 | SO | [VIII U 835/18](https://www.saos.org.pl/judgments/368514) | Uzasadnienie
 - 2018-05-14 | SO | [VIII U 2377/17](https://www.saos.org.pl/judgments/344929) | Uzasadnienie
 
@@ -1257,8 +1297,10 @@ Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 1997 r. o rehabilitacji zawo
 
 - 2011-12-12 | SN | [I UZP 4/11](https://www.saos.org.pl/judgments/96556) | Uchwała ★
 
-## (ogólnie) (148)
+## (ogólnie) (153)
 
+- 2026-07-23 | SO | [III AUa 105/26](https://www.saos.org.pl/judgments/550550) | Wyrok
+- 2025-11-26 | SO | [III AUa 473/25](https://www.saos.org.pl/judgments/551501) | Wyrok
 - 2025-04-24 | SO | [III AUa 738/24](https://www.saos.org.pl/judgments/537938) | Wyrok
 - 2023-05-09 | SO | [II AKa 15/19](https://www.saos.org.pl/judgments/500510) | Wyrok
 - 2021-02-25 | SO | [III AUa 697/19](https://www.saos.org.pl/judgments/464010) | Wyrok
@@ -1303,6 +1345,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 1997 r. o rehabilitacji zawo
 - 2012-10-17 | SO | [I ACa 431/12](https://www.saos.org.pl/judgments/11351) | Wyrok
 - 2014-05-14 | SO | [III AUz 54/14](https://www.saos.org.pl/judgments/46296) | Postanowienie
 - 2020-06-29 | SO | [III AUa 2329/18](https://www.saos.org.pl/judgments/470377) | Uzasadnienie
+- 2026-06-24 | SO | [VII U 716/24](https://www.saos.org.pl/judgments/549094) | Wyrok
 - 2024-06-21 | SO | [IV Ua 43/23](https://www.saos.org.pl/judgments/509185) | Wyrok
 - 2024-05-31 | SO | [I C 917/23](https://www.saos.org.pl/judgments/499650) | Wyrok
 - 2023-08-17 | SO | [VIII C 19/23](https://www.saos.org.pl/judgments/512422) | Wyrok
@@ -1350,6 +1393,8 @@ Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 1997 r. o rehabilitacji zawo
 - 2013-04-18 | SO | [V U 59/13](https://www.saos.org.pl/judgments/11907) | Wyrok
 - 2013-02-14 | SO | [IV Ua 30/12](https://www.saos.org.pl/judgments/12152) | Wyrok
 - 2019-11-14 | SO | [II Ns 758/14](https://www.saos.org.pl/judgments/398996) | Postanowienie
+- 2026-06-10 | SO | [VIII U 1016/24](https://www.saos.org.pl/judgments/551272) | Uzasadnienie
+- 2026-02-02 | SO | [VIII U 2306/23](https://www.saos.org.pl/judgments/548602) | Uzasadnienie
 - 2025-09-23 | SO | [VIII U 1019/24](https://www.saos.org.pl/judgments/535079) | Uzasadnienie
 - 2025-08-26 | SO | [VIII U 619/24](https://www.saos.org.pl/judgments/535125) | Uzasadnienie
 - 2025-07-16 | SO | [VIII U 2367/20](https://www.saos.org.pl/judgments/535205) | Uzasadnienie

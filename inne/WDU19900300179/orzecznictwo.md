@@ -2,10 +2,10 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 6 kwietnia 1990 r. o Policji.*
 
-Łącznie: **561** orzeczeń
-(pominięto 522 orzeczeń sądów rejonowych)
+Łącznie: **571** orzeczeń
+(pominięto 546 orzeczeń sądów rejonowych)
 
-## art. 1 (39)
+## art. 1 (40)
 
 - 2002-04-10 | TK | [K 26/00](https://www.saos.org.pl/judgments/106031) | Wyrok ★
 - 2000-06-28 | TK | [K 34/99](https://www.saos.org.pl/judgments/206027) | Wyrok ★
@@ -43,6 +43,7 @@ Orzeczenia powołujące: *Ustawa z dnia 6 kwietnia 1990 r. o Policji.*
 - 2015-09-16 | SO | [IV Ka 789/15](https://www.saos.org.pl/judgments/186447) | Wyrok
 - 2014-11-07 | SO | [II Ca 196/14](https://www.saos.org.pl/judgments/134722) | Wyrok
 - 2020-11-10 | SO | [XV Ca 970/20](https://www.saos.org.pl/judgments/435322) | Postanowienie
+- 2026-07-17 | SO | [II K 85/26](https://www.saos.org.pl/judgments/556975) | Uzasadnienie
 - 2020-02-27 | SO | [II K 184/19](https://www.saos.org.pl/judgments/411960) | Uzasadnienie
 - 2017-10-23 | SO | [II K 221/17](https://www.saos.org.pl/judgments/343308) | Zarządzenie
 - 2015-04-27 | SO | [II K 67/15](https://www.saos.org.pl/judgments/216134) | Uzasadnienie
@@ -158,7 +159,7 @@ Orzeczenia powołujące: *Ustawa z dnia 6 kwietnia 1990 r. o Policji.*
 - 2014-07-29 | SO | [VII Pa 169/14](https://www.saos.org.pl/judgments/55914) | Uzasadnienie
 - 2014-04-04 | SO | [II C 650/11](https://www.saos.org.pl/judgments/145944) | Uzasadnienie
 
-## art. 15 (49)
+## art. 15 (51)
 
 - 1992-10-20 | TK | [K 1/92](https://www.saos.org.pl/judgments/205503) | Wyrok ★
 - 2024-11-07 | SO | [V ACa 741/22](https://www.saos.org.pl/judgments/533184) | Wyrok
@@ -207,6 +208,8 @@ Orzeczenia powołujące: *Ustawa z dnia 6 kwietnia 1990 r. o Policji.*
 - 2017-12-06 | SO | [XVII Ka 1405/17](https://www.saos.org.pl/judgments/324551) | Wyrok
 - 2015-05-27 | SO | [II K 21/15](https://www.saos.org.pl/judgments/196202) | Wyrok
 - 2015-05-18 | SO | [II K 1155/13](https://www.saos.org.pl/judgments/155871) | Wyrok
+- 2026-06-10 | SO | [III Ca 1439/25](https://www.saos.org.pl/judgments/553565) | Uzasadnienie
+- 2026-03-12 | SO | [II K 630/25](https://www.saos.org.pl/judgments/550075) | Uzasadnienie
 - 2023-10-27 | SO | [II K 744/23](https://www.saos.org.pl/judgments/503499) | Uzasadnienie
 - 2016-03-29 | SO | [II K 467/15](https://www.saos.org.pl/judgments/216120) | Uzasadnienie
 
@@ -265,7 +268,7 @@ Orzeczenia powołujące: *Ustawa z dnia 6 kwietnia 1990 r. o Policji.*
 
 - 2020-02-05 | SO | [I ACa 308/19](https://www.saos.org.pl/judgments/408449) | Wyrok
 
-## art. 19 (151)
+## art. 19 (154)
 
 - 2015-11-17 | SN | [III KK 245/15](https://www.saos.org.pl/judgments/243871) | Postanowienie
 - 2025-06-18 | SO | [II AKa 341/24](https://www.saos.org.pl/judgments/545379) | Wyrok
@@ -357,6 +360,8 @@ Orzeczenia powołujące: *Ustawa z dnia 6 kwietnia 1990 r. o Policji.*
 - 2012-04-11 | SO | [II AKa 91/12](https://www.saos.org.pl/judgments/135909) | Wyrok
 - 2012-03-21 | SO | [II AKa 38/12](https://www.saos.org.pl/judgments/268972) | Wyrok
 - 2015-03-04 | SO | [II AKz 162/15](https://www.saos.org.pl/judgments/194347) | Postanowienie
+- 2026-10-26 | SO | [II AKa 65/26](https://www.saos.org.pl/judgments/555337) | Uzasadnienie
+- 2026-08-12 | SO | [II AKa 119/25](https://www.saos.org.pl/judgments/556518) | Uzasadnienie
 - 2026-01-12 | SO | [II AKa 133/22](https://www.saos.org.pl/judgments/542168) | Uzasadnienie
 - 2025-09-29 | SO | [II AKa 70/25](https://www.saos.org.pl/judgments/536629) | Uzasadnienie
 - 2025-08-31 | SO | [II AKa 14/22](https://www.saos.org.pl/judgments/533246) | Uzasadnienie
@@ -399,6 +404,7 @@ Orzeczenia powołujące: *Ustawa z dnia 6 kwietnia 1990 r. o Policji.*
 - 2015-05-15 | SO | [II AKa 46/15](https://www.saos.org.pl/judgments/525708) | Uzasadnienie
 - 2025-06-23 | SO | [III K 527/23](https://www.saos.org.pl/judgments/538431) | Wyrok
 - 2024-10-31 | SO | [VI Ka 196/23](https://www.saos.org.pl/judgments/515931) | Wyrok
+- 2024-07-31 | SO | [III K 367/20](https://www.saos.org.pl/judgments/550642) | Wyrok
 - 2021-07-29 | SO | [III K 181/14](https://www.saos.org.pl/judgments/455172) | Wyrok
 - 2020-03-02 | SO | [IV Ka 1043/19](https://www.saos.org.pl/judgments/420549) | Wyrok
 - 2019-05-15 | SO | [VII Ka 296/19](https://www.saos.org.pl/judgments/381701) | Wyrok
@@ -729,11 +735,12 @@ Orzeczenia powołujące: *Ustawa z dnia 6 kwietnia 1990 r. o Policji.*
 
 - 2018-11-06 | SO | [IV P 6/18](https://www.saos.org.pl/judgments/366471) | Wyrok
 
-## art. 66 (5)
+## art. 66 (6)
 
 - 2023-01-31 | SO | [III APa 24/21](https://www.saos.org.pl/judgments/487283) | Wyrok
 - 2024-04-24 | SO | [VI P 255/22](https://www.saos.org.pl/judgments/511374) | Wyrok
 - 2014-12-03 | SO | [IV Ka 941/14](https://www.saos.org.pl/judgments/127494) | Wyrok
+- 2026-07-24 | SO | [VIII Pa 35/26](https://www.saos.org.pl/judgments/550412) | Uzasadnienie
 - 2025-10-08 | SO | [VIII Pa 162/25](https://www.saos.org.pl/judgments/536860) | Uzasadnienie
 - 2022-04-21 | SO | [IV P 65/21](https://www.saos.org.pl/judgments/465561) | Uzasadnienie
 
@@ -885,8 +892,9 @@ Orzeczenia powołujące: *Ustawa z dnia 6 kwietnia 1990 r. o Policji.*
 - 2016-11-15 | SO | [III AUa 1207/15](https://www.saos.org.pl/judgments/266112) | Wyrok
 - 2022-04-21 | SO | [IV P 65/21](https://www.saos.org.pl/judgments/465561) | Uzasadnienie
 
-## art. 107 (2)
+## art. 107 (3)
 
+- 2026-07-24 | SO | [VIII Pa 35/26](https://www.saos.org.pl/judgments/550412) | Uzasadnienie
 - 2025-10-08 | SO | [VIII Pa 162/25](https://www.saos.org.pl/judgments/536860) | Uzasadnienie
 - 2022-04-21 | SO | [IV P 65/21](https://www.saos.org.pl/judgments/465561) | Uzasadnienie
 
@@ -919,21 +927,25 @@ Orzeczenia powołujące: *Ustawa z dnia 6 kwietnia 1990 r. o Policji.*
 
 - 2002-10-08 | TK | [K 36/00](https://www.saos.org.pl/judgments/106270) | Wyrok ★
 
-## art. 114 (5)
+## art. 114 (7)
 
 - 2017-10-26 | SO | [II AKa 367/17](https://www.saos.org.pl/judgments/325665) | Wyrok
 - 2024-04-24 | SO | [VI P 255/22](https://www.saos.org.pl/judgments/511374) | Wyrok
 - 2022-11-30 | SO | [VII Pa 55/22](https://www.saos.org.pl/judgments/479670) | Wyrok
+- 2026-07-27 | SO | [VIII Pa 30/26](https://www.saos.org.pl/judgments/550410) | Uzasadnienie
+- 2026-07-24 | SO | [VIII Pa 35/26](https://www.saos.org.pl/judgments/550412) | Uzasadnienie
 - 2025-10-08 | SO | [VIII Pa 162/25](https://www.saos.org.pl/judgments/536860) | Uzasadnienie
 - 2022-04-21 | SO | [IV P 65/21](https://www.saos.org.pl/judgments/465561) | Uzasadnienie
 
-## art. 115 (7)
+## art. 115 (9)
 
 - 2023-01-31 | SO | [III APa 24/21](https://www.saos.org.pl/judgments/487283) | Wyrok
 - 2022-05-20 | SO | [III APa 2/21](https://www.saos.org.pl/judgments/472462) | Wyrok
 - 2021-12-02 | SO | [III APa 29/20](https://www.saos.org.pl/judgments/459002) | Wyrok
 - 2018-12-21 | SO | [I ACa 393/18](https://www.saos.org.pl/judgments/376426) | Wyrok
 - 2025-04-17 | SO | [VII Pz 7/25](https://www.saos.org.pl/judgments/543988) | Postanowienie
+- 2026-07-27 | SO | [VIII Pa 30/26](https://www.saos.org.pl/judgments/550410) | Uzasadnienie
+- 2026-07-24 | SO | [VIII Pa 35/26](https://www.saos.org.pl/judgments/550412) | Uzasadnienie
 - 2025-10-08 | SO | [VIII Pa 162/25](https://www.saos.org.pl/judgments/536860) | Uzasadnienie
 - 2022-04-21 | SO | [IV P 65/21](https://www.saos.org.pl/judgments/465561) | Uzasadnienie
 
@@ -1075,8 +1087,9 @@ Orzeczenia powołujące: *Ustawa z dnia 6 kwietnia 1990 r. o Policji.*
 - 1993-09-28 | TK | [P 2/93](https://www.saos.org.pl/judgments/205559) | Wyrok ★
 - 1999-04-23 | SN | [II UKN 608/98](https://www.saos.org.pl/judgments/78994) | Wyrok ★
 
-## art. 168 (1)
+## art. 168 (2)
 
+- 2026-08-12 | SO | [II AKa 119/25](https://www.saos.org.pl/judgments/556518) | Uzasadnienie
 - 2025-11-21 | SO | [VI Ka 104/25](https://www.saos.org.pl/judgments/541357) | Uzasadnienie
 
 ## art. 170 (2)
@@ -1120,7 +1133,7 @@ Orzeczenia powołujące: *Ustawa z dnia 6 kwietnia 1990 r. o Policji.*
 
 - 2015-05-15 | SO | [II AKa 46/15](https://www.saos.org.pl/judgments/525708) | Uzasadnienie
 
-## (ogólnie) (72)
+## (ogólnie) (74)
 
 - 2024-02-21 | SO | [III AUa 31/23](https://www.saos.org.pl/judgments/504909) | Wyrok
 - 2023-03-15 | SO | [II AKa 352/22](https://www.saos.org.pl/judgments/500997) | Wyrok
@@ -1129,6 +1142,7 @@ Orzeczenia powołujące: *Ustawa z dnia 6 kwietnia 1990 r. o Policji.*
 - 2022-11-17 | SO | [III AUa 223/22](https://www.saos.org.pl/judgments/492027) | Wyrok
 - 2022-07-27 | SO | [III AUa 1605/21](https://www.saos.org.pl/judgments/527276) | Wyrok
 - 2022-06-30 | SO | [I ACa 481/21](https://www.saos.org.pl/judgments/473052) | Wyrok
+- 2022-06-15 | SO | [III AUa 1492/21](https://www.saos.org.pl/judgments/555223) | Wyrok
 - 2022-03-29 | SO | [III AUa 1202/21](https://www.saos.org.pl/judgments/475415) | Wyrok
 - 2021-07-07 | SO | [II AKa 366/20](https://www.saos.org.pl/judgments/447700) | Wyrok
 - 2019-12-12 | SO | [III APa 19/19](https://www.saos.org.pl/judgments/405495) | Wyrok
@@ -1186,6 +1200,7 @@ Orzeczenia powołujące: *Ustawa z dnia 6 kwietnia 1990 r. o Policji.*
 - 2014-04-11 | SO | [VI Ka 31/14](https://www.saos.org.pl/judgments/48158) | Wyrok
 - 2025-07-17 | SO | [VII Pz 18/25](https://www.saos.org.pl/judgments/543987) | Postanowienie
 - 2017-11-27 | SO | [XIII Ns 90/17](https://www.saos.org.pl/judgments/319578) | Postanowienie
+- 2026-04-23 | SO | [II K 277/26](https://www.saos.org.pl/judgments/552971) | Uzasadnienie
 - 2023-02-15 | SO | [VI Ka 249/21](https://www.saos.org.pl/judgments/483698) | Uzasadnienie
 - 2022-10-24 | SO | [IV Ko 11/22](https://www.saos.org.pl/judgments/476446) | Uzasadnienie
 - 2021-09-27 | SO | [VIII U 3002/19](https://www.saos.org.pl/judgments/453173) | Zarządzenie

@@ -33,11 +33,10 @@ source: pdf
 
 2. Ustawy nie stosuje się do procedur stanowiących doświadczenie w rozumieniu art. 2 pkt 6 ustawy z dnia 21 stycznia 2005 r. o doświadczeniach na zwierzętach (Dz. U. Nr 33, poz. 289, z późn. zm. ).”;
 
-- **2)** w art. 4: 1342 oraz z 2010 r. Nr 47, poz. 278, Nr 60, poz. 372 i Nr 78, poz.
+- **2)** w art. 4: 1342 oraz z 2010 r. Nr 47, poz. 278, Nr 60, poz. 372 i Nr 78, poz. 513).”;
     - **a)** pkt 12 otrzymuje brzmienie: „12) „szczególnym okrucieństwie” – rozumie się przez to przedsiębranie przez sprawcę działań charakteryzujących się drastycznością form i metod, a zwłaszcza działanie w sposób wyszukany lub powolny, obliczony z premedytacją na zwiększenie rozmiaru cierpień i czasu ich trwania;”,
     - **b)** w pkt 24 kropkę zastępuje się średnikiem i dodaje się pkt 25 w brzmieniu: ,,25) ,,schronisku dla zwierząt” – rozumie się przez to miejsce przeznaczone do opieki nad zwierzętami domowymi spełniające warunki określone w ustawie z dnia 11 marca 2004 r. o ochronie zdrowia zwierząt oraz zwalczaniu chorób zakaźnych zwierząt (Dz. U. z 2008 r. Nr 213, poz.
 
-- **513)** .”;
 - **3)** w art. 6:
     - **a)** ust. 1 otrzymuje brzmienie: „1. Zabrania się zabijania zwierząt, z wyjątkiem:
 

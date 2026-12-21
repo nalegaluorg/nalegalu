@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty*
 
-Łącznie: **643** orzeczeń
-(pominięto 409 orzeczeń sądów rejonowych)
+Łącznie: **649** orzeczeń
+(pominięto 418 orzeczeń sądów rejonowych)
 
 ## art. 1 (3)
 
@@ -65,14 +65,16 @@ Orzeczenia powołujące: *Ustawa z dnia 5 grudnia 1996 r. o zawodach lekarza i l
 - 2014-01-14 | SO | [I ACa 1348/13](https://www.saos.org.pl/judgments/68159) | Wyrok
 - 2018-06-22 | SO | [III Ca 190/18](https://www.saos.org.pl/judgments/351609) | Uzasadnienie
 
-## art. 4 (224)
+## art. 4 (228)
 
 - 2005-10-13 | SN | [IV CK 161/05](https://www.saos.org.pl/judgments/163611) | Wyrok ★
+- 2026-03-03 | SO | [I ACa 2973/23](https://www.saos.org.pl/judgments/552290) | Wyrok
 - 2026-01-12 | SO | [I ACa 1666/25](https://www.saos.org.pl/judgments/543135) | Wyrok
 - 2025-11-18 | SO | [I ACa 203/23](https://www.saos.org.pl/judgments/544875) | Wyrok
 - 2025-07-03 | SO | [I ACa 2462/23](https://www.saos.org.pl/judgments/541967) | Wyrok
 - 2025-03-31 | SO | [I ACa 148/24](https://www.saos.org.pl/judgments/525478) | Wyrok
 - 2025-03-17 | SO | [I ACa 1378/22](https://www.saos.org.pl/judgments/537591) | Wyrok
+- 2025-01-08 | SO | [I ACa 1764/24](https://www.saos.org.pl/judgments/550229) | Wyrok
 - 2024-01-31 | SO | [I ACa 424/21](https://www.saos.org.pl/judgments/494174) | Wyrok
 - 2023-10-09 | SO | [I ACa 2814/22](https://www.saos.org.pl/judgments/494003) | Wyrok
 - 2023-08-31 | SO | [I ACa 1095/22](https://www.saos.org.pl/judgments/493335) | Wyrok
@@ -152,6 +154,7 @@ Orzeczenia powołujące: *Ustawa z dnia 5 grudnia 1996 r. o zawodach lekarza i l
 - 2017-01-26 | SO | [I ACa 760/16](https://www.saos.org.pl/judgments/275839) | Wyrok
 - 2016-12-13 | SO | [V ACa 284/16](https://www.saos.org.pl/judgments/421730) | Wyrok
 - 2016-12-07 | SO | [I ACa 796/16](https://www.saos.org.pl/judgments/273553) | Wyrok
+- 2016-10-19 | SO | [I ACa 413/16](https://www.saos.org.pl/judgments/547868) | Wyrok
 - 2016-10-14 | SO | [I ACa 1712/15](https://www.saos.org.pl/judgments/262682) | Wyrok
 - 2016-09-29 | SO | [I ACa 501/16](https://www.saos.org.pl/judgments/255936) | Wyrok
 - 2016-09-09 | SO | [I ACa 260/16](https://www.saos.org.pl/judgments/250676) | Wyrok
@@ -215,6 +218,7 @@ Orzeczenia powołujące: *Ustawa z dnia 5 grudnia 1996 r. o zawodach lekarza i l
 - 2006-03-07 | SO | [I ACa 752/05](https://www.saos.org.pl/judgments/190919) | Wyrok
 - 2022-04-27 | SO | [II AKa 79/21](https://www.saos.org.pl/judgments/465078) | Uzasadnienie
 - 2023-06-13 | SO | [VIII C 1261/20](https://www.saos.org.pl/judgments/512381) | Wyrok
+- 2022-05-06 | SO | [II C 1269/18](https://www.saos.org.pl/judgments/555536) | Wyrok
 - 2022-04-28 | SO | [III C 1440/17](https://www.saos.org.pl/judgments/478076) | Wyrok
 - 2022-04-19 | SO | [VIII C 234/20](https://www.saos.org.pl/judgments/470609) | Wyrok
 - 2021-12-03 | SO | [II Ca 40/21](https://www.saos.org.pl/judgments/454867) | Wyrok
@@ -512,12 +516,13 @@ Orzeczenia powołujące: *Ustawa z dnia 5 grudnia 1996 r. o zawodach lekarza i l
 - 2015-04-28 | SO | [I C 1083/13](https://www.saos.org.pl/judgments/175852) | Uzasadnienie
 - 2014-03-19 | SO | [III Ca 1175/13](https://www.saos.org.pl/judgments/42706) | Uzasadnienie
 
-## art. 31 (190)
+## art. 31 (192)
 
 - 2008-11-07 | SN | [II CSK 259/08](https://www.saos.org.pl/judgments/89069) | Wyrok ★
 - 2007-04-26 | SN | [II CSK 2/07](https://www.saos.org.pl/judgments/85746) | Wyrok ★
 - 2025-11-18 | SO | [I ACa 203/23](https://www.saos.org.pl/judgments/544875) | Wyrok
 - 2025-03-31 | SO | [I ACa 148/24](https://www.saos.org.pl/judgments/525478) | Wyrok
+- 2025-01-10 | SO | [I ACa 695/23](https://www.saos.org.pl/judgments/552168) | Wyrok
 - 2023-10-05 | SO | [II AKa 270/23](https://www.saos.org.pl/judgments/500821) | Wyrok
 - 2023-08-31 | SO | [I ACa 1095/22](https://www.saos.org.pl/judgments/493335) | Wyrok
 - 2023-02-17 | SO | [I ACa 810/21](https://www.saos.org.pl/judgments/494607) | Wyrok
@@ -689,6 +694,7 @@ Orzeczenia powołujące: *Ustawa z dnia 5 grudnia 1996 r. o zawodach lekarza i l
 - 2014-12-11 | SO | [II C 841/13](https://www.saos.org.pl/judgments/75853) | Wyrok
 - 2014-03-24 | SO | [II Ca 899/13](https://www.saos.org.pl/judgments/50177) | Wyrok
 - 2014-03-19 | SO | [I C 279/11](https://www.saos.org.pl/judgments/238763) | Wyrok
+- 2026-09-01 | SO | [III Ca 1688/25](https://www.saos.org.pl/judgments/552091) | Uzasadnienie
 - 2021-11-30 | SO | [I C 553/18](https://www.saos.org.pl/judgments/452427) | Zarządzenie
 - 2021-04-21 | SO | [III Ca 2481/19](https://www.saos.org.pl/judgments/458023) | Uzasadnienie
 - 2020-07-20 | SO | [II C 1342/17](https://www.saos.org.pl/judgments/432987) | Zarządzenie
@@ -775,11 +781,12 @@ Orzeczenia powołujące: *Ustawa z dnia 5 grudnia 1996 r. o zawodach lekarza i l
 - 2015-09-11 | SO | [V ACa 109/15](https://www.saos.org.pl/judgments/252700) | Postanowienie
 - 2018-06-20 | SO | [II C 133/17](https://www.saos.org.pl/judgments/351076) | Uzasadnienie
 
-## art. 34 (105)
+## art. 34 (106)
 
 - 2007-04-26 | SN | [II CSK 2/07](https://www.saos.org.pl/judgments/85746) | Wyrok ★
 - 2015-04-10 | SN | [III KK 14/15](https://www.saos.org.pl/judgments/168775) | Postanowienie
 - 2025-03-31 | SO | [I ACa 148/24](https://www.saos.org.pl/judgments/525478) | Wyrok
+- 2025-01-10 | SO | [I ACa 695/23](https://www.saos.org.pl/judgments/552168) | Wyrok
 - 2023-10-05 | SO | [II AKa 270/23](https://www.saos.org.pl/judgments/500821) | Wyrok
 - 2023-04-04 | SO | [I ACa 67/21](https://www.saos.org.pl/judgments/494454) | Wyrok
 - 2023-02-17 | SO | [I ACa 810/21](https://www.saos.org.pl/judgments/494607) | Wyrok

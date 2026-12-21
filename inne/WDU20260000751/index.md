@@ -22,8 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-06-05 |
 | Data wydania | 2026-06-10 |
-| Wejście w życie | 2026-06-24 |
-| Ostatnia zmiana | 2026-06-11 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000751) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/751/text.pdf) |
 
 Lista ta ma na celu określenie wytycznych do ustalania, na czym polega dane naruszenie, a osoba przeprowadzająca kontrolę określa odpowiednią kategorię ryzyka z uwzględnieniem konkretnych okoliczności danego naruszenia oraz według oceny stanu faktycznego, przy czym naruszenia niewymienione w poniższej liście klasyfikuje się zgodnie z opisami kategorii ryzyka.

@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2022-12-15 |
 | Data wydania | 2022-12-22 |
-| Ostatnia zmiana | 2026-02-27 |
+| Ostatnia zmiana | 2026-11-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20220002731) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2022/2731/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -33,7 +33,7 @@ source: pdf
 
 **Art. 2.**
 
-1. Instytut jest państwowym instytutem badawczym w rozumieniu ustawy z dnia 30 kwietnia 2010 r. o instytutach badawczych (Dz. U. z 2024 r. poz. 534).
+1. Instytut jest państwowym instytutem badawczym w rozumieniu ustawy z dnia 30 kwietnia 2010 r. o instytutach badawczych (Dz. U. z 2026 r. poz. 741).
 
 2. Instytut posiada osobowość prawną.
 
@@ -49,14 +49,15 @@ source: pdf
 
 **Art. 3.** Działalność Instytutu obejmuje:
 
-- **1)** wykonywanie działalności leczniczej, o której mowa w art. 3 ust. 1–3 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2024 r. poz. 799 i 1897 oraz z 2025 r. poz. 129);
+- **1)** wykonywanie działalności leczniczej, o której mowa w art. 3 ust. 1–3 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2026 r. poz. 156 i
+- **972)** ;
 - **2)** określanie i opracowywanie standardów opieki zdrowotnej nad funkcjonariuszami Policji, Straży Granicznej, Państwowej Straży Pożarnej oraz Służby Ochrony Państwa;
-- **3)** określanie i opracowywanie standardów postępowania medycznego na wypadek zagrożenia bezpieczeństwa wewnętrznego państwa, w szczególności zdarzeń o charakterze terrorystycznym w rozumieniu ustawy z dnia 10 czerwca 2016 r. o działaniach antyterrorystycznych (Dz. U. z 2025 r. poz. 194), zdarzeń, w których występuje więcej niż jedna osoba poszkodowana potrzebująca natychmiastowej pomocy medycznej lub w wyniku których duża liczba osób doznaje poważnych obrażeń, a także związanych ze stanami nadzwyczajnymi;
+- **3)** określanie i opracowywanie standardów postępowania medycznego na wypadek zagrożenia bezpieczeństwa wewnętrznego państwa, w szczególności zdarzeń o charakterze terrorystycznym w rozumieniu ustawy z dnia 10 czerwca 2016 r. o działaniach antyterrorystycznych (Dz. U. z 2025 r. poz. 194 oraz z 2026 r. poz. 815), zdarzeń, w których występuje więcej niż jedna osoba poszkodowana potrzebująca natychmiastowej pomocy medycznej lub w wyniku których duża liczba osób doznaje poważnych obrażeń, a także związanych ze stanami nadzwyczajnymi;
 - **4)** prowadzenie działalności konsultacyjnej na rzecz podmiotów leczniczych utworzonych przez ministra właściwego do spraw wewnętrznych;
 - **5)** prowadzenie badań naukowych, prac rozwojowych i usługowo-badawczych w dziedzinie nauk medycznych i nauk o zdrowiu dotyczących bezpieczeństwa wewnętrznego państwa z uwzględnieniem specyfiki potrzeb zdrowotnych funkcjonariuszy Policji, Straży Granicznej, Państwowej Straży Pożarnej oraz Służby Ochrony Państwa;
 - **6)** wdrażanie wyników badań naukowych i prac rozwojowych określonych w pkt 5;
 - **7)** opracowywanie analiz, ocen, ekspertyz i standardów diagnostyczno-leczniczych, mających zastosowanie w Policji, Straży Granicznej, Państwowej Straży Pożarnej oraz Służbie Ochrony Państwa;
-- **8)** rozwój naukowy i kształcenie specjalistyczne kadr medycznych, w tym na potrzeby Policji, Straży Granicznej, Państwowej Straży Pożarnej oraz Służby Ochrony Państwa, w szczególności kształcenie podyplomowe, w tym specjalizacyjne oraz ustawiczne, prowadzenie studiów podyplomowych oraz szkoły doktorskiej, a także inne formy kształcenia na zasadach określonych w ustawie z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, 1871 i 1897);
+- **8)** rozwój naukowy i kształcenie specjalistyczne kadr medycznych, w tym na potrzeby Policji, Straży Granicznej, Państwowej Straży Pożarnej oraz Służby Ochrony Państwa, w szczególności kształcenie podyplomowe, w tym specjalizacyjne oraz ustawiczne, prowadzenie studiów podyplomowych oraz szkoły doktorskiej, a także inne formy kształcenia na zasadach określonych w ustawie z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2026 r. poz. 1362);
 - **9)** prowadzenie badań naukowych oraz prac wdrożeniowych w zakresie informatyzacji, innowacji cyfrowych, nowych technologii medycznych oraz modeli usług medycznych, przewidzianych do wykorzystania w obszarze cywilnym oraz na potrzeby Policji, Straży Granicznej, Państwowej Straży Pożarnej oraz Służby Ochrony Państwa;
 - **10)** prowadzenie badań klinicznych;
 - **11)** inicjowanie i rozwijanie współpracy krajowej i międzynarodowej w dziedzinie nauk medycznych i nauk o zdrowiu;
@@ -85,7 +86,7 @@ source: pdf
 
 3. Członków organów, o których mowa w ust. 2, powołuje i odwołuje Dyrektor.
 
-4. Statut nadaje minister właściwy do spraw wewnętrznych, w drodze zarządzenia, po zasięgnięciu opinii Rady Naukowej, Rady Pracowników, o której mowa w ustawie z dnia 7 kwietnia 2006 r. o informowaniu pracowników i przeprowadzaniu z nimi konsultacji (Dz. U. poz. 550, z 2008 r. poz. 584 i 778 oraz z 2009 r. poz. 805), oraz zakładowych organizacji związkowych.
+4. Statut nadaje minister właściwy do spraw wewnętrznych, w drodze zarządzenia, po zasięgnięciu opinii Rady Naukowej, Rady Pracowników, o której mowa w ustawie z dnia 7 kwietnia 2006 r. o informowaniu pracowników i przeprowadzaniu z nimi konsultacji (Dz. U. poz. 550, z 2008 r. poz. 584 i 778, z 2009 r. poz. 805 oraz z 2026 r. poz. 1340), oraz zakładowych organizacji związkowych.
 
 5. W razie niewyrażenia przez Radę Naukową, Radę Pracowników lub zakładowe organizacje związkowe opinii, o której mowa w ust. 4, w terminie 14 dni od dnia otrzymania wystąpienia ministra właściwego do spraw wewnętrznych o opinię, uznaje się, że opinia jest pozytywna.
 
@@ -116,8 +117,8 @@ source: pdf
 - **2)** ustala plany działalności Instytutu;
 - **3)** podejmuje czynności w sprawach z zakresu prawa pracy;
 - **4)** zarządza mieniem i odpowiada za wyniki działalności Instytutu;
-- **5)** powołuje komisję bioetyczną, o której mowa w art. 29 ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty (Dz. U. z 2024 r. poz. 1287 i
-- **1897)** , i jej członków;
+- **5)** powołuje komisję bioetyczną, o której mowa w art. 29 ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty (Dz. U. z 2026 r. poz. 37, 203 i
+- **791)** , i jej członków;
 - **6)** podejmuje decyzje we wszystkich sprawach dotyczących Instytutu, z wyjątkiem spraw zastrzeżonych do właściwości innych organów.
 
 **Art. 12.**
@@ -128,8 +129,8 @@ source: pdf
 - **2)** posiada co najmniej stopień naukowy doktora habilitowanego;
 - **3)** posiada co najmniej trzyletnie doświadczenie na stanowiskach kierowniczych;
 - **4)** nie była skazana prawomocnym wyrokiem za umyślne przestępstwo lub przestępstwo skarbowe;
-- **5)** nie została ukarana zakazem pełnienia funkcji związanych z dysponowaniem środkami publicznymi, o którym mowa w art. 31 ust. 1 pkt 4 ustawy z dnia 17 grudnia 2004 r. o odpowiedzialności za naruszenie dyscypliny finansów publicznych (Dz. U. z 2024 r. poz. 104);
-- **6)** w okresie od dnia 22 lipca 1944 r. do dnia 31 lipca 1990 r. nie pracowała w organach bezpieczeństwa państwa w rozumieniu art. 2 ustawy z dnia 18 października 2006 r. o ujawnianiu informacji o dokumentach organów bezpieczeństwa państwa z lat 1944–1990 oraz treści tych dokumentów (Dz. U. z 2024 r. poz. 1632, 1897 i 1940), nie pełniła w nich służby ani nie współpracowała z tymi organami.
+- **5)** nie została ukarana zakazem pełnienia funkcji związanych z dysponowaniem środkami publicznymi, o którym mowa w art. 31 ust. 1 pkt 4 ustawy z dnia 17 grudnia 2004 r. o odpowiedzialności za naruszenie dyscypliny finansów publicznych (Dz. U. z 2025 r. poz. 1484);
+- **6)** w okresie od dnia 22 lipca 1944 r. do dnia 31 lipca 1990 r. nie pracowała w organach bezpieczeństwa państwa w rozumieniu art. 2 ustawy z dnia 18 października 2006 r. o ujawnianiu informacji o dokumentach organów bezpieczeństwa państwa z lat 1944–1990 oraz treści tych dokumentów (Dz. U. z 2025 r. poz. 1519), nie pełniła w nich służby ani nie współpracowała z tymi organami.
 
 2. Wymagania, o których mowa w ust. 1 pkt 1 i 4–6, stosuje się do zastępców dyrektora.
 
@@ -139,7 +140,7 @@ source: pdf
 
 2. Dyrektor jest powoływany na 6-letnią kadencję.
 
-3. Powołanie, o którym mowa w ust. 1, stanowi nawiązanie stosunku pracy na podstawie powołania w rozumieniu przepisów ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277).
+3. Powołanie, o którym mowa w ust. 1, stanowi nawiązanie stosunku pracy na podstawie powołania w rozumieniu przepisów ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2026 r. poz. 1245).
 
 4. Wynagrodzenie Dyrektora i zastępców dyrektora ustala minister właściwy do spraw wewnętrznych.
 
@@ -153,13 +154,13 @@ source: pdf
 - **4)** utraty zdolności do pełnienia obowiązków na skutek długotrwałej choroby, trwającej co najmniej 6 miesięcy;
 - **5)** złożenia niezgodnego z prawdą oświadczenia, o którym mowa w art. 7 ust. 1 ustawy z dnia 18 października 2006 r. o ujawnianiu informacji o dokumentach organów bezpieczeństwa państwa z lat 1944–1990 oraz treści tych dokumentów, albo informacji, o której mowa w art. 7 ust. 3a tej ustawy, stwierdzonego prawomocnym orzeczeniem sądu.
 
-7. W przypadku odwołania Dyrektora albo jego śmierci przed upływem kadencji minister właściwy do spraw wewnętrznych wyznacza do pełnienia obowiązków Dyrektora, przez okres nie dłuższy niż 6 miesięcy, jednego z jego zastępców albo inną osobę spełniającą warunki określone w art. 12 ust. 1.
+7. W przypadku odwołania Dyrektora albo jego śmierci przed upływem kadencji minister właściwy do spraw wewnętrznych wyznacza do pełnienia obowiązków Dyrektora, przez okres niedłuższy niż 6 miesięcy, jednego z jego zastępców albo inną osobę spełniającą warunki określone w art. 12 ust. 1.
 
 **Art. 14.**
 
 1. Kadencja Rady Naukowej trwa 4 lata.
 
-2. Rada Naukowa liczy nie więcej niż 37 członków.
+2. Rada Naukowa liczy niewięcej niż 37 członków.
 
 3. W skład Rady Naukowej wchodzą:
 
@@ -326,9 +327,9 @@ source: pdf
 
 1. Minister właściwy do spraw wewnętrznych nada Instytutowi pierwszy statut, w drodze zarządzenia, w terminie 3 miesięcy od dnia wejścia w życie ustawy.
 
-2. Do czasu nadania Instytutowi statutu Dyrektor wydaje zarządzenia w sprawach zastrzeżonych w ustawie do regulacji w statucie, o czym niezwłocznie, nie później jednak niż w terminie 3 dni, powiadamia ministra właściwego do spraw wewnętrznych. Minister właściwy do spraw wewnętrznych w terminie 7 dni od przedłożenia uchyla zarządzenie Dyrektora, jeżeli jest ono niezgodne z prawem lub narusza ważny interes publiczny.
+2. Do czasu nadania Instytutowi statutu Dyrektor wydaje zarządzenia w sprawach zastrzeżonych w ustawie do regulacji w statucie, o czym niezwłocznie, niepóźniej jednak niż w terminie 3 dni, powiadamia ministra właściwego do spraw wewnętrznych. Minister właściwy do spraw wewnętrznych w terminie 7 dni od przedłożenia uchyla zarządzenie Dyrektora, jeżeli jest ono niezgodne z prawem lub narusza ważny interes publiczny.
 
-**Art. 32a.** Instytutowi przysługują uprawnienia podmiotu posiadającego kategorię naukową B+, o której mowa w ustawie z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce, w dyscyplinach naukowych nauki medyczne i nauki o zdrowiu, nie dłużej jednak niż do zakończenia pierwszej po utworzeniu Instytutu ewaluacji jakości działalności naukowej.
+**Art. 32a.** Instytutowi przysługują uprawnienia podmiotu posiadającego kategorię naukową B+, o której mowa w ustawie z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce, w dyscyplinach naukowych nauki medyczne i nauki o zdrowiu, niedłużej jednak niż do zakończenia pierwszej po utworzeniu Instytutu ewaluacji jakości działalności naukowej.
 
 **Art. 33.** Ustawa wchodzi w życie z dniem 1 stycznia 2023 r.
 

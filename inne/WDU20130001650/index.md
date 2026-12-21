@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2013-12-12 |
 | Data wydania | 2013-12-30 |
-| Ostatnia zmiana | 2026-06-18 |
+| Ostatnia zmiana | 2026-12-08 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20130001650) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2013/1650/text.pdf) |
 
 Mobilność krótkoterminowa i długoterminowa pracownika kadry kierowniczej, specjalisty lub pracownika odbywającego staż, w ramach przeniesienia wewnątrz przedsiębiorstwa

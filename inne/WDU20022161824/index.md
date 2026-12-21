@@ -265,10 +265,8 @@ source: pdf
     - **a)** pożyczek małym przedsiębiorcom,
     - **b)** poręczeń lub gwarancji spłaty kredytów lub pożyczek zaciąganych przez małych i średnich przedsiębiorców - jeżeli ta osoba prawna zapewnia prawidłową realizację dofinansowywanych zadań i znajduje się w dobrej sytuacji finansowej.”;
 
-- **2)** w art. 15: Nr 79, poz. 484 i Nr 80, poz. 511, z 2000 r. Nr 48, poz. 550, Nr 60, poz. 693 i Nr 86, poz. 958, z 2001 r. Nr 16, poz. 167 i Nr 81, poz. 876 oraz z 2002 r. Nr 25, poz. 253, Nr 121, poz. 1032 i Nr 216, poz.
+- **2)** w art. 15: Nr 79, poz. 484 i Nr 80, poz. 511, z 2000 r. Nr 48, poz. 550, Nr 60, poz. 693 i Nr 86, poz. 958, z 2001 r. Nr 16, poz. 167 i Nr 81, poz. 876 oraz z 2002 r. Nr 25, poz. 253, Nr 121, poz. 1032 i Nr 216, poz. 1824),”,
     - **a)** w ust. 2 po pkt 5 dodaje się pkt 5a w brzmieniu: „5a) przychody z tytułu przekazania środków, o których mowa w art. 35 ust. 3a ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz.U.
-
-- **1824)** ,”,
     - **b)** po ust. 3 dodaje się ust. 3a w brzmieniu: „3a. Przychody z tytułu przekazania środków, o których mowa w art. 35 ust. 3a ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, przeznacza się na udzielanie dotacji, o których mowa w art. 6 ust. 3 pkt 4 lit. a).”.
 
 **Art. 10.** W ustawie z dnia 7 grudnia 2000 r. o funkcjonowaniu banków spółdzielczych, ich zrzeszaniu się i bankach zrzeszających (Dz.U. Nr 119, poz. 1252, z 2001 r. Nr 111, poz. 1195 oraz z 2002 r. Nr 141, poz. 1178) uchyla się art. 40.

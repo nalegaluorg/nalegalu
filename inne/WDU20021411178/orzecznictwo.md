@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2002 r. Prawo dewizowe.*
 
-Łącznie: **441** orzeczeń
-(pominięto 956 orzeczeń sądów rejonowych)
+Łącznie: **466** orzeczeń
+(pominięto 990 orzeczeń sądów rejonowych)
 
 ## art. 1 (15)
 
@@ -23,13 +23,16 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2002 r. Prawo dewizowe.*
 - 2021-07-23 | SO | [I ACa 55/21](https://www.saos.org.pl/judgments/468235) | Uzasadnienie
 - 2023-04-26 | SO | [I C 1510/21](https://www.saos.org.pl/judgments/496033) | Wyrok
 
-## art. 2 (99)
+## art. 2 (103)
 
 - 2009-01-29 | SN | [I KZP 28/08](https://www.saos.org.pl/judgments/89539) | Postanowienie
 - 2025-12-15 | SO | [I ACa 1959/22](https://www.saos.org.pl/judgments/541494) | Wyrok
 - 2025-10-31 | SO | [I ACa 753/25](https://www.saos.org.pl/judgments/544198) | Wyrok
 - 2025-07-09 | SO | [I ACa 2151/22](https://www.saos.org.pl/judgments/537531) | Wyrok
 - 2025-04-16 | SO | [I ACa 724/23](https://www.saos.org.pl/judgments/539018) | Wyrok
+- 2025-04-11 | SO | [I ACa 43/25](https://www.saos.org.pl/judgments/555869) | Wyrok
+- 2025-02-06 | SO | [I ACa 2379/23](https://www.saos.org.pl/judgments/552153) | Wyrok
+- 2024-12-30 | SO | [I ACa 969/24](https://www.saos.org.pl/judgments/552171) | Wyrok
 - 2024-11-08 | SO | [I ACa 2318/23](https://www.saos.org.pl/judgments/531493) | Wyrok
 - 2024-07-25 | SO | [I ACa 2278/23](https://www.saos.org.pl/judgments/541806) | Wyrok
 - 2024-04-22 | SO | [I ACa 31/23](https://www.saos.org.pl/judgments/533368) | Wyrok
@@ -53,6 +56,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2002 r. Prawo dewizowe.*
 - 2023-01-12 | SO | [I ACa 567/22](https://www.saos.org.pl/judgments/527264) | Wyrok
 - 2023-01-04 | SO | [I ACa 862/22](https://www.saos.org.pl/judgments/490795) | Wyrok
 - 2022-12-09 | SO | [V ACa 844/22](https://www.saos.org.pl/judgments/509862) | Wyrok
+- 2022-11-22 | SO | [I ACa 868/21](https://www.saos.org.pl/judgments/555050) | Wyrok
 - 2022-11-22 | SO | [I ACa 1112/21](https://www.saos.org.pl/judgments/480494) | Wyrok
 - 2022-11-17 | SO | [VI ACa 1009/21](https://www.saos.org.pl/judgments/483067) | Wyrok
 - 2022-11-16 | SO | [V ACa 261/22](https://www.saos.org.pl/judgments/480981) | Wyrok
@@ -125,11 +129,13 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2002 r. Prawo dewizowe.*
 - 2018-03-13 | SO | [XVII Ka 1579/17](https://www.saos.org.pl/judgments/338519) | Wyrok
 - 2015-10-26 | SO | [XVII Ka 666/15](https://www.saos.org.pl/judgments/189646) | Wyrok
 
-## art. 3 (123)
+## art. 3 (127)
 
 - 2009-01-08 | SN | [I CSK 482/08](https://www.saos.org.pl/judgments/89401) | Wyrok ★
+- 2026-03-31 | SO | [I ACa 1355/25](https://www.saos.org.pl/judgments/555517) | Wyrok
 - 2025-10-31 | SO | [I ACa 753/25](https://www.saos.org.pl/judgments/544198) | Wyrok
 - 2025-04-16 | SO | [I ACa 724/23](https://www.saos.org.pl/judgments/539018) | Wyrok
+- 2025-04-03 | SO | [I ACa 830/23](https://www.saos.org.pl/judgments/547891) | Wyrok
 - 2024-10-14 | SO | [V ACa 929/22](https://www.saos.org.pl/judgments/540894) | Wyrok
 - 2024-03-15 | SO | [V ACa 221/22](https://www.saos.org.pl/judgments/544780) | Wyrok
 - 2024-02-26 | SO | [V ACa 51/22](https://www.saos.org.pl/judgments/544173) | Wyrok
@@ -148,6 +154,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2002 r. Prawo dewizowe.*
 - 2023-06-27 | SO | [I ACa 256/22](https://www.saos.org.pl/judgments/493961) | Wyrok
 - 2023-06-21 | SO | [V ACa 336/22](https://www.saos.org.pl/judgments/535273) | Wyrok
 - 2023-06-14 | SO | [I ACa 327/22](https://www.saos.org.pl/judgments/494066) | Wyrok
+- 2023-05-29 | SO | [I ACa 454/22](https://www.saos.org.pl/judgments/552043) | Wyrok
 - 2023-05-16 | SO | [I ACa 443/22](https://www.saos.org.pl/judgments/527263) | Wyrok
 - 2023-05-16 | SO | [V ACa 417/21](https://www.saos.org.pl/judgments/525046) | Wyrok
 - 2023-04-13 | SO | [V ACa 588/21](https://www.saos.org.pl/judgments/509830) | Wyrok
@@ -157,6 +164,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2002 r. Prawo dewizowe.*
 - 2023-01-19 | SO | [I ACa 541/22](https://www.saos.org.pl/judgments/494294) | Wyrok
 - 2023-01-12 | SO | [I ACa 567/22](https://www.saos.org.pl/judgments/527264) | Wyrok
 - 2022-11-24 | SO | [I ACa 1624/21](https://www.saos.org.pl/judgments/493733) | Wyrok
+- 2022-11-22 | SO | [I ACa 868/21](https://www.saos.org.pl/judgments/555050) | Wyrok
 - 2022-11-22 | SO | [I ACa 1112/21](https://www.saos.org.pl/judgments/480494) | Wyrok
 - 2022-11-21 | SO | [V AGa 203/20](https://www.saos.org.pl/judgments/483060) | Wyrok
 - 2022-11-17 | SO | [V ACa 479/21](https://www.saos.org.pl/judgments/509802) | Wyrok
@@ -272,8 +280,9 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2002 r. Prawo dewizowe.*
 
 - 2022-02-07 | SO | [VI ACa 516/20](https://www.saos.org.pl/judgments/471597) | Wyrok
 
-## art. 7 (3)
+## art. 7 (4)
 
+- 2025-01-30 | SO | [I ACa 902/23](https://www.saos.org.pl/judgments/552170) | Wyrok
 - 2022-04-26 | SO | [I ACa 608/21](https://www.saos.org.pl/judgments/494379) | Wyrok
 - 2022-03-07 | SO | [I ACa 181/21](https://www.saos.org.pl/judgments/529321) | Wyrok
 - 2020-07-14 | SO | [VI ACa 501/19](https://www.saos.org.pl/judgments/429024) | Wyrok
@@ -289,21 +298,24 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2002 r. Prawo dewizowe.*
 - 2022-05-23 | SO | [V ACa 114/22](https://www.saos.org.pl/judgments/469193) | Wyrok
 - 2025-04-03 | SO | [II Ca 295/24](https://www.saos.org.pl/judgments/545032) | Wyrok
 
-## art. 9 (57)
+## art. 9 (60)
 
 - 2026-04-28 | SO | [I ACa 2756/23](https://www.saos.org.pl/judgments/547652) | Wyrok
+- 2024-11-05 | SO | [I ACa 1126/23](https://www.saos.org.pl/judgments/554428) | Wyrok
 - 2024-02-26 | SO | [V ACa 870/23](https://www.saos.org.pl/judgments/540743) | Wyrok
 - 2024-01-26 | SO | [V ACa 428/22](https://www.saos.org.pl/judgments/543898) | Wyrok
 - 2024-01-11 | SO | [V ACa 426/22](https://www.saos.org.pl/judgments/544077) | Wyrok
 - 2023-12-12 | SO | [I ACa 1469/21](https://www.saos.org.pl/judgments/517715) | Wyrok
 - 2023-07-14 | SO | [V ACa 480/21](https://www.saos.org.pl/judgments/540110) | Wyrok
 - 2023-06-14 | SO | [I ACa 327/22](https://www.saos.org.pl/judgments/494066) | Wyrok
+- 2023-05-29 | SO | [I ACa 454/22](https://www.saos.org.pl/judgments/552043) | Wyrok
 - 2023-05-16 | SO | [I ACa 443/22](https://www.saos.org.pl/judgments/527263) | Wyrok
 - 2023-04-13 | SO | [V ACa 588/21](https://www.saos.org.pl/judgments/509830) | Wyrok
 - 2023-02-08 | SO | [V ACa 451/21](https://www.saos.org.pl/judgments/509795) | Wyrok
 - 2023-01-31 | SO | [V ACa 423/21](https://www.saos.org.pl/judgments/485381) | Wyrok
 - 2023-01-19 | SO | [I ACa 541/22](https://www.saos.org.pl/judgments/494294) | Wyrok
 - 2023-01-12 | SO | [I ACa 567/22](https://www.saos.org.pl/judgments/527264) | Wyrok
+- 2022-11-22 | SO | [I ACa 868/21](https://www.saos.org.pl/judgments/555050) | Wyrok
 - 2022-11-22 | SO | [I ACa 1112/21](https://www.saos.org.pl/judgments/480494) | Wyrok
 - 2022-11-03 | SO | [VI ACa 253/22](https://www.saos.org.pl/judgments/510568) | Wyrok
 - 2022-07-29 | SO | [VI ACa 705/19](https://www.saos.org.pl/judgments/489655) | Wyrok
@@ -349,11 +361,12 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2002 r. Prawo dewizowe.*
 - 2016-09-19 | SO | [XIII Ga 798/16](https://www.saos.org.pl/judgments/247582) | Uzasadnienie
 - 2014-06-27 | SO | [III Ca 1796/13](https://www.saos.org.pl/judgments/60755) | Uzasadnienie
 
-## art. 10 (8)
+## art. 10 (9)
 
 - 2023-05-16 | SO | [I ACa 443/22](https://www.saos.org.pl/judgments/527263) | Wyrok
 - 2023-01-19 | SO | [I ACa 541/22](https://www.saos.org.pl/judgments/494294) | Wyrok
 - 2023-01-12 | SO | [I ACa 567/22](https://www.saos.org.pl/judgments/527264) | Wyrok
+- 2022-11-22 | SO | [I ACa 868/21](https://www.saos.org.pl/judgments/555050) | Wyrok
 - 2022-03-22 | SO | [I ACa 324/20](https://www.saos.org.pl/judgments/477065) | Wyrok
 - 2019-12-30 | SO | [I ACa 196/19](https://www.saos.org.pl/judgments/424691) | Wyrok
 - 2019-11-27 | SO | [VI ACa 248/19](https://www.saos.org.pl/judgments/406527) | Wyrok
@@ -373,9 +386,10 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2002 r. Prawo dewizowe.*
 
 - 2010-06-08 | SO | [II AKa 108/10](https://www.saos.org.pl/judgments/71442) | Wyrok
 
-## art. 18 (4)
+## art. 18 (5)
 
 - 2026-03-16 | SO | [I ACa 336/26](https://www.saos.org.pl/judgments/545919) | Wyrok
+- 2025-01-30 | SO | [I ACa 2578/23](https://www.saos.org.pl/judgments/555840) | Wyrok
 - 2017-03-17 | SO | [II AKa 13/17](https://www.saos.org.pl/judgments/279686) | Wyrok
 - 2016-03-15 | SO | [V ACa 173/15](https://www.saos.org.pl/judgments/254750) | Wyrok
 - 2016-10-27 | SO | [V K 187/13](https://www.saos.org.pl/judgments/304069) | Wyrok
@@ -388,16 +402,18 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2002 r. Prawo dewizowe.*
 
 - 2010-02-23 | TK | [Ts 350/08](https://www.saos.org.pl/judgments/110196) | Postanowienie ★
 
-## art. 29 (1)
+## art. 29 (2)
 
 - 2023-12-12 | SO | [I ACa 1469/21](https://www.saos.org.pl/judgments/517715) | Wyrok
+- 2023-05-29 | SO | [I ACa 454/22](https://www.saos.org.pl/judgments/552043) | Wyrok
 
 ## art. 31 (1)
 
 - 2019-04-09 | SO | [I C 1126/17](https://www.saos.org.pl/judgments/444547) | Wyrok
 
-## art. 41 (3)
+## art. 41 (4)
 
+- 2024-03-15 | SO | [V ACa 46/23](https://www.saos.org.pl/judgments/548405) | Wyrok
 - 2024-02-01 | SO | [V ACa 894/23](https://www.saos.org.pl/judgments/544412) | Wyrok
 - 2023-03-14 | SO | [V ACa 324/21](https://www.saos.org.pl/judgments/509765) | Wyrok
 - 2022-05-23 | SO | [V ACa 114/22](https://www.saos.org.pl/judgments/469193) | Wyrok
@@ -435,11 +451,18 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2002 r. Prawo dewizowe.*
 
 - 2013-07-04 | SO | [I ACa 572/13](https://www.saos.org.pl/judgments/40064) | Wyrok
 
-## (ogólnie) (205)
+## (ogólnie) (219)
 
+- 2026-04-08 | SO | [I ACa 4747/24](https://www.saos.org.pl/judgments/552382) | Wyrok
+- 2026-03-27 | SO | [I ACa 2267/24](https://www.saos.org.pl/judgments/551033) | Wyrok
+- 2026-03-25 | SO | [I ACa 4620/24](https://www.saos.org.pl/judgments/551710) | Wyrok
+- 2026-03-18 | SO | [I ACa 4605/24](https://www.saos.org.pl/judgments/549342) | Wyrok
+- 2026-03-11 | SO | [I ACa 4455/24](https://www.saos.org.pl/judgments/548803) | Wyrok
 - 2026-03-11 | SO | [I ACa 1599/24](https://www.saos.org.pl/judgments/545241) | Wyrok
 - 2025-12-18 | SO | [I ACa 1990/23](https://www.saos.org.pl/judgments/543142) | Wyrok
 - 2025-12-18 | SO | [I ACa 1790/24](https://www.saos.org.pl/judgments/538866) | Wyrok
+- 2025-11-27 | SO | [I ACa 692/23](https://www.saos.org.pl/judgments/547879) | Wyrok
+- 2025-11-27 | SO | [I ACa 581/23](https://www.saos.org.pl/judgments/547875) | Wyrok
 - 2025-11-03 | SO | [I ACa 2075/24](https://www.saos.org.pl/judgments/539886) | Wyrok
 - 2025-08-06 | SO | [I ACa 1976/22](https://www.saos.org.pl/judgments/542420) | Wyrok
 - 2025-07-18 | SO | [I ACa 707/23](https://www.saos.org.pl/judgments/537991) | Wyrok
@@ -457,6 +480,10 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2002 r. Prawo dewizowe.*
 - 2024-09-25 | SO | [I ACa 1318/22](https://www.saos.org.pl/judgments/536413) | Wyrok
 - 2024-08-30 | SO | [I ACa 2267/23](https://www.saos.org.pl/judgments/541805) | Wyrok
 - 2024-08-30 | SO | [I ACa 2288/23](https://www.saos.org.pl/judgments/531490) | Wyrok
+- 2024-08-23 | SO | [V ACa 826/22](https://www.saos.org.pl/judgments/553436) | Wyrok
+- 2024-08-23 | SO | [V ACa 2327/23](https://www.saos.org.pl/judgments/552668) | Wyrok
+- 2024-08-23 | SO | [V ACa 2475/23](https://www.saos.org.pl/judgments/552460) | Wyrok
+- 2024-08-13 | SO | [V ACa 2392/23](https://www.saos.org.pl/judgments/555259) | Wyrok
 - 2024-07-24 | SO | [I ACa 1740/22](https://www.saos.org.pl/judgments/521097) | Wyrok
 - 2024-05-29 | SO | [V ACa 610/23](https://www.saos.org.pl/judgments/541871) | Wyrok
 - 2024-05-29 | SO | [I ACa 1562/23](https://www.saos.org.pl/judgments/519152) | Wyrok
@@ -508,16 +535,19 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2002 r. Prawo dewizowe.*
 - 2023-03-15 | SO | [I ACa 1173/22](https://www.saos.org.pl/judgments/493423) | Wyrok
 - 2023-03-02 | SO | [I ACa 1103/22](https://www.saos.org.pl/judgments/516348) | Wyrok
 - 2023-02-20 | SO | [V ACa 56/23](https://www.saos.org.pl/judgments/509823) | Wyrok
+- 2023-02-03 | SO | [V ACa 711/22](https://www.saos.org.pl/judgments/551536) | Wyrok
 - 2023-02-01 | SO | [V ACa 435/22](https://www.saos.org.pl/judgments/484769) | Wyrok
 - 2023-02-01 | SO | [V ACa 433/22](https://www.saos.org.pl/judgments/483396) | Wyrok
 - 2023-01-31 | SO | [I ACa 907/22](https://www.saos.org.pl/judgments/516469) | Wyrok
 - 2023-01-16 | SO | [I ACa 34/21](https://www.saos.org.pl/judgments/492202) | Wyrok
 - 2023-01-11 | SO | [I ACa 1023/22](https://www.saos.org.pl/judgments/493272) | Wyrok
+- 2022-12-30 | SO | [I ACa 1201/21](https://www.saos.org.pl/judgments/555604) | Wyrok
 - 2022-12-30 | SO | [I ACa 822/22](https://www.saos.org.pl/judgments/517008) | Wyrok
 - 2022-12-30 | SO | [V ACa 273/22](https://www.saos.org.pl/judgments/509753) | Wyrok
 - 2022-12-30 | SO | [V ACa 207/22](https://www.saos.org.pl/judgments/509741) | Wyrok
 - 2022-12-30 | SO | [V ACa 126/22](https://www.saos.org.pl/judgments/509711) | Wyrok
 - 2022-12-27 | SO | [VI ACa 638/21](https://www.saos.org.pl/judgments/489347) | Wyrok
+- 2022-12-21 | SO | [V ACa 779/22](https://www.saos.org.pl/judgments/552361) | Wyrok
 - 2022-12-21 | SO | [V ACa 1120/22](https://www.saos.org.pl/judgments/509702) | Wyrok
 - 2022-11-28 | SO | [I ACa 1336/21](https://www.saos.org.pl/judgments/543512) | Wyrok
 - 2022-11-18 | SO | [I ACa 924/21](https://www.saos.org.pl/judgments/492239) | Wyrok

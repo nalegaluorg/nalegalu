@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2022-12-01 |
 | Data wydania | 2022-12-21 |
-| Ostatnia zmiana | 2025-11-18 |
+| Ostatnia zmiana | 2026-11-04 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20220002705) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2022/2705/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -51,12 +51,12 @@ source: pdf
 - **1)** posiada pełną zdolność do czynności prawnych;
 - **2)** posiada stan zdrowia pozwalający na wykonywanie zawodu ratownika medycznego;
 - **3)** posiada znajomość języka polskiego w mowie i w piśmie w zakresie niezbędnym do wykonywania zawodu ratownika medycznego;
-- **4)** spełnia następujące wymagania: poz. 1571, 1871 i 1897), i uzyskała tytuł zawodowy licencjata lub magistra, lub z 2024 r. poz. 769, 1222 i 1688) albo ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin (Dz. U. z 2024 r. poz. 633 i 1688), lub poz. 334), lub w Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii Północnej uznane w Rzeczypospolitej Polskiej na podstawie przepisów ustawy z dnia 22 grudnia 2015 r. o zasadach uznawania kwalifikacji zawodowych nabytych w państwach członkowskich Unii Europejskiej przez Krajową Radę Ratowników Medycznych zwaną dalej „Krajową Radą”;
+- **4)** spełnia następujące wymagania: poz. 1571, z późn. zm. ), i uzyskała tytuł zawodowy licencjata lub magistra, lub z 2025 r. poz. 1079 i 1794 oraz z 2026 r. poz. 203) albo ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin (Dz. U. z 2026 r. poz. 1065), lub poz. 166), lub w Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii Północnej uznane w Rzeczypospolitej Polskiej na podstawie przepisów ustawy z dnia 22 grudnia 2015 r. o zasadach uznawania kwalifikacji zawodowych nabytych w państwach członkowskich Unii Europejskiej przez Krajową Radę Ratowników Medycznych zwaną dalej „Krajową Radą”;
     - **a)** rozpoczęła przed dniem 1 października 2019 r. studia na kierunku (specjalności) ratownictwo medyczne lub medycyna ratunkowa i uzyskała tytuł zawodowy licencjata lub magistra na tym kierunku (tej specjalności) lub
     - **b)** rozpoczęła po roku akademickim 2018/2019 studia przygotowujące do wykonywania zawodu ratownika medycznego, prowadzone zgodnie z przepisami wydanymi na podstawie art. 68 ust. 3 pkt 1 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r.
     - **c)** rozpoczęła przed dniem 1 marca 2013 r. naukę w publicznej szkole policealnej lub niepublicznej szkole policealnej o uprawnieniach szkoły publicznej i uzyskała dyplom potwierdzający uzyskanie tytułu zawodowego ratownika medycznego albo dyplom potwierdzający kwalifikacje zawodowe w zawodzie ratownik medyczny, lub
     - **d)** posiada dyplom wydany w państwie innym niż państwo członkowskie, uznany w Rzeczypospolitej Polskiej zgodnie z przepisami ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce za równoważny z dyplomem i tytułem zawodowym, o którym mowa w lit. a lub b, i uzyskała prawo pobytu na terytorium Rzeczypospolitej Polskiej zgodnie z przepisami ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U.
-    - **e)** posiada kwalifikacje do wykonywania zawodu ratownika medycznego uznane w Rzeczypospolitej Polskiej na podstawie przepisów ustawy z dnia 22 grudnia 2015 r. o zasadach uznawania kwalifikacji zawodowych nabytych w państwach członkowskich Unii Europejskiej (Dz. U. z 2023 r.
+    - **e)** posiada kwalifikacje do wykonywania zawodu ratownika medycznego uznane w Rzeczypospolitej Polskiej na podstawie przepisów ustawy z dnia 22 grudnia 2015 r. o zasadach uznawania kwalifikacji zawodowych nabytych w państwach członkowskich Unii Europejskiej (Dz. U. z 2026 r.
     - **f)** posiada kwalifikacje uzyskane przed dniem 1 stycznia 2021 r.
 
 - **5)** swoim dotychczasowym zachowaniem daje rękojmię prawidłowego wykonywania zawodu ratownika medycznego, w szczególności nie była skazana prawomocnym wyrokiem sądu za umyślne przestępstwo ścigane z oskarżenia publicznego lub umyślne przestępstwo skarbowe;
@@ -199,10 +199,10 @@ source: pdf
 
 3. Do wniosku, o którym mowa w ust. 2, dołącza się:
 
-- **1)** w przypadku osób, o których mowa w art. 2 pkt 4 lit. a–c: poz. 671 oraz z 2023 r. poz. 1234 i 1941),
+- **1)** w przypadku osób, o których mowa w art. 2 pkt 4 lit. a–c: poz. 1753 oraz z 2026 r. poz. 1206),
     - **a)** oryginały lub notarialnie poświadczone kopie dokumentów potwierdzających spełnienie warunków, o których mowa w art. 2 pkt 4 lit. a–c,
     - **b)** pisemne oświadczenie o następującej treści: „Świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia oświadczam, że posiadam pełną zdolność do czynności prawnych.”,
-    - **c)** wizerunek twarzy ratownika medycznego zgodny z zasadami określonymi w ustawie z dnia 6 sierpnia 2010 r. o dowodach osobistych (Dz. U. z 2022 r.
+    - **c)** wizerunek twarzy ratownika medycznego zgodny z zasadami określonymi w ustawie z dnia 6 sierpnia 2010 r. o dowodach osobistych (Dz. U. z 2025 r.
     - **d)** zaświadczenie lekarskie o stanie zdrowia pozwalającym na wykonywanie zawodu ratownika medycznego;
 
 - **2)** w przypadku osób, o których mowa w art. 2 pkt 4 lit. d:
@@ -240,13 +240,13 @@ source: pdf
 
 **Art. 24.**
 
-1. Krajowa Rada przyznaje prawo wykonywania zawodu ratownika medycznego w formie uchwały niezwłocznie po otrzymaniu wniosku, o którym mowa w art. 23 ust. 2, wraz z kompletem dokumentów, o których mowa w art. 23 ust. 3, nie później jednak niż w terminie 3 miesięcy od dnia ich otrzymania.
+1. Krajowa Rada przyznaje prawo wykonywania zawodu ratownika medycznego w formie uchwały niezwłocznie po otrzymaniu wniosku, o którym mowa w art. 23 ust. 2, wraz z kompletem dokumentów, o których mowa w art. 23 ust. 3, niepóźniej jednak niż w terminie 3 miesięcy od dnia ich otrzymania.
 
 2. W przypadku stwierdzenia braków formalnych Krajowa Rada w terminie 14 dni od dnia otrzymania dokumentów wzywa do ich uzupełnienia, w terminie 7 dni od dnia otrzymania wezwania, pod rygorem pozostawienia wniosku bez rozpoznania.
 
 **Art. 24a.** W przypadku uzasadnionych wątpliwości dotyczących autentyczności dyplomów, świadectw lub innych dokumentów, o których mowa w art. 2 pkt 4 lit. a– f, wydanych przez odpowiednie uczelnie, szkoły, władze i organizacje państwa członkowskiego Unii Europejskiej lub władze i organizacje państwa innego niż państwo członkowskie Unii Europejskiej, Krajowa Rada zwraca się do odpowiednich uczelni, szkół, władz lub organizacji tego państwa o potwierdzenie autentyczności dyplomów, świadectw lub innych dokumentów wydanych przez to państwo oraz o poświadczenie, że ratownik medyczny zamierzający wykonywać zawód na terytorium Rzeczypospolitej Polskiej uzyskał wykształcenie zgodne z przepisami obowiązującymi w określonym państwie członkowskim Unii Europejskiej lub w państwie innym niż państwo członkowskie Unii Europejskiej.
 
-**Art. 25.** Krajowa Rada może odmówić przyznania prawa wykonywania zawodu ratownika medycznego wyłącznie w przypadku, gdy stwierdzi, że osoba ubiegająca się o to prawo nie spełnia warunków, o których mowa w art. 2. Odmowa przyznania prawa wykonywania zawodu ratownika medycznego oraz stwierdzenie utraty tego prawa następują w drodze uchwały Krajowej Rady. Do uchwały Krajowej Rady stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572) dotyczące decyzji administracyjnej.
+**Art. 25.** Krajowa Rada może odmówić przyznania prawa wykonywania zawodu ratownika medycznego wyłącznie w przypadku, gdy stwierdzi, że osoba ubiegająca się o to prawo nie spełnia warunków, o których mowa w art. 2. Odmowa przyznania prawa wykonywania zawodu ratownika medycznego oraz stwierdzenie utraty tego prawa następują w drodze uchwały Krajowej Rady. Do uchwały Krajowej Rady stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691) dotyczące decyzji administracyjnej.
 
 **Art. 26.** Osoba, której przyznano prawo wykonywania zawodu ratownika medycznego, podlega wpisowi do rejestru, o którym mowa w art. 137. Ratownikowi medycznemu wpisanemu do rejestru, o którym mowa w art. 137, Krajowa Rada wydaje dokument „Prawo wykonywania zawodu ratownika medycznego”.
 
@@ -258,7 +258,9 @@ source: pdf
 
 3. Potwierdzenie wniesienia opłaty ratownik medyczny dołącza do wniosku, o którym mowa w art. 23 ust. 2 i 4.
 
-**Art. 28.** <1.> Dokument „Prawo wykonywania zawodu ratownika medycznego” zawiera:
+**Art. 28.**
+
+1. Dokument „Prawo wykonywania zawodu ratownika medycznego” zawiera:
 
 - **1)** nazwę dokumentu „Prawo wykonywania zawodu ratownika medycznego” oraz nazwę dokumentu w języku angielskim;
 - **2)** numer prawa wykonywania zawodu;
@@ -272,7 +274,9 @@ source: pdf
 - **10)** adnotację o następującej treści: „Prawo wykonywania zawodu jest dokumentem uprawniającym do wykonywania zawodu ratownika medycznego na terytorium Rzeczypospolitej Polskiej.”;
 - **11)** adnotację, że dane prawo wykonywania zawodu jest przyznane na podstawie zgody ministra właściwego do spraw zdrowia na okres 5 lat, jeżeli dotyczy;
 - **12)** wizerunek orła ustalony dla godła Rzeczypospolitej Polskiej;
-- **13)** elementy zabezpieczające przed fałszerstwem, uwzględniające minimalne zabezpieczenia dla dokumentów publicznych kategorii drugiej określone w przepisach wydanych na podstawie art. 7 ust. 5 ustawy z dnia 22 listopada 2018 r. o dokumentach publicznych (Dz. U. z 2024 r. poz. 1669 i 1863). <2. Dokument „Prawo wykonywania zawodu ratownika medycznego” jest wydawany w formie spersonalizowanej dwustronnej karty identyfikacyjnej, a w przypadku osób posiadających obywatelstwo polskie może być udostępniany w postaci dokumentu mobilnego, o którym mowa w art. 2 pkt 7 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2024 r. poz. 1275 i 1717).
+- **13)** elementy zabezpieczające przed fałszerstwem, uwzględniające minimalne zabezpieczenia dla dokumentów publicznych kategorii drugiej określone w przepisach wydanych na podstawie art. 7 ust. 5 ustawy z dnia 22 listopada 2018 r. o dokumentach publicznych (Dz. U. z 2026 r. poz. 1208).
+
+2. Dokument „Prawo wykonywania zawodu ratownika medycznego” jest wydawany w formie spersonalizowanej dwustronnej karty identyfikacyjnej, a w przypadku osób posiadających obywatelstwo polskie może być udostępniany w postaci dokumentu mobilnego, o którym mowa w art. 2 pkt 7 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2026 r. poz. 1232).
 
 3. Dokument „Prawo wykonywania zawodu ratownika medycznego” udostępniany w postaci dokumentu mobilnego, o którym mowa w art. 2 pkt 7 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel, zawiera dane, o których mowa w ust. 1 pkt 1–3, 5–8 i 10.
 
@@ -304,7 +308,7 @@ source: pdf
 
 1. Wykonywanie zawodu ratownika medycznego polega na:
 
-- **1)** udzielaniu świadczeń zdrowotnych, w tym medycznych czynności ratunkowych w rozumieniu art. 3 pkt 4 ustawy z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym (Dz. U. z 2025 r. poz. 91) udzielanych samodzielnie lub na zlecenie lekarza;
+- **1)** udzielaniu świadczeń zdrowotnych, w tym medycznych czynności ratunkowych w rozumieniu art. 3 pkt 4 ustawy z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym (Dz. U. z 2026 r. poz. 141) udzielanych samodzielnie lub na zlecenie lekarza;
 - **2)** zabezpieczaniu osób znajdujących się w miejscu zdarzenia oraz podejmowaniu działań zapobiegających zwiększeniu się liczby osób w stanie nagłego zagrożenia zdrowotnego;
 - **3)** transportowaniu osób w stanie nagłego zagrożenia zdrowotnego;
 - **4)** udzielaniu wsparcia psychicznego w sytuacji powodującej stan nagłego zagrożenia zdrowotnego;
@@ -320,7 +324,7 @@ source: pdf
     - **b)** dyspozytorami medycznymi;
 
 - **5)** zatrudnienie lub pełnienie służby na stanowiskach administracyjnych, na których wykonuje się czynności związane z przygotowywaniem i organizowaniem świadczeń zdrowotnych w zakresie ratownictwa medycznego lub nadzorem nad ich udzielaniem;
-- **6)** zatrudnienie lub pełnienie służby na stanowisku perfuzjonisty po ukończeniu kursu kwalifikacyjnego w zakresie perfuzji organizowanego przez Centrum Medycznego Kształcenia Podyplomowego, o którym mowa w ustawie z dnia 13 września 2018 r. o Centrum Medycznego Kształcenia Podyplomowego (Dz. U. z 2024 r. poz. 570 i 1897), zwane dalej „CMKP”, lub Polskie Stowarzyszenie Perfuzjonistów;
+- **6)** zatrudnienie lub pełnienie służby na stanowisku perfuzjonisty po ukończeniu kursu kwalifikacyjnego w zakresie perfuzji organizowanego przez Centrum Medycznego Kształcenia Podyplomowego, o którym mowa w ustawie z dnia 13 września 2018 r. o Centrum Medycznego Kształcenia Podyplomowego (Dz. U. z 2025 r. poz. 269), zwane dalej „CMKP”, lub Polskie Stowarzyszenie Perfuzjonistów;
 - **7)** sprawowanie funkcji z wyboru w organach samorządu ratowników medycznych lub wykonywanie pracy na rzecz tego samorządu w zakresie realizacji jego zadań.
 
 3. Warunkiem przystąpienia do kursu, o którym mowa w ust. 2 pkt 6, jest:
@@ -338,27 +342,26 @@ source: pdf
 
 **Art. 36.** Ratownik medyczny wykonuje zadania zawodowe, o których mowa w art. 33 ust. 1 pkt 1:
 
-- **1)** w podmiotach leczniczych, o których mowa w art. 4 ust. 1 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2024 r. poz. 799 i 1897 oraz z 2025 r. poz. 129);
+- **1)** w podmiotach leczniczych, o których mowa w art. 4 ust. 1 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2026 r. poz. 156 i 972);
 - **2)** w ramach ratownictwa górskiego i ratownictwa narciarskiego w rozumieniu odpowiednio art. 2 pkt 7 i 8 ustawy z dnia 18 sierpnia 2011 r. o bezpieczeństwie i ratownictwie w górach i na zorganizowanych terenach narciarskich (Dz. U. z 2023 r. poz. 1154);
 - **3)** w ramach ratownictwa wodnego w rozumieniu art. 2 pkt 4 ustawy z dnia 18 sierpnia 2011 r. o bezpieczeństwie osób przebywających na obszarach wodnych (Dz. U. z 2023 r. poz. 714);
-- **4)** w ramach ratownictwa górniczego, o którym mowa w art. 122 ust. 1 ustawy z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze (Dz. U. z 2024 r. poz. 1290);
-- **5)** w ramach Morskiej Służby Poszukiwania i Ratownictwa, o której mowa w art. 116 ustawy z dnia 18 sierpnia 2011 r. o bezpieczeństwie morskim (Dz. U. z 2024 r. poz. 1068 i 1933);
+- **4)** w ramach ratownictwa górniczego, o którym mowa w art. 122 ust. 1 ustawy z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze (Dz. U. z 2026 r. poz. 69);
+- **5)** w ramach Morskiej Służby Poszukiwania i Ratownictwa, o której mowa w art. 116 ustawy z dnia 18 sierpnia 2011 r. o bezpieczeństwie morskim (Dz. U. z 2026 r. poz. 529);
 - **6)** w jednostkach organizacyjnych podległych Ministrowi Obrony Narodowej lub przez niego nadzorowanych niebędących podmiotami leczniczymi;
-- **7)** w jednostkach ochrony przeciwpożarowej, o których mowa w art. 15 ustawy z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej (Dz. U. z 2025 r. poz. 188), włączonych do krajowego systemu ratowniczo-gaśniczego, podczas działań ratowniczych, ćwiczeń oraz szkoleń;
+- **7)** w jednostkach ochrony przeciwpożarowej, o których mowa w art. 15 ustawy z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej (Dz. U. z 2025 r. poz. 188 oraz z 2026 r. poz. 815), włączonych do krajowego systemu ratowniczo-gaśniczego, podczas działań ratowniczych, ćwiczeń oraz szkoleń;
 - **8)** w ramach działań kontrterrorystycznych realizowanych przez służby podległe ministrowi właściwemu do spraw wewnętrznych lub przez niego nadzorowane;
-- **9)** w ramach zadań Policji, o których mowa w art. 1 ust. 2 pkt 1–4 ustawy z dnia 6 kwietnia 1990 r. o Policji (Dz. U. z 2024 r. poz. 145, z późn. zm. ), oraz zadań realizowanych w Akademii Policji w Szczytnie i szkołach policyjnych, o których mowa w art. 4 ust. 3 pkt 1 tej ustawy;
-- **10)** w ramach zadań Służby Ochrony Państwa, o których mowa w art. 3 ustawy z dnia 8 grudnia 2017 r. o Służbie Ochrony Państwa (Dz. U. z 2025 r. poz. 34, z 2024 r. poz. 1871 oraz z 2025 r. poz. 179);
-- **11)** w ramach zadań Straży Granicznej, o których mowa w art. 1 ust. 2 pkt 1–2a, 4– 5b, 5d, 10, 12–14 i ust. 2a ustawy z dnia 12 października 1990 r. o Straży Granicznej (Dz. U. z 2024 r. poz. 915, z późn. zm. );
-- **12)** na lotniskach w związku z wymaganiami, o których mowa w przepisach wydanych na podstawie art. 85 ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze (Dz. U. z 2023 r. poz. 2110, z 2024 r. poz. 731 i 1222 oraz z 2025 r. poz. 31 i
-- **179)** ;
-- **13)** w ramach wykonywania transportu sanitarnego i transportu medycznego, o których mowa w przepisach wydanych na podstawie art. 31d ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2024 r. poz. 146, z późn. zm. );
-- **14)** w izbach wytrzeźwień, wchodząc w skład zmiany, o której mowa w przepisach wydanych na podstawie art. 42 ust. 5 ustawy z dnia 26 października 1982 r. o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi (Dz. U. z 2023 r. poz. 2151);
+- **9)** w ramach zadań Policji, o których mowa w art. 1 ust. 2 pkt 1–4 ustawy z dnia 6 kwietnia 1990 r. o Policji (Dz. U. z 2025 r. poz. 636, z późn. zm. ), oraz zadań realizowanych w Akademii Policji w Szczytnie i szkołach policyjnych, o których mowa w art. 4 ust. 3 pkt 1 tej ustawy;
+- **10)** w ramach zadań Służby Ochrony Państwa, o których mowa w art. 3 ustawy z dnia 8 grudnia 2017 r. o Służbie Ochrony Państwa (Dz. U. z 2025 r. poz. 34, z późn. zm. );
+- **11)** w ramach zadań Straży Granicznej, o których mowa w art. 1 ust. 2 pkt 1–2a, 4– 5b, 5d, 10, 12–14 i ust. 2a ustawy z dnia 12 października 1990 r. o Straży Granicznej (Dz. U. z 2026 r. poz. 367, z późn. zm. );
+- **12)** na lotniskach w związku z wymaganiami, o których mowa w przepisach wydanych na podstawie art. 85 ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze (Dz. U. z 2025 r. poz. 1431 i 1668 oraz z 2026 r. poz. 176, 607, 864 i 1157);
+- **13)** w ramach wykonywania transportu sanitarnego i transportu medycznego, o których mowa w przepisach wydanych na podstawie art. 31d ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2025 r. poz. 1461, z późn. zm. );
+- **14)** w izbach wytrzeźwień, wchodząc w skład zmiany, o której mowa w przepisach wydanych na podstawie art. 42 ust. 5 ustawy z dnia 26 października 1982 r. o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi (Dz. U. z 2023 r. poz. 2151 oraz z 2026 r. poz. 875);
 - **15)** w ramach służby poszukiwania i ratownictwa lotniczego, o której mowa w art. 140a ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze;
 - **16)** w wyodrębnionych oddziałach prewencji, o których mowa w art. 4 ust. 3 pkt 2 ustawy z dnia 6 kwietnia 1990 r. o Policji, w Centralnym Pododdziale Kontrterrorystycznym Policji „BOA” oraz w samodzielnych pododdziałach kontrterrorystycznych Policji, o których mowa w art. 5c ust. 1 tej ustawy;
 - **17)** na stanowisku dyspozytora medycznego;
-- **18)** w ramach zadań Służby Więziennej, o których mowa w art. 2 ust. 2 ustawy z dnia 9 kwietnia 2010 r. o Służbie Więziennej (Dz. U. z 2024 r. poz. 1869 i 1871 oraz z 2025 r. poz. 179).
+- **18)** w ramach zadań Służby Więziennej, o których mowa w art. 2 ust. 2 ustawy z dnia 9 kwietnia 2010 r. o Służbie Więziennej (Dz. U. z 2025 r. poz. 1750 i 1823 oraz z 2026 r. poz. 1123).
 
-**Art. 37.** Ratownik medyczny podczas wykonywania czynności, o których mowa w art. 33 ust. 1 oraz ust. 2 pkt 1, 2, 4 i 5, oraz w związku z ich wykonywaniem korzysta z ochrony przewidzianej dla funkcjonariuszy publicznych na zasadach określonych w ustawie z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2024 r. poz. 17, 1228, 1907 i 1965).
+**Art. 37.** Ratownik medyczny podczas wykonywania czynności, o których mowa w art. 33 ust. 1 oraz ust. 2 pkt 1, 2, 4 i 5, oraz w związku z ich wykonywaniem korzysta z ochrony przewidzianej dla funkcjonariuszy publicznych na zasadach określonych w ustawie z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383, 1818 i 1872 oraz z 2026 r. poz. 902 i 988).
 
 **Art. 38.** Ratownik medyczny może wykonywać zawód:
 
@@ -378,7 +381,7 @@ source: pdf
 
 **Art. 41.**
 
-1. Program przeszkolenia jest opracowywany i aktualizowany zgodnie z postępem wiedzy, nie rzadziej jednak niż raz na 5 lat, przez Krajową Radę.
+1. Program przeszkolenia jest opracowywany i aktualizowany zgodnie z postępem wiedzy, nierzadziej jednak niż raz na 5 lat, przez Krajową Radę.
 
 2. Krajowa Rada podaje do publicznej wiadomości program przeszkolenia na swojej stronie internetowej.
 
@@ -453,13 +456,15 @@ source: pdf
 
 3. Minister właściwy do spraw zdrowia określi, w drodze rozporządzenia, wzór karty indywidualnej ratownika medycznego, kierując się zakresem wiedzy i umiejętności nabytych przez ratownika medycznego oraz uwzględniając konieczność zapewnienia realizacji prawa dostępu do tej karty oraz rzetelnego jej prowadzenia.
 
-**Art. 54.** Do podmiotów, w których ratownik medyczny udziela świadczeń zdrowotnych, o których mowa w art. 36 pkt 2–16 i 18, stosuje się odpowiednio przepisy art. 23, art. 24 i art. 26–29 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta (Dz. U. z 2024 r. poz. 581).
+**Art. 54.** Do podmiotów, w których ratownik medyczny udziela świadczeń zdrowotnych, o których mowa w art. 36 pkt 2–16 i 18, stosuje się odpowiednio przepisy art. 23, art. 24 i art. 26–29 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta (Dz. U. z 2024 r. poz. 581 oraz z 2026 r. poz. 26 i
+
+- **791)** .
 
 **Art. 55.** Ratownik medyczny jest obowiązany do:
 
 - **1)** przestrzegania praw pacjenta, o których mowa w ustawie z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta;
 - **2)** udzielenia pacjentowi lub jego przedstawicielowi ustawowemu albo osobie wskazanej przez pacjenta informacji o stanie zdrowia pacjenta w zakresie świadczeń zdrowotnych udzielanych samodzielnie;
-- **3)** zgłoszenia Prezesowi Urzędu Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych lub podmiotowi odpowiedzialnemu za wprowadzenie produktu leczniczego do obrotu działania niepożądanego produktu leczniczego zgodnie z ustawą z dnia 6 września 2001 r. – Prawo farmaceutyczne (Dz. U. z 2024 r. poz. 686).
+- **3)** zgłoszenia Prezesowi Urzędu Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych lub podmiotowi odpowiedzialnemu za wprowadzenie produktu leczniczego do obrotu działania niepożądanego produktu leczniczego zgodnie z ustawą z dnia 6 września 2001 r. – Prawo farmaceutyczne (Dz. U. z 2026 r. poz. 612, 791, 1004 i 1079).
 
 **Art. 56.** Ratownik medyczny może po dokonaniu oceny stanu zdrowia pacjenta nie podejmować medycznych czynności ratunkowych albo nie udzielać świadczeń zdrowotnych, albo odstąpić od prowadzenia tych czynności albo udzielania tych świadczeń, jeżeli nie spowoduje to niebezpieczeństwa utraty życia, ciężkiego uszkodzenia ciała lub ciężkiego rozstroju zdrowia. Ratownik medyczny uzasadnia i odnotowuje w dokumentacji medycznej przyczyny niepodjęcia medycznych czynności ratunkowych albo nieudzielania świadczeń zdrowotnych, albo odstąpienia od prowadzenia tych czynności albo udzielania tych świadczeń.
 
@@ -509,7 +514,7 @@ source: pdf
 - **2)** numer i datę wydanego zaświadczenia o ukończeniu wojskowo-medycznego kursu kwalifikacyjnego;
 - **3)** datę ukończenia wojskowo-medycznego kursu kwalifikacyjnego.
 
-**Art. 61.** Wojskowo-medyczny kurs kwalifikacyjny prowadzony w całości lub w części w jednostce organizacyjnej nadzorowanej przez Ministra Obrony Narodowej jest realizowany w trybie i na zasadach określonych odpowiednio w art. 38 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej albo art. 37 ustawy z dnia 30 kwietnia 2010 r. o instytutach badawczych (Dz. U. z 2024 r. poz. 534).
+**Art. 61.** Wojskowo-medyczny kurs kwalifikacyjny prowadzony w całości lub w części w jednostce organizacyjnej nadzorowanej przez Ministra Obrony Narodowej jest realizowany w trybie i na zasadach określonych odpowiednio w art. 38 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej albo art. 37 ustawy z dnia 30 kwietnia 2010 r. o instytutach badawczych (Dz. U. z 2026 r. poz. 741).
 
 **Art. 62.** Wojskowo-medyczny kurs kwalifikacyjny kończy się egzaminem z zakresu wiedzy i umiejętności objętych programem tego kursu. Warunkiem przystąpienia do egzaminu jest zaliczenie wszystkich zajęć teoretycznych i praktycznych oraz uzyskanie pozytywnego wyniku podczas zajęć teoretycznych i praktycznych kursu.
 
@@ -656,9 +661,9 @@ source: pdf
 
 **Art. 78.** Ratownikowi medycznemu realizującemu ustawiczny rozwój zawodowy przysługuje, na jego wniosek, urlop szkoleniowy w wymiarze do 6 dni roboczych rocznie, płatny według zasad obowiązujących przy obliczaniu wynagrodzenia za urlop wypoczynkowy. Termin urlopu szkoleniowego jest uzgadniany każdorazowo z pracodawcą. Ratownik medyczny ma obowiązek niezwłocznie przedstawić pracodawcy dokument poświadczający jego udział w formach ustawicznego rozwoju zawodowego.
 
-**Art. 79.** Żołnierzowi zawodowemu wykonującemu zadania zawodowe ratownika medycznego w podmiotach, o których mowa w art. 36 pkt 1 i 6, realizującemu ustawiczny rozwój zawodowy przysługuje, na jego wniosek, urlop na ustawiczny rozwój zawodowy w wymiarze do 6 dni roboczych rocznie, z zachowaniem prawa do uposażenia wraz z dodatkami o charakterze stałym, przysługujących na podstawie przepisów ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. z 2024 r. poz. 248, z późn. zm. ). Termin urlopu na ustawiczny rozwój zawodowy jest uzgadniany każdorazowo z dowódcą jednostki wojskowej. Ratownik medyczny ma obowiązek niezwłocznie przedstawić dowódcy jednostki wojskowej dokument poświadczający jego udział w formach ustawicznego rozwoju zawodowego.
+**Art. 79.** Żołnierzowi zawodowemu wykonującemu zadania zawodowe ratownika medycznego w podmiotach, o których mowa w art. 36 pkt 1 i 6, realizującemu ustawiczny rozwój zawodowy przysługuje, na jego wniosek, urlop na ustawiczny rozwój zawodowy w wymiarze do 6 dni roboczych rocznie, z zachowaniem prawa do uposażenia wraz z dodatkami o charakterze stałym, przysługujących na podstawie przepisów ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. z 2025 r. poz. 825, z późn. zm. ). Termin urlopu na ustawiczny rozwój zawodowy jest uzgadniany każdorazowo z dowódcą jednostki wojskowej. Ratownik medyczny ma obowiązek niezwłocznie przedstawić dowódcy jednostki wojskowej dokument poświadczający jego udział w formach ustawicznego rozwoju zawodowego.
 
-**Art. 80.** Do urlopu szkoleniowego przysługującego strażakom Państwowej Straży Pożarnej stosuje się odpowiednio przepisy art. 71e ustawy z dnia 24 sierpnia 1991 r. o Państwowej Straży Pożarnej (Dz. U. z 2024 r. poz. 1443, 1473, 1717, 1871 i 1907).
+**Art. 80.** Do urlopu szkoleniowego przysługującego strażakom Państwowej Straży Pożarnej stosuje się odpowiednio przepisy art. 71e ustawy z dnia 24 sierpnia 1991 r. o Państwowej Straży Pożarnej (Dz. U. z 2025 r. poz. 1312 i 1366 oraz z 2026 r. poz. 252, 646, 821 i 1123).
 
 **Art. 81.**
 
@@ -699,7 +704,7 @@ source: pdf
 
 **Art. 83.**
 
-1. Ratownik medyczny w terminie nie dłuższym niż 30 dni od dnia zakończenia danego okresu edukacyjnego przekazuje Krajowej Radzie kartę ustawicznego rozwoju zawodowego oraz dokumenty potwierdzające realizację poszczególnych form ustawicznego rozwoju zawodowego w celu potwierdzenia przez Krajową Radę dopełnienia obowiązku ustawicznego rozwoju zawodowego przez ratownika medycznego.
+1. Ratownik medyczny w terminie niedłuższym niż 30 dni od dnia zakończenia danego okresu edukacyjnego przekazuje Krajowej Radzie kartę ustawicznego rozwoju zawodowego oraz dokumenty potwierdzające realizację poszczególnych form ustawicznego rozwoju zawodowego w celu potwierdzenia przez Krajową Radę dopełnienia obowiązku ustawicznego rozwoju zawodowego przez ratownika medycznego.
 
 2. Ratownik medyczny przedstawia podmiotowi, u którego wykonuje zawód, dokumenty poświadczające realizację obowiązku ustawicznego rozwoju zawodowego.
 
@@ -708,7 +713,7 @@ source: pdf
 - **1)** szkoleniu specjalizacyjnym;
 - **2)** kursach kwalifikacyjnych.
 
-**Art. 85.** Szkolenie specjalizacyjne ratowników medycznych odbywa się na zasadach określonych w ustawie z dnia 24 lutego 2017 r. o uzyskiwaniu tytułu specjalisty w dziedzinach mających zastosowanie w ochronie zdrowia (Dz. U. z 2023 r. poz. 506 oraz z 2024 r. poz. 1897).
+**Art. 85.** Szkolenie specjalizacyjne ratowników medycznych odbywa się na zasadach określonych w ustawie z dnia 24 lutego 2017 r. o uzyskiwaniu tytułu specjalisty w dziedzinach mających zastosowanie w ochronie zdrowia (Dz. U. z 2025 r. poz. 342).
 
 **Art. 86.**
 
@@ -849,7 +854,7 @@ source: pdf
 - **2)** dwóch ekspertów w zakresie ratownictwa medycznego zgłoszonych przez konsultanta krajowego w dziedzinie medycyny ratunkowej;
 - **3)** przedstawiciel CMKP.
 
-4. Zespół ekspertów, o którym mowa w ust. 3, opiniuje wnioski w zależności od potrzeby, nie rzadziej niż raz na kwartał, i przekazuje swoją opinię dyrektorowi CMKP niezwłocznie po jej sporządzeniu, nie później jednak niż w terminie 7 dni od dnia jej sporządzenia. Wnioski mogą być opiniowane w trybie obiegowym z użyciem dostępnych systemów teleinformatycznych lub systemów łączności.
+4. Zespół ekspertów, o którym mowa w ust. 3, opiniuje wnioski w zależności od potrzeby, nierzadziej niż raz na kwartał, i przekazuje swoją opinię dyrektorowi CMKP niezwłocznie po jej sporządzeniu, niepóźniej jednak niż w terminie 7 dni od dnia jej sporządzenia. Wnioski mogą być opiniowane w trybie obiegowym z użyciem dostępnych systemów teleinformatycznych lub systemów łączności.
 
 **Art. 99.** Dyrektor CMKP dokonuje raz na 5 lat wpisu na listę podmiotów uprawnionych do prowadzenia kursu doskonalącego oraz prowadzi listę kursów doskonalących. Listy te zamieszcza się na stronie internetowej CMKP.
 
@@ -884,7 +889,7 @@ source: pdf
 
 **Art. 102.** W przypadku zmiany danych podmiotu wpisanego na listę podmiotów uprawnionych do prowadzenia kursu doskonalącego podmiot uprawniony do prowadzenia kursu doskonalącego jest obowiązany wystąpić do dyrektora CMKP o zmianę wpisu w terminie 14 dni od dnia, w którym nastąpiła zmiana tych danych.
 
-**Art. 103.** Podmiot uprawniony do prowadzenia kursu doskonalącego, który został skreślony z listy podmiotów uprawnionych do prowadzenia kursu doskonalącego z przyczyn wskazanych w art. 100 ust. 1 pkt 1, 3 i 5, może uzyskać ponowny wpis nie wcześniej niż po upływie 3 lat od dnia wydania decyzji administracyjnej o skreśleniu.
+**Art. 103.** Podmiot uprawniony do prowadzenia kursu doskonalącego, który został skreślony z listy podmiotów uprawnionych do prowadzenia kursu doskonalącego z przyczyn wskazanych w art. 100 ust. 1 pkt 1, 3 i 5, może uzyskać ponowny wpis niewcześniej niż po upływie 3 lat od dnia wydania decyzji administracyjnej o skreśleniu.
 
 **Art. 104.** Lista podmiotów uprawnionych do prowadzenia kursu doskonalącego zawiera następujące dane:
 
@@ -924,7 +929,7 @@ source: pdf
 
 **Art. 108.** Podmiot, który zrealizował kurs doskonalący, w terminie 7 dni od dnia zakończenia kursu przesyła do CMKP listę ratowników medycznych, którzy ukończyli kurs doskonalący, zawierającą ich imiona i nazwiska oraz numery prawa wykonywania zawodu ratownika medycznego, a także imię (imiona) i nazwisko kierownika kursu.
 
-**Art. 109.** Prowadzenie kursów doskonalących przez przedsiębiorcę jest działalnością regulowaną w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236, 1222 i 1871).
+**Art. 109.** Prowadzenie kursów doskonalących przez przedsiębiorcę jest działalnością regulowaną w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507).
 
 **Art. 110.**
 
@@ -1040,7 +1045,7 @@ source: pdf
 
 1. Kadencja organów samorządu trwa 4 lata, jednak organy są obowiązane działać do czasu ukonstytuowania się nowo wybranych organów.
 
-2. Tę samą funkcję w organach samorządu można pełnić nie dłużej niż przez dwie następujące po sobie kadencje. Pełnienie funkcji dłużej niż przez 24 miesiące w danej kadencji przyjmuje się za pełnienie tej funkcji przez pełną kadencję.
+2. Tę samą funkcję w organach samorządu można pełnić niedłużej niż przez dwie następujące po sobie kadencje. Pełnienie funkcji dłużej niż przez 24 miesiące w danej kadencji przyjmuje się za pełnienie tej funkcji przez pełną kadencję.
 
 **Art. 121.**
 
@@ -1054,7 +1059,7 @@ source: pdf
 
 1. Organy samorządu podejmują decyzje w formie uchwał, chyba że ustawa stanowi inaczej. Uchwały organów samorządu są podejmowane zwykłą większością głosów w obecności co najmniej połowy członków danego organu.
 
-2. Krajowa Rada przesyła ministrowi właściwemu do spraw zdrowia uchwały Krajowej Rady w terminie nie dłuższym niż 30 dni od dnia ich podjęcia.
+2. Krajowa Rada przesyła ministrowi właściwemu do spraw zdrowia uchwały Krajowej Rady w terminie niedłuższym niż 30 dni od dnia ich podjęcia.
 
 3. Krajowa Rada przesyła ministrowi właściwemu do spraw zdrowia sprawozdanie z działalności samorządu ratowników medycznych za rok poprzedni w terminie do dnia 31 maja każdego roku.
 
@@ -1173,13 +1178,13 @@ source: pdf
 
 2. Odwołania dokonuje się w głosowaniu równym i tajnym.
 
-3. Odwołanie następuje kwalifikowaną większością 2/3 ważnie oddanych głosów, pod warunkiem że łączna liczba oddanych głosów jest nie mniejsza od połowy ogólnej liczby członków organu, który dokonał wyboru.
+3. Odwołanie następuje kwalifikowaną większością 2/3 ważnie oddanych głosów, pod warunkiem że łączna liczba oddanych głosów jest niemniejsza od połowy ogólnej liczby członków organu, który dokonał wyboru.
 
 **Art. 134.**
 
 1. Pracodawca bez zgody Krajowej Rady nie może wypowiedzieć ani rozwiązać umowy o pracę ani wypowiedzieć warunków pracy i płacy ratownikowi medycznemu pełniącemu funkcję z wyboru w organach samorządu, o których mowa w art. 119 ust. 1 pkt 2–6, w czasie jej pełnienia oraz w okresie 1 roku po ustaniu kadencji.
 
-2. Przepisu ust. 1 nie stosuje się w przypadkach określonych w art. 40, art. 41 i art. 43 pkt 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2023 r. poz. 1465 oraz z 2024 r. poz. 878, 1222, 1871 i 1965).
+2. Przepisu ust. 1 nie stosuje się w przypadkach określonych w art. 40, art. 41 i art. 43 pkt 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2026 r. poz. 1245).
 
 **Art. 134a.**
 
@@ -1209,7 +1214,7 @@ source: pdf
 
 1. Rejestr, o którym mowa w art. 137, jest prowadzony w systemie teleinformatycznym.
 
-2. Rejestr, o którym mowa w art. 137, jest rejestrem publicznym w rozumieniu ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2024 r. poz. 1557 i 1717).
+2. Rejestr, o którym mowa w art. 137, jest rejestrem publicznym w rozumieniu ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2026 r. poz. 1241).
 
 **Art. 139.** Krajowa Rada jest administratorem danych w rejestrze, o którym mowa w art. 137, w tym jest administratorem danych osobowych w tym rejestrze w rozumieniu art. 4 pkt 7 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Dz. Urz. UE L 119 z 04.05.2016, str. 1, z późn. zm. ).
 
@@ -1256,7 +1261,7 @@ source: pdf
 - **2)** utraty prawa wykonywania zawodu na skutek zaistnienia okoliczności, o których mowa w art. 31;
 - **3)** pozbawienia ratownika medycznego prawa wykonywania zawodu.
 
-3. Ratownik medyczny jest obowiązany do niezwłocznego zawiadomienia Krajowej Rady o zmianach danych, o których mowa w art. 140, nie później niż w terminie 14 dni od dnia ich powstania.
+3. Ratownik medyczny jest obowiązany do niezwłocznego zawiadomienia Krajowej Rady o zmianach danych, o których mowa w art. 140, niepóźniej niż w terminie 14 dni od dnia ich powstania.
 
 4. W przypadku wątpliwości co do aktualności danych zawartych w rejestrze, o którym mowa w art. 137, w szczególności dotyczących wygaśnięcia prawa wykonywania zawodu z przyczyny określonej w art. 32 pkt 4, Krajowa Rada może zwrócić się do podmiotów prowadzących zbiory meldunkowe, zbiory PESEL oraz ewidencję wydanych i utraconych dowodów osobistych o przekazanie danych niezbędnych do aktualizacji rejestru.
 
@@ -1266,7 +1271,7 @@ source: pdf
 
 1. Krajowa Rada udostępnia dane objęte rejestrem, o którym mowa w art. 137, do:
 
-- **1)** systemu informacji w ochronie zdrowia, o którym mowa w ustawie z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia (Dz. U. z 2023 r. poz. 2465 oraz z 2024 r. poz. 1897);
+- **1)** systemu informacji w ochronie zdrowia, o którym mowa w ustawie z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia (Dz. U. z 2026 r. poz. 208, 252, 791 i 1007);
 - **2)** Systemu Wspomagania Dowodzenia Państwowego Ratownictwa Medycznego.
 
 2. Rejestr, o którym mowa w art. 137, jest jawny w zakresie danych, o których mowa w art. 140 pkt 2 lit. a, pkt 3 lit. c i pkt 4–7 i 9, wraz z podaniem województwa, na którego terenie zamieszkuje ratownik medyczny.
@@ -1344,7 +1349,7 @@ source: pdf
 
 1. Pokrzywdzonym jest osoba fizyczna, osoba prawna lub jednostka organizacyjna nieposiadająca osobowości prawnej, której dobro prawne zostało bezpośrednio naruszone lub zagrożone przez przewinienie zawodowe.
 
-2. Pokrzywdzony może ustanowić nie więcej niż dwóch pełnomocników spośród ratowników medycznych, adwokatów lub radców prawnych.
+2. Pokrzywdzony może ustanowić niewięcej niż dwóch pełnomocników spośród ratowników medycznych, adwokatów lub radców prawnych.
 
 3. W razie śmierci pokrzywdzonego jego prawa w postępowaniu w przedmiocie odpowiedzialności zawodowej ratowników medycznych, w tym prawo dostępu do informacji medycznej oraz dokumentacji medycznej, może wykonywać małżonek, wstępny, zstępny, rodzeństwo, powinowaty w tej samej linii lub tym samym stopniu, osoba pozostająca w stosunku przysposobienia oraz jej małżonek, a także osoba pozostająca we wspólnym pożyciu.
 
@@ -1356,7 +1361,7 @@ source: pdf
 
 1. Za obwinionego uważa się ratownika medycznego, wobec którego w toku postępowania wyjaśniającego Rzecznik Dyscyplinarny wydał postanowienie o przedstawieniu zarzutów lub przeciwko któremu skierował do sądu ratowników medycznych wniosek o ukaranie.
 
-2. Obwiniony może ustanowić nie więcej niż dwóch obrońców spośród ratowników medycznych, adwokatów lub radców prawnych.
+2. Obwiniony może ustanowić niewięcej niż dwóch obrońców spośród ratowników medycznych, adwokatów lub radców prawnych.
 
 3. W czasie postępowania w przedmiocie odpowiedzialności zawodowej ratowników medycznych na uzasadniony wniosek obwinionego sąd ratowników medycznych może ustanowić mu obrońcę z urzędu spośród ratowników medycznych, adwokatów lub radców prawnych.
 
@@ -1412,7 +1417,7 @@ source: pdf
 
 3. Karalność przewinienia zawodowego ustaje, jeżeli od czasu jego popełnienia upłynęło 5 lat.
 
-4. W przypadku gdy czyn, o którym mowa w ust. 1, stanowi jednocześnie przestępstwo, ustanie karalności przewinienia zawodowego następuje nie wcześniej niż ustanie karalności przestępstwa.
+4. W przypadku gdy czyn, o którym mowa w ust. 1, stanowi jednocześnie przestępstwo, ustanie karalności przewinienia zawodowego następuje niewcześniej niż ustanie karalności przestępstwa.
 
 **Art. 163.** W sprawach odpowiedzialności zawodowej Rzecznika Dyscyplinarnego postępowanie prowadzi zastępca Rzecznika Dyscyplinarnego wyznaczony przez Wyższy Sąd Dyscyplinarny, a w sprawach odpowiedzialności zawodowej zastępców Rzecznika Dyscyplinarnego – Rzecznik Dyscyplinarny lub jego zastępca wyznaczeni przez Wyższy Sąd Dyscyplinarny.
 
@@ -1479,9 +1484,9 @@ source: pdf
 
 1. Postępowanie wyjaśniające prowadzone przez Rzecznika Dyscyplinarnego powinno być zakończone w ciągu 6 miesięcy od dnia uzyskania informacji wskazującej na możliwość popełnienia przewinienia zawodowego.
 
-2. W uzasadnionym przypadku Rzecznik Dyscyplinarny może przedłużyć okres postępowania wyjaśniającego na dalszy czas określony, nie dłuższy niż 6 miesięcy.
+2. W uzasadnionym przypadku Rzecznik Dyscyplinarny może przedłużyć okres postępowania wyjaśniającego na dalszy czas określony, niedłuższy niż 6 miesięcy.
 
-3. W przypadku niezakończenia postępowania wyjaśniającego w terminie roku od dnia wszczęcia postępowania wyjaśniającego sąd ratowników medycznych może przedłużyć postępowanie wyjaśniające na dalszy czas określony, nie dłuższy jednak niż rok.
+3. W przypadku niezakończenia postępowania wyjaśniającego w terminie roku od dnia wszczęcia postępowania wyjaśniającego sąd ratowników medycznych może przedłużyć postępowanie wyjaśniające na dalszy czas określony, niedłuższy jednak niż rok.
 
 4. Stronom przysługuje prawo złożenia do sądu ratowników medycznych zażalenia na przewlekłość postępowania prowadzonego przez Rzecznika Dyscyplinarnego.
 
@@ -1493,7 +1498,7 @@ source: pdf
 
 **Art. 173.**
 
-1. W przypadku gdy zebrane dowody wskazują z dużym prawdopodobieństwem, że ratownik medyczny, którego dotyczy postępowanie, lub obwiniony popełnił ciężkie przewinienie zawodowe, a rodzaj tego przewinienia wskazuje, że wykonywanie zawodu ratownika medycznego zagraża bezpieczeństwu pacjentów lub grozi popełnieniem kolejnego przewinienia zawodowego, sąd ratowników medycznych, na wniosek Rzecznika Dyscyplinarnego, wydaje postanowienie o tymczasowym zawieszeniu prawa wykonywania zawodu ratownika medycznego albo o ograniczeniu zakresu czynności w wykonywaniu zawodu ratownika medycznego na okres do wydania prawomocnego orzeczenia w przedmiocie odpowiedzialności zawodowej, nie dłużej jednak niż do roku.
+1. W przypadku gdy zebrane dowody wskazują z dużym prawdopodobieństwem, że ratownik medyczny, którego dotyczy postępowanie, lub obwiniony popełnił ciężkie przewinienie zawodowe, a rodzaj tego przewinienia wskazuje, że wykonywanie zawodu ratownika medycznego zagraża bezpieczeństwu pacjentów lub grozi popełnieniem kolejnego przewinienia zawodowego, sąd ratowników medycznych, na wniosek Rzecznika Dyscyplinarnego, wydaje postanowienie o tymczasowym zawieszeniu prawa wykonywania zawodu ratownika medycznego albo o ograniczeniu zakresu czynności w wykonywaniu zawodu ratownika medycznego na okres do wydania prawomocnego orzeczenia w przedmiocie odpowiedzialności zawodowej, niedłużej jednak niż do roku.
 
 2. Postanowienie, o którym mowa w ust. 1, podlega natychmiastowemu wykonaniu.
 
@@ -1610,7 +1615,7 @@ source: pdf
 
 2. Odwołanie wnosi się za pośrednictwem Sądu Dyscyplinarnego, który wydał zaskarżone orzeczenie.
 
-3. Cofnięcie odwołania przez składającą je stronę przed rozpoczęciem rozprawy odwoławczej wiąże Wyższy Sąd Dyscyplinarny, który pozostawia odwołanie bez rozpoznania, o ile nie zachodzą przesłanki z art. 439 § 1 pkt 1 i 2 oraz 5–10 ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2025 r. poz. 46).
+3. Cofnięcie odwołania przez składającą je stronę przed rozpoczęciem rozprawy odwoławczej wiąże Wyższy Sąd Dyscyplinarny, który pozostawia odwołanie bez rozpoznania, o ile nie zachodzą przesłanki z art. 439 § 1 pkt 1 i 2 oraz 5–10 ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2026 r. poz. 490, 421, 638, 760, 882 i 901).
 
 **Art. 185.**
 
@@ -1741,7 +1746,7 @@ source: pdf
 
 2. Jeżeli sprawca czynu, o którym mowa w ust. 1, działa w celu osiągnięcia korzyści majątkowej albo wprowadza w błąd co do posiadania takiego uprawnienia, podlega grzywnie, karze ograniczenia wolności albo pozbawienia wolności do roku.
 
-3. Postępowanie w sprawach, o których mowa w ust. 1, toczy się według przepisów ustawy z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2024 r. poz. 977 i 1544).
+3. Postępowanie w sprawach, o których mowa w ust. 1, toczy się według przepisów ustawy z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2025 r. poz. 860, z późn. zm. ).
 
 #### Rozdział 9 Zmiany w przepisach
 
@@ -1755,7 +1760,7 @@ source: pdf
 
 2. Osobom, które w okresie od dnia wejścia w życie ustawy do upływu 2 lat od dnia powołania Krajowej Rady Ratowników Medycznych uzyskały zgodę na wykonywanie zawodu ratownika medycznego na podstawie art. 10 ust. 3 ustawy zmienianej w art. 207 albo art. 7 ust. 1, przysługuje prawo wykonywania zawodu przez okres, na jaki została wydana zgoda.
 
-3. Osobom, o których mowa w ust. 1 i 2, wydaje się prawo wykonywania zawodu ratownika medycznego i wpisuje się te osoby do rejestru, o którym mowa w art. 137, na ich wniosek złożony nie później niż w terminie 4 lat od dnia powołania Krajowej Rady Ratowników Medycznych.
+3. Osobom, o których mowa w ust. 1 i 2, wydaje się prawo wykonywania zawodu ratownika medycznego i wpisuje się te osoby do rejestru, o którym mowa w art. 137, na ich wniosek złożony niepóźniej niż w terminie 4 lat od dnia powołania Krajowej Rady Ratowników Medycznych.
 
 4. Osoby, o których mowa w ust. 1 i 2, mogą wykonywać zawód ratownika medycznego w okresie od dnia wejścia w życie ustawy do upływu 4 lat od dnia powołania Krajowej Rady Ratowników Medycznych bez uzyskania dokumentu „Prawo wykonywania zawodu ratownika medycznego” oraz wpisu do rejestru, o którym mowa w art. 137, a po upływie 4 lat – pod warunkiem złożenia wniosku, o którym mowa w ust. 3.
 
@@ -1785,21 +1790,21 @@ source: pdf
 
 **Art. 221a.**
 
-1. Ratownik medyczny samodzielnie pobiera kartę ustawicznego rozwoju zawodowego, o której mowa w art. 82 ust. 1, ze strony internetowej urzędu obsługującego ministra właściwego do spraw zdrowia w okresie nie dłuższym niż rok od dnia powołania Krajowej Rady Ratowników Medycznych.
+1. Ratownik medyczny samodzielnie pobiera kartę ustawicznego rozwoju zawodowego, o której mowa w art. 82 ust. 1, ze strony internetowej urzędu obsługującego ministra właściwego do spraw zdrowia w okresie niedłuższym niż rok od dnia powołania Krajowej Rady Ratowników Medycznych.
 
-2. Ratownik medyczny przekazuje kartę ustawicznego rozwoju zawodowego lub kartę doskonalenia zawodowego w terminie nie dłuższym niż 30 dni od dnia zakończenia danego okresu rozliczeniowego pracodawcy, świadczeniodawcy lub zleceniodawcy, u którego ratownik medyczny wykonuje zawód, lub konsultantowi wojewódzkiemu w dziedzinie medycyny ratunkowej właściwemu ze względu na miejsce zamieszkania ratownika medycznego w celu potwierdzenia dopełnienia obowiązku doskonalenia zawodowego.
+2. Ratownik medyczny przekazuje kartę ustawicznego rozwoju zawodowego lub kartę doskonalenia zawodowego w terminie niedłuższym niż 30 dni od dnia zakończenia danego okresu rozliczeniowego pracodawcy, świadczeniodawcy lub zleceniodawcy, u którego ratownik medyczny wykonuje zawód, lub konsultantowi wojewódzkiemu w dziedzinie medycyny ratunkowej właściwemu ze względu na miejsce zamieszkania ratownika medycznego w celu potwierdzenia dopełnienia obowiązku doskonalenia zawodowego.
 
-3. Pracodawca, świadczeniodawca lub zleceniodawca, u którego ratownik medyczny wykonuje zawód, lub konsultant wojewódzki w dziedzinie medycyny ratunkowej właściwy ze względu na miejsce zamieszkania ratownika medycznego, potwierdza w okresie nie dłuższym niż rok od dnia powołania Krajowej Rady Ratowników Medycznych dopełnienie obowiązku doskonalenia zawodowego.
+3. Pracodawca, świadczeniodawca lub zleceniodawca, u którego ratownik medyczny wykonuje zawód, lub konsultant wojewódzki w dziedzinie medycyny ratunkowej właściwy ze względu na miejsce zamieszkania ratownika medycznego, potwierdza w okresie niedłuższym niż rok od dnia powołania Krajowej Rady Ratowników Medycznych dopełnienie obowiązku doskonalenia zawodowego.
 
-4. Pracodawca, świadczeniodawca lub zleceniodawca, u którego ratownik medyczny wykonuje zawód, lub konsultant wojewódzki w dziedzinie medycyny ratunkowej, po dokonaniu potwierdzenia obowiązku doskonalenia zawodowego zwraca ratownikowi medycznemu kartę, o której mowa w ust. 2, w terminie nie dłuższym niż 60 dni od dnia jej przekazania.
+4. Pracodawca, świadczeniodawca lub zleceniodawca, u którego ratownik medyczny wykonuje zawód, lub konsultant wojewódzki w dziedzinie medycyny ratunkowej, po dokonaniu potwierdzenia obowiązku doskonalenia zawodowego zwraca ratownikowi medycznemu kartę, o której mowa w ust. 2, w terminie niedłuższym niż 60 dni od dnia jej przekazania.
 
 **Art. 221b.**
 
-1. Ratownik medyczny, któremu 5-letni okres edukacyjny zakończył się z dniem 31 grudnia 2023 r. w celu potwierdzenia dopełnienia obowiązku doskonalenia zawodowego przekazuje kartę ustawicznego rozwoju zawodowego lub kartę doskonalenia zawodowego, w terminie nie dłuższym niż 60 dni od dnia wejścia w życie niniejszych przepisów, pracodawcy, świadczeniodawcy albo zleceniodawcy, u którego ratownik medyczny wykonuje zawód, albo konsultantowi wojewódzkiemu w dziedzinie medycyny ratunkowej właściwemu ze względu na miejsce zamieszkania ratownika medycznego.
+1. Ratownik medyczny, któremu 5-letni okres edukacyjny zakończył się z dniem 31 grudnia 2023 r. w celu potwierdzenia dopełnienia obowiązku doskonalenia zawodowego przekazuje kartę ustawicznego rozwoju zawodowego lub kartę doskonalenia zawodowego, w terminie niedłuższym niż 60 dni od dnia wejścia w życie niniejszych przepisów, pracodawcy, świadczeniodawcy albo zleceniodawcy, u którego ratownik medyczny wykonuje zawód, albo konsultantowi wojewódzkiemu w dziedzinie medycyny ratunkowej właściwemu ze względu na miejsce zamieszkania ratownika medycznego.
 
-2. Pracodawca, świadczeniodawca, zleceniodawca, u którego ratownik medyczny wykonuje zawód, albo konsultant wojewódzki w dziedzinie medycyny ratunkowej właściwy ze względu na miejsce zamieszkania ratownika medycznego potwierdza w okresie nie dłuższym niż do dnia 12 stycznia 2026 r. dopełnienie obowiązku doskonalenia zawodowego.
+2. Pracodawca, świadczeniodawca, zleceniodawca, u którego ratownik medyczny wykonuje zawód, albo konsultant wojewódzki w dziedzinie medycyny ratunkowej właściwy ze względu na miejsce zamieszkania ratownika medycznego potwierdza w okresie niedłuższym niż do dnia 12 stycznia 2026 r. dopełnienie obowiązku doskonalenia zawodowego.
 
-3. Pracodawca, świadczeniodawca, zleceniodawca, u którego ratownik medyczny wykonuje zawód, albo konsultant wojewódzki w dziedzinie medycyny ratunkowej po dokonaniu potwierdzenia obowiązku doskonalenia zawodowego zwraca ratownikowi medycznemu kartę, o której mowa w ust. 1, w terminie nie dłuższym niż 60 dni od dnia jej przekazania.
+3. Pracodawca, świadczeniodawca, zleceniodawca, u którego ratownik medyczny wykonuje zawód, albo konsultant wojewódzki w dziedzinie medycyny ratunkowej po dokonaniu potwierdzenia obowiązku doskonalenia zawodowego zwraca ratownikowi medycznemu kartę, o której mowa w ust. 1, w terminie niedłuższym niż 60 dni od dnia jej przekazania.
 
 **Art. 222.**
 
@@ -1819,7 +1824,7 @@ source: pdf
 
 **Art. 225a.**
 
-1. Ratownik medyczny, który nie wykonuje zawodu ratownika medycznego przez udzielanie świadczeń zdrowotnych przez okres dłuższy niż 5 lat łącznie w okresie ostatnich 6 lat, a zamierza podjąć wykonywanie zawodu ratownika medycznego przez udzielanie świadczeń zdrowotnych, nie później niż przed upływem 2 lat od dnia powołania Krajowej Rady Ratowników Medycznych, jest obowiązany przez pierwsze 6 miesięcy udzielać świadczeń zdrowotnych pod nadzorem ratownika medycznego albo lekarza systemu, albo pielęgniarki systemu w rozumieniu odpowiednio art. 3 pkt 3 i 6 ustawy zmienianej w art. 207 , którzy posiadają co najmniej 2-letnie doświadczenie zawodowe w zespole ratownictwa medycznego lub w szpitalnym oddziale ratunkowym.
+1. Ratownik medyczny, który nie wykonuje zawodu ratownika medycznego przez udzielanie świadczeń zdrowotnych przez okres dłuższy niż 5 lat łącznie w okresie ostatnich 6 lat, a zamierza podjąć wykonywanie zawodu ratownika medycznego przez udzielanie świadczeń zdrowotnych, niepóźniej niż przed upływem 2 lat od dnia powołania Krajowej Rady Ratowników Medycznych, jest obowiązany przez pierwsze 6 miesięcy udzielać świadczeń zdrowotnych pod nadzorem ratownika medycznego albo lekarza systemu, albo pielęgniarki systemu w rozumieniu odpowiednio art. 3 pkt 3 i 6 ustawy zmienianej w art. 207 , którzy posiadają co najmniej 2-letnie doświadczenie zawodowe w zespole ratownictwa medycznego lub w szpitalnym oddziale ratunkowym.
 
 2. Praca pod nadzorem jest realizowana w zespole ratownictwa medycznego lub w szpitalnym oddziale ratunkowym w wymiarze odpowiadającym pełnemu wymiarowi czasu pracy.
 
@@ -1831,7 +1836,7 @@ source: pdf
 
 1. Minister właściwy do spraw zdrowia powoła, w drodze zarządzenia, Komitet Organizacyjny Samorządu Ratowników Medycznych, zwany dalej „Komitetem”.
 
-2. W skład Komitetu wchodzi nie więcej niż 25 osób.
+2. W skład Komitetu wchodzi niewięcej niż 25 osób.
 
 3. W skład Komitetu wchodzą reprezentanci wskazani przez właściwe organy ogólnopolskich związków zawodowych i stowarzyszeń zrzeszających co najmniej po 500 ratowników medycznych, działających co najmniej przez 3 lata poprzedzające dzień wejścia w życie ustawy.
 
@@ -1846,7 +1851,7 @@ source: pdf
 - **3)** zorganizowanie i zwołanie pierwszych zgromadzeń wojewódzkich oraz w przypadku, o którym mowa w art. 125 ust. 5, dokonanie podziału na rejony i zorganizowanie oraz zwołanie pierwszych zebrań rejonowych zgromadzenia wojewódzkiego;
 - **4)** opracowanie projektu regulaminu wyboru delegatów na pierwszy Krajowy Zjazd Ratowników Medycznych uwzględniającego sposób wyboru delegatów, o którym mowa w art. 125 ust. 4, oraz opracowanie projektu regulaminu pierwszego Krajowego Zjazdu Ratowników Medycznych.
 
-2. Zgromadzenia wojewódzkie i zebrania rejonowe zgromadzenia wojewódzkiego są zwoływane w trybie, o którym mowa w ust. 1 pkt 3, nie później niż w terminie 6 miesięcy od dnia wejścia w życie ustawy.
+2. Zgromadzenia wojewódzkie i zebrania rejonowe zgromadzenia wojewódzkiego są zwoływane w trybie, o którym mowa w ust. 1 pkt 3, niepóźniej niż w terminie 6 miesięcy od dnia wejścia w życie ustawy.
 
 3. W zgromadzeniach wojewódzkich i zebraniach rejonowych zgromadzenia wojewódzkiego zwoływanych w trybie, o którym mowa w ust. 1 pkt 3, uczestniczą ratownicy medyczni wpisani do spisu ratowników medycznych najpóźniej na 7 dni przed rozpoczęciem zgromadzenia wojewódzkiego lub zebrania rejonowego zgromadzenia wojewódzkiego.
 
@@ -1876,7 +1881,7 @@ source: pdf
 
 4. (uchylony)
 
-**Art. 233.** Dotychczasowe przepisy wykonawcze wydane na podstawie art. 11b ust. 12 i 13 ustawy zmienianej w art. 207 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 72 i art. 73 ustawy, jednak nie dłużej niż przez 12 miesięcy od dnia wejścia w życie ustawy.
+**Art. 233.** Dotychczasowe przepisy wykonawcze wydane na podstawie art. 11b ust. 12 i 13 ustawy zmienianej w art. 207 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 72 i art. 73 ustawy, jednak niedłużej niż przez 12 miesięcy od dnia wejścia w życie ustawy.
 
 **Art. 234.** Ustawa wchodzi w życie po upływie 6 miesięcy od dnia ogłoszenia , z wyjątkiem art. 217 oraz art. 227–232, które wchodzą w życie po upływie 14 dni od dnia ogłoszenia.
 

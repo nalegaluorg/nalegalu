@@ -9,8 +9,10 @@ saos_id|date|court|case_number|type|score|saos_url
 95560|2011-08-02|SN|II UK 5/11|Wyrok|78|https://www.saos.org.pl/judgments/95560
 94769|2011-04-13|SN|V CSK 334/10|Wyrok|78|https://www.saos.org.pl/judgments/94769
 80385|2001-03-07|SN|I PKN 287/00|Wyrok|78|https://www.saos.org.pl/judgments/80385
+549053|2026-05-27|SO|III AUa 971/25|Wyrok|56|https://www.saos.org.pl/judgments/549053
 547775|2026-04-23|SO|III AUa 753/25|Wyrok|56|https://www.saos.org.pl/judgments/547775
 542802|2025-10-15|SO|III AUa 263/25|Wyrok|56|https://www.saos.org.pl/judgments/542802
+555230|2025-07-24|SO|III AUa 3/25|Wyrok|56|https://www.saos.org.pl/judgments/555230
 540484|2025-02-11|SO|III AUa 212/24|Wyrok|56|https://www.saos.org.pl/judgments/540484
 531300|2024-11-21|SO|III AUa 440/23|Wyrok|56|https://www.saos.org.pl/judgments/531300
 504901|2024-01-30|SO|III AUa 305/22|Wyrok|56|https://www.saos.org.pl/judgments/504901
@@ -242,10 +244,14 @@ saos_id|date|court|case_number|type|score|saos_url
 246473|2016-07-27|SO|III AUz 25/16|Postanowienie|47|https://www.saos.org.pl/judgments/246473
 539364|2025-07-17|SO|III AUa 812/24|Uzasadnienie|42|https://www.saos.org.pl/judgments/539364
 539359|2025-07-10|SO|III AUa 707/24|Uzasadnienie|42|https://www.saos.org.pl/judgments/539359
+554937|2024-08-19|SO|III AUa 600/24|Uzasadnienie|42|https://www.saos.org.pl/judgments/554937
 484808|2021-01-26|SO|III AUa 210/19|Uzasadnienie|42|https://www.saos.org.pl/judgments/484808
 406644|2020-01-10|SO|III AUa 406/19|Uzasadnienie|42|https://www.saos.org.pl/judgments/406644
 449108|2019-11-28|SO|III AUa 1095/18|Uzasadnienie|42|https://www.saos.org.pl/judgments/449108
 13943|2013-06-18|SO|III AUa 410/13|Uzasadnienie|42|https://www.saos.org.pl/judgments/13943
+554542|2026-08-05|SO|VII U 670/24|Wyrok|40|https://www.saos.org.pl/judgments/554542
+551781|2026-08-05|SO|VII U 686/24|Wyrok|40|https://www.saos.org.pl/judgments/551781
+548495|2026-06-01|SO|VII U 616/24|Wyrok|40|https://www.saos.org.pl/judgments/548495
 541370|2025-12-03|SO|VII U 363/24|Wyrok|40|https://www.saos.org.pl/judgments/541370
 538606|2025-10-15|SO|VII U 695/23|Wyrok|40|https://www.saos.org.pl/judgments/538606
 540875|2025-10-03|SO|VI U 121/25|Wyrok|40|https://www.saos.org.pl/judgments/540875

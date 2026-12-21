@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1991-07-26 |
 | Data wydania | 1991-09-10 |
-| Ostatnia zmiana | 2026-06-25 |
+| Ostatnia zmiana | 2026-12-11 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19910800350) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1991/350/text.pdf) |
 
 #### Rozdział 1 Podmiot i przedmiot opodatkowania
@@ -55,7 +55,8 @@ source: pdf
 - **6a)** przychodów opodatkowanych na zasadach wynikających z ustawy z dnia 6 lipca 2016 r. o aktywizacji przemysłu okrętowego i przemysłów komplementarnych (Dz. U. z 2021 r. poz. 1704), z zastrzeżeniem art. 24a ust. 1a;
 - **7)** świadczeń na zaspokojenie potrzeb rodziny, o których mowa w art. 27 Kodeksu rodzinnego i opiekuńczego, objętych wspólnością majątkową małżeńską;
 - **8)** wypłat, o których mowa w art. 27 ustawy z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw (Dz. U. z 2021 r. poz. 170), zwanej dalej „ustawą o zarządzie sukcesyjnym”;
-- **9)** przychodów wynikających z rozliczeń energii wytworzonej przez prosumenta energii odnawialnej, prosumenta zbiorowego energii odnawialnej i prosumenta wirtualnego energii odnawialnej, o których mowa w art. 4 ust. 11 pkt 2 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii (Dz. U. z 2026 r. poz. 68).
+- **9)** przychodów wynikających z rozliczeń energii wytworzonej przez prosumenta energii odnawialnej, prosumenta zbiorowego energii odnawialnej i prosumenta wirtualnego energii odnawialnej, o których mowa w art. 4 ust. 11 pkt 2 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii (Dz. U. z 2026 r. poz. 68);
+- **10)** przychodów (dochodów) osiągniętych z aktywów OKI, o których mowa w art. 2 ust. 1 pkt 1 ustawy z dnia 3 lipca 2026 r. o osobistych kontach inwestycyjnych (Dz. U. poz. 1098).
 
 2. Działalnością rolniczą, w rozumieniu ust. 1 pkt 1, jest działalność polegająca na wytwarzaniu produktów roślinnych lub zwierzęcych w stanie nieprzetworzonym (naturalnym) z własnych upraw albo hodowli lub chowu, w tym również produkcja materiału siewnego, szkółkarskiego, hodowlanego oraz reprodukcyjnego, produkcja warzywnicza gruntowa, szklarniowa i pod folią, produkcja roślin ozdobnych, grzybów uprawnych i sadownicza, hodowla i produkcja materiału zarodowego zwierząt, ptactwa i owadów użytkowych, produkcja zwierzęca typu przemysłowo-fermowego oraz hodowla ryb, a także działalność, w której minimalne okresy przetrzymywania zakupionych zwierząt i roślin, w trakcie których następuje ich biologiczny wzrost, wynoszą co najmniej:
 
@@ -967,9 +968,10 @@ source: pdf
     - **b)** ryczałtów na koszty utrzymania i zakwaterowania wypłacanych z budżetu państwa w związku ze skierowaniem do pracy dydaktycznej w szkołach i ośrodkach akademickich za granicą, przyznanych na podstawie odrębnych przepisów;
 
 - **23b)** zwrot kosztów poniesionych przez pracownika z tytułu używania pojazdów stanowiących własność pracownika, dla potrzeb zakładu pracy, w jazdach lokalnych, jeżeli obowiązek ponoszenia tych kosztów przez zakład pracy albo możliwość przyznania prawa do zwrotu tych kosztów wynika wprost z przepisów innych ustaw – do wysokości miesięcznego ryczałtu pieniężnego albo do wysokości nieprzekraczającej kwoty ustalonej przy zastosowaniu stawek za 1 kilometr przebiegu pojazdu, określonych w odrębnych przepisach wydanych przez właściwego ministra, jeżeli przebieg pojazdu, z wyłączeniem wypłat ryczałtu pieniężnego, jest udokumentowany w ewidencji przebiegu pojazdu prowadzonej przez pracownika; przepis art. 23 ust. 7 stosuje się odpowiednio;
-- **23c)** dochody marynarzy, którzy są obywatelami państwa członkowskiego Unii Europejskiej lub państwa należącego do Europejskiego Obszaru Gospodarczego, uzyskane z tytułu pracy na statkach morskich podnoszących banderę państwa członkowskiego Unii Europejskiej lub państwa należącego do Europejskiego Obszaru Gospodarczego, używanych do przewozu ładunku lub pasażerów w żegludze międzynarodowej, jeżeli była ona w danym roku podatkowym wykonywana łącznie przez okres co najmniej 183 dni, z wyjątkiem pracy wykonywanej na:
-    - **a)** holownikach, na których mniej niż 50 % czasu pracy faktycznie wykonywanej przez holownik w ciągu roku stanowił przewóz ładunku lub pasażerów drogą morską,
-    - **b)** pogłębiarkach, na których mniej niż 50 % czasu pracy faktycznie wykonywanej przez pogłębiarkę w ciągu roku stanowił przewóz wydobytego materiału drogą morską;
+- **23c)** dochody marynarzy uzyskane z tytułu pracy na statkach morskich podnoszących banderę państwa członkowskiego Unii Europejskiej lub państwa należącego do Europejskiego Obszaru Gospodarczego, używanych do przewozu ładunku lub osób w żegludze międzynarodowej lub wykorzystywanych do ratownictwa pełnomorskiego, układania rurociągów, do budowy lub obsługi instalacji morskich, a także będących kablowcami, statkami badawczymi lub dźwigami pływającymi, z wyjątkiem pracy wykonywanej:
+    - **a)** na holownikach, na których mniej niż 50 % czasu pracy faktycznie wykonywanej przez holownik w ciągu roku stanowił przewóz ładunku lub osób drogą morską,
+    - **b)** na pogłębiarkach, na których mniej niż 50 % czasu pracy faktycznie wykonywanej przez pogłębiarkę w ciągu roku stanowił transport morski,
+    - **c)** na statkach świadczących regularne usługi pasażerskie między portami państw członkowskich Unii Europejskiej, w tym promach typu ro-ro, przez marynarzy niebędących obywatelami państwa członkowskiego Unii Europejskiej lub państwa należącego do Europejskiego Obszaru Gospodarczego;
 
 - **23d)** przychody ze stosunku pracy oraz umowy zlecenia, o których mowa w art. 13 pkt 8, otrzymane przez kierowcę z tytułu wykonywania międzynarodowych przewozów drogowych na podstawie tego stosunku lub tej umowy, w wysokości stanowiącej równowartość 20 euro za każdy dzień pobytu kierowcy za granicą, przy czym dni pobytu za granicą ustala się zgodnie z ustawą z dnia 16 kwietnia 2004 r. o czasie pracy kierowców (Dz. U. z 2024 r. poz. 220 oraz z 2025 r. poz. 1661), oraz zwrot kosztów:
     - **a)** noclegu, o którym mowa w art. 8 ust. 8 rozporządzenia (WE) nr 561/2006 wymienionego w art. 1 pkt 1a ustawy z dnia 16 kwietnia 2004 r. o czasie pracy kierowców,
@@ -1106,7 +1108,7 @@ source: pdf
 - **66)** (uchylony)
 - **67)** wartość otrzymanych przez pracownika w związku z finansowaniem działalności socjalnej, o której mowa w przepisach o zakładowym funduszu świadczeń socjalnych, rzeczowych świadczeń oraz otrzymanych przez niego w tym zakresie świadczeń pieniężnych, sfinansowanych w całości ze środków zakładowego funduszu świadczeń socjalnych lub funduszy związków zawodowych, łącznie do wysokości nieprzekraczającej w roku podatkowym kwoty 1000 zł; rzeczowymi świadczeniami nie są bony, talony i inne znaki, uprawniające do ich wymiany na towary lub usługi;
 - **67a)** świadczenia otrzymane z zakładowego funduszu świadczeń socjalnych, związane z pobytem dzieci osób uprawnionych do tych świadczeń w żłobkach, klubach dziecięcych lub przedszkolach;
-- **67b)** świadczenia, które nie są finansowane z zakładowego funduszu świadczeń socjalnych, otrzymane od pracodawcy z tytułu objęcia dziecka pracownika opieką sprawowaną przez dziennego opiekuna lub uczęszczania dziecka pracownika do żłobka, klubu dziecięcego lub przedszkola, do wysokości nieprzekraczającej miesięcznie kwoty 1000 zł, na każde dziecko, o którym mowa w art. 27f ust. 1;
+- **67b)** świadczenia, które nie są finansowane z zakładowego funduszu świadczeń socjalnych, otrzymane od pracodawcy z tytułu uczęszczania dziecka pracownika do żłobka, klubu dziecięcego, punktu opieki dziennej, przedszkola, oddziału przedszkolnego w szkole podstawowej lub innej formy wychowania przedszkolnego, do wysokości nieprzekraczającej miesięcznie kwoty 1000 zł, na każde dziecko, o którym mowa w art. 27f ust. 1;
 - **68)** wartość wygranych w konkursach i grach organizowanych i emitowanych (ogłaszanych) przez środki masowego przekazu (prasa, radio i telewizja) oraz konkursach z dziedziny nauki, kultury, sztuki, dziennikarstwa i sportu, a także nagród związanych ze sprzedażą premiową towarów lub usług – jeżeli jednorazowa wartość tych wygranych lub nagród nie przekracza kwoty 2000 zł; zwolnienie od podatku nagród związanych ze sprzedażą premiową towarów lub usług nie dotyczy nagród otrzymanych przez podatnika w związku z prowadzoną przez niego pozarolniczą działalnością gospodarczą, stanowiących przychód z tej działalności;
 - **68a)** wartość nieodpłatnych świadczeń, o których mowa w art. 20 ust. 1, otrzymanych od świadczeniodawcy w związku z jego promocją lub reklamą – jeżeli jednorazowa wartość tych świadczeń nie przekracza kwoty 200 zł; zwolnienie nie ma zastosowania, jeżeli świadczenie jest dokonywane na rzecz pracownika świadczeniodawcy lub osoby pozostającej ze świadczeniodawcą w stosunku cywilnoprawnym;
 - **69)** (uchylony)
@@ -1472,29 +1474,15 @@ source: pdf
 35. Zwolnienie, o którym mowa w ust. 1 pkt 23c, ma zastosowanie pod warunkiem złożenia urzędowi skarbowemu, o którym mowa w art. 45 ust. 1b, niepóźniej niż przed upływem terminu określonego w art. 45 ust. 1:
 
 - **1)** w przypadku pracy na statku podnoszącym polską banderę – zaświadczenia, o którym mowa w art. 85 ustawy z dnia 5 sierpnia 2015 r. o pracy na morzu;
-- **2)** w przypadku pracy na statku podnoszącym inną, niż polska, banderę – zaświadczenia armatora lub agencji zatrudnienia, o której mowa w art. 18 ust. 2 ustawy z dnia 5 sierpnia 2015 r. o pracy na morzu, zawierającego:
+- **2)** w przypadku pracy na statku podnoszącym inną, niż polska, banderę – zaświadczenia armatora, kapitana działającego w imieniu armatora lub agencji zatrudnienia, o której mowa w art. 18 ust. 2 ustawy z dnia 5 sierpnia 2015 r. o pracy na morzu, zawierającego:
     - **a)** imię i nazwisko marynarza, jego adres zamieszkania i numer PESEL, a w przypadku jego braku – numer dokumentu potwierdzającego tożsamość,
-    - **b)** informację o liczbie dni przepracowanych w roku na statku spełniającym wymagania, o których mowa w ust. 1 pkt 23c, przez marynarza, którego dotyczy zaświadczenie, z podaniem okresów zatrudnienia, nazwy i bandery statku,
+    - **b)** informację o wykonywaniu pracy na statku spełniającym wymagania, o których mowa w ust. 1 pkt 23c, przez marynarza, którego dotyczy zaświadczenie, z podaniem nazwy i bandery statku,
     - **c)** informację o kwocie przychodu marynarza z tytułu pracy u armatora,
     - **d)** informacje dotyczące armatora obejmujące: – imię i nazwisko lub nazwę, – adres miejsca zamieszkania albo adres siedziby, – numer identyfikacji podatkowej lub zagraniczny numer identyfikacyjny podatnika, – formę prawną.
 
 35a. Zwolnienie, o którym mowa w ust. 1 pkt 29b, stosuje się także do otrzymanego odszkodowania w części odpowiadającej wartości wydatków poniesionych przez podatnika na cele określone w tym przepisie od dnia powstania szkody do dnia otrzymania odszkodowania, w części niezaliczonej do kosztów uzyskania przychodów, w tym poprzez odpisy amortyzacyjne.
 
-35b. Do okresu, o którym mowa w ust. 1 pkt 23c, zalicza się okres:
-
-- **1)** podróży do miejsca rozpoczęcia pracy na statku, liczony wraz z dniem rozpoczęcia podróży z miejsca zamieszkania lub innego miejsca wskazanego w marynarskiej umowie o pracę, o której mowa w art. 2 pkt 2 ustawy z dnia 5 sierpnia 2015 r. o pracy na morzu, do dnia rozpoczęcia pracy na statku, a w przypadku statków obsługiwanych przez kolejno wymieniające się załogi statku lub część załogi statku – jeden dzień przy każdorazowej zmianie załogi;
-- **2)** podróży z miejsca zakończenia pracy na statku, liczony wraz z dniem zakończenia pracy na statku, do dnia zakończenia podróży w miejscu zamieszkania lub innym miejscu wskazanym w marynarskiej umowie o pracę, o której mowa w art. 2 pkt 2 ustawy z dnia 5 sierpnia 2015 r. o pracy na morzu, a w przypadku statków obsługiwanych przez kolejno wymieniające się załogi statku lub część załogi statku – jeden dzień przy każdorazowej zmianie załogi;
-- **3)** repatriacji i oczekiwania na repatriację w rozumieniu ustawy z dnia 5 sierpnia 2015 r. o pracy na morzu – w przypadku gdy na podstawie przepisów dotyczących kosztów ponoszenia repatriacji armator jest obowiązany do ponoszenia tych kosztów;
-- **4)** pobierania zasiłku chorobowego lub zasiłku macierzyńskiego oraz okresy niezdolności do pracy z tytułu wypadku przy pracy lub choroby, które miały miejsce w okresie zatrudnienia na statku, określone w zaświadczeniach lekarskich;
-- **5)** szkolenia lub przeszkolenia w jednostkach edukacyjnych, prowadzących szkolenia zgodnie z wymogami Międzynarodowej konwencji o wymaganiach w zakresie wyszkolenia marynarzy, wydawania im świadectw oraz pełnienia wacht, 1978, sporządzonej w Londynie dnia 7 lipca 1978 r. (Dz. U. z 1984 r. poz. 201, z późn. zm. );
-- **6)** szkolenia lub przeszkolenia innego niż wskazane w pkt 5, na które marynarz został skierowany przez armatora, a obowiązek odbycia tego szkolenia lub przeszkolenia wynika z odrębnych przepisów;
-- **7)** urlopu wypoczynkowego lub okolicznościowego, jeżeli marynarska umowa o pracę, o której mowa w art. 2 pkt 2 ustawy z dnia 5 sierpnia 2015 r. o pracy na morzu, przewiduje jego uzyskanie;
-- **8)** wolnego od pracy pobytu na lądzie, udzielonego na podstawie przepisów dotyczących czasu pracy marynarzy, bezpośrednio po czasie pracy na statku obsługiwanym przez kolejno wymieniające się załogi statku lub część załogi statku;
-- **9)** urlopu wyrównawczego, o którym mowa w art. 56 ustawy z dnia 5 sierpnia 2015 r. o pracy na morzu.
-
-35c. Okresy, o których mowa w ust. 35b, ustalane są na podstawie dokumentów przedłożonych przez marynarza.
-
-35d. Przez armatora, o którym mowa w ust. 35 i 35b, rozumie się armatora, o którym mowa w art. II ust. 1 lit. j Konwencji o pracy na morzu, przyjętej przez Konferencję Ogólną Międzynarodowej Organizacji Pracy w Genewie dnia 23 lutego 2006 r. (Dz. U. z 2013 r. poz. 845, z 2017 r. poz. 512, z 2019 r. poz. 962, z 2021 r. poz. 707 oraz z 2025 r. poz. 1129).
+35b. (uchylony) 35c. (uchylony) 35d. Przez armatora, o którym mowa w ust. 35, rozumie się armatora, o którym mowa w art. II ust. 1 lit. j Konwencji o pracy na morzu, przyjętej przez Konferencję Ogólną Międzynarodowej Organizacji Pracy w Genewie dnia 23 lutego 2006 r. (Dz. U. z 2013 r. poz. 845, z 2017 r. poz. 512, z 2019 r. poz. 962, z 2021 r. poz. 707 oraz z 2025 r. poz. 1129).
 
 36. Zwolnienie, o którym mowa w ust. 1 pkt 129, nie ma zastosowania do tej części dotacji otrzymanej na prowadzenie pozarolniczej działalności gospodarczej, która została przeznaczona, na podstawie odrębnych przepisów, na wynagrodzenie osoby fizycznej prowadzącej tę działalność.
 
@@ -1633,10 +1621,7 @@ source: pdf
 
 - **1)** na utworzenie zakładowego żłobka, zakładowego klubu dziecięcego lub zakładowego przedszkola;
 - **2)** z tytułu:
-    - **a)** prowadzenia zakładowego żłobka, zakładowego klubu dziecięcego lub zakładowego przedszkola, do wysokości nieprzekraczającej miesięcznie kwoty 1000 zł na każde dziecko pracownika, o którym mowa w art. 27f ust. 1, uczęszczające do zakładowego żłobka, zakładowego klubu dziecięcego lub zakładowego przedszkola,
-    - **b)** dofinansowania pracownikowi wydatków związanych z objęciem dziecka pracownika opieką sprawowaną przez dziennego opiekuna lub uczęszczaniem dziecka pracownika do żłobka, klubu dziecięcego lub przedszkola, do wysokości nieprzekraczającej kwoty wydatków poniesionych i udokumentowanych przez pracownika, miesięcznie niewięcej niż kwota 1000 zł na każde dziecko, o którym mowa w art. 27f ust. 1.
-
-1q. Przez koszty utworzenia zakładowego żłobka, zakładowego klubu dziecięcego lub zakładowego przedszkola, o których mowa w ust. 1p pkt 1, rozumie się koszty poniesione do dnia uzyskania wpisu do właściwego rejestru w zakresie spełniania warunków wymaganych do utworzenia żłobka, klubu dziecięcego lub przedszkola, w tym niezbędne koszty nabycia środków trwałych oraz wartości niematerialnych i prawnych lub wytworzenia we własnym zakresie środków trwałych, przebudowy, rozbudowy, rekonstrukcji, adaptacji, modernizacji, remontu środków trwałych lub nabycia innych składników majątku, a także koszty dotyczące środków trwałych oraz wartości niematerialnych i prawnych lub innych składników majątku ponoszone po uzyskaniu wpisu do właściwego rejestru.
+    - **a)** prowadzenia zakładowego żłobka, zakładowego klubu dziecięcego lub zakładowego przedszkola, do wysokości nieprzekraczającej miesięcznie kwoty 1000 zł na każde dziecko pracownika, o którym mowa w art. 27f ust. 1, uczęszczające do zakładowego żłobka, zakładowego klubu dziecięcego lub zakładowego przedszkola, [b) dofinansowania pracownikowi wydatków związanych z objęciem dziecka pracownika opieką sprawowaną przez dziennego opiekuna lub uczęszczaniem dziecka pracownika do żłobka, klubu dziecięcego lub przedszkola, do wysokości nieprzekraczającej kwoty wydatków poniesionych i udokumentowanych przez pracownika, miesięcznie niewięcej niż kwota 1000 zł na każde dziecko, o którym mowa w art. 27f ust. 1.] <b) dofinansowania pracownikowi wydatków związanych z uczęszczaniem dziecka pracownika do żłobka, klubu dziecięcego, punktu opieki dziennej, przedszkola, oddziału przedszkolnego w szkole podstawowej lub innej formy wychowania przedszkolnego, do wysokości nieprzekraczającej kwoty wydatków poniesionych i udokumentowanych przez pracownika, miesięcznie niewięcej niż kwota 1000 zł na każde dziecko, o którym mowa w art. 27f ust. 1.> 1q. Przez koszty utworzenia zakładowego żłobka, zakładowego klubu dziecięcego lub zakładowego przedszkola, o których mowa w ust. 1p pkt 1, rozumie się koszty poniesione do dnia uzyskania wpisu do właściwego rejestru w zakresie spełniania warunków wymaganych do utworzenia żłobka, klubu dziecięcego lub przedszkola, w tym niezbędne koszty nabycia środków trwałych oraz wartości niematerialnych i prawnych lub wytworzenia we własnym zakresie środków trwałych, przebudowy, rozbudowy, rekonstrukcji, adaptacji, modernizacji, remontu środków trwałych lub nabycia innych składników majątku, a także koszty dotyczące środków trwałych oraz wartości niematerialnych i prawnych lub innych składników majątku ponoszone po uzyskaniu wpisu do właściwego rejestru.
 
 1r. Przez koszty prowadzenia zakładowego żłobka, zakładowego klubu dziecięcego lub zakładowego przedszkola, o których mowa w ust. 1p pkt 2 lit. a, rozumie się również odpłatne nabycie przez pracodawcę usługi polegającej na zapewnieniu dziecku pracownika, o którym mowa w art. 27f ust. 1, opieki w żłobku, klubie dziecięcym lub przedszkolu.
 
@@ -3204,7 +3189,7 @@ source: pdf
 - **2)** nie podlegały opodatkowaniu na podstawie przepisów ustawy innych niż przepisy niniejszego rozdziału lub przepisów odrębnych ustaw, albo
 - **3)** były objęte obowiązkiem podatkowym w zakresie właściwego podatku, jednak zobowiązanie podatkowe nie powstało albo wygasło wskutek:
     - **a)** zaniechania poboru podatku,
-    - **b)** umorzenia zaległości podatkowej,
+    - **b)** umorzenia <podatku i> zaległości podatkowej,
     - **c)** zwolnienia z obowiązku zapłaty podatku,
     - **d)** przedawnienia.
 
@@ -4501,7 +4486,7 @@ source: pdf
 
 3. Zagraniczną jednostką kontrolowaną jest:
 
-- **1)** zagraniczna jednostka mająca siedzibę lub zarząd lub zarejestrowana lub położona na terytorium lub w kraju wymienionym w przepisach wydanych na podstawie art. 23v ust. 2 lub w obwieszczeniu ministra właściwego do spraw finansów publicznych wydanym na podstawie art. 86a § 10 Ordynacji podatkowej albo
+- **1)** zagraniczna jednostka mająca siedzibę lub zarząd lub zarejestrowana lub położona na terytorium lub w kraju wymienionym w przepisach wydanych na podstawie art. 23v ust. 2 lub w obwieszczeniu ministra właściwego do spraw finansów publicznych wydanym na podstawie [art. 86a § 10] <art. 86a § 8> Ordynacji podatkowej albo
 - **2)** zagraniczna jednostka mająca siedzibę lub zarząd lub zarejestrowana lub położona na terytorium państwa innego niż wskazane w pkt 1, z którym:
     - **a)** Rzeczpospolita Polska nie ratyfikowała umowy międzynarodowej, w szczególności umowy o unikaniu podwójnego opodatkowania, albo
     - **b)** Unia Europejska nie ratyfikowała umowy międzynarodowej – stanowiącej podstawę do uzyskania od organów podatkowych tego państwa informacji podatkowych, albo
@@ -4804,17 +4789,15 @@ source: pdf
 
 **Art. 31d.**
 
-1. Jeżeli płatnik pobrał od podatnika zryczałtowany podatek dochodowy, o którym mowa w art. 30 ust. 1 pkt 2, 4–4b, 5a i 13–16, nienależnie lub w wysokości większej od należnej, może złożyć wniosek o stwierdzenie nadpłaty tego podatku.
-
-2. W przypadku wniosku składanego przed złożeniem przez płatnika rocznej deklaracji o zryczałtowanym podatku dochodowym przepisu art. 75 § 3 Ordynacji podatkowej nie stosuje się.
+1. Jeżeli płatnik pobrał od podatnika zryczałtowany podatek dochodowy, o którym mowa w art. 30 ust. 1 pkt 2, 4–4b, 5a i 13–16, nienależnie lub w wysokości większej od należnej, może złożyć wniosek o stwierdzenie nadpłaty tego podatku. [2. W przypadku wniosku składanego przed złożeniem przez płatnika rocznej deklaracji o zryczałtowanym podatku dochodowym przepisu art. 75 § 3 Ordynacji podatkowej nie stosuje się.]
 
 3. Jeżeli prawidłowość wniosku nie budzi wątpliwości, organ podatkowy zwraca nadpłatę bez wydawania decyzji stwierdzającej nadpłatę w terminie 30 dni od dnia złożenia wniosku.
 
-4. W przypadku, o którym mowa w ust. 2, płatnik uwzględnia w składanej deklaracji lub jej korekcie kwotę nadpłaty zwróconej bez wydawania decyzji.
+4. [W przypadku, o którym mowa w ust. 2,] <W przypadku wniosku składanego przed złożeniem przez płatnika rocznej deklaracji o zryczałtowanym podatku dochodowym> płatnik uwzględnia w składanej deklaracji lub jej korekcie kwotę nadpłaty zwróconej bez wydawania decyzji.
 
 5. Kwotę nadpłaty zwróconą przez organ podatkowy płatnik niezwłocznie przekazuje podatnikowi.
 
-6. Do oprocentowania nadpłaty przepis ust. 5 oraz przepisy art. 78 § 3 pkt 3 lit. a i b Ordynacji podatkowej stosuje się odpowiednio. W przypadku, o którym mowa w ust. 3, oprocentowanie przysługuje, jeżeli nadpłata nie została zwrócona w terminie określonym w tym przepisie.
+6. Do oprocentowania nadpłaty przepis ust. 5 oraz przepisy art. 78 § 3 pkt 3 lit. a i b <oraz pkt 3b> Ordynacji podatkowej stosuje się odpowiednio. W przypadku, o którym mowa w ust. 3, oprocentowanie przysługuje, jeżeli nadpłata nie została zwrócona w terminie określonym w tym przepisie.
 
 **Art. 32.**
 
@@ -5639,7 +5622,7 @@ source: pdf
 - **2)** dane identyfikacyjne;
 - **3)** objaśnienia co do sposobu wypełniania, terminu i miejsca składania formularza.
 
-**Art. 45ba.** Oświadczenia, roczne obliczenie podatku, informacje i deklaracje, o których mowa w art. 30j ust. 1 pkt 1, art. 30o pkt 1, art. 34 ust. 7 i 8, art. 35 ust. 6, art. 38 ust. 1a i 1b, art. 39 ust. 1–4, art. 42 ust. 1a–4, art. 42a ust. 1 oraz art. 42e ust. 5 i 6, składa się urzędowi skarbowemu za pomocą środków komunikacji elektronicznej zgodnie z przepisami Ordynacji podatkowej.
+**Art. 45ba.** <1.> Oświadczenia, roczne obliczenie podatku, informacje i deklaracje, o których mowa w art. 30j ust. 1 pkt 1, art. 30o pkt 1, art. 34 ust. 7 i 8, art. 35 ust. 6, art. 38 ust. 1a i 1b, art. 39 ust. 1–4, art. 42 ust. 1a–4, art. 42a ust. 1 oraz art. 42e ust. 5 i 6, składa się urzędowi skarbowemu za pomocą środków komunikacji elektronicznej zgodnie z przepisami Ordynacji podatkowej. <2. Pełnomocnictwo do podpisywania deklaracji przesyłanej za pomocą środków komunikacji elektronicznej udzielone na podstawie przepisów działu III rozdziału 9a Ordynacji podatkowej obejmuje również upoważnienie do podpisywania informacji, o których mowa w art. 39 ust. 3 i art. 42a ust. 1. 3. Do informacji, o których mowa w art. 39 ust. 3 i art. 42a ust. 1, stosuje się odpowiednio przepisy działu III rozdziału 10 Ordynacji podatkowej.
 
 **Art. 45c.**
 
@@ -5658,7 +5641,7 @@ source: pdf
 
 3c. Jeżeli podatnik, któremu organ rentowy przekazał roczne obliczenie podatku, z którego wynika podatek należny na podstawie art. 34 ust. 9, nie złożył wniosku, o którym mowa w ust. 3 lub 3a, organ podatkowy przekazuje kwotę w wysokości 1,5 % tego podatku organizacji pożytku publicznego wskazanej przez podatnika we wniosku zawartym w złożonym zeznaniu, o którym mowa w ust. 1, złożonej korekcie tego zeznania albo w złożonym oświadczeniu, o którym mowa w ust. 3a, za ubiegły rok podatkowy.
 
-3d. W przypadku, o którym mowa w ust. 3c, przekazanie kwoty w wysokości 1,5 % podatku należnego następuje na podstawie wniosku, o którym mowa w ust. 3a, sporządzonego przez organ podatkowy za pośrednictwem portalu podatkowego.
+3d. W przypadku, o którym mowa w ust. 3c, przekazanie kwoty w wysokości 1,5 % podatku należnego następuje na podstawie wniosku, o którym mowa w ust. 3a, sporządzonego przez organ podatkowy [za pośrednictwem portalu podatkowego] <za pośrednictwem konta w e-Urzędzie Skarbowym>.
 
 3e. W oświadczeniu, o którym mowa w ust. 3a, podatnik może wycofać uprzednio wyrażoną zgodę na przekazanie organizacji pożytku publicznego kwoty w wysokości 1,5 % podatku należnego. Po wycofaniu zgody nie stosuje się przepisu ust. 3c.
 
@@ -5688,45 +5671,7 @@ source: pdf
 
 **Art. 45cb.** (uchylony)
 
-**Art. 45cc.** (uchylony)
-
-**Art. 45cd.**
-
-1. Z dniem 15 lutego roku następującego po roku podatkowym organ podatkowy udostępnia podatnikowi, z wyjątkiem podatnika będącego przedsiębiorstwem w spadku, za pośrednictwem konta w e-Urzędzie Skarbowym zeznania, o których mowa w art. 45 ust. 1 oraz ust. 1a pkt 1 i 2, oraz informację, o której mowa w art. 21 ust. 46 pkt 1, uwzględniając w nich dane będące w posiadaniu Szefa Krajowej Administracji Skarbowej, w tym dane:
-
-- **1)** zawarte w rocznym obliczeniu podatku i informacjach, o których mowa w art. 21 ust. 46 pkt 1, art. 34 ust. 7 i 8, art. 35 ust. 6, art. 39 ust. 1 i 3, art. 42 ust. 2 pkt 1, art. 42a ust. 1 oraz art. 42e ust. 6;
-- **2)** o wpłaconych w trakcie roku podatkowego przez podatnika zaliczkach.
-
-2. Akceptacja przez podatnika udostępnionego zeznania lub informacji przed upływem terminu określonego na ich złożenie bez wprowadzenia albo po wprowadzeniu w nich zmian oznacza złożenie odpowiednio zeznania lub informacji w dniu dokonania akceptacji.
-
-2a. Akceptacja przez podatnika zmian wprowadzonych do złożonego zeznania lub informacji oznacza złożenie korekty odpowiednio zeznania lub informacji w dniu dokonania tej akceptacji.
-
-3. (uchylony)
-
-4. W przypadku podatnika, który oprócz dochodów wykazanych w rocznym obliczeniu podatku lub informacjach, o których mowa w art. 34 ust. 7 i 8, art. 35 ust. 6, art. 39 ust. 1 i 3, art. 42 ust. 2 pkt 1, art. 42a ust. 1 oraz art. 42e ust. 6, nie uzyskał innych dochodów podlegających opodatkowaniu i wykazywanych w zeznaniach, o których mowa w art. 45 ust. 1 lub ust. 1a pkt 1, niedokonanie akceptacji lub odrzucenia udostępnionego zeznania przed upływem terminu określonego na jego złożenie oznacza złożenie udostępnionego zeznania w ostatnim dniu tego terminu (automatyczna akceptacja).
-
-5. Przepisu ust. 4 nie stosuje się, jeżeli:
-
-- **1)** organ rentowy dokonał rocznego obliczenia podatku, a podatek wynikający z tego obliczenia jest podatkiem należnym na podstawie art. 34 ust. 9;
-- **2)** podatnik złożył zeznanie, nie korzystając z zeznania udostępnionego przez organ podatkowy.
-
-6. Akceptacji i odrzucenia udostępnionego zeznania lub informacji oraz akceptacji zmian wprowadzonych do złożonego zeznania lub informacji podatnik dokonuje za pośrednictwem konta w e-Urzędzie Skarbowym. Jeżeli podatnik nie dokona akceptacji udostępnionego zeznania lub informacji przed upływem terminu określonego na ich złożenie albo je odrzuci przed tym terminem, składa zeznanie lub informację bez pośrednictwa konta w e-Urzędzie Skarbowym.
-
-**Art. 45ce.**
-
-1. W przypadku stwierdzenia przez organ podatkowy, że złożone zeznanie zawiera błędy lub oczywiste omyłki powstałe z winy organu podatkowego, organ podatkowy koryguje zeznanie, dokonując stosownych poprawek lub uzupełnień. Przepisy art. 274 § 2–4 i 6 Ordynacji podatkowej stosuje się odpowiednio.
-
-2. Od zaległości związanych z korektą zeznania, o której mowa w ust. 1, nie nalicza się odsetek za zwłokę za okres od dnia następującego po upływie terminu płatności podatku do dnia upływu terminu do wniesienia sprzeciwu, o którym mowa w art. 274 § 3 Ordynacji podatkowej.
-
-3. W przypadku gdy przed dokonaniem korekty zeznania przez organ podatkowy podatnik skoryguje zeznanie w zakresie, o którym mowa w ust. 1, od zaległości związanych z korektą zeznania nie nalicza się odsetek za zwłokę za okres od dnia następującego po upływie terminu płatności podatku do dnia złożenia korekty.
-
-**Art. 45cf.**
-
-1. W przypadku braku wpłaty różnicy, o której mowa w art. 45 ust. 4 pkt 1 i 2, przez podatnika, o którym mowa w art. 45cd ust. 4, organ podatkowy w terminie miesiąca od dnia upływu terminu płatności informuje podatnika o obowiązku jej wpłaty w terminie 7 dni od dnia doręczenia tej informacji.
-
-1a. Informacja, o której mowa w ust. 1, może, zamiast podpisu osoby upoważnionej do jej wydania, zawierać podpis mechanicznie odtwarzany tej osoby lub nadruk imienia i nazwiska wraz ze stanowiskiem służbowym osoby upoważnionej do jej wydania.
-
-2. W przypadku dokonania wpłaty w terminie 7 dni od dnia doręczenia informacji, o której mowa w ust. 1, nie nalicza się odsetek za zwłokę za okres od dnia następującego po upływie terminu płatności różnicy, o której mowa w art. 45 ust. 4 pkt 1 i 2.
+**Art. 45cc.** (uchylony) < Art. 45cd. Na koncie w e-Urzędzie Skarbowym są udostępniane zeznania, oświadczenia i inne informacje, do których składania są obowiązani podatnicy, wypełnione danymi będącymi w posiadaniu Szefa Krajowej Administracji Skarbowej, w zakresie i na zasadach określonych w odrębnych przepisach.>
 
 **Art. 45d.** (uchylony)
 

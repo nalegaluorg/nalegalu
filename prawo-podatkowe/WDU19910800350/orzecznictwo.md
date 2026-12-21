@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych.*
 
-Łącznie: **2177** orzeczeń
-(pominięto 1216 orzeczeń sądów rejonowych)
+Łącznie: **2223** orzeczeń
+(pominięto 1228 orzeczeń sądów rejonowych)
 
 ## art. 1 (5)
 
@@ -36,8 +36,9 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2016-06-08 | SO | [IV K 110/16](https://www.saos.org.pl/judgments/233339) | Wyrok
 - 2013-07-03 | SO | [I Ca 164/13](https://www.saos.org.pl/judgments/139961) | Wyrok
 
-## art. 3 (72)
+## art. 3 (73)
 
+- 2025-10-08 | SO | [III AUa 366/25](https://www.saos.org.pl/judgments/549581) | Wyrok
 - 2024-02-27 | SO | [I ACa 534/22](https://www.saos.org.pl/judgments/519397) | Wyrok
 - 2022-07-27 | SO | [III AUa 776/19](https://www.saos.org.pl/judgments/481590) | Wyrok
 - 2022-05-06 | SO | [I ACa 86/21](https://www.saos.org.pl/judgments/494662) | Wyrok
@@ -111,7 +112,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2016-07-04 | SO | [VIII U 3225/15](https://www.saos.org.pl/judgments/233049) | Zarządzenie
 - 2014-09-26 | SO | [VII Pa 228/14](https://www.saos.org.pl/judgments/63460) | Uzasadnienie
 
-## art. 4 (62)
+## art. 4 (63)
 
 - 2023-12-29 | SO | [III AUa 723/22](https://www.saos.org.pl/judgments/505142) | Wyrok
 - 2023-03-21 | SO | [III AUa 493/22](https://www.saos.org.pl/judgments/505025) | Wyrok
@@ -170,6 +171,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2012-09-27 | SO | [III AUa 692/12](https://www.saos.org.pl/judgments/8359) | Wyrok
 - 2012-06-12 | SO | [III AUa 393/12](https://www.saos.org.pl/judgments/1478) | Wyrok
 - 2021-02-10 | SO | [III AUa 906/20](https://www.saos.org.pl/judgments/431118) | Postanowienie
+- 2024-11-05 | SO | [III AUa 868/24](https://www.saos.org.pl/judgments/550354) | Uzasadnienie
 - 2025-05-20 | SO | [VII U 810/24](https://www.saos.org.pl/judgments/528749) | Wyrok
 - 2023-06-19 | SO | [VII U 361/23](https://www.saos.org.pl/judgments/512085) | Wyrok
 - 2014-09-05 | SO | [IV U 491/14](https://www.saos.org.pl/judgments/66440) | Wyrok
@@ -262,20 +264,22 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 
 - 1993-05-05 | TK | [K 19/92](https://www.saos.org.pl/judgments/205557) | Postanowienie ★
 
-## art. 8 (6)
+## art. 8 (7)
 
 - 2025-06-12 | SO | [III AUa 631/24](https://www.saos.org.pl/judgments/537929) | Wyrok
+- 2025-02-04 | SO | [III AUa 984/24](https://www.saos.org.pl/judgments/554606) | Wyrok
 - 2023-12-29 | SO | [III AUa 723/22](https://www.saos.org.pl/judgments/505142) | Wyrok
 - 2016-05-06 | SO | [I ACa 1296/15](https://www.saos.org.pl/judgments/249572) | Wyrok
 - 2016-04-06 | SO | [III AUa 798/15](https://www.saos.org.pl/judgments/222555) | Wyrok
 - 2013-02-28 | SO | [III AUa 795/12](https://www.saos.org.pl/judgments/19421) | Wyrok
 - 2020-02-12 | SO | [XIII Ga 1100/19](https://www.saos.org.pl/judgments/404359) | Uzasadnienie
 
-## art. 9 (60)
+## art. 9 (62)
 
 - 2000-02-03 | TK | [Ts 58/99](https://www.saos.org.pl/judgments/105574) | Postanowienie ★
 - 1998-02-25 | SN | [III RN 117/97](https://www.saos.org.pl/judgments/78169) | Wyrok ★
 - 1997-04-24 | SN | [III RN 17/97](https://www.saos.org.pl/judgments/77603) | Wyrok ★
+- 2025-08-27 | SO | [III AUa 26/25](https://www.saos.org.pl/judgments/551487) | Wyrok
 - 2025-01-29 | SO | [III AUa 151/23](https://www.saos.org.pl/judgments/531122) | Wyrok
 - 2025-01-08 | SO | [III AUa 554/24](https://www.saos.org.pl/judgments/532774) | Wyrok
 - 2024-09-11 | SO | [III AUa 131/24](https://www.saos.org.pl/judgments/532593) | Wyrok
@@ -304,6 +308,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2013-06-18 | SO | [III AUa 1303/12](https://www.saos.org.pl/judgments/14459) | Wyrok
 - 2013-06-14 | SO | [III AUa 1255/12](https://www.saos.org.pl/judgments/14453) | Wyrok
 - 2012-10-09 | SO | [III AUa 593/12](https://www.saos.org.pl/judgments/2382) | Wyrok
+- 2024-04-16 | SO | [III AUa 4/24](https://www.saos.org.pl/judgments/556997) | Uzasadnienie
 - 2024-01-10 | SO | [VII U 819/23](https://www.saos.org.pl/judgments/512217) | Wyrok
 - 2023-09-22 | SO | [VII U 599/23](https://www.saos.org.pl/judgments/512174) | Wyrok
 - 2021-10-19 | SO | [II K 280/21](https://www.saos.org.pl/judgments/459729) | Wyrok
@@ -334,7 +339,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2017-05-29 | SO | [VIII U 2887/16](https://www.saos.org.pl/judgments/287012) | Zarządzenie
 - 2017-01-09 | SO | [VIII U 287/16](https://www.saos.org.pl/judgments/263497) | Zarządzenie
 
-## art. 10 (163)
+## art. 10 (172)
 
 - 2011-12-27 | TK | [Ts 108/10](https://www.saos.org.pl/judgments/110530) | Postanowienie ★
 - 2001-12-19 | TK | [SK 8/01](https://www.saos.org.pl/judgments/105862) | Postanowienie ★
@@ -344,8 +349,17 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 1998-02-25 | SN | [III RN 117/97](https://www.saos.org.pl/judgments/78169) | Wyrok ★
 - 1997-04-24 | SN | [III RN 17/97](https://www.saos.org.pl/judgments/77603) | Wyrok ★
 - 1996-08-07 | SN | [III ARN 25/96](https://www.saos.org.pl/judgments/77212) | Wyrok ★
+- 2026-02-04 | SO | [III AUa 968/25](https://www.saos.org.pl/judgments/548263) | Wyrok
+- 2025-07-24 | SO | [III AUa 142/25](https://www.saos.org.pl/judgments/549577) | Wyrok
+- 2025-07-24 | SO | [III AUa 140/25](https://www.saos.org.pl/judgments/548208) | Wyrok
+- 2025-07-17 | SO | [III AUa 129/25](https://www.saos.org.pl/judgments/549576) | Wyrok
+- 2025-07-10 | SO | [III AUa 124/25](https://www.saos.org.pl/judgments/549575) | Wyrok
+- 2025-07-10 | SO | [III AUa 120/25](https://www.saos.org.pl/judgments/549572) | Wyrok
 - 2025-06-25 | SO | [III AUa 1104/24](https://www.saos.org.pl/judgments/537896) | Wyrok
+- 2025-04-17 | SO | [III AUa 940/24](https://www.saos.org.pl/judgments/553686) | Wyrok
 - 2025-02-12 | SO | [III AUa 1013/24](https://www.saos.org.pl/judgments/544595) | Wyrok
+- 2025-02-04 | SO | [III AUa 984/24](https://www.saos.org.pl/judgments/554606) | Wyrok
+- 2024-12-11 | SO | [III AUa 1006/23](https://www.saos.org.pl/judgments/548197) | Wyrok
 - 2024-11-07 | SO | [III AUa 962/23](https://www.saos.org.pl/judgments/537945) | Wyrok
 - 2024-05-16 | SO | [III AUa 14/24](https://www.saos.org.pl/judgments/504744) | Wyrok
 - 2024-05-15 | SO | [III AUa 17/24](https://www.saos.org.pl/judgments/504811) | Wyrok
@@ -500,13 +514,22 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2017-03-24 | SO | [VIII Ua 75/16](https://www.saos.org.pl/judgments/284149) | Uzasadnienie
 - 2014-11-27 | SO | [VII Ka 830/14](https://www.saos.org.pl/judgments/70023) | Uzasadnienie
 
-## art. 11 (268)
+## art. 11 (282)
 
 - 2002-04-18 | SN | [III RN 55/01](https://www.saos.org.pl/judgments/81351) | Wyrok ★
+- 2026-01-14 | SO | [III AUa 891/25](https://www.saos.org.pl/judgments/548256) | Wyrok
+- 2025-11-25 | SO | [III AUa 359/25](https://www.saos.org.pl/judgments/548220) | Wyrok
+- 2025-07-24 | SO | [III AUa 142/25](https://www.saos.org.pl/judgments/549577) | Wyrok
+- 2025-07-24 | SO | [III AUa 140/25](https://www.saos.org.pl/judgments/548208) | Wyrok
+- 2025-07-17 | SO | [III AUa 129/25](https://www.saos.org.pl/judgments/549576) | Wyrok
+- 2025-07-10 | SO | [III AUa 124/25](https://www.saos.org.pl/judgments/549575) | Wyrok
+- 2025-07-10 | SO | [III AUa 120/25](https://www.saos.org.pl/judgments/549572) | Wyrok
 - 2025-06-25 | SO | [III AUa 1104/24](https://www.saos.org.pl/judgments/537896) | Wyrok
+- 2025-06-16 | SO | [III AUa 335/24](https://www.saos.org.pl/judgments/548218) | Wyrok
 - 2025-03-12 | SO | [III AUa 268/24](https://www.saos.org.pl/judgments/537913) | Wyrok
 - 2025-01-28 | SO | [III AUa 140/24](https://www.saos.org.pl/judgments/539088) | Wyrok
 - 2025-01-28 | SO | [III AUa 129/24](https://www.saos.org.pl/judgments/539087) | Wyrok
+- 2024-12-11 | SO | [III AUa 1006/23](https://www.saos.org.pl/judgments/548197) | Wyrok
 - 2024-12-05 | SO | [III AUa 903/23](https://www.saos.org.pl/judgments/523937) | Wyrok
 - 2024-08-06 | SO | [III AUa 930/23](https://www.saos.org.pl/judgments/505212) | Wyrok
 - 2024-08-06 | SO | [III AUa 884/23](https://www.saos.org.pl/judgments/505197) | Wyrok
@@ -743,6 +766,11 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2014-11-20 | SO | [VIII U 2090/13](https://www.saos.org.pl/judgments/126205) | Wyrok
 - 2014-09-05 | SO | [IV U 491/14](https://www.saos.org.pl/judgments/66440) | Wyrok
 - 2013-11-08 | SO | [V P 9/13](https://www.saos.org.pl/judgments/27242) | Wyrok
+- 2026-10-12 | SO | [VIII U 3861/25](https://www.saos.org.pl/judgments/554704) | Uzasadnienie
+- 2026-08-24 | SO | [VIII U 3890/25](https://www.saos.org.pl/judgments/550687) | Uzasadnienie
+- 2026-08-12 | SO | [VIII U 3975/25](https://www.saos.org.pl/judgments/550508) | Uzasadnienie
+- 2026-04-07 | SO | [VIII U 3542/25](https://www.saos.org.pl/judgments/549447) | Uzasadnienie
+- 2026-03-05 | SO | [VIII U 2552/25](https://www.saos.org.pl/judgments/548769) | Uzasadnienie
 - 2025-06-12 | SO | [VIII U 1096/24](https://www.saos.org.pl/judgments/533802) | Uzasadnienie
 - 2023-12-18 | SO | [VIII U 2123/22](https://www.saos.org.pl/judgments/513625) | Uzasadnienie
 - 2023-10-13 | SO | [VIII U 214/23](https://www.saos.org.pl/judgments/513638) | Uzasadnienie
@@ -771,19 +799,32 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2015-10-30 | SO | [VII Pa 230/15](https://www.saos.org.pl/judgments/188219) | Uzasadnienie
 - 2014-11-27 | SO | [VII Ka 830/14](https://www.saos.org.pl/judgments/70023) | Uzasadnienie
 
-## art. 12 (1060)
+## art. 12 (1080)
 
 - 2000-07-06 | SN | [III ZP 9/00](https://www.saos.org.pl/judgments/79831) | Uchwała ★
 - 2013-01-14 | SN | [I PK 171/12](https://www.saos.org.pl/judgments/165511) | Wyrok ★
+- 2026-01-14 | SO | [III AUa 891/25](https://www.saos.org.pl/judgments/548256) | Wyrok
+- 2025-12-05 | SO | [III AUa 739/25](https://www.saos.org.pl/judgments/549591) | Wyrok
+- 2025-11-25 | SO | [III AUa 359/25](https://www.saos.org.pl/judgments/548220) | Wyrok
 - 2025-11-04 | SO | [III AUa 1418/25](https://www.saos.org.pl/judgments/545508) | Wyrok
+- 2025-07-24 | SO | [III AUa 142/25](https://www.saos.org.pl/judgments/549577) | Wyrok
+- 2025-07-24 | SO | [III AUa 140/25](https://www.saos.org.pl/judgments/548208) | Wyrok
+- 2025-07-17 | SO | [III AUa 129/25](https://www.saos.org.pl/judgments/549576) | Wyrok
+- 2025-07-16 | SO | [III AUa 434/23](https://www.saos.org.pl/judgments/548225) | Wyrok
+- 2025-07-10 | SO | [III AUa 124/25](https://www.saos.org.pl/judgments/549575) | Wyrok
+- 2025-07-10 | SO | [III AUa 120/25](https://www.saos.org.pl/judgments/549572) | Wyrok
 - 2025-07-09 | SO | [III AUa 1226/24](https://www.saos.org.pl/judgments/537900) | Wyrok
+- 2025-07-02 | SO | [III AUa 345/23](https://www.saos.org.pl/judgments/548219) | Wyrok
+- 2025-06-25 | SO | [III AUa 1166/24](https://www.saos.org.pl/judgments/549571) | Wyrok
 - 2025-06-25 | SO | [III AUa 1104/24](https://www.saos.org.pl/judgments/537896) | Wyrok
+- 2025-06-16 | SO | [III AUa 335/24](https://www.saos.org.pl/judgments/548218) | Wyrok
 - 2025-05-07 | SO | [III AUa 606/24](https://www.saos.org.pl/judgments/531040) | Wyrok
 - 2025-04-15 | SO | [III AUa 10/24](https://www.saos.org.pl/judgments/537889) | Wyrok
 - 2025-03-13 | SO | [III AUa 904/23](https://www.saos.org.pl/judgments/534710) | Wyrok
 - 2025-03-12 | SO | [III AUa 268/24](https://www.saos.org.pl/judgments/537913) | Wyrok
 - 2025-02-26 | SO | [III AUa 231/24](https://www.saos.org.pl/judgments/534706) | Wyrok
 - 2025-01-28 | SO | [III AUa 129/24](https://www.saos.org.pl/judgments/539087) | Wyrok
+- 2024-12-11 | SO | [III AUa 1006/23](https://www.saos.org.pl/judgments/548197) | Wyrok
 - 2024-12-05 | SO | [III AUa 903/23](https://www.saos.org.pl/judgments/523937) | Wyrok
 - 2024-11-15 | SO | [III AUa 978/23](https://www.saos.org.pl/judgments/521545) | Wyrok
 - 2024-11-07 | SO | [III AUa 962/23](https://www.saos.org.pl/judgments/537945) | Wyrok
@@ -825,6 +866,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2023-12-12 | SO | [III AUa 1393/22](https://www.saos.org.pl/judgments/504742) | Wyrok
 - 2023-12-12 | SO | [III AUa 1388/22](https://www.saos.org.pl/judgments/504740) | Wyrok
 - 2023-04-04 | SO | [III AUa 456/21](https://www.saos.org.pl/judgments/492952) | Wyrok
+- 2023-03-28 | SO | [III AUa 598/22](https://www.saos.org.pl/judgments/555654) | Wyrok
 - 2023-02-21 | SO | [III AUa 184/21](https://www.saos.org.pl/judgments/488669) | Wyrok
 - 2023-02-07 | SO | [III AUa 284/21](https://www.saos.org.pl/judgments/492947) | Wyrok
 - 2023-02-02 | SO | [III AUa 182/21](https://www.saos.org.pl/judgments/486657) | Wyrok
@@ -840,6 +882,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2022-10-26 | SO | [III AUa 363/21](https://www.saos.org.pl/judgments/477972) | Wyrok
 - 2022-09-14 | SO | [III AUa 209/21](https://www.saos.org.pl/judgments/481635) | Wyrok
 - 2022-09-01 | SO | [III AUa 1120/20](https://www.saos.org.pl/judgments/525744) | Wyrok
+- 2022-08-30 | SO | [III AUa 257/22](https://www.saos.org.pl/judgments/557259) | Wyrok
 - 2022-08-02 | SO | [III AUa 187/21](https://www.saos.org.pl/judgments/481634) | Wyrok
 - 2022-07-12 | SO | [III AUa 63/21](https://www.saos.org.pl/judgments/471565) | Wyrok
 - 2022-06-08 | SO | [III AUa 670/21](https://www.saos.org.pl/judgments/474098) | Wyrok
@@ -1536,7 +1579,9 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2018-02-28 | SO | [III AUa 90/17](https://www.saos.org.pl/judgments/335988) | Postanowienie
 - 2017-02-23 | SO | [III AUa 371/16](https://www.saos.org.pl/judgments/409738) | Postanowienie
 - 2013-01-21 | SO | [III AUa 1091/12](https://www.saos.org.pl/judgments/5932) | Postanowienie
+- 2024-11-05 | SO | [III AUa 868/24](https://www.saos.org.pl/judgments/550354) | Uzasadnienie
 - 2020-03-05 | SO | [III AUa 360/19](https://www.saos.org.pl/judgments/417299) | Uzasadnienie
+- 2026-04-16 | SO | [VI P 261/25](https://www.saos.org.pl/judgments/551081) | Wyrok
 - 2026-03-18 | SO | [VII U 1538/24](https://www.saos.org.pl/judgments/545342) | Wyrok
 - 2026-03-10 | SO | [VII U 1534/24](https://www.saos.org.pl/judgments/545651) | Wyrok
 - 2025-11-26 | SO | [VII U 192/25](https://www.saos.org.pl/judgments/539758) | Wyrok
@@ -1743,6 +1788,9 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2013-04-10 | SO | [VI U 1527/12](https://www.saos.org.pl/judgments/20157) | Wyrok
 - 2014-11-12 | SO | [IV U 515/14](https://www.saos.org.pl/judgments/312677) | Postanowienie
 - 2014-11-12 | SO | [IV U 515/14](https://www.saos.org.pl/judgments/69817) | Postanowienie
+- 2026-07-21 | SO | [VIII U 3196/25](https://www.saos.org.pl/judgments/550447) | Uzasadnienie
+- 2026-07-06 | SO | [VIII U 1674/25](https://www.saos.org.pl/judgments/551277) | Uzasadnienie
+- 2026-03-05 | SO | [VIII U 2552/25](https://www.saos.org.pl/judgments/548769) | Uzasadnienie
 - 2025-03-20 | SO | [VIII U 45/25](https://www.saos.org.pl/judgments/530729) | Uzasadnienie
 - 2024-08-29 | SO | [VIII U 1033/23](https://www.saos.org.pl/judgments/523236) | Uzasadnienie
 - 2024-08-19 | SO | [VIII U 483/23](https://www.saos.org.pl/judgments/521971) | Uzasadnienie
@@ -1857,11 +1905,12 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2016-11-07 | SO | [III AUa 919/16](https://www.saos.org.pl/judgments/274343) | Wyrok
 - 2016-03-23 | SO | [III AUa 1742/15](https://www.saos.org.pl/judgments/219690) | Wyrok
 
-## art. 13 (59)
+## art. 13 (61)
 
 - 2013-01-14 | SN | [I PK 171/12](https://www.saos.org.pl/judgments/165511) | Wyrok ★
 - 2025-07-03 | SO | [III AUa 669/24](https://www.saos.org.pl/judgments/537930) | Wyrok
 - 2025-05-27 | SO | [III AUa 713/24](https://www.saos.org.pl/judgments/537937) | Wyrok
+- 2025-02-04 | SO | [III AUa 984/24](https://www.saos.org.pl/judgments/554606) | Wyrok
 - 2024-12-18 | SO | [III AUa 1076/23](https://www.saos.org.pl/judgments/537894) | Wyrok
 - 2024-12-05 | SO | [III AUa 903/23](https://www.saos.org.pl/judgments/523937) | Wyrok
 - 2022-06-09 | SO | [I AGa 291/20](https://www.saos.org.pl/judgments/495015) | Wyrok
@@ -1912,6 +1961,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2016-07-27 | SO | [V U 484/16](https://www.saos.org.pl/judgments/248517) | Wyrok
 - 2016-06-29 | SO | [V U 65/16](https://www.saos.org.pl/judgments/240782) | Wyrok
 - 2015-08-05 | SO | [IV P 483/15](https://www.saos.org.pl/judgments/176420) | Wyrok
+- 2026-05-28 | SO | [VIII U 1658/25](https://www.saos.org.pl/judgments/551166) | Uzasadnienie
 - 2024-10-17 | SO | [VIII U 937/24](https://www.saos.org.pl/judgments/526676) | Uzasadnienie
 - 2023-04-03 | SO | [VIII P 15/22](https://www.saos.org.pl/judgments/486070) | Uzasadnienie
 - 2017-12-20 | SO | [VIII U 1649/15](https://www.saos.org.pl/judgments/321759) | Zarządzenie
@@ -2120,17 +2170,28 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2018-04-06 | SO | [I C 4013/17](https://www.saos.org.pl/judgments/358725) | Wyrok
 - 2016-10-11 | SO | [III Ca 370/16](https://www.saos.org.pl/judgments/255199) | Uzasadnienie
 
-## art. 21 (236)
+## art. 21 (252)
 
 - 1994-05-24 | TK | [K 1/94](https://www.saos.org.pl/judgments/205592) | Wyrok ★
 - 2014-07-23 | TK | [Ts 129/14](https://www.saos.org.pl/judgments/159966) | Postanowienie ★
 - 2001-05-10 | TK | [Ts 199/00](https://www.saos.org.pl/judgments/105846) | Postanowienie ★
 - 2001-03-06 | TK | [Ts 199/00](https://www.saos.org.pl/judgments/106021) | Postanowienie ★
 - 2000-03-29 | SN | [III RN 135/99](https://www.saos.org.pl/judgments/79605) | Wyrok ★
+- 2026-11-06 | SO | [III AUa 232/25](https://www.saos.org.pl/judgments/556768) | Wyrok
+- 2026-07-09 | SO | [III AUa 602/25](https://www.saos.org.pl/judgments/549528) | Wyrok
+- 2025-08-20 | SO | [III AUa 21/25](https://www.saos.org.pl/judgments/555227) | Wyrok
 - 2025-08-13 | SO | [I ACa 651/25](https://www.saos.org.pl/judgments/544347) | Wyrok
+- 2025-07-24 | SO | [III AUa 142/25](https://www.saos.org.pl/judgments/549577) | Wyrok
+- 2025-07-24 | SO | [III AUa 140/25](https://www.saos.org.pl/judgments/548208) | Wyrok
+- 2025-07-17 | SO | [III AUa 129/25](https://www.saos.org.pl/judgments/549576) | Wyrok
+- 2025-07-10 | SO | [III AUa 124/25](https://www.saos.org.pl/judgments/549575) | Wyrok
+- 2025-07-10 | SO | [III AUa 120/25](https://www.saos.org.pl/judgments/549572) | Wyrok
+- 2025-06-25 | SO | [III AUa 1166/24](https://www.saos.org.pl/judgments/549571) | Wyrok
 - 2025-06-12 | SO | [III AUa 631/24](https://www.saos.org.pl/judgments/537929) | Wyrok
+- 2025-04-17 | SO | [III AUa 940/24](https://www.saos.org.pl/judgments/553686) | Wyrok
 - 2025-03-12 | SO | [III AUa 268/24](https://www.saos.org.pl/judgments/537913) | Wyrok
 - 2025-02-12 | SO | [III AUa 1013/24](https://www.saos.org.pl/judgments/544595) | Wyrok
+- 2025-02-04 | SO | [III AUa 984/24](https://www.saos.org.pl/judgments/554606) | Wyrok
 - 2025-01-29 | SO | [III AUa 151/23](https://www.saos.org.pl/judgments/531122) | Wyrok
 - 2025-01-08 | SO | [III AUa 554/24](https://www.saos.org.pl/judgments/532774) | Wyrok
 - 2025-01-08 | SO | [III AUa 571/24](https://www.saos.org.pl/judgments/532594) | Wyrok
@@ -2149,6 +2210,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2023-12-28 | SO | [III AUa 1342/22](https://www.saos.org.pl/judgments/504733) | Wyrok
 - 2023-12-15 | SO | [III AUa 715/22](https://www.saos.org.pl/judgments/505140) | Wyrok
 - 2023-07-25 | SO | [II AKa 231/23](https://www.saos.org.pl/judgments/500707) | Wyrok
+- 2023-03-28 | SO | [III AUa 598/22](https://www.saos.org.pl/judgments/555654) | Wyrok
 - 2023-01-26 | SO | [I ACa 223/22](https://www.saos.org.pl/judgments/488010) | Wyrok
 - 2022-12-06 | SO | [III AUa 607/21](https://www.saos.org.pl/judgments/482944) | Wyrok
 - 2022-11-29 | SO | [III AUa 554/21](https://www.saos.org.pl/judgments/487295) | Wyrok
@@ -2156,6 +2218,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2022-09-22 | SO | [I ACa 790/21](https://www.saos.org.pl/judgments/478104) | Wyrok
 - 2022-09-05 | SO | [I ACa 1453/21](https://www.saos.org.pl/judgments/493633) | Wyrok
 - 2022-09-01 | SO | [III AUa 1120/20](https://www.saos.org.pl/judgments/525744) | Wyrok
+- 2022-08-30 | SO | [III AUa 257/22](https://www.saos.org.pl/judgments/557259) | Wyrok
 - 2022-07-12 | SO | [III AUa 63/21](https://www.saos.org.pl/judgments/471565) | Wyrok
 - 2022-02-23 | SO | [III AUa 568/21](https://www.saos.org.pl/judgments/463867) | Wyrok
 - 2021-09-15 | SO | [III AUa 779/21](https://www.saos.org.pl/judgments/459851) | Wyrok
@@ -2281,10 +2344,12 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2012-06-27 | SO | [II AKa 174/12](https://www.saos.org.pl/judgments/135941) | Wyrok
 - 2018-02-28 | SO | [III AUa 90/17](https://www.saos.org.pl/judgments/335988) | Postanowienie
 - 2017-02-23 | SO | [III AUa 371/16](https://www.saos.org.pl/judgments/409738) | Postanowienie
+- 2025-07-24 | SO | [III AUa 103/24](https://www.saos.org.pl/judgments/553939) | Uzasadnienie
 - 2025-03-12 | SO | [III AUa 922/24](https://www.saos.org.pl/judgments/544609) | Uzasadnienie
 - 2025-02-04 | SO | [III AUa 989/24](https://www.saos.org.pl/judgments/544612) | Uzasadnienie
 - 2025-02-04 | SO | [III AUa 1029/24](https://www.saos.org.pl/judgments/544597) | Uzasadnienie
 - 2024-12-16 | SO | [II AKa 103/24](https://www.saos.org.pl/judgments/520480) | Uzasadnienie
+- 2024-11-05 | SO | [III AUa 868/24](https://www.saos.org.pl/judgments/550354) | Uzasadnienie
 - 2024-02-12 | SO | [II AKa 264/23](https://www.saos.org.pl/judgments/500801) | Uzasadnienie
 - 2022-01-20 | SO | [III APa 28/20](https://www.saos.org.pl/judgments/470140) | Uzasadnienie
 - 2025-11-17 | SO | [VII U 602/24](https://www.saos.org.pl/judgments/538169) | Wyrok
@@ -2334,6 +2399,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2013-04-25 | SO | [VII U 1847/12](https://www.saos.org.pl/judgments/18083) | Wyrok
 - 2013-03-07 | SO | [I C 198/12](https://www.saos.org.pl/judgments/236438) | Wyrok
 - 2012-04-03 | SO | [I C 143/11](https://www.saos.org.pl/judgments/258369) | Wyrok
+- 2026-03-30 | SO | [VIII U 1449/24](https://www.saos.org.pl/judgments/549427) | Uzasadnienie
 - 2025-09-04 | SO | [VIII U 513/25](https://www.saos.org.pl/judgments/535310) | Uzasadnienie
 - 2025-07-14 | SO | [VIII U 3014/24](https://www.saos.org.pl/judgments/535219) | Uzasadnienie
 - 2025-06-04 | SO | [VIII U 1571/23](https://www.saos.org.pl/judgments/534317) | Uzasadnienie
@@ -2364,12 +2430,17 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2016-06-15 | SO | [II AKa 112/16](https://www.saos.org.pl/judgments/231262) | Wyrok
 - 2015-08-19 | SO | [II AKa 182/15](https://www.saos.org.pl/judgments/182938) | Wyrok
 
-## art. 22 (55)
+## art. 22 (61)
 
 - 2000-02-03 | TK | [Ts 58/99](https://www.saos.org.pl/judgments/105574) | Postanowienie ★
 - 2000-03-29 | SN | [III RN 135/99](https://www.saos.org.pl/judgments/79605) | Wyrok ★
 - 1999-05-13 | SN | [III RN 4/99](https://www.saos.org.pl/judgments/79036) | Wyrok ★
 - 1994-10-05 | SN | [III ARN 47/94](https://www.saos.org.pl/judgments/76654) | Wyrok ★
+- 2025-07-24 | SO | [III AUa 142/25](https://www.saos.org.pl/judgments/549577) | Wyrok
+- 2025-07-24 | SO | [III AUa 140/25](https://www.saos.org.pl/judgments/548208) | Wyrok
+- 2025-07-17 | SO | [III AUa 129/25](https://www.saos.org.pl/judgments/549576) | Wyrok
+- 2025-07-10 | SO | [III AUa 124/25](https://www.saos.org.pl/judgments/549575) | Wyrok
+- 2025-07-10 | SO | [III AUa 120/25](https://www.saos.org.pl/judgments/549572) | Wyrok
 - 2023-03-23 | SO | [III AUa 517/20](https://www.saos.org.pl/judgments/491590) | Wyrok
 - 2019-03-28 | SO | [VII AGa 1132/18](https://www.saos.org.pl/judgments/405814) | Wyrok
 - 2019-01-24 | SO | [III AUa 168/18](https://www.saos.org.pl/judgments/369531) | Wyrok
@@ -2410,6 +2481,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2014-03-25 | SO | [VI Ca 121/14](https://www.saos.org.pl/judgments/41855) | Wyrok
 - 2014-01-23 | SO | [IV Ka 1111/13](https://www.saos.org.pl/judgments/49596) | Wyrok
 - 2020-12-15 | SO | [II Ca 1170/20](https://www.saos.org.pl/judgments/428326) | Postanowienie
+- 2026-10-22 | SO | [II K 156/24](https://www.saos.org.pl/judgments/556948) | Uzasadnienie
 - 2025-03-24 | SO | [VIII U 54/24](https://www.saos.org.pl/judgments/533342) | Uzasadnienie
 - 2019-12-02 | SO | [VIII U 446/19](https://www.saos.org.pl/judgments/397352) | Zarządzenie
 - 2019-10-07 | SO | [II K 870/17](https://www.saos.org.pl/judgments/393286) | Uzasadnienie
@@ -2438,10 +2510,15 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2014-01-23 | SO | [IV Ka 1111/13](https://www.saos.org.pl/judgments/49596) | Wyrok
 - 2017-07-03 | SO | [VIII U 1722/16](https://www.saos.org.pl/judgments/296013) | Zarządzenie
 
-## art. 24 (53)
+## art. 24 (60)
 
+- 2026-11-06 | SO | [III AUa 232/25](https://www.saos.org.pl/judgments/556768) | Wyrok
+- 2026-07-09 | SO | [III AUa 602/25](https://www.saos.org.pl/judgments/549528) | Wyrok
+- 2025-08-20 | SO | [III AUa 21/25](https://www.saos.org.pl/judgments/555227) | Wyrok
 - 2025-06-12 | SO | [III AUa 631/24](https://www.saos.org.pl/judgments/537929) | Wyrok
+- 2025-04-17 | SO | [III AUa 940/24](https://www.saos.org.pl/judgments/553686) | Wyrok
 - 2025-02-12 | SO | [III AUa 1013/24](https://www.saos.org.pl/judgments/544595) | Wyrok
+- 2025-02-04 | SO | [III AUa 984/24](https://www.saos.org.pl/judgments/554606) | Wyrok
 - 2025-01-08 | SO | [III AUa 554/24](https://www.saos.org.pl/judgments/532774) | Wyrok
 - 2025-01-08 | SO | [III AUa 571/24](https://www.saos.org.pl/judgments/532594) | Wyrok
 - 2024-10-30 | SO | [III AUa 229/24](https://www.saos.org.pl/judgments/528728) | Wyrok
@@ -2456,6 +2533,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2013-10-31 | SO | [I ACa 497/13](https://www.saos.org.pl/judgments/37958) | Wyrok
 - 2013-08-23 | SO | [I ACa 126/13](https://www.saos.org.pl/judgments/24531) | Wyrok
 - 2012-10-31 | SO | [III AUa 291/12](https://www.saos.org.pl/judgments/7928) | Wyrok
+- 2025-07-24 | SO | [III AUa 103/24](https://www.saos.org.pl/judgments/553939) | Uzasadnienie
 - 2025-03-12 | SO | [III AUa 922/24](https://www.saos.org.pl/judgments/544609) | Uzasadnienie
 - 2025-02-04 | SO | [III AUa 989/24](https://www.saos.org.pl/judgments/544612) | Uzasadnienie
 - 2025-02-04 | SO | [III AUa 1029/24](https://www.saos.org.pl/judgments/544597) | Uzasadnienie
@@ -2485,6 +2563,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2016-06-08 | SO | [IV K 110/16](https://www.saos.org.pl/judgments/233339) | Wyrok
 - 2014-08-19 | SO | [IV Ka 614/14](https://www.saos.org.pl/judgments/62244) | Wyrok
 - 2014-01-23 | SO | [IV Ka 1111/13](https://www.saos.org.pl/judgments/49596) | Wyrok
+- 2026-03-30 | SO | [VIII U 1449/24](https://www.saos.org.pl/judgments/549427) | Uzasadnienie
 - 2025-09-04 | SO | [VIII U 513/25](https://www.saos.org.pl/judgments/535310) | Uzasadnienie
 - 2025-07-14 | SO | [VIII U 3014/24](https://www.saos.org.pl/judgments/535219) | Uzasadnienie
 - 2025-06-04 | SO | [VIII U 1571/23](https://www.saos.org.pl/judgments/534317) | Uzasadnienie
@@ -2543,16 +2622,26 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2017-05-29 | SO | [VIII U 2464/16](https://www.saos.org.pl/judgments/289464) | Zarządzenie
 - 2017-01-09 | SO | [VIII Ua 92/16](https://www.saos.org.pl/judgments/266934) | Uzasadnienie
 
-## art. 27 (94)
+## art. 27 (108)
 
 - 1994-03-29 | TK | [K 13/93](https://www.saos.org.pl/judgments/205602) | Wyrok ★
+- 2026-11-06 | SO | [III AUa 232/25](https://www.saos.org.pl/judgments/556768) | Wyrok
+- 2026-07-09 | SO | [III AUa 602/25](https://www.saos.org.pl/judgments/549528) | Wyrok
 - 2026-04-01 | SO | [III AUa 114/24](https://www.saos.org.pl/judgments/545455) | Wyrok
+- 2026-02-26 | SO | [I AGa 273/23](https://www.saos.org.pl/judgments/552499) | Wyrok
+- 2026-02-04 | SO | [III AUa 968/25](https://www.saos.org.pl/judgments/548263) | Wyrok
+- 2025-10-08 | SO | [III AUa 366/25](https://www.saos.org.pl/judgments/549581) | Wyrok
+- 2025-08-27 | SO | [III AUa 480/25](https://www.saos.org.pl/judgments/551503) | Wyrok
+- 2025-08-27 | SO | [III AUa 26/25](https://www.saos.org.pl/judgments/551487) | Wyrok
+- 2025-08-20 | SO | [III AUa 21/25](https://www.saos.org.pl/judgments/555227) | Wyrok
 - 2025-08-06 | SO | [III AUa 99/25](https://www.saos.org.pl/judgments/537948) | Wyrok
 - 2025-06-12 | SO | [III AUa 631/24](https://www.saos.org.pl/judgments/537929) | Wyrok
 - 2025-04-30 | SO | [III AUa 709/24](https://www.saos.org.pl/judgments/537936) | Wyrok
 - 2025-04-30 | SO | [III AUa 692/24](https://www.saos.org.pl/judgments/537932) | Wyrok
+- 2025-04-17 | SO | [III AUa 940/24](https://www.saos.org.pl/judgments/553686) | Wyrok
 - 2025-02-26 | SO | [III AUa 618/24](https://www.saos.org.pl/judgments/526991) | Wyrok
 - 2025-02-12 | SO | [III AUa 1013/24](https://www.saos.org.pl/judgments/544595) | Wyrok
+- 2025-02-04 | SO | [III AUa 984/24](https://www.saos.org.pl/judgments/554606) | Wyrok
 - 2025-01-08 | SO | [III AUa 554/24](https://www.saos.org.pl/judgments/532774) | Wyrok
 - 2025-01-08 | SO | [III AUa 571/24](https://www.saos.org.pl/judgments/532594) | Wyrok
 - 2024-09-11 | SO | [III AUa 131/24](https://www.saos.org.pl/judgments/532593) | Wyrok
@@ -2583,9 +2672,12 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2012-10-04 | SO | [VI ACa 141/12](https://www.saos.org.pl/judgments/1175) | Wyrok
 - 2012-08-09 | SO | [III AUa 2571/11](https://www.saos.org.pl/judgments/413) | Wyrok
 - 2025-10-23 | SO | [III AUa 535/24](https://www.saos.org.pl/judgments/539357) | Uzasadnienie
+- 2025-07-24 | SO | [III AUa 103/24](https://www.saos.org.pl/judgments/553939) | Uzasadnienie
 - 2025-03-12 | SO | [III AUa 922/24](https://www.saos.org.pl/judgments/544609) | Uzasadnienie
 - 2025-02-04 | SO | [III AUa 989/24](https://www.saos.org.pl/judgments/544612) | Uzasadnienie
 - 2025-02-04 | SO | [III AUa 1029/24](https://www.saos.org.pl/judgments/544597) | Uzasadnienie
+- 2024-04-16 | SO | [III AUa 4/24](https://www.saos.org.pl/judgments/556997) | Uzasadnienie
+- 2026-06-16 | SO | [VII U 1496/23](https://www.saos.org.pl/judgments/549497) | Wyrok
 - 2025-11-17 | SO | [VII U 602/24](https://www.saos.org.pl/judgments/538169) | Wyrok
 - 2025-09-17 | SO | [VII U 529/24](https://www.saos.org.pl/judgments/536290) | Wyrok
 - 2025-08-12 | SO | [VII U 273/25](https://www.saos.org.pl/judgments/534304) | Wyrok
@@ -2621,6 +2713,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2014-01-23 | SO | [IV Ka 1111/13](https://www.saos.org.pl/judgments/49596) | Wyrok
 - 2013-11-21 | SO | [II Ca 1139/13](https://www.saos.org.pl/judgments/142909) | Wyrok
 - 2013-01-15 | SO | [IV U 2048/12](https://www.saos.org.pl/judgments/6488) | Wyrok
+- 2026-03-30 | SO | [VIII U 1449/24](https://www.saos.org.pl/judgments/549427) | Uzasadnienie
 - 2025-09-01 | SO | [VIII U 1878/24](https://www.saos.org.pl/judgments/535094) | Uzasadnienie
 - 2025-03-24 | SO | [VIII U 54/24](https://www.saos.org.pl/judgments/533342) | Uzasadnienie
 - 2025-03-17 | SO | [VIII U 2731/24](https://www.saos.org.pl/judgments/533966) | Uzasadnienie
@@ -2648,24 +2741,34 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2016-09-08 | SO | [VI Ka 45/16](https://www.saos.org.pl/judgments/254501) | Wyrok
 - 2015-10-29 | SO | [VI Ka 330/15](https://www.saos.org.pl/judgments/218178) | Wyrok
 
-## art. 29 (5)
+## art. 29 (6)
 
+- 2026-11-06 | SO | [III AUa 232/25](https://www.saos.org.pl/judgments/556768) | Wyrok
 - 2014-02-07 | SO | [III AUa 957/11](https://www.saos.org.pl/judgments/49497) | Wyrok
 - 2025-09-17 | SO | [VII U 529/24](https://www.saos.org.pl/judgments/536290) | Wyrok
 - 2024-12-11 | SO | [VII U 357/24](https://www.saos.org.pl/judgments/520239) | Wyrok
 - 2024-04-05 | SO | [VII U 1329/23](https://www.saos.org.pl/judgments/511960) | Wyrok
 - 2024-01-10 | SO | [VII U 819/23](https://www.saos.org.pl/judgments/512217) | Wyrok
 
-## art. 30 (85)
+## art. 30 (96)
 
 - 2002-04-18 | SN | [III RN 55/01](https://www.saos.org.pl/judgments/81351) | Wyrok ★
+- 2026-11-06 | SO | [III AUa 232/25](https://www.saos.org.pl/judgments/556768) | Wyrok
+- 2026-07-09 | SO | [III AUa 602/25](https://www.saos.org.pl/judgments/549528) | Wyrok
 - 2026-04-01 | SO | [III AUa 114/24](https://www.saos.org.pl/judgments/545455) | Wyrok
+- 2026-02-04 | SO | [III AUa 968/25](https://www.saos.org.pl/judgments/548263) | Wyrok
+- 2025-10-08 | SO | [III AUa 366/25](https://www.saos.org.pl/judgments/549581) | Wyrok
+- 2025-08-27 | SO | [III AUa 480/25](https://www.saos.org.pl/judgments/551503) | Wyrok
+- 2025-08-27 | SO | [III AUa 26/25](https://www.saos.org.pl/judgments/551487) | Wyrok
+- 2025-08-20 | SO | [III AUa 21/25](https://www.saos.org.pl/judgments/555227) | Wyrok
 - 2025-08-06 | SO | [III AUa 99/25](https://www.saos.org.pl/judgments/537948) | Wyrok
 - 2025-06-12 | SO | [III AUa 631/24](https://www.saos.org.pl/judgments/537929) | Wyrok
 - 2025-04-30 | SO | [III AUa 709/24](https://www.saos.org.pl/judgments/537936) | Wyrok
 - 2025-04-30 | SO | [III AUa 692/24](https://www.saos.org.pl/judgments/537932) | Wyrok
+- 2025-04-17 | SO | [III AUa 940/24](https://www.saos.org.pl/judgments/553686) | Wyrok
 - 2025-02-26 | SO | [III AUa 618/24](https://www.saos.org.pl/judgments/526991) | Wyrok
 - 2025-02-12 | SO | [III AUa 1013/24](https://www.saos.org.pl/judgments/544595) | Wyrok
+- 2025-02-04 | SO | [III AUa 984/24](https://www.saos.org.pl/judgments/554606) | Wyrok
 - 2025-01-08 | SO | [III AUa 554/24](https://www.saos.org.pl/judgments/532774) | Wyrok
 - 2025-01-08 | SO | [III AUa 571/24](https://www.saos.org.pl/judgments/532594) | Wyrok
 - 2024-09-11 | SO | [III AUa 131/24](https://www.saos.org.pl/judgments/532593) | Wyrok
@@ -2695,6 +2798,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2014-01-14 | SO | [I ACa 1385/13](https://www.saos.org.pl/judgments/70586) | Wyrok
 - 2013-10-31 | SO | [I ACa 497/13](https://www.saos.org.pl/judgments/37958) | Wyrok
 - 2025-10-23 | SO | [III AUa 535/24](https://www.saos.org.pl/judgments/539357) | Uzasadnienie
+- 2025-07-24 | SO | [III AUa 103/24](https://www.saos.org.pl/judgments/553939) | Uzasadnienie
 - 2025-03-12 | SO | [III AUa 922/24](https://www.saos.org.pl/judgments/544609) | Uzasadnienie
 - 2025-02-04 | SO | [III AUa 989/24](https://www.saos.org.pl/judgments/544612) | Uzasadnienie
 - 2025-02-04 | SO | [III AUa 1029/24](https://www.saos.org.pl/judgments/544597) | Uzasadnienie
@@ -2720,6 +2824,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2016-06-08 | SO | [IV K 110/16](https://www.saos.org.pl/judgments/233339) | Wyrok
 - 2016-04-04 | SO | [I C 403/15](https://www.saos.org.pl/judgments/255102) | Wyrok
 - 2014-11-14 | SO | [XVII Ka 1067/14](https://www.saos.org.pl/judgments/72256) | Wyrok
+- 2026-03-30 | SO | [VIII U 1449/24](https://www.saos.org.pl/judgments/549427) | Uzasadnienie
 - 2025-09-17 | SO | [VI Ka 820/24](https://www.saos.org.pl/judgments/536579) | Uzasadnienie
 - 2025-04-17 | SO | [VIII U 229/25](https://www.saos.org.pl/judgments/530462) | Uzasadnienie
 - 2025-03-27 | SO | [VIII U 1773/24](https://www.saos.org.pl/judgments/533814) | Uzasadnienie
@@ -2791,7 +2896,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 
 - 2022-06-09 | SO | [I AGa 291/20](https://www.saos.org.pl/judgments/495015) | Wyrok
 
-## art. 34 (27)
+## art. 34 (28)
 
 - 1995-02-15 | SN | [II UZP 39/94](https://www.saos.org.pl/judgments/76780) | Uchwała ★
 - 2025-05-29 | SO | [III AUa 202/24](https://www.saos.org.pl/judgments/538419) | Wyrok
@@ -2807,6 +2912,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2019-01-24 | SO | [VII U 505/18](https://www.saos.org.pl/judgments/387008) | Wyrok
 - 2017-12-14 | SO | [VII U 326/15](https://www.saos.org.pl/judgments/333748) | Wyrok
 - 2015-03-12 | SO | [VII U 363/12](https://www.saos.org.pl/judgments/308256) | Wyrok
+- 2026-05-21 | SO | [VIII U 725/26](https://www.saos.org.pl/judgments/551192) | Uzasadnienie
 - 2025-09-03 | SO | [VIII U 1394/25](https://www.saos.org.pl/judgments/535294) | Uzasadnienie
 - 2025-09-01 | SO | [VIII U 1878/24](https://www.saos.org.pl/judgments/535094) | Uzasadnienie
 - 2024-09-02 | SO | [VIII U 109/24](https://www.saos.org.pl/judgments/524011) | Uzasadnienie
@@ -2913,7 +3019,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2017-06-12 | SO | [III Ca 468/17](https://www.saos.org.pl/judgments/299580) | Uzasadnienie
 - 2013-03-07 | SO | [VI Ka 584/12](https://www.saos.org.pl/judgments/7999) | Uzasadnienie
 
-## art. 44 (17)
+## art. 44 (18)
 
 - 1999-05-13 | SN | [III RN 4/99](https://www.saos.org.pl/judgments/79036) | Wyrok ★
 - 2017-09-25 | SO | [I ACa 23/17](https://www.saos.org.pl/judgments/311896) | Wyrok
@@ -2926,6 +3032,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2022-11-29 | SO | [VII Pa 63/21](https://www.saos.org.pl/judgments/483101) | Wyrok
 - 2016-06-13 | SO | [II W 295/16](https://www.saos.org.pl/judgments/247662) | Wyrok
 - 2013-05-28 | SO | [IV Ka 230/13](https://www.saos.org.pl/judgments/13222) | Wyrok
+- 2026-03-30 | SO | [VIII U 1449/24](https://www.saos.org.pl/judgments/549427) | Uzasadnienie
 - 2025-09-04 | SO | [VIII U 513/25](https://www.saos.org.pl/judgments/535310) | Uzasadnienie
 - 2025-06-04 | SO | [VIII U 1571/23](https://www.saos.org.pl/judgments/534317) | Uzasadnienie
 - 2023-12-29 | SO | [VIII U 1413/23](https://www.saos.org.pl/judgments/513306) | Uzasadnienie
@@ -3016,8 +3123,10 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2016-02-18 | SO | [III AUa 1594/15](https://www.saos.org.pl/judgments/218510) | Wyrok
 - 2016-01-25 | SO | [III AUa 1368/15](https://www.saos.org.pl/judgments/212042) | Wyrok
 
-## art. 79 (6)
+## art. 79 (8)
 
+- 2025-08-27 | SO | [III AUa 480/25](https://www.saos.org.pl/judgments/551503) | Wyrok
+- 2025-08-27 | SO | [III AUa 26/25](https://www.saos.org.pl/judgments/551487) | Wyrok
 - 2020-01-22 | SO | [III AUa 94/19](https://www.saos.org.pl/judgments/408084) | Wyrok
 - 2017-04-05 | SO | [III AUa 781/16](https://www.saos.org.pl/judgments/363061) | Wyrok
 - 2016-01-25 | SO | [III AUa 1368/15](https://www.saos.org.pl/judgments/212042) | Wyrok
@@ -3030,8 +3139,12 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2016-01-25 | SO | [III AUa 1368/15](https://www.saos.org.pl/judgments/212042) | Wyrok
 - 2014-04-14 | SO | [V U 417/12](https://www.saos.org.pl/judgments/48856) | Wyrok
 
-## art. 81 (24)
+## art. 81 (29)
 
+- 2026-11-06 | SO | [III AUa 232/25](https://www.saos.org.pl/judgments/556768) | Wyrok
+- 2026-02-04 | SO | [III AUa 968/25](https://www.saos.org.pl/judgments/548263) | Wyrok
+- 2025-08-27 | SO | [III AUa 480/25](https://www.saos.org.pl/judgments/551503) | Wyrok
+- 2025-08-27 | SO | [III AUa 26/25](https://www.saos.org.pl/judgments/551487) | Wyrok
 - 2025-08-06 | SO | [III AUa 99/25](https://www.saos.org.pl/judgments/537948) | Wyrok
 - 2025-04-30 | SO | [III AUa 709/24](https://www.saos.org.pl/judgments/537936) | Wyrok
 - 2025-04-30 | SO | [III AUa 692/24](https://www.saos.org.pl/judgments/537932) | Wyrok
@@ -3042,6 +3155,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2016-01-25 | SO | [III AUa 1368/15](https://www.saos.org.pl/judgments/212042) | Wyrok
 - 2015-03-24 | SO | [III AUa 561/14](https://www.saos.org.pl/judgments/195633) | Wyrok
 - 2025-10-23 | SO | [III AUa 535/24](https://www.saos.org.pl/judgments/539357) | Uzasadnienie
+- 2025-07-24 | SO | [III AUa 103/24](https://www.saos.org.pl/judgments/553939) | Uzasadnienie
 - 2025-10-21 | SO | [VII U 1626/24](https://www.saos.org.pl/judgments/538119) | Wyrok
 - 2025-10-06 | SO | [VII U 1579/24](https://www.saos.org.pl/judgments/538118) | Wyrok
 - 2024-12-11 | SO | [VII U 357/24](https://www.saos.org.pl/judgments/520239) | Wyrok
@@ -3085,11 +3199,14 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 
 - 2013-10-31 | SO | [I ACa 497/13](https://www.saos.org.pl/judgments/37958) | Wyrok
 
-## (ogólnie) (377)
+## (ogólnie) (382)
 
+- 2026-08-21 | SO | [III AUa 259/26](https://www.saos.org.pl/judgments/551486) | Wyrok
+- 2026-01-30 | SO | [I ACa 889/24](https://www.saos.org.pl/judgments/556140) | Wyrok
 - 2025-10-30 | SO | [V ACa 641/25](https://www.saos.org.pl/judgments/540867) | Wyrok
 - 2025-07-30 | SO | [III AUa 45/25](https://www.saos.org.pl/judgments/537923) | Wyrok
 - 2025-06-12 | SO | [III AUa 704/24](https://www.saos.org.pl/judgments/537935) | Wyrok
+- 2025-06-11 | SO | [III AUa 1202/24](https://www.saos.org.pl/judgments/549573) | Wyrok
 - 2025-06-04 | SO | [III AUa 47/24](https://www.saos.org.pl/judgments/537926) | Wyrok
 - 2025-05-21 | SO | [III AUa 331/24](https://www.saos.org.pl/judgments/531036) | Wyrok
 - 2025-04-09 | SO | [III AUa 673/24](https://www.saos.org.pl/judgments/531041) | Wyrok
@@ -3376,6 +3493,8 @@ Orzeczenia powołujące: *Ustawa z dnia 26 lipca 1991 r. o podatku dochodowym od
 - 2013-12-20 | SO | [IV U 1470/12](https://www.saos.org.pl/judgments/51921) | Postanowienie
 - 2013-10-28 | SO | [II Ca 1537/12](https://www.saos.org.pl/judgments/33124) | Postanowienie
 - 2013-09-18 | SO | [II Ca 823/12](https://www.saos.org.pl/judgments/38332) | Postanowienie
+- 2026-05-14 | SO | [VIII U 3177/25](https://www.saos.org.pl/judgments/551293) | Uzasadnienie
+- 2025-03-31 | SO | [I C 108/24](https://www.saos.org.pl/judgments/556513) | Zarządzenie
 - 2024-11-04 | SO | [VIII U 1318/24](https://www.saos.org.pl/judgments/526515) | Uzasadnienie
 - 2024-09-06 | SO | [VIII U 1357/24](https://www.saos.org.pl/judgments/524106) | Uzasadnienie
 - 2024-05-28 | SO | [VIII U 215/23](https://www.saos.org.pl/judgments/516787) | Uzasadnienie

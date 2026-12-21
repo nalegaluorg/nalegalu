@@ -6,7 +6,7 @@ publisher: DU
 year: 2025
 pos: 799
 act_type: Ustawa
-status: obowiązujący
+status: akt objęty tekstem jednolitym
 domain: null
 source: pdf
 ---
@@ -20,11 +20,11 @@ source: pdf
 | Adres publikacyjny | Dz.U. 2025 poz. 799 |
 | ISAP | WDU20250000799 |
 | Typ aktu | Ustawa |
-| Status | obowiązujący |
+| Status | akt objęty tekstem jednolitym |
 | W mocy | tak |
 | Data ogłoszenia | 2025-05-21 |
 | Data wydania | 2025-06-20 |
-| Ostatnia zmiana | 2025-06-24 |
+| Ostatnia zmiana | 2026-09-17 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000799) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/799/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 9 listopada 1995 r. o ochronie zdrowia przed następstwami używania tytoniu i wyrobów tytoniowych (Dz. U. z 2024 r. poz. 1162 oraz z 2025 r. poz. 427) wprowadza się następujące zmiany:

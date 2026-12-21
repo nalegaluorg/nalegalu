@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2007-04-13 |
 | Data wydania | 2007-05-21 |
-| Ostatnia zmiana | 2026-05-20 |
+| Ostatnia zmiana | 2026-09-24 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20070890589) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2007/589/text.pdf) |
 
 #### Rozdział 1 Organizacja Państwowej Inspekcji Pracy
@@ -208,7 +208,9 @@ source: pdf
 
 4. Państwowa Inspekcja Pracy może podejmować działania w zakresie prowadzenia badań i pomiarów oraz analizowania zagrożeń powodowanych przez czynniki szkodliwe i uciążliwe w środowisku pracy.
 
-**Art. 11.** <1.> W razie stwierdzenia naruszenia przepisów prawa pracy lub przepisów dotyczących legalności zatrudnienia właściwe organy Państwowej Inspekcji Pracy są uprawnione odpowiednio do:
+**Art. 11.**
+
+1. W razie stwierdzenia naruszenia przepisów prawa pracy lub przepisów dotyczących legalności zatrudnienia właściwe organy Państwowej Inspekcji Pracy są uprawnione odpowiednio do:
 
 - **1)** nakazania usunięcia stwierdzonych uchybień w ustalonym terminie w przypadku, gdy naruszenie dotyczy przepisów i zasad bezpieczeństwa i higieny pracy;
 - **2)** nakazania: wstrzymania prac lub działalności, gdy naruszenie powoduje bezpośrednie zagrożenie życia lub zdrowia pracowników lub innych osób wykonujących te prace lub prowadzących działalność; skierowania do innych prac pracowników lub innych osób dopuszczonych do pracy wbrew obowiązującym przepisom przy pracach wzbronionych, szkodliwych lub niebezpiecznych albo pracowników lub innych osób dopuszczonych do pracy przy pracach niebezpiecznych, jeżeli pracownicy ci lub osoby nie posiadają odpowiednich kwalifikacji; nakazy w tych sprawach podlegają natychmiastowemu wykonaniu;
@@ -217,8 +219,12 @@ source: pdf
 - **5)** nakazania, w przypadku stwierdzenia, że stan bezpieczeństwa i higieny pracy zagraża życiu lub zdrowiu pracowników lub osób fizycznych wykonujących pracę na innej podstawie niż stosunek pracy, w tym osób wykonujących na własny rachunek działalność gospodarczą, zaprzestania prowadzenia działalności bądź działalności określonego rodzaju;
 - **6)** nakazania ustalenia, w określonym terminie, okoliczności i przyczyn wypadku;
 - **6a)** nakazania wykonania badań i pomiarów czynników szkodliwych i uciążliwych w środowisku pracy w przypadku naruszenia trybu, metod, rodzaju lub częstotliwości wykonania tych badań i pomiarów lub konieczności stwierdzenia wykonywania pracy w szczególnych warunkach;
-- **7)** nakazania pracodawcy wypłaty należnego wynagrodzenia za pracę, a także innego świadczenia przysługującego pracownikowi; nakazy w tych sprawach podlegają natychmiastowemu wykonaniu; <7a) stwierdzania, w drodze decyzji, istnienia stosunku pracy, w sytuacji kiedy zawarto umowę cywilnoprawną lub kiedy osoba faktycznie świadczy pracę za wynagrodzeniem w warunkach, w których zgodnie z art. 22 § 1 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy powinna być zawarta umowa o pracę, przy czym warunkiem wydania decyzji jest niewykonanie polecenia, o którym mowa w ust. 2 pkt 2. Art. 10 Kodeksu postępowania administracyjnego stosuje się;> [8) skierowania wystąpienia lub wydania polecenia, w razie stwierdzenia innych naruszeń niż wymienione w pkt 1–7, w sprawie ich usunięcia, a także wyciągnięcia konsekwencji w stosunku do osób winnych.]
-- **8)** skierowania wystąpienia lub wydania polecenia w razie stwierdzenia innych naruszeń niż wymienione w pkt 1–7, a także wyciągnięcia konsekwencji w stosunku do osób odpowiedzialnych. <2. Właściwe organy Państwowej Inspekcji Pracy, po umożliwieniu stronom stosunku prawnego zajęcia stanowiska, są uprawnione również do wydania polecenia usunięcia naruszeń dotyczących:
+- **7)** nakazania pracodawcy wypłaty należnego wynagrodzenia za pracę, a także innego świadczenia przysługującego pracownikowi; nakazy w tych sprawach podlegają natychmiastowemu wykonaniu;
+- **7a)** stwierdzania, w drodze decyzji, istnienia stosunku pracy, w sytuacji kiedy zawarto umowę cywilnoprawną lub kiedy osoba faktycznie świadczy pracę za wynagrodzeniem w warunkach, w których zgodnie z art. 22 § 1 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy powinna być zawarta umowa o pracę, przy czym warunkiem wydania decyzji jest niewykonanie polecenia, o którym mowa w ust. 2 pkt 2. Art. 10 Kodeksu postępowania administracyjnego stosuje się;
+- **8)** skierowania wystąpienia lub wydania polecenia w razie stwierdzenia innych naruszeń niż wymienione w pkt 1–7, a także wyciągnięcia konsekwencji w stosunku do osób odpowiedzialnych.
+
+2. Właściwe organy Państwowej Inspekcji Pracy, po umożliwieniu stronom stosunku prawnego zajęcia stanowiska, są uprawnione również do wydania polecenia usunięcia naruszeń dotyczących:
+
 - **1)** funkcjonowania umowy cywilnoprawnej lub
 - **2)** niezawarcia umowy o pracę – w sytuacji gdy w stosunku prawnym łączącym strony dominują cechy stosunku pracy określone w art. 22 § 1 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
 
@@ -231,12 +237,16 @@ source: pdf
 
 **Art. 12.** W postępowaniu przed organami Państwowej Inspekcji Pracy w sprawach nieuregulowanych w ustawie bądź przepisach wydanych na jej podstawie albo w przepisach szczególnych stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572).
 
-**Art. 13.** Kontroli Państwowej Inspekcji Pracy podlegają: [1) pracodawcy – a w zakresie bezpieczeństwa i higieny pracy oraz kontroli legalności zatrudnienia także niebędący pracodawcami przedsiębiorcy i inne jednostki organizacyjne – na rzecz których jest świadczona praca przez osoby fizyczne, w tym przez osoby wykonujące na własny rachunek działalność gospodarczą, bez względu na podstawę świadczenia tej pracy,]
+**Art. 13.** Kontroli Państwowej Inspekcji Pracy podlegają:
 
 - **1)** pracodawcy – a w zakresie bezpieczeństwa i higieny pracy, kontroli legalności zatrudnienia oraz zawierania umów cywilnoprawnych w warunkach, w których zgodnie z art. 22 § 1 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy powinna być zawarta umowa o pracę, także niebędący pracodawcami przedsiębiorcy i inne jednostki organizacyjne – na rzecz których jest lub w okresie roku poprzedzającego dzień rozpoczęcia kontroli była świadczona praca przez osoby fizyczne, w tym przez osoby wykonujące na własny rachunek działalność gospodarczą, bez względu na podstawę świadczenia pracy,
 - **2)** podmioty świadczące usługi pośrednictwa pracy oraz pracy tymczasowej w rozumieniu art. 305 ust. 2 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia – w zakresie przestrzegania obowiązków, o których mowa w art. 10 ust. 1 pkt 3 lit. d i e,
-- **3)** podmioty, o których mowa w art. 306 ust. 1, oraz podmioty prowadzące działalność, o której mowa w art. 306 ust. 2 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia – w zakresie przestrzegania warunków określonych w art. 306 ust. 3, art. 319, art. 321, art. 325 i art. 338 ust. 2 i 3 tej ustawy, 3a) przedsiębiorcy, do których stosuje się przepisy ustawy z dnia 10 stycznia 2018 r. o ograniczeniu handlu w niedziele i święta oraz w niektóre inne dni, 4) pracodawcy delegujący pracowników na terytorium RP w zakresie określonym w ustawie z dnia 10 czerwca 2016 r. o delegowaniu pracowników w ramach świadczenia usług, 4a) przewoźnicy drogowi delegujący kierowców na terytorium Rzeczypospolitej Polskiej albo z terytorium Rzeczypospolitej Polskiej oraz kierowcy delegowani na terytorium Rzeczypospolitej Polskiej albo z terytorium Rzeczypospolitej Polskiej, w zakresie określonym w ustawie z dnia 28 lipca 2023 r. o delegowaniu kierowców w transporcie drogowym, 4b) przewoźnicy drogowi z państwa trzeciego delegujący kierowców na terytorium Rzeczypospolitej Polskiej oraz kierowcy delegowani na terytorium Rzeczypospolitej Polskiej z państwa trzeciego, w zakresie określonym w ustawie z dnia 28 lipca 2023 r. o delegowaniu kierowców w transporcie drogowym, [5) przedsiębiorcy albo inne jednostki organizacyjne, na rzecz których w ramach prowadzonej przez te podmioty działalności jest wykonywane zlecenie lub są świadczone usługi przez przyjmującego zlecenie lub świadczącego usługi – w zakresie wypłacania takim osobom wynagrodzenia w wysokości wynikającej z wysokości minimalnej stawki godzinowej, zgodnie z przepisami ustawy z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę,]
-- **5)** przedsiębiorcy i inne jednostki organizacyjne, na rzecz których w ramach prowadzonej przez te podmioty działalności: a) jest lub w okresie roku poprzedzającego dzień rozpoczęcia kontroli było wykonywane zlecenie, b) są lub w okresie roku poprzedzającego dzień rozpoczęcia kontroli były świadczone usługi przez przyjmującego zlecenie lub świadczącego usługi – w zakresie wypłacania takim osobom wynagrodzenia w wysokości wynikającej z wysokości minimalnej stawki godzinowej, zgodnie z przepisami ustawy z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę,
+- **3)** podmioty, o których mowa w art. 306 ust. 1, oraz podmioty prowadzące działalność, o której mowa w art. 306 ust. 2 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia – w zakresie przestrzegania warunków określonych w art. 306 ust. 3, art. 319, art. 321, art. 325 i art. 338 ust. 2 i 3 tej ustawy, 3a) przedsiębiorcy, do których stosuje się przepisy ustawy z dnia 10 stycznia 2018 r. o ograniczeniu handlu w niedziele i święta oraz w niektóre inne dni,
+- **4)** pracodawcy delegujący pracowników na terytorium RP w zakresie określonym w ustawie z dnia 10 czerwca 2016 r. o delegowaniu pracowników w ramach świadczenia usług, 4a) przewoźnicy drogowi delegujący kierowców na terytorium Rzeczypospolitej Polskiej albo z terytorium Rzeczypospolitej Polskiej oraz kierowcy delegowani na terytorium Rzeczypospolitej Polskiej albo z terytorium Rzeczypospolitej Polskiej, w zakresie określonym w ustawie z dnia 28 lipca 2023 r. o delegowaniu kierowców w transporcie drogowym, 4b) przewoźnicy drogowi z państwa trzeciego delegujący kierowców na terytorium Rzeczypospolitej Polskiej oraz kierowcy delegowani na terytorium Rzeczypospolitej Polskiej z państwa trzeciego, w zakresie określonym w ustawie z dnia 28 lipca 2023 r. o delegowaniu kierowców w transporcie drogowym,
+- **5)** przedsiębiorcy i inne jednostki organizacyjne, na rzecz których w ramach prowadzonej przez te podmioty działalności:
+    - **a)** jest lub w okresie roku poprzedzającego dzień rozpoczęcia kontroli było wykonywane zlecenie,
+    - **b)** są lub w okresie roku poprzedzającego dzień rozpoczęcia kontroli były świadczone usługi przez przyjmującego zlecenie lub świadczącego usługi – w zakresie wypłacania takim osobom wynagrodzenia w wysokości wynikającej z wysokości minimalnej stawki godzinowej, zgodnie z przepisami ustawy z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę,
+
 - **6)** podmioty zatrudniające, o których mowa w art. 2 ust. 1 pkt 21 ustawy z dnia 4 października 2018 r. o pracowniczych planach kapitałowych – w zakresie obowiązków wynikających z przepisów tej ustawy – zwani dalej „podmiotami kontrolowanymi”.
 
 **Art. 14.**
@@ -247,7 +257,7 @@ source: pdf
 
 - **1)** w Centralnym Rejestrze Podmiotów – Krajowej Ewidencji Podatników;
 - **1a)** w rejestrze podatników VAT;
-- **2)** w krajowym rejestrze urzędowym podmiotów gospodarki narodowej (REGON) prowadzonym przez Prezesa Głównego Urzędu Statystycznego; [3) przez Zakład Ubezpieczeń Społecznych na koncie ubezpieczonego i koncie płatnika składek, o których mowa odpowiednio w art. 40 i 45 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2024 r. poz. 497, 863 i 1243), w zakresie podlegania ubezpieczeniom społecznym, a także danych o wypadkach przy pracy uzyskanych na podstawie ustawy z dnia 30 października 2002 r. o ubezpieczeniu społecznym z tytułu wypadków przy pracy i chorób zawodowych (Dz. U. z 2022 r. poz. 2189 oraz z 2024 r. poz. 1243);]
+- **2)** w krajowym rejestrze urzędowym podmiotów gospodarki narodowej (REGON) prowadzonym przez Prezesa Głównego Urzędu Statystycznego;
 - **3)** przez Zakład Ubezpieczeń Społecznych w zakresie niezbędnym do realizacji zadań Państwowej Inspekcji Pracy;
 - **4)** w Powszechnym Elektronicznym Systemie Ewidencji Ludności (RCI PESEL);
 - **5)** (uchylony)
@@ -270,12 +280,12 @@ source: pdf
     - **e)** datę kontroli,
     - **f)** wysokość kwoty wskazanej w nakazie inspektora pracy, o którym mowa w art. 11 ust. 1 pkt 7;
 
-- **2)** ustalone podczas kontroli dane osób wykonujących pracę obejmujące: poz. 199, 252, 426 i 473).
+- **2)** ustalone podczas kontroli dane osób wykonujących pracę obejmujące: o systemie ubezpieczeń społecznych (Dz. U. z 2026 r. poz. 199, 252, 426 i 473).
     - **a)** imię i nazwisko,
     - **b)** numer PESEL, a jeżeli nie nadano numeru PESEL – rodzaj, serię i numer dokumentu tożsamości,
     - **c)** obywatelstwo,
     - **d)** okres wykonywanej pracy,
-    - **e)** rodzaj zawartej umowy – w zakresie niezbędnym do realizacji zadań określonych w art. 68 ust. 1 pkt 1 i 6, art. 68ac oraz art. 71 ust. 1 i 2 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2026 r.
+    - **e)** rodzaj zawartej umowy – w zakresie niezbędnym do realizacji zadań określonych w art. 68 ust. 1 pkt 1 i 6, art. 68ac oraz art. 71 ust. 1 i 2 ustawy z dnia 13 października 1998 r.
 
 **Art. 14b.**
 
@@ -391,12 +401,16 @@ source: pdf
 - **1)** kierowanie działalnością okręgowego inspektoratu pracy, nadzór nad działalnością inspektorów pracy oraz koordynacja ich działalności;
 - **2)** dokonywanie podziału zadań między inspektorów pracy z uwzględnieniem ich kwalifikacji zawodowych;
 - **3)** zatwierdzanie planów pracy, sporządzanych przez inspektorów pracy;
+- **4)** wydawanie decyzji w sprawach, o których mowa w art. 11 ust. 1 pkt 5 i 7a;
 - **4a)** wnoszenie powództwa na rzecz obywateli w sprawach o ustalenie istnienia lub treści stosunku pracy, a także wstępowanie, za zgodą powoda, do postępowania w tych sprawach w każdym jego stadium;
 - **5)** rozpatrywanie odwołań od nakazów i innych decyzji inspektorów pracy;
 - **6)** prowadzenie ewidencji pracodawców działających na obszarze jego właściwości terytorialnej;
 - **7)** sporządzanie okresowych sprawozdań z działalności okręgowego inspektoratu pracy;
 - **8)** powiadamianie marszałka właściwego województwa o stwierdzonych przypadkach naruszenia warunków prowadzenia agencji zatrudnienia określonych w przepisach o rynku pracy i służbach zatrudnienia;
-- **9)** powiadamianie właściwego starosty o stwierdzonych przypadkach naruszenia przepisów o rynku pracy i służbach zatrudnienia przez podmiot kontrolowany oraz przepisów o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej. <1a. Okręgowy inspektor pracy informuje właściwe organy podatkowe o:
+- **9)** powiadamianie właściwego starosty o stwierdzonych przypadkach naruszenia przepisów o rynku pracy i służbach zatrudnienia przez podmiot kontrolowany oraz przepisów o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej.
+
+1a. Okręgowy inspektor pracy informuje właściwe organy podatkowe o:
+
 - **1)** przekazaniu do sądu powszechnego odwołania od decyzji, o której mowa w art. 11 ust. 1 pkt 7a, oraz uprawomocnieniu się orzeczenia sądu w sprawie tej decyzji;
 - **2)** wniesieniu powództwa, o którym mowa w art. 33a ust. 3, oraz uprawomocnieniu się orzeczenia sądu wydanego w wyniku wniesienia tego powództwa.
 
@@ -432,7 +446,7 @@ source: pdf
 - **3)** żądania od podmiotu kontrolowanego oraz od wszystkich pracowników lub osób, które są lub były zatrudnione, albo które wykonują lub wykonywały pracę na jego rzecz na innej podstawie niż stosunek pracy, w tym osób wykonujących na własny rachunek działalność gospodarczą, a także osób korzystających z usług agencji zatrudnienia, pisemnych i ustnych informacji w sprawach objętych kontrolą oraz wzywania i przesłuchiwania tych osób w związku z przeprowadzaną kontrolą;
 - **4)** żądania okazania dokumentów dotyczących budowy, przebudowy lub modernizacji oraz uruchomienia zakładu pracy, planów i rysunków technicznych, dokumentacji technicznej i technologicznej, wyników ekspertyz, badań i pomiarów dotyczących produkcji bądź innej działalności podmiotu kontrolowanego, jak również dostarczenia mu próbek surowców i materiałów używanych, wytwarzanych lub powstających w toku produkcji, w ilości niezbędnej do przeprowadzenia analiz lub badań, gdy mają one związek z przeprowadzaną kontrolą;
 - **5)** żądania przedłożenia, w postaci papierowej lub elektronicznej, akt osobowych i wszelkich dokumentów związanych z wykonywaniem pracy przez pracowników lub osoby świadczące pracę na innej podstawie niż stosunek pracy;
-- **5a)** żądania od pracodawcy delegującego pracownika na terytorium RP lub osoby działającej w jego imieniu informacji, dokumentów lub oświadczeń w sprawach delegowania pracowników na terytorium Rzeczypospolitej Polskiej albo z terytorium Rzeczypospolitej Polskiej, dotyczących kontroli, o której mowa w ustawie z dnia 10 czerwca 2016 r. o delegowaniu pracowników w ramach świadczenia usług <lub dostarczania ich w postaci elektronicznej>;
+- **5a)** żądania od pracodawcy delegującego pracownika na terytorium RP lub osoby działającej w jego imieniu informacji, dokumentów lub oświadczeń w sprawach delegowania pracowników na terytorium Rzeczypospolitej Polskiej albo z terytorium Rzeczypospolitej Polskiej, dotyczących kontroli, o której mowa w ustawie z dnia 10 czerwca 2016 r. o delegowaniu pracowników w ramach świadczenia usług lub dostarczania ich w postaci elektronicznej;
 - **5b)** żądania od przewoźnika drogowego delegującego kierowcę na terytorium Rzeczypospolitej Polskiej albo z terytorium Rzeczypospolitej Polskiej lub osoby działającej w jego imieniu informacji lub dokumentów, o których mowa w ustawie z dnia 28 lipca 2023 r. o delegowaniu kierowców w transporcie drogowym;
 - **5c)** żądania od przewoźnika drogowego z państwa trzeciego delegującego kierowcę na terytorium Rzeczypospolitej Polskiej lub osoby działającej w jego imieniu informacji lub dokumentów, o których mowa w ustawie z dnia 28 lipca 2023 r. o delegowaniu kierowców w transporcie drogowym;
 - **6)** zapoznania się z decyzjami wydanymi przez inne organy kontroli i nadzoru nad warunkami pracy oraz ich realizacją;
@@ -489,7 +503,9 @@ source: pdf
 
 3. Przed podjęciem czynności kontrolnych inspektor pracy zgłasza swoją obecność podmiotowi kontrolowanemu, z wyjątkiem przypadków, gdy zgłoszenie to mogłoby mieć wpływ na wynik kontroli.
 
-4. Inspektor pracy jest upoważniony do swobodnego poruszania się po terenie podmiotu kontrolowanego bez obowiązku uzyskiwania przepustki oraz jest zwolniony od rewizji osobistej, także w przypadku, jeżeli przewiduje ją wewnętrzny regulamin podmiotu kontrolowanego. <5. W uzasadnionych przypadkach, jeżeli nie stoi to w sprzeczności z celem kontroli i może usprawnić jej przeprowadzenie lub przemawia za tym charakter prowadzonej przez kontrolowanego działalności, kontrola lub poszczególne czynności kontrolne mogą być przeprowadzone w sposób zdalny, za pośrednictwem operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2025 r. poz. 366, 820 i 1456) lub za pomocą środków komunikacji elektronicznej w rozumieniu art. 2 pkt 5 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2024 r. poz. 1513).
+4. Inspektor pracy jest upoważniony do swobodnego poruszania się po terenie podmiotu kontrolowanego bez obowiązku uzyskiwania przepustki oraz jest zwolniony od rewizji osobistej, także w przypadku, jeżeli przewiduje ją wewnętrzny regulamin podmiotu kontrolowanego.
+
+5. W uzasadnionych przypadkach, jeżeli nie stoi to w sprzeczności z celem kontroli i może usprawnić jej przeprowadzenie lub przemawia za tym charakter prowadzonej przez kontrolowanego działalności, kontrola lub poszczególne czynności kontrolne mogą być przeprowadzone w sposób zdalny, za pośrednictwem operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2025 r. poz. 366, 820 i 1456) lub za pomocą środków komunikacji elektronicznej w rozumieniu art. 2 pkt 5 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2024 r. poz. 1513).
 
 6. Prowadzenie kontroli lub poszczególnych czynności kontrolnych w sposób zdalny nie ogranicza korzystania przez inspektora pracy z uprawnień wynikających z ust. 1 i 2 oraz art. 23 ust. 1.
 
@@ -514,7 +530,11 @@ source: pdf
 
 **Art. 30.** Podczas wykonywania czynności kontrolnych inspektor pracy oraz osoby, o których mowa w art. 22 ust. 3 i art. 25, obowiązani są do przestrzegania przepisów bezpieczeństwa i higieny pracy, przepisów przeciwpożarowych oraz przepisów o ochronie informacji niejawnych.
 
-**Art. 31.** [1. Ustalenia kontroli dokumentowane są, z zastrzeżeniem ust. 10, w formie protokołu.] <1. Ustalenia kontroli są dokumentowane w protokole kontroli sporządzonym na piśmie utrwalonym w postaci papierowej lub elektronicznej.> 2. Protokół kontroli powinien zawierać: [1) nazwę podmiotu kontrolowanego w pełnym brzmieniu i jego adres oraz numer z krajowego rejestru urzędowego podmiotów gospodarki narodowej (REGON) oraz numer identyfikacji podatkowej (NIP);]
+**Art. 31.**
+
+1. Ustalenia kontroli są dokumentowane w protokole kontroli sporządzonym na piśmie utrwalonym w postaci papierowej lub elektronicznej.
+
+2. Protokół kontroli powinien zawierać:
 
 - **1)** nazwę podmiotu kontrolowanego i jego adres oraz numer z krajowego rejestru urzędowego podmiotów gospodarki narodowej (REGON) lub numer identyfikacji podatkowej (NIP) lub, w przypadku osób fizycznych, numer identyfikacyjny Powszechnego Elektronicznego Systemu Ewidencji Ludności (PESEL), a w przypadku pracodawcy posiadającego siedzibę poza granicami Rzeczypospolitej Polskiej numer identyfikacyjny uzyskany w państwie siedziby pracodawcy dla celów podatkowych albo ubezpieczeniowych;
 - **2)** imię i nazwisko oraz stanowisko służbowe inspektora pracy;
@@ -544,9 +564,13 @@ source: pdf
 
 7. W protokole nie można dokonywać poprawek, skreśleń ani uzupełnień bez omówienia ich na końcu protokołu, z wyjątkiem sprostowania oczywistych omyłek pisarskich i rachunkowych, które parafuje inspektor pracy, oznaczając parafy datą ich dokonania.
 
-8. Odmowa podpisania protokołu przez osobę lub organ reprezentujący podmiot kontrolowany nie stanowi przeszkody do zastosowania przez inspektora pracy stosownych środków prawnych przewidzianych ustawą. [9. Kopię protokołu kontroli inspektor pracy pozostawia podmiotowi kontrolowanemu.] <9. Inspektor pracy przeprowadzający kontrolę przekazuje protokół kontroli podmiotowi kontrolowanemu. Protokół w postaci papierowej sporządza się w dwóch jednobrzmiących egzemplarzach.>
+8. Odmowa podpisania protokołu przez osobę lub organ reprezentujący podmiot kontrolowany nie stanowi przeszkody do zastosowania przez inspektora pracy stosownych środków prawnych przewidzianych ustawą.
 
-10. W przypadku niestwierdzenia uchybień wynik kontroli może być udokumentowany w formie notatki urzędowej, która powinna zawierać zwięzły opis stanu faktycznego stwierdzonego w czasie kontroli. <10a. Notatkę urzędową sporządza się na piśmie utrwalonym w postaci papierowej lub elektronicznej.>
+9. Inspektor pracy przeprowadzający kontrolę przekazuje protokół kontroli podmiotowi kontrolowanemu. Protokół w postaci papierowej sporządza się w dwóch jednobrzmiących egzemplarzach.
+
+10. W przypadku niestwierdzenia uchybień wynik kontroli może być udokumentowany w formie notatki urzędowej, która powinna zawierać zwięzły opis stanu faktycznego stwierdzonego w czasie kontroli.
+
+10a. Notatkę urzędową sporządza się na piśmie utrwalonym w postaci papierowej lub elektronicznej.
 
 11. Notatkę urzędową podpisuje inspektor pracy. Przepis ust. 9 stosuje się odpowiednio.
 
@@ -556,10 +580,13 @@ source: pdf
 
 2. Wzory druków stosowanych w działalności kontrolnej Państwowej Inspekcji Pracy określa Główny Inspektor Pracy.
 
-**Art. 33.** 1. W wyniku ustaleń dokonanych w toku kontroli właściwy inspektor pracy: [1) wydaje decyzje, o których mowa w art. 11 pkt 1–4 i pkt 6–7 oraz art. 11a;]
+**Art. 33.**
 
-- **1)** wydaje decyzje, o których mowa w art. 11 ust. 1 pkt 1–4 i 6–7 oraz art. 11a; [2) kieruje wystąpienia i wydaje polecenia, o których mowa w art. 11 pkt 8 i art. 11b;]
-- **2)** kieruje wystąpienia i wydaje polecenia, o których mowa w art. 11 ust. 1 pkt 8 i ust. 2 oraz art. 11b; [3) wnosi powództwa oraz wstępuje do postępowania w sprawach, o których mowa w art. 10 ust. 1 pkt 11;]
+1. W wyniku ustaleń dokonanych w toku kontroli właściwy inspektor pracy:
+
+- **1)** wydaje decyzje, o których mowa w art. 11 ust. 1 pkt 1–4 i 6–7 oraz art. 11a;
+- **2)** kieruje wystąpienia i wydaje polecenia, o których mowa w art. 11 ust. 1 pkt 8 i ust. 2 oraz art. 11b;
+- **3)** (uchylony)
 - **4)** podejmuje inne działania, jeżeli prawo lub obowiązek ich podjęcia wynika z odrębnych przepisów.
 
 2. Środki prawne, o których mowa w ust. 1 pkt 1 i 2, dotyczące terenowych jednostek organizacyjnych podmiotu kontrolowanego, inspektor pracy kieruje do tego podmiotu, bez względu na swoją właściwość terytorialną. Jeżeli usunięcie stwierdzonych nieprawidłowości nie wymaga decyzji pracodawcy, a także gdy nie można inaczej uniknąć niebezpieczeństwa zagrażającego życiu lub zdrowiu pracowników, decyzje, o których mowa w art. 34 ust. 1, wydaje się osobie kierującej tą jednostką.
@@ -582,7 +609,17 @@ source: pdf
 
 8. Wszczęcie przez okręgowego inspektora pracy postępowania, o którym mowa w ust. 1, przerywa bieg przedawnienia roszczeń pracowniczych dotyczących stosunku pracy. Po przerwaniu biegu terminu przedawnienia biegnie on na nowo od dnia uprawomocnienia się decyzji wydanej w tym postępowaniu albo od dnia uprawomocnienia się orzeczenia sądu wydanego w wyniku wniesienia odwołania albo powództwa o ustalenie istnienia lub treści stosunku pracy.
 
-**Art. 34.** [1. Decyzje, o których mowa w art. 11 pkt 1–7 i art. 11a, wydawane są w formie pisemnej lub stanowiącej wpis do dziennika budowy.] <1. Decyzje, o których mowa w art. 11 ust. 1 pkt 1–7a i art. 11a, są wydawane na piśmie utrwalonym w postaci papierowej lub elektronicznej.> [1a. Decyzje, o których mowa w art. 11 pkt 1–4, mogą być wydawane w formie ustnej.] <1a. Decyzje, o których mowa w art. 11 ust. 1 pkt 1–4, mogą być wydawane w formie ustnej lub w formie wpisu do dziennika budowy.> [1b. Polecenia, o których mowa w art. 11 pkt 8 i art. 11b, wydawane są w formie ustnej.] <1b. Polecenia, o których mowa w art. 11 ust. 1 pkt 8 i art. 11b, są wydawane w formie ustnej.> <1c. Polecenie, o którym mowa w art. 11 ust. 2, wydaje się na piśmie utrwalonym w postaci papierowej lub elektronicznej. Inspektor pracy, wydając polecenie, określa termin jego wykonania w taki sposób, żeby ocena jego wykonania w oparciu o całokształt okoliczności sprawy nastąpiła w trakcie trwania kontroli.> [2. Decyzja wydana w formie pisemnej lub stanowiąca wpis do dziennika budowy powinna zawierać: oznaczenie organu Państwowej Inspekcji Pracy, datę wydania, oznaczenie strony lub stron, powołanie podstawy prawnej, rozstrzygnięcie, termin usunięcia stwierdzonych uchybień oraz pouczenie o przysługujących środkach odwoławczych.] <2. Decyzje, o których mowa w ust. 1 i 1a, wydane na piśmie utrwalonym w postaci papierowej lub elektronicznej albo w formie wpisu do dziennika budowy zawierają:
+**Art. 34.**
+
+1. Decyzje, o których mowa w art. 11 ust. 1 pkt 1–7a i art. 11a, są wydawane na piśmie utrwalonym w postaci papierowej lub elektronicznej.
+
+1a. Decyzje, o których mowa w art. 11 ust. 1 pkt 1–4, mogą być wydawane w formie ustnej lub w formie wpisu do dziennika budowy.
+
+1b. Polecenia, o których mowa w art. 11 ust. 1 pkt 8 i art. 11b, są wydawane w formie ustnej.
+
+1c. Polecenie, o którym mowa w art. 11 ust. 2, wydaje się na piśmie utrwalonym w postaci papierowej lub elektronicznej. Inspektor pracy, wydając polecenie, określa termin jego wykonania w taki sposób, żeby ocena jego wykonania w oparciu o całokształt okoliczności sprawy nastąpiła w trakcie trwania kontroli.
+
+2. Decyzje, o których mowa w ust. 1 i 1a, wydane na piśmie utrwalonym w postaci papierowej lub elektronicznej albo w formie wpisu do dziennika budowy zawierają:
 
 - **1)** oznaczenie organu Państwowej Inspekcji Pracy;
 - **2)** datę wydania;
@@ -591,7 +628,9 @@ source: pdf
 - **5)** rozstrzygnięcie;
 - **6)** termin usunięcia stwierdzonych uchybień;
 - **7)** pouczenie o przysługujących środkach odwoławczych;
-- **8)** podpis z podaniem imienia i nazwiska oraz stanowiska służbowego osoby upoważnionej do wydania decyzji.> <2a. Do decyzji, o której mowa w art. 11 ust. 1 pkt 7a, nie stosuje się przepisu ust. 2 pkt 6.
+- **8)** podpis z podaniem imienia i nazwiska oraz stanowiska służbowego osoby upoważnionej do wydania decyzji.
+
+2a. Do decyzji, o której mowa w art. 11 ust. 1 pkt 7a, nie stosuje się przepisu ust. 2 pkt 6.
 
 2b. Rozstrzygnięcie decyzji, o której mowa w art. 11 ust. 1 pkt 7a, zawiera:
 
@@ -628,11 +667,29 @@ source: pdf
 
 2l. Wydanie decyzji, o której mowa w art. 11 ust. 1 pkt 7a, nie może być podstawą jakiegokolwiek niekorzystnego traktowania pracownika, zwłaszcza nie może stanowić przyczyny uzasadniającej wypowiedzenie stosunku pracy lub jego rozwiązanie bez wypowiedzenia przez pracodawcę.
 
-3. W przypadku wydania decyzji w formie wpisu do dziennika budowy, kopia lub odpis tej decyzji stanowi załącznik do protokołu kontroli. [4. Decyzje i polecenia, o których mowa w ust. 1a i 1b, wydaje się w celu usunięcia ujawnionych w toku kontroli uchybień, jeżeli mogą być one usunięte podczas trwania kontroli lub niezwłocznie po jej zakończeniu.] <4. Decyzje wydawane w formie ustnej, o których mowa w ust. 1a, i polecenia, o których mowa w ust. 1b, wydaje się w celu usunięcia ujawnionych w toku kontroli uchybień, jeżeli mogą być one usunięte podczas trwania kontroli.> [5. Od decyzji inspektora pracy wydanej w formie pisemnej lub stanowiącej wpis do dziennika budowy, podmiotowi kontrolowanemu przysługuje odwołanie do okręgowego inspektora pracy. Odwołanie wnosi się w terminie 7 dni od daty otrzymania decyzji.] <5. Od decyzji inspektora pracy, o których mowa w art. 11 ust. 1 pkt 1–7 i art. 11a, wydanych na piśmie utrwalonym w postaci papierowej lub elektronicznej albo w formie wpisu do dziennika budowy, przysługuje podmiotowi kontrolowanemu odwołanie do okręgowego inspektora pracy właściwego dla miejsca wykonywania czynności kontrolnych. Odwołanie wnosi się w terminie 7 dni od dnia doręczenia decyzji.> <5a. Stronie przysługuje odwołanie od decyzji, o której mowa w art. 11 ust. 1 pkt 7a, oraz zażalenie na postanowienie nadające takiej decyzji rygor natychmiastowej wykonalności na zasadach określonych w ustawie z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego.> [6. W razie wniesienia odwołania od decyzji wydanych w przypadkach, o których mowa w art. 11 pkt 2–4, okręgowy inspektor pracy może wstrzymać jej wykonanie do czasu rozpatrzenia odwołania, jeżeli podjęte przez podmiot kontrolowany przedsięwzięcia wyłączają bezpośrednie zagrożenie życia lub zdrowia ludzi.] <6. W razie wniesienia odwołania od decyzji wydanych w przypadkach, o których mowa w art. 11 ust. 1 pkt 2–4, okręgowy inspektor pracy może wstrzymać ich wykonanie do czasu rozpatrzenia odwołania, jeżeli podjęte przez podmiot kontrolowany przedsięwzięcia wyłączają bezpośrednie zagrożenia życia lub zdrowia ludzi.>
+3. W przypadku wydania decyzji w formie wpisu do dziennika budowy, kopia lub odpis tej decyzji stanowi załącznik do protokołu kontroli.
 
-**Art. 35.** [1. Podmiot kontrolowany, do którego została skierowana decyzja, o której mowa w art. 11 pkt 1–7 oraz art. 11a, ma obowiązek informowania odpowiedniego organu Państwowej Inspekcji Pracy o jej realizacji z upływem terminów określonych w decyzji.] <1. Podmiot kontrolowany, do którego została skierowana decyzja, o której mowa w art. 11 ust. 1 pkt 1–7a oraz art. 11a, ma obowiązek poinformowania, na piśmie utrwalonym w postaci papierowej lub elektronicznej, o jej realizacji odpowiedniego organu Państwowej Inspekcji Pracy z upływem terminów określonych w decyzji lub po jej uprawomocnieniu.> 2. Przepis ust. 1 stosuje się odpowiednio do decyzji i poleceń, o których mowa w art. 34 ust. 4.
+4. Decyzje wydawane w formie ustnej, o których mowa w ust. 1a, i polecenia, o których mowa w ust. 1b, wydaje się w celu usunięcia ujawnionych w toku kontroli uchybień, jeżeli mogą być one usunięte podczas trwania kontroli.
 
-**Art. 36.** [1. Wystąpienia, o których mowa w art. 11 pkt 8 i art. 11b, powinny zawierać wnioski pokontrolne i ich podstawę prawną.] <1. Wystąpienia, o których mowa w art. 11 ust. 1 pkt 8 i art. 11b, powinny zawierać wnioski pokontrolne i ich podstawę prawną.> <1a. Wystąpienia, o których mowa w art. 11 ust. 1 pkt 8 i art. 11b, są wydawane na piśmie utrwalonym w postaci papierowej lub elektronicznej.> [2. Podmiot kontrolowany lub organ sprawujący nad nim nadzór, do którego skierowano wystąpienie, jest obowiązany w terminie określonym w wystąpieniu, nie dłuższym niż 30 dni, zawiadomić odpowiedni organ Państwowej Inspekcji Pracy o terminie i sposobie realizacji wniosków pokontrolnych.] <2. Podmiot kontrolowany lub organ sprawujący nad nim nadzór, do którego skierowano wystąpienie, jest obowiązany w terminie określonym w wystąpieniu, niedłuższym niż 30 dni, zawiadomić, na piśmie utrwalonym w postaci papierowej lub elektronicznej, odpowiedni organ Państwowej Inspekcji Pracy o terminie i sposobie realizacji wniosków pokontrolnych.>
+5. Od decyzji inspektora pracy, o których mowa w art. 11 ust. 1 pkt 1–7 i art. 11a, wydanych na piśmie utrwalonym w postaci papierowej lub elektronicznej albo w formie wpisu do dziennika budowy, przysługuje podmiotowi kontrolowanemu odwołanie do okręgowego inspektora pracy właściwego dla miejsca wykonywania czynności kontrolnych. Odwołanie wnosi się w terminie 7 dni od dnia doręczenia decyzji.
+
+5a. Stronie przysługuje odwołanie od decyzji, o której mowa w art. 11 ust. 1 pkt 7a, oraz zażalenie na postanowienie nadające takiej decyzji rygor natychmiastowej wykonalności na zasadach określonych w ustawie z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego.
+
+6. W razie wniesienia odwołania od decyzji wydanych w przypadkach, o których mowa w art. 11 ust. 1 pkt 2–4, okręgowy inspektor pracy może wstrzymać ich wykonanie do czasu rozpatrzenia odwołania, jeżeli podjęte przez podmiot kontrolowany przedsięwzięcia wyłączają bezpośrednie zagrożenia życia lub zdrowia ludzi.
+
+**Art. 35.**
+
+1. Podmiot kontrolowany, do którego została skierowana decyzja, o której mowa w art. 11 ust. 1 pkt 1–7a oraz art. 11a, ma obowiązek poinformowania, na piśmie utrwalonym w postaci papierowej lub elektronicznej, o jej realizacji odpowiedniego organu Państwowej Inspekcji Pracy z upływem terminów określonych w decyzji lub po jej uprawomocnieniu.
+
+2. Przepis ust. 1 stosuje się odpowiednio do decyzji i poleceń, o których mowa w art. 34 ust. 4.
+
+**Art. 36.**
+
+1. Wystąpienia, o których mowa w art. 11 ust. 1 pkt 8 i art. 11b, powinny zawierać wnioski pokontrolne i ich podstawę prawną.
+
+1a. Wystąpienia, o których mowa w art. 11 ust. 1 pkt 8 i art. 11b, są wydawane na piśmie utrwalonym w postaci papierowej lub elektronicznej.
+
+2. Podmiot kontrolowany lub organ sprawujący nad nim nadzór, do którego skierowano wystąpienie, jest obowiązany w terminie określonym w wystąpieniu, niedłuższym niż 30 dni, zawiadomić, na piśmie utrwalonym w postaci papierowej lub elektronicznej, odpowiedni organ Państwowej Inspekcji Pracy o terminie i sposobie realizacji wniosków pokontrolnych.
 
 **Art. 37.**
 

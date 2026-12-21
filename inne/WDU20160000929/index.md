@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2016-06-22 |
 | Data wydania | 2016-06-29 |
-| Ostatnia zmiana | 2025-09-30 |
+| Ostatnia zmiana | 2026-07-13 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160000929) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2016/929/text.pdf) |
 
 **Art. 1.** Ustawa określa zadania, kompetencje i organizację Rady Mediów Narodowych, zwanej dalej „Radą”, oraz zasady i tryb powoływania jej członków.

@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2023-07-07 |
 | Data wydania | 2023-09-11 |
-| Ostatnia zmiana | 2025-11-14 |
+| Ostatnia zmiana | 2026-11-17 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230001843) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/1843/text.pdf) |
 
 **Art. 1.** Ustawa określa:
@@ -119,7 +119,7 @@ source: pdf
 
 8. W przypadku niedotrzymania przez oszczędzającego terminu, o którym mowa w ust. 7, środki zgromadzone na OIPE podlegają zwrotowi.
 
-**Art. 9.** W przypadku OIPE prowadzonego przez dostawcę, którym jest bank krajowy, oddział instytucji kredytowej lub oddział banku zagranicznego w rozumieniu odpowiednio art. 4 ust. 1 pkt 1, 18 lub 20 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2022 r. poz. 2324, z późn. zm. ), oszczędzający zawiera umowę o prowadzenie OIPE w formie rachunku oszczędnościowego, zgodnie z zasadami określonymi w przepisach tej ustawy.
+**Art. 9.** W przypadku OIPE prowadzonego przez dostawcę, którym jest bank krajowy, oddział instytucji kredytowej lub oddział z państwa trzeciego w rozumieniu odpowiednio art. 4 ust. 1 pkt 1, 18 i 20a ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, z późn. zm. ), oszczędzający zawiera umowę o prowadzenie OIPE w formie rachunku oszczędnościowego, zgodnie z zasadami określonymi w przepisach tej ustawy.
 
 **Art. 10.**
 
@@ -209,7 +209,9 @@ source: pdf
 - **7)** dane o dokonanych wypłatach transferowych z subkonta OIPE;
 - **8)** dane dotyczące wypłaty jednorazowej albo wypłaty pierwszej raty, albo zwrotu.
 
-4. Do informacji, o której mowa w ust. 1, dołącza się kopię decyzji organu rentowego o przyznaniu uprawnień emerytalnych, jeżeli oszczędzający nie ukończył 60. roku życia.
+4. Do informacji, o której mowa w ust. 1, dołącza się kopię decyzji organu rentowego o przyznaniu uprawnień emerytalnych, jeżeli oszczędzający nie ukończył
+
+60. roku życia.
 
 5. Przepisy ust. 1–4 stosuje się odpowiednio do wypłaty dokonywanej przez syndyka albo zarząd komisaryczny w przypadkach, o których mowa w art. 18 ust. 1.
 
@@ -375,15 +377,9 @@ source: pdf
 
 10. Minister właściwy do spraw instytucji finansowych określi, w drodze rozporządzenia, zakres obowiązujących tematów egzaminu, tryb i sposób przeprowadzenia egzaminu, sposób ustalania wyniku egzaminu oraz tryb składania i rozpatrywania odwołań od wyniku egzaminu, z uwzględnieniem konieczności zapewnienia odpowiedniego poziomu kwalifikacji osób świadczących doradztwo w zakresie OIPE oraz prawidłowego przebiegu egzaminu i terminowego rozpatrywania odwołań od jego wyniku.
 
-**Art. 28.** W ustawie z dnia 25 lutego 1964 r. – Kodeks rodzinny i opiekuńczy (Dz. U. z 2020 r. poz. 1359, z 2022 r. poz. 2140 oraz z 2023 r. poz. 1606 i 1615) w art. 31 w § 2 w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu:
+**Art. 28.** W ustawie z dnia 25 lutego 1964 r. – Kodeks rodzinny i opiekuńczy (Dz. U. z 2020 r. poz. 1359, z 2022 r. poz. 2140 oraz z 2023 r. poz. 1606 i 1615) w art. 31 w § 2 w pkt 4 kropkę zastępuje się średnikiem i dodaje się pkt 5 w brzmieniu: „5) środki zgromadzone na koncie OIPE w rozumieniu art. 2 pkt 5 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/1238 z dnia 20 czerwca 2019 r. w sprawie ogólnoeuropejskiego indywidualnego produktu emerytalnego (OIPE) (Dz. Urz. UE L 198 z 25.07.2019, str. 1) oraz na subkoncie OIPE w rozumieniu art. 2 pkt 9 ustawy z dnia 7 lipca 2023 r. o ogólnoeuropejskim indywidualnym produkcie emerytalnym (Dz. U. poz. 1843) każdego z małżonków.”.
 
-> „5) środki zgromadzone na koncie OIPE w rozumieniu art. 2 pkt 5 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/1238 z dnia 20 czerwca 2019 r. w sprawie ogólnoeuropejskiego indywidualnego produktu emerytalnego (OIPE) (Dz. Urz. UE L 198 z 25.07.2019, str.  
-> 1) oraz na subkoncie OIPE w rozumieniu art. 2 pkt 9 ustawy z dnia 7 lipca 2023 r. o ogólnoeuropejskim indywidualnym produkcie emerytalnym (Dz. U. poz. 1843) każdego z małżonków.”.  
-
-**Art. 29.** W ustawie z dnia 28 lipca 1983 r. o podatku od spadków i darowizn (Dz. U. z 2023 r. poz. 1774) w art. 3 po pkt 6 dodaje się pkt 6a w brzmieniu:
-
-> „6a) nabycie w drodze spadku środków zgromadzonych na subkoncie OIPE w rozumieniu art. 2 pkt 9 ustawy z dnia 7 lipca 2023 r. o ogólnoeuropejskim indywidualnym produkcie emerytalnym (Dz. U. poz. 1843) oraz na subkoncie w rozumieniu art. 2 pkt 23 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/1238 z dnia 20 czerwca 2019 r. w sprawie ogólnoeuropejskiego indywidualnego produktu emerytalnego (OIPE) (Dz. Urz. UE L 198 z 25.07.2019, str.  
-> 1) prowadzonym zgodnie z przepisami obowiązującymi na terytorium innego niż Rzeczpospolita Polska państwa członkowskiego Unii Europejskiej;”.  
+**Art. 29.** W ustawie z dnia 28 lipca 1983 r. o podatku od spadków i darowizn (Dz. U. z 2023 r. poz. 1774) w art. 3 po pkt 6 dodaje się pkt 6a w brzmieniu: „6a) nabycie w drodze spadku środków zgromadzonych na subkoncie OIPE w rozumieniu art. 2 pkt 9 ustawy z dnia 7 lipca 2023 r. o ogólnoeuropejskim indywidualnym produkcie emerytalnym (Dz. U. poz. 1843) oraz na subkoncie w rozumieniu art. 2 pkt 23 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/1238 z dnia 20 czerwca 2019 r. w sprawie ogólnoeuropejskiego indywidualnego produktu emerytalnego (OIPE) (Dz. Urz. UE L 198 z 25.07.2019, str. 1) prowadzonym zgodnie z przepisami obowiązującymi na terytorium innego niż Rzeczpospolita Polska państwa członkowskiego Unii Europejskiej;”.
 
 **Art. 30.** W ustawie z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2022 r. poz. 2647, z późn. zm. ) wprowadza się następujące zmiany:
 
@@ -397,10 +393,10 @@ source: pdf
     - **b)** wypłatą środków dokonaną na rzecz osób uprawnionych do tych środków po śmierci oszczędzającego w rozumieniu art. 2 pkt 7 ustawy o OIPE,
     - **c)** wypłatą transferową – na podstawie przepisów ustawy o OIPE, z tym że zwolnienie nie ma zastosowania w przypadku, gdy oszczędzający jednocześnie gromadził oszczędności na więcej niż jednym subkoncie OIPE, chyba że przepisy te przewidują taką możliwość;
 
-- **4)** w art. 30: Dochodu tego nie pomniejsza się o straty z innych źródeł poniesione w roku podatkowym oraz latach poprzednich.”,
+- **4)** w art. 30: Dochodu tego nie pomniejsza się o straty z innych źródeł poniesione w roku podatkowym oraz latach poprzednich.”, 1 pkt 2, 4–4b, 5a, 7a, 7b, 14a i 17”;
     - **a)** w ust. 1: – po pkt 7a dodaje się pkt 7b w brzmieniu: „7b) z tytułu gromadzenia oszczędności na więcej niż jednym subkoncie OIPE w rozumieniu art. 2 pkt 9 ustawy o OIPE, jeżeli przepisy ustawy o OIPE nie przewidują takiej możliwości – w wysokości 75% uzyskanego dochodu z tytułu gromadzenia oszczędności na każdym subkoncie OIPE;”, – po pkt 14 dodaje się pkt 14a w brzmieniu: „14a) od kwoty świadczeń z tytułu gromadzenia oszczędności na subkoncie w rozumieniu art. 2 pkt 23 rozporządzenia 2019/1238, prowadzonym zgodnie z przepisami obowiązującymi na terytorium innego niż Rzeczpospolita Polska państwa członkowskiego Unii Europejskiej – w wysokości 10% przychodu;”,
     - **b)** po ust. 3a dodaje się ust. 3b w brzmieniu: „3b. Dochodem, o którym mowa w ust. 1 pkt 7b, jest różnica między kwotą stanowiącą wartość środków zgromadzonych na subkoncie OIPE w rozumieniu art. 2 pkt 9 ustawy o OIPE a sumą wpłat na to subkonto.
-    - **c)** w ust. 9 wyrazy „ust. 1 pkt 2, 4–4b, 5a, 7a i 17” zastępuje się wyrazami „ust. 1 pkt 2, 4–4b, 5a, 7a, 7b, 14a i 17”;
+    - **c)** w ust. 9 wyrazy „ust. 1 pkt 2, 4–4b, 5a, 7a i 17” zastępuje się wyrazami „ust.
 
 - **5)** w art. 30a:
     - **a)** w ust. 1 po pkt 10 dodaje się pkt 10a w brzmieniu: „10a) od dochodu z tytułu zwrotu środków zgromadzonych na subkoncie OIPE w rozumieniu art. 2 pkt 9 ustawy o OIPE;”,
@@ -545,8 +541,9 @@ source: pdf
 - **4)** w art. 9f w ust. 1:
     - **a)** po pkt 2b dodaje się pkt 2c w brzmieniu: „2c) bankowi krajowemu lub instytucji kredytowej, którym Kasa Krajowa powierzyła zgodnie z art. 44 ust. 14 wykonywanie czynności w celu zapewnienia realizacji planu, o którym mowa w art. 44 ust. 13, w zakresie niezbędnym do należytego wykonywania tego planu;”,
     - **b)** po pkt 8 dodaje się pkt 8a w brzmieniu: „8a) przedstawicielom, o których mowa w art. 16d ust. 2 pkt 1, w związku z ich uczestnictwem w obradach organów kasy;”,
-    - **c)** w pkt 28 kropkę zastępuje się średnikiem i dodaje się pkt 29 w brzmieniu: „29) na żądanie Ubezpieczeniowego Funduszu Gwarancyjnego w zakresie określonym ustawą z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym (Dz. U. poz. 1177 oraz z 2023 r. poz. 1114 i 1688) oraz upoważnionych pracowników Ubezpieczeniowego Funduszu Gwarancyjnego w zakresie określonym upoważnieniem.”;
+    - **c)** w pkt 28 kropkę zastępuje się średnikiem i dodaje się pkt 29 w brzmieniu: „29) na żądanie Ubezpieczeniowego Funduszu Gwarancyjnego w zakresie określonym ustawą z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym (Dz. U. poz. 1177 oraz z 2023 r. poz. 1114 i
 
+- **1688)** oraz upoważnionych pracowników Ubezpieczeniowego Funduszu Gwarancyjnego w zakresie określonym upoważnieniem.”;
 - **5)** w art. 10 po ust. 1 dodaje się ust. 1a w brzmieniu: „1a. Członkami kasy mogą być także, jeżeli statut kasy tak stanowi, spółki jawne, spółki partnerskie i spółki komandytowe, których wspólnikami są wyłącznie osoby fizyczne będące członkami kasy.”;
 - **6)** po art. 13g dodaje się art. 13h w brzmieniu: „Art. 13h. 1. Kasa może prowadzić na rzecz członka kasy rachunek powierniczy.
 
@@ -679,10 +676,10 @@ source: pdf
 
 **Art. 38.** W ustawie z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej (Dz. U. z 2023 r. poz. 1809 i 1723) wprowadza się następujące zmiany:
 
-- **1)** w art. 2:
+- **1)** w art. 2: w sprawie ogólnoeuropejskiego indywidualnego produktu emerytalnego (OIPE) (Dz. Urz. UE L 198 z 25.07.2019, str. 1),
     - **a)** w pkt 1 w lit. e średnik zastępuje się przecinkiem i dodaje się lit. f i g w brzmieniu: „f) osobę uprawnioną w rozumieniu art. 2 pkt 6 ustawy z dnia 7 lipca 2023 r. o ogólnoeuropejskim indywidualnym produkcie emerytalnym (Dz. U. poz. 1843),
     - **g)** oszczędzającego w rozumieniu art. 2 pkt 7 ustawy z dnia 7 lipca 2023 r. o ogólnoeuropejskim indywidualnym produkcie emerytalnym;”,
-    - **b)** w pkt 3 w lit. m średnik zastępuje się przecinkiem i dodaje się lit. n i o w brzmieniu: „n) dostawcę OIPE w rozumieniu art. 2 pkt 15 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/1238 z dnia 20 czerwca 2019 r. w sprawie ogólnoeuropejskiego indywidualnego produktu emerytalnego (OIPE) (Dz. Urz. UE L 198 z 25.07.2019, str. 1),
+    - **b)** w pkt 3 w lit. m średnik zastępuje się przecinkiem i dodaje się lit. n i o w brzmieniu: „n) dostawcę OIPE w rozumieniu art. 2 pkt 15 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/1238 z dnia 20 czerwca 2019 r.
     - **o)** dystrybutora OIPE w rozumieniu art. 2 pkt 16 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/1238 z dnia 20 czerwca 2019 r. w sprawie ogólnoeuropejskiego indywidualnego produktu emerytalnego (OIPE);”;
 
 - **2)** w art. 43g pkt 1 otrzymuje brzmienie: „1) kar pieniężnych nakładanych przez Komisję Nadzoru Finansowego na podstawie ustaw, o których mowa w art. 1 ust. 2 ustawy z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym (Dz. U. z 2023 r. poz. 753, 825, 1705, 1723 i 1843), oraz art. 3c ust. 1 pkt 5, art. 3g ust. 1 pkt 7, art. 3h ust. 2 pkt 2 i art. 3s ust. 1 tej ustawy, z wyjątkiem kar pieniężnych nakładanych przez Komisję Nadzoru Finansowego na podstawie art. 138 ust. 3 pkt 3a i art. 141 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe oraz art. 72 ustawy z dnia 5 listopada 2009 r. o spółdzielczych kasach oszczędnościowo-kredytowych;”.
@@ -744,14 +741,14 @@ source: pdf
     - **a)** w ust. 1 w pkt 7 wyrazy „z innym bankiem” zastępuje się wyrazami „z innym bankiem lub inną kasą”,
     - **b)** w ust. 4 wyraz „bank” zastępuje się wyrazami „bank lub kasę”;
 
-- **9)** w art. 48: o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji.”,
-    - **a)** ust. 2 otrzymuje brzmienie: „2. W przypadku spełnienia warunku gwarancji w rozumieniu art. 2 pkt 57 lit. a, b lub c ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji wobec banku lub kasy prowadzących mieszkaniowy rachunek powierniczy dla przedsięwzięcia deweloperskiego lub zadania inwestycyjnego środki Funduszu przeznacza się również na zwrot nabywcom kwot odpowiadających ich udziałowi w kwocie zgromadzonej na mieszkaniowym rachunku powierniczym w związku z realizacją umowy deweloperskiej lub umowy, o której mowa w art. 2 ust. 1 pkt 2, 3 lub 5 lub ust. 2, w części nieobjętej świadczeniem pieniężnym, o którym mowa w art. 35 ust. 2 ustawy z dnia 10 czerwca 2016 r.
-    - **b)** w ust. 3 wyrazy „art. 2 pkt 10 lit. a lub b” zastępuje się wyrazami „art. 2 pkt 10 lit. a, b lub c”,
+- **9)** w art. 48: 2 pkt 10 lit. a, b lub c”,
+    - **a)** ust. 2 otrzymuje brzmienie: „2. W przypadku spełnienia warunku gwarancji w rozumieniu art. 2 pkt 57 lit. a, b lub c ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji wobec banku lub kasy prowadzących mieszkaniowy rachunek powierniczy dla przedsięwzięcia deweloperskiego lub zadania inwestycyjnego środki Funduszu przeznacza się również na zwrot nabywcom kwot odpowiadających ich udziałowi w kwocie zgromadzonej na mieszkaniowym rachunku powierniczym w związku z realizacją umowy deweloperskiej lub umowy, o której mowa w art. 2 ust. 1 pkt 2, 3 lub 5 lub ust. 2, w części nieobjętej świadczeniem pieniężnym, o którym mowa w art. 35 ust. 2 ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji.”,
+    - **b)** w ust. 3 wyrazy „art. 2 pkt 10 lit. a lub b” zastępuje się wyrazami „art.
     - **c)** w ust. 8 wyrazy „dewelopera lub banku” zastępuje się wyrazami „dewelopera, banku lub kasy”;
 
 - **10)** w art. 49 ust. 5 otrzymuje brzmienie: „5. Deweloper dokonuje wyliczenia wysokości składki na Fundusz i wpłaca ją do banku lub kasy prowadzących mieszkaniowy rachunek powierniczy w terminie 7 dni od dnia dokonania wpłaty, o której mowa w ust. 1, i nie później niż przed wypłatą środków na rzecz dewelopera. Bank lub kasa odprowadza tę składkę do Funduszu w terminie 7 dni od dnia wpłaty składki przez dewelopera i nie później niż w dniu wypłaty środków na rzecz dewelopera.”;
-- **11)** w art. 50 w ust. 2:
-    - **a)** w pkt 3: – we wprowadzeniu do wyliczenia wyrazy „bankach prowadzących” zastępuje się wyrazami „bankach lub kasach prowadzących”, – lit. b otrzymuje brzmienie: „b) numer banku lub kasy oraz jednostki organizacyjnej banku lub kasy,”, – w lit. e wyrazy „art. 2 pkt 57 lit. a lub b” zastępuje się wyrazami „art. 2 pkt 57 lit. a, b lub c”,
+- **11)** w art. 50 w ust. 2: 2 pkt 57 lit. a, b lub c”,
+    - **a)** w pkt 3: – we wprowadzeniu do wyliczenia wyrazy „bankach prowadzących” zastępuje się wyrazami „bankach lub kasach prowadzących”, – lit. b otrzymuje brzmienie: „b) numer banku lub kasy oraz jednostki organizacyjnej banku lub kasy,”, – w lit. e wyrazy „art. 2 pkt 57 lit. a lub b” zastępuje się wyrazami „art.
     - **b)** w pkt 4 w lit. f wyrazy „banku prowadzącego” zastępuje się wyrazami „banku lub kasy prowadzących”,
     - **c)** w pkt 6: – w lit. b wyrazy „banku prowadzącego” zastępuje się wyrazami „banku lub kasy prowadzących”, – w lit. i wyraz „bank” zastępuje się wyrazami „bank lub kasę”, – w lit. j wyrazy „banku prowadzącego” zastępuje się wyrazami „banku lub kasy prowadzących”,
     - **d)** użyty w pkt 7 w lit. c i d, w różnym przypadku, wyraz „bank” zastępuje się użytymi w odpowiednim przypadku wyrazami „bank lub kasa”;

@@ -1,0 +1,67 @@
+---
+title: Rozporządzenie Ministra Pracy i Polityki Społecznej z dnia 22 kwietnia 2008 r. w sprawie warunków wynagradzania za pracę i przyznawania innych świadczeń związanych z pracą dla pracowników zatrudnionych w niektórych jednostkach organizacyjnych resortu sprawiedliwości
+address: WDU20080730434
+eli: DU/2008/434
+publisher: DU
+year: 2008
+pos: 434
+act_type: Rozporządzenie
+status: akt posiada tekst jednolity
+domain: null
+source: pdf
+---
+
+# Dziennik Ustaw Nr 73 — 4015 — Poz. 434 ROZPORZÑDZENIE MINISTRA PRACY I POLITYKI SPOĘECZNEJ z dnia 22 kwietnia 2008 r.
+
+| Pole | Wartość |
+|---|---|
+| Adres publikacyjny | Dz.U. 2008 nr 73 poz. 434 |
+| ISAP | WDU20080730434 |
+| Typ aktu | Rozporządzenie |
+| Status | akt posiada tekst jednolity |
+| W mocy | tak |
+| Data ogłoszenia | 2008-04-22 |
+| Data wydania | 2008-04-29 |
+| Ostatnia zmiana | 2026-10-07 |
+| Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20080730434) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2008/434/text.pdf) |
+
+w sprawie warunków wynagradzania za pracę i przyznawania innych świadczeń związanych z pracą dla niektórych pracowników cywilnych więziennictwa Na podstawie art. 77 § 1 ustawy z dnia 26 czerw- wych zadań albo ze względu na charakter pracy lub ca 1974 r. — Kodeks pracy (Dz. U. z 1998 r. Nr 21, warunki wykonywania pracy pracodawca może przypoz. 94, z póên. zm. ) zarządza się, co następuje: znać pracownikowi dodatek specjalny.
+§ 1. Rozporządzenie stosuje się do pracowników 2. Dodatek specjalny przyznaje się na czas określocywilnych jednostek organizacyjnych więziennictwa ny, a w uzasadnionych przypadkach na czas nieokreśzatrudnionych na stanowiskach, które są określone lony.
+w załączniku nr 1 do rozporządzenia, zwanych dalej Ńpracownikami”. 3. Dodatek specjalny jest wypłacany wramach posiadanych środków na wynagrodzenia, w kwocie nie§ 2. Ustala się: przekraczającej 40 % wynagrodzenia zasadniczego pracownika.
+1) tabelę stanowisk, zaszeregowań i kwalifikacji zawodowych pracowników, która jest określona § 5. Pracownikowi wykonującemu pracę w porze w załączniku nr 1 do rozporządzenia; nocnej przysługuje dodatek do wynagrodzenia za każdą godzinę pracy w porze nocnej w wysokości 20 %
+2) tabelę miesięcznych stawek wynagrodzenia zasad- stawki godzinowej wynagrodzenia zasadniczego, nie niczego, która jest określona w załączniku nr 2 do niższy jednak od dodatku ustalonego na podstawie rozporządzenia. art. 151 § 1 ustawy z dnia 26 czerwca 1974 r. — Kodeks pracy.
+§ 3. 1. Pracownikowi zatrudnionemu w niepełnym wymiarze czasu pracy przysługuje wynagrodzenie za- § 6. 1. Pracownikowi przysługuje dodatek za wysadnicze i inne składniki wynagrodzenia w wysokości sługę lat wwysokości 5 % miesięcznego wynagrodzeproporcjonalnej do wymiaru czasu pracy określonego nia zasadniczego po 5 latach pracy. Dodatek ten wzraw umowie o pracę. sta o 1 % za każdy następny rok pracy do osiągnięcia 20 % miesięcznego wynagrodzenia zasadniczego po
+2. Godzinową stawkę wynagrodzenia zasadnicze- 20 i więcej latach pracy.
+go wynikającego z osobistego zaszeregowania pracownika, określonego stawką miesięczną, ustala się, 2. Do okresów pracy uprawniających do dodatku dzieląc miesięczną stawkę wynagrodzenia przez liczbę za wysługę lat wlicza się wszystkie poprzednie zakońgodzin pracy przypadających do przepracowania czone okresy zatrudnienia oraz inne okresy, jeżeli w danym miesiącu. zmocy odrębnych przepisów podlegają one wliczeniu do okresu pracy, od którego zależą uprawnienia pra§ 4. 1. Z tytułu okresowego zwiększenia zakresu cownicze.
+obowiązków służbowych lub powierzenia dodatko——————— 3. Jeżeli praca wcywilnej jednostce organizacyjnej więziennictwa stanowi dodatkowe zatrudnienie, do okresu dodatkowego zatrudnienia nie podlegają zaliczeniu okresy zatrudnienia podstawowego.
+4. Dodatek za wysługę lat przysługuje pracownikowi za dni, za które otrzymuje wynagrodzenie, oraz za dni nieobecności w pracy z powodu niezdolności do pracy wskutek choroby bądê konieczności osobistego sprawowania opieki nad dzieckiem lub chorym członkiem rodziny, za które pracownik otrzymuje z tego tytułu zasiłek z ubezpieczenia społecznego.
+5. Dodatek za wysługę lat jest wypłacany w terminie wypłaty wynagrodzenia:
+1) począwszy od pierwszego dnia miesiąca kalendarzowego następującego po miesiącu, w którym pracownik nabył prawo do dodatku lub prawo do wyższej stawki dodatku, jeżeli nabycie prawa nastąpiło w ciągu miesiąca;
+Dziennik Ustaw Nr 73 — 4016 — Poz. 434
+2) za dany miesiąc, jeżeli nabycie prawa do dodatku 7. W razie ustania stosunku pracy w związku lub prawa do wyższej stawki dodatku nastąpiło z przejściem na emeryturę lub rentę z tytułu niezdolpierwszego dnia miesiąca. ności do pracy, pracownikowi, któremu do nabycia prawa do nagrody jubileuszowej brakuje mniej niż
+§ 7. 1. W ramach posiadanych środków na wyna- 12 miesięcy, licząc od dnia rozwiązania stosunku pragrodzenia może być tworzony fundusz premiowy. cy, nagrodę tę wypłaca się wdniu rozwiązania stosunku pracy.
+2. Wysokość funduszu premiowego oraz warunki przyznawania i wypłacania premii określa zakładowy 8. Jeżeli w dniu wejścia w życie przepisów wproregulamin premiowania. wadzających zaliczalność do okresów uprawniających do świadczeń pracowniczych okresów niepodlegają§ 8. Wramach posiadanych środków na wynagro- cych dotychczas wliczeniu upływa okres uprawniający dzenia tworzy się fundusz nagród z przeznaczeniem pracownika do dwóch lub więcej nagród jubileuszona nagrody za szczególne osiągnięcia w pracy zawo- wych, wypłaca mu się tylko jedną nagrodę — najwyżdowej w wysokości 3 % planowanych wynagrodzeń szą.
+osobowych.
+9. Pracownikowi, który w dniu wejścia w życie
+§ 9. 1. Pracownikowi przysługuje nagroda jubile- przepisów, októrych mowa wust. 8, ma okres dłuższy uszowa w wysokości: niż wymagany do nagrody jubileuszowej danego
+1) 75 % miesięcznego wynagrodzenia — po 20 la- stopnia, a w ciągu 12 miesięcy od tego dnia upłynie tach pracy; okres uprawniający go do nabycia nagrody jubileuszowej wyższego stopnia, nagrodę niższą wypłaca
+2) 100 % miesięcznego wynagrodzenia — po 25 la- się w pełnej wysokości, a w dniu nabycia prawa do tach pracy; nagrody wyższej — różnicę między kwotą nagrody wyższej a kwotą nagrody niższej.
+3) 150 % miesięcznego wynagrodzenia — po 30 latach pracy; 10. Przepisy ust. 8 i 9 mają odpowiednio zastoso4) 200 % miesięcznego wynagrodzenia — po 35 la- wanie, jeżeli w dniu, w którym pracownik udokumentach pracy; tował swoje prawo do nagrody jubileuszowej, był uprawniony do nagrody wyższego stopnia oraz gdy
+5) 300 % miesięcznego wynagrodzenia — po 40 la- pracownik prawo to nabędzie w ciągu 12 miesięcy od tach pracy. tego dnia.
+2. Do okresu pracy uprawniającego do nagrody ju- 11. Przy ustaleniu prawa do nagrody jubileuszowej bileuszowej wlicza się wszystkie poprzednie zakończo- przysługującej pracownikowi, który był zatrudniony ne okresy zatrudnienia oraz inne okresy, jeżeli z mocy w cywilnej jednostce organizacyjnej więziennictwa odrębnych przepisów podlegają one wliczeniu do wdniu 1 lipca 1996 r., aprzed tym dniem nabył prawo okresu pracy, od którego zależą uprawnienia pracow- do nagrody jubileuszowej, zuwzględnieniem okresów nicze. podlegających wliczeniu do okresu pracy uprawniają3. W razie równoczesnego pozostawania więcej cego do nagrody jubileuszowej na podstawie przepiniż wjednym stosunku pracy, do okresu pracy upraw- sów obowiązujących przed tym dniem, okresy te podniającego do nagrody jubileuszowej wlicza się jeden legają wliczeniu na dotychczasowych warunkach.
+z tych okresów.
+12. Pracownik, który podjął zatrudnienie w cywil4. Pracownik nabywa prawo do nagrody jubile- nej jednostce organizacyjnej więziennictwa po dniu uszowej wdniu upływu okresu uprawniającego do na- 1 lipca 1996 r., nabywa prawo do nagrody jubileuszogrody. wej na zasadach określonych wust. 2—10, niezależnie od wcześniejszego nabycia prawa do nagrody za dany
+5. Wypłata nagrody jubileuszowej następuje nie- okres.
+zwłocznie po nabyciu przez pracownika prawa do tej nagrody. § 10. 1. Pracownikowi spełniającemu warunki uprawniające do renty z tytułu niezdolności do pracy
+6. Podstawę obliczenia nagrody jubileuszowej sta- lub emerytury, którego stosunek pracy ustał w związnowi wynagrodzenie przysługujące pracownikowi ku z przejściem na rentę lub emeryturę, przysługuje wdniu nabycia prawa do nagrody, ajeżeli dla pracow- jednorazowa odprawa pieniężna w wysokości: nika jest to korzystniejsze — wynagrodzenie przysługujące mu w dniu jej wypłaty. Jeżeli pracownik nabył 1) jednomiesięcznego wynagrodzenia — jeżeli praprawo do nagrody, będąc zatrudnionym winnym wy- cownik był zatrudniony krócej niż 15 lat;
+miarze czasu pracy niż w dniu jej wypłaty, podstawę obliczenia nagrody stanowi wynagrodzenie przysłu- 2) dwumiesięcznego wynagrodzenia — po przepragujące pracownikowi wdniu nabycia prawa do nagro- cowaniu co najmniej 15 lat;
+dy jubileuszowej. Nagrodę jubileuszową oblicza się zgodnie z przepisami obowiązującymi przy ustalaniu 3) trzymiesięcznego wynagrodzenia — po przepracoekwiwalentu pieniężnego za urlop wypoczynkowy. waniu co najmniej 20 lat.
+Dziennik Ustaw Nr 73 — 4017 — Poz. 434
+2. Przy ustalaniu okresów uprawniających do jed- § 13. Miesięczne stawki wynagrodzenia zasadninorazowej odprawy pieniężnej stosuje się przepisy czego określone w załączniku nr 2 do rozporządzenia obowiązujące przy ustalaniu okresów uprawniających mają zastosowanie do wynagrodzeń należnych od do dodatku za wysługę lat. dnia 1 stycznia 2008 r.
+3. Jednorazową odprawę pieniężną oblicza się § 14. Traci moc rozporządzenie Ministra Pracy iPozgodnie z przepisami obowiązującymi przy ustalaniu lityki Socjalnej zdnia 11 lipca 1996 r. wsprawie zasad ekwiwalentu pieniężnego za urlop wypoczynkowy. wynagradzania za pracę iprzyznawania innych świadczeń związanych z pracą dla niektórych pracowników
+4. Pracownik, który otrzymał jednorazową odpra- cywilnych więziennictwa (Dz. U. Nr 94, poz. 430, wę pieniężną, nie może ponownie nabyć do niej pra- z póên. zm. ), z wyjątkiem § 3a i 5, które tracą moc wa. z dniem 30 kwietnia 2008 r.
+§ 11. Pracodawca może, w uzasadnionych przy- § 15. Rozporządzenie wchodzi w życie z dniem padkach, skrócić pracownikowi okres pracy zawodo- ogłoszenia, z wyjątkiem § 4, który wchodzi w życie wej wymagany na danym stanowisku, nie więcej niż z dniem 1 maja 2008 r.
+o 1/3, z wyłączeniem stanowisk, dla których wymagany okres pracy zawodowej określają odrębne przepi- Minister Pracy i Polityki Społecznej: J. Fedak sy.
+§ 12. Wynagrodzenie pracownika zatrudnionego ——————— w cywilnej jednostce organizacyjnej więziennictwa, w dniu 1 maja 2008 r., ustalone z uwzględnieniem zmian wprowadzonych niniejszym rozporządzeniem, nie może być niższe od wynagrodzenia przysługującego przed tym dniem.
+TABELA STANOWISK, ZASZEREGOWA¡ I KWALIFIKACJI ZAWODOWYCH PRACOWNIKÓW Wymagane kwalifikacje Lp. Stanowisko Kategoria zaszeregowania liczba lat wykształcenie pracy 1 2 3 4 5 A. Centralny Zarząd Służby Więziennej 1 Dyrektor biura Doradca Dyrektora Generalnego XVIII—XX wyższe 9 Służby Więziennej 2 Zastępca dyrektora biura XVII—XIX wyższe 8 Naczelnik wydziału 3 Kierownik zespołu wyższe 7 Główny specjalista Główny rewident XVI—XVIII Audytor wewnętrzny według odrębnych przepisów Radca prawny Kapelan Dziennik Ustaw Nr 73 — 4018 — Poz. 434 1 2 3 4 5 4 Starszy specjalista XV—XVII wyższe 6 Starszy rewident 5 Specjalista XIV—XVI wyższe 4 Rewident 6 Starszy inspektor XIII—XV wyższe 3 7 Inspektor wyższe XII—XIV — Informatyk średnie 8 Starszy referent IV—VIII średnie 3 9 Referent II—VI średnie — B. Okręgowe inspektoraty Służby Więziennej 1 Główny księgowy XV—XVIII według odrębnych przepisów 2 Audytor wewnętrzny XV—XVII według odrębnych przepisów Radca prawny 3 Starszy specjalista XIV—XVI wyższe 6 4 Specjalista XII—XIV wyższe 4 Starszy rewident 5 Starszy inspektor X—XII wyższe 3 6 Inspektor wyższe Rewident VIII—X — Informatyk średnie 7 Starszy referent IV—VIII średnie 3 8 Referent II—VI średnie — Operator EMC C. Areszty śledcze i zakłady karne 1 Główny księgowy XIV—XVII według odrębnych przepisów 2 Radca prawny XIII—XVI według odrębnych przepisów 3 Starszy psycholog wyższe psychologiczne X—XIV 6 Starszy wychowawca wyższe 4 Psycholog wyższe psychologiczne 3 Wychowawca wyższe VIII—XII Kapelan według odrębnych przepisów Starszy inspektor wyższe 3 5 Inspektor wyższe Młodszy wychowawca VI—VIII — Informatyk średnie Dziennik Ustaw Nr 73 — 4019 — Poz. 434 1 2 3 4 5 6 Starszy referent IV—VIII średnie 3 7 Referent II—VI średnie — Operator EMC D. Stanowiska wspólne dla wszystkich jednostek 1 Kierownik kotłowni XI—XIII wyższe 4 średnie 8 2 Mechanik — operator spychacza zasadnicze Konserwator o wymaganym profilu Elektryk — Technik V—VII średnie Kucharz zasadnicze Kierowca według odrębnych przepisów 3 Palacz kotłów wysokociśnieniowych III—VI zasadnicze — o wymaganym profilu 4 Aparaturowy stacji uzdatniania wody zasadnicze — o wymaganym profilu Kancelista II—V Operator urządzeń powielających Młodszy kucharz podstawowe — Robotnik gospodarczy 5 Palacz c.o. I—IV podstawowe i kurs — dla palaczy 6 Dozorca I—III podstawowe — Sprzątaczka Dziennik Ustaw Nr 73 — 4020 — Poz. 434 TABELA MIESI¢CZNYCH STAWEK WYNAGRODZENIA ZASADNICZEGO Kategoria zaszeregowania Kwota w złotych 1 2 I 1 000—1 380 II 1 050—1 430 III 1 100—1 490 IV 1 150—1 550 V 1 200—1 610 VI 1 250—1 670 VII 1 300—1 730 VIII 1 350—1 790 IX 1 400—1 860 X 1 500—1 960 XI 1 600—2 080 XII 1 700—2 200 XIII 1 800—2 330 XIV 1 930—2 470 XV 2 060—2 610 XVI 2 200—2 840 XVII 2 400—3 230 XVIII 2 600—3 690 XIX 2 800—4 210 XX 3 000—5 000
+

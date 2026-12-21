@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 13 października 1995 r. Prawo łowieckie.*
 
-Łącznie: **182** orzeczeń
-(pominięto 308 orzeczeń sądów rejonowych)
+Łącznie: **184** orzeczeń
+(pominięto 316 orzeczeń sądów rejonowych)
 
 ## art. 1 (2)
 
@@ -373,7 +373,7 @@ Orzeczenia powołujące: *Ustawa z dnia 13 października 1995 r. Prawo łowiecki
 - 2018-09-17 | SO | [III Ca 401/18](https://www.saos.org.pl/judgments/360479) | Uzasadnienie
 - 2014-06-04 | SO | [III Ca 1721/13](https://www.saos.org.pl/judgments/56275) | Uzasadnienie
 
-## art. 49 (27)
+## art. 49 (28)
 
 - 2023-12-11 | SO | [I ACa 495/23](https://www.saos.org.pl/judgments/525879) | Wyrok
 - 2022-11-09 | SO | [I ACa 1309/21](https://www.saos.org.pl/judgments/525875) | Wyrok
@@ -386,6 +386,7 @@ Orzeczenia powołujące: *Ustawa z dnia 13 października 1995 r. Prawo łowiecki
 - 2015-08-05 | SO | [I ACa 269/15](https://www.saos.org.pl/judgments/197120) | Wyrok
 - 2014-12-16 | SO | [I ACa 1283/14](https://www.saos.org.pl/judgments/126743) | Wyrok
 - 2014-03-06 | SO | [I ACa 886/13](https://www.saos.org.pl/judgments/45388) | Wyrok
+- 2025-10-30 | SO | [III AUa 232/25](https://www.saos.org.pl/judgments/551484) | Postanowienie
 - 2020-09-11 | SO | [II Ca 175/20](https://www.saos.org.pl/judgments/422352) | Wyrok
 - 2019-11-28 | SO | [II Ca 720/19](https://www.saos.org.pl/judgments/533615) | Wyrok
 - 2025-09-03 | SO | [VIII U 1392/25](https://www.saos.org.pl/judgments/535293) | Uzasadnienie
@@ -517,7 +518,7 @@ Orzeczenia powołujące: *Ustawa z dnia 13 października 1995 r. Prawo łowiecki
 
 - 2016-07-08 | SO | [VI ACa 758/15](https://www.saos.org.pl/judgments/241262) | Wyrok
 
-## (ogólnie) (19)
+## (ogólnie) (20)
 
 - 2023-06-15 | SO | [I ACa 1386/22](https://www.saos.org.pl/judgments/516370) | Wyrok
 - 2022-03-15 | SO | [I ACa 969/20](https://www.saos.org.pl/judgments/525882) | Wyrok
@@ -536,6 +537,7 @@ Orzeczenia powołujące: *Ustawa z dnia 13 października 1995 r. Prawo łowiecki
 - 2015-10-01 | SO | [I C 1636/14](https://www.saos.org.pl/judgments/460327) | Wyrok
 - 2014-04-17 | SO | [IV Ca 417/13](https://www.saos.org.pl/judgments/46310) | Wyrok
 - 2019-04-16 | SO | [II Kp 35/19](https://www.saos.org.pl/judgments/525831) | Postanowienie
+- 2026-06-19 | SO | [III Ca 39/26](https://www.saos.org.pl/judgments/553734) | Uzasadnienie
 - 2017-04-25 | SO | [II K 598/15](https://www.saos.org.pl/judgments/280783) | Uzasadnienie
 - 2016-11-04 | SO | [I C 468/15](https://www.saos.org.pl/judgments/417721) | Uzasadnienie
 

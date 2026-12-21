@@ -2,18 +2,21 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych.*
 
-Łącznie: **1159** orzeczeń
-(pominięto 486 orzeczeń sądów rejonowych)
+Łącznie: **1174** orzeczeń
+(pominięto 497 orzeczeń sądów rejonowych)
 
-## art. 1 (336)
+## art. 1 (340)
 
 - 2013-09-27 | SN | [I CSK 739/12](https://www.saos.org.pl/judgments/102934) | Wyrok ★
 - 2005-02-09 | SN | [II CK 413/04](https://www.saos.org.pl/judgments/162979) | Wyrok ★
 - 2002-04-05 | SN | [III RN 133/01](https://www.saos.org.pl/judgments/81331) | Wyrok ★
 - 2010-12-09 | SN | [IV CSK 248/10](https://www.saos.org.pl/judgments/93679) | Postanowienie
+- 2026-07-22 | SO | [I AGa 225/26](https://www.saos.org.pl/judgments/556551) | Wyrok
 - 2026-04-27 | SO | [III AUa 1100/24](https://www.saos.org.pl/judgments/546029) | Wyrok
 - 2026-02-04 | SO | [I AGa 338/23](https://www.saos.org.pl/judgments/545409) | Wyrok
+- 2025-12-11 | SO | [I AGa 54/24](https://www.saos.org.pl/judgments/547914) | Wyrok
 - 2025-12-02 | SO | [III AUa 1404/25](https://www.saos.org.pl/judgments/543458) | Wyrok
+- 2025-09-26 | SO | [I AGa 133/24](https://www.saos.org.pl/judgments/547909) | Wyrok
 - 2024-10-25 | SO | [I AGa 399/22](https://www.saos.org.pl/judgments/516683) | Wyrok
 - 2024-04-09 | SO | [III AUa 753/22](https://www.saos.org.pl/judgments/505157) | Wyrok
 - 2023-11-09 | SO | [III AUa 267/23](https://www.saos.org.pl/judgments/519198) | Wyrok
@@ -314,6 +317,7 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i pr
 - 2014-02-03 | SO | [I C 832/13](https://www.saos.org.pl/judgments/144111) | Wyrok
 - 2013-11-21 | SO | [II C 24/13](https://www.saos.org.pl/judgments/141747) | Wyrok
 - 2013-02-14 | SO | [IV Pa 58/12](https://www.saos.org.pl/judgments/7901) | Wyrok
+- 2026-08-25 | SO | [VIII U 3041/24](https://www.saos.org.pl/judgments/551289) | Uzasadnienie
 - 2025-09-15 | SO | [VIII U 3046/24](https://www.saos.org.pl/judgments/535369) | Uzasadnienie
 - 2025-06-04 | SO | [VIII U 3039/24](https://www.saos.org.pl/judgments/535439) | Uzasadnienie
 - 2025-04-28 | SO | [VIII U 3043/24](https://www.saos.org.pl/judgments/534477) | Uzasadnienie
@@ -344,12 +348,13 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i pr
 - 2015-11-03 | SO | [II C 624/15](https://www.saos.org.pl/judgments/215232) | Uzasadnienie
 - 2014-03-26 | SO | [I C 566/12](https://www.saos.org.pl/judgments/144682) | Uzasadnienie
 
-## art. 2 (35)
+## art. 2 (37)
 
 - 2015-01-23 | SN | [V CSK 125/14](https://www.saos.org.pl/judgments/167904) | Wyrok ★
 - 2005-02-09 | SN | [II CK 413/04](https://www.saos.org.pl/judgments/162979) | Wyrok ★
 - 1998-10-15 | SN | [III RN 51/98](https://www.saos.org.pl/judgments/78607) | Wyrok ★
 - 2010-12-09 | SN | [IV CSK 248/10](https://www.saos.org.pl/judgments/93679) | Postanowienie
+- 2025-12-11 | SO | [I AGa 54/24](https://www.saos.org.pl/judgments/547914) | Wyrok
 - 2022-12-20 | SO | [I AGa 89/22](https://www.saos.org.pl/judgments/482606) | Wyrok
 - 2021-06-08 | SO | [I ACa 1085/19](https://www.saos.org.pl/judgments/448007) | Wyrok
 - 2021-05-10 | SO | [I AGa 81/19](https://www.saos.org.pl/judgments/445884) | Wyrok
@@ -357,6 +362,7 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i pr
 - 2018-03-22 | SO | [I AGa 158/18](https://www.saos.org.pl/judgments/481172) | Wyrok
 - 2017-11-16 | SO | [I ACa 510/17](https://www.saos.org.pl/judgments/419816) | Wyrok
 - 2017-09-14 | SO | [I ACa 343/17](https://www.saos.org.pl/judgments/441996) | Wyrok
+- 2016-10-05 | SO | [I ACa 1464/15](https://www.saos.org.pl/judgments/547834) | Wyrok
 - 2016-09-09 | SO | [V ACa 563/15](https://www.saos.org.pl/judgments/250004) | Wyrok
 - 2016-07-13 | SO | [I ACa 1497/15](https://www.saos.org.pl/judgments/484030) | Wyrok
 - 2016-07-12 | SO | [I ACa 238/16](https://www.saos.org.pl/judgments/256942) | Wyrok
@@ -604,7 +610,7 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i pr
 
 - 2016-04-20 | SO | [II AKa 105/16](https://www.saos.org.pl/judgments/257223) | Wyrok
 
-## art. 12 (84)
+## art. 12 (85)
 
 - 1998-07-26 | SN | [I PKN 196/98](https://www.saos.org.pl/judgments/78457) | Wyrok ★
 - 1997-06-11 | SN | [I PKN 146/97](https://www.saos.org.pl/judgments/77718) | Wyrok ★
@@ -680,6 +686,7 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i pr
 - 2020-03-02 | SO | [III AUa 149/19](https://www.saos.org.pl/judgments/472125) | Uzasadnienie
 - 2019-12-18 | SO | [III AUa 1116/18](https://www.saos.org.pl/judgments/467463) | Uzasadnienie
 - 2018-03-27 | SO | [XII C 2280/16](https://www.saos.org.pl/judgments/338510) | Wyrok
+- 2026-08-25 | SO | [VIII U 3041/24](https://www.saos.org.pl/judgments/551289) | Uzasadnienie
 - 2025-09-15 | SO | [VIII U 3046/24](https://www.saos.org.pl/judgments/535369) | Uzasadnienie
 - 2025-06-04 | SO | [VIII U 3039/24](https://www.saos.org.pl/judgments/535439) | Uzasadnienie
 - 2025-04-28 | SO | [VIII U 3043/24](https://www.saos.org.pl/judgments/534477) | Uzasadnienie
@@ -699,7 +706,7 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i pr
 - 2014-01-29 | SO | [VI ACa 799/13](https://www.saos.org.pl/judgments/48586) | Wyrok
 - 2005-11-09 | SO | [I ACa 1155/05](https://www.saos.org.pl/judgments/458545) | Wyrok
 
-## art. 14 (66)
+## art. 14 (67)
 
 - 2022-05-11 | SO | [III AUa 759/20](https://www.saos.org.pl/judgments/471568) | Wyrok
 - 2015-06-16 | SO | [III AUa 61/15](https://www.saos.org.pl/judgments/479169) | Wyrok
@@ -757,6 +764,7 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i pr
 - 2021-03-31 | SO | [III AUa 680/20](https://www.saos.org.pl/judgments/477824) | Uzasadnienie
 - 2020-03-02 | SO | [III AUa 149/19](https://www.saos.org.pl/judgments/472125) | Uzasadnienie
 - 2019-12-18 | SO | [III AUa 1116/18](https://www.saos.org.pl/judgments/467463) | Uzasadnienie
+- 2026-08-25 | SO | [VIII U 3041/24](https://www.saos.org.pl/judgments/551289) | Uzasadnienie
 - 2025-09-15 | SO | [VIII U 3046/24](https://www.saos.org.pl/judgments/535369) | Uzasadnienie
 - 2025-06-04 | SO | [VIII U 3039/24](https://www.saos.org.pl/judgments/535439) | Uzasadnienie
 - 2025-04-28 | SO | [VIII U 3043/24](https://www.saos.org.pl/judgments/534477) | Uzasadnienie
@@ -774,7 +782,7 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i pr
 - 2018-02-15 | SO | [I ACa 814/17](https://www.saos.org.pl/judgments/345612) | Wyrok
 - 2012-12-04 | SO | [I ACa 816/12](https://www.saos.org.pl/judgments/2892) | Wyrok
 
-## art. 16 (42)
+## art. 16 (43)
 
 - 2010-12-09 | SN | [IV CSK 248/10](https://www.saos.org.pl/judgments/93679) | Postanowienie
 - 2022-12-20 | SO | [I AGa 89/22](https://www.saos.org.pl/judgments/482606) | Wyrok
@@ -814,6 +822,7 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i pr
 - 2017-03-07 | SO | [I ACz 151/17](https://www.saos.org.pl/judgments/286237) | Postanowienie
 - 2014-04-10 | SO | [I ACz 520/14](https://www.saos.org.pl/judgments/70155) | Postanowienie
 - 2013-07-12 | KIO | [KIO 1507/13](https://www.saos.org.pl/judgments/122986) | Wyrok
+- 2025-08-11 | SO | [V C 1004/22](https://www.saos.org.pl/judgments/551660) | Wyrok
 - 2019-01-22 | SO | [VII U 1423/18](https://www.saos.org.pl/judgments/392712) | Wyrok
 - 2016-12-14 | SO | [I C 1359/15](https://www.saos.org.pl/judgments/270809) | Wyrok
 - 2015-07-20 | SO | [I C 121/15](https://www.saos.org.pl/judgments/181714) | Wyrok
@@ -1135,7 +1144,7 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i pr
 
 - 2016-07-12 | SO | [I ACa 238/16](https://www.saos.org.pl/judgments/256942) | Wyrok
 
-## art. 41 (93)
+## art. 41 (94)
 
 - 1998-07-26 | SN | [I PKN 196/98](https://www.saos.org.pl/judgments/78457) | Wyrok ★
 - 2024-06-12 | SO | [I AGa 280/22](https://www.saos.org.pl/judgments/495004) | Wyrok
@@ -1154,6 +1163,7 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i pr
 - 2017-03-17 | SO | [I ACa 131/16](https://www.saos.org.pl/judgments/288698) | Wyrok
 - 2017-02-22 | SO | [VI ACa 1781/15](https://www.saos.org.pl/judgments/314896) | Wyrok
 - 2017-01-20 | SO | [I ACa 1642/16](https://www.saos.org.pl/judgments/344031) | Wyrok
+- 2016-10-05 | SO | [I ACa 1464/15](https://www.saos.org.pl/judgments/547834) | Wyrok
 - 2016-09-16 | SO | [I ACa 486/16](https://www.saos.org.pl/judgments/280462) | Wyrok
 - 2016-07-12 | SO | [I ACa 238/16](https://www.saos.org.pl/judgments/256942) | Wyrok
 - 2016-05-25 | SO | [I ACa 52/16](https://www.saos.org.pl/judgments/231853) | Wyrok
@@ -1301,7 +1311,7 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i pr
 - 2013-04-17 | SO | [I ACz 704/13](https://www.saos.org.pl/judgments/139816) | Postanowienie
 - 2015-06-01 | SO | [III Ca 679/15](https://www.saos.org.pl/judgments/177473) | Uzasadnienie
 
-## art. 50 (34)
+## art. 50 (35)
 
 - 2021-03-10 | SO | [VII AGa 2042/18](https://www.saos.org.pl/judgments/446026) | Wyrok
 - 2020-02-13 | SO | [I AGa 108/19](https://www.saos.org.pl/judgments/436938) | Wyrok
@@ -1310,6 +1320,7 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i pr
 - 2018-09-28 | SO | [I ACa 1641/17](https://www.saos.org.pl/judgments/364281) | Wyrok
 - 2017-06-27 | SO | [I ACa 1298/16](https://www.saos.org.pl/judgments/481160) | Wyrok
 - 2017-04-28 | SO | [I ACa 1418/16](https://www.saos.org.pl/judgments/288866) | Wyrok
+- 2016-10-05 | SO | [I ACa 1464/15](https://www.saos.org.pl/judgments/547834) | Wyrok
 - 2016-05-25 | SO | [I ACa 52/16](https://www.saos.org.pl/judgments/231853) | Wyrok
 - 2016-02-24 | SO | [I ACa 1253/15](https://www.saos.org.pl/judgments/218841) | Wyrok
 - 2015-11-13 | SO | [VI ACa 1445/14](https://www.saos.org.pl/judgments/214488) | Wyrok
@@ -1354,7 +1365,7 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i pr
 - 2014-12-30 | SO | [I ACa 1420/14](https://www.saos.org.pl/judgments/130219) | Wyrok
 - 2016-08-04 | SO | [XIII Ga 442/16](https://www.saos.org.pl/judgments/237626) | Uzasadnienie
 
-## art. 53 (28)
+## art. 53 (29)
 
 - 2023-03-30 | SO | [III APa 16/21](https://www.saos.org.pl/judgments/504596) | Wyrok
 - 2020-02-13 | SO | [I AGa 108/19](https://www.saos.org.pl/judgments/436938) | Wyrok
@@ -1381,6 +1392,7 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i pr
 - 2012-10-23 | SO | [V ACa 755/12](https://www.saos.org.pl/judgments/6192) | Wyrok
 - 2012-02-01 | SO | [I ACa 1344/11](https://www.saos.org.pl/judgments/2027) | Wyrok
 - 2013-03-25 | SO | [I ACz 424/13](https://www.saos.org.pl/judgments/40095) | Postanowienie
+- 2026-10-13 | SO | [VIII U 2286/25](https://www.saos.org.pl/judgments/554673) | Uzasadnienie
 - 2018-04-06 | SO | [X GC 814/17](https://www.saos.org.pl/judgments/346787) | Uzasadnienie
 - 2016-03-23 | SO | [X GC 963/15](https://www.saos.org.pl/judgments/240275) | Zarządzenie
 - 2014-03-26 | SO | [I C 566/12](https://www.saos.org.pl/judgments/144682) | Uzasadnienie
@@ -1769,13 +1781,16 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i pr
 - 2013-04-10 | SO | [I ACa 1224/12](https://www.saos.org.pl/judgments/36380) | Wyrok
 - 2012-10-25 | SO | [V ACa 814/12](https://www.saos.org.pl/judgments/9341) | Wyrok
 
-## art. 79 (297)
+## art. 79 (301)
 
 - 2015-01-23 | SN | [V CSK 125/14](https://www.saos.org.pl/judgments/167904) | Wyrok ★
 - 2009-07-10 | SN | [II CSK 89/09](https://www.saos.org.pl/judgments/90549) | Wyrok ★
 - 2008-11-21 | SN | [V CSK 213/08](https://www.saos.org.pl/judgments/89231) | Wyrok ★
 - 2008-05-15 | SN | [I CSK 540/07](https://www.saos.org.pl/judgments/88070) | Wyrok ★
 - 2005-02-09 | SN | [II CK 413/04](https://www.saos.org.pl/judgments/162979) | Wyrok ★
+- 2026-07-22 | SO | [I AGa 225/26](https://www.saos.org.pl/judgments/556551) | Wyrok
+- 2026-03-20 | SO | [VII AGa 1080/24](https://www.saos.org.pl/judgments/553211) | Wyrok
+- 2025-12-11 | SO | [I AGa 54/24](https://www.saos.org.pl/judgments/547914) | Wyrok
 - 2025-09-19 | SO | [I AGa 304/23](https://www.saos.org.pl/judgments/538271) | Wyrok
 - 2025-05-14 | SO | [I AGa 183/23](https://www.saos.org.pl/judgments/540536) | Wyrok
 - 2025-02-14 | SO | [I AGa 113/23](https://www.saos.org.pl/judgments/528784) | Wyrok
@@ -1871,6 +1886,7 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i pr
 - 2016-11-23 | SO | [I ACa 465/16](https://www.saos.org.pl/judgments/263559) | Wyrok
 - 2016-11-23 | SO | [I ACa 164/16](https://www.saos.org.pl/judgments/263552) | Wyrok
 - 2016-11-16 | SO | [I ACa 809/16](https://www.saos.org.pl/judgments/270527) | Wyrok
+- 2016-10-05 | SO | [I ACa 1464/15](https://www.saos.org.pl/judgments/547834) | Wyrok
 - 2016-09-16 | SO | [I ACa 486/16](https://www.saos.org.pl/judgments/280462) | Wyrok
 - 2016-07-19 | SO | [I ACa 324/16](https://www.saos.org.pl/judgments/256149) | Wyrok
 - 2016-07-13 | SO | [I ACa 1497/15](https://www.saos.org.pl/judgments/484030) | Wyrok
@@ -2308,7 +2324,7 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i pr
 - 2015-09-24 | SO | [XVIII C 550/15](https://www.saos.org.pl/judgments/196732) | Wyrok
 - 2016-06-24 | SO | [II C 583/15](https://www.saos.org.pl/judgments/237498) | Uzasadnienie
 
-## art. 85 (8)
+## art. 85 (9)
 
 - 2025-12-02 | SO | [III AUa 1404/25](https://www.saos.org.pl/judgments/543458) | Wyrok
 - 2018-01-11 | SO | [III AUa 103/17](https://www.saos.org.pl/judgments/333399) | Wyrok
@@ -2316,6 +2332,7 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i pr
 - 2017-02-22 | SO | [VI ACa 1781/15](https://www.saos.org.pl/judgments/314896) | Wyrok
 - 2012-10-03 | SO | [I ACa 371/12](https://www.saos.org.pl/judgments/6939) | Wyrok
 - 2021-03-31 | SO | [III AUa 680/20](https://www.saos.org.pl/judgments/477824) | Uzasadnienie
+- 2026-05-14 | SO | [VIII U 3177/25](https://www.saos.org.pl/judgments/551293) | Uzasadnienie
 - 2022-11-17 | SO | [VIII U 1922/20](https://www.saos.org.pl/judgments/478913) | Zarządzenie
 - 2021-12-13 | SO | [VIII U 1914/20](https://www.saos.org.pl/judgments/453658) | Uzasadnienie
 
@@ -2606,8 +2623,9 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i pr
 
 - 2017-09-28 | SO | [XVIII C 507/17](https://www.saos.org.pl/judgments/315232) | Wyrok
 
-## art. 115 (26)
+## art. 115 (28)
 
+- 2026-03-04 | SO | [I ACa 2116/22](https://www.saos.org.pl/judgments/551799) | Wyrok
 - 2022-04-22 | SO | [VII AGa 851/21](https://www.saos.org.pl/judgments/482199) | Wyrok
 - 2019-10-22 | SO | [V ACa 95/18](https://www.saos.org.pl/judgments/411448) | Wyrok
 - 2019-01-02 | SO | [VI ACa 980/17](https://www.saos.org.pl/judgments/379921) | Wyrok
@@ -2625,6 +2643,7 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i pr
 - 2013-03-12 | SO | [I ACa 1105/12](https://www.saos.org.pl/judgments/8831) | Wyrok
 - 2012-08-14 | SO | [III APo 4/12](https://www.saos.org.pl/judgments/6085) | Wyrok
 - 2012-01-11 | SO | [I ACa 810/11](https://www.saos.org.pl/judgments/375) | Wyrok
+- 2026-05-20 | SO | [II S 19/26](https://www.saos.org.pl/judgments/552068) | Postanowienie
 - 2019-03-08 | SO | [VI Ka 210/18](https://www.saos.org.pl/judgments/375642) | Wyrok
 - 2017-04-05 | SO | [VI Ka 1074/16](https://www.saos.org.pl/judgments/281108) | Wyrok
 - 2016-11-18 | SO | [V Ka 481/16](https://www.saos.org.pl/judgments/261834) | Wyrok
@@ -2635,11 +2654,16 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i pr
 - 2017-10-04 | SO | [II C 610/14](https://www.saos.org.pl/judgments/320239) | Uzasadnienie
 - 2016-12-12 | SO | [V Ka 481/16](https://www.saos.org.pl/judgments/261835) | Uzasadnienie
 
-## art. 116 (53)
+## art. 115 § 1 (1)
+
+- 2026-03-04 | SO | [I ACa 2116/22](https://www.saos.org.pl/judgments/551799) | Wyrok
+
+## art. 116 (55)
 
 - 2008-09-16 | SN | [SNO 69/08](https://www.saos.org.pl/judgments/88727) | Wyrok ★
 - 2002-04-05 | SN | [III RN 133/01](https://www.saos.org.pl/judgments/81331) | Wyrok ★
 - 2026-04-27 | SO | [III AUa 1100/24](https://www.saos.org.pl/judgments/546029) | Wyrok
+- 2026-03-04 | SO | [I ACa 2116/22](https://www.saos.org.pl/judgments/551799) | Wyrok
 - 2022-11-18 | SO | [V AGa 439/21](https://www.saos.org.pl/judgments/509928) | Wyrok
 - 2022-02-25 | SO | [II AKa 52/21](https://www.saos.org.pl/judgments/463855) | Wyrok
 - 2019-12-11 | SO | [I ACa 97/19](https://www.saos.org.pl/judgments/402027) | Wyrok
@@ -2659,6 +2683,7 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i pr
 - 2013-07-17 | SO | [I ACa 200/13](https://www.saos.org.pl/judgments/35500) | Wyrok
 - 2013-02-05 | SO | [I ACa 681/12](https://www.saos.org.pl/judgments/8942) | Wyrok
 - 2012-11-16 | SO | [I ACa 881/12](https://www.saos.org.pl/judgments/3320) | Wyrok
+- 2026-05-20 | SO | [II S 19/26](https://www.saos.org.pl/judgments/552068) | Postanowienie
 - 2021-02-01 | SO | [I ACz 29/21](https://www.saos.org.pl/judgments/438095) | Postanowienie
 - 2020-06-17 | SO | [II AKa 72/20](https://www.saos.org.pl/judgments/420301) | Uzasadnienie
 - 2022-11-04 | SO | [IV Ka 1043/22](https://www.saos.org.pl/judgments/481043) | Wyrok
@@ -2690,6 +2715,14 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i pr
 - 2018-05-18 | SO | [II C 188/18](https://www.saos.org.pl/judgments/346507) | Uzasadnienie
 - 2016-09-08 | SO | [IV K 335/13](https://www.saos.org.pl/judgments/298257) | Zarządzenie
 - 2013-09-05 | SO | [V Ka 549/13](https://www.saos.org.pl/judgments/21360) | Uzasadnienie
+
+## art. 116 § 1 (1)
+
+- 2026-03-04 | SO | [I ACa 2116/22](https://www.saos.org.pl/judgments/551799) | Wyrok
+
+## art. 116 § 3 (1)
+
+- 2026-03-04 | SO | [I ACa 2116/22](https://www.saos.org.pl/judgments/551799) | Wyrok
 
 ## art. 117 (13)
 
@@ -2758,11 +2791,12 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i pr
 
 - 2022-02-18 | SO | [VII AGa 60/21](https://www.saos.org.pl/judgments/469680) | Wyrok
 
-## art. 124 (4)
+## art. 124 (5)
 
 - 2009-01-07 | TK | [Ts 59/07](https://www.saos.org.pl/judgments/109186) | Postanowienie ★
 - 2007-07-16 | TK | [Ts 59/07](https://www.saos.org.pl/judgments/108258) | Postanowienie ★
 - 2000-12-08 | SN | [I CKN 971/98](https://www.saos.org.pl/judgments/80127) | Wyrok ★
+- 2025-12-11 | SO | [I AGa 54/24](https://www.saos.org.pl/judgments/547914) | Wyrok
 - 2016-07-12 | SO | [I ACa 238/16](https://www.saos.org.pl/judgments/256942) | Wyrok
 
 ## art. 125 (1)
@@ -2870,8 +2904,9 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i pr
 - 2019-01-29 | SO | [VII U 1494/18](https://www.saos.org.pl/judgments/392715) | Wyrok
 - 2019-01-22 | SO | [VII U 1465/18](https://www.saos.org.pl/judgments/392713) | Wyrok
 
-## (ogólnie) (131)
+## (ogólnie) (135)
 
+- 2026-03-16 | SO | [VII AGa 1081/24](https://www.saos.org.pl/judgments/553212) | Wyrok
 - 2025-12-05 | SO | [VII AGa 581/21](https://www.saos.org.pl/judgments/546722) | Wyrok
 - 2023-11-14 | SO | [III AUa 545/19](https://www.saos.org.pl/judgments/505052) | Wyrok
 - 2023-09-29 | SO | [I AGa 429/21](https://www.saos.org.pl/judgments/495095) | Wyrok
@@ -2973,7 +3008,10 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 1994 r. o prawie autorskim i pr
 - 2014-03-28 | SO | [VI GC 167/12](https://www.saos.org.pl/judgments/47883) | Wyrok
 - 2013-04-12 | SO | [II C 304/12](https://www.saos.org.pl/judgments/138838) | Wyrok
 - 2013-01-24 | SO | [IV Ka 739/12](https://www.saos.org.pl/judgments/5119) | Wyrok
+- 2026-01-19 | SO | [VIII U 307/25](https://www.saos.org.pl/judgments/548637) | Uzasadnienie
 - 2025-11-17 | SO | [VIII U 309/25](https://www.saos.org.pl/judgments/542786) | Uzasadnienie
+- 2025-11-04 | SO | [VIII U 301/25](https://www.saos.org.pl/judgments/548634) | Uzasadnienie
+- 2025-10-30 | SO | [VIII U 335/25](https://www.saos.org.pl/judgments/548641) | Uzasadnienie
 - 2025-09-10 | SO | [VIII U 332/25](https://www.saos.org.pl/judgments/535303) | Uzasadnienie
 - 2025-09-10 | SO | [VIII U 308/25](https://www.saos.org.pl/judgments/535301) | Uzasadnienie
 - 2025-09-08 | SO | [VIII U 1337/24](https://www.saos.org.pl/judgments/535291) | Uzasadnienie

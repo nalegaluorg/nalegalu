@@ -22,7 +22,6 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2024-07-05 |
 | Data wydania | 2025-03-24 |
-| Wejście w życie | 2025-02-05 |
 | Ostatnia zmiana | 2025-03-25 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000360) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/360/text.pdf) |
 

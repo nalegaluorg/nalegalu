@@ -22,7 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2017-07-07 |
 | Data wydania | 2018-10-15 |
-| Ostatnia zmiana | 2024-03-14 |
+| Ostatnia zmiana | 2026-09-03 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180001970) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2018/1970/text.pdf) |
 
 Przekład

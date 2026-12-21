@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 6 lipca 2001 r. o zachowaniu narodowego charakteru strategicznych zasobów naturalnych kraju.*
 
-Łącznie: **59** orzeczeń
+Łącznie: **60** orzeczeń
 (pominięto 34 orzeczeń sądów rejonowych)
 
 ## art. 1 (26)
@@ -106,8 +106,9 @@ Orzeczenia powołujące: *Ustawa z dnia 6 lipca 2001 r. o zachowaniu narodowego 
 
 - 2013-04-24 | SO | [I ACa 1350/12](https://www.saos.org.pl/judgments/12101) | Wyrok
 
-## (ogólnie) (3)
+## (ogólnie) (4)
 
+- 2026-05-14 | SO | [I ACa 4226/25](https://www.saos.org.pl/judgments/556892) | Wyrok
 - 2022-10-26 | SO | [I ACa 270/21](https://www.saos.org.pl/judgments/493984) | Wyrok
 - 2012-09-14 | SO | [I ACa 781/12](https://www.saos.org.pl/judgments/45) | Wyrok
 - 2017-05-04 | SO | [II Ns 3/17](https://www.saos.org.pl/judgments/285323) | Zarządzenie

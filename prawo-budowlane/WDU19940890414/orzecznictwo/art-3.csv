@@ -14,6 +14,7 @@ saos_id|date|court|case_number|type|score|saos_url
 494901|2024-01-29|SO|I AGa 150/23|Wyrok|56|https://www.saos.org.pl/judgments/494901
 493674|2023-10-27|SO|I ACa 151/23|Wyrok|56|https://www.saos.org.pl/judgments/493674
 515972|2023-09-25|SO|I AGa 51/22|Wyrok|56|https://www.saos.org.pl/judgments/515972
+550798|2023-08-25|SO|V AGa 342/22|Wyrok|56|https://www.saos.org.pl/judgments/550798
 516454|2023-03-30|SO|I ACa 678/22|Wyrok|56|https://www.saos.org.pl/judgments/516454
 509920|2023-02-24|SO|V AGa 37/22|Wyrok|56|https://www.saos.org.pl/judgments/509920
 486431|2022-12-29|SO|I AGa 94/22|Wyrok|56|https://www.saos.org.pl/judgments/486431
@@ -219,6 +220,7 @@ saos_id|date|court|case_number|type|score|saos_url
 115648|2010-04-22|KIO|KIO 472/10|Wyrok|44|https://www.saos.org.pl/judgments/115648
 115120|2010-02-16|KIO|KIO/UZP 1787/09|Wyrok|44|https://www.saos.org.pl/judgments/115120
 314357|2017-02-27|SO|II AKa 114/16|Uzasadnienie|42|https://www.saos.org.pl/judgments/314357
+548040|2025-11-19|SO|I C 748/23|Wyrok|40|https://www.saos.org.pl/judgments/548040
 539658|2025-04-02|SO|I C 386/24|Wyrok|40|https://www.saos.org.pl/judgments/539658
 544719|2024-06-11|SO|VII C 1481/22|Wyrok|40|https://www.saos.org.pl/judgments/544719
 507581|2024-04-24|SO|IV Ca 1735/23|Wyrok|40|https://www.saos.org.pl/judgments/507581
@@ -288,6 +290,8 @@ saos_id|date|court|case_number|type|score|saos_url
 178005|2014-02-28|SO|II Ca 976/13|Postanowienie|31|https://www.saos.org.pl/judgments/178005
 12790|2013-05-16|SO|II Ca 166/13|Postanowienie|31|https://www.saos.org.pl/judgments/12790
 7822|2013-03-07|SO|II Ca 756/12|Postanowienie|31|https://www.saos.org.pl/judgments/7822
+554467|2026-08-06|SO|II C 580/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/554467
+551268|2026-07-16|SO|VIII Pa 34/26|Uzasadnienie|27|https://www.saos.org.pl/judgments/551268
 544689|2025-12-16|SO|II C 864/24|Zarządzenie|27|https://www.saos.org.pl/judgments/544689
 544685|2025-11-21|SO|II C 461/25|Zarządzenie|27|https://www.saos.org.pl/judgments/544685
 527663|2025-04-30|SO|II C 861/24|Zarządzenie|27|https://www.saos.org.pl/judgments/527663

@@ -2,10 +2,10 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 23 grudnia 1999 r. o zmianie ustawy o systemie ubezpieczeń społecznych oraz niektórych innych ustaw.*
 
-Łącznie: **145** orzeczeń
+Łącznie: **150** orzeczeń
 (pominięto 12 orzeczeń sądów rejonowych)
 
-## art. 1 (99)
+## art. 1 (101)
 
 - 2008-12-18 | TK | [P 16/07](https://www.saos.org.pl/judgments/108568) | Wyrok ★
 - 2000-12-04 | TK | [K 9/00](https://www.saos.org.pl/judgments/206010) | Wyrok ★
@@ -14,6 +14,8 @@ Orzeczenia powołujące: *Ustawa z dnia 23 grudnia 1999 r. o zmianie ustawy o sy
 - 2015-08-06 | SN | [III UK 233/14](https://www.saos.org.pl/judgments/243092) | Wyrok ★
 - 2006-10-04 | SN | [II UK 36/06](https://www.saos.org.pl/judgments/84614) | Wyrok ★
 - 2007-12-05 | SN | [II UK 227/07](https://www.saos.org.pl/judgments/86903) | Postanowienie
+- 2025-10-29 | SO | [III AUa 123/25](https://www.saos.org.pl/judgments/551475) | Wyrok
+- 2025-07-24 | SO | [III AUa 3/25](https://www.saos.org.pl/judgments/555230) | Wyrok
 - 2020-11-25 | SO | [III AUa 329/20](https://www.saos.org.pl/judgments/426445) | Wyrok
 - 2018-11-22 | SO | [III AUa 418/17](https://www.saos.org.pl/judgments/383699) | Wyrok
 - 2018-11-13 | SO | [III AUa 72/17](https://www.saos.org.pl/judgments/383705) | Wyrok
@@ -157,13 +159,16 @@ Orzeczenia powołujące: *Ustawa z dnia 23 grudnia 1999 r. o zmianie ustawy o sy
 - 2020-11-25 | SO | [III AUa 329/20](https://www.saos.org.pl/judgments/426445) | Wyrok
 - 2016-05-20 | SO | [III AUa 67/16](https://www.saos.org.pl/judgments/245768) | Wyrok
 
-## (ogólnie) (35)
+## (ogólnie) (38)
 
+- 2026-06-17 | SO | [III AUa 1166/25](https://www.saos.org.pl/judgments/549402) | Wyrok
+- 2025-07-18 | SO | [III AUa 840/24](https://www.saos.org.pl/judgments/548251) | Wyrok
 - 2025-06-11 | SO | [III AUa 1192/24](https://www.saos.org.pl/judgments/537898) | Wyrok
 - 2025-06-03 | SO | [III AUa 974/24](https://www.saos.org.pl/judgments/537947) | Wyrok
 - 2025-04-09 | SO | [III AUa 690/24](https://www.saos.org.pl/judgments/537931) | Wyrok
 - 2025-03-18 | SO | [III AUa 144/24](https://www.saos.org.pl/judgments/534704) | Wyrok
 - 2025-03-13 | SO | [III AUa 904/23](https://www.saos.org.pl/judgments/534710) | Wyrok
+- 2024-12-18 | SO | [III AUa 15/24](https://www.saos.org.pl/judgments/548209) | Wyrok
 - 2024-04-10 | SO | [III AUa 91/23](https://www.saos.org.pl/judgments/505204) | Wyrok
 - 2024-02-14 | SO | [III AUa 1675/22](https://www.saos.org.pl/judgments/504807) | Wyrok
 - 2023-12-12 | SO | [III AUa 1361/22](https://www.saos.org.pl/judgments/504735) | Wyrok

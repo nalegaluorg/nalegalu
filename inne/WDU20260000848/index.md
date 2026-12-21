@@ -22,8 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-06-12 |
 | Data wydania | 2026-06-25 |
-| Wejście w życie | 2026-06-26 |
-| Ostatnia zmiana | 2026-06-26 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000848) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/848/text.pdf) |
 
 1. Ekspertyza techniczna, zwana dalej „ekspertyzą”, w farmy wiatrowej, zwanej dalej „MFW”, i zespołu urządzeń wyprowadzenia mocy, zwanego dalej „zespołem urządzeń”, państwa, w tym na system zobrazowania radiolokacyjnego, morskiej łączności radiowej, system rozpoznania radioelektronicznego kontroli służb ruchu lotniczego Sił Zbrojnych Rzeczypospolitej „systemami obronności”, zawiera:

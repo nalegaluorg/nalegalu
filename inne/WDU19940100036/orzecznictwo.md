@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 10 grudnia 1993 r. o zaopatrzeniu emerytalnym żołnierzy zawodowych oraz ich rodzin.*
 
-Łącznie: **563** orzeczeń
-(pominięto 134 orzeczeń sądów rejonowych)
+Łącznie: **578** orzeczeń
+(pominięto 136 orzeczeń sądów rejonowych)
 
 ## art. 1 (6)
 
@@ -31,7 +31,7 @@ Orzeczenia powołujące: *Ustawa z dnia 10 grudnia 1993 r. o zaopatrzeniu emeryt
 - 2021-12-13 | SO | [VIII U 2107/21](https://www.saos.org.pl/judgments/453162) | Uzasadnienie
 - 2020-06-17 | SO | [VIII U 3153/19](https://www.saos.org.pl/judgments/416692) | Zarządzenie
 
-## art. 3 (9)
+## art. 3 (10)
 
 - 2024-10-25 | SO | [III AUa 460/24](https://www.saos.org.pl/judgments/517967) | Wyrok
 - 2019-02-06 | SO | [III AUa 733/17](https://www.saos.org.pl/judgments/378607) | Wyrok
@@ -42,6 +42,7 @@ Orzeczenia powołujące: *Ustawa z dnia 10 grudnia 1993 r. o zaopatrzeniu emeryt
 - 2012-11-08 | SO | [III AUa 735/12](https://www.saos.org.pl/judgments/8989) | Wyrok
 - 2012-10-10 | SO | [III AUa 707/12](https://www.saos.org.pl/judgments/922) | Wyrok
 - 2012-08-23 | SO | [III AUa 139/12](https://www.saos.org.pl/judgments/5241) | Wyrok
+- 2025-11-06 | SO | [VIII U 1319/25](https://www.saos.org.pl/judgments/548570) | Uzasadnienie
 
 ## art. 4 (3)
 
@@ -49,7 +50,7 @@ Orzeczenia powołujące: *Ustawa z dnia 10 grudnia 1993 r. o zaopatrzeniu emeryt
 - 2013-03-07 | SO | [III AUa 1641/12](https://www.saos.org.pl/judgments/220814) | Wyrok
 - 2012-12-13 | SO | [III AUa 606/12](https://www.saos.org.pl/judgments/5353) | Wyrok
 
-## art. 5 (14)
+## art. 5 (17)
 
 - 2000-05-08 | TK | [SK 22/99](https://www.saos.org.pl/judgments/206045) | Wyrok ★
 - 2008-10-13 | SN | [II UK 54/08](https://www.saos.org.pl/judgments/88925) | Wyrok ★
@@ -65,6 +66,9 @@ Orzeczenia powołujące: *Ustawa z dnia 10 grudnia 1993 r. o zaopatrzeniu emeryt
 - 2012-08-24 | SO | [III AUa 255/12](https://www.saos.org.pl/judgments/2616) | Wyrok
 - 2012-08-23 | SO | [III AUa 139/12](https://www.saos.org.pl/judgments/5241) | Wyrok
 - 2014-07-10 | SO | [III AUa 2249/13](https://www.saos.org.pl/judgments/56993) | Postanowienie
+- 2026-05-12 | SO | [VIII U 4097/25](https://www.saos.org.pl/judgments/550689) | Uzasadnienie
+- 2026-01-13 | SO | [VIII U 2652/25](https://www.saos.org.pl/judgments/548619) | Uzasadnienie
+- 2025-11-06 | SO | [VIII U 1319/25](https://www.saos.org.pl/judgments/548570) | Uzasadnienie
 
 ## art. 6 (38)
 
@@ -107,9 +111,10 @@ Orzeczenia powołujące: *Ustawa z dnia 10 grudnia 1993 r. o zaopatrzeniu emeryt
 - 2019-01-08 | SO | [VIII U 1362/18](https://www.saos.org.pl/judgments/369100) | Zarządzenie
 - 2018-05-28 | SO | [VIII U 843/17](https://www.saos.org.pl/judgments/344189) | Uzasadnienie
 
-## art. 7 (128)
+## art. 7 (130)
 
 - 1997-06-10 | SN | [II UKN 176/97](https://www.saos.org.pl/judgments/77728) | Wyrok ★
+- 2025-10-29 | SO | [III AUa 94/25](https://www.saos.org.pl/judgments/551522) | Wyrok
 - 2025-01-29 | SO | [III AUa 411/23](https://www.saos.org.pl/judgments/531299) | Wyrok
 - 2025-01-28 | SO | [III AUa 896/23](https://www.saos.org.pl/judgments/539093) | Wyrok
 - 2025-01-22 | SO | [III AUa 99/24](https://www.saos.org.pl/judgments/539095) | Wyrok
@@ -213,6 +218,7 @@ Orzeczenia powołujące: *Ustawa z dnia 10 grudnia 1993 r. o zaopatrzeniu emeryt
 - 2021-02-22 | SO | [VII U 639/20](https://www.saos.org.pl/judgments/448815) | Wyrok
 - 2021-01-28 | SO | [VII U 530/20](https://www.saos.org.pl/judgments/449855) | Wyrok
 - 2021-01-25 | SO | [VII U 605/20](https://www.saos.org.pl/judgments/448813) | Wyrok
+- 2026-06-23 | SO | [VIII U 3291/25](https://www.saos.org.pl/judgments/550833) | Uzasadnienie
 - 2025-06-04 | SO | [VIII U 572/25](https://www.saos.org.pl/judgments/535450) | Uzasadnienie
 - 2025-05-20 | SO | [VIII U 2935/24](https://www.saos.org.pl/judgments/535432) | Uzasadnienie
 - 2025-04-02 | SO | [VIII U 1581/24](https://www.saos.org.pl/judgments/530716) | Uzasadnienie
@@ -242,7 +248,7 @@ Orzeczenia powołujące: *Ustawa z dnia 10 grudnia 1993 r. o zaopatrzeniu emeryt
 
 - 2016-11-22 | SO | [III AUa 351/16](https://www.saos.org.pl/judgments/282898) | Wyrok
 
-## art. 11 (7)
+## art. 11 (8)
 
 - 2025-05-29 | SO | [III AUa 202/24](https://www.saos.org.pl/judgments/538419) | Wyrok
 - 2015-08-19 | SO | [III AUa 416/15](https://www.saos.org.pl/judgments/176616) | Wyrok
@@ -251,6 +257,7 @@ Orzeczenia powołujące: *Ustawa z dnia 10 grudnia 1993 r. o zaopatrzeniu emeryt
 - 2013-03-06 | SO | [III AUa 804/12](https://www.saos.org.pl/judgments/20887) | Wyrok
 - 2013-06-03 | SO | [III AUz 122/13](https://www.saos.org.pl/judgments/28233) | Postanowienie
 - 2016-12-19 | SO | [VII U 6054/16](https://www.saos.org.pl/judgments/306713) | Wyrok
+- 2026-02-05 | SO | [VIII U 2544/25](https://www.saos.org.pl/judgments/548614) | Uzasadnienie
 
 ## art. 12 (22)
 
@@ -313,10 +320,11 @@ Orzeczenia powołujące: *Ustawa z dnia 10 grudnia 1993 r. o zaopatrzeniu emeryt
 - 2022-02-21 | SO | [VIII U 2440/21](https://www.saos.org.pl/judgments/458935) | Uzasadnienie
 - 2018-04-04 | SO | [VIII U 188/17](https://www.saos.org.pl/judgments/344909) | Uzasadnienie
 
-## art. 15 (168)
+## art. 15 (171)
 
 - 1998-07-15 | SN | [III ZP 17/98](https://www.saos.org.pl/judgments/78449) | Uchwała ★
 - 2006-01-06 | SN | [III UK 132/05](https://www.saos.org.pl/judgments/83978) | Wyrok ★
+- 2025-10-29 | SO | [III AUa 403/24](https://www.saos.org.pl/judgments/551493) | Wyrok
 - 2025-07-15 | SO | [III AUa 1090/24](https://www.saos.org.pl/judgments/537895) | Wyrok
 - 2025-02-05 | SO | [III AUa 182/24](https://www.saos.org.pl/judgments/540483) | Wyrok
 - 2025-01-28 | SO | [III AUa 896/23](https://www.saos.org.pl/judgments/539093) | Wyrok
@@ -436,6 +444,8 @@ Orzeczenia powołujące: *Ustawa z dnia 10 grudnia 1993 r. o zaopatrzeniu emeryt
 - 2020-07-28 | SO | [VII U 4729/19](https://www.saos.org.pl/judgments/448516) | Wyrok
 - 2019-09-17 | SO | [IV U 498/19](https://www.saos.org.pl/judgments/394207) | Wyrok
 - 2013-12-20 | SO | [IV U 1470/12](https://www.saos.org.pl/judgments/51921) | Postanowienie
+- 2026-10-12 | SO | [VIII U 2198/26](https://www.saos.org.pl/judgments/554670) | Uzasadnienie
+- 2026-05-28 | SO | [VIII U 446/26](https://www.saos.org.pl/judgments/551187) | Uzasadnienie
 - 2025-09-15 | SO | [VIII U 544/25](https://www.saos.org.pl/judgments/535313) | Uzasadnienie
 - 2025-09-12 | SO | [VIII U 1898/25](https://www.saos.org.pl/judgments/535296) | Uzasadnienie
 - 2025-05-28 | SO | [VIII U 128/25](https://www.saos.org.pl/judgments/535413) | Uzasadnienie
@@ -495,7 +505,7 @@ Orzeczenia powołujące: *Ustawa z dnia 10 grudnia 1993 r. o zaopatrzeniu emeryt
 - 2021-02-11 | SO | [III AUa 420/20](https://www.saos.org.pl/judgments/434937) | Wyrok
 - 2014-07-10 | SO | [III AUa 2249/13](https://www.saos.org.pl/judgments/56993) | Postanowienie
 
-## art. 18 (177)
+## art. 18 (179)
 
 - 2025-01-29 | SO | [III AUa 619/24](https://www.saos.org.pl/judgments/530812) | Wyrok
 - 2025-01-28 | SO | [III AUa 896/23](https://www.saos.org.pl/judgments/539093) | Wyrok
@@ -570,6 +580,7 @@ Orzeczenia powołujące: *Ustawa z dnia 10 grudnia 1993 r. o zaopatrzeniu emeryt
 - 2013-03-19 | SO | [III AUa 1558/12](https://www.saos.org.pl/judgments/8966) | Wyrok
 - 2014-07-10 | SO | [III AUa 2249/13](https://www.saos.org.pl/judgments/56993) | Postanowienie
 - 2022-01-13 | SO | [III AUa 1101/21](https://www.saos.org.pl/judgments/482933) | Uzasadnienie
+- 2026-08-03 | SO | [VII U 997/26](https://www.saos.org.pl/judgments/551783) | Wyrok
 - 2026-02-13 | SO | [VII U 1490/25](https://www.saos.org.pl/judgments/542905) | Wyrok
 - 2026-01-15 | SO | [VII U 1903/25](https://www.saos.org.pl/judgments/542027) | Wyrok
 - 2025-12-15 | SO | [VII U 1660/25](https://www.saos.org.pl/judgments/540815) | Wyrok
@@ -632,6 +643,7 @@ Orzeczenia powołujące: *Ustawa z dnia 10 grudnia 1993 r. o zaopatrzeniu emeryt
 - 2019-06-17 | SO | [VII U 124/19](https://www.saos.org.pl/judgments/398445) | Wyrok
 - 2019-01-11 | SO | [VII U 1337/18](https://www.saos.org.pl/judgments/386951) | Wyrok
 - 2017-03-01 | SO | [IV U 1621/16](https://www.saos.org.pl/judgments/326710) | Wyrok
+- 2026-06-23 | SO | [VIII U 3291/25](https://www.saos.org.pl/judgments/550833) | Uzasadnienie
 - 2025-06-04 | SO | [VIII U 572/25](https://www.saos.org.pl/judgments/535450) | Uzasadnienie
 - 2025-05-20 | SO | [VIII U 2935/24](https://www.saos.org.pl/judgments/535432) | Uzasadnienie
 - 2025-04-02 | SO | [VIII U 1581/24](https://www.saos.org.pl/judgments/530716) | Uzasadnienie
@@ -807,9 +819,10 @@ Orzeczenia powołujące: *Ustawa z dnia 10 grudnia 1993 r. o zaopatrzeniu emeryt
 
 - 2021-05-13 | SO | [III AUa 508/20](https://www.saos.org.pl/judgments/461950) | Wyrok
 
-## art. 31 (66)
+## art. 31 (70)
 
 - 1997-05-19 | SN | [I PKN 166/97](https://www.saos.org.pl/judgments/77672) | Postanowienie
+- 2025-10-29 | SO | [III AUa 94/25](https://www.saos.org.pl/judgments/551522) | Wyrok
 - 2024-04-03 | SO | [III AUa 39/23](https://www.saos.org.pl/judgments/504959) | Wyrok
 - 2023-06-28 | SO | [III AUa 676/22](https://www.saos.org.pl/judgments/505113) | Wyrok
 - 2022-11-16 | SO | [III AUa 143/22](https://www.saos.org.pl/judgments/519190) | Wyrok
@@ -852,6 +865,9 @@ Orzeczenia powołujące: *Ustawa z dnia 10 grudnia 1993 r. o zaopatrzeniu emeryt
 - 2012-03-05 | SO | [III AUa 1746/11](https://www.saos.org.pl/judgments/1788) | Wyrok
 - 2012-12-11 | SO | [III AUz 260/12](https://www.saos.org.pl/judgments/4775) | Postanowienie
 - 2016-12-19 | SO | [VII U 6054/16](https://www.saos.org.pl/judgments/306713) | Wyrok
+- 2026-05-28 | SO | [VIII U 446/26](https://www.saos.org.pl/judgments/551187) | Uzasadnienie
+- 2026-01-13 | SO | [VIII U 2652/25](https://www.saos.org.pl/judgments/548619) | Uzasadnienie
+- 2025-11-06 | SO | [VIII U 1319/25](https://www.saos.org.pl/judgments/548570) | Uzasadnienie
 - 2025-09-15 | SO | [VIII U 544/25](https://www.saos.org.pl/judgments/535313) | Uzasadnienie
 - 2025-03-31 | SO | [VIII U 133/24](https://www.saos.org.pl/judgments/530712) | Uzasadnienie
 - 2025-03-13 | SO | [VIII U 1933/24](https://www.saos.org.pl/judgments/530600) | Uzasadnienie
@@ -876,7 +892,7 @@ Orzeczenia powołujące: *Ustawa z dnia 10 grudnia 1993 r. o zaopatrzeniu emeryt
 - 2017-03-07 | SO | [VIII U 3026/15](https://www.saos.org.pl/judgments/275107) | Zarządzenie
 - 2016-12-06 | SO | [VIII U 266/16](https://www.saos.org.pl/judgments/257859) | Uzasadnienie
 
-## art. 32 (37)
+## art. 32 (38)
 
 - 2000-05-08 | TK | [SK 22/99](https://www.saos.org.pl/judgments/206045) | Wyrok ★
 - 2010-06-09 | TK | [Ts 43/10](https://www.saos.org.pl/judgments/109829) | Postanowienie ★
@@ -914,14 +930,16 @@ Orzeczenia powołujące: *Ustawa z dnia 10 grudnia 1993 r. o zaopatrzeniu emeryt
 - 2013-06-03 | SO | [III AUz 122/13](https://www.saos.org.pl/judgments/28233) | Postanowienie
 - 2013-03-06 | SO | [III AUa 381/12](https://www.saos.org.pl/judgments/18521) | Postanowienie
 - 2016-12-19 | SO | [VII U 6054/16](https://www.saos.org.pl/judgments/306713) | Wyrok
+- 2026-01-13 | SO | [VIII U 2652/25](https://www.saos.org.pl/judgments/548619) | Uzasadnienie
 - 2018-05-28 | SO | [VIII U 843/17](https://www.saos.org.pl/judgments/344189) | Uzasadnienie
 
-## art. 33 (7)
+## art. 33 (8)
 
 - 2016-08-24 | SO | [III AUa 2204/15](https://www.saos.org.pl/judgments/248311) | Wyrok
 - 2014-03-12 | SO | [III AUa 1238/13](https://www.saos.org.pl/judgments/45970) | Wyrok
 - 2013-03-06 | SO | [III AUa 804/12](https://www.saos.org.pl/judgments/20887) | Wyrok
 - 2016-12-19 | SO | [VII U 6054/16](https://www.saos.org.pl/judgments/306713) | Wyrok
+- 2026-08-06 | SO | [VIII U 2832/25](https://www.saos.org.pl/judgments/550501) | Uzasadnienie
 - 2025-03-13 | SO | [VIII U 1933/24](https://www.saos.org.pl/judgments/530600) | Uzasadnienie
 - 2023-06-15 | SO | [VIII U 6/23](https://www.saos.org.pl/judgments/490411) | Uzasadnienie
 - 2018-04-04 | SO | [VIII U 188/17](https://www.saos.org.pl/judgments/344909) | Uzasadnienie
@@ -964,13 +982,14 @@ Orzeczenia powołujące: *Ustawa z dnia 10 grudnia 1993 r. o zaopatrzeniu emeryt
 - 2021-03-15 | SO | [VIII U 699/20](https://www.saos.org.pl/judgments/436051) | Zarządzenie
 - 2016-12-06 | SO | [VIII U 266/16](https://www.saos.org.pl/judgments/257859) | Uzasadnienie
 
-## art. 39 (3)
+## art. 39 (4)
 
 - 2019-02-06 | SO | [III AUa 776/18](https://www.saos.org.pl/judgments/433461) | Wyrok
 - 2018-10-10 | SO | [III AUa 1070/18](https://www.saos.org.pl/judgments/408298) | Wyrok
 - 2015-11-06 | SO | [III AUa 44/15](https://www.saos.org.pl/judgments/184438) | Wyrok
+- 2026-09-21 | SO | [VIII U 2853/25](https://www.saos.org.pl/judgments/554694) | Uzasadnienie
 
-## art. 40 (32)
+## art. 40 (33)
 
 - 2002-11-05 | TK | [P 7/01](https://www.saos.org.pl/judgments/106046) | Wyrok ★
 - 1999-12-20 | TK | [K 4/99](https://www.saos.org.pl/judgments/205927) | Wyrok ★
@@ -981,6 +1000,7 @@ Orzeczenia powołujące: *Ustawa z dnia 10 grudnia 1993 r. o zaopatrzeniu emeryt
 - 2003-11-04 | SN | [II UK 154/03](https://www.saos.org.pl/judgments/82301) | Wyrok ★
 - 2002-09-27 | SN | [II UKN 581/01](https://www.saos.org.pl/judgments/81595) | Wyrok ★
 - 2002-06-12 | SN | [II UKN 419/01](https://www.saos.org.pl/judgments/81441) | Wyrok ★
+- 2025-06-16 | SO | [III AUa 1223/23](https://www.saos.org.pl/judgments/548792) | Wyrok
 - 2024-03-07 | SO | [III AUa 335/23](https://www.saos.org.pl/judgments/504923) | Wyrok
 - 2023-06-28 | SO | [III AUa 676/22](https://www.saos.org.pl/judgments/505113) | Wyrok
 - 2022-12-21 | SO | [III AUa 225/22](https://www.saos.org.pl/judgments/504862) | Wyrok
@@ -1005,7 +1025,7 @@ Orzeczenia powołujące: *Ustawa z dnia 10 grudnia 1993 r. o zaopatrzeniu emeryt
 - 2018-04-04 | SO | [VIII U 188/17](https://www.saos.org.pl/judgments/344909) | Uzasadnienie
 - 2017-02-06 | SO | [VIII U 2447/16](https://www.saos.org.pl/judgments/279295) | Zarządzenie
 
-## art. 41 (12)
+## art. 41 (13)
 
 - 2020-05-21 | SO | [III AUa 446/19](https://www.saos.org.pl/judgments/422802) | Wyrok
 - 2018-10-10 | SO | [III AUa 1070/18](https://www.saos.org.pl/judgments/408298) | Wyrok
@@ -1016,6 +1036,7 @@ Orzeczenia powołujące: *Ustawa z dnia 10 grudnia 1993 r. o zaopatrzeniu emeryt
 - 2012-08-31 | SO | [I ACa 97/12](https://www.saos.org.pl/judgments/7085) | Wyrok
 - 2022-03-31 | SO | [IV U 106/22](https://www.saos.org.pl/judgments/467021) | Wyrok
 - 2021-03-15 | SO | [IV U 1496/20](https://www.saos.org.pl/judgments/467026) | Wyrok
+- 2026-09-21 | SO | [VIII U 2853/25](https://www.saos.org.pl/judgments/554694) | Uzasadnienie
 - 2020-10-07 | SO | [VIII U 4883/19](https://www.saos.org.pl/judgments/422525) | Uzasadnienie
 - 2020-05-28 | SO | [VIII U 4176/19](https://www.saos.org.pl/judgments/416494) | Zarządzenie
 - 2017-01-30 | SO | [VIII U 3131/15](https://www.saos.org.pl/judgments/278611) | Uzasadnienie
@@ -1028,9 +1049,10 @@ Orzeczenia powołujące: *Ustawa z dnia 10 grudnia 1993 r. o zaopatrzeniu emeryt
 
 - 2016-08-24 | SO | [III AUa 2204/15](https://www.saos.org.pl/judgments/248311) | Wyrok
 
-## art. 44 (21)
+## art. 44 (22)
 
 - 2000-05-08 | TK | [SK 22/99](https://www.saos.org.pl/judgments/206045) | Wyrok ★
+- 2025-10-29 | SO | [III AUa 94/25](https://www.saos.org.pl/judgments/551522) | Wyrok
 - 2021-05-27 | SO | [III AUa 179/21](https://www.saos.org.pl/judgments/449909) | Wyrok
 - 2021-05-25 | SO | [III AUa 489/21](https://www.saos.org.pl/judgments/446897) | Wyrok
 - 2020-05-27 | SO | [III AUa 627/19](https://www.saos.org.pl/judgments/422807) | Wyrok
@@ -1072,9 +1094,10 @@ Orzeczenia powołujące: *Ustawa z dnia 10 grudnia 1993 r. o zaopatrzeniu emeryt
 - 2023-05-22 | SO | [VIII U 252/23](https://www.saos.org.pl/judgments/488320) | Uzasadnienie
 - 2019-12-13 | SO | [VIII U 1683/19](https://www.saos.org.pl/judgments/398598) | Zarządzenie
 
-## art. 48 (28)
+## art. 48 (30)
 
 - 2008-11-13 | SN | [II UK 228/08](https://www.saos.org.pl/judgments/89161) | Postanowienie
+- 2025-06-16 | SO | [III AUa 1223/23](https://www.saos.org.pl/judgments/548792) | Wyrok
 - 2025-05-29 | SO | [III AUa 202/24](https://www.saos.org.pl/judgments/538419) | Wyrok
 - 2023-06-28 | SO | [III AUa 676/22](https://www.saos.org.pl/judgments/505113) | Wyrok
 - 2022-12-21 | SO | [III AUa 225/22](https://www.saos.org.pl/judgments/504862) | Wyrok
@@ -1097,6 +1120,7 @@ Orzeczenia powołujące: *Ustawa z dnia 10 grudnia 1993 r. o zaopatrzeniu emeryt
 - 2014-11-25 | SO | [III AUa 220/14](https://www.saos.org.pl/judgments/132191) | Wyrok
 - 2012-11-14 | SO | [III AUa 620/12](https://www.saos.org.pl/judgments/3302) | Wyrok
 - 2017-01-26 | SO | [VII U 5901/16](https://www.saos.org.pl/judgments/276767) | Wyrok
+- 2026-09-21 | SO | [VIII U 2853/25](https://www.saos.org.pl/judgments/554694) | Uzasadnienie
 - 2025-03-13 | SO | [VIII U 1933/24](https://www.saos.org.pl/judgments/530600) | Uzasadnienie
 - 2021-09-03 | SO | [VIII U 1232/21](https://www.saos.org.pl/judgments/452912) | Zarządzenie
 - 2021-03-15 | SO | [VIII U 699/20](https://www.saos.org.pl/judgments/436051) | Zarządzenie
@@ -1248,8 +1272,10 @@ Orzeczenia powołujące: *Ustawa z dnia 10 grudnia 1993 r. o zaopatrzeniu emeryt
 
 - 2019-06-14 | SO | [III AUa 137/19](https://www.saos.org.pl/judgments/394053) | Wyrok
 
-## (ogólnie) (45)
+## (ogólnie) (47)
 
+- 2024-02-21 | SO | [III AUa 567/23](https://www.saos.org.pl/judgments/557265) | Wyrok
+- 2024-01-18 | SO | [III AUa 598/23](https://www.saos.org.pl/judgments/551340) | Wyrok
 - 2022-10-13 | SO | [III AUa 400/22](https://www.saos.org.pl/judgments/528930) | Wyrok
 - 2022-09-20 | SO | [III AUa 1530/21](https://www.saos.org.pl/judgments/526426) | Wyrok
 - 2022-08-23 | SO | [III AUa 131/22](https://www.saos.org.pl/judgments/491612) | Wyrok

@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 31 stycznia 1959 r. o cmentarzach i chowaniu zmarłych.*
 
-Łącznie: **100** orzeczeń
-(pominięto 67 orzeczeń sądów rejonowych)
+Łącznie: **101** orzeczeń
+(pominięto 69 orzeczeń sądów rejonowych)
 
 ## art. 2 (6)
 
@@ -125,8 +125,9 @@ Orzeczenia powołujące: *Ustawa z dnia 31 stycznia 1959 r. o cmentarzach i chow
 - 2018-04-17 | SO | [VIII U 2483/17](https://www.saos.org.pl/judgments/337443) | Uzasadnienie
 - 2017-05-29 | SO | [I C 758/16](https://www.saos.org.pl/judgments/419010) | Uzasadnienie
 
-## art. 11 (1)
+## art. 11 (2)
 
+- 2026-07-07 | SO | [II Ca 2643/25](https://www.saos.org.pl/judgments/557132) | Wyrok
 - 2016-05-13 | SO | [IV Ca 1689/15](https://www.saos.org.pl/judgments/233338) | Postanowienie
 
 ## art. 12 (6)

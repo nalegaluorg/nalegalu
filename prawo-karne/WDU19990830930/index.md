@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1999-09-10 |
 | Data wydania | 1999-10-15 |
-| Ostatnia zmiana | 2026-07-06 |
+| Ostatnia zmiana | 2026-11-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19990830930) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1999/930/text.pdf) |
 
 ## TYTUŁ I PRZESTĘPSTWA SKARBOWE I WYKROCZENIA SKARBOWE
@@ -195,7 +195,7 @@ source: pdf
 
 § 3. Przepisu § 1 nie stosuje się, jeżeli przed złożeniem korekty deklaracji lub księgi wszczęto postępowanie przygotowawcze o przestępstwo skarbowe lub wykroczenie skarbowe lub ujawniono w toku toczącego się postępowania przygotowawczego to przestępstwo skarbowe lub wykroczenie skarbowe.
 
-**Art. 16b.** Nie podlega karze za przestępstwo skarbowe lub wykroczenie skarbowe podatnik, który złożył zeznanie, o którym mowa w art. 45ca ust. 6 i 8 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2025 r. poz. 163, 340 i 368), w przypadku gdy zawiera ono błędy lub oczywiste omyłki powstałe z winy organu podatkowego lub płatnika.
+**Art. 16b.** (uchylony)
 
 **Art. 17.**
 
@@ -726,7 +726,7 @@ source: pdf
 
 § 30b. (uchylony)
 
-§ 30c. Użyte w rozdziale 6 kodeksu określenia „informacja podsumowująca”, „mechanizm podzielonej płatności”, „procedura magazynu typu call-off stock” oraz „uprzednie powiadomienie” mają znaczenie nadane im w ustawie z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2024 r. poz. 361, 852, 1473, 1721 i 1911 oraz z 2025 r. poz. 222).
+§ 30c. Użyte w rozdziale 6 kodeksu określenia „informacja podsumowująca”, „mechanizm podzielonej płatności” [, „procedura magazynu typu call-off stock”] oraz „uprzednie powiadomienie” mają znaczenie nadane im w ustawie z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2024 r. poz. 361, 852, 1473, 1721 i 1911 oraz z 2025 r. poz. 222).
 
 § 30d. Użyte w art. 31 § 6 i w rozdziale 6 kodeksu określenia: „dokument zastępujący e-AD”, „dokument zastępujący e-SAD”, „dostawa wewnątrzwspólnotowa”, „e-AD”, „e-SAD”, „eksport”, „import”, „inne wyroby nikotynowe”, „jednorazowe papierosy elektroniczne”, „legalizacyjne znaki akcyzy”, „nabycie wewnątrzwspólnotowe”, „numer referencyjny”, „płyn do papierosów elektronicznych”, „procedura zawieszenia poboru akcyzy”, „przedpłata akcyzy”, „saszetki nikotynowe”, „skład podatkowy”, „susz tytoniowy”, „System”, „terytorium kraju”, „terytorium państwa członkowskiego”, „urządzenia do waporyzacji”, „uszkodzone znaki akcyzy”, „wyroby akcyzowe”, „wyroby nowatorskie”, „wyroby tytoniowe”, „zestawy części do urządzeń do waporyzacji”, „znaki akcyzy” i „zniszczone znaki akcyzy” mają znaczenie nadane im w ustawie z dnia 6 grudnia 2008 r. o podatku akcyzowym (Dz. U. z 2025 r. poz. 126, 222 i 340).
 
@@ -1232,26 +1232,20 @@ source: pdf
 § 1. Kto wbrew obowiązkowi:
 
 - **1)** nie przekazuje właściwemu organowi informacji o schemacie podatkowym albo przekazuje informacje po terminie,
-- **2)** nie przekazuje właściwemu organowi danych dotyczących podmiotów, którym udostępniono standaryzowany schemat podatkowy, albo przekazuje je po terminie, podlega karze grzywny do 720 stawek dziennych.
+- **2)** nie przekazuje właściwemu organowi informacji, o której mowa w art. 86f § 4 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa, albo przekazuje ją po terminie, podlega karze grzywny do 720 stawek dziennych.
 
-§ 2. Tej samej karze podlega, kto wbrew obowiązkowi nie składa informacji, o której mowa w art. 86j § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa.
+§ 2. Karze określonej w § 1 podlega również, kto wbrew obowiązkowi nie przekazuje informacji, o której mowa w art. 86j § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa, albo przekazuje ją po terminie.
 
 § 3. Karze określonej w § 1 podlega również, kto wbrew obowiązkowi:
 
 - **1)** nie informuje na piśmie podmiotu obowiązanego do przekazania schematu podatkowego o tym obowiązku lub robi to po terminie;
 - **2)** nie przekazuje podmiotowi obowiązanemu do przekazania schematu podatkowego danych, o których mowa w art. 86f § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa, dotyczących schematu podatkowego lub robi to po terminie;
 - **3)** nie informuje na piśmie podmiotów obowiązanych do przekazania informacji o schemacie podatkowym, o tym, że nie przekaże informacji o schemacie podatkowym lub robi to po terminie;
-- **4)** nie występuje do podmiotu zlecającego czynności z odrębnym pismem o przekazanie mu oświadczenia na piśmie, że uzgodnienie nie stanowi schematu podatkowego, lub robi to po terminie.
+- **4)** (uchylony)
 
 § 4. Kto wbrew art. 86i § 4 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa posługuje się unieważnionym NSP, podlega karze grzywny do 240 stawek dziennych.
 
 § 5. W wypadku mniejszej wagi, sprawca czynu zabronionego określonego w § 1–4, podlega karze grzywny za wykroczenie skarbowe.
-
-**Art. 80g.**
-
-§ 1. Kto wbrew obowiązkowi nie składa zawiadomienia o prowadzeniu magazynu wykorzystywanego w procedurze magazynu typu call-off stock albo składa je po terminie lub podaje w nim dane niezgodne ze stanem rzeczywistym, podlega karze grzywny za wykroczenie skarbowe.
-
-§ 2. Karze określonej w § 1 podlega także ten, kto wbrew obowiązkowi nie składa zawiadomienia o zmianie danych zawartych w zawiadomieniu, o którym mowa w § 1, albo składa je po terminie lub podaje w nim dane niezgodne ze stanem rzeczywistym.
 
 **Art. 80h.**
 
@@ -1695,7 +1689,7 @@ source: pdf
 
 § 1. W sprawach, w których finansowy organ postępowania przygotowawczego jest uprawniony do prowadzenia takiego postępowania, a następnie do wniesienia i popierania aktu oskarżenia przed sądem:
 
-- **1)** przez wyrażenie „prokurator” w art. 18 § 2, art. 19 § 1 zdanie pierwsze, § 2 i 4, art. 20 § 1 i 1b, art. 23, art. 71 § 2, art. 87 § 3, art. 93 § 3, art. 135, art. 156 § 5, art. 158, art. 160 § 4, art. 192 § 2, art. 198 § 1, art. 215, art. 218 § 1 zdanie pierwsze, art. 231 § 1, art. 232 § 1, art. 232a § 2, art. 232b § 2, art. 236, art. 281, art. 282 § 1 pkt 1, art. 285 § 1a, art. 288 § 1, art. 290 § 1 i 2, art. 293 § 1 i 4, art. 299 § 3, art. 308 § 1, art. 317 § 2, art. 323 § 1 i 3, art. 324 § 1 i 2, art. 325e § 2 zdanie drugie, art. 327 § 1 i 3, art. 333 § 2, art. 336 § 1 i 3, art. 340 § 2, art. 341 § 1 i 2, art. 343a § 2 zdanie drugie, art. 387 § 2, art. 441 § 4, art. 446, art. 448, art. 505, art. 526 § 2, art. 527 § 1, art. 530 § 4 i 5, art. 545 § 2, art. 550 § 2, art. 570, art. 571 § 2, art. 611fs, art. 618 § 1 pkt 2 oraz art. 626a Kodeksu postępowania karnego rozumie się także „finansowy organ postępowania przygotowawczego”;
+- **1)** przez wyrażenie „prokurator” w art. 18 § 2, art. 19 § 1 zdanie pierwsze, § 2 i 4, art. 20 § 1 i 1b, art. 23, art. 71 § 2, art. 87 § 3 i 5, art. 93 § 3, art. 135, art. 156 § 5, art. 158, art. 160 § 4, art. 192 § 2, art. 198 § 1, art. 215, art. 218 § 1 zdanie pierwsze, art. 231 § 1, art. 232 § 1, art. 232a § 2, art. 232b § 2, art. 236, art. 281, art. 282 § 1 pkt 1, art. 285 § 1a, art. 288 § 1, art. 290 § 1 i 2, art. 293 § 1 i 4, art. 299 § 3, art. 308 § 1, art. 317 § 2, art. 323 § 1 i 3, art. 324 § 1 i 2, art. 325e § 2 zdanie drugie, art. 327 § 1 i 3, art. 333 § 2, art. 336 § 1 i 3, art. 340 § 2, art. 341 § 1 i 2, art. 343a § 2 zdanie drugie, art. 387 § 2, art. 441 § 4, art. 446, art. 448, art. 505, art. 526 § 2, art. 527 § 1, art. 530 § 4 i 5, art. 545 § 2, art. 550 § 2, art. 570, art. 571 § 2, art. 611fs, art. 618 § 1 pkt 2 oraz art. 626a Kodeksu postępowania karnego rozumie się także „finansowy organ postępowania przygotowawczego”;
 - **2)** przez wyrażenie „prokurator” w art. 15 § 1, art. 48 § 1, art. 179 § 3, art. 325, art. 325e § 4 zdanie drugie, art. 326 § 1–3, art. 327 § 2 i 3 oraz art. 626a Kodeksu postępowania karnego rozumie się także „organ nadrzędny nad finansowym organem postępowania przygotowawczego”, z tym że z tytułu sprawowanego nadzoru Szef Krajowej Administracji Skarbowej i minister właściwy do spraw finansów publicznych jako organy nadrzędne nie mogą przejąć sprawy do swego prowadzenia;
 - **3)** przez wyrażenie „Prokurator Generalny” w art. 328 Kodeksu postępowania karnego rozumie się także „ministra właściwego do spraw finansów publicznych”, gdy potrzeba uchylenia prawomocnego postanowienia zachodzi w sprawie o wykroczenie skarbowe.
 
@@ -1811,7 +1805,7 @@ source: pdf
 
 § 1. Postępowanie przygotowawcze prowadzą:
 
-- **1)** naczelnik urzędu celno-skarbowego – w sprawach o przestępstwa skarbowe i wykroczenia skarbowe określone w art. 54 § 1, art. 55 § 1, art. 56 § 1, art. 62 § 2 i 2a, art. 63–68, art. 69 § 1, 3 i 4, art. 69a–70, art. 73–73a, art. 75a– 75c, art. 76 § 1 i 2, art. 77 § 1, art. 78 § 1, art. 85–95, art. 96 § 1, art. 97–106k, art. 107–110b i art. 111 § 1 oraz w sprawach ujawnionych w zakresie swojego działania przez naczelnika urzędu celno-skarbowego określonych w art. 54 § 2 i 3, art. 55 § 2 i 3, art. 56 § 2–4, art. 56a, art. 56b, art. 57 § 1, art. 60–61, art. 62 § 1 i 3–5, art. 69 § 2, art. 71, art. 72, art. 75, art. 76 § 3, art. 77 § 2 i 3, art. 78 § 2 i 3, art. 80, art. 80a, art. 81–83, art. 84 § 1, art. 106l i art. 106ł;
+- **1)** naczelnik urzędu celno-skarbowego – w sprawach o przestępstwa skarbowe i wykroczenia skarbowe określone w art. 54 § 1, art. 55 § 1, art. 56 § 1, art. 62 § 2 i 2a, art. 63–68, art. 69 § 1, 3 i 4, art. 69a–70, art. 73–73a, art. 75a–75c, art. 76 § 1 i 2, art. 77 § 1, art. 78 § 1, art. 80f, art. 85–95, art. 96 § 1, art. 97– 106k, art. 107–110b i art. 111 § 1 oraz w sprawach ujawnionych w zakresie swojego działania przez naczelnika urzędu celno-skarbowego określonych w art. 54 § 2 i 3, art. 55 § 2 i 3, art. 56 § 2–4, art. 56a, art. 56b, art. 57 § 1, art. 60–61, art. 62 § 1 i 3–5, art. 69 § 2, art. 71, art. 72, art. 75, art. 76 § 3, art. 77 § 2 i 3, art. 78 § 2 i 3, art. 80, art. 80a, art. 81–83, art. 84 § 1, art. 106l i art. 106ł;
 - **2)** naczelnik urzędu skarbowego – w sprawach o pozostałe przestępstwa skarbowe i wykroczenia skarbowe;
 - **3)** Szef Krajowej Administracji Skarbowej – w sprawach o przestępstwa skarbowe i wykroczenia skarbowe ujawnione w zakresie swojego działania, jeżeli nie przekaże ich organom wskazanym w pkt 1 lub 2.
 
@@ -1869,7 +1863,7 @@ source: pdf
 
 **Art. 137.**
 
-§ 1. W postępowaniu mandatowym, jeżeli kodeks nie stanowi inaczej, karę grzywny w drodze mandatu karnego nałożyć można jedynie, gdy osoba sprawcy i okoliczności popełnienia wykroczenia skarbowego nie budzą wątpliwości, a nie zachodzi potrzeba wymierzenia kary surowszej niż ta, która jest określona w art. 48 § 2.
+§ 1. W postępowaniu mandatowym, jeżeli kodeks nie stanowi inaczej, karę grzywny w drodze mandatu karnego nałożyć można jedynie, gdy osoba sprawcy i okoliczności popełnienia wykroczenia skarbowego nie budzą wątpliwości, a nie zachodzi potrzeba wymierzenia kary surowszej niż ta, która jest określona w art. 48 § 2. <Mandatem karnym zaocznym można nałożyć karę grzywny w razie stwierdzenia wykroczenia skarbowego pod nieobecność sprawcy, w wypadku gdy zachodzą przesłanki, o których mowa w zdaniu pierwszym.>
 
 § 2. Postępowania mandatowego nie stosuje się, jeżeli:
 
@@ -1878,7 +1872,7 @@ source: pdf
 - **3)** (uchylony)
 - **4)** za wykroczenie skarbowe należałoby orzec przepadek przedmiotów.
 
-§ 3. Warunkiem nałożenia kary grzywny w drodze mandatu karnego jest wyrażenie przez sprawcę wykroczenia skarbowego zgody na przyjęcie mandatu; zgodę tę odnotowuje się na dokumencie mandatu karnego.
+§ 3. Warunkiem nałożenia kary grzywny w drodze mandatu karnego jest wyrażenie przez sprawcę wykroczenia skarbowego zgody na przyjęcie mandatu; zgodę tę odnotowuje się na dokumencie mandatu karnego. <W wypadku mandatu karnego zaocznego przez wyrażenie zgody rozumie się uiszczenie uprawnionemu organowi kary grzywny w terminie; zgody tej nie odnotowuje się na dokumencie mandatu karnego.>
 
 § 4. Upoważniony organ postępowania przygotowawczego lub jego przedstawiciel, nakładając karę grzywny w drodze mandatu karnego, obowiązany jest określić wykroczenie skarbowe zarzucane sprawcy oraz pouczyć go o warunkach dopuszczalności postępowania mandatowego, a zwłaszcza o skutkach prawnych braku zgody, o której mowa w § 3.
 
@@ -1887,15 +1881,20 @@ source: pdf
 § 1. W postępowaniu mandatowym można nałożyć karę grzywny w drodze mandatu karnego:
 
 - **1)** wydanego ukaranemu po uiszczeniu kary grzywny bezpośrednio upoważnionemu podmiotowi, który ją nałożył;
-- **2)** kredytowanego, wydawanego za potwierdzeniem odbioru ukaranemu.
+- **2)** kredytowanego, wydawanego za potwierdzeniem odbioru ukaranemu;
+- **3)** zaocznego, doręczanego sprawcy w sposób przewidziany w dziale IV rozdziale 15 Kodeksu postępowania karnego dla wezwań, zawiadomień i innych pism, z wyłączeniem art. 133 § 2 zdanie drugie, art. 135, art. 137, art. 138, art. 139 i art. 140.
 
 § 2. Mandatem karnym, o którym mowa w § 1 pkt 1, może być nałożona kara grzywny jedynie na osobę czasowo tylko przebywającą na terytorium Rzeczypospolitej Polskiej lub niemającą stałego miejsca zamieszkania lub stałego miejsca pobytu.
 
-§ 3. Przepis § 2 stosuje się odpowiednio do osób stale przebywających na terytorium Rzeczypospolitej Polskiej, które czasowo opuszczają to terytorium.
+§ 3. Przepis § 2 stosuje się odpowiednio do osób stale przebywających na terytorium Rzeczypospolitej Polskiej, które czasowo opuszczają to terytorium. <§ 3a. Mandatem karnym zaocznym może być nałożona kara grzywny także na osoby, o których mowa w § 2 lub 3, lub na osoby przebywające stale za granicą.> [§ 4. Mandat karny, o którym mowa w § 1 pkt 1, staje się prawomocny z chwilą uiszczenia kary grzywny upoważnionemu podmiotowi, który ją nałożył, zaś mandat karny kredytowany – z chwilą pokwitowania jego odbioru przez ukaranego.] <§ 4. Mandat karny, o którym mowa w:
 
-§ 4. Mandat karny, o którym mowa w § 1 pkt 1, staje się prawomocny z chwilą uiszczenia kary grzywny upoważnionemu podmiotowi, który ją nałożył, zaś mandat karny kredytowany – z chwilą pokwitowania jego odbioru przez ukaranego.
+- **1)** § 1 pkt 1 – staje się prawomocny z chwilą uiszczenia kary grzywny upoważnionemu podmiotowi, który ją nałożył;
+- **2)** § 1 pkt 2 – staje się prawomocny z chwilą pokwitowania jego odbioru przez ukaranego;
+- **3)** § 1 pkt 3 – staje się prawomocny z chwilą uiszczenia kary grzywny uprawnionemu organowi w terminie.
 
-§ 5. Mandat karny kredytowany powinien zawierać pouczenie o obowiązku uiszczenia nałożonej kary grzywny w terminie 7 dni od daty przyjęcia mandatu oraz o skutkach jej nieuiszczenia w tym terminie.
+§ 5. Mandat karny kredytowany powinien zawierać pouczenie o obowiązku uiszczenia nałożonej kary grzywny w terminie 7 dni od daty przyjęcia mandatu oraz o skutkach jej nieuiszczenia w tym terminie. <§ 5a. Mandat karny zaoczny powinien wskazywać organ, na rzecz którego w terminie 14 dni sprawca może uiścić karę grzywny, oraz informować o skutkach nieuiszczenia jej w tym terminie. Termin do uiszczenia kary grzywny liczy się od dnia doręczenia mandatu.
+
+§ 5b. W razie uiszczenia kary grzywny, o której mowa w § 5a, po upływie terminu uiszczoną przez sprawcę karę grzywny zatrzymuje się do zakończenia postępowania jako zabezpieczenie grożących mu kar, środków karnych lub innych środków oraz kosztów postępowania, jeżeli postępowanie zostanie wszczęte w terminie 14 dni od dnia dokonania wpłaty. W pozostałych wypadkach kara grzywny podlega zwrotowi.
 
 § 6. (uchylony)
 
@@ -1907,15 +1906,26 @@ source: pdf
 
 **Art. 140.**
 
-§ 1. Prawomocny mandat karny podlega niezwłocznie uchyleniu, jeżeli karę grzywny nałożono za czyn niebędący czynem zabronionym jako wykroczenie skarbowe albo na osobę, która nie podpisała mandatu karnego lub która nie ponosi odpowiedzialności za wykroczenie skarbowe. Uchylenie następuje na wniosek ukaranego, jego przedstawiciela ustawowego lub opiekuna prawnego złożony nie później niż w terminie 7 dni od daty przyjęcia mandatu albo z urzędu.
+§ 1. [Prawomocny mandat karny podlega niezwłocznie uchyleniu, jeżeli karę grzywny nałożono za czyn niebędący czynem zabronionym jako wykroczenie skarbowe albo na osobę, która nie podpisała mandatu karnego lub która nie ponosi odpowiedzialności za wykroczenie skarbowe.] <Prawomocny mandat karny podlega niezwłocznie uchyleniu, jeżeli karę grzywny nałożono za czyn niebędący czynem zabronionym jako wykroczenie skarbowe albo na osobę, która nie podpisała mandatu karnego, o którym mowa w art. 138 § 1 pkt 1 i 2, lub która nie ponosi odpowiedzialności za wykroczenie skarbowe.> Uchylenie następuje na wniosek ukaranego, jego przedstawiciela ustawowego lub opiekuna prawnego złożony nie później niż w terminie 7 dni od daty przyjęcia mandatu albo z urzędu.
 
 § 1a. Prawomocny mandat karny podlega także niezwłocznie uchyleniu w trybie określonym w § 1 zdanie drugie, jeżeli karę grzywny nałożono wbrew zakazom określonym w art. 137 § 2 pkt 2 i 4. Podlega on także niezwłocznie uchyleniu, gdy karę grzywny nałożono w wysokości wyższej niż wynika to z art. 48 § 2, z tym że w takim wypadku jedynie w części przekraczającej dopuszczalną jej wysokość.
+
+§ 1b. Prawomocny mandat karny podlega uchyleniu w każdym czasie na wniosek ukaranego, jego przedstawiciela ustawowego lub opiekuna prawnego albo z urzędu, jeżeli:
+
+- **1)** Trybunał Konstytucyjny orzekł o niezgodności z Konstytucją, ratyfikowaną umową międzynarodową lub z ustawą przepisu prawnego, na podstawie którego została nałożona grzywna tym mandatem;
+- **2)** potrzeba taka wynika z rozstrzygnięcia organu międzynarodowego działającego na mocy umowy międzynarodowej ratyfikowanej przez Rzeczpospolitą Polską;
+- **3)** w związku z jego nałożeniem dopuszczono się czynu zabronionego, a istnieje uzasadniona podstawa do przyjęcia, że mogło to mieć wpływ na treść prawomocnego mandatu karnego;
+- **4)** po jego uprawomocnieniu ujawnią się nowe fakty lub dowody wskazujące na to, że ukarany nie popełnił czynu.
+
+§ 1c. W wypadku, o którym mowa w § 1b pkt 3, przepis art. 541 Kodeksu postępowania karnego stosuje się odpowiednio.
 
 § 2. Uprawniony do uchylenia prawomocnego mandatu karnego jest sąd właściwy do rozpoznania sprawy, na którego obszarze działania została nałożona kara grzywny. W przedmiocie uchylenia mandatu karnego sąd orzeka na posiedzeniu. W posiedzeniu ma prawo uczestniczyć ukarany, organ, który lub którego funkcjonariusz nałożył karę grzywny w drodze mandatu karnego, albo przedstawiciel tego organu oraz ujawniony interwenient. Przed wydaniem postanowienia sąd może zarządzić stosowne czynności w celu sprawdzenia podstaw do uchylenia mandatu karnego.
 
 § 3. Uchylając mandat karny, nakazuje się podmiotowi, na rachunek którego pobrano grzywnę, niezwłoczny zwrot uiszczonej kwoty, chyba że czyn zarzucany sprawcy wyczerpuje znamiona przestępstwa skarbowego, przestępstwa lub wykroczenia; w takim wypadku uiszczoną kwotę zatrzymuje się do zakończenia postępowania jako zabezpieczenie majątkowe grożących mu kar, środków karnych lub innych środków oraz kosztów postępowania.
 
 § 4. W razie uchylenia mandatu karnego sprawa podlega rozpoznaniu na zasadach ogólnych.
+
+§ 5. W razie wydania ponownego rozstrzygnięcia w sprawie, w której uchylono prawomocny mandat karny, nie można orzec na niekorzyść oskarżonego, jeżeli uchylenie mandatu nastąpiło z przyczyn wskazanych w § 1b pkt 1, 2 i 4.
 
 **Art. 141.** Nadzór nad postępowaniem mandatowym sprawuje minister właściwy do spraw finansów publicznych, a w sprawach, o których mowa w art. 134 § 1, odpowiednio – minister właściwy do spraw wewnętrznych albo Minister Obrony Narodowej.
 

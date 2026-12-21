@@ -22,9 +22,9 @@ source: pdf
 | Typ aktu | Ustawa |
 | Status | obowiązujący |
 | W mocy | tak |
-| Data ogłoszenia | 2003-09-27 |
+| Data ogłoszenia | 2003-08-27 |
 | Data wydania | 2003-09-30 |
-| Ostatnia zmiana | 2024-03-15 |
+| Ostatnia zmiana | 2026-10-06 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20031701651) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2003/1651/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 28 sierpnia 1997 r. o organizacji i funkcjonowaniu funduszy emerytalnych (Dz.U. Nr 139, poz. 934, z późn. zm. ) wprowadza się następujące zmiany:

@@ -1,0 +1,94 @@
+---
+title: Rozporządzenie Rady Ministrów z dnia 21 października 2008 r. zmieniające rozporządzenie w sprawie szczegółowych warunków i trybu udzielania pomocy finansowej na wspieranie przedsięwzięć rolnośrodowiskowych i poprawy dobrostanu zwierząt objętej planem rozwoju obszarów wiejskich
+address: WDU20081901160
+eli: DU/2008/1160
+publisher: DU
+year: 2008
+pos: 1160
+act_type: Rozporządzenie
+status: obowiązujący
+domain: null
+source: pdf
+---
+
+# ROZPORZÑDZENIE RADY MINISTRÓW zdnia 21 paêdziernika 2008 r.
+
+| Pole | Wartość |
+|---|---|
+| Adres publikacyjny | Dz.U. 2008 nr 190 poz. 1160 |
+| ISAP | WDU20081901160 |
+| Typ aktu | Rozporządzenie |
+| Status | obowiązujący |
+| W mocy | tak |
+| Data ogłoszenia | 2008-10-21 |
+| Data wydania | 2008-10-24 |
+| Ostatnia zmiana | 2020-08-12 |
+| Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20081901160) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2008/1160/text.pdf) |
+
+zmieniające rozporządzenie wsprawie szczegółowych warunków itrybu udzielania pomocy finansowej nawspieranie przedsięwzięć rolnośrodowiskowych ipoprawy dobrostanu zwierząt objętej planem rozwoju obszarów wiejskich Na podstawie art. 3 ust. 2 pkt 1 ustawy z dnia 3) po § 13 dodaje się § 13a i13b wbrzmieniu: 28 listopada 2003 r. o wspieraniu rozwoju obszarów Ń§ 13a. 1. W przypadku śmierci producenta rolwiejskich ze środków pochodzących zSekcji Gwaran- nego, która nastąpiła w okresie od cji Europejskiego Funduszu Orientacji iGwarancji Rol- dnia złożenia wniosku o przyznanie nej (Dz. U. Nr 229, poz. 2273, z póên. zm. ) zarządza pierwszej płatności rolnośrodowiskosię, co następuje: wej do dnia wydania decyzji admini§ 1. W rozporządzeniu Rady Ministrów z dnia stracyjnej w sprawie przyznania tej 20 lipca 2004 r. w sprawie szczegółowych warunków płatności, jego spadkobierca może i trybu udzielania pomocy finansowej na wspieranie wstąpić do toczącego się postępowaprzedsięwzięć rolnośrodowiskowych i poprawy do- nia w sprawie przyznania tej płatności brostanu zwierząt objętej planem rozwoju obszarów na miejsce zmarłego producenta rolwiejskich (Dz. U. Nr 174, poz. 1809, z póên. zm. ) nego, jeżeli objął w posiadanie użytki wprowadza się następujące zmiany: rolne lub stado zwierząt ras lokalnych
+1) w§ 2: objęte zobowiązaniem, o którym moa) wust. 1pkt 3otrzymuje brzmienie: wa w § 2 ust. 1.
+Ń3) prowadzenia rejestru działań realizowanych 2. Wniosek o wstąpienie do toczącego się w ramach programu rolnośrodowiskowego postępowania w sprawie przyznania (rejestru działalności rolnośrodowiskowej), pierwszej płatności rolnośrodowiskozawierającego wykaz wypasów zwierząt wej na miejsce zmarłego producenta oraz działań agrotechnicznych, wtym zasto- rolnego składa się w terminie 2 miesięsowania nawozów i wykonania zabiegów cy od dnia jego śmierci.
+przy użyciu środków ochrony roślin, z tym że rejestr ten w odniesieniu do zastosowa- 3. Spadkobierca producenta rolnego ponia nawozów prowadzi się dla całego daje we wniosku, o którym mowa gospodarstwa rolnego; rejestr działalności w ust. 2, swój numer identyfikacyjny, rolnośrodowiskowej prowadzi się na formu- o którym mowa w przepisach o krajolarzu udostępnionym przez Agencję Re- wym systemie ewidencji producentów, strukturyzacji iModernizacji Rolnictwa, zwa- ewidencji gospodarstw rolnych oraz ną dalej ŃAgencją”;”, ewidencji wniosków o przyznanie płatb) ust. 3otrzymuje brzmienie: ności, albo dołącza do tego wniosku koŃ3. Wymagania wzakresie prowadzenia działal- pię wniosku o przyznanie takiego nuności rolniczej zgodnie z zasadami zwykłej meru.
+dobrej praktyki rolniczej, o której mowa 4. Do wniosku, o którym mowa w ust. 2, w art. 23 rozporządzenia 1257/1999/WE, spadkobierca producenta rolnego dołąokreśla załącznik nr 1a do rozporządzenia.”; cza:
+2) w§ 5ust. 4i5otrzymują brzmienie: 1) prawomocne postanowienie sądu Ń4. W przypadku zwiększenia powierzchni użyt- o stwierdzeniu nabycia spadku lub ków rolnych, na których jest realizowany pro- wypis zarejestrowanego aktu pogram rolnośrodowiskowy wzakresie pakietów świadczenia dziedziczenia;
+innych niż wymieniony w § 1 ust. 2 pkt 5, 2) zaświadczenie, że stado zwierząt ras w trzecim roku i dalszych latach realizacji pro- lokalnych jest objęte programem gramu rolnośrodowiskowego, opracowuje się ochrony zasobów genetycznych, wynowy plan działalności rolnośrodowiskowej. dane przez podmiot upoważniony do
+5. Zwiększenia, o którym mowa w ust. 4, można realizacji lub koordynacji działań dokonać nie póêniej niż w dniu 15 marca w zakresie ochrony zasobów gene2007r. Do terminu realizacji nowego planu tycznych — wprzypadku pakietu wydziałalności rolnośrodowiskowej przepis § 13 mienionego w§ 1ust. 2pkt 7.
+ust. 2stosuje się odpowiednio.”;
+——————— 5. Jeżeli nie zostało zakończone postępowanie sądowe o stwierdzenie nabycia spadku, do wniosku, o którym mowa w ust. 2, spadkobierca producenta rolnego dołącza:
+1) zaświadczenie sądu o zarejestrowaniu wniosku o stwierdzenie nabycia spadku albo
+2) kopię wniosku o stwierdzenie naby- 4) środki finansowe z tytułu płatności cia spadku: rolnośrodowiskowej nie zostały
+a) potwierdzoną za zgodność zorygi- wcałości wypłacone spadkodawcy.
+nałem przez sąd albo 2. W przypadku, o którym mowa w ust. 1,
+b) potwierdzoną za zgodność zorygi- do trybu przyznawania płatności rolnonałem przez notariusza albo upo- środowiskowej spadkobiercy producenważnionego pracownika Agencji, ta rolnego stosuje się odpowiednio wraz z potwierdzeniem nadania przepisy § 13a ust. 2—9.”;
+tego wniosku wpolskiej placówce 4) § 15 otrzymuje brzmienie: pocztowej operatora publicznego albo kopią tego potwierdzenia po- Ń§ 15. 1. Jeżeli zostanie stwierdzone, że zasady świadczoną za zgodność z orygi- zwykłej dobrej praktyki rolniczej nie są nałem przez notariusza albo upo- przestrzegane, płatność rolnośrodowiważnionego pracownika Agencji. skowa podlega wdanym roku zmniejszeniu o1,5 % za każde uchybienie.
+6. W przypadku, o którym mowa w ust. 5, spadkobierca producenta rolnego skła- 2. Jeżeli w jednym z kolejnych lat ponowda prawomocne postanowienie sądu nie zostanie stwierdzone nieprzestrzegaostwierdzeniu nabycia spadku wtermi- nie zasad zwykłej dobrej praktyki rolninie 14 dni od dnia uprawomocnienia się czej, płatność rolnośrodowiskowa podletego postanowienia. ga wdanym roku:
+7. Jeżeli z dokumentów, o których mowa 1) zmniejszeniu o 7 % za każde uchybiew ust. 4 pkt 1 i ust. 5, wynika, że jest nie, inne niż stwierdzone poprzednio;
+więcej niż jeden spadkobierca produ- 2) zawieszeniu — w przypadku uchybiecenta rolnego, spadkobierca wstępują- nia, które zostało stwierdzone pocy do postępowania wsprawie przyzna- przednio.
+nia pierwszej płatności rolnośrodowiskowej dołącza do wniosku, o którym 3. Płatność rolnośrodowiskowa podlega zamowa w ust. 2, oświadczenia pozosta- wieszeniu również w kolejnym roku lub łych spadkobierców, że wyrażają zgodę latach po roku, w którym zmniejszono na wstąpienie tego spadkobiercy na lub zawieszono płatność rolnośrodowimiejsce zmarłego producenta rolnego skową, o których mowa w ust. 2, jeżeli i przyznanie mu płatności rolnośrodo- odpowiednio w tym roku lub latach powiskowej. nownie zostanie stwierdzone nieprzestrzeganie zasad zwykłej dobrej praktyki
+8. Wniosek, októrym mowa wust. 2, spad- rolniczej.”;
+kobierca producenta rolnego składa do kierownika biura powiatowego Agencji, 5) w§ 16: do którego został złożony wniosek a) w ust. 1 wprowadzenie do wyliczenia otrzymuo przyznanie pierwszej płatności rolno- je brzmienie: środowiskowej przez spadkodawcę.
+9. Decyzję wsprawie przyznania pierwszej ŃJeżeli zostanie stwierdzone uchybienie w repłatności rolnośrodowiskowej spadko- alizacji poszczególnych zadań w ramach pakiebiercy producenta rolnego wydaje się tów, októrych mowa w§ 1ust. 2, płatność rolz zastrzeżeniem dopełnienia przez tego nośrodowiskowa podlega w danym roku spadkobiercę warunku złożenia prawo- zmniejszeniu owysokości określone wzałącznimocnego postanowienia sądu ostwier- ku nr 5 do rozporządzenia, w części przyznanej dzeniu nabycia spadku w terminie producentowi rolnemu do:”, 6miesięcy od dnia, wktórym decyzja ta b) ust. 2otrzymuje brzmienie: stała się ostateczna. Ń2. Jeżeli ponownie zostanie stwierdzone uchy§ 13b. 1. Wprzypadku śmierci producenta rolne- bienie w realizacji poszczególnych zadań go, która nastąpiła po dniu wydania de- w ramach pakietów, o których mowa w § 1 cyzji o przyznaniu pierwszej płatności ust. 2, płatność rolnośrodowiskowa podlerolnośrodowiskowej, jego spadkobier- ga zawieszeniu w danym roku i w roku nacy może być przyznana płatność rolno- stępnym.”;
+środowiskowa, jeżeli:
+6) w § 17 w ust. 1 w pkt 1 po lit. a dodaje się lit. aa
+1) objął w posiadanie użytki rolne lub wbrzmieniu: stado zwierząt ras lokalnych objęte zobowiązaniem, o którym mowa Ńaa) realizuje zadania w ramach wariantu lub paw§2 ust. 1; kietu na innych użytkach rolnych niż użytki, na których zadania te powinny być realizowa2) spełnia warunki przyznania pomocy; ne zgodnie z wymaganiami określonymi
+3) zostaną przez niego przejęte zobo- wczęści II załącznika nr 1do rozporządzenia, wiązania związane zprzyznaną spad- przy czym wstrzymaniu i zwrotowi podlega kodawcy płatnością rolnośrodowi- ta część płatności, która została przyznana do skową; działek rolnych znajdujących się na tych innych użytkach rolnych,”;
+7) po załączniku nr 1do rozporządzenia dodaje się za- 8) w załączniku nr 5 do rozporządzenia kolumny łącznik nr 1a do rozporządzenia w brzmieniu okre- dotyczące pakietu S01 i S02 otrzymują brzmieślonym wzałączniku do niniejszego rozporządzenia; nie: S01 Brak bilansu azotu inieprzestrzeganie zmianowania roślin uprawnych 40 % Przekraczanie limitów nawożenia określonych w planie nawożenia więcej niż 40 % o10 % Zmniejszenie powierzchni ostoi lub powierzchni trwałych użytków zielonych 20 % Udział zbóż w strukturze zasiewów wyższy niż 66 % powierzchni gruntów 10 % ornych Przekroczenie limitu obsady bydła, koni, owiec ikóz więcej niż o10 % 10 % S02 Brak: 100 %
+1) certyfikatu zgodności wymaganego przepisami o rolnictwie ekologicznym albo
+2) dokumentu poświadczającego, że gospodarstwo rolne znajduje się wokresie przestawiania na produkcję rolniczą metodami ekologicznymi, albo
+3) dokumentu poświadczającego, że gospodarstwo rolne jest objęte planem kontroli Zmniejszenie powierzchni ostoi poniżej 3 % ich powierzchni 20 % Nieprowadzenie produkcji rolnej zgodnie z zasadami określonymi w przepi- 100 % sach o rolnictwie ekologicznym, skutkujące nieodpowiednim stanem uprawy, w szczególności zachwaszczeniem lub porażeniem roślin uprawnych przez szkodniki lub choroby
+§ 2. Rozporządzenie wchodzi wżycie zdniem ogłoszenia.
+Prezes Rady Ministrów: wz.G. Schetyna WYMAGANIA PROWADZENIA DZIAĘALNOÂCI ROLNICZEJ ZGODNIE ZZASADAMI ZWYKĘEJ DOBREJ PRAKTYKI ROLNICZEJ Wymagania wzakresie stosowania nawozów iich przechowywania Wgospodarstwie rolnym można stosować tylko nawozy naturalne oraz nawozy dopuszczone do obrotu.
+Dawka nawozu naturalnego zastosowana wciągu roku nie może zawierać więcej niż 170kg azotu (N) wczystym składniku na 1 ha użytków rolnych.
+Nawozy naturalne, inne niż gnojówka i gnojowica, powinny być przechowywane przez podmioty, o których mowa w art. 18 ust. 1 ustawy z dnia 10 lipca 2007 r. o nawozach i nawożeniu (Dz. U. Nr 147, poz. 1033), na nieprzepuszczalnych płytach, zabezpieczonych w taki sposób, aby wycieki nie przedostawały się do gruntu — od dnia 1stycznia 2009 r.
+Gnojówka i gnojowica powinna być przechowywana przez podmioty, o których mowa w art. 18 ust. 1 ustawy zdnia 10 lipca 2007 r. onawozach inawożeniu, wszczelnych, zamkniętych zbiornikach — do dnia 31 grudnia 2010 r.
+Gnojówka ignojowica powinna być przechowywana od dnia 1stycznia 2011 r. wszczelnych zbiornikach opojemności umożliwiającej gromadzenie co najmniej 4-miesięcznej produkcji tego nawozu, awprzypadku obszarów szczególnie narażonych wrozumieniu przepisów wsprawie szczegółowych wymagań, jakim powinny odpowiadać programy działań mających na celu ograniczenie odpływu azotu ze êródeł rolniczych, gnojówka ignojowica powinna być przechowywana wszczelnych zbiornikach opojemności umożliwiającej przechowywanie tych nawozów przez okres co najmniej 6 miesięcy. Zbiorniki te powinny być zbiornikami zamkniętymi w rozumieniu przepisów dotyczących warunków technicznych, jakim powinny odpowiadać budowle rolnicze iich usytuowanie.
+Nawozy mineralne, organiczne iorganiczno-mineralne wpostaci stałej przechowuje się wopakowaniach jednostkowych, zgodnie zinstrukcją ich stosowania iprzechowywania.
+Nawozy dostarczane luzem powinny być przechowywane w magazynach lub pod zadaszeniem w sposób uniemożliwiający ich rozsypanie się, pylenie izamoknięcie, przy czym: — dopuszcza się składowanie tych nawozów wpryzmach formowanych na utwardzonym inieprzepuszczalnym podłożu pod przykryciem zmateriału wodoszczelnego; pryzma nie może być zakładana na spadkach terenu oraz wstrefach ochrony pośredniej istrefach wrażliwych wód, — nie dopuszcza się składowania w pryzmach saletry amonowej i innych nawozów zawierających azotan amonowy wilości, która odpowiada zawartości azotu całkowitego powyżej 28 %.
+Nawozy naturalne i organiczne w postaci stałej oraz płynnej mogą być stosowane tylko w okresie od dnia 1marca do dnia 30 listopada, zwyjątkiem nawozów stosowanych na uprawy pod osłonami.
+Nawozy naturalne iorganiczne stosowane na gruntach ornych powinny być przykryte lub wymieszane zglebą nie póêniej niż następnego dnia po wywiezieniu.
+Na glebach zalanych wodą, przykrytych śniegiem lub zamarzniętych do głębokości 30cm oraz podczas opadów deszczu nie stosuje się nawozów.
+Nie stosuje się nawozów naturalnych wpostaci płynnej: — oraz azotowych na glebach bez okrywy roślinnej położonych na stokach onachyleniu większym niż 10 %, — podczas wegetacji roślin przeznaczonych do bezpośredniego spożycia przez ludzi.
+Nawozy naturalne mogą być stosowane wodległości większej niż 20mod strefy ochronnej êródeł wody, ujęć wody, brzegu zbiorników oraz cieków wodnych, kąpielisk zlokalizowanych na wodach powierzchniowych oraz obszarów morskiego pasa nadbrzeżnego.
+Wymagania wzakresie rolniczego wykorzystania ścieków na terenie gospodarstwa rolnego Wykorzystywanie ścieków wiąże się z obowiązkiem posiadania planu nawożenia uwzględniającego ilość składników odżywczych znajdujących się wdawkach ścieków przeznaczonych do zastosowania wrolnictwie.
+Âcieki przeznaczone do wykorzystania w rolnictwie muszą być wstępnie oczyszczone, spełniać normy sanitarne i nie mogą zawierać zanieczyszczeń w ilościach przekraczających wartości określone w przepisach wsprawie warunków, jakie należy spełnić przy wprowadzaniu ścieków do wód lub ziemi oraz wsprawie substancji szczególnie szkodliwych dla środowiska wodnego.
+Âcieki wykorzystywane do celów rolniczych mogą pochodzić wyłącznie od zakładów posiadających pozwolenie wodnoprawne na ich rolnicze wykorzystanie.
+Stosowanie ścieków jest zabronione na gruntach wykorzystywanych do uprawy roślin przeznaczonych do bezpośredniego spożycia przez ludzi izwierzęta.
+Wymagania wzakresie rolniczego wykorzystania komunalnych osadów ściekowych Wykorzystywanie osadów ściekowych wiąże się z obowiązkiem posiadania planu nawożenia uwzględniającego ilość składników odżywczych (biogenów) znajdujących się wdawkach osadów ściekowych przeznaczonych do zastosowania w rolnictwie, jak również wyniki analizy gleby wykonane bezpośrednio przed stosowaniem osadu ściekowego.
+Komunalne osady ściekowe mogą być stosowane na gruntach, których odczyn jest nie mniejszy niż pH 5,6, a zawartość w osadzie metali ciężkich nie powinna przekraczać ilości określonych w przepisach wsprawie komunalnych osadów ściekowych.
+Stosowanie osadów ściekowych jest zabronione na gruntach, na których uprawia się rośliny przeznaczone do bezpośredniego spożycia przez ludzi.
+Wymagania wzakresie stosowania iprzechowywania środków ochrony roślin Można stosować wyłącznie środki ochrony roślin oraz materiał siewny, zawierający środki ochrony roślin dopuszczone do obrotu zgodnie zprzepisami oochronie roślin lub orolnictwie ekologicznym.
+Można stosować wyłącznie środki ochrony roślin dopuszczone do obrotu oraz zgodnie z etykietą-instrukcją stosowania, ściśle zpodanymi wniej zaleceniami, oraz wtaki sposób, aby nie dopuścić do zagrożenia zdrowia człowieka, zwierząt iśrodowiska.
+Prowadzenie ewidencji zabiegów wykonywanych przy użyciu środków ochrony roślin.
+Zabiegi chemicznej ochrony roślin powinny być wykonywane sprzętem sprawnym technicznie, przez osoby posiadające aktualne zaświadczenie o ukończeniu szkolenia w tym zakresie (w przypadku środków ochrony roślin zaliczonych do bardzo toksycznych itoksycznych) lub sprzętem ręcznym.
+Ârodki ochrony roślin na terenie otwartym należy stosować, jeżeli prędkość wiatru nie przekracza 3 m/s i miejsce stosowania środka ochrony roślin jest oddalone co najmniej 5 m od dróg publicznych i co najmniej 20 m od budynków mieszkalnych i zabudowań inwentarskich, pasiek, upraw zielarskich, ogrodów działkowych, rezerwatów przyrody, wód powierzchniowych oraz od granicy wewnętrznego terenu ochrony strefy pośredniej êródeł iujęć wód.
+Wodległości mniejszej niż 20mod budynków mieszkalnych izabudowań inwentarskich, pasiek, upraw zielarskich, ogrodów działkowych, rezerwatów przyrody, wód powierzchniowych oraz od granicy wewnętrznego terenu ochrony strefy pośredniej êródeł i ujęć wód nie zakłada się upraw wymagających intensywnego stosowania środków ochrony roślin.
+Przestrzeganie okresów karencji iprewencji dla ludzi, pszczół izwierząt podczas stosowania środków ochrony roślin.
+Wymagania wzakresie gospodarki na użytkach zielonych Przestrzeganie zakazu wypalania roślinności na łąkach, pastwiskach, nieużytkach, rowach, pasach przydrożnych, szlakach kolejowych lub wstrefie trzcinowisk iszuwarów.
+Na pastwiskach nie stosuje się nawozów organicznych, organiczno-mineralnych oraz środków poprawiających właściwości gleby istymulatorów wzrostu wytworzonych zproduktów ubocznych pochodzenia zwierzęcego, innych niż obornik.
+Gospodarowanie na użytkach zielonych nie powinno powodować zanieczyszczenia wód związkami azotu oraz trwałego uszkodzenia darni przez nadmierny wypas.
+Wymagania wzakresie utrzymywania czystości iporządku wgospodarstwie rolnym Utrzymanie czystości iporządku na terenie gospodarstwa rolnego oraz posiadanie urządzenia do gromadzenia odpadów komunalnych wytworzonych na terenie gospodarstwa rolnego.
+Wymagania wzakresie ochrony siedlisk przyrodniczych Przestrzeganie wymogów obowiązujących na obszarach objętych ochroną prawną zgodnie z przepisami oochronie przyrody.
+Wymagania wzakresie ochrony gleb Utrzymywanie w stanie sprawności technicznej urządzeń przeciwerozyjnych oraz urządzeń melioracji szczegółowych, jeżeli na gruntach znajdują się te urządzenia.
+Przestrzeganie zakazu wypalania łąk, miedz, ściernisk isłomy.
+Wymagania wzakresie gospodarki wodnej Âcieki bytowe nie mogą być odprowadzane bezpośrednio do wód powierzchniowych lub do ziemi.
+

@@ -787,5 +787,77 @@
       "with_gaps": 489,
       "unexplained_gaps": 11015
     }
+  },
+  {
+    "date": "2026-12-20",
+    "published": 30825,
+    "rejected": 2002,
+    "total_body_chars": 742374843,
+    "total_articles": 221276,
+    "sources": {
+      "pdf": 30629,
+      "eli-html": 183,
+      "unknown": 13
+    },
+    "act_types": {
+      "Rozporządzenie": 20235,
+      "Ustawa": 4875,
+      "Obwieszczenie": 2849,
+      "Orzeczenie": 1338,
+      "Umowa międzynarodowa": 861,
+      "Konwencja": 321,
+      "Protokół": 118,
+      "Porozumienie": 67,
+      "Traktat": 42,
+      "Dekret": 32,
+      "Uchwała": 27,
+      "Układ": 18,
+      "unknown": 13,
+      "Postanowienie": 9,
+      "Zarządzenie": 4,
+      "Statut": 4,
+      "Oświadczenie rządowe": 4,
+      "Decyzja": 3,
+      "Deklaracja": 2,
+      "Rezolucja": 1,
+      "Akt": 1,
+      "Oświadczenie": 1
+    },
+    "statuses": {
+      "obowiązujący": 17130,
+      "akt objęty tekstem jednolitym": 5902,
+      "nieobowiązujący - uchylona podstawa prawna": 5154,
+      "akt posiada tekst jednolity": 2543,
+      "wygaśnięcie aktu": 66,
+      "unknown": 13,
+      "akt jednorazowy": 10,
+      "uznany za uchylony": 4,
+      "bez statusu": 2,
+      "nieobowiązujący - przyczyna nieustalona": 1
+    },
+    "domains": {
+      "inne": 29900,
+      "prawo-podatkowe": 217,
+      "prawo-karne": 167,
+      "prawo-cywilne": 142,
+      "prawo-administracyjne": 69,
+      "prawo-ochrony-srodowiska": 68,
+      "prawo-pracy": 61,
+      "prawo-budowlane": 47,
+      "prawo-energetyczne": 36,
+      "prawo-bankowe": 30,
+      "prawo-handlowe": 27,
+      "prawo-zamowien": 19,
+      "prawo-upadlosciowe": 15,
+      "prawo-ochrony-danych": 8,
+      "prawo-morskie": 7,
+      "prawo-konstytucyjne": 6,
+      "prawo-telekomunikacyjne": 6
+    },
+    "consolidated_article_coverage": {
+      "checked": 699,
+      "with_gaps": 491,
+      "unexplained_gaps": 18384
+    }
   }
 ]

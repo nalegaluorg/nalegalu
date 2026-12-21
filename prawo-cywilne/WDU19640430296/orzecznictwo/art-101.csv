@@ -31,7 +31,13 @@ saos_id|date|court|case_number|type|score|saos_url
 545507|2025-11-06|SO|III AUa 1321/25|Wyrok|56|https://www.saos.org.pl/judgments/545507
 543460|2025-11-04|SO|III AUa 1412/25|Wyrok|56|https://www.saos.org.pl/judgments/543460
 538679|2025-11-04|SO|I ACa 643/24|Wyrok|56|https://www.saos.org.pl/judgments/538679
+552143|2025-02-27|SO|I ACa 1396/24|Wyrok|56|https://www.saos.org.pl/judgments/552143
 544594|2025-02-12|SO|III AUa 1012/24|Wyrok|56|https://www.saos.org.pl/judgments/544594
+555819|2025-02-05|SO|I ACa 1936/23|Wyrok|56|https://www.saos.org.pl/judgments/555819
+550082|2025-01-29|SO|III AUa 1112/23|Wyrok|56|https://www.saos.org.pl/judgments/550082
+552174|2025-01-23|SO|I AGa 145/23|Wyrok|56|https://www.saos.org.pl/judgments/552174
+550226|2025-01-15|SO|I ACa 1301/24|Wyrok|56|https://www.saos.org.pl/judgments/550226
+550241|2024-12-17|SO|I ACa 603/24|Wyrok|56|https://www.saos.org.pl/judgments/550241
 531507|2024-11-28|SO|I ACa 721/24|Wyrok|56|https://www.saos.org.pl/judgments/531507
 531506|2024-11-21|SO|I ACa 695/24|Wyrok|56|https://www.saos.org.pl/judgments/531506
 532716|2024-11-07|SO|I AGa 77/24|Wyrok|56|https://www.saos.org.pl/judgments/532716
@@ -334,6 +340,7 @@ saos_id|date|court|case_number|type|score|saos_url
 846|2012-08-24|SO|I ACz 505/12|Postanowienie|47|https://www.saos.org.pl/judgments/846
 2144|2012-02-29|SO|I ACz 330/12|Postanowienie|47|https://www.saos.org.pl/judgments/2144
 161327|2014-06-06|KIO|KIO 1040/14|Wyrok|44|https://www.saos.org.pl/judgments/161327
+553941|2025-03-11|SO|III AUa 1320/23|Uzasadnienie|42|https://www.saos.org.pl/judgments/553941
 541540|2025-12-15|SO|XIV C 359/24|Wyrok|40|https://www.saos.org.pl/judgments/541540
 543203|2025-11-26|SO|V GC 480/25|Wyrok|40|https://www.saos.org.pl/judgments/543203
 536804|2025-07-18|SO|I C 7279/24|Wyrok|40|https://www.saos.org.pl/judgments/536804
@@ -502,8 +509,11 @@ saos_id|date|court|case_number|type|score|saos_url
 49719|2013-04-23|SO|VII C 1281/12|Wyrok|40|https://www.saos.org.pl/judgments/49719
 140562|2013-02-28|SO|I C 1886/12|Wyrok|40|https://www.saos.org.pl/judgments/140562
 255380|2012-12-14|SO|II C 162/11|Wyrok|40|https://www.saos.org.pl/judgments/255380
+554920|2026-09-24|SO|II Ca 2061/26|Postanowienie|31|https://www.saos.org.pl/judgments/554920
+554761|2025-08-26|SO|V C 1954/25|Postanowienie|31|https://www.saos.org.pl/judgments/554761
 544536|2025-08-26|SO|V C 2135/25|Postanowienie|31|https://www.saos.org.pl/judgments/544536
 542221|2025-08-26|SO|V C 2130/25|Postanowienie|31|https://www.saos.org.pl/judgments/542221
+554760|2025-05-21|SO|V C 1552/25|Postanowienie|31|https://www.saos.org.pl/judgments/554760
 498622|2024-04-22|SO|I C 5507/23|Postanowienie|31|https://www.saos.org.pl/judgments/498622
 446602|2021-08-13|SO|II Ca 22/21|Postanowienie|31|https://www.saos.org.pl/judgments/446602
 414326|2020-01-13|SO|II Cz 3380/19|Postanowienie|31|https://www.saos.org.pl/judgments/414326
@@ -526,6 +536,12 @@ saos_id|date|court|case_number|type|score|saos_url
 33269|2014-01-31|SO|XI 1Cz 24/14|Postanowienie|31|https://www.saos.org.pl/judgments/33269
 28359|2013-11-29|SO|VI Gz 315/13|Postanowienie|31|https://www.saos.org.pl/judgments/28359
 137688|2013-02-28|SO|I Cz 75/13|Postanowienie|31|https://www.saos.org.pl/judgments/137688
+554472|2026-09-30|SO|II C 932/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/554472
+551058|2026-08-07|SO|I C 557/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/551058
+553352|2026-07-07|SO|III Ca 2415/24|Uzasadnienie|27|https://www.saos.org.pl/judgments/553352
+553714|2026-06-26|SO|III Ca 2045/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/553714
+548597|2026-02-03|SO|VIII U 2258/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/548597
+548560|2025-10-20|SO|VIII U 1180/24|Uzasadnienie|27|https://www.saos.org.pl/judgments/548560
 533872|2025-07-15|SO|II C 2719/24|Uzasadnienie|27|https://www.saos.org.pl/judgments/533872
 531588|2025-06-23|SO|II C 2189/24|Uzasadnienie|27|https://www.saos.org.pl/judgments/531588
 529548|2025-06-16|SO|VIII Pa 84/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/529548

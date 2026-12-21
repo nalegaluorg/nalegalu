@@ -2,10 +2,10 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 31 maja 1996 r. o osobach deportowanych do pracy przymusowej oraz osadzonych w obozach pracy przez III Rzeszę i Związek Socjalistycznych Republik Radzieckich*
 
-Łącznie: **54** orzeczeń
+Łącznie: **55** orzeczeń
 (pominięto 3 orzeczeń sądów rejonowych)
 
-## art. 1 (7)
+## art. 1 (8)
 
 - 2009-12-16 | TK | [K 49/07](https://www.saos.org.pl/judgments/108989) | Wyrok ★
 - 2003-06-17 | TK | [P 24/02](https://www.saos.org.pl/judgments/106368) | Wyrok ★
@@ -13,6 +13,7 @@ Orzeczenia powołujące: *Ustawa z dnia 31 maja 1996 r. o osobach deportowanych 
 - 1999-03-09 | TK | [SK 10/98](https://www.saos.org.pl/judgments/105301) | Postanowienie ★
 - 1998-06-30 | TK | [Ts 71/98](https://www.saos.org.pl/judgments/205872) | Postanowienie ★
 - 2000-01-13 | SN | [III RN 112/99](https://www.saos.org.pl/judgments/79477) | Wyrok ★
+- 2026-06-24 | SO | [VIII U 3211/25](https://www.saos.org.pl/judgments/550831) | Uzasadnienie
 - 2016-11-23 | SO | [III Ca 1260/16](https://www.saos.org.pl/judgments/257475) | Uzasadnienie
 
 ## art. 2 (42)
@@ -70,7 +71,7 @@ Orzeczenia powołujące: *Ustawa z dnia 31 maja 1996 r. o osobach deportowanych 
 - 2013-04-19 | SO | [III AUa 208/13](https://www.saos.org.pl/judgments/11110) | Wyrok
 - 2016-11-23 | SO | [III Ca 1260/16](https://www.saos.org.pl/judgments/257475) | Uzasadnienie
 
-## art. 4 (35)
+## art. 4 (36)
 
 - 2009-12-16 | TK | [K 49/07](https://www.saos.org.pl/judgments/108989) | Wyrok ★
 - 2003-06-17 | TK | [P 24/02](https://www.saos.org.pl/judgments/106368) | Wyrok ★
@@ -107,6 +108,7 @@ Orzeczenia powołujące: *Ustawa z dnia 31 maja 1996 r. o osobach deportowanych 
 - 2001-01-30 | TK | [Ts 117/00](https://www.saos.org.pl/judgments/105807) | Postanowienie ★
 - 2000-01-13 | SN | [III RN 112/99](https://www.saos.org.pl/judgments/79477) | Wyrok ★
 - 1999-03-25 | SN | [III RN 158/98](https://www.saos.org.pl/judgments/78933) | Wyrok ★
+- 2026-06-24 | SO | [VIII U 3211/25](https://www.saos.org.pl/judgments/550831) | Uzasadnienie
 
 ## art. 5 (1)
 

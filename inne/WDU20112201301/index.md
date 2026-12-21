@@ -1,0 +1,44 @@
+---
+title: Rozporządzenie Rady Ministrów z dnia 28 września 2011 r. zmieniające rozporządzenie w sprawie starachowickiej specjalnej strefy ekonomicznej
+address: WDU20112201301
+eli: DU/2011/1301
+publisher: DU
+year: 2011
+pos: 1301
+act_type: Rozporządzenie
+status: akt objęty tekstem jednolitym
+domain: null
+source: pdf
+---
+
+# Rozporządzenie Rady Ministrów z dnia 28 września 2011 r. zmieniające rozporządzenie w sprawie starachowickiej specjalnej strefy ekonomicznej
+
+| Pole | Wartość |
+|---|---|
+| Adres publikacyjny | Dz.U. 2011 nr 220 poz. 1301 |
+| ISAP | WDU20112201301 |
+| Typ aktu | Rozporządzenie |
+| Status | akt objęty tekstem jednolitym |
+| W mocy | tak |
+| Data ogłoszenia | 2011-09-28 |
+| Data wydania | 2011-10-14 |
+| Ostatnia zmiana | 2026-11-24 |
+| Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20112201301) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2011/1301/text.pdf) |
+
+.
+zmieniające rozporządzenie w sprawie starachowickiej specjalnej strefy ekonomicznej v Na podstawie art. 4 ust. 1 i art. 5a ust. 1 ustawy przez pkt nr: 1047, 1036, 1025, 1011, 992, 971, z dnia 20 października 1994 r. o specjalnych strefach 958 i 949 do pkt nr 940, gdzie załamuje się na ekonomicznych (Dz. U. z 2007 r. Nr 42, poz. 274, wschód, i biegnie południową granicą działki z 2008 r. Nr 118, poz. 746 oraz z 2009 r. Nr 18, poz. 97) 5764 przez pkt nr 1155 do pkt nr 1154. Tu załazarządza się, co następuje: muje o się w kierunku południowym i biegnie wzdłuż zachodniej granicy działki 5765 do pkt
+§ 1. W rozporządzeniu Rady Ministrów z dnia nr 929. Stąd biegnie na zachód wzdłuż północ15 grudnia 2008 r. w sprawie starachowickiej specjal- nych granic działek: 5765 i 1454/6 przez pkt nej strefy ekonomicznej (Dz. U. Nr 232, poz. 1558, nr 1156 do pkt nr 928. Tu skręca na południe z 2009 r. Nr 51, poz. 405 oraz z 2010 r. Nr 6, poz. 34 i biegnie zachodnimi granicami działek: 1454/6 i Nr 254, poz. 1703) wprowadza się następujące zmia- g i 1455/6 przez pkt nr 916 do pkt nr 902. Stąd ny: biegnie w kierunku wschodnim południowymi granicami działek: 1455/6 i 5765 przez pkt
+1) w § 1 ust. 2 otrzymuje brzmienie: nr 1158 do pkt nr 903. Tu załamuje się na połu„2. Strefa obejmuje grunty o powierzchni dnie i biegnie wzdłuż zachodniej granicy działki 612,9051 ha, położone na terenach miast: . Kiel- 5765 przez pkt nr: 882, 874, 868, 852 do pkt ce, Ostrowiec Świętokrzyski, Puławy, Skarży- nr 851. Stąd biegnie na zachód północnymi grasko-Kamienna, Starachowice oraz gmin: Iłża, nicami działek: 5765 i 1463/8 przez pkt nr 1162 l do pkt nr 850. Tu złamuje się na południe i zaKońskie, Mniszków, Morawica, Piekoszów, Sędziszów, Stąporków, Suchedniów, Szydłowiec chodnią granicą działki nr 1463/8 dochodzi do i Tułowice.”; c pkt nr 845, gdzie załamuje się w kierunku wschodnim, i biegnie południowymi granicami
+2) w załączniku do rozporządzenia Szczegółowy opis działek: 1463/8, 5765 i 5766 przez pkt nr: 1163, granic i terenu Specjalnej Strefy Ekonomicznej 846, 1184, 842, 834 i 838 do pkt nr 839. Stąd „Starachowice”: biegnie w kierunku północno-zachodnim i przez r pkt nr: 848 i 878 dochodzi do pkt nr 884, w któa) w Podstrefie Końskie dodaje się opis granic i te- rym skręca na wschód, i dochodzi do pkt nr 890.
+renu Kompleksu 5 w brzmieniu: Tu załamuje się na południe i dochodzi do pkt „Kompleks 5 . nr 819, w którym skręca na południowy wschód, i biegnie przez pkt nr: 809, 803, 780 i 763 do pkt Obręb ewidencyjny 45 Trzemoszna, gmina Koń- nr 740. Stąd biegnie na północ wzdłuż wschodskie w niej granicy działki 5766 przez pkt nr: 821, 897 Granica biegnie po punktach ewidencyjnych i 998 do pkt nr 1006. Tu załamuje się w kierunku działki 398/2 od pkt nr 233, wspólnego dla dzia- zachodnim i biegnie północną granicą działki łek: 398/2, 338 (droga) i 632 (rów), w kierunku 5766 przez pkt nr: 1007 i 1010 do pkt nr 1127.
+północno-zachodnim wzdłuż rowu przez pkt nr: Stąd biegnie na północ wschodnią granicą 234, 235, 236, 237, 238, 115, 118, 119, 120, 121, działki 1398/6 przez pkt nr 1128 do pkt nr 1129.
+124, p332 do pkt nr 126. W pkt nr 126 załamuje Tu skręca na zachód i biegnie południową graw się w kierunku północnym i biegnie przez pkt nr: nicą działki 1398/6 przez pkt nr 1130 do pkt 128, p331 do pkt nr 159. Tu załamuje się na nr 1131. Stąd biegnie na południe zachodnią wschód i biegnie przez pkt nr 164 do pkt nr 165. granicą działki 1398/6 do pkt nr 1132. Tu załaStąd biegnie na południe przez pkt nr 168 do pkt muje się w kierunku północno-zachodnim nr 171. Tu skręca na wschód i dochodzi do pkt i biegnie wzdłuż północnych granic działek: nr 231, w którym skręca na południe, i przez pkt 5766 i 5765 przez pkt nr: 1018, 1016, 1183 i 1064 nr p120 dochodzi do pkt nr 233, od którego roz- do pkt nr 1066, od którego rozpoczęto opis.
+w poczęto opis.”, Obszar 2
+b) w Podstrefie Szydłowiec opis granic i terenu Granica biegnie od pkt nr 6, położonego w półKompleksu 1 otrzymuje brzmienie: nocno-zachodnim narożniku działki 1398/1, „Kompleks 1 wspólnego dla działek: 1242, 1398/7 i 1398/1, w kierunku południowym wzdłuż zachodniej Obszar 1 granicy działki 1398/1 do pkt nr 1107. Tu załaGranica biegnie od pkt nr 1066, wspólnego dla muje się w kierunku wschodnim i biegnie działek: 1398/7, 5765 i 1282/2, w kierunku połu- wzdłuż południowych granic działek: 1398/1 dniowym wzdłuż zachodniej granicy działki i 1398/2 przez pkt nr: 1108, 1109, 1110 i 1106 do 5765 do pkt nr 1055. Tu załamuje się w kierunku pkt nr 1118. Stąd biegnie na południe wzdłuż zachodnim i biegnie przez pkt nr 1145 północną zachodniej granicy działki 1398/4 przez pkt nr: granicą działki 5764 do pkt nr 1057. Stąd biegnie 1126, 1125 i 1124 do pkt nr 1123. Tu skręca na na południe zachodnią granicą działki 5764 wschód i biegnie południową granicą działki l 1398/4 do pkt nr 1122. Stąd biegnie na północ dniowym i biegnie przez pkt nr p5 do pkt wschodnią granicą działki 1398/4 przez pkt nr: nr 61-545. Stąd biegnie na zachód przez pkt nr: 1121 i 1120 do pkt nr 951. Tu załamuje się na 6534 i 61-528 do pkt nr 8. W pkt nr 8 załamuje zachód i biegnie wzdłuż ul. Kolejowej przez pkt się w kierunku północnym i biegnie przez pkt nr: nr: 933, 9, 12, 10, 7, 932, 8 i 11 wzdłuż północ- 7, 6, 5 i 4 do pkt nr 3, od którego rozpoczęto nych granic działek: 1398/4, 1398/2 i 1398/1 do opis. .
+pkt nr 6, od którego rozpoczęto opis.”, Kompleks 2
+c) opis granic i terenu Podstrefy Kielce otrzymuje Obręb ewidencyjny v 0005, miasto Kielce brzmienie: Granica biegnie od pkt nr 44909, wspólnego dla „Podstrefa Kielce działek: 6/287, 6/11 i 6/221, w kierunku wschodKompleks 1 nim przez pkt nr: 44910 i 44911 do pkt nr 604253.
+Tu o załamuje się w kierunku południowym Obręb ewidencyjny 0005, miasto Kielce i biegnie przez pkt nr: 604252, 604251, 604250, Obszar 1 604249, 604248, 604247, 604246, 604245 i 6180 Granica biegnie od pkt nr 690, wspólnego dla do pkt nr 61002. Stąd biegnie w kierunku zadziałek: 6/345, 5/27 i 6/344, w kierunku wschod- chodnim przez pkt nr: 6a, 61003 do pkt nr 9. Tu nim wzdłuż północnej granicy działki 6/345 do skręca na północ i biegnie przez pkt nr: 61004, pkt nr 20. W pkt nr 20 załamuje się w kierunku g 6906, 6907, 6908, p8, 6909, 18, 20, 22, 44902, południowym i biegnie wzdłuż wschodnich gra- 6110, 44903, 6903 do pkt nr 44909, od którego nic działek: 6/345, 6/348, 6/352 przez pkt nr: 19, rozpoczęto opis.
+18, 17, 16, 15 i 14 do pkt nr 13, w którym skręca Kompleks 3 na zachód, i dochodzi do pkt nr 12. Tu załamuje Obręb ewidencyjny Piekoszów, gmina Piekosię na południe i dochodzi do pkt nr 11. . Stąd szów biegnie na zachód wzdłuż południowej granicy działki: 6/352 przez pkt nr: 4490 i 65906 do pkt Granica biegnie po punktach ewidencyjnych nr 500519. Tu skręca na północ i dochodzi l do działki 1578/286 od pkt nr 8960, w kierunku pkt nr 500518, w którym załamuje się na zachód, wschodnim wzdłuż północnej granicy działki i biegnie południową granicą działki c 5/26 przez 1578/286 do pkt nr 8961. W pkt nr 8961 załamuje pkt nr: 5168 i 5167 do pkt nr 102. Tu załamuje się się w kierunku południowym i biegnie przez pkt w kierunku północno-wschodnim i biegnie nr: 9818 i 9819 do pkt nr 8498. W pkt nr 8498 wzdłuż zachodniej granicy działki 5/26 do pkt załamuje się w kierunku zachodnim i biegnie nr 100. Stąd biegnie na wschód do pkt nr 101, wzdłuż południowej granicy działki 1578/286 do w którym załamuje się r na północ, i biegnie pkt nr 8582. W pkt nr 8582 załamuje się w kiewzdłuż zachodniej granicy działki 6/345 przez runku północnym i biegnie przez pkt nr: 8583, pkt nr: 500514, 500513 i 500512 do pkt nr 690, od 8584 i 8585 do pkt nr 8960, od którego rozpoczęktórego rozpoczęto opis. . to opis.”.
+Obszar 2 § 2. Rozporządzenie wchodzi w życie z dniem Granica biegnie w od pkt nr 3, wspólnego dla dzia- 15 października 2011 r.
+łek: 6/347, 6/346 i 6/265, w kierunku wschodnim do pkt nr 6941. Tu załamuje się w kierunku połu- Prezes Rady Ministrów: D. Tusk w w
+

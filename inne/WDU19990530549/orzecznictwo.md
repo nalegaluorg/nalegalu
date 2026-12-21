@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 21 maja 1999 r. o broni i amunicji.*
 
-Łącznie: **167** orzeczeń
-(pominięto 240 orzeczeń sądów rejonowych)
+Łącznie: **171** orzeczeń
+(pominięto 244 orzeczeń sądów rejonowych)
 
 ## art. 2 (2)
 
@@ -56,7 +56,7 @@ Orzeczenia powołujące: *Ustawa z dnia 21 maja 1999 r. o broni i amunicji.*
 
 - 2018-07-16 | SO | [III K 70/14](https://www.saos.org.pl/judgments/367776) | Wyrok
 
-## art. 7 (27)
+## art. 7 (28)
 
 - 2024-04-03 | SO | [II AKa 304/23](https://www.saos.org.pl/judgments/500903) | Wyrok
 - 2021-04-21 | SO | [II AKa 112/18](https://www.saos.org.pl/judgments/449017) | Wyrok
@@ -73,6 +73,7 @@ Orzeczenia powołujące: *Ustawa z dnia 21 maja 1999 r. o broni i amunicji.*
 - 2013-06-05 | SO | [II AKa 107/13](https://www.saos.org.pl/judgments/143374) | Wyrok
 - 2012-09-06 | SO | [II AKa 233/12](https://www.saos.org.pl/judgments/135871) | Wyrok
 - 2023-06-07 | SO | [II AKa 272/21](https://www.saos.org.pl/judgments/489622) | Uzasadnienie
+- 2025-03-04 | SO | [III K 28/24](https://www.saos.org.pl/judgments/555173) | Wyrok
 - 2022-03-03 | SO | [V K 103/20](https://www.saos.org.pl/judgments/483063) | Wyrok
 - 2019-02-14 | SO | [II K 340/18](https://www.saos.org.pl/judgments/372258) | Wyrok
 - 2018-11-19 | SO | [II K 75/17](https://www.saos.org.pl/judgments/366618) | Wyrok
@@ -279,7 +280,7 @@ Orzeczenia powołujące: *Ustawa z dnia 21 maja 1999 r. o broni i amunicji.*
 
 - 2013-10-31 | SO | [VI Ka 386/13](https://www.saos.org.pl/judgments/28821) | Wyrok
 
-## (ogólnie) (84)
+## (ogólnie) (87)
 
 - 2025-04-23 | SO | [II AKa 68/25](https://www.saos.org.pl/judgments/534181) | Wyrok
 - 2024-05-28 | SO | [II AKa 82/24](https://www.saos.org.pl/judgments/520027) | Wyrok
@@ -359,10 +360,13 @@ Orzeczenia powołujące: *Ustawa z dnia 21 maja 1999 r. o broni i amunicji.*
 - 2015-10-13 | SO | [II K 156/14](https://www.saos.org.pl/judgments/406787) | Wyrok
 - 2015-07-23 | SO | [V K 85/14](https://www.saos.org.pl/judgments/226061) | Wyrok
 - 2014-04-11 | SO | [IV Ka 1307/13](https://www.saos.org.pl/judgments/47145) | Wyrok
+- 2026-09-18 | SO | [III K 117/26](https://www.saos.org.pl/judgments/555763) | Zarządzenie
 - 2024-12-20 | SO | [IV K 181/17](https://www.saos.org.pl/judgments/519492) | Uzasadnienie
 - 2024-07-24 | SO | [VI Ka 1179/23](https://www.saos.org.pl/judgments/510960) | Uzasadnienie
+- 2019-04-01 | SO | [VI K 94/18](https://www.saos.org.pl/judgments/549420) | Zarządzenie
 - 2018-02-09 | SO | [IV K 173/16](https://www.saos.org.pl/judgments/326982) | Uzasadnienie
 - 2017-05-17 | SO | [V Ka 98/17](https://www.saos.org.pl/judgments/288188) | Uzasadnienie
 - 2016-05-18 | SO | [IV K 137/15](https://www.saos.org.pl/judgments/225323) | Uzasadnienie
+- 2013-12-23 | SO | [III K 97/12](https://www.saos.org.pl/judgments/556596) | Uzasadnienie
 - 2013-04-02 | SO | [II K 186/08](https://www.saos.org.pl/judgments/282808) | Uzasadnienie
 

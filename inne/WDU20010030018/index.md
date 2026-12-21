@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2000-11-29 |
 | Data wydania | 2001-01-18 |
-| Ostatnia zmiana | 2026-05-15 |
+| Ostatnia zmiana | 2026-11-16 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20010030018) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2001/18/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -158,6 +158,7 @@ source: pdf
 - **50)** urządzenia radiologiczne – źródła promieniowania jonizującego lub urządzenia służące do detekcji promieniowania jonizującego, wykorzystywane do celów leczniczych lub diagnostycznych; 50 ) uszczerbek na zdrowiu – możliwe do klinicznego zaobserwowania u osób lub ich potomstwa szkodliwe skutki, które pojawiają się natychmiast albo z opóźnieniem; w przypadku skutków pojawiających się z opóźnieniem zakłada się prawdopodobieństwo, a nie pewność ich wystąpienia;
 - **50a)** warunki awaryjne – odchylenia od normalnej eksploatacji obiektu jądrowego poważniejsze niż przewidywane zdarzenia eksploatacyjne;
 - **50b)** warunki projektowe – warunki występujące przy normalnej eksploatacji obiektu jądrowego, przewidywanych zdarzeniach eksploatacyjnych i podczas awarii projektowych, uwzględnione w projekcie obiektu jądrowego, zgodnie z ustalonymi kryteriami projektowania i przy zachowawczym podejściu;
+- **50c)** wstępne roboty budowlane przy obiekcie energetyki jądrowej – wstępne roboty budowlane przy obiekcie energetyki jądrowej, o których mowa w art. 17a ust. 1 pkt 2 ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących (Dz. U. z 2025 r. poz. 1156 oraz z 2026 r. poz. 1097);
 - **51)** wypalone paliwo jądrowe – paliwo jądrowe, które zostało napromieniowane w rdzeniu reaktora oraz na stałe usunięte z rdzenia;
 - **51a)** wyprzedzające działania interwencyjne – działania interwencyjne podejmowane przed uwolnieniem substancji promieniotwórczej lub krótko po tym uwolnieniu, lub przed wystąpieniem narażenia, w celu uniknięcia lub ograniczenia wystąpienia poważnych skutków deterministycznych zdarzenia radiacyjnego, na podstawie oceny aktualnego stanu i prognozy rozwoju sytuacji awaryjnej;
 - **51b)** wyrób powszechnego użytku – przyrząd lub przedmiot:
@@ -2578,6 +2579,64 @@ source: pdf
 
 4. Wykonawcy oraz dostawcy systemów oraz elementów konstrukcji i wyposażenia obiektu jądrowego, a także wykonawcy prac wykonywanych przy budowie i wyposażeniu obiektu jądrowego, posiadają wdrożone odpowiednie systemy jakości prowadzonych prac.
 
+**Art. 36l.**
+
+1. Przed złożeniem wniosku o wydanie zezwolenia na budowę obiektu jądrowego będącego równocześnie obiektem energetyki jądrowej w rozumieniu art. 2 pkt 2 ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących inwestor może zwrócić się do Prezesa Agencji z wnioskiem o wydanie zezwolenia w zakresie bezpieczeństwa jądrowego i ochrony radiologicznej na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej, zwanego dalej „zezwoleniem na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej”.
+
+2. Wniosek o wydanie zezwolenia na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej, o którym mowa w ust. 1, zawiera:
+
+- **1)** oznaczenie jednostki organizacyjnej ubiegającej się o wydanie zezwolenia na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej, jej siedzibę i adres;
+- **2)** w przypadku przedsiębiorców – numer identyfikacji podatkowej (NIP), o ile taki numer posiada;
+- **3)** opis zakresu i miejsca wykonywania wstępnych robót budowlanych przy obiekcie energetyki jądrowej.
+
+3. Do wniosku o wydanie zezwolenia na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej, o którym mowa w ust. 1, dołącza się dokumenty określone w załączniku nr 7 do ustawy.
+
+4. Zezwolenie na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej wydaje się po stwierdzeniu, że:
+
+- **1)** występująca o nie jednostka organizacyjna zapewni bezpieczeństwo jądrowe, ochronę radiologiczną, ochronę fizyczną oraz zabezpieczenia materiałów jądrowych;
+- **2)** występująca o nie jednostka organizacyjna posiada środki finansowe niezbędne do przeprowadzenia wstępnych robót budowlanych przy obiekcie energetyki jądrowej w sposób zapewniający bezpieczeństwo jądrowe, ochronę radiologiczną oraz ochronę fizyczną lub posiada możliwość pozyskania tych środków;
+- **3)** czynności związane z realizacją wstępnych robót budowlanych przy obiekcie energetyki jądrowej będą wykonywane przez osoby posiadające niezbędne kwalifikacje, umiejętności i doświadczenie;
+- **4)** lokalizacja obiektu jądrowego będącego równocześnie obiektem energetyki jądrowej w rozumieniu art. 2 pkt 2 ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących umożliwi zapewnienie bezpieczeństwa jądrowego, ochrony radiologicznej i ochrony fizycznej podczas budowy, rozruchu, eksploatacji i likwidacji tego obiektu, a także przeprowadzenie sprawnego postępowania awaryjnego w przypadku wystąpienia zdarzenia radiacyjnego;
+- **5)** zakres wstępnych robót budowlanych przy obiekcie energetyki jądrowej określony we wniosku o wydanie zezwolenia na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej jest zgodny z art. 17a ust. 1 pkt 2 ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących;
+- **6)** wstępne roboty budowlane przy obiekcie energetyki jądrowej będą prowadzone w sposób zapewniający bezpieczeństwo jądrowe i ochronę radiologiczną.
+
+5. Prezes Agencji rozpatruje wniosek o wydanie zezwolenia na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej, o którym mowa w ust. 1, po uiszczeniu przez wnioskodawcę opłaty w wysokości 1 500 000 zł.
+
+6. Opłata, o której mowa w ust. 5, stanowi dochód budżetu państwa i jest wnoszona na rachunek Państwowej Agencji Atomistyki.
+
+7. Do zezwolenia na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej przepisy art. 5 ust. 1b–2, 7, 7a, 7c, 9, 11–13 i 15, art. 36d ust. 2a, art. 39e ust. 1–2e, art. 39i ust. 1 oraz art. 39ia stosuje się odpowiednio.
+
+8. Prezes Agencji przed wydaniem decyzji w sprawie zezwolenia na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej zasięga opinii Szefa Agencji Bezpieczeństwa Wewnętrznego w zakresie projektu systemu ochrony fizycznej, o którym mowa w załączniku nr 7 do ustawy.
+
+9. Szef Agencji Bezpieczeństwa Wewnętrznego wydaje opinię, o której mowa w ust. 8, w terminie 30 dni od dnia otrzymania wystąpienia o jej wydanie. Opinia nie wymaga formy postanowienia i nie podlega zaskarżeniu. Szef Agencji Bezpieczeństwa Wewnętrznego może odstąpić od uzasadnienia opinii ze względu na interes bezpieczeństwa państwa lub porządek publiczny. Szef Agencji Bezpieczeństwa Wewnętrznego wydaje pozytywną opinię, jeżeli projektowany system ochrony fizycznej zapewni odpowiedni poziom zabezpieczenia z uwagi na bezpieczeństwo państwa.
+
+10. Prezes Agencji po przeprowadzonej ocenie dokumentacji dołączonej do wniosku o wydanie zezwolenia na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej, o którym mowa w ust. 1, oraz po uzyskaniu pozytywnej opinii, o której mowa w ust. 8, wydaje decyzję w sprawie zezwolenia na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej w terminie 9 miesięcy od dnia złożenia wniosku wraz z wymaganymi dokumentami.
+
+11. Do zmiany decyzji w sprawie zezwolenia na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej przepisy ust. 9 i art. 5 ust. 1b–2, 7, 7a, 7c, 9, 11–13 i 15 oraz art. 39e ust. 1–2e stosuje się odpowiednio.
+
+12. Stroną postępowania w sprawie wydania zezwolenia na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej lub jego zmiany jest wyłącznie inwestor.
+
+13. W postępowaniu w sprawie wydania zezwolenia na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej przepisy art. 39d stosuje się odpowiednio, przy czym ogłoszeniu podlega skrócony raport z oceny bezpieczeństwa dla tej części zamierzenia budowlanego, której dotyczy wniosek o wydanie zezwolenia. Termin składania uwag, o którym mowa w art. 39d ust. 1 pkt 3, wynosi 14 dni.
+
+14. Zezwolenie na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej zawiera, jeżeli jest to niezbędne, określenie warunków wykonywania działalności objętej tym zezwoleniem.
+
+15. Jeżeli w toku wykonywania wstępnych robót budowlanych przy obiekcie energetyki jądrowej powstanie konieczność dokonania odstępstwa od wymagań zawartych w zezwoleniu na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej, odstępstwo takie wymaga:
+
+- **1)** uzyskania zgody Prezesa Agencji – w przypadku gdy odstępstwo jest istotne, to znaczy ma wpływ na bezpieczeństwo jądrowe, ochronę radiologiczną, ochronę fizyczną lub zabezpieczenia materiałów jądrowych;
+- **2)** uprzedniego poinformowania Prezesa Agencji – w przypadku gdy odstępstwo nie ma wpływu na bezpieczeństwo jądrowe, ochronę radiologiczną, ochronę fizyczną lub zabezpieczenia materiałów jądrowych.
+
+16. Prezes Agencji może określić w zgodzie, o której mowa w ust. 15 pkt 1, warunki, na jakich można dokonać odstępstwa od wymagań zawartych w zezwoleniu na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej.
+
+17. W przypadku niewystąpienia o zgodę, o której mowa w ust. 15 pkt 1, Prezes Agencji, kierując się względami bezpieczeństwa jądrowego, ochrony radiologicznej, ochrony fizycznej lub zabezpieczenia materiałów jądrowych, może w drodze decyzji administracyjnej zakazać dokonania odstępstwa od wymagań zawartych w zezwoleniu na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej.
+
+18. W przypadku niepoinformowania Prezesa Agencji o odstępstwie, o którym mowa w ust. 15 pkt 2, Prezes Agencji, kierując się względami bezpieczeństwa jądrowego, ochrony radiologicznej, ochrony fizycznej lub zabezpieczenia materiałów jądrowych, może w drodze decyzji administracyjnej zakazać dokonania odstępstwa od wymagań zawartych w zezwoleniu na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej albo nakazać przywrócenie stanu wstępnych robót budowlanych przy obiekcie energetyki jądrowej do stanu sprzed dokonania odstępstwa.
+
+19. Prezes Agencji sprawuje nadzór i kontrolę w zakresie bezpieczeństwa jądrowego i ochrony radiologicznej nad wykonywaniem wstępnych robót budowlanych przy obiekcie energetyki jądrowej na zasadach określonych w rozdziale 9, dotyczących nadzoru i kontroli nad obiektami jądrowymi.
+
+20. Kontrola wykonawców prac prowadzonych w ramach wstępnych robót budowlanych przy obiekcie energetyki jądrowej odbywa się na zasadach określonych w art. 37.
+
+21. Zezwolenie na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej oraz zgoda, o której mowa w ust. 15 pkt 1, podlegają natychmiastowemu wykonaniu.
+
 **Art. 37.**
 
 1. Organy dozoru jądrowego oraz w zakresie swoich kompetencji inne organy, o których mowa w art. 66 ust. 3, mogą kontrolować wykonawców i dostawców systemów oraz elementów konstrukcji i wyposażenia obiektu jądrowego, a także wykonawców prac prowadzonych przy budowie, wyposażeniu, rozruchu, eksploatacji i likwidacji obiektu jądrowego w zakresie systemów, elementów i prac istotnych ze względu na bezpieczeństwo jądrowe i ochronę radiologiczną oraz bezpieczne funkcjonowanie urządzeń, o których mowa w przepisach wykonawczych wydanych na podstawie art. 5 ust. 4 ustawy z dnia 21 grudnia 2000 r. o dozorze technicznym.
@@ -2727,7 +2786,7 @@ source: pdf
 
 9. Rada Ministrów określi, w drodze rozporządzenia, wzór kwartalnego sprawozdania o wysokości uiszczonej wpłaty na fundusz likwidacyjny, kierując się koniecznością zapewnienia rzetelnej informacji o wysokości należnej i dokonanej wpłaty na fundusz likwidacyjny.
 
-**Art. 38e.** W postępowaniach, o których mowa w art. 37 ust. 5 i 6, art. 37b, art. 37c ust. 3 i 4, art. 37d, art. 37e ust. 8, art. 38b ust. 2, art. 38c ust. 1 i art. 38d ust. 7, przepisu art. 31 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572 oraz z 2025 r. poz. 769) nie stosuje się.
+**Art. 38e.** W postępowaniach, o których mowa w art. 36l, art. 37 ust. 5 i 6, art. 37b, art. 37c ust. 3 i 4, art. 37d, art. 37e ust. 8, art. 38b ust. 2, art. 38c ust. 1 i art. 38d ust. 7, przepisu art. 31 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691) nie stosuje się.
 
 **Art. 38f.** Do wydawania zezwoleń na wykonywanie działalności, o której mowa w art. 4 ust. 1 pkt 2, stosuje się przepisy niniejszego rozdziału i rozdziału 2, z wyjątkiem art. 5 ust. 5a–5d.
 
@@ -2895,9 +2954,9 @@ source: pdf
 
 2. Zezwolenie na budowę obiektu jądrowego może być przedłożone przez inwestora w trakcie trwania postępowania o wydanie pozwolenia na budowę.
 
-3. Do postępowania o wydanie pozwolenia na budowę, o którym mowa w ust. 1, przepisu art. 32 ust. 1 pkt 2 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane nie stosuje się.
+3. (uchylony)
 
-**Art. 39ka.** Prezes Agencji, wszczynając postępowanie o wydanie zezwolenia na budowę obiektu jądrowego będącego równocześnie obiektem energetyki jądrowej w rozumieniu art. 2 pkt 2 ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących (Dz. U. z 2025 r. poz. 1156), niezwłocznie zawiadamia o tym organ wydający pozwolenie na budowę, dołączając do zawiadomienia kopię wniosku o wydanie zezwolenia na budowę obiektu jądrowego będącego równocześnie obiektem energetyki jądrowej stanowiącego podstawę wszczęcia postępowania, wraz z kopią dokumentów dołączonych do tego wniosku. Przepisu art. 31 § 4 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego nie stosuje się.
+**Art. 39ka.** Prezes Agencji, wszczynając postępowanie o wydanie zezwolenia na budowę obiektu jądrowego będącego równocześnie obiektem energetyki jądrowej w rozumieniu art. 2 pkt 2 ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących, niezwłocznie zawiadamia o tym organ wydający pozwolenie na budowę, dołączając do zawiadomienia kopię wniosku o wydanie zezwolenia na budowę obiektu jądrowego będącego równocześnie obiektem energetyki jądrowej stanowiącego podstawę wszczęcia postępowania, wraz z kopią dokumentów dołączonych do tego wniosku. Przepisu art. 31 § 4 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego nie stosuje się.
 
 #### Rozdział 4a Informacja społeczna w zakresie obiektów energetyki jądrowej
 
@@ -6106,7 +6165,41 @@ source: pdf
 **Art. 139.** Ustawa wchodzi w życie z dniem 1 stycznia 2002 r., z wyjątkiem:
 
 - **1)** rozdziału 13 i art. 136, które wchodzą w życie po upływie 14 dni od dnia ogłoszenia ;
-- **2)** art. 21 ust. 2 i art. 27 ust. 2, które wchodzą w życie po upływie 24 miesięcy od dnia ogłoszenia.
+- **2)** art. 21 ust. 2 i art. 27 ust. 2, które wchodzą w życie po upływie 24 miesięcy od dnia ogłoszenia. Załączniki do ustawy z dnia 29 2000 r. (Dz. U. z 2026 r. poz. Załącznik
+- **1)** decyzja zasadnicza, o której mowa w art. 3a ust. 1 ustawy z dnia 29 czerwca przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz towarzyszących;
+- **2)** decyzja o środowiskowych uwarunkowaniach realizacji inwestycji w zakresie budowy energetyki jądrowej, o której mowa w art. 20 ust. 1 ustawy z dnia 29 czerwca przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz towarzyszących;
+- **3)** decyzja o ustaleniu lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej, mowa w art. 7 ust. 1 ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących;
+- **4)** składające się z części opisowej i rysunkowej opracowanie projektowe dotyczące zamierzenia budowlanego objętego wnioskiem, zawierające w zależności od zakresu
+    - **a)** w części opisowej: – rodzaj i kategorię obiektu budowlanego, – zamierzony sposób użytkowania obiektu budowlanego, – charakterystykę parametrów zamierzenia budowlanego: – – kubaturę, wysokość, długość, szerokość, średnicę, – – szacowaną powierzchnię zabudowy, – – liczbę kondygnacji oraz zakładany poziom posadowienia, – – inne dane niż wskazane w podwójnym tiret pierwszym–trzecim stwierdzenia zgodności usytuowania obiektu budowlanego z wymaganiami przeciwpożarowej, – opis wpływu, jaki będzie wywierać na środowisko zamierzenie budowlane wnioskiem, – informacje o zasadniczych elementach wyposażenia budowlano-instalacyjnego zapewniających użytkowanie obiektu budowlanego zgodnie z przeznaczeniem, – dane dotyczące warunków ochrony przeciwpożarowej, stosownie do zakresu
+    - **b)** w części rysunkowej – z nawiązaniem do poziomu terenu, z uwzględnieniem wymiarów, w tym zewnętrznych w rzucie pionowym i poziomym: – w przypadku zamierzenia budowlanego obejmującego budynki: – – rzuty wszystkich charakterystycznych poziomów w zakresie niezbędnym przedstawienia układu funkcjonalno-przestrzennego i rozwiązań architektonicznobudowlanych, – – charakterystyczne przekroje w zakresie niezbędnym do przedstawienia funkcjonalno-przestrzennego, z nawiązaniem do poziomu terenu, powiązanie z podłożem oraz przyległymi obiektami, – w przypadku zamierzenia budowlanego obejmującego obiekty budowlane budynki: – – rzuty wszystkich charakterystycznych poziomów, – – charakterystyczne przekroje, – – widoki;
 
-## Załączniki do ustawy z dnia 29 2000 r. (Dz. U. z 2026 r. poz.
+- **5)** opinia Prezesa Agencji, o której mowa w art. 5b ust. 3a ustawy z dnia 29 czerwca przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz towarzyszących, lub wyprzedzająca opinia Prezesa Agencji, o której mowa w art. dotycząca spełnienia wymagań, o których mowa w art. 36l ust. 4 pkt 4, a w przypadku nie wskazują na spełnienie tych wymagań – także uzupełniony wstępny raport lokalizacyjny raport lokalizacyjny wykazujące spełnienie wymagań, o których mowa w art. 36l ust.
+- **6)** plan sytuacyjny lokalizacji wstępnych robót budowlanych przy obiekcie energetyki sporządzony na kopii aktualnej mapy zasadniczej lub mapy jednostkowej przyjętej do zasobu geodezyjnego i kartograficznego;
+- **7)** model osiadania obiektu, którego dotyczą wstępne roboty budowlane przy obiekcie jądrowej objęte wnioskiem, ze wskazaniem danych wykorzystanych do jego sporządzenia metody jego weryfikacji, zawierający:
+    - **a)** określenie obliczeniowych parametrów geotechnicznych,
+    - **b)** określenie oddziaływań od gruntu,
+    - **c)** przyjęcie modelu obliczeniowego podłoża gruntowego,
+    - **d)** obliczenie nośności i osiadania podłoża gruntowego oraz ogólnej stateczności,
+    - **e)** prognozę zmian właściwości podłoża gruntowego w czasie,
+    - **f)** określenie wpływu wód gruntowych na obiekt budowlany i niezbędnych przeciwdziałania negatywnym oddziaływaniom,
+    - **g)** ustalenie danych niezbędnych do zaprojektowania fundamentów;
+
+- **8)** informacja o przedmiocie i zakresie niezbędnych do uzyskania zgód wodnoprawnych wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej;
+- **9)** raport z oceny bezpieczeństwa dla tej części zamierzenia budowlanego, której dotyczy zawierający co najmniej:
+    - **a)** informacje na temat ogólnych aspektów projektowych dotyczących wstępnych budowlanych przy obiekcie energetyki jądrowej mających istotne znaczenie dla bezpieczeństwa jądrowego i ochrony radiologicznej,
+    - **b)** opis technologii, surowców i materiałów mających wpływ na bezpieczeństwo ochronę radiologiczną, które będą zastosowane w trakcie prowadzonych wstępnych budowlanych przy obiekcie energetyki jądrowej, w szczególności specyfikacje wykaz wymaganych certyfikatów oraz atestów, a także metodykę produkcji tych ich transportu, przechowywania oraz montażu, w tym na terenie prowadzenia robót budowlanych przy obiekcie energetyki jądrowej,
+    - **c)** informacje wraz z wynikami ocen bezpieczeństwa dotyczące wpływu wstępnych budowlanych przy obiekcie energetyki jądrowej na bezpieczeństwo jądrowe radiologiczną,
+    - **d)** podsumowanie przeprowadzonych ocen bezpieczeństwa dotyczących wpływu robót budowlanych przy obiekcie energetyki jądrowej na bezpieczeństwo jądrowe radiologiczną oraz wnioski z nich wynikające;
+
+- **10)** dokumentacja opisująca zintegrowany system zarządzania, o której mowa w art. 36k 7 oraz 10, uzupełniona o dokumentację systemu jakości prowadzonych prac dla zamierzenia budowlanego, której dotyczy wniosek;
+- **11)** projekt systemu ochrony fizycznej obiektu jądrowego będącego równocześnie energetyki jądrowej w rozumieniu art. 2 pkt 2 ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących odnoszący się do obiektu w fazie wstępnych robót budowlanych przy obiekcie jądrowej;
+- **12)** dowód uiszczenia opłaty za rozpatrzenie wniosku, o której mowa w art. 36l ust. 5;
+- **13)** skrócony raport z oceny bezpieczeństwa dla tej części zamierzenia budowlanego, której wniosek o wydanie zezwolenia, obejmujący co najmniej:
+    - **a)** informacje na temat ogólnych aspektów projektowych dotyczących wstępnych budowlanych przy obiekcie energetyki jądrowej,
+    - **b)** podsumowanie wyników ocen bezpieczeństwa dotyczących wstępnych robót przy obiekcie energetyki jądrowej w zakresie wpływu tych robót na bezpieczeństwo i ochronę radiologiczną;
+
+- **14)** informacje lub dokumenty wykazujące, że wnioskodawca posiada środki finansowe przeprowadzenia wstępnych robót budowlanych przy obiekcie energetyki jądrowej zapewniający bezpieczeństwo jądrowe, ochronę radiologiczną oraz ochronę fizyczną możliwość pozyskania tych środków;
+- **15)** opis planowanego sposobu finansowania realizacji wstępnych robót budowlanych energetyki jądrowej;
+- **16)** raport zawierający symulację niezbędnych potrzeb finansowych na etapie wstępnych budowlanych przy obiekcie energetyki jądrowej.
+
 

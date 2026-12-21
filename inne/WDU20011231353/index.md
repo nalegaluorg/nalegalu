@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2001-08-24 |
 | Data wydania | 2001-10-25 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-11-02 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20011231353) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2001/1353/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -889,7 +889,7 @@ source: pdf
 - **9)** ściganych na mocy umów międzynarodowych ratyfikowanych za uprzednią zgodą wyrażoną w ustawie, określonych w polskiej ustawie karnej,
 - **10)** o których mowa w pkt 1–9 lub, o których mowa w art. 45 § 2 Kodeksu karnego albo art. 33 § 2 Kodeksu karnego skarbowego – w celu ujawnienia mienia zagrożonego przepadkiem w związku z tymi przestępstwami – gdy inne środki okazały się bezskuteczne albo będą nieprzydatne, wojskowy sąd okręgowy, na pisemny wniosek Komendanta Głównego Żandarmerii Wojskowej, złożony po uzyskaniu pisemnej zgody Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego, lub na pisemny wniosek komendanta oddziału Żandarmerii Wojskowej, złożony po uzyskaniu zgody Komendanta Głównego Żandarmerii Wojskowej i pisemnej zgody właściwego zastępcy prokuratora okręgowego do spraw wojskowych, może, w drodze postanowienia, zarządzić kontrolę operacyjną.
 
-1a. Wniosek, o którym mowa w ust. 1, przedstawia się wraz z materiałami uzasadniającymi potrzebę zastosowania kontroli operacyjnej.
+1a. Wniosek, o którym mowa w ust. 1, przedstawia się wraz z materiałami uzasadniającymi potrzebę zastosowania kontroli operacyjnej. Na żądanie właściwego prokuratora, o którym mowa w ust. 1, lub sądu organ Żandarmerii Wojskowej załącza do wniosku, w całości albo we wskazanym przez prokuratora lub sąd zakresie, dalsze materiały zgromadzone przed złożeniem wniosku.
 
 2. Pisemną zgodę komendantowi oddziału Żandarmerii Wojskowej, o którym mowa w ust. 1, wydaje zastępca prokuratora okręgowego do spraw wojskowych właściwy ze względu na siedzibę tego komendanta.
 
@@ -926,7 +926,7 @@ source: pdf
 
 10a. Komendant Główny Żandarmerii Wojskowej albo komendant oddziału Żandarmerii Wojskowej może upoważnić swojego zastępcę do składania wniosków, o których mowa odpowiednio w ust. 1, 4, 9 i 10, lub do zarządzania kontroli operacyjnej w trybie ust. 4.
 
-11. Do wniosków, o których mowa w ust. 4, 9 i 10, stosuje się odpowiednio ust. 1a i 8. Sąd przed wydaniem postanowienia, o którym mowa w ust. 1, 4, 9 lub 10, zapoznaje się z materiałami uzasadniającymi wniosek, w szczególności zgromadzonymi podczas stosowania kontroli operacyjnej zarządzonej w tej sprawie.
+11. Do wniosków, o których mowa w ust. 4, 9 i 10, stosuje się odpowiednio ust. 1a i 8. Sąd przed wydaniem postanowienia, o którym mowa w ust. 1, 4, 9 lub 10, zapoznaje się z materiałami uzasadniającymi wniosek, w szczególności zgromadzonymi podczas stosowania kontroli operacyjnej zarządzonej w tej sprawie. Postanowienie, o którym mowa w ust. 1, 4, 9 lub 10, sąd uzasadnia.
 
 12. Wnioski, o których mowa w ust. 1, 4, 9 i 10, wojskowy sąd okręgowy rozpoznaje na posiedzeniu jednoosobowo, przy czym czynności sądu związane z rozpoznaniem tych wniosków są wykonywane w warunkach przewidzianych dla przekazywania, przechowywania i udostępniania informacji niejawnych oraz z odpowiednim zastosowaniem przepisów wydanych na podstawie art. 181 § 2 Kodeksu postępowania karnego. W posiedzeniu sądu może wziąć udział wyłącznie prokurator do spraw wojskowych prokuratury okręgowej i przedstawiciel organu Żandarmerii Wojskowej wnioskującego o zarządzenie kontroli operacyjnej.
 
@@ -936,7 +936,9 @@ source: pdf
 
 14. Kontrola operacyjna powinna być zakończona niezwłocznie po ustaniu przyczyn jej zarządzenia, najpóźniej jednak z upływem okresu, na który została wprowadzona.
 
-15. Organ Żandarmerii Wojskowej, o którym mowa w ust. 1, informuje właściwego prokuratora do spraw wojskowych o wynikach kontroli operacyjnej po jej zakończeniu, a na jego żądanie – również o przebiegu tej kontroli.
+15. Organ Żandarmerii Wojskowej, o którym mowa w ust. 1, informuje wojskowy sąd okręgowy oraz właściwego prokuratora do spraw wojskowych o wynikach kontroli operacyjnej po jej zakończeniu, a na ich żądanie informuje również o przebiegu tej kontroli w trakcie jej trwania, przedstawiając zgromadzone podczas jej stosowania materiały.
+
+15a. Wojskowy sąd okręgowy oraz właściwy prokurator, o którym mowa w ust. 1, w ramach nadzoru nad stosowaniem kontroli operacyjnej mogą w każdym czasie, biorąc pod uwagę przesłanki, o których mowa w ust. 8 pkt 3 i 5, wydać postanowienie o zakończeniu kontroli operacyjnej. Sąd i prokurator uzasadniają postanowienie. Na postanowienie sądu organowi Żandarmerii Wojskowej oraz prokuratorowi, o których mowa w ust. 1, przysługuje zażalenie. Do zażalenia stosuje się odpowiednio przepisy Kodeksu postępowania karnego.
 
 16. W przypadku uzyskania dowodów pozwalających na wszczęcie postępowania karnego lub mających znaczenie dla toczącego się postępowania karnego Komendant Główny Żandarmerii Wojskowej lub komendant oddziału Żandarmerii Wojskowej przekazuje prokuratorowi, o którym mowa w ust. 1, wszystkie materiały zgromadzone podczas stosowania kontroli operacyjnej. W postępowaniu przed sądem, w odniesieniu do tych materiałów, stosuje się odpowiednio art. 393 § 1 zdanie pierwsze Kodeksu postępowania karnego.
 
@@ -954,20 +956,17 @@ source: pdf
 
 16i. Na postanowienie sądu w przedmiocie dopuszczenia do wykorzystania w postępowaniu karnym materiałów, o których mowa w ust. 16g pkt 2, prokuratorowi do spraw wojskowych przysługuje zażalenie. Do zażalenia stosuje się odpowiednio przepisy Kodeksu postępowania karnego.
 
-16j. Organ Żandarmerii Wojskowej jest obowiązany do wykonania zarządzenia sądu o zniszczeniu materiałów, o którym mowa w ust. 16h, oraz niezwłocznego, komisyjnego i protokolarnego zniszczenia materiałów, których wykorzystanie w postępowaniu karnym jest niedopuszczalne. Organ Żandarmerii Wojskowej niezwłocznie informuje prokuratora, o którym mowa w ust. 16g, o zniszczeniu tych materiałów.
+16j. Organ Żandarmerii Wojskowej jest obowiązany do wykonania zarządzenia sądu o zniszczeniu materiałów, o którym mowa w ust. 16h, oraz komisyjnego i protokolarnego zniszczenia materiałów, których wykorzystanie w postępowaniu karnym jest niedopuszczalne. Zniszczenia materiałów dokonuje się w ciągu 3 miesięcy od dnia otrzymania zarządzenia sądu. W szczególnie uzasadnionych przypadkach organ Żandarmerii Wojskowej może ten termin przedłużyć o kolejne 3 miesiące. Organ Żandarmerii Wojskowej niezwłocznie informuje sąd, o którym mowa w ust. 16h, oraz prokuratora, o którym mowa w ust. 16g, o zniszczeniu tych materiałów.
 
 17. Osobie, w stosunku do której była stosowana kontrola operacyjna, nie udostępnia się materiałów zgromadzonych podczas tej kontroli. Przepis nie narusza uprawnień wynikających z art. 321 Kodeksu postępowania karnego.
 
 17a. Wojskowy sąd okręgowy, Pierwszy Zastępca Prokuratora Generalnego Prokurator Krajowy, zastępca prokuratora okręgowego do spraw wojskowych i organ Żandarmerii Wojskowej prowadzą rejestry postanowień, pisemnych zgód, wniosków i zarządzeń dotyczących kontroli operacyjnej oraz centralny rejestr kontroli operacyjnych. Rejestry prowadzi się w formie elektronicznej, z zachowaniem przepisów o ochronie informacji niejawnych.
 
-18. Zgromadzone podczas stosowania kontroli operacyjnej materiały niezawierające dowodów pozwalających na wszczęcie postępowania karnego lub niemające znaczenia dla toczącego się postępowania karnego podlegają niezwłocznemu, protokolarnemu i komisyjnemu zniszczeniu. Zniszczenie materiałów zarządza organ Żandarmerii Wojskowej, który wnioskował o zarządzenie kontroli operacyjnej.
+18. Zgromadzone podczas stosowania kontroli operacyjnej materiały niezawierające dowodów pozwalających na wszczęcie postępowania karnego lub dowodów mających znaczenie dla toczącego się postępowania karnego podlegają niezwłocznemu, protokolarnemu i komisyjnemu zniszczeniu niepóźniej jednak niż w terminie 3 miesięcy od dnia zakończenia kontroli operacyjnej. W szczególnie uzasadnionych przypadkach organ Żandarmerii Wojskowej może ten termin przedłużyć o kolejne 3 miesiące. Zniszczenie materiałów zarządza organ Żandarmerii Wojskowej, który wnioskował o zarządzenie kontroli operacyjnej.
 
-18a. O wydaniu i wykonaniu zarządzenia dotyczącego zniszczenia materiałów, o których mowa w ust. 18, organ Żandarmerii Wojskowej jest obowiązany do niezwłocznego poinformowania właściwego prokuratora, o którym mowa w ust. 1.
+18a. O wydaniu i wykonaniu zarządzenia dotyczącego zniszczenia materiałów, o których mowa w ust. 18, organ Żandarmerii Wojskowej niezwłocznie, niepóźniej jednak niż w terminie 14 dni od dnia wykonania zarządzenia, informuje sąd oraz właściwego prokuratora, o którym mowa w ust. 1.
 
-19. Na postanowienia sądu, o których mowa w:
-
-- **1)** ust. 1, 4, 9 i 10 – przysługuje zażalenie organowi Żandarmerii Wojskowej, który złożył wniosek o wydanie tego postanowienia;
-- **2)** ust. 4 – przysługuje zażalenie właściwemu prokuratorowi, o którym mowa w ust. 1. Do zażalenia stosuje się odpowiednio przepisy Kodeksu postępowania karnego.
+19. Na postanowienia sądu, o których mowa w ust. 1, 4, 9 lub 10, właściwemu prokuratorowi, o którym mowa w ust. 1, oraz organowi Żandarmerii Wojskowej, który złożył wniosek o wydanie tego postanowienia, przysługuje zażalenie. Do zażalenia stosuje się odpowiednio przepisy Kodeksu postępowania karnego.
 
 20. Minister Obrony Narodowej, w porozumieniu z Ministrem Sprawiedliwości oraz ministrem właściwym do spraw gospodarki, określi, w drodze rozporządzenia, sposób dokumentowania kontroli operacyjnej oraz przechowywania i przekazywania wniosków i zarządzeń, a także przechowywania, przekazywania oraz przetwarzania i niszczenia materiałów uzyskanych podczas stosowania tej kontroli, uwzględniając potrzebę zapewnienia niejawnego charakteru podejmowanych czynności i uzyskanych materiałów oraz wzory stosowanych druków i rejestrów.
 

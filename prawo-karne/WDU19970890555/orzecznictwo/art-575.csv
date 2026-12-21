@@ -14,6 +14,7 @@ saos_id|date|court|case_number|type|score|saos_url
 94984|2011-05-19|SN|I KZP 4/11|Postanowienie|69|https://www.saos.org.pl/judgments/94984
 93007|2010-09-30|SN|I KZP 14/10|Postanowienie|69|https://www.saos.org.pl/judgments/93007
 536106|2025-07-31|SO|II AKa 320/24|Wyrok|56|https://www.saos.org.pl/judgments/536106
+556566|2025-04-10|SO|II AKa 116/25|Wyrok|56|https://www.saos.org.pl/judgments/556566
 545277|2025-03-26|SO|II AKa 508/24|Wyrok|56|https://www.saos.org.pl/judgments/545277
 527328|2025-02-19|SO|II AKa 448/24|Wyrok|56|https://www.saos.org.pl/judgments/527328
 523716|2024-12-11|SO|II AKa 166/24|Wyrok|56|https://www.saos.org.pl/judgments/523716
@@ -141,6 +142,7 @@ saos_id|date|court|case_number|type|score|saos_url
 135540|2012-11-07|SO|II AKz 462/12|Postanowienie|47|https://www.saos.org.pl/judgments/135540
 135538|2012-10-25|SO|II AKz 421/12|Postanowienie|47|https://www.saos.org.pl/judgments/135538
 113356|2008-11-18|KIO|KIO/UZP 1212/08|Wyrok|44|https://www.saos.org.pl/judgments/113356
+552531|2026-08-13|SO|II AKa 106/26|Uzasadnienie|42|https://www.saos.org.pl/judgments/552531
 539324|2025-11-19|SO|II AKa 227/25|Uzasadnienie|42|https://www.saos.org.pl/judgments/539324
 537637|2025-09-29|SO|II AKa 121/25|Uzasadnienie|42|https://www.saos.org.pl/judgments/537637
 537645|2025-09-18|SO|II AKa 150/25|Uzasadnienie|42|https://www.saos.org.pl/judgments/537645
@@ -299,6 +301,7 @@ saos_id|date|court|case_number|type|score|saos_url
 44924|2014-03-03|SO|III K 36/14|Postanowienie|31|https://www.saos.org.pl/judgments/44924
 43793|2014-02-17|SO|III K 21/14|Postanowienie|31|https://www.saos.org.pl/judgments/43793
 33719|2014-01-27|SO|III K 241/13|Postanowienie|31|https://www.saos.org.pl/judgments/33719
+552357|2026-09-21|SO|IV K 80/26|Uzasadnienie|27|https://www.saos.org.pl/judgments/552357
 510969|2024-05-10|SO|VI Ka 1228/23|Uzasadnienie|27|https://www.saos.org.pl/judgments/510969
 490717|2022-11-15|SO|II K 513/22|Uzasadnienie|27|https://www.saos.org.pl/judgments/490717
 471045|2022-05-10|SO|IV K 190/21|Uzasadnienie|27|https://www.saos.org.pl/judgments/471045

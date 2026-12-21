@@ -15,6 +15,7 @@ saos_id|date|court|case_number|type|score|saos_url
 85268|2007-02-21|SN|I CZ 1/07|Postanowienie|69|https://www.saos.org.pl/judgments/85268
 518779|2024-01-26|SO|I ACa 2134/22|Wyrok|56|https://www.saos.org.pl/judgments/518779
 495019|2023-02-02|SO|I AGa 294/21|Wyrok|56|https://www.saos.org.pl/judgments/495019
+547872|2021-12-21|SO|I ACa 545/21|Wyrok|56|https://www.saos.org.pl/judgments/547872
 455426|2021-11-22|SO|I AGa 239/20|Wyrok|56|https://www.saos.org.pl/judgments/455426
 434678|2020-10-22|SO|I ACa 1010/19|Wyrok|56|https://www.saos.org.pl/judgments/434678
 393346|2019-09-24|SO|I ACa 401/19|Wyrok|56|https://www.saos.org.pl/judgments/393346
@@ -25,6 +26,7 @@ saos_id|date|court|case_number|type|score|saos_url
 376618|2018-06-28|SO|I AGa 103/18|Wyrok|56|https://www.saos.org.pl/judgments/376618
 343891|2018-03-29|SO|I ACa 934/17|Wyrok|56|https://www.saos.org.pl/judgments/343891
 312890|2017-09-05|SO|III AUa 468/17|Wyrok|56|https://www.saos.org.pl/judgments/312890
+548808|2017-01-10|SO|I ACa 775/16|Wyrok|56|https://www.saos.org.pl/judgments/548808
 267125|2016-12-13|SO|III AUa 298/16|Wyrok|56|https://www.saos.org.pl/judgments/267125
 260368|2016-11-30|SO|I ACa 506/16|Wyrok|56|https://www.saos.org.pl/judgments/260368
 229053|2016-05-11|SO|I ACa 109/16|Wyrok|56|https://www.saos.org.pl/judgments/229053
@@ -150,6 +152,7 @@ saos_id|date|court|case_number|type|score|saos_url
 182554|2015-10-26|SO|I C 725/15|Postanowienie|31|https://www.saos.org.pl/judgments/182554
 154561|2015-05-22|SO|IV Cz 254/15|Postanowienie|31|https://www.saos.org.pl/judgments/154561
 58441|2014-08-18|SO|VI Gz 184/14|Postanowienie|31|https://www.saos.org.pl/judgments/58441
+554459|2026-09-02|SO|II C 2230/21|Uzasadnienie|27|https://www.saos.org.pl/judgments/554459
 536753|2025-03-04|SO|III RC 33/25|Zarządzenie|27|https://www.saos.org.pl/judgments/536753
 512918|2024-07-08|SO|VIII Pa 116/23|Uzasadnienie|27|https://www.saos.org.pl/judgments/512918
 489297|2022-09-06|SO|III Ca 485/21|Uzasadnienie|27|https://www.saos.org.pl/judgments/489297

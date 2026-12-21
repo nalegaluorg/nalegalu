@@ -95,6 +95,7 @@ saos_id|date|court|case_number|type|score|saos_url
 2407|2012-09-14|SO|V ACa 708/12|Wyrok|56|https://www.saos.org.pl/judgments/2407
 1669|2012-02-23|SO|III AUa 1707/11|Wyrok|56|https://www.saos.org.pl/judgments/1669
 420297|2020-07-23|SO|II AKa 58/20|Uzasadnienie|42|https://www.saos.org.pl/judgments/420297
+550964|2024-09-24|SO|I C 238/24|Wyrok|40|https://www.saos.org.pl/judgments/550964
 532200|2023-05-16|SO|XV Ca 591/22|Wyrok|40|https://www.saos.org.pl/judgments/532200
 495683|2023-02-16|SO|I C 1267/22|Wyrok|40|https://www.saos.org.pl/judgments/495683
 498667|2022-05-11|SO|I C 565/19|Wyrok|40|https://www.saos.org.pl/judgments/498667
@@ -126,6 +127,11 @@ saos_id|date|court|case_number|type|score|saos_url
 46313|2014-04-17|SO|IV Ca 535/13|Wyrok|40|https://www.saos.org.pl/judgments/46313
 277507|2014-04-16|SO|II C 1025/11|Wyrok|40|https://www.saos.org.pl/judgments/277507
 143503|2013-11-29|SO|II Ca 1078/13|Wyrok|40|https://www.saos.org.pl/judgments/143503
+556177|2026-11-13|SO|I Ns 123/26|Postanowienie|31|https://www.saos.org.pl/judgments/556177
+556746|2026-08-04|SO|II Ca 3341/25|Postanowienie|31|https://www.saos.org.pl/judgments/556746
+556748|2026-07-22|SO|II Ca 3587/25|Postanowienie|31|https://www.saos.org.pl/judgments/556748
+551618|2026-07-17|SO|I Ca 107/26|Postanowienie|31|https://www.saos.org.pl/judgments/551618
+551393|2026-02-26|SO|II Ca 2897/24|Postanowienie|31|https://www.saos.org.pl/judgments/551393
 538375|2025-05-22|SO|II Ca 2727/24|Postanowienie|31|https://www.saos.org.pl/judgments/538375
 538648|2025-04-01|SO|XV Ca 902/24|Postanowienie|31|https://www.saos.org.pl/judgments/538648
 521873|2024-12-17|SO|I Ns 719/24|Postanowienie|31|https://www.saos.org.pl/judgments/521873
@@ -231,6 +237,7 @@ saos_id|date|court|case_number|type|score|saos_url
 64921|2013-12-18|SO|I Ca 302/13|Postanowienie|31|https://www.saos.org.pl/judgments/64921
 37195|2013-10-23|SO|II Ca 2108/13|Postanowienie|31|https://www.saos.org.pl/judgments/37195
 4934|2013-01-31|SO|II Ca 690/12|Postanowienie|31|https://www.saos.org.pl/judgments/4934
+552365|2025-06-10|SO|VII C 174/25|Zarządzenie|27|https://www.saos.org.pl/judgments/552365
 526806|2024-12-13|SO|VIII U 1670/24|Uzasadnienie|27|https://www.saos.org.pl/judgments/526806
 541140|2024-08-23|SO|III Ca 2502/22|Uzasadnienie|27|https://www.saos.org.pl/judgments/541140
 531309|2024-02-27|SO|III Ca 1476/22|Uzasadnienie|27|https://www.saos.org.pl/judgments/531309

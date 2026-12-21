@@ -1,5 +1,6 @@
 saos_id|date|court|case_number|type|score|saos_url
 108569|2008-12-17|TK|P 16/08|Wyrok|98|https://www.saos.org.pl/judgments/108569
+557092|2025-11-05|SO|I ACa 455/23|Wyrok|56|https://www.saos.org.pl/judgments/557092
 486967|2023-04-19|SO|I ACa 518/21|Wyrok|56|https://www.saos.org.pl/judgments/486967
 424447|2020-07-24|SO|I ACa 490/19|Wyrok|56|https://www.saos.org.pl/judgments/424447
 410264|2020-02-27|SO|V ACa 621/19|Wyrok|56|https://www.saos.org.pl/judgments/410264
@@ -39,6 +40,9 @@ saos_id|date|court|case_number|type|score|saos_url
 75|2012-09-27|SO|I ACa 846/12|Wyrok|56|https://www.saos.org.pl/judgments/75
 52470|2012-05-31|SO|V ACa 458/12|Wyrok|56|https://www.saos.org.pl/judgments/52470
 160686|2015-01-09|KIO|KIO 2704/14|Wyrok|44|https://www.saos.org.pl/judgments/160686
+556984|2026-10-08|SO|II W 136/26|Wyrok|40|https://www.saos.org.pl/judgments/556984
+550189|2026-05-05|SO|II W 869/24|Wyrok|40|https://www.saos.org.pl/judgments/550189
+556991|2026-01-07|SO|II W 967/25|Wyrok|40|https://www.saos.org.pl/judgments/556991
 543188|2025-10-31|SO|II W 120/25|Wyrok|40|https://www.saos.org.pl/judgments/543188
 538945|2025-01-22|SO|II W 588/24|Wyrok|40|https://www.saos.org.pl/judgments/538945
 442638|2021-04-20|SO|IV Ka 255/21|Wyrok|40|https://www.saos.org.pl/judgments/442638
@@ -60,6 +64,10 @@ saos_id|date|court|case_number|type|score|saos_url
 433697|2020-11-06|SO|XV Ca 161/20|Postanowienie|31|https://www.saos.org.pl/judgments/433697
 262028|2016-12-28|SO|VI Cz 1669/16|Postanowienie|31|https://www.saos.org.pl/judgments/262028
 248205|2016-05-25|SO|II Ca 1618/15|Postanowienie|31|https://www.saos.org.pl/judgments/248205
+556978|2026-08-31|SO|II K 892/25|Zarządzenie|27|https://www.saos.org.pl/judgments/556978
+550862|2026-07-13|SO|II K 676/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/550862
+556992|2026-06-23|SO|II W 967/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/556992
+550188|2026-05-05|SO|II W 869/24|Uzasadnienie|27|https://www.saos.org.pl/judgments/550188
 461489|2021-08-23|SO|III Ca 1869/20|Uzasadnienie|27|https://www.saos.org.pl/judgments/461489
 423862|2020-05-21|SO|IV Ka 113/20|Uzasadnienie|27|https://www.saos.org.pl/judgments/423862
 216507|2016-04-06|SO|XIII Ga 685/15|Uzasadnienie|27|https://www.saos.org.pl/judgments/216507

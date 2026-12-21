@@ -22,8 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-05-26 |
 | Data wydania | 2026-06-01 |
-| Wejście w życie | 2026-06-16 |
-| Ostatnia zmiana | 2026-06-02 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000718) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/718/text.pdf) |
 
 Do terenów będących w posiadaniu miasta zalicza się:

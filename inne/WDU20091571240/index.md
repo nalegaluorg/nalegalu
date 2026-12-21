@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2009-08-27 |
 | Data wydania | 2009-09-24 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-12-07 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20091571240) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2009/1240/text.pdf) |
 
 ### DZIAŁ I Zasady finansów publicznych
@@ -57,7 +57,7 @@ source: pdf
 - **4)** odrębnych ustawach – rozumie się przez to ustawy inne niż niniejsza ustawa oraz ustawa budżetowa;
 - **5)** środkach europejskich – rozumie się przez to środki, o których mowa w art. 5 ust. 3 pkt 1, 2, 4 i 5a–5d;
 - **5a)** zasobach własnych Unii Europejskiej – rozumie się przez to środki określone w decyzji, o której mowa w art. 311 Traktatu o funkcjonowaniu Unii Europejskiej;
-- **6)** organizacjach pozarządowych – rozumie się przez to organizacje pozarządowe oraz podmioty wymienione w art. 3 ust. 3 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2024 r. poz. 1491, 1761 i 1940);
+- **6)** organizacjach pozarządowych – rozumie się przez to organizacje pozarządowe oraz podmioty wymienione w art. 3 ust. 3 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2025 r. poz. 1338 oraz z 2026 r. poz. 1040);
 - **7)** jednostce w dziale – rozumie się przez to jednostkę sektora finansów publicznych podległą ministrowi kierującemu określonym działem administracji rządowej lub przez niego nadzorowaną lub jednostkę sektora finansów publicznych obsługującą organ podległy ministrowi kierującemu określonym działem administracji rządowej lub przez niego nadzorowany;
 - **8)** dysponencie części budżetowej – rozumie się przez to kierowników jednostek oraz organy wymienione w art. 139 ust. 2, właściwych ministrów, kierowników urzędów centralnych, wojewodów oraz kierowników państwowych jednostek organizacyjnych, o których mowa w art. 114 ust. 3 pkt 2, dysponujących częściami budżetu państwa;
 - **9)** scenariuszu makroekonomicznym – rozumie się przez to scenariusz przedstawiający realistyczne prognozy makroekonomiczne, obejmujące w szczególności założenia dotyczące kształtowania się: podstawowych wielkości makroekonomicznych oraz celów dotyczących deficytu i długu sektora instytucji rządowych i samorządowych w rozumieniu rozporządzenia Rady (WE) nr 479/2009 z dnia 25 maja 2009 r. o stosowaniu Protokołu w sprawie procedury dotyczącej nadmiernego deficytu załączonego do Traktatu ustanawiającego Wspólnotę Europejską (Dz. Urz. UE L 145 z 10.06.2009, str. 1, z późn. zm. ), państwowego długu publicznego oraz poziomu kwoty wydatków, o której mowa w art. 112aa ust. 1.
@@ -76,7 +76,7 @@ source: pdf
 
 - **1)** operacji finansowych związanych z wykonywaniem budżetu państwa i budżetu środków europejskich, w tym z zakresu obsługi bankowej,
 - **2)** operacji finansowych w zakresie środków, o których mowa w art. 5 ust. 1 pkt 2 i 3,
-- **3)** zaciągania pożyczek i kredytów, emisji skarbowych papierów wartościowych oraz innych operacji związanych bezpośrednio z zarządzaniem długiem Skarbu Państwa – nie stosuje się przepisu art. 18 ust. 1 ustawy z dnia 15 grudnia 2016 r. o Prokuratorii Generalnej Rzeczypospolitej Polskiej (Dz. U. z 2024 r. poz. 1192 oraz z 2025 r. poz. 1172).
+- **3)** zaciągania pożyczek i kredytów, emisji skarbowych papierów wartościowych oraz innych operacji związanych bezpośrednio z zarządzaniem długiem Skarbu Państwa – nie stosuje się przepisu art. 18 ust. 1 ustawy z dnia 15 grudnia 2016 r. o Prokuratorii Generalnej Rzeczypospolitej Polskiej (Dz. U. z 2024 r. poz. 1192, z 2025 r. poz. 1172 oraz z 2026 r. poz. 370).
 
 **Art. 4.**
 
@@ -101,7 +101,7 @@ source: pdf
 
 - **1)** dochody publiczne;
 - **2)** środki pochodzące z budżetu Unii Europejskiej oraz niepodlegające zwrotowi środki z pomocy udzielanej przez państwa członkowskie Europejskiego Porozumienia o Wolnym Handlu (EFTA);
-- **2a)** środki, o których mowa w art. 3b ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju (Dz. U. z 2025 r. poz. 198);
+- **2a)** środki, o których mowa w art. 3b ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju (Dz. U. z 2025 r. poz. 198 i 1846);
 - **2b)** środki, o których mowa w art. 202 ust. 4;
 - **2c)** środki finansowe, odsetki i inne przychody, a także zyski, o których mowa w art. 50d ust. 1 ustawy z dnia 20 lutego 2015 r. o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich w ramach Programu Rozwoju Obszarów Wiejskich na lata 2014–2020 (Dz. U. z 2023 r. poz. 2298 oraz z 2026 r. poz. 680);
 - **3)** środki pochodzące ze źródeł zagranicznych niepodlegające zwrotowi, inne niż wymienione w pkt 2;
@@ -142,11 +142,11 @@ source: pdf
 
 - **3)** środki przeznaczone na realizację programów przedakcesyjnych oraz Programu Środki Przejściowe;
 - **4)** środki na realizację wspólnej polityki rolnej;
-- **5)** środki przeznaczone na realizację: określającym przepisy ogólne w sprawie ustanowienia Europejskiego Instrumentu Sąsiedztwa i Partnerstwa (Dz. Urz. UE L 310 z 09.11.2006, str. 1) oraz programów Europejskiego Instrumentu Sąsiedztwa, ustanawiającym Instrument na rzecz Odbudowy i Zwiększania Odporności (Dz. Urz. UE L 57 z 18.02.2021, str. 17, z późn. zm. ), związanych z wniesieniem wkładu państwa członkowskiego do programów zarządzanych centralnie przez Komisję Europejską;
+- **5)** środki przeznaczone na realizację: ustanawiającym Instrument na rzecz Odbudowy i Zwiększania Odporności (Dz. Urz. UE L 57 z 18.02.2021, str. 17, z późn. zm. ), związanych z wniesieniem wkładu państwa członkowskiego do programów zarządzanych centralnie przez Komisję Europejską;
     - **a)** programów w ramach celu Europejska Współpraca Terytorialna oraz celu Europejska Współpraca Terytorialna (Interreg),
-    - **b)** programów, o których mowa w rozporządzeniu Parlamentu Europejskiego i Rady (WE) nr 1638/2006 z dnia 24 października 2006 r.
+    - **b)** programów, o których mowa w rozporządzeniu Parlamentu Europejskiego i Rady (WE) nr 1638/2006 z dnia 24 października 2006 r. określającym przepisy ogólne w sprawie ustanowienia Europejskiego Instrumentu Sąsiedztwa i Partnerstwa (Dz. Urz. UE L 310 z 09.11.2006, str. 1) oraz programów Europejskiego Instrumentu Sąsiedztwa,
     - **c)** Norweskiego Mechanizmu Finansowego 2004–2009,
-    - **d)** Mechanizmu Finansowego Europejskiego Obszaru Gospodarczego 2004–2009,
+    - **d)** Mechanizmu Finansowego Europejskiego Obszaru Gospodarczego 2004– 2009,
     - **e)** inwestycji finansowanych ze środków wsparcia o charakterze bezzwrotnym, o którym mowa w rozporządzeniu Parlamentu Europejskiego i Rady (UE) 2021/241 z dnia 12 lutego 2021 r.
 
 - **5a)** środki przeznaczone na realizację Inicjatywy na rzecz zatrudnienia ludzi młodych 2014–2020;
@@ -212,7 +212,7 @@ source: pdf
 
 1. Jednostki budżetowe, samorządowe zakłady budżetowe, agencje wykonawcze, instytucje gospodarki budżetowej i państwowe fundusze celowe stosują zasady gospodarki finansowej określone w niniejszej ustawie.
 
-2. Do jednostek sektora finansów publicznych, o których mowa w art. 9 pkt 8–15, działających na podstawie odrębnych ustaw stanowiących podstawę ich utworzenia przepisy niniejszej ustawy stosuje się odpowiednio.
+2. Do jednostek sektora finansów publicznych, o których mowa w art. 9 pkt 8– 15, działających na podstawie odrębnych ustaw stanowiących podstawę ich utworzenia przepisy niniejszej ustawy stosuje się odpowiednio.
 
 **Art. 11.**
 
@@ -224,7 +224,7 @@ source: pdf
 
 **Art. 11a.**
 
-1. Państwowe jednostki budżetowe, dla których organem prowadzącym są organy administracji państwowej, prowadzące działalność określoną w ustawie z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2025 r. poz. 1043 i 1160) gromadzą na wydzielonym rachunku dochody uzyskiwane:
+1. Państwowe jednostki budżetowe, dla których organem prowadzącym są organy administracji państwowej, prowadzące działalność określoną w ustawie z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2026 r. poz. 820, 904, 982, 1036 i 1123) gromadzą na wydzielonym rachunku dochody uzyskiwane:
 
 - **1)** ze spadków, zapisów i darowizn w postaci pieniężnej na rzecz jednostki budżetowej;
 - **2)** z odszkodowań i wpłat za utracone lub uszkodzone mienie będące w zarządzie bądź użytkowaniu jednostki budżetowej;
@@ -254,7 +254,9 @@ source: pdf
 
 2. Tworząc jednostkę budżetową, organ, o którym mowa w ust. 1, nadaje jej statut, chyba że odrębne ustawy stanowią inaczej, oraz określa mienie przekazywane tej jednostce w zarząd.
 
-3. Likwidując jednostkę budżetową, organ, o którym mowa w ust. 1, określa przeznaczenie mienia znajdującego się w zarządzie tej jednostki, z zastrzeżeniem ust. 7. W przypadku państwowej jednostki budżetowej decyzja o przeznaczeniu tego mienia jest podejmowana w porozumieniu z ministrem właściwym do spraw aktywów państwowych.
+3. Likwidując jednostkę budżetową, organ, o którym mowa w ust. 1, określa przeznaczenie mienia znajdującego się w zarządzie tej jednostki, z zastrzeżeniem ust.
+
+7. W przypadku państwowej jednostki budżetowej decyzja o przeznaczeniu tego mienia jest podejmowana w porozumieniu z ministrem właściwym do spraw aktywów państwowych.
 
 4. Z zastrzeżeniem ust. 7, należności i zobowiązania likwidowanej:
 
@@ -407,7 +409,7 @@ source: pdf
 
 1. Agencja wykonawcza jest obowiązana corocznie wpłacać do budżetu państwa, na rachunek bieżący dochodów państwowej jednostki budżetowej obsługującej ministra sprawującego nadzór nad tą agencją, nadwyżkę środków finansowych ustaloną na koniec roku, pozostającą po uregulowaniu zobowiązań podatkowych, z zastrzeżeniem ust. 3.
 
-2. Nadwyżkę, o której mowa w ust. 1, agencja wykonawcza przekazuje niezwłocznie po uregulowaniu zobowiązań wymagalnych z okresu sprawozdawczego, nie później jednak niż do dnia 30 czerwca roku następującego po roku, w którym nadwyżka powstała.
+2. Nadwyżkę, o której mowa w ust. 1, agencja wykonawcza przekazuje niezwłocznie po uregulowaniu zobowiązań wymagalnych z okresu sprawozdawczego, niepóźniej jednak niż do dnia 30 czerwca roku następującego po roku, w którym nadwyżka powstała.
 
 3. W szczególnie uzasadnionych przypadkach wynikających z konieczności zapewnienia sprawnego i pełnego wykonywania zadań agencji wykonawczej Rada Ministrów może, na wniosek ministra sprawującego nadzór nad agencją wykonawczą, wyrazić zgodę, w formie uchwały, na niewpłacenie nadwyżki, o której mowa w ust. 1.
 
@@ -470,7 +472,7 @@ source: pdf
 - **1)** jeżeli nie spowodują one zwiększenia dotacji z budżetu państwa i pogorszenia planowanego wyniku finansowego brutto instytucji gospodarki budżetowej;
 - **2)** powodujące zwiększenie:
     - **a)** łącznych kwot przychodów i kosztów lub łącznych kwot dochodów i wydatków, lub
-    - **b)** planowanych wydatków ponad planowane dochody, jednak nie więcej niż o wysokość środków pieniężnych z poprzednich okresów, pozostających w dyspozycji instytucji gospodarki budżetowej, lub
+    - **b)** planowanych wydatków ponad planowane dochody, jednak niewięcej niż o wysokość środków pieniężnych z poprzednich okresów, pozostających w dyspozycji instytucji gospodarki budżetowej, lub
     - **c)** uposażeń i wynagrodzeń ze stosunku pracy;
 
 - **3)** dotyczące środków przeznaczonych na realizację programów finansowanych z udziałem środków, o których mowa w art. 5 ust. 1 pkt 2.
@@ -516,7 +518,8 @@ source: pdf
 - **3)** przygotowanie i nadanie regulaminu organizacyjnego instytucji gospodarki budżetowej;
 - **4)** przygotowanie projektu rocznego planu finansowego;
 - **5)** przygotowanie rocznego sprawozdania finansowego instytucji gospodarki budżetowej;
-- **6)** przygotowanie rocznego sprawozdania z działalności instytucji gospodarki budżetowej, którego zakres informacyjny określa art. 49 ust. 2 i 3 ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2023 r. poz. 120, z późn. zm. ).
+- **6)** przygotowanie rocznego sprawozdania z działalności instytucji gospodarki budżetowej, którego zakres informacyjny określa art. 49 ust. 2 i 3 ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2026 r. poz. 522, 640, 644 i
+- **1206)** .
 
 3. Projekt rocznego planu finansowego jest przekazywany organowi wykonującemu funkcje organu założycielskiego, w trybie i terminach określonych w przepisach dotyczących prac nad projektem ustawy budżetowej.
 
@@ -584,7 +587,7 @@ source: pdf
 
 - **1)** powodujących zwiększenie:
     - **a)** łącznych kwot przychodów i kosztów lub łącznych kwot dochodów i wydatków, lub
-    - **b)** planowanych wydatków ponad planowane dochody, jednak nie więcej niż o wysokość środków pieniężnych z poprzednich okresów, pozostających w dyspozycji państwowego funduszu celowego, lub
+    - **b)** planowanych wydatków ponad planowane dochody, jednak niewięcej niż o wysokość środków pieniężnych z poprzednich okresów, pozostających w dyspozycji państwowego funduszu celowego, lub
     - **c)** uposażeń i wynagrodzeń ze stosunku pracy – za zgodą Ministra Finansów i następnie po uzyskaniu przez dysponenta państwowego funduszu celowego opinii sejmowej komisji właściwej do spraw budżetu;
 
 - **2)** dotyczących środków przeznaczonych na realizację programów finansowanych z udziałem środków, o których mowa w art. 5 ust. 1 pkt 2, za zgodą Ministra Finansów.
@@ -674,10 +677,11 @@ source: pdf
     - **d)** informacji o wykonaniu budżetu państwa za okresy miesięczne;
 
 - **4)** jawność debaty nad projektem uchwały w sprawie wieloletniej prognozy finansowej jednostki samorządu terytorialnego;
-- **5)** podawanie do publicznej wiadomości przez jednostki sektora finansów publicznych informacji dotyczących: <d) umowy, o której mowa w art. 34a ust. 1;>
+- **5)** podawanie do publicznej wiadomości przez jednostki sektora finansów publicznych informacji dotyczących:
     - **a)** zakresu zadań lub usług wykonywanych lub świadczonych przez jednostkę oraz wysokości środków publicznych przekazanych na ich realizację,
     - **b)** zasad i warunków świadczenia usług dla podmiotów uprawnionych,
-    - **c)** zasad odpłatności za świadczone usługi;
+    - **c)** zasad odpłatności za świadczone usługi,
+    - **d)** umowy, o której mowa w art. 34a ust. 1;
 
 - **6)** zapewnianie radnym danej jednostki samorządu terytorialnego dostępu do:
     - **a)** dowodów księgowych i dokumentów inwentaryzacyjnych – z zachowaniem przepisów o rachunkowości oraz o ochronie danych osobowych,
@@ -696,7 +700,7 @@ source: pdf
 
 1. Kierownik jednostki sektora finansów publicznych, zwany dalej „kierownikiem jednostki”, udostępnia i aktualizuje w Centralnym Rejestrze Umów Jednostek Sektora Finansów Publicznych, zwanym dalej „Centralnym Rejestrem Umów JSFP”, informacje o umowie zawartej przez jednostkę sektora finansów publicznych lub na jej rzecz, jeżeli umowa ta spełnia łącznie następujące warunki:
 
-- **1)** stanowi zamówienie w rozumieniu art. 7 pkt 32 ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2024 r. poz. 1320, z późn. zm. );
+- **1)** stanowi zamówienie w rozumieniu art. 7 pkt 32 ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2026 r. poz. 793);
 - **2)** została zawarta w formie pisemnej, dokumentowej, elektronicznej albo innej formie szczególnej.
 
 2. W przypadku gdy umowa została zawarta na rzecz jednostki sektora finansów publicznych, obowiązki, o których mowa w ust. 1, wykonuje kierownik jednostki, na rzecz której zawarto tę umowę.
@@ -707,20 +711,20 @@ source: pdf
 
 5. W Centralnym Rejestrze Umów JSFP nie zamieszcza się informacji o umowie:
 
-- **1)** zawartej przez:
+- **1)** zawartej przez: poz. 788) lub na jej rzecz,
     - **a)** Agencję Bezpieczeństwa Wewnętrznego, Agencję Wywiadu, Służbę Kontrwywiadu Wojskowego, Służbę Wywiadu Wojskowego lub Centralne Biuro Antykorupcyjne, lub na ich rzecz,
-    - **b)** placówkę zagraniczną Rzeczypospolitej Polskiej w rozumieniu art. 7 pkt 7 ustawy z dnia 21 stycznia 2021 r. o służbie zagranicznej (Dz. U. z 2024 r. poz. 1691 i 1840) lub na jej rzecz,
+    - **b)** placówkę zagraniczną Rzeczypospolitej Polskiej w rozumieniu art. 7 pkt 7 ustawy z dnia 21 stycznia 2021 r. o służbie zagranicznej (Dz. U. z 2026 r.
     - **c)** jednostkę organizacyjną podległą Ministrowi Obrony Narodowej lub na jej rzecz;
 
 - **2)** o której mowa w art. 11 ust. 2 pkt 1 ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych;
 - **3)** dotyczącej zamówień, o których mowa w art. 14 ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych;
 - **4)** dotyczącej czynności operacyjno-rozpoznawczych finansowanych z funduszu operacyjnego i podejmowanych przez jednostki uprawnione na podstawie odrębnych ustaw;
-- **5)** w dziedzinie obronności i bezpieczeństwa lub której udostępnienie, uwzględniając w szczególności możliwość agregacji tych informacji, może zagrażać interesom państwa albo wywrzeć niekorzystny wpływ w zakresie bezpieczeństwa lub obronności, w tym w zakresie: z 2023 r. poz. 122, z późn. zm. );
+- **5)** w dziedzinie obronności i bezpieczeństwa lub której udostępnienie, uwzględniając w szczególności możliwość agregacji tych informacji, może zagrażać interesom państwa albo wywrzeć niekorzystny wpływ w zakresie bezpieczeństwa lub obronności, w tym w zakresie: poz. 574, 815 i 1206);
     - **a)** zabezpieczenia granicy państwowej,
-    - **b)** zapewnienia bezpieczeństwa paliwowego państwa i bezpieczeństwa gazowego państwa w rozumieniu odpowiednio art. 2 ust. 1 pkt 1 i 1a ustawy z dnia 16 lutego 2007 r. o zapasach ropy naftowej, produktów naftowych i gazu ziemnego oraz zasadach postępowania w sytuacjach zagrożenia bezpieczeństwa paliwowego państwa i zakłóceń na rynku naftowym (Dz. U. z 2024 r. poz. 1281 oraz z 2025 r. poz. 1168 i 1303),
-    - **c)** bezpieczeństwa infrastruktury krytycznej w rozumieniu art. 3 pkt 2 ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym (Dz. U.
+    - **b)** zapewnienia bezpieczeństwa paliwowego państwa i bezpieczeństwa gazowego państwa w rozumieniu odpowiednio art. 2 ust. 1 pkt 1 i 1a ustawy z dnia 16 lutego 2007 r. o zapasach ropy naftowej, produktów naftowych i gazu ziemnego oraz zasadach postępowania w sytuacjach zagrożenia bezpieczeństwa paliwowego państwa i zakłóceń na rynku naftowym (Dz. U. z 2026 r. poz. 599 i 900),
+    - **c)** bezpieczeństwa infrastruktury krytycznej w rozumieniu art. 3 pkt 2 ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym (Dz. U. z 2026 r.
 
-- **6)** o udzielanie świadczeń opieki zdrowotnej, zamieszczanej na stronie internetowej Narodowego Funduszu Zdrowia na podstawie art. 135 ust. 2 pkt 1 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2025 r. poz. 1461, 1537 i 1739).
+- **6)** o udzielanie świadczeń opieki zdrowotnej, zamieszczanej na stronie internetowej Narodowego Funduszu Zdrowia na podstawie art. 135 ust. 2 pkt 1 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2025 r. poz. 1461, z późn. zm. ).
 
 6. Kierownik jednostki może udostępniać i aktualizować w Centralnym Rejestrze Umów JSFP również informacje o umowie, o której mowa w ust. 1 pkt 1, niespełniającej warunku określonego w ust. 1 pkt 2.
 
@@ -737,11 +741,11 @@ source: pdf
 - **9)** podstawę prawną nieudostępnienia informacji o umowie oraz organ lub osobę, które dokonały wyłączenia jawności danej informacji – w przypadku, o którym mowa w ust. 8;
 - **10)** podstawę dokonania aktualizacji informacji określonych w pkt 1–9, o ile dokonano takiej aktualizacji.
 
-8. W Centralnym Rejestrze Umów JSFP nie udostępnia się informacji o umowie, co do których prawo do informacji publicznej podlega ograniczeniu na podstawie art. 5 ust. 1 i 2–2b ustawy z dnia 6 września 2001 r. o dostępie do informacji publicznej (Dz. U. z 2022 r. poz. 902).
+8. W Centralnym Rejestrze Umów JSFP nie udostępnia się informacji o umowie, co do których prawo do informacji publicznej podlega ograniczeniu na podstawie art. 5 ust. 1 i 2–2b ustawy z dnia 6 września 2001 r. o dostępie do informacji publicznej (Dz. U. z 2022 r. poz. 902 oraz z 2025 r. poz. 1844).
 
 9. W Centralnym Rejestrze Umów JSFP mogą być udostępniane i aktualizowane informacje o umowie inne niż określone w ust. 7, niestanowiące danych osobowych.
 
-10. Informacje o umowie udostępnia się i aktualizuje w Centralnym Rejestrze Umów JSFP bez zbędnej zwłoki, nie później jednak niż w terminie 30 dni odpowiednio od dnia zawarcia umowy lub zaistnienia zmiany informacji o umowie, przy czym do tego terminu nie wlicza się dni, w których wystąpiła awaria, o której mowa w art. 34b ust. 2.
+10. Informacje o umowie udostępnia się i aktualizuje w Centralnym Rejestrze Umów JSFP bez zbędnej zwłoki, niepóźniej jednak niż w terminie 30 dni odpowiednio od dnia zawarcia umowy lub zaistnienia zmiany informacji o umowie, przy czym do tego terminu nie wlicza się dni, w których wystąpiła awaria, o której mowa w art. 34b ust. 2.
 
 11. Centralny Rejestr Umów JSFP jest jawny.
 
@@ -878,8 +882,8 @@ source: pdf
 
 - **1)** dochody i wydatki ujmuje się w terminie ich zapłaty, niezależnie od rocznego budżetu, którego dotyczą;
 - **2)** ujmuje się również wszystkie etapy rozliczeń poprzedzające płatność dochodów i wydatków, a w zakresie wydatków i kosztów – także zaangażowanie środków;
-- **3)** odsetki od nieterminowych płatności nalicza się i ewidencjonuje nie później niż na koniec każdego kwartału;
-- **4)** wyceny składników aktywów i pasywów wyrażonych w walutach obcych dokonuje się nie później niż na koniec kwartału.
+- **3)** odsetki od nieterminowych płatności nalicza się i ewidencjonuje niepóźniej niż na koniec każdego kwartału;
+- **4)** wyceny składników aktywów i pasywów wyrażonych w walutach obcych dokonuje się niepóźniej niż na koniec kwartału.
 
 3. Szczególne zasady rachunkowości dla jednostek, o których mowa w ust. 2, dotyczą:
 
@@ -978,7 +982,7 @@ source: pdf
 
 4. Jednostki sektora finansów publicznych zawierają umowy, których przedmiotem są usługi, dostawy lub roboty budowlane, na zasadach określonych w przepisach o zamówieniach publicznych, o ile odrębne przepisy nie stanowią inaczej.
 
-**Art. 45.** Ze środków publicznych nie można tworzyć fundacji na podstawie ustawy z dnia 6 kwietnia 1984 r. o fundacjach (Dz. U. z 2023 r. poz. 166).
+**Art. 45.** Ze środków publicznych nie można tworzyć fundacji na podstawie ustawy z dnia 6 kwietnia 1984 r. o fundacjach (Dz. U. z 2023 r. poz. 166 oraz z 2026 r. poz. 316).
 
 **Art. 46.**
 
@@ -999,7 +1003,7 @@ source: pdf
 
 1a. Samodzielne publiczne zakłady opieki zdrowotnej, dla których podmiotem tworzącym jest jednostka samorządu terytorialnego, samorządowe instytucje kultury oraz samorządowe osoby prawne, o których mowa w art. 9 pkt 14, z wyłączeniem wojewódzkich funduszy ochrony środowiska i gospodarki wodnej, mogą dokonywać lokat wolnych środków, z wyjątkiem środków pochodzących z dotacji z budżetu, także w formie depozytu u jednostki samorządu terytorialnego.
 
-1b. Jednostki sektora finansów publicznych, o których mowa w art. 9 pkt 11, mogą dokonywać lokat wolnych środków w sposób, o którym mowa w ust. 1 pkt 3, na okres nie dłuższy niż 3 dni. Ograniczenie w zakresie terminu lokowania, o którym mowa w zdaniu pierwszym, nie dotyczy środków w walutach obcych.
+1b. Jednostki sektora finansów publicznych, o których mowa w art. 9 pkt 11, mogą dokonywać lokat wolnych środków w sposób, o którym mowa w ust. 1 pkt 3, na okres niedłuższy niż 3 dni. Ograniczenie w zakresie terminu lokowania, o którym mowa w zdaniu pierwszym, nie dotyczy środków w walutach obcych.
 
 2. Jednostki sektora finansów publicznych, o których mowa w art. 9 pkt 5, 6, 9 i 12, samodzielne publiczne zakłady opieki zdrowotnej, dla których podmiotem tworzącym jest minister, centralny organ administracji rządowej, wojewoda lub uczelnia medyczna, państwowe instytucje kultury, państwowe osoby prawne, o których mowa w art. 9 pkt 14, oraz wojewódzkie fundusze ochrony środowiska i gospodarki wodnej dokonują lokat wolnych środków, z wyjątkiem środków pochodzących z dotacji z budżetu, w formie depozytu u Ministra Finansów.
 
@@ -1053,23 +1057,25 @@ source: pdf
 - **2)** zasobów własnych Unii Europejskiej oraz obligatoryjnych składek wpłacanych do organizacji międzynarodowych;
 - **3)** na realizację programów finansowanych z udziałem środków, o których mowa w art. 5 ust. 1 pkt 2 i 3, w tym wydatków budżetu środków europejskich;
 - **4)** wypłat i obsługi świadczeń rodzinnych, rodzicielskich świadczeń uzupełniających, świadczeń z funduszu alimentacyjnego, świadczenia wychowawczego oraz finansowania składek na ubezpieczenia emerytalne i rentowe za osoby pobierające świadczenie pielęgnacyjne lub specjalny zasiłek opiekuńczy;
-- **4a)** (uchylony) 4b) wypłat i obsługi świadczenia wspierającego, o którym mowa w ustawie z dnia 7 lipca 2023 r. o świadczeniu wspierającym (Dz. U. poz. 1429 i 2760 oraz z 2025 r. poz. 619);
-- **4c)** wypłat i obsługi świadczeń „aktywny rodzic”, o których mowa w ustawie z dnia 15 maja 2024 r. o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka – „Aktywny rodzic” (Dz. U. poz. 858 oraz z 2025 r. poz. 619 i 1083);
+- **4a)** (uchylony) 4b) wypłat i obsługi świadczenia wspierającego, o którym mowa w ustawie z dnia 7 lipca 2023 r. o świadczeniu wspierającym (Dz. U. z 2026 r. poz. 873);
+- **4c)** wypłat i obsługi świadczeń „aktywny rodzic”, o których mowa w ustawie z dnia 15 maja 2024 r. o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka – „Aktywny rodzic” (Dz. U. z 2026 r. poz. 532 i 1123);
 - **5)** składek na ubezpieczenie społeczne za osoby przebywające na urlopach wychowawczych i macierzyńskich oraz za osoby niepełnosprawne;
 - **6)** świadczeń emerytalno-rentowych funkcjonariuszy i uprawnionych członków ich rodzin oraz uposażeń sędziów i prokuratorów w stanie spoczynku;
 - **6a)** świadczenia pieniężnego, o którym mowa w ustawie z dnia 8 lutego 2023 r. o świadczeniu pieniężnym przysługującym członkom rodziny funkcjonariuszy lub żołnierzy zawodowych, których śmierć nastąpiła w związku ze służbą albo podjęciem poza służbą czynności ratowania życia lub zdrowia ludzkiego albo mienia (Dz. U. poz. 658);
 - **6b)** świadczenia ratowniczego, o którym mowa w:
-    - **a)** art. 16 ust. 1 ustawy z dnia 17 grudnia 2021 r. o ochotniczych strażach pożarnych (Dz. U. z 2025 r. poz. 244 i 900 oraz z 2026 r. poz. 180),
+    - **a)** art. 16 ust. 1 ustawy z dnia 17 grudnia 2021 r. o ochotniczych strażach pożarnych (Dz. U. z 2025 r. poz. 244 i 900 oraz z 2026 r. poz. 180, 426 i
+
+- **1159)** ,
     - **b)** art. 11a ust. 1 ustawy z dnia 18 sierpnia 2011 r. o bezpieczeństwie i ratownictwie w górach i na zorganizowanych terenach narciarskich (Dz. U. z 2023 r. poz. 1154);
 
 - **7)** dotacji dla Funduszu Ubezpieczeń Społecznych, Funduszu Emerytur Pomostowych i Funduszu Emerytalno-Rentowego Kasy Rolniczego Ubezpieczenia Społecznego na sfinansowanie wypłat świadczeń emerytalno-rentowych gwarantowanych przez państwo;
-- **7a)** dotacji celowej dla Funduszu Solidarnościowego na dofinansowanie świadczenia uzupełniającego, kosztów obsługi wypłaty tego świadczenia, kosztów obsługi wniosku o świadczenie uzupełniające oraz kosztów świadczeń zdrowotnych związanych z wydawaniem orzeczeń dla osób niezdolnych do samodzielnej egzystencji, o których mowa w art. 11 ust. 1 ustawy z dnia 31 lipca 2019 r. o świadczeniu uzupełniającym dla osób niezdolnych do samodzielnej egzystencji (Dz. U. z 2024 r. poz. 1649);
+- **7a)** dotacji celowej dla Funduszu Solidarnościowego na dofinansowanie świadczenia uzupełniającego, kosztów obsługi wypłaty tego świadczenia, kosztów obsługi wniosku o świadczenie uzupełniające oraz kosztów świadczeń zdrowotnych związanych z wydawaniem orzeczeń dla osób niezdolnych do samodzielnej egzystencji, o których mowa w art. 11 ust. 1 ustawy z dnia 31 lipca 2019 r. o świadczeniu uzupełniającym dla osób niezdolnych do samodzielnej egzystencji (Dz. U. z 2026 r. poz. 723);
 - **7b)** wypłat i obsługi kolejnego dodatkowego rocznego świadczenia pieniężnego, o którym mowa w art. 1 ustawy z dnia 26 maja 2023 r. o kolejnym dodatkowym rocznym świadczeniu pieniężnym dla emerytów i rencistów (Dz. U. z 2025 r. poz. 183);
 - **8)** wydatków obronnych w części budżetu państwa „obrona narodowa” oraz w dziale „obrona narodowa” w innych częściach budżetu państwa;
 - **9)** wydatków w części budżetu państwa „zdrowie” oraz w dziale „ochrona zdrowia” w innych częściach budżetu państwa;
 - **10)** wydatków w części budżetu państwa „subwencje ogólne dla jednostek samorządu terytorialnego”;
-- **11)** na realizację zadań, o których mowa w ustawie z dnia 5 grudnia 2024 r. o ochronie ludności i obronie cywilnej (Dz. U. poz. 1907);
-- **12)** rekompensaty, o której mowa w art. 36a ust. 1 ustawy z dnia 19 sierpnia 2011 r. o weteranach działań poza granicami państwa (Dz. U. z 2023 r. poz. 2112 oraz z 2025 r. poz. 1180).
+- **11)** na realizację zadań, o których mowa w ustawie z dnia 5 grudnia 2024 r. o ochronie ludności i obronie cywilnej (Dz. U. poz. 1907, z 2025 r. poz. 1705 oraz z 2026 r. poz. 646 i 815);
+- **12)** rekompensaty, o której mowa w art. 36a ust. 1 ustawy z dnia 19 sierpnia 2011 r. o weteranach działań poza granicami państwa (Dz. U. z 2026 r. poz. 111).
 
 7. Wejście w życie przepisów wykonawczych nie może skutkować zmianą limitu wydatków jednostek sektora finansów publicznych określonego w ustawie, na podstawie której wydawane są przepisy wykonawcze.
 
@@ -1110,7 +1116,17 @@ source: pdf
 
 3. Zmiany w zakresie przychodów i kosztów, o których mowa w ust. 2, wymagają dokonania zmian w rocznym planie finansowym.
 
-**Art. 53.** [1. Kierownik jednostki sektora finansów publicznych, zwany dalej „kierownikiem jednostki”,] <Kierownik jednostki> jest odpowiedzialny za całość gospodarki finansowej tej jednostki, z zastrzeżeniem ust. 5. 2. Kierownik jednostki może powierzyć określone obowiązki w zakresie gospodarki finansowej pracownikom jednostki. Przyjęcie obowiązków przez te osoby powinno być potwierdzone dokumentem w formie odrębnego imiennego upoważnienia albo wskazania w regulaminie organizacyjnym tej jednostki. 3. Minister właściwy do spraw zagranicznych może, w drodze zarządzenia, powierzyć określone obowiązki w zakresie gospodarki finansowej jednostki podległej temu ministrowi, mającej siedzibę poza granicami Rzeczypospolitej Polskiej, kierownikowi innej jednostki podległej temu ministrowi. Przepis ust. 2 stosuje się odpowiednio. 4. Kierownik jednostki, któremu powierzono zgodnie z ust. 3 określone obowiązki w zakresie gospodarki finansowej innej jednostki, jest odpowiedzialny za gospodarkę finansową tej jednostki w zakresie powierzonych obowiązków. 5. Kierownik jednostki obsługującej, o której mowa w art. 10b ust. 1 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. z 2025 r. poz. 1153), art. 6b ust. 1 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym (Dz. U. z 2024 r. poz. 107 i 1907) albo art. 8d ust. 1 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa (Dz. U. z 2025 r. poz. 581), jest odpowiedzialny za gospodarkę finansową oraz rachunkowość i sprawozdawczość jednostki obsługiwanej, o której mowa w art. 10a pkt 1 i 2 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym, art. 6a pkt 1 i 2 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym albo art. 8c pkt 1 i 2 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa w zakresie obowiązków powierzonych uchwałą, o której mowa w art. 10b ust. 2 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym, art. 6b ust. 2 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym i art. 8d ust. 2 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa albo porozumieniem, o którym mowa w art. 10b ust. 3 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym, art. 6b ust. 3 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym i art. 8d ust. 3 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa. Przepis ust. 2 stosuje się odpowiednio.
+**Art. 53.**
+
+1. Kierownik jednostki jest odpowiedzialny za całość gospodarki finansowej tej jednostki, z zastrzeżeniem ust. 5.
+
+2. Kierownik jednostki może powierzyć określone obowiązki w zakresie gospodarki finansowej pracownikom jednostki. Przyjęcie obowiązków przez te osoby powinno być potwierdzone dokumentem w formie odrębnego imiennego upoważnienia albo wskazania w regulaminie organizacyjnym tej jednostki.
+
+3. Minister właściwy do spraw zagranicznych może, w drodze zarządzenia, powierzyć określone obowiązki w zakresie gospodarki finansowej jednostki podległej temu ministrowi, mającej siedzibę poza granicami Rzeczypospolitej Polskiej, kierownikowi innej jednostki podległej temu ministrowi. Przepis ust. 2 stosuje się odpowiednio.
+
+4. Kierownik jednostki, któremu powierzono zgodnie z ust. 3 określone obowiązki w zakresie gospodarki finansowej innej jednostki, jest odpowiedzialny za gospodarkę finansową tej jednostki w zakresie powierzonych obowiązków.
+
+5. Kierownik jednostki obsługującej, o której mowa w art. 10b ust. 1 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. z 2026 r. poz. 662 i 912), art. 6b ust. 1 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym (Dz. U. z 2025 r. poz. 1684 oraz z 2026 r. poz. 252 i 912), art. 8d ust. 1 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa (Dz. U. z 2026 r. poz. 720), art. 16b ust. 1 ustawy z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim (Dz. U. z 2025 r. poz. 186 oraz z 2026 r. poz. 912) i art. 22 ust. 1 ustawy z dnia 11 czerwca 2026 r. o związku metropolitalnym w województwie pomorskim (Dz. U. poz. 912), jest odpowiedzialny za gospodarkę finansową oraz rachunkowość i sprawozdawczość jednostki obsługiwanej, o której mowa w art. 10a pkt 1 i 2 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym, art. 6a pkt 1 i 2 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym, art. 8c pkt 1 i 2 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa, art. 16a ustawy z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim i art. 21 ustawy z dnia 11 czerwca 2026 r. o związku metropolitalnym w województwie pomorskim, w zakresie obowiązków powierzonych uchwałą, o której mowa w art. 10b ust. 2 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym, art. 6b ust. 2 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym, art. 8d ust. 2 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa, art. 16b ust. 2 ustawy z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim i art. 22 ust. 2 ustawy z dnia 11 czerwca 2026 r. o związku metropolitalnym w województwie pomorskim, albo porozumieniem, o którym mowa w art. 10b ust. 3 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym, art. 6b ust. 3 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym i art. 8d ust. 3 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa. Przepis ust. 2 stosuje się odpowiednio.
 
 **Art. 54.**
 
@@ -1134,7 +1150,7 @@ source: pdf
     - **c)** jest wpisana do rejestru biegłych rewidentów na podstawie odrębnych przepisów,
     - **d)** posiada certyfikat księgowy uprawniający do usługowego prowadzenia ksiąg rachunkowych albo świadectwo kwalifikacyjne uprawniające do usługowego prowadzenia ksiąg rachunkowych, wydane na podstawie odrębnych przepisów.
 
-2a. Jeżeli w ramach wspólnej obsługi, o której mowa w art. 10a ustawy z dnia 8 marca 1990 r. o samorządzie gminnym, art. 6a ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym i art. 8c ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa, jednostka obsługująca zaliczana do sektora finansów publicznych zapewnia realizację zadań głównego księgowego jednostki sektora finansów publicznych przez osobę spełniającą wymogi, o których mowa w ust. 2, w jednostce obsługiwanej nie zatrudnia się głównego księgowego.
+2a. Jeżeli w ramach wspólnej obsługi, o której mowa w art. 10a ustawy z dnia 8 marca 1990 r. o samorządzie gminnym, art. 6a ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym i art. 8c ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa, art. 16a ustawy z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim i art. 21 ustawy z dnia 11 czerwca 2026 r. o związku metropolitalnym w województwie pomorskim, jednostka obsługująca zaliczana do sektora finansów publicznych zapewnia realizację zadań głównego księgowego jednostki sektora finansów publicznych przez osobę spełniającą wymogi, o których mowa w ust. 2, w jednostce obsługiwanej nie zatrudnia się głównego księgowego.
 
 3. Dowodem dokonania przez głównego księgowego wstępnej kontroli, o której mowa w ust. 1 pkt 3, jest jego podpis złożony na dokumentach dotyczących danej operacji. Złożenie podpisu przez głównego księgowego na dokumencie, obok podpisu pracownika właściwego rzeczowo, oznacza, że:
 
@@ -1254,7 +1270,7 @@ source: pdf
     - **a)** instytucje zarządzające, organ odpowiedzialny za wdrożenie instrumentu „Łącząc Europę”, organ pełniący funkcję odpowiednio Krajowego Punktu Kontaktowego lub Krajowej Instytucji Koordynującej w programach finansowanych ze środków, o których mowa w art. 5 ust. 3 pkt 2,
     - **b)** będący jednostkami sektora finansów publicznych: operatorzy programów, instytucje pośredniczące, instytucje wdrażające lub instytucje, które podpisały z beneficjentem umowę o dofinansowanie, jeżeli posiadają upoważnienie od instytucji zarządzającej, organu odpowiedzialnego za wdrożenie instrumentu „Łącząc Europę”, organu pełniącego funkcję odpowiednio Krajowego Punktu Kontaktowego lub Krajowej Instytucji Koordynującej w programach finansowanych ze środków, o których mowa w art. 5 ust. 3 pkt 2, a w przypadku instytucji wdrażającej lub instytucji, która podpisała z beneficjentem umowę o dofinansowanie – od tak upoważnionych instytucji pośredniczącej lub operatora programu;
 
-- **3)** w stosunku do należności, o których mowa w art. 60 pkt 6a, których pobór należy do właściwości tego organu – naczelnik urzędu skarbowego, a w przypadku grzywien nałożonych w drodze mandatu karnego w postępowaniu w sprawach o wykroczenia skarbowe przez naczelnika urzędu celnoskarbowego – naczelnik urzędu skarbowego właściwy ze względu na miejsce zamieszkania ukaranego;
+- **3)** w stosunku do należności, o których mowa w art. 60 pkt 6a, których pobór należy do właściwości tego organu – naczelnik urzędu skarbowego, a w przypadku grzywien nałożonych w drodze mandatu karnego w postępowaniu w sprawach o wykroczenia skarbowe przez naczelnika urzędu celno-skarbowego – naczelnik urzędu skarbowego właściwy ze względu na miejsce zamieszkania ukaranego;
 - **4)** w stosunku do należności budżetów jednostek samorządu terytorialnego – wójt, burmistrz, prezydent miasta, starosta albo marszałek województwa;
 - **5)** w stosunku do należności stanowiących przychody państwowego funduszu celowego – dysponent państwowego funduszu celowego.
 
@@ -1263,7 +1279,7 @@ source: pdf
 3. Organami odwoławczymi są:
 
 - **1)** Minister Finansów – od decyzji wydanej w pierwszej instancji przez wojewodę;
-- **2)** organ pełniący funkcję instytucji zarządzającej w rozumieniu ustawy z dnia 12 marca 2004 r. o pomocy społecznej (Dz. U. z 2025 r. poz. 1214), zwanej dalej „ustawą o pomocy społecznej”, albo ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju, zwanej dalej „ustawą o zasadach prowadzenia polityki rozwoju”, albo ustawy z dnia 11 lipca 2014 r. o zasadach realizacji programów w zakresie polityki spójności finansowanych w perspektywie finansowej 2014–2020 (Dz. U. z 2020 r. poz. 818), zwanej dalej „ustawą o zasadach realizacji programów”, albo ustawy z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021–2027 (Dz. U. poz. 1079 oraz z 2024 r. poz. 1717), zwanej dalej „ustawą o zasadach realizacji programów 2021–2027”, organ odpowiedzialny za wdrożenie instrumentu „Łącząc Europę”, organ pełniący funkcję odpowiednio Krajowego Punktu Kontaktowego lub Krajowej Instytucji Koordynującej w programach finansowanych ze środków, o których mowa w art. 5 ust. 3 pkt 2 – od decyzji wydanej przez operatora programu, instytucję pośredniczącą, instytucję wdrażającą lub instytucję, która podpisała z beneficjentem umowę o dofinansowanie, będących jednostkami sektora finansów publicznych;
+- **2)** organ pełniący funkcję instytucji zarządzającej w rozumieniu ustawy z dnia 12 marca 2004 r. o pomocy społecznej (Dz. U. z 2026 r. poz. 639, 974 i 986), zwanej dalej „ustawą o pomocy społecznej”, albo ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju, zwanej dalej „ustawą o zasadach prowadzenia polityki rozwoju”, albo ustawy z dnia 11 lipca 2014 r. o zasadach realizacji programów w zakresie polityki spójności finansowanych w perspektywie finansowej 2014–2020 (Dz. U. z 2020 r. poz. 818), zwanej dalej „ustawą o zasadach realizacji programów”, albo ustawy z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021–2027 (Dz. U. z 2025 r. poz. 1733 i 1844 oraz z 2026 r. poz. 912), zwanej dalej „ustawą o zasadach realizacji programów 2021– 2027”, organ odpowiedzialny za wdrożenie instrumentu „Łącząc Europę”, organ pełniący funkcję odpowiednio Krajowego Punktu Kontaktowego lub Krajowej Instytucji Koordynującej w programach finansowanych ze środków, o których mowa w art. 5 ust. 3 pkt 2 – od decyzji wydanej przez operatora programu, instytucję pośredniczącą, instytucję wdrażającą lub instytucję, która podpisała z beneficjentem umowę o dofinansowanie, będących jednostkami sektora finansów publicznych;
 - **2a)** organ pełniący funkcję instytucji pośredniczącej w rozumieniu ustawy o zasadach prowadzenia polityki rozwoju – od decyzji wydanej przez instytucję wdrażającą, jeżeli rozpatrywanie odwołań od decyzji instytucji wdrażającej zostało powierzone przez organ, o którym mowa w pkt 2, instytucji pośredniczącej;
 - **3)** organ pełniący funkcję instytucji zarządzającej w rozumieniu ustawy z dnia 26 maja 2023 r. o wspieraniu zrównoważonego rozwoju sektora rybackiego z udziałem Europejskiego Funduszu Morskiego, Rybackiego i Akwakultury na lata 2021–2027 (Dz. U. poz. 1273) albo organ pełniący funkcję instytucji zarządzającej w rozumieniu ustawy z dnia 10 lipca 2015 r. o wspieraniu zrównoważonego rozwoju sektora rybackiego z udziałem Europejskiego Funduszu Morskiego i Rybackiego (Dz. U. z 2020 r. poz. 2140), albo organ pełniący funkcję instytucji zarządzającej w rozumieniu ustawy z dnia 3 kwietnia 2009 r. o wspieraniu zrównoważonego rozwoju sektora rybackiego z udziałem Europejskiego Funduszu Rybackiego (Dz. U. z 2021 r. poz. 664) – od decyzji wydanej przez instytucję pośredniczącą;
 - **3a)** dyrektor izby administracji skarbowej – od decyzji wydanej w pierwszej instancji przez naczelnika urzędu skarbowego;
@@ -1278,11 +1294,11 @@ source: pdf
 
 1. Zobowiązania z tytułu należności, o których mowa w art. 60, oraz zobowiązania wraz z odsetkami za zwłokę stanowiące dochód budżetu państwa podlegają, na wniosek zobowiązanego, potrąceniu z wzajemnej, bezspornej i wymagalnej wierzytelności zobowiązanego wobec Skarbu Państwa z tytułu:
 
-- **1)** prawomocnego wyroku sądowego wydanego na podstawie art. 417 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2025 r. poz. 1071 i
-- **1172)** , zwanej dalej „Kodeksem cywilnym”;
+- **1)** prawomocnego wyroku sądowego wydanego na podstawie art. 417 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795), zwanej dalej „Kodeksem cywilnym”;
 - **2)** prawomocnej ugody sądowej zawartej w związku z zaistnieniem okoliczności przewidzianych w art. 417 Kodeksu cywilnego;
 - **3)** nabycia przez Skarb Państwa nieruchomości na cele uzasadniające jej wywłaszczenie lub wywłaszczenia nieruchomości na podstawie przepisów o gospodarce nieruchomościami;
-- **4)** odszkodowania za niesłuszne skazanie, tymczasowe aresztowanie lub zatrzymanie, uzyskanego na podstawie ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2025 r. poz. 46, 304 i 1178);
+- **4)** odszkodowania za niesłuszne skazanie, tymczasowe aresztowanie lub zatrzymanie, uzyskanego na podstawie ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2026 r. poz. 490, 421, 638, 760, 882 i
+- **901)** ;
 - **5)** odszkodowania uzyskanego na podstawie przepisów o uznaniu za nieważne orzeczeń wydanych wobec osób represjonowanych za działalność na rzecz niepodległego bytu Państwa Polskiego;
 - **6)** odszkodowania orzeczonego w decyzji organu administracji rządowej.
 
@@ -1342,11 +1358,14 @@ source: pdf
 
 1. Zobowiązanie do zwrotu środków, o których mowa w art. 60 pkt 6, przedawnia się z upływem 5 lat, licząc od dnia:
 
-- **1)** w którym decyzja, o której mowa w art. 189 ust. 3b, albo decyzja, o której mowa w art. 207 ust. 9, stała się ostateczna, albo 1a) wypłaty salda, o którym mowa w art. 100 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2021/1060 z dnia 24 czerwca 2021 r. ustanawiającego wspólne przepisy dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego Plus, Funduszu Spójności, Funduszu na rzecz Sprawiedliwej Transformacji i Europejskiego Funduszu Morskiego, Rybackiego i Akwakultury, a także przepisy finansowe na potrzeby tych funduszy oraz na potrzeby Funduszu Azylu, Migracji i Integracji, Funduszu Bezpieczeństwa Wewnętrznego i Instrumentu Wsparcia Finansowego na rzecz Zarządzania Granicami i Polityki Wizowej (Dz. Urz. UE L 231 z 30.06.2021, str. 159, z późn. zm. ), zwanego dalej „rozporządzeniem ogólnym”, w odniesieniu do roku obrachunkowego obejmującego okres 1 lipca 2029 r.–30 czerwca 2030 r., albo
-- **2)** wypłaty salda końcowego, o którym mowa w: zm. ) albo UE L 347 z 20.12.2013, str. 320, z późn. zm. ) – w zależności od tego, który z tych terminów nastąpi później.
-    - **a)** art. 89 ust. 1 rozporządzenia Rady (WE) nr 1083/2006 z dnia 11 lipca 2006 r. ustanawiającego przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego oraz Funduszu Spójności i uchylającego rozporządzenie (WE) nr 1260/1999 (Dz. Urz. UE L 210 z 31.07.2006, str. 25, z późn.
-    - **b)** art. 86 ust. 1 rozporządzenia Rady (WE) nr 1198/2006 z dnia 27 lipca 2006 r. w sprawie Europejskiego Funduszu Rybackiego (Dz. Urz. UE L 223 z 15.08.2006, str. 1, z późn. zm. ), albo
-    - **c)** art. 141 ust. 2 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1303/2013 z dnia 17 grudnia 2013 r. ustanawiającego wspólne przepisy dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności, Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich oraz Europejskiego Funduszu Morskiego i Rybackiego oraz ustanawiającego przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności i Europejskiego Funduszu Morskiego i Rybackiego oraz uchylającego rozporządzenie Rady (WE) nr 1083/2006 (Dz. Urz.
+- **1)** w którym decyzja, o której mowa w art. 189 ust. 3b, albo decyzja, o której mowa w art. 207 ust. 9, stała się ostateczna, albo 1a) wypłaty salda, o którym mowa w art. 100 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2021/1060 z dnia 24 czerwca 2021 r. ustanawiającego wspólne przepisy dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego Plus, Funduszu Spójności, Funduszu na rzecz Sprawiedliwej Transformacji i Europejskiego Funduszu Morskiego, Rybackiego i Akwakultury, a także przepisy finansowe na potrzeby tych funduszy oraz na potrzeby Funduszu Azylu, Migracji i Integracji, Funduszu Bezpieczeństwa Wewnętrznego i Instrumentu Wsparcia Finansowego na rzecz Zarządzania Granicami i Polityki Wizowej (Dz. Urz. UE L 231 z 30.06.2021, str. 159, z późn. zm. ), zwanego dalej „rozporządzeniem ogólnym”, w odniesieniu do roku obrachunkowego obejmującego okres 1 lipca 2029 r.– 30 czerwca 2030 r., albo
+- **2)** wypłaty salda końcowego, o którym mowa w: Urz. UE L 210 z 31.07.2006, str. 25, z późn. zm. ) albo
+    - **a)** art. 89 ust. 1 rozporządzenia Rady (WE) nr 1083/2006 z dnia 11 lipca 2006 r. ustanawiającego przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego oraz Funduszu Spójności i uchylającego rozporządzenie (WE) nr 1260/1999 (Dz.
+    - **b)** art. 86 ust. 1 rozporządzenia Rady (WE) nr 1198/2006 z dnia 27 lipca 2006 r. w sprawie Europejskiego Funduszu Rybackiego (Dz. Urz. UE L 223 z
+
+15. 08.2006, str. 1, z późn. zm. ), albo
+
+- **c)** art. 141 ust. 2 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1303/2013 z dnia 17 grudnia 2013 r. ustanawiającego wspólne przepisy dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności, Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich oraz Europejskiego Funduszu Morskiego i Rybackiego oraz ustanawiającego przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności i Europejskiego Funduszu Morskiego i Rybackiego oraz uchylającego rozporządzenie Rady (WE) nr 1083/2006 (Dz. Urz. UE L 347 z 20.12.2013, str. 320, z późn. zm. ) – w zależności od tego, który z tych terminów nastąpi później.
 
 2. (uchylony)
 
@@ -1365,7 +1384,7 @@ source: pdf
 
 **Art. 67.**
 
-1. Do spraw dotyczących należności, o których mowa w art. 60, nieuregulowanych niniejszą ustawą stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572 oraz z 2025 r. poz. 769) i odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111, z późn. zm. ).
+1. Do spraw dotyczących należności, o których mowa w art. 60, nieuregulowanych niniejszą ustawą stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691) i odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622, z późn. zm. ).
 
 2. Do spraw dotyczących administracyjnych kar pieniężnych stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego.
 
@@ -1510,7 +1529,7 @@ source: pdf
 
 **Art. 77a.**
 
-1. Środki finansowe uzyskane przez Skarb Państwa na zagranicznym rynku finansowym z tytułu instrumentu bezpośrednio finansującego wydatki budżetu państwa na zakup towarów lub usług od przedsiębiorcy zagranicznego w rozumieniu ustawy z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2025 r. poz. 89, 619 i 621), w szczególności kredytów i pożyczek, stanowią przychód budżetu państwa. Do środków tych nie stosuje się przepisów art. 196 ust. 1 pkt 1 i 2 oraz art. 197.
+1. Środki finansowe uzyskane przez Skarb Państwa na zagranicznym rynku finansowym z tytułu instrumentu bezpośrednio finansującego wydatki budżetu państwa na zakup towarów lub usług od przedsiębiorcy zagranicznego w rozumieniu ustawy z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2025 r. poz. 89, 619, 621 i 1794 oraz z 2026 r. poz. 507), w szczególności kredytów i pożyczek, stanowią przychód budżetu państwa. Do środków tych nie stosuje się przepisów art. 196 ust. 1 pkt 1 i 2 oraz art. 197.
 
 2. W przypadku, o którym mowa w ust. 1, przychód i wydatek budżetu państwa powstają z dniem spełnienia przez podmiot finansujący świadczenia z tytułu instrumentu finansującego, o którym mowa w ust. 1, przy czym kwota wydatku budżetu państwa jest równa kwocie przychodu budżetu państwa.
 
@@ -1540,7 +1559,9 @@ source: pdf
 
 1. W przypadku, o którym mowa w art. 48 ust. 1 pkt 4, Minister Finansów przyjmuje wolne środki w depozyt na warunkach określonych w umowie.
 
-2. Minister Finansów może przyjmować wolne środki podmiotów niebędących jednostkami sektora finansów publicznych, a zaliczanych do sektora instytucji rządowych i samorządowych w rozumieniu rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 549/2013 z dnia 21 maja 2013 r. w sprawie europejskiego systemu rachunków narodowych i regionalnych w Unii Europejskiej (Dz. Urz. UE L 174 z 26.06.2013, str. 1, z późn. zm. ) w depozyt na warunkach określonych w umowie, z zastrzeżeniem art. 78ba.
+2. Minister Finansów może przyjmować wolne środki podmiotów niebędących jednostkami sektora finansów publicznych, a zaliczanych do sektora instytucji rządowych i samorządowych w rozumieniu rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 549/2013 z dnia 21 maja 2013 r. w sprawie europejskiego systemu rachunków narodowych i regionalnych w Unii Europejskiej (Dz. Urz. UE L 174 z
+
+26. 06.2013, str. 1, z późn. zm. ) w depozyt na warunkach określonych w umowie, z zastrzeżeniem art. 78ba.
 
 3. Przyjęcie wolnych środków w depozyt na okres do 3 dni od podmiotów, o których mowa w ust. 1 i 2, może nastąpić wyłącznie w przypadku, gdy obsługę bankową prowadzi Bank Gospodarstwa Krajowego.
 
@@ -1566,8 +1587,8 @@ source: pdf
 
 1. Wolne środki przyjęte w depozyt lub zarządzanie:
 
-- **1)** na okres do 3 dni są oprocentowane w wysokości nie niższej niż stopa depozytowa Narodowego Banku Polskiego;
-- **2)** na okres dłuższy niż 3 dni i nie dłuższy niż 6 dni są oprocentowane według stawki wynikającej z równania prostej wyznaczonej przez stopę depozytową Narodowego Banku Polskiego dla depozytu na okres 3 dni oraz przez stopę równą iloczynowi mnożnika, który nie może być niższy niż 0,9, i stopy procentowej za depozyty na warszawskim rynku międzybankowym, notowanej przez agencję informacyjną (WIBID), dla 1 tygodnia;
+- **1)** na okres do 3 dni są oprocentowane w wysokości nieniższej niż stopa depozytowa Narodowego Banku Polskiego;
+- **2)** na okres dłuższy niż 3 dni i niedłuższy niż 6 dni są oprocentowane według stawki wynikającej z równania prostej wyznaczonej przez stopę depozytową Narodowego Banku Polskiego dla depozytu na okres 3 dni oraz przez stopę równą iloczynowi mnożnika, który nie może być niższy niż 0,9, i stopy procentowej za depozyty na warszawskim rynku międzybankowym, notowanej przez agencję informacyjną (WIBID), dla 1 tygodnia;
 - **3)** na okres od 7 dni są oprocentowane w wysokości iloczynu stawki WIBID właściwej dla danego okresu lokowania i mnożnika, o którym mowa w pkt 2.
 
 2. Wysokość mnożnika, o którym mowa w ust. 1 pkt 2, ustala Minister Finansów i ogłasza ją w formie komunikatu na stronach internetowych urzędu obsługującego Ministra Finansów.
@@ -1621,7 +1642,7 @@ source: pdf
 
 **Art. 83a.**
 
-1. Minister Finansów otwiera w Banku Gospodarstwa Krajowego rachunki bankowe, na których są przechowywane środki pieniężne przyjęte do depozytu sądowego lub składane na tych rachunkach na podstawie odrębnych przepisów oraz sumy depozytowe powszechnych jednostek organizacyjnych prokuratury w rozumieniu ustawy z dnia 28 stycznia 2016 r. – Prawo o prokuraturze (Dz. U. z 2024 r. poz. 390 oraz z 2025 r. poz. 304 i 1178) (rachunki depozytowe Ministra Finansów).
+1. Minister Finansów otwiera w Banku Gospodarstwa Krajowego rachunki bankowe, na których są przechowywane środki pieniężne przyjęte do depozytu sądowego lub składane na tych rachunkach na podstawie odrębnych przepisów oraz sumy depozytowe powszechnych jednostek organizacyjnych prokuratury w rozumieniu ustawy z dnia 28 stycznia 2016 r. – Prawo o prokuraturze (Dz. U. z 2026 r. poz. 810 i 1123) (rachunki depozytowe Ministra Finansów).
 
 1a. Rachunki depozytowe Ministra Finansów są prowadzone w złotych, euro, dolarach amerykańskich, funtach brytyjskich lub frankach szwajcarskich.
 
@@ -1647,9 +1668,9 @@ source: pdf
 - **2)** dzienne naliczanie odsetek oraz okresową kapitalizację odsetek należnych z tytułu środków zgromadzonych na każdym mikrorachunku;
 - **3)** możliwość wymiany informacji z centralnym systemem informatycznym zapewniającym obsługę gospodarki finansowej sądów w zakresie stanu każdego mikrorachunku (kapitału i odsetek), wpłat na każdy mikrorachunek i wypłat z każdego mikrorachunku.
 
-**Art. 84.** Do zaciągania pożyczek i kredytów przez Skarb Państwa, emisji skarbowych papierów wartościowych oraz innych operacji związanych bezpośrednio z zarządzaniem państwowym długiem publicznym nie stosuje się przepisów <art. 34a, art. 34b,> art. 35, art. 42 ust. 2 i art. 49, przepisów o zamówieniach publicznych oraz przepisów o grach hazardowych.
+**Art. 84.** Do zaciągania pożyczek i kredytów przez Skarb Państwa, emisji skarbowych papierów wartościowych oraz innych operacji związanych bezpośrednio z zarządzaniem państwowym długiem publicznym nie stosuje się przepisów art. 34a, art. 34b, art. 35, art. 42 ust. 2 i art. 49, przepisów o zamówieniach publicznych oraz przepisów o grach hazardowych.
 
-**Art. 85.** Narodowy Bank Polski udostępnia Ministrowi Finansów dane, w tym dane indywidualne oraz zestawienia i oceny, o których mowa w art. 23 ustawy z dnia 29 sierpnia 1997 r. o Narodowym Banku Polskim (Dz. U. z 2022 r. poz. 2025), niezbędne w celu realizacji zadań, o których mowa w art. 77 i art. 78.
+**Art. 85.** Narodowy Bank Polski udostępnia Ministrowi Finansów dane, w tym dane indywidualne oraz zestawienia i oceny, o których mowa w art. 23 ustawy z dnia 29 sierpnia 1997 r. o Narodowym Banku Polskim (Dz. U. z 2022 r. poz. 2025 oraz z 2026 r. poz. 340 i 1098), niezbędne w celu realizacji zadań, o których mowa w art. 77 i art. 78.
 
 #### Rozdział 3 Procedury ostrożnościowe i sanacyjne
 
@@ -1658,14 +1679,14 @@ source: pdf
 1. W przypadku, gdy wartość relacji kwoty państwowego długu publicznego do produktu krajowego brutto, o której mowa w art. 38 pkt 1 lit. a, ogłoszonej zgodnie z art. 38:
 
 - **1)** (uchylony)
-- **2)** jest większa od 55 %, a mniejsza od 60 %, to: poz. 913), w wysokości do 30 % środków zaplanowanych na realizację tego zadania na dany rok,
+- **2)** jest większa od 55 %, a mniejsza od 60 %, to: 884 i 1102), w wysokości do 30 % środków zaplanowanych na realizację tego zadania na dany rok,
     - **a)** na kolejny rok Rada Ministrów uchwala projekt ustawy budżetowej, w którym: – nie przewiduje się deficytu budżetu państwa lub przyjmuje się poziom różnicy dochodów i wydatków budżetu państwa, zapewniający, że relacja długu Skarbu Państwa do produktu krajowego brutto przewidywana na koniec roku budżetowego, którego dotyczy projekt ustawy, będzie niższa od relacji, o której mowa w art. 38 pkt 1 lit. b, ogłoszonej zgodnie z art. 38, – nie przewiduje się wzrostu wynagrodzeń pracowników państwowej sfery budżetowej, w tym pracowników jednostek, o których mowa w art. 139 ust. 2, – waloryzacja rent i emerytur nie może przekroczyć poziomu odpowiadającego wzrostowi cen towarów i usług konsumpcyjnych, ogłoszonego przez Główny Urząd Statystyczny za poprzedni rok budżetowy, – wprowadza się zakaz udzielania pożyczek i kredytów z budżetu państwa z wyjątkiem rat kredytów i pożyczek udzielonych w latach poprzednich, – nie przewiduje się wzrostu wydatków w jednostkach, o których mowa w art. 139 ust. 2, na poziomie wyższym niż w administracji rządowej,
     - **b)** Rada Ministrów dokonuje przeglądu wydatków budżetu państwa finansowanych środkami pochodzącymi z kredytów zagranicznych oraz przeglądu programów wieloletnich,
     - **c)** Rada Ministrów przedstawia Sejmowi program sanacyjny mający na celu obniżenie relacji, o której mowa w art. 38 pkt 1 lit. a,
     - **d)** wydatki budżetu jednostki samorządu terytorialnego określone w uchwale budżetowej na kolejny rok mogą być wyższe niż dochody tego budżetu powiększone o nadwyżkę budżetową z lat ubiegłych i wolne środki, jedynie o kwotę związaną z realizacją zadań ze środków, o których mowa w art. 5 ust. 3,
     - **e)** Rada Ministrów dokonuje przeglądu obowiązujących przepisów w celu przedstawienia propozycji rozwiązań prawnych mających wpływ na poziom dochodów budżetu państwa, w tym dotyczących stosowania stawek podatku od towarów i usług,
-    - **f)** Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych otrzymuje dotację celową z budżetu państwa na realizację zadania, o którym mowa w art. 26a ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2025 r.
-    - **g)** organy administracji rządowej mogą zaciągać nowe zobowiązania na przygotowanie inwestycji, jeżeli mają zapewnione finansowanie z udziałem środków publicznych, o których mowa w art. 5 ust. 1 pkt 2 i 3, na maksymalnym dopuszczalnym poziomie, określonym w przepisach lub procedurach dotyczących danego rodzaju inwestycji, nie mniejszym niż 50 % całości kosztów, z tym że ograniczenia te nie dotyczą: – odbudowy lub przebudowy dróg krajowych w celu usunięcia zagrożenia naruszenia bezpieczeństwa w ruchu drogowym, – inwestycji, o których mowa w art. 37 ust. 1 ustawy z dnia 24 czerwca 2010 r. o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi z 2010 r. (Dz. U. poz. 835 i 993 oraz z 2025 r. poz. 680), – przygotowania, wdrożenia, budowy lub eksploatacji systemów elektronicznego poboru opłat, o których mowa w art. 13i ustawy z dnia 21 marca 1985 r. o drogach publicznych (Dz. U. z 2025 r. poz. 889), – zobowiązania z tytułu odszkodowań za nieruchomości przejęte w trybie ustawy z dnia 10 kwietnia 2003 r. o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie dróg publicznych (Dz. U. z 2024 r. poz. 311);
+    - **f)** Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych otrzymuje dotację celową z budżetu państwa na realizację zadania, o którym mowa w art. 26a ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2026 r. poz.
+    - **g)** organy administracji rządowej mogą zaciągać nowe zobowiązania na przygotowanie inwestycji, jeżeli mają zapewnione finansowanie z udziałem środków publicznych, o których mowa w art. 5 ust. 1 pkt 2 i 3, na maksymalnym dopuszczalnym poziomie, określonym w przepisach lub procedurach dotyczących danego rodzaju inwestycji, niemniejszym niż 50 % całości kosztów, z tym że ograniczenia te nie dotyczą: – odbudowy lub przebudowy dróg krajowych w celu usunięcia zagrożenia naruszenia bezpieczeństwa w ruchu drogowym, – inwestycji, o których mowa w art. 37 ust. 1 ustawy z dnia 24 czerwca 2010 r. o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi z 2010 r. (Dz. U. poz. 835 i 993 oraz z 2025 r. poz. 680), – przygotowania, wdrożenia, budowy lub eksploatacji systemów elektronicznego poboru opłat, o których mowa w art. 13i ustawy z dnia 21 marca 1985 r. o drogach publicznych (Dz. U. z 2025 r. poz. 889 oraz z 2026 r. poz. 815 i 982), – zobowiązania z tytułu odszkodowań za nieruchomości przejęte w trybie ustawy z dnia 10 kwietnia 2003 r. o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie dróg publicznych (Dz. U. z 2024 r. poz. 311);
 
 - **3)** jest równa lub większa od 60 %, to:
     - **a)** stosuje się odpowiednio postanowienia pkt 2 lit. a, b oraz e–g,
@@ -1714,7 +1735,7 @@ source: pdf
 
 - **1)** kredytu lub pożyczki na cel, o którym mowa w art. 89 ust. 1 pkt 2–4 i art. 90,
 - **2)** innego niż wymienione w pkt 1, zaliczanego do tytułu dłużnego, o którym mowa w art. 72 ust. 1 pkt 2,
-- **3)** emisji papierów wartościowych na cel, o którym mowa w art. 89 ust. 1 pkt 2– 4 i art. 90 – wymaga uzyskania przez zarząd jednostki samorządu terytorialnego opinii regionalnej izby obrachunkowej o możliwości spłaty zobowiązania.
+- **3)** emisji papierów wartościowych na cel, o którym mowa w art. 89 ust. 1 pkt 2–4 i art. 90 – wymaga uzyskania przez zarząd jednostki samorządu terytorialnego opinii regionalnej izby obrachunkowej o możliwości spłaty zobowiązania.
 
 3. Przepisu ust. 2 pkt 2 nie stosuje się do:
 
@@ -1769,7 +1790,7 @@ source: pdf
 
 **Art. 96.** Skarbowe papiery wartościowe mogą być emitowane lub wystawiane jako papiery wartościowe o pierwotnym terminie wykupu:
 
-- **1)** nie dłuższym niż rok, do których zalicza się w szczególności bony skarbowe (krótkoterminowe skarbowe papiery wartościowe);
+- **1)** niedłuższym niż rok, do których zalicza się w szczególności bony skarbowe (krótkoterminowe skarbowe papiery wartościowe);
 - **2)** dłuższym niż rok, do których zalicza się w szczególności obligacje skarbowe.
 
 **Art. 97.**
@@ -1930,7 +1951,7 @@ source: pdf
 
 **Art. 112aa.**
 
-1. Kwota wydatków na dany rok organów i jednostek, o których mowa w art. 9 pkt 1–3, 5–9, 15, państwowych osób prawnych, o których mowa w art. 9 pkt 14, a także funduszy utworzonych, powierzonych lub przekazanych Bankowi Gospodarstwa Krajowego na podstawie odrębnych ustaw, jest obliczana według wzoru: WYD = WYD ⋅E (DEF )⋅WPKB +K +E (∆DD ) przy czym: DEF E (DEF ) WYD = WYD ∙ ∙ E (DEF ) E (DEF ) E ( ) ∙ √ ∙ E ( ) E ( ) PKB PKB PKB WPKB = √ ∙E ( )∙E ( ) PKB PKB PKB w którym poszczególne symbole oznaczają: n – rok, na który jest obliczana kwota wydatków, n−1 – rok poprzedzający rok n, n−2 – rok poprzedzający rok n o dwa lata, n−3 – rok poprzedzający rok n o trzy lata, n−8 – rok poprzedzający rok n o osiem lat, WYD – kwota wydatków określona w projekcie ustawy budżetowej na rok n przedłożonym Sejmowi, WYD – kwota wydatków określona w projekcie ustawy budżetowej na rok n ‒ 1 przedłożonym Sejmowi, skorygowana zgodnie z aktualizacją prognoz deflatora produktu krajowego brutto oraz wartości produktu krajowego brutto w cenach stałych, a w przypadku gdy w roku n ‒ 1 zastosowano przepis art. 112d ust. 1 ‒ kwota wydatków, o której mowa w art. 112d ust. 2 albo art. 112da ust. 2, skorygowana zgodnie z aktualizacją prognoz deflatora produktu krajowego brutto oraz wartości produktu krajowego brutto w cenach stałych, WYD – kwota wydatków określona w projekcie ustawy budżetowej na rok n ‒ 1 przedłożonym Sejmowi, a w przypadku gdy w roku n ‒ 1 zastosowano przepis art. 112d ust. 1 ‒ kwota wydatków, o której mowa w art. 112d ust. 2 albo art. 112da ust. 2, DEF – ogłoszony przez Prezesa Głównego Urzędu Statystycznego zgodnie z art. 38b pkt 2a deflator produktu krajowego brutto w roku n−2; jeżeli deflator ten jest niższy od 1, przyjmuje się, że wynosi 1, E (DEF ) – prognozowany w uzasadnieniu projektu ustawy budżetowej na rok n−1 przedłożonego Sejmowi deflator produktu krajowego brutto w roku n−2; jeżeli deflator ten jest niższy od 1, przyjmuje się, że wynosi 1, E (DEF ) – prognozowany w uzasadnieniu projektu ustawy budżetowej na rok n−1 przedłożonego Sejmowi deflator produktu krajowego brutto w roku n−1; jeżeli deflator ten jest niższy od 1, przyjmuje się, że wynosi 1, E (DEF ) – prognozowany w uzasadnieniu projektu ustawy budżetowej na rok n przedłożonego Sejmowi deflator produktu krajowego brutto w roku n−1; jeżeli deflator ten jest niższy od 1, przyjmuje się, że wynosi 1, E (DEF ) – prognozowany w uzasadnieniu projektu ustawy budżetowej na rok n przedłożonego Sejmowi deflator produktu krajowego brutto w roku n; jeżeli deflator ten jest niższy od 1, przyjmuje się, że wynosi 1, WPKB – wskaźnik średniookresowej dynamiki wartości produktu krajowego brutto w cenach stałych określony w uzasadnieniu projektu ustawy budżetowej na rok n przedłożonego Sejmowi z dokładnością do setnych części procentu, K – wielkość korekty kwoty wydatków określona w uzasadnieniu projektu ustawy budżetowej na rok n przedłożonego Sejmowi, PKB ⁄ PKB – ogłoszona przez Prezesa Głównego Urzędu Statystycznego zgodnie z art. 38b pkt 2 łączna dynamika wartości produktu krajowego brutto; jeżeli w latach od n−8 do n−2 zawierają się rok s lub lata i, o których mowa w art. 112d ust. 3, wskaźnik ten oblicza się zgodnie z art. 112d ust. 6, PKB ⁄ PKB – ogłoszona przez Prezesa Głównego Urzędu Statystycznego zgodnie z art. 38b pkt 2b dynamika wartości produktu krajowego brutto w cenach stałych w roku n−2; jeżeli w latach n− 2 i n−3 zawierają się rok s lub lata i, o których mowa w art. 112d ust. 3, wskaźnik ten oblicza się zgodnie z art. 112d ust. 6, E ( ) – prognozowana w uzasadnieniu projektu ustawy budżetowej na rok n przedłożonego Sejmowi roczna dynamika wartości produktu krajowego brutto w cenach stałych w roku n−1; jeżeli w latach n− 1 i n−2 zawierają się rok s lub lata i, o których mowa w art. 112d ust. 3, wskaźnik ten oblicza się zgodnie z art. 112d ust. 6, E ( ) – prognozowana w uzasadnieniu projektu ustawy budżetowej na rok n przedłożonego Sejmowi roczna dynamika wartości produktu krajowego brutto w cenach stałych w roku n; jeżeli w latach n i n−1 zawierają się rok s lub lata i, o których mowa w art. 112d ust. 3, wskaźnik ten oblicza się zgodnie z art. 112d ust. 6, E ( ) – prognozowana w uzasadnieniu projektu ustawy budżetowej na rok n−1 przedłożonego Sejmowi roczna dynamika wartości produktu krajowego brutto w cenach stałych w roku n−1; jeżeli w latach n−1 i n−2 zawierają się rok s lub lata i, o których mowa w art. 112d ust. 3, wskaźnik ten oblicza się zgodnie z art. 112d ust. 6, E ( ) – prognozowana w uzasadnieniu projektu ustawy budżetowej na rok n−1 przedłożonego Sejmowi roczna dynamika wartości produktu krajowego brutto w cenach stałych w roku n−2; jeżeli w latach n−2 i n−3 zawierają się rok s lub lata i, o których mowa w art. 112d ust. 3, wskaźnik ten oblicza się zgodnie z art. 112d ust. 6, E ( ∆DD ) – prognozowana wartość ogółem działań dyskrecjonalnych, o których mowa w rozporządzeniu Parlamentu Europejskiego i Rady (UE) 2024/1263 z dnia 29 kwietnia 2024 r. w sprawie skutecznej koordynacji polityk gospodarczych i w sprawie wielostronnego nadzoru budżetowego oraz uchylającym rozporządzenie Rady (WE) nr 1466/97 (Dz. Urz. UE L 2024/1263 z 30.04.2024), mających wpływ na dochody organów i jednostek, o których mowa w art. 9 pkt 1–3, 5–9, 15, państwowych osób prawnych, o których mowa w art. 9 pkt 14, a także funduszy utworzonych, powierzonych lub przekazanych Bankowi Gospodarstwa Krajowego na podstawie odrębnych ustaw, z tytułu podatków lub składek, o których mowa w rozporządzeniu Parlamentu Europejskiego i Rady (UE) nr 549/2013 z dnia 21 maja 2013 r. w sprawie europejskiego systemu rachunków narodowych i regionalnych w Unii Europejskiej (Dz. Urz. UE L 174 z 26.06.2013), planowanych lub przyjętych na rok n, jeżeli wartość każdego z tych działań w okresie 12 kolejnych miesięcy począwszy od miesiąca rozpoczęcia stosowania działania dyskrecjonalnego przekracza 0,03 % wartości produktu krajowego brutto prognozowanej w uzasadnieniu projektu ustawy budżetowej na rok n przedłożonego Sejmowi; w przypadku planowanej w roku n rezygnacji z działań dyskrecjonalnych dokonanych w latach poprzednich w prognozowanej wartości ogółem działań dyskrecjonalnych w roku n uwzględnia się wpływ na kwotę WYD dokonanych działań dyskrecjonalnych, który wystąpiłby w przypadku braku rezygnacji z tych działań w roku n, z tym że w przypadku dokonywania w roku n aktualizacji wartości działań dyskrecjonalnych uwzględnionych w latach poprzednich nie ma zastosowania warunek przekroczenia przez każde z nich 0,03 % wartości produktu krajowego brutto prognozowanej w uzasadnieniu projektu ustawy budżetowej na rok n przedłożonego Sejmowi, przy czym rok n nie jest wcześniejszy niż rok 2025.
+1. Kwota wydatków na dany rok organów i jednostek, o których mowa w art. 9 pkt 1–3, 5–9, 15, państwowych osób prawnych, o których mowa w art. 9 pkt 14, a także funduszy utworzonych, powierzonych lub przekazanych Bankowi Gospodarstwa Krajowego na podstawie odrębnych ustaw, jest obliczana według wzoru: 𝑊𝑌𝐷 = 𝑊𝑌𝐷 ⋅𝐸 (𝐷𝐸𝐹 )⋅𝑊𝑃𝐾𝐵 +𝐾 +𝐸 (∆𝐷𝐷 ) przy czym: 𝐷𝐸𝐹 𝐸 (𝐷𝐸𝐹 ) 𝑊𝑌𝐷 = 𝑊𝑌𝐷 ∙ ∙ 𝐸 (𝐷𝐸𝐹 ) 𝐸 (𝐷𝐸𝐹 ) 𝐸 ( ) ∙ √ ∙ 𝐸 ( ) 𝐸 ( ) 𝑃𝐾𝐵 𝑃𝐾𝐵 𝑃𝐾𝐵 𝑊𝑃𝐾𝐵 = √ ∙𝐸 ( )∙𝐸 ( ) 𝑃𝐾𝐵 𝑃𝐾𝐵 𝑃𝐾𝐵 w którym poszczególne symbole oznaczają: 𝑛 – rok, na który jest obliczana kwota wydatków, 𝑛−1 – rok poprzedzający rok 𝑛, 𝑛−2 – rok poprzedzający rok 𝑛 o dwa lata, 𝑛−3 – rok poprzedzający rok 𝑛 o trzy lata, 𝑛−8 – rok poprzedzający rok 𝑛 o osiem lat, 𝑊𝑌𝐷 – kwota wydatków określona w projekcie ustawy budżetowej na rok 𝑛 przedłożonym Sejmowi, 𝑊𝑌𝐷 – kwota wydatków określona w projekcie ustawy budżetowej na rok n ‒ 1 przedłożonym Sejmowi, skorygowana zgodnie z aktualizacją prognoz deflatora produktu krajowego brutto oraz wartości produktu krajowego brutto w cenach stałych, a w przypadku gdy w roku n ‒ 1 zastosowano przepis art. 112d ust. 1 ‒ kwota wydatków, o której mowa w art. 112d ust. 2 albo art. 112da ust. 2, skorygowana zgodnie z aktualizacją prognoz deflatora produktu krajowego brutto oraz wartości produktu krajowego brutto w cenach stałych, 𝑊𝑌𝐷 – kwota wydatków określona w projekcie ustawy budżetowej na rok n ‒ 1 przedłożonym Sejmowi, a w przypadku gdy w roku n ‒ 1 zastosowano przepis art. 112d ust. 1 ‒ kwota wydatków, o której mowa w art. 112d ust. 2 albo art. 112da ust. 2, 𝐷𝐸𝐹 – ogłoszony przez Prezesa Głównego Urzędu Statystycznego zgodnie z art. 38b pkt 2a deflator produktu krajowego brutto w roku 𝑛−2; jeżeli deflator ten jest niższy od 1, przyjmuje się, że wynosi 1, 𝐸 (𝐷𝐸𝐹 ) – prognozowany w uzasadnieniu projektu ustawy budżetowej na rok 𝑛−1 przedłożonego Sejmowi deflator produktu krajowego brutto w roku 𝑛−2; jeżeli deflator ten jest niższy od 1, przyjmuje się, że wynosi 1, 𝐸 (𝐷𝐸𝐹 ) – prognozowany w uzasadnieniu projektu ustawy budżetowej na rok 𝑛−1 przedłożonego Sejmowi deflator produktu krajowego brutto w roku 𝑛−1; jeżeli deflator ten jest niższy od 1, przyjmuje się, że wynosi 1, 𝐸 (𝐷𝐸𝐹 ) – prognozowany w uzasadnieniu projektu ustawy budżetowej na rok 𝑛 przedłożonego Sejmowi deflator produktu krajowego brutto w roku 𝑛−1 ; jeżeli deflator ten jest niższy od 1, przyjmuje się, że wynosi 1, 𝐸 (𝐷𝐸𝐹 ) – prognozowany w uzasadnieniu projektu ustawy budżetowej na rok 𝑛 przedłożonego Sejmowi deflator produktu krajowego brutto w roku 𝑛; jeżeli deflator ten jest niższy od 1, przyjmuje się, że wynosi 1, 𝑊𝑃𝐾𝐵 – wskaźnik średniookresowej dynamiki wartości produktu krajowego brutto w cenach stałych określony w uzasadnieniu projektu ustawy budżetowej na rok 𝑛 przedłożonego Sejmowi z dokładnością do setnych części procentu, 𝐾 – wielkość korekty kwoty wydatków określona w uzasadnieniu projektu ustawy budżetowej na rok 𝑛 przedłożonego Sejmowi, 𝑃𝐾𝐵 ⁄ 𝑃𝐾𝐵 – ogłoszona przez Prezesa Głównego Urzędu Statystycznego zgodnie z art. 38b pkt 2 łączna dynamika wartości produktu krajowego brutto; jeżeli w latach od 𝑛−8 do 𝑛−2 zawierają się rok 𝑠 lub lata 𝑖, o których mowa w art. 112d ust. 3, wskaźnik ten oblicza się zgodnie z art. 112d ust. 6, 𝑃𝐾𝐵 ⁄ 𝑃𝐾𝐵 – ogłoszona przez Prezesa Głównego Urzędu Statystycznego zgodnie z art. 38b pkt 2b dynamika wartości produktu krajowego brutto w cenach stałych w roku 𝑛−2; jeżeli w latach 𝑛−2 i 𝑛−3 zawierają się rok 𝑠 lub lata 𝑖, o których mowa w art. 112d ust. 3, wskaźnik ten oblicza się zgodnie z art. 112d ust. 6, 𝐸 ( ) – prognozowana w uzasadnieniu projektu ustawy budżetowej na rok 𝑛 przedłożonego Sejmowi roczna dynamika wartości produktu krajowego brutto w cenach stałych w roku 𝑛−1; jeżeli w latach 𝑛−1 i 𝑛−2 zawierają się rok 𝑠 lub lata 𝑖, o których mowa w art. 112d ust. 3, wskaźnik ten oblicza się zgodnie z art. 112d ust. 6, 𝐸 ( ) – prognozowana w uzasadnieniu projektu ustawy budżetowej na rok 𝑛 przedłożonego Sejmowi roczna dynamika wartości produktu krajowego brutto w cenach stałych w roku 𝑛; jeżeli w latach 𝑛 i 𝑛−1 zawierają się rok 𝑠 lub lata 𝑖, o których mowa w art. 112d ust. 3, wskaźnik ten oblicza się zgodnie z art. 112d ust. 6, 𝐸 ( ) – prognozowana w uzasadnieniu projektu ustawy budżetowej na rok 𝑛−1 przedłożonego Sejmowi roczna dynamika wartości produktu krajowego brutto w cenach stałych w roku 𝑛−1; jeżeli w latach 𝑛−1 i 𝑛−2 zawierają się rok 𝑠 lub lata 𝑖, o których mowa w art. 112d ust. 3, wskaźnik ten oblicza się zgodnie z art. 112d ust. 6, 𝐸 ( ) – prognozowana w uzasadnieniu projektu ustawy budżetowej na rok 𝑛−1 przedłożonego Sejmowi roczna dynamika wartości produktu krajowego brutto w cenach stałych w roku 𝑛−2; jeżeli w latach 𝑛−2 i 𝑛−3 zawierają się rok 𝑠 lub lata 𝑖, o których mowa w art. 112d ust. 3, wskaźnik ten oblicza się zgodnie z art. 112d ust. 6, 𝐸 (∆𝐷𝐷 ) – prognozowana wartość ogółem działań dyskrecjonalnych, o których mowa w rozporządzeniu Parlamentu Europejskiego i Rady (UE) 2024/1263 z dnia 29 kwietnia 2024 r. w sprawie skutecznej koordynacji polityk gospodarczych i w sprawie wielostronnego nadzoru budżetowego oraz uchylającym rozporządzenie Rady (WE) nr 1466/97 (Dz. Urz. UE L 2024/1263 z 30.04.2024), mających wpływ na dochody organów i jednostek, o których mowa w art. 9 pkt 1–3, 5–9, 15, państwowych osób prawnych, o których mowa w art. 9 pkt 14, a także funduszy utworzonych, powierzonych lub przekazanych Bankowi Gospodarstwa Krajowego na podstawie odrębnych ustaw, z tytułu podatków lub składek, o których mowa w rozporządzeniu Parlamentu Europejskiego i Rady (UE) nr 549/2013 z dnia 21 maja 2013 r. w sprawie europejskiego systemu rachunków narodowych i regionalnych w Unii Europejskiej (Dz. Urz. UE L 174 z 26.06.2013), planowanych lub przyjętych na rok 𝑛, jeżeli wartość każdego z tych działań w okresie 12 kolejnych miesięcy począwszy od miesiąca rozpoczęcia stosowania działania dyskrecjonalnego przekracza 0,03 % wartości produktu krajowego brutto prognozowanej w uzasadnieniu projektu ustawy budżetowej na rok 𝑛 przedłożonego Sejmowi; w przypadku planowanej w roku 𝑛 rezygnacji z działań dyskrecjonalnych dokonanych w latach poprzednich w prognozowanej wartości ogółem działań dyskrecjonalnych w roku 𝑛 uwzględnia się wpływ na kwotę 𝑊𝑌𝐷 dokonanych działań dyskrecjonalnych, który wystąpiłby w przypadku braku rezygnacji z tych działań w roku 𝑛 , z tym że w przypadku dokonywania w roku 𝑛 aktualizacji wartości działań dyskrecjonalnych uwzględnionych w latach poprzednich nie ma zastosowania warunek przekroczenia przez każde z nich 0,03 % wartości produktu krajowego brutto prognozowanej w uzasadnieniu projektu ustawy budżetowej na rok 𝑛 przedłożonego Sejmowi, przy czym rok 𝑛 nie jest wcześniejszy niż rok 2025.
 
 2. W kwocie wydatków, o której mowa w ust. 1, i kwocie, o którą pomniejsza się tę kwotę zgodnie z ust. 3, oraz limicie wydatków, o którym mowa w ust. 3, nie uwzględnia się:
 
@@ -1944,14 +1965,14 @@ source: pdf
 
 2a. Przepływy finansowe między organami i jednostkami, o których mowa w ust. 1, z tytułu dotacji i subwencji obejmują przepływy finansowe między tymi organami i jednostkami wynikające ze stosunków prawnych, które nazwą odpowiadają dotacjom i subwencjom, oraz z innych stosunków prawnych, które wywołują skutki ekonomiczne odpowiadające dotacjom i subwencjom.
 
-2b. (uchylony) 2c. W kwocie wydatków, o której mowa w ust. 1, i kwocie, o którą pomniejsza się tę kwotę zgodnie z ust. 3, oraz limicie wydatków, o którym mowa w ust. 3, uwzględnia się wartość nominalną skarbowych papierów wartościowych przekazanych nieodpłatnie przez organy i jednostki, o których mowa w ust. 1, podmiotom zaliczanym według stanu na dzień 31 marca roku n−1, o którym mowa w ust. 1, do sektora instytucji rządowych i samorządowych w rozumieniu rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 549/2013 z dnia 21 maja 2013 r. w sprawie europejskiego systemu rachunków narodowych i regionalnych w Unii Europejskiej.
+2b. (uchylony) 2c. W kwocie wydatków, o której mowa w ust. 1, i kwocie, o którą pomniejsza się tę kwotę zgodnie z ust. 3, oraz limicie wydatków, o którym mowa w ust. 3, uwzględnia się wartość nominalną skarbowych papierów wartościowych przekazanych nieodpłatnie przez organy i jednostki, o których mowa w ust. 1, podmiotom zaliczanym według stanu na dzień 31 marca roku 𝑛−1, o którym mowa w ust. 1, do sektora instytucji rządowych i samorządowych w rozumieniu rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 549/2013 z dnia 21 maja 2013 r. w sprawie europejskiego systemu rachunków narodowych i regionalnych w Unii Europejskiej.
 
 2d. Kwotę wydatków organów i jednostek, o których mowa w ust. 1, ustaloną z uwzględnieniem ust. 2c, pomniejsza się o wartość nominalną skarbowych papierów wartościowych otrzymanych nieodpłatnie przez te organy i jednostki od innych organów i jednostek, o których mowa w ust. 1.
 
 2e. W kwocie wydatków, o której mowa w ust. 1, oraz limicie wydatków, o którym mowa w ust. 3, nie uwzględnia się wydatków budżetu państwa:
 
-- **1)** z tytułu przekazania środków finansowych innym jednostkom niż jednostki, o których mowa w ust. 1, na spłatę zobowiązań objętych poręczeniem lub gwarancją Skarbu Państwa, zaciągniętych przez te jednostki po dniu 13 marca 2020 r., ale nie późnej niż w dniu 30 czerwca 2023 r.;
-- **2)** związanych z udzielonymi przez Skarb Państwa poręczeniami i gwarancjami zobowiązań zaciągniętych przez jednostki inne niż jednostki, o których mowa w ust. 1, po dniu 13 marca 2020 r., ale nie późnej niż w dniu 30 czerwca 2023 r.
+- **1)** z tytułu przekazania środków finansowych innym jednostkom niż jednostki, o których mowa w ust. 1, na spłatę zobowiązań objętych poręczeniem lub gwarancją Skarbu Państwa, zaciągniętych przez te jednostki po dniu 13 marca 2020 r., ale niepóźniej niż w dniu 30 czerwca 2023 r.;
+- **2)** związanych z udzielonymi przez Skarb Państwa poręczeniami i gwarancjami zobowiązań zaciągniętych przez jednostki inne niż jednostki, o których mowa w ust. 1, po dniu 13 marca 2020 r., ale niepóźniej niż w dniu 30 czerwca 2023 r.
 
 3. Kwota wydatków, o której mowa w ust. 1, pomniejszona o kwotę:
 
@@ -1959,17 +1980,17 @@ source: pdf
 - **2)** planowanych wydatków organów i jednostek, o których mowa w art. 139 ust. 2, po odjęciu kwot odpowiadających wielkościom planowanych przepływów, o których mowa w ust. 2 pkt 5 i 6 oraz ust. 2a, od innych organów i jednostek, o których mowa w ust. 1,
 - **3)** planowanych wydatków Bankowego Funduszu Gwarancyjnego określonych w planie finansowym Funduszu po odjęciu kwot odpowiadających wielkościom planowanych przepływów, o których mowa w ust. 2 pkt 5 i 6 oraz ust. 2a, od innych organów i jednostek, o których mowa w ust. 1 – oraz powiększona o kwotę prognozowanych na rok n, o którym mowa w ust. 1, działań jednorazowych i tymczasowych po stronie dochodów, o których mowa w rozporządzeniu Parlamentu Europejskiego i Rady (UE) 2024/1263 z dnia 29 kwietnia 2024 r. w sprawie skutecznej koordynacji polityk gospodarczych i w sprawie wielostronnego nadzoru budżetowego oraz uchylającym rozporządzenie Rady (WE) nr 1466/97, mających wpływ na dochody organów i jednostek, o których mowa w ust. 1, jeżeli wartość każdego z nich przekracza 0,03 % wartości produktu krajowego brutto prognozowanej w uzasadnieniu projektu ustawy budżetowej na rok n, o którym mowa w ust. 1, przedłożonego Sejmowi, oraz o wartość klauzuli obronnej, o której mowa w ust. 4a, stanowi limit wydatków organów i jednostek, o których mowa w art. 9 pkt 1, państwowych jednostek budżetowych z wyłączeniem organów i jednostek, o których mowa w art. 139 ust. 2, pkt 5–9, państwowych osób prawnych, o których mowa w art. 9 pkt 14, a także funduszy utworzonych, powierzonych lub przekazanych Bankowi Gospodarstwa Krajowego na podstawie odrębnych ustaw.
 
-4. Wielkość korekty kwoty wydatków K , o której mowa w ust. 1:
+4. Wielkość korekty kwoty wydatków 𝐾 , o której mowa w ust. 1:
 
-- **1)** w przypadku gdy najbardziej aktualne prognozy Komisji Europejskiej przewidują, że: w sprawie skutecznej koordynacji polityk gospodarczych i w sprawie wielostronnego nadzoru budżetowego oraz uchylającym rozporządzenie Rady (WE) nr 1466/97, oraz przestrzeganie wartości odniesienia określonych w art. 126 ust. 2 Traktatu o funkcjonowaniu Unii Europejskiej sprecyzowanych w art. 1 Protokołu (nr 12) w sprawie procedury dotyczącej nadmiernego deficytu, załączonego do Traktatu o Unii Europejskiej i Traktatu o funkcjonowaniu Unii Europejskiej, obliczone według wzoru: DF = −0,5 %⋅E (PKB ) w którym poszczególne symbole oznaczają: 𝐷𝐹 – dostosowanie fiskalne, 𝐸 (𝑃𝐾𝐵 ) – prognozowany w uzasadnieniu projektu ustawy budżetowej na rok 𝑛, o którym mowa w ust. 1, przedłożonego Sejmowi produkt krajowy brutto w cenach bieżących w roku 𝑛, o którym mowa w ust. 1;
-    - **a)** wartość relacji wyniku nominalnego sektora instytucji rządowych i samorządowych w rozumieniu rozporządzenia Rady (WE) nr 479/2009 z dnia 25 maja 2009 r. o stosowaniu Protokołu w sprawie procedury dotyczącej nadmiernego deficytu załączonego do Traktatu ustanawiającego Wspólnotę Europejską (Dz. Urz. UE L 145 z 10.06.2009, str. 1, z późn. zm. ) do produktu krajowego brutto w roku n−1 lub roku n, o których mowa w ust. 1, jest niższa niż -3 %, lub
-    - **b)** wartość relacji długu sektora instytucji rządowych i samorządowych w rozumieniu rozporządzenia Rady (WE) nr 479/2009 z dnia 25 maja 2009 r. o stosowaniu Protokołu w sprawie procedury dotyczącej nadmiernego deficytu załączonego do Traktatu ustanawiającego Wspólnotę Europejską do produktu krajowego brutto w roku n−1 lub w roku n, o których mowa w ust. 1, jest wyższa niż 60 % – nie może być wyższa niż dostosowanie fiskalne, wspierające realizację celu fiskalnego w zakresie poziomu wydatków określonego w średniookresowym planie budżetowo-strukturalnym, o którym mowa w rozporządzeniu Parlamentu Europejskiego i Rady (UE) 2024/1263 z dnia 29 kwietnia 2024 r.
+- **1)** w przypadku gdy najbardziej aktualne prognozy Komisji Europejskiej przewidują, że: zm. ) do produktu krajowego brutto w roku 𝑛−1 lub roku 𝑛, o których mowa w ust. 1, jest niższa niż -3 %, lub
+    - **a)** wartość relacji wyniku nominalnego sektora instytucji rządowych i samorządowych w rozumieniu rozporządzenia Rady (WE) nr 479/2009 z dnia 25 maja 2009 r. o stosowaniu Protokołu w sprawie procedury dotyczącej nadmiernego deficytu załączonego do Traktatu ustanawiającego Wspólnotę Europejską (Dz. Urz. UE L 145 z 10.06.2009, str. 1, z późn.
+    - **b)** wartość relacji długu sektora instytucji rządowych i samorządowych w rozumieniu rozporządzenia Rady (WE) nr 479/2009 z dnia 25 maja 2009 r. o stosowaniu Protokołu w sprawie procedury dotyczącej nadmiernego deficytu załączonego do Traktatu ustanawiającego Wspólnotę Europejską do produktu krajowego brutto w roku 𝑛−1 lub w roku 𝑛, o których mowa w ust. 1, jest wyższa niż 60 % – nie może być wyższa niż dostosowanie fiskalne, wspierające realizację celu fiskalnego w zakresie poziomu wydatków określonego w średniookresowym planie budżetowo-strukturalnym, o którym mowa w rozporządzeniu Parlamentu Europejskiego i Rady (UE) 2024/1263 z dnia 29 kwietnia 2024 r. w sprawie skutecznej koordynacji polityk gospodarczych i w sprawie wielostronnego nadzoru budżetowego oraz uchylającym rozporządzenie Rady (WE) nr 1466/97, oraz przestrzeganie wartości odniesienia określonych w art. 126 ust. 2 Traktatu o funkcjonowaniu Unii Europejskiej sprecyzowanych w art. 1 Protokołu (nr 12) w sprawie procedury dotyczącej nadmiernego deficytu, załączonego do Traktatu o Unii Europejskiej i Traktatu o funkcjonowaniu Unii Europejskiej, obliczone według wzoru: 𝐷𝐹 = −0,5 %⋅𝐸 (𝑃𝐾𝐵 ) w którym poszczególne symbole oznaczają: 𝐷𝐹 – dostosowanie fiskalne, 𝐸 (𝑃𝐾𝐵 ) – prognozowany w uzasadnieniu projektu ustawy budżetowej na rok 𝑛, o którym mowa w ust. 1, przedłożonego Sejmowi produkt krajowy brutto w cenach bieżących w roku 𝑛, o którym mowa w ust. 1;
 
 - **2)** w przypadkach innych niż określone w pkt 1 – wynosi 0.
 
 4a. Wartość klauzuli obronnej w roku n, o którym mowa w ust. 1, jest równa różnicy pomiędzy planowanymi wydatkami na cele obronne:
 
-- **1)** budżetu państwa określonymi w art. 40 ust. 1 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. z 2025 r. poz. 825, 1014 i 1080 oraz z 2026 r. poz. 26, 426 i 635),
+- **1)** budżetu państwa określonymi w art. 40 ust. 1 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. z 2025 r. poz. 825, z późn. zm. ),
 - **2)** Funduszu Wsparcia Sił Zbrojnych,
 - **3)** Funduszu Inwestycji Kapitałowych,
 - **4)** Funduszu Reprywatyzacji,
@@ -1988,7 +2009,7 @@ source: pdf
 
 1. W przypadku zatwierdzenia przez Radę Unii Europejskiej ścieżki wydatków netto, o której mowa w art. 17 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2024/1263 z dnia 29 kwietnia 2024 r. w sprawie skutecznej koordynacji polityk gospodarczych i w sprawie wielostronnego nadzoru budżetowego oraz uchylającego rozporządzenie Rady (WE) nr 1466/97, wielkość korekty kwoty wydatków K , o której mowa w art. 112aa ust. 1, odpowiada dostosowaniu zgodnemu ze ścieżką wydatków netto zatwierdzoną przez Radę Unii Europejskiej w trybie art. 17 tego rozporządzenia.
 
-2. Minister Finansów może wystąpić do Rady Fiskalnej z wnioskiem o wydanie opinii dotyczącej wielkości korekty kwoty wydatków K , o której mowa w art. 112aa ust. 1, wynikającej z art. 112aa ust. 4, oraz wpływu tej korekty na długookresową stabilność finansów publicznych oraz sytuację makroekonomiczną kraju. Przepisy art. 4 ust. 4 i 5 ustawy z dnia 20 grudnia 2024 r. o Radzie Fiskalnej (Dz. U. z 2025 r. poz. 39 i 497), zwanej dalej „ustawą o Radzie Fiskalnej”, stosuje się odpowiednio.
+2. Minister Finansów może wystąpić do Rady Fiskalnej z wnioskiem o wydanie opinii dotyczącej wielkości korekty kwoty wydatków K , o której mowa w art. 112aa ust. 1, wynikającej z art. 112aa ust. 4, oraz wpływu tej korekty na długookresową stabilność finansów publicznych oraz sytuację makroekonomiczną kraju. Przepisy art. 4 ust. 4 i 5 ustawy z dnia 20 grudnia 2024 r. o Radzie Fiskalnej (Dz. U. z 2026 r. poz. 1234), zwanej dalej „ustawą o Radzie Fiskalnej”, stosuje się odpowiednio.
 
 3. Wielkość korekty kwoty wydatków K , o której mowa w art. 112aa ust. 1, może być inna niż wynikająca z ust. 1 lub art. 112aa ust. 4, jeżeli wynika to:
 
@@ -2020,13 +2041,13 @@ source: pdf
 1a. Przez znaczne spowolnienie gospodarcze, o którym mowa w ust. 1 pkt 5, rozumie się sytuację, kiedy prognozowana w uzasadnieniu:
 
 - **1)** projektu ustawy budżetowej na rok, na który jest obliczana kwota wydatków, o której mowa w art. 112aa ust. 1, przedłożonego Sejmowi lub
-- **2)** projektu ustawy zmieniającej ustawę budżetową na rok, na który jest obliczana kwota wydatków, o której mowa w art. 112aa ust. 1, przedłożonego Sejmowi – roczna dynamika wartości produktu krajowego brutto w cenach stałych jest mniejsza o więcej niż dwa punkty procentowe od wskaźnika średniookresowej dynamiki wartości produktu krajowego brutto w cenach stałych WPKB , o którym mowa w art. 112aa ust. 1, określonego w uzasadnieniu projektu ustawy budżetowej na ostatni rok, na który w projekcie ustawy budżetowej określono kwotę wydatków obliczoną zgodnie z art. 112aa ust. 1, przedłożonego Sejmowi.
+- **2)** projektu ustawy zmieniającej ustawę budżetową na rok, na który jest obliczana kwota wydatków, o której mowa w art. 112aa ust. 1, przedłożonego Sejmowi – roczna dynamika wartości produktu krajowego brutto w cenach stałych jest mniejsza o więcej niż dwa punkty procentowe od wskaźnika średniookresowej dynamiki wartości produktu krajowego brutto w cenach stałych 𝑊𝑃𝐾𝐵 , o którym mowa w art. 112aa ust. 1, określonego w uzasadnieniu projektu ustawy budżetowej na ostatni rok, na który w projekcie ustawy budżetowej określono kwotę wydatków obliczoną zgodnie z art. 112aa ust. 1, przedłożonego Sejmowi.
 
 1b. Przepisu ust. 1 nie stosuje się w przypadku, gdy opinia, o której mowa w art. 112da ust. 1, jest negatywna.
 
 2. W przypadkach, o których mowa w ust. 1, Minister Finansów oblicza kwotę wydatków, o której mowa w art. 112aa ust. 1.
 
-3. Po roku, w którym zastosowano przepis ust. 1, do roku poprzedzającego rok, o którym mowa w ust. 4, kwota wydatków, o której mowa w art. 112aa ust. 1, jest obliczana według wzoru: k−i WYD = WYD + (S +S′ ) k w którym poszczególne symbole oznaczają: WYD – kwota wydatków, o której mowa w art. 112aa ust. 1, powiększona o sumę skutków finansowych związanych ze stanem, o którym mowa w ust. 1, WYD – kwota wydatków, o której mowa w art. 112aa ust. 1, n – rok, na który jest obliczana kwota wydatków, o której mowa w art. 112aa ust. 1, s – rok zastosowania przepisu ust. 1, i – kolejne lata po roku, w którym zastosowano przepis ust. 1, przy czym i = {1, 2, 3}, k – rok, w którym kwota wydatków będzie obliczona zgodnie z art. 112aa ust. 1, licząc od roku następującego po roku, w którym zastosowano przepis ust. 1, przy czym k = {2, 3, 4}, S – suma prognozowanych w uzasadnieniu projektu ustawy budżetowej na rok s przedłożonego Sejmowi lub w uzasadnieniu projektu ustawy zmieniającej ustawę budżetową na rok s przedłożonego Sejmowi skutków finansowych po stronie dochodów i wydatków wynikających z działań dyskrecjonalnych bezpośrednio nakierowanych na powstrzymanie skutków stanu, o którym mowa w ust. 1, i walkę z tymi skutkami oraz na bezpośrednie wsparcie dotkniętych nim podmiotów, S′ – korekta sumy skutków finansowych po stronie dochodów i wydatków poniesionych w roku s wynikających z działań dyskrecjonalnych bezpośrednio nakierowanych na powstrzymanie skutków stanu, o którym mowa w ust. 1, i walkę z tymi skutkami oraz na bezpośrednie wsparcie dotkniętych nim podmiotów, wynikająca ze sprawozdania z wykonania ustawy budżetowej na rok s albo 0 w pozostałych przypadkach.
+3. Po roku, w którym zastosowano przepis ust. 1, do roku poprzedzającego rok, o którym mowa w ust. 4, kwota wydatków, o której mowa w art. 112aa ust. 1, jest obliczana według wzoru: k−i 𝑊𝑌𝐷 = 𝑊𝑌𝐷 + (𝑆 +𝑆′ ) k w którym poszczególne symbole oznaczają: 𝑊𝑌𝐷 – kwota wydatków, o której mowa w art. 112aa ust. 1, powiększona o sumę skutków finansowych związanych ze stanem, o którym mowa w ust. 1, 𝑊𝑌𝐷 – kwota wydatków, o której mowa w art. 112aa ust. 1, n – rok, na który jest obliczana kwota wydatków, o której mowa w art. 112aa ust. 1, s – rok zastosowania przepisu ust. 1, i – kolejne lata po roku, w którym zastosowano przepis ust. 1, przy czym i = {1, 2, 3}, k – rok, w którym kwota wydatków będzie obliczona zgodnie z art. 112aa ust. 1, licząc od roku następującego po roku, w którym zastosowano przepis ust. 1, przy czym k = {2, 3, 4}, 𝑆 – suma prognozowanych w uzasadnieniu projektu ustawy budżetowej na rok s przedłożonego Sejmowi lub w uzasadnieniu projektu ustawy zmieniającej ustawę budżetową na rok s przedłożonego Sejmowi skutków finansowych po stronie dochodów i wydatków wynikających z działań dyskrecjonalnych bezpośrednio nakierowanych na powstrzymanie skutków stanu, o którym mowa w ust. 1, i walkę z tymi skutkami oraz na bezpośrednie wsparcie dotkniętych nim podmiotów, 𝑆′ – korekta sumy skutków finansowych po stronie dochodów i wydatków poniesionych w roku s wynikających z działań dyskrecjonalnych bezpośrednio nakierowanych na powstrzymanie skutków stanu, o którym mowa w ust. 1, i walkę z tymi skutkami oraz na bezpośrednie wsparcie dotkniętych nim podmiotów, wynikająca ze sprawozdania z wykonania ustawy budżetowej na rok s albo 0 w pozostałych przypadkach.
 
 4. Rokiem, w którym kwota wydatków będzie obliczana zgodnie z art. 112aa ust. 1, licząc od roku następującego po roku zastosowania przepisu ust. 1, jest rok:
 
@@ -2053,7 +2074,7 @@ source: pdf
 1. W przypadkach, o których mowa w art. 112d ust. 1, Minister Finansów może wystąpić do Rady Fiskalnej z wnioskiem o wydanie opinii dotyczącej wpływu zastosowania tego przepisu na długookresową stabilność finansów publicznych oraz sytuację makroekonomiczną kraju, proponując następujące parametry ze wzoru, o którym mowa w art. 112d ust. 3:
 
 - **1)** rok, na który w projekcie ustawy budżetowej przedłożonym Sejmowi kwotę wydatków oblicza się zgodnie z art. 112aa ust. 1;
-- **2)** wartość (𝐒 +S ) na każdy rok, na który kwota wydatków obliczana byłaby zgodnie z art. 112d ust. 3.
+- **2)** wartość (𝑆 +𝑆′ ) na każdy rok, na który kwota wydatków obliczana byłaby zgodnie z art. 112d ust. 3.
 
 2. W przypadku, o którym mowa w ust. 1, przepisy art. 4 ust. 4 i 5 ustawy o Radzie Fiskalnej stosuje się odpowiednio.
 
@@ -2062,7 +2083,7 @@ source: pdf
 4. Minister Finansów może w projekcie ustawy budżetowej, o którym mowa w art. 139 ust. 1, uwzględnić stanowisko Rady Fiskalnej, o którym mowa w ust. 3, i obliczyć kwotę wydatków, o której mowa w art. 112d ust. 3, przyjmując, że:
 
 - **1)** symbol k,
-- **2)** składnik (S +S ) – we wzorze określonym w art. 112d ust. 3 przyjmują wartości określone w stanowisku Rady Fiskalnej.
+- **2)** składnik (𝑆 +𝑆′ ) – we wzorze określonym w art. 112d ust. 3 przyjmują wartości określone w stanowisku Rady Fiskalnej.
 
 5. Nieprzedstawienie przez Radę Fiskalną opinii, o której mowa w ust. 1, w terminie uznaje się za przedstawienie opinii pozytywnej, przy czym w projekcie ustawy budżetowej przyjmuje się parametry, o których mowa w ust. 1, zaproponowane przez Ministra Finansów.
 
@@ -2075,7 +2096,7 @@ source: pdf
 
 **Art. 112dc.**
 
-1. Minister Finansów, nie rzadziej niż co 5 lat, dokonuje przeglądu stosowania przepisów art. 112aa–112ac i art. 112d–112db i sporządza informację o ich stosowaniu.
+1. Minister Finansów, nierzadziej niż co 5 lat, dokonuje przeglądu stosowania przepisów art. 112aa–112ac i art. 112d–112db i sporządza informację o ich stosowaniu.
 
 2. Informacja, o której mowa w ust. 1, zawiera w szczególności:
 
@@ -2391,8 +2412,8 @@ source: pdf
 - **3)** jednostek samorządu terytorialnego oraz ich związków, związków metropolitalnych, a także ich jednostek organizacyjnych, samorządowych osób prawnych oraz spółek kapitałowych, w których wartość nominalna udziałów albo akcji należących do jednostek samorządu terytorialnego, ich związków albo związków metropolitalnych stanowi niemniej niż 51 % kapitału zakładowego spółki lub w których jednostki samorządu terytorialnego, ich związki albo związki metropolitalne dysponują bezpośrednio większością głosów na zgromadzeniu wspólników albo walnym zgromadzeniu;
 - **4)** w dziedzinie obronności i bezpieczeństwa, w tym służących:
     - **a)** zabezpieczeniu granicy państwowej,
-    - **b)** zapewnieniu bezpieczeństwa paliwowego państwa i bezpieczeństwa gazowego państwa w rozumieniu odpowiednio art. 2 ust. 1 pkt 1 i 1a ustawy z dnia 16 lutego 2007 r. o zapasach ropy naftowej, produktów naftowych i gazu ziemnego oraz zasadach postępowania w sytuacjach zagrożenia bezpieczeństwa paliwowego państwa i zakłóceń na rynku naftowym (Dz. U. z 2024 r. poz. 1281 oraz z 2025 r. poz. 1168 i 1303),
-    - **c)** zapewnieniu bezpieczeństwa infrastruktury krytycznej w rozumieniu art. 3 pkt 2 ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym (Dz. U. z 2023 r. poz. 122, z późn. zm. ).
+    - **b)** zapewnieniu bezpieczeństwa paliwowego państwa i bezpieczeństwa gazowego państwa w rozumieniu odpowiednio art. 2 ust. 1 pkt 1 i 1a ustawy z dnia 16 lutego 2007 r. o zapasach ropy naftowej, produktów naftowych i gazu ziemnego oraz zasadach postępowania w sytuacjach zagrożenia bezpieczeństwa paliwowego państwa i zakłóceń na rynku naftowym,
+    - **c)** zapewnieniu bezpieczeństwa infrastruktury krytycznej w rozumieniu art. 3 pkt 2 ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym.
 
 3. Ocena inwestycji jest sporządzana z uwzględnieniem w szczególności następujących kryteriów:
 
@@ -2410,7 +2431,7 @@ source: pdf
 - **1)** udzielającego finansowania lub dofinansowania inwestycji – w przypadku wydatków, o których mowa w ust. 1 pkt 1;
 - **2)** organ nadzorujący jednostkę, która miałaby otrzymać skarbowe papiery wartościowe – w przypadku, o którym mowa w ust. 1 pkt 2.
 
-5. Minister kierujący działem dla kierowanego przez niego działu oraz Prezes Rady Ministrów dla jednostek, o których mowa w art. 33a ustawy z dnia 4 września 1997 r. o działach administracji rządowej (Dz. U. z 2025 r. poz. 1275 i 1846 oraz z 2026 r. poz. 160 i 187), dla zapewnienia jednolitości i obiektywnego stosowania kryteriów, o których mowa w ust. 3, opracowują opisy tych kryteriów i publikują je w Biuletynie Informacji Publicznej na stronach podmiotowych obsługujących ich urzędów.
+5. Minister kierujący działem dla kierowanego przez niego działu oraz Prezes Rady Ministrów dla jednostek, o których mowa w art. 33a ustawy z dnia 4 września 1997 r. o działach administracji rządowej (Dz. U. z 2026 r. poz. 1226), dla zapewnienia jednolitości i obiektywnego stosowania kryteriów, o których mowa w ust. 3, opracowują opisy tych kryteriów i publikują je w Biuletynie Informacji Publicznej na stronach podmiotowych obsługujących ich urzędów.
 
 6. Oceny inwestycji nie przeprowadza się, jeżeli przepisy odrębne przewidują przeprowadzenie oceny takiej inwestycji i określają elementy tej oceny odpowiadające kryteriom wskazanym w ust. 3, a opis tych elementów jest opublikowany w Biuletynie Informacji Publicznej na stronach podmiotowych urzędów obsługujących organy, o których mowa w ust. 5.
 
@@ -2455,12 +2476,12 @@ source: pdf
 
 **Art. 133b.**
 
-1. Planowanie inwestycji przez podmiot publiczny, w rozumieniu art. 2 pkt 1 ustawy z dnia 19 grudnia 2008 r. o partnerstwie publiczno-prywatnym (Dz. U. z 2023 r. poz. 1637), w tym inwestycji objętych programami rozwoju, o których mowa w art. 15 ust. 4 pkt 2 ustawy o zasadach prowadzenia polityki rozwoju, wymaga wydania niewiążącej opinii ministra właściwego do spraw rozwoju regionalnego w przedmiocie sposobu realizacji inwestycji, jeżeli planowana kwota finansowania z budżetu państwa tych inwestycji przekracza 500 000 tys. zł.
+1. Planowanie inwestycji przez podmiot publiczny, w rozumieniu art. 2 pkt 1 ustawy z dnia 19 grudnia 2008 r. o partnerstwie publiczno-prywatnym (Dz. U. z 2023 r. poz. 1637 oraz z 2026 r. poz. 426), w tym inwestycji objętych programami rozwoju, o których mowa w art. 15 ust. 4 pkt 2 ustawy o zasadach prowadzenia polityki rozwoju, wymaga wydania niewiążącej opinii ministra właściwego do spraw rozwoju regionalnego w przedmiocie sposobu realizacji inwestycji, jeżeli planowana kwota finansowania z budżetu państwa tych inwestycji przekracza 500 000 tys. zł.
 
 2. Opinia, o której mowa w ust. 1, nie jest wymagana, jeżeli inwestycja:
 
 - **1)** będzie realizowana na podstawie ustawy z dnia 19 grudnia 2008 r. o partnerstwie publiczno-prywatnym albo
-- **2)** będzie realizowana na podstawie ustawy z dnia 21 października 2016 r. o umowie koncesji na roboty budowlane lub usługi (Dz. U. z 2023 r. poz. 140 oraz z 2025 r. poz. 620, 794, 1165 i 1173), albo
+- **2)** będzie realizowana na podstawie ustawy z dnia 21 października 2016 r. o umowie koncesji na roboty budowlane lub usługi (Dz. U. z 2025 r. poz. 1688), albo
 - **3)** będzie współfinansowana ze środków, o których mowa w art. 5 ust. 1 pkt 2 i 3, albo
 - **4)** dotyczy obronności lub bezpieczeństwa, w tym obejmuje zamówienia publiczne, o których mowa w art. 7 pkt 36 ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych.
 
@@ -2491,7 +2512,7 @@ source: pdf
 
 2. Minister właściwy do spraw rozwoju regionalnego wydaje opinię w terminie 60 dni od dnia otrzymania kompletnego wniosku.
 
-3. Termin, o którym mowa w ust. 2, ulega przedłużeniu o czas nie dłuższy niż 30 dni, jeżeli wystąpi o to Minister Finansów. Minister właściwy do spraw rozwoju regionalnego niezwłocznie zawiadamia podmiot publiczny o przedłużeniu terminu.
+3. Termin, o którym mowa w ust. 2, ulega przedłużeniu o czas niedłuższy niż 30 dni, jeżeli wystąpi o to Minister Finansów. Minister właściwy do spraw rozwoju regionalnego niezwłocznie zawiadamia podmiot publiczny o przedłużeniu terminu.
 
 4. Minister właściwy do spraw rozwoju regionalnego niezwłocznie po wydaniu opinii przesyła:
 
@@ -2502,7 +2523,7 @@ source: pdf
 
 **Art. 133e.**
 
-1. Opinii, o której mowa w art. 133b ust. 1, nie ujawnia się osobom trzecim do chwili zawarcia umowy w sprawie zamówienia publicznego, umowy o partnerstwie publiczno-prywatnym lub umowy koncesji na roboty budowlane lub usługi albo zakończenia postępowania w inny sposób w zakresie inwestycji, będącej przedmiotem tej opinii. W przypadku gdy mimo wydania opinii nie wszczęto postępowania w sprawie wyboru partnera prywatnego, zawarcia umowy koncesji lub zamówienia, opinia może zostać ujawniona nie wcześniej niż w terminie 2 lat od jej wydania.
+1. Opinii, o której mowa w art. 133b ust. 1, nie ujawnia się osobom trzecim do chwili zawarcia umowy w sprawie zamówienia publicznego, umowy o partnerstwie publiczno-prywatnym lub umowy koncesji na roboty budowlane lub usługi albo zakończenia postępowania w inny sposób w zakresie inwestycji, będącej przedmiotem tej opinii. W przypadku gdy mimo wydania opinii nie wszczęto postępowania w sprawie wyboru partnera prywatnego, zawarcia umowy koncesji lub zamówienia, opinia może zostać ujawniona niewcześniej niż w terminie 2 lat od jej wydania.
 
 2. Minister właściwy do spraw rozwoju regionalnego nie ujawnia informacji pozyskanych w związku z wydaniem opinii, o której mowa w art. 133b ust. 1, jeżeli groziłoby to ujawnieniem tajemnicy przedsiębiorstwa lub innych tajemnic ustawowo chronionych.
 
@@ -2573,7 +2594,7 @@ source: pdf
 
 **Art. 140.**
 
-1. W projekcie ustawy budżetowej planuje się rezerwę ogólną nie wyższą niż 0,2 % wydatków budżetu.
+1. W projekcie ustawy budżetowej planuje się rezerwę ogólną niewyższą niż 0,2 % wydatków budżetu.
 
 2. W projekcie ustawy budżetowej mogą zostać zaplanowane rezerwy celowe:
 
@@ -2664,7 +2685,7 @@ source: pdf
 
 2. Do projektu ustawy o prowizorium budżetowym stosuje się przepisy odnoszące się do projektu ustawy budżetowej, z wyłączeniem art. 142 ust. 1 pkt 10 i 11.
 
-3. W przypadku przedstawienia Sejmowi projektu ustawy o prowizorium budżetowym, Rada Ministrów przedstawia Sejmowi projekt ustawy budżetowej nie później niż na 3 miesiące przed zakończeniem okresu obowiązywania ustawy o prowizorium budżetowym.
+3. W przypadku przedstawienia Sejmowi projektu ustawy o prowizorium budżetowym, Rada Ministrów przedstawia Sejmowi projekt ustawy budżetowej niepóźniej niż na 3 miesiące przed zakończeniem okresu obowiązywania ustawy o prowizorium budżetowym.
 
 **Art. 145.**
 
@@ -2716,9 +2737,9 @@ source: pdf
 
 - **1)** szczegółowy opis zadania, w tym cel, na jaki dotacja została przyznana, i termin jego wykonania;
 - **2)** wysokość udzielonej dotacji;
-- **3)** termin wykorzystania dotacji, nie dłuższy niż do dnia 31 grudnia danego roku budżetowego;
+- **3)** termin wykorzystania dotacji, niedłuższy niż do dnia 31 grudnia danego roku budżetowego;
 - **4)** termin i sposób rozliczenia udzielonej dotacji;
-- **5)** termin zwrotu niewykorzystanej części dotacji, nie dłuższy niż 15 dni od określonego w umowie dnia wykonania zadania, a w przypadku zadania realizowanego za granicą – 30 dni od określonego w umowie dnia jego wykonania;
+- **5)** termin zwrotu niewykorzystanej części dotacji, niedłuższy niż 15 dni od określonego w umowie dnia wykonania zadania, a w przypadku zadania realizowanego za granicą – 30 dni od określonego w umowie dnia jego wykonania;
 - **6)** tryb kontroli wykonania zadania; w umowie można postanowić, że kontrola będzie prowadzona na zasadach i w trybie określonych w przepisach o kontroli w administracji rządowej.
 
 **Art. 151.**
@@ -2729,10 +2750,10 @@ source: pdf
 
 - **1)** szczegółowy opis zadania, w tym cel, na jaki dotacja została przyznana, i termin jego wykonania;
 - **2)** wysokość udzielonej dotacji i tryb płatności;
-- **3)** termin wykorzystania dotacji, nie dłuższy niż do dnia 31 grudnia danego roku budżetowego;
+- **3)** termin wykorzystania dotacji, niedłuższy niż do dnia 31 grudnia danego roku budżetowego;
 - **4)** tryb kontroli wykonywania zadania;
 - **5)** termin i sposób rozliczenia udzielonej dotacji;
-- **6)** termin zwrotu niewykorzystanej części dotacji, nie dłuższy niż 15 dni od określonego w umowie dnia wykonania zadania, a w przypadku zadania realizowanego za granicą – 30 dni od określonego w umowie dnia jego wykonania.
+- **6)** termin zwrotu niewykorzystanej części dotacji, niedłuższy niż 15 dni od określonego w umowie dnia wykonania zadania, a w przypadku zadania realizowanego za granicą – 30 dni od określonego w umowie dnia jego wykonania.
 
 **Art. 151a.** Od kwoty niewykorzystanej części dotacji zwróconej po terminie określonym w umowie, o której mowa w art. 150 i art. 151 ust. 1, nalicza się odsetki w wysokości określonej jak dla zaległości podatkowych, począwszy od dnia następującego po dniu, w którym upłynął termin zwrotu tej dotacji.
 
@@ -2890,7 +2911,7 @@ source: pdf
 
 **Art. 167a.**
 
-1. Rada Ministrów może przedstawić sejmowej komisji właściwej do spraw budżetu propozycje przekazania przez Ministra Obrony Narodowej do Funduszu Wsparcia Sił Zbrojnych, o którym mowa w art. 41 ust. 1 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. z 2025 r. poz. 825, 1014 i 1080), dodatkowych środków na realizację zadań Funduszu, w tym spłaty zobowiązań z tytułu zaciągniętych kredytów, pożyczek i wyemitowanych obligacji oraz zobowiązań finansowych, o których mowa odpowiednio w art. 45 ust. 1 i art. 45a ust. 1 tej ustawy.
+1. Rada Ministrów może przedstawić sejmowej komisji właściwej do spraw budżetu propozycje przekazania przez Ministra Obrony Narodowej do Funduszu Wsparcia Sił Zbrojnych, o którym mowa w art. 41 ust. 1 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny, dodatkowych środków na realizację zadań Funduszu, w tym spłaty zobowiązań z tytułu zaciągniętych kredytów, pożyczek i wyemitowanych obligacji oraz zobowiązań finansowych, o których mowa odpowiednio w art. 45 ust. 1 i art. 45a ust. 1 tej ustawy.
 
 2. W pierwszej kolejności na cel, o którym mowa w ust. 1, przeznacza się:
 
@@ -2930,7 +2951,7 @@ source: pdf
 
 4. Zwrotowi do budżetu państwa podlega ta część dotacji, która została wykorzystana niezgodnie z przeznaczeniem, nienależnie udzielona lub pobrana w nadmiernej wysokości.
 
-5. Odsetki od dotacji podlegających zwrotowi do budżetu państwa nalicza się, następującego po dniu:
+5. Odsetki od dotacji podlegających zwrotowi do budżetu państwa nalicza się, począwszy od dnia następującego po dniu:
 
 - **1)** przekazania z budżetu państwa dotacji wykorzystanych niezgodnie z przeznaczeniem,
 - **2)** stwierdzenia nieprawidłowego naliczenia lub nienależnego pobrania dotacji – z zastrzeżeniem, że jeżeli dotacja stanowi pomoc publiczną, w rozumieniu art. 107 ust. 1 Traktatu o funkcjonowaniu Unii Europejskiej, odsetki nalicza się od dnia przekazania dotacji beneficjentowi.
@@ -3193,7 +3214,7 @@ source: pdf
 
 1. Niezrealizowane kwoty wydatków budżetu państwa wygasają, z zastrzeżeniem ust. 2 i 9, z upływem roku budżetowego.
 
-2. Nie później niż do dnia 15 grudnia roku budżetowego Rada Ministrów może ustalić, w drodze rozporządzenia, po uzyskaniu w tej sprawie opinii sejmowej komisji właściwej do spraw budżetu, wykaz oraz plan finansowy wydatków, do których nie stosuje się przepisów ust. 1, w szczegółowości określonej w art. 116 ust. 2, i ostateczny termin ich dokonania, nie dłuższy niż 31 marca następnego roku budżetowego.
+2. Niepóźniej niż do dnia 15 grudnia roku budżetowego Rada Ministrów może ustalić, w drodze rozporządzenia, po uzyskaniu w tej sprawie opinii sejmowej komisji właściwej do spraw budżetu, wykaz oraz plan finansowy wydatków, do których nie stosuje się przepisów ust. 1, w szczegółowości określonej w art. 116 ust. 2, i ostateczny termin ich dokonania, niedłuższy niż 31 marca następnego roku budżetowego.
 
 3. Wydając rozporządzenie, o którym mowa w ust. 2, Rada Ministrów uwzględni terminy zakończenia procedur wynikających z przepisów o zamówieniach publicznych, stopień zaawansowania realizacji programów wieloletnich, a w przypadku wydatków inwestycyjnych – zrealizowany, ale niezafakturowany zakres zadań rzeczowych danej inwestycji.
 
@@ -3225,7 +3246,7 @@ source: pdf
 
 - **1)** omówienie wyniku sektora instytucji rządowych i samorządowych;
 - **2)** dochody i wydatki wynikające z zamknięć rachunków budżetu państwa, sporządzone według szczegółowości i układu ustawy budżetowej;
-- **2a)** wykonanie planów finansowych, o których mowa w art. 32a ust. 1 i art. 122 ust. 1 pkt 1;
+- **2a)** wykonanie planów finansowych, o których mowa w art. 32a ust. 1 i art. 122 ust. 1 pkt 1.
 - **3)** (uchylony)
 - **4)** (uchylony)
 - **5)** (uchylony)
@@ -3326,7 +3347,7 @@ source: pdf
 - **1)** kwotę środków, od których nalicza się odsetki;
 - **2)** termin, od którego nalicza się odsetki, a także sposób ich zapłaty. Przepis art. 207 ust. 2 stosuje się odpowiednio.
 
-3c. Decyzji, o której mowa w ust. 3b, nie wydaje się, jeżeli przed jej wydaniem dokonano zapłaty odsetek oraz środki, od których te odsetki zostały naliczone, beneficjent rozliczył w sposób określony w przepisach wydanych na podstawie ust. 4–4b.
+3c. Decyzji, o której mowa w ust. 3b, nie wydaje się, jeżeli przed jej wydaniem dokonano zapłaty odsetek oraz środki, od których te odsetki zostały naliczone, beneficjent rozliczył w sposób określony w przepisach wydanych na podstawie ust. 4– 4b.
 
 3d. Instytucja zarządzająca lub instytucja pośrednicząca mogą, na podstawie porozumienia lub umowy, o których mowa w art. 27 i art. 32 ustawy o zasadach prowadzenia polityki rozwoju albo w art. 10 ust. 1 i 2 ustawy o zasadach realizacji programów, albo w art. 9 ust. 1 i 2 ustawy o zasadach realizacji programów 2021– 2027, upoważnić instytucję wdrażającą będącą jednostką sektora finansów publicznych do wydawania decyzji, o której mowa w ust. 3b.
 
@@ -3347,7 +3368,7 @@ source: pdf
 **Art. 190.** W przypadku gdy beneficjentem projektu finansowanego ze środków europejskich jest jednostka sektora finansów publicznych:
 
 - **1)** wydatek kwalifikowalny rozliczany w sposób określony w art. 67 ust. 1 lit. a rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1303/2013 z dnia 17 grudnia 2013 r. ustanawiającego wspólne przepisy dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności, Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich oraz Europejskiego Funduszu Morskiego i Rybackiego oraz ustanawiającego przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności i Europejskiego Funduszu Morskiego i Rybackiego oraz uchylającego rozporządzenie Rady (WE) nr 1083/2006 lub w sposób określony w art. 53 ust. 1 lit. a rozporządzenia ogólnego powinien zostać ujęty we wniosku o płatność przekazywanym właściwej instytucji w terminie do 3 miesięcy, licząc od ostatniego dnia miesiąca, w którym został poniesiony;
-- **2)** wydatek kwalifikowalny rozliczany w sposób określony w art. 67 ust. 1 lit. b–e rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1303/2013 z dnia 17 grudnia 2013 r. ustanawiającego wspólne przepisy dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności, Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich oraz Europejskiego Funduszu Morskiego i Rybackiego oraz ustanawiającego przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności i Europejskiego Funduszu Morskiego i Rybackiego oraz uchylającego rozporządzenie Rady (WE) nr 1083/2006 lub w sposób określony w art. 53 ust. 1 lit. b–d rozporządzenia ogólnego powinien zostać ujęty we wniosku o płatność po spełnieniu warunków określonych w umowie lub decyzji o dofinansowaniu, nie później niż we wniosku o płatność końcową.
+- **2)** wydatek kwalifikowalny rozliczany w sposób określony w art. 67 ust. 1 lit. b–e rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1303/2013 z dnia 17 grudnia 2013 r. ustanawiającego wspólne przepisy dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności, Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich oraz Europejskiego Funduszu Morskiego i Rybackiego oraz ustanawiającego przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności i Europejskiego Funduszu Morskiego i Rybackiego oraz uchylającego rozporządzenie Rady (WE) nr 1083/2006 lub w sposób określony w art. 53 ust. 1 lit. b–d rozporządzenia ogólnego powinien zostać ujęty we wniosku o płatność po spełnieniu warunków określonych w umowie lub decyzji o dofinansowaniu, niepóźniej niż we wniosku o płatność końcową.
 
 **Art. 191.**
 
@@ -3421,7 +3442,7 @@ source: pdf
 1. Dla obsługi budżetu państwa w zakresie krajowych środków finansowych są prowadzone następujące rachunki bankowe:
 
 - **1)** centralny rachunek bieżący budżetu państwa, z wyodrębnieniem rachunków dochodów i wydatków budżetu państwa oraz rachunków środków do sfinansowania pożyczkowych potrzeb budżetu państwa;
-- **2)** rachunki bieżące państwowych jednostek budżetowych, z wyodrębnieniem rachunków dochodów i wydatków, oraz prowadzone dla tych rachunków rachunki VAT, o których mowa w rozdziale 3a ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2024 r. poz. 1646, z późn. zm. );
+- **2)** rachunki bieżące państwowych jednostek budżetowych, z wyodrębnieniem rachunków dochodów i wydatków, oraz prowadzone dla tych rachunków rachunki VAT, o których mowa w rozdziale 3a ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, z późn. zm. );
 - **3)** rachunki bieżące urzędów obsługujących organy podatkowe, dla gromadzenia dochodów budżetu państwa, z wyodrębnieniem rachunków dla niektórych rodzajów dochodów;
 - **4)** rachunki bieżące państwowych funduszy celowych, o ile odrębne ustawy nie stanowią inaczej, oraz prowadzone dla tych rachunków rachunki VAT, o których mowa w rozdziale 3a ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe;
 - **5)** rachunki pomocnicze oraz prowadzone dla tych rachunków rachunki VAT, o których mowa w rozdziale 3a ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe;
@@ -3433,7 +3454,7 @@ source: pdf
 
 3. Wyboru podmiotu prowadzącego obsługę rachunków, o których mowa w ust. 1 pkt 1–3, oraz rachunków, o których mowa w ust. 1 pkt 4, prowadzonych dla państwowych funduszy celowych zarządzanych przez Zakład Ubezpieczeń Społecznych lub Prezesa Kasy Rolniczego Ubezpieczenia Społecznego, a także rachunków budżetu środków europejskich, o których mowa w ust. 2a, dokonuje Minister Finansów, uwzględniając niezbędne warunki techniczne i organizacyjne, które powinny być spełnione przez ten podmiot, jak również wpływ na stan finansów publicznych w związku z podjęciem i prowadzeniem obsługi tych rachunków.
 
-4. Bank Gospodarstwa Krajowego może podjąć obsługę rachunków, o których mowa w ust. 1 pkt 1–3, nie wcześniej niż z dniem przyjęcia przez Rzeczpospolitą Polską waluty euro.
+4. Bank Gospodarstwa Krajowego może podjąć obsługę rachunków, o których mowa w ust. 1 pkt 1–3, niewcześniej niż z dniem przyjęcia przez Rzeczpospolitą Polską waluty euro.
 
 5. Obsługę bankową rachunków jednostek sektora finansów publicznych, o których mowa w art. 9 pkt 5–7, 9 i 12, samodzielnych publicznych zakładów opieki zdrowotnej, dla których podmiotem tworzącym jest minister, centralny organ administracji rządowej, wojewoda lub uczelnia medyczna, państwowych instytucji kultury, państwowych osób prawnych, o których mowa w art. 9 pkt 14, wojewódzkich funduszy ochrony środowiska i gospodarki wodnej prowadzi Bank Gospodarstwa Krajowego.
 
@@ -3576,14 +3597,14 @@ source: pdf
 
 9. Po bezskutecznym upływie terminu, o którym mowa w ust. 8, organ:
 
-- **1)** pełniący funkcję instytucji zarządzającej lub instytucji pośredniczącej w rozumieniu ustawy o zasadach prowadzenia polityki rozwoju albo ustawy z dnia 3 kwietnia 2009 r. o wspieraniu zrównoważonego rozwoju sektora rybackiego z udziałem Europejskiego Funduszu Rybackiego, albo ustawy z dnia 10 lipca 2015 r. o wspieraniu zrównoważonego rozwoju sektora rybackiego z udziałem Europejskiego Funduszu Morskiego i Rybackiego, albo ustawy z dnia 26 maja 2023 r. o wspieraniu zrównoważonego rozwoju sektora rybackiego z udziałem Europejskiego Funduszu Morskiego, Rybackiego i Akwakultury na lata 2021–2027, albo ustawy o zasadach realizacji programów, albo ustawy o zasadach realizacji programów 2021– 2027, albo
+- **1)** pełniący funkcję instytucji zarządzającej lub instytucji pośredniczącej w rozumieniu ustawy o zasadach prowadzenia polityki rozwoju albo ustawy z dnia 3 kwietnia 2009 r. o wspieraniu zrównoważonego rozwoju sektora rybackiego z udziałem Europejskiego Funduszu Rybackiego, albo ustawy z dnia 10 lipca 2015 r. o wspieraniu zrównoważonego rozwoju sektora rybackiego z udziałem Europejskiego Funduszu Morskiego i Rybackiego, albo ustawy z dnia 26 maja 2023 r. o wspieraniu zrównoważonego rozwoju sektora rybackiego z udziałem Europejskiego Funduszu Morskiego, Rybackiego i Akwakultury na lata 2021–2027, albo ustawy o zasadach realizacji programów, albo ustawy o zasadach realizacji programów 2021–2027, albo
 - **2)** pełniący funkcję instytucji zarządzającej albo instytucji pośredniczącej, o których mowa w ustawie o pomocy społecznej, albo
 - **3)** pełniący funkcję odpowiednio Krajowego Punktu Kontaktowego lub Krajowej Instytucji Koordynującej w programach finansowanych ze środków, o których mowa w art. 5 ust. 3 pkt 2, albo
 - **4)** odpowiedzialny za wdrożenie instrumentu „Łącząc Europę” – wydaje decyzję określającą kwotę przypadającą do zwrotu i termin, od którego nalicza się odsetki, oraz sposób zwrotu środków, z uwzględnieniem ust. 2, oraz zawierającą pouczenie o sankcji wynikającej z ust. 4 pkt 3, z zastrzeżeniem ust. 7.
 
 10. Decyzji, o której mowa w ust. 9, nie wydaje się, jeżeli dokonano zwrotu środków przed jej wydaniem.
 
-11. Instytucja zarządzająca lub instytucja pośrednicząca na podstawie porozumienia lub umowy, o których mowa w art. 27 i art. 32 ustawy o zasadach prowadzenia polityki rozwoju albo art. 10 ust. 1 i 2 ustawy o zasadach realizacji programów, albo art. 9 ust. 1 i 2 ustawy o zasadach realizacji programów 2021– 2027, albo organ odpowiedzialny za wdrożenie instrumentu „Łącząc Europę”, albo organ pełniący funkcję odpowiednio Krajowego Punktu Kontaktowego lub Krajowej Instytucji Koordynującej w programach finansowanych ze środków, o których mowa w art. 5 ust. 3 pkt 2, na podstawie porozumienia lub umowy, może upoważnić instytucję wdrażającą, a w przypadku programów finansowanych ze środków, o których mowa w art. 5 ust. 3 pkt 2 – operatora programu, instytucję pośredniczącą lub instytucję, która podpisała z beneficjentem umowę o dofinansowanie, będących jednostkami sektora finansów publicznych, do wydawania decyzji, o której mowa w ust. 9.
+11. Instytucja zarządzająca lub instytucja pośrednicząca na podstawie porozumienia lub umowy, o których mowa w art. 27 i art. 32 ustawy o zasadach prowadzenia polityki rozwoju albo art. 10 ust. 1 i 2 ustawy o zasadach realizacji programów, albo art. 9 ust. 1 i 2 ustawy o zasadach realizacji programów 2021–2027, albo organ odpowiedzialny za wdrożenie instrumentu „Łącząc Europę”, albo organ pełniący funkcję odpowiednio Krajowego Punktu Kontaktowego lub Krajowej Instytucji Koordynującej w programach finansowanych ze środków, o których mowa w art. 5 ust. 3 pkt 2, na podstawie porozumienia lub umowy, może upoważnić instytucję wdrażającą, a w przypadku programów finansowanych ze środków, o których mowa w art. 5 ust. 3 pkt 2 – operatora programu, instytucję pośredniczącą lub instytucję, która podpisała z beneficjentem umowę o dofinansowanie, będących jednostkami sektora finansów publicznych, do wydawania decyzji, o której mowa w ust. 9.
 
 11a. W przypadku gdy operator programu lub instytucja pośrednicząca w programach finansowanych ze środków, o których mowa w art. 5 ust. 3 pkt 2, powierza na podstawie porozumienia lub umowy wykonywanie części swoich zadań innemu podmiotowi będącemu jednostką sektora finansów publicznych, porozumienie lub umowa może również zawierać upoważnienie do wydawania decyzji, o której mowa w ust. 9, o ile operator programu lub instytucja pośrednicząca zostały upoważnione do wydawania takich decyzji na podstawie ust. 11.
 
@@ -3640,11 +3661,11 @@ source: pdf
 
 1a. Zgłoszenie podmiotu do rejestru, o którym mowa w ust. 1, odbywa się za pośrednictwem elektronicznej platformy usług administracji publicznej ePUAP, o której mowa w przepisach o informatyzacji działalności podmiotów realizujących zadania publiczne.
 
-1b. Minister Finansów udostępnia informacje zawarte w rejestrze, o którym mowa w ust. 1, za pośrednictwem systemu teleinformatycznego, o którym mowa w ust. 1, instytucjom zarządzającym, organom pełniącym funkcję odpowiednio Krajowego Punktu Kontaktowego lub Krajowej Instytucji Koordynującej w programach finansowanych ze środków, o których mowa w art. 5 ust. 3 pkt 2, instytucjom pośredniczącym, operatorom programów, instytucjom wdrażającym, instytucji certyfikującej, instytucji audytowej, dyrektorowi izby administracji skarbowej działającemu jako organ wykonujący audyt, o którym mowa w art. 95 ust. 1 pkt 1 i 1a ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej (Dz. U. z 2025 r. poz. 1131, 1423, 1820 i 1863 oraz z 2026 r. poz. 415 i 483), oraz beneficjentom projektów grantowych.
+1b. Minister Finansów udostępnia informacje zawarte w rejestrze, o którym mowa w ust. 1, za pośrednictwem systemu teleinformatycznego, o którym mowa w ust. 1, instytucjom zarządzającym, organom pełniącym funkcję odpowiednio Krajowego Punktu Kontaktowego lub Krajowej Instytucji Koordynującej w programach finansowanych ze środków, o których mowa w art. 5 ust. 3 pkt 2, instytucjom pośredniczącym, operatorom programów, instytucjom wdrażającym, instytucji certyfikującej, instytucji audytowej, dyrektorowi izby administracji skarbowej działającemu jako organ wykonujący audyt, o którym mowa w art. 95 ust. 1 pkt 1 i 1a ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej (Dz. U. z 2025 r. poz. 1131, z późn. zm. ), oraz beneficjentom projektów grantowych.
 
 1c. Minister Finansów udostępnia informacje zawarte w rejestrze, o którym mowa w ust. 1, beneficjentom w zakresie ich własnego statusu.
 
-1d. Minister Finansów udostępnia informacje zawarte w rejestrze, o którym mowa w ust. 1, wojewodom w zakresie wykonywanych przez nich zadań określonych w art. 62 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798).
+1d. Minister Finansów udostępnia informacje zawarte w rejestrze, o którym mowa w ust. 1, wojewodom w zakresie wykonywanych przez nich zadań określonych w art. 62 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798 oraz z 2026 r. poz. 1123).
 
 2. Minister Finansów określi, w drodze rozporządzenia:
 
@@ -3770,24 +3791,24 @@ source: pdf
 
 - **1)** szczegółowy opis zadania, w tym cel, na jaki dotacja została przyznana, i termin jego wykonania;
 - **2)** wysokość dotacji udzielanej podmiotowi wykonującemu zadanie i tryb płatności;
-- **3)** termin wykorzystania dotacji, nie dłuższy niż do dnia 31 grudnia danego roku budżetowego;
+- **3)** termin wykorzystania dotacji, niedłuższy niż do dnia 31 grudnia danego roku budżetowego;
 - **4)** tryb kontroli wykonywania zadania;
 - **5)** termin i sposób rozliczenia udzielonej dotacji;
-- **6)** termin zwrotu niewykorzystanej części dotacji, nie dłuższy niż terminy zwrotu dotacji określone w niniejszym dziale.
+- **6)** termin zwrotu niewykorzystanej części dotacji, niedłuższy niż terminy zwrotu dotacji określone w niniejszym dziale.
 
 4. Tryb postępowania o udzielenie dotacji na inne zadania niż określone w ustawie, o której mowa w ust. 2, sposób jej rozliczania oraz sposób kontroli wykonywania zleconego zadania określa, w drodze uchwały, organ stanowiący jednostki samorządu terytorialnego, mając na uwadze zapewnienie jawności postępowania o udzielenie dotacji i jej rozliczenia.
 
 **Art. 221a.**
 
-1. Z budżetu jednostki samorządu terytorialnego mogą być udzielane dotacje celowe na dofinansowanie kosztów inwestycji związanych z wykonywaniem zadań publicznych jednostki w ramach umów o partnerstwie publiczno-prywatnym, z uwzględnieniem przepisów o partnerstwie publicznoprywatnym.
+1. Z budżetu jednostki samorządu terytorialnego mogą być udzielane dotacje celowe na dofinansowanie kosztów inwestycji związanych z wykonywaniem zadań publicznych jednostki w ramach umów o partnerstwie publiczno-prywatnym, z uwzględnieniem przepisów o partnerstwie publiczno-prywatnym.
 
-2. Udzielenie dotacji następuje na podstawie umowy o partnerstwie publiczno-prywatnym z uwzględnieniem przepisów o postępowaniu w sprawach dotyczących pomocy publicznej.
+2. Udzielenie dotacji następuje na podstawie umowy o partnerstwie publicznoprywatnym z uwzględnieniem przepisów o postępowaniu w sprawach dotyczących pomocy publicznej.
 
 3. Do umowy, o której mowa w ust. 2, stosuje się odpowiednio przepis art. 221 ust. 3.
 
 **Art. 222.**
 
-1. W budżecie jednostki samorządu terytorialnego tworzy się rezerwę ogólną, w wysokości nie niższej niż 0,1 % i nie wyższej niż 1 % wydatków budżetu.
+1. W budżecie jednostki samorządu terytorialnego tworzy się rezerwę ogólną, w wysokości nieniższej niż 0,1 % i niewyższej niż 1 % wydatków budżetu.
 
 2. W budżecie jednostki samorządu terytorialnego mogą być tworzone rezerwy celowe:
 
@@ -3925,7 +3946,7 @@ source: pdf
 
 5. W przypadku negatywnej opinii regionalnej izby obrachunkowej w zakresie, o którym mowa w ust. 4, jednostka samorządu terytorialnego dokonuje takich zmian uchwał, aby została zachowana relacja określona w art. 243.
 
-6. Uchwałę, o której mowa w ust. 2, organ stanowiący jednostki samorządu terytorialnego podejmuje nie później niż uchwałę budżetową.
+6. Uchwałę, o której mowa w ust. 2, organ stanowiący jednostki samorządu terytorialnego podejmuje niepóźniej niż uchwałę budżetową.
 
 7. Organ stanowiący jednostki samorządu terytorialnego nie może uchylić obowiązującej uchwały w sprawie wieloletniej prognozy finansowej, jednocześnie nie podejmując nowej uchwały w tej sprawie.
 
@@ -4054,11 +4075,11 @@ source: pdf
 
 3. Opinię regionalnej izby obrachunkowej o projekcie uchwały budżetowej zarząd jednostki samorządu terytorialnego jest obowiązany przedstawić, przed uchwaleniem budżetu, organowi stanowiącemu jednostki samorządu terytorialnego.
 
-**Art. 239.** Uchwałę budżetową organ stanowiący jednostki samorządu terytorialnego podejmuje przed rozpoczęciem roku budżetowego, a w szczególnie uzasadnionych przypadkach – nie później niż do dnia 31 stycznia roku budżetowego.
+**Art. 239.** Uchwałę budżetową organ stanowiący jednostki samorządu terytorialnego podejmuje przed rozpoczęciem roku budżetowego, a w szczególnie uzasadnionych przypadkach – niepóźniej niż do dnia 31 stycznia roku budżetowego.
 
 **Art. 240.**
 
-1. Do czasu podjęcia uchwały budżetowej, jednak nie później niż do dnia 31 stycznia roku budżetowego, podstawą gospodarki finansowej jest projekt uchwały budżetowej przedstawiony organowi stanowiącemu jednostki samorządu terytorialnego, o którym mowa w art. 238 ust. 1.
+1. Do czasu podjęcia uchwały budżetowej, jednak niepóźniej niż do dnia 31 stycznia roku budżetowego, podstawą gospodarki finansowej jest projekt uchwały budżetowej przedstawiony organowi stanowiącemu jednostki samorządu terytorialnego, o którym mowa w art. 238 ust. 1.
 
 2. Bez zgody zarządu jednostki samorządu terytorialnego organ stanowiący jednostki samorządu terytorialnego nie może wprowadzić w projekcie uchwały budżetowej jednostki samorządu terytorialnego zmian powodujących zmniejszenie dochodów lub zwiększenie wydatków i jednocześnie zwiększenie deficytu budżetu jednostki samorządu terytorialnego.
 
@@ -4142,7 +4163,7 @@ source: pdf
 3. Ograniczenia określonego w ust. 1 nie stosuje się do:
 
 - **1)** spłat rat kredytów i pożyczek zaciągniętych w związku z umową zawartą na realizację programu, projektu lub zadania finansowanego z udziałem środków, o których mowa w art. 5 ust. 1 pkt 2, wraz z należnymi odsetkami, 1a) wykupów papierów wartościowych emitowanych w związku z umową zawartą na realizację programu, projektu lub zadania finansowanego z udziałem środków, o których mowa w art. 5 ust. 1 pkt 2, wraz z należnymi odsetkami i dyskontem,
-- **2)** poręczeń i gwarancji udzielonych samorządowym osobom prawnym realizującym zadania jednostki samorządu terytorialnego w ramach programów finansowanych z udziałem środków, o których mowa w art. 5 ust. 1 pkt 2 – w terminie nie dłuższym niż 90 dni po zakończeniu programu, projektu lub zadania i otrzymaniu refundacji z tych środków; termin ten nie ma zastosowania do odsetek i dyskonta od zobowiązań zaciągniętych na wkład krajowy, o których mowa w pkt 1 i 1a.
+- **2)** poręczeń i gwarancji udzielonych samorządowym osobom prawnym realizującym zadania jednostki samorządu terytorialnego w ramach programów finansowanych z udziałem środków, o których mowa w art. 5 ust. 1 pkt 2 – w terminie niedłuższym niż 90 dni po zakończeniu programu, projektu lub zadania i otrzymaniu refundacji z tych środków; termin ten nie ma zastosowania do odsetek i dyskonta od zobowiązań zaciągniętych na wkład krajowy, o których mowa w pkt 1 i 1a.
 
 3a. Ograniczenia określonego w ust. 1 nie stosuje się także do wykupów papierów wartościowych, spłat rat kredytów i pożyczek wraz z należnymi odsetkami i dyskontem, odpowiednio emitowanych lub zaciągniętych w związku z umową zawartą na realizację programu, projektu lub zadania finansowanego w co najmniej 50 % ze środków, o których mowa w art. 5 ust. 1 pkt 2, w części odpowiadającej wydatkom na wkład krajowy finansowanych tymi zobowiązaniami. W przypadku programu, projektu lub zadania przynoszącego dochód, poziom finansowania ze środków, o których mowa w art. 5 ust. 1 pkt 2, ustala się po odliczeniu zdyskontowanego dochodu obliczanego zgodnie z przepisami Unii Europejskiej dotyczącymi takiego programu, projektu lub zadania, a kwotę wydatków na wkład krajowy ustala się w wysokości jaka wynikałaby, gdyby poziom finansowania ze środków, o których mowa w art. 5 ust. 1 pkt 2, obliczony został bez uwzględnienia zdyskontowanego dochodu.
 
@@ -4159,7 +4180,7 @@ source: pdf
 
 5. Ustalenie spełnienia warunku określonego w ust. 3b pkt 1 następuje na podstawie danych przedstawianych przez jednostkę samorządu terytorialnego, przy czym, określając łączny koszt obsługi długu związany z danym zobowiązaniem, należy uwzględnić koszty, które jednostka jest obowiązana zapłacić, w szczególności odsetki, opłaty i prowizje.
 
-**Art. 243a.** Środków, o których mowa w art. 26 ust. 2 ustawy z dnia 15 stycznia 2015 r. o obligacjach (Dz. U. z 2024 r. poz. 708 oraz z 2025 r. poz. 1069), ani świadczeń emitenta należnych obligatariuszom uprawnionym z obligacji przychodowych nie uwzględnia się przy ustalaniu ograniczeń zadłużenia jednostek samorządu terytorialnego, o których mowa w art. 243.
+**Art. 243a.** Środków, o których mowa w art. 26 ust. 2 ustawy z dnia 15 stycznia 2015 r. o obligacjach (Dz. U. z 2025 r. poz. 1667), ani świadczeń emitenta należnych obligatariuszom uprawnionym z obligacji przychodowych nie uwzględnia się przy ustalaniu ograniczeń zadłużenia jednostek samorządu terytorialnego, o których mowa w art. 243.
 
 **Art. 244.**
 
@@ -4176,7 +4197,7 @@ source: pdf
 
 1. Regionalna izba obrachunkowa na podstawie projektu uchwały budżetowej przedstawia opinię w sprawie możliwości sfinansowania deficytu przedstawionego przez jednostkę samorządu terytorialnego.
 
-2. Opinia, o której mowa w ust. 1, jest publikowana przez jednostkę samorządu terytorialnego w terminie 7 dni od dnia otrzymania od regionalnej izby obrachunkowej, na zasadach określonych w ustawie z dnia 6 września 2001 r. o dostępie do informacji publicznej (Dz. U. z 2022 r. poz. 902).
+2. Opinia, o której mowa w ust. 1, jest publikowana przez jednostkę samorządu terytorialnego w terminie 7 dni od dnia otrzymania od regionalnej izby obrachunkowej, na zasadach określonych w ustawie z dnia 6 września 2001 r. o dostępie do informacji publicznej.
 
 3. Przepisy ust. 1 i 2 stosuje się odpowiednio do uchwały budżetowej.
 
@@ -4194,7 +4215,7 @@ source: pdf
 
 1. W terminie 7 dni od dnia przekazania projektu uchwały budżetowej organowi stanowiącemu jednostki samorządu terytorialnego zarząd jednostki samorządu terytorialnego przekazuje podległym jednostkom informacje niezbędne do opracowania projektów ich planów finansowych.
 
-2. Jednostki, o których mowa w ust. 1, opracowują projekty planów finansowych w terminie 30 dni od dnia otrzymania informacji określonej w ust. 1, nie później jednak niż do dnia 22 grudnia.
+2. Jednostki, o których mowa w ust. 1, opracowują projekty planów finansowych w terminie 30 dni od dnia otrzymania informacji określonej w ust. 1, niepóźniej jednak niż do dnia 22 grudnia.
 
 **Art. 249.**
 
@@ -4222,7 +4243,7 @@ source: pdf
 **Art. 250.** Zarząd jednostki samorządu terytorialnego, udzielając dotacji celowej, w tym jednostce sektora finansów publicznych, w przypadku gdy odrębne przepisy lub umowa międzynarodowa nie określają trybu i zasad udzielania lub rozliczania tej dotacji, zawiera umowę, która określa w szczególności:
 
 - **1)** wysokość dotacji, cel lub opis zakresu rzeczowego zadania, na którego realizację są przekazywane środki dotacji;
-- **2)** termin wykorzystania dotacji, nie dłuższy niż do dnia 31 grudnia danego roku budżetowego;
+- **2)** termin wykorzystania dotacji, niedłuższy niż do dnia 31 grudnia danego roku budżetowego;
 - **3)** termin i sposób rozliczenia udzielonej dotacji oraz termin zwrotu niewykorzystanej części dotacji celowej, z tym że termin ten nie może być dłuższy niż terminy zwrotu określone w niniejszym dziale.
 
 **Art. 251.**
@@ -4387,7 +4408,7 @@ source: pdf
 **Art. 265.** Jednostki, o których mowa w art. 9 pkt 10, 13 i 14, dla których organem założycielskim jest jednostka samorządu terytorialnego, przedstawiają właściwemu zarządowi jednostki samorządu terytorialnego w terminie do dnia:
 
 - **1)** 31 lipca roku budżetowego – informację o przebiegu wykonania planu finansowego jednostki za pierwsze półrocze, uwzględniającą w szczególności stan należności i zobowiązań, w tym wymagalnych;
-- **2)** 28 lutego roku następującego po roku budżetowym – sprawozdanie roczne z wykonania planu finansowego jednostki, w szczegółowości nie mniejszej niż w planie finansowym.
+- **2)** 28 lutego roku następującego po roku budżetowym – sprawozdanie roczne z wykonania planu finansowego jednostki, w szczegółowości niemniejszej niż w planie finansowym.
 
 **Art. 266.** (uchylony)
 
@@ -4395,7 +4416,7 @@ source: pdf
 
 1. Zarząd jednostki samorządu terytorialnego przedstawia, w terminie do dnia 31 marca roku następującego po roku budżetowym, organowi stanowiącemu jednostki samorządu terytorialnego:
 
-- **1)** sprawozdanie roczne z wykonania budżetu tej jednostki, zawierające zestawienie dochodów i wydatków wynikające z zamknięć rachunków budżetu jednostki samorządu terytorialnego, w szczegółowości nie mniejszej niż w uchwale budżetowej;
+- **1)** sprawozdanie roczne z wykonania budżetu tej jednostki, zawierające zestawienie dochodów i wydatków wynikające z zamknięć rachunków budżetu jednostki samorządu terytorialnego, w szczegółowości niemniejszej niż w uchwale budżetowej;
 - **2)** sprawozdania, o których mowa w art. 265 pkt 2;
 - **3)** informację o stanie mienia jednostki samorządu terytorialnego, zawierającą:
     - **a)** dane dotyczące przysługujących jednostce samorządu terytorialnego praw własności,
@@ -4436,14 +4457,14 @@ source: pdf
 
 **Art. 271.**
 
-1. Nie później niż dnia 30 czerwca roku następującego po roku budżetowym, organ stanowiący jednostki samorządu terytorialnego podejmuje uchwałę w sprawie absolutorium dla zarządu po zapoznaniu się z:
+1. Niepóźniej niż dnia 30 czerwca roku następującego po roku budżetowym, organ stanowiący jednostki samorządu terytorialnego podejmuje uchwałę w sprawie absolutorium dla zarządu po zapoznaniu się z:
 
 - **1)** sprawozdaniem z wykonania budżetu jednostki samorządu terytorialnego;
 - **2)** sprawozdaniem finansowym;
 - **3)** sprawozdaniem z badania sprawozdania finansowego, o którym mowa w art. 268;
 - **4)** opinią regionalnej izby obrachunkowej, o której mowa w art. 270 ust. 2;
 - **5)** informacją o stanie mienia jednostki samorządu terytorialnego;
-- **6)** stanowiskiem komisji rewizyjnej,
+- **6)** stanowiskiem komisji rewizyjnej;
 - **7)** opinią regionalnej izby obrachunkowej o wniosku komisji rewizyjnej, o którym mowa w art. 270 ust. 3.
 
 2. Organ stanowiący jednostki samorządu terytorialnego może żądać przedłożenia przez zarząd jednostki samorządu terytorialnego dodatkowych wyjaśnień odnoszących się do dokumentów, o których mowa w ust. 1 pkt 1 i 2.
@@ -4474,7 +4495,7 @@ source: pdf
 - **6)** Zakładzie Ubezpieczeń Społecznych, w tym w zarządzanych przez niego funduszach;
 - **7)** Kasie Rolniczego Ubezpieczenia Społecznego, w tym w funduszach zarządzanych przez Prezesa Kasy Rolniczego Ubezpieczenia Społecznego;
 - **8)** Narodowym Funduszu Zdrowia;
-- **9)** Krajowym Zasobie Nieruchomości, o którym mowa w ustawie z dnia 20 lipca 2017 r. o Krajowym Zasobie Nieruchomości (Dz. U. z 2025 r. poz. 834).
+- **9)** Krajowym Zasobie Nieruchomości, o którym mowa w ustawie z dnia 20 lipca 2017 r. o Krajowym Zasobie Nieruchomości (Dz. U. z 2025 r. poz. 834 oraz z 2026 r. poz. 39, 426 i 986).
 
 2. Audyt wewnętrzny prowadzi się także w:
 
@@ -4590,11 +4611,11 @@ source: pdf
     - **d)** dwuletnią praktykę w zakresie audytu wewnętrznego i uzyskała świadectwo ukończenia studiów podyplomowych w zakresie audytu wewnętrznego, wydane przez podmiot, który w dniu wydania świadectwa był uprawniony, zgodnie z odrębnymi ustawami, do nadawania stopnia naukowego doktora w dziedzinie nauk społecznych w dyscyplinach naukowych: ekonomia i finanse, nauki o zarządzaniu i jakości, nauki o polityce i administracji lub nauki prawne, lub
     - **e)** złożyła z wynikiem pozytywnym egzamin państwowy na audytora wewnętrznego, zwany dalej „egzaminem”.
 
-2. Za praktykę w zakresie audytu wewnętrznego, o której mowa w ust. 1 pkt 5 lit. d, uważa się udokumentowane przez kierownika jednostki wykonywanie czynności, w wymiarze czasu pracy nie mniejszym niż 1/2 etatu, związanych z:
+2. Za praktykę w zakresie audytu wewnętrznego, o której mowa w ust. 1 pkt 5 lit. d, uważa się udokumentowane przez kierownika jednostki wykonywanie czynności, w wymiarze czasu pracy niemniejszym niż 1/2 etatu, związanych z:
 
 - **1)** przeprowadzaniem audytu wewnętrznego pod nadzorem audytora wewnętrznego;
-- **2)** realizacją czynności w zakresie audytu gospodarowania środkami pochodzącymi z budżetu Unii Europejskiej oraz niepodlegającymi zwrotowi środkami z pomocy udzielanej przez państwa członkowskie Europejskiego Porozumienia o Wolnym Handlu (EFTA), o którym mowa w ustawie z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej (Dz. U. z 2025 r. poz. 1131);
-- **3)** nadzorowaniem lub wykonywaniem czynności kontrolnych, o których mowa w ustawie z dnia 23 grudnia 1994 r. o Najwyższej Izbie Kontroli (Dz. U. z 2022 r. poz. 623).
+- **2)** realizacją czynności w zakresie audytu gospodarowania środkami pochodzącymi z budżetu Unii Europejskiej oraz niepodlegającymi zwrotowi środkami z pomocy udzielanej przez państwa członkowskie Europejskiego Porozumienia o Wolnym Handlu (EFTA), o którym mowa w ustawie z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej;
+- **3)** nadzorowaniem lub wykonywaniem czynności kontrolnych, o których mowa w ustawie z dnia 23 grudnia 1994 r. o Najwyższej Izbie Kontroli (Dz. U. z 2022 r. poz. 623 oraz z 2026 r. poz. 26).
 
 **Art. 286a.**
 
@@ -4718,7 +4739,7 @@ source: pdf
 - **3)** potwierdzenie uiszczenia opłaty wstępnej;
 - **4)** oświadczenie o prawdziwości danych zawartych we wniosku i w załączonych dokumentach.
 
-5. Oświadczenia, o których mowa w ust. 4 pkt 1 i 4, składa się pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383, 1818 i 1872) oraz zawiera się w nich klauzulę o następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”, która zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń.
+5. Oświadczenia, o których mowa w ust. 4 pkt 1 i 4, składa się pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383, 1818 i 1872 oraz z 2026 r. poz. 902 i 988) oraz zawiera się w nich klauzulę o następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”, która zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń.
 
 6. W przypadku osoby ubiegającej się o zakwalifikowanie do egzaminu będącej osobą niepełnosprawną, która wraz z wnioskiem o zakwalifikowanie do egzaminu złoży wniosek o wydłużenie czasu trwania egzaminu, do którego załączy:
 
@@ -4935,7 +4956,7 @@ source: pdf
 
 **Art. 290.**
 
-1. W skład komitetu audytu wchodzi nie mniej niż 3 członków, w tym:
+1. W skład komitetu audytu wchodzi niemniej niż 3 członków, w tym:
 
 - **1)** wskazana przez ministra osoba w randze sekretarza lub podsekretarza stanu jako przewodniczący komitetu;
 - **2)** co najmniej 2 osoby, niebędące pracownikami ministerstwa lub jednostek w dziale, zwane dalej „członkami niezależnymi”.
@@ -5011,7 +5032,7 @@ source: pdf
 
 **Art. 296c.**
 
-1. W latach 2024–2029 relacja, o której mowa w art. 243 ust. 1, może nie być zachowana, jeżeli prognozowana łączna kwota długu jednostki samorządu terytorialnego na koniec danego roku nie przekroczy 100 % planowanych dochodów ogółem tej jednostki w tym roku budżetowym, pomniejszonych o planowane kwoty dotacji i środków o podobnym charakterze oraz powiększonych o przychody z tytułów określonych w art. 217 ust. 2 pkt 4– 8 nieprzeznaczone na sfinansowanie deficytu budżetowego.
+1. W latach 2024–2029 relacja, o której mowa w art. 243 ust. 1, może nie być zachowana, jeżeli prognozowana łączna kwota długu jednostki samorządu terytorialnego na koniec danego roku nie przekroczy 100 % planowanych dochodów ogółem tej jednostki w tym roku budżetowym, pomniejszonych o planowane kwoty dotacji i środków o podobnym charakterze oraz powiększonych o przychody z tytułów określonych w art. 217 ust. 2 pkt 4–8 nieprzeznaczone na sfinansowanie deficytu budżetowego.
 
 2. W latach 2024–2029 łączna kwota długu jednostki samorządu terytorialnego, która prognozowała na koniec danego roku niezachowanie relacji, o której mowa w art. 243 ust. 1, nie może przekraczać 100 % wykonanych w tym roku budżetowym dochodów ogółem tej jednostki, pomniejszonych o kwoty wykonanych dotacji i środków o podobnym charakterze oraz powiększonych o przychody z tytułów określonych w art. 217 ust. 2 pkt 4–8 nieprzeznaczone na sfinansowanie deficytu budżetowego.
 
@@ -5019,5 +5040,5 @@ source: pdf
 
 ### DZIAŁ VII Przepis końcowy
 
-**Art. 297.** Ustawa wchodzi w życie w terminie i na zasadach określonych w ustawie z dnia 27 sierpnia 2009 r. – Przepisy wprowadzające ustawę o finansach publicznych (Dz. U. poz. 1241, z późn. zm. ).
+**Art. 297.** Ustawa wchodzi w życie w terminie20) i na zasadach określonych w ustawie z dnia 27 sierpnia 2009 r. – Przepisy wprowadzające ustawę o finansach publicznych (Dz. U. poz. 1241, z późn. zm. ).
 

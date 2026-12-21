@@ -111,8 +111,7 @@ source: pdf
     - **c)** przejściowego wykupienia odsetek od kredytu, z podziałem na zadłużenie z tytułu przejściowego wykupienia odsetek oraz zadłużenie z tytułu oprocentowania tych odsetek,
     - **d)** wykonania przez Skarb Państwa umowy poręczenia, o której mowa w art. 2 ust. 1 ustawy z dnia 29 listopada 2000 r. o objęciu poręczeniami Skarbu Państwa spłaty niektórych kredytów mieszkaniowych (Dz.U. Nr 122, poz. 1310),
 
-- **2)** wysokość wniesionej przez członka spółdzielni części wkładu budowlanego lub wysokość wkładu mieszkaniowego, ustaloną według zasad określonych w ustawie z dnia 16 września 1982 r. Prawo spółdzielcze (Dz.U. z 1995 r. Nr 54, poz. 288 i Nr 133, poz. 654, z 1996 r. Nr 5, poz. 32, Nr 24, poz. 110 i Nr 43, poz. 189, z 1997 r. Nr 32, poz. 183, Nr 111, poz. 723 i Nr 121, poz. 769 i 770, z 1999 r. Nr 40, poz. 399, Nr 60, poz. 636, Nr 77, poz. 874 i Nr 99, poz. 1151 oraz z 2001 r. Nr 4, poz. 27 i Nr 69, poz.
-- **724)** ,
+- **2)** wysokość wniesionej przez członka spółdzielni części wkładu budowlanego lub wysokość wkładu mieszkaniowego, ustaloną według zasad określonych w ustawie z dnia 16 września 1982 r. Prawo spółdzielcze (Dz.U. z 1995 r. Nr 54, poz. 288 i Nr 133, poz. 654, z 1996 r. Nr 5, poz. 32, Nr 24, poz. 110 i Nr 43, poz. 189, z 1997 r. Nr 32, poz. 183, Nr 111, poz. 723 i Nr 121, poz. 769 i 770, z 1999 r. Nr 40, poz. 399, Nr 60, poz. 636, Nr 77, poz. 874 i Nr 99, poz. 1151 oraz z 2001 r. Nr 4, poz. 27 i Nr 69, poz. 724),
 - **3)** nominalną kwotę umorzenia kredytu dokonanego przy ostatecznym rozliczeniu kosztów budowy,
 - **4)** wysokość dokonanych umorzeń, z podziałem na umorzenie zadłużenia z tytułu przejściowego wykupienia odsetek oraz zadłużenia z tytułu oprocentowania tych odsetek,
 - **5)** kwotę odsetek skapitalizowanych wykupionych przez budżet państwa,

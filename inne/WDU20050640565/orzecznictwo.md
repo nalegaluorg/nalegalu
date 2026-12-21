@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne*
 
-Łącznie: **20** orzeczeń
-(pominięto 33 orzeczeń sądów rejonowych)
+Łącznie: **22** orzeczeń
+(pominięto 35 orzeczeń sądów rejonowych)
 
 ## art. 3 (4)
 
@@ -12,10 +12,11 @@ Orzeczenia powołujące: *Ustawa z dnia 17 lutego 2005 r. o informatyzacji dzia�
 - 2021-12-30 | SO | [VII Ua 23/19](https://www.saos.org.pl/judgments/456744) | Wyrok
 - 2018-10-02 | SO | [III Ca 639/18](https://www.saos.org.pl/judgments/363236) | Uzasadnienie
 
-## art. 13 (2)
+## art. 13 (3)
 
 - 2019-10-10 | SO | [VII U 535/19](https://www.saos.org.pl/judgments/406177) | Wyrok
 - 2013-02-21 | SO | [IV U 269/12](https://www.saos.org.pl/judgments/8799) | Wyrok
+- 2026-08-18 | SO | [VIII U 1283/25](https://www.saos.org.pl/judgments/550479) | Uzasadnienie
 
 ## art. 14 (1)
 
@@ -50,19 +51,23 @@ Orzeczenia powołujące: *Ustawa z dnia 17 lutego 2005 r. o informatyzacji dzia�
 
 - 2008-12-22 | TK | [Ts 230/08](https://www.saos.org.pl/judgments/108846) | Postanowienie ★
 
-## art. 41 (2)
+## art. 41 (3)
 
 - 2025-09-11 | SO | [III AUa 88/25](https://www.saos.org.pl/judgments/543668) | Wyrok
+- 2025-02-19 | SO | [III AUa 293/24](https://www.saos.org.pl/judgments/553677) | Wyrok
 - 2013-02-21 | SO | [IV U 269/12](https://www.saos.org.pl/judgments/8799) | Wyrok
 
-## art. 46 (2)
+## art. 46 (4)
 
 - 2025-09-11 | SO | [III AUa 88/25](https://www.saos.org.pl/judgments/543668) | Wyrok
+- 2025-02-19 | SO | [III AUa 293/24](https://www.saos.org.pl/judgments/553677) | Wyrok
 - 2013-02-21 | SO | [IV U 269/12](https://www.saos.org.pl/judgments/8799) | Wyrok
+- 2026-08-18 | SO | [VIII U 1283/25](https://www.saos.org.pl/judgments/550479) | Uzasadnienie
 
-## art. 47 (1)
+## art. 47 (2)
 
 - 2025-09-11 | SO | [III AUa 88/25](https://www.saos.org.pl/judgments/543668) | Wyrok
+- 2025-02-19 | SO | [III AUa 293/24](https://www.saos.org.pl/judgments/553677) | Wyrok
 
 ## art. 61 (2)
 

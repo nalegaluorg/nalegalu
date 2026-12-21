@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2020-07-15 |
 | Data wydania | 2020-08-12 |
-| Ostatnia zmiana | 2026-04-08 |
+| Ostatnia zmiana | 2026-07-28 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20200001378) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2020/1378/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju (Dz. U. z 2019 r. poz. 1295 i 2020) wprowadza się następujące zmiany:
@@ -604,7 +604,7 @@ source: pdf
 
 **Art. 31.**
 
-1. Strategie rozwoju województwa, o których mowa w art. 11 ust. 1 ustawy zmienianej w art. 5, tracą moc z dniem [31 grudnia 2026 r.] <31 grudnia 2027 r.>, jeżeli do tego dnia nie zostaną dostosowane do wymogów określonych w art. 11 ust. 1aa, 1c i 1ca ustawy zmienianej w art. 5, w brzmieniu nadanym niniejszą ustawą.
+1. Strategie rozwoju województwa, o których mowa w art. 11 ust. 1 ustawy zmienianej w art. 5, tracą moc z dniem 31 grudnia 2027 r., jeżeli do tego dnia nie zostaną dostosowane do wymogów określonych w art. 11 ust. 1aa, 1c i 1ca ustawy zmienianej w art. 5, w brzmieniu nadanym niniejszą ustawą.
 
 2. W przypadku podjęcia przez sejmik województwa przed dniem wejścia w życie niniejszej ustawy uchwały, o której mowa w art. 12a ust. 2 ustawy zmienianej w art. 5, do sporządzenia strategii rozwoju województwa lub jej aktualizacji stosuje się przepisy dotychczasowe. Do tej strategii przepis ust. 1 stosuje się.
 

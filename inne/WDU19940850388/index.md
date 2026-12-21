@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1994-06-24 |
 | Data wydania | 1994-07-27 |
-| Ostatnia zmiana | 2026-03-02 |
+| Ostatnia zmiana | 2026-07-16 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19940850388) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1994/388/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -39,11 +39,7 @@ source: pdf
 
 **Art. 2.**
 
-1. Samodzielny lokal mieszkalny, a także lokal o innym przeznaczeniu, zwane dalej „lokalami”, mogą stanowić odrębne nieruchomości.
-
-1a. Ustanowienie odrębnej własności samodzielnego lokalu następuje zgodnie z ustaleniami miejscowego planu zagospodarowania przestrzennego albo treścią decyzji o warunkach zabudowy i zagospodarowania terenu [albo uchwały o ustaleniu lokalizacji inwestycji mieszkaniowej] oraz zgodnie z pozwoleniem na budowę albo skutecznie dokonanym zgłoszeniem, i zgodnie z pozwoleniem na użytkowanie albo skutecznie dokonanym zawiadomieniem o zakończeniu budowy.
-
-1b. Przepisu ust. 1a nie stosuje się do budynków istniejących przed dniem 1 stycznia 1995 r. lub wybudowanych na podstawie pozwolenia na budowę wydanego przed tą datą.
+1. Samodzielny lokal mieszkalny, a także lokal o innym przeznaczeniu, zwane dalej „lokalami”, mogą stanowić odrębne nieruchomości. [1a. Ustanowienie odrębnej własności samodzielnego lokalu następuje zgodnie z ustaleniami miejscowego planu zagospodarowania przestrzennego albo treścią decyzji o warunkach zabudowy i zagospodarowania terenu albo uchwały o ustaleniu lokalizacji inwestycji mieszkaniowej oraz zgodnie z pozwoleniem na budowę albo skutecznie dokonanym zgłoszeniem, i zgodnie z pozwoleniem na użytkowanie albo skutecznie dokonanym zawiadomieniem o zakończeniu budowy.] <1a. Ustanowienie odrębnej własności samodzielnego lokalu następuje zgodnie z ustaleniami miejscowego planu zagospodarowania przestrzennego albo treścią decyzji o warunkach zabudowy i zagospodarowania terenu oraz zgodnie z pozwoleniem na budowę albo skutecznie dokonanym zgłoszeniem, i zgodnie z pozwoleniem na użytkowanie albo skutecznie dokonanym zawiadomieniem o zakończeniu budowy.> 1b. Przepisu ust. 1a nie stosuje się do budynków istniejących przed dniem 1 stycznia 1995 r. lub wybudowanych na podstawie pozwolenia na budowę wydanego przed tą datą.
 
 1c. Odrębną nieruchomość w budynku mieszkalnym jednorodzinnym mogą stanowić co najwyżej dwa samodzielne lokale mieszkalne. Ograniczenie to nie ma zastosowania do budynków, które zostały wybudowane na podstawie pozwolenia na budowę wydanego przed dniem 11 lipca 2003 r.
 
@@ -294,7 +290,7 @@ source: pdf
 
 - **1)** dokonywać rozliczeń przez rachunek bankowy;
 - **2)** składać właścicielom lokali roczne sprawozdanie ze swojej działalności;
-- **3)** zwoływać zebranie ogółu właścicieli lokali co najmniej raz w roku, nie później niż w pierwszym kwartale każdego roku.
+- **3)** zwoływać zebranie ogółu właścicieli lokali co najmniej raz w roku, niepóźniej niż w pierwszym kwartale każdego roku.
 
 1a. W wypadku gdy zarząd lub zarządca, któremu zarząd nieruchomością wspólną powierzono w sposób określony w art. 18 ust. 1, nie zwoła zebrania ogółu właścicieli lokali w terminie, o którym mowa w ust. 1 pkt 3, zebranie coroczne może zwołać każdy z właścicieli.
 
@@ -334,7 +330,7 @@ source: pdf
 
 **Art. 40.**
 
-1. Państwowe lub komunalne jednostki organizacyjne, sprawujące na podstawie przepisów dotychczasowych zarząd nieruchomościami wspólnymi, są obowiązane zapewnić dla każdej z zarządzanych nieruchomości wspólnych ewidencję umożliwiającą najpóźniej od dnia 1 października 1994 r. ustalenie kosztów i przychodów dla każdej wspólnej nieruchomości oraz powiadomić współwłaścicieli, nie później niż do dnia 30 listopada 1994 r., o zmianach, jakie wprowadza niniejsza ustawa co do sposobu zarządzania nieruchomością wspólną oraz co do ponoszenia jego kosztów.
+1. Państwowe lub komunalne jednostki organizacyjne, sprawujące na podstawie przepisów dotychczasowych zarząd nieruchomościami wspólnymi, są obowiązane zapewnić dla każdej z zarządzanych nieruchomości wspólnych ewidencję umożliwiającą najpóźniej od dnia 1 października 1994 r. ustalenie kosztów i przychodów dla każdej wspólnej nieruchomości oraz powiadomić współwłaścicieli, niepóźniej niż do dnia 30 listopada 1994 r., o zmianach, jakie wprowadza niniejsza ustawa co do sposobu zarządzania nieruchomością wspólną oraz co do ponoszenia jego kosztów.
 
 2. Do czasu uregulowania tych spraw przez właścicieli do zarządu, o którym mowa w ust. 1, stosuje się odpowiednio przepisy niniejszej ustawy dotyczące zarządu zleconego przez właścicieli osobie fizycznej lub prawnej.
 

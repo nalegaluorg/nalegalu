@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 21 grudnia 2000 r. o dozorze technicznym.*
 
 Łącznie: **31** orzeczeń
-(pominięto 39 orzeczeń sądów rejonowych)
+(pominięto 41 orzeczeń sądów rejonowych)
 
 ## art. 2 (3)
 

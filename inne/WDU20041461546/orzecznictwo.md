@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 27 maja 2004 r. o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi*
 
 Łącznie: **901** orzeczeń
-(pominięto 1192 orzeczeń sądów rejonowych)
+(pominięto 1207 orzeczeń sądów rejonowych)
 
 ## art. 2 (3)
 

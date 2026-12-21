@@ -4,6 +4,8 @@ saos_id|date|court|case_number|type|score|saos_url
 94047|2011-01-26|SN|IV CSK 308/10|Wyrok|78|https://www.saos.org.pl/judgments/94047
 92486|2010-06-25|SN|I CSK 490/09|Postanowienie|69|https://www.saos.org.pl/judgments/92486
 543456|2026-01-29|SO|III APa 29/25|Wyrok|56|https://www.saos.org.pl/judgments/543456
+551487|2025-08-27|SO|III AUa 26/25|Wyrok|56|https://www.saos.org.pl/judgments/551487
+555227|2025-08-20|SO|III AUa 21/25|Wyrok|56|https://www.saos.org.pl/judgments/555227
 493559|2023-11-06|SO|I ACa 1341/21|Wyrok|56|https://www.saos.org.pl/judgments/493559
 494127|2023-10-27|SO|I ACa 383/22|Wyrok|56|https://www.saos.org.pl/judgments/494127
 458788|2021-09-22|SO|V ACa 333/21|Wyrok|56|https://www.saos.org.pl/judgments/458788
@@ -49,7 +51,9 @@ saos_id|date|court|case_number|type|score|saos_url
 21583|2013-03-26|SO|III AUa 849/12|Wyrok|56|https://www.saos.org.pl/judgments/21583
 12020|2013-02-07|SO|V ACa 1017/12|Wyrok|56|https://www.saos.org.pl/judgments/12020
 94|2012-10-19|SO|I ACa 932/12|Wyrok|56|https://www.saos.org.pl/judgments/94
+553943|2025-02-24|SO|III AUa 1418/23|Uzasadnienie|42|https://www.saos.org.pl/judgments/553943
 407460|2020-01-17|SO|III AUa 485/19|Uzasadnienie|42|https://www.saos.org.pl/judgments/407460
+557132|2026-07-07|SO|II Ca 2643/25|Wyrok|40|https://www.saos.org.pl/judgments/557132
 509159|2024-01-24|SO|IV U 824/23|Wyrok|40|https://www.saos.org.pl/judgments/509159
 511879|2023-05-11|SO|VII U 1046/20|Wyrok|40|https://www.saos.org.pl/judgments/511879
 452369|2021-05-10|SO|VI P 38/15|Wyrok|40|https://www.saos.org.pl/judgments/452369
@@ -61,6 +65,7 @@ saos_id|date|court|case_number|type|score|saos_url
 256394|2016-11-02|SO|VIII C 1289/16|Wyrok|40|https://www.saos.org.pl/judgments/256394
 233893|2016-05-13|SO|XVIII C 539/15|Wyrok|40|https://www.saos.org.pl/judgments/233893
 220265|2016-03-02|SO|V U 770/15|Wyrok|40|https://www.saos.org.pl/judgments/220265
+550480|2026-08-21|SO|VIII U 146/26|Uzasadnienie|27|https://www.saos.org.pl/judgments/550480
 487534|2023-04-24|SO|VIII U 2347/22|Uzasadnienie|27|https://www.saos.org.pl/judgments/487534
 476726|2022-10-18|SO|VIII U 791/22|Uzasadnienie|27|https://www.saos.org.pl/judgments/476726
 488783|2022-08-11|SO|III Ca 760/21|Uzasadnienie|27|https://www.saos.org.pl/judgments/488783

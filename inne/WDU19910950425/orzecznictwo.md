@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 7 września 1991 r. o systemie oświaty.*
 
-Łącznie: **407** orzeczeń
-(pominięto 447 orzeczeń sądów rejonowych)
+Łącznie: **412** orzeczeń
+(pominięto 452 orzeczeń sądów rejonowych)
 
 ## art. 1 (8)
 
@@ -323,12 +323,13 @@ Orzeczenia powołujące: *Ustawa z dnia 7 września 1991 r. o systemie oświaty.
 - 2013-09-11 | SO | [III APo 3/13](https://www.saos.org.pl/judgments/20531) | Wyrok
 - 2025-03-07 | SO | [II C 2556/21](https://www.saos.org.pl/judgments/526195) | Uzasadnienie
 
-## art. 34 (5)
+## art. 34 (6)
 
 - 2017-10-27 | SO | [I ACa 596/17](https://www.saos.org.pl/judgments/318567) | Wyrok
 - 2017-10-05 | SO | [III APo 1/17](https://www.saos.org.pl/judgments/504637) | Wyrok
 - 2017-10-05 | SO | [III APo 2/17](https://www.saos.org.pl/judgments/315483) | Wyrok
 - 2017-03-08 | SO | [I ACa 1053/16](https://www.saos.org.pl/judgments/280448) | Wyrok
+- 2025-01-31 | SO | [VI P 241/22](https://www.saos.org.pl/judgments/551670) | Wyrok
 - 2018-05-21 | SO | [VIII Pa 44/18](https://www.saos.org.pl/judgments/342068) | Uzasadnienie
 
 ## art. 35 (1)
@@ -364,7 +365,7 @@ Orzeczenia powołujące: *Ustawa z dnia 7 września 1991 r. o systemie oświaty.
 - 2013-05-28 | SO | [V Pa 65/13](https://www.saos.org.pl/judgments/12828) | Wyrok
 - 2013-03-14 | SO | [V Pa 31/13](https://www.saos.org.pl/judgments/9157) | Wyrok
 
-## art. 38 (22)
+## art. 38 (23)
 
 - 2015-02-12 | SN | [I PK 155/14](https://www.saos.org.pl/judgments/168235) | Wyrok ★
 - 1997-05-09 | SN | [I PKN 138/97](https://www.saos.org.pl/judgments/77631) | Wyrok ★
@@ -372,6 +373,7 @@ Orzeczenia powołujące: *Ustawa z dnia 7 września 1991 r. o systemie oświaty.
 - 1995-01-25 | SN | [III PO 12/94](https://www.saos.org.pl/judgments/76764) | Postanowienie
 - 2012-12-13 | SO | [III APa 30/12](https://www.saos.org.pl/judgments/218493) | Wyrok
 - 2012-10-09 | SO | [III AUa 472/12](https://www.saos.org.pl/judgments/226) | Wyrok
+- 2026-06-17 | SO | [III Pa 11/26](https://www.saos.org.pl/judgments/548285) | Wyrok
 - 2019-01-30 | SO | [VI P 410/17](https://www.saos.org.pl/judgments/373916) | Wyrok
 - 2017-12-19 | SO | [VII Pa 157/17](https://www.saos.org.pl/judgments/331182) | Wyrok
 - 2016-11-15 | SO | [VII Pa 113/16](https://www.saos.org.pl/judgments/266159) | Wyrok
@@ -618,9 +620,10 @@ Orzeczenia powołujące: *Ustawa z dnia 7 września 1991 r. o systemie oświaty.
 - 2019-08-30 | SO | [III Ca 579/19](https://www.saos.org.pl/judgments/394880) | Uzasadnienie
 - 2014-06-12 | SO | [III Ca 1738/13](https://www.saos.org.pl/judgments/56287) | Uzasadnienie
 
-## art. 83 (27)
+## art. 83 (28)
 
 - 2021-07-23 | SO | [I ACa 30/21](https://www.saos.org.pl/judgments/447149) | Wyrok
+- 2021-06-10 | SO | [I ACa 693/19](https://www.saos.org.pl/judgments/547880) | Wyrok
 - 2020-09-29 | SO | [I ACa 730/19](https://www.saos.org.pl/judgments/430814) | Wyrok
 - 2020-06-17 | SO | [I ACa 827/19](https://www.saos.org.pl/judgments/443618) | Wyrok
 - 2019-03-26 | SO | [I AGa 215/18](https://www.saos.org.pl/judgments/376669) | Wyrok
@@ -660,9 +663,10 @@ Orzeczenia powołujące: *Ustawa z dnia 7 września 1991 r. o systemie oświaty.
 
 - 2017-01-18 | SO | [I C 2603/16](https://www.saos.org.pl/judgments/280558) | Wyrok
 
-## art. 90 (113)
+## art. 90 (116)
 
 - 2010-04-22 | SN | [V CSK 357/09](https://www.saos.org.pl/judgments/92106) | Wyrok ★
+- 2026-03-16 | SO | [I ACa 1943/22](https://www.saos.org.pl/judgments/551093) | Wyrok
 - 2024-10-07 | SO | [I ACa 151/22](https://www.saos.org.pl/judgments/534109) | Wyrok
 - 2024-07-18 | SO | [I ACa 1668/22](https://www.saos.org.pl/judgments/493749) | Wyrok
 - 2023-01-30 | SO | [I ACa 1531/22](https://www.saos.org.pl/judgments/488899) | Wyrok
@@ -680,6 +684,7 @@ Orzeczenia powołujące: *Ustawa z dnia 7 września 1991 r. o systemie oświaty.
 - 2021-11-05 | SO | [I ACa 1031/19](https://www.saos.org.pl/judgments/454440) | Wyrok
 - 2021-10-28 | SO | [V ACa 437/21](https://www.saos.org.pl/judgments/456169) | Wyrok
 - 2021-07-23 | SO | [I ACa 30/21](https://www.saos.org.pl/judgments/447149) | Wyrok
+- 2021-06-10 | SO | [I ACa 693/19](https://www.saos.org.pl/judgments/547880) | Wyrok
 - 2021-05-25 | SO | [I ACa 590/20](https://www.saos.org.pl/judgments/439768) | Wyrok
 - 2021-05-18 | SO | [I ACa 72/21](https://www.saos.org.pl/judgments/448138) | Wyrok
 - 2021-03-31 | SO | [I ACa 426/20](https://www.saos.org.pl/judgments/439603) | Wyrok
@@ -766,6 +771,7 @@ Orzeczenia powołujące: *Ustawa z dnia 7 września 1991 r. o systemie oświaty.
 - 2015-02-05 | SO | [I C 1778/14](https://www.saos.org.pl/judgments/149679) | Wyrok
 - 2014-01-28 | SO | [I C 2312/12](https://www.saos.org.pl/judgments/144140) | Wyrok
 - 2013-11-14 | SO | [III C 256/13](https://www.saos.org.pl/judgments/285398) | Wyrok
+- 2026-06-26 | SO | [III Ca 2045/25](https://www.saos.org.pl/judgments/553714) | Uzasadnienie
 - 2025-03-07 | SO | [II C 2556/21](https://www.saos.org.pl/judgments/526195) | Uzasadnienie
 - 2024-03-07 | SO | [III Ca 254/22](https://www.saos.org.pl/judgments/531877) | Uzasadnienie
 - 2020-03-23 | SO | [I C 645/19](https://www.saos.org.pl/judgments/413124) | Uzasadnienie

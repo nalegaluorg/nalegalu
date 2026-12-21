@@ -22,8 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-05-22 |
 | Data wydania | 2026-06-09 |
-| Wejście w życie | 2026-06-24 |
-| Ostatnia zmiana | 2026-06-10 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000748) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/748/text.pdf) |
 
 Parametr ten mierzy się tylko wtedy, gdy stosowane są takie metody dezynfekcji 13 Chlorek winylu 0,50 μg/l Wartość parametryczna wynosząca 0,50 μg/l odnosi się do stężenia pozostałości monomeru w wodzie obliczonego zgodnie ze specyfikacjami maksymalnego uwalniania z odpowiedniego polimeru w kontakcie z wodą 3 14 Chloryny 0,25 mg/l Wartość parametryczna wynosząca 0,70 mg/l jest stosowana, gdy do dezynfekcji wody przeznaczonej do spożycia przez ludzi jest wykorzystywana metoda dezynfekcji w szczególności z zastosowaniem dwutlenku chloru, w wyniku której powstają chloryny.

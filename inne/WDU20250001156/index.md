@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 5 sierpnia 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących
 
+*USTAWA z dnia 29 czerwca 2011 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2025 poz. 1156 |
@@ -22,27 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-08-05 |
 | Data wydania | 2025-08-22 |
-| Ostatnia zmiana | 2025-08-25 |
+| Ostatnia zmiana | 2026-08-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001156) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/1156/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących (Dz. U. z 2024 r. poz. 1410), z uwzględnieniem zmian wprowadzonych:
-1) ustawą z dnia 1 października 2024 r. o dochodach jednostek samorządu terytorialnego (Dz. U. poz. 1572),
-2) ustawą z dnia 20 lutego 2025 r. o zmianie ustawy o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących oraz ustawy o wpłatach z zysku przez jednoosobowe spółki Skarbu Państwa (Dz. U. poz. 393) oraz zmian wynikających z przepisów ogłoszonych przed dniem 5 sierpnia 2025 r.
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje:
-1) art. 121 ustawy z dnia 1 października 2024 r. o dochodach jednostek samorządu terytorialnego (Dz. U. poz. 1572), który stanowi: „Art. 121. Ustawa wchodzi w życie z dniem następującym po dniu ogłoszenia, z wyjątkiem:
-1) art. 19, art. 20, art. 46, art. 56–58, art. 72 pkt 2, art. 73 pkt 1–7, 9–18, 20 i 21, art. 74, art. 76 pkt 2 i 3 oraz art. 77, które wchodzą w życie z dniem 1 stycznia 2025 r.;
-2) art. 73 pkt 8, który wchodzi w życie z dniem 1 stycznia 2026 r.”;
-2) art. 3–6 ustawy z dnia 20 lutego 2025 r. o zmianie ustawy o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących oraz ustawy o wpłatach z zysku przez jednoosobowe spółki Skarbu Państwa (Dz. U. poz. 393), które stanowią: „Art. 3. Do dnia wydania przez Komisję Europejską decyzji, o której mowa w art. 53i ust. 1 ustawy zmienianej w art. 1, Pełnomocnik Rządu do spraw Strategicznej Infrastruktury Energetycznej nie występuje do ministra właściwego do spraw finansów publicznych ze wskazaniem planowanej wysokości podwyższenia kapitału zakładowego Polskich Elektrowni Jądrowych spółki z ograniczoną odpowiedzialnością z siedzibą w Warszawie, o którym mowa w art. 53h ust. 1 ustawy zmienianej w art. 1.
-
-**Art. 4.**
-
-1. Do rozliczenia wpłat z zysku za 2024 r. przez spółki przygotowujące i realizujące inwestycję w zakresie obiektu energetyki jądrowej na podstawie ustawy zmienianej w art. 1 stosuje się przepisy ustawy zmienianej w art. 2 w brzmieniu dotychczasowym.
-
-2. Do dokonywania wpłat z zysku w 2025 r. i rozliczenia wpłat z zysku za ten rok przez spółki przygotowujące i realizujące inwestycję w zakresie obiektu energetyki jądrowej na podstawie ustawy zmienianej w art. 1 stosuje się przepisy ustawy zmienianej w art. 2 w brzmieniu nadanym niniejszą ustawą.
-
-**Art. 5.** Sprawozdania, o których mowa w art. 53n ustawy zmienianej w art. 1, po raz pierwszy przedstawia się za rok 2025.
-
-**Art. 6.** Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”. Marszałek Sejmu: S. Hołownia USTAWA z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących
 
 #### Rozdział 1 Przepisy ogólne
 
@@ -54,25 +37,22 @@ source: pdf
 - **2)** organy właściwe w sprawach, o których mowa w pkt 1;
 - **3)** podział korzyści pomiędzy gminami z tytułu realizacji inwestycji w zakresie budowy elektrowni jądrowych.
 
-2. Przepisów ustawy nie stosuje się w zakresie uregulowanym przepisami ustawy z dnia 29 listopada 2000 r. – Prawo atomowe (Dz. U. z 2024 r. poz. 1277, 1897 i 1907).
+2. Przepisów ustawy nie stosuje się w zakresie uregulowanym przepisami ustawy z dnia 29 listopada 2000 r. – Prawo atomowe (Dz. U. z 2024 r. poz. 1277, 1897 i
+
+- **1907)** .
 
 **Art. 2.** Użyte w ustawie określenia oznaczają:
 
-- **1)** inwestycja towarzysząca: z 2024 r. poz. 266, z późn. zm. ) koniecznych do przyłączenia obiektu energetyki jądrowej do sieci elektroenergetycznej lub wyprowadzenia mocy z elektrowni jądrowej, – sieci dystrybucyjnych w rozumieniu art. 3 pkt 11b ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne koniecznych do wyprowadzenia mocy z elektrowni jądrowej, – sieci ciepłowniczych lub sieci chłodniczych koniecznych do wyprowadzenia ciepła lub chłodu z elektrowni jądrowej,
-    - **a)** inwestycję w zakresie budowy, przebudowy, remontu, utrzymania, użytkowania, zmiany sposobu użytkowania, eksploatacji lub rozbiórki: – sieci przesyłowych w rozumieniu art. 3 pkt 11a ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U.
+- **1)** inwestycja towarzysząca:
+    - **a)** inwestycję w zakresie budowy, przebudowy, remontu, utrzymania, użytkowania, zmiany sposobu użytkowania, eksploatacji lub rozbiórki: – sieci przesyłowych w rozumieniu art. 3 pkt 11a ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2024 r. poz. 266, z późn. zm. ) koniecznych do przyłączenia obiektu energetyki jądrowej do sieci elektroenergetycznej lub wyprowadzenia mocy z elektrowni jądrowej, – sieci dystrybucyjnych w rozumieniu art. 3 pkt 11b ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne koniecznych do wyprowadzenia mocy z elektrowni jądrowej, – sieci ciepłowniczych lub sieci chłodniczych koniecznych do wyprowadzenia ciepła lub chłodu z elektrowni jądrowej,
     - **b)** inną inwestycję niezbędną do: – budowy, przebudowy, remontu, utrzymania, użytkowania, zmiany sposobu użytkowania, rozruchu, eksploatacji lub rozbiórki obiektu energetyki jądrowej, w szczególności w zakresie stacji elektroenergetycznych, tymczasowych obiektów budowlanych, obiektów sieci gazowej, sieci i przyłączy elektroenergetycznych, wodociągowych, kanalizacyjnych, ciepłowniczych, telekomunikacyjnych, teleinformatycznych i chłodniczych, infrastruktury drogowej, hydrotechnicznej i kolejowej, placów składowych, obiektów magazynowych, magazynów energii, instalacji do produkcji, dystrybucji lub magazynowania wodoru, budynków produkcyjnych, montowni lub wytwórni, – (uchylone) – prowadzenia pomiarów, badań lub innych prac niezbędnych do sporządzenia wstępnego raportu bezpieczeństwa dla składowiska odpadów promieniotwórczych, o którym mowa w art. 5c, – prowadzenia pomiarów, badań lub innych prac niezbędnych do sporządzenia dla obiektu energetyki jądrowej raportu lokalizacyjnego, o którym mowa w art. 35b ust. 3 ustawy z dnia 29 listopada 2000 r. – Prawo atomowe, – prowadzenia badań lub innych prac zmierzających do sporządzenia dla obiektu energetyki jądrowej raportu o oddziaływaniu przedsięwzięcia na środowisko, o którym mowa w art. 66 ust. 1 ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2024 r. poz. 1112, 1881 i 1940);
 
-- **1a)** inwestycja w zakresie budowy obiektu energetyki jądrowej – inwestycję polegającą na budowie, przebudowie, remoncie, utrzymaniu, użytkowaniu, zmianie sposobu użytkowania, rozruchu, eksploatacji lub rozbiórce obiektu energetyki jądrowej wraz z infrastrukturą niezbędną do obsługi;
+- **1a)** inwestycja w zakresie budowy obiektu energetyki jądrowej – inwestycję polegającą na budowie, przebudowie, remoncie, utrzymaniu, użytkowaniu, zmianie sposobu użytkowania, rozruchu, eksploatacji lub rozbiórce obiektu energetyki jądrowej;
 - **1b)** infrastruktura niezbędna do obsługi – obiekty, urządzenia, sieci i instalacje niezbędne do budowy, przebudowy, remontu, utrzymania, użytkowania, zmiany sposobu użytkowania, rozruchu, eksploatacji lub rozbiórki obiektu energetyki jądrowej, w szczególności: stacje elektroenergetyczne, tymczasowe obiekty budowlane, obiekty sieci gazowej, sieci i przyłącza elektroenergetyczne, wodociągowe, kanalizacyjne, ciepłownicze, telekomunikacyjne, teleinformatyczne i chłodnicze, infrastruktura drogowa, hydrotechniczna i kolejowa, place składowe, obiekty magazynowe, magazyny energii, instalacje do produkcji, dystrybucji lub magazynowania wodoru, budynki produkcyjne, montownie lub wytwórnie;
 - **1c)** elektrownia jądrowa – elektrownię jądrową w rozumieniu art. 3 pkt 6f ustawy z dnia 29 listopada 2000 r. – Prawo atomowe;
-- **2)** obiekt energetyki jądrowej – elektrownię jądrową lub działające na potrzeby energetyki jądrowej:
-    - **a)** zakład wzbogacania izotopowego,
-    - **b)** zakład wytwarzania paliwa jądrowego,
-    - **c)** zakład przerobu wypalonego paliwa jądrowego,
-    - **d)** przechowalnik wypalonego paliwa jądrowego,
-    - **e)** obiekt do przechowywania odpadów promieniotwórczych,
-    - **f)** zakład do wydobywania rud uranu i toru ze złóż i do ich wstępnego przetwarzania,
-    - **g)** składowisko odpadów promieniotwórczych.
+- **2)** obiekt energetyki jądrowej:
+    - **a)** elektrownię jądrową,
+    - **b)** działające na potrzeby energetyki jądrowej: zakład wzbogacania izotopowego, zakład wytwarzania paliwa jądrowego, zakład przerobu wypalonego paliwa jądrowego, przechowalnik wypalonego paliwa jądrowego, obiekt do przechowywania odpadów promieniotwórczych, zakład wydobywania rud uranu lub toru ze złóż oraz ich wstępnego przetwarzania lub składowisko odpadów promieniotwórczych – wraz z infrastrukturą niezbędną do obsługi.
 
 **Art. 3.** Inwestycje, o których mowa w art. 1 ust. 1 pkt 1, są inwestycjami celu publicznego w rozumieniu przepisów o gospodarce nieruchomościami.
 
@@ -80,7 +60,7 @@ source: pdf
 
 **Art. 3a.**
 
-1. Decyzja zasadnicza określa dozwolone parametry inwestycji w zakresie budowy obiektu energetyki jądrowej i uprawnia do ubiegania się o uzyskanie decyzji o ustaleniu lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej oraz innych decyzji niezbędnych do przygotowania, realizacji i użytkowania inwestycji w zakresie budowy obiektu energetyki jądrowej. Decyzja zasadnicza zabezpiecza interes publiczny pod względem celów polityki państwa, w tym polityki energetycznej, polityki surowcowej i interesu surowcowego państwa, oraz bezpieczeństwa państwa.
+1. Decyzja zasadnicza określa dozwolone parametry inwestycji w zakresie budowy obiektu energetyki jądrowej i uprawnia do ubiegania się o uzyskanie decyzji, o których mowa w art. 7 ust. 1, art. 15 ust. 1, art. 17 ust. 1, art. 17b ust. 1, art. 18 ust. 1 i art. 18a ust. 1. Decyzja zasadnicza zabezpiecza interes publiczny pod względem celów polityki państwa, w tym polityki energetycznej, polityki surowcowej i interesu surowcowego państwa, oraz bezpieczeństwa państwa.
 
 2. Decyzję zasadniczą wydaje się inwestorowi, który posiada siedzibę w państwie członkowskim Unii Europejskiej lub państwie członkowskim Europejskiego Porozumienia o Wolnym Handlu (EFTA) będącym stroną umowy o Europejskim Obszarze Gospodarczym, lub państwie członkowskim Organizacji Współpracy Gospodarczej i Rozwoju (OECD).
 
@@ -100,7 +80,7 @@ source: pdf
 
 - **2)** opis struktury właścicielskiej wnioskodawcy;
 - **3)** opis znaczenia inwestycji w zakresie budowy obiektu energetyki jądrowej oraz potrzeby jej realizacji w ramach krajowego zapotrzebowania na energię elektryczną lub ciepło;
-- **4)** opis technologii przewidzianych do zastosowania do wydobywania rud uranu lub toru ze złóż – w przypadku zakładu do wydobywania rud uranu lub toru ze złóż i do ich wstępnego przetwarzania;
+- **4)** opis technologii przewidzianych do zastosowania do wydobywania rud uranu lub toru ze złóż – w przypadku zakładu wydobywania rud uranu lub toru ze złóż oraz ich wstępnego przetwarzania;
 - **5)** opis technologii składowania odpadów promieniotwórczych oraz planowaną pojemność składowiska odpadów promieniotwórczych – w przypadku składowiska odpadów promieniotwórczych;
 - **6)** opis planowanego sposobu finansowania inwestycji w zakresie budowy obiektu energetyki jądrowej, w tym wskazanie planowanych źródeł pozyskiwania środków finansowych.
 
@@ -158,7 +138,7 @@ source: pdf
 - **1)** opis sposobu i trybu osiągnięcia pozycji dominującej w przypadkach, o których mowa w art. 4 § 1 pkt 4 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych, wraz z potwierdzającymi ją dokumentami, w szczególności opisem planowanej zmiany struktury właścicielskiej spółki będącej podmiotem, który uzyskał decyzję zasadniczą, lub spółki będącej wspólnikiem lub akcjonariuszem w tym podmiocie;
 - **2)** dowód wniesienia opłaty, o której mowa w art. 3c ust. 1 pkt 2.
 
-5. Jeżeli osiągnięcie pozycji dominującej w przypadkach, o których mowa w art. 4 § 1 pkt 4 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych, nastąpiło bez uzyskania uprzedniej zgody ministra właściwego do spraw gospodarki surowcami energetycznymi, decyzja zasadnicza wygasa, a wykonanie wydanych na jej podstawie decyzji, o których mowa w art. 7 ust. 1, art. 11 ust. 1, art. 15 ust. 1, art. 17 ust. 1 i art. 18 ust. 1, ulega wstrzymaniu.
+5. Jeżeli osiągnięcie pozycji dominującej w przypadkach, o których mowa w art. 4 § 1 pkt 4 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych, nastąpiło bez uzyskania uprzedniej zgody ministra właściwego do spraw gospodarki surowcami energetycznymi, decyzja zasadnicza wygasa, a wykonanie wydanych na jej podstawie decyzji, o których mowa w art. 7 ust. 1, art. 15 ust. 1, art. 17 ust. 1, art. 17b ust. 1, art. 18 ust. 1 i art. 18a ust. 1, ulega wstrzymaniu.
 
 6. W przypadku wygaśnięcia decyzji zasadniczej na podstawie ust. 5 podmiot, który uzyskał tę decyzję zasadniczą, występuje z wnioskiem o wydanie nowej decyzji zasadniczej. Uzyskanie nowej decyzji zasadniczej jest warunkiem wykonania decyzji wstrzymanych na podstawie ust. 5.
 
@@ -195,19 +175,19 @@ source: pdf
 - **9)** wskazanie nieruchomości lub ich części, w stosunku, do których decyzja o ustaleniu lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej ma wywołać skutek, o którym mowa w art. 24 ust. 3 i 7, oraz ujawnionych ograniczonych praw rzeczowych obciążających te nieruchomości;
 - **10)** wskazanie nieruchomości, których dotyczyć ma zezwolenie na zakładanie i przeprowadzanie na nieruchomości ciągów drenażowych, przewodów i urządzeń służących do przesyłania płynów, pary, gazów i energii elektrycznej oraz urządzeń łączności publicznej, a także innych podziemnych i naziemnych lub nadziemnych obiektów i urządzeń niezbędnych do korzystania z tych przewodów i urządzeń;
 - **11)** opinię operatora systemu przesyłowego elektroenergetycznego lub operatora systemu dystrybucyjnego elektroenergetycznego dotyczącą możliwości przyłączenia elektrowni jądrowej do sieci przesyłowej lub sieci dystrybucyjnej tych operatorów – w przypadku inwestycji w zakresie budowy elektrowni jądrowej;
-- **12)** opinie: o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej (Dz. U. z 2024 r. poz. 1125 oraz z 2025 r. poz. 409), ba) ministra właściwego do spraw energii, ministra właściwego do spraw gospodarki surowcami energetycznymi, ministra właściwego do spraw gospodarki, ministra właściwego do spraw klimatu, ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego, ministra właściwego do spraw rybołówstwa, ministra właściwego do spraw środowiska, ministra właściwego do spraw gospodarki wodnej, ministra właściwego do spraw wewnętrznych i Ministra Obrony Narodowej, zgodnie z przepisami ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej – w odniesieniu do układania i utrzymywania kabli lub rurociągów na obszarach morskich wód wewnętrznych i morza terytorialnego, bb) ministra właściwego do spraw energii, ministra właściwego do spraw gospodarki surowcami energetycznymi, ministra właściwego do spraw gospodarki, ministra właściwego do spraw klimatu, ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego, ministra właściwego do spraw środowiska, ministra właściwego do spraw wewnętrznych, Ministra Obrony Narodowej, właściwego wójta, burmistrza albo prezydenta miasta – w odniesieniu do układania i utrzymywania kabli lub rurociągów, o których mowa w lit. ba, przebiegających również na odcinku lądowym, bc) Ministra Obrony Narodowej – w odniesieniu do inwestycji mogących oddziaływać na tereny zamknięte niezbędne dla obronności państwa, ustalone na podstawie ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151 i 1824 oraz z 2025 r. poz. 1019), oraz na ich strefy ochronne, o których mowa w ustawie z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym (Dz. U. z 2024 r. poz. 1130, 1907 i 1940 oraz z 2025 r. poz. 527 i 680), z 2023 r. poz. 2110, z późn. zm. ),
-    - **a)** ministra właściwego do spraw zdrowia – w odniesieniu do inwestycji lokalizowanych na obszarach, którym został nadany status uzdrowiska albo status obszaru ochrony uzdrowiskowej, zgodnie z przepisami ustawy z dnia 28 lipca 2005 r. o lecznictwie uzdrowiskowym, uzdrowiskach i obszarach ochrony uzdrowiskowej oraz o gminach uzdrowiskowych (Dz. U. z 2024 r. poz. 1420 i 1572),
-    - **b)** ministra właściwego do spraw aktywów państwowych, ministra właściwego do spraw energii, ministra właściwego do spraw gospodarki surowcami energetycznymi, ministra właściwego do spraw gospodarki, ministra właściwego do spraw klimatu, ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego, ministra właściwego do spraw rybołówstwa, ministra właściwego do spraw środowiska, ministra właściwego do spraw wewnętrznych oraz Ministra Obrony Narodowej – w odniesieniu do wznoszenia i wykorzystywania sztucznych wysp, konstrukcji i urządzeń w polskich obszarach morskich, zgodnie z przepisami ustawy z dnia 21 marca 1991 r.
+- **12)** opinie: poz. 1420 i 1572), poz. 1130, 1907 i 1940 oraz z 2025 r. poz. 527 i 680), z 2025 r. poz. 647), 1292 i 1907), o transporcie kolejowym (Dz. U. z 2024 r. poz. 697 i 731),
+    - **a)** ministra właściwego do spraw zdrowia – w odniesieniu do inwestycji lokalizowanych na obszarach, którym został nadany status uzdrowiska albo status obszaru ochrony uzdrowiskowej, zgodnie z przepisami ustawy z dnia 28 lipca 2005 r. o lecznictwie uzdrowiskowym, uzdrowiskach i obszarach ochrony uzdrowiskowej oraz o gminach uzdrowiskowych (Dz. U. z 2024 r.
+    - **b)** ministra właściwego do spraw aktywów państwowych, ministra właściwego do spraw energii, ministra właściwego do spraw gospodarki surowcami energetycznymi, ministra właściwego do spraw gospodarki, ministra właściwego do spraw klimatu, ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego, ministra właściwego do spraw rybołówstwa, ministra właściwego do spraw środowiska, ministra właściwego do spraw wewnętrznych oraz Ministra Obrony Narodowej – w odniesieniu do wznoszenia i wykorzystywania sztucznych wysp, konstrukcji i urządzeń w polskich obszarach morskich, zgodnie z przepisami ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej (Dz. U. z 2024 r. poz. 1125 oraz z 2025 r. poz. 409), ba) ministra właściwego do spraw energii, ministra właściwego do spraw gospodarki surowcami energetycznymi, ministra właściwego do spraw gospodarki, ministra właściwego do spraw klimatu, ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego, ministra właściwego do spraw rybołówstwa, ministra właściwego do spraw środowiska, ministra właściwego do spraw gospodarki wodnej, ministra właściwego do spraw wewnętrznych i Ministra Obrony Narodowej, zgodnie z przepisami ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej – w odniesieniu do układania i utrzymywania kabli lub rurociągów na obszarach morskich wód wewnętrznych i morza terytorialnego, bb) ministra właściwego do spraw energii, ministra właściwego do spraw gospodarki surowcami energetycznymi, ministra właściwego do spraw gospodarki, ministra właściwego do spraw klimatu, ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego, ministra właściwego do spraw środowiska, ministra właściwego do spraw wewnętrznych, Ministra Obrony Narodowej, właściwego wójta, burmistrza albo prezydenta miasta – w odniesieniu do układania i utrzymywania kabli lub rurociągów, o których mowa w lit. ba, przebiegających również na odcinku lądowym, bc) Ministra Obrony Narodowej – w odniesieniu do inwestycji mogących oddziaływać na tereny zamknięte niezbędne dla obronności państwa, ustalone na podstawie ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151 i 1824 oraz z 2025 r. poz. 1019), oraz na ich strefy ochronne, o których mowa w ustawie z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym (Dz. U. z 2024 r.
     - **c)** dyrektora właściwego urzędu morskiego – w odniesieniu do obszarów pasa technicznego, pasa ochronnego, morskich portów i przystani, zgodnie z przepisami ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej,
     - **d)** właściwego organu administracji geologicznej – w odniesieniu do terenów zagrożonych ruchami masowymi ziemi oraz występowania udokumentowanych złóż kopalin oraz przestrzeni objętych wyznaczonymi terenami górniczymi dla kopalin stanowiących przedmiot działalności wydobywczej,
     - **e)** organów właściwych w sprawach ochrony gruntów rolnych i leśnych – w odniesieniu do gruntów wykorzystywanych na cele rolne i leśne, zgodnie z przepisami ustawy z dnia 3 lutego 1995 r. o ochronie gruntów rolnych i leśnych (Dz. U. z 2024 r. poz. 82) oraz zgodnie z przepisami ustawy z dnia 20 lipca 2017 r. – Prawo wodne (Dz. U. z 2025 r. poz. 960),
-    - **f)** właściwego komendanta wojewódzkiego Państwowej Straży Pożarnej – w odniesieniu do inwestycji podlegającej przepisom ustawy z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej (Dz. U. z 2025 r. poz. 188) oraz ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2025 r. poz. 647),
+    - **f)** właściwego komendanta wojewódzkiego Państwowej Straży Pożarnej – w odniesieniu do inwestycji podlegającej przepisom ustawy z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej (Dz. U. z 2025 r. poz. 188) oraz ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U.
     - **g)** dyrektora właściwej regionalnej dyrekcji Państwowego Gospodarstwa Leśnego Lasy Państwowe – w odniesieniu do gruntów leśnych stanowiących własność Skarbu Państwa, będących w zarządzie Państwowego Gospodarstwa Leśnego Lasy Państwowe zgodnie z ustawą z dnia 28 września 1991 r. o lasach (Dz. U. z 2025 r. poz. 567),
-    - **h)** właściwego wojewódzkiego konserwatora zabytków – w odniesieniu do zabytków chronionych na podstawie przepisów ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami (Dz. U. z 2024 r. poz. 1292 i 1907),
+    - **h)** właściwego wojewódzkiego konserwatora zabytków – w odniesieniu do zabytków chronionych na podstawie przepisów ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami (Dz. U. z 2024 r. poz.
     - **i)** właściwego zarządcy drogi – w odniesieniu do obszarów pasa drogowego zgodnie z przepisami ustawy z dnia 21 marca 1985 r. o drogach publicznych (Dz. U. z 2025 r. poz. 889),
-    - **j)** właściwego zarządcy terenów kolejowych – w odniesieniu do obszarów kolejowych, zgodnie z przepisami ustawy z dnia 28 marca 2003 r. o transporcie kolejowym (Dz. U. z 2024 r. poz. 697 i 731),
+    - **j)** właściwego zarządcy terenów kolejowych – w odniesieniu do obszarów kolejowych, zgodnie z przepisami ustawy z dnia 28 marca 2003 r.
     - **k)** właściwego miejscowo zarządu województwa, zarządu powiatu oraz wójta (burmistrza, prezydenta miasta),
-    - **l)** Prezesa Urzędu Lotnictwa Cywilnego – w odniesieniu do obiektów budowanych w otoczeniu lotnisk lub stanowiących przeszkody lotnicze w rozumieniu przepisów ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze (Dz. U.
+    - **l)** Prezesa Urzędu Lotnictwa Cywilnego – w odniesieniu do obiektów budowanych w otoczeniu lotnisk lub stanowiących przeszkody lotnicze w rozumieniu przepisów ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze (Dz. U. z 2023 r. poz. 2110, z późn. zm. ),
     - **m)** ministra właściwego do spraw gospodarki morskiej – w odniesieniu do nieruchomości, o których mowa w art. 3 ust. 1 pkt 1 ustawy z dnia 20 grudnia 1996 r. o portach i przystaniach morskich (Dz. U. z 2023 r. poz. 1796),
     - **n)** dyrektora parku narodowego – w odniesieniu do obszarów położonych w granicach parku i jego otuliny, zgodnie z ustawą z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz. U. z 2024 r. poz. 1478 i 1940 oraz z 2025 r. poz. 884),
     - **o)** Regionalnego Dyrektora Ochrony Środowiska – w odniesieniu do innych, niż określone w lit. n, form ochrony przyrody,
@@ -358,7 +338,8 @@ source: pdf
 
 - **1)** o warunkach zabudowy i zagospodarowania terenu;
 - **2)** o ustaleniu lokalizacji inwestycji celu publicznego;
-- **3)** o której mowa w art. 21 ustawy z dnia 27 października 1994 r. o autostradach płatnych oraz o Krajowym Funduszu Drogowym (Dz. U. z 2025 r. poz. 561 i 1014);
+- **3)** o której mowa w art. 21 ustawy z dnia 27 października 1994 r. o autostradach płatnych oraz o Krajowym Funduszu Drogowym (Dz. U. z 2025 r. poz. 561 i
+- **1014)** ;
 - **4)** o której mowa w art. 11a ustawy z dnia 10 kwietnia 2003 r. o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie dróg publicznych (Dz. U. z 2024 r. poz. 311);
 - **5)** o której mowa w art. 9q ustawy z dnia 28 marca 2003 r. o transporcie kolejowym;
 - **6)** o której mowa w art. 3 ustawy z dnia 12 lutego 2009 r. o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie lotnisk użytku publicznego (Dz. U. z 2024 r. poz. 1464);
@@ -436,7 +417,7 @@ source: pdf
 
 3. W przypadku nieruchomości o nieuregulowanym stanie prawnym lub braku w ewidencji gruntów i budynków danych pozwalających na ustalenie danych osobowych, w szczególności adresu, właściciela lub użytkownika wieczystego nieruchomości, zawiadomienia dokonuje się w formie obwieszczenia, o którym mowa w art. 6 ust. 1 pkt 3.
 
-4. Do skutków doręczenia zawiadomienia o wszczęciu postępowania o wydanie decyzji o wskazaniu lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej oraz do skutków wydania ostatecznej decyzji o wskazaniu lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej przepisy art. 6 ust. 4 pkt 2–4 oraz ust. 6 i 7 stosuje się odpowiednio.
+4. Do skutków doręczenia zawiadomienia o wszczęciu postępowania o wydanie decyzji o wskazaniu lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej oraz do skutków wydania ostatecznej decyzji o wskazaniu lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej przepisy art. 6 ust. 4 pkt 2– 4 oraz ust. 6 i 7 stosuje się odpowiednio.
 
 5. Do postępowań w sprawie wydania decyzji, o których mowa w art. 11 ust. 1, przepis art. 8 ust. 1 stosuje się odpowiednio.
 
@@ -476,22 +457,24 @@ source: pdf
 
 2. Decyzja o ustaleniu lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej oraz zezwolenie na budowę wydane przez Prezesa Agencji na podstawie art. 4 ust. 1 pkt 2 ustawy z dnia 29 listopada 2000 r. – Prawo atomowe wiążą wojewodę wydającego pozwolenie na budowę.
 
-3. Pozwolenie na budowę obiektu energetyki jądrowej może, w zależności od żądania wniosku, obejmować całe zamierzenie budowlane lub jego część.
+3. Pozwolenie na budowę obiektu energetyki jądrowej może, w zależności od żądania wniosku, obejmować całe zamierzenie budowlane lub jego część. Przepisu art. 33 ust. 1 Prawa budowlanego nie stosuje się.
 
-4. Do wniosku o udzielenie pozwolenia na budowę inwestor dołącza także:
+4. Do wniosku o udzielenie pozwolenia na budowę obiektu energetyki jądrowej inwestor dołącza także:
 
 - **1)** (uchylony)
 - **2)** decyzję zasadniczą, o której mowa w art. 3a ust. 1.
 
 4a. Warunkiem wydania pozwolenia na budowę obiektu energetyki jądrowej będącego równocześnie obiektem jądrowym w rozumieniu art. 3 pkt 17 ustawy z dnia 29 listopada 2000 r. – Prawo atomowe jest uprzednie uzyskanie przez wnioskodawcę zezwolenia na budowę, o którym mowa w art. 4 ust. 1 pkt 2 ustawy z dnia 29 listopada 2000 r. – Prawo atomowe. Zezwolenie na budowę obiektu jądrowego będącego równocześnie elektrownią jądrową może być przedłożone przez inwestora w trakcie trwania postępowania o wydanie pozwolenia na budowę.
 
-4b. Do postępowania o wydanie pozwolenia na budowę obiektu jądrowego będącego równocześnie elektrownią jądrową przepisu art. 32 ust. 1 pkt 2 Prawa budowlanego nie stosuje się.
+4b. Do postępowania o wydanie pozwolenia na budowę obiektu jądrowego będącego równocześnie elektrownią jądrową przepisu art. 35 ust. 5 pkt 3 Prawa budowlanego nie stosuje się.
 
-5. Do postępowania o wydanie pozwolenia na budowę inwestycji w zakresie budowy obiektu energetyki jądrowej przepisy art. 4 ust. 3, art. 6 ust. 1 i 1a, art. 8 oraz art. 10 stosuje się odpowiednio.
+5. Do postępowania o wydanie pozwolenia na budowę obiektu energetyki jądrowej przepisy art. 4 ust. 3, art. 6 ust. 1 i 1a, art. 8 oraz art. 10 stosuje się odpowiednio.
 
 6. Ilekroć w przepisach Prawa budowlanego mowa jest o decyzji o warunkach zabudowy i zagospodarowania terenu, rozumie się przez to także decyzję o ustaleniu lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej.
 
 7. Zmiana oznaczenia w ewidencji gruntów i budynków dotycząca nieruchomości objętej decyzją o ustaleniu lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej dokonana po dniu wydania tej decyzji, wynikająca w szczególności z podziału nieruchomości, scalenia i podziału nieruchomości, scalenia i wymiany gruntów lub aktualizacji operatu ewidencyjnego, nie stanowi przeszkody do wydania pozwolenia na budowę.
+
+8. W przypadku wydania pozwolenia na budowę w zakresie wstępnych robót budowlanych przy obiekcie energetyki jądrowej, o którym mowa w art. 17b ust. 1, dla zakresu robót budowlanych objętych tym pozwoleniem nie wydaje się pozwolenia na budowę obiektu energetyki jądrowej, o którym mowa w ust. 1.
 
 **Art. 16.**
 
@@ -508,7 +491,7 @@ source: pdf
 
 1. Przed uzyskaniem pozwolenia na budowę obiektu energetyki jądrowej inwestor może złożyć wniosek o wydanie pozwolenia na prace przygotowawcze obejmujące:
 
-- **1)** prace geodezyjne, niwelację terenu, zagospodarowanie terenu budowy wraz z budową tymczasowych obiektów budowlanych zaplecza technicznego oraz socjalno-biurowego budowy, tymczasowego ogrodzenia budowy o wysokości do 2,5 m, wykonanie włączenia dróg tymczasowych do dróg publicznych, wykonanie przyłączy do sieci infrastruktury technicznej na potrzeby budowy oraz innych prac niewymagających sporządzenia projektu architektoniczno-budowlanego;
+- **1)** prace geodezyjne, niwelację terenu, zagospodarowanie terenu budowy wraz z budową tymczasowych obiektów budowlanych zaplecza technicznego oraz socjalno-biurowego budowy, tymczasowego ogrodzenia budowy o wysokości do 2,5 m, wykonanie włączenia dróg tymczasowych do dróg publicznych, wykonanie przyłączy do sieci infrastruktury technicznej na potrzeby budowy oraz innych prac niewymagających sporządzenia projektu architektonicznobudowlanego;
 - **2)** rozbiórkę istniejących obiektów budowlanych naziemnych i podziemnych;
 - **3)** usunięcie drzew lub krzewów znajdujących się na nieruchomościach objętych decyzją o ustaleniu lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej.
 
@@ -523,13 +506,73 @@ source: pdf
 
 4. Pozwolenie na prace przygotowawcze wydaje wojewoda w drodze decyzji. Decyzja dotycząca wykonania włączenia dróg tymczasowych do krajowych dróg publicznych oraz wykonania robót budowlanych w pasie drogowym krajowej drogi publicznej wymaga uzgodnienia z zarządcą drogi. Przepisy art. 4 ust. 3 i 4 stosuje się odpowiednio.
 
+5. W przypadku wydania pozwolenia na budowę w zakresie wstępnych robót budowlanych przy obiekcie energetyki jądrowej, o którym mowa w art. 17b ust. 1, dla zakresu robót budowlanych lub innych prac objętych tym pozwoleniem nie wydaje się pozwolenia na prace przygotowawcze.
+
+**Art. 17a.**
+
+1. Przed uzyskaniem pozwolenia na budowę obiektu energetyki jądrowej inwestor może złożyć wniosek o wydanie pozwolenia na budowę w zakresie wstępnych robót budowlanych przy obiekcie energetyki jądrowej, którymi są roboty budowlane w rozumieniu art. 3 pkt 7 Prawa budowlanego oraz inne prace, również niedotyczące obiektów budowlanych, do których przepisy prawa budowlanego dotyczące robót budowlanych stosuje się odpowiednio:
+
+- **1)** niewymagające zezwolenia Prezesa Agencji na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej, o którym mowa w art. 36l ust. 1 ustawy z dnia 29 listopada 2000 r. – Prawo atomowe, obejmujące prace:
+    - **a)** polegające na wykonaniu robót ziemnych, w tym wykonaniu nasypów, głębokich wykopów pod budowę obiektów budowlanych wchodzących w skład obiektu energetyki jądrowej lub z nim powiązanych oraz wzmocnieniu skarp i nasypów,
+    - **b)** związane z odwodnieniem terenu, w tym wykonanie systemów zabezpieczających przed napływem wód gruntowych do wykopu oraz instalacji odpompowania wody,
+    - **c)** polegające na wykonaniu zbiorników przeciwpożarowych oraz zbiorników na wody opadowe i roztopowe,
+    - **d)** polegające na budowie: – budynków i placów montażowych, placów składowych, betoniarni, warsztatów zbrojeniowych i magazynów na potrzeby zaplecza budowy, – dróg oraz bocznic kolejowych, – komór startowych na potrzeby budowy kanałów,
+    - **e)** polegające na budowie systemu wody cyrkulacyjnej, o ile inwestor uzyskał ogólną opinię Prezesa Agencji, o której mowa w art. 39b ust. 1 ustawy z dnia 29 listopada 2000 r. – Prawo atomowe, oceniającą ten system jako niemający istotnego znaczenia ze względu na bezpieczeństwo jądrowe i ochronę radiologiczną;
+
+- **2)** wymagające zezwolenia Prezesa Agencji na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej, o którym mowa w art. 36l ust. 1 ustawy z dnia 29 listopada 2000 r. – Prawo atomowe, obejmujące:
+    - **a)** prace polegające na wzmocnieniu, hydroizolacji lub stabilizacji podłoża gruntowego pod budowę obiektów budowlanych wchodzących w skład obiektu energetyki jądrowej, w tym przez zastosowanie betonu podkładowo-wyrównawczego, oraz wykonaniu konstrukcji oporowych fundamentów obiektu energetyki jądrowej lub jego części i montażu konstrukcji oporowych,
+    - **b)** inne niż określone w lit. a prace służące posadowieniu obiektu energetyki jądrowej lub obiektów budowlanych wchodzących w jego skład, w tym montaż klatek zbrojeniowych, elementów osadzonych w klatkach zbrojeniowych oraz niezbędnych instalacji.
+
+2. Do wniosku, o którym mowa w ust. 1, inwestor dołącza:
+
+- **1)** decyzję o środowiskowych uwarunkowaniach realizacji inwestycji w zakresie budowy obiektu energetyki jądrowej;
+- **2)** decyzję o ustaleniu lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej;
+- **3)** projekt zagospodarowania działki lub terenu oraz projekt architektoniczno-budowlany przygotowane dla części zamierzenia budowlanego, której dotyczy wniosek;
+- **4)** oświadczenie o posiadaniu prawa do dysponowania nieruchomością na cele budowlane;
+- **5)** pozwolenie wodnoprawne lub zaświadczenie o niewniesieniu sprzeciwu wobec zgłoszenia wodnoprawnego – jeżeli to pozwolenie lub to zgłoszenie są wymagane;
+- **6)** w przypadku, o którym mowa w ust. 1 pkt 1 lit. e – również ogólną opinię Prezesa Agencji, o której mowa w art. 39b ust. 1 ustawy z dnia 29 listopada 2000 r. – Prawo atomowe.
+
+3. Do wniosku, o którym mowa w ust. 1, przepis art. 16 ust. 2 stosuje się odpowiednio.
+
+4. Pozwolenie wodnoprawne lub zaświadczenie o niewniesieniu sprzeciwu wobec zgłoszenia wodnoprawnego, o których mowa w ust. 2 pkt 5, mogą być przedłożone przez inwestora w trakcie postępowania w sprawie wydania pozwolenia na budowę w zakresie wstępnych robót budowlanych przy obiekcie energetyki jądrowej.
+
+5. Prace określone w ust. 1 objęte pozwoleniem na budowę w zakresie wstępnych robót budowlanych przy obiekcie energetyki jądrowej nie wymagają zezwolenia na budowę obiektu jądrowego, o którym mowa w art. 4 ust. 1 ustawy z dnia 29 listopada 2000 r. – Prawo atomowe.
+
+**Art. 17b.**
+
+1. Pozwolenie na budowę w zakresie wstępnych robót budowlanych przy obiekcie energetyki jądrowej, o których mowa w art. 17a ust. 1, wydaje wojewoda na zasadach i w trybie określonych w Prawie budowlanym, z zastrzeżeniem przepisów niniejszej ustawy.
+
+2. W przypadku objęcia wnioskiem, o którym mowa w art. 17a ust. 1, prac, o których mowa w art. 17a ust. 1 pkt 2, warunkiem wydania pozwolenia na budowę w zakresie wstępnych robót budowlanych przy obiekcie energetyki jądrowej jest przedłożenie przez inwestora zezwolenia Prezesa Agencji na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej, o którym mowa w art. 36l ust. 1 ustawy z dnia 29 listopada 2000 r. – Prawo atomowe. Zezwolenie Prezesa Agencji na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej, o którym mowa w art. 36l ust. 1 ustawy z dnia 29 listopada 2000 r. – Prawo atomowe, może być przedłożone w toku postępowania o wydanie pozwolenia na budowę w zakresie wstępnych robót budowlanych przy obiekcie energetyki jądrowej, o którym mowa w ust. 1.
+
+3. Do postępowania o wydanie pozwolenia na budowę w zakresie wstępnych robót budowlanych przy obiekcie energetyki jądrowej stosuje się odpowiednio przepisy art. 4 ust. 3, art. 6 ust. 1, 2 i 3, art. 8, art. 10 oraz art. 15 ust. 4b, 6 i 7.
+
+4. Do pozwolenia na budowę w zakresie wstępnych robót budowlanych przy obiekcie energetyki jądrowej przepisy art. 15 ust. 3 oraz art. 16 ust. 1 i 3 stosuje się odpowiednio.
+
+5. W przypadku wydania pozwolenia na budowę obiektu energetyki jądrowej, o którym mowa w art. 15 ust. 1, lub pozwolenia na prace przygotowawcze, o którym mowa w art. 17 ust. 1, dla zakresu robót budowlanych lub innych prac objętych tymi pozwoleniami nie wydaje się pozwolenia na budowę w zakresie wstępnych robót budowlanych przy obiekcie energetyki jądrowej.
+
+**Art. 17c.**
+
+1. Prowadzenie postępowania w sprawie wydania pozwolenia na budowę obiektu energetyki jądrowej, o którym mowa w art. 15 ust. 1, nie wyklucza możliwości wszczęcia i prowadzenia postępowania o wydanie pozwolenia na budowę w zakresie wstępnych robót budowlanych przy obiekcie energetyki jądrowej, o którym mowa w art. 17b ust. 1, dla tego samego obiektu energetyki jądrowej i wydania decyzji w tej sprawie. Przepisów art. 97 § 1 pkt 4 i art. 156 § 1 pkt 3 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego nie stosuje się.
+
+2. Prowadzenie postępowania w sprawie wydania pozwolenia na budowę w zakresie wstępnych robót budowlanych przy obiekcie energetyki jądrowej, o którym mowa w art. 17b ust. 1, nie wyklucza możliwości wszczęcia i prowadzenia postępowania w sprawie wydania pozwolenia na budowę obiektu energetyki jądrowej, o którym mowa w art. 15 ust. 1, dla tego samego obiektu energetyki jądrowej i wydania decyzji w tej sprawie. Przepisów art. 97 § 1 pkt 4 i art. 156 § 1 pkt 3 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego nie stosuje się.
+
 **Art. 18.**
 
-1. Pozwolenie na użytkowanie inwestycji w zakresie budowy obiektu energetyki jądrowej wydaje wojewódzki inspektor nadzoru budowlanego na zasadach i w trybie określonych w Prawie budowlanym.
+1. Pozwolenie na użytkowanie obiektu energetyki jądrowej wydaje wojewódzki inspektor nadzoru budowlanego na zasadach i w trybie określonych w Prawie budowlanym, z zastrzeżeniem przepisów niniejszej ustawy.
 
-2. Właściwy wojewódzki inspektor nadzoru budowlanego przeprowadza obowiązkową kontrolę, o której mowa w art. 59a Prawa budowlanego, obiektu energetyki jądrowej przed upływem 14 dni od dnia otrzymania wniosku o wydanie pozwolenia na użytkowanie inwestycji w zakresie budowy obiektu energetyki jądrowej. O terminie obowiązkowej kontroli właściwy wojewódzki inspektor nadzoru budowlanego zawiadamia inwestora w terminie 7 dni od dnia otrzymania wniosku.
+1a. Na wniosek inwestora pozwolenie na użytkowanie może zostać wydane dla części obiektu energetyki jądrowej. Przepisów art. 55 ust. 1b oraz art. 59a ust. 2 pkt 2 lit. e i pkt 2a Prawa budowlanego nie stosuje się.
+
+2. Właściwy wojewódzki inspektor nadzoru budowlanego przeprowadza obowiązkową kontrolę, o której mowa w art. 59a Prawa budowlanego, obiektu energetyki jądrowej przed upływem 14 dni od dnia otrzymania wniosku o wydanie pozwolenia na użytkowanie obiektu energetyki jądrowej. O terminie obowiązkowej kontroli właściwy wojewódzki inspektor nadzoru budowlanego zawiadamia inwestora w terminie 7 dni od dnia otrzymania wniosku.
 
 3. Warunkiem wydania pozwolenia na użytkowanie jest posiadanie przez inwestora ważnej decyzji zasadniczej. Decyzję zasadniczą dołącza się do wniosku o wydanie tego pozwolenia.
+
+**Art. 18a.**
+
+1. Pozwolenie na użytkowanie w zakresie wstępnych robót budowlanych przy obiekcie energetyki jądrowej wydaje wojewódzki inspektor nadzoru budowlanego na zasadach i w trybie określonych w Prawie budowlanym, z zastrzeżeniem przepisów niniejszej ustawy.
+
+2. Pozwolenie na użytkowanie w zakresie wstępnych robót budowlanych przy obiekcie energetyki jądrowej wydaje się również dla niebędącej obiektem budowlanym części zamierzenia budowlanego objętego pozwoleniem na budowę w zakresie wstępnych robót budowlanych przy obiekcie energetyki jądrowej, o którym mowa w art. 17b ust. 1.
+
+3. Do pozwolenia na użytkowanie w zakresie wstępnych robót budowlanych przy obiekcie energetyki jądrowej i postępowania w sprawie jego wydania przepisy art. 18 ust. 1a–3 stosuje się odpowiednio.
 
 **Art. 19.**
 
@@ -543,9 +586,9 @@ source: pdf
 
 1. Wydanie decyzji o środowiskowych uwarunkowaniach realizacji inwestycji w zakresie budowy obiektu energetyki jądrowej następuje zgodnie z przepisami ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko, z zastrzeżeniem przepisów niniejszej ustawy.
 
-2. W postępowaniu w sprawie wydania decyzji, o której mowa w ust. 1, mogą uczestniczyć na prawach strony organizacje ekologiczne, pod warunkiem że zostały wpisane do właściwego rejestru na co najmniej 1 rok przed wszczęciem tego postępowania.
+2. (uchylony)
 
-3. Termin wydania decyzji, o której mowa w ust. 1, wynosi 45 dni od dnia złożenia wniosku.
+3. Termin wydania decyzji, o której mowa w ust. 1, wynosi 90 dni od dnia złożenia wniosku.
 
 3a. O każdym przypadku niewydania w terminie decyzji, o której mowa w ust. 1, organ właściwy w sprawie zawiadamia strony postępowania oraz ministra właściwego do spraw środowiska, podając przyczyny zwłoki i wskazując nowy termin załatwienia sprawy.
 
@@ -569,7 +612,7 @@ source: pdf
 
 5. Rada Ministrów określi, w drodze rozporządzenia, zakres informacji i danych niezbędnych do wykonywania przez inwestora zadań związanych z realizacją inwestycji w zakresie budowy obiektu energetyki jądrowej oraz inwestycji towarzyszących, listę rejestrów, ewidencji, wykazów i archiwów, z których są udostępniane informacje i dane, oraz wykaz podmiotów i organów prowadzących rejestry, ewidencje, wykazy i archiwa obowiązanych do przekazywania informacji i danych, a także sposób i tryb ich udostępniania, mając na względzie zapewnienie kompletności zbioru informacji i danych, skutecznego pozyskiwania tych informacji i danych oraz zgodności ich udostępniania z przepisami o ochronie danych osobowych i tajemnic ustawowo chronionych.
 
-#### Rozdział 3 (uchylony)
+#### Rozdział 3
 
 #### Rozdział 4 Nabywanie tytułu prawnego do nieruchomości i realizacja inwestycji w zakresie budowy obiektu energetyki jądrowej
 
@@ -661,9 +704,9 @@ source: pdf
 
 **Art. 31.**
 
-1. Państwowe Gospodarstwo Leśne Lasy Państwowe zarządzające, na podstawie ustawy z dnia 28 września 1991 r. o lasach, nieruchomościami objętymi pozwoleniem na prace przygotowawcze lub pozwoleniem na budowę inwestycji w zakresie budowy obiektu energetyki jądrowej jest obowiązane do dokonania wycinki drzew i krzewów oraz ich uprzątnięcia w terminie oraz na warunkach ustalonych w odrębnym porozumieniu między Państwowym Gospodarstwem Leśnym Lasy Państwowe a inwestorem.
+1. Państwowe Gospodarstwo Leśne Lasy Państwowe zarządzające na podstawie ustawy z dnia 28 września 1991 r. o lasach nieruchomościami objętymi pozwoleniem na prace przygotowawcze, pozwoleniem na budowę w zakresie wstępnych robót budowlanych przy obiekcie energetyki jądrowej lub pozwoleniem na budowę obiektu energetyki jądrowej jest obowiązane do dokonania wycinki drzew i krzewów oraz ich uprzątnięcia w terminie oraz na warunkach ustalonych w porozumieniu między Państwowym Gospodarstwem Leśnym Lasy Państwowe a inwestorem.
 
-2. Jeżeli w terminie miesiąca od dnia wydania pozwolenia na prace przygotowawcze lub pozwolenia na budowę inwestycji w zakresie budowy obiektu energetyki jądrowej porozumienie, o którym mowa w ust. 1, nie zostanie zawarte, inwestor może wystąpić z wnioskiem do właściwego wojewody o ustalenie, w drodze decyzji, terminu i warunków wycinki drzew i krzewów oraz ich uprzątnięcia. Organem wyższego stopnia w sprawie, o której mowa w zdaniu pierwszym, jest minister właściwy do spraw środowiska.
+2. Jeżeli w terminie miesiąca od dnia wydania pozwolenia na prace przygotowawcze, pozwolenia na budowę w zakresie wstępnych robót budowlanych przy obiekcie energetyki jądrowej lub pozwolenia na budowę obiektu energetyki jądrowej porozumienie, o którym mowa w ust. 1, nie zostanie zawarte, inwestor może wystąpić z wnioskiem do właściwego wojewody o ustalenie, w drodze decyzji, terminu i warunków wycinki drzew i krzewów oraz ich uprzątnięcia. Organem wyższego stopnia w sprawie, o której mowa w zdaniu pierwszym, jest minister właściwy do spraw środowiska.
 
 3. Drewno pozyskane z wycinki drzew i krzewów, o której mowa w ust. 1, staje się, nieodpłatnie własnością Państwowego Gospodarstwa Leśnego Lasy Państwowe.
 
@@ -683,13 +726,13 @@ source: pdf
 
 **Art. 35.**
 
-1. Właściwe organy wydają decyzję, o której mowa w art. 7 ust. 1, art. 11 ust. 1, art. 15 ust. 1, art. 17 ust. 1, art. 18 ust. 1 oraz art. 29 ust. 1a, w pierwszej instancji, w terminie 30 dni od dnia wszczęcia postępowania, z zastrzeżeniem art. 20 ust. 3. Przepis art. 35 § 5 Kodeksu postępowania administracyjnego stosuje się.
+1. Właściwe organy wydają decyzję, o której mowa w art. 7 ust. 1, art. 11 ust. 1, art. 15 ust. 1, art. 17 ust. 1, art. 17b ust. 1, art. 18 ust. 1, art. 18a ust. 1 oraz art. 29 ust. 1a, w pierwszej instancji, w terminie 30 dni od dnia wszczęcia postępowania, z zastrzeżeniem art. 20 ust. 3. Przepis art. 35 § 5 Kodeksu postępowania administracyjnego stosuje się.
 
 1a. Opinie, o których mowa w art. 3d ust. 2, art. 3f ust. 2 i art. 40 ust. 1b, Szef Agencji Bezpieczeństwa Wewnętrznego, minister właściwy do spraw środowiska, minister właściwy do spraw aktywów państwowych i minister właściwy do spraw energii wydają w terminie 45 dni od dnia otrzymania wniosku o ich wydanie.
 
 1b. W szczególnie uzasadnionych przypadkach termin na wydanie opinii przez Szefa Agencji Bezpieczeństwa Wewnętrznego, o którym mowa w ust. 1a, może zostać wydłużony do 90 dni, o czym Szef Agencji Bezpieczeństwa Wewnętrznego niezwłocznie powiadamia ministra właściwego do spraw gospodarki surowcami energetycznymi.
 
-1c. O każdym przypadku niewydania w terminie decyzji, o których mowa w art. 7 ust. 1, art. 11 ust. 1, art. 15 ust. 1, art. 17 ust. 1 lub art. 18 ust. 1, a także nierozpatrzenia w terminie odwołania od decyzji, o których mowa w art. 7 ust. 1, art. 15 ust. 1 oraz art. 18 ust. 1, organ właściwy do rozpatrzenia sprawy zawiadamia strony postępowania oraz ministra właściwego do spraw gospodarki surowcami energetycznymi, podając przyczyny zwłoki i wskazując nowy termin załatwienia sprawy. O każdym przypadku niewydania w terminie decyzji, o których mowa w art. 15 ust. 1 lub art. 18 ust. 1, lub nierozpatrzenia w terminie odwołania od tych decyzji organ właściwy do rozpatrzenia sprawy zawiadamia również Głównego Inspektora Nadzoru Budowlanego, podając przyczyny zwłoki i wskazując nowy termin załatwienia sprawy.
+1c. O każdym przypadku niewydania w terminie decyzji, o których mowa w art. 7 ust. 1, art. 11 ust. 1, art. 15 ust. 1, art. 17 ust. 1, art. 17b ust. 1, art. 18 ust. 1 lub art. 18a ust. 1, a także nierozpatrzenia w terminie odwołania od tych decyzji organ właściwy do rozpatrzenia sprawy zawiadamia strony postępowania oraz ministra właściwego do spraw gospodarki surowcami energetycznymi, podając przyczyny zwłoki i wskazując nowy termin załatwienia sprawy. O każdym przypadku niewydania w terminie decyzji, o których mowa w art. 15 ust. 1, art. 17b ust. 1, art. 18 ust. 1 lub art. 18a ust. 1, organ właściwy do rozpatrzenia sprawy zawiadamia również Głównego Inspektora Nadzoru Budowlanego, podając przyczyny zwłoki i wskazując nowy termin załatwienia sprawy.
 
 2. W przypadku niewydania decyzji odpowiednio w terminie, o którym mowa w ust. 1, albo w terminie, o którym mowa w art. 19 ust. 1 albo art. 20 ust. 3, organ wyższego stopnia wymierza właściwemu organowi, w drodze postanowienia, na które przysługuje zażalenie, karę w wysokości 1000 zł za każdy dzień zwłoki. Wpływy z kar stanowią dochód budżetu państwa.
 
@@ -710,7 +753,7 @@ source: pdf
 
 5. Karę uiszcza się w terminie 14 dni od dnia doręczenia postanowienia, o którym mowa w ust. 2. W przypadku nieuiszczenia kary, o której mowa w ust. 4, podlega ona ściągnięciu w trybie przepisów o postępowaniu egzekucyjnym w administracji.
 
-**Art. 36.** Decyzje administracyjne, o których mowa w art. 11 ust. 1, art. 15 ust. 1, art. 17 ust. 1 oraz art. 19 ust. 1, podlegają natychmiastowemu wykonaniu.
+**Art. 36.** Decyzje administracyjne, o których mowa w art. 7 ust. 1, art. 11 ust. 1, art. 15 ust. 1, art. 17 ust. 1, art. 17b ust. 1 oraz art. 19 ust. 1, podlegają natychmiastowemu wykonaniu.
 
 **Art. 37.**
 
@@ -720,7 +763,7 @@ source: pdf
 
 3. Odwołanie od decyzji, o której mowa w niniejszej ustawie, rozpatruje się w terminie 14 dni.
 
-3a. Do odwołania od decyzji, o której mowa w niniejszej ustawie, przepisu art. 135 Kodeksu postępowania administracyjnego nie stosuje się, z wyjątkiem odwołania od decyzji, o której mowa w art. 15 ust. 1, w przypadku gdy odwołanie zawiera wskazanie niezgodności tej decyzji z decyzją o środowiskowych uwarunkowaniach lub nieuwzględnienia postanowień decyzji o środowiskowych uwarunkowaniach.
+3a. Do odwołania od decyzji, o której mowa w niniejszej ustawie, przepisu art. 135 Kodeksu postępowania administracyjnego nie stosuje się, z wyjątkiem odwołania od decyzji, o której mowa w art. 15 ust. 1 i art. 17b ust. 1, w przypadku gdy odwołanie zawiera wskazanie niezgodności tej decyzji z decyzją o środowiskowych uwarunkowaniach lub nieuwzględnienia postanowień decyzji o środowiskowych uwarunkowaniach.
 
 4. W postępowaniu przed organem wyższego stopnia oraz przed sądem administracyjnym nie można uchylić decyzji, o której mowa w niniejszej ustawie, w całości ani stwierdzić jej nieważności, gdy wadą dotknięta jest tylko część decyzji dotycząca części inwestycji w zakresie budowy obiektu energetyki jądrowej, nieruchomości lub działki.
 
@@ -740,9 +783,9 @@ source: pdf
 3. Wyłączenie, o którym mowa w ust. 1, nie dotyczy skarg na decyzje o:
 
 - **1)** środowiskowych uwarunkowaniach;
-- **2)** pozwoleniu na budowę w zakresie budowy obiektu energetyki jądrowej, w ramach których wydano postanowienie, o którym mowa w art. 90 ust. 1 ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko.
+- **2)** pozwoleniu na budowę w zakresie wstępnych robót budowlanych przy obiekcie energetyki jądrowej oraz o pozwoleniu na budowę obiektu energetyki jądrowej, w ramach których wydano postanowienie, o którym mowa w art. 90 ust. 1 ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko.
 
-4. Do skarg na decyzje o pozwoleniu na budowę w zakresie budowy obiektu energetyki jądrowej, wniesionych na podstawie art. 86g ust. 5 ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko, stosuje się przepis art. 86g ust. 8 tej ustawy.
+4. Do skarg na decyzje o pozwoleniu na budowę w zakresie wstępnych robót budowlanych przy obiekcie energetyki jądrowej oraz o pozwoleniu na budowę obiektu energetyki jądrowej, wniesionych na podstawie art. 86g ust. 5 ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko, stosuje się przepis art. 86g ust. 8 tej ustawy.
 
 5. Do skarg na decyzje o środowiskowych uwarunkowaniach nie stosuje się terminów, o których mowa w art. 86f ust. 2–4 ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko.
 
@@ -750,26 +793,26 @@ source: pdf
 
 1. Nie stwierdza się nieważności ostatecznej decyzji o ustaleniu lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej, jeżeli wniosek o stwierdzenie nieważności tej decyzji został złożony po upływie 14 dni od dnia, w którym decyzja stała się ostateczna, a inwestor rozpoczął budowę. Przepis art. 158 § 2 Kodeksu postępowania administracyjnego stosuje się odpowiednio.
 
-1a. Nie stwierdza się nieważności ostatecznej decyzji o pozwoleniu na budowę w zakresie budowy obiektu energetyki jądrowej, jeżeli wniosek o stwierdzenie nieważności tej decyzji został złożony po upływie 60 dni od dnia, w którym decyzja stała się ostateczna, a inwestor rozpoczął budowę. Przepis art. 158 § 2 Kodeksu postępowania administracyjnego stosuje się odpowiednio.
+1a. Nie stwierdza się nieważności ostatecznej decyzji o pozwoleniu na budowę obiektu energetyki jądrowej, jeżeli wniosek o stwierdzenie nieważności tej decyzji został złożony po upływie 60 dni od dnia, w którym decyzja stała się ostateczna, a inwestor rozpoczął budowę. Przepis art. 158 § 2 Kodeksu postępowania administracyjnego stosuje się odpowiednio.
 
 2. W przypadku uwzględnienia skargi na decyzję o ustaleniu lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej, sąd administracyjny po upływie 30 dni od dnia rozpoczęcia budowy może stwierdzić jedynie, że decyzja narusza prawo z przyczyn wskazanych w art. 145 lub art. 156 Kodeksu postępowania administracyjnego.
 
-2a. W przypadku uwzględnienia skargi na decyzję o pozwoleniu na budowę w zakresie budowy obiektu energetyki jądrowej sąd administracyjny po upływie 60 dni od dnia rozpoczęcia budowy obiektu energetyki jądrowej może stwierdzić jedynie, że decyzja narusza prawo z przyczyn wskazanych w art. 145 § 1 lub art. 156 § 1 Kodeksu postępowania administracyjnego.
+2a. W przypadku uwzględnienia skargi na decyzję o pozwoleniu na budowę obiektu energetyki jądrowej sąd administracyjny po upływie 60 dni od dnia rozpoczęcia budowy obiektu energetyki jądrowej może stwierdzić jedynie, że decyzja narusza prawo z przyczyn wskazanych w art. 145 § 1 lub art. 156 § 1 Kodeksu postępowania administracyjnego.
 
-2b. Przepisów ust. 1a i 2a nie stosuje się w przypadku niezgodności decyzji o pozwoleniu na budowę w zakresie budowy obiektu energetyki jądrowej z:
+2b. Przepisów ust. 1a i 2a nie stosuje się w przypadku niezgodności decyzji o pozwoleniu na budowę obiektu energetyki jądrowej z:
 
 - **1)** decyzją o środowiskowych uwarunkowaniach lub
 - **2)** postanowieniem, o którym mowa w art. 90 ust. 1 ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko.
 
-2c. Przepisy ust. 1a, 2a i 2b stosuje się odpowiednio do decyzji o pozwoleniu na prace przygotowawcze.
+2c. Przepisy ust. 1a, 2a i 2b stosuje się odpowiednio do decyzji o pozwoleniu na prace przygotowawcze oraz decyzji o pozwoleniu na budowę w zakresie wstępnych robót budowlanych przy obiekcie energetyki jądrowej.
 
 3. W przypadku stwierdzenia nieważności decyzji o ustaleniu lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej albo stwierdzenia, że decyzja ta została wydana z naruszeniem prawa, naprawienie szkody powstałej w wykonaniu tej decyzji może nastąpić wyłącznie przez zapłatę odpowiedniej sumy pieniężnej na rzecz poszkodowanego.
 
-4. Przepis ust. 3 stosuje się odpowiednio do decyzji o pozwoleniu na budowę w zakresie budowy obiektu energetyki jądrowej oraz do decyzji o pozwoleniu na prace przygotowawcze.
+4. Przepis ust. 3 stosuje się odpowiednio do decyzji o pozwoleniu na prace przygotowawcze, decyzji o pozwoleniu na budowę w zakresie wstępnych robót budowlanych przy obiekcie energetyki jądrowej oraz decyzji o pozwoleniu na budowę obiektu energetyki jądrowej.
 
 **Art. 40.**
 
-1. Organ, który wydał decyzję określoną w art. 7 ust. 1, art. 11 ust. 1, art. 15 ust. 1 lub art. 17 ust. 1, jest obowiązany, za zgodą strony, na której rzecz decyzja została wydana, do przeniesienia tej decyzji na rzecz innego podmiotu, o którym mowa w art. 3a ust. 2, jeżeli przyjmuje on wszystkie warunki zawarte w tej decyzji i uzyskał przeniesienie decyzji zasadniczej.
+1. Organ, który wydał decyzję określoną w art. 7 ust. 1, art. 11 ust. 1, art. 15 ust. 1, art. 17 ust. 1 lub art. 17b ust. 1, jest obowiązany za zgodą strony, na której rzecz decyzja została wydana, do przeniesienia tej decyzji na rzecz innego podmiotu, o którym mowa w art. 3a ust. 2, jeżeli podmiot ten przyjmuje wszystkie warunki zawarte w tej decyzji i uzyskał przeniesienie decyzji zasadniczej.
 
 1a. Minister właściwy do spraw gospodarki surowcami energetycznymi, w drodze decyzji, przenosi decyzję zasadniczą albo odmawia przeniesienia decyzji zasadniczej na rzecz wnioskodawcy, biorąc pod uwagę przesłanki, o których mowa w art. 3d ust. 1.
 
@@ -918,7 +961,7 @@ source: pdf
 
 **Art. 53.**
 
-1. Do realizacji inwestycji towarzyszących przepisy rozdziałów 2, 4 i 5 stosuje się odpowiednio. Przepisów art. 11–14, art. 15 ust. 4–4b i art. 17 nie stosuje się.
+1. Do realizacji inwestycji towarzyszących przepisy rozdziałów 2, 4 i 5 stosuje się odpowiednio. Przepisów art. 11–14, art. 15 ust. 4–4b, art. 17–17c i art. 18a nie stosuje się.
 
 2. Koszty przygotowania i realizacji inwestycji towarzyszących, o których mowa w art. 2 pkt 1 lit. a, stanowią koszty uzasadnione w rozumieniu przepisów ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne dotyczących kalkulacji taryfy.
 
@@ -933,7 +976,7 @@ source: pdf
 - **1)** Dyrektora Urzędu Morskiego w Gdyni – budowa infrastruktury hydrotechnicznej w granicach pasa technicznego na obszarze gmin Choczewo lub Krokowa oraz na obszarach morskich Rzeczypospolitej Polskiej, w szczególności na potrzeby inwestycji w zakresie EJ1;
 - **2)** Generalnego Dyrektora Dróg Krajowych i Autostrad – budowa drogi krajowej zapewniającej dojazd do pierwszej w Polsce elektrowni jądrowej, o której mowa w ust. 1, od najbliższej drogi ekspresowej;
 - **3)** PKP Polskie Linie Kolejowe spółka akcyjna z siedzibą w Warszawie – budowa, przebudowa lub remont infrastruktury kolejowej zapewniającej dojazd do gmin: Nowa Wieś Lęborska, Lębork, Wicko, Łeba, Wejherowo, Choczewo, Gniewino i Krokowa, w zależności od realizowanego wariantu, w tym linii kolejowych wraz z sieciami trakcyjnymi, stacji pasażerskich, terminali towarowych i obiektów inżynieryjnych;
-- **4)** Polskie Sieci Elektroenergetyczne spółka akcyjna z siedzibą w Konstancinie-Jeziornie – budowa, przebudowa lub remont sieci elektroenergetycznej na potrzeby inwestycji w zakresie EJ1, w tym linii, stacji i przyłączy elektroenergetycznych.
+- **4)** Polskie Sieci Elektroenergetyczne spółka akcyjna z siedzibą w KonstancinieJeziornie – budowa, przebudowa lub remont sieci elektroenergetycznej na potrzeby inwestycji w zakresie EJ1, w tym linii, stacji i przyłączy elektroenergetycznych.
 
 **Art. 53b.**
 
@@ -947,9 +990,7 @@ source: pdf
 
 3. Do kosztów przygotowania i realizacji inwestycji towarzyszących inwestycji w zakresie EJ1, o których mowa w art. 53a ust. 2 pkt 4, przepis art. 53 ust. 2 stosuje się odpowiednio.
 
-**Art. 53ba.**
-
-- **6)** Inwestycją towarzyszącą inwestycji w zakresie EJ1 jest także inwestycja dotycząca inwestycji w zakresie EJ1, której został nadany status inwestycji towarzyszącej zgodnie z art. 52 ust. 1.
+**Art. 53ba.** Inwestycją towarzyszącą inwestycji w zakresie EJ1 jest także inwestycja dotycząca inwestycji w zakresie EJ1, której został nadany status inwestycji towarzyszącej zgodnie z art. 52 ust. 1.
 
 **Art. 53c.** Spółka PEJ koordynuje przygotowanie i realizację inwestycji w zakresie EJ1 oraz inwestycji towarzyszących inwestycji w zakresie EJ1, w szczególności:
 
@@ -967,9 +1008,7 @@ source: pdf
 - **3)** wytyczne dotyczące tworzenia i aktualizacji harmonogramu skonsolidowanego;
 - **4)** wytyczne dotyczące zarządzania ryzykiem i incydentami.
 
-**Art. 53e.**
-
-- **8)** Spółka PEJ opracowuje harmonogram skonsolidowany po otrzymaniu od podmiotów przygotowujących i realizujących inwestycje towarzyszące inwestycji w zakresie EJ1 lub spółki zależnej PEJ informacji objętych jego zakresem.
+**Art. 53e.** Spółka PEJ opracowuje harmonogram skonsolidowany po otrzymaniu od podmiotów przygotowujących i realizujących inwestycje towarzyszące inwestycji w zakresie EJ1 lub spółki zależnej PEJ informacji objętych jego zakresem.
 
 **Art. 53f.**
 
@@ -999,7 +1038,7 @@ source: pdf
 
 **Art. 53h.**
 
-- **14)** 1. Na przygotowanie i realizację inwestycji w zakresie EJ1 lub inwestycji przygotowywanej i realizowanej przez spółkę PEJ, której został nadany status inwestycji towarzyszącej zgodnie z art. 52 ust. 1, oraz na bieżącą działalność spółki PEJ, w tym na działania mające na celu zarządzanie ryzykiem i ochronę wartości kapitałów tej spółki, spółce PEJ jest przekazywane przez Skarb Państwa wsparcie publiczne w postaci wkładu na pokrycie udziałów w podwyższonym kapitale zakładowym spółki PEJ.
+1. Na przygotowanie i realizację inwestycji w zakresie EJ1 lub inwestycji przygotowywanej i realizowanej przez spółkę PEJ, której został nadany status inwestycji towarzyszącej zgodnie z art. 52 ust. 1, oraz na bieżącą działalność spółki PEJ, w tym na działania mające na celu zarządzanie ryzykiem i ochronę wartości kapitałów tej spółki, spółce PEJ jest przekazywane przez Skarb Państwa wsparcie publiczne w postaci wkładu na pokrycie udziałów w podwyższonym kapitale zakładowym spółki PEJ.
 
 2. Pokrycia udziałów w podwyższonym kapitale zakładowym spółki PEJ, o którym mowa w ust. 1, dokonuje się przez wniesienie wkładu:
 
@@ -1010,7 +1049,7 @@ source: pdf
 
 **Art. 53i.**
 
-- **14)** 1. Przed podjęciem uchwały o podwyższeniu kapitału zakładowego spółki PEJ, o którym mowa w art. 53h ust. 1, Pełnomocnik, biorąc pod uwagę w szczególności zasady określone w decyzji Komisji Europejskiej o zgodności pomocy publicznej dotyczącej inwestycji w zakresie EJ1 z rynkiem wewnętrznym oraz potrzeby finansowe spółki PEJ, występuje do ministra właściwego do spraw finansów publicznych ze wskazaniem planowanej wysokości tego podwyższenia.
+1. Przed podjęciem uchwały o podwyższeniu kapitału zakładowego spółki PEJ, o którym mowa w art. 53h ust. 1, Pełnomocnik, biorąc pod uwagę w szczególności zasady określone w decyzji Komisji Europejskiej o zgodności pomocy publicznej dotyczącej inwestycji w zakresie EJ1 z rynkiem wewnętrznym oraz potrzeby finansowe spółki PEJ, występuje do ministra właściwego do spraw finansów publicznych ze wskazaniem planowanej wysokości tego podwyższenia.
 
 2. Minister właściwy do spraw finansów publicznych wybiera jeden sposób lub oba sposoby wniesienia wkładu, o których mowa w art. 53h ust. 2, na pokrycie udziałów w podwyższonym kapitale zakładowym spółki PEJ, o którym mowa w art. 53h ust. 1, i informuje ministra właściwego do spraw gospodarki surowcami energetycznymi oraz Pełnomocnika o tym wyborze.
 
@@ -1018,13 +1057,11 @@ source: pdf
 
 4. Minister właściwy do spraw finansów publicznych przekazuje spółce PEJ wkład, o którym mowa w art. 53h ust. 2 pkt 2, w terminie 90 dni od dnia otrzymania wystąpienia, o którym mowa w ust. 1, wskazując uprzednio Pełnomocnikowi planowany dzień przekazania tego wkładu.
 
-**Art. 53j.**
-
-- **14)** Suma wartości wkładu pieniężnego z budżetu państwa i wkładu niepieniężnego w postaci skarbowych papierów wartościowych, o których mowa w art. 53h ust. 2, przekazanych spółce PEJ w danym roku na pokrycie udziałów w podwyższonym kapitale zakładowym spółki PEJ, o którym mowa w art. 53h ust. 1, nie może być wyższa niż wartość maksymalnego limitu wydatków budżetu państwa na wniesienie wkładu pieniężnego określonego dla tego roku. Przy ocenianiu wartości przekazanego w danym roku spółce PEJ wkładu niepieniężnego w postaci skarbowych papierów wartościowych bierze się pod uwagę ich wartość nominalną.
+**Art. 53j.** Suma wartości wkładu pieniężnego z budżetu państwa i wkładu niepieniężnego w postaci skarbowych papierów wartościowych, o których mowa w art. 53h ust. 2, przekazanych spółce PEJ w danym roku na pokrycie udziałów w podwyższonym kapitale zakładowym spółki PEJ, o którym mowa w art. 53h ust. 1, nie może być wyższa niż wartość maksymalnego limitu wydatków budżetu państwa na wniesienie wkładu pieniężnego określonego dla tego roku. Przy ocenianiu wartości przekazanego w danym roku spółce PEJ wkładu niepieniężnego w postaci skarbowych papierów wartościowych bierze się pod uwagę ich wartość nominalną.
 
 **Art. 53k.**
 
-- **14)** 1. Minister właściwy do spraw budżetu określi w liście emisyjnym warunki emisji skarbowych papierów wartościowych, o których mowa w art. 53h ust. 2 pkt 2, oraz sposób realizacji świadczeń z nich wynikających.
+1. Minister właściwy do spraw budżetu określi w liście emisyjnym warunki emisji skarbowych papierów wartościowych, o których mowa w art. 53h ust. 2 pkt 2, oraz sposób realizacji świadczeń z nich wynikających.
 
 2. List emisyjny zawiera w szczególności:
 
@@ -1043,7 +1080,7 @@ source: pdf
 
 **Art. 53l.**
 
-- **14)** 1. Spółka PEJ może posiadać skarbowe papiery wartościowe, o których mowa w art. 53h ust. 2 pkt 2, do terminu ich wykupu lub rozporządzać nimi przed tym terminem.
+1. Spółka PEJ może posiadać skarbowe papiery wartościowe, o których mowa w art. 53h ust. 2 pkt 2, do terminu ich wykupu lub rozporządzać nimi przed tym terminem.
 
 2. Spółka PEJ nie może oferować skarbowych papierów wartościowych, o których mowa w art. 53h ust. 2 pkt 2, w dniach przetargów skarbowych papierów wartościowych, o których mowa w przepisach wydanych na podstawie art. 97 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych, a także w okresie dwóch dni roboczych poprzedzających te przetargi, których terminy są planowane dla danego roku w kalendarzu przetargów skarbowych papierów wartościowych oraz na bieżąco podawane w komunikatach ministra właściwego do spraw budżetu publikowanych na stronach internetowych urzędu obsługującego tego ministra.
 
@@ -1053,7 +1090,8 @@ source: pdf
 
 **Art. 53m.**
 
-- **14)** 1. Maksymalny limit wydatków budżetu państwa na wniesienie wkładu pieniężnego, o którym mowa w art. 53h ust. 2 pkt 1, wynosi w:
+1. Maksymalny limit wydatków budżetu państwa na wniesienie wkładu pieniężnego, o którym mowa w art. 53h ust. 2 pkt 1, wynosi w:
+
 - **1)** 2025 r. – 4 600 000 000 zł;
 - **2)** 2026 r. – 11 000 000 000 zł;
 - **3)** 2027 r. – 14 000 000 000 zł;
@@ -1069,7 +1107,7 @@ source: pdf
 
 **Art. 53n.**
 
-- **14)** 1. Spółka PEJ przedstawia Pełnomocnikowi w terminie do dnia 31 marca każdego roku sprawozdanie z wykorzystania w poprzednim roku wsparcia publicznego, o którym mowa w art. 53h ust. 1.
+1. Spółka PEJ przedstawia Pełnomocnikowi w terminie do dnia 31 marca każdego roku sprawozdanie z wykorzystania w poprzednim roku wsparcia publicznego, o którym mowa w art. 53h ust. 1.
 
 2. Pełnomocnik przedstawia Radzie Ministrów w terminie do dnia 31 maja każdego roku informację o wykorzystaniu w poprzednim roku przez spółkę PEJ wsparcia publicznego, o którym mowa w art. 53h ust. 1.
 

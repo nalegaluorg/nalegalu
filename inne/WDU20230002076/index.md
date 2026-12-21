@@ -8,7 +8,7 @@ pos: 2076
 act_type: Rozporządzenie
 status: obowiązujący
 domain: null
-source: "isap-pdf"
+source: pdf
 ---
 
 # DZIENNIK USTAW RZECZYPOSPOLITEJ  POLSKIEJ Warszawa, dnia 29 września 2023 r.
@@ -26,7 +26,8 @@ source: "isap-pdf"
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230002076) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/2076/text.pdf) |
 
 Poz. 2076 2076 ROZPORZĄDZENIE MINISTRA FINANSÓW1) z dnia 27 września 2023 r.
-w sprawie sprawozdania o źródłach pozyskania środków finansowych Na podstawie art. 38 ust. 2 ustawy z dnia 27 czerwca 1997 r. o partiach politycznych (Dz. U. z 2023 r. poz. 1215) zarządza się, co następuje: § 1. Rozporządzenie określa:
+w sprawie sprawozdania o źródłach pozyskania środków finansowych Na podstawie art. 38 ust. 2 ustawy z dnia 27 czerwca 1997 r. o partiach politycznych (Dz. U. z 2023 r. poz. 1215) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
 1) zakres danych zawartych w sprawozdaniu o źródłach pozyskania środków finansowych, w tym o kredytach bankowych i warunkach ich uzyskania oraz o wydatkach poniesionych ze środków Funduszu Wyborczego w poprzednim roku kalendarzowym, zwanym dalej „sprawozdaniem”;
 2) wzór sprawozdania, w tym również w wersji elektronicznej, i sposób prezentacji danych zawartych w sprawozdaniu;
 3) wykaz dokumentów, które należy dołączyć do sprawozdania;

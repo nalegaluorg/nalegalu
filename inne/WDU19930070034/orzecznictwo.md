@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 29 grudnia 1992 r. o radiofonii i telewizji.*
 
 Łącznie: **91** orzeczeń
-(pominięto 78 orzeczeń sądów rejonowych)
+(pominięto 79 orzeczeń sądów rejonowych)
 
 ## art. 1 (8)
 

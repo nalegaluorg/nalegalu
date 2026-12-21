@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-04-30 |
 | Data wydania | 2026-05-11 |
-| Ostatnia zmiana | 2026-06-03 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000620) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/620/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne
@@ -125,7 +125,7 @@ source: pdf
 - **33b)** łączna kwota ekspozycji na ryzyko – kwotę obliczoną zgodnie z art. 92 ust. 3 rozporządzenia nr 575/2013;
 - **33c)** metadane – metadane w rozumieniu art. 2 pkt 7 rozporządzenia 2023/2859;
 - **34)** obowiązkowy system gwarantowania depozytów – system gwarantowania środków pieniężnych funkcjonujący na podstawie ustawy;
-- **35)** oddział banku zagranicznego – oddział banku zagranicznego w rozumieniu art. 4 ust. 1 pkt 20 ustawy – Prawo bankowe;
+- **35)** oddział banku zagranicznego – oddział z państwa trzeciego, o którym mowa w art. 4 ust. 1 pkt 20a ustawy – Prawo bankowe;
 - **36)** oficjalnie uznany system gwarantowania depozytów – system gwarantowania środków pieniężnych, utworzony i urzędowo uznany w państwie członkowskim;
 - **36a)** organ centralny – podmiot, o którym mowa w art. 10 ust. 1 rozporządzenia nr 575/2013;
 - **37)** państwo członkowskie – państwo będące członkiem Unii Europejskiej lub Europejskiego Obszaru Gospodarczego;
@@ -254,13 +254,15 @@ source: pdf
 
 **Art. 3a.**
 
-1. Do Funduszu nie stosuje się przepisów art. 35, art. 42 ust. 2, art. 49, art. 92 i art. 93 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, 1844 i 1846 oraz z 2026 r. poz. 426). <1a. Do umów:
+1. Do Funduszu nie stosuje się przepisów art. 35, art. 42 ust. 2, art. 49, art. 92 i art. 93 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, 1844 i 1846 oraz z 2026 r. poz. 426).
 
-- **1)** mających na celu realizację przez Fundusz ustawowych zadań związanych z: o rekapitalizacji niektórych instytucji oraz o rządowych instrumentach stabilizacji finansowej (Dz. U. z 2024 r. poz. 505 oraz z 2026 r. poz. 176),
+1a. Do umów:
+
+- **1)** mających na celu realizację przez Fundusz ustawowych zadań związanych z:
     - **a)** procesem wypłat środków gwarantowanych,
     - **b)** planowaniem i prowadzeniem przymusowej restrukturyzacji lub restrukturyzacji i uporządkowanej likwidacji CCP,
     - **c)** umorzeniem lub konwersją instrumentów kapitałowych lub zobowiązań kwalifikowalnych,
-    - **d)** zastosowaniem rządowych instrumentów stabilizacji finansowej, o których mowa w rozdziale 3a ustawy z dnia 12 lutego 2010 r.
+    - **d)** zastosowaniem rządowych instrumentów stabilizacji finansowej, o których mowa w rozdziale 3a ustawy z dnia 12 lutego 2010 r. o rekapitalizacji niektórych instytucji oraz o rządowych instrumentach stabilizacji finansowej (Dz. U. z 2024 r. poz. 505 oraz z 2026 r. poz. 176),
 
 - **2)** zawieranych przez Fundusz na rynku finansowym w zakresie obrotu instrumentami finansowymi i lokowania środków w Narodowym Banku Polskim lub w bankach – nie stosuje się przepisów art. 34a i art. 34b ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych.
 
@@ -2075,7 +2077,7 @@ source: pdf
     - **a)** jego bezpośrednim podmiotem dominującym jest podmiot podlegający przymusowej restrukturyzacji, przy czym: – podmiot podlegający przymusowej restrukturyzacji jest unijną dominującą finansową spółką holdingową lub unijną dominującą finansową spółką holdingową o działalności mieszanej oraz – podmiot podlegający przymusowej restrukturyzacji nie jest bezpośrednim podmiotem dominującym wobec innego podmiotu zależnego, który jest objęty wymogiem, o którym mowa w art. 97 ust. 1, oraz – zarówno ten podmiot, jak i podmiot podlegający przymusowej restrukturyzacji mają siedzibę w Rzeczypospolitej Polskiej i są częścią tej samej grupy podlegającej przymusowej restrukturyzacji, oraz – dokonanie przez ten podmiot odliczeń na podstawie art. 72e ust. 5 rozporządzenia nr 575/2013 wywarłoby nieproporcjonalny wpływ na ten podmiot,
     - **b)** podlega, wyłącznie na zasadzie skonsolidowanej, dodatkowemu wymogowi w zakresie funduszy własnych, o którym mowa w art. 138 ust. 2 pkt 2 ustawy – Prawo bankowe – w przypadku banku, albo o którym mowa w art. 110y ust. 3 ustawy o obrocie instrumentami finansowymi – w przypadku domu maklerskiego, a ustalenie, na zasadzie skonsolidowanej, wymogu, o którym mowa w art. 97 ust. 1, nie doprowadzi do zawyżenia potrzeb, o których mowa w art. 97 ust. 2 pkt 2, w zakresie dokapitalizowania grupy, w której skład wchodzą podmioty objęte konsolidacją podmiotu, w szczególności w przypadku gdy w tej samej grupie przeważają podmioty podlegające likwidacji;
 
-- **2)** spełnienie wymogu, o którym mowa w art. 97 ust. 1, na zasadzie skonsolidowanej, nie narusza w istotny sposób: 2hb. Podmiot zależny, o którym mowa w ust. 2g i 2h, zobowiązany do spełniania wymogu, o którym mowa w art. 97 ust. 1, na zasadzie skonsolidowanej zgodnie z ust. 2ha, zalicza do kwoty funduszy własnych i zobowiązań kwalifikowalnych zobowiązania, o których mowa w ust. 2l pkt 1, które zostały wyemitowane przez podmiot zależny mający siedzibę w państwie członkowskim, objęty konsolidacją tego podmiotu zależnego, na rzecz:
+- **2)** spełnienie wymogu, o którym mowa w art. 97 ust. 1, na zasadzie skonsolidowanej, nie narusza w istotny sposób: 2hb. Podmiot zależny, o którym mowa w ust. 2g, 2h i 2i, zobowiązany do spełniania wymogu, o którym mowa w art. 97 ust. 1, na zasadzie skonsolidowanej, zalicza do kwoty funduszy własnych i zobowiązań kwalifikowalnych zobowiązania, o których mowa w ust. 2l pkt 1, które zostały wyemitowane przez podmiot zależny mający siedzibę w państwie członkowskim, objęty konsolidacją tego podmiotu zależnego, na rzecz:
     - **a)** wykonalności i wiarygodności strategii przymusowej restrukturyzacji grupy podlegającej przymusowej restrukturyzacji,
     - **b)** zdolności tego podmiotu do spełniania wymogów w zakresie funduszy własnych, o których mowa w art. 92–98 rozporządzenia nr 575/2013, po umorzeniu lub konwersji instrumentów kapitałowych lub zobowiązań kwalifikowalnych,
     - **c)** adekwatności wewnętrznego mechanizmu przeniesienia strat i dokapitalizowania, w tym umorzenia lub konwersji instrumentów kapitałowych lub zobowiązań kwalifikowalnych tego podmiotu lub innych podmiotów, które wchodzą w skład grupy podlegającej przymusowej restrukturyzacji.
@@ -2225,7 +2227,7 @@ source: pdf
 
 8. W przypadku gdy Fundusz podjął działanie w ramach przymusowej restrukturyzacji albo wydał decyzję w przedmiocie umorzenia lub konwersji instrumentów kapitałowych lub zobowiązań kwalifikowalnych, o której mowa w art. 70 ust. 1 pkt 1, informacje, o których mowa w ust. 6, są zamieszczane na stronie internetowej w dniu następującym po dniu, w którym upłynął termin spełnienia przez podmiot wymogów określonych w art. 97 i art. 98.
 
-9. Fundusz może wyznaczyć podmiotowi podlegającemu likwidacji, dla którego określił minimalny poziom funduszy własnych i zobowiązań kwalifikowalnych na podstawie art. 97 ust. 2db, termin przekazywania informacji, o których mowa w ust. 1, oraz termin zamieszczania na stronie internetowej informacji, o których mowa w ust. 6, inne niż terminy określone odpowiednio w ust. 4 i 6, a także może określić szczegółowy zakres informacji inny niż określony w ust. 1 i 6. Fundusz informuje ten podmiot o zakresie i terminach przekazywania lub zamieszczania informacji.
+9. Fundusz może wyznaczyć podmiotowi podlegającemu likwidacji, dla którego określił minimalny poziom funduszy własnych i zobowiązań kwalifikowalnych na podstawie art. 97 ust. 2db, termin przekazywania informacji, o których mowa w ust. 1, oraz termin zamieszczania na stronie internetowej informacji, o których mowa w ust. 6, inne niż terminy określone odpowiednio w ust. 4 i 6, a także może określić szczegółowy zakres informacji, który nie wykracza poza zakres niezbędny do monitorowania spełnienia przez ten podmiot wymogu, o którym mowa w art. 97 ust. 1, inny niż określony w ust. 1 i 6. Fundusz informuje ten podmiot o zakresie i terminach przekazywania lub zamieszczania informacji.
 
 10. Fundusz przekazuje Komisji Nadzoru Finansowego informacje, o których mowa w ust. 1 i 3. Szczegółowe zasady współpracy i wymiany informacji określi umowa zawarta pomiędzy Funduszem a Komisją Nadzoru Finansowego, o której mowa w art. 17 ustawy z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym (Dz. U. z 2025 r. poz. 640 i 1069 oraz z 2026 r. poz. 252).
 

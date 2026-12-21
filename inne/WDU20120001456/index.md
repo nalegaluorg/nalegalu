@@ -251,9 +251,7 @@ source: pdf
 
 - **1)** urzędach organów władzy państwowej, kontroli, ochrony prawa, sądach i trybunałach wymienionych w art. 139 ust. 2 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych, z wyłączeniem wynagrodzeń nauczycieli – w zakresie awansu zawodowego oraz skutków przechodzących podwyższenia wynagrodzeń z roku 2012 – zatrudnionych w placówkach prowadzonych przez te organy oraz wynagrodzeń sędziów, prokuratorów i referendarzy sądowych, z tym że:
     - **a)** w części 02 – Kancelaria Sejmu i części 03 – Kancelaria Senatu wielkość wynagrodzeń w roku 2013 ustala się w warunkach porównywalnych z roku 2012 po wyłączeniu wielkości wynagrodzeń wypłaconych w związku ze zmianą kadencji Sejmu i Senatu oraz z realizacją zadań wynikających z przygotowania, obsługi i sprawowania Prezydencji Rzeczypospolitej Polskiej w Radzie Unii Europejskiej,
-    - **b)** w części 05 – Naczelny Sąd Administracyjny i części 15 – Sądy powszechne wielkość wynagrodzeń w roku 2013 ustala się w warunkach porównywalnych z roku 2012, przy uwzględnieniu zmian określonych w art. 24 ust. 3 pkt 2 ustawy z dnia 22 grudnia 2011 r. o zmianie niektórych ustaw związanych z realizacją ustawy budżetowej (Dz. U. Nr 291, poz.
-
-- **1707)** ,
+    - **b)** w części 05 – Naczelny Sąd Administracyjny i części 15 – Sądy powszechne wielkość wynagrodzeń w roku 2013 ustala się w warunkach porównywalnych z roku 2012, przy uwzględnieniu zmian określonych w art. 24 ust. 3 pkt 2 ustawy z dnia 22 grudnia 2011 r. o zmianie niektórych ustaw związanych z realizacją ustawy budżetowej (Dz. U. Nr 291, poz. 1707),
     - **c)** w części 08 – Rzecznik Praw Obywatelskich wielkość wynagrodzeń w roku 2013 ustala się w warunkach porównywalnych z roku 2012, przy uwzględnieniu zmian określonych w art. 24 ust. 3 pkt 3 ustawy, o której mowa w lit. b;
 
 - **2)** agencjach wykonawczych;

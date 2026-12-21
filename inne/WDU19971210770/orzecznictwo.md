@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 20 sierpnia 1997 r. - Przepisy wprowadzające ustawę o Krajowym Rejestrze Sądowym.*
 
-Łącznie: **46** orzeczeń
+Łącznie: **47** orzeczeń
 (pominięto 32 orzeczeń sądów rejonowych)
 
 ## art. 1 (4)
@@ -37,7 +37,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 sierpnia 1997 r. - Przepisy wprowadza
 - 2004-12-08 | SN | [I CZ 147/04](https://www.saos.org.pl/judgments/162787) | Postanowienie
 - 2015-10-08 | SO | [VI Ga 161/15](https://www.saos.org.pl/judgments/187567) | Postanowienie
 
-## art. 9 (29)
+## art. 9 (30)
 
 - 2015-05-13 | TK | [Ts 133/14](https://www.saos.org.pl/judgments/206912) | Postanowienie ★
 - 2014-10-15 | SN | [III UK 10/14](https://www.saos.org.pl/judgments/167043) | Wyrok ★
@@ -47,6 +47,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 sierpnia 1997 r. - Przepisy wprowadza
 - 2012-11-23 | SN | [IV CSK 150/12](https://www.saos.org.pl/judgments/99736) | Postanowienie
 - 2012-10-04 | SN | [I CSK 100/12](https://www.saos.org.pl/judgments/99184) | Postanowienie
 - 2004-05-07 | SN | [III CK 249/03](https://www.saos.org.pl/judgments/82645) | Postanowienie
+- 2026-02-02 | SO | [I ACa 1194/25](https://www.saos.org.pl/judgments/547825) | Wyrok
 - 2023-08-23 | SO | [I ACa 339/23](https://www.saos.org.pl/judgments/494079) | Wyrok
 - 2023-02-27 | SO | [I ACa 866/22](https://www.saos.org.pl/judgments/516465) | Wyrok
 - 2021-11-24 | SO | [I ACa 524/21](https://www.saos.org.pl/judgments/461908) | Wyrok

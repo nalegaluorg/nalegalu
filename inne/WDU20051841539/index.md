@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2005-07-29 |
 | Data wydania | 2005-09-23 |
-| Ostatnia zmiana | 2026-06-03 |
+| Ostatnia zmiana | 2026-10-09 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20051841539) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2005/1539/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -171,7 +171,7 @@ source: pdf
 4. Sprawozdania zarządu można nie poddawać ocenie przez biegłego rewidenta w przypadku, gdy wierzytelność, która przysługuje subskrybentowi względem spółki, wynika z:
 
 - **1)** umowy, której przedmiotem są zbywalne papiery wartościowe lub instrumenty rynku pieniężnego, jeżeli ich wartość jest ustalana według średniej ceny ważonej, po której były przedmiotem obrotu na rynku regulowanym lub w alternatywnym systemie obrotu w okresie sześciu miesięcy poprzedzających dzień dokonania wpłaty na akcje przez potrącenie;
-- **2)** kredytu lub pożyczki udzielonych przez banki krajowe, banki zagraniczne, instytucje kredytowe lub ich oddziały w rozumieniu ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2024 r. poz. 1646, 1685 i 1863 oraz z 2025 r. poz. 146 i 222).
+- **2)** kredytu lub pożyczki udzielonych przez banki krajowe, instytucje kredytowe, oddziały instytucji kredytowych, banki zagraniczne lub oddziały z państwa trzeciego, w rozumieniu ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, z późn. zm.6 ).
 
 5. Obowiązku sporządzania pisemnego sprawozdania nie stosuje się:
 
@@ -901,7 +901,7 @@ source: pdf
 - **2)** ujawniania i przeciwdziałania manipulacji na rynku, o której mowa w art. 12 rozporządzenia 596/2014;
 - **3)** ujawniania i przeciwdziałania ujawnieniu lub wykorzystywaniu informacji poufnej;
 - **4)** nadzoru nad przebiegiem oferty publicznej lub dopuszczeniem i wprowadzeniem papierów wartościowych do obrotu na rynku regulowanym;
-- **5)** nadzoru nad sposobem wykonywania obowiązków, o których mowa w rozdziałach 4 i 4a;
+- **5)** nadzoru nad sposobem wykonywania obowiązków, o których mowa w rozdziałach 4 i 4a oraz art. 90ge i art. 90gi ust. 1;
 - **6)** nadzoru nad sposobem wykonywania obowiązków, o których mowa w art. 18 i art. 19 rozporządzenia 596/2014.
 - **7)** (uchylony) 1a. Przepis ust. 1 stosuje się do osób wchodzących w skład organów zarządzających lub nadzorczych emitenta papierów wartościowych, którego papiery wartościowe zostały dopuszczone do obrotu na zorganizowanej platformie obrotu, albo pozostających z nim w stosunku pracy lub będących odpowiednio likwidatorem, syndykiem ustanowionym w postępowaniu upadłościowym lub zarządcą ustanowionym w postępowaniu restrukturyzacyjnym takiego emitenta.
 
@@ -1762,6 +1762,80 @@ source: pdf
 
 **Art. 90ga.** Komisja może wydać zalecenia w stosunku do spółki w celu zaprzestania naruszania przez nią obowiązków określonych w niniejszym rozdziale.
 
+#### Rozdział 4aa Równowaga płci w organach spółki
+
+**Art. 90gb.**
+
+1. Przepisów niniejszego rozdziału nie stosuje się do spółek będących mikroprzedsiębiorcami ani małymi i średnimi przedsiębiorcami w rozumieniu art. 7 ust. 1 pkt 1–3 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507).
+
+2. Ilekroć w przepisach niniejszego rozdziału jest mowa o spółce, należy przez to rozumieć spółkę z siedzibą na terytorium Rzeczypospolitej Polskiej, której co najmniej jedna akcja jest dopuszczona do obrotu na rynku regulowanym w co najmniej jednym państwie członkowskim.
+
+3. Ilekroć w przepisach niniejszego rozdziału jest mowa o organach spółki, należy przez to rozumieć zarząd, radę nadzorczą lub radę administrującą spółki europejskiej, w której przyjęto system monistyczny.
+
+4. Ilekroć w przepisach niniejszego rozdziału jest mowa o płci niedostatecznie reprezentowanej w organach spółki, należy przez to rozumieć płeć, której przedstawiciele zajmują niewięcej niż 49 % łącznej liczby stanowisk w tych organach.
+
+**Art. 90gc.**
+
+1. Spółka jest obowiązana zapewnić równowagę płci w organach spółki.
+
+2. Obowiązek, o którym mowa w ust. 1, uważa się za spełniony, jeżeli:
+
+- **1)** łączna liczba stanowisk w organach spółki zajmowanych przez osoby należące do płci niedostatecznie reprezentowanej jest niemniejsza niż liczba najbardziej zbliżona do 33 % liczby wszystkich stanowisk w organach spółki oraz
+- **2)** osoby należące do płci niedostatecznie reprezentowanej zajmują stanowiska w każdym z organów spółki.
+
+**Art. 90gd.**
+
+1. Walne zgromadzenie spółki przyjmuje, w drodze uchwały, politykę równowagi płci.
+
+2. Polityka równowagi płci określa w szczególności:
+
+- **1)** zasady procesu doboru osoby na określone stanowisko w organie spółki mające na celu spełnienie wymogów określonych w art. 90gc ust. 2;
+- **2)** zasady wskazywania kandydata na stanowisko w organie spółki;
+- **3)** programy rozwoju kariery dla kobiet i mężczyzn;
+- **4)** strategię zarządzania zasobami ludzkimi.
+
+3. Przepisu ust. 1 nie stosuje się, jeżeli zasady dotyczące zapewnienia równowagi płci w organach spółki, o których mowa w art. 90gc ust. 2, zostały uwzględnione w innych regulacjach przyjętych przez spółkę.
+
+4. Spółka udostępnia na swojej stronie internetowej politykę równowagi płci albo regulacje, o których mowa w ust. 3, oraz informację o obowiązujących w tym zakresie regulacjach prawnych i sankcjach, o których mowa w art. 96e ust. 2.
+
+**Art. 90ge.**
+
+1. Na każdym etapie procesu doboru osoby na określone stanowisko w organie spółki stosuje się w sposób niedyskryminacyjny neutralnie sformułowane, jasne i jednoznaczne kryteria doboru, uwzględniające kwalifikacje kandydatów oraz potrzebę zapewnienia równowagi płci. Kryteria doboru określa się przed rozpoczęciem procesu.
+
+2. Kandydatów na stanowiska w organach spółki wybiera się na podstawie oceny porównawczej kwalifikacji każdego z nich.
+
+3. W przypadkach, w których w procesie doboru osoby na określone stanowisko w organie spółki dokonuje się wyboru między kandydatami posiadającymi kwalifikacje równorzędne, pierwszeństwo przyznaje się kandydatowi należącemu do płci niedostatecznie reprezentowanej, chyba że, w wyjątkowych przypadkach, za wyborem kandydata należącego do płci przeciwnej przemawiają inne istotne zasady dotyczące różnorodności określone w przepisach prawa, oparte na obiektywnych kryteriach niemających charakteru dyskryminacyjnego, uwzględniających szczególną sytuację kandydata.
+
+4. Na żądanie kandydata na stanowisko w organie spółki spółka informuje go na piśmie lub w formie dokumentu elektronicznego o kryteriach doboru kandydatów zastosowanych w procesie doboru osoby na określone stanowisko, ocenie porównawczej i jej uzasadnieniu, a w przypadku odstąpienia od wyboru kandydata należącego do płci niedostatecznie reprezentowanej, o powodach tego odstąpienia oraz kwalifikacjach kandydata wybranego na to stanowisko.
+
+**Art. 90gf.** Kandydat, wobec którego spółka w procesie doboru na określone stanowisko w organie spółki naruszyła wymogi, o których mowa w art. 90ge ust. 1–3, ma prawo do zadośćuczynienia w wysokości nieniższej niż minimalne wynagrodzenie za pracę, ustalane na podstawie ustawy z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę (Dz. U. z 2024 r. poz. 1773) na dzień zakończenia tego procesu, lub prawo do odszkodowania.
+
+**Art. 90gg.**
+
+1. Do postępowania w sprawach, o których mowa w art. 90gf, stosuje się przepisy ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2026 r. poz. 468, 473, 830 i 1003). Przepisów tej ustawy o postępowaniu w sprawach gospodarczych oraz o postępowaniu w sprawach z zakresu prawa pracy nie stosuje się.
+
+2. W przypadku gdy kandydat na stanowisko w organie spółki należący do płci niedostatecznie reprezentowanej twierdzi, że spółka w procesie doboru osoby na to stanowisko naruszyła wymogi, o których mowa w art. 90ge ust. 1–3, i wykaże okoliczności faktyczne, na podstawie których można przyjąć, że kandydat ten posiada kwalifikacje co najmniej równorzędne z kwalifikacjami kandydata należącego do płci przeciwnej, wybranego w procesie doboru na to stanowisko, spółka jest obowiązana wykazać, że nie dopuściła się tego naruszenia.
+
+**Art. 90gh.** Przepisów art. 90ge–90gg nie stosuje się, jeżeli spółka zapewniła właściwą reprezentację płci w swoich organach, zgodnie z art. 90gc ust. 2.
+
+**Art. 90gi.**
+
+1. Zarząd spółki albo rada administrująca corocznie sporządza sprawozdanie dotyczące udziału przedstawicieli poszczególnych płci w organach spółki oraz środków podjętych w celu zapewnienia równowagi płci w tych organach. Sprawozdanie to może stanowić wyodrębnioną część sprawozdania z działalności, o którym mowa w art. 49 ust. 1 ustawy z dnia 29 września 1994 r. o rachunkowości.
+
+2. Sprawozdanie, o którym mowa w ust. 1, zawiera:
+
+- **1)** wskazanie liczby osób zajmujących stanowiska w organach spółki w okresie sprawozdawczym, ze wskazaniem ich płci oraz rodzaju zajmowanego stanowiska;
+- **2)** informację o środkach podjętych w celu zapewnienia, aby osoby należące do płci niedostatecznie reprezentowanej zajmowały stanowiska w organach spółki w liczbie, o której mowa w art. 90gc ust. 2 pkt 1;
+- **3)** w przypadku nieosiągnięcia przez spółkę celu, o którym mowa w art. 90gc ust. 2 – wskazanie przyczyn jego nieosiągnięcia oraz wyczerpujący opis środków, które spółka podjęła oraz zamierza podjąć, aby osiągnąć ten cel.
+
+3. Wykonanie obowiązku, o którym mowa w ust. 1, może być powierzone radzie nadzorczej.
+
+4. Niezwłocznie po wykonaniu obowiązku, o którym mowa w ust. 1, spółka udostępnia sprawozdanie, o którym mowa w ust. 1, na swojej stronie internetowej.
+
+5. Spółka przekazuje sprawozdanie, o którym mowa w ust. 1, za rok poprzedni podmiotowi zaliczanemu do administracji rządowej, któremu na podstawie ustawy z dnia 3 grudnia 2010 r. o wdrożeniu niektórych przepisów Unii Europejskiej w zakresie równego traktowania (Dz. U. z 2025 r. poz. 1452 oraz z 2026 r. poz. 160 i 1034) powierzono wykonywanie zadań dotyczących realizacji zasady równego traktowania, w terminie do dnia 30 czerwca każdego roku, a w przypadku gdy sprawozdanie to stanowi wyodrębnioną część sprawozdania z działalności, o którym mowa w art. 49 ust. 1 ustawy z dnia 29 września 1994 r. o rachunkowości – w terminie 6 miesięcy od dnia zakończenia roku obrotowego, którego dotyczy.
+
+**Art. 90gj.** W przypadku niewykonania lub nienależytego wykonania przez spółkę obowiązków, o których mowa w art. 90ge i art. 90gi ust. 1, Komisja może wydać zalecenia w stosunku do spółki w celu zaprzestania naruszania przez nią tych obowiązków.
+
 #### Rozdział 4b Transakcje z podmiotami powiązanymi
 
 **Art. 90h.**
@@ -1874,7 +1948,8 @@ source: pdf
 
 - **1)** europejskim pojedynczym punkcie dostępu – należy przez to rozumieć europejski pojedynczy punkt dostępu, o którym mowa w art. 1 ust. 1 rozporządzenia 2023/2859;
 - **2)** formacie nadającym się do odczytu maszynowego – należy przez to rozumieć format przeznaczony do odczytu maszynowego w rozumieniu art. 2 pkt 7 ustawy z dnia 11 sierpnia 2021 r. o otwartych danych i ponownym wykorzystywaniu informacji sektora publicznego (Dz. U. z 2023 r. poz. 1524);
-- **3)** formacie umożliwiającym ekstrakcję danych – należy przez to rozumieć format otwarty w rozumieniu art. 2 pkt 6 ustawy z dnia 11 sierpnia 2021 r. o otwartych danych i ponownym wykorzystywaniu informacji sektora publicznego, który jest powszechnie stosowany lub wymagany prawem, umożliwia ekstrakcję danych przez maszynę i jest czytelny dla człowieka; 4) metadanych – należy przez to rozumieć metadane w rozumieniu art. 2 pkt 7 rozporządzenia 2023/2859.
+- **3)** formacie umożliwiającym ekstrakcję danych – należy przez to rozumieć format otwarty w rozumieniu art. 2 pkt 6 ustawy z dnia 11 sierpnia 2021 r. o otwartych danych i ponownym wykorzystywaniu informacji sektora publicznego, który jest powszechnie stosowany lub wymagany prawem, umożliwia ekstrakcję danych przez maszynę i jest czytelny dla człowieka;
+- **4)** metadanych – należy przez to rozumieć metadane w rozumieniu art. 2 pkt 7 rozporządzenia 2023/2859.
 
 **Art. 92b.**
 
@@ -1924,7 +1999,8 @@ source: pdf
 
 - **1)** firmą spółki publicznej, której dotyczy decyzja w sprawie wniosku, o którym mowa w art. 79 ust. 4a;
 - **2)** identyfikatorem podmiotu prawnego spółki publicznej, której dotyczy decyzja w sprawie wniosku, o którym mowa w art. 79 ust. 4a, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859, o ile jest on znany Komisji;
-- **3)** rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859; 4) wskazaniem, czy decyzja w sprawie wniosku, o którym mowa w art. 79 ust. 4a, zawiera dane osobowe.
+- **3)** rodzajem informacji, określonym zgodnie z wykonawczymi standardami technicznymi wydanymi na podstawie art. 7 ust. 4 rozporządzenia 2023/2859;
+- **4)** wskazaniem, czy decyzja w sprawie wniosku, o którym mowa w art. 79 ust. 4a, zawiera dane osobowe.
 
 **Art. 92e.**
 
@@ -1957,11 +2033,13 @@ source: pdf
 
 #### Rozdział 6 Opłaty
 
-**Art. 93.** Udzielenie zezwolenia lub zgody przewidzianych w ustawie, a także uzyskanie przez dany podmiot statusu agencji informacyjnej w związku z wydaniem decyzji, o której mowa w art. 58 ust. 1, podlegają opłacie w wysokości nie większej niż równowartość w złotych 4500 euro.
+**Art. 93.** Wniosek o udzielenie zezwolenia lub zgody przewidzianych w ustawie, a także wniosek o wydanie decyzji, o której mowa w art. 58 ust. 1, podlegają opłacie w wysokości niewiększej niż równowartość w złotych 4500 euro.
 
-**Art. 93a.** Zatwierdzenie prospektu podlega opłacie w wysokości równowartości w złotych 6000 euro.
+**Art. 93a.** Wniosek o zatwierdzenie prospektu podlega opłacie w wysokości równowartości w złotych 6000 euro.
 
-**Art. 93b.** Zatwierdzenie memorandum informacyjnego podlega opłacie w wysokości równowartości w złotych 3000 euro.
+**Art. 93b.** Wniosek o zatwierdzenie memorandum informacyjnego podlega opłacie w wysokości równowartości w złotych 3000 euro.
+
+**Art. 93c.** Do wniosków, o których mowa w art. 93–93b, dołącza się dokument potwierdzający wniesienie opłaty.
 
 **Art. 94.** (uchylony)
 
@@ -2166,7 +2244,11 @@ source: pdf
 
 7. Komisja informuje Europejski Urząd Nadzoru Giełd i Papierów Wartościowych o nieprzekazaniu do publicznej wiadomości informacji zgodnie z ust. 4. Komisja informuje Europejski Urząd Nadzoru Giełd i Papierów Wartościowych również o złożeniu przez stronę wniosku o ponowne rozpatrzenie sprawy oraz o treści rozstrzygnięcia ostatecznej decyzji.
 
-**Art. 96e.** W przypadku niewykonania lub nienależytego wykonania przez spółkę, o której mowa w art. 90c ust. 1, obowiązków, o których mowa w rozdziale 4a, Komisja może nałożyć karę pieniężną do wysokości 1 000 000 zł.
+**Art. 96e.**
+
+1. W przypadku niewykonania lub nienależytego wykonania przez spółkę, o której mowa w art. 90c ust. 1, obowiązków, o których mowa w rozdziale 4a, Komisja może nałożyć karę pieniężną do wysokości 1 000 000 zł.
+
+2. W przypadku niewykonania lub nienależytego wykonania przez spółkę, o której mowa w art. 90gb ust. 2, obowiązków, o których mowa w art. 90ge i art. 90gi ust. 1, Komisja może nałożyć karę pieniężną do wysokości 500 000 zł.
 
 **Art. 97.**
 

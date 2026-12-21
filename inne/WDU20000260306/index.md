@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2000-03-03 |
 | Data wydania | 2000-04-10 |
-| Ostatnia zmiana | 2025-11-27 |
+| Ostatnia zmiana | 2026-11-19 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20000260306) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2000/306/text.pdf) |
 
 **Art. 1.** Ustawa ma zastosowanie do:

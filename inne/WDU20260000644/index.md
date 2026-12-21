@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-04-17 |
 | Data wydania | 2026-05-14 |
-| Ostatnia zmiana | 2026-05-19 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000644) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/644/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2026 r. poz. 522 i 640) wprowadza się następujące zmiany:

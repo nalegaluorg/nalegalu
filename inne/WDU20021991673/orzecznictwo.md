@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu społecznym z tytułu wypadków przy pracy i chorób zawodowych.*
 
-Łącznie: **1825** orzeczeń
-(pominięto 2470 orzeczeń sądów rejonowych)
+Łącznie: **1852** orzeczeń
+(pominięto 2502 orzeczeń sądów rejonowych)
 
 ## art. 1 (2)
 
@@ -47,7 +47,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 - 2016-03-17 | SO | [VIII U 1982/15](https://www.saos.org.pl/judgments/214557) | Uzasadnienie
 - 2015-11-05 | SO | [VII Pa 125/15](https://www.saos.org.pl/judgments/188192) | Uzasadnienie
 
-## art. 3 (469)
+## art. 3 (474)
 
 - 2009-04-07 | SN | [I UZP 2/09](https://www.saos.org.pl/judgments/90006) | Uchwała ★
 - 2006-03-29 | SN | [II PZP 14/05](https://www.saos.org.pl/judgments/84208) | Uchwała ★
@@ -180,6 +180,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 - 2012-10-11 | SO | [III APa 25/12](https://www.saos.org.pl/judgments/155) | Wyrok
 - 2012-06-19 | SO | [III AUa 1635/11](https://www.saos.org.pl/judgments/533698) | Wyrok
 - 2015-12-10 | SO | [III AUa 264/15](https://www.saos.org.pl/judgments/197960) | Postanowienie
+- 2024-06-10 | SO | [III AUa 142/24](https://www.saos.org.pl/judgments/551136) | Uzasadnienie
 - 2026-01-29 | SO | [IV U 167/25](https://www.saos.org.pl/judgments/540960) | Wyrok
 - 2025-11-17 | SO | [VI U 135/24](https://www.saos.org.pl/judgments/540876) | Wyrok
 - 2025-11-03 | SO | [VI U 155/25](https://www.saos.org.pl/judgments/540905) | Wyrok
@@ -381,7 +382,11 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 - 2013-01-11 | SO | [IV Ua 35/12](https://www.saos.org.pl/judgments/4778) | Wyrok
 - 2018-09-14 | SO | [VII P 59/18](https://www.saos.org.pl/judgments/404063) | Postanowienie
 - 2016-03-30 | SO | [V Pz 8/16](https://www.saos.org.pl/judgments/216990) | Postanowienie
+- 2026-07-03 | SO | [VIII P 11/21](https://www.saos.org.pl/judgments/551266) | Uzasadnienie
+- 2026-04-01 | SO | [VIII U 657/24](https://www.saos.org.pl/judgments/549453) | Uzasadnienie
 - 2026-03-04 | SO | [VIII Pa 215/25](https://www.saos.org.pl/judgments/542485) | Uzasadnienie
+- 2026-01-23 | SO | [V U 623/24](https://www.saos.org.pl/judgments/549839) | Zarządzenie
+- 2026-01-12 | SO | [VIII P 28/23](https://www.saos.org.pl/judgments/548534) | Uzasadnienie
 - 2025-07-21 | SO | [VIII U 809/24](https://www.saos.org.pl/judgments/535235) | Uzasadnienie
 - 2025-05-26 | SO | [VIII Pa 57/25](https://www.saos.org.pl/judgments/529544) | Uzasadnienie
 - 2025-05-22 | SO | [VIII P 1/19](https://www.saos.org.pl/judgments/534047) | Uzasadnienie
@@ -560,7 +565,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 - 2014-03-19 | SO | [I Ca 30/14](https://www.saos.org.pl/judgments/144822) | Wyrok
 - 2014-05-07 | SO | [VII Ua 42/14](https://www.saos.org.pl/judgments/45134) | Uzasadnienie
 
-## art. 6 (594)
+## art. 6 (604)
 
 - 2003-01-29 | TK | [P 18/02](https://www.saos.org.pl/judgments/106365) | Postanowienie ★
 - 2014-04-17 | SN | [I UK 372/13](https://www.saos.org.pl/judgments/104945) | Wyrok ★
@@ -584,6 +589,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 - 2007-02-08 | SN | [II UK 129/06](https://www.saos.org.pl/judgments/85165) | Postanowienie
 - 2005-06-10 | SN | [II UZ 38/05](https://www.saos.org.pl/judgments/83463) | Postanowienie
 - 2025-10-06 | SO | [III AUa 776/25](https://www.saos.org.pl/judgments/543717) | Wyrok
+- 2025-09-04 | SO | [III AUa 419/24](https://www.saos.org.pl/judgments/551495) | Wyrok
 - 2025-06-25 | SO | [III APa 24/24](https://www.saos.org.pl/judgments/540933) | Wyrok
 - 2024-06-28 | SO | [III AUa 350/23](https://www.saos.org.pl/judgments/520845) | Wyrok
 - 2024-05-27 | SO | [III AUa 78/23](https://www.saos.org.pl/judgments/505166) | Wyrok
@@ -856,6 +862,10 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 - 2015-12-10 | SO | [III AUa 264/15](https://www.saos.org.pl/judgments/197960) | Postanowienie
 - 2013-11-06 | SO | [III AUz 152/13](https://www.saos.org.pl/judgments/43788) | Postanowienie
 - 2012-11-27 | SO | [III AUa 815/12](https://www.saos.org.pl/judgments/3111) | Postanowienie
+- 2025-04-28 | SO | [III AUa 325/25](https://www.saos.org.pl/judgments/555650) | Uzasadnienie
+- 2024-07-05 | SO | [III AUa 125/24](https://www.saos.org.pl/judgments/553667) | Uzasadnienie
+- 2024-05-16 | SO | [III AUa 9/24](https://www.saos.org.pl/judgments/557003) | Uzasadnienie
+- 2024-04-05 | SO | [III AUa 6/24](https://www.saos.org.pl/judgments/557001) | Uzasadnienie
 - 2022-04-07 | SO | [III AUa 1522/21](https://www.saos.org.pl/judgments/463667) | Uzasadnienie
 - 2022-01-20 | SO | [III AUa 472/21](https://www.saos.org.pl/judgments/486676) | Uzasadnienie
 - 2022-01-13 | SO | [III AUa 2165/19](https://www.saos.org.pl/judgments/461998) | Uzasadnienie
@@ -866,6 +876,9 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 - 2021-05-20 | SO | [III AUa 447/21](https://www.saos.org.pl/judgments/486672) | Uzasadnienie
 - 2020-09-04 | SO | [III AUa 1662/19](https://www.saos.org.pl/judgments/464768) | Uzasadnienie
 - 2016-11-23 | SO | [III AUa 486/16](https://www.saos.org.pl/judgments/257410) | Uzasadnienie
+- 2026-11-06 | SO | [VII U 857/21](https://www.saos.org.pl/judgments/556035) | Wyrok
+- 2026-11-05 | SO | [VII Ua 8/26](https://www.saos.org.pl/judgments/556881) | Wyrok
+- 2026-06-25 | SO | [VI U 347/25](https://www.saos.org.pl/judgments/552274) | Wyrok
 - 2026-04-29 | SO | [VII U 1621/24](https://www.saos.org.pl/judgments/547120) | Wyrok
 - 2025-12-19 | SO | [VII U 1027/24](https://www.saos.org.pl/judgments/540978) | Wyrok
 - 2025-12-02 | SO | [VII U 475/21](https://www.saos.org.pl/judgments/540818) | Wyrok
@@ -1041,6 +1054,8 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 - 2022-03-30 | SO | [IV Uz 1/22](https://www.saos.org.pl/judgments/464171) | Postanowienie
 - 2017-07-12 | SO | [IV Pz 19/17](https://www.saos.org.pl/judgments/306051) | Postanowienie
 - 2013-11-26 | SO | [VIII Uz 6/13](https://www.saos.org.pl/judgments/27373) | Postanowienie
+- 2026-04-01 | SO | [VIII U 657/24](https://www.saos.org.pl/judgments/549453) | Uzasadnienie
+- 2026-03-30 | SO | [VIII Ua 79/25](https://www.saos.org.pl/judgments/548680) | Uzasadnienie
 - 2025-09-10 | SO | [VIII Ua 50/24](https://www.saos.org.pl/judgments/533835) | Uzasadnienie
 - 2025-07-21 | SO | [VIII U 809/24](https://www.saos.org.pl/judgments/535235) | Uzasadnienie
 - 2025-07-16 | SO | [VIII U 2367/20](https://www.saos.org.pl/judgments/535205) | Uzasadnienie
@@ -1245,7 +1260,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 - 2014-12-05 | SO | [IV U 153/14](https://www.saos.org.pl/judgments/75482) | Uzasadnienie
 - 2014-05-07 | SO | [VII Ua 42/14](https://www.saos.org.pl/judgments/45134) | Uzasadnienie
 
-## art. 11 (194)
+## art. 11 (199)
 
 - 2009-04-07 | SN | [I UZP 2/09](https://www.saos.org.pl/judgments/90006) | Uchwała ★
 - 2013-09-12 | SN | [IV CSK 91/13](https://www.saos.org.pl/judgments/102849) | Wyrok ★
@@ -1255,6 +1270,8 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 - 2005-08-03 | SN | [I UK 373/04](https://www.saos.org.pl/judgments/83646) | Wyrok ★
 - 2005-03-17 | SN | [III PK 101/04](https://www.saos.org.pl/judgments/83297) | Wyrok ★
 - 2025-06-02 | SO | [I ACa 587/23](https://www.saos.org.pl/judgments/541177) | Wyrok
+- 2024-09-19 | SO | [I ACa 3763/23](https://www.saos.org.pl/judgments/554556) | Wyrok
+- 2024-06-06 | SO | [I ACa 2365/23](https://www.saos.org.pl/judgments/547848) | Wyrok
 - 2019-02-15 | SO | [I ACa 331/18](https://www.saos.org.pl/judgments/396452) | Wyrok
 - 2018-12-14 | SO | [I ACa 203/18](https://www.saos.org.pl/judgments/374407) | Wyrok
 - 2018-06-22 | SO | [V ACa 350/17](https://www.saos.org.pl/judgments/348904) | Wyrok
@@ -1268,6 +1285,8 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 - 2013-02-06 | SO | [III AUa 1012/12](https://www.saos.org.pl/judgments/382553) | Wyrok
 - 2012-10-19 | SO | [I ACa 836/12](https://www.saos.org.pl/judgments/2439) | Wyrok
 - 2015-12-10 | SO | [III AUa 264/15](https://www.saos.org.pl/judgments/197960) | Postanowienie
+- 2026-11-05 | SO | [VII Ua 8/26](https://www.saos.org.pl/judgments/556881) | Wyrok
+- 2026-08-31 | SO | [VI U 572/25](https://www.saos.org.pl/judgments/554644) | Wyrok
 - 2026-01-29 | SO | [IV U 167/25](https://www.saos.org.pl/judgments/540960) | Wyrok
 - 2025-09-10 | SO | [VI U 519/24](https://www.saos.org.pl/judgments/538115) | Wyrok
 - 2025-02-24 | SO | [VII Ua 35/23](https://www.saos.org.pl/judgments/523962) | Wyrok
@@ -1365,6 +1384,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 - 2014-03-19 | SO | [I Ca 30/14](https://www.saos.org.pl/judgments/144822) | Wyrok
 - 2013-08-13 | SO | [IV Ua 11/13](https://www.saos.org.pl/judgments/21155) | Wyrok
 - 2013-01-11 | SO | [IV Ua 35/12](https://www.saos.org.pl/judgments/4778) | Wyrok
+- 2026-05-21 | SO | [VIII Pa 11/26](https://www.saos.org.pl/judgments/548537) | Uzasadnienie
 - 2025-05-12 | SO | [VIII Ua 7/25](https://www.saos.org.pl/judgments/530356) | Uzasadnienie
 - 2024-08-19 | SO | [VIII Ua 42/24](https://www.saos.org.pl/judgments/514291) | Uzasadnienie
 - 2024-06-11 | SO | [VIII Ua 13/24](https://www.saos.org.pl/judgments/514263) | Uzasadnienie
@@ -1446,7 +1466,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 
 - 2015-07-07 | SO | [VII Ua 58/15](https://www.saos.org.pl/judgments/169667) | Uzasadnienie
 
-## art. 12 (54)
+## art. 12 (55)
 
 - 2011-10-11 | SN | [II UK 56/11](https://www.saos.org.pl/judgments/95975) | Wyrok ★
 - 2010-03-11 | SN | [I UK 291/09](https://www.saos.org.pl/judgments/165250) | Wyrok ★
@@ -1463,6 +1483,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 - 2013-04-25 | SO | [III AUa 940/12](https://www.saos.org.pl/judgments/18537) | Wyrok
 - 2013-02-06 | SO | [III AUa 1012/12](https://www.saos.org.pl/judgments/382553) | Wyrok
 - 2012-09-27 | SO | [III APa 6/12](https://www.saos.org.pl/judgments/23301) | Wyrok
+- 2026-11-05 | SO | [VII Ua 8/26](https://www.saos.org.pl/judgments/556881) | Wyrok
 - 2024-09-10 | SO | [VI U 195/24](https://www.saos.org.pl/judgments/516778) | Wyrok
 - 2024-01-08 | SO | [VII Ua 77/23](https://www.saos.org.pl/judgments/512313) | Wyrok
 - 2023-12-29 | SO | [I C 201/21](https://www.saos.org.pl/judgments/524930) | Wyrok
@@ -1503,7 +1524,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 - 2014-04-22 | SO | [VII Ua 31/14](https://www.saos.org.pl/judgments/44106) | Uzasadnienie
 - 2014-04-08 | SO | [VII Ua 11/14](https://www.saos.org.pl/judgments/41604) | Uzasadnienie
 
-## art. 13 (37)
+## art. 13 (38)
 
 - 2008-10-28 | SN | [I UK 84/08](https://www.saos.org.pl/judgments/88995) | Wyrok ★
 - 2008-02-26 | SN | [II UK 162/07](https://www.saos.org.pl/judgments/87447) | Wyrok ★
@@ -1532,6 +1553,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 - 2017-11-07 | SO | [IV U 116/16](https://www.saos.org.pl/judgments/314745) | Wyrok
 - 2015-09-23 | SO | [IV U 394/15](https://www.saos.org.pl/judgments/199544) | Wyrok
 - 2013-04-11 | SO | [V Ua 10/13](https://www.saos.org.pl/judgments/10617) | Wyrok
+- 2026-01-23 | SO | [V U 623/24](https://www.saos.org.pl/judgments/549839) | Zarządzenie
 - 2023-11-06 | SO | [VIII Ua 79/23](https://www.saos.org.pl/judgments/514326) | Uzasadnienie
 - 2021-02-23 | SO | [VIII Ua 120/20](https://www.saos.org.pl/judgments/434148) | Uzasadnienie
 - 2020-03-04 | SO | [IV Ua 46/19](https://www.saos.org.pl/judgments/418493) | Uzasadnienie
@@ -1543,10 +1565,11 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 - 2016-10-25 | SO | [VIII Ua 62/16](https://www.saos.org.pl/judgments/254568) | Uzasadnienie
 - 2014-11-06 | SO | [VII Ua 116/14](https://www.saos.org.pl/judgments/68856) | Uzasadnienie
 
-## art. 14 (19)
+## art. 14 (20)
 
 - 2009-01-06 | SN | [II PK 117/08](https://www.saos.org.pl/judgments/89420) | Wyrok ★
 - 2012-10-29 | SO | [I ACa 450/12](https://www.saos.org.pl/judgments/4185) | Wyrok
+- 2026-11-05 | SO | [VII Ua 8/26](https://www.saos.org.pl/judgments/556881) | Wyrok
 - 2024-09-10 | SO | [VI U 195/24](https://www.saos.org.pl/judgments/516778) | Wyrok
 - 2022-08-12 | SO | [VI P 238/18](https://www.saos.org.pl/judgments/475869) | Wyrok
 - 2017-05-30 | SO | [VI U 8/15](https://www.saos.org.pl/judgments/327630) | Wyrok
@@ -1565,7 +1588,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 - 2014-07-25 | SO | [VII Ua 83/14](https://www.saos.org.pl/judgments/55119) | Uzasadnienie
 - 2014-04-22 | SO | [VII Ua 31/14](https://www.saos.org.pl/judgments/44106) | Uzasadnienie
 
-## art. 15 (16)
+## art. 15 (17)
 
 - 2009-04-07 | SN | [I UZP 2/09](https://www.saos.org.pl/judgments/90006) | Uchwała ★
 - 2007-09-14 | SN | [III UK 37/07](https://www.saos.org.pl/judgments/86560) | Wyrok ★
@@ -1573,6 +1596,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 - 2016-01-15 | SO | [III AUa 392/15](https://www.saos.org.pl/judgments/210975) | Wyrok
 - 2015-03-27 | SO | [III APa 53/14](https://www.saos.org.pl/judgments/151482) | Wyrok
 - 2013-06-26 | SO | [III AUa 208/13](https://www.saos.org.pl/judgments/14828) | Wyrok
+- 2026-11-05 | SO | [VII Ua 8/26](https://www.saos.org.pl/judgments/556881) | Wyrok
 - 2024-09-10 | SO | [VI U 195/24](https://www.saos.org.pl/judgments/516778) | Wyrok
 - 2020-11-02 | SO | [VII Ua 56/20](https://www.saos.org.pl/judgments/451649) | Wyrok
 - 2015-10-08 | SO | [IV U 317/15](https://www.saos.org.pl/judgments/212954) | Wyrok
@@ -1584,7 +1608,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 - 2016-03-22 | SO | [VII Ua 155/14](https://www.saos.org.pl/judgments/219445) | Uzasadnienie
 - 2016-02-29 | SO | [VII Ua 3/16](https://www.saos.org.pl/judgments/211170) | Uzasadnienie
 
-## art. 16 (51)
+## art. 16 (52)
 
 - 2007-04-12 | SN | [I UK 286/06](https://www.saos.org.pl/judgments/85643) | Wyrok ★
 - 2025-06-25 | SO | [III APa 24/24](https://www.saos.org.pl/judgments/540933) | Wyrok
@@ -1616,6 +1640,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 - 2013-02-28 | SO | [III AUa 806/12](https://www.saos.org.pl/judgments/20549) | Wyrok
 - 2013-01-31 | SO | [III AUa 695/12](https://www.saos.org.pl/judgments/13193) | Wyrok
 - 2012-12-20 | SO | [III AUa 847/12](https://www.saos.org.pl/judgments/5584) | Wyrok
+- 2024-07-05 | SO | [III AUa 125/24](https://www.saos.org.pl/judgments/553667) | Uzasadnienie
 - 2019-07-11 | SO | [VI U 213/17](https://www.saos.org.pl/judgments/399938) | Wyrok
 - 2016-01-07 | SO | [IV U 377/15](https://www.saos.org.pl/judgments/314753) | Wyrok
 - 2015-12-29 | SO | [IV U 498/15](https://www.saos.org.pl/judgments/274566) | Wyrok
@@ -1638,7 +1663,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 - 2016-05-25 | SO | [VIII U 1170/14](https://www.saos.org.pl/judgments/226116) | Zarządzenie
 - 2015-01-07 | SO | [VII Ua 76/14](https://www.saos.org.pl/judgments/126834) | Uzasadnienie
 
-## art. 17 (235)
+## art. 17 (237)
 
 - 2006-06-12 | TK | [K 38/05](https://www.saos.org.pl/judgments/107606) | Wyrok ★
 - 2005-05-12 | SN | [I UZP 1/05](https://www.saos.org.pl/judgments/83399) | Uchwała ★
@@ -1817,6 +1842,8 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 - 2017-11-15 | SO | [III AUa 1629/16](https://www.saos.org.pl/judgments/317497) | Postanowienie
 - 2015-12-10 | SO | [III AUa 264/15](https://www.saos.org.pl/judgments/197960) | Postanowienie
 - 2013-10-17 | SO | [III AUz 324/13](https://www.saos.org.pl/judgments/23889) | Postanowienie
+- 2025-04-28 | SO | [III AUa 325/25](https://www.saos.org.pl/judgments/555650) | Uzasadnienie
+- 2024-07-05 | SO | [III AUa 125/24](https://www.saos.org.pl/judgments/553667) | Uzasadnienie
 - 2023-02-27 | SO | [III AUa 2160/21](https://www.saos.org.pl/judgments/526985) | Uzasadnienie
 - 2022-01-20 | SO | [III AUa 472/21](https://www.saos.org.pl/judgments/486676) | Uzasadnienie
 - 2022-01-13 | SO | [III AUa 2165/19](https://www.saos.org.pl/judgments/461998) | Uzasadnienie
@@ -1906,7 +1933,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 - 2018-04-10 | SO | [III AUa 822/17](https://www.saos.org.pl/judgments/352387) | Wyrok
 - 2016-05-13 | SO | [III AUa 1409/15](https://www.saos.org.pl/judgments/490990) | Wyrok
 
-## art. 21 (86)
+## art. 21 (87)
 
 - 2004-10-12 | TK | [P 22/03](https://www.saos.org.pl/judgments/106747) | Wyrok ★
 - 2011-06-08 | SN | [I UK 418/10](https://www.saos.org.pl/judgments/95147) | Wyrok ★
@@ -1922,6 +1949,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 - 2013-12-03 | SO | [III AUa 819/13](https://www.saos.org.pl/judgments/28178) | Wyrok
 - 2013-10-16 | SO | [III APa 13/13](https://www.saos.org.pl/judgments/23834) | Wyrok
 - 2013-06-26 | SO | [III AUa 208/13](https://www.saos.org.pl/judgments/14828) | Wyrok
+- 2026-11-05 | SO | [VII Ua 8/26](https://www.saos.org.pl/judgments/556881) | Wyrok
 - 2025-11-03 | SO | [VI U 155/25](https://www.saos.org.pl/judgments/540905) | Wyrok
 - 2025-06-06 | SO | [VII Ua 37/24](https://www.saos.org.pl/judgments/528967) | Wyrok
 - 2025-02-24 | SO | [VII Ua 35/23](https://www.saos.org.pl/judgments/523962) | Wyrok
@@ -2071,7 +2099,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 - 2013-08-14 | SO | [III AUa 1625/12](https://www.saos.org.pl/judgments/23306) | Wyrok
 - 2013-08-28 | SO | [VII U 114/13](https://www.saos.org.pl/judgments/274830) | Wyrok
 
-## art. 26 (137)
+## art. 26 (139)
 
 - 2006-06-12 | TK | [K 38/05](https://www.saos.org.pl/judgments/107606) | Wyrok ★
 - 2006-01-31 | TK | [K 23/03](https://www.saos.org.pl/judgments/107592) | Wyrok ★
@@ -2200,6 +2228,8 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 - 2014-11-19 | SO | [V U 2356/14](https://www.saos.org.pl/judgments/125651) | Wyrok
 - 2013-08-28 | SO | [VII U 114/13](https://www.saos.org.pl/judgments/274830) | Wyrok
 - 2013-03-07 | SO | [V U 1729/12](https://www.saos.org.pl/judgments/8840) | Wyrok
+- 2026-10-15 | SO | [VIII U 4076/25](https://www.saos.org.pl/judgments/554705) | Uzasadnienie
+- 2026-06-23 | SO | [VIII U 3291/25](https://www.saos.org.pl/judgments/550833) | Uzasadnienie
 - 2025-06-04 | SO | [VIII U 572/25](https://www.saos.org.pl/judgments/535450) | Uzasadnienie
 - 2025-05-20 | SO | [VIII U 2935/24](https://www.saos.org.pl/judgments/535432) | Uzasadnienie
 - 2023-08-28 | SO | [VIII U 799/23](https://www.saos.org.pl/judgments/514112) | Uzasadnienie
@@ -2512,7 +2542,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 - 2016-10-25 | SO | [VI U 1405/15](https://www.saos.org.pl/judgments/260547) | Wyrok
 - 2016-06-13 | SO | [VIII U 153/16](https://www.saos.org.pl/judgments/229652) | Zarządzenie
 
-## art. 34 (100)
+## art. 34 (101)
 
 - 2013-11-08 | SN | [II UK 147/13](https://www.saos.org.pl/judgments/103422) | Wyrok ★
 - 2011-02-04 | SN | [II UZP 1/11](https://www.saos.org.pl/judgments/94113) | Postanowienie
@@ -2594,6 +2624,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 - 2012-08-23 | SO | [III AUa 2723/11](https://www.saos.org.pl/judgments/426) | Wyrok
 - 2012-06-13 | SO | [III AUa 1622/11](https://www.saos.org.pl/judgments/1772) | Wyrok
 - 2012-06-06 | SO | [III AUa 365/12](https://www.saos.org.pl/judgments/1568) | Wyrok
+- 2024-09-16 | SO | [III AUa 485/24](https://www.saos.org.pl/judgments/553678) | Uzasadnienie
 - 2022-02-18 | SO | [III AUa 1773/20](https://www.saos.org.pl/judgments/482759) | Uzasadnienie
 - 2020-01-27 | SO | [III AUa 1455/19](https://www.saos.org.pl/judgments/410159) | Uzasadnienie
 - 2018-02-20 | SO | [VIII U 54/17](https://www.saos.org.pl/judgments/358332) | Wyrok
@@ -2760,7 +2791,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 - 2004-05-20 | SN | [II PZP 6/04](https://www.saos.org.pl/judgments/82684) | Uchwała ★
 - 2016-09-15 | SO | [V Ua 14/16](https://www.saos.org.pl/judgments/254753) | Wyrok
 
-## art. 57 (13)
+## art. 57 (14)
 
 - 2008-10-03 | SN | [II UK 74/08](https://www.saos.org.pl/judgments/88826) | Wyrok ★
 - 2018-08-29 | SO | [III AUa 713/17](https://www.saos.org.pl/judgments/359972) | Wyrok
@@ -2773,6 +2804,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 - 2013-03-26 | SO | [I ACa 864/12](https://www.saos.org.pl/judgments/17033) | Wyrok
 - 2012-10-10 | SO | [III AUa 547/12](https://www.saos.org.pl/judgments/242) | Wyrok
 - 2012-10-04 | SO | [III AUa 1108/11](https://www.saos.org.pl/judgments/161) | Wyrok
+- 2024-07-05 | SO | [III AUa 125/24](https://www.saos.org.pl/judgments/553667) | Uzasadnienie
 - 2016-04-15 | SO | [VII U 2435/14](https://www.saos.org.pl/judgments/229473) | Wyrok
 - 2015-07-30 | SO | [VII U 1448/14](https://www.saos.org.pl/judgments/319990) | Wyrok
 
@@ -2869,24 +2901,35 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 
 - 2016-01-13 | SO | [VIII U 1334/15](https://www.saos.org.pl/judgments/195723) | Zarządzenie
 
+## art. 161 (1)
+
+- 2026-01-12 | SO | [VIII P 28/23](https://www.saos.org.pl/judgments/548534) | Uzasadnienie
+
+## art. 161 § 2 (1)
+
+- 2026-01-12 | SO | [VIII P 28/23](https://www.saos.org.pl/judgments/548534) | Uzasadnienie
+
 ## art. 189 (1)
 
 - 2015-08-25 | SO | [III APa 15/15](https://www.saos.org.pl/judgments/184064) | Wyrok
 
-## art. 237 (1)
+## art. 237 (2)
 
 - 2013-03-26 | SO | [I ACa 864/12](https://www.saos.org.pl/judgments/17033) | Wyrok
+- 2026-05-21 | SO | [VIII Pa 11/26](https://www.saos.org.pl/judgments/548537) | Uzasadnienie
 
-## art. 237 § 1 (1)
+## art. 237 § 1 (2)
 
 - 2013-03-26 | SO | [I ACa 864/12](https://www.saos.org.pl/judgments/17033) | Wyrok
+- 2026-05-21 | SO | [VIII Pa 11/26](https://www.saos.org.pl/judgments/548537) | Uzasadnienie
 
 ## art. 362 (1)
 
 - 2024-09-17 | SO | [I ACa 1044/22](https://www.saos.org.pl/judgments/529412) | Wyrok
 
-## (ogólnie) (267)
+## (ogólnie) (273)
 
+- 2025-06-04 | SO | [III AUa 90/24](https://www.saos.org.pl/judgments/551520) | Wyrok
 - 2025-04-24 | SO | [III APa 9/24](https://www.saos.org.pl/judgments/540087) | Wyrok
 - 2024-12-19 | SO | [III APa 24/23](https://www.saos.org.pl/judgments/540932) | Wyrok
 - 2024-12-17 | SO | [III AUa 436/23](https://www.saos.org.pl/judgments/531132) | Wyrok
@@ -2995,14 +3038,17 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 - 2012-09-06 | SO | [III AUa 814/12](https://www.saos.org.pl/judgments/1431) | Wyrok
 - 2012-05-17 | SO | [III APa 2/12](https://www.saos.org.pl/judgments/1986) | Wyrok
 - 2012-05-17 | SO | [III APa 7/12](https://www.saos.org.pl/judgments/1814) | Wyrok
+- 2025-12-30 | SO | [III APz 9/25](https://www.saos.org.pl/judgments/551471) | Postanowienie
 - 2013-08-29 | SO | [III AUz 114/13](https://www.saos.org.pl/judgments/24779) | Postanowienie
 - 2012-12-17 | SO | [III AUa 471/12](https://www.saos.org.pl/judgments/4160) | Postanowienie
 - 2025-01-16 | SO | [III AUa 381/23](https://www.saos.org.pl/judgments/539353) | Uzasadnienie
 - 2022-01-13 | SO | [III AUa 2/22](https://www.saos.org.pl/judgments/468524) | Uzasadnienie
 - 2021-06-30 | SO | [III APa 26/20](https://www.saos.org.pl/judgments/485123) | Uzasadnienie
 - 2020-11-19 | SO | [III AUa 1638/20](https://www.saos.org.pl/judgments/464678) | Uzasadnienie
+- 2026-08-21 | SO | [VII P 11/24](https://www.saos.org.pl/judgments/554536) | Wyrok
 - 2026-05-27 | SO | [VII Pa 187/25](https://www.saos.org.pl/judgments/547592) | Wyrok
 - 2025-01-15 | SO | [XIV C 409/16](https://www.saos.org.pl/judgments/523409) | Wyrok
+- 2024-07-04 | SO | [II K 532/21](https://www.saos.org.pl/judgments/556193) | Wyrok
 - 2024-03-19 | SO | [VI U 409/22](https://www.saos.org.pl/judgments/511598) | Wyrok
 - 2023-10-05 | SO | [VII U 1158/22](https://www.saos.org.pl/judgments/511898) | Wyrok
 - 2023-07-28 | SO | [VII U 183/21](https://www.saos.org.pl/judgments/512040) | Wyrok
@@ -3112,6 +3158,8 @@ Orzeczenia powołujące: *Ustawa z dnia 30 października 2002 r. o ubezpieczeniu
 - 2013-06-14 | SO | [IV Ua 8/13](https://www.saos.org.pl/judgments/22296) | Wyrok
 - 2013-04-09 | SO | [I C 732/12](https://www.saos.org.pl/judgments/142031) | Wyrok
 - 2013-02-14 | SO | [II Ca 723/12](https://www.saos.org.pl/judgments/7699) | Wyrok
+- 2026-06-02 | SO | [VIII Ua 11/26](https://www.saos.org.pl/judgments/548670) | Uzasadnienie
+- 2026-04-15 | SO | [VIII P 11/22](https://www.saos.org.pl/judgments/548860) | Uzasadnienie
 - 2024-11-21 | SO | [VIII P 21/19](https://www.saos.org.pl/judgments/528255) | Uzasadnienie
 - 2024-07-16 | SO | [VIII P 27/22](https://www.saos.org.pl/judgments/516782) | Uzasadnienie
 - 2024-03-11 | SO | [VIII P 31/19](https://www.saos.org.pl/judgments/512877) | Uzasadnienie

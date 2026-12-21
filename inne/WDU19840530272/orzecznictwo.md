@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 15 listopada 1984 r. Prawo przewozowe.*
 
-Łącznie: **415** orzeczeń
-(pominięto 828 orzeczeń sądów rejonowych)
+Łącznie: **420** orzeczeń
+(pominięto 835 orzeczeń sądów rejonowych)
 
 ## art. 1 (29)
 
@@ -131,8 +131,9 @@ Orzeczenia powołujące: *Ustawa z dnia 15 listopada 1984 r. Prawo przewozowe.*
 - 2014-11-27 | SO | [VI ACa 231/14](https://www.saos.org.pl/judgments/135200) | Wyrok
 - 2016-02-08 | SO | [XIII Ga 714/15](https://www.saos.org.pl/judgments/203764) | Uzasadnienie
 
-## art. 16 (37)
+## art. 16 (38)
 
+- 2026-07-06 | SO | [I C 906/25](https://www.saos.org.pl/judgments/551327) | Wyrok
 - 2023-10-17 | SO | [II Ca 1015/23](https://www.saos.org.pl/judgments/501552) | Wyrok
 - 2023-05-22 | SO | [I C 1170/22](https://www.saos.org.pl/judgments/490332) | Wyrok
 - 2023-03-22 | SO | [I C 1239/22](https://www.saos.org.pl/judgments/486994) | Wyrok
@@ -195,10 +196,11 @@ Orzeczenia powołujące: *Ustawa z dnia 15 listopada 1984 r. Prawo przewozowe.*
 
 - 2020-11-23 | SO | [I AGa 242/19](https://www.saos.org.pl/judgments/471988) | Wyrok
 
-## art. 33 (58)
+## art. 33 (59)
 
 - 2014-06-18 | SO | [VI ACa 1511/13](https://www.saos.org.pl/judgments/65601) | Wyrok
 - 2013-04-26 | SO | [VI ACa 1372/12](https://www.saos.org.pl/judgments/14170) | Wyrok
+- 2026-07-06 | SO | [I C 906/25](https://www.saos.org.pl/judgments/551327) | Wyrok
 - 2023-10-17 | SO | [II Ca 1015/23](https://www.saos.org.pl/judgments/501552) | Wyrok
 - 2023-05-22 | SO | [I C 1170/22](https://www.saos.org.pl/judgments/490332) | Wyrok
 - 2023-02-15 | SO | [VII Pa 56/22](https://www.saos.org.pl/judgments/485791) | Wyrok
@@ -408,8 +410,9 @@ Orzeczenia powołujące: *Ustawa z dnia 15 listopada 1984 r. Prawo przewozowe.*
 - 2014-06-18 | SO | [VI ACa 1511/13](https://www.saos.org.pl/judgments/65601) | Wyrok
 - 2016-08-26 | SO | [III Ca 871/16](https://www.saos.org.pl/judgments/249303) | Uzasadnienie
 
-## art. 65 (39)
+## art. 65 (40)
 
+- 2026-05-14 | SO | [I AGa 352/23](https://www.saos.org.pl/judgments/556350) | Wyrok
 - 2026-01-30 | SO | [I ACa 1711/23](https://www.saos.org.pl/judgments/543137) | Wyrok
 - 2023-11-30 | SO | [I AGa 63/23](https://www.saos.org.pl/judgments/495120) | Wyrok
 - 2022-03-24 | SO | [I AGa 56/21](https://www.saos.org.pl/judgments/477078) | Wyrok
@@ -801,8 +804,9 @@ Orzeczenia powołujące: *Ustawa z dnia 15 listopada 1984 r. Prawo przewozowe.*
 
 - 2019-06-04 | SO | [VII AGa 1224/18](https://www.saos.org.pl/judgments/397497) | Wyrok
 
-## (ogólnie) (85)
+## (ogólnie) (88)
 
+- 2026-05-11 | SO | [I AGa 228/23](https://www.saos.org.pl/judgments/556272) | Wyrok
 - 2024-10-30 | SO | [V AGa 335/22](https://www.saos.org.pl/judgments/531005) | Wyrok
 - 2024-06-20 | SO | [III APa 2/24](https://www.saos.org.pl/judgments/519185) | Wyrok
 - 2023-12-28 | SO | [I AGa 263/23](https://www.saos.org.pl/judgments/539277) | Wyrok
@@ -844,6 +848,7 @@ Orzeczenia powołujące: *Ustawa z dnia 15 listopada 1984 r. Prawo przewozowe.*
 - 2012-10-22 | SO | [VI ACa 601/12](https://www.saos.org.pl/judgments/6221) | Wyrok
 - 2017-07-26 | SO | [I ACa 258/17](https://www.saos.org.pl/judgments/372375) | Uzasadnienie
 - 2017-03-07 | SO | [I ACa 340/16](https://www.saos.org.pl/judgments/372195) | Uzasadnienie
+- 2025-08-13 | SO | [V GC 163/25](https://www.saos.org.pl/judgments/556660) | Wyrok
 - 2024-02-08 | SO | [I C 1060/23](https://www.saos.org.pl/judgments/495294) | Wyrok
 - 2023-01-24 | SO | [VIII C 374/22](https://www.saos.org.pl/judgments/512500) | Wyrok
 - 2021-04-21 | SO | [XIV C 714/19](https://www.saos.org.pl/judgments/442289) | Wyrok
@@ -865,6 +870,7 @@ Orzeczenia powołujące: *Ustawa z dnia 15 listopada 1984 r. Prawo przewozowe.*
 - 2015-12-30 | SO | [V GC 451/15](https://www.saos.org.pl/judgments/238415) | Wyrok
 - 2015-11-19 | SO | [VI Ga 285/15](https://www.saos.org.pl/judgments/187593) | Wyrok
 - 2015-10-27 | SO | [XV Ca 1450/15](https://www.saos.org.pl/judgments/224342) | Wyrok
+- 2015-09-11 | SO | [VI GC 3/15](https://www.saos.org.pl/judgments/556342) | Wyrok
 - 2015-07-01 | SO | [X Ga 246/15](https://www.saos.org.pl/judgments/170557) | Wyrok
 - 2015-03-20 | SO | [IX GC 916/14](https://www.saos.org.pl/judgments/222842) | Wyrok
 - 2015-03-10 | SO | [I C 1834/14](https://www.saos.org.pl/judgments/150933) | Wyrok

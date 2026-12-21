@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 7 stycznia 1993 r. o planowaniu rodziny, ochronie płodu ludzkiego i warunkach dopuszczalności przerywania ciąży.*
 
 Łącznie: **39** orzeczeń
-(pominięto 26 orzeczeń sądów rejonowych)
+(pominięto 27 orzeczeń sądów rejonowych)
 
 ## art. 1 (11)
 

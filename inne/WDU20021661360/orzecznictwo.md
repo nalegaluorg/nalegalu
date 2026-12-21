@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 30 sierpnia 2002 r. o systemie oceny zgodności.*
 
 Łącznie: **36** orzeczeń
-(pominięto 10 orzeczeń sądów rejonowych)
+(pominięto 11 orzeczeń sądów rejonowych)
 
 ## art. 2 (2)
 

@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 24 kwietnia 2009 r. o inwestycjach w zakresie terminalu regazyfikacyjnego skroplonego gazu ziemnego w Świnoujściu*
 
 Łącznie: **4** orzeczeń
-(pominięto 3 orzeczeń sądów rejonowych)
+(pominięto 4 orzeczeń sądów rejonowych)
 
 ## art. 14 (1)
 

@@ -8,7 +8,7 @@ pos: 2055
 act_type: Rozporządzenie
 status: obowiązujący
 domain: null
-source: "isap-pdf"
+source: pdf
 ---
 
 # DZIENNIK USTAW RZECZYPOSPOLITEJ  POLSKIEJ Warszawa, dnia 29 września 2023 r.
@@ -26,7 +26,8 @@ source: "isap-pdf"
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230002055) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/2055/text.pdf) |
 
 Poz. 2055 2055 ROZPORZĄDZENIE MINISTRA FINANSÓW1) z dnia 27 września 2023 r.
-w sprawie informacji finansowej o otrzymanej subwencji oraz o poniesionych z subwencji wydatkach Na podstawie art. 34 ust. 3 pkt 1–4 ustawy z dnia 27 czerwca 1997 r. o partiach politycznych (Dz. U. z 2023 r. poz. 1215) zarządza się, co następuje: § 1. Rozporządzenie określa:
+w sprawie informacji finansowej o otrzymanej subwencji oraz o poniesionych z subwencji wydatkach Na podstawie art. 34 ust. 3 pkt 1–4 ustawy z dnia 27 czerwca 1997 r. o partiach politycznych (Dz. U. z 2023 r. poz. 1215) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
 1) zakres danych zawartych w informacji finansowej o otrzymanej subwencji z budżetu państwa na działalność statutową oraz o poniesionych z subwencji wydatkach, zwanej dalej „informacją finansową”;
 2) wzór informacji finansowej, w tym również w wersji elektronicznej, i sposób prezentacji danych zawartych w informacji finansowej;
 3) sposób sporządzenia informacji finansowej;

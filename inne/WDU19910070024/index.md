@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1990-12-20 |
 | Data wydania | 1991-01-26 |
-| Ostatnia zmiana | 2026-06-05 |
+| Ostatnia zmiana | 2026-12-03 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19910070024) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1991/24/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne

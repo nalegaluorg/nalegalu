@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1992-02-15 |
 | Data wydania | 1992-03-10 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-12-11 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19920210086) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1992/86/text.pdf) |
 
 #### Rozdział 1 Podmiot i przedmiot opodatkowania
@@ -578,7 +578,7 @@ source: pdf
 
 1b. Podatnicy prowadzący działalność badawczo-rozwojową, którzy zamierzają skorzystać z odliczenia, o którym mowa w art. 18d, są obowiązani w ewidencji, o której mowa w ust. 1, wyodrębnić koszty działalności badawczo-rozwojowej.
 
-1c. Podatnicy prowadzący księgi rachunkowe są obowiązani prowadzić te księgi przy użyciu programów komputerowych oraz przesyłać właściwemu naczelnikowi urzędu skarbowego te księgi po zakończeniu roku podatkowego, w terminie [do dnia upływu terminu złożenia zeznania, o którym mowa w art. 27 ust. 1, albo deklaracji, o której mowa w art. 28r ust. 1] <do końca siódmego miesiąca po zakończeniu roku podatkowego>, za pomocą środków komunikacji elektronicznej, w postaci elektronicznej odpowiadającej strukturze logicznej, o której mowa w art. 193a § 2 Ordynacji podatkowej, na zasadach dotyczących przesyłania ksiąg podatkowych lub ich części określonych w przepisach wydanych na podstawie art. 193a § 3 Ordynacji podatkowej.
+1c. Podatnicy prowadzący księgi rachunkowe są obowiązani prowadzić te księgi przy użyciu programów komputerowych oraz przesyłać właściwemu naczelnikowi urzędu skarbowego te księgi po zakończeniu roku podatkowego, w terminie do końca siódmego miesiąca po zakończeniu roku podatkowego, za pomocą środków komunikacji elektronicznej, w postaci elektronicznej odpowiadającej strukturze logicznej, o której mowa w art. 193a § 2 Ordynacji podatkowej, na zasadach dotyczących przesyłania ksiąg podatkowych lub ich części określonych w przepisach wydanych na podstawie art. 193a § 3 Ordynacji podatkowej.
 
 1d. Z obowiązku, o którym mowa w ust. 1c, są zwolnieni podatnicy:
 
@@ -586,7 +586,7 @@ source: pdf
 - **2)** o których mowa w art. 27a;
 - **3)** prowadzący uproszczoną ewidencję przychodów i kosztów.
 
-1e. W przypadku spółek niebędących osobami prawnymi, których wspólnikami nie są wyłącznie osoby fizyczne, do prowadzenia ksiąg rachunkowych przy użyciu programów komputerowych i przesyłania tych ksiąg właściwemu naczelnikowi urzędu skarbowego, na podstawie ust. 1c, są obowiązane te spółki, przy czym księgi te są przekazywane w terminie do końca [trzeciego] <siódmego> miesiąca po zakończeniu roku obrotowego tych spółek.
+1e. W przypadku spółek niebędących osobami prawnymi, których wspólnikami nie są wyłącznie osoby fizyczne, do prowadzenia ksiąg rachunkowych przy użyciu programów komputerowych i przesyłania tych ksiąg właściwemu naczelnikowi urzędu skarbowego, na podstawie ust. 1c, są obowiązane te spółki, przy czym księgi te są przekazywane w terminie do końca siódmego miesiąca po zakończeniu roku obrotowego tych spółek.
 
 1f. W przypadku, o którym mowa w ust. 1e, księgi rachunkowe są przesyłane naczelnikowi urzędu skarbowego właściwemu według miejsca prowadzenia działalności, a w przypadku prowadzenia działalności w więcej niż jednym miejscu – naczelnikowi urzędu skarbowego właściwemu według miejsca siedziby. W przypadku gdy nie jest możliwe ustalenie właściwości naczelnika urzędu skarbowego na podstawie zdania pierwszego, właściwość tę ustala się według miejsca siedziby jednego ze wspólników będącego podatnikiem.
 
@@ -765,7 +765,7 @@ source: pdf
 - **1)** w transakcjach kontrolowanych realizowanych przez podatnika w trakcie roku podatkowego ustalone zostały warunki, które ustaliłyby podmioty niepowiązane;
 - **2)** nastąpiła zmiana istotnych okoliczności mających wpływ na ustalone w trakcie roku podatkowego warunki lub znane są faktycznie poniesione koszty lub uzyskane przychody będące podstawą obliczenia ceny transferowej, a zapewnienie ich zgodności z warunkami, jakie ustaliłyby podmioty niepowiązane, wymaga dokonania korekty cen transferowych;
 - **3)** w momencie dokonania korekty podatnik posiada oświadczenie podmiotu powiązanego lub dowód księgowy potwierdzające dokonanie przez ten podmiot korekty cen transferowych w tej samej wysokości co podatnik;
-- **4)** istnieje podstawa prawna do wymiany informacji podatkowych z państwem, w którym podmiot powiązany, o którym mowa w pkt 3, ma miejsce zamieszkania, siedzibę lub zarząd.
+- **4)** istnieje podstawa prawna do wymiany informacji podatkowych z państwem, w którym podmiot powiązany, o którym mowa w pkt 3, ma miejsce zamieszkania, siedzibę lub zarząd – w przypadku gdy ten podmiot powiązany nie ma miejsca zamieszkania, siedziby lub zarządu na terytorium Rzeczypospolitej Polskiej.
 - **5)** (uchylony)
 
 **Art. 11f.**
@@ -1005,32 +1005,27 @@ source: pdf
 - **4)** informacje dotyczące podmiotów powiązanych i transakcji kontrolowanych;
 - **5)** informacje dotyczące stosowanych cen transferowych oraz metod ich weryfikacji;
 - **6)** dodatkowe informacje lub wyjaśnienia dotyczące danych lub informacji, o których mowa w pkt 2–5;
-- **7)** oświadczenie podmiotu o tym, że lokalna dokumentacja cen transferowych została sporządzona zgodnie ze stanem rzeczywistym, a ceny transferowe objęte tą dokumentacją są ustalane na warunkach, które ustaliłyby między sobą podmioty niepowiązane.
-
-2a. Informacja o cenach transferowych jest sporządzana na podstawie:
-
+- **7)** (uchylony) 2a. Informacja o cenach transferowych jest sporządzana na podstawie:
 - **1)** lokalnej dokumentacji cen transferowych – w przypadku gdy podmiot powiązany był obowiązany do sporządzenia tej dokumentacji;
 - **2)** sprawozdania finansowego lub innych dokumentów – w przypadku gdy podmiot powiązany nie był obowiązany do sporządzenia tej dokumentacji.
 
-2b. Na potrzeby oświadczenia, o którym mowa w ust. 2 pkt 7, w przypadku otrzymania nieodpłatnie lub częściowo odpłatnie rzeczy lub praw, lub innych świadczeń w naturze stanowiących przychód, ceny transferowe uważa się za ustalone na warunkach, które ustaliłyby między sobą podmioty niepowiązane, jeżeli przychód ten został dla celów podatkowych wykazany zgodnie z zasadą ceny rynkowej.
+2b. (uchylony) 2c. W przypadku mikroprzedsiębiorcy lub małego przedsiębiorcy w rozumieniu odpowiednio art. 7 ust. 1 pkt 1 i 2 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców informacja o cenach transferowych nie zawiera ogólnych informacji finansowych podmiotu, o których mowa w ust. 2 pkt 3.
+
+2d. Przepis ust. 2c ma zastosowanie w przypadku przedsiębiorcy, który w ostatnim roku podatkowym spełnił warunki określone w art. 7 ust. 1 pkt 1 albo 2 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców.
 
 3. Obowiązek, o którym mowa w ust. 1, ma zastosowanie również do podatników i spółek niebędących osobami prawnymi, o których mowa w art. 11o ust. 1, w zakresie transakcji wskazanych w tym przepisie. Przepis ust. 2 stosuje się odpowiednio.
 
-4. W przypadku transakcji kontrolowanych, o których mowa w art. 11n pkt 1–2 i 10–12, w informacji o cenach transferowych nie uwzględnia się informacji oraz oświadczenia, o których mowa w ust. 2 pkt 3 i 5–7.
+4. W przypadku transakcji kontrolowanych, o których mowa w art. 11n pkt 1–2 i 10–12, informacja o cenach transferowych nie zawiera informacji, o których mowa w ust. 2 pkt 3, 5 i 6.
 
-5. Informacja o cenach transferowych jest podpisywana przez:
+5. (uchylony) 5a. (uchylony) 5b. Pełnomocnictwo do podpisywania deklaracji składanej za pomocą środków komunikacji elektronicznej udzielone na podstawie przepisów działu III rozdziału 9a Ordynacji podatkowej obejmuje również upoważnienie do podpisywania informacji o cenach transferowych.
 
-- **1)** osobę fizyczną – w przypadku podmiotu powiązanego będącego osobą fizyczną,
-- **2)** osobę upoważnioną przez przedsiębiorcę zagranicznego do reprezentowania go w oddziale – w przypadku podmiotu powiązanego będącego przedsiębiorcą zagranicznym posiadającym oddział działający na terytorium Rzeczypospolitej Polskiej,
-- **3)** kierownika jednostki w rozumieniu art. 3 ust. 1 pkt 6 ustawy o rachunkowości, a w przypadku gdy jednostką kieruje organ wieloosobowy – przez wyznaczoną osobę wchodzącą w skład tego organu – przy czym nie jest dopuszczalne podpisanie tej informacji przez pełnomocnika, z wyjątkiem pełnomocnika będącego adwokatem, radcą prawnym, doradcą podatkowym lub biegłym rewidentem.
-
-5a. Wyznaczenie osoby wchodzącej w skład organu wieloosobowego do podpisywania informacji o cenach transferowych nie zwalnia pozostałych osób wchodzących w skład tego organu z odpowiedzialności za niezłożenie tej informacji.
+5c. Do informacji o cenach transferowych stosuje się odpowiednio przepisy działu III rozdziału 10 Ordynacji podatkowej.
 
 6. Informacja o cenach transferowych jest wykorzystywana w celu analizy ryzyka zaniżenia dochodu do opodatkowania w zakresie cen transferowych oraz do innych analiz ekonomicznych lub statystycznych.
 
 7. (uchylony)
 
-8. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, szczegółowy zakres danych i informacji oraz treść oświadczenia zawartych w informacji o cenach transferowych, wraz z objaśnieniami co do sposobu jej sporządzenia, uwzględniając konieczność zapewnienia dokonywania prawidłowej analizy ryzyka zaniżenia dochodu do opodatkowania w obszarze cen transferowych oraz innych analiz ekonomicznych lub statystycznych.
+8. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, szczegółowy zakres danych i informacji, zawartych w informacji o cenach transferowych, wraz z objaśnieniami co do sposobu jej sporządzenia, uwzględniając konieczność zapewnienia dokonywania prawidłowej analizy ryzyka zaniżenia dochodu do opodatkowania w obszarze cen transferowych oraz innych analiz ekonomicznych lub statystycznych.
 
 #### Rozdział 2 Przychody
 
@@ -1231,11 +1226,7 @@ source: pdf
 
 4g. Przez środki pieniężne, o których mowa w ust. 4 pkt 3a, rozumie się również wartość wierzytelności uprzednio zarachowanej jako przychód należny, pomniejszonej o należny podatek od towarów i usług, oraz wierzytelności z tytułu udzielonej przez spółkę niebędącą osobą prawną pożyczki – z wyjątkiem wierzytelności z tytułu odsetek od opóźnionej zapłaty oraz wierzytelności z tytułu odsetek od takiej pożyczki, jeżeli wierzytelności te zostały spłacone na rzecz otrzymującego je wspólnika.
 
-4h. Przepisu ust. 4 pkt 1 nie stosuje się do przychodów, o których mowa w ust. 3g.
-
-4i. W przypadku gdy podatnik, który na podstawie umowy zawartej z dostawcą towarów lub usługodawcą zarejestrowanym na potrzeby podatku od towarów i usług jako podatnik VAT czynny albo z nabywcą towarów lub usługobiorcą jest obowiązany do pobrania należności od nabywcy towarów lub usługobiorcy za dostawę towarów lub świadczenie usług, potwierdzone fakturą, i przekazania jej w całości albo części dostawcy towarów lub usługodawcy, dokonał zapłaty tej należności bez pośrednictwa rachunku płatniczego lub przelewem na rachunek inny niż zawarty na dzień zlecenia przelewu w wykazie podmiotów, o którym mowa w art. 96b ust. 1 ustawy o podatku od towarów i usług, u podatnika ustala się przychód w dniu zapłaty tej należności bez pośrednictwa rachunku płatniczego lub zlecenia przelewu. Przychód ten ustala się w takiej wysokości, w jakiej należność została zapłacona bez pośrednictwa rachunku płatniczego lub przelewem na rachunek inny niż zawarty na dzień zlecenia przelewu w wykazie podmiotów, o którym mowa w art. 96b ust. 1 ustawy o podatku od towarów i usług.
-
-4j. Nie ustala się przychodu, o którym mowa w ust. 4i, jeżeli zapłata należności przez podatnika:
+4h. Przepisu ust. 4 pkt 1 nie stosuje się do przychodów, o których mowa w ust. 3g. [4i. W przypadku gdy podatnik, który na podstawie umowy zawartej z dostawcą towarów lub usługodawcą zarejestrowanym na potrzeby podatku od towarów i usług jako podatnik VAT czynny albo z nabywcą towarów lub usługobiorcą jest obowiązany do pobrania należności od nabywcy towarów lub usługobiorcy za dostawę towarów lub świadczenie usług, potwierdzone fakturą, i przekazania jej w całości albo części dostawcy towarów lub usługodawcy, dokonał zapłaty tej należności bez pośrednictwa rachunku płatniczego lub przelewem na rachunek inny niż zawarty na dzień zlecenia przelewu w wykazie podmiotów, o którym mowa w art. 96b ust. 1 ustawy o podatku od towarów i usług, u podatnika ustala się przychód w dniu zapłaty tej należności bez pośrednictwa rachunku płatniczego lub zlecenia przelewu. Przychód ten ustala się w takiej wysokości, w jakiej należność została zapłacona bez pośrednictwa rachunku płatniczego lub przelewem na rachunek inny niż zawarty na dzień zlecenia przelewu w wykazie podmiotów, o którym mowa w art. 96b ust. 1 ustawy o podatku od towarów i usług.] [4j. Nie ustala się przychodu, o którym mowa w ust. 4i, jeżeli zapłata należności przez podatnika:
 
 - **1)** wynika z transakcji innej niż określona w art. 19 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców lub
 - **2)** została dokonana przelewem na rachunek inny niż zawarty na dzień zlecenia przelewu w wykazie podmiotów, o którym mowa w art. 96b ust. 1 ustawy o podatku od towarów i usług, a podatnik złożył przy pierwszej zapłacie należności przelewem na ten rachunek zawiadomienie, o którym mowa w art. 117ba § 3 pkt 2 Ordynacji podatkowej, do naczelnika urzędu skarbowego właściwego dla podatnika, który dokonał zapłaty należności, w terminie 7 dni od dnia zlecenia przelewu, lub
@@ -1245,9 +1236,7 @@ source: pdf
     - **c)** prowadzony przez ten bank lub tę kasę w ramach gospodarki własnej, niebędący rachunkiem rozliczeniowym – jeżeli odpowiednio bank, spółdzielcza kasa oszczędnościowo-kredytowa lub podmiot będący wystawcą faktury, wraz z informacją o numerze rachunku do zapłaty, przekazali podatnikowi informację, że rachunek wskazany do zapłaty jest rachunkiem, o którym mowa w lit. a, b lub c, lub
 
 - **4)** została dokonana z zastosowaniem mechanizmu podzielonej płatności, o którym mowa w art. 108a ustawy o podatku od towarów i usług, lub
-- **5)** wynika z faktury dokumentującej czynności z tytułu wewnątrzwspólnotowego nabycia towarów, importu towarów, importu usług lub dostawy towarów rozliczanej przez nabywcę.
-
-4k. Przychód ze zbycia przez bank spółdzielczy będący uczestnikiem systemu ochrony bankowi zrzeszającemu zarządzającemu systemem ochrony albo jednostce zarządzającej systemem ochrony, o których mowa w art. 22d ust. 1 ustawy z dnia 7 grudnia 2000 r. o funkcjonowaniu banków spółdzielczych, ich zrzeszaniu się i bankach zrzeszających, na podstawie umowy o subpartycypację, o której mowa w art. 22ga ust. 1 pkt 2 tej ustawy, praw do strumienia pieniądza w części wierzytelności z tytułu kredytów (pożyczek) objętych umową o subpartycypację, o której mowa w art. 22ga ust. 1 pkt 2 tej ustawy, powstaje w dacie wymagalności rat kapitałowych tych wierzytelności albo w dacie ich zapłaty, jeżeli zapłata nastąpiła przed upływem terminu wymagalności. Przychodem jest kwota uzyskana z tytułu zbycia praw do strumienia pieniądza w części odpowiadającej udziałowi, jaki stanowi wymagalna lub zapłacona rata kapitałowa w kwocie stanowiącej sumę rat kapitałowych wierzytelności z tytułu kapitałowej części kredytów (pożyczek) objętych umową o subpartycypację, o której mowa w art. 22ga ust. 1 pkt 2 ustawy z dnia 7 grudnia 2000 r. o funkcjonowaniu banków spółdzielczych, ich zrzeszaniu się i bankach zrzeszających.
+- **5)** wynika z faktury dokumentującej czynności z tytułu wewnątrzwspólnotowego nabycia towarów, importu towarów, importu usług lub dostawy towarów rozliczanej przez nabywcę.] 4k. Przychód ze zbycia przez bank spółdzielczy będący uczestnikiem systemu ochrony bankowi zrzeszającemu zarządzającemu systemem ochrony albo jednostce zarządzającej systemem ochrony, o których mowa w art. 22d ust. 1 ustawy z dnia 7 grudnia 2000 r. o funkcjonowaniu banków spółdzielczych, ich zrzeszaniu się i bankach zrzeszających, na podstawie umowy o subpartycypację, o której mowa w art. 22ga ust. 1 pkt 2 tej ustawy, praw do strumienia pieniądza w części wierzytelności z tytułu kredytów (pożyczek) objętych umową o subpartycypację, o której mowa w art. 22ga ust. 1 pkt 2 tej ustawy, powstaje w dacie wymagalności rat kapitałowych tych wierzytelności albo w dacie ich zapłaty, jeżeli zapłata nastąpiła przed upływem terminu wymagalności. Przychodem jest kwota uzyskana z tytułu zbycia praw do strumienia pieniądza w części odpowiadającej udziałowi, jaki stanowi wymagalna lub zapłacona rata kapitałowa w kwocie stanowiącej sumę rat kapitałowych wierzytelności z tytułu kapitałowej części kredytów (pożyczek) objętych umową o subpartycypację, o której mowa w art. 22ga ust. 1 pkt 2 ustawy z dnia 7 grudnia 2000 r. o funkcjonowaniu banków spółdzielczych, ich zrzeszaniu się i bankach zrzeszających.
 
 5. Wartość otrzymanych rzeczy lub praw, w tym otrzymanych nieodpłatnie, określa się na podstawie cen rynkowych stosowanych w obrocie rzeczami lub prawami tego samego rodzaju i gatunku, z uwzględnieniem w szczególności ich stanu i stopnia zużycia oraz czasu i miejsca ich uzyskania, z zastrzeżeniem ust. 6b.
 
@@ -1479,9 +1468,8 @@ source: pdf
 1z. Przepisy ust. 1y i 1ya stosuje się odpowiednio do spółki europejskiej zawiązanej na podstawie rozporządzenia Rady (WE) nr 2157/2001 z dnia 8 października 2001 r. w sprawie statutu spółki europejskiej (SE) i spółdzielni europejskiej zawiązanej na podstawie rozporządzenia Rady (WE) nr 1435/2003 z dnia 22 lipca 2003 r. w sprawie statutu spółdzielni europejskiej (SCE) (Dz. Urz. WE L 207 z 18.08.2003, str. 1, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 17, t. 1, str. 280). 1za. Kosztami uzyskania przychodów, z uwzględnieniem ust. 6, są także koszty poniesione przez pracodawcę, pod warunkiem że nie zostały sfinansowane z zakładowego funduszu świadczeń socjalnych:
 
 - **1)** na utworzenie zakładowego żłobka, zakładowego klubu dziecięcego lub zakładowego przedszkola;
-- **2)** z tytułu: 1zb. Przez koszty utworzenia zakładowego żłobka, zakładowego klubu dziecięcego lub zakładowego przedszkola, o których mowa w ust. 1za pkt 1, rozumie się koszty poniesione do dnia uzyskania wpisu do właściwego rejestru w zakresie spełniania warunków wymaganych do utworzenia żłobka, klubu dziecięcego lub przedszkola, w tym niezbędne koszty nabycia środków trwałych oraz wartości niematerialnych i prawnych lub wytworzenia we własnym zakresie środków trwałych, przebudowy, rozbudowy, rekonstrukcji, adaptacji, modernizacji, remontu środków trwałych lub nabycia innych składników majątku, a także koszty dotyczące środków trwałych oraz wartości niematerialnych i prawnych lub innych składników majątku ponoszone po uzyskaniu wpisu do właściwego rejestru. 1zc. Przez koszty prowadzenia zakładowego żłobka, zakładowego klubu dziecięcego lub zakładowego przedszkola, o których mowa w ust. 1za pkt 2 lit. a, rozumie się również odpłatne nabycie przez pracodawcę usługi polegającej na zapewnieniu dziecku pracownika, o którym mowa w art. 27f ust. 1 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych, opieki w żłobku, klubie dziecięcym lub przedszkolu. 1zd. W przypadku dokonania wpłaty na poczet nabycia fabrycznie nowego środka trwałego, o którym mowa w art. 16k ust. 14, spełniającego warunki określone w art. 16k ust. 15, którego dostawa zostanie wykonana w następnych okresach sprawozdawczych, podatnicy mogą zaliczyć do kosztów uzyskania przychodów dokonaną wpłatę do wysokości kwoty, o której mowa w art. 16k ust.
-    - **a)** prowadzenia zakładowego żłobka, zakładowego klubu dziecięcego lub zakładowego przedszkola, do wysokości nieprzekraczającej miesięcznie kwoty 1000 zł na każde dziecko pracownika, o którym mowa w art. 27f ust. 1 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych, uczęszczające do zakładowego żłobka, zakładowego klubu dziecięcego lub zakładowego przedszkola,
-    - **b)** dofinansowania pracownikowi wydatków związanych z objęciem dziecka pracownika opieką sprawowaną przez dziennego opiekuna lub uczęszczaniem dziecka pracownika do żłobka, klubu dziecięcego lub przedszkola, do wysokości nieprzekraczającej kwoty wydatków poniesionych i udokumentowanych przez pracownika, miesięcznie niewięcej niż kwota 1000 zł na każde dziecko, o którym mowa w art. 27f ust. 1 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych.
+- **2)** z tytułu: 1zc. Przez koszty prowadzenia zakładowego żłobka, zakładowego klubu dziecięcego lub zakładowego przedszkola, o których mowa w ust. 1za pkt 2 lit. a, rozumie się również odpłatne nabycie przez pracodawcę usługi polegającej na zapewnieniu dziecku pracownika, o którym mowa w art. 27f ust. 1 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych, opieki w żłobku, klubie dziecięcym lub przedszkolu. 1zd. W przypadku dokonania wpłaty na poczet nabycia fabrycznie nowego środka trwałego, o którym mowa w art. 16k ust. 14, spełniającego warunki określone w art. 16k ust. 15, którego dostawa zostanie wykonana w następnych okresach sprawozdawczych, podatnicy mogą zaliczyć do kosztów uzyskania przychodów dokonaną wpłatę do wysokości kwoty, o której mowa w art. 16k ust.
+    - **a)** prowadzenia zakładowego żłobka, zakładowego klubu dziecięcego lub zakładowego przedszkola, do wysokości nieprzekraczającej miesięcznie kwoty 1000 zł na każde dziecko pracownika, o którym mowa w art. 27f ust. 1 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych, uczęszczające do zakładowego żłobka, zakładowego klubu dziecięcego lub zakładowego przedszkola, [b) dofinansowania pracownikowi wydatków związanych z objęciem dziecka pracownika opieką sprawowaną przez dziennego opiekuna lub uczęszczaniem dziecka pracownika do żłobka, klubu dziecięcego lub przedszkola, do wysokości nieprzekraczającej kwoty wydatków poniesionych i udokumentowanych przez pracownika, miesięcznie niewięcej niż kwota 1000 zł na każde dziecko, o którym mowa w art. 27f ust. 1 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych.] <b) dofinansowania pracownikowi wydatków związanych z uczęszczaniem dziecka pracownika do żłobka, klubu dziecięcego, punktu opieki dziennej, przedszkola, oddziału przedszkolnego w szkole podstawowej lub innej formy wychowania przedszkolnego, do wysokości nieprzekraczającej kwoty wydatków poniesionych i udokumentowanych przez pracownika, miesięcznie niewięcej niż kwota 1000 zł na każde dziecko, o którym mowa w art. 27f ust. 1 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych.> 1zb. Przez koszty utworzenia zakładowego żłobka, zakładowego klubu dziecięcego lub zakładowego przedszkola, o których mowa w ust. 1za pkt 1, rozumie się koszty poniesione do dnia uzyskania wpisu do właściwego rejestru w zakresie spełniania warunków wymaganych do utworzenia żłobka, klubu dziecięcego lub przedszkola, w tym niezbędne koszty nabycia środków trwałych oraz wartości niematerialnych i prawnych lub wytworzenia we własnym zakresie środków trwałych, przebudowy, rozbudowy, rekonstrukcji, adaptacji, modernizacji, remontu środków trwałych lub nabycia innych składników majątku, a także koszty dotyczące środków trwałych oraz wartości niematerialnych i prawnych lub innych składników majątku ponoszone po uzyskaniu wpisu do właściwego rejestru.
 
 14. 1ze. W przypadku podatnika, który w okresie opodatkowania ryczałtem od dochodów spółek zaliczał do kosztów, zgodnie z przepisami o rachunkowości, cenę nabycia lub koszt wytworzenia składnika majątku, od którego nie dokonuje się odpisów amortyzacyjnych na podstawie art. 16a–16m, kosztem uzyskania przychodu ze zbycia lub likwidacji tego składnika lub realizacji prawa majątkowego będącego takim składnikiem jest cena jego nabycia lub koszt wytworzenia pomniejszone o koszty uwzględnione w jakiejkolwiek formie w wyniku finansowym netto za dowolny rok tego okresu.
 
@@ -1698,26 +1686,21 @@ source: pdf
 
 10. Przepisu ust. 1 nie stosuje się, jeżeli podatnik lub podmiot z nim powiązany w rozumieniu art. 11a ust. 1 pkt 4 dokonał czynności prawnej albo powiązanych czynności prawnych bez uzasadnionych przyczyn ekonomicznych, głównie w celu uznania kwoty określonej w ust. 1 za koszt uzyskania przychodów. Do uzasadnionych przyczyn ekonomicznych nie zalicza się przypadku, gdy korzyść uzyskana w roku podatkowym lub w latach następnych wynika z zaliczenia do kosztów uzyskania przychodów.
 
-**Art. 15d.**
-
-1. Podatnicy nie zaliczają do kosztów uzyskania przychodów kosztu w tej części, w jakiej płatność dotycząca transakcji określonej w art. 19 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców:
+**Art. 15d.** [1. Podatnicy nie zaliczają do kosztów uzyskania przychodów kosztu w tej części, w jakiej płatność dotycząca transakcji określonej w art. 19 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców:
 
 - **1)** została dokonana bez pośrednictwa rachunku płatniczego lub
 - **2)** została dokonana przelewem na rachunek inny niż zawarty na dzień zlecenia przelewu w wykazie podmiotów, o którym mowa w art. 96b ust. 1 ustawy o podatku od towarów i usług – w przypadku dostawy towarów lub świadczenia usług, potwierdzonych fakturą, dokonanych przez dostawcę towarów lub usługodawcę zarejestrowanego na potrzeby podatku od towarów i usług jako podatnik VAT czynny, lub
-- **3)** pomimo zawarcia na fakturze wyrazów „mechanizm podzielonej płatności” zgodnie z art. 106e ust. 1 pkt 18a ustawy o podatku od towarów i usług, została dokonana z pominięciem mechanizmu podzielonej płatności określonego w art. 108a ust. 1a tej ustawy.
+- **3)** pomimo zawarcia na fakturze wyrazów „mechanizm podzielonej płatności” zgodnie z art. 106e ust. 1 pkt 18a ustawy o podatku od towarów i usług, została dokonana z pominięciem mechanizmu podzielonej płatności określonego w art. 108a ust. 1a tej ustawy.] <1. Podatnicy nie zaliczają do kosztów uzyskania przychodów kosztu w tej części, w jakiej płatność dotycząca transakcji określonej w art. 19 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców została dokonana bez pośrednictwa rachunku płatniczego.>
 
 2. W przypadku zaliczenia do kosztów uzyskania przychodów kosztu w tej części, w jakiej płatność dotycząca transakcji określonej w art. 19 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców została dokonana z naruszeniem ust. 1, podatnicy w tej części:
 
 - **1)** zmniejszają koszty uzyskania przychodów albo
-- **2)** w przypadku braku możliwości zmniejszenia kosztów uzyskania przychodów – zwiększają przychody – w miesiącu, w którym odpowiednio została dokonana płatność bez pośrednictwa rachunku płatniczego, został zlecony przelew albo płatność została dokonana z pominięciem mechanizmu podzielonej płatności.
+- **2)** w przypadku braku możliwości zmniejszenia kosztów uzyskania przychodów – zwiększają przychody [– w miesiącu, w którym odpowiednio została dokonana płatność bez pośrednictwa rachunku płatniczego, został zlecony przelew albo płatność została dokonana z pominięciem mechanizmu podzielonej płatności.] <– w miesiącu, w którym została dokonana płatność bez pośrednictwa rachunku płatniczego.>
 
 3. Przepisy ust. 1 i 2 stosuje się odpowiednio w przypadku:
 
 - **1)** nabycia lub wytworzenia środków trwałych albo nabycia wartości niematerialnych i prawnych;
-- **2)** dokonania płatności po zmianie formy opodatkowania na zryczałtowaną formę opodatkowania określoną w ustawie z dnia 24 sierpnia 2006 r. o podatku tonażowym, z tym że zmniejszenie kosztów uzyskania przychodów lub zwiększenie przychodów następuje za rok podatkowy poprzedzający rok podatkowy, w którym nastąpiła zmiana formy opodatkowania.
-
-4. Przepisów ust. 1 pkt 2 i ust. 2 w zakresie, w jakim przepis ten dotyczy płatności dokonanej z naruszeniem ust. 1 pkt 2, nie stosuje się, jeżeli zapłata należności przez podatnika:
-
+- **2)** dokonania płatności po zmianie formy opodatkowania na zryczałtowaną formę opodatkowania określoną w ustawie z dnia 24 sierpnia 2006 r. o podatku tonażowym, z tym że zmniejszenie kosztów uzyskania przychodów lub zwiększenie przychodów następuje za rok podatkowy poprzedzający rok podatkowy, w którym nastąpiła zmiana formy opodatkowania. [4. Przepisów ust. 1 pkt 2 i ust. 2 w zakresie, w jakim przepis ten dotyczy płatności dokonanej z naruszeniem ust. 1 pkt 2, nie stosuje się, jeżeli zapłata należności przez podatnika:
 - **1)** została dokonana przelewem na rachunek inny niż zawarty na dzień zlecenia przelewu w wykazie podmiotów, o którym mowa w art. 96b ust. 1 ustawy o podatku od towarów i usług, a podatnik złożył przy pierwszej zapłacie należności przelewem na ten rachunek zawiadomienie, o którym mowa w art. 117ba § 3 pkt 2 Ordynacji podatkowej, do naczelnika urzędu skarbowego właściwego dla podatnika, który dokonał zapłaty należności, w terminie 7 dni od dnia zlecenia przelewu lub
 - **2)** została dokonana przelewem na rachunek banku lub rachunek spółdzielczej kasy oszczędnościowo-kredytowej:
     - **a)** służący do dokonywania rozliczeń z tytułu nabywanych przez ten bank lub tę kasę wierzytelności pieniężnych lub
@@ -1725,7 +1708,7 @@ source: pdf
     - **c)** prowadzony przez ten bank lub tę kasę w ramach gospodarki własnej, niebędący rachunkiem rozliczeniowym – jeżeli odpowiednio bank, spółdzielcza kasa oszczędnościowo-kredytowa lub podmiot będący wystawcą faktury, wraz z informacją o numerze rachunku do zapłaty, przekazali podatnikowi informację, że rachunek wskazany do zapłaty jest rachunkiem, o którym mowa w lit. a, b lub c, lub
 
 - **3)** została dokonana z zastosowaniem mechanizmu podzielonej płatności, o którym mowa w art. 108a ustawy o podatku od towarów i usług, lub
-- **4)** wynika z faktury dokumentującej czynności z tytułu wewnątrzwspólnotowego nabycia towarów, importu towarów, importu usług lub dostawy towarów rozliczanej przez nabywcę.
+- **4)** wynika z faktury dokumentującej czynności z tytułu wewnątrzwspólnotowego nabycia towarów, importu towarów, importu usług lub dostawy towarów rozliczanej przez nabywcę.]
 
 **Art. 15e.** (uchylony)
 
@@ -2499,7 +2482,7 @@ source: pdf
 
 - **4b)** dochody spółek, których jedynymi udziałowcami (akcjonariuszami) są kościelne osoby prawne – w części przeznaczonej na cele wymienione w pkt 4a lit. b;
 - **4c)** (uchylony) 4d) dochody jednostek organizacyjnych Ochotniczej Straży Pożarnej – w części przeznaczonej na cele statutowe; w tym zakresie jednostki te nie mają obowiązku prowadzenia dokumentacji wymaganej przez przepisy Ordynacji podatkowej;
-- **4e)** (uchylony) 4f) (uchylony) 4g) dochody związków jednostek samorządu terytorialnego – w części przeznaczonej dla tych jednostek;
+- **4e)** (uchylony) 4f) (uchylony) 4g) dochody związków jednostek samorządu terytorialnego, w tym związków metropolitalnych – w części przeznaczonej dla tych jednostek;
 - **4h)** (uchylony) 4i) (uchylony) 4j) (uchylony) 4k) dochody banku prowadzącego kasę mieszkaniową, stanowiące równowartość dochodu uzyskanego przez tę kasę z tytułów określonych w odrębnych przepisach – w części przeznaczonej wyłącznie na realizację wymienionych w tych przepisach celów kasy mieszkaniowej;
 - **4l)** (uchylony) 4ł) (uchylony) 4m) (uchylony) 4n) (uchylony) 4o) (uchylony) 4p) (uchylony) 4pa) dochody Państwowego Funduszu Rehabilitacji Osób Niepełnosprawnych – w części przeznaczonej na cele statutowe, z wyłączeniem działalności gospodarczej;
 - **4r)** (uchylony) 4s) (uchylony) 4t) (uchylony) 4u) dochody Funduszu Składkowego Ubezpieczenia Społecznego Rolników, o którym mowa w przepisach o ubezpieczeniu społecznym rolników – w części przeznaczonej na cele statutowe, z wyłączeniem działalności gospodarczej;
@@ -3563,7 +3546,7 @@ source: pdf
 
 3. Zagraniczną jednostką kontrolowaną jest:
 
-- **1)** zagraniczna jednostka mająca siedzibę lub zarząd lub zarejestrowana lub położona na terytorium lub w kraju wymienionym w przepisach wydanych na podstawie art. 11j ust. 2 lub w obwieszczeniu ministra właściwego do spraw finansów publicznych wydanym na podstawie art. 86a § 10 Ordynacji podatkowej albo
+- **1)** zagraniczna jednostka mająca siedzibę lub zarząd lub zarejestrowana lub położona na terytorium lub w kraju wymienionym w przepisach wydanych na podstawie art. 11j ust. 2 lub w obwieszczeniu ministra właściwego do spraw finansów publicznych wydanym na podstawie art. 86a § 8 Ordynacji podatkowej albo
 - **2)** zagraniczna jednostka mająca siedzibę lub zarząd lub zarejestrowana lub położona na terytorium państwa innego niż wskazane w pkt 1, z którym:
     - **a)** Rzeczpospolita Polska nie ratyfikowała umowy międzynarodowej, w szczególności umowy o unikaniu podwójnego opodatkowania, albo
     - **b)** Unia Europejska nie ratyfikowała umowy międzynarodowej – stanowiącej podstawę do uzyskania od organów podatkowych tego państwa informacji podatkowych, albo
@@ -3725,7 +3708,7 @@ source: pdf
 
 15. Warunki określone w ust. 2 uznaje się również za spełnione, jeżeli:
 
-- **1)** koszty, o których mowa w ust. 3, zaliczane do kosztów uzyskania przychodów, zostały poniesione na rzecz podmiotu powiązanego w rozumieniu art. 11a ust. 1 pkt 4 z podatnikiem mającego siedzibę, zarząd lub miejsce zarejestrowania lub położenia na terytorium lub w kraju wymienionym w przepisach wydanych na podstawie art. 11j ust. 2 lub w obwieszczeniu ministra właściwego do spraw finansów publicznych wydanym na podstawie art. 86a § 10 Ordynacji podatkowej albo mającego siedzibę, zarząd lub miejsce zarejestrowania lub położenia na terytorium państwa, z którym:
+- **1)** koszty, o których mowa w ust. 3, zaliczane do kosztów uzyskania przychodów, zostały poniesione na rzecz podmiotu powiązanego w rozumieniu art. 11a ust. 1 pkt 4 z podatnikiem mającego siedzibę, zarząd lub miejsce zarejestrowania lub położenia na terytorium lub w kraju wymienionym w przepisach wydanych na podstawie art. 11j ust. 2 lub w obwieszczeniu ministra właściwego do spraw finansów publicznych wydanym na podstawie art. 86a § 8 Ordynacji podatkowej albo mającego siedzibę, zarząd lub miejsce zarejestrowania lub położenia na terytorium państwa, z którym:
     - **a)** Rzeczpospolita Polska nie ratyfikowała umowy międzynarodowej, w szczególności umowy o unikaniu podwójnego opodatkowania, stanowiącej podstawę do uzyskania od organów podatkowych tego państwa informacji podatkowych albo
     - **b)** Unia Europejska nie ratyfikowała umowy międzynarodowej stanowiącej podstawę do uzyskania od organów podatkowych tego państwa informacji podatkowych oraz
 
@@ -4076,7 +4059,7 @@ source: pdf
     - **b)** nie jest spółką tworzącą podatkową grupę kapitałową,
     - **c)** nie korzysta ze zwolnień podatkowych, o których mowa w art. 17 ust. 1 pkt 34 i 34a,
     - **d)** prowadzi rzeczywistą działalność gospodarczą, przy czym przepis art. 24a ust. 18 stosuje się odpowiednio,
-    - **e)** udziałów (akcji) w tej spółce nie posiada, pośrednio lub bezpośrednio, udziałowiec (akcjonariusz) mający siedzibę lub zarząd lub zarejestrowany lub położony na terytorium lub w kraju: – wymienionym w przepisach wydanych na podstawie art. 11j ust. 2, – wskazanym w unijnym wykazie jurysdykcji niechętnych współpracy do celów podatkowych przyjmowanym przez Radę Unii Europejskiej, o którym mowa w art. 86a § 10 pkt 1 Ordynacji podatkowej, – z którym Rzeczpospolita Polska nie ratyfikowała umowy międzynarodowej, w szczególności umowy o unikaniu podwójnego opodatkowania, albo Unia Europejska nie ratyfikowała umowy międzynarodowej, stanowiącej podstawę do uzyskania od organów podatkowych tego państwa informacji podatkowych;
+    - **e)** udziałów (akcji) w tej spółce nie posiada, pośrednio lub bezpośrednio, udziałowiec (akcjonariusz) mający siedzibę lub zarząd lub zarejestrowany lub położony na terytorium lub w kraju: – wymienionym w przepisach wydanych na podstawie art. 11j ust. 2, – wskazanym w unijnym wykazie jurysdykcji niechętnych współpracy do celów podatkowych przyjmowanym przez Radę Unii Europejskiej, o którym mowa w art. 86a § 8 pkt 1 Ordynacji podatkowej, – z którym Rzeczpospolita Polska nie ratyfikowała umowy międzynarodowej, w szczególności umowy o unikaniu podwójnego opodatkowania, albo Unia Europejska nie ratyfikowała umowy międzynarodowej, stanowiącej podstawę do uzyskania od organów podatkowych tego państwa informacji podatkowych;
 
 - **3)** spółce zależnej – oznacza to spółkę spełniającą łącznie następujące warunki:
     - **a)** co najmniej 10 % udziałów (akcji) w kapitale tej spółki posiada bezpośrednio na podstawie tytułu własności spółka holdingowa,
@@ -4088,7 +4071,7 @@ source: pdf
 - **4)** zagranicznej spółce zależnej – oznacza to spółkę zależną będącą spółką, która spełnia łącznie następujące warunki:
     - **a)** ma osobowość prawną,
     - **b)** podlega w innym niż Rzeczpospolita Polska państwie opodatkowaniu podatkiem dochodowym od całości swoich dochodów, bez względu na miejsce ich osiągania, i nie korzysta ze zwolnienia z tego opodatkowania,
-    - **c)** nie ma siedziby ani zarządu i nie jest zarejestrowana ani położona na terytorium lub w kraju: – wymienionym w przepisach wydanych na podstawie art. 11j ust. 2, – wskazanym w unijnym wykazie jurysdykcji niechętnych współpracy do celów podatkowych przyjmowanym przez Radę Unii Europejskiej, o którym mowa w art. 86a § 10 pkt 1 Ordynacji podatkowej, – z którym Rzeczpospolita Polska nie ratyfikowała umowy międzynarodowej, w szczególności umowy o unikaniu podwójnego opodatkowania, albo Unia Europejska nie ratyfikowała umowy międzynarodowej, stanowiącej podstawę do uzyskania od organów podatkowych tego państwa informacji podatkowych.
+    - **c)** nie ma siedziby ani zarządu i nie jest zarejestrowana ani położona na terytorium lub w kraju: – wymienionym w przepisach wydanych na podstawie art. 11j ust. 2, – wskazanym w unijnym wykazie jurysdykcji niechętnych współpracy do celów podatkowych przyjmowanym przez Radę Unii Europejskiej, o którym mowa w art. 86a § 8 pkt 1 Ordynacji podatkowej, – z którym Rzeczpospolita Polska nie ratyfikowała umowy międzynarodowej, w szczególności umowy o unikaniu podwójnego opodatkowania, albo Unia Europejska nie ratyfikowała umowy międzynarodowej, stanowiącej podstawę do uzyskania od organów podatkowych tego państwa informacji podatkowych.
 
 2. Przepisy niniejszego rozdziału stosuje się, jeżeli na dzień poprzedzający uzyskanie przychodów z dywidend albo zbycia udziałów (akcji) warunki określone w ust. 1 pkt 1–4 są spełnione nieprzerwanie przez okres co najmniej 2 lat.
 
@@ -5010,7 +4993,7 @@ source: pdf
 
 - **2)** 23 % w roku podatkowym:
     - **a)** rozpoczynającym się w 2027 r. – w przypadku podatnika utworzonego po dniu 31 grudnia 2026 r.,
-    - **b)** następującym bezpośrednio po roku, w którym zastosowano zgodnie z pkt 1 stawkę podatku w wysokości [23 %] <27 %> – w przypadku podatnika utworzonego przed dniem 1 stycznia 2026 r.,
+    - **b)** następującym bezpośrednio po roku, w którym zastosowano zgodnie z pkt 1 stawkę podatku w wysokości 27 % – w przypadku podatnika utworzonego przed dniem 1 stycznia 2026 r.,
     - **c)** kolejno następującym po roku określonym w lit. b – w przypadku gdy łączny dotychczasowy okres opodatkowania stawką 23 % trwał krócej niż dwanaście kolejnych miesięcy kalendarzowych.
 
 2. Podatnicy, o których mowa w art. 19 ust. 1 pkt 4, wpłacający zaliczki w formie uproszczonej na zasadach określonych w art. 25 ust. 6 albo 6a, są obowiązani do wpłaty tych zaliczek w wysokości kwoty określonej zgodnie z tymi przepisami:
@@ -5419,6 +5402,8 @@ source: pdf
 **Art. 38z.** Zwalnia się od podatku dochodowego świadczenie pieniężne, o którym mowa w art. 13 ustawy z dnia 12 marca 2022 r. o pomocy obywatelom Ukrainy w związku z konfliktem zbrojnym na terytorium tego państwa (Dz. U. z 2025 r. poz. 337, 620, 621, 1301 i 1794 oraz z 2026 r. poz. 203).
 
 **Art. 38za.** Zwalnia się od podatku dochodowego kwotę jednorazowego świadczenia pieniężnego za określony miesiąc przeznaczonego na ograniczenie niektórych skutków ekonomicznych związanych z sytuacją ekologiczną na rzece Odrze, o którym mowa w ustawie z dnia 2 września 2022 r. o szczególnym wsparciu podmiotów poszkodowanych w związku z sytuacją ekologiczną na rzece Odrze (Dz. U. z 2023 r. poz. 1392).
+
+**Art. 38zb.** Nie uważa się za koszty uzyskania przychodów podatku od nadzwyczajnych zysków, o którym mowa w ustawie z dnia 18 września 2026 r. o podatku od nadzwyczajnych zysków osiągniętych w okresie od marca 2026 r. do marca 2027 r. ze zbycia paliw ciekłych (Dz. U. poz. 1287).
 
 **Art. 39.**
 

@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 6 lipca 1982 r. o radcach prawnych.*
 
-Łącznie: **662** orzeczeń
-(pominięto 712 orzeczeń sądów rejonowych)
+Łącznie: **679** orzeczeń
+(pominięto 732 orzeczeń sądów rejonowych)
 
 ## art. 1 (5)
 
@@ -112,7 +112,7 @@ Orzeczenia powołujące: *Ustawa z dnia 6 lipca 1982 r. o radcach prawnych.*
 
 - 2017-07-04 | SO | [III APa 39/16](https://www.saos.org.pl/judgments/310215) | Wyrok
 
-## art. 6 (74)
+## art. 6 (77)
 
 - 2003-11-26 | TK | [SK 22/02](https://www.saos.org.pl/judgments/106381) | Wyrok ★
 - 2002-05-21 | TK | [K 30/01](https://www.saos.org.pl/judgments/106033) | Wyrok ★
@@ -155,6 +155,8 @@ Orzeczenia powołujące: *Ustawa z dnia 6 lipca 1982 r. o radcach prawnych.*
 - 2012-09-05 | SO | [III AUa 788/12](https://www.saos.org.pl/judgments/9600) | Wyrok
 - 2022-05-27 | SO | [III AUa 2210/20](https://www.saos.org.pl/judgments/504857) | Uzasadnienie
 - 2022-05-27 | SO | [III AUa 2005/20](https://www.saos.org.pl/judgments/485888) | Uzasadnienie
+- 2026-01-19 | SO | [XV Ca 941/24](https://www.saos.org.pl/judgments/557281) | Wyrok
+- 2025-06-27 | SO | [XV Ca 2046/24](https://www.saos.org.pl/judgments/557279) | Wyrok
 - 2024-02-23 | SO | [I C 1348/23](https://www.saos.org.pl/judgments/495836) | Wyrok
 - 2024-01-08 | SO | [VII Pa 23/23](https://www.saos.org.pl/judgments/511828) | Wyrok
 - 2019-10-14 | SO | [XII C 708/19](https://www.saos.org.pl/judgments/401831) | Wyrok
@@ -182,6 +184,7 @@ Orzeczenia powołujące: *Ustawa z dnia 6 lipca 1982 r. o radcach prawnych.*
 - 2019-12-06 | SO | [XV Ca 1116/19](https://www.saos.org.pl/judgments/417031) | Postanowienie
 - 2018-08-09 | SO | [VI Cz 872/18](https://www.saos.org.pl/judgments/349561) | Postanowienie
 - 2017-01-27 | SO | [II Ca 1071/16](https://www.saos.org.pl/judgments/305061) | Postanowienie
+- 2026-10-05 | SO | [III Ca 1474/25](https://www.saos.org.pl/judgments/553299) | Uzasadnienie
 - 2025-07-17 | SO | [VI C 1401/24](https://www.saos.org.pl/judgments/533058) | Uzasadnienie
 - 2018-05-08 | SO | [III Ca 441/18](https://www.saos.org.pl/judgments/351201) | Uzasadnienie
 - 2017-03-23 | SO | [X GC 994/16](https://www.saos.org.pl/judgments/320513) | Zarządzenie
@@ -240,13 +243,14 @@ Orzeczenia powołujące: *Ustawa z dnia 6 lipca 1982 r. o radcach prawnych.*
 
 - 1998-08-25 | SN | [I PKN 251/98](https://www.saos.org.pl/judgments/78491) | Wyrok ★
 
-## art. 11 (9)
+## art. 11 (10)
 
 - 1999-03-05 | SN | [I PKN 621/98](https://www.saos.org.pl/judgments/78882) | Wyrok ★
 - 2022-10-26 | SO | [V ACa 61/22](https://www.saos.org.pl/judgments/480181) | Wyrok
 - 2018-07-10 | SO | [I ACa 1601/17](https://www.saos.org.pl/judgments/364095) | Wyrok
 - 2018-01-23 | SO | [I ACa 879/17](https://www.saos.org.pl/judgments/349111) | Wyrok
 - 2017-05-10 | SO | [I ACa 1652/16](https://www.saos.org.pl/judgments/339191) | Wyrok
+- 2016-07-07 | SO | [I ACa 124/16](https://www.saos.org.pl/judgments/547826) | Wyrok
 - 2016-01-28 | SO | [I ACa 809/15](https://www.saos.org.pl/judgments/284201) | Wyrok
 - 2014-11-25 | SO | [I ACa 803/14](https://www.saos.org.pl/judgments/126681) | Wyrok
 - 2014-09-26 | SO | [I ACa 351/14](https://www.saos.org.pl/judgments/65693) | Wyrok
@@ -286,7 +290,7 @@ Orzeczenia powołujące: *Ustawa z dnia 6 lipca 1982 r. o radcach prawnych.*
 - 2000-05-25 | SN | [I PKN 649/99](https://www.saos.org.pl/judgments/79720) | Wyrok ★
 - 1997-11-03 | SN | [I PKN 335/97](https://www.saos.org.pl/judgments/77887) | Wyrok ★
 
-## art. 17 (8)
+## art. 17 (9)
 
 - 2000-11-16 | SN | [I PKN 84/00](https://www.saos.org.pl/judgments/80057) | Wyrok ★
 - 2020-12-16 | SO | [III AUa 48/20](https://www.saos.org.pl/judgments/473808) | Wyrok
@@ -296,6 +300,7 @@ Orzeczenia powołujące: *Ustawa z dnia 6 lipca 1982 r. o radcach prawnych.*
 - 2023-11-29 | SO | [VII Pa 29/23](https://www.saos.org.pl/judgments/511833) | Wyrok
 - 2022-05-18 | SO | [VII P 29/19](https://www.saos.org.pl/judgments/474318) | Wyrok
 - 2021-08-31 | SO | [VII Pa 46/20](https://www.saos.org.pl/judgments/450089) | Wyrok
+- 2026-06-23 | SO | [VIII Pa 6/26](https://www.saos.org.pl/judgments/548549) | Uzasadnienie
 
 ## art. 18 (11)
 
@@ -311,13 +316,14 @@ Orzeczenia powołujące: *Ustawa z dnia 6 lipca 1982 r. o radcach prawnych.*
 - 2022-06-08 | SO | [VIII Pa 15/22](https://www.saos.org.pl/judgments/470077) | Uzasadnienie
 - 2013-04-03 | SO | [VII Pa 39/13](https://www.saos.org.pl/judgments/52010) | Uzasadnienie
 
-## art. 19 (5)
+## art. 19 (6)
 
 - 2010-12-14 | SN | [I PK 117/10](https://www.saos.org.pl/judgments/93711) | Wyrok ★
 - 2000-05-25 | SN | [I PKN 649/99](https://www.saos.org.pl/judgments/79720) | Wyrok ★
 - 1998-03-26 | SN | [I PKN 3/98](https://www.saos.org.pl/judgments/78212) | Wyrok ★
 - 1997-11-03 | SN | [I PKN 335/97](https://www.saos.org.pl/judgments/77887) | Wyrok ★
 - 2019-04-10 | SO | [VII Pa 17/19](https://www.saos.org.pl/judgments/390222) | Wyrok
+- 2026-06-23 | SO | [VIII Pa 6/26](https://www.saos.org.pl/judgments/548549) | Uzasadnienie
 
 ## art. 21 (8)
 
@@ -358,8 +364,10 @@ Orzeczenia powołujące: *Ustawa z dnia 6 lipca 1982 r. o radcach prawnych.*
 
 - 2015-01-23 | SO | [I ACa 855/14](https://www.saos.org.pl/judgments/129577) | Wyrok
 
-## art. 22(3) (292)
+## art. 22(3) (300)
 
+- 2026-04-10 | SO | [II AKa 48/26](https://www.saos.org.pl/judgments/556936) | Wyrok
+- 2026-03-13 | SO | [II AKa 381/25](https://www.saos.org.pl/judgments/550259) | Wyrok
 - 2025-07-30 | SO | [II AKa 206/25](https://www.saos.org.pl/judgments/542169) | Wyrok
 - 2025-06-04 | SO | [II AKa 102/25](https://www.saos.org.pl/judgments/543164) | Wyrok
 - 2025-02-20 | SO | [II AKa 461/24](https://www.saos.org.pl/judgments/531986) | Wyrok
@@ -371,6 +379,7 @@ Orzeczenia powołujące: *Ustawa z dnia 6 lipca 1982 r. o radcach prawnych.*
 - 2023-02-27 | SO | [I ACa 866/22](https://www.saos.org.pl/judgments/516465) | Wyrok
 - 2023-02-23 | SO | [I ACa 527/21](https://www.saos.org.pl/judgments/494277) | Wyrok
 - 2023-01-30 | SO | [II AKa 467/22](https://www.saos.org.pl/judgments/501153) | Wyrok
+- 2022-12-01 | SO | [II AKa 239/22](https://www.saos.org.pl/judgments/556050) | Wyrok
 - 2022-12-01 | SO | [II AKa 89/22](https://www.saos.org.pl/judgments/501312) | Wyrok
 - 2022-11-17 | SO | [I ACa 1192/22](https://www.saos.org.pl/judgments/493439) | Wyrok
 - 2022-10-12 | SO | [I ACa 538/22](https://www.saos.org.pl/judgments/516440) | Wyrok
@@ -518,6 +527,7 @@ Orzeczenia powołujące: *Ustawa z dnia 6 lipca 1982 r. o radcach prawnych.*
 - 2012-06-20 | SO | [I ACa 1332/11](https://www.saos.org.pl/judgments/9286) | Wyrok
 - 2012-04-04 | SO | [I ACa 248/12](https://www.saos.org.pl/judgments/2064) | Wyrok
 - 2010-10-13 | SO | [III APa 12/10](https://www.saos.org.pl/judgments/46033) | Wyrok
+- 2026-01-13 | SO | [II AKzw 2400/25](https://www.saos.org.pl/judgments/556571) | Postanowienie
 - 2023-08-28 | SO | [II AKzw 971/23](https://www.saos.org.pl/judgments/501422) | Postanowienie
 - 2023-01-18 | SO | [II AKzw 15/23](https://www.saos.org.pl/judgments/501374) | Postanowienie
 - 2021-05-27 | SO | [II AKz 281/21](https://www.saos.org.pl/judgments/470244) | Postanowienie
@@ -530,6 +540,7 @@ Orzeczenia powołujące: *Ustawa z dnia 6 lipca 1982 r. o radcach prawnych.*
 - 2014-03-12 | SO | [I ACz 342/14](https://www.saos.org.pl/judgments/72091) | Postanowienie
 - 2013-09-03 | SO | [III AUa 60/13](https://www.saos.org.pl/judgments/36553) | Postanowienie
 - 2012-12-19 | SO | [III AUa 359/11](https://www.saos.org.pl/judgments/5343) | Postanowienie
+- 2026-08-24 | SO | [II AKa 77/26](https://www.saos.org.pl/judgments/552552) | Uzasadnienie
 - 2022-04-21 | SO | [II AKa 2/22](https://www.saos.org.pl/judgments/490223) | Uzasadnienie
 - 2021-04-28 | SO | [II AKa 206/20](https://www.saos.org.pl/judgments/452565) | Uzasadnienie
 - 2020-11-29 | SO | [II AKa 111/20](https://www.saos.org.pl/judgments/427372) | Uzasadnienie
@@ -546,6 +557,7 @@ Orzeczenia powołujące: *Ustawa z dnia 6 lipca 1982 r. o radcach prawnych.*
 - 2021-10-28 | SO | [VI Ka 431/21](https://www.saos.org.pl/judgments/473992) | Wyrok
 - 2021-10-27 | SO | [II K 31/20](https://www.saos.org.pl/judgments/502963) | Wyrok
 - 2021-03-10 | SO | [VII U 4342/19](https://www.saos.org.pl/judgments/450098) | Wyrok
+- 2020-11-12 | SO | [VI K 88/20](https://www.saos.org.pl/judgments/555957) | Wyrok
 - 2020-05-20 | SO | [II Ca 73/20](https://www.saos.org.pl/judgments/441864) | Wyrok
 - 2020-01-03 | SO | [II K 132/19](https://www.saos.org.pl/judgments/423474) | Wyrok
 - 2019-11-26 | SO | [VII Ka 978/19](https://www.saos.org.pl/judgments/398355) | Wyrok
@@ -562,6 +574,7 @@ Orzeczenia powołujące: *Ustawa z dnia 6 lipca 1982 r. o radcach prawnych.*
 - 2018-04-04 | SO | [II K 52/17](https://www.saos.org.pl/judgments/378255) | Wyrok
 - 2018-03-01 | SO | [II Ca 2388/17](https://www.saos.org.pl/judgments/361088) | Wyrok
 - 2018-02-15 | SO | [VII U 382/16](https://www.saos.org.pl/judgments/361733) | Wyrok
+- 2018-01-24 | SO | [VI K 177/17](https://www.saos.org.pl/judgments/555692) | Wyrok
 - 2017-09-12 | SO | [VII P 30/15](https://www.saos.org.pl/judgments/404056) | Wyrok
 - 2017-08-04 | SO | [VII Ka 498/17](https://www.saos.org.pl/judgments/306651) | Wyrok
 - 2017-07-27 | SO | [III C 1082/16](https://www.saos.org.pl/judgments/314524) | Wyrok
@@ -586,6 +599,7 @@ Orzeczenia powołujące: *Ustawa z dnia 6 lipca 1982 r. o radcach prawnych.*
 - 2018-02-02 | SO | [XV Ca 945/17](https://www.saos.org.pl/judgments/361198) | Postanowienie
 - 2016-12-01 | SO | [II Ca 1860/16](https://www.saos.org.pl/judgments/270300) | Postanowienie
 - 2016-04-28 | SO | [VI Gz 88/16](https://www.saos.org.pl/judgments/222884) | Postanowienie
+- 2026-09-22 | SO | [III Ca 2401/25](https://www.saos.org.pl/judgments/553350) | Uzasadnienie
 - 2025-07-09 | SO | [VIII Pa 73/25](https://www.saos.org.pl/judgments/530191) | Uzasadnienie
 - 2025-05-09 | SO | [II K 897/24](https://www.saos.org.pl/judgments/538930) | Zarządzenie
 - 2025-03-28 | SO | [II K 1030/24](https://www.saos.org.pl/judgments/537863) | Zarządzenie
@@ -708,9 +722,10 @@ Orzeczenia powołujące: *Ustawa z dnia 6 lipca 1982 r. o radcach prawnych.*
 - 2019-06-07 | SO | [VIII U 1763/18](https://www.saos.org.pl/judgments/385180) | Zarządzenie
 - 2019-04-05 | SO | [VIII U 1087/18](https://www.saos.org.pl/judgments/380460) | Zarządzenie
 
-## art. 22(3) § 5 (1)
+## art. 22(3) § 5 (2)
 
 - 2017-07-27 | SO | [III C 1082/16](https://www.saos.org.pl/judgments/314524) | Wyrok
+- 2026-09-22 | SO | [III Ca 2401/25](https://www.saos.org.pl/judgments/553350) | Uzasadnienie
 
 ## art. 22(3) § 6 (24)
 
@@ -796,9 +811,10 @@ Orzeczenia powołujące: *Ustawa z dnia 6 lipca 1982 r. o radcach prawnych.*
 - 2014-06-17 | SO | [III Ca 1746/13](https://www.saos.org.pl/judgments/56527) | Uzasadnienie
 - 2014-05-14 | SO | [III Ca 1565/13](https://www.saos.org.pl/judgments/54397) | Uzasadnienie
 
-## art. 22(3) § 13 (1)
+## art. 22(3) § 13 (2)
 
 - 2017-01-13 | SO | [II Ca 2208/16](https://www.saos.org.pl/judgments/270313) | Wyrok
+- 2026-09-22 | SO | [III Ca 2401/25](https://www.saos.org.pl/judgments/553350) | Uzasadnienie
 
 ## art. 22(3) § 14 (2)
 
@@ -817,7 +833,7 @@ Orzeczenia powołujące: *Ustawa z dnia 6 lipca 1982 r. o radcach prawnych.*
 - 2025-07-09 | SO | [VIII Pa 73/25](https://www.saos.org.pl/judgments/530191) | Uzasadnienie
 - 2014-03-20 | SO | [VII Ua 16/14](https://www.saos.org.pl/judgments/41607) | Uzasadnienie
 
-## art. 22(3) § 16 (14)
+## art. 22(3) § 16 (15)
 
 - 2024-10-11 | SO | [V ACa 1822/23](https://www.saos.org.pl/judgments/545715) | Wyrok
 - 2019-03-19 | SO | [I ACa 676/18](https://www.saos.org.pl/judgments/390053) | Wyrok
@@ -829,6 +845,7 @@ Orzeczenia powołujące: *Ustawa z dnia 6 lipca 1982 r. o radcach prawnych.*
 - 2014-12-22 | SO | [I ACa 994/14](https://www.saos.org.pl/judgments/128202) | Wyrok
 - 2017-01-13 | SO | [II Ca 2208/16](https://www.saos.org.pl/judgments/270313) | Wyrok
 - 2016-03-16 | SO | [VI K 185/15](https://www.saos.org.pl/judgments/219417) | Wyrok
+- 2026-09-22 | SO | [III Ca 2401/25](https://www.saos.org.pl/judgments/553350) | Uzasadnienie
 - 2018-09-17 | SO | [III Ca 873/18](https://www.saos.org.pl/judgments/361913) | Uzasadnienie
 - 2017-12-15 | SO | [III Ca 1766/17](https://www.saos.org.pl/judgments/333870) | Uzasadnienie
 - 2017-11-06 | SO | [III Ca 1341/17](https://www.saos.org.pl/judgments/323827) | Uzasadnienie
@@ -847,10 +864,11 @@ Orzeczenia powołujące: *Ustawa z dnia 6 lipca 1982 r. o radcach prawnych.*
 
 - 2021-10-27 | SO | [II K 31/20](https://www.saos.org.pl/judgments/502963) | Wyrok
 
-## art. 22(4) (8)
+## art. 22(4) (9)
 
 - 2020-12-16 | SO | [III AUa 48/20](https://www.saos.org.pl/judgments/473808) | Wyrok
 - 2017-09-19 | SO | [III AUa 1079/17](https://www.saos.org.pl/judgments/317494) | Wyrok
+- 2024-02-19 | SO | [VI P 165/22](https://www.saos.org.pl/judgments/551668) | Wyrok
 - 2024-02-14 | SO | [VII P 23/22](https://www.saos.org.pl/judgments/511784) | Wyrok
 - 2023-11-29 | SO | [VII Pa 29/23](https://www.saos.org.pl/judgments/511833) | Wyrok
 - 2022-05-18 | SO | [VII P 29/19](https://www.saos.org.pl/judgments/474318) | Wyrok
@@ -1287,7 +1305,7 @@ Orzeczenia powołujące: *Ustawa z dnia 6 lipca 1982 r. o radcach prawnych.*
 
 - 2020-09-30 | SO | [VIII U 4887/19](https://www.saos.org.pl/judgments/422121) | Zarządzenie
 
-## (ogólnie) (40)
+## (ogólnie) (43)
 
 - 2023-03-15 | SO | [II AKa 352/22](https://www.saos.org.pl/judgments/500997) | Wyrok
 - 2021-10-26 | SO | [I ACa 320/21](https://www.saos.org.pl/judgments/527261) | Wyrok
@@ -1310,6 +1328,7 @@ Orzeczenia powołujące: *Ustawa z dnia 6 lipca 1982 r. o radcach prawnych.*
 - 2012-10-23 | SO | [I ACa 558/12](https://www.saos.org.pl/judgments/2635) | Wyrok
 - 2018-05-17 | SO | [V AGz 359/18](https://www.saos.org.pl/judgments/340258) | Postanowienie
 - 2015-03-31 | SO | [I ACa 376/14](https://www.saos.org.pl/judgments/202379) | Postanowienie
+- 2026-07-17 | SO | [II K 85/26](https://www.saos.org.pl/judgments/556974) | Wyrok
 - 2023-08-07 | SO | [VIII GC 65/23](https://www.saos.org.pl/judgments/512797) | Wyrok
 - 2019-09-13 | SO | [VII P 11/18](https://www.saos.org.pl/judgments/420443) | Wyrok
 - 2019-06-06 | SO | [VII U 741/18](https://www.saos.org.pl/judgments/398076) | Wyrok
@@ -1323,6 +1342,8 @@ Orzeczenia powołujące: *Ustawa z dnia 6 lipca 1982 r. o radcach prawnych.*
 - 2014-11-13 | SO | [V Pa 131/14](https://www.saos.org.pl/judgments/74497) | Wyrok
 - 2014-07-17 | SO | [I C 911/13](https://www.saos.org.pl/judgments/59851) | Wyrok
 - 2014-03-31 | SO | [I C 740/12](https://www.saos.org.pl/judgments/145357) | Wyrok
+- 2026-09-28 | SO | [III Ca 912/26](https://www.saos.org.pl/judgments/553423) | Uzasadnienie
+- 2026-07-17 | SO | [II K 85/26](https://www.saos.org.pl/judgments/556975) | Uzasadnienie
 - 2023-07-25 | SO | [VII C 185/23](https://www.saos.org.pl/judgments/516258) | Zarządzenie
 - 2022-11-17 | SO | [III Ca 550/22](https://www.saos.org.pl/judgments/491395) | Uzasadnienie
 - 2022-02-17 | SO | [VIII U 1662/21](https://www.saos.org.pl/judgments/461145) | Zarządzenie

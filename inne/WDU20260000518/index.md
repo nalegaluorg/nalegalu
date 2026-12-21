@@ -22,8 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-04-09 |
 | Data wydania | 2026-04-15 |
-| Wejście w życie | 2026-04-30 |
-| Ostatnia zmiana | 2026-04-16 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000518) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/518/text.pdf) |
 
 1) podmiot podstawowy wraz z rozszerzeniem (4 znaki)

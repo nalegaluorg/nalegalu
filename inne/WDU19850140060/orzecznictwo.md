@@ -2,10 +2,10 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 21 marca 1985 r. o drogach publicznych.*
 
-Łącznie: **706** orzeczeń
-(pominięto 884 orzeczeń sądów rejonowych)
+Łącznie: **713** orzeczeń
+(pominięto 895 orzeczeń sądów rejonowych)
 
-## art. 1 (21)
+## art. 1 (23)
 
 - 1990-05-08 | TK | [K 1/90](https://www.saos.org.pl/judgments/205438) | Wyrok ★
 - 2012-03-28 | SN | [V CSK 144/11](https://www.saos.org.pl/judgments/97691) | Wyrok ★
@@ -26,10 +26,12 @@ Orzeczenia powołujące: *Ustawa z dnia 21 marca 1985 r. o drogach publicznych.*
 - 2014-10-09 | SO | [XII C 676/14](https://www.saos.org.pl/judgments/73859) | Wyrok
 - 2024-02-08 | SO | [II Ca 314/23](https://www.saos.org.pl/judgments/525374) | Postanowienie
 - 2018-03-27 | SO | [V Ca 67/17](https://www.saos.org.pl/judgments/335241) | Postanowienie
+- 2026-10-21 | SO | [II K 186/25](https://www.saos.org.pl/judgments/556954) | Uzasadnienie
+- 2026-09-08 | SO | [II K 509/26](https://www.saos.org.pl/judgments/556966) | Uzasadnienie
 - 2021-12-22 | SO | [III Ca 869/20](https://www.saos.org.pl/judgments/461733) | Uzasadnienie
 - 2020-03-06 | SO | [II K 487/19](https://www.saos.org.pl/judgments/428723) | Uzasadnienie
 
-## art. 2 (119)
+## art. 2 (120)
 
 - 2012-03-28 | SN | [V CSK 144/11](https://www.saos.org.pl/judgments/97691) | Wyrok ★
 - 2001-02-07 | SN | [V CKN 1490/00](https://www.saos.org.pl/judgments/80322) | Wyrok ★
@@ -130,6 +132,7 @@ Orzeczenia powołujące: *Ustawa z dnia 21 marca 1985 r. o drogach publicznych.*
 - 2014-06-26 | SO | [II Ca 1236/13](https://www.saos.org.pl/judgments/61666) | Postanowienie
 - 2014-02-19 | SO | [I Ns 1187/09](https://www.saos.org.pl/judgments/148598) | Postanowienie
 - 2014-02-18 | SO | [II Ca 1263/13](https://www.saos.org.pl/judgments/145351) | Postanowienie
+- 2026-09-21 | SO | [VII Ns 1058/23](https://www.saos.org.pl/judgments/553114) | Uzasadnienie
 - 2024-06-28 | SO | [III Ca 1542/23](https://www.saos.org.pl/judgments/536442) | Uzasadnienie
 - 2024-04-04 | SO | [III Ca 2310/22](https://www.saos.org.pl/judgments/531876) | Uzasadnienie
 - 2023-04-19 | SO | [III Ca 1329/21](https://www.saos.org.pl/judgments/505587) | Uzasadnienie
@@ -438,9 +441,10 @@ Orzeczenia powołujące: *Ustawa z dnia 21 marca 1985 r. o drogach publicznych.*
 - 2024-04-22 | SO | [VIII Pa 43/24](https://www.saos.org.pl/judgments/512977) | Uzasadnienie
 - 2018-03-02 | SO | [III Ca 1791/17](https://www.saos.org.pl/judgments/348597) | Uzasadnienie
 
-## art. 16 (9)
+## art. 16 (10)
 
 - 2023-09-13 | SO | [I ACa 847/21](https://www.saos.org.pl/judgments/494650) | Wyrok
+- 2021-11-08 | SO | [I AGa 234/21](https://www.saos.org.pl/judgments/556832) | Wyrok
 - 2020-08-04 | SO | [I ACa 955/19](https://www.saos.org.pl/judgments/423815) | Wyrok
 - 2019-11-07 | SO | [I ACa 1093/18](https://www.saos.org.pl/judgments/412263) | Wyrok
 - 2019-07-04 | SO | [I ACa 804/18](https://www.saos.org.pl/judgments/405793) | Wyrok
@@ -560,7 +564,7 @@ Orzeczenia powołujące: *Ustawa z dnia 21 marca 1985 r. o drogach publicznych.*
 - 2014-06-23 | SO | [III Ca 1782/13](https://www.saos.org.pl/judgments/58646) | Uzasadnienie
 - 2014-05-22 | SO | [III Ca 1646/13](https://www.saos.org.pl/judgments/54921) | Uzasadnienie
 
-## art. 20 (216)
+## art. 20 (217)
 
 - 2001-06-26 | TK | [U 6/00](https://www.saos.org.pl/judgments/206145) | Wyrok ★
 - 2024-11-21 | SO | [I ACa 1098/22](https://www.saos.org.pl/judgments/533520) | Wyrok
@@ -722,6 +726,7 @@ Orzeczenia powołujące: *Ustawa z dnia 21 marca 1985 r. o drogach publicznych.*
 - 2014-10-28 | SO | [II Ca 785/14](https://www.saos.org.pl/judgments/72972) | Wyrok
 - 2013-11-27 | SO | [I C 1458/13](https://www.saos.org.pl/judgments/63724) | Wyrok
 - 2013-03-06 | SO | [I Ca 38/13](https://www.saos.org.pl/judgments/137630) | Wyrok
+- 2026-07-27 | SO | [III Ca 1297/25](https://www.saos.org.pl/judgments/553557) | Uzasadnienie
 - 2025-02-14 | SO | [XIII Ga 1077/24](https://www.saos.org.pl/judgments/523644) | Zarządzenie
 - 2024-06-04 | SO | [III Ca 2045/22](https://www.saos.org.pl/judgments/536469) | Uzasadnienie
 - 2024-04-29 | SO | [III Ca 1461/22](https://www.saos.org.pl/judgments/532177) | Uzasadnienie
@@ -899,8 +904,9 @@ Orzeczenia powołujące: *Ustawa z dnia 21 marca 1985 r. o drogach publicznych.*
 
 - 2016-11-24 | SO | [I ACa 874/16](https://www.saos.org.pl/judgments/304394) | Wyrok
 
-## art. 43 (3)
+## art. 43 (4)
 
+- 2025-02-27 | SO | [I ACa 496/23](https://www.saos.org.pl/judgments/552161) | Wyrok
 - 2016-02-05 | SO | [I ACa 1148/15](https://www.saos.org.pl/judgments/211834) | Wyrok
 - 2013-11-14 | SO | [I ACa 470/13](https://www.saos.org.pl/judgments/38213) | Wyrok
 - 2012-12-28 | SO | [I ACa 1050/12](https://www.saos.org.pl/judgments/4797) | Wyrok
@@ -951,8 +957,9 @@ Orzeczenia powołujące: *Ustawa z dnia 21 marca 1985 r. o drogach publicznych.*
 
 - 2019-04-12 | SO | [I ACa 996/16](https://www.saos.org.pl/judgments/382526) | Wyrok
 
-## (ogólnie) (114)
+## (ogólnie) (115)
 
+- 2026-03-24 | SO | [I ACa 1463/23](https://www.saos.org.pl/judgments/552943) | Wyrok
 - 2021-03-24 | SO | [I ACa 434/20](https://www.saos.org.pl/judgments/438049) | Wyrok
 - 2021-03-04 | SO | [I ACa 975/19](https://www.saos.org.pl/judgments/441232) | Wyrok
 - 2019-05-30 | SO | [I AGa 72/18](https://www.saos.org.pl/judgments/429774) | Wyrok

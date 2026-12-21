@@ -2,11 +2,12 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 19 sierpnia 2011 r. o usługach płatniczych*
 
-Łącznie: **182** orzeczeń
-(pominięto 231 orzeczeń sądów rejonowych)
+Łącznie: **191** orzeczeń
+(pominięto 255 orzeczeń sądów rejonowych)
 
-## art. 2 (10)
+## art. 2 (13)
 
+- 2026-01-19 | SO | [I ACa 2348/24](https://www.saos.org.pl/judgments/556809) | Wyrok
 - 2020-10-28 | SO | [III AUa 822/19](https://www.saos.org.pl/judgments/424797) | Wyrok
 - 2019-02-15 | SO | [III AUa 700/17](https://www.saos.org.pl/judgments/378598) | Wyrok
 - 2019-01-22 | SO | [V ACa 1507/17](https://www.saos.org.pl/judgments/379690) | Wyrok
@@ -15,6 +16,8 @@ Orzeczenia powołujące: *Ustawa z dnia 19 sierpnia 2011 r. o usługach płatnic
 - 2024-12-11 | SO | [II Ca 2269/23](https://www.saos.org.pl/judgments/521692) | Wyrok
 - 2021-12-08 | SO | [I C 648/20](https://www.saos.org.pl/judgments/469020) | Wyrok
 - 2018-01-25 | SO | [I C 538/17](https://www.saos.org.pl/judgments/334079) | Wyrok
+- 2026-07-13 | SO | [I C 606/23](https://www.saos.org.pl/judgments/550709) | Zarządzenie
+- 2026-06-25 | SO | [III Ca 409/24](https://www.saos.org.pl/judgments/553736) | Uzasadnienie
 - 2024-07-03 | SO | [I C 583/22](https://www.saos.org.pl/judgments/530520) | Uzasadnienie
 - 2016-08-25 | SO | [II C 1472/16](https://www.saos.org.pl/judgments/358933) | Zarządzenie
 
@@ -186,8 +189,9 @@ Orzeczenia powołujące: *Ustawa z dnia 19 sierpnia 2011 r. o usługach płatnic
 
 - 2020-03-02 | SO | [I AGa 4/19](https://www.saos.org.pl/judgments/414428) | Wyrok
 
-## art. 32 (2)
+## art. 32 (3)
 
+- 2026-01-19 | SO | [I ACa 2348/24](https://www.saos.org.pl/judgments/556809) | Wyrok
 - 2020-03-02 | SO | [I AGa 4/19](https://www.saos.org.pl/judgments/414428) | Wyrok
 - 2025-11-26 | SO | [VI Ca 737/24](https://www.saos.org.pl/judgments/547783) | Wyrok
 
@@ -213,8 +217,10 @@ Orzeczenia powołujące: *Ustawa z dnia 19 sierpnia 2011 r. o usługach płatnic
 
 - 2020-06-23 | SO | [VII U 4831/19](https://www.saos.org.pl/judgments/448205) | Wyrok
 
-## art. 40 (22)
+## art. 40 (26)
 
+- 2026-11-02 | SO | [I ACa 192/26](https://www.saos.org.pl/judgments/556545) | Wyrok
+- 2026-01-19 | SO | [I ACa 2348/24](https://www.saos.org.pl/judgments/556809) | Wyrok
 - 2023-06-30 | SO | [I ACa 785/22](https://www.saos.org.pl/judgments/494583) | Wyrok
 - 2023-04-19 | SO | [I AGa 292/21](https://www.saos.org.pl/judgments/495017) | Wyrok
 - 2020-04-29 | SO | [III AUa 408/20](https://www.saos.org.pl/judgments/462274) | Wyrok
@@ -223,6 +229,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 sierpnia 2011 r. o usługach płatnic
 - 2019-05-22 | SO | [III AUa 1682/18](https://www.saos.org.pl/judgments/457993) | Wyrok
 - 2019-04-05 | SO | [I AGa 176/18](https://www.saos.org.pl/judgments/390063) | Wyrok
 - 2018-08-30 | SO | [VI ACa 509/17](https://www.saos.org.pl/judgments/369076) | Wyrok
+- 2026-03-10 | SO | [I C 433/22](https://www.saos.org.pl/judgments/548008) | Wyrok
 - 2024-12-12 | SO | [I C 209/23](https://www.saos.org.pl/judgments/545158) | Wyrok
 - 2024-12-11 | SO | [II Ca 2269/23](https://www.saos.org.pl/judgments/521692) | Wyrok
 - 2024-06-26 | SO | [I C 356/23](https://www.saos.org.pl/judgments/529596) | Wyrok
@@ -232,6 +239,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 sierpnia 2011 r. o usługach płatnic
 - 2021-12-08 | SO | [I C 648/20](https://www.saos.org.pl/judgments/469020) | Wyrok
 - 2017-04-11 | SO | [V Ca 762/16](https://www.saos.org.pl/judgments/282384) | Wyrok
 - 2017-01-02 | SO | [III C 86/16](https://www.saos.org.pl/judgments/292749) | Wyrok
+- 2026-07-13 | SO | [I C 606/23](https://www.saos.org.pl/judgments/550709) | Zarządzenie
 - 2026-05-04 | SO | [VI C 1081/25](https://www.saos.org.pl/judgments/547427) | Uzasadnienie
 - 2024-02-22 | SO | [III Ca 1133/22](https://www.saos.org.pl/judgments/531306) | Uzasadnienie
 - 2023-06-01 | SO | [VII C 277/22](https://www.saos.org.pl/judgments/511677) | Uzasadnienie
@@ -247,8 +255,10 @@ Orzeczenia powołujące: *Ustawa z dnia 19 sierpnia 2011 r. o usługach płatnic
 - 2021-07-22 | SO | [IV U 423/21](https://www.saos.org.pl/judgments/467050) | Wyrok
 - 2020-11-19 | SO | [IV U 351/20](https://www.saos.org.pl/judgments/466902) | Wyrok
 
-## art. 42 (52)
+## art. 42 (56)
 
+- 2026-11-02 | SO | [I ACa 192/26](https://www.saos.org.pl/judgments/556545) | Wyrok
+- 2026-01-19 | SO | [I ACa 2348/24](https://www.saos.org.pl/judgments/556809) | Wyrok
 - 2024-03-26 | SO | [I ACa 568/22](https://www.saos.org.pl/judgments/521106) | Wyrok
 - 2023-04-19 | SO | [I AGa 292/21](https://www.saos.org.pl/judgments/495017) | Wyrok
 - 2023-03-15 | SO | [I AGa 309/21](https://www.saos.org.pl/judgments/495035) | Wyrok
@@ -280,6 +290,8 @@ Orzeczenia powołujące: *Ustawa z dnia 19 sierpnia 2011 r. o usługach płatnic
 - 2017-01-02 | SO | [III C 86/16](https://www.saos.org.pl/judgments/292749) | Wyrok
 - 2015-12-11 | SO | [I C 1206/14](https://www.saos.org.pl/judgments/252383) | Wyrok
 - 2015-09-28 | SO | [II C 383/15](https://www.saos.org.pl/judgments/183164) | Wyrok
+- 2026-07-13 | SO | [I C 606/23](https://www.saos.org.pl/judgments/550709) | Zarządzenie
+- 2026-06-25 | SO | [III Ca 409/24](https://www.saos.org.pl/judgments/553736) | Uzasadnienie
 - 2025-11-17 | SO | [II C 630/25](https://www.saos.org.pl/judgments/538479) | Uzasadnienie
 - 2024-06-28 | SO | [III Ca 2179/23](https://www.saos.org.pl/judgments/539233) | Uzasadnienie
 - 2024-02-22 | SO | [III Ca 1133/22](https://www.saos.org.pl/judgments/531306) | Uzasadnienie
@@ -323,7 +335,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 sierpnia 2011 r. o usługach płatnic
 - 2016-01-27 | SO | [I C 1908/14](https://www.saos.org.pl/judgments/202556) | Uzasadnienie
 - 2016-01-15 | SO | [I C 307/15](https://www.saos.org.pl/judgments/202606) | Uzasadnienie
 
-## art. 44 (13)
+## art. 44 (14)
 
 - 2021-10-08 | SO | [VII AGa 228/20](https://www.saos.org.pl/judgments/469676) | Wyrok
 - 2018-05-24 | SO | [VI ACa 217/17](https://www.saos.org.pl/judgments/363986) | Wyrok
@@ -335,12 +347,15 @@ Orzeczenia powołujące: *Ustawa z dnia 19 sierpnia 2011 r. o usługach płatnic
 - 2023-02-08 | SO | [VIII C 191/22](https://www.saos.org.pl/judgments/512423) | Wyrok
 - 2022-05-25 | SO | [II C 1313/21](https://www.saos.org.pl/judgments/467408) | Wyrok
 - 2017-01-02 | SO | [III C 86/16](https://www.saos.org.pl/judgments/292749) | Wyrok
+- 2026-06-25 | SO | [III Ca 409/24](https://www.saos.org.pl/judgments/553736) | Uzasadnienie
 - 2023-12-19 | SO | [VI C 961/23](https://www.saos.org.pl/judgments/530166) | Uzasadnienie
 - 2017-07-31 | SO | [III Ca 716/17](https://www.saos.org.pl/judgments/301152) | Uzasadnienie
 - 2017-05-02 | SO | [III Ca 43/17](https://www.saos.org.pl/judgments/286617) | Uzasadnienie
 
-## art. 45 (44)
+## art. 45 (48)
 
+- 2026-11-02 | SO | [I ACa 192/26](https://www.saos.org.pl/judgments/556545) | Wyrok
+- 2026-01-19 | SO | [I ACa 2348/24](https://www.saos.org.pl/judgments/556809) | Wyrok
 - 2023-06-30 | SO | [I ACa 785/22](https://www.saos.org.pl/judgments/494583) | Wyrok
 - 2023-04-19 | SO | [I AGa 292/21](https://www.saos.org.pl/judgments/495017) | Wyrok
 - 2023-03-15 | SO | [I AGa 309/21](https://www.saos.org.pl/judgments/495035) | Wyrok
@@ -368,6 +383,8 @@ Orzeczenia powołujące: *Ustawa z dnia 19 sierpnia 2011 r. o usługach płatnic
 - 2016-06-14 | SO | [I C 1024/14](https://www.saos.org.pl/judgments/281587) | Wyrok
 - 2015-12-11 | SO | [I C 1206/14](https://www.saos.org.pl/judgments/252383) | Wyrok
 - 2015-09-28 | SO | [II C 383/15](https://www.saos.org.pl/judgments/183164) | Wyrok
+- 2026-07-13 | SO | [I C 606/23](https://www.saos.org.pl/judgments/550709) | Zarządzenie
+- 2026-06-25 | SO | [III Ca 409/24](https://www.saos.org.pl/judgments/553736) | Uzasadnienie
 - 2025-11-17 | SO | [II C 630/25](https://www.saos.org.pl/judgments/538479) | Uzasadnienie
 - 2024-06-28 | SO | [III Ca 2179/23](https://www.saos.org.pl/judgments/539233) | Uzasadnienie
 - 2024-02-22 | SO | [III Ca 1133/22](https://www.saos.org.pl/judgments/531306) | Uzasadnienie
@@ -386,8 +403,10 @@ Orzeczenia powołujące: *Ustawa z dnia 19 sierpnia 2011 r. o usługach płatnic
 - 2016-01-27 | SO | [I C 1908/14](https://www.saos.org.pl/judgments/202556) | Uzasadnienie
 - 2016-01-15 | SO | [I C 307/15](https://www.saos.org.pl/judgments/202606) | Uzasadnienie
 
-## art. 46 (58)
+## art. 46 (61)
 
+- 2026-11-02 | SO | [I ACa 192/26](https://www.saos.org.pl/judgments/556545) | Wyrok
+- 2026-01-19 | SO | [I ACa 2348/24](https://www.saos.org.pl/judgments/556809) | Wyrok
 - 2025-07-09 | SO | [I ACa 2151/22](https://www.saos.org.pl/judgments/537531) | Wyrok
 - 2024-07-25 | SO | [I ACa 1638/23](https://www.saos.org.pl/judgments/541801) | Wyrok
 - 2023-12-14 | SO | [I ACa 1534/22](https://www.saos.org.pl/judgments/544338) | Wyrok
@@ -425,6 +444,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 sierpnia 2011 r. o usługach płatnic
 - 2020-11-19 | SO | [IV U 351/20](https://www.saos.org.pl/judgments/466902) | Wyrok
 - 2017-01-02 | SO | [III C 86/16](https://www.saos.org.pl/judgments/292749) | Wyrok
 - 2015-09-28 | SO | [II C 383/15](https://www.saos.org.pl/judgments/183164) | Wyrok
+- 2026-06-25 | SO | [III Ca 409/24](https://www.saos.org.pl/judgments/553736) | Uzasadnienie
 - 2025-11-17 | SO | [II C 630/25](https://www.saos.org.pl/judgments/538479) | Uzasadnienie
 - 2024-06-28 | SO | [III Ca 2179/23](https://www.saos.org.pl/judgments/539233) | Uzasadnienie
 - 2024-02-22 | SO | [III Ca 1133/22](https://www.saos.org.pl/judgments/531306) | Uzasadnienie
@@ -487,11 +507,12 @@ Orzeczenia powołujące: *Ustawa z dnia 19 sierpnia 2011 r. o usługach płatnic
 
 - 2014-05-26 | KIO | [KIO 928/14](https://www.saos.org.pl/judgments/161235) | Wyrok
 
-## art. 59 (12)
+## art. 59 (13)
 
 - 2019-01-09 | SO | [V ACa 3/18](https://www.saos.org.pl/judgments/371659) | Wyrok
 - 2018-02-07 | SO | [I ACa 835/17](https://www.saos.org.pl/judgments/494629) | Wyrok
 - 2017-09-07 | SO | [I C 249/16](https://www.saos.org.pl/judgments/328899) | Wyrok
+- 2026-09-08 | SO | [VIII U 1726/25](https://www.saos.org.pl/judgments/551786) | Uzasadnienie
 - 2024-12-02 | SO | [VIII U 1716/22](https://www.saos.org.pl/judgments/526811) | Uzasadnienie
 - 2024-11-20 | SO | [VIII U 2298/22](https://www.saos.org.pl/judgments/528265) | Uzasadnienie
 - 2024-02-15 | SO | [III Ca 742/22](https://www.saos.org.pl/judgments/529957) | Uzasadnienie
@@ -665,7 +686,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 sierpnia 2011 r. o usługach płatnic
 - 2024-04-19 | SO | [IV K 110/22](https://www.saos.org.pl/judgments/507677) | Wyrok
 - 2024-07-16 | SO | [IV K 110/22](https://www.saos.org.pl/judgments/507678) | Uzasadnienie
 
-## (ogólnie) (37)
+## (ogólnie) (40)
 
 - 2025-07-09 | SO | [III AUa 712/25](https://www.saos.org.pl/judgments/543347) | Wyrok
 - 2024-12-20 | SO | [I ACa 500/24](https://www.saos.org.pl/judgments/544346) | Wyrok
@@ -694,6 +715,9 @@ Orzeczenia powołujące: *Ustawa z dnia 19 sierpnia 2011 r. o usługach płatnic
 - 2015-05-25 | SO | [I C 270/15](https://www.saos.org.pl/judgments/232145) | Wyrok
 - 2015-04-17 | SO | [IV Ua 18/15](https://www.saos.org.pl/judgments/156623) | Wyrok
 - 2014-10-22 | SO | [V U 2200/14](https://www.saos.org.pl/judgments/68557) | Wyrok
+- 2026-10-26 | SO | [VIII U 2711/26](https://www.saos.org.pl/judgments/555576) | Uzasadnienie
+- 2026-06-11 | SO | [III Ca 1522/25](https://www.saos.org.pl/judgments/553566) | Uzasadnienie
+- 2026-05-21 | SO | [VIII U 725/26](https://www.saos.org.pl/judgments/551192) | Uzasadnienie
 - 2025-02-27 | SO | [II K 453/24](https://www.saos.org.pl/judgments/532740) | Uzasadnienie
 - 2022-12-21 | SO | [VIII U 1644/21](https://www.saos.org.pl/judgments/483552) | Zarządzenie
 - 2021-05-17 | SO | [VIII U 2302/20](https://www.saos.org.pl/judgments/441071) | Uzasadnienie

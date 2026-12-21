@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 listopada 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o ochronie konkurencji i konsumentów
 
+*USTAWA z dnia 16 lutego 2007 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2025 poz. 1714 |
@@ -22,13 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-11-07 |
 | Data wydania | 2025-12-05 |
-| Ostatnia zmiana | 2025-12-08 |
+| Ostatnia zmiana | 2026-12-15 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001714) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/1714/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów (Dz. U. z 2024 r. poz. 1616), z uwzględnieniem zmian wprowadzonych ustawą z dnia 9 maja 2025 r. o zmianie niektórych ustaw w celu zapewnienia stosowania przepisów prawa Unii Europejskiej poprawiających funkcjonowanie rynku wewnętrznego (Dz. U. poz. 794) oraz zmian wynikających z przepisów ogłoszonych przed dniem 3 listopada 2025 r.
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje art. 6 ustawy z dnia 9 maja 2025 r. o zmianie niektórych ustaw w celu zapewnienia stosowania przepisów prawa Unii Europejskiej poprawiających funkcjonowanie rynku wewnętrznego (Dz. U. poz. 794), który stanowi: „ Art. 6. Ustawa wchodzi w życie z dniem następującym po dniu ogłoszenia.”. Marszałek Sejmu: S. Hołownia
-USTAWA z dnia 16 lutego 2007 r.
-o ochronie konkurencji i konsumentów
 
 ### DZIAŁ I Przepisy ogólne
 
@@ -101,7 +98,8 @@ o ochronie konkurencji i konsumentów
 - **17)** tajemnicy przedsiębiorstwa – rozumie się przez to tajemnicę przedsiębiorstwa w rozumieniu art. 11 ust. 2 ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji (Dz. U. z 2022 r. poz. 1233 oraz z 2025 r. poz. 794);
 - **18)** Prezesie Urzędu – rozumie się przez to Prezesa Urzędu Ochrony Konkurencji i Konsumentów;
 - **19)** (uchylony)
-- **20)** rozporządzeniu nr 1/2003/WE – rozumie się przez to rozporządzenie Rady nr 1/2003/WE z dnia 16 grudnia 2002 r. w sprawie wprowadzenia w życie reguł konkurencji ustanowionych w art. 81 i 82 Traktatu WE (Dz. Urz. UE L 1 z 04.01.2003, str. 1; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 08, t. 02, str. 205);
+- **20)** rozporządzeniu nr 1/2003/WE – rozumie się przez to rozporządzenie Rady nr 1/2003/WE z dnia 16 grudnia 2002 r. w sprawie wprowadzenia w życie reguł konkurencji ustanowionych w art. 81 i 82 Traktatu WE (Dz. Urz. UE L 1 z 04.01.2003, str. 1; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 08, t. 02, str.
+- **205)** ;
 - **21)** rozporządzeniu nr 139/2004/WE – rozumie się przez to rozporządzenie Rady nr 139/2004/WE z dnia 20 stycznia 2004 r. w sprawie kontroli koncentracji przedsiębiorców (Dz. Urz. UE L 024 z 29.01.2004, str. 1; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 08, t. 03, str. 40);
 - **22)** (uchylony)
 - **23)** rozporządzeniu 2018/302 – rozumie się przez to rozporządzenie Parlamentu Europejskiego i Rady (UE) 2018/302 z dnia 28 lutego 2018 r. w sprawie nieuzasadnionego blokowania geograficznego oraz innych form dyskryminacji klientów ze względu na przynależność państwową, miejsce zamieszkania lub miejsce prowadzenia działalności na rynku wewnętrznym oraz w sprawie zmiany rozporządzeń (WE) nr 2006/2004 oraz (UE) 2017/2394 i dyrektywy 2009/22/WE (Dz. Urz. UE L 60 I z 02.03.2018, str. 1, z późn. zm. );
@@ -263,7 +261,7 @@ o ochronie konkurencji i konsumentów
 2. Obowiązek wynikający z ust. 1 dotyczy zamiaru:
 
 - **1)** połączenia dwóch lub więcej samodzielnych przedsiębiorców;
-- **2)** przejęcia – przez nabycie lub objęcie akcji, innych papierów wartościowych, udziałów lub w jakikolwiek inny sposób – bezpośredniej lub pośredniej kontroli nad jednym lub więcej przedsiębiorcami przez jednego lub więcej przedsiębiorców;
+- **2)** przejęcia – przez nabycie lub objęcie akcji, innych papierów wartościowych, udziałów lub w jakikolwiek inny sposób –bezpośredniej lub pośredniej kontroli nad jednym lub więcej przedsiębiorcami przez jednego lub więcej przedsiębiorców;
 - **3)** utworzenia przez przedsiębiorców wspólnego przedsiębiorcy;
 - **4)** nabycia przez przedsiębiorcę części mienia innego przedsiębiorcy (całości lub części przedsiębiorstwa), jeżeli obrót realizowany przez to mienie w którymkolwiek z dwóch lat obrotowych poprzedzających zgłoszenie przekroczył na terytorium Rzeczypospolitej Polskiej równowartość 10 000 000 euro.
 
@@ -477,6 +475,11 @@ o ochronie konkurencji i konsumentów
 
 2a. Prezes Urzędu jest organem odpowiedzialnym w rozumieniu art. 7 ust. 1 rozporządzenia 2018/302 w zakresie przeciwdziałania praktykom ograniczającym konkurencję oraz praktykom naruszającym zbiorowe interesy konsumentów.
 
+2b. Prezes Urzędu jest właściwym organem, o którym mowa w art. 49 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2065 z dnia 19 października 2022 r. w sprawie jednolitego rynku usług cyfrowych oraz zmiany dyrektywy 2000/31/WE (akt o usługach cyfrowych) (Dz. Urz. UE L 277 z 27.10.2022, str. 1, z późn. zm.), zwanego dalej „rozporządzeniem 2022/2065”, w zakresie:
+
+- **1)** naruszeń przez dostawców platform internetowych obowiązków, o których mowa w rozdziale III w sekcji 4 rozporządzenia 2022/2065;
+- **2)** innych naruszeń przepisów rozporządzenia 2022/2065 skutkujących naruszeniem interesów konsumentów.
+
 3. Prezes Urzędu jest powoływany przez Prezesa Rady Ministrów na pięcioletnią kadencję spośród osób wyłonionych w drodze otwartego i konkurencyjnego naboru. Ta sama osoba nie może być Prezesem Urzędu dłużej niż przez dwie kadencje. Po upływie kadencji Prezes Urzędu pełni swoją funkcję do czasu powołania następcy.
 
 3a. Stanowisko Prezesa Urzędu może zajmować osoba, która:
@@ -488,7 +491,8 @@ o ochronie konkurencji i konsumentów
 - **5)** posiada kompetencje kierownicze;
 - **6)** posiada co najmniej 6-letni staż pracy, w tym co najmniej 3-letni staż pracy na stanowisku kierowniczym;
 - **7)** posiada wykształcenie i wiedzę z zakresu spraw należących do właściwości Prezesa Urzędu;
-- **8)** nie pełniła służby zawodowej ani nie pracowała w organach bezpieczeństwa państwa wymienionych w art. 2 ustawy z dnia 18 października 2006 r. o ujawnianiu informacji o dokumentach organów bezpieczeństwa państwa z lat 1944–1990 oraz treści tych dokumentów (Dz. U. z 2024 r. poz. 1632, 1897 i 1940), ani nie była ich współpracownikiem. 3aa. Prezes Urzędu nie może zajmować innego stanowiska, z wyjątkiem stanowiska dydaktycznego, badawczego lub badawczo-dydaktycznego w uczelni, Polskiej Akademii Nauk, instytucie badawczym lub innym podmiocie prowadzącym działalność naukową, lub stanowiska wykładowcy w Krajowej Szkole Administracji Publicznej im. Prezydenta Rzeczypospolitej Polskiej Lecha Kaczyńskiego, ani wykonywać innych zajęć zarobkowych sprzecznych z obowiązkami Prezesa Urzędu.
+- **8)** nie pełniła służby zawodowej ani nie pracowała w organach bezpieczeństwa państwa wymienionych w art. 2 ustawy z dnia 18 października 2006 r. o ujawnianiu informacji o dokumentach organów bezpieczeństwa państwa z lat 1944–1990 oraz treści tych dokumentów (Dz. U. z 2024 r. poz. 1632, 1897 i
+- **1940)** , ani nie była ich współpracownikiem. 3aa. Prezes Urzędu nie może zajmować innego stanowiska, z wyjątkiem stanowiska dydaktycznego, badawczego lub badawczo-dydaktycznego w uczelni, Polskiej Akademii Nauk, instytucie badawczym lub innym podmiocie prowadzącym działalność naukową, lub stanowiska wykładowcy w Krajowej Szkole Administracji Publicznej im. Prezydenta Rzeczypospolitej Polskiej Lecha Kaczyńskiego, ani wykonywać innych zajęć zarobkowych sprzecznych z obowiązkami Prezesa Urzędu.
 
 3b. Informację o naborze na stanowisko Prezesa Urzędu ogłasza się przez umieszczenie ogłoszenia w miejscu powszechnie dostępnym w siedzibie Urzędu oraz w Biuletynie Informacji Publicznej Urzędu i Biuletynie Informacji Publicznej Kancelarii Prezesa Rady Ministrów. Ogłoszenie powinno zawierać:
 
@@ -572,10 +576,10 @@ o ochronie konkurencji i konsumentów
 - **6)** wykonywanie zadań i kompetencji organu ochrony konkurencji państwa członkowskiego Unii Europejskiej, określonych w rozporządzeniu nr 1/2003/WE oraz w rozporządzeniu nr 139/2004/WE;
 - **7)** wykonywanie zadań i kompetencji właściwego organu oraz jednolitego urzędu łącznikowego państwa członkowskiego Unii Europejskiej, określonych w rozporządzeniu nr 2017/2394;
 - **7a)** wykonywanie zadań określonych w ustawie z dnia 23 września 2016 r. o pozasądowym rozwiązywaniu sporów konsumenckich (Dz. U. poz. 1823);
-- **7b)** wykonywanie zadań organu odpowiedzialnego w rozumieniu art. 7 ust. 1 rozporządzenia 2018/302 w zakresie przeciwdziałania praktykom ograniczającym konkurencję oraz praktykom naruszającym zbiorowe interesy konsumentów;
+- **7b)** wykonywanie zadań organu odpowiedzialnego w rozumieniu art. 7 ust. 1 rozporządzenia 2018/302 w zakresie przeciwdziałania praktykom ograniczającym konkurencję oraz praktykom naruszającym zbiorowe interesy konsumentów; 7ba) wykonywanie zadań właściwego organu określonych w rozporządzeniu 2022/2065, w zakresie określonym w art. 29 ust. 2b;
 - **7c)** wykonywanie zadań i kompetencji właściwego organu państwa członkowskiego odpowiedzialnego za egzekwowanie reguł i przepisów, o których mowa w art. 1 ust. 6 rozporządzenia nr 2022/1925, określonych w tym rozporządzeniu;
-- **7d)** wykonywanie zadań państwa członkowskiego, o których mowa w: z 2024 r. poz. 1320, z późn. zm. ) i w art. 52 ust. 2 pkt 4 ustawy z dnia 21 października 2016 r. o umowie koncesji na roboty budowlane lub usługi (Dz. U. z 2023 r. poz. 140 oraz z 2025 r. poz. 620, 794, 1165 i 1173),
-    - **a)** art. 13 ust. 5, art. 14 ust. 5‒7, art. 36 ust. 1 i art. 38 ust. 3 rozporządzenia nr 2022/2560, w szczególności w zakresie subsydiów zagranicznych zakłócających rynek wewnętrzny w kontekście koncentracji i z wyłączeniem zadań, o których mowa w art. 469 pkt 25 ustawy z dnia 11 września 2019 r. ‒ Prawo zamówień publicznych (Dz. U.
+- **7d)** wykonywanie zadań państwa członkowskiego, o których mowa w: poz. 1320, z późn. zm. ) i w art. 52 ust. 2 pkt 4 ustawy z dnia 21 października 2016 r. o umowie koncesji na roboty budowlane lub usługi (Dz. U. z 2023 r. poz. 140 oraz z 2025 r. poz. 620, 794, 1165 i 1173),
+    - **a)** art. 13 ust. 5, art. 14 ust. 5‒7, art. 36 ust. 1 i art. 38 ust. 3 rozporządzenia nr 2022/2560, w szczególności w zakresie subsydiów zagranicznych zakłócających rynek wewnętrzny w kontekście koncentracji i z wyłączeniem zadań, o których mowa w art. 469 pkt 25 ustawy z dnia 11 września 2019 r. ‒ Prawo zamówień publicznych (Dz. U. z 2024 r.
     - **b)** art. 35 ust. 1 rozporządzenia nr 2022/2560;
 
 - **7e)** pełnienie roli organu państwa członkowskiego właściwego do kontaktu z Komisją Europejską w zakresie informacji, o których mowa w art. 10 ust. 2, ust. 3 lit. c i ust. 4, art. 13 ust. 7 lit. a, art. 14 ust. 4 i art. 35 ust. 3 rozporządzenia nr 2022/2560;
@@ -1065,13 +1069,9 @@ o ochronie konkurencji i konsumentów
 
 2. W przypadku, o którym mowa w ust. 1, Prezes Urzędu może upoważnić do udziału w przesłuchaniu świadka pracownika organu ochrony konkurencji państwa członkowskiego Unii Europejskiej, który wystąpił z wnioskiem o wezwanie świadka.
 
-**Art. 53b.**
+**Art. 53b.** Bez wszczynania odrębnego postępowania Prezes Urzędu może, na wniosek Komisji Europejskiej, w przypadku, o którym mowa w art. 14 ust. 7 rozporządzenia nr 2022/2560, wezwać świadka w celu odebrania od niego zeznań. Przepisy art. 52 ust. 2 i art. 53 stosuje się. Przepisy art. 50 ust. 4 i 5 stosuje się odpowiednio.
 
-- **12)** Bez wszczynania odrębnego postępowania Prezes Urzędu może, na wniosek Komisji Europejskiej, w przypadku, o którym mowa w art. 14 ust. 7 rozporządzenia nr 2022/2560, wezwać świadka w celu odebrania od niego zeznań. Przepisy art. 52 ust. 2 i art. 53 stosuje się. Przepisy art. 50 ust. 4 i 5 stosuje się odpowiednio.
-
-**Art. 53c.**
-
-- **12)** Bez wszczynania odrębnego postępowania Prezes Urzędu może upoważnić pracowników Urzędu do pomocy Komisji Europejskiej w odbieraniu wyjaśnień, o których mowa w art. 22 ust. 2 rozporządzenia nr 2022/1925. Przepisy art. 105a ust. 4 i 6 stosuje się odpowiednio.
+**Art. 53c.** Bez wszczynania odrębnego postępowania Prezes Urzędu może upoważnić pracowników Urzędu do pomocy Komisji Europejskiej w odbieraniu wyjaśnień, o których mowa w art. 22 ust. 2 rozporządzenia nr 2022/1925. Przepisy art. 105a ust. 4 i 6 stosuje się odpowiednio.
 
 **Art. 54.**
 
@@ -1133,9 +1133,7 @@ o ochronie konkurencji i konsumentów
 
 2. W przesłuchaniu, o którym mowa w ust. 1, może wziąć udział upoważniony pracownik organu ochrony konkurencji państwa członkowskiego Unii Europejskiej, który wystąpił z wnioskiem o przeprowadzenie przesłuchania.
 
-**Art. 61b.**
-
-- **14)** Bez wszczynania odrębnego postępowania Prezes Urzędu może, na wniosek Komisji Europejskiej, w przypadku, o którym mowa w art. 14 ust. 7 rozporządzenia nr 2022/2560, zwrócić się o przesłuchanie świadków do właściwego miejscowo sądu rejonowego, jeżeli przemawia za tym charakter dowodu albo poważne niedogodności lub znaczna wysokość kosztów przeprowadzenia dowodu. Przepis art. 61 ust. 1 zdanie drugie stosuje się. Przepisy art. 50 ust. 4 i 5 stosuje się odpowiednio.
+**Art. 61b.** Bez wszczynania odrębnego postępowania Prezes Urzędu może, na wniosek Komisji Europejskiej, w przypadku, o którym mowa w art. 14 ust. 7 rozporządzenia nr 2022/2560, zwrócić się o przesłuchanie świadków do właściwego miejscowo sądu rejonowego, jeżeli przemawia za tym charakter dowodu albo poważne niedogodności lub znaczna wysokość kosztów przeprowadzenia dowodu. Przepis art. 61 ust. 1 zdanie drugie stosuje się. Przepisy art. 50 ust. 4 i 5 stosuje się odpowiednio.
 
 **Art. 62.** (uchylony)
 
@@ -1202,7 +1200,7 @@ o ochronie konkurencji i konsumentów
 
 **Art. 72a.**
 
-- **15)** 1. Organy administracji publicznej, które powzięły informację o możliwości występowania subsydiów zagranicznych mogących zakłócać rynek wewnętrzny, zawiadamiają o tym Prezesa Urzędu, który przekazuje tę informację do Komisji Europejskiej zgodnie z art. 35 ust. 1 rozporządzenia nr 2022/2560.
+1. Organy administracji publicznej, które powzięły informację o możliwości występowania subsydiów zagranicznych mogących zakłócać rynek wewnętrzny, zawiadamiają o tym Prezesa Urzędu, który przekazuje tę informację do Komisji Europejskiej zgodnie z art. 35 ust. 1 rozporządzenia nr 2022/2560.
 
 2. W przypadku gdy informacja, o której mowa w ust. 1, dotyczy postępowania o udzielenie zamówienia i postępowania o zawarcie umowy koncesji, Prezes Urzędu informuje Prezesa Urzędu Zamówień Publicznych o przekazanej informacji, o której mowa w ust. 1.
 
@@ -1281,9 +1279,9 @@ o ochronie konkurencji i konsumentów
 
 3a. W przypadku wniesienia odwołania od decyzji, uwzględniającej ostateczne stanowisko strony o dobrowolnym poddaniu się karze pieniężnej, Prezes Urzędu, nie przekazując akt sądowi, w razie:
 
-- **1)** uznania odwołania za słuszne:
+- **1)** uznania odwołania za słuszne: karę pieniężną nakłada się w wysokości, w jakiej zostałaby ona nałożona, gdyby strona nie poddała się dobrowolnie karze pieniężnej;
     - **a)** uchyla swoją decyzję zgodnie z zasadami określonymi w ust. 3 albo
-    - **b)** zmienia swoją decyzję w całości lub w części zgodnie z zasadami określonymi w ust. 3, zmieniając ją również w zakresie kary pieniężnej; karę pieniężną nakłada się w wysokości, w jakiej zostałaby ona nałożona, gdyby strona nie poddała się dobrowolnie karze pieniężnej;
+    - **b)** zmienia swoją decyzję w całości lub w części zgodnie z zasadami określonymi w ust. 3, zmieniając ją również w zakresie kary pieniężnej;
 
 - **2)** nieuznania odwołania za słuszne – zmienia swoją decyzję w zakresie kary pieniężnej, ustalając ją w wysokości, w jakiej zostałaby nałożona, gdyby strona nie poddała się dobrowolnie karze pieniężnej, o czym niezwłocznie powiadamia stronę, przesyłając jej nową decyzję, od której przysługuje odwołanie.
 
@@ -2146,7 +2144,7 @@ o ochronie konkurencji i konsumentów
 
 1. (uchylony)
 
-2. Środki finansowe pochodzące z kar pieniężnych, o których mowa w art. 106–108, stanowią dochód budżetu państwa, a w przypadku gdy kara pieniężna została nałożona na podmiot, o którym mowa w ustawach, o których mowa w art. 1 ust. 2 ustawy z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym – przychód Funduszu Edukacji Finansowej, o którym mowa w ustawie z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej.
+2. Środki finansowe pochodzące z kar pieniężnych, o których mowa w art. 106– 108, stanowią dochód budżetu państwa, a w przypadku gdy kara pieniężna została nałożona na podmiot, o którym mowa w ustawach, o których mowa w art. 1 ust. 2 ustawy z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym – przychód Funduszu Edukacji Finansowej, o którym mowa w ustawie z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej.
 
 3. Karę pieniężną uiszcza się w terminie 14 dni od dnia uprawomocnienia się decyzji Prezesa Urzędu.
 

@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 29 czerwca 1995 r. o statystyce publicznej.*
 
 Łącznie: **74** orzeczeń
-(pominięto 39 orzeczeń sądów rejonowych)
+(pominięto 42 orzeczeń sądów rejonowych)
 
 ## art. 1 (1)
 

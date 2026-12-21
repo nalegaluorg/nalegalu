@@ -11,7 +11,7 @@ domain: null
 source: pdf
 ---
 
-# RZECZYPOSPOLITEJ POLSKIEJ Poz. 1256 ROZPORZĄDZENIE PREZESA RADY MINISTRÓW z dnia 9 lipca 2020 r.
+# DZIENNIK USTAW RZECZYPOSPOLITEJ  POLSKIEJ Poz. 1256 Warszawa, dnia 17 lipca 2020 r.
 
 | Pole | Wartość |
 |---|---|
@@ -25,41 +25,43 @@ source: pdf
 | Ostatnia zmiana | 2024-03-14 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20200001256) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2020/1256/text.pdf) |
 
+ROZPORZĄDZENIE PREZESA RADY MINISTRÓW z dnia 9 lipca 2020 r.
 w sprawie wzorów zaświadczeń stwierdzających odbycie szkolenia w zakresie ochrony informacji niejawnych oraz sposobu rozliczania kosztów przeprowadzenia szkolenia przez Agencję Bezpieczeństwa Wewnętrznego lub Służbę Kontrwywiadu Wojskowego Na podstawie art. 20 ust. 2 ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych (Dz. U. z 2019 r. poz. 742) zarządza się, co następuje:
-
-**§ 1.**
-
-1. Ustala się wzór zaświadczenia stwierdzającego odbycie szkolenia w zakresie ochrony informacji niejawnych, wydawanego przez:
-
-- **1)** Agencję Bezpieczeństwa Wewnętrznego, zwaną dalej „ABW”, albo Służbę Kontrwywiadu Wojskowego, zwaną dalej „SKW” – pełnomocnikom do spraw ochrony informacji niejawnych, zwanym dalej „pełnomocnikami ochrony”, i ich zastępcom oraz osobom przewidzianym na te stanowiska;
-- **2)** ABW albo SKW – przedsiębiorcom wykonującym działalność jednoosobowo, kierownikom przedsiębiorców, u których nie zatrudniono pełnomocników ochrony, kierownikom jednostek organizacyjnych, w których są przetwarzane informacje niejawne o klauzuli „ściśle tajne” lub „tajne”, oraz posłom i senatorom;
-- **3)** pełnomocników ochrony – pozostałym osobom zatrudnionym, pełniącym służbę lub wykonującym czynności zlecone w jednostce organizacyjnej.
-
+§ 1. 1. Ustala się wzór zaświadczenia stwierdzającego odbycie szkolenia w zakresie ochrony informacji niejawnych, wydawanego przez:
+1) Agencję Bezpieczeństwa Wewnętrznego, zwaną dalej „ABW”, albo Służbę Kontrwywiadu Wojskowego, zwaną dalej „SKW” – pełnomocnikom do spraw ochrony informacji niejawnych, zwanym dalej „pełnomocnikami ochrony”, i ich zastępcom oraz osobom przewidzianym na te stanowiska;
+2) ABW albo SKW – przedsiębiorcom wykonującym działalność jednoosobowo, kierownikom przedsiębiorców, u któ rych nie zatrudniono pełnomocników ochrony, kierownikom jednostek organizacyjnych, w których są przetwarzane informacje niejawne o klauzuli „ściśle tajne” lub „tajne”, oraz posłom i senatorom;
+3) pełnomocników ochrony – pozostałym osobom zatrudnionym, pełniącym służbę lub wykonującym czynności zlecone w jednostce organizacyjnej.
 2. Wzór zaświadczenia, o którym mowa w ust. 1:
-
-- **1)** pkt 1, jest określony w załączniku nr 1 do rozporządzenia;
-- **2)** pkt 2, jest określony w załączniku nr 2 do rozporządzenia;
-- **3)** pkt 3, jest określony w załączniku nr 3 do rozporządzenia.
-
-**§ 2.**
-
-1. Zaświadczenia, o których mowa w § 1 ust. 1 pkt 1 i 2, sporządza się na papierze offsetowym w kolorze jasnożółtym, formatu A4, z tłem rastrowanym i z tekstem o treści „Agencja Bezpieczeństwa Wewnętrznego” albo „Służba Kontrwywiadu Wojskowego” – w zależności od organu, który przeprowadził szkolenie.
-
+1) pkt 1, jest określony w załączniku nr 1 do rozporządzenia;
+2) pkt 2, jest określony w załączniku nr 2 do rozporządzenia;
+3) pkt 3, jest określony w załączniku nr 3 do rozporządzenia.
+§ 2. 1. Zaświadczenia, o których mowa w § 1 ust. 1 pkt 1 i 2, sporządza się na papierze offsetowym w kolorze jasnożół tym, formatu A4, z tłem rastrowanym i z tekstem o treści „Agencja Bezpieczeństwa Wewnętrznego” albo „Służba Kontr wywiadu Wojskowego” – w zależności od organu, który przeprowadził szkolenie.
 2. Zaświadczenia, o których mowa w § 1 ust. 1 pkt 3, sporządza się na papierze w kolorze białym, formatu A4.
-
-**§ 3.** ABW albo SKW rozliczają koszty przeprowadzenia szkolenia, o którym mowa w § 1 ust. 1 pkt 1 i 2, określając ich wysokość nieprzekraczającą kwoty, o której mowa w art. 20 ust. 3 ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych, w zależności od każdorazowo ponoszonych kosztów, w szczególności kosztów: wynajmu pomieszczeń dydaktycznych, zaopatrzenia żywnościowego, transportu, diet służbowych, materiałów dydaktycznych, materiałów biurowych, usług pocztowych lub telekomunikacyjnych, pracy osób prowadzących szkolenie i personelu pomocniczego, a także opłat administracyjnych oraz amortyzacji środków trwałych, jeżeli występują opłaty administracyjne lub amortyzacja.
-
-**§ 4.**
-
-1. ABW albo SKW, po przeprowadzeniu szkolenia, o którym mowa w § 1 ust. 1 pkt 1 i 2, wystawia rachunek jednostce organizacyjnej, w której osoba szkolona jest zatrudniona, pełni służbę albo jest przewidziana na stanowisko pełnomocnika ochrony albo jego zastępcy.
-
+§ 3. ABW albo SKW rozliczają koszty przeprowadzenia szkolenia, o którym mowa w § 1 ust. 1 pkt 1 i 2, określając ich wysokość nieprzekraczającą kwoty, o której mowa w art. 20 ust. 3 ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych, w zależności od każdorazowo ponoszonych kosztów, w szczególności kosztów: wynajmu pomieszczeń dydak tycznych, zaopatrzenia żywnościowego, transportu, diet służbowych, materiałów dydaktycznych, materiałów biurowych, usług pocztowych lub telekomunikacyjnych, pracy osób prowadzących szkolenie i personelu pomocniczego, a także opłat administracyjnych oraz amortyzacji środków trwałych, jeżeli występują opłaty administracyjne lub amortyzacja.
+Dokument podpisany przez Krzysztof Madej Data: 2020.07.17 16:39:46 CEST Dziennik Ustaw – 2 – Poz. 1256
+§ 4. 1. ABW albo SKW, po przeprowadzeniu szkolenia, o którym mowa w § 1 ust. 1 pkt 1 i 2, wystawia rachunek jed nostce organizacyjnej, w której osoba szkolona jest zatrudniona, pełni służbę albo jest przewidziana na stanowisko pełno mocnika ochrony albo jego zastępcy.
 2. Jednostka organizacyjna wpłaca kwotę wymienioną w rachunku na rachunek bankowy wskazany przez ABW albo SKW w terminie 21 dni od daty doręczenia tego rachunku.
-
-**§ 5.** Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.
-
-## Załącznik
-
-Załączniki do rozporządzenia Prezesa RadyMinistrów z dnia (poz. ) Załączniknr1 WZÓR ZAŚWIADCZENIE NR _____ stwierdzające odbycie szkolenia w zakresie ochrony informacji niejawnych Stwierdza się, że Pani/Pan*: – imię i nazwisko: – numer PESEL odbyła/odbył* szkolenie w zakresie ochrony: dla pełnomocników do spraw ochrony informacji niejawnych i ich zastępców oraz osób przewidzianych na te stanowiska, na podstawie przepisów ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych (Dz. U. z 2019 r. poz. 742), przeprowadzone przez: Załączniknr2 WZÓR stwierdzające odbycie szkolenia Stwierdza się, że Pani/Pan*: odbyła/odbył* szkolenie w zakresie ochrony: na podstawie przepisów ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych (Dz. U. z 2019 r.
-poz. 742), przeprowadzone przez: wspólnie z pełnomocnikiem do spraw ochrony informacji niejawnych w*: Załączniknr3 WZÓR stwierdzające odbycie szkolenia Stwierdza się, że Pani/Pan*: odbyła/odbył* szkolenie w zakresie ochrony: na podstawie przepisów ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych (Dz. U. z 2019 r.
-poz. 742), zorganizowane przez pełnomocnika do spraw ochrony informacji niejawnych w:
+§ 5. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.1) Prezes Rady Ministrów: M. Morawiecki
+1) Niniejsze rozporządzenie było poprzedzone rozporządzeniem Prezesa Rady Ministrów z dnia 28 grudnia 2010 r. w sprawie wzorów zaświadczeń stwierdzających odbycie szkolenia w zakresie ochrony informacji niejawnych oraz sposobu rozliczania kosztów prze prowadzenia szkolenia przez Agencję Bezpieczeństwa Wewnętrznego lub Służbę Kontrwywiadu Wojskowego (Dz. U. z 2015 r.
+poz. 205), które utraciło moc z dniem 1 października 2018 r. na podstawie art. 129 pkt 1 ustawy z dnia 3 lipca 2018 r. – Przepisy wprowadzające ustawę – Prawo o szkolnictwie wyższym i nauce (Dz. U. poz. 1669, z 2019 r. poz. 39 i 534 oraz z 2020 r. poz. 695, 875 i 1086).
+______________________________________________________________________________________________ Dziennik Ustaw – 3 – Poz. 1256 Załączniki do rozporządzenia Prezesa Rady Ministrów z dnia 9 lipca 2020 r. (poz. 1256) Załącznik nr 1 WZÓR ZAŚWIADCZENIE NR _____ stwierdzające odbycie szkolenia w zakresie ochrony informacji niejawnych Stwierdza się, że Pani/Pan*: – imię i nazwisko: _______________________________________________________________________ – numer PESEL1): _______________________________________________________________________ odbyła/odbył* szkolenie w zakresie ochrony: – informacji niejawnych*, – informacji niejawnych___________________________________________________________________*2) (nazwa organizacji międzynarodowej) dla pełnomocników do spraw ochrony informacji niejawnych i ich zastępców oraz osób przewidzianych na te stanowiska, na podstawie przepisów ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych (Dz. U. z 2019 r. poz. 742), przeprowadzone przez: (nazwa i adres siedziby organu, który przeprowadził szkolenie) .............................................
+mp.
+..........................................................................
+(miejscowość i data) (podpis i imienna pieczątka upoważnionej osoby) * Niepotrzebne skreślić.
+1) W przypadku braku numeru PESEL należy wpisać datę urodzenia.
+2) W przypadku przeszkolenia w zakresie ochrony informacji niejawnych więcej niż jednej organizacji międzynarodowej kolejne ich nazwy, np. Organizacja Traktatu Północnoatlantyckiego, Unia Europejska, Europejska Agencja Kosmiczna, należy wpisać poniżej.
+______________________________________________________________________________________________ ______________________________________________________________________________________________ Dziennik Ustaw – 4 – Poz. 1256 Załącznik nr 2 WZÓR ZAŚWIADCZENIE NR _____ stwierdzające odbycie szkolenia w zakresie ochrony informacji niejawnych Stwierdza się, że Pani/Pan*: – imię i nazwisko: _______________________________________________________________________ – numer PESEL1): _______________________________________________________________________ odbyła/odbył* szkolenie w zakresie ochrony: – informacji niejawnych*, – informacji niejawnych _____________________________________________________________________*2) (nazwa organizacji międzynarodowej) na podstawie przepisów ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych (Dz. U. z 2019 r.
+poz. 742), przeprowadzone przez: (nazwa i adres siedziby organu, który przeprowadził szkolenie) wspólnie z pełnomocnikiem do spraw ochrony informacji niejawnych w*: (nazwa i adres siedziby podmiotu, w którym jest zatrudniony pełnomocnik ochrony) .............................................
+mp.
+..........................................................................
+(miejscowość i data) (podpis i imienna pieczątka upoważnionej osoby) ...........................................................................................................
+(podpis i imienna pieczątka pełnomocnika ochrony lub jego zastępcy) * Niepotrzebne skreślić.
+1) W przypadku braku numeru PESEL należy wpisać datę urodzenia.
+2) W przypadku przeszkolenia w zakresie ochrony informacji niejawnych więcej niż jednej organizacji międzynarodowej kolejne ich nazwy, np. Organizacja Traktatu Północnoatlantyckiego, Unia Europejska, Europejska Agencja Kosmiczna, należy wpisać poniżej.
+______________________________________________________________________________________________ Dziennik Ustaw – 5 – Poz. 1256 Załącznik nr 3 WZÓR ZAŚWIADCZENIE NR _____ stwierdzające odbycie szkolenia w zakresie ochrony informacji niejawnych Stwierdza się, że Pani/Pan*: – imię i nazwisko: _______________________________________________________________________ – numer PESEL1): _______________________________________________________________________ odbyła/odbył* szkolenie w zakresie ochrony: – informacji niejawnych*, – informacji niejawnych _____________________________________________________________________*2) (nazwa organizacji międzynarodowej) na podstawie przepisów ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych (Dz. U. z 2019 r.
+poz. 742), zorganizowane przez pełnomocnika do spraw ochrony informacji niejawnych w: (nazwa i adres siedziby organu, który przeprowadził szkolenie) .............................................
+...........................................................................................................
+(miejscowość i data) (podpis i imienna pieczątka pełnomocnika ochrony lub jego zastępcy) * Niepotrzebne skreślić.
+1) W przypadku braku numeru PESEL należy wpisać datę urodzenia.
+2) W przypadku przeszkolenia w zakresie ochrony informacji niejawnych więcej niż jednej organizacji międzynarodowej kolejne ich nazwy, np. Organizacja Traktatu Północnoatlantyckiego, Unia Europejska, Europejska Agencja Kosmiczna, należy wpisać poniżej.
 

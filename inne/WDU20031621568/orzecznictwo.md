@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami*
 
-Łącznie: **82** orzeczeń
-(pominięto 96 orzeczeń sądów rejonowych)
+Łącznie: **84** orzeczeń
+(pominięto 99 orzeczeń sądów rejonowych)
 
 ## art. 1 (1)
 
@@ -223,16 +223,18 @@ Orzeczenia powołujące: *Ustawa z dnia 23 lipca 2003 r. o ochronie zabytków i 
 
 - 2010-04-09 | SN | [III CSK 336/09](https://www.saos.org.pl/judgments/76343) | Postanowienie
 
-## art. 108 (12)
+## art. 108 (14)
 
 - 2024-09-27 | SO | [II AKa 141/23](https://www.saos.org.pl/judgments/528629) | Wyrok
 - 2015-04-30 | SO | [VI ACa 946/14](https://www.saos.org.pl/judgments/169562) | Wyrok
+- 2026-05-12 | SO | [II K 67/26](https://www.saos.org.pl/judgments/550620) | Wyrok
 - 2024-03-08 | SO | [VI Ka 11/24](https://www.saos.org.pl/judgments/510953) | Wyrok
 - 2022-04-05 | SO | [II K 15/22](https://www.saos.org.pl/judgments/530549) | Wyrok
 - 2021-03-02 | SO | [IV Ka 103/21](https://www.saos.org.pl/judgments/440227) | Wyrok
 - 2019-04-15 | SO | [VI Ka 1382/18](https://www.saos.org.pl/judgments/375628) | Wyrok
 - 2017-02-17 | SO | [II K 284/15](https://www.saos.org.pl/judgments/273151) | Wyrok
 - 2016-05-11 | SO | [V Ka 1591/15](https://www.saos.org.pl/judgments/227365) | Wyrok
+- 2026-05-12 | SO | [II K 67/26](https://www.saos.org.pl/judgments/550621) | Uzasadnienie
 - 2023-12-04 | SO | [VI Ka 1250/22](https://www.saos.org.pl/judgments/510972) | Uzasadnienie
 - 2023-09-25 | SO | [I C 738/22](https://www.saos.org.pl/judgments/539998) | Uzasadnienie
 - 2022-04-21 | SO | [II K 15/22](https://www.saos.org.pl/judgments/530548) | Zarządzenie
@@ -262,6 +264,10 @@ Orzeczenia powołujące: *Ustawa z dnia 23 lipca 2003 r. o ochronie zabytków i 
 ## art. 150 (1)
 
 - 2025-10-30 | SO | [I ACa 1462/24](https://www.saos.org.pl/judgments/536904) | Wyrok
+
+## art. 288 (1)
+
+- 2026-05-12 | SO | [II K 67/26](https://www.saos.org.pl/judgments/550621) | Uzasadnienie
 
 ## art. 379 (1)
 

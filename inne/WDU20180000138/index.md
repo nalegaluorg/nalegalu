@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2017-12-08 |
 | Data wydania | 2018-01-17 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-11-03 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000138) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2018/138/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -539,7 +539,7 @@ source: pdf
 - **4)** dane osoby lub inne dane pozwalające na jednoznaczne określenie podmiotu lub przedmiotu, wobec którego stosowana będzie kontrola operacyjna, ze wskazaniem miejsca lub sposobu jej stosowania;
 - **5)** cel, czas i rodzaj prowadzonej kontroli operacyjnej.
 
-3. Wniosek, o którym mowa w ust. 1, przedstawia się wraz z materiałami uzasadniającymi potrzebę zastosowania kontroli operacyjnej.
+3. Wniosek, o którym mowa w ust. 1, przedstawia się wraz z materiałami uzasadniającymi potrzebę zastosowania kontroli operacyjnej. Na żądanie Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego lub Sądu Okręgowego w Warszawie Komendant SOP załącza do wniosku, w całości albo we wskazanym zakresie, dalsze materiały zgromadzone przed złożeniem wniosku.
 
 4. W przypadkach niecierpiących zwłoki, jeżeli mogłoby to spowodować utratę informacji lub zatarcie albo zniszczenie dowodów przestępstwa, Komendant SOP może zarządzić, po uzyskaniu pisemnej zgody Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego, kontrolę operacyjną, zwracając się jednocześnie do Sądu Okręgowego w Warszawie z wnioskiem o wydanie postanowienia w tej sprawie. W razie nieudzielenia przez Sąd Okręgowy w Warszawie zgody w terminie 5 dni od dnia zarządzenia kontroli operacyjnej Komendant SOP wstrzymuje kontrolę operacyjną oraz dokonuje protokolarnego, komisyjnego zniszczenia materiałów zgromadzonych podczas jej stosowania.
 
@@ -567,7 +567,7 @@ source: pdf
 
 **Art. 46.**
 
-1. Sąd Okręgowy w Warszawie przed wydaniem postanowienia, o którym mowa w art. 42 ust. 1 i 4 oraz art. 44, zapoznaje się z materiałami uzasadniającymi wniosek, w szczególności zgromadzonymi podczas stosowania kontroli operacyjnej zarządzonej w tej sprawie.
+1. Sąd Okręgowy w Warszawie przed wydaniem postanowienia, o którym mowa w art. 42 ust. 1 i 4 oraz art. 44, zapoznaje się z materiałami uzasadniającymi wniosek, w szczególności zgromadzonymi podczas stosowania kontroli operacyjnej zarządzonej w tej sprawie. Postanowienie, o którym mowa w art. 42 ust. 1 i 4 oraz art. 44, sąd uzasadnia.
 
 2. Wnioski, o których mowa w art. 42 ust. 1 i 4 oraz art. 44, Sąd Okręgowy w Warszawie rozpoznaje jednoosobowo, przy czym czynności sądu związane z rozpoznawaniem tych wniosków powinny być realizowane w warunkach przewidzianych dla przekazywania, przechowywania i udostępniania informacji niejawnych oraz z odpowiednim zastosowaniem przepisów wykonawczych wydanych na podstawie art. 181 § 2 Kodeksu postępowania karnego. W posiedzeniu Sądu Okręgowego w Warszawie może wziąć udział wyłącznie Pierwszy Zastępca Prokuratora Generalnego Prokurator Krajowy i przedstawiciel Komendanta SOP.
 
@@ -601,11 +601,13 @@ source: pdf
 
 1. Kontrola operacyjna powinna być zakończona niezwłocznie po ustaniu przyczyn jej zarządzenia, najpóźniej jednak z upływem okresu, na który została wprowadzona.
 
-2. Komendant SOP informuje Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego o wynikach kontroli operacyjnej po jej zakończeniu, a na jego żądanie również o przebiegu tej kontroli.
+2. Komendant SOP informuje Sąd Okręgowy w Warszawie oraz Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego o wynikach kontroli operacyjnej po jej zakończeniu, a na ich żądanie informuje również o przebiegu tej kontroli w trakcie jej trwania, przedstawiając zgromadzone podczas jej stosowania materiały.
 
 3. Jeżeli materiał zgromadzony w sprawie uzasadnia prowadzenie czynności procesowych, wykonuje je Pierwszy Zastępca Prokuratora Generalnego Prokurator Krajowy. Właściwy prokurator może zarządzić ich prowadzenie w całości lub części przez Agencję Bezpieczeństwa Wewnętrznego, w zakresie zadań wynikających z art. 5 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (Dz. U. z 2024 r. poz. 812, 1222, 1562 i 1684), Policję lub Straż Graniczną.
 
-**Art. 50.** Komendant SOP jest obowiązany do wykonania zarządzenia Sądu Okręgowego w Warszawie o zniszczeniu materiałów, o którym mowa w art. 48 ust. 4, oraz niezwłocznego, komisyjnego i protokolarnego zniszczenia materiałów, których wykorzystanie w postępowaniu karnym jest niedopuszczalne. Komendant SOP niezwłocznie informuje Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego o zniszczeniu tych materiałów.
+**Art. 49a.** Sąd Okręgowy w Warszawie oraz Pierwszy Zastępca Prokuratora Generalnego Prokurator Krajowy w ramach nadzoru nad stosowaniem kontroli operacyjnej mogą w każdym czasie, biorąc pod uwagę przesłanki, o których mowa w art. 42 ust. 2 pkt 3 i 5, wydać postanowienie o zakończeniu kontroli operacyjnej. Sąd i Pierwszy Zastępca Prokuratora Generalnego Prokurator Krajowy uzasadniają postanowienie. Na postanowienie sądu Komendantowi SOP oraz Pierwszemu Zastępcy Prokuratora Generalnego Prokuratorowi Krajowemu przysługuje zażalenie. Do zażalenia stosuje się odpowiednio przepisy Kodeksu postępowania karnego.
+
+**Art. 50.** Komendant SOP jest obowiązany do wykonania zarządzenia Sądu Okręgowego w Warszawie o zniszczeniu materiałów, o którym mowa w art. 48 ust. 4, oraz komisyjnego i protokolarnego zniszczenia materiałów, których wykorzystanie w postępowaniu karnym jest niedopuszczalne. Zniszczenia materiałów dokonuje się w ciągu 3 miesięcy od dnia otrzymania zarządzenia sądu. W szczególnie uzasadnionych przypadkach Komendant SOP może ten termin przedłużyć o kolejne 3 miesiące. Komendant SOP niezwłocznie informuje Sąd Okręgowy w Warszawie oraz Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego o zniszczeniu tych materiałów.
 
 **Art. 51.** Osobie, wobec której kontrola operacyjna była stosowana, nie udostępnia się materiałów zgromadzonych podczas trwania tej kontroli.
 
@@ -621,18 +623,15 @@ source: pdf
 
 **Art. 53.**
 
-1. Zgromadzone podczas stosowania kontroli operacyjnej materiały niezawierające dowodów pozwalających na wszczęcie postępowania karnego lub dowodów mających znaczenie dla toczącego się postępowania karnego podlegają niezwłocznemu, komisyjnemu i protokolarnemu zniszczeniu. Zniszczenie materiałów zarządza Komendant SOP.
+1. Zgromadzone podczas stosowania kontroli operacyjnej materiały niezawierające dowodów pozwalających na wszczęcie postępowania karnego lub dowodów mających znaczenie dla toczącego się postępowania karnego podlegają niezwłocznemu, protokolarnemu i komisyjnemu zniszczeniu niepóźniej jednak niż w terminie 3 miesięcy od dnia zakończenia kontroli operacyjnej. W szczególnie uzasadnionych przypadkach Komendant SOP może ten termin przedłużyć o kolejne 3 miesiące. Zniszczenie materiałów zarządza Komendant SOP.
 
-2. O wydaniu i wykonaniu zarządzenia dotyczącego zniszczenia materiałów, o których mowa w ust. 1, Komendant SOP jest obowiązany niezwłocznie poinformować Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego.
+2. O wydaniu i wykonaniu zarządzenia dotyczącego zniszczenia materiałów, o których mowa w ust. 1, Komendant SOP niezwłocznie, niepóźniej jednak niż w terminie 14 dni od dnia wykonania zarządzenia, informuje Sąd Okręgowy w Warszawie oraz Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego.
 
 **Art. 54.**
 
-1. Na postanowienia sądu, o których mowa w:
+1. Na postanowienia sądu, o których mowa w art. 42 ust. 1 i 4 oraz art. 44, Pierwszemu Zastępcy Prokuratora Generalnego Prokuratorowi Krajowemu oraz Komendantowi SOP przysługuje zażalenie. Do zażalenia stosuje się odpowiednio przepisy Kodeksu postępowania karnego.
 
-- **1)** art. 42 ust. 1 i 4 oraz art. 44 – przysługuje Komendantowi SOP zażalenie;
-- **2)** art. 42 ust. 4 – przysługuje Pierwszemu Zastępcy Prokuratora Generalnego Prokuratorowi Krajowemu zażalenie. Do zażalenia stosuje się odpowiednio przepisy Kodeksu postępowania karnego.
-
-2. Minister właściwy do spraw wewnętrznych w porozumieniu z Ministrem Sprawiedliwości, ministrem właściwym do spraw łączności oraz ministrem właściwym do spraw informatyzacji określi, w drodze rozporządzenia, sposób dokumentowania kontroli operacyjnej oraz przechowywania i przekazywania wniosków i zarządzeń, a także przechowywania, przekazywania oraz przetwarzania i niszczenia materiałów uzyskanych podczas stosowania tej kontroli, uwzględniając potrzebę zapewnienia niejawnego charakteru podejmowanych czynności i uzyskanych materiałów, oraz wzory stosowanych druków i rejestrów.
+2. Minister właściwy do spraw wewnętrznych, w porozumieniu z Ministrem Sprawiedliwości, ministrem właściwym do spraw łączności oraz ministrem właściwym do spraw informatyzacji, określi, w drodze rozporządzenia, sposób sporządzania dokumentacji w związku z zarządzeniem kontroli operacyjnej, dokumentowania kontroli operacyjnej, przechowywania i przekazywania wniosków i zarządzeń, a także przechowywania, przekazywania oraz przetwarzania, kopiowania i niszczenia materiałów uzyskanych podczas tej kontroli, zakres danych gromadzonych w rejestrach, o których mowa w art. 52 ust. 1–3, oraz wzory stosowanych druków i rejestrów, mając na względzie potrzebę zapewnienia niejawnego charakteru podejmowanych czynności i uzyskanych materiałów.
 
 **Art. 55.** Minister właściwy do spraw wewnętrznych przedstawia corocznie Sejmowi i Senatowi informację o działalności określonej w art. 42–53. Informacja powinna być przedstawiona Sejmowi i Senatowi do dnia 30 czerwca roku następującego po roku objętym tą informacją.
 
@@ -1075,7 +1074,7 @@ source: pdf
 
 **Art. 81b.**
 
-1. Komendant SOP realizuje w stosunku do funkcjonariusza pełniącego służbę w formie zdalnej obowiązki określone w art. 134–136 w czasie pełnienia przez niego służby w formie zdalnej, z wyłączeniem obowiązków określonych w art. 208 § 1, art. 209 1 –209 , art. 210 § 1–5, art. 212 pkt 1 i 4, art. 213, art. 214 i art. 233 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6 Kodeksu pracy.
+1. Komendant SOP realizuje w stosunku do funkcjonariusza pełniącego służbę w formie zdalnej obowiązki określone w art. 134–136 w czasie pełnienia przez niego służby w formie zdalnej, z wyłączeniem obowiązków określonych w art. 208 § 1, art. 209 –209 , art. 210 § 1–5, art. 212 pkt 1 i 4, art. 213, art. 214 i art. 233 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6 Kodeksu pracy.
 
 2. Komendant SOP lub osoba przez niego upoważniona przed rozpoczęciem przez funkcjonariusza służby pełnionej w formie zdalnej przekazuje funkcjonariuszowi pełniącemu służbę w formie zdalnej informacje dotyczące:
 
@@ -1159,7 +1158,7 @@ source: pdf
 
 **Art. 87.**
 
-1. Funkcjonariuszowi przysługują uprawnienia pracownika związane z rodzicielstwem określone w Kodeksie pracy, z wyjątkiem art. 186 i art. 188 1 , jeżeli przepisy niniejszej ustawy nie stanowią inaczej.
+1. Funkcjonariuszowi przysługują uprawnienia pracownika związane z rodzicielstwem określone w Kodeksie pracy, z wyjątkiem art. 186 i art. 188 , jeżeli przepisy niniejszej ustawy nie stanowią inaczej.
 
 2. Jeżeli oboje rodzice lub opiekunowie są funkcjonariuszami albo jedno z nich jest funkcjonariuszem, a drugie pozostaje w stosunku pracy, z uprawnień, o których mowa w ust. 1, może korzystać jedno z nich.
 
@@ -1748,7 +1747,7 @@ source: pdf
 
 5. Funkcjonariusz jest obowiązany do przestrzegania przepisów i zasad bezpieczeństwa i higieny służby.
 
-6. W zakresie określonym w ust. 1–4 stosuje się odpowiednio przepisy działu dziesiątego Kodeksu pracy, z wyłączeniem przepisów art. 209 § 2, art. 210, art. 229 § 1–7, art. 230–232, art. 234 § 2–3 , art. 235–235 , art. 237, art. 237 1 , art. 237 § 1 pkt 1 i § 2–4, art. 237 § 1, art. 237 § 3 oraz art. 237 § 1 pkt 2.
+6. W zakresie określonym w ust. 1–4 stosuje się odpowiednio przepisy działu dziesiątego Kodeksu pracy, z wyłączeniem przepisów art. 209 § 2, art. 210, art. 229 § 1–7, art. 230–232, art. 234 § 2–3 , art. 235–235 , art. 237, art. 237 , art. 237 § 1 pkt 1 i § 2–4, art. 237 § 1, art. 237 § 3 oraz art. 237 § 1 pkt 2.
 
 7. W przypadku gdy warunki pełnienia służby nie odpowiadają przepisom bezpieczeństwa i higieny służby oraz stwarzają bezpośrednie zagrożenie dla zdrowia lub życia funkcjonariusza albo gdy wykonywane przez niego obowiązki grożą takim niebezpieczeństwem innym osobom, funkcjonariusz ma prawo powstrzymać się od wykonywania czynności służbowych, o czym niezwłocznie zawiadamia bezpośredniego przełożonego.
 
@@ -2963,8 +2962,7 @@ source: pdf
 - **2)** oddawania krwi lub jej składników w jednostkach organizacyjnych publicznej służby krwi lub z powodu okresowego badania lekarskiego dawców krwi;
 - **3)** konieczności osobistego sprawowania opieki nad chorym dzieckiem własnym lub małżonka funkcjonariusza, dzieckiem przysposobionym, dzieckiem przyjętym na wychowanie i utrzymanie, do ukończenia przez nie 14. roku życia;
 - **4)** konieczności osobistego sprawowania opieki nad chorym członkiem rodziny; za członków rodziny uważa się małżonka, rodziców, rodzica dziecka funkcjonariusza, ojczyma, macochę, teściów, dziadków, wnuki, rodzeństwo oraz dzieci w wieku powyżej 14 lat, jeżeli pozostają we wspólnym gospodarstwie domowym z funkcjonariuszem w okresie sprawowania nad nimi opieki;
-- **5)** konieczności osobistego sprawowania opieki nad dzieckiem własnym lub małżonka funkcjonariusza, dzieckiem przysposobionym, dzieckiem przyjętym na wychowanie i utrzymanie, do ukończenia przez nie 8. roku życia, w przypadku:
-    - **a)** nieprzewidzianego zamknięcia żłobka, klubu dziecięcego, przedszkola lub szkoły, do których dziecko uczęszcza, a także w przypadku choroby niani, z którą rodzice mają zawartą umowę uaktywniającą, o której mowa w art. 50 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2024 r. poz. 338, 743 i 858), lub dziennego opiekuna, sprawujących opiekę nad dzieckiem,
+- **5)** konieczności osobistego sprawowania opieki nad dzieckiem własnym lub małżonka funkcjonariusza, dzieckiem przysposobionym, dzieckiem przyjętym na wychowanie i utrzymanie, do ukończenia przez nie 8. roku życia, w przypadku: [a) nieprzewidzianego zamknięcia żłobka, klubu dziecięcego, przedszkola lub szkoły, do których dziecko uczęszcza, a także w przypadku choroby niani, z którą rodzice mają zawartą umowę uaktywniającą, o której mowa w art. 50 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2024 r. poz. 338, 743 i 858), lub dziennego opiekuna, sprawujących opiekę nad dzieckiem,] <a) nieprzewidzianego zamknięcia żłobka, klubu dziecięcego, punktu opieki dziennej, przedszkola, oddziału przedszkolnego w szkole podstawowej, innej formy wychowania przedszkolnego lub szkoły, do których dziecko uczęszcza, a także w przypadku choroby niani, z którą rodzice mają zawartą umowę uaktywniającą, o której mowa w art. 50 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798 oraz z 2026 r. poz. 1123), sprawującej opiekę nad dzieckiem,>
     - **b)** porodu lub choroby małżonka funkcjonariusza lub rodzica dziecka funkcjonariusza, stale opiekujących się dzieckiem, jeżeli poród lub choroba uniemożliwia temu małżonkowi lub rodzicowi sprawowanie opieki nad dzieckiem,
     - **c)** pobytu małżonka funkcjonariusza lub rodzica dziecka funkcjonariusza, stale opiekujących się dzieckiem, w szpitalu lub innym zakładzie leczniczym podmiotu leczniczego wykonującego działalność leczniczą w rodzaju stacjonarne i całodobowe świadczenia zdrowotne.
 
@@ -3048,9 +3046,7 @@ source: pdf
 
 6. Jeżeli w wyniku kontroli zostanie ustalone, że zwolnienie lekarskie zostało sfałszowane, funkcjonariusz traci prawo do uposażenia za cały okres zwolnienia.
 
-7. Kontrola prawidłowości wykorzystania zwolnień lekarskich polega na ustaleniu, czy funkcjonariusz w okresie orzeczonej niezdolności do służby, w tym sprawowania osobistej opieki nad dzieckiem lub innym członkiem rodziny, nie wykorzystuje zwolnienia lekarskiego w sposób niezgodny z jego celem, a w szczególności, czy nie wykonuje pracy zarobkowej.
-
-8. Kontrola oświadczenia funkcjonariusza, o którym mowa w art. 196 pkt 3, polega na ustaleniu, czy nastąpiło nieprzewidziane zamknięcie żłobka, klubu dziecięcego, przedszkola lub szkoły, do których uczęszcza dziecko funkcjonariusza, lub na ustaleniu, czy niania lub dzienny opiekun dziecka przebywali na zwolnieniu lekarskim.
+7. Kontrola prawidłowości wykorzystania zwolnień lekarskich polega na ustaleniu, czy funkcjonariusz w okresie orzeczonej niezdolności do służby, w tym sprawowania osobistej opieki nad dzieckiem lub innym członkiem rodziny, nie wykorzystuje zwolnienia lekarskiego w sposób niezgodny z jego celem, a w szczególności, czy nie wykonuje pracy zarobkowej. [8. Kontrola oświadczenia funkcjonariusza, o którym mowa w art. 196 pkt 3, polega na ustaleniu, czy nastąpiło nieprzewidziane zamknięcie żłobka, klubu dziecięcego, przedszkola lub szkoły, do których uczęszcza dziecko funkcjonariusza, lub na ustaleniu, czy niania lub dzienny opiekun dziecka przebywali na zwolnieniu lekarskim.] <8. Kontrola oświadczenia funkcjonariusza, o którym mowa w art. 196 pkt 3, polega na ustaleniu, czy nastąpiło nieprzewidziane zamknięcie żłobka, klubu dziecięcego, punktu opieki dziennej, przedszkola, oddziału przedszkolnego w szkole podstawowej, innej formy wychowania przedszkolnego lub szkoły, do których uczęszcza dziecko funkcjonariusza, lub na ustaleniu, czy niania przebywała na zwolnieniu lekarskim.>
 
 9. Kontrolę prawidłowości wykorzystania zwolnienia lekarskiego oraz oświadczenia funkcjonariusza, o którym mowa w art. 196 pkt 3, przeprowadza osoba upoważniona przez przełożonego funkcjonariusza.
 

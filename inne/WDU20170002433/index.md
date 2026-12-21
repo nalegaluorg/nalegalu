@@ -22,9 +22,9 @@ source: pdf
 | Typ aktu | Ustawa |
 | Status | obowiązujący |
 | W mocy | tak |
-| Data ogłoszenia | 2017-12-24 |
+| Data ogłoszenia | 2017-11-24 |
 | Data wydania | 2017-12-27 |
-| Ostatnia zmiana | 2024-03-14 |
+| Ostatnia zmiana | 2026-11-05 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20170002433) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2017/2433/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2017 r. poz. 2022) wprowadza się następujące zmiany:

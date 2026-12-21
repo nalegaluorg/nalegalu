@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2023-05-26 |
 | Data wydania | 2023-06-29 |
-| Ostatnia zmiana | 2026-06-26 |
+| Ostatnia zmiana | 2026-09-24 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230001234) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/1234/text.pdf) |
 
 **Art. 1.** Ustawa określa:
@@ -51,7 +51,7 @@ source: pdf
 - **7)** dokument mobilny – dokument elektroniczny obsługiwany przy użyciu usługi udostępnianej w aplikacji mObywatel;
 - **8)** dokument mObywatel – dokument mobilny stwierdzający tożsamość i obywatelstwo polskie użytkownika aplikacji mObywatel na terytorium Rzeczypospolitej Polskiej w relacjach wzajemnej fizycznej obecności stron;
 - **9)** podmiot niepubliczny – podmiot inny niż podmiot, o którym mowa w pkt 10;
-- **10)** podmiot publiczny – podmiot publiczny, o którym mowa w art. 2 ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2024 r. poz. 307);
+- **10)** podmiot publiczny – podmiot publiczny, o którym mowa w art. 2 ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703 oraz z 2026 r. poz. 160);
 - **11)** profil mObywatel – środek identyfikacji elektronicznej, o którym mowa w art. 3 pkt 2 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 910/2014 z dnia 23 lipca 2014 r. w sprawie identyfikacji elektronicznej i usług zaufania w odniesieniu do transakcji elektronicznych na rynku wewnętrznym oraz uchylającego dyrektywę 1999/93/WE, obsługiwany przy użyciu usługi udostępnianej w aplikacji mObywatel;
 - **12)** rejestr niepubliczny – zbiór danych przetwarzanych przez podmiot niepubliczny;
 - **13)** rejestr publiczny – rejestr publiczny, o którym mowa w art. 3 pkt 5 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne;
@@ -75,7 +75,7 @@ source: pdf
 - **5)** posługiwanie się profilem mObywatel;
 - **6)** użycie urządzenia mobilnego w celu obsługi jednego z czynników uwierzytelniania profilu zaufanego, o którym mowa w art. 3 pkt 14 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne;
 - **7)** dokonywanie płatności elektronicznych związanych z usługami świadczonymi na rzecz tego użytkownika;
-- **8)** korzystanie z usług online, o których mowa w art. 19aa i art. 19ab ustawy z dnia 17 lutego 2005 r o informatyzacji działalności podmiotów realizujących zadania publiczne;
+- **8)** korzystanie z usług online, o których mowa w art. 19aa i art. 19ab ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne;
 - **9)** otrzymywanie komunikatów dotyczących usług świadczonych na rzecz tego użytkownika;
 - **10)** opatrywanie dokumentu elektronicznego podpisem zaufanym, podpisem osobistym oraz kwalifikowanym podpisem elektronicznym oraz weryfikację tych podpisów.
 
@@ -118,8 +118,8 @@ source: pdf
 
 7. Użytkownikiem aplikacji mObywatel w zakresie związanym z korzystaniem z:
 
-- **1)** legitymacji szkolnej w postaci dokumentu mobilnego, o której mowa w art. 11 ust. 1d ustawy z dnia 7 września 1991 r. o systemie oświaty (Dz. U. z 2024 r. poz. 750 i 854), oraz certyfikatu ucznia,
-- **2)** legitymacji studenckiej w postaci dokumentu mobilnego, o której mowa w art. 74 ust. 4b pkt 1 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2023 r. poz. 742, z późn. zm. ), oraz certyfikatu studenta – może zostać osoba fizyczna, której tożsamość ustalono w sposób właściwy dla procedury wydawania tego dokumentu przez wydający go podmiot.
+- **1)** legitymacji szkolnej w postaci dokumentu mobilnego, o której mowa w art. 11 ust. 1d ustawy z dnia 7 września 1991 r. o systemie oświaty (Dz. U. z 2025 r. poz. 881 i 1019 oraz z 2026 r. poz. 203 i 319), oraz certyfikatu ucznia,
+- **2)** legitymacji studenckiej w postaci dokumentu mobilnego, o której mowa w art. 74 ust. 4b pkt 1 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, z późn. zm. ), oraz certyfikatu studenta – może zostać osoba fizyczna, której tożsamość ustalono w sposób właściwy dla procedury wydawania tego dokumentu przez wydający go podmiot.
 
 8. Korzystanie z aplikacji mObywatel jest bezpłatne i dobrowolne. Użytkownik aplikacji mObywatel może zrezygnować z korzystania z tej aplikacji przez jej odinstalowanie lub unieważnienie certyfikatu użytkownika aplikacji mObywatel.
 
@@ -388,14 +388,15 @@ source: pdf
 - **5)** zapewnia bezpieczeństwo i integralność danych przetwarzanych w systemie mObywatel oraz przekazywanych między systemem mObywatel, aplikacją mObywatel a systemami teleinformatycznymi podmiotów publicznych oraz systemami teleinformatycznymi podmiotów niepublicznych;
 - **6)** zapewnia zabezpieczenia wizualne dokumentów mobilnych;
 - **7)** udostępnia narzędzia, które umożliwiają potwierdzenie autentyczności, ważności, integralności oraz pochodzenia dokumentów mobilnych w sposób, o którym mowa w art. 9 ust. 2 pkt 2 i 3:
-    - **a)** usługę w aplikacji mObywatel, <b) usługę świadczoną zgodnie z ogólnymi warunkami świadczenia usługi, o których mowa w art. 15 ust. 3,>
+    - **a)** usługę w aplikacji mObywatel,
+    - **b)** usługę świadczoną zgodnie z ogólnymi warunkami świadczenia usługi, o których mowa w art. 15 ust. 3,
     - **c)** usługę online dla dokumentu mObywatel;
 
 - **8)** zapewnia funkcjonowanie usług, o których mowa w art. 3.
 
 2. Minister właściwy do spraw informatyzacji może realizować zadania, o których mowa w ust. 1, w całości albo w części przy pomocy jednostek mu podległych lub przez niego nadzorowanych.
 
-3. Realizacja zadań, o których mowa w ust. 1, może być finansowana w formie dotacji celowej z części budżetu państwa, której dysponentem jest minister właściwy do spraw informatyzacji, lub ze środków Funduszu – Centralna Ewidencja Pojazdów i Kierowców, o którym mowa w art. 80d ust. 2 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2023 r. poz. 1047, z późn. zm. ).
+3. Realizacja zadań, o których mowa w ust. 1, może być finansowana w formie dotacji celowej z części budżetu państwa, której dysponentem jest minister właściwy do spraw informatyzacji, lub ze środków Funduszu – Centralna Ewidencja Pojazdów i Kierowców, o którym mowa w art. 80d ust. 2 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2024 r. poz. 1251, z późn. zm. ).
 
 **Art. 20.**
 
@@ -443,19 +444,21 @@ source: pdf
 
 **Art. 61.** (uchylony)
 
-**Art. 62.** Legitymacja służbowa wydana nauczycielowi na podstawie art. 11a ustawy zmienianej w art. 24, w brzmieniu obowiązującym przed dniem 30 listopada 2025 r., zachowuje ważność do dnia wydania nauczycielowi nowej legitymacji, o której mowa w art. 11c ust. 1 ustawy zmienianej w art. 24, jednak nie dłużej niż do dnia upływu terminu, na który została wydana.
+**Art. 62.** Legitymacja służbowa wydana nauczycielowi na podstawie art. 11a ustawy zmienianej w art. 24 , w brzmieniu obowiązującym przed dniem 30 listopada 2025 r., zachowuje ważność do dnia wydania nauczycielowi nowej legitymacji, o której mowa w art. 11c ust. 1 ustawy zmienianej w art. 24 , jednak niedłużej niż do dnia upływu terminu, na który została wydana.
 
-**Art. 63.** Stwierdzenia nieważności, anulowania oraz zwrotu legitymacji służbowej wydanej nauczycielowi na podstawie art. 11a ustawy zmienianej w art. 24, w brzmieniu obowiązującym przed dniem 30 listopada 2025 r., dokonuje się zgodnie z przepisami wydanymi na podstawie art. 11a ust. 3 ustawy zmienianej w art. 24, w brzmieniu obowiązującym przed dniem 30 listopada 2025 r.
+**Art. 63.** Stwierdzenia nieważności, anulowania oraz zwrotu legitymacji służbowej wydanej nauczycielowi na podstawie art. 11a ustawy zmienianej w art. 24 , w brzmieniu obowiązującym przed dniem 30 listopada 2025 r., dokonuje się zgodnie z przepisami wydanymi na podstawie art. 11a ust. 3 ustawy zmienianej w art. 24 , w brzmieniu obowiązującym przed dniem 30 listopada 2025 r.
 
-**Art. 64.** Nauczycielom zatrudnionym w jednostkach organizacyjnych, o których mowa w art. 1 ust. 1 i ust. 2 pkt 2 ustawy zmienianej w art. 24, w dniu 30 listopada 2025 r., po uwierzytelnieniu przy użyciu certyfikatu podstawowego albo certyfikatu, o którym mowa w art. 10 ust. 3 ustawy zmienianej w art. 52, w brzmieniu nadanym niniejszą ustawą, do dnia 15 grudnia 2025 r., wydaje się mLegitymację, o której mowa w art. 11b ust. 1 ustawy zmienianej w art. 24, chyba że przed wydaniem nauczycielowi mLegitymacji nastąpiło rozwiązanie albo wygaśnięcie stosunku pracy nauczyciela.
+**Art. 64.** Nauczycielom zatrudnionym w jednostkach organizacyjnych, o których mowa w art. 1 ust. 1 i ust. 2 pkt 2 ustawy zmienianej w art. 24 , w dniu 30 listopada 2025 r., po uwierzytelnieniu przy użyciu certyfikatu podstawowego albo certyfikatu, o którym mowa w art. 10 ust. 3 ustawy zmienianej w art. 52 , w brzmieniu nadanym niniejszą ustawą, do dnia 15 grudnia 2025 r., wydaje się mLegitymację, o której mowa w art. 11b ust. 1 ustawy zmienianej w art. 24 , chyba że przed wydaniem nauczycielowi mLegitymacji nastąpiło rozwiązanie albo wygaśnięcie stosunku pracy nauczyciela.
 
 **Art. 65.** (uchylony)
 
-**Art. 66.** Stwierdzenie nieważności legitymacji służbowej nauczyciela oraz utrata ważności tej legitymacji, wydanej przed dniem 30 listopada 2025 r., nie skutkują unieważnieniem mLegitymacji, o której mowa w art. 11b ust. 1 ustawy zmienianej w art. 24.
+**Art. 66.** Stwierdzenie nieważności legitymacji służbowej nauczyciela oraz utrata ważności tej legitymacji, wydanej przed dniem 30 listopada 2025 r., nie skutkują unieważnieniem mLegitymacji, o której mowa w art. 11b ust. 1 ustawy zmienianej w art. 24 .
 
-**Art. 67.** W bazie danych systemu informacji oświatowej, w danych dziedzinowych nauczyciela, o których mowa w art. 29 ust. 1 pkt 1 ustawy zmienianej w art. 40, w brzmieniu nadanym niniejszą ustawą, są gromadzone dane o legitymacjach służbowych nauczycieli wydanych od dnia 30 listopada 2025 r., z wyjątkiem danych o legitymacjach służbowych wydanych nauczycielom zatrudnionym w szkołach polskich, o których mowa w art. 4 pkt 29d ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2024 r. poz. 737, z późn. zm. ), oraz szkołach i zespołach szkół przy przedstawicielstwach dyplomatycznych, urzędach konsularnych i przedstawicielstwach wojskowych Rzeczypospolitej Polskiej.
+**Art. 67.** W bazie danych systemu informacji oświatowej, w danych dziedzinowych nauczyciela, o których mowa w art. 29 ust. 1 pkt 1 ustawy zmienianej w art. 40 , w brzmieniu nadanym niniejszą ustawą, są gromadzone dane o legitymacjach służbowych nauczycieli wydanych od dnia 30 listopada 2025 r., z wyjątkiem danych o legitymacjach służbowych wydanych nauczycielom zatrudnionym w szkołach polskich, o których mowa w art. 4 pkt 29d ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2026 r. poz. 820, 904, 982, 1036 i
 
-**Art. 68.** Dotychczasowe przepisy wykonawcze wydane na podstawie art. 20 ust. 1 ustawy zmienianej w art. 39 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 20 ust. 1 ustawy zmienianej w art. 39, w brzmieniu nadanym niniejszą ustawą, nie dłużej jednak niż przez okres 24 miesięcy od dnia wejścia w życie art. 39, i mogą być zmieniane w granicach określonych w art. 20 ust. 1 ustawy zmienianej w art. 39, w brzmieniu dotychczasowym.
+- **1123)** , oraz szkołach i zespołach szkół przy przedstawicielstwach dyplomatycznych, urzędach konsularnych i przedstawicielstwach wojskowych Rzeczypospolitej Polskiej.
+
+**Art. 68.** Dotychczasowe przepisy wykonawcze wydane na podstawie art. 20 ust. 1 ustawy zmienianej w art. 39 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 20 ust. 1 ustawy zmienianej w art. 39 , w brzmieniu nadanym niniejszą ustawą, niedłużej jednak niż przez okres 24 miesięcy od dnia wejścia w życie art. 39 , i mogą być zmieniane w granicach określonych w art. 20 ust. 1 ustawy zmienianej w art. 39 , w brzmieniu dotychczasowym.
 
 **Art. 69.**
 
@@ -465,16 +468,16 @@ source: pdf
 
 **Art. 70.**
 
-1. Certyfikat, o którym mowa w art. 19e ust. 2a ustawy zmienianej w art. 35, wydany przed dniem wejścia w życie niniejszej ustawy zachowuje ważność przez okres, na jaki został wydany.
+1. Certyfikat, o którym mowa w art. 19e ust. 2a ustawy zmienianej w art. 35 , wydany przed dniem wejścia w życie niniejszej ustawy zachowuje ważność przez okres, na jaki został wydany.
 
-2. Certyfikat, o którym mowa w art. 19e ust. 2a ustawy zmienianej w art. 35, wydany przed dniem wejścia w życie niniejszej ustawy użytkownikowi uwierzytelnionemu w sposób określony w art. 20a ust. 1 ustawy zmienianej w art. 35 może być:
+2. Certyfikat, o którym mowa w art. 19e ust. 2a ustawy zmienianej w art. 35 , wydany przed dniem wejścia w życie niniejszej ustawy użytkownikowi uwierzytelnionemu w sposób określony w art. 20a ust. 1 ustawy zmienianej w art. 35 może być:
 
 - **1)** użyty do uwierzytelnienia w celu wydania dokumentu mObywatel;
 - **2)** wykorzystywany w zakresie określonym dla certyfikatu podstawowego.
 
-**Art. 71.** Użytkownik publicznej aplikacji mobilnej, o którym mowa w art. 19e ustawy zmienianej w art. 35, jest użytkownikiem aplikacji mObywatel.
+**Art. 71.** Użytkownik publicznej aplikacji mobilnej, o którym mowa w art. 19e ustawy zmienianej w art. 35 , jest użytkownikiem aplikacji mObywatel.
 
-**Art. 72.** Do praw jazdy zatrzymanych przed dniem określonym w komunikacie, o którym mowa w art. 77 ust. 1, na podstawie art. 135 ust. 1 ustawy zmienianej w art. 31, stosuje się przepisy dotychczasowe.
+**Art. 72.** Do praw jazdy zatrzymanych przed dniem określonym w komunikacie, o którym mowa w art. 77 ust. 1, na podstawie art. 135 ust. 1 ustawy zmienianej w art. 31 , stosuje się przepisy dotychczasowe.
 
 **Art. 73.**
 
@@ -497,7 +500,7 @@ source: pdf
 - **2)** art. 24 ust. 2a pkt 2,
 - **3)** art. 32b w ust. 1 pkt 3 i ust. 1a,
 - **4)** art. 47 ust. 1 i art. 63 ust. 1 i 1a,
-- **5)** art. 48a ust. 3 i ust. 4 pkt 2 – ustawy zmienianej w art. 37, w brzmieniu nadanym niniejszą ustawą.
+- **5)** art. 48a ust. 3 i ust. 4 pkt 2 – ustawy zmienianej w art. 37 , w brzmieniu nadanym niniejszą ustawą.
 
 2. Komunikat ogłasza się w terminie co najmniej 14 dni przed dniem wdrożenia rozwiązań technicznych określonym w tym komunikacie.
 
@@ -505,38 +508,38 @@ source: pdf
 
 1. Minister właściwy do spraw informatyzacji w porozumieniu z ministrem właściwym do spraw zdrowia ogłasza w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” komunikat określający dzień wdrożenia rozwiązań technicznych umożliwiających świadczenie usług określonych w:
 
-- **1)** art. 7c ust. 2a–2c ustawy zmienianej w art. 29,
-- **2)** art. 49 ust. 5 pkt 46 ustawy zmienianej w art. 36,
-- **3)** art. 41 ust. 1 zdanie drugie i ust. 1d ustawy zmienianej w art. 42,
-- **4)** art. 24 ust. 1c i 1d ustawy zmienianej w art. 45,
-- **5)** art. 17 ust. 3 pkt 2, ust. 3b i 3c ustawy zmienianej w art. 50,
-- **6)** art. 113d ustawy zmienianej w art. 52,
-- **7)** art. 71 ust. 5a i 5b ustawy zmienianej w art. 55,
+- **1)** art. 7c ust. 2a–2c ustawy zmienianej w art. 29 ,
+- **2)** art. 49 ust. 5 pkt 46 ustawy zmienianej w art. 36 ,
+- **3)** art. 41 ust. 1 zdanie drugie i ust. 1d ustawy zmienianej w art. 42 ,
+- **4)** art. 24 ust. 1c i 1d ustawy zmienianej w art. 45 ,
+- **5)** art. 17 ust. 3 pkt 2, ust. 3b i 3c ustawy zmienianej w art. 50 ,
+- **6)** art. 113d ustawy zmienianej w art. 52 ,
+- **7)** art. 71 ust. 5a i 5b ustawy zmienianej w art. 55 ,
 - **8)** art. 28 ust. 2 i 3 ustawy zmienianej w art. 59 – w brzmieniu nadanym niniejszą ustawą.
 
 2. Komunikat ogłasza się w terminie co najmniej 14 dni przed dniem wdrożenia rozwiązań technicznych określonym w tym komunikacie.
 
 **Art. 77.**
 
-1. Minister właściwy do spraw informatyzacji w porozumieniu z ministrem właściwym do spraw transportu ogłasza w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” komunikat określający dzień wdrożenia rozwiązań technicznych umożliwiających przekazywanie, gromadzenie i udostępnianie z centralnej ewidencji kierowców danych w celu utworzenia i udostępnienia tymczasowego elektronicznego prawa jazdy oraz obsługę tymczasowego elektronicznego prawa jazdy przy użyciu aplikacji mObywatel, zgodnie z art. 38 ust. 1 pkt 1, art. 100ar, art. 100at, art. 135b ust. 1 i 3, art. 136 ust. 1 i 1a oraz art. 139 ust. 5 ustawy zmienianej w art. 31, w brzmieniu nadanym niniejszą ustawą, oraz zgodnie z art. 4 ust. 1a i 2, art. 5b, art. 10a–10e, art. 20 ust. 1 pkt 1, art. 55 ust. 3 i art. 102a ustawy zmienianej w art. 39, w brzmieniu nadanym niniejszą ustawą.
+1. Minister właściwy do spraw informatyzacji w porozumieniu z ministrem właściwym do spraw transportu ogłasza w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” komunikat określający dzień wdrożenia rozwiązań technicznych umożliwiających przekazywanie, gromadzenie i udostępnianie z centralnej ewidencji kierowców danych w celu utworzenia i udostępnienia tymczasowego elektronicznego prawa jazdy oraz obsługę tymczasowego elektronicznego prawa jazdy przy użyciu aplikacji mObywatel, zgodnie z art. 38 ust. 1 pkt 1, art. 100ar, art. 100at, art. 135b ust. 1 i 3, art. 136 ust. 1 i 1a oraz art. 139 ust. 5 ustawy zmienianej w art. 31 , w brzmieniu nadanym niniejszą ustawą, oraz zgodnie z art. 4 ust. 1a i 2, art. 5b, art. 10a–10e, art. 20 ust. 1 pkt 1, art. 55 ust. 3 i art. 102a ustawy zmienianej w art. 39 , w brzmieniu nadanym niniejszą ustawą.
 
 2. Komunikat ogłasza się w terminie co najmniej 14 dni przed dniem wdrożenia rozwiązań technicznych określonym w tym komunikacie.
 
 **Art. 78.**
 
-1. Minister właściwy do spraw informatyzacji w porozumieniu z ministrem właściwym do spraw zabezpieczenia społecznego ogłasza w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” komunikat określający dzień wdrożenia rozwiązań technicznych umożliwiających świadczenie usługi określonej w art. 6ca ust. 2 pkt 2 ustawy zmienianej w art. 32, w brzmieniu nadanym niniejszą ustawą.
+1. Minister właściwy do spraw informatyzacji w porozumieniu z ministrem właściwym do spraw zabezpieczenia społecznego ogłasza w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” komunikat określający dzień wdrożenia rozwiązań technicznych umożliwiających świadczenie usługi określonej w art. 6ca ust. 2 pkt 2 ustawy zmienianej w art. 32 , w brzmieniu nadanym niniejszą ustawą.
 
 2. Komunikat ogłasza się w terminie co najmniej 14 dni przed dniem wdrożenia rozwiązań technicznych określonym w tym komunikacie.
 
 **Art. 79.**
 
-1. Minister właściwy do spraw informatyzacji ogłasza w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” komunikat określający dzień wdrożenia rozwiązań technicznych umożliwiających świadczenie usługi podpisu zaufanego w zakresie zapewnienia możliwości złożenia tego podpisu przy użyciu profilu mObywatel, o którym mowa w art. 3 pkt 14c ustawy zmienianej w art. 35.
+1. Minister właściwy do spraw informatyzacji ogłasza w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” komunikat określający dzień wdrożenia rozwiązań technicznych umożliwiających świadczenie usługi podpisu zaufanego w zakresie zapewnienia możliwości złożenia tego podpisu przy użyciu profilu mObywatel, o którym mowa w art. 3 pkt 14c ustawy zmienianej w art. 35 .
 
 2. Komunikat ogłasza się w terminie co najmniej 14 dni przed dniem wdrożenia rozwiązań technicznych określonym w tym komunikacie.
 
 **Art. 80.**
 
-1. Minister właściwy do spraw informatyzacji w porozumieniu z ministrem właściwym do spraw transportu oraz ministrem właściwym do spraw oświaty i wychowania ogłasza w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” komunikat określający dzień wdrożenia rozwiązań technicznych umożliwiających świadczenie usługi określonej w art. 17 ust. 3 ustawy zmienianej w art. 39.
+1. Minister właściwy do spraw informatyzacji w porozumieniu z ministrem właściwym do spraw transportu oraz ministrem właściwym do spraw oświaty i wychowania ogłasza w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” komunikat określający dzień wdrożenia rozwiązań technicznych umożliwiających świadczenie usługi określonej w art. 17 ust. 3 ustawy zmienianej w art. 39 .
 
 2. Komunikat ogłasza się w terminie co najmniej 14 dni przed dniem wdrożenia rozwiązań technicznych określonym w tym komunikacie.
 
@@ -545,19 +548,19 @@ source: pdf
 1. Minister właściwy do spraw informatyzacji w porozumieniu z ministrem właściwym do spraw szkolnictwa wyższego i nauki ogłasza w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” komunikat określający dzień wdrożenia rozwiązań technicznych umożliwiających świadczenie usług określonych w:
 
 - **1)** art. 74 ust. 4b pkt 1,
-- **2)** art. 208 ust. 6 pkt 1 – ustawy zmienianej w art. 49.
+- **2)** art. 208 ust. 6 pkt 1 – ustawy zmienianej w art. 49 .
 
 2. Komunikat ogłasza się w terminie co najmniej 14 dni przed dniem wdrożenia rozwiązań technicznych określonym w tym komunikacie.
 
 **Art. 81a.**
 
-1. Minister właściwy do spraw informatyzacji, po uzyskaniu opinii CSIRT GOV, CSIRT MON i CSIRT NASK, o których mowa w art. 2 pkt 1–3 ustawy z dnia 5 lipca 2018 r. o krajowym systemie cyberbezpieczeństwa (Dz. U. z 2024 r. poz. 1077), udostępni w Biuletynie Informacji Publicznej na swojej stronie podmiotowej kod źródłowy aplikacji mObywatel w zakresie niezagrażającym bezpieczeństwu tej aplikacji oraz jej użytkowników lub systemu mObywatel.
+1. Minister właściwy do spraw informatyzacji, po uzyskaniu opinii CSIRT GOV, CSIRT MON i CSIRT NASK, o których mowa w art. 2 pkt 1–3 ustawy z dnia 5 lipca 2018 r. o krajowym systemie cyberbezpieczeństwa (Dz. U. z 2026 r. poz. 20, 252, 815 i 1003), udostępni w Biuletynie Informacji Publicznej na swojej stronie podmiotowej kod źródłowy aplikacji mObywatel w zakresie niezagrażającym bezpieczeństwu tej aplikacji oraz jej użytkowników lub systemu mObywatel.
 
 2. Minister właściwy do spraw informatyzacji ogłasza w Dzienniku Urzędowym „Monitor Polski” komunikat określający dzień udostępnienia kodu źródłowego aplikacji mObywatel.
 
 **Art. 82.** (uchylony)
 
-**Art. 83.** Instytucje obowiązane, o których mowa w art. 2 ust. 1 ustawy z dnia 1 marca 2018 r. o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu (Dz. U. z 2023 r. poz. 1124), są obowiązane stosować przepisy ustawy w zakresie wykorzystywania dokumentu mObywatel jako środka bezpieczeństwa finansowego do identyfikacji klienta oraz weryfikacji jego tożsamości, od dnia 1 września 2023 r.
+**Art. 83.** Instytucje obowiązane, o których mowa w art. 2 ust. 1 ustawy z dnia 1 marca 2018 r. o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu (Dz. U. z 2025 r. poz. 644 i 1669 oraz z 2026 r. poz. 875), są obowiązane stosować przepisy ustawy w zakresie wykorzystywania dokumentu mObywatel jako środka bezpieczeństwa finansowego do identyfikacji klienta oraz weryfikacji jego tożsamości, od dnia 1 września 2023 r.
 
 **Art. 84.** Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia , z wyjątkiem:
 

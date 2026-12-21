@@ -1,5716 +1,911 @@
 # Rejected Acts
 
-Acts excluded from publication due to quality issues. Total: 6118
+Acts excluded from publication due to quality issues. Total: 2002
 
 | Address | Reason |
 |---------|--------|
-| DU_2011_342 | quality gate |
-| WDU19220780703 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19230480329 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19240390407 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19240570582 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19240740734 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19240740736 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19250340236 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19250470328 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19250540364 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19250540368 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19250540378 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19250540380 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19250540382 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19250540384 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19250540388 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19250600422 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19250700490 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19250870608 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19251080767 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19251250893 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19260210127 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19261260735 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19270140109 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19270210159 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19270210161 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19270210163 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19270400350 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19270400352 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19270540477 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19270550484 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19270710621 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19270750656 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19270840747 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19270840755 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19270910821 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19270920822 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19271080920 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19271110940 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19280360346 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19280380363 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19280470463 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19280520504 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19280550523 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19280610557 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19280610568 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19280630576 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19280730663 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19290130113 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19290280278 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19290310296 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19290360327 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19290500411 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19290630489 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19290650504 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19300040027 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19300040029 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19300130093 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19300200160 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19300200162 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19300390346 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19300680540 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19300690554 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19300730580 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19300860669 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19300890698 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19310040021 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19310130058 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19310150072 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19310200118 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19310300211 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19310370289 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19310630509 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19310840648 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19310950726 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19310950728 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19311060819 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19320020008 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19320110063 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19320260236 | rendered round-trip failed: AST=27 rendered=27 empty_articles=3 FAIL |
-| WDU19320390400 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19320470446 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19320510483 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19320550533 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19320590564 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19320660614 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19320760682 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19320960827 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19321110920 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19330060035 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19330080049 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19330630471 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19330810594 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19330810596 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19330890688 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19330930712 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19340120097 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19340130110 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19340140114 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19340280233 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19340400354 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19340410373 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19340420379 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19340450395 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19340710686 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19340820753 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19341020919 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19341100977 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19350140077 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19350170097 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19350280217 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19350390270 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19350840515 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19360450336 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19360600439 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19360720517 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19360720518 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19360900625 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19370260175 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19370260177 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19370260179 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19370260181 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19370260183 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19370260185 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19370330258 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19370330260 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19370470361 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19370540423 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19370550425 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19370740540 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19370830601 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19370860617 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19370860619 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19380070037 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19380830559 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19381010670 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19381010672 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19390070043 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19390240159 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19390260172 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19390400264 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19390560363 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19440040016 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19440040017 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19450030009 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19450030013 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19450100051 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19450500279 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19460170115 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19460170116 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19460180123 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19460240161 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19460340215 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19460390235 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19460410237 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19460530300 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19460590325 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19460620343 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19460690376 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19460690377 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19460710390 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19470020007 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19470050019 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19470050020 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19470050025 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19470160062 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19470160066 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19470200078 | ELI failed quality check |
-| WDU19470230090 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19470270104 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19470310131 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19470350167 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19470460242 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19470590320 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19470620359 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19470630367 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19470650376 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19470720456 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19470740471 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19480040025 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19480060043 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19480110089 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19480180124 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19480180125 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19480230154 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19480240162 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19480250170 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19480270183 | processing failed without diagnostic (stage=error; stale rendered output ignored |
-| WDU19480390286 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19480430308 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19480460338 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19480460339 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19480460340 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19480460341 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU19180130025 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19200950627 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19201030686 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19210050022 | character-spaced text — 5 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19220780703 | missing Polish diacritics — only 85 in 19856 letters (0.43%) — likely ASCII-only |
+| WDU19230890699 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19231100875 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19250340236 | missing Polish diacritics — only 203 in 46817 letters (0.43%) — likely ASCII-onl |
+| WDU19250470328 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19250540382 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19250540384 | missing Polish diacritics — only 52 in 10928 letters (0.48%) — likely ASCII-only |
+| WDU19250540388 | missing Polish diacritics — only 32 in 6589 letters (0.49%) — likely ASCII-only  |
+| WDU19250770539 | character-spaced text — 5 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19250870608 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19251080767 | missing Polish diacritics — only 78 in 17839 letters (0.44%) — likely ASCII-only |
+| WDU19251250893 | missing Polish diacritics — only 79 in 25851 letters (0.31%) — likely ASCII-only |
+| WDU19261260735 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19270210159 | missing Polish diacritics — only 145 in 30433 letters (0.48%) — likely ASCII-onl |
+| WDU19270210161 | missing Polish diacritics — only 223 in 47077 letters (0.47%) — likely ASCII-onl |
+| WDU19270210163 | missing Polish diacritics — only 163 in 34039 letters (0.48%) — likely ASCII-onl |
+| WDU19270710621 | missing Polish diacritics — only 279 in 81084 letters (0.34%) — likely ASCII-onl |
+| WDU19270750656 | missing Polish diacritics — only 125 in 26651 letters (0.47%) — likely ASCII-onl |
+| WDU19270930834 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19271080920 | missing Polish diacritics — only 269 in 75670 letters (0.36%) — likely ASCII-onl |
+| WDU19280190167 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19280360346 | rendered round-trip failed: AST=3 rendered=3 dup_rendered=1 low_sim=1 FAIL; low  |
+| WDU19280550523 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19280630576 | missing Polish diacritics — only 55 in 13199 letters (0.42%) — likely ASCII-only |
+| WDU19280730663 | missing Polish diacritics — only 365 in 86191 letters (0.42%) — likely ASCII-onl |
+| WDU19290280278 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19290310296 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19290320305 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19290510418 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19290630489 | missing Polish diacritics — only 71 in 15136 letters (0.47%) — likely ASCII-only |
+| WDU19300390346 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19310040021 | missing Polish diacritics — only 158 in 36023 letters (0.44%) — likely ASCII-onl |
+| WDU19310150072 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19310200118 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19310290195 | character-spaced text — 3 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19310370289 | missing Polish diacritics — only 67 in 27235 letters (0.25%) — likely ASCII-only |
+| WDU19310630509 | missing Polish diacritics — only 203 in 46578 letters (0.44%) — likely ASCII-onl |
+| WDU19310950728 | missing Polish diacritics — only 185 in 43591 letters (0.42%) — likely ASCII-onl |
+| WDU19311060819 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19320110063 | missing Polish diacritics — only 952 in 219861 letters (0.43%) — likely ASCII-on |
+| WDU19320260236 | source article inventory failed: eli-html=0 AST=14 dup_ast=1 FAIL; duplicate in  |
+| WDU19320360362 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19320390400 | missing Polish diacritics — only 73 in 15611 letters (0.47%) — likely ASCII-only |
+| WDU19320590564 | missing Polish diacritics — only 96 in 23243 letters (0.41%) — likely ASCII-only |
+| WDU19320660614 | character-spaced text — 4 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19320760682 | missing Polish diacritics — only 52 in 13039 letters (0.40%) — likely ASCII-only |
+| WDU19321160961 | missing Polish diacritics — only 25 in 5088 letters (0.49%) — likely ASCII-only  |
+| WDU19330060035 | rendered round-trip failed: AST=24 rendered=24 dup_rendered=7 low_sim=7 word_los |
+| WDU19330080049 | character-spaced text — 3 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19330930712 | missing Polish diacritics — only 34 in 7988 letters (0.43%) — likely ASCII-only  |
+| WDU19340120097 | missing Polish diacritics — only 422 in 110965 letters (0.38%) — likely ASCII-on |
+| WDU19340140114 | missing Polish diacritics — only 186 in 45144 letters (0.41%) — likely ASCII-onl |
+| WDU19341100976 | rendered round-trip failed: AST=37 rendered=37 dup_rendered=1 low_sim=1 FAIL; lo |
+| WDU19350140077 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19350160089 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19350280217 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19370260175 | missing Polish diacritics — only 251 in 63583 letters (0.39%) — likely ASCII-onl |
+| WDU19370260177 | missing Polish diacritics — only 132 in 30028 letters (0.44%) — likely ASCII-onl |
+| WDU19370260179 | missing Polish diacritics — only 156 in 32195 letters (0.48%) — likely ASCII-onl |
+| WDU19370260181 | missing Polish diacritics — only 318 in 68607 letters (0.46%) — likely ASCII-onl |
+| WDU19370260183 | missing Polish diacritics — only 184 in 37931 letters (0.49%) — likely ASCII-onl |
+| WDU19370470361 | missing Polish diacritics — only 258 in 66233 letters (0.39%) — likely ASCII-onl |
+| WDU19370540423 | No text extracted from PDF — may be a scanned document |
+| WDU19370550425 | missing Polish diacritics — only 36 in 7737 letters (0.47%) — likely ASCII-only  |
+| WDU19370830601 | missing Polish diacritics — only 193 in 40591 letters (0.48%) — likely ASCII-onl |
+| WDU19370860619 | missing Polish diacritics — only 48 in 11474 letters (0.42%) — likely ASCII-only |
+| WDU19380070037 | missing Polish diacritics — only 128 in 28961 letters (0.44%) — likely ASCII-onl |
+| WDU19380830559 | missing Polish diacritics — only 71 in 15185 letters (0.47%) — likely ASCII-only |
+| WDU19390260172 | missing Polish diacritics — only 198 in 43927 letters (0.45%) — likely ASCII-onl |
+| WDU19390400264 | missing Polish diacritics — only 49 in 11058 letters (0.44%) — likely ASCII-only |
+| WDU19440040019 | rendered round-trip failed: AST=3 rendered=3 dup_rendered=1 low_sim=1 FAIL; low  |
+| WDU19450500279 | rendered round-trip failed: AST=7 rendered=7 dup_rendered=1 low_sim=1 FAIL; low  |
+| WDU19450500284 | rendered round-trip failed: AST=5 rendered=5 dup_rendered=2 low_sim=1 FAIL; low  |
+| WDU19460010001 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19460280183 | No text extracted from PDF — may be a scanned document |
+| WDU19470020004 | rendered round-trip failed: AST=3 rendered=3 dup_rendered=1 low_sim=1 FAIL; low  |
+| WDU19470050019 | rendered round-trip failed: AST=4 rendered=4 dup_rendered=1 low_sim=1 word_loss= |
+| WDU19470050025 | rendered round-trip failed: AST=3 rendered=3 dup_rendered=1 low_sim=1 FAIL; low  |
+| WDU19470200078 | source article inventory failed: eli-html=0 AST=11 dup_ast=2 FAIL; duplicate in  |
+| WDU19470230090 | missing Polish diacritics — only 657 in 187707 letters (0.35%) — likely ASCII-on |
+| WDU19470270104 | rendered round-trip failed: AST=6 rendered=6 dup_rendered=1 low_sim=1 FAIL; low  |
+| WDU19470320138 | missing article structure — act type requires Art. markers but parsed AST has 0  |
+| WDU19470460242 | missing Polish diacritics — only 106 in 32181 letters (0.33%) — likely ASCII-onl |
+| WDU19470620359 | missing Polish diacritics — only 59 in 16491 letters (0.36%) — likely ASCII-only |
+| WDU19470650376 | missing article structure — act type requires Art. markers but parsed AST has 0  |
+| WDU19470660403 | rendered round-trip failed: AST=6 rendered=6 dup_rendered=2 low_sim=2 word_loss= |
+| WDU19470720456 | No text extracted from PDF — may be a scanned document |
+| WDU19470740478 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19470740479 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19480040025 | character-spaced text — 3 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19480180124 | missing article structure — act type requires Art. markers but parsed AST has 0  |
+| WDU19480240162 | rendered round-trip failed: AST=2 rendered=2 dup_rendered=1 low_sim=1 FAIL; low  |
+| WDU19480270183 | No text extracted from PDF — may be a scanned document |
+| WDU19480270184 | No text extracted from PDF — may be a scanned document |
+| WDU19480270185 | No text extracted from PDF — may be a scanned document |
+| WDU19480390286 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19480430308 | missing Polish diacritics — only 537 in 169132 letters (0.32%) — likely ASCII-on |
+| WDU19480460338 | missing Polish diacritics — only 58 in 17830 letters (0.33%) — likely ASCII-only |
+| WDU19480460339 | missing Polish diacritics — only 119 in 31903 letters (0.37%) — likely ASCII-onl |
+| WDU19480460340 | missing Polish diacritics — only 64 in 21927 letters (0.29%) — likely ASCII-only |
+| WDU19480460341 | missing Polish diacritics — only 56 in 15649 letters (0.36%) — likely ASCII-only |
 | WDU19480570456 | No text extracted from PDF — may be a scanned document |
-| WDU19480610477 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19490040024 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19490060032 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19490060034 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19490240158 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19490250185 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19490290212 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19490310219 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19490310221 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19490310223 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19490310225 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19490310227 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19490310229 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19490310231 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19490310233 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19490310235 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19490320238 | source article inventory failed: eli-html=138 AST=13 missing_from_ast=125 FAIL;  |
-| WDU19490410294 | rendered round-trip failed: AST=14 rendered=14 dup_rendered=3 low_sim=3 word_los |
-| WDU19490450332 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19490500378 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19490510383 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19500110112 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19500310288 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19500320294 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19500360325 | ELI failed quality check |
-| WDU19510060057 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19510090071 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19510110081 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19510110083 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19510110085 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19510140106 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19510190156 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19510280222 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19510340260 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19510590405 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19510590407 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19510650447 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19520020009 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19520110063 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19520310208 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19520410278 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19520410285 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19520460309 | ELI failed quality check |
-| WDU19520530346 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19530370158 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19540380167 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19540440204 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19540570284 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19550110066 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19550130074 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19550160086 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19550380234 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19550380238 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19560010007 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19560080044 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19560110057 | ELI failed quality check |
+| WDU19480610477 | missing Polish diacritics — only 495 in 113993 letters (0.43%) — likely ASCII-on |
+| WDU19490060032 | character-spaced text — 9 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19490060034 | missing Polish diacritics — only 142 in 31483 letters (0.45%) — likely ASCII-onl |
+| WDU19490240158 | character-spaced text — 11 line(s) with >30% single-letter words — likely OCR wi |
+| WDU19490250185 | rendered round-trip failed: AST=4 rendered=4 dup_rendered=1 low_sim=2 word_loss= |
+| WDU19490290212 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19490310219 | missing Polish diacritics — only 82 in 23894 letters (0.34%) — likely ASCII-only |
+| WDU19490310221 | missing Polish diacritics — only 96 in 24277 letters (0.40%) — likely ASCII-only |
+| WDU19490310223 | missing Polish diacritics — only 177 in 41215 letters (0.43%) — likely ASCII-onl |
+| WDU19490310225 | missing Polish diacritics — only 21 in 22082 letters (0.10%) — likely ASCII-only |
+| WDU19490310227 | missing Polish diacritics — only 169 in 44241 letters (0.38%) — likely ASCII-onl |
+| WDU19490310229 | missing Polish diacritics — only 159 in 44579 letters (0.36%) — likely ASCII-onl |
+| WDU19490310231 | missing Polish diacritics — only 162 in 47321 letters (0.34%) — likely ASCII-onl |
+| WDU19490310233 | missing Polish diacritics — only 180 in 46990 letters (0.38%) — likely ASCII-onl |
+| WDU19490310235 | missing Polish diacritics — only 52 in 18670 letters (0.28%) — likely ASCII-only |
+| WDU19490410294 | source article inventory failed: eli-html=0 AST=14 dup_ast=3 FAIL; duplicate in  |
+| WDU19490500378 | missing Polish diacritics — only 818 in 396979 letters (0.21%) — likely ASCII-on |
+| WDU19490530406 | rendered round-trip failed: AST=4 rendered=4 dup_rendered=1 low_sim=1 word_loss= |
+| WDU19500190160 | character-spaced text — 3 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19500440408 | rendered round-trip failed: AST=5 rendered=5 dup_rendered=1 low_sim=1 word_loss= |
+| WDU19500460421 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19510110085 | missing Polish diacritics — only 17 in 3848 letters (0.44%) — likely ASCII-only  |
+| WDU19510140106 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19510190150 | missing article structure — act type requires Art. markers but parsed AST has 0  |
+| WDU19510590405 | missing Polish diacritics — only 114 in 23616 letters (0.48%) — likely ASCII-onl |
+| WDU19510590407 | missing Polish diacritics — only 73 in 19206 letters (0.38%) — likely ASCII-only |
+| WDU19520020009 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19520100060 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU19520170103 | No text extracted from PDF — may be a scanned document |
+| WDU19520460309 | source article inventory failed: eli-html=0 AST=10 dup_ast=1 FAIL; duplicate in  |
+| WDU19540380167 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19550110066 | missing article structure — act type requires Art. markers but parsed AST has 0  |
+| WDU19560240111 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
 | WDU19560380171 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19560410188 | ELI failed quality check |
-| WDU19560520234 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19560540245 | ELI failed quality check |
-| WDU19560610294 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19570050022 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19570090035 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19570190094 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19570390174 | source article inventory failed: eli-html=5 AST=3 missing_from_ast=2 FAIL; missi |
-| WDU19570460212 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19570490233 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19570490240 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19570580293 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19580290123 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19580290125 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19580290126 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19580370166 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19580410187 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19580570281 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19580570283 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19590040024 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19590140077 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19590190118 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19590200122 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19590250159 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19590330191 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19590350212 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19590350213 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19590380232 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19590390240 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19590450277 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19590480294 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19590520315 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19590540321 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19590540322 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19590540323 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19590560332 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19590560334 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19590580347 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19590600357 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19600080054 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19600130075 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19600250139 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19600380221 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19610020005 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19610140074 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19610140076 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19610140078 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19610140080 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19610170087 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19610390202 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19610420216 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19610420218 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19610460237 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19610470253 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19620090041 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19620260120 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19620490238 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19630040024 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19630170088 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19630170090 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19630210109 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19630240137 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19630270162 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19630330185 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19630330187 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19630330189 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19630480269 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19630520288 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19640210131 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19640280179 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19640350228 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19640360233 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19640400268 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19640400270 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19650070038 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19650080045 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19650090053 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19650120078 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19650250167 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19650340221 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19650370232 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19650420261 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19650430269 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19660070041 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19660410246 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19660450277 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19670080031 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19670120049 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19670280130 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19670350173 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19670400201 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19670420209 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19670450223 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19680100054 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19680140080 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19680140082 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19680170107 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19680170109 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19680300197 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19680370259 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19680370261 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19680370263 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19680420293 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19690050033 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19690060044 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19690070059 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19690150110 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19690180139 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19690210151 | ELI failed quality check |
-| WDU19690220155 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19690250187 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19690250189 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19690270210 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19690300236 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19690300238 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19690300240 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19690300242 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19690330280 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19690340284 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19700010001 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19700040025 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19700040027 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19700040029 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19700040031 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19700040033 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19700080060 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19700090075 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19700130116 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19700160138 | unclosed amendment quotation for unknown articles |
-| WDU19700210170 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19700260208 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19700280222 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19710080088 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19710080089 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19710100105 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19710130128 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19710150147 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19710200190 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19710200192 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19710210196 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19710220206 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19710270252 | unclosed amendment quotation for 161 |
-| WDU19710290263 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19720060033 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19720080049 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19720170123 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19720190133 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19720250181 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19720250183 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19720270194 | source article inventory failed: eli-html=4 AST=3 missing_from_ast=1 FAIL; missi |
-| WDU19720390253 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19720440275 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19730020011 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19730070048 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19730110078 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19730160103 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19730190108 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19730250142 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19730270154 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19730290161 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19730300173 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19730300175 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19730340200 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19730360215 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19730390231 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19730390232 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19730390233 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19730400237 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19730410245 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19730410247 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19730470281 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19740030018 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19740030020 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19740030022 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19740050028 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19740090051 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19740170095 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19740170097 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19740200106 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19740220129 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19740220132 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19740230136 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19740250143 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19740250146 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19740300177 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19740300178 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19740340199 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19740340200 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19740340201 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19740400236 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19740420250 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19740420252 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19740450266 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19740510325 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19750040016 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19750050026 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19750090049 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19750090051 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19750210111 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19750240131 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19750260138 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19750300158 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19750310166 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19750320169 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19750350189 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19750350191 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19750350197 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19750450234 | unclosed amendment quotation for 1251, 1252 |
-| WDU19760010001 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19760010010 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19760010012 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19760030019 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19760060030 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19760080037 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19760090047 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19760110059 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19760150093 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19760160099 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19760160101 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19760210130 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19760230142 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19760240143 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19760310178 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19760310180 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19760320186 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19760320188 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19760320190 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19760330197 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19760350207 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19760390227 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19760390229 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19760410244 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19770010001 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19770010005 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19770020010 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19770020011 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19770030014 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19770040018 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19770070027 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19770070030 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19770090035 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19770140053 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19770150059 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19770150061 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19770190076 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19770200082 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19770220093 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19770270116 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19770280118 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19770280120 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19770290127 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19770300129 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19770300132 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19770310135 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19770340146 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19770360153 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19770360155 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19770390176 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19770390178 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19780070022 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19780070024 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19780070026 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19780080028 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19780090033 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19780090037 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19780110043 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19780120051 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19780120053 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19780130057 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19780210091 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19780220099 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19780220100 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19780230102 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19780230106 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19780310132 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19790050022 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19790090052 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19790090057 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19790100060 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19790100064 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19790120082 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19790140093 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19790140096 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19790160098 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19790160100 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19790200114 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19790200119 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19790210126 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19790210127 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19790230135 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19790230136 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19790230137 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19790230138 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19790260151 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19790260153 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19790270160 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19790270161 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19790290164 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19800060017 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19800070019 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19800080021 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19800110031 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19800120038 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19800140048 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19800210076 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19800280119 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19810020004 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19810070029 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19810100043 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19810110055 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19810250131 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19810310170 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19810310172 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19810310173 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19820010003 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19820010005 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19820020013 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19820030021 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19820040024 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19820040027 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19820050032 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19820100071 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19820100073 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19820110081 | unclosed amendment quotation for 131 |
-| WDU19820110082 | unclosed amendment quotation for unknown articles |
-| WDU19820120092 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19820130098 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19820150114 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19820150116 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19820170127 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19820170129 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19820230164 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19820230166 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19820270194 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19820290202 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19820390257 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19820390258 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19820390262 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19820400269 | source article inventory failed: eli-html=26 AST=6 missing_from_ast=20 FAIL; mis |
-| WDU19820450290 | unclosed amendment quotation for 241 |
-| WDU19830040027 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19830050033 | unclosed amendment quotation for 11 |
-| WDU19830050034 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19830070036 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19830070038 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19830080043 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19830120060 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19830130062 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19830140069 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19830200088 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19830200090 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19830270132 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19830280138 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19830320148 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19830370168 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19830370170 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19830440203 | source article inventory failed: eli-html=6 AST=2 missing_from_ast=4 FAIL; missi |
-| WDU19830510226 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19830510229 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19830540239 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19830560245 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19830560247 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19830620280 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19830700314 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19840100041 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19840110046 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19840110048 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19840140061 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19840140062 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19840170076 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19840190088 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19840230104 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19840230107 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19840240116 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19840240118 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19840260134 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19840280141 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19840310161 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19840310162 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19840340184 | unclosed amendment quotation for unknown articles |
-| WDU19840350187 | ELI failed quality check |
-| WDU19840370197 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19840390199 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19840390201 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19840440233 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19840470247 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19840480249 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19840600313 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19840610314 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19840610316 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19840610318 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19840610320 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19850070021 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19850080024 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19850090026 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19850100035 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19850150064 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19850160067 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19850170071 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19850180077 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19850200086 | unclosed amendment quotation for 1 |
-| WDU19850230100 | source article inventory failed: eli-html=21 AST=9 missing_from_ast=12 FAIL; mis |
-| WDU19850280124 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19850340158 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19850360172 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19850370175 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19850410198 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19850440213 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19850450225 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19850480245 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19850600307 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19850600309 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19850600311 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19850610317 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19850630326 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19850630328 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19850630330 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19850630331 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19860070042 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19860120072 | unclosed amendment quotation for unknown articles |
-| WDU19860140082 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19860160085 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19860200102 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19860210111 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19860260128 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19860280141 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19860300147 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19860350175 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19860370181 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19860370183 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19860390193 | ELI failed quality check |
-| WDU19860400194 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19860420201 | ELI failed quality check |
-| WDU19860470226 | unclosed amendment quotation for unknown articles |
-| WDU19860470228 | unclosed amendment quotation for unknown articles |
-| WDU19860470236 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19870050029 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19870050030 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19870070039 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19870090056 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19870110071 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19870130078 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19870130080 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19870160095 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19870170101 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19870180106 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19870180108 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19870240135 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19870260151 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19870290159 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19870330181 | source article inventory failed: eli-html=29 AST=14 missing_from_ast=15 FAIL; mi |
-| WDU19870330186 | unclosed amendment quotation for unknown articles |
-| WDU19870350197 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19870370213 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19870390220 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19870420250 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19880050040 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19880050042 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19880050044 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19880050046 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19880050048 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19880060051 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19880090065 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19880100074 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19880100076 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19880120095 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19880140100 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19880190132 | source article inventory failed: eli-html=20 AST=2 missing_from_ast=18 FAIL; mis |
-| WDU19880200135 | source article inventory failed: eli-html=23 AST=7 missing_from_ast=16 FAIL; mis |
-| WDU19880210137 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19880210138 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19880210139 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19880210140 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19880210141 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19880210142 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19880210143 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19880210144 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19880210145 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19880270184 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19880310216 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19880310218 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19880310222 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19880310230 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19880330253 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19880360283 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19880380296 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19880400313 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19880440345 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19890010001 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19890060035 | missing article structure — act type requires Art. markers but parsed AST has 0  |
-| WDU19890060042 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19890110063 | ELI failed quality check |
-| WDU19890130065 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19890130067 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19890160089 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19890170093 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19890200107 | unclosed amendment quotation for unknown articles |
-| WDU19890240129 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19890280150 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19890300162 | unclosed amendment quotation for 33 |
-| WDU19890340180 | unclosed amendment quotation for 489 |
-| WDU19890340182 | missing article structure — act type requires Art. markers but parsed AST has 0  |
-| WDU19890350190 | unclosed amendment quotation for unknown articles |
-| WDU19890350192 | unclosed amendment quotation for unknown articles |
-| WDU19890390210 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19890390212 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19890420231 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19890430233 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19890430237 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19890470254 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19890500292 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19890510303 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19890540323 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19890550329 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19890600353 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19890620372 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19890620374 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19890630378 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19890680414 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19890700418 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19890740437 | unclosed amendment quotation for unknown articles |
-| WDU19890740443 | unclosed amendment quotation for 13, 14 |
-| WDU19900030018 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900060036 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU19900060037 | missing article structure — act type requires Art. markers but parsed AST has 0  |
-| WDU19900080044 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900080046 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900080048 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900090050 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900100060 | missing article structure — act type requires Art. markers but parsed AST has 0  |
-| WDU19900140086 | missing article structure — act type requires Art. markers but parsed AST has 0  |
-| WDU19900140087 | unclosed amendment quotation for unknown articles |
-| WDU19900140089 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU19900160097 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900170099 | unclosed amendment quotation for 1 |
-| WDU19900200121 | unclosed amendment quotation for 1 |
-| WDU19900210126 | unclosed amendment quotation for 150 |
-| WDU19900240142 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900280162 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900280165 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU19560470211 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19560540245 | source article inventory failed: eli-html=0 AST=5 dup_ast=2 FAIL; duplicate in A |
+| WDU19570090035 | character-spaced text — 7 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19570390174 | source article inventory failed: eli-html=0 AST=7 dup_ast=3 FAIL; duplicate in A |
+| WDU19580490241 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19590170097 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19590290175 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19600080054 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19600290167 | missing article structure — act type requires Art. markers but parsed AST has 0  |
+| WDU19610470253 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19620060022 | No text extracted from PDF — may be a scanned document |
+| WDU19620610295 | character-spaced text — 10 line(s) with >30% single-letter words — likely OCR wi |
+| WDU19620650315 | No text extracted from PDF — may be a scanned document |
+| WDU19620670334 | No text extracted from PDF — may be a scanned document |
+| WDU19640260170 | No text extracted from PDF — may be a scanned document |
+| WDU19640350228 | missing Polish diacritics — only 31 in 6217 letters (0.50%) — likely ASCII-only  |
+| WDU19640360233 | missing Polish diacritics — only 91 in 19653 letters (0.46%) — likely ASCII-only |
+| WDU19650300199 | No text extracted from PDF — may be a scanned document |
+| WDU19650360229 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19650370232 | No text extracted from PDF — may be a scanned document |
+| WDU19670350173 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19680270183 | character-spaced text — 11 line(s) with >30% single-letter words — likely OCR wi |
+| WDU19680350243 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19680360248 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19690060044 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19690210151 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19690280222 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU19690350302 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU19710270252 | source article inventory failed: eli-html=0 AST=4 dup_ast=1 FAIL; duplicate in A |
+| WDU19720440275 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19740220131 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19740220132 | No text extracted from PDF — may be a scanned document |
+| WDU19740240141 | rendered round-trip failed: AST=483 rendered=483 empty_articles=1 FAIL |
+| WDU19740240142 | missing article structure — act type requires Art. markers but parsed AST has 0  |
+| WDU19760210130 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19760210134 | No text extracted from PDF — may be a scanned document |
+| WDU19760370221 | No text extracted from PDF — may be a scanned document |
+| WDU19780020004 | character-spaced text — 3 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19790090057 | No text extracted from PDF — may be a scanned document |
+| WDU19810290157 | rendered round-trip failed: AST=7 rendered=7 dup_rendered=1 low_sim=1 FAIL; low  |
+| WDU19810310170 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19820110081 | missing article structure — act type requires Art. markers but parsed AST has 0  |
+| WDU19820110082 | missing article structure — act type requires Art. markers but parsed AST has 0  |
+| WDU19830080043 | character-spaced text — 5 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19830440203 | source article inventory failed: eli-html=0 AST=5 dup_ast=2 FAIL; duplicate in A |
+| WDU19830590269 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19840340184 | missing article structure — act type requires Art. markers but parsed AST has 0  |
+| WDU19840350187 | missing article structure — act type requires Art. markers but parsed AST has 0  |
+| WDU19850200086 | source article inventory failed: eli-html=0 AST=8 dup_ast=1 FAIL; duplicate in A |
+| WDU19860120072 | missing article structure — act type requires Art. markers but parsed AST has 0  |
+| WDU19860390193 | missing article structure — act type requires Art. markers but parsed AST has 0  |
+| WDU19860400194 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19860420201 | missing article structure — act type requires Art. markers but parsed AST has 0  |
+| WDU19860470226 | source article inventory failed: eli-html=0 AST=8 dup_ast=1 FAIL; duplicate in A |
+| WDU19860470228 | missing article structure — act type requires Art. markers but parsed AST has 0  |
+| WDU19870330181 | source article inventory failed: eli-html=0 AST=10 dup_ast=1 FAIL; duplicate in  |
+| WDU19870410246 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19870420250 | missing Polish diacritics — only 52 in 11863 letters (0.44%) — likely ASCII-only |
+| WDU19890030015 | rendered round-trip failed: AST=16 rendered=16 dup_rendered=3 low_sim=7 word_los |
+| WDU19890030017 | rendered round-trip failed: AST=16 rendered=16 dup_rendered=3 low_sim=7 word_los |
+| WDU19890030018 | rendered round-trip failed: AST=16 rendered=16 dup_rendered=3 low_sim=7 word_los |
+| WDU19890030020 | rendered round-trip failed: AST=16 rendered=16 dup_rendered=3 low_sim=7 word_los |
+| WDU19890060035 | CID font encoding failure — unreadable glyphs (4653 occurrence(s)); missing Poli |
+| WDU19890060038 | rendered round-trip failed: AST=28 rendered=28 dup_rendered=8 low_sim=10 word_lo |
+| WDU19890060039 | rendered round-trip failed: AST=28 rendered=28 dup_rendered=8 low_sim=10 word_lo |
+| WDU19890060040 | rendered round-trip failed: AST=28 rendered=28 dup_rendered=8 low_sim=10 word_lo |
+| WDU19890060042 | rendered round-trip failed: AST=28 rendered=28 dup_rendered=8 low_sim=10 word_lo |
+| WDU19890060044 | rendered round-trip failed: AST=28 rendered=28 dup_rendered=8 low_sim=10 word_lo |
+| WDU19890170093 | rendered round-trip failed: AST=16 rendered=16 dup_rendered=5 low_sim=5 word_los |
+| WDU19890170097 | rendered round-trip failed: AST=16 rendered=16 dup_rendered=5 low_sim=5 word_los |
+| WDU19890170098 | rendered round-trip failed: AST=16 rendered=16 dup_rendered=5 low_sim=5 word_los |
+| WDU19890200107 | source article inventory failed: eli-html=0 AST=46 dup_ast=7 FAIL; duplicate in  |
+| WDU19890260140 | rendered round-trip failed: AST=33 rendered=33 dup_rendered=2 low_sim=2 word_los |
+| WDU19890260141 | rendered round-trip failed: AST=33 rendered=33 dup_rendered=2 low_sim=2 word_los |
+| WDU19890270143 | rendered round-trip failed: AST=7 rendered=7 dup_rendered=1 low_sim=1 missing_ch |
+| WDU19890270144 | rendered round-trip failed: AST=7 rendered=7 dup_rendered=1 low_sim=1 missing_ch |
+| WDU19890300162 | source article inventory failed: eli-html=0 AST=24 dup_ast=3 FAIL; duplicate in  |
+| WDU19890310164 | character-spaced text — 5 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19890340180 | CID font encoding failure — unreadable glyphs (5275 occurrence(s)); missing Poli |
+| WDU19890340182 | CID font encoding failure — unreadable glyphs (543 occurrence(s)); missing Polis |
+| WDU19890430240 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU19890450243 | rendered round-trip failed: AST=32 rendered=32 dup_rendered=1 low_sim=1 word_los |
+| WDU19890600353 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19890640394 | rendered round-trip failed: AST=7 rendered=7 dup_rendered=1 low_sim=1 word_loss= |
+| WDU19890670409 | rendered round-trip failed: AST=11 rendered=11 dup_rendered=2 low_sim=2 FAIL; lo |
+| WDU19890700418 | missing Polish diacritics — only 220 in 47200 letters (0.47%) — likely ASCII-onl |
+| WDU19890700420 | missing Polish diacritics — only 219 in 47234 letters (0.46%) — likely ASCII-onl |
+| WDU19890740437 | source article inventory failed: eli-html=0 AST=27 dup_ast=9 FAIL; duplicate in  |
+| WDU19890740443 | source article inventory failed: eli-html=0 AST=27 dup_ast=9 FAIL; duplicate in  |
+| WDU19900060036 | CID font encoding failure — unreadable glyphs (15134 occurrence(s)); missing Pol |
+| WDU19900060037 | CID font encoding failure — unreadable glyphs (683 occurrence(s)); missing Polis |
+| WDU19900070041 | CID font encoding failure — unreadable glyphs (33494 occurrence(s)); missing Pol |
+| WDU19900080046 | missing Polish diacritics — only 341 in 72263 letters (0.47%) — likely ASCII-onl |
+| WDU19900080048 | missing Polish diacritics — only 72 in 18593 letters (0.39%) — likely ASCII-only |
+| WDU19900100060 | CID font encoding failure — unreadable glyphs (761 occurrence(s)); missing Polis |
+| WDU19900140086 | CID font encoding failure — unreadable glyphs (1337 occurrence(s)); missing Poli |
+| WDU19900140087 | source article inventory failed: eli-html=0 AST=3 dup_ast=1 FAIL; duplicate in A |
+| WDU19900140089 | CID font encoding failure — unreadable glyphs (2029 occurrence(s)); missing Poli |
+| WDU19900200121 | source article inventory failed: eli-html=0 AST=19 dup_ast=1 FAIL; duplicate in  |
 | WDU19900290171 | rendered round-trip failed: AST=251 rendered=252 extra_rendered=1 FAIL |
-| WDU19900290173 | unclosed amendment quotation for unknown articles |
-| WDU19900380214 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900380216 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900400230 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900430251 | missing article structure — act type requires Art. markers but parsed AST has 0  |
-| WDU19900460267 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900460269 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900460270 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900460275 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900510301 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900540310 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU19900560328 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900610354 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900610355 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900630366 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900630368 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900630370 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900640373 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900640374 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900640378 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900650388 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900720423 | missing article structure — act type requires Art. markers but parsed AST has 0  |
-| WDU19900730431 | missing article structure — act type requires Art. markers but parsed AST has 0  |
-| WDU19900730436 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900740439 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900740441 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900750444 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900760453 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900790466 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU19900820474 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900820479 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900830484 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900850502 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900880509 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19900890519 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19910020008 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19910020009 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19910030012 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19910120047 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19910140058 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19910140061 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19910150067 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19910240101 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19910270112 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19910270114 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19910280121 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19910330139 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19910330147 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19910390167 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19910420188 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19910520224 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19910580248 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19910700303 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19910710307 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19910730324 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19910750329 | unclosed amendment quotation for 46a, 46b |
-| WDU19910810353 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19910870397 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19910940423 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19910980437 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19910980438 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19911030448 | missing article structure — act type requires Art. markers but parsed AST has 0  |
-| WDU19911080468 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19911100476 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19911150497 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19911190515 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19911190517 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19911190519 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19911200524 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920030013 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920120044 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920140054 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920140056 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920160060 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920170069 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920210084 | unclosed amendment quotation for unknown articles |
-| WDU19920230097 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920230099 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920280124 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920280126 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920360155 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920390166 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920410175 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920410177 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920410180 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920420184 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920430188 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920510231 | unclosed amendment quotation for unknown articles |
-| WDU19920520242 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920540257 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920540259 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920550268 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920570279 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920580280 | missing article structure — act type requires Art. markers but parsed AST has 0  |
-| WDU19920580289 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920580290 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920590296 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920590298 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920620309 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920640323 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920660334 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920660335 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920670337 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920780395 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920790403 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920800407 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920810415 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920850432 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920890445 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920890446 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920900452 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920900454 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920970480 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920980488 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920980490 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19920980492 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19921000500 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19921000501 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19921010505 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19921020520 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930010005 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930080039 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930100047 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930220092 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930240104 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930240105 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930300138 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930330152 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930360161 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930470212 | unclosed amendment quotation for unknown articles |
-| WDU19930480216 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930560263 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930590267 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930610287 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930610289 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930610291 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930660313 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930670324 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930680329 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930690332 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930700335 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930730346 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930750357 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930790371 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930790373 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930830390 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930860400 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930880404 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930880411 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930950432 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930960437 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930960438 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930960440 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930970441 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19930970443 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19931120494 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19931140500 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19931140502 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19931140504 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19931160514 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19931160516 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19931160518 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19931170523 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19931170525 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19931180527 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19931180529 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19931200534 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19931210536 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19931220545 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19931220547 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19931230552 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19931230555 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19931240559 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19931240561 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19931240565 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19931240567 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19931250569 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19931250571 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19931250573 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19931250575 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19931260578 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19931330643 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940030012 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940080026 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940080028 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940090035 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940180064 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940210073 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940220076 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940220078 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940230080 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940290104 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940290106 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940300108 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940300110 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940340126 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940340128 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940350130 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940360133 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940380139 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940440172 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940450176 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940450181 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940450182 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940460185 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940460187 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940470189 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940500197 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940500199 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940520213 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940530215 | missing article structure — act type requires Art. markers but parsed AST has 0  |
-| WDU19940560232 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940570237 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940600246 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940600248 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940630267 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940630269 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940640272 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940640274 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940670289 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940700307 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940710311 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940720315 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940730328 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940740333 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940780357 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940780359 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940810371 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940810373 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940850389 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940860396 | unclosed amendment quotation for unknown articles |
-| WDU19940920431 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940920437 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940940447 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940940448 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940940459 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940960465 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940970467 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940980474 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940980475 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19940990479 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941000483 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941000485 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941000487 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941000489 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941010492 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941010495 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941020497 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941020499 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941020500 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941030501 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941030503 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941040506 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941090518 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941100528 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941100530 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941100532 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941110536 | unclosed amendment quotation for unknown articles |
-| WDU19941120539 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941120541 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941120543 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941120545 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941180565 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941190569 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941190575 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941190579 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941220595 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941220599 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941290633 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941290635 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941290644 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941340692 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941360704 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU19941360707 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941360710 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941380729 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19941400785 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950020008 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950050026 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950050027 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950140066 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950150069 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950150071 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950150073 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950150075 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950160077 | unclosed amendment quotation for unknown articles |
-| WDU19950180084 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950180086 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950190088 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950200101 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950250134 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950290147 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950300153 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950310158 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950320160 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950340165 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950340167 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950340168 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950360175 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950380186 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950390194 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950400200 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950400202 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950400204 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950400206 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950410209 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950420219 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950460238 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950460240 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950470248 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950490256 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950490258 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950500262 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950500263 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950500264 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950500268 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950500271 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950510277 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950510279 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950530285 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950550289 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950550291 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950580303 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950620318 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950620320 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950640330 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950660335 | missing article structure — act type requires Art. markers but parsed AST has 0  |
-| WDU19950750375 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950760381 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950770388 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950830421 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950850426 | missing article structure — act type requires Art. markers but parsed AST has 0  |
-| WDU19950910453 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19950950475 | unclosed amendment quotation for unknown articles |
-| WDU19950960478 | rendered round-trip failed: AST=14 rendered=14 dup_rendered=1 low_sim=1 missing_ |
-| WDU19950980483 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951000497 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951000501 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951040515 | unclosed amendment quotation for 10a, 10b |
-| WDU19951060517 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951060519 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951060521 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951080528 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951090530 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951090532 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951100534 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951110537 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951130544 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951160559 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951160561 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951180566 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951180568 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951200583 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951210584 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951210586 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951230600 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951250602 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951280619 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951320644 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951340660 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951350662 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951360668 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951370677 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951370679 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951400687 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951400690 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951400691 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951410693 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951470715 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19951530780 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960010001 | missing article structure — act type requires Art. markers but parsed AST has 0  |
-| WDU19960040031 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960060041 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU19960080046 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960100057 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960120066 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960210097 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960210099 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960210100 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960230104 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960260115 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960270121 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960280124 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960290129 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960300131 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960300133 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960310134 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960350149 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960350151 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960360154 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960360156 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960380166 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960390169 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960420181 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960440193 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960460205 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960460207 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960490213 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960510223 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960520226 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU19900290173 | CID font encoding failure — unreadable glyphs (5311 occurrence(s)); missing Poli |
+| WDU19900290176 | rendered round-trip failed: AST=3 rendered=3 dup_rendered=1 low_sim=1 word_loss= |
+| WDU19900430251 | CID font encoding failure — unreadable glyphs (9407 occurrence(s)); missing Poli |
+| WDU19900540310 | CID font encoding failure — unreadable glyphs (1793 occurrence(s)); missing Poli |
+| WDU19900630366 | missing Polish diacritics — only 84 in 23598 letters (0.36%) — likely ASCII-only |
+| WDU19900630368 | missing Polish diacritics — only 73 in 16840 letters (0.43%) — likely ASCII-only |
+| WDU19900640373 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU19900720423 | CID font encoding failure — unreadable glyphs (767 occurrence(s)); missing Polis |
+| WDU19900730431 | CID font encoding failure — unreadable glyphs (1013 occurrence(s)); missing Poli |
+| WDU19900790466 | CID font encoding failure — unreadable glyphs (487 occurrence(s)); missing Polis |
+| WDU19900810473 | character-spaced text — 7 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19900900532 | missing Polish diacritics — only 54 in 11041 letters (0.49%) — likely ASCII-only |
+| WDU19910430190 | missing Polish diacritics — only 23 in 4895 letters (0.47%) — likely ASCII-only  |
+| WDU19910520224 | missing Polish diacritics — only 144 in 38314 letters (0.38%) — likely ASCII-onl |
+| WDU19910720311 | CID font encoding failure — unreadable glyphs (12432 occurrence(s)); missing Pol |
+| WDU19910750329 | source article inventory failed: eli-html=0 AST=16 dup_ast=5 FAIL; duplicate in  |
+| WDU19910770338 | rendered round-trip failed: AST=4 rendered=4 dup_rendered=1 low_sim=1 word_loss= |
+| WDU19911030448 | CID font encoding failure — unreadable glyphs (5129 occurrence(s)); missing Poli |
+| WDU19911080468 | missing Polish diacritics — only 217 in 50922 letters (0.43%) — likely ASCII-onl |
+| WDU19911170511 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19920140054 | missing Polish diacritics — only 29 in 6818 letters (0.43%) — likely ASCII-only  |
+| WDU19920140056 | missing Polish diacritics — only 167 in 46012 letters (0.36%) — likely ASCII-onl |
+| WDU19920160065 | No text extracted from PDF — may be a scanned document |
+| WDU19920390166 | missing Polish diacritics — only 104 in 38087 letters (0.27%) — likely ASCII-onl |
+| WDU19920410180 | No text extracted from PDF — may be a scanned document |
+| WDU19920580280 | CID font encoding failure — unreadable glyphs (1378 occurrence(s)); missing Poli |
+| WDU19920640323 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU19920690349 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19920790403 | No text extracted from PDF — may be a scanned document |
+| WDU19920800411 | No text extracted from PDF — may be a scanned document |
+| WDU19920800413 | No text extracted from PDF — may be a scanned document |
+| WDU19920810418 | No text extracted from PDF — may be a scanned document |
+| WDU19920810419 | No text extracted from PDF — may be a scanned document |
+| WDU19920810422 | No text extracted from PDF — may be a scanned document |
+| WDU19930010005 | No text extracted from PDF — may be a scanned document |
+| WDU19930220094 | No text extracted from PDF — may be a scanned document |
+| WDU19930240104 | No text extracted from PDF — may be a scanned document |
+| WDU19930250111 | No text extracted from PDF — may be a scanned document |
+| WDU19930250115 | No text extracted from PDF — may be a scanned document |
+| WDU19930330146 | No text extracted from PDF — may be a scanned document |
+| WDU19930330152 | No text extracted from PDF — may be a scanned document |
+| WDU19930360161 | No text extracted from PDF — may be a scanned document |
+| WDU19930410189 | No text extracted from PDF — may be a scanned document |
+| WDU19930470212 | CID font encoding failure — unreadable glyphs (4004 occurrence(s)); missing Poli |
+| WDU19930480222 | No text extracted from PDF — may be a scanned document |
+| WDU19930500231 | No text extracted from PDF — may be a scanned document |
+| WDU19930590267 | No text extracted from PDF — may be a scanned document |
+| WDU19930610287 | missing Polish diacritics — only 288 in 64313 letters (0.45%) — likely ASCII-onl |
+| WDU19930680330 | CID font encoding failure — unreadable glyphs (43483 occurrence(s)); missing Pol |
+| WDU19930750357 | No text extracted from PDF — may be a scanned document |
+| WDU19930790373 | No text extracted from PDF — may be a scanned document |
+| WDU19930800377 | No text extracted from PDF — may be a scanned document |
+| WDU19930880408 | No text extracted from PDF — may be a scanned document |
+| WDU19930880411 | No text extracted from PDF — may be a scanned document |
+| WDU19930960440 | No text extracted from PDF — may be a scanned document |
+| WDU19931020469 | No text extracted from PDF — may be a scanned document |
+| WDU19931040476 | missing Polish diacritics — only 34 in 12810 letters (0.27%) — likely ASCII-only |
+| WDU19931140506 | No text extracted from PDF — may be a scanned document |
+| WDU19931160516 | No text extracted from PDF — may be a scanned document |
+| WDU19931160518 | missing Polish diacritics — only 73 in 15052 letters (0.48%) — likely ASCII-only |
+| WDU19931210538 | No text extracted from PDF — may be a scanned document |
+| WDU19931210542 | No text extracted from PDF — may be a scanned document |
+| WDU19931300622 | No text extracted from PDF — may be a scanned document |
+| WDU19931340656 | No text extracted from PDF — may be a scanned document |
+| WDU19940080026 | missing Polish diacritics — only 54 in 12945 letters (0.42%) — likely ASCII-only |
+| WDU19940440172 | No text extracted from PDF — may be a scanned document |
+| WDU19940530215 | CID font encoding failure — unreadable glyphs (916 occurrence(s)); missing Polis |
+| WDU19940550227 | No text extracted from PDF — may be a scanned document |
+| WDU19940560232 | missing Polish diacritics — only 153 in 37235 letters (0.41%) — likely ASCII-onl |
+| WDU19940570237 | missing Polish diacritics — only 72 in 22273 letters (0.32%) — likely ASCII-only |
+| WDU19940640272 | missing Polish diacritics — only 62 in 18498 letters (0.34%) — likely ASCII-only |
+| WDU19940640274 | missing Polish diacritics — only 36 in 10117 letters (0.36%) — likely ASCII-only |
+| WDU19940700307 | missing Polish diacritics — only 155 in 53813 letters (0.29%) — likely ASCII-onl |
+| WDU19940710311 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU19940750341 | missing Polish diacritics — only 48 in 11235 letters (0.43%) — likely ASCII-only |
+| WDU19940780361 | No text extracted from PDF — may be a scanned document |
+| WDU19940810373 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU19940870406 | CID font encoding failure — unreadable glyphs (4693 occurrence(s)); missing Poli |
+| WDU19940910424 | No text extracted from PDF — may be a scanned document |
+| WDU19940920428 | No text extracted from PDF — may be a scanned document |
+| WDU19940920431 | No text extracted from PDF — may be a scanned document |
+| WDU19940920436 | No text extracted from PDF — may be a scanned document |
+| WDU19940920437 | No text extracted from PDF — may be a scanned document |
+| WDU19940990479 | missing Polish diacritics — only 36 in 17785 letters (0.20%) — likely ASCII-only |
+| WDU19941020499 | No text extracted from PDF — may be a scanned document |
+| WDU19941020500 | No text extracted from PDF — may be a scanned document |
+| WDU19941100532 | missing Polish diacritics — only 56 in 13715 letters (0.41%) — likely ASCII-only |
+| WDU19941110536 | CID font encoding failure — unreadable glyphs (8012 occurrence(s)); missing Poli |
+| WDU19941120543 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU19941160557 | No text extracted from PDF — may be a scanned document |
+| WDU19941180565 | missing Polish diacritics — only 108 in 34828 letters (0.31%) — likely ASCII-onl |
+| WDU19941190575 | No text extracted from PDF — may be a scanned document |
+| WDU19941220599 | No text extracted from PDF — may be a scanned document |
+| WDU19941290633 | missing Polish diacritics — only 42 in 9165 letters (0.46%) — likely ASCII-only  |
+| WDU19941290635 | missing Polish diacritics — only 91 in 22356 letters (0.41%) — likely ASCII-only |
+| WDU19941290643 | No text extracted from PDF — may be a scanned document |
+| WDU19941320681 | No text extracted from PDF — may be a scanned document |
+| WDU19941360704 | CID font encoding failure — unreadable glyphs (9421 occurrence(s)); missing Poli |
+| WDU19941380732 | No text extracted from PDF — may be a scanned document |
+| WDU19941400774 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19950020007 | rendered round-trip failed: AST=4 rendered=4 dup_rendered=1 low_sim=1 FAIL; low  |
+| WDU19950160077 | rendered round-trip failed: AST=9 rendered=9 empty_articles=1 FAIL |
+| WDU19950180086 | missing Polish diacritics — only 125 in 30503 letters (0.41%) — likely ASCII-onl |
+| WDU19950190088 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19950300155 | CID font encoding failure — unreadable glyphs (14119 occurrence(s)); missing Pol |
+| WDU19950320160 | missing Polish diacritics — only 182 in 83507 letters (0.22%) — likely ASCII-onl |
+| WDU19950360175 | missing Polish diacritics — only 45 in 11781 letters (0.38%) — likely ASCII-only |
+| WDU19950390194 | missing Polish diacritics — only 52 in 18606 letters (0.28%) — likely ASCII-only |
+| WDU19950400200 | missing Polish diacritics — only 71 in 21938 letters (0.32%) — likely ASCII-only |
+| WDU19950400204 | missing Polish diacritics — only 36 in 11850 letters (0.30%) — likely ASCII-only |
+| WDU19950460238 | missing Polish diacritics — only 77 in 21653 letters (0.36%) — likely ASCII-only |
+| WDU19950500271 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU19950510279 | missing Polish diacritics — only 51 in 14384 letters (0.35%) — likely ASCII-only |
+| WDU19950660335 | CID font encoding failure — unreadable glyphs (543 occurrence(s)) |
+| WDU19950760381 | missing Polish diacritics — only 41 in 9317 letters (0.44%) — likely ASCII-only  |
+| WDU19950850426 | CID font encoding failure — unreadable glyphs (5158 occurrence(s)); missing Poli |
+| WDU19950960478 | CID font encoding failure — unreadable glyphs (57463 occurrence(s)); missing Pol |
+| WDU19950980483 | missing Polish diacritics — only 122 in 44119 letters (0.28%) — likely ASCII-onl |
+| WDU19951040515 | source article inventory failed: eli-html=0 AST=22 dup_ast=1 FAIL; duplicate in  |
+| WDU19951060519 | missing Polish diacritics — only 108 in 27382 letters (0.39%) — likely ASCII-onl |
+| WDU19951080528 | missing Polish diacritics — only 133 in 55927 letters (0.24%) — likely ASCII-onl |
+| WDU19951110539 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19951500732 | rendered round-trip failed: AST=2 rendered=2 dup_rendered=1 low_sim=1 word_loss= |
+| WDU19960010001 | CID font encoding failure — unreadable glyphs (801 occurrence(s)); missing Polis |
+| WDU19960060041 | CID font encoding failure — unreadable glyphs (256 occurrence(s)) |
+| WDU19960210097 | No text extracted from PDF — may be a scanned document |
+| WDU19960310134 | missing Polish diacritics — only 111 in 34175 letters (0.32%) — likely ASCII-onl |
+| WDU19960350149 | missing Polish diacritics — only 120 in 29996 letters (0.40%) — likely ASCII-onl |
+| WDU19960380168 | No text extracted from PDF — may be a scanned document |
 | WDU19960520237 | No text extracted from PDF — may be a scanned document |
-| WDU19960530238 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960540240 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960550248 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960550250 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960560252 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960570260 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960580263 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960580266 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960600275 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960600276 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960600278 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960600279 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960600280 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960600281 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960620287 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960620289 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960630292 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960690332 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960730351 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960760363 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960760365 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960780370 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960800376 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960830384 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960860392 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960860393 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960900407 | unclosed amendment quotation for 2la, 21c |
-| WDU19960940426 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19960940432 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19961070505 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19961090521 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19961090526 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19961100527 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19961100529 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19961120535 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19961130541 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19961140543 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19961150548 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19961150549 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19961150550 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19961160553 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19961170557 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19961200564 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19961230577 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19961240586 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19961250589 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19961350630 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19961350631 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19961350632 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19961390651 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19961430662 | omitted-provisions quotation drifted at depth zero: anchored '§ 1' opener is out |
-| WDU19961430663 | omitted-provisions quotation drifted at depth zero: anchored '§ 3' opener is out |
-| WDU19961470689 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19961490704 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
-| WDU19961510714 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19961520726 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19961540748 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19961550760 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19961550761 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19961560781 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19961570789 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19961570790 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19961570791 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970020014 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970020015 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970090049 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970110056 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970110058 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970110060 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970110062 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970180104 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970220114 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970240122 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970290161 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970310179 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970320185 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970320192 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970330197 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970340201 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970340207 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970340209 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970360216 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970360221 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970370225 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970380233 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970390234 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970390236 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970420262 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970430271 | missing article structure — act type requires Art. markers but parsed AST has 0  |
-| WDU19970440275 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970440280 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970450282 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970450284 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970450286 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970470310 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970470311 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970480316 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970510328 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970550354 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970590363 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970590365 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970600375 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970610377 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970630393 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970630397 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970640411 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970680437 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970690441 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970720450 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970720452 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970730460 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970760478 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970760479 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970800508 | missing article structure — act type requires Art. markers but parsed AST has 0  |
-| WDU19970810517 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970820521 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970830533 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970910564 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970950585 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970950587 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19970990617 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19971010635 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19971010637 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19971010638 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19971020642 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
-| WDU19971030658 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19971090704 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19971110723 | unclosed amendment quotation for unknown articles |
-| WDU19971110726 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU19971130732 | unclosed amendment quotation for unknown articles |
-| WDU19971200762 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19971240785 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19971250800 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19971260811 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19971270815 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19971270817 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19971270819 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19971270821 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19971270823 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19971270825 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19971270827 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19971290844 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19971300860 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19971310874 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19971340892 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19971340893 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19971410947 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19971440968 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19971450980 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19971531006 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19971541016 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19971561019 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19971601091 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19971601097 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980020004 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980110039 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980110041 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980120053 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980140061 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980220101 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980230120 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980250133 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980260151 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980290157 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980300162 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980330179 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980340186 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980340195 | ELI failed quality check |
-| WDU19980350196 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980350198 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980360201 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980380222 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980430255 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980450276 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980460288 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980460290 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980460293 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU19980480300 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980480302 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980480304 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980510318 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980540344 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980540346 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980550352 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980550359 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980580369 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980630401 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980630402 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980630403 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980650418 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980690456 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980760490 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980760495 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980760497 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980760498 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980760499 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980760500 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980810526 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980880557 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980920584 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980940598 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980970605 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980980615 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980980617 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19980980623 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981060668 | rendered round-trip failed: AST=157 rendered=157 dup_rendered=8 low_sim=8 word_l |
-| WDU19981070670 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981090688 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981110691 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981120713 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981130714 | missing article structure — act type requires Art. markers but parsed AST has 0  |
-| WDU19981130723 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981160753 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981170756 | unclosed amendment quotation for unknown articles |
-| WDU19981180761 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981180763 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981180767 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981180768 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981240813 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981240820 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981270843 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981290852 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981340875 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981380888 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981380897 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981410913 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981430916 | unclosed amendment quotation for unknown articles |
-| WDU19981430919 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981470962 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981470965 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981480970 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981480971 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981480973 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981500985 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981510987 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981530998 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981531000 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981531005 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981531006 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981541013 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981561026 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981561027 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981571031 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981591056 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981591057 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981601067 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981601071 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981611106 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981621126 | rendered round-trip failed: AST=37 rendered=38 dup_rendered=1 low_sim=1 word_los |
-| WDU19981621133 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981621139 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981621147 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981621148 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981641165 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981641167 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981641169 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981651203 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981661206 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981661247 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19981661261 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990220197 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990220199 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990220201 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990300282 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990300284 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990390379 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990390381 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990390383 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990450453 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990450454 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990470473 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990580619 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990600639 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990600640 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990600650 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990610654 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990610656 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990610658 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990630703 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990630711 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990710800 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990760854 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990760856 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990760858 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990760860 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990790886 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990790888 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990790890 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990820920 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990901002 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990921057 | rendered round-trip failed: AST=18 rendered=18 empty_articles=1 FAIL |
-| WDU19990931066 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990941086 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990961108 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990961110 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990961112 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990971136 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990981138 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990991153 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990991157 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19990991167 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19991001172 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU19960530238 | missing Polish diacritics — only 336 in 77598 letters (0.43%) — likely ASCII-onl |
+| WDU19960580266 | No text extracted from PDF — may be a scanned document |
+| WDU19960640308 | No text extracted from PDF — may be a scanned document |
+| WDU19960650316 | No text extracted from PDF — may be a scanned document |
+| WDU19960750361 | No text extracted from PDF — may be a scanned document |
+| WDU19960830384 | missing Polish diacritics — only 113 in 26065 letters (0.43%) — likely ASCII-onl |
+| WDU19960850388 | No text extracted from PDF — may be a scanned document |
+| WDU19960860393 | No text extracted from PDF — may be a scanned document |
+| WDU19960900407 | CID font encoding failure — unreadable glyphs (6279 occurrence(s)); missing Poli |
+| WDU19960980456 | missing Polish diacritics — only 43 in 13672 letters (0.31%) — likely ASCII-only |
+| WDU19961070502 | No text extracted from PDF — may be a scanned document |
+| WDU19961120535 | missing Polish diacritics — only 55 in 14273 letters (0.39%) — likely ASCII-only |
+| WDU19961170557 | missing Polish diacritics — only 67 in 15764 letters (0.43%) — likely ASCII-only |
+| WDU19961170559 | No text extracted from PDF — may be a scanned document |
+| WDU19961200564 | missing Polish diacritics — only 70 in 21895 letters (0.32%) — likely ASCII-only |
+| WDU19961250589 | missing Polish diacritics — only 89 in 23350 letters (0.38%) — likely ASCII-only |
+| WDU19961270599 | No text extracted from PDF — may be a scanned document |
+| WDU19961300614 | No text extracted from PDF — may be a scanned document |
+| WDU19961320623 | No text extracted from PDF — may be a scanned document |
+| WDU19961450669 | No text extracted from PDF — may be a scanned document |
+| WDU19961450670 | No text extracted from PDF — may be a scanned document |
+| WDU19961490704 | CID font encoding failure — unreadable glyphs (3178 occurrence(s)); missing Poli |
+| WDU19961520726 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU19970370225 | missing Polish diacritics — only 182 in 43704 letters (0.42%) — likely ASCII-onl |
+| WDU19970420262 | missing Polish diacritics — only 107 in 31854 letters (0.34%) — likely ASCII-onl |
+| WDU19970420266 | No text extracted from PDF — may be a scanned document |
+| WDU19970430271 | CID font encoding failure — unreadable glyphs (562 occurrence(s)); missing Polis |
+| WDU19970430273 | missing Polish diacritics — only 60 in 30649 letters (0.20%) — likely ASCII-only |
+| WDU19970450282 | missing Polish diacritics — only 138 in 30504 letters (0.45%) — likely ASCII-onl |
+| WDU19970450284 | missing Polish diacritics — only 58 in 11740 letters (0.49%) — likely ASCII-only |
+| WDU19970720450 | missing Polish diacritics — only 136 in 32679 letters (0.42%) — likely ASCII-onl |
+| WDU19970720452 | missing Polish diacritics — only 140 in 32837 letters (0.43%) — likely ASCII-onl |
+| WDU19970800508 | CID font encoding failure — unreadable glyphs (532 occurrence(s)) |
+| WDU19971020642 | CID font encoding failure — unreadable glyphs (1723 occurrence(s)); missing Poli |
+| WDU19971110723 | CID font encoding failure — unreadable glyphs (19546 occurrence(s)); missing Pol |
+| WDU19971110726 | rendered round-trip failed: AST=8 rendered=8 empty_articles=1 FAIL |
+| WDU19971130732 | CID font encoding failure — unreadable glyphs (3252 occurrence(s)); missing Poli |
+| WDU19971350920 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19980140061 | missing Polish diacritics — only 337 in 75911 letters (0.44%) — likely ASCII-onl |
+| WDU19980260151 | character-spaced text — 3 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19980310166 | character-spaced text — 31 line(s) with >30% single-letter words — likely OCR wi |
+| WDU19980310167 | character-spaced text — 7 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19980460293 | CID font encoding failure — unreadable glyphs (52667 occurrence(s)); missing Pol |
+| WDU19980510318 | missing Polish diacritics — only 126 in 28151 letters (0.45%) — likely ASCII-onl |
+| WDU19980920584 | missing Polish diacritics — only 96 in 23826 letters (0.40%) — likely ASCII-only |
+| WDU19980940598 | No text extracted from PDF — may be a scanned document |
+| WDU19980970605 | missing Polish diacritics — only 47 in 10527 letters (0.45%) — likely ASCII-only |
+| WDU19981000639 | No text extracted from PDF — may be a scanned document |
+| WDU19981050663 | No text extracted from PDF — may be a scanned document |
+| WDU19981050664 | No text extracted from PDF — may be a scanned document |
+| WDU19981060668 | rendered round-trip failed: AST=237 rendered=237 dup_rendered=28 low_sim=36 word |
+| WDU19981080686 | No text extracted from PDF — may be a scanned document |
+| WDU19981130714 | CID font encoding failure — unreadable glyphs (368 occurrence(s)); missing Polis |
+| WDU19981130715 | CID font encoding failure — unreadable glyphs (1923 occurrence(s)); missing Poli |
+| WDU19981160753 | No text extracted from PDF — may be a scanned document |
+| WDU19981170756 | CID font encoding failure — unreadable glyphs (42967 occurrence(s)); missing Pol |
+| WDU19981200777 | No text extracted from PDF — may be a scanned document |
+| WDU19981200778 | No text extracted from PDF — may be a scanned document |
+| WDU19981210796 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU19981210799 | No text extracted from PDF — may be a scanned document |
+| WDU19981240816 | No text extracted from PDF — may be a scanned document |
+| WDU19981240817 | No text extracted from PDF — may be a scanned document |
+| WDU19981320864 | No text extracted from PDF — may be a scanned document |
+| WDU19981340875 | No text extracted from PDF — may be a scanned document |
+| WDU19981400907 | missing Polish diacritics — only 42 in 8803 letters (0.48%) — likely ASCII-only  |
+| WDU19981400908 | missing Polish diacritics — only 33 in 9781 letters (0.34%) — likely ASCII-only  |
+| WDU19981410913 | missing Polish diacritics — only 100 in 29258 letters (0.34%) — likely ASCII-onl |
+| WDU19981470962 | missing Polish diacritics — only 116 in 35000 letters (0.33%) — likely ASCII-onl |
+| WDU19981510987 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU19981520988 | No text extracted from PDF — may be a scanned document |
+| WDU19981621126 | rendered round-trip failed: AST=53 rendered=53 dup_rendered=2 low_sim=2 word_los |
+| WDU19990220197 | missing Polish diacritics — only 58 in 13093 letters (0.44%) — likely ASCII-only |
+| WDU19990410418 | excessive repetition — '..................................................…' app |
+| WDU19990600640 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU19990760854 | missing Polish diacritics — only 142 in 63503 letters (0.22%) — likely ASCII-onl |
+| WDU19990790888 | missing Polish diacritics — only 40 in 18010 letters (0.22%) — likely ASCII-only |
+| WDU19990961108 | missing Polish diacritics — only 56 in 19836 letters (0.28%) — likely ASCII-only |
+| WDU19990961110 | missing Polish diacritics — only 137 in 40618 letters (0.34%) — likely ASCII-onl |
+| WDU19990961112 | missing Polish diacritics — only 53 in 16587 letters (0.32%) — likely ASCII-only |
+| WDU19990991157 | missing Polish diacritics — only 69 in 32189 letters (0.21%) — likely ASCII-only |
 | WDU19991011182 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU19991021183 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19991031190 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19991091253 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19991091254 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19991101267 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19991111283 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19991111303 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19991111313 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19991121316 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU19991121321 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000010004 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000030029 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000030038 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000030040 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000050049 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000050051 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000060083 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000080087 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000120139 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000120140 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000120147 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000130160 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000130161 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000130169 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000150189 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000170222 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000180236 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000210257 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000210259 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000210261 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000210265 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000220275 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000220276 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000240296 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU19991021183 | missing Polish diacritics — only 33 in 12461 letters (0.26%) — likely ASCII-only |
+| WDU19991031190 | missing Polish diacritics — only 149 in 35109 letters (0.42%) — likely ASCII-onl |
+| WDU19991101263 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20000010004 | No text extracted from PDF — may be a scanned document |
+| WDU20000050049 | No text extracted from PDF — may be a scanned document |
+| WDU20000050051 | No text extracted from PDF — may be a scanned document |
+| WDU20000050053 | No text extracted from PDF — may be a scanned document |
+| WDU20000050058 | No text extracted from PDF — may be a scanned document |
+| WDU20000060078 | No text extracted from PDF — may be a scanned document |
+| WDU20000060079 | No text extracted from PDF — may be a scanned document |
+| WDU20000060082 | No text extracted from PDF — may be a scanned document |
+| WDU20000060083 | No text extracted from PDF — may be a scanned document |
+| WDU20000080087 | No text extracted from PDF — may be a scanned document |
+| WDU20000080088 | No text extracted from PDF — may be a scanned document |
+| WDU20000080109 | No text extracted from PDF — may be a scanned document |
+| WDU20000080110 | No text extracted from PDF — may be a scanned document |
+| WDU20000080113 | No text extracted from PDF — may be a scanned document |
+| WDU20000090124 | No text extracted from PDF — may be a scanned document |
+| WDU20000090127 | No text extracted from PDF — may be a scanned document |
+| WDU20000090128 | No text extracted from PDF — may be a scanned document |
+| WDU20000120139 | No text extracted from PDF — may be a scanned document |
+| WDU20000120140 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20000120147 | No text extracted from PDF — may be a scanned document |
+| WDU20000120148 | No text extracted from PDF — may be a scanned document |
+| WDU20000120152 | No text extracted from PDF — may be a scanned document |
+| WDU20000130156 | No text extracted from PDF — may be a scanned document |
+| WDU20000130160 | No text extracted from PDF — may be a scanned document |
+| WDU20000130161 | No text extracted from PDF — may be a scanned document |
+| WDU20000130169 | No text extracted from PDF — may be a scanned document |
+| WDU20000150189 | No text extracted from PDF — may be a scanned document |
+| WDU20000150199 | No text extracted from PDF — may be a scanned document |
 | WDU20000260313 | No text extracted from PDF — may be a scanned document |
-| WDU20000260316 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000270342 | scan only or no digital PDF; types=['I', 'O'] |
 | WDU20000280346 | No text extracted from PDF — may be a scanned document |
-| WDU20000280348 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000290366 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000310390 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000360409 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000380425 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000380433 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000390444 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000390446 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000390448 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000400469 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000400470 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000430490 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000430492 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000430494 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000430496 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000460536 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000480553 | rendered round-trip failed: AST=3 rendered=4 extra_rendered=1 low_sim=1 word_los |
-| WDU20000480561 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000490570 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000500582 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000500588 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000500589 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000500591 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000510613 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000510618 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000520628 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000540652 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000560673 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000560677 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000620721 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000620722 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000620726 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000640736 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000640738 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000640740 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000640742 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000640744 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000640746 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000650762 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000650763 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000650785 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000660798 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000660799 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000660800 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000670804 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000690811 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000700826 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000700828 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000710834 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000720847 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000790891 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000790897 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000820930 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000820936 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000870968 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000870970 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000931036 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20000991073 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20000340400 | PostScript CE garbled diacritics — unrepaired encoding (1 occurrence(s): 'przest |
+| WDU20000380425 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20000430494 | rendered round-trip failed: AST=4 rendered=4 low_sim=1 FAIL; low similarity: 60 |
+| WDU20000490570 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20000510613 | No text extracted from PDF — may be a scanned document |
+| WDU20000510618 | No text extracted from PDF — may be a scanned document |
+| WDU20000510620 | No text extracted from PDF — may be a scanned document |
+| WDU20000520627 | No text extracted from PDF — may be a scanned document |
+| WDU20000520628 | No text extracted from PDF — may be a scanned document |
+| WDU20000650762 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20000650763 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20000650769 | No text extracted from PDF — may be a scanned document |
+| WDU20000650775 | No text extracted from PDF — may be a scanned document |
+| WDU20000650785 | No text extracted from PDF — may be a scanned document |
+| WDU20000690815 | excessive repetition — '..................................................…' app |
+| WDU20000810905 | No text extracted from PDF — may be a scanned document |
+| WDU20000810915 | No text extracted from PDF — may be a scanned document |
+| WDU20000860965 | No text extracted from PDF — may be a scanned document |
+| WDU20000860966 | No text extracted from PDF — may be a scanned document |
+| WDU20000870968 | excessive repetition — '..................................................…' app |
+| WDU20000880987 | No text extracted from PDF — may be a scanned document |
+| WDU20000931030 | No text extracted from PDF — may be a scanned document |
+| WDU20000931033 | No text extracted from PDF — may be a scanned document |
+| WDU20000931036 | No text extracted from PDF — may be a scanned document |
+| WDU20000951045 | CID font encoding failure — unreadable glyphs (763 occurrence(s)) |
+| WDU20000951047 | CID font encoding failure — unreadable glyphs (19422 occurrence(s)); missing Pol |
 | WDU20001001084 | No text extracted from PDF — may be a scanned document |
-| WDU20001021093 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20001021094 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20001021095 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20001021096 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20001031102 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20001041105 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20001051115 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20001061121 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20001061123 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20001071128 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20001071137 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20001091159 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20001091163 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20001101174 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20001111179 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20001121183 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20001121184 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20001171229 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20001171239 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20001201282 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20001201286 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20001211293 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010010005 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010040029 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010040032 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010050046 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010060052 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010080069 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010100075 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010100081 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010110089 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010120098 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010120100 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010120102 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010130108 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010130113 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010140125 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010140126 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010140128 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010150149 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010150151 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010150163 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010160176 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010180216 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010220259 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010230264 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010230266 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010230268 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010230270 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010230272 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010260283 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010260290 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010300340 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010300346 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010320363 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010320383 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010340391 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010340408 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010360416 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010370426 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010370428 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010370429 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010370451 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010430478 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010430479 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010430480 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010430482 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010440490 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010440492 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010440494 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010490512 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010500524 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010520548 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010520550 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010530559 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010530561 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010550575 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010560584 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010610624 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010620632 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010640649 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010640651 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010650659 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010660670 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010670687 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010670688 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010670693 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010670694 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010690718 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010710735 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010710737 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010710740 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010730766 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010730770 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010740787 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010740789 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010740796 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010750801 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010770822 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010770830 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010780833 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010790838 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010790839 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010790840 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010800859 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010800866 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010810879 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010820890 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010820891 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010820893 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010820895 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010840911 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010840918 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010840921 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010840923 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010850928 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010850931 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010850933 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010850936 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010860943 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010860944 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010860946 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010860947 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010890979 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010890992 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010901000 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010901001 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010901002 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010901004 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010901013 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010921024 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010921027 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010941036 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010951043 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010951046 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20010971060 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011011100 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011011103 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011021119 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011021124 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011021125 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011031127 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011041131 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011041135 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011041137 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011051145 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011051147 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011061152 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011061153 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011061162 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011071181 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011101190 | rendered round-trip failed: AST=17 rendered=17 dup_rendered=1 low_sim=1 FAIL; lo |
-| WDU20011121204 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011131211 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011141227 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011141228 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011161241 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011161242 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011161246 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011161248 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011181260 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011181263 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011191273 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011201285 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011201290 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011201296 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011211318 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011221330 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011281410 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011281411 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011281413 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011281418 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011281423 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011281424 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011281425 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011281426 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011281428 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011281430 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011291449 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011311457 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011311462 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011311475 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011331488 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011331489 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011341513 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011351516 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011351525 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011371534 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011381554 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011381558 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20001041104 | rendered round-trip failed: AST=24 rendered=24 low_sim=1 FAIL; low similarity: 8 |
+| WDU20001051115 | PostScript CE garbled diacritics — unrepaired encoding (4 occurrence(s): 'àc', ' |
+| WDU20001151204 | No text extracted from PDF — may be a scanned document |
+| WDU20001201286 | PostScript CE garbled diacritics — unrepaired encoding (24 occurrence(s): 'àc',  |
+| WDU20001221328 | No text extracted from PDF — may be a scanned document |
+| WDU20001221329 | No text extracted from PDF — may be a scanned document |
+| WDU20001221332 | No text extracted from PDF — may be a scanned document |
+| WDU20001221334 | No text extracted from PDF — may be a scanned document |
+| WDU20001221340 | No text extracted from PDF — may be a scanned document |
+| WDU20010130113 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20010140126 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20010260283 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20010300340 | PostScript CE garbled diacritics — unrepaired encoding (3 occurrence(s): 'àc', ' |
+| WDU20010430478 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20010430479 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20010560584 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20010650659 | PostScript CE garbled diacritics — unrepaired encoding (7 occurrence(s): '∏a', ' |
+| WDU20010670687 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20010670688 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20011101190 | source article inventory failed: eli-html=0 AST=30 dup_ast=2 FAIL; duplicate in  |
+| WDU20011181260 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20011261387 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20011311461 | CID font encoding failure — unreadable glyphs (9198 occurrence(s)); missing Poli |
+| WDU20011331485 | excessive repetition — '..................................................…' app |
+| WDU20011341513 | CID font encoding failure — unreadable glyphs (23 occurrence(s)) |
+| WDU20011351518 | excessive repetition — '..................................................…' app |
 | WDU20011381565 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20011401579 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011401580 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011411587 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011411588 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011431594 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011431596 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011431598 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011431600 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011431603 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011431614 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011451628 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011481646 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011481658 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011491668 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011511724 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011521732 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011521742 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011531754 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011531769 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011531772 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011531774 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011531781 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011531783 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011541807 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011561819 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011571840 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011571843 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011571846 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011571847 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011571850 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011571854 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011571855 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011571858 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20011571860 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020010005 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020010013 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020020023 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020030028 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020040036 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020040038 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020050046 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020050052 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020050055 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020060056 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020060057 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020080059 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020080069 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020080070 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020080077 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020080079 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020100092 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020100096 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020120117 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020130124 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020130125 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020140138 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020140139 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020140140 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020150144 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020170160 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020170161 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020170162 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020170164 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020180170 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020180173 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020180178 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020180179 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020200201 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020200202 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020220207 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020220209 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020220211 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020220213 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020220215 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020220217 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020230231 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020230234 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020230235 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020230236 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020230238 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020230239 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020240243 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020240244 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020240248 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020270267 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020270271 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020310277 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020310295 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020320304 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020320306 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020340310 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020340316 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020340323 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020340324 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020370348 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020370349 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020400358 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020410366 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020440419 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020460432 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020460437 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020470439 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020470440 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020500453 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020540471 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020540472 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020550476 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020550482 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020550484 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020550493 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020580527 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020580532 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020590543 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020630570 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020630572 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020640594 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020660597 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020660598 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020660606 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020670614 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020670615 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020670618 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020670620 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020680631 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020690637 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020690640 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020730667 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020740684 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020740685 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020750690 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020770695 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020770697 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020770703 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20011401577 | PostScript CE garbled diacritics — unrepaired encoding (7 occurrence(s): 'àc', ' |
+| WDU20011431598 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20020120117 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20020140139 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20020200201 | CID font encoding failure — unreadable glyphs (67 occurrence(s)) |
+| WDU20020200202 | CID font encoding failure — unreadable glyphs (29 occurrence(s)) |
+| WDU20020310296 | PostScript CE garbled diacritics — unrepaired encoding (8 occurrence(s): '∏a', ' |
+| WDU20020370337 | CID font encoding failure — unreadable glyphs (11812 occurrence(s)); missing Pol |
+| WDU20020670614 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20020690644 | excessive repetition — '..................................................…' app |
+| WDU20020750690 | processing failed without diagnostic (stage=error; stale rendered output ignored |
 | WDU20020780717 | CID font encoding failure — unreadable glyphs (4 occurrence(s)); character-space |
-| WDU20020790719 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020810735 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020810737 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020810738 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020810739 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020820747 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020830750 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020830752 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020850766 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020850776 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020860787 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020860790 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020860791 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020860792 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020900805 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020900806 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020910810 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020910811 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020910814 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020930824 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020930825 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020930826 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020930828 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020930829 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020930830 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020930831 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020930832 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020960853 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020960860 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020960861 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020970867 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020970868 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020970873 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020970875 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020970879 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020970882 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020970883 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020980893 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020990896 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020990900 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020990901 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020990903 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20020990905 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021000908 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021000913 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021000915 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021000916 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021030929 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021030930 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021080946 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021080956 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021080957 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021090960 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20020850772 | excessive repetition — '..................................................…' app |
+| WDU20020960850 | scan only or no digital PDF; types=['I', 'O'] |
 | WDU20021090966 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20021130989 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021211034 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021211040 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021231056 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021241061 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021261082 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021291103 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021321121 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021331124 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021371157 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021371158 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021371160 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021391168 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021411183 | unclosed amendment quotation for unknown articles |
-| WDU20021431202 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021441210 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021441213 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021451219 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021451222 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021461228 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021481232 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021481233 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021481234 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021501247 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021501248 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021501249 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021501250 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021501251 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021521268 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021541279 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021551298 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20021411183 | CID font encoding failure — unreadable glyphs (1 occurrence(s)) |
+| WDU20021481233 | PostScript CE garbled diacritics — unrepaired encoding (5 occurrence(s): 'àc', ' |
 | WDU20021561306 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20021571315 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021601328 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021611337 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021611338 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021631345 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021651352 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021651353 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021651358 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021661368 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021671377 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021701393 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021711395 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021721403 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021721404 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021721406 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021721407 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021721408 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021731416 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021741422 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021741423 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021741424 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021741425 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021741426 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021741429 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021771459 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021791488 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021791496 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021801501 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021801503 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021801510 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021831527 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021841532 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021851534 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021851536 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021851538 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021851540 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021861557 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20021691384 | CID font encoding failure — unreadable glyphs (1 occurrence(s)) |
 | WDU20021861560 | CID font encoding failure — unreadable glyphs (4 occurrence(s)) |
-| WDU20021871566 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021911596 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021911598 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021921607 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021931617 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021941635 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021951642 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021951644 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021951646 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021951648 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021951650 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021971663 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021971664 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021971665 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021981668 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20021991676 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022001692 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022011697 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022011698 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022011699 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022011700 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022021704 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022021706 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022021710 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022031713 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022031716 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022051732 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022051736 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022061744 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022061746 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022061748 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022061750 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022071755 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022071756 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022071759 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022081770 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022101792 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022141810 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022141811 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022141813 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022151821 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022191842 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022191845 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022201857 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022231869 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022231877 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022261891 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022281913 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022301927 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022301931 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022301932 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022331959 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022331960 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022331961 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022331964 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022341974 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022361995 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022372015 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022382023 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20022031713 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20022131803 | missing article structure — act type requires Art. markers but parsed AST has 0  |
+| WDU20022291916 | CID font encoding failure — unreadable glyphs (12 occurrence(s)) |
 | WDU20022382025 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20022392030 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022392032 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022392038 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022392039 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022392040 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022392041 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022402061 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022412077 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022412090 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022412091 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20022412092 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030010003 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030010005 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030020017 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030020019 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030020022 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030020023 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030030025 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030030027 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030030029 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030030031 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030030037 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030050051 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030050053 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030050058 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030060069 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030060073 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030080105 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030100111 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030110118 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030110123 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030130129 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030130131 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030140139 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030150145 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030180164 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030190169 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030230188 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030250218 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030260224 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030260227 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030260228 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030310257 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030320260 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030320262 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030330265 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030330266 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030330267 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030330270 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030330278 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030330279 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030330280 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030340282 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030340283 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030340287 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030340289 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030350299 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030370325 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030390338 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030390340 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030410347 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030410350 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030420364 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030430368 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030430370 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030430372 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030440381 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030460394 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030470400 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030470401 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030470403 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030490416 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030500425 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030510440 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030520453 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030520454 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030520455 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030520463 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030530470 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030550485 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030580508 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030580511 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030590521 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030590526 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030610539 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030610546 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030620560 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030620564 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030620566 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030620567 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030630579 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030630581 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030630583 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030630585 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030630587 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030640593 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030650600 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030650602 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030650609 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030650611 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030650612 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030670622 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030670624 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030700642 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030700643 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030700646 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030720652 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030720653 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030730662 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030730666 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030740671 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030750675 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030750676 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030750677 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030750678 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030750679 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030750681 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030770687 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030780688 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030780690 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030780694 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030780698 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030780700 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030780702 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030780704 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030780706 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030780708 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030780710 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030780712 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030800730 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030830764 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030830765 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030840775 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030840778 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030860792 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030860793 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030860794 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030860795 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030860796 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030860797 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030860802 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030860803 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030880808 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030880809 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030890823 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030890825 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030890830 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030930865 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030940867 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030960876 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030970886 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030970891 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030980895 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030980902 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20030990909 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031000927 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031000930 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031010938 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031010939 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031020945 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031020951 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031020952 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031040965 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031040972 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031040973 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031040981 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031050991 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031081017 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031081018 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031081024 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031081026 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031101040 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031101042 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031101043 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031101045 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031101052 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031101053 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031101056 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031121062 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031121064 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031131072 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031141076 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031171105 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031181110 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031201125 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031201126 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031201130 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031201135 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031221146 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031221147 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031241158 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031251162 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031291179 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031311198 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031311200 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031311202 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031311204 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031311206 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031311208 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031311210 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031311212 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031311214 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031311216 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031321222 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031321224 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031321232 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031341248 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031341249 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031341250 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031341251 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031341258 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031341260 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031391328 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031391336 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031401338 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031401340 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031401342 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031401344 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031401346 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031411362 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031411365 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031411368 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031411370 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031431398 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031461416 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031481440 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031481444 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031481446 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031511464 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031511465 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031511466 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031511469 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031521489 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031521495 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031521496 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031521498 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031561524 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031561529 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031581536 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031591546 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031601550 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031601553 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031601554 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031601558 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031601559 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031621574 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031631577 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031631583 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031641589 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031651596 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031661615 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031661616 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031661620 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031661621 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031671628 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031681643 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031691645 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031691649 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031691650 | ELI failed quality check |
-| WDU20031701656 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031701657 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031721667 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031721669 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031721671 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031721675 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031731677 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031751705 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031751709 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031771726 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031771729 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031771733 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031771735 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031771736 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031781745 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031791752 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031791753 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031801760 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031801761 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031811771 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031811772 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031811773 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031811775 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031831788 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031851805 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031871824 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031871825 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031881844 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031901867 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031911868 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031921874 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031941899 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031941900 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031941903 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031961912 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031961914 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031961916 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031961918 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031961920 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031981924 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031981925 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031981932 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20031991950 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032031973 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032041981 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032041982 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032041986 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032061999 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032082022 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032082023 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032082024 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032082026 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032092029 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032092032 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032102039 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032112059 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032122072 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032132088 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032132090 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032152117 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032162120 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032162122 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032172134 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032172135 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032172141 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032182148 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032192155 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032192164 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032192165 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032202173 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032202174 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032202181 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032202186 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032212193 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032212194 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032222212 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032222213 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032222214 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032272252 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032272253 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032292283 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032292288 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032302290 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032302292 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032302294 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032302295 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032302299 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032302309 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032312313 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032322319 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032322320 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20032322336 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040010001 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040010006 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040040025 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040040026 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040050036 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040060043 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040070059 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040100090 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040100093 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040110098 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040120103 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040120109 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040130112 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040130115 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040140124 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040140126 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040150130 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040160153 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040180175 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040200190 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040200191 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040210199 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040230202 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040250224 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040260230 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040270242 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040280244 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040280246 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040280248 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040280250 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040280252 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040300259 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040300261 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040310264 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040310265 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040310267 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040310272 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040340296 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040340300 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040340301 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040350305 | unclosed amendment quotation for 15 |
-| WDU20040350309 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040350318 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040360323 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040360325 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040360327 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040360329 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040370331 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040370334 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040380341 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040380343 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040380345 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040380347 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040380352 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040400370 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040410375 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040410377 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040410379 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040410381 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040410383 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040420387 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040430395 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040430403 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040430404 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040430407 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20030010003 | PostScript CE garbled diacritics — unrepaired encoding (18 occurrence(s): '∏e',  |
+| WDU20030330270 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20030340282 | excessive repetition — '..................................................…' app |
+| WDU20030340283 | excessive repetition — '..................................................…' app |
+| WDU20030600535 | rendered round-trip failed: AST=603 rendered=603 missing_rendered=589 extra_rend |
+| WDU20030660617 | excessive repetition — '..................................................…' app |
+| WDU20030670624 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20030770687 | CID font encoding failure — unreadable glyphs (29 occurrence(s)) |
+| WDU20030830765 | PostScript CE garbled diacritics — unrepaired encoding (7 occurrence(s): 'àc', ' |
+| WDU20030860797 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20030880809 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20030880817 | excessive repetition — '..................................................…' app |
+| WDU20031081018 | excessive repetition — '..................................................…' app |
+| WDU20031291179 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20031451408 | CID font encoding failure — unreadable glyphs (56 occurrence(s)) |
+| WDU20031521476 | CID font encoding failure — unreadable glyphs (652 occurrence(s)) |
+| WDU20031521489 | CID font encoding failure — unreadable glyphs (1852 occurrence(s)) |
+| WDU20031551514 | rendered round-trip failed: AST=2 rendered=2 dup_rendered=1 low_sim=1 word_loss= |
+| WDU20031641589 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20031831788 | rendered round-trip failed: AST=2 rendered=2 dup_rendered=1 low_sim=1 word_loss= |
+| WDU20032011955 | excessive repetition — '..................................................…' app |
+| WDU20032061999 | excessive repetition — '..................................................…' app |
+| WDU20040380343 | processing failed without diagnostic (stage=error; stale rendered output ignored |
 | WDU20040430412 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20040450417 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040460441 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040460443 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040470449 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040470451 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040490469 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040500485 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040510493 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040520518 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040530526 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040540536 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040550541 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040560548 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040560551 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040580555 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040580564 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040600567 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040600568 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040620578 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040620579 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040620580 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040620584 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040630586 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040630587 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040650597 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040650599 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040660606 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040700632 | rendered round-trip failed: AST=6 rendered=7 extra_rendered=1 low_sim=1 word_los |
-| WDU20040710649 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040710650 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040730657 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040730662 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040730663 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040740676 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040740678 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040750706 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040760713 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040760714 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040760722 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040790737 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040820755 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040820765 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040830769 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040830772 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040840792 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040840794 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040870818 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040870819 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040870823 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040890854 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040890857 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040900864 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040920885 | rendered round-trip failed: AST=1 rendered=24 extra_rendered=23 FAIL |
-| WDU20040940916 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040940922 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040940928 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040940929 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040950952 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040950957 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040960959 | rendered round-trip failed: AST=113 rendered=113 low_sim=1 FAIL; low similarity: |
-| WDU20040970975 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040980987 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040980988 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040980990 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040980991 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040980992 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040980993 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040980999 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20040991003 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041001014 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041001026 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041011030 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041021065 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041021066 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041021071 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041021074 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041021076 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041031085 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041041112 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041061124 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041061126 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041061132 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041071138 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041081147 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041091155 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041091156 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041091157 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041091158 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041101167 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041111174 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041121183 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041141191 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041161209 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041161210 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041161211 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041171224 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041191248 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041201255 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041211265 | rendered round-trip failed: AST=5 rendered=6 extra_rendered=1 low_sim=1 word_los |
-| WDU20041221270 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041221282 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041221289 | rendered round-trip failed: AST=2 rendered=2 missing_child_markers=1 FAIL; missi |
-| WDU20041231298 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041231299 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041241302 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041241304 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041271320 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041271326 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041271328 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041281334 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041281336 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041281338 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041281340 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041281341 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041291352 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041301385 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041301396 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041311402 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041311403 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041311404 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041311405 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041341428 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041341434 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041341438 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041361459 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041381468 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041391474 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041391476 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041401481 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041401486 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041401491 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041421511 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041441522 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041441525 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041441528 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041451540 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041451542 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041481564 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041491567 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041501570 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041501571 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041501573 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041521597 | unclosed amendment quotation for unknown articles |
-| WDU20041521603 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041521609 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041541619 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041541621 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041541623 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041541625 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041561639 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041581652 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041581653 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041601669 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041601671 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041601675 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041611680 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041611682 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041621696 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041621702 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041641716 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041641718 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041641723 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041661735 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041661737 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041661739 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041661740 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041661741 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041661742 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041661743 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041661744 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041661745 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041671747 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041671752 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041691767 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041691773 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041691779 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041701787 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041701794 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041741809 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041741811 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041751816 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041751824 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041771828 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041771831 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041781835 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041801860 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041801863 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041801866 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041811879 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041831888 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041831892 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041831896 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041841899 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041851920 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041871926 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041871927 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041871929 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041871934 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041871936 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041871940 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041881945 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041881947 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041891948 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041901950 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041931972 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041931976 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041931978 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041941983 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041941990 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041941991 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041941992 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041941993 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041941994 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041941995 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041941996 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041941998 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041952010 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041952012 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041962020 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041972023 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041972024 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041972027 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041972028 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041972032 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041982036 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20041982043 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042002051 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042002055 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042002057 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042022073 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042022076 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042022077 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20040540536 | CID font encoding failure — unreadable glyphs (29 occurrence(s)) |
+| WDU20040550541 | CID font encoding failure — unreadable glyphs (30 occurrence(s)) |
+| WDU20040620584 | CID font encoding failure — unreadable glyphs (30 occurrence(s)) |
+| WDU20040700632 | source article inventory failed: eli-html=6 AST=31 dup_ast=1 FAIL; duplicate in  |
+| WDU20040740670 | PostScript CE garbled diacritics — unrepaired encoding (8 occurrence(s): 'àc', ' |
+| WDU20040840790 | PostScript CE garbled diacritics — unrepaired encoding (6 occurrence(s): '∏o', ' |
+| WDU20040920885 | rendered round-trip failed: AST=8 rendered=31 extra_rendered=16 dup_rendered=7 l |
+| WDU20040960961 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20041091156 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20041161211 | PostScript CE garbled diacritics — unrepaired encoding (5 occurrence(s): 'àc', ' |
+| WDU20041201255 | PostScript CE garbled diacritics — unrepaired encoding (7 occurrence(s): 'àc', ' |
+| WDU20041201258 | CID font encoding failure — unreadable glyphs (86 occurrence(s)); excessive repe |
+| WDU20041231294 | PostScript CE garbled diacritics — unrepaired encoding (3 occurrence(s): '∏o', ' |
+| WDU20041251314 | PostScript CE garbled diacritics — unrepaired encoding (5 occurrence(s): '∏o', ' |
+| WDU20041281336 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20041361459 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20041381468 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20041381470 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20041381471 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20041391474 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20041521597 | source article inventory failed: eli-html=0 AST=2 dup_ast=1 FAIL; duplicate in A |
+| WDU20041791853 | CID font encoding failure — unreadable glyphs (44 occurrence(s)) |
+| WDU20041861921 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20042042091 | CID font encoding failure — unreadable glyphs (1 occurrence(s)) |
-| WDU20042052100 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042052101 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042052102 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042072107 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042072108 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042072116 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042072117 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042082125 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042112139 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042112141 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042112143 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042112145 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042122153 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042132159 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042132160 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042132163 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042142172 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042142180 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042162191 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042162193 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042162195 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042162197 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042162199 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042162201 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042162207 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042172208 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042192219 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042192220 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042192231 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042212238 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042212240 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042212242 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042212244 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042222258 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042232259 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042232261 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042232262 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042232264 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042232267 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042242274 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042242278 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042242282 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042272297 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042282300 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042282302 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042282304 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042292312 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042292314 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042312320 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042312321 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042322332 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042332339 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042352350 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042362360 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042362361 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042362362 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042362363 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042362367 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042372373 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042372376 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042382391 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042382394 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042382401 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042392403 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042402406 | unclosed amendment quotation for 2 |
-| WDU20042402409 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042402411 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042432433 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042432434 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042432436 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042432437 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042442443 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042442445 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042442447 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042442449 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042442451 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042452462 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042452463 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042462467 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042462468 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042472479 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042482484 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042482488 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042482490 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042492498 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042532529 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042532530 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042542535 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042542536 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042542552 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042552556 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042552562 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042552563 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042602591 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042612602 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042622609 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042622616 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042622617 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042632620 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042632622 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042642628 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042642634 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042642635 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042652643 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042672648 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042672649 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042682662 | rendered round-trip failed: AST=24 rendered=24 dup_rendered=12 low_sim=1 word_lo |
-| WDU20042682663 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042682665 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042692673 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042692674 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042692679 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042692680 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042712689 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042732709 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042732711 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042732715 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042732718 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042772743 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042772745 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042772751 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042792766 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042792768 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042812783 | unclosed amendment quotation for unknown articles |
-| WDU20042812787 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042812790 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042812796 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042812798 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042822810 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042832826 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042832838 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042852856 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042852859 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042852865 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042852867 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042862870 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042862873 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20042862877 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050030010 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050030012 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050030014 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050050032 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050050033 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050050034 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050060035 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050060040 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050060044 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050060046 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050060047 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050060049 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050060051 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050080057 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050090063 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050100074 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050100075 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050100077 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050110080 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050110083 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050110086 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20042112145 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20042142180 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20042212240 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20042682662 | source article inventory failed: eli-html=0 AST=24 dup_ast=12 FAIL; duplicate in |
+| WDU20050040030 | PostScript CE garbled diacritics — unrepaired encoding (8 occurrence(s): '∏u', ' |
+| WDU20050090063 | PostScript CE garbled diacritics — unrepaired encoding (1 occurrence(s): 'àc');  |
 | WDU20050110087 | ELI API returned non-PDF content for WDU20050110087 T PDF (111104 bytes, starts  |
-| WDU20050120090 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050120092 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050120094 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050120096 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050130100 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050130106 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050130109 | scan only or no digital PDF; types=['I', 'O'] |
 | WDU20050130111 | ELI API returned non-PDF content for WDU20050130111 T PDF (72192 bytes, starts w |
-| WDU20050140117 | scan only or no digital PDF; types=['I', 'O'] |
 | WDU20050140122 | ELI API returned non-PDF content for WDU20050140122 T PDF (83968 bytes, starts w |
-| WDU20050150126 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050150127 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050150128 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050150129 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050150130 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050150131 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050150132 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050150133 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050160135 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050170142 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050170146 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050170147 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050180158 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050180160 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050180162 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050220179 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050220181 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050220183 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050230189 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050230191 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050240194 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050240197 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050240198 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050240199 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050250207 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050270218 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050270229 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050270231 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050280240 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050290243 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050290245 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050290247 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050290249 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050320282 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050320283 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050320284 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050330291 | unclosed amendment quotation for unknown articles |
-| WDU20050330293 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050330299 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050340300 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050340302 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050340304 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050340307 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050370328 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050370329 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050370330 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050380338 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050380341 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050380361 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050390367 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050390369 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050390371 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050390376 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050400378 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050400379 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050400382 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050410385 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050410390 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050420405 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050430412 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050430414 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050430416 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050440423 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050450432 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050450433 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050450434 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050480459 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050520466 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050520468 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050530472 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050530474 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050530475 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20050230189 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20050500464 | scan only or no digital PDF; types=['I', 'O'] |
 | WDU20050570501 | ELI API returned non-PDF content for WDU20050570501 T PDF (120320 bytes, starts  |
-| WDU20050590514 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050600522 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050600533 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050610548 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050620555 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050630557 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050630560 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050650572 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050660574 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050660576 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050660578 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050670582 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050670583 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050670584 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050680593 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050680596 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050680603 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050680604 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050680608 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050690615 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050690621 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050700631 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050740647 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050740648 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050740658 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050740659 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050750660 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050750662 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050760669 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050800695 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050800696 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050800699 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050800700 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050810716 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050840724 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050850726 | unclosed amendment quotation for unknown articles |
-| WDU20050850731 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050860734 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050860736 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050860737 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050860738 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20050590514 | PostScript CE garbled diacritics — unrepaired encoding (7 occurrence(s): 'àc', ' |
+| WDU20050620552 | source article inventory failed: eli-html=0 AST=39 dup_ast=2 FAIL; duplicate in  |
+| WDU20050670584 | CID font encoding failure — unreadable glyphs (14 occurrence(s)) |
+| WDU20050680593 | excessive repetition — '..................................................…' app |
+| WDU20050710639 | CID font encoding failure — unreadable glyphs (4 occurrence(s)) |
+| WDU20050800696 | processing failed without diagnostic (stage=error; stale rendered output ignored |
 | WDU20050860744 | PostScript CE garbled diacritics — unrepaired encoding (1 occurrence(s): 'przest |
-| WDU20050870745 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050880751 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050880752 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050920770 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050930775 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050930777 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050930780 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050930781 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050930783 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050940794 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050950800 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050960816 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050960820 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050980825 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050990829 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20050990832 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051010845 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051010846 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051010847 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051020854 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051020855 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051020856 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051020857 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051020859 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051060889 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051060890 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051060891 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051060892 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051060893 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051060903 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051080906 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051090910 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051090916 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20050870745 | excessive repetition — '1. Właściwie przygotowana analiza ekonomiczna proj…' app |
+| WDU20050950805 | excessive repetition — '..................................................…' app |
+| WDU20051020857 | CID font encoding failure — unreadable glyphs (5 occurrence(s)) |
 | WDU20051100936 | ELI API returned non-PDF content for WDU20051100936 T PDF (115712 bytes, starts  |
-| WDU20051120938 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051120943 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051120944 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051120945 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051120950 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051130956 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051130958 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051140960 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051140961 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051140963 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051150966 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051160971 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051160972 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051160974 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051160978 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051160981 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051170986 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051180988 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051180990 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051180992 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051180994 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051180996 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051180998 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051181000 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051181002 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051181004 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051181006 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051191010 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051191013 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051201016 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051221032 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051241041 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051251044 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051251046 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051251048 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051281070 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051281074 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051291077 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051311092 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051311095 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051311100 | scan only or no digital PDF; types=['I', 'O'] |
 | WDU20051311102 | ELI API returned non-PDF content for WDU20051311102 T PDF (118784 bytes, starts  |
-| WDU20051321110 | rendered round-trip failed: AST=21 rendered=22 extra_rendered=1 low_sim=1 word_l |
-| WDU20051321118 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051331125 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051351140 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051351141 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051361143 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051361144 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051391170 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051401175 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051411188 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051421191 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051431206 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051441212 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051471228 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051501260 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051511266 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051531282 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051541286 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051541287 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051541288 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051541294 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051551302 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051561304 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051561306 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051561308 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051561312 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051571318 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051571320 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051601348 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051601352 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051601353 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051601357 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051641366 | rendered round-trip failed: AST=24 rendered=24 dup_rendered=1 low_sim=1 FAIL; lo |
-| WDU20051651371 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051651373 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051651378 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051651379 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051651382 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051661392 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051661393 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051661394 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051681409 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051721443 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051721444 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051741453 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051751458 | unclosed amendment quotation for unknown articles |
-| WDU20051751461 | rendered round-trip failed: AST=9 rendered=10 extra_rendered=1 low_sim=1 word_lo |
-| WDU20051751464 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051751465 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051751466 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051771476 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051811517 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051821535 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051841540 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051851546 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051851547 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051851548 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051861556 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051871568 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051871569 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051871572 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051871573 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051881578 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051881580 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051891583 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051891598 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051891603 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051931612 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051931614 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051931618 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051971639 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051981644 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20051991645 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052001647 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052001648 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052001661 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052011664 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052011666 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052021679 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052031684 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052031686 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052051692 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20051321110 | rendered round-trip failed: AST=118 rendered=118 dup_rendered=6 FAIL |
+| WDU20051351141 | character-spaced text — 3 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20051641366 | source article inventory failed: eli-html=0 AST=38 dup_ast=2 FAIL; duplicate in  |
+| WDU20051661393 | CID font encoding failure — unreadable glyphs (40 occurrence(s)); excessive repe |
+| WDU20051821536 | excessive repetition — '..................................................…' app |
+| WDU20051871568 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20051981644 | PostScript CE garbled diacritics — unrepaired encoding (1 occurrence(s): 'àc') |
+| WDU20052021679 | CID font encoding failure — unreadable glyphs (19 occurrence(s)) |
 | WDU20052051704 | ELI API returned non-PDF content for WDU20052051704 T PDF (205824 bytes, starts  |
-| WDU20052061706 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052061708 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052061716 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052061721 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052081739 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052081740 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052111759 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052111762 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052121765 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052121771 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052131776 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052131777 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052141783 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052141786 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052141787 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052141791 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052141794 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052141795 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052141806 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052141807 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052141811 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052141817 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052161824 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052171836 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052181846 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052191859 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052191870 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052201888 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052201891 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052201893 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052201894 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052201899 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052201900 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052211902 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052211904 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052221911 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052221913 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052231917 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052241921 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052241925 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052251927 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052251929 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052251931 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052251934 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20052061716 | PostScript CE garbled diacritics — unrepaired encoding (2 occurrence(s): 'àc', ' |
+| WDU20052201888 | PostScript CE garbled diacritics — unrepaired encoding (12 occurrence(s): '∏o',  |
 | WDU20052251938 | ELI API returned non-PDF content for WDU20052251938 T PDF (196608 bytes, starts  |
-| WDU20052291951 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052291952 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052301957 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052301960 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052351998 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052392016 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052402024 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052402025 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052422041 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052422044 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052432048 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052432050 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052432052 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052432054 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052432056 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052432058 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052432060 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052442069 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052442072 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052442073 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052442074 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052452082 | scan only or no digital PDF; types=['I', 'O'] |
 | WDU20052462091 | ELI API returned non-PDF content for WDU20052462091 T PDF (75776 bytes, starts w |
-| WDU20052472093 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052472096 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052502105 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052502114 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052522120 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052522123 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052552140 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052562144 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052562145 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052572157 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052582160 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052582163 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052582164 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052582166 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052612188 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052612191 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052612193 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052632202 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052642208 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052652214 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052652217 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052652218 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052652221 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052662235 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052662243 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052662245 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20052662247 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060020009 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060020012 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060020014 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060030015 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060030017 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060030018 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060030020 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060050029 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060050030 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060050031 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060060035 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060070043 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060070044 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060090052 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060120075 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060130082 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060130086 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060130088 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060130092 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060130093 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060140098 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060140100 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060150110 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060150113 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060160122 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060160126 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060170131 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20052552140 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20060070043 | PostScript CE garbled diacritics — unrepaired encoding (1 occurrence(s): 'àc') |
+| WDU20060070044 | PostScript CE garbled diacritics — unrepaired encoding (1 occurrence(s): 'àc');  |
+| WDU20060120075 | excessive repetition — '..................................................…' app |
+| WDU20060150106 | PostScript CE garbled diacritics — unrepaired encoding (3 occurrence(s): 'àc', ' |
+| WDU20060150107 | PostScript CE garbled diacritics — unrepaired encoding (3 occurrence(s): 'àc', ' |
 | WDU20060170141 | ELI API returned non-PDF content for WDU20060170141 T PDF (215040 bytes, starts  |
-| WDU20060190147 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060190150 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060220166 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060230172 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060230174 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060240181 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060250183 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060250186 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060260193 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060260195 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060270200 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060300207 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060300209 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20060240181 | PostScript CE garbled diacritics — unrepaired encoding (5 occurrence(s): 'àc', ' |
 | WDU20060300215 | ELI API returned non-PDF content for WDU20060300215 T PDF (127488 bytes, starts  |
-| WDU20060320223 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060320225 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060330228 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060330230 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060360246 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060360250 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060360252 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060380260 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060380262 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060380266 | scan only or no digital PDF; types=['I', 'O'] |
 | WDU20060380267 | ELI API returned non-PDF content for WDU20060380267 T PDF (102912 bytes, starts  |
-| WDU20060390269 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060390270 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060390273 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060400275 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060420278 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060420283 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060420284 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060420287 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060420292 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060430293 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060440318 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060470337 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060470338 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060470340 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060470346 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060480348 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060480350 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060490352 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060490355 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060500365 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060500366 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060500372 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060510373 | scan only or no digital PDF; types=['I', 'O'] |
 | WDU20060510377 | ELI API returned non-PDF content for WDU20060510377 T PDF (328192 bytes, starts  |
-| WDU20060560393 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060580404 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060580405 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060590409 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060590417 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060600424 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20060580404 | PostScript CE garbled diacritics — unrepaired encoding (1 occurrence(s): 'àc') |
 | WDU20060610437 | ELI API returned non-PDF content for WDU20060610437 T PDF (147456 bytes, starts  |
-| WDU20060640450 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060640451 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060690488 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060710491 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060740517 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060750521 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060750522 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060750526 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20060690488 | PostScript CE garbled diacritics — unrepaired encoding (1 occurrence(s): 'àc') |
+| WDU20060740517 | PostScript CE garbled diacritics — unrepaired encoding (1 occurrence(s): 'àc');  |
 | WDU20060750530 | ELI API returned non-PDF content for WDU20060750530 T PDF (29184 bytes, starts w |
-| WDU20060760531 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060760537 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060760539 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060760541 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060760542 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060780545 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060790556 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060800559 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060800562 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060800565 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060810570 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060810571 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060830579 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060840584 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060860595 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060880611 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060880613 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060890624 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060940654 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060970671 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060970672 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060980679 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20060980680 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061030701 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061030703 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061060716 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061060717 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061080740 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061080741 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061080746 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061090752 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061090753 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061120769 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061180801 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061180805 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061190813 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061200827 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061200828 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061210834 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061260879 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061270884 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061310906 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061310909 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061310910 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061310914 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061310916 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061310917 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061310922 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061310923 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061310925 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061330936 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061340943 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061350951 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061350952 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061350953 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061350954 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061350957 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061350958 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061360963 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061360964 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061360966 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061360968 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061370978 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061370980 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061370982 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061390991 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061400994 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061410998 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061410999 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061411000 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061411006 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061421016 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061421018 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061431036 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061431037 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061431038 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061451051 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061451053 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061461056 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061461058 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061471066 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061481070 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061501083 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061501084 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061531096 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061531097 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061551108 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061551109 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061551115 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061591128 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061601132 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061611141 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061621145 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061621147 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061621150 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061651169 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061651171 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061651172 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061651176 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061681198 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061691202 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061691216 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061721231 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061721233 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061731241 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061731242 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061731243 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061731244 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061741246 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061741247 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061741248 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061741249 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061741252 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061741253 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061741255 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061741256 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061741257 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061741258 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061741259 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061741260 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061741261 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061741262 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061741263 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061741270 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061741271 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061741272 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061741273 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061741274 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061741277 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061741278 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061741279 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061741280 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061741281 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061741282 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061741283 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061741284 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061751285 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061751286 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061751287 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061751288 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061751289 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061751292 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061751293 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061751294 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061751295 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061751296 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061751297 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061751300 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061751301 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061761303 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061771309 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061771311 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061771312 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061771313 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061781320 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061781321 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061801325 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061811335 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061811336 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061821338 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061821345 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061821346 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061821347 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061821348 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061821349 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061831355 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061831360 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061841364 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061861367 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061861368 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061861369 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061861370 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061861374 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061871382 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061871383 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061881391 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061881392 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061891394 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061891395 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061941433 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061951438 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061961445 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061971446 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061971449 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061991467 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20061991469 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062011480 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062021486 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062021487 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062021488 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062031495 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062031496 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062041506 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062041507 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062051511 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062061515 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062061517 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062061518 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062061519 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20060800565 | excessive repetition — '..................................................…' app |
+| WDU20061090752 | PostScript CE garbled diacritics — unrepaired encoding (3 occurrence(s): 'àc', ' |
+| WDU20061310906 | PostScript CE garbled diacritics — unrepaired encoding (12 occurrence(s): '∏o',  |
+| WDU20061350953 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20061551109 | CID font encoding failure — unreadable glyphs (3 occurrence(s)) |
+| WDU20061621147 | CID font encoding failure — unreadable glyphs (36 occurrence(s)) |
+| WDU20061651171 | excessive repetition — '..................................................…' app |
+| WDU20061651172 | excessive repetition — '..................................................…' app |
+| WDU20061751285 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20061751288 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20061821347 | excessive repetition — '..................................................…' app |
+| WDU20061841364 | PostScript CE garbled diacritics — unrepaired encoding (1 occurrence(s): 'àc');  |
+| WDU20061881391 | excessive repetition — '..................................................…' app |
+| WDU20061881392 | excessive repetition — '..................................................…' app |
+| WDU20062031495 | excessive repetition — '..................................................…' app |
 | WDU20062061522 | ELI API returned non-PDF content for WDU20062061522 T PDF (355328 bytes, starts  |
-| WDU20062071523 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062081532 | unclosed amendment quotation for unknown articles |
-| WDU20062081543 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062091549 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062101554 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062111556 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062131566 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062141572 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062141577 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062141578 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062171591 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062181594 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062181595 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062181598 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062201600 | unclosed amendment quotation for unknown articles |
-| WDU20062211616 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062211618 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062211622 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062251640 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20062081532 | source article inventory failed: eli-html=0 AST=7 dup_ast=2 FAIL; duplicate in A |
+| WDU20062141577 | PostScript CE garbled diacritics — unrepaired encoding (11 occurrence(s): 'àc',  |
+| WDU20062201603 | CID font encoding failure — unreadable glyphs (11 occurrence(s)) |
 | WDU20062261656 | ELI API returned non-PDF content for WDU20062261656 T PDF (99840 bytes, starts w |
-| WDU20062281671 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062291673 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062301678 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062331691 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062341692 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062361708 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062371713 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062371714 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062371715 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062371719 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062381723 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062381725 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062391738 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062401741 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062401746 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062411753 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062441770 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062441772 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062451787 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062451788 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062461791 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062471806 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062471810 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062481820 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062481822 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062501840 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062511855 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062511856 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20062511857 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070010010 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070010011 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070020016 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070020020 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070030026 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070030028 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070050040 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070050041 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070070050 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070070051 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070070057 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070080059 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070080060 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070090063 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070100064 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070100068 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070110071 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070110073 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070160092 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070180112 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070210127 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070240149 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070240150 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070240153 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070240156 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070270185 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070280188 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070300190 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070300192 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070300196 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070300198 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070300200 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070340207 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070350220 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070350222 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070350225 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070370235 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070370239 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070380241 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070380242 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070380243 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070380246 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070400253 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070400255 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070400256 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070410258 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070410261 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070410265 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070410270 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070440279 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070440280 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070440283 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070440286 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070450289 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070460297 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070460302 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070470312 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070470313 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20062451783 | CID font encoding failure — unreadable glyphs (2 occurrence(s)) |
+| WDU20062511857 | PostScript CE garbled diacritics — unrepaired encoding (1 occurrence(s): 'àc') |
+| WDU20070070051 | excessive repetition — '..................................................…' app |
+| WDU20070080059 | PostScript CE garbled diacritics — unrepaired encoding (8 occurrence(s): 'àc', ' |
+| WDU20070440286 | CID font encoding failure — unreadable glyphs (30 occurrence(s)) |
 | WDU20070480327 | ELI API returned non-PDF content for WDU20070480327 T PDF (303104 bytes, starts  |
-| WDU20070490330 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070500334 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070500335 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070500338 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070520347 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070520351 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070530353 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070530354 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070530357 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070540360 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070560367 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070560369 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070560371 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070560372 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070560377 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070570385 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070570386 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20070540360 | PostScript CE garbled diacritics — unrepaired encoding (3 occurrence(s): 'àc', ' |
 | WDU20070570390 | ELI API returned non-PDF content for WDU20070570390 T PDF (117248 bytes, starts  |
-| WDU20070580394 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070580395 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070580397 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070600408 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070660438 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070660440 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070660442 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070660444 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070680447 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070690454 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070690455 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070690456 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070710479 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070740487 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070760494 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070760498 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070760499 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070760508 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070760509 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070770520 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070770524 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070780532 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070800545 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070810550 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070840563 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070850566 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070850568 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070870582 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070870584 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070900595 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070900596 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070900597 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070900602 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070900604 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070900606 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070910608 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070910610 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070920615 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070950631 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070960634 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070960636 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070970641 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070970645 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070980653 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070980654 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070980655 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070990661 | rendered round-trip failed: AST=6 rendered=7 extra_rendered=1 low_sim=1 word_los |
-| WDU20070990670 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20070990672 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071000674 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071010678 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071010679 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071010682 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071010684 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071010685 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071020695 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071020697 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071020698 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071020699 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071020700 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071020701 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071020706 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071020707 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071030711 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071030712 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071030713 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071050718 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20070910610 | rendered round-trip failed: AST=20 rendered=20 dup_rendered=10 low_sim=6 word_lo |
+| WDU20070950629 | PostScript CE garbled diacritics — unrepaired encoding (15 occurrence(s): '∏o',  |
+| WDU20070950630 | PostScript CE garbled diacritics — unrepaired encoding (7 occurrence(s): '∏o', ' |
+| WDU20071000674 | PostScript CE garbled diacritics — unrepaired encoding (17 occurrence(s): 'àc',  |
+| WDU20071010678 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20071050720 | ELI API returned non-PDF content for WDU20071050720 T PDF (68608 bytes, starts w |
-| WDU20071060730 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071070734 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071070735 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071070737 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071070739 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071090750 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071090753 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071100759 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071100760 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071100761 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071100762 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071120774 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071140779 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071150797 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071150798 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071150799 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071170808 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071170810 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071170812 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071180813 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071180815 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071200818 | unclosed amendment quotation for unknown articles |
-| WDU20071200821 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071200825 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071200826 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071210841 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071220843 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071230855 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20071060730 | excessive repetition — '..................................................…' app |
+| WDU20071070743 | PostScript CE garbled diacritics — unrepaired encoding (4 occurrence(s): 'àc', ' |
+| WDU20071100759 | excessive repetition — '..................................................…' app |
+| WDU20071140779 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20071220843 | PostScript CE garbled diacritics — unrepaired encoding (37 occurrence(s): '∏o',  |
 | WDU20071230858 | ELI API returned non-PDF content for WDU20071230858 T PDF (120832 bytes, starts  |
-| WDU20071240864 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071280884 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071280891 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071280892 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071280893 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071280894 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071280896 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071280901 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20071240862 | PostScript CE garbled diacritics — unrepaired encoding (4 occurrence(s): '∏u', ' |
 | WDU20071280903 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20071310910 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071320915 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071330932 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071340942 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071340943 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071340944 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071340945 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071350948 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071350950 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071350954 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071360956 | unclosed amendment quotation for 1 |
-| WDU20071370963 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071370964 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071390980 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071400985 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071400990 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071400991 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071410994 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071410996 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071410998 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071420999 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071431001 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071431002 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071441007 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071441015 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071441016 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071461021 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071461022 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071461024 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071461027 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071471034 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071471040 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071481041 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071481042 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071491053 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071491054 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071501065 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071501067 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071501069 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071501072 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071511074 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071511075 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071511076 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071521080 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071531083 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071551093 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071561096 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071571101 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071601131 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071621146 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071621147 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071631157 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071631160 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071631161 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071641164 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071641165 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071641168 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071651169 | unclosed amendment quotation for 19a |
-| WDU20071651171 | source article inventory failed: eli-html=8 AST=0 missing_from_ast=8 FAIL; missi |
-| WDU20071661172 | unclosed amendment quotation for unknown articles |
-| WDU20071671173 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071671175 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071681181 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071681182 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20071360956 | source article inventory failed: eli-html=0 AST=3 dup_ast=1 FAIL; duplicate in A |
+| WDU20071441015 | excessive repetition — '..................................................…' app |
+| WDU20071641168 | excessive repetition — '..................................................…' app |
 | WDU20071681188 | ELI API returned non-PDF content for WDU20071681188 T PDF (155136 bytes, starts  |
-| WDU20071701191 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071701196 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071701201 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071711208 | unclosed amendment quotation for unknown articles |
-| WDU20071731220 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071751233 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071761239 | unclosed amendment quotation for 1519a |
-| WDU20071761240 | unclosed amendment quotation for 4 |
-| WDU20071761242 | unclosed amendment quotation for unknown articles |
-| WDU20071771244 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071771246 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071781255 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071781259 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071781265 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071791272 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071791274 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20071711208 | source article inventory failed: eli-html=0 AST=8 dup_ast=2 FAIL; duplicate in A |
+| WDU20071761240 | source article inventory failed: eli-html=0 AST=4 dup_ast=2 FAIL; duplicate in A |
+| WDU20071761242 | source article inventory failed: eli-html=0 AST=10 dup_ast=1 FAIL; duplicate in  |
 | WDU20071791279 | ELI API returned non-PDF content for WDU20071791279 T PDF (169984 bytes, starts  |
-| WDU20071811291 | unclosed amendment quotation for 57a, 57b |
-| WDU20071811292 | unclosed amendment quotation for unknown articles |
-| WDU20071811293 | unclosed amendment quotation for unknown articles |
-| WDU20071811294 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071861321 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071871330 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071871335 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071871336 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071871337 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071881345 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071881349 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071881350 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071911375 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071921386 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071921387 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071921388 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071921393 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071931396 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071931397 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071951408 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20071811291 | source article inventory failed: eli-html=0 AST=3 dup_ast=1 FAIL; duplicate in A |
+| WDU20071811292 | source article inventory failed: eli-html=0 AST=2 dup_ast=1 FAIL; duplicate in A |
+| WDU20071871330 | processing failed without diagnostic (stage=error; stale rendered output ignored |
 | WDU20071951414 | ELI API returned non-PDF content for WDU20071951414 T PDF (98304 bytes, starts w |
-| WDU20071961417 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071961418 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071961420 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071961422 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071961423 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071961425 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071971429 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071971430 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071971432 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071971437 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20071991440 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072001442 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072001443 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072001444 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072011448 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072011451 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072011452 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072011462 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072031464 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072031466 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072041480 | scan only or no digital PDF; types=['I', 'O'] |
 | WDU20072041482 | ELI API returned non-PDF content for WDU20072041482 T PDF (335360 bytes, starts  |
-| WDU20072051488 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072051492 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072061494 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072071496 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072071502 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072081509 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072091510 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072091512 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072091513 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072101523 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072101524 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072101525 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072101532 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072101536 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072121561 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072121562 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072121565 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072121567 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072141576 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072141577 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072141578 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072151583 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072151585 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072161590 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072161593 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072161598 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072161600 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072161606 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072161610 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072181617 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072181619 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072191626 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072211641 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072211643 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20072061494 | PostScript CE garbled diacritics — unrepaired encoding (37 occurrence(s): 'àc',  |
+| WDU20072181619 | PostScript CE garbled diacritics — unrepaired encoding (2 occurrence(s): 'àp', ' |
 | WDU20072211649 | ELI API returned non-PDF content for WDU20072211649 T PDF (161280 bytes, starts  |
-| WDU20072241656 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072241658 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072251662 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072251666 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20072251666 | CID font encoding failure — unreadable glyphs (22 occurrence(s)) |
 | WDU20072251673 | ELI API returned non-PDF content for WDU20072251673 T PDF (185344 bytes, starts  |
-| WDU20072271677 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072271678 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072281681 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072291686 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072291688 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072301694 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072301696 | scan only or no digital PDF; types=['I', 'O'] |
 | WDU20072311704 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20072321705 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072321707 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072331717 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072361736 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072411761 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072411765 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072411766 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072411770 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072411771 | scan only or no digital PDF; types=['I', 'O'] |
 | WDU20072421779 | ELI API returned non-PDF content for WDU20072421779 T PDF (166912 bytes, starts  |
-| WDU20072431780 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072431782 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072431792 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072431793 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072431794 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072451810 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072451811 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072471835 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072471837 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072471838 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072481847 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072481850 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072491851 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072491853 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072491859 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072491860 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072491866 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072501870 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072501872 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072501873 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072501875 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072501881 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20072501883 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080010001 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080020002 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080020003 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080020004 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080030015 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080040022 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080040023 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080040024 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080040025 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080040026 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080060031 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080060033 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080080050 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080090052 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080090055 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080100057 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080110061 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080110063 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080120071 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080120073 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080120075 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080130078 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080130080 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080140085 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080140086 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080140087 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080140091 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080150093 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080150095 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080170113 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080180115 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080200119 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080200123 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080210125 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080210129 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080220132 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080230140 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080230143 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080240147 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080240149 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080260151 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080260152 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080270155 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080270158 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080270160 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080270161 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20080020002 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20080040022 | character-spaced text — 3 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20080040023 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20080110061 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20080140091 | excessive repetition — '..................................................…' app |
+| WDU20080170111 | PostScript CE garbled diacritics — unrepaired encoding (2 occurrence(s): 'àc', ' |
+| WDU20080260151 | character-spaced text — 7 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20080270162 | ELI API returned non-PDF content for WDU20080270162 T PDF (105472 bytes, starts  |
-| WDU20080290167 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080290169 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080290172 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080300175 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080300180 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080320193 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080370204 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080370210 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080380220 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080400236 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080410241 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080410250 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080420252 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080420254 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080420257 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080430258 | unclosed amendment quotation for unknown articles |
-| WDU20080440262 | unclosed amendment quotation for unknown articles |
-| WDU20080470279 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080480284 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080480288 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080510294 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080530315 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080540326 | unclosed amendment quotation for unknown articles |
-| WDU20080540327 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080540329 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080540330 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080540334 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080540335 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080560340 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080570346 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080570347 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080580353 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20080420254 | PostScript CE garbled diacritics — unrepaired encoding (3 occurrence(s): 'àc', ' |
+| WDU20080540326 | source article inventory failed: eli-html=0 AST=4 dup_ast=1 FAIL; duplicate in A |
 | WDU20080580358 | Document WDU20080580358 has no text PDF available on ISAP |
-| WDU20080590361 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080600371 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080600373 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080620389 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080630396 | scan only or no digital PDF; types=['I', 'O'] |
 | WDU20080660410 | ELI API returned non-PDF content for WDU20080660410 T PDF (126976 bytes, starts  |
-| WDU20080670413 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080720419 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080720421 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080720423 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080720425 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080730429 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080730432 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080730434 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080730436 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080730442 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080740448 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080740449 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080750450 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080760453 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080770462 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080770463 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080780466 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080780467 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080780470 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080800478 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080800479 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080800480 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080800481 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080820493 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080820494 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080820495 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080820496 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080820497 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080820499 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080820500 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080830504 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080840509 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080840511 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080840514 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080850519 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080860526 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080860532 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080860535 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080890543 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080890545 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080890546 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080900548 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080900554 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080900558 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080900559 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080910567 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080910569 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080910574 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080920575 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080920577 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080920578 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080930588 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20080770463 | PostScript CE garbled diacritics — unrepaired encoding (6 occurrence(s): '∏o', ' |
+| WDU20080780466 | PostScript CE garbled diacritics — unrepaired encoding (11 occurrence(s): 'àc',  |
+| WDU20080830504 | PostScript CE garbled diacritics — unrepaired encoding (3 occurrence(s): '∏a', ' |
+| WDU20080850520 | PostScript CE garbled diacritics — unrepaired encoding (120 occurrence(s): 'àc', |
+| WDU20080880538 | PostScript CE garbled diacritics — unrepaired encoding (6 occurrence(s): 'àc', ' |
+| WDU20080900559 | PostScript CE garbled diacritics — unrepaired encoding (6 occurrence(s): '∏u', ' |
+| WDU20080920577 | PostScript CE garbled diacritics — unrepaired encoding (3 occurrence(s): 'àc', ' |
+| WDU20080930588 | PostScript CE garbled diacritics — unrepaired encoding (4 occurrence(s): 'àc', ' |
 | WDU20080930597 | ELI API returned non-PDF content for WDU20080930597 T PDF (122368 bytes, starts  |
-| WDU20080960613 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20080960606 | missing article structure — act type requires Art. markers but parsed AST has 0  |
 | WDU20080960621 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20080970630 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20080980637 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20080970630 | PostScript CE garbled diacritics — unrepaired encoding (8 occurrence(s): '∏a', ' |
 | WDU20081000649 | ELI API returned non-PDF content for WDU20081000649 T PDF (161792 bytes, starts  |
-| WDU20081020652 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081030656 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081030658 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081030659 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081030660 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081040665 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081050670 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081050673 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081050674 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081070683 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081080689 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081080690 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081080693 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081080694 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081080695 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081080696 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081090700 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081120718 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081130721 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081130725 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081160735 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081160738 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081170741 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081180754 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081180755 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081180756 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081180762 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081190768 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20081030656 | PostScript CE garbled diacritics — unrepaired encoding (7 occurrence(s): '∏a', ' |
+| WDU20081030663 | PostScript CE garbled diacritics — unrepaired encoding (5 occurrence(s): 'àc', ' |
+| WDU20081050673 | PostScript CE garbled diacritics — unrepaired encoding (1 occurrence(s): 'àc') |
+| WDU20081080689 | PostScript CE garbled diacritics — unrepaired encoding (4 occurrence(s): 'àc', ' |
+| WDU20081080695 | PostScript CE garbled diacritics — unrepaired encoding (1 occurrence(s): 'àc') |
+| WDU20081130723 | PostScript CE garbled diacritics — unrepaired encoding (5 occurrence(s): 'àc', ' |
 | WDU20081190770 | ELI API returned non-PDF content for WDU20081190770 T PDF (321536 bytes, starts  |
 | WDU20081190772 | ELI API returned non-PDF content for WDU20081190772 T PDF (121344 bytes, starts  |
-| WDU20081200773 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081200776 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081210780 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081220791 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081220793 | scan only or no digital PDF; types=['I', 'O'] |
 | WDU20081220798 | ELI API returned non-PDF content for WDU20081220798 T PDF (196608 bytes, starts  |
-| WDU20081230800 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081260810 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081260813 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081280822 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081280824 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081310832 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081310834 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20081260813 | PostScript CE garbled diacritics — unrepaired encoding (9 occurrence(s): 'àc', ' |
 | WDU20081310837 | ELI API returned non-PDF content for WDU20081310837 T PDF (80384 bytes, starts w |
-| WDU20081320840 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081330843 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081340850 | unclosed amendment quotation for 1a |
-| WDU20081340851 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081370859 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081370861 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081370862 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081380868 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081380871 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20081340850 | known PDF extraction failure — article structure is lost in the generated output |
+| WDU20081370859 | PostScript CE garbled diacritics — unrepaired encoding (1 occurrence(s): '∏o') |
 | WDU20081380875 | ELI API returned non-PDF content for WDU20081380875 T PDF (219136 bytes, starts  |
-| WDU20081390876 | unclosed amendment quotation for unknown articles |
-| WDU20081390882 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081390883 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081440904 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081440910 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081460923 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081460925 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081460927 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081470935 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081470938 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081480939 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081480941 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081490942 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081520950 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081530952 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081530954 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081530955 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081550966 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081560974 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081580990 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081610998 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081611000 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081621006 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081621009 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081631017 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081631021 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081631022 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081651028 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081661031 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081671038 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081711064 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081731070 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081731074 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081731076 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081731077 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081731078 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081751082 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081751084 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081761087 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081761089 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081761091 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081791104 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081801114 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081811119 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081831134 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081831135 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081831137 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081831138 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081851144 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081871152 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081901160 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081901164 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081901169 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081911173 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081911175 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081911176 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081931188 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081931189 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081931190 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081931191 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081931192 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081951208 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081951210 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081961220 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081971225 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20081991228 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082001233 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082001234 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082001236 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082011238 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082021249 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082021250 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082021251 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082021252 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082021253 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082021254 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082021255 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082021256 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082021257 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082021258 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082021259 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082021260 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082021261 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082021262 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082021263 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082021264 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082021265 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082021266 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082031271 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082031275 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082051283 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082051284 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082061292 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082071294 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082071295 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082071297 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082071299 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082071300 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082071305 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082101322 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082101325 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082101327 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082111334 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082151358 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082151360 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082161370 | rendered round-trip failed: AST=19 rendered=20 extra_rendered=1 low_sim=1 word_l |
-| WDU20082161374 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082161375 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082161376 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082171384 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082171388 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082181389 | unclosed amendment quotation for 65a, 65b |
-| WDU20082181393 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082181394 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082191402 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082211440 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082211442 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082211443 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082211444 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082211447 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082221448 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082221450 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082221452 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082221454 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082231468 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082231469 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082231473 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082241480 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082251490 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082251496 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082281514 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082281515 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082281518 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082291532 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082291533 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082291534 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082301540 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082301544 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082321548 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082321549 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082321550 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082321551 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082321552 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082321553 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082321554 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082321555 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082321556 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082321557 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082321558 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082321559 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082321560 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082321561 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082321562 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082341579 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082341586 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082351595 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082351596 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082351599 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082351602 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082351604 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082351609 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082351610 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082351613 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082351616 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082361633 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082361636 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082361638 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20082371666 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090010006 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090050020 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090050029 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090050032 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090060033 | rendered round-trip failed: AST=64 rendered=64 dup_rendered=1 low_sim=1 FAIL; lo |
-| WDU20090080042 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090090045 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090090051 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090130070 | rendered round-trip failed: AST=7 rendered=8 extra_rendered=1 low_sim=1 word_los |
-| WDU20090130073 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090140076 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090140078 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090170093 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090170094 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090200107 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090210117 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090210118 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090220124 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090230129 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090230130 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090230131 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090240149 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090250152 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090260158 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090260160 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090260161 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090270163 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090280172 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090280176 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090280177 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090300196 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090300201 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090300204 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090310209 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090310210 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090310212 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090320224 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090320246 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090330255 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090330257 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090340267 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090340268 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090340269 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090340271 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090360284 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090370289 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090370291 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090370294 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090380303 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090380305 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090390314 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090390315 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090390317 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090390318 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090390321 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090400329 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090410332 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090420341 | unclosed amendment quotation for unknown articles |
-| WDU20090430345 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090430346 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090430347 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090430348 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090430349 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090430350 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090440360 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090450367 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090450371 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090460372 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090460374 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090460376 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090460378 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090460380 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090460382 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090470386 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090480389 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090480390 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090480391 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090490392 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090490394 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090500397 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090500402 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090510404 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090510405 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090510407 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090510408 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090510409 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090510410 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090510411 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090510412 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090510416 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090520422 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090520425 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090520428 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090530434 | unclosed amendment quotation for 5 |
-| WDU20090530436 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090530438 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090540441 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090540445 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090550450 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090550451 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090550454 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090560461 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090560462 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090560465 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090570467 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090570473 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090580479 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090580480 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090600490 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090600492 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090600493 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090600494 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090600495 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090600497 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090610503 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090620505 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090620506 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090620510 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090630520 | unclosed amendment quotation for unknown articles |
-| WDU20090630523 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090630524 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090640534 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090640537 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090640539 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090650546 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090660558 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090660559 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090660561 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090680577 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090680580 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090680581 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090680583 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090690597 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090700600 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090710613 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090720623 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090740632 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090750639 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090780655 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090780658 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090810677 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090810678 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090820689 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090820690 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090830698 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090850718 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090850719 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090900738 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090910746 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090910748 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090910749 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090920758 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090930763 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090930764 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090930765 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090940779 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090940781 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090950794 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090960796 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090960798 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090970802 | unclosed amendment quotation for unknown articles |
-| WDU20090970811 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090970812 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090980820 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090990829 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090990830 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090990831 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090990832 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20090990835 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091000838 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091010840 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091020841 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091020843 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091020845 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091020846 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091020847 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091020854 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091030858 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091040862 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091040863 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091040868 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091050869 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091050870 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091050871 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091050876 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091060885 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091070890 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091070891 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091070897 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091080905 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091080908 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091100917 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091120919 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091120920 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091130937 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091130940 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091130944 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091140953 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091140955 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091170980 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091170982 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091180989 | unclosed amendment quotation for unknown articles |
-| WDU20091180992 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091211006 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091221008 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091221010 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091221012 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091221013 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091221015 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091221016 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091231023 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091231025 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091241030 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091241033 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091241034 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091251038 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091251039 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091261041 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091261043 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091271056 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091291063 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091291064 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091291066 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091291067 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091291068 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091311077 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091311078 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091311081 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091311082 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091311083 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091321087 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091321088 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091321090 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091331093 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091331095 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091331097 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091331101 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091341106 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091351110 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091351113 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091371121 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091371123 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091381127 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091381129 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091391130 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091391132 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091421162 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091421163 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091431165 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091431168 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091471191 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091471192 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091471193 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091471194 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091491200 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091491201 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091491202 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091491204 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091541228 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091551231 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091551233 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091561238 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20081460923 | PostScript CE garbled diacritics — unrepaired encoding (1 occurrence(s): 'àc') |
+| WDU20081490942 | PostScript CE garbled diacritics — unrepaired encoding (2 occurrence(s): 'àc', ' |
+| WDU20081731070 | CID font encoding failure — unreadable glyphs (2 occurrence(s)) |
+| WDU20081831137 | PostScript CE garbled diacritics — unrepaired encoding (7 occurrence(s): 'àc', ' |
+| WDU20081901164 | PostScript CE garbled diacritics — unrepaired encoding (7 occurrence(s): 'àc', ' |
+| WDU20081931190 | PostScript CE garbled diacritics — unrepaired encoding (1 occurrence(s): '∏o') |
+| WDU20081951210 | PostScript CE garbled diacritics — unrepaired encoding (9 occurrence(s): 'àc', ' |
+| WDU20082011238 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20082021248 | PostScript CE garbled diacritics — unrepaired encoding (4 occurrence(s): '∏u', ' |
+| WDU20082141353 | CID font encoding failure — unreadable glyphs (13 occurrence(s)) |
+| WDU20082151360 | PostScript CE garbled diacritics — unrepaired encoding (19 occurrence(s): '∏o',  |
+| WDU20082161370 | source article inventory failed: eli-html=0 AST=41 dup_ast=8 FAIL; duplicate in  |
+| WDU20082221454 | PostScript CE garbled diacritics — unrepaired encoding (2 occurrence(s): 'àc', ' |
+| WDU20082281514 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20082291536 | CID font encoding failure — unreadable glyphs (76 occurrence(s)) |
+| WDU20082351616 | PostScript CE garbled diacritics — unrepaired encoding (8 occurrence(s): 'àc', ' |
+| WDU20082361636 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20090060033 | rendered round-trip failed: AST=103 rendered=103 dup_rendered=2 low_sim=2 FAIL;  |
+| WDU20090230129 | PostScript CE garbled diacritics — unrepaired encoding (3 occurrence(s): 'àc', ' |
+| WDU20090230131 | PostScript CE garbled diacritics — unrepaired encoding (4 occurrence(s): 'àc', ' |
+| WDU20090330257 | PostScript CE garbled diacritics — unrepaired encoding (6 occurrence(s): 'àc', ' |
+| WDU20090460376 | PostScript CE garbled diacritics — unrepaired encoding (2 occurrence(s): '∏e', ' |
+| WDU20090530438 | PostScript CE garbled diacritics — unrepaired encoding (2 occurrence(s): '∏a', ' |
+| WDU20090560461 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20090580480 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20090600490 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20090680577 | PostScript CE garbled diacritics — unrepaired encoding (8 occurrence(s): 'àp', ' |
+| WDU20090680581 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20090780658 | PostScript CE garbled diacritics — unrepaired encoding (6 occurrence(s): 'àc', ' |
+| WDU20090810680 | PostScript CE garbled diacritics — unrepaired encoding (7 occurrence(s): 'okreÊl |
+| WDU20090820689 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20090830698 | PostScript CE garbled diacritics — unrepaired encoding (5 occurrence(s): 'àc', ' |
+| WDU20090830699 | PostScript CE garbled diacritics — unrepaired encoding (7 occurrence(s): 'àc', ' |
+| WDU20090930765 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20091000838 | PostScript CE garbled diacritics — unrepaired encoding (5 occurrence(s): '∏a', ' |
+| WDU20091020846 | PostScript CE garbled diacritics — unrepaired encoding (4 occurrence(s): 'àc', ' |
+| WDU20091030858 | PostScript CE garbled diacritics — unrepaired encoding (10 occurrence(s): '∏e',  |
+| WDU20091070898 | PostScript CE garbled diacritics — unrepaired encoding (16 occurrence(s): 'àc',  |
+| WDU20091120920 | PostScript CE garbled diacritics — unrepaired encoding (4 occurrence(s): 'àc', ' |
+| WDU20091180989 | source article inventory failed: eli-html=1 AST=18 missing_from_ast=1 FAIL; miss |
+| WDU20091271056 | excessive repetition — '..................................................…' app |
+| WDU20091331095 | PostScript CE garbled diacritics — unrepaired encoding (10 occurrence(s): '∏e',  |
+| WDU20091331097 | PostScript CE garbled diacritics — unrepaired encoding (2 occurrence(s): '∏e', ' |
+| WDU20091431165 | PostScript CE garbled diacritics — unrepaired encoding (10 occurrence(s): '∏o',  |
+| WDU20091541228 | PostScript CE garbled diacritics — unrepaired encoding (8 occurrence(s): 'àp', ' |
 | WDU20091571241 | rendered round-trip failed: AST=136 rendered=136 dup_rendered=4 low_sim=4 missin |
-| WDU20091581242 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091581243 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091581244 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091581245 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091581246 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091581247 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091581248 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091581249 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091581250 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091581251 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091581252 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091581253 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091581254 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091591257 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091591258 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091591260 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091601273 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091611278 | unclosed amendment quotation for unknown articles |
-| WDU20091611279 | unclosed amendment quotation for unknown articles |
-| WDU20091611285 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091621290 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091621291 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091621292 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091631300 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091631303 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091641309 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091641310 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091641314 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091641315 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091671319 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091671321 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091681325 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091691327 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091731349 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091741353 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091751359 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091751360 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091771371 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091771372 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091781376 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091781377 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091791393 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091831428 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091841436 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091841438 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091861440 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091861441 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091861442 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091861443 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091871446 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091871453 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091871454 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091881457 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091881460 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091881467 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091891468 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091891469 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091921486 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091921487 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091931495 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091941496 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091941500 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091951506 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091951508 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091951509 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091961514 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091961515 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091961517 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091961520 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091981522 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091981524 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091981526 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091981528 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091981530 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20091991536 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092001539 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092011544 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092021559 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092031569 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092051582 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092051584 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092061590 | unclosed amendment quotation for unknown articles |
-| WDU20092071599 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092081603 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092081605 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092081607 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092091611 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092101620 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092101622 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092111633 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092131652 | unclosed amendment quotation for 23a, 23b |
-| WDU20092131655 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092141660 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092151671 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092151672 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092161682 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092161683 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092171684 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092171685 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092181693 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092181695 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092181698 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092181700 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092191715 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092191716 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092191717 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092201720 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092201730 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092201731 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092201733 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092211745 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092211746 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092211749 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092211751 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092221754 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092221755 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092221767 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092221771 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092221774 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092231780 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092231783 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092231784 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092231785 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092231787 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092231791 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092241803 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092261810 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092261815 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092261824 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092261826 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092261828 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092261829 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20092261837 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100010001 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100020004 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100020005 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100020006 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100020010 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100030017 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100030019 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100040021 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100040023 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100060033 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100060034 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100070047 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100080052 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100080055 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100080057 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100080058 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20091581242 | CID font encoding failure — unreadable glyphs (7 occurrence(s)) |
+| WDU20091581243 | CID font encoding failure — unreadable glyphs (7 occurrence(s)) |
+| WDU20091581244 | CID font encoding failure — unreadable glyphs (7 occurrence(s)) |
+| WDU20091581245 | CID font encoding failure — unreadable glyphs (7 occurrence(s)) |
+| WDU20091581246 | CID font encoding failure — unreadable glyphs (7 occurrence(s)) |
+| WDU20091581247 | CID font encoding failure — unreadable glyphs (7 occurrence(s)) |
+| WDU20091581248 | CID font encoding failure — unreadable glyphs (7 occurrence(s)) |
+| WDU20091581249 | CID font encoding failure — unreadable glyphs (7 occurrence(s)) |
+| WDU20091581250 | CID font encoding failure — unreadable glyphs (7 occurrence(s)) |
+| WDU20091581251 | CID font encoding failure — unreadable glyphs (7 occurrence(s)) |
+| WDU20091581252 | CID font encoding failure — unreadable glyphs (7 occurrence(s)) |
+| WDU20091581253 | CID font encoding failure — unreadable glyphs (7 occurrence(s)) |
+| WDU20091581254 | CID font encoding failure — unreadable glyphs (7 occurrence(s)) |
+| WDU20091641310 | PostScript CE garbled diacritics — unrepaired encoding (3 occurrence(s): 'àc', ' |
+| WDU20091831428 | PostScript CE garbled diacritics — unrepaired encoding (7 occurrence(s): 'àc', ' |
+| WDU20091981522 | PostScript CE garbled diacritics — unrepaired encoding (8 occurrence(s): '∏o', ' |
+| WDU20092011542 | PostScript CE garbled diacritics — unrepaired encoding (3 occurrence(s): 'àc', ' |
+| WDU20092031569 | PostScript CE garbled diacritics — unrepaired encoding (7 occurrence(s): 'àc', ' |
+| WDU20092051581 | PostScript CE garbled diacritics — unrepaired encoding (2 occurrence(s): '∏a', ' |
+| WDU20092051584 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20092211745 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20092231788 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20092261828 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20100010001 | PostScript CE garbled diacritics — unrepaired encoding (7 occurrence(s): '∏o', ' |
 | WDU20100110066 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20100150078 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100160085 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100160087 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100160088 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100170091 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100170093 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100210105 | rendered round-trip failed: AST=13 rendered=14 extra_rendered=1 low_sim=1 word_l |
+| WDU20100160083 | CID font encoding failure — unreadable glyphs (1771 occurrence(s)) |
+| WDU20100160087 | CID font encoding failure — unreadable glyphs (417 occurrence(s)) |
+| WDU20100160088 | CID font encoding failure — unreadable glyphs (1629 occurrence(s)) |
 | WDU20100210109 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20100220111 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100230117 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100240122 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100240123 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100250128 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100260132 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100270134 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100270137 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100280148 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100290149 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100290152 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100310158 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100310160 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100320170 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100320175 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100320176 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100340180 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100340186 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100350192 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100350194 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100360198 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100360200 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100360203 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100370205 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100390208 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100390219 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100410235 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100410236 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100410239 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100410244 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100430249 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100450259 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100470279 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100480281 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100480283 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100490289 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100490290 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100500304 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100510306 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100530311 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100530312 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100530313 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100530319 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100540322 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100540323 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100540324 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100540330 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100540331 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100550335 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100560340 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100560342 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100560344 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100560346 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100560349 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100570360 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100570366 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100590369 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100600373 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100610381 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100610384 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100630392 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100640398 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100640399 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100640401 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100640402 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100640403 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100650411 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100650412 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100650416 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100650417 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100650418 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100650419 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100670430 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100680437 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100700443 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100700445 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100700447 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100700449 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100700451 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100700453 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100700455 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100700457 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100730468 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100750475 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100760495 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100760496 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100760499 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100770501 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100770503 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100770505 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100770506 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100770507 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100770510 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100790524 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100790525 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100810527 | unclosed amendment quotation for unknown articles |
-| WDU20100810533 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100840548 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100840549 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100840551 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100840552 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100850553 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100880575 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100880577 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100880579 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100880581 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100880582 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100890584 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100900585 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100900587 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100900589 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100900591 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100910596 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100930598 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100940608 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100940609 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100980629 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100980630 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100980632 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100980634 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20100980635 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101000642 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101000643 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101000645 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101000646 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101020650 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101040653 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101070680 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101070683 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101080701 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101080706 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101090710 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101090714 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101090719 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101090720 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101100729 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101100730 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101100734 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101100735 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101100736 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101120740 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101130751 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101130757 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101130758 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101140762 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101140766 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101150770 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101150772 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101160778 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101160782 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101170785 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101170787 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101180791 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101180794 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101180796 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101180798 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101180803 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101210815 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101210819 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101210820 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101220829 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101220831 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101220833 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101220834 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101230837 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101230840 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101250842 | rendered round-trip failed: AST=13 rendered=14 extra_rendered=1 low_sim=1 word_l |
+| WDU20100480281 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20100560340 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20101250842 | source article inventory failed: eli-html=0 AST=26 dup_ast=2 FAIL; duplicate in  |
 | WDU20101250852 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20101260856 | scan only or no digital PDF; types=['I', 'O'] |
 | WDU20101270857 | rendered round-trip failed: AST=89 rendered=89 dup_rendered=1 low_sim=1 word_los |
-| WDU20101270860 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101280862 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101290865 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101290867 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101290868 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101290869 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101290870 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101300877 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101300880 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101300881 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101300883 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101300884 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101310885 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101310886 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101310888 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101320889 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101330891 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101330892 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101330893 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101330896 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101340899 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101340901 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101350908 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101350909 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101350910 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101370916 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101370917 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101370923 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101380929 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101380931 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101410947 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101420951 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101420953 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101420957 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101430964 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101430966 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101430967 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101450978 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101470989 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101480994 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101480995 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101491002 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101501010 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101501012 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101531029 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101571053 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101581067 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101611081 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101611083 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101611085 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101621088 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101621089 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101621092 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101621093 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101631097 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101631099 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101631102 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101641113 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101651120 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101651121 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101661123 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101661124 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101661125 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101661128 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101671129 | unclosed amendment quotation for unknown articles |
-| WDU20101671132 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101681133 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101691138 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101691141 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101701143 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101701145 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101701146 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101711152 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101711153 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101711154 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101711157 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101721158 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101721160 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101721162 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101721166 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101721167 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101731169 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101731171 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101731173 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101731175 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101741182 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101751185 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101751186 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101751187 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101761189 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101771195 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101781200 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101781202 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101781203 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101791207 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101791208 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101791211 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101801214 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101811216 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101811217 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101811226 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101811227 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101831229 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101831234 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101841238 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101841240 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101841242 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101861244 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101861245 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101861249 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101861250 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101871254 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101871255 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101871257 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101881261 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101881263 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101891266 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101891267 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101901276 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101911278 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101911279 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101961297 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101961299 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101961302 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101961304 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101971312 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101981313 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101981316 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20101981317 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102011328 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102011333 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102021339 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102021340 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102031345 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102031347 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102031349 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102051354 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102051361 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102071370 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102071372 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102081375 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102121394 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102131406 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102151408 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102151413 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102151415 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102151416 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102161420 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102161421 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102161423 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102161424 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102171431 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102171432 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102171434 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102181439 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102191442 | unclosed amendment quotation for unknown articles |
-| WDU20102191446 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102211448 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102211449 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102221452 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102251467 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102251472 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102261478 | source article inventory failed: eli-html=16 AST=0 missing_from_ast=16 FAIL; mis |
-| WDU20102261479 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102281486 | unclosed amendment quotation for unknown articles |
-| WDU20102281492 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102291494 | unclosed amendment quotation for unknown articles |
-| WDU20102291495 | unclosed amendment quotation for unknown articles |
-| WDU20102291498 | unclosed amendment quotation for unknown articles |
-| WDU20102291502 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102301509 | unclosed amendment quotation for 28 |
-| WDU20102301510 | unclosed amendment quotation for unknown articles |
-| WDU20102301511 | unclosed amendment quotation for unknown articles |
-| WDU20102301516 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102301518 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102321525 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102331529 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102331530 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102331532 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102351537 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102351539 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102351542 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102351548 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102351550 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102361554 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102361557 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102361558 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102371568 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102371573 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102371574 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102381579 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102381581 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102381585 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102381586 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102391592 | rendered round-trip failed: AST=9 rendered=10 extra_rendered=1 word_loss=1 FAIL; |
-| WDU20102391595 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102391597 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102391598 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102401608 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102401609 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102401610 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102401611 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102411613 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102411615 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102411616 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102441625 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102441626 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102441630 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102441633 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20101310885 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20101450978 | excessive repetition — '…………….............................................…' app |
+| WDU20101681133 | missing Polish diacritics — only 49 in 13861 letters (0.35%) — likely ASCII-only |
+| WDU20101961302 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20102291494 | known two-column PDF extraction failure — Art. 2 is merged into Art. 1 in the ge |
+| WDU20102291500 | excessive repetition — '…………..............................................…' app |
+| WDU20102391597 | processing failed without diagnostic (stage=error; stale rendered output ignored |
 | WDU20102441636 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20102451640 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102451644 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102451647 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102491667 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102491677 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102501678 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102521696 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102541703 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102541704 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102541707 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102541708 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102541711 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102551712 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102551714 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102551716 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102571727 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102571728 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102571730 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102571732 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102571734 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102571735 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102571736 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102571737 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102571738 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102571739 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102571741 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102571745 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102581749 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102581752 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102581753 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102581754 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102581756 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102581757 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102581758 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102591762 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102591763 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102591764 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102591766 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20102591767 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110010001 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110020003 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110040007 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110040009 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110040011 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110050015 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110060020 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110060022 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110060023 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110060026 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110060028 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110080031 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110080032 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110090040 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110100051 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110100052 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110100054 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110100055 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110100056 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110130060 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110130063 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110130064 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110140067 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110140068 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110160073 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110160075 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110160076 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110170081 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110170082 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110170084 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110170085 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110170086 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110170087 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110170088 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110180094 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110190096 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110200102 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110200105 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110200106 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110200107 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110220116 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110260135 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110270137 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110280147 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110280149 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110300152 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110310154 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110310157 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110330163 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110330166 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110340174 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110360187 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110360190 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110370193 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110370194 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110400204 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110400211 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110420216 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110420220 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110420221 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110420222 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110420223 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110440227 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110440232 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110460237 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110470242 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110480249 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110480250 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110500260 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110520269 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110530274 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110530276 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110530277 | both PDF and ELI HTML failed quality |
-| WDU20110540278 | scan only or no digital PDF; types=['H', 'I', 'O'] |
-| WDU20110540285 | both PDF and ELI HTML failed quality |
-| WDU20110550286 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110570292 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110610306 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110610308 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110610309 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110610310 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110610315 | both PDF and ELI HTML failed quality |
-| WDU20110620317 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110620319 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110620321 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110630323 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110630325 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110640336 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110650343 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110650344 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110690368 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110690371 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110700372 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110700373 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110720382 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110720384 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110720386 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110720388 | both PDF and ELI HTML failed quality |
-| WDU20110720389 | both PDF and ELI HTML failed quality |
-| WDU20110730395 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110750399 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110750401 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110750405 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110760411 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110760415 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110770417 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110770420 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110770421 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110770425 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110770427 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110800433 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110800437 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110810441 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110810444 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110810449 | both PDF and ELI HTML failed quality |
-| WDU20110810450 | both PDF and ELI HTML failed quality |
-| WDU20110850463 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110850466 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110860471 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110860477 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110860480 | both PDF and ELI HTML failed quality |
-| WDU20110870485 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110870488 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110870491 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110870492 | both PDF and ELI HTML failed quality |
-| WDU20110870493 | both PDF and ELI HTML failed quality |
-| WDU20110870494 | both PDF and ELI HTML failed quality |
-| WDU20110880500 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110880504 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110890506 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110890508 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110890509 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110890510 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110890512 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110890513 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110890514 | both PDF and ELI HTML failed quality |
-| WDU20110890515 | both PDF and ELI HTML failed quality |
-| WDU20110910525 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110910526 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110930539 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110930541 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110930543 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110940552 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110940553 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110940554 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110990569 | scan only or no digital PDF; types=['H', 'I', 'O'] |
-| WDU20110990570 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110990571 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110990577 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20110990581 | both PDF and ELI HTML failed quality |
-| WDU20111030595 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111030596 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111030603 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111040605 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111040606 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111040607 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111040611 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111050615 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111050616 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111050618 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111050619 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111050621 | both PDF and ELI HTML failed quality |
-| WDU20111070623 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111090628 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111090629 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111090638 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111090640 | both PDF and ELI HTML failed quality |
-| WDU20111100642 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111100644 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111100648 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111100649 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111130661 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111140665 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111150672 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111150673 | both PDF and ELI HTML failed quality |
-| WDU20111150674 | both PDF and ELI HTML failed quality |
-| WDU20111170684 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111170685 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111210693 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111240701 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111240702 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111240705 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111250709 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111260719 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111260720 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111280723 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111280728 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111280730 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111290734 | scan only or no digital PDF; types=['H', 'I', 'O'] |
-| WDU20111290736 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111290737 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111290740 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111290741 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111290743 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111290744 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111290745 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111290746 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111300750 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111300752 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111300755 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111300756 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111300757 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111300758 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111300759 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111300760 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111300761 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111330768 | unclosed amendment quotation for unknown articles |
-| WDU20111330769 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111330772 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111330774 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111330776 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111340782 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111350793 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111360803 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111400816 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111400817 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111400823 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111400824 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111420833 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111420835 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111430840 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111430843 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111430845 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111430846 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111440857 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111440861 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111460869 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111460870 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111460874 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111460877 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111460878 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111490888 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111500893 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111500894 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111500895 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111530905 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111530908 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111540915 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111540916 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111540917 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111560926 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111560932 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111570936 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111580938 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111580940 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111580944 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111590946 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111590948 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111590951 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111590953 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111600955 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111610967 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111610968 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111610975 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111610976 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111610977 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111620979 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111650986 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111650989 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111650994 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111670996 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111681002 | unclosed amendment quotation for unknown articles |
-| WDU20111681008 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111681010 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111681013 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111701015 | unclosed amendment quotation for unknown articles |
-| WDU20111711017 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111721018 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111721020 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111721022 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111721024 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111721026 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111721027 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111721028 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111731032 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111731034 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111731036 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111731037 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111751041 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111751042 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111751044 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111751047 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111751048 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111761050 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111781059 | unclosed amendment quotation for unknown articles |
-| WDU20111781061 | unclosed amendment quotation for 91 |
-| WDU20111791064 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111801071 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111801074 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111801076 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111801078 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111811080 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111811081 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111811082 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111821083 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111831087 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111841090 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111861101 | unclosed amendment quotation for unknown articles |
-| WDU20111861102 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111861103 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111861104 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111861105 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111871116 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111871120 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111901129 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111901131 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111911135 | unclosed amendment quotation for unknown articles |
-| WDU20111911138 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111931144 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111931146 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111951158 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111961161 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20111971170 | rendered round-trip failed: AST=5 rendered=5 empty_articles=1 FAIL |
-| WDU20112001176 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112011180 | unclosed amendment quotation for unknown articles |
-| WDU20112011190 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112031192 | unclosed amendment quotation for unknown articles |
-| WDU20112041196 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112041197 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112041198 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112041199 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112051202 | unclosed amendment quotation for unknown articles |
-| WDU20112051213 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112061214 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112061215 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112061216 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112061217 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112061220 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112061221 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112061223 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112081242 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112091247 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112101250 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112101251 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112101253 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112101254 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112101255 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112101256 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112101259 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112121262 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112141272 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112161274 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112161279 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112171284 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112171285 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112171286 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112191296 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112191298 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112201300 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112201301 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112201302 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112201303 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112201310 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112201311 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112211312 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112221320 | unclosed amendment quotation for unknown articles |
-| WDU20112221327 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112221328 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112231332 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112241344 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112241348 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112241349 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112251354 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112261356 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112321379 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112331383 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112361398 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112361401 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112361403 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112371407 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112371410 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112371411 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112371412 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112371413 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112371416 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112371418 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112391427 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112391428 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112401431 | unclosed amendment quotation for unknown articles |
-| WDU20112401434 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20110340176 | CID font encoding failure — unreadable glyphs (1260 occurrence(s)) |
+| WDU20110550286 | CID font encoding failure — unreadable glyphs (37375 occurrence(s)) |
+| WDU20110620317 | CID font encoding failure — unreadable glyphs (1 occurrence(s)) |
+| WDU20110640342 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20110890506 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20111090629 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20111360803 | CID font encoding failure — unreadable glyphs (942 occurrence(s)) |
+| WDU20111400824 | CID font encoding failure — unreadable glyphs (22 occurrence(s)) |
+| WDU20111420835 | CID font encoding failure — unreadable glyphs (12 occurrence(s)) |
+| WDU20111430846 | CID font encoding failure — unreadable glyphs (39 occurrence(s)) |
+| WDU20111500895 | CID font encoding failure — unreadable glyphs (2 occurrence(s)) |
+| WDU20111570936 | CID font encoding failure — unreadable glyphs (882 occurrence(s)) |
+| WDU20111701015 | source article inventory failed: eli-html=20 AST=50 missing_from_ast=13 FAIL; mi |
+| WDU20111721020 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20111731032 | CID font encoding failure — unreadable glyphs (2681 occurrence(s)) |
+| WDU20111811080 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20111971170 | rendered round-trip failed: AST=10 rendered=10 empty_articles=1 FAIL |
+| WDU20112011190 | excessive repetition — '..................................................…' app |
+| WDU20112031192 | source article inventory failed: eli-html=0 AST=37 dup_ast=1 FAIL; duplicate in  |
+| WDU20112201308 | CID font encoding failure — unreadable glyphs (2 occurrence(s)); character-space |
+| WDU20112321379 | excessive repetition — '..................................................…' app |
+| WDU20112371408 | CID font encoding failure — unreadable glyphs (9 occurrence(s)) |
+| WDU20112391427 | CID font encoding failure — unreadable glyphs (12321 occurrence(s)); missing Pol |
+| WDU20112391428 | CID font encoding failure — unreadable glyphs (8782 occurrence(s)); missing Poli |
 | WDU20112401437 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20112431449 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112431451 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112431452 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112441454 | source article inventory failed: eli-html=20 AST=0 missing_from_ast=20 FAIL; mis |
-| WDU20112451461 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112451462 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112461465 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112461469 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112461474 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112461475 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112471476 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112471477 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112481478 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112481479 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112481485 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112481487 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112481488 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112481493 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112481494 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112481496 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112491497 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112511504 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112511510 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112511511 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112521512 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112541523 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112541524 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112541525 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112541526 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112541527 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112551531 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112551533 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112561535 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112561536 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112571541 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112571542 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112571548 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112591553 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112591554 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112601555 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112611562 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112611563 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112611565 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112621566 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112621568 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112661577 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112681586 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112681587 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112681588 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112681590 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112711603 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112711606 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112721607 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112721608 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112721610 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112721612 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112741623 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112761631 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112781637 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112791638 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112791643 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112821652 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112831661 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112831663 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112831665 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112831667 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112841669 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112841671 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112861683 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112861684 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112881692 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112881696 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112881697 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112891699 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112891700 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112911711 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112921718 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112921720 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112921723 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112921724 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112931728 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112941735 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112941736 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112941741 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112951746 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112951750 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112951751 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112951752 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112961753 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112961754 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112981764 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112981766 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112981767 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112981771 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112991772 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112991776 | scan only or no digital PDF; types=['I', 'O'] |
-| WDU20112991777 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20112431452 | CID font encoding failure — unreadable glyphs (6180 occurrence(s)); missing Poli |
+| WDU20112481479 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20112511504 | CID font encoding failure — unreadable glyphs (247 occurrence(s)) |
+| WDU20112521512 | CID font encoding failure — unreadable glyphs (252 occurrence(s)) |
+| WDU20112541523 | CID font encoding failure — unreadable glyphs (9 occurrence(s)) |
+| WDU20112621568 | CID font encoding failure — unreadable glyphs (8198 occurrence(s)) |
+| WDU20112681587 | CID font encoding failure — unreadable glyphs (12845 occurrence(s)) |
+| WDU20112781637 | CID font encoding failure — unreadable glyphs (3400 occurrence(s)) |
+| WDU20112841669 | CID font encoding failure — unreadable glyphs (1247 occurrence(s)) |
+| WDU20112891699 | CID font encoding failure — unreadable glyphs (1962 occurrence(s)) |
+| WDU20112891700 | CID font encoding failure — unreadable glyphs (17472 occurrence(s)); missing Pol |
+| WDU20112911711 | CID font encoding failure — unreadable glyphs (5684 occurrence(s)) |
+| WDU20112921720 | CID font encoding failure — unreadable glyphs (2267 occurrence(s)) |
+| WDU20112921724 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20112941735 | CID font encoding failure — unreadable glyphs (732 occurrence(s)) |
+| WDU20112941736 | CID font encoding failure — unreadable glyphs (399 occurrence(s)) |
+| WDU20112941741 | CID font encoding failure — unreadable glyphs (197 occurrence(s)) |
+| WDU20112941743 | CID font encoding failure — unreadable glyphs (972 occurrence(s)); character-spa |
+| WDU20112951752 | CID font encoding failure — unreadable glyphs (2 occurrence(s)) |
+| WDU20112961753 | CID font encoding failure — unreadable glyphs (968 occurrence(s)) |
+| WDU20112981764 | CID font encoding failure — unreadable glyphs (1408 occurrence(s)) |
+| WDU20112981766 | CID font encoding failure — unreadable glyphs (1921 occurrence(s)) |
+| WDU20112981771 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20112991776 | CID font encoding failure — unreadable glyphs (580 occurrence(s)) |
+| WDU20120000072 | excessive repetition — '..................................................…' app |
 | WDU20120000077 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20120000184 | excessive repetition — '1) efekty kształcenia wspólne dla wszystkich zawod…' app |
 | WDU20120000200 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
@@ -5718,23 +913,34 @@ Acts excluded from publication due to quality issues. Total: 6118
 | WDU20120000638 | character-spaced text — 4 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20120000663 | excessive repetition — '..................................................…' app |
 | WDU20120000837 | CID font encoding failure — unreadable glyphs (1 occurrence(s)) |
+| WDU20120001049 | rendered round-trip failed: AST=9 rendered=0 missing_rendered=9 FAIL; missing re |
+| WDU20120001264 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20130000057 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20130000185 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20130000200 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20130000342 | rendered round-trip failed: AST=7 rendered=0 missing_rendered=7 FAIL; missing re |
+| WDU20130000343 | excessive repetition — '..................................................…' app |
+| WDU20130000352 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20130000361 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20130000809 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20130000829 | rendered round-trip failed: AST=59 rendered=59 dup_rendered=8 low_sim=8 word_los |
+| WDU20130000540 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20130000809 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20130000829 | rendered round-trip failed: AST=77 rendered=77 dup_rendered=11 low_sim=11 word_l |
 | WDU20130001246 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20130001441 | omitted-provisions quotation ran into the next item ('4) § 2 rozporządzenia Mini |
-| WDU20130001466 | rendered round-trip failed: AST=3 rendered=3 empty_articles=1 FAIL |
+| WDU20130001516 | rendered round-trip failed: AST=20 rendered=0 missing_rendered=20 FAIL; missing  |
+| WDU20130001674 | excessive repetition — '..................................................…' app |
+| WDU20140000206 | rendered round-trip failed: AST=3 rendered=0 missing_rendered=3 FAIL; missing re |
 | WDU20140000221 | processing failed without diagnostic (stage=error; stale rendered output ignored |
 | WDU20140000324 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20140000588 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20140000606 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20140000768 | rendered round-trip failed: AST=41 rendered=41 dup_rendered=2 low_sim=2 word_los |
-| WDU20140000897 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20140000768 | source article inventory failed: eli-html=0 AST=41 dup_ast=2 FAIL; duplicate in  |
+| WDU20140000897 | rendered round-trip failed: AST=55 rendered=55 dup_rendered=1 low_sim=1 FAIL; lo |
+| WDU20140001083 | excessive repetition — '..................................................…' app |
+| WDU20140001101 | rendered round-trip failed: AST=85 rendered=85 dup_rendered=2 low_sim=2 FAIL; lo |
 | WDU20140001124 | processing failed without diagnostic (stage=error; stale rendered output ignored |
 | WDU20140001127 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20140001381 | omitted-provisions quotation ran into the next item ('4) art. 2 i art. 3 ustawy  |
+| WDU20140001317 | rendered round-trip failed: AST=9 rendered=0 missing_rendered=9 FAIL; missing re |
+| WDU20140001381 | source article inventory failed: eli-html=0 AST=17 dup_ast=2 FAIL; duplicate in  |
 | WDU20140001593 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20140001597 | CID font encoding failure — unreadable glyphs (4 occurrence(s)) |
 | WDU20140001667 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
@@ -5742,106 +948,141 @@ Acts excluded from publication due to quality issues. Total: 6118
 | WDU20140001675 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20140001795 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20140001836 | character-spaced text — 4 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20140001961 | rendered round-trip failed: AST=3 rendered=1 missing_rendered=2 FAIL; missing re |
 | WDU20150000048 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20150000148 | character-spaced text — 11 line(s) with >30% single-letter words — likely OCR wi |
-| WDU20150000175 | rendered round-trip failed: AST=2 rendered=2 word_loss=1 FAIL; word loss: 2 |
-| WDU20150000357 | rendered round-trip failed: AST=66 rendered=66 empty_articles=31 FAIL |
 | WDU20150000561 | character-spaced text — 28 line(s) with >30% single-letter words — likely OCR wi |
+| WDU20150000736 | rendered round-trip failed: AST=13 rendered=0 missing_rendered=13 FAIL; missing  |
+| WDU20150000743 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20150000749 | excessive repetition — '..................................................…' app |
 | WDU20150000796 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20150000857 | rendered round-trip failed: AST=12 rendered=12 low_sim=1 FAIL; low similarity: 1 |
-| WDU20150001045 | rendered round-trip failed: AST=59 rendered=62 extra_rendered=3 low_sim=3 word_l |
+| WDU20150000948 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20150001045 | rendered round-trip failed: AST=84 rendered=84 dup_rendered=1 low_sim=1 word_los |
 | WDU20150001209 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20150001333 | rendered round-trip failed: AST=7 rendered=7 missing_child_markers=1 FAIL; missi |
-| WDU20150001505 | rendered round-trip failed: AST=48 rendered=49 extra_rendered=1 low_sim=1 word_l |
+| WDU20150001333 | rendered round-trip failed: AST=13 rendered=13 missing_child_markers=1 FAIL; mis |
+| WDU20150001520 | rendered round-trip failed: AST=16 rendered=0 missing_rendered=16 FAIL; missing  |
+| WDU20150001658 | rendered round-trip failed: AST=13 rendered=0 missing_rendered=13 FAIL; missing  |
+| WDU20150001866 | rendered round-trip failed: AST=8 rendered=0 missing_rendered=8 FAIL; missing re |
 | WDU20160000035 | rendered round-trip failed: AST=19 rendered=19 empty_articles=3 FAIL |
+| WDU20160000069 | rendered round-trip failed: AST=26 rendered=0 missing_rendered=26 FAIL; missing  |
+| WDU20160000112 | rendered round-trip failed: AST=21 rendered=0 missing_rendered=21 FAIL; missing  |
+| WDU20160000116 | rendered round-trip failed: AST=21 rendered=0 missing_rendered=21 FAIL; missing  |
+| WDU20160000350 | rendered round-trip failed: AST=3 rendered=0 missing_rendered=3 FAIL; missing re |
 | WDU20160000423 | CID font encoding failure — unreadable glyphs (4 occurrence(s)) |
 | WDU20160000424 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20160000677 | rendered round-trip failed: AST=9 rendered=14 extra_rendered=5 FAIL |
+| WDU20160000613 | rendered round-trip failed: AST=6 rendered=0 missing_rendered=6 FAIL; missing re |
+| WDU20160000662 | rendered round-trip failed: AST=2 rendered=0 missing_rendered=2 FAIL; missing re |
+| WDU20160000677 | source article inventory failed: eli-html=0 AST=40 dup_ast=6 FAIL; duplicate in  |
 | WDU20160000696 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20160000763 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20160000763 | CID font encoding failure — unreadable glyphs (9 occurrence(s)) |
 | WDU20160000840 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20160000923 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20160001032 | rendered round-trip failed: AST=6 rendered=0 missing_rendered=6 FAIL; missing re |
+| WDU20160001146 | rendered round-trip failed: AST=4 rendered=0 missing_rendered=4 FAIL; missing re |
 | WDU20160001328 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20160001372 | character-spaced text — 12 line(s) with >30% single-letter words — likely OCR wi |
 | WDU20160001395 | excessive repetition — '10) indeno(1,2,3-c,d)piren.' appears 29 times (likely PD |
 | WDU20160001722 | character-spaced text — 7 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20160001733 | rendered round-trip failed: AST=5 rendered=0 missing_rendered=5 FAIL; missing re |
 | WDU20160001792 | excessive repetition — '…………………………………………………………………………….....................…' app |
 | WDU20160001948 | rendered round-trip failed: AST=266 rendered=266 dup_rendered=1 low_sim=1 word_l |
-| WDU20160002074 | rendered round-trip failed: AST=27 rendered=27 dup_rendered=4 low_sim=4 word_los |
+| WDU20160001972 | rendered round-trip failed: AST=41 rendered=0 missing_rendered=41 FAIL; missing  |
+| WDU20160002074 | source article inventory failed: eli-html=0 AST=27 dup_ast=4 FAIL; duplicate in  |
 | WDU20160002158 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20160002197 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20160002225 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20160002248 | excessive repetition — 'CELE KSZTAŁCENIA – WYMAGANIA SZCZEGÓŁOWE' appears 144 ti |
 | WDU20160002260 | rendered round-trip failed: AST=138 rendered=138 dup_rendered=1 low_sim=1 FAIL;  |
+| WDU20170000087 | rendered round-trip failed: AST=36 rendered=0 missing_rendered=36 FAIL; missing  |
+| WDU20170000193 | rendered round-trip failed: AST=11 rendered=0 missing_rendered=11 FAIL; missing  |
+| WDU20170000304 | rendered round-trip failed: AST=12 rendered=0 missing_rendered=12 FAIL; missing  |
 | WDU20170000624 | rendered round-trip failed: AST=66 rendered=66 dup_rendered=1 low_sim=1 FAIL; lo |
-| WDU20170000963 | rendered round-trip failed: AST=11 rendered=12 extra_rendered=1 FAIL |
+| WDU20170000772 | rendered round-trip failed: AST=39 rendered=0 missing_rendered=39 FAIL; missing  |
+| WDU20170000822 | CID font encoding failure — unreadable glyphs (65 occurrence(s)) |
 | WDU20170001118 | character-spaced text — 7 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20170001155 | character-spaced text — 59 line(s) with >30% single-letter words — likely OCR wi |
+| WDU20170001155 | character-spaced text — 106 line(s) with >30% single-letter words — likely OCR w |
 | WDU20170001162 | excessive repetition — '..................................................…' app |
+| WDU20170001206 | rendered round-trip failed: AST=406 rendered=0 missing_rendered=406 FAIL; missin |
 | WDU20170001302 | excessive repetition — '………………………………………………………………………………………………………………………………………' app |
 | WDU20170001548 | excessive repetition — 'Objaśnienia i informacje dodatkowe dotyczące m.in.…' app |
 | WDU20170001695 | excessive repetition — '..................................................…' app |
-| WDU20170001716 | unclosed amendment quotation for unknown articles |
-| WDU20170001783 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20170001716 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20170001783 | CID font encoding failure — unreadable glyphs (103 occurrence(s)) |
+| WDU20170001814 | rendered round-trip failed: AST=4 rendered=0 missing_rendered=4 FAIL; missing re |
 | WDU20170001962 | PostScript CE garbled diacritics — unrepaired encoding (1 occurrence(s): 'àn') |
+| WDU20170001984 | rendered round-trip failed: AST=16 rendered=0 missing_rendered=16 FAIL; missing  |
 | WDU20170002015 | excessive repetition — '………………………………………………………………………………………………………………………………………' app |
 | WDU20170002019 | excessive repetition — '..................................................…' app |
 | WDU20170002020 | excessive repetition — '..................................................…' app |
-| WDU20170002364 | character-spaced text — 9 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20170002021 | rendered round-trip failed: AST=57 rendered=0 missing_rendered=57 FAIL; missing  |
+| WDU20170002175 | rendered round-trip failed: AST=16 rendered=16 low_sim=1 FAIL; low similarity: 1 |
+| WDU20170002294 | rendered round-trip failed: AST=39 rendered=0 missing_rendered=39 FAIL; missing  |
+| WDU20170002364 | character-spaced text — 8 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20170002443 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20170002469 | excessive repetition — 'Korzyści z wdrożenia działania – analiza jakościow…' app |
-| WDU20180000221 | omitted-provisions quotation swallowed a structural boundary ('USTAWA z dnia 22  |
-| WDU20180000268 | rendered round-trip failed: AST=34 rendered=34 missing_child_markers=1 FAIL; mis |
+| WDU20170002482 | rendered round-trip failed: AST=7 rendered=0 missing_rendered=7 FAIL; missing re |
+| WDU20180000182 | rendered round-trip failed: AST=15 rendered=0 missing_rendered=15 FAIL; missing  |
+| WDU20180000265 | rendered round-trip failed: AST=23 rendered=0 missing_rendered=23 FAIL; missing  |
 | WDU20180000275 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20180000331 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20180000467 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20180000516 | rendered round-trip failed: AST=9 rendered=0 missing_rendered=9 FAIL; missing re |
+| WDU20180000522 | rendered round-trip failed: AST=3 rendered=0 missing_rendered=3 FAIL; missing re |
 | WDU20180000546 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20180000640 | CID font encoding failure — unreadable glyphs (3 occurrence(s)) |
+| WDU20180000586 | rendered round-trip failed: AST=50 rendered=0 missing_rendered=50 FAIL; missing  |
+| WDU20180000640 | CID font encoding failure — unreadable glyphs (3 occurrence(s)); rendered round- |
 | WDU20180000650 | rendered round-trip failed: AST=298 rendered=298 dup_rendered=4 low_sim=4 word_l |
+| WDU20180000701 | rendered round-trip failed: AST=13 rendered=0 missing_rendered=13 FAIL; missing  |
 | WDU20180000730 | rendered round-trip failed: AST=52 rendered=52 dup_rendered=2 low_sim=2 FAIL; lo |
+| WDU20180000734 | rendered round-trip failed: AST=14 rendered=0 missing_rendered=14 FAIL; missing  |
+| WDU20180000768 | rendered round-trip failed: AST=5 rendered=0 missing_rendered=5 FAIL; missing re |
+| WDU20180000807 | rendered round-trip failed: AST=11 rendered=0 missing_rendered=11 FAIL; missing  |
 | WDU20180000898 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20180001199 | rendered round-trip failed: AST=6 rendered=1 missing_rendered=5 FAIL; missing re |
-| WDU20180001203 | rendered round-trip failed: AST=4 rendered=1 missing_rendered=3 FAIL; missing re |
-| WDU20180001204 | rendered round-trip failed: AST=4 rendered=1 missing_rendered=3 FAIL; missing re |
 | WDU20180001237 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20180001286 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20180001544 | rendered round-trip failed: AST=68 rendered=68 empty_articles=7 FAIL |
+| WDU20180001435 | rendered round-trip failed: AST=5 rendered=0 missing_rendered=5 FAIL; missing re |
 | WDU20180001591 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20180001608 | source article inventory failed: eli-html=0 AST=31 dup_ast=4 FAIL; duplicate in  |
 | WDU20180001669 | rendered round-trip failed: AST=363 rendered=363 dup_rendered=8 low_sim=8 word_l |
 | WDU20180001679 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20180001693 | rendered round-trip failed: AST=1786 rendered=1786 dup_rendered=1 low_sim=1 word |
+| WDU20180001693 | rendered round-trip failed: AST=1786 rendered=1786 missing_rendered=575 extra_re |
+| WDU20180001751 | rendered round-trip failed: AST=15 rendered=0 missing_rendered=15 FAIL; missing  |
 | WDU20180001774 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20180001790 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20180001856 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20180002058 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20180002152 | processing failed without diagnostic (stage=error; stale rendered output ignored |
 | WDU20180002180 | excessive repetition — '3. zasięg geograficzny obszaru, którego dotyczy in…' app |
-| WDU20180002217 | rendered round-trip failed: AST=2 rendered=2 low_sim=1 FAIL; low similarity: 2 |
+| WDU20180002202 | rendered round-trip failed: AST=25 rendered=0 missing_rendered=25 FAIL; missing  |
+| WDU20180002225 | rendered round-trip failed: AST=28 rendered=0 missing_rendered=28 FAIL; missing  |
 | WDU20180002296 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20180002307 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20180002412 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20180002481 | CID font encoding failure — unreadable glyphs (3 occurrence(s)) |
+| WDU20190000017 | rendered round-trip failed: AST=15 rendered=0 missing_rendered=15 FAIL; missing  |
+| WDU20190000099 | rendered round-trip failed: AST=7 rendered=0 missing_rendered=7 FAIL; missing re |
 | WDU20190000121 | CID font encoding failure — unreadable glyphs (1 occurrence(s)) |
+| WDU20190000130 | rendered round-trip failed: AST=5 rendered=0 missing_rendered=5 FAIL; missing re |
 | WDU20190000163 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20190000184 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20190000279 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20190000297 | rendered round-trip failed: AST=19 rendered=0 missing_rendered=19 FAIL; missing  |
+| WDU20190000349 | rendered round-trip failed: AST=5 rendered=0 missing_rendered=5 FAIL; missing re |
+| WDU20190000374 | rendered round-trip failed: AST=8 rendered=0 missing_rendered=8 FAIL; missing re |
 | WDU20190000500 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20190000552 | omitted-provisions quotation swallowed a structural boundary ('§ 2. Rozporządzen |
 | WDU20190000554 | CID font encoding failure — unreadable glyphs (2 occurrence(s)) |
-| WDU20190000693 | rendered round-trip failed: AST=4 rendered=5 extra_rendered=1 low_sim=1 word_los |
-| WDU20190000730 | rendered round-trip failed: AST=173 rendered=174 extra_rendered=1 low_sim=1 word |
-| WDU20190000735 | rendered round-trip failed: AST=7 rendered=7 low_sim=1 FAIL; low similarity: 7 |
+| WDU20190000664 | rendered round-trip failed: AST=39 rendered=0 missing_rendered=39 FAIL; missing  |
+| WDU20190000683 | rendered round-trip failed: AST=55 rendered=0 missing_rendered=55 FAIL; missing  |
+| WDU20190000730 | rendered round-trip failed: AST=236 rendered=236 dup_rendered=1 low_sim=1 word_l |
 | WDU20190000776 | excessive repetition — '..................................................…' app |
 | WDU20190000851 | excessive repetition — '..................................................…' app |
 | WDU20190001104 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20190001105 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20190001112 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20190001126 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20190001199 | rendered round-trip failed: AST=11 rendered=0 missing_rendered=11 FAIL; missing  |
 | WDU20190001230 | excessive repetition — '..................................................…' app |
+| WDU20190001267 | rendered round-trip failed: AST=4 rendered=0 missing_rendered=4 FAIL; missing re |
 | WDU20190001361 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20190001371 | omitted-provisions quotation ran into the next item ('3) art. 350 ustawy z dnia  |
 | WDU20190001406 | CID font encoding failure — unreadable glyphs (2 occurrence(s)) |
 | WDU20190001578 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20190001637 | excessive repetition — 'CELE KSZTAŁCENIA - WYMAGANIA SZCZEGÓŁOWE' appears 159 ti |
@@ -5849,48 +1090,95 @@ Acts excluded from publication due to quality issues. Total: 6118
 | WDU20190001745 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20190001747 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20190001764 | CID font encoding failure — unreadable glyphs (4 occurrence(s)) |
+| WDU20190001797 | rendered round-trip failed: AST=11 rendered=0 missing_rendered=11 FAIL; missing  |
+| WDU20190001870 | rendered round-trip failed: AST=2 rendered=0 missing_rendered=2 FAIL; missing re |
+| WDU20190001997 | rendered round-trip failed: AST=2 rendered=0 missing_rendered=2 FAIL; missing re |
 | WDU20190002020 | rendered round-trip failed: AST=110 rendered=110 dup_rendered=1 low_sim=1 word_l |
-| WDU20190002283 | rendered round-trip failed: AST=2 rendered=2 low_sim=1 FAIL; low similarity: 2 |
+| WDU20190002107 | rendered round-trip failed: AST=36 rendered=0 missing_rendered=36 FAIL; missing  |
+| WDU20190002283 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20190002349 | excessive repetition — 'Dopuszczalne jest w razie potrzeby powielanie wier…' app |
 | WDU20190002430 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20190002560 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20200000004 | rendered round-trip failed: AST=12 rendered=0 missing_rendered=12 FAIL; missing  |
 | WDU20200000049 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20200000127 | rendered round-trip failed: AST=32 rendered=32 dup_rendered=1 low_sim=1 word_los |
-| WDU20200000202 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20200000227 | rendered round-trip failed: AST=20 rendered=20 dup_rendered=4 low_sim=4 FAIL; lo |
-| WDU20200000233 | character-spaced text — 4 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20200000288 | rendered round-trip failed: AST=24 rendered=24 low_sim=1 FAIL; low similarity: 1 |
-| WDU20200000348 | character-spaced text — 3 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20200000086 | rendered round-trip failed: AST=62 rendered=0 missing_rendered=62 FAIL; missing  |
+| WDU20200000094 | rendered round-trip failed: AST=19 rendered=0 missing_rendered=19 FAIL; missing  |
+| WDU20200000107 | rendered round-trip failed: AST=9 rendered=0 missing_rendered=9 FAIL; missing re |
+| WDU20200000127 | source article inventory failed: eli-html=0 AST=32 dup_ast=1 FAIL; duplicate in  |
+| WDU20200000175 | rendered round-trip failed: AST=5 rendered=0 missing_rendered=5 FAIL; missing re |
+| WDU20200000202 | character-spaced text — 6 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20200000227 | source article inventory failed: eli-html=0 AST=20 dup_ast=4 FAIL; duplicate in  |
+| WDU20200000233 | character-spaced text — 10 line(s) with >30% single-letter words — likely OCR wi |
+| WDU20200000288 | rendered round-trip failed: AST=66 rendered=66 dup_rendered=1 low_sim=1 word_los |
+| WDU20200000320 | rendered round-trip failed: AST=4 rendered=0 missing_rendered=4 FAIL; missing re |
+| WDU20200000342 | rendered round-trip failed: AST=37 rendered=0 missing_rendered=37 FAIL; missing  |
+| WDU20200000348 | character-spaced text — 5 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20200000349 | processing failed without diagnostic (stage=error; stale rendered output ignored |
-| WDU20200000502 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20200000560 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20200000561 | rendered round-trip failed: AST=3 rendered=0 missing_rendered=3 FAIL; missing re |
 | WDU20200000666 | excessive repetition — '…………………………………………………………………………………………..' appears 35 times ( |
-| WDU20200000772 | rendered round-trip failed: AST=3 rendered=3 low_sim=1 FAIL; low similarity: 3 |
-| WDU20200000931 | character-spaced text — 12 line(s) with >30% single-letter words — likely OCR wi |
+| WDU20200000717 | rendered round-trip failed: AST=15 rendered=0 missing_rendered=15 FAIL; missing  |
+| WDU20200000810 | rendered round-trip failed: AST=3 rendered=0 missing_rendered=3 FAIL; missing re |
+| WDU20200000907 | rendered round-trip failed: AST=5 rendered=0 missing_rendered=5 FAIL; missing re |
+| WDU20200000931 | character-spaced text — 35 line(s) with >30% single-letter words — likely OCR wi |
+| WDU20200000940 | rendered round-trip failed: AST=18 rendered=0 missing_rendered=18 FAIL; missing  |
 | WDU20200001010 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20200001020 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20200001053 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20200001124 | rendered round-trip failed: AST=112 rendered=0 missing_rendered=112 FAIL; missin |
+| WDU20200001216 | rendered round-trip failed: AST=15 rendered=0 missing_rendered=15 FAIL; missing  |
+| WDU20200001257 | rendered round-trip failed: AST=4 rendered=0 missing_rendered=4 FAIL; missing re |
 | WDU20200001322 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20200001543 | processing failed without diagnostic (stage=error; stale rendered output ignored |
 | WDU20200001605 | excessive repetition — '..................................................…' app |
+| WDU20200001657 | null bytes in output (33 occurrence(s)) |
+| WDU20200001727 | rendered round-trip failed: AST=1 rendered=0 missing_rendered=1 FAIL; missing re |
 | WDU20200001825 | excessive repetition — '..................................................…' app |
+| WDU20200001925 | rendered round-trip failed: AST=51 rendered=0 missing_rendered=51 FAIL; missing  |
+| WDU20200001956 | rendered round-trip failed: AST=26 rendered=0 missing_rendered=26 FAIL; missing  |
 | WDU20200001973 | processing failed without diagnostic (stage=error; stale rendered output ignored |
-| WDU20200002000 | excessive repetition — 'b) zwiększenia (z tytułu) ...' appears 49 times (likely  |
+| WDU20200001983 | rendered round-trip failed: AST=14 rendered=0 missing_rendered=14 FAIL; missing  |
+| WDU20200002000 | excessive repetition — 'b) zwiększenia (z tytułu) ...' appears 53 times (likely  |
 | WDU20200002056 | rendered round-trip failed: AST=75 rendered=75 dup_rendered=2 low_sim=1 FAIL; lo |
+| WDU20200002082 | rendered round-trip failed: AST=2 rendered=0 missing_rendered=2 FAIL; missing re |
+| WDU20200002086 | rendered round-trip failed: AST=37 rendered=0 missing_rendered=37 FAIL; missing  |
+| WDU20200002095 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20200002208 | rendered round-trip failed: AST=13 rendered=0 missing_rendered=13 FAIL; missing  |
 | WDU20200002313 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20200002328 | character-spaced text — 18 line(s) with >30% single-letter words — likely OCR wi |
-| WDU20210000056 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20210000817 | rendered round-trip failed: AST=4 rendered=4 low_sim=1 FAIL; low similarity: 4 |
+| WDU20200002328 | character-spaced text — 19 line(s) with >30% single-letter words — likely OCR wi |
+| WDU20200002344 | rendered round-trip failed: AST=10 rendered=0 missing_rendered=10 FAIL; missing  |
+| WDU20210000052 | rendered round-trip failed: AST=17 rendered=0 missing_rendered=17 FAIL; missing  |
+| WDU20210000056 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20210000259 | rendered round-trip failed: AST=28 rendered=0 missing_rendered=28 FAIL; missing  |
+| WDU20210000562 | rendered round-trip failed: AST=8 rendered=0 missing_rendered=8 FAIL; missing re |
+| WDU20210000632 | rendered round-trip failed: AST=9 rendered=0 missing_rendered=9 FAIL; missing re |
+| WDU20210000669 | rendered round-trip failed: AST=3 rendered=0 missing_rendered=3 FAIL; missing re |
+| WDU20210000689 | rendered round-trip failed: AST=11 rendered=0 missing_rendered=11 FAIL; missing  |
+| WDU20210000704 | rendered round-trip failed: AST=4 rendered=0 missing_rendered=4 FAIL; missing re |
+| WDU20210000761 | rendered round-trip failed: AST=4 rendered=0 missing_rendered=4 FAIL; missing re |
 | WDU20210000857 | processing failed without diagnostic (stage=error; stale rendered output ignored |
-| WDU20210001156 | CID font encoding failure — unreadable glyphs (3 occurrence(s)) |
+| WDU20210000878 | rendered round-trip failed: AST=7 rendered=0 missing_rendered=7 FAIL; missing re |
+| WDU20210001001 | rendered round-trip failed: AST=8 rendered=0 missing_rendered=8 FAIL; missing re |
+| WDU20210001156 | null bytes in output (4 occurrence(s)) |
 | WDU20210001174 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20210001282 | omitted-provisions lookahead exhausted: cannot classify pending transition start |
+| WDU20210001222 | rendered round-trip failed: AST=9 rendered=0 missing_rendered=9 FAIL; missing re |
+| WDU20210001257 | CID font encoding failure — unreadable glyphs (1 occurrence(s)) |
+| WDU20210001268 | rendered round-trip failed: AST=6 rendered=0 missing_rendered=6 FAIL; missing re |
+| WDU20210001269 | rendered round-trip failed: AST=5 rendered=0 missing_rendered=5 FAIL; missing re |
+| WDU20210001294 | rendered round-trip failed: AST=6 rendered=0 missing_rendered=6 FAIL; missing re |
+| WDU20210001298 | rendered round-trip failed: AST=3 rendered=0 missing_rendered=3 FAIL; missing re |
+| WDU20210001375 | rendered round-trip failed: AST=3 rendered=0 missing_rendered=3 FAIL; missing re |
 | WDU20210001390 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20210001475 | excessive repetition — '1. Stan bardzo dobry oznacza stan, w którym:' appears 40 |
+| WDU20210001640 | rendered round-trip failed: AST=112 rendered=0 missing_rendered=112 FAIL; missin |
+| WDU20210001707 | rendered round-trip failed: AST=3 rendered=0 missing_rendered=3 FAIL; missing re |
+| WDU20210001737 | excessive repetition — '..................................................…' app |
 | WDU20210001778 | excessive repetition — '..................................................…' app |
+| WDU20210001782 | rendered round-trip failed: AST=3 rendered=0 missing_rendered=3 FAIL; missing re |
 | WDU20210001795 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20210001901 | rendered round-trip failed: AST=3 rendered=4 extra_rendered=1 low_sim=1 word_los |
+| WDU20210001868 | rendered round-trip failed: AST=3 rendered=0 missing_rendered=3 FAIL; missing re |
 | WDU20210001921 | character-spaced text — 4 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20210001934 | rendered round-trip failed: AST=20 rendered=0 missing_rendered=20 FAIL; missing  |
+| WDU20210002006 | rendered round-trip failed: AST=52 rendered=0 missing_rendered=52 FAIL; missing  |
 | WDU20210002024 | No extracted text at /Users/michal/repos/nalegaluorg/extracted/DU_2021_2024.txt. |
 | WDU20210002026 | No extracted text at /Users/michal/repos/nalegaluorg/extracted/DU_2021_2026.txt. |
 | WDU20210002027 | processing failed without diagnostic (stage=error; stale rendered output ignored |
@@ -5902,223 +1190,819 @@ Acts excluded from publication due to quality issues. Total: 6118
 | WDU20210002038 | No extracted text at /Users/michal/repos/nalegaluorg/extracted/DU_2021_2038.txt. |
 | WDU20210002040 | No extracted text at /Users/michal/repos/nalegaluorg/extracted/DU_2021_2040.txt. |
 | WDU20210002042 | No extracted text at /Users/michal/repos/nalegaluorg/extracted/DU_2021_2042.txt. |
+| WDU20210002048 | rendered round-trip failed: AST=18 rendered=0 missing_rendered=18 FAIL; missing  |
 | WDU20210002088 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20210002090 | rendered round-trip failed: AST=17 rendered=0 missing_rendered=17 FAIL; missing  |
+| WDU20210002148 | rendered round-trip failed: AST=11 rendered=0 missing_rendered=11 FAIL; missing  |
 | WDU20210002150 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20210002191 | rendered round-trip failed: AST=8 rendered=9 extra_rendered=1 low_sim=1 word_los |
+| WDU20210002319 | rendered round-trip failed: AST=15 rendered=0 missing_rendered=15 FAIL; missing  |
+| WDU20210002336 | rendered round-trip failed: AST=3 rendered=0 missing_rendered=3 FAIL; missing re |
 | WDU20210002436 | character-spaced text — 5 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20210002471 | rendered round-trip failed: AST=12 rendered=12 low_sim=1 FAIL; low similarity: 1 |
 | WDU20210002476 | excessive repetition — '..................................................…' app |
 | WDU20210002484 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20210002492 | scan only or no digital PDF; types=['I', 'O'] |
 | WDU20210002506 | CID font encoding failure — unreadable glyphs (1 occurrence(s)) |
+| WDU20220000126 | rendered round-trip failed: AST=33 rendered=0 missing_rendered=33 FAIL; missing  |
 | WDU20220000256 | PostScript CE garbled diacritics — unrepaired encoding (3 occurrence(s): 'àn', ' |
-| WDU20220000284 | omitted-provisions quotation swallowed a structural boundary ('USTAWA z dnia 17  |
-| WDU20220000361 | omitted-provisions quotation swallowed a structural boundary ('§ 2. Rozporządzen |
 | WDU20220000369 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20220000392 | rendered round-trip failed: AST=21 rendered=0 missing_rendered=21 FAIL; missing  |
 | WDU20220000419 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20220000422 | rendered round-trip failed: AST=20 rendered=0 missing_rendered=20 FAIL; missing  |
+| WDU20220000434 | rendered round-trip failed: AST=15 rendered=0 missing_rendered=15 FAIL; missing  |
 | WDU20220000436 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20220000628 | rendered round-trip failed: AST=11 rendered=0 missing_rendered=11 FAIL; missing  |
+| WDU20220000787 | rendered round-trip failed: AST=4 rendered=0 missing_rendered=4 FAIL; missing re |
+| WDU20220000965 | rendered round-trip failed: AST=13 rendered=0 missing_rendered=13 FAIL; missing  |
+| WDU20220000998 | rendered round-trip failed: AST=48 rendered=0 missing_rendered=48 FAIL; missing  |
+| WDU20220001054 | rendered round-trip failed: AST=9 rendered=0 missing_rendered=9 FAIL; missing re |
 | WDU20220001094 | CID font encoding failure — unreadable glyphs (1 occurrence(s)) |
-| WDU20220001119 | rendered round-trip failed: AST=2 rendered=2 low_sim=1 FAIL; low similarity: 2 |
-| WDU20220001120 | rendered round-trip failed: AST=2 rendered=2 low_sim=1 FAIL; low similarity: 2 |
 | WDU20220001134 | excessive repetition — '.………………………………………………………………………………………………….' appears 113 tim |
-| WDU20220001238 | rendered round-trip failed: AST=1 rendered=2 extra_rendered=1 FAIL |
+| WDU20220001201 | rendered round-trip failed: AST=9 rendered=0 missing_rendered=9 FAIL; missing re |
+| WDU20220001213 | rendered round-trip failed: AST=13 rendered=0 missing_rendered=13 FAIL; missing  |
+| WDU20220001231 | rendered round-trip failed: AST=2 rendered=0 missing_rendered=2 FAIL; missing re |
 | WDU20220001269 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20220001279 | rendered round-trip failed: AST=12 rendered=0 missing_rendered=12 FAIL; missing  |
+| WDU20220001300 | rendered round-trip failed: AST=7 rendered=0 missing_rendered=7 FAIL; missing re |
 | WDU20220001329 | excessive repetition — 'CELE KSZTAŁCENIA – WYMAGANIA SZCZEGÓŁOWE' appears 87 tim |
+| WDU20220001334 | rendered round-trip failed: AST=22 rendered=0 missing_rendered=22 FAIL; missing  |
+| WDU20220001387 | rendered round-trip failed: AST=20 rendered=0 missing_rendered=20 FAIL; missing  |
+| WDU20220001388 | rendered round-trip failed: AST=16 rendered=0 missing_rendered=16 FAIL; missing  |
 | WDU20220001437 | CID font encoding failure — unreadable glyphs (4 occurrence(s)) |
 | WDU20220001456 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20220001505 | rendered round-trip failed: AST=3 rendered=0 missing_rendered=3 FAIL; missing re |
+| WDU20220001530 | rendered round-trip failed: AST=12 rendered=0 missing_rendered=12 FAIL; missing  |
+| WDU20220001696 | rendered round-trip failed: AST=19 rendered=0 missing_rendered=19 FAIL; missing  |
 | WDU20220001778 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20220001828 | rendered round-trip failed: AST=16 rendered=0 missing_rendered=16 FAIL; missing  |
 | WDU20220001846 | rendered round-trip failed: AST=134 rendered=134 dup_rendered=1 low_sim=1 word_l |
+| WDU20220001850 | rendered round-trip failed: AST=8 rendered=0 missing_rendered=8 FAIL; missing re |
+| WDU20220001867 | rendered round-trip failed: AST=4 rendered=0 missing_rendered=4 FAIL; missing re |
+| WDU20220001885 | rendered round-trip failed: AST=15 rendered=0 missing_rendered=15 FAIL; missing  |
+| WDU20220002024 | rendered round-trip failed: AST=11 rendered=0 missing_rendered=11 FAIL; missing  |
 | WDU20220002028 | excessive repetition — '..................................................…' app |
 | WDU20220002058 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20220002077 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20220002133 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20220002133 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20220002174 | character-spaced text — 3 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20220002231 | rendered round-trip failed: AST=2 rendered=0 missing_rendered=2 FAIL; missing re |
 | WDU20220002246 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20220002372 | rendered round-trip failed: AST=2 rendered=2 low_sim=1 word_loss=1 missing_child |
+| WDU20220002313 | rendered round-trip failed: AST=5 rendered=0 missing_rendered=5 FAIL; missing re |
+| WDU20220002497 | rendered round-trip failed: AST=8 rendered=0 missing_rendered=8 FAIL; missing re |
+| WDU20220002530 | rendered round-trip failed: AST=6 rendered=0 missing_rendered=6 FAIL; missing re |
+| WDU20220002551 | rendered round-trip failed: AST=3 rendered=0 missing_rendered=3 FAIL; missing re |
 | WDU20220002560 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20220002692 | excessive repetition — '..................................................…' app |
-| WDU20220002701 | excessive repetition — '……………………………………………..……………………………………………..……..' appears 33 t |
+| WDU20220002701 | excessive repetition — '……………………………………………..……………………………………………..……..' appears 67 t |
 | WDU20220002807 | excessive repetition — '..................................................…' app |
 | WDU20220002853 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20230000012 | rendered round-trip failed: AST=6 rendered=0 missing_rendered=6 FAIL; missing re |
+| WDU20230000025 | rendered round-trip failed: AST=8 rendered=0 missing_rendered=8 FAIL; missing re |
+| WDU20230000083 | rendered round-trip failed: AST=17 rendered=0 missing_rendered=17 FAIL; missing  |
+| WDU20230000084 | rendered round-trip failed: AST=27 rendered=0 missing_rendered=27 FAIL; missing  |
+| WDU20230000106 | rendered round-trip failed: AST=19 rendered=0 missing_rendered=19 FAIL; missing  |
+| WDU20230000125 | rendered round-trip failed: AST=5 rendered=0 missing_rendered=5 FAIL; missing re |
+| WDU20230000150 | rendered round-trip failed: AST=8 rendered=0 missing_rendered=8 FAIL; missing re |
+| WDU20230000273 | rendered round-trip failed: AST=2 rendered=0 missing_rendered=2 FAIL; missing re |
 | WDU20230000339 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20230000411 | rendered round-trip failed: AST=27 rendered=0 missing_rendered=27 FAIL; missing  |
+| WDU20230000416 | rendered round-trip failed: AST=4 rendered=0 missing_rendered=4 FAIL; missing re |
 | WDU20230000425 | excessive repetition — '1. Dane binarne / nazwa pliku: 2. Typ pliku :' appears 2 |
+| WDU20230000426 | rendered round-trip failed: AST=4 rendered=0 missing_rendered=4 FAIL; missing re |
 | WDU20230000427 | character-spaced text — 11 line(s) with >30% single-letter words — likely OCR wi |
 | WDU20230000455 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20230000487 | rendered round-trip failed: AST=20 rendered=0 missing_rendered=20 FAIL; missing  |
+| WDU20230000555 | rendered round-trip failed: AST=23 rendered=0 missing_rendered=23 FAIL; missing  |
 | WDU20230000666 | processing failed without diagnostic (stage=error; stale rendered output ignored |
 | WDU20230000671 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20230000738 | rendered round-trip failed: AST=9 rendered=0 missing_rendered=9 FAIL; missing re |
+| WDU20230000815 | rendered round-trip failed: AST=15 rendered=0 missing_rendered=15 FAIL; missing  |
+| WDU20230000823 | CID font encoding failure — unreadable glyphs (1 occurrence(s)); rendered round- |
+| WDU20230000902 | rendered round-trip failed: AST=2 rendered=0 missing_rendered=2 FAIL; missing re |
+| WDU20230000932 | rendered round-trip failed: AST=9 rendered=0 missing_rendered=9 FAIL; missing re |
+| WDU20230000955 | rendered round-trip failed: AST=14 rendered=0 missing_rendered=14 FAIL; missing  |
+| WDU20230001009 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20230001045 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20230001220 | CID font encoding failure — unreadable glyphs (4 occurrence(s)) |
-| WDU20230001397 | omitted-provisions quotation swallowed a structural boundary ('R ozporządzenie w |
-| WDU20230001475 | rendered round-trip failed: AST=10 rendered=10 missing_child_markers=1 FAIL; mis |
+| WDU20230001057 | rendered round-trip failed: AST=16 rendered=0 missing_rendered=16 FAIL; missing  |
+| WDU20230001069 | rendered round-trip failed: AST=112 rendered=0 missing_rendered=112 FAIL; missin |
+| WDU20230001115 | rendered round-trip failed: AST=437 rendered=0 missing_rendered=437 FAIL; missin |
+| WDU20230001133 | rendered round-trip failed: AST=5 rendered=0 missing_rendered=5 FAIL; missing re |
+| WDU20230001181 | rendered round-trip failed: AST=14 rendered=0 missing_rendered=14 FAIL; missing  |
+| WDU20230001194 | rendered round-trip failed: AST=6 rendered=0 missing_rendered=6 FAIL; missing re |
+| WDU20230001209 | rendered round-trip failed: AST=5 rendered=0 missing_rendered=5 FAIL; missing re |
+| WDU20230001220 | CID font encoding failure — unreadable glyphs (4 occurrence(s)); rendered round- |
+| WDU20230001225 | rendered round-trip failed: AST=18 rendered=0 missing_rendered=18 FAIL; missing  |
+| WDU20230001337 | rendered round-trip failed: AST=3 rendered=0 missing_rendered=3 FAIL; missing re |
+| WDU20230001397 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20230001475 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20230001522 | excessive repetition — '..................................................…' app |
+| WDU20230001593 | rendered round-trip failed: AST=16 rendered=0 missing_rendered=16 FAIL; missing  |
 | WDU20230001602 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20230001613 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20230001632 | rendered round-trip failed: AST=3 rendered=0 missing_rendered=3 FAIL; missing re |
 | WDU20230001646 | CID font encoding failure — unreadable glyphs (2 occurrence(s)); excessive repet |
 | WDU20230001714 | PostScript CE garbled diacritics — unrepaired encoding (3 occurrence(s): 'àn', ' |
 | WDU20230001754 | excessive repetition — 'Treści nauczania Kryteria weryfikacji' appears 173 times |
-| WDU20230001765 | rendered round-trip failed: AST=9 rendered=9 low_sim=1 FAIL; low similarity: 9 |
 | WDU20230001828 | CID font encoding failure — unreadable glyphs (2 occurrence(s)); excessive repet |
 | WDU20230001832 | CID font encoding failure — unreadable glyphs (1 occurrence(s)) |
+| WDU20230001858 | rendered round-trip failed: AST=16 rendered=0 missing_rendered=16 FAIL; missing  |
 | WDU20230001897 | processing failed without diagnostic (stage=error; stale rendered output ignored |
 | WDU20230001911 | CID font encoding failure — unreadable glyphs (4 occurrence(s)) |
-| WDU20230002007 | unclosed omitted-provisions quotation for art. unknown |
+| WDU20230001935 | rendered round-trip failed: AST=25 rendered=0 missing_rendered=25 FAIL; missing  |
+| WDU20230001959 | rendered round-trip failed: AST=10 rendered=0 missing_rendered=10 FAIL; missing  |
+| WDU20230001964 | rendered round-trip failed: AST=25 rendered=0 missing_rendered=25 FAIL; missing  |
+| WDU20230001976 | rendered round-trip failed: AST=2 rendered=0 missing_rendered=2 FAIL; missing re |
 | WDU20230002016 | CID font encoding failure — unreadable glyphs (1 occurrence(s)) |
 | WDU20230002019 | CID font encoding failure — unreadable glyphs (1 occurrence(s)) |
 | WDU20230002023 | CID font encoding failure — unreadable glyphs (1 occurrence(s)) |
+| WDU20230002042 | rendered round-trip failed: AST=3 rendered=0 missing_rendered=3 FAIL; missing re |
 | WDU20230002045 | rendered round-trip failed: AST=77 rendered=77 dup_rendered=1 FAIL |
+| WDU20230002086 | rendered round-trip failed: AST=3 rendered=0 missing_rendered=3 FAIL; missing re |
+| WDU20230002106 | rendered round-trip failed: AST=14 rendered=0 missing_rendered=14 FAIL; missing  |
 | WDU20230002174 | processing failed without diagnostic (stage=error; stale rendered output ignored |
-| WDU20230002315 | omitted-provisions quotation ran into the next item ('2) $ 2 rozporządzenia Mini |
-| WDU20230002387 | missing paragraph structure — consolidated rozporządzenie renders no § markers;  |
+| WDU20230002221 | rendered round-trip failed: AST=17 rendered=0 missing_rendered=17 FAIL; missing  |
+| WDU20230002281 | rendered round-trip failed: AST=12 rendered=0 missing_rendered=12 FAIL; missing  |
+| WDU20230002303 | rendered round-trip failed: AST=48 rendered=0 missing_rendered=48 FAIL; missing  |
+| WDU20230002322 | rendered round-trip failed: AST=8 rendered=0 missing_rendered=8 FAIL; missing re |
+| WDU20230002368 | rendered round-trip failed: AST=3 rendered=0 missing_rendered=3 FAIL; missing re |
 | WDU20230002409 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20230002467 | unclosed omitted-provisions quotation for art. unknown |
+| WDU20230002425 | rendered round-trip failed: AST=16 rendered=0 missing_rendered=16 FAIL; missing  |
+| WDU20230002426 | rendered round-trip failed: AST=3 rendered=0 missing_rendered=3 FAIL; missing re |
+| WDU20230002435 | rendered round-trip failed: AST=5 rendered=0 missing_rendered=5 FAIL; missing re |
+| WDU20230002462 | rendered round-trip failed: AST=5 rendered=0 missing_rendered=5 FAIL; missing re |
 | WDU20230002501 | CID font encoding failure — unreadable glyphs (1 occurrence(s)) |
+| WDU20230002515 | rendered round-trip failed: AST=17 rendered=0 missing_rendered=17 FAIL; missing  |
+| WDU20230002531 | rendered round-trip failed: AST=17 rendered=0 missing_rendered=17 FAIL; missing  |
 | WDU20230002533 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20230002607 | rendered round-trip failed: AST=6 rendered=0 missing_rendered=6 FAIL; missing re |
 | WDU20230002621 | excessive repetition — '2. NUMER 3. OPIS AKWENU POŁOŻENIA' appears 66 times (lik |
 | WDU20230002672 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20230002737 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20230002731 | rendered round-trip failed: AST=4 rendered=0 missing_rendered=4 FAIL; missing re |
 | WDU20230002758 | CID font encoding failure — unreadable glyphs (1 occurrence(s)) |
 | WDU20230002773 | CID font encoding failure — unreadable glyphs (1 occurrence(s)) |
 | WDU20230002817 | CID font encoding failure — unreadable glyphs (2 occurrence(s)) |
-| WDU20240000014 | omitted-provisions quotation ran into the next item ('2) $21$ 3 rozporządzenia M |
-| WDU20240000062 | character-spaced text — 804 line(s) with >30% single-letter words — likely OCR w |
-| WDU20240000118 | CID font encoding failure — unreadable glyphs (3 occurrence(s)) |
-| WDU20240000136 | character-spaced text — 4 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20240000023 | rendered round-trip failed: AST=17 rendered=0 missing_rendered=17 FAIL; missing  |
+| WDU20240000062 | character-spaced text — 32 line(s) with >30% single-letter words — likely OCR wi |
+| WDU20240000102 | rendered round-trip failed: AST=5 rendered=0 missing_rendered=5 FAIL; missing re |
+| WDU20240000118 | CID font encoding failure — unreadable glyphs (3 occurrence(s)); rendered round- |
+| WDU20240000134 | rendered round-trip failed: AST=28 rendered=0 missing_rendered=28 FAIL; missing  |
+| WDU20240000136 | character-spaced text — 3 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20240000147 | rendered round-trip failed: AST=12 rendered=0 missing_rendered=12 FAIL; missing  |
 | WDU20240000153 | processing failed without diagnostic (stage=error; stale rendered output ignored |
-| WDU20240000158 | rendered round-trip failed: AST=7 rendered=7 empty_articles=1 FAIL |
-| WDU20240000194 | unclosed omitted-provisions quotation for art. unknown |
 | WDU20240000202 | CID font encoding failure — unreadable glyphs (3 occurrence(s)) |
-| WDU20240000219 | omitted-provisions quotation ran into the next item ('2) $21$3 rozporządzenia Mi |
-| WDU20240000314 | omitted-provisions quotation swallowed a structural boundary ('§ 2. Rozporządzen |
-| WDU20240000335 | character-spaced text — 3 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20240000221 | rendered round-trip failed: AST=4 rendered=0 missing_rendered=4 FAIL; missing re |
+| WDU20240000253 | rendered round-trip failed: AST=13 rendered=0 missing_rendered=13 FAIL; missing  |
+| WDU20240000257 | rendered round-trip failed: AST=16 rendered=0 missing_rendered=16 FAIL; missing  |
+| WDU20240000332 | rendered round-trip failed: AST=21 rendered=0 missing_rendered=21 FAIL; missing  |
+| WDU20240000336 | rendered round-trip failed: AST=18 rendered=0 missing_rendered=18 FAIL; missing  |
 | WDU20240000351 | CID font encoding failure — unreadable glyphs (3 occurrence(s)) |
-| WDU20240000380 | rendered round-trip failed: AST=17 rendered=17 dup_rendered=1 FAIL |
-| WDU20240000414 | unclosed amendment quotation for unknown articles |
-| WDU20240000443 | omitted-provisions quotation ran into the next item ('2) $21$3 rozporządzenia Mi |
-| WDU20240000452 | unclosed omitted-provisions quotation for art. unknown |
-| WDU20240000453 | CID font encoding failure — unreadable glyphs (2 occurrence(s)); missing paragra |
-| WDU20240000458 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20240000495 | omitted-provisions quotation ran into the next item ('2) $ 2rozporządzenia Minis |
-| WDU20240000515 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20240000569 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20240000601 | unclosed omitted-provisions quotation for art. unknown |
+| WDU20240000453 | CID font encoding failure — unreadable glyphs (2 occurrence(s)) |
+| WDU20240000458 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20240000500 | rendered round-trip failed: AST=4 rendered=0 missing_rendered=4 FAIL; missing re |
+| WDU20240000515 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20240000535 | rendered round-trip failed: AST=23 rendered=0 missing_rendered=23 FAIL; missing  |
+| WDU20240000610 | rendered round-trip failed: AST=16 rendered=0 missing_rendered=16 FAIL; missing  |
 | WDU20240000634 | processing failed without diagnostic (stage=error; stale rendered output ignored |
 | WDU20240000656 | processing failed without diagnostic (stage=error; stale rendered output ignored |
 | WDU20240000674 | CID font encoding failure — unreadable glyphs (2 occurrence(s)) |
+| WDU20240000752 | rendered round-trip failed: AST=11 rendered=0 missing_rendered=11 FAIL; missing  |
 | WDU20240000798 | CID font encoding failure — unreadable glyphs (1 occurrence(s)); excessive repet |
 | WDU20240000823 | CID font encoding failure — unreadable glyphs (4 occurrence(s)) |
-| WDU20240000845 | unclosed omitted-provisions quotation for art. unknown |
 | WDU20240000871 | CID font encoding failure — unreadable glyphs (2 occurrence(s)) |
-| WDU20240000903 | CID font encoding failure — unreadable glyphs (1 occurrence(s)); missing paragra |
+| WDU20240000875 | rendered round-trip failed: AST=38 rendered=0 missing_rendered=38 FAIL; missing  |
+| WDU20240000898 | rendered round-trip failed: AST=6 rendered=0 missing_rendered=6 FAIL; missing re |
+| WDU20240000903 | CID font encoding failure — unreadable glyphs (1 occurrence(s)) |
+| WDU20240000908 | source article inventory failed: eli-html=0 AST=14 dup_ast=1 FAIL; duplicate in  |
 | WDU20240000955 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20240000992 | CID font encoding failure — unreadable glyphs (2 occurrence(s)); character-space |
 | WDU20240000996 | CID font encoding failure — unreadable glyphs (4 occurrence(s)) |
 | WDU20240000997 | CID font encoding failure — unreadable glyphs (1 occurrence(s)) |
-| WDU20240001014 | excessive repetition — '2. NUMER 3. OPIS AKWENU POŁOŻENIA' appears 24 times (lik |
-| WDU20240001016 | unclosed omitted-provisions quotation for art. unknown |
+| WDU20240001014 | excessive repetition — 'o obszarach morskich Rzeczypospolitej Polskiej i a…' app |
 | WDU20240001019 | CID font encoding failure — unreadable glyphs (2 occurrence(s)) |
-| WDU20240001057 | unclosed omitted-provisions quotation for art. unknown |
-| WDU20240001073 | omitted-provisions quotation ran into the next item ('3) $ Zrozporządzenia Minis |
+| WDU20240001076 | rendered round-trip failed: AST=23 rendered=0 missing_rendered=23 FAIL; missing  |
 | WDU20240001082 | CID font encoding failure — unreadable glyphs (4 occurrence(s)); character-space |
+| WDU20240001085 | rendered round-trip failed: AST=2 rendered=0 missing_rendered=2 FAIL; missing re |
 | WDU20240001139 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20240001184 | CID font encoding failure — unreadable glyphs (1 occurrence(s)) |
 | WDU20240001249 | CID font encoding failure — unreadable glyphs (1 occurrence(s)) |
-| WDU20240001256 | unclosed omitted-provisions quotation for art. unknown |
-| WDU20240001337 | excessive repetition — '2. NUMER 3. OPIS AKWENU POŁOŻENIA' appears 22 times (lik |
+| WDU20240001337 | excessive repetition — 'o obszarach morskich Rzeczypospolitej Polskiej i a…' app |
 | WDU20240001367 | CID font encoding failure — unreadable glyphs (3 occurrence(s)) |
+| WDU20240001403 | rendered round-trip failed: AST=20 rendered=0 missing_rendered=20 FAIL; missing  |
 | WDU20240001404 | excessive repetition — '..................................................…' app |
-| WDU20240001513 | rendered round-trip failed: AST=34 rendered=34 dup_rendered=4 low_sim=1 word_los |
+| WDU20240001419 | rendered round-trip failed: AST=2 rendered=0 missing_rendered=2 FAIL; missing re |
 | WDU20240001514 | CID font encoding failure — unreadable glyphs (2 occurrence(s)) |
-| WDU20240001533 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20240001541 | rendered round-trip failed: AST=27 rendered=27 dup_rendered=1 low_sim=1 FAIL; lo |
+| WDU20240001533 | excessive repetition — '..................................................…' app |
+| WDU20240001541 | source article inventory failed: eli-html=0 AST=27 dup_ast=1 FAIL; duplicate in  |
 | WDU20240001542 | excessive repetition — '..................................................…' app |
+| WDU20240001569 | rendered round-trip failed: AST=5 rendered=0 missing_rendered=5 FAIL; missing re |
+| WDU20240001605 | rendered round-trip failed: AST=55 rendered=0 missing_rendered=55 FAIL; missing  |
+| WDU20240001637 | rendered round-trip failed: AST=33 rendered=0 missing_rendered=33 FAIL; missing  |
 | WDU20240001641 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20240001696 | rendered round-trip failed: AST=53 rendered=53 dup_rendered=1 low_sim=1 word_los |
-| WDU20240001736 | omitted-provisions quotation exceeded the segment budget — runaway block, closin |
 | WDU20240001746 | excessive repetition — 'Objaśnienia i informacje dodatkowe dotyczące m.in.…' app |
-| WDU20240001749 | unclosed omitted-provisions quotation for art. unknown |
-| WDU20240001751 | omitted-provisions quotation ran into the next item ('2) $2—4 rozporządzenia Min |
-| WDU20240001754 | PDF header artifact — '©Kancelaria Sejmu' leaked into body (2 occurrence(s)); ex |
+| WDU20240001754 | rendered round-trip failed: AST=2 rendered=2 low_sim=1 FAIL; low similarity: 2 |
 | WDU20240001785 | excessive repetition — '..................................................…' app |
 | WDU20240001898 | CID font encoding failure — unreadable glyphs (2 occurrence(s)) |
 | WDU20240001954 | CID font encoding failure — unreadable glyphs (2 occurrence(s)) |
-| WDU20250000026 | missing paragraph structure — consolidated rozporządzenie renders no § markers;  |
+| WDU20250000016 | rendered round-trip failed: AST=40 rendered=0 missing_rendered=40 FAIL; missing  |
 | WDU20250000079 | CID font encoding failure — unreadable glyphs (4 occurrence(s)) |
 | WDU20250000087 | CID font encoding failure — unreadable glyphs (1 occurrence(s)) |
 | WDU20250000088 | excessive repetition — '..................................................…' app |
-| WDU20250000100 | omitted-provisions quotation exceeded the segment budget — runaway block, closin |
-| WDU20250000108 | unclosed omitted-provisions quotation for art. unknown |
-| WDU20250000109 | missing paragraph structure — consolidated rozporządzenie renders no § markers;  |
+| WDU20250000100 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20250000127 | CID font encoding failure — unreadable glyphs (1 occurrence(s)) |
 | WDU20250000145 | CID font encoding failure — unreadable glyphs (1 occurrence(s)); excessive repet |
+| WDU20250000150 | rendered round-trip failed: AST=19 rendered=0 missing_rendered=19 FAIL; missing  |
 | WDU20250000156 | CID font encoding failure — unreadable glyphs (1 occurrence(s)) |
-| WDU20250000161 | character-spaced text — 3 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20250000163 | rendered round-trip failed: AST=266 rendered=266 low_sim=1 FAIL; low similarity: |
 | WDU20250000201 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20250000217 | excessive repetition — '1) nieznajomy, znajomy;' appears 40 times (likely PDF he |
-| WDU20250000227 | unclosed omitted-provisions quotation for art. unknown |
-| WDU20250000233 | missing paragraph structure — consolidated rozporządzenie renders no § markers;  |
-| WDU20250000291 | unclosed omitted-provisions quotation for art. unknown |
+| WDU20250000277 | rendered round-trip failed: AST=481 rendered=480 missing_rendered=1 low_sim=1 FA |
 | WDU20250000306 | CID font encoding failure — unreadable glyphs (3 occurrence(s)) |
-| WDU20250000317 | missing paragraph structure — consolidated rozporządzenie renders no § markers;  |
-| WDU20250000328 | character-spaced text — 3 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20250000336 | omitted-provisions quotation swallowed a structural boundary ('A 2. Rozporządzen |
+| WDU20250000328 | character-spaced text — 5 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20250000391 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20250000454 | missing paragraph structure — consolidated rozporządzenie renders no § markers;  |
-| WDU20250000459 | missing paragraph structure — consolidated rozporządzenie renders no § markers;  |
+| WDU20250000400 | rendered round-trip failed: AST=9 rendered=0 missing_rendered=9 FAIL; missing re |
+| WDU20250000415 | rendered round-trip failed: AST=5 rendered=0 missing_rendered=5 FAIL; missing re |
 | WDU20250000486 | excessive repetition — '..................................................…' app |
-| WDU20250000581 | processing failed without diagnostic (stage=error; stale rendered output ignored |
+| WDU20250000506 | rendered round-trip failed: AST=3 rendered=0 missing_rendered=3 FAIL; missing re |
 | WDU20250000586 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20250000614 | rendered round-trip failed: AST=603 rendered=603 missing_rendered=589 extra_rend |
 | WDU20250000615 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
+| WDU20250000616 | rendered round-trip failed: AST=41 rendered=0 missing_rendered=41 FAIL; missing  |
+| WDU20250000617 | rendered round-trip failed: AST=16 rendered=0 missing_rendered=16 FAIL; missing  |
 | WDU20250000625 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20250000675 | excessive repetition — '2. NUMER 3. OPIS AKWENU POŁOŻENIA' appears 36 times (lik |
 | WDU20250000693 | character-spaced text — 3 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20250000698 | character-spaced text — 5 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20250000741 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20250000750 | processing failed without diagnostic (stage=error; stale rendered output ignored |
 | WDU20250000760 | excessive repetition — '..................................................…' app |
-| WDU20250000798 | rendered round-trip failed: AST=110 rendered=110 dup_rendered=1 FAIL |
-| WDU20250000940 | missing paragraph structure — consolidated rozporządzenie renders no § markers;  |
+| WDU20250000775 | rendered round-trip failed: AST=377 rendered=377 low_sim=1 FAIL; low similarity: |
+| WDU20250000786 | rendered round-trip failed: AST=38 rendered=0 missing_rendered=38 FAIL; missing  |
+| WDU20250000798 | rendered round-trip failed: AST=164 rendered=164 empty_articles=4 FAIL |
+| WDU20250000870 | rendered round-trip failed: AST=106 rendered=106 low_sim=1 FAIL; low similarity: |
+| WDU20250000925 | rendered round-trip failed: AST=5 rendered=0 missing_rendered=5 FAIL; missing re |
 | WDU20250000942 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20250000947 | missing paragraph structure — consolidated rozporządzenie renders no § markers;  |
 | WDU20250001007 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20250001045 | PostScript CE garbled diacritics — unrepaired encoding (2 occurrence(s): 'àn', ' |
+| WDU20250001071 | rendered round-trip failed: AST=1296 rendered=1296 missing_rendered=170 extra_re |
 | WDU20250001113 | excessive repetition — '..................................................…' app |
 | WDU20250001221 | excessive repetition — '..................................................…' app |
-| WDU20250001276 | missing paragraph structure — consolidated rozporządzenie renders no § markers;  |
-| WDU20250001477 | rendered round-trip failed: AST=9 rendered=9 low_sim=1 FAIL; low similarity: 9 |
-| WDU20250001529 | rendered round-trip failed: AST=100 rendered=100 dup_rendered=2 FAIL |
+| WDU20250001529 | rendered round-trip failed: AST=101 rendered=101 dup_rendered=2 FAIL |
+| WDU20250001586 | rendered round-trip failed: AST=8 rendered=0 missing_rendered=8 FAIL; missing re |
 | WDU20250001633 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20250001688 | rendered round-trip failed: AST=73 rendered=73 dup_rendered=1 FAIL |
-| WDU20250001753 | omitted-provisions quotation ran into the next item ('4) art. 28 ustawy z dnia 2 |
+| WDU20250001688 | rendered round-trip failed: AST=75 rendered=75 dup_rendered=1 FAIL |
 | WDU20250001757 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20260000062 | excessive repetition — '1 3 4 5 6 7 8 9 10 11 12 13 14 15 Część budżetowa …' app |
+| WDU20260000062 | rendered round-trip failed: AST=39 rendered=39 low_sim=1 FAIL; low similarity: 3 |
 | WDU20260000095 | rendered round-trip failed: AST=89 rendered=89 dup_rendered=1 low_sim=1 word_los |
 | WDU20260000114 | character-spaced text — 2 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20260000142 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20260000143 | rendered round-trip failed: AST=350 rendered=350 dup_rendered=6 low_sim=5 word_l |
-| WDU20260000156 | rendered round-trip failed: AST=183 rendered=183 dup_rendered=1 FAIL |
 | WDU20260000221 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20260000222 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
 | WDU20260000233 | character-spaced text — 1 line(s) with >30% single-letter words — likely OCR wit |
-| WDU20260000289 | missing paragraph structure — consolidated rozporządzenie renders no § markers;  |
 | WDU20260000377 | rendered round-trip failed: AST=30 rendered=30 dup_rendered=1 low_sim=1 word_los |
 | WDU20260000378 | excessive repetition — 'Wymagania do wyboru. Uczeń:' appears 47 times (likely PD |
-| WDU20260000381 | missing paragraph structure — consolidated rozporządzenie renders no § markers;  |
-| WDU20260000428 | excessive repetition — '.……………………………………………………..' appears 28 times (likely PDF he |
-| WDU20260000449 | missing paragraph structure — consolidated rozporządzenie renders no § markers;  |
+| WDU20260000428 | excessive repetition — '.……………………………………………………..' appears 30 times (likely PDF he |
 | WDU20260000489 | excessive repetition — '..................................................…' app |
-| WDU20260000515 | omitted-provisions quotation swallowed a structural boundary ('USTAWA z dnia 26  |
-| WDU20260000532 | omitted-provisions quotation swallowed a structural boundary ('USTAWA z dnia 15  |
-| WDU20260000538 | rendered round-trip failed: AST=147 rendered=147 dup_rendered=1 FAIL |
-| WDU20260000590 | rendered round-trip failed: AST=183 rendered=183 dup_rendered=6 low_sim=4 word_l |
-| WDU20260000614 | rendered round-trip failed: AST=208 rendered=208 dup_rendered=1 low_sim=1 word_l |
-| WDU20260000673 | rendered round-trip failed: AST=11 rendered=11 missing_child_markers=1 FAIL; mis |
-| WDU20260000675 | missing paragraph structure — consolidated rozporządzenie renders no § markers;  |
-| WDU20260000712 | missing paragraph structure — consolidated rozporządzenie renders no § markers;  |
+| WDU20260000590 | rendered round-trip failed: AST=186 rendered=186 dup_rendered=6 low_sim=4 word_l |
 | WDU20260000783 | rendered round-trip failed: AST=193 rendered=193 dup_rendered=1 low_sim=1 word_l |
-| WDU20260000793 | rendered round-trip failed: AST=637 rendered=637 dup_rendered=1 FAIL |
 | WDU20260000815 | excessive repetition — '3. W przypadku przekroczenia lub zagrożenia przekr…' app |
-| WDU20260000851 | rendered round-trip failed: AST=107 rendered=107 dup_rendered=1 low_sim=1 FAIL;  |
-| WDU20260000854 | rendered round-trip failed: AST=100 rendered=100 dup_rendered=1 FAIL |
+| WDU20260000851 | rendered round-trip failed: AST=113 rendered=113 dup_rendered=1 low_sim=1 FAIL;  |
 | WDU20260000872 | excessive repetition — '..................................................…' app |
-| WDU20260000880 | rendered round-trip failed: AST=87 rendered=87 dup_rendered=3 low_sim=2 word_los |
-| WDU20260000881 | rendered round-trip failed: AST=297 rendered=297 dup_rendered=2 low_sim=2 word_l |
-| WDU20260000898 | missing paragraph structure — consolidated rozporządzenie renders no § markers;  |
+| WDU20260000881 | rendered round-trip failed: AST=299 rendered=299 dup_rendered=2 low_sim=2 word_l |
+| WDU20260000913 | rendered round-trip failed: AST=603 rendered=603 missing_rendered=589 extra_rend |
+| WDU20260000915 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000916 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000917 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000918 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000922 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000923 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000924 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000926 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000927 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000928 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000929 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000930 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000931 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000932 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000933 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000934 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000938 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000939 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000940 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000941 | rendered round-trip failed: AST=37 rendered=37 dup_rendered=2 FAIL |
+| WDU20260000943 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000944 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000946 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000947 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000948 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000949 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000950 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000951 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000953 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000954 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000955 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000956 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000957 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000958 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000959 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000960 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000961 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000962 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000963 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000964 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000966 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000968 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000976 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000977 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000978 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000979 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000981 | rendered round-trip failed: AST=59 rendered=59 dup_rendered=1 low_sim=1 FAIL; lo |
+| WDU20260000983 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000987 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000990 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000991 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000992 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000994 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000995 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000997 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000998 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260000999 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001000 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001001 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001002 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001007 | rendered round-trip failed: AST=14 rendered=14 dup_rendered=2 low_sim=2 word_los |
+| WDU20260001008 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001009 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001010 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001011 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001012 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001014 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001015 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001017 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001019 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001021 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001022 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001025 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001026 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001027 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001028 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001029 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001030 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001031 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001032 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001035 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001037 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001038 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001039 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001041 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001042 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001043 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001044 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001045 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001047 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001048 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001050 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001051 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001054 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001055 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001057 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001058 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001059 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001060 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001062 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001064 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001067 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001068 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001069 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001071 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001072 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001075 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001076 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001078 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001080 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001081 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001082 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001083 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001084 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001085 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001086 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001087 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001088 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001089 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001090 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001091 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001093 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001094 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001095 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001096 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001101 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001103 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001104 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001105 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001107 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001108 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001109 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001110 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001111 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001112 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001113 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001114 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001115 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001116 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001117 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001118 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001120 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001121 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001122 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001124 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001125 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001126 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001127 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001128 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001130 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001131 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001132 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001133 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001134 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001135 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001137 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001138 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001139 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001140 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001141 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001142 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001143 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001144 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001145 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001146 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001148 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001149 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001150 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001151 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001152 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001153 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001158 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001160 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001162 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001164 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001165 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001168 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001169 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001170 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001171 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001172 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001173 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001174 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001175 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001176 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001178 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001179 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001180 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001181 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001182 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001183 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001184 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001185 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001186 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001187 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001188 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001189 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001191 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001192 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001193 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001197 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001198 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001200 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001201 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001202 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001203 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001204 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001205 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001207 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001209 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001211 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001212 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001214 | rendered round-trip failed: AST=65 rendered=65 dup_rendered=6 low_sim=7 word_los |
+| WDU20260001216 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001218 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001219 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001220 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001221 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001222 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001223 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001224 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001225 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001227 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001228 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001229 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001230 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001232 | rendered round-trip failed: AST=52 rendered=52 dup_rendered=1 low_sim=1 word_los |
+| WDU20260001233 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001235 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001236 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001237 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001238 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001239 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001241 | rendered round-trip failed: AST=133 rendered=133 dup_rendered=1 low_sim=1 FAIL;  |
+| WDU20260001245 | rendered round-trip failed: AST=492 rendered=492 empty_articles=1 dup_rendered=3 |
+| WDU20260001246 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001247 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001248 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001249 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001250 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001251 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001254 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001256 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001257 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001259 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001261 | rendered round-trip failed: AST=599 rendered=599 dup_rendered=1 low_sim=1 word_l |
+| WDU20260001262 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001264 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001265 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001266 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001267 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001268 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001269 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001271 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001272 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001275 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001276 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001278 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001280 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001283 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001284 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001285 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001286 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001288 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001289 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001291 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001292 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001294 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001295 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001297 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001298 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001300 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001301 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001309 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001310 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001312 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001314 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001316 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001317 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001318 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001320 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001321 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001322 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001323 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001325 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001327 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001329 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001330 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001331 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001332 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001333 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001339 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001340 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001341 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001344 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001346 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001350 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001351 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001352 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001355 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001356 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001357 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001361 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001362 | rendered round-trip failed: AST=517 rendered=517 dup_rendered=2 low_sim=2 word_l |
+| WDU20260001364 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001365 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001367 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001368 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001370 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001373 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001374 | rendered round-trip failed: AST=47 rendered=47 dup_rendered=1 FAIL |
+| WDU20260001375 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001376 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001381 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001383 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001384 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001387 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001388 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001390 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001391 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001392 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001393 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001394 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001397 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001402 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001403 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001405 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001406 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001407 | rendered round-trip failed: AST=512 rendered=512 dup_rendered=1 low_sim=1 word_l |
+| WDU20260001408 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001409 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001410 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001411 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001412 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001413 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001414 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001416 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001417 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001418 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001419 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001420 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001424 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001425 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001427 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001428 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001430 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001431 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001434 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001437 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001438 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001443 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001444 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001445 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001447 | rendered round-trip failed: AST=412 rendered=412 dup_rendered=5 low_sim=5 missin |
+| WDU20260001448 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001449 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001450 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001451 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001452 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001454 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001455 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001456 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001457 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001459 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001461 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001462 | rendered round-trip failed: AST=154 rendered=154 dup_rendered=1 low_sim=1 FAIL;  |
+| WDU20260001463 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001464 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001465 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001468 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001470 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001472 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001475 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001480 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001481 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001482 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001483 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001486 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001489 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001490 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001491 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001493 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001494 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001495 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001496 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001497 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001498 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001499 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001500 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001502 | rendered round-trip failed: AST=64 rendered=64 dup_rendered=1 low_sim=1 FAIL; lo |
+| WDU20260001506 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001507 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001508 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001510 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001512 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001513 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001515 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001516 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001520 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001521 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001523 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001526 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001528 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001529 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001530 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001531 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001532 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001534 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001535 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001536 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001538 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001544 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001546 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001547 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001549 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001551 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001553 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001554 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001555 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001558 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001559 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001567 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001568 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001569 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001570 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001571 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001572 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001573 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001576 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001578 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001579 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001580 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001582 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001583 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001587 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001588 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001589 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001593 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001594 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001595 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001596 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001597 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001598 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001599 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001601 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001602 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001604 | rendered round-trip failed: AST=24 rendered=24 dup_rendered=1 low_sim=1 FAIL; lo |
+| WDU20260001606 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001612 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001613 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001614 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001615 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001616 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001619 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001620 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001622 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001623 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001624 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001625 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001626 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001627 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001628 | rendered round-trip failed: AST=125 rendered=125 dup_rendered=1 low_sim=1 FAIL;  |
+| WDU20260001629 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001630 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001631 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001633 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001634 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001636 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001637 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001638 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001639 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001640 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001641 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001642 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001643 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001644 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001645 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001647 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001648 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001649 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001651 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001652 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001653 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001654 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001655 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001658 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001659 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001660 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001661 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001662 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001663 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001664 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001665 | rendered round-trip failed: AST=644 rendered=644 dup_rendered=3 low_sim=2 word_l |
+| WDU20260001666 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001667 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001670 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001671 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001672 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001673 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001674 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001675 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001676 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001677 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001678 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001679 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001681 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001682 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001683 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001684 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001685 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001687 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001689 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001690 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001691 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001692 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001693 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001694 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001695 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001697 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001699 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001700 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001701 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001702 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001704 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001705 | rendered round-trip failed: AST=23 rendered=23 dup_rendered=1 low_sim=1 FAIL; lo |
+| WDU20260001706 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001707 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001708 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001710 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001714 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001716 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001717 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001719 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001721 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001722 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001723 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001725 | scan only or no digital PDF; types=['I', 'O'] |
+| WDU20260001726 | scan only or no digital PDF; types=['I', 'O'] |

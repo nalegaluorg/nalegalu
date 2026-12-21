@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2022-07-07 |
 | Data wydania | 2022-07-14 |
-| Ostatnia zmiana | 2026-01-09 |
+| Ostatnia zmiana | 2026-08-21 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20220001488) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2022/1488/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -349,7 +349,7 @@ source: pdf
 
 #### Rozdział 5 Opłaty na pokrycie kosztów nadzoru
 
-**Art. 31.** Udzielenie zezwolenia, o którym mowa w art. 12 ust. 1 rozporządzenia 2020/1503, oraz rozszerzenie zakresu tego zezwolenia podlega opłacie w wysokości nie większej niż równowartość w złotych 4500 euro.
+**Art. 31.** Wniosek o udzielenie zezwolenia, o którym mowa w art. 12 ust. 1 rozporządzenia 2020/1503, oraz wniosek o rozszerzenie zakresu tego zezwolenia podlegają opłacie w wysokości niewiększej niż równowartość w złotych 4500 euro. Do wniosków dołącza się dokument potwierdzający wniesienie opłaty.
 
 **Art. 32.**
 

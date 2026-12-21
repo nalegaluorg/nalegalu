@@ -93,7 +93,10 @@ saos_id|date|court|case_number|type|score|saos_url
 10703|2012-09-07|SO|I ACa 562/12|Wyrok|56|https://www.saos.org.pl/judgments/10703
 417050|2011-01-26|SO|I ACa 850/10|Wyrok|56|https://www.saos.org.pl/judgments/417050
 527902|2025-05-20|SO|II AKzw 365/25|Postanowienie|47|https://www.saos.org.pl/judgments/527902
+555489|2024-09-10|SO|II AKzw 1592/24|Postanowienie|47|https://www.saos.org.pl/judgments/555489
 501401|2024-08-01|SO|II AKzw 651/24|Postanowienie|47|https://www.saos.org.pl/judgments/501401
+555491|2024-05-28|SO|II AKzw 751/24|Postanowienie|47|https://www.saos.org.pl/judgments/555491
+555490|2024-04-23|SO|II AKzw 493/24|Postanowienie|47|https://www.saos.org.pl/judgments/555490
 501412|2024-02-27|SO|II AKzw 86/24|Postanowienie|47|https://www.saos.org.pl/judgments/501412
 501372|2023-11-30|SO|II AKzw 1279/23|Postanowienie|47|https://www.saos.org.pl/judgments/501372
 501371|2023-11-30|SO|II AKzw 1274/23|Postanowienie|47|https://www.saos.org.pl/judgments/501371
@@ -182,10 +185,12 @@ saos_id|date|court|case_number|type|score|saos_url
 129824|2011-05-17|SO|II AKzw 366/11|Postanowienie|47|https://www.saos.org.pl/judgments/129824
 417078|2007-08-03|SO|I S 7/07|Postanowienie|47|https://www.saos.org.pl/judgments/417078
 301885|2017-04-06|KIO|KIO 560/17|Wyrok|44|https://www.saos.org.pl/judgments/301885
+552412|2026-09-03|SO|II AKa 239/23|Uzasadnienie|42|https://www.saos.org.pl/judgments/552412
 531200|2025-07-14|SO|II AKa 256/24|Uzasadnienie|42|https://www.saos.org.pl/judgments/531200
 501393|2024-04-15|SO|II AKzw 302/24|Uzasadnienie|42|https://www.saos.org.pl/judgments/501393
 420958|2020-07-27|SO|II AKa 244/19|Uzasadnienie|42|https://www.saos.org.pl/judgments/420958
 440851|2019-01-30|SO|II AKzw 2204/18|Uzasadnienie|42|https://www.saos.org.pl/judgments/440851
+548488|2026-05-28|SO|VII Pa 216/25|Wyrok|40|https://www.saos.org.pl/judgments/548488
 525395|2025-04-12|SO|VII Pa 79/23|Wyrok|40|https://www.saos.org.pl/judgments/525395
 507872|2024-06-04|SO|IV Ka 146/24|Wyrok|40|https://www.saos.org.pl/judgments/507872
 511810|2023-11-08|SO|VII Pa 107/22|Wyrok|40|https://www.saos.org.pl/judgments/511810
@@ -225,3 +230,4 @@ saos_id|date|court|case_number|type|score|saos_url
 175235|2015-05-28|SO|II C 378/14|Uzasadnienie|27|https://www.saos.org.pl/judgments/175235
 62961|2014-09-24|SO|III Ca 375/14|Uzasadnienie|27|https://www.saos.org.pl/judgments/62961
 50342|2014-05-28|SO|III Ca 1514/13|Uzasadnienie|27|https://www.saos.org.pl/judgments/50342
+556596|2013-12-23|SO|III K 97/12|Uzasadnienie|27|https://www.saos.org.pl/judgments/556596

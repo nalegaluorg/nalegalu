@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2004-04-20 |
 | Data wydania | 2004-05-24 |
-| Ostatnia zmiana | 2026-02-05 |
+| Ostatnia zmiana | 2026-11-03 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20041161205) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2004/1205/text.pdf) |
 
 Art. 41−45. (pominięte)

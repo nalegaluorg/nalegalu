@@ -2,10 +2,10 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym*
 
-Łącznie: **131** orzeczeń
-(pominięto 163 orzeczeń sądów rejonowych)
+Łącznie: **133** orzeczeń
+(pominięto 168 orzeczeń sądów rejonowych)
 
-## art. 3 (77)
+## art. 3 (78)
 
 - 2015-09-10 | SN | [II CSK 497/14](https://www.saos.org.pl/judgments/243259) | Wyrok ★
 - 2015-02-25 | SN | [IV CSK 343/14](https://www.saos.org.pl/judgments/168422) | Wyrok ★
@@ -69,6 +69,7 @@ Orzeczenia powołujące: *Ustawa z dnia 8 września 2006 r. o Państwowym Ratown
 - 2012-08-14 | SO | [VI ACa 369/12](https://www.saos.org.pl/judgments/3058) | Wyrok
 - 2012-01-19 | SO | [I ACa 1337/11](https://www.saos.org.pl/judgments/2026) | Wyrok
 - 2024-06-28 | SO | [IV U 883/23](https://www.saos.org.pl/judgments/509165) | Wyrok
+- 2022-11-23 | SO | [I C 1892/18](https://www.saos.org.pl/judgments/547954) | Wyrok
 - 2017-05-19 | SO | [XII C 13/13](https://www.saos.org.pl/judgments/287040) | Wyrok
 - 2017-04-05 | SO | [XII C 359/15](https://www.saos.org.pl/judgments/281374) | Wyrok
 - 2017-03-10 | SO | [XII C 730/15](https://www.saos.org.pl/judgments/277027) | Wyrok
@@ -149,13 +150,14 @@ Orzeczenia powołujące: *Ustawa z dnia 8 września 2006 r. o Państwowym Ratown
 
 - 2014-08-21 | SO | [VIII U 2610/13](https://www.saos.org.pl/judgments/60645) | Wyrok
 
-## art. 32 (15)
+## art. 32 (16)
 
 - 2011-01-12 | SN | [II PK 183/10](https://www.saos.org.pl/judgments/93881) | Wyrok ★
 - 2025-01-21 | SO | [I ACa 2251/23](https://www.saos.org.pl/judgments/545915) | Wyrok
 - 2013-05-21 | KIO | [KIO 1058/13](https://www.saos.org.pl/judgments/122638) | Wyrok
 - 2010-11-18 | KIO | [KIO 2408/10](https://www.saos.org.pl/judgments/117088) | Wyrok
 - 2024-02-06 | SO | [IV Pa 14/23](https://www.saos.org.pl/judgments/508803) | Wyrok
+- 2026-12-08 | SO | [VIII Pa 93/26](https://www.saos.org.pl/judgments/557216) | Uzasadnienie
 - 2024-02-13 | SO | [III Ca 1665/22](https://www.saos.org.pl/judgments/530938) | Uzasadnienie
 - 2024-01-22 | SO | [VIII Pa 98/23](https://www.saos.org.pl/judgments/513058) | Uzasadnienie
 - 2024-01-11 | SO | [VIII Pa 91/23](https://www.saos.org.pl/judgments/513049) | Uzasadnienie

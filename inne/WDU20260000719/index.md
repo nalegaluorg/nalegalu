@@ -22,8 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-05-27 |
 | Data wydania | 2026-06-02 |
-| Wejście w życie | 2026-06-05 |
-| Ostatnia zmiana | 2026-06-03 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000719) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/719/text.pdf) |
 
 Uwaga 2 W niektórych przypadkach substancje chemiczne są wymienione za pomocą nazwy oraz numeru CAS. Wykaz ma zastosowanie do substancji chemicznych o takim samym wzorze strukturalnym (w tym hydratów) bez względu na nazwę lub numer CAS. Numery CAS są zamieszczone w celu ułatwienia identyfikacji danej substancji chemicznej lub mieszaniny, bez względu na przyjętą nomenklaturę. Numery CAS nie mogą być jednak używane jako niepowtarzalne identyfikatory, ponieważ niektóre postacie substancji chemicznych wymienionych w niniejszym wykazie, a także ich mieszaniny, są lub mogą być oznaczone odmiennymi numerami CAS.

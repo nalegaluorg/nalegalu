@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Rozporządzenie Ministra Pracy i Polityki Socjalnej z dnia 1 lutego 1999 r. w sprawie szczegółowych zasad wypłacania odsetek za opóźnienie w ustaleniu lub wypłacie świadczeń z ubezpieczeń społecznych.*
 
-Łącznie: **285** orzeczeń
-(pominięto 170 orzeczeń sądów rejonowych)
+Łącznie: **287** orzeczeń
+(pominięto 171 orzeczeń sądów rejonowych)
 
 ## art. 85 (14)
 
@@ -48,7 +48,7 @@ Orzeczenia powołujące: *Rozporządzenie Ministra Pracy i Polityki Socjalnej z 
 
 - 2017-11-20 | SO | [IV U 621/17](https://www.saos.org.pl/judgments/317620) | Wyrok
 
-## § 2 (187)
+## § 2 (189)
 
 - 2011-09-15 | SN | [II UK 22/11](https://www.saos.org.pl/judgments/95739) | Wyrok ★
 - 2010-10-15 | SN | [III UK 20/10](https://www.saos.org.pl/judgments/93134) | Wyrok ★
@@ -193,6 +193,8 @@ Orzeczenia powołujące: *Rozporządzenie Ministra Pracy i Polityki Socjalnej z 
 - 2015-07-09 | SO | [VII U 4888/14](https://www.saos.org.pl/judgments/188369) | Wyrok
 - 2015-02-09 | SO | [VIII U 6033/14](https://www.saos.org.pl/judgments/131897) | Wyrok
 - 2014-11-06 | SO | [VII U 1307/14](https://www.saos.org.pl/judgments/213599) | Wyrok
+- 2026-06-29 | SO | [VIII Ua 15/26](https://www.saos.org.pl/judgments/548673) | Uzasadnienie
+- 2026-04-08 | SO | [VIII U 2239/25](https://www.saos.org.pl/judgments/548879) | Uzasadnienie
 - 2024-08-28 | SO | [VIII U 116/24](https://www.saos.org.pl/judgments/518896) | Uzasadnienie
 - 2024-06-11 | SO | [VIII U 797/24](https://www.saos.org.pl/judgments/515962) | Uzasadnienie
 - 2024-02-23 | SO | [VIII Ua 97/23](https://www.saos.org.pl/judgments/514338) | Uzasadnienie
@@ -238,7 +240,7 @@ Orzeczenia powołujące: *Rozporządzenie Ministra Pracy i Polityki Socjalnej z 
 - 2015-07-02 | SO | [VII Ua 48/15](https://www.saos.org.pl/judgments/170048) | Uzasadnienie
 - 2014-03-06 | SO | [VII Ua 6/14](https://www.saos.org.pl/judgments/37538) | Uzasadnienie
 
-## § 2 ust. 1 (134)
+## § 2 ust. 1 (136)
 
 - 2012-06-21 | SN | [III UK 110/11](https://www.saos.org.pl/judgments/98454) | Wyrok ★
 - 2011-09-15 | SN | [II UK 22/11](https://www.saos.org.pl/judgments/95739) | Wyrok ★
@@ -330,6 +332,8 @@ Orzeczenia powołujące: *Rozporządzenie Ministra Pracy i Polityki Socjalnej z 
 - 2016-06-07 | SO | [IV U 330/16](https://www.saos.org.pl/judgments/236292) | Wyrok
 - 2016-01-21 | SO | [VII U 1160/15](https://www.saos.org.pl/judgments/321735) | Wyrok
 - 2015-07-23 | SO | [IV U 357/15](https://www.saos.org.pl/judgments/283890) | Wyrok
+- 2026-06-29 | SO | [VIII Ua 15/26](https://www.saos.org.pl/judgments/548673) | Uzasadnienie
+- 2026-04-08 | SO | [VIII U 2239/25](https://www.saos.org.pl/judgments/548879) | Uzasadnienie
 - 2024-08-28 | SO | [VIII U 116/24](https://www.saos.org.pl/judgments/518896) | Uzasadnienie
 - 2024-06-11 | SO | [VIII U 797/24](https://www.saos.org.pl/judgments/515962) | Uzasadnienie
 - 2024-02-23 | SO | [VIII Ua 97/23](https://www.saos.org.pl/judgments/514338) | Uzasadnienie
@@ -375,7 +379,7 @@ Orzeczenia powołujące: *Rozporządzenie Ministra Pracy i Polityki Socjalnej z 
 - 2015-07-02 | SO | [VII Ua 48/15](https://www.saos.org.pl/judgments/170048) | Uzasadnienie
 - 2014-03-06 | SO | [VII Ua 6/14](https://www.saos.org.pl/judgments/37538) | Uzasadnienie
 
-## § 2 ust. 2 (77)
+## § 2 ust. 2 (78)
 
 - 2020-09-30 | SO | [III AUa 185/19](https://www.saos.org.pl/judgments/475989) | Wyrok
 - 2020-08-13 | SO | [III AUa 410/19](https://www.saos.org.pl/judgments/422228) | Wyrok
@@ -419,6 +423,7 @@ Orzeczenia powołujące: *Rozporządzenie Ministra Pracy i Polityki Socjalnej z 
 - 2017-03-30 | SO | [VII U 6595/16](https://www.saos.org.pl/judgments/285925) | Wyrok
 - 2015-07-09 | SO | [VII U 4888/14](https://www.saos.org.pl/judgments/188369) | Wyrok
 - 2015-02-09 | SO | [VIII U 6033/14](https://www.saos.org.pl/judgments/131897) | Wyrok
+- 2026-04-08 | SO | [VIII U 2239/25](https://www.saos.org.pl/judgments/548879) | Uzasadnienie
 - 2024-08-28 | SO | [VIII U 116/24](https://www.saos.org.pl/judgments/518896) | Uzasadnienie
 - 2024-06-11 | SO | [VIII U 797/24](https://www.saos.org.pl/judgments/515962) | Uzasadnienie
 - 2024-02-23 | SO | [VIII Ua 97/23](https://www.saos.org.pl/judgments/514338) | Uzasadnienie
@@ -558,7 +563,7 @@ Orzeczenia powołujące: *Rozporządzenie Ministra Pracy i Polityki Socjalnej z 
 - 2019-02-21 | SO | [VIII U 1875/18](https://www.saos.org.pl/judgments/380587) | Zarządzenie
 - 2017-12-11 | SO | [VIII U 1188/17](https://www.saos.org.pl/judgments/324301) | Zarządzenie
 
-## § 2 ust. 6 (17)
+## § 2 ust. 6 (18)
 
 - 2011-09-15 | SN | [II UK 22/11](https://www.saos.org.pl/judgments/95739) | Wyrok ★
 - 2019-04-02 | SO | [III AUa 1086/17](https://www.saos.org.pl/judgments/385959) | Wyrok
@@ -576,6 +581,7 @@ Orzeczenia powołujące: *Rozporządzenie Ministra Pracy i Polityki Socjalnej z 
 - 2016-11-16 | SO | [VII U 1564/16](https://www.saos.org.pl/judgments/260561) | Wyrok
 - 2016-05-25 | SO | [V U 210/16](https://www.saos.org.pl/judgments/236560) | Wyrok
 - 2014-11-06 | SO | [VII U 1307/14](https://www.saos.org.pl/judgments/213599) | Wyrok
+- 2026-06-29 | SO | [VIII Ua 15/26](https://www.saos.org.pl/judgments/548673) | Uzasadnienie
 - 2023-06-27 | SO | [VIII Ua 19/23](https://www.saos.org.pl/judgments/491908) | Uzasadnienie
 
 ## § 3 (1)

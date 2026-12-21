@@ -2,10 +2,10 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 28 lipca 2011 r. o zmianie ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych*
 
-Łącznie: **81** orzeczeń
+Łącznie: **82** orzeczeń
 (pominięto 25 orzeczeń sądów rejonowych)
 
-## art. 1 (23)
+## art. 1 (24)
 
 - 2016-05-05 | SN | [II UK 202/15](https://www.saos.org.pl/judgments/245233) | Wyrok ★
 - 2016-04-05 | SN | [I UK 136/15](https://www.saos.org.pl/judgments/245077) | Wyrok ★
@@ -28,6 +28,7 @@ Orzeczenia powołujące: *Ustawa z dnia 28 lipca 2011 r. o zmianie ustawy o emer
 - 2013-05-21 | SO | [III AUa 868/12](https://www.saos.org.pl/judgments/28230) | Wyrok
 - 2013-03-26 | SO | [III AUa 1546/12](https://www.saos.org.pl/judgments/8965) | Wyrok
 - 2012-11-06 | SO | [III AUa 294/12](https://www.saos.org.pl/judgments/689) | Wyrok
+- 2026-05-07 | SO | [VIII U 3156/25](https://www.saos.org.pl/judgments/550681) | Uzasadnienie
 - 2020-03-11 | SO | [VIII U 3298/19](https://www.saos.org.pl/judgments/410922) | Zarządzenie
 - 2017-03-03 | SO | [VIII U 1406/16](https://www.saos.org.pl/judgments/275024) | Uzasadnienie
 

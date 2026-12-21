@@ -2,10 +2,10 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów powszechnych.*
 
-Łącznie: **2076** orzeczeń
-(pominięto 619 orzeczeń sądów rejonowych)
+Łącznie: **2089** orzeczeń
+(pominięto 662 orzeczeń sądów rejonowych)
 
-## art. 1 (36)
+## art. 1 (37)
 
 - 2015-05-26 | TK | [Kp 2/13](https://www.saos.org.pl/judgments/206695) | Wyrok ★
 - 2013-03-27 | TK | [K 27/12](https://www.saos.org.pl/judgments/111591) | Wyrok ★
@@ -15,6 +15,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2008-11-19 | SN | [III CSK 91/08](https://www.saos.org.pl/judgments/89203) | Postanowienie
 - 2008-07-24 | SN | [IV CZ 52/08](https://www.saos.org.pl/judgments/88537) | Postanowienie
 - 2022-07-29 | SO | [V AGa 237/21](https://www.saos.org.pl/judgments/489976) | Wyrok
+- 2021-12-21 | SO | [I ACa 545/21](https://www.saos.org.pl/judgments/547872) | Wyrok
 - 2021-03-19 | SO | [V ACa 502/19](https://www.saos.org.pl/judgments/448889) | Wyrok
 - 2020-11-19 | SO | [III AUa 88/20](https://www.saos.org.pl/judgments/440489) | Wyrok
 - 2017-09-12 | SO | [I ACa 996/16](https://www.saos.org.pl/judgments/321060) | Wyrok
@@ -55,7 +56,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2016-09-14 | SO | [I ACa 867/15](https://www.saos.org.pl/judgments/481113) | Wyrok
 - 2014-07-04 | SO | [III AUa 2029/13](https://www.saos.org.pl/judgments/57186) | Wyrok
 
-## art. 1 § 2 (33)
+## art. 1 § 2 (34)
 
 - 2013-11-07 | TK | [K 31/12](https://www.saos.org.pl/judgments/111595) | Wyrok ★
 - 2012-03-13 | TK | [P 39/10](https://www.saos.org.pl/judgments/110966) | Wyrok ★
@@ -67,6 +68,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2004-04-21 | SN | [III CO 2/04](https://www.saos.org.pl/judgments/82619) | Postanowienie
 - 2004-03-23 | SN | [WZ 24/04](https://www.saos.org.pl/judgments/82574) | Postanowienie
 - 2022-07-29 | SO | [V AGa 237/21](https://www.saos.org.pl/judgments/489976) | Wyrok
+- 2021-12-21 | SO | [I ACa 545/21](https://www.saos.org.pl/judgments/547872) | Wyrok
 - 2021-03-19 | SO | [V ACa 502/19](https://www.saos.org.pl/judgments/448889) | Wyrok
 - 2020-11-19 | SO | [III AUa 88/20](https://www.saos.org.pl/judgments/440489) | Wyrok
 - 2014-05-28 | SO | [II AKa 63/14](https://www.saos.org.pl/judgments/147879) | Wyrok
@@ -1058,7 +1060,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2014-03-13 | SO | [I ACa 851/13](https://www.saos.org.pl/judgments/45644) | Wyrok
 - 2014-02-21 | SO | [VI ACa 1046/13](https://www.saos.org.pl/judgments/64776) | Wyrok
 
-## art. 40 (43)
+## art. 40 (44)
 
 - 2012-12-12 | TK | [K 1/12](https://www.saos.org.pl/judgments/110895) | Wyrok ★
 - 2012-05-08 | TK | [K 7/10](https://www.saos.org.pl/judgments/110903) | Wyrok ★
@@ -1098,13 +1100,14 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2010-01-27 | SN | [WZ 56/09](https://www.saos.org.pl/judgments/91749) | Postanowienie
 - 2009-11-06 | SN | [I CO 17/09](https://www.saos.org.pl/judgments/91159) | Postanowienie
 - 2009-10-09 | SN | [I CNP 56/09](https://www.saos.org.pl/judgments/90967) | Postanowienie
+- 2024-07-05 | SO | [III AUa 394/24](https://www.saos.org.pl/judgments/550350) | Wyrok
 - 2024-06-20 | SO | [III AUa 1933/22](https://www.saos.org.pl/judgments/504838) | Wyrok
 - 2024-06-20 | SO | [III AUa 10/23](https://www.saos.org.pl/judgments/504655) | Wyrok
 - 2022-05-31 | SO | [VI ACa 646/21](https://www.saos.org.pl/judgments/471807) | Wyrok
 - 2013-11-08 | SO | [I ACa 426/13](https://www.saos.org.pl/judgments/27299) | Wyrok
 - 2016-03-25 | SO | [IV Kz 38/16](https://www.saos.org.pl/judgments/218076) | Postanowienie
 
-## art. 40 § 1 (49)
+## art. 40 § 1 (50)
 
 - 2009-01-15 | TK | [K 45/07](https://www.saos.org.pl/judgments/108986) | Wyrok ★
 - 2014-07-10 | TK | [Ts 204/12](https://www.saos.org.pl/judgments/160070) | Postanowienie ★
@@ -1150,6 +1153,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2010-08-19 | SN | [I CNP 12/10](https://www.saos.org.pl/judgments/92768) | Postanowienie
 - 2010-01-27 | SN | [WZ 56/09](https://www.saos.org.pl/judgments/91749) | Postanowienie
 - 2009-11-06 | SN | [I CO 17/09](https://www.saos.org.pl/judgments/91159) | Postanowienie
+- 2024-07-05 | SO | [III AUa 394/24](https://www.saos.org.pl/judgments/550350) | Wyrok
 - 2024-06-20 | SO | [III AUa 1933/22](https://www.saos.org.pl/judgments/504838) | Wyrok
 - 2024-06-20 | SO | [III AUa 10/23](https://www.saos.org.pl/judgments/504655) | Wyrok
 - 2022-05-31 | SO | [VI ACa 646/21](https://www.saos.org.pl/judgments/471807) | Wyrok
@@ -1219,7 +1223,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2014-08-14 | SO | [II C 659/14](https://www.saos.org.pl/judgments/180554) | Uzasadnienie
 - 2014-07-14 | SO | [III Ca 284/14](https://www.saos.org.pl/judgments/61505) | Uzasadnienie
 
-## art. 42 (24)
+## art. 42 (26)
 
 - 2025-10-29 | SO | [II AKa 87/25](https://www.saos.org.pl/judgments/545326) | Wyrok
 - 2025-04-30 | SO | [II AKa 366/24](https://www.saos.org.pl/judgments/543412) | Wyrok
@@ -1238,12 +1242,14 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2026-02-12 | SO | [II AKa 273/25](https://www.saos.org.pl/judgments/544500) | Uzasadnienie
 - 2025-07-02 | SO | [II AKa 12/25](https://www.saos.org.pl/judgments/531100) | Uzasadnienie
 - 2025-04-15 | SO | [II AKa 41/25](https://www.saos.org.pl/judgments/528062) | Uzasadnienie
+- 2026-08-13 | SO | [VI GCo 376/26](https://www.saos.org.pl/judgments/550736) | Postanowienie
 - 2025-04-23 | SO | [V Po 156/25](https://www.saos.org.pl/judgments/531007) | Postanowienie
 - 2024-12-19 | SO | [II Ca 1525/24](https://www.saos.org.pl/judgments/532997) | Postanowienie
 - 2024-03-04 | SO | [VI GCo 32/24](https://www.saos.org.pl/judgments/510909) | Postanowienie
 - 2024-02-06 | SO | [VI GCo 462/23](https://www.saos.org.pl/judgments/510910) | Postanowienie
 - 2023-01-05 | SO | [VI Kz 442/21](https://www.saos.org.pl/judgments/481491) | Postanowienie
 - 2021-11-25 | SO | [II Ca 1542/21](https://www.saos.org.pl/judgments/454865) | Postanowienie
+- 2026-09-14 | SO | [III Ca 2977/25](https://www.saos.org.pl/judgments/554816) | Uzasadnienie
 - 2020-06-19 | SO | [I C 329/20](https://www.saos.org.pl/judgments/438222) | Uzasadnienie
 
 ## art. 42 § 1 (6)
@@ -1432,7 +1438,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2007-01-25 | SN | [SNO 75/06](https://www.saos.org.pl/judgments/85085) | Wyrok ★
 - 2015-10-16 | SN | [I CSK 858/14](https://www.saos.org.pl/judgments/243527) | Postanowienie
 
-## art. 47 (16)
+## art. 47 (18)
 
 - 2010-07-01 | SN | [SNO 27/10](https://www.saos.org.pl/judgments/92573) | Wyrok ★
 - 2025-02-25 | SO | [VII AGa 738/20](https://www.saos.org.pl/judgments/545398) | Wyrok
@@ -1444,11 +1450,13 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2019-09-19 | SO | [III AUa 705/19](https://www.saos.org.pl/judgments/402863) | Wyrok
 - 2019-04-25 | SO | [II AKa 415/17](https://www.saos.org.pl/judgments/393055) | Wyrok
 - 2018-05-10 | SO | [III AUa 939/17](https://www.saos.org.pl/judgments/341103) | Wyrok
+- 2026-05-04 | SO | [II S 17/26](https://www.saos.org.pl/judgments/552067) | Postanowienie
 - 2025-11-19 | SO | [II AKz 1173/25](https://www.saos.org.pl/judgments/540357) | Postanowienie
 - 2025-06-02 | SO | [VII AGa 461/19](https://www.saos.org.pl/judgments/534988) | Postanowienie
 - 2025-06-02 | SO | [VII AGa 461/19](https://www.saos.org.pl/judgments/534908) | Postanowienie
 - 2025-01-17 | SO | [VII AGa 461/19](https://www.saos.org.pl/judgments/519920) | Postanowienie
 - 2025-07-14 | SO | [II AKa 256/24](https://www.saos.org.pl/judgments/531200) | Uzasadnienie
+- 2022-01-26 | SO | [VII Pa 115/21](https://www.saos.org.pl/judgments/549801) | Wyrok
 - 2024-08-26 | SO | [VIII U 142/19](https://www.saos.org.pl/judgments/519006) | Uzasadnienie
 
 ## art. 47 § 1 (1)
@@ -1595,7 +1603,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2008-10-30 | SN | [I KZP 17/08](https://www.saos.org.pl/judgments/88990) | Uchwała ★
 - 2005-10-27 | SN | [I KZP 37/05](https://www.saos.org.pl/judgments/83823) | Postanowienie
 
-## art. 51 (13)
+## art. 51 (14)
 
 - 2007-10-15 | SN | [II BP 44/07](https://www.saos.org.pl/judgments/86718) | Postanowienie
 - 2023-02-22 | SO | [I AGa 14/22](https://www.saos.org.pl/judgments/494892) | Wyrok
@@ -1607,6 +1615,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2013-01-24 | SO | [III AUz 6/13](https://www.saos.org.pl/judgments/6487) | Postanowienie
 - 2023-03-23 | SO | [II AKa 297/22](https://www.saos.org.pl/judgments/519475) | Uzasadnienie
 - 2024-11-20 | SO | [II Ca 2277/23](https://www.saos.org.pl/judgments/539736) | Wyrok
+- 2026-08-24 | SO | [III Ca 89/25](https://www.saos.org.pl/judgments/552123) | Uzasadnienie
 - 2024-06-28 | SO | [VIII U 550/23](https://www.saos.org.pl/judgments/513939) | Uzasadnienie
 - 2019-07-04 | SO | [III Ca 376/18](https://www.saos.org.pl/judgments/390802) | Uzasadnienie
 - 2018-05-22 | SO | [XIII Ga 10/18](https://www.saos.org.pl/judgments/340348) | Uzasadnienie
@@ -1891,7 +1900,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 
 - 2010-10-27 | TK | [K 10/08](https://www.saos.org.pl/judgments/109668) | Wyrok ★
 
-## art. 61 (28)
+## art. 61 (29)
 
 - 2012-09-27 | TK | [SK 4/11](https://www.saos.org.pl/judgments/110976) | Wyrok ★
 - 2009-11-17 | TK | [SK 64/08](https://www.saos.org.pl/judgments/109122) | Wyrok ★
@@ -1917,6 +1926,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2025-11-20 | SO | [I ACa 951/25](https://www.saos.org.pl/judgments/544448) | Wyrok
 - 2025-07-10 | SO | [III AUa 39/25](https://www.saos.org.pl/judgments/540887) | Wyrok
 - 2024-07-25 | SO | [III AUa 153/23](https://www.saos.org.pl/judgments/516731) | Wyrok
+- 2024-07-05 | SO | [III AUa 394/24](https://www.saos.org.pl/judgments/550350) | Wyrok
 - 2024-06-20 | SO | [III AUa 1933/22](https://www.saos.org.pl/judgments/504838) | Wyrok
 - 2024-06-20 | SO | [III AUa 10/23](https://www.saos.org.pl/judgments/504655) | Wyrok
 - 2017-11-22 | SO | [II AKa 229/17](https://www.saos.org.pl/judgments/322826) | Wyrok
@@ -2015,7 +2025,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 
 - 2008-10-08 | SN | [SNO 75/08](https://www.saos.org.pl/judgments/88869) | Wyrok ★
 
-## art. 63 (23)
+## art. 63 (24)
 
 - 2012-05-08 | TK | [K 7/10](https://www.saos.org.pl/judgments/110903) | Wyrok ★
 - 2012-03-07 | TK | [K 3/10](https://www.saos.org.pl/judgments/110899) | Wyrok ★
@@ -2038,6 +2048,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2002-01-02 | SN | [V KZ 50/01](https://www.saos.org.pl/judgments/81106) | Postanowienie
 - 2025-07-10 | SO | [III AUa 39/25](https://www.saos.org.pl/judgments/540887) | Wyrok
 - 2024-07-25 | SO | [III AUa 153/23](https://www.saos.org.pl/judgments/516731) | Wyrok
+- 2024-07-05 | SO | [III AUa 394/24](https://www.saos.org.pl/judgments/550350) | Wyrok
 - 2024-06-20 | SO | [III AUa 1933/22](https://www.saos.org.pl/judgments/504838) | Wyrok
 - 2024-06-20 | SO | [III AUa 10/23](https://www.saos.org.pl/judgments/504655) | Wyrok
 
@@ -2068,7 +2079,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 
 - 1996-06-13 | SN | [III ARN 9/96](https://www.saos.org.pl/judgments/77187) | Wyrok ★
 
-## art. 64 (18)
+## art. 64 (19)
 
 - 2012-05-08 | TK | [K 7/10](https://www.saos.org.pl/judgments/110903) | Wyrok ★
 - 2012-03-07 | TK | [K 3/10](https://www.saos.org.pl/judgments/110899) | Wyrok ★
@@ -2086,6 +2097,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2015-01-21 | SN | [SNO 2/15](https://www.saos.org.pl/judgments/168005) | Postanowienie
 - 2025-07-10 | SO | [III AUa 39/25](https://www.saos.org.pl/judgments/540887) | Wyrok
 - 2024-07-25 | SO | [III AUa 153/23](https://www.saos.org.pl/judgments/516731) | Wyrok
+- 2024-07-05 | SO | [III AUa 394/24](https://www.saos.org.pl/judgments/550350) | Wyrok
 - 2024-06-20 | SO | [III AUa 1933/22](https://www.saos.org.pl/judgments/504838) | Wyrok
 - 2024-06-20 | SO | [III AUa 10/23](https://www.saos.org.pl/judgments/504655) | Wyrok
 
@@ -2225,7 +2237,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2011-09-13 | TK | [Ts 148/11](https://www.saos.org.pl/judgments/110589) | Postanowienie ★
 - 2003-11-12 | SN | [SNO 72/03](https://www.saos.org.pl/judgments/82323) | Wyrok ★
 
-## art. 69 (15)
+## art. 69 (16)
 
 - 2014-05-07 | TK | [K 43/12](https://www.saos.org.pl/judgments/160144) | Wyrok ★
 - 2011-09-13 | TK | [Ts 148/11](https://www.saos.org.pl/judgments/110589) | Postanowienie ★
@@ -2241,6 +2253,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2011-11-09 | SN | [III SW 169/11](https://www.saos.org.pl/judgments/96230) | Postanowienie
 - 2010-09-08 | SN | [III PO 5/10](https://www.saos.org.pl/judgments/92899) | Postanowienie
 - 2005-02-09 | SN | [III KRS 12/04](https://www.saos.org.pl/judgments/83213) | Postanowienie
+- 2023-06-22 | SO | [III AUa 204/23](https://www.saos.org.pl/judgments/553861) | Uzasadnienie
 - 2019-08-07 | SO | [VIII U 638/19](https://www.saos.org.pl/judgments/390974) | Zarządzenie
 
 ## art. 69 § 1 (37)
@@ -2314,7 +2327,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 
 - 2006-09-06 | SN | [III PO 3/06](https://www.saos.org.pl/judgments/84534) | Wyrok ★
 
-## art. 70 (16)
+## art. 70 (17)
 
 - 2015-10-28 | TK | [SK 59/13](https://www.saos.org.pl/judgments/206808) | Wyrok ★
 - 2015-02-04 | SN | [III KRS 72/14](https://www.saos.org.pl/judgments/168188) | Wyrok ★
@@ -2331,6 +2344,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2012-03-27 | SN | [III KRS 5/12](https://www.saos.org.pl/judgments/97674) | Postanowienie
 - 2024-04-10 | SO | [II AKz 106/24](https://www.saos.org.pl/judgments/501348) | Postanowienie
 - 2018-06-27 | SO | [III AUz 175/18](https://www.saos.org.pl/judgments/378670) | Postanowienie
+- 2023-06-22 | SO | [III AUa 204/23](https://www.saos.org.pl/judgments/553861) | Uzasadnienie
 - 2019-08-07 | SO | [VIII U 638/19](https://www.saos.org.pl/judgments/390974) | Zarządzenie
 
 ## art. 70 § 1 (37)
@@ -2402,7 +2416,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 
 - 2010-01-14 | SN | [III KRS 28/09](https://www.saos.org.pl/judgments/165154) | Wyrok ★
 
-## art. 71 (14)
+## art. 71 (15)
 
 - 2000-10-04 | TK | [P 8/00](https://www.saos.org.pl/judgments/206031) | Wyrok ★
 - 2001-09-11 | SN | [III ZP 15/01](https://www.saos.org.pl/judgments/80842) | Uchwała ★
@@ -2417,14 +2431,10 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2017-06-14 | SO | [III AUa 124/17](https://www.saos.org.pl/judgments/310780) | Wyrok
 - 2014-11-25 | SO | [III AUa 220/14](https://www.saos.org.pl/judgments/132191) | Wyrok
 - 2024-04-10 | SO | [II AKz 106/24](https://www.saos.org.pl/judgments/501348) | Postanowienie
+- 2023-06-22 | SO | [III AUa 204/23](https://www.saos.org.pl/judgments/553861) | Uzasadnienie
 - 2019-08-07 | SO | [VIII U 638/19](https://www.saos.org.pl/judgments/390974) | Zarządzenie
 
-## art. 71(1) (2)
-
-- 2014-12-09 | SO | [III AUa 639/14](https://www.saos.org.pl/judgments/126171) | Wyrok
-- 2013-07-03 | SO | [III APa 6/13](https://www.saos.org.pl/judgments/26917) | Wyrok
-
-## art. 71 § 1 (21)
+## art. 71 § 1 (22)
 
 - 2000-10-04 | TK | [P 8/00](https://www.saos.org.pl/judgments/206031) | Wyrok ★
 - 2008-04-09 | SN | [SNO 17/08](https://www.saos.org.pl/judgments/87828) | Uchwała ★
@@ -2447,6 +2457,12 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2012-04-04 | SN | [III KRS 4/12](https://www.saos.org.pl/judgments/97750) | Postanowienie
 - 2011-12-15 | SN | [III KRS 21/11](https://www.saos.org.pl/judgments/96602) | Postanowienie
 - 2014-11-25 | SO | [III AUa 220/14](https://www.saos.org.pl/judgments/132191) | Wyrok
+- 2023-06-22 | SO | [III AUa 204/23](https://www.saos.org.pl/judgments/553861) | Uzasadnienie
+
+## art. 71(1) (2)
+
+- 2014-12-09 | SO | [III AUa 639/14](https://www.saos.org.pl/judgments/126171) | Wyrok
+- 2013-07-03 | SO | [III APa 6/13](https://www.saos.org.pl/judgments/26917) | Wyrok
 
 ## art. 71(1) § 6 (1)
 
@@ -2493,7 +2509,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2004-04-07 | SN | [III KRS 3/04](https://www.saos.org.pl/judgments/82600) | Wyrok ★
 - 2008-11-19 | SN | [III CSK 91/08](https://www.saos.org.pl/judgments/89203) | Postanowienie
 
-## art. 73 (12)
+## art. 73 (13)
 
 - 2015-12-15 | SN | [III PO 11/15](https://www.saos.org.pl/judgments/244171) | Wyrok ★
 - 2015-04-01 | SN | [III PO 2/15](https://www.saos.org.pl/judgments/168751) | Wyrok ★
@@ -2506,6 +2522,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2011-11-09 | SN | [III SW 169/11](https://www.saos.org.pl/judgments/96230) | Postanowienie
 - 2010-09-08 | SN | [III PO 5/10](https://www.saos.org.pl/judgments/92899) | Postanowienie
 - 2008-12-02 | SN | [III SO 13/08](https://www.saos.org.pl/judgments/89319) | Postanowienie
+- 2023-06-22 | SO | [III AUa 204/23](https://www.saos.org.pl/judgments/553861) | Uzasadnienie
 - 2019-08-07 | SO | [VIII U 638/19](https://www.saos.org.pl/judgments/390974) | Zarządzenie
 
 ## art. 73 § 1 (20)
@@ -2555,7 +2572,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2012-03-27 | SN | [III KRS 5/12](https://www.saos.org.pl/judgments/97674) | Postanowienie
 - 2010-09-08 | SN | [III PO 5/10](https://www.saos.org.pl/judgments/92899) | Postanowienie
 
-## art. 74 (14)
+## art. 74 (15)
 
 - 2005-12-08 | SN | [I PZP 3/05](https://www.saos.org.pl/judgments/83903) | Uchwała ★
 - 2002-09-27 | SN | [III UZP 5/02](https://www.saos.org.pl/judgments/81600) | Uchwała ★
@@ -2570,6 +2587,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2011-11-09 | SN | [III SW 168/11](https://www.saos.org.pl/judgments/96229) | Postanowienie
 - 2010-09-08 | SN | [III PO 5/10](https://www.saos.org.pl/judgments/92899) | Postanowienie
 - 2024-04-10 | SO | [II AKz 106/24](https://www.saos.org.pl/judgments/501348) | Postanowienie
+- 2023-06-22 | SO | [III AUa 204/23](https://www.saos.org.pl/judgments/553861) | Uzasadnienie
 - 2019-08-07 | SO | [VIII U 638/19](https://www.saos.org.pl/judgments/390974) | Zarządzenie
 
 ## art. 74 § 1 (3)
@@ -2765,7 +2783,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 
 - 2014-11-14 | SN | [III KK 222/14](https://www.saos.org.pl/judgments/167314) | Postanowienie
 
-## art. 76 (9)
+## art. 76 (10)
 
 - 2015-05-26 | TK | [Kp 2/13](https://www.saos.org.pl/judgments/206695) | Wyrok ★
 - 2004-02-11 | SN | [III PZP 14/03](https://www.saos.org.pl/judgments/82493) | Uchwała ★
@@ -2775,6 +2793,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2012-06-12 | SN | [III PO 4/12](https://www.saos.org.pl/judgments/98383) | Wyrok ★
 - 2012-03-02 | SN | [III PO 1/12](https://www.saos.org.pl/judgments/97390) | Wyrok ★
 - 2010-09-08 | SN | [III PO 5/10](https://www.saos.org.pl/judgments/92899) | Postanowienie
+- 2023-06-22 | SO | [III AUa 204/23](https://www.saos.org.pl/judgments/553861) | Uzasadnienie
 - 2019-08-07 | SO | [VIII U 638/19](https://www.saos.org.pl/judgments/390974) | Zarządzenie
 
 ## art. 76 § 6 (1)
@@ -3543,12 +3562,13 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2007-07-17 | SN | [III CZP 81/07](https://www.saos.org.pl/judgments/86339) | Uchwała ★
 - 2015-10-16 | SN | [I CSK 858/14](https://www.saos.org.pl/judgments/243527) | Postanowienie
 
-## art. 85 (5)
+## art. 85 (6)
 
 - 2010-02-24 | SN | [I KZP 34/09](https://www.saos.org.pl/judgments/91909) | Uchwała ★
 - 2008-11-05 | SN | [V KK 146/08](https://www.saos.org.pl/judgments/89129) | Wyrok ★
 - 2017-04-19 | SO | [VI ACa 1796/15](https://www.saos.org.pl/judgments/327446) | Wyrok
 - 2016-05-18 | SO | [III APa 5/16](https://www.saos.org.pl/judgments/236499) | Wyrok
+- 2023-06-22 | SO | [III AUa 204/23](https://www.saos.org.pl/judgments/553861) | Uzasadnienie
 - 2019-08-07 | SO | [VIII U 638/19](https://www.saos.org.pl/judgments/390974) | Zarządzenie
 
 ## art. 85 § 1 (3)
@@ -3562,7 +3582,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2011-12-13 | TK | [K 33/08](https://www.saos.org.pl/judgments/110285) | Wyrok ★
 - 2017-04-19 | SO | [VI ACa 1796/15](https://www.saos.org.pl/judgments/327446) | Wyrok
 
-## art. 85 § 4 (10)
+## art. 85 § 4 (11)
 
 - 2010-02-24 | SN | [I KZP 34/09](https://www.saos.org.pl/judgments/91909) | Uchwała ★
 - 2015-12-15 | SN | [III PO 11/15](https://www.saos.org.pl/judgments/244171) | Wyrok ★
@@ -3573,7 +3593,12 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2008-11-05 | SN | [V KK 146/08](https://www.saos.org.pl/judgments/89129) | Wyrok ★
 - 2008-03-07 | SN | [V KK 134/07](https://www.saos.org.pl/judgments/87548) | Wyrok ★
 - 2010-09-08 | SN | [III PO 5/10](https://www.saos.org.pl/judgments/92899) | Postanowienie
+- 2023-06-22 | SO | [III AUa 204/23](https://www.saos.org.pl/judgments/553861) | Uzasadnienie
 - 2019-08-07 | SO | [VIII U 638/19](https://www.saos.org.pl/judgments/390974) | Zarządzenie
+
+## art. 85 § 94 (1)
+
+- 2023-06-22 | SO | [III AUa 204/23](https://www.saos.org.pl/judgments/553861) | Uzasadnienie
 
 ## art. 86 (10)
 
@@ -3752,7 +3777,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2016-05-18 | SO | [III APa 5/16](https://www.saos.org.pl/judgments/236499) | Wyrok
 - 2013-07-04 | KIO | [KIO 1465/13](https://www.saos.org.pl/judgments/122955) | Wyrok
 
-## art. 91 (240)
+## art. 91 (241)
 
 - 2013-06-13 | TK | [P 35/12](https://www.saos.org.pl/judgments/111628) | Wyrok ★
 - 2013-05-07 | TK | [SK 11/11](https://www.saos.org.pl/judgments/111655) | Wyrok ★
@@ -3799,6 +3824,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2014-04-09 | SO | [III APa 3/14](https://www.saos.org.pl/judgments/65758) | Wyrok
 - 2012-03-28 | SO | [III AUa 1810/11](https://www.saos.org.pl/judgments/1684) | Wyrok
 - 2012-03-20 | SO | [III AUa 1804/11](https://www.saos.org.pl/judgments/1800) | Wyrok
+- 2023-06-22 | SO | [III AUa 204/23](https://www.saos.org.pl/judgments/553861) | Uzasadnienie
 - 2026-02-17 | SO | [VI P 256/24](https://www.saos.org.pl/judgments/546595) | Wyrok
 - 2026-01-30 | SO | [VI P 654/24](https://www.saos.org.pl/judgments/544929) | Wyrok
 - 2026-01-30 | SO | [VI P 622/24](https://www.saos.org.pl/judgments/544928) | Wyrok
@@ -4437,7 +4463,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2012-03-20 | SO | [III AUa 1804/11](https://www.saos.org.pl/judgments/1800) | Wyrok
 - 2019-02-05 | SO | [IV U 908/18](https://www.saos.org.pl/judgments/405264) | Wyrok
 
-## art. 91 § 10 (11)
+## art. 91 § 10 (12)
 
 - 2014-09-04 | SN | [I UZP 2/14](https://www.saos.org.pl/judgments/166624) | Uchwała ★
 - 2002-09-27 | SN | [III UZP 5/02](https://www.saos.org.pl/judgments/81600) | Uchwała ★
@@ -4448,11 +4474,13 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2014-05-09 | SO | [III AUa 1492/13](https://www.saos.org.pl/judgments/51426) | Wyrok
 - 2012-03-28 | SO | [III AUa 1810/11](https://www.saos.org.pl/judgments/1684) | Wyrok
 - 2012-03-20 | SO | [III AUa 1804/11](https://www.saos.org.pl/judgments/1800) | Wyrok
+- 2023-06-22 | SO | [III AUa 204/23](https://www.saos.org.pl/judgments/553861) | Uzasadnienie
 - 2025-03-20 | SO | [IV Ua 7/25](https://www.saos.org.pl/judgments/525537) | Wyrok
 - 2018-12-20 | SO | [VII Ua 77/18](https://www.saos.org.pl/judgments/376143) | Wyrok
 
-## art. 91 § 11 (1)
+## art. 91 § 11 (2)
 
+- 2023-06-22 | SO | [III AUa 204/23](https://www.saos.org.pl/judgments/553861) | Uzasadnienie
 - 2025-03-20 | SO | [IV Ua 7/25](https://www.saos.org.pl/judgments/525537) | Wyrok
 
 ## art. 91 § 12 (2)
@@ -4512,7 +4540,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 
 - 2010-12-02 | SN | [I CSK 111/10](https://www.saos.org.pl/judgments/93561) | Wyrok ★
 
-## art. 94 (8)
+## art. 94 (9)
 
 - 2013-05-07 | TK | [SK 11/11](https://www.saos.org.pl/judgments/111655) | Wyrok ★
 - 2014-09-24 | SN | [SNO 41/14](https://www.saos.org.pl/judgments/166808) | Wyrok ★
@@ -4520,6 +4548,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2007-04-12 | SN | [I UK 286/06](https://www.saos.org.pl/judgments/85643) | Wyrok ★
 - 2006-04-13 | SN | [SNO 17/06](https://www.saos.org.pl/judgments/84259) | Wyrok ★
 - 2019-10-24 | SO | [III APa 12/19](https://www.saos.org.pl/judgments/481623) | Wyrok
+- 2023-06-22 | SO | [III AUa 204/23](https://www.saos.org.pl/judgments/553861) | Uzasadnienie
 - 2018-12-20 | SO | [VII Ua 77/18](https://www.saos.org.pl/judgments/376143) | Wyrok
 - 2019-08-07 | SO | [VIII U 638/19](https://www.saos.org.pl/judgments/390974) | Zarządzenie
 
@@ -4612,7 +4641,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 
 - 2009-03-27 | TK | [P 10/09](https://www.saos.org.pl/judgments/109015) | Postanowienie ★
 
-## art. 99 (10)
+## art. 99 (11)
 
 - 2015-12-15 | SN | [III PO 11/15](https://www.saos.org.pl/judgments/244171) | Wyrok ★
 - 2015-04-01 | SN | [III PO 2/15](https://www.saos.org.pl/judgments/168751) | Wyrok ★
@@ -4622,12 +4651,14 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2011-11-09 | SN | [III SW 169/11](https://www.saos.org.pl/judgments/96230) | Postanowienie
 - 2010-09-08 | SN | [III PO 5/10](https://www.saos.org.pl/judgments/92899) | Postanowienie
 - 2008-11-18 | SN | [SNO 87/08](https://www.saos.org.pl/judgments/89222) | Postanowienie
+- 2023-06-22 | SO | [III AUa 204/23](https://www.saos.org.pl/judgments/553861) | Uzasadnienie
 - 2024-10-25 | SO | [VIII Pa 199/24](https://www.saos.org.pl/judgments/522333) | Uzasadnienie
 - 2019-08-07 | SO | [VIII U 638/19](https://www.saos.org.pl/judgments/390974) | Zarządzenie
 
-## art. 100 (82)
+## art. 100 (84)
 
 - 2011-11-09 | SN | [III SW 169/11](https://www.saos.org.pl/judgments/96230) | Postanowienie
+- 2026-09-29 | SO | [III AUa 943/25](https://www.saos.org.pl/judgments/557004) | Wyrok
 - 2025-01-22 | SO | [III AUa 99/24](https://www.saos.org.pl/judgments/539095) | Wyrok
 - 2024-02-14 | SO | [III AUa 1599/22](https://www.saos.org.pl/judgments/504796) | Wyrok
 - 2023-05-10 | SO | [III AUa 782/21](https://www.saos.org.pl/judgments/492958) | Wyrok
@@ -4639,6 +4670,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2013-06-27 | SO | [III AUa 100/13](https://www.saos.org.pl/judgments/27774) | Wyrok
 - 2012-12-04 | SO | [III AUa 720/12](https://www.saos.org.pl/judgments/5574) | Wyrok
 - 2025-01-17 | SO | [VII AGa 461/19](https://www.saos.org.pl/judgments/519920) | Postanowienie
+- 2023-06-22 | SO | [III AUa 204/23](https://www.saos.org.pl/judgments/553861) | Uzasadnienie
 - 2025-01-24 | SO | [VI P 798/24](https://www.saos.org.pl/judgments/527144) | Wyrok
 - 2025-01-08 | SO | [VI P 469/24](https://www.saos.org.pl/judgments/525772) | Wyrok
 - 2025-04-28 | SO | [VIII Pa 47/25](https://www.saos.org.pl/judgments/529539) | Uzasadnienie
@@ -4888,8 +4920,9 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 
 - 2008-08-20 | SN | [I PK 13/08](https://www.saos.org.pl/judgments/88591) | Wyrok ★
 
-## art. 101 (2)
+## art. 101 (3)
 
+- 2023-06-22 | SO | [III AUa 204/23](https://www.saos.org.pl/judgments/553861) | Uzasadnienie
 - 2024-10-25 | SO | [VIII Pa 199/24](https://www.saos.org.pl/judgments/522333) | Uzasadnienie
 - 2019-08-07 | SO | [VIII U 638/19](https://www.saos.org.pl/judgments/390974) | Zarządzenie
 
@@ -4897,7 +4930,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 
 - 2009-01-16 | SN | [I PK 103/08](https://www.saos.org.pl/judgments/89433) | Wyrok ★
 
-## art. 102 (9)
+## art. 102 (10)
 
 - 2008-01-29 | SN | [I UK 239/07](https://www.saos.org.pl/judgments/87179) | Wyrok ★
 - 2025-03-31 | SO | [III AUa 213/24](https://www.saos.org.pl/judgments/532063) | Wyrok
@@ -4905,6 +4938,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2016-04-18 | SO | [III APa 4/16](https://www.saos.org.pl/judgments/241977) | Wyrok
 - 2013-07-03 | SO | [III APa 6/13](https://www.saos.org.pl/judgments/26917) | Wyrok
 - 2012-12-04 | SO | [III AUa 720/12](https://www.saos.org.pl/judgments/5574) | Wyrok
+- 2023-06-22 | SO | [III AUa 204/23](https://www.saos.org.pl/judgments/553861) | Uzasadnienie
 - 2024-10-25 | SO | [VIII Pa 199/24](https://www.saos.org.pl/judgments/522333) | Uzasadnienie
 - 2019-08-07 | SO | [VIII U 638/19](https://www.saos.org.pl/judgments/390974) | Zarządzenie
 - 2017-04-20 | SO | [VIII U 2025/16](https://www.saos.org.pl/judgments/281932) | Uzasadnienie
@@ -4941,7 +4975,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2016-04-18 | SO | [III APa 4/16](https://www.saos.org.pl/judgments/241977) | Wyrok
 - 2019-02-05 | SO | [IV U 908/18](https://www.saos.org.pl/judgments/405264) | Wyrok
 
-## art. 104 (11)
+## art. 104 (12)
 
 - 2015-12-15 | SN | [III PO 11/15](https://www.saos.org.pl/judgments/244171) | Wyrok ★
 - 2015-04-01 | SN | [III PO 2/15](https://www.saos.org.pl/judgments/168751) | Wyrok ★
@@ -4952,6 +4986,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2004-06-16 | SN | [SNO 25/04](https://www.saos.org.pl/judgments/82731) | Wyrok ★
 - 2011-11-09 | SN | [III SW 169/11](https://www.saos.org.pl/judgments/96230) | Postanowienie
 - 2010-09-08 | SN | [III PO 5/10](https://www.saos.org.pl/judgments/92899) | Postanowienie
+- 2023-06-22 | SO | [III AUa 204/23](https://www.saos.org.pl/judgments/553861) | Uzasadnienie
 - 2024-10-25 | SO | [VIII Pa 199/24](https://www.saos.org.pl/judgments/522333) | Uzasadnienie
 - 2019-08-07 | SO | [VIII U 638/19](https://www.saos.org.pl/judgments/390974) | Zarządzenie
 
@@ -4996,14 +5031,16 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2004-12-17 | SN | [SDI 58/04](https://www.saos.org.pl/judgments/83082) | Postanowienie
 - 2004-03-03 | SN | [SNO 1/04](https://www.saos.org.pl/judgments/82544) | Postanowienie
 
-## art. 104 § 4 (2)
+## art. 104 § 4 (3)
 
 - 2004-06-16 | SN | [SNO 25/04](https://www.saos.org.pl/judgments/82731) | Wyrok ★
 - 2003-06-17 | SN | [SNO 33/03](https://www.saos.org.pl/judgments/82074) | Wyrok ★
+- 2023-06-22 | SO | [III AUa 204/23](https://www.saos.org.pl/judgments/553861) | Uzasadnienie
 
-## art. 104 § 5 (1)
+## art. 104 § 5 (2)
 
 - 2008-10-08 | SN | [SNO 75/08](https://www.saos.org.pl/judgments/88869) | Wyrok ★
+- 2023-06-22 | SO | [III AUa 204/23](https://www.saos.org.pl/judgments/553861) | Uzasadnienie
 
 ## art. 105 (4)
 
@@ -5016,12 +5053,13 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 
 - 2012-12-04 | TK | [Ts 316/10](https://www.saos.org.pl/judgments/111475) | Postanowienie ★
 
-## art. 106 (5)
+## art. 106 (6)
 
 - 2013-11-07 | TK | [K 31/12](https://www.saos.org.pl/judgments/111595) | Wyrok ★
 - 2012-12-12 | TK | [K 1/12](https://www.saos.org.pl/judgments/110895) | Wyrok ★
 - 2012-06-05 | TK | [K 18/09](https://www.saos.org.pl/judgments/110915) | Wyrok ★
 - 2012-06-26 | TK | [K 8/12](https://www.saos.org.pl/judgments/110906) | Postanowienie ★
+- 2023-06-22 | SO | [III AUa 204/23](https://www.saos.org.pl/judgments/553861) | Uzasadnienie
 - 2025-04-08 | SO | [VI P 610/24](https://www.saos.org.pl/judgments/530412) | Wyrok
 
 ## art. 107 (77)
@@ -6439,8 +6477,9 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 
 - 2008-12-16 | SN | [SNO 91/08](https://www.saos.org.pl/judgments/89387) | Uchwała ★
 
-## art. 112 (1)
+## art. 112 (2)
 
+- 2025-09-19 | SO | [II AKa 214/25](https://www.saos.org.pl/judgments/551381) | Wyrok
 - 2023-02-06 | SO | [II AKa 190/22](https://www.saos.org.pl/judgments/491444) | Wyrok
 
 ## art. 112 § 1 (6)
@@ -6452,8 +6491,9 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2014-05-26 | SN | [SNO 21/14](https://www.saos.org.pl/judgments/165910) | Wyrok ★
 - 2003-02-03 | SN | [SNO 1/03](https://www.saos.org.pl/judgments/81840) | Postanowienie
 
-## art. 112 § 3 (1)
+## art. 112 § 3 (2)
 
+- 2025-09-19 | SO | [II AKa 214/25](https://www.saos.org.pl/judgments/551381) | Wyrok
 - 2023-02-06 | SO | [II AKa 190/22](https://www.saos.org.pl/judgments/491444) | Wyrok
 
 ## art. 112 § 6 (1)
@@ -6850,7 +6890,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2009-01-27 | SN | [SNO 86/08](https://www.saos.org.pl/judgments/89573) | Postanowienie
 - 2009-01-27 | SN | [SNO 85/08](https://www.saos.org.pl/judgments/89572) | Postanowienie
 
-## art. 126 (10)
+## art. 126 (11)
 
 - 2012-05-10 | SN | [SNO 25/12](https://www.saos.org.pl/judgments/98041) | Postanowienie
 - 2010-01-18 | SN | [SNO 93/09](https://www.saos.org.pl/judgments/91691) | Postanowienie
@@ -6862,6 +6902,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2007-08-27 | SN | [SNO 46/07](https://www.saos.org.pl/judgments/86506) | Postanowienie
 - 2004-04-07 | SN | [SNO 12/04](https://www.saos.org.pl/judgments/82606) | Postanowienie
 - 2004-03-03 | SN | [SNO 1/04](https://www.saos.org.pl/judgments/82544) | Postanowienie
+- 2023-06-22 | SO | [III AUa 204/23](https://www.saos.org.pl/judgments/553861) | Uzasadnienie
 
 ## art. 126 § 1 (5)
 
@@ -6893,7 +6934,11 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2009-01-27 | SN | [SNO 86/08](https://www.saos.org.pl/judgments/89573) | Postanowienie
 - 2009-01-27 | SN | [SNO 85/08](https://www.saos.org.pl/judgments/89572) | Postanowienie
 
-## art. 127 (43)
+## art. 126 § 6 (1)
+
+- 2023-06-22 | SO | [III AUa 204/23](https://www.saos.org.pl/judgments/553861) | Uzasadnienie
+
+## art. 127 (44)
 
 - 2012-11-15 | SN | [SNO 45/12](https://www.saos.org.pl/judgments/99646) | Uchwała ★
 - 2006-07-27 | SN | [SNO 33/06](https://www.saos.org.pl/judgments/84486) | Uchwała ★
@@ -6913,6 +6958,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2022-04-27 | SO | [III AUa 760/21](https://www.saos.org.pl/judgments/467896) | Wyrok
 - 2024-04-10 | SO | [II AKz 106/24](https://www.saos.org.pl/judgments/501348) | Postanowienie
 - 2018-06-27 | SO | [III AUz 175/18](https://www.saos.org.pl/judgments/378670) | Postanowienie
+- 2023-06-22 | SO | [III AUa 204/23](https://www.saos.org.pl/judgments/553861) | Uzasadnienie
 - 2024-10-25 | SO | [VIII Pa 201/24](https://www.saos.org.pl/judgments/522336) | Uzasadnienie
 - 2024-10-25 | SO | [VIII Pa 199/24](https://www.saos.org.pl/judgments/522333) | Uzasadnienie
 - 2024-10-16 | SO | [VIII Pa 225/24](https://www.saos.org.pl/judgments/522339) | Uzasadnienie
@@ -6939,7 +6985,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2024-05-20 | SO | [VIII Pa 76/24](https://www.saos.org.pl/judgments/513026) | Uzasadnienie
 - 2024-04-25 | SO | [VIII Pa 34/24](https://www.saos.org.pl/judgments/512964) | Uzasadnienie
 
-## art. 127 § 1 (32)
+## art. 127 § 1 (33)
 
 - 2025-01-22 | SO | [III AUa 99/24](https://www.saos.org.pl/judgments/539095) | Wyrok
 - 2024-02-14 | SO | [III AUa 1599/22](https://www.saos.org.pl/judgments/504796) | Wyrok
@@ -6948,6 +6994,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2022-04-27 | SO | [III AUa 760/21](https://www.saos.org.pl/judgments/467896) | Wyrok
 - 2024-04-10 | SO | [II AKz 106/24](https://www.saos.org.pl/judgments/501348) | Postanowienie
 - 2018-06-27 | SO | [III AUz 175/18](https://www.saos.org.pl/judgments/378670) | Postanowienie
+- 2023-06-22 | SO | [III AUa 204/23](https://www.saos.org.pl/judgments/553861) | Uzasadnienie
 - 2024-10-25 | SO | [VIII Pa 201/24](https://www.saos.org.pl/judgments/522336) | Uzasadnienie
 - 2024-10-25 | SO | [VIII Pa 199/24](https://www.saos.org.pl/judgments/522333) | Uzasadnienie
 - 2024-10-16 | SO | [VIII Pa 225/24](https://www.saos.org.pl/judgments/522339) | Uzasadnienie
@@ -7514,7 +7561,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 
 - 2009-09-17 | SN | [SNO 64/09](https://www.saos.org.pl/judgments/90893) | Postanowienie
 
-## art. 129 (12)
+## art. 129 (13)
 
 - 2009-01-15 | TK | [K 45/07](https://www.saos.org.pl/judgments/108986) | Wyrok ★
 - 2016-04-20 | SN | [SNO 9/16](https://www.saos.org.pl/judgments/245169) | Uchwała ★
@@ -7527,6 +7574,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2004-03-11 | SN | [SNO 8/04](https://www.saos.org.pl/judgments/82558) | Uchwała ★
 - 2003-02-03 | SN | [SNO 1/03](https://www.saos.org.pl/judgments/81840) | Postanowienie
 - 2019-10-24 | SO | [III APa 12/19](https://www.saos.org.pl/judgments/481623) | Wyrok
+- 2023-06-22 | SO | [III AUa 204/23](https://www.saos.org.pl/judgments/553861) | Uzasadnienie
 - 2024-07-08 | SO | [VIII Pa 116/23](https://www.saos.org.pl/judgments/512918) | Uzasadnienie
 
 ## art. 129 § 1 (30)
@@ -8996,7 +9044,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 
 - 2016-05-17 | SN | [SNO 11/16](https://www.saos.org.pl/judgments/245303) | Wyrok ★
 
-## § 1 (91)
+## § 1 (92)
 
 - 2013-11-07 | TK | [K 31/12](https://www.saos.org.pl/judgments/111595) | Wyrok ★
 - 2012-05-08 | TK | [K 7/10](https://www.saos.org.pl/judgments/110903) | Wyrok ★
@@ -9075,6 +9123,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2025-01-27 | SO | [VI P 674/24](https://www.saos.org.pl/judgments/532033) | Wyrok
 - 2024-03-14 | SO | [IV P 51/24](https://www.saos.org.pl/judgments/508761) | Wyrok
 - 2023-04-14 | SO | [VII Pa 4/22](https://www.saos.org.pl/judgments/511841) | Wyrok
+- 2022-01-26 | SO | [VII Pa 115/21](https://www.saos.org.pl/judgments/549801) | Wyrok
 - 2019-04-18 | SO | [I Ca 98/19](https://www.saos.org.pl/judgments/402199) | Wyrok
 - 2016-09-21 | SO | [I C 404/16](https://www.saos.org.pl/judgments/251842) | Wyrok
 - 2015-12-17 | SO | [I C 1525/15](https://www.saos.org.pl/judgments/190949) | Wyrok
@@ -9136,7 +9185,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2017-12-05 | SO | [III Ca 1397/17](https://www.saos.org.pl/judgments/325753) | Uzasadnienie
 - 2016-07-12 | SO | [VIII Pa 18/16](https://www.saos.org.pl/judgments/239531) | Uzasadnienie
 
-## § 3 (38)
+## § 3 (40)
 
 - 2013-11-07 | TK | [K 31/12](https://www.saos.org.pl/judgments/111595) | Wyrok ★
 - 2012-05-08 | TK | [K 7/10](https://www.saos.org.pl/judgments/110903) | Wyrok ★
@@ -9170,9 +9219,11 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2015-12-21 | SO | [IV P 179/15](https://www.saos.org.pl/judgments/194870) | Wyrok
 - 2015-06-11 | SO | [IV Pa 58/15](https://www.saos.org.pl/judgments/169534) | Wyrok
 - 2015-03-09 | SO | [VII P 21/15](https://www.saos.org.pl/judgments/178846) | Wyrok
+- 2026-08-13 | SO | [VI GCo 376/26](https://www.saos.org.pl/judgments/550736) | Postanowienie
 - 2024-12-19 | SO | [II Ca 1525/24](https://www.saos.org.pl/judgments/532997) | Postanowienie
 - 2024-03-04 | SO | [VI GCo 32/24](https://www.saos.org.pl/judgments/510909) | Postanowienie
 - 2024-02-06 | SO | [VI GCo 462/23](https://www.saos.org.pl/judgments/510910) | Postanowienie
+- 2026-08-24 | SO | [III Ca 89/25](https://www.saos.org.pl/judgments/552123) | Uzasadnienie
 - 2024-07-08 | SO | [VIII Pa 116/23](https://www.saos.org.pl/judgments/512918) | Uzasadnienie
 - 2024-06-28 | SO | [VIII U 550/23](https://www.saos.org.pl/judgments/513939) | Uzasadnienie
 - 2016-06-23 | SO | [VII Pa 128/16](https://www.saos.org.pl/judgments/239501) | Uzasadnienie
@@ -9181,7 +9232,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 
 - 2004-12-17 | SN | [SDI 58/04](https://www.saos.org.pl/judgments/83082) | Postanowienie
 
-## § 4 (21)
+## § 4 (22)
 
 - 2013-11-07 | TK | [K 31/12](https://www.saos.org.pl/judgments/111595) | Wyrok ★
 - 2012-06-05 | TK | [K 18/09](https://www.saos.org.pl/judgments/110915) | Wyrok ★
@@ -9201,11 +9252,12 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2024-01-11 | SO | [III APa 10/23](https://www.saos.org.pl/judgments/504591) | Wyrok
 - 2021-03-02 | SO | [III APa 22/20](https://www.saos.org.pl/judgments/434635) | Wyrok
 - 2019-09-19 | SO | [III AUa 705/19](https://www.saos.org.pl/judgments/402863) | Wyrok
+- 2026-05-04 | SO | [II S 17/26](https://www.saos.org.pl/judgments/552067) | Postanowienie
 - 2022-08-09 | SO | [II AKo 114/22](https://www.saos.org.pl/judgments/472742) | Postanowienie
 - 2025-07-14 | SO | [II AKa 256/24](https://www.saos.org.pl/judgments/531200) | Uzasadnienie
 - 2024-12-19 | SO | [II Ca 1525/24](https://www.saos.org.pl/judgments/532997) | Postanowienie
 
-## § 5 (11)
+## § 5 (12)
 
 - 2013-11-07 | TK | [K 31/12](https://www.saos.org.pl/judgments/111595) | Wyrok ★
 - 2012-05-08 | TK | [K 7/10](https://www.saos.org.pl/judgments/110903) | Wyrok ★
@@ -9217,9 +9269,10 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2025-10-29 | SO | [II AKa 87/25](https://www.saos.org.pl/judgments/545326) | Wyrok
 - 2025-04-30 | SO | [II AKa 366/24](https://www.saos.org.pl/judgments/543412) | Wyrok
 - 2024-12-10 | SO | [III AUa 57/24](https://www.saos.org.pl/judgments/532775) | Wyrok
+- 2026-05-04 | SO | [II S 17/26](https://www.saos.org.pl/judgments/552067) | Postanowienie
 - 2015-06-11 | SO | [IV Pa 58/15](https://www.saos.org.pl/judgments/169534) | Wyrok
 
-## § 6 (13)
+## § 6 (14)
 
 - 2013-11-07 | TK | [K 31/12](https://www.saos.org.pl/judgments/111595) | Wyrok ★
 - 2012-05-08 | TK | [K 7/10](https://www.saos.org.pl/judgments/110903) | Wyrok ★
@@ -9233,6 +9286,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2009-10-20 | SN | [III KRS 13/09](https://www.saos.org.pl/judgments/91096) | Wyrok ★
 - 2025-10-29 | SO | [II AKa 87/25](https://www.saos.org.pl/judgments/545326) | Wyrok
 - 2024-12-10 | SO | [III AUa 57/24](https://www.saos.org.pl/judgments/532775) | Wyrok
+- 2026-05-04 | SO | [II S 17/26](https://www.saos.org.pl/judgments/552067) | Postanowienie
 - 2025-05-22 | SO | [VII Pa 126/24](https://www.saos.org.pl/judgments/527863) | Wyrok
 
 ## § 7 (4)
@@ -9292,7 +9346,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 
 - 2014-04-07 | SN | [SNO 7/14](https://www.saos.org.pl/judgments/104934) | Wyrok ★
 
-## (ogólnie) (66)
+## (ogólnie) (69)
 
 - 2025-09-22 | SO | [II AKa 154/24](https://www.saos.org.pl/judgments/545018) | Wyrok
 - 2025-01-29 | SO | [III AUa 619/24](https://www.saos.org.pl/judgments/530812) | Wyrok
@@ -9347,9 +9401,12 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. Prawo o ustroju sądów
 - 2020-01-20 | SO | [II Cz 3248/19](https://www.saos.org.pl/judgments/414317) | Postanowienie
 - 2017-11-16 | SO | [VII S 25/17](https://www.saos.org.pl/judgments/330354) | Postanowienie
 - 2014-03-11 | SO | [II Ca 2340/13](https://www.saos.org.pl/judgments/47095) | Postanowienie
+- 2026-06-23 | SO | [VIII U 3291/25](https://www.saos.org.pl/judgments/550833) | Uzasadnienie
+- 2025-07-07 | SO | [VI K 58/24](https://www.saos.org.pl/judgments/555954) | Uzasadnienie
 - 2025-06-04 | SO | [VIII U 572/25](https://www.saos.org.pl/judgments/535450) | Uzasadnienie
 - 2025-05-20 | SO | [VIII U 2935/24](https://www.saos.org.pl/judgments/535432) | Uzasadnienie
 - 2024-09-03 | SO | [VIII Pa 175/24](https://www.saos.org.pl/judgments/520571) | Uzasadnienie
+- 2024-04-22 | SO | [VI K 247/23](https://www.saos.org.pl/judgments/555951) | Uzasadnienie
 - 2023-09-01 | SO | [III Ca 814/23](https://www.saos.org.pl/judgments/518450) | Uzasadnienie
 - 2022-10-12 | SO | [VIII U 1137/20](https://www.saos.org.pl/judgments/476452) | Uzasadnienie
 - 2022-09-20 | SO | [VIII U 1530/21](https://www.saos.org.pl/judgments/476681) | Zarządzenie

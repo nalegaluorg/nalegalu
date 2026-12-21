@@ -29,10 +29,8 @@ source: pdf
 
 **Art. 1.** W ustawie z dnia 6 lutego 1997 r. o powszechnym ubezpieczeniu zdrowotnym (Dz.U. Nr 28, poz. 153 i Nr 75, poz.468 oraz z 1998 r. Nr 117, poz. 756, Nr 137, poz. 887 i Nr 144, poz. 929) wprowadza się następujące zmiany:
 
-- **1)** w art. 7:
-    - **a)** pkt 18 otrzymuje brzmienie: „18) działalności pozarolniczej - rozumie się przez to działalność, o której mowa w art. 8 ust. 6 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz.U. Nr 137, poz. 887 i Nr 144, poz.
-
-- **929)** ,”, o systemie ubezpieczeń społecznych,”,
+- **1)** w art. 7: o systemie ubezpieczeń społecznych,”,
+    - **a)** pkt 18 otrzymuje brzmienie: „18) działalności pozarolniczej - rozumie się przez to działalność, o której mowa w art. 8 ust. 6 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz.U. Nr 137, poz. 887 i Nr 144, poz. 929),”,
     - **b)** pkt 19 otrzymuje brzmienie: „19) ubezpieczeniu społecznym - rozumie się przez to ubezpieczenia emerytalne i rentowe określone w ustawie z dnia 13 października 1998 r.
     - **c)** w pkt 28 dodaje się na końcu wyrazy „a także punkt apteczny”;
 

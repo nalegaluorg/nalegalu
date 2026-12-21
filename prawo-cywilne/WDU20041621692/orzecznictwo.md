@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 17 czerwca 2004 r. o zmianie ustawy - Kodeks cywilny oraz niektórych innych ustaw*
 
 Łącznie: **396** orzeczeń
-(pominięto 79 orzeczeń sądów rejonowych)
+(pominięto 81 orzeczeń sądów rejonowych)
 
 ## art. 1 (10)
 

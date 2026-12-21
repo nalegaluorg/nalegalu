@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 5 czerwca 1998 r. o samorządzie województwa.*
 
 Łącznie: **61** orzeczeń
-(pominięto 45 orzeczeń sądów rejonowych)
+(pominięto 46 orzeczeń sądów rejonowych)
 
 ## art. 1 (2)
 

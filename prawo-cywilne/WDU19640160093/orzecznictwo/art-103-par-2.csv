@@ -44,6 +44,7 @@ saos_id|date|court|case_number|type|score|saos_url
 92041|2010-03-11|SN|IV CSK 413/09|Postanowienie|69|https://www.saos.org.pl/judgments/92041
 83817|2005-10-26|SN|I CK 263/05|Postanowienie|69|https://www.saos.org.pl/judgments/83817
 163494|2005-08-10|SN|I CK 194/05|Postanowienie|69|https://www.saos.org.pl/judgments/163494
+549570|2025-11-12|SO|III APa 6/24|Wyrok|56|https://www.saos.org.pl/judgments/549570
 493669|2024-04-08|SO|I ACa 1504/22|Wyrok|56|https://www.saos.org.pl/judgments/493669
 494577|2023-12-19|SO|I ACa 78/23|Wyrok|56|https://www.saos.org.pl/judgments/494577
 494480|2023-09-29|SO|I ACa 693/22|Wyrok|56|https://www.saos.org.pl/judgments/494480
@@ -166,6 +167,7 @@ saos_id|date|court|case_number|type|score|saos_url
 113626|2009-01-20|KIO|KIO/UZP 1534/08|Wyrok|44|https://www.saos.org.pl/judgments/113626
 535603|2025-01-17|SO|I ACa 1059/23|Uzasadnienie|42|https://www.saos.org.pl/judgments/535603
 452997|2020-11-03|SO|II AKa 13/20|Uzasadnienie|42|https://www.saos.org.pl/judgments/452997
+555507|2026-02-20|SO|V GC 340/23|Wyrok|40|https://www.saos.org.pl/judgments/555507
 514846|2023-10-19|SO|XIV C 573/22|Wyrok|40|https://www.saos.org.pl/judgments/514846
 501773|2023-07-18|SO|II Ca 1935/22|Wyrok|40|https://www.saos.org.pl/judgments/501773
 514836|2023-06-27|SO|XIV C 521/17|Wyrok|40|https://www.saos.org.pl/judgments/514836
@@ -200,6 +202,7 @@ saos_id|date|court|case_number|type|score|saos_url
 27868|2013-10-30|SO|IX GC 464/13|Wyrok|40|https://www.saos.org.pl/judgments/27868
 30907|2013-09-25|SO|VI Ga 162/13|Wyrok|40|https://www.saos.org.pl/judgments/30907
 113600|2009-01-09|KIO|KIO/UZP 1505/08|Postanowienie|36|https://www.saos.org.pl/judgments/113600
+553696|2026-09-14|SO|III Ca 1076/26|Uzasadnienie|27|https://www.saos.org.pl/judgments/553696
 516311|2024-11-15|SO|X GC 63/24|Zarządzenie|27|https://www.saos.org.pl/judgments/516311
 532130|2024-04-23|SO|III Ca 651/22|Uzasadnienie|27|https://www.saos.org.pl/judgments/532130
 529792|2023-12-19|SO|III Ca 330/22|Uzasadnienie|27|https://www.saos.org.pl/judgments/529792

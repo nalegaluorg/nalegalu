@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2018-05-10 |
 | Data wydania | 2018-06-06 |
-| Ostatnia zmiana | 2026-03-25 |
+| Ostatnia zmiana | 2026-12-15 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180001089) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2018/1089/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne
@@ -47,27 +47,28 @@ source: pdf
     - **e)** osoby prawne, jeżeli podmioty, o których mowa w lit. a–d, pojedynczo lub wspólnie, bezpośrednio lub pośrednio przez inny podmiot: – finansują je w ponad 50 % lub – posiadają ponad połowę udziałów albo akcji, lub – dysponują większością głosów na zgromadzeniu wspólników albo na walnym zgromadzeniu, także jako zastawnik albo użytkownik, bądź w zarządzie tej osoby prawnej, także na podstawie porozumień z innymi osobami, lub – są uprawnione do powoływania lub odwoływania większości członków zarządu lub rady nadzorczej tej osoby prawnej, także na podstawie porozumień z innymi osobami, lub – mają prawo do całego albo części mienia tej osoby prawnej, lub – na podstawie umów zarządzają tą osobą prawną lub osoba prawna przekazuje im zysk – o ile przygotowują lub realizują Przedsięwzięcia,
     - **f)** osoby prawne, w których więcej niż połowę członków zarządu stanowią członkowie zarządu lub rady nadzorczej podmiotów, o których mowa w lit.
 
-- **3)** Inwestycji – należy przez to rozumieć budowę lotniska użytku publicznego w rozumieniu art. 54 ust. 2 ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze (Dz. U. z 2023 r. poz. 2110 oraz z 2024 r. poz. 731 i 1222) wraz z obiektami, urządzeniami, wyposażeniem, sieciami i instalacjami służącymi do jego budowy, przebudowy, remontu, utrzymania, użytkowania, zmiany sposobu użytkowania, eksploatacji lub rozbiórki oraz innymi inwestycjami, w szczególności wraz z: poz. 266, 834 i 859),
-    - **a)** drogami publicznymi w rozumieniu art. 1 ustawy z dnia 21 marca 1985 r. o drogach publicznych (Dz. U. z 2024 r. poz. 320 i 1222),
-    - **b)** sieciami przesyłowymi i sieciami dystrybucyjnymi w rozumieniu przepisów ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2024 r.
-    - **c)** drogami kolejowymi w rozumieniu art. 4 pkt 1a ustawy z dnia 28 marca 2003 r. o transporcie kolejowym (Dz. U. z 2024 r. poz. 697 i 731),
+- **3)** Inwestycji – należy przez to rozumieć budowę lotniska użytku publicznego w rozumieniu art. 54 ust. 2 ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze (Dz. U. z 2025 r. poz. 1431 i 1668 oraz z 2026 r. poz. 176, 607, 864 i 1157) wraz z obiektami, urządzeniami, wyposażeniem, sieciami i instalacjami służącymi do jego budowy, przebudowy, remontu, utrzymania, użytkowania, zmiany sposobu użytkowania, eksploatacji lub rozbiórki oraz innymi inwestycjami, w szczególności wraz z:
+    - **a)** drogami publicznymi w rozumieniu art. 1 ustawy z dnia 21 marca 1985 r. o drogach publicznych (Dz. U. z 2025 r. poz. 889 oraz z 2026 r. poz. 815 i
+
+- **982)** , poz. 43, 516, 607 i 900), poz. 41, 815 i 912),
+    - **b)** sieciami przesyłowymi i sieciami dystrybucyjnymi w rozumieniu przepisów ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2026 r.
+    - **c)** drogami kolejowymi w rozumieniu art. 4 pkt 1a ustawy z dnia 28 marca 2003 r. o transporcie kolejowym (Dz. U. z 2025 r. poz. 1234 oraz z 2026 r.
     - **d)** urządzeniami i obiektami do obsługi ruchu lotniczego w rozumieniu art. 2 pkt 8 ustawy z dnia 12 lutego 2009 r. o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie lotnisk użytku publicznego (Dz. U. z 2024 r. poz. 1464),
-    - **e)** urządzeniami wodnymi w rozumieniu art. 16 pkt 65 ustawy z dnia 20 lipca 2017 r. – Prawo wodne (Dz. U. z 2024 r. poz. 1087, 1089 i 1473),
-    - **f)** rurociągami ropy naftowej lub produktów naftowych wraz z infrastrukturą niezbędną do obsługi w rozumieniu ustawy z dnia 22 lutego 2019 r. o przygotowaniu i realizacji strategicznych inwestycji w sektorze naftowym (Dz. U. z 2024 r. poz. 405 i 834) – jeżeli są one przestrzennie oraz funkcjonalnie powiązane z projektowanym lotniskiem;
+    - **e)** urządzeniami wodnymi w rozumieniu art. 16 pkt 65 ustawy z dnia 20 lipca 2017 r. – Prawo wodne (Dz. U. z 2025 r. poz. 960, z późn. zm. ),
+    - **f)** rurociągami ropy naftowej lub produktów naftowych wraz z infrastrukturą niezbędną do obsługi w rozumieniu ustawy z dnia 22 lutego 2019 r. o przygotowaniu i realizacji strategicznych inwestycji w sektorze naftowym (Dz. U. z 2024 r. poz. 1839) – jeżeli są one przestrzennie oraz funkcjonalnie powiązane z projektowanym lotniskiem;
 
 - **4)** Inwestycji Towarzyszącej – należy przez to rozumieć inwestycje celu publicznego określone w przepisach wydanych na podstawie art. 118;
 - **5)** nieruchomości o nieuregulowanym stanie prawnym – należy przez to rozumieć nieruchomość, dla której, ze względu na brak księgi wieczystej, zbioru dokumentów albo innych dokumentów, nie można ustalić osób, którym przysługują do niej prawa rzeczowe, a także nieruchomość, której dotychczasowy właściciel lub użytkownik wieczysty nieruchomości nie żyje a spadkobiercy nie wykazali prawa do spadku;
 - **6)** Pełnomocniku – należy przez to rozumieć Pełnomocnika Rządu do spraw Centralnego Portu Komunikacyjnego;
-- **7)** Programie – należy przez to rozumieć program wieloletni w rozumieniu ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2024 r. poz. 1530 i
-- **1572)** , niestanowiący programu rozwoju w rozumieniu przepisów o zasadach prowadzenia polityki rozwoju, obejmujący Inwestycję, Inwestycje Towarzyszące oraz inne zadania, w tym finansowane z budżetu państwa, określający terminy ich realizacji oraz łączne nakłady z budżetu państwa na ich realizację;
+- **7)** Programie – należy przez to rozumieć program wieloletni w rozumieniu ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, z późn. zm. ), niestanowiący programu rozwoju w rozumieniu przepisów o zasadach prowadzenia polityki rozwoju, obejmujący Inwestycję, Inwestycje Towarzyszące oraz inne zadania, w tym finansowane z budżetu państwa, określający terminy ich realizacji oraz łączne nakłady z budżetu państwa na ich realizację;
 - **8)** (uchylony)
 - **9)** sieciach – należy przez to rozumieć, stanowiące cele publiczne, sieci przesyłowe oraz dystrybucyjne energii elektrycznej, gazu, ciepła, wody, pary, ropy naftowej, produktów naftowych lub innych płynów albo gazów, sieci telekomunikacyjne, a także sieci kanalizacyjne;
 - **10)** Spółce Celowej – należy przez to rozumieć spółkę z ograniczoną odpowiedzialnością utworzoną przez Skarb Państwa w celu zapewnienia przygotowania i realizacji Programu oraz koordynacji i kontroli realizacji Przedsięwzięć;
-- **10a)** Strategicznym Studium Lokalizacyjnym – należy przez to rozumieć plan ustalający inwestycje celu publicznego o znaczeniu ponadlokalnym w rozumieniu art. 39 ust. 5 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym (Dz. U. z 2024 r. poz. 1130), określający w szczególności charakter i ramy przestrzenne:
+- **10a)** Strategicznym Studium Lokalizacyjnym – należy przez to rozumieć plan ustalający inwestycje celu publicznego o znaczeniu ponadlokalnym w rozumieniu art. 39 ust. 5 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym (Dz. U. z 2026 r. poz. 538, 781, 864 i 912), określający w szczególności charakter i ramy przestrzenne:
     - **a)** Inwestycji, Inwestycji Towarzyszących lub innych Przedsięwzięć, których inwestorem jest Spółka Celowa lub spółka, o której mowa w art. 15 ust. 1, lub
     - **b)** Inwestycji Towarzyszących lub innych Przedsięwzięć, których inwestorem nie jest Spółka Celowa lub spółka, o której mowa w art. 15 ust. 1;
 
-- **11)** Wykonawcy – należy przez to rozumieć wykonawcę umowy zawartej na podstawie ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2024 r. poz. 1320), ustawy z dnia 19 grudnia 2008 r. o partnerstwie publiczno-prywatnym (Dz. U. z 2023 r. poz. 1637) albo ustawy z dnia 21 października 2016 r. o umowie koncesji na roboty budowlane lub usługi (Dz. U. z 2023 r. poz. 140), której przedmiotem jest dostawa usługi lub roboty budowlane niezbędne do przygotowania lub wykonania Przedsięwzięć;
+- **11)** Wykonawcy – należy przez to rozumieć wykonawcę umowy zawartej na podstawie ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2026 r. poz. 793), ustawy z dnia 19 grudnia 2008 r. o partnerstwie publiczno-prywatnym (Dz. U. z 2023 r. poz. 1637 oraz z 2026 r. poz. 426) albo ustawy z dnia 21 października 2016 r. o umowie koncesji na roboty budowlane lub usługi (Dz. U. z 2025 r. poz. 1688), której przedmiotem jest dostawa usługi lub roboty budowlane niezbędne do przygotowania lub wykonania Przedsięwzięć;
 - **12)** Zasadach Zarządzania – należy przez to rozumieć ujednolicone warunki i procedury wdrażania Przedsięwzięć, określające zasady zarządzania Przedsięwzięciami, w tym zasady i tryb nadzoru nad realizacją Przedsięwzięć przez Inwestorów, informowania przez Wykonawców o postępach w realizacji Przedsięwzięć oraz zasad współpracy i wymiany informacji pomiędzy Inwestorami;
 - **13)** Zasobie – należy przez to rozumieć nieruchomości będące własnością Spółki Celowej oraz nieruchomości Skarbu Państwa:
     - **a)** wobec których Spółka Celowa jest uprawniona z tytułu użytkowania wieczystego lub
@@ -75,9 +76,9 @@ source: pdf
 
 **Art. 3.**
 
-1. Realizacja Inwestycji i Inwestycji Towarzyszących stanowi cel publiczny w rozumieniu przepisów ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2024 r. poz. 1145 i 1222).
+1. Realizacja Inwestycji i Inwestycji Towarzyszących stanowi cel publiczny w rozumieniu przepisów ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2026 r. poz. 399, 875 i 912).
 
-2. W sprawach nieuregulowanych niniejszą ustawą, stosuje się odpowiednio przepisy ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2024 r. poz. 725, 834 i 1222), ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami oraz ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572).
+2. W sprawach nieuregulowanych niniejszą ustawą, stosuje się odpowiednio przepisy ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2026 r. poz. 524, 605, 646 i 1161), ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami oraz ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).
 
 3. Na obszarze objętym:
 
@@ -107,7 +108,7 @@ source: pdf
 - **4)** zatwierdzanie Zasad Zarządzania oraz ich zmian oraz nadzór nad ich przestrzeganiem;
 - **5)** dążenie do zapewnienia jednolitego stosowania przepisów ustawy;
 - **6)** wyrażanie zgody na zlecenie, w drodze porozumienia, przez Spółkę Celową wykonywania jej zadań związanych z gospodarowaniem Zasobem;
-- **7)** w przypadku nabycia lub wywłaszczenia nieruchomości w celu realizacji Inwestycji lub Inwestycji Towarzyszącej albo nabycia nieruchomości na szczególnych zasadach określonych w art. 29b ust. 1 pkt 1 i pkt 2 lit. a, występowanie, w sytuacji wystąpienia szczególnych okoliczności, z wnioskiem o przyznanie emerytury, renty rolniczej z tytułu niezdolności do pracy lub renty rodzinnej rolnikowi lub domownikowi lub członkom rodziny zmarłego rolnika lub domownika, o których mowa w art. 55 ustawy z dnia 20 grudnia 1990 r. o ubezpieczeniu społecznym rolników (Dz. U. z 2024 r. poz. 90 i 1243);
+- **7)** w przypadku nabycia lub wywłaszczenia nieruchomości w celu realizacji Inwestycji lub Inwestycji Towarzyszącej albo nabycia nieruchomości na szczególnych zasadach określonych w art. 29b ust. 1 pkt 1 i pkt 2 lit. a, występowanie, w sytuacji wystąpienia szczególnych okoliczności, z wnioskiem o przyznanie emerytury, renty rolniczej z tytułu niezdolności do pracy lub renty rodzinnej rolnikowi lub domownikowi lub członkom rodziny zmarłego rolnika lub domownika, o których mowa w art. 55 ustawy z dnia 20 grudnia 1990 r. o ubezpieczeniu społecznym rolników (Dz. U. z 2025 r. poz. 1770);
 - **8)** przyjmowanie, w drodze zarządzenia, aktów podlegających strategicznej ocenie oddziaływania na środowisko;
 - **9)** reprezentowanie Skarbu Państwa w zakresie spraw określonych w ustawie.
 
@@ -121,7 +122,7 @@ source: pdf
 
 2. Organy administracji publicznej oraz jednostki im podległe i przez nie nadzorowane są obowiązane do współdziałania i udzielania pomocy Pełnomocnikowi, w szczególności przez udostępnianie mu informacji i dokumentów niezbędnych do realizacji jego zadań.
 
-3. Pełnomocnik może występować do właściwych organów administracji rządowej, wskazując problemy należące do obszaru jego właściwości, których rozwiązanie należy do kompetencji tych organów, z wnioskiem o rozpatrzenie sprawy i zajęcie stanowiska. Organy zajmują stanowisko w sprawie przedstawionej przez Pełnomocnika niezwłocznie, nie później niż w terminie miesiąca od dnia otrzymania wniosku.
+3. Pełnomocnik może występować do właściwych organów administracji rządowej, wskazując problemy należące do obszaru jego właściwości, których rozwiązanie należy do kompetencji tych organów, z wnioskiem o rozpatrzenie sprawy i zajęcie stanowiska. Organy zajmują stanowisko w sprawie przedstawionej przez Pełnomocnika niezwłocznie, niepóźniej niż w terminie miesiąca od dnia otrzymania wniosku.
 
 4. Pełnomocnik, w celu właściwej realizacji powierzonych mu zadań, może współpracować z organami publicznymi, państwowymi osobami prawnymi, osobami prawnymi z udziałem Skarbu Państwa oraz organizacjami pozarządowymi i innymi jednostkami organizacyjnymi.
 
@@ -133,7 +134,7 @@ source: pdf
 
 1.
 
-3. Do pracowników powołanych w skład zespołów, o których mowa w ust. 1, stosuje się przepisy ustawy z dnia 16 września 1982 r. o pracownikach urzędów państwowych (Dz. U. z 2023 r. poz. 1917), ustawy z dnia 21 listopada 2008 r. o służbie cywilnej (Dz. U. z 2024 r. poz. 409) oraz ustawy z dnia 21 listopada 2008 r. o pracownikach samorządowych (Dz. U. z 2024 r. poz. 1135).
+3. Do pracowników powołanych w skład zespołów, o których mowa w ust. 1, stosuje się przepisy ustawy z dnia 16 września 1982 r. o pracownikach urzędów państwowych (Dz. U. z 2025 r. poz. 1459 oraz z 2026 r. poz. 26 i 160), ustawy z dnia 21 listopada 2008 r. o służbie cywilnej (Dz. U. z 2026 r. poz. 590) oraz ustawy z dnia 21 listopada 2008 r. o pracownikach samorządowych (Dz. U. z 2024 r. poz. 1135).
 
 **Art. 9.** (uchylony)
 
@@ -159,7 +160,7 @@ source: pdf
 
 3. Do udzielania zamówień lub organizowania konkursów przez Spółkę Celową mają zastosowanie przepisy o zamówieniach publicznych, umowie koncesji na roboty budowalne lub usługi oraz o partnerstwie publiczno-prywatnym.
 
-4. Przepisy ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych stosuje się do udzielania zamówień lub organizowania konkursów o wartości równej lub przekraczającej progi unijne, o których mowa w art. 3 tej ustawy, udzielanych przez Spółkę Celową i spółkę, o której mowa w art. 15 ust. 1. Spółka Celowa i spółka, o której mowa w art. 15 ust. 1, wzywają wykonawcę zgodnie z art. 107 ust. 2 lub art. 128 ust. 1 ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych nie więcej niż trzykrotnie.
+4. Przepisy ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych stosuje się do udzielania zamówień lub organizowania konkursów o wartości równej lub przekraczającej progi unijne, o których mowa w art. 3 tej ustawy, udzielanych przez Spółkę Celową i spółkę, o której mowa w art. 15 ust. 1. Spółka Celowa i spółka, o której mowa w art. 15 ust. 1, wzywają wykonawcę zgodnie z art. 107 ust. 2 lub art. 128 ust. 1 ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych niewięcej niż trzykrotnie.
 
 **Art. 12a.**
 
@@ -171,20 +172,20 @@ source: pdf
     - **a)** kryteriami jakościowymi, w szczególności odnoszącymi się do aspektów środowiskowych lub społecznych, oraz ceną lub kosztem,
     - **b)** ceną lub kosztem;
 
-- **4)** nie udostępnia informacji stanowiących tajemnicę przedsiębiorstwa w rozumieniu ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji (Dz. U. z 2022 r. poz. 1233), jeżeli nie później niż w terminie składania ofert lub wniosków o dopuszczenie do udziału w postępowaniu podmiot zainteresowany realizacją zamówienia zastrzegł, że nie mogą być one udostępniane, oraz wykazał, że zastrzeżone informacje stanowią tajemnicę przedsiębiorstwa, z tym że nie można zastrzec informacji dotyczącej nazwy albo imienia i nazwiska podmiotu zainteresowanego realizacją zamówienia, informacji o siedzibie, miejscu prowadzenia działalności gospodarczej lub miejscu zamieszkania tego podmiotu, a także informacji o cenie lub koszcie zawartych w ofercie;
+- **4)** nie udostępnia informacji stanowiących tajemnicę przedsiębiorstwa w rozumieniu ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji (Dz. U. z 2026 r. poz. 85), jeżeli niepóźniej niż w terminie składania ofert lub wniosków o dopuszczenie do udziału w postępowaniu podmiot zainteresowany realizacją zamówienia zastrzegł, że nie mogą być one udostępniane, oraz wykazał, że zastrzeżone informacje stanowią tajemnicę przedsiębiorstwa, z tym że nie można zastrzec informacji dotyczącej nazwy albo imienia i nazwiska podmiotu zainteresowanego realizacją zamówienia, informacji o siedzibie, miejscu prowadzenia działalności gospodarczej lub miejscu zamieszkania tego podmiotu, a także informacji o cenie lub koszcie zawartych w ofercie;
 - **5)** niezwłocznie zamieszcza na swojej stronie internetowej informację o udzieleniu zamówienia, podając nazwę albo imię i nazwisko podmiotu, z którym zawarł umowę o realizację zamówienia, albo informację o nieudzieleniu zamówienia.
 
 2. Osoby wykonujące, po stronie zamawiającego, czynności związane z przeprowadzeniem postępowania o udzielenie zamówienia, o którym mowa w ust. 1, lub osoby mogące wpłynąć na wynik tego postępowania, lub osoby udzielające zamówienia podlegają wyłączeniu z dokonywania tych czynności w przypadkach określonych w ustawie z dnia 11 września 2019 r. – Prawo zamówień publicznych i składają oświadczenia o braku konfliktu interesów w okolicznościach i w sposób w niej wskazanych.
 
 3. Zamawiający, o którym mowa w art. 12 ust. 4, może ograniczyć dostęp do informacji związanych z postępowaniem o udzielenie zamówienia, o którym mowa w ust. 1, jeżeli jest to uzasadnione istotnym interesem bezpieczeństwa państwa, a tego interesu nie można zagwarantować w inny sposób, bądź jeżeli informacje te są objęte tajemnicą przedsiębiorstwa tego zamawiającego.
 
-**Art. 13.** Zarząd Spółki Celowej składa się z nie więcej niż 5 osób.
+**Art. 13.** Zarząd Spółki Celowej składa się z niewięcej niż 5 osób.
 
 **Art. 14.**
 
 1. W Spółce Celowej może zostać ustanowiona Rada Nadzorcza. W takim przypadku Rada Nadzorcza Spółki Celowej:
 
-- **1)** składa się z nie więcej niż 7 osób;
+- **1)** składa się z niewięcej niż 7 osób;
 - **2)** opracowuje i udziela zarządowi Spółki Celowej wytycznych dotyczących działalności Spółki Celowej w zakresie realizacji celów określonych w ustawie lub akcie założycielskim;
 - **3)** uchyla uchwały zarządu Spółki Celowej niezgodne z przepisami prawa, postanowieniami aktu założycielskiego, Programem lub Dokumentem Wdrażającym.
 
@@ -252,9 +253,9 @@ source: pdf
 
 2. Organy administracji publicznej, spółki prawa handlowego będące państwowymi osobami prawnymi, podmioty gospodarujące nieruchomościami stanowiącymi własność Skarbu Państwa oraz Agencja Restrukturyzacji i Modernizacji Rolnictwa są obowiązane do nieodpłatnego udostępniania Pełnomocnikowi i Spółce Celowej danych niezbędnych do realizacji ich zadań, w tym danych zawartych w prowadzonych przez te organy i podmioty rejestrach, ewidencjach i wykazach, w szczególności danych dotyczących nakładów na nieruchomości.
 
-3. Udostępnienie danych, o którym mowa w ust. 2, następuje na wniosek Pełnomocnika lub Spółki Celowej w terminie nie dłuższym niż 30 dni od dnia otrzymania wniosku. Udostępnienie danych nie może naruszać przepisów dotyczących udostępniania danych objętych tajemnicą przedsiębiorstwa oraz innych tajemnic ustawowo chronionych.
+3. Udostępnienie danych, o którym mowa w ust. 2, następuje na wniosek Pełnomocnika lub Spółki Celowej w terminie niedłuższym niż 30 dni od dnia otrzymania wniosku. Udostępnienie danych nie może naruszać przepisów dotyczących udostępniania danych objętych tajemnicą przedsiębiorstwa oraz innych tajemnic ustawowo chronionych.
 
-4. W zakresie niezbędnym do realizacji Inwestycji Spółka Celowa jest uprawniona do dostępu i wykorzystywania danych z ewidencji gruntów i budynków oraz rejestru cen nieruchomości, o których mowa w ustawie z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151).
+4. W zakresie niezbędnym do realizacji Inwestycji Spółka Celowa jest uprawniona do dostępu i wykorzystywania danych z ewidencji gruntów i budynków oraz rejestru cen nieruchomości, o których mowa w ustawie z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151 i 1824 oraz z 2025 r. poz. 1019, 1542 i 1792).
 
 **Art. 17a.**
 
@@ -305,7 +306,7 @@ source: pdf
 
 8. W przypadku, gdy umowy, o których mowa w ust. 7, zawierane są w trybie zamówień publicznych, zgodnie z przepisami ustawy z dnia 19 grudnia 2008 r. o partnerstwie publiczno-prywatnym lub ustawy z dnia 21 października 2016 r. o umowie koncesji na roboty budowlane lub usługi, oferta niezgodna ze standardami określonymi w Zasadach Zarządzania, jako oferta, której treść nie odpowiada odpowiednio treści dokumentów zamówienia lub dokumentom koncesji, podlega odrzuceniu.
 
-9. Na wniosek Pełnomocnika minister właściwy do spraw rozwoju regionalnego może zmienić Wytyczne, o których mowa w art. 5 ustawy z dnia 11 lipca 2014 r. o zasadach realizacji programów w zakresie polityki spójności finansowanych w perspektywie finansowej 2014–2020 (Dz. U. z 2020 r. poz. 818) oraz w art. 5 ust. 1 ustawy z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021–2027 (Dz. U. poz. 1079), w celu uwzględnienia w nich Zasad Zarządzania albo ich zmian.
+9. Na wniosek Pełnomocnika minister właściwy do spraw rozwoju regionalnego może zmienić Wytyczne, o których mowa w art. 5 ustawy z dnia 11 lipca 2014 r. o zasadach realizacji programów w zakresie polityki spójności finansowanych w perspektywie finansowej 2014–2020 (Dz. U. z 2020 r. poz. 818) oraz w art. 5 ust. 1 ustawy z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021–2027 (Dz. U. z 2025 r. poz. 1733 i 1844 oraz z 2026 r. poz. 912), w celu uwzględnienia w nich Zasad Zarządzania albo ich zmian.
 
 **Art. 21.**
 
@@ -336,9 +337,9 @@ source: pdf
 
 2. Pełnomocnik informuje Prezesa Rady Ministrów o zagrożeniach dla realizacji powierzonych zadań.
 
-**Art. 24.** Spółka Celowa przedkłada Pełnomocnikowi, cyklicznie, nie rzadziej niż raz na pół roku – w terminie do dnia 31 sierpnia za pierwsze półrocze oraz do dnia 28 lutego roku następnego za drugie półrocze, i każdorazowo na jego żądanie we wskazanym terminie, raporty o postępie realizacji Programu i ryzykach związanych z wdrażaniem Programu.
+**Art. 24.** Spółka Celowa przedkłada Pełnomocnikowi, cyklicznie, nierzadziej niż raz na pół roku – w terminie do dnia 31 sierpnia za pierwsze półrocze oraz do dnia 28 lutego roku następnego za drugie półrocze, i każdorazowo na jego żądanie we wskazanym terminie, raporty o postępie realizacji Programu i ryzykach związanych z wdrażaniem Programu.
 
-**Art. 25.** Pozostali Inwestorzy przedkładają Spółce Celowej, cyklicznie, nie rzadziej niż raz na pół roku, i każdorazowo na jej żądanie, we wskazanym terminie, raporty o postępie realizacji Przedsięwzięć i ryzykach związanych z ich przygotowaniem i realizacją.
+**Art. 25.** Pozostali Inwestorzy przedkładają Spółce Celowej, cyklicznie, nierzadziej niż raz na pół roku, i każdorazowo na jej żądanie, we wskazanym terminie, raporty o postępie realizacji Przedsięwzięć i ryzykach związanych z ich przygotowaniem i realizacją.
 
 **Art. 26.** Złożenie raportu przez Spółkę Celową po terminie, o którym mowa w art. 24, stanowi podstawę do odmowy udzielenia absolutorium zarządowi Spółki Celowej.
 
@@ -362,18 +363,24 @@ source: pdf
 
 3. W rozporządzeniu, o którym mowa w ust. 1, określa się dzień rozpoczęcia i dzień zakończenia obowiązywania każdej z zasad, o których mowa w ust. 1 pkt 1 i 3, z zastrzeżeniem, że okres obowiązywania zasad dla danego obszaru wynosi:
 
-- **1)** nie dłużej niż 4 lata – dla zasad, o których mowa w ust. 1 pkt 1;
-- **2)** nie dłużej niż 5 lat – dla zasad, o których mowa w ust. 1 pkt 3.
+- **1)** niedłużej niż 8 lat – dla zasad, o których mowa w ust. 1 pkt 1;
+- **2)** niedłużej niż 5 lat – dla zasad, o których mowa w ust. 1 pkt 3.
 
 4. Rozporządzenie, o którym mowa w ust. 1, obejmuje całe działki ewidencyjne.
 
-5. Wydając rozporządzenie, o którym mowa w ust. 1, uwzględnia się ustalenia rządowych dokumentów strategicznych, Programu oraz Strategicznego Studium Lokalizacyjnego, jeżeli zostały przyjęte, wyznaczając obszar niezbędny do zapewnienia prawidłowego przygotowania Inwestycji oraz zapewnienia optymalnych warunków rozwoju społeczno-gospodarczego oraz przestrzennego na obszarze otoczenia CPK w sposób możliwie zwarty. [6. W przypadku gdy rozporządzenie, o którym mowa w ust. 1, wprowadza zakaz, o którym mowa w art. 29 ust. 1 pkt 4 lub 10, odpowiednio decyzje wydane na podstawie art. 50 i art. 59 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym, dotyczące nieruchomości lub ich części znajdujących się na obszarze objętym rozporządzeniem, o którym mowa w ust. 1, lub uchwały lokalizacyjne, o których mowa w art. 7 ust. 1 i art. 20 ustawy z dnia 5 lipca 2018 r. o ułatwieniach w przygotowaniu i realizacji inwestycji mieszkaniowych oraz inwestycji towarzyszących (Dz. U. z 2024 r. poz. 195), wygasają z dniem wejścia w życie tego rozporządzenia lub jego zmiany, z wyjątkiem decyzji dotyczących rozbudowy, przebudowy, odbudowy istniejących obiektów liniowych.] <6. W przypadku gdy rozporządzenie, o którym mowa w ust. 1, wprowadza zakaz, o którym mowa w art. 29 ust. 1 pkt 4, decyzje wydane na podstawie art. 50 i art. 59 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym, dotyczące nieruchomości lub ich części znajdujących się na obszarze objętym rozporządzeniem, o którym mowa w ust. 1, wygasają z dniem wejścia w życie tego rozporządzenia lub jego zmiany, z wyjątkiem decyzji dotyczących rozbudowy, przebudowy, odbudowy istniejących obiektów liniowych. 59 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym oraz uchwał lokalizacyjnych, o których mowa w art. 7 ust. 1 i art. 20 ustawy z dnia 5 lipca 2018 r. o ułatwieniach w przygotowaniu i realizacji inwestycji mieszkaniowych oraz inwestycji towarzyszących, na podstawie których przed dniem wejścia w życie przepisów wykonawczych wydanych na podstawie ust. 1 wydano decyzje o pozwoleniu na budowę albo dokonano zgłoszeń, o których mowa w art. 30 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, do których właściwy organ nie wniósł sprzeciwu.] <7. Przepisu ust. 6 nie stosuje się do decyzji wydanych na podstawie art. 50 i art. 59 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym, na podstawie których przed dniem wejścia w życie przepisów wykonawczych wydanych na podstawie ust. 1 wydano decyzje o pozwoleniu na budowę albo dokonano zgłoszeń, o których mowa w art. 30 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, do których właściwy organ nie wniósł sprzeciwu.>
+5. Wydając rozporządzenie, o którym mowa w ust. 1, uwzględnia się ustalenia rządowych dokumentów strategicznych, Programu oraz Strategicznego Studium Lokalizacyjnego, jeżeli zostały przyjęte, wyznaczając obszar niezbędny do zapewnienia prawidłowego przygotowania Inwestycji oraz zapewnienia optymalnych warunków rozwoju społeczno-gospodarczego oraz przestrzennego na obszarze otoczenia CPK w sposób możliwie zwarty.
+
+6. W przypadku gdy rozporządzenie, o którym mowa w ust. 1, wprowadza zakaz, o którym mowa w art. 29 ust. 1 pkt 4, decyzje wydane na podstawie art. 50 i art. 59 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym, dotyczące nieruchomości lub ich części znajdujących się na obszarze objętym rozporządzeniem, o którym mowa w ust. 1, wygasają z dniem wejścia w życie tego rozporządzenia lub jego zmiany, z wyjątkiem decyzji dotyczących rozbudowy, przebudowy, odbudowy istniejących obiektów liniowych.
+
+7. Przepisu ust. 6 nie stosuje się do decyzji wydanych na podstawie art. 50 i art. 59 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym, na podstawie których przed dniem wejścia w życie przepisów wykonawczych wydanych na podstawie ust. 1 wydano decyzje o pozwoleniu na budowę albo dokonano zgłoszeń, o których mowa w art. 30 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, do których właściwy organ nie wniósł sprzeciwu.
 
 8. Do stwierdzenia wygaśnięcia decyzji wydanych na podstawie art. 50 i art. 59 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym przepisu art. 162 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego nie stosuje się.
 
 9. W ciągu 30 dni od dnia wejścia w życie rozporządzenia, o którym mowa w ust. 1, lub jego zmiany wójt, burmistrz lub prezydent miasta opracowuje wykaz decyzji, o których mowa w ust. 6.
 
-10. Wykaz, o którym mowa w ust. 9, jest przekazywany właściwym miejscowo organom administracji architektoniczno-budowlanej i nadzoru budowlanego oraz podlega ogłoszeniu na stronie podmiotowej Biuletynu Informacji Publicznej właściwej gminy. [11. W przypadku gdy rozporządzenie, o którym mowa w ust. 1, wprowadza zakaz, o którym mowa w art. 29 ust. 1 pkt 4 lub 10, postępowania wszczęte i niezakończone przed dniem wejścia w życie rozporządzenia, o którym mowa w ust. 1, lub jego zmiany, odpowiednio w sprawie decyzji, o których mowa w art. 50 i art. 59 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym, lub uchwał lokalizacyjnych, o których mowa w art. 7 ust. 1 i art. 20 ustawy z dnia 5 lipca 2018 r. o ułatwieniach w przygotowaniu i realizacji inwestycji mieszkaniowych oraz inwestycji towarzyszących, dotyczące nieruchomości lub jej części znajdujących się na obszarze, objętych rozporządzeniem, o którym mowa w ust. 1, umarza się.] <11. W przypadku gdy rozporządzenie, o którym mowa w ust. 1, wprowadza zakaz, o którym mowa w art. 29 ust. 1 pkt 4, postępowania wszczęte i niezakończone przed dniem wejścia w życie rozporządzenia, o którym mowa w ust. 1, lub jego zmiany, w sprawie decyzji, o których mowa w art. 50 i art. 59 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym, dotyczące nieruchomości lub jej części znajdujących się na obszarze, objętych rozporządzeniem, o którym mowa w ust. 1, umarza się.>
+10. Wykaz, o którym mowa w ust. 9, jest przekazywany właściwym miejscowo organom administracji architektoniczno-budowlanej i nadzoru budowlanego oraz podlega ogłoszeniu na stronie podmiotowej Biuletynu Informacji Publicznej właściwej gminy.
+
+11. W przypadku gdy rozporządzenie, o którym mowa w ust. 1, wprowadza zakaz, o którym mowa w art. 29 ust. 1 pkt 4, postępowania wszczęte i niezakończone przed dniem wejścia w życie rozporządzenia, o którym mowa w ust. 1, lub jego zmiany, w sprawie decyzji, o których mowa w art. 50 i art. 59 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym, dotyczące nieruchomości lub jej części znajdujących się na obszarze, objętych rozporządzeniem, o którym mowa w ust. 1, umarza się.
 
 **Art. 29.**
 
@@ -390,17 +397,19 @@ source: pdf
     - **a)** ustawy z dnia 28 marca 2003 r. o transporcie kolejowym i dotyczących lokalizacji linii kolejowej,
     - **b)** ustawy z dnia 10 kwietnia 2003 r. o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie dróg publicznych (Dz. U. z 2024 r. poz.
 
-- **311)** i dotyczących zezwolenia na realizację inwestycji drogowej, U. z 2024 r. poz. 1410 i 1572) i dotyczących lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej oraz inwestycji towarzyszącej,
+- **311)** i dotyczących zezwolenia na realizację inwestycji drogowej, U. z 2025 r. poz. 1156 oraz z 2026 r. poz. 1097) i dotyczących lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej oraz inwestycji towarzyszącej,
     - **c)** ustawy z dnia 12 lutego 2009 r. o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie lotnisk użytku publicznego i dotyczących zezwolenia na realizację inwestycji w zakresie lotniska użytku publicznego,
-    - **d)** ustawy z dnia 24 kwietnia 2009 r. o inwestycjach w zakresie terminalu regazyfikacyjnego skroplonego gazu ziemnego w Świnoujściu (Dz. U. z 2024 r. poz. 1286) i dotyczących lokalizacji inwestycji w zakresie terminalu oraz inwestycji towarzyszącej,
-    - **e)** ustawy z dnia 7 maja 2010 r. o wspieraniu rozwoju usług i sieci telekomunikacyjnych (Dz. U. z 2024 r. poz. 604, 834 i 1222) i dotyczących lokalizacji regionalnej sieci szerokopasmowej,
-    - **f)** ustawy z dnia 8 lipca 2010 r. o szczególnych zasadach przygotowania do realizacji inwestycji w zakresie budowli przeciwpowodziowych (Dz. U. z 2024 r. poz. 274) i dotyczących pozwolenia na realizację takich inwestycji,
+    - **d)** ustawy z dnia 24 kwietnia 2009 r. o inwestycjach w zakresie terminalu regazyfikacyjnego skroplonego gazu ziemnego w Świnoujściu (Dz. U. z 2025 r. poz. 1222) i dotyczących lokalizacji inwestycji w zakresie terminalu oraz inwestycji towarzyszącej,
+    - **e)** ustawy z dnia 7 maja 2010 r. o wspieraniu rozwoju usług i sieci telekomunikacyjnych (Dz. U. z 2026 r. poz. 562 i 815) i dotyczących lokalizacji regionalnej sieci szerokopasmowej,
+    - **f)** ustawy z dnia 8 lipca 2010 r. o szczególnych zasadach przygotowania do realizacji inwestycji w zakresie budowli przeciwpowodziowych (Dz. U. z 2026 r. poz. 104 i 436) i dotyczących pozwolenia na realizację takich inwestycji,
     - **g)** ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących (Dz.
-    - **h)** ustawy z dnia 24 lipca 2015 r. o przygotowaniu i realizacji strategicznych inwestycji w zakresie sieci przesyłowych (Dz. U. z 2024 r. poz. 1199) i dotyczących lokalizacji lub realizacji inwestycji w zakresie strategicznych inwestycji w zakresie sieci przesyłowych, [i) ustawy z dnia 5 lipca 2018 r. o ułatwieniach w przygotowaniu i realizacji inwestycji mieszkaniowych oraz inwestycji towarzyszących,]
+    - **h)** ustawy z dnia 24 lipca 2015 r. o przygotowaniu i realizacji strategicznych inwestycji w zakresie sieci przesyłowych (Dz. U. z 2024 r. poz. 1199) i dotyczących lokalizacji lub realizacji inwestycji w zakresie strategicznych inwestycji w zakresie sieci przesyłowych,
+    - **i)** (uchylona)
     - **j)** ustawy z dnia 22 lutego 2019 r. o przygotowaniu i realizacji strategicznych inwestycji w sektorze naftowym,
-    - **k)** ustawy z dnia 14 kwietnia 2023 r. o przygotowaniu i realizacji inwestycji w zakresie elektrowni szczytowo-pompowych oraz inwestycji towarzyszących (Dz. U. poz. 1113);
+    - **k)** ustawy z dnia 14 kwietnia 2023 r. o przygotowaniu i realizacji inwestycji w zakresie elektrowni szczytowo-pompowych oraz inwestycji towarzyszących (Dz. U. z 2025 r. poz. 264);
 
-- **9)** zakaz wydawania zgody, o której mowa w art. 46c ust. 3 ustawy z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi (Dz. U. z 2024 r. poz. 924); [10) zakaz podejmowania uchwał lokalizacyjnych, o których mowa w art. 7 ust. 1 i w art. 20 ustawy z dnia 5 lipca 2018 r. o ułatwieniach w przygotowaniu i realizacji inwestycji mieszkaniowych oraz inwestycji towarzyszących.]
+- **9)** zakaz wydawania zgody, o której mowa w art. 46c ust. 3 ustawy z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi (Dz. U. z 2025 r. poz. 1675 oraz z 2026 r. poz. 26 i 791).
+- **10)** (uchylony)
 
 2. Uprawnienie Pełnomocnika do wyrażania zgody, o której mowa w ust. 1 pkt 1, może być wykonane w terminie miesiąca od dnia otrzymania przez Pełnomocnika zawiadomienia o zamiarze ustanowienia ograniczonych praw rzeczowych lub zawarcia umów dzierżawy lub najmu nieruchomości gruntowych Skarbu Państwa oraz umów, które pozwalają na realizację inwestycji na takich nieruchomościach, również inwestycji o charakterze innym niż budowlanym.
 
@@ -430,7 +439,7 @@ source: pdf
 - **1)** remoncie,
 - **2)** przebudowie niezmieniającej funkcji obiektu,
 - **3)** wykonaniu urządzeń budowlanych, obiektów małej architektury oraz przyłączy,
-- **4)** innych robotach budowlanych na istniejącym obiekcie budowlanym, prowadzących wyłącznie do: z 2024 r. poz. 1361) lub zastosowania wysokosprawnej kogeneracji w rozumieniu art. 3 pkt 38 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne,
+- **4)** innych robotach budowlanych na istniejącym obiekcie budowlanym, prowadzących wyłącznie do: z 2026 r. poz. 68, 516, 900 i 912) lub zastosowania wysokosprawnej kogeneracji w rozumieniu art. 3 pkt 38 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne,
     - **a)** przystosowania do potrzeb osób niepełnosprawnych,
     - **b)** poprawy bezpieczeństwa pożarowego,
     - **c)** poprawy warunków sanitarnych,
@@ -484,14 +493,14 @@ source: pdf
 
 16. W przypadku nabycia nieruchomości przez Spółkę Celową z obszaru wskazanego w przepisach wydanych na podstawie art. 28 ust. 1:
 
-- **1)** termin wydania nieruchomości określa się, na wniosek zbywcy, na dzień nie wcześniejszy niż 31 grudnia 2022 r.;
+- **1)** termin wydania nieruchomości określa się, na wniosek zbywcy, na dzień niewcześniejszy niż 31 grudnia 2022 r.;
 - **2)** w okresie od dnia przeniesienia własności nieruchomości do dnia jej wydania zbywca jest uprawniony do korzystania z nieruchomości, w tym pobierania z niej pożytków, na warunkach szczegółowo określonych w umowie;
 - **3)** na żądanie Spółki Celowej w umowie zawiera się zobowiązanie zbywcy do nieodpłatnego udostępnienia nieruchomości Spółce Celowej w przypadku konieczności przeprowadzenia badań przyrodniczych lub badań i pomiarów niezbędnych do przygotowania i realizacji Inwestycji albo Inwestycji Towarzyszącej, w szczególności badań archeologicznych, konserwatorskich, prac geologicznych, oraz ustalania geotechnicznych warunków posadawiania obiektów budowlanych bez wykonywania prac geologicznych;
 - **4)** zbywca jest obowiązany do wydania nieruchomości w terminie i w stanie szczegółowo określonych w umowie.
 
 **Art. 29c.**
 
-1. Spółka Celowa może zawrzeć z osobą zbywającą nieruchomość umowę nieodpłatnej renty w związku z zaprzestaniem prowadzenia działalności rolniczej przez tę osobę, jeżeli nie narusza to zasad prawidłowej gospodarki w zarządzaniu mieniem państwowym, o których mowa w art. 4 ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym (Dz. U. z 2024 r. poz. 125 i 834).
+1. Spółka Celowa może zawrzeć z osobą zbywającą nieruchomość umowę nieodpłatnej renty w związku z zaprzestaniem prowadzenia działalności rolniczej przez tę osobę, jeżeli nie narusza to zasad prawidłowej gospodarki w zarządzaniu mieniem państwowym, o których mowa w art. 4 ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym (Dz. U. z 2026 r. poz. 373).
 
 2. Warunkiem ustanowienia renty jest nabycie przez Spółkę Celową nieruchomości po cenie równej wartości tej nieruchomości określonej w operacie szacunkowym zgodnie z przepisami o gospodarce nieruchomościami.
 
@@ -505,8 +514,9 @@ source: pdf
 
 5. Wysokość renty dla:
 
-- **1)** osoby, która nie osiągnęła wieku 55 lat, jeżeli jest kobietą, albo 60 lat, jeżeli jest mężczyzną – jest ustalana w wysokości najniższej emerytury, o której mowa w ustawie z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2023 r. poz. 1251, 1429 i 1672 oraz z 2024 r. poz. 834, 858 i 1243);
-- **2)** osoby, która osiągnęła wiek 55 lat, jeżeli jest kobietą, albo 60 lat, jeżeli jest mężczyzną – jest ustalana w wysokości minimalnego wynagrodzenia za pracę, o którym mowa w ustawie z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę (Dz. U. z 2020 r. poz. 2207 oraz z 2023 r. poz. 1667).
+- **1)** osoby, która nie osiągnęła wieku 55 lat, jeżeli jest kobietą, albo 60 lat, jeżeli jest mężczyzną – jest ustalana w wysokości najniższej emerytury, o której mowa w ustawie z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2025 r. poz. 1749 oraz z 2026 r. poz. 26 i
+- **425)** ;
+- **2)** osoby, która osiągnęła wiek 55 lat, jeżeli jest kobietą, albo 60 lat, jeżeli jest mężczyzną – jest ustalana w wysokości minimalnego wynagrodzenia za pracę, o którym mowa w ustawie z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę (Dz. U. z 2024 r. poz. 1773).
 
 6. Osoba, na rzecz której ustanowiona została renta, może na wniosek kontynuować podleganie ubezpieczeniu emerytalno-rentowemu, o którym mowa w ustawie z dnia 20 grudnia 1990 r. o ubezpieczeniu społecznym rolników. Przepisu art. 16 ust. 2 pkt 2 ustawy z dnia 20 grudnia 1990 r. o ubezpieczeniu społecznym rolników nie stosuje się.
 
@@ -539,7 +549,7 @@ source: pdf
 
 **Art. 29f.**
 
-1. Szczególne zasady udostępniania nieruchomości na cele badań przyrodniczych dotyczą przeprowadzania badań przyrodniczych niezbędnych do przygotowania i realizacji Inwestycji lub przygotowania obszaru Inwestycji, w szczególności do sporządzenia karty informacyjnej przedsięwzięcia lub raportu o oddziaływaniu przedsięwzięcia na środowisko, o których mowa w ustawie z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2024 r. poz. 1112).
+1. Szczególne zasady udostępniania nieruchomości na cele badań przyrodniczych dotyczą przeprowadzania badań przyrodniczych niezbędnych do przygotowania i realizacji Inwestycji lub przygotowania obszaru Inwestycji, w szczególności do sporządzenia karty informacyjnej przedsięwzięcia lub raportu o oddziaływaniu przedsięwzięcia na środowisko, o których mowa w ustawie z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2026 r. poz. 670, 875, 1097 i 1157).
 
 2. Szczególne zasady udostępniania nieruchomości na cele badań przyrodniczych obejmują:
 
@@ -725,7 +735,7 @@ source: pdf
 
 1. Decyzję o udostępnieniu nieruchomości na cele badań i pomiarów wydaje się w terminie miesiąca od dnia złożenia wniosku, o którym mowa w art. 31f ust. 4.
 
-2. Decyzję o udostępnieniu nieruchomości na cele badań i pomiarów wydaje się na czas określony, nie dłuższy niż 5 lat.
+2. Decyzję o udostępnieniu nieruchomości na cele badań i pomiarów wydaje się na czas określony, niedłuższy niż 5 lat.
 
 3. Decyzji, o której mowa w ust. 1, na wniosek Inwestora, uzasadniony interesem społecznym lub ważnym interesem gospodarczym, nadaje się rygor natychmiastowej wykonalności.
 
@@ -755,13 +765,13 @@ source: pdf
 
 5. Do określenia wysokości odszkodowania przepisy art. 130, art. 134 i art. 135 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami stosuje się odpowiednio.
 
-6. Decyzję o odszkodowaniu wydaje na wniosek właściciela lub użytkownika wieczystego nieruchomości właściwy miejscowo wojewoda w terminie miesiąca od dnia złożenia wniosku. Wniosek, o którym mowa w zdaniu pierwszym, składa się nie później niż w terminie miesiąca od dnia stwierdzenia wystąpienia szkody i nie później niż w terminie 3 miesięcy od dnia zakończenia badań lub pomiarów, o których mowa w art. 31f ust. 1.
+6. Decyzję o odszkodowaniu wydaje na wniosek właściciela lub użytkownika wieczystego nieruchomości właściwy miejscowo wojewoda w terminie miesiąca od dnia złożenia wniosku. Wniosek, o którym mowa w zdaniu pierwszym, składa się niepóźniej niż w terminie miesiąca od dnia stwierdzenia wystąpienia szkody i niepóźniej niż w terminie 3 miesięcy od dnia zakończenia badań lub pomiarów, o których mowa w art. 31f ust. 1.
 
 7. Organem wyższego stopnia w stosunku do właściwego miejscowo wojewody jest minister właściwy do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa.
 
 **Art. 31j.**
 
-1. Do skarg na decyzję, o której mowa w art. 31h ust. 1, stosuje się przepisy ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2024 r. poz. 935), z wyłączeniem art. 61 § 3–6, art. 115– 122 i art. 152 tej ustawy, z tym że:
+1. Do skarg na decyzję, o której mowa w art. 31h ust. 1, stosuje się przepisy ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2026 r. poz. 143 i 846), z wyłączeniem art. 61 § 3–6, art. 115–122 i art. 152 tej ustawy, z tym że:
 
 - **1)** przekazanie akt i odpowiedzi na skargę następuje w terminie 15 dni od dnia wniesienia skargi;
 - **2)** skargę rozpoznaje się w terminie 30 dni od dnia jej wpłynięcia do sądu.
@@ -793,7 +803,7 @@ source: pdf
 - **5)** urządzeń wodnych w rozumieniu ustawy z dnia 20 lipca 2017 r. – Prawo wodne;
 - **6)** rurociągów ropy naftowej lub produktów naftowych wraz z infrastrukturą niezbędną do obsługi w rozumieniu ustawy z dnia 22 lutego 2019 r. o przygotowaniu i realizacji strategicznych inwestycji w sektorze naftowym.
 
-**Art. 39.** Do gruntów rolnych i leśnych objętych decyzją o ustaleniu lokalizacji inwestycji w zakresie CPK nie stosuje się przepisów ustawy z dnia 3 lutego 1995 r. o ochronie gruntów rolnych i leśnych (Dz. U. z 2024 r. poz. 82).
+**Art. 39.** Do gruntów rolnych i leśnych objętych decyzją o ustaleniu lokalizacji inwestycji w zakresie CPK nie stosuje się przepisów ustawy z dnia 3 lutego 1995 r. o ochronie gruntów rolnych i leśnych (Dz. U. z 2024 r. poz. 82 oraz z 2026 r. poz. 781, 875 i 1155).
 
 **Art. 40.**
 
@@ -823,7 +833,7 @@ source: pdf
 - **2)** Ministra Obrony Narodowej w zakresie realizacji potrzeb obronnych państwa;
 - **3)** Prezesa Urzędu Lotnictwa Cywilnego;
 - **4)** Polskiej Agencji Żeglugi Powietrznej dotyczącej organizacji ruchu lotniczego na lotnisku i w jego rejonie ze wskazaniem wpływu na ruch prowadzony z istniejących sąsiednich lotnisk, a także odnośnie do rodzaju, sposobu i kosztów zapewniania służb żeglugi powietrznej;
-- **5)** ministra właściwego do spraw zdrowia – w odniesieniu do Inwestycji lokalizowanej w miejscowościach uzdrowiskowych, zgodnie z przepisami ustawy z dnia 28 lipca 2005 r. o lecznictwie uzdrowiskowym, uzdrowiskach i obszarach ochrony uzdrowiskowej oraz o gminach uzdrowiskowych (Dz. U. z 2024 r. poz. 1420 i 1572);
+- **5)** ministra właściwego do spraw zdrowia – w odniesieniu do Inwestycji lokalizowanej w miejscowościach uzdrowiskowych, zgodnie z przepisami ustawy z dnia 28 lipca 2005 r. o lecznictwie uzdrowiskowym, uzdrowiskach i obszarach ochrony uzdrowiskowej oraz o gminach uzdrowiskowych (Dz. U. z 2025 r. poz. 1135);
 - **6)** ministra właściwego do spraw rozwoju wsi – w odniesieniu do gruntów rolnych oraz rolniczej przestrzeni produkcyjnej;
 - **7)** ministra właściwego do spraw środowiska – w odniesieniu do terenów zagrożonych ruchami masowymi ziemi, występowania złóż kopalin oraz przestrzeni objętych wyznaczonymi terenami górniczymi dla kopalin stanowiących przedmiot działalności wydobywczej;
 - **8)** dyrektora regionalnego zarządu gospodarki wodnej Państwowego Gospodarstwa Wodnego Wody Polskie – w odniesieniu do inwestycji obejmujących wykonanie urządzeń wodnych oraz w odniesieniu do wykonywania obiektów budowlanych lub robót na obszarach bezpośredniego zagrożenia powodzią;
@@ -869,7 +879,7 @@ source: pdf
 
 - **1)** dokonuje podziału oraz połączenia nieruchomości w liniach rozgraniczających teren Inwestycji, zgodnie z wnioskiem Spółki Celowej;
 - **2)** stanowi podstawę uzyskania pozwolenia na budowę i wiąże organ wydający to pozwolenie;
-- **3)** wiąże organ ochrony zabytków przy wydawaniu pozwolenia, o którym mowa w art. 36 ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami (Dz. U. z 2024 r. poz. 1292), zezwolenia na usunięcie drzew i krzewów z obszaru wpisanego do rejestru zabytków oraz określenia sposobu postępowania z zabytkami w przypadku zamknięcia cmentarza;
+- **3)** wiąże organ ochrony zabytków przy wydawaniu pozwolenia, o którym mowa w art. 36 ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami (Dz. U. z 2024 r. poz. 1292 i 1907, z 2025 r. poz. 1168 i 1673 oraz z 2026 r. poz. 483 i 875), zezwolenia na usunięcie drzew i krzewów z obszaru wpisanego do rejestru zabytków oraz określenia sposobu postępowania z zabytkami w przypadku zamknięcia cmentarza;
 - **4)** zobowiązuje do wydania nieruchomości, opróżnienia lokali i innych pomieszczeń oraz uprawnia do faktycznego objęcia nieruchomości w posiadanie przez Spółkę Celową;
 - **5)** stanowi podstawę do dokonywania wpisów w księdze wieczystej i w katastrze nieruchomości.
 
@@ -1053,7 +1063,7 @@ source: pdf
 
 5. W przypadku gdy cel wywłaszczenia powoduje wzrost wartości nieruchomości, wartość nieruchomości określa się według dopuszczalnego sposobu użytkowania wynikającego z celu wywłaszczenia.
 
-6. Analiza wpływu celu wywłaszczenia na wartość nieruchomości stanowi integralny element operatu szacunkowego. Podstawą analizy może być, w szczególności, ekspertyza rynku nieruchomości, o której mowa w art. 47, w zakresie rynku nieruchomości właściwego dla wywłaszczonej nieruchomości.
+6. Analiza wpływu celu wywłaszczenia na wartość nieruchomości stanowi integralny element operatu szacunkowego. Podstawą analizy może być, w szczególności, ekspertyza rynku nieruchomości, o której mowa w art. 47 , w zakresie rynku nieruchomości właściwego dla wywłaszczonej nieruchomości.
 
 7. Oceny faktycznego sposobu zagospodarowania i sposobu użytkowania na potrzeby wyceny nieruchomości dokonuje rzeczoznawca majątkowy, w szczególności na podstawie przeprowadzonych oględzin wywłaszczonej nieruchomości. Protokół z oględzin wraz z dokumentacją fotograficzną dołącza się do operatu szacunkowego.
 
@@ -1071,7 +1081,7 @@ source: pdf
 
 **Art. 64.** W przypadku gdy wywłaszczenie dotyczy nieruchomości zabudowanej budynkiem mieszkalnym lub budynkiem, w którym został wyodrębniony przynajmniej jeden lokal mieszkalny, wysokość odszkodowania przysługującego dotychczasowemu właścicielowi lub użytkownikowi wieczystemu zamieszkałemu w tym budynku albo lokalu, powiększa się o kwotę 10 000 zł w odniesieniu do, odpowiednio, budynku mieszkalnego albo każdego lokalu mieszkalnego znajdującego się na tej nieruchomości.
 
-**Art. 65.** W przypadku gdy dotychczasowy właściciel lub użytkownik wieczysty nieruchomości objętej decyzją o ustaleniu lokalizacji inwestycji w zakresie CPK odpowiednio wyda tę nieruchomość lub wyda nieruchomość i opróżni lokal oraz inne pomieszczenia niezwłocznie, lecz nie później niż w terminie 30 dni od dnia:
+**Art. 65.** W przypadku gdy dotychczasowy właściciel lub użytkownik wieczysty nieruchomości objętej decyzją o ustaleniu lokalizacji inwestycji w zakresie CPK odpowiednio wyda tę nieruchomość lub wyda nieruchomość i opróżni lokal oraz inne pomieszczenia niezwłocznie, lecz niepóźniej niż w terminie 30 dni od dnia:
 
 - **1)** doręczenia zawiadomienia o wydaniu decyzji o ustaleniu lokalizacji inwestycji w zakresie CPK, której nadano rygor natychmiastowej wykonalności,
 - **2)** doręczenia zawiadomienia o nadaniu decyzji o ustaleniu lokalizacji inwestycji w zakresie CPK rygoru natychmiastowej wykonalności,
@@ -1189,10 +1199,10 @@ source: pdf
 
 - **2)** stanowiących własność Skarbu Państwa, zarządzanych przez Państwowe Gospodarstwo Leśne Lasy Państwowe zgodnie z ustawą z dnia 28 września 1991 r. o lasach,
 - **3)** stanowiących własność Skarbu Państwa, zarządzanych przez Państwowe Gospodarstwo Wodne Wody Polskie zgodnie z ustawą z dnia 20 lipca 2017 r. – Prawo wodne,
-- **4)** stanowiących własność Skarbu Państwa, powierzonych Krajowemu Zasobowi Nieruchomości zgodnie z ustawą z dnia 20 lipca 2017 r. o Krajowym Zasobie Nieruchomości (Dz. U. z 2024 r. poz. 1026 i 1089),
-- **5)** stanowiących własność Skarbu Państwa, powierzonych Krajowemu Ośrodkowi Wsparcia Rolnictwa zgodnie z ustawą z dnia 19 października 1991 r. o gospodarowaniu nieruchomościami rolnymi Skarbu Państwa (Dz. U. z 2024 r. poz. 589, 1089 i 1230) – w celu wykonania prac wstępnych, o których mowa w art. 75b, o ile nieruchomości te nie są przedmiotem najmu lub dzierżawy, użyczenia lub innego stosunku zobowiązaniowego, trwałego zarządu lub nie zostały obciążone ograniczonymi prawami rzeczowymi, z wyłączeniem służebności przesyłu.
+- **4)** stanowiących własność Skarbu Państwa, powierzonych Krajowemu Zasobowi Nieruchomości zgodnie z ustawą z dnia 20 lipca 2017 r. o Krajowym Zasobie Nieruchomości (Dz. U. z 2025 r. poz. 834 oraz z 2026 r. poz. 39, 426 i 986),
+- **5)** stanowiących własność Skarbu Państwa, powierzonych Krajowemu Ośrodkowi Wsparcia Rolnictwa zgodnie z ustawą z dnia 19 października 1991 r. o gospodarowaniu nieruchomościami rolnymi Skarbu Państwa (Dz. U. z 2025 r. poz. 826 oraz z 2026 r. poz. 318 i 815) – w celu wykonania prac wstępnych, o których mowa w art. 75b, o ile nieruchomości te nie są przedmiotem najmu lub dzierżawy, użyczenia lub innego stosunku zobowiązaniowego, trwałego zarządu lub nie zostały obciążone ograniczonymi prawami rzeczowymi, z wyłączeniem służebności przesyłu.
 
-2. Warunki wejścia na teren nieruchomości, o których mowa w ust. 1, podmiot, na rzecz którego wydano decyzję o środowiskowych uwarunkowaniach, o której mowa w ust. 1, nie później niż w terminie 30 dni przed planowanym wejściem na teren nieruchomości uzgadnia, w drodze pisemnego porozumienia, z właściwym organem gospodarującym zasobem nieruchomości, Państwowym Gospodarstwem Leśnym Lasy Państwowe, Państwowym Gospodarstwem Wodnym Wody Polskie, Krajowym Zasobem Nieruchomości lub Krajowym Ośrodkiem Wsparcia Rolnictwa.
+2. Warunki wejścia na teren nieruchomości, o których mowa w ust. 1, podmiot, na rzecz którego wydano decyzję o środowiskowych uwarunkowaniach, o której mowa w ust. 1, niepóźniej niż w terminie 30 dni przed planowanym wejściem na teren nieruchomości uzgadnia, w drodze pisemnego porozumienia, z właściwym organem gospodarującym zasobem nieruchomości, Państwowym Gospodarstwem Leśnym Lasy Państwowe, Państwowym Gospodarstwem Wodnym Wody Polskie, Krajowym Zasobem Nieruchomości lub Krajowym Ośrodkiem Wsparcia Rolnictwa.
 
 3. W przypadku niezawarcia porozumienia, o którym mowa w ust. 2, w terminie 30 dni od dnia doręczenia projektu porozumienia właściwym organom gospodarującym zasobem nieruchomości, Państwowemu Gospodarstwu Leśnemu Lasy Państwowe, Państwowemu Gospodarstwu Wodnemu Wody Polskie, Krajowemu Zasobowi Nieruchomości lub Krajowemu Ośrodkowi Wsparcia Rolnictwa, do egzekucji uprawnień, o których mowa w ust. 1, stosuje się przepisy o postępowaniu egzekucyjnym w administracji.
 
@@ -1247,7 +1257,7 @@ source: pdf
 
 **Art. 75f.**
 
-1. Jeżeli realizacja prac wstępnych wymaga zgody wodnoprawnej, zgodę tę wydaje właściwy organ Państwowego Gospodarstwa Wodnego Wody Polskie w terminie nie dłuższym niż 30 dni od dnia złożenia wniosku o jej wydanie. W sprawach dotyczących zgody wodnoprawnej nie stosuje się przepisów art. 396 ust. 1 pkt 7, art. 407 ust. 2 pkt 3 oraz art. 422 pkt 3 ustawy z dnia 20 lipca 2017 r. – Prawo wodne.
+1. Jeżeli realizacja prac wstępnych wymaga zgody wodnoprawnej, zgodę tę wydaje właściwy organ Państwowego Gospodarstwa Wodnego Wody Polskie w terminie niedłuższym niż 30 dni od dnia złożenia wniosku o jej wydanie. W sprawach dotyczących zgody wodnoprawnej nie stosuje się przepisów art. 396 ust. 1 pkt 7, art. 407 ust. 2 pkt 3 oraz art. 422 pkt 3 ustawy z dnia 20 lipca 2017 r. – Prawo wodne.
 
 2. Dla ustalenia stanu prawnego nieruchomości, o których mowa w art. 409 ust. 1 pkt 2 lit. e ustawy z dnia 20 lipca 2017 r. – Prawo wodne, siedziby i adresy właścicieli tych nieruchomości określa się według katastru nieruchomości.
 
@@ -1326,7 +1336,7 @@ source: pdf
 
 **Art. 77.**
 
-1. Jeżeli realizacja Inwestycji wymaga zgody wodnoprawnej, zgodę tę wydaje właściwy organ Państwowego Gospodarstwa Wodnego Wody Polskie w terminie nie dłuższym niż 30 dni od dnia złożenia wniosku o jej wydanie. W sprawach dotyczących zgody wodnoprawnej nie stosuje się przepisów art. 396 ust. 1 pkt 7, art. 407 ust. 2 pkt 3 oraz art. 422 pkt 3 ustawy z dnia 20 lipca 2017 r. – Prawo wodne.
+1. Jeżeli realizacja Inwestycji wymaga zgody wodnoprawnej, zgodę tę wydaje właściwy organ Państwowego Gospodarstwa Wodnego Wody Polskie w terminie niedłuższym niż 30 dni od dnia złożenia wniosku o jej wydanie. W sprawach dotyczących zgody wodnoprawnej nie stosuje się przepisów art. 396 ust. 1 pkt 7, art. 407 ust. 2 pkt 3 oraz art. 422 pkt 3 ustawy z dnia 20 lipca 2017 r. – Prawo wodne.
 
 2. Dla ustalenia stanu prawnego nieruchomości, o których mowa w art. 409 ust. 1 pkt 2 lit. e ustawy z dnia 20 lipca 2017 r. – Prawo wodne, siedziby i adresy właścicieli tych nieruchomości określa się według katastru nieruchomości.
 
@@ -1374,15 +1384,13 @@ source: pdf
 
 **Art. 79.**
 
-1. Państwowe Gospodarstwo Leśne Lasy Państwowe, zarządzające, na podstawie ustawy z dnia 28 września 1991 r. o lasach (Dz. U. z 2024 r. poz. 530 i
-
-- **1473)** , nieruchomościami, w stosunku do których decyzja o ustaleniu lokalizacji inwestycji w zakresie CPK stała się ostateczna, są obowiązane do dokonania wycinki drzew i krzewów oraz ich uprzątnięcia w terminie ustalonym w odrębnym porozumieniu między Państwowym Gospodarstwem Leśnym Lasy Państwowe a Spółką Celową.
+1. Państwowe Gospodarstwo Leśne Lasy Państwowe, zarządzające, na podstawie ustawy z dnia 28 września 1991 r. o lasach (Dz. U. z 2026 r. poz. 663), nieruchomościami, w stosunku do których decyzja o ustaleniu lokalizacji inwestycji w zakresie CPK stała się ostateczna, są obowiązane do dokonania wycinki drzew i krzewów oraz ich uprzątnięcia w terminie ustalonym w odrębnym porozumieniu między Państwowym Gospodarstwem Leśnym Lasy Państwowe a Spółką Celową.
 
 2. Drewno pozyskane z wycinki drzew i krzewów, o której mowa w ust. 1, staje się nieodpłatnie własnością Państwowego Gospodarstwa Leśnego Lasy Państwowe.
 
 3. Koszty wycinki drzew i krzewów oraz ich uprzątnięcia wraz z karpami ponosi Spółka Celowa, w wysokości określonej w porozumieniu, o którym mowa w ust. 1.
 
-**Art. 80.** Do usuwania drzew i krzewów znajdujących się na nieruchomościach objętych ostateczną decyzją o ustaleniu lokalizacji inwestycji w zakresie CPK, z wyjątkiem drzew i krzewów usuwanych z nieruchomości wpisanej do rejestru zabytków, nie stosuje się przepisów ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz. U. z 2024 r. poz. 1478) w zakresie obowiązku uzyskiwania zezwoleń na ich usunięcie, o których mowa w rozdziale 4, oraz opłat z tym związanych.
+**Art. 80.** Do usuwania drzew i krzewów znajdujących się na nieruchomościach objętych ostateczną decyzją o ustaleniu lokalizacji inwestycji w zakresie CPK, z wyjątkiem drzew i krzewów usuwanych z nieruchomości wpisanej do rejestru zabytków, nie stosuje się przepisów ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz. U. z 2026 r. poz. 13, 426, 737 i 912) w zakresie obowiązku uzyskiwania zezwoleń na ich usunięcie, o których mowa w rozdziale 4, oraz opłat z tym związanych.
 
 **Art. 81.**
 
@@ -1390,7 +1398,7 @@ source: pdf
 
 2. Decyzję o zezwoleniu na zajęcie pasa drogowego, o której mowa w art. 40 ust. 1 ustawy z dnia 21 marca 1985 r. o drogach publicznych, wydaje zarządca drogi w terminie 30 dni od dnia złożenia wniosku.
 
-3. Spółka Celowa nie później niż w terminie 30 dni przed planowanym zajęciem terenu, o którym mowa w ust. 1, uzgadnia w drodze pisemnego porozumienia z zarządcą infrastruktury drogowej, kolejowej lub z odpowiednimi podmiotami, o których mowa w art. 212 ust. 1 ustawy z dnia 20 lipca 2017 r. – Prawo wodne, zakres, warunki i termin zajęcia tego terenu.
+3. Spółka Celowa niepóźniej niż w terminie 30 dni przed planowanym zajęciem terenu, o którym mowa w ust. 1, uzgadnia w drodze pisemnego porozumienia z zarządcą infrastruktury drogowej, kolejowej lub z odpowiednimi podmiotami, o których mowa w art. 212 ust. 1 ustawy z dnia 20 lipca 2017 r. – Prawo wodne, zakres, warunki i termin zajęcia tego terenu.
 
 #### Rozdział 9 Postępowanie administracyjne
 
@@ -1429,7 +1437,7 @@ source: pdf
 
 3. Dane, o których mowa w ust. 2, mogą być ustalone również na podstawie innych okoliczności, jeśli są one znane organowi z urzędu lub zostały wskazane przez stronę.
 
-4. W przypadku nieruchomości o nieuregulowanym stanie prawnym lub braku danych w katastrze nieruchomości pozwalających na ustalenie danych osobowych, w szczególności adresu zamieszkania właściciela lub użytkownika wieczystego nieruchomości oraz nie uzyskania tych danych w trybie ust. 3, zawiadomienia dokonuje się w drodze obwieszczenia.
+4. W przypadku nieruchomości o nieuregulowanym stanie prawnym lub braku danych w katastrze nieruchomości pozwalających na ustalenie danych osobowych, w szczególności adresu zamieszkania właściciela lub użytkownika wieczystego nieruchomości oraz nieuzyskania tych danych w trybie ust. 3, zawiadomienia dokonuje się w drodze obwieszczenia.
 
 **Art. 88.**
 
@@ -1506,7 +1514,7 @@ source: pdf
 - **1)** decyzją o środowiskowych uwarunkowaniach lub
 - **2)** postanowieniem, o którym mowa w art. 90 ust. 1 ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko.
 
-**Art. 96.** Do egzekucji obowiązków wynikających z decyzji stosuje się przepisy ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2023 r. poz. 2505, z późn. zm. ).
+**Art. 96.** Do egzekucji obowiązków wynikających z decyzji stosuje się przepisy ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2026 r. poz. 268, 516, 739 i 1003).
 
 #### Rozdział 10 Gospodarowanie nieruchomościami
 
@@ -1573,7 +1581,7 @@ source: pdf
     - **b)** użytkowaniu wieczystym,
     - **c)** umowach i porozumieniach dotyczących nieruchomości lub jej części, w tym umowach zawartych przez właściwy organ,
     - **d)** zgłoszonych roszczeniach wobec nieruchomości lub jej części, jeśli znane są takie informacje,
-    - **e)** toczących się, dotyczących nieruchomości lub sytuowanych na nich obiektów budowlanych, postępowaniach administracyjnych, w tym prowadzonych na podstawie przepisów: – ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, – ustawy z dnia 10 kwietnia 2003 r. o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie dróg publicznych i dotyczących zezwolenia na realizację inwestycji drogowej, – ustawy z dnia 28 marca 2003 r. o transporcie kolejowym i dotyczących lokalizacji linii kolejowej, – ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko, – ustawy z dnia 12 lutego 2009 r. o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie lotnisk użytku publicznego i dotyczących zezwolenia na realizację inwestycji w zakresie lotniska użytku publicznego, – ustawy z dnia 24 kwietnia 2009 r. o inwestycjach w zakresie terminalu regazyfikacyjnego skroplonego gazu ziemnego w Świnoujściu i dotyczących lokalizacji inwestycji w zakresie terminalu oraz inwestycji towarzyszącej, – ustawy z dnia 7 maja 2010 r. o wspieraniu rozwoju usług i sieci telekomunikacyjnych i dotyczących lokalizacji regionalnej sieci szerokopasmowej, – ustawy z dnia 8 lipca 2010 r. o szczególnych zasadach przygotowania do realizacji inwestycji w zakresie budowli przeciwpowodziowych i dotyczących pozwolenia na realizację takich inwestycji, – ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących i dotyczących lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej oraz inwestycji towarzyszącej, – ustawy z dnia 24 lipca 2015 r. o przygotowaniu i realizacji strategicznych inwestycji w zakresie sieci przesyłowych i dotyczących lokalizacji lub realizacji inwestycji w zakresie strategicznych inwestycji w zakresie sieci przesyłowych, – ustawy z dnia 22 lutego 2019 r. o przygotowaniu i realizacji strategicznych inwestycji w sektorze naftowym, [– ustawy z dnia 5 lipca 2018 r. o ułatwieniach w przygotowaniu i realizacji inwestycji mieszkaniowych oraz inwestycji towarzyszących,] – ustawy z dnia 14 kwietnia 2023 r. o przygotowaniu i realizacji inwestycji w zakresie elektrowni szczytowo-pompowych oraz inwestycji towarzyszących,
+    - **e)** toczących się, dotyczących nieruchomości lub sytuowanych na nich obiektów budowlanych, postępowaniach administracyjnych, w tym prowadzonych na podstawie przepisów: – ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, – ustawy z dnia 10 kwietnia 2003 r. o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie dróg publicznych i dotyczących zezwolenia na realizację inwestycji drogowej, – ustawy z dnia 28 marca 2003 r. o transporcie kolejowym i dotyczących lokalizacji linii kolejowej, – ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko, – ustawy z dnia 12 lutego 2009 r. o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie lotnisk użytku publicznego i dotyczących zezwolenia na realizację inwestycji w zakresie lotniska użytku publicznego, – ustawy z dnia 24 kwietnia 2009 r. o inwestycjach w zakresie terminalu regazyfikacyjnego skroplonego gazu ziemnego w Świnoujściu i dotyczących lokalizacji inwestycji w zakresie terminalu oraz inwestycji towarzyszącej, – ustawy z dnia 7 maja 2010 r. o wspieraniu rozwoju usług i sieci telekomunikacyjnych i dotyczących lokalizacji regionalnej sieci szerokopasmowej, – ustawy z dnia 8 lipca 2010 r. o szczególnych zasadach przygotowania do realizacji inwestycji w zakresie budowli przeciwpowodziowych i dotyczących pozwolenia na realizację takich inwestycji, – ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących i dotyczących lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej oraz inwestycji towarzyszącej, – ustawy z dnia 24 lipca 2015 r. o przygotowaniu i realizacji strategicznych inwestycji w zakresie sieci przesyłowych i dotyczących lokalizacji lub realizacji inwestycji w zakresie strategicznych inwestycji w zakresie sieci przesyłowych, – ustawy z dnia 22 lutego 2019 r. o przygotowaniu i realizacji strategicznych inwestycji w sektorze naftowym, – (uchylone) – ustawy z dnia 14 kwietnia 2023 r. o przygotowaniu i realizacji inwestycji w zakresie elektrowni szczytowo-pompowych oraz inwestycji towarzyszących,
     - **f)** toczących się, dotyczących nieruchomości lub sytuowanych na nich obiektów budowlanych, postępowaniach sądowych – jeśli znane są takie informacje;
 
 - **5)** dotychczasowym sposobie zagospodarowania nieruchomości, w tym informacje, czy nieruchomość jest wykorzystywana na cele publiczne, wraz ze wskazaniem tych celów;
@@ -1591,8 +1599,7 @@ source: pdf
     - **b)** na terenach osuwisk oraz terenach zagrożonych ruchami masowymi ziemi,
     - **c)** w odległości mniejszej niż dziesięciokrotność całkowitej wysokości elektrowni wiatrowej w rozumieniu przepisów ustawy z dnia 20 maja 2016 r. o inwestycjach w zakresie elektrowni wiatrowych (Dz. U. z 2024 r. poz. 317),
     - **d)** na obszarze parku narodowego, rezerwatu przyrody, parku krajobrazowego, na obszarze chronionego krajobrazu lub na terenie obszaru Natura 2000,
-    - **e)** na obszarze rewitalizacji lub w jego sąsiedztwie,
-    - **f)** na terenie specjalnej strefy ekonomicznej lub w jej sąsiedztwie,
+    - **e)** na obszarze rewitalizacji lub w jego sąsiedztwie, [f) na terenie specjalnej strefy ekonomicznej lub w jej sąsiedztwie,]
     - **g)** w odległości mniejszej niż bezpieczna odległość od zakładu stwarzającego zagrożenie wystąpienia poważnej awarii przemysłowej – jeśli znane są takie informacje.
 
 6. Wykazy nieruchomości, o których mowa w ust. 1 i 2, zawierają również informacje o tym, czy korzystanie z nieruchomości wiąże się z korzystaniem z pomocy finansowej pochodzącej ze środków finansowych Unii Europejskiej, o ile dane takie są dostępne dla właściwego organu sporządzającego wykaz.
@@ -1712,7 +1719,7 @@ source: pdf
 
 1. Jednostki samorządu terytorialnego, państwowe osoby prawne, spółki Skarbu Państwa, w przypadku uznania, że nieruchomość nie jest niezbędna do realizacji ich zadań, mogą przekazywać na rzecz Zasobu Spółki Celowej, na własność Skarbu Państwa, nieruchomości.
 
-2. Nieruchomości PKP SA, o którym mowa w ustawie z dnia 8 września 2000 r. o komercjalizacji i restrukturyzacji przedsiębiorstwa państwowego „Polskie Koleje Państwowe” (Dz. U. z 2024 r. poz. 561) mogą być:
+2. Nieruchomości PKP SA, o którym mowa w ustawie z dnia 8 września 2000 r. o komercjalizacji i restrukturyzacji przedsiębiorstwa państwowego „Polskie Koleje Państwowe” (Dz. U. z 2026 r. poz. 967) mogą być:
 
 - **1)** zbywane w trybie bezprzetargowym według ceny rynkowej na rzecz Spółki Celowej;
 - **2)** przedmiotem zamiany z nieruchomościami, w stosunku do których Spółka Celowa wykonuje prawo własności i inne prawa rzeczowe na rzecz Skarbu Państwa;
@@ -1981,7 +1988,7 @@ source: pdf
 
 10. W ciągu 3 miesięcy od dnia otrzymania decyzji o środowiskowych uwarunkowaniach wójt, burmistrz lub prezydent miasta opracowuje wykaz decyzji, o których mowa w ust. 1 pkt 3.
 
-11. Wykaz, o którym mowa w ust. 10, jest przekazywany właściwym miejscowo organom administracji architektoniczno-budowlanej i nadzoru budowlanego oraz podlega ogłoszeniu na stronie podmiotowej Biuletynu Informacji Publicznej właściwej gminy.
+11. Wykaz, o którym mowa w ust. 10, jest przekazywany właściwym miejscowo organom administracji architektoniczno--budowlanej i nadzoru budowlanego oraz podlega ogłoszeniu na stronie podmiotowej Biuletynu Informacji Publicznej właściwej gminy.
 
 12. Przepisy ust. 1–11 stosuje się do zmiany przez organ pierwszej instancji decyzji o środowiskowych uwarunkowaniach, o której mowa w art. 71 ust. 1 ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko, dotyczącej Inwestycji Towarzyszącej.
 
@@ -2067,7 +2074,7 @@ source: pdf
 - **4)** wstrzymania ruchu w żegludze śródlądowej lub zagrożenia bezpieczeństwa żeglugi śródlądowej;
 - **5)** utrudnień prowadzenia działań z zakresu ochrony przeciwpowodziowej.
 
-8. Decyzję, o której mowa w ust. 3, wydaje się na czas określony, nie dłuższy niż 3 lata. Decyzji nadaje się rygor natychmiastowej wykonalności.
+8. Decyzję, o której mowa w ust. 3, wydaje się na czas określony, niedłuższy niż 3 lata. Decyzji nadaje się rygor natychmiastowej wykonalności.
 
 **Art. 120h.**
 
@@ -2099,7 +2106,7 @@ source: pdf
 
 3. Do wniosku złożonego przez PKP SA lub PLK SA o wydanie zgody dołącza się opinię Spółki Celowej lub spółki, o której mowa w art. 15 ust. 1.
 
-4. Opinia, o której mowa w ust. 3, jest wydawana na wniosek PKP SA lub PLK SA, o których mowa w ustawie z dnia 8 września 2000 r. o komercjalizacji i restrukturyzacji przedsiębiorstwa państwowego „Polskie Koleje Państwowe”, w terminie nie dłuższym niż 30 dni od dnia otrzymania wniosku o wydanie opinii. Niewydanie opinii w tym terminie traktuje się jako brak zastrzeżeń do wniosku o wydanie zgody, o której mowa w ust. 2.
+4. Opinia, o której mowa w ust. 3, jest wydawana na wniosek PKP SA lub PLK SA, o których mowa w ustawie z dnia 8 września 2000 r. o komercjalizacji i restrukturyzacji przedsiębiorstwa państwowego „Polskie Koleje Państwowe”, w terminie niedłuższym niż 30 dni od dnia otrzymania wniosku o wydanie opinii. Niewydanie opinii w tym terminie traktuje się jako brak zastrzeżeń do wniosku o wydanie zgody, o której mowa w ust. 2.
 
 5. Do czynności prawnych, o których mowa w ust. 2, nie stosuje się art. 38–41 ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym.
 
@@ -2113,7 +2120,7 @@ source: pdf
 
 1. W celu zabezpieczenia prawidłowego przygotowania i realizacji Inwestycji Towarzyszącej, na wniosek Inwestora tej inwestycji, dokonuje się rezerwacji obszaru realizacji takiej inwestycji wskazanego w decyzji o środowiskowych uwarunkowaniach, o której mowa w art. 71 ust. 1 ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko, wydanej na podstawie wniosku Inwestora przez organ pierwszej instancji.
 
-2. Rezerwacji obszaru inwestycji dokonuje wojewoda w planie rezerwacji, wydawanym w formie zarządzenia stanowiącego akt prawa miejscowego, w terminie nie dłuższym niż 30 dni od dnia wpływu wniosku, o którym mowa w ust. 1. Przepis art. 3 § 2 pkt 9 ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi stosuje się.
+2. Rezerwacji obszaru inwestycji dokonuje wojewoda w planie rezerwacji, wydawanym w formie zarządzenia stanowiącego akt prawa miejscowego, w terminie niedłuższym niż 30 dni od dnia wpływu wniosku, o którym mowa w ust. 1. Przepis art. 3 § 2 pkt 9 ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi stosuje się.
 
 3. Przyjęcie planu rezerwacji nie wymaga zgodności z planem ogólnym gminy, miejscowym planem zagospodarowania przestrzennego oraz planem zagospodarowania przestrzennego województwa.
 
@@ -2121,7 +2128,7 @@ source: pdf
 
 - **1)** obszary oddziaływania akustycznego;
 - **2)** obszary oddziaływania elektromagnetycznego;
-- **3)** tereny, na których zgodnie z przepisami art. 73 ust. 4 i 5 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2024 r. poz. 54, 834, 1089 i 1222) nie mogą być lokalizowane zakłady stwarzające zagrożenie wystąpienia poważnej awarii przemysłowej, wielorodzinne budynki mieszkalne, obiekty użyteczności publicznej, budynki zamieszkania zbiorowego, drogi krajowe oraz linie kolejowe o znaczeniu państwowym;
+- **3)** tereny, na których zgodnie z przepisami art. 73 ust. 4 i 5 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2025 r. poz. 647, z późn. zm. ) nie mogą być lokalizowane zakłady stwarzające zagrożenie wystąpienia poważnej awarii przemysłowej, wielorodzinne budynki mieszkalne, obiekty użyteczności publicznej, budynki zamieszkania zbiorowego, drogi krajowe oraz linie kolejowe o znaczeniu państwowym;
 - **4)** tereny leżące w odległości, o której mowa w art. 13i ust. 3 pkt 5 lit. a tiret czternaste–siedemnaste ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym.
 
 5. W planie rezerwacji określa się przebieg Inwestycji Towarzyszącej wynikający z decyzji o środowiskowych uwarunkowaniach, o której mowa w ust. 1, obszar oddziaływania tej inwestycji, w szczególności obszary i tereny, o których mowa w ust. 4, szczególne zasady gospodarowania nieruchomościami, planowania i zagospodarowania przestrzennego oraz realizacji inwestycji celu publicznego.
@@ -2131,7 +2138,7 @@ source: pdf
 7. Rezerwacji obszaru inwestycji dokonuje się:
 
 - **1)** na wniosek Inwestora Inwestycji Towarzyszącej będącego wnioskodawcą wniosku o wydanie decyzji o środowiskowych uwarunkowaniach, o której mowa w ust. 1, do którego dołącza się projekt planu rezerwacji;
-- **2)** do końca ważności decyzji o środowiskowych uwarunkowaniach, o której mowa w ust. 1, lecz nie dłużej niż na okres 6 lat.
+- **2)** do końca ważności decyzji o środowiskowych uwarunkowaniach, o której mowa w ust. 1, lecz niedłużej niż na okres 6 lat.
 
 8. Z dniem wejścia w życie planu rezerwacji do dnia zakończenia jego obowiązywania, w tym jego uchylenia:
 
@@ -2190,7 +2197,8 @@ source: pdf
     - **d)** ustawy z dnia 7 maja 2010 r. o wspieraniu rozwoju usług i sieci telekomunikacyjnych i dotyczących lokalizacji regionalnej sieci szerokopasmowej,
     - **e)** ustawy z dnia 8 lipca 2010 r. o szczególnych zasadach przygotowania do realizacji inwestycji w zakresie budowli przeciwpowodziowych i dotyczących pozwolenia na realizację takich inwestycji,
     - **f)** ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących i dotyczących lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej oraz inwestycji towarzyszącej,
-    - **g)** ustawy z dnia 24 lipca 2015 r. o przygotowaniu i realizacji strategicznych inwestycji w zakresie sieci przesyłowych i dotyczących lokalizacji lub realizacji inwestycji w zakresie strategicznych inwestycji w zakresie sieci przesyłowych, [h) ustawy z dnia 5 lipca 2018 r. o ułatwieniach w przygotowaniu i realizacji inwestycji mieszkaniowych oraz inwestycji towarzyszących i dotyczących lokalizacji lub realizacji inwestycji mieszkaniowych oraz inwestycji towarzyszących,]
+    - **g)** ustawy z dnia 24 lipca 2015 r. o przygotowaniu i realizacji strategicznych inwestycji w zakresie sieci przesyłowych i dotyczących lokalizacji lub realizacji inwestycji w zakresie strategicznych inwestycji w zakresie sieci przesyłowych,
+    - **h)** (uchylona)
     - **i)** ustawy z dnia 22 lutego 2019 r. o przygotowaniu i realizacji strategicznych inwestycji w sektorze naftowym,
     - **j)** ustawy z dnia 14 kwietnia 2023 r. o przygotowaniu i realizacji inwestycji w zakresie elektrowni szczytowo-pompowych oraz inwestycji towarzyszących;
 
@@ -2405,7 +2413,7 @@ source: pdf
 
 4. Przed wydaniem rozporządzenia minister właściwy do spraw transportu występuje do organów wykonawczych jednostek samorządu terytorialnego znajdujących się w przewidywanych granicach obszaru otoczenia CPK o wydanie opinii w zakresie projektu rozporządzenia.
 
-5. Opinię, o której mowa w ust. 4, organy wykonawcze jednostek samorządu terytorialnego wydają w terminie nie dłuższym niż 30 dni od dnia otrzymania wniosku o wydanie opinii. Niewydanie opinii w tym terminie traktuje się jako brak zastrzeżeń do projektu rozporządzenia.
+5. Opinię, o której mowa w ust. 4, organy wykonawcze jednostek samorządu terytorialnego wydają w terminie niedłuższym niż 30 dni od dnia otrzymania wniosku o wydanie opinii. Niewydanie opinii w tym terminie traktuje się jako brak zastrzeżeń do projektu rozporządzenia.
 
 **Art. 120zg.** Rozwój obszaru otoczenia CPK kształtuje się w sposób zapewniający:
 
@@ -2441,10 +2449,10 @@ source: pdf
 - **4)** ustalenia w wymiarze przestrzennym, w tym model struktury funkcjonalnoprzestrzennej obszaru, zasady kształtowania i prowadzenia polityki przestrzennej oraz obszary o istotnym znaczeniu dla realizacji ustaleń strategii;
 - **5)** charakterystykę i lokalizację przedsięwzięć priorytetowych;
 - **6)** system realizacji strategii, w tym wytyczne do sporządzania dokumentów wykonawczych;
-- **7)** ramy finansowe i źródła finansowania, wraz ze wskazaniem perspektywy czasowej, której dotyczą, nie krótszej niż 10 lat, oraz kosztami realizacji i utrzymania inwestycji o charakterze budowlanym, nasadzeń i zalesień;
+- **7)** ramy finansowe i źródła finansowania, wraz ze wskazaniem perspektywy czasowej, której dotyczą, niekrótszej niż 10 lat, oraz kosztami realizacji i utrzymania inwestycji o charakterze budowlanym, nasadzeń i zalesień;
 - **8)** zakres ustaleń podlegających uwzględnieniu w dokumentach strategicznych i planistycznych jednostek samorządu terytorialnego.
 
-3. Ustalenia w wymiarze przestrzennym sporządza się w formie opracowania planistycznego, stanowiącego integralną część strategii, składającego się z części tekstowej i graficznej. Część graficzną sporządza się w szczególności w formie kartograficznej, w skali zapewniającej czytelność przyjętych rozwiązań, a dla obszarów o istotnym znaczeniu dla realizacji ustaleń strategii – w skali nie mniejszej niż 1:25 000.
+3. Ustalenia w wymiarze przestrzennym sporządza się w formie opracowania planistycznego, stanowiącego integralną część strategii, składającego się z części tekstowej i graficznej. Część graficzną sporządza się w szczególności w formie kartograficznej, w skali zapewniającej czytelność przyjętych rozwiązań, a dla obszarów o istotnym znaczeniu dla realizacji ustaleń strategii – w skali niemniejszej niż 1:25 000.
 
 **Art. 120zj.** Strategia jest spójna ze średniookresową strategią rozwoju oraz krajową strategią rozwoju regionalnego.
 
@@ -2458,7 +2466,7 @@ source: pdf
 
 4. Pełnomocnik ogłasza na stronie internetowej ministra właściwego do spraw transportu, stronie internetowej Spółki Celowej oraz może ogłaszać w prasie odpowiednio o zasięgu regionalnym lub lokalnym informację o konsultacjach, terminie i sposobie przekazywania uwag do projektu strategii oraz terminie i miejscu spotkań konsultacyjnych. Ogłoszenie w prasie zawiera dodatkowo informację o adresie strony internetowej, na której zamieszczono projekt strategii.
 
-5. Opinię o projekcie strategii przekazuje się Pełnomocnikowi w sposób określony w ogłoszeniu, w terminie określonym przez ten podmiot, nie krótszym niż 35 dni od dnia ogłoszenia na stronie internetowej informacji, o której mowa w ust. 4. Nieprzekazanie opinii w terminie oznacza rezygnację z jej przedstawienia.
+5. Opinię o projekcie strategii przekazuje się Pełnomocnikowi w sposób określony w ogłoszeniu, w terminie określonym przez ten podmiot, niekrótszym niż 35 dni od dnia ogłoszenia na stronie internetowej informacji, o której mowa w ust. 4. Nieprzekazanie opinii w terminie oznacza rezygnację z jej przedstawienia.
 
 6. Pełnomocnik przygotowuje sprawozdanie z przebiegu i wyników konsultacji, zawierające w szczególności ustosunkowanie się do zgłoszonych uwag wraz z uzasadnieniem, i zamieszcza je na swojej stronie internetowej.
 
@@ -2482,7 +2490,8 @@ source: pdf
     - **e)** ustawy z dnia 7 maja 2010 r. o wspieraniu rozwoju usług i sieci telekomunikacyjnych i dotyczących lokalizacji regionalnej sieci szerokopasmowej,
     - **f)** ustawy z dnia 8 lipca 2010 r. o szczególnych zasadach przygotowania do realizacji inwestycji w zakresie budowli przeciwpowodziowych i dotyczących pozwolenia na realizację takich inwestycji,
     - **g)** ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących i dotyczących lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej oraz inwestycji towarzyszącej,
-    - **h)** ustawy z dnia 24 lipca 2015 r. o przygotowaniu i realizacji strategicznych inwestycji w zakresie sieci przesyłowych i dotyczących lokalizacji lub realizacji inwestycji w zakresie strategicznych inwestycji w zakresie sieci przesyłowych, [i) ustawy z dnia 5 lipca 2018 r. o ułatwieniach w przygotowaniu i realizacji inwestycji mieszkaniowych oraz inwestycji towarzyszących,]
+    - **h)** ustawy z dnia 24 lipca 2015 r. o przygotowaniu i realizacji strategicznych inwestycji w zakresie sieci przesyłowych i dotyczących lokalizacji lub realizacji inwestycji w zakresie strategicznych inwestycji w zakresie sieci przesyłowych,
+    - **i)** (uchylona)
     - **j)** ustawy z dnia 22 lutego 2019 r. o przygotowaniu i realizacji strategicznych inwestycji w sektorze naftowym,
     - **k)** ustawy z dnia 14 kwietnia 2023 r. o przygotowaniu i realizacji inwestycji w zakresie elektrowni szczytowo-pompowych oraz inwestycji towarzyszących;
 
@@ -2536,7 +2545,17 @@ source: pdf
 
 **Art. 120zr.** W przypadku gdy w ramach projektu relokacji utworzone zostają lokale wchodzące w skład mieszkaniowego zasobu gminy, porozumienie, o którym mowa w art. 120zq ust. 1, może określać zasady wyboru osób, którym przysługuje pierwszeństwo zawarcia umowy najmu lokalu. Przepisów uchwały wydanej na podstawie art. 21 ust. 1 pkt 2 ustawy z dnia 21 czerwca 2001 r. o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego (Dz. U. z 2023 r. poz. 725) w zakresie kryteriów wyboru osób, którym przysługuje pierwszeństwo zawarcia umowy najmu lokalu na czas nieoznaczony i umowy najmu socjalnego lokalu, nie stosuje się.
 
-**Art. 120zs.** [1. Plan miejscowy projektu relokacji może obejmować również obszary niezbędne do zapewnienia infrastruktury technicznej i społecznej, rozumianej jako obiekty budowlane służące realizacji celów publicznych w zakresie pomocy społecznej, edukacji i wychowania, kultury, zdrowia i sportu oraz tereny zieleni publicznej – wraz z terenami, obiektami i urządzeniami niezbędnymi do ich funkcjonowania, oraz do zapewnienia inwestycji towarzyszącej, o której mowa w ustawie z dnia 5 lipca 2018 r. o ułatwieniach w przygotowaniu i realizacji inwestycji mieszkaniowych oraz inwestycji towarzyszących, a także obszarów przestrzeni publicznej i cmentarzy, związanych z projektem relokacji.] <1. Plan miejscowy projektu relokacji może obejmować również obszary niezbędne do zapewnienia infrastruktury technicznej i społecznej, rozumianej jako obiekty budowlane służące realizacji celów publicznych w zakresie pomocy społecznej, edukacji i wychowania, kultury, zdrowia i sportu oraz obszary zieleni publicznej, o których mowa w art. 2 pkt 25 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym – wraz z terenami, obiektami i urządzeniami niezbędnymi do ich funkcjonowania, a także obszary przestrzeni publicznej i cmentarzy, związane z projektem relokacji.> 2. Plan miejscowy projektu relokacji uchwala się na wniosek Spółki Celowej zawierający projekt planu miejscowego projektu relokacji, zgodnie z ustaleniami strategii rozwoju obszaru otoczenia CPK, jeżeli została przyjęta, oraz można uchwalić niezależnie od ustaleń planu ogólnego gminy. 3. (uchylony) 4. (uchylony) 5. (uchylony)
+**Art. 120zs.**
+
+1. Plan miejscowy projektu relokacji może obejmować również obszary niezbędne do zapewnienia infrastruktury technicznej i społecznej, rozumianej jako obiekty budowlane służące realizacji celów publicznych w zakresie pomocy społecznej, edukacji i wychowania, kultury, zdrowia i sportu oraz obszary zieleni publicznej, o których mowa w art. 2 pkt 25 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym – wraz z terenami, obiektami i urządzeniami niezbędnymi do ich funkcjonowania, a także obszary przestrzeni publicznej i cmentarzy, związane z projektem relokacji.
+
+2. Plan miejscowy projektu relokacji uchwala się na wniosek Spółki Celowej zawierający projekt planu miejscowego projektu relokacji, zgodnie z ustaleniami strategii rozwoju obszaru otoczenia CPK, jeżeli została przyjęta, oraz można uchwalić niezależnie od ustaleń planu ogólnego gminy.
+
+3. (uchylony)
+
+4. (uchylony)
+
+5. (uchylony)
 
 **Art. 120zt.** Plan miejscowy projektu relokacji sporządza i uchwala się z zastosowaniem postępowania uproszczonego, o którym mowa w art. 27b ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym.
 

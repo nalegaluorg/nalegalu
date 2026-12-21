@@ -2,10 +2,10 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 18 grudnia 2002 r. o zmianie ustawy o systemie ubezpieczeń społecznych oraz o zmianie niektórych innych ustaw.*
 
-Łącznie: **160** orzeczeń
+Łącznie: **162** orzeczeń
 (pominięto 37 orzeczeń sądów rejonowych)
 
-## art. 1 (53)
+## art. 1 (54)
 
 - 2014-09-25 | TK | [SK 4/12](https://www.saos.org.pl/judgments/206495) | Wyrok ★
 - 2008-12-18 | TK | [P 16/07](https://www.saos.org.pl/judgments/108568) | Wyrok ★
@@ -29,6 +29,7 @@ Orzeczenia powołujące: *Ustawa z dnia 18 grudnia 2002 r. o zmianie ustawy o sy
 - 2005-01-25 | SN | [I UK 157/04](https://www.saos.org.pl/judgments/83168) | Wyrok ★
 - 2010-01-28 | SN | [II UK 306/09](https://www.saos.org.pl/judgments/91743) | Postanowienie
 - 2007-02-22 | SN | [III CZP 166/06](https://www.saos.org.pl/judgments/85304) | Postanowienie
+- 2025-12-10 | SO | [III AUa 518/25](https://www.saos.org.pl/judgments/548231) | Wyrok
 - 2022-04-07 | SO | [III AUa 1313/20](https://www.saos.org.pl/judgments/467883) | Wyrok
 - 2020-12-15 | SO | [III AUa 392/20](https://www.saos.org.pl/judgments/439005) | Wyrok
 - 2020-06-18 | SO | [III AUa 572/19](https://www.saos.org.pl/judgments/427944) | Wyrok
@@ -163,8 +164,9 @@ Orzeczenia powołujące: *Ustawa z dnia 18 grudnia 2002 r. o zmianie ustawy o sy
 
 - 2010-08-10 | SN | [I PK 63/10](https://www.saos.org.pl/judgments/92753) | Postanowienie
 
-## art. 83 (2)
+## art. 83 (3)
 
+- 2023-03-21 | SO | [III AUa 846/22](https://www.saos.org.pl/judgments/555239) | Wyrok
 - 2016-10-28 | SO | [VIII U 1600/16](https://www.saos.org.pl/judgments/252790) | Uzasadnienie
 - 2016-05-24 | SO | [VII Ua 61/16](https://www.saos.org.pl/judgments/227488) | Uzasadnienie
 

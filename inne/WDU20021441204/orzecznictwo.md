@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną.*
 
-Łącznie: **142** orzeczeń
-(pominięto 224 orzeczeń sądów rejonowych)
+Łącznie: **144** orzeczeń
+(pominięto 227 orzeczeń sądów rejonowych)
 
 ## art. 1 (3)
 
@@ -11,7 +11,7 @@ Orzeczenia powołujące: *Ustawa z dnia 18 lipca 2002 r. o świadczeniu usług d
 - 2015-02-27 | SO | [VI ACa 262/14](https://www.saos.org.pl/judgments/153682) | Wyrok
 - 2012-10-11 | SO | [VI ACa 2/12](https://www.saos.org.pl/judgments/5312) | Wyrok
 
-## art. 2 (35)
+## art. 2 (36)
 
 - 2014-01-10 | SN | [I CSK 128/13](https://www.saos.org.pl/judgments/165586) | Wyrok ★
 - 2013-01-18 | SN | [IV CSK 270/12](https://www.saos.org.pl/judgments/100391) | Wyrok ★
@@ -32,6 +32,7 @@ Orzeczenia powołujące: *Ustawa z dnia 18 lipca 2002 r. o świadczeniu usług d
 - 2014-10-06 | SO | [I ACa 429/14](https://www.saos.org.pl/judgments/72612) | Wyrok
 - 2012-10-11 | SO | [VI ACa 2/12](https://www.saos.org.pl/judgments/5312) | Wyrok
 - 2013-12-05 | KIO | [KIO 2696/13](https://www.saos.org.pl/judgments/123880) | Wyrok
+- 2026-08-07 | SO | [V GC 1377/24](https://www.saos.org.pl/judgments/551259) | Wyrok
 - 2023-09-26 | SO | [I C 74/23](https://www.saos.org.pl/judgments/499225) | Wyrok
 - 2023-09-05 | SO | [I C 169/23](https://www.saos.org.pl/judgments/496294) | Wyrok
 - 2023-08-29 | SO | [I C 167/23](https://www.saos.org.pl/judgments/496269) | Wyrok
@@ -88,12 +89,13 @@ Orzeczenia powołujące: *Ustawa z dnia 18 lipca 2002 r. o świadczeniu usług d
 - 2015-06-18 | SO | [VI ACa 1126/14](https://www.saos.org.pl/judgments/180036) | Wyrok
 - 2015-04-14 | SO | [VI ACa 821/14](https://www.saos.org.pl/judgments/152472) | Wyrok
 
-## art. 10 (5)
+## art. 10 (6)
 
 - 2019-12-12 | SO | [VII AGa 1567/18](https://www.saos.org.pl/judgments/405828) | Wyrok
 - 2017-02-15 | SO | [VI ACa 560/16](https://www.saos.org.pl/judgments/281866) | Wyrok
 - 2013-07-10 | SO | [VI ACa 1414/12](https://www.saos.org.pl/judgments/20286) | Wyrok
 - 2018-01-17 | SO | [I C 2499/17](https://www.saos.org.pl/judgments/410757) | Wyrok
+- 2026-09-11 | SO | [III Ca 2274/25](https://www.saos.org.pl/judgments/552319) | Uzasadnienie
 - 2021-02-18 | SO | [III Ca 1918/19](https://www.saos.org.pl/judgments/457002) | Uzasadnienie
 
 ## art. 11 (1)

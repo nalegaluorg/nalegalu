@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 15 listopada 1984 r. o podatku rolnym.*
 
-Łącznie: **75** orzeczeń
-(pominięto 93 orzeczeń sądów rejonowych)
+Łącznie: **76** orzeczeń
+(pominięto 94 orzeczeń sądów rejonowych)
 
 ## art. 1 (28)
 
@@ -126,7 +126,7 @@ Orzeczenia powołujące: *Ustawa z dnia 15 listopada 1984 r. o podatku rolnym.*
 - 2018-07-04 | SO | [III AUa 189/18](https://www.saos.org.pl/judgments/347925) | Wyrok
 - 2018-02-22 | SO | [VII U 407/16](https://www.saos.org.pl/judgments/364969) | Wyrok
 
-## (ogólnie) (25)
+## (ogólnie) (26)
 
 - 2022-11-08 | SO | [I ACa 401/21](https://www.saos.org.pl/judgments/482795) | Wyrok
 - 2021-03-25 | SO | [I ACa 611/19](https://www.saos.org.pl/judgments/471706) | Wyrok
@@ -150,6 +150,7 @@ Orzeczenia powołujące: *Ustawa z dnia 15 listopada 1984 r. o podatku rolnym.*
 - 2020-07-07 | SO | [II Ca 798/19](https://www.saos.org.pl/judgments/422358) | Postanowienie
 - 2016-11-09 | SO | [I Ca 440/15](https://www.saos.org.pl/judgments/266239) | Postanowienie
 - 2015-09-10 | SO | [II Ca 2642/14](https://www.saos.org.pl/judgments/183259) | Postanowienie
+- 2026-09-25 | SO | [VIII U 518/26](https://www.saos.org.pl/judgments/553898) | Uzasadnienie
 - 2019-05-13 | SO | [VIII U 2498/18](https://www.saos.org.pl/judgments/382357) | Zarządzenie
 - 2018-08-09 | SO | [III Ca 2038/17](https://www.saos.org.pl/judgments/356431) | Uzasadnienie
 - 2016-10-28 | SO | [VIII U 1876/15](https://www.saos.org.pl/judgments/252805) | Zarządzenie

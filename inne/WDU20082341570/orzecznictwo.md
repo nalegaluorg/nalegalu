@@ -2,14 +2,15 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi*
 
-Łącznie: **106** orzeczeń
-(pominięto 259 orzeczeń sądów rejonowych)
+Łącznie: **110** orzeczeń
+(pominięto 261 orzeczeń sądów rejonowych)
 
-## art. 1 (1)
+## art. 1 (2)
 
+- 2025-07-23 | SO | [III AUa 502/23](https://www.saos.org.pl/judgments/549587) | Wyrok
 - 2021-11-10 | SO | [III AUa 93/21](https://www.saos.org.pl/judgments/452706) | Wyrok
 
-## art. 2 (26)
+## art. 2 (27)
 
 - 2026-01-29 | SO | [III APa 29/25](https://www.saos.org.pl/judgments/543456) | Wyrok
 - 2024-03-19 | SO | [I ACa 1596/21](https://www.saos.org.pl/judgments/520066) | Wyrok
@@ -19,6 +20,7 @@ Orzeczenia powołujące: *Ustawa z dnia 5 grudnia 2008 r. o zapobieganiu oraz zw
 - 2016-06-01 | SO | [I ACa 878/14](https://www.saos.org.pl/judgments/249584) | Wyrok
 - 2015-11-04 | SO | [I ACa 1279/15](https://www.saos.org.pl/judgments/323172) | Wyrok
 - 2014-09-29 | SO | [I ACa 233/14](https://www.saos.org.pl/judgments/66113) | Wyrok
+- 2026-09-18 | SO | [VI U 187/24](https://www.saos.org.pl/judgments/556030) | Wyrok
 - 2025-09-16 | SO | [VI U 8/25](https://www.saos.org.pl/judgments/547644) | Wyrok
 - 2025-08-14 | SO | [VI U 534/24](https://www.saos.org.pl/judgments/535405) | Wyrok
 - 2025-04-23 | SO | [VI U 535/24](https://www.saos.org.pl/judgments/530183) | Wyrok
@@ -119,9 +121,10 @@ Orzeczenia powołujące: *Ustawa z dnia 5 grudnia 2008 r. o zapobieganiu oraz zw
 - 2009-10-14 | TK | [Kp 4/09](https://www.saos.org.pl/judgments/109003) | Wyrok ★
 - 2016-03-15 | SO | [VI U 505/15](https://www.saos.org.pl/judgments/226818) | Wyrok
 
-## art. 34 (3)
+## art. 34 (4)
 
 - 2017-04-26 | SO | [I ACa 63/17](https://www.saos.org.pl/judgments/294236) | Wyrok
+- 2026-09-18 | SO | [VI U 187/24](https://www.saos.org.pl/judgments/556030) | Wyrok
 - 2023-03-17 | SO | [I C 858/22](https://www.saos.org.pl/judgments/486444) | Wyrok
 - 2020-11-27 | SO | [II W 222/20](https://www.saos.org.pl/judgments/433344) | Zarządzenie
 
@@ -158,12 +161,13 @@ Orzeczenia powołujące: *Ustawa z dnia 5 grudnia 2008 r. o zapobieganiu oraz zw
 - 2021-06-01 | SO | [VIII U 698/21](https://www.saos.org.pl/judgments/441415) | Uzasadnienie
 - 2020-11-27 | SO | [II W 222/20](https://www.saos.org.pl/judgments/433344) | Zarządzenie
 
-## art. 47 (13)
+## art. 47 (14)
 
 - 2009-10-14 | TK | [Kp 4/09](https://www.saos.org.pl/judgments/109003) | Wyrok ★
 - 2026-01-29 | SO | [III APa 29/25](https://www.saos.org.pl/judgments/543456) | Wyrok
 - 2022-09-27 | SO | [III APa 14/22](https://www.saos.org.pl/judgments/477682) | Uzasadnienie
 - 2024-02-06 | SO | [IV Pa 14/23](https://www.saos.org.pl/judgments/508803) | Wyrok
+- 2026-12-08 | SO | [VIII Pa 93/26](https://www.saos.org.pl/judgments/557216) | Uzasadnienie
 - 2024-02-13 | SO | [III Ca 1665/22](https://www.saos.org.pl/judgments/530938) | Uzasadnienie
 - 2024-01-22 | SO | [VIII Pa 98/23](https://www.saos.org.pl/judgments/513058) | Uzasadnienie
 - 2024-01-11 | SO | [VIII Pa 91/23](https://www.saos.org.pl/judgments/513049) | Uzasadnienie
@@ -187,6 +191,26 @@ Orzeczenia powołujące: *Ustawa z dnia 5 grudnia 2008 r. o zapobieganiu oraz zw
 - 2021-12-15 | SO | [II W 1190/21](https://www.saos.org.pl/judgments/455084) | Wyrok
 - 2021-12-15 | SO | [II W 1190/21](https://www.saos.org.pl/judgments/455085) | Uzasadnienie
 - 2020-11-27 | SO | [II W 222/20](https://www.saos.org.pl/judgments/433344) | Zarządzenie
+
+## § 9 (1)
+
+- 2024-06-17 | SO | [V ACa 1315/23](https://www.saos.org.pl/judgments/554758) | Wyrok
+
+## § 10 (1)
+
+- 2024-06-17 | SO | [V ACa 1315/23](https://www.saos.org.pl/judgments/554758) | Wyrok
+
+## § 11 (1)
+
+- 2024-06-17 | SO | [V ACa 1315/23](https://www.saos.org.pl/judgments/554758) | Wyrok
+
+## § 12 (1)
+
+- 2024-06-17 | SO | [V ACa 1315/23](https://www.saos.org.pl/judgments/554758) | Wyrok
+
+## § 13 (1)
+
+- 2024-06-17 | SO | [V ACa 1315/23](https://www.saos.org.pl/judgments/554758) | Wyrok
 
 ## (ogólnie) (18)
 

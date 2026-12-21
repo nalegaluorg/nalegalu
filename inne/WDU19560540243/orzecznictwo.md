@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 15 listopada 1956 r. o odpowiedzialności Państwa za szkody wyrządzone przez funkcjonariuszów państwowych.*
 
-Łącznie: **88** orzeczeń
+Łącznie: **90** orzeczeń
 (pominięto 20 orzeczeń sądów rejonowych)
 
 ## art. 1 (12)
@@ -46,7 +46,7 @@ Orzeczenia powołujące: *Ustawa z dnia 15 listopada 1956 r. o odpowiedzialnośc
 
 - 2013-11-25 | SO | [I ACa 955/13](https://www.saos.org.pl/judgments/394812) | Wyrok
 
-## art. 6 (58)
+## art. 6 (59)
 
 - 2012-10-11 | TK | [SK 18/10](https://www.saos.org.pl/judgments/110995) | Wyrok ★
 - 2004-07-14 | TK | [SK 8/03](https://www.saos.org.pl/judgments/106751) | Wyrok ★
@@ -70,6 +70,7 @@ Orzeczenia powołujące: *Ustawa z dnia 15 listopada 1956 r. o odpowiedzialnośc
 - 2006-08-03 | SN | [IV CSK 120/06](https://www.saos.org.pl/judgments/164458) | Wyrok ★
 - 2006-05-11 | SN | [I CK 400/05](https://www.saos.org.pl/judgments/164271) | Wyrok ★
 - 2006-02-10 | SN | [III CSK 6/05](https://www.saos.org.pl/judgments/164013) | Wyrok ★
+- 2026-05-14 | SO | [I ACa 4226/25](https://www.saos.org.pl/judgments/556892) | Wyrok
 - 2022-12-14 | SO | [I ACa 192/22](https://www.saos.org.pl/judgments/535247) | Wyrok
 - 2022-11-18 | SO | [I ACa 743/20](https://www.saos.org.pl/judgments/482593) | Wyrok
 - 2022-10-26 | SO | [I ACa 270/21](https://www.saos.org.pl/judgments/493984) | Wyrok
@@ -140,7 +141,7 @@ Orzeczenia powołujące: *Ustawa z dnia 15 listopada 1956 r. o odpowiedzialnośc
 
 - 2013-04-17 | SO | [I ACa 155/13](https://www.saos.org.pl/judgments/11687) | Wyrok
 
-## (ogólnie) (18)
+## (ogólnie) (19)
 
 - 2022-11-10 | SO | [I ACa 34/22](https://www.saos.org.pl/judgments/494082) | Wyrok
 - 2019-02-21 | SO | [V ACa 735/18](https://www.saos.org.pl/judgments/379734) | Wyrok
@@ -158,6 +159,7 @@ Orzeczenia powołujące: *Ustawa z dnia 15 listopada 1956 r. o odpowiedzialnośc
 - 2015-08-20 | SO | [II C 1246/14](https://www.saos.org.pl/judgments/177570) | Wyrok
 - 2015-07-01 | SO | [I C 2351/12](https://www.saos.org.pl/judgments/179271) | Wyrok
 - 2014-04-29 | SO | [II C 209/12](https://www.saos.org.pl/judgments/146385) | Wyrok
+- 2026-06-19 | SO | [III Ca 245/26](https://www.saos.org.pl/judgments/553718) | Uzasadnienie
 - 2018-11-22 | SO | [XII C 1393/16](https://www.saos.org.pl/judgments/366581) | Zarządzenie
 - 2016-04-29 | SO | [II C 1079/14](https://www.saos.org.pl/judgments/231274) | Zarządzenie
 

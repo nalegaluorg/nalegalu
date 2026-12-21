@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej*
 
-Łącznie: **38** orzeczeń
-(pominięto 78 orzeczeń sądów rejonowych)
+Łącznie: **39** orzeczeń
+(pominięto 80 orzeczeń sądów rejonowych)
 
 ## art. 20 (1)
 
@@ -122,18 +122,20 @@ Orzeczenia powołujące: *Ustawa z dnia 9 czerwca 2011 r. o wspieraniu rodziny i
 
 - 2013-04-23 | TK | [K 12/12](https://www.saos.org.pl/judgments/111579) | Wyrok ★
 
-## art. 191 (6)
+## art. 191 (7)
 
 - 2014-02-06 | TK | [Tw 45/12](https://www.saos.org.pl/judgments/160508) | Postanowienie ★
 - 2013-07-01 | TK | [Tw 45/12](https://www.saos.org.pl/judgments/160131) | Postanowienie ★
 - 2013-06-26 | TK | [Tw 62/12](https://www.saos.org.pl/judgments/112166) | Postanowienie ★
 - 2022-03-03 | SO | [I ACa 759/21](https://www.saos.org.pl/judgments/477070) | Wyrok
 - 2018-10-02 | SO | [VIII C 320/18](https://www.saos.org.pl/judgments/360968) | Wyrok
+- 2026-07-06 | SO | [III Ca 1174/25](https://www.saos.org.pl/judgments/553546) | Uzasadnienie
 - 2016-04-07 | SO | [III Ca 1967/15](https://www.saos.org.pl/judgments/224543) | Uzasadnienie
 
-## art. 192 (1)
+## art. 192 (2)
 
 - 2018-10-02 | SO | [VIII C 320/18](https://www.saos.org.pl/judgments/360968) | Wyrok
+- 2026-07-06 | SO | [III Ca 1174/25](https://www.saos.org.pl/judgments/553546) | Uzasadnienie
 
 ## art. 196 (2)
 

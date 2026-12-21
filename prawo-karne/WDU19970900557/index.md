@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1997-06-06 |
 | Data wydania | 1997-08-05 |
-| Ostatnia zmiana | 2026-02-03 |
+| Ostatnia zmiana | 2026-12-11 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19970900557) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1997/557/text.pdf) |
 
 ## CZĘŚĆ OGÓLNA
@@ -182,11 +182,11 @@ source: pdf
 
 § 1. Sąd, kierując orzeczenie do wykonania, przesyła jego odpis lub wyciąg, ze wzmianką o wykonalności, a w wypadku orzeczenia prawomocnego – z datą jego uprawomocnienia się, odpowiedniemu organowi powołanemu do wykonywania orzeczenia. Kierując do wykonania orzeczenie dotyczące grzywny, nawiązki na rzecz Skarbu Państwa, nawiązki lub świadczenia pieniężnego na rzecz Funduszu Pomocy Pokrzywdzonym oraz Pomocy Postpenitencjarnej, przepadku, zwrotu korzyści albo jej równowartości oraz należności sądowych, sąd przesyła także informację w przedmiocie zabezpieczonego w sprawie mienia skazanego oraz ostatnio uzyskaną informację, o której mowa w art. 213 § 1a Kodeksu postępowania karnego. Sąd przesyła dyrektorowi zakładu karnego lub aresztu śledczego orzeczenie wraz z uzasadnieniem, jeżeli zostało sporządzone i nie zawiera informacji niejawnych o klauzuli tajności „tajne” lub „ściśle tajne”.
 
-§ 1a. Jeżeli pokrzywdzony złożył wniosek, o którym mowa w art. 168a § 1 lub 1a, sąd, o którym mowa w § 1, niezwłocznie przesyła dyrektorowi zakładu karnego lub aresztu śledczego ten wniosek oraz dane zawierające imię, nazwisko i adres pokrzywdzonego. W wypadku, o którym mowa w art. 168a § 6, sąd przesyła również dane zawierające imię, nazwisko i adres świadka. Jeżeli skazany przebywa w zakładzie karnym lub areszcie śledczym, sąd przesyła wniosek i wymienione dane nie później niż w terminie 7 dni od daty wpływu wniosku do sądu.
+§ 1a. Jeżeli pokrzywdzony złożył wniosek, o którym mowa w art. 168a § 1 lub 1a, sąd, o którym mowa w § 1, niezwłocznie przesyła dyrektorowi zakładu karnego lub aresztu śledczego ten wniosek oraz dane zawierające imię, nazwisko i adres pokrzywdzonego. W wypadku, o którym mowa w art. 168a § 6, sąd przesyła również dane zawierające imię, nazwisko i adres świadka. Jeżeli skazany przebywa w zakładzie karnym lub areszcie śledczym, sąd przesyła wniosek i wymienione dane niepóźniej niż w terminie 7 dni od daty wpływu wniosku do sądu.
 
 § 1b. W przypadku skazanego za przestępstwo określone w rozdziale XXV Kodeksu karnego lub za przestępstwo określone w art. 156, art. 189a, art. 190a, art. 207, art. 211 Kodeksu karnego sąd, o którym mowa w § 1, z urzędu niezwłocznie przesyła dyrektorowi aresztu śledczego lub zakładu karnego dane obejmujące imię, nazwisko i adres pokrzywdzonego, chyba że pokrzywdzony pouczony o uprawnieniu, o którym mowa w art. 168a § 2a, oświadczył, że z niego rezygnuje.
 
-§ 2. Sąd po wydaniu wyroku skazującego przesyła dyrektorowi aresztu śledczego lub zakładu karnego posiadane w sprawie informacje dotyczące skazanego, w tym dane o uprzedniej karalności oraz zastosowanych wobec niego środkach wychowawczych lub poprawczych, informacje pozwalające na identyfikację skazanego, w szczególności numer Automatycznego Systemu Identyfikacji Daktyloskopijnej (AFIS), numer Powszechnego Elektronicznego Systemu Ewidencji Ludności (PESEL), rysopis oraz opis znaków szczególnych i tatuaży, a także fotografię skazanego, odpisy orzeczeń i opinii lekarskich oraz psychologicznych, w tym stwierdzających u skazanego uzależnienia od substancji psychoaktywnej, a także informacje dotyczące popełnienia przestępstwa określonego w art. 197– 203 Kodeksu karnego w związku z zaburzeniami preferencji seksualnych oraz opinię, o której mowa w art. 22a ustawy z dnia 13 maja 2016 r. o przeciwdziałaniu zagrożeniom przestępczością na tle seksualnym i ochronie małoletnich (Dz. U. z 2024 r. poz. 1802), a po uprawomocnieniu się wyroku, na wniosek dyrektora zakładu lub aresztu – również akta sądowe.
+§ 2. Sąd po wydaniu wyroku skazującego przesyła dyrektorowi aresztu śledczego lub zakładu karnego posiadane w sprawie informacje dotyczące skazanego, w tym dane o uprzedniej karalności oraz zastosowanych wobec niego środkach wychowawczych lub poprawczych, informacje pozwalające na identyfikację skazanego, w szczególności numer Automatycznego Systemu Identyfikacji Daktyloskopijnej (AFIS), numer Powszechnego Elektronicznego Systemu Ewidencji Ludności (PESEL), rysopis oraz opis znaków szczególnych i tatuaży, a także fotografię skazanego, odpisy orzeczeń i opinii lekarskich oraz psychologicznych, w tym stwierdzających u skazanego uzależnienia od substancji psychoaktywnej, a także informacje dotyczące popełnienia przestępstwa określonego w art. 197– 203 Kodeksu karnego w związku z zaburzeniami preferencji seksualnych oraz opinię, o której mowa w art. 22a ustawy z dnia 13 maja 2016 r. o przeciwdziałaniu zagrożeniom przestępczością na tle seksualnym i ochronie małoletnich (Dz. U. z 2026 r. poz. 110, 187 i 421), a po uprawomocnieniu się wyroku, na wniosek dyrektora zakładu lub aresztu – również akta sądowe.
 
 § 3. Minister Sprawiedliwości, w porozumieniu z Ministrem Obrony Narodowej, określa, w drodze rozporządzenia, szczegółowy zakres informacji przesyłanych dyrektorowi zakładu karnego lub aresztu śledczego, o których mowa w § 2, mając na uwadze konieczność zebrania danych osobopoznawczych niezbędnych do dokonania prawidłowej klasyfikacji skazanego dla indywidualnego z nim postępowania zmierzającego do realizacji celów, jakim ma służyć wykonanie kary pozbawienia wolności.
 
@@ -220,7 +220,7 @@ source: pdf
 
 § 1. W wezwaniu do uiszczenia na podstawie prawomocnego orzeczenia sądowego wydanego w sprawie o przestępstwo lub wykroczenie:
 
-- **1)** grzywny, nawiązki na rzecz Skarbu Państwa, kwoty pieniężnej stanowiącej przedmiot przepadku, nawiązki lub świadczenia pieniężnego orzeczonych na rzecz Funduszu Pomocy Pokrzywdzonym oraz Pomocy Postpenitencjarnej lub kosztów sądowych – należy też pouczyć o tym, że w razie nieuiszczenia tych należności w całości w terminie wynikającym z przepisów niniejszego kodeksu ich wykonanie nastąpi z zabezpieczonego w sprawie mienia skazanego, innego niż środki pieniężne, o których mowa w art. 11a, a w razie braku takiego mienia lub gdy okaże się ono niewystarczające sąd przekaże do biur informacji gospodarczej, działających na podstawie ustawy z dnia 9 kwietnia 2010 r. o udostępnianiu informacji gospodarczych i wymianie danych gospodarczych (Dz. U. z 2025 r. poz. 85), informację gospodarczą o powstaniu tej zaległości;
+- **1)** grzywny, nawiązki na rzecz Skarbu Państwa, kwoty pieniężnej stanowiącej przedmiot przepadku, nawiązki lub świadczenia pieniężnego orzeczonych na rzecz Funduszu Pomocy Pokrzywdzonym oraz Pomocy Postpenitencjarnej lub kosztów sądowych – należy też pouczyć o tym, że w razie nieuiszczenia tych należności w całości w terminie wynikającym z przepisów niniejszego kodeksu ich wykonanie nastąpi z zabezpieczonego w sprawie mienia skazanego, innego niż środki pieniężne, o których mowa w art. 11a, a w razie braku takiego mienia lub gdy okaże się ono niewystarczające sąd przekaże do biur informacji gospodarczej, działających na podstawie ustawy z dnia 9 kwietnia 2010 r. o udostępnianiu informacji gospodarczych i wymianie danych gospodarczych (Dz. U. z 2025 r. poz. 85 oraz z 2026 r. poz. 176), informację gospodarczą o powstaniu tej zaległości;
 - **2)** grzywny orzeczonej jako kara zastępcza lub pieniężnej kary porządkowej – należy też pouczyć o tym, że w razie nieuiszczenia tych należności w całości w terminie wynikającym z przepisów niniejszego kodeksu sąd przekaże do biur, o których mowa w pkt 1, informację gospodarczą o powstaniu tej zaległości.
 
 § 2. W razie nieuiszczenia przez skazanego w całości należności, o których mowa w § 1, w terminie wynikającym z przepisów niniejszego kodeksu i braku możliwości ich wykonania z zabezpieczonego mienia skazanego, sąd niezwłocznie przekazuje informację gospodarczą o powstaniu tej zaległości do biur informacji gospodarczej, o których mowa w § 1 pkt 1.
@@ -267,7 +267,7 @@ source: pdf
 
 **Art. 14b.**
 
-§ 1. Po otrzymaniu zawiadomienia o przystąpieniu do wykonania orzeczenia o karze pozbawieniu wolności sąd niezwłocznie, nie później jednak niż w terminie 14 dni od dnia otrzymania zawiadomienia, może wydać postanowienie stwierdzające, że skazany bezprawnie utrudniał wykonanie kary pozbawienia wolności, jeżeli w zamiarze utrudniania wykonania kary pozbawienia wolności uciekł lub ukrywał się lub podjął działania w celu ucieczki lub ukrycia się.
+§ 1. Po otrzymaniu zawiadomienia o przystąpieniu do wykonania orzeczenia o karze pozbawieniu wolności sąd niezwłocznie, niepóźniej jednak niż w terminie 14 dni od dnia otrzymania zawiadomienia, może wydać postanowienie stwierdzające, że skazany bezprawnie utrudniał wykonanie kary pozbawienia wolności, jeżeli w zamiarze utrudniania wykonania kary pozbawienia wolności uciekł lub ukrywał się lub podjął działania w celu ucieczki lub ukrycia się.
 
 § 2. Na postanowienie w przedmiocie stwierdzenia bezprawnego utrudniania przez skazanego wykonania kary pozbawienia wolności przysługuje zażalenie.
 
@@ -409,7 +409,7 @@ source: pdf
 
 § 2. Do wykonania postanowień o zabezpieczeniu przepadku mają zastosowanie przepisy o postępowaniu egzekucyjnym w administracji, jeżeli niniejsza ustawa nie stanowi inaczej.
 
-**Art. 27b.** Środki pieniężne podlegające zabezpieczeniu majątkowemu lub pochodzące z podlegającego zabezpieczeniu mienia przechowuje się na rachunkach depozytowych Ministra Finansów, o których mowa w art. 83a ust. 1 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2024 r. poz. 1530, 1572, 1717, 1756 i 1907 oraz z 2025 r. poz. 39).
+**Art. 27b.** Środki pieniężne podlegające zabezpieczeniu majątkowemu lub pochodzące z podlegającego zabezpieczeniu mienia przechowuje się na rachunkach depozytowych Ministra Finansów, o których mowa w art. 83a ust. 1 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, z późn. zm. ).
 
 **Art. 28.**
 
@@ -505,7 +505,7 @@ source: pdf
 
 **Art. 39a.**
 
-§ 1. W celu realizacji zadań wynikających z niniejszego kodeksu Minister Sprawiedliwości może współpracować z instytutami badawczymi, o których mowa w ustawie z dnia 30 kwietnia 2010 r. o instytutach badawczych (Dz. U. z 2024 r. poz. 534).
+§ 1. W celu realizacji zadań wynikających z niniejszego kodeksu Minister Sprawiedliwości może współpracować z instytutami badawczymi, o których mowa w ustawie z dnia 30 kwietnia 2010 r. o instytutach badawczych (Dz. U. z 2026 r. poz. 741).
 
 § 2. Instytuty badawcze, o których mowa w § 1, współpracują z Ministrem Sprawiedliwości w realizacji zadań wynikających z niniejszego kodeksu na podstawie porozumienia podpisanego z Ministrem Sprawiedliwości.
 
@@ -597,7 +597,7 @@ source: pdf
 
 § 15. W przypadku wykorzystania dotacji niezgodnie z przeznaczeniem lub pobranych nienależnie lub w nadmiernej wysokości stosuje się odpowiednio przepisy ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych dotyczące dotacji udzielonych z budżetu państwa.
 
-§ 15a. Podmioty które wykorzystały niezgodnie z przeznaczeniem nie więcej niż 10 % przyznanych środków w ramach dotacji nie mogą brać udziału w otwartym konkursie ofert do dnia zwrotu środków wraz z odsetkami.
+§ 15a. Podmioty które wykorzystały niezgodnie z przeznaczeniem niewięcej niż 10 % przyznanych środków w ramach dotacji nie mogą brać udziału w otwartym konkursie ofert do dnia zwrotu środków wraz z odsetkami.
 
 § 15b. Podmioty które wykorzystały niezgodnie z przeznaczeniem co najmniej 10 % przyznanych im środków w ramach dotacji nie mogą brać udziału w otwartym konkursie ofert do dnia zwrotu środków wraz z odsetkami i przez następne 12 miesięcy od tego dnia.
 
@@ -695,7 +695,7 @@ source: pdf
 
 § 3. Podmiotem dozorującym może być przedsiębiorca, instytucja państwowa, podmiot zagraniczny będący przedsiębiorcą w rozumieniu prawa kraju rejestracji i spełniający warunki do wykonywania w Rzeczypospolitej Polskiej działalności gospodarczej albo jednostka organizacyjna podległa Ministrowi Sprawiedliwości lub przez niego nadzorowana.
 
-§ 4. Minister Sprawiedliwości dokonuje wyboru podmiotu dozorującego, o którym mowa w § 3, w trybie określonym w ustawie z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2024 r. poz. 1320 oraz z 2025 r. poz. 620) i powierza mu wykonywanie czynności, o których mowa w § 1 pkt 1 lub 2, chyba że powierzenie czynności, o których mowa w § 1 pkt 2, dotyczy jednostki organizacyjnej podległej Ministrowi Sprawiedliwości lub przez niego nadzorowanej.
+§ 4. Minister Sprawiedliwości dokonuje wyboru podmiotu dozorującego, o którym mowa w § 3, w trybie określonym w ustawie z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2026 r. poz. 793) i powierza mu wykonywanie czynności, o których mowa w § 1 pkt 1 lub 2, chyba że powierzenie czynności, o których mowa w § 1 pkt 2, dotyczy jednostki organizacyjnej podległej Ministrowi Sprawiedliwości lub przez niego nadzorowanej.
 
 **Art. 43ga.**
 
@@ -751,7 +751,7 @@ source: pdf
 - **1)** wyznacza termin i określa sposób zgłoszenia przez skazanego gotowości do instalacji środków technicznych;
 - **2)** określa, jakie środki techniczne mają zostać zainstalowane.
 
-§ 2. Termin, o którym mowa w § 1 pkt 1, nie może być dłuższy niż 24 godziny od zwolnienia skazanego z zakładu karnego, a jeśli skazany przebywa na wolności, nie dłuższy niż 24 godziny od ogłoszenia lub doręczenia skazanemu postanowienia o rozpoczęciu dozoru elektronicznego. Jeżeli wobec skazanego przebywającego w zakładzie karnym orzeczono dozór mobilny lub zbliżeniowy, można wyznaczyć termin założenia nadajnika w okresie do 7 dni przed zakończeniem odbywania kary lub warunkowym przedterminowym zwolnieniem; w takim wypadku o terminie powiadamia się podmiot dozorujący i dyrektora zakładu karnego, a przepisu § 1 pkt 1 nie stosuje się.
+§ 2. Termin, o którym mowa w § 1 pkt 1, nie może być dłuższy niż 24 godziny od zwolnienia skazanego z zakładu karnego, a jeśli skazany przebywa na wolności, niedłuższy niż 24 godziny od ogłoszenia lub doręczenia skazanemu postanowienia o rozpoczęciu dozoru elektronicznego. Jeżeli wobec skazanego przebywającego w zakładzie karnym orzeczono dozór mobilny lub zbliżeniowy, można wyznaczyć termin założenia nadajnika w okresie do 7 dni przed zakończeniem odbywania kary lub warunkowym przedterminowym zwolnieniem; w takim wypadku o terminie powiadamia się podmiot dozorujący i dyrektora zakładu karnego, a przepisu § 1 pkt 1 nie stosuje się.
 
 § 3. (uchylony)
 
@@ -786,11 +786,9 @@ source: pdf
 
 ##### Oddział 2a Warunki i tryb orzekania o udzieleniu skazanemu zezwolenia na odbycie kary pozbawienia wolności w systemie dozoru elektronicznego
 
-**Art. 43la.**
+**Art. 43la.** § 1. Sąd penitencjarny może udzielić skazanemu zezwolenia na odbycie kary pozbawienia wolności w systemie dozoru elektronicznego, jeżeli zostały spełnione łącznie następujące warunki: [1) wobec skazanego orzeczono karę pozbawienia wolności nieprzekraczającą jednego roku i 6 miesięcy albo wobec skazanego orzeczono karę pozbawienia wolności w wymiarze niższym niż 3 lata i któremu do odbycia w zakładzie karnym pozostała część tej kary w wymiarze niewiększym niż 6 miesięcy, a nie zachodzą warunki przewidziane w art. 64 § 2, art. 64a lub art. 65 § 1 i 2 Kodeksu karnego;]
 
-§ 1. Sąd penitencjarny może udzielić skazanemu zezwolenia na odbycie kary pozbawienia wolności w systemie dozoru elektronicznego, jeżeli zostały spełnione łącznie następujące warunki:
-
-- **1)** wobec skazanego orzeczono karę pozbawienia wolności nieprzekraczającą jednego roku i 6 miesięcy albo wobec skazanego orzeczono karę pozbawienia wolności w wymiarze niższym niż 3 lata i któremu do odbycia w zakładzie karnym pozostała część tej kary w wymiarze nie większym niż 6 miesięcy, a nie zachodzą warunki przewidziane w art. 64 § 2, art. 64a lub art. 65 § 1 i 2 Kodeksu karnego;
+- **1)** wobec skazanego orzeczono karę pozbawienia wolności nieprzekraczającą 1 roku i 6 miesięcy albo wobec skazanego orzeczono karę pozbawienia wolności w wymiarze niższym niż 3 lata i któremu do odbycia w zakładzie karnym pozostała część tej kary w wymiarze nieprzekraczającym 1 roku i 6 miesięcy, a nie zachodzą warunki przewidziane w art. 64 § 2, art. 64a lub art. 65 § 1 lub 2 Kodeksu karnego;
 - **2)** odbywaniu kary pozbawienia wolności w systemie dozoru elektronicznego nie stoją na przeszkodzie szczególne względy wskazujące, że w razie odbycia kary w tym systemie nie zostaną osiągnięte cele kary;
 - **3)** skazany posiada określone miejsce stałego pobytu;
 - **4)** osoby pełnoletnie zamieszkujące wspólnie ze skazanym wyraziły zgodę, o której mowa w art. 43h § 3;
@@ -804,10 +802,9 @@ source: pdf
 
 § 5. Na postanowienie, o którym mowa w § 4, osobie, która nie wyraziła zgody, przysługuje zażalenie.
 
-§ 6. Przepisy § 1–5 stosuje się odpowiednio do skazanego, któremu wymierzono dwie lub więcej niepodlegających łączeniu kar pozbawienia wolności, które skazany ma odbyć kolejno:
+§ 6. Przepisy § 1–5 stosuje się odpowiednio do skazanego, któremu wymierzono dwie lub więcej niepodlegających łączeniu kar pozbawienia wolności, które skazany ma odbyć kolejno: 1) nieprzekraczających w sumie 1 roku i 6 miesięcy, [2) których suma jest niższa niż 3 lata i któremu do odbycia w zakładzie karnym pozostała część tej kary w wymiarze niewiększym niż 6 miesięcy]
 
-- **1)** nieprzekraczających w sumie 1 roku i 6 miesięcy,
-- **2)** których suma jest niższa niż 3 lata i któremu do odbycia w zakładzie karnym pozostała część tej kary w wymiarze nie większym niż 6 miesięcy – a żadna kara nie została orzeczona za przestępstwo popełnione w warunkach przewidzianych w art. 64 § 2 lub art. 64a Kodeksu karnego.
+- **2)** których suma jest niższa niż 3 lata i któremu do odbycia w zakładzie karnym pozostała część tej kary w wymiarze nieprzekraczającym 1 roku i 6 miesięcy [– a żadna kara nie została orzeczona za przestępstwo popełnione w warunkach przewidzianych w art. 64 § 2 lub art. 64a Kodeksu karnego.] – a żadna kara nie została orzeczona za przestępstwo popełnione w warunkach przewidzianych w art. 64 § 2, art. 64a lub art. 65 § 1 lub 2 Kodeksu karnego.
 
 **Art. 43lb.** Przepisy niniejszego rozdziału stosuje się także do skazanego, wobec którego orzeczono zastępczą karę pozbawienia wolności za przestępstwo lub przestępstwo skarbowe lub karę pozbawienia wolności orzeczoną w warunkach, o których mowa w art. 37b lub w art. 87 § 2 Kodeksu karnego.
 
@@ -1021,11 +1018,11 @@ source: pdf
 
 § 3. Prezes sądu lub upoważniony sędzia, na wniosek podmiotu dozorującego, dyrektora aresztu śledczego lub zakładu karnego, kierownika zakładu psychiatrycznego, kierownika zakładu leczniczego lub z urzędu, może w każdym czasie zarządzić ponowne zainstalowanie rejestratora lub założenie nadajnika wobec skazanego, o którym mowa w § 1.
 
-§ 4. Nie wcześniej niż 7 dni przed dniem zwolnienia skazanego z aresztu śledczego, zakładu karnego, zakładu psychiatrycznego albo zakładu leczniczego albo w terminie 7 dni od dnia wydania zarządzenia, o którym mowa w § 3, dokonuje się ponownego zainstalowania rejestratora lub założenia nadajnika. O ponownym zainstalowaniu rejestratora lub założeniu nadajnika podmiot dozorujący niezwłocznie zawiadamia prezesa sądu lub upoważnionego sędziego.
+§ 4. Niewcześniej niż 7 dni przed dniem zwolnienia skazanego z aresztu śledczego, zakładu karnego, zakładu psychiatrycznego albo zakładu leczniczego albo w terminie 7 dni od dnia wydania zarządzenia, o którym mowa w § 3, dokonuje się ponownego zainstalowania rejestratora lub założenia nadajnika. O ponownym zainstalowaniu rejestratora lub założeniu nadajnika podmiot dozorujący niezwłocznie zawiadamia prezesa sądu lub upoważnionego sędziego.
 
 **Art. 43s.**
 
-§ 1. W razie umyślnego dopuszczenia do zniszczenia, uszkodzenia, uczynienia niezdatnym do użytku nadajnika, rejestratora stacjonarnego lub przenośnego sąd może nałożyć na skazanego lub osobę chronioną opłatę wyrównawczą na rzecz podmiotu dozorującego. W sprawach egzekucji opłaty wyrównawczej stosuje się przepisy ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2025 r. poz. 132 i 620).
+§ 1. W razie umyślnego dopuszczenia do zniszczenia, uszkodzenia, uczynienia niezdatnym do użytku nadajnika, rejestratora stacjonarnego lub przenośnego sąd może nałożyć na skazanego lub osobę chronioną opłatę wyrównawczą na rzecz podmiotu dozorującego. W sprawach egzekucji opłaty wyrównawczej stosuje się przepisy ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2026 r. poz. 268, 516, 739 i 1003).
 
 § 2. Na postanowienie w przedmiocie nałożenia opłaty wyrównawczej przysługuje zażalenie.
 
@@ -1040,9 +1037,9 @@ source: pdf
 § 1. Wykonując dozór elektroniczny, podmiot dozorujący:
 
 - **1)** niezwłocznie po zaistnieniu warunków technicznych informuje sąd albo komisję penitencjarną o możliwości rozpoczęcia wykonywania dozoru elektronicznego;
-- **2)** zakłada skazanemu nadajnik niezwłocznie, nie później jednak niż w terminie 3 dni od dnia zgłoszenia przez skazanego gotowości, o której mowa w art. 43m;
+- **2)** zakłada skazanemu nadajnik niezwłocznie, niepóźniej jednak niż w terminie 3 dni od dnia zgłoszenia przez skazanego gotowości, o której mowa w art. 43m;
 - **3)** w razie orzeczenia dozoru stacjonarnego instaluje rejestrator stacjonarny w terminie wskazanym w pkt 2;
-- **3a)** w razie orzeczenia dozoru mobilnego lub zbliżeniowego niezwłocznie, nie później jednak niż w terminie 3 dni od dnia zgłoszenia przez skazanego gotowości, o której mowa w art. 43m, przekazuje rejestrator przenośny skazanemu oraz instruuje go co do sposobu używania rejestratora;
+- **3a)** w razie orzeczenia dozoru mobilnego lub zbliżeniowego niezwłocznie, niepóźniej jednak niż w terminie 3 dni od dnia zgłoszenia przez skazanego gotowości, o której mowa w art. 43m, przekazuje rejestrator przenośny skazanemu oraz instruuje go co do sposobu używania rejestratora;
 - **4)** w razie orzeczenia dozoru zbliżeniowego przekazuje rejestrator przenośny osobie chronionej zakazem zbliżania oraz instruuje tę osobę co do sposobu używania rejestratora;
 - **5)** kontroluje prawidłowość działania środków technicznych;
 - **6)** po zakończeniu dozoru, a także na polecenie sądu lub sądowego kuratora zawodowego, usuwa nadajnik, rejestrator stacjonarny lub rejestrator przenośny używany przez osobę chronioną lub skazanego.
@@ -1078,7 +1075,7 @@ source: pdf
 
 § 4. Kontrolę przeprowadza się zgodnie z jej celem, z zachowaniem umiaru i poszanowania godności ludzkiej oraz bez wyrządzania zbędnych dolegliwości.
 
-§ 5. Kontrolę techniczną należy przeprowadzać po godzinie 6 , a przed godziną 22 , chyba że zachodzi przypadek niecierpiący zwłoki.
+§ 5. Kontrolę techniczną należy przeprowadzać po godzinie 6.00, a przed godziną 22.00, chyba że zachodzi przypadek niecierpiący zwłoki.
 
 § 6. Osobom, których dotyczy kontrola, przysługuje zażalenie do sądu na sposób jej przeprowadzenia.
 
@@ -1104,7 +1101,7 @@ source: pdf
 
 **Art. 43y.**
 
-§ 1. W razie stwierdzenia istotnych uchybień w wykonywaniu dozoru elektronicznego przez podmiot dozorujący sędzia penitencjarny wzywa podmiot dozorujący do usunięcia uchybień w wyznaczonym terminie, nie dłuższym jednak niż 3 miesiące.
+§ 1. W razie stwierdzenia istotnych uchybień w wykonywaniu dozoru elektronicznego przez podmiot dozorujący sędzia penitencjarny wzywa podmiot dozorujący do usunięcia uchybień w wyznaczonym terminie, niedłuższym jednak niż 3 miesiące.
 
 § 2. W przypadku nieusunięcia uchybień w wyznaczonym terminie prezes właściwego sądu zawiadamia o tym Ministra Sprawiedliwości.
 
@@ -1276,7 +1273,7 @@ source: pdf
 
 § 3. Praca, o której mowa w § 2, może być także wykonywana na rzecz instytucji lub organizacji reprezentujących społeczność lokalną oraz w placówkach oświatowo-wychowawczych, młodzieżowych ośrodkach wychowawczych, młodzieżowych ośrodkach socjoterapii, podmiotach leczniczych w rozumieniu przepisów o działalności leczniczej, jednostkach organizacyjnych pomocy społecznej, fundacjach, stowarzyszeniach i innych instytucjach lub organizacjach użyteczności publicznej, niosących pomoc charytatywną, za ich zgodą.
 
-§ 4. Praca, o której mowa w § 2, może być także wykonywana na rzecz innych podmiotów niż wymienione w § 2 i 3, którym powierzono w dowolny sposób wykonywanie zadań własnych gminy, o których mowa w art. 7 ust. 1 pkt 1–3, 4–6 lub 7–15 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. z 2024 r. poz. 1465, 1572, 1907 i 1940).
+§ 4. Praca, o której mowa w § 2, może być także wykonywana na rzecz innych podmiotów niż wymienione w § 2 i 3, którym powierzono w dowolny sposób wykonywanie zadań własnych gminy, o których mowa w art. 7 ust. 1 pkt 1–3, 4–6 lub 7–15 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. z 2026 r. poz. 662 i 912).
 
 **Art. 56a.**
 
@@ -1326,7 +1323,7 @@ source: pdf
 
 § 1. Jeżeli względy wychowawcze lub stan zdrowia skazanego za tym przemawiają, sąd może w okresie wykonywania kary ograniczenia wolności ustanawiać, rozszerzać lub zmieniać obowiązki, o których mowa w art. 34 § 3 Kodeksu karnego, albo od wykonania tych obowiązków zwolnić.
 
-§ 2. Z tych samych względów sąd może zmniejszyć orzeczoną liczbę godzin wykonywanej pracy w stosunku miesięcznym lub wysokość miesięcznych potrąceń z wynagrodzenia za pracę, jednak nie więcej niż do granicy ustawowego minimum określonego w art. 34 § 1a pkt 4 i art. 35 § 1 Kodeksu karnego.
+§ 2. Z tych samych względów sąd może zmniejszyć orzeczoną liczbę godzin wykonywanej pracy w stosunku miesięcznym lub wysokość miesięcznych potrąceń z wynagrodzenia za pracę, jednak niewięcej niż do granicy ustawowego minimum określonego w art. 34 § 1a pkt 4 i art. 35 § 1 Kodeksu karnego.
 
 § 3. Na postanowienia wydane na podstawie § 1 przysługuje zażalenie.
 
@@ -1364,7 +1361,7 @@ source: pdf
 
 § 3. Na postanowienie wydane na podstawie § 1 przysługuje zażalenie.
 
-**Art. 63c.** Z ważnych względów, w szczególności uzasadnionych wykonywaną przez skazanego pracą zarobkową lub stanem zdrowia, kurator zawodowy, na wniosek skazanego, jednokrotnie podczas wykonywania kary ograniczenia wolności może wydać decyzję o ustaleniu rozliczenia godzin nieodpłatnej, kontrolowanej pracy na cele społeczne w innych okresach niż miesięczny na czas nie dłuższy niż 6 miesięcy, nie przekraczając okresu orzeczonej kary ani orzeczonej łącznej liczby godzin wykonywanej pracy w tym okresie.
+**Art. 63c.** Z ważnych względów, w szczególności uzasadnionych wykonywaną przez skazanego pracą zarobkową lub stanem zdrowia, kurator zawodowy, na wniosek skazanego, jednokrotnie podczas wykonywania kary ograniczenia wolności może wydać decyzję o ustaleniu rozliczenia godzin nieodpłatnej, kontrolowanej pracy na cele społeczne w innych okresach niż miesięczny na czas niedłuższy niż 6 miesięcy, nie przekraczając okresu orzeczonej kary ani orzeczonej łącznej liczby godzin wykonywanej pracy w tym okresie.
 
 **Art. 64.**
 
@@ -1529,7 +1526,7 @@ source: pdf
 - **11)** podejmowanie decyzji w sprawie korzystania przez skazanego z uprawnień określonych w art. 107 oraz zwolnienia z wykonywania pracy, na podstawie art. 121 § 7;
 - **12)** wykonywanie innych zadań przewidzianych w ustawie i w przepisach wydanych na jej podstawie.
 
-§ 1a. W wypadku co najmniej dwukrotnej negatywnej weryfikacji decyzji, o której mowa w § 1 pkt 7, podjętej wobec skazanego, o którym mowa w art. 88a § 1 pkt 3 lit. b i c, kolejnej weryfikacji tej decyzji, dokonanej nie wcześniej niż po 6 miesiącach od dnia pierwszej decyzji, komisja penitencjarna dokonuje po 12 miesiącach.
+§ 1a. W wypadku co najmniej dwukrotnej negatywnej weryfikacji decyzji, o której mowa w § 1 pkt 7, podjętej wobec skazanego, o którym mowa w art. 88a § 1 pkt 3 lit. b i c, kolejnej weryfikacji tej decyzji, dokonanej niewcześniej niż po 6 miesiącach od dnia pierwszej decyzji, komisja penitencjarna dokonuje po 12 miesiącach.
 
 § 1b. Okres 12 miesięcy, o którym mowa w § 1a, może zostać skrócony przez komisję penitencjarną w wypadku uzasadnionym stanem zdrowia skazanego lub wobec skazanego, który wyróżnił się szczególnie dobrym zachowaniem.
 
@@ -1573,7 +1570,7 @@ source: pdf
 
 **Art. 79b.**
 
-§ 1. Skazanego przyjętego do aresztu śledczego umieszcza się w celi przejściowej, na okres niezbędny, nie dłużej jednak niż na 14 dni, dla poddania go wstępnym badaniom lekarskim, zabiegom sanitarnym i wstępnym badaniom osobopoznawczym oraz zapoznania z podstawowymi aktami prawnymi dotyczącymi wykonywania kary pozbawienia wolności i porządkiem wewnętrznym aresztu śledczego.
+§ 1. Skazanego przyjętego do aresztu śledczego umieszcza się w celi przejściowej, na okres niezbędny, niedłużej jednak niż na 14 dni, dla poddania go wstępnym badaniom lekarskim, zabiegom sanitarnym i wstępnym badaniom osobopoznawczym oraz zapoznania z podstawowymi aktami prawnymi dotyczącymi wykonywania kary pozbawienia wolności i porządkiem wewnętrznym aresztu śledczego.
 
 § 2. Umieszczenia w celi przejściowej nie stosuje się do skazanego przetransportowanego z innego zakładu karnego albo aresztu śledczego, jeżeli był już poddany badaniom i zabiegom, o których mowa w § 1.
 
@@ -1767,7 +1764,7 @@ source: pdf
 
 § 2. Komisja penitencjarna może uznać, że nie zachodzi potrzeba stosowania wszystkich warunków, o których mowa w § 1, i odstąpić od stosowania jednego lub więcej z nich; przepis art. 88a § 2 stosuje się odpowiednio. Jeżeli jest to uzasadnione okolicznościami, można przywrócić stosowanie warunków, od których odstąpiono, lub zmienić ich zakres.
 
-§ 3. Na wniosek skazanego lub jego obrońcy, nie częściej jednak niż raz na 3 miesiące, komisja penitencjarna wskazuje przyczyny uzasadniające kwalifikację skazanego jako stwarzającego poważne zagrożenie społeczne albo poważne zagrożenie dla bezpieczeństwa zakładu oraz stosowanie wobec niego warunków określonych w § 1.
+§ 3. Na wniosek skazanego lub jego obrońcy, nieczęściej jednak niż raz na 3 miesiące, komisja penitencjarna wskazuje przyczyny uzasadniające kwalifikację skazanego jako stwarzającego poważne zagrożenie społeczne albo poważne zagrożenie dla bezpieczeństwa zakładu oraz stosowanie wobec niego warunków określonych w § 1.
 
 **Art. 88c.**
 
@@ -1800,9 +1797,9 @@ source: pdf
 
 § 2b. Szczegółowy sposób realizacji szczególnej ochrony skazanego nie może być bardziej dolegliwy niż warunki odbywania kary, które mogą być stosowane wobec skazanego, o którym mowa w art. 88a § 1.
 
-§ 3. Dyrektor zakładu karnego obejmuje skazanego szczególną ochroną z urzędu lub na wniosek sądu, przed którym toczy się postępowanie karne, albo prokuratora prowadzącego lub nadzorującego postępowanie przygotowawcze. We wniosku należy podać przyczyny objęcia skazanego szczególną ochroną oraz wskazać czas jej trwania, nie dłuższy niż 6 miesięcy.
+§ 3. Dyrektor zakładu karnego obejmuje skazanego szczególną ochroną z urzędu lub na wniosek sądu, przed którym toczy się postępowanie karne, albo prokuratora prowadzącego lub nadzorującego postępowanie przygotowawcze. We wniosku należy podać przyczyny objęcia skazanego szczególną ochroną oraz wskazać czas jej trwania, niedłuższy niż 6 miesięcy.
 
-§ 4. Dyrektor zakładu karnego może objąć skazanego szczególną ochroną na jego uzasadniony wniosek; we wniosku należy podać przyczyny objęcia skazanego szczególną ochroną oraz wskazać czas jej trwania, nie dłuższy niż 6 miesięcy. Przed podjęciem decyzji dyrektor zakładu karnego zasięga opinii odpowiednio sądu lub prokuratora, o których mowa w § 3, a po zakończeniu postępowania karnego opinii sędziego penitencjarnego; do czasu otrzymania opinii dyrektor może tymczasowo stosować wobec skazanego środki, o których mowa w § 1.
+§ 4. Dyrektor zakładu karnego może objąć skazanego szczególną ochroną na jego uzasadniony wniosek; we wniosku należy podać przyczyny objęcia skazanego szczególną ochroną oraz wskazać czas jej trwania, niedłuższy niż 6 miesięcy. Przed podjęciem decyzji dyrektor zakładu karnego zasięga opinii odpowiednio sądu lub prokuratora, o których mowa w § 3, a po zakończeniu postępowania karnego opinii sędziego penitencjarnego; do czasu otrzymania opinii dyrektor może tymczasowo stosować wobec skazanego środki, o których mowa w § 1.
 
 § 5. W decyzji o objęciu skazanego szczególną ochroną należy określić termin, do którego ochrona ma trwać, oraz szczegółowy sposób realizacji tej ochrony, wskazując środki, o których mowa w § 1 lub 2.
 
@@ -1850,7 +1847,7 @@ source: pdf
 - **4)** skazanym można zezwalać na udział w organizowanych przez administrację zakładu karnego poza terenem zakładu karnego grupowych zajęciach kulturalno-oświatowych lub sportowych w obecności funkcjonariusza lub pracownika zakładu karnego; łączna liczba opuszczeń zakładu karnego w celu udziału w tych zajęciach dla jednego skazanego nie może przekroczyć 28 w ciągu roku;
 - **5)** skazani mogą poruszać się po terenie zakładu karnego w czasie i miejscach ustalonych w porządku wewnętrznym;
 - **6)** skazani mogą korzystać z własnej odzieży, bielizny i obuwia;
-- **7)** skazanym można udzielać przepustek z zakładu karnego, nie częściej niż raz na dwa miesiące, łącznie na okres nieprzekraczający 14 dni w roku;
+- **7)** skazanym można udzielać przepustek z zakładu karnego, nieczęściej niż raz na dwa miesiące, łącznie na okres nieprzekraczający 14 dni w roku;
 - **8)** skazani mogą korzystać z trzech widzeń w miesiącu, które za zgodą dyrektora zakładu karnego mogą być połączone;
 - **9)** widzenia skazanych podlegają nadzorowi administracji zakładu karnego; rozmowy skazanych w trakcie widzeń mogą podlegać kontroli administracji zakładu karnego;
 - **10)** korespondencja skazanych może podlegać cenzurze administracji zakładu karnego;
@@ -1868,7 +1865,7 @@ source: pdf
 - **6)** skazani mogą poruszać się po terenie zakładu karnego w czasie i miejscach ustalonych w porządku wewnętrznym;
 - **7)** skazani mogą korzystać z własnej odzieży, bielizny i obuwia;
 - **8)** skazani mogą otrzymywać z depozytu zakładu karnego środki pieniężne pozostające do ich dyspozycji;
-- **9)** skazanym można udzielać przepustek z zakładu karnego, nie częściej niż raz w miesiącu, łącznie na okres nieprzekraczający 28 dni w roku;
+- **9)** skazanym można udzielać przepustek z zakładu karnego, nieczęściej niż raz w miesiącu, łącznie na okres nieprzekraczający 28 dni w roku;
 - **10)** skazany może korzystać z nieograniczonej liczby widzeń;
 - **11)** widzenia skazanych mogą podlegać nadzorowi administracji zakładu karnego; rozmowy skazanych w trakcie widzeń mogą podlegać kontroli administracji zakładu karnego;
 - **12)** skazanym, w miarę możliwości, stwarza się warunki do przygotowywania dodatkowych posiłków we własnym zakresie;
@@ -1988,7 +1985,7 @@ source: pdf
 
 § 1. Widzenie trwa 60 minut. W tym samym dniu skazanemu udziela się tylko jednego widzenia, z zastrzeżeniem art. 90 pkt 6 i art. 91 pkt 8.
 
-§ 2. W widzeniu mogą uczestniczyć nie więcej niż dwie osoby pełnoletnie, chyba że dyrektor zakładu karnego, w uzasadnionych wypadkach, wyrazi zgodę na udział większej liczby osób. Liczba osób małoletnich nie podlega ograniczeniu. Osoby małoletnie mogą korzystać z widzeń tylko pod opieką osób pełnoletnich.
+§ 2. W widzeniu mogą uczestniczyć niewięcej niż dwie osoby pełnoletnie, chyba że dyrektor zakładu karnego, w uzasadnionych wypadkach, wyrazi zgodę na udział większej liczby osób. Liczba osób małoletnich nie podlega ograniczeniu. Osoby małoletnie mogą korzystać z widzeń tylko pod opieką osób pełnoletnich.
 
 § 2a. Osoba małoletnia do lat 15 korzysta z widzenia ze skazanym pod opieką pozostającego na wolności przedstawiciela ustawowego lub pełnoletniej osoby najbliższej, a w przypadku gdy uprawniony do opieki nad osobą małoletnią podczas widzenia nie uzyskał zgody na widzenie, nie chce lub nie może z niego skorzystać – pod opieką funkcjonariusza lub pracownika zakładu karnego wyznaczonego przez dyrektora zakładu karnego.
 
@@ -2060,15 +2057,15 @@ source: pdf
 
 § 1. Skazanego osadza się w celi mieszkalnej wieloosobowej lub jednoosobowej.
 
-§ 2. Powierzchnia w celi mieszkalnej, przypadającej na skazanego, wynosi nie mniej niż 3 m . Celę wyposaża się w odpowiedni sprzęt kwaterunkowy zapewniający skazanemu osobne miejsce do spania. W celi zapewnia się odpowiednie warunki higieny, dostateczny dopływ powietrza i odpowiednią do pory roku temperaturę oraz oświetlenie, według norm określonych dla pomieszczeń mieszkalnych.
+§ 2. Powierzchnia w celi mieszkalnej, przypadającej na skazanego, wynosi niemniej niż 3 m . Celę wyposaża się w odpowiedni sprzęt kwaterunkowy zapewniający skazanemu osobne miejsce do spania. W celi zapewnia się odpowiednie warunki higieny, dostateczny dopływ powietrza i odpowiednią do pory roku temperaturę oraz oświetlenie, według norm określonych dla pomieszczeń mieszkalnych.
 
-§ 2a. Dyrektor zakładu karnego lub aresztu śledczego może umieścić skazanego na czas określony, nie dłuższy niż 90 dni, w warunkach, o których mowa w § 2 zdanie drugie i trzecie, w celi mieszkalnej, w której powierzchnia przypadająca na skazanego wynosi poniżej 3 m , nie mniej jednak niż 2 m , w razie:
+§ 2a. Dyrektor zakładu karnego lub aresztu śledczego może umieścić skazanego na czas określony, niedłuższy niż 90 dni, w warunkach, o których mowa w § 2 zdanie drugie i trzecie, w celi mieszkalnej, w której powierzchnia przypadająca na skazanego wynosi poniżej 3 m , niemniej jednak niż 2 m , w razie:
 
 - **1)** wprowadzenia stanu wojennego, wyjątkowego lub klęski żywiołowej, lub w czasie ich obowiązywania,
 - **2)** ogłoszenia na terenie położenia zakładu karnego lub aresztu śledczego stanu zagrożenia epidemiologicznego lub stanu epidemii albo wystąpienia w zakładzie karnym lub areszcie śledczym stanu zagrożenia epidemiologicznego lub stanu epidemii – uwzględniając stopień zagrożenia dla życia i zdrowia;
 - **3)** konieczności zapobieżenia wystąpieniu innego zdarzenia stanowiącego bezpośrednie zagrożenie dla bezpieczeństwa skazanego albo bezpieczeństwa zakładu karnego lub aresztu śledczego albo zapobieżenia skutkom takiego zdarzenia.
 
-§ 2b. Dyrektor zakładu karnego lub aresztu śledczego może umieścić skazanego na czas określony, nie dłuższy niż 14 dni, w warunkach, o których mowa w § 2 zdanie drugie i trzecie, w celi mieszkalnej, w której powierzchnia przypadająca na skazanego wynosi poniżej 3 m , nie mniej jednak niż 2 m , jeżeli zachodzi konieczność natychmiastowego umieszczenia w zakładzie karnym lub areszcie śledczym nieposiadającym wolnych miejsc w celach mieszkalnych:
+§ 2b. Dyrektor zakładu karnego lub aresztu śledczego może umieścić skazanego na czas określony, niedłuższy niż 14 dni, w warunkach, o których mowa w § 2 zdanie drugie i trzecie, w celi mieszkalnej, w której powierzchnia przypadająca na skazanego wynosi poniżej 3 m , niemniej jednak niż 2 m , jeżeli zachodzi konieczność natychmiastowego umieszczenia w zakładzie karnym lub areszcie śledczym nieposiadającym wolnych miejsc w celach mieszkalnych:
 
 - **1)** skazanego na karę pozbawienia wolności przekraczającą 2 lata;
 - **2)** skazanego określonego w art. 64 § 1 lub 2, art. 64a oraz art. 65 Kodeksu karnego;
@@ -2090,7 +2087,7 @@ source: pdf
 
 § 2h. W wypadkach przewidzianych w § 2b i 2c należy zapewnić skazanemu codzienne spacery dłuższe o pół godziny oraz korzystanie z dodatkowych zajęć kulturalno-oświatowych lub z zajęć z zakresu kultury fizycznej i sportu.
 
-§ 2i. Przepisy § 2b lub 2c mogą być stosowane wobec tego samego skazanego nie wcześniej niż po upływie 180 dni od dnia zakończenia okresu, na który nastąpiło poprzednie umieszczenie w warunkach w nich określonych.
+§ 2i. Przepisy § 2b lub 2c mogą być stosowane wobec tego samego skazanego niewcześniej niż po upływie 180 dni od dnia zakończenia okresu, na który nastąpiło poprzednie umieszczenie w warunkach w nich określonych.
 
 § 3. Urządzenia sanitarne w zakładzie karnym typu półotwartego i otwartego mogą być usytuowane poza celami mieszkalnymi.
 
@@ -2153,7 +2150,7 @@ source: pdf
 § 3. Skazanemu nie przysługuje prawo do spaceru:
 
 - **1)** w trakcie konwojowania;
-- **2)** w dniu, w którym jest konwojowany, jeżeli konwojowanie rozpoczęto nie później niż o godzinie 8 i zakończono nie wcześniej niż o godzinie 16 .
+- **2)** w dniu, w którym jest konwojowany, jeżeli konwojowanie rozpoczęto niepóźniej niż o godzinie 8.00 i zakończono niewcześniej niż o godzinie 16.00.
 
 § 4. Jeżeli w danym dniu skazany nie korzysta ze spaceru z przyczyny, o której mowa w § 3 pkt 2, należy mu udzielić dodatkowego spaceru w ciągu kolejnych 7 dni.
 
@@ -2182,7 +2179,7 @@ source: pdf
 
 § 1. Skazany ma prawo co najmniej trzy razy w miesiącu dokonywać zakupów artykułów żywnościowych i wyrobów tytoniowych oraz innych artykułów dopuszczonych do sprzedaży w zakładzie karnym, za środki pieniężne pozostające do jego dyspozycji w depozycie. Skazana, o której mowa w art. 87 § 3 i 4, ma prawo do dokonywania dodatkowych zakupów artykułów żywnościowych.
 
-§ 2. Skazanemu umożliwia się dokonanie pierwszego zakupu nie później niż trzeciego dnia roboczego po przyjęciu do aresztu śledczego, o którym mowa w art. 79b § 1.
+§ 2. Skazanemu umożliwia się dokonanie pierwszego zakupu niepóźniej niż trzeciego dnia roboczego po przyjęciu do aresztu śledczego, o którym mowa w art. 79b § 1.
 
 § 3. Skazany ma prawo otrzymać raz w miesiącu paczkę żywnościową, w skład której wchodzą artykuły żywnościowe lub wyroby tytoniowe zakupione za pośrednictwem zakładu karnego. Skazany otrzymuje paczkę żywnościową po złożeniu zamówienia na piśmie oraz po pokryciu kosztów przygotowania paczki. Zamówienie może być również złożone przez osobę najbliższą.
 
@@ -2203,8 +2200,8 @@ source: pdf
 § 1a. Skazanemu odbywającemu karę pozbawienia wolności nie przysługuje prawo wyboru:
 
 - **1)** lekarza i pielęgniarki ambulatorium z izbą chorych;
-- **2)** lekarza podstawowej opieki zdrowotnej, pielęgniarki podstawowej opieki zdrowotnej i położnej podstawowej opieki zdrowotnej, określone w ustawie z dnia 27 października 2017 r. o podstawowej opiece zdrowotnej (Dz. U. z 2025 r. poz. 515);
-- **3)** świadczeniodawcy udzielającego ambulatoryjnych świadczeń opieki zdrowotnej, lekarza dentysty oraz szpitala, określone w ustawie z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2024 r. poz. 146, z późn. zm. ).
+- **2)** lekarza podstawowej opieki zdrowotnej, pielęgniarki podstawowej opieki zdrowotnej i położnej podstawowej opieki zdrowotnej, określone w ustawie z dnia 27 października 2017 r. o podstawowej opiece zdrowotnej (Dz. U. z 2025 r. poz. 515 oraz z 2026 r. poz. 791);
+- **3)** świadczeniodawcy udzielającego ambulatoryjnych świadczeń opieki zdrowotnej, lekarza dentysty oraz szpitala, określone w ustawie z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2025 r. poz. 1461, z późn. zm. ).
 
 § 2. Protezy, przedmioty ortopedyczne i środki pomocnicze zapewnia się skazanemu bezpłatnie, jeżeli ich brak mógłby pogorszyć stan zdrowia lub uniemożliwić odbywanie kary pozbawienia wolności, a w innych wypadkach odpłatnie.
 
@@ -2302,7 +2299,7 @@ source: pdf
 
 § 2. W razie braku zgody, o której mowa w § 1, w przedmiocie obowiązku poddania się przez skazanego leczeniu lub rehabilitacji orzeka sąd penitencjarny na posiedzeniu, które powinno odbyć się w zakładzie karnym. W posiedzeniu ma prawo wziąć udział prokurator, skazany oraz jego obrońca. Wniosek o orzeczenie obowiązku poddania się przez skazanego leczeniu lub rehabilitacji może złożyć również dyrektor zakładu karnego.
 
-§ 3. Obowiązek poddania się przez skazanego leczeniu lub rehabilitacji można orzec na czas określony, każdorazowo nie dłuższy niż 2 lata.
+§ 3. Obowiązek poddania się przez skazanego leczeniu lub rehabilitacji można orzec na czas określony, każdorazowo niedłuższy niż 2 lata.
 
 § 4. Sąd penitencjarny zmienia lub uchyla obowiązek poddania się przez skazanego leczeniu lub rehabilitacji w wypadku zmiany lub ustania podstaw jego wykonywania.
 
@@ -2358,7 +2355,7 @@ source: pdf
 
 § 9. W stosunku do skazanych zatrudnionych na podstawie skierowania do pracy nie stosuje się przepisów prawa pracy, z wyjątkiem przepisów dotyczących czasu pracy oraz bezpieczeństwa i higieny pracy.
 
-§ 9a. W stosunku do skazanych cudzoziemców zatrudnionych na podstawie skierowania do pracy nie stosuje się ustawy z dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej (Dz. U. poz. 621) w zakresie konieczności uzyskiwania zezwoleń na pracę.
+§ 9a. W stosunku do skazanych cudzoziemców zatrudnionych na podstawie skierowania do pracy nie stosuje się ustawy z dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej (Dz. U. poz. 621 i 1794 oraz z 2026 r. poz. 203, 473 i 734) w zakresie konieczności uzyskiwania zezwoleń na pracę.
 
 § 10. Skazany na karę dożywotniego pozbawienia wolności odbywający karę w zakładzie karnym typu zamkniętego może wykonywać pracę wyłącznie na terenie zakładu karnego.
 
@@ -2399,7 +2396,7 @@ source: pdf
 
 § 2. Skazanemu, za jego pisemną zgodą lub na jego wniosek, dyrektor zakładu karnego może zezwolić na nieodpłatne zatrudnienie przy pracach, o których mowa w § 1, w wymiarze przekraczającym 90 godzin miesięcznie lub przy pracach na cele społeczne na rzecz podmiotów, o których mowa w art. 56 § 3, oraz innych organizacji pożytku publicznego.
 
-§ 3. W celu przyuczenia do wykonywania pracy skazanemu, za jego pisemną zgodą, można zezwolić na wykonywanie nieodpłatnej pracy w przywięziennych zakładach pracy, przez okres nie dłuższy niż 3 miesiące.
+§ 3. W celu przyuczenia do wykonywania pracy skazanemu, za jego pisemną zgodą, można zezwolić na wykonywanie nieodpłatnej pracy w przywięziennych zakładach pracy, przez okres niedłuższy niż 3 miesiące.
 
 § 4. Za wykonywane prace nieodpłatne mogą być skazanemu przyznawane nagrody.
 
@@ -2438,9 +2435,9 @@ source: pdf
 
 § 2. Gromadzeniu podlega:
 
-- **1)** 50 % kwoty zdeponowanej przez skazanego przy przyjęciu do zakładu karnego, jednak nie więcej niż kwota odpowiadająca wysokości minimalnego wynagrodzenia za pracę;
-- **2)** 50 % z przypadającego skazanemu miesięcznie wynagrodzenia za pracę po odliczeniu zaliczki na podatek dochodowy od osób fizycznych, jednak nie więcej niż kwota stanowiąca 8 % minimalnego wynagrodzenia za pracę;
-- **3)** 50 % każdego z wpływów pieniężnych skazanego niewymienionych w pkt 1 i 2, jednak nie więcej niż kwota stanowiąca 8 % minimalnego wynagrodzenia za pracę.
+- **1)** 50 % kwoty zdeponowanej przez skazanego przy przyjęciu do zakładu karnego, jednak niewięcej niż kwota odpowiadająca wysokości minimalnego wynagrodzenia za pracę;
+- **2)** 50 % z przypadającego skazanemu miesięcznie wynagrodzenia za pracę po odliczeniu zaliczki na podatek dochodowy od osób fizycznych, jednak niewięcej niż kwota stanowiąca 8 % minimalnego wynagrodzenia za pracę;
+- **3)** 50 % każdego z wpływów pieniężnych skazanego niewymienionych w pkt 1 i 2, jednak niewięcej niż kwota stanowiąca 8 % minimalnego wynagrodzenia za pracę.
 
 § 3. Kwoty, określone w § 2 pkt 2 i 3, podlegają gromadzeniu po potrąceniu należności dochodzonych w postępowaniu egzekucyjnym.
 
@@ -2650,7 +2647,7 @@ source: pdf
 - **4)** pozbawienie możliwości otrzymania paczek żywnościowych, na okres do 3 miesięcy;
 - **5)** pozbawienie lub ograniczenie możliwości dokonywania zakupów artykułów żywnościowych lub wyrobów tytoniowych, na okres do 3 miesięcy;
 - **6)** udzielanie widzeń w sposób uniemożliwiający bezpośredni kontakt z osobą odwiedzającą, na okres do 3 miesięcy;
-- **7)** obniżenie przypadającej skazanemu części wynagrodzenia za pracę, nie więcej niż o 25 %, na okres do 3 miesięcy;
+- **7)** obniżenie przypadającej skazanemu części wynagrodzenia za pracę, niewięcej niż o 25 %, na okres do 3 miesięcy;
 - **7a)** pozbawienie możliwości korzystania z widzeń i samoinkasującego aparatu telefonicznego na okres do 28 dni;
 - **8)** umieszczenie w celi izolacyjnej na okres do 28 dni.
 
@@ -2767,7 +2764,7 @@ source: pdf
 
 § 4. Elektronicznej kontroli miejsca pobytu nie orzeka się, jeżeli nie pozwalają na to warunki techniczne, o których mowa w art. 43h § 1.
 
-§ 5. Sąd penitencjarny może uchylić elektroniczną kontrolę miejsca pobytu nie wcześniej niż po upływie 6 miesięcy od udzielenia przerwy, jeżeli dalsze stosowanie takiej kontroli jest niecelowe. Wobec skazanego, o którym mowa w § 2, uchylenie elektronicznej kontroli miejsca pobytu może nastąpić w wyjątkowych wypadkach, uzasadnionych szczególnymi okolicznościami, nie wcześniej niż po upływie 9 miesięcy od udzielenia przerwy.
+§ 5. Sąd penitencjarny może uchylić elektroniczną kontrolę miejsca pobytu niewcześniej niż po upływie 6 miesięcy od udzielenia przerwy, jeżeli dalsze stosowanie takiej kontroli jest niecelowe. Wobec skazanego, o którym mowa w § 2, uchylenie elektronicznej kontroli miejsca pobytu może nastąpić w wyjątkowych wypadkach, uzasadnionych szczególnymi okolicznościami, niewcześniej niż po upływie 9 miesięcy od udzielenia przerwy.
 
 § 6. Elektroniczna kontrola miejsca pobytu ustaje najpóźniej z chwilą osadzenia skazanego po upływie okresu przerwy.
 
@@ -2946,7 +2943,7 @@ source: pdf
 
 § 3. W wypadku zwolnienia z zakładu karnego po odbyciu kary skazanego z zaburzeniami preferencji seksualnych odbywającego karę pozbawienia wolności za przestępstwo określone w art. 197–203 Kodeksu karnego, popełnione w związku z tymi zaburzeniami, w wypadku ucieczki takiego skazanego z zakładu karnego lub wydania decyzji, o których mowa w § 1, a także w wypadkach, o których mowa w § 1a, odpowiednio sędzia penitencjarny lub dyrektor niezwłocznie zawiadamia o tym jednostkę Policji, właściwą dla miejsca stałego pobytu skazanego.
 
-§ 4. Przepis § 3 stosuje się odpowiednio do skazanego za przestępstwo popełnione w zorganizowanej grupie albo związku mających na celu popełnienie przestępstwa oraz skazanego odbywającego karę pozbawienia wolności orzeczoną za przestępstwo umyślne w wymiarze nie niższym niż 3 lata.
+§ 4. Przepis § 3 stosuje się odpowiednio do skazanego za przestępstwo popełnione w zorganizowanej grupie albo związku mających na celu popełnienie przestępstwa oraz skazanego odbywającego karę pozbawienia wolności orzeczoną za przestępstwo umyślne w wymiarze nieniższym niż 3 lata.
 
 § 5. Jeżeli wobec skazanego wykonuje się kolejno kilka kar pozbawienia wolności, zawiadomienia, o których mowa w § 1–4, wysyła się przez cały okres trwania pozbawienia wolności.
 
@@ -3202,9 +3199,9 @@ source: pdf
 
 **Art. 182a.**
 
-§ 1. Jeżeli zakaz prowadzenia pojazdów był wykonywany przez okres co najmniej połowy orzeczonego wymiaru, a w przypadku zakazu prowadzenia pojazdów orzeczonego na podstawie art. 42 § 3 lub 4 Kodeksu karnego przez okres co najmniej 10 lat, sąd może orzec o dalszym wykonywaniu tego środka karnego w postaci zakazu prowadzenia pojazdów niewyposażonych w blokadę alkoholową, o której mowa w art. 2 pkt 84 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2024 r. poz. 1251), jeżeli postawa, właściwości i warunki osobiste sprawcy oraz zachowanie w okresie wykonywania środka karnego uzasadniają przekonanie, że prowadzenie pojazdu przez tę osobę nie zagraża bezpieczeństwu w komunikacji. Przepis art. 182 § 1 stosuje się odpowiednio.
+§ 1. Jeżeli zakaz prowadzenia pojazdów był wykonywany przez okres co najmniej połowy orzeczonego wymiaru, a w przypadku zakazu prowadzenia pojazdów orzeczonego na podstawie art. 42 § 3 lub 4 Kodeksu karnego przez okres co najmniej 10 lat, sąd może orzec o dalszym wykonywaniu tego środka karnego w postaci zakazu prowadzenia pojazdów niewyposażonych w blokadę alkoholową, o której mowa w art. 2 pkt 84 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2024 r. poz. 1251, z późn. zm. ), jeżeli postawa, właściwości i warunki osobiste sprawcy oraz zachowanie w okresie wykonywania środka karnego uzasadniają przekonanie, że prowadzenie pojazdu przez tę osobę nie zagraża bezpieczeństwu w komunikacji. Przepis art. 182 § 1 stosuje się odpowiednio.
 
-§ 2. W przypadku orzeczenia sądu o dalszym wykonywaniu środka karnego w postaci zakazu prowadzenia pojazdów niewyposażonych w blokadę alkoholową, zakazu tego nie stosuje się w przypadku prowadzenia pojazdów wykorzystywanych do nauki jazdy i egzaminowania, jeżeli skazany jest osobą szkoloną lub egzaminowaną w trybie przewidzianym przepisami ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami (Dz. U. z 2024 r. poz. 1210 i 1544) lub ustawy z dnia 6 września 2001 r. o transporcie drogowym (Dz. U. z 2024 r. poz. 1539, 1544 i 1855).
+§ 2. W przypadku orzeczenia sądu o dalszym wykonywaniu środka karnego w postaci zakazu prowadzenia pojazdów niewyposażonych w blokadę alkoholową, zakazu tego nie stosuje się w przypadku prowadzenia pojazdów wykorzystywanych do nauki jazdy i egzaminowania, jeżeli skazany jest osobą szkoloną lub egzaminowaną w trybie przewidzianym przepisami ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami (Dz. U. z 2025 r. poz. 1226, 1676 i 1872 oraz z 2026 r. poz. 180, 187 i 982) lub ustawy z dnia 6 września 2001 r. o transporcie drogowym (Dz. U. z 2025 r. poz. 1490, 1676, 1795 i 1843 oraz z 2026 r. poz. 875 i 982).
 
 § 3. Jeżeli skazany rażąco naruszył porządek prawny w zakresie dotyczącym bezpieczeństwa ruchu drogowego, w szczególności popełnił przestępstwo przeciwko bezpieczeństwu w komunikacji, sąd może orzec o uchyleniu sposobu wykonywania zakazu prowadzenia pojazdów w postaci, o której mowa w § 1. Przepis art. 182 stosuje się odpowiednio.
 
@@ -3466,7 +3463,7 @@ source: pdf
 
 **Art. 203.**
 
-§ 1. Kierownik zakładu psychiatrycznego, w którym wykonuje się środek zabezpieczający w postaci pobytu w zakładzie psychiatrycznym, nie rzadziej niż co 6 miesięcy przesyła do sądu opinię o stanie zdrowia sprawcy umieszczonego w tym zakładzie oraz o postępach w leczeniu lub terapii. Opinię taką kierownik zakładu psychiatrycznego obowiązany jest przesłać bezzwłocznie, jeżeli w związku ze zmianą stanu zdrowia sprawcy uzna, że jego dalsze pozostawanie w zakładzie nie jest konieczne.
+§ 1. Kierownik zakładu psychiatrycznego, w którym wykonuje się środek zabezpieczający w postaci pobytu w zakładzie psychiatrycznym, nierzadziej niż co 6 miesięcy przesyła do sądu opinię o stanie zdrowia sprawcy umieszczonego w tym zakładzie oraz o postępach w leczeniu lub terapii. Opinię taką kierownik zakładu psychiatrycznego obowiązany jest przesłać bezzwłocznie, jeżeli w związku ze zmianą stanu zdrowia sprawcy uzna, że jego dalsze pozostawanie w zakładzie nie jest konieczne.
 
 § 2. Sąd może w każdym czasie żądać opinii o stanie zdrowia i stosowanym leczeniu lub terapii oraz ich wyników wobec sprawcy umieszczonego w zakładzie, o którym mowa w § 1.
 
@@ -3476,7 +3473,7 @@ source: pdf
 
 **Art. 204.**
 
-§ 1. Jeżeli wobec sprawcy orzeczono pobyt w zakładzie psychiatrycznym, sąd, nie rzadziej niż co 6 miesięcy, orzeka w przedmiocie dalszego stosowania tego środka, a w wypadku uzyskania opinii, że dalsze pozostawanie sprawcy w zakładzie nie jest konieczne – bezzwłocznie. W razie potrzeby sąd zasięga opinii innych biegłych.
+§ 1. Jeżeli wobec sprawcy orzeczono pobyt w zakładzie psychiatrycznym, sąd, nierzadziej niż co 6 miesięcy, orzeka w przedmiocie dalszego stosowania tego środka, a w wypadku uzyskania opinii, że dalsze pozostawanie sprawcy w zakładzie nie jest konieczne – bezzwłocznie. W razie potrzeby sąd zasięga opinii innych biegłych.
 
 § 2. W posiedzeniu w przedmiocie dalszego stosowania pobytu sprawcy w zakładzie psychiatrycznym obowiązkowy jest udział:
 
@@ -3491,9 +3488,9 @@ source: pdf
 
 § 2d. Wniosek, o którym mowa w § 2b, może być złożony również kierownikowi zakładu psychiatrycznego, w którym sprawca jest umieszczony. Kierownik zakładu psychiatrycznego niezwłocznie przekazuje wniosek do właściwego sądu.
 
-§ 3. Orzekając o zwolnieniu z zakładu psychiatrycznego, sąd w razie stwierdzenia, że zachodzą przesłanki do przyjęcia sprawcy do domu pomocy społecznej w rozumieniu ustawy z dnia 19 sierpnia 1994 r. o ochronie zdrowia psychicznego (Dz. U. z 2024 r. poz. 917), zawiadamia o tym właściwy organ do spraw pomocy społecznej.
+§ 3. Orzekając o zwolnieniu z zakładu psychiatrycznego, sąd w razie stwierdzenia, że zachodzą przesłanki do przyjęcia sprawcy do domu pomocy społecznej w rozumieniu ustawy z dnia 19 sierpnia 1994 r. o ochronie zdrowia psychicznego (Dz. U. z 2024 r. poz. 917 oraz z 2026 r. poz. 187), zawiadamia o tym właściwy organ do spraw pomocy społecznej.
 
-§ 4. Przepis § 1 stosuje się odpowiednio, jeżeli wobec sprawcy orzeczono inny środek zabezpieczający, z tym że sąd orzeka w przedmiocie dalszego stosowania tego środka nie rzadziej niż co 12 miesięcy.
+§ 4. Przepis § 1 stosuje się odpowiednio, jeżeli wobec sprawcy orzeczono inny środek zabezpieczający, z tym że sąd orzeka w przedmiocie dalszego stosowania tego środka nierzadziej niż co 12 miesięcy.
 
 **Art. 204a.** Wobec sprawcy umieszczonego w zakładzie psychiatrycznym można stosować środki przymusu bezpośredniego na zasadach, w trybie i w sposób określony w przepisach o ochronie zdrowia psychicznego.
 
@@ -3511,7 +3508,7 @@ source: pdf
 
 § 4. Jeżeli sprawca nie powróci do zakładu psychiatrycznego, o którym mowa w art. 200c, z upływem okresu, na który udzielono zezwolenia, sąd niezwłocznie zarządza jego poszukiwanie i zatrzymanie przez Policję oraz doprowadzenie do zakładu. Sprawcę doprowadza Policja w asyście lekarza.
 
-§ 5. Sprawcy, który nie powrócił do zakładu psychiatrycznego, o którym mowa w art. 200c, z upływem okresu, na który udzielono zezwolenia, można udzielić ponownego zezwolenia na czasowy pobyt poza zakładem nie wcześniej niż po upływie roku od dnia powrotu sprawcy do zakładu.
+§ 5. Sprawcy, który nie powrócił do zakładu psychiatrycznego, o którym mowa w art. 200c, z upływem okresu, na który udzielono zezwolenia, można udzielić ponownego zezwolenia na czasowy pobyt poza zakładem niewcześniej niż po upływie roku od dnia powrotu sprawcy do zakładu.
 
 § 6. Sprawcy, który, przebywając poza zakładem psychiatrycznym, o którym mowa w art. 200c, dopuścił się czynu zabronionego lub zagroził własnemu życiu lub zdrowiu, nie udziela się ponownego zezwolenia na czasowy pobyt poza zakładem.
 
@@ -3661,9 +3658,9 @@ source: pdf
 
 § 2b. Szczegółowy sposób realizacji szczególnej ochrony tymczasowo aresztowanego nie może być bardziej dolegliwy niż warunki wykonywania tymczasowego aresztowania, które mogą być stosowane wobec tymczasowo aresztowanego, o którym mowa w art. 212a § 1.
 
-§ 3. Dyrektor aresztu śledczego obejmuje tymczasowo aresztowanego szczególną ochroną z urzędu lub na wniosek sądu, przed którym toczy się postępowanie karne, albo prokuratora prowadzącego lub nadzorującego postępowanie przygotowawcze. We wniosku należy podać przyczyny objęcia tymczasowo aresztowanego szczególną ochroną oraz wskazać czas jej trwania, nie dłuższy niż 3 miesiące.
+§ 3. Dyrektor aresztu śledczego obejmuje tymczasowo aresztowanego szczególną ochroną z urzędu lub na wniosek sądu, przed którym toczy się postępowanie karne, albo prokuratora prowadzącego lub nadzorującego postępowanie przygotowawcze. We wniosku należy podać przyczyny objęcia tymczasowo aresztowanego szczególną ochroną oraz wskazać czas jej trwania, niedłuższy niż 3 miesiące.
 
-§ 4. Dyrektor aresztu śledczego może objąć tymczasowo aresztowanego szczególną ochroną na jego uzasadniony wniosek; we wniosku należy podać przyczyny objęcia tymczasowo aresztowanego szczególną ochroną oraz wskazać czas jej trwania, nie dłuższy niż 3 miesiące. Przed podjęciem decyzji dyrektor aresztu śledczego zasięga opinii odpowiednio sądu lub prokuratora, o których mowa w § 3, a po zakończeniu postępowania karnego opinii sędziego penitencjarnego; do czasu otrzymania opinii dyrektor może tymczasowo stosować wobec tymczasowo aresztowanego środki, o których mowa w § 1.
+§ 4. Dyrektor aresztu śledczego może objąć tymczasowo aresztowanego szczególną ochroną na jego uzasadniony wniosek; we wniosku należy podać przyczyny objęcia tymczasowo aresztowanego szczególną ochroną oraz wskazać czas jej trwania, niedłuższy niż 3 miesiące. Przed podjęciem decyzji dyrektor aresztu śledczego zasięga opinii odpowiednio sądu lub prokuratora, o których mowa w § 3, a po zakończeniu postępowania karnego opinii sędziego penitencjarnego; do czasu otrzymania opinii dyrektor może tymczasowo stosować wobec tymczasowo aresztowanego środki, o których mowa w § 1.
 
 § 5. W decyzji o objęciu tymczasowo aresztowanego szczególną ochroną należy określić termin, do którego ochrona ma trwać, oraz sposób realizacji tej ochrony, wskazując środki, o których mowa w § 1 lub 2.
 
@@ -3774,9 +3771,11 @@ source: pdf
 
 **Art. 217c.**
 
-§ 1. Tymczasowo aresztowany nie może korzystać z innych niż samoinkasujący aparat telefoniczny środków łączności. § la. Tymczasowo aresztowany może korzystać co najmniej raz w tygodniu, w terminach ustalonych w porządku wewnętrznym obowiązującym w areszcie śledczym, z samoinkasującego aparatu telefonicznego do kontaktu z obrońcą, pełnomocnikiem będącym adwokatem lub radcą prawnym oraz przedstawicielem niebędącym adwokatem ani radcą prawnym, który został zaaprobowany przez Przewodniczącego Izby Europejskiego Trybunału Praw Człowieka do reprezentowania tymczasowo aresztowanego przed tym Trybunałem, z zastrzeżeniem § 2 i 3. W szczególnie uzasadnionych wypadkach, jeżeli wyznaczone terminy czynności procesowych wskazują na konieczność niezwłocznego skorzystania z samoinkasującego aparatu telefonicznego, dyrektor aresztu śledczego udziela zgody na kontakt poza terminami ustalonymi w porządku wewnętrznym obowiązującym w areszcie śledczym.
+§ 1. Tymczasowo aresztowany nie może korzystać z innych niż samoinkasujący aparat telefoniczny środków łączności.
 
-§ 1b. Warunkiem skorzystania przez tymczasowo aresztowanego z samoinkasującego aparatu telefonicznego do kontaktu z osobą, o której mowa w § la, jest uprzednie poinformowanie na piśmie dyrektora aresztu śledczego przez osobę, o której mowa w § 1a, o numerze telefonu tej osoby, pod którym można nawiązać z nią kontakt, lub wskazanie tego numeru telefonu w zarządzeniu, o którym mowa w § 2 lub 3.
+§ 1a. Tymczasowo aresztowany może korzystać co najmniej raz w tygodniu, w terminach ustalonych w porządku wewnętrznym obowiązującym w areszcie śledczym, z samoinkasującego aparatu telefonicznego do kontaktu z obrońcą, pełnomocnikiem będącym adwokatem lub radcą prawnym oraz przedstawicielem niebędącym adwokatem ani radcą prawnym, który został zaaprobowany przez Przewodniczącego Izby Europejskiego Trybunału Praw Człowieka do reprezentowania tymczasowo aresztowanego przed tym Trybunałem, z zastrzeżeniem § 2 i 3. W szczególnie uzasadnionych wypadkach, jeżeli wyznaczone terminy czynności procesowych wskazują na konieczność niezwłocznego skorzystania z samoinkasującego aparatu telefonicznego, dyrektor aresztu śledczego udziela zgody na kontakt poza terminami ustalonymi w porządku wewnętrznym obowiązującym w areszcie śledczym.
+
+§ 1b. Warunkiem skorzystania przez tymczasowo aresztowanego z samoinkasującego aparatu telefonicznego do kontaktu z osobą, o której mowa w § 1a, jest uprzednie poinformowanie na piśmie dyrektora aresztu śledczego przez osobę, o której mowa w § 1a, o numerze telefonu tej osoby, pod którym można nawiązać z nią kontakt, lub wskazanie tego numeru telefonu w zarządzeniu, o którym mowa w § 2 lub 3.
 
 § 1c. Tymczasowo aresztowany w szczególnie uzasadnionych wypadkach, zwłaszcza gdy bezpośredni kontakt jest niemożliwy lub szczególnie utrudniony, lub gdy wynika to z nagłej sytuacji życiowej, może korzystać, w terminach ustalonych w porządku wewnętrznym obowiązującym w areszcie śledczym, z samoinkasującego aparatu telefonicznego do kontaktu z inną osobą niż wymieniona w § 1a. Przeprowadzenie rozmowy wymaga każdorazowej zgody organu, do którego dyspozycji tymczasowo aresztowany pozostaje, wydanej w formie zarządzenia, o którym mowa w § 2 lub 3, chyba że organ, do którego dyspozycji tymczasowo aresztowany pozostaje, zarządzi inaczej; w takim wypadku zarządzenie obowiązuje do chwili zmiany organu, do którego dyspozycji tymczasowo aresztowany pozostaje; organ do którego dyspozycji tymczasowo aresztowany pozostaje wydaje zarządzenie o odmowie wyrażenia zgody na korzystanie przez tymczasowo aresztowanego z samoinkasującego aparatu telefonicznego albo o jej cofnięciu, jeżeli nie zachodzi szczególnie uzasadniony wypadek, o którym mowa w zdaniu pierwszym albo w wypadku, o którym mowa w § 2.
 
@@ -3905,7 +3904,7 @@ source: pdf
 
 § 2. Przepis § 1 stosuje się odpowiednio w razie przeszkody uniemożliwiającej doprowadzenie lub przyjęcie tymczasowo aresztowanego albo skazanego do aresztu śledczego lub zakładu karnego oraz w razie nieprzewidzianego lądowania podczas przewozu drogą powietrzną lub nieprzewidzianej przerwy w przewozie inną drogą osoby dostarczanej na zasadach i w warunkach określonych w Rzymskim Statucie Międzynarodowego Trybunału Karnego, sporządzonym w Rzymie dnia 17 lipca 1998 r. (Dz. U. z 2003 r. poz. 708 oraz z 2018 r. poz. 1753). Decyzję w tym przedmiocie podejmuje odpowiednio komendant lub kierownik jednostki Policji, Straży Granicznej, Agencji Bezpieczeństwa Wewnętrznego, Centralnego Biura Antykorupcyjnego, Żandarmerii Wojskowej, a w przypadku funkcjonariuszy Służby Celno-Skarbowej – Szef Krajowej Administracji Skarbowej albo naczelnik urzędu celno-skarbowego.
 
-§ 3. Każdorazowe umieszczenie tymczasowo aresztowanego lub skazanego ze względów humanitarnych w pomieszczeniu, o którym mowa w § 1, może nastąpić na czas nie dłuższy niż 8 godzin.
+§ 3. Każdorazowe umieszczenie tymczasowo aresztowanego lub skazanego ze względów humanitarnych w pomieszczeniu, o którym mowa w § 1, może nastąpić na czas niedłuższy niż 8 godzin.
 
 **Art. 223e.**
 
@@ -4352,5 +4351,5 @@ source: pdf
 
 **Art. 258.** Jeżeli do któregokolwiek z przedmiotów unormowanych w niniejszym kodeksie przewidziane jest wydanie przepisów wykonawczych, do czasu ich wydania zachowują moc przepisy dotychczasowe, jeżeli nie są sprzeczne z przepisami niniejszego kodeksu.
 
-**Art. 259.** Ustawa wchodzi w życie z dniem 1 września 1998 r., z tym że przepisy art. 251–254 obowiązują nie dłużej niż przez 10 lat od dnia jej wejścia w życie.
+**Art. 259.** Ustawa wchodzi w życie z dniem 1 września 1998 r., z tym że przepisy art. 251–254 obowiązują niedłużej niż przez 10 lat od dnia jej wejścia w życie.
 

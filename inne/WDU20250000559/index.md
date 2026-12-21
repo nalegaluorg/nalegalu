@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-04-23 |
 | Data wydania | 2025-04-28 |
-| Ostatnia zmiana | 2026-05-05 |
+| Ostatnia zmiana | 2026-12-15 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000559) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/559/text.pdf) |
 
 **Art. 1.** W okresie 20 lat od dnia wejścia w życie ustawy wstrzymuje się sprzedaż nieruchomości, ich części oraz udziałów we współwłasności nieruchomości wchodzących w skład Zasobu Własności Rolnej Skarbu Państwa.
@@ -37,9 +37,8 @@ source: pdf
     - **a)** miejscowym planie zagospodarowania przestrzennego lub
     - **b)** (uchylona)
     - **c)** ostatecznej decyzji o warunkach zabudowy i zagospodarowania terenu, lub
-    - **d)** planie ogólnym gminy – na cele inne niż rolne, w szczególności na parki technologiczne, parki przemysłowe, centra biznesowo-logistyczne, składy magazynowe, inwestycje transportowe, budownictwo mieszkaniowe, obiekty sportowo-rekreacyjne, lub
+    - **d)** planie ogólnym gminy – na cele inne niż rolne, w szczególności na parki technologiczne, parki przemysłowe, centra biznesowo-logistyczne, składy magazynowe, inwestycje transportowe, budownictwo mieszkaniowe, obiekty sportowo-rekreacyjne, lub [2) nieruchomości położonych w granicach specjalnych stref ekonomicznych, lub]
 
-- **2)** nieruchomości położonych w granicach specjalnych stref ekonomicznych, lub
 - **3)** domów, lokali mieszkalnych, budynków gospodarczych i garaży wraz z niezbędnymi gruntami oraz ogródków przydomowych, lub
 - **4)** nieruchomości rolnych o powierzchni do 5 ha, lub
 - **5)** udziałów we współwłasności nieruchomości, o których mowa w pkt 1–4.

@@ -22,7 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2016-10-28 |
 | Data wydania | 2018-09-04 |
-| Ostatnia zmiana | 2024-03-14 |
+| Ostatnia zmiana | 2026-09-03 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180001714) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2018/1714/text.pdf) |
 
 oraz uzupełnionej Protokołem przyjętym w Londynie dnia 26 września 1997 r., przyjęte w Londynie dnia 28 października 2016 r.

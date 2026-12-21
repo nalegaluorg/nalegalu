@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1982-07-06 |
 | Data wydania | 1982-07-16 |
-| Ostatnia zmiana | 2026-06-08 |
+| Ostatnia zmiana | 2026-12-15 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19820190147) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1982/147/text.pdf) |
 
 ### DZIAŁ I Księgi wieczyste
@@ -120,7 +120,7 @@ source: pdf
 
 2. Jeżeli uprawniony wykaże przed upływem roku od dnia wpisu, że wystąpił do sądu o przeniesienie lub ustanowienie prawa określonego w ust. 1, bieg terminu do wykreślenia roszczenia liczy się od dnia zakończenia postępowania, jednakże w razie nieuwzględnienia żądania roszczenie może być wykreślone z chwilą zakończenia postępowania.
 
-3. W przypadku wpisu roszczenia nabywcy, do którego nie stosuje się przepisów ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym (Dz. U. z 2024 r. poz. 695), o:
+3. W przypadku wpisu roszczenia nabywcy, do którego nie stosuje się przepisów ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym (Dz. U. z 2026 r. poz. 880), o:
 
 - **1)** wybudowanie budynku oraz ustanowienie odrębnej własności lokalu mieszkalnego i przeniesienie własności tego lokalu oraz praw niezbędnych do korzystania z tego lokalu na nabywcę albo
 - **2)** zabudowanie nieruchomości gruntowej stanowiącej przedmiot własności lub użytkowania wieczystego domem jednorodzinnym i przeniesienie na nabywcę własności tej nieruchomości lub użytkowania wieczystego nieruchomości gruntowej i własności domu jednorodzinnego na niej posadowionego stanowiącego odrębną nieruchomość lub przeniesienie ułamkowej części własności tej nieruchomości wraz z prawem do wyłącznego korzystania z części nieruchomości służącej zaspokajaniu potrzeb mieszkaniowych, albo
@@ -204,7 +204,7 @@ source: pdf
 
 2. Podstawą oznaczenia lokalu w księdze wieczystej jest zaświadczenie o położeniu i powierzchni lokalu, wydane przez spółdzielnię mieszkaniową, a domu jednorodzinnego – zaświadczenie wydane przez spółdzielnię oraz dane katastru nieruchomości .
 
-3. O założeniu księgi wieczystej, o której mowa w art. 24 1 , oraz o wpisie hipoteki do tej księgi sąd prowadzący księgę wieczystą zawiadamia spółdzielnię. <4. Do danych ujawnianych w księdze wieczystej nie stosuje się przepisów art. 48a ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2024 r. poz. 1799 oraz z 2025 r. poz. 1792).
+3. O założeniu księgi wieczystej, o której mowa w art. 24 , oraz o wpisie hipoteki do tej księgi sąd prowadzący księgę wieczystą zawiadamia spółdzielnię. <4. Do danych ujawnianych w księdze wieczystej nie stosuje się przepisów art. 48a ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2026 r. poz. 851).
 
 **Art. 27.**
 
@@ -248,7 +248,7 @@ source: pdf
 
 **Art. 36.**
 
-1. Sądy, organy administracji rządowej i jednostek samorządu terytorialnego, a także notariusze sporządzający akty poświadczenia dziedziczenia, jeżeli nie złożyli wniosku, o którym mowa w art. 95j § 2 ustawy z dnia 14 lutego 1991 r. – Prawo o notariacie (Dz. U. z 2024 r. poz. 1001 oraz z 2025 r. poz. 479, 1669 i 1793), w dniu sporządzenia aktu poświadczenia dziedziczenia, zawiadamiają sąd właściwy do prowadzenia księgi wieczystej o każdej zmianie właściciela nieruchomości, dla której jest założona księga wieczysta.
+1. Sądy, organy administracji rządowej i jednostek samorządu terytorialnego, a także notariusze sporządzający akty poświadczenia dziedziczenia, jeżeli nie złożyli wniosku, o którym mowa w art. 95j § 2 ustawy z dnia 14 lutego 1991 r. – Prawo o notariacie (Dz. U. z 2026 r. poz. 614), w dniu sporządzenia aktu poświadczenia dziedziczenia, zawiadamiają sąd właściwy do prowadzenia księgi wieczystej o każdej zmianie właściciela nieruchomości, dla której jest założona księga wieczysta.
 
 2. Minister Sprawiedliwości określi, w drodze rozporządzenia, wzór zawiadomienia, o którym mowa w ust. 1.
 
@@ -271,7 +271,7 @@ source: pdf
 5. Odpisy dokumentów znajdujących się w aktach ksiąg wieczystych wydaje się także na żądanie:
 
 - **1)** Bankowego Funduszu Gwarancyjnego w zakresie ustawowo realizowanych zadań;
-- **2)** Spółki Celowej, o której mowa w art. 2 pkt 10 ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym (Dz. U. z 2024 r. poz. 1747), w zakresie realizacji zadań wymienionych w art. 17 tej ustawy;
+- **2)** Spółki Celowej, o której mowa w art. 2 pkt 10 ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym (Dz. U. z 2024 r. poz. 1747 oraz z 2025 r. poz. 1531), w zakresie realizacji zadań wymienionych w art. 17 tej ustawy;
 - **3)** PKP Polskich Linii Kolejowych Spółki Akcyjnej w celu wykonywania zadań związanych z realizacją Inwestycji oraz Inwestycji Towarzyszącej, o których mowa w ustawie z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym;
 - **4)** Generalnego Dyrektora Dróg Krajowych i Autostrad w zakresie ustawowo realizowanych zadań.
 
@@ -445,7 +445,7 @@ source: pdf
 
 3. Administrator hipoteki zawiera umowę o ustanowienie hipoteki oraz wykonuje prawa i obowiązki wierzyciela hipotecznego we własnym imieniu, lecz na rachunek wierzycieli, których wierzytelności są objęte zabezpieczeniem. W umowie ustanawiającej hipotekę należy określić zakres zabezpieczenia poszczególnych wierzytelności oraz przedsięwzięcie, którego sfinansowaniu służą.
 
-4. Do ustanowienia hipoteki na rzecz administratora hipoteki nie stosuje się art. 95 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2024 r. poz. 1646, 1685 i 1863 oraz z 2025 r. poz. 146 i 222).
+4. Do ustanowienia hipoteki na rzecz administratora hipoteki nie stosuje się art. 95 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, 176, 331, 340, 644 i 846).
 
 5. W księdze wieczystej jako wierzyciela hipotecznego wpisuje się administratora hipoteki. Na wniosek wierzycieli, których wierzytelności są objęte zabezpieczeniem, sąd dokonuje zmiany wpisu administratora hipoteki.
 
@@ -531,7 +531,7 @@ source: pdf
 
 **Art. 83.** Przepisów oddziału niniejszego nie stosuje się do przelewu roszczeń o świadczenia uboczne.
 
-**Art. 83¹.** W razie przeniesienia zabezpieczonej wierzytelności wynikającej z dokumentu zbywalnego przez indos lub z dokumentu na okaziciela na nabywcę wierzytelności przechodzi także hipoteka. Jeżeli hipoteka zabezpiecza kilka wierzytelności, stosuje się przepisy art. 79 1 .
+**Art. 83¹.** W razie przeniesienia zabezpieczonej wierzytelności wynikającej z dokumentu zbywalnego przez indos lub z dokumentu na okaziciela na nabywcę wierzytelności przechodzi także hipoteka. Jeżeli hipoteka zabezpiecza kilka wierzytelności, stosuje się przepisy art. 79 .
 
 ##### Oddział 3 Zakres obciążenia hipoteką i ochrona hipoteki
 
@@ -671,7 +671,7 @@ source: pdf
 - **4)** dokumentu zabezpieczenia, o którym mowa w art. 3 pkt 1 ustawy z dnia 11 października 2013 r. o wzajemnej pomocy przy dochodzeniu podatków, należności celnych i innych należności pieniężnych (Dz. U. z 2023 r. poz. 2009);
 - **5)** zarządzenia zabezpieczenia określonego w przepisach o postępowaniu egzekucyjnym w administracji albo zarządzenia zabezpieczenia określonego w ustawie, o której mowa w pkt 4.
 
-**Art. 110¹.** Wierzyciel może żądać wpisu hipoteki przymusowej na sumę nie wyższą niż wynikająca z treści dokumentu stanowiącego podstawę jej wpisu do księgi wieczystej. Jeżeli z dokumentu tego nie wynika wysokość sumy hipoteki, suma hipoteki nie może przewyższać więcej niż o połowę zabezpieczonej wierzytelności wraz z roszczeniami o świadczenia uboczne określonymi w dokumencie stanowiącym podstawę wpisu hipoteki na dzień złożenia wniosku o wpis hipoteki.
+**Art. 110¹.** Wierzyciel może żądać wpisu hipoteki przymusowej na sumę niewyższą niż wynikająca z treści dokumentu stanowiącego podstawę jej wpisu do księgi wieczystej. Jeżeli z dokumentu tego nie wynika wysokość sumy hipoteki, suma hipoteki nie może przewyższać więcej niż o połowę zabezpieczonej wierzytelności wraz z roszczeniami o świadczenia uboczne określonymi w dokumencie stanowiącym podstawę wpisu hipoteki na dzień złożenia wniosku o wpis hipoteki.
 
 **Art. 111.** (uchylony)
 

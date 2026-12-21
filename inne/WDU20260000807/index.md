@@ -22,14 +22,26 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-05-29 |
 | Data wydania | 2026-06-19 |
-| Ostatnia zmiana | 2026-06-23 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000807) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/807/text.pdf) |
 
 1. Na podstawie art. 16 ust. 1 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 19 lipca 2019 r. o systemie rekompensat dla sektorów i podsektorów energochłonnych (Dz. U. z 2024 r. poz. 1215), z uwzględnieniem stanu prawnego na dzień 27 maja 2026 r. oraz zmian wprowadzonych ustawą z dnia 21 maja 2025 r.
 o zmianie niektórych ustaw w związku z wprowadzaniem centralnego systemu informacji rynku energii i innych ustaw (Dz. U. poz. 759).
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje art. 15 i art. 16 ustawy z dnia 21 maja 2025 r. o zmianie niektórych ustaw w związku z wprowadzaniem centralnego systemu informacji rynku energii i innych ustaw (Dz. U. poz. 759), które stanowią: „ Art. 15. 1. Oświadczenie, o którym mowa w art. 31h ustawy zmienianej w art. 3, składa się w terminie 7 dni od dnia wejścia w życie art. 31a–31h ustawy zmienianej w art. 3. 2. Prezes URE, w terminie 21 dni od dnia wejścia w życie art. 31a–31h ustawy zmienianej w art. 3, przekazuje ministrowi właściwemu do spraw gospodarki oraz Bankowi Gospodarstwa Krajowego informację o kwocie, o której mowa w art. 6 ust. 1 i 2 ustawy zmienianej w art. 3 w brzmieniu nadanym niniejszą ustawą, oraz, w postaci elektronicznej umożliwiającej przetwarzanie zawartych w nim danych, wykaz podmiotów uprawnionych do otrzymania części rekompensat za rok 2024, o którym mowa w art. 31a ust. 3 ustawy zmienianej w art. 3. Art. 16. Ustawa wchodzi w życie z dniem następującym po dniu ogłoszenia, z wyjątkiem: 1) art. 4 pkt 1 lit. a, lit. b tiret drugie i pkt 4 oraz art. 8, które wchodzą w życie z dniem 1 lipca 2025 r.; 2) art. 5 pkt 1 i 3, które wchodzą w życie z dniem 2 lipca 2025 r.; 3) art. 2: a) pkt 1, który wchodzi w życie z dniem 2 lipca 2025 r., b) pkt 2 i pkt 3 lit. a–c, które w zakresie, w jakim dotyczą prosumenta wirtualnego, wchodzą w życie z dniem 2 lipca 2025 r., c) pkt 3 lit. d–f, które wchodzą w życie z dniem 20 października 2026 r.; 4) art. 3 pkt 1–12, które wchodzą w życie z dniem 1 stycznia 2026 r.; 5) art. 4 pkt 1 lit. b tiret pierwsze oraz art. 10 pkt 1, które wchodzą w życie z dniem 20 października 2026 r.; 6) art. 9, który wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”. Marszałek Sejmu: W. Czarzasty
-USTAWA z dnia 19 lipca 2019 r.
-o systemie rekompensat dla sektorów i podsektorów energochłonnych
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje art. 15 i art. 16 ustawy z dnia 21 maja 2025 r. o zmianie niektórych ustaw w związku z wprowadzaniem centralnego systemu informacji rynku energii i innych ustaw (Dz. U. poz. 759), które stanowią: „Art. 15. 1. Oświadczenie, o którym mowa w art. 31h ustawy zmienianej w art. 3, składa się w terminie 7 dni od dnia wejścia w życie art. 31a–31h ustawy zmienianej w art. 3.
+2. Prezes URE, w terminie 21 dni od dnia wejścia w życie art. 31a–31h ustawy zmienianej w art. 3, przekazuje ministrowi właściwemu do spraw gospodarki oraz Bankowi Gospodarstwa Krajowego informację o kwocie, o której mowa w art. 6 ust. 1 i 2 ustawy zmienianej w art. 3 w brzmieniu nadanym niniejszą ustawą, oraz, w postaci elektronicznej umożliwiającej przetwarzanie zawartych w nim danych, wykaz podmiotów uprawnionych do otrzymania części rekompensat za rok 2024, o którym mowa w art. 31a ust. 3 ustawy zmienianej w art. 3.
+
+**Art. 16.** Ustawa wchodzi w życie z dniem następującym po dniu ogłoszenia, z wyjątkiem:
+
+- **1)** art. 4 pkt 1 lit. a, lit. b tiret drugie i pkt 4 oraz art. 8, które wchodzą w życie z dniem 1 lipca 2025 r.;
+- **2)** art. 5 pkt 1 i 3, które wchodzą w życie z dniem 2 lipca 2025 r.;
+- **3)** art. 2:
+    - **a)** pkt 1, który wchodzi w życie z dniem 2 lipca 2025 r.,
+    - **b)** pkt 2 i pkt 3 lit. a–c, które w zakresie, w jakim dotyczą prosumenta wirtualnego, wchodzą w życie z dniem 2 lipca 2025 r.,
+    - **c)** pkt 3 lit. d–f, które wchodzą w życie z dniem 20 października 2026 r.;
+
+- **4)** art. 3 pkt 1–12, które wchodzą w życie z dniem 1 stycznia 2026 r.;
+- **5)** art. 4 pkt 1 lit. b tiret pierwsze oraz art. 10 pkt 1, które wchodzą w życie z dniem 20 października 2026 r.;
+- **6)** art. 9, który wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”. Marszałek Sejmu: W. Czarzasty USTAWA z dnia 19 lipca 2019 r. o systemie rekompensat dla sektorów i podsektorów energochłonnych
 
 #### Rozdział 1 Przepisy ogólne
 

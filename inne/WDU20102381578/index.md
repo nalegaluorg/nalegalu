@@ -156,17 +156,15 @@ source: pdf
 
 **Art. 19.** W ustawie z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. Nr 54, poz. 535, z późn. zm. ) wprowadza się następujące zmiany:
 
-- **1)** w art. 2 po pkt 27e dodaje się pkt 27f w brzmieniu: „27f) czasopismach specjalistycznych – rozumie się przez to drukowane wydawnictwa periodyczne oznaczone symbolem ISSN, objęte kodem PKWiU
+- **1)** w art. 2 po pkt 27e dodaje się pkt 27f w brzmieniu: „27f) czasopismach specjalistycznych – rozumie się przez to drukowane wydawnictwa periodyczne oznaczone symbolem ISSN, objęte kodem PKWiU 58.14.1 i CN 4902, o tematyce szeroko pojętych zagadnień odnoszących się do działalności kulturalnej lub twórczej, edukacyjnej, naukowej lub popularnonaukowej, społecznej, zawodowej i metodycznej, regionalnej lub lokalnej, a także przeznaczone dla osób niewidomych i niedowidzących, publikowane nie częściej niż raz w tygodniu w postaci odrębnych zeszytów (numerów) objętych wspólnym tytułem, których zakończenia nie przewiduje się, ukazujące się na ogół w regularnych odstępach czasu w nakładzie nie wyższym niż 15.000 egzemplarzy, z wyjątkiem:
+    - **a)** periodyków o treści ogólnej, stanowiących podstawowe źródło informacji bieżącej o aktualnych wydarzeniach krajowych lub zagranicznych, przeznaczonych dla szerokiego kręgu czytelników,
+    - **b)** publikacji zawierających treści pornograficzne, publikacji zawierających treści nawołujące do nienawiści na tle różnic narodowościowych, etnicznych, rasowych, wyznaniowych albo ze względu na bezwyznaniowość lub znieważające z tych powodów grupę ludności lub poszczególne osoby oraz publikacji propagujących ustroje totalitarne,
+    - **c)** wydawnictw, w których co najmniej 33 % powierzchni jest przeznaczone nieodpłatnie lub odpłatnie na ogłoszenia handlowe, reklamy lub teksty reklamowe, w szczególności czasopism informacyjnoreklamowych, reklamowych, folderów i katalogów reklamowych,
+    - **d)** wydawnictw, które zawierają głównie kompletną powieść, opowiadanie lub inne dzieło w formie tekstu ilustrowanego lub nie, albo w formie rysunków opatrzonych opisem lub nie,
+    - **e)** publikacji, w których więcej niż 20 % powierzchni jest przeznaczone na krzyżówki, kryptogramy, zagadki oraz inne gry słowne lub rysunkowe,
+    - **f)** publikacji zawierających informacje popularne, w szczególności porady, informacje o znanych i sławnych postaciach z życia publicznego,
+    - **g)** czasopism, na których nie zostanie uwidoczniona wysokość nakładu.”;
 
-58. 14.1 i CN 4902, o tematyce szeroko pojętych zagadnień odnoszących się do działalności kulturalnej lub twórczej, edukacyjnej, naukowej lub popularnonaukowej, społecznej, zawodowej i metodycznej, regionalnej lub lokalnej, a także przeznaczone dla osób niewidomych i niedowidzących, publikowane nie częściej niż raz w tygodniu w postaci odrębnych zeszytów (numerów) objętych wspólnym tytułem, których zakończenia nie przewiduje się, ukazujące się na ogół w regularnych odstępach czasu w nakładzie nie wyższym niż 15.000 egzemplarzy, z wyjątkiem:
-
-- **a)** periodyków o treści ogólnej, stanowiących podstawowe źródło informacji bieżącej o aktualnych wydarzeniach krajowych lub zagranicznych, przeznaczonych dla szerokiego kręgu czytelników,
-- **b)** publikacji zawierających treści pornograficzne, publikacji zawierających treści nawołujące do nienawiści na tle różnic narodowościowych, etnicznych, rasowych, wyznaniowych albo ze względu na bezwyznaniowość lub znieważające z tych powodów grupę ludności lub poszczególne osoby oraz publikacji propagujących ustroje totalitarne,
-- **c)** wydawnictw, w których co najmniej 33 % powierzchni jest przeznaczone nieodpłatnie lub odpłatnie na ogłoszenia handlowe, reklamy lub teksty reklamowe, w szczególności czasopism informacyjnoreklamowych, reklamowych, folderów i katalogów reklamowych,
-- **d)** wydawnictw, które zawierają głównie kompletną powieść, opowiadanie lub inne dzieło w formie tekstu ilustrowanego lub nie, albo w formie rysunków opatrzonych opisem lub nie,
-- **e)** publikacji, w których więcej niż 20 % powierzchni jest przeznaczone na krzyżówki, kryptogramy, zagadki oraz inne gry słowne lub rysunkowe,
-- **f)** publikacji zawierających informacje popularne, w szczególności porady, informacje o znanych i sławnych postaciach z życia publicznego,
-- **g)** czasopism, na których nie zostanie uwidoczniona wysokość nakładu.”;
 - **2)** w art. 41:
     - **a)** po ust. 2 dodaje się ust. 2a w brzmieniu: „2a. Dla towarów wymienionych w załączniku nr 10 do ustawy stawka podatku wynosi 5 %.”,
     - **b)** dodaje się ust. 14a–14h w brzmieniu: „14a. W przypadku czynności podlegającej opodatkowaniu podatkiem, która została wykonana przed dniem zmiany stawki podatku, dla której obowiązek podatkowy powstaje w dniu zmiany stawki podatku lub po tym dniu, czynność ta podlega opodatkowaniu według stawek podatku obowiązujących dla tej czynności w momencie jej wykonania.

@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 14 marca 1985 r. o Państwowej Inspekcji Sanitarnej.*
 
 Łącznie: **31** orzeczeń
-(pominięto 23 orzeczeń sądów rejonowych)
+(pominięto 24 orzeczeń sądów rejonowych)
 
 ## art. 1 (1)
 

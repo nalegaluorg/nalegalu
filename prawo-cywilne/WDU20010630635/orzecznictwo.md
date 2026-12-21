@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 11 maja 2001 r. o zmianie ustawy o księgach wieczystych i hipotece, ustawy - Kodeks postępowania cywilnego, ustawy o kosztach sądowych w sprawach cywilnych oraz ustawy - Prawo o notariacie.*
 
-Łącznie: **8** orzeczeń
+Łącznie: **9** orzeczeń
 
 ## art. 20 (1)
 
@@ -36,7 +36,8 @@ Orzeczenia powołujące: *Ustawa z dnia 11 maja 2001 r. o zmianie ustawy o księ
 
 - 2014-11-13 | SN | [V CZ 76/14](https://www.saos.org.pl/judgments/167348) | Postanowienie
 
-## (ogólnie) (1)
+## (ogólnie) (2)
 
 - 2019-07-02 | SO | [I ACa 361/19](https://www.saos.org.pl/judgments/429707) | Wyrok
+- 2026-06-10 | SO | [III Ca 1403/25](https://www.saos.org.pl/judgments/555899) | Uzasadnienie
 

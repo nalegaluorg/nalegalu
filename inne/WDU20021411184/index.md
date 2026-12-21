@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2002-07-27 |
 | Data wydania | 2002-09-05 |
-| Ostatnia zmiana | 2026-06-29 |
+| Ostatnia zmiana | 2026-10-16 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20021411184) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2002/1184/text.pdf) |
 
 **Art. 1.**
@@ -45,7 +45,9 @@ source: pdf
 
 4. Uniwersytet prowadzi działalność dydaktyczną, także z uwzględnieniem potrzeb Sił Zbrojnych Rzeczypospolitej Polskiej.
 
-5. Uniwersytet prowadzi działalność w zakresie kształcenia podyplomowego. [6. Minister Obrony Narodowej corocznie określa wielkość potrzeb Sił Zbrojnych Rzeczypospolitej Polskiej w zakresie kształcenia studentów w poszczególnych zawodach medycznych i zgłasza ministrowi właściwemu do spraw zdrowia w celu wykorzystania przy ustalaniu limitu przyjęć na studia.]
+5. Uniwersytet prowadzi działalność w zakresie kształcenia podyplomowego.
+
+6. (uchylony)
 
 **Art. 3.**
 
@@ -85,7 +87,7 @@ source: pdf
 
 6. Słuchacze Wojskowej Akademii Medycznej, którzy stają się studentami Uniwersytetu, pełnią nadal czynną służbę wojskową w charakterze kandydatów na żołnierzy zawodowych, ich stosunek służbowy i wynikające z niego prawa, obowiązki oraz odpowiedzialność dyscyplinarną określają przepisy odrębne.
 
-**Art. 7.** Minister Obrony Narodowej, w porozumieniu z ministrem właściwym do spraw zdrowia, corocznie ustala i przekazuje subwencję na działalność dydaktyczną na kształcenie studentów, o których mowa w [art. 2 ust. 6 i ] art. 6 ust. 6.
+**Art. 7.** Minister Obrony Narodowej, w porozumieniu z ministrem właściwym do spraw zdrowia, corocznie ustala i przekazuje subwencję na działalność dydaktyczną na kształcenie studentów, o których mowa w art. 6 ust. 6.
 
 **Art. 8.** Uniwersytet z dniem jego utworzenia staje się organem założycielskim dla wymienionych niżej zakładów opieki zdrowotnej w Łodzi:
 

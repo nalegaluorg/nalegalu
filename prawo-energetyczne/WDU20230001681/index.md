@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2023-07-28 |
 | Data wydania | 2023-08-23 |
-| Ostatnia zmiana | 2025-08-25 |
+| Ostatnia zmiana | 2026-09-07 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230001681) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/1681/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2022 r. poz. 1385, z późn. zm. ) wprowadza się następujące zmiany:
@@ -1710,7 +1710,9 @@ source: pdf
 
 **Art. 47.**
 
-1. Dotychczasowe przepisy wykonawcze wydane na podstawie art. 9 ust. 3 i 4, art. 11 ust. 6 i 6a, art. 11zh ust. 1, art. 31f ust. 2 i art. 46 ust. 1 i 3 ustawy zmienianej w art. 1 w brzmieniu dotychczasowym zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych odpowiednio na podstawie art. 9 ust. 3 i 4, art. 11 ust. 6 i 6a, art. 11zh ust. 1, art. 31f ust. 2 i art. 46 ust. 1 i 3 ustawy zmienianej w art. 1, w brzmieniu nadanym niniejszą ustawą, nie dłużej jednak niż przez 36 miesięcy od dnia wejścia w życie niniejszej ustawy, i mogą być zmieniane.
+1. Dotychczasowe przepisy wykonawcze wydane na podstawie art. 31f ust. 2 i art. 46 ust. 1 i 3 ustawy zmienianej w art. 1 w brzmieniu dotychczasowym zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych odpowiednio na podstawie art. 31f ust. 2 i art. 46 ust. 1 i 3 ustawy zmienianej w art. 1, w brzmieniu nadanym niniejszą ustawą, nie dłużej jednak niż przez 36 miesięcy od dnia wejścia w życie niniejszej ustawy, i mogą być zmieniane.
+
+1a. Dotychczasowe przepisy wykonawcze wydane na podstawie art. 9 ust. 3 i 4, art. 11 ust. 6 i 6a oraz art. 11zh ust. 1 ustawy zmienianej w art. 1 w brzmieniu dotychczasowym zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych odpowiednio na podstawie art. 9 ust. 3 i 4, art. 11 ust. 6 i 6a oraz art. 11zh ust. 1 ustawy zmienianej w art. 1 w brzmieniu nadanym niniejszą ustawą, jednak niedłużej niż przez 60 miesięcy od dnia wejścia w życie niniejszej ustawy, i mogą być zmieniane.
 
 2. Dotychczasowe przepisy wykonawcze wydane na podstawie art. 76 ustawy zmienianej w art. 10 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 76 ustawy zmienianej w art. 10 w brzmieniu nadanym niniejszą ustawą, jednak nie dłużej niż przez 24 miesiące od dnia wejścia w życie niniejszej ustawy, oraz mogą być zmieniane.
 

@@ -206,8 +206,7 @@ source: pdf
     - **o)** zawieranie umów określających wzajemne zobowiązania i świadczenia inwestora oraz organu uprawnionego do wydawania decyzji o ustaleniu lokalizacji inwestycji, związane z realizacją inwestycji i przyszłym funkcjonowaniem budowanego obiektu (art. 44);
 
 - **26)** z ustawy z dnia 15 listopada 1984 r. o podatku rolnym (Dz.U. Nr 52, poz. 268, z 1986 r. Nr 46, poz. 225, z 1988 r. Nr 1, poz. 1, z 1989 r. Nr 7, poz. 45, Nr 10, poz. 53, Nr 35, poz. 192 i Nr 74, poz. 443): zaliczanie w szczególnych, gospodarczo uzasadnionych wypadkach niektórych wsi do innego okręgu podatkowego niż określony dla gminy na podstawie upoważnień zawartych w ustawie (art. 5 ust. 3);
-- **27)** z ustawy z dnia 14 marca 1985 r. o podatkach i opłatach lokalnych (Dz. U. Nr 12, poz. 50, z 1988 r. Nr 19, poz. 132 oraz z 1989 r. Nr 35, poz. 192 i Nr 74, poz.
-- **443)** :
+- **27)** z ustawy z dnia 14 marca 1985 r. o podatkach i opłatach lokalnych (Dz. U. Nr 12, poz. 50, z 1988 r. Nr 19, poz. 132 oraz z 1989 r. Nr 35, poz. 192 i Nr 74, poz. 443):
     - **a)** określanie wysokości stawek podatku od posiadania psów, terminów płatności tego podatku i sposobu jego poboru, zarządzanie poboru tego podatku w drodze inkasa i określanie inkasentów, a także wprowadzanie ulg i zwolnień w tym podatku innych niż określone w ustawie (art. 12 ust. 4),
     - **b)** określanie wysokości dziennych stawek opłaty targowej i sposobu poboru tej opłaty, zarządzanie poboru opłaty targowej w drodze inkasa oraz określanie inkasentów i ich wynagrodzenia (art. 13 ust. 4),
     - **c)** możliwość stosowania innych zwolnień od opłaty targowej niż określone w ustawie (art. 14 ust. 2),
@@ -411,8 +410,7 @@ source: pdf
 
 - **1)** z rozporządzenia Prezydenta Rzeczypospolitej Polskiej z dnia 22 sierpnia 1927 r. o zwalczaniu zaraźliwych chorób zwierzęcych (Dz. U. Nr 77, poz. 673, Nr 114, poz. 975, z 1928 r. Nr 26, poz. 229, z 1932 r. Nr 26, poz. 229, Nr 60, poz. 573 i Nr 67, poz. 622, z 1934 r. Nr 110, poz. 976, z 1938 r. Nr 27, poz. 245, z 1948 r. Nr 49, poz. 373, z 1951 r. Nr 1, poz. 4): podawanie do wiadomości osób zainteresowanych lub do wiadomości publicznej o zarządzonych przez państwowego lekarza weterynarii tymczasowych środkach w celu umiejscowienia choroby i dopilnowanie ich wykonania (art. 23);
 - **2)** (skreślony);
-- **3)** z dekretu z dnia 23 marca 1956 r. o ochronie granic państwowych (Dz. U. Nr 9, poz. 51, z 1959 r. Nr 27, poz. 168, z 1969 r. Nr 13, poz. 95 i z 1977 r. Nr 37, poz.
-- **162)** : wydawanie zezwoleń na stały pobyt w strefie nadgranicznej (art. 12 ust. 1);
+- **3)** z dekretu z dnia 23 marca 1956 r. o ochronie granic państwowych (Dz. U. Nr 9, poz. 51, z 1959 r. Nr 27, poz. 168, z 1969 r. Nr 13, poz. 95 i z 1977 r. Nr 37, poz. 162): wydawanie zezwoleń na stały pobyt w strefie nadgranicznej (art. 12 ust. 1);
 - **4)** z ustawy z dnia 13 listopada 1963 r. o zwalczaniu chorób zakaźnych (Dz. U. Nr 50, poz. 279, z 1971 r. Nr 12, poz. 115, z 1974 r. Nr 47, poz. 280 i z 1989 r. Nr 35, poz. 192): pokrywanie kosztów przewozu osób podlegających przymusowej hospitalizacji lub izolacji i kosztów przejazdu do zakładu społecznego służby zdrowia osób podlegających przymusowemu leczeniu lub przymusowym badaniom stanu zdrowia (art. 8 ust. 6);
 - **5)** z ustawy z dnia 31 stycznia 1980 r. o ochronie i kształtowaniu środowiska (Dz. U. Nr 3, poz. 6, z 1983 r. Nr 44, poz. 201, z 1987 r. Nr 33, poz. 180 oraz z 1989 r. Nr 26, poz. 139 i Nr 35, poz. 192):
     - **a)** ustanawianie parku wiejskiego, określanie jego granic oraz sposobu wykonywania ochrony (art. 47 ust. 2 pkt 1),
@@ -441,9 +439,8 @@ source: pdf
 - **1)** w art. 3 dodaje się lit. f) w brzmieniu: „f) koniecznej pomocy finansowej”;
 - **2)** w art. 5 lit. a) otrzymuje brzmienie: „a) gminy sprawują opiekę środowiskową (pozazakładową) w ramach zadań własnych i zleconych; w ramach zadań własnych udzielają zasiłków celowych i świadczeń niepieniężnych oraz utrzymują bazę materialnotechniczną ośrodków pomocy społecznej, a także zakładają i utrzymują żłobki i inne zakłady opiekuńcze o zasięgu lokalnym; w ramach zadań zleconych gminy udzielają zasiłków stałych i okresowych oraz finansują wynagrodzenie pracowników socjalnych.”
 
-**Art. 12.** W ustawie z dnia 15 marca 1933 r. o zbiórkach publicznych (Dz. U. Nr 22, poz. 162, z 1948 r. Nr 36, poz. 250, z 1971 r. Nr 12 poz. 115 i z 1989 r. Nr 29, poz.
+**Art. 12.** W ustawie z dnia 15 marca 1933 r. o zbiórkach publicznych (Dz. U. Nr 22, poz. 162, z 1948 r. Nr 36, poz. 250, z 1971 r. Nr 12 poz. 115 i z 1989 r. Nr 29, poz. 154):
 
-- **154)** :
 - **1)** w art. 2 w ust. 1 lit a) otrzymuje brzmienie: „a) jako zadanie zlecone organy gminy, o ile zbiórka ma być przeprowadzona na obszarze gminy lub jego części”;
 - **2)** w art. 2 w ust. 1 lit. b) skreśla się wyrazy „obejmującej więcej niż jeden powiat”.
 

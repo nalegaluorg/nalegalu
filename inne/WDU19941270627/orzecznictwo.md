@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 27 października 1994 r. o autostradach płatnych oraz o Krajowym Funduszu Drogowym*
 
 Łącznie: **15** orzeczeń
-(pominięto 18 orzeczeń sądów rejonowych)
+(pominięto 19 orzeczeń sądów rejonowych)
 
 ## art. 1 (2)
 

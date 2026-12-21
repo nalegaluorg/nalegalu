@@ -22,7 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2022-08-26 |
 | Data wydania | 2022-08-31 |
-| Ostatnia zmiana | 2024-03-14 |
+| Ostatnia zmiana | 2026-09-04 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20220001832) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2022/1832/text.pdf) |
 
 1. Test sprawności fizycznej policjant wykonuje w stroju określonym w opisie próby. Podczas testu sprawności fizycznej jest niedopuszczalne noszenie biżuterii lub innych przedmiotów o ostrych krawędziach, które mogą spowodować uszkodzenie ciała policjanta.

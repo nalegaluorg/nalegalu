@@ -22,8 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2022-12-16 |
 | Data wydania | 2025-05-15 |
-| Wejście w życie | 2024-05-01 |
-| Ostatnia zmiana | 2026-01-07 |
+| Ostatnia zmiana | 2026-09-03 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000634) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/634/text.pdf) |
 
 oraz uzupełnionej Protokołem przyjętym w Londynie dnia 26 września 1997 r., przyjęte w Londynie dnia 16 grudnia 2022 r.

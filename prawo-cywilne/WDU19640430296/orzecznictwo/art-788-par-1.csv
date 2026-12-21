@@ -69,10 +69,12 @@ saos_id|date|court|case_number|type|score|saos_url
 164682|2006-11-14|SN|III CZP 84/06|Postanowienie|69|https://www.saos.org.pl/judgments/164682
 162806|2004-12-16|SN|V CZ 143/04|Postanowienie|69|https://www.saos.org.pl/judgments/162806
 82936|2004-10-20|SN|IV CK 91/04|Postanowienie|69|https://www.saos.org.pl/judgments/82936
+556892|2026-05-14|SO|I ACa 4226/25|Wyrok|56|https://www.saos.org.pl/judgments/556892
 543148|2026-03-10|SO|I ACa 752/25|Wyrok|56|https://www.saos.org.pl/judgments/543148
 544127|2025-05-09|SO|I AGa 41/24|Wyrok|56|https://www.saos.org.pl/judgments/544127
 521729|2024-05-06|SO|I ACa 2710/23|Wyrok|56|https://www.saos.org.pl/judgments/521729
 494909|2024-04-30|SO|I AGa 156/23|Wyrok|56|https://www.saos.org.pl/judgments/494909
+551805|2024-03-22|SO|I ACa 2263/22|Wyrok|56|https://www.saos.org.pl/judgments/551805
 494975|2023-03-09|SO|I AGa 248/21|Wyrok|56|https://www.saos.org.pl/judgments/494975
 482436|2022-10-11|SO|I AGa 381/21|Wyrok|56|https://www.saos.org.pl/judgments/482436
 493866|2022-07-19|SO|I ACa 20/21|Wyrok|56|https://www.saos.org.pl/judgments/493866
@@ -469,6 +471,7 @@ saos_id|date|court|case_number|type|score|saos_url
 137666|2013-02-28|SO|I Cz 102/13|Postanowienie|31|https://www.saos.org.pl/judgments/137666
 137661|2013-02-28|SO|I Cz 95/13|Postanowienie|31|https://www.saos.org.pl/judgments/137661
 137640|2013-02-28|SO|I Cz 104/13|Postanowienie|31|https://www.saos.org.pl/judgments/137640
+553072|2026-09-25|SO|XIII Ga 696/25|Zarządzenie|27|https://www.saos.org.pl/judgments/553072
 521836|2024-09-23|SO|VIII Pa 203/24|Uzasadnienie|27|https://www.saos.org.pl/judgments/521836
 462362|2022-01-05|SO|III Ca 1421/20|Uzasadnienie|27|https://www.saos.org.pl/judgments/462362
 460122|2021-11-22|SO|III Ca 176/20|Uzasadnienie|27|https://www.saos.org.pl/judgments/460122

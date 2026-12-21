@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 sierpnia 2023 r. w sprawie ogłoszenia jednolitego tekstu ustawy o przeciwdziałaniu narkomanii
 
+*USTAWA z dnia 29 lipca 2005 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2023 poz. 1939 |
@@ -22,30 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2023-08-17 |
 | Data wydania | 2023-09-20 |
-| Ostatnia zmiana | 2024-03-14 |
+| Ostatnia zmiana | 2026-08-19 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230001939) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/1939/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 29 lipca 2005 r. o przeciwdziałaniu narkomanii (Dz. U. z 2023 r. poz. 172), z uwzględnieniem zmian wprowadzonych ustawą z dnia 7 lipca 2022 r. o zmianie ustawy – Kodeks karny oraz niektórych innych ustaw (Dz. U.
-poz. 2600 oraz z 2023 r. poz. 403) oraz zmian wynikających z przepisów ogłoszonych przed dniem 16 sierpnia 2023 r.
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje art. 23–26 i art. 33 ustawy z dnia 7 lipca 2022 r. o zmianie ustawy – Kodeks karny oraz niektórych innych ustaw (Dz. U. poz. 2600 oraz z 2023 r.
-poz. 403), które stanowią: „Art. 23. W sprawach, w których przed dniem wejścia w życie niniejszej ustawy kara pozbawienia wolności nie została wykonana, do osób warunkowo zwolnionych oraz osób odbywających karę pozbawienia wolności stosuje się przepisy ustawy zmienianej w art. 1 o warunkowym zwolnieniu w brzmieniu nadanym niniejszą ustawą.
-
-**Art. 24.**
-
-1. Przepisy rozdziału IX ustawy zmienianej w art. 1 w brzmieniu dotychczasowym stosuje się do kar prawomocnie orzeczonych przed dniem wejścia w życie niniejszej ustawy.
-
-2. Przepisy rozdziału IX ustawy zmienianej w art. 1 w brzmieniu nadanym niniejszą ustawą stosuje się do kar prawomocnie orzeczonych po wejściu w życie niniejszej ustawy.
-
-**Art. 25.** Do czynów popełnionych przed dniem wejścia w życie niniejszej ustawy stosuje się przepisy ustawy zmienianej w art. 1 o przedawnieniu w brzmieniu nadanym niniejszą ustawą, chyba że termin przedawnienia już upłynął.
-
-**Art. 26.**
-
-1. Przepis art. 75a ustawy zmienianej w art. 1 stosuje się do spraw, w których postanowienie, chociażby nieprawomocne, o zamianie kary pozbawienia wolności z warunkowym zawieszeniem jej wykonania na karę ograniczenia wolności albo grzywnę zostało wydane przed dniem wejścia w życie niniejszej ustawy.
-
-2. W wypadku zamiany kary pozbawienia wolności na karę ograniczenia wolności albo na grzywnę na podstawie art. 75a ustawy zmienianej w art. 1, zatarcie skazania następuje z upływem okresów wskazanych w art. 107 § 4 i 4a tej ustawy.” „Art. 33. Ustawa wchodzi w życie z dniem 1 października 2023 r., z wyjątkiem:
-
-- **1)** art. 1 pkt 14, 67 lit. c, pkt 68 lit. c oraz art. 9 pkt 11 i 12, które wchodzą w życie z dniem 14 marca 2024 r.;
-- **2)** art. 10 pkt 1–6, 12, 13 i 17, które wchodzą w życie z dniem 1 stycznia 2026 r.”. Marszałek Sejmu: E. Witek USTAWA z dnia 29 lipca 2005 r. o przeciwdziałaniu narkomanii
 
 #### Rozdział 1 Przepisy ogólne
 
@@ -53,10 +33,10 @@ poz. 403), które stanowią: „Art. 23. W sprawach, w których przed dniem wej�
 
 - **1)** zasady i tryb postępowania w zakresie przeciwdziałania narkomanii;
 - **2)** zadania i uprawnienia organów administracji rządowej i jednostek samorządu terytorialnego oraz innych podmiotów w zakresie przeciwdziałania naruszeniom prawa dotyczącego obrotu, wytwarzania, przetwarzania, przerobu i posiadania substancji, których używanie może prowadzić do narkomanii;
-- **3)** organy lub podmioty właściwe do wykonania: Dz. Urz. WE Polskie wydanie specjalne z 2005 r., t. 48, str. 1), zwanego dalej „rozporządzeniem 111/2005”,
+- **3)** organy lub podmioty właściwe do wykonania: określającego zasady nadzorowania handlu prekursorami narkotyków pomiędzy Wspólnotą a państwami trzecimi (Dz. Urz. WE L 22 z 26.01.2005, str. 1; Dz. Urz. WE Polskie wydanie specjalne z 2005 r., t. 48, str. 1), zwanego dalej „rozporządzeniem 111/2005”, UE L 166 z 30.06.2023, str. 6);
     - **a)** rozporządzenia (WE) Parlamentu Europejskiego i Rady nr 273/2004 z dnia 11 lutego 2004 r. w sprawie prekursorów narkotykowych (Dz. Urz. WE L 047 z 18.02.2004), zwanego dalej „rozporządzeniem 273/2004”,
-    - **b)** rozporządzenia (WE) Rady nr 111/2005 z dnia 22 grudnia 2004 r. określającego zasady nadzorowania handlu prekursorami narkotyków pomiędzy Wspólnotą a państwami trzecimi (Dz. Urz. WE L 22 z 26.01.2005, str. 1;
-    - **c)** rozporządzenia (WE) Parlamentu Europejskiego i Rady nr 1920/2006 z dnia 12 grudnia 2006 r. w sprawie Europejskiego Centrum Monitorowania Narkotyków i Narkomanii (Dz. Urz. UE L 376 z 27.12.2006, str. 1, z późn. zm. );
+    - **b)** rozporządzenia (WE) Rady nr 111/2005 z dnia 22 grudnia 2004 r.
+    - **c)** rozporządzenia Parlamentu Europejskiego i Rady (UE) 2023/1322 z dnia 27 czerwca 2023 r. w sprawie Agencji Unii Europejskiej ds. Narkotyków (EUDA) i uchylenia rozporządzenia (UE) nr 1920/2006 (Dz. Urz.
 
 - **4)** kary za nieprzestrzeganie przepisów ustawy i rozporządzeń wymienionych w pkt 3.
 
@@ -86,11 +66,14 @@ poz. 403), które stanowią: „Art. 23. W sprawach, w których przed dniem wej�
 - **2)** importer – osobę fizyczną, osobę prawną lub jednostkę nieposiadającą osobowości prawnej, która dokonuje przywozu i składa zgłoszenie celne lub w imieniu której składane jest zgłoszenie celne;
 - **3)** jednostki naukowe – podmioty, o których mowa w art. 7 ust. 1 pkt 1, 2 i 4–8 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2023 r. poz. 742, 1088 i 1234);
 - **4)** konopie – rośliny z rodzaju konopie (Cannabis L.);
-- **5)** konopie włókniste – rośliny z gatunku konopie siewne (Cannabis sativa L.), w których suma zawartości delta-9-tetrahydrokannabinolu oraz kwasu tetrahydrokannabinolowego (kwasu delta-9-THC-2-karboksylowego) w kwiatowych lub owocujących wierzchołkach roślin, z których nie usunięto żywicy, nie przekracza 0,3% w przeliczeniu na suchą masę; suma ta podlega zaokrągleniu do jednego miejsca po przecinku;
+- **5)** konopie włókniste – rośliny z gatunku konopie siewne (Cannabis sativa L.), w których suma zawartości delta-9-tetrahydrokannabinolu oraz kwasu tetrahydrokannabinolowego (kwasu delta-9-THC-2-karboksylowego) w kwiatowych lub owocujących wierzchołkach roślin, z których nie usunięto żywicy, nie przekracza 0,3 % w przeliczeniu na suchą masę; suma ta podlega zaokrągleniu do jednego miejsca po przecinku;
 - **6)** leczenie – leczenie zaburzeń psychicznych i zaburzeń zachowania spowodowanych używaniem środków odurzających, substancji psychotropowych, środków zastępczych lub nowych substancji psychoaktywnych;
-- **7)** leczenie substytucyjne – stosowanie, w ramach programu leczenia uzależnienia, produktów leczniczych lub środków odurzających o działaniu agonistycznym na receptor opioidowy;
+- **7)** leczenie substytucyjne – stosowanie produktów leczniczych: poz. 911 i 1423);
+    - **a)** o działaniu agonistycznym na receptor opioidowy w ramach programu leczenia substytucyjnego,
+    - **b)** zawierających substancję czynną buprenorfinę w ramach ordynacji lekarskiej prowadzonej przez lekarza: – będącego świadczeniodawcą, z którym Narodowy Fundusz Zdrowia zawarł umowę o udzielanie świadczeń opieki zdrowotnej w rodzaju opieka psychiatryczna i leczenie uzależnień, albo – zatrudnionego lub wykonującego zawód u świadczeniodawcy, z którym Narodowy Fundusz Zdrowia zawarł umowę o udzielanie świadczeń opieki zdrowotnej w rodzaju opieka psychiatryczna i leczenie uzależnień, albo – zatrudnionego lub wykonującego zawód w podmiocie leczniczym dla osób pozbawionych wolności, udzielającego świadczeń opieki zdrowotnej na podstawie art. 102 pkt 1 i art. 115 § 1 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny wykonawczy (Dz. U. z 2025 r.
+
 - **8)** mak – roślinę z gatunku mak lekarski (Papaver somniferum L.), zwaną również makiem ogrodowym albo uprawnym;
-- **9)** mak niskomorfinowy – roślinę z gatunku mak lekarski należącą do odmiany, w której zawartość morfiny w torebce (makówce) bez nasion, wraz z przylegającą do niej łodygą o długości do 7 cm, wynosi poniżej 0,06% w przeliczeniu na zasadę morfiny i na suchą masę wymienionych części rośliny;
+- **9)** mak niskomorfinowy – roślinę z gatunku mak lekarski należącą do odmiany, w której zawartość morfiny w torebce (makówce) bez nasion, wraz z przylegającą do niej łodygą o długości do 7 cm, wynosi poniżej 0,06 % w przeliczeniu na zasadę morfiny i na suchą masę wymienionych części rośliny;
 - **10)** mleczko makowe – sok mleczny torebki (makówki) maku;
 - **11)** narkomania – stałe lub okresowe używanie w celach innych niż medyczne środków odurzających, substancji psychotropowych, środków zastępczych lub nowych substancji psychoaktywnych, w wyniku czego może powstać lub powstało uzależnienie od nich;
 - **11a)** nowa substancja psychoaktywna – każdą substancję lub grupy substancji pochodzenia naturalnego lub syntetycznego w formie czystej lub w formie preparatu działającą na ośrodkowy układ nerwowy, inną niż substancja psychotropowa i środek odurzający, stwarzającą zgodnie z rekomendacją Zespołu do spraw oceny ryzyka zagrożeń dla zdrowia lub życia ludzi związanych z używaniem nowych substancji psychoaktywnych, o której mowa w art. 18b ust. 1 pkt 3, zagrożenia dla zdrowia lub zagrożenia społeczne porównywalne do zagrożeń stwarzanych przez substancję psychotropową lub środek odurzający, lub które naśladują działanie tych substancji, określoną w przepisach wydanych na podstawie art. 44f pkt 3;
@@ -111,17 +94,17 @@ poz. 403), które stanowią: „Art. 23. W sprawach, w których przed dniem wej�
 - **23)** reintegracja – efekt działań określonych w art. 14–16 i art. 18 ustawy z dnia 13 czerwca 2003 r. o zatrudnieniu socjalnym (Dz. U. z 2022 r. poz. 2241);
 - **23a)** RFID – technologię zdalnego nadzoru roślin (Radio-frequency identification), która wykorzystuje fale radiowe do odczytu i przesyłania danych zawartych na etykiecie naniesionej na każdą z uprawianych roślin, umożliwiając identyfikację każdej z roślin znajdujących się w polu odczytu;
 - **24)** słoma makowa – torebkę (makówkę) maku bez nasion, wraz z łodygą, lub poszczególne ich części;
-- **25)** substancja psychotropowa – substancje: z 1976 r. poz. 180),
-    - **a)** objęte zakresem stosowania Konwencji Narodów Zjednoczonych o substancjach psychotropowych z 1971 r. (Dz. U.
+- **25)** substancja psychotropowa – substancje: o zmianie ustawy o przeciwdziałaniu narkomanii oraz ustawy o Państwowej Inspekcji Sanitarnej (Dz. U. poz. 1490), były objęte wykazem substancji psychotropowych – określone w przepisach wydanych na podstawie art. 44f pkt 1;
+    - **a)** objęte zakresem stosowania Konwencji Narodów Zjednoczonych o substancjach psychotropowych z 1971 r. (Dz. U. z 1976 r. poz. 180),
     - **b)** wymienione w załączniku do decyzji ramowej Rady 2004/757/WSiSW z dnia 25 października 2004 r. ustanawiającej minimalne przepisy określające znamiona przestępstw i kar w dziedzinie nielegalnego handlu narkotykami (Dz. Urz. UE L 335 z 11.11.2004, str. 8, z późn. zm. ), poddane środkom kontroli i sankcjom karnym takim samym jak substancje, o których mowa w lit. a,
     - **c)** pochodzenia naturalnego lub syntetycznego, w formie czystej lub w formie preparatu, działające na ośrodkowy układ nerwowy, inne niż określone w lit. a i b, ale o podobnej do nich budowie chemicznej lub działaniu, stwarzające zgodnie z rekomendacją Zespołu do spraw oceny ryzyka zagrożeń dla zdrowia lub życia ludzi związanych z używaniem nowych substancji psychoaktywnych, o której mowa w art. 18b ust. 1 pkt 3, takie same zagrożenia dla zdrowia publicznego lub zagrożenia społeczne, jak zagrożenia stwarzane przez te substancje,
-    - **d)** inne niż wymienione w lit. a–c, które na podstawie przepisów ustawy obowiązujących przed dniem wejścia w życie ustawy z dnia 20 lipca 2018 r. o zmianie ustawy o przeciwdziałaniu narkomanii oraz ustawy o Państwowej Inspekcji Sanitarnej (Dz. U. poz. 1490), były objęte wykazem substancji psychotropowych – określone w przepisach wydanych na podstawie art. 44f pkt 1;
+    - **d)** inne niż wymienione w lit. a–c, które na podstawie przepisów ustawy obowiązujących przed dniem wejścia w życie ustawy z dnia 20 lipca 2018 r.
 
-- **26)** środek odurzający – substancje: (Dz. U. z 1966 r. poz. 277) zmienionej protokołem z 1972 r. (Dz. U. z 1996 r. poz. 149),
-    - **a)** objęte zakresem stosowania Jednolitej Konwencji Narodów Zjednoczonych o środkach odurzających z 1961 r.
+- **26)** środek odurzający – substancje: o zmianie ustawy o przeciwdziałaniu narkomanii oraz ustawy o Państwowej Inspekcji Sanitarnej były objęte wykazem środków odurzających – określone w przepisach wydanych na podstawie art. 44f pkt 2;
+    - **a)** objęte zakresem stosowania Jednolitej Konwencji Narodów Zjednoczonych o środkach odurzających z 1961 r. (Dz. U. z 1966 r. poz. 277) zmienionej protokołem z 1972 r. (Dz. U. z 1996 r. poz. 149),
     - **b)** wymienione w załączniku do decyzji ramowej Rady 2004/757/WSiSW z dnia 25 października 2004 r. ustanawiającej minimalne przepisy określające znamiona przestępstw i kar w dziedzinie nielegalnego handlu narkotykami, poddane środkom kontroli i sankcjom karnym takim samym jak substancje, o których mowa w lit. a,
     - **c)** pochodzenia naturalnego lub syntetycznego, w formie czystej lub w formie preparatu, działające na ośrodkowy układ nerwowy, inne niż określone w lit. a i b, ale o podobnej do nich budowie chemicznej lub działaniu, stwarzające zgodnie z rekomendacją Zespołu do spraw oceny ryzyka zagrożeń dla zdrowia lub życia ludzi związanych z używaniem nowych substancji psychoaktywnych, o której mowa w art. 18b ust. 1 pkt 3, takie same zagrożenia dla zdrowia publicznego lub zagrożenia społeczne, jak zagrożenia stwarzane przez te substancje,
-    - **d)** inne niż wymienione w lit. a–c, które na podstawie przepisów ustawy obowiązujących przed dniem wejścia w życie ustawy z dnia 20 lipca 2018 r. o zmianie ustawy o przeciwdziałaniu narkomanii oraz ustawy o Państwowej Inspekcji Sanitarnej były objęte wykazem środków odurzających – określone w przepisach wydanych na podstawie art. 44f pkt 2;
+    - **d)** inne niż wymienione w lit. a–c, które na podstawie przepisów ustawy obowiązujących przed dniem wejścia w życie ustawy z dnia 20 lipca 2018 r.
 
 - **27)** środek zastępczy – produkt zawierający substancję o działaniu na ośrodkowy układ nerwowy, który może być użyty w takich samych celach jak środek odurzający, substancja psychotropowa lub nowa substancja psychoaktywna, których wytwarzanie i wprowadzanie do obrotu nie jest regulowane na podstawie przepisów odrębnych; do środków zastępczych nie stosuje się przepisów o ogólnym bezpieczeństwie produktów;
 - **28)** uprawa maku lub konopi – każdą uprawę maku lub konopi bez względu na powierzchnię;
@@ -133,7 +116,7 @@ poz. 403), które stanowią: „Art. 23. W sprawach, w których przed dniem wej�
 - **34)** wprowadzanie do obrotu – udostępnienie osobom trzecim, odpłatnie lub nieodpłatnie, środków odurzających, substancji psychotropowych, prekursorów, środków zastępczych lub nowych substancji psychoaktywnych;
 - **35)** wytwarzanie – czynności, za pomocą których mogą być otrzymywane środki odurzające, substancje psychotropowe, prekursory, środki zastępcze lub nowe substancje psychoaktywne, ich oczyszczanie, ekstrakcję surowców i półproduktów oraz otrzymywanie soli tych środków lub substancji;
 - **36)** wywóz – każde wyprowadzenie poza obszar celny Unii Europejskiej środków odurzających, substancji psychotropowych lub nowych substancji psychoaktywnych;
-- **37)** ziele konopi innych niż włókniste – każdą naziemną część rośliny konopi (pojedynczą lub w mieszaninie), z wyłączeniem nasion, zawierającą powyżej 0,3% sumy delta-9-tetrahydrokannabinolu oraz kwasu tetrahydrokannabinolowego (kwasu delta-9-THC-2-karboksylowego); suma ta podlega zaokrągleniu do jednego miejsca po przecinku;
+- **37)** ziele konopi innych niż włókniste – każdą naziemną część rośliny konopi (pojedynczą lub w mieszaninie), z wyłączeniem nasion, zawierającą powyżej 0,3 % sumy delta-9-tetrahydrokannabinolu oraz kwasu tetrahydrokannabinolowego (kwasu delta-9-THC-2-karboksylowego); suma ta podlega zaokrągleniu do jednego miejsca po przecinku;
 - **38)** żywica konopi – żywicę i inne produkty konopi zawierające delta-9-tetrahydrokannabinol lub kwas delta-9-tetrahydrokannabinolowy.
 
 #### Rozdział 2 Podmioty realizujące zadania w zakresie przeciwdziałania narkomanii
@@ -371,7 +354,11 @@ poz. 403), które stanowią: „Art. 23. W sprawach, w których przed dniem wej�
 
 3. (uchylony)
 
-4. Podmioty, o których mowa w ust. 2, oraz jednostki naukowe posiadają, przechowują oraz nabywają środki, substancje i preparaty, o których mowa w ust. 2, jeżeli przeprowadzają ich badania w celu identyfikacji i potwierdzenia popełnienia przestępstwa, wykroczenia lub w związku z postępowaniami, o których mowa w art. 44c i art. 44d.
+4. Podmioty, o których mowa w ust. 2, oraz jednostki naukowe posiadają, przetwarzają, przerabiają, przechowują oraz nabywają środki, substancje i preparaty, o których mowa w ust. 2, jeżeli przeprowadzają ich badania w celu identyfikacji i potwierdzenia popełnienia przestępstwa lub wykroczenia lub w związku z postępowaniami, o których mowa w art. 44c i art. 44d.
+
+4a. Polskie Laboratorium Antydopingowe posiada, przetwarza, przerabia, przechowuje oraz nabywa środki, substancje i preparaty, o których mowa w ust. 2, w zakresie i ilości niezbędnych do prowadzenia analiz antydopingowych próbek fizjologicznych zawodników i zwierząt, o których mowa w art. 47b ust. 1 pkt 2 ustawy z dnia 21 kwietnia 2017 r. o zwalczaniu dopingu w sporcie (Dz. U. z 2022 r. poz. 1258), oraz do prowadzenia analiz toksykologicznych w celu wykonywania zadań, o których mowa w art. 47b ust. 1 pkt 3–5 i ust. 2 tej ustawy.
+
+4b. Narodowy Instytut Leków posiada, przetwarza, przerabia, przechowuje oraz nabywa środki, substancje i preparaty, o których mowa w ust. 2, w związku z wykonywaniem zadań Państwowego Laboratorium Kontroli Produktów Leczniczych (OMCL – Official Medicines Control Laboratory) w zakresie i ilości niezbędnych do wykonywania tych zadań.
 
 5. (uchylony)
 
@@ -384,7 +371,7 @@ poz. 403), które stanowią: „Art. 23. W sprawach, w których przed dniem wej�
 - **1)** wojewódzkiego inspektora farmaceutycznego – w przypadku środków odurzających, substancji psychotropowych, ich preparatów, prekursorów kategorii 1, albo
 - **2)** państwowego wojewódzkiego inspektora sanitarnego – w przypadku środków zastępczych lub nowych substancji psychoaktywnych – właściwego ze względu na siedzibę jednostki naukowej lub podmiotu przeprowadzającego badania.
 
-2. Jednostki naukowe i podmioty, o których mowa w art. 23 ust. 2 i art. 24 ust. 2 i 4, są obowiązane do:
+2. Jednostki naukowe, o których mowa w art. 23 ust. 2, oraz podmioty, o których mowa w art. 24 ust. 2 i 4–4b, są obowiązane do:
 
 - **1)** nabywania środków odurzających, substancji psychotropowych, nowych substancji psychoaktywnych, prekursorów kategorii 1, oraz środków zastępczych od przedsiębiorców posiadających zezwolenie, o którym mowa w art. 35 ust. 1, art. 36 ust. 1, art. 40 ust. 1 i 2 pkt 1, art. 40a ust. 1, oraz od przedsiębiorców, o których mowa w art. 40a ust. 2, albo pozyskiwania ich od jednostek organizacyjnych sektora finansów publicznych, jednostek naukowych lub podmiotów zlecających badania w celu identyfikacji i potwierdzenia popełnienia przestępstwa lub naruszenia zakazu określonego w art. 44b ust. 1, w ilości niezbędnej do przeprowadzenia badania lub szkolenia;
 - **2)** ewidencjonowania środków odurzających, substancji psychotropowych, ich preparatów, prekursorów kategorii 1, środków zastępczych lub nowych substancji psychoaktywnych w sposób uporządkowany, według dat ich nabycia lub wejścia w ich posiadanie, przez okres 5 lat, licząc od końca roku kalendarzowego ostatniego wpisu w ewidencji;
@@ -421,7 +408,7 @@ poz. 403), które stanowią: „Art. 23. W sprawach, w których przed dniem wej�
 - **5)** informację o zachowaniach ryzykownych mogących przyczynić się do zakażenia HIV, HCV oraz status serologiczny HIV, HCV;
 - **6)** historię leczenia, w tym informację o kontynuacji i zakończeniu leczenia;
 - **7)** rozpoznanie medyczne według aktualnie obowiązującej Międzynarodowej Klasyfikacji Chorób i Problemów Zdrowotnych ICD;
-- **8)** inne informacje wymagane przez protokół Europejskiego Centrum Monitorowania Narkotyków i Narkomanii niebędące danymi osobowymi, o których mowa w art. 27 ust. 1 ustawy z dnia 29 sierpnia 1997 r. o ochronie danych osobowych (Dz. U. z 2016 r. poz. 922 oraz z 2018 r. poz. 138 i 723) .
+- **8)** inne informacje wymagane przez protokół Agencji Unii Europejskiej do spraw Narkotyków niebędące danymi osobowymi, o których mowa w art. 14 ust. 1 ustawy z dnia 14 grudnia 2018 r. o ochronie danych osobowych przetwarzanych w związku z zapobieganiem i zwalczaniem przestępczości (Dz. U. z 2023 r. poz. 1206).
 
 3. Minister właściwy do spraw zdrowia określi, w drodze rozporządzenia, zakres i tryb współpracy z Centrum podmiotów leczniczych prowadzących leczenie lub rehabilitację osób używających środków odurzających, substancji psychotropowych, nowych substancji psychoaktywnych lub środków zastępczych, sposób gromadzenia, przechowywania i przetwarzania informacji, o których mowa w ust. 1, tryb ich przekazywania oraz wzór indywidualnego kwestionariusza sprawozdawczego osoby zgłaszającej się do leczenia z powodu używania środków odurzających, substancji psychotropowych, nowych substancji psychoaktywnych lub środków zastępczych, z uwzględnieniem konieczności ochrony prywatności osób, o których mowa w ust. 1.
 
@@ -462,33 +449,361 @@ poz. 403), które stanowią: „Art. 23. W sprawach, w których przed dniem wej�
 
 **Art. 28.**
 
-1. Osoba uzależniona może być leczona przy zastosowaniu leczenia substytucyjnego.
+1. Osoba uzależniona może być leczona z zastosowaniem leczenia substytucyjnego prowadzonego w ramach programu leczenia substytucyjnego albo otrzymywać produkt leczniczy zawierający substancję czynną buprenorfinę w ramach ordynacji lekarskiej.
 
-2. Leczenie substytucyjne może prowadzić podmiot leczniczy po uzyskaniu zezwolenia marszałka województwa właściwego ze względu na siedzibę tego podmiotu, wydanego po uzyskaniu pozytywnej opinii dyrektora Centrum odnośnie do spełniania wymagań określonych w przepisach wydanych na podstawie ust. 7.
+2. Podmiot leczniczy może prowadzić leczenie substytucyjne w ramach programu leczenia substytucyjnego, jeżeli:
 
-3. Zezwolenie na leczenie substytucyjne w podmiotach leczniczych dla osób pozbawionych wolności wydaje Dyrektor Generalny Służby Więziennej po uzyskaniu pozytywnej opinii dyrektora Centrum.
+- **1)** posiada aptekę szpitalną lub aptekę zakładową lub zawarł z podmiotem wykonującym działalność leczniczą prowadzącym taką aptekę lub z przedsiębiorcą prowadzącym działalność polegającą na prowadzeniu hurtowni farmaceutycznej umowę w zakresie zaopatrywania w produkty lecznicze stosowane w leczeniu substytucyjnym prowadzonym w ramach programu leczenia substytucyjnego;
+- **2)** posiada pomieszczenia przystosowane do:
+    - **a)** wydawania produktów leczniczych stosowanych w leczeniu substytucyjnym prowadzonym w ramach programu leczenia substytucyjnego,
+    - **b)** prowadzenia terapii indywidualnej,
+    - **c)** prowadzenia terapii grupowej dla co najmniej 20 osób,
+    - **d)** wykonywania pracy lekarza, specjalisty psychoterapii uzależnień i pracownika socjalnego,
+    - **e)** pobierania próbek do badania płynów ustrojowych, w szczególności moczu,
+    - **f)** przechowywania i przygotowywania produktów leczniczych stosowanych w leczeniu substytucyjnym prowadzonym w ramach programu leczenia substytucyjnego w sposób uniemożliwiający dostęp osób nieupoważnionych,
+    - **g)** liczby pacjentów leczenia substytucyjnego dla określonej liczby pacjentów wskazanej we wniosku, o którym mowa w ust. 3;
 
-4. Zezwolenie na leczenie substytucyjne może otrzymać podmiot leczniczy, który posiada:
+- **3)** zatrudnia kadrę zapewniającą prowadzenie leczenia substytucyjnego w ramach programu leczenia substytucyjnego, w tym kierownika programu leczenia substytucyjnego oraz przeszkolonych w zakresie realizowanego programu leczenia substytucyjnego pielęgniarki, specjalistów psychoterapii uzależnień i pracownika socjalnego, a także farmaceutę – w przypadku gdy podmiot zaopatruje się w produkt leczniczy w opakowaniach zbiorczych i nie posiada dozownika elektronicznego;
+- **4)** zatrudnia przeszkolonych w zakresie prowadzenia leczenia substytucyjnego w ramach programu leczenia substytucyjnego pracowników biorących udział w realizacji programu leczenia substytucyjnego;
+- **5)** posiada zezwolenie na prowadzenie leczenia substytucyjnego w ramach programu leczenia substytucyjnego.
 
-- **1)** aptekę szpitalną lub zawarł umowę z apteką lub hurtownią farmaceutyczną w zakresie zaopatrzenia w środek substytucyjny;
-- **2)** pomieszczenia przystosowane do:
-    - **a)** wydawania środka substytucyjnego,
-    - **b)** prowadzenia terapii grupowej,
-    - **c)** pracy lekarza, terapeuty i pracownika socjalnego,
-    - **d)** pobierania próbek do analizy,
-    - **e)** przechowywania i przygotowania środków substytucyjnych w sposób uniemożliwiający dostęp osób nieupoważnionych;
+3. Wniosek o wydanie zezwolenia na prowadzenie leczenia substytucyjnego w ramach programu leczenia substytucyjnego podmiot leczniczy składa za pośrednictwem dyrektora Centrum do:
 
-- **3)** odpowiednie warunki kadrowe zapewniające realizację programu prowadzenia leczenia ambulatoryjnego dotyczące w szczególności kierownika programu oraz przeszkolonych w zakresie realizowanego programu pielęgniarek i pracowników pomocniczych.
+- **1)** marszałka województwa właściwego ze względu na miejsce realizacji tego programu;
+- **2)** Dyrektora Generalnego Służby Więziennej – w przypadku podmiotów leczniczych dla osób pozbawionych wolności.
 
-5. Zezwolenia, o których mowa w ust. 2 i 3, są wydawane w drodze decyzji administracyjnej.
+4. Wniosek zawiera informacje o:
 
-6. Zezwolenie na leczenie substytucyjne cofa się, gdy podmiot leczniczy przestał spełniać warunki stanowiące podstawę wydania zezwolenia.
+- **1)** podmiocie leczniczym obejmujące:
+    - **a)** nazwę (firmę) łącznie z nazwą jednostki organizacyjnej lub nazwą komórki organizacyjnej – jeżeli dotyczy,
+    - **b)** numer wpisu do rejestru podmiotów wykonujących działalność leczniczą,
+    - **c)** resortowy kod identyfikacyjny jednostki organizacyjnej lub komórki organizacyjnej, o którym mowa w art. 105 ust. 4a ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2026 r. poz. 156 i 972) – jeżeli dotyczy,
+    - **d)** dane adresowe zakładu leczniczego realizującego program leczenia substytucyjnego,
+    - **e)** godziny otwarcia zakładu leczniczego, w którym jest prowadzone leczenie substytucyjne w ramach programu leczenia substytucyjnego, oraz harmonogram wydawania produktu leczniczego stosowanego w tym programie;
 
-6a. W celu wykluczenia udziału pacjenta w tym samym czasie w więcej niż jednym programie leczenia substytucyjnego Centrum prowadzi Centralny Wykaz Osób Objętych Leczeniem Substytucyjnym.
+- **2)** sposobie zaopatrywania się przez podmiot leczniczy w produkty lecznicze stosowane w leczeniu substytucyjnym prowadzonym w ramach programu leczenia substytucyjnego;
+- **3)** pomieszczeniach umożliwiających realizację czynności, o których mowa w ust. 2 pkt 2;
+- **4)** substancji o działaniu agonistycznym na receptor opioidowy zawartej w produkcie leczniczym stosowanym w leczeniu substytucyjnym prowadzonym w ramach programu leczenia substytucyjnego;
+- **5)** sposobie przechowywania i przygotowywania produktów leczniczych stosowanych w leczeniu substytucyjnym prowadzonym w ramach programu leczenia substytucyjnego;
+- **6)** planowanej liczbie pacjentów objętych leczeniem substytucyjnym prowadzonym w ramach programu leczenia substytucyjnego;
+- **7)** planowanych świadczeniach zdrowotnych, które będą udzielane pacjentom i osobom bliskim w rozumieniu art. 3 ust. 1 pkt 2 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta (Dz. U. z 2024 r. poz. 581 oraz z 2026 r. poz. 26 i 791);
+- **8)** wykształceniu i doświadczeniu zawodowym osób udzielających świadczeń zdrowotnych w zakresie prowadzenia leczenia substytucyjnego w ramach programu leczenia substytucyjnego;
+- **9)** planowanym sposobie przeszkolenia osób, o których mowa w ust. 2 pkt 3 i 4, w zakresie prowadzenia leczenia substytucyjnego w ramach programu leczenia substytucyjnego.
 
-6b. Podmiot leczniczy prowadzący leczenie substytucyjne jest obowiązany do niezwłocznego przekazywania Centrum informacji o zakwalifikowaniu, wyłączeniu lub zakończeniu udziału pacjenta w programie realizującym takie leczenie.
+5. W przypadku braków formalnych we wniosku dyrektor Centrum wzywa podmiot leczniczy do uzupełnienia tego wniosku w terminie 7 dni od dnia doręczenia wezwania, pod rygorem pozostawienia wniosku bez rozpoznania.
 
-7. Minister właściwy do spraw zdrowia określi, w drodze rozporządzenia, szczegółowy tryb postępowania przy leczeniu substytucyjnym, szczegółowe warunki, jakie powinien spełniać podmiot leczniczy prowadzący leczenie substytucyjne, oraz szczegółowy sposób gromadzenia, przechowywania i przekazywania informacji, o których mowa w ust. 6b, mając na względzie dobro osób uzależnionych, w tym potrzebę zachowania anonimowości osób, których dane są umieszczane w Centralnym Wykazie Osób Objętych Leczeniem Substytucyjnym.
+6. Dyrektor Centrum wydaje opinię w zakresie spełniania przez podmiot leczniczy warunków określonych w ust. 2 w terminie 30 dni od dnia otrzymania kompletnego wniosku.
+
+7. Centrum przesyła wniosek oraz opinię, o której mowa w ust. 6, do marszałka województwa właściwego ze względu na miejsce prowadzenia leczenia substytucyjnego w ramach programu leczenia substytucyjnego albo do Dyrektora Generalnego Służby Więziennej.
+
+8. Marszałek województwa albo Dyrektor Generalny Służby Więziennej wydaje zezwolenie na prowadzenie leczenia substytucyjnego w ramach programu leczenia substytucyjnego w zakresie określonym we wniosku, jeżeli z opinii dyrektora Centrum wynika, że są spełnione warunki prowadzenia tego leczenia określone w ust. 2.
+
+9. Marszałek województwa albo Dyrektor Generalny Służby Więziennej odmawia wydania zezwolenia na prowadzenie leczenia substytucyjnego w ramach programu leczenia substytucyjnego, jeżeli z opinii dyrektora Centrum wynika, że nie są spełnione warunki prowadzenia tego leczenia określone w ust. 2.
+
+10. Marszałek województwa przekazuje niezwłocznie do Centrum i do Narodowego Funduszu Zdrowia odpis wydanego zezwolenia na prowadzenie leczenia substytucyjnego w ramach programu leczenia substytucyjnego.
+
+11. Dyrektor Generalny Służby Więziennej przekazuje niezwłocznie do Centrum odpis wydanego zezwolenia na prowadzenie leczenia substytucyjnego w ramach programu leczenia substytucyjnego.
+
+12. Podmiot leczniczy posiadający zezwolenie na prowadzenie leczenia substytucyjnego w ramach programu leczenia substytucyjnego może prowadzić to leczenie dla liczby pacjentów nieprzekraczającej 130 % planowanej liczby pacjentów określonej w tym zezwoleniu.
+
+13. W przypadku gdy podmiot leczniczy zamierza objąć leczeniem substytucyjnym prowadzonym w ramach programu leczenia substytucyjnego większą liczbę pacjentów niż określona w ust. 12, jest obowiązany złożyć wniosek o zmianę zezwolenia na prowadzenie leczenia substytucyjnego. Do rozpatrzenia tego wniosku stosuje się odpowiednio przepisy określone w ust. 2–7.
+
+14. Dyrektor Centrum wydaje opinię w zakresie spełniania warunków prowadzenia przez podmiot leczniczy leczenia substytucyjnego w ramach programu leczenia substytucyjnego w odniesieniu do zwiększonej liczby pacjentów.
+
+15. Marszałek województwa albo Dyrektor Generalny Służby Więziennej zmienia zezwolenie na prowadzenie leczenia substytucyjnego w ramach programu leczenia substytucyjnego w zakresie określonym we wniosku, jeżeli z opinii dyrektora Centrum wynika, że w odniesieniu do zwiększonej liczby pacjentów są spełnione warunki prowadzenia tego leczenia określone w ust. 2.
+
+16. Marszałek województwa albo Dyrektor Generalny Służby Więziennej odmawia zmiany zezwolenia na prowadzenie leczenia substytucyjnego w ramach programu leczenia substytucyjnego, jeżeli z opinii dyrektora Centrum wynika, że w odniesieniu do zwiększonej liczby pacjentów nie są spełnione warunki prowadzenia tego leczenia określone w ust. 2.
+
+17. W przypadku odmowy zmiany zezwolenia, o której mowa w ust. 16, leczenie substytucyjne w ramach programu leczenia substytucyjnego pacjentów w liczbie określonej na podstawie ust. 12 jest prowadzone na podstawie dotychczasowego zezwolenia.
+
+18. Marszałek województwa przekazuje niezwłocznie do Centrum i do Narodowego Funduszu Zdrowia odpis decyzji, o której mowa w ust. 16.
+
+19. Dyrektor Generalny Służby Więziennej przekazuje niezwłocznie do Centrum odpis decyzji, o której mowa w ust. 16.
+
+20. Jeżeli marszałek województwa odmówi zmiany zezwolenia w przypadku, o którym mowa w ust. 16, Narodowy Fundusz Zdrowia:
+
+- **1)** wskazuje inny podmiot leczniczy odpowiedzialny za prowadzenie leczenia substytucyjnego w ramach programu leczenia substytucyjnego pacjentów, których liczba przekracza liczbę pacjentów określoną na podstawie ust. 12, przy czym pacjentów skierowanych do wskazanego podmiotu leczniczego nie wlicza się do liczby pacjentów tego podmiotu leczniczego określonej na podstawie ust. 12;
+- **2)** niezwłocznie ogłasza konkurs na prowadzenie leczenia substytucyjnego w ramach programu leczenia substytucyjnego na terenie województwa, na którym był realizowany program leczenia substytucyjnego.
+
+21. Podmiot leczniczy, który posiada zezwolenie na prowadzenie leczenia substytucyjnego w ramach programu leczenia substytucyjnego, jest obowiązany zgłaszać organowi zezwalającemu oraz Centrum wszelkie zmiany danych określonych w zezwoleniu w terminie 7 dni od dnia powstania zmiany.
+
+22. Marszałek województwa albo Dyrektor Generalny Służby Więziennej w przypadku powzięcia informacji o tym, że podmiot leczniczy, który posiada zezwolenie na prowadzenie leczenia substytucyjnego w ramach programu leczenia substytucyjnego, działa w sposób niezgodny z ustawą lub przepisami wydanymi na podstawie art. 28i, zleca przeprowadzenie kontroli w trybie określonym w ustawie z dnia 15 kwietnia 2011 r. o działalności leczniczej.
+
+23. Marszałek województwa właściwy ze względu na miejsce prowadzenia leczenia substytucyjnego w ramach programu leczenia substytucyjnego albo Dyrektor Generalny Służby Więziennej cofa zezwolenie na prowadzenie leczenia substytucyjnego w ramach programu leczenia substytucyjnego, w przypadku gdy podmiot leczniczy:
+
+- **1)** przestał spełniać warunki wymagane do wykonywania działalności określonej w zezwoleniu lub prowadzi leczenie substytucyjne w ramach programu leczenia substytucyjnego niezgodnie z przepisami wydanymi na podstawie art. 28i;
+- **2)** nie usunął w terminie wskazanym w wystąpieniu pokontrolnym nieprawidłowości określonych w wystąpieniu pokontrolnym, stwierdzonych w czasie kontroli, o której mowa w ust. 22.
+
+24. Decyzja, o której mowa w ust. 23, podlega natychmiastowemu wykonaniu.
+
+25. Odpis decyzji, o której mowa w ust. 23:
+
+- **1)** marszałek województwa przekazuje niezwłocznie do Centrum i do Narodowego Funduszu Zdrowia;
+- **2)** Dyrektor Generalny Służby Więziennej przekazuje niezwłocznie do Centrum.
+
+26. Podmiot leczniczy, któremu cofnięto zezwolenie na prowadzenie leczenia substytucyjnego w ramach programu leczenia substytucyjnego na podstawie ust. 23, może ponownie wystąpić z wnioskiem o wydanie tego zezwolenia niewcześniej niż po upływie 1 roku od dnia wydania decyzji o cofnięciu zezwolenia.
+
+27. Wydanie zezwolenia na prowadzenie leczenia substytucyjnego w ramach programu leczenia substytucyjnego, odmowa wydania tego zezwolenia, zmiana tego zezwolenia, odmowa zmiany tego zezwolenia i jego cofnięcie następują w drodze decyzji administracyjnej.
+
+**Art. 28a.**
+
+1. Podmiot leczniczy prowadzący leczenie substytucyjne w ramach programu leczenia substytucyjnego spełnia warunki kadrowe, o których mowa w art. 28 ust. 2 pkt 3 i 4, jeżeli zatrudnia:
+
+- **1)** kierownika programu leczenia substytucyjnego:
+    - **a)** będącego lekarzem posiadającym co najmniej pierwszy stopień specjalizacji w dziedzinie psychiatrii lub będącego w trakcie odbywania specjalizacji w dziedzinie psychiatrii oraz posiadającego co najmniej 3-miesięczny staż pracy w podmiotach leczniczych prowadzących leczenie osób uzależnionych albo
+    - **b)** będącego lekarzem posiadającym co najmniej pierwszy stopień specjalizacji w innej dziedzinie niż psychiatria oraz posiadającego co najmniej roczny staż pracy w podmiotach leczniczych prowadzących leczenie osób uzależnionych;
+
+- **2)** lekarza posiadającego co najmniej pierwszy stopień specjalizacji w dziedzinie psychiatrii lub będącego w trakcie odbywania specjalizacji w dziedzinie psychiatrii – w przypadku gdy kierownikiem programu leczenia substytucyjnego jest osoba, o której mowa w pkt 1 lit. b;
+- **3)** odpowiednią do liczby pacjentów liczbę osób udzielających świadczeń zdrowotnych ustaloną według następującego przelicznika:
+    - **a)** równoważnik 0,25 etatu przeliczeniowego lekarza specjalisty w dziedzinie psychiatrii na każdą rozpoczętą liczbę 50 pacjentów,
+    - **b)** równoważnik 0,25 etatu przeliczeniowego specjalisty psychoterapii uzależnień na każdą rozpoczętą liczbę 50 pacjentów,
+    - **c)** równoważnik co najmniej 0,75 etatu przeliczeniowego w pełnym wymiarze godzin co najmniej jednej pielęgniarki na każdą rozpoczętą liczbę 50 pacjentów;
+
+- **4)** farmaceutę do przygotowywania indywidualnych dawek dobowych produktu leczniczego stosowanego w leczeniu substytucyjnym – w przypadku gdy ten podmiot zaopatruje się w produkt leczniczy w opakowaniach zbiorczych i nie posiada dozownika elektronicznego.
+
+2. Podmiot leczniczy dla osób pozbawionych wolności prowadzący leczenie substytucyjne w ramach programu leczenia substytucyjnego spełnia warunki kadrowe, o których mowa w art. 28 ust. 2 pkt 3 i 4, jeżeli zatrudnia:
+
+- **1)** kierownika programu leczenia substytucyjnego:
+    - **a)** będącego lekarzem posiadającym co najmniej pierwszy stopień specjalizacji w dziedzinie psychiatrii lub będącego w trakcie odbywania specjalizacji w dziedzinie psychiatrii oraz posiadającego co najmniej 3-miesięczny staż pracy w podmiotach leczniczych prowadzących leczenie osób uzależnionych albo
+    - **b)** będącego lekarzem posiadającym co najmniej pierwszy stopień specjalizacji w innej dziedzinie niż psychiatria oraz posiadającego co najmniej roczny staż pracy w podmiotach leczniczych prowadzących leczenie osób uzależnionych;
+
+- **2)** lekarza posiadającego co najmniej pierwszy stopień specjalizacji w dziedzinie psychiatrii lub będącego lekarzem w trakcie odbywania specjalizacji w dziedzinie psychiatrii – w przypadku gdy kierownikiem programu leczenia substytucyjnego jest osoba, o której mowa w pkt 1 lit. b;
+- **3)** odpowiednią do liczby pacjentów liczbę osób udzielających świadczeń zdrowotnych ustaloną według następującego przelicznika:
+    - **a)** równoważnik co najmniej 0,1 etatu przeliczeniowego specjalisty psychoterapii uzależnień na każdą rozpoczętą liczbę 20 pacjentów,
+    - **b)** równoważnik co najmniej 0,3 etatu przeliczeniowego pielęgniarki na każdą rozpoczętą liczbę 20 pacjentów.
+
+**Art. 28b.**
+
+1. Leczenie substytucyjne prowadzi się w celu:
+
+- **1)** poprawy stanu zdrowia somatycznego i psychicznego oraz reintegracji społecznej pacjenta;
+- **2)** ograniczenia rozprzestrzeniania zakażeń, w szczególności HIV, HCV, HBV oraz gruźlicy.
+
+2. Kierownik programu leczenia substytucyjnego albo upoważniony przez niego lekarz wykonujący zadania objęte tym programem, a w przypadku leczenia substytucyjnego prowadzonego w ramach ordynacji lekarskiej – lekarz, o którym mowa w art. 4 pkt 7 lit. b, zwani dalej „lekarzami prowadzącymi leczenie”, kwalifikują daną osobę do udziału w leczeniu substytucyjnym, jeżeli spełnia następujące warunki:
+
+- **1)** jest uzależniona od opioidów;
+- **2)** ukończyła 18. rok życia;
+- **3)** wyraziła zgodę na podjęcie leczenia substytucyjnego.
+
+3. Do leczenia substytucyjnego można zakwalifikować osobę niespełniającą warunku, o którym mowa w ust. 2 pkt 2, jeżeli przemawiają za tym ważne względy zdrowotne. W takim przypadku do wyrażenia zgody, o której mowa w ust. 2 pkt 3, stosuje się art. 17 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta.
+
+4. Do zadań kierownika programu leczenia substytucyjnego i upoważnionego przez niego lekarza wykonującego zadania objęte tym programem należy:
+
+- **1)** podejmowanie decyzji o:
+    - **a)** zakwalifikowaniu do udziału w tym programie,
+    - **b)** wyłączeniu z udziału w tym programie;
+
+- **2)** ustalanie rodzaju i dawki zleconego produktu leczniczego stosowanego w leczeniu substytucyjnym;
+- **3)** wyznaczanie sposobu i częstotliwości wydawania dawek dobowych produktu leczniczego stosowanego w leczeniu substytucyjnym;
+- **4)** organizacja oddziaływań korekcyjnych wobec pacjentów w zakresie ich psychoterapii lub rehabilitacji;
+- **5)** nadzór nad:
+    - **a)** ewidencją przychodu i rozchodu produktów leczniczych stosowanych w leczeniu substytucyjnym,
+    - **b)** przekazywaniem do Centrum informacji, o których mowa w art. 28g ust. 12 i 15, za pomocą Centralnego Wykazu Osób Objętych Leczeniem Substytucyjnym, zwanego dalej „Wykazem”;
+
+- **6)** organizowanie przeszkoleń osób, o których mowa w art. 28 ust. 2 pkt 3 i 4;
+- **7)** współpraca z apteką lub przedsiębiorcą prowadzącym działalność polegającą na prowadzeniu hurtowni farmaceutycznej zaopatrującymi podmiot leczniczy w produkty lecznicze stosowane w leczeniu substytucyjnym, z podmiotami prowadzącymi leczenie substytucyjne oraz z organizacjami wspierającymi pacjentów leczonych substytucyjnie.
+
+5. Przed zakwalifikowaniem pacjenta do leczenia substytucyjnego lekarz prowadzący to leczenie informuje pacjenta o:
+
+- **1)** niepożądanych działaniach produktów leczniczych stosowanych w leczeniu substytucyjnym;
+- **2)** zagrożeniach wynikających z równoległego przyjmowania innych środków psychoaktywnych niezleconych przez lekarza;
+- **3)** zagrożeniach w przypadku zażycia produktów leczniczych stosowanych w leczeniu substytucyjnym przez inne osoby, w szczególności dzieci;
+- **4)** wpływie produktów leczniczych stosowanych w leczeniu substytucyjnym na zdolność prowadzenia pojazdów i obsługę maszyn;
+- **5)** celu i sposobie wykorzystania informacji gromadzonych w Wykazie.
+
+6. Lekarz prowadzący leczenie substytucyjne może wyłączyć pacjenta z leczenia substytucyjnego, jeżeli:
+
+- **1)** trzykrotne, wykonane kolejno w odstępach minimum 6-dniowych badania płynów ustrojowych, w szczególności moczu, potwierdzają przyjmowanie środków odurzających lub substancji psychotropowych innych niż stosowane w leczeniu substytucyjnym lub nowych substancji psychoaktywnych;
+- **2)** pięciokrotne, wykonane w ciągu 6 miesięcy w odstępach minimum 6-dniowych badania płynów ustrojowych, w szczególności moczu, potwierdzają przyjmowanie środków odurzających lub substancji psychotropowych innych niż stosowane w leczeniu substytucyjnym lub nowych substancji psychoaktywnych;
+- **3)** pacjent odmawia poddania się badaniom, o których mowa w ust. 7 albo 9;
+- **4)** pacjent stosuje przemoc psychiczną lub fizyczną wobec innych pacjentów lub personelu podmiotu leczniczego prowadzącego leczenie substytucyjne;
+- **5)** pacjent przekazuje produkty lecznicze stosowane w leczeniu substytucyjnym innym osobom.
+
+7. Pacjent przyjmujący produkt leczniczy stosowany w leczeniu substytucyjnym w ramach programu leczenia substytucyjnego jest badany co najmniej raz w miesiącu w podmiocie leczniczym prowadzącym leczenie na występowanie w moczu lub w innych płynach ustrojowych środków odurzających lub substancji psychotropowych innych niż stosowane w leczeniu substytucyjnym lub nowych substancji psychoaktywnych.
+
+8. Wykonanie badania, o którym mowa w ust. 7, zleca kierownik programu leczenia substytucyjnego albo upoważniony przez niego lekarz wykonujący zadania objęte tym programem.
+
+9. Pacjentowi objętemu leczeniem substytucyjnym w ramach ordynacji lekarskiej lekarz może zlecić wykonanie badań na występowanie w moczu lub w innych płynach ustrojowych środków odurzających lub substancji psychotropowych innych niż stosowane w leczeniu substytucyjnym lub nowych substancji psychoaktywnych.
+
+10. Czynności związane z pobraniem moczu lub innych płynów ustrojowych odbywają się w obecności osoby tej samej płci co pacjent, od którego pobiera się mocz lub inne płyny ustrojowe, posiadającej odpowiednie kwalifikacje zawodowe do wykonania badania.
+
+11. Badania, o których mowa w ust. 7 i 9, wykonuje się z poszanowaniem godności i intymności pacjenta.
+
+12. Pacjentowi uczestniczącemu w leczeniu substytucyjnym podmiot leczniczy, który uzyskał zezwolenie, o którym mowa w art. 28 ust. 8, oraz lekarz, o którym mowa w art. 4 pkt 7 lit. b, wydają kartę identyfikacyjną.
+
+13. Karta identyfikacyjna zawiera:
+
+- **1)** imię i nazwisko pacjenta;
+- **2)** numer PESEL pacjenta, a jeżeli nie nadano mu numeru PESEL – serię, numer i rodzaj dokumentu stwierdzającego jego tożsamość i datę urodzenia;
+- **3)** dane wydającego kartę:
+    - **a)** nazwę (firmę), adres i numer telefonu podmiotu leczniczego prowadzącego leczenie substytucyjne albo
+    - **b)** imię i nazwisko, adres i numer telefonu udostępniony do kontaktu przez lekarza, o którym mowa w art. 4 pkt 7 lit. b;
+
+- **4)** informację zawierającą nazwę zastosowanego u pacjenta produktu leczniczego stosowanego w leczeniu substytucyjnym i jego dawkę dobową;
+- **5)** w przypadku leczenia substytucyjnego w ramach ordynacji lekarskiej:
+    - **a)** datę wystawienia recepty na produkt leczniczy zawierający substancję czynną buprenorfinę,
+    - **b)** termin kolejnej wizyty;
+
+- **6)** termin ważności karty.
+
+14. Karta identyfikacyjna w przypadku zmiany danych nią objętych jest niezwłocznie aktualizowana przez podmiot leczniczy albo lekarza, który ją wydał.
+
+15. Pacjent, który zakończył leczenie substytucyjne, ma obowiązek niezwłocznie zwrócić kartę identyfikacyjną podmiotowi leczniczemu albo lekarzowi, który ją wydał.
+
+16. Karta identyfikacyjna po zwróceniu przez pacjenta jest niezwłocznie niszczona przez podmiot leczniczy albo lekarza, który ją wydał.
+
+17. Dane pozyskane z karty identyfikacyjnej są przechowywane przez podmiot leczniczy albo lekarza, który ją wydał, przez okres 20 lat, licząc od daty zakończenia leczenia, także w przypadku wyłączenia pacjenta z leczenia.
+
+**Art. 28c.**
+
+1. Rozpoczęcie leczenia substytucyjnego następuje w ramach:
+
+- **1)** programu leczenia substytucyjnego – od daty zakwalifikowania pacjenta do udziału w leczeniu;
+- **2)** ordynacji lekarskiej – od daty wystawienia pierwszej recepty na produkt leczniczy zawierający substancję czynną buprenorfinę.
+
+2. Termin realizacji recepty na produkt leczniczy zawierający substancję czynną buprenorfinę, wystawionej przez lekarza w ramach ordynacji lekarskiej, nie może przekroczyć 30 dni od daty jej wystawienia.
+
+3. Zakończenie leczenia substytucyjnego następuje w ramach:
+
+- **1)** programu leczenia substytucyjnego – z datą zakończenia uczestnictwa pacjenta w tym programie, wskazanym w tym programie albo z datą wyłączenia pacjenta z leczenia przez lekarza prowadzącego leczenie w przypadkach, o których mowa w art. 28b ust. 6, w tym w przypadku nieuzasadnionego niestawiennictwa pacjenta w ciągu 4 kolejnych dni od dnia upływu wyznaczonego terminu zgłoszenia się po dawkę stosowanego produktu leczniczego;
+- **2)** ordynacji lekarskiej – z dniem ostatniej wyznaczonej wizyty albo z datą wyłączenia pacjenta z leczenia przez lekarza prowadzącego leczenie w przypadkach, o których mowa w art. 28b ust. 6, w tym w przypadku nieuzasadnionego niestawiennictwa pacjenta w ciągu 7 dni od dnia upływu terminu wizyty, podczas której pacjent powinien otrzymać kolejną receptę na stosowany produkt leczniczy, na kolejną umówioną wizytę.
+
+4. Dokumentacja medyczna pacjenta zawiera datę rozpoczęcia oraz datę zakończenia leczenia substytucyjnego, w tym adnotację o przyczynach wyłączenia pacjenta z leczenia substytucyjnego.
+
+5. Do obowiązków podmiotu leczniczego należy dokumentowanie przychodu i rozchodu produktów leczniczych stosowanych w leczeniu substytucyjnym w ramach programu leczenia substytucyjnego.
+
+**Art. 28d.**
+
+1. Produkt leczniczy stosowany w leczeniu substytucyjnym w ramach programu leczenia substytucyjnego jest podawany pacjentowi w podmiocie leczniczym przez lekarza lub pielęgniarkę lub wydawany przez farmaceutę w jednorazowych dawkach dobowych i przyjmowany przez pacjenta w ich obecności.
+
+2. W jednostkach penitencjarnych, w których podmiot leczniczy nie zapewnia całodobowego udzielania świadczeń zdrowotnych po godzinach pracy osób wykonujących zawód medyczny, jednorazowe dawki dobowe produktu leczniczego stosowanego w leczeniu substytucyjnym w ramach programu leczenia substytucyjnego, przygotowane w sposób uniemożliwiający niewłaściwe wydanie, mogą być przekazane osobie pozbawionej wolności za pośrednictwem funkcjonariusza Służby Więziennej i przyjmowane przez pacjenta w jego obecności.
+
+3. Produkt leczniczy stosowany w leczeniu substytucyjnym w ramach programu leczenia substytucyjnego może być przyjmowany przez pacjenta poza podmiotem leczniczym bez obecności lekarza, pielęgniarki lub farmaceuty w przypadku wystąpienia przeszkody uniemożliwiającej przybycie pacjenta do podmiotu leczniczego prowadzącego leczenie substytucyjne, takiej jak:
+
+- **1)** konieczność pozostania pacjenta w miejscu jego zamieszkania lub stałego albo czasowego pobytu ze względu na wskazania zdrowotne lub przyczyny losowe;
+- **2)** inna niż określona w pkt 1 uzasadniona przyczyna, jeżeli pacjent spełnia łącznie następujące warunki:
+    - **a)** uczestniczy w programie leczenia substytucyjnego przez okres co najmniej 6 miesięcy,
+    - **b)** zachowuje całkowitą abstynencję od środków odurzających lub substancji psychotropowych niezleconych przez lekarza oraz nowych substancji psychoaktywnych,
+    - **c)** regularnie uczestniczy w przewidzianej programem leczenia substytucyjnego terapii.
+
+4. Przyjmowanie przez pacjenta produktu leczniczego stosowanego w leczeniu substytucyjnym w ramach programu leczenia substytucyjnego poza podmiotem leczniczym bez obecności lekarza, pielęgniarki lub farmaceuty z przyczyn, o których mowa w ust. 3 pkt 2, jest dopuszczalne mimo niespełniania przez pacjenta warunków, o których mowa w tym przepisie, jeżeli jest uzasadnione stanem psychofizycznym lub sytuacją życiową pacjenta oraz właściwościami farmakologicznymi podawanego mu produktu leczniczego.
+
+5. W przypadkach, o których mowa w ust. 3 i 4, produkt leczniczy stosowany w leczeniu substytucyjnym w ramach programu leczenia substytucyjnego może być wydany pacjentowi przez podmiot leczniczy w dawkach zapewniających leczenie substytucyjne przez okres niedłuższy niż 7 dni.
+
+6. W przypadkach, o których mowa w ust. 3 i 4, decyzję o wydaniu pacjentowi produktu leczniczego stosowanego w leczeniu substytucyjnym w ramach programu leczenia substytucyjnego podejmuje kierownik tego programu albo upoważniony przez niego lekarz.
+
+7. W przypadku gdy czas trwania przeszkody uniemożliwiającej przybycie pacjenta do podmiotu leczniczego jest dłuższy niż czas, na który został wydany produkt leczniczy stosowany w leczeniu substytucyjnym w ramach programu leczenia substytucyjnego, kierownik tego programu albo upoważniony przez niego lekarz może podjąć decyzję o przedłużeniu okresu przyjmowania przez pacjenta produktu leczniczego bez obecności lekarza, pielęgniarki lub farmaceuty na okres niedłuższy niż 14 dni.
+
+8. W przypadku pacjentów nieprzerwanie leczonych substytucyjnie przez okres co najmniej 2 lat, produkt leczniczy stosowany w leczeniu substytucyjnym w ramach programu leczenia substytucyjnego może być wydany przez podmiot leczniczy na okres niedłuższy niż 14 dni, o ile pozwala na to stan psychofizyczny pacjenta, w szczególności gdy taki tryb wydania produktu leczniczego stosowanego w leczeniu substytucyjnym w ramach programu leczenia substytucyjnego będzie pomocny w realizacji celów leczenia.
+
+9. Kierownik programu leczenia substytucyjnego albo upoważniony przez niego lekarz odnotowuje zmianę trybu wydawania produktu leczniczego stosowanego w leczeniu substytucyjnym w ramach programu leczenia substytucyjnego, o którym mowa w ust. 8, albo odmowę tej zmiany wraz z uzasadnieniem w dokumentacji medycznej pacjenta.
+
+10. W przypadkach, o których mowa w ust. 3–9, w odniesieniu do osób pozbawionych wolności produkt leczniczy stosowany w leczeniu substytucyjnym w ramach programu leczenia substytucyjnego może być wydany funkcjonariuszowi Służby Więziennej lub pracownikowi Służby Więziennej, upoważnionym przez kierownika podmiotu leczniczego dla osób pozbawionych wolności.
+
+11. Pacjentom wyjeżdżającym za granicę spełniającym warunki, o których mowa w ust. 8, produkt leczniczy stosowany w leczeniu substytucyjnym w ramach programu leczenia substytucyjnego może być wydany na czas trwania wyjazdu, niedłuższy niż 30 dni.
+
+**Art. 28e.**
+
+1. W przypadku wystąpienia udokumentowanej przeszkody o charakterze zdrowotnym uniemożliwiającej przybycie pacjenta do podmiotu leczniczego produkt leczniczy stosowany w leczeniu substytucyjnym w ramach programu leczenia substytucyjnego może być wydany upoważnionej przez pacjenta osobie na podstawie imiennego upoważnienia zawierającego imię i nazwisko oraz serię, numer i rodzaj dokumentu stwierdzającego tożsamość upoważnionej osoby.
+
+2. Upoważnienie dołącza się do dokumentacji medycznej pacjenta.
+
+3. Decyzję o wydaniu osobie upoważnionej produktu leczniczego stosowanego w leczeniu substytucyjnym w ramach programu leczenia substytucyjnego podejmuje każdorazowo kierownik programu leczenia substytucyjnego albo upoważniony przez niego lekarz wykonujący zadania objęte tym programem, biorąc pod uwagę w szczególności charakter i czas trwania przeszkody zdrowotnej oraz bezpieczeństwo pacjenta i prawidłowość realizacji programu leczenia substytucyjnego. Decyzja ta wraz z uzasadnieniem podlega odnotowaniu w dokumentacji medycznej pacjenta.
+
+**Art. 28f.**
+
+1. Podmiot leczniczy lub inna placówka, w której pacjent aktualnie przebywa ze względu na stan zdrowia, w szczególności dom pomocy społecznej lub placówka zapewniająca całodobową opiekę osobom niepełnosprawnym, osobom przewlekle chorym lub osobom w podeszłym wieku, są obowiązane do zapewnienia ciągłości leczenia substytucyjnego w zakresie wynikającym z posiadanych warunków organizacyjnych i kadrowych, w szczególności przez umożliwienie realizacji świadczeń zdrowotnych we współpracy z:
+
+- **1)** podmiotem leczniczym prowadzącym leczenie substytucyjne w ramach programu leczenia substytucyjnego albo
+- **2)** lekarzem, o którym mowa w art. 4 pkt 7 lit. b, prowadzącym leczenie w ramach ordynacji lekarskiej.
+
+2. Kontynuacja leczenia substytucyjnego może zostać wstrzymana przez lekarza w przypadku wystąpienia udokumentowanych przeciwwskazań zdrowotnych lub innych okoliczności zagrażających bezpieczeństwu pacjenta. Decyzja ta wraz z uzasadnieniem podlega odnotowaniu w dokumentacji medycznej pacjenta.
+
+3. W sytuacji, o której mowa w ust. 1, do podmiotu leczniczego nie stosuje się art. 28 ust. 2.
+
+**Art. 28g.**
+
+1. Pacjent nie może być objęty jednocześnie więcej niż jednym programem leczenia substytucyjnego lub leczeniem substytucyjnym w ramach ordynacji lekarskiej prowadzonej przez lekarza, o którym mowa w art. 4 pkt 7 lit. b.
+
+2. Centrum prowadzi Wykaz. Wykaz nie jest rejestrem medycznym w rozumieniu ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia (Dz. U. z 2026 r. poz. 208, 252 i 791).
+
+3. Wykaz jest prowadzony przez Centrum w systemie teleinformatycznym udostępnionym podmiotom leczniczym oraz lekarzom prowadzącym leczenie substytucyjne w ramach ordynacji lekarskiej.
+
+4. Kierownik programu leczenia substytucyjnego albo upoważniony przez niego lekarz wykonujący zadania objęte tym programem składa do Centrum wniosek o dostęp do Wykazu w terminie 7 dni od dnia uzyskania zezwolenia na prowadzenie leczenia substytucyjnego.
+
+5. W przypadku leczenia substytucyjnego prowadzonego w ramach ordynacji lekarskiej lekarz, o którym mowa w art. 4 pkt 7 lit. b, składa do Centrum, niepóźniej niż przed pierwszą ordynacją, wniosek o dostęp do Wykazu.
+
+6. Wniosek, o którym mowa w ust. 4 albo 5, lekarz prowadzący leczenie składa w formie elektronicznej za pośrednictwem:
+
+- **1)** elektronicznej skrzynki podawczej w rozumieniu art. 3 pkt 17 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703 oraz z 2026 r. poz. 160) albo
+- **2)** adresu elektronicznego, o którym mowa w art. 2 pkt 1 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2024 r. poz. 1513).
+
+7. Wniosek, o którym mowa:
+
+- **1)** w ust. 4, zawiera:
+    - **a)** nazwę i adres podmiotu leczniczego prowadzącego leczenie substytucyjne w ramach programu leczenia substytucyjnego,
+    - **b)** numer zezwolenia na prowadzenie leczenia substytucyjnego w ramach programu leczenia substytucyjnego,
+    - **c)** dane kontaktowe wnioskodawcy (numer telefonu, adres poczty elektronicznej oraz adres do doręczeń elektronicznych);
+
+- **2)** w ust. 5, zawiera:
+    - **a)** imię i nazwisko wnioskodawcy,
+    - **b)** numer prawa wykonywania zawodu,
+    - **c)** dane kontaktowe wnioskodawcy (numer telefonu, adres poczty elektronicznej oraz adres do doręczeń elektronicznych),
+    - **d)** numer umowy z Narodowym Funduszem Zdrowia w rodzaju opieka psychiatryczna i leczenie uzależnień albo informację o zatrudnieniu lub wykonywaniu zawodu w podmiocie leczniczym dla osób pozbawionych wolności.
+
+8. Dyrektor Centrum wzywa lekarza prowadzącego leczenie do uzupełnienia braków formalnych w terminie 7 dni od dnia otrzymania wezwania, w przypadku gdy wniosek, o którym mowa w ust. 4 albo 5, nie zawiera danych, o których mowa w ust. 7.
+
+9. Dyrektor Centrum udziela dostępu do Wykazu w terminie 14 dni od dnia otrzymania wniosku, o którym mowa w ust. 4 albo 5.
+
+10. W przypadku gdy lekarz prowadzący leczenie nie uzupełni braków formalnych w terminie, o którym mowa w ust. 8, wniosek pozostawia się bez rozpoznania.
+
+11. Lekarz prowadzący leczenie jest obowiązany do przekazania informacji do Centrum w terminie do 14 dni od dnia zmiany danych, o których mowa w ust. 7.
+
+12. Wykaz obejmuje nazwę i adres wydającego kartę identyfikacyjną, o której mowa w art. 28b ust. 12, oraz następujące dane dotyczące pacjenta:
+
+- **1)** nazwę produktu leczniczego stosowanego w leczeniu pacjenta;
+- **2)** datę rozpoczęcia leczenia;
+- **3)** datę zakończenia leczenia, w tym wyłączenia pacjenta z leczenia, jeżeli zakończono leczenie;
+- **4)** zanonimizowany kod pacjenta, generowany automatycznie na podstawie:
+    - **a)** dwóch pierwszych liter imienia i dwóch pierwszych liter nazwiska, pełnej daty urodzenia oraz dwóch ostatnich cyfr numeru PESEL albo
+    - **b)** trzycyfrowego albo trzyliterowego kodu kraju, dwóch pierwszych liter imienia i dwóch pierwszych liter nazwiska, pełnej daty urodzenia, jednocyfrowego kodu płci oraz znaku hash utworzonego z danych osobowych – w przypadku pacjentów, którym nie nadano numeru PESEL.
+
+13. Lekarz prowadzący leczenie przed zakwalifikowaniem pacjenta do leczenia substytucyjnego sprawdza w Wykazie, czy ten pacjent nie uczestniczy w innym programie leczenia substytucyjnego albo w leczeniu substytucyjnym prowadzonym w ramach ordynacji lekarskiej.
+
+14. W przypadku gdy z Wykazu wynika, że pacjent uczestniczy w innym programie leczenia substytucyjnego albo w leczeniu substytucyjnym prowadzonym w ramach ordynacji lekarskiej, lekarz prowadzący leczenie odmawia rozpoczęcia leczenia substytucyjnego.
+
+15. Lekarz prowadzący leczenie każdorazowo po wprowadzeniu danych o pacjencie do Wykazu przekazuje do Centrum za pomocą systemu teleinformatycznego, o którym mowa w ust. 3, zaszyfrowaną ankietę zgłoszeniową zawierającą:
+
+- **1)** dane, o których mowa w ust. 12;
+- **2)** kod lekarza, o którym mowa w art. 4 pkt 7 lit. b, składający się z sześciu cyfr o wartości od 0 do 9;
+- **3)** kod programu leczenia substytucyjnego składający się z jednej cyfry o wartości od 1 do 9.
+
+16. Kody, o których mowa w ust. 15 pkt 2 albo 3, są nadawane w trakcie udzielania dostępu do Wykazu przez Centrum.
+
+17. Ankietę zgłoszeniową wypełnia lekarz prowadzący leczenie na podstawie wywiadu przeprowadzonego z pacjentem w czasie jego pierwszej wizyty, w warunkach zapewniających ochronę prywatności i poszanowanie godności pacjenta.
+
+18. Ankietę zgłoszeniową przekazuje się niezwłocznie, niepóźniej niż w dniu następującym po dniu rozpoczęcia leczenia pacjenta.
+
+19. Ankietę zgłoszeniową przekazuje się niezwłocznie również w przypadku wyłączenia albo zakończenia leczenia pacjenta, bez konieczności przeprowadzenia wywiadu, o którym mowa w ust. 17, niepóźniej niż w dniu następującym po dniu wyłączenia albo zakończenia leczenia pacjenta.
+
+20. Ankieta zgłoszeniowa jest przekazywana do Centrum w celach prowadzenia dalszych analiz statystycznych oraz prowadzenia badań epidemiologicznych.
+
+21. Centrum przetwarza informacje zawarte w ankietach zgłoszeniowych w celach wskazanych w ust. 20 w sposób zapewniający ich bezpieczeństwo, w tym ochronę przed przypadkowym lub niezgodnym z prawem zniszczeniem, utratą, modyfikacją lub nieuprawnionym ujawnieniem albo dostępem.
+
+**Art. 28h.**
+
+1. Pacjenci korzystający z leczenia substytucyjnego w ramach programu leczenia substytucyjnego mają zapewniony dostęp do terapii i rehabilitacji w wymiarze co najmniej dwóch godzin tygodniowo, a podmiot leczniczy stwarza warunki do współpracy z ich rodzinami.
+
+2. Kierownik programu leczenia substytucyjnego albo upoważniony przez niego lekarz wykonujący zadania objęte tym programem, biorąc pod uwagę opinię pacjenta, może podjąć decyzję o zmniejszeniu liczby godzin albo odstąpieniu od terapii lub rehabilitacji, o których mowa w ust. 1, jeżeli jest to uzasadnione stanem psychofizycznym pacjenta lub gdy cele rehabilitacji zostały osiągnięte.
+
+3. Pacjenci objęci leczeniem substytucyjnym w ramach ordynacji lekarskiej mają zapewniony dostęp do terapii i rehabilitacji w podmiotach leczniczych prowadzących leczenie lub rehabilitację osób uzależnionych.
+
+**Art. 28i.** Minister właściwy do spraw zdrowia określi, w drodze rozporządzenia:
+
+- **1)** sposób wydawania, transportu, przechowywania i dokumentowania przychodu i rozchodu produktów leczniczych stosowanych w programie leczenia substytucyjnego,
+- **2)** warunki i metody przeprowadzania badania na występowanie w moczu lub w innych płynach ustrojowych środków odurzających lub substancji psychotropowych innych niż stosowane w leczeniu substytucyjnym lub nowych substancji psychoaktywnych,
+- **3)** wzór karty identyfikacyjnej w przypadku prowadzenia leczenia substytucyjnego w ramach programu leczenia substytucyjnego oraz wzór karty identyfikacyjnej w przypadku prowadzenia leczenia substytucyjnego w ramach ordynacji lekarskiej,
+- **4)** wzór wniosku o dostęp do Wykazu w przypadku prowadzenia leczenia substytucyjnego w ramach programu leczenia substytucyjnego oraz wzór wniosku o dostęp do Wykazu w przypadku prowadzenia leczenia substytucyjnego w ramach ordynacji lekarskiej – mając na względzie zakres danych określonych w ustawie, zapewnienie należytej realizacji leczenia substytucyjnego, dobro osób uzależnionych oraz zagwarantowanie należytej ochrony produktów leczniczych stosowanych w leczeniu substytucyjnym przed dostępem osób nieuprawnionych.
 
 **Art. 29.**
 
@@ -657,7 +972,7 @@ poz. 403), które stanowią: „Art. 23. W sprawach, w których przed dniem wej�
 
 1. Przywóz, wywóz, wewnątrzwspólnotowa dostawa lub wewnątrzwspólnotowe nabycie środków odurzających lub substancji psychotropowych mogą być dokonywane przez przedsiębiorców posiadających zezwolenia, o których mowa w art. 35 ust. 1 pkt 1 lub art. 40 ust. 1, po uzyskaniu pozwolenia Głównego Inspektora Farmaceutycznego określającego środki lub substancje, które mogą być przedmiotem przywozu, wywozu, wewnątrzwspólnotowej dostawy lub wewnątrzwspólnotowego nabycia.
 
-2. Przywóz lub wewnątrzwspólnotowe nabycie środków odurzających lub substancji psychotropowych mogą być dokonywane przez jednostki naukowe, o których mowa w art. 35 ust. 1 pkt 3 i ust. 2, po uzyskaniu pozwolenia Głównego Inspektora Farmaceutycznego określającego środki lub substancje, które mogą być przedmiotem przywozu lub wewnątrzwspólnotowego nabycia.
+2. Przywóz lub wewnątrzwspólnotowe nabycie środków odurzających lub substancji psychotropowych mogą być dokonywane przez jednostki naukowe, o których mowa w art. 35 ust. 1 pkt 3 i ust. 2, wyznaczone przez Komendanta Służby Ochrony Państwa komórki organizacyjne Służby Ochrony Państwa, wyznaczone przez Komendanta Głównego Policji jednostki lub komórki organizacyjne Policji, Zespół Pomocy Humanitarno-Medycznej, medyczne zespoły ratunkowe oraz grupy ratownicze, o których mowa w art. 42a ust. 1, po uzyskaniu pozwolenia Głównego Inspektora Farmaceutycznego określającego środki lub substancje, które mogą być przedmiotem przywozu lub wewnątrzwspólnotowego nabycia.
 
 3. Przywóz lub wewnątrzwspólnotowe nabycie środków odurzających lub substancji psychotropowych może nastąpić po uzyskaniu, dla każdej przesyłki przywożonej na terytorium Rzeczypospolitej Polskiej:
 
@@ -679,6 +994,16 @@ poz. 403), które stanowią: „Art. 23. W sprawach, w których przed dniem wej�
 10. Przywóz, wywóz, wewnątrzwspólnotowa dostawa lub wewnątrzwspólnotowe nabycie środków odurzających, substancji psychotropowych lub prekursorów kategorii 1 na własne potrzeby lecznicze może być dokonywany na podstawie dokumentów określonych w przepisach wydanych na podstawie ust. 12.
 
 11. Pozwolenia na przywóz, wywóz, wewnątrzwspólnotową dostawę lub wewnątrzwspólnotowe nabycie środków odurzających i substancji psychotropowych stanowiących zapasy jednostek organizacyjnych Ministerstwa Obrony Narodowej biorących udział w misjach, ćwiczeniach lub szkoleniach poza granicami kraju udziela Naczelny Inspektor Farmaceutyczny Wojska Polskiego na wniosek kierownika (dowódcy, komendanta, szefa) jednostki organizacyjnej.
+
+11a. Nie wymaga uzyskania pozwolenia, o którym mowa w ust. 3 lub 4, przemieszczenie przez granicę państwową produktu leczniczego zawierającego w swoim składzie środek odurzający lub substancję psychotropową znajdującego się w posiadaniu:
+
+- **1)** funkcjonariuszy Służby Ochrony Państwa, o których mowa w art. 42a ust. 1 pkt 1;
+- **2)** funkcjonariuszy Policji, o których mowa w art. 42a ust. 1 pkt 2;
+- **3)** członków Zespołu Pomocy Humanitarno-Medycznej, o których mowa w art. 42a ust. 1 pkt 3;
+- **4)** członków medycznego zespołu ratunkowego lub grupy ratowniczej, o których mowa w art. 42a ust. 1 pkt 4;
+- **5)** żołnierzy skierowanych do wykonywania zadań poza granicami państwa w celu, o którym mowa w art. 2 pkt 2 lit. b ustawy z dnia 17 grudnia 1998 r. o zasadach użycia lub pobytu Sił Zbrojnych Rzeczypospolitej Polskiej poza granicami państwa (Dz. U. z 2023 r. poz. 755 oraz z 2026 r. poz. 50), oraz w celu udziału w akcjach ratowniczych regulowanych przepisami o ratownictwie na morzu lub prowadzonych przez wojskowe lotnicze zespoły poszukiwawczo-ratownicze lub żołnierzy skierowanych do wykonywania zadań w ramach sił szybkiego reagowania określonych w wiążących Rzeczpospolitą Polską ratyfikowanych umowach międzynarodowych, przekraczających granicę w ramach wykonywania swoich obowiązków służbowych wymagających zastosowania takiego produktu leczniczego.
+
+11b. Nie wymaga uzyskania pozwolenia, o którym mowa w ust. 3 lub 4, przywóz, wywóz, wewnątrzwspólnotowe nabycie lub wewnątrzwspólnotowa dostawa środków odurzających lub substancji psychotropowych przez Rządową Agencję Rezerw Strategicznych w ramach prowadzonej przez nią działalności.
 
 12. Minister właściwy do spraw zdrowia określi, w drodze rozporządzenia, szczegółowe warunki i tryb wydawania pozwoleń i dokumentów, o których mowa w ust. 3, 4 i 10, wzory tych pozwoleń i dokumentów, obowiązki podmiotów i osób posiadających te pozwolenia i dokumenty w zakresie przechowywania środków objętych pozwoleniem, wydawania tych środków jednostkom uprawnionym oraz prowadzenia dokumentacji w zakresie ich posiadania i obrotu nimi, mając na względzie sprawność postępowania w sprawie udzielenia pozwoleń.
 
@@ -771,6 +1096,10 @@ poz. 403), które stanowią: „Art. 23. W sprawach, w których przed dniem wej�
 
 1. Prowadzenie działalności przez przedsiębiorcę w zakresie wytwarzania, przetwarzania, przerabiania, przywozu, wywozu, wewnątrzwspólnotowej dostawy lub wewnątrzwspólnotowego nabycia oraz wprowadzenia do obrotu nowej substancji psychoaktywnej wymaga zezwolenia Prezesa Biura do spraw Substancji Chemicznych na tę substancję, zwanego dalej „zezwoleniem”, z wyjątkiem prowadzenia takiej działalności przez jednostki i podmioty, o których mowa w art. 23, art. 24 i art. 24a, w zakresie określonym w tych przepisach.
 
+1a. Prowadzenie działalności w zakresie, o którym mowa w ust. 1, przez jednostki organizacyjne Państwowej Inspekcji Sanitarnej nie wymaga uzyskania zezwolenia Prezesa Biura do spraw Substancji Chemicznych.
+
+1b. Przepisu ust. 1 nie stosuje się do nowej substancji psychoaktywnej będącej jednocześnie prekursorem kategorii 1.
+
 2. Przedsiębiorca:
 
 - **1)** posiadający status centrum badawczo-rozwojowego, o którym mowa w art. 17 ust. 1 ustawy z dnia 30 maja 2008 r. o niektórych formach wspierania działalności innowacyjnej (Dz. U. z 2022 r. poz. 2474),
@@ -789,7 +1118,7 @@ poz. 403), które stanowią: „Art. 23. W sprawach, w których przed dniem wej�
 4. Do wniosku dołącza się:
 
 - **1)** certyfikat systemu zarządzania jakością w zakresie prowadzonej działalności określonej w ust. 1 lub opis procedur stosowanych w zakresie prowadzonej działalności określonej w ust. 1, z wyłączeniem wniosku o wydanie zezwolenia składanego przez mikroprzedsiębiorstwa;
-- **2)** informacje z Krajowego Rejestru Karnego dotyczące osoby fizycznej będącej wspólnikiem (akcjonariuszem) spółki prowadzącej działalność w zakresie, o którym mowa w ust. 1, reprezentującej co najmniej 20% kapitału zakładowego, a w przypadku prostej spółki akcyjnej – posiadającej co najmniej 20% akcji tej spółki, oraz członków zarządu, rady nadzorczej lub komisji rewizyjnej lub prokurentów takiej spółki oraz osoby fizycznej prowadzącej działalność gospodarczą.
+- **2)** informacje z Krajowego Rejestru Karnego dotyczące osoby fizycznej będącej wspólnikiem (akcjonariuszem) spółki prowadzącej działalność w zakresie, o którym mowa w ust. 1, reprezentującej co najmniej 20 % kapitału zakładowego, a w przypadku prostej spółki akcyjnej – posiadającej co najmniej 20 % akcji tej spółki, oraz członków zarządu, rady nadzorczej lub komisji rewizyjnej lub prokurentów takiej spółki oraz osoby fizycznej prowadzącej działalność gospodarczą.
 
 5. Przedsiębiorca, który prowadzi działalność z zastosowaniem substancji, która została objęta wykazem nowych substancji psychoaktywnych, określonym w przepisach wydanych na podstawie art. 44f pkt 3, składa wniosek i dokumenty, o których mowa w ust. 3 i 4, nie później niż w terminie 12 miesięcy od dnia umieszczenia danej substancji w tym wykazie.
 
@@ -802,7 +1131,7 @@ poz. 403), które stanowią: „Art. 23. W sprawach, w których przed dniem wej�
 - **5)** termin ważności zezwolenia;
 - **6)** informacje lub warunki dodatkowe, jeżeli mają zastosowanie zgodnie z celem wnioskowanej działalności.
 
-7. Inspektor do spraw Substancji Chemicznych podejmuje decyzję o wydaniu lub odmowie wydania zezwolenia w terminie 90 dni od daty otrzymania kompletnego wniosku, biorąc pod uwagę kompetencje, wiarygodność i rzetelność wnioskodawcy. Inspektor odmawia wydania zezwolenia, w przypadku gdy istnieją uzasadnione podstawy budzące wątpliwości co do kompetencji, wiarygodności i rzetelności wnioskodawcy, w tym skazania na terytorium państwa członkowskiego Unii Europejskiej lub państwa członkowskiego Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym, osoby fizycznej będącej wspólnikiem (akcjonariuszem) spółki prowadzącej działalność w zakresie, o którym mowa w ust. 1, reprezentującej co najmniej 20% kapitału zakładowego, a w przypadku prostej spółki akcyjnej – posiadającej co najmniej 20% akcji tej spółki, oraz członków zarządu, rady nadzorczej lub komisji rewizyjnej lub prokurentów takiej spółki oraz osoby fizycznej prowadzącej działalność gospodarczą za umyślne przestępstwo lub umyślne przestępstwo skarbowe.
+7. Prezes Biura do spraw Substancji Chemicznych podejmuje decyzję o wydaniu lub odmowie wydania zezwolenia w terminie 90 dni od daty otrzymania kompletnego wniosku, biorąc pod uwagę kompetencje, wiarygodność i rzetelność wnioskodawcy. Prezes odmawia wydania zezwolenia, w przypadku gdy istnieją uzasadnione podstawy budzące wątpliwości co do kompetencji, wiarygodności i rzetelności wnioskodawcy, w tym w przypadku skazania na terytorium państwa członkowskiego Unii Europejskiej lub państwa członkowskiego Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym osoby fizycznej będącej wspólnikiem (akcjonariuszem) spółki prowadzącej działalność w zakresie, o którym mowa w ust. 1, reprezentującej co najmniej 20 % kapitału zakładowego, a w przypadku prostej spółki akcyjnej – posiadającej co najmniej 20 % akcji tej spółki, członków zarządu, rady nadzorczej lub komisji rewizyjnej, lub prokurentów takiej spółki, lub osoby fizycznej prowadzącej działalność gospodarczą za umyślne przestępstwo lub umyślne przestępstwo skarbowe.
 
 8. Przedsiębiorca, o którym mowa w ust. 2, jest obowiązany do zaprzestania prowadzenia działalności, o której mowa w ust. 1, w terminie 30 dni od dnia doręczenia decyzji Prezesa Biura do spraw Substancji Chemicznych o odmowie udzielenia zezwolenia.
 
@@ -828,7 +1157,7 @@ poz. 403), które stanowią: „Art. 23. W sprawach, w których przed dniem wej�
 - **4)** niesporządzenia dla każdej transakcji deklaracji zastosowania nowej substancji psychoaktywnej, o której mowa w art. 40b ust. 1;
 - **5)** nieprzekazania Prezesowi Biura do spraw Substancji Chemicznych, w terminie do dnia 31 marca danego roku, informacji, za rok poprzedni o prowadzonej działalności w zakresie objętym zezwoleniem, o której mowa w art. 40c ust. 1;
 - **6)** niepodjęcia działalności objętej zezwoleniem lub zaprzestania jej wykonywania;
-- **7)** skazania na terytorium państwa członkowskiego Unii Europejskiej lub państwa członkowskiego Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym, osoby fizycznej będącej wspólnikiem (akcjonariuszem) spółki prowadzącej działalność w zakresie, o którym mowa w ust. 1, reprezentującej co najmniej 20% kapitału zakładowego, a w przypadku prostej spółki akcyjnej – posiadającej co najmniej 20% akcji tej spółki, oraz członków zarządu, rady nadzorczej lub komisji rewizyjnej lub prokurentów takiej spółki oraz osoby fizycznej prowadzącej działalność gospodarczą za umyślne przestępstwo lub umyślne przestępstwo skarbowe.
+- **7)** skazania na terytorium państwa członkowskiego Unii Europejskiej lub państwa członkowskiego Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym, osoby fizycznej będącej wspólnikiem (akcjonariuszem) spółki prowadzącej działalność w zakresie, o którym mowa w ust. 1, reprezentującej co najmniej 20 % kapitału zakładowego, a w przypadku prostej spółki akcyjnej – posiadającej co najmniej 20 % akcji tej spółki, oraz członków zarządu, rady nadzorczej lub komisji rewizyjnej lub prokurentów takiej spółki oraz osoby fizycznej prowadzącej działalność gospodarczą za umyślne przestępstwo lub umyślne przestępstwo skarbowe.
 
 15. Udzielenie zezwolenia, odmowa jego udzielenia albo jego cofnięcie następuje w drodze decyzji administracyjnej. Decyzja o cofnięciu zezwolenia podlega natychmiastowemu wykonaniu.
 
@@ -886,11 +1215,13 @@ poz. 403), które stanowią: „Art. 23. W sprawach, w których przed dniem wej�
 
 **Art. 42.**
 
-1. Podmiot leczniczy, który – zgodnie z przepisami ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne − nie utworzył apteki szpitalnej lub działu farmacji szpitalnej, zakład leczniczy dla zwierząt oraz lekarz, lekarz dentysta lub lekarz weterynarii, wykonujący zawód w ramach praktyki zawodowej, a także inny podmiot, których działalność wymaga posiadania i stosowania w celach medycznych preparatów zawierających środki odurzające grup I-N, II-N, III-N i IV-N lub substancje psychotropowe grup II-P, III-P i IV-P, posiadają i stosują te preparaty, jeżeli są dopuszczone do obrotu jako produkty lecznicze na podstawie przepisów prawa farmaceutycznego oraz po uzyskaniu zgody wojewódzkiego inspektora farmaceutycznego.
+1. Podmiot leczniczy, który zgodnie z przepisami ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne nie utworzył apteki szpitalnej, apteki zakładowej lub działu farmacji szpitalnej, zakład leczniczy dla zwierząt oraz lekarz, lekarz dentysta lub lekarz weterynarii, wykonujący zawód w ramach praktyki zawodowej, a także inny podmiot, których działalność wymaga posiadania i stosowania w celach medycznych preparatów zawierających środki odurzające grup I-N, II-N, III-N i IV-N lub substancje psychotropowe grup II-P, III-P i IV-P, posiadają i stosują te preparaty, jeżeli są one dopuszczone do obrotu jako produkty lecznicze na podstawie przepisów ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne, po uzyskaniu zgody wojewódzkiego inspektora farmaceutycznego albo w przypadku podmiotów leczniczych podległych Ministrowi Obrony Narodowej lub przez niego nadzorowanych – szefa zespołu nadzoru farmaceutycznego wojskowego ośrodka medycyny prewencyjnej.
+
+1a. Jednostki wojskowe i jednostki organizacyjne podległe Ministrowi Obrony Narodowej lub przez niego nadzorowane, w tym realizujące zadania poza granicami państwa, Służba Kontrwywiadu Wojskowego i Służba Wywiadu Wojskowego, których działalność wymaga posiadania w celach mobilizacyjnych preparatów zawierających środki odurzające grupy I-N lub substancje psychotropowe grup II-P, III-P i IV-P, posiadają te preparaty, jeżeli są one dopuszczone do obrotu jako produkty lecznicze na podstawie przepisów ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne, po uzyskaniu zgody szefa zespołu nadzoru farmaceutycznego wojskowego ośrodka medycyny prewencyjnej.
 
 2. Podmiot leczniczy, który – zgodnie z przepisami ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne – nie utworzył apteki szpitalnej, zakład leczniczy dla zwierząt oraz lekarz, lekarz dentysta lub lekarz weterynarii, wykonujący zawód w ramach praktyki zawodowej, których działalność w celach przeprowadzenia badań klinicznych wymaga posiadania i stosowania preparatów zawierających środki odurzające grup I-N, II-N, III-N i IV-N lub substancje psychotropowe grup II-P, III-P i IV-P, posiadają i stosują te preparaty po uzyskaniu zgody wojewódzkiego inspektora farmaceutycznego.
 
-3. Wojewódzki inspektor farmaceutyczny udziela zgody:
+3. Wojewódzki inspektor farmaceutyczny albo w przypadku podmiotów leczniczych podległych Ministrowi Obrony Narodowej lub przez niego nadzorowanych – szef zespołu nadzoru farmaceutycznego wojskowego ośrodka medycyny prewencyjnej udziela zgody:
 
 - **1)** o której mowa w ust. 1 – na czas określony, nie dłuższy niż 3 lata;
 - **2)** o której mowa w ust. 2 – na czas określony, nie dłuższy niż określony w pozwoleniu na prowadzenie badania klinicznego.
@@ -902,9 +1233,29 @@ poz. 403), które stanowią: „Art. 23. W sprawach, w których przed dniem wej�
 - **3)** warunki zaopatrywania i przechowywania preparatów zawierających środki odurzające i substancje psychotropowe posiadanych w celach medycznych lub stosowanych do badań klinicznych, uwzględniając potrzebę zabezpieczenia tych substancji przed niewłaściwym użyciem;
 - **4)** rodzaje podmiotów, których działalność wymaga posiadania i stosowania preparatów zawierających środki odurzające i substancje psychotropowe, oraz sposób prowadzenia przez te podmioty dokumentacji, mając na uwadze bezpieczeństwo przechowywania oraz potrzebę opracowywania odrębnej dokumentacji dla danego środka lub substancji.
 
+**Art. 42a.**
+
+1. Produkty lecznicze zawierające w swoim składzie środki odurzające, substancje psychotropowe lub prekursory kategorii 1, bez konieczności uzyskania zezwolenia, o którym mowa w art. 35 ust. 1 lub 2, art. 40 ust. 1 lub 2, albo zgody, o której mowa w art. 42 ust. 1 lub 2, w zakresie i ilości niezbędnych do realizacji zadań mogą posiadać i stosować:
+
+- **1)** wyznaczona przez Komendanta Służby Ochrony Państwa komórka organizacyjna tej służby, wchodzący w jej skład funkcjonariusze oraz funkcjonariusze, którym wydano przedmiotowe produkty w związku z realizacją ustawowych zadań wiążących się z ryzykiem wystąpienia konieczności zastosowania tych produktów;
+- **2)** wyznaczona przez Komendanta Głównego Policji jednostka lub komórka organizacyjna oraz funkcjonariusze wyznaczeni przez kierownika takiej jednostki lub komórki;
+- **3)** Zespół Pomocy Humanitarno-Medycznej oraz członkowie tego zespołu wyznaczeni przez Szefa Zespołu Pomocy Humanitarno-Medycznej;
+- **4)** medyczny zespół ratunkowy sklasyfikowany w ramach globalnej inicjatywy Światowej Organizacji Zdrowia (WHO EMT Initiative) lub realizujący zadania w ramach Unijnego Mechanizmu Ochrony Ludności, o którym mowa w decyzji Parlamentu Europejskiego i Rady nr 1313/2013/EU z dnia 17 grudnia 2013 r. w sprawie Unijnego Mechanizmu Ochrony Ludności (Dz. Urz. UE L 347 z 20.12.2013, str. 924, Dz. Urz. UE L 250 z 04.10.2018, str. 1, Dz. Urz. UE L 771 z 20.03.2019, str. 1, Dz. Urz. UE L 117 z 15.04.2020, str. 3, Dz. Urz. UE L 185 z 26.05.2021, str. 1 oraz Dz. Urz. UE L 2023/2671 z 28.11.2023), lub grupa ratownicza, o której mowa w art. 49c ustawy z dnia 24 sierpnia 1991 r. o Państwowej Straży Pożarnej (Dz. U. z 2025 r. poz. 1312 i 1366 oraz z 2026 r. poz. 252, 646 i 821), realizująca zadania w ramach Unijnego Mechanizmu Ochrony Ludności, o którym mowa w decyzji Parlamentu Europejskiego i Rady nr 1313/2013/EU z dnia 17 grudnia 2013 r. w sprawie Unijnego Mechanizmu Ochrony Ludności.
+
+2. Wyznaczona komórka organizacyjna Służby Ochrony Państwa, wyznaczona jednostka lub komórka organizacyjna Policji, Zespół Pomocy Humanitarno-Medycznej, medyczny zespół ratunkowy i grupa ratownicza, o których mowa w ust. 1, mogą nabywać produkty lecznicze zawierające w swoim składzie środki odurzające, substancje psychotropowe lub prekursory kategorii 1 wyłącznie od podmiotów posiadających zezwolenie, o którym mowa w art. 35 ust. 1 pkt 1 lub art. 40 ust. 1, albo na podstawie pozwolenia, o którym mowa w art. 37 ust. 3.
+
+3. Wyznaczona komórka organizacyjna Służby Ochrony Państwa, wyznaczona jednostka lub komórka organizacyjna Policji, Zespół Pomocy Humanitarno-Medycznej, medyczny zespół ratunkowy i grupa ratownicza, o których mowa w ust. 1, są obowiązane do:
+
+- **1)** prowadzenia ewidencji przychodu i rozchodu produktów leczniczych zawierających środki odurzające, substancje psychotropowe lub prekursory kategorii 1 przy zachowaniu ciągłości ewidencjonowania i poprawności obliczeń;
+- **2)** przechowywania produktów leczniczych zawierających środki odurzające, substancje psychotropowe lub prekursory kategorii 1 w sposób zabezpieczający te produkty przed kradzieżą, zniszczeniem i dostępem osób nieuprawnionych.
+
 **Art. 43.**
 
-1. Przedsiębiorca i inna jednostka organizacyjna, którzy uzyskali zezwolenia, o których mowa w art. 35 ust. 1 i 2 lub art. 40 ust. 1 i 2, lub pozwolenia, o których mowa w art. 37 ust. 3–5, są obowiązani do składania Głównemu Inspektorowi Farmaceutycznemu sprawozdań z działalności określonej w zezwoleniu lub pozwoleniu.
+1. Podmioty, które uzyskały zezwolenia, o których mowa w art. 35 ust. 1 lub 2, art. 40 ust. 1 lub 2, albo zgody, o których mowa w art. 42 ust. 1 lub 2, wyznaczone komórki organizacyjne Służby Ochrony Państwa, wyznaczone jednostki lub komórki organizacyjne Policji, Zespół Pomocy Humanitarno-Medycznej, medyczne zespoły ratunkowe i grupy ratownicze, o których mowa w art. 42a ust. 1, oraz Rządowa Agencja Rezerw Strategicznych są obowiązane do składania Głównemu Inspektorowi Farmaceutycznemu rocznych sprawozdań w zakresie ilości środków odurzających, substancji psychotropowych oraz prekursorów kategorii 1, wyrażonej w gramach, wykorzystanych w prowadzonej przez nie działalności.
+
+1a. Sprawozdanie, o którym mowa w ust. 1, nie obejmuje środków odurzających, substancji psychotropowych lub prekursorów kategorii 1 wykorzystanych w celu prowadzenia obrotu produktami leczniczymi zawierającymi takie środki, substancje lub prekursory, jeżeli informacje o tym obrocie zostały przekazane do Zintegrowanego Systemu Monitorowania Obrotu Produktami Leczniczymi, o którym mowa w art. 29 ust. 1 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia.
+
+1b. Jednostka organizacyjna, na której zaopatrzeniu pozostają żołnierze, o których mowa w art. 37 ust. 11a pkt 5, jest obowiązana do składania Naczelnemu Inspektorowi Farmaceutycznemu Wojska Polskiego rocznych sprawozdań w zakresie ilości środków odurzających, substancji psychotropowych oraz prekursorów kategorii 1, wyrażonej w gramach, stanowiących przedmiot wywozu w sytuacji niewymagającej uzyskania pozwolenia, o którym mowa w art. 37 ust. 11.
 
 2. Minister właściwy do spraw zdrowia określi, w drodze rozporządzenia, szczegółowe warunki, tryb oraz terminy składania sprawozdań, o których mowa w ust. 1, uwzględniając niezbędne dane, jakie powinny zawierać.
 
@@ -984,7 +1335,7 @@ poz. 403), które stanowią: „Art. 23. W sprawach, w których przed dniem wej�
 
 10. Należności, o których mowa w ust. 6, ulegają przedawnieniu z upływem 3 lat, licząc od dnia, w którym decyzja ustalająca te należności stała się ostateczna.
 
-11. Jeżeli w wyniku badań, o których mowa w ust. 1, stwierdzono obecność substancji wykazującej działanie na ośrodkowy układ nerwowy, podmiot, który przeprowadził to badanie, zawiadamia o wyniku tego badania Zespół oraz Centrum, jako jednostkę współpracującą z Europejskim Centrum Monitorowania Narkotyków i Narkomanii oraz Europejską Siecią Informacji o Narkotykach i Narkomanii (Reitox), zgodnie z art. 8b ust. 2 pkt 22 lit. b ustawy z dnia 11 września 2015 r. o zdrowiu publicznym.
+11. Jeżeli w wyniku badań, o których mowa w ust. 1, stwierdzono obecność substancji wykazującej działanie na ośrodkowy układ nerwowy, podmiot, który przeprowadził to badanie, zawiadamia o wyniku tego badania Zespół oraz Centrum, jako jednostkę współpracującą z Agencją Unii Europejskiej do spraw Narkotyków oraz Europejską Siecią Informacji o Narkotykach i Narkomanii (Reitox), zgodnie z art. 8b ust. 2 pkt 22 lit. b ustawy z dnia 11 września 2015 r. o zdrowiu publicznym.
 
 12. Badania mające na celu ustalenie, czy produkt, o którym mowa w ust. 1, jest środkiem zastępczym, przeprowadzają podmioty, w tym jednostki naukowe, posiadające przygotowanie naukowo-merytoryczne, techniczne oraz infrastrukturę, umożliwiające ustalenie, czy badany produkt jest środkiem zastępczym, w szczególności określenie:
 
@@ -1046,6 +1397,10 @@ poz. 403), które stanowią: „Art. 23. W sprawach, w których przed dniem wej�
 6. Powierzchnia uprawy konopi włóknistych, na potrzeby własne wynosi nie więcej niż 1 ha rocznie.
 
 7. Konopie włókniste pochodzące z upraw własnych mogą być przetwarzane we własnym zakresie na cele lub potrzeby określone w ust. 3.
+
+8. Przetwarzanie maku niskomorfinowego lub konopi włóknistych we własnym zakresie oznacza prowadzenie przez producenta maku lub konopi włóknistych czynności skutkujących przetworzeniem plonu z własnych upraw na cele lub potrzeby określone w ust. 2 lub ust. 3 w celu dalszej odsprzedaży produktów pochodzących z tego przetwórstwa.
+
+9. Uprawa maku niskomorfinowego lub konopi włóknistych na potrzeby własne oznacza uprawę maku niskomorfinowego lub konopi włóknistych prowadzoną w celu uzyskania produktów wykorzystywanych we własnym gospodarstwie przez samego producenta maku lub producenta konopi włóknistych bez możliwości dalszej odsprzedaży.
 
 **Art. 46.** (uchylony)
 
@@ -1118,7 +1473,7 @@ poz. 403), które stanowią: „Art. 23. W sprawach, w których przed dniem wej�
 
 2. Właściwy dyrektor oddziału z urzędu dokonuje sprostowania wpisu do rejestru maku lub rejestru konopi włóknistych zawierającego oczywiste błędy lub oczywiste niezgodności ze stanem faktycznym.
 
-3. W przypadku zmiany danych wpisanych do rejestru maku lub rejestru konopi włóknistych producent maku lub producent konopi włóknistych lub podmiot prowadzący działalność w zakresie skupu maku lub konopi włóknistych składa wniosek o zmianę wpisu w rejestrze w terminie 14 dni od dnia, w którym nastąpiła zmiana tych danych.
+3. W przypadku zmiany danych wpisanych do rejestru maku lub rejestru konopi włóknistych producent maku lub producent konopi włóknistych lub podmiot prowadzący działalność w zakresie skupu maku lub konopi włóknistych składa wniosek o zmianę wpisu w rejestrze w terminie 30 dni od dnia, w którym nastąpiła zmiana tych danych.
 
 4. Do dokonania wpisu do rejestru maku i rejestru konopi włóknistych zmienionych danych stosuje się przepisy ust. 1 i 2.
 
@@ -1149,8 +1504,8 @@ poz. 403), które stanowią: „Art. 23. W sprawach, w których przed dniem wej�
 
 3. W ramach kontroli, o której mowa w ust. 1, czynności kontrolne są wykonywane co najmniej u:
 
-- **1)** 10% producentów maku i 10% producentów konopi włóknistych w danym roku zbiorów;
-- **2)** 10% podmiotów prowadzących działalność w zakresie skupu maku i 10% podmiotów prowadzących działalność w zakresie skupu konopi włóknistych, z zastrzeżeniem, że kontrole u tych podmiotów nie mogą być przeprowadzane częściej niż co 3 lata.
+- **1)** 10 % producentów maku i 10 % producentów konopi włóknistych w danym roku zbiorów, z zastrzeżeniem, że kontrole u tych samych producentów nie muszą być przeprowadzane co roku;
+- **2)** 10 % podmiotów prowadzących działalność w zakresie skupu maku i 10 % podmiotów prowadzących działalność w zakresie skupu konopi włóknistych, z zastrzeżeniem, że kontrole u tych podmiotów nie mogą być przeprowadzane częściej niż co 3 lata.
 
 4. W przypadku gdy:
 
@@ -1348,7 +1703,11 @@ poz. 403), które stanowią: „Art. 23. W sprawach, w których przed dniem wej�
 
 3. Ustalając wysokość kary pieniężnej, o której mowa w ust. 1, państwowy inspektor sanitarny uwzględnia w szczególności ilość wytworzonego lub wprowadzonego do obrotu środka zastępczego.
 
-**Art. 52b.** Kto uniemożliwia właściwemu dyrektorowi oddziału przeprowadzenie kontroli uprawy maku lub konopi włóknistych podlega karze pieniężnej w wysokości 10 000 zł.
+**Art. 52b.**
+
+1. Kto uniemożliwia właściwemu dyrektorowi oddziału przeprowadzenie kontroli uprawy maku lub konopi włóknistych podlega karze pieniężnej w wysokości 10 000 zł.
+
+2. Kto uniemożliwia właściwemu dyrektorowi oddziału przeprowadzenie kontroli podmiotu prowadzącego działalność w zakresie skupu maku lub konopi włóknistych, podlega karze pieniężnej w wysokości 10 000 zł.
 
 **Art. 52c.** Kto:
 
@@ -1381,8 +1740,6 @@ poz. 403), które stanowią: „Art. 23. W sprawach, w których przed dniem wej�
 
 1a. Kto, wbrew przepisom ustawy, wytwarza, przetwarza albo przerabia nowe substancje psychoaktywne, podlega grzywnie, karze ograniczenia wolności albo pozbawienia wolności do lat 3.
 
-2. Jeżeli przedmiotem czynu, o którym mowa w ust. 1 lub 1a, jest znaczna ilość środków odurzających, substancji psychotropowych, słomy makowej lub nowych substancji psychoaktywnych, lub czyn ten został popełniony w celu osiągnięcia korzyści majątkowej lub osobistej, sprawca podlega grzywnie i karze pozbawienia wolności na czas nie krótszy od lat 3.
-
 2. Jeżeli przedmiotem czynu, o którym mowa w ust. 1 lub 1a, jest znaczna ilość środków odurzających, substancji psychotropowych, słomy makowej lub nowych substancji psychoaktywnych, lub czyn ten został popełniony w celu osiągnięcia korzyści majątkowej lub osobistej, sprawca podlega grzywnie i karze pozbawienia wolności od lat 3 do 20.
 
 **Art. 54.**
@@ -1400,8 +1757,6 @@ poz. 403), które stanowią: „Art. 23. W sprawach, w których przed dniem wej�
 
 2. W wypadku mniejszej wagi, sprawca podlega grzywnie, karze ograniczenia wolności albo pozbawienia wolności do roku.
 
-3. Jeżeli przedmiotem czynu, o którym mowa w ust. 1, jest znaczna ilość środków odurzających, substancji psychotropowych, nowych substancji psychoaktywnych lub słomy makowej albo czyn ten został popełniony w celu osiągnięcia korzyści majątkowej lub osobistej, sprawca podlega grzywnie i karze pozbawienia wolności na czas nie krótszy od lat 3.
-
 3. Jeżeli przedmiotem czynu, o którym mowa w ust. 1, jest znaczna ilość środków odurzających, substancji psychotropowych, nowych substancji psychoaktywnych lub słomy makowej albo czyn ten został popełniony w celu osiągnięcia korzyści majątkowej lub osobistej, sprawca podlega grzywnie i karze pozbawienia wolności od lat 3 do 20.
 
 **Art. 56.**
@@ -1416,7 +1771,7 @@ poz. 403), które stanowią: „Art. 23. W sprawach, w których przed dniem wej�
 
 1. Kto czyni przygotowania do przestępstwa określonego w art. 55 ust. 1 lub art. 56 ust. 1, podlega grzywnie, karze ograniczenia wolności albo pozbawienia wolności do lat 2.
 
-2. Kto czyni przygotowania do przestępstwa określonego w art. 55 ust. 3 lub art. 56 ust. 3, podlega karze pozbawienia wolności do lat 3.
+2. Kto czyni przygotowania do przestępstwa określonego w art. 53 ust. 2, art. 55 ust. 3 lub art. 56 ust. 3, podlega karze pozbawienia wolności do lat 3.
 
 **Art. 58.**
 
@@ -1427,8 +1782,6 @@ poz. 403), które stanowią: „Art. 23. W sprawach, w których przed dniem wej�
 **Art. 59.**
 
 1. Kto, w celu osiągnięcia korzyści majątkowej lub osobistej, udziela innej osobie środka odurzającego, substancji psychotropowej lub nowej substancji psychoaktywnej, ułatwia użycie albo nakłania do użycia takiego środka lub substancji, podlega karze pozbawienia wolności od roku do lat 10.
-
-2. Jeżeli sprawca czynu, o którym mowa w ust. 1, udziela środka odurzającego, substancji psychotropowej lub nowej substancji psychoaktywnej małoletniemu, ułatwia użycie albo nakłania go do użycia takiego środka lub substancji, podlega karze pozbawienia wolności na czas nie krótszy od lat 3.
 
 2. Jeżeli sprawca czynu, o którym mowa w ust. 1, udziela środka odurzającego, substancji psychotropowej lub nowej substancji psychoaktywnej małoletniemu, ułatwia użycie albo nakłania go do użycia takiego środka lub substancji, podlega karze pozbawienia wolności od lat 3 do 20.
 
@@ -1474,12 +1827,14 @@ poz. 403), które stanowią: „Art. 23. W sprawach, w których przed dniem wej�
 
 4. W wypadku mniejszej wagi, sprawca podlega grzywnie, karze ograniczenia wolności albo karze pozbawienia wolności do roku.
 
-**Art. 65.** Kto:
+**Art. 65.**
+
+1. Kto:
 
 - **1)** uprawia lub skupuje mak niskomorfinowy lub konopie włókniste wbrew przepisom ustawy,
-- **2)** we wniosku, o którym mowa w art. 47b ust. 2:
-    - **a)** podaje planowaną powierzchnię uprawy maku lub konopi włóknistych, o której mowa w art. 47b ust. 4 pkt 6 lit. b, która różni się więcej niż o 5% od rzeczywistej powierzchni stwierdzonej w wyniku kontroli, o której mowa w art. 47f ust. 1,
-    - **b)** oświadcza o wielkości powierzchni wykorzystanej pod uprawy maku niskomorfinowego lub konopi włóknistych na potrzeby własne w oświadczeniu, o którym mowa w art. 47b ust. 4 pkt 5 lit. a, która różni się więcej niż o 5% od rzeczywistej powierzchni stwierdzonej w wyniku kontroli, o której mowa w art. 47f ust. 1 – podlega karze grzywny.
+- **2)** we wniosku, o którym mowa w art. 47b ust. 2, podaje planowaną powierzchnię uprawy maku lub konopi włóknistych, o której mowa w art. 47b ust. 4 pkt 6 lit. b, która różni się więcej niż o 5 % od rzeczywistej powierzchni stwierdzonej w wyniku kontroli, o której mowa w art. 47f ust. 1, lub w oświadczeniu, o którym mowa w art. 47b ust. 4 pkt 5 lit. a, podaje wielkość powierzchni wykorzystanej pod uprawy maku niskomorfinowego lub konopi włóknistych na potrzeby własne, która jest mniejsza co najmniej o 10 % od rzeczywistej powierzchni stwierdzonej w wyniku kontroli, o której mowa w art. 47f ust. 1, – podlega karze grzywny.
+
+2. Nie popełnia wykroczenia producent, który we wniosku, o którym mowa w art. 47b ust. 2, podaje planowaną powierzchnię uprawy maku lub konopi włóknistych, o której mowa w art. 47b ust. 4 pkt 6 lit. b, która różni się więcej niż o 5 % od rzeczywistej powierzchni stwierdzonej w wyniku kontroli, o której mowa w art. 47f ust. 1, w sytuacji gdy podana przez producenta planowana powierzchnia uprawy maku lub konopi włóknistych jest większa od rzeczywistej powierzchni stwierdzonej w wyniku tej kontroli wskutek niekorzystnych zjawisk atmosferycznych, które spowodowały straty w plonach.
 
 **Art. 66.** Kto, wbrew przepisom ustawy, rozporządzenia 273/2004 lub rozporządzenia 111/2005, wytwarza, przetwarza, przerabia, stosuje, dokonuje przywozu, wywozu, wewnątrzwspólnotowego nabycia, wewnątrzwspólnotowej dostawy, przewozi przez terytorium Rzeczypospolitej Polskiej lub terytorium innego państwa, nabywa, posiada lub przechowuje prekursory, podlega karze grzywny.
 
@@ -1511,7 +1866,10 @@ poz. 403), które stanowią: „Art. 23. W sprawach, w których przed dniem wej�
 
 **Art. 70a.**
 
-1. Jeżeli zachodzi uzasadnione podejrzenie, że sprawca jest osobą uzależnioną lub używającą szkodliwie substancji psychoaktywnej, sąd, a w postępowaniu przygotowawczym prokurator, zarządza zebranie przez osoby, które na zasadach wskazanych w ustawie uzyskały certyfikat specjalisty psychoterapii uzależnień, informacji na temat używania przez oskarżonego środków odurzających, substancji psychotropowych, nowych substancji psychoaktywnych lub środków zastępczych.
+1. Jeżeli zachodzi uzasadnione podejrzenie, że sprawca jest osobą uzależnioną lub używającą szkodliwie substancji psychoaktywnej, sąd, a w postępowaniu przygotowawczym prokurator, zarządza zebranie przez osobę:
+
+- **1)** posiadającą tytuł specjalisty w dziedzinie psychoterapii uzależnień, lub
+- **2)** posiadającą certyfikat specjalisty psychoterapii uzależnień wydany przez Centrum lub Państwową Agencję Rozwiązywania Problemów Alkoholowych lub Krajowe Biuro do Spraw Przeciwdziałania Narkomanii – informacji na temat używania przez oskarżonego środków odurzających, substancji psychotropowych, nowych substancji psychoaktywnych lub środków zastępczych.
 
 2. Minister Sprawiedliwości w porozumieniu z ministrem właściwym do spraw zdrowia określi, w drodze rozporządzenia, szczegółowe warunki i tryb zbierania informacji, o których mowa w ust. 1, warunki, jakie muszą spełniać osoby uprawnione do dokonania tych czynności, oraz wysokość ryczałtu przysługującego za zebranie informacji, mając na względzie zebranie stosownych danych o osobie oskarżonego z punktu widzenia możliwości i celowości zastosowania środków przewidzianych w art. 71 i 72.
 
@@ -1589,5 +1947,5 @@ poz. 403), które stanowią: „Art. 23. W sprawach, w których przed dniem wej�
 
 **Art. 90.** Traci moc ustawa z dnia 24 kwietnia 1997 r. o przeciwdziałaniu narkomanii (Dz. U. z 2003 r. poz. 198 i 1143, z 2004 r. poz. 2390 oraz z 2005 r. poz. 1462).
 
-**Art. 91.** Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia .
+**Art. 91.** Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia . Załączniki do ustawy z dnia 29 lipca 2005 r. (Dz. U. z 2023 r. poz. 1939) Załącznik nr 1 (uchylony) Załącznik nr 2 (uchylony)
 

@@ -20,9 +20,9 @@ source: pdf
 | Typ aktu | Obwieszczenie |
 | Status | obowiązujący |
 | W mocy | tak |
-| Data ogłoszenia | 2026-12-04 |
+| Data ogłoszenia | 2025-12-04 |
 | Data wydania | 2026-01-05 |
-| Ostatnia zmiana | 2026-01-07 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000002) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/2/text.pdf) |
 
 1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 9 marca 2023 r. o badaniach klinicznych produktów leczniczych stosowanych u ludzi (Dz. U.

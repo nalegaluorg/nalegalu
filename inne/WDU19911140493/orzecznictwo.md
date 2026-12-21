@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 25 października 1991 r. o organizowaniu i prowadzeniu działalności kulturalnej.*
 
 Łącznie: **51** orzeczeń
-(pominięto 65 orzeczeń sądów rejonowych)
+(pominięto 67 orzeczeń sądów rejonowych)
 
 ## art. 2 (5)
 

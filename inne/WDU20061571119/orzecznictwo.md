@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym*
 
-Łącznie: **56** orzeczeń
-(pominięto 78 orzeczeń sądów rejonowych)
+Łącznie: **63** orzeczeń
+(pominięto 89 orzeczeń sądów rejonowych)
 
 ## art. 1 (4)
 
@@ -51,13 +51,15 @@ Orzeczenia powołujące: *Ustawa z dnia 21 lipca 2006 r. o nadzorze nad rynkiem 
 
 - 2011-06-15 | TK | [K 2/09](https://www.saos.org.pl/judgments/110254) | Wyrok ★
 
-## art. 11 (6)
+## art. 11 (8)
 
 - 2015-07-31 | TK | [K 41/12](https://www.saos.org.pl/judgments/206687) | Wyrok ★
 - 2011-06-15 | TK | [K 2/09](https://www.saos.org.pl/judgments/110254) | Wyrok ★
 - 2025-11-19 | SO | [V AGa 530/24](https://www.saos.org.pl/judgments/540046) | Wyrok
 - 2022-05-26 | SO | [I AGa 25/22](https://www.saos.org.pl/judgments/477076) | Wyrok
+- 2021-06-10 | SO | [I ACa 34/21](https://www.saos.org.pl/judgments/547864) | Wyrok
 - 2017-05-30 | SO | [I ACa 1487/16](https://www.saos.org.pl/judgments/304269) | Wyrok
+- 2026-04-20 | SO | [I C 1923/24](https://www.saos.org.pl/judgments/550251) | Wyrok
 - 2017-02-02 | SO | [XVIII C 1830/16](https://www.saos.org.pl/judgments/275330) | Wyrok
 
 ## art. 12 (2)
@@ -106,8 +108,12 @@ Orzeczenia powołujące: *Ustawa z dnia 21 lipca 2006 r. o nadzorze nad rynkiem 
 
 - 2014-11-20 | SO | [II C 780/12](https://www.saos.org.pl/judgments/269681) | Uzasadnienie
 
-## (ogólnie) (41)
+## (ogólnie) (46)
 
+- 2025-04-25 | SO | [I ACa 2787/23](https://www.saos.org.pl/judgments/547857) | Wyrok
+- 2025-02-06 | SO | [I ACa 2382/23](https://www.saos.org.pl/judgments/552154) | Wyrok
+- 2025-02-06 | SO | [I ACa 2379/23](https://www.saos.org.pl/judgments/552153) | Wyrok
+- 2025-01-31 | SO | [I ACa 2339/23](https://www.saos.org.pl/judgments/552152) | Wyrok
 - 2024-11-20 | SO | [I ACa 2678/23](https://www.saos.org.pl/judgments/535778) | Wyrok
 - 2024-05-15 | SO | [I ACa 1521/23](https://www.saos.org.pl/judgments/518180) | Wyrok
 - 2024-04-17 | SO | [I ACa 1351/23](https://www.saos.org.pl/judgments/518172) | Wyrok
@@ -144,6 +150,7 @@ Orzeczenia powołujące: *Ustawa z dnia 21 lipca 2006 r. o nadzorze nad rynkiem 
 - 2016-06-09 | SO | [I ACa 1758/15](https://www.saos.org.pl/judgments/242148) | Wyrok
 - 2013-09-05 | SO | [I ACa 523/13](https://www.saos.org.pl/judgments/26151) | Wyrok
 - 2022-07-15 | SO | [I ACa 227/22](https://www.saos.org.pl/judgments/493921) | Uzasadnienie
+- 2025-12-11 | SO | [I C 1287/24](https://www.saos.org.pl/judgments/550250) | Wyrok
 - 2020-10-21 | SO | [II Ca 486/20](https://www.saos.org.pl/judgments/471664) | Wyrok
 - 2019-06-18 | SO | [I C 894/18](https://www.saos.org.pl/judgments/430509) | Wyrok
 - 2019-06-18 | SO | [I C 1198/17](https://www.saos.org.pl/judgments/394661) | Wyrok

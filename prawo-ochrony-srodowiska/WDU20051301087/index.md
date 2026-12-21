@@ -895,9 +895,7 @@ source: pdf
 
 - **1)** w art. 3 pkt 38 otrzymuje brzmienie: „38) ściekach - rozumie się przez to wprowadzane do wód lub do ziemi:
     - **a)** wody zużyte, w szczególności na cele bytowe lub gospodarcze,
-    - **b)** ciekłe odchody zwierzęce, z wyjątkiem gnojówki i gnojowicy przeznaczonych do rolniczego wykorzystania w sposób i na zasadach określonych w ustawie z dnia 26 lipca 2000 r. o nawozach i nawożeniu (Dz.U. Nr 89, poz. 991 oraz z 2004 r. Nr 91, poz.
-
-- **876)** ,
+    - **b)** ciekłe odchody zwierzęce, z wyjątkiem gnojówki i gnojowicy przeznaczonych do rolniczego wykorzystania w sposób i na zasadach określonych w ustawie z dnia 26 lipca 2000 r. o nawozach i nawożeniu (Dz.U. Nr 89, poz. 991 oraz z 2004 r. Nr 91, poz. 876),
     - **c)** wody opadowe lub roztopowe, ujęte w otwarte lub zamknięte systemy kanalizacyjne, pochodzące z powierzchni zanieczyszczonych o trwałej nawierzchni, w szczególności z miast, portów, lotnisk, terenów przemysłowych, handlowych, usługowych i składowych, baz transportowych oraz dróg i parkingów,
     - **d)** wody odciekowe ze składowisk odpadów i miejsc ich magazynowania, wykorzystane solanki, wody lecznicze i termalne,
     - **e)** wody pochodzące z odwodnienia zakładów górniczych, z wyjątkiem wód wtłaczanych do górotworu, jeżeli rodzaje i ilość substancji zawartych w wodzie wtłaczanej do górotworu są tożsame z rodzajami i ilościami substancji zawartych w pobranej wodzie,

@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 12 czerwca 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o komercjalizacji i niektórych uprawnieniach pracowników
 
+*USTAWA z dnia 30 sierpnia 1996 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2026 poz. 809 |
@@ -22,13 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-06-12 |
 | Data wydania | 2026-06-19 |
-| Ostatnia zmiana | 2026-06-23 |
+| Ostatnia zmiana | 2026-12-15 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000809) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/809/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 30 sierpnia 1996 r. o komercjalizacji i niektórych uprawnieniach pracowników (Dz. U. z 2025 r. poz. 1478), z uwzględnieniem stanu prawnego na dzień 8 czerwca 2026 r. oraz zmian wprowadzonych ustawą z dnia 7 listopada 2025 r. o szczególnych rozwiązaniach służących realizacji ustawy budżetowej na rok 2026 (Dz. U. poz. 1840).
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje art. 16 ustawy z dnia 7 listopada 2025 r. o szczególnych rozwiązaniach służących realizacji ustawy budżetowej na rok 2026 (Dz. U. poz. 1840), który stanowi: „ Art. 16. Ustawa wchodzi w życie z dniem 1 stycznia 2026 r.”. Marszałek Sejmu: W. Czarzasty
-USTAWA z dnia 30 sierpnia 1996 r.
-o komercjalizacji i niektórych uprawnieniach pracowników
 
 ### DZIAŁ I Przepisy ogólne
 
@@ -51,9 +48,9 @@ o komercjalizacji i niektórych uprawnieniach pracowników
 - **3)** przedsiębiorstwie – rozumie się przez to przedsiębiorstwo w znaczeniu określonym w art. 55 Kodeksu cywilnego;
 - **3a)** poprzedniku – rozumie się przez to bezpośredniego poprzedniego pracodawcę uprawnionych pracowników, którego zespół składników majątkowych wszedł w skład komercjalizowanego przedsiębiorstwa państwowego lub przedsiębiorstwa państwowego sprywatyzowanego przez wniesienie do spółki;
 - **4)** dyrektorze – rozumie się przez to również osobę sprawującą zarząd komisaryczny lub tymczasowego kierownika przedsiębiorstwa państwowego;
-- **5)** uprawnionych pracownikach – rozumie się przez to: poz. 437),
+- **5)** uprawnionych pracownikach – rozumie się przez to: o przedsiębiorstwach państwowych (Dz. U. z 2023 r. poz. 437),
     - **a)** osoby będące w dniu wykreślenia z rejestru komercjalizowanego przedsiębiorstwa państwowego pracownikami tego przedsiębiorstwa lub osoby będące pracownikami przedsiębiorstwa państwowego w dniu zawarcia umowy rozporządzającej przedsiębiorstwem poprzez jego wniesienie do spółki,
-    - **b)** osoby fizyczne, które w dniu wykreślenia komercjalizowanego przedsiębiorstwa państwowego z rejestru przedsiębiorców, lub osoby fizyczne, które w dniu zawarcia umowy rozporządzającej przedsiębiorstwem poprzez jego wniesienie do spółki były stroną umowy o zarządzanie przedsiębiorstwem państwowym, zawartej na podstawie przepisów rozdziału 8a ustawy z dnia 25 września 1981 r. o przedsiębiorstwach państwowych (Dz. U. z 2023 r.
+    - **b)** osoby fizyczne, które w dniu wykreślenia komercjalizowanego przedsiębiorstwa państwowego z rejestru przedsiębiorców, lub osoby fizyczne, które w dniu zawarcia umowy rozporządzającej przedsiębiorstwem poprzez jego wniesienie do spółki były stroną umowy o zarządzanie przedsiębiorstwem państwowym, zawartej na podstawie przepisów rozdziału 8a ustawy z dnia 25 września 1981 r.
     - **c)** osoby, które przepracowały co najmniej dziesięć lat w komercjalizowanym przedsiębiorstwie państwowym oraz jego poprzedniku albo w przedsiębiorstwie, które zostało sprywatyzowane przez wniesienie do spółki oraz jego poprzedniku, a rozwiązanie stosunku pracy nastąpiło wskutek przejścia na emeryturę lub rentę albo z przyczyn niedotyczących pracowników,
     - **d)** osoby, które po przepracowaniu dziesięciu lat w przedsiębiorstwie państwowym podlegającym prywatyzacji oraz jego poprzedniku, zostały przejęte przez inne zakłady pracy w trybie art. 23 Kodeksu pracy;
 
@@ -265,7 +262,7 @@ o komercjalizacji i niektórych uprawnieniach pracowników
 
 ### DZIAŁ IV Uprawnienia pracowników do nabywania akcji
 
-#### Rozdział 1 (uchylony) (Rozdział 2 – uchylony)
+#### Rozdział 1 (Rozdział 2 – uchylony)
 
 **Art. 36.**
 
@@ -396,7 +393,7 @@ o komercjalizacji i niektórych uprawnieniach pracowników
 
 4. (uchylony) 4a. Minister właściwy do spraw finansów publicznych może przekazywać, w terminie do dnia 31 stycznia każdego roku, z Funduszu, o którym mowa w ust. 1, na przychody budżetu państwa, nadwyżkę stanowiącą różnicę między przychodami tego Funduszu uzyskanymi w poprzednim roku budżetowym a sumą wydatków poniesionych w poprzednim roku budżetowym oraz planowanych do poniesienia w danym roku budżetowym na cele, o których mowa w ust. 1.
 
-4b. (uchylony) 4c. (uchylony) 4d. (uchylony) 4d . Środki Funduszu, o którym mowa w ust. 1, mogą być przeznaczone na udzielanie przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych pożyczek na rzecz:
+4b. (uchylony) 4c. (uchylony) 4d. (uchylony) 4d . [Środki Funduszu, o którym mowa w ust. 1, mogą być przeznaczone na udzielanie przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych pożyczek na rzecz:] <Środki Funduszu, o którym mowa w ust. 1, mogą być, po uzyskaniu uprzedniej zgody dysponenta tego Funduszu, przeznaczone na udzielanie przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych pożyczek na rzecz:>
 
 - **1)** spółek z udziałem Skarbu Państwa lub państwowej osoby prawnej, w których ponad połowa akcji albo udziałów należy do Skarbu Państwa lub innych państwowych osób prawnych;
 - **2)** przedsiębiorców, w stosunku do których osoby, o których mowa w pkt 1, są przedsiębiorcami dominującymi, w rozumieniu art. 4 pkt 3 ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów.
@@ -417,9 +414,7 @@ o komercjalizacji i niektórych uprawnieniach pracowników
 
 - **1)** wypłaty odszkodowań, o których mowa w ust. 1 pkt 1 i 2, 1a) wypłaty odszkodowań lub zadośćuczynień, o których mowa w ust. 1 pkt 2a,
 - **2)** udzielania dotacji, o których mowa w ust. 1 pkt 3,
-- **3)** udzielania pożyczek, o których mowa w ust. 4d – mając na względzie potrzebę zapewnienia prawidłowej gospodarki finansowej Funduszu, o którym mowa w ust. 1, oraz ochronę interesów Skarbu Państwa.
-
-7. Z przychodów uzyskanych z prywatyzacji przeznacza się, na zasadach i w trybie określonym w ustawie z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291 oraz z 2026 r. poz. 635 i 680) środki na rachunek rezerw poręczeniowych i gwarancyjnych Skarbu Państwa.
+- **3)** udzielania pożyczek, o których mowa w ust. 4d – mając na względzie potrzebę zapewnienia prawidłowej gospodarki finansowej Funduszu, o którym mowa w ust. 1, oraz ochronę interesów Skarbu Państwa. [7. Z przychodów uzyskanych z prywatyzacji przeznacza się, na zasadach i w trybie określonym w ustawie z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291 oraz z 2026 r. poz. 635 i 680) środki na rachunek rezerw poręczeniowych i gwarancyjnych Skarbu Państwa.]
 
 8. (uchylony)
 
@@ -522,24 +517,21 @@ o komercjalizacji i niektórych uprawnieniach pracowników
 
 **Art. 69h.**
 
-1. Środki Funduszu, o którym mowa w art. 56 ust. 1, w latach 2019–2025 mogą być przeznaczane na nabywanie lub obejmowanie przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, akcji w spółkach.
+1. Środki Funduszu, o którym mowa w art. 56 ust. 1, w latach 2019– 2025 mogą być przeznaczane na nabywanie lub obejmowanie przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, akcji w spółkach.
 
 1a. W roku 2025 obejmowanie akcji przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, może być dokonywane poprzez konwersję wierzytelności Funduszu, o którym mowa w art. 56 ust. 1, z tytułu udzielonych pożyczek, o których mowa w art. 56 ust. 4d .
 
-1b. W roku 2026 środki Funduszu, o którym mowa w art. 56 ust. 1, mogą być, po uzyskaniu uprzedniej zgody dysponenta Funduszu, przeznaczane na obejmowanie przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, akcji w spółkach, z zastrzeżeniem że środki finansowe uzyskane przez spółki z tytułu tego objęcia będą przeznaczone na wzmocnienie potencjału militarnego lub bezpieczeństwa energetycznego, żywnościowego lub zdrowotnego.
+1b. W roku 2026 środki Funduszu, o którym mowa w art. 56 ust. 1, mogą być, po uzyskaniu uprzedniej zgody dysponenta Funduszu, przeznaczane na obejmowanie przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, akcji w spółkach, z zastrzeżeniem że środki finansowe uzyskane przez spółki z tytułu tego objęcia będą przeznaczone na wzmocnienie potencjału militarnego lub bezpieczeństwa energetycznego, żywnościowego lub zdrowotnego. <1c. W latach 2027–2030 środki Funduszu, o którym mowa w art. 56 ust. 1, mogą być, po uzyskaniu uprzedniej zgody dysponenta tego Funduszu, przeznaczane na obejmowanie przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, akcji w spółkach, z zastrzeżeniem że środki finansowe uzyskane przez spółki z tytułu tego objęcia będą przeznaczone na wzmocnienie potencjału militarnego lub bezpieczeństwa energetycznego, żywnościowego lub zdrowotnego.>
 
 2. Do nabywania lub obejmowania akcji przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, na podstawie ust. 1, stosuje się przepisy art. 9a i art. 9b ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym.
 
-2a. Do obejmowania akcji przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, na podstawie ust. 1b stosuje się przepisy art. 9b ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym.
+2a. Do obejmowania akcji przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, na podstawie ust. 1b stosuje się przepisy art. 9b ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym. <2b. Do obejmowania akcji przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, na podstawie ust. 1c stosuje się przepisy art. 9b ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym.> 3. Na rachunku Funduszu, o którym mowa w art. 56 ust. 1, gromadzi się: [1) całość przychodów z tytułu zbycia akcji nabytych, na podstawie ust. 1 oraz 5, ze środków Funduszu, o którym mowa w art. 56 ust. 1;] <1) całość przychodów z tytułu zbycia akcji nabytych lub objętych, na podstawie ust. 1–1c oraz 5, ze środków Funduszu, o którym mowa w art. 56 ust. 1;> [2) dochody uzyskane z tytułu posiadania akcji nabytych, na podstawie ust. 1 oraz 5, ze środków Funduszu, o którym mowa w art. 56 ust. 1.]
 
-3. Na rachunku Funduszu, o którym mowa w art. 56 ust. 1, gromadzi się:
-
-- **1)** całość przychodów z tytułu zbycia akcji nabytych, na podstawie ust. 1 oraz 5, ze środków Funduszu, o którym mowa w art. 56 ust. 1;
-- **2)** dochody uzyskane z tytułu posiadania akcji nabytych, na podstawie ust. 1 oraz 5, ze środków Funduszu, o którym mowa w art. 56 ust. 1.
+- **2)** dochody uzyskane z tytułu posiadania akcji nabytych lub objętych, na podstawie ust. 1–1c oraz 5, ze środków Funduszu, o którym mowa w art. 56 ust. 1.
 
 4. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, szczegółowy sposób postępowania w zakresie nabywania lub obejmowania przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, akcji, na podstawie ust. 1, mając na względzie potrzebę zapewnienia prawidłowej gospodarki finansowej Funduszu, o którym mowa w art. 56 ust. 1, oraz ochronę interesów Skarbu Państwa.
 
-4a. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, szczegółowy sposób postępowania w zakresie obejmowania przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, akcji na podstawie ust. 1b, mając na względzie potrzebę zapewnienia prawidłowej gospodarki finansowej Funduszu, o którym mowa w art. 56 ust. 1, oraz ochronę interesów Skarbu Państwa.
+4a. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, szczegółowy sposób postępowania w zakresie obejmowania przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, akcji na podstawie ust. 1b, mając na względzie potrzebę zapewnienia prawidłowej gospodarki finansowej Funduszu, o którym mowa w art. 56 ust. 1, oraz ochronę interesów Skarbu Państwa. <4b. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, szczegółowy sposób postępowania w zakresie obejmowania przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, akcji na podstawie ust. 1c, mając na względzie potrzebę zapewnienia prawidłowej gospodarki finansowej Funduszu, o którym mowa w art. 56 ust. 1, oraz ochronę interesów Skarbu Państwa.>
 
 5. Niezależnie od przepisów zawartych w ust. 1, w 2020 r. środki Funduszu, o którym mowa w art. 56 ust. 1, mogą zostać przeznaczone na objęcie przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, akcji w spółce Agencja Rozwoju Przemysłu S.A.
 
@@ -553,7 +545,7 @@ o komercjalizacji i niektórych uprawnieniach pracowników
 
 10. Zmiany planu finansowego Funduszu, o którym mowa w art. 56 ust. 1, mogą być dokonywane w roku 2020 mimo niespełnienia wymogów określonych w art. 29 ust. 10–12 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych.
 
-11. W latach 2021–2024 w planie finansowym Funduszu, o którym mowa w art. 56 ust. 1, mogą być dokonywane zmiany mimo niespełnienia wymogów określonych w art. 29 ust. 12 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych.
+11. W latach 2021–2024 w planie finansowym Funduszu, o którym mowa w art. 56 ust. 1, mogą być dokonywane zmiany mimo niespełnienia wymogów określonych w art. 29 ust. 12 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych. <12. Koszty związane z operacjami na skarbowych papierach wartościowych posiadanych przez Fundusz, o którym mowa w art. 56 ust. 1, w tym z prowadzeniem rachunku papierów wartościowych, są pokrywane ze środków tego Funduszu.>
 
 **Art. 70.** (pominięty)
 

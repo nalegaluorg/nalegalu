@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi*
 
-Łącznie: **158** orzeczeń
-(pominięto 350 orzeczeń sądów rejonowych)
+Łącznie: **162** orzeczeń
+(pominięto 369 orzeczeń sądów rejonowych)
 
 ## art. 1 (4)
 
@@ -41,7 +41,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2005 r. o obrocie instrumentami
 - 2017-12-12 | SO | [I C 316/15](https://www.saos.org.pl/judgments/321846) | Wyrok
 - 2018-11-28 | SO | [III Ca 1131/18](https://www.saos.org.pl/judgments/366778) | Uzasadnienie
 
-## art. 3 (18)
+## art. 3 (19)
 
 - 2023-02-24 | SO | [I ACa 860/21](https://www.saos.org.pl/judgments/488043) | Wyrok
 - 2022-02-14 | SO | [I ACa 410/21](https://www.saos.org.pl/judgments/475824) | Wyrok
@@ -57,6 +57,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2005 r. o obrocie instrumentami
 - 2018-03-26 | SO | [I ACa 1230/17](https://www.saos.org.pl/judgments/338543) | Wyrok
 - 2017-06-06 | SO | [I ACa 276/16](https://www.saos.org.pl/judgments/291769) | Wyrok
 - 2013-06-28 | SO | [I ACa 836/12](https://www.saos.org.pl/judgments/17567) | Wyrok
+- 2025-07-28 | SO | [II Ca 1249/24](https://www.saos.org.pl/judgments/555406) | Wyrok
 - 2022-09-12 | SO | [I C 731/20](https://www.saos.org.pl/judgments/486203) | Wyrok
 - 2020-06-09 | SO | [II Ca 1276/19](https://www.saos.org.pl/judgments/420310) | Wyrok
 - 2015-12-02 | SO | [XII C 2154/15](https://www.saos.org.pl/judgments/189208) | Wyrok
@@ -177,7 +178,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2005 r. o obrocie instrumentami
 
 - 2007-07-06 | SN | [III CZP 71/07](https://www.saos.org.pl/judgments/86265) | Uchwała ★
 
-## art. 69 (18)
+## art. 69 (19)
 
 - 2023-02-24 | SO | [I ACa 860/21](https://www.saos.org.pl/judgments/488043) | Wyrok
 - 2022-11-16 | SO | [II AKa 351/21](https://www.saos.org.pl/judgments/478878) | Wyrok
@@ -190,6 +191,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2005 r. o obrocie instrumentami
 - 2017-06-06 | SO | [I ACa 276/16](https://www.saos.org.pl/judgments/291769) | Wyrok
 - 2017-02-21 | SO | [I ACa 1303/16](https://www.saos.org.pl/judgments/300636) | Wyrok
 - 2013-02-14 | SO | [VI ACa 1099/12](https://www.saos.org.pl/judgments/8907) | Wyrok
+- 2025-07-28 | SO | [II Ca 1249/24](https://www.saos.org.pl/judgments/555406) | Wyrok
 - 2023-04-12 | SO | [I C 246/22](https://www.saos.org.pl/judgments/497046) | Wyrok
 - 2022-09-12 | SO | [I C 731/20](https://www.saos.org.pl/judgments/486203) | Wyrok
 - 2020-07-20 | SO | [I C 784/19](https://www.saos.org.pl/judgments/427871) | Wyrok
@@ -198,7 +200,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2005 r. o obrocie instrumentami
 - 2019-01-29 | SO | [II Ca 1809/17](https://www.saos.org.pl/judgments/377936) | Wyrok
 - 2023-07-14 | SO | [III Ca 1374/22](https://www.saos.org.pl/judgments/505617) | Uzasadnienie
 
-## art. 70 (17)
+## art. 70 (19)
 
 - 2023-02-24 | SO | [I ACa 860/21](https://www.saos.org.pl/judgments/488043) | Wyrok
 - 2021-04-28 | SO | [I ACa 7/21](https://www.saos.org.pl/judgments/457341) | Wyrok
@@ -214,6 +216,8 @@ Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2005 r. o obrocie instrumentami
 - 2013-02-14 | SO | [VI ACa 1099/12](https://www.saos.org.pl/judgments/8907) | Wyrok
 - 2012-12-05 | SO | [I ACa 582/12](https://www.saos.org.pl/judgments/7370) | Wyrok
 - 2012-10-24 | SO | [I ACa 289/12](https://www.saos.org.pl/judgments/3818) | Wyrok
+- 2026-01-19 | SO | [XV Ca 941/24](https://www.saos.org.pl/judgments/557281) | Wyrok
+- 2025-06-27 | SO | [XV Ca 2046/24](https://www.saos.org.pl/judgments/557279) | Wyrok
 - 2022-09-12 | SO | [I C 731/20](https://www.saos.org.pl/judgments/486203) | Wyrok
 - 2017-12-12 | SO | [I C 316/15](https://www.saos.org.pl/judgments/321846) | Wyrok
 - 2024-03-05 | SO | [III Ca 1262/22](https://www.saos.org.pl/judgments/531850) | Uzasadnienie
@@ -238,12 +242,13 @@ Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2005 r. o obrocie instrumentami
 - 2017-09-06 | SO | [VI ACa 686/16](https://www.saos.org.pl/judgments/327762) | Wyrok
 - 2013-02-14 | SO | [VI ACa 1099/12](https://www.saos.org.pl/judgments/8907) | Wyrok
 
-## art. 73 (4)
+## art. 73 (5)
 
 - 2023-02-24 | SO | [I ACa 860/21](https://www.saos.org.pl/judgments/488043) | Wyrok
 - 2019-06-14 | SO | [V ACa 396/18](https://www.saos.org.pl/judgments/397836) | Wyrok
 - 2016-10-20 | SO | [VI ACa 1234/15](https://www.saos.org.pl/judgments/292225) | Wyrok
 - 2013-02-14 | SO | [VI ACa 1099/12](https://www.saos.org.pl/judgments/8907) | Wyrok
+- 2025-07-28 | SO | [II Ca 1249/24](https://www.saos.org.pl/judgments/555406) | Wyrok
 
 ## art. 74 (8)
 
@@ -264,7 +269,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2005 r. o obrocie instrumentami
 - 2019-02-05 | SO | [II Ca 2520/18](https://www.saos.org.pl/judgments/377991) | Wyrok
 - 2019-01-29 | SO | [II Ca 1809/17](https://www.saos.org.pl/judgments/377936) | Wyrok
 
-## art. 76 (17)
+## art. 76 (18)
 
 - 2009-05-12 | TK | [P 66/07](https://www.saos.org.pl/judgments/109050) | Wyrok ★
 - 2023-02-24 | SO | [I ACa 860/21](https://www.saos.org.pl/judgments/488043) | Wyrok
@@ -280,6 +285,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2005 r. o obrocie instrumentami
 - 2017-01-04 | SO | [I ACa 623/16](https://www.saos.org.pl/judgments/271019) | Wyrok
 - 2014-01-17 | SO | [I ACa 1429/13](https://www.saos.org.pl/judgments/68162) | Wyrok
 - 2013-02-14 | SO | [VI ACa 1099/12](https://www.saos.org.pl/judgments/8907) | Wyrok
+- 2025-07-28 | SO | [II Ca 1249/24](https://www.saos.org.pl/judgments/555406) | Wyrok
 - 2022-09-12 | SO | [I C 731/20](https://www.saos.org.pl/judgments/486203) | Wyrok
 - 2020-07-20 | SO | [I C 784/19](https://www.saos.org.pl/judgments/427871) | Wyrok
 - 2024-03-05 | SO | [III Ca 1262/22](https://www.saos.org.pl/judgments/531850) | Uzasadnienie
@@ -315,7 +321,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2005 r. o obrocie instrumentami
 - 2019-12-13 | SO | [V ACa 184/19](https://www.saos.org.pl/judgments/400257) | Wyrok
 - 2013-02-14 | SO | [VI ACa 1099/12](https://www.saos.org.pl/judgments/8907) | Wyrok
 
-## art. 83 (8)
+## art. 83 (9)
 
 - 2022-02-14 | SO | [I ACa 410/21](https://www.saos.org.pl/judgments/475824) | Wyrok
 - 2021-02-18 | SO | [VI ACa 223/19](https://www.saos.org.pl/judgments/447504) | Wyrok
@@ -324,6 +330,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2005 r. o obrocie instrumentami
 - 2019-06-14 | SO | [V ACa 396/18](https://www.saos.org.pl/judgments/397836) | Wyrok
 - 2019-05-06 | SO | [I ACa 1211/17](https://www.saos.org.pl/judgments/384796) | Wyrok
 - 2013-02-14 | SO | [VI ACa 1099/12](https://www.saos.org.pl/judgments/8907) | Wyrok
+- 2025-07-28 | SO | [II Ca 1249/24](https://www.saos.org.pl/judgments/555406) | Wyrok
 - 2022-09-12 | SO | [I C 731/20](https://www.saos.org.pl/judgments/486203) | Wyrok
 
 ## art. 84 (1)
@@ -366,8 +373,9 @@ Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2005 r. o obrocie instrumentami
 
 - 2013-02-14 | SO | [VI ACa 1099/12](https://www.saos.org.pl/judgments/8907) | Wyrok
 
-## art. 94 (8)
+## art. 94 (9)
 
+- 2026-04-17 | SO | [I ACa 532/23](https://www.saos.org.pl/judgments/555523) | Wyrok
 - 2024-06-14 | SO | [I ACa 1839/22](https://www.saos.org.pl/judgments/528890) | Wyrok
 - 2021-02-10 | SO | [I ACa 325/20](https://www.saos.org.pl/judgments/438035) | Wyrok
 - 2019-05-06 | SO | [I ACa 1211/17](https://www.saos.org.pl/judgments/384796) | Wyrok
@@ -546,12 +554,13 @@ Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2005 r. o obrocie instrumentami
 
 - 2013-12-04 | SO | [VI ACa 290/13](https://www.saos.org.pl/judgments/35846) | Wyrok
 
-## art. 156 (6)
+## art. 156 (7)
 
 - 2019-05-06 | SO | [I ACa 1211/17](https://www.saos.org.pl/judgments/384796) | Wyrok
 - 2018-09-19 | SO | [I ACa 1770/17](https://www.saos.org.pl/judgments/376371) | Wyrok
 - 2017-06-06 | SO | [I ACa 276/16](https://www.saos.org.pl/judgments/291769) | Wyrok
 - 2015-02-20 | SO | [I ACa 850/14](https://www.saos.org.pl/judgments/149043) | Wyrok
+- 2025-07-28 | SO | [II Ca 1249/24](https://www.saos.org.pl/judgments/555406) | Wyrok
 - 2017-03-24 | SO | [I C 78/15](https://www.saos.org.pl/judgments/280151) | Wyrok
 - 2015-04-27 | SO | [III Ca 1854/14](https://www.saos.org.pl/judgments/173221) | Uzasadnienie
 

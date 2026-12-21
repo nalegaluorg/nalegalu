@@ -22,9 +22,9 @@ source: pdf
 | Typ aktu | Ustawa |
 | Status | obowiązujący |
 | W mocy | tak |
-| Data ogłoszenia | 2025-02-24 |
+| Data ogłoszenia | 2025-01-24 |
 | Data wydania | 2025-03-12 |
-| Ostatnia zmiana | 2025-03-18 |
+| Ostatnia zmiana | 2026-10-06 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000304) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/304/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 28 stycznia 2016 r. – Prawo o prokuraturze (Dz. U. z 2024 r. poz. 390) wprowadza się następujące zmiany:

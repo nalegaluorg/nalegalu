@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 10 maja 1990 r. Przepisy wprowadzające ustawę o samorządzie terytorialnym i ustawę o pracownikach samorządowych.*
 
-Łącznie: **334** orzeczeń
-(pominięto 134 orzeczeń sądów rejonowych)
+Łącznie: **335** orzeczeń
+(pominięto 135 orzeczeń sądów rejonowych)
 
 ## art. 1 (5)
 
@@ -581,7 +581,7 @@ Orzeczenia powołujące: *Ustawa z dnia 10 maja 1990 r. Przepisy wprowadzające 
 
 - 2013-10-09 | SN | [V CSK 450/12](https://www.saos.org.pl/judgments/103117) | Wyrok ★
 
-## (ogólnie) (31)
+## (ogólnie) (32)
 
 - 2023-09-20 | SO | [I ACa 447/22](https://www.saos.org.pl/judgments/494193) | Wyrok
 - 2020-10-20 | SO | [V ACa 253/19](https://www.saos.org.pl/judgments/425712) | Wyrok
@@ -600,6 +600,7 @@ Orzeczenia powołujące: *Ustawa z dnia 10 maja 1990 r. Przepisy wprowadzające 
 - 2015-12-18 | SO | [I C 607/15](https://www.saos.org.pl/judgments/256112) | Wyrok
 - 2015-12-18 | SO | [I C 606/15](https://www.saos.org.pl/judgments/252444) | Wyrok
 - 2015-12-18 | SO | [I C 605/15](https://www.saos.org.pl/judgments/252443) | Wyrok
+- 2025-07-24 | SO | [II Ca 2285/23](https://www.saos.org.pl/judgments/549479) | Postanowienie
 - 2024-09-26 | SO | [I Ns 111/22](https://www.saos.org.pl/judgments/516222) | Postanowienie
 - 2020-02-25 | SO | [I Ns 229/19](https://www.saos.org.pl/judgments/422430) | Postanowienie
 - 2017-12-06 | SO | [II Ca 1650/17](https://www.saos.org.pl/judgments/373315) | Postanowienie

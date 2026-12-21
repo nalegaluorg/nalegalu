@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 21 czerwca 2001 r. o dodatkach mieszkaniowych.*
 
 Łącznie: **39** orzeczeń
-(pominięto 25 orzeczeń sądów rejonowych)
+(pominięto 26 orzeczeń sądów rejonowych)
 
 ## art. 1 (2)
 

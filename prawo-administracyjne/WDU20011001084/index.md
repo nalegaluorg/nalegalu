@@ -177,8 +177,7 @@ source: pdf
 
 2. Policja może pobierać, przetwarzać i wykorzystywać w celach wykrywczych i identyfikacyjnych informacje, w tym dane osobowe o osobach podejrzanych o popełnienie przestępstw ściganych z oskarżenia publicznego, nieletnich dopuszczających się czynów zabronionych przez ustawę jako przestępstwa ścigane z oskarżenia publicznego, osobach o nieustalonej tożsamości lub usiłujących ukryć swą tożsamość oraz o osobach poszukiwanych, także bez ich wiedzy i zgody, a w szczególności:
 
-- **1)** dane osobowe, o których mowa w art. 27 ust. 1 ustawy z dnia 29 sierpnia 1997 r. o ochronie danych osobowych (Dz.U. Nr 133, poz. 883, z 2000 r. Nr 12, poz. 136, Nr 50, poz. 580, Nr 116, poz. 1216 oraz z 2001 r. Nr 42, poz. 474 i Nr 49, poz.
-- **509)** , z tym że dane dotyczące kodu genetycznego, wyłącznie o niekodujących regionach genomu,
+- **1)** dane osobowe, o których mowa w art. 27 ust. 1 ustawy z dnia 29 sierpnia 1997 r. o ochronie danych osobowych (Dz.U. Nr 133, poz. 883, z 2000 r. Nr 12, poz. 136, Nr 50, poz. 580, Nr 116, poz. 1216 oraz z 2001 r. Nr 42, poz. 474 i Nr 49, poz. 509), z tym że dane dotyczące kodu genetycznego, wyłącznie o niekodujących regionach genomu,
 - **2)** odciski linii papilarnych,
 - **3)** zdjęcia i opisy wizerunku,
 - **4)** cechy i znaki szczególne, pseudonimy,

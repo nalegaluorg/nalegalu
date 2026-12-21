@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 7 października 1999 r. o języku polskim.*
 
-Łącznie: **24** orzeczeń
-(pominięto 19 orzeczeń sądów rejonowych)
+Łącznie: **25** orzeczeń
+(pominięto 20 orzeczeń sądów rejonowych)
 
 ## art. 4 (7)
 
@@ -15,7 +15,7 @@ Orzeczenia powołujące: *Ustawa z dnia 7 października 1999 r. o języku polski
 - 2009-03-02 | KIO | [KIO/UZP 190/09](https://www.saos.org.pl/judgments/113792) | Wyrok
 - 2009-01-20 | KIO | [KIO/UZP 1534/08](https://www.saos.org.pl/judgments/113626) | Wyrok
 
-## art. 5 (8)
+## art. 5 (9)
 
 - 2005-09-13 | TK | [K 38/04](https://www.saos.org.pl/judgments/107193) | Wyrok ★
 - 2010-11-19 | SN | [III CZP 82/10](https://www.saos.org.pl/judgments/93454) | Uchwała ★
@@ -25,6 +25,7 @@ Orzeczenia powołujące: *Ustawa z dnia 7 października 1999 r. o języku polski
 - 2014-01-29 | SO | [VI ACa 791/13](https://www.saos.org.pl/judgments/52997) | Wyrok
 - 2009-03-02 | KIO | [KIO/UZP 190/09](https://www.saos.org.pl/judgments/113792) | Wyrok
 - 2009-01-20 | KIO | [KIO/UZP 1534/08](https://www.saos.org.pl/judgments/113626) | Wyrok
+- 2025-08-11 | SO | [V C 1004/22](https://www.saos.org.pl/judgments/551660) | Wyrok
 
 ## art. 7 (5)
 

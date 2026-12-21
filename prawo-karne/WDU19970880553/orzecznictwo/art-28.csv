@@ -111,6 +111,10 @@ saos_id|date|court|case_number|type|score|saos_url
 135817|2006-11-29|SO|II AKa 96/06|Wyrok|56|https://www.saos.org.pl/judgments/135817
 137035|2004-01-29|SO|II AKa 517/03|Wyrok|56|https://www.saos.org.pl/judgments/137035
 525504|2023-10-10|SO|II AKz 1077/23|Postanowienie|47|https://www.saos.org.pl/judgments/525504
+552405|2026-05-18|SO|II AKa 168/23|Uzasadnienie|42|https://www.saos.org.pl/judgments/552405
+551246|2026-05-04|SO|II AKa 204/24|Uzasadnienie|42|https://www.saos.org.pl/judgments/551246
+551252|2026-03-11|SO|II AKa 329/25|Uzasadnienie|42|https://www.saos.org.pl/judgments/551252
+551248|2026-02-27|SO|II AKa 243/24|Uzasadnienie|42|https://www.saos.org.pl/judgments/551248
 536947|2025-09-25|SO|II AKo 84/25|Uzasadnienie|42|https://www.saos.org.pl/judgments/536947
 527330|2025-05-26|SO|II AKa 9/24|Uzasadnienie|42|https://www.saos.org.pl/judgments/527330
 520290|2024-12-16|SO|II AKa 167/23|Uzasadnienie|42|https://www.saos.org.pl/judgments/520290
@@ -171,7 +175,12 @@ saos_id|date|court|case_number|type|score|saos_url
 28823|2013-11-07|SO|VI Ka 402/13|Wyrok|40|https://www.saos.org.pl/judgments/28823
 5868|2013-01-31|SO|II K 61/12|Wyrok|40|https://www.saos.org.pl/judgments/5868
 538214|2025-06-30|SO|VI Kp 145/25|Postanowienie|31|https://www.saos.org.pl/judgments/538214
+556968|2026-09-21|SO|II K 561/26|Uzasadnienie|27|https://www.saos.org.pl/judgments/556968
+549660|2026-07-07|SO|VI Ka 876/26|Uzasadnienie|27|https://www.saos.org.pl/judgments/549660
 525188|2025-04-03|SO|VI Ka 55/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/525188
+553624|2024-11-26|SO|IV Ka 954/23|Uzasadnienie|27|https://www.saos.org.pl/judgments/553624
+554376|2024-05-22|SO|II K 638/23|Uzasadnienie|27|https://www.saos.org.pl/judgments/554376
+555951|2024-04-22|SO|VI K 247/23|Uzasadnienie|27|https://www.saos.org.pl/judgments/555951
 492489|2023-06-06|SO|IV Ka 330/23|Uzasadnienie|27|https://www.saos.org.pl/judgments/492489
 466257|2022-03-04|SO|VI Ka 96/21|Uzasadnienie|27|https://www.saos.org.pl/judgments/466257
 433755|2020-07-29|SO|IV Ka 1132/18|Uzasadnienie|27|https://www.saos.org.pl/judgments/433755

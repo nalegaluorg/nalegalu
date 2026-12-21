@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 16 kwietnia 2004 r. o czasie pracy kierowców*
 
-Łącznie: **232** orzeczeń
+Łącznie: **233** orzeczeń
 (pominięto 355 orzeczeń sądów rejonowych)
 
 ## art. 1 (4)
@@ -118,7 +118,7 @@ Orzeczenia powołujące: *Ustawa z dnia 16 kwietnia 2004 r. o czasie pracy kiero
 - 2011-07-05 | TK | [Ts 120/11](https://www.saos.org.pl/judgments/110545) | Postanowienie ★
 - 2009-01-13 | TK | [Ts 109/07](https://www.saos.org.pl/judgments/109247) | Postanowienie ★
 
-## art. 6 (25)
+## art. 6 (26)
 
 - 2011-10-05 | SN | [II PK 268/10](https://www.saos.org.pl/judgments/95903) | Wyrok ★
 - 2011-04-01 | SN | [II PK 31/11](https://www.saos.org.pl/judgments/94576) | Postanowienie
@@ -138,6 +138,7 @@ Orzeczenia powołujące: *Ustawa z dnia 16 kwietnia 2004 r. o czasie pracy kiero
 - 2017-09-28 | SO | [V Pa 65/17](https://www.saos.org.pl/judgments/310681) | Wyrok
 - 2017-07-03 | SO | [VII Pa 70/17](https://www.saos.org.pl/judgments/329385) | Wyrok
 - 2016-06-30 | SO | [V Pa 47/16](https://www.saos.org.pl/judgments/236306) | Wyrok
+- 2026-01-08 | SO | [II K 240/25](https://www.saos.org.pl/judgments/549218) | Uzasadnienie
 - 2024-10-07 | SO | [VIII U 1011/24](https://www.saos.org.pl/judgments/517903) | Uzasadnienie
 - 2022-09-20 | SO | [VIII U 989/22](https://www.saos.org.pl/judgments/476358) | Uzasadnienie
 - 2020-01-31 | SO | [VIII Pa 128/19](https://www.saos.org.pl/judgments/403145) | Uzasadnienie

@@ -30,6 +30,9 @@ saos_id|date|court|case_number|type|score|saos_url
 399512|2018-01-16|SO|II AKa 201/17|Uzasadnienie|42|https://www.saos.org.pl/judgments/399512
 500632|2017-03-17|SO|II AKa 20/17|Uzasadnienie|42|https://www.saos.org.pl/judgments/500632
 202791|2015-10-12|SO|II AKa 168/14|Uzasadnienie|42|https://www.saos.org.pl/judgments/202791
+555564|2026-10-26|SO|VI Ka 226/26|Wyrok|40|https://www.saos.org.pl/judgments/555564
+555565|2026-10-20|SO|VI Ka 230/26|Wyrok|40|https://www.saos.org.pl/judgments/555565
+553751|2026-10-02|SO|VI Ka 153/26|Wyrok|40|https://www.saos.org.pl/judgments/553751
 547750|2026-06-10|SO|VI Ka 335/26|Wyrok|40|https://www.saos.org.pl/judgments/547750
 543983|2026-03-26|SO|VI Ka 1405/25|Wyrok|40|https://www.saos.org.pl/judgments/543983
 541360|2026-02-10|SO|VI Ka 1427/25|Wyrok|40|https://www.saos.org.pl/judgments/541360
@@ -261,6 +264,7 @@ saos_id|date|court|case_number|type|score|saos_url
 545382|2026-03-10|SO|II K 459/22|Uzasadnienie|27|https://www.saos.org.pl/judgments/545382
 539749|2025-12-09|SO|VI Ka 457/24|Uzasadnienie|27|https://www.saos.org.pl/judgments/539749
 526326|2025-05-05|SO|VI Ka 121/24|Uzasadnienie|27|https://www.saos.org.pl/judgments/526326
+553624|2024-11-26|SO|IV Ka 954/23|Uzasadnienie|27|https://www.saos.org.pl/judgments/553624
 511245|2024-08-01|SO|VI Ka 676/23|Uzasadnienie|27|https://www.saos.org.pl/judgments/511245
 510945|2024-06-26|SO|VI Ka 1023/23|Uzasadnienie|27|https://www.saos.org.pl/judgments/510945
 511273|2024-01-17|SO|VI Ka 762/23|Uzasadnienie|27|https://www.saos.org.pl/judgments/511273

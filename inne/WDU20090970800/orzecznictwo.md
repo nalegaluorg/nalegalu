@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 22 maja 2009 r. o nauczycielskich świadczeniach kompensacyjnych*
 
-Łącznie: **105** orzeczeń
-(pominięto 49 orzeczeń sądów rejonowych)
+Łącznie: **106** orzeczeń
+(pominięto 50 orzeczeń sądów rejonowych)
 
 ## art. 1 (2)
 
@@ -190,7 +190,7 @@ Orzeczenia powołujące: *Ustawa z dnia 22 maja 2009 r. o nauczycielskich świad
 
 - 2014-07-16 | SO | [III AUa 172/14](https://www.saos.org.pl/judgments/55646) | Wyrok
 
-## art. 9 (9)
+## art. 9 (10)
 
 - 2025-03-21 | SO | [III AUa 251/24](https://www.saos.org.pl/judgments/532065) | Wyrok
 - 2023-02-15 | SO | [III AUa 704/21](https://www.saos.org.pl/judgments/486364) | Wyrok
@@ -199,6 +199,7 @@ Orzeczenia powołujące: *Ustawa z dnia 22 maja 2009 r. o nauczycielskich świad
 - 2018-07-11 | SO | [III AUa 481/18](https://www.saos.org.pl/judgments/408309) | Wyrok
 - 2017-07-12 | SO | [III AUa 1424/16](https://www.saos.org.pl/judgments/294143) | Wyrok
 - 2019-03-06 | SO | [V U 705/18](https://www.saos.org.pl/judgments/382606) | Wyrok
+- 2026-04-27 | SO | [VIII U 2709/25](https://www.saos.org.pl/judgments/550739) | Uzasadnienie
 - 2020-12-09 | SO | [VIII U 4783/19](https://www.saos.org.pl/judgments/427348) | Zarządzenie
 - 2020-03-18 | SO | [VIII U 436/19](https://www.saos.org.pl/judgments/410953) | Uzasadnienie
 
@@ -206,12 +207,13 @@ Orzeczenia powołujące: *Ustawa z dnia 22 maja 2009 r. o nauczycielskich świad
 
 - 2016-10-27 | SO | [VII U 952/16](https://www.saos.org.pl/judgments/259547) | Wyrok
 
-## art. 16 (5)
+## art. 16 (6)
 
 - 2021-06-10 | SO | [III AUa 94/21](https://www.saos.org.pl/judgments/442137) | Wyrok
 - 2015-07-09 | SO | [III AUa 226/15](https://www.saos.org.pl/judgments/174313) | Wyrok
 - 2014-07-08 | SO | [III AUa 308/14](https://www.saos.org.pl/judgments/54996) | Wyrok
 - 2013-09-05 | SO | [III AUa 200/13](https://www.saos.org.pl/judgments/31063) | Wyrok
+- 2026-04-27 | SO | [VIII U 2709/25](https://www.saos.org.pl/judgments/550739) | Uzasadnienie
 - 2017-05-22 | SO | [VIII U 1351/16](https://www.saos.org.pl/judgments/286997) | Zarządzenie
 
 ## art. 16 § 1 (1)
@@ -256,6 +258,34 @@ Orzeczenia powołujące: *Ustawa z dnia 22 maja 2009 r. o nauczycielskich świad
 - 2014-11-27 | SO | [III AUa 245/14](https://www.saos.org.pl/judgments/75388) | Wyrok
 - 2013-08-13 | SO | [III AUa 152/13](https://www.saos.org.pl/judgments/18166) | Wyrok
 - 2013-09-20 | SO | [IV U 1626/13](https://www.saos.org.pl/judgments/28883) | Wyrok
+
+## art. 129 (1)
+
+- 2026-04-27 | SO | [VIII U 2709/25](https://www.saos.org.pl/judgments/550739) | Uzasadnienie
+
+## art. 130 (1)
+
+- 2026-04-27 | SO | [VIII U 2709/25](https://www.saos.org.pl/judgments/550739) | Uzasadnienie
+
+## art. 132 (1)
+
+- 2026-04-27 | SO | [VIII U 2709/25](https://www.saos.org.pl/judgments/550739) | Uzasadnienie
+
+## art. 133 (1)
+
+- 2026-04-27 | SO | [VIII U 2709/25](https://www.saos.org.pl/judgments/550739) | Uzasadnienie
+
+## art. 134 (1)
+
+- 2026-04-27 | SO | [VIII U 2709/25](https://www.saos.org.pl/judgments/550739) | Uzasadnienie
+
+## art. 135 (1)
+
+- 2026-04-27 | SO | [VIII U 2709/25](https://www.saos.org.pl/judgments/550739) | Uzasadnienie
+
+## art. 136 (1)
+
+- 2026-04-27 | SO | [VIII U 2709/25](https://www.saos.org.pl/judgments/550739) | Uzasadnienie
 
 ## (ogólnie) (6)
 

@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2024-05-23 |
 | Data wydania | 2024-06-12 |
-| Ostatnia zmiana | 2026-01-27 |
+| Ostatnia zmiana | 2026-09-07 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240000859) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2024/859/text.pdf) |
 
 **Art. 1.** Ustawa określa zasady i tryb przyznawania, ustalania wysokości i wypłacania bonu energetycznego oraz właściwość organów w tych sprawach, a także reguluje czasowe ograniczenia cen energii elektrycznej, gazu ziemnego i ciepła systemowego.
@@ -318,7 +318,7 @@ source: pdf
 
 5. W przypadku gdy informacja o pomocy zawiera błędy, omyłki pisarskie lub rachunkowe lub braki formalne, podmiot udzielający pomocy wzywa przedsiębiorcę do ich usunięcia w wyznaczonym terminie.
 
-6. Informacja o pomocy zawierająca błędy, omyłki pisarskie lub rachunkowe lub braki formalne, złożona w terminie, o którym mowa w art. 37 ust. 6 albo art. 38 ust. 5a, albo w terminie, o którym mowa w art. 38 1 , która została poprawiona lub uzupełniona w terminie wyznaczonym przez podmiot udzielający pomocy, wywołuje skutki od dnia jej złożenia.
+6. Informacja o pomocy zawierająca błędy, omyłki pisarskie lub rachunkowe lub braki formalne, złożona w terminie, o którym mowa w art. 37 ust. 6 albo art. 38 ust. 5a, albo w terminie, o którym mowa w art. 38 , która została poprawiona lub uzupełniona w terminie wyznaczonym przez podmiot udzielający pomocy, wywołuje skutki od dnia jej złożenia.
 
 7. Minister właściwy do spraw energii publikuje w Biuletynie Informacji Publicznej na stronie podmiotowej obsługującego go urzędu wzór informacji o pomocy.
 

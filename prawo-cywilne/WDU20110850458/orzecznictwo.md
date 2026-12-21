@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 18 marca 2011 r. o zmianie ustawy - Kodeks cywilny oraz niektórych innych ustaw*
 
 Łącznie: **31** orzeczeń
-(pominięto 22 orzeczeń sądów rejonowych)
+(pominięto 23 orzeczeń sądów rejonowych)
 
 ## art. 1 (5)
 

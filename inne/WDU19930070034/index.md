@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1992-12-29 |
 | Data wydania | 1993-01-29 |
-| Ostatnia zmiana | 2026-02-06 |
+| Ostatnia zmiana | 2026-12-15 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19930070034) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1993/34/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -185,6 +185,7 @@ source: pdf
 - **8)** inicjowanie postępu naukowo-technicznego i kształcenia kadr w dziedzinie radiofonii i telewizji;
 - **9)** organizowanie i inicjowanie współpracy z zagranicą w dziedzinie radiofonii i telewizji, w tym współpracy z organami regulacyjnymi państw członkowskich Unii Europejskiej, właściwymi w sprawach usług medialnych lub platform udostępniania wideo, Komisją Europejską oraz tworzenie i przystępowanie do porozumień opracowywanych w ramach Europejskiej Grupy Regulatorów ds. Audiowizualnych Usług Medialnych (ERGA);
 - **10)** współpraca z właściwymi organizacjami i instytucjami w zakresie ochrony praw autorskich, praw wykonawców, praw producentów oraz dostawców usług medialnych i dostawców platform udostępniania wideo;
+- **10a)** współpraca z Komisją Rozwoju i Bezpieczeństwa Sztucznej Inteligencji;
 - **11)** (uchylony)
 - **12)** inicjowanie i wspieranie samoregulacji w zakresie dostarczania usług medialnych i platform udostępniania wideo;
 - **13)** upowszechnianie umiejętności świadomego korzystania z mediów (edukacji medialnej) oraz współpraca z innymi organami państwowymi, organizacjami pozarządowymi i innymi instytucjami w zakresie edukacji medialnej;
@@ -255,6 +256,8 @@ source: pdf
 4a. Przewodniczący Krajowej Rady może wezwać spółkę, o której mowa w art. 26 ust. 2 i 3, do przedstawienia materiałów i dokumentów oraz udzielenia wyjaśnień w zakresie niezbędnym do oceny karty powinności w zakresie określonym w art. 21b ust. 7 oraz sprawozdania, o którym mowa w art. 31b ust. 1.
 
 5. Przepisy ust. 2–4 stosuje się odpowiednio do rozprowadzania programów radiowych i telewizyjnych.
+
+**Art. 10a.** Przewodniczący Krajowej Rady jest właściwym organem, o którym mowa w art. 49 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2065 z dnia 19 października 2022 r. w sprawie jednolitego rynku usług cyfrowych oraz zmiany dyrektywy 2000/31/WE (akt o usługach cyfrowych) (Dz. Urz. UE L 277 z 27.10.2022, str. 1, z późn. zm.), w zakresie spraw dotyczących platform udostępniania wideo, z wyłączeniem spraw, o których mowa w rozdziale III w sekcji 4 tego rozporządzenia.
 
 **Art. 11.**
 
@@ -1782,7 +1785,9 @@ source: pdf
 
 7. W przypadku decyzji, o której mowa w ust. 6, przepisu art. 10 ust. 3 nie stosuje się.
 
-8. W zakresie uregulowanym w niniejszym rozdziale przepisów art. 14 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną nie stosuje się.
+7a. Decyzję, o której mowa w ust. 6, Przewodniczący Krajowej Rady przekazuje do wiadomości koordynatorowi do spraw usług cyfrowych, o którym mowa w art. 15b ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną, wraz z informacją o sposobie jej wykonania przez dostawcę platformy udostępniania wideo.
+
+8. W zakresie uregulowanym w niniejszym rozdziale przepisu art. 6 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2065 z dnia 19 października 2022 r. w sprawie jednolitego rynku usług cyfrowych oraz zmiany dyrektywy 2000/31/WE (akt o usługach cyfrowych) nie stosuje się.
 
 **Art. 47u.**
 
@@ -1790,7 +1795,7 @@ source: pdf
 
 2. Mediatorem może być osoba fizyczna posiadająca wykształcenie w dziedzinie prawa oraz wiedzę i doświadczenie w dziedzinie mediów, wpisana na listę mediatorów prowadzoną przez Przewodniczącego Krajowej Rady.
 
-3. Do mediacji przepisy art. 183 1 –183 i art. 183 11 –183 Kodeksu postępowania cywilnego stosuje się odpowiednio.
+3. Do mediacji przepisy art. 183 –183 i art. 183 –183 Kodeksu postępowania cywilnego stosuje się odpowiednio.
 
 **Art. 47v.** Dostawcy platformy udostępniania wideo są obowiązani do przechowywania kopii audycji, wideo stworzonych przez użytkowników, przekazów handlowych i innych przekazów udostępnianych publicznie przez okres nie krótszy niż 28 dni od dnia ich usunięcia z platformy udostępniania wideo lub zakończenia ich udostępniania oraz do przedstawienia ich Przewodniczącemu Krajowej Rady po otrzymaniu żądania, o którym mowa w art. 10 ust. 2.
 

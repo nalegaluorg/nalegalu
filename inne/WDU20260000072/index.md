@@ -22,8 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-01-19 |
 | Data wydania | 2026-01-23 |
-| Wejście w życie | 2026-02-07 |
-| Ostatnia zmiana | 2026-01-26 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000072) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/72/text.pdf) |
 
 1. Podstawa prawna przeprowadzenia kontroli lub sprawdzenia: art. 18 ust. 1 pkt 3 ustawy z dnia 9 kwietnia 2010 r. o Służbie Więziennej (Dz. U. z 2025 r. poz. 1750 i 1823)

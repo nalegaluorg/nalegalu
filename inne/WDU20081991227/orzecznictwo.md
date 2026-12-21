@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko*
 
 Łącznie: **301** orzeczeń
-(pominięto 187 orzeczeń sądów rejonowych)
+(pominięto 190 orzeczeń sądów rejonowych)
 
 ## art. 3 (1)
 

@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 2 kwietnia 2004 r. o zmianie ustawy o ubezpieczeniu społecznym rolników oraz o zmianie niektórych innych ustaw*
 
-Łącznie: **110** orzeczeń
+Łącznie: **112** orzeczeń
 (pominięto 15 orzeczeń sądów rejonowych)
 
 ## art. 1 (35)
@@ -112,12 +112,13 @@ Orzeczenia powołujące: *Ustawa z dnia 2 kwietnia 2004 r. o zmianie ustawy o ub
 - 2006-10-19 | SN | [III UK 91/06](https://www.saos.org.pl/judgments/84665) | Wyrok ★
 - 2014-03-25 | SO | [III AUa 1438/13](https://www.saos.org.pl/judgments/45973) | Wyrok
 
-## art. 8 (4)
+## art. 8 (5)
 
 - 2005-02-22 | TK | [Tw 24/04](https://www.saos.org.pl/judgments/107528) | Postanowienie ★
 - 2004-09-28 | TK | [Tw 24/04](https://www.saos.org.pl/judgments/107102) | Postanowienie ★
 - 2018-01-09 | SO | [III AUa 2526/16](https://www.saos.org.pl/judgments/359050) | Wyrok
 - 2017-10-17 | SO | [III AUa 731/17](https://www.saos.org.pl/judgments/409748) | Wyrok
+- 2026-10-15 | SO | [VIII U 4076/25](https://www.saos.org.pl/judgments/554705) | Uzasadnienie
 
 ## art. 10 (6)
 
@@ -162,8 +163,9 @@ Orzeczenia powołujące: *Ustawa z dnia 2 kwietnia 2004 r. o zmianie ustawy o ub
 
 - 2006-07-18 | SN | [I UK 7/06](https://www.saos.org.pl/judgments/84466) | Wyrok ★
 
-## (ogólnie) (37)
+## (ogólnie) (38)
 
+- 2025-11-26 | SO | [III AUa 498/24](https://www.saos.org.pl/judgments/551507) | Wyrok
 - 2024-12-06 | SO | [III AUa 545/24](https://www.saos.org.pl/judgments/521000) | Wyrok
 - 2024-02-07 | SO | [III AUa 1566/22](https://www.saos.org.pl/judgments/504785) | Wyrok
 - 2022-06-22 | SO | [III AUa 364/21](https://www.saos.org.pl/judgments/478751) | Wyrok

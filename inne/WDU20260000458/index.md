@@ -22,7 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-03-19 |
 | Data wydania | 2026-04-02 |
-| Ostatnia zmiana | 2026-06-01 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000458) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/458/text.pdf) |
 
 w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Rolnictwa i Rozwoju Wsi w sprawie nadania statutu Agencji Restrukturyzacji i Modernizacji Rolnictwa
@@ -30,18 +30,14 @@ w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Rolnictwa i Ro
 1) rozporządzeniem Ministra Rolnictwa i Rozwoju Wsi z dnia 20 sierpnia 2024 r. zmieniającym rozporządzenie w sprawie nadania statutu Agencji Restrukturyzacji i Modernizacji Rolnictwa (Dz. U. poz. 1304);
 2) rozporządzeniem Ministra Rolnictwa i Rozwoju Wsi z dnia 8 grudnia 2025 r. zmieniającym rozporządzenie w sprawie nadania statutu Agencji Restrukturyzacji i Modernizacji Rolnictwa (Dz. U. poz. 1747).
 2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje:
-1) § 2 rozporządzenia Ministra Rolnictwa i Rozwoju Wsi z dnia 20 sierpnia 2024 r. zmieniającego rozporządzenie w sprawie nadania statutu Agencji Restrukturyzacji i Modernizacji Rolnictwa (Dz. U. poz. 1304), który stanowi: „ § 2. Rozporządzenie wchodzi w życie po upływie 7 dni od dnia ogłoszenia.”;
-2) § 2 rozporządzenia Ministra Rolnictwa i Rozwoju Wsi z dnia 8 grudnia 2025 r. zmieniającego rozporządzenie w sprawie nadania statutu Agencji Restrukturyzacji i Modernizacji Rolnictwa (Dz. U. poz. 1747), który stanowi: „ § 2. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2026 r.”. Minister Rolnictwa i Rozwoju Wsi: S. Krajewski
-ROZPORZĄDZENIE MINISTRA ROLNICTWA I ROZWOJU WSI z dnia 15 czerwca 2009 r.
+1) § 2 rozporządzenia Ministra Rolnictwa i Rozwoju Wsi z dnia 20 sierpnia 2024 r. zmieniającego rozporządzenie w sprawie nadania statutu Agencji Restrukturyzacji i Modernizacji Rolnictwa (Dz. U. poz. 1304), który stanowi: „§ 2. Rozporządzenie wchodzi w życie po upływie 7 dni od dnia ogłoszenia.”;
+2) § 2 rozporządzenia Ministra Rolnictwa i Rozwoju Wsi z dnia 8 grudnia 2025 r. zmieniającego rozporządzenie w sprawie nadania statutu Agencji Restrukturyzacji i Modernizacji Rolnictwa (Dz. U. poz. 1747), który stanowi: „§ 2. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2026 r.”.
+Minister Rolnictwa i Rozwoju Wsi: S. Krajewski ROZPORZĄDZENIE MINISTRA ROLNICTWA I ROZWOJU WSI z dnia 15 czerwca 2009 r.
 w sprawie nadania statutu Agencji Restrukturyzacji i Modernizacji Rolnictwa Na podstawie art. 7 ust. 2 ustawy z dnia 9 maja 2008 r. o Agencji Restrukturyzacji i Modernizacji Rolnictwa (Dz. U.
 z 2025 r. poz. 1363 i 1795) zarządza się, co następuje:
-
-**§ 1.** Agencji Restrukturyzacji i Modernizacji Rolnictwa nadaje się statut, stanowiący załącznik do rozporządzenia.
-
-**§ 2.** Rozporządzenie wchodzi w życie z dniem 25 czerwca 2009 r. STATUT AGENCJI RESTRUKTURYZACJI I MODERNIZACJI ROLNICTWA
-
-## Załącznik
-
+§ 1. Agencji Restrukturyzacji i Modernizacji Rolnictwa nadaje się statut, stanowiący załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 25 czerwca 2009 r.
+STATUT AGENCJI RESTRUKTURYZACJI I MODERNIZACJI ROLNICTWA
 § 1. Agencja Restrukturyzacji i Modernizacji Rolnictwa, zwana dalej „Agencją”, działa na podstawie ustawy z dnia 9 maja 2008 r. o Agencji Restrukturyzacji i Modernizacji Rolnictwa (Dz. U. z 2025 r. poz. 1363 i 1795) oraz niniejszego statutu.
 § 2. 1. Prezes Agencji, zwany dalej „Prezesem”, działa przy pomocy:
 1) niewięcej niż pięciu zastępców Prezesa;

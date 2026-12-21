@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-12-04 |
 | Data wydania | 2025-12-30 |
-| Ostatnia zmiana | 2026-06-11 |
+| Ostatnia zmiana | 2026-08-10 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001882) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/1882/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 5 lipca 1996 r. o doradztwie podatkowym (Dz. U. z 2021 r. poz. 2117) wprowadza się następujące zmiany:

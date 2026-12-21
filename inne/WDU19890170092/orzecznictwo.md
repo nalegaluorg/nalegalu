@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 22 marca 1989 r. o rzemiośle.*
 
-Łącznie: **11** orzeczeń
+Łącznie: **12** orzeczeń
 (pominięto 10 orzeczeń sądów rejonowych)
 
 ## art. 7 (2)
@@ -10,8 +10,9 @@ Orzeczenia powołujące: *Ustawa z dnia 22 marca 1989 r. o rzemiośle.*
 - 2015-02-11 | SO | [V ACa 553/14](https://www.saos.org.pl/judgments/131841) | Wyrok
 - 2016-10-19 | SO | [I C 2108/15](https://www.saos.org.pl/judgments/253850) | Wyrok
 
-## art. 8 (1)
+## art. 8 (2)
 
+- 2025-02-04 | SO | [III AUa 984/24](https://www.saos.org.pl/judgments/554606) | Wyrok
 - 2015-02-11 | SO | [V ACa 553/14](https://www.saos.org.pl/judgments/131841) | Wyrok
 
 ## art. 15 (1)

@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2007-02-16 |
 | Data wydania | 2007-03-21 |
-| Ostatnia zmiana | 2025-12-15 |
+| Ostatnia zmiana | 2026-12-15 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20070500331) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2007/331/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne
@@ -475,6 +475,11 @@ source: pdf
 
 2a. Prezes Urzędu jest organem odpowiedzialnym w rozumieniu art. 7 ust. 1 rozporządzenia 2018/302 w zakresie przeciwdziałania praktykom ograniczającym konkurencję oraz praktykom naruszającym zbiorowe interesy konsumentów.
 
+2b. Prezes Urzędu jest właściwym organem, o którym mowa w art. 49 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2065 z dnia 19 października 2022 r. w sprawie jednolitego rynku usług cyfrowych oraz zmiany dyrektywy 2000/31/WE (akt o usługach cyfrowych) (Dz. Urz. UE L 277 z 27.10.2022, str. 1, z późn. zm.), zwanego dalej „rozporządzeniem 2022/2065”, w zakresie:
+
+- **1)** naruszeń przez dostawców platform internetowych obowiązków, o których mowa w rozdziale III w sekcji 4 rozporządzenia 2022/2065;
+- **2)** innych naruszeń przepisów rozporządzenia 2022/2065 skutkujących naruszeniem interesów konsumentów.
+
 3. Prezes Urzędu jest powoływany przez Prezesa Rady Ministrów na pięcioletnią kadencję spośród osób wyłonionych w drodze otwartego i konkurencyjnego naboru. Ta sama osoba nie może być Prezesem Urzędu dłużej niż przez dwie kadencje. Po upływie kadencji Prezes Urzędu pełni swoją funkcję do czasu powołania następcy.
 
 3a. Stanowisko Prezesa Urzędu może zajmować osoba, która:
@@ -571,7 +576,7 @@ source: pdf
 - **6)** wykonywanie zadań i kompetencji organu ochrony konkurencji państwa członkowskiego Unii Europejskiej, określonych w rozporządzeniu nr 1/2003/WE oraz w rozporządzeniu nr 139/2004/WE;
 - **7)** wykonywanie zadań i kompetencji właściwego organu oraz jednolitego urzędu łącznikowego państwa członkowskiego Unii Europejskiej, określonych w rozporządzeniu nr 2017/2394;
 - **7a)** wykonywanie zadań określonych w ustawie z dnia 23 września 2016 r. o pozasądowym rozwiązywaniu sporów konsumenckich (Dz. U. poz. 1823);
-- **7b)** wykonywanie zadań organu odpowiedzialnego w rozumieniu art. 7 ust. 1 rozporządzenia 2018/302 w zakresie przeciwdziałania praktykom ograniczającym konkurencję oraz praktykom naruszającym zbiorowe interesy konsumentów;
+- **7b)** wykonywanie zadań organu odpowiedzialnego w rozumieniu art. 7 ust. 1 rozporządzenia 2018/302 w zakresie przeciwdziałania praktykom ograniczającym konkurencję oraz praktykom naruszającym zbiorowe interesy konsumentów; 7ba) wykonywanie zadań właściwego organu określonych w rozporządzeniu 2022/2065, w zakresie określonym w art. 29 ust. 2b;
 - **7c)** wykonywanie zadań i kompetencji właściwego organu państwa członkowskiego odpowiedzialnego za egzekwowanie reguł i przepisów, o których mowa w art. 1 ust. 6 rozporządzenia nr 2022/1925, określonych w tym rozporządzeniu;
 - **7d)** wykonywanie zadań państwa członkowskiego, o których mowa w: poz. 1320, z późn. zm. ) i w art. 52 ust. 2 pkt 4 ustawy z dnia 21 października 2016 r. o umowie koncesji na roboty budowlane lub usługi (Dz. U. z 2023 r. poz. 140 oraz z 2025 r. poz. 620, 794, 1165 i 1173),
     - **a)** art. 13 ust. 5, art. 14 ust. 5‒7, art. 36 ust. 1 i art. 38 ust. 3 rozporządzenia nr 2022/2560, w szczególności w zakresie subsydiów zagranicznych zakłócających rynek wewnętrzny w kontekście koncentracji i z wyłączeniem zadań, o których mowa w art. 469 pkt 25 ustawy z dnia 11 września 2019 r. ‒ Prawo zamówień publicznych (Dz. U. z 2024 r.

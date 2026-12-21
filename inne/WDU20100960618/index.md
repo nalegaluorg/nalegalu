@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2010-04-30 |
 | Data wydania | 2010-06-04 |
-| Ostatnia zmiana | 2026-06-15 |
+| Ostatnia zmiana | 2026-12-07 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20100960618) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2010/618/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne

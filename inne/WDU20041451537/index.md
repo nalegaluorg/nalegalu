@@ -202,14 +202,12 @@ source: pdf
     - **a)** po ust. 1 dodaje się ust. 1a w brzmieniu: „1a. Plan finansowy Agencji określa:
 
 - **1)** stan środków finansowych na początek roku obrotowego,
-- **2)** przewidywane wpływy środków finansowych w roku obrotowym, z wyodrębnieniem: z 2003 r. Nr 174, poz. 1689 oraz z 2004 r.Nr 123, poz.
+- **2)** przewidywane wpływy środków finansowych w roku obrotowym, z wyodrębnieniem: z 2003 r. Nr 174, poz. 1689 oraz z 2004 r.Nr 123, poz. 1291),
     - **a)** dotacji celowych,
     - **b)** dotacji podmiotowych,
     - **c)** środków pochodzących z funduszy przedakcesyjnych Unii Europejskiej, których obsługę księgową, na podstawie umów, prowadzi Agencja,
     - **d)** kwot pochodzących ze spłat pożyczek udzielonych przez Agencję,
     - **e)** środków, o których mowa w art. 35 ust. 3a ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz.U.
-
-- **1291)** ,
     - **f)** wpływów z tytułu pożyczek i kredytów zaciąganych przez Agencję, z wyjątkiem pożyczek i kredytów określonych w art. 15 ust. 7,
     - **g)** wpływów z innych tytułów,
 

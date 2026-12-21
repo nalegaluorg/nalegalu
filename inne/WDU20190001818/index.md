@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2019-07-19 |
 | Data wydania | 2019-09-24 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-08-03 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20190001818) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2019/1818/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -155,11 +155,17 @@ source: pdf
 - **4)** podmiot wyłoniony na podstawie ustawy z dnia 29 stycznia 2004 r. – Prawo zamówień publicznych (Dz. U. z 2019 r. poz. 1843 oraz z 2020 r. poz. 1086) , lub
 - **5)** podmiot wykonujący działalność leczniczą w rozumieniu ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2025 r. poz. 450, 620, 637 i 1211).
 
+**Art. 7a.**
+
+1. W przypadku, o którym mowa w art. 8 ust. 1 zdanie drugie, program usług społecznych może zostać przyjęty przez zgromadzenie związku metropolitalnego w zakresie mu powierzonym.
+
+2. Do programu usług społecznych przyjmowanego przez zgromadzenie związku metropolitalnego odpowiednio stosuje się art. 4–7.
+
 #### Rozdział 3 Utworzenie, zadania oraz zasady działania centrum
 
 **Art. 8.**
 
-1. W celu zaspokajania potrzeb wspólnoty samorządowej w zakresie określonych usług społecznych oraz koordynacji tych usług gmina może utworzyć jednostkę organizacyjną – centrum.
+1. W celu zaspokajania potrzeb wspólnoty samorządowej w zakresie określonych usług społecznych oraz koordynacji tych usług gmina może utworzyć jednostkę organizacyjną – centrum. Gmina wchodząca w skład związku metropolitalnego może powierzyć utworzenie i prowadzenie centrum związkowi metropolitalnemu.
 
 2. Centrum jest jednostką budżetową.
 
@@ -170,12 +176,14 @@ source: pdf
 1. Centrum może zostać utworzone dla:
 
 - **1)** jednej gminy;
-- **2)** co najmniej dwóch gmin.
+- **2)** co najmniej dwóch gmin;
+- **3)** gminy lub gmin, które powierzyły utworzenie i prowadzenie centrum związkowi metropolitalnemu.
 
 2. W przypadku, o którym mowa w ust. 1:
 
 - **1)** pkt 1 – centrum tworzy się przez przekształcenie funkcjonującego w gminie ośrodka pomocy społecznej w centrum;
-- **2)** pkt 2 – centrum tworzy się przez utworzenie w jednej z gmin nowej jednostki organizacyjnej, odrębnej od funkcjonującego w tej gminie ośrodka pomocy społecznej.
+- **2)** pkt 2 – centrum tworzy się przez utworzenie w jednej z gmin nowej jednostki organizacyjnej, odrębnej od funkcjonującego w tej gminie ośrodka pomocy społecznej;
+- **3)** pkt 3 – centrum tworzy się w trybie, o którym mowa w art. 13 ustawy z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim (Dz. U. z 2025 r. poz. 186 oraz z 2026 r. poz. 912) albo w art. 48 ustawy z dnia 11 czerwca 2026 r. o związku metropolitalnym w województwie pomorskim (Dz. U. poz. 912), albo przez utworzenie nowej jednostki organizacyjnej.
 
 3. W miastach powyżej 100 000 mieszkańców centrum tworzy się:
 
@@ -192,7 +200,8 @@ source: pdf
 
 - **1)** ust. 1 pkt 1 – jest przekazanie do realizacji centrum wszystkich zadań, w tym usług społecznych, realizowanych dotychczas przez ośrodek pomocy społecznej oraz wybranych i nierealizowanych przez ośrodek pomocy społecznej do dnia utworzenia centrum usług społecznych z co najmniej dwóch zakresów, o których mowa w art. 2 ust. 1;
 - **2)** ust. 1 pkt 2 – jest zawarcie porozumienia, na podstawie którego gmina przekazuje do realizacji gminie, która ma utworzyć centrum, wybrane usługi społeczne z co najmniej trzech zakresów, o których mowa w art. 2 ust. 1;
-- **3)** ust. 3 pkt 2 – jest przekazanie przez miasto do realizacji centrum wybranych usług społecznych z co najmniej trzech zakresów, o których mowa w art. 2 ust. 1.
+- **3)** ust. 3 pkt 2 – jest przekazanie przez miasto do realizacji centrum wybranych usług społecznych z co najmniej trzech zakresów, o których mowa w art. 2 ust. 1;
+- **4)** ust. 1 pkt 3 – jest zawarcie porozumienia, na podstawie którego gmina lub gminy wchodzące w skład związku metropolitalnego powierzają temu związkowi prowadzenie wybranych usług społecznych z co najmniej trzech zakresów, o których mowa w art. 2 ust. 1. Art. 11 stosuje się odpowiednio.
 
 **Art. 11.**
 
@@ -239,13 +248,13 @@ source: pdf
 
 2. Współpraca, o której mowa w ust. 1 pkt 5, odbywa się z uwzględnieniem suwerenności stron, partnerstwa, efektywności, uczciwej konkurencji i jawności.
 
-**Art. 15.** Centrum, o którym mowa w art. 9 ust. 1 pkt 2, może realizować usługi społeczne na rzecz gminy innej niż będąca stroną porozumienia, o którym mowa w art. 10 pkt 2, po uprzednim zawarciu przez tę gminę porozumienia z gminą, która utworzyła centrum. Do porozumienia, o którym mowa w zdaniu pierwszym, art. 11 stosuje się odpowiednio.
+**Art. 15.** Centrum, o którym mowa w art. 9 ust. 1 pkt 2 i 3, może realizować usługi społeczne na rzecz gminy innej niż będąca stroną porozumienia, o którym mowa w art. 10 pkt 2 i 3, po uprzednim zawarciu przez tę gminę porozumienia z gminą, która utworzyła centrum, lub ze związkiem metropolitalnym. Do porozumienia, o którym mowa w zdaniu pierwszym, art. 11 stosuje się odpowiednio.
 
-**Art. 16.** Centrum, o którym mowa w art. 9 ust. 1 pkt 2 oraz ust. 3 pkt 2, może realizować wyłącznie usługi społeczne i działania związane z realizacją tych usług oraz działania wspierające.
+**Art. 16.** Centrum, o którym mowa w art. 9 ust. 1 pkt 2 i 3, może realizować wyłącznie usługi społeczne i działania związane z realizacją tych usług oraz działania wspierające.
 
 **Art. 17.** Dyrektor centrum, o którym mowa w art. 9 ust. 2 pkt 1 oraz ust. 3 pkt 1, wykonuje uprawnienia i obowiązki kierownika ośrodka pomocy społecznej określone w ustawie z dnia 12 marca 2004 r. o pomocy społecznej oraz w innych przepisach określających zasady realizowania zadań przekazanych do realizacji centrum.
 
-**Art. 18.** Dyrektor centrum przedstawia corocznie radzie gminy, która utworzyła centrum, sprawozdanie z działalności centrum za poprzedni rok kalendarzowy oraz przedstawia wnioski wynikające z rozeznania potrzeb i potencjału wspólnoty samorządowej w zakresie usług społecznych. W przypadku centrum, o którym mowa w art. 9 ust. 1 pkt 2, dokumenty, o których mowa w zdaniu pierwszym, przedstawia się w odniesieniu do każdej z gmin, która zawarła porozumienie, o którym mowa w art. 10 pkt 2, lub porozumienie, o którym mowa w art. 15.
+**Art. 18.** Dyrektor centrum przedstawia corocznie radzie gminy, która utworzyła centrum, a w przypadku, o którym mowa w art. 8 ust. 1 zdanie 2, zgromadzeniu związku metropolitalnego sprawozdanie z działalności centrum za poprzedni rok kalendarzowy oraz przedstawia wnioski wynikające z rozeznania potrzeb i potencjału wspólnoty samorządowej w zakresie usług społecznych. W przypadku centrum, o którym mowa w art. 9 ust. 1 pkt 2 i 3, dokumenty, o których mowa w zdaniu pierwszym, przedstawia się w odniesieniu do każdej z gmin, która zawarła porozumienie, o którym mowa w art. 10 pkt 2 i 4, lub porozumienie, o którym mowa w art. 15.
 
 **Art. 19.**
 
@@ -267,7 +276,7 @@ source: pdf
 - **1)** opis działań, w tym działań wspierających, służących realizacji planu;
 - **2)** terminy i sposób realizacji poszczególnych działań w ramach planu.
 
-4. W przypadku centrum, o którym mowa w art. 9 ust. 1 pkt 2, plan, o którym mowa w ust. 1, zawiera informacje w zakresie określonym w ust. 3 w odniesieniu do każdej z gmin, która zawarła porozumienie, o którym mowa w art. 10 pkt 2, lub porozumienie, o którym mowa w art. 15.
+4. W przypadku centrum, o którym mowa w art. 9 ust. 1 pkt 2 i 3, plan, o którym mowa w ust. 1, zawiera informacje w zakresie określonym w ust. 3 w odniesieniu do każdej z gmin, która zawarła porozumienie, o którym mowa w art. 10 pkt 2, lub porozumienie, o którym mowa w art. 15.
 
 **Art. 21.**
 
@@ -280,9 +289,9 @@ source: pdf
 - **1)** potrzeb wspólnoty samorządowej w zakresie usług społecznych;
 - **2)** jednostek organizacyjnych gminy, organizacji pozarządowych i podmiotów, o których mowa w art. 3 ust. 3 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie, oraz osób fizycznych i prawnych, wykonujących usługi z zakresu, o którym mowa w art. 2 ust. 1, na obszarze działania centrum wraz ze wskazaniem wykonywanych przez nie usług.
 
-4. W przypadku centrum, o którym mowa w art. 9 ust. 1 pkt 2, diagnoza, o której mowa w ust. 1, zawiera informacje w zakresie określonym w ust. 3 w odniesieniu do każdej z gmin, która zawarła porozumienie, o którym mowa w art. 10 pkt 2, lub porozumienie, o którym mowa w art. 15.
+4. W przypadku centrum, o którym mowa w art. 9 ust. 1 pkt 2 i 3, diagnoza, o której mowa w ust. 1, zawiera informacje w zakresie określonym w ust. 3 w odniesieniu do każdej z gmin, która zawarła porozumienie, o którym mowa w art. 10 pkt 2 i 4, lub porozumienie, o którym mowa w art. 15.
 
-5. Diagnoza, o której mowa w ust. 1, jest przekazywana wójtowi (burmistrzowi, prezydentowi miasta) oraz radzie gminy. Przed przekazaniem diagnozy, centrum przeprowadza konsultacje diagnozy ze wspólnotą samorządową.
+5. Diagnoza, o której mowa w ust. 1, jest przekazywana wójtowi (burmistrzowi, prezydentowi miasta) oraz radzie gminy, a w przypadku, o którym mowa w art. 8 ust. 1 zdanie drugie, przewodniczącemu zarządu związku metropolitalnego oraz zgromadzeniu związku metropolitalnego. Przed przekazaniem diagnozy, centrum przeprowadza konsultacje diagnozy ze wspólnotą samorządową.
 
 **Art. 22.** Centrum jest administratorem danych osobowych przetwarzanych w celu realizacji zadań centrum.
 
@@ -328,7 +337,7 @@ source: pdf
 
 **Art. 25.**
 
-1. Dyrektor centrum jest powoływany i odwoływany przez wójta (burmistrza, prezydenta miasta) gminy, która utworzyła centrum.
+1. Dyrektor centrum jest powoływany i odwoływany przez wójta (burmistrza, prezydenta miasta) gminy, która utworzyła centrum. W przypadku, o którym mowa w art. 8 ust. 1 zdanie drugie, dyrektor centrum jest powoływany i odwoływany przez zarząd związku metropolitalnego.
 
 2. Dyrektorem centrum może być osoba, która:
 
@@ -340,12 +349,12 @@ source: pdf
 
 **Art. 26.**
 
-1. Wójt (burmistrz, prezydent miasta) udziela dyrektorowi centrum upoważnienia do prowadzenia postępowań w indywidualnych sprawach dotyczących usług społecznych określonych w programach usług społecznych, w tym do wydawania decyzji administracyjnych.
+1. Wójt (burmistrz, prezydent miasta), a w przypadku, o którym mowa w art. 8 ust. 1 zdanie drugie, przewodniczący zarządu związku metropolitalnego udziela dyrektorowi centrum upoważnienia do prowadzenia postępowań w indywidualnych sprawach dotyczących usług społecznych określonych w programach usług społecznych, w tym do wydawania decyzji administracyjnych.
 
 2. W przypadku centrum, o którym mowa w art. 9:
 
 - **1)** ust. 2 pkt 1 oraz ust. 3 pkt 1 – wójt (burmistrz, prezydent miasta) udziela dyrektorowi centrum upoważnienia do wydawania decyzji administracyjnych w indywidualnych sprawach z zakresu pomocy społecznej należących do właściwości gminy, o ile dyrektor centrum spełnia wymogi, o których mowa w art. 122 ust. 1 ustawy z dnia 12 marca 2004 r. o pomocy społecznej;
-- **2)** ust. 1 pkt 2 oraz ust. 3 pkt 2 – wójt (burmistrz, prezydent miasta):
+- **2)** ust. 1 pkt 2 i 3 oraz ust. 3 pkt 2 – wójt (burmistrz, prezydent miasta), a w przypadku, o którym mowa w art. 8 ust. 1 zdanie drugie, przewodniczący zarządu związku metropolitalnego:
     - **a)** udziela dyrektorowi centrum upoważnienia do wydawania decyzji administracyjnych w indywidualnych sprawach dotyczących usług społecznych z zakresu pomocy społecznej przekazanych do realizacji centrum, o ile dyrektor centrum spełnia wymogi, o których mowa w art. 122 ust. 1 ustawy z dnia 12 marca 2004 r. o pomocy społecznej,
     - **b)** może udzielić dyrektorowi centrum upoważnienia do wydawania decyzji administracyjnych w indywidualnych sprawach dotyczących innych niż określone w lit. a usług społecznych przekazanych do realizacji centrum, o ile realizacja tych usług wiąże się z wydawaniem decyzji administracyjnych.
 
@@ -354,12 +363,14 @@ source: pdf
 - **1)** ust. 2 pkt 1 oraz ust. 3 pkt 1 – organizatorowi pomocy społecznej;
 - **2)** ust. 1 pkt 2 oraz ust. 3 pkt 2 – pracownikowi centrum, który spełnia wymogi określone w art. 122 ust. 1 ustawy z dnia 12 marca 2004 r. o pomocy społecznej.
 
+3a. W przypadku niespełniania przez dyrektora centrum, o którym mowa w art. 9 ust. 1 pkt 3, wymogów, o których mowa w art. 122 ust. 1 ustawy z dnia 12 marca 2004 r. o pomocy społecznej, przewodniczący zarządu związku metropolitalnego udziela upoważnienia do wydawania decyzji administracyjnych w indywidualnych sprawach dotyczących usług społecznych z zakresu pomocy społecznej pracownikowi centrum, który spełnia wymogi określone w art. 122 ust. 1 tej ustawy.
+
 4. Na wniosek dyrektora centrum upoważnienia, o którym mowa w:
 
-- **1)** ust. 1 – wójt (burmistrz, prezydent miasta) może udzielić dodatkowo innemu pracownikowi centrum;
+- **1)** ust. 1 – wójt (burmistrz, prezydent miasta), a w przypadku, o którym mowa w art. 8 ust. 1 zdanie drugie – przewodniczący zarządu związku metropolitalnego może udzielić dodatkowo innemu pracownikowi centrum;
 - **2)** ust. 2:
     - **a)** pkt 1 – wójt (burmistrz, prezydent miasta) może udzielić dodatkowo innemu pracownikowi centrum zatrudnionemu w zespole do spraw realizacji zadań z zakresu pomocy społecznej,
-    - **b)** pkt 2 – wójt (burmistrz, prezydent miasta) może udzielić dodatkowo innemu pracownikowi centrum.
+    - **b)** pkt 2 – wójt (burmistrz, prezydent miasta), a w przypadku, o którym mowa w art. 8 ust. 1 zdanie drugie – przewodniczący zarządu związku metropolitalnego może udzielić dodatkowo innemu pracownikowi centrum.
 
 **Art. 27.**
 

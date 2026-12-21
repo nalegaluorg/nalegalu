@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 26 września 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o podatku rolnym
 
+*USTAWA z dnia 15 listopada 1984 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2025 poz. 1344 |
@@ -22,18 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-09-26 |
 | Data wydania | 2025-10-06 |
-| Ostatnia zmiana | 2025-10-07 |
+| Ostatnia zmiana | 2026-07-23 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001344) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/1344/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 15 listopada 1984 r. o podatku rolnym (Dz. U. z 2024 r. poz. 1176), z uwzględnieniem zmian wprowadzonych:
-1) ustawą z dnia 18 października 2024 r. o zmianie niektórych ustaw związanych z udzielaniem pomocy de minimis (Dz. U.
-poz. 1635),
-2) ustawą z dnia 19 listopada 2024 r. o zmianie ustawy o podatku rolnym, ustawy o podatkach i opłatach lokalnych oraz ustawy o opłacie skarbowej (Dz. U. poz. 1757) oraz zmian wynikających z przepisów ogłoszonych przed dniem 23 września 2025 r.
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje:
-1) art. 25 i art. 27 ustawy z dnia 18 października 2024 r. o zmianie niektórych ustaw związanych z udzielaniem pomocy de minimis (Dz. U. poz. 1635), które stanowią: „ Art. 25. Do spraw dotyczących udzielania pomocy de minimis wszczętych i niezakończonych przed dniem 1 lipca 2024 r. stosuje się przepisy ustaw zmienianych w art. 1–24 w brzmieniu nadanym niniejszą ustawą.” „Art. 27. Ustawa wchodzi w życie z dniem następującym po dniu ogłoszenia.”;
-2) art. 4 i art. 9 ustawy z dnia 19 listopada 2024 r. o zmianie ustawy o podatku rolnym, ustawy o podatkach i opłatach lokalnych oraz ustawy o opłacie skarbowej (Dz. U. poz. 1757), które stanowią: „ Art. 4. Jeżeli przed dniem wejścia w życie niniejszej ustawy wszczęto na wniosek i nie zakończono postępowania o zastosowanie w 2025 r. zwolnienia, o którym mowa w art. 12 ust. 2 ustawy zmienianej w art. 1, to postępowanie umarza się, a zwolnienie stosuje się z urzędu.” „Art. 9. Ustawa wchodzi w życie z dniem 1 stycznia 2025 r.”. Marszałek Sejmu: S. Hołownia
-USTAWA z dnia 15 listopada 1984 r.
-o podatku rolnym
 
 #### Rozdział 1 Przepisy ogólne
 
@@ -47,7 +39,8 @@ o podatku rolnym
 
 3. Za grunty zajęte na prowadzenie działalności gospodarczej innej niż działalność rolnicza nie uważa się gruntów sklasyfikowanych w ewidencji gruntów i budynków jako użytki rolne:
 
-- **1)** przez które przebiegają urządzenia, o których mowa w art. 49 § 1 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2025 r. poz. 1071 i 1172), wchodzące w skład przedsiębiorstwa przedsiębiorcy prowadzącego działalność telekomunikacyjną, działalność w zakresie przesyłania lub dystrybucji płynów, pary, gazów lub energii elektrycznej lub zajmującego się transportem wydobytego gazu ziemnego lub ropy naftowej,
+- **1)** przez które przebiegają urządzenia, o których mowa w art. 49 § 1 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2025 r. poz. 1071 i
+- **1172)** , wchodzące w skład przedsiębiorstwa przedsiębiorcy prowadzącego działalność telekomunikacyjną, działalność w zakresie przesyłania lub dystrybucji płynów, pary, gazów lub energii elektrycznej lub zajmującego się transportem wydobytego gazu ziemnego lub ropy naftowej,
 - **2)** zajętych na pasy technologiczne stanowiące grunt w otoczeniu urządzeń, o których mowa w pkt 1, konieczny dla zapewnienia właściwej eksploatacji tych urządzeń,
 - **3)** zajętych na strefy bezpieczeństwa oraz strefy kontrolowane urządzeń, o których mowa w pkt 1, służących do przesyłania lub dystrybucji ropy naftowej, paliw ciekłych lub paliw gazowych, lub transportu wydobytego gazu ziemnego lub ropy naftowej, które zostały określone w odrębnych przepisach – chyba że grunty te są jednocześnie zajęte na prowadzenie działalności gospodarczej innej niż działalność rolnicza oraz innej niż działalność, o której mowa w pkt 1.
 
@@ -60,8 +53,8 @@ o podatku rolnym
 - **1)** właścicielami gruntów, z zastrzeżeniem ust. 2;
 - **2)** posiadaczami samoistnymi gruntów;
 - **3)** użytkownikami wieczystymi gruntów;
-- **4)** posiadaczami gruntów, stanowiących własność Skarbu Państwa lub jednostki samorządu terytorialnego, jeżeli posiadanie:
-    - **a)** wynika z umowy zawartej z właścicielem, z Krajowym Ośrodkiem Wsparcia Rolnictwa lub z innego tytułu prawnego, a także jeżeli dotyczy nieruchomości znajdujących się w Zasobie, o którym mowa w art. 2 ustawy z dnia 20 lipca 2017 r. o Krajowym Zasobie Nieruchomości (Dz. U. z 2025 r. poz. 834), albo
+- **4)** posiadaczami gruntów, stanowiących własność Skarbu Państwa lub jednostki samorządu terytorialnego, jeżeli posiadanie: U. z 2025 r. poz. 834), albo
+    - **a)** wynika z umowy zawartej z właścicielem, z Krajowym Ośrodkiem Wsparcia Rolnictwa lub z innego tytułu prawnego, a także jeżeli dotyczy nieruchomości znajdujących się w Zasobie, o którym mowa w art. 2 ustawy z dnia 20 lipca 2017 r. o Krajowym Zasobie Nieruchomości (Dz.
     - **b)** jest bez tytułu prawnego, z wyjątkiem gruntów wchodzących w skład Zasobu Własności Rolnej Skarbu Państwa lub będących w zarządzie Lasów Państwowych; w tym przypadku podatnikami są odpowiednio jednostki organizacyjne Krajowego Ośrodka Wsparcia Rolnictwa i Lasów Państwowych.
 
 2. Jeżeli grunty znajdują się w posiadaniu samoistnym, obowiązek podatkowy w zakresie podatku rolnego ciąży na posiadaczu samoistnym.
@@ -98,7 +91,7 @@ o podatku rolnym
 
 4. Ustala się 4 okręgi podatkowe, do których zalicza się gminy oraz miasta w zależności od warunków ekonomicznych i produkcyjno-klimatycznych.
 
-5. Ustala się następujące przeliczniki powierzchni użytków rolnych: Rodzaje użytków rolnych: Grunty orne Łąki i pastwiska Okręgi podatkowe I II III IV I II III IV Klasy użytków rolnych Przeliczniki I 1,95 1,80 1,65 1,45 1,75 1,60 1,45 1,35 II 1,80 1,65 1,50 1,35 1,45 1,35 1,25 1,10 IIIa 1,65 1,50 1,40 1,25 III 1,25 1,15 1,05 0,95 IIIb 1,35 1,25 1,15 1,00 IVa 1,10 1,00 0,90 0,80 IV 0,75 0,70 0,60 0,55 IVb 0,80 0,75 0,65 0,60 V 0,35 0,30 0,25 0,20 0,20 0,20 0,15 0,15 VI 0,20 0,15 0,10 0,05 0,15 0,15 0,10 0,05
+5. Ustala się następujące przeliczniki powierzchni użytków rolnych:
 
 6. Sady przelicza się na hektary przeliczeniowe według przeliczników określonych w ust. 5 dla gruntów ornych, z tym że do sadów klasy III i IV stosuje się odpowiednio przeliczniki dla klasy IIIa i IVa.
 
@@ -223,7 +216,7 @@ o podatku rolnym
 
 2. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, warunki i tryb zwrotu, o którym mowa w ust. 1, kierując się potrzebą zabezpieczenia budżetów gmin przed utratą dochodów.
 
-#### Rozdział 3 (uchylony)
+#### Rozdział 3
 
 #### Rozdział 4 Zwolnienia i ulgi podatkowe
 
@@ -330,9 +323,42 @@ o podatku rolnym
 
 1. Zwolnienia i ulgi podatkowe określone w art. 12 ust. 1 pkt 3–7 i ust. 6, art. 13 i art. 13c stosuje się na wniosek podatnika w drodze decyzji.
 
-2. Do wniosku o przyznanie ulgi, o której mowa w art. 13, należy dołączyć zestawienie poniesionych wydatków inwestycyjnych wraz z rachunkami lub ich uwierzytelnionymi odpisami, stwierdzającymi wysokość tych wydatków.
+2. Do wniosku o przyznanie ulgi, o której mowa w art. 13, należy dołączyć zestawienie poniesionych wydatków inwestycyjnych wraz z rachunkami lub ich uwierzytelnionymi odpisami, stwierdzającymi wysokość tych wydatków. <2a. Sprawę zastosowania zwolnień i ulg określonych w art. 12 ust. 1 pkt 3–7 i ust. 6 uznaje się za załatwioną milcząco w sposób w całości uwzględniający żądanie wnioskodawcy, jeżeli w terminie 60 dni od dnia złożenia wniosku, o którym mowa w ust. 1, organ podatkowy nie wydał decyzji lub postanowienia kończącego postępowanie w tej sprawie.
 
-3. Zwolnienia i ulgi podatkowe udzielone na wniosek podatnika stosuje się od pierwszego dnia miesiąca następującego po miesiącu, w którym złożono wniosek.
+2b. Przepisu ust. 2a nie stosuje się, jeżeli:
+
+- **1)** przed upływem terminu, o którym mowa w ust. 2a, organ podatkowy dokonał wezwania na podstawie art. 155 § 1 lub art. 169 § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa;
+- **2)** termin, o którym mowa w ust. 2a, upływa w czasie trwania:
+    - **a)** stanu klęski żywiołowej albo stanu wyjątkowego,
+    - **b)** stanu epidemii albo stanu zagrożenia epidemicznego – na obszarze, na którym znajduje się siedziba organu podatkowego, do którego złożono wniosek, oraz w okresie 60 dni od dnia zniesienia, odwołania albo zakończenia tego stanu.
+
+3. Zwolnienia i ulgi podatkowe udzielone na wniosek podatnika stosuje się od pierwszego dnia miesiąca następującego po miesiącu, w którym złożono wniosek. <3a. Zawieszenie postępowania wstrzymuje bieg terminu, o którym mowa w ust. 2a.
+
+3b. Milczące załatwienie sprawy, o której mowa w ust. 2a, następuje w dniu następującym po upływie terminu, o którym mowa w tym przepisie.
+
+3c. W aktach sprawy, o której mowa w ust. 2a, zamieszcza się adnotację o milczącym załatwieniu sprawy, wskazując treść i przesłanki rozstrzygnięcia oraz jego podstawę prawną.
+
+3d. Na wniosek podatnika organ podatkowy, w drodze postanowienia, wydaje zaświadczenie o milczącym załatwieniu sprawy, o której mowa w ust. 2a, albo odmawia wydania takiego zaświadczenia.
+
+3e. Na postanowienie, o którym mowa w ust. 3d, przysługuje zażalenie.
+
+3f. Zaświadczenie o milczącym załatwieniu sprawy, o której mowa w ust. 2a, zawiera:
+
+- **1)** oznaczenie organu podatkowego i wnioskodawcy;
+- **2)** datę wydania zaświadczenia o milczącym załatwieniu sprawy;
+- **3)** powołanie podstawy prawnej;
+- **4)** treść rozstrzygnięcia sprawy załatwionej milcząco;
+- **5)** datę milczącego załatwienia sprawy;
+- **6)** pouczenie o możliwości wniesienia zażalenia;
+- **7)** podpis z podaniem imienia i nazwiska oraz stanowiska służbowego pracownika organu podatkowego upoważnionego do wydania zaświadczenia.
+
+3g. W zakresie nieuregulowanym w ust. 3d–3f do zaświadczenia o milczącym załatwieniu sprawy stosuje się przepisy działu VIIIA ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa.
+
+3h. Do milczącego załatwienia sprawy, o którym mowa w ust. 2a, przepisy działu IV rozdziałów 17–19 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa stosuje się odpowiednio. Przyjmuje się, że skutek wydania decyzji ostatecznej powstał w terminie 14 dni od dnia upływu terminu, o którym mowa w ust. 3b.
+
+3i. W sprawach, o których mowa w ust. 2a, załatwianych milcząco organ podatkowy udostępnia informacje, o których mowa w art. 13 ust. 1 i 2 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Dz. Urz. UE L 119 z 04.05.2016, str. 1, z późn. zm.2)), w Biuletynie Informacji Publicznej na swojej stronie podmiotowej, na swojej stronie internetowej oraz w widocznym miejscu w swojej siedzibie.
+
+3j. Przekazanie informacji, o których mowa w art. 13 ust. 1 i 2 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE, w sposób określony w ust. 3i, nie zwalnia organu podatkowego z obowiązku ich przekazania przy pierwszej czynności skierowanej do strony.
 
 4. W przypadku zbiegu prawa do zwolnień i ulg z różnych tytułów, przy ustalaniu zobowiązania podatkowego w zakresie podatku rolnego za dany rok podatkowy w pierwszej kolejności stosuje się ulgi określone w art. 13b, następnie w art. 12 i w art. 13. Podstawę obliczenia ulgi z danego tytułu stanowi należny podatek po zastosowaniu ulgi z tytułu poprzedzającego.
 

@@ -992,7 +992,7 @@ source: pdf
 
 1. Do postępowania określonego w przepisach niniejszego rozdziału stosuje się odpowiednio przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572).
 
-2. W przypadku konieczności natychmiastowego opuszczenia portu przez statek, w stosunku do którego powzięto podejrzenie używania paliwa żeglugowego o zawartości siarki większej niż dopuszczalna na danym obszarze morskim, a znane są już wyniki badania laboratoryjnego próbki paliwa potwierdzające używanie przez ten statek takiego paliwa żeglugowego, nie stosuje się przepisów art. 10 § 1, art. 39 1 , art. 39 2 , art. 45, art. 49b, art. 79 i art. 79a ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego.
+2. W przypadku konieczności natychmiastowego opuszczenia portu przez statek, w stosunku do którego powzięto podejrzenie używania paliwa żeglugowego o zawartości siarki większej niż dopuszczalna na danym obszarze morskim, a znane są już wyniki badania laboratoryjnego próbki paliwa potwierdzające używanie przez ten statek takiego paliwa żeglugowego, nie stosuje się przepisów art. 10 § 1, art. 39 , art. 39 , art. 45, art. 49b, art. 79 i art. 79a ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego.
 
 3. Decyzję dyrektora urzędu morskiego właściwego dla obszaru położenia portu zawierającą sankcję karną za używanie paliwa żeglugowego o zawartości siarki większej niż dopuszczalna na danym obszarze morskim doręcza się bezpośrednio kapitanowi statku lub jego przedstawicielowi na podstawie art. 39 i art. 40 § 1 lub 2 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego.
 

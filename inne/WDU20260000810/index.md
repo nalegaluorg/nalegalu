@@ -11,7 +11,9 @@ domain: null
 source: pdf
 ---
 
-# Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 29 maja 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy - Prawo o prokuraturze
+# Prawo o prokuraturze
+
+*USTAWA z dnia 28 stycznia 2016 r.*
 
 | Pole | Wartość |
 |---|---|
@@ -22,22 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-05-29 |
 | Data wydania | 2026-06-19 |
-| Ostatnia zmiana | 2026-06-25 |
+| Ostatnia zmiana | 2026-11-02 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000810) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/810/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 28 stycznia 2016 r. – Prawo o prokuraturze (Dz. U. z 2024 r. poz. 390), z uwzględnieniem stanu prawnego na dzień 26 maja 2026 r. oraz zmian wprowadzonych:
-1) ustawą z dnia 24 stycznia 2025 r. o zmianie niektórych ustaw w związku z przystąpieniem Rzeczypospolitej Polskiej do wzmocnionej współpracy w zakresie Prokuratury Europejskiej (Dz. U. poz. 304);
-2) ustawą z dnia 9 lipca 2025 r. o zmianie ustawy – Kodeks postępowania karnego oraz niektórych innych ustaw (Dz. U.
-poz. 1178);
-3) ustawą z dnia 18 grudnia 2025 r. o zmianie ustawy o systemie ubezpieczeń społecznych oraz niektórych innych ustaw (Dz. U. z 2026 r. poz. 26);
-4) ustawą z dnia 27 lutego 2026 r. o zmianie ustawy – Prawo o ustroju sądów powszechnych oraz niektórych innych ustaw (Dz. U. poz. 370).
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje:
-1) art. 5 i art. 7 ustawy z dnia 24 stycznia 2025 r. o zmianie niektórych ustaw w związku z przystąpieniem Rzeczypospolitej Polskiej do wzmocnionej współpracy w zakresie Prokuratury Europejskiej (Dz. U. poz. 304), które stanowią: „ Art. 5. Przepisu art. 95a § 1 zdanie drugie ustawy zmienianej w art. 1 nie stosuje się do naborów kandydatów na urząd prokuratora europejskiego i urząd delegowanego prokuratora europejskiego ogłoszonych przed dniem wejścia w życie niniejszej ustawy.” „Art. 7. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”;
-2) art. 5 ustawy z dnia 9 lipca 2025 r. o zmianie ustawy – Kodeks postępowania karnego oraz niektórych innych ustaw (Dz. U. poz. 1178), który stanowi: „ Art. 5. Ustawa wchodzi w życie z dniem 1 marca 2026 r., z wyjątkiem: 1) art. 1 pkt 5, pkt 6 lit. c w zakresie art. 133a § 3 i lit. d, pkt 10–12 oraz art. 2 pkt 1, które wchodzą w życie po upływie 14 dni od dnia ogłoszenia; 2) art. 1 pkt 6 lit. a i b, które wchodzą w życie z dniem 1 czerwca 2026 r.”;
-3) art. 43 ustawy z dnia 18 grudnia 2025 r. o zmianie ustawy o systemie ubezpieczeń społecznych oraz niektórych innych ustaw (Dz. U. z 2026 r. poz. 26), który stanowi: „ Art. 43. Ustawa wchodzi w życie po upływie 3 miesięcy od dnia ogłoszenia, z wyjątkiem: 1) art. 1 pkt 3, art. 12 pkt 1 oraz art. 13 pkt 5, 6 lit. a i b oraz pkt 7, które wchodzą w życie po upływie 14 dni od dnia ogłoszenia; 2) art. 12 pkt 4 i 5, które wchodzą w życie z dniem 1 października 2026 r.; 3) art. 1 pkt 2 lit. a tiret pierwsze i drugie, lit. b, pkt 5, 6 i 9 w zakresie art. 85a ust. 1 i art. 85c–85j, art. 2, art. 3 pkt 2 i 3, art. 4–11, art. 12 pkt 2, 3, 6–8, art. 13 pkt 1, 2 lit. b w zakresie ust. 1d i 1e, pkt 3, 4 i 6 lit. c, art. 14, art. 15, art. 17–25 oraz art. 28–33, które wchodzą w życie z dniem 1 stycznia 2027 r.”;
-4) art. 11 ustawy z dnia 27 lutego 2026 r. o zmianie ustawy – Prawo o ustroju sądów powszechnych oraz niektórych innych ustaw (Dz. U. poz. 370), który stanowi: „ Art. 11. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”. Marszałek Sejmu: W. Czarzasty
-USTAWA z dnia 28 stycznia 2016 r.
-Prawo o prokuraturze
 
 ### DZIAŁ I Przepisy ogólne
 
@@ -51,9 +39,7 @@ Prawo o prokuraturze
 
 § 4. Prokuratorami Instytutu Pamięci Narodowej są prokuratorzy Głównej Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu, zwanej dalej „Główną Komisją”, prokuratorzy oddziałowych komisji ścigania zbrodni przeciwko Narodowi Polskiemu, zwanych dalej „oddziałowymi komisjami”, prokuratorzy Biura Lustracyjnego oraz prokuratorzy oddziałowych biur lustracyjnych.
 
-**Art. 1a.**
-
-- **2)** Prokuratorem jest również osoba wskazana przez właściwy organ Rzeczypospolitej Polskiej i powołana na podstawie rozporządzenia Rady (UE) 2017/1939 z dnia 12 października 2017 r. wdrażającego wzmocnioną współpracę w zakresie ustanowienia Prokuratury Europejskiej (Dz. Urz. UE L 283 z 31.10.2017, str. 1, z późn. zm. ), zwanego dalej „rozporządzeniem 2017/1939”, na urząd prokuratora europejskiego lub na urząd delegowanego prokuratora europejskiego (prokurator Prokuratury Europejskiej).
+**Art. 1a.** Prokuratorem jest również osoba wskazana przez właściwy organ Rzeczypospolitej Polskiej i powołana na podstawie rozporządzenia Rady (UE) 2017/1939 z dnia 12 października 2017 r. wdrażającego wzmocnioną współpracę w zakresie ustanowienia Prokuratury Europejskiej (Dz. Urz. UE L 283 z 31.10.2017, str. 1, z późn. zm. ), zwanego dalej „rozporządzeniem 2017/1939”, na urząd prokuratora europejskiego lub na urząd delegowanego prokuratora europejskiego (prokurator Prokuratury Europejskiej).
 
 **Art. 2.** Prokuratura wykonuje zadania w zakresie ścigania przestępstw oraz stoi na straży praworządności.
 
@@ -137,7 +123,11 @@ Prawo o prokuraturze
 
 - **1)** sąd zarządził kontrolę i utrwalanie rozmów lub kontrolę operacyjną,
 - **2)** sąd odmówił zarządzenia kontroli i utrwalania rozmów lub kontroli operacyjnej,
-- **3)** wniosek o kontrolę operacyjną nie uzyskał zgody prokuratora – z wyszczególnieniem liczby osób w wymienionych kategoriach, co do których o kontrolę operacyjną wnioskował właściwy organ.
+- **3)** sąd zażądał informacji o przebiegu kontroli w trakcie jej trwania,
+- **4)** sąd, w ramach nadzoru nad stosowaniem kontroli operacyjnej, wydał postanowienie o zakończeniu kontroli operacyjnej,
+- **5)** wniosek o kontrolę operacyjną nie uzyskał zgody prokuratora,
+- **6)** prokurator zażądał informacji o przebiegu kontroli w trakcie jej trwania,
+- **7)** prokurator, w ramach nadzoru nad stosowaniem kontroli operacyjnej, wydał postanowienie o zakończeniu kontroli operacyjnej – z wyszczególnieniem liczby osób w wymienionych kategoriach, co do których o kontrolę operacyjną wnioskował właściwy organ.
 
 § 1a. Delegowany prokurator europejski w terminie wskazanym przez Prokuratora Generalnego przekazuje mu dane, o których mowa w § 1, dotyczące spraw, w których składał wniosek o zarządzenie kontroli i utrwalania rozmów.
 
@@ -327,7 +317,7 @@ Prawo o prokuraturze
 
 **Art. 25a.**
 
-- **7)** § 1. Przy powszechnej jednostce organizacyjnej prokuratury w celu umożliwienia wykonywania zadań delegowanych prokuratorów europejskich można utworzyć biuro delegowanego prokuratora europejskiego.
+§ 1. Przy powszechnej jednostce organizacyjnej prokuratury w celu umożliwienia wykonywania zadań delegowanych prokuratorów europejskich można utworzyć biuro delegowanego prokuratora europejskiego.
 
 § 2. Powszechna jednostka organizacyjna prokuratury, przy której utworzono biuro delegowanego prokuratora europejskiego, zapewnia delegowanym prokuratorom europejskim pomieszczenia, środki finansowe i sprzęt niezbędne do pełnienia ich funkcji, dostęp do aktów prawnych i orzecznictwa, a także obsługę biurową w zakresie, w jakim obsługa ta nie zostaje zapewniona przez Prokuraturę Europejską.
 
@@ -428,9 +418,7 @@ Prawo o prokuraturze
 
 § 5. W przypadku zniesienia ośrodka zamiejscowego prokuratury regionalnej, okręgowej lub rejonowej urzędnicy i inni pracownicy prokuratury oraz asystenci prokuratora stają się urzędnikami i innymi pracownikami jednostki organizacyjnej prokuratury oraz asystentami prokuratora tej jednostki organizacyjnej prokuratury, której ośrodek zamiejscowy jest znoszony.
 
-**Art. 35a.**
-
-- **8)** Minister Sprawiedliwości, w drodze rozporządzenia, tworzy i znosi biura delegowanego prokuratora europejskiego oraz ustala ich siedziby i obszary właściwości, mając na względzie ustalony na podstawie art. 13 ust. 2 rozporządzenia 2017/1939 podział kompetencji, potrzebę zapewnienia sprawności postępowań i skutecznego zwalczania przestępczości.
+**Art. 35a.** Minister Sprawiedliwości, w drodze rozporządzenia, tworzy i znosi biura delegowanego prokuratora europejskiego oraz ustala ich siedziby i obszary właściwości, mając na względzie ustalony na podstawie art. 13 ust. 2 rozporządzenia 2017/1939 podział kompetencji, potrzebę zapewnienia sprawności postępowań i skutecznego zwalczania przestępczości.
 
 **Art. 36.**
 
@@ -667,9 +655,7 @@ Prawo o prokuraturze
 
 § 3. Świadczenia i należności związane z delegowaniem prokuratorów do spraw wojskowych będących żołnierzami zawodowymi są pokrywane ze środków, o których mowa w § 1.
 
-**Art. 55a.**
-
-- **10)** Działalność biur delegowanego prokuratora europejskiego w zakresie, w jakim nie jest ona finansowana przez Prokuraturę Europejską, w tym w zakresie wynagrodzenia wyrównawczego, o którym mowa w art. 95b § 5, jest finansowana ze środków budżetowych przeznaczonych na finansowanie powszechnych jednostek organizacyjnych prokuratury.
+**Art. 55a.** Działalność biur delegowanego prokuratora europejskiego w zakresie, w jakim nie jest ona finansowana przez Prokuraturę Europejską, w tym w zakresie wynagrodzenia wyrównawczego, o którym mowa w art. 95b § 5, jest finansowana ze środków budżetowych przeznaczonych na finansowanie powszechnych jednostek organizacyjnych prokuratury.
 
 ### DZIAŁ III Działalność prokuratury
 
@@ -777,9 +763,7 @@ Prawo o prokuraturze
 
 § 4. Informacje, o których mowa w § 3, odpowiednio właściwy prokurator regionalny lub Prokurator Krajowy przesyła sądowi w terminie 14 dni od dnia złożenia wniosku.
 
-**Art. 68a.**
-
-- **12)** Jednostki organizacyjne prokuratury są obowiązane posiadać konta w portalu informacyjnym, o którym mowa w art. 53e § 1 ustawy z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych (Dz. U. z 2024 r. poz. 334, z późn. zm. ).
+**Art. 68a.** Jednostki organizacyjne prokuratury są obowiązane posiadać konta w portalu informacyjnym, o którym mowa w art. 53e § 1 ustawy z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych (Dz. U. z 2024 r. poz. 334, z późn. zm. ).
 
 **Art. 69.**
 
@@ -1038,7 +1022,7 @@ Prawo o prokuraturze
 
 **Art. 95a.**
 
-- **15)** § 1. Kandydaci na prokuratorów Prokuratury Europejskiej są wyłaniani spośród prokuratorów w drodze konkursu na prokuratora europejskiego i konkursu na delegowanego prokuratora europejskiego. Sposób i tryb przeprowadzenia konkursów określa Prokurator Generalny w drodze zarządzenia.
+§ 1. Kandydaci na prokuratorów Prokuratury Europejskiej są wyłaniani spośród prokuratorów w drodze konkursu na prokuratora europejskiego i konkursu na delegowanego prokuratora europejskiego. Sposób i tryb przeprowadzenia konkursów określa Prokurator Generalny w drodze zarządzenia.
 
 § 2. Prokurator Generalny wskazuje kandydatów na prokuratora europejskiego na podstawie art. 16 ust. 1 rozporządzenia 2017/1939.
 
@@ -1054,7 +1038,7 @@ Prawo o prokuraturze
 
 **Art. 95b.**
 
-- **15)** § 1. Prokurator Prokuratury Europejskiej w okresie sprawowania urzędu zachowuje stanowisko prokuratora powszechnej jednostki organizacyjnej prokuratury, z tym że świadczy pracę na rzecz Prokuratury Europejskiej.
+§ 1. Prokurator Prokuratury Europejskiej w okresie sprawowania urzędu zachowuje stanowisko prokuratora powszechnej jednostki organizacyjnej prokuratury, z tym że świadczy pracę na rzecz Prokuratury Europejskiej.
 
 § 2. Do prokuratora europejskiego nie stosuje się przepisów art. 97 § 2, art. 103 § 1 i 4–6, art. 115–119 oraz art. 127 § 1 w odniesieniu do art. 94d–94g ustawy z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych.
 
@@ -1072,7 +1056,7 @@ Prawo o prokuraturze
 
 **Art. 95c.**
 
-- **15)** § 1. Przy prowadzeniu postępowania europejskiego i innych postępowań prowadzonych przez prokuratora Prokuratury Europejskiej zgodnie z właściwością określoną w rozporządzeniu 2017/1939 nie podlega on prokuratorom przełożonym określonym zgodnie z przepisami niniejszej ustawy, nie wykonuje ich zarządzeń, poleceń, wytycznych ani innych decyzji, z wyłączeniem zarządzeń o charakterze organizacyjnym.
+§ 1. Przy prowadzeniu postępowania europejskiego i innych postępowań prowadzonych przez prokuratora Prokuratury Europejskiej zgodnie z właściwością określoną w rozporządzeniu 2017/1939 nie podlega on prokuratorom przełożonym określonym zgodnie z przepisami niniejszej ustawy, nie wykonuje ich zarządzeń, poleceń, wytycznych ani innych decyzji, z wyłączeniem zarządzeń o charakterze organizacyjnym.
 
 § 2. Uprawnienia i obowiązki przełożonego w postępowaniu europejskim, w innych postępowaniach prowadzonych przez prokuratora Prokuratury Europejskiej zgodnie z właściwością określoną w rozporządzeniu 2017/1939, a także pozostałe uprawnienia i obowiązki wobec prokuratora Prokuratury Europejskiej w związku z pełnieniem przez niego tego urzędu wykonują organy określone w tym rozporządzeniu, w zakresie tam wskazanym.
 
@@ -1090,7 +1074,7 @@ Prawo o prokuraturze
 
 **Art. 95d.**
 
-- **15)** § 1. Do prokuratora europejskiego nie stosuje się przepisów art. 149.
+§ 1. Do prokuratora europejskiego nie stosuje się przepisów art. 149.
 
 § 2. Prokuratorem przełożonym, o którym mowa w art. 149, w odniesieniu do delegowanego prokuratora europejskiego jest kierownik jednostki organizacyjnej prokuratury, w której zajmuje on stanowisko prokuratora powszechnej jednostki organizacyjnej prokuratury.
 
@@ -1098,13 +1082,9 @@ Prawo o prokuraturze
 
 § 4. Postępowania dyscyplinarnego wobec prokuratora europejskiego nie wszczyna się, a wszczęte przed objęciem przez niego urzędu prokuratora europejskiego zawiesza się na czas sprawowania tego urzędu; w czasie sprawowania urzędu prokuratora europejskiego przedawnienie nie biegnie.
 
-**Art. 95e.**
+**Art. 95e.** Prokurator Prokuratury Europejskiej wykonuje wyłącznie zadania wynikające z rozporządzenia 2017/1939.
 
-- **15)** Prokurator Prokuratury Europejskiej wykonuje wyłącznie zadania wynikające z rozporządzenia 2017/1939.
-
-**Art. 95f.**
-
-- **15)** Prokurator Generalny jest organem właściwym do podjęcia czynności określonych w art. 13 ust. 2 oraz art. 17 ust. 4 i 5 rozporządzenia 2017/1939.
+**Art. 95f.** Prokurator Generalny jest organem właściwym do podjęcia czynności określonych w art. 13 ust. 2 oraz art. 17 ust. 4 i 5 rozporządzenia 2017/1939.
 
 #### Rozdział 2 Obowiązki i prawa prokuratorów
 
@@ -1353,17 +1333,9 @@ Prawo o prokuraturze
 - **2)** choroby przypadającej w okresie ciąży,
 - **3)** choroby powstałej w związku ze szczególnymi właściwościami lub warunkami wykonywania czynności prokuratora,
 - **4)** choroby spowodowanej przez inną osobę w wyniku popełnienia przez nią umyślnego czynu zabronionego, w związku z wykonywaniem czynności prokuratora, stwierdzonego orzeczeniem wydanym przez uprawniony organ,
-- **5)** poddania się niezbędnym badaniom lekarskim przewidzianym dla kandydatów na dawców komórek, tkanek i narządów oraz poddania się zabiegowi pobrania komórek, tkanek i narządów – prokurator zachowuje prawo do 100 % wynagrodzenia, niedłużej jednak niż przez okres roku; przepis § 1 zdanie drugie i trzecie stosuje się.
+- **5)** poddania się niezbędnym badaniom lekarskim przewidzianym dla kandydatów na dawców komórek, tkanek i narządów oraz poddania się zabiegowi pobrania komórek, tkanek i narządów – prokurator zachowuje prawo do 100 % wynagrodzenia, niedłużej jednak niż przez okres roku; przepis § 1 zdanie drugie i trzecie stosuje się. [§ 3. W razie ujawnienia u prokuratora choroby, co do której zachodzi podejrzenie, że powstała w związku ze szczególnymi właściwościami lub warunkami wykonywania czynności prokuratora, prokurator bezpośrednio przełożony kieruje prokuratora do lekarza orzecznika Zakładu Ubezpieczeń Społecznych z urzędu lub na wniosek prokuratora. Od orzeczenia lekarza orzecznika prokuratorowi przysługuje sprzeciw do komisji lekarskiej Zakładu Ubezpieczeń Społecznych w ciągu 14 dni od dnia doręczenia tego orzeczenia.] <§ 3. W razie ujawnienia u prokuratora choroby, co do której zachodzi podejrzenie, że powstała w związku ze szczególnymi właściwościami lub warunkami wykonywania czynności prokuratora, prokurator bezpośrednio przełożony kieruje prokuratora do lekarza orzecznika Zakładu Ubezpieczeń Społecznych z urzędu lub na wniosek prokuratora. Orzeczenie lekarza orzecznika Zakładu Ubezpieczeń Społecznych jest wydawane na zasadach i w trybie określonych w ustawie z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2026 r. poz. 199, 252, 426, 473 i 507).>
 
-§ 3. W razie ujawnienia u prokuratora choroby, co do której zachodzi podejrzenie, że powstała w związku ze szczególnymi właściwościami lub warunkami wykonywania czynności prokuratora, prokurator bezpośrednio przełożony kieruje prokuratora do lekarza orzecznika Zakładu Ubezpieczeń Społecznych z urzędu lub na wniosek prokuratora. Od orzeczenia lekarza orzecznika prokuratorowi przysługuje sprzeciw do komisji lekarskiej Zakładu Ubezpieczeń Społecznych w ciągu 14 dni od dnia doręczenia tego orzeczenia.
-
-§ 3. W razie ujawnienia u prokuratora choroby, co do której zachodzi podejrzenie, że powstała w związku ze szczególnymi właściwościami lub warunkami wykonywania czynności prokuratora, prokurator bezpośrednio przełożony kieruje prokuratora do lekarza orzecznika Zakładu Ubezpieczeń Społecznych z urzędu lub na wniosek prokuratora. Orzeczenie lekarza orzecznika Zakładu Ubezpieczeń Społecznych jest wydawane na zasadach i w trybie określonych w ustawie z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2026 r. poz. 199, 252, 426, 473 i 507).
-
-§ 4. Za chorobę powstałą w związku ze szczególnymi właściwościami lub warunkami wykonywania czynności prokuratora uznaje się chorobę spowodowaną działaniem czynników szkodliwych występujących w miejscu wykonywania czynności prokuratora.
-
-§ 5. Koszty badania i wydania orzeczenia przez lekarza orzecznika oraz komisję lekarską Zakładu Ubezpieczeń Społecznych pokrywa Skarb Państwa ze środków pozostających w dyspozycji Prokuratora Generalnego.
-
-§ 5. Koszty badania i wydania orzeczenia przez lekarza orzecznika Zakładu Ubezpieczeń Społecznych pokrywa Skarb Państwa ze środków pozostających w dyspozycji Prokuratora Generalnego.
+§ 4. Za chorobę powstałą w związku ze szczególnymi właściwościami lub warunkami wykonywania czynności prokuratora uznaje się chorobę spowodowaną działaniem czynników szkodliwych występujących w miejscu wykonywania czynności prokuratora. [§ 5. Koszty badania i wydania orzeczenia przez lekarza orzecznika oraz komisję lekarską Zakładu Ubezpieczeń Społecznych pokrywa Skarb Państwa ze środków pozostających w dyspozycji Prokuratora Generalnego.] <§ 5. Koszty badania i wydania orzeczenia przez lekarza orzecznika Zakładu Ubezpieczeń Społecznych pokrywa Skarb Państwa ze środków pozostających w dyspozycji Prokuratora Generalnego.>
 
 § 6. W razie niemożności wykonywania pracy z innych przyczyn, uprawniających do uzyskania świadczeń określonych w przepisach o świadczeniach pieniężnych z ubezpieczenia społecznego, prokuratorowi przysługuje wynagrodzenie w wysokości świadczeń pieniężnych z ubezpieczenia społecznego przez okres przewidziany w tych przepisach.
 
@@ -1372,7 +1344,7 @@ Prawo o prokuraturze
 - **1)** poddania się niezbędnym badaniom lekarskim przewidzianym dla kandydatów na dawców komórek, tkanek i narządów oraz niezdolności do pracy wskutek poddania się zabiegowi pobrania komórek, tkanek i narządów – zaświadczenie wystawione przez lekarza na zwykłym druku, zgodnie z art. 53 ust. 3 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa;
 - **2)** o którym mowa w art. 6 ust. 2 pkt 1 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa – decyzja wydana przez właściwy organ albo uprawniony podmiot na podstawie przepisów o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi;
 - **3)** urlopu macierzyńskiego – zaświadczenie lekarskie wystawione na zwykłym druku, określające przewidywaną datę porodu – za okres przed porodem, odpis skrócony aktu urodzenia dziecka lub jego kopia – za okres po porodzie;
-- **4)** konieczności osobistego sprawowania przez prokuratora opieki nad dzieckiem w wieku do ukończenia przez nie 8 lat w przypadku nieprzewidzianego zamknięcia żłobka, przedszkola lub szkoły, do których dziecko uczęszcza – oświadczenie prokuratora.
+- **4)** konieczności osobistego sprawowania przez prokuratora opieki nad dzieckiem w wieku do ukończenia przez nie 8 lat w przypadku nieprzewidzianego zamknięcia żłobka, klubu dziecięcego, punktu opieki dziennej, przedszkola, oddziału przedszkolnego w szkole podstawowej, innej formy wychowania przedszkolnego lub szkoły, do których dziecko uczęszcza – oświadczenie prokuratora.
 
 § 8. Doręczenie zaświadczenia lekarskiego odbywa się przy wykorzystaniu profilu informacyjnego, o którym mowa w art. 58 ust. 1 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa, na zasadach określonych w tej ustawie. Prokuratorzy bezpośrednio przełożeni wykorzystują lub tworzą profil informacyjny płatnika składek, o którym mowa w art. 58 ust. 1 tej ustawy.
 
@@ -1527,11 +1499,7 @@ Prawo o prokuraturze
 
 **Art. 127.**
 
-§ 1. Do prokuratorów stosuje się odpowiednio przepisy art. 69–71, art. 73, art. 74, art. 76, art. 85 § 4, art. 94d–94g, art. 99–102 i art. 104 ustawy z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych, jeżeli przepisy niniejszej ustawy nie stanowią inaczej. Przewidziane w ustawie z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych uprawnienia Krajowej Rady Sądownictwa i Ministra Sprawiedliwości przysługują w stosunku do prokuratorów Prokuratorowi Generalnemu, a uprawnienia kolegiów i prezesów właściwych sądów – właściwym prokuratorom przełożonym.
-
-§ 1a. Przeniesienie prokuratora w stan spoczynku z powodu choroby lub utraty sił następuje z dniem uprawomocnienia się orzeczenia wydanego przez lekarza orzecznika lub komisję lekarską Zakładu Ubezpieczeń Społecznych stwierdzającego trwałą niezdolność do pełnienia obowiązków prokuratora.
-
-§ 1a. Przeniesienie prokuratora w stan spoczynku z powodu choroby lub utraty sił następuje z dniem uprawomocnienia się orzeczenia lekarza orzecznika Zakładu Ubezpieczeń Społecznych stwierdzającego trwałą niezdolność do pełnienia obowiązków prokuratora albo orzeczenia lekarza orzecznika Zakładu Ubezpieczeń Społecznych wydanego w wyniku ponownego rozpatrzenia sprawy.
+§ 1. Do prokuratorów stosuje się odpowiednio przepisy art. 69–71, art. 73, art. 74, art. 76, art. 85 § 4, art. 94d–94g, art. 99–102 i art. 104 ustawy z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych, jeżeli przepisy niniejszej ustawy nie stanowią inaczej. Przewidziane w ustawie z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych uprawnienia Krajowej Rady Sądownictwa i Ministra Sprawiedliwości przysługują w stosunku do prokuratorów Prokuratorowi Generalnemu, a uprawnienia kolegiów i prezesów właściwych sądów – właściwym prokuratorom przełożonym. [§ 1a. Przeniesienie prokuratora w stan spoczynku z powodu choroby lub utraty sił następuje z dniem uprawomocnienia się orzeczenia wydanego przez lekarza orzecznika lub komisję lekarską Zakładu Ubezpieczeń Społecznych stwierdzającego trwałą niezdolność do pełnienia obowiązków prokuratora.] <§ 1a. Przeniesienie prokuratora w stan spoczynku z powodu choroby lub utraty sił następuje z dniem uprawomocnienia się orzeczenia lekarza orzecznika Zakładu Ubezpieczeń Społecznych stwierdzającego trwałą niezdolność do pełnienia obowiązków prokuratora albo orzeczenia lekarza orzecznika Zakładu Ubezpieczeń Społecznych wydanego w wyniku ponownego rozpatrzenia sprawy.>
 
 § 2. Prokurator może nadal zajmować stanowisko po ukończeniu 65. roku życia, jeżeli Prokurator Generalny na wniosek prokuratora, po przedstawieniu zaświadczenia stwierdzającego, że jest zdolny ze względu na stan zdrowia do pełnienia obowiązków prokuratora, oraz po zasięgnięciu opinii Prokuratora Krajowego, Krajowej Rady Prokuratorów oraz właściwego prokuratora przełożonego, wyrazi zgodę na dalsze zajmowanie stanowiska przez prokuratora.
 

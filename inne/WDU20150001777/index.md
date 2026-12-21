@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2015-10-09 |
 | Data wydania | 2015-11-03 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-08-03 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20150001777) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2015/1777/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -41,7 +41,7 @@ source: pdf
 - **2)** mieszkańcy gminy inni niż wymienieni w pkt 1;
 - **3)** podmioty prowadzące lub zamierzające prowadzić na obszarze gminy działalność gospodarczą;
 - **4)** podmioty prowadzące lub zamierzające prowadzić na obszarze gminy działalność społeczną, w tym organizacje pozarządowe i grupy nieformalne;
-- **5)** jednostki samorządu terytorialnego, ich jednostki organizacyjne, oraz organy doradcze i konsultacyjne gminy;
+- **5)** jednostki samorządu terytorialnego, ich jednostki organizacyjne, związki metropolitalne, ich jednostki organizacyjne, oraz organy doradcze i konsultacyjne gminy;
 - **6)** organy władzy publicznej;
 - **7)** podmioty, inne niż wymienione w pkt 6, realizujące na obszarze rewitalizacji uprawnienia Skarbu Państwa.
 
@@ -55,7 +55,7 @@ source: pdf
 - **2)** w sposób zapobiegający wykluczeniu mieszkańców obszaru rewitalizacji z możliwości korzystania z pozytywnych efektów procesu rewitalizacji, w szczególności w zakresie warunków korzystania z gminnego zasobu mieszkaniowego;
 - **3)** z uwzględnieniem zasad uniwersalnego projektowania w rozumieniu art. 2 Konwencji o prawach osób niepełnosprawnych, sporządzonej w Nowym Jorku dnia 13 grudnia 2006 r. (Dz. U. z 2012 r. poz. 1169 oraz z 2018 r. poz. 1217).
 
-3. Realizując zadania, o których mowa w ust. 1, gmina współpracuje z powiatem, województwem, administracją rządową oraz innymi podmiotami realizującymi na obszarze rewitalizacji uprawnienia Skarbu Państwa.
+3. Realizując zadania, o których mowa w ust. 1, gmina współpracuje z powiatem, województwem, związkiem metropolitalnym, administracją rządową oraz innymi podmiotami realizującymi na obszarze rewitalizacji uprawnienia Skarbu Państwa.
 
 **Art. 4.**
 
@@ -246,7 +246,7 @@ source: pdf
 - **1)** ogłasza informację o podjęciu uchwały o przystąpieniu do sporządzania gminnego programu rewitalizacji w sposób określony w art. 6 ust. 2;
 - **2)** sporządza projekt gminnego programu rewitalizacji;
 - **3)** (uchylony)
-- **4)** przeprowadza konsultacje społeczne projektu gminnego programu rewitalizacji i występuje o zaopiniowanie projektu gminnego programu rewitalizacji: 1054, 1688 i 1693) – w zakresie sposobu zagospodarowania oraz przedsięwzięć związanych z nieruchomościami wchodzącymi w skład Zasobu Nieruchomości,
+- **4)** przeprowadza konsultacje społeczne projektu gminnego programu rewitalizacji i występuje o zaopiniowanie projektu gminnego programu rewitalizacji: 1054, 1688 i 1693) – w zakresie sposobu zagospodarowania oraz przedsięwzięć związanych z nieruchomościami wchodzącymi w skład Zasobu Nieruchomości, – zarząd związku metropolitalnego, jeżeli gmina wchodzi w skład tego związku – w zakresie zgodności ze strategią rozwoju ponadlokalnego uchwaloną przez ten związek metropolitalny,
     - **a)** w każdym przypadku przez: – zarząd właściwego powiatu – w zakresie zgodności ze strategią rozwoju powiatu, – zarząd właściwego województwa – w zakresie zgodności z planem zagospodarowania przestrzennego województwa i strategią rozwoju województwa, – właściwego wojewodę – w zakresie zgodności z zadaniami rządowymi służącymi realizacji celu publicznego określonego w art. 6 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami, – właściwe organy wojskowe, ochrony granic oraz bezpieczeństwa państwa – w zakresie wymagań bezpieczeństwa i obronności, – właściwego komendanta powiatowego (miejskiego) Państwowej Straży Pożarnej – w zakresie ochrony przeciwpożarowej, – właściwego państwowego wojewódzkiego inspektora sanitarnego, – właściwą gminną komisję urbanistyczno-architektoniczną, – operatorów sieci uzbrojenia terenu, w tym zarządców dróg oraz linii i terenów kolejowych, – Komitet Rewitalizacji, jeżeli został powołany, – Krajowy Zasób Nieruchomości, o którym mowa w ustawie z dnia 20 lipca 2017 r. o Krajowym Zasobie Nieruchomości (Dz. U. z 2023 r. poz.
     - **b)** w przypadku gdy jest to uzasadnione specyfiką obszaru rewitalizacji przez: – właściwego regionalnego dyrektora ochrony środowiska – w zakresie form ochrony przyrody, – właściwego wojewódzkiego konserwatora zabytków – w zakresie form ochrony zabytków, – właściwego dyrektora urzędu morskiego – w zakresie zagospodarowania pasa technicznego, pasa ochronnego oraz morskich portów i przystani, – właściwy organ nadzoru górniczego – w zakresie zagospodarowania terenów górniczych, – właściwy organ administracji geologicznej – w zakresie zagospodarowania terenów osuwisk, – właściwego dyrektora regionalnego zarządu gospodarki wodnej Państwowego Gospodarstwa Wodnego Wody Polskie – w zakresie zagospodarowania obszarów szczególnego zagrożenia powodzią, – ministra właściwego do spraw zdrowia – w zakresie zagospodarowania obszarów ochrony uzdrowiskowej, – Państwowe Gospodarstwo Leśne Lasy Państwowe – w zakresie nieruchomości Skarbu Państwa będących w trwałym zarządzie tego Gospodarstwa;
 

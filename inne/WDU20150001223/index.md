@@ -24,19 +24,21 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2015-06-12 |
 | Data wydania | 2015-08-25 |
-| Ostatnia zmiana | 2026-01-07 |
+| Ostatnia zmiana | 2026-11-04 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20150001223) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2015/1223/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
 
 **Art. 1.**
 
-1. Ustawa określa zasady funkcjonowania systemu handlu uprawnieniami do emisji gazów cieplarnianych.
+1. Ustawa określa zasady funkcjonowania systemu handlu uprawnieniami do emisji gazów cieplarnianych oraz mechanizmu kompensacji i redukcji emisji tych gazów dla lotnictwa międzynarodowego.
 
 2. System handlu uprawnieniami do emisji gazów cieplarnianych, zwany dalej „systemem”, obejmuje emisję gazów cieplarnianych z:
 
 - **1)** instalacji;
 - **2)** operacji lotniczej.
+
+2a. Mechanizm kompensacji i redukcji emisji gazów cieplarnianych dla lotnictwa międzynarodowego, zwany dalej „mechanizmem CORSIA”, obejmuje emisję gazów cieplarnianych z operacji CORSIA.
 
 3. Emisja gazów cieplarnianych z instalacji dotyczy:
 
@@ -44,15 +46,15 @@ source: pdf
 - **2)** podtlenku azotu (N O);
 - **3)** perfluorowęglowodorów (PFCs).
 
-4. Emisja gazów cieplarnianych z operacji lotniczej dotyczy dwutlenku węgla (CO ).
+4. Emisja gazów cieplarnianych z operacji lotniczej i operacji CORSIA dotyczy dwutlenku węgla (CO ).
 
 5. Rodzaje działań prowadzonych w instalacjach wraz z wartościami progowymi odniesionymi do zdolności produkcyjnych tych instalacji i gazy cieplarniane przyporządkowane danemu działaniu, stanowiące kryteria uczestnictwa instalacji w systemie, określa załącznik nr 1 do ustawy.
 
-**Art. 2.** Przepisów ustawy nie stosuje się do emisji gazów cieplarnianych z:
+**Art. 2.** System nie obejmuje emisji gazów cieplarnianych z:
 
 - **1)** instalacji lub jej części stosowanej do badania, rozwoju lub testowania nowych produktów i procesów technologicznych oraz instalacji wykorzystującej wyłącznie biomasę;
-- **2)** instalacji spalania odpadów niebezpiecznych lub instalacji spalania odpadów komunalnych o całkowitej nominalnej mocy cieplnej nie większej niż 20MW;
-- **3)** operacji lotniczej: poz. 212, z późn. zm. ), w sprawie wspólnych zasad wykonywania przewozów lotniczych na terenie Wspólnoty (Dz. Urz. UE L 293 z 31.10.2008, str. 3) na trasach w regionach najbardziej oddalonych określonych w art. 349 Traktatu o funkcjonowaniu Unii Europejskiej (Dz. Urz. UE 2012 C/326, str. 47) lub na trasach, których oferowana zdolność przewozowa nie przekracza 30 000 miejsc rocznie,
+- **2)** instalacji spalania odpadów niebezpiecznych lub instalacji spalania odpadów komunalnych o całkowitej nominalnej mocy cieplnej niewiększej niż 20MW;
+- **3)** operacji lotniczej: poz. 212, z późn. zm. ), w sprawie wspólnych zasad wykonywania przewozów lotniczych na terenie Wspólnoty (Dz. Urz. UE L 293 z 31.10.2008, str. 3) na trasach w regionach najbardziej oddalonych określonych w art. 349 Traktatu o funkcjonowaniu Unii Europejskiej (Dz. Urz. UE 2012 C/326, str. 47) lub na trasach, których oferowana zdolność przewozowa nie przekracza 50 000 miejsc rocznie, poz. 176, 607, 864 i 1157), który realizuje: – mniej niż 243 operacje lotnicze w każdym z trzech kolejnych czteromiesięcznych okresów w roku kalendarzowym albo – operacje lotnicze, z których łączna roczna wielkość emisji dwutlenku węgla (CO ) wynosi mniej niż 10 000 Mg – przy czym w wartościach tych uwzględnia się operacje lotnicze, o których mowa w lit. a oraz k,
     - **a)** wykonywanej wyłącznie w celu przewozu podczas oficjalnej misji panującego monarchy i członków jego najbliższej rodziny, szefów państw, szefów rządów i ministrów wchodzących w skład rządu państwa innego niż państwo członkowskie Unii Europejskiej, jeżeli taki jej charakter został potwierdzony w planie lotu,
     - **b)** wojskowej, wykonywanej przez wojskowe statki powietrzne, Służby CelnoSkarbowej, Policji, Straży Granicznej, Żandarmerii Wojskowej, straży miejskiej i innych służb ochrony bezpieczeństwa i porządku publicznego,
     - **c)** związanej z działaniami poszukiwawczo-ratowniczymi, przeciwpożarowej i gaśniczej, z pomocą humanitarną lub służb ratowniczych, jeżeli jest ona wykonywana na podstawie zezwolenia właściwego organu,
@@ -62,7 +64,8 @@ source: pdf
     - **g)** wykonywanej wyłącznie w celu przeprowadzenia badań naukowych lub sprawdzenia, przetestowania lub przeprowadzenia procesu certyfikacji statku powietrznego lub urządzenia pokładowego lub naziemnego,
     - **h)** wykonywanej przez statek powietrzny o maksymalnej certyfikowanej masie startowej poniżej 5700 kg,
     - **i)** wykonywanej w ramach zobowiązań z tytułu wykonywania obowiązków użyteczności publicznej zgodnie z rozporządzeniem Parlamentu Europejskiego i Rady (WE) nr 1008/2008 z dnia 24 września 2008 r.
-    - **j)** wykonywanej przez operatora statku powietrznego będącego przewoźnikiem lotniczym w rozumieniu ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze (Dz. U. z 2025 r. poz. 1431), który realizuje: – mniej niż 243 operacje lotnicze w każdym z trzech kolejnych czteromiesięcznych okresów w roku kalendarzowym, z zastrzeżeniem art. 95a, albo – operacje lotnicze, z których łączna roczna wielkość emisji wynosi mniej niż 10 000 Mg CO .
+    - **j)** wykonywanej przez operatora statku powietrznego będącego przewoźnikiem lotniczym w rozumieniu art. 2 pkt 16 ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze (Dz. U. z 2025 r. poz. 1431 i 1668 oraz z 2026 r.
+    - **k)** rozpoczynającej się na terytorium Zjednoczonego Królestwa Wielkiej Brytanii i Irlandii Północnej i kończącej się na terytorium państwa członkowskiego Unii Europejskiej lub państwa należącego do Europejskiego Porozumienia o Wolnym Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym, lub Konfederacji Szwajcarskiej.
 
 **Art. 3.** Ilekroć w ustawie jest mowa o:
 
@@ -70,20 +73,33 @@ source: pdf
 - **2)** biopaliwie – rozumie się przez to biopaliwo, o którym mowa w art. 3 pkt 23 rozporządzenia Komisji (UE) 2018/2066;
 - **3)** biopłynie – rozumie się przez to biopłyn, o którym mowa w art. 3 pkt 22 rozporządzenia Komisji (UE) 2018/2066;
 - **3a)** eksploatacji instalacji – rozumie się przez to użytkowanie instalacji zarówno w normalnym trybie działalności, jak i przy wydarzeniach nietypowych, o których mowa w art. 20 ust. 1 rozporządzenia Komisji (UE) 2018/2066, a także utrzymywanie w sprawności tej instalacji;
-- **4)** emisji – rozumie się przez to gazy cieplarniane wprowadzane do powietrza w wyniku działań człowieka, związanych z eksploatacją instalacji lub z wykonywaną operacją lotniczą;
+- **4)** emisji – rozumie się przez to uwolnienie gazów cieplarnianych w wyniku eksploatacji instalacji lub wykonywania operacji lotniczej lub operacji CORSIA;
 - **5)** gazach cieplarnianych – rozumie się przez to:
     - **a)** gazy: – dwutlenek węgla (CO ), – metan (CH ), – podtlenek azotu (N O), – fluorowęglowodory (HFCs), – perfluorowęglowodory (PFCs), – sześciofluorek siarki (SF ),
     - **b)** inne niż wymienione w lit. a gazowe składniki atmosfery zarówno naturalne, jak i antropogeniczne, które pochłaniają i reemitują promieniowanie podczerwone;
 
-- **6)** grupie kapitałowej – rozumie się przez to grupę kapitałową, o której mowa w art. 3 ust. 1 pkt 44 ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2023 r. poz. 120, z późn. zm. );
+- **6)** grupie kapitałowej – rozumie się przez to grupę kapitałową, o której mowa w art. 3 ust. 1 pkt 44 ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2026 r. poz. 522, 640, 644 i 1206);
 - **7)** instalacji – rozumie się przez to stacjonarne urządzenie techniczne lub zespół takich urządzeń, w których są prowadzone jedno lub więcej działań określonych w załączniku nr 1 do ustawy oraz wszelkie inne czynności posiadające bezpośredni techniczny związek ze wskazanymi działaniami prowadzonymi w danym miejscu, które powodują emisję lub mają wpływ na jej wielkość;
 - **8)** instalacji nowej – rozumie się przez to instalację, która po raz pierwszy uzyskała zezwolenie na emisję gazów cieplarnianych w okresie rozpoczynającym się 3 miesiące przed terminem przedłożenia wykazu, o którym mowa w art. 26d ust. 3, i kończącym się 3 miesiące przed terminem przedłożenia kolejnego wykazu;
 - **9)** instalacji wytwarzającej energię elektryczną – rozumie się przez to instalację, która po dniu 31 grudnia 2004 r. wytwarzała energię elektryczną przeznaczoną do sprzedaży osobom trzecim, i w której nie prowadzi się innych rodzajów działań określonych w załączniku nr 1 do ustawy niż spalanie paliw;
-- **10)** jednostce poświadczonej redukcji emisji – rozumie się przez to jednostkę poświadczonej redukcji emisji w rozumieniu art. 2 pkt 12 ustawy z dnia 17 lipca 2009 r. o systemie zarządzania emisjami gazów cieplarnianych i innych substancji (Dz. U. z 2022 r. poz. 673 oraz z 2024 r. poz. 834 i 1940);
+- **10)** jednostce poświadczonej redukcji emisji – rozumie się przez to jednostkę poświadczonej redukcji emisji w rozumieniu art. 2 pkt 12 ustawy z dnia 17 lipca 2009 r. o systemie zarządzania emisjami gazów cieplarnianych i innych substancji (Dz. U. z 2026 r. poz. 526 i 1157);
 - **11)** jednostce redukcji emisji – rozumie się przez to jednostkę redukcji emisji w rozumieniu art. 2 pkt 14 ustawy z dnia 17 lipca 2009 r. o systemie zarządzania emisjami gazów cieplarnianych i innych substancji;
+- **11a)** kwalifikującym się paliwie lotniczym – rozumie się przez to kwalifikujące się paliwo lotnicze wymienione w załączniku do rozporządzenia delegowanego Komisji (UE) 2025/723 z dnia 6 lutego 2025 r. uzupełniającego dyrektywę 2003/87/WE Parlamentu Europejskiego i Rady poprzez ustanowienie szczegółowych zasad corocznego obliczania różnic w cenie między kwalifikującymi się paliwami lotniczymi a naftą kopalną oraz przydzielania uprawnień w ramach EU ETS na wykorzystanie kwalifikujących się paliw lotniczych (Dz. Urz. UE L 2025/723 z 16.04.2025), zwanego dalej „rozporządzeniem Komisji (UE) 2025/723”;
 - **12)** okresie rozliczeniowym – rozumie się przez to okres od dnia 1 stycznia 2013 r. do dnia 31 grudnia 2020 r. oraz każdy następujący po nim dziesięcioletni okres;
-- **13)** operacji lotniczej – rozumie się przez to lot statku powietrznego, który rozpoczyna się lub kończy na terytorium państwa członkowskiego Unii Europejskiej, Europejskiego Porozumienia o Wolnym Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym lub Konfederacji Szwajcarskiej;
-- **14)** operatorze statku powietrznego – rozumie się przez to podmiot, który użytkuje statek powietrzny w czasie wykonywania operacji lotniczej lub właściciela statku powietrznego w przypadku gdy podmiot ten nie jest znany lub nie został wskazany przez właściciela statku powietrznego, jeżeli: ustanawiającej system handlu przydziałami emisji gazów cieplarnianych we Wspólnocie oraz zmieniającej dyrektywę Rady 96/61/WE (Dz. Urz. UE L 275 z 25.10.2003, str. 32, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 15, t. 7, str. 631), zwanej dalej „dyrektywą 2003/87/WE” lub
+- **12a)** operacji CORSIA – rozumie się przez to lot międzynarodowy w rozumieniu art. 2 pkt 1 rozporządzenia wykonawczego Komisji (UE) 2024/1879 z dnia 9 lipca 2024 r. ustanawiającego zasady stosowania dyrektywy 2003/87/WE Parlamentu Europejskiego i Rady w odniesieniu do obliczania wymogów dotyczących kompensacji do celów mechanizmu CORSIA (Dz. Urz. UE L 2024/1879 z 10.07.2024), zwanego dalej „rozporządzeniem Komisji (UE) 2024/1879”, z wyłączeniem lotu:
+    - **a)** państwowego,
+    - **b)** z pomocą humanitarną,
+    - **c)** medycznego,
+    - **d)** wojskowego,
+    - **e)** przeciwpożarowego,
+    - **f)** poprzedzającego lot z pomocą humanitarną, medyczny lub przeciwpożarowy lub następującego po nich, wykonywanego tym samym samolotem i wymaganego do przeprowadzenia tych działań humanitarnych, medycznych lub przeciwpożarowych lub do zmiany położenia samolotu po tych działaniach, aby mógł podjąć kolejne działania;
+
+- **13)** operacji lotniczej – rozumie się przez to lot statku powietrznego, który rozpoczyna się lub kończy się na terytorium państwa należącego do Europejskiego Obszaru Gospodarczego lub Konfederacji Szwajcarskiej;
+- **13a)** operatorze CORSIA – rozumie się przez to podmiot, który użytkuje samolot w czasie wykonywania operacji CORSIA, albo właściciela tego samolotu, w przypadku gdy podmiot ten nie jest znany lub nie został wskazany przez właściciela samolotu, jeżeli:
+    - **a)** posiada certyfikat upoważniający do wykonywania działalności gospodarczej z wykorzystaniem samolotów, o której mowa w art. 160 ust. 3 pkt 1 ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze, lub jest użytkownikiem statku powietrznego w rozumieniu art. 2 pkt 3 tej ustawy oraz
+    - **b)** podczas tych operacji łączna roczna wielkość emisji dwutlenku węgla (CO ) przekracza 10 000 Mg przy użytkowaniu samolotów o maksymalnej certyfikowanej masie startowej większej niż 5700 kg;
+
+- **14)** operatorze statku powietrznego – rozumie się przez to podmiot, który użytkuje statek powietrzny w czasie wykonywania operacji lotniczej lub właściciela tego statku powietrznego w przypadku gdy podmiot ten nie jest znany lub nie został wskazany przez właściciela statku powietrznego, jeżeli: ustanawiającej system handlu przydziałami emisji gazów cieplarnianych we Wspólnocie oraz zmieniającej dyrektywę Rady 96/61/WE (Dz. Urz. UE L 275 z 25.10.2003, str. 32, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 15, t. 7, str. 631), zwanej dalej „dyrektywą 2003/87/WE” lub
     - **a)** Rzeczpospolita Polska została dla tego operatora wskazana jako administrujące państwo członkowskie w rozporządzeniu Komisji Europejskiej wydanym w związku z art. 18a ust. 3 dyrektywy 2003/87/WE Parlamentu Europejskiego i Rady z dnia 13 października 2003 r.
     - **b)** posiada koncesję na podjęcie i wykonywanie działalności gospodarczej w zakresie przewozu lotniczego, o której mowa w art. 164 ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze, lub
     - **c)** posiada certyfikat upoważniający operatora statku powietrznego do wykonywania działalności gospodarczej przy użyciu statków powietrznych, o którym mowa w art. 160 ustawy określonej w lit. b, lub
@@ -95,47 +111,53 @@ source: pdf
 - **15)** (uchylony)
 - **16)** prowadzącym instalację – rozumie się przez to osobę fizyczną, osobę prawną lub jednostkę organizacyjną niebędącą osobą prawną, która posiada tytuł prawny do władania instalacją w celu jej eksploatacji;
 - **17)** rejestrze Unii – rozumie się przez to rejestr Unii, o którym mowa w art. 4 rozporządzenia delegowanego Komisji (UE) 2019/1122 z dnia 12 marca 2019 r. uzupełniającego dyrektywę 2003/87/WE Parlamentu Europejskiego i Rady w odniesieniu do funkcjonowania rejestru Unii (Dz. Urz. UE L 177 z 02.07.2019, str. 3 oraz Dz. Urz. UE L 177 z 02.07.2019, str. 66), zwanego dalej „rozporządzeniem Komisji (UE) 2019/1122”;
+- **17a)** skutkach innych niż emisja dwutlenku węgla (CO ) – rozumie się przez to skutki wprowadzenia do powietrza w wyniku spalania paliwa:
+    - **a)** tlenków azotu (NO ),
+    - **b)** cząsteczek sadzy,
+    - **c)** utlenionych związków siarki (SO ),
+    - **d)** pary wodnej (H O), w tym smug kondensacyjnych – w związku z wykonywaniem operacji lotniczej;
+
 - **18)** spalaniu – rozumie się przez to każde utlenianie paliwa, niezależnie od sposobu wykorzystania uzyskanej w tym procesie energii cieplnej, elektrycznej lub mechanicznej, oraz wszelkie inne bezpośrednio z tym związane czynności, w tym przemywanie gazów odlotowych;
 - **19)** statku powietrznym – rozumie się przez to statek powietrzny w rozumieniu art. 2 pkt 1 ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze;
-- **20)** tonokilometrze – rozumie się przez to 1 Mg ładunku handlowego, stanowiącego łączną masę towarów, przesyłek pocztowych i pasażerów, przewiezionego na odległość 1 km;
-- **21)** tytule prawnym – rozumie się przez to tytuł prawny, o którym mowa w art. 3 pkt 41 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2025 r. poz. 647 i 1080);
+- **20)** (uchylony)
+- **21)** tytule prawnym – rozumie się przez to tytuł prawny, o którym mowa w art. 3 pkt 41 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2025 r. poz. 647, z późn. zm. );
 - **22)** uprawnieniu do emisji – rozumie się przez to uprawnienie do wprowadzania do powietrza ekwiwalentu, w rozumieniu art. 2 pkt 4 ustawy z dnia 17 lipca 2009 r. o systemie zarządzania emisjami gazów cieplarnianych i innych substancji, dwutlenku węgla (CO ) utworzone w ramach:
     - **a)** systemu lub
     - **b)** systemu handlu uprawnieniami do emisji gazów cieplarnianych Konfederacji Szwajcarskiej – które służy do rozliczania wielkości emisji w ramach każdego z tych systemów i którym można rozporządzać na zasadach określonych w ustawie;
 
 - **23)** weryfikatorze – rozumie się przez to:
-    - **a)** osobę prawną lub jednostkę organizacyjną niebędącą osobą prawną w rozumieniu art. 3 pkt 3 rozporządzenia wykonawczego Komisji (UE) 2018/2067 z dnia 19 grudnia 2018 r. w sprawie weryfikacji danych oraz akredytacji weryfikatorów na podstawie dyrektywy 2003/87/WE Parlamentu Europejskiego i Rady (Dz. Urz. UE L 334 z 31.12.2018, str. 94), zwanego dalej „rozporządzeniem Komisji (UE) 2018/2067”,
-    - **b)** osobę fizyczną, która uzyskała akredytację w innym niż Rzeczpospolita Polska państwie członkowskim Unii Europejskiej zgodnie z rozporządzeniem, o którym mowa w lit. a – która przeprowadza weryfikację zgodnie z rozporządzeniem, o którym mowa w lit. a;
+    - **a)** osobę prawną lub jednostkę organizacyjną niebędącą osobą prawną w rozumieniu art. 3 pkt 3 rozporządzenia wykonawczego Komisji (UE) 2018/2067 z dnia 19 grudnia 2018 r. w sprawie weryfikacji danych oraz akredytacji weryfikatorów na podstawie dyrektywy 2003/87/WE Parlamentu Europejskiego i Rady (Dz. Urz. UE L 334 z 31.12.2018, str. 94, z późn. zm.), zwanego dalej „rozporządzeniem Komisji (UE) 2018/2067”, a w przypadkach, o których mowa w art. 6 ust. 2 i art. 8 ust. 2 rozporządzenia delegowanego Komisji (UE) 2025/927 z dnia 20 maja 2025 r. uzupełniającego dyrektywę 2003/87/WE Parlamentu Europejskiego i Rady w odniesieniu do środków przyjętych przez Organizację Międzynarodowego Lotnictwa Cywilnego w odniesieniu do monitorowania, raportowania i weryfikacji emisji lotniczych w celu wdrożenia globalnego środka rynkowego i uchylającego rozporządzenie delegowane Komisji (UE) 2019/1603 (Dz. Urz. UE L 2025/927 z 31.07.2025), zwanego dalej „rozporządzeniem Komisji (UE) 2025/927” – akredytowaną także zgodnie z tymi przepisami,
+    - **b)** osobę fizyczną, która uzyskała akredytację w innym niż Rzeczpospolita Polska państwie członkowskim Unii Europejskiej zgodnie z przepisami rozporządzenia Komisji (UE) 2018/2067, a w przypadkach, o których mowa w art. 6 ust. 2 i art. 8 ust. 2 rozporządzenia Komisji (UE) 2025/927 – także akredytację, o której mowa w tych przepisach – która przeprowadza odpowiednio weryfikację w rozumieniu art. 3 pkt 4 rozporządzenia Komisji (UE) 2018/2067 albo weryfikację, o której mowa w art. 6 ust. 1 lub art. 8 ust. 1 rozporządzenia Komisji (UE) 2025/927;
 
 - **24)** zakładzie – rozumie się przez to zakład, o którym mowa w art. 3 pkt 48 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska;
 - **25)** zezwoleniu – rozumie się przez to decyzję zezwalającą na emisję gazów cieplarnianych z instalacji i określającą obowiązki prowadzącego instalację w zakresie monitorowania.
 
 **Art. 4.** Minister właściwy do spraw klimatu:
 
-- **1)** jest organem właściwym do wykonywania zadań wynikających z: w sprawie harmonogramu, kwestii administracyjnych oraz pozostałych aspektów sprzedaży na aukcji uprawnień do emisji gazów cieplarnianych na mocy dyrektywy 2003/87/WE Parlamentu Europejskiego i Rady ustanawiającej system handlu przydziałami emisji gazów cieplarnianych we Wspólnocie (Dz. Urz. UE L 302 z 18.11.2010, str. 1, z późn. zm.), zwanego dalej „rozporządzeniem Komisji (UE) nr 1031/2010”,
-    - **a)** rozporządzenia Komisji (UE) nr 1031/2010 z dnia 12 listopada 2010 r.
+- **1)** jest organem właściwym do wykonywania zadań wynikających z:
+    - **a)** rozporządzenia delegowanego Komisji (UE) 2023/2830 z dnia 17 października 2023 r. uzupełniającego dyrektywę 2003/87/WE Parlamentu Europejskiego i Rady przez ustanowienie przepisów dotyczących harmonogramu, kwestii administracyjnych oraz pozostałych aspektów sprzedaży na aukcji uprawnień do emisji gazów cieplarnianych (Dz. Urz. UE L 2023/2830 z 20.12.2023), zwanego dalej „rozporządzeniem Komisji (UE) 2023/2830”,
     - **b)** rozporządzenia Komisji (UE) 2018/2067,
     - **c)** rozporządzenia Komisji (UE) 2018/2066,
     - **d)** rozporządzenia Komisji (UE) 2019/1122,
     - **e)** rozporządzenia delegowanego Komisji (UE) 2019/331 z dnia 19 grudnia 2018 r. w sprawie ustanowienia przejściowych zasad dotyczących zharmonizowanego przydziału bezpłatnych uprawnień do emisji w całej Unii na podstawie art. 10a dyrektywy 2003/87/WE Parlamentu Europejskiego i Rady (Dz. Urz. UE L 59 z 27.02.2019, str. 8), zwanego dalej „rozporządzeniem Komisji (UE) 2019/331”,
-    - **f)** rozporządzenia delegowanego Komisji (UE) 2019/1603 z dnia 18 lipca 2019 r. uzupełniającego dyrektywę 2003/87/WE Parlamentu Europejskiego i Rady w odniesieniu do środków przyjętych przez Organizację Międzynarodowego Lotnictwa Cywilnego w odniesieniu do monitorowania, raportowania i weryfikacji emisji lotniczych w celu wdrożenia globalnego środka rynkowego (Dz. Urz. UE L 250 z 30.09.2019, str. 10), zwanego dalej „rozporządzeniem Komisji (UE) 2019/1603” – chyba że przepisy ustawy stanowią inaczej;
+    - **f)** rozporządzenia Komisji (UE) 2025/927 – chyba że przepisy ustawy stanowią inaczej;
 
 - **2)** pełni funkcję punktu kontaktowego, o którym mowa w art. 70 ust. 2 rozporządzenia Komisji (UE) 2018/2067;
 - **3)** prowadzi koordynację, o której mowa w art. 10 rozporządzenia Komisji (UE) 2018/2066.
 
 **Art. 5.**
 
-1. Organy Inspekcji Ochrony Środowiska, zwane dalej „organami Inspekcji”, wykonują zadania dotyczące kontroli przestrzegania przepisów w zakresie emisji objętych systemem i szacowania wielkości tych emisji z uwzględnieniem przepisów ustawy, z tym że:
+1. Organy Inspekcji Ochrony Środowiska, zwane dalej „organami Inspekcji”, wykonują zadania dotyczące kontroli przestrzegania przepisów w zakresie emisji objętych systemem i emisji z operacji CORSIA oraz szacowania wielkości tych emisji oraz skutków innych niż emisja dwutlenku węgla (CO ) z uwzględnieniem przepisów ustawy, z tym że:
 
 - **1)** wojewódzki inspektor ochrony środowiska jest właściwy ze względu na:
     - **a)** miejsce wprowadzania do środowiska gazów cieplarnianych objętych systemem określone w pozwoleniu, o którym mowa w art. 181 ust. 1 pkt 1 lub 2 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska – w sprawach wykonywania zadań związanych z emisją z instalacji,
-    - **b)** siedzibę lub miejsce zamieszkania operatora statku powietrznego na terytorium Rzeczypospolitej Polskiej – w sprawach wykonywania zadań związanych z emisją z operacji lotniczych;
+    - **b)** siedzibę lub miejsce zamieszkania operatora statku powietrznego lub operatora CORSIA na terytorium Rzeczypospolitej Polskiej – w sprawach wykonywania zadań związanych z emisją z operacji lotniczych, ze skutkami innymi niż emisja dwutlenku węgla (CO ) lub emisją z operacji CORSIA;
 
-- **2)** Główny Inspektor Ochrony Środowiska wykonuje zadania związane z emisją z operacji lotniczych – w przypadku operatorów statków powietrznych niemających siedziby lub miejsca zamieszkania na terytorium Rzeczypospolitej Polskiej.
+- **2)** Mazowiecki Wojewódzki Inspektor Ochrony Środowiska wykonuje zadania związane z emisją z operacji lotniczych oraz ze skutkami innymi niż emisja dwutlenku węgla (CO ) – w przypadku operatorów statków powietrznych niemających siedziby lub miejsca zamieszkania na terytorium Rzeczypospolitej Polskiej.
 
-2. Polskie Centrum Akredytacji działające na podstawie ustawy z dnia 13 kwietnia 2016 r. o systemach oceny zgodności i nadzoru rynku (Dz. U. z 2025 r. poz. 568) jest krajową jednostką akredytującą, o której mowa w art. 55 ust. 1 rozporządzenia Komisji (UE) 2018/2067, i wykonuje zadania tej jednostki określone w tym rozporządzeniu.
+2. Polskie Centrum Akredytacji działające na podstawie ustawy z dnia 13 kwietnia 2016 r. o systemach oceny zgodności i nadzoru rynku (Dz. U. z 2025 r. poz. 568) pełni funkcje krajowych jednostek akredytujących, o których mowa w art. 55 ust. 1 rozporządzenia Komisji (UE) 2018/2067 oraz art. 6 ust. 2 i art. 8 ust. 2 rozporządzenia Komisji (UE) 2025/927, i wykonuje zadania tych jednostek określone w tych rozporządzeniach.
 
-**Art. 6.** Minister właściwy do spraw klimatu w sprawach rozstrzyganych na podstawie ustawy jest organem wyższego stopnia, w rozumieniu przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572 oraz z 2025 r. poz. 769), w stosunku do:
+**Art. 6.** Minister właściwy do spraw klimatu w sprawach rozstrzyganych na podstawie ustawy jest organem wyższego stopnia, w rozumieniu przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691), w stosunku do:
 
 - **1)** marszałka województwa;
 - **2)** starosty;
@@ -181,10 +203,10 @@ source: pdf
 
 2. Wniosek o otwarcie rachunku obrotowego w rejestrze Unii może złożyć:
 
-- **1)** osoba fizyczna posiadająca miejsce zamieszkania na terytorium Rzeczypospolitej Polskiej lub wpisana do Centralnej Ewidencji i Informacji o Działalności Gospodarczej, o której mowa w ustawie z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy (Dz. U. z 2022 r. poz. 541, z 2024 r. poz. 1841 oraz z 2025 r. poz. 769),
-- **2)** osoba prawna lub jednostka organizacyjna niebędąca osobą prawną, wpisana do Krajowego Rejestru Sądowego, o którym mowa w ustawie z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym (Dz. U. z 2025 r. poz. 869) – będąca podatnikiem podatku od towarów i usług zarejestrowanym jako podatnik zgodnie z art. 96 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2025 r. poz. 775, 894, 896 i 1203) na terytorium Rzeczypospolitej Polskiej.
+- **1)** osoba fizyczna posiadająca miejsce zamieszkania na terytorium Rzeczypospolitej Polskiej lub wpisana do Centralnej Ewidencji i Informacji o Działalności Gospodarczej, o której mowa w ustawie z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy (Dz. U. z 2026 r. poz. 30, 507 i 734),
+- **2)** osoba prawna lub jednostka organizacyjna niebędąca osobą prawną, wpisana do Krajowego Rejestru Sądowego, o którym mowa w ustawie z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym (Dz. U. z 2025 r. poz. 869, z późn. zm. ) – będąca podatnikiem podatku od towarów i usług zarejestrowanym jako podatnik zgodnie z art. 96 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2026 r. poz. 1263 i 1270) na terytorium Rzeczypospolitej Polskiej.
 
-3. Przynajmniej jedna osoba wskazana we wniosku o otwarcie rachunku w rejestrze Unii jako upoważniony przedstawiciel, o którym mowa w art. 20 rozporządzenia Komisji (UE) 2019/1122, jest obowiązana posiadać miejsce zamieszkania na terytorium Rzeczypospolitej Polskiej.
+3. Przynajmniej jedna osoba wskazana we wniosku o otwarcie rachunku obrotowego w rejestrze Unii jako upoważniony przedstawiciel, o którym mowa w art. 20 rozporządzenia Komisji (UE) 2019/1122, jest obowiązana posiadać miejsce zamieszkania na terytorium Rzeczypospolitej Polskiej.
 
 4. Do wniosku o otwarcie rachunku w rejestrze Unii, oprócz dokumentów i informacji określonych w załącznikach III, IV i VI–VIII do rozporządzenia Komisji (UE) 2019/1122, dołącza się dowód wniesienia opłaty za otwarcie rachunku.
 
@@ -257,7 +279,7 @@ source: pdf
 
 5. Opłaty rocznej nie wnosi się za rok, w którym wniesiono opłatę za otwarcie rachunku.
 
-6. Obowiązek wniesienia opłaty rocznej ustaje, gdy emisja zostanie rozliczona zgodnie z art. 92 ust. 1 albo 5, a saldo rachunku jest zerowe, jednak nie wcześniej niż w roku następującym po roku, w którym stwierdzono wygaśnięcie zezwolenia.
+6. Obowiązek wniesienia opłaty rocznej ustaje, gdy emisja zostanie rozliczona zgodnie z art. 92 ust. 1 albo 5, a saldo rachunku jest zerowe, jednak niewcześniej niż w roku następującym po roku, w którym stwierdzono wygaśnięcie zezwolenia.
 
 7. W przypadku rachunku innego niż rachunek posiadania operatora i rachunek posiadania operatora statków powietrznych obowiązek wniesienia opłaty rocznej ustaje w roku następującym po roku, w którym posiadacz rachunku w rejestrze Unii złożył do Krajowego ośrodka wniosek o jego zamknięcie, o ile saldo tego rachunku jest zerowe.
 
@@ -295,7 +317,7 @@ source: pdf
 
 **Art. 17.**
 
-1. Uprawnienia do emisji przydzielane instalacjom na podstawie przepisów niniejszej ustawy są uprawnieniami do emisji ogólnych w rozumieniu art. 3 pkt 8 rozporządzenia Komisji (UE) 2019/1122.
+1. (uchylony)
 
 2. Wykaz instalacji i liczba uprawnień do emisji przydzielanych na poszczególne okresy, o których mowa w art. 2 pkt 15 rozporządzenia Komisji (UE) 2019/331, są ustalane na zasadach określonych w przepisach tego rozporządzenia i są ogłaszane na podstawie art. 26e ust. 3, art. 59 ust. 5 i art. 70a ust. 5.
 
@@ -305,31 +327,28 @@ source: pdf
 
 5. Krajowy ośrodek w terminie do dnia 31 lipca każdego roku przekazuje marszałkowi województwa informację o liczbie uprawnień do emisji:
 
-- **1)** wydanych w roku poprzednim na rachunek posiadania operatora albo na rachunek posiadania operatora statków powietrznych w rejestrze Unii;
-- **2)** zwróconych w roku poprzednim na podstawie art. 18 ust. 2 przez prowadzącego instalację albo operatora statków powietrznych.
+- **1)** wydanych w roku poprzednim na rachunek posiadania operatora w rejestrze Unii;
+- **2)** zwróconych w roku poprzednim na podstawie art. 18 ust. 2 przez prowadzącego instalację.
 
 6. Informacja, o której mowa w ust. 5, zawiera:
 
-- **1)** imię i nazwisko albo nazwę prowadzącego instalację albo operatora statku powietrznego;
-- **2)** w przypadku instalacji – jej oznaczenie;
+- **1)** imię i nazwisko albo nazwę prowadzącego instalację oraz jej oznaczenie;
+- **2)** (uchylony)
 - **3)** w przypadku, o którym mowa w ust. 5 pkt 1 – liczbę wydanych uprawnień do emisji ze wskazaniem roku, na który zostały przydzielone;
 - **3a)** w przypadku, o którym mowa w ust. 5 pkt 2 – liczbę uprawnień do emisji zwróconych wraz ze wskazaniem roku, za który dokonano zwrotu;
 - **4)** datę wydania albo datę zwrotu uprawnień do emisji.
 
 **Art. 18.**
 
-1. Uprawnienia do emisji wydane na rachunek posiadania operatora oraz rachunek posiadania operatora statków powietrznych w rejestrze Unii w liczbie większej niż określona w informacji, o której mowa w:
+1. Uprawnienia do emisji wydane na rachunek posiadania operatora w rejestrze Unii w liczbie większej niż ostateczna roczna liczba uprawnień do emisji lub dostosowana ostateczna roczna liczba uprawnień do emisji na dany rok, zwane dalej „nadmiarowo wydanymi uprawnieniami do emisji”, podlegają zwrotowi.
 
-- **1)** art. 64b ust. 8, lub wynikająca ze zmian tej informacji – w odniesieniu do prowadzącego instalację albo
-- **2)** art. 48 ust. 1 pkt 2 – w odniesieniu do operatora statków powietrznych – zwane dalej „nadmiarowo wydanymi uprawnieniami do emisji”, podlegają zwrotowi.
+2. Krajowy ośrodek wzywa prowadzącego instalację do zwrotu nadmiarowo wydanych uprawnień do emisji. Prowadzący instalację zwraca nadmiarowo wydane uprawnienia do emisji w terminie 30 dni od dnia doręczenia wezwania.
 
-2. Krajowy ośrodek występuje z wnioskiem o zwrot nadmiarowo wydanych uprawnień do emisji do prowadzącego instalację oraz do operatora statków powietrznych. Prowadzący instalację oraz operator statków powietrznych zwracają nadmiarowo wydane uprawnienia do emisji w terminie 30 dni od dnia otrzymania wniosku.
-
-3. Jeżeli prowadzący instalację albo operator statków powietrznych nie zwrócą nadmiarowo wydanych uprawnień do emisji w terminie, o którym mowa w ust. 2, Krajowy ośrodek przekazuje ministrowi właściwemu do spraw klimatu informację o prowadzącym instalację oraz operatorze statków powietrznych, który nie dopełnił obowiązku zwrotu.
+3. Jeżeli prowadzący instalację nie zwróci nadmiarowo wydanych uprawnień do emisji w terminie, o którym mowa w ust. 2, Krajowy ośrodek przekazuje ministrowi właściwemu do spraw klimatu informację o prowadzącym instalację, który nie dopełnił obowiązku zwrotu.
 
 4. Informacja, o której mowa w ust. 3, zawiera:
 
-- **1)** imię i nazwisko albo nazwę prowadzącego instalację albo operatora statków powietrznych, ich adres miejsca zamieszkania albo adres siedziby;
+- **1)** imię i nazwisko albo nazwę prowadzącego instalację, jego adres miejsca zamieszkania albo adres siedziby;
 - **2)** liczbę nadmiarowo wydanych uprawnień do emisji, które nie zostały zwrócone.
 
 5. Minister właściwy do spraw klimatu wydaje decyzję w sprawie zwrotu równowartości nadmiarowo wydanych uprawnień do emisji, określając kwotę podlegającą zwrotowi oraz termin jej uiszczenia.
@@ -338,9 +357,9 @@ source: pdf
 
 **Art. 19.**
 
-1. Do kwoty, o której mowa w art. 18 ust. 5, stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111, z późn. zm. ).
+1. Do kwoty, o której mowa w art. 18 ust. 5, stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622, z późn. zm. ).
 
-2. Kwota, o której mowa w art. 18 ust. 5, podlega egzekucji administracyjnej w trybie przepisów ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2025 r. poz. 132, 620 i 1302).
+2. Kwota, o której mowa w art. 18 ust. 5, podlega egzekucji administracyjnej w trybie przepisów ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2026 r. poz. 268, 516, 739 i 1003).
 
 3. Należności wnoszone w związku z obowiązkiem zwrotu kwoty, o której mowa w art. 18 ust. 5, stanowią dochód budżetu państwa.
 
@@ -360,13 +379,13 @@ source: pdf
 
 2. Koszty weryfikacji raportu dotyczącego danych podstawowych, o którym mowa w art. 4 ust. 2 lit. a rozporządzenia Komisji (UE) 2019/331, ponosi prowadzący instalację.
 
-3. Jeżeli wniosek o przydział uprawnień do emisji nie spełnia wymogów, o których mowa w art. 4 rozporządzenia Komisji (UE) 2019/331, Krajowy ośrodek wzywa prowadzącego instalację do usunięcia braków w terminie nie dłuższym niż 14 dni od dnia doręczenia wezwania.
+3. Jeżeli wniosek o przydział uprawnień do emisji nie spełnia wymogów, o których mowa w art. 4 rozporządzenia Komisji (UE) 2019/331, Krajowy ośrodek wzywa prowadzącego instalację do usunięcia braków w terminie niedłuższym niż 14 dni od dnia doręczenia wezwania.
 
 **Art. 26c.**
 
 1. Krajowy ośrodek sprawdza wniosek o przydział uprawnień do emisji w zakresie kompletności danych oraz zgodności z przepisami rozporządzenia Komisji (UE) 2019/331 oraz z przepisami ustawy, a także z informacjami zawartymi w zezwoleniu, o którym mowa w art. 52 ust. 1, i pozwoleniach, o których mowa w art. 53 ust. 2 pkt 1.
 
-2. Jeżeli wniosek o przydział uprawnień do emisji zawiera braki lub uchybienia, Krajowy ośrodek wzywa prowadzącego instalację do ich usunięcia w terminie nie dłuższym niż 14 dni od dnia doręczenia wezwania.
+2. Jeżeli wniosek o przydział uprawnień do emisji zawiera braki lub uchybienia, Krajowy ośrodek wzywa prowadzącego instalację do ich usunięcia w terminie niedłuższym niż 14 dni od dnia doręczenia wezwania.
 
 **Art. 26d.**
 
@@ -374,7 +393,7 @@ source: pdf
 
 2. Krajowy ośrodek przekazuje ministrowi właściwemu do spraw klimatu projekt wykazu, o którym mowa w ust. 1.
 
-3. Minister właściwy do spraw klimatu przekazuje Komisji Europejskiej wykaz instalacji, dla których jest planowany przydział uprawnień do emisji na produkcję inną niż produkcja energii elektrycznej, nie później niż 15 miesięcy przed rozpoczęciem okresu, na który są przydzielane uprawnienia.
+3. Minister właściwy do spraw klimatu przekazuje Komisji Europejskiej wykaz instalacji, dla których jest planowany przydział uprawnień do emisji na produkcję inną niż produkcja energii elektrycznej, niepóźniej niż 15 miesięcy przed rozpoczęciem okresu, na który są przydzielane uprawnienia.
 
 **Art. 26e.**
 
@@ -392,7 +411,7 @@ source: pdf
 
 2. Plan metodyki monitorowania składa się na piśmie utrwalonym w postaci papierowej i w postaci elektronicznej. Plan metodyki monitorowania składa się w dwóch egzemplarzach, chyba że został złożony na piśmie utrwalonym w postaci elektronicznej, opatrzonym kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym.
 
-3. Plan metodyki monitorowania składa się nie później niż na 4 miesiące przed dniem rozpoczęcia normalnej działalności, o której mowa w art. 2 pkt 12 rozporządzenia Komisji (UE) 2019/331.
+3. Plan metodyki monitorowania składa się niepóźniej niż na 4 miesiące przed dniem rozpoczęcia normalnej działalności, o której mowa w art. 2 pkt 12 rozporządzenia Komisji (UE) 2019/331.
 
 4. Organ właściwy do wydania zezwolenia przekazuje Krajowemu ośrodkowi plan metodyki monitorowania w celu wydania opinii. Opinia zawiera ocenę przedłożonego planu w zakresie zgodności z wymaganiami określonymi w przepisach rozporządzenia Komisji (UE) 2019/331, a także w zakresie kompletności i przejrzystości zawartych w nim informacji i danych.
 
@@ -400,7 +419,7 @@ source: pdf
 
 6. Przy wydawaniu opinii, o której mowa w ust. 4, nie stosuje się przepisu art. 106 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego.
 
-7. Jeżeli plan metodyki monitorowania nie spełnia wymagań określonych w przepisach rozporządzenia Komisji (UE) 2019/331 lub zawiera niekompletne lub nieprzejrzyste informacje lub dane, Krajowy ośrodek wzywa prowadzącego instalację do poprawienia planu metodyki monitorowania lub do złożenia wyjaśnień w terminie nie dłuższym niż 21 dni od dnia doręczenia wezwania i powiadamia o tym organ właściwy do wydania zezwolenia.
+7. Jeżeli plan metodyki monitorowania nie spełnia wymagań określonych w przepisach rozporządzenia Komisji (UE) 2019/331 lub zawiera niekompletne lub nieprzejrzyste informacje lub dane, Krajowy ośrodek wzywa prowadzącego instalację do poprawienia planu metodyki monitorowania lub do złożenia wyjaśnień w terminie niedłuższym niż 21 dni od dnia doręczenia wezwania i powiadamia o tym organ właściwy do wydania zezwolenia.
 
 8. Prowadzący instalację składa poprawiony plan metodyki monitorowania lub wyjaśnienia do Krajowego ośrodka i organu właściwego do wydania zezwolenia.
 
@@ -444,7 +463,7 @@ source: pdf
 
 2. Za dzień faktycznego rozpoczęcia procesu inwestycyjnego uznaje się dzień, w którym zostały podjęte prace przygotowawcze związane z tym procesem.
 
-3. Uprawnienia do emisji przydzielone instalacji wytwarzającej energię elektryczną, w przypadku której proces inwestycyjny został faktycznie rozpoczęty najpóźniej w dniu 31 grudnia 2008 r., mogą zostać wydane tej instalacji od roku, w którym rozpoczęto eksploatację tej instalacji. Nie wydaje się uprawnień do emisji przydzielonych instalacji na lata poprzedzające rok, w którym rozpoczęto eksploatację instalacji. Uprawnienia, które nie zostały wydane instalacji wytwarzającej energię elektryczną do roku rozpoczęcia eksploatacji, zostają sprzedane w drodze aukcji po zakończeniu roku, w którym powinny były zostać wydane tej instalacji, nie później jednak niż do dnia 31 grudnia 2019 r.
+3. Uprawnienia do emisji przydzielone instalacji wytwarzającej energię elektryczną, w przypadku której proces inwestycyjny został faktycznie rozpoczęty najpóźniej w dniu 31 grudnia 2008 r., mogą zostać wydane tej instalacji od roku, w którym rozpoczęto eksploatację tej instalacji. Nie wydaje się uprawnień do emisji przydzielonych instalacji na lata poprzedzające rok, w którym rozpoczęto eksploatację instalacji. Uprawnienia, które nie zostały wydane instalacji wytwarzającej energię elektryczną do roku rozpoczęcia eksploatacji, zostają sprzedane w drodze aukcji po zakończeniu roku, w którym powinny były zostać wydane tej instalacji, niepóźniej jednak niż do dnia 31 grudnia 2019 r.
 
 3a. Prowadzący instalację wytwarzającą energię elektryczną, w przypadku której proces inwestycyjny został faktycznie rozpoczęty najpóźniej w dniu 31 grudnia 2008 r., jest obowiązany niezwłocznie poinformować, na piśmie utrwalonym w postaci papierowej albo w postaci elektronicznej, opatrzonym kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym, ministra właściwego do spraw klimatu o braku możliwości rozpoczęcia eksploatacji tej instalacji przed upływem roku kalendarzowego, do którego został przypisany przydział uprawnień. W przypadku przedłożenia powyższej informacji uprawnienia do emisji są kierowane do aukcji na zasadach określonych w ust. 3 zdanie drugie.
 
@@ -467,7 +486,7 @@ source: pdf
 
 **Art. 30.**
 
-1. Minister właściwy do spraw klimatu ogłasza, w drodze obwieszczenia, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” krajowy plan inwestycyjny sporządzony przez ministra właściwego do spraw energii na podstawie informacji przekazanych przez podmioty realizujące zadania inwestycyjne z uwzględnieniem potrzeby modernizacji i poprawy infrastruktury, wspierania czystych technologii, a także dywersyfikacji struktury energetycznej i źródeł dostaw, zatwierdzony przez Komisję Europejską w decyzjach, o których mowa w art. 29 ust. 1, niezwłocznie po jego zatwierdzeniu przez Komisję Europejską, uwzględniając poufność informacji stanowiących tajemnicę przedsiębiorstwa w rozumieniu ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji (Dz. U. z 2022 r. poz. 1233 oraz z 2025 r. poz. 794).
+1. Minister właściwy do spraw klimatu ogłasza, w drodze obwieszczenia, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” krajowy plan inwestycyjny sporządzony przez ministra właściwego do spraw energii na podstawie informacji przekazanych przez podmioty realizujące zadania inwestycyjne z uwzględnieniem potrzeby modernizacji i poprawy infrastruktury, wspierania czystych technologii, a także dywersyfikacji struktury energetycznej i źródeł dostaw, zatwierdzony przez Komisję Europejską w decyzjach, o których mowa w art. 29 ust. 1, niezwłocznie po jego zatwierdzeniu przez Komisję Europejską, uwzględniając poufność informacji stanowiących tajemnicę przedsiębiorstwa w rozumieniu ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji (Dz. U. z 2026 r. poz. 85).
 
 2. Krajowy plan inwestycyjny, o którym mowa w ust. 1, zawiera wykaz zadań inwestycyjnych, z określeniem dla każdego zadania inwestycyjnego w szczególności:
 
@@ -484,7 +503,7 @@ source: pdf
 
 - **1)** prowadzący instalację wytwarzającą energię elektryczną lub
 - **2)** grupa kapitałowa, do której należy prowadzący instalację wytwarzającą energię elektryczną, lub
-- **3)** operator systemu dystrybucyjnego lub operator systemu przesyłowego, w rozumieniu ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2024 r. poz. 266, z późn. zm. ).
+- **3)** operator systemu dystrybucyjnego lub operator systemu przesyłowego, w rozumieniu ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2026 r. poz. 43, 516, 607 i 900).
 
 2. W przypadku zadania inwestycyjnego realizowanego przez grupę kapitałową wyznacza się podmiot odpowiedzialny za realizację obowiązków sprawozdawczych wynikających z ustawy.
 
@@ -498,7 +517,7 @@ source: pdf
 
 3. Wskaźniki zgodności określa załącznik nr 2 do ustawy.
 
-4. Podmiot realizujący zadanie inwestycyjne ujęte w krajowym planie inwestycyjnym składa do ministra właściwego do spraw klimatu, nie później niż w terminie 3 miesięcy przed dniem rozpoczęcia realizacji zadania inwestycyjnego, wniosek o zatwierdzenie odpowiedniego dla realizacji danego zadania inwestycyjnego wskaźnika lub wskaźników zgodności.
+4. Podmiot realizujący zadanie inwestycyjne ujęte w krajowym planie inwestycyjnym składa do ministra właściwego do spraw klimatu, niepóźniej niż w terminie 3 miesięcy przed dniem rozpoczęcia realizacji zadania inwestycyjnego, wniosek o zatwierdzenie odpowiedniego dla realizacji danego zadania inwestycyjnego wskaźnika lub wskaźników zgodności.
 
 5. Wniosek, o którym mowa w ust. 4, zawiera w szczególności:
 
@@ -540,9 +559,9 @@ source: pdf
 
 **Art. 33.**
 
-1. Realizacja zadań inwestycyjnych ujętych w krajowym planie inwestycyjnym, stanowiących roboty budowlane w rozumieniu ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2025 r. poz. 418 i 1080) podlega kontroli przez organy nadzoru budowlanego.
+1. Realizacja zadań inwestycyjnych ujętych w krajowym planie inwestycyjnym, stanowiących roboty budowlane w rozumieniu ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2026 r. poz. 524, 605, 646 i 1161) podlega kontroli przez organy nadzoru budowlanego.
 
-2. Podmiot realizujący zadanie inwestycyjne składa wniosek o przeprowadzenie kontroli, o której mowa w ust. 1, nie rzadziej niż raz w okresie sprawozdawczym.
+2. Podmiot realizujący zadanie inwestycyjne składa wniosek o przeprowadzenie kontroli, o której mowa w ust. 1, nierzadziej niż raz w okresie sprawozdawczym.
 
 3. Kontrola, o której mowa w ust. 1, obejmuje sprawdzenie zgodności wykonywanych robót budowlanych z przepisami ustawy z dnia 7 lipca 1994 r. – Prawo budowlane i jest prowadzona na zasadach określonych w przepisach tej ustawy.
 
@@ -556,7 +575,7 @@ source: pdf
 
 3. Jeżeli przyczyną nieponiesienia kosztów inwestycyjnych jest wstrzymanie realizacji zadania inwestycyjnego, podmiot realizujący to zadanie informuje ministra właściwego do spraw klimatu o przyczynach wstrzymania oraz planowanym terminie wznowienia realizacji zadania inwestycyjnego w terminie, o którym mowa w ust. 1.
 
-4. Jeżeli w okresie sprawozdawczym podmiot realizujący zadanie inwestycyjne nie poniósł żadnych kosztów inwestycyjnych i nie wykorzystano nadwyżki kosztów inwestycyjnych, o których mowa w art. 38 ust. 3, wydanie uprawnień do emisji planowanych do przydzielenia na kolejny rok okresu rozliczeniowego zawiesza się, nie dłużej jednak niż na 4 lata okresu rozliczeniowego.
+4. Jeżeli w okresie sprawozdawczym podmiot realizujący zadanie inwestycyjne nie poniósł żadnych kosztów inwestycyjnych i nie wykorzystano nadwyżki kosztów inwestycyjnych, o których mowa w art. 38 ust. 3, wydanie uprawnień do emisji planowanych do przydzielenia na kolejny rok okresu rozliczeniowego zawiesza się, niedłużej jednak niż na 4 lata okresu rozliczeniowego.
 
 5. Niezłożenie sprawozdania rzeczowo-finansowego za pięć kolejnych okresów sprawozdawczych jest równoznaczne z zaprzestaniem realizacji zadania inwestycyjnego.
 
@@ -611,15 +630,15 @@ source: pdf
 
 **Art. 35.**
 
-1. Koszty inwestycyjne poniesione na realizację zadań inwestycyjnych związanych ze spełnieniem obowiązków wynikających z przepisów dotyczących promowania stosowania energii ze źródeł odnawialnych, z wyjątkiem kosztów sfinansowanych ze źródeł stanowiących pomoc publiczną, mogą zostać wykorzystane do zbilansowania z wartością planowanych do przydzielenia uprawnień do emisji po przekroczeniu przez Rzeczpospolitą Polską 15 % krajowego celu ogólnego w zakresie udziału energii ze źródeł odnawialnych w końcowym zużyciu energii brutto. Udział energii ze źródeł odnawialnych w końcowym zużyciu energii brutto ustala się na podstawie wyników badań statystycznych statystyki publicznej gromadzonych zgodnie z przepisami wydawanymi na podstawie ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2024 r. poz. 1799).
+1. Koszty inwestycyjne poniesione na realizację zadań inwestycyjnych związanych ze spełnieniem obowiązków wynikających z przepisów dotyczących promowania stosowania energii ze źródeł odnawialnych, z wyjątkiem kosztów sfinansowanych ze źródeł stanowiących pomoc publiczną, mogą zostać wykorzystane do zbilansowania z wartością planowanych do przydzielenia uprawnień do emisji po przekroczeniu przez Rzeczpospolitą Polską 15 % krajowego celu ogólnego w zakresie udziału energii ze źródeł odnawialnych w końcowym zużyciu energii brutto. Udział energii ze źródeł odnawialnych w końcowym zużyciu energii brutto ustala się na podstawie wyników badań statystycznych statystyki publicznej gromadzonych zgodnie z przepisami wydawanymi na podstawie ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2026 r. poz. 851).
 
-2. Koszty inwestycyjne wyraża się w złotych w cenach z 2010 r. z uwzględnieniem wskaźników cen nakładów inwestycyjnych ustalanych na podstawie komunikatu Prezesa Głównego Urzędu Statystycznego ogłaszanego na podstawie art. 15 ust. 5b ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2025 r. poz. 278, z późn. zm. ) za rok poprzedzający koniec okresu sprawozdawczego.
+2. Koszty inwestycyjne wyraża się w złotych w cenach z 2010 r. z uwzględnieniem wskaźników cen nakładów inwestycyjnych ustalanych na podstawie komunikatu Prezesa Głównego Urzędu Statystycznego ogłaszanego na podstawie art. 15 ust. 5b ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2026 r. poz. 554, 779, 846, 912 i 1123) za rok poprzedzający koniec okresu sprawozdawczego.
 
 3. Koszty inwestycyjne ponoszone w walutach obcych podlegają przeliczeniu na złote zgodnie z przepisami ustawy z dnia 29 września 1994 r. o rachunkowości.
 
 **Art. 36.**
 
-1. Sprawozdanie rzeczowo-finansowe jest weryfikowane przez biegłego rewidenta, o którym mowa w ustawie z dnia 11 maja 2017 r. o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym (Dz. U. z 2024 r. poz. 1035 i 1863).
+1. Sprawozdanie rzeczowo-finansowe jest weryfikowane przez biegłego rewidenta, o którym mowa w ustawie z dnia 11 maja 2017 r. o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym (Dz. U. z 2025 r. poz. 1891 oraz z 2026 r. poz. 640, 644 i 1206).
 
 2. Biegły rewident w ramach weryfikacji sprawozdania rzeczowo-finansowego sporządza opinię, w której poświadcza wysokość poniesionych kosztów inwestycyjnych kwalifikowanych do zbilansowania z wartością planowanych do przydzielenia uprawnień do emisji, z uwzględnieniem realizacji rzeczowych elementów zadania inwestycyjnego.
 
@@ -655,15 +674,15 @@ source: pdf
 
 **Art. 38.**
 
-1. Uprawnienia do emisji są wydawane instalacjom wytwarzającym energię elektryczną w liczbie stanowiącej równowartość poświadczonej w sprawozdaniu rzeczowo-finansowym wysokości poniesionych kosztów inwestycyjnych kwalifikowanych do zbilansowania z wartością uprawnień do emisji, jednak nie większej niż liczba uprawnień do emisji planowanych do przydzielenia tej instalacji na dany rok w przepisach wydanych na podstawie art. 29 ust. 1.
+1. Uprawnienia do emisji są wydawane instalacjom wytwarzającym energię elektryczną w liczbie stanowiącej równowartość poświadczonej w sprawozdaniu rzeczowo-finansowym wysokości poniesionych kosztów inwestycyjnych kwalifikowanych do zbilansowania z wartością uprawnień do emisji, jednak niewiększej niż liczba uprawnień do emisji planowanych do przydzielenia tej instalacji na dany rok w przepisach wydanych na podstawie art. 29 ust. 1.
 
 2. Wartość uprawnień do emisji, które mają być wydane na dany rok, ustala się na podstawie jednostkowej ceny uprawnienia do emisji określonej w Komunikacie Komisji nr 2011/C 99/03 według kursu euro, który wyniósł 4 zł.
 
-3. W przypadku gdy poświadczona w sprawozdaniu rzeczowo-finansowym wysokość poniesionych kosztów inwestycyjnych kwalifikowanych do zbilansowania z wartością uprawnień do emisji jest wyższa niż wartość uprawnień do emisji planowanych do przydzielenia instalacji na dany rok w przepisach wydanych na podstawie art. 29 ust. 1, nadwyżka kosztów inwestycyjnych może zostać wykorzystana do zbilansowania z wartością uprawnień do emisji w następnych latach okresu rozliczeniowego, jednak nie później niż do dnia 28 lutego 2020 r.
+3. W przypadku gdy poświadczona w sprawozdaniu rzeczowo-finansowym wysokość poniesionych kosztów inwestycyjnych kwalifikowanych do zbilansowania z wartością uprawnień do emisji jest wyższa niż wartość uprawnień do emisji planowanych do przydzielenia instalacji na dany rok w przepisach wydanych na podstawie art. 29 ust. 1, nadwyżka kosztów inwestycyjnych może zostać wykorzystana do zbilansowania z wartością uprawnień do emisji w następnych latach okresu rozliczeniowego, jednak niepóźniej niż do dnia 28 lutego 2020 r.
 
-4. W przypadku gdy poświadczona w sprawozdaniu rzeczowo-finansowym wysokość poniesionych kosztów inwestycyjnych kwalifikowanych do zbilansowania z wartością uprawnień do emisji jest niższa niż wartość uprawnień do emisji planowanych do przydzielenia instalacji na dany rok w przepisach wydanych na podstawie art. 29 ust. 1, uprawnienia do emisji, w liczbie która stanowi różnicę między liczbą uprawnień do emisji planowaną do przydzielenia na dany rok a liczbą uprawnień do emisji wydanych w tym roku instalacji, przenosi się na następne lata, nie dłużej jednak niż na 4 lata i nie później niż do dnia 28 lutego 2020 r.
+4. W przypadku gdy poświadczona w sprawozdaniu rzeczowo-finansowym wysokość poniesionych kosztów inwestycyjnych kwalifikowanych do zbilansowania z wartością uprawnień do emisji jest niższa niż wartość uprawnień do emisji planowanych do przydzielenia instalacji na dany rok w przepisach wydanych na podstawie art. 29 ust. 1, uprawnienia do emisji, w liczbie która stanowi różnicę między liczbą uprawnień do emisji planowaną do przydzielenia na dany rok a liczbą uprawnień do emisji wydanych w tym roku instalacji, przenosi się na następne lata, niedłużej jednak niż na 4 lata i niepóźniej niż do dnia 28 lutego 2020 r.
 
-5. Podmiot realizujący zadanie inwestycyjne jest obowiązany przedłożyć ministrowi właściwemu do spraw klimatu informację na piśmie utrwalonym w postaci papierowej albo w postaci elektronicznej, opatrzonym kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym, o terminie zaprzestania realizacji tego zadania albo o terminie jego zakończenia, nie później niż po upływie 21 dni od dnia zaprzestania realizacji zadania inwestycyjnego albo dnia jego zakończenia.
+5. Podmiot realizujący zadanie inwestycyjne jest obowiązany przedłożyć ministrowi właściwemu do spraw klimatu informację na piśmie utrwalonym w postaci papierowej albo w postaci elektronicznej, opatrzonym kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym, o terminie zaprzestania realizacji tego zadania albo o terminie jego zakończenia, niepóźniej niż po upływie 21 dni od dnia zaprzestania realizacji zadania inwestycyjnego albo dnia jego zakończenia.
 
 6. (uchylony) 6a. Podmiot realizujący zadanie inwestycyjne przedkłada ministrowi właściwemu do spraw klimatu informację o zmianie mocy wytwórczej instalacji wytwarzającej energię elektryczną w terminie 3 miesięcy od dnia zakończenia realizacji zadania. Informację przedkłada się na piśmie utrwalonym w postaci papierowej albo w postaci elektronicznej, opatrzonym kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym.
 
@@ -756,104 +775,43 @@ source: pdf
 
 4. Minister właściwy do spraw klimatu ogłasza raport, o którym mowa w ust. 2, uwzględniając poufność informacji stanowiących tajemnicę przedsiębiorstwa w rozumieniu ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji, w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego tego ministra.
 
-**Art. 43.** Krajowy ośrodek przekazuje sprawozdania albo informacje, o których mowa w art. 32 ust. 1 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2025 r. poz. 468) na zasadach i w trybie przepisów wydanych na podstawie art. 32 ust. 11 i art. 35 pkt 1 tej ustawy.
+**Art. 43.** Krajowy ośrodek przekazuje sprawozdania albo informacje, o których mowa w art. 32 ust. 1 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500) na zasadach i w trybie przepisów wydanych na podstawie art. 32 ust. 11 i art. 35 pkt 1 tej ustawy.
 
 **Art. 44.** Minister właściwy do spraw klimatu może przedłożyć Komisji Europejskiej na 2 lata przed zakończeniem okresu rozliczeniowego wniosek o wydłużenie okresu, w którym mogą być przydzielone uprawnienia do emisji na zasadach określonych w niniejszym rozdziale.
 
-#### Rozdział 7 Przydział uprawnień do emisji operatorom statków powietrznych
+#### Rozdział 7 (uchylony)
 
-**Art. 45.** Uprawnienia do emisji przydzielane operatorom statków powietrznych na podstawie przepisów niniejszego rozdziału są uprawnieniami do emisji lotniczych, o których mowa w art. 3 pkt 7 rozporządzenia Komisji (UE) 2019/1122.
+#### Rozdział 7a Przydział uprawnień do emisji w związku z wykorzystaniem kwalifikujących się paliw lotniczych w latach 2024–2030
 
-**Art. 46.**
+**Art. 48a.**
 
-1. Operator statku powietrznego składa do ministra właściwego do spraw klimatu wniosek o przydział uprawnień do emisji, nie później niż na 21 miesięcy przed dniem rozpoczęcia okresu rozliczeniowego. Wniosek złożony po upływie tego terminu pozostawia się bez rozpatrzenia.
+1. Operator statku powietrznego wykonujący zarobkowe przewozy lotnicze może wystąpić z wnioskiem o przydział uprawnień do emisji w związku z wykorzystaniem w poprzednim roku kalendarzowym kwalifikującego się paliwa lotniczego.
 
-2. Wniosek o przydział uprawnień do emisji podlega opłacie rejestracyjnej w wysokości 500 zł. Opłata jest wnoszona na rachunek urzędu obsługującego ministra właściwego do spraw klimatu i stanowi dochód budżetu państwa.
+2. Wniosek, o którym mowa w ust. 1, składa się do Krajowego ośrodka na formularzu raportu na temat wielkości emisji, o którym mowa w art. 82.
 
-3. Wniosek o przydział uprawnień do emisji zawiera:
+**Art. 48b.**
 
-- **1)** nazwę operatora statku powietrznego oraz oznaczenie jego adresu miejsca zamieszkania albo adresu siedziby;
-- **2)** oznaczenie okresu rozliczeniowego, którego dotyczy wniosek.
+1. Uprawnień do emisji w związku z wykorzystaniem kwalifikującego się paliwa lotniczego nie przydziela się w odniesieniu do emisji z operacji lotniczych, które nie podlegają obowiązkowi rozliczenia wielkości emisji, o którym mowa w art. 80 ust. 2.
 
-4. Do wniosku o przydział uprawnień do emisji dołącza się:
+2. Uprawnienia do emisji przydzielone w związku z wykorzystaniem kwalifikującego się paliwa lotniczego dotyczą operacji lotniczych wykonywanych w okresie od dnia 1 stycznia 2024 r. do dnia 31 grudnia 2030 r.
 
-- **1)** dowód uiszczenia opłaty rejestracyjnej;
-- **2)** raport dotyczący tonokilometrów pochodzących z wykonywanych operacji lotniczych, o którym mowa w art. 68 ust. 2 rozporządzenia Komisji (UE) 2018/2066, oraz sprawozdanie z weryfikacji tego raportu.
+**Art. 48c.**
 
-5. Jeżeli wniosek o przydział uprawnień do emisji nie spełnia wymogów formalnych, o których mowa w ust. 3 i 4, minister właściwy do spraw klimatu wzywa operatora statku powietrznego do usunięcia braków w terminie 14 dni od dnia doręczenia wezwania, pod rygorem pozostawienia wniosku bez rozpatrzenia.
+1. Krajowy ośrodek określa liczbę uprawnień do emisji w związku z wykorzystaniem kwalifikującego się paliwa lotniczego w odniesieniu do operatora statku powietrznego wykonującego zarobkowe przewozy lotnicze zgodnie z rozporządzeniem Komisji (UE) 2025/723 i przekazuje informację o tej liczbie ministrowi właściwemu do spraw klimatu w celu jej zgłoszenia Komisji Europejskiej.
 
-6. Minister właściwy do spraw klimatu przekazuje wnioski o przydział uprawnień do emisji do Komisji Europejskiej, nie później niż na 18 miesięcy przed dniem rozpoczęcia okresu rozliczeniowego.
+2. Minister właściwy do spraw klimatu przekazuje Krajowemu ośrodkowi informację o zaakceptowanej przez Komisję Europejską ostatecznej liczbie uprawnień do emisji, o których mowa w ust. 1, albo o potrzebie zastosowania współczynnika redukcji przydziału, o którym mowa w art. 6 ust. 5 rozporządzenia Komisji (UE) 2025/723.
 
-7. Minister właściwy do spraw klimatu, zgodnie z decyzją Komisji Europejskiej wydaną na podstawie art. 3e ust. 3 dyrektywy 2003/87/WE, w terminie 3 miesięcy od dnia podjęcia przez Komisję Europejską tej decyzji, oblicza:
+3. W przypadku zastosowania współczynnika redukcji przydziału, o którym mowa w art. 6 ust. 5 rozporządzenia Komisji (UE) 2025/723, Krajowy ośrodek oblicza ostateczną liczbę uprawnień do emisji, o których mowa w ust. 1, i przekazuje informację o tej liczbie ministrowi właściwemu do spraw klimatu w celu jej zgłoszenia Komisji Europejskiej.
 
-- **1)** całkowitą liczbę uprawnień do emisji przydzielonych na okres rozliczeniowy operatorowi statku powietrznego, którego wniosek o przydział uprawnień do emisji został przekazany do Komisji Europejskiej, mnożąc liczbę tonokilometrów podanych w tym wniosku przez wartość wzorca porównawczego ustalonego w decyzji;
-- **2)** liczbę uprawnień do emisji przydzielonych na każdy rok okresu rozliczeniowego operatorowi statku powietrznego, którego wniosek o przydział uprawnień do emisji został przekazany do Komisji Europejskiej, dzieląc całkowitą liczbę uprawnień do emisji, obliczoną zgodnie z pkt 1, przez liczbę lat okresu rozliczeniowego.
+4. Minister właściwy do spraw klimatu ogłasza w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego tego ministra informację o ostatecznej liczbie uprawnień do emisji przydzielonych operatorom statków powietrznych wykonującym zarobkowe przewozy lotnicze w związku z wykorzystaniem kwalifikującego się paliwa lotniczego na dany rok kalendarzowy.
 
-8. Całkowita liczba uprawnień do emisji przydzielonych operatorom statków powietrznych oraz liczba uprawnień do emisji przydzielonych operatorom statków powietrznych na każdy rok okresu rozliczeniowego podlegają zmniejszeniu proporcjonalnie do ograniczenia obowiązku rozliczenia emisji z operacji lotniczych wynikającego z art. 1 pkt 6 lit. c rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/2392 z dnia 13 grudnia 2017 r. zmieniającego dyrektywę 2003/87/WE w celu utrzymania obecnych ograniczeń zakresu zastosowania w odniesieniu do działań lotniczych i w celu przygotowania wdrożenia globalnego środka rynkowego po 2021 r. (Dz. Urz. UE L 350 z 29.12.2017, str. 7), zwanego dalej „rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2017/2392”.
-
-9. Liczba uprawnień do emisji przydzielonych operatorom statków powietrznych na każdy rok okresu rozliczeniowego, począwszy od dnia 1 stycznia 2021 r. podlega corocznie dostosowaniu za pomocą współczynnika liniowego, w sposób, o którym mowa w art. 1 pkt 6 lit. c rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/2392.
-
-**Art. 47.**
-
-1. Operator statku powietrznego może wystąpić z wnioskiem o przydział uprawnień do emisji z rezerwy, z której przydziela się uprawnienia do emisji dla operatorów statków powietrznych, zwanej dalej „specjalną rezerwą”.
-
-2. Uprawnienia do emisji ze specjalnej rezerwy przydziela się operatorowi statku powietrznego, w przypadku gdy:
-
-- **1)** rozpoczęcie wykonywania operacji lotniczych objętych systemem nastąpiło po zakończeniu roku monitorowania, o którym mowa w art. 81 ust. 2, i ich wykonywanie nie stanowi kontynuacji operacji lotniczych wykonywanych uprzednio przez innego operatora statku powietrznego albo
-- **2)** średnioroczny wzrost liczby tonokilometrów między rokiem monitorowania, o którym mowa w art. 81 ust. 2, a drugim rokiem okresu rozliczeniowego wynosi ponad 18 %, pod warunkiem że nie jest on następstwem operacji lotniczych wykonywanych uprzednio przez innego operatora statku powietrznego.
-
-3. Liczba uprawnień do emisji ze specjalnej rezerwy przydzielonych operatorowi statku powietrznego, który spełnia przesłankę, o której mowa w ust. 2 pkt 2, nie może przekroczyć 1 000 000 uprawnień do emisji w okresie rozliczeniowym.
-
-4. Wniosek o przydział uprawnień do emisji ze specjalnej rezerwy składa się do ministra właściwego do spraw klimatu nie później niż do dnia 30 czerwca w trzecim roku okresu rozliczeniowego. Wniosek złożony po upływie tego terminu pozostawia się bez rozpatrzenia.
-
-5. Wniosek o przydział uprawnień do emisji ze specjalnej rezerwy podlega opłacie rejestracyjnej w wysokości 500 zł. Opłata jest wnoszona na rachunek urzędu obsługującego ministra właściwego do spraw klimatu i stanowi dochód budżetu państwa.
-
-6. Do wniosku o przydział uprawnień do emisji ze specjalnej rezerwy stosuje się art. 46 ust. 3.
-
-7. Do wniosku o przydział uprawnień do emisji ze specjalnej rezerwy dołącza się:
-
-- **1)** dowody potwierdzające spełnienie przez operatora statku powietrznego przesłanki, o której mowa w ust. 2 pkt 1 albo pkt 2;
-- **2)** dowód wniesienia opłaty rejestracyjnej;
-- **3)** raport dotyczący tonokilometrów pochodzących z wykonywanych operacji lotniczych, o którym mowa w art. 68 ust. 2 rozporządzenia Komisji (UE) 2018/2066, oraz sprawozdanie z weryfikacji tego raportu.
-
-8. Wniosek o przydział uprawnień do emisji ze specjalnej rezerwy złożony przez operatora statku powietrznego spełniającego przesłankę, o której mowa w ust. 2 pkt 2, zawiera dodatkowo informacje o:
-
-- **1)** procentowym wzroście liczby tonokilometrów wykonanych przez operatora statku powietrznego między rokiem monitorowania, o którym mowa w art. 81 ust. 2, a drugim rokiem okresu rozliczeniowego;
-- **2)** całkowitym wzroście liczby tonokilometrów wykonanych przez operatora statku powietrznego między rokiem monitorowania, o którym mowa w art. 81 ust. 2, a drugim rokiem okresu rozliczeniowego;
-- **3)** całkowitym wzroście liczby tonokilometrów wykonanych przez operatora statku powietrznego między rokiem monitorowania, o którym mowa w art. 81 ust. 2, a drugim rokiem okresu rozliczeniowego, przekraczającym 18 %.
-
-9. Jeżeli wniosek o przydział uprawnień do emisji ze specjalnej rezerwy nie spełnia wymogów formalnych, o których mowa w ust. 6–8, minister właściwy do spraw klimatu wzywa operatora statku powietrznego do usunięcia braków w terminie 14 dni od dnia doręczenia wezwania, pod rygorem pozostawienia wniosku bez rozpatrzenia.
-
-10. Minister właściwy do spraw klimatu przekazuje do Komisji Europejskiej wnioski o przydział uprawnień do emisji ze specjalnej rezerwy nie później niż do dnia 31 grudnia w trzecim roku okresu rozliczeniowego.
-
-11. Minister właściwy do spraw klimatu, zgodnie z decyzją Komisji Europejskiej wydaną na podstawie art. 3f ust. 5 dyrektywy 2003/87/WE, w terminie 3 miesięcy od dnia podjęcia przez Komisję Europejską tej decyzji, oblicza:
-
-- **1)** całkowitą liczbę uprawnień do emisji przydzielonych ze specjalnej rezerwy na dany okres rozliczeniowy operatorowi statku powietrznego, którego wniosek o przydzielenie uprawnień do emisji ze specjalnej rezerwy został przekazany do Komisji Europejskiej;
-- **2)** liczbę uprawnień do emisji przydzielonych ze specjalnej rezerwy na każdy rok okresu rozliczeniowego operatorowi statku powietrznego, którego wniosek o przydzielenie uprawnień do emisji ze specjalnej rezerwy został przekazany do Komisji Europejskiej, dzieląc całkowitą liczbę uprawnień do emisji, o której mowa w pkt 1, przez liczbę lat pozostałych do końca okresu rozliczeniowego.
-
-12. Obliczenie całkowitej liczby uprawnień do emisji, o której mowa w ust. 11 pkt 1, następuje przez pomnożenie wartości wzorca porównawczego ustalonego w decyzji Komisji Europejskiej wydanej na podstawie art. 3f ust. 5 dyrektywy 2003/87/WE przez:
-
-- **1)** liczbę tonokilometrów wskazaną we wniosku o przydzielenie uprawnień do emisji ze specjalnej rezerwy w przypadku, o którym mowa w ust. 2 pkt 1;
-- **2)** liczbę tonokilometrów przekraczającą procentowy wzrost, o którym mowa w ust. 2 pkt 2, w przypadku, o którym mowa w tym przepisie.
-
-13. Całkowita liczba uprawnień do emisji przydzielonych operatorom statków powietrznych oraz liczba uprawnień do emisji przydzielonych operatorom statków powietrznych ze specjalnej rezerwy na każdy rok okresu rozliczeniowego podlegają zmniejszeniu proporcjonalnie do ograniczenia obowiązku rozliczenia emisji z operacji lotniczych wynikającego z art. 1 pkt 6 lit. c rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/2392.
-
-14. Liczba uprawnień do emisji przydzielonych operatorom statków powietrznych ze specjalnej rezerwy na każdy rok okresu rozliczeniowego, o której mowa w ust. 11 pkt 2, począwszy od dnia 1 stycznia 2021 r. podlega corocznie dostosowaniu za pomocą współczynnika liniowego, w sposób, o którym mowa w art. 1 pkt 6 lit. c rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/2392.
-
-**Art. 48.**
-
-1. Minister właściwy do spraw klimatu po dokonaniu obliczeń, o których mowa w art. 46 ust. 7–9 i art. 47 ust. 11, 13 i 14, ogłasza w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego tego ministra i przekazuje do Krajowego ośrodka informacje o:
-
-- **1)** całkowitej liczbie uprawnień do emisji przyznanych na okres rozliczeniowy operatorowi statku powietrznego;
-- **2)** liczbie uprawnień do emisji przyznanych operatorowi statku powietrznego na każdy rok okresu rozliczeniowego.
-
-2. Uprawnienia do emisji są wydawane operatorowi statku powietrznego, w terminie do dnia 30 czerwca każdego roku, w liczbie, jaka została określona w informacji, o której mowa w ust. 1 pkt 2.
+**Art. 48d.** Operator statku powietrznego wykonujący zarobkowe przewozy lotnicze, który otrzymał przydział uprawnień do emisji w związku z wykorzystaniem kwalifikującego się paliwa lotniczego, zapewnia widoczność wsparcia zgodnie z art. 8 rozporządzenia Komisji (UE) 2025/723.
 
 #### Rozdział 8 Aukcje uprawnień do emisji
 
 **Art. 49.**
 
-1. Liczbę uprawnień do emisji przeznaczonych do sprzedaży w drodze aukcji określa i ogłasza Komisja Europejska, zgodnie z art. 10 oraz art. 12 rozporządzenia Komisji (UE) nr 1031/2010.
+1. Liczbę uprawnień do emisji przeznaczonych do sprzedaży w drodze aukcji określa i ogłasza Komisja Europejska, zgodnie z art. 10–12 rozporządzenia Komisji (UE) 2023/2830.
 
 2. Środki uzyskane ze sprzedaży w drodze aukcji uprawnień do emisji stanowią dochód budżetu państwa.
 
@@ -875,7 +833,7 @@ source: pdf
 - **9)** 34 600 000 zł w roku 2033,
 - **10)** 35 400 000 zł w roku 2034 i każdym kolejnym roku – stanowią przychód Narodowego Funduszu.
 
-2c. 25 % środków uzyskanych ze sprzedaży w drodze aukcji uprawnień do emisji, z wyłączeniem środków, o których mowa w ust. 2a, i po wyłączeniu środków pieniężnych przeznaczonych na dodatki osłonowe, o których mowa w art. 16 ustawy z dnia 17 grudnia 2021 r. o dodatku osłonowym (Dz. U. z 2024 r. poz. 953 oraz z 2025 r. poz. 1302), począwszy od dnia 1 stycznia 2020 r., nie więcej niż 1766,9 mln zł w 2020 r. i nie więcej niż 988,18 mln zł w 2021 r., przekazuje się do Funduszu Rekompensat Pośrednich Kosztów Emisji, o którym mowa w art. 21 ust. 1 ustawy z dnia 19 lipca 2019 r. o systemie rekompensat dla sektorów i podsektorów energochłonnych (Dz. U. z 2024 r. poz. 1215 oraz z 2025 r. poz. 759).
+2c. 25 % środków uzyskanych ze sprzedaży w drodze aukcji uprawnień do emisji, z wyłączeniem środków, o których mowa w ust. 2a, i po wyłączeniu środków pieniężnych przeznaczonych na dodatki osłonowe, o których mowa w art. 16 ustawy z dnia 17 grudnia 2021 r. o dodatku osłonowym (Dz. U. z 2026 r. poz. 77), począwszy od dnia 1 stycznia 2020 r., niewięcej niż 1766,9 mln zł w 2020 r. i niewięcej niż 988,18 mln zł w 2021 r., przekazuje się do Funduszu Rekompensat Pośrednich Kosztów Emisji, o którym mowa w art. 21 ust. 1 ustawy z dnia 19 lipca 2019 r. o systemie rekompensat dla sektorów i podsektorów energochłonnych (Dz. U. z 2026 r. poz. 807).
 
 2d. Środki uzyskane ze sprzedaży w drodze aukcji uprawnień do emisji przekazuje się na wyodrębniony rachunek bankowy Narodowego Funduszu w wysokości:
 
@@ -885,50 +843,52 @@ source: pdf
 
 2e. W roku 2022 środki uzyskane ze sprzedaży w drodze aukcji uprawnień do emisji, z wyłączeniem środków przekazywanych na podstawie ust. 2c i 2d, środków, o których mowa w ust. 2b, oraz środków przekazywanych na podstawie art. 15 ust. 4 pkt 1 ustawy z dnia 26 stycznia 2022 r. o szczególnych rozwiązaniach służących ochronie odbiorców paliw gazowych w związku z sytuacją na rynku gazu (Dz. U. poz. 202, z późn. zm. ), podlegają przekazaniu do Funduszu Przeciwdziałania COVID19, o którym mowa w art. 65 ust. 1 ustawy z dnia 31 marca 2020 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych oraz niektórych innych ustaw (Dz. U. poz. 568, z późn. zm. ), do wysokości 10 000 000 000 zł.
 
-2f. W roku 2023 środki uzyskane ze sprzedaży w drodze aukcji uprawnień do emisji, z wyłączeniem środków przekazywanych na podstawie ust. 2c i 2d oraz środków, o których mowa w ust. 2b, mogą zostać przekazane w całości lub w części przez ministra właściwego do spraw klimatu, na wniosek Rady Ministrów, do Funduszu Przeciwdziałania COVID-19, o którym mowa w art. 65 ust. 1 ustawy z dnia 31 marca 2020 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych oraz niektórych innych ustaw. O terminie przekazania środków minister właściwy do spraw klimatu informuje ministra właściwego do spraw budżetu nie później niż 14 dni przed datą przekazania środków.
+2f. W roku 2023 środki uzyskane ze sprzedaży w drodze aukcji uprawnień do emisji, z wyłączeniem środków przekazywanych na podstawie ust. 2c i 2d oraz środków, o których mowa w ust. 2b, mogą zostać przekazane w całości lub w części przez ministra właściwego do spraw klimatu, na wniosek Rady Ministrów, do Funduszu Przeciwdziałania COVID-19, o którym mowa w art. 65 ust. 1 ustawy z dnia 31 marca 2020 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych oraz niektórych innych ustaw. O terminie przekazania środków minister właściwy do spraw klimatu informuje ministra właściwego do spraw budżetu niepóźniej niż 14 dni przed datą przekazania środków.
 
 2g. Środki, o których mowa w ust. 2f, nie stanowią dochodu budżetu państwa.
 
-3. Zasady sprzedaży uprawnień do emisji w drodze aukcji określa rozporządzenie Komisji (UE) nr 1031/2010.
+3. Zasady sprzedaży uprawnień do emisji w drodze aukcji określa rozporządzenie Komisji (UE) 2023/2830.
 
-4. Krajowy ośrodek pełni funkcję prowadzącego aukcję w rozumieniu art. 3 pkt 20 rozporządzenia Komisji (UE) 1031/2010.
+4. Krajowy ośrodek pełni funkcję prowadzącego aukcję w rozumieniu art. 3 pkt 20 rozporządzenia Komisji (UE) 2023/2830.
 
 5. Uprawnienia właścicielskie Skarbu Państwa w stosunku do uprawnień do emisji sprzedawanych w drodze aukcji wykonuje minister właściwy do spraw klimatu.
 
-6. Co najmniej połowę środków pieniężnych uzyskanych z aukcji uprawnień do emisji ogólnych w danym roku kalendarzowym lub ich równowartość przeznacza się przynajmniej na jeden spośród następujących celów:
+6. Środki pieniężne uzyskane z aukcji uprawnień do emisji w danym roku kalendarzowym, lub ich równowartość, przeznacza się przynajmniej na jeden spośród następujących celów:
 
 - **1)** redukcję emisji gazów cieplarnianych, w tym przez wkład na rzecz Globalnego Funduszu Efektywności Energetycznej oraz Energii Odnawialnej oraz na rzecz Funduszu Adaptacyjnego wprowadzonego w życie na konferencji w sprawie zmian klimatu w Poznaniu (COP 14 i COP/MOP 4), adaptację do skutków zmian klimatu oraz finansowanie prac badawczo-rozwojowych oraz projektów demonstracyjnych w zakresie zmniejszenia emisji i adaptacji do skutków zmian klimatu, w tym udział w inicjatywach realizowanych w ramach europejskiego strategicznego planu w dziedzinie technologii energetycznych i Europejskich Platform Technologicznych;
-- **2)** rozwój energii ze źródeł odnawialnych w celu realizacji zobowiązania Unii Europejskiej dotyczącego energii ze źródeł odnawialnych, jak również rozwój innych technologii przyczyniających się do przejścia do bezpiecznej i zrównoważonej gospodarki niskoemisyjnej oraz pomoc w realizacji zobowiązania Unii Europejskiej dotyczącego zwiększenia efektywności energetycznej do poziomu ustalonego w przepisach prawa Unii Europejskiej;
-- **3)** unikanie wylesiania oraz zwiększenie zalesiania i ponownego zalesiania w krajach rozwijających się, które ratyfikowały Ramową konwencję Narodów Zjednoczonych w sprawie zmian klimatu, sporządzoną w Nowym Jorku dnia 9 maja 1992 r. (Dz. U. z 1996 r. poz. 238 i 239); transfer technologii i ułatwienie adaptacji do niekorzystnych skutków zmian klimatu w tych krajach;
-- **4)** pochłanianie dwutlenku węgla (CO ) związane z zalesianiem oraz antropogenicznymi działaniami z zakresu gospodarki leśnej w Unii Europejskiej;
-- **5)** bezpieczne dla środowiska wychwytywanie i geologiczne składowanie dwutlenku węgla (CO ), w szczególności pochodzącego z elektrowni opalanych stałym paliwem kopalnym oraz z sektorów i podsektorów przemysłu, również w krajach trzecich;
-- **6)** finansowanie rozwiązań zachęcających do wprowadzania niskoemisyjnych oraz publicznych środków transportu;
+- **2)** rozwój energii elektrycznej z odnawialnych źródeł energii oraz rozwój elektroenergetycznych sieci przesyłowych w celu realizacji zobowiązania Unii Europejskiej dotyczącego energii ze źródeł odnawialnych oraz założeń dotyczących połączeń międzysystemowych, jak również rozwój innych technologii przyczyniających się do przejścia do bezpiecznej i zrównoważonej gospodarki niskoemisyjnej oraz pomoc w realizacji zobowiązania Unii Europejskiej dotyczącego zwiększenia efektywności energetycznej do poziomu ustalonego w przepisach prawa Unii Europejskiej, w tym w wytwarzaniu energii elektrycznej przez prosumentów energii odnawialnej i społeczności energetyczne działające w zakresie energii odnawialnej;
+- **3)** unikanie wylesiania, wspieranie ochrony i odtwarzania torfowisk, lasów i innych ekosystemów lądowych lub morskich, w tym środki przyczyniające się do ich ochrony i renaturalizacji oraz lepszego zarządzania nimi, zwłaszcza w odniesieniu do chronionych obszarów morskich, a także środki mające na celu zwiększenie zalesiania i ponownego zalesiania sprzyjających różnorodności biologicznej, w tym w krajach rozwijających się, które ratyfikowały Porozumienie paryskie do Ramowej konwencji Narodów Zjednoczonych w sprawie zmian klimatu, sporządzonej w Nowym Jorku dnia 9 maja 1992 r., przyjęte w Paryżu dnia 12 grudnia 2015 r. (Dz. U. z 2017 r. poz. 36), oraz środki mające na celu transfer technologii i ułatwienie adaptacji do niekorzystnych skutków zmian klimatu w tych krajach;
+- **4)** pochłanianie dwutlenku węgla (CO ) przez lasy i gleby w państwach członkowskich Unii Europejskiej;
+- **5)** bezpieczne dla środowiska wychwytywanie i geologiczne składowanie dwutlenku węgla (CO ), w szczególności pochodzącego z elektrowni opalanych stałym paliwem kopalnym oraz z sektorów i podsektorów przemysłu, również w krajach trzecich, a także innowacyjne technologie usuwania dwutlenku węgla (CO ), w tym bezpośrednie wychwytywanie go z powietrza i składowanie;
+- **6)** inwestowanie w formy transportu, które przyczyniają się w znacznym stopniu do dekarbonizacji sektora transportu, oraz w przyspieszenie przechodzenia na takie formy transportu, w tym rozwój: w sprawie zapewnienia równych warunków działania dla zrównoważonego transportu lotniczego (ReFuelEU Aviation) (Dz. Urz. UE L 2023/2405 z 31.10.2023, z późn. zm.);
+    - **a)** przyjaznych dla klimatu kolejowych przewozów pasażerskich i towarowych oraz usług i technologii autobusowych,
+    - **b)** środków służących dekarbonizacji sektora morskiego, w tym poprawie efektywności energetycznej statków i portów, oraz rozwój innowacyjnych technologii i infrastruktury w tym sektorze,
+    - **c)** zrównoważonych paliw alternatywnych, takich jak wodór i amoniak, które są produkowane ze źródeł odnawialnych, oraz bezemisyjnych technologii napędu,
+    - **d)** środków służących dekarbonizacji portów lotniczych zgodnie z rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2023/1804 z dnia 13 września 2023 r. w sprawie rozwoju infrastruktury paliw alternatywnych i uchylenia dyrektywy 2014/94/UE (Dz. Urz. UE L 234 z 22.09.2023, str. 1, z późn. zm.) oraz rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2023/2405 z dnia 18 października 2023 r.
+
 - **7)** finansowanie badań i rozwoju w zakresie efektywności energetycznej oraz czystych technologii w sektorach objętych systemem;
-- **8)** działania służące zwiększeniu efektywności energetycznej, finansowaniu modernizacji i rozbudowy systemów sieci ciepłowniczych i termomodernizacji budynków lub dostarczeniu wsparcia finansowego w celu uwzględnienia aspektów społecznych w przypadku gospodarstw domowych o niskich i średnich dochodach;
+- **8)** działania służące zwiększeniu efektywności energetycznej systemów ciepłowniczych i izolacji budynków oraz wspieranie systemów ciepłowniczych i chłodniczych wykorzystujących odnawialne źródła energii lub wspieranie gruntownej i stopniowej gruntownej renowacji budynków, w szczególności renowacji budynków o najgorszej charakterystyce energetycznej;
+- **8a)** udzielanie wsparcia finansowego w celu uwzględnienia aspektów społecznych w gospodarstwach domowych o niskich i średnich dochodach, w tym przez zmniejszenie obciążeń podatkowych i ukierunkowane obniżki ceł i opłat od energii elektrycznej z odnawialnych źródeł energii;
+- **8b)** finansowanie krajowych programów dywidend klimatycznych o potwierdzonym pozytywnym wpływie na środowisko udokumentowanym w sprawozdaniu, o którym mowa w art. 50 ust. 1;
 - **9)** (uchylony)
 - **10)** pokrywanie wydatków administracyjnych związanych z administrowaniem systemem przez Krajowy ośrodek oraz wydatków administracyjnych związanych z wykonywaniem przez Narodowy Fundusz zadań, o których mowa w art. 50e ust. 2;
 - **11)** finansowanie działań w związku ze zmianami klimatu, w tym działań związanych z przystosowaniem się do skutków tych zmian, w państwach trzecich wrażliwych na skutki zmian klimatu;
-- **12)** wspieranie, we współpracy z partnerami społecznymi, nabywania umiejętności i poszukiwania nowych miejsc pracy przez pracowników w celu niwelowania skutków przejścia do gospodarki niskoemisyjnej, w szczególności w regionach, których najbardziej dotyczy transformacja miejsc pracy.
+- **12)** wspieranie, we współpracy z partnerami społecznymi, nabywania umiejętności i poszukiwania nowych miejsc pracy przez pracowników w celu niwelowania skutków przejścia do gospodarki niskoemisyjnej, w szczególności w regionach, których najbardziej dotyczy transformacja miejsc pracy, a także inwestowanie w podnoszenie kwalifikacji i przekwalifikowanie pracowników, na których transformacja może mieć wpływ, w tym pracowników w transporcie morskim;
+- **13)** ograniczenie rezydualnego ryzyka ucieczki emisji w sektorach, o których mowa w załączniku I do rozporządzenia Parlamentu Europejskiego i Rady (UE) 2023/956 z dnia 10 maja 2023 r. ustanawiającego mechanizm dostosowywania cen na granicach z uwzględnieniem emisji CO (Dz. Urz. UE L 130 z 16.05.2023, str. 130, z późn. zm.), oraz wspieranie transformacji i propagowanie dekarbonizacji.
 
-6a. Środki pieniężne uzyskane z aukcji uprawnień do emisji lotniczych w danym roku kalendarzowym lub ich równowartość przeznacza się przynajmniej na jeden spośród następujących celów:
-
-- **1)** redukcję emisji gazów cieplarnianych, w tym przez wkład na rzecz Globalnego Funduszu Efektywności Energetycznej oraz Energii Odnawialnej oraz na rzecz Funduszu Adaptacyjnego wprowadzonego w życie na konferencji w sprawie zmian klimatu w Poznaniu (COP14 i COP/MOP4), adaptację do skutków zmian klimatu oraz finansowanie prac badawczo-rozwojowych oraz projektów demonstracyjnych w zakresie zmniejszenia emisji i adaptacji do skutków zmian klimatu, w tym udział w inicjatywach realizowanych w ramach europejskiego strategicznego planu w dziedzinie technologii energetycznych i Europejskich Platform Technologicznych;
-- **2)** unikanie wylesiania;
-- **3)** finansowanie rozwiązań zachęcających do wprowadzania niskoemisyjnych oraz publicznych środków transportu;
-- **4)** finansowanie badań i rozwoju w zakresie łagodzenia zmian klimatu i adaptacji do skutków tych zmian w dziedzinie aeronautyki i transportu lotniczego;
-- **5)** pokrywanie wydatków administracyjnych związanych z administrowaniem systemem przez Krajowy ośrodek.
+6a. (uchylony)
 
 7. Za realizację zasady wyrażonej w ust. 6 uznaje się również stosowanie polityk wsparcia podatkowego lub finansowego oraz polityk regulacyjnych wywierających wpływ na wsparcie finansowe działań wymienionych w ust. 6.
 
 **Art. 50.**
 
-1. Minister właściwy do spraw klimatu w porozumieniu z ministrem właściwym do spraw finansów publicznych przygotowuje corocznie sprawozdanie dotyczące wykorzystania w poprzedzającym roku kalendarzowym środków przeznaczonych na cele lub polityki, o których mowa w art. 49 ust. 6 i 7, z zachowaniem wymagań określonych w art. 19 ust. 2 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2018/1999 z dnia 11 grudnia 2018 r. w sprawie zarządzania unią energetyczną i działaniami w dziedzinie klimatu, zmiany rozporządzeń Parlamentu Europejskiego i Rady (WE) nr 663/2009 i (WE) nr 715/2009, dyrektyw Parlamentu Europejskiego i Rady 94/22/WE, 98/70/WE, 2009/31/WE, 2009/73/WE, 2010/31/UE, 2012/27/UE i 2013/30/UE, dyrektyw Rady 2009/119/WE i (EU) 2015/652 oraz uchylenia rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 525/2013 (Dz. Urz. UE L 328 z 21.12.2018, str. 1, Dz. Urz. UE L 85I z 27.03.2019, str. 66 oraz Dz. Urz. UE L 148 z 06.06.2019, str. 37).
+1. Minister właściwy do spraw klimatu w porozumieniu z ministrem właściwym do spraw finansów publicznych przygotowuje corocznie sprawozdanie dotyczące wykorzystania w poprzedzającym roku kalendarzowym środków z aukcji, lub ich równowartości, przeznaczonych na cele lub polityki, o których mowa w art. 49 ust. 6 i 7, z zachowaniem wymagań określonych w art. 19 ust. 2 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2018/1999 z dnia 11 grudnia 2018 r. w sprawie zarządzania unią energetyczną i działaniami w dziedzinie klimatu, zmiany rozporządzeń Parlamentu Europejskiego i Rady (WE) nr 663/2009 i (WE) nr 715/2009, dyrektyw Parlamentu Europejskiego i Rady 94/22/WE, 98/70/WE, 2009/31/WE, 2009/73/WE, 2010/31/UE, 2012/27/UE i 2013/30/UE, dyrektyw Rady 2009/119/WE i (EU) 2015/652 oraz uchylenia rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 525/2013 (Dz. Urz. UE L 328 z 21.12.2018, str. 1, z późn. zm.), określając w stosownych przypadkach, jakie dochody zostały wykorzystane i jakie działania zostały podjęte w celu wdrożenia zintegrowanego krajowego planu w dziedzinie energii i klimatu, przedłożonego zgodnie z art. 9 tego rozporządzenia, oraz terytorialnego planu sprawiedliwej transformacji przygotowanego zgodnie z art. 11 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2021/1056 z dnia 24 czerwca 2021 r. ustanawiającego Fundusz na rzecz Sprawiedliwej Transformacji (Dz. Urz. UE L 231 z 30.06.2021, str. 1, z późn. zm.).
 
 2. Minister właściwy do spraw klimatu uzgadnia sprawozdanie, o którym mowa w ust. 1, z członkami Rady Ministrów i przedstawia je do akceptacji Radzie Ministrów. Po zaakceptowaniu sprawozdania przez Radę Ministrów, minister właściwy do spraw klimatu przekazuje sprawozdanie, w terminie do dnia 31 lipca każdego roku, Komisji Europejskiej.
 
-3. W przypadku gdy wysokość wydatkowanych środków pieniężnych w danym roku kalendarzowym nie osiągnęła minimalnego poziomu wynikającego z art. 49 ust. 6 i 7, Rada Ministrów wskaże, w drodze uchwały, cele spośród wymienionych w art. 49 ust. 6, na które w kolejnych latach zostaną wydatkowane środki konieczne do osiągnięcia tego poziomu, biorąc pod uwagę potrzeby związane z redukcją gazów cieplarnianych i ochroną środowiska.
+3. W przypadku gdy wysokość wydatkowanych środków z aukcji, lub ich równowartości, zgodnie ze sprawozdaniem, o którym mowa w ust. 1, nie osiągnęła poziomu wynikającego z art. 49 ust. 6 i 7, Rada Ministrów wskaże, w drodze uchwały, do końca roku kalendarzowego, w którym przedłożono to sprawozdanie, cele spośród wymienionych w art. 49 ust. 6, na które w kolejnych latach zostaną wydatkowane środki konieczne do osiągnięcia tego poziomu, biorąc pod uwagę potrzeby związane z redukcją emisji gazów cieplarnianych i ochroną środowiska.
 
-4. Rada Ministrów podejmie uchwałę, o której mowa w ust. 3, nie później niż przed rozpoczęciem prac nad projektem ustawy budżetowej na rok kolejny.
+4. (uchylony)
 
 #### Rozdział 8a Krajowy system wdrażania Funduszu Modernizacyjnego
 
@@ -1106,7 +1066,7 @@ source: pdf
 
 4. Warunki zawieszenia wypłaty środków, o którym mowa w ust. 3, określa umowa, o której mowa w art. 50l ust. 1.
 
-5. Do zwrotu środków, o którym mowa w ust. 1, stosuje się przepisy ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2024 r. poz. 1568 i 1841 oraz z 2025 r. poz. 620, 1172 i 1302).
+5. Do zwrotu środków, o którym mowa w ust. 1, stosuje się przepisy ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2026 r. poz. 468, 473, 830, 1003 i 1046).
 
 **Art. 50o.** Koszty związane z wykonywaniem zadań Operatora Funduszu, w tym koszty ponoszone przez wojewódzkie fundusze ochrony środowiska i gospodarki wodnej na wykonywanie czynności składających się na realizację zadań, o których mowa w art. 50e ust. 5, są pokrywane ze środków zgromadzonych na rachunku bankowym, o którym mowa w art. 49 ust. 2d, a w przypadku gdy koszty te nie znajdują pokrycia z tych środków, są pokrywane w ramach zobowiązania, o którym mowa w art. 401c ust. 5 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska.
 
@@ -1169,7 +1129,7 @@ source: pdf
 - **3)** określenie instalacji oraz charakterystykę techniczną źródeł powstawania i miejsca emisji;
 - **4)** określenie rodzaju działalności prowadzonej w instalacji;
 - **5)** określenie rodzajów gazów cieplarnianych objętych zezwoleniem;
-- **6)** datę, od której ma zastosowanie plan monitorowania wielkości emisji, nie wcześniejszą niż data złożenia wniosku o wydanie zezwolenia, a w przypadkach, o których mowa w art. 16 ust. 1 akapit pierwszy rozporządzenia Komisji (UE) 2018/2066 – datę ustaloną na podstawie okoliczności, o których mowa w tym przepisie.
+- **6)** datę, od której ma zastosowanie plan monitorowania wielkości emisji, niewcześniejszą niż data złożenia wniosku o wydanie zezwolenia, a w przypadkach, o których mowa w art. 16 ust. 1 akapit pierwszy rozporządzenia Komisji (UE) 2018/2066 – datę ustaloną na podstawie okoliczności, o których mowa w tym przepisie.
 
 2. Organ właściwy do wydania zezwolenia, po zasięgnięciu opinii Krajowego ośrodka, w zezwoleniu zatwierdza:
 
@@ -1198,7 +1158,7 @@ source: pdf
 - **4)** łączenia albo podziału instalacji;
 - **5)** zaistnienia zdarzenia powodującego konieczność zmiany planu monitorowania wielkości emisji, jeżeli zmiana ta ma charakter zmiany istotnej w rozumieniu art. 15 ust. 3 rozporządzenia Komisji (UE) 2018/2066.
 
-2. W przypadku zmian lub zdarzeń, o których mowa w ust. 1 pkt 1–4, prowadzący instalację jest obowiązany wystąpić z wnioskiem o zmianę zezwolenia w terminie nie dłuższym niż 30 dni od dnia wystąpienia tych zmian lub zdarzeń. W przypadku zdarzenia, o którym mowa w ust. 1 pkt 5, prowadzący instalację jest obowiązany wystąpić z wnioskiem o zmianę zezwolenia przed wprowadzeniem planowanych zmian, a jeżeli zmian tych nie dało się zaplanować – niezwłocznie po ich wprowadzeniu.
+2. W przypadku zmian lub zdarzeń, o których mowa w ust. 1 pkt 1–4, prowadzący instalację jest obowiązany wystąpić z wnioskiem o zmianę zezwolenia w terminie niedłuższym niż 30 dni od dnia wystąpienia tych zmian lub zdarzeń. W przypadku zdarzenia, o którym mowa w ust. 1 pkt 5, prowadzący instalację jest obowiązany wystąpić z wnioskiem o zmianę zezwolenia przed wprowadzeniem planowanych zmian, a jeżeli zmian tych nie dało się zaplanować – niezwłocznie po ich wprowadzeniu.
 
 2a. (uchylony)
 
@@ -1273,7 +1233,7 @@ source: pdf
 
 **Art. 60.**
 
-1. Jeżeli prowadzący instalację powstałą w wyniku podziału albo łączenia nie jest następcą prawnym prowadzącego instalację ulegającą podziałowi albo łączeniu, prowadzący instalację ulegającą podziałowi albo łączeniu jest obowiązany do przekazania prowadzącemu instalację powstałą w wyniku podziału albo łączenia wszelkich informacji i dokumentów niezbędnych do sporządzenia raportu, o którym mowa w art. 80 ust. 3, oraz raportu, o którym mowa w art. 64 ust. 1 pkt 1.
+1. Jeżeli prowadzący instalację powstałą w wyniku podziału albo łączenia nie jest następcą prawnym prowadzącego instalację ulegającą podziałowi albo łączeniu, prowadzący instalację ulegającą podziałowi albo łączeniu jest obowiązany do przekazania prowadzącemu instalację powstałą w wyniku podziału albo łączenia wszelkich informacji i dokumentów niezbędnych do sporządzenia raportu na temat wielkości emisji, o którym mowa w art. 80 ust. 3, oraz raportu, o którym mowa w art. 64 ust. 1 pkt 1.
 
 2. (uchylony)
 
@@ -1301,7 +1261,7 @@ source: pdf
 
 3. Nabywca tytułu prawnego do instalacji jest obowiązany do rozliczenia wielkości emisji z tej instalacji.
 
-4. Zbywca tytułu prawnego do instalacji jest obowiązany do przekazania nabywcy tego tytułu prawnego wszelkich informacji i dokumentów niezbędnych do sporządzenia raportu, o którym mowa w art. 80 ust. 3, oraz raportów sporządzanych w przypadkach, o których mowa w art. 64 ust. 1 pkt 1 i ust. 2a.
+4. Zbywca tytułu prawnego do instalacji jest obowiązany do przekazania nabywcy tego tytułu prawnego wszelkich informacji i dokumentów niezbędnych do sporządzenia raportu na temat wielkości emisji, o którym mowa w art. 80 ust. 3, oraz raportów sporządzanych w przypadkach, o których mowa w art. 64 ust. 1 pkt 1 i ust. 2a.
 
 **Art. 62.**
 
@@ -1344,7 +1304,7 @@ source: pdf
 
 1. Krajowy ośrodek ocenia raport, o którym mowa w art. 64 ust. 1 pkt 1, zgodnie z przepisami art. 7–12 rozporządzenia Komisji (UE) 2019/331.
 
-2. Krajowy ośrodek dokonuje zachowawczego oszacowania wartości parametrów, o których mowa w art. 3 ust. 4 rozporządzenia Komisji (UE) 2019/1842, w przypadkach wskazanych w tym przepisie. Do czynności zachowawczego oszacowania wartości parametrów nie stosuje się przepisu art. 3 § 2 pkt 4 ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2024 r. poz. 935 i 1685 oraz z 2025 r. poz. 769 i 1427).
+2. Krajowy ośrodek dokonuje zachowawczego oszacowania wartości parametrów, o których mowa w art. 3 ust. 4 rozporządzenia Komisji (UE) 2019/1842, w przypadkach wskazanych w tym przepisie. Do czynności zachowawczego oszacowania wartości parametrów nie stosuje się przepisu art. 3 § 2 pkt 4 ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2026 r. poz. 143 i 846).
 
 3. Podczas dokonywania oszacowania wartości parametrów, o których mowa w art. 3 ust. 4 rozporządzenia Komisji (UE) 2019/1842, Krajowy ośrodek może wezwać:
 
@@ -1357,7 +1317,7 @@ source: pdf
 4. Dokonując oszacowania, o którym mowa w ust. 2, Krajowy ośrodek może wziąć pod uwagę dane będące w jego posiadaniu, w szczególności zawarte w:
 
 - **1)** zezwoleniu;
-- **2)** raporcie, o którym mowa w art. 80 ust. 3;
+- **2)** raporcie na temat wielkości emisji, o którym mowa w art. 80 ust. 3;
 - **3)** sprawozdaniu z weryfikacji, o którym mowa w art. 84 ust. 1;
 - **4)** raporcie, o którym mowa w art. 7 ustawy z dnia 17 lipca 2009 r. o systemie zarządzania emisjami gazów cieplarnianych i innych substancji.
 
@@ -1375,9 +1335,9 @@ source: pdf
 
 2. Krajowy ośrodek każdego roku dokonuje porównania średniego poziomu działalności każdej podinstalacji z historycznym poziomem działalności, o którym mowa w art. 5 ust. 1 rozporządzenia Komisji (UE) 2019/1842, a w przypadkach, o których mowa w art. 5 lub art. 6 tego rozporządzenia – dokonuje dostosowania przydziału uprawnień do emisji w sposób wskazany w tych przepisach oraz zgodnie z art. 3 ust. 4 tego rozporządzenia.
 
-3. Krajowy ośrodek może wezwać prowadzącego instalację do złożenia wyjaśnień lub przekazania informacji dotyczących przesłanek dokonywania dostosowań, o których mowa w ust. 2, w terminie nie dłuższym niż 7 dni od dnia doręczenia wezwania.
+3. Krajowy ośrodek może wezwać prowadzącego instalację do złożenia wyjaśnień lub przekazania informacji dotyczących przesłanek dokonywania dostosowań, o których mowa w ust. 2, w terminie niedłuższym niż 7 dni od dnia doręczenia wezwania.
 
-4. Jeżeli z wyjaśnień, o których mowa w ust. 3, wynika, że raport, o którym mowa w art. 64 ust. 1 pkt 1, zawiera błędy, Krajowy ośrodek wzywa prowadzącego instalację do jego poprawienia w terminie nie dłuższym niż 7 dni od dnia doręczenia wezwania.
+4. Jeżeli z wyjaśnień, o których mowa w ust. 3, wynika, że raport, o którym mowa w art. 64 ust. 1 pkt 1, zawiera błędy, Krajowy ośrodek wzywa prowadzącego instalację do jego poprawienia w terminie niedłuższym niż 7 dni od dnia doręczenia wezwania.
 
 5. Wezwania Krajowego ośrodka oraz czynności prowadzącego instalację, o których mowa w ust. 3 i 4, są dokonywane za pośrednictwem Krajowej bazy.
 
@@ -1413,7 +1373,7 @@ source: pdf
 
 2. Uprawnień do emisji nie przydziela się nowej instalacji wytwarzającej energię elektryczną.
 
-3. Prowadzący instalację nową składa wniosek o wydanie zezwolenia lub zmianę zezwolenia do organu właściwego do wydania zezwolenia nie później niż 3 miesiące przed dniem rozpoczęcia eksploatacji instalacji nowej.
+3. Prowadzący instalację nową składa wniosek o wydanie zezwolenia lub zmianę zezwolenia do organu właściwego do wydania zezwolenia niepóźniej niż 3 miesiące przed dniem rozpoczęcia eksploatacji instalacji nowej.
 
 4. Prowadzący instalację nową przedkłada Krajowemu ośrodkowi wniosek o przydział uprawnień do emisji, o którym mowa w art. 64 ust. 2a, na zasadach i w trybie określonych w tym przepisie oraz zgodnie z art. 5 rozporządzenia Komisji (UE) 2019/331. Przepis art. 26c stosuje się odpowiednio.
 
@@ -1462,23 +1422,17 @@ source: pdf
 
 **Art. 74.**
 
-1. Operator statku powietrznego, z wyjątkiem operatora statku powietrznego wymienionego w ust. 2, sporządza plan monitorowania w zakresie emisji z operacji lotniczych, o którym mowa w art. 12 rozporządzenia Komisji (UE) 2018/2066, zwany dalej „planem monitorowania emisji z operacji lotniczych”, wraz z dokumentami uzupełniającymi i informacjami, o których mowa w tym przepisie.
+1. Operator statku powietrznego, z wyjątkiem operatora statku powietrznego wymienionego w ust. 2, sporządza plan monitorowania w zakresie emisji oraz skutków innych niż emisja dwutlenku węgla (CO ), o którym mowa w art. 12 rozporządzenia Komisji (UE) 2018/2066, zwany dalej „planem monitorowania emisji z operacji lotniczych”, wraz z dokumentami uzupełniającymi i informacjami, o których mowa w tym przepisie.
 
-2. Operator statku powietrznego spełniający warunki określone w art. 55 ust. 1 rozporządzenia Komisji (UE) 2018/2066 sporządza plan monitorowania w zakresie emisji z operacji lotniczych w sposób uproszczony określony w art. 55 ust. 3 tego rozporządzenia, bez zachowania wymogu przedkładania dokumentów uzupełniających, o których mowa w art. 12 tego rozporządzenia, zwany dalej „uproszczonym planem monitorowania emisji z operacji lotniczych”.
+2. Operator statku powietrznego spełniający warunki określone w art. 55 ust. 1 rozporządzenia Komisji (UE) 2018/2066 sporządza plan monitorowania w zakresie emisji oraz skutków innych niż emisja dwutlenku węgla (CO ) w sposób uproszczony określony w art. 55 ust. 3 tego rozporządzenia, zwany dalej „uproszczonym planem monitorowania emisji z operacji lotniczych”.
 
-3. W przypadku ubiegania się przez operatora statku powietrznego, o którym mowa w ust. 1 i 2, o przydział uprawnień do emisji operator statku powietrznego sporządza również plan monitorowania odnoszący się do monitorowania i raportowania w zakresie danych dotyczących tonokilometrów, o którym mowa w art. 52 ust. 2 rozporządzenia Komisji (UE) 2018/2066, zwany dalej „planem monitorowania tonokilometrów”.
+3. (uchylony)
 
 **Art. 75.**
 
-1. Operator statku powietrznego składa wniosek o zatwierdzenie planów monitorowania, o których mowa w art. 74, do ministra właściwego do spraw klimatu.
+1. Operator statku powietrznego przedkłada wniosek o zatwierdzenie planu monitorowania emisji z operacji lotniczych albo uproszczonego planu monitorowania emisji z operacji lotniczych ministrowi właściwemu do spraw klimatu na piśmie utrwalonym w postaci papierowej i w postaci elektronicznej.
 
-2. Wniosek o zatwierdzenie planów monitorowania zawiera:
-
-- **1)** imię i nazwisko albo nazwę operatora statku powietrznego oraz oznaczenie jego adresu miejsca zamieszkania albo adresu siedziby;
-- **2)** wykaz statków powietrznych użytkowanych na dzień składania wniosku o zatwierdzenie planów monitorowania oraz liczbę statków każdego rodzaju, jak również wykaz dodatkowych rodzajów statków powietrznych, które mogą być użytkowane;
-- **3)** dane o typie i podtypie każdego statku powietrznego;
-- **4)** znaki rejestracyjne każdego statku powietrznego;
-- **5)** określenie rodzajów wykorzystywanych paliw.
+2. (uchylony)
 
 3. Do wniosku o zatwierdzenie:
 
@@ -1488,26 +1442,26 @@ source: pdf
 
 - **2)** uproszczonego planu monitorowania emisji z operacji lotniczych – dołącza się:
     - **a)** uproszczony plan monitorowania emisji z operacji lotniczych,
-    - **b)** dokumenty potwierdzające, że operator statku powietrznego spełnia przesłanki, o których mowa w art. 55 ust. 1 rozporządzenia Komisji (UE) 2018/2066;
+    - **b)** dokumenty potwierdzające, że operator statku powietrznego spełnia przesłanki, o których mowa w art. 55 ust. 1 rozporządzenia Komisji (UE) 2018/2066.
 
-- **3)** planu monitorowania tonokilometrów – dołącza się plan monitorowania tonokilometrów.
+- **3)** (uchylony)
 
 4. Plany monitorowania, zmiany tych planów oraz dokumenty uzupełniające i informacje, o których mowa w art. 12 rozporządzenia Komisji (UE) 2018/2066, sporządza się przy użyciu elektronicznego formularza udostępnionego na stronie internetowej Krajowego ośrodka, opracowanego na podstawie formularzy i wytycznych ogłaszanych przez Komisję Europejską.
 
 **Art. 76.**
 
-1. Operator statku powietrznego zgłasza ministrowi właściwemu do spraw klimatu wszelkie propozycje zmian w planie monitorowania emisji z operacji lotniczych, uproszczonym planie monitorowania emisji z operacji lotniczych i planie monitorowania tonokilometrów.
+1. Operator statku powietrznego zgłasza ministrowi właściwemu do spraw klimatu wszelkie propozycje zmian w planie monitorowania emisji z operacji lotniczych i uproszczonym planie monitorowania emisji z operacji lotniczych.
 
-2. Jeżeli zmiana planu monitorowania emisji z operacji lotniczych, uproszczonego planu monitorowania emisji z operacji lotniczych lub planu monitorowania tonokilometrów ma charakter zmiany istotnej w rozumieniu art. 15 ust. 4 rozporządzenia Komisji (UE) 2018/2066, operator statku powietrznego składa do ministra właściwego do spraw klimatu wniosek o zatwierdzenie tej zmiany, przy czym przepis art. 75 stosuje się.
+2. Jeżeli zmiana planu monitorowania emisji z operacji lotniczych lub uproszczonego planu monitorowania emisji z operacji lotniczych ma charakter istotnej zmiany, o której mowa w art. 15 ust. 4 rozporządzenia Komisji (UE) 2018/2066, operator statku powietrznego przedkłada ministrowi właściwemu do spraw klimatu wniosek o jej zatwierdzenie w terminie 30 dni od dnia zaistnienia zdarzenia powodującego konieczność tej zmiany. Do wniosku o zatwierdzenie zmiany stosuje się przepisy art. 75.
 
-3. Operator statku powietrznego jest obowiązany wystąpić z wnioskiem o zmianę planu monitorowania emisji z operacji lotniczych, uproszczonego planu monitorowania emisji z operacji lotniczych lub planu monitorowania tonokilometrów w terminie nie dłuższym niż 30 dni od dnia zaistnienia zdarzenia powodującego konieczność zmiany, o której mowa w ust. 2.
+3. (uchylony)
 
 **Art. 77.**
 
 1. Minister właściwy do spraw klimatu, w drodze decyzji, po zasięgnięciu opinii Krajowego ośrodka, zatwierdza:
 
-- **1)** plan monitorowania emisji z operacji lotniczych, uproszczony plan monitorowania emisji z operacji lotniczych i plan monitorowania tonokilometrów;
-- **2)** zmianę planu monitorowania emisji z operacji lotniczych, uproszczonego planu monitorowania emisji z operacji lotniczych i planu monitorowania tonokilometrów – jeżeli zmiana ta ma charakter zmiany istotnej w rozumieniu art. 15 ust. 4 rozporządzenia Komisji (UE) 2018/2066.
+- **1)** plan monitorowania emisji z operacji lotniczych albo uproszczony plan monitorowania emisji z operacji lotniczych;
+- **2)** zmianę planu monitorowania emisji z operacji lotniczych albo uproszczonego planu monitorowania emisji z operacji lotniczych – jeżeli zmiana ta ma charakter istotnej zmiany, o której mowa w art. 15 ust. 4 rozporządzenia Komisji (UE) 2018/2066.
 
 2. Przy zasięganiu opinii, o której mowa w ust. 1, nie stosuje się przepisu art. 106 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego. Przepis art. 54 ust. 4 stosuje się odpowiednio.
 
@@ -1566,7 +1520,7 @@ source: pdf
 
 3. Zatwierdzenie istotnej zmiany w planie monitorowania wielkości emisji z instalacji, o której mowa w art. 77a ust. 1, następuje w drodze decyzji. Przepisy art. 77b stosuje się odpowiednio.
 
-4. Prowadzący instalację, o której mowa w art. 77a ust. 1, jest obowiązany wystąpić z wnioskiem, o którym mowa w ust. 2, w terminie nie dłuższym niż 30 dni od dnia zaistnienia zdarzenia powodującego konieczność zmiany, o której mowa w ust. 2.
+4. Prowadzący instalację, o której mowa w art. 77a ust. 1, jest obowiązany wystąpić z wnioskiem, o którym mowa w ust. 2, w terminie niedłuższym niż 30 dni od dnia zaistnienia zdarzenia powodującego konieczność zmiany, o której mowa w ust. 2.
 
 **Art. 77d.** Do prowadzących instalację, o której mowa w art. 77a ust. 1, nie stosuje się przepisów rozdziałów 4–5b, 10 i 10a oraz przepisów art. 91 ust. 4, art. 92, art. 92a, art. 94 ust. 1 pkt 2 oraz ust. 2 i 5, art. 96, art. 97 oraz art. 102–104. Do prowadzących instalację, o której mowa w art. 77a ust. 1, przepisów rozdziału 9 nie stosuje się, z zastrzeżeniem przypadków przewidzianych w art. 77a–77c.
 
@@ -1595,38 +1549,29 @@ source: pdf
 
 1. Operator statku powietrznego albo prowadzący instalację jest obowiązany do monitorowania wielkości emisji odpowiednio zgodnie z planem monitorowania emisji z operacji lotniczych albo uproszczonym planem monitorowania emisji z operacji lotniczych albo planem monitorowania wielkości emisji, zatwierdzonymi przez właściwy organ.
 
+1a. Operator statku powietrznego jest obowiązany do monitorowania skutków innych niż emisja dwutlenku węgla (CO ) zgodnie z planem monitorowania emisji z operacji lotniczych albo uproszczonym planem monitorowania emisji z operacji lotniczych zatwierdzonymi przez właściwe organy.
+
 2. Operator statku powietrznego albo prowadzący instalację jest obowiązany do rozliczenia wielkości emisji za każdy rok okresu rozliczeniowego.
 
-3. Operator statku powietrznego albo prowadzący instalację sporządza raport na temat wielkości emisji.
+3. Operator statku powietrznego oraz prowadzący instalację sporządzają raport na temat wielkości emisji, o którym mowa w art. 68 rozporządzenia Komisji (UE) 2018/2066, zwany dalej „raportem na temat wielkości emisji”.
 
-**Art. 81.**
+**Art. 81.** (uchylony)
 
-1. Operator statku powietrznego ubiegający się o przydział uprawnień do emisji sporządza raport o liczbie tonokilometrów pochodzących z wykonywanych operacji lotniczych w roku monitorowania.
+**Art. 82.** Raporty, o których mowa w art. 79 ust. 1, oraz raport na temat wielkości emisji sporządza się przy użyciu elektronicznego formularza udostępnionego na stronie internetowej Krajowego ośrodka, opracowanego na podstawie formularzy i wytycznych ogłaszanych przez Komisję Europejską.
 
-2. Rokiem monitorowania jest rok kalendarzowy kończący się na 24 miesiące przed rozpoczęciem okresu rozliczeniowego.
-
-3. W przypadku ubiegania się o przydział uprawnień do emisji ze specjalnej rezerwy, raport o liczbie tonokilometrów pochodzących z wykonywanych operacji lotniczych sporządza się za drugi rok okresu rozliczeniowego.
-
-4. Zweryfikowany raport, o którym mowa w ust. 1 i 3, operator statku powietrznego przedkłada ministrowi właściwemu do spraw klimatu odpowiednio:
-
-- **1)** na co najmniej 21 miesięcy przed rozpoczęciem okresu rozliczeniowego;
-- **2)** do dnia 30 czerwca w trzecim roku okresu rozliczeniowego, w przypadku ubiegania się o przydział uprawnień do emisji ze specjalnej rezerwy.
-
-**Art. 82.** Raporty, o których mowa w art. 79 ust. 1, art. 80 ust. 3 oraz art. 81 ust. 1 i 3, sporządza się przy użyciu elektronicznego formularza udostępnionego na stronie internetowej Krajowego ośrodka, opracowanego na podstawie formularzy i wytycznych ogłaszanych przez Komisję Europejską.
-
-**Art. 83.** Sposób monitorowania wielkości emisji pochodzących z instalacji i z operacji lotniczych oraz sposób monitorowania liczby tonokilometrów pochodzących z wykonywanych operacji lotniczych określają przepisy rozporządzenia Komisji (UE) 2018/2066.
+**Art. 83.** Sposób monitorowania wielkości emisji z instalacji i z operacji lotniczych oraz skutków innych niż emisja dwutlenku węgla (CO ) określają przepisy rozporządzenia Komisji (UE) 2018/2066.
 
 **Art. 84.**
 
-1. Raporty, o których mowa w art. 80 ust. 3 i art. 81 ust. 1 i 3, podlegają weryfikacji zgodnie z wymaganiami rozporządzenia Komisji (UE) 2018/2067, z zastrzeżeniem art. 85. Weryfikator sporządza sprawozdanie z weryfikacji raportu.
+1. Raport na temat wielkości emisji podlega weryfikacji zgodnie z wymaganiami rozporządzenia Komisji (UE) 2018/2067, z zastrzeżeniem art. 85. Weryfikator sporządza sprawozdanie z weryfikacji raportu.
 
-2. W sprawozdaniu z weryfikacji raportu, o którym mowa w art. 80 ust. 3, weryfikator zamieszcza jedno z ustaleń określonych w art. 27 ust. 1 lit. a–d rozporządzenia Komisji (UE) 2018/2067.
+2. W sprawozdaniu z weryfikacji raportu na temat wielkości emisji weryfikator zamieszcza jedno z ustaleń określonych w art. 27 ust. 1 lit. a–d rozporządzenia Komisji (UE) 2018/2067.
 
 3. Jeżeli w trakcie weryfikacji raportu weryfikator wykrył uchybienia, jest on obowiązany do stwierdzenia, czy mają one charakter istotnych nieprawidłowości w rozumieniu art. 3 pkt 6 rozporządzenia Komisji (UE) 2018/2067.
 
 4. Sprawozdanie z weryfikacji sporządza się przy użyciu elektronicznego formularza udostępnionego na stronie internetowej Krajowego ośrodka, opracowanego na podstawie formularzy i wytycznych ogłaszanych przez Komisję Europejską.
 
-5. Operator statku powietrznego albo prowadzący instalację ponosi koszt weryfikacji raportu, o którym mowa odpowiednio w art. 80 ust. 3 lub art. 81 ust. 1 i 3.
+5. Operator statku powietrznego albo prowadzący instalację ponosi koszt weryfikacji raportu na temat wielkości emisji.
 
 6. W zakresie dotyczącym treści ustaleń określonych w art. 27 ust. 1 lit. a–d rozporządzenia Komisji (UE) 2018/2067, zawartych w sprawozdaniu z weryfikacji raportu przepisów art. 16 ust. 1 pkt 4–7 ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko nie stosuje się.
 
@@ -1636,28 +1581,20 @@ source: pdf
 
 - **1)** całkowita roczna emisja z operacji lotniczych wykonywanych przez danego operatora statku powietrznego wyniosła mniej niż 25 000 Mg CO w danym roku kalendarzowym lub
 - **2)** całkowita roczna emisja z operacji lotniczych wykonywanych przez danego operatora statku powietrznego z lotów innych niż:
-    - **a)** rozpoczynające się lub kończące się na lotniskach znajdujących się na terytorium państw Europejskiego Obszaru Gospodarczego, wykonywanych do i z państw spoza tego obszaru,
+    - **a)** rozpoczynające się lub kończące się na lotniskach znajdujących się na terytorium państw należących do Europejskiego Obszaru Gospodarczego wykonywane do i z państw spoza tego obszaru, z wyłączeniem lotów rozpoczynających się na lotniskach znajdujących się na terytorium państw należących do Europejskiego Obszaru Gospodarczego i kończących się na lotniskach znajdujących się na terytorium Konfederacji Szwajcarskiej lub Zjednoczonego Królestwa Wielkiej Brytanii i Irlandii Północnej,
     - **b)** wykonywane między lotniskiem znajdującym się w regionie najbardziej oddalonym w rozumieniu art. 349 Traktatu o funkcjonowaniu Unii Europejskiej a lotniskiem znajdującym się w innym regionie Europejskiego Obszaru Gospodarczego – wyniosła mniej niż 3000 Mg CO w danym roku kalendarzowym.
 
 2. Ustalenia raportu, o którym mowa w ust. 1, są równoważne ustaleniom raportu zweryfikowanego jako zadowalający zgodnie z rozporządzeniem Komisji (UE) 2018/2067.
 
 **Art. 86.**
 
-1. Prowadzący instalację albo operator statku powietrznego jest obowiązany do przedłożenia Krajowemu ośrodkowi raportu na temat wielkości emisji, o którym mowa w art. 80 ust. 3, sporządzonego za poprzedni rok okresu rozliczeniowego oraz sprawozdania z weryfikacji, o którym mowa w art. 84 ust. 1. Raport i sprawozdanie przedkłada się Krajowemu ośrodkowi w terminie do dnia 31 marca każdego roku. W tym samym terminie prowadzący instalację albo operator statku powietrznego przekazuje kopię raportu i kopię sprawozdania odpowiednio organowi właściwemu do wydania zezwolenia albo ministrowi właściwemu do spraw klimatu.
+1. Prowadzący instalację albo operator statku powietrznego jest obowiązany do przedłożenia Krajowemu ośrodkowi raportu na temat wielkości emisji sporządzonego za poprzedni rok okresu rozliczeniowego oraz sprawozdania z weryfikacji, o którym mowa w art. 84 ust. 1. Raport i sprawozdanie przedkłada się Krajowemu ośrodkowi w terminie do dnia 31 marca każdego roku. W tym samym terminie prowadzący instalację albo operator statku powietrznego przekazuje kopię raportu i kopię sprawozdania odpowiednio organowi właściwemu do wydania zezwolenia albo ministrowi właściwemu do spraw klimatu.
 
 2. Raport na temat wielkości emisji oraz sprawozdanie z weryfikacji przedkłada się na piśmie utrwalonym w postaci papierowej i w postaci elektronicznej.
 
-3. W przypadku przyjęcia w raporcie na temat wielkości emisji współczynnika emisyjnego wynoszącego zero dla wykorzystywanych do spalania biopaliw, biopłynów lub paliw z biomasy prowadzący instalację lub operator statku powietrznego jest obowiązany do wykazania spełniania:
+3. (uchylony)
 
-- **1)** kryteriów zrównoważonego rozwoju określonych w art. 28ba–28bcb i art. 28bcc ust. 1 ustawy z dnia 25 sierpnia 2006 r. o biokomponentach i biopaliwach ciekłych (Dz. U. z 2025 r. poz. 901) oraz
-- **2)** kryterium ograniczenia emisji gazów cieplarnianych określonego w art. 28b ustawy z dnia 25 sierpnia 2006 r. o biokomponentach i biopaliwach ciekłych – w przypadku biopaliw wykorzystywanych do wykonywania operacji lotniczych, a w przypadku biopłynów i paliw z biomasy wykorzystywanych do produkcji energii elektrycznej, ciepła i chłodu – określonego w art. 135a ust. 2 i 3 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii (Dz. U. z 2024 r. poz. 1361, 1847 i 1881 oraz z 2025 r. poz. 303, 759 i 1218).
-
-4. Wykazanie spełniania kryteriów zrównoważonego rozwoju określonych w art. 28ba–28bcb i art. 28bcc ust. 1 ustawy z dnia 25 sierpnia 2006 r. o biokomponentach i biopaliwach ciekłych oraz kryteriów ograniczenia emisji gazów cieplarnianych określonych w art. 28b tej ustawy oraz w art. 135a ust. 2 i 3 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii odbywa się na podstawie:
-
-- **1)** świadectwa w rozumieniu art. 2 ust. 1 pkt 39 ustawy z dnia 25 sierpnia 2006 r. o biokomponentach i biopaliwach ciekłych – w przypadku biopaliw wykorzystywanych do wykonywania operacji lotniczych;
-- **2)** poświadczenia w rozumieniu art. 2 ust. 1 pkt 40 ustawy z dnia 25 sierpnia 2006 r. o biokomponentach i biopaliwach ciekłych lub dokumentu, o którym mowa w art. 28c ust. 1 pkt 1 lub 4 tej ustawy – w przypadku innym niż wymieniony w pkt 1.
-
-4a. Obowiązek, o którym mowa w ust. 3, nie dotyczy biopaliw, biopłynów i paliw z biomasy, które na podstawie art. 38 ust. 5 rozporządzenia Komisji (UE) 2018/2066 nie podlegają obowiązkowi spełniania kryteriów zrównoważonego rozwoju określonych w art. 28ba–28bcb i art. 28bcc ust. 1 ustawy z dnia 25 sierpnia 2006 r. o biokomponentach i biopaliwach ciekłych lub kryteriów ograniczania emisji gazów cieplarnianych określonych w art. 28b tej ustawy lub art. 135a ust. 2 lub 3 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii.
+4. (uchylony) 4a. (uchylony)
 
 5. Krajowy ośrodek przeprowadza ocenę raportu na temat wielkości emisji w zakresie kompletności zawartych w nim danych, poprawności przeprowadzonych obliczeń oraz zgodności zawartych w nim ustaleń z przepisami rozporządzenia Komisji (UE) 2018/2066 i z zatwierdzonym odpowiednim planem monitorowania emisji z operacji lotniczych albo uproszczonym planem monitorowania emisji z operacji lotniczych, albo planem monitorowania wielkości emisji, z uwzględnieniem sprawozdania z weryfikacji, o którym mowa w art. 84 ust. 1.
 
@@ -1671,50 +1608,62 @@ source: pdf
 
 10. Prowadzący instalację albo operator statku powietrznego jest obowiązany, w uzgodnieniu z weryfikatorem, który przeprowadził weryfikację raportu na temat wielkości emisji, wprowadzić zmiany do raportu i przedłożyć poprawiony raport w terminie 14 dni od dnia otrzymania wniosku, o którym mowa w ust. 9, a w przypadku potrzeby dokonania zmian w sprawozdaniu z weryfikacji jest obowiązany do przedłożenia w tym terminie poprawionego sprawozdania.
 
+**Art. 86a.** W przypadku przyjęcia w raporcie na temat wielkości emisji współczynnika emisji wynoszącego zero dla wykorzystywanych paliw o współczynniku zero w rozumieniu art. 3 pkt 23d rozporządzenia Komisji (UE) 2018/2066 prowadzący instalację lub operator statku powietrznego, w przypadkach przewidzianych w tym rozporządzeniu, wykazują zgodność, o której mowa w art. 3 pkt 23c rozporządzenia Komisji (UE) 2018/2066, za pomocą:
+
+- **1)** dowodów z bazy danych, o których mowa w przepisach rozdziału III sekcji 2 podsekcji 5 rozporządzenia Komisji (UE) 2018/2066, lub
+- **2)** dokumentu wydanego w ramach systemu certyfikacji: UE L 2024/1788 z 15.07.2024), lub
+    - **a)** zatwierdzonego przez Komisję Europejską w drodze decyzji, o której mowa w art. 30 ust. 4 dyrektywy Parlamentu Europejskiego i Rady (UE) 2018/2001 z dnia 11 grudnia 2018 r. w sprawie promowania stosowania energii ze źródeł odnawialnych (Dz. Urz. UE L 328 z 21.12.2018, str. 82, z późn. zm.), zwanej dalej „dyrektywą 2018/2001”, lub
+    - **b)** ocenionego przez Komisję Europejską jako spełniający warunki w drodze decyzji wydanej na podstawie art. 30 ust. 6 akapit trzeci dyrektywy 2018/2001, lub
+    - **c)** uznanego przez Komisję Europejską w drodze decyzji, o której mowa w art. 9 ust. 7 dyrektywy Parlamentu Europejskiego i Rady (UE) 2024/1788 z dnia 13 czerwca 2024 r. w sprawie wspólnych zasad rynków wewnętrznych gazu odnawialnego, gazu ziemnego i wodoru, zmieniającej dyrektywę (UE) 2023/1791 i uchylającej dyrektywę 2009/73/WE (Dz. Urz.
+
+- **3)** dokumentu wystawionego przez podmiot objęty systemem certyfikacji, o którym mowa w pkt 2 lit. a lub b, na podstawie dokumentu, o którym mowa w tych przepisach, zawierającego: UE L 168 z 27.06.2022, str. 1, z późn. zm.), w zakresie, w jakim są wymagane dla danego rodzaju paliwa, oraz ust. 2 załącznika I do tego rozporządzenia.
+    - **a)** numer certyfikatu wydanego w ramach uznanego systemu certyfikacji,
+    - **b)** informacje, o których mowa w ust. 1 lit. a–d oraz f–h załącznika I do rozporządzenia wykonawczego Komisji (UE) 2022/996 z dnia 14 czerwca 2022 r. w sprawie zasad weryfikacji kryteriów zrównoważonego rozwoju i ograniczania emisji gazów cieplarnianych oraz kryteriów niskiego ryzyka spowodowania pośredniej zmiany użytkowania gruntów (Dz. Urz.
+
 **Art. 87.**
 
 1. Jeżeli Krajowy ośrodek nie uzyska od prowadzącego instalację albo operatora statku powietrznego wystarczających wyjaśnień albo w terminie, o którym mowa w art. 86 ust. 10, nie otrzyma poprawionego raportu lub sprawozdania z weryfikacji, występuje do organu Inspekcji o przeprowadzenie kontroli w celu sprawdzenia, czy raport na temat wielkości emisji jest zgodny ze stanem faktycznym.
 
-2. Kontrola jest prowadzona na zasadach określonych w ustawie z dnia 20 lipca 1991 r. o Inspekcji Ochrony Środowiska (Dz. U. z 2024 r. poz. 425), z uwzględnieniem ust. 3.
+2. Kontrola jest prowadzona na zasadach określonych w ustawie z dnia 20 lipca 1991 r. o Inspekcji Ochrony Środowiska (Dz. U. z 2024 r. poz. 425, z 2025 r. poz. 1863 oraz z 2026 r. poz. 1157), z uwzględnieniem ust. 3.
 
 3. W przypadku operatora statku powietrznego niemającego miejsca zamieszkania ani siedziby na terytorium Rzeczypospolitej Polskiej, organ Inspekcji może wystąpić do tego operatora o przesłanie uwierzytelnionych, zgodnie z przepisami obowiązującymi w danym państwie, dokumentów stanowiących podstawę oszacowania wielkości emisji z wykonanych operacji lotniczych.
 
-4. Jeżeli operator statku powietrznego nie przedłoży dokumentów, o których mowa w ust. 3, na wezwanie, albo – jeżeli na podstawie przedłożonych dokumentów nie można w sposób rzetelny oszacować wielkości emisji – organ Inspekcji dokona oszacowania wielkości emisji na podstawie ustaleń organów sprawujących dozór przestrzeni powietrznej.
+4. Jeżeli operator statku powietrznego nie przedłoży na wezwanie dokumentów, o których mowa w ust. 3, albo jeżeli na podstawie przedłożonych dokumentów nie można w sposób rzetelny oszacować wielkości emisji z operacji lotniczej lub skutków innych niż emisja dwutlenku węgla (CO ), organ Inspekcji dokonuje oszacowania wielkości emisji z operacji lotniczej lub skutków innych niż emisja dwutlenku węgla (CO ), w szczególności na podstawie ustaleń organów sprawujących dozór przestrzeni powietrznej.
 
-5. Jeżeli w wyniku przeprowadzonej kontroli organ Inspekcji stwierdzi nieprawidłowości, które miały wpływ na ustalenie wielkości emisji, wydaje decyzję określającą szacunkową wielkość emisji w roku okresu rozliczeniowego, którego dotyczy raport na temat wielkości emisji.
+5. Jeżeli w wyniku przeprowadzonej kontroli organ Inspekcji stwierdzi nieprawidłowości, które miały wpływ na ustalenie wielkości emisji z instalacji albo wielkości emisji z operacji lotniczej lub skutków innych niż emisja dwutlenku węgla (CO ), wydaje decyzję określającą szacunkową wielkość emisji z instalacji albo emisji z operacji lotniczej lub skutków innych niż emisja dwutlenku węgla (CO ), w roku okresu rozliczeniowego, którego dotyczy raport na temat wielkości emisji.
 
-6. Organ Inspekcji przekazuje Krajowemu ośrodkowi kopię decyzji, o której mowa w ust. 5, w terminie 14 dni od dnia, w którym stała się ona ostateczna.
+6. Organ Inspekcji przekazuje Krajowemu ośrodkowi kopię decyzji, o której mowa w ust. 5, w terminie 7 dni od dnia, w którym stała się ona ostateczna.
 
 7. Jeżeli w wyniku przeprowadzonej kontroli, organ Inspekcji stwierdzi zgodność ustaleń zawartych w raporcie na temat wielkości emisji ze stanem faktycznym, przekazuje informacje w tym zakresie odpowiednio prowadzącemu instalację albo operatorowi statku powietrznego oraz Krajowemu ośrodkowi.
 
 **Art. 88.**
 
-1. Krajowy ośrodek, w terminie do dnia 31 maja każdego roku, występuje do organu Inspekcji o oszacowanie wielkości emisji z instalacji albo z operacji lotniczej, w przypadku gdy:
+1. Krajowy ośrodek, w terminie do dnia 31 maja każdego roku, występuje do organu Inspekcji o oszacowanie wielkości emisji z instalacji albo emisji z operacji lotniczej lub skutków innych niż emisja dwutlenku węgla (CO ), w przypadku gdy:
 
-- **1)** prowadzący instalację albo operator statku powietrznego nie złożył raportu na temat wielkości emisji lub sprawozdania z weryfikacji, o którym mowa w art. 84 ust. 1;
+- **1)** prowadzący instalację albo operator statku powietrznego nie przedłożył raportu na temat wielkości emisji lub sprawozdania z weryfikacji, o którym mowa w art. 84 ust. 1;
 - **2)** w sprawozdaniu z weryfikacji, o którym mowa w art. 84 ust. 1, weryfikator zamieścił jedno z ustaleń określonych w art. 27 ust. 1 lit. b–d rozporządzenia Komisji (UE) 2018/2067.
 
-2. Krajowy ośrodek występuje do organu Inspekcji o oszacowanie wielkości emisji z instalacji albo z operacji lotniczej również w przypadku, gdy z uzyskanych przez niego informacji wynika, że emisja ustalona na podstawie raportu, o którym mowa w art. 80 ust. 3, lub raportu, o którym mowa w art. 86 ust. 10, została wyznaczona nieprawidłowo.
+2. Krajowy ośrodek występuje do organu Inspekcji o oszacowanie wielkości:
 
-3. W przypadkach, o których mowa w ust. 1 i 2, organ Inspekcji wydaje decyzję określającą szacunkową wielkość emisji za rok okresu rozliczeniowego, którego dotyczyło wystąpienie Krajowego ośrodka. Przepisy art. 87 ust. 2–4 i 6 stosuje się odpowiednio.
+- **1)** emisji z instalacji albo
+- **2)** emisji z operacji lotniczej lub skutków innych niż emisja dwutlenku węgla (CO ) – również w przypadku, gdy z uzyskanych przez niego informacji wynika, że emisja lub skutki inne niż emisja dwutlenku węgla (CO ) ustalone na podstawie raportu na temat wielkości emisji lub poprawionego raportu na temat wielkości emisji, o którym mowa w art. 86 ust. 10, zostały ustalone nieprawidłowo.
 
-**Art. 89.** Organ Inspekcji umarza postępowanie w sprawie oszacowania wielkości emisji z instalacji albo z operacji lotniczej, o którym mowa w art. 88 ust. 1 pkt 1, jeżeli przed wydaniem decyzji prowadzący instalację albo operator statku powietrznego dopełni obowiązku, o którym mowa w art. 86 ust. 1.
+3. W przypadkach, o których mowa w ust. 1 i 2, organ Inspekcji wydaje decyzję określającą szacunkową wielkość emisji z instalacji albo emisji z operacji lotniczej lub skutków innych niż emisja dwutlenku węgla (CO ) za rok okresu rozliczeniowego, którego dotyczyło wystąpienie Krajowego ośrodka. Przepisy art. 87 ust. 2–4 i 6 stosuje się odpowiednio.
+
+**Art. 89.** Organ Inspekcji umarza postępowanie w sprawie oszacowania wielkości emisji z instalacji albo emisji z operacji lotniczej lub skutków innych niż emisja dwutlenku węgla (CO ), o których mowa w art. 88 ust. 1 pkt 1, jeżeli przed wydaniem decyzji prowadzący instalację albo operator statku powietrznego dopełni obowiązku, o którym mowa w art. 86 ust. 1.
 
 **Art. 90.** Krajowy ośrodek oraz organ Inspekcji przekazują ministrowi właściwemu do spraw klimatu informacje, o których mowa w art. 73 rozporządzenia Komisji (UE) 2018/2067.
 
 **Art. 91.**
 
-1. Krajowy ośrodek wprowadza do rejestru Unii informację o wielkości emisji z instalacji lub operacji lotniczych, na podstawie:
+1. Krajowy ośrodek wprowadza do rejestru Unii informację o wielkości emisji z instalacji lub z operacji lotniczych na podstawie:
 
-- **1)** raportu, o którym mowa w art. 80 ust. 3, albo
-- **2)** raportu, o którym mowa w art. 86 ust. 10 – który został zweryfikowany jako zadowalający.
+- **1)** raportu na temat wielkości emisji albo
+- **2)** poprawionego raportu na temat wielkości emisji, o którym mowa w art. 86 ust. 10 – który został zweryfikowany jako zadowalający.
 
-2. Krajowy ośrodek zatwierdza w rejestrze Unii informację o wielkości emisji z instalacji albo operacji lotniczych, ustaloną na podstawie raportu zweryfikowanego jako zadowalający, w przypadku gdy Krajowy ośrodek:
+2. (uchylony)
 
-- **1)** nie występuje do organu Inspekcji z wnioskiem, o którym mowa w art. 87 ust. 1;
-- **2)** otrzyma informację, o której mowa w art. 87 ust. 7.
-
-3. Krajowy ośrodek wprowadza do rejestru Unii informację o szacunkowej wielkości emisji z instalacji albo operacji lotniczych wskazaną w decyzji określającej szacunkową wielkość emisji, o której mowa w art. 87 ust. 5 i art. 88 ust. 2, oraz zatwierdza tę informację na rachunku posiadania operatora w tym rejestrze − w terminie 7 dni roboczych od dnia otrzymania kopii tej decyzji.
+3. Krajowy ośrodek dokonuje w rejestrze Unii aktualizacji informacji o szacunkowej wielkości emisji z instalacji albo z operacji lotniczych na podstawie decyzji określającej szacunkową wielkość emisji, o której mowa w art. 87 ust. 5 i art. 88 ust. 3, w terminie 7 dni od dnia otrzymania kopii tej decyzji.
 
 4. Wprowadzone do rejestru Unii zatwierdzone wielkości emisji z danej instalacji albo z operacji lotniczych w odniesieniu do danego operatora statku powietrznego sumuje się oraz stosuje się do nich czynnik korekty zgodnie z art. 33 ust. 2 rozporządzenia Komisji (UE) 2019/1122. Wartość ta stanowi sumę emisji z instalacji albo operacji lotniczych.
 
@@ -1749,6 +1698,40 @@ source: pdf
 2. W trakcie zawieszenia, o którym mowa w ust. 1, prowadzący instalację lub operator statku powietrznego w celu dokonania umorzenia uprawnień do emisji przedkłada Krajowemu ośrodkowi wniosek, o którym mowa w art. 30 ust. 10 rozporządzenia Komisji (UE) 2019/1122.
 
 3. Krajowy ośrodek niezwłocznie przywraca dostęp do rachunku posiadania operatora lub rachunku posiadania operatora statków powietrznych w rejestrze Unii upoważnionym przedstawicielom, jeżeli nastąpiło rozliczenie wielkości emisji, o którym mowa w art. 92 ust. 1 lub 5.
+
+**Art. 92b.**
+
+1. Operator statku powietrznego lub operator CORSIA, który prowadzi działalność w odniesieniu do ograniczonej liczby par:
+
+- **1)** lotnisk lub
+- **2)** państw, między którymi loty podlegają obowiązkowi, o którym mowa w art. 97a ust. 2, lub
+- **3)** państw innych niż określone w pkt 2 – może złożyć do Krajowego ośrodka wniosek o publikację przez Komisję Europejską danych, o których mowa w ust. 2, na wyższym poziomie agregacji, jeżeli ich ujawnienie mogłoby stanowić naruszenie interesu handlowego tego operatora.
+
+2. Wniosek może obejmować następujące dane:
+
+- **1)** w odniesieniu do pary lotnisk na terytorium państw należących do Europejskiego Obszaru Gospodarczego:
+    - **a)** emisje ze wszystkich lotów,
+    - **b)** łączną liczbę lotów,
+    - **c)** łączną liczbę pasażerów,
+    - **d)** rodzaje statków powietrznych;
+
+- **2)** w odniesieniu do operatora statku powietrznego lub operatora CORSIA:
+    - **a)** dane dotyczące emisji z lotów w obrębie terytorium państw należących do Europejskiego Obszaru Gospodarczego, lotów z państw należących do Europejskiego Obszaru Gospodarczego, lotów do państw należących do Europejskiego Obszaru Gospodarczego i lotów między dwoma państwami trzecimi w podziale na pary państw oraz dane dotyczące emisji podlegających obowiązkowi, o którym mowa w art. 97a ust. 2,
+    - **b)** wymogi dotyczące kompensacji w rozumieniu art. 2 pkt 3 rozporządzenia Komisji (UE) 2024/1879 w danym roku obliczone zgodnie z przepisami tego rozporządzenia,
+    - **c)** liczbę i rodzaj jednostek, o których mowa w przepisach wydanych na podstawie art. 11a ust. 3 akapit drugi lub ust. 8 dyrektywy 2003/87/WE, wykorzystanych w celu zapewnienia zgodności z wymogami, o których mowa w lit. b,
+    - **d)** ilość i typ wykorzystanych paliw, dla których współczynnik emisji wynosi zero na podstawie rozporządzenia Komisji (UE) 2018/2066 lub które uprawniają operatora statku powietrznego do otrzymania uprawnień do emisji w związku z wykorzystaniem kwalifikującego się paliwa lotniczego na podstawie przepisów rozdziału 7a.
+
+3. Wniosek składa się na formularzu raportu na temat wielkości emisji, o którym mowa w art. 82.
+
+4. Jeżeli Krajowy ośrodek uzna, że zawarte we wniosku uzasadnienie potrzeby publikacji danych, o których mowa w ust. 2, na wyższym poziomie agregacji jest niewystarczające, wzywa operatora statku powietrznego lub operatora CORSIA do jego uzupełnienia w terminie 14 dni od dnia otrzymania wezwania.
+
+5. Krajowy ośrodek przekazuje wniosek ministrowi właściwemu do spraw klimatu:
+
+- **1)** gdy uzasadnienie wniosku jest wystarczające;
+- **2)** po uzupełnieniu przez operatora statku powietrznego lub operatora CORSIA uzasadnienia wniosku;
+- **3)** po bezskutecznym upływie terminu, o którym mowa w ust. 4.
+
+6. Minister właściwy do spraw klimatu przekazuje wniosek Komisji Europejskiej w celu wydania decyzji, o której mowa w art. 14 ust. 6 dyrektywy 2003/87/WE.
 
 **Art. 93.** (uchylony)
 
@@ -1785,7 +1768,12 @@ source: pdf
 
 3. Wykaz, o którym mowa w ust. 1, zawiera imię i nazwisko albo nazwę operatora statku powietrznego oraz oznaczenie adresu miejsca zamieszkania albo adresu siedziby.
 
-**Art. 95a.** Do operatorów statków powietrznych, o których mowa w art. 1 ust. 1 lub art. 2 ust. 2 rozporządzenia Komisji (UE) 2019/1603, w zakresie lotów statków powietrznych wskazanych w art. 2 ust. 1 tego rozporządzenia, stosuje się przepisy art. 74–77, art. 79, art. 80 ust. 1 i 3, art. 82–84, art. 86–90, art. 94 ust. 1 pkt 1 i ust. 4 oraz art. 95.
+**Art. 95a.** (uchylony)
+
+**Art. 95b.** Przepisów art. 92 nie stosuje się do emisji z lotów rozpoczynających się lub kończących się na lotniskach znajdujących się na terytorium:
+
+- **1)** państw najsłabiej rozwiniętych – zgodnie z listą ogłoszoną przez Komitet Polityki Rozwoju (CDP) przy Radzie Gospodarczej i Społecznej Organizacji Narodów Zjednoczonych,
+- **2)** małych rozwijających się państw wyspiarskich – zgodnie z listą ogłaszaną przez Departament Spraw Gospodarczych i Społecznych (DESA) Organizacji Narodów Zjednoczonych – innych niż państwa wymienione w przepisach wydanych na podstawie art. 25a ust. 3 dyrektywy 2003/87/WE.
 
 **Art. 96.**
 
@@ -1800,6 +1788,65 @@ source: pdf
 2. Wykaz, o którym mowa w ust. 1, zawiera imię i nazwisko albo nazwę prowadzącego instalację lub operatora statku powietrznego oraz wielkość emisji, która została rozliczona zgodnie z art. 92.
 
 3. Krajowy ośrodek na wezwanie marszałka województwa przekazuje informacje o zmianach wykazu, o którym mowa w ust. 1.
+
+#### Rozdział 12a Realizacja zadań związanych z monitorowaniem, raportowaniem i kompensacją emisji w ramach mechanizmu CORSIA
+
+**Art. 97a.**
+
+1. Do operatorów CORSIA w zakresie emisji z operacji CORSIA stosuje się odpowiednio przepisy art. 74, art. 75 ust. 1, 3 i 4, art. 76, art. 77, art. 79, art. 80 ust. 1 i 3, art. 82–84, art. 86 ust. 1, 2 i 5–10, art. 87–90, art. 94 ust. 1 pkt 1 i ust. 4 oraz art. 95, z uwzględnieniem odstępstw, o których mowa w art. 5 i art. 6 rozporządzenia Komisji (UE) 2025/927.
+
+2. Operator CORSIA dokonuje kompensacji emisji z operacji CORSIA wykonywanych między:
+
+- **1)** państwem należącym do Europejskiego Obszaru Gospodarczego a państwami wymienionymi w przepisach wydanych na podstawie art. 25a ust. 3 dyrektywy 2003/87/WE, a także między państwami wymienionymi w tych przepisach oraz między Konfederacją Szwajcarską lub Zjednoczonym Królestwem Wielkiej Brytanii i Irlandii Północnej a państwami wymienionymi w tych przepisach,
+- **2)** krajami i terytoriami zamorskimi wymienionymi w załączniku II do Traktatu o funkcjonowaniu Unii Europejskiej a państwami należącymi do Europejskiego Obszaru Gospodarczego, innymi krajami i terytoriami zamorskimi, Konfederacją Szwajcarską, Zjednoczonym Królestwem Wielkiej Brytanii i Irlandii Północnej lub jednym z państw wymienionych w przepisach wydanych na podstawie art. 25a ust. 3 dyrektywy 2003/87/WE – zgodnie z informacją, o której mowa w art. 97c ust. 3.
+
+3. Kompensacja, o której mowa w ust. 2, odbywa się w sposób określony w przepisach wydanych na podstawie art. 11a ust. 3 akapit drugi lub ust. 8 dyrektywy 2003/87/WE, z uwzględnieniem zwolnień określonych w przepisach wydanych na podstawie art. 25a ust. 7 tej dyrektywy.
+
+**Art. 97b.**
+
+1. Krajowy ośrodek dokonuje obliczeń rocznych wymogów dotyczących kompensacji, o których mowa w art. 3 rozporządzenia Komisji (UE) 2024/1879, w podziale na operatorów CORSIA, o których mowa w art. 97a ust. 2.
+
+2. Krajowy ośrodek przekazuje obliczenia, o których mowa w ust. 1, Prezesowi Urzędu Lotnictwa Cywilnego w terminie do dnia 15 listopada każdego roku.
+
+3. Prezes Urzędu Lotnictwa Cywilnego informuje operatorów CORSIA, o których mowa w art. 97a ust. 2, o rocznych wymogach dotyczących kompensacji za poprzedni rok kalendarzowy w terminie wskazanym w art. 3 ust. 5 rozporządzenia Komisji (UE) 2024/1879.
+
+**Art. 97c.**
+
+1. Krajowy ośrodek dokonuje obliczeń całkowitych ostatecznych wymogów dotyczących kompensacji, o których mowa w art. 4 rozporządzenia Komisji (UE) 2024/1879, dla danego okresu wskazanego w tym rozporządzeniu, w podziale na operatorów CORSIA, o których mowa w art. 97a ust. 2.
+
+2. Krajowy ośrodek przekazuje obliczenia, o których mowa w ust. 1, Prezesowi Urzędu Lotnictwa Cywilnego, w terminie do dnia 15 listopada roku następującego po ostatnim roku danego okresu wskazanego w rozporządzeniu Komisji (UE) 2024/1879.
+
+3. Prezes Urzędu Lotnictwa Cywilnego informuje operatorów CORSIA, o których mowa w art. 97a ust. 2, o całkowitych ostatecznych wymogach dotyczących kompensacji za okres, o którym mowa w art. 4 ust. 7 rozporządzenia Komisji (UE) 2024/1879, w terminie wskazanym w tym przepisie.
+
+**Art. 97d.**
+
+1. Operator CORSIA może złożyć do Prezesa Urzędu Lotnictwa Cywilnego wniosek, o którym mowa w art. 4 ust. 4 rozporządzenia Komisji (UE) 2024/1879, w terminie do dnia 15 listopada roku następującego po ostatnim roku danego okresu wskazanego w tym rozporządzeniu.
+
+2. Jeżeli operator CORSIA, o którym mowa w ust. 1, spełnił w okresie, którego dotyczy wniosek, warunek, o którym mowa w art. 4 ust. 4 rozporządzenia Komisji (UE) 2024/1879, Prezes Urzędu Lotnictwa Cywilnego informuje go o braku obowiązku kompensacji za ten okres, w terminie wskazanym w art. 4 ust. 7 tego rozporządzenia. Przepisu art. 97c ust. 3 nie stosuje się.
+
+**Art. 97e.**
+
+1. Krajowy ośrodek przekazuje ministrowi właściwemu do spraw klimatu oraz Prezesowi Urzędu Lotnictwa Cywilnego, w terminie do dnia 15 lipca każdego roku, dane, o których mowa w art. 9 ust. 1 rozporządzenia Komisji (UE) 2025/927.
+
+2. Dane, o których mowa w art. 9 ust. 1 rozporządzenia Komisji (UE) 2025/927, w terminie do dnia 31 lipca każdego roku:
+
+- **1)** minister właściwy do spraw klimatu przekazuje Komisji Europejskiej;
+- **2)** Prezes Urzędu Lotnictwa Cywilnego przekazuje Organizacji Międzynarodowego Lotnictwa Cywilnego (ICAO).
+
+3. W przypadku, o którym mowa w art. 9 ust. 3 rozporządzenia Komisji (UE) 2025/927, przepisy ust. 1 i 2 oraz art. 86 ust. 1, 2 i 5–10 stosuje się odpowiednio.
+
+**Art. 97f.** Prezes Urzędu Lotnictwa Cywilnego przekazuje Organizacji Międzynarodowego Lotnictwa Cywilnego (ICAO) wykazy, o których mowa w art. 3 ust. 3 oraz art. 6 ust. 8 rozporządzenia Komisji (UE) 2025/927, w terminach, o których mowa w tych przepisach.
+
+**Art. 97g.** Operator CORSIA przedkłada Krajowemu ośrodkowi raport na temat anulowania jednostek emisji, o którym mowa w art. 7 ust. 1 rozporządzenia Komisji (UE) 2025/927, wraz ze sprawozdaniem z jego weryfikacji, w przypadku oraz w terminie, o których mowa w tym przepisie.
+
+**Art. 97h.**
+
+1. Krajowy ośrodek przekazuje informacje, o których mowa w art. 9 ust. 4 rozporządzenia Komisji (UE) 2025/927, ministrowi właściwemu do spraw klimatu oraz Prezesowi Urzędu Lotnictwa Cywilnego w terminie do dnia 15 lipca roku wskazanego w tym przepisie.
+
+2. Informacje, o których mowa w art. 9 ust. 4 rozporządzenia Komisji (UE) 2025/927, w terminie wskazanym w tym przepisie:
+
+- **1)** minister właściwy do spraw klimatu przekazuje Komisji Europejskiej;
+- **2)** Prezes Urzędu Lotnictwa Cywilnego przekazuje Organizacji Międzynarodowego Lotnictwa Cywilnego (ICAO).
 
 #### Rozdział 13 (uchylony)
 
@@ -1820,16 +1867,19 @@ source: pdf
 1. Administracyjnej karze pieniężnej w wysokości 50 000 zł podlega:
 
 - **1)** operator statku powietrznego,
-- **2)** operator statku powietrznego, o którym mowa w art. 1 ust. 1 lub art. 2 ust. 2 rozporządzenia Komisji (UE) 2019/1603, w zakresie lotów statków powietrznych wskazanych w art. 2 ust. 1 tego rozporządzenia – który prowadzi operacje lotnicze bez zatwierdzonych planów monitorowania, o których mowa w art. 74.
+- **2)** operator CORSIA – który prowadzi operacje lotnicze lub operacje CORSIA bez zatwierdzonego planu monitorowania emisji z operacji lotniczych albo zatwierdzonego uproszczonego planu monitorowania emisji z operacji lotniczych.
 
 2. Administracyjnej karze pieniężnej w wysokości 10 000 zł podlega:
 
 - **1)** operator statku powietrznego,
-- **2)** operator statku powietrznego, o którym mowa w art. 1 ust. 1 lub art. 2 ust. 2 rozporządzenia Komisji (UE) 2019/1603, w zakresie lotów statków powietrznych wskazanych w art. 2 ust. 1 tego rozporządzenia – który nie wystąpił z wnioskiem, o którym mowa w art. 76 ust. 2.
+- **2)** operator CORSIA – który nie wystąpił z wnioskiem, o którym mowa w art. 76 ust. 2.
 
 3. Jeżeli prowadzący instalację nie wystąpił z wnioskiem o zmianę zezwolenia w przypadku, o którym mowa w art. 55 ust. 1 pkt 5, podlega administracyjnej karze pieniężnej w wysokości 10 000 zł.
 
-4. Na wniosek prowadzącego instalację, operatora statku powietrznego albo operatora statku powietrznego, o którym mowa w art. 1 ust. 1 lub art. 2 ust. 2 rozporządzenia Komisji (UE) 2019/1603, w zakresie lotów statków powietrznych wskazanych w art. 2 ust. 1 tego rozporządzenia, organ Inspekcji może odstąpić od nałożenia administracyjnej kary pieniężnej, jeżeli toczy się postępowanie odpowiednio w sprawie zmiany zezwolenia w zakresie zatwierdzenia zmiany planu monitorowania wielkości emisji albo zatwierdzenia planu monitorowania emisji z operacji lotniczych albo uproszczonego planu monitorowania emisji z operacji lotniczych lub zatwierdzenia istotnych zmian tych planów, a w przypadku planu monitorowania tonokilometrów – zatwierdzenia istotnej zmiany planu monitorowania tonokilometrów.
+4. Na wniosek prowadzącego instalację albo operatora statku powietrznego, albo operatora CORSIA organ Inspekcji może odstąpić od nałożenia administracyjnej kary pieniężnej, jeżeli toczy się postępowanie odpowiednio w sprawie:
+
+- **1)** zmiany zezwolenia w zakresie zatwierdzenia zmiany planu monitorowania wielkości emisji albo
+- **2)** zatwierdzenia planu monitorowania emisji z operacji lotniczych albo uproszczonego planu monitorowania emisji z operacji lotniczych albo istotnych zmian tych planów.
 
 **Art. 104.**
 
@@ -1849,9 +1899,9 @@ source: pdf
 
 - **1)** prowadzący instalację,
 - **2)** operator statku powietrznego,
-- **3)** operator statku powietrznego, o którym mowa w art. 1 ust. 1 lub art. 2 ust. 2 rozporządzenia Komisji (UE) 2019/1603, w zakresie lotów statków powietrznych wskazanych w art. 2 ust. 1 tego rozporządzenia – który nie dostarczył w terminie określonym w art. 86 ust. 1 Krajowemu ośrodkowi raportu, o którym mowa w art. 80 ust. 3, lub sprawozdania z weryfikacji, o którym mowa w art. 84 ust. 1.
+- **3)** operator CORSIA – który nie dostarczył w terminie określonym w art. 86 ust. 1 Krajowemu ośrodkowi raportu na temat wielkości emisji lub sprawozdania z weryfikacji, o którym mowa w art. 84 ust. 1.
 
-2. W przypadku dostarczenia Krajowemu ośrodkowi raportu, o którym mowa w art. 80 ust. 3, i sprawozdania z weryfikacji, o którym mowa w art. 84 ust. 1, w terminie do dnia 15 kwietnia administracyjną karę pieniężną wymierza się w wysokości 10 % kary, o której mowa w ust. 1.
+2. W przypadku dostarczenia Krajowemu ośrodkowi raportu na temat wielkości emisji i sprawozdania z weryfikacji, o którym mowa w art. 84 ust. 1, w terminie do dnia 15 kwietnia administracyjną karę pieniężną wymierza się w wysokości 10 % kary, o której mowa w ust. 1.
 
 3. (uchylony)
 
@@ -1931,7 +1981,7 @@ source: pdf
 
 **Art. 126.**
 
-1. Prowadzący instalację, który przed dniem wejścia w życie niniejszej ustawy posiada plany monitorowania wielkości emisji zatwierdzone decyzją inną niż zezwolenie wydane na podstawie art. 40 ustawy wymienionej w art. 151, monitoruje wielkość emisji z instalacji zgodnie z tym planem, jednak nie dłużej niż do dnia, w którym nowe zezwolenie stało się ostateczne.
+1. Prowadzący instalację, który przed dniem wejścia w życie niniejszej ustawy posiada plany monitorowania wielkości emisji zatwierdzone decyzją inną niż zezwolenie wydane na podstawie art. 40 ustawy wymienionej w art. 151, monitoruje wielkość emisji z instalacji zgodnie z tym planem, jednak niedłużej niż do dnia, w którym nowe zezwolenie stało się ostateczne.
 
 2. Decyzja zatwierdzająca plan monitorowania, o którym mowa w ust. 1, wygasa z dniem, w którym nowe zezwolenie stało się ostateczne, albo z dniem, w którym decyzja stwierdzająca wygaśnięcie, o której mowa w art. 125 ust. 3, stała się ostateczna.
 
@@ -2071,15 +2121,22 @@ source: pdf
 1a. Przepisów rozdziału 12 w zakresie raportowania wielkości emisji, o którym mowa w art. 86, oraz rozliczania wielkości emisji, o którym mowa w art. 92, nie stosuje się do operacji lotniczych:
 
 - **1)** rozpoczynających się lub kończących się na lotniskach znajdujących się na terytorium państw Europejskiego Obszaru Gospodarczego, wykonywanych do i z państw spoza tego obszaru,
-- **2)** wykonywanych między lotniskiem znajdującym się w regionie najbardziej oddalonym w rozumieniu art. 349 Traktatu o funkcjonowaniu Unii Europejskiej a lotniskiem znajdującym się w innym regionie Europejskiego Obszaru Gospodarczego – wykonywanych w okresie od dnia 1 stycznia 2017 r. do dnia 31 grudnia 2023 r.
+- **2)** wykonywanych między lotniskiem znajdującym się w regionie najbardziej oddalonym w rozumieniu art. 349 Traktatu o funkcjonowaniu Unii Europejskiej a lotniskiem znajdującym się w innym regionie Europejskiego Obszaru Gospodarczego – wykonywanych w okresie od dnia 1 stycznia 2017 r. do dnia 31 grudnia 2023 r. 1aa. Przepisów rozdziału 12 w zakresie raportowania wielkości emisji, o którym mowa w art. 86, oraz rozliczania wielkości emisji, o którym mowa w art. 92, nie stosuje się do operacji lotniczych:
+- **1)** rozpoczynających się lub kończących się na lotniskach znajdujących się na terytorium państw należących do Europejskiego Obszaru Gospodarczego, wykonywanych do i z państw spoza tego obszaru, w okresie od dnia 1 stycznia 2024 r. do dnia 31 grudnia 2026 r.;
+- **2)** wykonywanych między lotniskiem znajdującym się w regionie najbardziej oddalonym danego państwa członkowskiego Unii Europejskiej a lotniskiem znajdującym się w tym samym państwie członkowskim Unii Europejskiej, w tym innym lotniskiem znajdującym się w tym samym regionie najbardziej oddalonym lub w innym regionie najbardziej oddalonym tego samego państwa członkowskiego Unii Europejskiej, w okresie od dnia 1 stycznia 2024 r. do dnia 31 grudnia 2030 r.
 
-1b. Przepisu ust. 1a nie stosuje się do lotów statków powietrznych rozpoczynających się lub kończących się na terytorium państwa członkowskiego Unii Europejskiej, Europejskiego Porozumienia o Wolnym Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym lub Konfederacji Szwajcarskiej, wykonywanych do i z lotnisk znajdujących się na terytorium Konfederacji Szwajcarskiej w okresie od dnia 1 stycznia 2020 r. do dnia 31 grudnia 2023 r.
+1b. Przepisu ust. 1a nie stosuje się do lotów statków powietrznych rozpoczynających się lub kończących się na terytorium państwa członkowskiego Unii Europejskiej, Europejskiego Porozumienia o Wolnym Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym lub Konfederacji Szwajcarskiej, wykonywanych do i z lotnisk znajdujących się na terytorium Konfederacji Szwajcarskiej w okresie od dnia 1 stycznia 2020 r. do dnia 31 grudnia 2023 r. 1ba. Przepisu ust. 1aa pkt 1 nie stosuje się do operacji lotniczych:
+
+- **1)** rozpoczynających się lub kończących się na terytorium państwa należącego do Europejskiego Obszaru Gospodarczego lub Konfederacji Szwajcarskiej, wykonywanych do i z lotnisk znajdujących się na terytorium Konfederacji Szwajcarskiej;
+- **2)** rozpoczynających się na terytorium państwa należącego do Europejskiego Obszaru Gospodarczego, wykonywanych do lotnisk znajdujących się na terytorium Zjednoczonego Królestwa Wielkiej Brytanii i Irlandii Północnej.
 
 1c. Przepisów rozdziału 12 w zakresie raportowania wielkości emisji, o których mowa w art. 86, oraz rozliczania wielkości emisji, o którym mowa w art. 92, nie stosuje się do lotów statków powietrznych rozpoczynających się lub kończących się na lotniskach znajdujących się na terytorium Konfederacji Szwajcarskiej, wykonywanych do lub z lotnisk znajdujących się na terytorium innych państw spoza Europejskiego Obszaru Gospodarczego lub lotnisk znajdujących się w regionie najbardziej oddalonym w rozumieniu art. 349 Traktatu o funkcjonowaniu Unii Europejskiej w okresie od dnia 1 stycznia 2020 r. do dnia 31 grudnia 2023 r.
 
-1d. Przepisu ust. 1a w zakresie wyłączenia obowiązku raportowania wielkości emisji, o którym mowa w art. 86, nie stosuje się do operatorów statków powietrznych, o których mowa w art. 1 ust. 1 lub art. 2 ust. 2 rozporządzenia Komisji (UE) 2019/1603, w zakresie lotów statków powietrznych wskazanych w art. 2 ust. 1 tego rozporządzenia.
+1d. Przepisu ust. 1a w zakresie wyłączenia obowiązku raportowania wielkości emisji, o którym mowa w art. 86, nie stosuje się do operatorów statków powietrznych, o których mowa w art. 1 ust. 1 lub art. 2 ust. 2 rozporządzenia delegowanego Komisji (UE) 2019/1603 z dnia 18 lipca 2019 r. uzupełniającego dyrektywę 2003/87/WE Parlamentu Europejskiego i Rady w odniesieniu do środków przyjętych przez Organizację Międzynarodowego Lotnictwa Cywilnego w odniesieniu do monitorowania, raportowania i weryfikacji emisji lotniczych w celu wdrożenia globalnego środka rynkowego (Dz. Urz. UE L 250 z 30.09.2019, str. 10), w zakresie lotów statków powietrznych wskazanych w art. 2 ust. 1 tego rozporządzenia.
 
 2. Raport na temat wielkości emisji pochodzących z operacji lotniczych wykonywanych w okresie od dnia 1 stycznia do dnia 31 grudnia 2013 r. pomiędzy lotniskami znajdującymi się na terytorium państw Europejskiego Obszaru Gospodarczego złożony przed dniem wejścia w życie niniejszej ustawy uważa się za raport w rozumieniu art. 80 ust. 3.
+
+2a. Raport na temat wielkości emisji w części dotyczącej emisji z operacji lotniczych rozpoczynających się na terytorium państwa należącego do Europejskiego Obszaru Gospodarczego lub Konfederacji Szwajcarskiej, wykonywanych do lotnisk znajdujących się na terytorium Zjednoczonego Królestwa Wielkiej Brytanii i Irlandii Północnej w okresie od dnia 1 stycznia 2021 r. do dnia 31 grudnia 2023 r. uważa się za raport na temat wielkości emisji.
 
 3. W okresie od dnia 1 stycznia 2013 r. do dnia 31 grudnia 2030 r. przepisów ustawy nie stosuje się do operatorów statków powietrznych wykonujących niezarobkowe przewozy lotnicze, których całkowita roczna emisja CO z operacji lotniczych wynosi mniej niż 1000 Mg.
 
@@ -2091,7 +2148,7 @@ source: pdf
 
 **Art. 141b.**
 
-1. W przypadku wykorzystywania w 2023 r. do spalania biopaliw, biopłynów lub paliw z biomasy w rozumieniu art. 3 pkt 21a rozporządzenia Komisji (UE) 2018/2066, które na podstawie art. 38 ust. 5 tego rozporządzenia podlegają kryteriom zrównoważonego rozwoju lub kryteriom ograniczania emisji gazów cieplarnianych, prowadzący instalację lub operator statku powietrznego, który w raporcie na temat wielkości emisji za 2023 r. przyjmuje dla tych biopaliw, biopłynów lub paliw z biomasy współczynnik emisyjny wynoszący zero, wykazuje spełnienie tych kryteriów za pomocą poświadczeń wydanych w ramach systemu certyfikacji zatwierdzonego przez Komisję Europejską w drodze decyzji, o której mowa w art. 30 ust. 4 dyrektywy Parlamentu Europejskiego i Rady (UE) 2018/2001 z dnia 11 grudnia 2018 r. w sprawie promowania stosowania energii ze źródeł odnawialnych (Dz. Urz. UE L 328 z 21.12.2018, str. 82, Dz. Urz. UE L 311 z 25.09.2020, str. 11, Dz. Urz. UE L z 22.02.2022, str. 37 oraz Dz. Urz. UE L 18.05.2022, str. 1), zwanej dalej „dyrektywą 2018/2001”.
+1. W przypadku wykorzystywania w 2023 r. do spalania biopaliw, biopłynów lub paliw z biomasy w rozumieniu art. 3 pkt 21a rozporządzenia Komisji (UE) 2018/2066, które na podstawie art. 38 ust. 5 tego rozporządzenia podlegają kryteriom zrównoważonego rozwoju lub kryteriom ograniczania emisji gazów cieplarnianych, prowadzący instalację lub operator statku powietrznego, który w raporcie na temat wielkości emisji za 2023 r. przyjmuje dla tych biopaliw, biopłynów lub paliw z biomasy współczynnik emisyjny wynoszący zero, wykazuje spełnienie tych kryteriów za pomocą poświadczeń wydanych w ramach systemu certyfikacji zatwierdzonego przez Komisję Europejską w drodze decyzji, o której mowa w art. 30 ust. 4 dyrektywy 2018/2001.
 
 2. W przypadku, o którym mowa w ust. 1, prowadzący instalację lub operator statku powietrznego może wykazać spełnianie kryteriów zrównoważonego rozwoju lub kryteriów ograniczania emisji gazów cieplarnianych za pomocą poświadczeń wydanych w ramach systemu certyfikacji, który uzyskał wstępną pozytywną ocenę Komisji Europejskiej w toku postępowania, o którym mowa w art. 30 ust. 5 dyrektywy 2018/2001, jeżeli:
 
@@ -2162,15 +2219,15 @@ source: pdf
 
 **Art. 149.**
 
-1. Przepisy wykonawcze wydane na podstawie art. 18 ust. 3 ustawy zmienianej w art. 110 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 18 ust. 3 tej ustawy w brzmieniu nadanym niniejszą ustawą, nie dłużej jednak niż przez 12 miesięcy od dnia wejścia w życie niniejszej ustawy.
+1. Przepisy wykonawcze wydane na podstawie art. 18 ust. 3 ustawy zmienianej w art. 110 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 18 ust. 3 tej ustawy w brzmieniu nadanym niniejszą ustawą, niedłużej jednak niż przez 12 miesięcy od dnia wejścia w życie niniejszej ustawy.
 
-2. Przepisy wykonawcze, wydane na podstawie art. 17 ust. 1 pkt 1 ustawy zmienianej w art. 120 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 17 ust. 1 pkt 1 ustawy zmienianej w art. 120 w brzmieniu nadanym tą ustawą, nie dłużej jednak niż przez 6 miesięcy od dnia wejścia w życie niniejszej ustawy.
+2. Przepisy wykonawcze, wydane na podstawie art. 17 ust. 1 pkt 1 ustawy zmienianej w art. 120 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 17 ust. 1 pkt 1 ustawy zmienianej w art. 120 w brzmieniu nadanym tą ustawą, niedłużej jednak niż przez 6 miesięcy od dnia wejścia w życie niniejszej ustawy.
 
-3. Przepisy wykonawcze wydane na podstawie art. 7 ust. 7 ustawy zmienianej w art. 123 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 7 ust. 7 tej ustawy w brzmieniu nadanym niniejszą ustawą, nie dłużej jednak niż przez 12 miesięcy od dnia wejścia w życie niniejszej ustawy.
+3. Przepisy wykonawcze wydane na podstawie art. 7 ust. 7 ustawy zmienianej w art. 123 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 7 ust. 7 tej ustawy w brzmieniu nadanym niniejszą ustawą, niedłużej jednak niż przez 12 miesięcy od dnia wejścia w życie niniejszej ustawy.
 
-4. Przepisy wykonawcze, wydane na podstawie art. 21 ust. 8 ustawy wymienionej w art. 151, w sprawie wykazu instalacji wytwarzających energię elektryczną objętych systemem handlu uprawnieniami do emisji gazów cieplarnianych w okresie rozliczeniowym rozpoczynającym się od dnia 1 stycznia 2013 r. wraz z przyznaną im liczbą uprawnień do emisji zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 29 ust. 1 niniejszej ustawy, nie dłużej niż przez 60 miesięcy od dnia wejścia w życie niniejszej ustawy i mogą być zmieniane na podstawie art. 21 ust. 8 ustawy wymienionej w art. 151.
+4. Przepisy wykonawcze, wydane na podstawie art. 21 ust. 8 ustawy wymienionej w art. 151, w sprawie wykazu instalacji wytwarzających energię elektryczną objętych systemem handlu uprawnieniami do emisji gazów cieplarnianych w okresie rozliczeniowym rozpoczynającym się od dnia 1 stycznia 2013 r. wraz z przyznaną im liczbą uprawnień do emisji zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 29 ust. 1 niniejszej ustawy, niedłużej niż przez 60 miesięcy od dnia wejścia w życie niniejszej ustawy i mogą być zmieniane na podstawie art. 21 ust. 8 ustawy wymienionej w art. 151.
 
-5. Przepisy wykonawcze, wydane na podstawie art. 21 ust. 8 ustawy wymienionej w art. 151, w sprawie wykazu instalacji innych niż wytwarzające energię elektryczną, objętych systemem handlu uprawnieniami do emisji gazów cieplarnianych w okresie rozliczeniowym rozpoczynającym się od dnia 1 stycznia 2013 r. wraz z przyznaną im liczbą uprawnień do emisji zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 25 ust. 4 niniejszej ustawy, nie dłużej niż przez 60 miesięcy od dnia wejścia w życie niniejszej ustawy i mogą być zmieniane na podstawie art. 21 ust. 8 ustawy wymienionej w art. 151.
+5. Przepisy wykonawcze, wydane na podstawie art. 21 ust. 8 ustawy wymienionej w art. 151, w sprawie wykazu instalacji innych niż wytwarzające energię elektryczną, objętych systemem handlu uprawnieniami do emisji gazów cieplarnianych w okresie rozliczeniowym rozpoczynającym się od dnia 1 stycznia 2013 r. wraz z przyznaną im liczbą uprawnień do emisji zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 25 ust. 4 niniejszej ustawy, niedłużej niż przez 60 miesięcy od dnia wejścia w życie niniejszej ustawy i mogą być zmieniane na podstawie art. 21 ust. 8 ustawy wymienionej w art. 151.
 
 **Art. 150.**
 
@@ -2211,39 +2268,4 @@ source: pdf
 **Art. 151.** Traci moc ustawa z dnia 28 kwietnia 2011 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych (Dz. U. poz. 695 oraz z 2013 r. poz. 1238).
 
 **Art. 152.** Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia .
-
-## Załączniki do ustawy z dnia 12 czerwca 2015 r.
-
-(Dz. U. z 2025 r. poz. 1685) Załącznik nr 1
-1. Przy określaniu wartości progowych odnoszących się do zdolności produkcyjnej instalacji, bierze się pod uwagę parametry tego samego rodzaju charakteryzujące skalę działań prowadzonych w instalacji, to jest moc cieplną instalacji lub zdolność produkcyjną instalacji. Jeżeli w instalacji prowadzone jest więcej niż jedno działanie tego samego rodzaju parametry odnoszące się do tych działań sumuje się, chyba że z przyczyn formalnych lub technicznych jest ograniczona możliwość działania wszystkich instalacji jednocześnie.
-2. Przez zdolność produkcyjną instalacji rozumie się maksymalną ilość wyrobu lub wyrobów, która może być wytworzona w jednostce czasu w normalnych warunkach pracy instalacji.
-3. W przypadku włączania instalacji do systemu na podstawie wartości progowej odniesionej do nominalnej mocy cieplnej uwzględnia się sumę nominalnej mocy cieplnej wszystkich stacjonarnych urządzeń technicznych, w których zachodzi spalanie, obejmujących w szczególności: wszystkie rodzaje kotłów, palników, turbin, podgrzewaczy, pieców, w tym pieców do kalcynacji, pieców do prażenia, suszarnie, silniki, ogniwa paliwowe, pochodnie gazowe. Przy obliczeniach nominalnej mocy cieplnej nie uwzględnia się stacjonarnych urządzeń technicznych o nominalnej mocy cieplnej poniżej 3 MW oraz stacjonarnych urządzeń technicznych wykorzystujących wyłącznie biomasę, przez które rozumie się stacjonarne urządzenie techniczne wykorzystujące paliwa kopalne wyłącznie podczas rozruchu lub wyłączeń.
-4. Przez nominalną moc cieplną instalacji rozumie się ilość energii wprowadzonej do instalacji w paliwie w jednostce czasu przy jej nominalnym obciążeniu.
-5. W przypadku instalacji służącej do działań, dla których wartość progowa nie została określona przy pomocy nominalnej mocy cieplnej, o włączeniu tej instalacji do systemu decyduje wartość progowa odniesiona do zdolności produkcyjnej instalacji.
-6. W przypadku przekroczenia wartości progowej nominalnej mocy cieplnej lub zdolności produkcyjnej jakiegokolwiek rodzaju instalacji, wszystkie stacjonarne urządzenia techniczne, w których dochodzi do spalania innego niż spalanie odpadów niebezpiecznych lub komunalnych, muszą być objęte zezwoleniem na emisję gazów cieplarnianych z instalacji.
-
-## Załącznik nr 2
-
-1. Wskaźniki zgodności dla zadań inwestycyjnych związanych z modernizacją istniejących instalacji wytwarzających energię elektryczną w tym związanych z modernizacją pojedynczych urządzeń (m.in. kotłów, turbin, generatorów, silników, agregatów, wymienników ciepła, transformatorów) lub wymianą tych urządzeń:
-1) rodzaj zastosowanego paliwa podstawowego (węgiel kamienny, węgiel brunatny, gaz ziemny systemowy, gaz ziemny ze złóż lokalnych, olej ciężki, olej lekki, biomasa, metan z odmetanowienia kopalń); w przypadku współspalania: rodzaj zastosowanego paliwa współspalania oraz średni udział współspalania [%] oraz
-2) redukcja emisyjności w wyniku realizacji zadania inwestycyjnego [Mg CO /MWh].
-2. Wskaźniki zgodności dla zadań inwestycyjnych związanych z budową nowych instalacji wytwarzających energię elektryczną:
-1) rodzaj zastosowanego paliwa podstawowego (węgiel kamienny, węgiel brunatny, gaz ziemny systemowy, gaz ziemny ze złóż lokalnych, olej ciężki, olej lekki, biomasa, metan z odmetanowienia kopalń), w przypadku współspalania: rodzaj zastosowanego paliwa współspalania oraz średni udział współspalania [%] oraz
-2) moc osiągalna [MWe], oraz
-3) emisyjność w wyniku realizacji zadania inwestycyjnego [Mg CO /MWh].
-3. Wskaźniki zgodności dla zadań inwestycyjnych w zakresie sieci przesyłowych i dystrybucyjnych elektroenergetycznych:
-1) długość powstałych bądź zmodernizowanych linii (z uwzględnieniem podziału na sieci NN, SN, WN i nn) [km] lub
-2) liczba odcinków powstałych bądź zmodernizowanych linii (z uwzględnieniem podziału na sieci NN, SN, WN i nn) [szt.], lub
-3) liczba nowych lub zmodernizowanych stacji elektroenergetycznych [szt.], lub
-4) liczba nowych lub zmodernizowanych pojedynczych elementów wyposażenia stacji elektroenergetycznych (np. jednostek transformatorowych, pól liniowych) [szt.], lub
-5) redukcja strat w przesyle albo dystrybucji [%], lub
-6) redukcja strat transformatorów [%], lub
-7) wzrost przepustowości istniejących linii [%].
-4. Wskaźniki zgodności dla zadań w zakresie sieci przesyłowej gazowej: wzrost przepustowości technicznej sieci przesyłowej gazowej.
-5. Wskaźniki zgodności dla zadań w zakresie sieci ciepłowniczych:
-1) redukcja strat ciepła [%] lub
-2) ilość energii elektrycznej z kogeneracji wprowadzona do sieci elektroenergetycznej [MWh/rok], lub
-3) ilość energii cieplnej z kogeneracji wprowadzona do sieci ciepłowniczej [GJ/rok].
-6. Emisyjność jest rozumiana jako wielkość emisji dwutlenku węgla w danym roku z instalacji wytwarzającej energię elektryczną odniesiona do wielkości produkcji energii elektrycznej w danym roku w tej instalacji wyrażonej w MWh.
-7. W celu wykazania dotrzymania zatwierdzonych wskaźników zgodności określonych jako redukcja lub wzrost danego parametru porównywana jest wartość parametru przed przystąpieniem do realizacji zadania inwestycyjnego z wartością parametru po zakończeniu realizacji zadania inwestycyjnego lub zakończeniu wyszczególnionego w harmonogramie rzeczowym etapu zadania inwestycyjnego w przypadku wystąpienia opóźnień związanych z realizacją zadania inwestycyjnego.
 

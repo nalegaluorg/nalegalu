@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-03-13 |
 | Data wydania | 2026-03-31 |
-| Ostatnia zmiana | 2026-04-07 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000435) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/435/text.pdf) |
 
 **Art. 1.**

@@ -5,6 +5,7 @@ saos_id|date|court|case_number|type|score|saos_url
 206342|2012-03-12|TK|Ts 222/10|Postanowienie|80|https://www.saos.org.pl/judgments/206342
 106282|2002-10-09|TK|SK 13/02|Postanowienie|80|https://www.saos.org.pl/judgments/106282
 84632|2006-10-10|SN|I UK 73/06|Wyrok|78|https://www.saos.org.pl/judgments/84632
+551514|2025-08-13|SO|III AUa 64/25|Wyrok|56|https://www.saos.org.pl/judgments/551514
 543347|2025-07-09|SO|III AUa 712/25|Wyrok|56|https://www.saos.org.pl/judgments/543347
 517967|2024-10-25|SO|III AUa 460/24|Wyrok|56|https://www.saos.org.pl/judgments/517967
 524078|2024-04-24|SO|III AUa 437/23|Wyrok|56|https://www.saos.org.pl/judgments/524078
@@ -168,6 +169,7 @@ saos_id|date|court|case_number|type|score|saos_url
 6278|2013-01-24|SO|III AUa 393/12|Postanowienie|47|https://www.saos.org.pl/judgments/6278
 4160|2012-12-17|SO|III AUa 471/12|Postanowienie|47|https://www.saos.org.pl/judgments/4160
 3218|2012-12-17|SO|III AUa 282/12|Postanowienie|47|https://www.saos.org.pl/judgments/3218
+551783|2026-08-03|SO|VII U 997/26|Wyrok|40|https://www.saos.org.pl/judgments/551783
 542905|2026-02-13|SO|VII U 1490/25|Wyrok|40|https://www.saos.org.pl/judgments/542905
 542027|2026-01-15|SO|VII U 1903/25|Wyrok|40|https://www.saos.org.pl/judgments/542027
 541367|2025-12-30|SO|VII U 1097/23|Wyrok|40|https://www.saos.org.pl/judgments/541367
@@ -267,6 +269,7 @@ saos_id|date|court|case_number|type|score|saos_url
 187337|2015-10-07|SO|V U 3194/14|Wyrok|40|https://www.saos.org.pl/judgments/187337
 157575|2015-02-25|SO|V U 1159/13|Wyrok|40|https://www.saos.org.pl/judgments/157575
 128163|2015-01-13|SO|V U 2949/14|Wyrok|40|https://www.saos.org.pl/judgments/128163
+554655|2026-10-05|SO|VIII U 1230/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/554655
 542835|2025-11-20|SO|VIII U 801/24|Uzasadnienie|27|https://www.saos.org.pl/judgments/542835
 533938|2025-03-14|SO|VIII U 1449/23|Uzasadnienie|27|https://www.saos.org.pl/judgments/533938
 533804|2025-03-12|SO|VIII U 1182/23|Uzasadnienie|27|https://www.saos.org.pl/judgments/533804

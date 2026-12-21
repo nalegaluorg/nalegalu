@@ -22,9 +22,9 @@ source: pdf
 | Typ aktu | Ustawa |
 | Status | akt posiada tekst jednolity |
 | W mocy | tak |
-| Data ogłoszenia | 2023-06-25 |
+| Data ogłoszenia | 2023-05-26 |
 | Data wydania | 2023-06-15 |
-| Ostatnia zmiana | 2025-08-27 |
+| Ostatnia zmiana | 2026-10-02 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230001114) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/1114/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -39,8 +39,9 @@ source: pdf
 
 1. Ilekroć w niniejszej ustawie jest mowa o:
 
-- **1)** banku – należy przez to rozumieć bank w rozumieniu art. 2 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2023 r. poz. 2488 oraz z 2024 r. poz. 879);
-- **2)** budowie – należy przez to rozumieć budowę w rozumieniu art. 3 pkt 6 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2024 r. poz. 725, 834 i 1222), z wyłączeniem odbudowy, rozbudowy i nadbudowy obiektu budowlanego, chyba że:
+- **1)** banku – należy przez to rozumieć bank w rozumieniu art. 2 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, 176, 331, 340, 644 i 846);
+- **2)** budowie – należy przez to rozumieć budowę w rozumieniu art. 3 pkt 6 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2026 r. poz. 524, 605 i
+- **646)** , z wyłączeniem odbudowy, rozbudowy i nadbudowy obiektu budowlanego, chyba że:
     - **a)** w wyniku odbudowy, rozbudowy lub nadbudowy dochodzi do wyodrębnienia własności nowego lokalu mieszkalnego lub
     - **b)** odbudowa, rozbudowa lub nadbudowa dotyczy lokalu mieszkalnego albo domu jednorodzinnego, wyłączonego z użytkowania na podstawie decyzji organu nadzoru budowlanego, o której mowa w art. 68 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane;
 
@@ -49,12 +50,12 @@ source: pdf
     - **a)** znacznym stopniu niepełnosprawności, o którym mowa w art. 3 ust. 1 pkt 1,
     - **b)** całkowitej niezdolności do pracy i niezdolności do samodzielnej egzystencji, o którym mowa w art. 5 pkt 1,
     - **c)** niezdolności do samodzielnej egzystencji, o którym mowa w art. 5 pkt 1a,
-    - **d)** niepełnosprawności, o której mowa w art. 4a ust. 1 – ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2024 r. poz. 44, 858, 1089, 1165 i 1494);
+    - **d)** niepełnosprawności, o której mowa w art. 4a ust. 1 – ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2026 r. poz. 884 i 1102);
 
-- **5)** inwestycji mieszkaniowej kooperatywy mieszkaniowej – należy przez to rozumieć inwestycję mieszkaniową w rozumieniu art. 2 ust. 1 ustawy z dnia 4 listopada 2022 r. o kooperatywach mieszkaniowych oraz zasadach zbywania nieruchomości należących do gminnego zasobu nieruchomości w celu wsparcia realizacji inwestycji mieszkaniowych (Dz. U. z 2023 r. poz. 28), realizowaną przez członków kooperatywy mieszkaniowej na terenie Rzeczypospolitej Polskiej;
-- **6)** lokalu mieszkalnym – należy przez to rozumieć położony na terytorium Rzeczypospolitej Polskiej samodzielny lokal mieszkalny w rozumieniu art. 2 ust. 2 zdanie pierwsze ustawy z dnia 24 czerwca 1994 r. o własności lokali (Dz. U. z 2021 r. poz. 1048 oraz z 2023 r. poz. 1688) znajdujący się w budynku, w skład którego wchodzą co najmniej dwa lokale;
-- **7)** spółdzielczym prawie – należy przez to rozumieć spółdzielcze własnościowe prawo do lokalu oraz ekspektatywę własności, o której mowa w art. 19 ustawy z dnia 15 grudnia 2000 r. o spółdzielniach mieszkaniowych (Dz. U. z 2024 r. poz. 558);
-- **8)** Rządowym Funduszu Mieszkaniowym – należy przez to rozumieć Rządowy Fundusz Mieszkaniowy, o którym mowa w art. 11 ustawy z dnia 1 października 2021 r. o rodzinnym kredycie mieszkaniowym i bezpiecznym kredycie 2 % (Dz. U. z 2024 r. poz. 531 i 1089).
+- **5)** inwestycji mieszkaniowej kooperatywy mieszkaniowej – należy przez to rozumieć inwestycję mieszkaniową w rozumieniu art. 2 ust. 1 ustawy z dnia 4 listopada 2022 r. o kooperatywach mieszkaniowych oraz zasadach zbywania nieruchomości należących do gminnego zasobu nieruchomości w celu wsparcia realizacji inwestycji mieszkaniowych (Dz. U. z 2025 r. poz. 9), realizowaną przez członków kooperatywy mieszkaniowej na terenie Rzeczypospolitej Polskiej;
+- **6)** lokalu mieszkalnym – należy przez to rozumieć położony na terytorium Rzeczypospolitej Polskiej samodzielny lokal mieszkalny w rozumieniu art. 2 ust. 2 zdanie pierwsze ustawy z dnia 24 czerwca 1994 r. o własności lokali (Dz. U. z 2026 r. poz. 232) znajdujący się w budynku, w skład którego wchodzą co najmniej dwa lokale;
+- **7)** spółdzielczym prawie – należy przez to rozumieć spółdzielcze własnościowe prawo do lokalu oraz ekspektatywę własności, o której mowa w art. 19 ustawy z dnia 15 grudnia 2000 r. o spółdzielniach mieszkaniowych (Dz. U. z 2026 r. poz. 889);
+- **8)** Rządowym Funduszu Mieszkaniowym – należy przez to rozumieć Rządowy Fundusz Mieszkaniowy, o którym mowa w art. 11 ustawy z dnia 1 października 2021 r. o rodzinnym kredycie mieszkaniowym i bezpiecznym kredycie 2 % (Dz. U. z 2024 r. poz. 1724, z 2025 r. poz. 1077 oraz z 2026 r. poz. 635).
 
 2. Ilekroć w niniejszej ustawie jest mowa o:
 
@@ -71,29 +72,30 @@ source: pdf
 - **1)** która nie posiada ani nie posiadała prawa własności lokalu mieszkalnego albo domu jednorodzinnego,
 - **2)** której nie przysługuje ani nie przysługiwało spółdzielcze prawo do lokalu mieszkalnego albo domu jednorodzinnego,
 - **3)** na rzecz której nie:
-    - **a)** jest prowadzone inne konto ani nie jest prowadzona inna lokata ani [b) było prowadzone inne konto ani nie była prowadzona inna lokata, chyba że ich prowadzenie zakończono, przed ukończeniem przez tę osobę 18 lat i nie została wypłacona premia mieszkaniowa,] < b) było prowadzone inne konto ani nie była prowadzona inna lokata, chyba że od dnia zakończenia prowadzenia konta upłynęły 24 miesiące i nie została wypłacona premia mieszkaniowa,>
+    - **a)** jest prowadzone inne konto ani nie jest prowadzona inna lokata ani
+    - **b)** było prowadzone inne konto ani nie była prowadzona inna lokata, chyba że od dnia zakończenia prowadzenia konta upłynęły 24 miesiące i nie została wypłacona premia mieszkaniowa,
 
-- **4)** która ukończyła 13 lat [i w dniu zawarcia umowy prowadzenia konta nie ukończyła 45 lat] – zwanej dalej „oszczędzającym”.
+- **4)** która ukończyła 13 lat – zwanej dalej „oszczędzającym”.
 
-2. Warunki, o których mowa w ust. 1 pkt 1 i 2, uznaje się za spełnione również w przypadku, gdy oszczędzający posiada albo posiadał prawo własności albo oszczędzającemu przysługuje albo przysługiwało spółdzielcze prawo do nie więcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego:
+2. Warunki, o których mowa w ust. 1 pkt 1 i 2, uznaje się za spełnione również w przypadku, gdy oszczędzający posiada albo posiadał prawo własności albo oszczędzającemu przysługuje albo przysługiwało spółdzielcze prawo do niewięcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego:
 
 - **1)** którego powierzchnia użytkowa nie przekracza 50 m i w którym zamieszkuje albo zamieszkiwał z dwojgiem dzieci albo
 - **2)** którego powierzchnia użytkowa nie przekracza 75 m i w którym zamieszkuje albo zamieszkiwał z trojgiem dzieci, albo
 - **3)** którego powierzchnia użytkowa nie przekracza 90 m i w którym zamieszkuje albo zamieszkiwał z czworgiem dzieci, albo
 - **4)** w którym zamieszkuje albo zamieszkiwał z co najmniej pięciorgiem dzieci.
 
-3. Warunek, o którym mowa w ust. 1 pkt 1, uznaje się za spełniony również w przypadku, gdy oszczędzający posiada albo posiadał prawo własności nie więcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego:
+3. Warunek, o którym mowa w ust. 1 pkt 1, uznaje się za spełniony również w przypadku, gdy oszczędzający posiada albo posiadał prawo własności niewięcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego:
 
 - **1)** nabyte w drodze dziedziczenia w okresie prowadzenia konta albo lokaty lub
-- **2)** w udziale nie wyższym niż 50 % i nabyte w drodze dziedziczenia przed rozpoczęciem prowadzenia konta, lub
+- **2)** w udziale niewyższym niż 50 % i nabyte w drodze dziedziczenia przed rozpoczęciem prowadzenia konta, lub
 - **3)** wyłączonego z użytkowania na podstawie decyzji organu nadzoru budowlanego, o której mowa w art. 68 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, wydanej:
     - **a)** w związku z katastrofą budowlaną lub ze skutkami powodzi, wiatru, osunięcia ziemi lub działania innego żywiołu lub
     - **b)** co najmniej 12 miesięcy przed dniem rozpoczęcia prowadzenia konta.
 
-4. Warunek, o którym mowa w ust. 1 pkt 2, uznaje się za spełniony również w przypadku, gdy oszczędzającemu przysługuje albo przysługiwało spółdzielcze prawo do nie więcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego:
+4. Warunek, o którym mowa w ust. 1 pkt 2, uznaje się za spełniony również w przypadku, gdy oszczędzającemu przysługuje albo przysługiwało spółdzielcze prawo do niewięcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego:
 
 - **1)** nabyte w drodze dziedziczenia w okresie prowadzenia konta albo lokaty lub
-- **2)** w udziale nie wyższym niż 50 % i nabyte w drodze dziedziczenia przed rozpoczęciem prowadzenia konta, lub
+- **2)** w udziale niewyższym niż 50 % i nabyte w drodze dziedziczenia przed rozpoczęciem prowadzenia konta, lub
 - **3)** wyłączonego z użytkowania na podstawie decyzji organu nadzoru budowlanego, o której mowa w art. 68 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, wydanej:
     - **a)** w związku z katastrofą budowlaną lub ze skutkami powodzi, wiatru, osunięcia ziemi lub działania innego żywiołu lub
     - **b)** co najmniej 12 miesięcy przed dniem rozpoczęcia prowadzenia konta.
@@ -119,7 +121,7 @@ source: pdf
 
 2. Bank prowadzący konto nie pobiera od oszczędzającego opłat ani prowizji w związku z prowadzeniem konta.
 
-3. Gromadzone na koncie środki pieniężne są oprocentowane według zmiennej stopy procentowej nie niższej niż 75 % stopy oprocentowania rachunku oszczędnościowego, który zgodnie z ofertą banku prowadzącego konto, mogłaby jako obecny klient [, dla nowych środków,] równolegle prowadzić w tym banku osoba fizyczna, a w przypadku gdy bank prowadzący konto nie oferuje prowadzenia takich rachunków – według zmiennej stopy procentowej nie niższej niż 50 % wskaźnika WIRON.
+3. Gromadzone na koncie środki pieniężne są oprocentowane według zmiennej stopy procentowej nieniższej niż 75 % stopy oprocentowania rachunku oszczędnościowego, który zgodnie z ofertą banku prowadzącego konto, mogłaby jako obecny klient równolegle prowadzić w tym banku osoba fizyczna, a w przypadku gdy bank prowadzący konto nie oferuje prowadzenia takich rachunków – według zmiennej stopy procentowej nieniższej niż 50 % wskaźnika WIRON.
 
 4. W przypadku gdy oferta banku prowadzącego konto obejmuje prowadzenie rachunków oszczędnościowych o różnych stopach oprocentowania lub gdy zgodnie z tą ofertą stopa oprocentowania jest różna w zależności od okresu obowiązywania umowy prowadzenia tego rachunku oszczędnościowego albo wysokości wpłacanych środków, do ustalenia najniższej dopuszczalnej stopy oprocentowania konta zgodnie z ust. 3 przyjmuje się ofertę prowadzenia rachunku oszczędnościowego, w której:
 
@@ -129,29 +131,38 @@ source: pdf
 
 **Art. 6.**
 
-1. Konto może być prowadzone nie dłużej niż do dnia 31 marca roku następującego po upływie 10 lat liczonych od dnia 31 grudnia roku kalendarzowego, w którym zawarto umowę, o której mowa w art. 4 ust. 2.
+1. Konto może być prowadzone niedłużej niż do dnia 31 marca roku następującego po upływie 10 lat liczonych od dnia 31 grudnia roku kalendarzowego, w którym zawarto umowę, o której mowa w art. 4 ust. 2.
 
 2. Warunkiem prowadzenia konta na rzecz oszczędzającego jest dokonywanie na to konto comiesięcznych wpłat nie:
 
-- **1)** niższych niż [500 zł] <300 zł> oraz
+- **1)** niższych niż 300 zł oraz
 - **2)** wyższych niż 2000 zł.
 
 3. Warunek, o którym mowa w ust. 2, uznaje się za spełniony również w przypadku, gdy wpłaty na konto nie dokonano w:
 
 - **1)** jednym z miesięcy danego roku kalendarzowego lub jednym z miesięcy okresu liczonego od miesiąca, w którym zawarto umowę, o której mowa w art. 4 ust. 2, do końca roku kalendarzowego lub
-- **2)** miesiącu następującym po upływie 10 lat liczonych od dnia 31 grudnia roku kalendarzowego, w którym zawarto umowę, o której mowa w art. 4 ust. 2. [4. W przypadku gdy wpłata, o której mowa w ust. 2, jest dokonywana z innego rachunku bankowego, dniem dokonania wpłaty jest dzień realizacji przekazania środków wskazany przez oszczędzającego w dyspozycji tego przekazu.] <4. W przypadku gdy wpłata, o której mowa w ust. 2, jest dokonywana z innego rachunku bankowego, wpłaty tej dokonuje się nie później niż ostatniego dnia roboczego danego miesiąca. Za dzień dokonania wpłaty uznaje się:
+- **2)** miesiącu następującym po upływie 10 lat liczonych od dnia 31 grudnia roku kalendarzowego, w którym zawarto umowę, o której mowa w art. 4 ust. 2.
+
+4. W przypadku gdy wpłata, o której mowa w ust. 2, jest dokonywana z innego rachunku bankowego, wpłaty tej dokonuje się niepóźniej niż ostatniego dnia roboczego danego miesiąca. Za dzień dokonania wpłaty uznaje się:
+
 - **1)** dzień jej zaksięgowania przez bank prowadzący konto lub
 - **2)** dzień wskazany w dyspozycji, w przypadku gdy oszczędzający w terminie do 7 dni od dnia poinformowania przez bank prowadzący konto o braku wpłaty dostarczy potwierdzenie dyspozycji wpłaty w tym miesiącu, za który stwierdzono brak wpływu środków; bank prowadzący konto informuje oszczędzającego o braku wpłaty w terminie do 10. dnia miesiąca następującego po miesiącu, w którym nie zaksięgowano wpłaty.
 
-5. Wypłaty zgromadzonych na koncie środków pieniężnych dokonuje się do kwoty tych środków pomniejszonej o kwotę podatku dochodowego niepobranego w okresie prowadzenia konta zgodnie ze zwolnieniem, o którym mowa w art. 21 ust. 1 pkt 159 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2024 r. poz. 226, 232, 854, 858, 859 i 863), chyba że wypłata tych środków jest dokonywana na zasadach, o których mowa w rozdziale 3. <6. Pierwsza z wpłat, o których mowa w ust. 2, jest dokonywana nie później niż ostatniego dnia roboczego miesiąca, w którym rozpoczęto prowadzenie konta.>
+5. Wypłaty zgromadzonych na koncie środków pieniężnych dokonuje się do kwoty tych środków pomniejszonej o kwotę podatku dochodowego niepobranego w okresie prowadzenia konta zgodnie ze zwolnieniem, o którym mowa w art. 21 ust. 1 pkt 159 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2026 r. poz. 592, 779, 846, 1079, 1098 i 1123), chyba że wypłata tych środków jest dokonywana na zasadach, o których mowa w rozdziale
+
+3.
+
+6. Pierwsza z wpłat, o których mowa w ust. 2, jest dokonywana niepóźniej niż ostatniego dnia roboczego miesiąca, w którym rozpoczęto prowadzenie konta.
 
 **Art. 7.**
 
 1. W przypadku gdy:
 
 - **1)** upłynął okres prowadzenia konta, o którym mowa w art. 6 ust. 1 – z dniem następującym po dniu, w którym upłynął okres prowadzenia konta,
-- **2)** po upływie 3 lat liczonych od dnia 1 stycznia roku następującego po roku, w którym zawarto umowę, o której mowa w art. 4 ust. 2, doszło do naruszenia warunku, o którym mowa w art. 6 ust. 2 <pkt 1> – z ostatnim dniem miesiąca następującego po miesiącu, w którym doszło do naruszenia tego warunku,
-- **3)** po upływie 3 lat liczonych od dnia 1 stycznia roku następującego po roku, w którym zawarto umowę, o której mowa w art. 4 ust. 2, dokonano wypłaty części zgromadzonych na koncie środków pieniężnych – z ostatnim dniem miesiąca, w którym dokonano tej wypłaty, z uwzględnieniem art. 8 ust. 1 pkt 4 – bank prowadzący konto przekształca konto w lokatę. <1a. W przypadku gdy określony w ust. 1 pkt 2 lub 3 termin przekształcenia konta w lokatę wypada w innym dniu niż dzień roboczy, bank prowadzący konto może dokonać tego przekształcenia w pierwszym dniu roboczym następującym po tym terminie.>
+- **2)** po upływie 3 lat liczonych od dnia 1 stycznia roku następującego po roku, w którym zawarto umowę, o której mowa w art. 4 ust. 2, doszło do naruszenia warunku, o którym mowa w art. 6 ust. 2 pkt 1 – z ostatnim dniem miesiąca następującego po miesiącu, w którym doszło do naruszenia tego warunku,
+- **3)** po upływie 3 lat liczonych od dnia 1 stycznia roku następującego po roku, w którym zawarto umowę, o której mowa w art. 4 ust. 2, dokonano wypłaty części zgromadzonych na koncie środków pieniężnych – z ostatnim dniem miesiąca, w którym dokonano tej wypłaty, z uwzględnieniem art. 8 ust. 1 pkt 4 – bank prowadzący konto przekształca konto w lokatę.
+
+1a. W przypadku gdy określony w ust. 1 pkt 2 lub 3 termin przekształcenia konta w lokatę wypada w innym dniu niż dzień roboczy, bank prowadzący konto może dokonać tego przekształcenia w pierwszym dniu roboczym następującym po tym terminie.
 
 2. Przekształcenie konta w lokatę następuje w drodze jednostronnej zmiany warunków umowy, o której mowa w art. 4 ust. 2, przez bank prowadzący konto, w sposób dostosowujący tę umowę do warunków prowadzenia lokaty. O zmianie warunków umowy bank prowadzący konto informuje oszczędzającego w terminie 3 dni od dnia jej dokonania.
 
@@ -159,9 +170,9 @@ source: pdf
 
 4. Bank prowadzący konto nie pobiera od oszczędzającego opłat ani prowizji w związku z przekształceniem konta w lokatę oraz prowadzeniem lokaty.
 
-5. Lokatę prowadzi się przez okres 12 miesięcy i odnawia po tym okresie, jednak nie więcej niż 4 razy, chyba że odnowienie lokaty następuje przed ukończeniem przez oszczędzającego 30 lat. W takim przypadku lokata jest odnawiana bez względu na liczbę poprzednich odnowień.
+5. Lokatę prowadzi się przez okres 12 miesięcy i odnawia po tym okresie, jednak niewięcej niż 4 razy, chyba że odnowienie lokaty następuje przed ukończeniem przez oszczędzającego 30 lat. W takim przypadku lokata jest odnawiana bez względu na liczbę poprzednich odnowień.
 
-6. Zgromadzone na lokacie środki pieniężne są oprocentowane według stałej stopy procentowej nie niższej niż 75 % stopy oprocentowania rachunku terminowej lokaty oszczędnościowej, który zgodnie z ofertą banku prowadzącego konto mogłaby w dniu przekształcenia, o którym mowa w ust. 1, otworzyć w tym banku osoba fizyczna, na okres 12 miesięcy, a w przypadku gdy bank prowadzący konto nie oferuje prowadzenia takich rachunków – według stałej stopy procentowej nie niższej niż 50 % obowiązującego w dniu ustalania jej wysokości wskaźnika WIRON.
+6. Zgromadzone na lokacie środki pieniężne są oprocentowane według stałej stopy procentowej nieniższej niż 75 % stopy oprocentowania rachunku terminowej lokaty oszczędnościowej, który zgodnie z ofertą banku prowadzącego konto mogłaby w dniu przekształcenia, o którym mowa w ust. 1, otworzyć w tym banku osoba fizyczna, na okres 12 miesięcy, a w przypadku gdy bank prowadzący konto nie oferuje prowadzenia takich rachunków – według stałej stopy procentowej nieniższej niż 50 % obowiązującego w dniu ustalania jej wysokości wskaźnika WIRON.
 
 7. W przypadku, o którym mowa w ust. 1 pkt 3, bank prowadzący konto pomniejsza zgromadzone na koncie środki pieniężne o kwotę podatku dochodowego niepobranego w okresie prowadzenia konta zgodnie ze zwolnieniem, o którym mowa w art. 21 ust. 1 pkt 159 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych, w kwocie odpowiadającej proporcji wypłaconych środków pieniężnych do wysokości środków pieniężnych zgromadzonych na koncie przed tą wypłatą i odprowadza tę kwotę na rachunek organu podatkowego, w sposób właściwy dla odprowadzenia podatku dochodowego od przychodów, o których mowa w art. 17 ust. 1 pkt 2 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych.
 
@@ -175,7 +186,9 @@ source: pdf
 - **2)** upłynął okres prowadzenia lokaty bez możliwości jej odnowienia zgodnie z art. 7 ust. 5 – z dniem upływu tego okresu, bank prowadzący konto przenosi środki pieniężne znajdujące się na lokacie,
 - **3)** przed upływem 3 lat liczonych od dnia 1 stycznia roku następującego po roku, w którym zawarto umowę, o której mowa w art. 4 ust. 2, doszło do naruszenia warunku, o którym mowa w art. 6 ust. 2 pkt 1 – z ostatnim dniem miesiąca następującego po miesiącu, w którym doszło do naruszenia tego warunku, bank prowadzący konto przenosi środki pieniężne znajdujące się na koncie,
 - **4)** dokonano wypłaty części zgromadzonych na koncie środków pieniężnych przed upływem 3 lat liczonych od dnia 1 stycznia roku następującego po roku, w którym zawarto umowę, o której mowa w art. 4 ust. 2, lub wypłaty części zgromadzonych na koncie środków pieniężnych w wysokości odpowiadającej łącznej kwocie wpłat dokonanych na konto – z ostatnim dniem miesiąca, w którym dokonano tej wypłaty, bank prowadzący konto przenosi pozostałe znajdujące się na koncie środki pieniężne,
-- **5)** doszło do naruszenia warunku, o którym mowa w art. 6 ust. 2 pkt 2 – w terminie 3 dni od dnia naruszenia tego warunku, bank prowadzący konto przenosi środki pieniężne, o które przekroczono limit, o którym mowa w art. 6 ust. 2 pkt 2 – na rachunek oszczędnościowo-rozliczeniowy, o którym mowa w art. 4 ust. 2 pkt 3. <1a. W przypadku gdy określony w ust. 1 pkt 1, 3, 4 lub 5 termin przeniesienia środków pieniężnych na rachunek oszczędnościowo-rozliczeniowy, o którym mowa w art. 4 ust. 2 pkt 3, wypada w innym dniu niż dzień roboczy, bank prowadzący konto może przenieść te środki na ten rachunek w pierwszym dniu roboczym następującym po tym terminie.>
+- **5)** doszło do naruszenia warunku, o którym mowa w art. 6 ust. 2 pkt 2 – w terminie 3 dni od dnia naruszenia tego warunku, bank prowadzący konto przenosi środki pieniężne, o które przekroczono limit, o którym mowa w art. 6 ust. 2 pkt 2 – na rachunek oszczędnościowo-rozliczeniowy, o którym mowa w art. 4 ust. 2 pkt 3.
+
+1a. W przypadku gdy określony w ust. 1 pkt 1, 3, 4 lub 5 termin przeniesienia środków pieniężnych na rachunek oszczędnościowo-rozliczeniowy, o którym mowa w art. 4 ust. 2 pkt 3, wypada w innym dniu niż dzień roboczy, bank prowadzący konto może przenieść te środki na ten rachunek w pierwszym dniu roboczym następującym po tym terminie.
 
 2. Przenosząc środki pieniężne na rachunek oszczędnościowo-rozliczeniowy, o którym mowa w art. 4 ust. 2 pkt 3, bank prowadzący konto:
 
@@ -190,9 +203,9 @@ source: pdf
 
 1. Oszczędzający może nieodpłatnie przenieść prowadzenie konta albo lokaty do innego banku prowadzącego konto.
 
-2. Przeniesienie prowadzenia konta albo lokaty następuje przez przeniesienie wszystkich oszczędności zgromadzonych na dotychczasowym koncie albo dotychczasowej lokacie, na podstawie dyspozycji oszczędzającego, złożonej do dotychczasowego banku prowadzącego konto za pośrednictwem i zgodą banku prowadzącego konto, do którego przenoszone jest prowadzenie konta albo lokaty w terminie nie dłuższym niż 14 dni od dnia złożenia tej dyspozycji.
+2. Przeniesienie prowadzenia konta albo lokaty następuje przez przeniesienie wszystkich oszczędności zgromadzonych na dotychczasowym koncie albo dotychczasowej lokacie, na podstawie dyspozycji oszczędzającego, złożonej do dotychczasowego banku prowadzącego konto za pośrednictwem i zgodą banku prowadzącego konto, do którego przenoszone jest prowadzenie konta albo lokaty w terminie niedłuższym niż 14 dni od dnia złożenia tej dyspozycji.
 
-3. Prawo do nieodpłatnego przeniesienia prowadzenia konta albo lokaty do innego banku prowadzącego konto przysługuje oszczędzającemu nie wcześniej niż po upływie 12 miesięcy liczonych od dnia zawarcia umowy, o której mowa w art. 4 ust. 2, albo dnia złożenia dyspozycji, o której mowa w ust. 2, skutkującej ostatnią zmianą banku prowadzącego konto.
+3. Prawo do nieodpłatnego przeniesienia prowadzenia konta albo lokaty do innego banku prowadzącego konto przysługuje oszczędzającemu niewcześniej niż po upływie 12 miesięcy liczonych od dnia zawarcia umowy, o której mowa w art. 4 ust. 2, albo dnia złożenia dyspozycji, o której mowa w ust. 2, skutkującej ostatnią zmianą banku prowadzącego konto.
 
 4. Dniem złożenia dyspozycji, o której mowa w ust. 2, jest dzień wpływu tej dyspozycji do dotychczasowego banku prowadzącego konto.
 
@@ -223,24 +236,29 @@ source: pdf
 - **4)** realizacją inwestycji mieszkaniowej kooperatywy mieszkaniowej przez członka tej kooperatywy,
 - **5)** nabyciem spółdzielczego prawa do lokalu mieszkalnego albo domu jednorodzinnego, w tym jego wykończeniem, lub wniesieniem wkładu budowlanego, o którym mowa w art. 18 ust. 2 ustawy z dnia 15 grudnia 2000 r. o spółdzielniach mieszkaniowych,
 - **6)** wniesieniem wkładu mieszkaniowego, o którym mowa w art. 10 ust. 2 ustawy z dnia 15 grudnia 2000 r. o spółdzielniach mieszkaniowych,
-- **7)** wniesieniem kwoty partycypacji, o której mowa w art. 29a ustawy z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa (Dz. U. z 2024 r. poz. 1440), 8) remontem lub przebudową lokalu mieszkalnego albo domu jednorodzinnego, wyłączonego z użytkowania na podstawie decyzji organu nadzoru budowlanego, o której mowa w art. 68 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane,
-- **9)** remontem lub przebudową lokalu mieszkalnego albo domu jednorodzinnego, o którym mowa w: a) art. 3 ust. 3 pkt 1 albo 2 – w przypadku gdy szacowany koszt tego remontu lub tej przebudowy przewyższa kwotę środków wypłacanych z konta albo lokaty, albo b) art. 3 ust. 4 pkt 1 albo 2 – w przypadku gdy szacowany koszt tego remontu lub tej przebudowy przewyższa kwotę środków wypłacanych z konta albo lokaty – oszczędzającemu przysługuje premia mieszkaniowa.
+- **7)** wniesieniem kwoty partycypacji, o której mowa w art. 29a ustawy z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa (Dz. U. z 2025 r. poz. 1273 oraz z 2026 r. poz. 39 i 986),
+- **8)** remontem lub przebudową lokalu mieszkalnego albo domu jednorodzinnego, wyłączonego z użytkowania na podstawie decyzji organu nadzoru budowlanego, o której mowa w art. 68 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane,
+- **9)** remontem lub przebudową lokalu mieszkalnego albo domu jednorodzinnego, o którym mowa w:
+    - **a)** art. 3 ust. 3 pkt 1 albo 2 – w przypadku gdy szacowany koszt tego remontu lub tej przebudowy przewyższa kwotę środków wypłacanych z konta albo lokaty, albo
+    - **b)** art. 3 ust. 4 pkt 1 albo 2 – w przypadku gdy szacowany koszt tego remontu lub tej przebudowy przewyższa kwotę środków wypłacanych z konta albo lokaty – oszczędzającemu przysługuje premia mieszkaniowa.
 
 2. Prawo do premii mieszkaniowej nie podlega dziedziczeniu.
 
-3. W przypadku gdy warunek, o którym mowa w art. 3 ust. 1 pkt 1, został spełniony w sposób, o którym mowa w art. 3 ust. 3 pkt 1 i 2, premia mieszkaniowa przysługuje, jeżeli: 1) przed dniem wypłaty środków pieniężnych, o której mowa w ust. 1, oszczędzający zbył prawo własności lokalu mieszkalnego albo domu jednorodzinnego, o którym mowa w art. 3 ust. 3 pkt 1 albo 2, albo [2) wypłata środków pieniężnych, o której mowa w ust. 1, jest dokonywana w celu pokrycia całości albo części wydatków, o których mowa w ust. 1 pkt 3, odnoszących się do dalszych udziałów w prawie własności lokalu mieszkalnego albo domu jednorodzinnego, o którym mowa w art. 3 ust. 3 pkt 1 albo 2.]
+3. W przypadku gdy warunek, o którym mowa w art. 3 ust. 1 pkt 1, został spełniony w sposób, o którym mowa w art. 3 ust. 3 pkt 1 i 2, premia mieszkaniowa przysługuje, jeżeli:
 
+- **1)** przed dniem wypłaty środków pieniężnych, o której mowa w ust. 1, oszczędzający zbył prawo własności lokalu mieszkalnego albo domu jednorodzinnego, o którym mowa w art. 3 ust. 3 pkt 1 albo 2, albo
 - **2)** wypłata środków pieniężnych, o której mowa w ust. 1, jest dokonywana w celu pokrycia całości albo części wydatków, o których mowa w ust. 1 pkt 9 lit. a, lub w celu pokrycia całości albo części wydatków, o których mowa w ust. 1 pkt 3, odnoszących się do dalszych udziałów w prawie własności lokalu mieszkalnego albo domu jednorodzinnego, o którym mowa w art. 3 ust. 3 pkt 1 albo 2.
 
-4. W przypadku gdy warunek, o którym mowa w art. 3 ust. 1 pkt 2, został spełniony w sposób, o którym mowa w art. 3 ust. 4 pkt 1 i 2, premia mieszkaniowa przysługuje, jeżeli: 1) przed dniem wypłaty środków pieniężnych, o której mowa w ust. 1, oszczędzający zbył spółdzielcze prawo do lokalu mieszkalnego albo domu jednorodzinnego, o którym mowa w art. 3 ust. 4 pkt 1 albo 2, albo [2) wypłata środków pieniężnych, o której mowa w ust. 1, jest dokonywana w celu pokrycia całości albo części wydatków, o których mowa w ust. 1 pkt 5, odnoszących się do dalszych udziałów w spółdzielczym prawie do lokalu mieszkalnego albo domu jednorodzinnego, o którym mowa w art. 3 ust. 4 pkt 1 albo 2.]
+4. W przypadku gdy warunek, o którym mowa w art. 3 ust. 1 pkt 2, został spełniony w sposób, o którym mowa w art. 3 ust. 4 pkt 1 i 2, premia mieszkaniowa przysługuje, jeżeli:
 
+- **1)** przed dniem wypłaty środków pieniężnych, o której mowa w ust. 1, oszczędzający zbył spółdzielcze prawo do lokalu mieszkalnego albo domu jednorodzinnego, o którym mowa w art. 3 ust. 4 pkt 1 albo 2, albo
 - **2)** wypłata środków pieniężnych, o której mowa w ust. 1, jest dokonywana w celu pokrycia całości albo części wydatków, o których mowa w ust. 1 pkt 9 lit. b, lub w celu pokrycia całości albo części wydatków, o których mowa w ust. 1 pkt 5, odnoszących się do dalszych udziałów w spółdzielczym prawie do lokalu mieszkalnego albo domu jednorodzinnego, o którym mowa w art. 3 ust. 4 pkt 1 albo 2.
 
 5. Premia mieszkaniowa nie przysługuje, jeżeli nabycie:
 
 - **1)** prawa własności nieruchomości gruntowej lub jej części w celu budowy na niej domu jednorodzinnego – w przypadku gdy zgromadzone na koncie albo lokacie środki pieniężne są wypłacane w celu pokrycia całości albo części wydatków, o których mowa w ust. 1 pkt 2,
 - **2)** prawa własności lokalu mieszkalnego albo domu jednorodzinnego – w przypadku gdy zgromadzone na koncie albo lokacie środki pieniężne są wypłacane w celu pokrycia całości albo części wydatków, o których mowa w ust. 1 pkt 3, innych niż wskazane w ust. 3 pkt 2,
-- **3)** spółdzielczego prawa do lokalu mieszkalnego albo domu jednorodzinnego – w przypadku gdy zgromadzone na koncie albo lokacie środki pieniężne są wypłacane w celu pokrycia całości albo części wydatków, o których mowa w ust. 1 pkt 5, innych niż wskazane w ust. 4 pkt 2 – następuje od osoby zaliczanej do I grupy podatkowej, o której mowa w art. 14 ust. 3 pkt 1 ustawy z dnia 28 lipca 1983 r. o podatku od spadków i darowizn (Dz. U. z 2024 r. poz. 596 i 1473).
+- **3)** spółdzielczego prawa do lokalu mieszkalnego albo domu jednorodzinnego – w przypadku gdy zgromadzone na koncie albo lokacie środki pieniężne są wypłacane w celu pokrycia całości albo części wydatków, o których mowa w ust. 1 pkt 5, innych niż wskazane w ust. 4 pkt 2 – następuje od osoby zaliczanej do I grupy podatkowej, o której mowa w art. 14 ust. 3 pkt 1 ustawy z dnia 28 lipca 1983 r. o podatku od spadków i darowizn (Dz. U. z 2026 r. poz. 478 i 775).
 
 **Art. 14.**
 
@@ -250,8 +268,8 @@ source: pdf
 
 3. Wskaźnikiem premii mieszkaniowej dla danego roku prowadzenia konta jest wyższa z wartości obliczonych zgodnie ze wzorami:
 
-- **1)** (cp−100) W = 100 gdzie poszczególne symbole oznaczają: W – wskaźnik premii mieszkaniowej, cp – ogłaszany na podstawie art. 94 ust. 1 pkt 1 lit. a ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2023 r. poz. 1251, 1429 i 1672 oraz z 2024 r. poz. 834, 858 i 1243) przez Prezesa Głównego Urzędu Statystycznego średnioroczny wskaźnik cen towarów i usług konsumpcyjnych dla roku prowadzenia konta, za który jest naliczana premia mieszkaniowa albo
-- **2)** (mp−mu) W = mu gdzie poszczególne symbole oznaczają: W – wskaźnik premii mieszkaniowej, mp – średnią arytmetyczną cen 1 m powierzchni użytkowej budynku mieszkalnego ogłoszonych na podstawie art. 3b ust. 4 ustawy z dnia 30 listopada 1995 r. o pomocy państwa w spłacie niektórych kredytów mieszkaniowych, udzielaniu premii gwarancyjnych oraz refundacji bankom wypłaconych premii gwarancyjnych (Dz. U. z 2023 r. poz. 1446 oraz z 2024 r. poz. 858) przez Prezesa Głównego Urzędu Statystycznego dla 4 kwartałów roku prowadzenia konta, za który jest naliczana premia mieszkaniowa, mu – średnią arytmetyczną cen 1 m powierzchni użytkowej budynku mieszkalnego ogłoszonych na podstawie art. 3b ust. 4 ustawy z dnia 30 listopada 1995 r. o pomocy państwa w spłacie niektórych kredytów mieszkaniowych, udzielaniu premii gwarancyjnych oraz refundacji bankom wypłaconych premii gwarancyjnych przez Prezesa Głównego Urzędu Statystycznego dla 4 kwartałów roku poprzedzającego rok prowadzenia konta, za który jest naliczana premia mieszkaniowa.
+- **1)** (cp−100) W = 100 gdzie poszczególne symbole oznaczają: W – wskaźnik premii mieszkaniowej, cp – ogłaszany na podstawie art. 94 ust. 1 pkt 1 lit. a ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2025 r. poz. 1749 oraz z 2026 r. poz. 26 i 425) przez Prezesa Głównego Urzędu Statystycznego średnioroczny wskaźnik cen towarów i usług konsumpcyjnych dla roku prowadzenia konta, za który jest naliczana premia mieszkaniowa albo
+- **2)** (mp−mu) W = mu gdzie poszczególne symbole oznaczają: W – wskaźnik premii mieszkaniowej, mp – średnią arytmetyczną cen 1 m powierzchni użytkowej budynku mieszkalnego ogłoszonych na podstawie art. 3b ust. 4 ustawy z dnia 30 listopada 1995 r. o pomocy państwa w spłacie niektórych kredytów mieszkaniowych, udzielaniu premii gwarancyjnych oraz refundacji bankom wypłaconych premii gwarancyjnych (Dz. U. z 2024 r. poz. 1774) przez Prezesa Głównego Urzędu Statystycznego dla 4 kwartałów roku prowadzenia konta, za który jest naliczana premia mieszkaniowa, mu – średnią arytmetyczną cen 1 m powierzchni użytkowej budynku mieszkalnego ogłoszonych na podstawie art. 3b ust. 4 ustawy z dnia 30 listopada 1995 r. o pomocy państwa w spłacie niektórych kredytów mieszkaniowych, udzielaniu premii gwarancyjnych oraz refundacji bankom wypłaconych premii gwarancyjnych przez Prezesa Głównego Urzędu Statystycznego dla 4 kwartałów roku poprzedzającego rok prowadzenia konta, za który jest naliczana premia mieszkaniowa.
 
 4. W przypadku gdy wyższa z wartości obliczonych zgodnie z ust. 3 jest:
 
@@ -277,7 +295,8 @@ source: pdf
 
 2. Wypłata zgromadzonych na koncie albo lokacie środków pieniężnych wraz z premią mieszkaniową jest dokonywana na wskazany przez oszczędzającego:
 
-- **1)** mieszkaniowy rachunek powierniczy, po dołączeniu przez oszczędzającego poświadczonej za zgodność z oryginałem przez notariusza lub będącego drugą stroną tej umowy dewelopera kopii umowy, o której mowa w art. 2 ust. 1 pkt 2, 3 i 5 lub art. 5 pkt 6 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym (Dz. U. z 2024 r. poz. 695) – w przypadku gdy wypłata ta jest dokonywana w celu pokrycia całości albo części wydatków, o których mowa w art. 13 ust. 1 pkt 1 albo 3, ponoszonych w ramach przedsięwzięcia deweloperskiego;
+- **1)** mieszkaniowy rachunek powierniczy, po dołączeniu przez oszczędzającego poświadczonej za zgodność z oryginałem przez notariusza lub będącego drugą stroną tej umowy dewelopera kopii umowy, o której mowa w art. 2 ust. 1 pkt 2, 3 i 5 lub art. 5 pkt 6 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym (Dz. U. z 2026 r. poz. 880 i
+- **1077)** – w przypadku gdy wypłata ta jest dokonywana w celu pokrycia całości albo części wydatków, o których mowa w art. 13 ust. 1 pkt 1 albo 3, ponoszonych w ramach przedsięwzięcia deweloperskiego;
 - **2)** rachunek bankowy sprzedającego nieruchomość gruntową lub jej część, po dołączeniu przez oszczędzającego poświadczonej za zgodność z oryginałem przez notariusza lub sprzedającego kopii umowy o przeniesieniu prawa własności tej nieruchomości lub jej części oraz oświadczenia, że nabycie tego prawa nastąpiło w celu budowy domu jednorodzinnego lub realizacji inwestycji kooperatywy mieszkaniowej – w przypadku gdy wypłata ta jest dokonywana w celu pokrycia całości albo części wydatków, o których mowa w art. 13 ust. 1 pkt 2 lub 4;
 - **3)** rachunek bankowy sprzedającego lokal mieszkalny albo dom jednorodzinny, po dołączeniu przez oszczędzającego poświadczonej za zgodność z oryginałem przez notariusza lub sprzedającego kopii umowy o ustanowieniu lub przeniesieniu własności tego lokalu albo domu albo umowy określającej zobowiązanie do ustanowienia lub przeniesienia własności tego lokalu albo domu – w przypadku gdy wypłata ta jest dokonywana w celu pokrycia całości albo części wydatków, o których mowa w art. 13 ust. 1 pkt 3, i wydatki te nie są ponoszone w ramach przedsięwzięcia deweloperskiego;
 - **4)** rachunek bankowy zbywającego spółdzielcze prawo do lokalu mieszkalnego albo domu jednorodzinnego, po dołączeniu przez oszczędzającego poświadczonej za zgodność z oryginałem przez notariusza lub sprzedającego kopii umowy o nabyciu tego prawa;
@@ -296,7 +315,7 @@ source: pdf
 
 4. W przypadku stwierdzenia przez bank prowadzący konto niekompletności dokumentów, o których mowa w ust. 2 i 3, bank ten, w terminie 14 dni od dnia otrzymania dyspozycji, o której mowa w ust. 1, informuje oszczędzającego o stwierdzonych brakach. W takim przypadku dyspozycję, o której mowa w ust. 1, bank prowadzący konto realizuje w terminie 7 dni od dnia uzupełnienia braków albo w terminie późniejszym, wskazanym przez oszczędzającego w dyspozycji wypłaty zgromadzonych na koncie albo lokacie środków pieniężnych wraz z premią mieszkaniową.
 
-5. W przypadku gdy w celu pokrycia całości albo części wydatków, o których mowa w ust. 1, oszczędzający dokonuje wypłaty części zgromadzonych na koncie albo lokacie środków pieniężnych, wypłacana z tymi środkami premia mieszkaniowa ulega zmniejszeniu proporcjonalnie do stosunku kwoty środków pieniężnych wypłacanych w celu pokrycia całości albo części wydatków, o których mowa w [ust. 1] <art. 13 ust. 1>, do łącznej kwoty środków zgromadzonych w okresie prowadzenia konta.
+5. W przypadku gdy w celu pokrycia całości albo części wydatków, o których mowa w art. 13 ust. 1, oszczędzający dokonuje wypłaty części zgromadzonych na koncie albo lokacie środków pieniężnych, wypłacana z tymi środkami premia mieszkaniowa ulega zmniejszeniu proporcjonalnie do stosunku kwoty środków pieniężnych wypłacanych w celu pokrycia całości albo części wydatków, o których mowa w art. 13 ust. 1, do łącznej kwoty środków zgromadzonych w okresie prowadzenia konta.
 
 6. Wypłaty premii mieszkaniowej dokonuje bank prowadzący konto z własnych środków.
 
@@ -310,7 +329,7 @@ source: pdf
 
 1. W przypadku gdy:
 
-- **1)** oszczędzający został prawomocnie skazany za przestępstwo określone w art. 297 § 1 lub 2 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2024 r. poz. 17 i 1228) popełnione w związku z wypłatą premii mieszkaniowej,
+- **1)** oszczędzający został prawomocnie skazany za przestępstwo określone w art. 297 § 1 lub 2 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383, 1818 i 1872 oraz z 2026 r. poz. 902 i 988) popełnione w związku z wypłatą premii mieszkaniowej,
 - **2)** w okresie 5 lat od dnia wypłaty premii mieszkaniowej:
     - **a)** nie rozpoczęto: – budowy, remontu lub przebudowy domu jednorodzinnego, – realizacji inwestycji kooperatywy mieszkaniowej, – remontu lub przebudowy lokalu mieszkalnego – w związku z realizacją których wypłacono premię mieszkaniową,
     - **b)** oszczędzający dokonał zbycia prawa własności nieruchomości gruntowej lub części tej nieruchomości, w związku z nabyciem którego wypłacono premię mieszkaniową,
@@ -318,7 +337,7 @@ source: pdf
 
 2. W przypadku gdy w okresie 3 lat od dnia wypłaty premii mieszkaniowej oszczędzający:
 
-- **1)** zbył prawo własności lokalu mieszkalnego albo domu jednorodzinnego, [w związku z nabyciem lub wybudowaniem] <w związku z nabyciem, wybudowaniem lub remontem> którego wypłacono premię mieszkaniową, z wyłączeniem rozszerzenia wspólności ustawowej na podstawie art. 47 § 1 ustawy z dnia 25 lutego 1964 r. – Kodeks rodzinny i opiekuńczy (Dz. U. z 2023 r. poz. 2809), [2) zbył spółdzielcze prawo do lokalu mieszkalnego albo domu jednorodzinnego, w związku z nabyciem którego wypłacono premię mieszkaniową,]
+- **1)** zbył prawo własności lokalu mieszkalnego albo domu jednorodzinnego, w związku z nabyciem, wybudowaniem lub remontem którego wypłacono premię mieszkaniową, z wyłączeniem rozszerzenia wspólności ustawowej na podstawie art. 47 § 1 ustawy z dnia 25 lutego 1964 r. – Kodeks rodzinny i opiekuńczy (Dz. U. z 2026 r. poz. 236),
 - **2)** zbył spółdzielcze prawo do lokalu mieszkalnego albo domu jednorodzinnego, w związku z nabyciem którego wypłacono premię mieszkaniową, albo zbył takie prawo, a premię mieszkaniową wypłacono w związku z remontem lub przebudową lokalu mieszkalnego albo domu jednorodzinnego objętego tym prawem,
 - **3)** wynajął lokal mieszkalny albo dom jednorodzinny, o którym mowa w pkt 1 i 2, lub jego część innej osobie lub użyczył ten lokal albo dom innej osobie,
 - **4)** zmienił sposób użytkowania lokalu mieszkalnego albo domu jednorodzinnego, o którym mowa w pkt 1 i 2, lub jego części w sposób uniemożliwiający zaspokajanie potrzeb mieszkaniowych – oszczędzający dokonuje zwrotu tej premii do Rządowego Funduszu Mieszkaniowego w kwocie odpowiadającej iloczynowi wypłaconej premii mieszkaniowej oraz wskaźnika równego ilorazowi liczby pełnych miesięcy pozostających do zakończenia okresu 3 lat i liczby 36.
@@ -411,7 +430,7 @@ source: pdf
 
 **Art. 31.**
 
-1. Przepis art. 16b ustawy zmienianej w art. 22 ma zastosowanie do przypadków, w których czasowe zawieszenie ruchu na przejściu granicznym zarządzono nie wcześniej niż 9 listopada 2021 r.
+1. Przepis art. 16b ustawy zmienianej w art. 22 ma zastosowanie do przypadków, w których czasowe zawieszenie ruchu na przejściu granicznym zarządzono niewcześniej niż 9 listopada 2021 r.
 
 2. W przypadku, w którym czasowe zawieszenie ruchu na przejściu granicznym zarządzono przed dniem wejścia w życie art. 16b ustawy zmienianej w art. 22 , termin, o którym mowa w art. 16b ust. 10 ustawy zmienianej w art. 22 , liczy się od dnia wejścia w życie tego przepisu.
 
@@ -419,8 +438,8 @@ source: pdf
 
 4. W przypadku, o którym mowa w ust. 3, rekompensata przysługuje, jeżeli przychód:
 
-- **1)** z działalności gospodarczej w rozumieniu przepisów podatkowych uzyskany w miesiącu kalendarzowym przypadającym nie wcześniej niż w 2023 r., w którym obowiązywało czasowe zawieszenie ruchu na przejściu granicznym, na obszarze gminy, w której położone jest to przejście graniczne, był niższy o co najmniej 25 % w stosunku do przychodu uzyskanego w tej gminie w jednym z miesięcy kalendarzowych przypadających w okresie od czerwca do sierpnia 2021 r. – w przypadku płatnika składek, o którym mowa w art. 16b ust. 1 pkt 1 ustawy zmienianej w art. 22 ;
-- **2)** ze świadczenia usług hotelarskich w rozumieniu ustawy z dnia 29 sierpnia 1997 r. o usługach hotelarskich oraz usługach pilotów wycieczek i przewodników turystycznych (Dz. U. z 2020 r. poz. 2211 oraz z 2022 r. poz. 2185) uzyskany w miesiącu kalendarzowym przypadającym nie wcześniej niż w 2023 r., w którym obowiązywało czasowe zawieszenie ruchu na przejściu granicznym, na obszarze gminy, w której położone jest to przejście graniczne, był niższy o co najmniej 25 % w stosunku do przychodu ze świadczenia tych usług uzyskanego w tej gminie w jednym z miesięcy kalendarzowych przypadających w okresie od czerwca do sierpnia 2021 r. – w przypadku rolnika, o którym mowa w art. 16b ust. 1 pkt 2 ustawy zmienianej w art. 22 .
+- **1)** z działalności gospodarczej w rozumieniu przepisów podatkowych uzyskany w miesiącu kalendarzowym przypadającym niewcześniej niż w 2023 r., w którym obowiązywało czasowe zawieszenie ruchu na przejściu granicznym, na obszarze gminy, w której położone jest to przejście graniczne, był niższy o co najmniej 25 % w stosunku do przychodu uzyskanego w tej gminie w jednym z miesięcy kalendarzowych przypadających w okresie od czerwca do sierpnia 2021 r. – w przypadku płatnika składek, o którym mowa w art. 16b ust. 1 pkt 1 ustawy zmienianej w art. 22 ;
+- **2)** ze świadczenia usług hotelarskich w rozumieniu ustawy z dnia 29 sierpnia 1997 r. o usługach hotelarskich oraz usługach pilotów wycieczek i przewodników turystycznych (Dz. U. z 2020 r. poz. 2211 oraz z 2022 r. poz. 2185) uzyskany w miesiącu kalendarzowym przypadającym niewcześniej niż w 2023 r., w którym obowiązywało czasowe zawieszenie ruchu na przejściu granicznym, na obszarze gminy, w której położone jest to przejście graniczne, był niższy o co najmniej 25 % w stosunku do przychodu ze świadczenia tych usług uzyskanego w tej gminie w jednym z miesięcy kalendarzowych przypadających w okresie od czerwca do sierpnia 2021 r. – w przypadku rolnika, o którym mowa w art. 16b ust. 1 pkt 2 ustawy zmienianej w art. 22 .
 
 **Art. 32.**
 
@@ -474,7 +493,7 @@ source: pdf
 
 **Art. 42.**
 
-1. W terminie 30 dni od dnia wejścia w życie niniejszego przepisu, jednak nie później niż z dniem wejścia w życie niniejszej ustawy:
+1. W terminie 30 dni od dnia wejścia w życie niniejszego przepisu, jednak niepóźniej niż z dniem wejścia w życie niniejszej ustawy:
 
 - **1)** minister właściwy do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa dokonuje z BGK zmiany umowy, o której mowa w art. 11 ust. 4 ustawy zmienianej w art. 29 , w sposób dostosowujący brzmienie tej umowy do przepisów niniejszej ustawy oraz ustawy zmienianej w art. 29 , w brzmieniu nadanym niniejszą ustawą, lub zawiera z BGK nową umowę, o której mowa w art. 11 ust. 4 ustawy zmienianej w art. 29 , w brzmieniu nadanym niniejszą ustawą;
 - **2)** minister właściwy do spraw finansów publicznych oraz minister właściwy do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa dokonują z BGK zmiany umowy, o której mowa w art. 15c ust. 4 ustawy zmienianej w art. 24 , w sposób dostosowujący brzmienie tej umowy do przepisów ustawy zmienianej w art. 24 , w brzmieniu nadanym niniejszą ustawą.
@@ -567,7 +586,7 @@ source: pdf
 2. W przypadku gdy w danym roku łączna wysokość wprowadzonych do systemu ewidencji dopłat kwot, o których mowa w art. 9b ust. 7 ustawy zmienianej w art. 29 , osiągnie:
 
 - **1)** 90 % kwoty stanowiącej równowartość środków przewidzianych w ustawie budżetowej na ten rok do przekazania do Rządowego Funduszu Mieszkaniowego z przeznaczeniem na realizację zadań wynikających z rozdziału 3 ustawy zmienianej w art. 29 lub
-- **2)** 75 % kwoty limitu wydatków budżetu państwa przekazywanych do Rządowego Funduszu Mieszkaniowego z przeznaczeniem na realizację zadań wynikających z rozdziału 3 ustawy zmienianej w art. 29 , na rok następny – BGK ogłasza w Biuletynie Informacji Publicznej na swojej stronie podmiotowej informację o wstrzymaniu przyjmowania w danym roku wniosków, o których mowa w art. 9c ust. 1 ustawy zmienianej w art. 29.
+- **2)** 75 % kwoty limitu wydatków budżetu państwa przekazywanych do Rządowego Funduszu Mieszkaniowego z przeznaczeniem na realizację zadań wynikających z rozdziału 3 ustawy zmienianej w art. 29 , na rok następny – BGK ogłasza w Biuletynie Informacji Publicznej na swojej stronie podmiotowej informację o wstrzymaniu przyjmowania w danym roku wniosków, o których mowa w art. 9c ust. 1 ustawy zmienianej w art. 29 .
 
 3. Z dniem następującym po dniu ogłoszenia informacji, o której mowa w ust. 2, banki uprawnione do udzielania kredytów, o których mowa w art. 2 pkt 1a ustawy zmienianej w art. 29 , wstrzymują przyjmowanie wniosków o udzielenie kredytu, o którym mowa w art. 2 pkt 1a ustawy zmienianej w art. 29 , oraz wniosków, o których mowa w art. 9c ust. 1 ustawy zmienianej w art. 29 .
 

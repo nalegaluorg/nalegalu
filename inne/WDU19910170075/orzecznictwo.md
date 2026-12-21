@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 24 stycznia 1991 r. o kombatantach oraz niektórych osobach będących ofiarami represji wojennych i okresu powojennego.*
 
-Łącznie: **223** orzeczeń
+Łącznie: **225** orzeczeń
 (pominięto 51 orzeczeń sądów rejonowych)
 
 ## art. 1 (19)
@@ -33,7 +33,7 @@ Orzeczenia powołujące: *Ustawa z dnia 24 stycznia 1991 r. o kombatantach oraz 
 - 2014-04-01 | SO | [III AUa 2441/13](https://www.saos.org.pl/judgments/44579) | Wyrok
 - 2013-10-16 | SO | [III AUa 646/13](https://www.saos.org.pl/judgments/25704) | Wyrok
 
-## art. 3 (82)
+## art. 3 (83)
 
 - 1998-05-05 | SN | [II UKN 21/98](https://www.saos.org.pl/judgments/78291) | Wyrok ★
 - 1997-09-24 | SN | [II UKN 275/97](https://www.saos.org.pl/judgments/77828) | Wyrok ★
@@ -105,6 +105,7 @@ Orzeczenia powołujące: *Ustawa z dnia 24 stycznia 1991 r. o kombatantach oraz 
 - 2021-12-17 | SO | [VII U 1100/21](https://www.saos.org.pl/judgments/456185) | Wyrok
 - 2019-02-06 | SO | [IV U 1818/18](https://www.saos.org.pl/judgments/379412) | Wyrok
 - 2013-11-22 | SO | [V U 907/13](https://www.saos.org.pl/judgments/32330) | Wyrok
+- 2026-06-23 | SO | [VIII U 3291/25](https://www.saos.org.pl/judgments/550833) | Uzasadnienie
 - 2025-06-04 | SO | [VIII U 572/25](https://www.saos.org.pl/judgments/535450) | Uzasadnienie
 - 2025-05-20 | SO | [VIII U 2935/24](https://www.saos.org.pl/judgments/535432) | Uzasadnienie
 - 2025-04-02 | SO | [VIII U 1581/24](https://www.saos.org.pl/judgments/530716) | Uzasadnienie
@@ -118,7 +119,7 @@ Orzeczenia powołujące: *Ustawa z dnia 24 stycznia 1991 r. o kombatantach oraz 
 - 2016-12-12 | SO | [VIII U 291/16](https://www.saos.org.pl/judgments/260630) | Zarządzenie
 - 2016-05-09 | SO | [VIII U 2493/15](https://www.saos.org.pl/judgments/223412) | Zarządzenie
 
-## art. 4 (97)
+## art. 4 (98)
 
 - 1994-11-17 | SN | [III AZP 3/94](https://www.saos.org.pl/judgments/76706) | Uchwała ★
 - 1998-03-20 | TK | [Ts 33/98](https://www.saos.org.pl/judgments/205847) | Postanowienie ★
@@ -204,6 +205,7 @@ Orzeczenia powołujące: *Ustawa z dnia 24 stycznia 1991 r. o kombatantach oraz 
 - 2021-12-17 | SO | [VII U 1100/21](https://www.saos.org.pl/judgments/456185) | Wyrok
 - 2019-02-06 | SO | [IV U 1818/18](https://www.saos.org.pl/judgments/379412) | Wyrok
 - 2013-11-22 | SO | [V U 907/13](https://www.saos.org.pl/judgments/32330) | Wyrok
+- 2026-06-23 | SO | [VIII U 3291/25](https://www.saos.org.pl/judgments/550833) | Uzasadnienie
 - 2025-06-04 | SO | [VIII U 572/25](https://www.saos.org.pl/judgments/535450) | Uzasadnienie
 - 2025-05-20 | SO | [VIII U 2935/24](https://www.saos.org.pl/judgments/535432) | Uzasadnienie
 - 2025-04-02 | SO | [VIII U 1581/24](https://www.saos.org.pl/judgments/530716) | Uzasadnienie
@@ -351,12 +353,13 @@ Orzeczenia powołujące: *Ustawa z dnia 24 stycznia 1991 r. o kombatantach oraz 
 - 2019-09-12 | SO | [III AUa 233/19](https://www.saos.org.pl/judgments/457409) | Wyrok
 - 2014-10-28 | SO | [III AUa 130/14](https://www.saos.org.pl/judgments/72434) | Wyrok
 
-## art. 20 (4)
+## art. 20 (5)
 
 - 1991-11-06 | TK | [W 5/91](https://www.saos.org.pl/judgments/205498) | Uchwała ★
 - 1996-01-25 | SN | [III AZP 32/95](https://www.saos.org.pl/judgments/77059) | Uchwała ★
 - 1997-11-14 | SN | [II UKN 330/97](https://www.saos.org.pl/judgments/77907) | Wyrok ★
 - 2022-12-07 | SO | [III AUa 116/22](https://www.saos.org.pl/judgments/482087) | Wyrok
+- 2026-02-23 | SO | [VIII U 2411/25](https://www.saos.org.pl/judgments/548888) | Uzasadnienie
 
 ## art. 20(1) (1)
 

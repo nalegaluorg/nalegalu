@@ -22,8 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-03-27 |
 | Data wydania | 2026-04-07 |
-| Wejście w życie | 2026-04-08 |
-| Ostatnia zmiana | 2026-04-08 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000472) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/472/text.pdf) |
 
 poz. …) Załącznik nr 1 STAWKI OPŁAT ZA WYKONYWANIE PRZEZ INSPEKCJĘ WETERYNARYJNĄ CZYNNOŚCI, O KTÓRYCH MOWA W ART. 31 UST. 1 PKT 1–12 USTAWY Z DNIA 29 STYCZNIA 2004 R. O INSPEKCJI WETERYNARYJNEJ Poz. Rodzaj czynności Opłata w zł 1 Kontrola zwierząt przeznaczonych do wywozu, przemieszczania lub przemieszczania w celach niehandlowych albo umieszczenia na rynku krajowym:

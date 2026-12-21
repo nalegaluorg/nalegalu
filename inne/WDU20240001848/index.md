@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 6 grudnia 2024 r. w sprawie ogłoszenia jednolitego tekstu ustawy o Funduszu Solidarnościowym
 
+*USTAWA z dnia 23 października 2018 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2024 poz. 1848 |
@@ -22,21 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2024-12-06 |
 | Data wydania | 2024-12-13 |
-| Ostatnia zmiana | 2024-12-16 |
+| Ostatnia zmiana | 2026-11-25 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001848) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2024/1848/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 23 października 2018 r. o Funduszu Solidarnościowym (Dz. U. z 2024 r. poz. 296), z uwzględnieniem zmian wprowadzonych:
-1) ustawą z dnia 9 maja 2024 r. o zmianie ustawy o systemie ubezpieczeń społecznych oraz niektórych innych ustaw (Dz. U. poz. 863),
-2) ustawą z dnia 28 czerwca 2024 r. o zmianie ustawy o finansach publicznych oraz niektórych innych ustaw (Dz. U. poz. 1089),
-3) ustawą z dnia 27 września 2024 r. o zmianie ustawy o rencie socjalnej oraz niektórych innych ustaw (Dz. U. poz. 1615),
-4) ustawą z dnia 1 października 2024 r. o dochodach jednostek samorządu terytorialnego (Dz. U. poz. 1572) oraz zmian wynikających z przepisów ogłoszonych przed dniem 28 listopada 2024 r.
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje:
-1) art. 9 ustawy z dnia 9 maja 2024 r. o zmianie ustawy o systemie ubezpieczeń społecznych oraz niektórych innych ustaw (Dz. U. poz. 863), który stanowi: „ Art. 9. Ustawa wchodzi w życie pierwszego dnia miesiąca następującego po upływie 4 miesięcy od dnia ogłoszenia, z wyjątkiem art. 8, który wchodzi w życie z dniem następującym po dniu ogłoszenia.”;
-2) art. 44 ustawy z dnia 28 czerwca 2024 r. o zmianie ustawy o finansach publicznych oraz niektórych innych ustaw (Dz. U. poz. 1089), który stanowi: „ Art. 44. Ustawa wchodzi w życie z dniem następującym po dniu ogłoszenia, z wyjątkiem art. 8 pkt 3 i 4 oraz art. 16 pkt 2, które wchodzą w życie z dniem 1 stycznia 2025 r.”;
-3) art. 12 ustawy z dnia 27 września 2024 r. o zmianie ustawy o rencie socjalnej oraz niektórych innych ustaw (Dz. U. poz. 1615), który stanowi: „ Art. 12. Ustawa wchodzi w życie z dniem 1 stycznia 2025 r.”;
-4) art. 121 ustawy z dnia 1 października 2024 r. o dochodach jednostek samorządu terytorialnego (Dz. U. poz. 1572), który stanowi: „ Art. 121. Ustawa wchodzi w życie z dniem następującym po dniu ogłoszenia, z wyjątkiem: 1) art. 19, art. 20, art. 46, art. 56–58, art. 72 pkt 2, art. 73 pkt 1–7, 9–18, 20 i 21, art. 74, art. 76 pkt 2 i 3 oraz art. 77, które wchodzą w życie z dniem 1 stycznia 2025 r.; 2) art. 73 pkt 8, który wchodzi w życie z dniem 1 stycznia 2026 r.”. Marszałek Sejmu: S. Hołownia
-USTAWA z dnia 23 października 2018 r.
-o Funduszu Solidarnościowym
 
 **Art. 1.**
 
@@ -60,7 +49,8 @@ o Funduszu Solidarnościowym
 - **1)** obowiązkowe składki na Fundusz, o których mowa w art. 4;
 - **2)** danina solidarnościowa, o której mowa w rozdziale 6a ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2024 r. poz. 226, z późn. zm. ), zwana dalej „daniną solidarnościową”;
 - **3)** odsetki od środków Funduszu pozostających na wyodrębnionych rachunkach bankowych, których obowiązek utworzenia wynika z obowiązujących przepisów lub umów, będących w dyspozycji kierownika jednostki organizacyjnej realizującej zadania finansowane ze środków Funduszu;
-- **4)** odsetki od wolnych środków finansowych przekazanych w zarządzanie ministrowi właściwemu do spraw finansów publicznych na warunkach określonych w przepisach wydanych na podstawie art. 78g ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2024 r. poz. 1530, 1572 i 1717);
+- **4)** odsetki od wolnych środków finansowych przekazanych w zarządzanie ministrowi właściwemu do spraw finansów publicznych na warunkach określonych w przepisach wydanych na podstawie art. 78g ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2024 r. poz. 1530, 1572 i
+- **1717)** ;
 - **5)** dodatkowa opłata, o której mowa w art. 24 ust. 1a ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2024 r. poz. 497, 863, 1243 i 1615);
 - **5a)** dotacja celowa z budżetu państwa na dofinansowanie świadczenia uzupełniającego, kosztów obsługi wypłaty tego świadczenia, kosztów obsługi wniosku o świadczenie uzupełniające oraz kosztów świadczeń zdrowotnych związanych z wydawaniem orzeczeń dla osób niezdolnych do samodzielnej egzystencji, o których mowa w art. 11 ust. 1 ustawy z dnia 31 lipca 2019 r. o świadczeniu uzupełniającym dla osób niezdolnych do samodzielnej egzystencji (Dz. U. z 2024 r. poz. 1649);
 - **6)** inne przychody.
@@ -70,7 +60,6 @@ o Funduszu Solidarnościowym
 - **1)** świadczenia uzupełniającego, kosztów obsługi wypłaty świadczenia uzupełniającego, kosztów obsługi wniosku o świadczenie uzupełniające oraz kosztów świadczeń zdrowotnych związanych z wydawaniem orzeczeń dla osób niezdolnych do samodzielnej egzystencji, o których mowa w art. 11 ust. 1 ustawy z dnia 31 lipca 2019 r. o świadczeniu uzupełniającym dla osób niezdolnych do samodzielnej egzystencji;
 - **2)** dodatkowego rocznego świadczenia pieniężnego dla emerytów i rencistów oraz kosztów obsługi wypłaty tego świadczenia, o których mowa w odrębnych przepisach;
 - **2a)** kolejnego dodatkowego rocznego świadczenia pieniężnego dla emerytów i rencistów oraz kosztów obsługi wypłaty tego świadczenia, o których mowa w odrębnych przepisach;
-- **3)** renty socjalnej, zasiłku pogrzebowego oraz kosztów ich obsługi, o których mowa w art. 14 ust. 1 ustawy z dnia 27 czerwca 2003 r. o rencie socjalnej (Dz. U. z 2023 r. poz. 2194).
 - **3)** renty socjalnej, dodatku dopełniającego, zasiłku pogrzebowego oraz kosztów ich obsługi, o których mowa w art. 14 ust. 1 ustawy z dnia 27 czerwca 2003 r. o rencie socjalnej (Dz. U. z 2023 r. poz. 2194 oraz z 2024 r. poz. 1615).
 
 2. Wpłaconą na rachunek urzędu skarbowego daninę solidarnościową naczelnik urzędu skarbowego przekazuje na rachunek bankowy Funduszu w terminie:
@@ -130,7 +119,6 @@ o Funduszu Solidarnościowym
 - **1)** świadczenia uzupełniającego, kosztów obsługi wypłaty świadczenia uzupełniającego, kosztów obsługi wniosku o świadczenie uzupełniające oraz kosztów świadczeń zdrowotnych związanych z wydawaniem orzeczeń dla osób niezdolnych do samodzielnej egzystencji, o których mowa w art. 11 ust. 1 ustawy z dnia 31 lipca 2019 r. o świadczeniu uzupełniającym dla osób niezdolnych do samodzielnej egzystencji;
 - **2)** dodatkowego rocznego świadczenia pieniężnego dla emerytów i rencistów oraz kosztów obsługi wypłaty tego świadczenia, o których mowa w odrębnych przepisach;
 - **2a)** kolejnego dodatkowego rocznego świadczenia pieniężnego dla emerytów i rencistów oraz kosztów obsługi wypłaty tego świadczenia, o których mowa w odrębnych przepisach;
-- **3)** renty socjalnej, zasiłku pogrzebowego oraz kosztów ich obsługi, o których mowa w art. 14 ust. 1 ustawy z dnia 27 czerwca 2003 r. o rencie socjalnej.
 - **3)** renty socjalnej, dodatku dopełniającego, zasiłku pogrzebowego oraz kosztów ich obsługi, o których mowa w art. 14 ust. 1 ustawy z dnia 27 czerwca 2003 r. o rencie socjalnej.
 
 2. Minister właściwy do spraw zabezpieczenia społecznego przekazuje na wyodrębnione rachunki bankowe Zakładu Ubezpieczeń Społecznych, Kasy Rolniczego Ubezpieczenia Społecznego, Agencji Restrukturyzacji i Modernizacji Rolnictwa oraz Narodowego Funduszu Zdrowia środki Funduszu na finansowanie wydatków, o których mowa w ust. 1, w terminie umożliwiającym wypłatę tych świadczeń.
@@ -155,6 +143,8 @@ o Funduszu Solidarnościowym
 
 6. W programach, o których mowa w ust. 1 i 5, określa się wysokość udziału środków Funduszu na realizację zadań określonych w tych programach.
 
+7. Minister właściwy do spraw zabezpieczenia społecznego współpracuje z koordynatorem do spraw opieki długoterminowej, o którym mowa w art. 8 ust. 2 ustawy z dnia 11 czerwca 2026 r. o osobach starszych i koordynacji opieki długoterminowej (Dz. U. poz. 986), w zakresie wymiany informacji o rządowych programach mających na celu wsparcie społeczne, zawodowe lub zdrowotne osób niepełnosprawnych oraz realizację zadań, o których mowa w art. 6 pkt 2 i 3.
+
 **Art. 8.**
 
 1. Ze środków Funduszu pokrywane są również:
@@ -170,9 +160,7 @@ o Funduszu Solidarnościowym
 
 **Art. 9.** (uchylony)
 
-**Art. 10.**
-
-- **8)** Do środków przekazanych z Funduszu jednostkom samorządu terytorialnego nie stosuje się art. 10 ust. 3 ustawy z dnia 1 października 2024 r. o dochodach jednostek samorządu terytorialnego (Dz. U. poz. 1572 i 1717).
+**Art. 10.** Do środków przekazanych z Funduszu jednostkom samorządu terytorialnego nie stosuje się art. 10 ust. 3 ustawy z dnia 1 października 2024 r. o dochodach jednostek samorządu terytorialnego (Dz. U. poz. 1572 i 1717).
 
 **Art. 11.**
 

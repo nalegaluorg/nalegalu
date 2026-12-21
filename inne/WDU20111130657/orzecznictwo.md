@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia*
 
-Łącznie: **8** orzeczeń
-(pominięto 13 orzeczeń sądów rejonowych)
+Łącznie: **9** orzeczeń
+(pominięto 14 orzeczeń sądów rejonowych)
 
 ## art. 2 (2)
 
@@ -55,8 +55,9 @@ Orzeczenia powołujące: *Ustawa z dnia 28 kwietnia 2011 r. o systemie informacj
 - 2025-04-18 | SO | [VIII Pa 50/25](https://www.saos.org.pl/judgments/529457) | Uzasadnienie
 - 2022-11-30 | SO | [VIII Pa 59/22](https://www.saos.org.pl/judgments/478457) | Zarządzenie
 
-## (ogólnie) (2)
+## (ogólnie) (3)
 
 - 2016-10-27 | SO | [VIII C 3465/15](https://www.saos.org.pl/judgments/258317) | Wyrok
 - 2013-06-24 | SO | [VI P 375/12](https://www.saos.org.pl/judgments/48222) | Wyrok
+- 2026-09-11 | SO | [III Ca 1444/25](https://www.saos.org.pl/judgments/552304) | Uzasadnienie
 

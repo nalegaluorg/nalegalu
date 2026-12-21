@@ -1,0 +1,53 @@
+---
+title: "Porozumienie z dnia 9 lutego 2001 r. między Rządem Rzeczypospolitej Polskiej a Rządem Republiki Czeskiej o zmianie załącznika nr 2 do Umowy między Rzecząpospolitą Polską a Republiką Czeską o małym ruchu granicznym, sporządzonej w Pradze dnia 17 stycznia 1995 r."
+address: WDU20030030029
+eli: DU/2003/29
+publisher: DU
+year: 2003
+pos: 29
+act_type: Porozumienie
+status: obowiązujący
+domain: null
+source: pdf
+---
+
+# Dziennik Ustaw Nr 3 — 193 — Poz. 29 POROZUMIENIE z dnia 9 lutego 2001 r.
+
+| Pole | Wartość |
+|---|---|
+| Adres publikacyjny | Dz.U. 2003 nr 3 poz. 29 |
+| ISAP | WDU20030030029 |
+| Typ aktu | Porozumienie |
+| Status | obowiązujący |
+| W mocy | tak |
+| Data ogłoszenia | 2001-02-09 |
+| Data wydania | 2003-01-14 |
+| Ostatnia zmiana | 2014-12-31 |
+| Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20030030029) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2003/29/text.pdf) |
+
+między Rządem Rzeczypospolitej Polskiej a Rządem Republiki Czeskiej o zmianie załącznika nr 2 do Umowy między Rzecząpospolitą Polską a Republiką Czeską o małym ruchu granicznym, sporządzonej w Pradze dnia 17 stycznia 1995 r.
+Ministerstwo Spraw Zagranicznych Republiki Czeskiej Nr 103501/2000-MPO Ambasada Rzeczypospolitej Polskiej wPradze Ministerstwo Spraw Zagranicznych Republiki Cze- Polskiej o zmianie załącznika nr 2 do wymienionej skiej przekazuje wyrazy szacunku Ambasadzie Rzeczy- umowy. Ministerstwo Spraw Zagranicznych Republiki pospolitej Polskiej wPradze oraz ma zaszczyt, zgodnie Czeskiej proponuje następującą zmianę: z postanowieniami art. 3 Umowy między Republiką Czeską a Rzecząpospolitą Polską o małym ruchu gra- W załączniku nr 2 — Wykaz przejść granicznych nicznym sporządzonej w Pradze dnia 17 stycznia przeznaczonych wyłącznie dla małego ruchu granicz1995 r., zaproponować zawarcie porozumienia między nego uzupełnia się pozycją 38 wnastępującym brzmieRządem Republiki Czeskiej aRządem Rzeczypospolitej niu: 1 2 3 4 38 Linhartovy—Lenarcice piesi, rowerzyści, motocykle do 50 cm imaszyny rolnicze 6 —22 Ministerstwo Spraw Zagranicznych Republiki Cze- Ministerstwo Spraw Zagranicznych Republiki Czeskiej proponuje, aby w przypadku zgody z wyżej wy- skiej wyjaśnia, że wymienione przejście znajduje się mienionym powyższa nota wraz zodpowiedzią tworzy- wgranicznym sektorze II (IV) między znakami graniczła Porozumienie między Rządem Republiki Czeskiej nymi 99/8 i99/9.
+aRządem Rzeczypospolitej Polskiej ozmianie załącznika nr 2 do Umowy między Republiką Czeską aRzeczą- Ministerstwo Spraw Zagranicznych Republiki Czepospolitą Polską o małym ruchu granicznym, skiej korzysta zokazji, aby ponownie przekazać Ambasporządzonej w Pradze dnia 17 stycznia 1995 r., które sadzie Rzeczypospolitej Polskiej wyrazy głębokiego wejdzie wżycie trzydziestego dnia po otrzymaniu noty szacunku.
+zawierającej odpowiedê Rządu Rzeczypospolitej Polskiej. WPradze, dnia 14 lutego 2000 r.
+Ministerstvo zahraničních věcí České republiky Č.j.103501/2000-MPO Velvyslanectví Polské republiky Praha Ministerstvo zahraničních věcí České republiky Ministerstvo zahraničních věcí České republiky projevuje úctu Velvyslanectví Polské republiky a v navrhuje následující změnu: souladu s ustanovením článku 3 Smlouvy mezi Českou republikou a Polskou republikou o malém pohraničním V Příloze č. 2 — Seznam přechodů určených styku ze dne 17. ledna 1995 má čest navrhnout uzavření výhradně pro malý pohraniční styk se doplňuje Ujednání mezi vládou České republiky a vládou Polské položka 38 ve znění: republiky o změně Přílohy č. 2 shora uvedené Smlouvy.
+1 2 3 4 38 Linhartovy—Lenarcice pěší, cyklisté, motocykly do 50cm a zemědělská technika 6 —22 Dziennik Ustaw Nr 3 — 194 — Poz. 29 Ministerstvo zahraničních věcí České republiky Ministerstvo zahraničních věcí České republiky navrhuje, jestliže vláda Polské republiky vyjádří sděluje, že shora uvedený přechod se nachází v souhlas se shora uvedeným, aby tato nóta společně s hraničním úseku II (IV) mezi hraničními znaky 99/8 odpovědí na ní tvořily Ujednání mezi vládou České a 99/9.
+republiky a vládou Polské republiky o změně Přílohy č. 2 Smlouvy mezi Českou republikou a Polskou Ministerstvo zahraničních věcí České republiky republikou o malém pohraničním styku ze dne využívá této příležitosti, aby znovu ujistilo
+17. ledna 1995, které vstoupí v platnost třicátého dne po Velvyslanectví Polské republiky svou hlubokou úctou.
+doručení nóty obsahující odpověd‘ vlády Polské republiky. V Praze dne 14. února 2000 Ministerstwo Spraw Zagranicznych Rzeczypospolitej Polskiej Ambasada Republiki Czeskiej wWarszawie Ministerstwo Spraw Zagranicznych Rzeczypospoli- chu granicznym, sporządzonej wPradze dnia 17 stycztej Polskiej przesyła wyrazy szacunku Ambasadzie Re- nia 1995 r., zaproponować zawarcie Porozumienia publiki Czeskiej wWarszawie ima zaszczyt potwierdzić między Rządem Republiki Czeskiej a Rządem Rzeczyodbiór noty nr Č.j. 103501/2000-MPO z dnia 14 lutego pospolitej Polskiej o zmianie załącznika nr 2 do wy2000 r. następującej treści: mienionej umowy. Ministerstwo Spraw ZagraniczŃMinisterstwo Spraw Zagranicznych Republiki nych Republiki Czeskiej proponuje następującą zmiaCzeskiej przekazuje wyrazy szacunku Ambasadzie nę: Rzeczypospolitej Polskiej w Pradze oraz ma zaszczyt, Wzałączniku nr 2 — Wykaz przejść przeznaczonych zgodnie zpostanowieniami art. 3 Umowy między Re- wyłącznie dla małego ruchu granicznego uzupełnia się publiką Czeską aRzecząpospolitą Polską omałym ru- pozycją 38 wnastępującym brzmieniu: 1 2 3 4 38 Linhartovy—Lenarcice piesi, rowerzyści, motocykle do 50 cm imaszyny rolnicze 6 —22 Ministerstwo Spraw Zagranicznych Republiki Cze- sadzie Rzeczypospolitej Polskiej wyrazy głębokiego skiej proponuje, aby w przypadku zgody z wyżej wy- szacunku.” mienionym powyższa nota wraz zodpowiedzią tworzy- Ministerstwo Spraw Zagranicznych Rzeczypospoliła Porozumienie między Rządem Republiki Czeskiej tej Polskiej ma zaszczyt poinformować, że Rząd RzeczyaRządem Rzeczypospolitej Polskiej ozmianie załączni- pospolitej Polskiej wyraża zgodę na powyższe i prosi ka nr 2 do Umowy między Republiką Czeską aRzeczą- opoinformowanie Ministerstwa Spraw Zagranicznych pospolitą Polską o małym ruchu granicznym, sporzą- Rzeczypospolitej Polskiej odacie otrzymania niniejszej dzonej wPradze dnia 17 stycznia 1995 r., które wejdzie odpowiedzi, wcelu prawidłowego określenia daty wejw życie trzydziestego dnia po otrzymaniu noty zawie- ścia wżycie Porozumienia ozmianie załącznika nr 2 do rającej odpowiedê Rządu Rzeczypospolitej Polskiej. Umowy między Rzecząpospolitą Polską a Republiką Ministerstwo Spraw Zagranicznych Republiki Cze- Czeską o małym ruchu granicznym, sporządzonej skiej wyjaśnia, że wymienione przejście znajduje się wPradze dnia 17 stycznia 1995 r.
+wgranicznym sektorze II (IV) między znakami granicz- Ministerstwo Spraw Zagranicznych Rzeczypospolinymi 99/8 i99/9. tej Polskiej korzysta zokazji, aby ponowić Ambasadzie Ministerstwo Spraw Zagranicznych Republiki Cze- Republiki Czeskiej wyrazy swojego wysokiego powaskiej korzysta zokazji, aby ponownie przekazać Amba- żania.
+Ambasada Republiki Czeskiej wWarszawie Nr 2625/2002 Ministerstwo Spraw Zagranicznych Rzeczypospolitej Polskiej Warszawa Ambasada Republiki Czeskiej w Warszawie prze- ła notę DPr I 214-9-2000 z dnia 8 stycznia 2001 r.
+syła wyrazy szacunku Ministerstwu Spraw Zagra- (nota jest odpowiedzią na notę nr 103501/2000-MPO nicznych Rzeczypospolitej Polskiej i ma zaszczyt z dnia 14 lutego 2000 r.). Tak więc w dniu 9 lutepotwierdzić, że w dniu 10 stycznia 2001 r. otrzyma- go 2001 r. weszło w życie Porozumienie między RząDziennik Ustaw Nr 3 — 195 — Poz. 29, 30 i 31 dem Republiki Czeskiej a Rządem Rzeczypospo- Ambasada Republiki Czeskiej w Warszawie korzylitej Polskiej o zmianie załącznika nr 2 do Umo- sta z okazji, aby ponownie zapewnić Ministerstwo wy między Republiką Czeską a Rzecząpospolitą Spraw Zagranicznych oswym wysokim poważaniu.
+Polską o małym ruchu granicznym z dnia 17 stycznia 1995 r. Warszawa, dnia 3 kwietnia 2002 r.
+Velvyslanectví České republiky ve Varšavě Č.j.: 2625/2002 Ministerstvo zahraničních věcí Polské republiky Varšava Velvyslanectví České republiky ve Varšavě a Polskou republikou o malém pohraničním styku ze projevuje úctu váženému Ministerstvu zahraničních dne 17. ledna 1995.
+věcí Polské republiky a má čest potvrdit, že dne
+10. ledna 2001 převzalo nótu DPr I 214-9-2000 ze dne Velvyslanectví České republiky ve Varšavě využívá
+8. ledna 2001 (nóta je odpovědí na nótu č.j. této příležitosti, aby znovu ujistilo vážené Ministerstvo 103501/2000-MPO ze dne 14. února 2000). Tedy dne zahraničních věcí Polské republiky svou hlubokou
+9. února 2001 vstoupilo v platnost Ujednání mezi úctou.
+vládou České republiky a vládou Polské republiky o změně Přílohy č. 2 Smlouvy mezi Českou republikou Varšava, 3. dubna 2002 30 OÂWIADCZENIE RZÑDOWE zdnia 23 sierpnia 2002 r.
+wsprawie związania Rzeczypospolitej Polskiej Porozumieniem z dnia 9 lutego 2001 r. między Rządem Rzeczypospolitej Polskiej aRządem Republiki Czeskiej ozmianie załącznika nr 2 do Umowy między Rzecząpospolitą Polską aRepubliką Czeską omałym ruchu granicznym, sporządzonej wPradze dnia 17 stycznia 1995 r.
+Podaje się niniejszym do wiadomości, że na pod- ką Czeską o małym ruchu granicznym, sporządzonej stawie art. 6 ust. 3 w związku z art. 13 ust. 1 ustawy wPradze dnia 17 stycznia 1995 r. (Dz. U. z 1996 r. Nr 46, z dnia 14 kwietnia 2000 r. o umowach międzynarodo- poz. 207, z 2002 r. Nr 185, poz. 1540 oraz z 2003 r. Nr 3, wych (Dz. U. Nr 39, poz. 443) Rada Ministrów Rzeczy- poz. 27), przez wymianę not.
+pospolitej Polskiej udzieliła w dniu 27 grudnia 2000 r.
+zgody na związanie Rzeczypospolitej Polskiej Porozu- Porozumienie weszło wżycie wdniu 9 lutego 2001 r.
+mieniem między Rządem Rzeczypospolitej Polskiej aRządem Republiki Czeskiej ozmianie załącznika nr 2 do Umowy między Rzecząpospolitą Polską a Republi- Minister Spraw Zagranicznych: w z. A. Byrt 31 UMOWA między Rządem Rzeczypospolitej Polskiej a Rządem Republiki Litewskiej o zasadach współpracy przy dokonywaniu kontroli osób, towarów i środków transportu przekraczających polsko-litewską granicę państwową w ruchu drogowym i kolejowym, sporządzona w Wilnie dnia 14 września 1997 r.
+W imieniu Rzeczypospolitej Polskiej PREZYDENT RZECZYPOSPOLITEJ POLSKIEJ podaje do powszechnej wiadomości: W dniu 14 września 1997 r. została sporządzona w Wilnie Umowa między Rządem Rzeczypospolitej Polskiej a Rządem Republiki Litewskiej o zasadach współpracy przy dokonywaniu kontroli osób, towarów i środków transportu przekraczających polsko-litewską granicę państwową w ruchu drogowym i kolejowym, w następującym brzmieniu:
+

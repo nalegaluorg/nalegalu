@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-12-18 |
 | Data wydania | 2026-01-12 |
-| Ostatnia zmiana | 2026-01-19 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000026) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/26/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2025 r. poz. 350, z późn. zm. ) wprowadza się następujące zmiany:

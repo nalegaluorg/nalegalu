@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 29 czerwca 1963 r. o zagospodarowaniu wspólnot gruntowych.*
 
 Łącznie: **23** orzeczeń
-(pominięto 30 orzeczeń sądów rejonowych)
+(pominięto 31 orzeczeń sądów rejonowych)
 
 ## art. 1 (4)
 

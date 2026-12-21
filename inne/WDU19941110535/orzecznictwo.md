@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 19 sierpnia 1994 r. o ochronie zdrowia psychicznego.*
 
-Łącznie: **180** orzeczeń
-(pominięto 120 orzeczeń sądów rejonowych)
+Łącznie: **183** orzeczeń
+(pominięto 123 orzeczeń sądów rejonowych)
 
 ## art. 1 (2)
 
@@ -204,7 +204,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 sierpnia 1994 r. o ochronie zdrowia p
 - 2018-11-07 | SO | [I ACa 116/18](https://www.saos.org.pl/judgments/433066) | Postanowienie
 - 2015-10-23 | SO | [I Ns 299/13](https://www.saos.org.pl/judgments/190752) | Postanowienie
 
-## art. 29 (25)
+## art. 29 (26)
 
 - 2007-07-10 | TK | [SK 50/06](https://www.saos.org.pl/judgments/108174) | Wyrok ★
 - 2010-07-22 | SN | [I CSK 234/10](https://www.saos.org.pl/judgments/92675) | Postanowienie
@@ -223,6 +223,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 sierpnia 1994 r. o ochronie zdrowia p
 - 2013-12-30 | SO | [I ACa 596/13](https://www.saos.org.pl/judgments/31532) | Wyrok
 - 2013-01-31 | SO | [I ACa 766/12](https://www.saos.org.pl/judgments/10175) | Wyrok
 - 2017-01-09 | SO | [VII U 985/16](https://www.saos.org.pl/judgments/266894) | Wyrok
+- 2026-09-07 | SO | [II 1Ca 48/26](https://www.saos.org.pl/judgments/554591) | Postanowienie
 - 2020-07-01 | SO | [V Kz 428/20](https://www.saos.org.pl/judgments/414838) | Postanowienie
 - 2018-05-07 | SO | [III RNs 30/18](https://www.saos.org.pl/judgments/339970) | Postanowienie
 - 2018-03-28 | SO | [III RNs 13/18](https://www.saos.org.pl/judgments/335873) | Postanowienie
@@ -267,7 +268,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 sierpnia 1994 r. o ochronie zdrowia p
 
 - 2016-06-21 | SO | [V ACa 892/15](https://www.saos.org.pl/judgments/234893) | Wyrok
 
-## art. 38 (10)
+## art. 38 (12)
 
 - 2011-04-14 | SN | [IV CSK 483/10](https://www.saos.org.pl/judgments/94751) | Postanowienie
 - 2005-06-14 | SN | [V CK 746/04](https://www.saos.org.pl/judgments/163342) | Postanowienie
@@ -275,26 +276,31 @@ Orzeczenia powołujące: *Ustawa z dnia 19 sierpnia 1994 r. o ochronie zdrowia p
 - 2012-10-26 | SO | [I ACa 978/12](https://www.saos.org.pl/judgments/6377) | Wyrok
 - 2025-10-02 | SO | [I ACa 2751/24](https://www.saos.org.pl/judgments/543683) | Postanowienie
 - 2021-03-15 | SO | [II AKzw 202/21](https://www.saos.org.pl/judgments/470771) | Uzasadnienie
+- 2026-09-07 | SO | [II 1Ca 48/26](https://www.saos.org.pl/judgments/554591) | Postanowienie
+- 2024-02-27 | SO | [III RNs 70/23](https://www.saos.org.pl/judgments/552444) | Postanowienie
 - 2016-12-09 | SO | [VI Ca 843/16](https://www.saos.org.pl/judgments/261546) | Postanowienie
 - 2015-09-23 | SO | [III RNs 41/15](https://www.saos.org.pl/judgments/185917) | Postanowienie
 - 2013-04-29 | SO | [III RNs 369/12](https://www.saos.org.pl/judgments/12045) | Postanowienie
 - 2013-04-24 | SO | [III RNs 430/12](https://www.saos.org.pl/judgments/11897) | Postanowienie
 
-## art. 39 (8)
+## art. 39 (10)
 
 - 2011-04-14 | SN | [IV CSK 483/10](https://www.saos.org.pl/judgments/94751) | Postanowienie
 - 2005-06-14 | SN | [V CK 746/04](https://www.saos.org.pl/judgments/163342) | Postanowienie
 - 2014-08-13 | SO | [I ACa 244/14](https://www.saos.org.pl/judgments/60473) | Wyrok
 - 2016-04-05 | SO | [II AKzw 372/16](https://www.saos.org.pl/judgments/222460) | Postanowienie
+- 2026-09-07 | SO | [II 1Ca 48/26](https://www.saos.org.pl/judgments/554591) | Postanowienie
+- 2024-02-27 | SO | [III RNs 70/23](https://www.saos.org.pl/judgments/552444) | Postanowienie
 - 2016-12-09 | SO | [VI Ca 843/16](https://www.saos.org.pl/judgments/261546) | Postanowienie
 - 2013-04-29 | SO | [III RNs 369/12](https://www.saos.org.pl/judgments/12045) | Postanowienie
 - 2013-04-24 | SO | [III RNs 430/12](https://www.saos.org.pl/judgments/11897) | Postanowienie
 - 2014-05-13 | SO | [II C 1069/13](https://www.saos.org.pl/judgments/289933) | Uzasadnienie
 
-## art. 41 (2)
+## art. 41 (3)
 
 - 2011-04-14 | SN | [IV CSK 483/10](https://www.saos.org.pl/judgments/94751) | Postanowienie
 - 2011-02-09 | SN | [V CSK 248/10](https://www.saos.org.pl/judgments/94194) | Postanowienie
+- 2024-02-27 | SO | [III RNs 70/23](https://www.saos.org.pl/judgments/552444) | Postanowienie
 
 ## art. 42 (2)
 
@@ -382,7 +388,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 sierpnia 1994 r. o ochronie zdrowia p
 
 - 2006-11-16 | SN | [II CSK 177/06](https://www.saos.org.pl/judgments/164657) | Postanowienie
 
-## (ogólnie) (45)
+## (ogólnie) (46)
 
 - 2025-02-19 | SO | [III AUa 1105/21](https://www.saos.org.pl/judgments/523435) | Wyrok
 - 2023-03-08 | SO | [III AUa 1323/20](https://www.saos.org.pl/judgments/488666) | Wyrok
@@ -428,5 +434,6 @@ Orzeczenia powołujące: *Ustawa z dnia 19 sierpnia 1994 r. o ochronie zdrowia p
 - 2014-02-19 | SO | [II Ca 2194/13](https://www.saos.org.pl/judgments/47092) | Wyrok
 - 2017-10-27 | SO | [IV RNs 276/17](https://www.saos.org.pl/judgments/313359) | Postanowienie
 - 2017-08-03 | SO | [VII Kz 312/17](https://www.saos.org.pl/judgments/308888) | Postanowienie
+- 2026-04-09 | SO | [VIII U 3923/25](https://www.saos.org.pl/judgments/548904) | Uzasadnienie
 - 2016-09-06 | SO | [VIII U 926/15](https://www.saos.org.pl/judgments/242121) | Zarządzenie
 

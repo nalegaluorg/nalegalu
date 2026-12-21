@@ -2,13 +2,14 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim*
 
-Łącznie: **1166** orzeczeń
-(pominięto 3499 orzeczeń sądów rejonowych)
+Łącznie: **1218** orzeczeń
+(pominięto 3736 orzeczeń sądów rejonowych)
 
-## art. 1 (10)
+## art. 1 (11)
 
 - 2022-10-12 | SO | [I ACa 193/21](https://www.saos.org.pl/judgments/479770) | Wyrok
 - 2016-04-04 | SO | [I C 520/15](https://www.saos.org.pl/judgments/220133) | Wyrok
+- 2026-07-06 | SO | [III Ca 1725/25](https://www.saos.org.pl/judgments/553320) | Uzasadnienie
 - 2024-02-02 | SO | [III Ca 124/22](https://www.saos.org.pl/judgments/530110) | Uzasadnienie
 - 2023-12-01 | SO | [III Ca 227/23](https://www.saos.org.pl/judgments/521897) | Uzasadnienie
 - 2023-08-22 | SO | [III Ca 2628/21](https://www.saos.org.pl/judgments/506427) | Uzasadnienie
@@ -26,9 +27,11 @@ Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim*
 - 2019-12-06 | SO | [III Ca 547/19](https://www.saos.org.pl/judgments/418030) | Uzasadnienie
 - 2017-03-06 | SO | [III Ca 1965/16](https://www.saos.org.pl/judgments/281766) | Uzasadnienie
 
-## art. 3 (263)
+## art. 3 (268)
 
+- 2026-01-19 | SO | [I ACa 2348/24](https://www.saos.org.pl/judgments/556809) | Wyrok
 - 2024-11-12 | SO | [I AGa 80/24](https://www.saos.org.pl/judgments/531519) | Wyrok
+- 2024-07-05 | SO | [I ACa 730/23](https://www.saos.org.pl/judgments/554435) | Wyrok
 - 2023-10-30 | SO | [I AGa 148/23](https://www.saos.org.pl/judgments/546556) | Wyrok
 - 2023-09-26 | SO | [I ACa 757/22](https://www.saos.org.pl/judgments/494546) | Wyrok
 - 2022-12-27 | SO | [I ACa 890/22](https://www.saos.org.pl/judgments/494693) | Wyrok
@@ -54,9 +57,12 @@ Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim*
 - 2015-07-22 | SO | [I ACa 305/15](https://www.saos.org.pl/judgments/173779) | Wyrok
 - 2025-01-17 | SO | [I ACa 1059/23](https://www.saos.org.pl/judgments/535603) | Uzasadnienie
 - 2016-12-12 | SO | [VI ACa 1213/15](https://www.saos.org.pl/judgments/272923) | Uzasadnienie
+- 2026-05-20 | SO | [II Ca 2604/25](https://www.saos.org.pl/judgments/551628) | Wyrok
+- 2026-03-10 | SO | [I C 433/22](https://www.saos.org.pl/judgments/548008) | Wyrok
 - 2026-03-06 | SO | [I C 685/25](https://www.saos.org.pl/judgments/547275) | Wyrok
 - 2026-03-04 | SO | [I Ca 3/26](https://www.saos.org.pl/judgments/547291) | Wyrok
 - 2025-12-10 | SO | [I C 232/25](https://www.saos.org.pl/judgments/540145) | Wyrok
+- 2025-11-28 | SO | [XV Ca 2020/25](https://www.saos.org.pl/judgments/557278) | Wyrok
 - 2025-11-19 | SO | [I C 298/25](https://www.saos.org.pl/judgments/538692) | Wyrok
 - 2025-10-27 | SO | [I Ca 214/25](https://www.saos.org.pl/judgments/547289) | Wyrok
 - 2025-10-10 | SO | [I C 168/25](https://www.saos.org.pl/judgments/537851) | Wyrok
@@ -307,13 +313,15 @@ Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim*
 - 2020-06-16 | SO | [III Ca 592/20](https://www.saos.org.pl/judgments/428271) | Uzasadnienie
 - 2017-03-27 | SO | [III Ca 438/17](https://www.saos.org.pl/judgments/285593) | Uzasadnienie
 
-## art. 5 (189)
+## art. 5 (200)
 
+- 2026-01-19 | SO | [I ACa 2348/24](https://www.saos.org.pl/judgments/556809) | Wyrok
 - 2025-03-26 | SO | [II AKa 508/24](https://www.saos.org.pl/judgments/545277) | Wyrok
 - 2025-02-10 | SO | [I ACa 1011/22](https://www.saos.org.pl/judgments/536082) | Wyrok
 - 2024-11-20 | SO | [I ACa 2678/23](https://www.saos.org.pl/judgments/535778) | Wyrok
 - 2024-10-15 | SO | [I ACa 637/23](https://www.saos.org.pl/judgments/531263) | Wyrok
 - 2024-08-28 | SO | [I ACa 1124/22](https://www.saos.org.pl/judgments/493364) | Wyrok
+- 2022-11-07 | SO | [I ACa 491/22](https://www.saos.org.pl/judgments/547871) | Wyrok
 - 2022-08-08 | SO | [I ACa 1753/21](https://www.saos.org.pl/judgments/493777) | Wyrok
 - 2022-06-30 | SO | [V ACa 40/21](https://www.saos.org.pl/judgments/489749) | Wyrok
 - 2022-06-07 | SO | [I ACa 350/21](https://www.saos.org.pl/judgments/469525) | Wyrok
@@ -330,6 +338,7 @@ Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim*
 - 2015-11-18 | SO | [VI ACa 1633/14](https://www.saos.org.pl/judgments/217855) | Wyrok
 - 2013-02-15 | SO | [VI ACa 1113/12](https://www.saos.org.pl/judgments/15765) | Wyrok
 - 2016-12-12 | SO | [VI ACa 1213/15](https://www.saos.org.pl/judgments/272923) | Uzasadnienie
+- 2026-11-30 | SO | [II Ca 395/26](https://www.saos.org.pl/judgments/556940) | Wyrok
 - 2026-03-06 | SO | [I C 685/25](https://www.saos.org.pl/judgments/547275) | Wyrok
 - 2025-11-28 | SO | [I C 393/24](https://www.saos.org.pl/judgments/547268) | Wyrok
 - 2025-04-17 | SO | [I C 2/25](https://www.saos.org.pl/judgments/545156) | Wyrok
@@ -405,6 +414,14 @@ Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim*
 - 2017-04-13 | SO | [II Ca 286/17](https://www.saos.org.pl/judgments/305291) | Wyrok
 - 2016-10-27 | SO | [I C 470/15](https://www.saos.org.pl/judgments/255788) | Wyrok
 - 2016-02-08 | SO | [XVIII C 1659/15](https://www.saos.org.pl/judgments/250527) | Wyrok
+- 2026-09-14 | SO | [III Ca 2326/25](https://www.saos.org.pl/judgments/552320) | Uzasadnienie
+- 2026-08-31 | SO | [III Ca 833/26](https://www.saos.org.pl/judgments/552120) | Uzasadnienie
+- 2026-08-11 | SO | [III Ca 2489/25](https://www.saos.org.pl/judgments/551996) | Uzasadnienie
+- 2026-07-28 | SO | [III Ca 1514/26](https://www.saos.org.pl/judgments/553307) | Uzasadnienie
+- 2026-07-06 | SO | [III Ca 1725/25](https://www.saos.org.pl/judgments/553320) | Uzasadnienie
+- 2026-06-25 | SO | [III Ca 409/24](https://www.saos.org.pl/judgments/553736) | Uzasadnienie
+- 2026-06-11 | SO | [III Ca 1522/25](https://www.saos.org.pl/judgments/553566) | Uzasadnienie
+- 2026-06-09 | SO | [III Ca 3117/25](https://www.saos.org.pl/judgments/550286) | Uzasadnienie
 - 2025-12-22 | SO | [II C 1155/25](https://www.saos.org.pl/judgments/540079) | Uzasadnienie
 - 2025-11-28 | SO | [I C 65/25](https://www.saos.org.pl/judgments/538081) | Uzasadnienie
 - 2025-11-17 | SO | [IV Ca 906/24](https://www.saos.org.pl/judgments/537569) | Uzasadnienie
@@ -517,12 +534,13 @@ Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim*
 - 2015-08-25 | SO | [III Ca 983/15](https://www.saos.org.pl/judgments/191425) | Uzasadnienie
 - 2015-06-03 | SO | [III Ca 634/15](https://www.saos.org.pl/judgments/175408) | Uzasadnienie
 
-## art. 7 (5)
+## art. 7 (6)
 
 - 2019-06-03 | SO | [VII AGa 1575/18](https://www.saos.org.pl/judgments/389816) | Wyrok
 - 2017-04-20 | SO | [VI ACa 67/16](https://www.saos.org.pl/judgments/293706) | Wyrok
 - 2016-11-22 | SO | [VI ACa 864/15](https://www.saos.org.pl/judgments/265959) | Wyrok
 - 2016-04-28 | SO | [VI ACa 452/15](https://www.saos.org.pl/judgments/237020) | Wyrok
+- 2025-11-18 | SO | [XV Ca 1917/25](https://www.saos.org.pl/judgments/556885) | Wyrok
 - 2017-08-18 | SO | [III Ca 851/17](https://www.saos.org.pl/judgments/302842) | Uzasadnienie
 
 ## art. 8 (2)
@@ -541,6 +559,11 @@ Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim*
 - 2014-11-20 | SO | [I ACa 641/14](https://www.saos.org.pl/judgments/127426) | Wyrok
 - 2014-11-20 | SO | [II C 780/12](https://www.saos.org.pl/judgments/269681) | Uzasadnienie
 - 2014-10-23 | SO | [III Ca 665/14](https://www.saos.org.pl/judgments/74323) | Uzasadnienie
+
+## art. 10 (2)
+
+- 2026-11-30 | SO | [II Ca 395/26](https://www.saos.org.pl/judgments/556940) | Wyrok
+- 2026-07-06 | SO | [III Ca 1637/25](https://www.saos.org.pl/judgments/553572) | Uzasadnienie
 
 ## art. 13 (23)
 
@@ -608,8 +631,9 @@ Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim*
 - 2018-01-15 | SO | [XII C 1634/16](https://www.saos.org.pl/judgments/321987) | Wyrok
 - 2017-12-12 | SO | [I C 316/15](https://www.saos.org.pl/judgments/321846) | Wyrok
 
-## art. 23 (1)
+## art. 23 (2)
 
+- 2026-11-30 | SO | [II Ca 395/26](https://www.saos.org.pl/judgments/556940) | Wyrok
 - 2019-01-25 | SO | [IV Ca 225/17](https://www.saos.org.pl/judgments/375472) | Wyrok
 
 ## art. 24 (8)
@@ -632,18 +656,22 @@ Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim*
 
 - 2016-12-12 | SO | [VI ACa 1213/15](https://www.saos.org.pl/judgments/272923) | Uzasadnienie
 
-## art. 29 (80)
+## art. 29 (86)
 
+- 2026-01-19 | SO | [I ACa 2348/24](https://www.saos.org.pl/judgments/556809) | Wyrok
 - 2025-01-28 | SO | [I ACa 305/22](https://www.saos.org.pl/judgments/536149) | Wyrok
+- 2024-07-05 | SO | [I ACa 730/23](https://www.saos.org.pl/judgments/554435) | Wyrok
 - 2022-08-12 | SO | [VI ACa 821/21](https://www.saos.org.pl/judgments/492989) | Wyrok
 - 2021-03-29 | SO | [V ACa 652/20](https://www.saos.org.pl/judgments/453618) | Wyrok
 - 2021-02-04 | SO | [I ACa 1260/19](https://www.saos.org.pl/judgments/442385) | Wyrok
 - 2020-12-14 | SO | [VII AGa 91/19](https://www.saos.org.pl/judgments/434903) | Wyrok
 - 2020-12-11 | SO | [I ACa 813/19](https://www.saos.org.pl/judgments/437223) | Wyrok
 - 2020-01-17 | SO | [I ACa 205/19](https://www.saos.org.pl/judgments/408150) | Wyrok
+- 2026-06-24 | SO | [II Ca 1123/25](https://www.saos.org.pl/judgments/554320) | Wyrok
 - 2026-02-24 | SO | [I C 370/25](https://www.saos.org.pl/judgments/545259) | Wyrok
 - 2025-12-10 | SO | [I C 232/25](https://www.saos.org.pl/judgments/540145) | Wyrok
 - 2025-11-28 | SO | [I C 393/24](https://www.saos.org.pl/judgments/547268) | Wyrok
+- 2025-11-18 | SO | [XV Ca 1917/25](https://www.saos.org.pl/judgments/556885) | Wyrok
 - 2025-09-03 | SO | [I C 62/25](https://www.saos.org.pl/judgments/535683) | Wyrok
 - 2025-06-13 | SO | [I C 101/25](https://www.saos.org.pl/judgments/528846) | Wyrok
 - 2025-04-17 | SO | [I C 2/25](https://www.saos.org.pl/judgments/545156) | Wyrok
@@ -665,6 +693,8 @@ Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim*
 - 2017-04-13 | SO | [II Ca 286/17](https://www.saos.org.pl/judgments/305291) | Wyrok
 - 2016-11-30 | SO | [II Ca 1130/16](https://www.saos.org.pl/judgments/269938) | Wyrok
 - 2016-11-04 | SO | [I C 693/16](https://www.saos.org.pl/judgments/256042) | Wyrok
+- 2026-07-06 | SO | [III Ca 1637/25](https://www.saos.org.pl/judgments/553572) | Uzasadnienie
+- 2026-06-11 | SO | [III Ca 1522/25](https://www.saos.org.pl/judgments/553566) | Uzasadnienie
 - 2025-10-30 | SO | [VII C 753/24](https://www.saos.org.pl/judgments/545901) | Zarządzenie
 - 2025-04-09 | SO | [II C 1663/24](https://www.saos.org.pl/judgments/526189) | Uzasadnienie
 - 2025-03-25 | SO | [II C 1873/24](https://www.saos.org.pl/judgments/531524) | Uzasadnienie
@@ -715,7 +745,7 @@ Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim*
 - 2015-08-25 | SO | [III Ca 983/15](https://www.saos.org.pl/judgments/191425) | Uzasadnienie
 - 2015-06-25 | SO | [III Ca 730/15](https://www.saos.org.pl/judgments/185420) | Uzasadnienie
 
-## art. 30 (89)
+## art. 30 (99)
 
 - 2024-11-20 | SO | [I ACa 2678/23](https://www.saos.org.pl/judgments/535778) | Wyrok
 - 2023-04-27 | SO | [I ACa 368/22](https://www.saos.org.pl/judgments/488653) | Wyrok
@@ -739,11 +769,17 @@ Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim*
 - 2013-03-15 | SO | [VI ACa 1337/12](https://www.saos.org.pl/judgments/10005) | Wyrok
 - 2013-02-15 | SO | [VI ACa 1113/12](https://www.saos.org.pl/judgments/15765) | Wyrok
 - 2016-12-12 | SO | [VI ACa 1213/15](https://www.saos.org.pl/judgments/272923) | Uzasadnienie
+- 2026-11-30 | SO | [II Ca 395/26](https://www.saos.org.pl/judgments/556940) | Wyrok
+- 2026-06-24 | SO | [II Ca 1123/25](https://www.saos.org.pl/judgments/554320) | Wyrok
+- 2026-05-20 | SO | [II Ca 2604/25](https://www.saos.org.pl/judgments/551628) | Wyrok
 - 2026-02-24 | SO | [I C 370/25](https://www.saos.org.pl/judgments/545259) | Wyrok
 - 2025-12-10 | SO | [I C 232/25](https://www.saos.org.pl/judgments/540145) | Wyrok
+- 2025-11-28 | SO | [XV Ca 2020/25](https://www.saos.org.pl/judgments/557278) | Wyrok
 - 2025-11-28 | SO | [I C 393/24](https://www.saos.org.pl/judgments/547268) | Wyrok
+- 2025-11-18 | SO | [XV Ca 1917/25](https://www.saos.org.pl/judgments/556885) | Wyrok
 - 2025-10-08 | SO | [I Ca 218/25](https://www.saos.org.pl/judgments/547495) | Wyrok
 - 2025-09-03 | SO | [I C 62/25](https://www.saos.org.pl/judgments/535683) | Wyrok
+- 2025-06-27 | SO | [XV Ca 2046/24](https://www.saos.org.pl/judgments/557279) | Wyrok
 - 2025-06-13 | SO | [I C 101/25](https://www.saos.org.pl/judgments/528846) | Wyrok
 - 2025-04-17 | SO | [I Ca 68/25](https://www.saos.org.pl/judgments/547300) | Wyrok
 - 2025-02-10 | SO | [II Ca 115/24](https://www.saos.org.pl/judgments/521429) | Wyrok
@@ -764,6 +800,10 @@ Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim*
 - 2017-04-13 | SO | [II Ca 286/17](https://www.saos.org.pl/judgments/305291) | Wyrok
 - 2016-07-19 | SO | [I C 609/15](https://www.saos.org.pl/judgments/256113) | Wyrok
 - 2024-01-12 | SO | [I C 1248/23](https://www.saos.org.pl/judgments/495640) | Postanowienie
+- 2026-09-14 | SO | [III Ca 2363/25](https://www.saos.org.pl/judgments/555347) | Uzasadnienie
+- 2026-08-31 | SO | [III Ca 833/26](https://www.saos.org.pl/judgments/552120) | Uzasadnienie
+- 2026-07-28 | SO | [III Ca 1514/26](https://www.saos.org.pl/judgments/553307) | Uzasadnienie
+- 2026-07-02 | SO | [III Ca 1973/25](https://www.saos.org.pl/judgments/553587) | Uzasadnienie
 - 2025-04-09 | SO | [II C 1663/24](https://www.saos.org.pl/judgments/526189) | Uzasadnienie
 - 2025-03-25 | SO | [II C 1873/24](https://www.saos.org.pl/judgments/531524) | Uzasadnienie
 - 2025-02-18 | SO | [I C 721/24](https://www.saos.org.pl/judgments/529876) | Zarządzenie
@@ -807,12 +847,14 @@ Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim*
 - 2016-02-05 | SO | [III Ca 29/16](https://www.saos.org.pl/judgments/219828) | Uzasadnienie
 - 2015-12-23 | SO | [III Ca 1714/15](https://www.saos.org.pl/judgments/194703) | Uzasadnienie
 
-## art. 31 (11)
+## art. 31 (13)
 
 - 2018-12-04 | SO | [VII AGa 1387/18](https://www.saos.org.pl/judgments/383743) | Wyrok
+- 2026-06-24 | SO | [II Ca 1123/25](https://www.saos.org.pl/judgments/554320) | Wyrok
 - 2026-02-24 | SO | [I C 370/25](https://www.saos.org.pl/judgments/545259) | Wyrok
 - 2025-12-10 | SO | [I C 232/25](https://www.saos.org.pl/judgments/540145) | Wyrok
 - 2025-11-28 | SO | [I C 393/24](https://www.saos.org.pl/judgments/547268) | Wyrok
+- 2025-11-18 | SO | [XV Ca 1917/25](https://www.saos.org.pl/judgments/556885) | Wyrok
 - 2025-09-03 | SO | [I C 62/25](https://www.saos.org.pl/judgments/535683) | Wyrok
 - 2025-06-13 | SO | [I C 101/25](https://www.saos.org.pl/judgments/528846) | Wyrok
 - 2024-03-15 | SO | [I C 2991/23](https://www.saos.org.pl/judgments/497424) | Wyrok
@@ -821,12 +863,14 @@ Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim*
 - 2025-02-18 | SO | [I C 721/24](https://www.saos.org.pl/judgments/529876) | Zarządzenie
 - 2020-09-21 | SO | [III Ca 2729/19](https://www.saos.org.pl/judgments/435405) | Uzasadnienie
 
-## art. 32 (11)
+## art. 32 (13)
 
 - 2018-12-04 | SO | [VII AGa 1387/18](https://www.saos.org.pl/judgments/383743) | Wyrok
+- 2026-06-24 | SO | [II Ca 1123/25](https://www.saos.org.pl/judgments/554320) | Wyrok
 - 2026-02-24 | SO | [I C 370/25](https://www.saos.org.pl/judgments/545259) | Wyrok
 - 2025-12-10 | SO | [I C 232/25](https://www.saos.org.pl/judgments/540145) | Wyrok
 - 2025-11-28 | SO | [I C 393/24](https://www.saos.org.pl/judgments/547268) | Wyrok
+- 2025-11-18 | SO | [XV Ca 1917/25](https://www.saos.org.pl/judgments/556885) | Wyrok
 - 2025-09-03 | SO | [I C 62/25](https://www.saos.org.pl/judgments/535683) | Wyrok
 - 2025-06-13 | SO | [I C 101/25](https://www.saos.org.pl/judgments/528846) | Wyrok
 - 2024-03-15 | SO | [I C 2991/23](https://www.saos.org.pl/judgments/497424) | Wyrok
@@ -835,12 +879,14 @@ Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim*
 - 2025-02-18 | SO | [I C 721/24](https://www.saos.org.pl/judgments/529876) | Zarządzenie
 - 2020-09-21 | SO | [III Ca 2729/19](https://www.saos.org.pl/judgments/435405) | Uzasadnienie
 
-## art. 33 (16)
+## art. 33 (18)
 
 - 2018-12-04 | SO | [VII AGa 1387/18](https://www.saos.org.pl/judgments/383743) | Wyrok
+- 2026-06-24 | SO | [II Ca 1123/25](https://www.saos.org.pl/judgments/554320) | Wyrok
 - 2026-02-24 | SO | [I C 370/25](https://www.saos.org.pl/judgments/545259) | Wyrok
 - 2025-12-10 | SO | [I C 232/25](https://www.saos.org.pl/judgments/540145) | Wyrok
 - 2025-11-28 | SO | [I C 393/24](https://www.saos.org.pl/judgments/547268) | Wyrok
+- 2025-11-18 | SO | [XV Ca 1917/25](https://www.saos.org.pl/judgments/556885) | Wyrok
 - 2025-09-03 | SO | [I C 62/25](https://www.saos.org.pl/judgments/535683) | Wyrok
 - 2025-06-13 | SO | [I C 101/25](https://www.saos.org.pl/judgments/528846) | Wyrok
 - 2024-03-15 | SO | [I C 2991/23](https://www.saos.org.pl/judgments/497424) | Wyrok
@@ -854,8 +900,9 @@ Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim*
 - 2018-11-21 | SO | [III Ca 632/18](https://www.saos.org.pl/judgments/366165) | Uzasadnienie
 - 2018-03-15 | SO | [III Ca 135/18](https://www.saos.org.pl/judgments/348519) | Uzasadnienie
 
-## art. 35 (17)
+## art. 35 (18)
 
+- 2024-12-13 | SO | [I ACa 569/24](https://www.saos.org.pl/judgments/550240) | Wyrok
 - 2024-09-30 | SO | [I ACa 316/24](https://www.saos.org.pl/judgments/531358) | Wyrok
 - 2024-05-29 | SO | [I ACa 3537/23](https://www.saos.org.pl/judgments/528769) | Wyrok
 - 2024-04-15 | SO | [I ACa 3334/23](https://www.saos.org.pl/judgments/521104) | Wyrok
@@ -874,7 +921,7 @@ Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim*
 - 2017-12-12 | SO | [I C 316/15](https://www.saos.org.pl/judgments/321846) | Wyrok
 - 2016-08-19 | SO | [II Ca 981/16](https://www.saos.org.pl/judgments/419918) | Wyrok
 
-## art. 36 (292)
+## art. 36 (304)
 
 - 2025-02-10 | SO | [I ACa 1011/22](https://www.saos.org.pl/judgments/536082) | Wyrok
 - 2024-11-20 | SO | [I ACa 2678/23](https://www.saos.org.pl/judgments/535778) | Wyrok
@@ -899,6 +946,8 @@ Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim*
 - 2020-05-20 | SO | [I ACa 3/20](https://www.saos.org.pl/judgments/428588) | Wyrok
 - 2020-01-24 | SO | [I ACa 327/19](https://www.saos.org.pl/judgments/462301) | Wyrok
 - 2025-01-17 | SO | [I ACa 1059/23](https://www.saos.org.pl/judgments/535603) | Uzasadnienie
+- 2026-06-24 | SO | [II Ca 1123/25](https://www.saos.org.pl/judgments/554320) | Wyrok
+- 2026-05-20 | SO | [II Ca 2604/25](https://www.saos.org.pl/judgments/551628) | Wyrok
 - 2026-02-24 | SO | [I C 370/25](https://www.saos.org.pl/judgments/545259) | Wyrok
 - 2025-12-10 | SO | [I C 232/25](https://www.saos.org.pl/judgments/540145) | Wyrok
 - 2025-11-28 | SO | [I C 393/24](https://www.saos.org.pl/judgments/547268) | Wyrok
@@ -1045,6 +1094,16 @@ Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim*
 - 2018-05-30 | SO | [VIII C 1606/17](https://www.saos.org.pl/judgments/343960) | Wyrok
 - 2018-01-24 | SO | [VIII C 1100/17](https://www.saos.org.pl/judgments/327352) | Wyrok
 - 2016-12-08 | SO | [IV Ca 2070/16](https://www.saos.org.pl/judgments/265583) | Wyrok
+- 2026-09-30 | SO | [III Ca 902/26](https://www.saos.org.pl/judgments/553419) | Uzasadnienie
+- 2026-09-30 | SO | [III Ca 323/26](https://www.saos.org.pl/judgments/553380) | Uzasadnienie
+- 2026-09-14 | SO | [III Ca 2326/25](https://www.saos.org.pl/judgments/552320) | Uzasadnienie
+- 2026-09-03 | SO | [III Ca 2038/25](https://www.saos.org.pl/judgments/552232) | Uzasadnienie
+- 2026-08-31 | SO | [III Ca 833/26](https://www.saos.org.pl/judgments/552120) | Uzasadnienie
+- 2026-08-11 | SO | [III Ca 2489/25](https://www.saos.org.pl/judgments/551996) | Uzasadnienie
+- 2026-07-31 | SO | [III Ca 1331/25](https://www.saos.org.pl/judgments/553288) | Uzasadnienie
+- 2026-07-06 | SO | [III Ca 1725/25](https://www.saos.org.pl/judgments/553320) | Uzasadnienie
+- 2026-07-02 | SO | [III Ca 1973/25](https://www.saos.org.pl/judgments/553587) | Uzasadnienie
+- 2026-06-09 | SO | [III Ca 3117/25](https://www.saos.org.pl/judgments/550286) | Uzasadnienie
 - 2025-09-08 | SO | [I C 55/25](https://www.saos.org.pl/judgments/538042) | Uzasadnienie
 - 2025-05-27 | SO | [II C 1939/23](https://www.saos.org.pl/judgments/531527) | Uzasadnienie
 - 2025-04-09 | SO | [II C 1663/24](https://www.saos.org.pl/judgments/526189) | Uzasadnienie
@@ -1169,8 +1228,9 @@ Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim*
 - 2018-05-23 | SO | [III Ca 243/18](https://www.saos.org.pl/judgments/351143) | Uzasadnienie
 - 2018-04-09 | SO | [III Ca 367/18](https://www.saos.org.pl/judgments/350296) | Uzasadnienie
 
-## art. 37 (1)
+## art. 37 (2)
 
+- 2025-11-18 | SO | [XV Ca 1917/25](https://www.saos.org.pl/judgments/556885) | Wyrok
 - 2017-08-18 | SO | [III Ca 851/17](https://www.saos.org.pl/judgments/302842) | Uzasadnienie
 
 ## art. 41 (8)
@@ -1197,9 +1257,10 @@ Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim*
 - 2022-01-26 | SO | [I ACa 578/21](https://www.saos.org.pl/judgments/473579) | Wyrok
 - 2020-03-06 | SO | [I ACa 805/19](https://www.saos.org.pl/judgments/415126) | Wyrok
 
-## art. 45 (61)
+## art. 45 (82)
 
 - 2025-02-12 | SO | [I ACa 1314/23](https://www.saos.org.pl/judgments/525286) | Wyrok
+- 2024-12-30 | SO | [I ACa 1209/24](https://www.saos.org.pl/judgments/552141) | Wyrok
 - 2024-05-09 | SO | [I ACa 3927/23](https://www.saos.org.pl/judgments/494139) | Wyrok
 - 2023-06-20 | SO | [I ACa 1151/22](https://www.saos.org.pl/judgments/493406) | Wyrok
 - 2023-02-20 | SO | [V ACa 56/23](https://www.saos.org.pl/judgments/509823) | Wyrok
@@ -1216,16 +1277,24 @@ Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim*
 - 2019-07-19 | SO | [I ACa 837/18](https://www.saos.org.pl/judgments/413390) | Wyrok
 - 2019-07-01 | SO | [V ACa 118/18](https://www.saos.org.pl/judgments/389243) | Wyrok
 - 2025-05-15 | SO | [I ACa 238/24](https://www.saos.org.pl/judgments/535772) | Uzasadnienie
+- 2026-11-30 | SO | [II Ca 395/26](https://www.saos.org.pl/judgments/556940) | Wyrok
+- 2026-09-30 | SO | [II Ca 2352/25](https://www.saos.org.pl/judgments/555493) | Wyrok
+- 2026-05-28 | SO | [V Ca 927/25](https://www.saos.org.pl/judgments/550468) | Wyrok
+- 2026-05-20 | SO | [II Ca 2604/25](https://www.saos.org.pl/judgments/551628) | Wyrok
 - 2026-03-26 | SO | [I Ca 8/26](https://www.saos.org.pl/judgments/547301) | Wyrok
 - 2026-03-06 | SO | [I C 685/25](https://www.saos.org.pl/judgments/547275) | Wyrok
 - 2026-03-04 | SO | [I Ca 3/26](https://www.saos.org.pl/judgments/547291) | Wyrok
 - 2026-02-24 | SO | [I C 370/25](https://www.saos.org.pl/judgments/545259) | Wyrok
+- 2026-02-19 | SO | [XV Ca 349/25](https://www.saos.org.pl/judgments/557280) | Wyrok
+- 2026-01-19 | SO | [XV Ca 941/24](https://www.saos.org.pl/judgments/557281) | Wyrok
 - 2025-12-10 | SO | [I C 232/25](https://www.saos.org.pl/judgments/540145) | Wyrok
 - 2025-12-03 | SO | [I Ca 313/25](https://www.saos.org.pl/judgments/547497) | Wyrok
 - 2025-11-28 | SO | [I C 393/24](https://www.saos.org.pl/judgments/547268) | Wyrok
+- 2025-11-18 | SO | [XV Ca 1917/25](https://www.saos.org.pl/judgments/556885) | Wyrok
 - 2025-10-08 | SO | [I Ca 218/25](https://www.saos.org.pl/judgments/547495) | Wyrok
 - 2025-09-03 | SO | [I Ca 196/25](https://www.saos.org.pl/judgments/547288) | Wyrok
 - 2025-09-03 | SO | [I C 62/25](https://www.saos.org.pl/judgments/535683) | Wyrok
+- 2025-06-27 | SO | [XV Ca 2046/24](https://www.saos.org.pl/judgments/557279) | Wyrok
 - 2025-06-13 | SO | [I C 101/25](https://www.saos.org.pl/judgments/528846) | Wyrok
 - 2025-04-17 | SO | [I Ca 68/25](https://www.saos.org.pl/judgments/547300) | Wyrok
 - 2025-04-07 | SO | [I C 1176/24](https://www.saos.org.pl/judgments/527650) | Wyrok
@@ -1233,6 +1302,7 @@ Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim*
 - 2024-12-12 | SO | [I C 475/24](https://www.saos.org.pl/judgments/524290) | Wyrok
 - 2024-12-11 | SO | [I C 448/24](https://www.saos.org.pl/judgments/522151) | Wyrok
 - 2024-10-10 | SO | [I C 466/24](https://www.saos.org.pl/judgments/519437) | Wyrok
+- 2024-06-27 | SO | [XV Ca 1214/23](https://www.saos.org.pl/judgments/550153) | Wyrok
 - 2024-04-23 | SO | [XV Ca 150/24](https://www.saos.org.pl/judgments/514926) | Wyrok
 - 2024-03-19 | SO | [I C 776/23](https://www.saos.org.pl/judgments/499326) | Wyrok
 - 2024-03-15 | SO | [I C 2991/23](https://www.saos.org.pl/judgments/497424) | Wyrok
@@ -1247,6 +1317,17 @@ Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim*
 - 2019-10-22 | SO | [I C 160/19](https://www.saos.org.pl/judgments/405185) | Wyrok
 - 2018-06-13 | SO | [XIV C 1375/17](https://www.saos.org.pl/judgments/344979) | Wyrok
 - 2015-02-09 | SO | [XV Ca 1516/14](https://www.saos.org.pl/judgments/189328) | Wyrok
+- 2026-09-14 | SO | [III Ca 2955/25](https://www.saos.org.pl/judgments/555550) | Uzasadnienie
+- 2026-09-07 | SO | [III Ca 1551/25](https://www.saos.org.pl/judgments/552221) | Uzasadnienie
+- 2026-08-04 | SO | [III Ca 667/25](https://www.saos.org.pl/judgments/551999) | Uzasadnienie
+- 2026-07-13 | SO | [III Ca 1552/25](https://www.saos.org.pl/judgments/550196) | Uzasadnienie
+- 2026-07-03 | SO | [I C 2557/25](https://www.saos.org.pl/judgments/549207) | Uzasadnienie
+- 2026-07-01 | SO | [III Ca 760/25](https://www.saos.org.pl/judgments/553410) | Uzasadnienie
+- 2026-06-24 | SO | [III Ca 2045/24](https://www.saos.org.pl/judgments/553588) | Uzasadnienie
+- 2026-06-17 | SO | [III Ca 1756/24](https://www.saos.org.pl/judgments/553581) | Uzasadnienie
+- 2026-06-17 | SO | [III Ca 1615/24](https://www.saos.org.pl/judgments/553570) | Uzasadnienie
+- 2026-06-12 | SO | [III Ca 840/25](https://www.saos.org.pl/judgments/555551) | Uzasadnienie
+- 2026-06-09 | SO | [III Ca 3117/25](https://www.saos.org.pl/judgments/550286) | Uzasadnienie
 - 2026-04-13 | SO | [VII C 513/25](https://www.saos.org.pl/judgments/544939) | Uzasadnienie
 - 2025-11-17 | SO | [IV Ca 906/24](https://www.saos.org.pl/judgments/537569) | Uzasadnienie
 - 2025-04-30 | SO | [I C 1176/24](https://www.saos.org.pl/judgments/527299) | Uzasadnienie
@@ -1378,13 +1459,14 @@ Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim*
 - 2022-11-21 | SO | [III Ca 1824/21](https://www.saos.org.pl/judgments/491387) | Uzasadnienie
 - 2022-05-16 | SO | [III Ca 768/21](https://www.saos.org.pl/judgments/464691) | Uzasadnienie
 
-## art. 53 (8)
+## art. 53 (9)
 
 - 2017-03-23 | SO | [VI ACa 1812/15](https://www.saos.org.pl/judgments/292361) | Wyrok
 - 2017-03-23 | SO | [VI ACa 1813/15](https://www.saos.org.pl/judgments/286825) | Wyrok
 - 2017-02-02 | SO | [VI ACa 1811/15](https://www.saos.org.pl/judgments/275734) | Wyrok
 - 2012-11-20 | SO | [VI ACa 614/12](https://www.saos.org.pl/judgments/4082) | Wyrok
 - 2016-12-12 | SO | [VI ACa 1213/15](https://www.saos.org.pl/judgments/272923) | Uzasadnienie
+- 2026-11-30 | SO | [II Ca 395/26](https://www.saos.org.pl/judgments/556940) | Wyrok
 - 2023-02-23 | SO | [II Ca 1278/22](https://www.saos.org.pl/judgments/485252) | Wyrok
 - 2016-06-03 | SO | [XII C 905/14](https://www.saos.org.pl/judgments/231747) | Wyrok
 - 2022-04-20 | SO | [III Ca 334/21](https://www.saos.org.pl/judgments/473863) | Uzasadnienie
@@ -1426,12 +1508,13 @@ Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim*
 - 2017-03-23 | SO | [VI ACa 1813/15](https://www.saos.org.pl/judgments/286825) | Wyrok
 - 2022-04-20 | SO | [III Ca 334/21](https://www.saos.org.pl/judgments/473863) | Uzasadnienie
 
-## art. 59 (6)
+## art. 59 (7)
 
 - 2021-02-23 | SO | [VI ACa 547/20](https://www.saos.org.pl/judgments/445515) | Wyrok
 - 2019-04-10 | SO | [I ACa 298/18](https://www.saos.org.pl/judgments/427697) | Wyrok
 - 2017-03-23 | SO | [VI ACa 1812/15](https://www.saos.org.pl/judgments/292361) | Wyrok
 - 2017-03-23 | SO | [VI ACa 1813/15](https://www.saos.org.pl/judgments/286825) | Wyrok
+- 2025-11-18 | SO | [XV Ca 1917/25](https://www.saos.org.pl/judgments/556885) | Wyrok
 - 2022-05-27 | SO | [XIV C 210/22](https://www.saos.org.pl/judgments/478990) | Wyrok
 - 2022-04-20 | SO | [III Ca 334/21](https://www.saos.org.pl/judgments/473863) | Uzasadnienie
 
@@ -1503,8 +1586,9 @@ Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim*
 
 - 2023-10-30 | SO | [II Ca 1269/23](https://www.saos.org.pl/judgments/522894) | Wyrok
 
-## (ogólnie) (321)
+## (ogólnie) (331)
 
+- 2026-03-13 | SO | [I ACa 2816/24](https://www.saos.org.pl/judgments/552946) | Wyrok
 - 2024-11-20 | SO | [V ACa 2199/24](https://www.saos.org.pl/judgments/520811) | Wyrok
 - 2024-04-08 | SO | [I ACa 1504/22](https://www.saos.org.pl/judgments/493669) | Wyrok
 - 2024-01-31 | SO | [I ACa 942/22](https://www.saos.org.pl/judgments/494766) | Wyrok
@@ -1585,6 +1669,7 @@ Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim*
 - 2012-10-24 | SO | [VI ACa 549/12](https://www.saos.org.pl/judgments/5719) | Wyrok
 - 2022-06-21 | SO | [I ACa 754/21](https://www.saos.org.pl/judgments/494539) | Uzasadnienie
 - 2021-02-17 | SO | [I ACa 6/20](https://www.saos.org.pl/judgments/528893) | Uzasadnienie
+- 2026-02-25 | SO | [I C 660/25](https://www.saos.org.pl/judgments/548033) | Wyrok
 - 2025-11-26 | SO | [VI Ca 737/24](https://www.saos.org.pl/judgments/547783) | Wyrok
 - 2025-03-28 | SO | [II Ca 563/24](https://www.saos.org.pl/judgments/545033) | Wyrok
 - 2025-03-19 | SO | [I C 483/24](https://www.saos.org.pl/judgments/525137) | Wyrok
@@ -1594,6 +1679,7 @@ Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim*
 - 2024-11-22 | SO | [I C 381/24](https://www.saos.org.pl/judgments/520792) | Wyrok
 - 2024-07-05 | SO | [I C 78/24](https://www.saos.org.pl/judgments/545202) | Wyrok
 - 2024-07-03 | SO | [I C 389/24](https://www.saos.org.pl/judgments/517237) | Wyrok
+- 2024-04-09 | SO | [XV Ca 1462/23](https://www.saos.org.pl/judgments/550216) | Wyrok
 - 2024-03-26 | SO | [II Ca 1391/23](https://www.saos.org.pl/judgments/501665) | Wyrok
 - 2024-01-09 | SO | [I C 605/23](https://www.saos.org.pl/judgments/498842) | Wyrok
 - 2023-11-03 | SO | [I C 761/23](https://www.saos.org.pl/judgments/517873) | Wyrok
@@ -1724,6 +1810,13 @@ Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o kredycie konsumenckim*
 - 2015-12-30 | SO | [I C 410/15](https://www.saos.org.pl/judgments/213289) | Wyrok
 - 2015-09-08 | SO | [XV Ca 482/15](https://www.saos.org.pl/judgments/227553) | Wyrok
 - 2015-04-02 | SO | [I C 975/14](https://www.saos.org.pl/judgments/154384) | Wyrok
+- 2026-10-12 | SO | [II C 1705/25](https://www.saos.org.pl/judgments/554455) | Uzasadnienie
+- 2026-10-05 | SO | [III Ca 1127/26](https://www.saos.org.pl/judgments/553284) | Uzasadnienie
+- 2026-09-28 | SO | [III Ca 1094/26](https://www.saos.org.pl/judgments/553283) | Uzasadnienie
+- 2026-09-07 | SO | [III Ca 178/26](https://www.saos.org.pl/judgments/553705) | Uzasadnienie
+- 2026-08-17 | SO | [III Ca 937/26](https://www.saos.org.pl/judgments/552351) | Uzasadnienie
+- 2026-08-17 | SO | [III Ca 920/26](https://www.saos.org.pl/judgments/552346) | Uzasadnienie
+- 2026-08-13 | SO | [III Ca 855/25](https://www.saos.org.pl/judgments/552340) | Uzasadnienie
 - 2025-10-22 | SO | [II C 216/25](https://www.saos.org.pl/judgments/537082) | Uzasadnienie
 - 2025-01-30 | SO | [II C 344/24](https://www.saos.org.pl/judgments/520640) | Uzasadnienie
 - 2024-08-19 | SO | [III Ca 629/24](https://www.saos.org.pl/judgments/541156) | Uzasadnienie

@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2024-04-12 |
 | Data wydania | 2024-04-17 |
-| Ostatnia zmiana | 2026-03-25 |
+| Ostatnia zmiana | 2026-10-09 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240000585) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2024/585/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -36,10 +36,9 @@ source: pdf
 - **3)** system – systemy, o których mowa w pkt 1 i 2;
 - **3a)** system interoperacyjny – system płatności lub system rozrachunku papierów wartościowych, którego podmiot prowadzący system zawarł porozumienie w sprawie międzysystemowej realizacji zleceń rozrachunku z co najmniej jednym podmiotem prowadzącym system podlegający prawu polskiemu lub prawu innego państwa członkowskiego;
 - **4)** inne państwo członkowskie – inne niż Rzeczpospolita Polska państwo, które jest członkiem Unii Europejskiej, oraz Islandia, Liechtenstein i Norwegia;
-- **5)** instytucja – każdy z następujących podmiotów, który jest uczestnikiem systemu płatności lub systemu rozrachunku papierów wartościowych, odpowiedzialny za wykonanie zobowiązań wynikających z realizacji zleceń rozrachunku w systemie: z 2024 r. poz. 512), d,
+- **5)** instytucja – każdy z następujących podmiotów, który jest uczestnikiem systemu płatności lub systemu rozrachunku papierów wartościowych, odpowiedzialny za wykonanie zobowiązań wynikających z realizacji zleceń rozrachunku w systemie: z 2024 r. poz. 512),] <c) bank krajowy, instytucja kredytowa, oddział instytucji kredytowej i oddział z państwa trzeciego, w rozumieniu ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, z późn. zm. ) oraz spółdzielcza kasa oszczędnościowo-kredytowa i Krajowa Spółdzielcza Kasa Oszczędnościowo-Kredytowa, w rozumieniu ustawy z dnia 5 listopada 2009 r. o spółdzielczych kasach oszczędnościowo-kredytowych (Dz. U. z 2026 r. poz. 595 i 846),> d,
     - **a)** Narodowy Bank Polski, zwany dalej „NBP”,
-    - **b)** bank centralny innego państwa,
-    - **c)** bank krajowy, oddział banku zagranicznego, instytucja kredytowa oraz oddział instytucji kredytowej w rozumieniu ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2023 r. poz. 2488), spółdzielcza kasa oszczędnościowo-kredytowa oraz Krajowa Spółdzielcza Kasa Oszczędnościowo-Kredytowa w rozumieniu ustawy z dnia 5 listopada 2009 r. o spółdzielczych kasach oszczędnościowo-kredytowych (Dz. U.
+    - **b)** bank centralny innego państwa, [c) bank krajowy, oddział banku zagranicznego, instytucja kredytowa oraz oddział instytucji kredytowej w rozumieniu ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2023 r. poz. 2488), spółdzielcza kasa oszczędnościowo-kredytowa oraz Krajowa Spółdzielcza Kasa Oszczędnościowo-Kredytowa w rozumieniu ustawy z dnia 5 listopada 2009 r. o spółdzielczych kasach oszczędnościowo-kredytowych (Dz. U.
     - **d)** firma inwestycyjna w rozumieniu art. 3 pkt 33 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi (Dz. U. z 2023 r. poz. 646, 825, 1723 i 1941),
     - **e)** (uchylona)
     - **f)** (uchylona)

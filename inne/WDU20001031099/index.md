@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2000-10-26 |
 | Data wydania | 2000-11-27 |
-| Ostatnia zmiana | 2026-05-08 |
+| Ostatnia zmiana | 2026-11-05 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20001031099) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2000/1099/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -34,10 +34,10 @@ source: pdf
 **Art. 2.** Ilekroć w ustawie jest mowa o:
 
 - **1)** giełdzie towarowej – rozumie się przez to zespół osób, urządzeń i środków technicznych zapewniający wszystkim uczestnikom obrotu jednakowe warunki zawierania transakcji giełdowych oraz jednakowy dostęp w tym samym czasie do informacji rynkowych, a w szczególności do informacji o kursach i cenach towarów giełdowych oraz o obrotach towarami giełdowymi;
-- **1a)** instrumentach finansowych – rozumie się przez to instrumenty finansowe, o których mowa w art. 2 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi (Dz. U. z 2024 r. poz. 722 i 1863 oraz z 2025 r. poz. 146, 820, 923 i 1014);
-- **2)** towarach giełdowych – rozumie się przez to dopuszczone do obrotu na danej giełdzie towarowej lub do obrotu organizowanego zgodnie z odrębnymi przepisami: z 2024 r. poz. 1361, 1847 i 1881 oraz z 2025 r. poz. 303 i 759),
+- **1a)** instrumentach finansowych – rozumie się przez to instrumenty finansowe, o których mowa w art. 2 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi (Dz. U. z 2024 r. poz. 722, z późn. zm. );
+- **2)** towarach giełdowych – rozumie się przez to dopuszczone do obrotu na danej giełdzie towarowej lub do obrotu organizowanego zgodnie z odrębnymi przepisami: z 2026 r. poz. 68, 516, 900 i 912),
     - **a)** oznaczone co do gatunku rzeczy,
-    - **b)** różne rodzaje energii, paliwa gazowe lub wodór, o których mowa w ustawie z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2024 r. poz. 266, z późn. zm. ),
+    - **b)** różne rodzaje energii, paliwa gazowe lub wodór, o których mowa w ustawie z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2026 r. poz. 43, 516, 607 i 900),
     - **c)** (uchylona)
     - **d)** prawa majątkowe wynikające ze świadectw, o których mowa w ustawie z dnia 10 kwietnia 1997 r. – Prawo energetyczne, oraz ze świadectw pochodzenia i świadectw pochodzenia biogazu rolniczego, o których mowa w ustawie z dnia 20 lutego 2015 r. o odnawialnych źródłach energii (Dz. U.
     - **e)** (uchylona)
@@ -64,7 +64,7 @@ source: pdf
     - **b)** treść umowy i przedmiot czynności lub transakcji,
     - **c)** dane o sytuacji majątkowej osób, o których mowa w lit. a, w tym oznaczenie rachunku lub rejestru towarów giełdowych lub rachunku pieniężnego oraz stany tych rachunków;
 
-- **11)** podmiocie dominującym – rozumie się przez to podmiot dominujący w rozumieniu art. 4 pkt 14 ustawy z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych (Dz. U. z 2025 r. poz. 592);
+- **11)** podmiocie dominującym – rozumie się przez to podmiot dominujący w rozumieniu art. 4 pkt 14 ustawy z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych (Dz. U. z 2025 r. poz. 592 oraz z 2026 r. poz. 176, 644, 1034, 1074 i 1206);
 - **12)** (uchylony)
 - **13)** instytucjach rynku towarów giełdowych – rozumie się przez to giełdy towarowe, giełdowe izby rozrachunkowe oraz towarowe domy maklerskie;
 - **14)** radzie nadzorczej giełdy – rozumie się przez to radę nadzorczą spółki prowadzącej giełdę towarową;
@@ -84,7 +84,9 @@ source: pdf
 
 **Art. 3a.**
 
-1. Oświadczenia woli składane w związku z dokonywaniem czynności w zakresie obrotu towarami giełdowymi oraz prawami lub obowiązkami, o których mowa w ustawie z dnia 8 grudnia 2017 r. o rynku mocy (Dz. U. z 2025 r. poz. 610), mogą być składane w postaci elektronicznej.
+1. Oświadczenia woli składane w związku z dokonywaniem czynności w zakresie obrotu towarami giełdowymi oraz prawami lub obowiązkami, o których mowa w ustawie z dnia 8 grudnia 2017 r. o rynku mocy (Dz. U. z 2025 r. poz. 610 i
+
+- **1302)** , mogą być składane w postaci elektronicznej.
 
 2. Dokumenty związane z czynnościami, o których mowa w ust. 1, mogą być sporządzane na informatycznych nośnikach danych, jeżeli dokumenty te będą w sposób należyty utworzone, utrwalone, przechowywane i zabezpieczone.
 
@@ -188,9 +190,7 @@ source: pdf
     - **a)** 5 towarowych domów maklerskich lub spółek handlowych, prowadzących działalność maklerską zgodnie z przepisami ustawy – w przypadku gdy przedmiotem obrotu na giełdzie mają być towary giełdowe, o których mowa w art. 2 pkt 2 lit. a,
     - **b)** 3 towarowych domów maklerskich albo 2 towarowych domów maklerskich oraz 4 przedsiębiorstw energetycznych posiadających koncesję na wytwarzanie, przesyłanie, dystrybucję lub obrót energią elektryczną – w rozumieniu ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne i spełniających warunki, o których mowa w art. 50b ust. 1 – w przypadku gdy przedmiotem obrotu na giełdzie mają być towary giełdowe, o których mowa w art. 2 pkt 2 lit. b,
     - **c)** 6 towarowych domów maklerskich lub domów maklerskich albo 2 towarowych domów maklerskich lub domów maklerskich oraz 6 przedsiębiorstw energetycznych posiadających koncesję na wytwarzanie, przesyłanie, dystrybucję lub obrót energią elektryczną, i spełniających warunki, o których mowa w art. 50b ust. 1 – w przypadku gdy przedmiotem obrotu na giełdzie mają być towary giełdowe, o których mowa w art. 2 pkt 2 lit. d.
-    - **d)** (uchylona)
-
-3. Do wniosku należy dołączyć statut spółki, regulamin giełdy oraz analizę ekonomiczno-finansową możliwości prowadzenia giełdy w okresie co najmniej 3 lat.
+    - **d)** (uchylona) [3. Do wniosku należy dołączyć statut spółki, regulamin giełdy oraz analizę ekonomiczno-finansową możliwości prowadzenia giełdy w okresie co najmniej 3 lat.] <3. Do wniosku dołącza się statut spółki, regulamin giełdy, analizę ekonomiczno-finansową możliwości prowadzenia giełdy w okresie co najmniej trzech lat oraz dokument potwierdzający wniesienie opłaty, o której mowa w art. 26 ust. 1.>
 
 4. Wydając zezwolenie, minister właściwy do spraw gospodarki zatwierdza statut spółki i regulamin giełdy oraz regulamin giełdowej izby rozrachunkowej.
 
@@ -222,7 +222,7 @@ source: pdf
 
 6. Podmioty, o których mowa w ust. 3 pkt 4, mogą być wyłącznie stronami zawieranych na własny rachunek transakcji giełdowych, których przedmiotem są towary giełdowe będące określonymi rodzajami energii, paliwami gazowymi, wodorem lub prawami majątkowymi, o których mowa w art. 2 pkt 2 lit. d i f, po spełnieniu warunków, o których mowa w art. 50b ust. 1.
 
-6a. Przepisów ust. 6 oraz rozdziału 7 nie stosuje się do czynności z zakresu działalności maklerskiej wykonywanych wyłącznie na rzecz podmiotów należących do tej samej grupy kapitałowej w rozumieniu art. 3 ust. 1 pkt 44 ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2023 r. poz. 120, 295 i 1598 oraz z 2024 r. poz. 619, 1685 i 1863), do której należy podmiot wykonujący te czynności.
+6a. Przepisów ust. 6 oraz rozdziału 7 nie stosuje się do czynności z zakresu działalności maklerskiej wykonywanych wyłącznie na rzecz podmiotów należących do tej samej grupy kapitałowej w rozumieniu art. 3 ust. 1 pkt 44 ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2026 r. poz. 522, 640, 644 i 1206), do której należy podmiot wykonujący te czynności.
 
 7. Podmioty, o których mowa w ust. 3 pkt 5, mogą być wyłącznie stronami transakcji giełdowych zawieranych na rachunek własny, których przedmiotem są towary giełdowe, o których mowa w art. 2 pkt 2 lit. a.
 
@@ -287,9 +287,7 @@ source: pdf
 
 1. Prowadzenie giełdowej izby rozrachunkowej wymaga zezwolenia, które wydaje minister właściwy do spraw gospodarki na wniosek spółki zaopiniowany przez Komisję.
 
-1a. Do wniosku o udzielenie zezwolenia na prowadzenie giełdowej izby rozrachunkowej stosuje się odpowiednio art. 7 ust. 2 pkt 1–8 i ust. 4.
-
-1b. Do wniosku należy dołączyć statut spółki prowadzącej giełdową izbę rozrachunkową, regulamin tej izby, oraz analizę ekonomiczno-finansową możliwości prowadzenia przez izbę rozliczeń finansowych transakcji giełdowych w okresie co najmniej trzech lat.
+1a. Do wniosku o udzielenie zezwolenia na prowadzenie giełdowej izby rozrachunkowej stosuje się odpowiednio art. 7 ust. 2 pkt 1–8 i ust. 4. [1b. Do wniosku należy dołączyć statut spółki prowadzącej giełdową izbę rozrachunkową, regulamin tej izby, oraz analizę ekonomiczno-finansową możliwości prowadzenia przez izbę rozliczeń finansowych transakcji giełdowych w okresie co najmniej trzech lat.] <1b. Do wniosku dołącza się statut spółki prowadzącej giełdową izbę rozrachunkową, regulamin tej izby, analizę ekonomiczno-finansową możliwości prowadzenia przez izbę rozliczeń finansowych transakcji giełdowych w okresie co najmniej trzech lat oraz dokument potwierdzający wniesienie opłaty, o której mowa w art. 26 ust. 1.>
 
 2. Giełdową izbę rozrachunkową tworzy się wyłącznie w formie spółki akcyjnej. Giełdową izbę rozrachunkową tworzy się w celu dokonywania obsługi finansowej transakcji giełdowych oraz w celu realizacji zadań określonych w art. 15 ust. 5 i 6.
 
@@ -339,7 +337,7 @@ source: pdf
 
 6a. Giełdowa izba rozrachunkowa może realizować zadania z zakresu rozliczeń i rozrachunku w odniesieniu do jednolitego łączenia rynków dnia następnego i jednolitego łączenia rynków dnia bieżącego na zasadach określonych w art. 68 rozporządzenia Komisji (UE) 2015/1222 z dnia 24 lipca 2015 r. ustanawiającego wytyczne dotyczące alokacji zdolności przesyłowych i zarządzania ograniczeniami przesyłowymi (Dz. Urz. UE L 197 z 25.07.2015, str. 24, z późn. zm. ).
 
-7. Giełdowa izba rozrachunkowa może prowadzić rachunki pieniężne, dokonywać rozliczeń pieniężnych, udzielać pożyczek oraz uczestniczyć w rozrachunkach dokonywanych przez Narodowy Bank Polski, na zasadach stosowanych w przypadku rozrachunków międzybankowych, w zakresie niezbędnym do realizacji zadań określonych w ust. 1, 5 i 6.
+7. Giełdowa izba rozrachunkowa może prowadzić rachunki pieniężne, dokonywać rozliczeń pieniężnych, udzielać pożyczek oraz uczestniczyć w rozrachunkach dokonywanych przez Narodowy Bank Polski, na zasadach stosowanych w przypadku rozrachunków międzybankowych, w zakresie niezbędnym do realizacji zadań określonych w ust. 1 , 5 i 6.
 
 8. Do spółki prowadzącej giełdową izbę rozrachunkową stosuje się odpowiednio art. 9.
 
@@ -383,7 +381,7 @@ source: pdf
 
 **Art. 20.**
 
-1. W zakresie nieuregulowanym w ustawie do sposobu działania oraz zadań Komisji stosuje się przepisy ustawy z dnia 29 lipca 2005 r. o nadzorze nad rynkiem kapitałowym (Dz. U. z 2024 r. poz. 1161 i 1222 oraz z 2025 r. poz. 146) oraz ustawy z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym (Dz. U. z 2025 r. poz. 640).
+1. W zakresie nieuregulowanym w ustawie do sposobu działania oraz zadań Komisji stosuje się przepisy ustawy z dnia 29 lipca 2005 r. o nadzorze nad rynkiem kapitałowym (Dz. U. z 2024 r. poz. 1161, z późn. zm. ) oraz ustawy z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym (Dz. U. z 2026 r. poz. 935, 1003, 1098 i 1206).
 
 2. (uchylony)
 
@@ -405,7 +403,7 @@ source: pdf
 
 4. W przypadku niewykonania obowiązków, o których mowa w ust. 3, do żądania Komisji stosuje się odpowiednio przepisy art. 401 § 1 i 3 Kodeksu spółek handlowych.
 
-5. Komisja może nakazać radzie nadzorczej giełdy niezwłoczne podjęcie, jednak nie później niż w terminie 10 dni roboczych od dnia otrzymania pisemnego stanowiska Komisji, uchwały w określonej sprawie.
+5. Komisja może nakazać radzie nadzorczej giełdy niezwłoczne podjęcie, jednak niepóźniej niż w terminie 10 dni roboczych od dnia otrzymania pisemnego stanowiska Komisji, uchwały w określonej sprawie.
 
 6. Spółka prowadząca giełdę jest obowiązana do zawiadamiania Komisji o wszystkich planowanych posiedzeniach rady nadzorczej giełdy oraz walnych zgromadzeniach.
 
@@ -416,7 +414,7 @@ source: pdf
 - **1)** stwierdzenie nieważności uchwały walnego zgromadzenia lub rady nadzorczej giełdy – sprzecznej z ustawą lub podjętej z naruszeniem przepisów ustawy;
 - **2)** uchylenie uchwały walnego zgromadzenia lub rady nadzorczej giełdy – sprzecznej ze statutem spółki, regulaminem giełdy, naruszającej zasady bezpieczeństwa obrotu lub podjętej z naruszeniem postanowień statutu lub regulaminu.
 
-2. Powództwo należy wnieść w terminie 30 dni od dnia otrzymania wiadomości o uchwale, nie później jednak niż w terminie 6 miesięcy od dnia podjęcia uchwały.
+2. Powództwo należy wnieść w terminie 30 dni od dnia otrzymania wiadomości o uchwale, niepóźniej jednak niż w terminie 6 miesięcy od dnia podjęcia uchwały.
 
 3. Wniesienie powództwa powoduje wstrzymanie wykonalności zaskarżonej uchwały.
 
@@ -436,8 +434,8 @@ source: pdf
 
 2. W przypadkach, o których mowa w ust. 1 pkt 3 lub 5–7, Komisja może:
 
-- **1)** odstąpić od wystąpienia z wnioskiem, o którym mowa w ust. 1 i nałożyć na spółkę prowadzącą giełdę towarową karę pieniężną do wysokości 10 % całkowitego przychodu wykazanego w ostatnim zbadanym sprawozdaniu finansowym, a w przypadku braku takiego sprawozdania karę pieniężną do wysokości 10 % prognozowanego przychodu określonego w załączonej do wniosku o udzielenie zezwolenia, zgodnie z art. 7 ust. 3, analizie ekonomiczno-finansowej, nie większą jednak niż do wysokości 10 000 000 zł,
-- **2)** wystąpić z wnioskiem, o którym mowa w ust. 1 i jednocześnie nałożyć na spółkę prowadzącą giełdę karę pieniężną, o której mowa w pkt 1, do wysokości 10 % całkowitego przychodu wykazanego w ostatnim zbadanym sprawozdaniu finansowym, a w przypadku braku takiego sprawozdania karę pieniężną do wysokości 10 % prognozowanego przychodu określonego w załączonej do wniosku o udzielenie zezwolenia, zgodnie z art. 7 ust. 3, analizie ekonomiczno-finansowej, nie większą jednak niż do wysokości 10 000 000 zł – jeżeli uzasadnia to stopień naruszeń, których dopuściła się spółka prowadząca giełdę.
+- **1)** odstąpić od wystąpienia z wnioskiem, o którym mowa w ust. 1 i nałożyć na spółkę prowadzącą giełdę towarową karę pieniężną do wysokości 10 % całkowitego przychodu wykazanego w ostatnim zbadanym sprawozdaniu finansowym, a w przypadku braku takiego sprawozdania karę pieniężną do wysokości 10 % prognozowanego przychodu określonego w załączonej do wniosku o udzielenie zezwolenia, zgodnie z art. 7 ust. 3, analizie ekonomiczno-finansowej, niewiększą jednak niż do wysokości 10 000 000 zł,
+- **2)** wystąpić z wnioskiem, o którym mowa w ust. 1 i jednocześnie nałożyć na spółkę prowadzącą giełdę karę pieniężną, o której mowa w pkt 1, do wysokości 10 % całkowitego przychodu wykazanego w ostatnim zbadanym sprawozdaniu finansowym, a w przypadku braku takiego sprawozdania karę pieniężną do wysokości 10 % prognozowanego przychodu określonego w załączonej do wniosku o udzielenie zezwolenia, zgodnie z art. 7 ust. 3, analizie ekonomiczno-finansowej, niewiększą jednak niż do wysokości 10 000 000 zł – jeżeli uzasadnia to stopień naruszeń, których dopuściła się spółka prowadząca giełdę.
 
 **Art. 25.** W zakresie nadzoru nad działalnością giełdowych izb rozrachunkowych stosuje się przepisy art. 22 i 23.
 
@@ -445,15 +443,7 @@ source: pdf
 
 #### Rozdział 5 Opłaty
 
-**Art. 26.**
-
-1. Udzielenie zezwolenia lub zgody przewidzianych niniejszą ustawą podlega opłacie w wysokości nie większej niż równowartość w złotych 4500 euro.
-
-2. Od spółki prowadzącej giełdę pobiera się roczną opłatę ustalaną na podstawie średniej wartości przychodów w okresie trzech lat poprzedzających rok, za który należna jest opłata, z wyłączeniem dywidend otrzymanych od jednostek zależnych i stowarzyszonych, w wysokości nie większej niż 3,5 % tej średniej, jednak nie mniej niż równowartość w złotych 6250 euro.
-
-3. Od spółki prowadzącej giełdową izbę rozrachunkową pobiera się roczną opłatę ustalaną na podstawie średniej wartości przychodów w okresie trzech lat poprzedzających rok, za który należna jest opłata, z wyłączeniem dywidend otrzymanych od jednostek zależnych i stowarzyszonych, w wysokości nie większej niż 5,5 % tej średniej, jednak nie mniej niż równowartość w złotych 6250 euro.
-
-4. Od towarowego domu maklerskiego pobiera się roczną opłatę ustalaną na podstawie średniej wartości przychodów ogółem w okresie trzech lat poprzedzających rok, za który należna jest opłata, w wysokości nie większej niż 0,5 % tej średniej, jednak nie mniej niż równowartość w złotych 750 euro. Wielkość przychodów ogółem, o których mowa w zdaniu pierwszym, stanowi suma następujących pozycji rachunku zysków i strat:
+**Art. 26.** [1. Udzielenie zezwolenia lub zgody przewidzianych niniejszą ustawą podlega opłacie w wysokości niewiększej niż równowartość w złotych 4500 euro.] <1. Wniosek o udzielenie zezwolenia lub zgody przewidzianych niniejszą ustawą podlega opłacie w wysokości niewiększej niż równowartość w złotych 4500 euro.> 2. Od spółki prowadzącej giełdę pobiera się roczną opłatę ustalaną na podstawie średniej wartości przychodów w okresie trzech lat poprzedzających rok, za który należna jest opłata, z wyłączeniem dywidend otrzymanych od jednostek zależnych i stowarzyszonych, w wysokości niewiększej niż 3,5 % tej średniej, jednak niemniej niż równowartość w złotych 6250 euro. 3. Od spółki prowadzącej giełdową izbę rozrachunkową pobiera się roczną opłatę ustalaną na podstawie średniej wartości przychodów w okresie trzech lat poprzedzających rok, za który należna jest opłata, z wyłączeniem dywidend otrzymanych od jednostek zależnych i stowarzyszonych, w wysokości niewiększej niż 5,5 % tej średniej, jednak niemniej niż równowartość w złotych 6250 euro. 4. Od towarowego domu maklerskiego pobiera się roczną opłatę ustalaną na podstawie średniej wartości przychodów ogółem w okresie trzech lat poprzedzających rok, za który należna jest opłata, w wysokości niewiększej niż 0,5 % tej średniej, jednak niemniej niż równowartość w złotych 750 euro. Wielkość przychodów ogółem, o których mowa w zdaniu pierwszym, stanowi suma następujących pozycji rachunku zysków i strat:
 
 - **1)** przychody netto ze sprzedaży produktów, towarów i materiałów:
     - **a)** przychody netto ze sprzedaży produktów,
@@ -471,13 +461,13 @@ source: pdf
     - **d)** aktualizacja wartości inwestycji,
     - **e)** inne.
 
-5. Od zagranicznej osoby prawnej, o której mowa w art. 50 ust. 1, prowadzącej działalność na terytorium Rzeczypospolitej Polskiej w formie oddziału, pobiera się roczną opłatę ustalaną na podstawie przychodów oddziału w poprzednim roku kalendarzowym, w wysokości nie większej niż 0,15 % tych przychodów, jednak nie mniej niż równowartość w złotych 500 euro. Przychody, o których mowa w zdaniu pierwszym, są przychodami oddziału w rozumieniu przepisów o podatku dochodowym od osób prawnych.
+5. Od zagranicznej osoby prawnej, o której mowa w art. 50 ust. 1, prowadzącej działalność na terytorium Rzeczypospolitej Polskiej w formie oddziału, pobiera się roczną opłatę ustalaną na podstawie przychodów oddziału w poprzednim roku kalendarzowym, w wysokości niewiększej niż 0,15 % tych przychodów, jednak niemniej niż równowartość w złotych 500 euro. Przychody, o których mowa w zdaniu pierwszym, są przychodami oddziału w rozumieniu przepisów o podatku dochodowym od osób prawnych.
 
 6. (uchylony)
 
 7. Przeznaczenie i rozdysponowanie wpływów z opłat, o których mowa w ust. 1– 5, oraz ustalenie wysokości, naliczanie i uiszczanie tych opłat następuje na zasadach, w trybie i na warunkach określonych w art. 17 ustawy z dnia 29 lipca 2005 r. o nadzorze nad rynkiem kapitałowym.
 
-#### Rozdział 6 (uchylony)
+#### Rozdział 6
 
 #### Rozdział 7 Towarowe domy maklerskie
 
@@ -527,7 +517,7 @@ source: pdf
 - **1)** o świadczenie usług brokerskich w zakresie obrotu towarami giełdowymi – stosuje się odpowiednio przepisy Kodeksu cywilnego dotyczące umowy zlecenia, z wyłączeniem art. 737;
 - **2)** zlecenia nabycia lub zbycia towarów giełdowych – stosuje się odpowiednio przepisy Kodeksu cywilnego dotyczące umowy komisu, z wyłączeniem art. 768 § 3.
 
-6. Do umowy o prowadzenie rachunku pieniężnego, o którym mowa w ust. 2, stosuje się odpowiednio przepisy art. 725, art. 727, art. 728 § 3 oraz art. 729–733 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2024 r. poz. 1061 i 1237 oraz z 2025 r. poz. 769), z zastrzeżeniem art. 38g ust. 5 i 6.
+6. Do umowy o prowadzenie rachunku pieniężnego, o którym mowa w ust. 2, stosuje się odpowiednio przepisy art. 725, art. 727, art. 728 § 3 oraz art. 729–733 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795), z zastrzeżeniem art. 38g ust. 5 i 6.
 
 **Art. 38c.** Przez doradztwo w zakresie obrotu giełdowego rozumie się odpłatne udzielanie pisemnej lub ustnej rekomendacji nabycia lub zbycia oznaczonych towarów giełdowych albo powstrzymania się od zawarcia transakcji dotyczącej tych towarów.
 
@@ -553,7 +543,7 @@ source: pdf
 - **3)** doradztwie w zakresie obrotu hurtowymi produktami energetycznymi – pod warunkiem posiadania zezwolenia na wykonywanie działalności, o której mowa w art. 38 ust. 2 pkt 4;
 - **4)** prowadzeniu rachunków lub rejestrów hurtowych produktów energetycznych – pod warunkiem posiadania zezwolenia na wykonywanie działalności, o której mowa w art. 38 ust. 2 pkt 3.
 
-3. Do działalności, o której mowa w ust. 2, przepisy art. 73 ust. 4–5e i 5g–6a, art. 73a ust. 5, art. 83a ust. 3a–3c, art. 83b ust. 7 oraz art. 83c ust. 1 i 2 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi stosuje się odpowiednio.
+3. Do działalności, o której mowa w ust. 2, przepisy art. 73 ust. 4–5e i 5g–6a, art. 73a ust. 5 , art. 83a ust. 3a–3c, art. 83b ust. 7 oraz art. 83c ust. 1 i 2 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi stosuje się odpowiednio.
 
 **Art. 38g.**
 
@@ -605,7 +595,8 @@ source: pdf
 - **4)** listę osób, które będą zatrudnione do wykonywania czynności, o których mowa w art. 38 ust. 2 i art. 38e, zawierającą imiona i nazwiska, daty i miejsca urodzenia, miejsca zamieszkania i numery PESEL tych osób, a w przypadku braku numeru PESEL – serię i numer paszportu lub innego dokumentu potwierdzającego tożsamość;
 - **5)** ostatnie sprawozdanie finansowe wraz ze sprawozdaniem z badania, w przypadku gdy wnioskodawca w chwili składania wniosku prowadzi działalność w innej dziedzinie lub prowadził ją przed złożeniem wniosku;
 - **6)** (uchylony)
-- **7)** regulacje wewnętrzne, o których mowa w art. 41a ust. 3.
+- **7)** regulacje wewnętrzne, o których mowa w art. 41a ust. 3;
+- **8)** dokument potwierdzający wniesienie opłaty, o której mowa w art. 26 ust. 1.
 
 3. W przypadku powstania uzasadnionych wątpliwości, czy wnioskodawca będzie przestrzegać zasad uczciwego obrotu i prowadzić działalność w sposób należycie zabezpieczający interesy klientów, Komisja może, w zakresie niezbędnym do sprawdzenia faktów podanych we wniosku, żądać przedstawienia innych informacji dotyczących sytuacji finansowej i prawnej wnioskodawcy lub jego wspólników albo akcjonariuszy posiadających co najmniej 5 % głosów na zgromadzeniu wspólników albo na walnym zgromadzeniu.
 
@@ -638,7 +629,7 @@ source: pdf
 - **1)** dają rękojmię należytego wykonywania obowiązków, w szczególności mają odpowiednią wiedzę, kwalifikacje, umiejętności i doświadczenie,
 - **2)** mają pełną zdolność do czynności prawnych,
 - **3)** korzystają z pełni praw publicznych,
-- **4)** nie były uznane prawomocnym orzeczeniem za winne przestępstwa skarbowego, przestępstwa przeciwko wiarygodności dokumentów, mieniu, obrotowi gospodarczemu, obrotowi pieniędzmi i papierami wartościowymi, przestępstwa lub wykroczenia określonego w art. 305, art. 307 lub art. 308 ustawy z dnia 30 czerwca 2000 r. – Prawo własności przemysłowej (Dz. U. z 2023 r. poz. 1170), przestępstwa określonego w ustawie z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych, przestępstwa określonego w ustawie z dnia 29 lipca 2005 r. o nadzorze nad rynkiem kapitałowym lub przestępstwa określonego w niniejszej ustawie – w liczbie odpowiedniej do rodzaju i rozmiaru prowadzonej działalności oraz wewnętrznej struktury organizacyjnej.
+- **4)** nie były uznane prawomocnym orzeczeniem za winne przestępstwa skarbowego, przestępstwa przeciwko wiarygodności dokumentów, mieniu, obrotowi gospodarczemu, obrotowi pieniędzmi i papierami wartościowymi, przestępstwa lub wykroczenia określonego w art. 305, art. 307 lub art. 308 ustawy z dnia 30 czerwca 2000 r. – Prawo własności przemysłowej (Dz. U. z 2023 r. poz. 1170 oraz z 2026 r. poz. 1296), przestępstwa określonego w ustawie z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych, przestępstwa określonego w ustawie z dnia 29 lipca 2005 r. o nadzorze nad rynkiem kapitałowym lub przestępstwa określonego w niniejszej ustawie – w liczbie odpowiedniej do rodzaju i rozmiaru prowadzonej działalności oraz wewnętrznej struktury organizacyjnej.
 
 2. Pełnia praw publicznych osoby niemającej obywatelstwa polskiego jest oceniana według prawa państwa, którego obywatelstwo ma dana osoba.
 
@@ -648,11 +639,11 @@ source: pdf
 
 **Art. 41b.**
 
-1. Z zastrzeżeniem ust. 2 i 3, środki własne na prowadzenie przez towarowy dom maklerski działalności maklerskiej wynoszą nie mniej niż 500 000 zł.
+1. Z zastrzeżeniem ust. 2 i 3, środki własne na prowadzenie przez towarowy dom maklerski działalności maklerskiej wynoszą niemniej niż 500 000 zł.
 
 2. Wymogu, o którym mowa w ust. 1, nie stosuje się, jeżeli towarowy dom maklerski prowadzi działalność maklerską wyłącznie w zakresie obrotu towarami giełdowymi, o których mowa w art. 2 pkt 2 lit. a.
 
-3. Środki własne na prowadzenie działalności maklerskiej przez towarowy dom maklerski, który nie prowadzi rachunków pieniężnych oraz rachunków lub rejestrów towarów giełdowych ani nie przyjmuje środków pieniężnych od klientów, wynoszą nie mniej niż 250 000 zł.
+3. Środki własne na prowadzenie działalności maklerskiej przez towarowy dom maklerski, który nie prowadzi rachunków pieniężnych oraz rachunków lub rejestrów towarów giełdowych ani nie przyjmuje środków pieniężnych od klientów, wynoszą niemniej niż 250 000 zł.
 
 **Art. 42.**
 
@@ -853,27 +844,26 @@ source: pdf
 - **2)** sądu – w związku z prowadzonym postępowaniem spadkowym lub o podział majątku między małżonkami albo prowadzoną przeciwko osobie fizycznej, będącej stroną umowy, czynności lub transakcji zawartej z podmiotem obowiązanym do zachowania tajemnicy zawodowej, sprawą o alimenty lub o rentę o charakterze alimentacyjnym;
 - **3)** organu Krajowej Administracji Skarbowej:
     - **a)** w związku z toczącym się postępowaniem w sprawie o przestępstwo skarbowe lub wykroczenie skarbowe: – przeciwko osobie fizycznej, będącej stroną umowy, czynności lub transakcji zawartej z podmiotem obowiązanym do zachowania tajemnicy zawodowej lub – popełnione w zakresie działalności osoby prawnej lub jednostki organizacyjnej nieposiadającej osobowości prawnej, będącej stroną umowy, czynności lub transakcji zawartej z podmiotem obowiązanym do zachowania tajemnicy zawodowej,
-    - **b)** jeżeli jest to konieczne do skutecznego zapobieżenia przestępstwom lub przestępstwom skarbowym, ich wykrycia albo ustalenia ich sprawców i uzyskania dowodów ich popełnienia, a także wykrycia i identyfikacji przedmiotów i innych korzyści majątkowych pochodzących z przestępstwa lub przestępstwa skarbowego albo ich równowartości – w zakresie, o którym mowa w art. 127a ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej (Dz. U. z 2023 r. poz. 615, z późn. zm. );
+    - **b)** jeżeli jest to konieczne do skutecznego zapobieżenia przestępstwom lub przestępstwom skarbowym, ich wykrycia albo ustalenia ich sprawców i uzyskania dowodów ich popełnienia, a także wykrycia i identyfikacji przedmiotów i innych korzyści majątkowych pochodzących z przestępstwa lub przestępstwa skarbowego albo ich równowartości – w zakresie, o którym mowa w art. 127a ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej (Dz. U. z 2025 r. poz. 1131, z późn. zm. );
 
-- **4)** Prezesa Najwyższej Izby Kontroli lub upoważnionego przez niego kontrolera – w zakresie danych dotyczących jednostki kontrolowanej, niezbędnych do ustalenia stanu faktycznego w prowadzonym postępowaniu kontrolnym dotyczącym tej jednostki, określonym w ustawie z dnia 23 grudnia 1994 r. o Najwyższej Izbie Kontroli (Dz. U. z 2022 r. poz. 623);
+- **4)** Prezesa Najwyższej Izby Kontroli lub upoważnionego przez niego kontrolera – w zakresie danych dotyczących jednostki kontrolowanej, niezbędnych do ustalenia stanu faktycznego w prowadzonym postępowaniu kontrolnym dotyczącym tej jednostki, określonym w ustawie z dnia 23 grudnia 1994 r. o Najwyższej Izbie Kontroli (Dz. U. z 2022 r. poz. 623 oraz z 2026 r. poz. 26);
 - **5)** biegłego rewidenta upoważnionego do badania sprawozdań finansowych podmiotu obowiązanego do zachowania tajemnicy zawodowej, na podstawie zawartej z nim umowy – jeżeli jest to niezbędne do celów tego badania;
 - **6)** Agencji Bezpieczeństwa Wewnętrznego, Służby Kontrwywiadu Wojskowego, Agencji Wywiadu, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Policji, Żandarmerii Wojskowej, Straży Granicznej, Służby Więziennej, Służbie Ochrony Państwa i ich upoważnionych pisemnie funkcjonariuszy lub żołnierzy – w zakresie niezbędnym do przeprowadzenia postępowania sprawdzającego na podstawie przepisów o ochronie informacji niejawnych;
-- **7)** Policji – jeżeli jest to konieczne do skutecznego zapobieżenia popełnieniu przestępstwa, jego wykrycia albo ustalenia sprawców i uzyskania dowodów, a także wykrycia i identyfikacji przedmiotów i innych korzyści majątkowych pochodzących z przestępstwa albo ich równowartości, na zasadach i w trybie określonych w art. 20 ustawy z dnia 6 kwietnia 1990 r. o Policji (Dz. U. z 2025 r. poz. 636 i 718);
-- **7a)** Szefa Agencji Bezpieczeństwa Wewnętrznego, w trybie i na zasadach określonych w art. 34a ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (Dz. U. z 2025 r. poz. 902);
-- **7b)** Żandarmerii Wojskowej – jeżeli jest to konieczne do skutecznego zapobieżenia popełnieniu przestępstwa, jego wykrycia albo ustalenia sprawców i uzyskania dowodów, a także wykrycia i identyfikacji przedmiotów i innych korzyści majątkowych pochodzących z przestępstwa albo ich równowartości, na zasadach i w trybie określonych w art. 40b ustawy z dnia 24 sierpnia 2001 r. o Żandarmerii Wojskowej i wojskowych organach porządkowych (Dz. U. z 2025 r. poz. 12 i
-- **179)** ;
-- **7c)** Straży Granicznej – jeżeli jest to konieczne do skutecznego zapobieżenia popełnieniu przestępstwa, jego wykrycia albo ustalenia sprawców i uzyskania dowodów, a także wykrycia i identyfikacji przedmiotów i innych korzyści majątkowych pochodzących z przestępstwa albo ich równowartości, na zasadach i w trybie określonych w art. 10c ustawy z dnia 12 października 1990 r. o Straży Granicznej (Dz. U. z 2025 r. poz. 914);
+- **7)** Policji – jeżeli jest to konieczne do skutecznego zapobieżenia popełnieniu przestępstwa, jego wykrycia albo ustalenia sprawców i uzyskania dowodów, a także wykrycia i identyfikacji przedmiotów i innych korzyści majątkowych pochodzących z przestępstwa albo ich równowartości, na zasadach i w trybie określonych w art. 20 ustawy z dnia 6 kwietnia 1990 r. o Policji (Dz. U. z 2025 r. poz. 636, z późn. zm. );
+- **7a)** Szefa Agencji Bezpieczeństwa Wewnętrznego, w trybie i na zasadach określonych w art. 34a ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (Dz. U. z 2026 r. poz. 937, 1003, 1123 i 1281);
+- **7b)** Żandarmerii Wojskowej – jeżeli jest to konieczne do skutecznego zapobieżenia popełnieniu przestępstwa, jego wykrycia albo ustalenia sprawców i uzyskania dowodów, a także wykrycia i identyfikacji przedmiotów i innych korzyści majątkowych pochodzących z przestępstwa albo ich równowartości, na zasadach i w trybie określonych w art. 40b ustawy z dnia 24 sierpnia 2001 r. o Żandarmerii Wojskowej i wojskowych organach porządkowych (Dz. U. z 2026 r. poz. 159, 815 i 1281);
+- **7c)** Straży Granicznej – jeżeli jest to konieczne do skutecznego zapobieżenia popełnieniu przestępstwa, jego wykrycia albo ustalenia sprawców i uzyskania dowodów, a także wykrycia i identyfikacji przedmiotów i innych korzyści majątkowych pochodzących z przestępstwa albo ich równowartości, na zasadach i w trybie określonych w art. 10c ustawy z dnia 12 października 1990 r. o Straży Granicznej (Dz. U. z 2026 r. poz. 367, z późn. zm. );
 - **8)** komornika sądowego – w związku z toczącym się postępowaniem egzekucyjnym lub zabezpieczającym albo wykonywaniem postanowienia o zabezpieczeniu spadku lub ze sporządzaniem spisu inwentarza;
 - **8a)** administracyjnego organu egzekucyjnego oraz centralnego biura łącznikowego, o którym mowa w art. 9 ustawy z dnia 11 października 2013 r. o wzajemnej pomocy przy dochodzeniu podatków, należności celnych i innych należności pieniężnych (Dz. U. z 2023 r. poz. 2009), w zakresie wykonywania ich ustawowych zadań;
 - **9)** Prezesa Urzędu Regulacji Energetyki – w zakresie niezbędnym do kontroli wykonywania przez przedsiębiorstwa energetyczne oraz inne podmioty obowiązków określonych w ustawie z dnia 10 kwietnia 1997 r. – Prawo energetyczne;
-- **10)** Inspektora Nadzoru Wewnętrznego – jeżeli jest to konieczne dla skutecznego zapobieżenia przestępstwom lub wykrycia ich sprawców i uzyskania dowodów, a także wykrycia i identyfikacji przedmiotów i innych korzyści majątkowych pochodzących z przestępstwa albo ich równowartości, na zasadach i w trybie określonych w art. 11p ustawy z dnia 21 czerwca 1996 r. o szczególnych formach sprawowania nadzoru przez ministra właściwego do spraw wewnętrznych (Dz. U. z 2025 r. poz. 529).
+- **10)** Inspektora Nadzoru Wewnętrznego – jeżeli jest to konieczne dla skutecznego zapobieżenia przestępstwom lub wykrycia ich sprawców i uzyskania dowodów, a także wykrycia i identyfikacji przedmiotów i innych korzyści majątkowych pochodzących z przestępstwa albo ich równowartości, na zasadach i w trybie określonych w art. 11p ustawy z dnia 21 czerwca 1996 r. o szczególnych formach sprawowania nadzoru przez ministra właściwego do spraw wewnętrznych (Dz. U. z 2025 r. poz. 529 oraz z 2026 r. poz. 1281).
 - **11)** (uchylony)
 
 2. Nie narusza obowiązku zachowania tajemnicy zawodowej:
 
-- **1)** przekazywanie, przechowywanie oraz ujawnianie danych w trybie i na warunkach określonych w ustawie z dnia 9 kwietnia 2010 r. o udostępnianiu informacji gospodarczych i wymianie danych gospodarczych (Dz. U. z 2025 r. poz. 85);
+- **1)** przekazywanie, przechowywanie oraz ujawnianie danych w trybie i na warunkach określonych w ustawie z dnia 9 kwietnia 2010 r. o udostępnianiu informacji gospodarczych i wymianie danych gospodarczych (Dz. U. z 2025 r. poz. 85 oraz z 2026 r. poz. 176);
 - **1a)** przekazywanie informacji Komisji, w zakresie niezbędnym do wykonywania zadania określonego w art. 4 ust. 1 pkt 3b ustawy z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym;
-- **2)** przekazywanie informacji przez towarowy dom maklerski lub zagraniczną osobę prawną prowadzącą działalność maklerską w formie oddziału: z 2020 r. poz. 1413), zwanej dalej „ustawą o nadzorze uzupełniającym”,
+- **2)** przekazywanie informacji przez towarowy dom maklerski lub zagraniczną osobę prawną prowadzącą działalność maklerską w formie oddziału: z 2020 r. poz. 1413 oraz z 2026 r. poz. 644), zwanej dalej „ustawą o nadzorze uzupełniającym”,
     - **a)** podmiotowi wiodącemu w rozumieniu art. 4 ust. 5 i 6 ustawy z dnia 15 kwietnia 2005 r. o nadzorze uzupełniającym nad instytucjami kredytowymi, zakładami ubezpieczeń, zakładami reasekuracji i firmami inwestycyjnymi wchodzącymi w skład konglomeratu finansowego (Dz. U.
     - **b)** koordynatorowi w rozumieniu art. 3 pkt 19 ustawy o nadzorze uzupełniającym,
     - **c)** koordynatorowi zagranicznemu w rozumieniu art. 3 pkt 20 ustawy o nadzorze uzupełniającym – w wykonaniu obowiązków określonych ustawą o nadzorze uzupełniającym.
@@ -984,7 +974,7 @@ source: pdf
 
 **Art. 59d.**
 
-1. W przypadku gdy obrót określonymi dwudniowymi kontraktami na rynku kasowym jest dokonywany w okolicznościach wskazujących na możliwość zagrożenia prawidłowego funkcjonowania lub bezpieczeństwa tego obrotu lub naruszenia interesów jego uczestników, na żądanie Komisji, spółka prowadząca platformę aukcyjną zawiesza obrót tymi dwudniowymi kontraktami na rynku kasowym, na okres nie dłuższy niż miesiąc.
+1. W przypadku gdy obrót określonymi dwudniowymi kontraktami na rynku kasowym jest dokonywany w okolicznościach wskazujących na możliwość zagrożenia prawidłowego funkcjonowania lub bezpieczeństwa tego obrotu lub naruszenia interesów jego uczestników, na żądanie Komisji, spółka prowadząca platformę aukcyjną zawiesza obrót tymi dwudniowymi kontraktami na rynku kasowym, na okres niedłuższy niż miesiąc.
 
 2. Na żądanie Komisji, spółka prowadząca platformę aukcyjną wyklucza z obrotu wskazane przez Komisję dwudniowe kontrakty na rynku kasowym, w przypadku gdy obrót nimi zagraża w sposób istotny prawidłowemu funkcjonowaniu obrotu lub bezpieczeństwu obrotu na tej platformie, albo powoduje naruszenie interesów uczestników tego obrotu.
 

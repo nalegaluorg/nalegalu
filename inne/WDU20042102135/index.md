@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2004-08-27 |
 | Data wydania | 2004-09-27 |
-| Ostatnia zmiana | 2026-06-30 |
+| Ostatnia zmiana | 2026-12-09 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20042102135) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2004/2135/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne
@@ -622,7 +622,11 @@ source: pdf
 
 10b. Świadczeniodawca, do którego zgłasza się świadczeniobiorca, ustala kolejność przyjęć, z uwzględnieniem daty zgłoszenia u świadczeniodawcy, który zakończył wykonywanie umowy o udzielanie świadczeń opieki zdrowotnej.
 
-10c. Świadczeniodawca, który zakończył wykonywanie umowy o udzielanie świadczeń opieki zdrowotnej, jest obowiązany wydać świadczeniobiorcy zaświadczenie o wpisaniu na listę oczekujących wraz z podaniem daty zgłoszenia się świadczeniobiorcy. Za wydanie zaświadczenia świadczeniobiorca nie ponosi opłaty. [10d. Fundusz informuje w każdy dostępny sposób świadczeniobiorców wpisanych na listy oczekujących u świadczeniodawcy, który zakończył wykonywanie umowy o udzielanie świadczeń opieki zdrowotnej, o możliwości udzielenia świadczenia opieki zdrowotnej przez innych świadczeniodawców, którzy zawarli umowę o udzielanie świadczeń opieki zdrowotnej, oraz o pierwszym wolnym terminie udzielenia świadczenia.] <10d. Fundusz informuje w każdy dostępny sposób świadczeniobiorców wpisanych na listy oczekujących na udzielenie świadczenia u świadczeniodawcy, który zakończył wykonywanie umowy o udzielanie świadczeń opieki zdrowotnej, o możliwości udzielenia świadczenia opieki zdrowotnej przez innych świadczeniodawców, którzy zawarli umowę o udzielanie świadczeń opieki zdrowotnej, oraz o prognozowanym czasie oczekiwania na udzielenie świadczenia opieki zdrowotnej, o którym mowa w art. 23 ust. 2a.> 10e. W przypadku niezgłoszenia się na ustalony termin udzielenia świadczenia, świadczeniobiorca podlega skreśleniu z listy oczekujących, chyba że uprawdopodobni, że niezgłoszenie się nastąpiło z powodu siły wyższej.
+10c. Świadczeniodawca, który zakończył wykonywanie umowy o udzielanie świadczeń opieki zdrowotnej, jest obowiązany wydać świadczeniobiorcy zaświadczenie o wpisaniu na listę oczekujących wraz z podaniem daty zgłoszenia się świadczeniobiorcy. Za wydanie zaświadczenia świadczeniobiorca nie ponosi opłaty.
+
+10d. Fundusz informuje w każdy dostępny sposób świadczeniobiorców wpisanych na listy oczekujących na udzielenie świadczenia u świadczeniodawcy, który zakończył wykonywanie umowy o udzielanie świadczeń opieki zdrowotnej, o możliwości udzielenia świadczenia opieki zdrowotnej przez innych świadczeniodawców, którzy zawarli umowę o udzielanie świadczeń opieki zdrowotnej, oraz o prognozowanym czasie oczekiwania na udzielenie świadczenia opieki zdrowotnej, o którym mowa w art. 23 ust. 2a.
+
+10e. W przypadku niezgłoszenia się na ustalony termin udzielenia świadczenia, świadczeniobiorca podlega skreśleniu z listy oczekujących, chyba że uprawdopodobni, że niezgłoszenie się nastąpiło z powodu siły wyższej.
 
 10f. Wniosek o przywrócenie na listę oczekujących świadczeniobiorca jest obowiązany zgłosić niezwłocznie, nie później niż w terminie 7 dni od dnia ustania przyczyny niezgłoszenia się na ustalony termin udzielenia świadczenia. W przypadku przywrócenia na listę oczekujących przepis ust. 10b stosuje się odpowiednio. 10fa. W przypadku gdy świadczeniobiorca otrzyma więcej niż jedno skierowanie, o którym mowa w przepisach wydanych na podstawie art. 59aa ust. 2, na takie samo świadczenie opieki zdrowotnej, przepis ust. 10 stosuje się.
 
@@ -667,15 +671,29 @@ source: pdf
 
 - **1)** liczbie świadczeniobiorców wpisanych do kategorii oczekujący, o której mowa w art. 19a ust. 4 pkt 3 lit. b, przekazaną przez świadczeniodawcę;
 - **2)** prognozowanym czasie oczekiwania na udzielenie świadczenia opieki zdrowotnej;
-- **3)** możliwości udzielenia świadczenia przez innych świadczeniodawców, którzy zawarli umowę o udzielanie świadczeń opieki zdrowotnej. <2a. Prognozowany czas oczekiwania na udzielenie świadczenia opieki zdrowotnej Fundusz oblicza co miesiąc dla każdej listy oczekujących na udzielenie świadczenia prowadzonej przez świadczeniodawcę zgodnie z przepisami wydanymi na podstawie art. 190 ust. 1, z wyłączeniem list, o których mowa w art. 20 ust. 12, oddzielnie dla każdej grupy oczekujących wyodrębnionej ze względu na kryteria medyczne, o których mowa w przepisach wydanych na podstawie art. 20 ust. 11, na podstawie średniego rzeczywistego czasu oczekiwania obliczanego i przekazywanego przez świadczeniodawców zgodnie z przepisami wydanymi na podstawie art. 190 ust. 1.> [3. Fundusz informuje świadczeniobiorcę o możliwości udzielenia świadczenia opieki zdrowotnej przez świadczeniodawców, którzy zawarli umowę o udzielanie świadczeń opieki zdrowotnej, średnim czasie oczekiwania na dane świadczenie opieki zdrowotnej oraz o pierwszym wolnym terminie udzielenia świadczenia.] <3. Fundusz informuje świadczeniobiorcę o możliwości udzielenia świadczenia opieki zdrowotnej przez świadczeniodawców, którzy zawarli umowę o udzielanie świadczeń opieki zdrowotnej, oraz o prognozowanym czasie oczekiwania na udzielenie tego świadczenia.> [4. Świadczeniodawca, o którym mowa w art. 20 ust. 1, przekazuje każdego dnia roboczego, z wyłączeniem sobót, niedziel oraz dni ustawowo wolnych od pracy, Funduszowi informację o pierwszym wolnym terminie udzielenia świadczenia według stanu na dzień poprzedzający, z wyłączeniem świadczeń, dla których jest prowadzona lista oczekujących, o której mowa w art. 20 ust. 12, oraz świadczeń, w przypadku których świadczeniodawca może nie wpisywać w harmonogramie przyjęć terminu udzielenia świadczenia, o których mowa w art. 19a ust. 5.
+- **3)** możliwości udzielenia świadczenia przez innych świadczeniodawców, którzy zawarli umowę o udzielanie świadczeń opieki zdrowotnej.
 
-4a. W przypadku ograniczonych możliwości technicznych świadczeniodawcy, Prezes Funduszu może wyrazić zgodę na przekazywanie informacji o pierwszym wolnym terminie udzielenia świadczenia przez świadczeniodawcę raz w tygodniu.
+2a. Prognozowany czas oczekiwania na udzielenie świadczenia opieki zdrowotnej Fundusz oblicza co miesiąc dla każdej listy oczekujących na udzielenie świadczenia prowadzonej przez świadczeniodawcę zgodnie z przepisami wydanymi na podstawie art. 190 ust. 1, z wyłączeniem list, o których mowa w art. 20 ust. 12, oddzielnie dla każdej grupy oczekujących wyodrębnionej ze względu na kryteria medyczne, o których mowa w przepisach wydanych na podstawie art. 20 ust. 11, na podstawie średniego rzeczywistego czasu oczekiwania obliczanego i przekazywanego przez świadczeniodawców zgodnie z przepisami wydanymi na podstawie art. 190 ust. 1.
 
-5. Informację, o której mowa w ust. 4 i 4a, Fundusz publikuje na swojej stronie internetowej, aktualizując ją w dniu przekazania przez danego świadczeniodawcę.] [6. Świadczeniodawca, na umotywowany wniosek Prezesa Funduszu, jest obowiązany dostarczyć niezwłocznie inne niż określone w ust. 9 informacje dotyczące realizacji obowiązków, o których mowa w ust. 1–5, 7 i 8.] <6. Świadczeniodawca, na umotywowany wniosek Prezesa Funduszu, jest obowiązany dostarczyć niezwłocznie inne niż określone w ust. 9 informacje dotyczące realizacji obowiązków, o których mowa w ust. 1 i 2 oraz w art. 20.>
+3. Fundusz informuje świadczeniobiorcę o możliwości udzielenia świadczenia opieki zdrowotnej przez świadczeniodawców, którzy zawarli umowę o udzielanie świadczeń opieki zdrowotnej, oraz o prognozowanym czasie oczekiwania na udzielenie tego świadczenia.
 
-7. W przypadku uzasadnionego podejrzenia niewykonywania lub niewłaściwego wykonywania przez świadczeniodawcę obowiązków, o których mowa w art. 20, Prezes Funduszu przeprowadza kontrolę u tego świadczeniodawcy. [8. Prezes Funduszu tworzy centralny wykaz informacji o liczbie oczekujących na udzielenie świadczenia opieki zdrowotnej i średnim czasie oczekiwania w poszczególnych oddziałach wojewódzkich Funduszu na podstawie informacji, o których mowa w ust. 2, 4 i 4a.] <8. Prezes Funduszu tworzy centralny wykaz informacji o liczbie oczekujących na udzielenie świadczenia opieki zdrowotnej i prognozowanym czasie oczekiwania na udzielenie świadczenia opieki zdrowotnej w poszczególnych oddziałach wojewódzkich Funduszu na podstawie informacji, o których mowa w ust. 2.> [9. Prezes Funduszu udziela świadczeniobiorcom informacji o danych zawartych w wykazie, o którym mowa w ust. 8, oraz informacji, o której mowa w ust. 4 i 4a, w szczególności przez bezpłatną linię telefoniczną.] <9. Prezes Funduszu udziela świadczeniobiorcom informacji o danych zawartych w wykazie, o którym mowa w ust. 8, w szczególności za pośrednictwem bezpłatnej linii telefonicznej.> [10. Prezes Funduszu przekazuje na bieżąco informacje, o których mowa w ust. 4, 4a i 8, do systemu, o którym mowa w art. 7 ust. 1 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia.] <10. Prezes Funduszu przekazuje na bieżąco informacje, o których mowa w ust. 8, do systemu teleinformatycznego, o którym mowa w art. 7 ust. 1 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia.>
+4. (uchylony) 4a. (uchylony)
 
-11. Przepisu ust. 1 nie stosuje się do świadczeniodawców, którzy prowadzą listy oczekujących na udzielenie świadczenia w aplikacji udostępnionej przez Prezesa Funduszu zgodnie z art. 190 ust. 1a. <12. Minister właściwy do spraw zdrowia określi, w drodze rozporządzenia, sposób obliczania prognozowanego czasu oczekiwania na udzielenie świadczenia opieki zdrowotnej, mając na uwadze konieczność zapewnienia świadczeniobiorcy wiarygodnej i przejrzystej informacji o czasie oczekiwania na udzielenie świadczenia opieki zdrowotnej.>
+5. (uchylony)
+
+6. Świadczeniodawca, na umotywowany wniosek Prezesa Funduszu, jest obowiązany dostarczyć niezwłocznie inne niż określone w ust. 9 informacje dotyczące realizacji obowiązków, o których mowa w ust. 1 i 2 oraz w art. 20.
+
+7. W przypadku uzasadnionego podejrzenia niewykonywania lub niewłaściwego wykonywania przez świadczeniodawcę obowiązków, o których mowa w art. 20, Prezes Funduszu przeprowadza kontrolę u tego świadczeniodawcy.
+
+8. Prezes Funduszu tworzy centralny wykaz informacji o liczbie oczekujących na udzielenie świadczenia opieki zdrowotnej i prognozowanym czasie oczekiwania na udzielenie świadczenia opieki zdrowotnej w poszczególnych oddziałach wojewódzkich Funduszu na podstawie informacji, o których mowa w ust. 2.
+
+9. Prezes Funduszu udziela świadczeniobiorcom informacji o danych zawartych w wykazie, o którym mowa w ust. 8, w szczególności za pośrednictwem bezpłatnej linii telefonicznej.
+
+10. Prezes Funduszu przekazuje na bieżąco informacje, o których mowa w ust. 8, do systemu teleinformatycznego, o którym mowa w art. 7 ust. 1 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia.
+
+11. Przepisu ust. 1 nie stosuje się do świadczeniodawców, którzy prowadzą listy oczekujących na udzielenie świadczenia w aplikacji udostępnionej przez Prezesa Funduszu zgodnie z art. 190 ust. 1a.
+
+12. Minister właściwy do spraw zdrowia określi, w drodze rozporządzenia, sposób obliczania prognozowanego czasu oczekiwania na udzielenie świadczenia opieki zdrowotnej, mając na uwadze konieczność zapewnienia świadczeniobiorcy wiarygodnej i przejrzystej informacji o czasie oczekiwania na udzielenie świadczenia opieki zdrowotnej.
 
 **Art. 23a.**
 
@@ -758,7 +776,7 @@ source: pdf
 - **1)** dane, o których mowa w art. 20 ust. 2 pkt 3 lit. b–f oraz h;
 - **2)** dane, o których mowa w art. 4 ust. 3 pkt 1 lit. n oraz o ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia, jeżeli dotyczy;
 - **3)** dane zawarte w skierowaniu, o którym mowa w przepisach wydanych na podstawie art. 30 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta (Dz. U. z 2024 r. poz. 581), a w przypadku świadczeń opieki zdrowotnej udzielanych na podstawie skierowań wystawianych w postaci elektronicznej, o których mowa w art. 59aa ust. 2 – także kod dostępu, o którym mowa w art. 59b ust. 1 pkt 2, oraz numer PESEL, a w przypadku jego braku – serię i numer paszportu lub innego dokumentu potwierdzającego tożsamość, albo klucz dostępu do skierowania, o którym mowa w art. 59b ust. 1 pkt 1;
-- **4)** unikalny numer identyfikujący karty diagnostyki i leczenia onkologicznego, datę wydania decyzji o założeniu karty i rozpoznanie, o których mowa w art. 40 ust. 4 pkt 6 lit. b, g oraz k ustawy z dnia 9 marca 2023 r. o Krajowej Sieci Onkologicznej, oraz wskazanie odpowiedniego etapu diagnostyki onkologicznej lub leczenia onkologicznego określonego w przepisach wydanych na podstawie art. 190 ust. 1, jeżeli dotyczy;
+- **4)** unikalny numer identyfikujący kartę diagnostyki i leczenia onkologicznego, datę wystawienia karty i podejrzenie albo rozpoznanie, o których mowa w art. 40 ust. 4 pkt 4 lit. c tiret pierwsze i drugie i lit. g tiret pierwsze i drugie oraz pkt 9 ustawy z dnia 9 marca 2023 r. o Krajowej Sieci Onkologicznej, oraz wskazanie odpowiedniego etapu diagnostyki onkologicznej lub leczenia onkologicznego określonego w przepisach wydanych na podstawie art. 190 ust. 1, jeżeli dotyczy;
 - **5)** unikalny numer identyfikujący elektroniczną Kartę Opieki Kardiologicznej, o której mowa w art. 40 ust. 1 pkt 6 lit. i ustawy z dnia 4 czerwca 2025 r. o Krajowej Sieci Kardiologicznej, jeżeli dotyczy;
 - **6)** informację o kategorii medycznej, do której świadczeniobiorca został zakwalifikowany zgodnie z kryteriami medycznymi, o których mowa w przepisach wydanych na podstawie art. 20 ust. 11, ustalonej na podstawie skierowania, jeżeli dotyczy, albo o kryteriach medycznych, o których mowa w art. 20 ust. 13 i 15;
 - **7)** inne istotne do przyjęcia zgłoszenia centralnego dane dotyczące stanu zdrowia świadczeniobiorcy lub dane dotyczące świadczenia opieki zdrowotnej, jeżeli dotyczy.
@@ -768,13 +786,14 @@ source: pdf
 - **1)** za pośrednictwem Internetowego Konta Pacjenta, o którym mowa w art. 7a ust. 1 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia, w dowolnym czasie albo
 - **2)** bezpośrednio u świadczeniodawcy, w tym osobiście lub telefonicznie, w dniach i godzinach udzielania świadczeń opieki zdrowotnej przez danego świadczeniodawcę, albo z wykorzystaniem środków komunikacji elektronicznej.
 
-4. Zgłoszenia centralnego na diagnostykę onkologiczną lub leczenie onkologiczne udzielane na podstawie karty diagnostyki i leczenia onkologicznego dokonuje się w sposób, o którym mowa w ust. 3 pkt 2, u świadczeniodawcy udzielającego takich świadczeń opieki zdrowotnej, a w przypadku świadczeniobiorców objętych opieką onkologiczną w rozumieniu art. 2 pkt 9 ustawy z dnia 9 marca 2023 r. o Krajowej Sieci Onkologicznej – również za pośrednictwem infolinii onkologicznej, o której mowa w art. 20 ust. 1 tej ustawy.
+4. (uchylony)
 
 5. Zgłoszenia centralnego można dokonać wyłącznie w sposób określony w ust. 3 pkt 2 w przypadku:
 
 - **1)** wystawienia skierowania w przypadkach, o których mowa w art. 59aa ust. 3;
 - **2)** świadczeń opieki zdrowotnej, o których mowa w art. 57 ust. 2 pkt 8–14;
-- **3)** rejestracji osób, którym świadczenia zdrowotne są udzielane bezpłatnie, bez względu na uprawnienia z tytułu ubezpieczenia zdrowotnego, na podstawie art. 102 pkt 1 i art. 115 § 1 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny wykonawczy.
+- **3)** rejestracji osób, którym świadczenia zdrowotne są udzielane bezpłatnie, bez względu na uprawnienia z tytułu ubezpieczenia zdrowotnego, na podstawie art. 102 pkt 1 i art. 115 § 1 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny wykonawczy;
+- **4)** diagnostyki onkologicznej lub leczenia onkologicznego udzielanego na podstawie karty diagnostyki i leczenia onkologicznego u świadczeniodawcy udzielającego takich świadczeń opieki zdrowotnej.
 
 6. Przy dokonywaniu zgłoszenia centralnego świadczeniobiorca samodzielnie lub za pośrednictwem osoby trzeciej może określić kryteria, które dotyczą w szczególności:
 
@@ -1220,7 +1239,9 @@ source: pdf
 - **2)** adres miejsca zamieszkania świadczeniobiorcy;
 - **3)** dotyczące udzielania oraz finansowania świadczeń opieki zdrowotnej;
 - **4)** stanowisko pracy osoby zatrudnionej u świadczeniodawców, o których mowa w ust. 4, na podstawie umowy o pracę lub świadczącej usługi na podstawie umowy cywilnoprawnej, lub w ramach podwykonawstwa, w zakresie, w jakim dane te dotyczą osób biorących udział w realizacji świadczeń udzielanych w ramach umowy o udzielanie świadczeń opieki zdrowotnej;
-- **5)** zanonimizowane dane o wysokości poszczególnych składowych wynagrodzenia i wymiarze zatrudnienia osoby, o której mowa w pkt 4, oraz kosztów zatrudnienia ponoszonych przez świadczeniodawcę, w zakresie, w jakim dane te dotyczą osób biorących udział w realizacji świadczeń udzielanych w ramach umowy o udzielanie świadczeń opieki zdrowotnej.
+- **5)** dane o wysokości poszczególnych składowych wynagrodzenia i wymiarze zatrudnienia osoby, o której mowa w pkt 4, oraz kosztów zatrudnienia ponoszonych przez świadczeniodawcę, w zakresie, w jakim dane te dotyczą osób biorących udział w realizacji świadczeń udzielanych w ramach umowy o udzielanie świadczeń opieki zdrowotnej;
+- **6)** numer PESEL osoby, o której mowa w pkt 4, a w przypadku jego braku – rodzaj, serię i numer dokumentu potwierdzającego tożsamość tej osoby;
+- **7)** numer prawa wykonywania zawodu osoby, o której mowa w pkt 4 – w przypadku osób, którym nadano ten numer.
 
 3. Podmioty obowiązane do finansowania świadczeń opieki zdrowotnej ze środków publicznych oraz jednostka podległa ministrowi właściwemu do spraw zdrowia właściwa w zakresie systemów informacyjnych ochrony zdrowia udostępniają nieodpłatnie Agencji dane, o których mowa w ust. 2, w celu realizacji zadań Agencji określonych w art. 31n pkt 1–3d i 4a–4g oraz w celu dokonywania analiz na rzecz systemu ochrony zdrowia.
 
@@ -1231,12 +1252,14 @@ source: pdf
 4b. Dane, o których mowa w ust. 4a, obejmują:
 
 - **1)** stanowisko pracy;
-- **2)** zanonimizowane dane o wysokości poszczególnych składowych wynagrodzenia i wymiarze zatrudnienia oraz kosztów zatrudnienia ponoszonych przez świadczeniodawcę, w zakresie, w jakim dane te dotyczą osób biorących udział w realizacji świadczeń udzielanych w ramach umowy o udzielanie świadczeń opieki zdrowotnej;
+- **2)** dane o wysokości poszczególnych składowych wynagrodzenia i wymiarze zatrudnienia oraz kosztów zatrudnienia ponoszonych przez świadczeniodawcę, w zakresie, w jakim dane te dotyczą osób biorących udział w realizacji świadczeń udzielanych w ramach umowy o udzielanie świadczeń opieki zdrowotnej;
+- **2a)** numer PESEL osoby, o której mowa w pkt 2, a w przypadku jego braku – rodzaj, serię i numer dokumentu potwierdzającego tożsamość tej osoby;
+- **2b)** numer prawa wykonywania zawodu osoby, o której mowa w pkt 2 – w przypadku osób, którym nadano ten numer;
 - **3)** dane dotyczące udzielania oraz finansowania świadczeń opieki zdrowotnej.
 
 4c. Wytyczne dotyczące sposobu przekazywania danych, o których mowa w ust. 4a, określa Prezes Agencji i publikuje je w Biuletynie Informacji Publicznej Agencji.
 
-4d. Dane, o których mowa w ust. 4a, są wykorzystywane przez Agencję w celu realizacji zadań określonych w art. 31n pkt 1a, 2c i 4c–4g.
+4d. Dane, o których mowa w ust. 4a i 4b, są wykorzystywane przez Agencję w celu realizacji zadań określonych w art. 31n pkt 1, 1a, 2c i 4b–5.
 
 5. Agencja jest obowiązana do przekazywania danych udostępnianych przez świadczeniodawców ministrowi właściwemu do spraw zdrowia, na jego wniosek.
 
@@ -1319,6 +1342,7 @@ source: pdf
 - **4e)** przygotowywanie propozycji kluczowych zaleceń, o których mowa w art. 5 ust. 1 ustawy z dnia 4 czerwca 2025 r. o Krajowej Sieci Kardiologicznej;
 - **4f)** przygotowywanie obliczeń, o których mowa w art. 35 ust. 2 ustawy z dnia 4 czerwca 2025 r. o Krajowej Sieci Kardiologicznej;
 - **4g)** prowadzenie, na zlecenie ministra właściwego do spraw zdrowia, analiz, o których mowa w art. 59c ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej;
+- **4h)** prowadzenie na zlecenie ministra właściwego do spraw zdrowia prac analitycznych związanych z realizacją celów, o których mowa w art. 27a ust. 2 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej;
 - **5)** realizacja innych zadań zleconych przez ministra właściwego do spraw zdrowia.
 
 **Art. 31o.**
@@ -1341,6 +1365,7 @@ source: pdf
 - **1k)** przekazywanie ministrowi właściwemu do spraw zdrowia propozycji kluczowych zaleceń, o których mowa w art. 5 ust. 1 ustawy z dnia 4 czerwca 2025 r. o Krajowej Sieci Kardiologicznej;
 - **1l)** przekazywanie obliczeń, o których mowa w art. 35 ust. 2 ustawy z dnia 4 czerwca 2025 r. o Krajowej Sieci Kardiologicznej, do Funduszu;
 - **1m)** przekazywanie ministrowi właściwemu do spraw zdrowia analiz, o których mowa w art. 59c ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej;
+- **1n)** przekazywanie ministrowi właściwemu do spraw zdrowia wyników prac analitycznych związanych z realizacją celów, o których mowa w art. 27a ust. 2 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej;
 - **2)** współpraca z Funduszem, Urzędem Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych, organami administracji rządowej i samorządowej oraz podmiotami prowadzącymi w innych krajach działalność w zakresie oceny świadczeń opieki zdrowotnej;
 - **3)** wykonywanie czynności z zakresu prawa pracy w stosunku do pracowników Agencji;
 - **4)** wykonywanie innych zadań zleconych przez ministra właściwego do spraw zdrowia;
@@ -1950,7 +1975,7 @@ source: pdf
 2. Przepisu ust. 1 nie stosuje się do:
 
 - **1)** obowiązkowych szczepień ochronnych;
-- **2)** opieki długoterminowej, jeżeli jej celem jest wspieranie osób potrzebujących pomocy w zakresie wykonywania rutynowych czynności życia codziennego;
+- **2)** świadczeń pielęgnacyjnych i opiekuńczych w ramach opieki długoterminowej, jeżeli ich celem jest wspieranie osób potrzebujących wsparcia w zakresie wykonywania podstawowych czynności życia codziennego;
 - **3)** przydziału i dostępu do narządów przeznaczonych do przeszczepów, obejmujących czynności, o których mowa w art. 3 ust. 3 ustawy z dnia 1 lipca 2005 r. o pobieraniu, przechowywaniu i przeszczepianiu komórek, tkanek i narządów (Dz. U. z 2023 r. poz. 1185).
 
 3. Warunkiem otrzymania zwrotu kosztów jest uzyskanie przez świadczeniobiorcę, przed skorzystaniem ze świadczenia, o którym mowa w ust. 1, podlegającego zwrotowi kosztów, odpowiedniego skierowania lub zlecenia na przejazd środkami transportu sanitarnego, zgodnie z art. 32, art. 33 ust. 1, art. 33a ust. 1, art. 41 lub art. 57–59 oraz przepisami wydanymi na podstawie art. 31d.
@@ -2834,49 +2859,16 @@ source: pdf
 
 #### Rozdział 5 Dokumenty służące do potwierdzenia i weryfikacji prawa do świadczeń opieki zdrowotnej
 
-**Art. 49.**
-
-1. Dokumentem potwierdzającym prawo ubezpieczonego do świadczeń opieki zdrowotnej oraz umożliwiającym potwierdzanie wykonania świadczeń opieki zdrowotnej jest karta ubezpieczenia zdrowotnego.
-
-2. Karta ubezpieczenia zdrowotnego jest kartą typu elektronicznego.
-
-3. Karta ubezpieczenia zdrowotnego zawiera w szczególności następujące dane:
-
-- **1)** imię (imiona) i nazwisko;
-- **2)** datę urodzenia;
-- **3)** numer PESEL, a w przypadku nieposiadania numeru PESEL – numer paszportu lub innego dokumentu potwierdzającego tożsamość;
-- **4)** numer identyfikacyjny instytucji ubezpieczenia zdrowotnego;
-- **5)** dwuznakowy kod ISO 3166-1 dla Rzeczypospolitej Polskiej;
-- **6)** datę ważności karty;
-- **7)** numer identyfikacyjny karty.
-
-4. Funkcję karty ubezpieczenia zdrowotnego może pełnić również inny dokument typu elektronicznego, o ile zawiera dane wskazane w ust. 3 pkt 1–3 oraz spełnia funkcje, o których mowa w ust. 1.
-
-5. Karta ubezpieczenia zdrowotnego może pełnić funkcję Europejskiej Karty Ubezpieczenia Zdrowotnego.
-
-6. Karta ubezpieczenia zdrowotnego jest wydawana bezpłatnie. W przypadku utraty karty ubezpieczenia zdrowotnego za wydanie nowej karty pobiera się opłatę w wysokości 1,5 % minimalnego wynagrodzenia.
-
-7. Prezes Funduszu może, w szczególnie uzasadnionych przypadkach, zwolnić ubezpieczonego z obowiązku ponoszenia opłaty, o której mowa w ust. 6. Przepisy art. 109 i 110 stosuje się odpowiednio.
-
-8. (uchylony)
-
-9. Rada Ministrów określi, w drodze rozporządzenia:
-
-- **1)** wzór karty ubezpieczenia zdrowotnego oraz sposób jej wykonania, uwzględniając przepisy Unii Europejskiej w sprawie wzoru Europejskiej Karty Ubezpieczenia Zdrowotnego,
-- **2)** wzór wniosku o wydanie karty ubezpieczenia zdrowotnego,
-- **3)** szczegółowy zakres danych zawartych na karcie ubezpieczenia zdrowotnego oraz ich format,
-- **4)** tryb wydawania i anulowania karty ubezpieczenia zdrowotnego – uwzględniając konieczność identyfikacji ubezpieczonych, potwierdzania prawa ubezpieczonych do świadczeń opieki zdrowotnej i elektronicznego potwierdzania wykonanych świadczeń, konieczność zapewnienia przejrzystości danych zawartych na karcie ubezpieczenia zdrowotnego oraz sprawność postępowania w sprawie wydawania i anulowania karty ubezpieczenia zdrowotnego.
-
-10. Rozporządzenie, o którym mowa w ust. 9, może także określać dokumenty mogące pełnić funkcję karty ubezpieczenia zdrowotnego, uwzględniając możliwość potwierdzenia przez te dokumenty prawa do świadczeń opieki zdrowotnej oraz funkcję potwierdzenia udzielenia tych świadczeń.
+**Art. 49.** (uchylony)
 
 **Art. 50.**
 
 1. Świadczeniobiorca ubiegający się o udzielenie świadczenia opieki zdrowotnej jest obowiązany przedstawić:
 
-- **1)** kartę ubezpieczenia zdrowotnego – w przypadku ubezpieczonego oraz osób, do których stosuje się art. 67 ust. 4–7;
+- **1)** (uchylony)
 - **2)** dokument, o którym mowa w art. 54 ust. 1 – w przypadku świadczeniobiorcy innego niż ubezpieczony.
 
-2. Przedstawienie przez świadczeniobiorcę dokumentów, o których mowa w ust. 1, nie jest wymagane, jeżeli zostaną spełnione łącznie następujące warunki:
+2. Świadczeniobiorca uzyskuje dostęp do świadczeń opieki zdrowotnej po spełnieniu łącznie następujących warunków:
 
 - **1)** świadczeniobiorca potwierdzi swoją tożsamość przez okazanie dowodu osobistego, paszportu, prawa jazdy, legitymacji szkolnej albo przy użyciu dokumentu mObywatel, o którym mowa w art. 2 pkt 8 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2024 r. poz. 1275 i 1717 oraz z 2025 r. poz. 1019); legitymacja szkolna może być okazana jedynie przez osobę, która nie ukończyła 18. roku życia;
 - **1a)** (uchylony)
@@ -2919,7 +2911,7 @@ source: pdf
 
 16. W przypadku gdy świadczenie opieki zdrowotnej zostało udzielone pomimo braku prawa do świadczeń opieki zdrowotnej w wyniku:
 
-- **1)** posługiwania się kartą ubezpieczenia zdrowotnego albo innym dokumentem potwierdzającym prawo do świadczeń opieki zdrowotnej przez osobę, która utraciła to prawo w okresie ważności karty albo innego dokumentu, albo 1a) potwierdzenia prawa do świadczeń w sposób określony w ust. 3 osób, o których mowa w art. 52 ust. 1, albo
+- **1)** posługiwania się dokumentem potwierdzającym prawo do świadczeń opieki zdrowotnej przez osobę, która utraciła to prawo w okresie ważności tego dokumentu, albo 1a) potwierdzenia prawa do świadczeń w sposób określony w ust. 3 osób, o których mowa w art. 52 ust. 1, albo
 - **2)** złożenia oświadczenia, o którym mowa w ust. 2a albo 6 – osoba, której udzielono świadczenia opieki zdrowotnej, jest obowiązana do uiszczenia kosztów tego świadczenia, z wyłączeniem osoby, której udzielono świadczenia, o którym mowa w art. 15 ust. 2 pkt 1.
 
 17. Obowiązku, o którym mowa w ust. 16, nie stosuje się do osoby, która w chwili przedstawienia innego dokumentu potwierdzającego prawo do świadczeń opieki zdrowotnej albo złożenia oświadczenia o przysługującym jej prawie do świadczeń opieki zdrowotnej działała w usprawiedliwionym błędnym przekonaniu, że posiada prawo do świadczeń opieki zdrowotnej.
@@ -2958,7 +2950,7 @@ source: pdf
 
 2. (uchylony)
 
-3. Przepisy wydane na podstawie art. 49 ust. 9 pkt 4 stosuje się odpowiednio.
+3. (uchylony)
 
 **Art. 52.**
 
@@ -5315,7 +5307,8 @@ source: pdf
 - **19)** zatwierdzanie planu naprawczego, o którym mowa w art. 18 ust. 3 ustawy z dnia 9 marca 2023 r. o Krajowej Sieci Onkologicznej;
 - **20)** finansowanie świadczeń opieki onkologicznej w ramach Krajowej Sieci Onkologicznej, o której mowa w art. 3 ust. 1 ustawy z dnia 9 marca 2023 r. o Krajowej Sieci Onkologicznej;
 - **21)** finansowanie ryczałtu dla Krajowego Ośrodka Monitorującego i Wojewódzkich Ośrodków Monitorujących, o którym mowa w art. 36 ustawy z dnia 9 marca 2023 r. o Krajowej Sieci Onkologicznej;
-- **22)** monitorowanie jakości opieki onkologicznej prowadzonej przez podmioty wchodzące w skład Krajowej Sieci Onkologicznej, o której mowa w art. 3 ust. 1 ustawy z dnia 9 marca 2023 r. o Krajowej Sieci Onkologicznej;
+- **22)** monitorowanie, we współpracy z Krajowym Ośrodkiem Monitorującym, o którym mowa w art. 22 ust. 1 ustawy z dnia 9 marca 2023 r. o Krajowej Sieci Onkologicznej, jakości opieki onkologicznej w ramach Krajowej Sieci Onkologicznej;
+- **22a)** weryfikacja osiągnięcia przez podmioty lecznicze zakwalifikowane do Krajowej Sieci Onkologicznej, o której mowa w art. 3 ust. 1 ustawy z dnia 9 marca 2023 r. o Krajowej Sieci Onkologicznej, wartości minimalnej i docelowej wskaźników jakości opieki onkologicznej;
 - **23)** monitorowanie wskaźników jakości opieki zdrowotnej, o których mowa w art. 4 ust. 1 ustawy z dnia 16 czerwca 2023 r. o jakości w opiece zdrowotnej i bezpieczeństwie pacjenta;
 - **24)** finansowanie świadczeń opieki zdrowotnej udzielanych w zakresie opieki kardiologicznej w ramach Krajowej Sieci Kardiologicznej, o której mowa w art. 3 ust. 1 ustawy z dnia 4 czerwca 2025 r. o Krajowej Sieci Kardiologicznej;
 - **25)** finansowanie ryczałtu, o którym mowa w art. 35 ust. 1 ustawy z dnia 4 czerwca 2025 r. o Krajowej Sieci Kardiologicznej;
@@ -5607,9 +5600,11 @@ source: pdf
 - **37)** kontrolowanie bieżącej działalności oddziału wojewódzkiego Funduszu we wszystkich dziedzinach jego działalności;
 - **38)** dokonywanie okresowych analiz skarg i wniosków wnoszonych przez ubezpieczonych, z wyłączeniem spraw podlegających nadzorowi medycznemu;
 - **39)** wydawanie i publikowanie na stronie internetowej Funduszu, nie rzadziej niż raz na 6 miesięcy jednolitych tekstów zarządzeń Prezesa określających warunki realizacji umów o udzielanie świadczeń opieki zdrowotnej oraz publikowanie na stronie internetowej Funduszu tekstów ujednoliconych tych zarządzeń, niezwłocznie po dokonaniu w nich zmian;
-- **40)** kwalifikacja podmiotów wykonujących działalność leczniczą na dany poziom zabezpieczenia opieki onkologicznej Krajowej Sieci Onkologicznej określony w art. 3 ust. 2 ustawy z dnia 9 marca 2023 r. o Krajowej Sieci Onkologicznej na zasadach określonych w tej ustawie;
+- **40)** kwalifikacja podmiotów leczniczych na dany poziom zabezpieczenia opieki onkologicznej Krajowej Sieci Onkologicznej określony w art. 3 ust. 2 ustawy z dnia 9 marca 2023 r. o Krajowej Sieci Onkologicznej na zasadach określonych w tej ustawie;
 - **41)** ogłaszanie i zmiana wykazu świadczeniodawców zakwalifikowanych do Krajowej Sieci Onkologicznej, o którym mowa w art. 9 ust. 4 ustawy z dnia 9 marca 2023 r. o Krajowej Sieci Onkologicznej;
+- **41a)** ogłaszanie wyników weryfikacji, o której mowa w art. 18 ust. 1 ustawy z dnia 9 marca 2023 r. o Krajowej Sieci Onkologicznej, w Biuletynie Informacji Publicznej;
 - **42)** weryfikacja spełniania przez podmioty lecznicze zakwalifikowane do Krajowej Sieci Onkologicznej, o której mowa w art. 3 ust. 1 ustawy z dnia 9 marca 2023 r. o Krajowej Sieci Onkologicznej, kryteriów warunkujących przynależność do danego poziomu zabezpieczenia opieki onkologicznej na zasadach określonych w tej ustawie;
+- **42a)** zatwierdzanie planu naprawczego Krajowej Sieci Onkologicznej, o którym mowa w art. 18 ust. 3 ustawy z dnia 9 marca 2023 r. o Krajowej Sieci Onkologicznej;
 - **43)** publikowanie rocznego raportu, o którym mowa w art. 26 ust. 1 pkt 3 ustawy z dnia 9 marca 2023 r. o Krajowej Sieci Onkologicznej, w podziale na województwa w Biuletynie Informacji Publicznej Funduszu;
 - **44)** ustalanie rocznego ryczałtu, o którym mowa w art. 36 ustawy z dnia 9 marca 2023 r. o Krajowej Sieci Onkologicznej;
 - **45)** kwalifikacja podmiotów leczniczych na jeden z trzech poziomów zabezpieczenia opieki kardiologicznej Krajowej Sieci Kardiologicznej, o których mowa w art. 7–9 ustawy z dnia 4 czerwca 2025 r. o Krajowej Sieci Kardiologicznej, na zasadach określonych w tej ustawie;
@@ -6827,7 +6822,7 @@ source: pdf
 5. W przypadku, o którym mowa w ust. 4, Prezes Funduszu może, na wniosek świadczeniodawcy, zawrzeć z nim umowę obejmującą:
 
 - **1)** udzielanie świadczeń opieki zdrowotnej w ramach profilu odpowiadającego wykreślonemu profilowi systemu zabezpieczenia, realizowanego w trybie hospitalizacji planowej albo trybie leczenia jednego dnia, określonym w przepisach wydanych na podstawie art. 31d, na okres do końca obowiązywania wykazu, o którym mowa w art. 95n ust. 1, która, na wniosek świadczeniodawcy, obejmuje również udzielanie świadczeń opieki zdrowotnej z zakresu ambulatoryjnej opieki specjalistycznej realizowanych w poradniach przyszpitalnych oraz świadczeń opieki zdrowotnej realizowanych w ramach programów lekowych, odpowiadających wykreślonemu profilowi systemu zabezpieczenia;
-- **2)** udzielanie świadczeń opieki zdrowotnej w zakresie opieki długoterminowej w trybie stacjonarnym, na okres do końca obowiązywania wykazu, o którym mowa w art. 95n ust. 1, jeżeli jest to zgodne ze sporządzonym przez tego świadczeniodawcę programem naprawczym, zatwierdzonym na podstawie art. 59a ust. 5 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej.
+- **2)** udzielanie świadczeń pielęgnacyjnych i opiekuńczych w ramach opieki długoterminowej w trybie stacjonarnym, na okres do końca obowiązywania wykazu, o którym mowa w art. 95n ust. 1, jeżeli jest to zgodne ze sporządzonym przez tego świadczeniodawcę programem naprawczym, zatwierdzonym na podstawie art. 59a ust. 5 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej.
 
 6. W przypadkach, o których mowa w ust. 4 i 5, Prezes Funduszu dokonuje odpowiednich zmian w wykazie, o którym mowa w art. 95n ust. 1.
 
@@ -7382,7 +7377,10 @@ source: pdf
 
 7. Dane oraz informacje, o których mowa w ust. 3, mogą być udostępniane, na podstawie pisemnej umowy, podmiotom biorącym udział w realizacji programów polityki zdrowotnej lub programów wieloletnich ustanowionych na podstawie art. 136 ust. 2 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych w zakresie, o którym mowa w ust. 1 pkt 3–5.
 
-8. Fundusz przekazuje do systemu teleinformatycznego, o którym mowa w art. 7 ust. 1 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia, dane oraz informacje, o których mowa w ust. 3, pozwalające na dokonywanie oceny spełniania przez świadczeniobiorców kryteriów włączenia do programu zdrowotnego, w celu weryfikacji dopuszczalności dokonania zgłoszenia centralnego na świadczenie opieki zdrowotnej realizowane w ramach programu zdrowotnego.
+8. Fundusz przekazuje do systemu teleinformatycznego, o którym mowa w art. 7 ust. 1 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia, dane oraz informacje, o których mowa w ust. 3:
+
+- **1)** pozwalające na dokonywanie oceny spełniania przez świadczeniobiorców kryteriów włączenia do programu zdrowotnego w celu weryfikacji dopuszczalności dokonania zgłoszenia centralnego na świadczenie opieki zdrowotnej realizowane w ramach programu zdrowotnego;
+- **2)** dotyczące udzielonych i planowanych świadczeń opieki zdrowotnej realizowanych w ramach programów zdrowotnych obejmujących profilaktykę zdrowotną świadczeniobiorców w celu zapewnienia tym świadczeniobiorcom świadczeń gwarantowanych realizowanych w ramach podstawowej opieki zdrowotnej lub programów zdrowotnych.
 
 **Art. 189.**
 
@@ -7393,6 +7391,12 @@ source: pdf
 3. (uchylony)
 
 **Art. 189a.** Fundusz przekazuje wojewodzie oraz marszałkowi województwa zbiorcze informacje o świadczeniach opieki zdrowotnej udzielonych świadczeniobiorcom zamieszkującym na terenie województwa przez świadczeniodawców udzielających świadczeń na terenie województwa, niezbędne do realizacji zadań określonych w ustawie.
+
+**Art. 189b.**
+
+1. Fundusz przekazuje koordynatorowi do spraw opieki długoterminowej, o którym mowa w art. 8 ust. 2 ustawy z dnia 11 czerwca 2026 r. o osobach starszych i koordynacji opieki długoterminowej (Dz. U. poz. 986), informacje o świadczeniodawcach udzielających świadczeń pielęgnacyjnych i opiekuńczych w ramach opieki długoterminowej, świadczeń opiekuńczo-leczniczych psychiatrycznych i pielęgnacyjno-opiekuńczych psychiatrycznych z zakresu opieki psychiatrycznej i leczenia uzależnień oraz świadczeń w ramach opieki hospicyjnej i paliatywnej, niezbędne do realizacji zadań przez koordynatora.
+
+2. Minister właściwy do spraw zdrowia, po zasięgnięciu opinii Prezesa Funduszu, określi, w drodze rozporządzenia, minimalny zakres informacji, o których mowa w ust. 1, oraz sposób i terminy ich przekazywania, uwzględniając zakres zadań realizowanych przez koordynatora oraz konieczność zapewnienia jednolitości przekazywanych informacji.
 
 **Art. 190.**
 
@@ -7574,13 +7578,7 @@ source: pdf
 
 4. Do czasu złożenia oświadczenia, o którym mowa w ust. 2 pkt 5, Fundusz wykonuje uprawnienia Narodowego Funduszu Zdrowia, utworzonego na podstawie ustawy, o której mowa w art. 251, w zakresie, w jakim ten fundusz wykonywał te uprawnienia do dnia wejścia w życie ustawy.
 
-**Art. 240.**
-
-1. Do czasu wydania ubezpieczonemu karty ubezpieczenia zdrowotnego dowodem ubezpieczenia zdrowotnego jest każdy dokument, który potwierdza uprawnienia do świadczeń opieki zdrowotnej, w szczególności dokument potwierdzający opłacanie składek na ubezpieczenie zdrowotne.
-
-2. W przypadku emerytów i rencistów dokumentem potwierdzającym opłacanie składek na ubezpieczenie zdrowotne, o którym mowa w ust. 1, jest dokument potwierdzający kwotę przekazanej emerytury lub renty, w tym w szczególności odcinek przekazu lub wyciąg.
-
-3. W przypadku emerytów i rencistów dokumentem potwierdzającym fakt objęcia ubezpieczeniem zdrowotnym może być legitymacja emeryta (rencisty) wydawana na podstawie odrębnych przepisów.
+**Art. 240.** (uchylony)
 
 **Art. 241.** Fundusz finansuje świadczenia opieki zdrowotnej na podstawie art. 97 ust. 3 pkt 3 udzielone po dniu wejścia w życie ustawy.
 

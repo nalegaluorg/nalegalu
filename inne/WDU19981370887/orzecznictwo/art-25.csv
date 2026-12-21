@@ -2,6 +2,8 @@ saos_id|date|court|case_number|type|score|saos_url
 95560|2011-08-02|SN|II UK 5/11|Wyrok|78|https://www.saos.org.pl/judgments/95560
 83448|2005-05-25|SN|I UK 265/04|Wyrok|78|https://www.saos.org.pl/judgments/83448
 82916|2004-10-13|SN|II UK 489/03|Wyrok|78|https://www.saos.org.pl/judgments/82916
+551490|2025-12-16|SO|III AUa 313/25|Wyrok|56|https://www.saos.org.pl/judgments/551490
+551489|2025-09-15|SO|III AUa 28/25|Wyrok|56|https://www.saos.org.pl/judgments/551489
 542880|2025-07-07|SO|III AUa 147/25|Wyrok|56|https://www.saos.org.pl/judgments/542880
 538428|2025-06-30|SO|III AUa 76/25|Wyrok|56|https://www.saos.org.pl/judgments/538428
 538424|2025-04-30|SO|III AUa 483/24|Wyrok|56|https://www.saos.org.pl/judgments/538424
@@ -44,6 +46,7 @@ saos_id|date|court|case_number|type|score|saos_url
 1281|2012-10-17|SO|III AUa 321/12|Wyrok|56|https://www.saos.org.pl/judgments/1281
 1780|2012-03-15|SO|III AUa 1683/11|Wyrok|56|https://www.saos.org.pl/judgments/1780
 406644|2020-01-10|SO|III AUa 406/19|Uzasadnienie|42|https://www.saos.org.pl/judgments/406644
+555570|2026-09-25|SO|VII U 165/26|Wyrok|40|https://www.saos.org.pl/judgments/555570
 512034|2024-07-26|SO|VII U 1758/23|Wyrok|40|https://www.saos.org.pl/judgments/512034
 512056|2024-05-23|SO|VII U 249/24|Wyrok|40|https://www.saos.org.pl/judgments/512056
 511899|2023-11-15|SO|VII U 1159/23|Wyrok|40|https://www.saos.org.pl/judgments/511899
@@ -67,6 +70,10 @@ saos_id|date|court|case_number|type|score|saos_url
 151788|2014-12-09|SO|V U 2612/14|Wyrok|40|https://www.saos.org.pl/judgments/151788
 74665|2014-11-25|SO|V U 2609/14|Wyrok|40|https://www.saos.org.pl/judgments/74665
 133756|2014-11-20|SO|VIII U 2144/13|Wyrok|40|https://www.saos.org.pl/judgments/133756
+555432|2026-11-04|SO|VIII U 1635/26|Uzasadnienie|27|https://www.saos.org.pl/judgments/555432
+554701|2026-10-06|SO|VIII U 2969/26|Uzasadnienie|27|https://www.saos.org.pl/judgments/554701
+551283|2026-07-07|SO|VIII U 2167/26|Uzasadnienie|27|https://www.saos.org.pl/judgments/551283
+550672|2026-04-29|SO|VIII U 2465/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/550672
 542658|2025-12-18|SO|VIII U 1442/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/542658
 542595|2025-12-15|SO|VIII U 2443/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/542595
 542832|2025-11-21|SO|VIII U 636/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/542832

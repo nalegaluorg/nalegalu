@@ -23,7 +23,7 @@ source: pdf
 | Status | akt posiada tekst jednolity |
 | W mocy | tak |
 | Data ogłoszenia | 1993-01-07 |
-| Ostatnia zmiana | 2025-04-09 |
+| Ostatnia zmiana | 2026-07-20 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19930170078) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1993/78/text.pdf) |
 
 **Art. 1.**

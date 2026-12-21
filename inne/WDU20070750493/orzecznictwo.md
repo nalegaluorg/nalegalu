@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 13 kwietnia 2007 r. o zapobieganiu szkodom w środowisku i ich naprawie*
 
 Łącznie: **7** orzeczeń
-(pominięto 6 orzeczeń sądów rejonowych)
+(pominięto 7 orzeczeń sądów rejonowych)
 
 ## art. 2 (1)
 

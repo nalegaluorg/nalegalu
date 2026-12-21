@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 17 maja 1989 r. Prawo geodezyjne i kartograficzne.*
 
-Łącznie: **220** orzeczeń
-(pominięto 392 orzeczeń sądów rejonowych)
+Łącznie: **223** orzeczeń
+(pominięto 397 orzeczeń sądów rejonowych)
 
 ## art. 1 (1)
 
@@ -190,10 +190,11 @@ Orzeczenia powołujące: *Ustawa z dnia 17 maja 1989 r. Prawo geodezyjne i karto
 
 - 2018-03-06 | SO | [III Ca 1702/17](https://www.saos.org.pl/judgments/348327) | Uzasadnienie
 
-## art. 29 (14)
+## art. 29 (15)
 
 - 2016-02-17 | SN | [III CSK 61/15](https://www.saos.org.pl/judgments/244644) | Postanowienie
 - 2018-09-19 | SO | [II K 333/16](https://www.saos.org.pl/judgments/359028) | Wyrok
+- 2023-11-09 | SO | [I Ca 221/23](https://www.saos.org.pl/judgments/548836) | Postanowienie
 - 2020-12-13 | SO | [I Ns 545/19](https://www.saos.org.pl/judgments/491922) | Postanowienie
 - 2020-01-24 | SO | [I Ns 614/18](https://www.saos.org.pl/judgments/403898) | Postanowienie
 - 2018-03-15 | SO | [I Ns 170/17](https://www.saos.org.pl/judgments/338808) | Postanowienie
@@ -207,20 +208,21 @@ Orzeczenia powołujące: *Ustawa z dnia 17 maja 1989 r. Prawo geodezyjne i karto
 - 2015-06-03 | SO | [III Ca 880/14](https://www.saos.org.pl/judgments/174613) | Uzasadnienie
 - 2015-03-24 | SO | [I Ns 20/12](https://www.saos.org.pl/judgments/237150) | Uzasadnienie
 
-## art. 30 (10)
+## art. 30 (11)
 
 - 1999-06-09 | SN | [III RN 15/99](https://www.saos.org.pl/judgments/79089) | Wyrok ★
 - 2010-09-17 | SN | [II CZ 63/10](https://www.saos.org.pl/judgments/92920) | Postanowienie
 - 2000-12-12 | SN | [V CKN 162/00](https://www.saos.org.pl/judgments/80188) | Postanowienie
 - 2018-01-04 | SO | [I ACa 555/17](https://www.saos.org.pl/judgments/331754) | Wyrok
 - 2018-09-19 | SO | [II K 333/16](https://www.saos.org.pl/judgments/359028) | Wyrok
+- 2023-11-09 | SO | [I Ca 221/23](https://www.saos.org.pl/judgments/548836) | Postanowienie
 - 2020-01-24 | SO | [I Ns 614/18](https://www.saos.org.pl/judgments/403898) | Postanowienie
 - 2014-09-26 | SO | [II Ca 1103/14](https://www.saos.org.pl/judgments/71010) | Postanowienie
 - 2021-03-22 | SO | [III Ca 2123/19](https://www.saos.org.pl/judgments/457208) | Uzasadnienie
 - 2018-11-08 | SO | [IV Ca 397/18](https://www.saos.org.pl/judgments/365117) | Uzasadnienie
 - 2017-10-20 | SO | [I Ns 225/12](https://www.saos.org.pl/judgments/314342) | Uzasadnienie
 
-## art. 31 (25)
+## art. 31 (26)
 
 - 2013-10-23 | SN | [IV CSK 19/13](https://www.saos.org.pl/judgments/103233) | Wyrok ★
 - 2011-08-24 | SN | [IV CSK 596/10](https://www.saos.org.pl/judgments/95635) | Postanowienie
@@ -229,6 +231,7 @@ Orzeczenia powołujące: *Ustawa z dnia 17 maja 1989 r. Prawo geodezyjne i karto
 - 2016-06-24 | SO | [II Ca 938/16](https://www.saos.org.pl/judgments/247637) | Wyrok
 - 2014-10-16 | SO | [V Ca 565/14](https://www.saos.org.pl/judgments/69990) | Wyrok
 - 2013-12-19 | SO | [II Ca 525/13](https://www.saos.org.pl/judgments/33141) | Wyrok
+- 2023-11-09 | SO | [I Ca 221/23](https://www.saos.org.pl/judgments/548836) | Postanowienie
 - 2022-06-22 | SO | [I Ca 147/22](https://www.saos.org.pl/judgments/519738) | Postanowienie
 - 2020-12-13 | SO | [I Ns 545/19](https://www.saos.org.pl/judgments/491922) | Postanowienie
 - 2020-01-24 | SO | [I Ns 614/18](https://www.saos.org.pl/judgments/403898) | Postanowienie
@@ -281,13 +284,14 @@ Orzeczenia powołujące: *Ustawa z dnia 17 maja 1989 r. Prawo geodezyjne i karto
 - 2020-06-25 | SO | [I C 634/19](https://www.saos.org.pl/judgments/444795) | Uzasadnienie
 - 2018-11-08 | SO | [IV Ca 397/18](https://www.saos.org.pl/judgments/365117) | Uzasadnienie
 
-## art. 34 (20)
+## art. 34 (21)
 
 - 1999-06-09 | SN | [III RN 15/99](https://www.saos.org.pl/judgments/79089) | Wyrok ★
 - 2010-09-17 | SN | [II CZ 63/10](https://www.saos.org.pl/judgments/92920) | Postanowienie
 - 2007-11-30 | SN | [IV CSK 267/07](https://www.saos.org.pl/judgments/164943) | Postanowienie
 - 2018-08-02 | SO | [II Ca 653/18](https://www.saos.org.pl/judgments/362816) | Wyrok
 - 2016-06-24 | SO | [II Ca 938/16](https://www.saos.org.pl/judgments/247637) | Wyrok
+- 2023-11-09 | SO | [I Ca 221/23](https://www.saos.org.pl/judgments/548836) | Postanowienie
 - 2020-01-24 | SO | [I Ns 614/18](https://www.saos.org.pl/judgments/403898) | Postanowienie
 - 2018-12-12 | SO | [II Ca 1243/18](https://www.saos.org.pl/judgments/430839) | Postanowienie
 - 2016-12-20 | SO | [I Ns 96/15](https://www.saos.org.pl/judgments/283462) | Postanowienie
@@ -351,7 +355,7 @@ Orzeczenia powołujące: *Ustawa z dnia 17 maja 1989 r. Prawo geodezyjne i karto
 - 2020-01-24 | SO | [I Ns 614/18](https://www.saos.org.pl/judgments/403898) | Postanowienie
 - 2018-11-08 | SO | [IV Ca 397/18](https://www.saos.org.pl/judgments/365117) | Uzasadnienie
 
-## art. 39 (12)
+## art. 39 (13)
 
 - 2024-07-29 | SO | [III APa 25/23](https://www.saos.org.pl/judgments/504609) | Uzasadnienie
 - 2021-12-22 | SO | [VIII C 423/21](https://www.saos.org.pl/judgments/462635) | Wyrok
@@ -361,6 +365,7 @@ Orzeczenia powołujące: *Ustawa z dnia 17 maja 1989 r. Prawo geodezyjne i karto
 - 2022-06-22 | SO | [I Ca 147/22](https://www.saos.org.pl/judgments/519738) | Postanowienie
 - 2020-01-24 | SO | [I Ns 614/18](https://www.saos.org.pl/judgments/403898) | Postanowienie
 - 2018-12-28 | SO | [I Ns 718/16](https://www.saos.org.pl/judgments/366728) | Postanowienie
+- 2025-06-13 | SO | [VII K 46/25](https://www.saos.org.pl/judgments/550662) | Uzasadnienie
 - 2022-12-19 | SO | [III Ca 309/22](https://www.saos.org.pl/judgments/506510) | Uzasadnienie
 - 2020-12-22 | SO | [II Ca 1297/20](https://www.saos.org.pl/judgments/465284) | Uzasadnienie
 - 2018-11-08 | SO | [IV Ca 397/18](https://www.saos.org.pl/judgments/365117) | Uzasadnienie
@@ -462,7 +467,7 @@ Orzeczenia powołujące: *Ustawa z dnia 17 maja 1989 r. Prawo geodezyjne i karto
 
 - 2016-05-25 | SO | [I ACz 237/16](https://www.saos.org.pl/judgments/227058) | Postanowienie
 
-## (ogólnie) (39)
+## (ogólnie) (40)
 
 - 2022-10-10 | SO | [I AGa 151/20](https://www.saos.org.pl/judgments/494902) | Wyrok
 - 2021-08-16 | SO | [I AGa 127/20](https://www.saos.org.pl/judgments/447532) | Wyrok
@@ -494,6 +499,7 @@ Orzeczenia powołujące: *Ustawa z dnia 17 maja 1989 r. Prawo geodezyjne i karto
 - 2014-02-19 | SO | [II Ca 2124/13](https://www.saos.org.pl/judgments/47089) | Postanowienie
 - 2013-12-05 | SO | [IV Ca 493/13](https://www.saos.org.pl/judgments/28879) | Postanowienie
 - 2013-11-22 | SO | [II Ca 699/12](https://www.saos.org.pl/judgments/38847) | Postanowienie
+- 2026-09-04 | SO | [III Ca 959/26](https://www.saos.org.pl/judgments/552261) | Uzasadnienie
 - 2024-04-12 | SO | [III Ca 1373/22](https://www.saos.org.pl/judgments/533722) | Uzasadnienie
 - 2019-05-10 | SO | [III Ca 2043/18](https://www.saos.org.pl/judgments/389939) | Uzasadnienie
 - 2017-06-13 | SO | [III Ca 266/17](https://www.saos.org.pl/judgments/299570) | Uzasadnienie

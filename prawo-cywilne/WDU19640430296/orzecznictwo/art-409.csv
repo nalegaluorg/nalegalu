@@ -128,6 +128,7 @@ saos_id|date|court|case_number|type|score|saos_url
 12530|2013-05-21|SO|III AUa 1280/12|Wyrok|56|https://www.saos.org.pl/judgments/12530
 7941|2013-03-20|SO|III AUa 1276/12|Wyrok|56|https://www.saos.org.pl/judgments/7941
 1984|2012-07-26|SO|III APa 14/12|Wyrok|56|https://www.saos.org.pl/judgments/1984
+551484|2025-10-30|SO|III AUa 232/25|Postanowienie|47|https://www.saos.org.pl/judgments/551484
 532067|2025-04-28|SO|III AUa 402/24|Postanowienie|47|https://www.saos.org.pl/judgments/532067
 492023|2022-11-16|SO|III AUa 10/22|Postanowienie|47|https://www.saos.org.pl/judgments/492023
 410166|2020-01-15|SO|III AUa 261/18|Postanowienie|47|https://www.saos.org.pl/judgments/410166
@@ -183,6 +184,8 @@ saos_id|date|court|case_number|type|score|saos_url
 151787|2014-12-09|SO|V U 2519/14|Wyrok|40|https://www.saos.org.pl/judgments/151787
 62144|2014-09-04|SO|II C 268/14|Wyrok|40|https://www.saos.org.pl/judgments/62144
 5291|2012-12-12|SO|V U 1566/12|Wyrok|40|https://www.saos.org.pl/judgments/5291
+554920|2026-09-24|SO|II Ca 2061/26|Postanowienie|31|https://www.saos.org.pl/judgments/554920
+550151|2026-04-28|SO|VII Ca 185/26|Postanowienie|31|https://www.saos.org.pl/judgments/550151
 449215|2021-09-30|SO|II Ca 1691/21|Postanowienie|31|https://www.saos.org.pl/judgments/449215
 431255|2020-11-30|SO|II Ca 1765/20|Postanowienie|31|https://www.saos.org.pl/judgments/431255
 360652|2018-01-08|SO|II Ca 1006/17|Postanowienie|31|https://www.saos.org.pl/judgments/360652
@@ -195,6 +198,7 @@ saos_id|date|court|case_number|type|score|saos_url
 55454|2014-07-18|SO|V Ca 799/14|Postanowienie|31|https://www.saos.org.pl/judgments/55454
 146879|2014-05-15|SO|II Ca 1369/13|Postanowienie|31|https://www.saos.org.pl/judgments/146879
 42343|2014-04-02|SO|VI Ga 263/13|Postanowienie|31|https://www.saos.org.pl/judgments/42343
+548542|2026-06-16|SO|VIII Pa 2/26|Uzasadnienie|27|https://www.saos.org.pl/judgments/548542
 532613|2025-08-19|SO|VIII Pa 106/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/532613
 480235|2022-08-02|SO|III Ca 699/21|Uzasadnienie|27|https://www.saos.org.pl/judgments/480235
 475122|2022-07-08|SO|VIII U 555/22|Uzasadnienie|27|https://www.saos.org.pl/judgments/475122

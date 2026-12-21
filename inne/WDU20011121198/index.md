@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2001-09-06 |
 | Data wydania | 2001-10-08 |
-| Ostatnia zmiana | 2026-01-27 |
+| Ostatnia zmiana | 2026-07-28 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20011121198) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2001/1198/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -202,7 +202,9 @@ source: pdf
 
 **Art. 9e.** (uchylony)
 
-**Art. 10.** [1. Informacja publiczna, która nie została udostępniona w Biuletynie Informacji Publicznej lub portalu danych, jest udostępniana na wniosek.] <1. Informacja publiczna, która nie została udostępniona w:
+**Art. 10.**
+
+1. Informacja publiczna, która nie została udostępniona w:
 
 - **1)** Biuletynie Informacji Publicznej,
 - **2)** portalu danych,

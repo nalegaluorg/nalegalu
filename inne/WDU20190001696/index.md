@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2019-07-19 |
 | Data wydania | 2019-09-05 |
-| Ostatnia zmiana | 2025-07-02 |
+| Ostatnia zmiana | 2026-09-21 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20190001696) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2019/1696/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne

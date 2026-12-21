@@ -31,9 +31,8 @@ source: pdf
 
 - **1)** w art. 2: Urz. Polskie wydanie specjalne, rozdz. 3, t. 37, str. 92, z późn. zm.);”,
     - **a)** w ust. 2 po pkt 6 dodaje się pkt 6a w brzmieniu: „6a) zwłok zwierząt, w zakresie uregulowanym przepisami rozporządzenia (WE) nr 1774/2002 Parlamentu Europejskiego i Rady z dnia 3 października 2002 r. ustanawiającego przepisy sanitarne dotyczące produktów ubocznych pochodzenia zwierzęcego nieprzeznaczonych do spożycia przez ludzi (Dz. Urz. WE 273 z 10.10.2002, str. 1, z późn. zm.; Dz.
-    - **b)** w ust. 3 pkt 9 otrzymuje brzmienie: „9) ustawy z dnia 29 czerwca 2007 r. o międzynarodowym przemieszczaniu odpadów (Dz. U. Nr 124, poz. 859 oraz z 2010 r. Nr 28, poz.
+    - **b)** w ust. 3 pkt 9 otrzymuje brzmienie: „9) ustawy z dnia 29 czerwca 2007 r. o międzynarodowym przemieszczaniu odpadów (Dz. U. Nr 124, poz. 859 oraz z 2010 r. Nr 28, poz. 145).”;
 
-- **145)** .”;
 - **2)** w art. 3 w ust. 3:
     - **a)** pkt 4 otrzymuje brzmienie: „4) odpadach komunalnych – rozumie się przez to odpady powstające w gospodarstwach domowych, z wyłączeniem pojazdów wycofanych z eksploatacji, a także odpady niezawierające odpadów niebezpiecznych pochodzące od innych wytwórców odpadów, które ze względu na swój charakter lub skład są podobne do odpadów powstających w gospodarstwach domowych;”,
     - **b)** pkt 8a otrzymuje brzmienie: „8a) odpadach z wypadków – rozumie się przez to odpady powstające podczas prowadzenia akcji ratowniczej lub gaśniczej, z wyłączeniem:

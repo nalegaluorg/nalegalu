@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 30 maja 1989 r. o izbach gospodarczych.*
 
 Łącznie: **16** orzeczeń
-(pominięto 2 orzeczeń sądów rejonowych)
+(pominięto 3 orzeczeń sądów rejonowych)
 
 ## art. 1 (3)
 

@@ -2,11 +2,12 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 5 lipca 1996 r. o doradztwie podatkowym.*
 
-Łącznie: **28** orzeczeń
+Łącznie: **29** orzeczeń
 (pominięto 18 orzeczeń sądów rejonowych)
 
-## art. 2 (8)
+## art. 2 (9)
 
+- 2025-09-24 | SO | [III AUa 219/24](https://www.saos.org.pl/judgments/551482) | Wyrok
 - 2024-08-28 | SO | [I AGa 12/24](https://www.saos.org.pl/judgments/531513) | Wyrok
 - 2023-02-15 | SO | [I AGa 182/22](https://www.saos.org.pl/judgments/483674) | Wyrok
 - 2020-02-14 | SO | [VII AGa 1764/18](https://www.saos.org.pl/judgments/412396) | Wyrok

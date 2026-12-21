@@ -6,7 +6,7 @@ publisher: DU
 year: 2026
 pos: 177
 act_type: Ustawa
-status: obowiązujący
+status: akt objęty tekstem jednolitym
 domain: null
 source: pdf
 ---
@@ -20,11 +20,11 @@ source: pdf
 | Adres publikacyjny | Dz.U. 2026 poz. 177 |
 | ISAP | WDU20260000177 |
 | Typ aktu | Ustawa |
-| Status | obowiązujący |
+| Status | akt objęty tekstem jednolitym |
 | W mocy | tak |
 | Data ogłoszenia | 2026-01-09 |
 | Data wydania | 2026-02-17 |
-| Ostatnia zmiana | 2026-02-20 |
+| Ostatnia zmiana | 2026-12-17 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000177) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/177/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 21 sierpnia 1997 r. o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne (Dz. U. z 2025 r. poz. 499 oraz z 2026 r. poz. 160) wprowadza się następujące zmiany:

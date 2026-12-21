@@ -1,7 +1,9 @@
 saos_id|date|court|case_number|type|score|saos_url
 110344|2011-03-22|TK|SK 13/08|Wyrok|98|https://www.saos.org.pl/judgments/110344
 245527|2015-05-28|SN|III CSK 290/14|Wyrok|78|https://www.saos.org.pl/judgments/245527
+553902|2026-04-14|SO|I ACa 1840/25|Wyrok|56|https://www.saos.org.pl/judgments/553902
 539086|2024-12-31|SO|III AUa 1287/23|Wyrok|56|https://www.saos.org.pl/judgments/539086
+554554|2024-10-30|SO|I ACa 2576/24|Wyrok|56|https://www.saos.org.pl/judgments/554554
 529107|2024-09-16|SO|I ACa 3040/23|Wyrok|56|https://www.saos.org.pl/judgments/529107
 504985|2024-01-25|SO|III AUa 429/22|Wyrok|56|https://www.saos.org.pl/judgments/504985
 504799|2023-11-21|SO|III AUa 161/23|Wyrok|56|https://www.saos.org.pl/judgments/504799
@@ -164,6 +166,7 @@ saos_id|date|court|case_number|type|score|saos_url
 5491|2013-02-08|SO|I ACz 28/13|Postanowienie|47|https://www.saos.org.pl/judgments/5491
 3821|2013-01-15|SO|I ACz 2056/12|Postanowienie|47|https://www.saos.org.pl/judgments/3821
 396779|2018-10-15|SO|I ACa 262/17|Uzasadnienie|42|https://www.saos.org.pl/judgments/396779
+557145|2026-11-10|SO|IV P 28/26|Wyrok|40|https://www.saos.org.pl/judgments/557145
 475921|2022-06-24|SO|VII U 1099/20|Wyrok|40|https://www.saos.org.pl/judgments/475921
 481576|2022-05-25|SO|I C 1720/21|Wyrok|40|https://www.saos.org.pl/judgments/481576
 466893|2020-12-10|SO|IV U 1907/18|Wyrok|40|https://www.saos.org.pl/judgments/466893
@@ -199,6 +202,7 @@ saos_id|date|court|case_number|type|score|saos_url
 170564|2014-10-03|SO|XV Ca 663/14|Wyrok|40|https://www.saos.org.pl/judgments/170564
 188373|2014-06-30|SO|VII U 515/13|Wyrok|40|https://www.saos.org.pl/judgments/188373
 7412|2013-01-14|SO|II Ca 662/12|Wyrok|40|https://www.saos.org.pl/judgments/7412
+551187|2026-05-28|SO|VIII U 446/26|Uzasadnienie|27|https://www.saos.org.pl/judgments/551187
 535423|2025-05-14|SO|VIII U 2508/24|Uzasadnienie|27|https://www.saos.org.pl/judgments/535423
 524539|2024-09-13|SO|VIII U 597/24|Uzasadnienie|27|https://www.saos.org.pl/judgments/524539
 390312|2019-05-14|SO|III Ca 1684/18|Uzasadnienie|27|https://www.saos.org.pl/judgments/390312

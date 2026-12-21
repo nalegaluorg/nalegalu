@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 2 grudnia 2009 r. o izbach lekarskich*
 
-Łącznie: **59** orzeczeń
+Łącznie: **60** orzeczeń
 (pominięto 19 orzeczeń sądów rejonowych)
 
 ## art. 2 (6)
@@ -14,7 +14,7 @@ Orzeczenia powołujące: *Ustawa z dnia 2 grudnia 2009 r. o izbach lekarskich*
 - 2010-09-30 | TK | [Ts 148/10](https://www.saos.org.pl/judgments/109951) | Postanowienie ★
 - 2010-09-30 | TK | [Ts 147/10](https://www.saos.org.pl/judgments/109950) | Postanowienie ★
 
-## art. 5 (7)
+## art. 5 (8)
 
 - 2014-07-30 | TK | [Tw 14/12](https://www.saos.org.pl/judgments/160490) | Postanowienie ★
 - 2014-06-25 | TK | [K 22/13](https://www.saos.org.pl/judgments/206459) | Postanowienie ★
@@ -23,6 +23,7 @@ Orzeczenia powołujące: *Ustawa z dnia 2 grudnia 2009 r. o izbach lekarskich*
 - 2011-05-19 | TK | [Tw 40/10](https://www.saos.org.pl/judgments/110892) | Postanowienie ★
 - 2010-09-09 | SN | [III SO 16/10](https://www.saos.org.pl/judgments/92902) | Postanowienie ★
 - 2016-02-11 | SN | [SDI 71/15](https://www.saos.org.pl/judgments/244552) | Postanowienie
+- 2026-08-06 | SO | [IV Ka 649/26](https://www.saos.org.pl/judgments/552130) | Uzasadnienie
 
 ## art. 6 (1)
 

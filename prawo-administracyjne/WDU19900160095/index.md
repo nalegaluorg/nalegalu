@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1990-03-08 |
 | Data wydania | 1990-03-19 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-10-29 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19900160095) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1990/95/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -381,7 +381,7 @@ source: pdf
 
 **Art. 10b.**
 
-1. Wspólną obsługę mogą prowadzić urząd gminy, inna jednostka organizacyjna gminy, jednostka organizacyjna związku międzygminnego, jednostka organizacyjna związku powiatowo-gminnego albo spółka, o której mowa w art. 9 ust. 1 ustawy z dnia 20 grudnia 1996 r. o gospodarce komunalnej, w tym spółka prawa handlowego powołana w celu prowadzenia wspólnej obsługi, zwane dalej „jednostkami obsługującymi”.
+1. Wspólną obsługę mogą prowadzić urząd gminy, inna jednostka organizacyjna gminy, jednostka organizacyjna związku międzygminnego, jednostka organizacyjna związku powiatowo-gminnego albo spółka, o której mowa w art. 9 ust. 1 ustawy z dnia 20 grudnia 1996 r. o gospodarce komunalnej, w tym spółka prawa handlowego powołana w celu prowadzenia wspólnej obsługi, a w przypadku gmin wchodzących w skład związku metropolitalnego – jednostka organizacyjna związku metropolitalnego, zwane dalej „jednostkami obsługującymi”.
 
 2. Rada gminy w odniesieniu do jednostek obsługiwanych, o których mowa w art. 10a pkt 1, określa, w drodze uchwały, w szczególności:
 
@@ -1128,9 +1128,7 @@ source: pdf
 
 **Art. 36.**
 
-1. Organem uchwałodawczym w sołectwie jest zebranie wiejskie, a wykonawczym – sołtys. Działalność sołtysa wspomaga rada sołecka.
-
-2. Sołtys oraz członkowie rady sołeckiej wybierani są w głosowaniu tajnym, bezpośrednim, spośród nieograniczonej liczby kandydatów, przez stałych mieszkańców sołectwa uprawnionych do głosowania.
+1. Organem uchwałodawczym w sołectwie jest zebranie wiejskie, a wykonawczym – sołtys. Działalność sołtysa wspomaga rada sołecka. [2. Sołtys oraz członkowie rady sołeckiej wybierani są w głosowaniu tajnym, bezpośrednim, spośród nieograniczonej liczby kandydatów, przez stałych mieszkańców sołectwa uprawnionych do głosowania.] <2. Sołtys oraz członkowie rady sołeckiej wybierani są w głosowaniu tajnym, bezpośrednim, spośród nieograniczonej liczby kandydatów stale zamieszkujących na obszarze tego sołectwa i mających prawo wybieralności do rady gminy, na obszarze której położone jest to sołectwo, przez stałych mieszkańców tego sołectwa uprawnionych do głosowania.>
 
 3. Sołtys korzysta z ochrony prawnej przysługującej funkcjonariuszom publicznym.
 
@@ -1138,11 +1136,11 @@ source: pdf
 
 1. Organem uchwałodawczym w dzielnicy (osiedlu) jest rada o liczbie członków ustalonej według art. 17, niewięcej jednak niż 21.
 
-2. Organem wykonawczym w dzielnicy (osiedlu) jest zarząd. Na czele zarządu stoi przewodniczący.
+2. Organem wykonawczym w dzielnicy (osiedlu) jest zarząd. Na czele zarządu stoi przewodniczący. <Członków zarządu wybiera rada dzielnicy (osiedla) spośród kandydatów mających prawo wybieralności do rady gminy, na obszarze której położona jest jednostka pomocnicza.>
 
 3. Przewodniczący zarządu korzysta z ochrony prawnej przysługującej funkcjonariuszom publicznym.
 
-4. Statut osiedla może ustalić, że w osiedlu organem uchwałodawczym jest ogólne zebranie mieszkańców. Ogólne zebranie wybiera zarząd osiedla; art. 36 ust. 2 stosuje się odpowiednio.
+4. Statut osiedla może ustalić, że w osiedlu organem uchwałodawczym jest ogólne zebranie mieszkańców. [Ogólne zebranie wybiera zarząd osiedla; art. 36 ust. 2 stosuje się odpowiednio.] <5. Członkowie rady dzielnicy (osiedla) i zarządu osiedla, w którym organem uchwałodawczym jest ogólne zebranie mieszkańców, wybierani są w głosowaniu tajnym, bezpośrednim, spośród nieograniczonej liczby kandydatów mających prawo wybieralności do rady gminy, na obszarze której położona jest jednostka pomocnicza, przez stałych mieszkańców odpowiednio dzielnicy albo osiedla uprawnionych do głosowania.>
 
 **Art. 37a.** Przewodniczący organu wykonawczego jednostki pomocniczej może uczestniczyć w pracach rady gminy na zasadach określonych w statucie gminy, bez prawa udziału w głosowaniu. Przewodniczący rady gminy jest każdorazowo zobowiązany do zawiadamiania, na takich samych zasadach jak radnych, przewodniczącego organu wykonawczego jednostki pomocniczej o sesji rady gminy oraz posiedzeniach jej komisji.
 
@@ -1163,6 +1161,22 @@ source: pdf
 3. Konwent obraduje na posiedzeniach, którym przewodniczy wójt.
 
 4. W zarządzeniu, o którym mowa w ust. 1, wójt określa zakres działania konwentu i tryb jego działania oraz może określić zasady wypłacania diety i zwrotu kosztów podróży przysługujących przewodniczącym organów wykonawczych jednostek pomocniczych za udział w posiedzeniach konwentu.
+
+**Art. 37e.**
+
+1. Wygaśnięcie mandatu członka organu jednostki pomocniczej gminy, o którym mowa w art. 36 i art. 37, następuje w przypadku:
+
+- **1)** śmierci;
+- **2)** złożenia pisemnej rezygnacji z pełnionej funkcji;
+- **3)** utraty prawa wybieralności do rady gminy, na której obszarze znajduje się jednostka pomocnicza, lub jego braku w dniu wyborów.
+
+2. W przypadku określonym w ust. 1 pkt 2 wygaśnięcie mandatu następuje z dniem doręczenia radzie gminy pisemnej rezygnacji albo z dniem określonym w tej rezygnacji.
+
+3. W przypadku określonym w ust. 1 pkt 3 wygaśnięcie mandatu stwierdza, w drodze uchwały, rada gminy w terminie 3 miesięcy od dnia powzięcia informacji o powstaniu przyczyny wygaśnięcia mandatu. Wygaśnięcie mandatu następuje z dniem podjęcia uchwały.
+
+4. Przed podjęciem uchwały, o której mowa w ust. 3, członkowi organu jednostki pomocniczej gminy należy umożliwić złożenie wyjaśnień.
+
+5. W przypadku wygaśnięcia mandatu członka organu jednostki pomocniczej gminy zasady i tryb obsadzenia wygasłego mandatu określa statut jednostki pomocniczej gminy.
 
 **Art. 38.** Odrębności ustroju gmin, które wykonują zadania o szczególnym charakterze, określają właściwe ustawy. Dotyczy to w szczególności gmin uzdrowiskowych.
 

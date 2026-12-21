@@ -2,15 +2,15 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 23 sierpnia 2007 r. o przeciwdziałaniu nieuczciwym praktykom rynkowym*
 
-Łącznie: **468** orzeczeń
-(pominięto 988 orzeczeń sądów rejonowych)
+Łącznie: **474** orzeczeń
+(pominięto 1010 orzeczeń sądów rejonowych)
 
 ## art. 1 (2)
 
 - 2015-02-10 | SO | [VI ACa 591/14](https://www.saos.org.pl/judgments/156844) | Wyrok
 - 2021-07-30 | SO | [III Ca 962/20](https://www.saos.org.pl/judgments/458890) | Uzasadnienie
 
-## art. 2 (94)
+## art. 2 (96)
 
 - 2015-04-16 | SN | [III SK 24/14](https://www.saos.org.pl/judgments/168853) | Wyrok ★
 - 2014-03-04 | SN | [III SK 34/13](https://www.saos.org.pl/judgments/104619) | Wyrok ★
@@ -22,6 +22,7 @@ Orzeczenia powołujące: *Ustawa z dnia 23 sierpnia 2007 r. o przeciwdziałaniu 
 - 2014-12-10 | SN | [III SK 35/14](https://www.saos.org.pl/judgments/167679) | Postanowienie
 - 2014-05-15 | SN | [III SK 75/13](https://www.saos.org.pl/judgments/165821) | Postanowienie
 - 2025-04-09 | SO | [I ACa 2779/23](https://www.saos.org.pl/judgments/545991) | Wyrok
+- 2024-06-06 | SO | [I AGa 221/22](https://www.saos.org.pl/judgments/555136) | Wyrok
 - 2024-04-29 | SO | [I ACa 1657/22](https://www.saos.org.pl/judgments/493744) | Wyrok
 - 2024-04-11 | SO | [I ACa 190/22](https://www.saos.org.pl/judgments/525287) | Wyrok
 - 2022-12-14 | SO | [I ACa 533/22](https://www.saos.org.pl/judgments/494285) | Wyrok
@@ -82,6 +83,7 @@ Orzeczenia powołujące: *Ustawa z dnia 23 sierpnia 2007 r. o przeciwdziałaniu 
 - 2011-02-22 | SO | [I ACa 667/10](https://www.saos.org.pl/judgments/3495) | Wyrok
 - 2011-02-09 | SO | [VI ACa 694/10](https://www.saos.org.pl/judgments/1233) | Wyrok
 - 2016-05-19 | SO | [VI ACa 541/15](https://www.saos.org.pl/judgments/236322) | Uzasadnienie
+- 2024-12-18 | SO | [I C 1400/24](https://www.saos.org.pl/judgments/549875) | Wyrok
 - 2023-09-25 | SO | [VIII C 139/23](https://www.saos.org.pl/judgments/512396) | Wyrok
 - 2023-08-17 | SO | [VIII C 151/23](https://www.saos.org.pl/judgments/512404) | Wyrok
 - 2021-10-14 | SO | [VII U 1132/21](https://www.saos.org.pl/judgments/452871) | Wyrok
@@ -142,7 +144,7 @@ Orzeczenia powołujące: *Ustawa z dnia 23 sierpnia 2007 r. o przeciwdziałaniu 
 - 2019-03-05 | SO | [III Ca 1973/18](https://www.saos.org.pl/judgments/384265) | Uzasadnienie
 - 2017-09-05 | SO | [III Ca 874/17](https://www.saos.org.pl/judgments/307444) | Uzasadnienie
 
-## art. 4 (207)
+## art. 4 (208)
 
 - 2015-04-16 | SN | [III SK 24/14](https://www.saos.org.pl/judgments/168853) | Wyrok ★
 - 2015-04-09 | SN | [III SK 47/14](https://www.saos.org.pl/judgments/168794) | Wyrok ★
@@ -161,6 +163,7 @@ Orzeczenia powołujące: *Ustawa z dnia 23 sierpnia 2007 r. o przeciwdziałaniu 
 - 2024-06-11 | SO | [I ACa 1384/22](https://www.saos.org.pl/judgments/526109) | Wyrok
 - 2024-04-29 | SO | [I ACa 1657/22](https://www.saos.org.pl/judgments/493744) | Wyrok
 - 2024-04-11 | SO | [I ACa 190/22](https://www.saos.org.pl/judgments/525287) | Wyrok
+- 2024-03-29 | SO | [I ACa 240/22](https://www.saos.org.pl/judgments/555585) | Wyrok
 - 2024-03-11 | SO | [V ACa 87/21](https://www.saos.org.pl/judgments/509864) | Wyrok
 - 2024-03-07 | SO | [I ACa 563/22](https://www.saos.org.pl/judgments/521730) | Wyrok
 - 2023-05-30 | SO | [I ACa 1433/22](https://www.saos.org.pl/judgments/516374) | Wyrok
@@ -727,11 +730,13 @@ Orzeczenia powołujące: *Ustawa z dnia 23 sierpnia 2007 r. o przeciwdziałaniu 
 - 2015-07-08 | SO | [VI ACa 831/15](https://www.saos.org.pl/judgments/187551) | Wyrok
 - 2014-01-22 | SO | [VI ACa 761/13](https://www.saos.org.pl/judgments/49212) | Wyrok
 
-## art. 12 (166)
+## art. 12 (169)
 
 - 2013-09-27 | SN | [I CSK 739/12](https://www.saos.org.pl/judgments/102934) | Wyrok ★
 - 2015-03-04 | SN | [IV CZ 111/14](https://www.saos.org.pl/judgments/168503) | Postanowienie
 - 2013-04-17 | SN | [V CZ 124/12](https://www.saos.org.pl/judgments/101519) | Postanowienie
+- 2026-05-13 | SO | [I ACa 2427/23](https://www.saos.org.pl/judgments/556813) | Wyrok
+- 2026-04-17 | SO | [I ACa 532/23](https://www.saos.org.pl/judgments/555523) | Wyrok
 - 2025-08-21 | SO | [I ACa 1602/22](https://www.saos.org.pl/judgments/542616) | Wyrok
 - 2025-07-29 | SO | [I ACa 2991/23](https://www.saos.org.pl/judgments/532919) | Wyrok
 - 2025-07-09 | SO | [I ACa 1576/22](https://www.saos.org.pl/judgments/542615) | Wyrok
@@ -828,6 +833,7 @@ Orzeczenia powołujące: *Ustawa z dnia 23 sierpnia 2007 r. o przeciwdziałaniu 
 - 2015-01-20 | SO | [VI ACa 457/14](https://www.saos.org.pl/judgments/173057) | Wyrok
 - 2014-06-03 | SO | [VI ACa 1382/13](https://www.saos.org.pl/judgments/58473) | Wyrok
 - 2022-05-27 | SO | [I ACa 708/21](https://www.saos.org.pl/judgments/492228) | Uzasadnienie
+- 2025-07-28 | SO | [II Ca 1249/24](https://www.saos.org.pl/judgments/555406) | Wyrok
 - 2024-12-17 | SO | [XIV C 736/21](https://www.saos.org.pl/judgments/525616) | Wyrok
 - 2024-10-08 | SO | [XIV C 48/21](https://www.saos.org.pl/judgments/523243) | Wyrok
 - 2023-10-04 | SO | [I C 797/23](https://www.saos.org.pl/judgments/499380) | Wyrok

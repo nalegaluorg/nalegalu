@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2006-08-25 |
 | Data wydania | 2006-09-27 |
-| Ostatnia zmiana | 2026-05-06 |
+| Ostatnia zmiana | 2026-11-02 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20061711225) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2006/1225/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne i objaśnienia określeń ustawowych
@@ -46,15 +46,15 @@ source: pdf
 3. Ustawa reguluje również:
 
 - **1)** zasady sprzedaży, reklamy i promocji środków spożywczych,
-- **2)** wymagania w zakresie żywienia dzieci i młodzieży w ramach żywienia zbiorowego – w przedszkolach, innych formach wychowania przedszkolnego, szkołach, z wyłączeniem szkół dla dorosłych, branżowych szkół II stopnia oraz szkół policealnych, a także w placówkach systemu oświaty, o których mowa w art. 2 pkt 3, 7 i 8 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2023 r. poz. 900), zwanych dalej „jednostkami systemu oświaty”.
+- **2)** wymagania w zakresie żywienia dzieci i młodzieży w ramach żywienia zbiorowego – w przedszkolach, innych formach wychowania przedszkolnego, szkołach, z wyłączeniem szkół dla dorosłych, branżowych szkół II stopnia oraz szkół policealnych, a także w placówkach systemu oświaty, o których mowa w art. 2 pkt 3, 7 i 8 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2026 r. poz. 820, 904, 982, 1036 i 1123), zwanych dalej „jednostkami systemu oświaty”.
 
 **Art. 2.**
 
 1. Ustawy nie stosuje się do:
 
 - **1)** środków spożywczych produkowanych, przetwarzanych i przechowywanych w gospodarstwie domowym na potrzeby własne oraz do własnego spożycia w tym gospodarstwie;
-- **2)** żywności pochodzenia zwierzęcego w zakresie uregulowanym w rozporządzeniu (WE) nr 853/2004 Parlamentu Europejskiego i Rady z dnia 29 kwietnia 2004 r. ustanawiającym szczególne przepisy dotyczące higieny w odniesieniu do żywności pochodzenia zwierzęcego (Dz. Urz. UE L 139 z 30.04.2004, str. 55; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 3, t. 45, str. 14), zwanym dalej „rozporządzeniem nr 853/2004”, rozporządzeniu (WE) nr 854/2004 Parlamentu Europejskiego i Rady z dnia 29 kwietnia 2004 r. ustanawiającym szczególne przepisy dotyczące organizacji urzędowych kontroli w odniesieniu do produktów pochodzenia zwierzęcego przeznaczonych do spożycia przez ludzi (Dz. Urz. UE L 139 z 30.04.2004, str. 206; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 3, t. 45, str. 75) i w ustawie z dnia 16 grudnia 2005 r. o produktach pochodzenia zwierzęcego (Dz. U. z 2023 r. poz. 872);
-- **3)** artykułów rolno-spożywczych w zakresie jakości handlowej tych artykułów określonej przepisami ustawy z dnia 21 grudnia 2000 r. o jakości handlowej artykułów rolno-spożywczych (Dz. U. z 2022 r. poz. 1688, 2185 i 2254 oraz z 2023 r. poz. 177, 412 i 588).
+- **2)** żywności pochodzenia zwierzęcego w zakresie uregulowanym w rozporządzeniu (WE) nr 853/2004 Parlamentu Europejskiego i Rady z dnia 29 kwietnia 2004 r. ustanawiającym szczególne przepisy dotyczące higieny w odniesieniu do żywności pochodzenia zwierzęcego (Dz. Urz. UE L 139 z 30.04.2004, str. 55; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 3, t. 45, str. 14), zwanym dalej „rozporządzeniem nr 853/2004”, rozporządzeniu (WE) nr 854/2004 Parlamentu Europejskiego i Rady z dnia 29 kwietnia 2004 r. ustanawiającym szczególne przepisy dotyczące organizacji urzędowych kontroli w odniesieniu do produktów pochodzenia zwierzęcego przeznaczonych do spożycia przez ludzi (Dz. Urz. UE L 139 z 30.04.2004, str. 206; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 3, t. 45, str. 75) i w ustawie z dnia 16 grudnia 2005 r. o produktach pochodzenia zwierzęcego (Dz. U. z 2026 r. poz. 981);
+- **3)** artykułów rolno-spożywczych w zakresie jakości handlowej tych artykułów określonej przepisami ustawy z dnia 21 grudnia 2000 r. o jakości handlowej artykułów rolno-spożywczych (Dz. U. z 2023 r. poz. 1980 oraz z 2026 r. poz. 1154).
 
 2. Ustawy nie stosuje się do osób zbierających indywidualnie grzyby rosnące w warunkach naturalnych, objęte wykazem określonym na podstawie art. 44 pkt 1.
 
@@ -125,7 +125,7 @@ source: pdf
 - **41)** system analizy zagrożeń i krytycznych punktów kontroli (Hazard Analysis and Critical Control Points), zwany dalej „systemem HACCP” – postępowanie mające na celu zapewnienie bezpieczeństwa żywności przez identyfikację i oszacowanie skali zagrożeń z punktu widzenia wymagań zdrowotnych żywności oraz ryzyka wystąpienia zagrożeń podczas przebiegu wszystkich etapów produkcji i obrotu żywnością; system ten ma również na celu określenie metod eliminacji lub ograniczania zagrożeń oraz ustalenie działań korygujących;
 - **42)** system wczesnego ostrzegania o niebezpiecznej żywności i paszach (Rapid Alert System for Food and Feed), zwany dalej „systemem RASFF” – postępowanie organów urzędowej kontroli żywności i innych podmiotów realizujących zadania z zakresu bezpieczeństwa żywności, zgodnie z zasadami określonymi w art. 50– 52 rozporządzenia nr 178/2002;
 - **43)** środek spożywczy specjalnego przeznaczenia żywieniowego – środek spożywczy, który ze względu na specjalny skład lub sposób przygotowania wyraźnie różni się od środków spożywczych powszechnie spożywanych i zgodnie z informacją zamieszczoną na opakowaniu jest wprowadzany do obrotu z przeznaczeniem do zaspokajania szczególnych potrzeb żywieniowych:
-    - **a)** osób, których procesy trawienia i metabolizmu są zachwiane lub osób, które ze względu na specjalny stan fizjologiczny mogą odnieść szczególne korzyści z kontrolowanego spożycia określonych substancji zawartych w żywności – taki środek spożywczy może być określany jako „dietetyczny”,
+    - **a)** osób, których procesy trawienia i metabolizmu są zachwiane lub osób, które ze względu na specjalny stan fizjo-logiczny mogą odnieść szczególne korzyści z kontrolowanego spożycia określonych substancji zawartych w żywności – taki środek spożywczy może być określany jako „dietetyczny”,
     - **b)** zdrowych niemowląt i małych dzieci w wieku od roku do 3 lat;
 
 - **44)** środek spożywczy szkodliwy dla zdrowia lub życia człowieka – środek spożywczy, którego spożycie w warunkach normalnych i zgodnie z przeznaczeniem może spowodować negatywne skutki dla zdrowia lub życia człowieka, w szczególności, jeżeli:
@@ -150,7 +150,7 @@ source: pdf
     - **a)** naturalnej wody mineralnej lub soli mineralnych zawierających co najmniej jeden składnik mający znaczenie fizjologiczne, taki jak: sód, magnez, wapń, chlorki, siarczany, wodorowęglany lub węglany do wody źródlanej albo
     - **b)** wody źródlanej lub soli mineralnych, o których mowa w lit. a, do naturalnej wody mineralnej;
 
-- **51a)** woda źródlana – wodę podziemną wydobywaną jednym lub kilkoma otworami naturalnymi lub wierconymi, pierwotnie czystą pod względem chemicznym i mikrobiologicznym, nieróżniącą się właściwościami i składem mineralnym od wody przeznaczonej do spożycia przez ludzi określonej w przepisach ustawy z dnia 7 czerwca 2001 r. o zbiorowym zaopatrzeniu w wodę i zbiorowym odprowadzaniu ścieków (Dz. U. z 2023 r. poz. 537);
+- **51a)** woda źródlana – wodę podziemną wydobywaną jednym lub kilkoma otworami naturalnymi lub wierconymi, pierwotnie czystą pod względem chemicznym i mikrobiologicznym, nieróżniącą się właściwościami i składem mineralnym od wody przeznaczonej do spożycia przez ludzi określonej w przepisach ustawy z dnia 7 czerwca 2001 r. o zbiorowym zaopatrzeniu w wodę i zbiorowym odprowadzaniu ścieków (Dz. U. z 2024 r. poz. 757 oraz z 2026 r. poz. 605);
 - **52)** wprowadzanie żywności do obrotu – wprowadzanie na rynek w rozumieniu art. 3 pkt 8 rozporządzenia nr 178/2002;
 - **53)** (uchylony)
 - **54)** zakład – przedsiębiorstwo spożywcze w rozumieniu art. 3 pkt 2 rozporządzenia nr 178/2002;
@@ -473,9 +473,9 @@ source: pdf
 
 2. Podstawą wprowadzenia do obrotu środków, o których mowa w ust. 1, jest zapotrzebowanie wystawione przez lekarza w podmiocie wykonującym działalność leczniczą na środek spożywczy specjalnego przeznaczenia żywieniowego stosowany w podmiocie wykonującym działalność leczniczą lub stosowany poza podmiotem wykonującym działalność leczniczą, którego zasadność wystawienia została potwierdzona przez konsultanta z danej dziedziny medycyny.
 
-2a. Zapotrzebowanie, o którym mowa w ust. 2, składa się do ministra właściwego do spraw zdrowia za pośrednictwem Systemu Obsługi Importu Docelowego, o którym mowa w art. 31c ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia (Dz. U. z 2022 r. poz. 1555, 2280 i 2705 oraz z 2023 r. poz. 650), zwanego dalej „SOID”.
+2a. Zapotrzebowanie, o którym mowa w ust. 2, składa się do ministra właściwego do spraw zdrowia za pośrednictwem Systemu Obsługi Importu Docelowego, o którym mowa w art. 31c ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia (Dz. U. z 2026 r. poz. 208, 252, 791 i 1007), zwanego dalej „SOID”.
 
-2b. Założenie konta w SOID następuje na zasadach przewidzianych w art. 4ab ust. 1, 3, 5 i 6 ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne (Dz. U. z 2022 r. poz. 2301 oraz z 2023 r. poz. 605 i 650).
+2b. Założenie konta w SOID następuje na zasadach przewidzianych w art. 4ab ust. 1, 3, 5 i 6 ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne (Dz. U. z 2026 r. poz. 612, 791, 1004 i 1079).
 
 2c. Zapotrzebowania, o których mowa w ust. 2, podpisują odpowiednio:
 
@@ -488,7 +488,7 @@ source: pdf
     - **a)** nazwę (firmę) łącznie z nazwą jednostki organizacyjnej lub nazwą komórki organizacyjnej, jeżeli dotyczy,
     - **b)** numer identyfikacji podatkowej (NIP),
     - **c)** numer wpisu do rejestru podmiotów wykonujących działalność leczniczą,
-    - **d)** resortowy kod identyfikacyjny jednostki organizacyjnej lub komórki organizacyjnej, o którym mowa w art. 105 ust. 4a ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2022 r. poz. 633, z późn. zm. ), jeżeli dotyczy,
+    - **d)** resortowy kod identyfikacyjny jednostki organizacyjnej lub komórki organizacyjnej, o którym mowa w art. 105 ust. 4a ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2026 r. poz. 156 i 972), jeżeli dotyczy,
     - **e)** dane adresowe,
     - **f)** adres poczty elektronicznej, na który zostanie wysłana informacja o rozpatrzeniu zapotrzebowania;
 
@@ -564,9 +564,9 @@ source: pdf
 
 3. Przepisu ust. 1 nie stosuje się do środków spożywczych specjalnego przeznaczenia żywieniowego, które z uwagi na bezpieczeństwo ich stosowania oraz wielkość obrotu powinny być wprowadzone do obrotu z uwzględnieniem obowiązków wynikających z art. 29.
 
-4. Przepisu ust. 1 nie stosuje się również do środka spożywczego specjalnego przeznaczenia żywieniowego, o którym mowa w art. 24 ust. 2 pkt 1 i 4, jeżeli jego odpowiednik w rozumieniu ustawy z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych (Dz. U. z 2023 r. poz. 826) – zwanej dalej „ustawą o refundacji”, jest już wprowadzony do obrotu na terytorium Rzeczypospolitej Polskiej lub w odniesieniu do którego wydano decyzję, o której mowa w art. 32.
+4. Przepisu ust. 1 nie stosuje się również do środka spożywczego specjalnego przeznaczenia żywieniowego, o którym mowa w art. 24 ust. 2 pkt 1 i 4, jeżeli jego odpowiednik w rozumieniu ustawy z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych (Dz. U. z 2026 r. poz. 253 i 791) – zwanej dalej „ustawą o refundacji”, jest już wprowadzony do obrotu na terytorium Rzeczypospolitej Polskiej lub w odniesieniu do którego wydano decyzję, o której mowa w art. 32.
 
-5. Minister właściwy do spraw zdrowia wydaje zgodę na sprowadzenie z zagranicy środka spożywczego specjalnego przeznaczenia żywieniowego, o którym mowa w art. 24 ust. 2 pkt 1 i 4. Zgoda jest udostępniana niezwłocznie Głównemu Inspektorowi Sanitarnemu w SOID. Zgoda na sprowadzenie z zagranicy środka spożywczego specjalnego przeznaczenia żywieniowego nie ma formy decyzji administracyjnej i nie mają do niej zastosowania przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2023 r. poz. 775 i 803).
+5. Minister właściwy do spraw zdrowia wydaje zgodę na sprowadzenie z zagranicy środka spożywczego specjalnego przeznaczenia żywieniowego, o którym mowa w art. 24 ust. 2 pkt 1 i 4. Zgoda jest udostępniana niezwłocznie Głównemu Inspektorowi Sanitarnemu w SOID. Zgoda na sprowadzenie z zagranicy środka spożywczego specjalnego przeznaczenia żywieniowego nie ma formy decyzji administracyjnej i nie mają do niej zastosowania przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).
 
 6. (uchylony)
 
@@ -594,8 +594,8 @@ source: pdf
 
 1. W przypadku przeprowadzania postępowania, o którym mowa w art. 30 ust. 1, Główny Inspektor Sanitarny może:
 
-- **1)** zażądać opinii Zespołu do Spraw Suplementów Diety działającego w ramach Rady Sanitarno-Epidemiologicznej, o której mowa w art. 9 ustawy z dnia 14 marca 1985 r. o Państwowej Inspekcji Sanitarnej (Dz. U. z 2023 r. poz. 338);
-- **2)** zobowiązać podmiot, o którym mowa w art. 29 ust. 1, do udokumentowania, że środek spożywczy spełnia wymagania, o których mowa w art. 30 ust. 1, w szczególności do przedłożenia opinii podmiotu, o którym mowa w art. 7 ust. 1 pkt 1, 2 i 4–8 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2023 r. poz. 742), zwanego dalej „jednostką naukową”.
+- **1)** zażądać opinii Zespołu do Spraw Suplementów Diety działającego w ramach Rady Sanitarno-Epidemiologicznej, o której mowa w art. 9 ustawy z dnia 14 marca 1985 r. o Państwowej Inspekcji Sanitarnej (Dz. U. z 2024 r. poz. 416 oraz z 2026 r. poz. 605);
+- **2)** zobowiązać podmiot, o którym mowa w art. 29 ust. 1, do udokumentowania, że środek spożywczy spełnia wymagania, o których mowa w art. 30 ust. 1, w szczególności do przedłożenia opinii podmiotu, o którym mowa w art. 7 ust. 1 pkt 1, 2 i 4–8 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, z późn. zm. ), zwanego dalej „jednostką naukową”.
 
 2. W przypadku przeprowadzania postępowania, o którym mowa w art. 30 ust. 1 pkt 2, mającego na celu wyjaśnienie, że środek spożywczy objęty powiadomieniem nie spełnia wymagań produktu leczniczego określonego przepisami prawa farmaceutycznego albo wyrobu medycznego w rozumieniu przepisów o wyrobach medycznych, Główny Inspektor Sanitarny zobowiązuje podmiot, o którym mowa w art. 29 ust. 1, do przedłożenia opinii Urzędu Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych.
 
@@ -675,7 +675,7 @@ source: pdf
 - **5)** stopień nasycenia dwutlenkiem węgla i jego pochodzenie;
 - **6)** informacje dodatkowe zalecane w ocenie i kwalifikacji rodzajowej wody, świadczące o szczególnych właściwościach lub przeznaczeniu wody, określone w przepisach wydanych na podstawie art. 39 pkt 2.
 
-2. Główny Inspektor Sanitarny nie rzadziej niż raz w roku podaje do wiadomości, w formie obwieszczenia, w dzienniku urzędowym ministra właściwego do spraw zdrowia, wykaz wód uznanych jako naturalne wody mineralne.
+2. Główny Inspektor Sanitarny nierzadziej niż raz w roku podaje do wiadomości, w formie obwieszczenia, w dzienniku urzędowym ministra właściwego do spraw zdrowia, wykaz wód uznanych jako naturalne wody mineralne.
 
 3. Główny Inspektor Sanitarny uchyla, w drodze decyzji, dokonane przez siebie uznanie i zakazuje produkcji i wprowadzania do obrotu naturalnej wody mineralnej, jeżeli:
 
@@ -709,7 +709,7 @@ source: pdf
 - **3)** szczególne wymagania dotyczące oznakowania, prezentacji i reklamy wód, o których mowa w pkt 1,
 - **4)** szczegółowe wymagania higieniczne dotyczące wydobywania, transportu i rozlewu wód, o których mowa w pkt 1 – mając na względzie potrzebę zapewnienia bezpieczeństwa żywności, przestrzeganie warunków określonych w art. 33 oraz jednolite wymagania w tym zakresie obowiązujące w Unii Europejskiej.
 
-**Art. 40.** Przepisy art. 33–39 nie mają zastosowania do wód leczniczych wykorzystywanych w zakładach lecznictwa uzdrowiskowego w celach leczniczych określonych w przepisach ustawy z dnia 28 lipca 2005 r. o lecznictwie uzdrowiskowym, uzdrowiskach i obszarach ochrony uzdrowiskowej oraz o gminach uzdrowiskowych (Dz. U. z 2023 r. poz. 151) oraz tych wód wprowadzanych do obrotu w opakowaniach na zasadach określonych przepisami prawa farmaceutycznego.
+**Art. 40.** Przepisy art. 33–39 nie mają zastosowania do wód leczniczych wykorzystywanych w zakładach lecznictwa uzdrowiskowego w celach leczniczych określonych w przepisach ustawy z dnia 28 lipca 2005 r. o lecznictwie uzdrowiskowym, uzdrowiskach i obszarach ochrony uzdrowiskowej oraz o gminach uzdrowiskowych (Dz. U. z 2025 r. poz. 1135) oraz tych wód wprowadzanych do obrotu w opakowaniach na zasadach określonych przepisami prawa farmaceutycznego.
 
 #### Rozdział 10 Grzyby i przetwory grzybowe
 
@@ -728,18 +728,18 @@ source: pdf
 - **1)** są jednego gatunku, z wyjątkiem grzybów, które mogą być użyte do produkcji środków spożywczych;
 - **2)** nie są rozdrobnione, z wyjątkiem podzielonych jeden raz wzdłuż osi ich trzonów, a także nie mogą to być wyłącznie trzony lub trzony oddzielone od kapeluszy w ilości przekraczającej liczbę kapeluszy;
 - **3)** nie wykazują zapleśnienia;
-- **4)** nie występują w nich żywe larwy lub kanaliki po larwach muchówek, a ilość grzybów zaczerwionych pierwotnie nie przekracza 5% masy całkowitej grzybów;
-- **5)** zawartość substancji zanieczyszczających organicznych, w szczególności ściółki, mchu, igliwia, nie przekracza 0,3% masy całkowitej grzybów;
-- **6)** zawartość substancji zanieczyszczających mineralnych nie przekracza 1% masy całkowitej grzybów.
+- **4)** nie występują w nich żywe larwy lub kanaliki po larwach muchówek, a ilość grzybów zaczerwionych pierwotnie nie przekracza 5 % masy całkowitej grzybów;
+- **5)** zawartość substancji zanieczyszczających organicznych, w szczególności ściółki, mchu, igliwia, nie przekracza 0,3 % masy całkowitej grzybów;
+- **6)** zawartość substancji zanieczyszczających mineralnych nie przekracza 1 % masy całkowitej grzybów.
 
 2. (uchylony)
 
 3. Grzyby suszone dopuszcza się do obrotu lub produkcji przetworów grzybowych oraz środków spożywczych zawierających grzyby, jeżeli:
 
 - **1)** są jednego gatunku, w postaci całych owocników, kapeluszy lub krajanki;
-- **2)** zaczerwienie pierwotne nie przekracza 5% masy całkowitej grzybów;
+- **2)** zaczerwienie pierwotne nie przekracza 5 % masy całkowitej grzybów;
 - **3)** nie wykazują zapleśnienia oraz obecności szkodników;
-- **4)** zawilgocenie nie przekracza 12% masy całkowitej grzybów.
+- **4)** zawilgocenie nie przekracza 12 % masy całkowitej grzybów.
 
 4. Dopuszczenie do obrotu grzybów świeżych rosnących w warunkach naturalnych potwierdzane jest atestem na grzyby świeże, wydanym przez klasyfikatora grzybów lub grzyboznawcę, według wzoru określonego na podstawie art. 44 pkt 3.
 
@@ -968,7 +968,7 @@ source: pdf
 - **2)** urządzeń dystrybucyjnych do sprzedaży żywności;
 - **3)** obiektów lub urządzeń ruchomych lub tymczasowych, uprzednio dopuszczonych do prowadzenia działalności gospodarczej w zakresie produkcji lub obrotu żywnością w innym państwie członkowskim Unii Europejskiej;
 - **4)** gospodarstw agroturystycznych;
-- **5)** podmiotów będących drobnymi producentami wina z upraw własnych w rozumieniu art. 2 pkt 24 ustawy z dnia 2 grudnia 2021 r. o wyrobach winiarskich (Dz. U. z 2023 r. poz. 550) w ilości mniejszej niż 1000 hektolitrów w roku winiarskim;
+- **5)** podmiotów będących drobnymi producentami wina z upraw własnych w rozumieniu art. 2 pkt 24 ustawy z dnia 2 grudnia 2021 r. o wyrobach winiarskich (Dz. U. z 2026 r. poz. 844) w ilości mniejszej niż 1000 hektolitrów w roku winiarskim;
 - **5a)** przedsiębiorców określonych w art. 9 ust. 1 ustawy z dnia 2 grudnia 2021 r. o wyrobach winiarskich;
 - **6)** aptek, punktów aptecznych i hurtowni farmaceutycznych określonych przepisami prawa farmaceutycznego;
 - **7)** sklepów zielarskich;
@@ -1123,7 +1123,7 @@ source: pdf
     - **d)** prawidłowości stosowania zasad systemu HACCP w zakładach objętych nadzorem Państwowej Inspekcji Sanitarnej;
 
 - **2)** organy Wojskowej Inspekcji Sanitarnej, zgodnie z właściwością określoną w przepisach wydanych na podstawie art. 20a ustawy z dnia 14 marca 1985 r. o Państwowej Inspekcji Sanitarnej;
-- **3)** organy Inspekcji Weterynaryjnej, zgodnie z właściwością określoną przepisami ustawy z dnia 29 stycznia 2004 r. o Inspekcji Weterynaryjnej (Dz. U. z 2022 r. poz. 2629 i 2727 oraz z 2023 r. poz. 412 i 588);
+- **3)** organy Inspekcji Weterynaryjnej, zgodnie z właściwością określoną przepisami ustawy z dnia 29 stycznia 2004 r. o Inspekcji Weterynaryjnej (Dz. U. z 2024 r. poz. 12 oraz z 2025 r. poz. 1795);
 - **4)** organy Wojskowej Inspekcji Weterynaryjnej, zgodnie z właściwością określoną w przepisach wydanych na podstawie art. 3 ust. 7 ustawy z dnia 29 stycznia 2004 r. o Inspekcji Weterynaryjnej;
 - **5)** inne organy w zakresie posiadanych kompetencji.
 
@@ -1205,13 +1205,13 @@ source: pdf
 - **1)** przez państwowych granicznych inspektorów sanitarnych – na przejściach granicznych określonych na podstawie art. 83 ust. 2 pkt 1;
 - **2)** przez państwowych powiatowych inspektorów sanitarnych lub państwowych granicznych inspektorów sanitarnych właściwych ze względu na miejsce przeznaczenia towarów, siedzibę importera albo odbiorcy towarów, zgodnie z danymi wskazanymi we wniosku o dokonanie granicznej kontroli sanitarnej lub określonych w dokumentach przewozowych towarzyszących towarom, a także w innych właściwych miejscach, o których mowa w art. 15 ust. 2 rozporządzenia nr 882/2004.
 
-1a. Państwowy graniczny inspektor sanitarny przeprowadzający graniczną kontrolę sanitarną w portach morskich współpracuje z organami celnymi w zakresie tej kontroli, w szczególności informuje naczelnika urzędu celno-skarbowego właściwego dla portu morskiego o terminie, w tym o godzinie, i miejscu planowanej kontroli. Państwowy graniczny inspektor sanitarny przeprowadza graniczną kontrolę sanitarną w portach morskich w sposób pozwalający na zachowanie terminów, o których mowa w art. 60 ust. 2–5 ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej (Dz. U. z 2023 r. poz. 615, 556, 588, 641, 658 i 760).
+1a. Państwowy graniczny inspektor sanitarny przeprowadzający graniczną kontrolę sanitarną w portach morskich współpracuje z organami celnymi w zakresie tej kontroli, w szczególności informuje naczelnika urzędu celno-skarbowego właściwego dla portu morskiego o terminie, w tym o godzinie, i miejscu planowanej kontroli. Państwowy graniczny inspektor sanitarny przeprowadza graniczną kontrolę sanitarną w portach morskich w sposób pozwalający na zachowanie terminów, o których mowa w art. 60 ust. 2–5 ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej (Dz. U. z 2025 r. poz. 1131, z późn. zm. ).
 
 2. W przypadku podejrzenia niezgodności z wymaganiami zdrowotnymi, albo gdy istnieją wątpliwości odnośnie identyfikacji towaru, o których mowa w art. 18 rozporządzenia nr 882/2004, są przeprowadzane kontrole bezpośrednie.
 
 **Art. 81.**
 
-1. Osoba odpowiedzialna za przywóz lub wywóz towarów, o których mowa w art. 79 ust. 1, jest obowiązana powiadomić właściwego państwowego granicznego inspektora sanitarnego nie później niż na 48 godzin przed planowanym przywozem lub wywozem towarów, a w przypadku środków spożywczych nietrwałych mikrobiologicznie nie później niż na 24 godziny, składając wniosek określony na podstawie art. 83 ust. 1 pkt 1.
+1. Osoba odpowiedzialna za przywóz lub wywóz towarów, o których mowa w art. 79 ust. 1, jest obowiązana powiadomić właściwego państwowego granicznego inspektora sanitarnego niepóźniej niż na 48 godzin przed planowanym przywozem lub wywozem towarów, a w przypadku środków spożywczych nietrwałych mikrobiologicznie niepóźniej niż na 24 godziny, składając wniosek określony na podstawie art. 83 ust. 1 pkt 1.
 
 2. Niezbędna do dokonania granicznej kontroli sanitarnej dokumentacja jest przedkładana w języku polskim lub w innym języku urzędowym Unii Europejskiej. Jeżeli ze względu na bezpieczeństwo żywności okaże się to niezbędne, właściwy państwowy graniczny lub powiatowy inspektor sanitarny może zażądać uwierzytelnionego tłumaczenia dokumentacji przedłożonej w innym języku Unii Europejskiej.
 
@@ -1292,7 +1292,7 @@ source: pdf
 
 7. Minister właściwy do spraw zdrowia w porozumieniu z ministrem właściwym do spraw rolnictwa określi, w drodze rozporządzenia, regulamin pracy Rady, biorąc pod uwagę zakres jej zadań.
 
-8. Członkom Rady, z wyjątkiem członków Rady będących pracownikami urzędów organów administracji rządowej, za udział w posiedzeniach przysługują diety oraz zwrot kosztów podróży na obszarze kraju przewidziane w przepisach wydanych na podstawie art. 77 § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2022 r. poz. 1510, 1700 i 2140 oraz z 2023 r. poz. 240 i 641).
+8. Członkom Rady, z wyjątkiem członków Rady będących pracownikami urzędów organów administracji rządowej, za udział w posiedzeniach przysługują diety oraz zwrot kosztów podróży na obszarze kraju przewidziane w przepisach wydanych na podstawie art. 77 § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2026 r. poz. 1245).
 
 9. Obsługę sekretariatu Rady oraz publikację raportu zapewnia minister właściwy do spraw zdrowia.
 
@@ -1451,13 +1451,13 @@ source: pdf
 - **6)** prowadzi działalność w zakresie produkcji lub obrotu żywnością wbrew decyzji o cofnięciu lub zawieszeniu zatwierdzenia zakładu, o której mowa w art. 66 ust. 1, lub wbrew decyzji o czasowym zawieszeniu działania lub zamknięciu całego lub części danego zakładu na podstawie art. 54 ust. 2 lit. e rozporządzenia nr 882/2004,
 - **7)** utrudnia lub uniemożliwia przeprowadzenie urzędowej kontroli żywności,
 - **8)** w ramach prowadzonej działalności sprzedaje w jednostce systemu oświaty środki spożywcze inne niż objęte grupami środków spożywczych przeznaczonych do sprzedaży dzieciom i młodzieży określonymi w przepisach wydanych na podstawie art. 52c ust. 6 pkt 1,
-- **9)** w ramach prowadzonej działalności reklamuje lub promuje w jednostce systemu oświaty środki spożywcze inne niż objęte grupami środków spożywczych przeznaczonych do sprzedaży dzieciom i młodzieży określonymi w przepisach wydanych na podstawie art. 52c ust. 6 pkt 1 lub niespełniające wymagań określonych w przepisach wydanych na podstawie art. 52c ust. 6 pkt 2,
-- **10)** prowadząc działalność w zakresie zbiorowego żywienia dzieci i młodzieży w jednostce systemu oświaty w ramach żywienia zbiorowego stosuje środki spożywcze nieodpowiadające wymaganiom określonym w przepisach wydanych na podstawie art. 52c ust. 6 pkt 2 podlega karze pieniężnej w wysokości do trzydziestokrotnego przeciętnego wynagrodzenia miesięcznego w gospodarce narodowej za rok poprzedzający, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego, na podstawie przepisów o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”.
+- **9)** w ramach prowadzonej działalności reklamuje lub promuje w jednostce systemu oświaty środki spożywcze inne niż objęte grupami środków spożywczych przeznaczonych do sprzedaży dzieciom i młodzieży określonymi w przepisach wydanych na podstawie art. 52c ust. 6 pkt 1 lub niespełniające wymagań określonych w przepisach wydanych na podstawie art. 52c ust. 6 pkt 2, 10) prowadząc działalność w zakresie zbiorowego żywienia dzieci i młodzieży w jednostce systemu oświaty w ramach żywienia zbiorowego stosuje środki spożywcze nieodpowiadające wymaganiom określonym w przepisach wydanych na podstawie art. 52c ust. 6 pkt 2,
+- **11)** prowadząc działalność w zakresie zbiorowego żywienia dzieci w żłobku lub klubie dziecięcym w ramach żywienia zbiorowego stosuje środki spożywcze nieodpowiadające wymaganiom określonym w art. 6e ust. 2 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798 oraz z 2026 r. poz. 1123) lub w przepisach wydanych na podstawie art. 6e ust. 7 lub 8 tej ustawy podlega karze pieniężnej w wysokości do trzydziestokrotnego przeciętnego wynagrodzenia miesięcznego w gospodarce narodowej za rok poprzedzający, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego, na podstawie przepisów o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”.
 
 2. W przypadkach, o których mowa w ust. 1:
 
 - **1)** pkt 1–3 – wysokość kary pieniężnej może być wymierzona do pięciokrotnej wartości brutto zakwestionowanej ilości środka spożywczego lub produktu niebędącego żywnością wprowadzonego do obrotu jako żywność;
-- **2)** pkt 4, 8–10 – wysokość kary pieniężnej może być wymierzona do 5000 zł, nie mniej niż 1000 zł;
+- **2)** pkt 4, 8–11 – wysokość kary pieniężnej może być wymierzona do 5000 zł, niemniej niż 1000 zł;
 - **3)** pkt 5 – wysokość kary nie może być mniejsza niż 500 zł.
 
 **Art. 104.**
@@ -1466,7 +1466,7 @@ source: pdf
 
 2. Ustalając wysokość kary pieniężnej, właściwy państwowy wojewódzki inspektor sanitarny uwzględnia stopień szkodliwości czynu, stopień zawinienia i zakres naruszenia, dotychczasową działalność podmiotu działającego na rynku spożywczym i wielkość produkcji zakładu.
 
-3. Do kar pieniężnych, w zakresie nieuregulowanym w ustawie, stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2022 r. poz. 2651, z późn. zm. ), z tym że organowi, o którym mowa w ust. 1, przysługują uprawnienia organu podatkowego.
+3. Do kar pieniężnych, w zakresie nieuregulowanym w ustawie, stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622, z późn. zm. ), z tym że organowi, o którym mowa w ust. 1, przysługują uprawnienia organu podatkowego.
 
 4. Kary pieniężne stanowią dochód budżetu państwa.
 
@@ -1478,7 +1478,7 @@ source: pdf
 
 #### Rozdział 2 Przepisy przejściowe i końcowe
 
-**Art. 119.** Suplementy diety niespełniające wymagań w zakresie oznakowania, wprowadzone do obrotu przed dniem wejścia w życie ustawy, mogą znajdować się w obrocie do wyczerpania zapasów, lecz nie dłużej niż przez dwanaście miesięcy od dnia wejścia w życie ustawy.
+**Art. 119.** Suplementy diety niespełniające wymagań w zakresie oznakowania, wprowadzone do obrotu przed dniem wejścia w życie ustawy, mogą znajdować się w obrocie do wyczerpania zapasów, lecz niedłużej niż przez dwanaście miesięcy od dnia wejścia w życie ustawy.
 
 **Art. 120.**
 

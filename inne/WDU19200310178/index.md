@@ -23,7 +23,7 @@ source: pdf
 | Status | akt posiada tekst jednolity |
 | W mocy | tak |
 | Data ogłoszenia | 1920-03-24 |
-| Ostatnia zmiana | 2026-03-06 |
+| Ostatnia zmiana | 2026-11-23 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19200310178) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1920/178/text.pdf) |
 
 **Art. 1.**
@@ -82,12 +82,12 @@ source: pdf
 
 **Art. 2.**
 
-1. Minister Spraw Wewnętrznych przed wydaniem decyzji w sprawie zezwolenia może:
+1. [Minister Spraw Wewnętrznych ] <Minister właściwy do spraw wewnętrznych> przed wydaniem decyzji w sprawie zezwolenia może:
 
 - **1)** zażądać przedstawienia dowodów i informacji niezbędnych do rozpatrzenia wniosku oraz do dokonania sprawdzenia, o którym mowa w pkt 2;
 - **2)** dokonać, także przy pomocy właściwych organów administracji rządowej, sprawdzenia, czy nabycie nieruchomości przez cudzoziemca nie spowoduje zagrożenia obronności, bezpieczeństwa państwa lub porządku publicznego, a także czy będzie ono zgodne z interesem państwa.
 
-2. Minister Spraw Wewnętrznych może w zezwoleniu określić dla cudzoziemca zamierzającego nabyć nieruchomość specjalne warunki, od których spełnienia będzie uzależniona możliwość jej nabycia.
+2. [Minister Spraw Wewnętrznych ] <Minister właściwy do spraw wewnętrznych> może w zezwoleniu określić dla cudzoziemca zamierzającego nabyć nieruchomość specjalne warunki, od których spełnienia będzie uzależniona możliwość jej nabycia.
 
 **Art. 2a.** Minister właściwy do spraw wewnętrznych może zwracać się do innych niż określone w art. 2 ust. 1 pkt 2 organów administracji publicznej, organizacji zawodowych i instytucji państwowych o wyrażenie opinii oraz przekazanie dokumentów i informacji, w szczególności zawartych w ewidencji gruntów i budynków, niezbędnych do realizacji zadań, o których mowa w art. 1 ust. 1, art. 3e oraz w art. 8 ust. 4.
 
@@ -142,7 +142,7 @@ source: pdf
 
 **Art. 4.** Minister właściwy do spraw wewnętrznych przedstawia Sejmowi corocznie, w terminie do dnia 31 marca, szczegółowe sprawozdanie z realizacji ustawy, a w szczególności o liczbie udzielonych zezwoleń, rodzaju i obszarze oraz terytorialnym rozmieszczeniu nieruchomości, których one dotyczą, a także liczbie decyzji odmawiających udzielenia zezwolenia.
 
-**Art. 5.** Bez przedstawienia zezwolenia Ministra Spraw Wewnętrznych , a w przypadku ustanowienia w zezwoleniu specjalnych warunków – także dowodu z dokumentu urzędowego o ich spełnieniu, nie można dokonywać czynności prawnych oraz wpisów prawa własności i prawa użytkowania wieczystego.
+**Art. 5.** Bez przedstawienia zezwolenia [Ministra Spraw Wewnętrznych ], <ministra właściwego do spraw wewnętrznych> a w przypadku ustanowienia w zezwoleniu specjalnych warunków – także dowodu z dokumentu urzędowego o ich spełnieniu, nie można dokonywać czynności prawnych oraz wpisów prawa własności i prawa użytkowania wieczystego.
 
 **Art. 5a.** (uchylony)
 
@@ -212,7 +212,16 @@ source: pdf
 
 - **1)** wypis aktu notarialnego oraz kopię umowy z podpisami notarialnie poświadczonymi, na mocy których cudzoziemiec nabył nieruchomość położoną na terytorium Rzeczypospolitej Polskiej lub nabył lub objął udziały, akcje lub ogół praw i obowiązków w spółce handlowej będącej właścicielem lub wieczystym użytkownikiem nieruchomości położonych na terytorium Rzeczypospolitej Polskiej;
 - **2)** wypis aktu poświadczenia dziedziczenia wraz z wypisem protokołu dziedziczenia, jeżeli w akcie poświadczenia dziedziczenia stwierdzono dziedziczenie przez cudzoziemca, zaś w poprzedzającym go protokole dziedziczenia stawający złożyli oświadczenie o tym, że w skład spadku wchodzą własność lub wieczyste użytkowanie nieruchomości położonych na terytorium Rzeczypospolitej Polskiej lub udziały, akcje lub ogół praw i obowiązków w spółce handlowej będącej właścicielem lub wieczystym użytkownikiem nieruchomości położonych na terytorium Rzeczypospolitej Polskiej;
-- **3)** odpis europejskiego poświadczenia spadkowego, jeżeli stwierdzono w nim dziedziczenie przez cudzoziemca, zaś w skład spadku wchodzą własność lub wieczyste użytkowanie nieruchomości położonych na terytorium Rzeczypospolitej Polskiej lub udziały, akcje lub ogół praw i obowiązków w spółce handlowej będącej właścicielem lub wieczystym użytkownikiem nieruchomości położonych na terytorium Rzeczypospolitej Polskiej.
+- **3)** odpis europejskiego poświadczenia spadkowego, jeżeli stwierdzono w nim dziedziczenie przez cudzoziemca, zaś w skład spadku wchodzą własność lub wieczyste użytkowanie nieruchomości położonych na terytorium Rzeczypospolitej Polskiej lub udziały, akcje lub ogół praw i obowiązków w spółce handlowej będącej właścicielem lub wieczystym użytkownikiem nieruchomości położonych na terytorium Rzeczypospolitej Polskiej. <1a. Wykonanie obowiązku, o którym mowa w ust. 1, notariusz realizuje poprzez umieszczenie elektronicznych wypisów, kopii lub odpisów dokumentów w Centralnym Repozytorium Elektronicznych Wypisów Aktów Notarialnych, zwanym dalej „Repozytorium”, w formacie umożliwiającym elektroniczne przeszukiwanie ich treści określonym w przepisach wydanych na podstawie art. 92a § 7 ustawy z dnia 14 lutego 1991 r. – Prawo o notariacie (Dz. U. z 2026 r. poz. 614 i 1099).
+
+1b. Krajowa Rada Notarialna zapewnia niezwłoczne przesłanie za pośrednictwem systemu teleinformatycznego ministrowi właściwemu do spraw wewnętrznych elektronicznych wypisów, kopii lub odpisów dokumentów umieszczonych przez notariuszy w Repozytorium na podstawie ust. 1a.
+
+1c. Za umieszczenie na podstawie ust. 1a elektronicznych wypisów, kopii lub odpisów dokumentów w Repozytorium notariusz pobiera od stron czynności notarialnej opłatę, którą przekazuje Krajowej Radzie Notarialnej.
+
+1d. Minister właściwy do spraw wewnętrznych, po zasięgnięciu opinii Krajowej Rady Notarialnej, określi, w drodze rozporządzenia:
+
+- **1)** okres przechowywania elektronicznych wypisów, kopii lub odpisów dokumentów, o których mowa w ust. 1, w Repozytorium,
+- **2)** sposób uiszczania i wysokość opłaty za umieszczenie elektronicznych wypisów, kopii lub odpisów dokumentów, o których mowa w ust. 1, w Repozytorium – mając na względzie konieczność zapewnienia wykonywania obowiązków przez notariuszy i Krajową Radę Notarialną, jak również wysokość kosztów administracyjnych prowadzenia Repozytorium oraz jego niedochodowy charakter i niezbędny rozwój.
 
 2. Sąd, w terminie określonym w ust. 1, przesyła ministrowi właściwemu do spraw wewnętrznych:
 

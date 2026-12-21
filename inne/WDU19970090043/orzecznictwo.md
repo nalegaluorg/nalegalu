@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1996 r. o gospodarce komunalnej.*
 
 Łącznie: **101** orzeczeń
-(pominięto 151 orzeczeń sądów rejonowych)
+(pominięto 152 orzeczeń sądów rejonowych)
 
 ## art. 1 (22)
 

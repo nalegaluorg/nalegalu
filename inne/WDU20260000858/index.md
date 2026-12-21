@@ -22,8 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-06-25 |
 | Data wydania | 2026-06-29 |
-| Wejście w życie | 2026-06-30 |
-| Ostatnia zmiana | 2026-06-30 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000858) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/858/text.pdf) |
 
 W pozycjach oznaczonych kratkami, należy zaznaczyć znak X we właściwych polach.

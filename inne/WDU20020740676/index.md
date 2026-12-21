@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2002-05-24 |
 | Data wydania | 2002-06-14 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-12-07 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20020740676) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2002/676/text.pdf) |
 
 #### Rozdział 1 Postanowienia ogólne
@@ -52,7 +52,7 @@ source: pdf
 1. Do zadań ABW należy:
 
 - **1)** rozpoznawanie, zapobieganie i zwalczanie zagrożeń godzących w bezpieczeństwo wewnętrzne państwa oraz jego porządek konstytucyjny, a w szczególności w suwerenność i międzynarodową pozycję, niepodległość i nienaruszalność jego terytorium, a także obronność państwa;
-- **2)** rozpoznawanie, zapobieganie i wykrywanie przestępstw: poz. 499), jeśli może to godzić w bezpieczeństwo państwa, – Kodeks karny (Dz. U. z 2025 r. poz. 383), jeżeli pozostają w związku z przestępstwami, o których mowa w lit. a–e oraz ściganie ich sprawców;
+- **2)** rozpoznawanie, zapobieganie i wykrywanie przestępstw: poz. 499 oraz z 2026 r. poz. 160 i 177), jeśli może to godzić w bezpieczeństwo państwa, – Kodeks karny (Dz. U. z 2025 r. poz. 383, 1818 i 1872 oraz z 2026 r. poz. 902), jeżeli pozostają w związku z przestępstwami, o których mowa w lit. a–e oraz ściganie ich sprawców;
     - **a)** szpiegostwa, terroryzmu, bezprawnego ujawnienia lub wykorzystania informacji niejawnych i innych przestępstw godzących w bezpieczeństwo państwa,
     - **b)** godzących w podstawy ekonomiczne państwa,
     - **c)** korupcji osób pełniących funkcje publiczne, o których mowa w art. 1 i 2 ustawy z dnia 21 sierpnia 1997 r. o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne (Dz. U. z 2025 r.
@@ -63,7 +63,7 @@ source: pdf
 - **2a)** rozpoznawanie, zapobieganie i wykrywanie zagrożeń godzących w bezpieczeństwo, istotnych z punktu widzenia ciągłości funkcjonowania państwa systemów teleinformatycznych organów administracji publicznej lub systemu sieci teleinformatycznych objętych wykazem, o którym mowa w art. 6r ust. 1 ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym (Dz. U. z 2026 r. poz. 574 i 815), a także systemów teleinformatycznych operatorów infrastruktury krytycznej, o których mowa w art. 3 pkt 3a tej ustawy;
 - **2b)** ujawnianie mienia zagrożonego przepadkiem w związku z przestępstwami, o których mowa w pkt 2;
 - **3)** realizowanie, w granicach swojej właściwości, zadań związanych z ochroną informacji niejawnych oraz wykonywanie funkcji krajowej władzy bezpieczeństwa w zakresie ochrony informacji niejawnych w stosunkach międzynarodowych;
-- **3a)** realizowanie, we współpracy z ministrem właściwym do spraw wewnętrznych, zadań związanych z ustanowieniem i funkcjonowaniem systemu zarządzania kluczami kryptograficznymi satelitarnej usługi publicznej o regulowanym dostępie, o której mowa w art. 2 pkt 55 ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej (Dz. U. poz. 1221 oraz z 2025 r. poz. 637), w szczególności wykonywanie funkcji organu do spraw dystrybucji produktów kryptograficznych;
+- **3a)** realizowanie, we współpracy z ministrem właściwym do spraw wewnętrznych, zadań związanych z ustanowieniem i funkcjonowaniem systemu zarządzania kluczami kryptograficznymi satelitarnej usługi publicznej o regulowanym dostępie, o której mowa w art. 2 pkt 55 ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej (Dz. U. poz. 1221, z 2025 r. poz. 637 i 820 oraz z 2026 r. poz. 252 i 815), w szczególności wykonywanie funkcji organu do spraw dystrybucji produktów kryptograficznych;
 - **4)** uzyskiwanie, analizowanie, przetwarzanie i przekazywanie właściwym organom informacji mogących mieć istotne znaczenie dla ochrony bezpieczeństwa wewnętrznego państwa i jego porządku konstytucyjnego;
 - **5)** podejmowanie innych działań określonych w odrębnych ustawach i umowach międzynarodowych.
 
@@ -96,7 +96,7 @@ source: pdf
 
 2. Szefowie Agencji, najpóźniej na 3 miesiące przed końcem roku kalendarzowego, przedstawiają Prezesowi Rady Ministrów, każdy w zakresie swojej właściwości, roczne plany działania na rok następny.
 
-3. Szefowie Agencji, każdy w zakresie swojej właściwości, przedstawiają corocznie do dnia 31 stycznia Prezesowi Rady Ministrów sprawozdania z działalności Agencji za poprzedni rok kalendarzowy.
+3. Szefowie Agencji, każdy w zakresie swojej właściwości, przedstawiają corocznie do dnia 31 stycznia Prezesowi Rady Ministrów sprawozdania z działalności Agencji za poprzedni rok kalendarzowy. W sprawozdaniu z działalności zamieszcza się odrębną część dotyczącą wykorzystania systemów sztucznej inteligencji w celu realizacji zadań Agencji.
 
 **Art. 8.**
 
@@ -108,7 +108,7 @@ source: pdf
 
 1. Szefowie Agencji, każdy w zakresie swojej właściwości, mogą wydać zgodę na udział w działalności obcego wywiadu prowadzonej na terytorium Rzeczypospolitej Polskiej przez organ lub służbę innego państwa, jeżeli nie narusza to interesu Rzeczypospolitej Polskiej w zakresie określonym w art. 112a ustawy z dnia 6 czerwca 1997 r. – Kodeks karny.
 
-2. Szef ABW prowadzi rejestr wydanych przez siebie zgód, o których mowa w ust. 1, oraz udziela Szefowi AW, Szefowi Służby Kontrwywiadu Wojskowego i Szefowi Służby Wywiadu Wojskowego informacji zgromadzonych w tym rejestrze w celu realizacji zadań, o których mowa w ust. 1 oraz art. 5 i art. 9a ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego (Dz. U. z 2024 r. poz. 1405 oraz z 2025 r. poz. 179).
+2. Szef ABW prowadzi rejestr wydanych przez siebie zgód, o których mowa w ust. 1, oraz udziela Szefowi AW, Szefowi Służby Kontrwywiadu Wojskowego i Szefowi Służby Wywiadu Wojskowego informacji zgromadzonych w tym rejestrze w celu realizacji zadań, o których mowa w ust. 1 oraz art. 5 i art. 9a ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego (Dz. U. z 2026 r. poz. 157).
 
 3. Szef AW prowadzi rejestr wydanych przez siebie zgód, o których mowa w ust. 1, oraz udziela Szefowi ABW, Szefowi Służby Wywiadu Wojskowego i Szefowi Służby Kontrwywiadu Wojskowego informacji zgromadzonych w tym rejestrze w celu realizacji zadań, o których mowa w ust. 1 oraz art. 6 i art. 9a ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego.
 
@@ -128,7 +128,7 @@ source: pdf
 
 **Art. 10.** Organy administracji rządowej, organy samorządu terytorialnego, instytucje państwowe oraz przedsiębiorcy prowadzący działalność w zakresie użyteczności publicznej są obowiązani, w zakresie swojego działania, do współdziałania z Agencjami, a w szczególności udzielania pomocy w realizacji zadań Agencji.
 
-**Art. 10a.** Obowiązku doręczenia korespondencji przy wykorzystaniu publicznej usługi rejestrowanego doręczenia elektronicznego albo publicznej usługi hybrydowej, o których mowa w ustawie z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2024 r. poz. 1045 i 1841), nie stosuje się:
+**Art. 10a.** Obowiązku doręczenia korespondencji przy wykorzystaniu publicznej usługi rejestrowanego doręczenia elektronicznego albo publicznej usługi hybrydowej, o których mowa w ustawie z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2026 r. poz. 3 i 507), nie stosuje się:
 
 - **1)** w sprawach dotyczących przyjęcia do służby albo pracy w ABW oraz AW;
 - **2)** w sprawach wynikających ze stosunku służbowego funkcjonariuszy ABW oraz AW;
@@ -250,7 +250,7 @@ source: pdf
 - **4)** utraty predyspozycji niezbędnych do zajmowania stanowiska;
 - **5)** niewykonywania obowiązków z powodu choroby trwającej nieprzerwanie ponad 3 miesiące.
 
-**Art. 17.** W przypadku zwolnienia stanowiska Szefa Agencji lub czasowej niemożności sprawowania przez niego funkcji, Prezes Rady Ministrów może powierzyć pełnienie obowiązków Szefa, na czas nie dłuższy niż 3 miesiące, jego zastępcy lub innej osobie.
+**Art. 17.** W przypadku zwolnienia stanowiska Szefa Agencji lub czasowej niemożności sprawowania przez niego funkcji, Prezes Rady Ministrów może powierzyć pełnienie obowiązków Szefa, na czas niedłuższy niż 3 miesiące, jego zastępcy lub innej osobie.
 
 **Art. 18.**
 
@@ -493,7 +493,7 @@ source: pdf
 
 **Art. 24a.**
 
-1. Funkcjonariusze ABW albo AW mają prawo przeprowadzania doprowadzenia, o którym mowa w art. 4 pkt 2 lit. a ustawy z dnia 24 maja 2013 r. o środkach przymusu bezpośredniego i broni palnej (Dz. U. z 2025 r. poz. 555), lub konwoju, o którym mowa w art. 4 pkt 3 tej ustawy.
+1. Funkcjonariusze ABW albo AW mają prawo przeprowadzania doprowadzenia, o którym mowa w art. 4 pkt 2 lit. a ustawy z dnia 24 maja 2013 r. o środkach przymusu bezpośredniego i broni palnej (Dz. U. z 2026 r. poz. 244, 737 i 815), lub konwoju, o którym mowa w art. 4 pkt 3 tej ustawy.
 
 2. Funkcjonariusze ABW albo AW wykonujący zadania w zakresie przeprowadzania doprowadzenia lub konwoju, jeżeli jest to niezbędne do zapewnienia bezpieczeństwa tego doprowadzenia lub konwoju, mają prawo wydawania poleceń określonego zachowania się.
 
@@ -527,7 +527,7 @@ source: pdf
 - **2)** rozdziałach XXXV–XXXVII Kodeksu karnego oraz rozdziałach 6 i 7 Kodeksu karnego skarbowego – jeżeli godzą w podstawy ekonomiczne państwa,
 - **3)** art. 232, art. 233 § 1, 1a, 4 i 6, art. 234, art. 235, art. 236 § 1 i art. 239 § 1 Kodeksu karnego – jeżeli dotyczą przestępstw, o których mowa w pkt 1 i 2 – oraz w celu uzyskania i utrwalenia dowodów tych przestępstw, ujawnienia mienia zagrożonego przepadkiem w związku z tymi przestępstwami i ścigania ich sprawców.
 
-1a. Wniosek, o którym mowa w ust. 1, przedstawia się wraz z materiałami uzasadniającymi potrzebę zastosowania kontroli operacyjnej.
+1a. Wniosek, o którym mowa w ust. 1, przedstawia się wraz z materiałami uzasadniającymi potrzebę zastosowania kontroli operacyjnej. Na żądanie Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego lub sądu Szef ABW załącza do wniosku, w całości albo we wskazanym zakresie, dalsze materiały zgromadzone przed złożeniem wniosku.
 
 2. Postanowienie, o którym mowa w ust. 1, wydaje Sąd Okręgowy w Warszawie.
 
@@ -553,28 +553,27 @@ source: pdf
 - **4)** dane osoby lub inne dane pozwalające na jednoznaczne określenie podmiotu lub przedmiotu, wobec którego stosowana będzie kontrola operacyjna, ze wskazaniem miejsca lub sposobu jej stosowania;
 - **5)** cel, czas i rodzaj prowadzonej kontroli operacyjnej.
 
-8. Kontrolę operacyjną zarządza się na okres nie dłuższy niż 3 miesiące. Sąd, o którym mowa w ust. 2, może, na pisemny wniosek Szefa ABW, złożony po uzyskaniu pisemnej zgody Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego, na okres nie dłuższy niż kolejne 3 miesiące, wydać postanowienie o jednorazowym przedłużeniu kontroli operacyjnej, jeżeli nie ustały przyczyny zarządzenia tej kontroli.
+8. Kontrolę operacyjną zarządza się na okres niedłuższy niż 3 miesiące. Sąd, o którym mowa w ust. 2, może, na pisemny wniosek Szefa ABW, złożony po uzyskaniu pisemnej zgody Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego, na okres niedłuższy niż kolejne 3 miesiące, wydać postanowienie o jednorazowym przedłużeniu kontroli operacyjnej, jeżeli nie ustały przyczyny zarządzenia tej kontroli.
 
 9. W uzasadnionych przypadkach, gdy podczas stosowania kontroli operacyjnej pojawią się nowe okoliczności istotne dla zapobieżenia lub wykrycia przestępstwa albo ustalenia sprawcy i uzyskania dowodów przestępstwa, sąd, o którym mowa w ust. 2, na pisemny wniosek Szefa ABW, złożony po uzyskaniu pisemnej zgody Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego, może wydawać, również po upływie okresów, o których mowa w ust. 8, kolejne postanowienia o przedłużeniu kontroli operacyjnej na następujące po sobie okresy, z których żaden nie może trwać dłużej niż 12 miesięcy.
 
 9a. Szef ABW może upoważnić swojego zastępcę do składania wniosków, o których mowa w ust. 1, 3, 8 i 9, lub do zarządzania kontroli operacyjnej w trybie ust. 3.
 
-10. Do wniosków, o których mowa w ust. 3, 8 i 9, stosuje się odpowiednio przepisy ust. 1a i 7. Sąd przed wydaniem postanowienia, o którym mowa w ust. 1, 3, 8 i 9, zapoznaje się z materiałami uzasadniającymi wniosek, w szczególności zgromadzonymi podczas stosowania kontroli operacyjnej zarządzonej w tej sprawie.
+10. Do wniosków, o których mowa w ust. 3, 8 i 9, stosuje się odpowiednio przepisy ust. 1a i 7. Sąd przed wydaniem postanowienia, o którym mowa w ust. 1, 3, 8 i 9, zapoznaje się z materiałami uzasadniającymi wniosek, w szczególności zgromadzonymi podczas stosowania kontroli operacyjnej zarządzonej w tej sprawie. Postanowienie, o którym mowa w ust. 1, 3, 8 i 9, sąd uzasadnia.
 
 11. Wnioski, o których mowa w ust. 1, 3–5, 8 i 9, sąd rozpoznaje jednoosobowo, przy czym czynności sądu związane z rozpoznawaniem tych wniosków powinny być realizowane w warunkach przewidzianych dla przekazywania, przechowywania i udostępniania informacji niejawnych oraz z odpowiednim zastosowaniem przepisów wydanych na podstawie art. 181 § 2 Kodeksu postępowania karnego. W posiedzeniu sądu może wziąć udział wyłącznie prokurator i przedstawiciel Szefa ABW.
 
-11a. Na postanowienia Sądu, o których mowa w:
-
-- **1)** ust. 1, 3, 8 i 9 – przysługuje zażalenie Szefowi ABW;
-- **2)** ust. 3 – przysługuje zażalenie Pierwszemu Zastępcy Prokuratora Generalnego Prokuratorowi Krajowemu. Do zażalenia stosuje się odpowiednio przepisy Kodeksu postępowania karnego.
+11a. Na postanowienia sądu, o których mowa w ust. 1, 3, 8 i 9, Pierwszemu Zastępcy Prokuratora Generalnego Prokuratorowi Krajowemu i Szefowi ABW przysługuje zażalenie. Do zażalenia stosuje się odpowiednio przepisy Kodeksu postępowania karnego.
 
 12. Przedsiębiorca telekomunikacyjny, operator pocztowy oraz usługodawca świadczący usługi drogą elektroniczną są obowiązani do zapewnienia na własny koszt warunków technicznych i organizacyjnych umożliwiających prowadzenie przez ABW kontroli operacyjnej.
 
-12a. Usługodawca świadczący usługi drogą elektroniczną będący mikroprzedsiębiorcą lub małym przedsiębiorcą w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236, z późn. zm. ) zapewnia warunki techniczne i organizacyjne umożliwiające prowadzenie przez ABW kontroli operacyjnej stosownie do posiadanej infrastruktury.
+12a. Usługodawca świadczący usługi drogą elektroniczną będący mikroprzedsiębiorcą lub małym przedsiębiorcą w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507) zapewnia warunki techniczne i organizacyjne umożliwiające prowadzenie przez ABW kontroli operacyjnej stosownie do posiadanej infrastruktury.
 
 13. Kontrola operacyjna powinna być zakończona niezwłocznie po ustaniu przyczyn jej zarządzenia, najpóźniej jednak z upływem okresu, na który została wprowadzona.
 
-14. Szef ABW informuje Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego o wynikach kontroli operacyjnej po jej zakończeniu, a na jego żądanie również o przebiegu tej kontroli, przedstawiając zebrane w jej toku materiały.
+14. Szef ABW informuje sąd oraz Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego o wynikach kontroli operacyjnej po jej zakończeniu, a na ich żądanie informuje również o przebiegu tej kontroli w trakcie jej trwania, przedstawiając zgromadzone podczas jej stosowania materiały.
+
+14a. Sąd oraz Pierwszy Zastępca Prokuratora Generalnego Prokurator Krajowy w ramach nadzoru nad stosowaniem kontroli operacyjnej mogą w każdym czasie, biorąc pod uwagę przesłanki, o których mowa w ust. 7 pkt 3 i 5, wydać postanowienie o zakończeniu kontroli operacyjnej. Sąd i Pierwszy Zastępca Prokuratora Generalnego Prokurator Krajowy uzasadniają postanowienie. Na postanowienie sądu Szefowi ABW oraz Pierwszemu Zastępcy Prokuratora Generalnego Prokuratorowi Krajowemu przysługuje zażalenie. Do zażalenia stosuje się odpowiednio przepisy Kodeksu postępowania karnego.
 
 15. W przypadku uzyskania dowodów pozwalających na wszczęcie postępowania karnego lub mających znaczenie dla toczącego się postępowania karnego Szef ABW przekazuje Pierwszemu Zastępcy Prokuratora Generalnego Prokuratorowi Krajowemu wszystkie materiały zgromadzone podczas stosowania kontroli operacyjnej. W postępowaniu przed sądem, w odniesieniu do tych materiałów, stosuje się odpowiednio art. 393 § 1 zdanie pierwsze Kodeksu postępowania karnego.
 
@@ -596,11 +595,11 @@ source: pdf
 
 15k. Na postanowienie sądu w przedmiocie dopuszczenia do wykorzystania w postępowaniu karnym materiałów, o których mowa w ust. 15i pkt 2, Pierwszemu Zastępcy Prokuratora Generalnego Prokuratorowi Krajowemu przysługuje zażalenie. Do zażalenia stosuje się odpowiednio przepisy Kodeksu postępowania karnego.
 
-15l. Szef ABW jest obowiązany do wykonania zarządzenia sądu o zniszczeniu materiałów, o którym mowa w ust. 15j, oraz niezwłocznego, komisyjnego i protokolarnego zniszczenia materiałów, których wykorzystanie w postępowaniu karnym jest niedopuszczalne. Szef ABW niezwłocznie informuje Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego o zniszczeniu tych materiałów.
+15l. Szef ABW jest obowiązany do wykonania zarządzenia sądu o zniszczeniu materiałów, o którym mowa w ust. 15j, oraz komisyjnego i protokolarnego zniszczenia materiałów, których wykorzystanie w postępowaniu karnym jest niedopuszczalne. Zniszczenia materiałów dokonuje się w ciągu 3 miesięcy od dnia otrzymania zarządzenia sądu. W szczególnie uzasadnionych przypadkach Szef ABW może ten termin przedłużyć o kolejne 3 miesiące. Szef ABW niezwłocznie informuje sąd, o którym mowa w ust. 15j, oraz Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego o zniszczeniu tych materiałów.
 
-16. Zgromadzone podczas stosowania kontroli operacyjnej materiały, które nie są istotne dla bezpieczeństwa państwa lub nie stanowią informacji potwierdzających zaistnienie przestępstwa, podlegają niezwłocznemu, protokolarnemu, komisyjnemu zniszczeniu. Zniszczenie materiałów zarządza Szef ABW.
+16. Zgromadzone podczas stosowania kontroli operacyjnej materiały, które nie są istotne dla bezpieczeństwa państwa lub nie stanowią informacji potwierdzających zaistnienie przestępstwa, podlegają niezwłocznemu protokolarnemu i komisyjnemu zniszczeniu, niepóźniej jednak niż w terminie 3 miesięcy od dnia zakończenia kontroli operacyjnej. W szczególnie uzasadnionych przypadkach Szef ABW może ten termin przedłużyć o kolejne 3 miesiące. Zniszczenie materiałów zarządza Szef ABW.
 
-16a. O wydaniu i wykonaniu zarządzenia dotyczącego zniszczenia materiałów, o których mowa w ust. 16, Szef ABW jest obowiązany do niezwłocznego poinformowania Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego.
+16a. O wydaniu i wykonaniu zarządzenia dotyczącego zniszczenia materiałów, o których mowa w ust. 16, Szef ABW niezwłocznie, niepóźniej jednak niż w terminie 14 dni od dnia wykonania zarządzenia, informuje sąd oraz Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego.
 
 16b. Sąd, Pierwszy Zastępca Prokuratora Generalnego Prokurator Krajowy oraz Szef ABW prowadzą rejestry postanowień, pisemnych zgód, zarządzeń i wniosków dotyczących kontroli operacyjnej.
 
@@ -617,7 +616,7 @@ source: pdf
 1. ABW może uzyskiwać niezbędne do realizacji zadań, o których mowa w art. 5 ust. 1, dane niestanowiące treści odpowiednio, komunikatu elektronicznego przesyłanego w ramach świadczonej publicznie dostępnej usługi telekomunikacyjnej, przesyłki pocztowej albo przekazu w ramach usługi świadczonej drogą elektroniczną, określone w:
 
 - **1)** art. 45 ust. 1 i art. 49 ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej, zwane dalej „danymi telekomunikacyjnymi”,
-- **2)** art. 82 ust. 1 pkt 1 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2025 r. poz. 366), zwane dalej „danymi pocztowymi”,
+- **2)** art. 82 ust. 1 pkt 1 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2026 r. poz. 558), zwane dalej „danymi pocztowymi”,
 - **3)** art. 18 ust. 1–5 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2024 r. poz. 1513), zwane dalej „danymi internetowymi” – oraz może je przetwarzać bez wiedzy i zgody osoby, której dotyczą.
 
 2. Przedsiębiorca telekomunikacyjny, operator pocztowy lub usługodawca świadczący usługi drogą elektroniczną udostępnia nieodpłatnie dane, o których mowa w ust. 1, odpowiednio:
@@ -749,7 +748,7 @@ source: pdf
 
 1. W przypadku powzięcia informacji o wystąpieniu zdarzenia o charakterze terrorystycznym lub uprawdopodabniającego popełnienie przestępstwa szpiegostwa, dotyczącego systemów lub danych, o których mowa w art. 32a ust. 1, Szef ABW może żądać od podmiotów, o których mowa w art. 5 ust. 1 pkt 2a, przedstawienia informacji o budowie, funkcjonowaniu oraz zasadach eksploatacji posiadanych systemów teleinformatycznych, w tym informacji obejmujących hasła komputerowe, kody dostępu i inne dane umożliwiające dostęp do systemu oraz ich używanie, w celu zapobiegania, reagowania na zdarzenia o charakterze terrorystycznym lub uprawdopodabniające popełnienie przestępstwa szpiegostwa, dotyczące systemów lub danych, o których mowa w art. 32a ust. 1, a także rozpoznawania, zapobiegania i wykrywania przestępstw o charakterze terrorystycznym oraz przestępstwa szpiegostwa w tym obszarze oraz ścigania ich sprawców.
 
-2. Informacje i dane, o których mowa w ust. 1, podlegają ochronie przewidzianej w przepisach o ochronie informacji niejawnych i mogą być udostępniane jedynie funkcjonariuszom ABW prowadzącym w danym postępowaniu czynności operacyjnorozpoznawcze i dochodzeniowo-śledcze, a także ich przełożonym, uprawnionym do sprawowania nadzoru nad tymi czynnościami.
+2. Informacje i dane, o których mowa w ust. 1, podlegają ochronie przewidzianej w przepisach o ochronie informacji niejawnych i mogą być udostępniane jedynie funkcjonariuszom ABW prowadzącym w danym postępowaniu czynności operacyjno-rozpoznawcze i dochodzeniowo-śledcze, a także ich przełożonym, uprawnionym do sprawowania nadzoru nad tymi czynnościami.
 
 3. Skarb Państwa ponosi odpowiedzialność za szkody wyrządzone naruszeniem przepisu ust. 2 na zasadach określonych w Kodeksie cywilnym.
 
@@ -782,7 +781,7 @@ source: pdf
 - **6)** cel usunięcia lub blokady dostępności;
 - **7)** czas prowadzonej blokady dostępności.
 
-9. Blokadę dostępności zarządza się na okres nie dłuższy niż 30 dni. Sąd, o którym mowa w ust. 5, może na pisemny wniosek Szefa ABW złożony po uzyskaniu pisemnej zgody Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego wydać postanowienie o jednorazowym przedłużeniu blokady dostępności na okres nie dłuższy niż 3 miesiące, jeżeli nie ustały przyczyny jej zarządzenia.
+9. Blokadę dostępności zarządza się na okres niedłuższy niż 30 dni. Sąd, o którym mowa w ust. 5, może na pisemny wniosek Szefa ABW złożony po uzyskaniu pisemnej zgody Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego wydać postanowienie o jednorazowym przedłużeniu blokady dostępności na okres niedłuższy niż 3 miesiące, jeżeli nie ustały przyczyny jej zarządzenia.
 
 10. Do wniosków, o których mowa w ust. 6 i 9, stosuje się odpowiednio przepisy ust. 3 i 8. Sąd przed wydaniem postanowień, o których mowa w ust. 1, 6 i 9, zapoznaje się z materiałami uzasadniającymi wnioski.
 
@@ -822,9 +821,9 @@ source: pdf
 
 1. Szef ABW przeprowadza analizę zdarzeń naruszających bezpieczeństwo systemów teleinformatycznych i wydaje podmiotom, o których mowa w art. 32d ust. 3, rekomendacje zmierzające do podniesienia poziomu bezpieczeństwa systemów teleinformatycznych w celu zapewnienia ich integralności, poufności, rozliczalności i dostępności, zwane dalej „rekomendacjami”.
 
-2. Podmioty, o których mowa w art. 32d ust. 3, mogą wnieść do Szefa ABW zastrzeżenia do rekomendowanych sposobów podniesienia poziomu bezpieczeństwa systemów teleinformatycznych z uwagi na negatywny wpływ rekomendowanych działań na funkcjonalność systemu lub powstanie nowych podatności, jednak nie później niż w terminie 7 dni od dnia otrzymania rekomendacji.
+2. Podmioty, o których mowa w art. 32d ust. 3, mogą wnieść do Szefa ABW zastrzeżenia do rekomendowanych sposobów podniesienia poziomu bezpieczeństwa systemów teleinformatycznych z uwagi na negatywny wpływ rekomendowanych działań na funkcjonalność systemu lub powstanie nowych podatności, jednak niepóźniej niż w terminie 7 dni od dnia otrzymania rekomendacji.
 
-3. Szef ABW odnosi się do zastrzeżeń otrzymanych w trybie ust. 2 niezwłocznie, jednak nie później niż w terminie 14 dni od dnia ich otrzymania i podtrzymuje rekomendacje lub przekazuje zmienione rekomendacje.
+3. Szef ABW odnosi się do zastrzeżeń otrzymanych w trybie ust. 2 niezwłocznie, jednak niepóźniej niż w terminie 14 dni od dnia ich otrzymania i podtrzymuje rekomendacje lub przekazuje zmienione rekomendacje.
 
 4. Podmioty, którym Szef ABW przekazał rekomendacje, w terminie miesiąca od dnia ich otrzymania informują Szefa ABW o sposobie i zakresie ich uwzględnienia.
 
@@ -854,13 +853,12 @@ source: pdf
 
 2. Przepis ust. 1 stosuje się odpowiednio do:
 
-- **1)** podmiotów wykonujących działalność na podstawie ustawy z dnia 26 października 2000 r. o giełdach towarowych (Dz. U. z 2024 r. poz. 910 i
-- **1881)** ;
+- **1)** podmiotów wykonujących działalność na podstawie ustawy z dnia 26 października 2000 r. o giełdach towarowych (Dz. U. z 2025 r. poz. 1119 oraz z 2026 r. poz. 176 i 516);
 - **2)** podmiotów wykonujących działalność ubezpieczeniową;
-- **3)** podmiotów wykonujących działalność w zakresie obrotu papierami wartościowymi i innymi instrumentami finansowymi na podstawie ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi (Dz. U. z 2024 r. poz. 722 i 1863 oraz z 2025 r. poz. 146);
+- **3)** podmiotów wykonujących działalność w zakresie obrotu papierami wartościowymi i innymi instrumentami finansowymi na podstawie ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi (Dz. U. z 2024 r. poz. 722, z późn. zm. );
 - **4)** instytucji obowiązanych w rozumieniu przepisów o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu;
-- **5)** podmiotów wykonujących działalność z zakresu usług płatniczych na podstawie ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych (Dz. U. z 2025 r. poz. 611);
-- **6)** funduszy inwestycyjnych i towarzystw funduszy inwestycyjnych wykonujących działalność na podstawie ustawy z dnia 27 maja 2004 r. o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi (Dz. U. z 2024 r. poz. 1034 i 1863 oraz z 2025 r. poz. 146);
+- **5)** podmiotów wykonujących działalność z zakresu usług płatniczych na podstawie ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych (Dz. U. z 2026 r. poz. 623 i 875);
+- **6)** funduszy inwestycyjnych i towarzystw funduszy inwestycyjnych wykonujących działalność na podstawie ustawy z dnia 27 maja 2004 r. o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi (Dz. U. z 2026 r. poz. 60, 176, 484, 644 i 846);
 - **7)** spółdzielczych kas oszczędnościowo-kredytowych;
 - **8)** dostawców usług finansowania społecznościowego, o których mowa w art. 2 ust. 1 lit. e rozporządzenia Parlamentu Europejskiego i Rady (UE) 2020/1503 z dnia 7 października 2020 r. w sprawie europejskich dostawców usług finansowania społecznościowego dla przedsięwzięć gospodarczych oraz zmieniającego rozporządzenie (UE) 2017/1129 i dyrektywę (UE) 2019/1937 (Dz. Urz. UE L 347 z 20.10.2020, str. 1).
 
@@ -887,7 +885,7 @@ source: pdf
 
 10. Sąd Okręgowy w Warszawie, na wniosek Szefa ABW, złożony po uzyskaniu pisemnej zgody Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego, może odroczyć, w drodze postanowienia, na czas oznaczony, z możliwością dalszego przedłużania, obowiązek, o którym mowa w ust. 9, jeżeli zostanie uprawdopodobnione, że poinformowanie podmiotu, o którym mowa w ust. 5 pkt 4, może zaszkodzić wynikom podjętych czynności operacyjno-rozpoznawczych. Przepis art. 27 ust. 11 stosuje się odpowiednio.
 
-11. Jeżeli w okresie, o którym mowa w ust. 9 lub 10, zostało wszczęte postępowanie przygotowawcze, podmiot, o któ-rym mowa w ust. 5 pkt 4, jest powiadamiany o postanowieniu Sądu Okręgowego w Warszawie o udostępnieniu informacji i danych przez prokuratora lub, na jego polecenie, przez Szefa ABW przed zamknięciem postępowania przygotowawczego albo niezwłocznie po jego umorzeniu.
+11. Jeżeli w okresie, o którym mowa w ust. 9 lub 10, zostało wszczęte postępowanie przygotowawcze, podmiot, o którym mowa w ust. 5 pkt 4, jest powiadamiany o postanowieniu Sądu Okręgowego w Warszawie o udostępnieniu informacji i danych przez prokuratora lub, na jego polecenie, przez Szefa ABW przed zamknięciem postępowania przygotowawczego albo niezwłocznie po jego umorzeniu.
 
 12. Jeżeli informacje i dane, o których mowa w ust. 1, nie dostarczyły podstaw do wszczęcia postępowania przygotowawczego, Szef ABW niezwłocznie pisemnie zawiadamia o tym podmiot, o którym mowa w ust. 5 pkt 5.
 
@@ -901,11 +899,11 @@ source: pdf
 
 1. W związku z wykonywaniem swoich zadań Agencje zapewniają ochronę środków, form i metod realizacji zadań, zgromadzonych informacji oraz własnych obiektów i danych identyfikujących funkcjonariuszy tych Agencji.
 
-2. Przy wykonywaniu czynności operacyjno-rozpoznawczych funkcjonariusze Agencji mogą posługiwać się dokumentami publicznymi w rozumieniu ustawy z dnia 22 listopada 2018 r. o dokumentach publicznych (Dz. U. z 2024 r. poz. 1669 i 1863) lub innymi dokumentami, które uniemożliwiają ustalenie danych identyfikujących funkcjonariusza oraz środków, którymi posługuje się przy wykonywaniu zadań służbowych.
+2. Przy wykonywaniu czynności operacyjno-rozpoznawczych funkcjonariusze Agencji mogą posługiwać się dokumentami publicznymi w rozumieniu ustawy z dnia 22 listopada 2018 r. o dokumentach publicznych (Dz. U. z 2024 r. poz. 1669 i 1863 oraz z 2025 r. poz. 1881) lub innymi dokumentami, które uniemożliwiają ustalenie danych identyfikujących funkcjonariusza oraz środków, którymi posługuje się przy wykonywaniu zadań służbowych.
 
 2a. Przy wykonywaniu czynności operacyjno-rozpoznawczych funkcjonariusze Agencji mogą posługiwać się środkami identyfikacji elektronicznej zawierającymi dane inne niż dane identyfikujące funkcjonariusza Agencji.
 
-3. Osoby udzielające Agencji pomocy przy wykonywaniu czynności operacyjnorozpoznawczych mogą posługiwać się dokumentami, o których mowa w ust. 2, oraz odpowiednio środkami identyfikacji elektronicznej, o których mowa w ust. 2a.
+3. Osoby udzielające Agencji pomocy przy wykonywaniu czynności operacyjno-rozpoznawczych mogą posługiwać się dokumentami, o których mowa w ust. 2, oraz odpowiednio środkami identyfikacji elektronicznej, o których mowa w ust. 2a.
 
 4. ABW, z zastrzeżeniem ust. 5, na wniosek upoważnionych organów, służb i instytucji państwowych, sporządza i wydaje dokumenty uniemożliwiające ustalenie danych identyfikujących funkcjonariuszy i pracowników tych organów, służb lub instytucji oraz osób udzielających im pomocy przy wykonywaniu czynności operacyjno-rozpoznawczych oraz środków, którymi posługują się przy wykonywaniu zadań służbowych, a także prowadzi centralny rejestr tych dokumentów.
 
@@ -1122,7 +1120,7 @@ source: pdf
 
 7. Osobę przeniesioną do służby w Agencji zwalnia się z obowiązku zwrotu kosztów utrzymania i nauki lub szkolenia żołnierza zawodowego poniesionych przez jednostkę organizacyjną podległą Ministrowi Obrony Narodowej lub przez niego nadzorowaną w przypadku pełnienia służby w Agencji przez okres liczony w dniach, dwa razy dłuższy od okresu nauki lub szkolenia, za który naliczono kwotę podlegającą zwrotowi.
 
-8. O zwolnieniu osoby przeniesionej do służby w Agencji z tej służby przed upływem okresu, o którym mowa w ust. 7, informuje się niezwłocznie, nie później niż w terminie 14 dni, licząc od dnia zwolnienia, właściwą jednostkę organizacyjną podległą Ministrowi Obrony Narodowej lub przez niego nadzorowaną.
+8. O zwolnieniu osoby przeniesionej do służby w Agencji z tej służby przed upływem okresu, o którym mowa w ust. 7, informuje się niezwłocznie, niepóźniej niż w terminie 14 dni, licząc od dnia zwolnienia, właściwą jednostkę organizacyjną podległą Ministrowi Obrony Narodowej lub przez niego nadzorowaną.
 
 9. Prezes Rady Ministrów określi, w drodze rozporządzeń, odrębnie dla każdej Agencji, sposób prowadzenia postępowania:
 
@@ -1179,7 +1177,7 @@ source: pdf
 
 **Art. 51b.**
 
-1. Szef ABW lub upoważniony przez niego funkcjonariusz realizują w stosunku do funkcjonariusza ABW pełniącego służbę w formie zdalnej obowiązki określone w art. 52a w czasie pełnienia przez niego służby w formie zdalnej, z wyłączeniem obowiązków określonych w art. 208 § 1, art. 209 1 –209 , art. 210 § 1–5, art. 212 pkt 1 i 4, art. 213, art. 214 i art. 233 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277), zwanej dalej „Kodeksem pracy”.
+1. Szef ABW lub upoważniony przez niego funkcjonariusz realizują w stosunku do funkcjonariusza ABW pełniącego służbę w formie zdalnej obowiązki określone w art. 52a w czasie pełnienia przez niego służby w formie zdalnej, z wyłączeniem obowiązków określonych w art. 208 § 1, art. 209 –209 , art. 210 § 1–5, art. 212 pkt 1 i 4, art. 213, art. 214 i art. 233 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, 807, 1423 i 1661 oraz z 2026 r. poz. 25 i 473), zwanej dalej „Kodeksem pracy”.
 
 2. Szef ABW lub upoważniony przez niego funkcjonariusz przed rozpoczęciem przez funkcjonariusza ABW służby pełnionej w formie zdalnej przekazują mu informacje dotyczące:
 
@@ -1213,7 +1211,7 @@ source: pdf
 
 **Art. 52a.**
 
-1. W sprawach bezpieczeństwa i higieny służby stosuje się odpowiednio przepisy działu dziesiątego Kodeksu pracy, a także przepisy wykonawcze wydane na jego podstawie, z wyłączeniem przepisów art. 207 § 2 pkt 7, art. 209 § 4, art. 228, art. 229 § 1–1 , art. 230 § 2, art. 231, art. 234 § 1, 3 i 3 , art. 235–235 , art. 237–237 , art. 237 § 4 oraz art. 237 11a –237 .
+1. W sprawach bezpieczeństwa i higieny służby stosuje się odpowiednio przepisy działu dziesiątego Kodeksu pracy, a także przepisy wykonawcze wydane na jego podstawie, z wyłączeniem przepisów art. 207 § 2 pkt 7, art. 209 § 4, art. 228, art. 229 § 1–1 , art. 230 § 2, art. 231, art. 234 § 1, 3 i 3 , art. 235–235 , art. 237–237 , art. 237 § 4 oraz art. 237 –237 .
 
 2. W zakresie określonym w ust. 1:
 
@@ -1221,7 +1219,7 @@ source: pdf
 - **2)** przełożony funkcjonariusza realizuje obowiązki i uprawnienia osoby kierującej pracownikami;
 - **3)** funkcjonariusz realizuje obowiązki i uprawnienia pracownika.
 
-3. Przepisy art. 209 2 , art. 209 3 , art. 210 § 1–5, art. 229 § 4 oraz przepisy wykonawcze wydane na podstawie art. 210 § 6 Kodeksu pracy stosuje się, jeżeli nie zagraża to prawidłowemu wykonywaniu czynności służbowych przez:
+3. Przepisy art. 209 , art. 209 , art. 210 § 1–5, art. 229 § 4 oraz przepisy wykonawcze wydane na podstawie art. 210 § 6 Kodeksu pracy stosuje się, jeżeli nie zagraża to prawidłowemu wykonywaniu czynności służbowych przez:
 
 - **1)** funkcjonariuszy ABW, w celu realizacji zadań, o których mowa w art. 5 ust. 1;
 - **2)** funkcjonariuszy AW, w celu realizacji zadań, o których mowa w art. 6 ust. 1.
@@ -1249,7 +1247,7 @@ source: pdf
 
 1. Funkcjonariusza można odwołać z zajmowanego stanowiska i przenieść do dyspozycji Szefa Agencji, w której pełni służbę.
 
-2. Funkcjonariusz może pozostawać w dyspozycji Szefa Agencji, w której pełni służbę, nieprzerwanie nie dłużej niż 12 miesięcy.
+2. Funkcjonariusz może pozostawać w dyspozycji Szefa Agencji, w której pełni służbę, nieprzerwanie niedłużej niż 12 miesięcy.
 
 3. Po upływie okresu, o którym mowa w ust. 2, funkcjonariusza przenosi się na określone stanowisko służbowe, a w razie niewyrażenia przez niego pisemnej zgody na przeniesienie na to stanowisko, funkcjonariusza zwalnia się ze służby z zachowaniem uprawnień przewidzianych dla funkcjonariuszy zwalnianych na podstawie art. 60 ust. 2 pkt 6, chyba że spełnia warunki do zwolnienia ze służby na korzystniejszych zasadach.
 
@@ -1288,11 +1286,11 @@ source: pdf
 
 **Art. 58.**
 
-1. Funkcjonariusza zawiesza się, rozkazem personalnym, w czynnościach służbowych, na czas nie dłuższy niż 3 miesiące, w razie wszczęcia przeciwko niemu postępowania karnego w sprawie o przestępstwo umyślne ścigane z oskarżenia publicznego.
+1. Funkcjonariusza zawiesza się, rozkazem personalnym, w czynnościach służbowych, na czas niedłuższy niż 3 miesiące, w razie wszczęcia przeciwko niemu postępowania karnego w sprawie o przestępstwo umyślne ścigane z oskarżenia publicznego.
 
-2. Funkcjonariusza można zawiesić w czynnościach służbowych, na czas nie dłuższy niż 3 miesiące, w razie wszczęcia przeciwko niemu postępowania karnego w sprawie o przestępstwo nieumyślne ścigane z oskarżenia publicznego, postępowania w sprawie o wykroczenie oraz postępowania dyscyplinarnego, jeśli jest to celowe z uwagi na dobro postępowania lub dobro służby.
+2. Funkcjonariusza można zawiesić w czynnościach służbowych, na czas niedłuższy niż 3 miesiące, w razie wszczęcia przeciwko niemu postępowania karnego w sprawie o przestępstwo nieumyślne ścigane z oskarżenia publicznego, postępowania w sprawie o wykroczenie oraz postępowania dyscyplinarnego, jeśli jest to celowe z uwagi na dobro postępowania lub dobro służby.
 
-3. W szczególnie uzasadnionych przypadkach okres zawieszenia w czynnościach służbowych można przedłużyć na dalszy czas oznaczony, nie dłuższy niż do dnia uprawomocnienia się orzeczenia wydanego w postępowaniu karnym lub postępowaniu w sprawie o wykroczenie, a w pozostałych przypadkach na czas nie dłuższy niż 12 miesięcy.
+3. W szczególnie uzasadnionych przypadkach okres zawieszenia w czynnościach służbowych można przedłużyć na dalszy czas oznaczony, niedłuższy niż do dnia uprawomocnienia się orzeczenia wydanego w postępowaniu karnym lub postępowaniu w sprawie o wykroczenie, a w pozostałych przypadkach na czas niedłuższy niż 12 miesięcy.
 
 4. Zawieszenie w czynnościach służbowych polega na odsunięciu funkcjonariusza od wykonywania obowiązków służbowych.
 
@@ -1334,7 +1332,7 @@ source: pdf
 
 6. Kontrola prawidłowości orzekania o czasowej niezdolności do służby z powodu choroby polega na sprawdzeniu prawidłowości ustalenia okresu zwolnienia od zajęć służbowych z powodu przebywania na zwolnieniu lekarskim.
 
-7. W przypadku ustalenia wcześniejszej daty ustania przyczyny będącej podstawą zwolnienia od zajęć służbowych niż orzeczona w zaświadczeniu lekarskim, zaświadczenie to traci ważność za okres od tej daty, jednak nie wcześniej niż od dnia badania lekarskiego przeprowadzonego przez komisję lekarską.
+7. W przypadku ustalenia wcześniejszej daty ustania przyczyny będącej podstawą zwolnienia od zajęć służbowych niż orzeczona w zaświadczeniu lekarskim, zaświadczenie to traci ważność za okres od tej daty, jednak niewcześniej niż od dnia badania lekarskiego przeprowadzonego przez komisję lekarską.
 
 8. W przypadku gdy funkcjonariusz nie poddaje się badaniom lekarskim lub uniemożliwia ich przeprowadzenie lub nie dostarcza wyników badań lekarskich mimo wezwania komisji lekarskiej, zaświadczenie lekarskie traci ważność od dnia następującego po terminie wskazanym w wezwaniu.
 
@@ -1606,11 +1604,11 @@ source: pdf
 
 1. Funkcjonariusz, o którym mowa w art. 85a ust. 1, po powrocie do kraju podlega bezpłatnym badaniom lekarskim i psychologicznym.
 
-2. W przypadku odniesienia ran, kontuzji, urazu psychicznego lub schorzenia przez funkcjonariusza, o którym mowa w ust. 1, lub ze względu na jego stan psychofizyczny zgodnie ze wskazaniami lekarza funkcjonariusz może być skierowany na bezpłatny turnus leczniczo-profilaktyczny wraz z pełnoletnim najbliższym członkiem rodziny w rozumieniu w art. 4 pkt 12 ustawy z dnia 19 sierpnia 2011 r. o weteranach działań poza granicami państwa (Dz. U. z 2023 r. poz. 2112).
+2. W przypadku odniesienia ran, kontuzji, urazu psychicznego lub schorzenia przez funkcjonariusza, o którym mowa w ust. 1, lub ze względu na jego stan psychofizyczny zgodnie ze wskazaniami lekarza funkcjonariusz może być skierowany na bezpłatny turnus leczniczo-profilaktyczny wraz z pełnoletnim najbliższym członkiem rodziny w rozumieniu w art. 4 pkt 12 ustawy z dnia 19 sierpnia 2011 r. o weteranach działań poza granicami państwa (Dz. U. z 2026 r. poz. 111).
 
 3. Turnus leczniczo-profilaktyczny trwa 14 dni kalendarzowych i obejmuje działania leczniczo-rehabilitacyjne i profilaktykę zdrowotną, w tym profilaktykę psychologiczną.
 
-4. Kolejny pobyt funkcjonariusza, o którym mowa w ust. 1, na turnusie leczniczo-profilaktycznym po tym samym uczestnictwie w zadaniach ochronnych wykonywanych poza granicami państwa może odbyć się pod warunkiem poddania się leczeniu specjalistycznemu, ambulatoryjnemu lub stacjonarnemu albo konsultacji specjalistycznej zakończonej wskazaniem uczestnictwa w turnusie leczniczoprofilaktycznym jako niezbędnym do kontynuacji leczenia.
+4. Kolejny pobyt funkcjonariusza, o którym mowa w ust. 1, na turnusie leczniczo-profilaktycznym po tym samym uczestnictwie w zadaniach ochronnych wykonywanych poza granicami państwa może odbyć się pod warunkiem poddania się leczeniu specjalistycznemu, ambulatoryjnemu lub stacjonarnemu albo konsultacji specjalistycznej zakończonej wskazaniem uczestnictwa w turnusie leczniczo-profilaktycznym jako niezbędnym do kontynuacji leczenia.
 
 5. Osoby skierowane na turnus leczniczo-profilaktyczny mogą skorzystać z prawa do turnusu leczniczo-profilaktycznego w trakcie pełnienia służby przez funkcjonariusza.
 
@@ -1710,13 +1708,13 @@ source: pdf
 
 **Art. 92a.**
 
-1. Jeżeli funkcjonariusz zwolniony ze służby nie spełnia warunków do nabycia prawa do emerytury policyjnej lub policyjnej renty inwalidzkiej, od uposażenia wypłaconego funkcjonariuszowi po dniu 31 grudnia 1998 r. do dnia zwolnienia ze służby, od którego nie odprowadzono składki na ubezpieczenia emerytalne i rentowe, przekazuje się do Zakładu Ubezpieczeń Społecznych składki za ten okres przewidziane w ustawie z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2025 r. poz. 350, 620, 622 i 769).
+1. Jeżeli funkcjonariusz zwolniony ze służby nie spełnia warunków do nabycia prawa do emerytury policyjnej lub policyjnej renty inwalidzkiej, od uposażenia wypłaconego funkcjonariuszowi po dniu 31 grudnia 1998 r. do dnia zwolnienia ze służby, od którego nie odprowadzono składki na ubezpieczenia emerytalne i rentowe, przekazuje się do Zakładu Ubezpieczeń Społecznych składki za ten okres przewidziane w ustawie z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2026 r. poz. 199, 252, 426, 473, 507 i 734).
 
 2. Przez uposażenie stanowiące podstawę wymiaru składek na ubezpieczenia emerytalne i rentowe, o którym mowa w ust. 1, rozumie się uposażenie zasadnicze, dodatki do uposażenia oraz nagrody roczne i uznaniowe, odpowiednio przeliczone zgodnie z art. 110 ustawy, o której mowa w ust. 1.
 
 3. Składki przekazuje się również w przypadku, gdy funkcjonariusz spełnia jedynie warunki do nabycia prawa do policyjnej renty inwalidzkiej. Przekazanie składek następuje na wniosek funkcjonariusza.
 
-4. Składki podlegają waloryzacji wskaźnikiem waloryzacji składek określonym na podstawie ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2024 r. poz. 1631 i 1674 oraz z 2025 r. poz. 718 i 769).
+4. Składki podlegają waloryzacji wskaźnikiem waloryzacji składek określonym na podstawie ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2025 r. poz. 1749 oraz z 2026 r. poz. 26 i 425).
 
 5. Przy obliczaniu kwoty należnych składek, waloryzowanych na podstawie ust. 4, stosuje się odpowiednio art. 19 ust. 1 oraz art. 22 ust. 1 pkt 1 i 2 ustawy, o której mowa w ust. 1.
 
@@ -1728,7 +1726,7 @@ source: pdf
 
 9. Prezes Rady Ministrów określi, w drodze rozporządzenia, tryb i terminy przekazywania do Zakładu Ubezpieczeń Społecznych składek, o których mowa w ust. 1, 3, 4 i 7, oraz jednostki do tego właściwe, mając na uwadze konieczność zapewnienia prawidłowego i niezwłocznego wykonywania czynności związanych z przekazywaniem tych składek.
 
-**Art. 93.** Funkcjonariuszowi przysługują uprawnienia pracownika związane z rodzicielstwem określone w Kodeksie pracy, z wyjątkiem art. 186 7 , jeżeli przepisy niniejszej ustawy nie stanowią inaczej. Przepis art. 189 stosuje się odpowiednio.
+**Art. 93.** Funkcjonariuszowi przysługują uprawnienia pracownika związane z rodzicielstwem określone w Kodeksie pracy, z wyjątkiem art. 186 , jeżeli przepisy niniejszej ustawy nie stanowią inaczej. Przepis art. 189 stosuje się odpowiednio.
 
 **Art. 94.** Prezes Rady Ministrów określi, w drodze rozporządzeń, odrębnie dla każdej Agencji, przebieg służby funkcjonariuszy. Rozporządzenie powinno określać zwłaszcza:
 
@@ -1797,7 +1795,7 @@ source: pdf
 
 2. Prawo do urlopu, o którym mowa w ust. 1, nie przysługuje funkcjonariuszowi posiadającemu status weterana poszkodowanego uprawnionemu do urlopu wypoczynkowego i urlopów dodatkowych, z wyłączeniem urlopu dodatkowego z tytułu pełnienia służby w warunkach szczególnie uciążliwych lub szkodliwych dla zdrowia, w wymiarze przekraczającym 26 dni roboczych.
 
-3. Prawo do pierwszego urlopu, o którym mowa w ust. 1, powstaje z dniem, w którym decyzja administracyjna o przyznaniu statusu weterana poszkodowanego stała się ostateczna, przy czym realizacja tego prawa może nastąpić nie wcześniej niż z dniem przedstawienia przez funkcjonariusza tej decyzji Szefowi właściwej Agencji.
+3. Prawo do pierwszego urlopu, o którym mowa w ust. 1, powstaje z dniem, w którym decyzja administracyjna o przyznaniu statusu weterana poszkodowanego stała się ostateczna, przy czym realizacja tego prawa może nastąpić niewcześniej niż z dniem przedstawienia przez funkcjonariusza tej decyzji Szefowi właściwej Agencji.
 
 4. Urlop, o którym mowa w ust. 1, wykorzystuje się w całości w roku kalendarzowym, w którym funkcjonariusz ma do niego prawo, w terminie uzgodnionym z przełożonym funkcjonariusza.
 
@@ -1886,7 +1884,7 @@ source: pdf
     - **h)** funkcjonariuszem Służby Kontrwywiadu Wojskowego,
     - **i)** żołnierzem Sił Zbrojnych Rzeczypospolitej Polskiej – otrzymał przydział lokalu mieszkalnego albo kwatery tymczasowej na podstawie przepisów obowiązujących w tych służbach, jeżeli małżonkowie pełnią służbę w tej samej miejscowości albo w miejscowości, o której mowa w art. 107 ust. 1 pkt 1 albo 2.
 
-12. Rozstrzygnięcie o przyznaniu świadczenia mieszkaniowego przez podmiot, o którym mowa w art. 102a ust. 1, w całości uwzględniające wniosek funkcjonariusza, następuje w postępowaniu uproszczonym, o którym mowa w dziale II rozdziale 14 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572 oraz z 2025 r. poz. 769). Przepisów o milczącym załatwieniu sprawy nie stosuje się.
+12. Rozstrzygnięcie o przyznaniu świadczenia mieszkaniowego przez podmiot, o którym mowa w art. 102a ust. 1, w całości uwzględniające wniosek funkcjonariusza, następuje w postępowaniu uproszczonym, o którym mowa w dziale II rozdziale 14 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691). Przepisów o milczącym załatwieniu sprawy nie stosuje się.
 
 13. Rozstrzygnięcie o przyznaniu miejsca w internacie albo kwatery internatowej następuje w drodze skierowania funkcjonariusza do miejsca w internacie albo kwatery internatowej przez podmiot, o którym mowa w art. 102a ust. 1.
 
@@ -1929,7 +1927,7 @@ source: pdf
 **Art. 103.** Członkami rodziny funkcjonariusza, których uwzględnia się przy przydziale lokalu mieszkalnego albo kwatery tymczasowej, są pozostający z funkcjonariuszem we wspólnym gospodarstwie domowym:
 
 - **1)** małżonek;
-- **2)** dzieci własne lub małżonka, przysposobione lub przyjęte na wychowanie w ramach rodziny zastępczej, pozostające na jego utrzymaniu, nie dłużej jednak niż do dnia zawarcia przez nie związku małżeńskiego, które:
+- **2)** dzieci własne lub małżonka, przysposobione lub przyjęte na wychowanie w ramach rodziny zastępczej, pozostające na jego utrzymaniu, niedłużej jednak niż do dnia zawarcia przez nie związku małżeńskiego, które:
     - **a)** nie ukończyły 18. roku życia, a w przypadku uczęszczania do szkoły lub odbywania studiów w uczelni – 26. roku życia, albo
     - **b)** stały się całkowicie niezdolne do pracy lub niezdolne do samodzielnej egzystencji przed osiągnięciem wieku określonego w lit. a.
 
@@ -1951,7 +1949,7 @@ source: pdf
     - **b)** nieposiadającemu członków rodziny, o których mowa w art. 103, przysługują dwie normy zaludnienia, a w przypadku pełnienia służby na stanowisku służbowym: Szef ABW, Szef AW, zastępca Szefa ABW, zastępca Szefa AW, doradca Szefa ABW, doradca Szefa AW – jedna dodatkowa norma zaludnienia,
     - **c)** pozostającemu w związku małżeńskim, który nie posiada dzieci, o których mowa w art. 103 pkt 2, przysługuje jedna dodatkowa norma zaludnienia;
 
-- **3)** w przypadku prowadzenia przez funkcjonariusza jednoosobowego gospodarstwa domowego norma zaludnienia wynosi nie mniej niż 20 m .
+- **3)** w przypadku prowadzenia przez funkcjonariusza jednoosobowego gospodarstwa domowego norma zaludnienia wynosi niemniej niż 20 m .
 
 6. Powierzchnią mieszkalną jest powierzchnia pokoi.
 
@@ -1992,7 +1990,7 @@ source: pdf
 
 7. W przypadku zmiany miejsca zamieszkania albo miejscowości, w której funkcjonariusz, o którym mowa w ust. 1, pełni służbę, składa on nowy wniosek.
 
-8. Funkcjonariusz, o którym mowa w ust. 1, informuje niezwłocznie, jednakże nie później niż w terminie 30 dni, licząc od dnia powstania zmiany, Szefa właściwej Agencji o każdym zdarzeniu mającym wpływ na uprawnienia do otrzymywania zryczałtowanego zwrotu kosztów dojazdu do miejscowości, w której pełni służbę.
+8. Funkcjonariusz, o którym mowa w ust. 1, informuje niezwłocznie, jednakże niepóźniej niż w terminie 30 dni, licząc od dnia powstania zmiany, Szefa właściwej Agencji o każdym zdarzeniu mającym wpływ na uprawnienia do otrzymywania zryczałtowanego zwrotu kosztów dojazdu do miejscowości, w której pełni służbę.
 
 9. Zryczałtowanego zwrotu kosztów dojazdu do miejscowości, w której funkcjonariusz pełni służbę, nie wypłaca się za okresy, o których mowa w art. 125a ust. 10 – proporcjonalnie do tych okresów, przyjmując, że za każdy dzień wykonywania czynności służbowych ustala się 1/21 części miesięcznego zryczałtowanego zwrotu kosztów dojazdu do miejscowości, w której pełni służbę.
 
@@ -2021,7 +2019,7 @@ source: pdf
 
 7. Prawo do dysponowania lokalem mieszkalnym albo kwaterą tymczasową ulega rozwiązaniu z chwilą uprawomocnienia się decyzji o opróżnieniu przydzielonego lokalu mieszkalnego albo przydzielonej kwatery tymczasowej albo wygaśnięcia decyzji o ich przydziale.
 
-8. W sprawach wynikających ze wzajemnych praw i obowiązków funkcjonariusza oraz dysponenta oraz w innych przypadkach nieuregulowanych w niniejszej ustawie do dysponowania lokalem mieszkalnym albo kwaterą tymczasową mają zastosowanie przepisy ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2025 r. poz. 1071 i 1172) oraz ustawy z dnia 21 czerwca 2001 r. o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego (Dz. U. z 2023 r. poz. 725).
+8. W sprawach wynikających ze wzajemnych praw i obowiązków funkcjonariusza oraz dysponenta oraz w innych przypadkach nieuregulowanych w niniejszej ustawie do dysponowania lokalem mieszkalnym albo kwaterą tymczasową mają zastosowanie przepisy ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795) oraz ustawy z dnia 21 czerwca 2001 r. o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego (Dz. U. z 2023 r. poz. 725).
 
 9. Sprawy sporne dotyczące lokali mieszkalnych oraz kwater tymczasowych rozstrzygają sądy powszechne.
 
@@ -2047,7 +2045,7 @@ source: pdf
 
 7. Zawieszenie wypłaty świadczenia mieszkaniowego następuje w drodze decyzji administracyjnej.
 
-8. W przypadku przydziału lokalu mieszkalnego albo kwatery tymczasowej świadczenie mieszkaniowe przysługuje do dnia protokolarnego przekazania lokalu mieszkalnego albo kwatery tymczasowej, nie dłużej jednak niż do ostatniego dnia miesiąca, w którym decyzja o przydziale lokalu mieszkalnego albo kwatery tymczasowej stała się ostateczna.
+8. W przypadku przydziału lokalu mieszkalnego albo kwatery tymczasowej świadczenie mieszkaniowe przysługuje do dnia protokolarnego przekazania lokalu mieszkalnego albo kwatery tymczasowej, niedłużej jednak niż do ostatniego dnia miesiąca, w którym decyzja o przydziale lokalu mieszkalnego albo kwatery tymczasowej stała się ostateczna.
 
 9. Funkcjonariuszowi, o którym mowa w art. 102 ust. 1, który ponosi koszty zakwaterowania w internacie albo kwaterze internatowej, przysługuje świadczenie mieszkaniowe.
 
@@ -2068,7 +2066,7 @@ source: pdf
 
 2. Funkcjonariuszowi, któremu wysokość świadczenia mieszkaniowego ustala się w sposób, o którym mowa w art. 108b ust. 1 pkt 2, świadczenie mieszkaniowe przysługuje od dnia złożenia wniosku do dnia zakończenia pełnienia służby w danej miejscowości, określonej w rozkazie personalnym wydanym przez Szefa ABW albo Szefa AW i jest wypłacane za miesiąc kalendarzowy w terminie do końca każdego miesiąca następującego po miesiącu, w którym nastąpiło rozstrzygnięcie, o którym mowa w art. 102 ust. 12.
 
-3. W przypadku delegowania funkcjonariusza, któremu wysokość świadczenia mieszkaniowego ustala się w sposób, o którym mowa w art. 108b ust. 1 pkt 2, do czasowego pełnienia służby w innej miejscowości na okres nie dłuższy niż 6 miesięcy przysługuje mu świadczenie mieszkaniowe w dotychczasowej wysokości.
+3. W przypadku delegowania funkcjonariusza, któremu wysokość świadczenia mieszkaniowego ustala się w sposób, o którym mowa w art. 108b ust. 1 pkt 2, do czasowego pełnienia służby w innej miejscowości na okres niedłuższy niż 6 miesięcy przysługuje mu świadczenie mieszkaniowe w dotychczasowej wysokości.
 
 4. W przypadku delegowania funkcjonariusza, któremu wysokość świadczenia mieszkaniowego ustala się w sposób, o którym mowa w art. 108b ust. 1 pkt 2, do czasowego pełnienia służby w innej miejscowości na okres dłuższy niż 6 miesięcy przysługuje mu świadczenie mieszkaniowe w wysokości określonej dla miejsca pełnienia służby właściwego ze względu na miejscowość delegowania funkcjonariusza.
 
@@ -2091,22 +2089,22 @@ source: pdf
 
 2. Decyzję o opróżnieniu lokalu mieszkalnego albo kwatery tymczasowej wydaje się w stosunku do wszystkich osób zamieszkałych w tym lokalu albo tej kwaterze.
 
-3. W przypadku wydania decyzji o opróżnieniu lokalu mieszkalnego osoba, której ona dotyczy, opróżnia lokal mieszkalny w terminie nie dłuższym niż 3 miesiące od dnia, w którym decyzja ta stała się ostateczna.
+3. W przypadku wydania decyzji o opróżnieniu lokalu mieszkalnego osoba, której ona dotyczy, opróżnia lokal mieszkalny w terminie niedłuższym niż 3 miesiące od dnia, w którym decyzja ta stała się ostateczna.
 
-4. W przypadku wydania decyzji o opróżnieniu kwatery tymczasowej osoba, której ona dotyczy, opróżnia kwaterę tymczasową w terminie nie dłuższym niż 30 dni od dnia, w którym decyzja ta stała się ostateczna.
+4. W przypadku wydania decyzji o opróżnieniu kwatery tymczasowej osoba, której ona dotyczy, opróżnia kwaterę tymczasową w terminie niedłuższym niż 30 dni od dnia, w którym decyzja ta stała się ostateczna.
 
 5. W sprawach opróżnienia lokalu mieszkalnego albo kwatery tymczasowej zajmowanych przez:
 
 - **1)** kobietę w ciąży,
 - **2)** małoletniego,
-- **3)** osobę niepełnosprawną, o której mowa w art. 1 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2025 r. poz. 913 i 1301), lub ubezwłasnowolnioną oraz osobę sprawującą nad taką osobą opiekę i wspólnie z nią zamieszkałą,
-- **4)** obłożnie chorego, który dysponuje dokumentem urzędowym lub zaświadczeniem lekarskim stwierdzającym stan zdrowia, w którym chory bez narażenia życia lub zdrowia nie może prowadzić normalnej egzystencji, wydanym nie wcześniej niż miesiąc przed dniem wszczęcia postępowania o opróżnienie lokalu mieszkalnego albo kwatery tymczasowej,
+- **3)** osobę niepełnosprawną, o której mowa w art. 1 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2026 r. poz. 884), lub ubezwłasnowolnioną oraz osobę sprawującą nad taką osobą opiekę i wspólnie z nią zamieszkałą,
+- **4)** obłożnie chorego, który dysponuje dokumentem urzędowym lub zaświadczeniem lekarskim stwierdzającym stan zdrowia, w którym chory bez narażenia życia lub zdrowia nie może prowadzić normalnej egzystencji, wydanym niewcześniej niż miesiąc przed dniem wszczęcia postępowania o opróżnienie lokalu mieszkalnego albo kwatery tymczasowej,
 - **5)** emeryta lub rencistę spełniającego kryteria otrzymania świadczenia z pomocy społecznej,
 - **6)** osobę posiadającą status bezrobotnego spełniającą kryteria otrzymania świadczenia z pomocy społecznej – wraz z osobami wspólnie zamieszkującymi, nie wydaje się decyzji o opróżnieniu lokalu mieszkalnego albo kwatery tymczasowej, chyba że mogą zamieszkać w innym lokalu mieszkalnym albo w domu, a w przypadku, w którym jedną z osób, wobec których wydaje się decyzję o opróżnieniu lokalu mieszkalnego albo kwatery tymczasowej, jest funkcjonariusz, mogą zamieszkać w miejscowości, w której pełni on służbę, albo w miejscowości, o której mowa w art. 107 ust. 1 pkt 1 albo 2, w innym lokalu mieszkalnym albo w domu.
 
 6. W przypadku, o którym mowa w ust. 5, organ właściwy do wydania decyzji o opróżnieniu lokalu mieszkalnego albo kwatery tymczasowej kieruje do sądu powszechnego pozew o opróżnienie lokalu mieszkalnego albo kwatery tymczasowej. Przepisy art. 14 ust. 1–5 i 6a, art. 15, art. 17 i art. 18 ustawy z dnia 21 czerwca 2001 r. o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego stosuje się odpowiednio.
 
-7. Opróżnienia lokalu mieszkalnego albo kwatery tymczasowej, z wyjątkiem przypadku, o którym mowa w ust. 6, dokonuje się w trybie przepisów ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2025 r. poz. 132, 620 i 1302).
+7. Opróżnienia lokalu mieszkalnego albo kwatery tymczasowej, z wyjątkiem przypadku, o którym mowa w ust. 6, dokonuje się w trybie przepisów ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2026 r. poz. 268, 516 i 739).
 
 **Art. 110.**
 
@@ -2197,7 +2195,9 @@ source: pdf
 - **2b)** świadczenie za długoletnią służbę;
 - **3)** nagrody jubileuszowe;
 - **4)** należności za podróże służbowe i przeniesienia;
-- **5)** świadczenia związane ze zwolnieniem ze służby. la. Funkcjonariuszowi realizującemu zadania, o których mowa w art. 5 ustawy z dnia 2 grudnia 2021 r. o szczególnych zasadach wynagradzania osób realizujących zadania z zakresu cyberbezpieczeństwa (Dz. U. z 2024 r. poz. 1662), przysługuje świadczenie teleinformatyczne, o którym mowa w art. 5 tej ustawy.
+- **5)** świadczenia związane ze zwolnieniem ze służby.
+
+1a. Funkcjonariuszowi realizującemu zadania, o których mowa w art. 5 ustawy z dnia 2 grudnia 2021 r. o szczególnych zasadach wynagradzania osób realizujących zadania z zakresu cyberbezpieczeństwa (Dz. U. z 2024 r. poz. 1662, z 2025 r. poz. 1017 oraz z 2026 r. poz. 252 i 815), przysługuje świadczenie teleinformatyczne, o którym mowa w art. 5 tej ustawy.
 
 2. W razie śmierci funkcjonariusza lub członka jego rodziny przysługują:
 
@@ -2225,7 +2225,7 @@ source: pdf
 - **2)** w przypadku funkcjonariusza ABW – od uprawomocnienia się wyroku skazującego lub orzeczenia o ukaraniu karą dyscyplinarną wydalenia ze służby do dnia zwolnienia ze służby;
 - **3)** w przypadku funkcjonariusza AW – niewykonywania obowiązków służbowych z powodu choroby powstałej lub trwającej nadal po skazaniu funkcjonariusza prawomocnym wyrokiem sądu lub wymierzeniu mu kary dyscyplinarnej wydalenia ze służby.
 
-1d. Nagrodę roczną obniża się nie więcej niż o 50 % jej wysokości w przypadku:
+1d. Nagrodę roczną obniża się niewięcej niż o 50 % jej wysokości w przypadku:
 
 - **1)** warunkowego umorzenia prowadzonego przeciwko funkcjonariuszowi postępowania karnego albo odstąpienia przez sąd od wymierzenia kary;
 - **2)** wymierzenia kary dyscyplinarnej:
@@ -2258,11 +2258,11 @@ source: pdf
 
 1h. Nagroda roczna jest obniżana lub nie przysługuje funkcjonariuszowi AW za rok kalendarzowy, w którym funkcjonariusz popełnił czyn będący przedmiotem postępowania karnego lub dyscyplinarnego, a jeżeli nagroda została funkcjonariuszowi wypłacona – za rok, w którym postępowanie zostało zakończone prawomocnym orzeczeniem lub decyzją.
 
-1i. W przypadku toczącego się przeciwko funkcjonariuszowi postępowania karnego lub dyscyplinarnego o czyn popełniony w roku kalendarzowym, za który nagroda roczna jest przyznawana, ustalenie uprawnień do nagrody rocznej następuje po prawomocnym zakończeniu takiego postępowania. Nagrodę roczną wypłaca się funkcjonariuszowi nie później niż w terminie 30 dni od dnia zakończenia postępowania karnego lub dyscyplinarnego. W przypadku funkcjonariusza ABW przepisy ust. 1d–1f stosuje się odpowiednio.
+1i. W przypadku toczącego się przeciwko funkcjonariuszowi postępowania karnego lub dyscyplinarnego o czyn popełniony w roku kalendarzowym, za który nagroda roczna jest przyznawana, ustalenie uprawnień do nagrody rocznej następuje po prawomocnym zakończeniu takiego postępowania. Nagrodę roczną wypłaca się funkcjonariuszowi niepóźniej niż w terminie 30 dni od dnia zakończenia postępowania karnego lub dyscyplinarnego. W przypadku funkcjonariusza ABW przepisy ust. 1d–1f stosuje się odpowiednio.
 
 1j. W przypadku pełnienia służby przez funkcjonariusza w roku kalendarzowym w różnych jednostkach organizacyjnych ABW nagrodę roczną przyznaje się i wypłaca w jednostce organizacyjnej ABW, która była w danym roku kalendarzowym ostatnim miejscem pełnienia służby przez funkcjonariusza.
 
-1k. Wypłata nagrody rocznej następuje nie później niż w terminie pierwszych 3 miesięcy kalendarzowych następujących po roku, za który przyznaje się nagrodę roczną, z wyjątkiem nagrody rocznej, którą wypłaca się funkcjonariuszowi zwalnianemu ze służby, a także nagrody rocznej przysługującej zmarłemu funkcjonariuszowi, którą wypłaca się odpowiednio w ostatnim dniu służby lub w dniu stwierdzenia wygaśnięcia stosunku służbowego.
+1k. Wypłata nagrody rocznej następuje niepóźniej niż w terminie pierwszych 3 miesięcy kalendarzowych następujących po roku, za który przyznaje się nagrodę roczną, z wyjątkiem nagrody rocznej, którą wypłaca się funkcjonariuszowi zwalnianemu ze służby, a także nagrody rocznej przysługującej zmarłemu funkcjonariuszowi, którą wypłaca się odpowiednio w ostatnim dniu służby lub w dniu stwierdzenia wygaśnięcia stosunku służbowego.
 
 2. Prezes Rady Ministrów określi, w drodze rozporządzeń, odrębnie dla każdej Agencji, warunki przyznawania funkcjonariuszom nagród uznaniowych i zapomóg, okoliczności uzasadniające przyznanie funkcjonariuszowi nagrody uznaniowej i zapomogi, właściwość przełożonych oraz tryb postępowania w tych sprawach, mając na względzie celową i racjonalną politykę w zakresie dysponowania środkami finansowymi.
 
@@ -2272,16 +2272,16 @@ source: pdf
 
 1. Funkcjonariuszowi przyznaje się świadczenie motywacyjne po osiągnięciu:
 
-- **1)** 25 lat służby, ale nie więcej niż 28 lat i 6 miesięcy – w wysokości 1500 zł miesięcznie albo
+- **1)** 25 lat służby, ale niewięcej niż 28 lat i 6 miesięcy – w wysokości 1500 zł miesięcznie albo
 - **2)** 28 lat i 6 miesięcy służby – w wysokości 2500 zł miesięcznie.
 
 2. Do stażu służby, o którym mowa w ust. 1, zalicza się okresy:
 
 - **1)** służby w Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu;
 - **2)** służby w Policji, Służbie Kontrwywiadu Wojskowego, Służbie Wywiadu Wojskowego, Centralnym Biurze Antykorupcyjnym, Straży Granicznej, Straży Marszałkowskiej, Służbie Ochrony Państwa, Państwowej Straży Pożarnej, Służbie Celnej, Służbie Celno-Skarbowej i Służbie Więziennej;
-- **3)** traktowane jako równorzędne ze służbą, o której mowa w pkt 1 i 2, wymienione w art. 13 ustawy z dnia 18 lutego 1994 r. o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Straży Marszałkowskiej, Służby Ochrony Państwa, Państwowej Straży Pożarnej, Służby Celno-Skarbowej i Służby Więziennej oraz ich rodzin (Dz. U. z 2024 r. poz. 1121, 1243, 1562 i 1871).
+- **3)** traktowane jako równorzędne ze służbą, o której mowa w pkt 1 i 2, wymienione w art. 13 ustawy z dnia 18 lutego 1994 r. o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Straży Marszałkowskiej, Służby Ochrony Państwa, Państwowej Straży Pożarnej, Służby Celno-Skarbowej i Służby Więziennej oraz ich rodzin (Dz. U. z 2026 r. poz. 505).
 
-3. Decyzję o przyznaniu lub odmowie przyznania świadczenia motywacyjnego Szefowie Agencji, każdy w zakresie swojej właściwości, wydają nie później niż w terminie 30 dni po osiągnięciu przez funkcjonariusza stażu służby, o którym mowa w ust. 1 pkt 1 lub 2.
+3. Decyzję o przyznaniu lub odmowie przyznania świadczenia motywacyjnego Szefowie Agencji, każdy w zakresie swojej właściwości, wydają niepóźniej niż w terminie 30 dni po osiągnięciu przez funkcjonariusza stażu służby, o którym mowa w ust. 1 pkt 1 lub 2.
 
 4. Przed wydaniem decyzji o przyznaniu świadczenia motywacyjnego funkcjonariusz podlega opiniowaniu służbowemu na zasadach, o których mowa w art. 53, jeżeli od dnia wydania ostatniej opinii o tym funkcjonariuszu upłynęły co najmniej 3 miesiące.
 
@@ -2318,7 +2318,7 @@ source: pdf
 
 1. Funkcjonariuszowi przysługuje świadczenie za długoletnią służbę w wysokości 5 % należnego uposażenia zasadniczego po osiągnięciu 15 lat służby.
 
-2. Świadczenie, o którym mowa w ust. 1, zwiększa się o kwotę 1 % należnego uposażenia zasadniczego za każdy kolejny rozpoczęty rok służby, nie więcej jednak niż do wysokości 15 % po 25 latach służby, a prawo do niego wygasa z ostatnim dniem miesiąca, w którym nastąpiło zwolnienie funkcjonariusza ze służby lub zaistniały inne okoliczności uzasadniające wygaśnięcie tego prawa.
+2. Świadczenie, o którym mowa w ust. 1, zwiększa się o kwotę 1 % należnego uposażenia zasadniczego za każdy kolejny rozpoczęty rok służby, niewięcej jednak niż do wysokości 15 % po 25 latach służby, a prawo do niego wygasa z ostatnim dniem miesiąca, w którym nastąpiło zwolnienie funkcjonariusza ze służby lub zaistniały inne okoliczności uzasadniające wygaśnięcie tego prawa.
 
 3. Do świadczenia, o którym mowa w ust. 1, stosuje się odpowiednio przepisy art. 120 oraz art. 125a ust. 2.
 
@@ -2403,7 +2403,7 @@ source: pdf
 
 2. Funkcjonariuszowi uprawnionemu do świadczenia określonego w ust. 1, który nabył prawo do zaopatrzenia emerytalnego, przysługuje prawo wyboru jednego z tych świadczeń.
 
-3. Funkcjonariuszowi zwolnionemu ze służby na podstawie art. 60 ust. 2 pkt 5 lub 6, który z powodu nadal trwającej choroby nie może podjąć zatrudnienia, wypłaca się co miesiąc świadczenie pieniężne określone w ust. 1 przez okres choroby, nie dłużej jednak niż przez okres 3 miesięcy, chyba że wcześniej właściwa komisja lekarska Agencji wyda orzeczenie o inwalidztwie stanowiące podstawę do ustalenia prawa do renty inwalidzkiej.
+3. Funkcjonariuszowi zwolnionemu ze służby na podstawie art. 60 ust. 2 pkt 5 lub 6, który z powodu nadal trwającej choroby nie może podjąć zatrudnienia, wypłaca się co miesiąc świadczenie pieniężne określone w ust. 1 przez okres choroby, niedłużej jednak niż przez okres 3 miesięcy, chyba że wcześniej właściwa komisja lekarska Agencji wyda orzeczenie o inwalidztwie stanowiące podstawę do ustalenia prawa do renty inwalidzkiej.
 
 **Art. 133.** Odprawa, o której mowa w art. 128 ust. 1 pkt 1, oraz świadczenia określone w art. 132 nie przysługują funkcjonariuszowi, który bezpośrednio po zwolnieniu ze służby został przyjęty do zawodowej służby wojskowej lub do innej służby, w której przysługuje prawo do takich świadczeń.
 
@@ -2422,7 +2422,7 @@ source: pdf
 
 1. W przypadku funkcjonariusza, którego śmierć nastąpiła w związku ze służbą, każdemu z dzieci będących na jego utrzymaniu, które w dniu jego śmierci spełniały warunki do uzyskania renty rodzinnej, Szef właściwej Agencji przyznaje pomoc finansową na kształcenie, ze środków przeznaczonych na ten cel w budżecie właściwej Agencji.
 
-2. Pomoc finansowa, o której mowa w ust. 1, przysługuje uczniom i słuchaczom ponadpodstawowych szkół publicznych i niepublicznych oraz publicznych i niepublicznych szkół artystycznych realizujących kształcenie ogólne w zakresie szkoły ponadpodstawowej, a także słuchaczom kolegiów pracowników służb społecznych, oraz studentom szkół wyższych do czasu ukończenia kształcenia, nie dłużej jednak niż do ukończenia 25. roku życia.
+2. Pomoc finansowa, o której mowa w ust. 1, przysługuje uczniom i słuchaczom ponadpodstawowych szkół publicznych i niepublicznych oraz publicznych i niepublicznych szkół artystycznych realizujących kształcenie ogólne w zakresie szkoły ponadpodstawowej, a także słuchaczom kolegiów pracowników służb społecznych, oraz studentom szkół wyższych do czasu ukończenia kształcenia, niedłużej jednak niż do ukończenia 25. roku życia.
 
 3. Prezes Rady Ministrów określi, w drodze rozporządzeń, odrębnie dla każdej Agencji, wysokość pomocy, o której mowa w ust. 1, szczegółowe warunki i tryb jej przyznawania, uwzględniając poziom kształcenia i rodzaj szkoły.
 
@@ -2461,9 +2461,9 @@ source: pdf
 
 - **2)** 70 % miesięcznego uposażenia, o którym mowa w art. 136, za okres urlopu rodzicielskiego przypadający po okresach, o których mowa w pkt 1.
 
-3. Miesięczne uposażenie funkcjonariusza – kobiety, która we wniosku złożonym nie później niż 21 dni po porodzie wystąpi o udzielenie jej bezpośrednio po urlopie macierzyńskim urlopu rodzicielskiego w pełnym wymiarze, wynosi 81,5 % miesięcznego uposażenia, o którym mowa w art. 136, za cały okres odpowiadający okresowi tych urlopów, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy.
+3. Miesięczne uposażenie funkcjonariusza – kobiety, która we wniosku złożonym niepóźniej niż 21 dni po porodzie wystąpi o udzielenie jej bezpośrednio po urlopie macierzyńskim urlopu rodzicielskiego w pełnym wymiarze, wynosi 81,5 % miesięcznego uposażenia, o którym mowa w art. 136, za cały okres odpowiadający okresowi tych urlopów, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy.
 
-4. Miesięczne uposażenie funkcjonariusza, który we wniosku złożonym nie później niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, wystąpi o udzielenie mu urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, wynosi 81,5 % uposażenia, o którym mowa w art. 136, za cały okres odpowiadający okresowi tych urlopów, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy.
+4. Miesięczne uposażenie funkcjonariusza, który we wniosku złożonym niepóźniej niż 21 dni po przyjęciu dziecka na wychowanie i wystąpieniu do sądu opiekuńczego z wnioskiem o wszczęcie postępowania w sprawie przysposobienia dziecka albo po przyjęciu dziecka na wychowanie jako rodzina zastępcza, z wyjątkiem rodziny zastępczej zawodowej, wystąpi o udzielenie mu urlopu na warunkach urlopu macierzyńskiego i urlopu rodzicielskiego w pełnym wymiarze, wynosi 81,5 % uposażenia, o którym mowa w art. 136, za cały okres odpowiadający okresowi tych urlopów, z wyłączeniem okresu, o którym mowa w art. 182 § 4 Kodeksu pracy.
 
 5. Uposażenie za okres odpowiadający okresowi urlopu rodzicielskiego w części przysługującej drugiemu rodzicowi dziecka będącemu funkcjonariuszem ABW albo AW, o której mowa w art. 182 § 4 Kodeksu pracy, wynosi 70 % uposażenia, o którym mowa w art. 136.
 
@@ -2479,16 +2479,15 @@ source: pdf
 
 2. Zwolnienie lekarskie obejmuje okres, w którym funkcjonariusz jest zwolniony od zajęć służbowych z powodu:
 
-- **1)** choroby funkcjonariusza, w tym niemożności wykonywania zajęć służbowych z przyczyn określonych w art. 6 ust. 2 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa (Dz. U. z 2025 r. poz. 501);
+- **1)** choroby funkcjonariusza, w tym niemożności wykonywania zajęć służbowych z przyczyn określonych w art. 6 ust. 2 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa (Dz. U. z 2026 r. poz. 854);
 - **2)** oddawania krwi lub jej składników w jednostkach organizacyjnych publicznej służby krwi lub z powodu okresowego badania lekarskiego dawców krwi;
 - **3)** konieczności osobistego sprawowania opieki nad chorym dzieckiem własnym lub małżonka funkcjonariusza, dzieckiem przysposobionym, dzieckiem przyjętym na wychowanie i utrzymanie, do ukończenia przez nie 14. roku życia;
 - **4)** konieczności osobistego sprawowania opieki nad chorym członkiem rodziny; za członków rodziny uważa się małżonka, rodziców, rodzica dziecka funkcjonariusza, ojczyma, macochę, teściów, dziadków, wnuki, rodzeństwo oraz dzieci w wieku powyżej 14 lat, jeżeli pozostają we wspólnym gospodarstwie domowym z funkcjonariuszem w okresie sprawowania nad nimi opieki;
-- **5)** konieczności osobistego sprawowania opieki nad dzieckiem własnym lub małżonka funkcjonariusza, dzieckiem przysposobionym, dzieckiem przyjętym na wychowanie i utrzymanie do ukończenia przez nie 8. roku życia, w przypadku:
-    - **a)** nieprzewidzianego zamknięcia żłobka, klubu dziecięcego, przedszkola lub szkoły, do których dziecko uczęszcza, a także w przypadku choroby niani, z którą rodzice mają zawartą umowę uaktywniającą, o której mowa w art. 50 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2024 r. poz. 338, 743 i 858 oraz z 2025 r. poz. 620), lub dziennego opiekuna, sprawujących opiekę nad dzieckiem,
+- **5)** konieczności osobistego sprawowania opieki nad dzieckiem własnym lub małżonka funkcjonariusza, dzieckiem przysposobionym, dzieckiem przyjętym na wychowanie i utrzymanie do ukończenia przez nie 8. roku życia, w przypadku: [a) nieprzewidzianego zamknięcia żłobka, klubu dziecięcego, przedszkola lub szkoły, do których dziecko uczęszcza, a także w przypadku choroby niani, z którą rodzice mają zawartą umowę uaktywniającą, o której mowa w art. 50 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798), lub dziennego opiekuna, sprawujących opiekę nad dzieckiem,] <a) nieprzewidzianego zamknięcia żłobka, klubu dziecięcego, punktu opieki dziennej, przedszkola, oddziału przedszkolnego w szkole podstawowej, innej formy wychowania przedszkolnego lub szkoły, do których dziecko uczęszcza, a także w przypadku choroby niani, z którą rodzice mają zawartą umowę uaktywniającą, o której mowa w art. 50 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798 oraz z 2026 r. poz. 1123), sprawującej opiekę nad dzieckiem,>
     - **b)** porodu lub choroby małżonka funkcjonariusza lub rodzica dziecka funkcjonariusza, stale opiekujących się dzieckiem, jeżeli poród lub choroba uniemożliwia temu małżonkowi lub rodzicowi sprawowanie opieki nad dzieckiem,
     - **c)** pobytu małżonka funkcjonariusza lub rodzica dziecka funkcjonariusza, stale opiekujących się dzieckiem, w szpitalu lub innym zakładzie leczniczym podmiotu leczniczego wykonującego działalność leczniczą w rodzaju stacjonarne i całodobowe świadczenia zdrowotne.
 
-3. Zwolnienie od zajęć służbowych z powodu konieczności osobistego sprawowania opieki, o której mowa w ust. 2 pkt 3 i 5, przysługuje przez okres nie dłuższy niż 60 dni w roku kalendarzowym, a w przypadku, o którym mowa w ust. 2 pkt 4 – przez okres nie dłuższy niż 14 dni w roku kalendarzowym, przy czym okresy te łącznie nie mogą przekroczyć 60 dni w roku kalendarzowym.
+3. Zwolnienie od zajęć służbowych z powodu konieczności osobistego sprawowania opieki, o której mowa w ust. 2 pkt 3 i 5, przysługuje przez okres niedłuższy niż 60 dni w roku kalendarzowym, a w przypadku, o którym mowa w ust. 2 pkt 4 – przez okres niedłuższy niż 14 dni w roku kalendarzowym, przy czym okresy te łącznie nie mogą przekroczyć 60 dni w roku kalendarzowym.
 
 4. Przepis ust. 3 stosuje się bez względu na liczbę dzieci i innych członków rodziny wymagających opieki.
 
@@ -2549,9 +2548,7 @@ source: pdf
 
 6. Jeżeli w wyniku kontroli zostanie ustalone, że zwolnienie lekarskie zostało sfałszowane, funkcjonariusz traci prawo do uposażenia za cały okres zwolnienia.
 
-7. Kontrola prawidłowości wykorzystania zwolnień lekarskich polega na ustaleniu, czy funkcjonariusz w okresie orzeczonej niezdolności do służby, w tym sprawowania osobistej opieki nad dzieckiem lub innym członkiem rodziny, nie wykorzystuje zwolnienia lekarskiego w sposób niezgodny z jego celem, a w szczególności czy nie wykonuje pracy zarobkowej.
-
-8. Kontrola oświadczenia funkcjonariusza, o którym mowa w art. 136c ust. 1 pkt 3, polega na ustaleniu, czy nastąpiło nieprzewidziane zamknięcie żłobka, klubu dziecięcego, przedszkola lub szkoły, do których uczęszcza dziecko funkcjonariusza, lub na ustaleniu, czy niania lub dzienny opiekun dziecka przebywali na zwolnieniu lekarskim.
+7. Kontrola prawidłowości wykorzystania zwolnień lekarskich polega na ustaleniu, czy funkcjonariusz w okresie orzeczonej niezdolności do służby, w tym sprawowania osobistej opieki nad dzieckiem lub innym członkiem rodziny, nie wykorzystuje zwolnienia lekarskiego w sposób niezgodny z jego celem, a w szczególności czy nie wykonuje pracy zarobkowej. [8. Kontrola oświadczenia funkcjonariusza, o którym mowa w art. 136c ust. 1 pkt 3, polega na ustaleniu, czy nastąpiło nieprzewidziane zamknięcie żłobka, klubu dziecięcego, przedszkola lub szkoły, do których uczęszcza dziecko funkcjonariusza, lub na ustaleniu, czy niania lub dzienny opiekun dziecka przebywali na zwolnieniu lekarskim.] <8. Kontrola oświadczenia funkcjonariusza, o którym mowa w art. 136c ust. 1 pkt 3, polega na ustaleniu, czy nastąpiło nieprzewidziane zamknięcie żłobka, klubu dziecięcego, punktu opieki dziennej, przedszkola, oddziału przedszkolnego w szkole podstawowej, innej formy wychowania przedszkolnego lub szkoły, do których uczęszcza dziecko funkcjonariusza, lub na ustaleniu, czy niania przebywała na zwolnieniu lekarskim.>
 
 9. Kontrolę prawidłowości wykorzystania zwolnienia lekarskiego oraz oświadczenia funkcjonariusza, o którym mowa w art. 136c ust. 1 pkt 3, przeprowadza osoba upoważniona przez przełożonego funkcjonariusza.
 
@@ -2590,7 +2587,7 @@ source: pdf
 
 2. Środki finansowe, o których mowa w ust. 1, zwiększają fundusz na nagrody uznaniowe i zapomogi.
 
-3. Rozdział środków finansowych, o których mowa w ust. 1, odbywa się po zakończeniu okresu rozliczeniowego, trwającego nie krócej niż miesiąc kalendarzowy i nie dłużej niż 3 miesiące kalendarzowe, przy czym wybór okresu rozliczeniowego uzależnia się od wielkości środków finansowych uzyskanych z tytułu zmniejszenia uposażeń funkcjonariuszy.
+3. Rozdział środków finansowych, o których mowa w ust. 1, odbywa się po zakończeniu okresu rozliczeniowego, trwającego niekrócej niż miesiąc kalendarzowy i niedłużej niż 3 miesiące kalendarzowe, przy czym wybór okresu rozliczeniowego uzależnia się od wielkości środków finansowych uzyskanych z tytułu zmniejszenia uposażeń funkcjonariuszy.
 
 **Art. 136h.** Zmniejszenia wysokości uposażenia zasadniczego wraz z dodatkami o charakterze stałym za okres przebywania na zwolnieniu lekarskim nie uwzględnia się przy ustalaniu podstawy wymiaru świadczeń, o których mowa w art. 123 ust. 1 pkt 1, 3 i 5 i ust. 2 pkt 2 oraz art. 132 ust. 1.
 

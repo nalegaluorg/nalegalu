@@ -5,7 +5,7 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o wymaganiach weterynar
 -agonistycznym*
 
 Łącznie: **21** orzeczeń
-(pominięto 40 orzeczeń sądów rejonowych)
+(pominięto 41 orzeczeń sądów rejonowych)
 
 ## art. 1 (1)
 

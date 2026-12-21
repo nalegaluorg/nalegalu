@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 5 lipca 2002 r. o świadczeniu przez prawników zagranicznych pomocy prawnej w Rzeczypospolitej Polskiej.*
 
 Łącznie: **17** orzeczeń
-(pominięto 10 orzeczeń sądów rejonowych)
+(pominięto 14 orzeczeń sądów rejonowych)
 
 ## art. 1 (3)
 

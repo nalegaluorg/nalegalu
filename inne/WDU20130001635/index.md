@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2013-11-22 |
 | Data wydania | 2013-12-23 |
-| Ostatnia zmiana | 2025-10-09 |
+| Ostatnia zmiana | 2026-11-06 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20130001635) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2013/1635/text.pdf) |
 
 **Art. 1.** Ustawa określa zadania i zasady działania w ramach systemu powiadamiania ratunkowego, zasady jego finansowania oraz organy właściwe w sprawach powiadamiania ratunkowego.

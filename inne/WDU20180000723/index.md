@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2018-03-01 |
 | Data wydania | 2018-04-12 |
-| Ostatnia zmiana | 2026-06-30 |
+| Ostatnia zmiana | 2026-10-08 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000723) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2018/723/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -34,11 +34,9 @@ source: pdf
 - **1)** zasady i tryb przeciwdziałania praniu pieniędzy oraz finansowaniu terroryzmu;
 - **2)** warunki wykonywania działalności gospodarczej przez niektóre instytucje obowiązane.
 
-**Art. 2.**
+**Art. 2.** 1. Instytucjami obowiązanymi są: [1) banki krajowe, oddziały banków zagranicznych, oddziały instytucji kredytowych, instytucje finansowe mające siedzibę na terytorium Rzeczypospolitej Polskiej oraz oddziały instytucji finansowych niemających siedziby na terytorium Rzeczypospolitej Polskiej, w rozumieniu ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2024 r. poz. 1646, 1685 i 1863 oraz z 2025 r. poz. 146, 222 i 525);]
 
-1. Instytucjami obowiązanymi są:
-
-- **1)** banki krajowe, oddziały banków zagranicznych, oddziały instytucji kredytowych, instytucje finansowe mające siedzibę na terytorium Rzeczypospolitej Polskiej oraz oddziały instytucji finansowych niemających siedziby na terytorium Rzeczypospolitej Polskiej, w rozumieniu ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2024 r. poz. 1646, 1685 i 1863 oraz z 2025 r. poz. 146, 222 i 525);
+- **1)** banki krajowe, oddziały instytucji kredytowych, instytucje finansowe mające siedzibę na terytorium Rzeczypospolitej Polskiej, oddziały instytucji finansowych niemających siedziby na terytorium Rzeczypospolitej Polskiej oraz oddziały z państw trzecich, w rozumieniu ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, z późn. zm. );
 - **2)** spółdzielcze kasy oszczędnościowo-kredytowe oraz Krajowa Spółdzielcza Kasa Oszczędnościowo-Kredytowa, w rozumieniu ustawy z dnia 5 listopada 2009 r. o spółdzielczych kasach oszczędnościowo-kredytowych (Dz. U. z 2025 r. poz. 379);
 - **3)** krajowe instytucje płatnicze, krajowe instytucje pieniądza elektronicznego, oddziały unijnych instytucji płatniczych, oddziały unijnych i zagranicznych instytucji pieniądza elektronicznego, małe instytucje płatnicze, biura usług płatniczych oraz agenci rozliczeniowi, w rozumieniu ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych (Dz. U. z 2024 r. poz. 30, 731 i 1222 oraz z 2025 r. poz. 146);
 - **4)** firmy inwestycyjne, banki powiernicze w rozumieniu ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi (Dz. U. z 2024 r. poz. 722 i 1863 oraz z 2025 r. poz. 146) oraz oddziały zagranicznych firm inwestycyjnych w rozumieniu tej ustawy, prowadzące działalność na terytorium Rzeczypospolitej Polskiej;
@@ -1204,9 +1202,17 @@ source: pdf
 - **5)** kwotę i walutę transakcji albo wagę i próbę złota dewizowego lub platyny dewizowej będących przedmiotem transakcji;
 - **6)** rodzaj transakcji;
 - **7)** tytuł transakcji;
-- **7a)** przedmiot transakcji, a jeżeli przedmiotem transakcji jest nieruchomość także: a) adres lub miejsce położenia oraz numer księgi wieczystej nieruchomości, b) powierzchnię nieruchomości, c) powierzchnię użytkową lokalu mieszkalnego albo domu jednorodzinnego, d) liczbę pokoi w lokalu mieszkalnym albo domu jednorodzinnym, e) kondygnację nadziemną budynku, na której znajduje się lokal mieszkalny – w przypadku informacji przekazywanych przez instytucje obowiązane, o których mowa w art. 2 ust. 1 pkt 13;
+- **7a)** przedmiot transakcji, a jeżeli przedmiotem transakcji jest nieruchomość także:
+    - **a)** adres lub miejsce położenia oraz numer księgi wieczystej nieruchomości,
+    - **b)** powierzchnię nieruchomości,
+    - **c)** powierzchnię użytkową lokalu mieszkalnego albo domu jednorodzinnego,
+    - **d)** liczbę pokoi w lokalu mieszkalnym albo domu jednorodzinnym,
+    - **e)** kondygnację nadziemną budynku, na której znajduje się lokal mieszkalny – w przypadku informacji przekazywanych przez instytucje obowiązane, o których mowa w art. 2 ust. 1 pkt 13;
+
 - **8)** sposób wydania dyspozycji lub zlecenia przeprowadzenia transakcji;
-- **9)** numery rachunków wykorzystanych do przeprowadzenia transakcji oznaczone identyfikatorem Międzynarodowego Numeru Rachunku Bankowego (IBAN) lub identyfikatorem zawierającym kod kraju oraz numer rachunku w przypadku rachunków nieoznaczonych IBAN. <7. Jeżeli informacja, o której mowa w ust. 6 pkt 7a lit. b–e, nie jest znana instytucji obowiązanej lub możliwa do ustalenia przez instytucję obowiązaną, instytucja obowiązana przekazuje tę informację na podstawie oświadczenia strony dokonującej przeniesienia własności lub innego prawa do nieruchomości na nabywcę.>
+- **9)** numery rachunków wykorzystanych do przeprowadzenia transakcji oznaczone identyfikatorem Międzynarodowego Numeru Rachunku Bankowego (IBAN) lub identyfikatorem zawierającym kod kraju oraz numer rachunku w przypadku rachunków nieoznaczonych IBAN.
+
+7. Jeżeli informacja, o której mowa w ust. 6 pkt 7a lit. b–e, nie jest znana instytucji obowiązanej lub możliwa do ustalenia przez instytucję obowiązaną, instytucja obowiązana przekazuje tę informację na podstawie oświadczenia strony dokonującej przeniesienia własności lub innego prawa do nieruchomości na nabywcę.
 
 **Art. 73.**
 
@@ -1383,7 +1389,7 @@ source: pdf
 
 **Art. 89.**
 
-1. Instytucja obowiązana, z wyłączeniem banków krajowych, oddziałów banków zagranicznych, oddziałów instytucji kredytowych oraz spółdzielczych kas oszczędnościowo-kredytowych, niezwłocznie zawiadamia właściwego prokuratora o przypadku powzięcia uzasadnionego podejrzenia, że wartości majątkowe będące przedmiotem transakcji lub zgromadzone na rachunku pochodzą z przestępstwa innego niż przestępstwo prania pieniędzy lub finansowania terroryzmu lub z przestępstwa skarbowego albo mają związek z przestępstwem innym niż przestępstwo prania pieniędzy lub finansowania terroryzmu lub z przestępstwem skarbowym.
+1. Instytucja obowiązana, z wyłączeniem banków krajowych, [oddziałów banków zagranicznych] <oddziałów z państw trzecich>, oddziałów instytucji kredytowych oraz spółdzielczych kas oszczędnościowo-kredytowych, niezwłocznie zawiadamia właściwego prokuratora o przypadku powzięcia uzasadnionego podejrzenia, że wartości majątkowe będące przedmiotem transakcji lub zgromadzone na rachunku pochodzą z przestępstwa innego niż przestępstwo prania pieniędzy lub finansowania terroryzmu lub z przestępstwa skarbowego albo mają związek z przestępstwem innym niż przestępstwo prania pieniędzy lub finansowania terroryzmu lub z przestępstwem skarbowym.
 
 2. W zawiadomieniu instytucja obowiązana przekazuje pozostające w jej posiadaniu informacje związane z powziętym podejrzeniem oraz informację o przewidywanym terminie przeprowadzenia transakcji, o której mowa w ust. 1.
 
@@ -1919,9 +1925,9 @@ source: pdf
 - **3)** wskazanie usług świadczonych na rzecz spółek lub trustów;
 - **4)** kwalifikowany podpis elektroniczny, podpis zaufany albo podpis osobisty składającego wniosek.
 
-2. Do wniosku, o którym mowa w ust. 1, dołącza się oświadczenie przedsiębiorcy następującej treści: „Oświadczam, że dane zawarte we wniosku są kompletne i zgodne z prawdą. Znane mi są warunki wykonywania działalności na rzecz spółek lub trustów, o której mowa w ustawie z dnia 1 marca 2018 r. o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu (Dz. U. z 2025 r. poz. 000). W szczególności oświadczam, że spełnione są warunki, o których mowa w art. 129b i art. 129c wymienionej ustawy.”. Składający oświadczenie zawiera w nim klauzulę następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu uprawnionego do odebrania oświadczenia o odpowiedzialności karnej za złożenie fałszywego oświadczenia.
+2. Do wniosku, o którym mowa w ust. 1, dołącza się oświadczenie przedsiębiorcy następującej treści: „Oświadczam, że dane zawarte we wniosku są kompletne i zgodne z prawdą. Znane mi są warunki wykonywania działalności na rzecz spółek lub trustów, o której mowa w ustawie z dnia 1 marca 2018 r. o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu (Dz. U. z 2025 r. poz. 644). W szczególności oświadczam, że spełnione są warunki, o których mowa w art. 129b i art. 129c wymienionej ustawy.”. Składający oświadczenie zawiera w nim klauzulę następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu uprawnionego do odebrania oświadczenia o odpowiedzialności karnej za złożenie fałszywego oświadczenia.
 
-3. Organ właściwy w sprawach rejestru działalności na rzecz spółek lub trustów dokonuje wpisu do tego rejestru w terminie 14 dni od dnia wpływu wniosku o wpis wraz z oświadczeniem, o którym mowa w ust. 2.
+3. Organ właściwy w sprawach rejestru działalności na rzecz spółek lub trustów dokonuje wpisu do tego rejestru w terminie 14 dni [od dnia wpływu wniosku o wpis]<od dnia wpływu wniosku o wpis, a w przypadku uzupełnienia wniosku w wyznaczonym terminie – uzupełnionego wniosku o wpis,> wraz z oświadczeniem, o którym mowa w ust. 2. <4. Jeżeli w terminie określonym w ust. 3 organ właściwy w sprawach rejestru działalności na rzecz spółek lub trustów nie dokona wpisu do tego rejestru lub nie wyda decyzji, o której mowa w art. 129g, przedsiębiorca rozpoczyna działalność na rzecz spółek lub trustów z dniem następującym po upływie 45 dni od dnia wpływu odpowiednio wniosku o wpis albo uzupełnionego wniosku o wpis, wraz z oświadczeniem, o którym mowa w ust. 2, do organu właściwego w sprawach rejestru działalności na rzecz spółek lub trustów, chyba że najpóźniej w ostatnim dniu roboczym poprzedzającym dzień upływu tego terminu przedsiębiorca wycofa wniosek o wpis.>
 
 **Art. 129g.** Organ właściwy w sprawach rejestru działalności na rzecz spółek lub trustów odmawia, w drodze decyzji, dokonania wpisu do tego rejestru, jeżeli:
 
@@ -1934,6 +1940,7 @@ source: pdf
 - **2)** imię, nazwisko albo nazwę (firmę);
 - **3)** numer w rejestrze przedsiębiorców w Krajowym Rejestrze Sądowym, o ile został nadany, oraz NIP;
 - **4)** wskazanie świadczonych usług, o których mowa w art. 2 ust. 1 pkt 16;
+- **4a)** datę rozpoczęcia działalności na rzecz spółek lub trustów – w przypadku jej rozpoczęcia zgodnie z art. 129f ust. 4;
 - **5)** informacje o zawieszeniu działalności;
 - **6)** informacje o zakończeniu działalności na rzecz spółek lub trustów.
 
@@ -2005,7 +2012,7 @@ source: pdf
 - **3)** wskazanie świadczonych usług w zakresie walut wirtualnych, o których mowa w art. 2 ust. 1 pkt 12;
 - **4)** kwalifikowany podpis elektroniczny, podpis zaufany albo podpis osobisty składającego wniosek.
 
-2. Do wniosku, o którym mowa w ust. 1, dołącza się oświadczenie przedsiębiorcy następującej treści: „Oświadczam, że dane zawarte we wniosku są kompletne i zgodne z prawdą. Znane mi są warunki wykonywania działalności w zakresie walut wirtualnych, o której mowa w ustawie z dnia 1 marca 2018 r. o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu (Dz. U. z 2025 r. poz. 000). W szczególności oświadczam, że spełnione są warunki, o których mowa w art. 129n i art. 129o wymienionej ustawy.”. Składający oświadczenie zawiera w nim klauzulę następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu uprawnionego do odebrania oświadczenia o odpowiedzialności karnej za złożenie fałszywego oświadczenia.
+2. Do wniosku, o którym mowa w ust. 1, dołącza się oświadczenie przedsiębiorcy następującej treści: „Oświadczam, że dane zawarte we wniosku są kompletne i zgodne z prawdą. Znane mi są warunki wykonywania działalności w zakresie walut wirtualnych, o której mowa w ustawie z dnia 1 marca 2018 r. o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu (Dz. U. z 2025 r. poz. 644). W szczególności oświadczam, że spełnione są warunki, o których mowa w art. 129n i art. 129o wymienionej ustawy.”. Składający oświadczenie zawiera w nim klauzulę następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu uprawnionego do odebrania oświadczenia o odpowiedzialności karnej za złożenie fałszywego oświadczenia.
 
 3. Organ właściwy w sprawach rejestru działalności w zakresie walut wirtualnych dokonuje wpisu do tego rejestru w terminie 14 dni od dnia wpływu wniosku o wpis wraz z oświadczeniem, o którym mowa w ust. 2.
 

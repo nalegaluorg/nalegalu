@@ -2,10 +2,10 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 27 kwietnia 2001 r. Prawo ochrony środowiska.*
 
-Łącznie: **967** orzeczeń
-(pominięto 982 orzeczeń sądów rejonowych)
+Łącznie: **981** orzeczeń
+(pominięto 989 orzeczeń sądów rejonowych)
 
-## art. 3 (139)
+## art. 3 (142)
 
 - 2022-09-27 | SO | [I ACa 1084/21](https://www.saos.org.pl/judgments/477843) | Wyrok
 - 2022-02-10 | SO | [I ACa 547/21](https://www.saos.org.pl/judgments/485439) | Wyrok
@@ -36,7 +36,10 @@ Orzeczenia powołujące: *Ustawa z dnia 27 kwietnia 2001 r. Prawo ochrony środo
 - 2017-11-09 | SO | [III AUa 1407/17](https://www.saos.org.pl/judgments/323640) | Wyrok
 - 2017-10-19 | SO | [I ACa 392/17](https://www.saos.org.pl/judgments/313072) | Wyrok
 - 2017-06-21 | SO | [I ACa 103/17](https://www.saos.org.pl/judgments/400828) | Wyrok
+- 2017-02-22 | SO | [I ACa 888/16](https://www.saos.org.pl/judgments/547893) | Wyrok
 - 2017-01-20 | SO | [I ACa 750/16](https://www.saos.org.pl/judgments/272085) | Wyrok
+- 2016-09-06 | SO | [I ACa 899/15](https://www.saos.org.pl/judgments/548810) | Wyrok
+- 2016-08-04 | SO | [I ACa 164/16](https://www.saos.org.pl/judgments/548709) | Wyrok
 - 2016-03-01 | SO | [I ACa 1035/15](https://www.saos.org.pl/judgments/214622) | Wyrok
 - 2015-08-20 | SO | [I ACa 133/15](https://www.saos.org.pl/judgments/176863) | Wyrok
 - 2021-11-17 | SO | [XII C 2235/18](https://www.saos.org.pl/judgments/453877) | Wyrok
@@ -295,7 +298,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 kwietnia 2001 r. Prawo ochrony środo
 - 2017-12-28 | SO | [XVIII C 895/17](https://www.saos.org.pl/judgments/329678) | Wyrok
 - 2016-04-21 | SO | [XII C 4/14](https://www.saos.org.pl/judgments/224252) | Wyrok
 
-## art. 129 (821)
+## art. 129 (834)
 
 - 2011-05-06 | SN | [II CSK 421/10](https://www.saos.org.pl/judgments/94867) | Wyrok ★
 - 2010-05-06 | SN | [II CSK 602/09](https://www.saos.org.pl/judgments/92172) | Wyrok ★
@@ -305,6 +308,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 kwietnia 2001 r. Prawo ochrony środo
 - 2024-09-30 | SO | [I ACa 2743/23](https://www.saos.org.pl/judgments/545668) | Wyrok
 - 2024-08-13 | SO | [I ACa 427/23](https://www.saos.org.pl/judgments/546671) | Wyrok
 - 2024-06-27 | SO | [I ACa 75/24](https://www.saos.org.pl/judgments/494536) | Wyrok
+- 2024-04-12 | SO | [I ACa 462/23](https://www.saos.org.pl/judgments/551829) | Wyrok
 - 2024-02-19 | SO | [I ACa 1382/23](https://www.saos.org.pl/judgments/545977) | Wyrok
 - 2023-09-29 | SO | [I ACa 532/23](https://www.saos.org.pl/judgments/494284) | Wyrok
 - 2023-08-17 | SO | [I ACa 871/22](https://www.saos.org.pl/judgments/494672) | Wyrok
@@ -427,6 +431,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 kwietnia 2001 r. Prawo ochrony środo
 - 2020-01-29 | SO | [I ACa 146/19](https://www.saos.org.pl/judgments/446832) | Wyrok
 - 2020-01-22 | SO | [I ACa 1134/18](https://www.saos.org.pl/judgments/417658) | Wyrok
 - 2020-01-09 | SO | [I ACa 54/19](https://www.saos.org.pl/judgments/404855) | Wyrok
+- 2019-12-20 | SO | [I ACa 752/18](https://www.saos.org.pl/judgments/556689) | Wyrok
 - 2019-12-11 | SO | [I ACa 296/19](https://www.saos.org.pl/judgments/460015) | Wyrok
 - 2019-12-10 | SO | [I ACa 49/19](https://www.saos.org.pl/judgments/405172) | Wyrok
 - 2019-11-28 | SO | [I ACa 1193/18](https://www.saos.org.pl/judgments/420202) | Wyrok
@@ -611,21 +616,32 @@ Orzeczenia powołujące: *Ustawa z dnia 27 kwietnia 2001 r. Prawo ochrony środo
 - 2017-02-28 | SO | [I ACa 341/15](https://www.saos.org.pl/judgments/286200) | Wyrok
 - 2017-02-27 | SO | [I ACa 1962/15](https://www.saos.org.pl/judgments/288885) | Wyrok
 - 2017-02-27 | SO | [I ACa 1638/15](https://www.saos.org.pl/judgments/278272) | Wyrok
+- 2017-02-22 | SO | [I ACa 888/16](https://www.saos.org.pl/judgments/547893) | Wyrok
 - 2017-02-22 | SO | [I ACa 886/15](https://www.saos.org.pl/judgments/288906) | Wyrok
 - 2017-02-22 | SO | [I ACa 2004/14](https://www.saos.org.pl/judgments/275817) | Wyrok
+- 2017-02-15 | SO | [I ACa 1245/15](https://www.saos.org.pl/judgments/548800) | Wyrok
 - 2017-02-10 | SO | [VI ACa 825/14](https://www.saos.org.pl/judgments/274705) | Wyrok
 - 2017-01-20 | SO | [I ACa 750/16](https://www.saos.org.pl/judgments/272085) | Wyrok
 - 2016-11-22 | SO | [I ACa 848/16](https://www.saos.org.pl/judgments/273570) | Wyrok
 - 2016-11-02 | SO | [I ACa 495/16](https://www.saos.org.pl/judgments/272079) | Wyrok
+- 2016-09-15 | SO | [I ACa 315/16](https://www.saos.org.pl/judgments/547860) | Wyrok
 - 2016-09-07 | SO | [I ACa 244/16](https://www.saos.org.pl/judgments/391821) | Wyrok
+- 2016-09-06 | SO | [I ACa 899/15](https://www.saos.org.pl/judgments/548810) | Wyrok
 - 2016-09-01 | SO | [I ACa 241/16](https://www.saos.org.pl/judgments/259612) | Wyrok
+- 2016-08-04 | SO | [I ACa 164/16](https://www.saos.org.pl/judgments/548709) | Wyrok
 - 2016-08-03 | SO | [I ACa 47/16](https://www.saos.org.pl/judgments/543868) | Wyrok
+- 2016-06-02 | SO | [I ACa 1447/15](https://www.saos.org.pl/judgments/547832) | Wyrok
 - 2016-05-24 | SO | [I ACa 1677/15](https://www.saos.org.pl/judgments/233663) | Wyrok
+- 2016-05-19 | SO | [I ACa 1465/15](https://www.saos.org.pl/judgments/547835) | Wyrok
 - 2016-05-12 | SO | [I ACa 1463/15](https://www.saos.org.pl/judgments/249101) | Wyrok
 - 2016-05-05 | SO | [I ACa 1591/15](https://www.saos.org.pl/judgments/228212) | Wyrok
+- 2016-04-27 | SO | [I ACa 1295/15](https://www.saos.org.pl/judgments/547829) | Wyrok
 - 2016-04-26 | SO | [I ACa 116/15](https://www.saos.org.pl/judgments/226243) | Wyrok
+- 2016-04-20 | SO | [I ACa 1264/15](https://www.saos.org.pl/judgments/547828) | Wyrok
 - 2016-04-20 | SO | [VI ACa 463/15](https://www.saos.org.pl/judgments/251452) | Wyrok
 - 2016-04-14 | SO | [I ACa 1276/15](https://www.saos.org.pl/judgments/249097) | Wyrok
+- 2016-04-13 | SO | [I ACa 319/15](https://www.saos.org.pl/judgments/548711) | Wyrok
+- 2016-04-13 | SO | [I ACa 334/15](https://www.saos.org.pl/judgments/547862) | Wyrok
 - 2016-03-23 | SO | [I ACa 1404/15](https://www.saos.org.pl/judgments/218854) | Wyrok
 - 2016-03-14 | SO | [VI ACa 87/15](https://www.saos.org.pl/judgments/222160) | Wyrok
 - 2016-03-10 | SO | [I ACa 1345/15](https://www.saos.org.pl/judgments/215936) | Wyrok
@@ -1138,7 +1154,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 kwietnia 2001 r. Prawo ochrony środo
 - 2021-10-25 | SO | [I ACa 403/20](https://www.saos.org.pl/judgments/527262) | Wyrok
 - 2020-08-26 | SO | [I ACa 623/19](https://www.saos.org.pl/judgments/435516) | Wyrok
 
-## art. 130 (256)
+## art. 130 (260)
 
 - 2008-10-10 | SN | [II CSK 216/08](https://www.saos.org.pl/judgments/88846) | Wyrok ★
 - 2024-08-13 | SO | [I ACa 427/23](https://www.saos.org.pl/judgments/546671) | Wyrok
@@ -1198,8 +1214,12 @@ Orzeczenia powołujące: *Ustawa z dnia 27 kwietnia 2001 r. Prawo ochrony środo
 - 2017-06-21 | SO | [I ACa 103/17](https://www.saos.org.pl/judgments/400828) | Wyrok
 - 2017-06-14 | SO | [I ACa 32/17](https://www.saos.org.pl/judgments/323351) | Wyrok
 - 2017-03-22 | SO | [VI ACa 34/16](https://www.saos.org.pl/judgments/291627) | Wyrok
+- 2017-02-22 | SO | [I ACa 888/16](https://www.saos.org.pl/judgments/547893) | Wyrok
 - 2017-01-20 | SO | [I ACa 750/16](https://www.saos.org.pl/judgments/272085) | Wyrok
+- 2016-09-15 | SO | [I ACa 315/16](https://www.saos.org.pl/judgments/547860) | Wyrok
 - 2016-09-07 | SO | [I ACa 244/16](https://www.saos.org.pl/judgments/391821) | Wyrok
+- 2016-09-06 | SO | [I ACa 899/15](https://www.saos.org.pl/judgments/548810) | Wyrok
+- 2016-08-04 | SO | [I ACa 164/16](https://www.saos.org.pl/judgments/548709) | Wyrok
 - 2016-03-01 | SO | [I ACa 1035/15](https://www.saos.org.pl/judgments/214622) | Wyrok
 - 2015-08-12 | SO | [I ACa 1396/14](https://www.saos.org.pl/judgments/240332) | Wyrok
 - 2015-04-09 | SO | [I ACa 1486/14](https://www.saos.org.pl/judgments/152179) | Wyrok
@@ -1397,7 +1417,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 kwietnia 2001 r. Prawo ochrony środo
 - 2017-10-18 | SO | [II C 252/14](https://www.saos.org.pl/judgments/329739) | Uzasadnienie
 - 2017-04-07 | SO | [XII C 2018/16](https://www.saos.org.pl/judgments/288651) | Uzasadnienie
 
-## art. 131 (260)
+## art. 131 (264)
 
 - 2024-08-13 | SO | [I ACa 427/23](https://www.saos.org.pl/judgments/546671) | Wyrok
 - 2022-09-27 | SO | [I ACa 1084/21](https://www.saos.org.pl/judgments/477843) | Wyrok
@@ -1456,8 +1476,12 @@ Orzeczenia powołujące: *Ustawa z dnia 27 kwietnia 2001 r. Prawo ochrony środo
 - 2017-06-21 | SO | [I ACa 103/17](https://www.saos.org.pl/judgments/400828) | Wyrok
 - 2017-06-14 | SO | [I ACa 32/17](https://www.saos.org.pl/judgments/323351) | Wyrok
 - 2017-03-22 | SO | [VI ACa 34/16](https://www.saos.org.pl/judgments/291627) | Wyrok
+- 2017-02-22 | SO | [I ACa 888/16](https://www.saos.org.pl/judgments/547893) | Wyrok
 - 2017-01-20 | SO | [I ACa 750/16](https://www.saos.org.pl/judgments/272085) | Wyrok
+- 2016-09-15 | SO | [I ACa 315/16](https://www.saos.org.pl/judgments/547860) | Wyrok
 - 2016-09-07 | SO | [I ACa 244/16](https://www.saos.org.pl/judgments/391821) | Wyrok
+- 2016-09-06 | SO | [I ACa 899/15](https://www.saos.org.pl/judgments/548810) | Wyrok
+- 2016-08-04 | SO | [I ACa 164/16](https://www.saos.org.pl/judgments/548709) | Wyrok
 - 2016-03-01 | SO | [I ACa 1035/15](https://www.saos.org.pl/judgments/214622) | Wyrok
 - 2016-02-04 | SO | [I ACa 1460/15](https://www.saos.org.pl/judgments/218276) | Wyrok
 - 2015-08-12 | SO | [I ACa 1396/14](https://www.saos.org.pl/judgments/240332) | Wyrok
@@ -1660,7 +1684,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 kwietnia 2001 r. Prawo ochrony środo
 - 2017-10-18 | SO | [II C 252/14](https://www.saos.org.pl/judgments/329739) | Uzasadnienie
 - 2017-04-07 | SO | [XII C 2018/16](https://www.saos.org.pl/judgments/288651) | Uzasadnienie
 
-## art. 132 (258)
+## art. 132 (262)
 
 - 2024-08-13 | SO | [I ACa 427/23](https://www.saos.org.pl/judgments/546671) | Wyrok
 - 2022-09-27 | SO | [I ACa 1084/21](https://www.saos.org.pl/judgments/477843) | Wyrok
@@ -1720,8 +1744,12 @@ Orzeczenia powołujące: *Ustawa z dnia 27 kwietnia 2001 r. Prawo ochrony środo
 - 2017-06-21 | SO | [I ACa 103/17](https://www.saos.org.pl/judgments/400828) | Wyrok
 - 2017-06-14 | SO | [I ACa 32/17](https://www.saos.org.pl/judgments/323351) | Wyrok
 - 2017-03-22 | SO | [VI ACa 34/16](https://www.saos.org.pl/judgments/291627) | Wyrok
+- 2017-02-22 | SO | [I ACa 888/16](https://www.saos.org.pl/judgments/547893) | Wyrok
 - 2017-01-20 | SO | [I ACa 750/16](https://www.saos.org.pl/judgments/272085) | Wyrok
+- 2016-09-15 | SO | [I ACa 315/16](https://www.saos.org.pl/judgments/547860) | Wyrok
 - 2016-09-07 | SO | [I ACa 244/16](https://www.saos.org.pl/judgments/391821) | Wyrok
+- 2016-09-06 | SO | [I ACa 899/15](https://www.saos.org.pl/judgments/548810) | Wyrok
+- 2016-08-04 | SO | [I ACa 164/16](https://www.saos.org.pl/judgments/548709) | Wyrok
 - 2016-03-01 | SO | [I ACa 1035/15](https://www.saos.org.pl/judgments/214622) | Wyrok
 - 2016-02-04 | SO | [I ACa 1460/15](https://www.saos.org.pl/judgments/218276) | Wyrok
 - 2015-08-12 | SO | [I ACa 1396/14](https://www.saos.org.pl/judgments/240332) | Wyrok
@@ -1921,7 +1949,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 kwietnia 2001 r. Prawo ochrony środo
 - 2017-10-18 | SO | [II C 252/14](https://www.saos.org.pl/judgments/329739) | Uzasadnienie
 - 2017-04-07 | SO | [XII C 2018/16](https://www.saos.org.pl/judgments/288651) | Uzasadnienie
 
-## art. 133 (258)
+## art. 133 (262)
 
 - 2024-08-13 | SO | [I ACa 427/23](https://www.saos.org.pl/judgments/546671) | Wyrok
 - 2022-09-27 | SO | [I ACa 1084/21](https://www.saos.org.pl/judgments/477843) | Wyrok
@@ -1980,8 +2008,12 @@ Orzeczenia powołujące: *Ustawa z dnia 27 kwietnia 2001 r. Prawo ochrony środo
 - 2017-06-21 | SO | [I ACa 103/17](https://www.saos.org.pl/judgments/400828) | Wyrok
 - 2017-06-14 | SO | [I ACa 32/17](https://www.saos.org.pl/judgments/323351) | Wyrok
 - 2017-03-22 | SO | [VI ACa 34/16](https://www.saos.org.pl/judgments/291627) | Wyrok
+- 2017-02-22 | SO | [I ACa 888/16](https://www.saos.org.pl/judgments/547893) | Wyrok
 - 2017-01-20 | SO | [I ACa 750/16](https://www.saos.org.pl/judgments/272085) | Wyrok
+- 2016-09-15 | SO | [I ACa 315/16](https://www.saos.org.pl/judgments/547860) | Wyrok
 - 2016-09-07 | SO | [I ACa 244/16](https://www.saos.org.pl/judgments/391821) | Wyrok
+- 2016-09-06 | SO | [I ACa 899/15](https://www.saos.org.pl/judgments/548810) | Wyrok
+- 2016-08-04 | SO | [I ACa 164/16](https://www.saos.org.pl/judgments/548709) | Wyrok
 - 2016-04-14 | SO | [I ACa 1276/15](https://www.saos.org.pl/judgments/249097) | Wyrok
 - 2016-03-01 | SO | [I ACa 1035/15](https://www.saos.org.pl/judgments/214622) | Wyrok
 - 2016-02-04 | SO | [I ACa 1460/15](https://www.saos.org.pl/judgments/218276) | Wyrok
@@ -2182,7 +2214,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 kwietnia 2001 r. Prawo ochrony środo
 - 2017-10-18 | SO | [II C 252/14](https://www.saos.org.pl/judgments/329739) | Uzasadnienie
 - 2017-04-07 | SO | [XII C 2018/16](https://www.saos.org.pl/judgments/288651) | Uzasadnienie
 
-## art. 134 (258)
+## art. 134 (262)
 
 - 2024-08-13 | SO | [I ACa 427/23](https://www.saos.org.pl/judgments/546671) | Wyrok
 - 2022-09-27 | SO | [I ACa 1084/21](https://www.saos.org.pl/judgments/477843) | Wyrok
@@ -2241,8 +2273,12 @@ Orzeczenia powołujące: *Ustawa z dnia 27 kwietnia 2001 r. Prawo ochrony środo
 - 2017-06-21 | SO | [I ACa 103/17](https://www.saos.org.pl/judgments/400828) | Wyrok
 - 2017-06-14 | SO | [I ACa 32/17](https://www.saos.org.pl/judgments/323351) | Wyrok
 - 2017-03-22 | SO | [VI ACa 34/16](https://www.saos.org.pl/judgments/291627) | Wyrok
+- 2017-02-22 | SO | [I ACa 888/16](https://www.saos.org.pl/judgments/547893) | Wyrok
 - 2017-01-20 | SO | [I ACa 750/16](https://www.saos.org.pl/judgments/272085) | Wyrok
+- 2016-09-15 | SO | [I ACa 315/16](https://www.saos.org.pl/judgments/547860) | Wyrok
 - 2016-09-07 | SO | [I ACa 244/16](https://www.saos.org.pl/judgments/391821) | Wyrok
+- 2016-09-06 | SO | [I ACa 899/15](https://www.saos.org.pl/judgments/548810) | Wyrok
+- 2016-08-04 | SO | [I ACa 164/16](https://www.saos.org.pl/judgments/548709) | Wyrok
 - 2016-03-01 | SO | [I ACa 1035/15](https://www.saos.org.pl/judgments/214622) | Wyrok
 - 2016-02-04 | SO | [I ACa 1460/15](https://www.saos.org.pl/judgments/218276) | Wyrok
 - 2015-08-12 | SO | [I ACa 1396/14](https://www.saos.org.pl/judgments/240332) | Wyrok
@@ -2443,11 +2479,12 @@ Orzeczenia powołujące: *Ustawa z dnia 27 kwietnia 2001 r. Prawo ochrony środo
 - 2017-10-18 | SO | [II C 252/14](https://www.saos.org.pl/judgments/329739) | Uzasadnienie
 - 2017-04-07 | SO | [XII C 2018/16](https://www.saos.org.pl/judgments/288651) | Uzasadnienie
 
-## art. 135 (416)
+## art. 135 (421)
 
 - 2008-10-10 | SN | [II CSK 216/08](https://www.saos.org.pl/judgments/88846) | Wyrok ★
 - 2024-09-30 | SO | [I ACa 2743/23](https://www.saos.org.pl/judgments/545668) | Wyrok
 - 2024-08-13 | SO | [I ACa 427/23](https://www.saos.org.pl/judgments/546671) | Wyrok
+- 2024-04-12 | SO | [I ACa 462/23](https://www.saos.org.pl/judgments/551829) | Wyrok
 - 2024-02-19 | SO | [I ACa 1382/23](https://www.saos.org.pl/judgments/545977) | Wyrok
 - 2024-01-15 | SO | [I ACa 878/21](https://www.saos.org.pl/judgments/494680) | Wyrok
 - 2023-09-29 | SO | [I ACa 532/23](https://www.saos.org.pl/judgments/494284) | Wyrok
@@ -2575,10 +2612,14 @@ Orzeczenia powołujące: *Ustawa z dnia 27 kwietnia 2001 r. Prawo ochrony środo
 - 2017-03-02 | SO | [I ACa 1544/14](https://www.saos.org.pl/judgments/288879) | Wyrok
 - 2017-03-02 | SO | [I ACa 1481/14](https://www.saos.org.pl/judgments/282669) | Wyrok
 - 2017-02-28 | SO | [I ACa 341/15](https://www.saos.org.pl/judgments/286200) | Wyrok
+- 2017-02-22 | SO | [I ACa 888/16](https://www.saos.org.pl/judgments/547893) | Wyrok
 - 2017-01-20 | SO | [I ACa 750/16](https://www.saos.org.pl/judgments/272085) | Wyrok
 - 2016-11-02 | SO | [I ACa 495/16](https://www.saos.org.pl/judgments/272079) | Wyrok
+- 2016-09-15 | SO | [I ACa 315/16](https://www.saos.org.pl/judgments/547860) | Wyrok
 - 2016-09-07 | SO | [I ACa 244/16](https://www.saos.org.pl/judgments/391821) | Wyrok
+- 2016-09-06 | SO | [I ACa 899/15](https://www.saos.org.pl/judgments/548810) | Wyrok
 - 2016-09-01 | SO | [I ACa 241/16](https://www.saos.org.pl/judgments/259612) | Wyrok
+- 2016-08-04 | SO | [I ACa 164/16](https://www.saos.org.pl/judgments/548709) | Wyrok
 - 2016-04-26 | SO | [I ACa 116/15](https://www.saos.org.pl/judgments/226243) | Wyrok
 - 2016-04-21 | SO | [I ACa 1278/15](https://www.saos.org.pl/judgments/484027) | Wyrok
 - 2016-04-20 | SO | [VI ACa 463/15](https://www.saos.org.pl/judgments/251452) | Wyrok
@@ -2869,7 +2910,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 kwietnia 2001 r. Prawo ochrony środo
 - 2018-01-09 | SO | [I ACa 740/17](https://www.saos.org.pl/judgments/326165) | Wyrok
 - 2017-07-12 | SO | [I ACa 595/16](https://www.saos.org.pl/judgments/294607) | Wyrok
 
-## art. 136 (589)
+## art. 136 (595)
 
 - 2010-05-06 | SN | [II CSK 602/09](https://www.saos.org.pl/judgments/92172) | Wyrok ★
 - 2008-10-10 | SN | [II CSK 216/08](https://www.saos.org.pl/judgments/88846) | Wyrok ★
@@ -2960,6 +3001,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 kwietnia 2001 r. Prawo ochrony środo
 - 2020-02-04 | SO | [I ACa 890/18](https://www.saos.org.pl/judgments/433083) | Wyrok
 - 2020-01-29 | SO | [I ACa 146/19](https://www.saos.org.pl/judgments/446832) | Wyrok
 - 2020-01-22 | SO | [I ACa 1134/18](https://www.saos.org.pl/judgments/417658) | Wyrok
+- 2019-12-20 | SO | [I ACa 752/18](https://www.saos.org.pl/judgments/556689) | Wyrok
 - 2019-12-10 | SO | [I ACa 49/19](https://www.saos.org.pl/judgments/405172) | Wyrok
 - 2019-11-28 | SO | [I ACa 1193/18](https://www.saos.org.pl/judgments/420202) | Wyrok
 - 2019-11-14 | SO | [I ACa 1070/18](https://www.saos.org.pl/judgments/435474) | Wyrok
@@ -3066,14 +3108,19 @@ Orzeczenia powołujące: *Ustawa z dnia 27 kwietnia 2001 r. Prawo ochrony środo
 - 2017-03-29 | SO | [I ACa 144/16](https://www.saos.org.pl/judgments/312581) | Wyrok
 - 2017-03-22 | SO | [VI ACa 34/16](https://www.saos.org.pl/judgments/291627) | Wyrok
 - 2017-03-08 | SO | [I ACa 1127/16](https://www.saos.org.pl/judgments/280452) | Wyrok
+- 2017-02-22 | SO | [I ACa 888/16](https://www.saos.org.pl/judgments/547893) | Wyrok
 - 2017-02-10 | SO | [VI ACa 825/14](https://www.saos.org.pl/judgments/274705) | Wyrok
 - 2017-01-20 | SO | [I ACa 750/16](https://www.saos.org.pl/judgments/272085) | Wyrok
 - 2016-11-22 | SO | [I ACa 848/16](https://www.saos.org.pl/judgments/273570) | Wyrok
+- 2016-09-15 | SO | [I ACa 315/16](https://www.saos.org.pl/judgments/547860) | Wyrok
 - 2016-09-07 | SO | [I ACa 244/16](https://www.saos.org.pl/judgments/391821) | Wyrok
+- 2016-09-06 | SO | [I ACa 899/15](https://www.saos.org.pl/judgments/548810) | Wyrok
+- 2016-08-04 | SO | [I ACa 164/16](https://www.saos.org.pl/judgments/548709) | Wyrok
 - 2016-08-03 | SO | [I ACa 47/16](https://www.saos.org.pl/judgments/543868) | Wyrok
 - 2016-05-24 | SO | [I ACa 1677/15](https://www.saos.org.pl/judgments/233663) | Wyrok
 - 2016-05-12 | SO | [I ACa 1463/15](https://www.saos.org.pl/judgments/249101) | Wyrok
 - 2016-05-05 | SO | [I ACa 1591/15](https://www.saos.org.pl/judgments/228212) | Wyrok
+- 2016-04-27 | SO | [I ACa 1295/15](https://www.saos.org.pl/judgments/547829) | Wyrok
 - 2016-04-26 | SO | [I ACa 116/15](https://www.saos.org.pl/judgments/226243) | Wyrok
 - 2016-04-20 | SO | [VI ACa 463/15](https://www.saos.org.pl/judgments/251452) | Wyrok
 - 2016-03-14 | SO | [VI ACa 87/15](https://www.saos.org.pl/judgments/222160) | Wyrok
@@ -3498,7 +3545,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 kwietnia 2001 r. Prawo ochrony środo
 
 - 2013-09-19 | SO | [VI ACa 170/13](https://www.saos.org.pl/judgments/30820) | Wyrok
 
-## art. 144 (88)
+## art. 144 (89)
 
 - 2022-09-27 | SO | [I ACa 1084/21](https://www.saos.org.pl/judgments/477843) | Wyrok
 - 2022-02-10 | SO | [I ACa 547/21](https://www.saos.org.pl/judgments/485439) | Wyrok
@@ -3522,6 +3569,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 kwietnia 2001 r. Prawo ochrony środo
 - 2017-10-19 | SO | [I ACa 392/17](https://www.saos.org.pl/judgments/313072) | Wyrok
 - 2017-06-21 | SO | [I ACa 103/17](https://www.saos.org.pl/judgments/400828) | Wyrok
 - 2017-03-22 | SO | [VI ACa 34/16](https://www.saos.org.pl/judgments/291627) | Wyrok
+- 2017-02-22 | SO | [I ACa 888/16](https://www.saos.org.pl/judgments/547893) | Wyrok
 - 2021-11-17 | SO | [XII C 2235/18](https://www.saos.org.pl/judgments/453877) | Wyrok
 - 2019-11-04 | SO | [XII C 466/14](https://www.saos.org.pl/judgments/399726) | Wyrok
 - 2019-06-27 | SO | [XII C 493/14](https://www.saos.org.pl/judgments/386300) | Wyrok
@@ -4033,8 +4081,9 @@ Orzeczenia powołujące: *Ustawa z dnia 27 kwietnia 2001 r. Prawo ochrony środo
 
 - 2013-05-14 | SO | [VI Ka 161/13](https://www.saos.org.pl/judgments/13994) | Wyrok
 
-## (ogólnie) (57)
+## (ogólnie) (58)
 
+- 2026-09-16 | SO | [I ACa 2463/25](https://www.saos.org.pl/judgments/554181) | Wyrok
 - 2025-05-15 | SO | [III AUa 329/24](https://www.saos.org.pl/judgments/538156) | Wyrok
 - 2025-03-25 | SO | [I ACa 175/22](https://www.saos.org.pl/judgments/535661) | Wyrok
 - 2023-06-28 | SO | [III AUa 393/22](https://www.saos.org.pl/judgments/504962) | Wyrok

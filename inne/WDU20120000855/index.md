@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2009-11-05 |
 | Data wydania | 2012-07-26 |
-| Ostatnia zmiana | 2026-06-25 |
+| Ostatnia zmiana | 2026-10-08 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20120000855) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2012/855/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -211,9 +211,11 @@ source: pdf
 - **5)** na żądanie Kasy Krajowej w zakresie niezbędnym do wykonywania przez Kasę Krajową działalności określonej w ustawie oraz w zakresie niezbędnym do wykonania zawartej z Kasą Krajową umowy;
 - **5a)** innym kasom, Kasie Krajowej, bankom oraz izbie rozliczeniowej, o której mowa w art. 67 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe, albo spółce handlowej, o której mowa w art. 92bb ust. 1 tej ustawy, w zakresie niezbędnym do udzielania zbiorczej informacji, o której mowa w art. 13d ust. 1, lub zbiorczej informacji, o której mowa w art. 9fb;
 - **5b)** innym kasom, bankom oraz izbie rozliczeniowej, o której mowa w art. 67 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe, albo spółce handlowej, o której mowa w art. 92bb ust. 1 tej ustawy, w zakresie niezbędnym do udzielania informacji, o której mowa w art. 13d ust. 3;
-- **5c)** Szefowi Krajowej Administracji Skarbowej oraz izbie rozliczeniowej, o której mowa w art. 67 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe, w zakresie niezbędnym do wykonywania odpowiednio zadań i obowiązków, o których mowa w: U. z 2025 r. poz. 111, z późn. zm. ), U. z 2023 r. poz. 180); 5ca) Szefowi Krajowej Administracji Skarbowej w zakresie niezbędnym do wykonywania obowiązku, o którym mowa w art. 110e pkt 2 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2025 r. poz. 775, 894, 896, 1203, 1541 i 1811); 5cb) ministrowi właściwemu do spraw finansów publicznych i Szefowi Krajowej Administracji Skarbowej w zakresie określonym w przepisach ustawy z dnia 9 marca 2017 r. o wymianie informacji podatkowych z innymi państwami (Dz. U. z 2025 r. poz. 1379 oraz z 2026 r. poz. 347);
+- **5c)** Szefowi Krajowej Administracji Skarbowej oraz izbie rozliczeniowej, o której mowa w art. 67 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe, w zakresie niezbędnym do wykonywania odpowiednio zadań i obowiązków, o których mowa w: U. z 2025 r. poz. 111, z późn. zm. ), U. z 2023 r. poz. 180); 5ca) Szefowi Krajowej Administracji Skarbowej w zakresie niezbędnym do wykonywania obowiązków, o których mowa w: 5cb) ministrowi właściwemu do spraw finansów publicznych i Szefowi Krajowej Administracji Skarbowej w zakresie określonym w przepisach ustawy z dnia 9 marca 2017 r. o wymianie informacji podatkowych z innymi państwami (Dz. U. z 2025 r. poz. 1379 oraz z 2026 r. poz. 347);
     - **a)** dziale IIIB ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz.
     - **b)** ustawie z dnia 1 grudnia 2022 r. o Systemie Informacji Finansowej (Dz.
+    - **a)** art. 110e pkt 2 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2025 r. poz. 775, z późn. zm. ),
+    - **b)** dziale III rozdziale 11a ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa, w zakresie informacji o schematach podatkowych;
 
 - **5d)** płatnikowi w rozumieniu ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych, w zakresie określonym w art. 143b oraz art. 143c ust. 6 tej ustawy;
 - **5e)** dostawcy usług płatniczych w rozumieniu ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych, w zakresie określonym w art. 143a ust. 1 pkt 2, art. 143b ust. 2 i art. 143c ust. 2 i 5 tej ustawy;

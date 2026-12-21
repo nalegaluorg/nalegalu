@@ -2,19 +2,24 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 7 grudnia 2000 r. o funkcjonowaniu banków spółdzielczych, ich zrzeszaniu się i bankach zrzeszających.*
 
-Łącznie: **17** orzeczeń
+Łącznie: **18** orzeczeń
 (pominięto 15 orzeczeń sądów rejonowych)
 
-## art. 2 (4)
+## art. 2 (5)
 
 - 2012-06-15 | SN | [II CSK 666/11](https://www.saos.org.pl/judgments/98359) | Wyrok ★
 - 2011-02-24 | SN | [III CSK 157/10](https://www.saos.org.pl/judgments/94284) | Wyrok ★
 - 2020-01-23 | SO | [VI ACa 880/18](https://www.saos.org.pl/judgments/418951) | Wyrok
 - 2017-05-30 | SO | [I ACa 1487/16](https://www.saos.org.pl/judgments/304269) | Wyrok
+- 2006-01-26 | SO | [I ACa 1305/05](https://www.saos.org.pl/judgments/555309) | Wyrok
 
 ## art. 5 (1)
 
 - 2015-07-31 | TK | [K 41/12](https://www.saos.org.pl/judgments/206687) | Wyrok ★
+
+## art. 6 (1)
+
+- 2006-01-26 | SO | [I ACa 1305/05](https://www.saos.org.pl/judgments/555309) | Wyrok
 
 ## art. 8 (1)
 

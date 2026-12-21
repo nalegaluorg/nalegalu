@@ -22,14 +22,13 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-11-06 |
 | Data wydania | 2025-11-25 |
-| Wejście w życie | 2026-01-31 |
 | Ostatnia zmiana | 2025-11-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001618) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/1618/text.pdf) |
 
 w sprawie wzoru sprawozdania kwartalnego przekazywanego Prezesowi Urzędu Regulacji Energetyki przez podmiot realizujący Narodowy Cel Wskaźnikowy Na podstawie art. 30b ust. 6 ustawy z dnia 25 sierpnia 2006 r. o biokomponentach i biopaliwach ciekłych (Dz. U.
 z 2025 r. poz. 901) zarządza się, co następuje:
-
-**§ 1.** Określa się wzór sprawozdania kwartalnego, o którym mowa w art. 30b ust. 3 ustawy z dnia 25 sierpnia 2006 r. o biokomponentach i biopaliwach ciekłych, stanowiący załącznik do rozporządzenia.
-
-**§ 2.** Rozporządzenie wchodzi w życie z dniem 31 stycznia 2026 r. Minister Klimatu i Środowiska: P. Hennig-Kloska m m … … W W … …
+§ 1. Określa się wzór sprawozdania kwartalnego, o którym mowa w art. 30b ust. 3 ustawy z dnia 25 sierpnia 2006 r.
+o biokomponentach i biopaliwach ciekłych, stanowiący załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 31 stycznia 2026 r.
+Minister Klimatu i Środowiska: P. Hennig-Kloska m m … … W W … …
 

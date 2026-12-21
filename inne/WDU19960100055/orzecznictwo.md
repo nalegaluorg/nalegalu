@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 9 listopada 1995 r. o ochronie zdrowia przed następstwami używania tytoniu i wyrobów tytoniowych.*
 
 Łącznie: **37** orzeczeń
-(pominięto 25 orzeczeń sądów rejonowych)
+(pominięto 28 orzeczeń sądów rejonowych)
 
 ## art. 1 (2)
 

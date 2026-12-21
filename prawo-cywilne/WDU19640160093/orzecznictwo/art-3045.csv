@@ -1,3 +1,2 @@
-saos_id|date|court|case_number|type|saos_url
-476946|2021-12-22|SO|I C 676/21|Wyrok|https://www.saos.org.pl/judgments/476946
-350729|2018-01-29|SO|I C 1130/17|Wyrok|https://www.saos.org.pl/judgments/350729
+saos_id|date|court|case_number|type|score|saos_url
+555308|2025-08-19|SO|II Ca 901/24|Postanowienie|31|https://www.saos.org.pl/judgments/555308

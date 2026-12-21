@@ -2,10 +2,10 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 7 listopada 2008 r. o zmianie ustawy - Ordynacja podatkowa oraz niektórych innych ustaw*
 
-Łącznie: **23** orzeczeń
+Łącznie: **24** orzeczeń
 (pominięto 4 orzeczeń sądów rejonowych)
 
-## art. 8 (19)
+## art. 8 (20)
 
 - 2014-12-03 | SN | [II UK 77/14](https://www.saos.org.pl/judgments/167617) | Wyrok ★
 - 2010-08-24 | SN | [I UK 87/10](https://www.saos.org.pl/judgments/92811) | Wyrok ★
@@ -17,6 +17,7 @@ Orzeczenia powołujące: *Ustawa z dnia 7 listopada 2008 r. o zmianie ustawy - O
 - 2013-02-27 | SO | [III AUa 1017/12](https://www.saos.org.pl/judgments/7349) | Wyrok
 - 2012-10-25 | SO | [III AUa 345/12](https://www.saos.org.pl/judgments/2696) | Wyrok
 - 2012-10-03 | SO | [III AUa 1662/11](https://www.saos.org.pl/judgments/166) | Wyrok
+- 2025-02-13 | SO | [III AUa 183/23](https://www.saos.org.pl/judgments/555754) | Uzasadnienie
 - 2023-02-16 | SO | [VIII U 403/19](https://www.saos.org.pl/judgments/483262) | Uzasadnienie
 - 2022-09-29 | SO | [VIII U 674/20](https://www.saos.org.pl/judgments/476721) | Uzasadnienie
 - 2022-05-18 | SO | [VIII U 1946/21](https://www.saos.org.pl/judgments/464916) | Uzasadnienie

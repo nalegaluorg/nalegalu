@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-09-12 |
 | Data wydania | 2025-09-29 |
-| Ostatnia zmiana | 2026-07-06 |
+| Ostatnia zmiana | 2026-07-23 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001302) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/1302/text.pdf) |
 
 **Art. 1.** Ustawa reguluje zasady i tryb przyznawania, ustalania wysokości i wypłacania bonu ciepłowniczego oraz właściwość organów w tych sprawach.
@@ -136,6 +136,8 @@ source: pdf
 
 15. Minister właściwy do spraw informatyzacji może udostępnić usługę umożliwiającą złożenie wniosku o wypłatę bonu ciepłowniczego za jego pośrednictwem za pomocą środków komunikacji elektronicznej, w tym przy użyciu aplikacji mObywatel w rozumieniu ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2024 r. poz. 1275 i 1717 oraz z 2025 r. poz. 1019).
 
+16. Do wniosku składanego w sposób określony w ust. 15 można załączyć odwzorowanie cyfrowe zaświadczenia, o którym mowa w ust. 11.
+
 **Art. 4.**
 
 1. Wójt, burmistrz lub prezydent miasta dokonuje weryfikacji wniosku o wypłatę bonu ciepłowniczego, w szczególności w zakresie prawidłowości informacji, o których mowa w art. 3 ust. 6 pkt 3.
@@ -194,12 +196,16 @@ source: pdf
 - **1)** do 19 grudnia 2025 r. – na wypłatę bonu ciepłowniczego za okres od 1 lipca 2025 r. do 31 grudnia 2025 r.;
 - **2)** do 14 września 2026 r. – na wypłatę bonu ciepłowniczego za okres od 1 stycznia 2026 r. do 31 grudnia 2026 r.
 
+4a. W terminie do 21 września 2026 r. gmina może złożyć korektę wniosku, o którym mowa w ust. 4, za okresy wskazane w art. 2 ust. 10.
+
 5. Wojewodowie występują do ministra właściwego do spraw finansów publicznych z wnioskiem o środki na dotacje celowe, o których mowa w ust. 2:
 
 - **1)** do 2 stycznia 2026 r. – na wypłatę bonu ciepłowniczego za okres od 1 lipca 2025 r. do 31 grudnia 2025 r.;
 - **2)** do 30 września 2026 r. – na wypłatę bonu ciepłowniczego za okres od 1 stycznia 2026 r. do 31 grudnia 2026 r.
 
-6. Dotacje celowe, o których mowa w ust. 2, są przekazywane gminom przez wojewodę na podstawie wniosku, o którym mowa w ust. 4.
+5a. W terminie do 30 września 2026 r. wojewodowie mogą wystąpić do ministra właściwego do spraw finansów publicznych z korektami wniosków, o których mowa w ust. 5.
+
+6. Dotacje celowe, o których mowa w ust. 2, są przekazywane gminom przez wojewodę na podstawie wniosku, o którym mowa w ust. 4, lub korekty wniosku, o której mowa w ust. 4a.
 
 7. Jeżeli w wyniku połączenia lub podziału gmin nastąpiły zmiany w podstawie obliczania kwoty dotacji celowej, o której mowa w ust. 2, wojewoda uwzględnia te zmiany od pierwszego dnia miesiąca następującego po miesiącu ich wejścia w życie.
 
@@ -260,20 +266,19 @@ source: pdf
 - **3)** w art. 8:
     - **a)** ust. 3d otrzymuje brzmienie: „3d. Cena energii elektrycznej, o której mowa w ust. 3b pkt 1 lub 2, stosowana od dnia 1 lipca 2025 r. do dnia 30 września 2025 r. nie może być wyższa niż średnia cena energii elektrycznej wynikająca z taryf zatwierdzonych przez Prezesa URE dla sprzedawców z urzędu, opublikowana przez Prezesa URE zgodnie z art. 10 ust. 1 pkt 4 ustawy z dnia 7 października 2022 r. o szczególnych rozwiązaniach służących ochronie odbiorców energii elektrycznej w 2023 roku oraz w 2024 roku w związku z sytuacją na rynku energii elektrycznej.”,
     - **b)** po ust. 3d dodaje się ust. 3e w brzmieniu: „3e. Cena energii elektrycznej, o której mowa w ust. 3b pkt 1 lub 2, stosowana od dnia 1 października 2025 r. do dnia 31 grudnia 2025 r. nie może być wyższa niż średnia cena energii elektrycznej wynikająca z taryf zatwierdzonych na 2025 r. przez Prezesa URE dla sprzedawców z urzędu, opublikowana przez Prezesa URE zgodnie z art. 10 ust. 1 pkt 6 ustawy z dnia 7 października 2022 r. o szczególnych rozwiązaniach służących ochronie odbiorców energii elektrycznej w 2023 roku oraz w 2024 roku w związku z sytuacją na rynku energii elektrycznej. W przypadku braku opublikowania przez Prezesa URE do dnia 1 października 2025 r. ceny, o której mowa w zdaniu pierwszym, cena energii elektrycznej, o której mowa w ust. 3b pkt 1 lub 2, nie może być wyższa niż 90 % średniej ceny energii elektrycznej opublikowanej zgodnie z art. 10 ust. 1 pkt 4 ustawy z dnia 7 października 2022 r. o szczególnych rozwiązaniach służących ochronie odbiorców energii elektrycznej w 2023 roku oraz w 2024 roku w związku z sytuacją na rynku energii elektrycznej.”,
-    - **c)** po ust. 4ab dodaje się ust. 4ac w brzmieniu:
+    - **c)** po ust. 4ab dodaje się ust. 4ac w brzmieniu: „4ac. Dla podmiotów uprawnionych, o których mowa w ust. 3:
 
-      > „4ac. Dla podmiotów uprawnionych, o których mowa w ust. 3:  
-      > 1) pkt 1–3, w przypadku braku zatwierdzenia przez Prezesa URE taryfy lub jej zmiany obejmującej co najmniej okres od dnia 1 października 2025 r. do dnia 31 grudnia 2025 r., 2) pkt 4 lub ust. 3a – na potrzeby rekompensaty wypłacanej za okres, o którym mowa w pkt 1, ceną odniesienia, o której mowa w ust. 2, jest średnia cena opublikowana zgodnie z art. 10 ust. 1 pkt 6 ustawy z dnia 7 października 2022 r. o szczególnych rozwiązaniach służących ochronie odbiorców energii elektrycznej w 2023 roku oraz w 2024 roku w związku z sytuacją na rynku energii elektrycznej, stosowana przez dany podmiot uprawniony dla danej grupy taryfowej, a w przypadku braku opublikowania tej ceny, ceną odniesienia jest 90 % średniej ceny energii elektrycznej opublikowanej zgodnie z art. 10 ust. 1 pkt 4 tej ustawy, stosowanej przez dany podmiot uprawniony dla danej grupy taryfowej.”,  
+- **1)** pkt 1–3, w przypadku braku zatwierdzenia przez Prezesa URE taryfy lub jej zmiany obejmującej co najmniej okres od dnia 1 października 2025 r. do dnia 31 grudnia 2025 r.,
+- **2)** pkt 4 lub ust. 3a – na potrzeby rekompensaty wypłacanej za okres, o którym mowa w pkt 1, ceną odniesienia, o której mowa w ust. 2, jest średnia cena opublikowana zgodnie z art. 10 ust. 1 pkt 6 ustawy z dnia 7 października 2022 r. o szczególnych rozwiązaniach służących ochronie odbiorców energii elektrycznej w 2023 roku oraz w 2024 roku w związku z sytuacją na rynku energii elektrycznej, stosowana przez dany podmiot uprawniony dla danej grupy taryfowej, a w przypadku braku opublikowania tej ceny, ceną odniesienia jest 90 % średniej ceny energii elektrycznej opublikowanej zgodnie z art. 10 ust. 1 pkt 4 tej ustawy, stosowanej przez dany podmiot uprawniony dla danej grupy taryfowej.”,
     - **d)** w ust. 5a wyrazy „30 września 2025 r.” zastępuje się wyrazami „31 grudnia 2025 r.”;
 
 - **4)** w art. 13 w ust. 1a w pkt 3 na końcu dodaje się średnik i dodaje się pkt 4 w brzmieniu: „4) 1 października 2025 r. do dnia 31 grudnia 2025 r. – w terminie od dnia 1 lipca 2026 r. do dnia 31 października 2026 r.”;
 - **5)** w art. 17 w ust. 6 wyrazy „31 grudnia 2025 r.” zastępuje się wyrazami „31 grudnia 2026 r.”;
 - **6)** w art. 43:
-    - **a)** ust. 2b otrzymuje brzmienie:
+    - **a)** ust. 2b otrzymuje brzmienie: „2b. Maksymalny limit wydatków z Funduszu Przeciwdziałania COVID-19 na wypłatę rekompensat za okres od dnia 1 stycznia 2025 r. do dnia 31 grudnia 2025 r. wynosi:
 
-      > „2b. Maksymalny limit wydatków z Funduszu Przeciwdziałania COVID-19 na wypłatę rekompensat za okres od dnia 1 stycznia 2025 r. do dnia 31 grudnia 2025 r. wynosi:  
-      > 1) w 2025 r. – 4 028 008 606 zł;  
-      > 2) w 2026 r. – 989 217 212 zł.”,  
+- **1)** w 2025 r. – 4 028 008 606 zł;
+- **2)** w 2026 r. – 989 217 212 zł.”,
     - **b)** w ust. 5 wyrazy „w przypadku rekompensat za okres od dnia 1 stycznia 2025 r. do dnia 30 września 2025 r.” zastępuje się wyrazami „w przypadku rekompensat za 2025 r.”.
 
 **Art. 16.**

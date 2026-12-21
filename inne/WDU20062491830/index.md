@@ -70,12 +70,10 @@ source: pdf
 
 **Art. 24g.** Koszty szkolenia ponoszą odpowiednio przewoźnicy, o których mowa w art. 6 ust. 4 rozporządzenia nr 1/2005, albo operatorzy punktów gromadzenia, o których mowa w art. 9 ust. 2 rozporządzenia nr 1/2005.”;
 
-- **4)** w art. 34: U. Nr 33, poz. 289 oraz z 2006 r. Nr 171, poz. 1225 i Nr 220, poz.
+- **4)** w art. 34: U. Nr 33, poz. 289 oraz z 2006 r. Nr 171, poz. 1225 i Nr 220, poz. 1600),
     - **a)** ust. 2 otrzymuje brzmienie: „2. W ubojni wyodrębnia się pomieszczenie do przetrzymywania zwierząt oraz pomieszczenie do ogłuszania i wykrwawiania zwierząt.”,
     - **b)** w ust. 4 pkt 1 otrzymuje brzmienie: „1) uśmiercania zwierząt w okresie stanowiącym 10% czasu trwania ciąży dla danego gatunku, bezpośrednio poprzedzającym planowany termin porodu, oraz 48 godzin po porodzie, z wyjątkiem:
     - **a)** uśmiercenia zwierząt w przypadkach określonych w ustawie z dnia 21 stycznia 2005 r. o doświadczeniach na zwierzętach (Dz.
-
-- **1600)** ,
     - **b)** konieczności bezzwłocznego uśmiercenia,
     - **c)** wydania przez powiatowego lekarza weterynarii decyzji nakazującej zabicie lub ubój zwierząt na podstawie art. 44 ust. 1 pkt 4 ustawy z dnia 11 marca 2004 r. o ochronie zdrowia zwierząt oraz zwalczaniu chorób zakaźnych zwierząt (Dz. U. Nr 69, poz. 625, z późn. zm. );”;
 

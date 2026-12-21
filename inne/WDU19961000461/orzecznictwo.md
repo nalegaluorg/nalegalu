@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 28 czerwca 1996 r. o zmianie niektórych ustaw o zaopatrzeniu emerytalnym i o ubezpieczeniu społecznym.*
 
-Łącznie: **66** orzeczeń
+Łącznie: **67** orzeczeń
 (pominięto 17 orzeczeń sądów rejonowych)
 
 ## art. 1 (5)
@@ -35,7 +35,7 @@ Orzeczenia powołujące: *Ustawa z dnia 28 czerwca 1996 r. o zmianie niektórych
 
 - 1998-06-05 | SN | [II UKN 78/98](https://www.saos.org.pl/judgments/78372) | Wyrok ★
 
-## art. 10 (23)
+## art. 10 (24)
 
 - 2004-06-22 | SN | [II UZP 3/04](https://www.saos.org.pl/judgments/82735) | Uchwała ★
 - 2012-08-03 | SN | [I UK 66/12](https://www.saos.org.pl/judgments/98747) | Wyrok ★
@@ -57,6 +57,7 @@ Orzeczenia powołujące: *Ustawa z dnia 28 czerwca 1996 r. o zmianie niektórych
 - 2015-01-15 | SO | [III AUa 329/14](https://www.saos.org.pl/judgments/126719) | Wyrok
 - 2013-06-06 | SO | [III AUa 1508/12](https://www.saos.org.pl/judgments/15176) | Wyrok
 - 2012-11-21 | SO | [III AUa 635/12](https://www.saos.org.pl/judgments/2722) | Wyrok
+- 2026-10-16 | SO | [VII U 389/26](https://www.saos.org.pl/judgments/556125) | Wyrok
 - 2016-05-12 | SO | [VII U 130/15](https://www.saos.org.pl/judgments/232647) | Wyrok
 - 2014-01-09 | SO | [VII U 2341/12](https://www.saos.org.pl/judgments/32461) | Wyrok
 - 2016-12-15 | SO | [VIII U 3045/15](https://www.saos.org.pl/judgments/260312) | Uzasadnienie

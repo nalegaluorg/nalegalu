@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 9 września 2000 r. o podatku od czynności cywilnoprawnych.*
 
-Łącznie: **55** orzeczeń
+Łącznie: **57** orzeczeń
 (pominięto 37 orzeczeń sądów rejonowych)
 
 ## art. 1 (11)
@@ -59,8 +59,9 @@ Orzeczenia powołujące: *Ustawa z dnia 9 września 2000 r. o podatku od czynno�
 - 2012-11-08 | SO | [VI ACa 480/12](https://www.saos.org.pl/judgments/6219) | Wyrok
 - 2021-03-31 | SO | [III Ca 1208/19](https://www.saos.org.pl/judgments/456983) | Uzasadnienie
 
-## art. 7 (9)
+## art. 7 (10)
 
+- 2022-02-24 | SO | [I AGa 107/21](https://www.saos.org.pl/judgments/556614) | Wyrok
 - 2020-12-10 | SO | [II AKa 262/20](https://www.saos.org.pl/judgments/460452) | Wyrok
 - 2017-05-11 | SO | [I ACa 95/17](https://www.saos.org.pl/judgments/294862) | Wyrok
 - 2016-06-23 | SO | [I ACa 159/16](https://www.saos.org.pl/judgments/239563) | Wyrok
@@ -92,8 +93,9 @@ Orzeczenia powołujące: *Ustawa z dnia 9 września 2000 r. o podatku od czynno�
 - 2017-12-21 | SO | [II AKa 172/17](https://www.saos.org.pl/judgments/384149) | Wyrok
 - 2016-02-26 | SO | [II AKa 20/16](https://www.saos.org.pl/judgments/218410) | Wyrok
 
-## art. 11 (1)
+## art. 11 (2)
 
+- 2024-04-05 | SO | [V ACa 1476/22](https://www.saos.org.pl/judgments/556117) | Wyrok
 - 2017-10-23 | SO | [XII C 139/17](https://www.saos.org.pl/judgments/311365) | Wyrok
 
 ## (ogólnie) (8)

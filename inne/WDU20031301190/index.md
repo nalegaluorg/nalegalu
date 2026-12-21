@@ -51,10 +51,9 @@ source: pdf
     - **b)** ust. 2 otrzymuje brzmienie: „2. Rada Ministrów określi, w drodze rozporządzenia, zakres i sposób wykonywania czynności, o których mowa w ust. 1 pkt 2, 3 i 8-10, uwzględniając potrzebę zapewnienia odpowiedniej skuteczności podejmowanych przez strażnika czynności, a także potrzebę ochrony dóbr osobistych oraz wolności i praw człowieka i obywatela.”;
 
 - **5)** uchyla się art. 13;
-- **6)** w art. 14: 676 i Nr 117, poz. 1007 oraz z 2003 r. Nr 52, poz. 451 i Nr 80, poz.
+- **6)** w art. 14: 676 i Nr 117, poz. 1007 oraz z 2003 r. Nr 52, poz. 451 i Nr 80, poz. 718),
     - **a)** w ust. 2 pkt 5 i 6 otrzymują brzmienie: „5)paralizatory elektryczne, na które jest wymagane pozwolenie na broń w rozumieniu przepisów ustawy z dnia 21 maja 1999 r. o broni i amunicji (Dz.U. Nr 53, poz. 549, z 2001 r. Nr 27, poz. 298, z 2002 r. Nr 74, poz.
 
-- **718)** ,
 - **6)** ręczne miotacze gazu.”,
     - **b)** ust. 5 otrzymuje brzmienie: „5. Rada Ministrów określi, w drodze rozporządzenia, przypadki, sposoby i tryb użycia przez strażnika środków przymusu bezpośredniego w sposób zapewniający minimalne skutki ich użycia, z uwzględnieniem sposobu dokumentowania faktu ich użycia oraz zakresu udzielania pierwszej pomocy i zapewniania pomocy lekarskiej. Rozporządzenie powinno określić również sposób przechowywania i rejestrowania tych środków.”;
 

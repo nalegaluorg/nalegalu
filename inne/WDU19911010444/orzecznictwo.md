@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 28 września 1991 r. o lasach.*
 
-Łącznie: **132** orzeczeń
-(pominięto 193 orzeczeń sądów rejonowych)
+Łącznie: **133** orzeczeń
+(pominięto 194 orzeczeń sądów rejonowych)
 
 ## art. 1 (3)
 
@@ -100,8 +100,9 @@ Orzeczenia powołujące: *Ustawa z dnia 28 września 1991 r. o lasach.*
 - 2015-11-19 | SN | [IV CSK 11/15](https://www.saos.org.pl/judgments/243831) | Wyrok ★
 - 2014-07-31 | SO | [V ACa 622/13](https://www.saos.org.pl/judgments/204740) | Wyrok
 
-## art. 29 (1)
+## art. 29 (2)
 
+- 2026-09-21 | SO | [VII Ns 1058/23](https://www.saos.org.pl/judgments/553114) | Uzasadnienie
 - 2016-04-12 | SO | [VII Ka 152/16](https://www.saos.org.pl/judgments/216344) | Uzasadnienie
 
 ## art. 30 (1)

@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-01-21 |
 | Data wydania | 2026-01-28 |
-| Ostatnia zmiana | 2026-03-05 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000096) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/96/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne

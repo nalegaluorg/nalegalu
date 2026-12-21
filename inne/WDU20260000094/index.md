@@ -22,12 +22,13 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-01-09 |
 | Data wydania | 2026-01-28 |
-| Ostatnia zmiana | 2026-01-29 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000094) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/94/text.pdf) |
 
 1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 15 września 2017 r. o Narodowym Instytucie Wolności – Centrum Rozwoju Społeczeństwa Obywatelskiego (Dz. U. z 2023 r. poz. 1618), z uwzględnieniem zmian wprowadzonych ustawą z dnia 4 kwietnia 2025 r. o zmianie ustawy o Narodowym Instytucie Wolności – Centrum Rozwoju Społeczeństwa Obywatelskiego (Dz. U. poz. 531) oraz zmian wynikających z przepisów ogłoszonych przed dniem 8 stycznia 2026 r.
 2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje art. 2 ustawy z dnia 4 kwietnia 2025 r. o zmianie ustawy o Narodowym Instytucie Wolności – Centrum Rozwoju Społeczeństwa Obywatelskiego (Dz. U.
-poz. 531), który stanowi: „ Art. 2. Ustawa wchodzi w życie z dniem następującym po dniu ogłoszenia.”. Marszałek Sejmu: W. Czarzasty
+poz. 531), który stanowi: „Art. 2. Ustawa wchodzi w życie z dniem następującym po dniu ogłoszenia.”.
+Marszałek Sejmu: W. Czarzasty
 USTAWA z dnia 15 września 2017 r.
 o Narodowym Instytucie Wolności – Centrum Rozwoju Społeczeństwa Obywatelskiego Aktywność obywateli, oddolnie i na zasadach dobrowolności angażujących się w zorganizowane działania na rzecz dobra wspólnego, niosących pomoc i wsparcie potrzebującym oraz kształtujących pracą u podstaw zręby kultury narodowej i lokalnej nawiązuje do wielkiego dziedzictwa polskiej wolności i wyraża ideały społeczeństwa obywatelskiego.
 Społeczeństwo obywatelskie jest wspólną przestrzenią, która służy praktykowaniu cnót obywatelskich, takich jak odpowiedzialność za naród i wspólnoty lokalne, solidarność oraz zaangażowanie w budowę oddolnych instytucji obywatelskich. Bez umiejętności dostrzegania i pomnażania dobra wspólnego zabraknie obywatelskich więzi społecznych, które są fundamentem kapitału społecznego.

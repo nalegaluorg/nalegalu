@@ -95,8 +95,7 @@ source: pdf
     - **a)** w ust. 1j: – po pkt 2 dodaje się pkt 2a w brzmieniu: „2a) wartości odpowiadającej kwocie udzielonej pożyczki, o której mowa w ust. 9 – jeżeli przedmiotem wkładu jest wierzytelność z tytułu takiej pożyczki;”, – pkt 3 otrzymuje brzmienie: „3) faktycznie poniesionych, niezaliczonych do kosztów uzyskania przychodów, wydatków na nabycie lub wytworzenie, innych niż wymienione w pkt 1, 2 i 2a składników majątku podatnika – jeżeli przedmiotem wkładu niepieniężnego są te inne składniki;”,
     - **b)** dodaje się ust. 9 i 10 w brzmieniu: „9. Przez pożyczkę, o której mowa w ust. 1j pkt 2a, rozumie się pożyczkę spełniającą łącznie następujące warunki:
 
-- **1)** udzielającym pożyczkę oraz wnoszącym wkład niepieniężny w postaci wierzytelności z tytułu tej pożyczki jest podmiot, o którym mowa w art. 14 ust. 1 ustawy z dnia 25 września 2015 r. o zmianie niektórych ustaw w związku ze wspieraniem innowacyjności (Dz. U. poz. 1767, z 2016 r. poz. 1311 i 1933 oraz z 2017 r. poz.
-- **2201)** ;
+- **1)** udzielającym pożyczkę oraz wnoszącym wkład niepieniężny w postaci wierzytelności z tytułu tej pożyczki jest podmiot, o którym mowa w art. 14 ust. 1 ustawy z dnia 25 września 2015 r. o zmianie niektórych ustaw w związku ze wspieraniem innowacyjności (Dz. U. poz. 1767, z 2016 r. poz. 1311 i 1933 oraz z 2017 r. poz. 2201);
 - **2)** uzyskującym pożyczkę oraz wkład niepieniężny w postaci wierzytelności z tytułu tej pożyczki jest spółka, o której mowa w art. 14 ust. 3 pkt 1 ustawy, o której mowa w pkt 1;
 - **3)** środki pieniężne z tytułu pożyczki wpłynęły na rachunek spółki, o której mowa w pkt 2.
 

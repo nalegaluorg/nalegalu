@@ -22,9 +22,9 @@ source: pdf
 | Typ aktu | Ustawa |
 | Status | akt posiada tekst jednolity |
 | W mocy | tak |
-| Data ogłoszenia | 2014-04-14 |
+| Data ogłoszenia | 2014-03-14 |
 | Data wydania | 2014-04-17 |
-| Ostatnia zmiana | 2024-03-14 |
+| Ostatnia zmiana | 2026-11-05 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20140000498) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2014/498/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne

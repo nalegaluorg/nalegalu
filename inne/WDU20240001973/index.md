@@ -22,7 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2024-12-22 |
 | Data wydania | 2024-12-31 |
-| Ostatnia zmiana | 2026-01-07 |
+| Ostatnia zmiana | 2026-10-27 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001973) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2024/1973/text.pdf) |
 
 II. Wzory banderol podatkowych na opakowania jednostkowe importowanych, nabywanych wewnątrzwspólnotowo wyrobów tytoniowych (tytoniu) oraz suszu tytoniowego

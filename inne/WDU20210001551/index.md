@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2021-08-11 |
 | Data wydania | 2021-08-24 |
-| Ostatnia zmiana | 2026-06-15 |
+| Ostatnia zmiana | 2026-07-16 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20210001551) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2021/1551/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -283,7 +283,7 @@ source: pdf
 - **4)** właściwego komendanta wojewódzkiego Państwowej Straży Pożarnej – w odniesieniu do wymagań dotyczących ochrony przeciwpożarowej, w szczególności zapewnienia wody do celów przeciwpożarowych i dojazdu dla pojazdów jednostek ochrony przeciwpożarowej oraz wymagań dotyczących lokalizacji inwestycji w bezpiecznej odległości od zakładów stwarzających zagrożenie wystąpienia poważnej awarii przemysłowej;
 - **5)** Ministra Obrony Narodowej – w odniesieniu do inwestycji mogących oddziaływać na tereny zamknięte niezbędne dla obronności państwa, ustalone na podstawie ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, oraz na ich strefy ochronne, o których mowa w ustawie z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym (Dz. U. z 2023 r. poz. 977, z późn. zm. );
 - **6)** Głównego Inspektora Ochrony Środowiska – w odniesieniu do prowadzenia państwowego monitoringu środowiska, zgodnie z ustawą z dnia 20 lipca 1991 r. o Inspekcji Ochrony Środowiska (Dz. U. z 2023 r. poz. 824, 1195 i 1719);
-- **7)** Głównej Komisji Urbanistyczno-Architektonicznej.
+- **7)** (uchylony)
 
 4. Właściwy organ wydaje opinię, o której mowa w ust. 3, w terminie 21 dni od dnia otrzymania wniosku o jej wydanie. Kopię opinii właściwy organ przekazuje Wojewodzie Mazowieckiemu. Niewydanie opinii w terminie traktuje się jako brak zastrzeżeń do wniosku o wydanie decyzji o ustaleniu lokalizacji inwestycji.
 

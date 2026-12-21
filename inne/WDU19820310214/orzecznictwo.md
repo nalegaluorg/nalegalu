@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 16 września 1982 r. o pracownikach urzędów państwowych.*
 
-Łącznie: **141** orzeczeń
-(pominięto 114 orzeczeń sądów rejonowych)
+Łącznie: **142** orzeczeń
+(pominięto 116 orzeczeń sądów rejonowych)
 
 ## art. 1 (3)
 
@@ -175,7 +175,7 @@ Orzeczenia powołujące: *Ustawa z dnia 16 września 1982 r. o pracownikach urz�
 - 2001-11-21 | SN | [II UKN 634/00](https://www.saos.org.pl/judgments/81017) | Wyrok ★
 - 2001-11-07 | SN | [II UKN 579/00](https://www.saos.org.pl/judgments/80957) | Wyrok ★
 
-## art. 28 (25)
+## art. 28 (26)
 
 - 2002-02-06 | TK | [SK 11/01](https://www.saos.org.pl/judgments/106281) | Wyrok ★
 - 1996-04-18 | SN | [II UZP 23/95](https://www.saos.org.pl/judgments/77138) | Uchwała ★
@@ -198,6 +198,7 @@ Orzeczenia powołujące: *Ustawa z dnia 16 września 1982 r. o pracownikach urz�
 - 1998-02-17 | SN | [I PKN 528/97](https://www.saos.org.pl/judgments/78144) | Wyrok ★
 - 1994-03-30 | SN | [I PRN 10/94](https://www.saos.org.pl/judgments/76478) | Wyrok ★
 - 2025-08-29 | SO | [VII Pa 91/24](https://www.saos.org.pl/judgments/535969) | Wyrok
+- 2025-05-22 | SO | [VI P 847/24](https://www.saos.org.pl/judgments/556604) | Wyrok
 - 2018-05-11 | SO | [IV Pa 19/18](https://www.saos.org.pl/judgments/355334) | Wyrok
 - 2015-06-15 | SO | [VII P 125/15](https://www.saos.org.pl/judgments/191717) | Wyrok
 - 2014-04-16 | SO | [IV Pa 2/14](https://www.saos.org.pl/judgments/52337) | Wyrok

@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2004-04-16 |
 | Data wydania | 2004-04-30 |
-| Ostatnia zmiana | 2026-04-23 |
+| Ostatnia zmiana | 2026-12-01 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20040920879) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2004/879/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne

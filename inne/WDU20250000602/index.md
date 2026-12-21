@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-04-10 |
 | Data wydania | 2025-05-07 |
-| Ostatnia zmiana | 2026-05-07 |
+| Ostatnia zmiana | 2026-12-01 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000602) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/602/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -103,7 +103,7 @@ source: pdf
 - **37)** sieć przesyłowa – sieć przesyłową w rozumieniu art. 3 pkt 11a ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne;
 - **38)** świadectwo efektywności energetycznej – świadectwo efektywności energetycznej w rozumieniu art. 20 ust. 1 i art. 57 ustawy z dnia 20 maja 2016 r. o efektywności energetycznej (Dz. U. z 2024 r. poz. 1047 i 1946) oraz art. 20 ustawy z dnia 15 kwietnia 2011 r. o efektywności energetycznej (Dz. U. z 2015 r. poz. 2167 i 2359 oraz z 2016 r. poz. 266 i 1250) ;
 - **39)** świadectwo pochodzenia – świadectwo pochodzenia w rozumieniu art. 44 ust. 1 oraz art. 186 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii;
-- **40)** świadectwo pochodzenia biogazu rolniczego – świadectwo pochodzenia w rozumieniu art. 48 ust. 1 oraz art. 186 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii;
+- **40)** (uchylony)
 - **41)** świadectwo pochodzenia z kogeneracji – potwierdzenie przez Prezesa Urzędu Regulacji Energetyki, zwanego dalej „Prezesem URE”, na podstawie przepisów ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne wytworzenia do dnia 31 grudnia 2018 r. energii elektrycznej w wysokosprawnej kogeneracji w jednostce kogeneracji:
     - **a)** opalanej paliwami gazowymi lub o łącznej mocy zainstalowanej elektrycznej źródła poniżej 1 MW,
     - **b)** opalanej metanem uwalnianym i ujmowanym przy dołowych robotach górniczych w czynnych, likwidowanych lub zlikwidowanych kopalniach węgla kamiennego lub gazem uzyskiwanym z przetwarzania biomasy w rozumieniu art. 2 ust. 1 pkt 2 ustawy z dnia 25 sierpnia 2006 r. o biokomponentach i biopaliwach ciekłych (Dz. U. z 2024 r. poz. 20, 834 i 1946 oraz z 2025 r. poz. 303),
@@ -151,6 +151,12 @@ source: pdf
 - **1)** zmodernizowanej jednostce kogeneracji o mocy zainstalowanej elektrycznej nie mniejszej niż 1 MW i mniejszej niż 50 MW,
 - **2)** istniejącej jednostce kogeneracji o mocy zainstalowanej elektrycznej nie mniejszej niż 1 MW i mniejszej niż 50 MW,
 - **3)** nowej małej jednostce kogeneracji, znacznie zmodernizowanej małej jednostce kogeneracji, istniejącej małej jednostce kogeneracji lub zmodernizowanej małej jednostce kogeneracji, wchodzącej w skład źródła o łącznej mocy zainstalowanej elektrycznej mniejszej niż 1 MW – może uzyskać wsparcie na zasadach określonych w rozdziale 4.
+
+1a. W przypadku gdy w danej lokalizacji przez wytwórcę energii elektrycznej z wysokosprawnej kogeneracji zostało wybudowane kolejne źródło o łącznej mocy zainstalowanej elektrycznej mniejszej niż 1 MW, jednostki kogeneracji wchodzące w skład tego źródła mogą uzyskać dopuszczenie do systemu wsparcia w formie premii gwarantowanej dla nowej małej jednostki kogeneracji, jeżeli:
+
+- **1)** wybudowanie tego źródła nastąpiło po upływie 3 lat od wydania ostatniego dopuszczenia dla nowej małej jednostki kogeneracji, znacznie zmodernizowanej małej jednostki kogeneracji, istniejącej małej jednostki kogeneracji lub zmodernizowanej małej jednostki kogeneracji wchodzących w skład istniejącego źródła;
+- **2)** brak jest połączeń między jednostkami kogeneracji wchodzącymi w skład poszczególnych źródeł;
+- **3)** budowa nowego źródła jest uzasadniona zwiększeniem zapotrzebowania na energię.
 
 2. Maksymalny okres wsparcia dla energii elektrycznej z wysokosprawnej kogeneracji dla jednostki, o której mowa w ust. 1 pkt 1, wynosi:
 
@@ -216,7 +222,7 @@ source: pdf
 
 **Art. 8.** Wytwórca energii elektrycznej wytworzonej w jednostce kogeneracji, w której do wytworzenia energii elektrycznej i ciepła zużywa się więcej niż jeden rodzaj paliwa, o którym mowa w art. 15 ust. 5, wsparcie, o którym mowa w rozdziałach 4 i 5, przysługuje w wysokości obliczonej proporcjonalnie do procentowego udziału energii chemicznej danego paliwa w łącznej ilości energii chemicznej paliw zużywanych do wytwarzania energii elektrycznej i ciepła w tej jednostce.
 
-**Art. 9.** Wsparcie, o którym mowa w rozdziałach 3 i 5, nie przysługuje dla nowej jednostki kogeneracji, jeżeli ciepło wytworzone w tej jednostce będzie wprowadzane do publicznej sieci ciepłowniczej zasilanej przez istniejącą jednostkę kogeneracji, z wyłączeniem przypadku, gdy nowa jednostka kogeneracji zastępuje jedną lub więcej jednostek wytwórczych lub stanowi niezbędną rozbudowę jednostek wytwórczych, w celu zapewnienia dostarczania ciepła do tej sieci ciepłowniczej.
+**Art. 9.** Wsparcie, o którym mowa w rozdziałach 3–5, nie przysługuje dla nowej jednostki kogeneracji lub nowej małej jednostki kogeneracji, jeżeli ciepło wytworzone w tej jednostce będzie wprowadzane do publicznej sieci ciepłowniczej zasilanej przez istniejącą jednostkę kogeneracji, z wyłączeniem przypadku, gdy nowa jednostka kogeneracji lub nowa mała jednostka kogeneracji zastępuje jedną lub więcej jednostek wytwórczych lub stanowi niezbędną rozbudowę jednostek wytwórczych w celu zapewnienia dostarczania ciepła do tej sieci ciepłowniczej.
 
 **Art. 10.**
 
@@ -232,7 +238,7 @@ source: pdf
 - **1)** wytwórcy energii elektrycznej wytworzonej w wysokosprawnej kogeneracji dla ilości energii elektrycznej, w odniesieniu do której korzysta on z prawa do wynagrodzenia z tytułu świadczenia na rzecz operatora systemu przesyłowego elektroenergetycznego usługi, o której mowa w art. 16 ust. 2 pkt 3 ustawy z dnia 8 grudnia 2017 r. o rynku mocy (Dz. U. z 2023 r. poz. 2131 oraz z 2025 r. poz. 159 i 290);
 - **2)** instalacji odnawialnego źródła energii, w odniesieniu do której wytwórca energii elektrycznej z odnawialnych źródeł energii w tej instalacji korzysta z:
     - **a)** systemu wsparcia świadectw pochodzenia, o którym mowa w ustawie z dnia 20 lutego 2015 r. o odnawialnych źródłach energii, albo
-    - **b)** systemu wsparcia świadectw pochodzenia biogazu rolniczego, o którym mowa w ustawie z dnia 20 lutego 2015 r. o odnawialnych źródłach energii, albo
+    - **b)** (uchylona)
     - **c)** systemu wsparcia, o którym mowa w art. 70a–70f ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii, albo
     - **d)** aukcyjnego systemu wsparcia, o którym mowa w ustawie z dnia 20 lutego 2015 r. o odnawialnych źródłach energii;
 
@@ -256,7 +262,7 @@ source: pdf
 - **1)** wartości praw majątkowych wynikających ze:
     - **a)** świadectw pochodzenia z kogeneracji,
     - **b)** świadectw pochodzenia,
-    - **c)** świadectw pochodzenia biogazu rolniczego,
+    - **c)** (uchylona)
     - **d)** świadectw efektywności energetycznej,
     - **e)** przyznanych bezpłatnych pozwoleń na emisję gazów cieplarnianych przydzielonych jednostce kogeneracji na podstawie art. 10c dyrektywy 2003/87/WE Parlamentu Europejskiego i Rady z dnia 13 października 2003 r. ustanawiającej system handlu przydziałami emisji gazów cieplarnianych w Unii oraz zmieniającej dyrektywę Rady 96/61/WE (Dz. Urz. UE L 275 z
 
@@ -344,8 +350,8 @@ source: pdf
 
 3. Przedmiotem aukcji jest premia kogeneracyjna za sprzedaż energii elektrycznej z wysokosprawnej kogeneracji wytworzonej w nowej jednostce kogeneracji lub znacznie zmodernizowanej jednostce kogeneracji, o których mowa w art. 4 ust. 1, w terminie:
 
-- **1)** 48 miesięcy od dnia rozstrzygnięcia aukcji – w przypadku jednostki opalanej paliwem, o którym mowa w art. 15 ust. 7 pkt 1,
-- **2)** 60 miesięcy od dnia rozstrzygnięcia aukcji – w przypadku jednostki opalanej paliwem, o którym mowa w art. 15 ust. 7 pkt 3 i 4 – która osiągnie jednostkowy wskaźnik emisji dwutlenku węgla na poziomie nie wyższym niż 450 kg na 1 MWh wytwarzanej energii.
+- **1)** 60 miesięcy od dnia rozstrzygnięcia aukcji – w przypadku jednostki opalanej paliwem, o którym mowa w art. 15 ust. 7 pkt 1,
+- **2)** 72 miesięcy od dnia rozstrzygnięcia aukcji – w przypadku jednostki opalanej paliwem, o którym mowa w art. 15 ust. 7 pkt 3 i 4 – która osiągnie jednostkowy wskaźnik emisji dwutlenku węgla na poziomie nie wyższym niż 450 kg na 1 MWh wytwarzanej energii.
 
 4. W przypadku gdy w okresie rozliczeniowym, o którym mowa w art. 24 ust. 4 lub 5:
 
@@ -397,7 +403,7 @@ source: pdf
 
 - **2)** schematu jednostki kogeneracji wraz z określeniem granicy bilansowej;
 - **3)** (uchylony)
-- **4)** harmonogramu rzeczowego i finansowego realizacji budowy nowej jednostki kogeneracji lub znacznie zmodernizowanej jednostki kogeneracji;
+- **4)** (uchylony)
 - **5)** (uchylony)
 - **6)** dokumentu potwierdzającego przewidywaną wielkość jednostkowego wskaźnika emisji dwutlenku węgla, w kilogramach na 1 MWh wytwarzanej energii w jednostce kogeneracji.
 
@@ -464,12 +470,13 @@ source: pdf
 - **1)** imię i nazwisko oraz adres zamieszkania albo nazwę i adres siedziby uczestnika aukcji;
 - **2)** rodzaj i moc zainstalowaną elektryczną jednostki kogeneracji, o której mowa w art. 15 ust. 7, w której będzie wytwarzana energia elektryczna przez uczestnika aukcji;
 - **3)** ilość energii elektrycznej z wysokosprawnej kogeneracji, z podziałem na kolejno następujące po sobie lata kalendarzowe, wyrażoną w MWh, z podziałem odpowiadającym udziałowi energii chemicznej danego paliwa, o którym mowa w art. 15 ust. 7, z uwzględnieniem art. 16 ust. 4, i wysokość premii kogeneracyjnej, wyrażoną w złotych za 1 MWh, z dokładnością do jednego grosza, za jaką uczestnik aukcji zobowiązuje się wytworzyć i sprzedać tę energię;
+- **3a)** wskazanie planowanej daty rozpoczęcia okresu, w którym wytwórca, w przypadku wygrania aukcji, będzie korzystać z systemu wsparcia, o którym mowa w niniejszym rozdziale;
 - **4)** miejsce przyłączenia jednostki kogeneracji do sieci dystrybucyjnej elektroenergetycznej lub sieci przesyłowej elektroenergetycznej, określone w warunkach przyłączenia albo w umowie o przyłączenie;
 - **5)** miejsce przyłączenia jednostki kogeneracji do publicznej sieci ciepłowniczej, określone w warunkach przyłączenia albo w umowie o przyłączenie;
 - **6)** wskazanie procentowego udziału ciepła użytkowego wytworzonego w jednostce kogeneracji, które zostanie wprowadzone do publicznej sieci ciepłowniczej zgodnie z art. 16 ust. 4;
 - **7)** zobowiązanie uczestnika aukcji:
     - **a)** że do budowy nowej jednostki kogeneracji albo znacznej modernizacji jednostki kogeneracji zostaną wykorzystane wyłącznie urządzenia wyprodukowane w okresie 60 miesięcy przed dniem wytworzenia po raz pierwszy energii elektrycznej w tej jednostce po jej wybudowaniu lub znacznej modernizacji,
-    - **b)** do wytworzenia po raz pierwszy energii elektrycznej z wysokosprawnej kogeneracji w nowej jednostce kogeneracji lub znacznie zmodernizowanej jednostce kogeneracji w terminie: – 48 miesięcy od dnia rozstrzygnięcia aukcji – w przypadku jednostek opalanych paliwem, o którym mowa w art. 15 ust. 7 pkt 1, – 60 miesięcy od dnia rozstrzygnięcia aukcji – w przypadku jednostek opalanych paliwem, o którym mowa w art. 15 ust. 7 pkt 3 i 4,
+    - **b)** do wytworzenia po raz pierwszy energii elektrycznej z wysokosprawnej kogeneracji w nowej jednostce kogeneracji lub znacznie zmodernizowanej jednostce kogeneracji w terminie: – 60 miesięcy od dnia rozstrzygnięcia aukcji – w przypadku jednostek opalanych paliwem, o którym mowa w art. 15 ust. 7 pkt 1, – 72 miesięcy od dnia rozstrzygnięcia aukcji – w przypadku jednostek opalanych paliwem, o którym mowa w art. 15 ust. 7 pkt 3 i 4,
     - **c)** do wytwarzania energii elektrycznej przy wykorzystaniu największego udziału rodzaju paliwa, o którym mowa w art. 15 ust. 5, który stanowił podstawę do przyjęcia wartości referencyjnej dla danej jednostki, na poziomie nie mniejszym niż wskazanym w ofercie;
 
 - **8)** określenie przewidywanej wielkości jednostkowego wskaźnika emisji dwutlenku węgla, w kilogramach na 1 MWh wytwarzanej energii w jednostce kogeneracji;
@@ -608,14 +615,29 @@ source: pdf
     - **b)** udział procentowy wartości poniesionych kosztów inwestycyjnych znacznej modernizacji w odniesieniu do wartości kosztów inwestycyjnych nowej porównywalnej jednostki kogeneracji określonych w przepisach wydanych na podstawie art. 59 ust. 3,
     - **c)** możliwość spełnienia jednostkowego wskaźnika emisji dwutlenku węgla na poziomie nie wyższym niż 450 kg na 1 MWh wytworzonej energii w jednostce kogeneracji;
 
-- **3)** ostateczne pozwolenie na budowę wydane dla nowej jednostki kogeneracji lub znacznie zmodernizowanej jednostki kogeneracji w terminie nie później niż 12 miesięcy od dnia rozstrzygnięcia aukcji, jeżeli jest ono wymagane na podstawie przepisów ustawy – Prawo budowlane.
+- **3)** ostateczne pozwolenie na budowę wydane dla nowej jednostki kogeneracji lub znacznie zmodernizowanej jednostki kogeneracji w terminie nie później niż 24 miesiące od dnia rozstrzygnięcia aukcji, jeżeli jest ono wymagane na podstawie przepisów ustawy – Prawo budowlane.
 
 2. W przypadku:
 
 - **1)** pozytywnej weryfikacji dokumentów, o których mowa w ust. 1 – Prezes URE, w drodze decyzji, potwierdza uprawnienia wytwórcy do wypłaty premii kogeneracyjnej;
-- **2)** braku przedstawienia dokumentów, o których mowa w ust. 1, lub w przypadku gdy z przedstawionych dokumentów wynika, że jednostka kogeneracji nie spełnia wymagań umożliwiających zakwalifikowanie wytwarzanej energii elektrycznej, wprowadzonej do sieci i sprzedanej jako wytworzonej z wysokosprawnej kogeneracji lub nie spełnia warunków znacznej modernizacji, lub wysokość premii kogeneracyjnej wynikająca z oferty jest wyższa niż wysokość premii kogeneracyjnej wynikająca z przyjętej, w odniesieniu do jednostki kogeneracji, wartości referencyjnej określonej w przepisach wydanych na podstawie art. 15 ust. 7, po uwzględnieniu faktycznie poniesionych kosztów inwestycyjnych znacznej modernizacji, lub decyzja inwestycyjna dotycząca budowy nowej jednostki kogeneracji lub znacznej modernizacji jednostki kogeneracji została podjęta wcześniej niż w dniu następującym po dniu wygrania aukcji, lub zainstalowane w trakcie budowy lub znacznej modernizacji urządzenia nie zostały wyprodukowane w okresie 60 miesięcy przed dniem wytworzenia po raz pierwszy energii elektrycznej w nowej albo znacznie zmodernizowanej jednostce kogeneracji, lub ostateczne pozwolenie na budowę, jeżeli jest ono wymagane na podstawie przepisów ustawy – Prawo budowlane, zostało wydane dla nowej jednostki kogeneracji lub znacznie zmodernizowanej jednostki kogeneracji po upływie 12 miesięcy od dnia rozstrzygnięcia aukcji – Prezes URE, w drodze decyzji, stwierdza utratę przez wytwórcę uprawnienia do wypłaty premii kogeneracyjnej.
+- **2)** braku przedstawienia dokumentów, o których mowa w ust. 1, lub w przypadku gdy z przedstawionych dokumentów wynika, że jednostka kogeneracji nie spełnia wymagań umożliwiających zakwalifikowanie wytwarzanej energii elektrycznej, wprowadzonej do sieci i sprzedanej jako wytworzonej z wysokosprawnej kogeneracji lub nie spełnia warunków znacznej modernizacji, lub wysokość premii kogeneracyjnej wynikająca z oferty jest wyższa niż wysokość premii kogeneracyjnej wynikająca z przyjętej, w odniesieniu do jednostki kogeneracji, wartości referencyjnej określonej w przepisach wydanych na podstawie art. 15 ust. 7, po uwzględnieniu faktycznie poniesionych kosztów inwestycyjnych znacznej modernizacji, lub decyzja inwestycyjna dotycząca budowy nowej jednostki kogeneracji lub znacznej modernizacji jednostki kogeneracji została podjęta wcześniej niż w dniu następującym po dniu wygrania aukcji, lub zainstalowane w trakcie budowy lub znacznej modernizacji urządzenia nie zostały wyprodukowane w okresie 60 miesięcy przed dniem wytworzenia po raz pierwszy energii elektrycznej w nowej albo znacznie zmodernizowanej jednostce kogeneracji, lub ostateczne pozwolenie na budowę, jeżeli jest ono wymagane na podstawie przepisów ustawy – Prawo budowlane, zostało wydane dla nowej jednostki kogeneracji lub znacznie zmodernizowanej jednostki kogeneracji po upływie 24 miesięcy od dnia rozstrzygnięcia aukcji – Prezes URE, w drodze decyzji, stwierdza utratę przez wytwórcę uprawnienia do wypłaty premii kogeneracyjnej.
 
 3. Decyzja, o której mowa w ust. 2 pkt 2, jest natychmiast wykonalna.
+
+4. Dopuszczalne jest dokonanie jednokrotnej aktualizacji danych zawartych w ofercie, która wygrała aukcję, na etapie pozyskiwania potwierdzenia uprawnienia wytwórcy do wypłaty premii kogeneracyjnej, w zakresie:
+
+- **1)** planowanej daty rozpoczęcia okresu korzystania z systemu wsparcia, o której mowa w art. 21 ust. 3 pkt 3a, z uwzględnieniem art. 21 ust. 3 pkt 7 lit. b, lub ilości energii elektrycznej, o której mowa w art. 21 ust. 3 pkt 3, z zastrzeżeniem że łączna ilość energii, o której mowa w art. 21 ust. 3 pkt 3, oraz długość okresu, o którym mowa w art. 21 ust. 3 pkt 3a, z uwzględnieniem art. 4 ust. 2, określone w ofercie nie mogą ulec zmianie;
+- **2)** mocy zainstalowanej elektrycznej jednostki kogeneracji, o której mowa w art. 21 ust. 3 pkt 2, z zastrzeżeniem że łączna zaktualizowana moc tej jednostki nie zmieni pierwotnej kwalifikacji określonej zgodnie z art. 2 pkt 14 lit. a, pkt 46 lit. a lub art. 4 ust. 1, właściwej dla tej jednostki w dniu złożenia oferty;
+- **3)** rodzaju jednostki kogeneracji, w której będzie wytwarzana energia elektryczna przez uczestnika aukcji, z zastrzeżeniem braku możliwości zmiany rodzaju paliwa.
+
+5. Aktualizacja danych zawartych w ofercie następuje przez złożenie Prezesowi URE wraz z dokumentami, o których mowa w ust. 1, oświadczenia wytwórcy zawierającego informacje o zakresie i treści aktualizacji, o której mowa w ust. 4.
+
+6. W przypadku gdy aktualizacja danych zawartych w ofercie dokonana przez wytwórcę nie spełnia warunków określonych w ust. 4, dane nie podlegają aktualizacji.
+
+7. O dokonaniu albo braku dokonania aktualizacji danych zawartych w ofercie zgodnie z ust. 4 i 5 Prezes URE informuje:
+
+- **1)** wytwórcę – w decyzji, o której mowa w ust. 2;
+- **2)** operatora rozliczeń – w terminie 14 dni od dnia wydania decyzji, o której mowa w ust. 2.
 
 **Art. 28.**
 
@@ -662,7 +684,7 @@ source: pdf
 - **4)** miejsce przyłączenia jednostki kogeneracji do sieci dystrybucyjnej elektroenergetycznej lub sieci przesyłowej elektroenergetycznej, określone w warunkach przyłączenia albo w umowie o przyłączenie;
 - **5)** schemat źródła ze wskazaniem urządzeń służących do wytwarzania energii elektrycznej i ciepła, w tym wyodrębnionych jednostek kogeneracji, oraz urządzeń i instalacji służących do wyprowadzenia mocy, wchodzących w skład tego źródła, z oznaczeniem lokalizacji urządzeń pomiarowo-rozliczeniowych oraz miejsca przyłączenia tego źródła do sieci elektroenergetycznej – w przypadku jednostek, o których mowa w art. 5 ust. 1 pkt 3;
 - **6)** schemat jednostki kogeneracji wraz z określeniem granicy bilansowej;
-- **7)** ilość energii elektrycznej z wysokosprawnej kogeneracji, w podziale na kolejne następujące po sobie lata kalendarzowe, wyrażoną w MWh, i wysokość premii gwarantowanej, wyrażoną w złotych za 1 MWh, z dokładnością do jednego grosza, za jaką wytwórca zobowiązuje się wytworzyć, wprowadzić do sieci i sprzedać tę energię, z uwzględnieniem art. 29 ust. 2, lub w przypadku wytwórców energii elektrycznej z wysokosprawnej kogeneracji w jednostkach kogeneracji, o których mowa w art. 5 ust. 1 pkt 3 lub ust. 7 i 8, wyłącznie wytworzyć tę energię;
+- **7)** ilość energii elektrycznej z wysokosprawnej kogeneracji, w podziale na kolejne następujące po sobie lata kalendarzowe, wyrażoną w MWh, jaką wytwórca zobowiązuje się wytworzyć, wprowadzić do sieci i sprzedać, z uwzględnieniem art. 29 ust. 2, lub – w przypadku wytwórców energii elektrycznej z wysokosprawnej kogeneracji w jednostkach kogeneracji, o których mowa w art. 5 ust. 1 pkt 3 lub ust. 7 i 8 – wyłącznie wytworzyć tę energię;
 - **8)** miejsce przyłączenia jednostki kogeneracji do publicznej sieci ciepłowniczej, określone w warunkach przyłączenia albo w umowie o przyłączenie; przepisu nie stosuje się do wytwórców energii elektrycznej z wysokosprawnej kogeneracji w jednostkach kogeneracji, o których mowa w art. 5 ust. 1 pkt 3 oraz ust. 7 i 8, chyba że ciepło z tych jednostek dostarczane jest do publicznej sieci ciepłowniczej;
 - **9)** wskazanie procentowego udziału ciepła użytkowego wytworzonego w jednostce kogeneracji, które zostanie wprowadzone do publicznej sieci ciepłowniczej zgodnie z art. 29 ust. 2; przepisu nie stosuje się do wytwórców energii elektrycznej z wysokosprawnej kogeneracji w jednostkach kogeneracji, o których mowa w art. 5 ust. 1 pkt 3 oraz ust. 7 i 8, chyba że ciepło z tych jednostek dostarczane jest do publicznej sieci ciepłowniczej;
 - **10)** określenie wszystkich rodzajów paliw zużywanych w jednostce kogeneracji;
@@ -693,7 +715,7 @@ source: pdf
 
 6. Prezes URE przekazuje operatorowi rozliczeń dane wytwórcy, który uzyskał decyzję o dopuszczeniu, o której mowa w ust. 4.
 
-7. W przypadku gdy wniosek, o którym mowa w ust. 1, nie zawiera wszystkich wymaganych danych lub nie dołączono do niego wszystkich dokumentów, o których mowa w ust. 2, Prezes URE wzywa wnioskodawcę do uzupełnienia wniosku w terminie 7 dni od dnia doręczenia wezwania. Nieuzupełnienie wniosku w wyznaczonym terminie skutkuje pozostawieniem wniosku bez rozpatrzenia.
+7. W przypadku gdy wniosek, o którym mowa w ust. 1, nie zawiera wszystkich wymaganych danych lub nie dołączono do niego wszystkich dokumentów, o których mowa w ust. 3, Prezes URE wzywa wnioskodawcę do uzupełnienia wniosku w terminie 7 dni od dnia doręczenia wezwania. Nieuzupełnienie wniosku w wyznaczonym terminie skutkuje pozostawieniem wniosku bez rozpatrzenia.
 
 8. Prezes URE, w drodze decyzji, odmawia dopuszczenia, o którym mowa w ust. 4, w przypadku niespełnienia wymagań określonych w ustawie, w szczególności gdy:
 
@@ -893,12 +915,12 @@ source: pdf
 
 **Art. 43.**
 
-1. Prezes URE ogłasza, organizuje i przeprowadza nabór na premię kogeneracyjną indywidualną nie rzadziej niż w czerwcu i w grudniu w roku, dla którego wartość określona w przepisach wydanych na podstawie art. 56 ust. 1 pkt 5 wynosi więcej niż 0.
+1. Prezes URE ogłasza nabór na premię kogeneracyjną indywidualną nie rzadziej niż w czerwcu i w grudniu w roku, dla którego wartość określona w przepisach wydanych na podstawie art. 56 ust. 1 pkt 5 wynosi więcej niż 0.
 
 2. Przedmiotem naboru jest premia kogeneracyjna indywidualna za sprzedaż energii elektrycznej z wysokosprawnej kogeneracji wytworzonej w jednostce kogeneracji, o której mowa w art. 6 ust. 1 pkt 1:
 
-- **1)** opalanej paliwem, o którym mowa w art. 15 ust. 7 pkt 1 – wybudowanej lub znacznie zmodernizowanej w terminie 48 miesięcy od dnia rozstrzygnięcia naboru,
-- **2)** opalanej paliwem, o którym mowa w art. 15 ust. 7 pkt 3 i 4 – wybudowanej lub znacznie zmodernizowanej w terminie 60 miesięcy od dnia rozstrzygnięcia naboru – która osiągnie jednostkowy wskaźnik emisji dwutlenku węgla na poziomie nie wyższym niż 450 kg na 1 MWh wytwarzanej energii.
+- **1)** opalanej paliwem, o którym mowa w art. 15 ust. 7 pkt 1 – wybudowanej lub znacznie zmodernizowanej w terminie 60 miesięcy od dnia rozstrzygnięcia naboru,
+- **2)** opalanej paliwem, o którym mowa w art. 15 ust. 7 pkt 3 i 4 – wybudowanej lub znacznie zmodernizowanej w terminie 72 miesięcy od dnia rozstrzygnięcia naboru – która osiągnie jednostkowy wskaźnik emisji dwutlenku węgla na poziomie nie wyższym niż 450 kg na 1 MWh wytwarzanej energii.
 
 3. W przypadku gdy określona w przepisach wydanych na podstawie art. 56 ust. 1 pkt 5 i 6 maksymalna ilość energii elektrycznej z wysokosprawnej kogeneracji, której sprzedaż mogła zostać objęta premią kogeneracyjną indywidualną w roku kalendarzowym poprzedzającym rok przeprowadzenia naboru, i maksymalna wartość premii kogeneracyjnej indywidualnej wynikająca z tej energii nie została wykorzystana, Prezes URE uwzględnia je w wielkościach, o których mowa w art. 46 ust. 2 pkt 3, w odniesieniu do naborów w danym roku kalendarzowym.
 
@@ -935,7 +957,7 @@ source: pdf
 
 - **2)** schematu jednostki kogeneracji wraz z określeniem granicy bilansowej;
 - **3)** (uchylony)
-- **4)** harmonogramu rzeczowego i finansowego realizacji budowy nowej jednostki kogeneracji lub znacznej modernizacji jednostki kogeneracji.
+- **4)** (uchylony)
 - **5)** (uchylony)
 
 5. Okres ważności dokumentów, o których mowa w ust. 4 pkt 1 lit. a i c, w dniu ich złożenia, nie może być krótszy niż 6 miesięcy.
@@ -990,8 +1012,9 @@ source: pdf
 
 - **1)** imię i nazwisko oraz adres zamieszkania albo nazwę i adres siedziby uczestnika naboru;
 - **2)** rodzaj jednostki kogeneracji, w której będzie wytwarzana energia elektryczna przez uczestnika naboru oraz moc zainstalowaną elektryczną tej jednostki;
-- **3)** schemat jednostki kogeneracji wraz z określeniem granicy bilansowej;
+- **3)** (uchylony)
 - **4)** ilość energii elektrycznej z wysokosprawnej kogeneracji z podziałem na kolejno następujące po sobie lata kalendarzowe, wyrażoną w MWh, z podziałem odpowiadającym udziałowi energii chemicznej danego paliwa, o którym mowa w art. 15 ust. 7, z uwzględnieniem art. 36 ust. 2, jaką uczestnik naboru zobowiązuje się wytworzyć, wprowadzić do sieci i sprzedać;
+- **4a)** wskazanie planowanej daty rozpoczęcia okresu, w którym wytwórca, w przypadku wygrania naboru, będzie korzystać z systemu wsparcia, o którym mowa w niniejszym rozdziale;
 - **5)** miejsce przyłączenia jednostki kogeneracji do sieci dystrybucyjnej elektroenergetycznej lub sieci przesyłowej elektroenergetycznej, określone w warunkach przyłączenia albo w umowie o przyłączenie;
 - **6)** miejsce przyłączenia jednostki kogeneracji do publicznej sieci ciepłowniczej;
 - **7)** zobowiązanie uczestnika naboru:
@@ -1000,13 +1023,13 @@ source: pdf
 
 - **8)** wskazanie procentowego udziału ciepła użytkowego wytworzonego w jednostce kogeneracji, które zostanie wprowadzone do publicznej sieci ciepłowniczej, zgodnie z art. 36 ust. 2;
 - **9)** zobowiązanie uczestnika naboru do wytworzenia po raz pierwszy energii elektrycznej w nowej jednostce kogeneracji lub znacznie zmodernizowanej jednostce kogeneracji: 7 pkt 1, 7 pkt 3 i 4;
-    - **a)** w terminie 48 miesięcy od dnia rozstrzygnięcia naboru – w przypadku wytwórców energii elektrycznej w wysokosprawnej kogeneracji w jednostkach kogeneracji opalanych paliwem, o którym mowa w art. 15 ust.
-    - **b)** w terminie 60 miesięcy od dnia rozstrzygnięcia naboru – w przypadku wytwórców energii elektrycznej w wysokosprawnej kogeneracji w jednostkach kogeneracji opalanych paliwem, o którym mowa w art. 15 ust.
+    - **a)** w terminie 60 miesięcy od dnia rozstrzygnięcia naboru – w przypadku wytwórców energii elektrycznej w wysokosprawnej kogeneracji w jednostkach kogeneracji opalanych paliwem, o którym mowa w art. 15 ust.
+    - **b)** w terminie 72 miesięcy od dnia rozstrzygnięcia naboru – w przypadku wytwórców energii elektrycznej w wysokosprawnej kogeneracji w jednostkach kogeneracji opalanych paliwem, o którym mowa w art. 15 ust.
 
 - **10)** dane techniczne i ekonomiczne, w szczególności bilans oraz rachunek zysków i strat za ostatnie dwa zamknięte lata obrotowe oraz prognozowane przychody i koszty prowadzonej działalności, umożliwiające wyznaczenie wysokości premii kogeneracyjnej indywidualnej;
 - **11)** (uchylony)
 - **12)** oświadczenie, o następującej treści: „Świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny oświadczam, że wartość pomocy inwestycyjnej, o której mowa w art. 14 ust. 1 ustawy z dnia 14 grudnia 2018 r. o promowaniu energii elektrycznej z wysokosprawnej kogeneracji, obliczona zgodnie z art. 14 tej ustawy, wynosi (…) złotych.”; klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych zeznań;
-- **13)** określenie wielkości planowanych kosztów inwestycyjnych w stosunku do wielkości kosztów inwestycyjnych nowej porównywalnej jednostki kogeneracji, określonych w przepisach wydanych na podstawie art. 59 ust. 3;
+- **13)** określenie wielkości planowanych kosztów inwestycyjnych znacznej modernizacji w stosunku do wielkości kosztów inwestycyjnych nowej porównywalnej jednostki kogeneracji, określonych w przepisach wydanych na podstawie art. 59 ust. 3;
 - **14)** podpis wytwórcy.
 
 4. Oferta uczestnika naboru jest niedostępna dla innych uczestników naboru.
@@ -1105,14 +1128,29 @@ source: pdf
     - **b)** udział procentowy wartości poniesionych kosztów inwestycyjnych znacznej modernizacji w odniesieniu do wartości kosztów inwestycyjnych nowej porównywalnej jednostki kogeneracji określonych w przepisach wydanych na podstawie art. 59 ust. 3,
     - **c)** możliwość spełnienia jednostkowego wskaźnika emisji dwutlenku węgla na poziomie nie wyższym niż 450 kg na 1 MWh wytworzonej energii w jednostce kogeneracji;
 
-- **3)** ostateczne pozwolenie na budowę wydane dla nowej jednostki kogeneracji lub znacznie zmodernizowanej jednostki kogeneracji w terminie nie później niż 12 miesięcy od dnia rozstrzygnięcia naboru, jeżeli jest ono wymagane na podstawie przepisów ustawy – Prawo budowlane.
+- **3)** ostateczne pozwolenie na budowę wydane dla nowej jednostki kogeneracji lub znacznie zmodernizowanej jednostki kogeneracji w terminie nie później niż 24 miesiące od dnia rozstrzygnięcia naboru, jeżeli jest ono wymagane na podstawie przepisów ustawy – Prawo budowlane.
 
 2. W przypadku:
 
 - **1)** pozytywnej weryfikacji dokumentów, o których mowa w ust. 1 – Prezes URE, w drodze decyzji, potwierdza prawo wytwórcy do wypłaty premii kogeneracyjnej indywidualnej;
-- **2)** braku przedstawienia dokumentów, o których mowa w ust. 1, lub w przypadku gdy z przedstawionych dokumentów wynika, że jednostka kogeneracji nie spełnia wymagań umożliwiających zakwalifikowanie wytwarzanej energii elektrycznej, wprowadzonej do sieci i sprzedanej jako wytworzonej z wysokosprawnej kogeneracji lub nie spełnia warunków znacznej modernizacji, lub decyzja inwestycyjna dotycząca budowy nowej jednostki kogeneracji lub znacznej modernizacji jednostki kogeneracji została podjęta wcześniej niż w dniu następującym po dniu wygrania naboru, lub zainstalowane w trakcie budowy lub znacznej modernizacji urządzenia nie zostały wyprodukowane w okresie 60 miesięcy przed dniem wytworzenia po raz pierwszy energii elektrycznej w nowej albo znacznie zmodernizowanej jednostce kogeneracji, lub ostateczne pozwolenie na budowę, jeżeli jest ono wymagane na podstawie przepisów ustawy – Prawo budowlane, zostało wydane dla nowej jednostki kogeneracji lub znacznie zmodernizowanej jednostki kogeneracji po upływie 12 miesięcy od dnia rozstrzygnięcia naboru – Prezes URE, w drodze decyzji, stwierdza utratę przez wytwórcę uprawnienia do wypłaty premii kogeneracyjnej indywidualnej.
+- **2)** braku przedstawienia dokumentów, o których mowa w ust. 1, lub w przypadku gdy z przedstawionych dokumentów wynika, że jednostka kogeneracji nie spełnia wymagań umożliwiających zakwalifikowanie wytwarzanej energii elektrycznej, wprowadzonej do sieci i sprzedanej jako wytworzonej z wysokosprawnej kogeneracji lub nie spełnia warunków znacznej modernizacji, lub decyzja inwestycyjna dotycząca budowy nowej jednostki kogeneracji lub znacznej modernizacji jednostki kogeneracji została podjęta wcześniej niż w dniu następującym po dniu wygrania naboru, lub zainstalowane w trakcie budowy lub znacznej modernizacji urządzenia nie zostały wyprodukowane w okresie 60 miesięcy przed dniem wytworzenia po raz pierwszy energii elektrycznej w nowej albo znacznie zmodernizowanej jednostce kogeneracji, lub ostateczne pozwolenie na budowę, jeżeli jest ono wymagane na podstawie przepisów ustawy – Prawo budowlane, zostało wydane dla nowej jednostki kogeneracji lub znacznie zmodernizowanej jednostki kogeneracji po upływie 24 miesięcy od dnia rozstrzygnięcia naboru – Prezes URE, w drodze decyzji, stwierdza utratę przez wytwórcę uprawnienia do wypłaty premii kogeneracyjnej indywidualnej.
 
 3. Decyzja, o której mowa w ust. 2 pkt 2, jest natychmiast wykonalna.
+
+4. Dopuszczalne jest dokonanie jednokrotnej aktualizacji danych zawartych w ofercie, która wygrała nabór, na etapie pozyskiwania potwierdzenia uprawnienia wytwórcy do wypłaty premii kogeneracyjnej indywidualnej w zakresie:
+
+- **1)** planowanej daty rozpoczęcia okresu korzystania z systemu wsparcia, o której mowa w art. 47 ust. 3 pkt 4a, z uwzględnieniem art. 47 ust. 3 pkt 9, lub ilości energii elektrycznej, o której mowa w art. 47 ust. 3 pkt 4, z zastrzeżeniem że łączna ilość energii, o której mowa w art. 47 ust. 3 pkt 4, oraz długość okresu, o którym mowa w art. 47 ust. 3 pkt 4a, z uwzględnieniem art. 6 ust. 2, określone w ofercie nie mogą ulec zmianie;
+- **2)** mocy zainstalowanej elektrycznej jednostki kogeneracji, o której mowa w art. 47 ust. 3 pkt 2, z zastrzeżeniem że łączna zaktualizowana moc tej jednostki nie zmieni pierwotnej kwalifikacji określonej zgodnie z art. 2 pkt 14 lit. b, pkt 46 lit. b lub art. 6 ust. 1 pkt 1, właściwej dla tej jednostki w dniu złożenia oferty;
+- **3)** rodzaju jednostki kogeneracji, w której będzie wytwarzana energia elektryczna przez uczestnika naboru, z zastrzeżeniem braku możliwości zmiany rodzaju paliwa.
+
+5. Aktualizacja danych zawartych w ofercie następuje przez złożenie Prezesowi URE wraz z dokumentami, o których mowa w ust. 1, oświadczenia wytwórcy zawierającego informacje o zakresie i treści aktualizacji, o której mowa w ust. 4.
+
+6. W przypadku gdy aktualizacja danych zawartych w ofercie dokonana przez wytwórcę nie spełnia warunków określonych w ust. 4, dane nie podlegają aktualizacji.
+
+7. O dokonaniu albo braku dokonania aktualizacji danych zawartych w ofercie zgodnie z ust. 4 i 5 Prezes URE informuje:
+
+- **1)** wytwórcę – w decyzji, o której mowa w ust. 2;
+- **2)** operatora rozliczeń – w terminie 14 dni od dnia wydania decyzji, o której mowa w ust. 2.
 
 **Art. 52.**
 
@@ -1386,7 +1424,7 @@ source: pdf
 
 2. Wydatki związane z zaciągniętym zadłużeniem, o którym mowa w ust. 1, oraz koszty działalności operatora rozliczeń związane bezpośrednio z obsługą systemu wsparcia wytwarzania energii elektrycznej z wysokosprawnej kogeneracji, związane z prowadzeniem rachunku opłaty kogeneracyjnej w roku „i”, oznaczone symbolem „L ”, oblicza się według wzoru: L = C + I + F , gdzie poszczególne symbole oznaczają: „i” – rok kalendarzowy, w którym będzie obowiązywać stawka opłaty kogeneracyjnej, C – planowaną kwotę należności głównych z tytułu zadłużenia zaciągniętego przez operatora rozliczeń, w przypadku, o którym mowa w ust. 1, wymagalnych w danym roku kalendarzowym „i”, I – planowaną kwotę odsetek z tytułu zadłużenia zaciągniętego przez operatora rozliczeń w przypadku, o którym mowa w ust. 1, F – planowane w roku kalendarzowym „i” koszty bieżącej działalności operatora rozliczeń związane z prowadzeniem rachunku opłaty kogeneracyjnej.
 
-3. Operator rozliczeń, w terminie do dnia 30 września każdego roku, przekazuje Prezesowi URE informacje o:
+3. Operator rozliczeń, w terminie do dnia 30 września każdego roku, przekazuje ministrowi właściwemu do spraw energii informacje o:
 
 - **1)** wysokości wydatków i kosztów, o których mowa w ust. 2;
 - **2)** prognozowanej wysokości środków przeznaczonych na wypłatę premii kogeneracyjnej, premii gwarantowanej, premii gwarantowanej indywidualnej oraz premii kogeneracyjnej indywidualnej w roku „i”;
@@ -1453,11 +1491,7 @@ source: pdf
 
 #### Rozdział 8 Obowiązki informacyjne wytwórców energii elektrycznej z kogeneracji korzystających ze wsparcia określonego ustawą
 
-**Art. 76.**
-
-1. Wytwórca energii elektrycznej z wysokosprawnej kogeneracji, który jest uprawniony do wypłaty premii kogeneracyjnej lub premii kogeneracyjnej indywidualnej, przekazuje Prezesowi URE informację o stanie wykonania zobowiązania, o którym mowa w art. 21 ust. 3 pkt 7 lit. b lub art. 47 ust. 3 pkt 9 – w terminie 30 dni od zakończenia każdego roku kalendarzowego.
-
-2. Wytwórca energii elektrycznej z wysokosprawnej kogeneracji, o którym mowa w ust. 1, który nie wykona zobowiązania, o którym mowa w art. 21 ust. 3 pkt 7 lit. b lub art. 47 ust. 3 pkt 9, we wskazanym w tym przepisie terminie, może ponownie przystąpić do aukcji lub naboru po upływie trzech lat, licząc od dnia, w którym zobowiązanie stało się wymagalne.
+**Art. 76.** (uchylony)
 
 **Art. 77.**
 
@@ -1482,7 +1516,7 @@ source: pdf
 
 4. Polskie Centrum Akredytacji przekazuje, na wniosek Prezesa URE, wykaz akredytowanych jednostek, które zatrudniają osoby o odpowiednich kwalifikacjach technicznych z zakresu kogeneracji oraz gwarantują niezależność w przygotowaniu wyników badań, o których mowa w ust. 3, a także przekazuje informacje o jednostkach, którym udzielono akredytacji, ograniczono zakres akredytacji, zawieszono lub cofnięto akredytację.
 
-5. Obowiązek złożenia sprawozdania, o którym mowa w ust. 1, nie dotyczy wytwórcy energii elektrycznej w wysokosprawnej kogeneracji, który nie uczestniczy w systemie wsparcia, o którym mowa w rozdziałach 3–5 i 9.
+5. Obowiązek złożenia sprawozdania, o którym mowa w ust. 1, nie dotyczy wytwórcy energii elektrycznej z wysokosprawnej kogeneracji, który nie uczestniczy w systemie wsparcia, o którym mowa w rozdziałach 3–5 i 9, oraz wytwórcy, dla którego wysokość premii gwarantowanej indywidualnej w okresie poprzedniego roku kalendarzowego wynosiła 0 złotych za 1 MWh.
 
 **Art. 78.**
 
@@ -1512,7 +1546,7 @@ source: pdf
 
 **Art. 81.**
 
-1. Gwarancja pochodzenia energii elektrycznej z wysokosprawnej kogeneracji, zwana dalej „gwarancją pochodzenia”, jest dokumentem poświadczającym odbiorcy końcowemu, że określona w tym dokumencie ilość energii elektrycznej wprowadzonej do sieci dystrybucyjnej lub sieci przesyłowej została wytworzona w wysokosprawnej kogeneracji.
+1. Gwarancja pochodzenia energii elektrycznej z wysokosprawnej kogeneracji, zwana dalej „gwarancją pochodzenia”, jest dokumentem poświadczającym odbiorcy końcowemu, że określona w tym dokumencie ilość energii elektrycznej wprowadzonej do sieci dystrybucyjnej lub sieci przesyłowej została wytworzona w wysokosprawnej kogeneracji.
 
 2. Z gwarancji pochodzenia nie wynikają prawa majątkowe.
 
@@ -1520,7 +1554,7 @@ source: pdf
 
 **Art. 82.**
 
-1. Gwarancję pochodzenia wydaje się na pisemny wniosek przedsiębiorstwa energetycznego zajmującego się wytwarzaniem energii elektrycznej w wysokosprawnej kogeneracji, zwany dalej „wnioskiem o wydanie gwarancji pochodzenia”.
+1. Gwarancję pochodzenia wydaje się na pisemny wniosek przedsiębiorstwa energetycznego zajmującego się wytwarzaniem energii elektrycznej w wysokosprawnej kogeneracji, zwany dalej „wnioskiem o wydanie gwarancji pochodzenia”.
 
 2. Wniosek o wydanie gwarancji pochodzenia składa się do operatora systemu dystrybucyjnego elektroenergetycznego lub operatora systemu przesyłowego elektroenergetycznego, do którego sieci jest przyłączona jednostka kogeneracji, w terminie 30 dni od dnia zakończenia wytworzenia danej ilości energii elektrycznej z wysokosprawnej kogeneracji objętej wnioskiem.
 
@@ -1533,7 +1567,7 @@ source: pdf
     - **a)** okresu, obejmującego jeden lub więcej następujących po sobie miesięcy kalendarzowych danego roku kalendarzowego, w którym energia elektryczna została wytworzona w jednostce kogeneracji, ze wskazaniem daty rozpoczęcia i zakończenia wytwarzania tej energii,
     - **b)** rodzaju i średniej wartości opałowej paliw, z których została wytworzona energia elektryczna i ciepło w jednostce kogeneracji, oraz ilości tych paliw ustalone na podstawie pomiarów dokonanych za pomocą oznaczonych urządzeń pomiarowo-rozliczeniowych,
     - **c)** ilości ciepła użytkowego w kogeneracji określonej na podstawie pomiarów dokonanych za pomocą oznaczonych urządzeń pomiarowo-rozliczeniowych, z podziałem na sposoby jego wykorzystania, oraz ilości energii elektrycznej z wysokosprawnej kogeneracji w danej jednostce kogeneracji,
-    - **d)** ilości energii pierwotnej, wyrażonej w procentach, która została zaoszczędzona, kwalifikująca do uznania energii elektrycznej za wytworzoną w wysokosprawnej kogeneracji, obliczonej na podstawie referencyjnych wartości dla wytwarzania rozdzielonego;
+    - **d)** ilości energii pierwotnej, wyrażonej w procentach, która została zaoszczędzona, kwalifikująca do uznania energii elektrycznej za wytworzoną w wysokosprawnej kogeneracji, obliczonej na podstawie referencyjnych wartości dla wytwarzania rozdzielonego;
 
 - **5)** wskazanie, czy jednostka kogeneracji określona we wniosku korzystała z mechanizmów i instrumentów wspierających wytwarzanie energii elektrycznej w tej jednostce;
 - **6)** oznaczenie daty oddania jednostki kogeneracji do eksploatacji lub oznaczenie daty zakończenia modernizacji lub znacznej modernizacji jednostki kogeneracji lub małej jednostki kogeneracji.
@@ -1550,19 +1584,19 @@ source: pdf
 
 1. W przypadku gdy wniosek o wydanie gwarancji pochodzenia nie zawiera danych, o których mowa w art. 82 ust. 3, Prezes URE niezwłocznie wzywa wnioskodawcę do uzupełnienia wniosku w terminie 7 dni od dnia doręczenia wezwania. Nieuzupełnienie wniosku w wyznaczonym terminie skutkuje pozostawieniem wniosku bez rozpoznania.
 
-2. Prezes URE wydaje gwarancję pochodzenia w terminie 60 dni od dnia otrzymania sprawozdania, o którym mowa w art. 77 ust. 1, wraz z wnioskiem o wydanie odpowiedniej liczby gwarancji pochodzenia w stosunku do rzeczywistej ilości energii elektrycznej wytworzonej w wysokosprawnej kogeneracji przez daną jednostkę kogeneracji w poprzednim roku kalendarzowym i wykazanej w tym sprawozdaniu.
+2. Prezes URE wydaje gwarancję pochodzenia w terminie 60 dni od dnia otrzymania sprawozdania, o którym mowa w art. 77 ust. 1, wraz z wnioskiem o wydanie odpowiedniej liczby gwarancji pochodzenia w stosunku do rzeczywistej ilości energii elektrycznej wytworzonej w wysokosprawnej kogeneracji przez daną jednostkę kogeneracji w poprzednim roku kalendarzowym i wykazanej w tym sprawozdaniu.
 
 3. Gwarancja pochodzenia jest ważna przez okres 12 miesięcy od dnia jej wydania.
 
 4. Po upływie okresu, o którym mowa w ust. 3, gwarancja pochodzenia wygasa i podlega wykreśleniu z rejestru gwarancji pochodzenia.
 
-5. Gwarancję pochodzenia oznacza się indywidualnym numerem, a w jej treści zamieszcza się dane, o których mowa w art. 82 ust. 3, datę jej wydania, termin ważności oraz oznaczenie państwa, w którym została wydana.
+5. Gwarancję pochodzenia oznacza się indywidualnym numerem, a w jej treści zamieszcza się dane, o których mowa w art. 82 ust. 3, datę jej wydania, termin ważności oraz oznaczenie państwa, w którym została wydana.
 
-6. Gwarancja pochodzenia traci ważność z dniem wydania przez podmiot, o którym mowa w art. 85 ust. 1, dokumentu, o którym mowa w art. 85 ust. 4.
+6. (uchylony)
 
 7. Gwarancję pochodzenia wydaje się za wprowadzoną do sieci energię elektryczną z wysokosprawnej kogeneracji z dokładnością do 1 MWh.
 
-8. Gwarancję pochodzenia wydaje się w postaci elektronicznej i przekazuje się bezpośrednio do rejestru gwarancji pochodzenia.
+8. Gwarancję pochodzenia wydaje się w postaci elektronicznej i przekazuje się bezpośrednio do rejestru gwarancji pochodzenia.
 
 9. Gwarancja pochodzenia podlega, po przekazaniu do rejestru gwarancji pochodzenia, rozdzieleniu w całości przez podmiot, o którym mowa w art. 85 ust. 1, na sporządzone w postaci elektronicznej gwarancje pochodzenia w ilości równej ilości MWh wprowadzonej do sieci dystrybucyjnej lub do sieci przesyłowej energii elektrycznej wytworzonej w wysokosprawnej kogeneracji i wskazanej w tej gwarancji pochodzenia.
 
@@ -1578,11 +1612,11 @@ source: pdf
 
 **Art. 84.**
 
-1. Prezes URE, na pisemny wniosek podmiotu, uznaje gwarancję pochodzenia wydaną w innym państwie członkowskim Unii Europejskiej, Konfederacji Szwajcarskiej lub państwie członkowskim Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stronie umowy o Europejskim Obszarze Gospodarczym.
+1. Prezes URE, na pisemny wniosek podmiotu, uznaje gwarancję pochodzenia wydaną w innym państwie członkowskim Unii Europejskiej, Konfederacji Szwajcarskiej lub państwie członkowskim Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stronie umowy o Europejskim Obszarze Gospodarczym.
 
 2. Prezes URE odmawia uznania gwarancji pochodzenia, o której mowa w ust. 1, w przypadku gdy wystąpią uzasadnione wątpliwości co do jej autentyczności lub wiarygodności.
 
-3. O przyczynie odmowy uznania gwarancji pochodzenia, o której mowa w ust. 2, Prezes URE niezwłocznie informuje Komisję Europejską, podając przyczynę odmowy.
+3. O przyczynie odmowy uznania gwarancji pochodzenia, o której mowa w ust. 2, Prezes URE niezwłocznie informuje Komisję Europejską, podając przyczynę odmowy.
 
 4. Gwarancja pochodzenia, o której mowa w ust. 1, jest ważna przez 12 miesięcy od dnia jej wydania.
 
@@ -1590,22 +1624,22 @@ source: pdf
 
 1. Rejestr gwarancji pochodzenia prowadzony jest przez podmiot:
 
-- **1)** prowadzący giełdę towarową w rozumieniu ustawy z dnia 26 października 2000 r. o giełdach towarowych, lub
+- **1)** prowadzący giełdę towarową w rozumieniu ustawy z dnia 26 października 2000 r. o giełdach towarowych, lub
 - **2)** prowadzący na terytorium Rzeczypospolitej Polskiej rynek regulowany w rozumieniu ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi.
 
-2. Podmiot, o którym mowa w ust. 1, prowadzi rejestr gwarancji pochodzenia w sposób zapewniający identyfikację:
+2. Podmiot, o którym mowa w ust. 1, prowadzi rejestr gwarancji pochodzenia w sposób zapewniający identyfikację:
 
-- **1)** przedsiębiorstwa energetycznego zajmującego się wytwarzaniem energii elektrycznej w wysokosprawnej kogeneracji, któremu wydano gwarancję pochodzenia;
+- **1)** przedsiębiorstwa energetycznego zajmującego się wytwarzaniem energii elektrycznej w wysokosprawnej kogeneracji, któremu wydano gwarancję pochodzenia;
 - **2)** podmiotów, których gwarancje pochodzenia wydane w innym państwie członkowskim Unii Europejskiej, Konfederacji Szwajcarskiej lub państwie członkowskim Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stronie umowy o Europejskim Obszarze Gospodarczym, zostały uznane przez Prezesa URE;
 - **3)** przysługujących gwarancji pochodzenia oraz odpowiadającej im ilości energii elektrycznej.
 
 3. Prezes URE przekazuje informacje o wydanych oraz uznanych gwarancjach pochodzenia podmiotowi, o którym mowa w ust. 1.
 
-4. Podmiot, o którym mowa w ust. 1, wydaje podmiotowi posiadającemu konto w rejestrze gwarancji pochodzenia dokument potwierdzający przysługujące temu podmiotowi gwarancje pochodzenia w celu poświadczenia odbiorcy końcowemu, że określona w tym dokumencie ilość energii wprowadzonej do sieci dystrybucyjnej lub do sieci przesyłowej została wytworzona w wysokosprawnej kogeneracji.
+4. (uchylony)
 
-5. Przedsiębiorstwo energetyczne zajmujące się wytwarzaniem energii elektrycznej w wysokosprawnej kogeneracji wpisane do rejestru gwarancji pochodzenia oraz podmiot posiadający konto w rejestrze gwarancji pochodzenia informują pisemnie Prezesa URE oraz podmiot, o którym mowa w ust. 1, o przekazaniu gwarancji pochodzenia odbiorcy końcowemu, w terminie 7 dni od dnia jej przekazania.
+5. (uchylony)
 
-6. Informację, o której mowa w ust. 5, wpisuje się do rejestru gwarancji pochodzenia.
+6. (uchylony)
 
 7. Przeniesienie gwarancji pochodzenia następuje z chwilą dokonania odpowiedniego wpisu w rejestrze gwarancji pochodzenia.
 
@@ -1634,8 +1668,8 @@ source: pdf
 
 - **1)** nie przekazuje w terminie oświadczenia, o którym mowa w art. 14 ust. 7 lub 9, lub przekazuje w oświadczeniu informację nieprawdziwą lub niepełną;
 - **2)** nie przekazuje w terminie informacji, o których mowa w art. 66 ust. 2, lub przekazuje informację nieprawdziwą lub niepełną;
-- **3)** nie przekazuje w terminie informacji, o której mowa w art. 76 ust. 1, lub przekazuje informację nieprawdziwą lub niepełną;
-- **4)** nie informuje pisemnie w terminie, o którym mowa w art. 85 ust. 5;
+- **3)** (uchylony)
+- **4)** (uchylony)
 - **5)** nie przedstawia na żądanie Prezesa URE informacji lub danych, o których mowa w art. 75 ust. 1, albo przedstawia informacje lub dane nieprawdziwe lub niepełne;
 - **6)** nie przedkłada Prezesowi URE w terminie sprawozdania, o którym mowa w art. 77 ust. 1, lub przedkłada w sprawozdaniu daną nieprawdziwą lub niepełną;
 - **7)** nie przedstawia Prezesowi URE dokumentów lub informacji zgodnie z żądaniem, o którym mowa w art. 79, albo przedstawia dokumenty lub informacje nieprawdziwe lub niepełne;
@@ -1650,16 +1684,13 @@ source: pdf
 
 **Art. 89.**
 
-1. Wysokość kary pieniężnej wymierzonej w przypadkach określonych w art. 87 ust. 1:
-
-- **1)** pkt 2 i 4 – wynosi 1000 zł;
-- **2)** pkt 3 – wynosi 2000 zł.
+1. Wysokość kary pieniężnej wymierzonej w przypadkach określonych w art. 87 ust. 1 pkt 2 wynosi od 1000 do 10 000 zł.
 
 2. Wysokość kary pieniężnej w przypadkach, o których mowa w art. 87 ust. 1 pkt 1 i 5–11, nie może przekroczyć 15 % przychodu ukaranego podmiotu, osiągniętego w poprzednim roku kalendarzowym.
 
 **Art. 90.**
 
-1. Wysokość kary pieniężnej, o której mowa w art. 87 ust. 2 i art. 89 ust. 2, Prezes URE ustala, uwzględniając wpływ naruszenia na funkcjonowanie systemu wsparcia, dotychczasowe zachowanie podmiotu i jego możliwości finansowe.
+1. Wysokość kary pieniężnej, o której mowa w art. 87 ust. 2 i art. 89, Prezes URE ustala, uwzględniając wpływ naruszenia na funkcjonowanie systemu wsparcia, dotychczasowe zachowanie podmiotu i jego możliwości finansowe.
 
 2. Prezes URE może odstąpić od wymierzenia kary, jeżeli waga naruszenia prawa jest znikoma, a podmiot zaprzestał naruszania prawa, zanim Prezes URE powziął wiadomość o naruszeniu.
 
@@ -1682,7 +1713,7 @@ source: pdf
 - **1)** dla ilości energii elektrycznej wytworzonej w wysokosprawnej kogeneracji, objętej wsparciem, o którym mowa w rozdziałach 3–5, z prawa do wynagrodzenia z tytułu świadczenia na rzecz operatora systemu przesyłowego usługi, o której mowa w art. 16 ust. 2 pkt 3 ustawy z dnia 8 grudnia 2017 r. o rynku mocy,
 - **2)** dla instalacji odnawialnego źródła energii:
     - **a)** z systemu wsparcia świadectw pochodzenia, o którym mowa w ustawie z dnia 20 lutego 2015 r. o odnawialnych źródłach energii, albo
-    - **b)** z systemu wsparcia świadectw pochodzenia biogazu rolniczego, o którym mowa w ustawie z dnia 20 lutego 2015 r. o odnawialnych źródłach energii, albo
+    - **b)** (uchylona)
     - **c)** z systemu wsparcia, o którym mowa w art. 70a–70f ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii, albo
     - **d)** z aukcyjnego systemu wsparcia, o którym mowa w ustawie z dnia 20 lutego 2015 r. o odnawialnych źródłach energii, podlega grzywnie albo karze pozbawienia wolności do lat 3.
 

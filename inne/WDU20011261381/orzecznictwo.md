@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 6 września 2001 r. Prawo farmaceutyczne.*
 
-Łącznie: **134** orzeczeń
-(pominięto 141 orzeczeń sądów rejonowych)
+Łącznie: **135** orzeczeń
+(pominięto 145 orzeczeń sądów rejonowych)
 
 ## art. 2 (10)
 
@@ -317,7 +317,7 @@ Orzeczenia powołujące: *Ustawa z dnia 6 września 2001 r. Prawo farmaceutyczne
 
 - 2024-01-25 | SO | [II AKa 46/23](https://www.saos.org.pl/judgments/523169) | Wyrok
 
-## (ogólnie) (44)
+## (ogólnie) (45)
 
 - 2024-04-12 | SO | [I AGa 254/23](https://www.saos.org.pl/judgments/494985) | Wyrok
 - 2024-01-31 | SO | [I ACa 1908/22](https://www.saos.org.pl/judgments/493839) | Wyrok
@@ -345,6 +345,7 @@ Orzeczenia powołujące: *Ustawa z dnia 6 września 2001 r. Prawo farmaceutyczne
 - 2012-10-15 | SO | [II AKa 220/12](https://www.saos.org.pl/judgments/137406) | Wyrok
 - 2012-09-04 | SO | [I ACa 676/12](https://www.saos.org.pl/judgments/10) | Wyrok
 - 2022-10-19 | SO | [II AKa 268/21](https://www.saos.org.pl/judgments/489699) | Uzasadnienie
+- 2025-06-18 | SO | [VI P 505/24](https://www.saos.org.pl/judgments/556262) | Wyrok
 - 2025-04-24 | SO | [VII U 205/20](https://www.saos.org.pl/judgments/528085) | Wyrok
 - 2024-05-22 | SO | [VII Pa 94/23](https://www.saos.org.pl/judgments/511869) | Wyrok
 - 2023-09-14 | SO | [VI P 201/22](https://www.saos.org.pl/judgments/511357) | Wyrok

@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 4 lutego 2011 r. Prawo prywatne międzynarodowe*
 
-Łącznie: **222** orzeczeń
-(pominięto 183 orzeczeń sądów rejonowych)
+Łącznie: **223** orzeczeń
+(pominięto 188 orzeczeń sądów rejonowych)
 
 ## art. 1 (13)
 
@@ -541,7 +541,7 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 2011 r. Prawo prywatne międzyn
 
 - 2023-04-26 | SO | [I ACa 425/22](https://www.saos.org.pl/judgments/516423) | Wyrok
 
-## (ogólnie) (46)
+## (ogólnie) (47)
 
 - 2025-12-08 | SO | [I ACa 230/23](https://www.saos.org.pl/judgments/544996) | Wyrok
 - 2024-06-03 | SO | [I AGa 53/24](https://www.saos.org.pl/judgments/525291) | Wyrok
@@ -571,6 +571,7 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 2011 r. Prawo prywatne międzyn
 - 2015-02-06 | SO | [I ACa 135/14](https://www.saos.org.pl/judgments/176474) | Postanowienie
 - 2012-12-13 | SO | [I ACz 2130/12](https://www.saos.org.pl/judgments/6983) | Postanowienie
 - 2012-12-12 | SO | [V ACz 914/12](https://www.saos.org.pl/judgments/3306) | Postanowienie
+- 2025-12-04 | SO | [I C 356/23](https://www.saos.org.pl/judgments/551370) | Wyrok
 - 2025-04-04 | SO | [I C 41/24](https://www.saos.org.pl/judgments/525295) | Wyrok
 - 2018-11-27 | SO | [VI GC 326/18](https://www.saos.org.pl/judgments/379983) | Wyrok
 - 2018-04-30 | SO | [II C 55/16](https://www.saos.org.pl/judgments/338599) | Wyrok

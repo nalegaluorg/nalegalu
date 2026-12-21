@@ -22,9 +22,9 @@ source: pdf
 | Typ aktu | Ustawa |
 | Status | obowiązujący |
 | W mocy | tak |
-| Data ogłoszenia | 2021-04-17 |
+| Data ogłoszenia | 2021-03-17 |
 | Data wydania | 2021-05-05 |
-| Ostatnia zmiana | 2024-03-14 |
+| Ostatnia zmiana | 2026-10-30 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20210000847) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2021/847/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 3 lipca 2002 r. – Prawo lotnicze (Dz. U. z 2020 r. poz. 1970 oraz z 2021 r. poz. 784) wprowadza się następujące zmiany:
@@ -38,20 +38,20 @@ source: pdf
 - **4)** w art. 157 ust. 2a otrzymuje brzmienie: „2a. W ramach nadzoru, o którym mowa w ust. 1, Prezes Urzędu sprawdza, czy podmioty, o których mowa w art. 163c i art. 163d, zgłaszające działalność, posiadające zezwolenie na wykonywanie zarobkowych operacji specjalistycznych wysokiego ryzyka lub posiadające zezwolenie na wykonywanie zarobkowych operacji polegających na wykonywaniu lotów przeciwpożarowych i gaśniczych, spełniają ustalone przepisami prawa wymagania do ich prowadzenia.”;
 - **5)** w art. 158 ust. 2 otrzymuje brzmienie: „2. Użytkownik statku powietrznego, jeżeli prowadzi działalność podlegającą certyfikacji, posiada wykaz zatwierdzeń szczególnych, zgłosił wykonywanie zarobkowych operacji specjalistycznych, zgłosił wykonywanie operacji niezarobkowych skomplikowanym statkiem powietrznym z napędem silnikowym, posiada zezwolenie na wykonywanie zarobkowych operacji specjalistycznych wysokiego ryzyka lub posiada zezwolenie na wykonywanie zarobkowych operacji polegających na wykonywaniu lotów przeciwpożarowych i gaśniczych, jest obowiązany utworzyć wewnętrzny system bezpiecznej eksploatacji statku powietrznego i zapewnić jego funkcjonowanie.”;
 - **6)** w art. 163c:
-    - **a)** ust. 1 i 2 otrzymują brzmienie:
+    - **a)** ust. 1 i 2 otrzymują brzmienie: „1. Na wniosek podmiotu:
 
-      > „1. Na wniosek podmiotu:  
-      > 1) o którym mowa w ORO.SPO.110 załącznika III do rozporządzenia nr 965/2012/UE, Prezes Urzędu wydaje zezwolenie na wykonywanie zarobkowych operacji specjalistycznych wysokiego ryzyka określonych w przepisach wydanych na podstawie ust. 7, po przeprowadzeniu oceny spełnienia wymagań określonych w ORO.SPO.100 i ORO.SPO.110 załącznika III do rozporządzenia nr 965/2012/UE;  
-      > 2) zamierzającego wykonywać zarobkowe operacje specjalistyczne wysokiego ryzyka statkiem powietrznym kategorii specjalnej, o którym mowa w art. 53a ust. 1, lub statkiem powietrznym, o którym mowa w art. 53a ust. 2 pkt 2, Prezes Urzędu wydaje zezwolenie na wykonywanie zarobkowych operacji specjalistycznych wysokiego ryzyka określonych w przepisach wydanych na podstawie ust. 7, po przeprowadzeniu oceny spełnienia wymagań określonych w przepisach wydanych na podstawie art. 159 ust. 1;  
-      > 3) zamierzającego wykonywać zarobkowe operacje polegające na wykonywaniu lotów przeciwpożarowych i gaśniczych statkiem powietrznym posiadającym świadectwo zdatności do lotu zgodnie z rozporządzeniem nr 748/2012/UE lub statkiem powietrznym kategorii specjalnej, o którym mowa w art. 53a ust. 1, lub statkiem powietrznym, o którym mowa w art. 53a ust. 2 pkt 2, Prezes Urzędu wydaje zezwolenie na wykonywanie zarobkowych operacji polegających na wykonywaniu lotów przeciwpożarowych i gaśniczych, po przeprowadzeniu oceny spełnienia wymagań określonych w przepisach wydanych na podstawie art. 159 ust. 1.  
-      > 2. W przypadku wystąpienia zmian mających wpływ na warunki wydanego zezwolenia, o którym mowa w ust. 1, podmiot, który uzyskał zezwolenie, przedstawia Prezesowi Urzędu wniosek o zmianę zezwolenia wraz z dokumentacją potwierdzającą zaistniałe zmiany, celem uzyskania zmiany zezwolenia.”,  
-    - **b)** ust. 4 i 5 otrzymują brzmienie:
+- **1)** o którym mowa w ORO.SPO.110 załącznika III do rozporządzenia nr 965/2012/UE, Prezes Urzędu wydaje zezwolenie na wykonywanie zarobkowych operacji specjalistycznych wysokiego ryzyka określonych w przepisach wydanych na podstawie ust. 7, po przeprowadzeniu oceny spełnienia wymagań określonych w ORO.SPO.100 i ORO.SPO.110 załącznika III do rozporządzenia nr 965/2012/UE;
+- **2)** zamierzającego wykonywać zarobkowe operacje specjalistyczne wysokiego ryzyka statkiem powietrznym kategorii specjalnej, o którym mowa w art. 53a ust. 1, lub statkiem powietrznym, o którym mowa w art. 53a ust. 2 pkt 2, Prezes Urzędu wydaje zezwolenie na wykonywanie zarobkowych operacji specjalistycznych wysokiego ryzyka określonych w przepisach wydanych na podstawie ust. 7, po przeprowadzeniu oceny spełnienia wymagań określonych w przepisach wydanych na podstawie art. 159 ust. 1;
+- **3)** zamierzającego wykonywać zarobkowe operacje polegające na wykonywaniu lotów przeciwpożarowych i gaśniczych statkiem powietrznym posiadającym świadectwo zdatności do lotu zgodnie z rozporządzeniem nr 748/2012/UE lub statkiem powietrznym kategorii specjalnej, o którym mowa w art. 53a ust. 1, lub statkiem powietrznym, o którym mowa w art. 53a ust. 2 pkt 2, Prezes Urzędu wydaje zezwolenie na wykonywanie zarobkowych operacji polegających na wykonywaniu lotów przeciwpożarowych i gaśniczych, po przeprowadzeniu oceny spełnienia wymagań określonych w przepisach wydanych na podstawie art. 159 ust. 1.
 
-      > „4. Prezes Urzędu cofa zezwolenie na wykonywanie zarobkowych operacji:  
-      > 1) specjalistycznych wysokiego ryzyka w przypadku niespełniania przez podmiot, o którym mowa w ORO.SPO.110 załącznika III do rozporządzenia nr 965/2012/UE, wymagań określonych w ORO.SPO.100 i ORO.SPO.110 załącznika III do rozporządzenia nr 965/2012/UE oraz w załączniku VIII do rozporządzenia nr 965/2012/UE;  
-      > 2) specjalistycznych wysokiego ryzyka w przypadku niespełniania przez podmiot, o którym mowa w ust. 1 pkt 2, wymagań określonych w przepisach wydanych na podstawie art. 159 ust. 1;  
-      > 3) polegających na wykonywaniu lotów przeciwpożarowych i gaśniczych w przypadku niespełniania przez podmiot, o którym mowa w ust. 1 pkt 3, wymagań określonych w przepisach wydanych na podstawie art. 159 ust. 1.  
-      > 5. Prezes Urzędu, w drodze decyzji administracyjnej, wydaje, zmienia i cofa zezwolenie, o którym mowa w ust. 1, oraz ogranicza uprawnienia wynikające z tego zezwolenia.”;  
+2. W przypadku wystąpienia zmian mających wpływ na warunki wydanego zezwolenia, o którym mowa w ust. 1, podmiot, który uzyskał zezwolenie, przedstawia Prezesowi Urzędu wniosek o zmianę zezwolenia wraz z dokumentacją potwierdzającą zaistniałe zmiany, celem uzyskania zmiany zezwolenia.”,
+
+- **b)** ust. 4 i 5 otrzymują brzmienie: „4. Prezes Urzędu cofa zezwolenie na wykonywanie zarobkowych operacji:
+- **1)** specjalistycznych wysokiego ryzyka w przypadku niespełniania przez podmiot, o którym mowa w ORO.SPO.110 załącznika III do rozporządzenia nr 965/2012/UE, wymagań określonych w ORO.SPO.100 i ORO.SPO.110 załącznika III do rozporządzenia nr 965/2012/UE oraz w załączniku VIII do rozporządzenia nr 965/2012/UE;
+- **2)** specjalistycznych wysokiego ryzyka w przypadku niespełniania przez podmiot, o którym mowa w ust. 1 pkt 2, wymagań określonych w przepisach wydanych na podstawie art. 159 ust. 1;
+- **3)** polegających na wykonywaniu lotów przeciwpożarowych i gaśniczych w przypadku niespełniania przez podmiot, o którym mowa w ust. 1 pkt 3, wymagań określonych w przepisach wydanych na podstawie art. 159 ust. 1.
+
+5. Prezes Urzędu, w drodze decyzji administracyjnej, wydaje, zmienia i cofa zezwolenie, o którym mowa w ust. 1, oraz ogranicza uprawnienia wynikające z tego zezwolenia.”;
 
 - **7)** w art. 209s pkt 2 otrzymuje brzmienie: „2) wykazu zatwierdzeń szczególnych, zgłoszenia wykonywania zarobkowych operacji specjalistycznych, zgłoszenia wykonywania operacji niezarobkowych skomplikowanym statkiem powietrznym z napędem silnikowym, zezwolenia na wykonywanie zarobkowych operacji specjalistycznych wysokiego ryzyka lub zezwolenia na wykonywanie zarobkowych operacji polegających na wykonywaniu lotów przeciwpożarowych i gaśniczych”;
 - **8)** art. 209t otrzymuje brzmienie: „Art. 209t. Kto wykonuje działalność w lotnictwie cywilnym z przekroczeniem uprawnień wynikających z posiadanego certyfikatu, o którym mowa w art. 160 ust. 1, wykazu zatwierdzeń szczególnych, zgłoszenia wykonywania zarobkowych operacji specjalistycznych, zgłoszenia wykonywania operacji niezarobkowych skomplikowanym statkiem powietrznym z napędem silnikowym, zezwolenia na wykonywanie zarobkowych operacji specjalistycznych wysokiego ryzyka lub zezwolenia na wykonywanie zarobkowych operacji polegających na wykonywaniu lotów przeciwpożarowych i gaśniczych, podlega karze do 10 000 zł.”;

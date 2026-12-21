@@ -24,8 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-04-30 |
 | Data wydania | 2026-06-15 |
-| Wejście w życie | 2026-12-16 |
-| Ostatnia zmiana | 2026-06-23 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000780) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/780/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 6 stycznia 2005 r. o mniejszościach narodowych i etnicznych oraz o języku regionalnym (Dz. U. z 2026 r. poz. 75) wprowadza się następujące zmiany:

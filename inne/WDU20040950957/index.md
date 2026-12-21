@@ -1,0 +1,98 @@
+---
+title: "Rozporządzenie Prezesa Rady Ministrów z dnia 27 kwietnia 2004 r. zmieniające rozporządzenie w sprawie określenia wzorów formularzy sprawozdawczych, objaśnień co do sposobu ich wypełniania oraz wzorów kwestionariuszy i ankiet statystycznych stosowanych w badaniach statystycznych ustalonych w programie badań statystycznych statystyki publicznej na rok 2004"
+address: WDU20040950957
+eli: DU/2004/957
+publisher: DU
+year: 2004
+pos: 957
+act_type: Rozporządzenie
+status: obowiązujący
+domain: null
+source: pdf
+---
+
+# Dziennik Ustaw Nr 95 — 6494 — Poz. 956 i 957
+
+| Pole | Wartość |
+|---|---|
+| Adres publikacyjny | Dz.U. 2004 nr 95 poz. 957 |
+| ISAP | WDU20040950957 |
+| Typ aktu | Rozporządzenie |
+| Status | obowiązujący |
+| W mocy | tak |
+| Data ogłoszenia | 2004-04-27 |
+| Data wydania | 2004-04-30 |
+| Ostatnia zmiana | 2014-12-31 |
+| Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20040950957) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2004/957/text.pdf) |
+
+2. Pomoc na tworzenie nowych miejsc pracy może § 9. Pomoc na rekrutację pracowników znajdująbyć udzielana łącznie zinną pomocą lub wsparciem ze cych się w szczególnie niekorzystnej sytuacji lub nieśrodków Wspólnoty Europejskiej w odniesieniu do: pełnosprawnych może być udzielana łącznie z inną
+1) kosztów inwestycji, w związku z którą tworzone są pomocą lub wsparciem ze środków Wspólnoty Euronowe miejsca pracy, jeżeli realizacja tej inwestycji pejskiej w odniesieniu do kosztów kwalifikujących się nie została zakończona w momencie utworzenia do objęcia tą pomocą, jeżeli łączna wartość pomocy tych miejsc pracy lub zatrudnienie zostanie utwo- nie przekroczy 100 % kosztów wynagrodzenia, ponierzone wciągu 3 lat od dnia zakończenia inwestycji sionych w okresie zatrudnienia pracownika.
+lub
+§ 10. Rozporządzenie wchodzi w życie z dniem
+2) kosztów zatrudnienia związanego z tą inwestycją ogłoszenia.
+lub w odniesieniu do innego zatrudnienia związanego z tą inwestycją — o ile łączna wielkość pomocy nie przekroczy maksymalnych intensywności pomocy regionalnej na nowe inwestycje. Prezes Rady Ministrów: L. Miller 957 ROZPORZÑDZENIE PREZESA RADY MINISTRÓW z dnia 27 kwietnia 2004 r.
+zmieniające rozporządzenie w sprawie określenia wzorów formularzy sprawozdawczych, objaśnień co do sposobu ich wypełniania oraz wzorów kwestionariuszy i ankiet statystycznych stosowanych w badaniach statystycznych ustalonych w programie badań statystycznych statystyki publicznej na rok 2004 Na podstawie art. 31 ustawy z dnia 29 czerwca — po pkt 14 dodaje się pkt 14a—14c w brzmie1995 r. o statystyce publicznej (Dz. U. Nr 88, poz. 439, niu: z póên. zm. ) zarządza się, co następuje: Ń14a) DS-47 — ubezpieczenia osobowe ima§ 1. W rozporządzeniu Prezesa Rady Ministrów jątkowe w gospodarstwach domozdnia 7 stycznia 2004 r. wsprawie określenia wzorów wych;
+formularzy sprawozdawczych, objaśnień co do sposo- 14b) DS-59G — Kwestionariusz dla gospobu ich wypełniania oraz wzorów kwestionariuszy ian- darstwa domowego. Wykorzystanie kiet statystycznych stosowanych w badaniach staty- technologii informacyjno-telekomunikastycznych ustalonych w programie badań statystycz- cyjnych w gospodarstwach domowych;
+nych statystyki publicznej na rok 2004 (Dz. U. Nr 6, poz. 44) wprowadza się następujące zmiany: 14c) DS-59I — Kwestionariusz indywidualny.
+Wykorzystanie technologii informacyj1) w § 1: no-telekomunikacyjnych w gospodarstwach domowych;”,
+a) w ust. 1 po pkt 51 dodaje się pkt 51a w brzmieniu: — uchyla się pkt 23, 26 i 27, Ń51a) ISS-1 — sprawozdanie o wykorzystaniu — po pkt 30 dodaje się pkt 30a i 30b w brzmietechnologii informacyjno-telekomunika- niu: cyjnych w przedsiębiorstwach;”, Ń30a) ZD-A — ankieta modułowa BAEL;
+b) w ust. 2: 30b) ZD-C — ankieta modułowa BAEL;”;
+— po pkt 7 dodaje się pkt 7a w brzmieniu:
+2) w § 2: Ń7a) AP-2004 — Ankieta Polonijna;”,
+a) w ust. 7: ——————— — po pkt 18 dodaje się pkt 18a i 18b w brzmieniu: Ń18a) RRW-19 — sprawozdanie o wynikach ekonomicznych statku rybackiego;
+Dziennik Ustaw Nr 95 — 6495 — Poz. 957 8b) RRW-20 — sprawozdanie o wynikach dzonym przez Policję lub inne uprawnioekonomicznych zakładu przetwórstwa ne organy;
+rybnego;”, 13) MS-P1N — sprawozdanie z działalności — dodaje się pkt 22 w brzmieniu: powszechnych jednostek organizacyjŃ22) RRW-28 —sprawozdanie kwartalne nych prokuratury dotyczące ewidencji o produkcji, zapasach i rozdysponowa- spraw i czynności procesowych prokuniu alkoholu etylowego.”, ratora nadrzędnego w sprawach karnych, cywilnych i administracyjnych;
+b) ust. 9 otrzymuje brzmienie: 14) MS-P2 — sprawozdanie z czynności doŃ9. Określa się wzory formularzy sprawozdaw- chodzeniowych prowadzonych przez inczych do badań statystycznych, ustalonych nych niż prokurator oskarżycieli;
+wprogramie badań statystycznych statysty- 15) MS-P3 — karta statystyczna zaktu oskarki publicznej na rok 2004, prowadzonych żenia;
+przez Ministra Sprawiedliwości:
+1) MS-KD1 — sprawozdanie z wykonywa- 16) MS-RODK-25 — sprawozdanie z działalnia zatrudnienia i funduszu wynagro- ności rodzinnego ośrodka diagnostyczdzeń w sądach rejonowych/okręgo- no-konsultacyjnego;
+wych ; 17) MS-S1 — sprawozdanie wsprawach cy2) MS-KD2 — sprawozdanie z wykonywa- wilnych według rodzajów spraw i włania zatrudnienia i funduszu wynagro- ściwości rzeczowej;
+dzeń w sądach apelacyjnych; 18) MS-S5 — sprawozdanie w sprawach
+3) MS-KD3 — sprawozdanie z wykonywa- karnych i wykroczeniowych;
+nia zatrudnienia i funduszu wynagro- 19) MS-S6o — sprawozdanie w sprawie dzeń w rodzinnych ośrodkach diagno- osób osądzonych w pierwszej instancji styczno-konsultacyjnych; (według właściwości rzeczowej);
+4) MS-KD4 — sprawozdanie z wykonywa- 20) MS-S6r — sprawozdanie w sprawie nia zatrudnienia i funduszu wynagro- osób osądzonych w pierwszej instancji dzeń w instytutach resortowych; (według właściwości rzeczowej);
+5) MS-KD5 — sprawozdanie z wykonywa- 21) MS-S6 wojsk. — sprawozdanie w sprania zatrudnienia i funduszu wynagro- wie osób prawomocnie osądzonych dzeń w prokuraturach rejonowych/okrę- (według właściwości rzeczowej);
+gowych ;
+22) MS-S7 — sprawozdanie z orzecznictwa
+6) MS-KD6 — sprawozdanie z wykonywa- w sprawach o wykroczenia;
+nia zatrudnienia i funduszu wynagrodzeń; 23) MS-S8 — sprawozdanie w sprawach karnych i wykroczeniowych w postępo7) MS-KD7 — sprawozdanie z wykonywa- waniu odwoławczym;
+nia zatrudnienia i funduszu wynagrodzeń; 24) MS-S9 — sprawozdanie w sprawach oułaskawienie (według właściwości rze8) MS-KD8 — sprawozdanie z wykonywa- czowej);
+nia zatrudnienia i funduszu wynagrodzeń (dotyczy centrali ministerstwa); 25) MS-S10o — sprawozdanie z sądowego wykonywania orzeczeń według właści9) MS-Kom23 — sprawozdanie zczynności wości rzeczowej;
+komornika;
+26) MS-S10r — sprawozdanie z sądowego
+10) MS-Not24 — sprawozdanie notariusza wykonywania orzeczeń według właściz czynności notarialnych; wości rzeczowej;
+11) MS-P1CA — sprawozdanie zdziałalności 27) MS-S12 — sprawozdanie z zakresu prapowszechnych jednostek organizacyj- wa pracy iubezpieczeń społecznych wenych prokuratury dotyczące ewidencji dług rodzajów spraw i właściwości rzespraw oraz czynności procesowych pro- czowej;
+kuratora w sprawach cywilnych i administracyjnych; 28) MS-S15 — sprawozdanie w sprawach odwoławczych z zakresu ubezpieczeń
+12) MS-P1K — sprawozdanie z działalności społecznych;
+powszechnych jednostek organizacyjnych prokuratury dotyczące ewidencji 29) MS-S16 — sprawozdanie w sprawach spraw, czynności procesowych prokura- rodzinnych z zakresu spraw cywilnych tora wsprawach karnych, wtym zzakre- z wyłączeniem spraw nieletnich;
+su nadzoru sprawowanego nad postę- 30) MS-S18 — sprawozdanie w sprawach powaniem przygotowawczym prowa- rodzinnych nieletnich;
+Dziennik Ustaw Nr 95 — 6496 — Poz. 957
+31) MS-S19 — sprawozdanie w sprawach 49) MS ZK-8 — sprawozdanie o zatrudniegospodarczych; niu funkcjonariuszy i pracowników
+32) MS-S20KRS — sprawozdanie w spra- w jednostkach budżetowych więziennicwach rejestrowych (według właściwości twa;
+rzeczowej); 50) MS-ZN26p — sprawozdanie z ewidencji
+33) MS-S20KW — sprawozdanie w spra- wychowanków w zakładzie poprawwach dotyczących ksiąg wieczystych; czym;
+34) MS-S20UN — sprawozdanie w spra- 51) MS-ZN26s — sprawozdanie z ewidencji wach upadłościowych i naprawczych wychowanków w schronisku dla nielet(według właściwości rzeczowej); nich;
+35) MS-S22 — sprawozdanie w sprawach 52) MS-ZN27p — sprawozdanie z zakresu gospodarczych w postępowaniu odwo- nauki wychowanków w zakładzie poławczym; prawczym;
+36) MS-S28 — karta statystyczna w sprawie 53) MS-ZN27s — sprawozdanie z zakresu karnej z oskarżenia publicznego z orze- nauki wychowanków.”;
+czenia prawomocnego;
+37) MS-S51g — sprawozdanie w sprawach 3) w załączniku nr 1 do rozporządzenia: rozpatrywanych wwydziałach grodzkich a) wzór formularza F-01/k— sprawozdanie owyni(sądach grodzkich); ku finansowym działalności spółdzielczych kas
+38) MS-Stp1 — zgłoszenie o wszczęciu po- oszczędnościowo-kredytowych otrzymuje stępowania; brzmienie określone wzałączniku nr 1 do niniejszego rozporządzenia,
+39) MS-Stp2 — zgłoszenie o zakończeniu postępowania; b) po wzorze formularza I-01 — sprawozdanie
+40) MS-Stp3 — zgłoszenie o przestępstwie o nakładach na środki trwałe (z załącznikiem) stwierdzonym w zakończonym postępo- dodaje się wzór formularza ISS-1 — sprawozdawaniu przygotowawczym, podejrzanych nie o wykorzystaniu technologii informacyjnoi pokrzywdzonych; -telekomunikacyjnych w przedsiębiorstwach w brzmieniu określonym w załączniku nr 2 do
+41) MS-Stp5 — zgłoszenie opodjęciu, wzno- niniejszego rozporządzenia, wieniu, przekazaniu, połączeniu do wspólnego prowadzenia, zwrocie akt do c) wzór formularza P-02 — meldunek o produkcji uzupełnienia; wyrobów i zapasach otrzymuje brzmienie określone wzałączniku nr 3 do niniejszego rozporzą42) MS ZK-1 — miesięczne sprawozdanie dzenia;
+o tymczasowo aresztowanych, skazanych i ukaranych. Ewidencja osadzo- 4) w załączniku nr 2 do rozporządzenia: nych;
+a) po wzorze formularza AK-U/m — ankieta ko43) MS ZK-2 — miesięczne sprawozdanie niunktury gospodarczej — usługi dodaje się o zatrudnieniu tymczasowo aresztowa- wzór formularza AP-2004 — Ankieta Polonijna nych, skazanych i ukaranych; w brzmieniu określonym w załączniku nr 4 do
+44) MS ZK-3 — kwartalne sprawozdanie niniejszego rozporządzenia, o tymczasowo aresztowanych, skaza- b) po wzorze formularza CBSG/03 — badanie ponych i ukaranych poddanych terapii średnictwa w sprzedaży produkcji rolniczej dow związku z uzależnieniami, poddanych daje się: badaniom psychiatrycznym i psychologicznym według przyczyn samoagresji, — wzór formularza DS-47 — ubezpieczenia osownioski o warunkowe zwolnienie; bowe imajątkowe wgospodarstwach domo45) MS ZK-4 — sprawozdanie zzatrudnienia wych, i wynagrodzeń; — wzór formularza DS-59G — Kwestionariusz
+46) MS ZK-5 — roczne sprawozdanie otym- dla gospodarstwa domowego. Wykorzystaczasowo aresztowanych iskazanych we- nie technologii informacyjno-telekomunikadług odbywania kary zasadniczej, za- cyjnych w gospodarstwach domowych, stępczej, rodzajów przestępstw, powrot- — wzór formularza DS-59I— Kwestionariusz inności do przestępstw i wieku; dywidualny. Wykorzystanie technologii in47) MS ZK-6 — sprawozdanie o szkoleniu formacyjno-telekomunikacyjnych w gosposkazanych; darstwach domowych
+48) MS ZK-7 — sprawozdanie z działania wbrzmieniu określonym wzałączniku nr 5 do niwięziennej służby zdrowia; niejszego rozporządzenia, Dziennik Ustaw Nr 95 — 6497 — Poz. 957
+c) skreśla się wzory formularzy: nagrodzeń w prokuraturach rejono— R-r-oz — badanie plonów zbóż ozimych, wych/okręgowych , — R-r-w — powierzchnia uprawy i zbiory wa- — wzór formularza MS-KD6 — sprawozdanie rzyw gruntowych, z wykonywania zatrudnienia i funduszu wynagrodzeń, — R-r-z — badanie plonów ziemniaków, — wzór formularza MS-KD7 — sprawozdanie
+d) po wzorze formularza ankieta ZD — badanie ak- z wykonywania zatrudnienia i funduszu wytywności ekonomicznej ludności w 2004 r. do- nagrodzeń, daje się: — wzór formularza MS-KD8 — sprawozdanie — wzór formularza ZD-A — ankieta modułowa z wykonywania zatrudnienia i funduszu wyBAEL, nagrodzeń (dotyczy centrali ministerstwa), — wzór formularza ZD-C — ankieta modułowa — wzór formularza MS-Kom23 — sprawozdaBAEL nie z czynności komornika, w brzmieniu określonym w załączniku nr 6 do — wzór formularza MS-Not24 — sprawozdanie niniejszego rozporządzenia; notariusza z czynności notarialnych,
+5) w załączniku nr 3 do rozporządzenia: — wzór formularza MS-P1CA — sprawozdanie zdziałalności powszechnych jednostek orgaa) wzór formularza RRW-7 — sprawozdanie o za- nizacyjnych prokuratury dotyczące ewidencji kaênych chorobach zwierzęcych otrzymuje spraw oraz czynności procesowych prokurabrzmienie określone wzałączniku nr 7 do niniej- tora w sprawach cywilnych i administracyjszego rozporządzenia, nych,
+b) po wzorze formularza RRW-18 — sprawozdanie — wzór formularza MS-P1K — sprawozdanie z inseminacji loch dodaje się: zdziałalności powszechnych jednostek orga— wzór formularza RRW-19 — sprawozdanie nizacyjnych prokuratury dotyczące ewidencji o wynikach ekonomicznych statku rybackie- spraw, czynności procesowych prokuratora go, wsprawach karnych, wtym zzakresu nadzoru sprawowanego nad postępowaniem przy— wzór formularza RRW-20 — sprawozdanie gotowawczym prowadzonym przez Policję o wynikach ekonomicznych zakładu prze- lub inne uprawnione organy, twórstwa rybnego — wzór formularza MS-P1N — sprawozdanie w brzmieniu określonym w załączniku nr 8 do zdziałalności powszechnych jednostek organiniejszego rozporządzenia, nizacyjnych prokuratury dotyczące ewidencji
+c) po wzorze formularza RRW-26 — sprawozdanie spraw i czynności procesowych prokuratora miesięczne zzakupu mleka iśmietanki oraz pro- nadrzędnego w sprawach karnych, cywildukcji przetworów mlecznych dodaje się wzór nych i administracyjnych formularza RRW-28 — sprawozdanie kwartalne wbrzmieniu określonym wzałączniku nr 10 do o produkcji, zapasach i rozdysponowaniu alko- niniejszego rozporządzenia, holu etylowego w brzmieniu określonym w załączniku nr 9 do niniejszego rozporządzenia, e) po wzorze formularza MS-P2 — sprawozdanie z czynności dochodzeniowych prowadzonych
+d) po wzorze formularza MSP-01 — informacja do- przez innych niż prokurator oskarżycieli dodaje tycząca przekształceń własnościowych mienia się wzór formularza MS-P3 — karta statystyczna komunalnego dodaje się: zaktu oskarżenia wbrzmieniu określonym wza— wzór formularza MS-KD1 — sprawozdanie łączniku nr 11 do niniejszego rozporządzenia, z wykonywania zatrudnienia i funduszu wynagrodzeń w sądach rejonowych/okręgo- f) po wzorze formularza MS-RODK-25 — sprawozwych , danie z działalności rodzinnego ośrodka diagnostyczno-konsultacyjnego dodaje się: — wzór formularza MS-KD2 — sprawozdanie z wykonywania zatrudnienia i funduszu wy- — wzór formularza MS-S1 — sprawozdanie nagrodzeń w sądach apelacyjnych, w sprawach cywilnych według rodzajów spraw i właściwości rzeczowej, — wzór formularza MS-KD3 — sprawozdanie z wykonywania zatrudnienia i funduszu wy- — wzór formularza MS-S5 — sprawozdanie nagrodzeń w rodzinnych ośrodkach diagno- w sprawach karnych i wykroczeniowych, styczno-konsultacyjnych, — wzór formularza MS-S6o — sprawozdanie — wzór formularza MS-KD4 — sprawozdanie w sprawie osób osądzonych w pierwszej inz wykonywania zatrudnienia i funduszu wy- stancji (według właściwości rzeczowej), nagrodzeń w instytutach resortowych, — wzór formularza MS-S6r — sprawozdanie — wzór formularza MS-KD5 — sprawozdanie w sprawie osób osądzonych w pierwszej inz wykonywania zatrudnienia i funduszu wy- stancji (według właściwości rzeczowej), Dziennik Ustaw Nr 95 — 6498 — Poz. 957 — wzór formularza MS-S6 wojsk. — sprawoz- — wzór formularza MS-Stp2 — zgłoszenie ozadanie wsprawie osób prawomocnie osądzo- kończeniu postępowania, nych (według właściwości rzeczowej), — wzór formularza MS-Stp3 — zgłoszenie — wzór formularza MS-S7 — sprawozdanie o przestępstwie stwierdzonym w zakończoz orzecznictwa w sprawach o wykroczenia nym postępowaniu przygotowawczym, podejrzanych i pokrzywdzonych, w brzmieniu określonym w załączniku nr 12 do niniejszego rozporządzenia, — wzór formularza MS-Stp5 — zgłoszenie o podjęciu, wznowieniu, przekazaniu, połąg) po wzorze formularza MS-S8 — sprawozdanie czeniu do wspólnego prowadzenia, zwrocie w sprawach karnych i wykroczeniowych w po- akt do uzupełnienia, stępowaniu odwoławczym dodaje się: — wzór formularza MS ZK-1 — miesięczne — wzór formularza MS-S9 — sprawozdanie sprawozdanie otymczasowo aresztowanych, w sprawach o ułaskawienie (według właści- skazanych i ukaranych. Ewidencja osadzowości rzeczowej), nych, — wzór formularza MS-S10o — sprawozdanie — wzór formularza MS ZK-2 — miesięczne z sądowego wykonywania orzeczeń według sprawozdanie o zatrudnieniu tymczasowo właściwości rzeczowej, aresztowanych, skazanych i ukaranych, — wzór formularza MS-S10r — sprawozdanie z sądowego wykonywania orzeczeń według — wzór formularza MS ZK-3 — kwartalne sprawłaściwości rzeczowej, wozdanie o tymczasowo aresztowanych, skazanych i ukaranych poddanych terapii — wzór formularza MS-S12 — sprawozdanie w związku z uzależnieniami, poddanych bazzakresu prawa pracy iubezpieczeń społecz- daniom psychiatrycznym i psychologicznym nych według rodzajów spraw i właściwości według przyczyn samoagresji, wnioski owarzeczowej runkowe zwolnienie, wbrzmieniu określonym wzałączniku nr 13 do — wzór formularza MS ZK-4 — sprawozdanie niniejszego rozporządzenia, z zatrudnienia i wynagrodzeń
+h) po wzorze formularza MS-S15 — sprawozdanie w brzmieniu określonym w załączniku nr 15 do w sprawach odwoławczych z zakresu ubezpie- niniejszego rozporządzenia, czeń społecznych dodaje się: — wzór formularza MS-S16 — sprawozdanie j) po wzorze formularza MS ZK-5 — roczne spraw sprawach rodzinnych z zakresu spraw cy- wozdanie otymczasowo aresztowanych iskazawilnych z wyłączeniem spraw nieletnich, nych według odbywania kary zasadniczej, zastępczej, rodzajów przestępstw, powrotności do — wzór formularza MS-S18 — sprawozdanie przestępstw iwieku dodaje się wzór formularza w sprawach rodzinnych nieletnich, MS ZK-6 — sprawozdanie o szkoleniu skaza— wzór formularza MS-S19 — sprawozdanie nych w brzmieniu określonym w załączniku w sprawach gospodarczych, nr 16 do niniejszego rozporządzenia, — wzór formularza MS-S20KRS — sprawozda- k) po wzorze formularza MS ZK-8 — sprawozdanie nie w sprawach rejestrowych (według wła- o zatrudnieniu funkcjonariuszy i pracowników ściwości rzeczowej), w jednostkach budżetowych więziennictwa do— wzór formularza MS-S20KW — sprawozda- daje się: nie w sprawach dotyczących ksiąg wieczy- — wzór formularza MS-ZN26p— sprawozdanie stych, z ewidencji wychowanków w zakładzie po— wzór formularza MS-S20UN — sprawozda- prawczym, nie w sprawach upadłościowych i napraw- — wzór formularza MS-ZN26s — sprawozdanie czych (według właściwości rzeczowej) z ewidencji wychowanków w schronisku dla w brzmieniu określonym w załączniku nr 14 do nieletnich, niniejszego rozporządzenia, — wzór formularza MS-ZN27p— sprawozdanie
+i) po wzorze formularza MS-S22 — sprawozdanie z zakresu nauki wychowanków w zakładzie w sprawach gospodarczych w postępowaniu poprawczym, odwoławczym dodaje się: — wzór formularza MS-ZN27s — sprawozdanie — wzór formularza MS-S28 — karta statystycz- z zakresu nauki wychowanków na w sprawie karnej z oskarżenia publicznego z orzeczenia prawomocnego, w brzmieniu określonym w załączniku nr 17 do niniejszego rozporządzenia.
+— wzór formularza MS-S51g — sprawozdanie w sprawach rozpatrywanych w wydziałach § 2. Rozporządzenie wchodzi w życie po upływie grodzkich (sądach grodzkich), 14 dni od dnia ogłoszenia.
+— wzór formularza MS-Stp1 — zgłoszenie o wszczęciu postępowania, Prezes Rady Ministrów: L. Miller
+

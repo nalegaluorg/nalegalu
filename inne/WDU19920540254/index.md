@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1992-06-20 |
 | Data wydania | 1992-07-15 |
-| Ostatnia zmiana | 2024-07-16 |
+| Ostatnia zmiana | 2026-11-25 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19920540254) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1992/254/text.pdf) |
 
 **Art. 1.**
@@ -136,7 +136,8 @@ source: pdf
 
 - **1)** nauczyciele przedszkoli publicznych lub niepublicznych oraz nauczyciele szkół podstawowych i szkół ponadpodstawowych – publicznych lub niepublicznych o uprawnieniach szkół publicznych;
 - **2)** nauczyciele akademiccy;
-- **3)** nauczyciele uczący języka polskiego, historii, geografii, kultury polskiej lub innych przedmiotów nauczanych w języku polskim w szkołach i sekcjach, o których mowa w ust. 4 pkt 2a.
+- **3)** nauczyciele uczący języka polskiego, historii, geografii, kultury polskiej lub innych przedmiotów nauczanych w języku polskim w szkołach i sekcjach, o których mowa w ust. 4 pkt 2a; <4) opiekunowie w prowadzonym przez jednostki samorządu terytorialnego lub podmioty publiczne żłobku lub klubie dziecięcym, o których mowa w ustawie z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798 oraz z 2026 r. poz. 1123), oraz dzienni opiekunowie zatrudnieni w prowadzonym przez jednostki samorządu terytorialnego lub podmioty publiczne punkcie opieki dziennej, o którym mowa w ustawie z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3;>
+- **5)** opiekunowie w prowadzonym przez osoby fizyczne, osoby prawne lub jednostki organizacyjne nieposiadające osobowości prawnej żłobku lub klubie dziecięcym, o których mowa w ustawie z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3, dzienni opiekunowie zatrudnieni w prowadzonym przez osoby fizyczne, osoby prawne lub jednostki organizacyjne nieposiadające osobowości prawnej punkcie opieki dziennej, o którym mowa w ustawie z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3, oraz dzienni opiekunowie prowadzący działalność na własny rachunek na zasadach określonych w ustawie z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3.
 
 **Art. 5.**
 

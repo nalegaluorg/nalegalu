@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-06-11 |
 | Data wydania | 2025-07-04 |
-| Ostatnia zmiana | 2026-03-25 |
+| Ostatnia zmiana | 2026-07-28 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000881) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/881/text.pdf) |
 
 Art. 44zzzza. Przeprowadzanie:
@@ -981,7 +981,9 @@ Art. 44zzzzl. 1. Dyrektor Instytutu Badań Edukacyjnych w Warszawie może, na wn
 
 2. (uchylony) 2a. (uchylony) 2b. (uchylony)
 
-3. Podręcznik dopuszcza się do użytku szkolnego na wniosek podmiotu posiadającego autorskie prawa majątkowe do podręcznika lub inne prawa do korzystania z utworu będącego podręcznikiem. [4. Podmiot, o którym mowa w ust. 3, wnosi opłatę w wysokości od 800 zł do 6000 zł.] <4. Podmiot, o którym mowa w ust. 3, wnosi opłatę w wysokości od 2800 zł do 14 000 zł.>
+3. Podręcznik dopuszcza się do użytku szkolnego na wniosek podmiotu posiadającego autorskie prawa majątkowe do podręcznika lub inne prawa do korzystania z utworu będącego podręcznikiem.
+
+4. Podmiot, o którym mowa w ust. 3, wnosi opłatę w wysokości od 2800 zł do 14 000 zł.
 
 5. Dopuszczenie do użytku szkolnego podręcznika dotyczy danego wydania oraz kolejnych niezmienionych wydań.
 

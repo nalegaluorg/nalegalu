@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym.*
 
-Łącznie: **536** orzeczeń
-(pominięto 583 orzeczeń sądów rejonowych)
+Łącznie: **545** orzeczeń
+(pominięto 591 orzeczeń sądów rejonowych)
 
 ## art. 1 (3)
 
@@ -22,7 +22,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze
 - 2013-12-30 | SO | [III AUa 641/13](https://www.saos.org.pl/judgments/33478) | Wyrok
 - 2025-02-05 | SO | [II Ca 1786/24](https://www.saos.org.pl/judgments/533568) | Postanowienie
 
-## art. 4 (25)
+## art. 4 (26)
 
 - 2021-02-04 | SO | [I ACa 72/20](https://www.saos.org.pl/judgments/438076) | Wyrok
 - 2020-10-28 | SO | [VII AGa 2176/18](https://www.saos.org.pl/judgments/434897) | Wyrok
@@ -30,6 +30,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze
 - 2014-09-30 | SO | [I ACa 940/14](https://www.saos.org.pl/judgments/195556) | Wyrok
 - 2013-04-29 | SO | [I ACz 732/13](https://www.saos.org.pl/judgments/138326) | Postanowienie
 - 2013-03-13 | SO | [V ACz 205/13](https://www.saos.org.pl/judgments/9519) | Postanowienie
+- 2024-08-12 | SO | [I C 2237/22](https://www.saos.org.pl/judgments/547963) | Wyrok
 - 2023-10-26 | SO | [I C 1069/23](https://www.saos.org.pl/judgments/495312) | Wyrok
 - 2023-04-25 | SO | [VIII C 597/22](https://www.saos.org.pl/judgments/512596) | Wyrok
 - 2022-04-20 | SO | [VII U 338/20](https://www.saos.org.pl/judgments/469163) | Wyrok
@@ -60,10 +61,11 @@ Orzeczenia powołujące: *Ustawa z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze
 - 2015-11-18 | SO | [I ACz 2010/15](https://www.saos.org.pl/judgments/196749) | Postanowienie
 - 2018-05-08 | SO | [III Ca 191/18](https://www.saos.org.pl/judgments/351400) | Uzasadnienie
 
-## art. 7 (33)
+## art. 7 (34)
 
 - 2010-12-01 | TK | [Ts 204/07](https://www.saos.org.pl/judgments/110018) | Postanowienie ★
 - 2009-07-29 | TK | [Ts 204/07](https://www.saos.org.pl/judgments/109384) | Postanowienie ★
+- 2025-01-21 | SO | [I AGa 45/24](https://www.saos.org.pl/judgments/552177) | Wyrok
 - 2019-02-22 | SO | [VII AGa 1086/18](https://www.saos.org.pl/judgments/380169) | Wyrok
 - 2015-03-06 | SO | [I ACa 6/15](https://www.saos.org.pl/judgments/246388) | Wyrok
 - 2014-08-22 | SO | [I ACa 1002/14](https://www.saos.org.pl/judgments/60176) | Wyrok
@@ -198,8 +200,9 @@ Orzeczenia powołujące: *Ustawa z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze
 - 2019-11-14 | SO | [III Ca 731/19](https://www.saos.org.pl/judgments/415357) | Uzasadnienie
 - 2017-02-16 | SO | [XIII Ga 785/16](https://www.saos.org.pl/judgments/271909) | Uzasadnienie
 
-## art. 14 (49)
+## art. 14 (51)
 
+- 2023-12-19 | SO | [III AUa 540/23](https://www.saos.org.pl/judgments/557263) | Wyrok
 - 2023-06-22 | SO | [III AUa 411/22](https://www.saos.org.pl/judgments/504974) | Wyrok
 - 2023-03-09 | SO | [I AGa 248/21](https://www.saos.org.pl/judgments/494975) | Wyrok
 - 2022-09-19 | SO | [V AGa 207/21](https://www.saos.org.pl/judgments/509900) | Wyrok
@@ -239,6 +242,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze
 - 2012-12-14 | SO | [I ACa 1196/12](https://www.saos.org.pl/judgments/7842) | Wyrok
 - 2012-04-26 | SO | [I ACa 288/12](https://www.saos.org.pl/judgments/1947) | Wyrok
 - 2012-03-12 | SO | [I ACa 102/12](https://www.saos.org.pl/judgments/2007) | Wyrok
+- 2024-11-19 | SO | [III AUa 651/24](https://www.saos.org.pl/judgments/550352) | Uzasadnienie
 - 2019-10-07 | SO | [I C 531/19](https://www.saos.org.pl/judgments/394665) | Wyrok
 - 2016-06-17 | SO | [IX GC 951/15](https://www.saos.org.pl/judgments/306138) | Wyrok
 - 2013-09-05 | SO | [V Pa 36/13](https://www.saos.org.pl/judgments/21049) | Wyrok
@@ -250,10 +254,11 @@ Orzeczenia powołujące: *Ustawa z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze
 - 2016-07-27 | SO | [XIII Ga 31/16](https://www.saos.org.pl/judgments/239552) | Uzasadnienie
 - 2016-03-30 | SO | [VII Pz 27/16](https://www.saos.org.pl/judgments/217868) | Uzasadnienie
 
-## art. 15 (55)
+## art. 15 (57)
 
 - 2023-12-15 | SO | [I AGa 82/23](https://www.saos.org.pl/judgments/547557) | Wyrok
 - 2023-02-02 | SO | [I AGa 294/21](https://www.saos.org.pl/judgments/495019) | Wyrok
+- 2022-11-04 | SO | [V AGa 138/22](https://www.saos.org.pl/judgments/551147) | Wyrok
 - 2022-11-04 | SO | [I AGa 185/22](https://www.saos.org.pl/judgments/494932) | Wyrok
 - 2022-09-19 | SO | [V AGa 207/21](https://www.saos.org.pl/judgments/509900) | Wyrok
 - 2022-05-19 | SO | [VII AGa 568/21](https://www.saos.org.pl/judgments/480264) | Wyrok
@@ -296,6 +301,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze
 - 2014-05-14 | SO | [III AUz 205/14](https://www.saos.org.pl/judgments/73967) | Postanowienie
 - 2014-05-14 | SO | [III AUz 192/14](https://www.saos.org.pl/judgments/73966) | Postanowienie
 - 2014-05-14 | SO | [III AUz 181/14](https://www.saos.org.pl/judgments/73965) | Postanowienie
+- 2024-11-19 | SO | [III AUa 651/24](https://www.saos.org.pl/judgments/550352) | Uzasadnienie
 - 2021-02-25 | SO | [III AUa 1399/19](https://www.saos.org.pl/judgments/520594) | Uzasadnienie
 - 2020-09-25 | SO | [IV Ca 2843/19](https://www.saos.org.pl/judgments/433317) | Wyrok
 - 2020-06-30 | SO | [IX GC 1166/13](https://www.saos.org.pl/judgments/415572) | Wyrok
@@ -308,7 +314,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze
 - 2017-02-16 | SO | [XIII Ga 785/16](https://www.saos.org.pl/judgments/271909) | Uzasadnienie
 - 2015-07-27 | SO | [III Ca 566/15](https://www.saos.org.pl/judgments/185280) | Uzasadnienie
 
-## art. 16 (16)
+## art. 16 (17)
 
 - 2008-06-11 | SN | [V CSK 6/08](https://www.saos.org.pl/judgments/88246) | Wyrok ★
 - 2022-11-21 | SO | [I AGa 357/21](https://www.saos.org.pl/judgments/482604) | Wyrok
@@ -323,16 +329,18 @@ Orzeczenia powołujące: *Ustawa z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze
 - 2013-12-30 | SO | [III AUa 641/13](https://www.saos.org.pl/judgments/33478) | Wyrok
 - 2012-11-07 | SO | [I ACa 391/12](https://www.saos.org.pl/judgments/4563) | Wyrok
 - 2012-03-12 | SO | [I ACa 102/12](https://www.saos.org.pl/judgments/2007) | Wyrok
+- 2024-11-19 | SO | [III AUa 651/24](https://www.saos.org.pl/judgments/550352) | Uzasadnienie
 - 2025-02-05 | SO | [II Ca 1786/24](https://www.saos.org.pl/judgments/533568) | Postanowienie
 - 2018-05-08 | SO | [III Ca 191/18](https://www.saos.org.pl/judgments/351400) | Uzasadnienie
 - 2017-02-16 | SO | [XIII Ga 785/16](https://www.saos.org.pl/judgments/271909) | Uzasadnienie
 
-## art. 17 (164)
+## art. 17 (166)
 
 - 2010-12-01 | TK | [Ts 204/07](https://www.saos.org.pl/judgments/110018) | Postanowienie ★
 - 2009-07-29 | TK | [Ts 204/07](https://www.saos.org.pl/judgments/109384) | Postanowienie ★
 - 2008-06-11 | SN | [V CSK 6/08](https://www.saos.org.pl/judgments/88246) | Wyrok ★
 - 2012-01-18 | SN | [II CZ 144/11](https://www.saos.org.pl/judgments/96830) | Postanowienie
+- 2025-12-10 | SO | [III AUa 518/25](https://www.saos.org.pl/judgments/548231) | Wyrok
 - 2025-09-12 | SO | [VII AGa 7/25](https://www.saos.org.pl/judgments/535190) | Wyrok
 - 2025-01-15 | SO | [III AUa 32/24](https://www.saos.org.pl/judgments/539090) | Wyrok
 - 2024-01-19 | SO | [I ACa 2201/22](https://www.saos.org.pl/judgments/533428) | Wyrok
@@ -439,6 +447,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze
 - 2012-09-10 | SO | [I ACz 1277/12](https://www.saos.org.pl/judgments/128) | Postanowienie
 - 2026-03-10 | SO | [II AKa 69/23](https://www.saos.org.pl/judgments/544506) | Uzasadnienie
 - 2025-04-17 | SO | [II AKa 216/22](https://www.saos.org.pl/judgments/528917) | Uzasadnienie
+- 2024-11-19 | SO | [III AUa 651/24](https://www.saos.org.pl/judgments/550352) | Uzasadnienie
 - 2021-08-26 | SO | [III AUa 1073/20](https://www.saos.org.pl/judgments/484801) | Uzasadnienie
 - 2021-02-25 | SO | [III AUa 1399/19](https://www.saos.org.pl/judgments/520594) | Uzasadnienie
 - 2020-03-11 | SO | [III AUa 2010/18](https://www.saos.org.pl/judgments/461817) | Uzasadnienie
@@ -528,9 +537,10 @@ Orzeczenia powołujące: *Ustawa z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze
 
 - 2014-03-07 | SO | [XIII Ga 474/13](https://www.saos.org.pl/judgments/38679) | Uzasadnienie
 
-## art. 20 (10)
+## art. 20 (11)
 
 - 2013-11-07 | SN | [V CSK 531/12](https://www.saos.org.pl/judgments/103465) | Wyrok ★
+- 2026-02-02 | SO | [III AUa 745/23](https://www.saos.org.pl/judgments/552979) | Wyrok
 - 2017-09-27 | SO | [III AUa 430/17](https://www.saos.org.pl/judgments/318403) | Wyrok
 - 2017-03-09 | SO | [II AKa 15/17](https://www.saos.org.pl/judgments/280657) | Wyrok
 - 2015-03-06 | SO | [I ACa 6/15](https://www.saos.org.pl/judgments/246388) | Wyrok
@@ -611,7 +621,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze
 - 2014-06-09 | SO | [XIII Ga 678/13](https://www.saos.org.pl/judgments/49321) | Uzasadnienie
 - 2014-03-07 | SO | [XIII Ga 474/13](https://www.saos.org.pl/judgments/38679) | Uzasadnienie
 
-## art. 24 (24)
+## art. 24 (25)
 
 - 2010-12-01 | TK | [Ts 204/07](https://www.saos.org.pl/judgments/110018) | Postanowienie ★
 - 2021-01-20 | SO | [III AUa 329/19](https://www.saos.org.pl/judgments/453766) | Wyrok
@@ -621,6 +631,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze
 - 2014-06-30 | SO | [I ACa 268/14](https://www.saos.org.pl/judgments/54150) | Wyrok
 - 2013-03-06 | SO | [I ACa 867/12](https://www.saos.org.pl/judgments/12380) | Wyrok
 - 2013-01-15 | SO | [VI ACa 968/11](https://www.saos.org.pl/judgments/9346) | Wyrok
+- 2026-06-26 | SO | [VII U 876/26](https://www.saos.org.pl/judgments/550665) | Wyrok
 - 2025-10-22 | SO | [VII U 539/24](https://www.saos.org.pl/judgments/538768) | Wyrok
 - 2022-12-30 | SO | [VII U 4237/19](https://www.saos.org.pl/judgments/483751) | Wyrok
 - 2015-01-16 | SO | [IX GC 1080/14](https://www.saos.org.pl/judgments/192763) | Wyrok
@@ -638,7 +649,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze
 - 2015-12-14 | SO | [XIII Ga 463/15](https://www.saos.org.pl/judgments/191784) | Uzasadnienie
 - 2014-04-16 | SO | [XIII Ga 586/13](https://www.saos.org.pl/judgments/42521) | Uzasadnienie
 
-## art. 25 (28)
+## art. 25 (29)
 
 - 2023-08-23 | SO | [I ACa 339/23](https://www.saos.org.pl/judgments/494079) | Wyrok
 - 2023-05-25 | SO | [I ACa 1040/21](https://www.saos.org.pl/judgments/493286) | Wyrok
@@ -655,6 +666,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze
 - 2015-06-02 | SO | [I ACa 1549/14](https://www.saos.org.pl/judgments/181156) | Wyrok
 - 2019-08-28 | SO | [III APa 73/18](https://www.saos.org.pl/judgments/395989) | Postanowienie
 - 2019-01-25 | SO | [V AGo 3/18](https://www.saos.org.pl/judgments/454752) | Postanowienie
+- 2026-06-26 | SO | [VII U 876/26](https://www.saos.org.pl/judgments/550665) | Wyrok
 - 2022-12-30 | SO | [VII U 4237/19](https://www.saos.org.pl/judgments/483751) | Wyrok
 - 2021-11-23 | SO | [IV Ca 1513/21](https://www.saos.org.pl/judgments/454944) | Wyrok
 - 2020-02-26 | SO | [VIII GC 1683/19](https://www.saos.org.pl/judgments/413224) | Wyrok
@@ -686,9 +698,10 @@ Orzeczenia powołujące: *Ustawa z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze
 - 2015-12-14 | SO | [VI Ga 127/15](https://www.saos.org.pl/judgments/190676) | Postanowienie
 - 2015-09-02 | SO | [III Ca 599/15](https://www.saos.org.pl/judgments/185330) | Uzasadnienie
 
-## art. 35 (20)
+## art. 35 (21)
 
 - 2001-11-13 | TK | [T 30/01](https://www.saos.org.pl/judgments/105745) | Postanowienie ★
+- 2025-11-27 | SO | [III AUa 160/25](https://www.saos.org.pl/judgments/551478) | Wyrok
 - 2018-11-15 | SO | [III AUa 916/18](https://www.saos.org.pl/judgments/369558) | Wyrok
 - 2017-09-27 | SO | [III AUa 430/17](https://www.saos.org.pl/judgments/318403) | Wyrok
 - 2016-04-05 | SO | [I ACa 1022/15](https://www.saos.org.pl/judgments/240695) | Wyrok
@@ -729,8 +742,10 @@ Orzeczenia powołujące: *Ustawa z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze
 
 - 2016-02-25 | SO | [III APa 58/15](https://www.saos.org.pl/judgments/221953) | Wyrok
 
-## art. 38 (32)
+## art. 38 (34)
 
+- 2025-12-10 | SO | [III AUa 518/25](https://www.saos.org.pl/judgments/548231) | Wyrok
+- 2025-11-27 | SO | [III AUa 160/25](https://www.saos.org.pl/judgments/551478) | Wyrok
 - 2024-08-01 | SO | [III AUa 652/23](https://www.saos.org.pl/judgments/519207) | Wyrok
 - 2024-03-14 | SO | [III AUa 395/23](https://www.saos.org.pl/judgments/504964) | Wyrok
 - 2022-01-03 | SO | [V ACa 216/20](https://www.saos.org.pl/judgments/458041) | Wyrok

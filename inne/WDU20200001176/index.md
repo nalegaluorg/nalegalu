@@ -11,7 +11,7 @@ domain: null
 source: pdf
 ---
 
-# RZECZYPOSPOLITEJ POLSKIEJ Poz. 1176 Załączniki do rozporządzenia Prezesa Rady Ministrów z dnia (poz. ) Załącznik nr 1 PRZENIESIENIA PLANOWANYCH WYDATKÓW BUDŻETU PAŃSTWA Kwota w złotych Część Dział Rozdział Paragraf Wyszczególnienie Zmniejszenie Zwiększenie 1 2 3 4 5 6 7 16 Kancelaria Prezesa Rady 2 527 556 Ministrów 750 Administracja publiczna 2 527 556 75001 Urzędy naczelnych i centralnych 2 527 556 organów administracji rządowej 3020 Wydatki osobowe niezaliczone do 5 859 wynagrodzeń 4000 Grupa wydatków bieżących 140 670 jednostki 4010 Wynagrodzenia osobowe 84 842 pracowników 4020 Wynagrodzenia osobowe członków 1 864 033 korpusu służby cywilnej 4110 Składki na ubezpieczenia społeczne 330 210 4120 Składki na Fundusz Pracy oraz 47 063 Solidarnościowy Fundusz Wsparcia Osób Niepełnosprawnych 4410 Podróże służbowe krajowe 7 472 4420 Podróże służbowe zagraniczne 2 200 4440 Odpisy na zakładowy fundusz 32 556 świadczeń socjalnych 4550 Szkolenia członków korpusu 12 651 służby cywilnej 55 Aktywa państwowe 2 527 556 750 Administracja publiczna 2 527 556 75001 Urzędy naczelnych i centralnych 2 527 556 organów administracji rządowej 3020 Wydatki osobowe niezaliczone do 5 859 wynagrodzeń 4000 Grupa wydatków bieżących 140 670 jednostki 4010 Wynagrodzenia osobowe 84 842 pracowników 4020 Wynagrodzenia osobowe członków 1 864 033 korpusu służby cywilnej 4110 Składki na ubezpieczenia społeczne 330 210 4120 Składki na Fundusz Pracy oraz 47 063 Solidarnościowy Fundusz Wsparcia Osób Niepełnosprawnych 4410 Podróże służbowe krajowe 7 472 4420 Podróże służbowe zagraniczne 2 200 4440 Odpisy na zakładowy fundusz 32 556 świadczeń socjalnych 4550 Szkolenia członków korpusu 12 651 służby cywilnej Załącznik nr 2 PRZENIESIENIAKWOT WYNAGRODZEŃ Kwota w zł Część Dział Rozdział Wyszczególnienie Zmniejszenie Zwiększenie 1 2 3 4 5 6 Kancelaria Prezesa Rady 16 1 948 875 Ministrów 750 Administracja publiczna 1 948 875 Urzędy naczelnych i centralnych 75001 1 948 875 organów administracji rządowej Wynagrodzenia osobowe 84 842 pracowników Wynagrodzenia osobowe członków korpusu służby 1 864 033 cywilnej 55 Aktywa państwowe 1 948 875 750 Administracja publiczna 1 948 875 Urzędy naczelnych i centralnych 75001 1 948 875 organów administracji rządowej Wynagrodzenia osobowe 84 842 pracowników Wynagrodzenia osobowe członków korpusu służby 1 864 033 cywilnej
+# DZIENNIK USTAW RZECZYPOSPOLITEJ  POLSKIEJ Warszawa, dnia 2 lipca 2020 r.
 
 | Pole | Wartość |
 |---|---|
@@ -20,8 +20,23 @@ source: pdf
 | Typ aktu | Rozporządzenie |
 | Status | obowiązujący |
 | W mocy | tak |
-| Data ogłoszenia | 2020-06-30 |
+| Data ogłoszenia | 2020-06-29 |
 | Data wydania | 2020-07-02 |
-| Ostatnia zmiana | 2024-03-14 |
+| Ostatnia zmiana | 2026-10-30 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20200001176) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2020/1176/text.pdf) |
+
+Poz. 1176 ROZPORZĄDZENIE PREZESA RADY MINISTRÓW z dnia 29 czerwca 2020 r.
+w sprawie dokonania przeniesień niektórych planowanych wydatków budżetu państwa, w tym kwot wynagrodzeń, określonych w ustawie budżetowej na rok 2020 Na podstawie art. 109 ustawy z dnia 23 stycznia 2020 r. o zmianie ustawy o działach administracji rządowej oraz nie których innych ustaw (Dz. U. poz. 284) zarządza się, co następuje:
+§ 1. Rozporządzenie określa przeniesienie niektórych planowanych wydatków budżetu państwa, w tym kwot wynagro dzeń, między częściami budżetu państwa w zakresie dotyczącym Kancelarii Prezesa Rady Ministrów oraz Ministerstwa Aktywów Państwowych, w podziale na części, działy i rozdziały budżetu państwa.
+§ 2. 1. Przenosi się planowane wydatki budżetu państwa w kwocie 2 527 556 zł z części 16 – Kancelaria Prezesa Rady Ministrów do części 55 – Aktywa państwowe.
+2. Szczegółowy podział planowanych wydatków, o których mowa w ust. 1, określa załącznik nr 1 do rozporządzenia.
+§ 3. 1. W ramach przeniesienia, o którym mowa w § 2 ust. 1, przenosi się także kwoty wynagrodzeń z części 16 – Kan celaria Prezesa Rady Ministrów, w kwocie 1 948 875 zł, do części 55 – Aktywa państwowe.
+2. Szczegółowy podział planowanych wydatków w zakresie wynagrodzeń, o których mowa w ust. 1, określa załącznik nr 2 do rozporządzenia.
+§ 4. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia, z mocą od dnia 29 lutego 2020 r.
+Prezes Rady Ministrów: M. Morawiecki Dokument podpisany przez Jagoda Wiecheć Data:
+2020.07.02 14:58:58 CEST Dziennik Ustaw – 2 – Poz. 1176 Załączniki do rozporządzenia Prezesa Rady Ministrów z dnia 29 czerwca 2020 r. (poz. 1176) Załącznik nr 1 PRZENIESIENIA PLANOWANYCH WYDATKÓW BUDŻETU PAŃSTWA Część Dział
+
+#### Rozdział Paragraf Wyszczególnienie Kwota w złotych Zmniejszenie Zwiększenie 1 2 3 4 5 6 7 16 Kancelaria Prezesa Rady Ministrów 2 527 556 750 Administracja publiczna 2 527 556 75001 Urzędy naczelnych i centralnych organów administracji rządowej 2 527 556 3020 Wydatki osobowe niezaliczone do wynagrodzeń 5 859 4000 Grupa wydatków bieżących jednostki 140 670 4010 Wynagrodzenia osobowe pracowników 84 842 4020 Wynagrodzenia osobowe członków korpusu służby cywilnej 1 864 033 4110 Składki na ubezpieczenia społeczne 330 210 4120 Składki na Fundusz Pracy oraz Solidarnościowy Fundusz Wsparcia Osób Niepełnosprawnych 47 063 4410 Podróże służbowe krajowe 7 472 4420 Podróże służbowe zagraniczne 2 200 4440 Odpisy na zakładowy fundusz świadczeń socjalnych 32 556 4550 Szkolenia członków korpusu służby cywilnej 12 651 55 Aktywa państwowe 2 527 556 750 Administracja publiczna 2 527 556 75001 Urzędy naczelnych i centralnych organów administracji rządowej 2 527 556 3020 Wydatki osobowe niezaliczone do wynagrodzeń 5 859 4000 Grupa wydatków bieżących jednostki 140 670 4010 Wynagrodzenia osobowe pracowników 84 842 4020 Wynagrodzenia osobowe członków korpusu służby cywilnej 1 864 033 4110 Składki na ubezpieczenia społeczne 330 210 Dziennik Ustaw – 3 – Poz. 1176 4120 Składki na Fundusz Pracy oraz Solidarnościowy Fundusz Wsparcia Osób Niepełnosprawnych 47 063 4410 Podróże służbowe krajowe 7 472 4420 Podróże służbowe zagraniczne 2 200 4440 Odpisy na zakładowy fundusz świadczeń socjalnych 32 556 4550 Szkolenia członków korpusu służby cywilnej 12 651 Dziennik Ustaw – 4 – Poz. 1176 Załącznik nr 2 PRZENIESIENIA KWOT WYNAGRODZEŃ Część Dział
+
+#### Rozdział Wyszczególnienie Kwota w zł Zmniejszenie Zwiększenie 1 2 3 4 5 6 16 Kancelaria Prezesa Rady Ministrów 1 948 875 750 Administracja publiczna 1 948 875 75001 Urzędy naczelnych i centralnych organów administracji rządowej 1 948 875 Wynagrodzenia osobowe pracowników 84 842 Wynagrodzenia osobowe członków korpusu służby cywilnej 1 864 033 55 Aktywa państwowe 1 948 875 750 Administracja publiczna 1 948 875 75001 Urzędy naczelnych i centralnych organów administracji rządowej 1 948 875 Wynagrodzenia osobowe pracowników 84 842 Wynagrodzenia osobowe członków korpusu służby cywilnej 1 864 033
 

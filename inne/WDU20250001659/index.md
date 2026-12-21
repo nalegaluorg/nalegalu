@@ -6,7 +6,7 @@ publisher: DU
 year: 2025
 pos: 1659
 act_type: Ustawa
-status: obowiązujący
+status: akt objęty tekstem jednolitym
 domain: null
 source: pdf
 ---
@@ -20,11 +20,11 @@ source: pdf
 | Adres publikacyjny | Dz.U. 2025 poz. 1659 |
 | ISAP | WDU20250001659 |
 | Typ aktu | Ustawa |
-| Status | obowiązujący |
+| Status | akt objęty tekstem jednolitym |
 | W mocy | tak |
 | Data ogłoszenia | 2025-11-05 |
 | Data wydania | 2025-11-28 |
-| Ostatnia zmiana | 2025-12-09 |
+| Ostatnia zmiana | 2026-09-28 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001659) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/1659/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 1 października 2024 r. o dochodach jednostek samorządu terytorialnego (Dz. U. poz. 1572 i 1717) po rozdziale 9 dodaje się rozdział 9a w brzmieniu: „Rozdział 9a Przepisy epizodyczne

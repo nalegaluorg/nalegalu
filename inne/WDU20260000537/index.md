@@ -22,8 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-04-08 |
 | Data wydania | 2026-04-20 |
-| Wejście w życie | 2026-07-21 |
-| Ostatnia zmiana | 2026-04-21 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000537) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/537/text.pdf) |
 
 W polach tych należy wpisać nazwę organu podatkowego – zgodnie z właściwością miejscową, np. Urząd Skarbowy w Bolesławcu.

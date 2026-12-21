@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 1 lipca 2005 r. o zmianie ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych oraz ustawy o systemie ubezpieczeń społecznych*
 
-Łącznie: **41** orzeczeń
+Łącznie: **42** orzeczeń
 (pominięto 8 orzeczeń sądów rejonowych)
 
 ## art. 1 (5)
@@ -75,7 +75,7 @@ Orzeczenia powołujące: *Ustawa z dnia 1 lipca 2005 r. o zmianie ustawy o emery
 
 - 2019-07-05 | SO | [VIII U 2236/18](https://www.saos.org.pl/judgments/388167) | Zarządzenie
 
-## (ogólnie) (16)
+## (ogólnie) (17)
 
 - 2025-05-14 | SO | [III AUa 270/25](https://www.saos.org.pl/judgments/531035) | Wyrok
 - 2025-03-26 | SO | [III AUa 7/25](https://www.saos.org.pl/judgments/537934) | Wyrok
@@ -88,6 +88,7 @@ Orzeczenia powołujące: *Ustawa z dnia 1 lipca 2005 r. o zmianie ustawy o emery
 - 2013-09-11 | SO | [III AUa 251/13](https://www.saos.org.pl/judgments/21137) | Wyrok
 - 2012-10-24 | SO | [III AUa 535/12](https://www.saos.org.pl/judgments/2705) | Wyrok
 - 2012-10-10 | SO | [III AUa 562/12](https://www.saos.org.pl/judgments/2376) | Wyrok
+- 2026-06-11 | SO | [VII U 125/26](https://www.saos.org.pl/judgments/548492) | Wyrok
 - 2021-09-27 | SO | [VII U 4325/19](https://www.saos.org.pl/judgments/452385) | Wyrok
 - 2014-11-21 | SO | [VIII U 3969/14](https://www.saos.org.pl/judgments/75314) | Wyrok
 - 2023-12-21 | SO | [VIII U 960/23](https://www.saos.org.pl/judgments/514223) | Uzasadnienie

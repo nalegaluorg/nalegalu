@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 12 września 2002 r. o normalizacji.*
 
-Łącznie: **39** orzeczeń
-(pominięto 30 orzeczeń sądów rejonowych)
+Łącznie: **40** orzeczeń
+(pominięto 33 orzeczeń sądów rejonowych)
 
 ## art. 2 (5)
 
@@ -17,7 +17,7 @@ Orzeczenia powołujące: *Ustawa z dnia 12 września 2002 r. o normalizacji.*
 
 - 2024-03-11 | SO | [III Ca 670/22](https://www.saos.org.pl/judgments/531329) | Uzasadnienie
 
-## art. 5 (29)
+## art. 5 (30)
 
 - 2007-01-31 | SN | [II CNP 81/06](https://www.saos.org.pl/judgments/85098) | Wyrok ★
 - 2023-07-05 | SO | [I ACa 417/21](https://www.saos.org.pl/judgments/494165) | Wyrok
@@ -38,6 +38,7 @@ Orzeczenia powołujące: *Ustawa z dnia 12 września 2002 r. o normalizacji.*
 - 2012-09-21 | SO | [I ACa 736/12](https://www.saos.org.pl/judgments/28) | Wyrok
 - 2012-08-30 | KIO | [KIO 1764/12](https://www.saos.org.pl/judgments/120908) | Wyrok
 - 2010-07-23 | KIO | [KIO 1419/10](https://www.saos.org.pl/judgments/116319) | Wyrok
+- 2024-12-18 | SO | [I C 1400/24](https://www.saos.org.pl/judgments/549875) | Wyrok
 - 2024-06-11 | SO | [VII C 1481/22](https://www.saos.org.pl/judgments/544719) | Wyrok
 - 2023-05-24 | SO | [I C 1054/22](https://www.saos.org.pl/judgments/522182) | Wyrok
 - 2023-05-15 | SO | [I C 1433/22](https://www.saos.org.pl/judgments/522590) | Wyrok

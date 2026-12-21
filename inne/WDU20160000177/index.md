@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2016-01-28 |
 | Data wydania | 2016-02-15 |
-| Ostatnia zmiana | 2026-07-01 |
+| Ostatnia zmiana | 2026-12-15 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160000177) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2016/177/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne
@@ -123,7 +123,11 @@ source: pdf
 
 - **1)** sąd zarządził kontrolę i utrwalanie rozmów lub kontrolę operacyjną,
 - **2)** sąd odmówił zarządzenia kontroli i utrwalania rozmów lub kontroli operacyjnej,
-- **3)** wniosek o kontrolę operacyjną nie uzyskał zgody prokuratora – z wyszczególnieniem liczby osób w wymienionych kategoriach, co do których o kontrolę operacyjną wnioskował właściwy organ.
+- **3)** sąd zażądał informacji o przebiegu kontroli w trakcie jej trwania,
+- **4)** sąd, w ramach nadzoru nad stosowaniem kontroli operacyjnej, wydał postanowienie o zakończeniu kontroli operacyjnej,
+- **5)** wniosek o kontrolę operacyjną nie uzyskał zgody prokuratora,
+- **6)** prokurator zażądał informacji o przebiegu kontroli w trakcie jej trwania,
+- **7)** prokurator, w ramach nadzoru nad stosowaniem kontroli operacyjnej, wydał postanowienie o zakończeniu kontroli operacyjnej – z wyszczególnieniem liczby osób w wymienionych kategoriach, co do których o kontrolę operacyjną wnioskował właściwy organ.
 
 § 1a. Delegowany prokurator europejski w terminie wskazanym przez Prokuratora Generalnego przekazuje mu dane, o których mowa w § 1, dotyczące spraw, w których składał wniosek o zarządzenie kontroli i utrwalania rozmów.
 
@@ -1340,7 +1344,7 @@ source: pdf
 - **1)** poddania się niezbędnym badaniom lekarskim przewidzianym dla kandydatów na dawców komórek, tkanek i narządów oraz niezdolności do pracy wskutek poddania się zabiegowi pobrania komórek, tkanek i narządów – zaświadczenie wystawione przez lekarza na zwykłym druku, zgodnie z art. 53 ust. 3 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa;
 - **2)** o którym mowa w art. 6 ust. 2 pkt 1 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa – decyzja wydana przez właściwy organ albo uprawniony podmiot na podstawie przepisów o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi;
 - **3)** urlopu macierzyńskiego – zaświadczenie lekarskie wystawione na zwykłym druku, określające przewidywaną datę porodu – za okres przed porodem, odpis skrócony aktu urodzenia dziecka lub jego kopia – za okres po porodzie;
-- **4)** konieczności osobistego sprawowania przez prokuratora opieki nad dzieckiem w wieku do ukończenia przez nie 8 lat w przypadku nieprzewidzianego zamknięcia żłobka, przedszkola lub szkoły, do których dziecko uczęszcza – oświadczenie prokuratora.
+- **4)** konieczności osobistego sprawowania przez prokuratora opieki nad dzieckiem w wieku do ukończenia przez nie 8 lat w przypadku nieprzewidzianego zamknięcia żłobka, klubu dziecięcego, punktu opieki dziennej, przedszkola, oddziału przedszkolnego w szkole podstawowej, innej formy wychowania przedszkolnego lub szkoły, do których dziecko uczęszcza – oświadczenie prokuratora.
 
 § 8. Doręczenie zaświadczenia lekarskiego odbywa się przy wykorzystaniu profilu informacyjnego, o którym mowa w art. 58 ust. 1 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa, na zasadach określonych w tej ustawie. Prokuratorzy bezpośrednio przełożeni wykorzystują lub tworzą profil informacyjny płatnika składek, o którym mowa w art. 58 ust. 1 tej ustawy.
 

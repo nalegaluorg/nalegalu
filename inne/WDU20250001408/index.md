@@ -22,9 +22,9 @@ source: pdf
 | Typ aktu | Ustawa |
 | Status | akt objęty tekstem jednolitym |
 | W mocy | tak |
-| Data ogłoszenia | 2025-10-12 |
+| Data ogłoszenia | 2025-09-12 |
 | Data wydania | 2025-10-20 |
-| Ostatnia zmiana | 2026-01-21 |
+| Ostatnia zmiana | 2026-10-06 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001408) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/1408/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 27 maja 2004 r. o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi (Dz. U. z 2024 r. poz. 1034, z późn. zm. ) w art. 36 w ust. 3 skreśla się wyrazy „w przypadku znacznego spadku ich wartości”.

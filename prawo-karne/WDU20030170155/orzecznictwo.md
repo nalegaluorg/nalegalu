@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 10 stycznia 2003 r. o zmianie ustawy - kodeks postępowania karnego, ustawy - Przepisy wprowadzające Kodeks postępowania karnego, ustawy o świadku koronnym oraz ustawy o ochronie informacji niejawnych*
 
-Łącznie: **25** orzeczeń
+Łącznie: **26** orzeczeń
 (pominięto 4 orzeczeń sądów rejonowych)
 
 ## art. 1 (3)
@@ -86,7 +86,7 @@ Orzeczenia powołujące: *Ustawa z dnia 10 stycznia 2003 r. o zmianie ustawy - k
 
 - 2015-06-24 | SN | [I KZP 4/15](https://www.saos.org.pl/judgments/242852) | Uchwała ★
 
-## (ogólnie) (7)
+## (ogólnie) (8)
 
 - 2024-04-18 | SO | [II AKa 101/24](https://www.saos.org.pl/judgments/500410) | Wyrok
 - 2023-04-27 | SO | [II AKa 66/23](https://www.saos.org.pl/judgments/501248) | Wyrok
@@ -95,4 +95,5 @@ Orzeczenia powołujące: *Ustawa z dnia 10 stycznia 2003 r. o zmianie ustawy - k
 - 2013-03-27 | SO | [II AKz 97/13](https://www.saos.org.pl/judgments/138769) | Postanowienie
 - 2013-03-27 | SO | [II AKz 96/13](https://www.saos.org.pl/judgments/138562) | Postanowienie
 - 2013-03-27 | SO | [II AKz 95/13](https://www.saos.org.pl/judgments/138561) | Postanowienie
+- 2024-11-26 | SO | [IV Ka 954/23](https://www.saos.org.pl/judgments/553624) | Uzasadnienie
 

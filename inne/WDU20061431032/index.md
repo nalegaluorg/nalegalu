@@ -22,9 +22,9 @@ source: pdf
 | Typ aktu | Ustawa |
 | Status | obowiązujący |
 | W mocy | tak |
-| Data ogłoszenia | 2006-07-17 |
+| Data ogłoszenia | 2006-07-14 |
 | Data wydania | 2006-08-10 |
-| Ostatnia zmiana | 2024-03-15 |
+| Ostatnia zmiana | 2026-10-07 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20061431032) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2006/1032/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 30 sierpnia 1991 r. o zakładach opieki zdrowotnej (Dz.U. Nr 91, poz. 408, z późn. zm. ) wprowadza się następujące zmiany:
@@ -58,9 +58,8 @@ source: pdf
 
 - **1)** wymagania, jakim powinny odpowiadać pod względem fachowym i sanitarnym pomieszczenia i urządzenia zakładu opieki zdrowotnej,
 - **2)** terminy i zakres dostosowania zakładu opieki zdrowotnej do wymagań, o których mowa w pkt 1 - uwzględniając konieczność zapewnienia odpowiedniej jakości udzielanych świadczeń zdrowotnych.”,
-    - **b)** ust. 4 otrzymuje brzmienie: „4. Zakłady opieki zdrowotnej nabywają i stosują wyroby medyczne odpowiadające wymaganiom ustawy z dnia 20 kwietnia 2004 r. o wyrobach medycznych (Dz.U. Nr 93, poz. 896 oraz z 2005 r. Nr 64, poz.
+    - **b)** ust. 4 otrzymuje brzmienie: „4. Zakłady opieki zdrowotnej nabywają i stosują wyroby medyczne odpowiadające wymaganiom ustawy z dnia 20 kwietnia 2004 r. o wyrobach medycznych (Dz.U. Nr 93, poz. 896 oraz z 2005 r. Nr 64, poz. 565).”;
 
-- **565)** .”;
 - **7)** w art. 10 w ust. 2 i 4, w art. 13 w ust. 5, w art. 17, w art. 18 w ust. 3 w pkt 4, w art. 18c w ust. 6 w zdaniu wstępnym, w art. 29 w ust. 2, w art. 32e w ust. 9 w zdaniu wstępnym, w art. 34 w ust. 3, w art. 34a w ust. 3, w art. 35 w ust. 7, w art. 35a w ust. 6, w art. 40 w ust. 1 i 2, w art. 41, w art. 43f, w art. 44a w ust. 8, w art. 62, w art. 66 w ust. 1 i 4 oraz w art. 67 w ust. 5 użyte w różnym przypadku wyrazy „Minister Zdrowia i Opieki Społecznej” zastępuje się użytymi w odpowiednim przypadku wyrazami „Minister właściwy do spraw zdrowia”;
 - **8)** w art. 10:
     - **a)** ust. 3 otrzymuje brzmienie: „3. Świadczenia zdrowotne mogą być udzielane przez osoby, o których mowa w ust. 1, w ramach wolontariatu, na zasadach określonych w porozumieniu, o którym mowa w art. 44 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz.U. Nr 96, poz. 873, z późn. zm. ), zawartym między zakładem opieki zdrowotnej a wolontariuszem.”,

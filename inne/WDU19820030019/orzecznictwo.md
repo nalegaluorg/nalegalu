@@ -2,10 +2,10 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.*
 
-Łącznie: **1068** orzeczeń
-(pominięto 966 orzeczeń sądów rejonowych)
+Łącznie: **1154** orzeczeń
+(pominięto 981 orzeczeń sądów rejonowych)
 
-## art. 1 (118)
+## art. 1 (120)
 
 - 2009-04-23 | TK | [K 65/07](https://www.saos.org.pl/judgments/108997) | Wyrok ★
 - 2008-05-20 | TK | [SK 9/07](https://www.saos.org.pl/judgments/108620) | Wyrok ★
@@ -101,6 +101,8 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2013-12-20 | SO | [V U 453/13](https://www.saos.org.pl/judgments/31856) | Wyrok
 - 2013-02-14 | SO | [V Pa 16/13](https://www.saos.org.pl/judgments/6455) | Wyrok
 - 2012-12-20 | SO | [V Pa 203/12](https://www.saos.org.pl/judgments/5441) | Wyrok
+- 2026-04-27 | SO | [VIII U 2709/25](https://www.saos.org.pl/judgments/550739) | Uzasadnienie
+- 2026-02-12 | SO | [VIII U 947/25](https://www.saos.org.pl/judgments/551311) | Uzasadnienie
 - 2025-04-28 | SO | [VIII U 2414/24](https://www.saos.org.pl/judgments/534950) | Uzasadnienie
 - 2025-04-17 | SO | [VIII U 2956/24](https://www.saos.org.pl/judgments/534960) | Uzasadnienie
 - 2024-09-19 | SO | [VIII U 2328/23](https://www.saos.org.pl/judgments/524425) | Uzasadnienie
@@ -206,7 +208,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2013-08-13 | SO | [III AUa 99/13](https://www.saos.org.pl/judgments/19361) | Wyrok
 - 2014-06-10 | SO | [V U 1982/14](https://www.saos.org.pl/judgments/55632) | Wyrok
 
-## art. 6 (54)
+## art. 6 (57)
 
 - 2005-09-08 | TK | [P 17/04](https://www.saos.org.pl/judgments/107228) | Wyrok ★
 - 2000-05-09 | SN | [I PKN 622/99](https://www.saos.org.pl/judgments/79678) | Wyrok ★
@@ -248,6 +250,9 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2013-05-22 | SO | [I ACa 1407/12](https://www.saos.org.pl/judgments/18074) | Wyrok
 - 2013-04-18 | SO | [III APo 6/12](https://www.saos.org.pl/judgments/11368) | Wyrok
 - 2012-03-06 | SO | [III APa 53/11](https://www.saos.org.pl/judgments/2001) | Wyrok
+- 2025-12-11 | SO | [III APa 10/25](https://www.saos.org.pl/judgments/556525) | Uzasadnienie
+- 2025-07-21 | SO | [III APa 6/25](https://www.saos.org.pl/judgments/556767) | Uzasadnienie
+- 2024-05-28 | SO | [III APa 11/24](https://www.saos.org.pl/judgments/556526) | Uzasadnienie
 - 2022-11-15 | SO | [III APa 23/22](https://www.saos.org.pl/judgments/504605) | Uzasadnienie
 - 2022-06-29 | SO | [III APa 59/21](https://www.saos.org.pl/judgments/504627) | Uzasadnienie
 - 2020-04-30 | SO | [III APa 58/19](https://www.saos.org.pl/judgments/504623) | Uzasadnienie
@@ -277,7 +282,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2018-11-22 | SO | [III AUa 236/17](https://www.saos.org.pl/judgments/378514) | Wyrok
 - 2017-11-15 | SO | [III AUa 217/17](https://www.saos.org.pl/judgments/333406) | Wyrok
 
-## art. 9 (15)
+## art. 9 (16)
 
 - 2005-09-08 | TK | [P 17/04](https://www.saos.org.pl/judgments/107228) | Wyrok ★
 - 1991-01-30 | TK | [K 11/90](https://www.saos.org.pl/judgments/205473) | Wyrok ★
@@ -289,6 +294,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2018-12-19 | SO | [III APo 17/18](https://www.saos.org.pl/judgments/385956) | Wyrok
 - 2013-10-16 | SO | [I ACa 449/13](https://www.saos.org.pl/judgments/24451) | Wyrok
 - 2013-05-22 | SO | [I ACa 1407/12](https://www.saos.org.pl/judgments/18074) | Wyrok
+- 2024-05-28 | SO | [III APa 11/24](https://www.saos.org.pl/judgments/556526) | Uzasadnienie
 - 2021-10-29 | SO | [III Pa 24/21](https://www.saos.org.pl/judgments/451152) | Wyrok
 - 2021-01-29 | SO | [II Ca 1496/19](https://www.saos.org.pl/judgments/437585) | Wyrok
 - 2017-01-11 | SO | [IV Ka 1102/16](https://www.saos.org.pl/judgments/272275) | Wyrok
@@ -364,7 +370,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 1996-10-30 | SN | [I PRN 98/96](https://www.saos.org.pl/judgments/77300) | Wyrok ★
 - 1995-01-25 | SN | [III PO 12/94](https://www.saos.org.pl/judgments/76764) | Postanowienie
 
-## art. 18 (9)
+## art. 18 (10)
 
 - 1997-03-07 | SN | [III ZP 6/97](https://www.saos.org.pl/judgments/77507) | Uchwała ★
 - 2001-02-27 | SN | [I PKN 260/00](https://www.saos.org.pl/judgments/80361) | Wyrok ★
@@ -373,6 +379,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 1997-09-10 | SN | [I PKN 233/97](https://www.saos.org.pl/judgments/77790) | Wyrok ★
 - 1997-03-07 | SN | [I PKN 52/96](https://www.saos.org.pl/judgments/77499) | Wyrok ★
 - 1995-06-13 | SN | [I PRN 29/95](https://www.saos.org.pl/judgments/76868) | Wyrok ★
+- 2025-01-31 | SO | [VI P 241/22](https://www.saos.org.pl/judgments/551670) | Wyrok
 - 2015-11-25 | SO | [IV P 296/15](https://www.saos.org.pl/judgments/274522) | Wyrok
 - 2014-06-17 | SO | [VII Pa 137/14](https://www.saos.org.pl/judgments/52268) | Uzasadnienie
 
@@ -384,7 +391,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 1997-01-07 | SN | [I PKN 54/96](https://www.saos.org.pl/judgments/77384) | Wyrok ★
 - 2016-10-04 | SO | [VI P 445/12](https://www.saos.org.pl/judgments/288555) | Wyrok
 
-## art. 20 (119)
+## art. 20 (120)
 
 - 1996-01-18 | SN | [I PZP 37/95](https://www.saos.org.pl/judgments/77048) | Uchwała ★
 - 1995-10-25 | SN | [I PZP 30/95](https://www.saos.org.pl/judgments/76981) | Uchwała ★
@@ -441,6 +448,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2013-02-06 | SO | [III AUa 1153/12](https://www.saos.org.pl/judgments/6541) | Wyrok
 - 2013-01-22 | SO | [III AUa 1906/12](https://www.saos.org.pl/judgments/7653) | Wyrok
 - 2012-09-19 | SO | [III AUa 439/12](https://www.saos.org.pl/judgments/216) | Wyrok
+- 2025-01-31 | SO | [VI P 241/22](https://www.saos.org.pl/judgments/551670) | Wyrok
 - 2022-02-23 | SO | [VII U 147/21](https://www.saos.org.pl/judgments/465354) | Wyrok
 - 2021-10-29 | SO | [III Pa 24/21](https://www.saos.org.pl/judgments/451152) | Wyrok
 - 2021-04-14 | SO | [III U 47/21](https://www.saos.org.pl/judgments/437486) | Wyrok
@@ -583,20 +591,57 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2014-10-24 | SO | [VII Pa 272/14](https://www.saos.org.pl/judgments/65614) | Uzasadnienie
 - 2014-05-29 | SO | [VII Pa 92/14](https://www.saos.org.pl/judgments/48171) | Uzasadnienie
 
-## art. 24 (292)
+## art. 24 (361)
 
+- 2026-07-23 | SO | [III AUa 103/26](https://www.saos.org.pl/judgments/550028) | Wyrok
+- 2026-06-11 | SO | [III AUa 1113/25](https://www.saos.org.pl/judgments/549488) | Wyrok
+- 2026-05-20 | SO | [III AUa 943/25](https://www.saos.org.pl/judgments/548259) | Wyrok
 - 2026-04-07 | SO | [III AUa 26/26](https://www.saos.org.pl/judgments/546030) | Wyrok
+- 2026-03-05 | SO | [III AUa 487/25](https://www.saos.org.pl/judgments/555652) | Wyrok
+- 2026-03-04 | SO | [III AUa 608/25](https://www.saos.org.pl/judgments/554496) | Wyrok
+- 2026-02-10 | SO | [III AUa 782/25](https://www.saos.org.pl/judgments/548246) | Wyrok
 - 2026-01-07 | SO | [III AUa 481/25](https://www.saos.org.pl/judgments/547690) | Wyrok
+- 2025-12-29 | SO | [III AUa 863/25](https://www.saos.org.pl/judgments/548253) | Wyrok
+- 2025-12-29 | SO | [III AUa 680/25](https://www.saos.org.pl/judgments/548238) | Wyrok
+- 2025-12-19 | SO | [III AUa 814/25](https://www.saos.org.pl/judgments/548247) | Wyrok
+- 2025-12-17 | SO | [III AUa 757/25](https://www.saos.org.pl/judgments/548244) | Wyrok
 - 2025-12-17 | SO | [III AUa 772/25](https://www.saos.org.pl/judgments/541607) | Wyrok
+- 2025-12-16 | SO | [III AUa 313/25](https://www.saos.org.pl/judgments/551490) | Wyrok
+- 2025-12-15 | SO | [III AUa 664/25](https://www.saos.org.pl/judgments/548237) | Wyrok
+- 2025-12-15 | SO | [III AUa 663/25](https://www.saos.org.pl/judgments/548236) | Wyrok
+- 2025-12-04 | SO | [III AUa 149/25](https://www.saos.org.pl/judgments/551476) | Wyrok
+- 2025-11-25 | SO | [III AUa 583/25](https://www.saos.org.pl/judgments/548233) | Wyrok
+- 2025-11-25 | SO | [III AUa 572/25](https://www.saos.org.pl/judgments/548232) | Wyrok
+- 2025-11-19 | SO | [III AUa 198/25](https://www.saos.org.pl/judgments/551481) | Wyrok
+- 2025-11-19 | SO | [III AUa 195/25](https://www.saos.org.pl/judgments/551480) | Wyrok
+- 2025-11-19 | SO | [III AUa 756/25](https://www.saos.org.pl/judgments/548243) | Wyrok
+- 2025-11-05 | SO | [III AUa 656/25](https://www.saos.org.pl/judgments/549590) | Wyrok
+- 2025-11-05 | SO | [III AUa 640/25](https://www.saos.org.pl/judgments/548235) | Wyrok
+- 2025-11-05 | SO | [III AUa 620/25](https://www.saos.org.pl/judgments/548234) | Wyrok
+- 2025-10-28 | SO | [III AUa 366/25](https://www.saos.org.pl/judgments/555232) | Wyrok
+- 2025-10-21 | SO | [III AUa 382/25](https://www.saos.org.pl/judgments/555233) | Wyrok
+- 2025-10-21 | SO | [III AUa 60/25](https://www.saos.org.pl/judgments/551513) | Wyrok
 - 2025-10-21 | SO | [III AUa 419/25](https://www.saos.org.pl/judgments/539741) | Wyrok
+- 2025-10-15 | SO | [III AUa 477/25](https://www.saos.org.pl/judgments/549586) | Wyrok
+- 2025-10-14 | SO | [III AUa 441/25](https://www.saos.org.pl/judgments/548226) | Wyrok
+- 2025-10-08 | SO | [III AUa 381/25](https://www.saos.org.pl/judgments/548222) | Wyrok
 - 2025-10-01 | SO | [III AUa 505/25](https://www.saos.org.pl/judgments/541850) | Wyrok
 - 2025-09-25 | SO | [III AUa 429/25](https://www.saos.org.pl/judgments/538049) | Wyrok
+- 2025-09-18 | SO | [III AUa 166/25](https://www.saos.org.pl/judgments/555224) | Wyrok
+- 2025-09-17 | SO | [III AUa 284/25](https://www.saos.org.pl/judgments/549578) | Wyrok
+- 2025-09-15 | SO | [III AUa 28/25](https://www.saos.org.pl/judgments/551489) | Wyrok
+- 2025-09-15 | SO | [III AUa 375/25](https://www.saos.org.pl/judgments/548221) | Wyrok
+- 2025-09-15 | SO | [III AUa 1058/25](https://www.saos.org.pl/judgments/548199) | Wyrok
 - 2025-09-03 | SO | [III AUa 317/25](https://www.saos.org.pl/judgments/541317) | Wyrok
 - 2025-08-28 | SO | [III AUa 239/25](https://www.saos.org.pl/judgments/539740) | Wyrok
 - 2025-08-26 | SO | [III AUa 125/25](https://www.saos.org.pl/judgments/539739) | Wyrok
+- 2025-08-20 | SO | [III AUa 55/25](https://www.saos.org.pl/judgments/551512) | Wyrok
+- 2025-08-14 | SO | [III AUa 275/25](https://www.saos.org.pl/judgments/548214) | Wyrok
+- 2025-08-13 | SO | [III AUa 74/25](https://www.saos.org.pl/judgments/555238) | Wyrok
 - 2025-08-13 | SO | [III AUa 449/25](https://www.saos.org.pl/judgments/533705) | Wyrok
 - 2025-07-30 | SO | [III AUa 42/25](https://www.saos.org.pl/judgments/537921) | Wyrok
 - 2025-07-16 | SO | [III AUa 32/25](https://www.saos.org.pl/judgments/532773) | Wyrok
+- 2025-07-09 | SO | [III AUa 202/25](https://www.saos.org.pl/judgments/555226) | Wyrok
 - 2025-07-07 | SO | [III AUa 147/25](https://www.saos.org.pl/judgments/542880) | Wyrok
 - 2025-07-07 | SO | [III AUa 166/25](https://www.saos.org.pl/judgments/541209) | Wyrok
 - 2025-03-12 | SO | [III AUa 347/24](https://www.saos.org.pl/judgments/531378) | Wyrok
@@ -660,14 +705,21 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2014-12-09 | SO | [III AUa 282/14](https://www.saos.org.pl/judgments/125089) | Wyrok
 - 2014-09-10 | SO | [III AUa 2664/13](https://www.saos.org.pl/judgments/63994) | Wyrok
 - 2014-05-21 | SO | [III AUa 1501/13](https://www.saos.org.pl/judgments/48108) | Wyrok
+- 2026-05-27 | SO | [III AUa 31/26](https://www.saos.org.pl/judgments/550281) | Uzasadnienie
 - 2026-01-21 | SO | [III AUa 2733/25](https://www.saos.org.pl/judgments/542130) | Uzasadnienie
 - 2025-06-11 | SO | [III AUa 631/25](https://www.saos.org.pl/judgments/541214) | Uzasadnienie
 - 2025-05-29 | SO | [III AUa 837/25](https://www.saos.org.pl/judgments/539414) | Uzasadnienie
+- 2023-04-13 | SO | [III AUa 2749/20](https://www.saos.org.pl/judgments/548940) | Uzasadnienie
+- 2026-07-24 | SO | [VII U 929/26](https://www.saos.org.pl/judgments/551782) | Wyrok
+- 2026-06-18 | SO | [VII U 546/26](https://www.saos.org.pl/judgments/548494) | Wyrok
+- 2026-06-10 | SO | [VII U 124/26](https://www.saos.org.pl/judgments/548491) | Wyrok
+- 2026-06-02 | SO | [VII U 682/26](https://www.saos.org.pl/judgments/548496) | Wyrok
 - 2026-04-23 | SO | [VII U 506/25](https://www.saos.org.pl/judgments/546611) | Wyrok
 - 2026-04-22 | SO | [VII U 1959/25](https://www.saos.org.pl/judgments/546609) | Wyrok
 - 2026-02-27 | SO | [VII U 2274/25](https://www.saos.org.pl/judgments/544422) | Wyrok
 - 2025-12-31 | SO | [VII U 1847/24](https://www.saos.org.pl/judgments/542026) | Wyrok
 - 2025-12-31 | SO | [VII U 51/25](https://www.saos.org.pl/judgments/540819) | Wyrok
+- 2025-12-18 | SO | [VII U 3297/25](https://www.saos.org.pl/judgments/556451) | Wyrok
 - 2025-12-04 | SO | [VII U 464/25](https://www.saos.org.pl/judgments/539759) | Wyrok
 - 2025-10-20 | SO | [VII U 30/25](https://www.saos.org.pl/judgments/538121) | Wyrok
 - 2025-10-14 | SO | [VII U 1939/24](https://www.saos.org.pl/judgments/536768) | Wyrok
@@ -763,8 +815,33 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2016-02-10 | SO | [V U 1050/15](https://www.saos.org.pl/judgments/216298) | Wyrok
 - 2015-12-08 | SO | [IV U 1384/15](https://www.saos.org.pl/judgments/211096) | Wyrok
 - 2015-05-28 | SO | [VIII U 3961/14](https://www.saos.org.pl/judgments/156173) | Wyrok
+- 2026-10-14 | SO | [VIII U 2518/26](https://www.saos.org.pl/judgments/554684) | Uzasadnienie
+- 2026-09-25 | SO | [VIII U 2882/26](https://www.saos.org.pl/judgments/554696) | Uzasadnienie
+- 2026-09-22 | SO | [VIII U 2259/26](https://www.saos.org.pl/judgments/553996) | Uzasadnienie
+- 2026-09-08 | SO | [VIII U 1034/26](https://www.saos.org.pl/judgments/551895) | Uzasadnienie
+- 2026-09-01 | SO | [VIII U 740/26](https://www.saos.org.pl/judgments/551305) | Uzasadnienie
+- 2026-08-26 | SO | [VIII U 2385/26](https://www.saos.org.pl/judgments/551286) | Uzasadnienie
+- 2026-08-24 | SO | [VIII U 998/26](https://www.saos.org.pl/judgments/551313) | Uzasadnienie
+- 2026-08-20 | SO | [VIII U 2344/26](https://www.saos.org.pl/judgments/550495) | Uzasadnienie
+- 2026-08-18 | SO | [VIII U 2388/26](https://www.saos.org.pl/judgments/550496) | Uzasadnienie
+- 2026-08-17 | SO | [VIII U 2202/26](https://www.saos.org.pl/judgments/550492) | Uzasadnienie
+- 2026-08-05 | SO | [IV U 709/26](https://www.saos.org.pl/judgments/552268) | Uzasadnienie
+- 2026-08-03 | SO | [IV U 843/26](https://www.saos.org.pl/judgments/552269) | Uzasadnienie
+- 2026-08-03 | SO | [VIII U 1980/26](https://www.saos.org.pl/judgments/550489) | Uzasadnienie
+- 2026-08-03 | SO | [VIII U 1717/26](https://www.saos.org.pl/judgments/550485) | Uzasadnienie
+- 2026-07-21 | SO | [IV U 743/26](https://www.saos.org.pl/judgments/553001) | Uzasadnienie
+- 2026-07-20 | SO | [IV U 777/26](https://www.saos.org.pl/judgments/550402) | Uzasadnienie
+- 2026-07-15 | SO | [VIII U 187/26](https://www.saos.org.pl/judgments/550486) | Uzasadnienie
+- 2026-05-20 | SO | [VIII U 2758/25](https://www.saos.org.pl/judgments/551176) | Uzasadnienie
+- 2026-03-16 | SO | [VIII U 1947/25](https://www.saos.org.pl/judgments/548876) | Uzasadnienie
+- 2026-03-04 | SO | [VIII U 3050/25](https://www.saos.org.pl/judgments/548771) | Uzasadnienie
 - 2026-02-11 | SO | [IV U 20/26](https://www.saos.org.pl/judgments/542943) | Uzasadnienie
+- 2026-01-29 | SO | [VIII U 2469/25](https://www.saos.org.pl/judgments/548609) | Uzasadnienie
 - 2026-01-29 | SO | [IV U 404/25](https://www.saos.org.pl/judgments/542275) | Uzasadnienie
+- 2026-01-05 | SO | [VIII U 2825/25](https://www.saos.org.pl/judgments/548626) | Uzasadnienie
+- 2025-12-15 | SO | [VIII U 2757/25](https://www.saos.org.pl/judgments/548623) | Uzasadnienie
+- 2025-12-10 | SO | [VIII U 1766/24](https://www.saos.org.pl/judgments/548582) | Uzasadnienie
+- 2025-10-30 | SO | [VIII U 2180/25](https://www.saos.org.pl/judgments/553993) | Uzasadnienie
 - 2025-09-11 | SO | [VIII U 1965/25](https://www.saos.org.pl/judgments/535298) | Uzasadnienie
 - 2025-09-03 | SO | [VIII U 1392/25](https://www.saos.org.pl/judgments/535293) | Uzasadnienie
 - 2025-08-07 | SO | [IV U 576/25](https://www.saos.org.pl/judgments/535941) | Uzasadnienie
@@ -878,8 +955,9 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2016-05-05 | SO | [VIII U 2671/15](https://www.saos.org.pl/judgments/223416) | Zarządzenie
 - 2016-02-16 | SO | [VIII U 15/15](https://www.saos.org.pl/judgments/205013) | Zarządzenie
 
-## art. 25 (27)
+## art. 25 (28)
 
+- 2025-09-15 | SO | [III AUa 1058/25](https://www.saos.org.pl/judgments/548199) | Wyrok
 - 2022-06-30 | SO | [III AUa 234/22](https://www.saos.org.pl/judgments/483373) | Wyrok
 - 2022-06-23 | SO | [III AUa 1407/20](https://www.saos.org.pl/judgments/525748) | Wyrok
 - 2019-05-15 | SO | [III AUa 77/19](https://www.saos.org.pl/judgments/383706) | Wyrok
@@ -908,20 +986,33 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2016-05-16 | SO | [VIII U 2021/15](https://www.saos.org.pl/judgments/226139) | Uzasadnienie
 - 2016-02-16 | SO | [VIII U 15/15](https://www.saos.org.pl/judgments/205013) | Zarządzenie
 
-## art. 26 (282)
+## art. 26 (317)
 
 - 1997-09-05 | SN | [I PKN 195/97](https://www.saos.org.pl/judgments/77772) | Wyrok ★
 - 1997-04-17 | SN | [I PKN 110/97](https://www.saos.org.pl/judgments/77575) | Wyrok ★
 - 1996-03-28 | SN | [I PRN 1/96](https://www.saos.org.pl/judgments/77119) | Wyrok ★
+- 2026-07-23 | SO | [III AUa 103/26](https://www.saos.org.pl/judgments/550028) | Wyrok
+- 2026-06-11 | SO | [III AUa 1113/25](https://www.saos.org.pl/judgments/549488) | Wyrok
+- 2026-05-20 | SO | [III AUa 943/25](https://www.saos.org.pl/judgments/548259) | Wyrok
+- 2026-05-13 | SO | [III AUa 713/25](https://www.saos.org.pl/judgments/557142) | Wyrok
 - 2026-04-07 | SO | [III AUa 26/26](https://www.saos.org.pl/judgments/546030) | Wyrok
+- 2026-03-05 | SO | [III AUa 487/25](https://www.saos.org.pl/judgments/555652) | Wyrok
 - 2026-01-07 | SO | [III AUa 481/25](https://www.saos.org.pl/judgments/547690) | Wyrok
+- 2025-12-16 | SO | [III AUa 313/25](https://www.saos.org.pl/judgments/551490) | Wyrok
+- 2025-12-04 | SO | [III AUa 149/25](https://www.saos.org.pl/judgments/551476) | Wyrok
+- 2025-11-19 | SO | [III AUa 195/25](https://www.saos.org.pl/judgments/551480) | Wyrok
+- 2025-10-28 | SO | [III AUa 366/25](https://www.saos.org.pl/judgments/555232) | Wyrok
+- 2025-10-21 | SO | [III AUa 382/25](https://www.saos.org.pl/judgments/555233) | Wyrok
 - 2025-10-21 | SO | [III AUa 419/25](https://www.saos.org.pl/judgments/539741) | Wyrok
 - 2025-10-01 | SO | [III AUa 505/25](https://www.saos.org.pl/judgments/541850) | Wyrok
+- 2025-09-18 | SO | [III AUa 166/25](https://www.saos.org.pl/judgments/555224) | Wyrok
 - 2025-09-03 | SO | [III AUa 317/25](https://www.saos.org.pl/judgments/541317) | Wyrok
 - 2025-08-28 | SO | [III AUa 239/25](https://www.saos.org.pl/judgments/539740) | Wyrok
 - 2025-08-26 | SO | [III AUa 125/25](https://www.saos.org.pl/judgments/539739) | Wyrok
+- 2025-08-20 | SO | [III AUa 55/25](https://www.saos.org.pl/judgments/551512) | Wyrok
 - 2025-08-13 | SO | [III AUa 449/25](https://www.saos.org.pl/judgments/533705) | Wyrok
 - 2025-07-16 | SO | [III AUa 32/25](https://www.saos.org.pl/judgments/532773) | Wyrok
+- 2025-07-09 | SO | [III AUa 202/25](https://www.saos.org.pl/judgments/555226) | Wyrok
 - 2025-07-07 | SO | [III AUa 147/25](https://www.saos.org.pl/judgments/542880) | Wyrok
 - 2025-07-07 | SO | [III AUa 166/25](https://www.saos.org.pl/judgments/541209) | Wyrok
 - 2025-03-12 | SO | [III AUa 347/24](https://www.saos.org.pl/judgments/531378) | Wyrok
@@ -997,8 +1088,14 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2014-08-21 | SO | [III APa 20/14](https://www.saos.org.pl/judgments/63989) | Wyrok
 - 2014-05-21 | SO | [III AUa 1501/13](https://www.saos.org.pl/judgments/48108) | Wyrok
 - 2014-04-09 | SO | [III AUa 122/14](https://www.saos.org.pl/judgments/43679) | Wyrok
+- 2026-05-27 | SO | [III AUa 31/26](https://www.saos.org.pl/judgments/550281) | Uzasadnienie
 - 2025-07-10 | SO | [III AUa 1106/25](https://www.saos.org.pl/judgments/539340) | Uzasadnienie
 - 2023-05-22 | SO | [III AUa 1452/21](https://www.saos.org.pl/judgments/521367) | Uzasadnienie
+- 2023-04-13 | SO | [III AUa 2749/20](https://www.saos.org.pl/judgments/548940) | Uzasadnienie
+- 2026-07-24 | SO | [VII U 929/26](https://www.saos.org.pl/judgments/551782) | Wyrok
+- 2026-06-18 | SO | [VII U 546/26](https://www.saos.org.pl/judgments/548494) | Wyrok
+- 2026-06-10 | SO | [VII U 124/26](https://www.saos.org.pl/judgments/548491) | Wyrok
+- 2026-06-02 | SO | [VII U 682/26](https://www.saos.org.pl/judgments/548496) | Wyrok
 - 2026-04-22 | SO | [VII U 1959/25](https://www.saos.org.pl/judgments/546609) | Wyrok
 - 2026-02-27 | SO | [VII U 2274/25](https://www.saos.org.pl/judgments/544422) | Wyrok
 - 2025-12-31 | SO | [VII U 1847/24](https://www.saos.org.pl/judgments/542026) | Wyrok
@@ -1086,8 +1183,24 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2015-05-07 | SO | [IV Ka 348/15](https://www.saos.org.pl/judgments/154590) | Wyrok
 - 2014-01-14 | SO | [V U 1054/13](https://www.saos.org.pl/judgments/35650) | Wyrok
 - 2013-11-15 | SO | [V U 1123/13](https://www.saos.org.pl/judgments/32321) | Wyrok
+- 2026-10-14 | SO | [VIII U 2518/26](https://www.saos.org.pl/judgments/554684) | Uzasadnienie
+- 2026-09-25 | SO | [VIII U 2882/26](https://www.saos.org.pl/judgments/554696) | Uzasadnienie
+- 2026-09-22 | SO | [VIII U 2259/26](https://www.saos.org.pl/judgments/553996) | Uzasadnienie
+- 2026-09-01 | SO | [VIII U 740/26](https://www.saos.org.pl/judgments/551305) | Uzasadnienie
+- 2026-08-05 | SO | [IV U 709/26](https://www.saos.org.pl/judgments/552268) | Uzasadnienie
+- 2026-08-03 | SO | [IV U 843/26](https://www.saos.org.pl/judgments/552269) | Uzasadnienie
+- 2026-08-03 | SO | [VIII U 1980/26](https://www.saos.org.pl/judgments/550489) | Uzasadnienie
+- 2026-08-03 | SO | [VIII U 1717/26](https://www.saos.org.pl/judgments/550485) | Uzasadnienie
+- 2026-07-21 | SO | [IV U 743/26](https://www.saos.org.pl/judgments/553001) | Uzasadnienie
+- 2026-07-20 | SO | [IV U 777/26](https://www.saos.org.pl/judgments/550402) | Uzasadnienie
+- 2026-03-16 | SO | [VIII U 1947/25](https://www.saos.org.pl/judgments/548876) | Uzasadnienie
+- 2026-03-04 | SO | [VIII U 3050/25](https://www.saos.org.pl/judgments/548771) | Uzasadnienie
 - 2026-02-11 | SO | [IV U 20/26](https://www.saos.org.pl/judgments/542943) | Uzasadnienie
 - 2026-01-29 | SO | [IV U 404/25](https://www.saos.org.pl/judgments/542275) | Uzasadnienie
+- 2026-01-05 | SO | [VIII U 2825/25](https://www.saos.org.pl/judgments/548626) | Uzasadnienie
+- 2025-12-15 | SO | [VIII U 2757/25](https://www.saos.org.pl/judgments/548623) | Uzasadnienie
+- 2025-12-10 | SO | [VIII U 1766/24](https://www.saos.org.pl/judgments/548582) | Uzasadnienie
+- 2025-10-30 | SO | [VIII U 2180/25](https://www.saos.org.pl/judgments/553993) | Uzasadnienie
 - 2025-09-11 | SO | [VIII U 1965/25](https://www.saos.org.pl/judgments/535298) | Uzasadnienie
 - 2025-09-03 | SO | [VIII U 1392/25](https://www.saos.org.pl/judgments/535293) | Uzasadnienie
 - 2025-08-07 | SO | [IV U 576/25](https://www.saos.org.pl/judgments/535941) | Uzasadnienie
@@ -1256,13 +1369,35 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2018-04-23 | SO | [III AUa 921/16](https://www.saos.org.pl/judgments/351814) | Wyrok
 - 2016-08-18 | SO | [VIII Pa 43/16](https://www.saos.org.pl/judgments/246296) | Uzasadnienie
 
-## art. 34 (20)
+## art. 34 (42)
 
 - 1998-01-07 | SN | [III ZP 47/97](https://www.saos.org.pl/judgments/78046) | Uchwała ★
 - 1996-09-06 | SN | [KAS 1/96](https://www.saos.org.pl/judgments/77238) | Postanowienie
+- 2026-02-10 | SO | [III AUa 782/25](https://www.saos.org.pl/judgments/548246) | Wyrok
+- 2025-12-29 | SO | [III AUa 863/25](https://www.saos.org.pl/judgments/548253) | Wyrok
+- 2025-12-29 | SO | [III AUa 680/25](https://www.saos.org.pl/judgments/548238) | Wyrok
+- 2025-12-19 | SO | [III AUa 814/25](https://www.saos.org.pl/judgments/548247) | Wyrok
+- 2025-12-17 | SO | [III AUa 757/25](https://www.saos.org.pl/judgments/548244) | Wyrok
 - 2025-12-17 | SO | [III AUa 772/25](https://www.saos.org.pl/judgments/541607) | Wyrok
+- 2025-12-15 | SO | [III AUa 664/25](https://www.saos.org.pl/judgments/548237) | Wyrok
+- 2025-12-15 | SO | [III AUa 663/25](https://www.saos.org.pl/judgments/548236) | Wyrok
+- 2025-11-25 | SO | [III AUa 583/25](https://www.saos.org.pl/judgments/548233) | Wyrok
+- 2025-11-25 | SO | [III AUa 572/25](https://www.saos.org.pl/judgments/548232) | Wyrok
 - 2025-11-21 | SO | [III AUa 147/25](https://www.saos.org.pl/judgments/538755) | Wyrok
+- 2025-11-19 | SO | [III AUa 756/25](https://www.saos.org.pl/judgments/548243) | Wyrok
+- 2025-11-05 | SO | [III AUa 656/25](https://www.saos.org.pl/judgments/549590) | Wyrok
+- 2025-11-05 | SO | [III AUa 640/25](https://www.saos.org.pl/judgments/548235) | Wyrok
+- 2025-11-05 | SO | [III AUa 620/25](https://www.saos.org.pl/judgments/548234) | Wyrok
+- 2025-10-21 | SO | [III AUa 60/25](https://www.saos.org.pl/judgments/551513) | Wyrok
+- 2025-10-15 | SO | [III AUa 477/25](https://www.saos.org.pl/judgments/549586) | Wyrok
+- 2025-10-14 | SO | [III AUa 441/25](https://www.saos.org.pl/judgments/548226) | Wyrok
+- 2025-10-08 | SO | [III AUa 381/25](https://www.saos.org.pl/judgments/548222) | Wyrok
 - 2025-09-25 | SO | [III AUa 429/25](https://www.saos.org.pl/judgments/538049) | Wyrok
+- 2025-09-17 | SO | [III AUa 284/25](https://www.saos.org.pl/judgments/549578) | Wyrok
+- 2025-09-15 | SO | [III AUa 28/25](https://www.saos.org.pl/judgments/551489) | Wyrok
+- 2025-09-15 | SO | [III AUa 375/25](https://www.saos.org.pl/judgments/548221) | Wyrok
+- 2025-08-20 | SO | [III AUa 55/25](https://www.saos.org.pl/judgments/551512) | Wyrok
+- 2025-08-14 | SO | [III AUa 275/25](https://www.saos.org.pl/judgments/548214) | Wyrok
 - 2025-07-30 | SO | [III AUa 42/25](https://www.saos.org.pl/judgments/537921) | Wyrok
 - 2017-03-30 | SO | [III AUa 1590/16](https://www.saos.org.pl/judgments/289135) | Wyrok
 - 2016-05-24 | SO | [III AUa 1719/15](https://www.saos.org.pl/judgments/236896) | Wyrok
@@ -1341,20 +1476,59 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 
 - 2015-05-07 | SO | [VII Pa 16/15](https://www.saos.org.pl/judgments/153026) | Uzasadnienie
 
-## art. 46 (325)
+## art. 46 (396)
 
+- 2026-07-23 | SO | [III AUa 103/26](https://www.saos.org.pl/judgments/550028) | Wyrok
+- 2026-06-11 | SO | [III AUa 1113/25](https://www.saos.org.pl/judgments/549488) | Wyrok
+- 2026-05-20 | SO | [III AUa 943/25](https://www.saos.org.pl/judgments/548259) | Wyrok
+- 2026-05-13 | SO | [III AUa 713/25](https://www.saos.org.pl/judgments/557142) | Wyrok
 - 2026-04-07 | SO | [III AUa 26/26](https://www.saos.org.pl/judgments/546030) | Wyrok
+- 2026-03-05 | SO | [III AUa 487/25](https://www.saos.org.pl/judgments/555652) | Wyrok
+- 2026-03-04 | SO | [III AUa 608/25](https://www.saos.org.pl/judgments/554496) | Wyrok
+- 2026-02-10 | SO | [III AUa 782/25](https://www.saos.org.pl/judgments/548246) | Wyrok
 - 2026-01-07 | SO | [III AUa 481/25](https://www.saos.org.pl/judgments/547690) | Wyrok
+- 2025-12-29 | SO | [III AUa 863/25](https://www.saos.org.pl/judgments/548253) | Wyrok
+- 2025-12-29 | SO | [III AUa 680/25](https://www.saos.org.pl/judgments/548238) | Wyrok
+- 2025-12-19 | SO | [III AUa 814/25](https://www.saos.org.pl/judgments/548247) | Wyrok
+- 2025-12-17 | SO | [III AUa 757/25](https://www.saos.org.pl/judgments/548244) | Wyrok
 - 2025-12-17 | SO | [III AUa 772/25](https://www.saos.org.pl/judgments/541607) | Wyrok
+- 2025-12-16 | SO | [III AUa 313/25](https://www.saos.org.pl/judgments/551490) | Wyrok
+- 2025-12-15 | SO | [III AUa 664/25](https://www.saos.org.pl/judgments/548237) | Wyrok
+- 2025-12-15 | SO | [III AUa 663/25](https://www.saos.org.pl/judgments/548236) | Wyrok
+- 2025-12-04 | SO | [III AUa 149/25](https://www.saos.org.pl/judgments/551476) | Wyrok
+- 2025-11-25 | SO | [III AUa 583/25](https://www.saos.org.pl/judgments/548233) | Wyrok
+- 2025-11-25 | SO | [III AUa 572/25](https://www.saos.org.pl/judgments/548232) | Wyrok
+- 2025-11-19 | SO | [III AUa 198/25](https://www.saos.org.pl/judgments/551481) | Wyrok
+- 2025-11-19 | SO | [III AUa 195/25](https://www.saos.org.pl/judgments/551480) | Wyrok
+- 2025-11-19 | SO | [III AUa 756/25](https://www.saos.org.pl/judgments/548243) | Wyrok
+- 2025-11-05 | SO | [III AUa 656/25](https://www.saos.org.pl/judgments/549590) | Wyrok
+- 2025-11-05 | SO | [III AUa 640/25](https://www.saos.org.pl/judgments/548235) | Wyrok
+- 2025-11-05 | SO | [III AUa 620/25](https://www.saos.org.pl/judgments/548234) | Wyrok
+- 2025-10-28 | SO | [III AUa 366/25](https://www.saos.org.pl/judgments/555232) | Wyrok
+- 2025-10-21 | SO | [III AUa 382/25](https://www.saos.org.pl/judgments/555233) | Wyrok
+- 2025-10-21 | SO | [III AUa 60/25](https://www.saos.org.pl/judgments/551513) | Wyrok
 - 2025-10-21 | SO | [III AUa 419/25](https://www.saos.org.pl/judgments/539741) | Wyrok
+- 2025-10-15 | SO | [III AUa 477/25](https://www.saos.org.pl/judgments/549586) | Wyrok
+- 2025-10-14 | SO | [III AUa 441/25](https://www.saos.org.pl/judgments/548226) | Wyrok
+- 2025-10-08 | SO | [III AUa 381/25](https://www.saos.org.pl/judgments/548222) | Wyrok
 - 2025-10-01 | SO | [III AUa 505/25](https://www.saos.org.pl/judgments/541850) | Wyrok
 - 2025-09-25 | SO | [III AUa 429/25](https://www.saos.org.pl/judgments/538049) | Wyrok
+- 2025-09-24 | SO | [III AUa 839/23](https://www.saos.org.pl/judgments/548250) | Wyrok
+- 2025-09-18 | SO | [III AUa 166/25](https://www.saos.org.pl/judgments/555224) | Wyrok
+- 2025-09-17 | SO | [III AUa 284/25](https://www.saos.org.pl/judgments/549578) | Wyrok
+- 2025-09-15 | SO | [III AUa 28/25](https://www.saos.org.pl/judgments/551489) | Wyrok
+- 2025-09-15 | SO | [III AUa 375/25](https://www.saos.org.pl/judgments/548221) | Wyrok
+- 2025-09-15 | SO | [III AUa 1058/25](https://www.saos.org.pl/judgments/548199) | Wyrok
 - 2025-09-03 | SO | [III AUa 317/25](https://www.saos.org.pl/judgments/541317) | Wyrok
 - 2025-08-28 | SO | [III AUa 239/25](https://www.saos.org.pl/judgments/539740) | Wyrok
 - 2025-08-26 | SO | [III AUa 125/25](https://www.saos.org.pl/judgments/539739) | Wyrok
+- 2025-08-20 | SO | [III AUa 55/25](https://www.saos.org.pl/judgments/551512) | Wyrok
+- 2025-08-14 | SO | [III AUa 275/25](https://www.saos.org.pl/judgments/548214) | Wyrok
+- 2025-08-13 | SO | [III AUa 74/25](https://www.saos.org.pl/judgments/555238) | Wyrok
 - 2025-08-13 | SO | [III AUa 449/25](https://www.saos.org.pl/judgments/533705) | Wyrok
 - 2025-07-30 | SO | [III AUa 42/25](https://www.saos.org.pl/judgments/537921) | Wyrok
 - 2025-07-16 | SO | [III AUa 32/25](https://www.saos.org.pl/judgments/532773) | Wyrok
+- 2025-07-09 | SO | [III AUa 202/25](https://www.saos.org.pl/judgments/555226) | Wyrok
 - 2025-07-07 | SO | [III AUa 147/25](https://www.saos.org.pl/judgments/542880) | Wyrok
 - 2025-07-07 | SO | [III AUa 166/25](https://www.saos.org.pl/judgments/541209) | Wyrok
 - 2025-03-12 | SO | [III AUa 347/24](https://www.saos.org.pl/judgments/531378) | Wyrok
@@ -1439,16 +1613,23 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2014-09-10 | SO | [III AUa 2664/13](https://www.saos.org.pl/judgments/63994) | Wyrok
 - 2014-05-21 | SO | [III AUa 1501/13](https://www.saos.org.pl/judgments/48108) | Wyrok
 - 2014-04-09 | SO | [III AUa 122/14](https://www.saos.org.pl/judgments/43679) | Wyrok
+- 2026-05-27 | SO | [III AUa 31/26](https://www.saos.org.pl/judgments/550281) | Uzasadnienie
 - 2026-01-21 | SO | [III AUa 2733/25](https://www.saos.org.pl/judgments/542130) | Uzasadnienie
 - 2025-07-10 | SO | [III AUa 1106/25](https://www.saos.org.pl/judgments/539340) | Uzasadnienie
 - 2025-06-11 | SO | [III AUa 631/25](https://www.saos.org.pl/judgments/541214) | Uzasadnienie
 - 2025-05-29 | SO | [III AUa 837/25](https://www.saos.org.pl/judgments/539414) | Uzasadnienie
 - 2023-05-22 | SO | [III AUa 1452/21](https://www.saos.org.pl/judgments/521367) | Uzasadnienie
+- 2023-04-13 | SO | [III AUa 2749/20](https://www.saos.org.pl/judgments/548940) | Uzasadnienie
+- 2026-07-24 | SO | [VII U 929/26](https://www.saos.org.pl/judgments/551782) | Wyrok
+- 2026-06-18 | SO | [VII U 546/26](https://www.saos.org.pl/judgments/548494) | Wyrok
+- 2026-06-10 | SO | [VII U 124/26](https://www.saos.org.pl/judgments/548491) | Wyrok
+- 2026-06-02 | SO | [VII U 682/26](https://www.saos.org.pl/judgments/548496) | Wyrok
 - 2026-04-23 | SO | [VII U 506/25](https://www.saos.org.pl/judgments/546611) | Wyrok
 - 2026-04-22 | SO | [VII U 1959/25](https://www.saos.org.pl/judgments/546609) | Wyrok
 - 2026-02-27 | SO | [VII U 2274/25](https://www.saos.org.pl/judgments/544422) | Wyrok
 - 2025-12-31 | SO | [VII U 1847/24](https://www.saos.org.pl/judgments/542026) | Wyrok
 - 2025-12-31 | SO | [VII U 51/25](https://www.saos.org.pl/judgments/540819) | Wyrok
+- 2025-12-18 | SO | [VII U 3297/25](https://www.saos.org.pl/judgments/556451) | Wyrok
 - 2025-12-04 | SO | [VII U 464/25](https://www.saos.org.pl/judgments/539759) | Wyrok
 - 2025-10-20 | SO | [VII U 30/25](https://www.saos.org.pl/judgments/538121) | Wyrok
 - 2025-10-14 | SO | [VII U 1939/24](https://www.saos.org.pl/judgments/536768) | Wyrok
@@ -1549,9 +1730,34 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2015-05-28 | SO | [VIII U 3961/14](https://www.saos.org.pl/judgments/156173) | Wyrok
 - 2014-01-14 | SO | [V U 1054/13](https://www.saos.org.pl/judgments/35650) | Wyrok
 - 2013-11-15 | SO | [V U 1123/13](https://www.saos.org.pl/judgments/32321) | Wyrok
+- 2026-10-14 | SO | [VIII U 2518/26](https://www.saos.org.pl/judgments/554684) | Uzasadnienie
+- 2026-09-25 | SO | [VIII U 2882/26](https://www.saos.org.pl/judgments/554696) | Uzasadnienie
+- 2026-09-22 | SO | [VIII U 2259/26](https://www.saos.org.pl/judgments/553996) | Uzasadnienie
+- 2026-09-08 | SO | [VIII U 1034/26](https://www.saos.org.pl/judgments/551895) | Uzasadnienie
+- 2026-09-01 | SO | [VIII U 740/26](https://www.saos.org.pl/judgments/551305) | Uzasadnienie
+- 2026-08-26 | SO | [VIII U 2385/26](https://www.saos.org.pl/judgments/551286) | Uzasadnienie
+- 2026-08-24 | SO | [VIII U 998/26](https://www.saos.org.pl/judgments/551313) | Uzasadnienie
+- 2026-08-20 | SO | [VIII U 2344/26](https://www.saos.org.pl/judgments/550495) | Uzasadnienie
+- 2026-08-18 | SO | [VIII U 2388/26](https://www.saos.org.pl/judgments/550496) | Uzasadnienie
+- 2026-08-17 | SO | [VIII U 2202/26](https://www.saos.org.pl/judgments/550492) | Uzasadnienie
+- 2026-08-05 | SO | [IV U 709/26](https://www.saos.org.pl/judgments/552268) | Uzasadnienie
+- 2026-08-03 | SO | [IV U 843/26](https://www.saos.org.pl/judgments/552269) | Uzasadnienie
+- 2026-08-03 | SO | [VIII U 1980/26](https://www.saos.org.pl/judgments/550489) | Uzasadnienie
+- 2026-08-03 | SO | [VIII U 1717/26](https://www.saos.org.pl/judgments/550485) | Uzasadnienie
+- 2026-07-21 | SO | [IV U 743/26](https://www.saos.org.pl/judgments/553001) | Uzasadnienie
+- 2026-07-20 | SO | [IV U 777/26](https://www.saos.org.pl/judgments/550402) | Uzasadnienie
+- 2026-07-15 | SO | [VIII U 187/26](https://www.saos.org.pl/judgments/550486) | Uzasadnienie
+- 2026-05-20 | SO | [VIII U 2758/25](https://www.saos.org.pl/judgments/551176) | Uzasadnienie
+- 2026-03-16 | SO | [VIII U 1947/25](https://www.saos.org.pl/judgments/548876) | Uzasadnienie
+- 2026-03-04 | SO | [VIII U 3050/25](https://www.saos.org.pl/judgments/548771) | Uzasadnienie
 - 2026-02-11 | SO | [IV U 20/26](https://www.saos.org.pl/judgments/542943) | Uzasadnienie
+- 2026-01-29 | SO | [VIII U 2469/25](https://www.saos.org.pl/judgments/548609) | Uzasadnienie
 - 2026-01-29 | SO | [IV U 404/25](https://www.saos.org.pl/judgments/542275) | Uzasadnienie
+- 2026-01-05 | SO | [VIII U 2825/25](https://www.saos.org.pl/judgments/548626) | Uzasadnienie
+- 2025-12-15 | SO | [VIII U 2757/25](https://www.saos.org.pl/judgments/548623) | Uzasadnienie
+- 2025-12-10 | SO | [VIII U 1766/24](https://www.saos.org.pl/judgments/548582) | Uzasadnienie
 - 2025-11-26 | SO | [VIII U 1520/25](https://www.saos.org.pl/judgments/542487) | Uzasadnienie
+- 2025-10-30 | SO | [VIII U 2180/25](https://www.saos.org.pl/judgments/553993) | Uzasadnienie
 - 2025-09-11 | SO | [VIII U 1965/25](https://www.saos.org.pl/judgments/535298) | Uzasadnienie
 - 2025-09-03 | SO | [VIII U 1392/25](https://www.saos.org.pl/judgments/535293) | Uzasadnienie
 - 2025-08-07 | SO | [IV U 576/25](https://www.saos.org.pl/judgments/535941) | Uzasadnienie
@@ -1669,8 +1875,9 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2016-05-05 | SO | [VIII U 2671/15](https://www.saos.org.pl/judgments/223416) | Zarządzenie
 - 2016-02-16 | SO | [VIII U 15/15](https://www.saos.org.pl/judgments/205013) | Zarządzenie
 
-## art. 47 (8)
+## art. 47 (18)
 
+- 2025-09-24 | SO | [III AUa 839/23](https://www.saos.org.pl/judgments/548250) | Wyrok
 - 2025-07-07 | SO | [III AUa 147/25](https://www.saos.org.pl/judgments/542880) | Wyrok
 - 2020-09-16 | SO | [III AUa 509/17](https://www.saos.org.pl/judgments/425706) | Wyrok
 - 2017-06-08 | SO | [III AUa 624/16](https://www.saos.org.pl/judgments/300818) | Wyrok
@@ -1678,6 +1885,15 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2026-04-23 | SO | [VII U 506/25](https://www.saos.org.pl/judgments/546611) | Wyrok
 - 2025-09-30 | SO | [VII U 1159/24](https://www.saos.org.pl/judgments/536581) | Wyrok
 - 2014-01-14 | SO | [V U 1054/13](https://www.saos.org.pl/judgments/35650) | Wyrok
+- 2026-09-08 | SO | [VIII U 1034/26](https://www.saos.org.pl/judgments/551895) | Uzasadnienie
+- 2026-08-26 | SO | [VIII U 2385/26](https://www.saos.org.pl/judgments/551286) | Uzasadnienie
+- 2026-08-24 | SO | [VIII U 998/26](https://www.saos.org.pl/judgments/551313) | Uzasadnienie
+- 2026-08-20 | SO | [VIII U 2344/26](https://www.saos.org.pl/judgments/550495) | Uzasadnienie
+- 2026-08-18 | SO | [VIII U 2388/26](https://www.saos.org.pl/judgments/550496) | Uzasadnienie
+- 2026-08-17 | SO | [VIII U 2202/26](https://www.saos.org.pl/judgments/550492) | Uzasadnienie
+- 2026-07-15 | SO | [VIII U 187/26](https://www.saos.org.pl/judgments/550486) | Uzasadnienie
+- 2026-05-20 | SO | [VIII U 2758/25](https://www.saos.org.pl/judgments/551176) | Uzasadnienie
+- 2026-01-29 | SO | [VIII U 2469/25](https://www.saos.org.pl/judgments/548609) | Uzasadnienie
 - 2025-11-26 | SO | [VIII U 1520/25](https://www.saos.org.pl/judgments/542487) | Uzasadnienie
 
 ## art. 48 (5)
@@ -1693,20 +1909,59 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2021-03-30 | SO | [III AUa 934/20](https://www.saos.org.pl/judgments/440491) | Wyrok
 - 2017-03-30 | SO | [III AUa 1590/16](https://www.saos.org.pl/judgments/289135) | Wyrok
 
-## art. 50 (332)
+## art. 50 (403)
 
+- 2026-07-23 | SO | [III AUa 103/26](https://www.saos.org.pl/judgments/550028) | Wyrok
+- 2026-06-11 | SO | [III AUa 1113/25](https://www.saos.org.pl/judgments/549488) | Wyrok
+- 2026-05-20 | SO | [III AUa 943/25](https://www.saos.org.pl/judgments/548259) | Wyrok
+- 2026-05-13 | SO | [III AUa 713/25](https://www.saos.org.pl/judgments/557142) | Wyrok
 - 2026-04-07 | SO | [III AUa 26/26](https://www.saos.org.pl/judgments/546030) | Wyrok
+- 2026-03-05 | SO | [III AUa 487/25](https://www.saos.org.pl/judgments/555652) | Wyrok
+- 2026-03-04 | SO | [III AUa 608/25](https://www.saos.org.pl/judgments/554496) | Wyrok
+- 2026-02-10 | SO | [III AUa 782/25](https://www.saos.org.pl/judgments/548246) | Wyrok
 - 2026-01-07 | SO | [III AUa 481/25](https://www.saos.org.pl/judgments/547690) | Wyrok
+- 2025-12-29 | SO | [III AUa 863/25](https://www.saos.org.pl/judgments/548253) | Wyrok
+- 2025-12-29 | SO | [III AUa 680/25](https://www.saos.org.pl/judgments/548238) | Wyrok
+- 2025-12-19 | SO | [III AUa 814/25](https://www.saos.org.pl/judgments/548247) | Wyrok
+- 2025-12-17 | SO | [III AUa 757/25](https://www.saos.org.pl/judgments/548244) | Wyrok
 - 2025-12-17 | SO | [III AUa 772/25](https://www.saos.org.pl/judgments/541607) | Wyrok
+- 2025-12-16 | SO | [III AUa 313/25](https://www.saos.org.pl/judgments/551490) | Wyrok
+- 2025-12-15 | SO | [III AUa 664/25](https://www.saos.org.pl/judgments/548237) | Wyrok
+- 2025-12-15 | SO | [III AUa 663/25](https://www.saos.org.pl/judgments/548236) | Wyrok
+- 2025-12-04 | SO | [III AUa 149/25](https://www.saos.org.pl/judgments/551476) | Wyrok
+- 2025-11-25 | SO | [III AUa 583/25](https://www.saos.org.pl/judgments/548233) | Wyrok
+- 2025-11-25 | SO | [III AUa 572/25](https://www.saos.org.pl/judgments/548232) | Wyrok
+- 2025-11-19 | SO | [III AUa 198/25](https://www.saos.org.pl/judgments/551481) | Wyrok
+- 2025-11-19 | SO | [III AUa 195/25](https://www.saos.org.pl/judgments/551480) | Wyrok
+- 2025-11-19 | SO | [III AUa 756/25](https://www.saos.org.pl/judgments/548243) | Wyrok
+- 2025-11-05 | SO | [III AUa 656/25](https://www.saos.org.pl/judgments/549590) | Wyrok
+- 2025-11-05 | SO | [III AUa 640/25](https://www.saos.org.pl/judgments/548235) | Wyrok
+- 2025-11-05 | SO | [III AUa 620/25](https://www.saos.org.pl/judgments/548234) | Wyrok
+- 2025-10-28 | SO | [III AUa 366/25](https://www.saos.org.pl/judgments/555232) | Wyrok
+- 2025-10-21 | SO | [III AUa 382/25](https://www.saos.org.pl/judgments/555233) | Wyrok
+- 2025-10-21 | SO | [III AUa 60/25](https://www.saos.org.pl/judgments/551513) | Wyrok
 - 2025-10-21 | SO | [III AUa 419/25](https://www.saos.org.pl/judgments/539741) | Wyrok
+- 2025-10-15 | SO | [III AUa 477/25](https://www.saos.org.pl/judgments/549586) | Wyrok
+- 2025-10-14 | SO | [III AUa 441/25](https://www.saos.org.pl/judgments/548226) | Wyrok
+- 2025-10-08 | SO | [III AUa 381/25](https://www.saos.org.pl/judgments/548222) | Wyrok
 - 2025-10-01 | SO | [III AUa 505/25](https://www.saos.org.pl/judgments/541850) | Wyrok
 - 2025-09-25 | SO | [III AUa 429/25](https://www.saos.org.pl/judgments/538049) | Wyrok
+- 2025-09-24 | SO | [III AUa 839/23](https://www.saos.org.pl/judgments/548250) | Wyrok
+- 2025-09-18 | SO | [III AUa 166/25](https://www.saos.org.pl/judgments/555224) | Wyrok
+- 2025-09-17 | SO | [III AUa 284/25](https://www.saos.org.pl/judgments/549578) | Wyrok
+- 2025-09-15 | SO | [III AUa 28/25](https://www.saos.org.pl/judgments/551489) | Wyrok
+- 2025-09-15 | SO | [III AUa 375/25](https://www.saos.org.pl/judgments/548221) | Wyrok
+- 2025-09-15 | SO | [III AUa 1058/25](https://www.saos.org.pl/judgments/548199) | Wyrok
 - 2025-09-03 | SO | [III AUa 317/25](https://www.saos.org.pl/judgments/541317) | Wyrok
 - 2025-08-28 | SO | [III AUa 239/25](https://www.saos.org.pl/judgments/539740) | Wyrok
 - 2025-08-26 | SO | [III AUa 125/25](https://www.saos.org.pl/judgments/539739) | Wyrok
+- 2025-08-20 | SO | [III AUa 55/25](https://www.saos.org.pl/judgments/551512) | Wyrok
+- 2025-08-14 | SO | [III AUa 275/25](https://www.saos.org.pl/judgments/548214) | Wyrok
+- 2025-08-13 | SO | [III AUa 74/25](https://www.saos.org.pl/judgments/555238) | Wyrok
 - 2025-08-13 | SO | [III AUa 449/25](https://www.saos.org.pl/judgments/533705) | Wyrok
 - 2025-07-30 | SO | [III AUa 42/25](https://www.saos.org.pl/judgments/537921) | Wyrok
 - 2025-07-16 | SO | [III AUa 32/25](https://www.saos.org.pl/judgments/532773) | Wyrok
+- 2025-07-09 | SO | [III AUa 202/25](https://www.saos.org.pl/judgments/555226) | Wyrok
 - 2025-07-07 | SO | [III AUa 147/25](https://www.saos.org.pl/judgments/542880) | Wyrok
 - 2025-07-07 | SO | [III AUa 166/25](https://www.saos.org.pl/judgments/541209) | Wyrok
 - 2025-03-12 | SO | [III AUa 347/24](https://www.saos.org.pl/judgments/531378) | Wyrok
@@ -1794,16 +2049,23 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2014-09-10 | SO | [III AUa 2664/13](https://www.saos.org.pl/judgments/63994) | Wyrok
 - 2014-05-21 | SO | [III AUa 1501/13](https://www.saos.org.pl/judgments/48108) | Wyrok
 - 2014-04-09 | SO | [III AUa 122/14](https://www.saos.org.pl/judgments/43679) | Wyrok
+- 2026-05-27 | SO | [III AUa 31/26](https://www.saos.org.pl/judgments/550281) | Uzasadnienie
 - 2026-01-21 | SO | [III AUa 2733/25](https://www.saos.org.pl/judgments/542130) | Uzasadnienie
 - 2025-07-10 | SO | [III AUa 1106/25](https://www.saos.org.pl/judgments/539340) | Uzasadnienie
 - 2025-06-11 | SO | [III AUa 631/25](https://www.saos.org.pl/judgments/541214) | Uzasadnienie
 - 2025-05-29 | SO | [III AUa 837/25](https://www.saos.org.pl/judgments/539414) | Uzasadnienie
 - 2023-05-22 | SO | [III AUa 1452/21](https://www.saos.org.pl/judgments/521367) | Uzasadnienie
+- 2023-04-13 | SO | [III AUa 2749/20](https://www.saos.org.pl/judgments/548940) | Uzasadnienie
+- 2026-07-24 | SO | [VII U 929/26](https://www.saos.org.pl/judgments/551782) | Wyrok
+- 2026-06-18 | SO | [VII U 546/26](https://www.saos.org.pl/judgments/548494) | Wyrok
+- 2026-06-10 | SO | [VII U 124/26](https://www.saos.org.pl/judgments/548491) | Wyrok
+- 2026-06-02 | SO | [VII U 682/26](https://www.saos.org.pl/judgments/548496) | Wyrok
 - 2026-04-23 | SO | [VII U 506/25](https://www.saos.org.pl/judgments/546611) | Wyrok
 - 2026-04-22 | SO | [VII U 1959/25](https://www.saos.org.pl/judgments/546609) | Wyrok
 - 2026-02-27 | SO | [VII U 2274/25](https://www.saos.org.pl/judgments/544422) | Wyrok
 - 2025-12-31 | SO | [VII U 1847/24](https://www.saos.org.pl/judgments/542026) | Wyrok
 - 2025-12-31 | SO | [VII U 51/25](https://www.saos.org.pl/judgments/540819) | Wyrok
+- 2025-12-18 | SO | [VII U 3297/25](https://www.saos.org.pl/judgments/556451) | Wyrok
 - 2025-12-04 | SO | [VII U 464/25](https://www.saos.org.pl/judgments/539759) | Wyrok
 - 2025-10-20 | SO | [VII U 30/25](https://www.saos.org.pl/judgments/538121) | Wyrok
 - 2025-10-14 | SO | [VII U 1939/24](https://www.saos.org.pl/judgments/536768) | Wyrok
@@ -1905,9 +2167,34 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2015-05-28 | SO | [VIII U 3961/14](https://www.saos.org.pl/judgments/156173) | Wyrok
 - 2014-01-14 | SO | [V U 1054/13](https://www.saos.org.pl/judgments/35650) | Wyrok
 - 2013-11-15 | SO | [V U 1123/13](https://www.saos.org.pl/judgments/32321) | Wyrok
+- 2026-10-14 | SO | [VIII U 2518/26](https://www.saos.org.pl/judgments/554684) | Uzasadnienie
+- 2026-09-25 | SO | [VIII U 2882/26](https://www.saos.org.pl/judgments/554696) | Uzasadnienie
+- 2026-09-22 | SO | [VIII U 2259/26](https://www.saos.org.pl/judgments/553996) | Uzasadnienie
+- 2026-09-08 | SO | [VIII U 1034/26](https://www.saos.org.pl/judgments/551895) | Uzasadnienie
+- 2026-09-01 | SO | [VIII U 740/26](https://www.saos.org.pl/judgments/551305) | Uzasadnienie
+- 2026-08-26 | SO | [VIII U 2385/26](https://www.saos.org.pl/judgments/551286) | Uzasadnienie
+- 2026-08-24 | SO | [VIII U 998/26](https://www.saos.org.pl/judgments/551313) | Uzasadnienie
+- 2026-08-20 | SO | [VIII U 2344/26](https://www.saos.org.pl/judgments/550495) | Uzasadnienie
+- 2026-08-18 | SO | [VIII U 2388/26](https://www.saos.org.pl/judgments/550496) | Uzasadnienie
+- 2026-08-17 | SO | [VIII U 2202/26](https://www.saos.org.pl/judgments/550492) | Uzasadnienie
+- 2026-08-05 | SO | [IV U 709/26](https://www.saos.org.pl/judgments/552268) | Uzasadnienie
+- 2026-08-03 | SO | [IV U 843/26](https://www.saos.org.pl/judgments/552269) | Uzasadnienie
+- 2026-08-03 | SO | [VIII U 1980/26](https://www.saos.org.pl/judgments/550489) | Uzasadnienie
+- 2026-08-03 | SO | [VIII U 1717/26](https://www.saos.org.pl/judgments/550485) | Uzasadnienie
+- 2026-07-21 | SO | [IV U 743/26](https://www.saos.org.pl/judgments/553001) | Uzasadnienie
+- 2026-07-20 | SO | [IV U 777/26](https://www.saos.org.pl/judgments/550402) | Uzasadnienie
+- 2026-07-15 | SO | [VIII U 187/26](https://www.saos.org.pl/judgments/550486) | Uzasadnienie
+- 2026-05-20 | SO | [VIII U 2758/25](https://www.saos.org.pl/judgments/551176) | Uzasadnienie
+- 2026-03-16 | SO | [VIII U 1947/25](https://www.saos.org.pl/judgments/548876) | Uzasadnienie
+- 2026-03-04 | SO | [VIII U 3050/25](https://www.saos.org.pl/judgments/548771) | Uzasadnienie
 - 2026-02-11 | SO | [IV U 20/26](https://www.saos.org.pl/judgments/542943) | Uzasadnienie
+- 2026-01-29 | SO | [VIII U 2469/25](https://www.saos.org.pl/judgments/548609) | Uzasadnienie
 - 2026-01-29 | SO | [IV U 404/25](https://www.saos.org.pl/judgments/542275) | Uzasadnienie
+- 2026-01-05 | SO | [VIII U 2825/25](https://www.saos.org.pl/judgments/548626) | Uzasadnienie
+- 2025-12-15 | SO | [VIII U 2757/25](https://www.saos.org.pl/judgments/548623) | Uzasadnienie
+- 2025-12-10 | SO | [VIII U 1766/24](https://www.saos.org.pl/judgments/548582) | Uzasadnienie
 - 2025-11-26 | SO | [VIII U 1520/25](https://www.saos.org.pl/judgments/542487) | Uzasadnienie
+- 2025-10-30 | SO | [VIII U 2180/25](https://www.saos.org.pl/judgments/553993) | Uzasadnienie
 - 2025-09-11 | SO | [VIII U 1965/25](https://www.saos.org.pl/judgments/535298) | Uzasadnienie
 - 2025-09-03 | SO | [VIII U 1394/25](https://www.saos.org.pl/judgments/535294) | Uzasadnienie
 - 2025-09-03 | SO | [VIII U 1392/25](https://www.saos.org.pl/judgments/535293) | Uzasadnienie
@@ -2152,7 +2439,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 
 - 2015-03-10 | SN | [II PK 120/14](https://www.saos.org.pl/judgments/168574) | Wyrok ★
 
-## art. 75 (19)
+## art. 75 (21)
 
 - 2025-01-29 | SO | [III APo 1/24](https://www.saos.org.pl/judgments/531288) | Wyrok
 - 2022-12-20 | SO | [III APo 1/19](https://www.saos.org.pl/judgments/504639) | Wyrok
@@ -2168,13 +2455,15 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2016-03-24 | SO | [III APa 60/15](https://www.saos.org.pl/judgments/504629) | Wyrok
 - 2015-11-18 | SO | [III APa 20/15](https://www.saos.org.pl/judgments/218492) | Wyrok
 - 2013-04-18 | SO | [III APo 6/12](https://www.saos.org.pl/judgments/11368) | Wyrok
+- 2025-07-21 | SO | [III APa 6/25](https://www.saos.org.pl/judgments/556767) | Uzasadnienie
+- 2024-05-28 | SO | [III APa 11/24](https://www.saos.org.pl/judgments/556526) | Uzasadnienie
 - 2022-11-15 | SO | [III APa 23/22](https://www.saos.org.pl/judgments/504605) | Uzasadnienie
 - 2022-06-29 | SO | [III APa 59/21](https://www.saos.org.pl/judgments/504627) | Uzasadnienie
 - 2022-05-26 | SO | [III APa 25/21](https://www.saos.org.pl/judgments/504606) | Uzasadnienie
 - 2020-04-30 | SO | [III APa 58/19](https://www.saos.org.pl/judgments/504623) | Uzasadnienie
 - 2017-06-20 | SO | [VIII Pa 75/17](https://www.saos.org.pl/judgments/300587) | Zarządzenie
 
-## art. 76 (21)
+## art. 76 (22)
 
 - 2000-08-10 | SN | [I PKN 769/99](https://www.saos.org.pl/judgments/79877) | Wyrok ★
 - 1997-09-05 | SN | [I PKN 195/97](https://www.saos.org.pl/judgments/77772) | Wyrok ★
@@ -2192,13 +2481,14 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2014-09-18 | SO | [III APo 8/14](https://www.saos.org.pl/judgments/67918) | Wyrok
 - 2014-01-30 | SO | [III APo 3/13](https://www.saos.org.pl/judgments/34837) | Wyrok
 - 2013-04-18 | SO | [III APo 6/12](https://www.saos.org.pl/judgments/11368) | Wyrok
+- 2024-05-28 | SO | [III APa 11/24](https://www.saos.org.pl/judgments/556526) | Uzasadnienie
 - 2022-11-15 | SO | [III APa 23/22](https://www.saos.org.pl/judgments/504605) | Uzasadnienie
 - 2021-02-11 | SO | [III APa 36/19](https://www.saos.org.pl/judgments/504614) | Uzasadnienie
 - 2020-04-30 | SO | [III APa 58/19](https://www.saos.org.pl/judgments/504623) | Uzasadnienie
 - 2020-02-26 | SO | [III APa 60/18](https://www.saos.org.pl/judgments/504630) | Uzasadnienie
 - 2021-12-21 | SO | [VIII Pa 145/21](https://www.saos.org.pl/judgments/455831) | Uzasadnienie
 
-## art. 77 (16)
+## art. 77 (17)
 
 - 2000-08-10 | SN | [I PKN 769/99](https://www.saos.org.pl/judgments/79877) | Wyrok ★
 - 1997-05-08 | SN | [I PKN 125/97](https://www.saos.org.pl/judgments/77627) | Wyrok ★
@@ -2213,6 +2503,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2013-04-18 | SO | [III APo 6/12](https://www.saos.org.pl/judgments/11368) | Wyrok
 - 2012-08-14 | SO | [III APo 4/12](https://www.saos.org.pl/judgments/6085) | Wyrok
 - 2016-12-14 | SO | [III APo 5/16](https://www.saos.org.pl/judgments/272164) | Postanowienie
+- 2022-12-29 | SO | [III APa 46/22](https://www.saos.org.pl/judgments/556763) | Uzasadnienie
 - 2021-02-11 | SO | [III APa 36/19](https://www.saos.org.pl/judgments/504614) | Uzasadnienie
 - 2017-04-12 | SO | [IV Pa 13/17](https://www.saos.org.pl/judgments/322599) | Wyrok
 - 2014-03-13 | SO | [V Pa 17/14](https://www.saos.org.pl/judgments/45596) | Wyrok
@@ -2263,7 +2554,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2016-12-14 | SO | [III APo 5/16](https://www.saos.org.pl/judgments/272164) | Postanowienie
 - 2017-04-12 | SO | [IV Pa 13/17](https://www.saos.org.pl/judgments/322599) | Wyrok
 
-## art. 85 (27)
+## art. 85 (30)
 
 - 2025-01-29 | SO | [III APo 1/24](https://www.saos.org.pl/judgments/531288) | Wyrok
 - 2023-11-13 | SO | [III APo 19/22](https://www.saos.org.pl/judgments/504642) | Wyrok
@@ -2284,7 +2575,10 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2016-11-22 | SO | [III APo 5/16](https://www.saos.org.pl/judgments/504650) | Wyrok
 - 2016-07-19 | SO | [III APo 2/16](https://www.saos.org.pl/judgments/504643) | Wyrok
 - 2012-08-14 | SO | [III APo 4/12](https://www.saos.org.pl/judgments/6085) | Wyrok
+- 2025-07-21 | SO | [III APa 6/25](https://www.saos.org.pl/judgments/556767) | Uzasadnienie
+- 2024-05-28 | SO | [III APa 11/24](https://www.saos.org.pl/judgments/556526) | Uzasadnienie
 - 2023-04-27 | SO | [III APa 2/23](https://www.saos.org.pl/judgments/504602) | Uzasadnienie
+- 2022-12-29 | SO | [III APa 46/22](https://www.saos.org.pl/judgments/556763) | Uzasadnienie
 - 2022-11-15 | SO | [III APa 23/22](https://www.saos.org.pl/judgments/504605) | Uzasadnienie
 - 2022-06-29 | SO | [III APa 59/21](https://www.saos.org.pl/judgments/504627) | Uzasadnienie
 - 2020-04-30 | SO | [III APa 58/19](https://www.saos.org.pl/judgments/504623) | Uzasadnienie
@@ -2322,7 +2616,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2015-03-24 | SO | [V U 3202/14](https://www.saos.org.pl/judgments/153016) | Wyrok
 - 2016-03-22 | SO | [VII Pa 29/16](https://www.saos.org.pl/judgments/214910) | Uzasadnienie
 
-## art. 88 (617)
+## art. 88 (693)
 
 - 2005-09-08 | TK | [P 17/04](https://www.saos.org.pl/judgments/107228) | Wyrok ★
 - 1996-05-28 | SN | [II UZP 11/96](https://www.saos.org.pl/judgments/77171) | Uchwała ★
@@ -2336,27 +2630,68 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 1997-09-09 | SN | [II UKN 220/97](https://www.saos.org.pl/judgments/77800) | Wyrok ★
 - 1997-07-30 | SN | [II UKN 201/97](https://www.saos.org.pl/judgments/77750) | Wyrok ★
 - 1996-12-17 | SN | [II UKN 36/96](https://www.saos.org.pl/judgments/77377) | Wyrok ★
+- 2026-07-23 | SO | [III AUa 103/26](https://www.saos.org.pl/judgments/550028) | Wyrok
+- 2026-06-11 | SO | [III AUa 1113/25](https://www.saos.org.pl/judgments/549488) | Wyrok
+- 2026-05-20 | SO | [III AUa 943/25](https://www.saos.org.pl/judgments/548259) | Wyrok
+- 2026-05-14 | SO | [III AUa 478/26](https://www.saos.org.pl/judgments/549051) | Wyrok
+- 2026-05-13 | SO | [III AUa 713/25](https://www.saos.org.pl/judgments/557142) | Wyrok
 - 2026-04-28 | SO | [III AUa 595/25](https://www.saos.org.pl/judgments/545511) | Wyrok
 - 2026-04-07 | SO | [III AUa 26/26](https://www.saos.org.pl/judgments/546030) | Wyrok
 - 2026-03-31 | SO | [III AUa 720/25](https://www.saos.org.pl/judgments/545956) | Wyrok
+- 2026-03-05 | SO | [III AUa 487/25](https://www.saos.org.pl/judgments/555652) | Wyrok
+- 2026-03-04 | SO | [III AUa 608/25](https://www.saos.org.pl/judgments/554496) | Wyrok
+- 2026-02-10 | SO | [III AUa 782/25](https://www.saos.org.pl/judgments/548246) | Wyrok
 - 2026-01-07 | SO | [III AUa 481/25](https://www.saos.org.pl/judgments/547690) | Wyrok
+- 2025-12-29 | SO | [III AUa 863/25](https://www.saos.org.pl/judgments/548253) | Wyrok
+- 2025-12-29 | SO | [III AUa 680/25](https://www.saos.org.pl/judgments/548238) | Wyrok
+- 2025-12-19 | SO | [III AUa 814/25](https://www.saos.org.pl/judgments/548247) | Wyrok
+- 2025-12-17 | SO | [III AUa 757/25](https://www.saos.org.pl/judgments/548244) | Wyrok
 - 2025-12-17 | SO | [III AUa 772/25](https://www.saos.org.pl/judgments/541607) | Wyrok
+- 2025-12-16 | SO | [III AUa 313/25](https://www.saos.org.pl/judgments/551490) | Wyrok
+- 2025-12-15 | SO | [III AUa 664/25](https://www.saos.org.pl/judgments/548237) | Wyrok
+- 2025-12-15 | SO | [III AUa 663/25](https://www.saos.org.pl/judgments/548236) | Wyrok
+- 2025-12-04 | SO | [III AUa 149/25](https://www.saos.org.pl/judgments/551476) | Wyrok
+- 2025-11-25 | SO | [III AUa 583/25](https://www.saos.org.pl/judgments/548233) | Wyrok
+- 2025-11-25 | SO | [III AUa 572/25](https://www.saos.org.pl/judgments/548232) | Wyrok
 - 2025-11-21 | SO | [III AUa 160/25](https://www.saos.org.pl/judgments/538756) | Wyrok
 - 2025-11-21 | SO | [III AUa 147/25](https://www.saos.org.pl/judgments/538755) | Wyrok
+- 2025-11-19 | SO | [III AUa 198/25](https://www.saos.org.pl/judgments/551481) | Wyrok
+- 2025-11-19 | SO | [III AUa 195/25](https://www.saos.org.pl/judgments/551480) | Wyrok
+- 2025-11-19 | SO | [III AUa 756/25](https://www.saos.org.pl/judgments/548243) | Wyrok
+- 2025-11-05 | SO | [III AUa 656/25](https://www.saos.org.pl/judgments/549590) | Wyrok
+- 2025-11-05 | SO | [III AUa 640/25](https://www.saos.org.pl/judgments/548235) | Wyrok
+- 2025-11-05 | SO | [III AUa 620/25](https://www.saos.org.pl/judgments/548234) | Wyrok
+- 2025-10-28 | SO | [III AUa 366/25](https://www.saos.org.pl/judgments/555232) | Wyrok
+- 2025-10-21 | SO | [III AUa 382/25](https://www.saos.org.pl/judgments/555233) | Wyrok
+- 2025-10-21 | SO | [III AUa 60/25](https://www.saos.org.pl/judgments/551513) | Wyrok
 - 2025-10-21 | SO | [III AUa 419/25](https://www.saos.org.pl/judgments/539741) | Wyrok
+- 2025-10-15 | SO | [III AUa 477/25](https://www.saos.org.pl/judgments/549586) | Wyrok
+- 2025-10-14 | SO | [III AUa 441/25](https://www.saos.org.pl/judgments/548226) | Wyrok
+- 2025-10-08 | SO | [III AUa 381/25](https://www.saos.org.pl/judgments/548222) | Wyrok
 - 2025-10-01 | SO | [III AUa 505/25](https://www.saos.org.pl/judgments/541850) | Wyrok
 - 2025-09-25 | SO | [III AUa 429/25](https://www.saos.org.pl/judgments/538049) | Wyrok
+- 2025-09-24 | SO | [III AUa 839/23](https://www.saos.org.pl/judgments/548250) | Wyrok
+- 2025-09-18 | SO | [III AUa 166/25](https://www.saos.org.pl/judgments/555224) | Wyrok
+- 2025-09-17 | SO | [III AUa 284/25](https://www.saos.org.pl/judgments/549578) | Wyrok
+- 2025-09-15 | SO | [III AUa 28/25](https://www.saos.org.pl/judgments/551489) | Wyrok
+- 2025-09-15 | SO | [III AUa 375/25](https://www.saos.org.pl/judgments/548221) | Wyrok
+- 2025-09-15 | SO | [III AUa 1058/25](https://www.saos.org.pl/judgments/548199) | Wyrok
 - 2025-09-03 | SO | [III AUa 317/25](https://www.saos.org.pl/judgments/541317) | Wyrok
 - 2025-08-28 | SO | [III AUa 239/25](https://www.saos.org.pl/judgments/539740) | Wyrok
 - 2025-08-26 | SO | [III AUa 125/25](https://www.saos.org.pl/judgments/539739) | Wyrok
+- 2025-08-20 | SO | [III AUa 55/25](https://www.saos.org.pl/judgments/551512) | Wyrok
+- 2025-08-14 | SO | [III AUa 275/25](https://www.saos.org.pl/judgments/548214) | Wyrok
+- 2025-08-13 | SO | [III AUa 74/25](https://www.saos.org.pl/judgments/555238) | Wyrok
 - 2025-08-13 | SO | [III AUa 449/25](https://www.saos.org.pl/judgments/533705) | Wyrok
 - 2025-08-06 | SO | [III AUa 558/25](https://www.saos.org.pl/judgments/537927) | Wyrok
 - 2025-07-30 | SO | [III AUa 42/25](https://www.saos.org.pl/judgments/537921) | Wyrok
 - 2025-07-16 | SO | [III AUa 32/25](https://www.saos.org.pl/judgments/532773) | Wyrok
 - 2025-07-10 | SO | [III AUa 1003/24](https://www.saos.org.pl/judgments/537890) | Wyrok
+- 2025-07-09 | SO | [III AUa 202/25](https://www.saos.org.pl/judgments/555226) | Wyrok
 - 2025-07-07 | SO | [III AUa 147/25](https://www.saos.org.pl/judgments/542880) | Wyrok
 - 2025-07-07 | SO | [III AUa 166/25](https://www.saos.org.pl/judgments/541209) | Wyrok
 - 2025-03-12 | SO | [III AUa 347/24](https://www.saos.org.pl/judgments/531378) | Wyrok
+- 2025-02-06 | SO | [III AUa 218/24](https://www.saos.org.pl/judgments/553674) | Wyrok
 - 2025-01-29 | SO | [III AUa 198/24](https://www.saos.org.pl/judgments/531293) | Wyrok
 - 2025-01-09 | SO | [III AUa 169/23](https://www.saos.org.pl/judgments/531291) | Wyrok
 - 2024-05-28 | SO | [III AUa 495/23](https://www.saos.org.pl/judgments/520848) | Wyrok
@@ -2604,6 +2939,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2012-02-16 | SO | [III AUa 1764/11](https://www.saos.org.pl/judgments/1791) | Wyrok
 - 2012-01-26 | SO | [III AUa 1639/11](https://www.saos.org.pl/judgments/8499) | Wyrok
 - 2009-04-07 | SO | [III AUa 4731/08](https://www.saos.org.pl/judgments/515898) | Wyrok
+- 2026-05-27 | SO | [III AUa 31/26](https://www.saos.org.pl/judgments/550281) | Uzasadnienie
 - 2026-01-21 | SO | [III AUa 2733/25](https://www.saos.org.pl/judgments/542130) | Uzasadnienie
 - 2025-07-10 | SO | [III AUa 1106/25](https://www.saos.org.pl/judgments/539340) | Uzasadnienie
 - 2025-06-11 | SO | [III AUa 631/25](https://www.saos.org.pl/judgments/541214) | Uzasadnienie
@@ -2611,12 +2947,18 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2025-01-23 | SO | [III AUa 1154/23](https://www.saos.org.pl/judgments/529196) | Uzasadnienie
 - 2023-05-22 | SO | [III AUa 1452/21](https://www.saos.org.pl/judgments/521367) | Uzasadnienie
 - 2023-05-09 | SO | [III AUa 260/21](https://www.saos.org.pl/judgments/519972) | Uzasadnienie
+- 2023-04-13 | SO | [III AUa 2749/20](https://www.saos.org.pl/judgments/548940) | Uzasadnienie
 - 2014-04-24 | SO | [III AUa 1508/13](https://www.saos.org.pl/judgments/46038) | Uzasadnienie
+- 2026-07-24 | SO | [VII U 929/26](https://www.saos.org.pl/judgments/551782) | Wyrok
+- 2026-06-18 | SO | [VII U 546/26](https://www.saos.org.pl/judgments/548494) | Wyrok
+- 2026-06-10 | SO | [VII U 124/26](https://www.saos.org.pl/judgments/548491) | Wyrok
+- 2026-06-02 | SO | [VII U 682/26](https://www.saos.org.pl/judgments/548496) | Wyrok
 - 2026-04-23 | SO | [VII U 506/25](https://www.saos.org.pl/judgments/546611) | Wyrok
 - 2026-04-22 | SO | [VII U 1959/25](https://www.saos.org.pl/judgments/546609) | Wyrok
 - 2026-02-27 | SO | [VII U 2274/25](https://www.saos.org.pl/judgments/544422) | Wyrok
 - 2025-12-31 | SO | [VII U 1847/24](https://www.saos.org.pl/judgments/542026) | Wyrok
 - 2025-12-31 | SO | [VII U 51/25](https://www.saos.org.pl/judgments/540819) | Wyrok
+- 2025-12-18 | SO | [VII U 3297/25](https://www.saos.org.pl/judgments/556451) | Wyrok
 - 2025-12-04 | SO | [VII U 464/25](https://www.saos.org.pl/judgments/539759) | Wyrok
 - 2025-10-20 | SO | [VII U 30/25](https://www.saos.org.pl/judgments/538121) | Wyrok
 - 2025-10-14 | SO | [VII U 1939/24](https://www.saos.org.pl/judgments/536768) | Wyrok
@@ -2761,11 +3103,39 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2013-12-19 | SO | [IV U 1336/13](https://www.saos.org.pl/judgments/38596) | Wyrok
 - 2013-11-15 | SO | [V U 1123/13](https://www.saos.org.pl/judgments/32321) | Wyrok
 - 2013-09-03 | SO | [V U 942/13](https://www.saos.org.pl/judgments/22352) | Wyrok
+- 2026-10-14 | SO | [VIII U 2518/26](https://www.saos.org.pl/judgments/554684) | Uzasadnienie
+- 2026-10-13 | SO | [VIII U 2803/26](https://www.saos.org.pl/judgments/554689) | Uzasadnienie
+- 2026-09-25 | SO | [VIII U 2882/26](https://www.saos.org.pl/judgments/554696) | Uzasadnienie
+- 2026-09-22 | SO | [VIII U 2259/26](https://www.saos.org.pl/judgments/553996) | Uzasadnienie
+- 2026-09-08 | SO | [VIII U 1034/26](https://www.saos.org.pl/judgments/551895) | Uzasadnienie
+- 2026-09-01 | SO | [VIII U 740/26](https://www.saos.org.pl/judgments/551305) | Uzasadnienie
+- 2026-08-26 | SO | [VIII U 2385/26](https://www.saos.org.pl/judgments/551286) | Uzasadnienie
+- 2026-08-24 | SO | [VIII U 998/26](https://www.saos.org.pl/judgments/551313) | Uzasadnienie
+- 2026-08-20 | SO | [VIII U 2344/26](https://www.saos.org.pl/judgments/550495) | Uzasadnienie
+- 2026-08-18 | SO | [VIII U 2388/26](https://www.saos.org.pl/judgments/550496) | Uzasadnienie
+- 2026-08-17 | SO | [VIII U 2202/26](https://www.saos.org.pl/judgments/550492) | Uzasadnienie
+- 2026-08-05 | SO | [IV U 709/26](https://www.saos.org.pl/judgments/552268) | Uzasadnienie
+- 2026-08-03 | SO | [IV U 843/26](https://www.saos.org.pl/judgments/552269) | Uzasadnienie
+- 2026-08-03 | SO | [VIII U 1980/26](https://www.saos.org.pl/judgments/550489) | Uzasadnienie
+- 2026-08-03 | SO | [VIII U 1717/26](https://www.saos.org.pl/judgments/550485) | Uzasadnienie
+- 2026-07-21 | SO | [IV U 743/26](https://www.saos.org.pl/judgments/553001) | Uzasadnienie
+- 2026-07-20 | SO | [IV U 777/26](https://www.saos.org.pl/judgments/550402) | Uzasadnienie
+- 2026-07-15 | SO | [VIII U 187/26](https://www.saos.org.pl/judgments/550486) | Uzasadnienie
+- 2026-07-07 | SO | [VIII U 2167/26](https://www.saos.org.pl/judgments/551283) | Uzasadnienie
+- 2026-05-20 | SO | [VIII U 2758/25](https://www.saos.org.pl/judgments/551176) | Uzasadnienie
+- 2026-04-29 | SO | [VIII U 2465/25](https://www.saos.org.pl/judgments/550672) | Uzasadnienie
+- 2026-03-16 | SO | [VIII U 1947/25](https://www.saos.org.pl/judgments/548876) | Uzasadnienie
+- 2026-03-04 | SO | [VIII U 3050/25](https://www.saos.org.pl/judgments/548771) | Uzasadnienie
 - 2026-02-11 | SO | [IV U 20/26](https://www.saos.org.pl/judgments/542943) | Uzasadnienie
+- 2026-01-29 | SO | [VIII U 2469/25](https://www.saos.org.pl/judgments/548609) | Uzasadnienie
 - 2026-01-29 | SO | [IV U 404/25](https://www.saos.org.pl/judgments/542275) | Uzasadnienie
+- 2026-01-05 | SO | [VIII U 2825/25](https://www.saos.org.pl/judgments/548626) | Uzasadnienie
+- 2025-12-15 | SO | [VIII U 2757/25](https://www.saos.org.pl/judgments/548623) | Uzasadnienie
 - 2025-12-15 | SO | [VIII U 2443/25](https://www.saos.org.pl/judgments/542595) | Uzasadnienie
+- 2025-12-10 | SO | [VIII U 1766/24](https://www.saos.org.pl/judgments/548582) | Uzasadnienie
 - 2025-11-26 | SO | [VIII U 1520/25](https://www.saos.org.pl/judgments/542487) | Uzasadnienie
 - 2025-11-21 | SO | [VIII U 636/25](https://www.saos.org.pl/judgments/542832) | Uzasadnienie
+- 2025-10-30 | SO | [VIII U 2180/25](https://www.saos.org.pl/judgments/553993) | Uzasadnienie
 - 2025-10-30 | SO | [VIII U 1498/25](https://www.saos.org.pl/judgments/543045) | Uzasadnienie
 - 2025-09-11 | SO | [VIII U 1965/25](https://www.saos.org.pl/judgments/535298) | Uzasadnienie
 - 2025-09-03 | SO | [VIII U 1394/25](https://www.saos.org.pl/judgments/535294) | Uzasadnienie
@@ -2963,7 +3333,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2013-04-19 | SO | [III AUa 208/13](https://www.saos.org.pl/judgments/11110) | Wyrok
 - 2015-03-24 | SO | [V U 3202/14](https://www.saos.org.pl/judgments/153016) | Wyrok
 
-## art. 91 (38)
+## art. 91 (39)
 
 - 2005-09-08 | TK | [P 17/04](https://www.saos.org.pl/judgments/107228) | Wyrok ★
 - 1997-10-24 | SN | [III ZP 36/97](https://www.saos.org.pl/judgments/77875) | Uchwała ★
@@ -2978,6 +3348,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2016-03-18 | SO | [III AUa 1736/15](https://www.saos.org.pl/judgments/228306) | Wyrok
 - 2015-01-29 | SO | [III AUa 1043/14](https://www.saos.org.pl/judgments/129636) | Wyrok
 - 2013-02-06 | SO | [III AUa 1153/12](https://www.saos.org.pl/judgments/6541) | Wyrok
+- 2025-01-31 | SO | [VI P 241/22](https://www.saos.org.pl/judgments/551670) | Wyrok
 - 2020-04-23 | SO | [IV Pa 50/19](https://www.saos.org.pl/judgments/419273) | Wyrok
 - 2018-11-22 | SO | [VII Pa 102/18](https://www.saos.org.pl/judgments/375760) | Wyrok
 - 2018-08-07 | SO | [VII Pa 88/18](https://www.saos.org.pl/judgments/375806) | Wyrok
@@ -3090,20 +3461,56 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 
 - 2017-11-21 | SO | [VII U 1725/16](https://www.saos.org.pl/judgments/324179) | Wyrok
 
-## art. 184 (322)
+## art. 184 (389)
 
+- 2026-07-23 | SO | [III AUa 103/26](https://www.saos.org.pl/judgments/550028) | Wyrok
+- 2026-06-11 | SO | [III AUa 1113/25](https://www.saos.org.pl/judgments/549488) | Wyrok
+- 2026-05-20 | SO | [III AUa 943/25](https://www.saos.org.pl/judgments/548259) | Wyrok
+- 2026-05-13 | SO | [III AUa 713/25](https://www.saos.org.pl/judgments/557142) | Wyrok
 - 2026-04-07 | SO | [III AUa 26/26](https://www.saos.org.pl/judgments/546030) | Wyrok
+- 2026-03-05 | SO | [III AUa 487/25](https://www.saos.org.pl/judgments/555652) | Wyrok
+- 2026-03-04 | SO | [III AUa 608/25](https://www.saos.org.pl/judgments/554496) | Wyrok
+- 2026-02-10 | SO | [III AUa 782/25](https://www.saos.org.pl/judgments/548246) | Wyrok
 - 2026-01-07 | SO | [III AUa 481/25](https://www.saos.org.pl/judgments/547690) | Wyrok
+- 2025-12-29 | SO | [III AUa 863/25](https://www.saos.org.pl/judgments/548253) | Wyrok
+- 2025-12-29 | SO | [III AUa 680/25](https://www.saos.org.pl/judgments/548238) | Wyrok
+- 2025-12-19 | SO | [III AUa 814/25](https://www.saos.org.pl/judgments/548247) | Wyrok
+- 2025-12-17 | SO | [III AUa 757/25](https://www.saos.org.pl/judgments/548244) | Wyrok
 - 2025-12-17 | SO | [III AUa 772/25](https://www.saos.org.pl/judgments/541607) | Wyrok
+- 2025-12-16 | SO | [III AUa 313/25](https://www.saos.org.pl/judgments/551490) | Wyrok
+- 2025-12-15 | SO | [III AUa 664/25](https://www.saos.org.pl/judgments/548237) | Wyrok
+- 2025-12-15 | SO | [III AUa 663/25](https://www.saos.org.pl/judgments/548236) | Wyrok
+- 2025-12-04 | SO | [III AUa 149/25](https://www.saos.org.pl/judgments/551476) | Wyrok
+- 2025-11-25 | SO | [III AUa 583/25](https://www.saos.org.pl/judgments/548233) | Wyrok
+- 2025-11-25 | SO | [III AUa 572/25](https://www.saos.org.pl/judgments/548232) | Wyrok
+- 2025-11-19 | SO | [III AUa 195/25](https://www.saos.org.pl/judgments/551480) | Wyrok
+- 2025-11-19 | SO | [III AUa 756/25](https://www.saos.org.pl/judgments/548243) | Wyrok
+- 2025-11-05 | SO | [III AUa 656/25](https://www.saos.org.pl/judgments/549590) | Wyrok
+- 2025-11-05 | SO | [III AUa 640/25](https://www.saos.org.pl/judgments/548235) | Wyrok
+- 2025-11-05 | SO | [III AUa 620/25](https://www.saos.org.pl/judgments/548234) | Wyrok
+- 2025-10-28 | SO | [III AUa 366/25](https://www.saos.org.pl/judgments/555232) | Wyrok
+- 2025-10-21 | SO | [III AUa 382/25](https://www.saos.org.pl/judgments/555233) | Wyrok
+- 2025-10-21 | SO | [III AUa 60/25](https://www.saos.org.pl/judgments/551513) | Wyrok
 - 2025-10-21 | SO | [III AUa 419/25](https://www.saos.org.pl/judgments/539741) | Wyrok
+- 2025-10-15 | SO | [III AUa 477/25](https://www.saos.org.pl/judgments/549586) | Wyrok
+- 2025-10-14 | SO | [III AUa 441/25](https://www.saos.org.pl/judgments/548226) | Wyrok
+- 2025-10-08 | SO | [III AUa 381/25](https://www.saos.org.pl/judgments/548222) | Wyrok
 - 2025-10-01 | SO | [III AUa 505/25](https://www.saos.org.pl/judgments/541850) | Wyrok
 - 2025-09-25 | SO | [III AUa 429/25](https://www.saos.org.pl/judgments/538049) | Wyrok
+- 2025-09-24 | SO | [III AUa 839/23](https://www.saos.org.pl/judgments/548250) | Wyrok
+- 2025-09-18 | SO | [III AUa 166/25](https://www.saos.org.pl/judgments/555224) | Wyrok
+- 2025-09-17 | SO | [III AUa 284/25](https://www.saos.org.pl/judgments/549578) | Wyrok
+- 2025-09-15 | SO | [III AUa 28/25](https://www.saos.org.pl/judgments/551489) | Wyrok
+- 2025-09-15 | SO | [III AUa 375/25](https://www.saos.org.pl/judgments/548221) | Wyrok
 - 2025-09-03 | SO | [III AUa 317/25](https://www.saos.org.pl/judgments/541317) | Wyrok
 - 2025-08-28 | SO | [III AUa 239/25](https://www.saos.org.pl/judgments/539740) | Wyrok
 - 2025-08-26 | SO | [III AUa 125/25](https://www.saos.org.pl/judgments/539739) | Wyrok
+- 2025-08-20 | SO | [III AUa 55/25](https://www.saos.org.pl/judgments/551512) | Wyrok
+- 2025-08-14 | SO | [III AUa 275/25](https://www.saos.org.pl/judgments/548214) | Wyrok
 - 2025-08-13 | SO | [III AUa 449/25](https://www.saos.org.pl/judgments/533705) | Wyrok
 - 2025-07-30 | SO | [III AUa 42/25](https://www.saos.org.pl/judgments/537921) | Wyrok
 - 2025-07-16 | SO | [III AUa 32/25](https://www.saos.org.pl/judgments/532773) | Wyrok
+- 2025-07-09 | SO | [III AUa 202/25](https://www.saos.org.pl/judgments/555226) | Wyrok
 - 2025-07-07 | SO | [III AUa 147/25](https://www.saos.org.pl/judgments/542880) | Wyrok
 - 2025-07-07 | SO | [III AUa 166/25](https://www.saos.org.pl/judgments/541209) | Wyrok
 - 2025-03-12 | SO | [III AUa 347/24](https://www.saos.org.pl/judgments/531378) | Wyrok
@@ -3190,9 +3597,15 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2014-09-10 | SO | [III AUa 2664/13](https://www.saos.org.pl/judgments/63994) | Wyrok
 - 2014-05-21 | SO | [III AUa 1501/13](https://www.saos.org.pl/judgments/48108) | Wyrok
 - 2014-04-09 | SO | [III AUa 122/14](https://www.saos.org.pl/judgments/43679) | Wyrok
+- 2026-05-27 | SO | [III AUa 31/26](https://www.saos.org.pl/judgments/550281) | Uzasadnienie
 - 2025-07-10 | SO | [III AUa 1106/25](https://www.saos.org.pl/judgments/539340) | Uzasadnienie
 - 2025-06-11 | SO | [III AUa 631/25](https://www.saos.org.pl/judgments/541214) | Uzasadnienie
 - 2023-05-22 | SO | [III AUa 1452/21](https://www.saos.org.pl/judgments/521367) | Uzasadnienie
+- 2023-04-13 | SO | [III AUa 2749/20](https://www.saos.org.pl/judgments/548940) | Uzasadnienie
+- 2026-07-24 | SO | [VII U 929/26](https://www.saos.org.pl/judgments/551782) | Wyrok
+- 2026-06-18 | SO | [VII U 546/26](https://www.saos.org.pl/judgments/548494) | Wyrok
+- 2026-06-10 | SO | [VII U 124/26](https://www.saos.org.pl/judgments/548491) | Wyrok
+- 2026-06-02 | SO | [VII U 682/26](https://www.saos.org.pl/judgments/548496) | Wyrok
 - 2026-04-23 | SO | [VII U 506/25](https://www.saos.org.pl/judgments/546611) | Wyrok
 - 2026-04-22 | SO | [VII U 1959/25](https://www.saos.org.pl/judgments/546609) | Wyrok
 - 2026-02-27 | SO | [VII U 2274/25](https://www.saos.org.pl/judgments/544422) | Wyrok
@@ -3296,9 +3709,34 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2015-05-28 | SO | [VIII U 3961/14](https://www.saos.org.pl/judgments/156173) | Wyrok
 - 2014-01-14 | SO | [V U 1054/13](https://www.saos.org.pl/judgments/35650) | Wyrok
 - 2013-11-15 | SO | [V U 1123/13](https://www.saos.org.pl/judgments/32321) | Wyrok
+- 2026-10-14 | SO | [VIII U 2518/26](https://www.saos.org.pl/judgments/554684) | Uzasadnienie
+- 2026-09-25 | SO | [VIII U 2882/26](https://www.saos.org.pl/judgments/554696) | Uzasadnienie
+- 2026-09-22 | SO | [VIII U 2259/26](https://www.saos.org.pl/judgments/553996) | Uzasadnienie
+- 2026-09-08 | SO | [VIII U 1034/26](https://www.saos.org.pl/judgments/551895) | Uzasadnienie
+- 2026-09-01 | SO | [VIII U 740/26](https://www.saos.org.pl/judgments/551305) | Uzasadnienie
+- 2026-08-26 | SO | [VIII U 2385/26](https://www.saos.org.pl/judgments/551286) | Uzasadnienie
+- 2026-08-24 | SO | [VIII U 998/26](https://www.saos.org.pl/judgments/551313) | Uzasadnienie
+- 2026-08-20 | SO | [VIII U 2344/26](https://www.saos.org.pl/judgments/550495) | Uzasadnienie
+- 2026-08-18 | SO | [VIII U 2388/26](https://www.saos.org.pl/judgments/550496) | Uzasadnienie
+- 2026-08-17 | SO | [VIII U 2202/26](https://www.saos.org.pl/judgments/550492) | Uzasadnienie
+- 2026-08-05 | SO | [IV U 709/26](https://www.saos.org.pl/judgments/552268) | Uzasadnienie
+- 2026-08-03 | SO | [IV U 843/26](https://www.saos.org.pl/judgments/552269) | Uzasadnienie
+- 2026-08-03 | SO | [VIII U 1980/26](https://www.saos.org.pl/judgments/550489) | Uzasadnienie
+- 2026-08-03 | SO | [VIII U 1717/26](https://www.saos.org.pl/judgments/550485) | Uzasadnienie
+- 2026-07-21 | SO | [IV U 743/26](https://www.saos.org.pl/judgments/553001) | Uzasadnienie
+- 2026-07-20 | SO | [IV U 777/26](https://www.saos.org.pl/judgments/550402) | Uzasadnienie
+- 2026-07-15 | SO | [VIII U 187/26](https://www.saos.org.pl/judgments/550486) | Uzasadnienie
+- 2026-05-20 | SO | [VIII U 2758/25](https://www.saos.org.pl/judgments/551176) | Uzasadnienie
+- 2026-03-16 | SO | [VIII U 1947/25](https://www.saos.org.pl/judgments/548876) | Uzasadnienie
+- 2026-03-04 | SO | [VIII U 3050/25](https://www.saos.org.pl/judgments/548771) | Uzasadnienie
 - 2026-02-11 | SO | [IV U 20/26](https://www.saos.org.pl/judgments/542943) | Uzasadnienie
+- 2026-01-29 | SO | [VIII U 2469/25](https://www.saos.org.pl/judgments/548609) | Uzasadnienie
 - 2026-01-29 | SO | [IV U 404/25](https://www.saos.org.pl/judgments/542275) | Uzasadnienie
+- 2026-01-05 | SO | [VIII U 2825/25](https://www.saos.org.pl/judgments/548626) | Uzasadnienie
+- 2025-12-15 | SO | [VIII U 2757/25](https://www.saos.org.pl/judgments/548623) | Uzasadnienie
+- 2025-12-10 | SO | [VIII U 1766/24](https://www.saos.org.pl/judgments/548582) | Uzasadnienie
 - 2025-11-26 | SO | [VIII U 1520/25](https://www.saos.org.pl/judgments/542487) | Uzasadnienie
+- 2025-10-30 | SO | [VIII U 2180/25](https://www.saos.org.pl/judgments/553993) | Uzasadnienie
 - 2025-09-11 | SO | [VIII U 1965/25](https://www.saos.org.pl/judgments/535298) | Uzasadnienie
 - 2025-09-03 | SO | [VIII U 1392/25](https://www.saos.org.pl/judgments/535293) | Uzasadnienie
 - 2025-08-07 | SO | [IV U 576/25](https://www.saos.org.pl/judgments/535941) | Uzasadnienie
@@ -3449,7 +3887,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 
 - 2017-10-05 | SO | [III APo 2/17](https://www.saos.org.pl/judgments/315483) | Wyrok
 
-## (ogólnie) (65)
+## (ogólnie) (68)
 
 - 2026-03-31 | SO | [III AUa 785/25](https://www.saos.org.pl/judgments/547210) | Wyrok
 - 2020-06-30 | SO | [III AUa 12/20](https://www.saos.org.pl/judgments/421069) | Wyrok
@@ -3489,6 +3927,9 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1982 r. - Karta Nauczyciela.
 - 2012-10-04 | SO | [III AUa 188/12](https://www.saos.org.pl/judgments/169) | Wyrok
 - 2012-10-03 | SO | [III AUa 391/12](https://www.saos.org.pl/judgments/1075) | Wyrok
 - 2012-09-20 | SO | [III AUa 380/12](https://www.saos.org.pl/judgments/822) | Wyrok
+- 2026-09-22 | SO | [III APa 48/25](https://www.saos.org.pl/judgments/556765) | Uzasadnienie
+- 2026-10-29 | SO | [VII U 425/25](https://www.saos.org.pl/judgments/555795) | Wyrok
+- 2026-09-25 | SO | [VII U 165/26](https://www.saos.org.pl/judgments/555570) | Wyrok
 - 2026-01-27 | SO | [VII U 1178/25](https://www.saos.org.pl/judgments/542229) | Wyrok
 - 2022-09-30 | SO | [VI P 386/18](https://www.saos.org.pl/judgments/484197) | Wyrok
 - 2022-09-14 | SO | [VI P 18/20](https://www.saos.org.pl/judgments/480987) | Wyrok

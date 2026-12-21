@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2010-12-03 |
 | Data wydania | 2010-12-30 |
-| Ostatnia zmiana | 2026-03-03 |
+| Ostatnia zmiana | 2026-09-14 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20102541700) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2010/1700/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -39,7 +39,7 @@ source: pdf
 
 1. Ustawę stosuje się do osób fizycznych oraz do osób prawnych i jednostek organizacyjnych niebędących osobami prawnymi, którym ustawa przyznaje zdolność prawną.
 
-2. Przepisów rozdziału 1 i 2 nie stosuje się do pracowników w zakresie uregulowanym przepisami ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277 i 807).
+2. Przepisów rozdziału 1 i 2 nie stosuje się do pracowników w zakresie uregulowanym przepisami ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, z późn. zm. ).
 
 **Art. 3.** Ilekroć w ustawie jest mowa o:
 
@@ -57,7 +57,7 @@ source: pdf
 - **2)** warunków podejmowania i wykonywania działalności gospodarczej lub zawodowej, w tym w szczególności w ramach stosunku pracy albo pracy na podstawie umowy cywilnoprawnej;
 - **3)** przystępowania i działania w związkach zawodowych, organizacjach pracodawców oraz samorządach zawodowych, a także korzystania z uprawnień przysługujących członkom tych organizacji;
 - **4)** dostępu i warunków korzystania z:
-    - **a)** form pomocy określonych w ustawie z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia (Dz. U. poz. 620) oferowanych przez publiczne służby zatrudnienia, Ochotnicze Hufce Pracy, agencje zatrudnienia i instytucje szkoleniowe, oraz form pomocy oferowanych przez inne podmioty działające na rzecz zatrudnienia, rozwoju zasobów ludzkich i przeciwdziałania bezrobociu,
+    - **a)** form pomocy określonych w ustawie z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia (Dz. U. poz. 620, z późn. zm. ) oferowanych przez publiczne służby zatrudnienia, Ochotnicze Hufce Pracy, agencje zatrudnienia i instytucje szkoleniowe, oraz form pomocy oferowanych przez inne podmioty działające na rzecz zatrudnienia, rozwoju zasobów ludzkich i przeciwdziałania bezrobociu,
     - **b)** zabezpieczenia społecznego,
     - **c)** opieki zdrowotnej,
     - **d)** oświaty i szkolnictwa wyższego,
@@ -111,19 +111,17 @@ source: pdf
 
 1. Każdy, wobec kogo zasada równego traktowania została naruszona, ma prawo do odszkodowania.
 
-2. W sprawach naruszenia zasady równego traktowania stosuje się przepisy ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2025 r. poz. 1071 i
-
-- **1172)** .
+2. W sprawach naruszenia zasady równego traktowania stosuje się przepisy ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795).
 
 **Art. 14.**
 
-1. Do postępowań o naruszenie zasady równego traktowania stosuje się przepisy ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2024 r. poz. 1568 i 1841 oraz z 2025 r. poz. 620, 1172 i 1302).
+1. Do postępowań o naruszenie zasady równego traktowania stosuje się przepisy ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2026 r. poz. 468, 473, 830, 1003 i 1046).
 
 2. Kto zarzuca naruszenie zasady równego traktowania, uprawdopodobnia fakt jej naruszenia.
 
 3. W przypadku uprawdopodobnienia naruszenia zasady równego traktowania ten, któremu zarzucono naruszenie tej zasady, jest obowiązany wykazać, że nie dopuścił się jej naruszenia.
 
-**Art. 15.** Termin przedawnienia roszczeń z tytułu naruszenia zasady równego traktowania wynosi 3 lata od dnia powzięcia przez poszkodowanego wiadomości o naruszeniu zasady równego traktowania, nie dłużej jednak niż 5 lat od zaistnienia zdarzenia stanowiącego naruszenie tej zasady.
+**Art. 15.** Termin przedawnienia roszczeń z tytułu naruszenia zasady równego traktowania wynosi 3 lata od dnia powzięcia przez poszkodowanego wiadomości o naruszeniu zasady równego traktowania, niedłużej jednak niż 5 lat od zaistnienia zdarzenia stanowiącego naruszenie tej zasady.
 
 **Art. 16.** Dochodzenie roszczeń na podstawie niniejszej ustawy nie pozbawia prawa do dochodzenia roszczeń na podstawie przepisów innych ustaw.
 
@@ -187,7 +185,10 @@ source: pdf
 - **4)** dokonywanie analiz i ocen sytuacji prawnej i społecznej w zakresie, o którym mowa w ust. 1, oraz inicjowanie, realizowanie, koordynowanie lub monitorowanie działań zmierzających do zapewnienia równego traktowania, a także do ochrony przed dyskryminacją;
 - **5)** monitorowanie sytuacji w zakresie przestrzegania zasady równego traktowania;
 - **6)** promowanie, upowszechnianie i propagowanie problematyki równego traktowania;
-- **7)** współpraca z krajowymi organizacjami społecznymi, w tym ze związkami zawodowymi i organizacjami pracodawców.
+- **7)** współpraca z krajowymi organizacjami społecznymi, w tym ze związkami zawodowymi i organizacjami pracodawców;
+- **8)** promowanie, dokonywanie analiz, monitorowanie i wspieranie równowagi płci w organach spółek, o których mowa w art. 90gb ust. 2 ustawy z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych (Dz. U. z 2025 r. poz. 592 oraz z 2026 r. poz. 176, 644, 1034 i 1074);
+- **9)** publikowanie wykazu spółek, o których mowa w art. 90gb ust. 2 ustawy z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych, które spełniają wymogi określone w art. 90gc ust. 2 tej ustawy;
+- **10)** przekazywanie Komisji Europejskiej co 2 lata sprawozdania dotyczącego udziału przedstawicieli poszczególnych płci w organach spółek, o których mowa w art. 90gb ust. 2 ustawy z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych, oraz środków podjętych w celu zapewnienia równowagi płci w tych organach.
 
 3. Do zadań podmiotu, o którym mowa w art. 18 ust. 2 należy także:
 
@@ -199,7 +200,7 @@ source: pdf
 
 5. (uchylony)
 
-6. Podmiot, o którym mowa w art. 18 ust. 2 może przystępować do programów lub projektów współfinansowanych ze środków, o których mowa w art. 5 ust. 1 pkt 2 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2024 r. poz. 1530, z późn. zm. ), dotyczących równego traktowania oraz przeciwdziałania dyskryminacji, a także realizować te programy lub projekty.
+6. Podmiot, o którym mowa w art. 18 ust. 2 może przystępować do programów lub projektów współfinansowanych ze środków, o których mowa w art. 5 ust. 1 pkt 2 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, z późn. zm. ), dotyczących równego traktowania oraz przeciwdziałania dyskryminacji, a także realizować te programy lub projekty.
 
 7. Zadania związane z przeciwdziałaniem dyskryminacji ze względu na niepełnosprawność podmiot, o którym mowa w art. 18 ust. 2 wykonuje we współpracy z Pełnomocnikiem Rządu do Spraw Osób Niepełnosprawnych.
 

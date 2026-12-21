@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-01-23 |
 | Data wydania | 2026-03-02 |
-| Ostatnia zmiana | 2026-03-11 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000252) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/252/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 5 lipca 2018 r. o krajowym systemie cyberbezpieczeństwa (Dz. U. z 2026 r. poz. 20) wprowadza się następujące zmiany:

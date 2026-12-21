@@ -154,8 +154,7 @@ source: pdf
 - **3)** ustawie z dnia 30 czerwca 1995 r. o stosunku Państwa do Kościoła Adwentystów Dnia Siódmego w Rzeczypospolitej Polskiej (Dz.U. Nr 97, poz. 481 oraz z 1998 r. Nr 59, poz. 375, Nr 106, poz. 668 i Nr 117, poz. 756);
 - **4)** ustawie z dnia 30 czerwca 1995 r. o stosunku Państwa do Kościoła Chrześcijan Baptystów w Rzeczypospolitej Polskiej (Dz.U. Nr 97, poz. 480 oraz z 1998 r. Nr 59, poz. 375, Nr 106, poz. 668 i Nr 117, poz. 756);
 - **5)** ustawie z dnia 30 czerwca 1995 r. o stosunku Państwa do Kościoła Ewangelicko-Metodystycznego w Rzeczypospolitej Polskiej (Dz.U. Nr 97, poz. 479 oraz z 1998 r. Nr 59, poz. 375, Nr 106, poz. 668 i Nr 117, poz. 756);
-- **6)** ustawie z dnia 30 czerwca 1995 r. o stosunku Państwa do Kościoła Polskokatolickiego w Rzeczypospolitej Polskiej (Dz.U. Nr 97, poz. 482 oraz z 1998 r. Nr 59, poz. 355, Nr 106, poz. 668 i Nr 117, poz.
-- **756)** ;
+- **6)** ustawie z dnia 30 czerwca 1995 r. o stosunku Państwa do Kościoła Polskokatolickiego w Rzeczypospolitej Polskiej (Dz.U. Nr 97, poz. 482 oraz z 1998 r. Nr 59, poz. 355, Nr 106, poz. 668 i Nr 117, poz. 756);
 - **7)** ustawie z dnia 20 lutego 1997 r. o stosunku Państwa do Kościoła Starokatolickiego Mariawitów w Rzeczypospolitej Polskiej (Dz.U. Nr 41, poz. 253 oraz z 1998 r. Nr 59, poz. 375, Nr 106, poz. 668 i Nr 117, poz. 756);
 - **8)** ustawie z dnia 20 lutego 1997 r. o stosunku Państwa do Kościoła Katolickiego Mariawitów w Rzeczypospolitej Polskiej (Dz.U. Nr 41, poz. 253 oraz z 1998 r. Nr 59, poz. 375, Nr 106, poz. 668 i Nr 117, poz. 756);
 - **9)** ustawie z dnia 20 lutego 1997 r. o stosunku Państwa do Kościoła Zielonoświątkowego w Rzeczypospolitej Polskiej (Dz.U. Nr 41, poz. 253 oraz z 1998 r. Nr 59, poz. 375, Nr 106, poz. 668 i Nr 117, poz. 756).

@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 22 czerwca 1995 r. o zakwaterowaniu Sił Zbrojnych Rzeczypospolitej Polskiej.*
 
 Łącznie: **83** orzeczeń
-(pominięto 179 orzeczeń sądów rejonowych)
+(pominięto 183 orzeczeń sądów rejonowych)
 
 ## art. 1 (3)
 

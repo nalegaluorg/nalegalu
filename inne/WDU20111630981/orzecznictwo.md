@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 9 czerwca 2011 r. - Prawo geologiczne i górnicze*
 
-Łącznie: **282** orzeczeń
-(pominięto 414 orzeczeń sądów rejonowych)
+Łącznie: **316** orzeczeń
+(pominięto 425 orzeczeń sądów rejonowych)
 
 ## art. 1 (2)
 
@@ -218,8 +218,9 @@ Orzeczenia powołujące: *Ustawa z dnia 9 czerwca 2011 r. - Prawo geologiczne i 
 - 2012-10-25 | SO | [I ACa 637/12](https://www.saos.org.pl/judgments/2908) | Wyrok
 - 2012-10-04 | SO | [I ACa 517/12](https://www.saos.org.pl/judgments/346) | Wyrok
 
-## art. 95 (27)
+## art. 95 (28)
 
+- 2025-12-17 | SO | [I ACa 2774/22](https://www.saos.org.pl/judgments/556817) | Wyrok
 - 2024-11-06 | SO | [V ACa 330/24](https://www.saos.org.pl/judgments/521792) | Wyrok
 - 2024-04-08 | SO | [V ACa 517/22](https://www.saos.org.pl/judgments/521797) | Wyrok
 - 2023-07-17 | SO | [I ACa 1951/22](https://www.saos.org.pl/judgments/493856) | Wyrok
@@ -314,9 +315,27 @@ Orzeczenia powołujące: *Ustawa z dnia 9 czerwca 2011 r. - Prawo geologiczne i 
 
 - 2014-11-18 | TK | [K 23/12](https://www.saos.org.pl/judgments/206461) | Wyrok ★
 
-## art. 144 (69)
+## art. 144 (87)
 
 - 2014-01-24 | SN | [V CSK 93/13](https://www.saos.org.pl/judgments/104185) | Wyrok ★
+- 2026-07-09 | SO | [I ACa 1264/24](https://www.saos.org.pl/judgments/556802) | Wyrok
+- 2026-05-25 | SO | [I ACa 186/26](https://www.saos.org.pl/judgments/552034) | Wyrok
+- 2026-04-13 | SO | [I ACa 464/25](https://www.saos.org.pl/judgments/551589) | Wyrok
+- 2026-04-13 | SO | [I ACa 196/25](https://www.saos.org.pl/judgments/551588) | Wyrok
+- 2026-03-06 | SO | [I ACa 481/24](https://www.saos.org.pl/judgments/556826) | Wyrok
+- 2026-02-23 | SO | [I ACa 816/25](https://www.saos.org.pl/judgments/551590) | Wyrok
+- 2026-02-13 | SO | [I ACa 2356/22](https://www.saos.org.pl/judgments/556810) | Wyrok
+- 2026-02-04 | SO | [I ACa 2279/24](https://www.saos.org.pl/judgments/556808) | Wyrok
+- 2025-12-30 | SO | [I ACa 3204/24](https://www.saos.org.pl/judgments/552379) | Wyrok
+- 2025-12-17 | SO | [I ACa 2774/22](https://www.saos.org.pl/judgments/556817) | Wyrok
+- 2025-12-15 | SO | [I ACa 3030/24](https://www.saos.org.pl/judgments/552377) | Wyrok
+- 2025-11-17 | SO | [I ACa 2800/24](https://www.saos.org.pl/judgments/552376) | Wyrok
+- 2025-07-28 | SO | [I ACa 1515/24](https://www.saos.org.pl/judgments/556803) | Wyrok
+- 2025-05-14 | SO | [I ACa 3088/24](https://www.saos.org.pl/judgments/552378) | Wyrok
+- 2025-04-08 | SO | [I ACa 86/25](https://www.saos.org.pl/judgments/556827) | Wyrok
+- 2025-03-24 | SO | [I ACa 3354/23](https://www.saos.org.pl/judgments/556822) | Wyrok
+- 2025-03-14 | SO | [I ACa 2408/22](https://www.saos.org.pl/judgments/556812) | Wyrok
+- 2025-03-10 | SO | [I ACa 3264/23](https://www.saos.org.pl/judgments/556821) | Wyrok
 - 2025-01-16 | SO | [V ACa 781/24](https://www.saos.org.pl/judgments/521949) | Wyrok
 - 2024-12-05 | SO | [V ACa 927/22](https://www.saos.org.pl/judgments/521950) | Wyrok
 - 2024-11-15 | SO | [I ACa 3173/23](https://www.saos.org.pl/judgments/522215) | Wyrok
@@ -386,10 +405,25 @@ Orzeczenia powołujące: *Ustawa z dnia 9 czerwca 2011 r. - Prawo geologiczne i 
 - 2014-11-12 | SO | [V ACa 315/14](https://www.saos.org.pl/judgments/71917) | Wyrok
 - 2014-06-26 | SO | [I ACa 249/14](https://www.saos.org.pl/judgments/56653) | Wyrok
 
-## art. 145 (51)
+## art. 145 (66)
 
 - 2013-11-22 | SN | [III CZP 75/13](https://www.saos.org.pl/judgments/103613) | Uchwała ★
 - 2014-01-24 | SN | [V CSK 93/13](https://www.saos.org.pl/judgments/104185) | Wyrok ★
+- 2026-04-13 | SO | [I ACa 1187/25](https://www.saos.org.pl/judgments/552028) | Wyrok
+- 2026-04-13 | SO | [I ACa 196/25](https://www.saos.org.pl/judgments/551588) | Wyrok
+- 2026-03-06 | SO | [I ACa 481/24](https://www.saos.org.pl/judgments/556826) | Wyrok
+- 2026-02-23 | SO | [I ACa 816/25](https://www.saos.org.pl/judgments/551590) | Wyrok
+- 2026-02-13 | SO | [I ACa 2356/22](https://www.saos.org.pl/judgments/556810) | Wyrok
+- 2026-02-04 | SO | [I ACa 2279/24](https://www.saos.org.pl/judgments/556808) | Wyrok
+- 2025-12-17 | SO | [I ACa 2774/22](https://www.saos.org.pl/judgments/556817) | Wyrok
+- 2025-12-15 | SO | [I ACa 3030/24](https://www.saos.org.pl/judgments/552377) | Wyrok
+- 2025-12-08 | SO | [I ACa 1774/25](https://www.saos.org.pl/judgments/552033) | Wyrok
+- 2025-11-03 | SO | [I ACa 3557/24](https://www.saos.org.pl/judgments/556824) | Wyrok
+- 2025-07-28 | SO | [I ACa 1515/24](https://www.saos.org.pl/judgments/556803) | Wyrok
+- 2025-05-26 | SO | [I ACa 966/24](https://www.saos.org.pl/judgments/556829) | Wyrok
+- 2025-05-14 | SO | [I ACa 3088/24](https://www.saos.org.pl/judgments/552378) | Wyrok
+- 2025-03-14 | SO | [I ACa 2408/22](https://www.saos.org.pl/judgments/556812) | Wyrok
+- 2025-03-10 | SO | [I ACa 3264/23](https://www.saos.org.pl/judgments/556821) | Wyrok
 - 2025-01-16 | SO | [V ACa 781/24](https://www.saos.org.pl/judgments/521949) | Wyrok
 - 2024-12-05 | SO | [V ACa 927/22](https://www.saos.org.pl/judgments/521950) | Wyrok
 - 2024-11-15 | SO | [I ACa 3173/23](https://www.saos.org.pl/judgments/522215) | Wyrok
@@ -440,9 +474,13 @@ Orzeczenia powołujące: *Ustawa z dnia 9 czerwca 2011 r. - Prawo geologiczne i 
 - 2016-02-19 | SO | [V ACa 514/15](https://www.saos.org.pl/judgments/211110) | Wyrok
 - 2012-10-12 | SO | [I ACa 636/12](https://www.saos.org.pl/judgments/2907) | Wyrok
 
-## art. 146 (30)
+## art. 146 (34)
 
 - 2014-01-24 | SN | [V CSK 93/13](https://www.saos.org.pl/judgments/104185) | Wyrok ★
+- 2026-04-13 | SO | [I ACa 196/25](https://www.saos.org.pl/judgments/551588) | Wyrok
+- 2025-12-15 | SO | [I ACa 3030/24](https://www.saos.org.pl/judgments/552377) | Wyrok
+- 2025-05-14 | SO | [I ACa 3088/24](https://www.saos.org.pl/judgments/552378) | Wyrok
+- 2025-01-27 | SO | [I ACa 3524/23](https://www.saos.org.pl/judgments/556823) | Wyrok
 - 2024-06-10 | SO | [I ACa 112/23](https://www.saos.org.pl/judgments/522206) | Wyrok
 - 2023-11-13 | SO | [I ACa 2768/22](https://www.saos.org.pl/judgments/493995) | Wyrok
 - 2023-07-17 | SO | [I ACa 1951/22](https://www.saos.org.pl/judgments/493856) | Wyrok
@@ -473,12 +511,15 @@ Orzeczenia powołujące: *Ustawa z dnia 9 czerwca 2011 r. - Prawo geologiczne i 
 - 2013-02-28 | SO | [I ACa 829/12](https://www.saos.org.pl/judgments/9651) | Wyrok
 - 2012-10-12 | SO | [I ACa 636/12](https://www.saos.org.pl/judgments/2907) | Wyrok
 
-## art. 146 § 1 (1)
+## art. 146 § 1 (3)
 
+- 2025-12-15 | SO | [I ACa 3030/24](https://www.saos.org.pl/judgments/552377) | Wyrok
+- 2025-05-14 | SO | [I ACa 3088/24](https://www.saos.org.pl/judgments/552378) | Wyrok
 - 2013-10-18 | SO | [I ACa 522/13](https://www.saos.org.pl/judgments/35668) | Wyrok
 
-## art. 147 (10)
+## art. 147 (11)
 
+- 2025-12-15 | SO | [I ACa 3030/24](https://www.saos.org.pl/judgments/552377) | Wyrok
 - 2024-07-15 | SO | [V ACa 809/22](https://www.saos.org.pl/judgments/521798) | Wyrok
 - 2024-03-28 | SO | [V ACa 431/22](https://www.saos.org.pl/judgments/521796) | Wyrok
 - 2018-11-30 | SO | [I ACa 304/18](https://www.saos.org.pl/judgments/372191) | Wyrok
@@ -501,9 +542,15 @@ Orzeczenia powołujące: *Ustawa z dnia 9 czerwca 2011 r. - Prawo geologiczne i 
 - 2014-03-26 | SO | [I ACa 5/14](https://www.saos.org.pl/judgments/43199) | Wyrok
 - 2013-02-28 | SO | [I ACa 829/12](https://www.saos.org.pl/judgments/9651) | Wyrok
 
-## art. 149 (16)
+## art. 149 (22)
 
 - 2014-01-24 | SN | [V CSK 93/13](https://www.saos.org.pl/judgments/104185) | Wyrok ★
+- 2026-04-13 | SO | [I ACa 464/25](https://www.saos.org.pl/judgments/551589) | Wyrok
+- 2026-04-13 | SO | [I ACa 196/25](https://www.saos.org.pl/judgments/551588) | Wyrok
+- 2025-05-14 | SO | [I ACa 3088/24](https://www.saos.org.pl/judgments/552378) | Wyrok
+- 2025-04-08 | SO | [I ACa 86/25](https://www.saos.org.pl/judgments/556827) | Wyrok
+- 2025-03-25 | SO | [I ACa 2799/22](https://www.saos.org.pl/judgments/556818) | Wyrok
+- 2025-03-06 | SO | [I ACa 3122/23](https://www.saos.org.pl/judgments/556820) | Wyrok
 - 2023-11-13 | SO | [I ACa 2768/22](https://www.saos.org.pl/judgments/493995) | Wyrok
 - 2023-07-17 | SO | [I ACa 1951/22](https://www.saos.org.pl/judgments/493856) | Wyrok
 - 2022-10-31 | SO | [I ACa 951/22](https://www.saos.org.pl/judgments/494777) | Wyrok
@@ -534,9 +581,13 @@ Orzeczenia powołujące: *Ustawa z dnia 9 czerwca 2011 r. - Prawo geologiczne i 
 - 2016-02-19 | SO | [V ACa 514/15](https://www.saos.org.pl/judgments/211110) | Wyrok
 - 2014-07-29 | SO | [I ACa 485/14](https://www.saos.org.pl/judgments/61862) | Wyrok
 
-## art. 151 (8)
+## art. 151 (12)
 
 - 2014-01-24 | SN | [V CSK 93/13](https://www.saos.org.pl/judgments/104185) | Wyrok ★
+- 2026-07-09 | SO | [I ACa 1264/24](https://www.saos.org.pl/judgments/556802) | Wyrok
+- 2026-04-13 | SO | [I ACa 1187/25](https://www.saos.org.pl/judgments/552028) | Wyrok
+- 2025-07-28 | SO | [I ACa 1515/24](https://www.saos.org.pl/judgments/556803) | Wyrok
+- 2025-02-06 | SO | [I ACa 2104/22](https://www.saos.org.pl/judgments/556806) | Wyrok
 - 2024-07-15 | SO | [V ACa 809/22](https://www.saos.org.pl/judgments/521798) | Wyrok
 - 2022-07-04 | SO | [I ACa 474/22](https://www.saos.org.pl/judgments/494225) | Wyrok
 - 2022-01-31 | SO | [V ACa 244/20](https://www.saos.org.pl/judgments/479076) | Wyrok
@@ -657,12 +708,18 @@ Orzeczenia powołujące: *Ustawa z dnia 9 czerwca 2011 r. - Prawo geologiczne i 
 - 2017-02-22 | SO | [V ACa 407/16](https://www.saos.org.pl/judgments/481669) | Wyrok
 - 2012-09-20 | SO | [V ACa 341/12](https://www.saos.org.pl/judgments/494) | Wyrok
 
-## art. 361 (1)
+## art. 361 (2)
 
+- 2026-02-04 | SO | [I ACa 2279/24](https://www.saos.org.pl/judgments/556808) | Wyrok
 - 2017-12-06 | SO | [V ACa 732/17](https://www.saos.org.pl/judgments/318474) | Wyrok
 
-## art. 435 (2)
+## art. 361 § 1 (1)
 
+- 2026-02-04 | SO | [I ACa 2279/24](https://www.saos.org.pl/judgments/556808) | Wyrok
+
+## art. 435 (3)
+
+- 2026-02-04 | SO | [I ACa 2279/24](https://www.saos.org.pl/judgments/556808) | Wyrok
 - 2020-09-21 | SO | [V ACa 163/18](https://www.saos.org.pl/judgments/457875) | Wyrok
 - 2018-11-30 | SO | [I ACa 304/18](https://www.saos.org.pl/judgments/372191) | Wyrok
 
@@ -678,8 +735,16 @@ Orzeczenia powołujące: *Ustawa z dnia 9 czerwca 2011 r. - Prawo geologiczne i 
 
 - 2023-11-13 | SO | [I ACa 2768/22](https://www.saos.org.pl/judgments/493995) | Wyrok
 
-## (ogólnie) (71)
+## (ogólnie) (79)
 
+- 2026-06-15 | SO | [I ACa 368/23](https://www.saos.org.pl/judgments/556825) | Wyrok
+- 2026-05-18 | SO | [I ACa 2580/24](https://www.saos.org.pl/judgments/556815) | Wyrok
+- 2025-12-12 | SO | [I ACa 2652/22](https://www.saos.org.pl/judgments/556816) | Wyrok
+- 2025-12-09 | SO | [III AUa 993/25](https://www.saos.org.pl/judgments/548264) | Wyrok
+- 2025-10-13 | SO | [I ACa 2800/22](https://www.saos.org.pl/judgments/556819) | Wyrok
+- 2025-10-08 | SO | [I ACa 999/25](https://www.saos.org.pl/judgments/552053) | Wyrok
+- 2025-07-30 | SO | [III AUa 1220/24](https://www.saos.org.pl/judgments/549574) | Wyrok
+- 2025-03-03 | SO | [I ACa 222/24](https://www.saos.org.pl/judgments/556807) | Wyrok
 - 2024-11-22 | SO | [V ACa 385/22](https://www.saos.org.pl/judgments/521793) | Wyrok
 - 2024-09-19 | SO | [V ACa 389/22](https://www.saos.org.pl/judgments/521794) | Wyrok
 - 2024-08-12 | SO | [I ACa 2138/23](https://www.saos.org.pl/judgments/522208) | Wyrok

@@ -20,10 +20,9 @@ source: pdf
 | Typ aktu | Umowa międzynarodowa |
 | Status | obowiązujący |
 | W mocy | tak |
-| Data ogłoszenia | 2026-05-09 |
+| Data ogłoszenia | 2025-12-08 |
 | Data wydania | 2026-02-19 |
-| Wejście w życie | 2026-01-22 |
-| Ostatnia zmiana | 2026-02-20 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000189) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/189/text.pdf) |
 
 W imieniu Rzeczypospolitej Polskiej PREZYDENT RZECZYPOSPOLITEJ POLSKIEJ podaje do powszechnej wiadomości: Dnia 9 maja 2025 roku w Nancy został podpisany Traktat o wzmocnionej współpracy i przyjaźni między Rzecząpospolitą Polską a Republiką Francuską, w następującym brzmieniu: Po zaznajomieniu się z powyższym Traktatem, w imieniu Rzeczypospolitej Polskiej oświadczam, że: – został on uznany za słuszny zarówno w całości, jak i każde z postanowień w nim zawartych, – jest przyjęty, ratyfikowany i potwierdzony, – będzie niezmiennie zachowywany.

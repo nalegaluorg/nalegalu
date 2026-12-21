@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 25 września 1981 r. o przedsiębiorstwach państwowych.*
 
-Łącznie: **146** orzeczeń
-(pominięto 145 orzeczeń sądów rejonowych)
+Łącznie: **148** orzeczeń
+(pominięto 149 orzeczeń sądów rejonowych)
 
 ## art. 1 (4)
 
@@ -204,7 +204,7 @@ Orzeczenia powołujące: *Ustawa z dnia 25 września 1981 r. o przedsiębiorstwa
 - 2014-10-13 | SO | [VII Pz 105/14](https://www.saos.org.pl/judgments/64222) | Uzasadnienie
 - 2014-10-13 | SO | [VII Pz 104/14](https://www.saos.org.pl/judgments/64220) | Uzasadnienie
 
-## art. 50 (6)
+## art. 50 (7)
 
 - 2006-08-23 | SN | [III CZP 68/06](https://www.saos.org.pl/judgments/84522) | Uchwała ★
 - 2019-05-16 | SO | [II AKa 165/18](https://www.saos.org.pl/judgments/388518) | Wyrok
@@ -212,6 +212,7 @@ Orzeczenia powołujące: *Ustawa z dnia 25 września 1981 r. o przedsiębiorstwa
 - 2015-11-27 | SO | [II AKa 348/15](https://www.saos.org.pl/judgments/198233) | Wyrok
 - 2013-10-04 | SO | [II AKa 290/13](https://www.saos.org.pl/judgments/140862) | Wyrok
 - 2012-09-20 | SO | [VI ACa 649/12](https://www.saos.org.pl/judgments/3099) | Wyrok
+- 2006-01-26 | SO | [I ACa 1305/05](https://www.saos.org.pl/judgments/555309) | Wyrok
 
 ## art. 51 (4)
 
@@ -249,7 +250,7 @@ Orzeczenia powołujące: *Ustawa z dnia 25 września 1981 r. o przedsiębiorstwa
 
 - 2015-03-20 | SO | [II AKa 44/15](https://www.saos.org.pl/judgments/150651) | Wyrok
 
-## (ogólnie) (30)
+## (ogólnie) (31)
 
 - 2021-02-18 | SO | [I ACa 924/19](https://www.saos.org.pl/judgments/516815) | Wyrok
 - 2020-11-04 | SO | [I ACa 414/20](https://www.saos.org.pl/judgments/434329) | Wyrok
@@ -263,6 +264,7 @@ Orzeczenia powołujące: *Ustawa z dnia 25 września 1981 r. o przedsiębiorstwa
 - 2019-10-21 | SO | [XIII GC 1774/15](https://www.saos.org.pl/judgments/414938) | Wyrok
 - 2019-02-07 | SO | [XVIII C 15/15](https://www.saos.org.pl/judgments/417235) | Wyrok
 - 2013-10-24 | SO | [I C 678/13](https://www.saos.org.pl/judgments/143752) | Wyrok
+- 2026-09-11 | SO | [II Ca 53/25](https://www.saos.org.pl/judgments/555306) | Postanowienie
 - 2024-07-30 | SO | [II Ca 754/23](https://www.saos.org.pl/judgments/522941) | Postanowienie
 - 2024-02-09 | SO | [II Ca 1365/21](https://www.saos.org.pl/judgments/525372) | Postanowienie
 - 2021-10-20 | SO | [II Ca 107/21](https://www.saos.org.pl/judgments/538045) | Postanowienie

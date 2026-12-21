@@ -23,7 +23,7 @@ source: pdf
 | Status | akt posiada tekst jednolity |
 | W mocy | tak |
 | Data ogłoszenia | 2000-07-20 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-12-14 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20000620718) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2000/718/text.pdf) |
 
 **Art. 1.**
@@ -182,17 +182,23 @@ source: pdf
 
 - **1)** akty prawa miejscowego stanowione przez wojewodę i organy administracji niezespolonej;
 - **2)** akty prawa miejscowego stanowione przez sejmik województwa, organ powiatu oraz organ gminy, w tym statuty województwa, powiatu i gminy;
+- **2a)** akty prawa miejscowego stanowione przez organ związku metropolitalnego;
 - **3)** statuty związków międzygminnych, statuty związków powiatów oraz statuty związków powiatowo-gminnych;
 - **3a)** statuty związków metropolitalnych;
 - **4)** akty Prezesa Rady Ministrów uchylające akty prawa miejscowego stanowionego przez wojewodę i organy administracji niezespolonej;
-- **5)** wyroki sądu administracyjnego uwzględniające skargi na akty prawa miejscowego stanowionego przez: wojewodę i organy administracji niezespolonej, organ samorządu województwa, organ powiatu i organ gminy;
+- **5)** wyroki sądu administracyjnego uwzględniające skargi na akty prawa miejscowego stanowionego przez: wojewodę i organy administracji niezespolonej, organ samorządu województwa, organ powiatu, organ gminy i organ związku metropolitalnego;
 - **6)** porozumienia w sprawie wykonywania zadań publicznych zawarte:
     - **a)** między jednostkami samorządu terytorialnego,
     - **b)** między jednostkami samorządu terytorialnego i organami administracji rządowej;
 
-- **7)** uchwały budżetowe gminy, powiatu i województwa oraz sprawozdanie z wykonania budżetu gminy, powiatu i województwa;
+- **6a)** porozumienia w sprawie wykonywania zadań publicznych zawarte między związkiem metropolitalnym i:
+    - **a)** jednostką samorządu terytorialnego,
+    - **b)** związkiem międzygminnym, związkiem powiatów lub związkiem powiatowo-gminnym,
+    - **c)** organem administracji rządowej;
+
+- **7)** uchwały budżetowe gminy, powiatu, województwa i związku metropolitalnego oraz sprawozdanie z wykonania budżetu gminy, powiatu, województwa i związku metropolitalnego;
 - **8)** obwieszczenia o wygaśnięciu mandatu wójta (burmistrza, prezydenta miasta) oraz o rozwiązaniu sejmiku województwa, rady powiatu lub rady gminy;
-- **8a)** rozstrzygnięcia nadzorcze dotyczące aktów prawa miejscowego stanowionych przez jednostki samorządu terytorialnego;
+- **8a)** rozstrzygnięcia nadzorcze dotyczące aktów prawa miejscowego stanowionych przez jednostki samorządu terytorialnego i związki metropolitalne;
 - **9)** statut urzędu wojewódzkiego;
 - **10)** inne akty prawne, informacje, komunikaty, obwieszczenia i ogłoszenia, jeżeli tak stanowią przepisy szczególne.
 

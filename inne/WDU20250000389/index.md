@@ -6,7 +6,7 @@ publisher: DU
 year: 2025
 pos: 389
 act_type: Ustawa
-status: obowiązujący
+status: akt objęty tekstem jednolitym
 domain: null
 source: pdf
 ---
@@ -20,11 +20,11 @@ source: pdf
 | Adres publikacyjny | Dz.U. 2025 poz. 389 |
 | ISAP | WDU20250000389 |
 | Typ aktu | Ustawa |
-| Status | obowiązujący |
+| Status | akt objęty tekstem jednolitym |
 | W mocy | tak |
-| Data ogłoszenia | 2025-03-21 |
+| Data ogłoszenia | 2025-02-21 |
 | Data wydania | 2025-03-26 |
-| Ostatnia zmiana | 2025-03-28 |
+| Ostatnia zmiana | 2026-10-06 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000389) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/389/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 13 czerwca 2003 r. o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2025 r. poz. 223) wprowadza się następujące zmiany:

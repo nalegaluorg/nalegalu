@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów*
 
-Łącznie: **793** orzeczeń
-(pominięto 1208 orzeczeń sądów rejonowych)
+Łącznie: **798** orzeczeń
+(pominięto 1235 orzeczeń sądów rejonowych)
 
 ## art. 1 (26)
 
@@ -630,10 +630,19 @@ Orzeczenia powołujące: *Ustawa z dnia 16 lutego 2007 r. o ochronie konkurencji
 
 - 2013-12-05 | SO | [I ACa 918/13](https://www.saos.org.pl/judgments/31349) | Wyrok
 
-## art. 19 (2)
+## art. 19 (3)
 
 - 2020-02-19 | SO | [I ACa 432/19](https://www.saos.org.pl/judgments/451253) | Wyrok
 - 2016-10-27 | SO | [VI ACa 995/15](https://www.saos.org.pl/judgments/269323) | Wyrok
+- 2025-07-28 | SO | [II Ca 1249/24](https://www.saos.org.pl/judgments/555406) | Wyrok
+
+## art. 19 § 15 (1)
+
+- 2025-07-28 | SO | [II Ca 1249/24](https://www.saos.org.pl/judgments/555406) | Wyrok
+
+## art. 19 § 19 (1)
+
+- 2025-07-28 | SO | [II Ca 1249/24](https://www.saos.org.pl/judgments/555406) | Wyrok
 
 ## art. 21 (1)
 
@@ -644,17 +653,20 @@ Orzeczenia powołujące: *Ustawa z dnia 16 lutego 2007 r. o ochronie konkurencji
 - 2016-10-27 | SO | [VI ACa 995/15](https://www.saos.org.pl/judgments/269323) | Wyrok
 - 2014-06-26 | KIO | [KIO 1028/14](https://www.saos.org.pl/judgments/161317) | Wyrok
 
-## art. 23 (37)
+## art. 23 (40)
 
 - 2005-10-05 | TK | [SK 39/05](https://www.saos.org.pl/judgments/107266) | Wyrok ★
 - 2006-07-13 | SN | [III SZP 3/06](https://www.saos.org.pl/judgments/84453) | Uchwała ★
 - 2009-05-13 | SN | [III SK 41/08](https://www.saos.org.pl/judgments/90232) | Wyrok ★
 - 2008-10-03 | SN | [I CSK 70/08](https://www.saos.org.pl/judgments/88778) | Wyrok ★
 - 2006-06-20 | SN | [III SK 7/06](https://www.saos.org.pl/judgments/84404) | Wyrok ★
+- 2026-03-19 | SO | [I ACa 1648/23](https://www.saos.org.pl/judgments/551319) | Wyrok
 - 2026-01-15 | SO | [I ACa 494/23](https://www.saos.org.pl/judgments/547715) | Wyrok
+- 2025-04-29 | SO | [I ACa 1961/23](https://www.saos.org.pl/judgments/555820) | Wyrok
 - 2025-04-28 | SO | [I ACa 3375/23](https://www.saos.org.pl/judgments/531187) | Wyrok
 - 2025-03-27 | SO | [I ACa 4026/24](https://www.saos.org.pl/judgments/539015) | Wyrok
 - 2025-03-26 | SO | [I ACa 2621/23](https://www.saos.org.pl/judgments/545988) | Wyrok
+- 2025-03-07 | SO | [I ACa 1963/23](https://www.saos.org.pl/judgments/552483) | Wyrok
 - 2024-07-01 | SO | [I ACa 2999/23](https://www.saos.org.pl/judgments/529106) | Wyrok
 - 2024-03-15 | SO | [V ACa 1817/23](https://www.saos.org.pl/judgments/542647) | Wyrok
 - 2024-01-23 | SO | [I ACa 1236/23](https://www.saos.org.pl/judgments/493468) | Wyrok
@@ -684,7 +696,7 @@ Orzeczenia powołujące: *Ustawa z dnia 16 lutego 2007 r. o ochronie konkurencji
 - 2018-01-12 | SO | [III Ca 1522/17](https://www.saos.org.pl/judgments/338919) | Uzasadnienie
 - 2018-01-04 | SO | [I C 662/16](https://www.saos.org.pl/judgments/322509) | Uzasadnienie
 
-## art. 24 (205)
+## art. 24 (206)
 
 - 2015-09-09 | SN | [III SZP 2/15](https://www.saos.org.pl/judgments/243282) | Uchwała ★
 - 2013-12-13 | SN | [III CZP 73/13](https://www.saos.org.pl/judgments/103848) | Uchwała ★
@@ -866,6 +878,7 @@ Orzeczenia powołujące: *Ustawa z dnia 16 lutego 2007 r. o ochronie konkurencji
 - 2016-05-19 | SO | [VI ACa 541/15](https://www.saos.org.pl/judgments/236322) | Uzasadnienie
 - 2014-10-09 | SO | [VI ACa 1809/13](https://www.saos.org.pl/judgments/69286) | Uzasadnienie
 - 2011-03-28 | SO | [VI ACa 1083/10](https://www.saos.org.pl/judgments/1167) | Uzasadnienie
+- 2025-07-28 | SO | [II Ca 1249/24](https://www.saos.org.pl/judgments/555406) | Wyrok
 - 2023-10-02 | SO | [I C 680/23](https://www.saos.org.pl/judgments/499053) | Wyrok
 - 2022-09-12 | SO | [I C 731/20](https://www.saos.org.pl/judgments/486203) | Wyrok
 - 2020-07-20 | SO | [I C 784/19](https://www.saos.org.pl/judgments/427871) | Wyrok
@@ -1647,8 +1660,9 @@ Orzeczenia powołujące: *Ustawa z dnia 16 lutego 2007 r. o ochronie konkurencji
 
 - 2005-12-07 | SN | [III SZP 3/05](https://www.saos.org.pl/judgments/83925) | Uchwała ★
 
-## (ogólnie) (34)
+## (ogólnie) (35)
 
+- 2024-06-25 | SO | [I ACa 619/23](https://www.saos.org.pl/judgments/555132) | Wyrok
 - 2023-03-30 | SO | [III AUa 433/22](https://www.saos.org.pl/judgments/504987) | Wyrok
 - 2022-09-30 | SO | [I ACa 185/22](https://www.saos.org.pl/judgments/483622) | Wyrok
 - 2021-11-16 | SO | [I ACa 223/20](https://www.saos.org.pl/judgments/486494) | Wyrok

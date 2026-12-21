@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 24 maja 1990 r. o zmianie niektórych przepisów o zaopatrzeniu emerytalnym.*
 
-Łącznie: **66** orzeczeń
+Łącznie: **68** orzeczeń
 (pominięto 10 orzeczeń sądów rejonowych)
 
 ## art. 1 (6)
@@ -145,9 +145,10 @@ Orzeczenia powołujące: *Ustawa z dnia 24 maja 1990 r. o zmianie niektórych pr
 
 - 1996-01-30 | SN | [II UZP 25/95](https://www.saos.org.pl/judgments/77063) | Uchwała ★
 
-## (ogólnie) (15)
+## (ogólnie) (17)
 
 - 2025-06-11 | SO | [III AUa 1019/24](https://www.saos.org.pl/judgments/540480) | Wyrok
+- 2024-02-21 | SO | [III AUa 567/23](https://www.saos.org.pl/judgments/557265) | Wyrok
 - 2023-02-14 | SO | [III AUa 463/22](https://www.saos.org.pl/judgments/505007) | Wyrok
 - 2023-02-01 | SO | [III AUa 666/21](https://www.saos.org.pl/judgments/486362) | Wyrok
 - 2022-10-19 | SO | [III AUa 784/21](https://www.saos.org.pl/judgments/481651) | Wyrok
@@ -155,6 +156,7 @@ Orzeczenia powołujące: *Ustawa z dnia 24 maja 1990 r. o zmianie niektórych pr
 - 2022-09-21 | SO | [III AUa 193/22](https://www.saos.org.pl/judgments/527277) | Wyrok
 - 2022-08-23 | SO | [III AUa 131/22](https://www.saos.org.pl/judgments/491612) | Wyrok
 - 2022-07-27 | SO | [III AUa 1605/21](https://www.saos.org.pl/judgments/527276) | Wyrok
+- 2022-06-15 | SO | [III AUa 1492/21](https://www.saos.org.pl/judgments/555223) | Wyrok
 - 2022-04-14 | SO | [III AUa 1478/21](https://www.saos.org.pl/judgments/484449) | Wyrok
 - 2019-01-30 | SO | [III AUa 2060/18](https://www.saos.org.pl/judgments/444448) | Wyrok
 - 2018-11-29 | SO | [III AUa 1859/18](https://www.saos.org.pl/judgments/393397) | Wyrok

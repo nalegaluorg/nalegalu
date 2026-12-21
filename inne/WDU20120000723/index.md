@@ -22,30 +22,19 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2012-06-19 |
 | Data wydania | 2012-06-26 |
-| Ostatnia zmiana | 2024-03-14 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20120000723) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2012/723/text.pdf) |
 
 w sprawie wysokości i sposobu wnoszenia opłat przez jednostki badawcze za kontrolę i weryfikację spełniania zasad Dobrej Praktyki Laboratoryjnej Na podstawie art. 17 ust. 4 ustawy z dnia 25 lutego 2011 r. o substancjach chemicznych i ich mieszaninach (Dz. U.
 Nr 63, poz. 322) zarządza się, co następuje:
-
-**§ 1.** Rozporządzenie określa wysokość i sposób wnoszenia opłaty:
-
-- **1)** jednorazowej za kontrolę i weryfikację spełniania przez jednostkę badawczą zasad Dobrej Praktyki Laboratoryjnej w celu uzyskania przez tę jednostkę certyfikatu Dobrej Praktyki Laboratoryjnej i wpisu jej do wykazu certyfikowanych jednostek badawczych;
-- **2)** rocznej za kontrolę i weryfikację spełniania przez certyfikowane jednostki badawcze zasad Dobrej Praktyki Laboratoryjnej.
-
-**§ 2.**
-
-1. Opłata jednorazowa, o której mowa w § 1 pkt 1, wynosi 6000 zł.
-
+§ 1. Rozporządzenie określa wysokość i sposób wnoszenia opłaty:
+1) jednorazowej za kontrolę i weryfikację spełniania przez jednostkę badawczą zasad Dobrej Praktyki Laboratoryjnej w celu uzyskania przez tę jednostkę certyfikatu Dobrej Praktyki Laboratoryjnej i wpisu jej do wykazu certyfikowanych jednostek badawczych;
+2) rocznej za kontrolę i weryfikację spełniania przez certyfikowane jednostki badawcze zasad Dobrej Praktyki Laboratoryjnej.
+§ 2. 1. Opłata jednorazowa, o której mowa w § 1 pkt 1, wynosi 6000 zł.
 2. Opłatę jednorazową wnosi się wraz ze złożeniem wniosku o wydanie certyfikatu i wpis do wykazu certyfikowanych jednostek badawczych.
-
-**§ 3.**
-
-1. Opłata roczna, o której mowa w § 1 pkt 2, wynosi 6000 zł.
-
+§ 3. 1. Opłata roczna, o której mowa w § 1 pkt 2, wynosi 6000 zł.
 2. Opłatę roczną wnosi się najpóźniej do ostatniego dnia miesiąca następującego po miesiącu, w którym Inspektor do spraw Substancji Chemicznych wydał ostatnią decyzję stwierdzającą spełnianie zasad Dobrej Praktyki Laboratoryjnej, z zastrzeżeniem art. 17 ust. 2 ustawy z dnia 25 lutego 2011 r. o substancjach chemicznych i ich mieszaninach.
-
-**§ 4.** Opłaty, o których mowa w § 2 i § 3, wnosi się na rachunek Biura do spraw Substancji Chemicznych.
-
-**§ 5.** Rozporządzenie wchodzi w życie z dniem ogłoszenia. Minister Zdrowia: B.A. Arłukowicz
+§ 4. Opłaty, o których mowa w § 2 i § 3, wnosi się na rachunek Biura do spraw Substancji Chemicznych.
+§ 5. Rozporządzenie wchodzi w życie z dniem ogłoszenia.
+Minister Zdrowia: B.A. Arłukowicz
 

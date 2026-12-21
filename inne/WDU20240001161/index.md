@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2024-07-28 |
 | Data wydania | 2024-08-02 |
-| Ostatnia zmiana | 2026-06-03 |
+| Ostatnia zmiana | 2026-10-09 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001161) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2024/1161/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -550,7 +550,7 @@ source: pdf
 
 **Art. 26.**
 
-1. W celu wykonywania zadań Komisji upoważnieni pracownicy urzędu Komisji lub inne osoby, w przypadku, o którym mowa w ust. 7, zwane dalej „kontrolerami”, mogą przeprowadzać kontrolę działalności lub sytuacji finansowej:
+1. W celu wykonywania zadań Komisji upoważnieni pracownicy urzędu Komisji lub inne osoby, w przypadku, o którym mowa w ust. 7 i 7a, zwane dalej „kontrolerami”, mogą przeprowadzać kontrolę działalności lub sytuacji finansowej:
 
 - **1)** podmiotu nadzorowanego, o którym mowa w art. 5 pkt 1, 2, 4–6c, 8–13 i 15–25,
 - **2)** osoby trzeciej, której podmiot, o którym mowa w pkt 1, powierzył, w granicach upoważnienia wynikającego z właściwych przepisów, wykonywanie niektórych czynności z zakresu podlegającego nadzorowi Komisji,
@@ -578,6 +578,8 @@ source: pdf
 6. Przedstawicielom organów nadzoru w innych państwach członkowskich, w których zagraniczne firmy inwestycyjne prowadzące działalność maklerską na terytorium Rzeczypospolitej Polskiej uzyskały zezwolenie, przysługuje – w związku z wykonywaniem uprawnień w zakresie kontroli, o której mowa w ust. 1, w stosunku do oddziałów i przedstawicielstw zagranicznych firm inwestycyjnych – prawo dostępu do informacji stanowiących tajemnicę zawodową, będących w posiadaniu tych podmiotów i osób fizycznych w nich zatrudnionych lub pozostających z nimi w stosunku zlecenia lub innym stosunku prawnym o podobnym charakterze.
 
 7. Do przeprowadzenia kontroli dotyczącej funkcjonowania systemów informatycznych kontrolowanego lub jego sprawozdań finansowych, ksiąg rachunkowych lub innych dokumentów i informacji finansowych Przewodniczący Komisji może upoważnić również osobę niebędącą pracownikiem urzędu Komisji, dysponującą niezbędną wiedzą w tym zakresie.
+
+7a. Do udziału w kontroli podmiotu, o którym mowa w art. 5 pkt 16, Przewodniczący Komisji, na wniosek Europejskiego Urzędu Nadzoru Giełd i Papierów Wartościowych, może upoważnić jego przedstawiciela. Przedstawicielowi Europejskiego Urzędu Nadzoru Giełd i Papierów Wartościowych przysługuje prawo dostępu do informacji stanowiących tajemnicę zawodową, będących w posiadaniu podmiotu, o którym mowa w art. 5 pkt 16, i osób fizycznych w nim zatrudnionych lub pozostających z nim w stosunku zlecenia lub w innym stosunku prawnym o podobnym charakterze – w zakresie przeprowadzanej kontroli.
 
 8. (uchylony)
 
@@ -620,7 +622,7 @@ source: pdf
 - **9)** datę rozpoczęcia kontroli oraz przewidywany czas trwania kontroli;
 - **10)** pouczenie o prawach i obowiązkach kontrolowanego.
 
-1a. W przypadku przeprowadzania kontroli przez osoby, o których mowa w art. 26 ust. 7, w upoważnieniu, o którym mowa w ust. 1, wskazuje się także imię i nazwisko tej osoby oraz numer dokumentu potwierdzającego jej tożsamość.
+1a. W przypadku przeprowadzania kontroli przez osoby, o których mowa w art. 26 ust. 7 i 7, w upoważnieniu, o którym mowa w ust. 1, wskazuje się także imię i nazwisko tej osoby oraz numer dokumentu potwierdzającego jej tożsamość.
 
 2. W przypadku konieczności wydłużenia czasu trwania kontroli, zmiany jej przedmiotu lub zakresu albo miejsca jej przeprowadzenia niezwłocznie pisemnie informuje się o tym kontrolowanego.
 
@@ -640,7 +642,7 @@ source: pdf
 
 **Art. 30.**
 
-1. Kontrolę przeprowadza zespół kontrolujący, składający się z co najmniej dwóch kontrolerów, po okazaniu kontrolowanemu lub osobie przez niego upoważnionej legitymacji służbowej lub dokumentu potwierdzającego tożsamość oraz doręczeniu upoważnienia do przeprowadzenia kontroli. Obowiązek okazania legitymacji służbowej nie dotyczy osób, o których mowa w art. 26 ust. 7.
+1. Kontrolę przeprowadza zespół kontrolujący, składający się z co najmniej dwóch kontrolerów, po okazaniu kontrolowanemu lub osobie przez niego upoważnionej legitymacji służbowej lub dokumentu potwierdzającego tożsamość oraz doręczeniu upoważnienia do przeprowadzenia kontroli. Obowiązek okazania legitymacji służbowej nie dotyczy osób, o których mowa w art. 26 ust. 7 i 7a.
 
 2. W przypadku nieobecności kontrolowanego lub osoby przez niego upoważnionej czynności kontrolne mogą być wszczęte po okazaniu legitymacji służbowej pracownikowi kontrolowanego lub przywołanemu świadkowi, którym powinien być funkcjonariusz publiczny, niebędący jednak pracownikiem organu przeprowadzającego kontrolę. W takim przypadku upoważnienie doręcza się kontrolowanemu niezwłocznie, nie później jednak niż trzeciego dnia od wszczęcia kontroli.
 

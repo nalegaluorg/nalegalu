@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 2009 r. o finansach publicznych*
 
-Łącznie: **519** orzeczeń
-(pominięto 487 orzeczeń sądów rejonowych)
+Łącznie: **528** orzeczeń
+(pominięto 508 orzeczeń sądów rejonowych)
 
 ## art. 1 (1)
 
@@ -38,11 +38,12 @@ Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 2009 r. o finansach publiczn
 - 2018-12-27 | SO | [II AKa 448/18](https://www.saos.org.pl/judgments/371217) | Wyrok
 - 2011-02-23 | KIO | [KIO 315/11](https://www.saos.org.pl/judgments/117616) | Wyrok
 
-## art. 5 (22)
+## art. 5 (23)
 
 - 2013-07-15 | TK | [K 7/12](https://www.saos.org.pl/judgments/111574) | Wyrok ★
 - 2013-06-25 | TK | [K 30/12](https://www.saos.org.pl/judgments/111594) | Wyrok ★
 - 2010-09-30 | SN | [I KZP 16/10](https://www.saos.org.pl/judgments/93009) | Postanowienie
+- 2024-10-03 | SO | [I AGa 35/23](https://www.saos.org.pl/judgments/552175) | Wyrok
 - 2022-03-31 | SO | [VII AGa 1011/21](https://www.saos.org.pl/judgments/469674) | Wyrok
 - 2018-10-26 | SO | [V ACa 855/17](https://www.saos.org.pl/judgments/379746) | Wyrok
 - 2018-01-11 | SO | [I ACa 800/17](https://www.saos.org.pl/judgments/327467) | Wyrok
@@ -267,7 +268,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 2009 r. o finansach publiczn
 
 - 2014-02-26 | TK | [K 52/12](https://www.saos.org.pl/judgments/160146) | Postanowienie ★
 
-## art. 44 (59)
+## art. 44 (60)
 
 - 2012-12-12 | TK | [K 1/12](https://www.saos.org.pl/judgments/110895) | Wyrok ★
 - 2012-03-28 | SN | [V CSK 150/11](https://www.saos.org.pl/judgments/97692) | Wyrok ★
@@ -311,6 +312,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 2009 r. o finansach publiczn
 - 2024-02-06 | SO | [IV Pa 14/23](https://www.saos.org.pl/judgments/508803) | Wyrok
 - 2023-03-29 | SO | [III K 422/21](https://www.saos.org.pl/judgments/506988) | Wyrok
 - 2021-10-20 | SO | [IV Pa 40/21](https://www.saos.org.pl/judgments/491229) | Wyrok
+- 2018-12-18 | SO | [I C 713/13](https://www.saos.org.pl/judgments/551462) | Wyrok
 - 2018-11-05 | SO | [V Ca 561/18](https://www.saos.org.pl/judgments/458223) | Wyrok
 - 2018-02-08 | SO | [III Pa 37/17](https://www.saos.org.pl/judgments/394995) | Wyrok
 - 2013-03-28 | SO | [V Pa 29/13](https://www.saos.org.pl/judgments/9259) | Wyrok
@@ -333,10 +335,11 @@ Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 2009 r. o finansach publiczn
 
 - 2010-09-03 | KIO | [KIO 1784/10](https://www.saos.org.pl/judgments/116595) | Wyrok
 
-## art. 49 (8)
+## art. 49 (9)
 
 - 2014-05-28 | SN | [I CSK 361/13](https://www.saos.org.pl/judgments/165898) | Wyrok ★
 - 2014-04-11 | SN | [I CSK 397/13](https://www.saos.org.pl/judgments/165726) | Wyrok ★
+- 2026-05-08 | SO | [I ACa 977/23](https://www.saos.org.pl/judgments/556403) | Wyrok
 - 2022-06-22 | SO | [I ACa 602/22](https://www.saos.org.pl/judgments/477753) | Wyrok
 - 2015-06-18 | SO | [I ACa 811/15](https://www.saos.org.pl/judgments/239569) | Wyrok
 - 2014-10-30 | SO | [I ACa 268/13](https://www.saos.org.pl/judgments/148045) | Wyrok
@@ -534,7 +537,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 2009 r. o finansach publiczn
 
 - 2012-01-17 | TK | [Tw 23/11](https://www.saos.org.pl/judgments/206361) | Postanowienie ★
 
-## art. 124 (7)
+## art. 124 (8)
 
 - 2021-06-08 | SO | [I ACa 1193/19](https://www.saos.org.pl/judgments/445676) | Wyrok
 - 2020-03-04 | SO | [I ACa 518/19](https://www.saos.org.pl/judgments/452297) | Wyrok
@@ -543,11 +546,13 @@ Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 2009 r. o finansach publiczn
 - 2016-07-14 | SO | [I ACa 528/16](https://www.saos.org.pl/judgments/250707) | Wyrok
 - 2016-06-07 | SO | [I ACa 249/16](https://www.saos.org.pl/judgments/234663) | Wyrok
 - 2017-05-25 | SO | [I Ca 136/17](https://www.saos.org.pl/judgments/289861) | Wyrok
+- 2022-01-27 | SO | [VI K 114/21](https://www.saos.org.pl/judgments/549925) | Uzasadnienie
 
-## art. 126 (17)
+## art. 126 (19)
 
 - 2012-03-16 | SN | [IV CSK 322/11](https://www.saos.org.pl/judgments/97550) | Wyrok ★
 - 2011-05-19 | SN | [I KZP 3/11](https://www.saos.org.pl/judgments/94983) | Postanowienie
+- 2026-03-16 | SO | [I ACa 1943/22](https://www.saos.org.pl/judgments/551093) | Wyrok
 - 2021-01-15 | SO | [I ACa 335/20](https://www.saos.org.pl/judgments/429986) | Wyrok
 - 2020-06-16 | SO | [V ACa 432/19](https://www.saos.org.pl/judgments/432797) | Wyrok
 - 2020-03-04 | SO | [I ACa 518/19](https://www.saos.org.pl/judgments/452297) | Wyrok
@@ -556,6 +561,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 2009 r. o finansach publiczn
 - 2015-05-28 | SO | [I ACa 1768/14](https://www.saos.org.pl/judgments/173512) | Wyrok
 - 2013-12-04 | SO | [I ACa 929/13](https://www.saos.org.pl/judgments/36764) | Wyrok
 - 2013-09-11 | SO | [I ACa 384/13](https://www.saos.org.pl/judgments/36063) | Wyrok
+- 2022-09-26 | SO | [I AGa 146/21](https://www.saos.org.pl/judgments/556142) | Uzasadnienie
 - 2021-07-21 | SO | [I C 467/20](https://www.saos.org.pl/judgments/460362) | Wyrok
 - 2017-04-24 | SO | [I C 541/16](https://www.saos.org.pl/judgments/310151) | Wyrok
 - 2016-01-28 | SO | [I C 743/15](https://www.saos.org.pl/judgments/228051) | Wyrok
@@ -635,8 +641,9 @@ Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 2009 r. o finansach publiczn
 - 2015-09-04 | SO | [I ACa 2080/14](https://www.saos.org.pl/judgments/179139) | Wyrok
 - 2021-07-21 | SO | [I C 467/20](https://www.saos.org.pl/judgments/460362) | Wyrok
 
-## art. 151 (1)
+## art. 151 (2)
 
+- 2022-09-26 | SO | [I AGa 146/21](https://www.saos.org.pl/judgments/556142) | Uzasadnienie
 - 2021-07-21 | SO | [I C 467/20](https://www.saos.org.pl/judgments/460362) | Wyrok
 
 ## art. 164 (4)
@@ -646,8 +653,9 @@ Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 2009 r. o finansach publiczn
 - 2023-03-15 | SO | [II AKa 352/22](https://www.saos.org.pl/judgments/500997) | Wyrok
 - 2018-09-07 | SO | [II AKa 200/18](https://www.saos.org.pl/judgments/360823) | Wyrok
 
-## art. 168 (5)
+## art. 168 (6)
 
+- 2026-05-08 | SO | [I ACa 977/23](https://www.saos.org.pl/judgments/556403) | Wyrok
 - 2021-04-22 | SO | [I ACa 103/20](https://www.saos.org.pl/judgments/483761) | Wyrok
 - 2018-07-18 | SO | [I ACa 1688/17](https://www.saos.org.pl/judgments/361613) | Wyrok
 - 2022-02-15 | SO | [II C 1254/18](https://www.saos.org.pl/judgments/469613) | Uzasadnienie
@@ -771,8 +779,9 @@ Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 2009 r. o finansach publiczn
 
 - 2016-09-07 | SO | [I ACa 207/16](https://www.saos.org.pl/judgments/251688) | Wyrok
 
-## art. 221 (1)
+## art. 221 (2)
 
+- 2022-09-26 | SO | [I AGa 146/21](https://www.saos.org.pl/judgments/556142) | Uzasadnienie
 - 2014-08-21 | SO | [I C 542/15](https://www.saos.org.pl/judgments/304736) | Wyrok
 
 ## art. 222 (1)
@@ -844,23 +853,26 @@ Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 2009 r. o finansach publiczn
 
 - 2020-02-26 | SO | [I ACa 75/19](https://www.saos.org.pl/judgments/429732) | Wyrok
 
-## art. 251 (3)
+## art. 251 (4)
 
+- 2022-09-26 | SO | [I AGa 146/21](https://www.saos.org.pl/judgments/556142) | Uzasadnienie
 - 2021-07-21 | SO | [I C 467/20](https://www.saos.org.pl/judgments/460362) | Wyrok
 - 2018-10-22 | SO | [I Ns 34/18](https://www.saos.org.pl/judgments/359513) | Postanowienie
 - 2024-03-07 | SO | [III Ca 254/22](https://www.saos.org.pl/judgments/531877) | Uzasadnienie
 
-## art. 252 (6)
+## art. 252 (7)
 
 - 2022-10-19 | SO | [I AGa 87/21](https://www.saos.org.pl/judgments/495137) | Wyrok
 - 2015-06-15 | SO | [I ACa 1802/14](https://www.saos.org.pl/judgments/173380) | Wyrok
 - 2013-05-08 | SO | [I ACa 446/12](https://www.saos.org.pl/judgments/11833) | Wyrok
+- 2022-09-26 | SO | [I AGa 146/21](https://www.saos.org.pl/judgments/556142) | Uzasadnienie
 - 2021-07-21 | SO | [I C 467/20](https://www.saos.org.pl/judgments/460362) | Wyrok
 - 2015-02-05 | SO | [I C 1778/14](https://www.saos.org.pl/judgments/149679) | Wyrok
 - 2018-10-22 | SO | [I Ns 34/18](https://www.saos.org.pl/judgments/359513) | Postanowienie
 
-## art. 254 (3)
+## art. 254 (4)
 
+- 2026-05-08 | SO | [I ACa 977/23](https://www.saos.org.pl/judgments/556403) | Wyrok
 - 2023-12-08 | SO | [I ACa 1473/22](https://www.saos.org.pl/judgments/519029) | Wyrok
 - 2013-06-14 | KIO | [KIO 1290/13](https://www.saos.org.pl/judgments/122814) | Wyrok
 - 2021-04-26 | SO | [I C 205/17](https://www.saos.org.pl/judgments/449601) | Uzasadnienie
@@ -1043,15 +1055,17 @@ Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 2009 r. o finansach publiczn
 
 - 2017-01-19 | SO | [XVIII C 390/16](https://www.saos.org.pl/judgments/275336) | Wyrok
 
-## (ogólnie) (152)
+## (ogólnie) (155)
 
 - 2025-07-03 | SO | [III AUa 669/24](https://www.saos.org.pl/judgments/537930) | Wyrok
 - 2025-05-27 | SO | [III AUa 713/24](https://www.saos.org.pl/judgments/537937) | Wyrok
 - 2025-04-28 | SO | [I AGa 438/23](https://www.saos.org.pl/judgments/546682) | Wyrok
+- 2024-12-12 | SO | [I ACa 513/24](https://www.saos.org.pl/judgments/550239) | Wyrok
 - 2024-11-07 | SO | [I ACa 2956/23](https://www.saos.org.pl/judgments/532222) | Wyrok
 - 2024-10-04 | SO | [I ACa 3035/23](https://www.saos.org.pl/judgments/529414) | Wyrok
 - 2024-09-16 | SO | [I ACa 3040/23](https://www.saos.org.pl/judgments/529107) | Wyrok
 - 2024-06-05 | SO | [I ACa 3077/23](https://www.saos.org.pl/judgments/525878) | Wyrok
+- 2024-05-28 | SO | [I ACa 950/24](https://www.saos.org.pl/judgments/555134) | Wyrok
 - 2023-04-12 | SO | [II AKa 172/22](https://www.saos.org.pl/judgments/500562) | Wyrok
 - 2023-02-10 | SO | [V ACa 1173/22](https://www.saos.org.pl/judgments/509706) | Wyrok
 - 2023-01-12 | SO | [I ACa 593/21](https://www.saos.org.pl/judgments/494363) | Wyrok
@@ -1092,6 +1106,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 sierpnia 2009 r. o finansach publiczn
 - 2012-10-17 | SO | [I ACa 735/12](https://www.saos.org.pl/judgments/750) | Wyrok
 - 2012-07-24 | SO | [I ACa 685/12](https://www.saos.org.pl/judgments/4793) | Wyrok
 - 2012-04-12 | SO | [V ACa 65/12](https://www.saos.org.pl/judgments/537390) | Wyrok
+- 2025-03-07 | SO | [I ACa 185/24](https://www.saos.org.pl/judgments/555816) | Uzasadnienie
 - 2023-03-24 | SO | [I ACa 853/21](https://www.saos.org.pl/judgments/486420) | Uzasadnienie
 - 2025-07-28 | SO | [XIV C 740/22](https://www.saos.org.pl/judgments/535991) | Wyrok
 - 2025-06-04 | SO | [VI P 547/24](https://www.saos.org.pl/judgments/532032) | Wyrok

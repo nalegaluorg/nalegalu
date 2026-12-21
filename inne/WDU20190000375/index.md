@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2019-01-17 |
 | Data wydania | 2019-02-27 |
-| Ostatnia zmiana | 2024-03-14 |
+| Ostatnia zmiana | 2026-08-20 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20190000375) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2019/375/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 19 listopada 2009 r. o grach hazardowych (Dz. U. z 2018 r. poz. 165, 650, 723, 1629 i 2354) w art. 86:

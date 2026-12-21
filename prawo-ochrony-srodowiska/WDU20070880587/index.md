@@ -466,10 +466,8 @@ source: pdf
 
 **Art. 7.** W ustawie z dnia 30 czerwca 2005 r. o finansach publicznych (Dz. U. Nr 249, poz. 2104, z późn. zm. ) w art. 22 wprowadza się następujące zmiany:
 
-- **1)** w ust. 2 w pkt 15 kropkę zastępuje się średnikiem i dodaje się pkt 16 i 17 w brzmieniu: „16) z opłat, o których mowa w art. 9 ust. 1 i 3 ustawy z dnia 29 lipca 2005 r. o zużytym sprzęcie elektrycznym i elektronicznym (Dz. U. Nr 180, poz.
-- **1495)** ;
-- **17)** z wpływów z weryfikacji rocznych raportów, o których mowa w art. 42 ustawy z dnia 29 grudnia 2004 r. o handlu uprawnieniami do emisji do powietrza gazów cieplarnianych i innych substancji (Dz. U. Nr 281, poz.
-- **2784)** .”;
+- **1)** w ust. 2 w pkt 15 kropkę zastępuje się średnikiem i dodaje się pkt 16 i 17 w brzmieniu: „16) z opłat, o których mowa w art. 9 ust. 1 i 3 ustawy z dnia 29 lipca 2005 r. o zużytym sprzęcie elektrycznym i elektronicznym (Dz. U. Nr 180, poz. 1495);
+- **17)** z wpływów z weryfikacji rocznych raportów, o których mowa w art. 42 ustawy z dnia 29 grudnia 2004 r. o handlu uprawnieniami do emisji do powietrza gazów cieplarnianych i innych substancji (Dz. U. Nr 281, poz. 2784).”;
 - **2)** po ust. 6 dodaje się ust. 6a w brzmieniu: „6a. Dochody własne państwowych jednostek budżetowych wraz z odsetkami są przeznaczone na sfinansowanie wydatków bieżących i majątkowych związanych z:
 - **1)** prowadzeniem rejestru, o którym mowa w art. 6 ustawy z dnia 29 lipca 2005 r. o zużytym sprzęcie elektrycznym i elektronicznym, oraz bazy danych o sprzęcie i zużytym sprzęcie, o której mowa w art. 15 ust. 3 tej ustawy - w przypadku uzyskiwania dochodów z tytułów wymienionych w ust. 2 pkt 16;
 - **2)** weryfikacją rocznych raportów, o których mowa w art. 42 ustawy z dnia 29 grudnia 2004 r. o handlu uprawnieniami do emisji do powietrza gazów cieplarnianych i innych substancji - w przypadku uzyskiwania dochodów z tytułów wymienionych w ust. 2 pkt 17.”;

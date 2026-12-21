@@ -22,8 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-05-27 |
 | Data wydania | 2026-06-05 |
-| Wejście w życie | 2026-06-06 |
-| Ostatnia zmiana | 2026-06-08 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000736) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/736/text.pdf) |
 
 /To the application should be attached the specimen of certificate of taxpayer’s registration as taxpayer of the value added tax or a tax of similar nature in the country of establishment – specified in the Annex of the application./ ......................................................... ........................................ .........................................

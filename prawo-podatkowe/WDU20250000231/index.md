@@ -22,25 +22,18 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-02-21 |
 | Data wydania | 2025-02-25 |
-| Wejście w życie | 2025-04-01 |
 | Ostatnia zmiana | 2025-02-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000231) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/231/text.pdf) |
 
 w sprawie wzorów deklaracji o podatku od towarów i usług dotyczących transakcji wewnątrzwspólnotowych w zakresie nowych środków transportu Na podstawie art. 99 ust. 14b ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2024 r. poz. 361, 852, 1473, 1721 i 1911 oraz z 2025 r. poz. 222) zarządza się, co następuje:
-
-**§ 1.** Określa się wzór:
-
-- **1)** deklaracji o podatku od towarów i usług od wewnątrzwspólnotowego nabycia nowych środków transportu (VAT-10), o której mowa w art. 99 ust. 10 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług, wraz z objaśnieniami, stanowiący załącznik nr 1 do rozporządzenia;
-- **2)** deklaracji o podatku od towarów i usług od wewnątrzwspólnotowej dostawy nowych środków transportu (VAT-11), o której mowa w art. 99 ust. 11 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług, wraz z objaśnieniami, stanowiący załącznik nr 2 do rozporządzenia.
-
-**§ 2.** Traci moc rozporządzenie Ministra Finansów z dnia 22 kwietnia 2020 r. w sprawie wzorów deklaracji o podatku od towarów i usług dotyczących transakcji wewnątrzwspólnotowych w zakresie nowych środków transportu (Dz. U. poz. 803).
-
-**§ 3.** Rozporządzenie wchodzi w życie z dniem 1 kwietnia 2025 r. Minister Finansów: A. Domański
-
-- **1)** Minister Finansów kieruje działem administracji rządowej – finanse publiczne, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 18 grudnia 2023 r. w sprawie szczegółowego zakresu działania Ministra Finansów (Dz. U. poz. 2710).
-
-## Załącznik nr 1 — nr 1 POLTAX
-
+§ 1. Określa się wzór:
+1) deklaracji o podatku od towarów i usług od wewnątrzwspólnotowego nabycia nowych środków transportu (VAT-10), o której mowa w art. 99 ust. 10 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług, wraz z objaśnieniami, stanowiący załącznik nr 1 do rozporządzenia;
+2) deklaracji o podatku od towarów i usług od wewnątrzwspólnotowej dostawy nowych środków transportu (VAT-11), o której mowa w art. 99 ust. 11 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług, wraz z objaśnieniami, stanowiący załącznik nr 2 do rozporządzenia.
+§ 2. Traci moc rozporządzenie Ministra Finansów z dnia 22 kwietnia 2020 r. w sprawie wzorów deklaracji o podatku od towarów i usług dotyczących transakcji wewnątrzwspólnotowych w zakresie nowych środków transportu (Dz. U. poz. 803).
+§ 3. Rozporządzenie wchodzi w życie z dniem 1 kwietnia 2025 r.
+Minister Finansów: A. Domański
+1) Minister Finansów kieruje działem administracji rządowej – finanse publiczne, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 18 grudnia 2023 r. w sprawie szczegółowego zakresu działania Ministra Finansów (Dz. U. poz. 2710).
+Załączniki do rozporządzenia Ministra Finansów z dnia 21 lutego 2025 r. (Dz. U. poz. 231) Załączniki do rozporządzenia Ministra Finansów z dnia ........ (poz. ...) Załącznik Załącznik nr 1 nr 1 POLTAX
 1. Identyfikator podatkowy NIP / numer PESEL podatnika 2. Nr dokumentu 3. Status VAT-10 DEKLARACJA O PODATKU OD TOWARÓW I USŁUG OD WEWNĄTRZWSPÓLNOTOWEGO NABYCIA NOWYCH ŚRODKÓW TRANSPORTU
 4. Data (dzień - miesiąc - rok) moment powstania obowiązku podatkowego - Podstawa prawna: Art. 99 ust. 10 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2024 r. poz. 361, z późn. zm.), zwanej dalej ustawą”.
 ” Składający: Podatnicy, o których mowa w art. 15 ustawy, oraz podmioty niebędące podatnikami wymienionymi w tym przepisie, niemający obowiązku składania deklaracji, o których mowa w art. 99 ust. 1-3 ustawy, lub deklaracji, o której mowa w art. 99 ust. 8 ustawy (niezarejestrowani jako podatnicy VAT UE), a którzy dokonują wewnątrzwspólnotowego nabycia nowych środków transportu.

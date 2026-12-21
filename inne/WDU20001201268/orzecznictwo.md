@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 22 grudnia 2000 r. o zmianie niektórych upoważnień ustawowych do wydawania aktów normatywnych oraz o zmianie niektórych ustaw.*
 
-Łącznie: **22** orzeczeń
+Łącznie: **24** orzeczeń
 (pominięto 3 orzeczeń sądów rejonowych)
 
 ## art. 3 (1)
@@ -47,12 +47,14 @@ Orzeczenia powołujące: *Ustawa z dnia 22 grudnia 2000 r. o zmianie niektórych
 
 - 2002-10-03 | SN | [III RN 153/01](https://www.saos.org.pl/judgments/81617) | Wyrok ★
 
-## art. 75 (9)
+## art. 75 (11)
 
 - 2010-02-11 | TK | [K 15/09](https://www.saos.org.pl/judgments/109670) | Wyrok ★
 - 2002-10-08 | TK | [K 36/00](https://www.saos.org.pl/judgments/106270) | Wyrok ★
 - 2002-03-12 | TK | [P 9/01](https://www.saos.org.pl/judgments/106047) | Wyrok ★
 - 2005-07-20 | SN | [I KZP 18/05](https://www.saos.org.pl/judgments/83623) | Uchwała ★
+- 2025-12-09 | SO | [III AUa 993/25](https://www.saos.org.pl/judgments/548264) | Wyrok
+- 2025-06-26 | SO | [III AUa 1001/24](https://www.saos.org.pl/judgments/548196) | Wyrok
 - 2024-05-06 | SO | [III AUa 53/24](https://www.saos.org.pl/judgments/505046) | Wyrok
 - 2024-03-13 | SO | [III AUa 52/24](https://www.saos.org.pl/judgments/505040) | Wyrok
 - 2018-07-19 | SO | [III APo 5/18](https://www.saos.org.pl/judgments/355201) | Wyrok

@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 
-Łącznie: **1347** orzeczeń
-(pominięto 2086 orzeczeń sądów rejonowych)
+Łącznie: **1369** orzeczeń
+(pominięto 2122 orzeczeń sądów rejonowych)
 
 ## art. 1 (49)
 
@@ -834,7 +834,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2013-02-14 | SN | [III KK 244/12](https://www.saos.org.pl/judgments/100733) | Postanowienie
 - 2023-05-25 | SO | [VI W 1311/22](https://www.saos.org.pl/judgments/492649) | Wyrok
 
-## art. 25 (11)
+## art. 25 (12)
 
 - 2014-10-07 | TK | [K 9/13](https://www.saos.org.pl/judgments/206452) | Wyrok ★
 - 2009-07-28 | TK | [P 65/07](https://www.saos.org.pl/judgments/109048) | Wyrok ★
@@ -847,6 +847,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2006-08-04 | SN | [III SW 15/06](https://www.saos.org.pl/judgments/84506) | Postanowienie ★
 - 2013-04-11 | SN | [II CSK 471/12](https://www.saos.org.pl/judgments/101330) | Postanowienie
 - 2017-10-17 | KIO | [KIO 2071/17](https://www.saos.org.pl/judgments/353562) | Wyrok
+- 2026-05-25 | SO | [II W 555/25](https://www.saos.org.pl/judgments/550638) | Uzasadnienie
 
 ## art. 25 § 1 (2)
 
@@ -1145,11 +1146,12 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2011-07-20 | TK | [K 9/11](https://www.saos.org.pl/judgments/206301) | Wyrok ★
 - 2011-10-04 | TK | [K 9/11](https://www.saos.org.pl/judgments/110264) | Postanowienie ★
 
-## art. 39 (5)
+## art. 39 (6)
 
 - 2009-07-28 | TK | [P 65/07](https://www.saos.org.pl/judgments/109048) | Wyrok ★
 - 2006-09-05 | TK | [K 51/05](https://www.saos.org.pl/judgments/107615) | Wyrok ★
 - 2003-05-20 | TK | [K 56/02](https://www.saos.org.pl/judgments/106355) | Wyrok ★
+- 2026-10-08 | SO | [II W 136/26](https://www.saos.org.pl/judgments/556984) | Wyrok
 - 2015-09-21 | SO | [VI Ka 460/15](https://www.saos.org.pl/judgments/187719) | Wyrok
 - 2016-04-15 | SO | [III W 955/15](https://www.saos.org.pl/judgments/228119) | Uzasadnienie
 
@@ -1510,11 +1512,12 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2014-07-11 | SO | [I ACa 61/14](https://www.saos.org.pl/judgments/70983) | Wyrok
 - 2014-06-20 | SO | [VII Ka 447/14](https://www.saos.org.pl/judgments/50411) | Uzasadnienie
 
-## art. 51 (20)
+## art. 51 (22)
 
 - 2015-06-09 | TK | [SK 47/13](https://www.saos.org.pl/judgments/206796) | Wyrok ★
 - 2012-12-06 | SN | [V KK 375/12](https://www.saos.org.pl/judgments/100021) | Wyrok ★
 - 2004-02-26 | SN | [I KZP 44/03](https://www.saos.org.pl/judgments/82515) | Postanowienie
+- 2026-09-16 | SO | [I ACa 2463/25](https://www.saos.org.pl/judgments/554181) | Wyrok
 - 2020-09-07 | SO | [V ACa 326/18](https://www.saos.org.pl/judgments/433766) | Wyrok
 - 2017-02-14 | SO | [I ACa 1289/16](https://www.saos.org.pl/judgments/278701) | Wyrok
 - 2016-03-09 | SO | [I ACa 808/15](https://www.saos.org.pl/judgments/250181) | Wyrok
@@ -1529,11 +1532,12 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2015-10-02 | SO | [I C 446/14](https://www.saos.org.pl/judgments/195578) | Wyrok
 - 2015-08-31 | SO | [IV Ka 780/15](https://www.saos.org.pl/judgments/179890) | Wyrok
 - 2014-09-15 | SO | [II Ka 230/14](https://www.saos.org.pl/judgments/61453) | Wyrok
+- 2026-05-05 | SO | [II W 869/24](https://www.saos.org.pl/judgments/550188) | Uzasadnienie
 - 2017-09-22 | SO | [I C 1896/16](https://www.saos.org.pl/judgments/320752) | Zarządzenie
 - 2015-05-07 | SO | [IV Ka 372/15](https://www.saos.org.pl/judgments/154593) | Uzasadnienie
 - 2014-06-20 | SO | [VII Ka 447/14](https://www.saos.org.pl/judgments/50411) | Uzasadnienie
 
-## art. 51 § 1 (22)
+## art. 51 § 1 (24)
 
 - 2014-09-30 | TK | [U 4/13](https://www.saos.org.pl/judgments/206651) | Wyrok ★
 - 2011-07-20 | TK | [K 9/11](https://www.saos.org.pl/judgments/206301) | Wyrok ★
@@ -1545,6 +1549,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2006-11-16 | SN | [SNO 67/06](https://www.saos.org.pl/judgments/84733) | Wyrok ★
 - 2013-07-09 | SN | [III KZ 37/13](https://www.saos.org.pl/judgments/102420) | Postanowienie
 - 2004-09-29 | SN | [I KZP 21/04](https://www.saos.org.pl/judgments/82867) | Postanowienie
+- 2026-09-16 | SO | [I ACa 2463/25](https://www.saos.org.pl/judgments/554181) | Wyrok
 - 2020-09-07 | SO | [V ACa 326/18](https://www.saos.org.pl/judgments/433766) | Wyrok
 - 2017-02-14 | SO | [I ACa 1289/16](https://www.saos.org.pl/judgments/278701) | Wyrok
 - 2016-03-09 | SO | [I ACa 808/15](https://www.saos.org.pl/judgments/250181) | Wyrok
@@ -1556,6 +1561,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2017-03-01 | SO | [III C 1725/15](https://www.saos.org.pl/judgments/375425) | Wyrok
 - 2015-08-31 | SO | [IV Ka 780/15](https://www.saos.org.pl/judgments/179890) | Wyrok
 - 2014-09-15 | SO | [II Ka 230/14](https://www.saos.org.pl/judgments/61453) | Wyrok
+- 2026-05-05 | SO | [II W 869/24](https://www.saos.org.pl/judgments/550188) | Uzasadnienie
 - 2015-05-07 | SO | [IV Ka 372/15](https://www.saos.org.pl/judgments/154593) | Uzasadnienie
 
 ## art. 51 § 2 (6)
@@ -1756,7 +1762,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 
 - 2014-09-30 | TK | [U 4/13](https://www.saos.org.pl/judgments/206651) | Wyrok ★
 
-## art. 65 (12)
+## art. 65 (14)
 
 - 2011-07-20 | TK | [K 9/11](https://www.saos.org.pl/judgments/206301) | Wyrok ★
 - 2001-02-20 | TK | [P 2/00](https://www.saos.org.pl/judgments/206124) | Wyrok ★
@@ -1767,6 +1773,8 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2013-04-11 | SN | [II CSK 471/12](https://www.saos.org.pl/judgments/101330) | Postanowienie
 - 2007-03-08 | SN | [III CSK 347/06](https://www.saos.org.pl/judgments/85380) | Postanowienie
 - 2004-02-26 | SN | [I KZP 44/03](https://www.saos.org.pl/judgments/82515) | Postanowienie
+- 2026-10-08 | SO | [II W 136/26](https://www.saos.org.pl/judgments/556984) | Wyrok
+- 2026-10-06 | SO | [VI Ka 17/26](https://www.saos.org.pl/judgments/554997) | Wyrok
 - 2018-03-16 | SO | [IV W 1810/16](https://www.saos.org.pl/judgments/340501) | Wyrok
 - 2013-05-14 | SO | [VI Ka 161/13](https://www.saos.org.pl/judgments/13994) | Wyrok
 - 2017-09-18 | SO | [VIII W 1685/16](https://www.saos.org.pl/judgments/537669) | Uzasadnienie
@@ -1790,7 +1798,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2014-04-02 | SN | [V KK 378/13](https://www.saos.org.pl/judgments/104861) | Postanowienie
 - 2010-06-29 | SN | [I KZP 8/10](https://www.saos.org.pl/judgments/92550) | Postanowienie
 
-## art. 65 § 2 (25)
+## art. 65 § 2 (27)
 
 - 2014-09-30 | TK | [U 4/13](https://www.saos.org.pl/judgments/206651) | Wyrok ★
 - 2014-03-12 | TK | [P 27/13](https://www.saos.org.pl/judgments/160154) | Wyrok ★
@@ -1815,6 +1823,8 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2010-06-29 | SN | [I KZP 8/10](https://www.saos.org.pl/judgments/92550) | Postanowienie
 - 2009-03-26 | SN | [I KZP 39/08](https://www.saos.org.pl/judgments/89931) | Postanowienie
 - 2004-02-26 | SN | [I KZP 44/03](https://www.saos.org.pl/judgments/82515) | Postanowienie
+- 2026-10-08 | SO | [II W 136/26](https://www.saos.org.pl/judgments/556984) | Wyrok
+- 2026-10-06 | SO | [VI Ka 17/26](https://www.saos.org.pl/judgments/554997) | Wyrok
 - 2018-03-16 | SO | [IV W 1810/16](https://www.saos.org.pl/judgments/340501) | Wyrok
 - 2017-09-18 | SO | [VIII W 1685/16](https://www.saos.org.pl/judgments/537669) | Uzasadnienie
 
@@ -1828,10 +1838,12 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2006-12-06 | TK | [SK 25/05](https://www.saos.org.pl/judgments/206196) | Wyrok ★
 - 2001-02-20 | TK | [P 2/00](https://www.saos.org.pl/judgments/206124) | Wyrok ★
 
-## art. 66 (4)
+## art. 66 (6)
 
 - 2011-07-20 | TK | [K 9/11](https://www.saos.org.pl/judgments/206301) | Wyrok ★
 - 2011-10-04 | TK | [K 9/11](https://www.saos.org.pl/judgments/110264) | Postanowienie ★
+- 2026-10-08 | SO | [II W 136/26](https://www.saos.org.pl/judgments/556984) | Wyrok
+- 2026-03-26 | SO | [II W 302/25](https://www.saos.org.pl/judgments/550078) | Wyrok
 - 2026-03-03 | SO | [VI Ka 1721/25](https://www.saos.org.pl/judgments/544178) | Wyrok
 - 2016-08-25 | SO | [IV Ka 690/16](https://www.saos.org.pl/judgments/248408) | Wyrok
 
@@ -1845,9 +1857,10 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2026-03-03 | SO | [VI Ka 1721/25](https://www.saos.org.pl/judgments/544178) | Wyrok
 - 2016-08-25 | SO | [IV Ka 690/16](https://www.saos.org.pl/judgments/248408) | Wyrok
 
-## art. 66 § 2 (1)
+## art. 66 § 2 (2)
 
 - 2011-07-20 | TK | [K 9/11](https://www.saos.org.pl/judgments/206301) | Wyrok ★
+- 2026-03-26 | SO | [II W 302/25](https://www.saos.org.pl/judgments/550078) | Wyrok
 
 ## art. 66 § 3 (1)
 
@@ -1916,7 +1929,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 
 - 2011-07-20 | TK | [K 9/11](https://www.saos.org.pl/judgments/206301) | Wyrok ★
 
-## art. 77 (19)
+## art. 77 (20)
 
 - 2014-09-30 | TK | [U 4/13](https://www.saos.org.pl/judgments/206651) | Wyrok ★
 - 2008-11-26 | TK | [U 1/08](https://www.saos.org.pl/judgments/108958) | Wyrok ★
@@ -1937,6 +1950,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2017-06-30 | SO | [IV Ka 507/17](https://www.saos.org.pl/judgments/293691) | Wyrok
 - 2016-05-18 | SO | [II K 120/15](https://www.saos.org.pl/judgments/229529) | Wyrok
 - 2026-06-17 | SO | [V Ka 252/26](https://www.saos.org.pl/judgments/547622) | Zarządzenie
+- 2025-12-30 | SO | [VII W 425/25](https://www.saos.org.pl/judgments/550576) | Zarządzenie
 
 ## art. 77 § 1 (3)
 
@@ -1991,7 +2005,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 
 - 2006-12-06 | TK | [SK 25/05](https://www.saos.org.pl/judgments/206196) | Wyrok ★
 
-## art. 84 (16)
+## art. 84 (17)
 
 - 2015-09-30 | TK | [K 3/13](https://www.saos.org.pl/judgments/206659) | Wyrok ★
 - 2014-09-30 | TK | [U 4/13](https://www.saos.org.pl/judgments/206651) | Wyrok ★
@@ -2009,17 +2023,20 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2008-08-28 | TK | [Tw 16/08](https://www.saos.org.pl/judgments/108932) | Postanowienie ★
 - 2013-04-18 | SN | [II KK 90/13](https://www.saos.org.pl/judgments/101474) | Wyrok ★
 - 2017-07-12 | SO | [IV Ka 640/17](https://www.saos.org.pl/judgments/293693) | Wyrok
+- 2026-09-24 | SO | [VII W 341/26](https://www.saos.org.pl/judgments/556677) | Uzasadnienie
 
-## art. 85 (1)
+## art. 85 (2)
 
 - 2014-09-30 | TK | [U 4/13](https://www.saos.org.pl/judgments/206651) | Wyrok ★
+- 2024-12-04 | SO | [II AKa 55/23](https://www.saos.org.pl/judgments/555166) | Uzasadnienie
 
-## art. 85 § 1 (2)
+## art. 85 § 1 (3)
 
 - 2014-09-30 | TK | [U 4/13](https://www.saos.org.pl/judgments/206651) | Wyrok ★
 - 2013-04-24 | SN | [IV KK 99/13](https://www.saos.org.pl/judgments/101593) | Wyrok ★
+- 2024-12-04 | SO | [II AKa 55/23](https://www.saos.org.pl/judgments/555166) | Uzasadnienie
 
-## art. 86 (60)
+## art. 86 (62)
 
 - 2014-09-30 | TK | [U 4/13](https://www.saos.org.pl/judgments/206651) | Wyrok ★
 - 2014-10-03 | SN | [SNO 46/14](https://www.saos.org.pl/judgments/166822) | Wyrok ★
@@ -2068,6 +2085,8 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2014-01-29 | SO | [VII Ua 35/13](https://www.saos.org.pl/judgments/34043) | Wyrok
 - 2013-12-16 | SO | [IV Ka 449/13](https://www.saos.org.pl/judgments/42348) | Wyrok
 - 2013-12-16 | SO | [IV Ka 449/13](https://www.saos.org.pl/judgments/32427) | Wyrok
+- 2026-10-21 | SO | [II K 186/25](https://www.saos.org.pl/judgments/556954) | Uzasadnienie
+- 2026-09-24 | SO | [VII W 341/26](https://www.saos.org.pl/judgments/556677) | Uzasadnienie
 - 2025-10-31 | SO | [II W 120/25](https://www.saos.org.pl/judgments/543189) | Zarządzenie
 - 2025-07-31 | SO | [II W 1081/24](https://www.saos.org.pl/judgments/540174) | Uzasadnienie
 - 2025-06-09 | SO | [II W 138/25](https://www.saos.org.pl/judgments/538935) | Zarządzenie
@@ -2082,7 +2101,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2018-03-16 | SO | [I C 493/16](https://www.saos.org.pl/judgments/438249) | Uzasadnienie
 - 2017-06-30 | SO | [II K 719/16](https://www.saos.org.pl/judgments/296199) | Uzasadnienie
 
-## art. 86 § 1 (84)
+## art. 86 § 1 (85)
 
 - 2014-09-30 | TK | [U 4/13](https://www.saos.org.pl/judgments/206651) | Wyrok ★
 - 2005-06-28 | TK | [SK 56/04](https://www.saos.org.pl/judgments/107282) | Wyrok ★
@@ -2160,6 +2179,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2014-01-29 | SO | [VII Ua 35/13](https://www.saos.org.pl/judgments/34043) | Wyrok
 - 2013-12-16 | SO | [IV Ka 449/13](https://www.saos.org.pl/judgments/42348) | Wyrok
 - 2013-12-16 | SO | [IV Ka 449/13](https://www.saos.org.pl/judgments/32427) | Wyrok
+- 2026-10-21 | SO | [II K 186/25](https://www.saos.org.pl/judgments/556954) | Uzasadnienie
 - 2025-10-31 | SO | [II W 120/25](https://www.saos.org.pl/judgments/543189) | Zarządzenie
 - 2024-08-19 | SO | [VIII Ua 42/24](https://www.saos.org.pl/judgments/514291) | Uzasadnienie
 - 2021-09-16 | SO | [VI Ka 189/21](https://www.saos.org.pl/judgments/447796) | Uzasadnienie
@@ -2402,7 +2422,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2014-09-30 | TK | [U 4/13](https://www.saos.org.pl/judgments/206651) | Wyrok ★
 - 2000-01-11 | TK | [K 7/99](https://www.saos.org.pl/judgments/206008) | Wyrok ★
 
-## art. 92 (44)
+## art. 92 (51)
 
 - 2015-09-30 | TK | [K 3/13](https://www.saos.org.pl/judgments/206659) | Wyrok ★
 - 2015-04-21 | TK | [U 8/14](https://www.saos.org.pl/judgments/207133) | Wyrok ★
@@ -2420,9 +2440,12 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2014-05-15 | SN | [III KK 393/13](https://www.saos.org.pl/judgments/105097) | Postanowienie
 - 2013-02-07 | SN | [III KZ 92/12](https://www.saos.org.pl/judgments/100633) | Postanowienie
 - 2009-09-23 | SN | [I KZP 15/09](https://www.saos.org.pl/judgments/90904) | Postanowienie
+- 2026-03-05 | SO | [I ACa 21/23](https://www.saos.org.pl/judgments/555720) | Wyrok
 - 2017-01-25 | SO | [VI ACa 1649/15](https://www.saos.org.pl/judgments/274700) | Wyrok
 - 2014-09-24 | SO | [II AKa 259/14](https://www.saos.org.pl/judgments/69298) | Wyrok
 - 2013-12-11 | SO | [II AKo 132/13](https://www.saos.org.pl/judgments/142015) | Postanowienie
+- 2026-10-08 | SO | [II W 136/26](https://www.saos.org.pl/judgments/556984) | Wyrok
+- 2026-10-06 | SO | [VI Ka 17/26](https://www.saos.org.pl/judgments/554997) | Wyrok
 - 2025-02-18 | SO | [II W 1367/24](https://www.saos.org.pl/judgments/534375) | Wyrok
 - 2023-12-18 | SO | [V C 58/22](https://www.saos.org.pl/judgments/537188) | Wyrok
 - 2020-09-24 | SO | [II W 237/20](https://www.saos.org.pl/judgments/424962) | Wyrok
@@ -2442,6 +2465,10 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2016-04-26 | SO | [IV W 52/16](https://www.saos.org.pl/judgments/233354) | Wyrok
 - 2016-03-11 | SO | [II K 531/15](https://www.saos.org.pl/judgments/448562) | Wyrok
 - 2015-03-09 | SO | [IV Ka 533/14](https://www.saos.org.pl/judgments/149192) | Wyrok
+- 2026-10-08 | SO | [II W 136/26](https://www.saos.org.pl/judgments/556985) | Uzasadnienie
+- 2026-08-21 | SO | [II W 1099/25](https://www.saos.org.pl/judgments/552644) | Uzasadnienie
+- 2026-06-29 | SO | [II W 897/25](https://www.saos.org.pl/judgments/550872) | Uzasadnienie
+- 2026-05-29 | SO | [II W 69/26](https://www.saos.org.pl/judgments/550640) | Uzasadnienie
 - 2025-10-31 | SO | [II W 120/25](https://www.saos.org.pl/judgments/543189) | Zarządzenie
 - 2018-01-10 | SO | [V Ka 935/17](https://www.saos.org.pl/judgments/355364) | Uzasadnienie
 - 2016-03-24 | SO | [II W 1348/15](https://www.saos.org.pl/judgments/215309) | Uzasadnienie
@@ -2603,13 +2630,14 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 
 - 2014-09-30 | TK | [U 4/13](https://www.saos.org.pl/judgments/206651) | Wyrok ★
 
-## art. 96 (41)
+## art. 96 (42)
 
 - 2014-03-12 | TK | [P 27/13](https://www.saos.org.pl/judgments/160154) | Wyrok ★
 - 2014-10-16 | SN | [II KK 264/14](https://www.saos.org.pl/judgments/167009) | Postanowienie
 - 2014-04-02 | SN | [V KK 378/13](https://www.saos.org.pl/judgments/104861) | Postanowienie
 - 2021-03-02 | SO | [III APa 22/20](https://www.saos.org.pl/judgments/434635) | Wyrok
 - 2017-01-25 | SO | [VI ACa 1649/15](https://www.saos.org.pl/judgments/274700) | Wyrok
+- 2026-10-08 | SO | [II W 136/26](https://www.saos.org.pl/judgments/556984) | Wyrok
 - 2021-12-07 | SO | [VI Ka 1151/21](https://www.saos.org.pl/judgments/453057) | Wyrok
 - 2019-11-27 | SO | [IV W 1345/19](https://www.saos.org.pl/judgments/399935) | Wyrok
 - 2019-05-31 | SO | [VI Ka 1257/18](https://www.saos.org.pl/judgments/386528) | Wyrok
@@ -2647,12 +2675,13 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2015-08-07 | SO | [II W 57/15](https://www.saos.org.pl/judgments/172217) | Uzasadnienie
 - 2014-12-22 | SO | [IV Ka 881/14](https://www.saos.org.pl/judgments/126828) | Uzasadnienie
 
-## art. 96 § 1 (7)
+## art. 96 § 1 (8)
 
 - 2014-09-30 | TK | [U 4/13](https://www.saos.org.pl/judgments/206651) | Wyrok ★
 - 2015-01-28 | SN | [V KK 388/14](https://www.saos.org.pl/judgments/168114) | Wyrok ★
 - 2013-12-03 | SN | [II UK 169/13](https://www.saos.org.pl/judgments/103757) | Wyrok ★
 - 2013-06-13 | SN | [I PK 29/13](https://www.saos.org.pl/judgments/165526) | Wyrok ★
+- 2026-10-08 | SO | [II W 136/26](https://www.saos.org.pl/judgments/556984) | Wyrok
 - 2017-09-14 | SO | [V Ka 553/17](https://www.saos.org.pl/judgments/306328) | Wyrok
 - 2017-05-31 | SO | [XIV C 841/15](https://www.saos.org.pl/judgments/291395) | Wyrok
 - 2016-02-05 | SO | [I C 571/15](https://www.saos.org.pl/judgments/216026) | Wyrok
@@ -2709,7 +2738,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2015-08-07 | SO | [II W 57/15](https://www.saos.org.pl/judgments/172217) | Uzasadnienie
 - 2014-12-22 | SO | [IV Ka 881/14](https://www.saos.org.pl/judgments/126828) | Uzasadnienie
 
-## art. 97 (53)
+## art. 97 (58)
 
 - 2015-09-30 | TK | [K 3/13](https://www.saos.org.pl/judgments/206659) | Wyrok ★
 - 2014-09-30 | TK | [U 4/13](https://www.saos.org.pl/judgments/206651) | Wyrok ★
@@ -2748,6 +2777,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2016-01-13 | SO | [I ACa 774/15](https://www.saos.org.pl/judgments/199450) | Wyrok
 - 2015-09-29 | SO | [I ACa 395/15](https://www.saos.org.pl/judgments/181294) | Wyrok
 - 2013-02-27 | SO | [I ACa 790/12](https://www.saos.org.pl/judgments/13298) | Wyrok
+- 2026-10-08 | SO | [II W 136/26](https://www.saos.org.pl/judgments/556984) | Wyrok
 - 2022-03-08 | SO | [II Ca 1829/21](https://www.saos.org.pl/judgments/482379) | Wyrok
 - 2018-12-31 | SO | [VI P 261/18](https://www.saos.org.pl/judgments/393440) | Wyrok
 - 2018-10-11 | SO | [I C 1040/16](https://www.saos.org.pl/judgments/359714) | Wyrok
@@ -2758,6 +2788,10 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2016-11-22 | SO | [VI Ka 451/16](https://www.saos.org.pl/judgments/299071) | Wyrok
 - 2016-10-21 | SO | [IV W 1109/16](https://www.saos.org.pl/judgments/254749) | Wyrok
 - 2016-03-11 | SO | [II K 531/15](https://www.saos.org.pl/judgments/448562) | Wyrok
+- 2026-10-08 | SO | [II W 136/26](https://www.saos.org.pl/judgments/556985) | Uzasadnienie
+- 2026-09-24 | SO | [VII W 341/26](https://www.saos.org.pl/judgments/556677) | Uzasadnienie
+- 2026-05-25 | SO | [II W 555/25](https://www.saos.org.pl/judgments/550638) | Uzasadnienie
+- 2026-05-08 | SO | [II W 836/25](https://www.saos.org.pl/judgments/550187) | Uzasadnienie
 - 2023-11-17 | SO | [VII W 346/23](https://www.saos.org.pl/judgments/512323) | Uzasadnienie
 - 2023-02-28 | SO | [VII W 537/22](https://www.saos.org.pl/judgments/489606) | Uzasadnienie
 - 2023-01-26 | SO | [III K 47/12](https://www.saos.org.pl/judgments/547016) | Uzasadnienie
@@ -2930,7 +2964,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 
 - 2009-04-28 | TK | [K 27/07](https://www.saos.org.pl/judgments/108975) | Wyrok ★
 
-## art. 119 (69)
+## art. 119 (73)
 
 - 2008-06-30 | SN | [I KZP 10/08](https://www.saos.org.pl/judgments/88390) | Uchwała ★
 - 2007-03-21 | SN | [I KZP 39/06](https://www.saos.org.pl/judgments/85490) | Uchwała ★
@@ -2959,6 +2993,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2013-10-21 | SN | [II KK 260/13](https://www.saos.org.pl/judgments/103186) | Postanowienie
 - 2012-11-21 | SN | [IV KK 259/12](https://www.saos.org.pl/judgments/99742) | Postanowienie
 - 2012-09-26 | SN | [II KK 223/12](https://www.saos.org.pl/judgments/99099) | Postanowienie
+- 2024-10-03 | SO | [II AKa 231/24](https://www.saos.org.pl/judgments/550024) | Wyrok
 - 2019-11-14 | SO | [II AKa 481/19](https://www.saos.org.pl/judgments/417854) | Wyrok
 - 2018-10-29 | SO | [II AKa 248/18](https://www.saos.org.pl/judgments/364438) | Wyrok
 - 2018-10-11 | SO | [II AKa 160/18](https://www.saos.org.pl/judgments/364931) | Wyrok
@@ -2978,6 +3013,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2013-03-01 | SO | [II AKa 39/13](https://www.saos.org.pl/judgments/137794) | Wyrok
 - 2011-01-13 | SO | [II AKa 443/10](https://www.saos.org.pl/judgments/150388) | Wyrok
 - 2014-02-18 | SO | [II AKz 56/14](https://www.saos.org.pl/judgments/143395) | Postanowienie
+- 2026-03-26 | SO | [II W 302/25](https://www.saos.org.pl/judgments/550078) | Wyrok
 - 2022-06-02 | SO | [II K 28/22](https://www.saos.org.pl/judgments/490715) | Wyrok
 - 2020-09-03 | SO | [I C 1126/16](https://www.saos.org.pl/judgments/458555) | Wyrok
 - 2019-10-08 | SO | [I C 544/17](https://www.saos.org.pl/judgments/436649) | Wyrok
@@ -2999,10 +3035,12 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2014-01-16 | SO | [VI Ka 481/13](https://www.saos.org.pl/judgments/33779) | Wyrok
 - 2013-11-29 | SO | [IV Ka 723/13](https://www.saos.org.pl/judgments/32151) | Wyrok
 - 2013-02-07 | SO | [IV Ka 25/13](https://www.saos.org.pl/judgments/5116) | Wyrok
+- 2026-06-23 | SO | [II W 967/25](https://www.saos.org.pl/judgments/556992) | Uzasadnienie
+- 2026-05-12 | SO | [II K 67/26](https://www.saos.org.pl/judgments/550621) | Uzasadnienie
 - 2024-01-17 | SO | [VI Ka 762/23](https://www.saos.org.pl/judgments/511273) | Uzasadnienie
 - 2023-03-08 | SO | [VI Ka 772/22](https://www.saos.org.pl/judgments/483840) | Uzasadnienie
 
-## art. 119 § 1 (140)
+## art. 119 § 1 (143)
 
 - 2011-07-20 | TK | [K 9/11](https://www.saos.org.pl/judgments/206301) | Wyrok ★
 - 2008-12-17 | SN | [I KZP 27/08](https://www.saos.org.pl/judgments/89358) | Uchwała ★
@@ -3124,6 +3162,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2013-03-13 | SO | [II AKa 45/13](https://www.saos.org.pl/judgments/138353) | Wyrok
 - 2011-01-13 | SO | [II AKa 443/10](https://www.saos.org.pl/judgments/150388) | Wyrok
 - 2014-02-18 | SO | [II AKz 56/14](https://www.saos.org.pl/judgments/143395) | Postanowienie
+- 2026-03-26 | SO | [II W 302/25](https://www.saos.org.pl/judgments/550078) | Wyrok
 - 2022-06-02 | SO | [II K 28/22](https://www.saos.org.pl/judgments/490715) | Wyrok
 - 2020-09-03 | SO | [I C 1126/16](https://www.saos.org.pl/judgments/458555) | Wyrok
 - 2019-10-08 | SO | [I C 544/17](https://www.saos.org.pl/judgments/436649) | Wyrok
@@ -3142,6 +3181,8 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2014-01-16 | SO | [VI Ka 481/13](https://www.saos.org.pl/judgments/33779) | Wyrok
 - 2013-11-29 | SO | [IV Ka 723/13](https://www.saos.org.pl/judgments/32151) | Wyrok
 - 2013-02-07 | SO | [IV Ka 25/13](https://www.saos.org.pl/judgments/5116) | Wyrok
+- 2026-06-23 | SO | [II W 967/25](https://www.saos.org.pl/judgments/556992) | Uzasadnienie
+- 2026-05-12 | SO | [II K 67/26](https://www.saos.org.pl/judgments/550621) | Uzasadnienie
 - 2024-01-17 | SO | [VI Ka 762/23](https://www.saos.org.pl/judgments/511273) | Uzasadnienie
 - 2023-03-08 | SO | [VI Ka 772/22](https://www.saos.org.pl/judgments/483840) | Uzasadnienie
 
@@ -3388,10 +3429,11 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2016-06-07 | SO | [II W 88/16](https://www.saos.org.pl/judgments/231950) | Uzasadnienie
 - 2015-08-07 | SO | [II W 57/15](https://www.saos.org.pl/judgments/172217) | Uzasadnienie
 
-## art. 130 (4)
+## art. 130 (5)
 
 - 2008-12-17 | SN | [I KZP 27/08](https://www.saos.org.pl/judgments/89358) | Uchwała ★
 - 2007-03-21 | SN | [I KZP 39/06](https://www.saos.org.pl/judgments/85490) | Uchwała ★
+- 2024-10-03 | SO | [II AKa 231/24](https://www.saos.org.pl/judgments/550024) | Wyrok
 - 2019-06-14 | SO | [II AKa 137/19](https://www.saos.org.pl/judgments/387218) | Wyrok
 - 2014-07-08 | SO | [II AKa 133/14](https://www.saos.org.pl/judgments/62638) | Wyrok
 
@@ -3402,13 +3444,14 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2007-03-21 | SN | [I KZP 39/06](https://www.saos.org.pl/judgments/85490) | Uchwała ★
 - 2008-01-07 | SN | [II KK 252/07](https://www.saos.org.pl/judgments/86998) | Postanowienie
 
-## art. 130 § 3 (6)
+## art. 130 § 3 (7)
 
 - 2008-12-17 | SN | [I KZP 27/08](https://www.saos.org.pl/judgments/89358) | Uchwała ★
 - 2008-06-30 | SN | [I KZP 10/08](https://www.saos.org.pl/judgments/88390) | Uchwała ★
 - 2007-03-21 | SN | [I KZP 39/06](https://www.saos.org.pl/judgments/85490) | Uchwała ★
 - 2013-10-21 | SN | [II KK 260/13](https://www.saos.org.pl/judgments/103186) | Postanowienie
 - 2008-01-07 | SN | [II KK 252/07](https://www.saos.org.pl/judgments/86998) | Postanowienie
+- 2024-10-03 | SO | [II AKa 231/24](https://www.saos.org.pl/judgments/550024) | Wyrok
 - 2019-06-14 | SO | [II AKa 137/19](https://www.saos.org.pl/judgments/387218) | Wyrok
 
 ## art. 131 (2)
@@ -3617,6 +3660,10 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 ## art. 160 (1)
 
 - 1999-12-20 | TK | [K 4/99](https://www.saos.org.pl/judgments/205927) | Wyrok ★
+
+## art. 161 (1)
+
+- 2026-09-21 | SO | [VII Ns 1058/23](https://www.saos.org.pl/judgments/553114) | Uzasadnienie
 
 ## art. 161 § 1 (1)
 
@@ -4028,7 +4075,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 
 - 2012-02-01 | TK | [Ts 215/11](https://www.saos.org.pl/judgments/111338) | Postanowienie ★
 
-## § 1 (46)
+## § 1 (48)
 
 - 2015-09-21 | TK | [K 28/13](https://www.saos.org.pl/judgments/206672) | Wyrok ★
 - 2008-12-11 | TK | [K 12/08](https://www.saos.org.pl/judgments/108522) | Wyrok ★
@@ -4070,10 +4117,12 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 1999-02-23 | SN | [WZP 1/99](https://www.saos.org.pl/judgments/78870) | Postanowienie
 - 2015-06-25 | SO | [I ACa 171/15](https://www.saos.org.pl/judgments/481949) | Wyrok
 - 2012-10-18 | SO | [III AUa 611/12](https://www.saos.org.pl/judgments/5247) | Wyrok
+- 2026-10-06 | SO | [VI Ka 17/26](https://www.saos.org.pl/judgments/554997) | Wyrok
 - 2025-06-09 | SO | [II W 138/25](https://www.saos.org.pl/judgments/538936) | Wyrok
 - 2025-02-18 | SO | [II W 1367/24](https://www.saos.org.pl/judgments/534375) | Wyrok
 - 2024-03-25 | SO | [VI W 1308/23](https://www.saos.org.pl/judgments/511671) | Wyrok
 - 2017-02-24 | SO | [VI Ka 21/17](https://www.saos.org.pl/judgments/287759) | Wyrok
+- 2026-06-29 | SO | [II W 897/25](https://www.saos.org.pl/judgments/550872) | Uzasadnienie
 - 2025-07-31 | SO | [II W 1081/24](https://www.saos.org.pl/judgments/540174) | Uzasadnienie
 - 2025-06-09 | SO | [II W 138/25](https://www.saos.org.pl/judgments/538935) | Zarządzenie
 
@@ -4091,7 +4140,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 
 - 1994-06-28 | TK | [K 6/93](https://www.saos.org.pl/judgments/205595) | Wyrok ★
 
-## § 2 (12)
+## § 2 (14)
 
 - 2011-07-20 | TK | [K 9/11](https://www.saos.org.pl/judgments/206301) | Wyrok ★
 - 2004-07-26 | TK | [U 16/02](https://www.saos.org.pl/judgments/107147) | Wyrok ★
@@ -4104,6 +4153,8 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 1995-03-20 | TK | [U 10/94](https://www.saos.org.pl/judgments/205670) | Postanowienie ★
 - 2016-04-21 | SN | [V KK 100/16](https://www.saos.org.pl/judgments/245149) | Wyrok ★
 - 2010-03-09 | SN | [V KK 265/09](https://www.saos.org.pl/judgments/92047) | Wyrok ★
+- 2026-10-08 | SO | [II W 136/26](https://www.saos.org.pl/judgments/556985) | Uzasadnienie
+- 2026-05-29 | SO | [II W 69/26](https://www.saos.org.pl/judgments/550640) | Uzasadnienie
 - 2025-10-31 | SO | [II W 120/25](https://www.saos.org.pl/judgments/543189) | Zarządzenie
 
 ## § 2 ust. 1 (7)
@@ -4376,7 +4427,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 
 - 2010-10-27 | TK | [K 10/08](https://www.saos.org.pl/judgments/109668) | Wyrok ★
 
-## (ogólnie) (124)
+## (ogólnie) (126)
 
 - 2023-05-18 | SO | [II AKa 4/23](https://www.saos.org.pl/judgments/491460) | Wyrok
 - 2022-01-20 | SO | [III APo 1/21](https://www.saos.org.pl/judgments/467960) | Wyrok
@@ -4399,6 +4450,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2012-07-05 | SO | [II AKa 100/12](https://www.saos.org.pl/judgments/136329) | Wyrok
 - 2011-12-28 | SO | [II AKa 385/11](https://www.saos.org.pl/judgments/135977) | Wyrok
 - 2022-11-21 | SO | [II AKz 657/22](https://www.saos.org.pl/judgments/525522) | Postanowienie
+- 2026-04-02 | SO | [II AKa 234/25](https://www.saos.org.pl/judgments/553137) | Uzasadnienie
 - 2022-08-11 | SO | [II AKa 203/20](https://www.saos.org.pl/judgments/473613) | Uzasadnienie
 - 2021-11-15 | SO | [II AKa 149/21](https://www.saos.org.pl/judgments/451734) | Uzasadnienie
 - 2020-03-17 | SO | [II AKa 247/19](https://www.saos.org.pl/judgments/423676) | Uzasadnienie
@@ -4471,6 +4523,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń.*
 - 2015-05-22 | SO | [II Ko 99/15](https://www.saos.org.pl/judgments/155095) | Postanowienie
 - 2014-04-14 | SO | [III K 72/14](https://www.saos.org.pl/judgments/44926) | Postanowienie
 - 2013-10-29 | SO | [II K 107/13](https://www.saos.org.pl/judgments/28795) | Postanowienie
+- 2026-10-15 | SO | [II W 285/25](https://www.saos.org.pl/judgments/556988) | Uzasadnienie
 - 2025-12-09 | SO | [VI Ka 595/25](https://www.saos.org.pl/judgments/539750) | Uzasadnienie
 - 2025-09-30 | SO | [II K 232/25](https://www.saos.org.pl/judgments/542354) | Uzasadnienie
 - 2024-04-16 | SO | [III Ca 2673/23](https://www.saos.org.pl/judgments/532123) | Uzasadnienie

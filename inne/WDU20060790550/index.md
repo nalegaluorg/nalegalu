@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2006-04-07 |
 | Data wydania | 2006-05-10 |
-| Ostatnia zmiana | 2024-03-15 |
+| Ostatnia zmiana | 2026-10-20 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20060790550) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2006/550/text.pdf) |
 
 **Art. 1.**
@@ -53,7 +53,7 @@ source: pdf
 
 - **1)** od 50 do 250 pracowników – 3 pracowników;
 - **2)** od 251 do 500 pracowników – 5 pracowników;
-- **3)** powyżej 500 pracowników – 7 pracowników. Przepisy ustawy wdrażają postanowienia dyrektywy Parlamentu Europejskiego i Rady 2002/14/WE z dnia 11 marca 2002 r. ustanawiającej ogólne ramowe warunki informowania i przeprowadzania konsultacji z pracownikami we Wspólnocie Europejskiej (Dz. Urz. WE L 80 z 23.03.2002; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 05, t. 4, str. 219).
+- **3)** powyżej 500 pracowników – 7 pracowników.
 
 2. (uchylony).
 
@@ -83,6 +83,8 @@ source: pdf
 1. Rada pracowników ustala z pracodawcą:
 
 - **1)** zasady i tryb przekazywania informacji i przeprowadzania konsultacji;
+- **1a)** formę wniosku, o którym mowa w art. 13 ust. 2;
+- **1b)** formę przekazania informacji, o których mowa w art. 13 ust. 1;
 - **2)** tryb rozstrzygania kwestii spornych;
 - **3)** zasady ponoszenia kosztów związanych z wyborem i działalnością rady pracowników, w tym kosztów związanych z wykonywaniem niezbędnych ekspertyz.
 - **4)** (uchylony).
@@ -177,9 +179,9 @@ source: pdf
 - **2)** stanu, struktury i przewidywanych zmian zatrudnienia oraz działań mających na celu utrzymanie poziomu zatrudnienia;
 - **3)** działań, które mogą powodować istotne zmiany w organizacji pracy lub podstawach zatrudnienia.
 
-2. Pracodawca przekazuje informacje w razie przewidywanych zmian lub zamierzonych działań oraz na pisemny wniosek rady pracowników.
+2. Pracodawca przekazuje informacje w razie przewidywanych zmian lub zamierzonych działań oraz na pisemny wniosek rady pracowników. Rada pracowników może złożyć wniosek również w formie dokumentowej lub elektronicznej.
 
-3. Pracodawca przekazuje informacje w terminie, formie i zakresie umożliwiającym radzie pracowników zapoznanie się ze sprawą, przeanalizowanie tych informacji, a w sprawach, o których mowa w ust. 1 pkt 2 i 3, przygotowanie się do konsultacji.
+3. Pracodawca przekazuje informacje na piśmie lub w formie dokumentowej lub elektronicznej, w terminie i zakresie umożliwiającym radzie pracowników zapoznanie się ze sprawą, przeanalizowanie tych informacji, a w sprawach, o których mowa w ust. 1 pkt 2 i 3, przygotowanie się do konsultacji. Wybór formy wymaga uprzedniej akceptacji rady pracowników.
 
 4. W sprawach, o których mowa w ust. 1, rada pracowników może przedstawić opinię; przyjęcie opinii wymaga zgody większości członków rady pracowników.
 
@@ -209,7 +211,7 @@ source: pdf
 
 3. W przypadku uznania, że zastrzeżenie poufności informacji lub ich nieudostępnienie jest niezgodne z przepisami ust. 1 lub 2, rada pracowników może wystąpić do sądu rejonowego – sądu gospodarczego z wnioskiem o zwolnienie z obowiązku zachowania poufności informacji lub o nakazanie udostępnienia informacji lub przeprowadzenia konsultacji.
 
-4. W sprawach, o których mowa w ust. 3, stosuje się odpowiednio przepisy ustawy z dnia 17 listopada 1964 r. - Kodeks postępowania cywilnego (Dz.U. Nr 43, poz. 296, z późn. zm. ) o rozpoznawaniu spraw z zakresu przepisów o Zmiany wymienionej ustawy zostały ogłoszone w Dz. U. z 1965 r. Nr 15, poz. 113, z 1974 r. Nr 27, poz. 157 i Nr 39, poz. 231, z 1975 r. Nr 45, poz. 234, z 1982 r. Nr 11, poz. 82 i Nr 30, poz. 210, z 1983 r. Nr 5, poz. 33, z 1984 r. Nr 45, poz. 241 i 242, z 1985 r. Nr 20, poz. 86, z 1987 r. Nr 21, poz. 123, z 1988 r. Nr 41, poz. 324, z 1989 r. Nr 4, poz. 21 i Nr 33, poz. 175, z 1990 r. Nr 14, poz. 88, Nr 34, poz. 198, Nr 53, poz. 306, Nr 55, poz. 318 i Nr 79, poz. 464, z 1991 r. Nr 7, poz. 24, Nr 22, poz. 92 i Nr 115, poz. 496, z 1993 r. Nr 12, poz. 53, z 1994 r. Nr 105, poz. 509, z przedsiębiorstwach państwowych i o samorządzie załogi przedsiębiorstwa państwowego, z wyłączeniem art. 691 § 2 i art. 691 7 . Zdolność sądową w tych sprawach mają rada pracowników oraz pracodawca.
+4. W sprawach, o których mowa w ust. 3, stosuje się odpowiednio przepisy ustawy z dnia 17 listopada 1964 r. - Kodeks postępowania cywilnego (Dz.U. Nr 43, poz. 296, z późn. zm. ) o rozpoznawaniu spraw z zakresu przepisów o przedsiębiorstwach państwowych i o samorządzie załogi przedsiębiorstwa państwowego, z wyłączeniem art. 691 § 2 i art. 691 . Zdolność sądową w tych sprawach mają rada pracowników oraz pracodawca.
 
 5. Sąd, na wniosek pracodawcy lub z urzędu, może, w drodze postanowienia, w niezbędnym zakresie ograniczyć prawo wglądu do materiału dowodowego załączonego przez pracodawcę do akt sprawy w toku postępowania sądowego, jeżeli udostępnienie tego materiału groziłoby ujawnieniem tajemnicy przedsiębiorstwa lub innych tajemnic podlegających ochronie na podstawie odrębnych przepisów. Na postanowienie sądu ograniczające prawo wglądu do materiału dowodowego zażalenie nie przysługuje.
 
@@ -217,7 +219,7 @@ source: pdf
 
 **Art. 17.**
 
-1. Pracodawca nie może bez zgody rady pracowników wypowiedzieć ani rozwiązać stosunku pracy z pracownikiem będącym jej członkiem w okresie jego członkostwa w radzie pracowników. 1995 r. Nr 83, poz. 417, z 1996 r. Nr 24, poz. 110, Nr 43, poz. 189, Nr 73, poz. 350 i Nr 149, poz. 703, z 1997 r. Nr 43, poz. 270, Nr 54, poz. 348, Nr 75, poz. 471, Nr 102, poz. 643, Nr 117, poz. 752, Nr 121, poz. 769 i 770, Nr 133, poz. 882, Nr 139, poz. 934, Nr 140, poz. 940 i Nr 141, poz. 944, z 1998 r. Nr 106, poz. 668 i Nr 117, poz. 757, z 1999 r. Nr 52, poz. 532, z 2000 r. Nr 22, poz. 269 i 271, Nr 48, poz. 552 i 554, Nr 55, poz. 665, Nr 73, poz. 852, Nr 94, poz. 1037, Nr 114, poz. 1191 i 1193 i Nr 122, poz. 1314, 1319 i 1322, z 2001 r. Nr 4, poz. 27, Nr 49, poz. 508, Nr 63, poz. 635, Nr 98, poz. 1069, 1070 i 1071, Nr 123, poz. 1353, Nr 125, poz. 1368 i Nr 138, poz. 1546, z 2002 r. Nr 25, poz. 253, Nr 26, poz. 265, Nr 74, poz. 676, Nr 84, poz. 764, Nr 126, poz. 1069 i 1070, Nr 129, poz. 1102, Nr 153, poz. 1271, Nr 219, poz. 1849 i Nr 240, poz. 2058, z 2003 r. Nr 41, poz. 360, Nr 42, poz. 363, Nr 60, poz. 535, Nr 109, poz. 1035, Nr 119, poz. 1121, Nr 130, poz. 1188, Nr 139, poz. 1323, Nr 199, poz. 1939 i Nr 228, poz. 2255, z 2004 r. Nr 9 poz. 75, Nr 11, poz. 101, Nr 68, poz. 623, Nr 91, poz. 871, Nr 93, poz. 891, Nr 121, poz. 1264, Nr 162, poz. 1691, Nr 169, poz. 1783, Nr 172, poz. 1804, Nr 204, poz. 2091, Nr 210, poz. 2135, Nr 236, poz. 2356 i Nr 237, poz. 2384, z 2005 r. Nr 13, poz. 98, Nr 22, poz. 185, Nr 86, poz. 732, Nr 122, poz. 1024, Nr 143, poz. 1199, Nr 150, poz. 1239, Nr 167, poz. 1398, Nr 169, poz. 1413 i 1417, Nr 172, poz. 1438, Nr 178, poz. 1478, Nr 183, poz. 1538 i Nr 267, poz. 2258 oraz z 2006 r. Nr 12, poz. 66 i Nr 66, poz. 466.
+1. Pracodawca nie może bez zgody rady pracowników wypowiedzieć ani rozwiązać stosunku pracy z pracownikiem będącym jej członkiem w okresie jego członkostwa w radzie pracowników.
 
 2. Pracodawca nie może bez zgody rady pracowników zmienić jednostronnie warunków pracy lub płacy na niekorzyść pracownika będącego członkiem rady pracowników w okresie jego członkostwa w radzie pracowników, z wyjątkiem gdy dopuszczają to przepisy innych ustaw.
 
@@ -239,7 +241,7 @@ source: pdf
 
 3. Ściganie wykroczenia, o którym mowa w ust. 2, następuje na wniosek pokrzywdzonego pracodawcy.
 
-4. Postępowanie w sprawach, o których mowa w ust. 1 i 2, toczy się na podstawie przepisów ustawy z dnia 24 sierpnia 2001 r. - Kodeks postępowania w sprawach o wykroczenia (Dz.U. Nr 106, poz. 1148, z późn. zm. ). W sprawach określonych w ust. 1 oskarżycielem publicznym jest inspektor pracy. Zmiany wymienionej ustawy zostały ogłoszone w Dz.U. z 2003 r. Nr 109, poz. 1031 i Nr 213, poz. 2081, z 2004 r. Nr 128, poz. 1351 oraz z 2005 r. Nr 132, poz. 1103 i Nr 143, poz. 1203.
+4. Postępowanie w sprawach, o których mowa w ust. 1 i 2, toczy się na podstawie przepisów ustawy z dnia 24 sierpnia 2001 r. - Kodeks postępowania w sprawach o wykroczenia (Dz.U. Nr 106, poz. 1148, z późn. zm. ). W sprawach określonych w ust. 1 oskarżycielem publicznym jest inspektor pracy.
 
 **Art. 20.** W ustawie z dnia 25 września 1981 r. o samorządzie załogi przedsiębiorstwa państwowego (Dz. U. Nr 24, poz. 123, z późn. zm. ) w art. 25 po ust. 1 dodaje się ust. 1a w brzmieniu: „1a. Rada pracownicza przedsiębiorstwa ma prawo do uzyskiwania informacji i przeprowadzania konsultacji zgodnie z przepisami ustawy z dnia 7 kwietnia 2006 r. o informowaniu pracowników i przeprowadzaniu z nimi konsultacji (Dz. U. Nr 79, poz. 550).”.
 
@@ -247,7 +249,7 @@ source: pdf
 
 **Art. 22.** W ustawie z dnia 23 października 1987 r. o przedsiębiorstwie państwowym „Porty Lotnicze” (Dz. U. Nr 33, poz. 185) w art. 35 po ust. 2 dodaje się ust. 3 w brzmieniu: „3. Rada pracownicza ma prawo do uzyskiwania informacji i przeprowadzania konsultacji zgodnie z przepisami ustawy z dnia 7 kwietnia 2006 r. o informowaniu pracowników i przeprowadzaniu z nimi konsultacji (Dz. U. Nr 79, poz. 550).”.
 
-**Art. 23.** W ustawie z dnia 13 marca 2003 r. o szczególnych zasadach rozwiązywania z pracownikami stosunków pracy z przyczyn niedotyczących pracowników (Dz. U. Nr 90, poz. 844, Nr 213 poz. 2081, Nr 223 poz. 2217, z 2004 r. Nr 96, poz. 959 oraz z 2005 r. Nr 62, poz. 551) w art. 5 w ust. 5 w pkt 6 kropkę zastępuje się średnikiem i dodaje się pkt 7 w brzmieniu: „7) będącemu członkiem rady pracowników lub określonym w porozumieniu, o którym mowa w art. 24 ustawy z dnia 7 kwietnia 2006 r. o informowaniu pracowników i przeprowadzaniu z nimi konsultacji (Dz. U. Zmiany wymienionej ustawy zostały ogłoszone w Dz.U. z 1986 r. Nr 17, poz. 88, z 1987 r. Nr 33, poz. 181, z 1989 r. Nr 10, poz. 57, z 1990 r. Nr 17, poz. 99, z 1991 r. Nr 2, poz. 6, z 1996 r. Nr 24, poz. 110 i Nr 118, poz. 561 oraz z 1997 r. Nr 43, poz. 272. Nr 79, poz. 550), przedstawicielem pracowników uprawnionym do uzyskiwania od pracodawcy informacji i prowadzenia z nim konsultacji.”.
+**Art. 23.** W ustawie z dnia 13 marca 2003 r. o szczególnych zasadach rozwiązywania z pracownikami stosunków pracy z przyczyn niedotyczących pracowników (Dz. U. Nr 90, poz. 844, Nr 213 poz. 2081, Nr 223 poz. 2217, z 2004 r. Nr 96, poz. 959 oraz z 2005 r. Nr 62, poz. 551) w art. 5 w ust. 5 w pkt 6 kropkę zastępuje się średnikiem i dodaje się pkt 7 w brzmieniu: „7) będącemu członkiem rady pracowników lub określonym w porozumieniu, o którym mowa w art. 24 ustawy z dnia 7 kwietnia 2006 r. o informowaniu pracowników i przeprowadzaniu z nimi konsultacji (Dz. U. Nr 79, poz. 550), przedstawicielem pracowników uprawnionym do uzyskiwania od pracodawcy informacji i prowadzenia z nim konsultacji.”.
 
 **Art. 24.**
 
@@ -281,7 +283,7 @@ source: pdf
 
 **Art. 27.** Nie później niż do dnia 27 lutego 2007 r. Trójstronna Komisja do Spraw Społeczno-Gospodarczych dokona przeglądu stosowania niniejszej ustawy w celu przedłożenia rządowi koniecznych propozycji zmian między innymi na podstawie informacji, o których mowa w art. 18, oraz danych Centralnej Informacji o Działalności Gospodarczej i Głównego Urzędu Statystycznego.
 
-**Art. 28.** Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Liczba stron : 12 Data : 2015-01-08 Nazwa pliku : D20060550LJ.DOCX VII kadencja/druk Załącznik Wzór informacji o radzie pracowników 1. Nazwa pracodawcy ...................................................... 2. Adres (siedziba lub miejsce zamieszkania) pracodawcy .................................... 3. Data utworzenia rady pracowników .............................................. 4. Liczba członków rady pracowników ............................................. 5. Czy warunki informowania pracowników i przeprowadzania z nimi konsultacji:
+**Art. 28.** Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia. Załącznik Wzór informacji o radzie pracowników 1. Nazwa pracodawcy ...................................................... 2. Adres (siedziba lub miejsce zamieszkania) pracodawcy .................................... 3. Data utworzenia rady pracowników .............................................. 4. Liczba członków rady pracowników ............................................. 5. Czy warunki informowania pracowników i przeprowadzania z nimi konsultacji:
 
 - **1)** zostały ustalone przez radę pracowników z pracodawcą, lub
 - **2)** obowiązują regulacje ustawowe ..........................................

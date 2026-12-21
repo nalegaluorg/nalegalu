@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2018-10-04 |
 | Data wydania | 2018-11-28 |
-| Ostatnia zmiana | 2026-02-26 |
+| Ostatnia zmiana | 2026-07-29 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180002215) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2018/2215/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -195,17 +195,23 @@ source: pdf
 
 4. PFR weryfikuje dane zawarte w informacji, o której mowa w ust. 2, z danymi dotyczącymi podmiotów zatrudniających, zawartymi w ewidencji PPK, o której mowa w rozdziale 10.
 
-5. W przypadku gdy w wyniku dokonanej weryfikacji, o której mowa w ust. 4, okaże się, że podmiot zatrudniający nie dopełnił obowiązku zawarcia umowy o zarządzanie PPK w terminie, o którym mowa w ust. 1, PFR wzywa w formie pisemnej podmiot zatrudniający do zawarcia, w terminie 30 dni od dnia otrzymania wezwania, umowy o zarządzanie PPK z funduszem zdefiniowanej daty zarządzanym przez wyznaczoną instytucję finansową albo do przekazania do PFR informacji o zawarciu umowy o zarządzanie PPK z inną instytucją finansową. Wezwanie uznaje się za skuteczne w momencie zwrotnego potwierdzenia odbioru lub poprzez nadanie przesyłką poleconą po bezskutecznej dwukrotnej próbie dostarczenia pisma za zwrotnym potwierdzeniem odbioru.
+5. W przypadku gdy w wyniku dokonanej weryfikacji, o której mowa w ust. 4, okaże się, że podmiot zatrudniający nie dopełnił obowiązku zawarcia umowy o zarządzanie PPK w terminie, o którym mowa w ust. 1, PFR wzywa podmiot zatrudniający, za pomocą profilu informacyjnego utworzonego w systemie teleinformatycznym udostępnionym przez ZUS, zwanego dalej „profilem informacyjnym ZUS”, do:
 
-5a. Podmiot zatrudniający, który na podstawie art. 133 ust. 1 nie stosuje przepisów ustawy, na wezwanie PFR, o którym mowa w ust. 5, przekazuje do PFR oświadczenie o prowadzeniu PPE wraz ze wskazaniem wysokości naliczanej i odprowadzanej składki podstawowej do PPE w rozumieniu ustawy z dnia 20 kwietnia 2004 r. o pracowniczych programach emerytalnych oraz procentowego udziału osób zatrudnionych, które uczestniczą w PPE.
+- **1)** zawarcia, w terminie 30 dni od dnia otrzymania wezwania, umowy o zarządzanie PPK z funduszem zdefiniowanej daty zarządzanym przez wyznaczoną instytucję finansową albo
+- **2)** przekazania do PFR informacji o zawarciu umowy o zarządzanie PPK z inną instytucją finansową.
 
-5b. Wezwanie, o którym mowa w ust. 5, może zawierać mechanicznie odtwarzany podpis osoby uprawnionej do jego podpisania.
+5a. Podmiot zatrudniający, który na podstawie art. 133 ust. 1 nie stosuje przepisów ustawy, na wezwanie PFR, o którym mowa w ust. 5, przekazuje do PFR oświadczenie o prowadzeniu PPE wraz ze wskazaniem wysokości naliczanej i odprowadzanej składki podstawowej do PPE w rozumieniu ustawy z dnia 20 kwietnia 2004 r. o pracowniczych programach emerytalnych oraz procentowego udziału osób zatrudnionych, które uczestniczą w PPE. 5aa. Wezwanie, o którym mowa w ust. 5, jest opatrzone kwalifikowanym podpisem elektronicznym, podpisem zaufanym, podpisem osobistym lub kwalifikowaną pieczęcią elektroniczną PFR, ze wskazaniem w treści pisma osoby opatrującej pismo pieczęcią. 5ab. PFR przekazuje wezwanie, o którym mowa w ust. 5, w postaci elektronicznej do ZUS w celu jego udostępnienia na profilu informacyjnym ZUS. 5ac. ZUS udostępnia wezwanie, o którym mowa w ust. 5, na profilu informacyjnym ZUS, nie wcześniej niż po upływie 14 dni roboczych od dnia jego otrzymania. 5ad. Wezwanie, o którym mowa w ust. 5, uznaje się za skuteczne:
 
-5c. Podmiot zatrudniający, który na podstawie art. 13 ust. 1 nie stosuje przepisów ustawy, na wezwanie PFR, o którym mowa w ust. 5, przekazuje do PFR oświadczenie o spełnianiu warunków, o których mowa w art. 13 ust. 1 pkt 1 albo 2.
+- **1)** w dniu jego odbioru przez podmiot zatrudniający na profilu informacyjnym ZUS;
+- **2)** po upływie 14 dni od dnia jego udostępnienia na profilu informacyjnym ZUS – w przypadku jego nieodebrania.
+
+5b. (uchylony) 5c. Podmiot zatrudniający, który na podstawie art. 13 ust. 1 nie stosuje przepisów ustawy, na wezwanie PFR, o którym mowa w ust. 5, przekazuje do PFR oświadczenie o spełnianiu warunków, o których mowa w art. 13 ust. 1 pkt 1 albo 2.
 
 6. W wezwaniu, o którym mowa w ust. 5, PFR informuje jednocześnie podmiot zatrudniający o karze za niedopełnienie obowiązku zawarcia umowy o zarządzanie PPK w terminie, o której mowa w art. 106.
 
 7. Fundusz zdefiniowanej daty zarządzany przez wyznaczoną instytucję finansową nie może odmówić zawarcia umowy o zarządzanie PPK.
+
+8. Koszty obsługi przez ZUS wezwań, o których mowa w ust. 5, za pomocą profilu informacyjnego ZUS powiększone o należny podatek od towarów i usług pokrywa PFR.
 
 **Art. 9.**
 

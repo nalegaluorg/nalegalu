@@ -1,6 +1,8 @@
 saos_id|date|court|case_number|type|score|saos_url
 83712|2005-09-13|SN|I UK 354/04|Wyrok|78|https://www.saos.org.pl/judgments/83712
+551486|2026-08-21|SO|III AUa 259/26|Wyrok|56|https://www.saos.org.pl/judgments/551486
 537660|2025-10-30|SO|III AUa 136/25|Wyrok|56|https://www.saos.org.pl/judgments/537660
+551472|2025-09-02|SO|III AUa 103/25|Wyrok|56|https://www.saos.org.pl/judgments/551472
 442137|2021-06-10|SO|III AUa 94/21|Wyrok|56|https://www.saos.org.pl/judgments/442137
 439000|2021-03-11|SO|III AUa 241/20|Wyrok|56|https://www.saos.org.pl/judgments/439000
 462733|2021-02-02|SO|III AUa 272/20|Wyrok|56|https://www.saos.org.pl/judgments/462733
@@ -61,6 +63,7 @@ saos_id|date|court|case_number|type|score|saos_url
 5519|2013-01-24|SO|III AUa 1672/12|Wyrok|56|https://www.saos.org.pl/judgments/5519
 2290|2012-10-24|SO|III AUa 311/12|Wyrok|56|https://www.saos.org.pl/judgments/2290
 34652|2013-12-30|SO|III AUa 484/13|Postanowienie|47|https://www.saos.org.pl/judgments/34652
+553670|2024-07-05|SO|III AUa 21/24|Uzasadnienie|42|https://www.saos.org.pl/judgments/553670
 470142|2022-05-25|SO|III AUa 503/22|Uzasadnienie|42|https://www.saos.org.pl/judgments/470142
 469364|2022-03-01|SO|III AUa 2323/19|Uzasadnienie|42|https://www.saos.org.pl/judgments/469364
 515943|2024-10-22|SO|VII U 959/24|Wyrok|40|https://www.saos.org.pl/judgments/515943
@@ -85,6 +88,7 @@ saos_id|date|court|case_number|type|score|saos_url
 171290|2015-05-29|SO|VI U 256/15|Wyrok|40|https://www.saos.org.pl/judgments/171290
 153007|2015-03-31|SO|V U 102/15|Wyrok|40|https://www.saos.org.pl/judgments/153007
 46692|2014-01-29|SO|V U 27/14|Wyrok|40|https://www.saos.org.pl/judgments/46692
+548616|2026-01-28|SO|VIII U 2638/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/548616
 530674|2025-02-04|SO|VIII U 2114/22|Uzasadnienie|27|https://www.saos.org.pl/judgments/530674
 527617|2025-01-17|SO|VIII U 1950/23|Uzasadnienie|27|https://www.saos.org.pl/judgments/527617
 523237|2024-09-03|SO|VIII U 1371/22|Uzasadnienie|27|https://www.saos.org.pl/judgments/523237

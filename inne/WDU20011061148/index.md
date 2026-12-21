@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2001-08-24 |
 | Data wydania | 2001-09-29 |
-| Ostatnia zmiana | 2026-04-16 |
+| Ostatnia zmiana | 2026-12-07 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20011061148) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2001/1148/text.pdf) |
 
 ### DZIAŁ I Zasady ogólne
@@ -116,10 +116,10 @@ source: pdf
 
 § 1. W sprawach o wykroczenia popełnione przez:
 
-- **1)** żołnierzy w czynnej służbie wojskowej, z wyłączeniem żołnierzy pełniących terytorialną służbę wojskową dyspozycyjnie:
+- **1)** żołnierzy w czynnej służbie wojskowej, z wyłączeniem żołnierzy pełniących terytorialną służbę wojskową dyspozycyjnie: poz. 50),
     - **a)** przeciwko organowi wojskowemu lub innemu żołnierzowi,
     - **b)** podczas lub w związku z pełnieniem obowiązków służbowych, w obrębie obiektu wojskowego lub wyznaczonego miejsca przebywania, na szkodę wojska lub z naruszeniem obowiązku wynikającego ze służby wojskowej,
-    - **c)** za granicą, podczas użycia lub pobytu Sił Zbrojnych Rzeczypospolitej Polskiej poza granicami państwa, w rozumieniu ustawy z dnia 17 grudnia 1998 r. o zasadach użycia lub pobytu Sił Zbrojnych Rzeczypospolitej Polskiej poza granicami państwa (Dz. U. z 2023 r. poz. 755),
+    - **c)** za granicą, podczas użycia lub pobytu Sił Zbrojnych Rzeczypospolitej Polskiej poza granicami państwa, w rozumieniu ustawy z dnia 17 grudnia 1998 r. o zasadach użycia lub pobytu Sił Zbrojnych Rzeczypospolitej Polskiej poza granicami państwa (Dz. U. z 2023 r. poz. 755 oraz z 2026 r.
 
 - **2)** żołnierzy sił zbrojnych państw obcych, przebywających na terytorium Rzeczypospolitej Polskiej oraz członków ich personelu cywilnego, jeżeli pozostają w związku z pełnieniem obowiązków służbowych, o ile ustawa lub umowa międzynarodowa, której Rzeczpospolita Polska jest stroną, nie stanowi inaczej – orzekają w pierwszej instancji wojskowe sądy garnizonowe.
 
@@ -186,7 +186,7 @@ source: pdf
 
 § 1. Oskarżycielem publicznym we wszystkich sprawach o wykroczenia jest Policja, chyba że ustawa stanowi inaczej.
 
-§ 2. W sprawach o wykroczenia przeciwko prawom pracownika określonych w Kodeksie pracy, w sprawach o wykroczenie określone w art. 8e ustawy z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę (Dz. U. z 2024 r. poz. 1773), w sprawach o wykroczenia określonych w art. 27–27b ustawy z dnia 9 lipca 2003 r. o zatrudnianiu pracowników tymczasowych (Dz. U. z 2025 r. poz. 236), w sprawach o wykroczenia określonych w art. 465 ust. 1a ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2025 r. poz. 1079), w sprawach o wykroczenia określonych w art. 27–28b ustawy z dnia 10 czerwca 2016 r. o delegowaniu pracowników w ramach świadczenia usług (Dz. U. z 2024 r. poz. 73 oraz z 2025 r. poz. 621), w sprawach o wykroczenia określonych w art. 10 ustawy z dnia 10 stycznia 2018 r. o ograniczeniu handlu w niedziele i święta oraz w niektóre inne dni (Dz. U. z 2025 r. poz. 301), w sprawach o wykroczenia określonych w art. 362–367 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia (Dz. U. poz. 620), w sprawach o wykroczenia określonych w art. 84 ustawy z dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej (Dz. U. poz. 621), w sprawach o wykroczenia określonych w art. 38 ust. 2 ustawy z dnia 5 listopada 2025 r. o układach zbiorowych pracy i porozumieniach zbiorowych (Dz. U. poz. 1661), a także w sprawach o inne wykroczenia związane z wykonywaniem pracy zarobkowej, jeżeli ustawa tak stanowi, oskarżycielem publicznym jest inspektor pracy.
+§ 2. W sprawach o wykroczenia przeciwko prawom pracownika określonych w Kodeksie pracy, w sprawach o wykroczenie określone w art. 8e ustawy z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę (Dz. U. z 2024 r. poz. 1773), w sprawach o wykroczenia określonych w art. 27–27b ustawy z dnia 9 lipca 2003 r. o zatrudnianiu pracowników tymczasowych (Dz. U. z 2025 r. poz. 236), w sprawach o wykroczenia określonych w art. 465 ust. 1a ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2025 r. poz. 1079 i 1794 oraz z 2026 r. poz. 203), w sprawach o wykroczenia określonych w art. 27–28b ustawy z dnia 10 czerwca 2016 r. o delegowaniu pracowników w ramach świadczenia usług (Dz. U. z 2025 r. poz. 1682), w sprawach o wykroczenia określonych w art. 10 ustawy z dnia 10 stycznia 2018 r. o ograniczeniu handlu w niedziele i święta oraz w niektóre inne dni (Dz. U. z 2025 r. poz. 301), w sprawach o wykroczenia określonych w art. 362– 367 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia (Dz. U. poz. 620, z późn. zm. ), w sprawach o wykroczenia określonych w art. 84 ustawy z dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej (Dz. U. poz. 621 i 1794 oraz z 2026 r. poz. 203, 473 i 734), w sprawach o wykroczenia określonych w art. 38 ust. 2 ustawy z dnia 5 listopada 2025 r. o układach zbiorowych pracy i porozumieniach zbiorowych (Dz. U. poz. 1661), a także w sprawach o inne wykroczenia związane z wykonywaniem pracy zarobkowej, jeżeli ustawa tak stanowi, oskarżycielem publicznym jest inspektor pracy.
 
 § 3. Organom administracji rządowej i samorządowej, organom kontroli państwowej i kontroli samorządu terytorialnego oraz strażom gminnym (miejskim) uprawnienia oskarżyciela publicznego przysługują tylko wówczas, gdy w zakresie swego działania w tym w trakcie prowadzonych czynności wyjaśniających ujawniły wykroczenia i wystąpiły z wnioskiem o ukaranie.
 
@@ -233,7 +233,7 @@ source: pdf
 
 § 4. Jeżeli w wypadkach, o których mowa w § 1, obwiniony nie ma obrońcy z wyboru, wyznacza mu się obrońcę z urzędu.
 
-**Art. 22.** Gdy wymaga tego dobro wymiaru sprawiedliwości, obwinionemu, który nie ma obrońcy z wyboru, wyznacza się na jego wniosek obrońcę z urzędu, jeżeli w sposób należyty wykaże, że nie jest w stanie ponieść kosztów obrony bez poważnego uszczerbku dla niezbędnego utrzymania siebie i rodziny. Podstawą odmowy wyznaczenia obrońcy z urzędu nie może być skorzystanie przez obwinionego z nieodpłatnej pomocy prawnej lub nieodpłatnego poradnictwa obywatelskiego, o których mowa w ustawie z dnia 5 sierpnia 2015 r. o nieodpłatnej pomocy prawnej, nieodpłatnym poradnictwie obywatelskim oraz edukacji prawnej (Dz. U. z 2024 r. poz. 1534). Przepis art. 78 § 2 Kodeksu postępowania karnego stosuje się.
+**Art. 22.** Gdy wymaga tego dobro wymiaru sprawiedliwości, obwinionemu, który nie ma obrońcy z wyboru, wyznacza się na jego wniosek obrońcę z urzędu, jeżeli w sposób należyty wykaże, że nie jest w stanie ponieść kosztów obrony bez poważnego uszczerbku dla niezbędnego utrzymania siebie i rodziny. Podstawą odmowy wyznaczenia obrońcy z urzędu nie może być skorzystanie przez obwinionego z nieodpłatnej pomocy prawnej lub nieodpłatnego poradnictwa obywatelskiego, o których mowa w ustawie z dnia 5 sierpnia 2015 r. o nieodpłatnej pomocy prawnej, nieodpłatnym poradnictwie obywatelskim oraz edukacji prawnej (Dz. U. z 2026 r. poz. 44). Przepis art. 78 § 2 Kodeksu postępowania karnego stosuje się.
 
 **Art. 23.**
 
@@ -550,7 +550,7 @@ source: pdf
 
 § 3. Na postanowienie odmawiające uchylenia kary porządkowej przysługuje ukaranemu zażalenie; jeżeli postanowienie wydano w toku czynności wyjaśniających, zażalenie rozpoznaje sąd właściwy do rozpoznania sprawy.
 
-§ 4. Kary porządkowe nałożone w toku czynności wyjaśniających ściąga się w trybie przepisów o postępowaniu egzekucyjnym w administracji. Kary te stanowią dochód budżetu państwa, z wyjątkiem kar porządkowych pobieranych przez organy Inspekcji Transportu Drogowego, które stanowią wpływy Funduszu rozwoju przewozów autobusowych o charakterze użyteczności publicznej, o którym mowa w ustawie z dnia 16 maja 2019 r. o Funduszu rozwoju przewozów autobusowych o charakterze użyteczności publicznej (Dz. U. z 2024 r. poz. 402 i 1572 oraz z 2025 r. poz. 303).
+§ 4. Kary porządkowe nałożone w toku czynności wyjaśniających ściąga się w trybie przepisów o postępowaniu egzekucyjnym w administracji. Kary te stanowią dochód budżetu państwa, z wyjątkiem kar porządkowych pobieranych przez organy Inspekcji Transportu Drogowego, które stanowią wpływy Funduszu rozwoju przewozów autobusowych o charakterze użyteczności publicznej, o którym mowa w ustawie z dnia 16 maja 2019 r. o Funduszu rozwoju przewozów autobusowych o charakterze użyteczności publicznej (Dz. U. z 2026 r. poz. 756 i 912).
 
 **Art. 52.** (uchylony)
 
@@ -580,7 +580,7 @@ source: pdf
 
 § 9. W ramach czynności wyjaśniających organ je prowadzący może, z inicjatywy lub za zgodą osoby określonej w § 6 i pokrzywdzonego, skierować sprawę do instytucji lub osoby do tego uprawnionej w celu przeprowadzenia mediacji. Przepis art. 23a Kodeksu postępowania karnego stosuje się odpowiednio.
 
-§ 10. W toku czynności wyjaśniających w sprawach o wykroczenia określone w art. 119 § 1, art. 120 § 1, art. 122 § 1 i 2 oraz art. 124 § 1 ustawy z dnia 20 maja 1971 r. – Kodeks wykroczeń (Dz. U. z 2025 r. poz. 734) organ prowadzący uzyskuje ze zbioru danych dotyczącego sprawców wykroczeń, o którym mowa w art. 20f ust. 4 ustawy z dnia 6 kwietnia 1990 r. o Policji (Dz. U. z 2025 r. poz. 636 i 718), informacje o wcześniejszym popełnieniu tego rodzaju wykroczeń przez osobę, o której mowa w § 6.
+§ 10. W toku czynności wyjaśniających w sprawach o wykroczenia określone w art. 119 § 1, art. 120 § 1, art. 122 § 1 i 2 oraz art. 124 § 1 ustawy z dnia 20 maja 1971 r. – Kodeks wykroczeń (Dz. U. z 2025 r. poz. 734, 1676, 1814, 1818 i 1872) organ prowadzący uzyskuje ze zbioru danych dotyczącego sprawców wykroczeń, o którym mowa w art. 20f ust. 4 ustawy z dnia 6 kwietnia 1990 r. o Policji (Dz. U. z 2025 r. poz. 636, z późn. zm. ), informacje o wcześniejszym popełnieniu tego rodzaju wykroczeń przez osobę, o której mowa w § 6.
 
 **Art. 55.**
 
@@ -731,7 +731,7 @@ source: pdf
 
 § 1. Zawiadamiając obwinionego o terminie pierwszej rozprawy lub posiedzeniu, o którym mowa w art. 60 § 1 pkt 1, dołącza się do zawiadomienia odpis wniosku o ukaranie.
 
-§ 2. Zawiadomienie obwinionego o terminie pierwszej rozprawy powinno zawierać pouczenie o tym, że może on sprowadzić na rozprawę świadków i przedstawić inne dowody na swoją obronę lub wskazać je sądowi w takim czasie, aby dowody te mogły być przeprowadzone na rozprawie, nie później jednak niż w terminie 7 dni od doręczenia zawiadomienia, a także o przysługującym mu prawie do odmowy złożenia wyjaśnień lub udzielenia odpowiedzi na pytanie i do korzystania z pomocy obrońcy oraz o prawie przeglądania akt sprawy, jak również o obowiązku powiadomienia sądu o każdej zmianie miejsca pobytu lub zamieszkania na okres dłuższy niż 7 dni, a w razie pobytu za granicą – o konieczności wskazania w kraju adresu dla doręczeń i o konsekwencjach uchybienia tym obowiązkom. W zawiadomieniu należy pouczyć obwinionego o przysługującym mu prawie wystąpienia z wnioskiem, o którym mowa w art. 58 § 3. Zawiadomienie lub wezwanie powinno także zawierać pouczenie, iż rozprawa może być prowadzona pod nieobecność obwinionego jako zaoczna oraz pouczenie o możliwości przymusowego doprowadzenia obwinionego na rozprawę.
+§ 2. Zawiadomienie obwinionego o terminie pierwszej rozprawy powinno zawierać pouczenie o tym, że może on sprowadzić na rozprawę świadków i przedstawić inne dowody na swoją obronę lub wskazać je sądowi w takim czasie, aby dowody te mogły być przeprowadzone na rozprawie, niepóźniej jednak niż w terminie 7 dni od doręczenia zawiadomienia, a także o przysługującym mu prawie do odmowy złożenia wyjaśnień lub udzielenia odpowiedzi na pytanie i do korzystania z pomocy obrońcy oraz o prawie przeglądania akt sprawy, jak również o obowiązku powiadomienia sądu o każdej zmianie miejsca pobytu lub zamieszkania na okres dłuższy niż 7 dni, a w razie pobytu za granicą – o konieczności wskazania w kraju adresu dla doręczeń i o konsekwencjach uchybienia tym obowiązkom. W zawiadomieniu należy pouczyć obwinionego o przysługującym mu prawie wystąpienia z wnioskiem, o którym mowa w art. 58 § 3. Zawiadomienie lub wezwanie powinno także zawierać pouczenie, iż rozprawa może być prowadzona pod nieobecność obwinionego jako zaoczna oraz pouczenie o możliwości przymusowego doprowadzenia obwinionego na rozprawę.
 
 § 3. Zawiadomienie kierowane do obwinionego, którego obecności na rozprawie nie uznano za obowiązkową, powinno zawierać pouczenie, że może on nie stawiając się do sądu nadesłać swoje wyjaśnienia. Wyjaśnienia te podlegają odczytaniu na rozprawie. Rozprawa ma wówczas charakter zaoczny.
 
@@ -933,7 +933,7 @@ source: pdf
 
 § 4. Wydanego wówczas pod nieobecność obwinionego wyroku nie uważa się za zaoczny.
 
-§ 4. W wypadku wskazanym w § 3 Policja i Straż Graniczna mogą zatrzymać sprawcy paszport lub inny dokument uprawniający do przekroczenia granicy, który wraz z wnioskiem o ukaranie przekazują sądowi. Zwrotu dokumentu dokonuje sąd, nie później niż przy wydaniu orzeczenia albo z chwilą zmiany trybu postępowania.
+§ 4. W wypadku wskazanym w § 3 Policja i Straż Graniczna mogą zatrzymać sprawcy paszport lub inny dokument uprawniający do przekroczenia granicy, który wraz z wnioskiem o ukaranie przekazują sądowi. Zwrotu dokumentu dokonuje sąd, niepóźniej niż przy wydaniu orzeczenia albo z chwilą zmiany trybu postępowania.
 
 § 5. Osoba wezwana przez organ, o którym mowa w § 2, do stawienia się w sądzie w charakterze świadka obowiązana jest stawić się we wskazanym czasie i miejscu; art. 49 i art. 50 § 1 stosuje się odpowiednio.
 
@@ -1003,20 +1003,18 @@ source: pdf
 
 **Art. 96.**
 
-§ 1. W postępowaniu mandatowym można nałożyć grzywnę w wysokości do 500 zł, a w przypadku, o którym mowa w art. 9 § 1 Kodeksu wykroczeń – do 1000 zł. [§ 1a. W postępowaniu mandatowym, w sprawach:
+§ 1. W postępowaniu mandatowym można nałożyć grzywnę w wysokości do 500 zł, a w przypadku, o którym mowa w art. 9 § 1 Kodeksu wykroczeń – do 1000 zł.
 
-- **1)** w których oskarżycielem publicznym jest właściwy organ Państwowej Inspekcji Pracy,
-- **2)** naruszeń wymienionych w art. 92f ust. 1 i w załączniku nr 1 do ustawy z dnia 6 września 2001 r. o transporcie drogowym (Dz. U. z 2024 r. poz. 1539, 1544 i
-- **1855)** , w których oskarżycielem publicznym jest właściwy organ Inspekcji Transportu Drogowego, Policji, Krajowej Administracji Skarbowej lub Straży Granicznej
-- **3)** (uchylony) – można nałożyć grzywnę w wysokości do 2000 zł.] <§ 1a. W postępowaniu mandatowym, w sprawach:
+§ 1a. W postępowaniu mandatowym, w sprawach:
+
 - **1)** w których oskarżycielem publicznym jest właściwy organ Państwowej Inspekcji Pracy, można nałożyć grzywnę w wysokości do 5000 zł;
-- **2)** naruszeń wymienionych w art. 92f ust. 1 i w załączniku nr 1 do ustawy z dnia 6 września 2001 r. o transporcie drogowym (Dz. U. z 2025 r. poz. 1490, 1676, 1795 i 1843), w których oskarżycielem publicznym jest właściwy organ Inspekcji Transportu Drogowego, Policji, Krajowej Administracji Skarbowej lub Straży Granicznej, można nałożyć grzywnę w wysokości do 2000 zł. § 1ab. W postępowaniu mandatowym, w sprawach o czyn określony w art. 32 ust. 1 ustawy z dnia 9 marca 2017 r. o systemie monitorowania drogowego i kolejowego przewozu towarów oraz obrotu paliwami opałowymi (Dz. U. z 2024 r. poz. 1218) można nałożyć grzywnę w wysokości od 5000 zł do 7500 zł. § 1ac. W postępowaniu mandatowym, w sprawach o czyny określone w art. 13na ust. 1 i art. 13naa ust. 1 ustawy z dnia 21 marca 1985 r. o drogach publicznych (Dz. U. z 2024 r. poz. 320 i 1222 oraz z 2025 r. poz. 641) można nałożyć grzywnę w wysokości 1500 zł. § 1ad. W postępowaniu mandatowym w sprawach o wykroczenia określone w art. 82 § 1–3, 4 i 5 Kodeksu wykroczeń oraz w rozdziale XI Kodeksu wykroczeń można nałożyć grzywnę w wysokości do 5000 zł, a w przypadku, o którym mowa w art. 9 § 1 Kodeksu wykroczeń – do 6000 zł. § 1ae. W postępowaniu mandatowym, w sprawach o czyny określone w art. 476 ust. 1 i 2, art. 477 pkt 4–8 i 12 oraz art. 478 pkt 2, 6, 7, 9, 10 i 12–16 ustawy z dnia 20 lipca 2017 r. ‒ Prawo wodne (Dz. U. z 2024 r. poz. 1087, 1089 i 1473 oraz z 2025 r. poz. 216 i 680) można nałożyć grzywnę w wysokości od 1000 zł do 7500 zł. § 1af. W postępowaniu mandatowym, w sprawach o czyny określone w:
+- **2)** naruszeń wymienionych w art. 92f ust. 1 i w załączniku nr 1 do ustawy z dnia 6 września 2001 r. o transporcie drogowym (Dz. U. z 2025 r. poz. 1490, 1676, 1795 i 1843 oraz z 2026 r. poz. 875 i 982), w których oskarżycielem publicznym jest właściwy organ Inspekcji Transportu Drogowego, Policji, Krajowej Administracji Skarbowej lub Straży Granicznej, można nałożyć grzywnę w wysokości do 2000 zł. § 1aa. W postępowaniu mandatowym, w sprawach o czyny określone w art. 54– 56 i art. 57a ustawy z dnia 20 marca 2009 r. o bezpieczeństwie imprez masowych (Dz. U. z 2023 r. poz. 616 oraz z 2026 r. poz. 875) można nałożyć grzywnę w wysokości 2000 zł. § 1ab. W postępowaniu mandatowym, w sprawach o czyn określony w art. 32 ust. 1 ustawy z dnia 9 marca 2017 r. o systemie monitorowania drogowego i kolejowego przewozu towarów oraz obrotu paliwami opałowymi (Dz. U. z 2024 r. poz. 1218) można nałożyć grzywnę w wysokości od 5000 zł do 7500 zł. § 1ac. W postępowaniu mandatowym, w sprawach o czyny określone w art. 13na ust. 1 i art. 13naa ust. 1 ustawy z dnia 21 marca 1985 r. o drogach publicznych (Dz. U. z 2025 r. poz. 889 oraz z 2026 r. poz. 815 i 982) można nałożyć grzywnę w wysokości 1500 zł. § 1ad. W postępowaniu mandatowym w sprawach o wykroczenia określone w art. 82 § 1–3, 4 i 5 Kodeksu wykroczeń oraz w rozdziale XI Kodeksu wykroczeń można nałożyć grzywnę w wysokości do 5000 zł, a w przypadku, o którym mowa w art. 9 § 1 Kodeksu wykroczeń – do 6000 zł. § 1ae. W postępowaniu mandatowym, w sprawach o czyny określone w art. 476 ust. 1 i 2, art. 477 pkt 4–8 i 12 oraz art. 478 pkt 2, 6, 7, 9, 10 i 12–16 ustawy z dnia 20 lipca 2017 r. ‒ Prawo wodne (Dz. U. z 2025 r. poz. 960, z późn. zm. ) można nałożyć grzywnę w wysokości od 1000 zł do 7500 zł. § 1af. W postępowaniu mandatowym, w sprawach o czyny określone w:
 - **1)** art. 84 ustawy z dnia 20 marca 2025 r. o warunkach dopuszczalności powierzania pracy cudzoziemcom na terytorium Rzeczypospolitej Polskiej, w których oskarżycielem publicznym jest właściwy organ Państwowej Inspekcji Pracy lub Straży Granicznej,
 - **2)** art. 465 ust. 1a ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach, w których oskarżycielem publicznym jest właściwy organ Straży Granicznej – można nałożyć grzywnę w wysokości do 10 000 zł. § 1ag. W postępowaniu mandatowym w sprawie o wykroczenie określone w art. 51 § 2 lub 2a Kodeksu wykroczeń można nałożyć grzywnę w wysokości 1000 zł.
 
-§ 1b. Jeżeli ukarany co najmniej dwukrotnie za wykroczenie przeciwko prawom pracownika określone w Kodeksie pracy popełnia w ciągu dwóch lat od dnia ostatniego ukarania takie wykroczenie, właściwy organ Państwowej Inspekcji Pracy może w postępowaniu mandatowym [nałożyć grzywnę w wysokości do 5000 zł] <nałożyć grzywnę w wysokości do 10 000 zł>. § 1ba. Jeżeli ukarany co najmniej dwukrotnie za wykroczenie określone w ustawie z dnia 9 lipca 2003 r. o zatrudnianiu pracowników tymczasowych popełnia w ciągu dwóch lat od dnia ostatniego ukarania takie wykroczenie, właściwy organ Państwowej Inspekcji Pracy może w postępowaniu mandatowym [nałożyć grzywnę w wysokości do 5000 zł] <nałożyć grzywnę w wysokości do 10 000 zł>. § 1bb. Jeżeli ukarany co najmniej dwukrotnie za wykroczenie określone w ustawie z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę popełnia w ciągu dwóch lat od dnia ostatniego ukarania takie wykroczenie, właściwy organ Państwowej Inspekcji Pracy może w postępowaniu mandatowym [nałożyć grzywnę w wysokości do 5000 zł] <nałożyć grzywnę w wysokości do 10 000 zł>. § 1bc. Jeżeli ukarany co najmniej dwukrotnie za wykroczenie określone w ustawie z dnia 10 stycznia 2018 r. o ograniczeniu handlu w niedziele i święta oraz w niektóre inne dni popełnia w ciągu dwóch lat od dnia ostatniego ukarania takie wykroczenie, właściwy organ Państwowej Inspekcji Pracy może w postępowaniu mandatowym [nałożyć grzywnę w wysokości do 5000 zł] <nałożyć grzywnę w wysokości do 10 000 zł>. § 1bd. W postępowaniu mandatowym, w sprawach, o których mowa w art. 116 § 1 Kodeksu wykroczeń, można nałożyć grzywnę w wysokości do 1000 zł. § 1be. Środki pochodzące z grzywien, o których mowa w § 1bd, są przekazywane, w terminie 30 dni od dnia ich wpływu, na rachunek bankowy Narodowego Funduszu Zdrowia, który przeznacza je na finansowanie świadczeń opieki zdrowotnej.
+§ 1b. Jeżeli ukarany co najmniej dwukrotnie za wykroczenie przeciwko prawom pracownika określone w Kodeksie pracy popełnia w ciągu dwóch lat od dnia ostatniego ukarania takie wykroczenie, właściwy organ Państwowej Inspekcji Pracy może w postępowaniu mandatowym nałożyć grzywnę w wysokości do 10 000 zł. § 1ba. Jeżeli ukarany co najmniej dwukrotnie za wykroczenie określone w ustawie z dnia 9 lipca 2003 r. o zatrudnianiu pracowników tymczasowych popełnia w ciągu dwóch lat od dnia ostatniego ukarania takie wykroczenie, właściwy organ Państwowej Inspekcji Pracy może w postępowaniu mandatowym nałożyć grzywnę w wysokości do 10 000 zł. § 1bb. Jeżeli ukarany co najmniej dwukrotnie za wykroczenie określone w ustawie z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę popełnia w ciągu dwóch lat od dnia ostatniego ukarania takie wykroczenie, właściwy organ Państwowej Inspekcji Pracy może w postępowaniu mandatowym nałożyć grzywnę w wysokości do 10 000 zł. § 1bc. Jeżeli ukarany co najmniej dwukrotnie za wykroczenie określone w ustawie z dnia 10 stycznia 2018 r. o ograniczeniu handlu w niedziele i święta oraz w niektóre inne dni popełnia w ciągu dwóch lat od dnia ostatniego ukarania takie wykroczenie, właściwy organ Państwowej Inspekcji Pracy może w postępowaniu mandatowym nałożyć grzywnę w wysokości do 10 000 zł. § 1bd. W postępowaniu mandatowym, w sprawach, o których mowa w art. 116 § 1 Kodeksu wykroczeń, można nałożyć grzywnę w wysokości do 1000 zł. § 1be. Środki pochodzące z grzywien, o których mowa w § 1bd, są przekazywane, w terminie 30 dni od dnia ich wpływu, na rachunek bankowy Narodowego Funduszu Zdrowia, który przeznacza je na finansowanie świadczeń opieki zdrowotnej.
 
-§ 1c. W postępowaniu mandatowym, w sprawach o czyny określone w art. 93 pkt 12 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2025 r. poz. 418) można nałożyć grzywnę w wysokości do 2000 zł.
+§ 1c. W postępowaniu mandatowym, w sprawach o czyny określone w art. 93 pkt 12 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2026 r. poz. 524, 605, 646 i 1161) można nałożyć grzywnę w wysokości do 2000 zł.
 
 § 1d. W postępowaniu mandatowym, w sprawach, o których mowa w art. 96 § 3 Kodeksu wykroczeń, można nałożyć grzywnę w wysokości do 8000 zł.
 
@@ -1076,7 +1074,7 @@ source: pdf
 
 § 2. Uprawnionym do poboru należności wynikających z grzywien nałożonych w drodze mandatu karnego przez organy Inspekcji Transportu Drogowego jest Główny Inspektor Transportu Drogowego.
 
-§ 3. Grzywna stanowi dochód budżetu państwa, z wyjątkiem grzywien nakładanych przez organy Inspekcji Transportu Drogowego stanowiących wpływy Funduszu rozwoju przewozów autobusowych o charakterze użyteczności publicznej, o którym mowa w ustawie z dnia 16 maja 2019 r. o Funduszu rozwoju przewozów autobusowych o charakterze użyteczności publicznej albo Krajowego Funduszu Drogowego, o którym mowa w ustawie z dnia 27 października 1994 r. o autostradach płatnych oraz o Krajowym Funduszu Drogowym (Dz. U. z 2025 r. poz. 561), a w przypadku gdy nałoży ją funkcjonariusz organu podległego władzom jednostki samorządu terytorialnego – stanowi dochód tej jednostki samorządu.
+§ 3. Grzywna stanowi dochód budżetu państwa, z wyjątkiem grzywien nakładanych przez organy Inspekcji Transportu Drogowego stanowiących wpływy Funduszu rozwoju przewozów autobusowych o charakterze użyteczności publicznej, o którym mowa w ustawie z dnia 16 maja 2019 r. o Funduszu rozwoju przewozów autobusowych o charakterze użyteczności publicznej albo Krajowego Funduszu Drogowego, o którym mowa w ustawie z dnia 27 października 1994 r. o autostradach płatnych oraz o Krajowym Funduszu Drogowym (Dz. U. z 2026 r. poz. 218 i 635), a w przypadku gdy nałoży ją funkcjonariusz organu podległego władzom jednostki samorządu terytorialnego – stanowi dochód tej jednostki samorządu.
 
 § 4. Organem uprawnionym do:
 
@@ -1114,7 +1112,7 @@ source: pdf
 
 **Art. 101.**
 
-§ 1. Prawomocny mandat karny podlega niezwłocznie uchyleniu, jeżeli grzywnę nałożono za czyn niebędący czynem zabronionym jako wykroczenie albo na osobę, która popełniła czyn zabroniony przed ukończeniem 17 lat, albo gdy ustawa stanowi, że sprawca nie popełnia wykroczenia z przyczyn, o których mowa w art. 15– 17 Kodeksu wykroczeń. Uchylenie następuje na wniosek ukaranego, jego przedstawiciela ustawowego lub opiekuna prawnego złożony nie później niż w terminie 7 dni od uprawomocnienia się mandatu lub na wniosek organu, którego funkcjonariusz nałożył grzywnę, albo z urzędu.
+§ 1. Prawomocny mandat karny podlega niezwłocznie uchyleniu, jeżeli grzywnę nałożono za czyn niebędący czynem zabronionym jako wykroczenie albo na osobę, która popełniła czyn zabroniony przed ukończeniem 17 lat, albo gdy ustawa stanowi, że sprawca nie popełnia wykroczenia z przyczyn, o których mowa w art. 15– 17 Kodeksu wykroczeń. Uchylenie następuje na wniosek ukaranego, jego przedstawiciela ustawowego lub opiekuna prawnego złożony niepóźniej niż w terminie 7 dni od uprawomocnienia się mandatu lub na wniosek organu, którego funkcjonariusz nałożył grzywnę, albo z urzędu.
 
 § 1a. Prawomocny mandat karny podlega uchyleniu w trybie określonym w § 1, jeżeli grzywnę nałożono wbrew zakazom określonym w art. 96 § 2. Podlega on również uchyleniu, gdy grzywnę nałożono w wysokości wyższej niż wynika to z art. 96 § 1–1b, z tym że w takim wypadku jedynie w części przekraczającej jej dopuszczalną wysokość.
 
@@ -1133,7 +1131,7 @@ source: pdf
 
 **Art. 102a.**
 
-§ 1. Zlecenia płatnicze na rzecz organów właściwych do poboru należności wynikających z grzywien nałożonych w drodze mandatu karnego mogą być składane również w formie dokumentu elektronicznego przy użyciu oprogramowania udostępnionego przez banki lub innego dostawcę usług płatniczych w rozumieniu ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych (Dz. U. z 2025 r. poz. 611) uprawnionego do przyjmowania zleceń płatniczych albo w inny sposób uzgodniony z bankiem lub innym dostawcą usług płatniczych przyjmującym zlecenie.
+§ 1. Zlecenia płatnicze na rzecz organów właściwych do poboru należności wynikających z grzywien nałożonych w drodze mandatu karnego mogą być składane również w formie dokumentu elektronicznego przy użyciu oprogramowania udostępnionego przez banki lub innego dostawcę usług płatniczych w rozumieniu ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych (Dz. U. z 2026 r. poz. 623, 875, 1074 i 1206) uprawnionego do przyjmowania zleceń płatniczych albo w inny sposób uzgodniony z bankiem lub innym dostawcą usług płatniczych przyjmującym zlecenie.
 
 § 2. Zlecenie płatnicze, o którym mowa w § 1, zawiera serię i numer mandatu karnego oraz datę wystawienia mandatu karnego, przy czym niepodanie lub błędne podanie tych informacji stanowi podstawę do odmowy realizacji wpłaty gotówkowej lub polecenia przelewu.
 
@@ -1180,7 +1178,7 @@ source: pdf
 
 § 2. Wniesienie apelacji przed upływem terminu do złożenia wniosku o uzasadnienie wyroku albo wniosku o przekład uzasadnienia wyroku przedstawionego w formie ustnej wywołuje skutki wskazane odpowiednio w art. 35 § 1 albo art. 82 § 7 i podlega rozpoznaniu; można ją uzupełnić w terminie wskazanym odpowiednio w § 1 albo 1a.
 
-§ 2a. Prokurator, obrońca lub pełnomocnik będący adwokatem lub radcą prawnym mogą złożyć apelację i dalsze pisma w toku postępowania odwoławczego przez umieszczenie ich treści w portalu informacyjnym, o którym mowa w art. 53e § 1 ustawy z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych (Dz. U. z 2024 r. poz. 334 i 1907 oraz z 2025 r. poz. 526, 820, 1172 i 1178).
+§ 2a. Prokurator, obrońca lub pełnomocnik będący adwokatem lub radcą prawnym mogą złożyć apelację i dalsze pisma w toku postępowania odwoławczego przez umieszczenie ich treści w portalu informacyjnym, o którym mowa w art. 53e § 1 ustawy z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych (Dz. U. z 2024 r. poz. 334, z późn. zm. ).
 
 § 3. O przyjęciu apelacji zawiadamia się strony, obrońców i pełnomocników, po czym akta przekazuje się niezwłocznie sądowi odwoławczemu.
 
@@ -1190,7 +1188,7 @@ source: pdf
 
 § 1
 
-§ 2. Sąd odwoławczy na żądanie obwinionego pozbawionego wolności, złożone nie później niż w ciągu 7 dni od zawiadomienia go o przyjęciu apelacji, zarządza jego sprowadzenie na rozprawę, chyba że uzna za wystarczający udział w niej jego obrońcy. Jeżeli obwiniony nie ma obrońcy, wyznacza się obrońcę z urzędu.
+§ 2. Sąd odwoławczy na żądanie obwinionego pozbawionego wolności, złożone niepóźniej niż w ciągu 7 dni od zawiadomienia go o przyjęciu apelacji, zarządza jego sprowadzenie na rozprawę, chyba że uzna za wystarczający udział w niej jego obrońcy. Jeżeli obwiniony nie ma obrońcy, wyznacza się obrońcę z urzędu.
 
 § 3. Niestawiennictwo prawidłowo zawiadomionych o terminie stron i ich przedstawicieli procesowych nie tamuje rozpoznania sprawy, chyba że stawiennictwo było obowiązkowe.
 

@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2006-09-08 |
 | Data wydania | 2006-10-20 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-10-29 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20061911410) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2006/1410/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne

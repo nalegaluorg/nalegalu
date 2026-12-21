@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 25 sierpnia 2006 r. o bezpieczeństwie żywności i żywienia*
 
 Łącznie: **41** orzeczeń
-(pominięto 46 orzeczeń sądów rejonowych)
+(pominięto 48 orzeczeń sądów rejonowych)
 
 ## art. 3 (5)
 

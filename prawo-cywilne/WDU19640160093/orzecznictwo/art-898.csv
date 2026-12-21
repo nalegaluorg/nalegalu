@@ -18,6 +18,7 @@ saos_id|date|court|case_number|type|score|saos_url
 245410|2015-04-09|SN|V CSK 444/14|Postanowienie|69|https://www.saos.org.pl/judgments/245410
 104396|2014-02-14|SN|II CSK 291/13|Postanowienie|69|https://www.saos.org.pl/judgments/104396
 87254|2008-02-06|SN|II CSK 467/07|Postanowienie|69|https://www.saos.org.pl/judgments/87254
+551094|2026-03-26|SO|I ACa 1978/23|Wyrok|56|https://www.saos.org.pl/judgments/551094
 525487|2025-03-13|SO|I ACa 615/24|Wyrok|56|https://www.saos.org.pl/judgments/525487
 536148|2025-02-13|SO|I ACa 1702/22|Wyrok|56|https://www.saos.org.pl/judgments/536148
 536906|2025-01-16|SO|I ACa 658/23|Wyrok|56|https://www.saos.org.pl/judgments/536906
@@ -25,6 +26,7 @@ saos_id|date|court|case_number|type|score|saos_url
 531568|2024-09-30|SO|I ACa 1371/23|Wyrok|56|https://www.saos.org.pl/judgments/531568
 529318|2024-09-26|SO|I ACa 1106/22|Wyrok|56|https://www.saos.org.pl/judgments/529318
 528897|2024-09-05|SO|I ACa 893/22|Wyrok|56|https://www.saos.org.pl/judgments/528897
+555129|2024-06-13|SO|I ACa 436/23|Wyrok|56|https://www.saos.org.pl/judgments/555129
 543853|2024-06-03|SO|I ACa 1486/21|Wyrok|56|https://www.saos.org.pl/judgments/543853
 493574|2024-03-27|SO|I ACa 1364/22|Wyrok|56|https://www.saos.org.pl/judgments/493574
 517717|2023-11-28|SO|I ACa 189/22|Wyrok|56|https://www.saos.org.pl/judgments/517717
@@ -231,6 +233,7 @@ saos_id|date|court|case_number|type|score|saos_url
 289639|2017-03-08|SO|I ACa 2216/15|Wyrok|56|https://www.saos.org.pl/judgments/289639
 285081|2017-02-28|SO|I ACa 687/16|Wyrok|56|https://www.saos.org.pl/judgments/285081
 275369|2017-02-17|SO|I ACa 749/16|Wyrok|56|https://www.saos.org.pl/judgments/275369
+548811|2017-02-15|SO|I ACa 999/16|Wyrok|56|https://www.saos.org.pl/judgments/548811
 299168|2017-02-15|SO|I ACa 969/16|Wyrok|56|https://www.saos.org.pl/judgments/299168
 280490|2017-02-09|SO|I ACa 892/16|Wyrok|56|https://www.saos.org.pl/judgments/280490
 273543|2017-02-08|SO|I ACa 763/16|Wyrok|56|https://www.saos.org.pl/judgments/273543
@@ -268,6 +271,7 @@ saos_id|date|court|case_number|type|score|saos_url
 238899|2016-07-12|SO|I ACa 403/16|Wyrok|56|https://www.saos.org.pl/judgments/238899
 263279|2016-07-07|SO|I ACa 110/16|Wyrok|56|https://www.saos.org.pl/judgments/263279
 242523|2016-07-07|SO|I ACa 459/16|Wyrok|56|https://www.saos.org.pl/judgments/242523
+547865|2016-06-30|SO|I ACa 35/16|Wyrok|56|https://www.saos.org.pl/judgments/547865
 248077|2016-06-29|SO|I ACa 196/16|Wyrok|56|https://www.saos.org.pl/judgments/248077
 242150|2016-06-23|SO|I ACa 1794/15|Wyrok|56|https://www.saos.org.pl/judgments/242150
 231102|2016-06-07|SO|I ACa 278/16|Wyrok|56|https://www.saos.org.pl/judgments/231102
@@ -287,6 +291,7 @@ saos_id|date|court|case_number|type|score|saos_url
 219510|2016-03-16|SO|I ACa 1733/15|Wyrok|56|https://www.saos.org.pl/judgments/219510
 216538|2016-03-16|SO|I ACa 1027/15|Wyrok|56|https://www.saos.org.pl/judgments/216538
 229317|2016-03-10|SO|I ACa 980/15|Wyrok|56|https://www.saos.org.pl/judgments/229317
+547831|2016-03-08|SO|I ACa 1411/15|Wyrok|56|https://www.saos.org.pl/judgments/547831
 215080|2016-02-26|SO|I ACa 485/14|Wyrok|56|https://www.saos.org.pl/judgments/215080
 242665|2016-02-19|SO|V ACa 695/15|Wyrok|56|https://www.saos.org.pl/judgments/242665
 233449|2016-02-16|SO|I ACa 44/16|Wyrok|56|https://www.saos.org.pl/judgments/233449
@@ -753,6 +758,7 @@ saos_id|date|court|case_number|type|score|saos_url
 293845|2017-04-06|SO|I Ns 1827/15|Postanowienie|31|https://www.saos.org.pl/judgments/293845
 61879|2014-09-10|SO|I Ca 197/14|Postanowienie|31|https://www.saos.org.pl/judgments/61879
 33122|2013-12-19|SO|II Ca 1459/13|Postanowienie|31|https://www.saos.org.pl/judgments/33122
+553352|2026-07-07|SO|III Ca 2415/24|Uzasadnienie|27|https://www.saos.org.pl/judgments/553352
 533553|2025-07-16|SO|II C 678/24|Uzasadnienie|27|https://www.saos.org.pl/judgments/533553
 522818|2025-02-04|SO|II C 2266/23|Uzasadnienie|27|https://www.saos.org.pl/judgments/522818
 534197|2024-06-13|SO|III Ca 1429/22|Uzasadnienie|27|https://www.saos.org.pl/judgments/534197

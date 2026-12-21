@@ -8,7 +8,7 @@ pos: 896
 act_type: Rozporządzenie
 status: obowiązujący
 domain: null
-source: "isap-pdf"
+source: pdf
 ---
 
 # DZIENNIK USTAW RZECZYPOSPOLITEJ  POLSKIEJ Warszawa, dnia 18 czerwca 2024 r.
@@ -26,7 +26,8 @@ source: "isap-pdf"
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240000896) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2024/896/text.pdf) |
 
 Poz. 896 896 ROZPORZĄDZENIE MINISTRA OBRONY NARODOWEJ z dnia 7 maja 2024 r.
-w sprawie zakwaterowania w internatach i kwaterach internatowych oraz odpłatności za to zakwaterowanie Na podstawie art. 53 ust. 5 ustawy z dnia 22 czerwca 1995 r. o zakwaterowaniu Sił Zbrojnych Rzeczypospolitej Polskiej (Dz. U. z 2022 r. poz. 1623 oraz z 2023 r. poz. 1872) zarządza się, co następuje: § 1. Rozporządzenie określa:
+w sprawie zakwaterowania w internatach i kwaterach internatowych oraz odpłatności za to zakwaterowanie Na podstawie art. 53 ust. 5 ustawy z dnia 22 czerwca 1995 r. o zakwaterowaniu Sił Zbrojnych Rzeczypospolitej Polskiej (Dz. U. z 2022 r. poz. 1623 oraz z 2023 r. poz. 1872) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
 1) sposób ustalania opłat za zajmowanie miejsca w internacie albo kwaterze internatowej, terminy i sposób pobierania tych opłat, a także wzór kalkulacji rocznej kosztów utrzymania 1 m2 powierzchni użytkowej miejsca w internacie lub kwaterze internatowej;
 2) tryb przydzielania miejsc w internacie albo kwaterze internatowej oraz wzory dokumentów stanowiących podstawę przydzielania miejsca w internacie albo kwaterze internatowej;
 3) standard oraz wyposażenie internatów i kwater internatowych;
@@ -40,7 +41,8 @@ w sprawie zakwaterowania w internatach i kwaterach internatowych oraz odpłat
 § 3. 1. Dyrektor oddziału regionalnego Agencji na wniosek pracownika, o którym mowa w art. 51 ust. 1 pkt 3 ustawy, wydaje skierowanie do zamieszkiwania w internacie albo kwaterze internatowej.
 2. Pracownik do wniosku o przydział miejsca w internacie albo kwaterze internatowej załącza zaświadczenie pracodawcy o miejscu pracy, rodzaju umowy o pracę oraz okresie, na jaki umowa ta została zawarta.
 3. Wzór wniosku o przydział pracownikowi miejsca w internacie albo kwaterze internatowej jest określony w załączniku nr 3 do rozporządzenia.
-Dziennik Ustaw – 2 – Poz. 896 ﻿ § 4. 1. Dyrektor oddziału regionalnego Agencji na wniosek o przydział dziecku miejsca w internacie albo kwaterze internatowej złożony przez żołnierza zawodowego albo pracownika, o którym mowa w art. 51 ust. 1 pkt 3 ustawy, w przypadkach, o których mowa w art. 53a ust. 1 pkt 1 i art. 51 ust. 1a ustawy, wydaje dziecku żołnierza albo pracownika skierowanie do zamieszkiwania w internacie albo kwaterze internatowej.
+Dziennik Ustaw – 2 – Poz. 896 ﻿
+§ 4. 1. Dyrektor oddziału regionalnego Agencji na wniosek o przydział dziecku miejsca w internacie albo kwaterze internatowej złożony przez żołnierza zawodowego albo pracownika, o którym mowa w art. 51 ust. 1 pkt 3 ustawy, w przypadkach, o których mowa w art. 53a ust. 1 pkt 1 i art. 51 ust. 1a ustawy, wydaje dziecku żołnierza albo pracownika skierowanie do zamieszkiwania w internacie albo kwaterze internatowej.
 2. Wzór wniosku o przydział dziecku miejsca w internacie albo kwaterze internatowej jest określony w załączniku nr 4 do rozporządzenia.
 § 5. Wzór skierowania do zamieszkiwania pracownika zatrudnionego w jednostce organizacyjnej podległej Ministrowi Obrony Narodowej lub przez niego nadzorowanej, dziecka żołnierza lub dziecka pracownika, o którym mowa odpowiednio w § 3 ust. 1 oraz § 4 ust. 1, w internacie albo kwaterze internatowej jest określony w załączniku nr 5 do rozporządzenia.
 § 6. 1. W przypadku ubiegania się o przydział miejsca w internacie albo kwaterze internatowej:
@@ -116,13 +118,13 @@ w miejscowości ................................................................
 II.
 OŚWIADCZENIA SŁUŻĄCE DO USTALENIA PRAWA ŻOŁNIERZA DO ZAKWATEROWANIA OŚWIADCZAM, ŻE JA LUB MÓJ MAŁŻONEK6):
 a) otrzymałam(-łem)/otrzymał7) ekwiwalent pieniężny w zamian za rezygnację z kwatery, wypłacony na podstawie przepisów ustawy z dnia 22 czerwca 1995 r. o zakwaterowaniu Sił Zbrojnych Rzeczypospolitej Polskiej (Dz. U. z 2022 r.
-poz. 1623 oraz z 2023 r. poz. 1872), zwanej dalej „ustawą o zakwaterowaniu”, obowiązujących do dnia 30 czerwca 2004 r.: ❑tak, w miejscowości ͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘❑ nie
-b) otrzymałam(-łem)/otrzymał7)odprawę mieszkaniową wypłaconą albo zrealizowaną w formie rzeczowej na podstawie przepisów ustawy o zakwaterowaniu obowiązujących od dnia 1 lipca 2004 r.: ❑tak, w miejscowości ͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘                ❑ nie
-c) nabyłam(-łem)/otrzymał7)lokal mieszkalny od Skarbu Państwa, Agencji Mienia Wojskowego (wcześniej pod nazwą: Wojskowa Agencja Mieszkaniowa) lub jednostki samorządu terytorialnego z bonifikatą lub z uwzględnieniem pomniejszenia w cenie nabycia: ❑tak, w miejscowości ͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘❑ nie
+poz. 1623 oraz z 2023 r. poz. 1872), zwanej dalej „ustawą o zakwaterowaniu”, obowiązujących do dnia 30 czerwca 2004 r.: ❑tak, w miejscowości ͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘ ❑ nie
+b) otrzymałam(-łem)/otrzymał7)odprawę mieszkaniową wypłaconą albo zrealizowaną w formie rzeczowej na podstawie przepisów ustawy o zakwaterowaniu obowiązujących od dnia 1 lipca 2004 r.: ❑tak, w miejscowości ͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘ ❑ nie
+c) nabyłam(-łem)/otrzymał7)lokal mieszkalny od Skarbu Państwa, Agencji Mienia Wojskowego (wcześniej pod nazwą: Wojskowa Agencja Mieszkaniowa) lub jednostki samorządu terytorialnego z bonifikatą lub z uwzględnieniem pomniejszenia w cenie nabycia: ❑tak, w miejscowości ͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘ ❑ nie
 d) otrzymałam(-łem)/otrzymał7)pomoc finansową w formie zaliczkowej lub bezzwrotnej do dnia 31 grudnia 1995 r.
-na podstawie przepisów ustawy z dnia 20 maja 1976 r. o zakwaterowaniu sił zbrojnych (Dz. U. z 1992 r. poz. 19 oraz z 1994 r. poz. 36): ❑tak, w miejscowości ͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘❑ nie
-e) nabyłam(-łem)/nabył7) własnościowe spółdzielcze prawo do lokalu mieszkalnego od Agencji Mienia Wojskowego (wcześniej pod nazwą: Wojskowa Agencja Mieszkaniowa): ❑tak, w miejscowości ͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘❑ nie
-f) posiadam/posiada7) lokal mieszkalny wybudowany lub nabyty z wykorzystaniem uprawnień, o których mowa w lit. a–e, oraz zamieszkuję w lokalu mieszkalnym w miejscowości, w której zajmuję stanowisko służbowe, pozostaję w dyspozycji, albo w miejscowości pobliskiej8): ❑tak, w miejscowości͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘❑ nie PONADTO OŚWIADCZAM, ŻE:
+na podstawie przepisów ustawy z dnia 20 maja 1976 r. o zakwaterowaniu sił zbrojnych (Dz. U. z 1992 r. poz. 19 oraz z 1994 r. poz. 36): ❑tak, w miejscowości ͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘ ❑ nie
+e) nabyłam(-łem)/nabył7) własnościowe spółdzielcze prawo do lokalu mieszkalnego od Agencji Mienia Wojskowego (wcześniej pod nazwą: Wojskowa Agencja Mieszkaniowa): ❑tak, w miejscowości ͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘ ❑ nie
+f) posiadam/posiada7) lokal mieszkalny wybudowany lub nabyty z wykorzystaniem uprawnień, o których mowa w lit. a–e, oraz zamieszkuję w lokalu mieszkalnym w miejscowości, w której zajmuję stanowisko służbowe, pozostaję w dyspozycji, albo w miejscowości pobliskiej8): ❑tak, w miejscowości͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘ ❑ nie PONADTO OŚWIADCZAM, ŻE:
 g) mój małżonek jest żołnierzem zawodowym9): ❑tak❑nie
 6)  Art. 21 ust. 6 ustawy o zakwaterowaniu stanowi, kiedy żołnierzowi zawodowemu nie przysługuje prawo do zakwaterowania.
 7)  Niepotrzebne skreślić.
@@ -166,12 +168,12 @@ Składane oświadczenia zawarte we wniosku stanowią dowody w postępowaniu admi
 Dziennik Ustaw – 9 – Poz. 896 ﻿ 5 Załącznik do wniosku o przydział miejsca w internacie albo kwaterze internatowej ZAŚWIADCZENIE (wypełnia jednostka wojskowa lub inny organ13)) Stwierdzam, że: Pani/Pan14)  ....................................................................................................................................................................
 STOPIEŃ WOJSKOWY, IMIĘ I NAZWISKO PESEL jest żołnierzem pełniącym zawodową służbę wojskową  .............................................................................................
 NAZWA/NR JEDNOSTKI WOJSKOWEJ / INNEGO ORGANU □ na stanowisku służbowym □ w uczelni wojskowej, szkole podoficerskiej, centrum szkolenia, ośrodku szkolenia, w których pobiera naukę □ w dyspozycji
-1) zgodnie z rozkazem nr □□□□ z dnia □□͘□□͘□□□□ wydanym przez ......................................................................................................................................................................................
-pełni służbę: □ bezterminowo lub od □□͘□□͘□□□□ do □□͘□□͘□□□□ w Jednostce Wojskowej nr □□□□  ...............................................................................................................
+1) zgodnie z rozkazem nr □□□□ z dnia □□͘ □□͘ □□□□ wydanym przez ......................................................................................................................................................................................
+pełni służbę: □ bezterminowo lub od □□͘ □□͘ □□□□ do □□͘ □□͘ □□□□ w Jednostce Wojskowej nr □□□□  ...............................................................................................................
 NAZWA MIEJSCOWOŚCI/GARNIZONU15) na stanowisku służbowym16)  ........................................................................................................................................
 zaszeregowanym do stopnia etatowego17)  ...................................................................................................................
-2) lub inna sytuacja18): zgodnie z rozkazem nr □□□□ z dnia □□͘□□͘□□□□ wydanym przez ......................................................................................................................................................................................
-NAZWA ORGANU pełni służbę: □ bezterminowo lub od □□͘□□͘□□□□ do □□͘□□͘□□□□ Opis: ......................................................................................................................................................................................
+2) lub inna sytuacja18): zgodnie z rozkazem nr □□□□ z dnia □□͘ □□͘ □□□□ wydanym przez ......................................................................................................................................................................................
+NAZWA ORGANU pełni służbę: □ bezterminowo lub od □□͘ □□͘ □□□□ do □□͘ □□͘ □□□□ Opis: ......................................................................................................................................................................................
 ......................................................................................................................................................................................
 ......................................................................................................................................................................................
 ..........................................................................................
@@ -224,8 +226,8 @@ NAZWA ORGANU WŁAŚCIWEGO DO REALIZACJI WNIOSKU PRACOWNIKA O PRZYDZIAŁ MIEJSCA 
 ## Załącznik nr 3 — WZÓR Dziennik Ustaw – 12 – Poz. 896 ﻿ 2 II.
 
 OŚWIADCZENIE PRACOWNIKA JEDNOCZEŚNIE OŚWIADCZAM, ŻE:
-a) posiadam lokal mieszkalny w miejscowości, w której jestem zatrudniona(-ny), lub w miejscowości pobliskiej: ❑tak,w miejscowości͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘❑ nie 
-b) małżonek posiada lokal mieszkalny w miejscowości, w której jestem zatrudniona(-ny), lub w miejscowości pobliskiej: ❑tak, w miejscowości͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘❑ nie ........................................................................
+a) posiadam lokal mieszkalny w miejscowości, w której jestem zatrudniona(-ny), lub w miejscowości pobliskiej: ❑tak,w miejscowości͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘ ❑ nie 
+b) małżonek posiada lokal mieszkalny w miejscowości, w której jestem zatrudniona(-ny), lub w miejscowości pobliskiej: ❑tak, w miejscowości͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘ ❑ nie ........................................................................
 DATA I CZYTELNY PODPIS OŚWIADCZENIE Wyrażam zgodę na przetwarzanie moich danych osobowych: numeru telefonu, adresu e-mail i adresu elektronicznego przez Agencję Mienia Wojskowego wyłącznie w celach związanych z zakwaterowaniem w internacie albo kwaterze internatowej.
 ........................................................................
 DATA I CZYTELNY PODPIS POUCZENIE Wyrażoną zgodę obejmującą przekazany numer telefonu, adres e-mail i adres elektroniczny może Pani/Pan odwołać w każdym czasie.
@@ -276,8 +278,8 @@ NAZWA ORGANU WŁAŚCIWEGO DO REALIZACJI WNIOSKU ŻOŁNIERZA ZAWODOWEGO / PRACOWN
 MOJE DZIECKO DANE DZIECKA .................................................................................................................................................................................................
 IMIĘ I NAZWISKO DZIECKA PESEL ADRES ZAMIESZKANIA KOD POCZTOWY                                                                                              POCZTA MIEJSCOWOŚĆ ULICA NUMER DOMU                                                                                                    NUMER LOKALU W miejscowości ....................................................................................... – poza miejscowością zamieszkania, która nie jest miejscowością pobliską – pobiera naukę6) w ............................................................................................................................
 NAZWA PLACÓWKI, W KTÓREJ DZIECKO POBIERA NAUKĘ III.  OŚWIADCZENIE ŻOŁNIERZA ZAWODOWEGO / PRACOWNIKA7) JEDNOCZEŚNIE OŚWIADCZAM, ŻE:
-a) posiadam lokal mieszkalny w miejscowości, w której jestem zatrudniona(-ny), lub w miejscowości pobliskiej: ❑tak,w miejscowości͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘❑ nie 
-b) małżonek posiada lokal mieszkalny w miejscowości, w której jestem zatrudniona(-ny), lub w miejscowości pobliskiej: ❑tak, w miejscowości͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘❑ nie IV.  Na potwierdzenie informacji zawartych we wniosku załączam następujące dokumenty:
+a) posiadam lokal mieszkalny w miejscowości, w której jestem zatrudniona(-ny), lub w miejscowości pobliskiej: ❑tak,w miejscowości͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘ ❑ nie 
+b) małżonek posiada lokal mieszkalny w miejscowości, w której jestem zatrudniona(-ny), lub w miejscowości pobliskiej: ❑tak, w miejscowości͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘͘ ❑ nie IV.  Na potwierdzenie informacji zawartych we wniosku załączam następujące dokumenty:
 a) ❑ zaświadczenie dowódcy/instytucji/pracodawcy,
 b) ❑ zaświadczenie ze szkoły / z placówki oświatowej.
 .........................................................................

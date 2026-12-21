@@ -136,7 +136,7 @@ source: pdf
     - **b)** ust. 3 skreśla się,
     - **c)** w ust. 4 powołanie "ust. 1-3" zastępuje się powołaniem "ust. 1 i 2";
 
-- **3)** art. 6 2 -6 skreśla się.
+- **3)** art. 6 -6 skreśla się.
 
 **Art. 12.** W ustawie z dnia 31 stycznia 1959 r. o zaopatrzeniu emerytalnym funkcjonariuszy Milicji Obywatelskiej oraz ich rodzin (Dz.U. z 1983 r. Nr 46, poz. 210, z 1985 r. Nr 20, poz. 85 i Nr 38, poz. 181, z 1989 r. Nr 35, poz. 190 i 192 oraz z 1990 r. Nr 36, poz. 206) wprowadza się następujące zmiany:
 
@@ -146,7 +146,7 @@ source: pdf
     - **b)** ust. 3 skreśla się,
     - **c)** w ust. 4 powołanie "ust. 1-3" zastępuje się powołaniem "ust. 1 i 2";
 
-- **3)** art. 6 2 -6 skreśla się.
+- **3)** art. 6 -6 skreśla się.
 
 **Art. 13.** W ustawie z dnia 24 maja 1990 r. o zmianie niektórych przepisów o zaopatrzeniu emerytalnym (Dz.U.Nr 36, poz. 206 i Nr 66, poz. 390) wprowadza się następuje zmiany:
 

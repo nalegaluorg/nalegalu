@@ -153,16 +153,11 @@ source: pdf
 - **19)** w art. 27:
     - **a)** w ust. 2 w pkt 3 lit. a otrzymuje brzmienie: „a) w dziedzinie kultury, sztuki, sportu, nauki, edukacji, rozrywki oraz usług podobnych do tych usług, takich jak targi i wystawy, a także usług pomocniczych do tych usług,”,
     - **b)** w ust. 4: – pkt 3 otrzymuje brzmienie: „3) doradczych, inżynierskich, prawniczych, księgowych oraz usług podobnych do tych usług, w tym w szczególności:
-    - **a)** usług doradztwa w zakresie sprzętu komputerowego (PKWiU
-
-72. 1),
-
-- **b)** usług doradztwa w zakresie oprogramowania (PKWiU 72.2),
-- **c)** usług prawniczych, rachunkowo-księgowych, badania rynków i opinii publicznej, doradztwa w zakresie prowadzenia działalności gospodarczej i zarządzania (PKWiU 74.1),
-- **d)** usług architektonicznych i inżynierskich (PKWiU 74.2) – z zastrzeżeniem ust. 2 pkt 1,
-- **e)** usług w zakresie badań i analiz technicznych (PKWiU
-
-74. 3);”, – po pkt 3 dodaje się pkt 3a w brzmieniu: „3a) usług przetwarzania danych, dostarczania informacji oraz usług tłumaczeń;”;
+    - **a)** usług doradztwa w zakresie sprzętu komputerowego (PKWiU 72.1),
+    - **b)** usług doradztwa w zakresie oprogramowania (PKWiU 72.2),
+    - **c)** usług prawniczych, rachunkowo-księgowych, badania rynków i opinii publicznej, doradztwa w zakresie prowadzenia działalności gospodarczej i zarządzania (PKWiU 74.1),
+    - **d)** usług architektonicznych i inżynierskich (PKWiU 74.2) – z zastrzeżeniem ust. 2 pkt 1,
+    - **e)** usług w zakresie badań i analiz technicznych (PKWiU 74.3);”, – po pkt 3 dodaje się pkt 3a w brzmieniu: „3a) usług przetwarzania danych, dostarczania informacji oraz usług tłumaczeń;”;
 
 - **20)** w art. 28:
     - **a)** ust. 8 otrzymuje brzmienie: „8. W przypadku gdy usługodawcą jest podatnik, o którym mowa w art. 15, przepis ust. 7 stosuje się, jeżeli towary po wykonaniu usług zostaną w terminie 90 dni od wykonania na nich usług wywiezione poza terytorium kraju.”,
@@ -588,20 +583,16 @@ source: pdf
     - **c)** po ust. 9a dodaje się ust. 9b w brzmieniu: „9b. Przepisu ust. 6 pkt 3 nie stosuje się do dokumentów stwierdzających dokonanie zapłaty w formie zaliczki po spełnieniu warunków, o których mowa w ust. 9 pkt 1. W przypadku gdy zaliczki obejmują całą kwotę należności z tytułu nabycia produktów rolnych, przepisu ust. 6 pkt 3 nie stosuje się, pod warunkiem że podatnik po dokonaniu nabycia produktów rolnych wystawi i wyda rolnikowi ryczałtowemu dokument potwierdzający nabycie produktów rolnych, w którym zostaną również wykazane dane identyfikujące dokumenty potwierdzające dokonanie zapłaty zaliczki na rachunek bankowy rolnika ryczałtowego.”;
 
 - **61)** w art. 120 w ust. 1:
-    - **a)** w pkt 1 lit. a-d otrzymują brzmienie: „a) obrazy, kolaże i podobne tablice, malowidła oraz rysunki wykonane w całości przez artystę, inne niż plany oraz rysunki dla celów architektonicznych, inżynieryjnych, przemysłowych, handlowych, topograficznych i im podobnych, ręcznie zdobione artykuły wyprodukowane, scenografię teatralną, tkaniny do wystroju pracowni artystycznych lub im podobne wykonane z malowanego płótna (CN 9701), (PKWiU
+    - **a)** w pkt 1 lit. a-d otrzymują brzmienie: „a) obrazy, kolaże i podobne tablice, malowidła oraz rysunki wykonane w całości przez artystę, inne niż plany oraz rysunki dla celów architektonicznych, inżynieryjnych, przemysłowych, handlowych, topograficznych i im podobnych, ręcznie zdobione artykuły wyprodukowane, scenografię teatralną, tkaniny do wystroju pracowni artystycznych lub im podobne wykonane z malowanego płótna (CN 9701), (PKWiU 92.31.10-00.1),
+    - **b)** oryginalne sztychy, druki i litografie sporządzone w ograniczonej liczbie egzemplarzy, czarno-białe lub kolorowe, złożone z jednego lub kilku arkuszy, w całości wykonane przez artystę, niezależnie od zastosowanego przez niego procesu lub materiału, z wyłączeniem wszelkich procesów mechanicznych lub fotomechanicznych (CN 9702 00 00), (PKWiU ex 92.31.10-00.90),
+    - **c)** oryginalne rzeźby oraz posągi z dowolnego materiału, pod warunkiem że zostały one wykonane w całości przez artystę; odlewy rzeźby, których liczba jest ograniczona do 8 egzemplarzy, a wykonanie było nadzorowane przez artystę lub jego spadkobierców (CN 9703 00 00), (PKWiU 92.31.10-00.2),
+    - **d)** gobeliny (CN 5805 00 00), (PKWiU 17.40.16-30.00) oraz tkaniny ścienne (CN 6304), (PKWiU ex 17.40.16-59.00 i 17.40.16-53.00) wykonane ręcznie na podstawie oryginalnych wzorów dostarczonych przez artystę, pod warunkiem że ich liczba jest ograniczona do 8 egzemplarzy,”,
+    - **b)** pkt 2-4 otrzymują brzmienie: „2) przez przedmioty kolekcjonerskie rozumie się:
+    - **a)** znaczki pocztowe lub skarbowe, stemple pocztowe, koperty pierwszego obiegu, ostemplowane materiały piśmienne i im podobne, ofrankowane, a jeżeli nieofrankowane, to uznane za nieważne i nieprzeznaczone do użytku jako ważne środki płatnicze (CN 9704 00 00),
+    - **b)** kolekcje oraz przedmioty kolekcjonerskie o wartości zoologicznej, botanicznej, mineralogicznej, anatomicznej, historycznej, archeologicznej, paleontologicznej, etnograficznej lub numizmatycznej (CN 9705 00 00), a także przedmioty kolekcjonerskie, o których mowa w art. 43 ust. 1 pkt 7;
 
-92. 31.10-00.1),
-
-- **b)** oryginalne sztychy, druki i litografie sporządzone w ograniczonej liczbie egzemplarzy, czarno-białe lub kolorowe, złożone z jednego lub kilku arkuszy, w całości wykonane przez artystę, niezależnie od zastosowanego przez niego procesu lub materiału, z wyłączeniem wszelkich procesów mechanicznych lub fotomechanicznych (CN 9702 00 00), (PKWiU ex 92.31.10-00.90),
-- **c)** oryginalne rzeźby oraz posągi z dowolnego materiału, pod warunkiem że zostały one wykonane w całości przez artystę; odlewy rzeźby, których liczba jest ograniczona do 8 egzemplarzy, a wykonanie było nadzorowane przez artystę lub jego spadkobierców (CN 9703 00 00), (PKWiU 92.31.10-00.2),
-- **d)** gobeliny (CN 5805 00 00), (PKWiU 17.40.16-30.00) oraz tkaniny ścienne (CN 6304), (PKWiU ex 17.40.16-59.00 i 17.40.16-53.00) wykonane ręcznie na podstawie oryginalnych wzorów dostarczonych przez artystę, pod warunkiem że ich liczba jest ograniczona do 8 egzemplarzy,”,
-- **b)** pkt 2-4 otrzymują brzmienie: „2) przez przedmioty kolekcjonerskie rozumie się:
-- **a)** znaczki pocztowe lub skarbowe, stemple pocztowe, koperty pierwszego obiegu, ostemplowane materiały piśmienne i im podobne, ofrankowane, a jeżeli nieofrankowane, to uznane za nieważne i nieprzeznaczone do użytku jako ważne środki płatnicze (CN 9704 00 00),
-- **b)** kolekcje oraz przedmioty kolekcjonerskie o wartości zoologicznej, botanicznej, mineralogicznej, anatomicznej, historycznej, archeologicznej, paleontologicznej, etnograficznej lub numizmatycznej (CN 9705 00 00), a także przedmioty kolekcjonerskie, o których mowa w art. 43 ust. 1 pkt 7;
 - **3)** przez antyki rozumie się przedmioty, inne niż wymienione w pkt 1 i 2, których wiek przekracza 100 lat (CN 9706 00 00);
-- **4)** przez towary używane rozumie się ruchome dobra materialne nadające się do dalszego użytku w ich aktualnym stanie lub po naprawie, inne niż określone w pkt 1-3 oraz inne niż metale szlachetne lub kamienie szlachetne (CN 7102, 7103, 7106, 7108, 7110, 7112), (PKWiU
-
-27. 41.10-30, ex 27.41.10-50, ex 27.41.20-30, ex 27.41.20-50, ex
+- **4)** przez towary używane rozumie się ruchome dobra materialne nadające się do dalszego użytku w ich aktualnym stanie lub po naprawie, inne niż określone w pkt 1-3 oraz inne niż metale szlachetne lub kamienie szlachetne (CN 7102, 7103, 7106, 7108, 7110, 7112), (PKWiU 27.41.10-30, ex 27.41.10-50, ex 27.41.20-30, ex 27.41.20-50, ex
 
 27. 41.20-70.00, 27.41.30-30, 27.41.30-50, 27.41.61-00, 27.41.62-00,
 

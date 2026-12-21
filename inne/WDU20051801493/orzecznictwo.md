@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2005 r. o przeciwdziałaniu przemocy domowej*
 
 Łącznie: **73** orzeczeń
-(pominięto 146 orzeczeń sądów rejonowych)
+(pominięto 148 orzeczeń sądów rejonowych)
 
 ## art. 1 (2)
 

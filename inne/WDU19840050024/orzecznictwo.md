@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1984 r. Prawo prasowe.*
 
-Łącznie: **1149** orzeczeń
-(pominięto 474 orzeczeń sądów rejonowych)
+Łącznie: **1153** orzeczeń
+(pominięto 491 orzeczeń sądów rejonowych)
 
 ## art. 1 (241)
 
@@ -486,7 +486,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1984 r. Prawo prasowe.*
 - 2016-12-20 | SO | [XVIII C 241/16](https://www.saos.org.pl/judgments/270132) | Wyrok
 - 2015-10-22 | SO | [I C 15/15](https://www.saos.org.pl/judgments/181827) | Wyrok
 
-## art. 7 (155)
+## art. 7 (156)
 
 - 2011-12-14 | TK | [SK 42/09](https://www.saos.org.pl/judgments/110368) | Wyrok ★
 - 2008-11-26 | TK | [U 1/08](https://www.saos.org.pl/judgments/108958) | Wyrok ★
@@ -514,6 +514,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1984 r. Prawo prasowe.*
 - 2023-09-29 | SO | [I ACa 832/19](https://www.saos.org.pl/judgments/494627) | Wyrok
 - 2023-02-07 | SO | [VI ACa 1491/22](https://www.saos.org.pl/judgments/489343) | Wyrok
 - 2022-11-03 | SO | [I ACa 1508/21](https://www.saos.org.pl/judgments/482817) | Wyrok
+- 2021-09-16 | SO | [I ACa 702/21](https://www.saos.org.pl/judgments/547882) | Wyrok
 - 2021-04-13 | SO | [I ACa 93/21](https://www.saos.org.pl/judgments/439924) | Wyrok
 - 2021-02-11 | SO | [I ACa 2/21](https://www.saos.org.pl/judgments/436744) | Wyrok
 - 2020-11-19 | SO | [III AUa 1598/17](https://www.saos.org.pl/judgments/454464) | Wyrok
@@ -1872,7 +1873,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1984 r. Prawo prasowe.*
 
 - 2013-06-27 | SO | [I ACa 406/13](https://www.saos.org.pl/judgments/16482) | Wyrok
 
-## art. 31 (239)
+## art. 31 (240)
 
 - 2010-12-01 | TK | [K 41/07](https://www.saos.org.pl/judgments/109683) | Wyrok ★
 - 2008-09-29 | TK | [SK 52/05](https://www.saos.org.pl/judgments/108660) | Wyrok ★
@@ -1913,6 +1914,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1984 r. Prawo prasowe.*
 - 2021-11-10 | SO | [V ACa 585/21](https://www.saos.org.pl/judgments/457527) | Wyrok
 - 2021-10-14 | SO | [I ACa 473/20](https://www.saos.org.pl/judgments/454096) | Wyrok
 - 2021-10-07 | SO | [V ACa 565/21](https://www.saos.org.pl/judgments/457075) | Wyrok
+- 2021-09-16 | SO | [I ACa 702/21](https://www.saos.org.pl/judgments/547882) | Wyrok
 - 2021-08-13 | SO | [I ACa 374/21](https://www.saos.org.pl/judgments/448926) | Wyrok
 - 2021-08-13 | SO | [I ACa 374/21](https://www.saos.org.pl/judgments/447289) | Wyrok
 - 2021-05-19 | SO | [V ACa 3/21](https://www.saos.org.pl/judgments/443174) | Wyrok
@@ -2129,7 +2131,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1984 r. Prawo prasowe.*
 - 2017-06-13 | SO | [V ACa 185/17](https://www.saos.org.pl/judgments/311847) | Wyrok
 - 2017-04-06 | SO | [V ACa 410/16](https://www.saos.org.pl/judgments/304050) | Wyrok
 
-## art. 32 (143)
+## art. 32 (144)
 
 - 2010-12-01 | TK | [K 41/07](https://www.saos.org.pl/judgments/109683) | Wyrok ★
 - 2007-02-20 | TK | [P 1/06](https://www.saos.org.pl/judgments/108093) | Wyrok ★
@@ -2152,6 +2154,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1984 r. Prawo prasowe.*
 - 2022-06-15 | SO | [V ACa 366/22](https://www.saos.org.pl/judgments/546880) | Wyrok
 - 2022-05-12 | SO | [I ACa 59/22](https://www.saos.org.pl/judgments/472698) | Wyrok
 - 2021-10-07 | SO | [V ACa 565/21](https://www.saos.org.pl/judgments/457075) | Wyrok
+- 2021-09-16 | SO | [I ACa 702/21](https://www.saos.org.pl/judgments/547882) | Wyrok
 - 2021-03-10 | SO | [I ACa 48/21](https://www.saos.org.pl/judgments/448869) | Wyrok
 - 2021-02-11 | SO | [I ACa 2/21](https://www.saos.org.pl/judgments/436744) | Wyrok
 - 2021-02-04 | SO | [I ACa 1125/20](https://www.saos.org.pl/judgments/441135) | Wyrok
@@ -2275,7 +2278,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1984 r. Prawo prasowe.*
 - 2015-06-30 | SO | [I C 221/15](https://www.saos.org.pl/judgments/234144) | Wyrok
 - 2018-10-17 | SO | [I Ns 22/18](https://www.saos.org.pl/judgments/359504) | Postanowienie
 
-## art. 33 (184)
+## art. 33 (185)
 
 - 1994-03-02 | TK | [W 3/93](https://www.saos.org.pl/judgments/205624) | Uchwała ★
 - 2010-12-01 | TK | [K 41/07](https://www.saos.org.pl/judgments/109683) | Wyrok ★
@@ -2301,6 +2304,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1984 r. Prawo prasowe.*
 - 2022-05-12 | SO | [I ACa 59/22](https://www.saos.org.pl/judgments/472698) | Wyrok
 - 2022-02-17 | SO | [V ACa 818/21](https://www.saos.org.pl/judgments/464783) | Wyrok
 - 2021-10-07 | SO | [V ACa 565/21](https://www.saos.org.pl/judgments/457075) | Wyrok
+- 2021-09-16 | SO | [I ACa 702/21](https://www.saos.org.pl/judgments/547882) | Wyrok
 - 2021-08-13 | SO | [I ACa 374/21](https://www.saos.org.pl/judgments/448926) | Wyrok
 - 2021-08-13 | SO | [I ACa 374/21](https://www.saos.org.pl/judgments/447289) | Wyrok
 - 2021-05-19 | SO | [V ACa 3/21](https://www.saos.org.pl/judgments/443174) | Wyrok
@@ -2983,7 +2987,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1984 r. Prawo prasowe.*
 
 - 2001-10-11 | SN | [II CKN 559/99](https://www.saos.org.pl/judgments/80891) | Wyrok ★
 
-## art. 39 (158)
+## art. 39 (159)
 
 - 2011-12-14 | TK | [SK 42/09](https://www.saos.org.pl/judgments/110368) | Wyrok ★
 - 2010-12-01 | TK | [K 41/07](https://www.saos.org.pl/judgments/109683) | Wyrok ★
@@ -3007,6 +3011,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1984 r. Prawo prasowe.*
 - 2022-05-12 | SO | [I ACa 59/22](https://www.saos.org.pl/judgments/472698) | Wyrok
 - 2022-02-17 | SO | [V ACa 818/21](https://www.saos.org.pl/judgments/464783) | Wyrok
 - 2021-10-07 | SO | [V ACa 565/21](https://www.saos.org.pl/judgments/457075) | Wyrok
+- 2021-09-16 | SO | [I ACa 702/21](https://www.saos.org.pl/judgments/547882) | Wyrok
 - 2021-08-13 | SO | [I ACa 374/21](https://www.saos.org.pl/judgments/448926) | Wyrok
 - 2021-08-13 | SO | [I ACa 374/21](https://www.saos.org.pl/judgments/447289) | Wyrok
 - 2021-05-13 | SO | [I ACa 214/21](https://www.saos.org.pl/judgments/447740) | Wyrok
@@ -3411,10 +3416,11 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1984 r. Prawo prasowe.*
 - 2014-09-18 | SO | [I ACa 596/14](https://www.saos.org.pl/judgments/429721) | Wyrok
 - 2014-04-11 | SO | [XII C 588/14](https://www.saos.org.pl/judgments/45735) | Wyrok
 
-## art. 52 (20)
+## art. 52 (21)
 
 - 2014-07-17 | SN | [III CZP 43/14](https://www.saos.org.pl/judgments/166354) | Uchwała ★
 - 2016-05-18 | SN | [III SPP 53/16](https://www.saos.org.pl/judgments/245296) | Postanowienie
+- 2021-09-16 | SO | [I ACa 702/21](https://www.saos.org.pl/judgments/547882) | Wyrok
 - 2020-01-08 | SO | [V ACa 739/19](https://www.saos.org.pl/judgments/404947) | Wyrok
 - 2019-05-15 | SO | [I ACa 763/18](https://www.saos.org.pl/judgments/403306) | Wyrok
 - 2018-06-28 | SO | [I ACa 307/18](https://www.saos.org.pl/judgments/351951) | Wyrok
@@ -3614,7 +3620,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1984 r. Prawo prasowe.*
 
 - 2016-02-25 | SO | [VI ACa 133/15](https://www.saos.org.pl/judgments/248521) | Postanowienie
 
-## (ogólnie) (121)
+## (ogólnie) (124)
 
 - 2025-06-06 | SO | [I ACa 1970/22](https://www.saos.org.pl/judgments/542149) | Wyrok
 - 2024-06-27 | SO | [I ACa 1192/24](https://www.saos.org.pl/judgments/528144) | Wyrok
@@ -3700,6 +3706,8 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1984 r. Prawo prasowe.*
 - 2015-01-30 | SO | [XII C 2141/14](https://www.saos.org.pl/judgments/133197) | Wyrok
 - 2014-11-19 | SO | [XII C 244/14](https://www.saos.org.pl/judgments/70582) | Wyrok
 - 2014-09-29 | SO | [II K 358/13](https://www.saos.org.pl/judgments/126921) | Wyrok
+- 2026-10-07 | SO | [I Ns 25/26](https://www.saos.org.pl/judgments/553785) | Postanowienie
+- 2026-09-23 | SO | [I Ns 23/26](https://www.saos.org.pl/judgments/553784) | Postanowienie
 - 2024-04-03 | SO | [XIV Ns 63/24](https://www.saos.org.pl/judgments/514904) | Postanowienie
 - 2019-10-11 | SO | [I Ns 41/19](https://www.saos.org.pl/judgments/394674) | Postanowienie
 - 2019-10-11 | SO | [I Ns 40/19](https://www.saos.org.pl/judgments/394673) | Postanowienie
@@ -3731,6 +3739,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 stycznia 1984 r. Prawo prasowe.*
 - 2014-11-07 | SO | [I Ns 96/14](https://www.saos.org.pl/judgments/413869) | Postanowienie
 - 2014-11-07 | SO | [I Ns 95/14](https://www.saos.org.pl/judgments/413868) | Postanowienie
 - 2014-10-30 | SO | [I Ns 322/14](https://www.saos.org.pl/judgments/126315) | Postanowienie
+- 2026-09-17 | SO | [I Ns 21/26](https://www.saos.org.pl/judgments/553783) | Uzasadnienie
 - 2018-10-11 | SO | [I Ns 114/18](https://www.saos.org.pl/judgments/358881) | Uzasadnienie
 - 2018-05-21 | SO | [VIII U 2500/17](https://www.saos.org.pl/judgments/344007) | Zarządzenie
 - 2018-03-14 | SO | [III Ca 1721/17](https://www.saos.org.pl/judgments/349283) | Uzasadnienie

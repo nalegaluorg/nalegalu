@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 20 marca 2009 r. o bezpieczeństwie imprez masowych*
 
 Łącznie: **44** orzeczeń
-(pominięto 110 orzeczeń sądów rejonowych)
+(pominięto 111 orzeczeń sądów rejonowych)
 
 ## art. 1 (1)
 

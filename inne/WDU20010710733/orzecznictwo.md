@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 21 czerwca 2001 r. o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego.*
 
-Łącznie: **1711** orzeczeń w **107** artykułach
-(pominięto 3516 orzeczeń sądów rejonowych)
+Łącznie: **1721** orzeczeń w **107** artykułach
+(pominięto 3571 orzeczeń sądów rejonowych)
 
 Każdy artykuł ma osobny plik CSV z pełną listą orzeczeń.
 Orzeczenia posortowane wg ważności (score 0–100).
@@ -13,16 +13,16 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | Artykuł | Orzeczeń | ★★★ | ★★ | ★ | SN | TK | Plik |
 |---|---:|---:|---:|---:|---:|---:|---|
 | art. 1 | 21 | 0 | 5 | 16 | 0 | 0 | [art-1.csv](orzecznictwo/art-1.csv) |
-| art. 2 | 209 | 9 | 29 | 171 | 4 | 5 | [art-2.csv](orzecznictwo/art-2.csv) |
+| art. 2 | 211 | 9 | 29 | 173 | 4 | 5 | [art-2.csv](orzecznictwo/art-2.csv) |
 | art. 3 | 5 | 1 | 1 | 3 | 0 | 1 | [art-3.csv](orzecznictwo/art-3.csv) |
-| art. 4 | 57 | 5 | 6 | 46 | 2 | 3 | [art-4.csv](orzecznictwo/art-4.csv) |
+| art. 4 | 58 | 5 | 6 | 47 | 2 | 3 | [art-4.csv](orzecznictwo/art-4.csv) |
 | art. 5 | 11 | 4 | 0 | 7 | 0 | 4 | [art-5.csv](orzecznictwo/art-5.csv) |
 | art. 6 | 114 | 2 | 22 | 90 | 2 | 0 | [art-6.csv](orzecznictwo/art-6.csv) |
 | art. 7 | 7 | 0 | 1 | 6 | 0 | 0 | [art-7.csv](orzecznictwo/art-7.csv) |
-| art. 8 | 98 | 1 | 14 | 83 | 0 | 1 | [art-8.csv](orzecznictwo/art-8.csv) |
+| art. 8 | 99 | 1 | 14 | 84 | 0 | 1 | [art-8.csv](orzecznictwo/art-8.csv) |
 | art. 9 | 42 | 12 | 4 | 26 | 1 | 11 | [art-9.csv](orzecznictwo/art-9.csv) |
 | art. 10 | 14 | 0 | 5 | 9 | 0 | 0 | [art-10.csv](orzecznictwo/art-10.csv) |
-| art. 11 | 343 | 7 | 23 | 313 | 3 | 4 | [art-11.csv](orzecznictwo/art-11.csv) |
+| art. 11 | 346 | 7 | 23 | 316 | 3 | 4 | [art-11.csv](orzecznictwo/art-11.csv) |
 | art. 11 § 5 | 1 | 0 | 0 | 1 | 0 | 0 | [art-11-par-5.csv](orzecznictwo/art-11-par-5.csv) |
 | art. 12 | 11 | 6 | 1 | 4 | 2 | 4 | [art-12.csv](orzecznictwo/art-12.csv) |
 | art. 13 | 32 | 0 | 4 | 28 | 1 | 0 | [art-13.csv](orzecznictwo/art-13.csv) |
@@ -32,13 +32,13 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 15 | 69 | 1 | 4 | 64 | 1 | 0 | [art-15.csv](orzecznictwo/art-15.csv) |
 | art. 16 | 9 | 1 | 0 | 8 | 0 | 1 | [art-16.csv](orzecznictwo/art-16.csv) |
 | art. 17 | 24 | 1 | 0 | 23 | 0 | 1 | [art-17.csv](orzecznictwo/art-17.csv) |
-| art. 18 | 476 | 6 | 75 | 395 | 4 | 3 | [art-18.csv](orzecznictwo/art-18.csv) |
+| art. 18 | 478 | 6 | 75 | 397 | 4 | 3 | [art-18.csv](orzecznictwo/art-18.csv) |
 | art. 18 § 2 | 4 | 0 | 0 | 4 | 0 | 0 | [art-18-par-2.csv](orzecznictwo/art-18-par-2.csv) |
 | art. 18 § 3 | 3 | 0 | 0 | 3 | 0 | 0 | [art-18-par-3.csv](orzecznictwo/art-18-par-3.csv) |
 | art. 18 § 5 | 1 | 0 | 0 | 1 | 0 | 0 | [art-18-par-5.csv](orzecznictwo/art-18-par-5.csv) |
 | art. 19 | 11 | 0 | 4 | 7 | 0 | 0 | [art-19.csv](orzecznictwo/art-19.csv) |
 | art. 20 | 10 | 3 | 2 | 5 | 1 | 2 | [art-20.csv](orzecznictwo/art-20.csv) |
-| art. 21 | 30 | 1 | 7 | 22 | 1 | 0 | [art-21.csv](orzecznictwo/art-21.csv) |
+| art. 21 | 32 | 1 | 7 | 24 | 1 | 0 | [art-21.csv](orzecznictwo/art-21.csv) |
 | art. 22 | 6 | 1 | 0 | 5 | 0 | 1 | [art-22.csv](orzecznictwo/art-22.csv) |
 | art. 23 | 16 | 1 | 1 | 14 | 0 | 1 | [art-23.csv](orzecznictwo/art-23.csv) |
 | art. 23 § 3 | 1 | 0 | 1 | 0 | 0 | 0 | [art-23-par-3.csv](orzecznictwo/art-23-par-3.csv) |
@@ -118,7 +118,7 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | § 1 | 1 | 1 | 0 | 0 | 0 | 1 | [par-1.csv](orzecznictwo/par-1.csv) |
 | § 5 | 1 | 0 | 0 | 1 | 0 | 0 | [par-5.csv](orzecznictwo/par-5.csv) |
 | § 6 | 1 | 0 | 1 | 0 | 0 | 0 | [par-6.csv](orzecznictwo/par-6.csv) |
-| (ogólnie) | 179 | 1 | 48 | 130 | 1 | 0 | [ogolnie.csv](orzecznictwo/ogolnie.csv) |
+| (ogólnie) | 182 | 1 | 49 | 132 | 1 | 0 | [ogolnie.csv](orzecznictwo/ogolnie.csv) |
 
 ## Najważniejsze orzeczenia
 
@@ -585,6 +585,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 ### (ogólnie) (20 wiodących)
 
 - ★★★ 2003-06-13 | SN | [III CZP 40/03](https://www.saos.org.pl/judgments/82059) | Uchwała (score: 89)
+- ★★ 2025-04-15 | SO | [I ACa 2598/23](https://www.saos.org.pl/judgments/555843) | Wyrok (score: 56)
 - ★★ 2024-09-30 | SO | [III APa 2/24](https://www.saos.org.pl/judgments/530919) | Wyrok (score: 56)
 - ★★ 2023-11-07 | SO | [I ACa 736/22](https://www.saos.org.pl/judgments/494524) | Wyrok (score: 56)
 - ★★ 2023-02-20 | SO | [V ACa 1/23](https://www.saos.org.pl/judgments/485142) | Wyrok (score: 56)
@@ -603,5 +604,4 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2019-02-13 | SO | [I ACa 572/18](https://www.saos.org.pl/judgments/373946) | Wyrok (score: 56)
 - ★★ 2018-05-25 | SO | [I ACa 33/18](https://www.saos.org.pl/judgments/347485) | Wyrok (score: 56)
 - ★★ 2018-03-21 | SO | [I ACa 984/17](https://www.saos.org.pl/judgments/427745) | Wyrok (score: 56)
-- ★★ 2018-02-23 | SO | [I ACa 1060/17](https://www.saos.org.pl/judgments/356258) | Wyrok (score: 56)
 

@@ -60,8 +60,7 @@ source: pdf
 
 3. Minister właściwy do spraw instytucji finansowych, po zasięgnięciu opinii organu nadzoru, określi, w drodze rozporządzenia, sposób przeprowadzania szkoleń zawodowych, zakres tematów oraz wymiar godzinowy, mając na względzie potrzebę zapewnienia odpowiedniego poziomu szkolenia, z uwzględnieniem charakterystyki działalności agencyjnej i brokerskiej oraz skuteczności przeprowadzanego szkolenia.”;
 
-- **4)** art. 5 otrzymuje brzmienie: „Art. 5. Pośrednictwo ubezpieczeniowe jest działalnością gospodarczą w rozumieniu przepisów ustawy z dnia 2 lipca 2004 r. o swobodzie działalności gospodarczej (Dz.U. Nr 173, poz. 1807 i Nr 281, poz.
-- **2777)** .”;
+- **4)** art. 5 otrzymuje brzmienie: „Art. 5. Pośrednictwo ubezpieczeniowe jest działalnością gospodarczą w rozumieniu przepisów ustawy z dnia 2 lipca 2004 r. o swobodzie działalności gospodarczej (Dz.U. Nr 173, poz. 1807 i Nr 281, poz. 2777).”;
 - **5)** w art. 6:
     - **a)** dotychczasową treść oznacza się jako ust. 1,
     - **b)** dodaje się ust. 2 w brzmieniu: „2. Za pośrednictwo ubezpieczeniowe nie uznaje się działalności polegającej na dostarczaniu osobom zainteresowanym ochroną ubezpieczeniową ogólnych informacji o możliwości zawierania umów ubezpieczenia oraz o warunkach i skutkach takich umów, w szczególności o zakresie ochrony ubezpieczeniowej, jeżeli informacje są dostarczane przez podmiot wykonujący działalność inną niż pośrednictwo ubezpieczeniowe, pozostają w związku z tą działalnością i nie mają na celu doprowadzenia do zawarcia lub wykonania umowy ubezpieczenia.”;

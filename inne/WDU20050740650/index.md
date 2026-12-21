@@ -1,0 +1,34 @@
+---
+title: Rozporządzenie Ministra Finansów z dnia 30 marca 2005 r. zmieniające rozporządzenie w sprawie wykonania niektórych przepisów ustawy o dopłatach do oprocentowania kredytów eksportowych o stałych stopach procentowych
+address: WDU20050740650
+eli: DU/2005/650
+publisher: DU
+year: 2005
+pos: 650
+act_type: Rozporządzenie
+status: "nieobowiązujący - uchylona podstawa prawna"
+domain: null
+source: pdf
+---
+
+# Dziennik Ustaw Nr 74 — 4982 — Poz. 650 ROZPORZÑDZENIE MINISTRA FINANSÓW z dnia 30 marca 2005 r.
+
+| Pole | Wartość |
+|---|---|
+| Adres publikacyjny | Dz.U. 2005 nr 74 poz. 650 |
+| ISAP | WDU20050740650 |
+| Typ aktu | Rozporządzenie |
+| Status | nieobowiązujący - uchylona podstawa prawna |
+| W mocy | tak |
+| Data ogłoszenia | 2005-03-30 |
+| Data wydania | 2005-04-29 |
+| Ostatnia zmiana | 2024-01-03 |
+| Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20050740650) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2005/650/text.pdf) |
+
+zmieniające rozporządzenie w sprawie wykonania niektórych przepisów ustawy o dopłatach do oprocentowania kredytów eksportowych o stałych stopach procentowych Na podstawie art. 7 ust. 4 ustawy zdnia 8 czerwca Ń2) zagraniczny nabywca, niepochodzący z kraju 2001 r. o dopłatach do oprocentowania kredytów eks- ostatecznego przeznaczenia nabywanych toportowych o stałych stopach procentowych (Dz. U. warów i usług, nie zawiera umowy kredytu Nr 73, poz. 762 oraz z 2004 r. Nr 173, poz. 1808) zarzą- eksportowego w celu uzyskania korzystniejdza się, co następuje: szych warunków spłaty takiego kredytu niż te, które możliwe byłyby do uzyskania przez fak§ 1. W rozporządzeniu Ministra Finansów z dnia tycznego nabywcę z kraju ostatecznego prze12 grudnia 2001 r. w sprawie wykonania niektórych znaczenia towarów i usług,”;
+przepisów ustawy o dopłatach do oprocentowania 2) załącznik nr 1 do rozporządzenia otrzymuje brzmiekredytów eksportowych o stałych stopach procento- nie określone wzałączniku nr 1 do niniejszego rozwych (Dz. U. Nr 153, poz. 1750 oraz z 2003 r. Nr 178, porządzenia;
+poz. 1743) wprowadza się następujące zmiany:
+3) załącznik nr 2 do rozporządzenia otrzymuje brzmie1) w § 2 w ust. 1 pkt 2 otrzymuje brzmienie: nie określone wzałączniku nr 2 do niniejszego roz——————— porządzenia.
+§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.
+Minister Finansów: w z. E. Suchocka-Roguska WYKAZ KRAJÓW ZALICZANYCH DO KATEGORII I W KLASYFIKACJI DOCHODOWEJ KRAJÓW ÂWIATA, PUBLIKOWANEJ PRZEZ SEKRETARIAT OECD Księstwo Andory Republika Grecka Antigua i Barbuda Grenlandia Antyle Niderlandzkie Guam Królestwo Arabii Saudyjskiej Królestwo Hiszpanii Aruba Królestwo Niderlandów Związek Australijski Hongkong Republika Austrii Irlandia Wspólnota Bahamów Republika Islandii Królestwo Bahrajnu Państwo Izrael Barbados Japonia Królestwo Belgii Kajmany Bermudy Kanada Państwo Brunei Darussalam Państwo Katar Republika Cypryjska Państwo Kuwejt Republika Czeska Wielka Arabska Libijska Królestwo Danii Dżamahirija Ludowo-Socjalistyczna Dziewicze Wyspy USA Księstwo Liechtensteinu Republika Finlandii Wielkie Księstwo Luksemburga Republika Francuska Makau Dziennik Ustaw Nr 74 — 4983 — Poz. 650 Republika Malty Samoa Amerykańskie Mayotte Republika San Marino Meksykańskie Stany Zjednoczone Republika Seszeli Monako Republika Singapuru Republika Federalna Niemiec Republika Słowenii Królestwo Norwegii Stany Zjednoczone Ameryki Nowa Kaledonia Konfederacja Szwajcarska Nowa Zelandia Królestwo Szwecji Sułtanat Omanu Tajwan Republika Trynidadu i Tobago Palau Republika Węgierska Polinezja Francuska Zjednoczone Królestwo Wielkiej Brytanii Republika Portugalska i Irlandii Północnej Północne Mariany Republika Włoska Portoryko Wyspa Man Republika Korei Wyspy Owcze St. Kitts i Nevis St. Zjednoczone Emiraty Arabskie WYKAZ KRAJÓW ZALICZANYCH DO KATEGORII II W KLASYFIKACJI DOCHODOWEJ KRAJÓW ÂWIATA, PUBLIKOWANEJ PRZEZ SEKRETARIAT OECD Islamskie Państwo Afganistanu Dominika Republika Albanii Republika Dominikańska Algierska Republika Ludowo-Demokratyczna Republika Dżibuti Republika Angoli Arabska Republika Egiptu Republika Argentyńska Republika Ekwadoru Republika Armenii Państwo Erytrea Republika Azerbejdżanu Republika Estońska Ludowa Republika Bangladeszu Federalna Demokratyczna Republika Etiopii Belize Republika Fidżi Republika Beninu Republika Filipin Bhutan Republika Gabońska Republika Białorusi Republika Gambii Republika Boliwii Republika Ghany Bośnia i Hercegowina Grenada Republika Botswany Gruzja Federacyjna Republika Brazylii Kooperacyjna Republika Gujany Republika Bułgarii Republika Gwatemali Burkina Faso Republika Gwinei Republika Burundi Republika Gwinei Bissau Republika Chile Republika Gwinei Równikowej Chińska Republika Ludowa Republika Haiti Republika Chorwacji Republika Hondurasu Republika Czadu Republika Indii Dziennik Ustaw Nr 74 — 4984 — Poz. 650 Republika Indonezji Republika Paragwaju Republika Iraku Republika Peru Islamska Republika Iranu Republika Południowej Afryki Jamajka Republika Ârodkowoafrykańska Republika Jemeńska Republika Zielonego Przylądka Jordańskie Królestwo Haszymidzkie Federacja Rosyjska Królestwo Kambodży Rumunia Republika Kamerunu Republika Rwandy Republika Kazachstanu Saint Lucia Republika Kenii Saint Vincent i Grenadyny Republika Kirgiska Republika Salwadoru Kiribati Samoa Republika Kolumbii Republika Senegalu Związek Komorów Serbia i Czarnogóra Demokratyczna Republika Konga Republika Sierra Leone Republika Konga Republika Słowacka Koreańska Republika Ludowo-Demokratyczna Republika Somalijska Republika Kostaryki Demokratyczno-Socjalistyczna Republika Sri Lanki Republika Kuby Królestwo Suazi Laotańska Republika Ludowo-Demokratyczna Republika Sudanu Królestwo Lesotho Republika Surinamu Republika Libańska Syryjska Republika Arabska Republika Liberii Republika Litewska Republika Tadżykistanu Republika Ęotewska Królestwo Tajlandii Była Jugosłowiańska Republika Macedonii Zjednoczona Republika Tanzanii Republika Madagaskaru Demokratyczna Republika Timoru Wschodniego Republika Malawi Republika Togijska Republika Malediwów Tonga Malezja Republika Tunezyjska Republika Mali Republika Turcji Królestwo Marokańskie Turkmenistan Islamska Republika Mauretańska Republika Ugandy Republika Mauritiusu Ukraina Mikronezja Wschodnia Republika Urugwaju Republika Mołdowy Republika Uzbekistanu Mongolia Republika Vanuatu Republika Mozambiku Boliwariańska Republika Wenezueli Związek Myanmar Socjalistyczna Republika Wietnamu Republika Namibii Republika Wybrzeża Kości Słoniowej Królestwo Nepalu Republika Wysp Marshalla Republika Nigru Wyspy Salomona Federalna Republika Nigerii Demokratyczna Republika Wysp Âwiętego Tomasza Republika Nikaragui i Książęcej Islamska Republika Pakistanu Palestyna Republika Panamy Republika Zambii Niezależne Państwo Papui-Nowej Gwinei Republika Zimbabwe
+

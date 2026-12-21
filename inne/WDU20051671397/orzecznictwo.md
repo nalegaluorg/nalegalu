@@ -2,13 +2,14 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2005 r. o zmianie ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych oraz ustawy - Karta Nauczyciela*
 
-Łącznie: **25** orzeczeń
+Łącznie: **26** orzeczeń
 (pominięto 5 orzeczeń sądów rejonowych)
 
-## art. 1 (2)
+## art. 1 (3)
 
 - 2018-04-13 | SO | [III AUa 1416/16](https://www.saos.org.pl/judgments/343924) | Wyrok
 - 2016-04-26 | SO | [III AUa 1415/15](https://www.saos.org.pl/judgments/230857) | Wyrok
+- 2025-01-09 | SO | [III AUa 1997/24](https://www.saos.org.pl/judgments/552781) | Uzasadnienie
 
 ## art. 3 (4)
 

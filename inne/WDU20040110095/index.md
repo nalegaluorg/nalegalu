@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2003-12-18 |
 | Data wydania | 2004-01-27 |
-| Ostatnia zmiana | 2026-03-30 |
+| Ostatnia zmiana | 2026-11-18 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20040110095) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2004/95/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -114,7 +114,7 @@ source: pdf
 - **3)** sprzęt i urządzenia do przechowywania produktów leczniczych i wyrobów medycznych;
 - **4)** zaplecze sanitarne i socjalne.
 
-2. Minister właściwy do spraw rolnictwa, po zasięgnięciu opinii Krajowej Rady Lekarsko-Weterynaryjnej oraz ogólnokrajowych organizacji zrzeszających osoby wykonujące zawody z zakresu medycyny weterynaryjnej, określi, w drodze rozporządzenia, szczegółowo wymagania, o których mowa w ust. 1, mając na względzie prawidłowe wykonywanie przez gabinet weterynaryjny usług weterynaryjnych oraz bezpieczeństwo epizootyczne i epidemiologiczne.
+2. Minister właściwy do spraw rolnictwa, po zasięgnięciu opinii Krajowej Rady Lekarsko-Weterynaryjnej oraz ogólno-krajowych organizacji zrzeszających osoby wykonujące zawody z zakresu medycyny weterynaryjnej, określi, w drodze rozporządzenia, szczegółowo wymagania, o których mowa w ust. 1, mając na względzie prawidłowe wykonywanie przez gabinet weterynaryjny usług weterynaryjnych oraz bezpieczeństwo epizootyczne i epidemiologiczne.
 
 **Art. 8.**
 
@@ -225,7 +225,7 @@ source: pdf
 
 **Art. 16.**
 
-1. Prowadzenie zakładu leczniczego dla zwierząt jest działalnością regulowaną w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. poz. 646, 1479, 1629, 1633 i 2212).
+1. Prowadzenie zakładu leczniczego dla zwierząt jest działalnością regulowaną w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507).
 
 2. Zakład leczniczy dla zwierząt świadczy usługi weterynaryjne po uzyskaniu wpisu do ewidencji zakładów leczniczych dla zwierząt, zwanej dalej „ewidencją”. Ewidencja jest rejestrem działalności regulowanej w rozumieniu przepisów ustawy, o której mowa w ust. 1.
 
@@ -238,7 +238,7 @@ source: pdf
 - **3)** imię i nazwisko kierownika zakładu;
 - **4)** informację o liczbie pracowników, w tym lekarzy weterynarii i personelu pomocniczego.
 
-5. Za wpis do ewidencji oraz zmianę tego wpisu okręgowa rada lekarsko-weterynaryjna pobiera opłatę, która stanowi jej przychód. Opłata za zmianę wpisu wynosi 50% opłaty za wpis.
+5. Za wpis do ewidencji oraz zmianę tego wpisu okręgowa rada lekarsko-weterynaryjna pobiera opłatę, która stanowi jej przychód. Opłata za zmianę wpisu wynosi 50 % opłaty za wpis.
 
 6. Minister właściwy do spraw rolnictwa, po zasięgnięciu opinii Krajowej Rady Lekarsko-Weterynaryjnej, określi, w drodze rozporządzenia:
 
@@ -264,7 +264,7 @@ source: pdf
 4. Wraz z wnioskiem, o którym mowa w ust. 2, podmiot prowadzący zakład leczniczy dla zwierząt składa oświadczenie następującej treści: „Oświadczam, że:
 
 - **1)** dane zawarte we wniosku o wpis do ewidencji zakładów leczniczych dla zwierząt są kompletne i zgodne z prawdą;
-- **2)** znane mi są i spełniam warunki wykonywania działalności gospodarczej w zakresie prowadzenia zakładu leczniczego dla zwierząt określone w ustawie z dnia 18 grudnia 2003 r. o zakładach leczniczych dla zwierząt (Dz. U. z 2019 r. poz. 24).”.
+- **2)** znane mi są i spełniam warunki wykonywania działalności gospodarczej w zakresie prowadzenia zakładu leczniczego dla zwierząt określone w ustawie z dnia 18 grudnia 2003 r. o zakładach leczniczych dla zwierząt (Dz. U. z 2026 r. poz. 000).”.
 
 5. Oświadczenie powinno również zawierać:
 
@@ -274,11 +274,11 @@ source: pdf
 
 6. Organ prowadzący ewidencję, w terminie 50 dni od dnia złożenia wniosku, o którym mowa w ust. 2, oraz oświadczenia, o którym mowa w ust. 4, po sprawdzeniu tych dokumentów dokonuje wpisu do ewidencji oraz z urzędu wydaje wnioskodawcy zaświadczenie o wpisie.
 
-7. Jeżeli organ prowadzący ewidencję nie dokona wpisu w terminie, o którym mowa w ust. 6, a od dnia wpływu wniosku o wpis do tego organu upłynęło 60 dni, wnioskodawca może rozpocząć działalność po uprzednim zawiadomieniu o tym na piśmie organu, który nie dokonał wpisu. Nie dotyczy to przypadku, w którym organ wezwał wnioskodawcę do uzupełnienia wniosku o wpis nie później niż przed upływem 7 dni od dnia jego otrzymania. W takim przypadku termin, o którym mowa w zdaniu pierwszym, biegnie odpowiednio od dnia wpływu uzupełnienia wniosku o wpis.
+7. Jeżeli organ prowadzący ewidencję nie dokona wpisu w terminie, o którym mowa w ust. 6, a od dnia wpływu wniosku o wpis do tego organu upłynęło 60 dni, wnioskodawca może rozpocząć działalność po uprzednim zawiadomieniu o tym na piśmie organu, który nie dokonał wpisu. Nie dotyczy to przypadku, w którym organ wezwał wnioskodawcę do uzupełnienia wniosku o wpis niepóźniej niż przed upływem 7 dni od dnia jego otrzymania. W takim przypadku termin, o którym mowa w zdaniu pierwszym, biegnie odpowiednio od dnia wpływu uzupełnienia wniosku o wpis.
 
 8. Do zmiany wpisu do ewidencji stosuje się odpowiednio przepisy dotyczące wpisu do ewidencji.
 
-9. Minister właściwy do spraw rolnictwa określi wzór wniosku, o którym mowa w ust. 2, zawierającego oświadczenie, o którym mowa w ust. 4, wzór wniosku o zmianę wpisu do ewidencji oraz wzór wniosku o wykreślenie z ewidencji, w formie dokumentów elektronicznych w rozumieniu ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2017 r. poz. 570 oraz z 2018 r. poz. 1000, 1544 i 1669).
+9. Minister właściwy do spraw rolnictwa określi wzór wniosku, o którym mowa w ust. 2, zawierającego oświadczenie, o którym mowa w ust. 4, wzór wniosku o zmianę wpisu do ewidencji oraz wzór wniosku o wykreślenie z ewidencji, w formie dokumentów elektronicznych w rozumieniu ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2026 r. poz. 1241).
 
 **Art. 18.**
 
@@ -288,7 +288,7 @@ source: pdf
 
 **Art. 19.**
 
-1. W przypadku stwierdzenia, że zakład leczniczy dla zwierząt przestał spełniać wymogi określone odpowiednio w art. 5–11 lub narusza inne przepisy ustawy albo zostało stwierdzone naruszenie przepisów ustawy z dnia 21 grudnia 1990 r. o zawodzie lekarza weterynarii i izbach lekarsko-weterynaryjnych (Dz. U. z 2016 r. poz. 1479 oraz z 2018 r. poz. 1669), okręgowa izba lekarsko-weterynaryjna wyznacza termin do usunięcia uchybień, a po jego bezskutecznym upływie może podjąć uchwałę o skreśleniu zakładu z ewidencji.
+1. W przypadku stwierdzenia, że zakład leczniczy dla zwierząt przestał spełniać wymogi określone odpowiednio w art. 5–11 lub narusza inne przepisy ustawy albo zostało stwierdzone naruszenie przepisów ustawy z dnia 21 grudnia 1990 r. o zawodzie lekarza weterynarii i izbach lekarsko-weterynaryjnych (Dz. U. z 2026 r. poz. 125), okręgowa izba lekarsko-weterynaryjna wyznacza termin do usunięcia uchybień, a po jego bezskutecznym upływie może podjąć uchwałę o skreśleniu zakładu z ewidencji.
 
 1a. W przypadku stwierdzenia uchybień w prowadzeniu działalności polegającej na świadczeniu usług weterynaryjnych w ramach zakładu leczniczego dla zwierząt, które stwarzają zagrożenie epidemiologiczne, powiatowy lekarz weterynarii, w drodze decyzji, wstrzymuje prowadzenie tej działalności i nakazuje usunięcie tych uchybień w terminie wskazanym w tej decyzji, zawiadamiając o tym właściwą okręgową izbę lekarsko-weterynaryjną.
 

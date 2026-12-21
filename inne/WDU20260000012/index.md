@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-11-20 |
 | Data wydania | 2026-01-07 |
-| Ostatnia zmiana | 2026-06-03 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000012) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/12/text.pdf) |
 
 1) umowy ubezpieczenia lub umowy gwarancji ubezpieczeniowej, w tym znajomość warunków, świadczeń gwarantowanych i ryzyk dodatkowych;

@@ -27,16 +27,12 @@ source: pdf
 
 w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Rolnictwa i Rozwoju Wsi w sprawie nadania statutu Centralnemu Ośrodkowi Badania Odmian Roślin Uprawnych
 1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Ministra Rolnictwa i Rozwoju Wsi z dnia 21 grudnia 2010 r. w sprawie nadania statutu Centralnemu Ośrodkowi Badania Odmian Roślin Uprawnych (Dz. U. z 2021 r. poz. 1024), z uwzględnieniem zmian wprowadzonych rozporządzeniem Ministra Rolnictwa i Rozwoju Wsi z dnia 29 marca 2024 r. zmieniającym rozporządzenie w sprawie nadania statutu Centralnemu Ośrodkowi Badania Odmian Roślin Uprawnych (Dz. U. poz. 490).
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 rozporządzenia Ministra Rolnictwa i Rozwoju Wsi z dnia 29 marca 2024 r. zmieniającego rozporządzenie w sprawie nadania statutu Centralnemu Ośrodkowi Badania Odmian Roślin Uprawnych (Dz. U. poz. 490), który stanowi: „ § 2. Rozporządzenie wchodzi w życie z dniem 1 lipca 2024 r.”. Minister Rolnictwa i Rozwoju Wsi: C. Siekierski
-ROZPORZĄDZENIE MINISTRA ROLNICTWA I ROZWOJU WSI z dnia 21 grudnia 2010 r.
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 rozporządzenia Ministra Rolnictwa i Rozwoju Wsi z dnia 29 marca 2024 r. zmieniającego rozporządzenie w sprawie nadania statutu Centralnemu Ośrodkowi Badania Odmian Roślin Uprawnych (Dz. U. poz. 490), który stanowi: „§ 2. Rozporządzenie wchodzi w życie z dniem 1 lipca 2024 r.”.
+Minister Rolnictwa i Rozwoju Wsi: C. Siekierski ROZPORZĄDZENIE MINISTRA ROLNICTWA I ROZWOJU WSI z dnia 21 grudnia 2010 r.
 w sprawie nadania statutu Centralnemu Ośrodkowi Badania Odmian Roślin Uprawnych Na podstawie art. 12 ustawy z dnia 25 listopada 2010 r. o Centralnym Ośrodku Badania Odmian Roślin Uprawnych (Dz. U. z 2017 r. poz. 2109) zarządza się, co następuje:
-
-**§ 1.** Centralnemu Ośrodkowi Badania Odmian Roślin Uprawnych nadaje się statut stanowiący załącznik do rozporządzenia.
-
-**§ 2.** Rozporządzenie wchodzi w życie z dniem 1 stycznia 2011 r. STATUT CENTRALNEGO OŚRODKA BADANIA ODMIAN ROŚLIN UPRAWNYCH
-
-## Załącznik
-
+§ 1. Centralnemu Ośrodkowi Badania Odmian Roślin Uprawnych nadaje się statut stanowiący załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2011 r.
+STATUT CENTRALNEGO OŚRODKA BADANIA ODMIAN ROŚLIN UPRAWNYCH
 § 1. W skład Centralnego Ośrodka Badania Odmian Roślin Uprawnych, zwanego dalej „Centralnym Ośrodkiem”, wchodzą centrala oraz stacje doświadczalne oceny odmian w:
 1) Chrząstowie, województwo kujawsko-pomorskie,
 2) Ciciborze Dużym, województwo lubelskie,

@@ -2,8 +2,11 @@ saos_id|date|court|case_number|type|score|saos_url
 110362|2011-04-13|TK|SK 33/09|Wyrok|98|https://www.saos.org.pl/judgments/110362
 92009|2010-03-09|SN|I UK 326/09|Wyrok|78|https://www.saos.org.pl/judgments/92009
 84464|2006-07-18|SN|I UK 370/05|Wyrok|78|https://www.saos.org.pl/judgments/84464
+551478|2025-11-27|SO|III AUa 160/25|Wyrok|56|https://www.saos.org.pl/judgments/551478
+551482|2025-09-24|SO|III AUa 219/24|Wyrok|56|https://www.saos.org.pl/judgments/551482
 531443|2025-06-18|SO|III AUa 3038/20|Wyrok|56|https://www.saos.org.pl/judgments/531443
 537937|2025-05-27|SO|III AUa 713/24|Wyrok|56|https://www.saos.org.pl/judgments/537937
+551499|2025-05-07|SO|III AUa 460/23|Wyrok|56|https://www.saos.org.pl/judgments/551499
 532660|2025-03-19|SO|III AUa 849/24|Wyrok|56|https://www.saos.org.pl/judgments/532660
 532659|2025-03-19|SO|III AUa 733/24|Wyrok|56|https://www.saos.org.pl/judgments/532659
 532655|2025-03-18|SO|III AUa 330/24|Wyrok|56|https://www.saos.org.pl/judgments/532655
@@ -716,6 +719,9 @@ saos_id|date|court|case_number|type|score|saos_url
 125947|2013-10-14|SO|VII U 697/13|Wyrok|40|https://www.saos.org.pl/judgments/125947
 19175|2013-07-17|SO|III U 342/13|Wyrok|40|https://www.saos.org.pl/judgments/19175
 228470|2013-03-26|SO|VII U 1090/12|Wyrok|40|https://www.saos.org.pl/judgments/228470
+550445|2026-07-15|SO|VIII U 2297/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/550445
+551309|2026-02-16|SO|VIII U 911/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/551309
+548562|2026-02-11|SO|VIII U 1215/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/548562
 530428|2025-03-04|SO|VIII U 1176/24|Uzasadnienie|27|https://www.saos.org.pl/judgments/530428
 527080|2024-12-13|SO|VIII U 287/24|Uzasadnienie|27|https://www.saos.org.pl/judgments/527080
 524760|2024-10-01|SO|VIII U 2269/23|Uzasadnienie|27|https://www.saos.org.pl/judgments/524760

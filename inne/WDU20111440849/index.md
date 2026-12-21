@@ -22,9 +22,9 @@ source: pdf
 | Typ aktu | Ustawa |
 | Status | obowiązujący |
 | W mocy | tak |
-| Data ogłoszenia | 2011-03-13 |
+| Data ogłoszenia | 2011-05-13 |
 | Data wydania | 2011-07-13 |
-| Ostatnia zmiana | 2024-03-14 |
+| Ostatnia zmiana | 2026-10-09 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20111440849) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2011/849/text.pdf) |
 
 **Art. 1.** Prawosławne Seminarium Duchowne w Warszawie otrzymuje dotacje i inne środki z budżetu państwa na zasadach określonych dla uczelni publicznych, z wyjątkiem finansowania kosztów realizacji inwestycji budowlanych.

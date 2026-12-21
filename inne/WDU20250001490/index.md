@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-10-20 |
 | Data wydania | 2025-10-29 |
-| Ostatnia zmiana | 2026-03-30 |
+| Ostatnia zmiana | 2026-08-19 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001490) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/1490/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -807,7 +807,7 @@ source: pdf
 
 1a. Nie wymaga uzyskania zezwolenia tymczasowe wykonywanie przewozów osób w przypadku klęsk żywiołowych lub wystąpienia zakłóceń w przewozach wykonywanych przez podmioty innych gałęzi niż transport drogowy.
 
-1b. W przypadku zakłóceń, o których mowa w ust. 1a, przewoźnik drogowy i podmiot, w zastępstwie którego przewozy są wykonywane, obowiązani są zawrzeć pisemne porozumienie określające warunki i termin wykonywania tych przewozów oraz zgłosić ten fakt właściwemu organowi, o którym mowa w ust. 1 pkt 1.
+1b. W przypadku zakłóceń, o których mowa w ust. 1a, przewoźnik drogowy i podmiot, w zastępstwie którego przewozy są wykonywane, obowiązani są zawrzeć pisemne porozumienie określające warunki i termin wykonywania tych przewozów oraz zgłosić ten fakt właściwemu organowi, o którym mowa w ust. 1 pkt 1. <1c. Organy, o których mowa w ust. 1 pkt 1 lit. d –g, dokonują uzgodnienia w formie postanowienia. Uzgodnienie uznaje się za dokonane milcząco w przypadku niezajęcia stanowiska przez organ uzgadniający w terminie 30 dni od dnia doręczenia wystąpienia o uzgodnienie.>
 
 2. Wykonywanie przewozów wahadłowych i okazjonalnych w międzynarodowym transporcie drogowym wykraczających poza obszar państw członkowskich Unii Europejskiej, Konfederacji Szwajcarskiej lub państw członkowskich Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stron umowy o Europejskim Obszarze Gospodarczym wymaga zezwolenia wydanego przez Głównego Inspektora Transportu Drogowego, z zastrzeżeniem ust. 3.
 
@@ -1649,11 +1649,16 @@ source: pdf
 1. Szkolenie osób zamierzających wykonywać przewóz drogowy lub wykonujących przewóz drogowy na stanowisku kierowcy jest prowadzone przez:
 
 - **1)** ośrodek szkolenia – w ramach kwalifikacji wstępnej, kwalifikacji wstępnej przyśpieszonej, kwalifikacji wstępnej uzupełniającej, kwalifikacji wstępnej uzupełniającej przyśpieszonej oraz szkolenia okresowego, w zakresie bloku programowego określonego odpowiednio do kategorii prawa jazdy C1, C1+E, C i C+E lub D1, D1+E, D i D+E;
-- **2)** szkołę ponadpodstawową, prowadzącą kształcenie w zawodzie, dla którego podstawa programowa kształcenia w zawodzie szkolnictwa branżowego, o której mowa w przepisach wydanych na podstawie art. 46 ust. 1 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2025 r. poz. 1043 i 1160), przewiduje przygotowanie do uzyskania kwalifikacji do wykonywania pracy na stanowisku kierowcy – w ramach kwalifikacji wstępnej w zakresie bloku programowego określonego do kategorii prawa jazdy C1, C1+E, C i C+E;
-- **3)** szkołę, o której mowa w pkt 2, albo placówkę lub centrum, o których mowa w art. 2 pkt 4 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe, prowadzące kwalifikacyjny kurs zawodowy w zakresie kwalifikacji wyodrębnionej w zawodzie, dla której podstawa programowa kształcenia w zawodzie szkolnictwa branżowego, o której mowa w przepisach wydanych na podstawie art. 46 ust. 1 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe, przewiduje przygotowanie do uzyskania kwalifikacji do wykonywania pracy na stanowisku kierowcy – w ramach kwalifikacji wstępnej w zakresie bloku programowego określonego do kategorii prawa jazdy C1, C1+E, C i C+E;
-- **4)** szkołę, o której mowa w pkt 2, albo placówkę lub centrum, o których mowa w art. 2 pkt 4 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe, prowadzące kurs umiejętności zawodowych w zakresie tej części efektów kształcenia wyodrębnionej w ramach kwalifikacji, dla której podstawa programowa kształcenia w zawodzie szkolnictwa branżowego, o której mowa w przepisach wydanych na podstawie art. 46 ust. 1 tej ustawy, przewiduje przygotowanie do uzyskania kwalifikacji do wykonywania pracy na stanowisku kierowcy – w ramach kwalifikacji wstępnej w zakresie bloku programowego określonego do kategorii prawa jazdy C1, C1+E, C i C+E.
+- **2)** szkołę ponadpodstawową, prowadzącą kształcenie w zawodzie, dla którego podstawa programowa kształcenia w zawodzie szkolnictwa branżowego, o której mowa w przepisach wydanych na podstawie art. 46 ust. 1 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2025 r. poz. 1043 i 1160), przewiduje przygotowanie do uzyskania kwalifikacji do wykonywania pracy na stanowisku kierowcy – w ramach kwalifikacji wstępnej w zakresie bloku programowego określonego do kategorii prawa jazdy C1, C1+E, C i C+E lub D1, D1+E, D i D+E;
+- **3)** szkołę, o której mowa w pkt 2, albo placówkę lub centrum, o których mowa w art. 2 pkt 4 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe, prowadzące kwalifikacyjny kurs zawodowy w zakresie kwalifikacji wyodrębnionej w zawodzie, dla której podstawa programowa kształcenia w zawodzie szkolnictwa branżowego, o której mowa w przepisach wydanych na podstawie art. 46 ust. 1 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe, przewiduje przygotowanie do uzyskania kwalifikacji do wykonywania pracy na stanowisku kierowcy – w ramach kwalifikacji wstępnej w zakresie bloku programowego określonego do kategorii prawa jazdy C1, C1+E, C i C+E lub D1, D1+E, D i D+E;
+- **4)** szkołę, o której mowa w pkt 2, albo placówkę lub centrum, o których mowa w art. 2 pkt 4 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe, prowadzące kurs umiejętności zawodowych w zakresie tej części efektów kształcenia wyodrębnionej w ramach kwalifikacji, dla której podstawa programowa kształcenia w zawodzie szkolnictwa branżowego, o której mowa w przepisach wydanych na podstawie art. 46 ust. 1 tej ustawy, przewiduje przygotowanie do uzyskania kwalifikacji do wykonywania pracy na stanowisku kierowcy – w ramach kwalifikacji wstępnej w zakresie bloku programowego określonego do kategorii prawa jazdy C1, C1+E, C i C+E lub D1, D1+E, D i D+E.
 
 1a. Szkolenie osób zamierzających wykonywać przewóz drogowy lub wykonujących przewóz drogowy na stanowisku kierowcy może być prowadzone przez branżowe centrum umiejętności, o którym mowa w art. 2 pkt 4 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe, prowadzące działalność w dziedzinie zawodowej transport drogowy, spedycja, logistyka, diagnostyka i naprawa pojazdów, elektromobilność lub przemysł motoryzacyjny, o których mowa w przepisach wydanych na podstawie art. 46c ust. 1 tej ustawy – w ramach kwalifikacji wstępnej, kwalifikacji wstępnej przyspieszonej, kwalifikacji wstępnej uzupełniającej, kwalifikacji wstępnej uzupełniającej przyspieszonej oraz szkolenia okresowego, w zakresie bloku programowego określonego do kategorii prawa jazdy C1, C1+E, C i C+E lub D1, D1+E, D i D+E, jeżeli branżowe centrum umiejętności spełnia wymagania, o których mowa w art. 39g ust. 2 pkt 2 i 3 oraz w przepisach wydanych na podstawie art. 39i ust. 1. Szkolenie to jest prowadzone w formie pozaszkolnej, o której mowa w art. 117 ust. 1a pkt 5 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe.
+
+1b. Podmiot, o którym mowa w ust. 1a, może nie spełniać wymagań, o których mowa w art. 39g ust. 2 pkt 3 lit. d, jeżeli:
+
+- **1)** zawarł umowę na przeprowadzanie zajęć z ośrodkiem doskonalenia techniki jazdy, o którym mowa w przepisach ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami, lub
+- **2)** posiada urządzenie techniczne do symulowania jazdy w warunkach specjalnych, spełniające wymagania określone w przepisach wydanych na podstawie ust. 12, posiadające ważny certyfikat wydany przez jednostkę akredytowaną w polskim systemie akredytacji, który potwierdza spełnienie tych wymagań przez to urządzenie.
 
 2. Szkolenie osób wykonujących przewóz drogowy na stanowisku kierowcy może być prowadzone przez wojewódzkie ośrodki ruchu drogowego w ramach szkolenia okresowego w zakresie bloku programowego określonego odpowiednio do kategorii prawa jazdy C1, C1+E, C i C+E lub D1, D1+E, D i D+E.
 
@@ -1758,12 +1763,13 @@ source: pdf
 4. Wojewoda niezwłocznie po stwierdzeniu wydania świadectwa kwalifikacji zawodowej na podstawie szkolenia w ramach kwalifikacji wstępnej, kwalifikacji wstępnej przyśpieszonej, kwalifikacji wstępnej uzupełniającej, kwalifikacji wstępnej uzupełniającej przyśpieszonej oraz szkolenia okresowego przeprowadzonego:
 
 - **1)** w mniejszym wymiarze godzin niż wynika to z przepisów wydanych na podstawie art. 39i ust. 1 pkt 2 lub
-- **2)** przez przedsiębiorcę nieposiadającego wpisu w rejestrze przedsiębiorców prowadzących ośrodek szkolenia lub skreślonego z tego rejestru – cofa świadectwo kwalifikacji zawodowej i przekazuje do centralnej ewidencji kierowców informację o cofnięciu oraz dacie cofnięcia.
+- **2)** przez przedsiębiorcę nieposiadającego wpisu w rejestrze przedsiębiorców prowadzących ośrodek szkolenia lub skreślonego z tego rejestru, lub
+- **3)** przez branżowe centrum umiejętności, dla którego wojewoda wydał decyzję o zakazie prowadzenia szkolenia – cofa świadectwo kwalifikacji zawodowej i przekazuje do centralnej ewidencji kierowców informację o cofnięciu oraz dacie cofnięcia.
 
 5. Dyrektor okręgowej komisji egzaminacyjnej niezwłocznie po otrzymaniu zawiadomienia o stwierdzeniu przez organ sprawujący nadzór pedagogiczny, o którym mowa w ustawie z dnia 14 grudnia 2016 r. – Prawo oświatowe, że:
 
-- **1)** kształcenie w ramach kwalifikacji wstępnej w zakresie bloku programowego określonego do kategorii prawa jazdy C1, C1+E, C i C+E było prowadzone przez szkołę, placówkę lub centrum, o których mowa w art. 39aa ust. 1 pkt 2–4, w mniejszym wymiarze godzin, niż wynika to z przepisów wydanych na podstawie art. 39i ust. 1 pkt 2, lub
-- **2)** kształcenie w ramach kwalifikacji wstępnej w zakresie bloku programowego określonego do kategorii prawa jazdy C1, C1+E, C i C+E było prowadzone przez szkołę prowadzącą kształcenie zawodowe, o której mowa w art. 4 pkt 28a lit. a ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe, albo placówkę lub centrum, o których mowa w art. 2 pkt 4 tej ustawy, nieuprawnione do prowadzenia tego kształcenia – cofa świadectwo kwalifikacji zawodowej i przekazuje do centralnej ewidencji kierowców informację o cofnięciu oraz dacie cofnięcia
+- **1)** kształcenie w ramach kwalifikacji wstępnej w zakresie bloku programowego określonego do kategorii prawa jazdy C1, C1+E, C i C+E lub D1, D1+E, D i D+E było prowadzone przez szkołę, placówkę lub centrum, o których mowa w art. 39aa ust. 1 pkt 2–4, w mniejszym wymiarze godzin, niż wynika to z przepisów wydanych na podstawie art. 39i ust. 1 pkt 2, lub
+- **2)** kształcenie w ramach kwalifikacji wstępnej w zakresie bloku programowego określonego do kategorii prawa jazdy C1, C1+E, C i C+E lub D1, D1+E, D i D+E było prowadzone przez szkołę prowadzącą kształcenie zawodowe, o której mowa w art. 4 pkt 28a lit. a ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe, albo placówkę lub centrum, o których mowa w art. 2 pkt 4 tej ustawy, nieuprawnione do prowadzenia tego kształcenia – cofa świadectwo kwalifikacji zawodowej i przekazuje do centralnej ewidencji kierowców informację o cofnięciu oraz dacie cofnięcia
 
 **Art. 39c¹.**
 
@@ -2324,7 +2330,7 @@ source: pdf
     - **j)** prawidłowości uiszczenia opłaty elektronicznej, o której mowa w art. 13 ust. 1 pkt 3 ustawy z dnia 21 marca 1985 r. o drogach publicznych, w tym w ramach kontroli związanej z transgraniczną wymianą informacji, o której mowa w art. 13mg tej ustawy,
     - **k)** przestrzegania czasu pracy: – przedsiębiorców osobiście wykonujących: – – przewozy drogowe, do których ma zastosowanie rozporządzenie (WE) nr 561/2006 albo Umowa europejska dotycząca pracy załóg pojazdów wykonujących międzynarodowe przewozy drogowe (AETR), sporządzona w Genewie dnia 1 lipca 1970 r. (Dz. U.
     - **l)** przestrzegania ustalonych przez radę gminy, a w przypadku miasta stołecznego Warszawy – Radę Warszawy, cen za przewozy taksówkami i stawek taryfowych obowiązujących przy przewozie osób i ładunków taksówkami, o których mowa w art. 11b,
-    - **m)** dokumentów potwierdzających uzyskanie kwalifikacji, o których mowa w art. 39a ust. 1 pkt 5 i art. 39b 2 , oraz ukończenie szkolenia, o którym mowa w art. 39a ust. 1 pkt 6;
+    - **m)** dokumentów potwierdzających uzyskanie kwalifikacji, o których mowa w art. 39a ust. 1 pkt 5 i art. 39b , oraz ukończenie szkolenia, o którym mowa w art. 39a ust. 1 pkt 6;
 
 - **2)** prowadzenie postępowania administracyjnego, w tym wydawanie decyzji administracyjnych na zasadach określonych w ustawie, a także podejmowanie innych czynności w niej przewidzianych, w sprawach:
     - **a)** licencji wspólnotowej,

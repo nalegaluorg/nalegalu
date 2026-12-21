@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2018-03-06 |
 | Data wydania | 2018-03-30 |
-| Ostatnia zmiana | 2026-06-17 |
+| Ostatnia zmiana | 2026-10-16 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000647) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2018/647/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne
@@ -57,7 +57,9 @@ source: pdf
 
 1a. W przypadku przedsiębiorcy będącego użytkownikiem aplikacji mObywatel w rozumieniu art. 2 pkt 16 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2024 r. poz. 1275 i 1717 oraz z 2025 r. poz. 1019) przekazywanie danych i informacji do CEIDG oraz pobieranie danych i informacji z CEIDG przez tego przedsiębiorcę może odbywać się również za pośrednictwem tej aplikacji, o ile została w niej udostępniona odpowiednia usługa.
 
-2. Wniosek o wpis do CEIDG przekazywany jest do CEIDG z wykorzystaniem formularza elektronicznego zamieszczonego na stronie internetowej CEIDG. <2a. Przez wniosek o wpis do CEIDG rozumie się wniosek o:
+2. Wniosek o wpis do CEIDG przekazywany jest do CEIDG z wykorzystaniem formularza elektronicznego zamieszczonego na stronie internetowej CEIDG.
+
+2a. Przez wniosek o wpis do CEIDG rozumie się wniosek o:
 
 - **1)** wpis do CEIDG z informacją o podjęciu działalności gospodarczej;
 - **2)** zmianę wpisu w CEIDG;
@@ -91,13 +93,14 @@ source: pdf
 - **4)** numer identyfikacji podatkowej (NIP) przedsiębiorcy, o ile taki posiada, oraz informacje o jego unieważnieniu lub uchyleniu;
 - **5)** informacja o obywatelstwie przedsiębiorcy;
 - **6)** adres do doręczeń oraz – jeżeli przedsiębiorca takie miejsce posiada – adres stałego miejsca wykonywania działalności gospodarczej, a w przypadku kilku miejsc wykonywania działalności gospodarczej, stałe miejsce wykonywania działalności gospodarczej i dodatkowe miejsca wykonywania działalności gospodarczej oraz adresy tych miejsc; dane dotyczące adresu są zgodne z oznaczeniami kodowymi przyjętymi w rejestrze TERYT w rozumieniu art. 2 pkt 12b ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2024 r. poz. 1799, z 2025 r. poz. 1792 oraz z 2026 r. poz. 507), zwanym dalej „rejestrem TERYT”, o ile w danym przypadku jest to możliwe;
-- **6a)** adres do doręczeń elektronicznych, o którym mowa w art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2024 r. poz. 1045 i 1841), zwany dalej „adresem do doręczeń elektronicznych”, wpisany do bazy adresów elektronicznych, o której mowa w art. 25 tej ustawy, zwanej dalej „bazą adresów elektronicznych”, o ile taki posiada; <6b) adres poczty elektronicznej, o ile taki posiada;> [7) inne niż wymienione w pkt 6 i 6a dane kontaktowe przedsiębiorcy, w szczególności adres poczty elektronicznej, adres strony internetowej, numer telefonu, o ile dane te zostały zgłoszone przez przedsiębiorcę we wniosku o wpis do CEIDG;]
+- **6a)** adres do doręczeń elektronicznych, o którym mowa w art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2024 r. poz. 1045 i 1841), zwany dalej „adresem do doręczeń elektronicznych”, wpisany do bazy adresów elektronicznych, o której mowa w art. 25 tej ustawy, zwanej dalej „bazą adresów elektronicznych”, o ile taki posiada;
+- **6b)** adres poczty elektronicznej, o ile taki posiada;
 - **7)** inne niż wymienione w pkt 6–6b dane kontaktowe przedsiębiorcy, w szczególności adres strony internetowej oraz numer telefonu, o ile te dane zostały zgłoszone przez przedsiębiorcę we wniosku o wpis do CEIDG;
 - **8)** przedmiot wykonywanej działalności gospodarczej według Polskiej Klasyfikacji Działalności (PKD) na poziomie podklasy, w tym jeden przedmiot przeważającej działalności.
 
 2. Wpisowi do CEIDG podlegają następujące dane informacyjne:
 
-- **1)** data rozpoczęcia wykonywania działalności gospodarczej;
+- **1)** data rozpoczęcia wykonywania działalności gospodarczej; [2) numer identyfikacji podatkowej (NIP) oraz numer identyfikacyjny REGON spółki cywilnej, o ile przedsiębiorca zawarł umowę takiej spółki;]
 - **3)** dane przedstawiciela ustawowego wskazanego do reprezentowania małoletniego;
 - **4)** data zawieszenia i wznowienia wykonywania działalności gospodarczej;
 - **5)** data zaprzestania wykonywania działalności gospodarczej;
@@ -110,9 +113,13 @@ source: pdf
 - **12)** informacja o przekształceniu przedsiębiorcy będącego osobą fizyczną wykonującą we własnym imieniu działalność gospodarczą w jednoosobową spółkę kapitałową;
 - **13)** informacja o zakazie prowadzenia działalności gospodarczej;
 - **14)** informacja o zakazie wykonywania określonego zawodu, którego wykonywanie przez przedsiębiorcę podlega wpisowi do CEIDG;
-- **15)** informacja o zakazie prowadzenia działalności związanej z wychowaniem, leczeniem, edukacją małoletnich lub z opieką nad nimi; [16) informacja o istnieniu lub ustaniu małżeńskiej wspólności majątkowej, o ile została zgłoszona we wniosku o wpis do CEIDG;]
+- **15)** informacja o zakazie prowadzenia działalności związanej z wychowaniem, leczeniem, edukacją małoletnich lub z opieką nad nimi;
+- **16)** (uchylony)
 - **17)** data zgonu albo znalezienia zwłok przedsiębiorcy;
-- **17a)** data zgonu albo znalezienia zwłok przedstawiciela ustawowego, o którym mowa w pkt 3; 17b) informacja o pozbawieniu, zawieszeniu lub ograniczeniu, w zakresie spraw związanych z prowadzeniem działalności gospodarczej przez małoletniego, władzy rodzicielskiej przedstawiciela ustawowego, o którym mowa w pkt 3; 17c) informacja o utracie lub ograniczeniu zdolności do czynności prawnych przedstawiciela ustawowego, o którym mowa w pkt 3; 17d) informacja o wyznaczeniu przez sąd przedstawiciela ustawowego, o którym mowa w pkt 3;
+- **17a)** data zgonu albo znalezienia zwłok przedstawiciela ustawowego, o którym mowa w pkt 3;
+- **17b)** informacja o pozbawieniu, zawieszeniu lub ograniczeniu, w zakresie spraw związanych z prowadzeniem działalności gospodarczej przez małoletniego, władzy rodzicielskiej przedstawiciela ustawowego, o którym mowa w pkt 3;
+- **17c)** informacja o utracie lub ograniczeniu zdolności do czynności prawnych przedstawiciela ustawowego, o którym mowa w pkt 3;
+- **17d)** informacja o wyznaczeniu przez sąd przedstawiciela ustawowego, o którym mowa w pkt 3;
 - **18)** dane zarządcy sukcesyjnego, o ile zarządca sukcesyjny został powołany;
 - **19)** dane zarządcy sukcesyjnego powołanego na wypadek, gdyby zarządca sukcesyjny powołany w pierwszej kolejności zrezygnował z pełnienia tej funkcji albo nie mógł jej pełnić z powodu śmierci, ograniczenia lub utraty zdolności do czynności prawnych, odwołania go przez przedsiębiorcę albo uprawomocnienia się orzeczenia o zakazie, o którym mowa w art. 8 ust. 2 ustawy z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw (Dz. U. z 2021 r. poz. 170);
 - **20)** informacja o ustanowieniu zarządu sukcesyjnego i dacie ustanowienia zarządu sukcesyjnego;
@@ -126,7 +133,12 @@ source: pdf
 
 - **22)** informacja o powołaniu kolejnego zarządcy sukcesyjnego, w przypadkach, o których mowa w pkt 21 oraz o dacie powołania kolejnego zarządcy sukcesyjnego;
 - **23)** informacja o okresie, na jaki zarząd sukcesyjny został przedłużony przez sąd;
-- **24)** informacja o wygaśnięciu zarządu sukcesyjnego i dacie wygaśnięcia zarządu sukcesyjnego. [3. Dane przedstawiciela ustawowego, o którym mowa w ust. 2 pkt 3, 7, 8 i 11, albo zarządcy sukcesyjnego, o którym mowa w ust. 2 pkt 18 i 19, obejmują jego imię i nazwisko oraz odpowiednio dane, o których mowa w ust. 1 pkt 1, 2 i 5–7, a także numer identyfikacji podatkowej (NIP), o ile taki posiada.] <3. Dane przedstawiciela ustawowego, o którym mowa w ust. 2 pkt 3, oraz zarządcy sukcesyjnego, o którym mowa w ust. 2 pkt 18 i 19, obejmują jego imię i nazwisko oraz odpowiednio dane, o których mowa w ust. 1 pkt 1, 5, 6b i 7, a także numer identyfikacji podatkowej (NIP), o ile taki posiada.> <4. Dane przedstawiciela ustawowego, o którym mowa w ust. 2 pkt 7, 8 i 11, obejmują:
+- **24)** informacja o wygaśnięciu zarządu sukcesyjnego i dacie wygaśnięcia zarządu sukcesyjnego.
+
+3. Dane przedstawiciela ustawowego, o którym mowa w ust. 2 pkt 3, oraz zarządcy sukcesyjnego, o którym mowa w ust. 2 pkt 18 i 19, obejmują jego imię i nazwisko oraz odpowiednio dane, o których mowa w ust. 1 pkt 1, 5, 6b i 7, a także numer identyfikacji podatkowej (NIP), o ile taki posiada.
+
+4. Dane przedstawiciela ustawowego, o którym mowa w ust. 2 pkt 7, 8 i 11, obejmują:
+
 - **1)** imię i nazwisko oraz odpowiednio dane, o których mowa w ust. 1 pkt 1, 2 i 5–7, a także numer identyfikacji podatkowej (NIP), o ile taki posiada – w przypadku gdy przedstawiciel jest osobą fizyczną;
 - **2)** firmę, numer w Krajowym Rejestrze Sądowym, adres siedziby oraz odpowiednio dane, o których mowa w ust. 1 pkt 6–7, a także numer identyfikacji podatkowej (NIP), o ile taki posiada – w przypadku gdy przedstawiciel jest osobą prawną lub jednostką organizacyjną niebędącą osobą prawną, której przepisy szczególne przyznają zdolność prawną.
 
@@ -175,14 +187,16 @@ source: pdf
 1. Wraz z wnioskiem o wpis do CEIDG, z wyjątkiem wniosku o wykreślenie przedsiębiorcy, składa się oświadczenia o:
 
 - **1)** podejmowaniu lub wykonywaniu określonej działalności gospodarczej nieobjętej żadnym z zakazów, o którym mowa w art. 5 ust. 2 pkt 13–15, wydanym wobec osoby, której wpis dotyczy;
-- **2)** posiadaniu tytułu prawnego do nieruchomości, których adresy są wpisywane do CEIDG. <1a. Wraz z wnioskiem o wpis do CEIDG małoletniego, osoba składająca ten wniosek składa oświadczenie, że jest przedstawicielem ustawowym małoletniego oraz że jest uprawniona do jego reprezentowania.
+- **2)** posiadaniu tytułu prawnego do nieruchomości, których adresy są wpisywane do CEIDG.
+
+1a. Wraz z wnioskiem o wpis do CEIDG małoletniego, osoba składająca ten wniosek składa oświadczenie, że jest przedstawicielem ustawowym małoletniego oraz że jest uprawniona do jego reprezentowania.
 
 1b. Wraz z wnioskiem o wpis do CEIDG małoletniego składa się oświadczenia, że:
 
 - **1)** przedstawiciele ustawowi małoletniego doszli do porozumienia i ustalili, który z nich będzie reprezentował małoletniego, albo że zostało wydane rozstrzygnięcie sądu opiekuńczego, o którym mowa w art. 97 § 2 ustawy z dnia 25 lutego 1964 r. – Kodeks rodzinny i opiekuńczy (Dz. U. z 2023 r. poz. 2809 oraz z 2025 r. poz. 897);
-- **2)** przedstawiciel ustawowy, który będzie reprezentował małoletniego, nie jest pozbawiony władzy rodzicielskiej albo jego władza rodzicielska nie uległa zawieszeniu, albo ograniczeniu na podstawie odpowiednio art. 107 i art. 110–112 ustawy z dnia 25 lutego 1964 r. – Kodeks rodzinny i opiekuńczy.
+- **2)** przedstawiciel ustawowy, który będzie reprezentował małoletniego, nie jest pozbawiony władzy rodzicielskiej albo jego władza rodzicielska nie uległa zawieszeniu, albo ograniczeniu na podstawie odpowiednio art. 107 i art. 110– 112 ustawy z dnia 25 lutego 1964 r. – Kodeks rodzinny i opiekuńczy.
 
-2. Oświadczenia, o których mowa [w ust. 1] <w ust. 1–1b>, składa się pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia. Składający oświadczenia zawiera w nich klauzulę o treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu uprawnionego do odebrania oświadczenia o odpowiedzialności karnej za złożenie fałszywego oświadczenia.
+2. Oświadczenia, o których mowa w ust. 1–1b, składa się pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia. Składający oświadczenia zawiera w nich klauzulę o treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu uprawnionego do odebrania oświadczenia o odpowiedzialności karnej za złożenie fałszywego oświadczenia.
 
 **Art. 8.** [1. Jeżeli wniosek o wpis do CEIDG został złożony z wykorzystaniem formularza elektronicznego, o którym mowa w art. 3 ust. 2, system teleinformatyczny CEIDG przesyła na wskazany w nim adres poczty elektronicznej urzędowe poświadczenie odbioru, o którym mowa w art. 3 pkt 20 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703).] <1a. Wniosek o wpis do CEIDG składa się z wykorzystaniem formularza elektronicznego, o którym mowa w art. 3 ust. 2. System teleinformatyczny CEIDG przesyła na wskazany w tym formularzu adres poczty elektronicznej urzędowe poświadczenie odbioru, o którym mowa w art. 3 pkt 20 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703 oraz z 2026 r. poz. 160).> [2. Wniosek o wpis do CEIDG może być sporządzony w postaci papierowej z zachowaniem zakresu i układu danych określonych w formularzu elektronicznym, o którym mowa w art. 3 ust. 2, a następnie:
 
@@ -199,9 +213,9 @@ source: pdf
 
 **Art. 10.**
 
-1. Wpis do CEIDG jest dokonywany, jeżeli wniosek <o wpis do CEIDG> jest poprawny.
+1. Wpis do CEIDG jest dokonywany, jeżeli wniosek o wpis do CEIDG jest poprawny.
 
-2. [Wnioskiem niepoprawnym jest wniosek:] <Wnioskiem niepoprawnym jest wniosek o wpis do CEIDG:>
+2. Wnioskiem niepoprawnym jest wniosek o wpis do CEIDG:
 
 - **1)** niezawierający danych podlegających wpisowi zgodnie z art. 5 lub
 - **2)** zawierający dane podlegające wpisowi zgodnie z art. 5, niezgodne z przepisami prawa, lub
@@ -212,7 +226,7 @@ source: pdf
 - **7)** niepodpisany, lub
 - **8)** złożony przez osobę nieuprawnioną, w tym osobę zagraniczną w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym na terytorium Rzeczypospolitej Polskiej, która nie posiada prawa wykonywania działalności gospodarczej na terytorium Rzeczypospolitej Polskiej na podstawie przepisów odrębnych.
 
-3. Dane zgłaszane we wniosku o zmianę wpisu <w CEIDG> obejmują dane, o których mowa w art. 5 ust. 1 pkt 1–4, oraz dane podlegające zmianie. [4. W zakresie danych niepodlegających wpisowi do CEIDG przepisy ust. 2 pkt 1, 2 i 7, ust. 3 i ust. 5–9 oraz art. 8 ust. 3 zdanie drugie stosuje się odpowiednio do żądań, zgłoszeń, wniosków i zmian, o których mowa w art. 6 ust. 3 i 4.] <4. W zakresie danych niepodlegających wpisowi do CEIDG przepisy ust. 2 pkt 1, 2 i 7, ust. 3, 5 i 7 stosuje się odpowiednio do żądań, zgłoszeń, wniosków i zmian, o których mowa w art. 6 ust. 3 i 4.> [5. Jeżeli wniosek złożony w sposób, o którym mowa w art. 8 ust. 1, jest niepoprawny, system teleinformatyczny CEIDG informuje niezwłocznie składającego o niepoprawności tego wniosku.] <5. Jeżeli wniosek o wpis do CEIDG jest niepoprawny, system teleinformatyczny CEIDG informuje niezwłocznie składającego o niepoprawności tego wniosku.> [6. Jeżeli wniosek złożony w sposób, o którym mowa w art. 8 ust. 2, jest niepoprawny, organ gminy niezwłocznie wskazuje wnioskodawcy uchybienia oraz wzywa do skorygowania lub uzupełnienia wniosku w terminie 7 dni roboczych, pod rygorem pozostawienia wniosku bez rozpoznania. Przepis art. 36 stosuje się odpowiednio.] [7. Wniosek o wpis do CEIDG składany w sposób, o którym mowa w art. 8 ust. 1, jest opatrzony kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym, albo jest podpisany w inny sposób akceptowany przez system CEIDG, umożliwiający jednoznaczną identyfikację osoby składającej wniosek i czasu jego złożenia.] <7. Wniosek o wpis do CEIDG opatruje się kwalifikowanym podpisem elektronicznym umożliwiającym jednoznaczną identyfikację osoby składającej wniosek, podpisem zaufanym albo podpisem osobistym, albo w inny sposób akceptowany przez system teleinformatyczny CEIDG, umożliwiający jednoznaczną identyfikację osoby składającej wniosek i czasu jego złożenia oraz zapewniający integralność danych w nim zawartych.> [8. Wniosek o wpis do CEIDG składany w sposób, o którym mowa w art. 8 ust. 2 pkt 1, jest opatrzony własnoręcznym podpisem wnioskodawcy.
+3. Dane zgłaszane we wniosku o zmianę wpisu w CEIDG obejmują dane, o których mowa w art. 5 ust. 1 pkt 1–4, oraz dane podlegające zmianie. [4. W zakresie danych niepodlegających wpisowi do CEIDG przepisy ust. 2 pkt 1, 2 i 7, ust. 3 i ust. 5–9 oraz art. 8 ust. 3 zdanie drugie stosuje się odpowiednio do żądań, zgłoszeń, wniosków i zmian, o których mowa w art. 6 ust. 3 i 4.] <4. W zakresie danych niepodlegających wpisowi do CEIDG przepisy ust. 2 pkt 1, 2 i 7, ust. 3, 5 i 7 stosuje się odpowiednio do żądań, zgłoszeń, wniosków i zmian, o których mowa w art. 6 ust. 3 i 4.> [5. Jeżeli wniosek złożony w sposób, o którym mowa w art. 8 ust. 1, jest niepoprawny, system teleinformatyczny CEIDG informuje niezwłocznie składającego o niepoprawności tego wniosku.] <5. Jeżeli wniosek o wpis do CEIDG jest niepoprawny, system teleinformatyczny CEIDG informuje niezwłocznie składającego o niepoprawności tego wniosku.> [6. Jeżeli wniosek złożony w sposób, o którym mowa w art. 8 ust. 2, jest niepoprawny, organ gminy niezwłocznie wskazuje wnioskodawcy uchybienia oraz wzywa do skorygowania lub uzupełnienia wniosku w terminie 7 dni roboczych, pod rygorem pozostawienia wniosku bez rozpoznania. Przepis art. 36 stosuje się odpowiednio.] [7. Wniosek o wpis do CEIDG składany w sposób, o którym mowa w art. 8 ust. 1, jest opatrzony kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym, albo jest podpisany w inny sposób akceptowany przez system CEIDG, umożliwiający jednoznaczną identyfikację osoby składającej wniosek i czasu jego złożenia.] <7. Wniosek o wpis do CEIDG opatruje się kwalifikowanym podpisem elektronicznym umożliwiającym jednoznaczną identyfikację osoby składającej wniosek, podpisem zaufanym albo podpisem osobistym, albo w inny sposób akceptowany przez system teleinformatyczny CEIDG, umożliwiający jednoznaczną identyfikację osoby składającej wniosek i czasu jego złożenia oraz zapewniający integralność danych w nim zawartych.> [8. Wniosek o wpis do CEIDG składany w sposób, o którym mowa w art. 8 ust. 2 pkt 1, jest opatrzony własnoręcznym podpisem wnioskodawcy.
 
 9. Wniosek o wpis do CEIDG składany w sposób, o którym mowa w art. 8 ust. 2 pkt 2, jest opatrzony własnoręcznym podpisem wnioskodawcy poświadczonym przez notariusza.]
 
@@ -225,7 +239,7 @@ source: pdf
 1. CEIDG przesyła odpowiednie dane zawarte we wniosku o wpis do CEIDG, za pośrednictwem systemu teleinformatycznego CEIDG lub innego zintegrowanego z nim systemu teleinformatycznego, niezwłocznie, niepóźniej niż w dniu roboczym następującym po dniu dokonania wpisu, do właściwego naczelnika urzędu skarbowego wskazanego przez przedsiębiorcę, a po uzyskaniu informacji o nadaniu numeru identyfikacji podatkowej (NIP) do:
 
 - **1)** Głównego Urzędu Statystycznego,
-- **2)** Zakładu Ubezpieczeń Społecznych albo Kasy Rolniczego Ubezpieczenia Społecznego [– wraz z informacją o dokonaniu wpisu do CEIDG i nadaniu numeru identyfikacji podatkowej (NIP).] <– wraz z informacją o nadanym numerze identyfikacji podatkowej (NIP).>
+- **2)** Zakładu Ubezpieczeń Społecznych albo Kasy Rolniczego Ubezpieczenia Społecznego – wraz z informacją o nadanym numerze identyfikacji podatkowej (NIP).
 
 2. CEIDG przekazuje odpowiednie dane, niepodlegające wpisowi do CEIDG, zawarte w żądaniach, zgłoszeniach, wnioskach i zmianach, o których mowa w art. 6 ust. 3 i 4, niezwłocznie po ich złożeniu, do właściwych organów wskazanych w ust. 1, za pośrednictwem systemu teleinformatycznego CEIDG lub innego zintegrowanego z nim systemu teleinformatycznego.
 
@@ -248,14 +262,17 @@ source: pdf
 1. Przedsiębiorca jest obowiązany złożyć wniosek o:
 
 - **1)** zmianę wpisu w CEIDG:
-    - **a)** w terminie 7 dni od dnia zmiany danych, o których mowa w art. 5 ust. 1 pkt 1, z wyjątkiem danych w zakresie numeru PESEL, pkt 2, 5–8, albo niezwłocznie, niepóźniej niż w dniu roboczym następującym po dniu zmiany danych, o których mowa w art. 5 ust. 2 pkt 18 i 19, lub [b) w przypadku zmiany danych, o których mowa w art. 5 ust. 2 pkt 1, 3–5 i 16] <b) w przypadku zmiany danych, o których mowa w art. 5 ust. 2 pkt 1 i 3– 5> – powstałą po dniu jego dokonania;
+    - **a)** w terminie 7 dni od dnia zmiany danych, o których mowa w art. 5 ust. 1 pkt 1, z wyjątkiem danych w zakresie numeru PESEL, pkt 2, 5–8, albo niezwłocznie, niepóźniej niż w dniu roboczym następującym po dniu zmiany danych, o których mowa w art. 5 ust. 2 pkt 18 i 19, lub
+    - **b)** w przypadku zmiany danych, o których mowa w art. 5 ust. 2 pkt 1 i 3–5 – powstałą po dniu jego dokonania;
 
-- **2)** [jego wykreślenie z CEIDG] <wykreślenie przedsiębiorcy z CEIDG> – w przypadku zaprzestania wykonywania działalności gospodarczej lub przekształcenia przedsiębiorcy, o którym mowa w art. 5 ust. 2 pkt 12;
+- **2)** wykreślenie przedsiębiorcy z CEIDG – w przypadku zaprzestania wykonywania działalności gospodarczej lub przekształcenia przedsiębiorcy, o którym mowa w art. 5 ust. 2 pkt 12;
 - **3)** zmianę danych zawartych w żądaniach, o których mowa w art. 6 ust. 3 pkt 1 i 2, niepodlegających wpisowi do CEIDG, w terminach określonych odrębnymi przepisami.
 
 1a. [Wraz z wnioskiem o zmianę wpisu w CEIDG obejmującą wpisanie danych, o których mowa w art. 5 ust. 2 pkt 18 i 19, przedsiębiorca składa oświadczenie, że zarządca sukcesyjny wyraził zgodę na pełnienie tej funkcji.] <Wraz z wnioskiem o zmianę wpisu w CEIDG obejmującą wpisanie danych, o których mowa w art. 5 ust. 2 pkt 18 i 19, przedsiębiorca składa oświadczenie, że zarządca sukcesyjny wyraził zgodę na pełnienie tej funkcji oraz że zarządca sukcesyjny złożył oświadczenie o braku prawomocnie orzeczonych wobec niego zakazów, o których mowa w art. 8 ust. 2 ustawy z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw (Dz. U. z 2021 r. poz. 170 oraz z 2026 r. poz. 507).> Oświadczenie to składa się pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia. Składający oświadczenie zawiera w nim klauzulę o treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu uprawnionego do odebrania oświadczenia o odpowiedzialności karnej za złożenie fałszywego oświadczenia. [2. Do wniosku o zmianę wpisu przedsiębiorcy stosuje się odpowiednio przepisy art. 7–10, art. 12 i art. 13, z wyłączeniem przepisów art. 8 ust. 8 oraz art. 10 ust. 2 pkt 5.] <2. Do wniosku o zmianę wpisu przedsiębiorcy stosuje się odpowiednio przepisy art. 7, art. 8 ust. 1a i 6, art. 10 ust. 1, ust. 2 pkt 1–4, 7 i 8 ust. 3–5 i 7, art. 12 i art. 13.> [3. Do wniosku o wykreślenie przedsiębiorcy stosuje się odpowiednio przepisy art. 8–10 oraz art. 13, z wyłączeniem przepisów art. 8 ust. 8 oraz art. 10 ust. 2 pkt 3, 4 i 6.] <3. Do wniosku o wykreślenie przedsiębiorcy z CEIDG stosuje się odpowiednio przepisy art. 8 ust. 1a i 6, art. 10 ust. 1, ust. 2 pkt 1, 2, 5, 7 i 8, ust. 3–5 i 7, art. 12 i art. 13.
 
-4. Przepis ust. 1 stosuje się odpowiednio do wspólników spółki cywilnej w przypadku wpisania do rejestru przedsiębiorców spółki handlowej powstałej z przekształcenia spółki cywilnej. <4a. W przypadku gdy przedsiębiorcą jest małoletni obowiązki dotyczące złożenia wniosku o wpis do CEIDG, o którym mowa w ust. 1, wykonuje przedstawiciel ustawowy, o którym mowa w art. 5 ust. 2 pkt 3.> [5. Do zarządcy sukcesyjnego stosuje się odpowiednio przepisy ust. 1 pkt 1 i 2.] <5. Zarządca sukcesyjny jest obowiązany złożyć wniosek o zmianę wpisu w CEIDG w terminie 7 dni od dnia zmiany danych, o których mowa w art. 5 ust. 1 pkt 6–8.
+4. Przepis ust. 1 stosuje się odpowiednio do wspólników spółki cywilnej w przypadku wpisania do rejestru przedsiębiorców spółki handlowej powstałej z przekształcenia spółki cywilnej.
+
+4a. W przypadku gdy przedsiębiorcą jest małoletni obowiązki dotyczące złożenia wniosku o wpis do CEIDG, o którym mowa w ust. 1, wykonuje przedstawiciel ustawowy, o którym mowa w art. 5 ust. 2 pkt 3. [5. Do zarządcy sukcesyjnego stosuje się odpowiednio przepisy ust. 1 pkt 1 i 2.] <5. Zarządca sukcesyjny jest obowiązany złożyć wniosek o zmianę wpisu w CEIDG w terminie 7 dni od dnia zmiany danych, o których mowa w art. 5 ust. 1 pkt 6–8.
 
 6. Osobie powołanej na zarządcę sukcesyjnego, która zrezygnowała z pełnienia tej funkcji, przysługuje uprawnienie do złożenia wniosku o zmianę wpisu w CEIDG obejmującą wykreślenie jej danych, o których mowa w art. 5 ust. 2 pkt 18 i 19. <7. Zarządca sukcesyjny ujawniony we wpisie, wobec którego uprawomocniło się orzeczenie o zakazach, o których mowa w art. 8 ust. 2 ustawy z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw, składa wniosek o zmianę wpisu w CEIDG obejmującą wykreślenie jego danych, o których mowa w art. 5 ust. 2 pkt 18 i 19, chyba że wykreślenie danych nastąpiło na podstawie art. 32a ust. 1 albo decyzji administracyjnej, o której mowa w art. 32a ust. 3.
 
@@ -265,21 +282,23 @@ source: pdf
 
 1. Domniemywa się, że dane wpisane do CEIDG są prawdziwe. Osoba fizyczna wpisana do CEIDG ponosi odpowiedzialność za szkodę wyrządzoną zgłoszeniem do CEIDG nieprawdziwych danych, jeżeli podlegały obowiązkowi wpisu na jej wniosek, a także niezgłoszeniem danych podlegających obowiązkowi wpisu do CEIDG w ustawowym terminie albo niezgłoszeniem zmian danych objętych wpisem, chyba że szkoda nastąpiła wskutek siły wyższej albo wyłącznie z winy poszkodowanego lub osoby trzeciej, za którą osoba wpisana do CEIDG nie ponosi odpowiedzialności.
 
-2. Domniemywa się, że działalność gospodarcza jest wykonywana przez przedsiębiorcę nieprzerwanie, jeżeli w jednym z wpisów przedsiębiorcy datą zaprzestania wykonywania działalności gospodarczej jest dzień poprzedzający datę rozpoczęcia wykonywania działalności gospodarczej wskazaną w kolejnym wpisie tego przedsiębiorcy do CEIDG. <3. Domniemywa się, że przedstawiciel ustawowy, o którym mowa w art. 5 ust. 2 pkt 3, jest osobą uprawnioną do złożenia wniosku o wpis do CEIDG, jeżeli złożył oświadczenia, o których mowa w art. 7 ust. 1a i 1b.>
+2. Domniemywa się, że działalność gospodarcza jest wykonywana przez przedsiębiorcę nieprzerwanie, jeżeli w jednym z wpisów przedsiębiorcy datą zaprzestania wykonywania działalności gospodarczej jest dzień poprzedzający datę rozpoczęcia wykonywania działalności gospodarczej wskazaną w kolejnym wpisie tego przedsiębiorcy do CEIDG.
+
+3. Domniemywa się, że przedstawiciel ustawowy, o którym mowa w art. 5 ust. 2 pkt 3, jest osobą uprawnioną do złożenia wniosku o wpis do CEIDG, jeżeli złożył oświadczenia, o których mowa w art. 7 ust. 1a i 1b.
 
 **Art. 17.** <1.> Przedsiębiorca wpisany do CEIDG jest obowiązany posiadać tytuł prawny do nieruchomości, których adresy, zgodnie z art. 5 ust. 1 pkt 6, podlegają wpisowi. <2. Zarządca sukcesyjny, o którym mowa w art. 5 ust. 2 pkt 18 i 19, jest obowiązany wykazać istnienie stosunku prawnego uprawniającego do dysponowania nieruchomością na rzecz przedsiębiorstwa w spadku, której adres, zgodnie z art. 5 ust. 1 pkt 6, podlega wpisowi do CEIDG.>
 
 #### Rozdział 3 Wpis do CEIDG informacji o zawieszeniu i wznowieniu wykonywania działalności gospodarczej
 
-**Art. 18.** Przedsiębiorca wpisany do CEIDG, który spełnia warunki, o których mowa w art. 22 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców, może złożyć [wniosek o zawieszenie wykonywania działalności gospodarczej] <wniosek o wpis informacji o zawieszeniu wykonywania działalności gospodarczej> na zasadach określonych w niniejszym rozdziale.
+**Art. 18.** Przedsiębiorca wpisany do CEIDG, który spełnia warunki, o których mowa w art. 22 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców, może złożyć wniosek o wpis informacji o zawieszeniu wykonywania działalności gospodarczej na zasadach określonych w niniejszym rozdziale.
 
 **Art. 19.**
 
-1. CEIDG dopisuje do wpisu przedsiębiorcy informację o wznowieniu wykonywania działalności gospodarczej przez przedsiębiorcę, począwszy od dnia następującego po upływie ostatniego dnia okresu zawieszenia wskazanego we [wniosku o zawieszenie działalności gospodarczej] <wniosku o wpis informacji o zawieszeniu wykonywania działalności gospodarczej>, o którym mowa w art. 24 ust. 1 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców, chyba że przedsiębiorca złoży wniosek o wpis informacji o wznowieniu wykonywania działalności gospodarczej wskazujący inny dzień.
+1. CEIDG dopisuje do wpisu przedsiębiorcy informację o wznowieniu wykonywania działalności gospodarczej przez przedsiębiorcę, począwszy od dnia następującego po upływie ostatniego dnia okresu zawieszenia wskazanego we wniosku o wpis informacji o zawieszeniu wykonywania działalności gospodarczej, o którym mowa w art. 24 ust. 1 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców, chyba że przedsiębiorca złoży wniosek o wpis informacji o wznowieniu wykonywania działalności gospodarczej wskazujący inny dzień.
 
 1a. W przypadku ustanowienia zarządu sukcesyjnego wpisowi z urzędu do CEIDG podlega informacja o wznowieniu wykonywania działalności gospodarczej przez przedsiębiorcę, począwszy od dnia następującego po dniu ustanowienia zarządu sukcesyjnego.
 
-2. Jeżeli [wniosek o zawieszenie działalności gospodarczej] <wniosek o wpis informacji o zawieszeniu wykonywania działalności gospodarczej>, o którym mowa w art. 24 ust. 1 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców, nie określa daty wznowienia wykonywania działalności gospodarczej, wpis w CEIDG informacji o tym wznowieniu następuje na wniosek przedsiębiorcy.
+2. Jeżeli wniosek o wpis informacji o zawieszeniu wykonywania działalności gospodarczej, o którym mowa w art. 24 ust. 1 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców, nie określa daty wznowienia wykonywania działalności gospodarczej, wpis w CEIDG informacji o tym wznowieniu następuje na wniosek przedsiębiorcy.
 
 3. Do czynności, o których mowa w ust. 1–2, nie stosuje się przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).
 
@@ -297,17 +316,25 @@ source: pdf
 
 **Art. 21.**
 
-1. Wpisowi z urzędu do CEIDG podlegają dane i informacje, o których mowa w art. 5 ust. 1 pkt 1 – w zakresie numeru PESEL i pkt 2a–4 oraz w ust. 2 pkt 2, 7–15, 17 i 20–24, oraz zmiany tych danych i informacji. <1a. Wpisowi z urzędu do CEIDG podlegają dane i informacje dotyczące przedstawiciela ustawowego, o którym mowa w art. 5 ust. 2 pkt 3, o ile zostały zgłoszone przez sąd, oraz zmiany tych danych i informacji.> [2. Zmianie z urzędu podlegają również dane, o których mowa w art. 5 ust. 1 pkt 1 – w zakresie imienia i nazwiska przedsiębiorcy, jeżeli dane te zostały zmienione w rejestrze PESEL, a także dane, o których mowa w art. 5 ust. 1 pkt 6, jeżeli dane te zostały zmienione w rejestrze TERYT, o ile to w danym przypadku jest możliwe.] <2. Zmianie z urzędu podlegają również dane, o których mowa w art. 5 ust. 1 pkt 1, ust. 2 pkt 3, 18 i 19 – w zakresie imienia i nazwiska odpowiednio przedsiębiorcy, przedstawiciela ustawowego oraz zarządcy sukcesyjnego, jeżeli dane te zostały zmienione w rejestrze PESEL, a także dane, o których mowa w art. 5 ust. 1 pkt 6, jeżeli dane te zostały zmienione w rejestrze TERYT, o ile w danym przypadku jest to możliwe.
+1. Wpisowi z urzędu do CEIDG podlegają dane i informacje, o których mowa w art. 5 ust. 1 pkt 1 – w zakresie numeru PESEL i pkt 2a–4 oraz w ust. 2 pkt 2, 7–15, 17 i 20–24, oraz zmiany tych danych i informacji.
+
+1a. Wpisowi z urzędu do CEIDG podlegają dane i informacje dotyczące przedstawiciela ustawowego, o którym mowa w art. 5 ust. 2 pkt 3, o ile zostały zgłoszone przez sąd, oraz zmiany tych danych i informacji.
+
+2. Zmianie z urzędu podlegają również dane, o których mowa w art. 5 ust. 1 pkt 1, ust. 2 pkt 3, 18 i 19 – w zakresie imienia i nazwiska odpowiednio przedsiębiorcy, przedstawiciela ustawowego oraz zarządcy sukcesyjnego, jeżeli dane te zostały zmienione w rejestrze PESEL, a także dane, o których mowa w art. 5 ust. 1 pkt 6, jeżeli dane te zostały zmienione w rejestrze TERYT, o ile w danym przypadku jest to możliwe.
 
 **Art. 21a.** Zmianie z urzędu podlegają dane, o których mowa w art. 5 ust. 1 pkt 8, jeżeli konieczność dokonania zmiany tych danych wynika z przepisów wydanych na podstawie art. 40 ust. 7 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej.
 
-**Art. 22.** [1. CEIDG przekazuje do Centralnego Rejestru Podmiotów – Krajowej Ewidencji Podatników, Głównego Urzędu Statystycznego, Zakładu Ubezpieczeń Społecznych, Kasy Rolniczego Ubezpieczenia Społecznego oraz organów, o których mowa w art. 44 ust. 3, drogą elektroniczną, dane i informacje, o których mowa w art. 5 ust. 1 pkt 1, 2a–4, 6, 6a i 8, ust. 2 pkt 2, 7–15 i 17–24 oraz art. 37 ust. 1 pkt 1, oraz zmiany tych danych i informacji niepóźniej niż w dniu roboczym następującym po dniu uzyskania tych danych i informacji lub ich zmiany.] <1. CEIDG przekazuje do Centralnego Rejestru Podmiotów – Krajowej Ewidencji Podatników, Głównego Urzędu Statystycznego, Zakładu Ubezpieczeń Społecznych, Kasy Rolniczego Ubezpieczenia Społecznego oraz podmiotów, o których mowa w art. 44 ust. 3, drogą elektroniczną, dane i informacje, o których mowa w art. 5 ust. 1 pkt 1 w zakresie numeru PESEL i pkt 2a–4 oraz w ust. 2 pkt 3, 6–15, 17–24, art. 32a, art. 32b i art. 37, oraz zmiany tych danych i informacji nie później niż w dniu roboczym następującym po dniu uzyskania tych danych i informacji lub ich zmiany.> 2. CEIDG przekazuje do właściwego naczelnika urzędu skarbowego, drogą elektroniczną, informacje, o których mowa w art. 5 ust. 2 pkt 18 i 19, oraz zmiany tych informacji, niepóźniej niż w dniu roboczym następującym po dniu uzyskania informacji lub jej zmiany.
+**Art. 22.**
+
+1. CEIDG przekazuje do Centralnego Rejestru Podmiotów – Krajowej Ewidencji Podatników, Głównego Urzędu Statystycznego, Zakładu Ubezpieczeń Społecznych, Kasy Rolniczego Ubezpieczenia Społecznego oraz podmiotów, o których mowa w art. 44 ust. 3, drogą elektroniczną, dane i informacje, o których mowa w art. 5 ust. 1 pkt 1 w zakresie numeru PESEL i pkt 2a–4 oraz w ust. 2 pkt 3, 6–15, 17–24, art. 32a, art. 32b i art. 37, oraz zmiany tych danych i informacji nie później niż w dniu roboczym następującym po dniu uzyskania tych danych i informacji lub ich zmiany.
+
+2. CEIDG przekazuje do właściwego naczelnika urzędu skarbowego, drogą elektroniczną, informacje, o których mowa w art. 5 ust. 2 pkt 18 i 19, oraz zmiany tych informacji, niepóźniej niż w dniu roboczym następującym po dniu uzyskania informacji lub jej zmiany.
 
 **Art. 22a.** CEIDG przekazuje drogą elektroniczną ministrowi właściwemu do spraw informatyzacji, niepóźniej niż w dniu roboczym następującym po dniu dokonania zmiany danych wpisanych do CEIDG, o których mowa w art. 5 ust. 1 pkt 2–4, a także w zakresie danych, o których mowa w art. 5 ust. 1 pkt 6, jeżeli dane te zostały zmienione w rejestrze TERYT, te dane, o ile to w danym przypadku jest możliwe.
 
 **Art. 23.**
 
-1. Informacje, o których mowa w [art. 5 ust. 2 pkt 7–11] <art. 5 ust. 2 pkt 3, 7–11 i 17b–17d>, sąd zgłasza niezwłocznie do CEIDG za pośrednictwem formularza dostępnego na stronie internetowej CEIDG lub za pośrednictwem innego zintegrowanego z CEIDG systemu teleinformatycznego, niepóźniej niż w terminie 7 dni roboczych od dnia:
+1. Informacje, o których mowa w art. 5 ust. 2 pkt 3, 7–11 i 17b–17d, sąd zgłasza niezwłocznie do CEIDG za pośrednictwem formularza dostępnego na stronie internetowej CEIDG lub za pośrednictwem innego zintegrowanego z CEIDG systemu teleinformatycznego, niepóźniej niż w terminie 7 dni roboczych od dnia:
 
 - **1)** uprawomocnienia się orzeczenia, którego skutkiem jest ograniczenie lub utrata zdolności do czynności prawnych;
 - **1a)** uprawomocnienia się orzeczenia, którego skutkiem jest pozbawienie, zawieszenie lub ograniczenie władzy rodzicielskiej przedstawiciela ustawowego małoletniego, w zakresie spraw związanych z prowadzeniem działalności gospodarczej przez małoletniego;
@@ -343,7 +370,9 @@ source: pdf
 - **5)** wygaśnięcia zarządu sukcesyjnego z powodu nabycia przedsiębiorstwa w spadku przez jedną osobę na podstawie czynności prawnej, dokonanej w formie aktu notarialnego;
 - **6)** wygaśnięcia zarządu sukcesyjnego z powodu dokonania działu spadku obejmującego przedsiębiorstwo w spadku w formie aktu notarialnego.
 
-5. Informację, o której mowa w art. 5 ust. 2 pkt 24, zarządca sukcesyjny zgłasza niezwłocznie do CEIDG za pośrednictwem formularza dostępnego na stronie internetowej CEIDG, niepóźniej niż w dniu roboczym następującym po dniu wygaśnięcia zarządu sukcesyjnego z przyczyny wskazanej w art. 59 ust. 1 pkt 1 ustawy z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw. [6. Informacje, o których mowa w art. 5 ust. 2 pkt 17 i pkt 21 lit. a, podlegają wpisowi z urzędu do CEIDG po uzyskaniu z rejestru PESEL informacji o śmierci przedsiębiorcy albo zarządcy sukcesyjnego, a jeżeli przedsiębiorca albo zarządca sukcesyjny nie posiadał numeru PESEL – po uzyskaniu wiarygodnej informacji o jego śmierci.] <6. Informacje, o których mowa w art. 5 ust. 2 pkt 17, 17a i pkt 21 lit. a, podlegają wpisowi z urzędu do CEIDG po uzyskaniu z rejestru PESEL informacji o śmierci przedsiębiorcy, przedstawiciela ustawowego albo zarządcy sukcesyjnego, a jeżeli przedsiębiorca, przedstawiciel ustawowy albo zarządca sukcesyjny nie posiadał numeru PESEL – po uzyskaniu wiarygodnej informacji o jego śmierci.>
+5. Informację, o której mowa w art. 5 ust. 2 pkt 24, zarządca sukcesyjny zgłasza niezwłocznie do CEIDG za pośrednictwem formularza dostępnego na stronie internetowej CEIDG, niepóźniej niż w dniu roboczym następującym po dniu wygaśnięcia zarządu sukcesyjnego z przyczyny wskazanej w art. 59 ust. 1 pkt 1 ustawy z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw.
+
+6. Informacje, o których mowa w art. 5 ust. 2 pkt 17, 17a i pkt 21 lit. a, podlegają wpisowi z urzędu do CEIDG po uzyskaniu z rejestru PESEL informacji o śmierci przedsiębiorcy, przedstawiciela ustawowego albo zarządcy sukcesyjnego, a jeżeli przedsiębiorca, przedstawiciel ustawowy albo zarządca sukcesyjny nie posiadał numeru PESEL – po uzyskaniu wiarygodnej informacji o jego śmierci.
 
 7. Informacje, o których mowa w art. 5 ust. 2 pkt 20, podlegają wpisowi z urzędu do CEIDG. W przypadku, gdy zarząd sukcesyjny zostaje ustanowiony na podstawie:
 
@@ -391,10 +420,12 @@ source: pdf
 1. Przedsiębiorca podlega wykreśleniu z CEIDG z urzędu, w drodze decyzji administracyjnej ministra właściwego do spraw gospodarki, w przypadku:
 
 - **1)** stwierdzenia trwałego zaprzestania wykonywania przez przedsiębiorcę działalności gospodarczej;
-- **2)** utraty przez przedsiębiorcę uprawnień do wykonywania działalności gospodarczej przysługujących na podstawie [art. 4 ust. 1 i 2] <art. 4 ust. 1, 2, 4 i 5> ustawy z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym na terytorium Rzeczypospolitej Polskiej;
+- **2)** utraty przez przedsiębiorcę uprawnień do wykonywania działalności gospodarczej przysługujących na podstawie art. 4 ust. 1, 2, 4 i 5 ustawy z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym na terytorium Rzeczypospolitej Polskiej;
 - **3)** gdy wpis został dokonany z naruszeniem prawa.
 
-2. Organy administracji rządowej, które posiadają informacje o utracie uprawnień, o których mowa w ust. 1 pkt 2, są obowiązane do przekazywania ich ministrowi właściwemu do spraw gospodarki za pośrednictwem formularza dostępnego na stronie internetowej CEIDG niezwłocznie, niepóźniej niż w terminie 3 dni roboczych od dnia otrzymania informacji. [3. Minister właściwy do spraw gospodarki na potrzeby postępowań prowadzonych w oparciu o przesłanki, o których mowa w ust. 1, w art. 32 ust. 1–4 oraz art. 34 ust. 1, korzysta z danych zawartych w rejestrze PESEL, w Centralnym Rejestrze Podmiotów – Krajowej Ewidencji Podatników oraz w rejestrach Zakładu Ubezpieczeń Społecznych lub Kasy Rolniczego Ubezpieczenia Społecznego.] <3. Minister właściwy do spraw gospodarki na potrzeby postępowań prowadzonych na podstawie przesłanek, o których mowa w ust. 1, art. 32 ust. 1– 4 oraz art. 34 ust. 1 i 1a, korzysta z danych zawartych w rejestrze PESEL, w Centralnym Rejestrze Podmiotów – Krajowej Ewidencji Podatników, w krajowym zbiorze rejestrów, ewidencji i wykazu w sprawach cudzoziemców prowadzonym na podstawie ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2025 r. poz. 1079 i 1794) oraz w rejestrach Zakładu Ubezpieczeń Społecznych lub Kasy Rolniczego Ubezpieczenia Społecznego.>
+2. Organy administracji rządowej, które posiadają informacje o utracie uprawnień, o których mowa w ust. 1 pkt 2, są obowiązane do przekazywania ich ministrowi właściwemu do spraw gospodarki za pośrednictwem formularza dostępnego na stronie internetowej CEIDG niezwłocznie, niepóźniej niż w terminie 3 dni roboczych od dnia otrzymania informacji.
+
+3. Minister właściwy do spraw gospodarki na potrzeby postępowań prowadzonych na podstawie przesłanek, o których mowa w ust. 1, art. 32 ust. 1–4 oraz art. 34 ust. 1 i 1a, korzysta z danych zawartych w rejestrze PESEL, w Centralnym Rejestrze Podmiotów – Krajowej Ewidencji Podatników, w krajowym zbiorze rejestrów, ewidencji i wykazu w sprawach cudzoziemców prowadzonym na podstawie ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2025 r. poz. 1079 i 1794) oraz w rejestrach Zakładu Ubezpieczeń Społecznych lub Kasy Rolniczego Ubezpieczenia Społecznego.
 
 **Art. 30.**
 
@@ -402,7 +433,7 @@ source: pdf
 
 2. Wykreślenie przedsiębiorcy z CEIDG następuje niezwłocznie po upływie 2 miesięcy od dnia śmierci albo znalezienia zwłok przedsiębiorcy, niepóźniej niż w terminie 7 dni od dnia, w którym upłynął ten okres, chyba że wpis do CEIDG zawiera informację o powołaniu zarządcy sukcesyjnego przez przedsiębiorcę albo w tym okresie został powołany zarządca sukcesyjny. W przypadku ustanowienia zarządu sukcesyjnego wpis przedsiębiorcy jest nadal publikowany z dodaniem oznaczenia „w spadku”.
 
-3. W przypadku zajścia zdarzenia, o którym mowa w art. 5 ust. 2 pkt 21, [wykreślenie z CEIDG przedsiębiorcy] <wykreślenie przedsiębiorcy z CEIDG> następuje niezwłocznie po upływie miesiąca od dnia wykreślenia zarządcy sukcesyjnego z CEIDG, niepóźniej niż w terminie 7 dni od dnia, w którym upłynął ten okres, chyba że w tym okresie został powołany kolejny zarządca sukcesyjny.
+3. W przypadku zajścia zdarzenia, o którym mowa w art. 5 ust. 2 pkt 21, wykreślenie przedsiębiorcy z CEIDG następuje niezwłocznie po upływie miesiąca od dnia wykreślenia zarządcy sukcesyjnego z CEIDG, niepóźniej niż w terminie 7 dni od dnia, w którym upłynął ten okres, chyba że w tym okresie został powołany kolejny zarządca sukcesyjny.
 
 4. Wykreślenie przedsiębiorcy z CEIDG następuje niezwłocznie po dokonaniu zgłoszenia, o którym mowa w art. 23 ust. 2, ust. 3 pkt 4 i 5, ust. 4 pkt 4–6 i ust. 5, niepóźniej niż w terminie 7 dni od dnia dokonania tego zgłoszenia. [5. Wykreślenie przedsiębiorcy z CEIDG następuje niezwłocznie po upływie 2 lat od dnia śmierci albo znalezienia zwłok przedsiębiorcy, niepóźniej niż w terminie 7 dni od dnia, w którym upłynął ten okres, chyba że dokonano zgłoszenia, o którym mowa w art. 23 ust. 3 pkt 3. W takim przypadku wykreślenie przedsiębiorcy z CEIDG następuje niezwłocznie po upływie okresu określonego przez sąd, niepóźniej niż w terminie 7 dni od dnia, w którym upłynął ten okres.] <5. Wykreślenie przedsiębiorcy z CEIDG następuje niezwłocznie po upływie 2 lat od dnia śmierci albo znalezienia zwłok przedsiębiorcy, nie później niż w terminie 7 dni od dnia, w którym upłynął ten okres, chyba że dokonano zgłoszenia, o którym mowa w art. 23 ust. 3 pkt 2a lub 3.> <5a. W przypadku dokonania przez sąd zgłoszenia, o którym mowa w art. 23 ust. 3 pkt 3, wykreślenie przedsiębiorcy z CEIDG następuje niezwłocznie po upływie okresu określonego przez sąd, nie później niż w terminie 7 dni od dnia, w którym upłynął ten okres.
 
@@ -424,7 +455,11 @@ source: pdf
 
 5. Na wniosek osoby, która przedstawiła dowód posiadania tytułu prawnego do nieruchomości wskazanej we wpisie przedsiębiorcy, po dokonaniu wykreślenia, o którym mowa w ust. 4, albo wykreślenia na wniosek, o którym mowa w art. 15 ust. 1 pkt 2, lub po dokonaniu zmiany, o której mowa w ust. 2, dane te nie są publikowane w CEIDG.
 
-6. Na wniosek osoby, która przedstawiła dowód posiadania tytułu prawnego do nieruchomości w okresie, w którym dane adresowe tej nieruchomości wskazane były we wpisie przedsiębiorcy, a następnie zostały zmienione przez osobę uprawnioną w innym trybie niż wynikający z ust. 2, dane te mogą być niepublikowane w CEIDG. <6a. Na wniosek osoby, która przedstawiła dowód posiadania tytułu prawnego do nieruchomości w okresie, w którym dane adresowe tej nieruchomości wskazane były we wpisie przedsiębiorcy, po dokonaniu wykreślenia, o którym mowa w ust. 3 albo art. 29 ust. 1, dane te mogą być niepublikowane w CEIDG.> [7. Rozstrzygnięcie w sprawie wniosku, o którym mowa w ust. 6, minister właściwy do spraw gospodarki podejmuje w drodze decyzji administracyjnej.] <7. Rozstrzygnięcie w sprawie wniosku, o którym mowa w ust. 6 i 6a, minister właściwy do spraw gospodarki podejmuje w drodze decyzji administracyjnej.>
+6. Na wniosek osoby, która przedstawiła dowód posiadania tytułu prawnego do nieruchomości w okresie, w którym dane adresowe tej nieruchomości wskazane były we wpisie przedsiębiorcy, a następnie zostały zmienione przez osobę uprawnioną w innym trybie niż wynikający z ust. 2, dane te mogą być niepublikowane w CEIDG.
+
+6a. Na wniosek osoby, która przedstawiła dowód posiadania tytułu prawnego do nieruchomości w okresie, w którym dane adresowe tej nieruchomości wskazane były we wpisie przedsiębiorcy, po dokonaniu wykreślenia, o którym mowa w ust. 3 albo art. 29 ust. 1, dane te mogą być niepublikowane w CEIDG.
+
+7. Rozstrzygnięcie w sprawie wniosku, o którym mowa w ust. 6 i 6a, minister właściwy do spraw gospodarki podejmuje w drodze decyzji administracyjnej.
 
 **Art. 32a.**
 
@@ -444,15 +479,17 @@ source: pdf
 
 4. W przypadku gdy wpis w CEIDG małoletniego nie zawiera informacji w zakresie przedstawiciela ustawowego, o którym mowa w art. 5 ust. 2 pkt 3, minister właściwy do spraw gospodarki, w drodze decyzji administracyjnej, uzupełnia wpis o dane przedstawiciela ustawowego.
 
-**Art. 33.** Wykreślenie [z CEIDG przedsiębiorcy] <przedsiębiorcy z CEIDG> nie oznacza usunięcia danych z CEIDG.
+**Art. 33.** Wykreślenie przedsiębiorcy z CEIDG nie oznacza usunięcia danych z CEIDG.
 
 **Art. 34.**
 
-1. [Minister właściwy do spraw gospodarki, w drodze postanowienia, prostuje wpis w CEIDG, jeżeli:] <Minister właściwy do spraw gospodarki, w drodze postanowienia, z urzędu lub na wniosek przedsiębiorcy lub uprawnionego podmiotu, prostuje wpis w CEIDG, jeżeli:>
+1. Minister właściwy do spraw gospodarki, w drodze postanowienia, z urzędu lub na wniosek przedsiębiorcy lub uprawnionego podmiotu, prostuje wpis w CEIDG, jeżeli:
 
 - **1)** zawiera oczywiste błędy lub
 - **2)** jest niezgodny z treścią wniosku przedsiębiorcy, lub
-- **3)** jest niezgodny ze stanem faktycznym wynikającym z innych rejestrów publicznych. <1a. Minister właściwy do spraw gospodarki, w drodze postanowienia, może sprostować wpis w CEIDG w przypadku otrzymania od uprawnionego podmiotu informacji o niepoprawności danych, o których mowa w art. 5 ust. 2 pkt 18–24.>
+- **3)** jest niezgodny ze stanem faktycznym wynikającym z innych rejestrów publicznych.
+
+1a. Minister właściwy do spraw gospodarki, w drodze postanowienia, może sprostować wpis w CEIDG w przypadku otrzymania od uprawnionego podmiotu informacji o niepoprawności danych, o których mowa w art. 5 ust. 2 pkt 18–24.
 
 2. Podmiot publiczny prowadzący rejestr publiczny informuje CEIDG o stwierdzonych niezgodnościach w zakresie danych i informacji zawartych w CEIDG z danymi i informacjami wynikającymi z jego rejestru publicznego. [3. W przypadku gdy wpis do CEIDG jest niezgodny z treścią złożonego wniosku o wpis do CEIDG, przekształconego przez organ gminy w trybie art. 8 ust. 4, organ gminy niezwłocznie ponownie przekształca ten wniosek z wyjątkiem danych dopisanych z urzędu.]
 
@@ -466,7 +503,9 @@ source: pdf
 
 2. Jeżeli przedsiębiorca, o którym mowa w ust. 1, nie dokona zmiany wpisu do CEIDG w przypadku zmiany adresu do doręczeń, doręczenie pisma na dotychczasowy adres ma skutek prawny.
 
-3. Wezwanie, o którym mowa w art. 32 ust. 1 i 2, obejmujące swoją treścią żądanie dokonania zmiany wpisu do CEIDG w zakresie wskazanego w CEIDG adresu do doręczeń, doręcza się na adres <stałego> miejsca wykonywania działalności gospodarczej, jeżeli został wpisany do CEIDG. <4. Do doręczeń pism zarządcy sukcesyjnemu, o którym mowa w art. 5 ust. 2 pkt 18 i 19, przepisy ust. 1–3 stosuje się odpowiednio.
+3. Wezwanie, o którym mowa w art. 32 ust. 1 i 2, obejmujące swoją treścią żądanie dokonania zmiany wpisu do CEIDG w zakresie wskazanego w CEIDG adresu do doręczeń, doręcza się na adres stałego miejsca wykonywania działalności gospodarczej, jeżeli został wpisany do CEIDG.
+
+4. Do doręczeń pism zarządcy sukcesyjnemu, o którym mowa w art. 5 ust. 2 pkt 18 i 19, przepisy ust. 1–3 stosuje się odpowiednio.
 
 **Art. 37.** Jeżeli wpis wykreślony z CEIDG zawiera oczywiste błędy, niezgodności z treścią wniosku przedsiębiorcy lub stanem faktycznym wynikającym z innych rejestrów publicznych, zmian tego wpisu może dokonać organ, który z urzędu wpisuje informacje, o których mowa w art. 21, w odniesieniu do wpisanych przez niego danych.
 
@@ -486,7 +525,13 @@ source: pdf
 - **6)** adres do doręczeń pełnomocnika lub prokurenta;
 - **7)** dane kontaktowe pełnomocnika lub prokurenta, w szczególności adres poczty elektronicznej, adres strony internetowej, numer telefonu, o ile dane te zostały podane;
 - **8)** zakres pełnomocnictwa lub rodzaj i sposób wykonywania prokury;
-- **9)** datę udzielenia pełnomocnictwa lub ustanowienia prokury. [2a. W przypadku prokurenta w informacji, o której mowa w ust. 1, wskazuje się, czy przedsiębiorca zastrzegł, że z chwilą jego śmierci prokurent stanie się zarządcą sukcesyjnym.] <2a. W przypadku prokurenta w informacji, o której mowa w ust. 1, wskazuje się, czy prokurent został powołany na zarządcę sukcesyjnego.> [3. W przypadku pełnomocnika będącego osobą prawną informacja, o której mowa w ust. 1, zawiera firmę pełnomocnika, numer w Krajowym Rejestrze Sądowym, adres siedziby oraz dane, o których mowa w ust. 2 pkt 4 i 6–9.] <3. W przypadku pełnomocnika będącego osobą prawną lub jednostką organizacyjną niebędącą osobą prawną, której przepisy szczególne przyznają zdolność prawną, informacja, o której mowa w ust. 1, zawiera firmę pełnomocnika, numer w Krajowym Rejestrze Sądowym, adres siedziby oraz dane, o których mowa w ust. 2 pkt 4 i 6–9.> <3a. W przypadku opublikowania przez przedsiębiorcę informacji o więcej niż jednym pełnomocniku, może on wskazać, któremu z nich doręcza się pisma.>
+- **9)** datę udzielenia pełnomocnictwa lub ustanowienia prokury.
+
+2a. W przypadku prokurenta w informacji, o której mowa w ust. 1, wskazuje się, czy prokurent został powołany na zarządcę sukcesyjnego.
+
+3. W przypadku pełnomocnika będącego osobą prawną lub jednostką organizacyjną niebędącą osobą prawną, której przepisy szczególne przyznają zdolność prawną, informacja, o której mowa w ust. 1, zawiera firmę pełnomocnika, numer w Krajowym Rejestrze Sądowym, adres siedziby oraz dane, o których mowa w ust. 2 pkt 4 i 6–9.
+
+3a. W przypadku opublikowania przez przedsiębiorcę informacji o więcej niż jednym pełnomocniku, może on wskazać, któremu z nich doręcza się pisma.
 
 4. Publikacja danych, o których mowa w ust. 2 pkt 2 i 3, następuje za zgodą pełnomocnika lub prokurenta, wyrażoną za pośrednictwem systemu teleinformatycznego CEIDG z wykorzystaniem formularza elektronicznego.
 
@@ -725,14 +770,7 @@ source: pdf
 
 #### Rozdział 7 Udostępnianie danych przez CEIDG
 
-**Art. 43.** [1. CEIDG udostępnia zawarte w niej dane i informacje, o których mowa w art. 5 ust. 1 i 2, z wyjątkiem numeru PESEL, daty urodzenia oraz danych kontaktowych, o których mowa w art. 5 ust. 1 pkt 7, w przypadku gdy, podając je, osoba uprawniona sprzeciwiła się ich udostępnianiu w CEIDG.] <1. CEIDG udostępnia zawarte w niej dane i informacje, o których mowa w art. 5 ust. 1 i 2, z wyjątkiem numeru PESEL, niepowtarzalnego identyfikatora nadanego przez państwo członkowskie Unii Europejskiej do celów transgranicznej identyfikacji, o którym mowa w rozporządzeniu wykonawczym Komisji (UE) 2015/1501 z dnia 8 września 2015 r. w sprawie ram interoperacyjności na podstawie art. 12 ust. 8 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 910/2014 w sprawie identyfikacji elektronicznej i usług zaufania w odniesieniu do transakcji elektronicznych na rynku wewnętrznym, daty urodzenia oraz danych kontaktowych, o których mowa w art. 5 ust. 1 pkt 6b i 7.> <1a. CEIDG udostępnia dane kontaktowe, o których mowa w art. 5 ust. 1 pkt 6b i 7, jeżeli wnioskodawca wyraził zgodę na udostępnienie tych danych w CEIDG. 1b. Osoba, która uprawdopodobni, że jest użytkownikiem uprawnionym do korzystania z danych kontaktowych, o których mowa w art. 5 ust. 1 pkt 6b i 7, może wystąpić do ministra właściwego do spraw gospodarki o niepublikowanie tych danych w CEIDG. 1c. Rozstrzygnięcie w sprawie, o której mowa w ust. 1b, minister właściwy do spraw gospodarki podejmuje w drodze decyzji administracyjnej. 2. Dane i informacje, o których mowa w art. 5 ust. 1 oraz ust. 2 pkt 1–18 i 20– 24, z wyjątkiem danych niepodlegających udostępnieniu zgodnie z ust. 1, CEIDG udostępnia niezwłocznie, niepóźniej niż w terminie 3 dni roboczych od dnia dokonania do niej wpisu. 2a. Dane, o których mowa w art. 5 ust. 2 pkt 19, CEIDG udostępnia z chwilą wykreślenia zarządcy sukcesyjnego powołanego w pierwszej kolejności. [3. W przypadku gdy we wpisie do CEIDG podano numer telefonu w ramach danych kontaktowych, o których mowa w art. 5 ust. 1 pkt 7, CEIDG może przesyłać określone informacje zawarte we wpisie przedsiębiorcy w CEIDG oraz udostępniane przez CEIDG na wskazany numer telefonu za pomocą krótkiej wiadomości tekstowej. Informacje te mogą dotyczyć w szczególności:
-
-- **1)** daty upływu okresu zawieszenia, jeżeli został przez przedsiębiorcę wskazany;
-- **2)** wpisania informacji o zakazie prowadzenia działalności;
-- **3)** sprostowania wpisu w CEIDG przedsiębiorcy;
-- **4)** wpisania informacji o wykreśleniu przedsiębiorcy z CEIDG;
-- **5)** udostępnienia w CEIDG informacji o uzyskaniu, cofnięciu, utracie i wygaśnięciu uprawnień wynikających z koncesji lub zezwolenia;
-- **6)** udostępnienia w CEIDG informacji o wpisaniu przedsiębiorcy do rejestru działalności regulowanej, zakazie wykonywania działalności wskazanej we wpisie oraz o wykreśleniu z rejestru.] <4. CEIDG umożliwia identyfikację wpisów w CEIDG małoletniego.>
+**Art. 43.** [1. CEIDG udostępnia zawarte w niej dane i informacje, o których mowa w art. 5 ust. 1 i 2, z wyjątkiem numeru PESEL, daty urodzenia oraz danych kontaktowych, o których mowa w art. 5 ust. 1 pkt 7, w przypadku gdy, podając je, osoba uprawniona sprzeciwiła się ich udostępnianiu w CEIDG.] <1. CEIDG udostępnia zawarte w niej dane i informacje, o których mowa w art. 5 ust. 1 i 2, z wyjątkiem numeru PESEL, niepowtarzalnego identyfikatora nadanego przez państwo członkowskie Unii Europejskiej do celów transgranicznej identyfikacji, o którym mowa w rozporządzeniu wykonawczym Komisji (UE) 2015/1501 z dnia 8 września 2015 r. w sprawie ram interoperacyjności na podstawie art. 12 ust. 8 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 910/2014 w sprawie identyfikacji elektronicznej i usług zaufania w odniesieniu do transakcji elektronicznych na rynku wewnętrznym, daty urodzenia oraz danych kontaktowych, o których mowa w art. 5 ust. 1 pkt 6b i 7. 1b. Osoba, która uprawdopodobni, że jest użytkownikiem uprawnionym do korzystania z danych kontaktowych, o których mowa w art. 5 ust. 1 pkt 6b i 7, może wystąpić do ministra właściwego do spraw gospodarki o niepublikowanie tych danych w CEIDG. 1c. Rozstrzygnięcie w sprawie, o której mowa w ust. 1b, minister właściwy do spraw gospodarki podejmuje w drodze decyzji administracyjnej. 2. Dane i informacje, o których mowa w art. 5 ust. 1 oraz ust. 2 pkt 1–18 i 20– 24, z wyjątkiem danych niepodlegających udostępnieniu zgodnie z ust. 1, CEIDG udostępnia niezwłocznie, niepóźniej niż w terminie 3 dni roboczych od dnia dokonania do niej wpisu. 2a. Dane, o których mowa w art. 5 ust. 2 pkt 19, CEIDG udostępnia z chwilą wykreślenia zarządcy sukcesyjnego powołanego w pierwszej kolejności. 3. (uchylony) 4. CEIDG umożliwia identyfikację wpisów w CEIDG małoletniego.
 
 **Art. 44.**
 
@@ -743,10 +781,17 @@ source: pdf
 - **3)** uzyskania, cofnięcia, utraty i wygaśnięcia uprawnień wynikających z zezwolenia;
 - **4)** wpisu do rejestru działalności regulowanej, zakazu wykonywania działalności wskazanej we wpisie oraz wykreślenia z rejestru;
 - **5)** złożenia wniosku o potwierdzenie możliwości wykonywania przez zarządcę sukcesyjnego decyzji, o której mowa w pkt 1–3, oraz potwierdzenia przez organ możliwości wykonywania tej decyzji przez zarządcę sukcesyjnego;
-- **6)** przeniesienia decyzji, o której mowa w pkt 1–3, na wniosek, o którym mowa w art. 42 ust. 1 albo 5 ustawy z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw; [7) złożenia wniosku, o którym mowa w art. 45 ust. 2 ustawy z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw;]
+- **6)** przeniesienia decyzji, o której mowa w pkt 1–3, na wniosek, o którym mowa w art. 42 ust. 1 albo 5 ustawy z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw;
+- **7)** (uchylony)
 - **8)** uzyskania i utraty kwalifikacji zawodowych potwierdzonych dyplomem mistrza lub świadectwem czeladniczym, o którym mowa w art. 3 ust. 1 pkt 2 i 3 ustawy z dnia 22 marca 1989 r. o rzemiośle (Dz. U. z 2020 r. poz. 2159 oraz z 2025 r. poz. 769), wydanym przez izbę rzemieślniczą.
 
-2. W celu weryfikacji informacji, o których mowa w ust. 1, CEIDG korzysta z danych udostępnianych przez Centralną Informację Krajowego Rejestru Sądowego na podstawie art. 4 ust. 4a ustawy z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym (Dz. U. z 2025 r. poz. 869, 1556 i 1792). CEIDG umożliwia wgląd do tych danych. <2a. Korzystanie z danych udostępnianych przez Centralną Informację Krajowego Rejestru Sądowego, o którym mowa w ust. 2, odbywa się w sposób zautomatyzowany przez integrację systemu teleinformatycznego Centralnej Informacji Krajowego Rejestru Sądowego z systemem teleinformatycznym CEIDG po uzgodnieniu warunków technicznych wymiany danych, w drodze porozumienia, przez ministra właściwego do spraw gospodarki z Ministrem Sprawiedliwości.> [3. Informacje, o których mowa w ust. 1 pkt 1–7, są przekazywane do CEIDG przez odpowiednie organy koncesyjne, organy prowadzące rejestry działalności regulowanej oraz organy właściwe do spraw zezwoleń, niepóźniej niż w dniu roboczym następującym po dniu uzyskania informacji o prawomocnym rozstrzygnięciu sprawy, której dotyczą, wraz z podaniem daty uprawomocnienia się rozstrzygnięcia i znaku sprawy. Jeżeli sprawa była rozstrzygana w drodze decyzji, której nadano rygor natychmiastowej wykonalności, organy te przekazują informacje niepóźniej niż w dniu roboczym następującym po dniu nadania rygoru natychmiastowej wykonalności. CEIDG udostępnia te informacje niepóźniej niż w dniu roboczym następującym po dniu ich otrzymania. Przepisy art. 8 ust. 4 i 5 stosuje się odpowiednio.] <3. Informacje, o których mowa w ust. 1 pkt 1–6, są przekazywane do CEIDG przez organy koncesyjne, organy prowadzące rejestry działalności regulowanej oraz organy właściwe do spraw zezwoleń za pośrednictwem formularza dostępnego na stronie internetowej CEIDG lub za pośrednictwem innego systemu teleinformatycznego zintegrowanego z CEIDG niezwłocznie, nie później niż w terminie 7 dni roboczych następujących po dniu uzyskania informacji o prawomocnym rozstrzygnięciu sprawy. Jeżeli sprawa była rozstrzygana w drodze decyzji administracyjnej, której nadano rygor natychmiastowej wykonalności, organy te przekazują informacje, o których mowa w ust. 1 pkt 1–6, nie później niż w dniu roboczym następującym po dniu nadania rygoru natychmiastowej wykonalności. CEIDG udostępnia te informacje nie później niż w dniu roboczym następującym po dniu ich otrzymania.> 3a. W przypadku niezłożenia wniosku, o którym mowa w art. 38 ust. 1 albo art. 42 ust. 1 albo 5 ustawy z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw, informacje, o których mowa w ust. 1 pkt 1–3, wykreśla się z CEIDG z upływem 7 miesięcy od dnia śmierci albo znalezienia zwłok przedsiębiorcy.
+2. W celu weryfikacji informacji, o których mowa w ust. 1, CEIDG korzysta z danych udostępnianych przez Centralną Informację Krajowego Rejestru Sądowego na podstawie art. 4 ust. 4a ustawy z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym (Dz. U. z 2025 r. poz. 869, 1556 i 1792). CEIDG umożliwia wgląd do tych danych.
+
+2a. Korzystanie z danych udostępnianych przez Centralną Informację Krajowego Rejestru Sądowego, o którym mowa w ust. 2, odbywa się w sposób zautomatyzowany przez integrację systemu teleinformatycznego Centralnej Informacji Krajowego Rejestru Sądowego z systemem teleinformatycznym CEIDG po uzgodnieniu warunków technicznych wymiany danych, w drodze porozumienia, przez ministra właściwego do spraw gospodarki z Ministrem Sprawiedliwości.
+
+3. Informacje, o których mowa w ust. 1 pkt 1–6, są przekazywane do CEIDG przez organy koncesyjne, organy prowadzące rejestry działalności regulowanej oraz organy właściwe do spraw zezwoleń za pośrednictwem formularza dostępnego na stronie internetowej CEIDG lub za pośrednictwem innego systemu teleinformatycznego zintegrowanego z CEIDG niezwłocznie, nie później niż w terminie 7 dni roboczych następujących po dniu uzyskania informacji o prawomocnym rozstrzygnięciu sprawy. Jeżeli sprawa była rozstrzygana w drodze decyzji administracyjnej, której nadano rygor natychmiastowej wykonalności, organy te przekazują informacje, o których mowa w ust. 1 pkt 1–6, nie później niż w dniu roboczym następującym po dniu nadania rygoru natychmiastowej wykonalności. CEIDG udostępnia te informacje nie później niż w dniu roboczym następującym po dniu ich otrzymania.
+
+3a. W przypadku niezłożenia wniosku, o którym mowa w art. 38 ust. 1 albo art. 42 ust. 1 albo 5 ustawy z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw, informacje, o których mowa w ust. 1 pkt 1–3, wykreśla się z CEIDG z upływem 7 miesięcy od dnia śmierci albo znalezienia zwłok przedsiębiorcy.
 
 3b. W przypadku niezłożenia wniosku, o którym mowa w art. 45 ust. 2 ustawy z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw, informację, o której mowa w ust. 1 pkt 4, wykreśla się z CEIDG z upływem 4 miesięcy od dnia śmierci albo znalezienia zwłok przedsiębiorcy.
 
@@ -758,11 +803,15 @@ source: pdf
 - **4)** datę cofnięcia uprawnienia w przypadku utraty kwalifikacji zawodowych rzemieślnika;
 - **5)** liczbę porządkową w księgach, o których mowa w ust. 3f.
 
-3e. Informacje, o których mowa w ust. 1 pkt 8, są przekazywane do CEIDG w zakresie przedsiębiorców wykonujących działalność gospodarczą lub posiadających zawieszoną działalność gospodarczą. [3f. W przypadku gdy informacje, o których mowa w ust. 1 pkt 8, zawierają oczywiste błędy lub są niezgodne z wpisem w księgach albo dokumentami przedłożonymi przez przedsiębiorcę izbie rzemieślniczej, izba rzemieślnicza może dokonać zmiany informacji za pośrednictwem formularza, o którym mowa w ust. 3c.] <3f. W przypadku gdy informacje, o których mowa w ust. 1 pkt 8, zawierają oczywiste błędy lub są niezgodne z wpisem w księgach egzaminów czeladniczych lub mistrzowskich albo dokumentami przedłożonymi przez przedsiębiorcę izbie rzemieślniczej, izba rzemieślnicza może dokonać zmiany tych informacji za pośrednictwem formularza, o którym mowa w ust. 3c.>
+3e. Informacje, o których mowa w ust. 1 pkt 8, są przekazywane do CEIDG w zakresie przedsiębiorców wykonujących działalność gospodarczą lub posiadających zawieszoną działalność gospodarczą.
+
+3f. W przypadku gdy informacje, o których mowa w ust. 1 pkt 8, zawierają oczywiste błędy lub są niezgodne z wpisem w księgach egzaminów czeladniczych lub mistrzowskich albo dokumentami przedłożonymi przez przedsiębiorcę izbie rzemieślniczej, izba rzemieślnicza może dokonać zmiany tych informacji za pośrednictwem formularza, o którym mowa w ust. 3c.
 
 4. Domniemywa się, że dane i informacje, o których mowa w ust. 1, udostępniane przez CEIDG są prawdziwe. W przypadku stwierdzenia niezgodności tych danych lub informacji ze stanem faktycznym każdy ma obowiązek niezwłocznie poinformować o tym właściwy organ, o którym mowa w ust. 3 i 3c.
 
-5. Przekazywanie do CEIDG danych i informacji przez organy samorządu terytorialnego i gospodarczego, o których mowa w ust. 3, należy do zadań z zakresu administracji rządowej. <6. Organy koncesyjne, organy prowadzące rejestry działalności regulowanej, organy właściwe do spraw zezwoleń oraz izby rzemieślnicze przekazujące do CEIDG informacje, o których mowa w ust. 1, opatrują formularz zawierający te informacje kwalifikowanym podpisem elektronicznym umożliwiającym jednoznaczną identyfikację osoby składającej formularz, podpisem zaufanym albo podpisem osobistym, albo podpisują go w inny sposób akceptowany przez system CEIDG, umożliwiający jednoznaczną identyfikację osoby przesyłającej formularz i czasu jego przesłania oraz zapewniający integralność danych w nim zawartych i przesyłają go do CEIDG.
+5. Przekazywanie do CEIDG danych i informacji przez organy samorządu terytorialnego i gospodarczego, o których mowa w ust. 3, należy do zadań z zakresu administracji rządowej.
+
+6. Organy koncesyjne, organy prowadzące rejestry działalności regulowanej, organy właściwe do spraw zezwoleń oraz izby rzemieślnicze przekazujące do CEIDG informacje, o których mowa w ust. 1, opatrują formularz zawierający te informacje kwalifikowanym podpisem elektronicznym umożliwiającym jednoznaczną identyfikację osoby składającej formularz, podpisem zaufanym albo podpisem osobistym, albo podpisują go w inny sposób akceptowany przez system CEIDG, umożliwiający jednoznaczną identyfikację osoby przesyłającej formularz i czasu jego przesłania oraz zapewniający integralność danych w nim zawartych i przesyłają go do CEIDG.
 
 7. Organy koncesyjne, organy prowadzące rejestry działalności regulowanej, organy właściwe do spraw zezwoleń oraz izby rzemieślnicze są obowiązane do przekazywania do CEIDG niezwłocznie, drogą elektroniczną, imion i nazwisk osób upoważnionych do wykonywania czynności, o których mowa w ust. 6, oraz informowania o cofnięciu upoważnień dla tych osób.
 
@@ -797,7 +846,11 @@ source: pdf
 
 6. Organy administracji publicznej nie mogą domagać się od przedsiębiorców okazywania, przekazywania lub załączania do wniosków i innych przedkładanych przed nimi pism, zaświadczeń o wpisie do CEIDG.
 
-**Art. 47.** [1. Dane i informacje zgromadzone w CEIDG mogą być nieodpłatnie udostępniane, w sposób inny niż określony w art. 45 ust. 2, po uprzednim ustaleniu z ministrem właściwym do spraw gospodarki warunków udostępniania tych danych.] <1. Dane i informacje zgromadzone w CEIDG mogą być nieodpłatnie udostępniane, w sposób inny niż określony w art. 45 ust. 2, po uprzednim ustaleniu z ministrem właściwym do spraw gospodarki warunków udostępniania tych danych i informacji, jeżeli do uzyskania danych i informacji zgromadzonych w CEIDG wykorzystano system teleinformatyczny CEIDG lub system teleinformatyczny Punktu Informacji dla Przedsiębiorcy.> 2. Do ponownego wykorzystywania danych CEIDG udostępnionych zgodnie z ust. 1 stosuje się przepisy ustawy z dnia 11 sierpnia 2021 r. o otwartych danych i ponownym wykorzystywaniu informacji sektora publicznego (Dz. U. z 2023 r. poz. 1524).
+**Art. 47.**
+
+1. Dane i informacje zgromadzone w CEIDG mogą być nieodpłatnie udostępniane, w sposób inny niż określony w art. 45 ust. 2, po uprzednim ustaleniu z ministrem właściwym do spraw gospodarki warunków udostępniania tych danych i informacji, jeżeli do uzyskania danych i informacji zgromadzonych w CEIDG wykorzystano system teleinformatyczny CEIDG lub system teleinformatyczny Punktu Informacji dla Przedsiębiorcy.
+
+2. Do ponownego wykorzystywania danych CEIDG udostępnionych zgodnie z ust. 1 stosuje się przepisy ustawy z dnia 11 sierpnia 2021 r. o otwartych danych i ponownym wykorzystywaniu informacji sektora publicznego (Dz. U. z 2023 r. poz. 1524).
 
 **Art. 48.** [1. CEIDG udostępnia zgromadzone dane i informacje, o których mowa w art. 5 ust. 1 i 2, art. 38 i art. 44 ust. 1, organom państwowym w celu realizacji ich ustawowych zadań.] <1. CEIDG udostępnia zgromadzone dane i informacje, o których mowa w art. 5 ust. 1 i 2, art. 38, art. 42a ust. 2 i art. 44 ust. 1, organom państwowym w celu realizacji ich ustawowych zadań.> 2. Dane CEIDG są udostępniane nieodpłatnie organom państwowym, w celu realizacji ich ustawowych zadań, w sposób inny niż określony w art. 45 ust. 2, po uprzednim ustaleniu z ministrem właściwym do spraw gospodarki warunków udostępniania tych danych. 3. Do ponownego wykorzystywania danych CEIDG, o których mowa w ust. 1 i 2, stosuje się przepisy ustawy z dnia 11 sierpnia 2021 r. o otwartych danych i ponownym wykorzystywaniu informacji sektora publicznego.
 
@@ -807,7 +860,17 @@ source: pdf
 
 2. Dane i informacje, o których mowa w ust. 1, są udostępniane nieodpłatnie w drodze ich wymiany między systemem teleinformatycznym, o którym mowa w art. 26 ust. 1 pkt 10 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia (Dz. U. poz. 620, 1746 i 1794 oraz z 2026 r. poz. 451, 507 i 734), a CEIDG.
 
-**Art. 49.** [1. Dane zgromadzone w CEIDG nie mogą być z niej usunięte, chyba że przepisy odrębne stanowią inaczej.] <1. Dane i informacje zgromadzone w CEIDG nie mogą być z niej usunięte, chyba że przepisy odrębne stanowią inaczej.> [2. Po upływie 10 lat od dnia wykreślenia przedsiębiorcy z CEIDG usunięciu podlegają dane wpisane do CEIDG przed dniem tego wykreślenia.] <2. Po upływie 10 lat od dnia wykreślenia wpisu z CEIDG podlega on usunięciu z CEIDG, jeżeli przed upływem tego okresu przedsiębiorca nie złożył wniosku o wpis do CEIDG.> <2a. Jeżeli w CEIDG znajduje się więcej wykreślonych wpisów danego przedsiębiorcy niż jeden wpis, wpisy te podlegają usunięciu z CEIDG po upływie 10 lat od dnia wykreślenia ostatniego z nich.> [3. Po upływie 10 lat od dnia złożenia wniosku, o którym mowa w art. 14 ust. 1, usunięciu podlegają dane osoby, której wniosek ten dotyczył.] <3. Po upływie 10 lat od dnia złożenia wniosku, o którym mowa w art. 14 ust. 1, usunięciu z CEIDG podlega wpis, którego ten wniosek dotyczył.> <3a. Do usunięcia z CEIDG opublikowanej informacji o spółce cywilnej przepisy ust. 2 i 2a stosuje się odpowiednio.> [4. Informacje, o których mowa w art. 5 ust. 2 pkt 13–15 i pkt 21 lit. e, usuwa się z CEIDG po otrzymaniu informacji, o których mowa w art. 26 i art. 27, a także po upływie okresu, na jaki orzeczono zakaz prowadzenia działalności gospodarczej zgłoszony do CEIDG przez sąd upadłościowy zgodnie z art. 25 pkt 1.] <4. Informacje, o których mowa w art. 5 ust. 2 pkt 13–15 i 20a, usuwa się z CEIDG po otrzymaniu informacji, o których mowa w art. 26–27a, a także po upływie okresu, na jaki orzeczono zakaz prowadzenia działalności gospodarczej zgłoszony do CEIDG przez sąd upadłościowy zgodnie z art. 25 pkt 1.> <5. Usunięcie wpisu lub informacji, o których mowa w ust. 2–4, następuje w formie czynności materialno-technicznej.>
+**Art. 49.**
+
+1. Dane i informacje zgromadzone w CEIDG nie mogą być z niej usunięte, chyba że przepisy odrębne stanowią inaczej.
+
+2. Po upływie 10 lat od dnia wykreślenia wpisu z CEIDG podlega on usunięciu z CEIDG, jeżeli przed upływem tego okresu przedsiębiorca nie złożył wniosku o wpis do CEIDG.
+
+2a. Jeżeli w CEIDG znajduje się więcej wykreślonych wpisów danego przedsiębiorcy niż jeden wpis, wpisy te podlegają usunięciu z CEIDG po upływie 10 lat od dnia wykreślenia ostatniego z nich.
+
+3. Po upływie 10 lat od dnia złożenia wniosku, o którym mowa w art. 14 ust. 1, usunięciu z CEIDG podlega wpis, którego ten wniosek dotyczył. <3a. Do usunięcia z CEIDG opublikowanej informacji o spółce cywilnej przepisy ust. 2 i 2a stosuje się odpowiednio.> [4. Informacje, o których mowa w art. 5 ust. 2 pkt 13–15 i pkt 21 lit. e, usuwa się z CEIDG po otrzymaniu informacji, o których mowa w art. 26 i art. 27, a także po upływie okresu, na jaki orzeczono zakaz prowadzenia działalności gospodarczej zgłoszony do CEIDG przez sąd upadłościowy zgodnie z art. 25 pkt 1.] <4. Informacje, o których mowa w art. 5 ust. 2 pkt 13–15 i 20a, usuwa się z CEIDG po otrzymaniu informacji, o których mowa w art. 26–27a, a także po upływie okresu, na jaki orzeczono zakaz prowadzenia działalności gospodarczej zgłoszony do CEIDG przez sąd upadłościowy zgodnie z art. 25 pkt 1.>
+
+5. Usunięcie wpisu lub informacji, o których mowa w ust. 2–4, następuje w formie czynności materialno-technicznej.
 
 **Art. 50.** (uchylony)
 
@@ -854,7 +917,7 @@ source: pdf
 
 8. Punkt przechowuje i przetwarza dokumenty oraz dane związane z realizacją zadań, o których mowa w ust. 1, 2, 5 i 7, przez okres 10 lat od dnia ich złożenia lub wprowadzenia do systemu teleinformatycznego lub przez okres dłuższy, o ile osoba, której dokumenty i dane dotyczą, wyrazi na to zgodę.
 
-9. W przypadku złożenia wniosku, o którym mowa w [ust. 2] <ust. 1 i 2>, Punkt umożliwia uiszczenie opłaty skarbowej, o ile taka jest wymagana, na rachunek właściwego organu.
+9. W przypadku złożenia wniosku, o którym mowa w ust. 1 i 2, Punkt umożliwia uiszczenie opłaty skarbowej, o ile taka jest wymagana, na rachunek właściwego organu.
 
 **Art. 53.**
 
@@ -934,7 +997,9 @@ source: pdf
 
 2. Przesłanie uwag, o których mowa w ust. 1, nie jest równoznaczne z wniesieniem wniosków, o których mowa w dziale VIII ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego.
 
-3. Minister właściwy do spraw gospodarki może przekazywać zgłaszane uwagi właściwym organom oraz publikować je w Punkcie, biorąc pod uwagę konieczność uniemożliwienia identyfikacji danych zgłaszającego je podmiotu. <DZIAŁ IIIA Przepisy epizodyczne
+3. Minister właściwy do spraw gospodarki może przekazywać zgłaszane uwagi właściwym organom oraz publikować je w Punkcie, biorąc pod uwagę konieczność uniemożliwienia identyfikacji danych zgłaszającego je podmiotu.
+
+### DZIAŁ IIIA Przepisy epizodyczne
 
 **Art. 66a.** Do dnia 31 października 2028 r. organ gminy, w przypadku gdy czynności, o których mowa w art. 8 ust. 4, wykonują upoważnieni pracownicy, jest obowiązany niezwłocznie przekazywać do CEIDG drogą elektroniczną:
 

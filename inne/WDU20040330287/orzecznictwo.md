@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 29 stycznia 2004 r. o Inspekcji Weterynaryjnej*
 
 Łącznie: **33** orzeczeń
-(pominięto 15 orzeczeń sądów rejonowych)
+(pominięto 16 orzeczeń sądów rejonowych)
 
 ## art. 3 (4)
 

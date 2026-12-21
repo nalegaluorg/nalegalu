@@ -8,7 +8,7 @@ pos: 2659
 act_type: Rozporządzenie
 status: obowiązujący
 domain: null
-source: "isap-pdf"
+source: pdf
 ---
 
 # DZIENNIK USTAW RZECZYPOSPOLITEJ  POLSKIEJ Warszawa, dnia 8 grudnia 2023 r.
@@ -28,6 +28,7 @@ source: "isap-pdf"
 Poz. 2659 2659 ROZPORZĄDZENIE MINISTRA INFRASTRUKTURY1) z dnia 24 listopada 2023 r.
 w sprawie egzaminowania osób ubiegających się o uprawnienia do kierowania pojazdami, szkolenia, egzaminowania i uzyskiwania uprawnień przez egzaminatorów oraz wzorów dokumentów stosowanych w tych sprawach2) Na podstawie art. 66 ust. 1 pkt 1–5, 7 i 8 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami (Dz. U. z 2023 r.
 poz. 622, 1123, 1234, 1312, 1560 i 1872) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
 1) szczegółowe wymagania w stosunku do jednostek przeprowadzających egzaminy państwowe dotyczące wyposażenia, warunków lokalowych oraz placu manewrowego z uwzględnieniem odpowiednio wymagań określonych w art. 28 ust. 2 pkt 1 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami;
 2) szczegółowy program kursu kwalifikacyjnego;
 3) ramowy program 3-dniowych warsztatów doskonalenia zawodowego dla egzaminatorów;
@@ -42,7 +43,8 @@ d) prowadzenia dokumentacji przez wojewódzki ośrodek ruchu drogowego;
 1) Minister Infrastruktury kieruje działem administracji rządowej – transport, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 18 listopada 2019 r. w sprawie szczegółowego zakresu działania Ministra Infrastruktury (Dz. U. z 2021 r. poz. 937).
 2) Niniejsze rozporządzenie w zakresie swojej regulacji wdraża dyrektywę 2006/126/WE Parlamentu Europejskiego i Rady z dnia 20 grudnia 2006 r. w sprawie praw jazdy (przekształcenie) (Dz. Urz. UE L 403 z 30.12.2006, str. 18, Dz. Urz. UE L 223 z 26.08.2009, str. 31, Dz. Urz. UE L 314 z 29.11.2011, str. 31, Dz. Urz. UE L 321 z 20.11.2012, str. 54, Dz. Urz. UE L 158 z 10.06.2013, str. 356, Dz. Urz. UE L 261 z 03.10.2013, str. 29, Dz. Urz. UE L 194 z 02.07.2014, str. 10, Dz. Urz. UE L 107 z 25.04.2015, str. 68, Dz. Urz.
 UE L 126 z 14.05.2016, str. 85, Dz. Urz. UE L 183 z 08.07.2016, str. 59, Dz. Urz. UE L 112 z 02.05.2018, str. 29, Dz. Urz. UE L 165 z 02.07.2018, str. 35 oraz Dz. Urz. UE L 141 z 05.05.2020, str. 9).
-Dziennik Ustaw – 2 – Poz. 2659 ﻿ § 2. Ilekroć w rozporządzeniu jest mowa o:
+Dziennik Ustaw – 2 – Poz. 2659 ﻿
+§ 2. Ilekroć w rozporządzeniu jest mowa o:
 1) ustawie – rozumie się przez to ustawę z dnia 5 stycznia 2011 r. o kierujących pojazdami;
 2) pozwoleniu – rozumie się przez to pozwolenie na kierowanie tramwajem, o którym mowa w art. 7 ust. 1 pkt 1 ustawy;
 3) ośrodku egzaminowania – rozumie się przez to wojewódzki ośrodek ruchu drogowego, o którym mowa w art. 56 ustawy;
@@ -58,6 +60,7 @@ Dziennik Ustaw – 2 – Poz. 2659 ﻿ § 2. Ilekroć w rozporządzeniu jest m
 13)	 operatorze – rozumie się przez to osobę zatrudnioną w ośrodku egzaminowania, która została upoważniona przez dyrektora do przetwarzania danych osobowych w celu obsługi systemu teleinformatycznego ośrodka egzaminowania lub wprowadzania danych do tego systemu;
 14)	 egzaminatorze nadzorującym – rozumie się przez to egzaminatora zatrudnionego w ośrodku egzaminowania, posiadającego uprawnienia do przeprowadzania egzaminów w zakresie wszystkich kategorii praw jazdy oraz co najmniej 2-letnie doświadczenie w przeprowadzaniu egzaminów w zakresie prawa jazdy kategorii A, B, C, C+E i D, który kontroluje i ocenia przebieg egzaminów oraz udziela wyjaśnień na uwagi wnoszone przez osoby egzaminowane;
 15)	 koordynatorze – rozumie się przez to osobę zatrudnioną w ośrodku egzaminowania, która koordynuje pracę egzaminatorów oraz została upoważniona przez dyrektora do przetwarzania danych osobowych w celu przygotowywania i aktualizowania planu egzaminów, o którym mowa w § 13 ust. 1 pkt 1 lit. a, oraz z upoważnienia dyrektora nadzoruje realizację zatwierdzonego planu egzaminów.
+§ 3. 1. Ośrodek egzaminowania posiada:
 1) co najmniej:
 a) pomieszczenie do przechowywania dokumentacji związanej z przeprowadzaniem egzaminów,
 b) pomieszczenie przeznaczone do zapisywania osób na egzamin i administrowania danymi,
@@ -100,7 +103,8 @@ c) komputerowe urządzenie egzaminacyjne dla każdej osoby egzaminowanej.
 1) wyposaża się w sieć trakcyjną i torowisko umożliwiające realizację zadań wchodzących w skład tej części egzaminu;
 2) wyłącza się, na czas przeprowadzania egzaminów, z ruchu dla pojazdów innych niż pojazdy egzaminacyjne wykorzystywane do przeprowadzania tych egzaminów;
 3) wydziela się oznakowaniem od pozostałej części zajezdni lub torowiska – na czas przeprowadzania egzaminów.
-Dziennik Ustaw – 4 – Poz. 2659 ﻿ § 7. 1. Urządzenie, o którym mowa w art. 54 ust. 1 ustawy:
+Dziennik Ustaw – 4 – Poz. 2659 ﻿
+§ 7. 1. Urządzenie, o którym mowa w art. 54 ust. 1 ustawy:
 1) rejestruje co najmniej obraz widoczny do przodu przez przednią szybę pojazdu egzaminacyjnego (kamera o kącie widzenia 45° lub więcej); obraz zapisywany zawiera opis składający się z daty, godziny przeprowadzanego egzaminu oraz numeru rejestracyjnego pojazdu egzaminacyjnego; w przypadku braku możliwości umieszczenia numeru rejestracyjnego pojazdu dopuszcza się podanie przez egzaminatora numeru rejestracyjnego ustnie przed rozpoczęciem egzaminu;
 2) rejestruje dźwięk w pojeździe równolegle z rejestracją obrazu;
 3) uniemożliwia ingerencję w zapis na informatycznym nośniku danych;
@@ -117,6 +121,7 @@ Dziennik Ustaw – 4 – Poz. 2659 ﻿ § 7. 1. Urządzenie, o którym mowa w�
 1) informuje o tym fakcie właściwego marszałka województwa w celu sprawdzenia, czy nie zachodzą przesłanki, o których mowa w art. 72 ust. 1 ustawy, albo
 2) występuje do właściwego marszałka województwa z wnioskiem, o którym mowa w art. 72 ust. 2 pkt 2 ustawy, jeżeli stwierdzi, że zaistniały przesłanki, o których mowa w art. 72 ust. 1 ustawy.
 § 8. Ośrodek egzaminowania prowadzi ewidencję osób egzaminowanych, planów egzaminów, wyników egzaminów i protokołów egzaminacyjnych, korzystając z systemu teleinformatycznego ośrodka egzaminowania.
+§ 9. 1. Egzamin jest przeprowadzany w ośrodku egzaminowania.
 2. Przepisu ust. 1 nie stosuje się do części praktycznej egzaminu przeprowadzanej w ruchu drogowym, w tym w zakresie pozwolenia, a także do egzaminu w zakresie prawa jazdy kategorii AM.
 3. Zadania egzaminacyjne, kryteria oceny wykonania tych zadań oraz zachowania osoby egzaminowanej mogące skutkować przerwaniem egzaminu określa załącznik nr 1 do rozporządzenia.
 § 10. 1. Osoby egzaminowane ubiegające się o uprawnienie do kierowania pojazdem w zakresie:
@@ -239,7 +244,8 @@ f) nie zapewniła stroju ochronnego, o którym mowa w § 13 ust. 1 pkt 3;
 5) stwierdził awarię urządzenia rejestrującego uniemożliwiającą rejestrację przebiegu części praktycznej egzaminu, a nie ma możliwości przeprowadzenia części praktycznej egzaminu pojazdem wyposażonym w sprawne urządzenie rejestrujące;
 6) pojazd, o którym mowa w art. 53 ust. 4a ustawy, nie spełnia wymagań określonych w art. 24 oraz nie posiada urządzenia, o którym mowa w art. 54 ust. 1 ustawy.
 2. Osoba egzaminowana nie wnosi kolejnej opłaty za egzamin w przypadkach, o których mowa w ust. 1 pkt 4 i 5.
-Dziennik Ustaw – 10 – Poz. 2659 ﻿ § 16. 1. Egzaminator przerywa egzamin:
+Dziennik Ustaw – 10 – Poz. 2659 ﻿
+§ 16. 1. Egzaminator przerywa egzamin:
 1) jeżeli zaistniały przesłanki, o których mowa w art. 52 ust. 2 ustawy;
 2) jeżeli wystąpiły okoliczności określone w tabeli nr 9 załącznika nr 1 do rozporządzenia, a zachowanie osoby zdającej zagrażało bezpośrednio życiu i zdrowiu uczestników ruchu drogowego;
 3) jeżeli zaistniały przesłanki określone w art. 50 ust. 2 lub 3 ustawy;
@@ -280,6 +286,7 @@ Dziennik Ustaw – 10 – Poz. 2659 ﻿ § 16. 1. Egzaminator przerywa egzamin:
 7) dyrektor i osoby przez niego upoważnione,
 8) w przypadku egzaminu w zakresie pozwolenia – druga osoba przystępująca do egzaminu – pod warunkiem, że ich obecność nie zakłóca i nie utrudnia przebiegu egzaminu.
 4. W przypadku osoby z dysleksją, posiadającej opinię poradni psychologiczno-pedagogicznej, dopuszcza się przygotowanie dla tej osoby przez ośrodek egzaminowania indywidualnego egzaminu w zakresie części teoretycznej, w którym uczestniczyć będzie egzaminator prowadzący egzamin oraz inny egzaminator wyznaczony przez koordynatora lub egzaminatora nadzorującego. Egzaminator wyznaczony przez koordynatora lub egzaminatora nadzorującego czyta osobie egzaminowanej treść pytań i odpowiedzi wyświetlane na monitorze komputera. Pozostałe zasady przeprowadzania tego egzaminu nie ulegają zmianie.
+§ 19. 1. Część teoretyczna egzaminu jest przeprowadzana:
 1) w formie określonej w art. 51 ust. 2 pkt 1 ustawy, z wykorzystaniem systemu teleinformatycznego ośrodka egzaminowania, przy użyciu pytań składających się ze scenariuszy, wizualizacji i opisów;
 2) w sali, o której mowa w § 3 ust. 1 pkt 1 lit. d.
 2. Część teoretyczną egzaminu przeprowadza się dla maksymalnie 20 osób egzaminowanych jednocześnie.
@@ -320,7 +327,8 @@ o języku migowym i innych środkach komunikowania się, na przeczytanie:
 2. Po wykonaniu czynności, o których mowa w ust. 1, egzaminator rozpoczynając egzamin:
 1) uruchamia komputerowe urządzenie egzaminacyjne;
 2) czuwa nad prawidłowym przebiegiem egzaminu.
-Dziennik Ustaw – 13 – Poz. 2659 ﻿ § 22. 1. Po zakończeniu części teoretycznej egzaminu egzaminator na wniosek osoby egzaminowanej, przy użyciu systemu teleinformatycznego ośrodka egzaminowania:
+Dziennik Ustaw – 13 – Poz. 2659 ﻿
+§ 22. 1. Po zakończeniu części teoretycznej egzaminu egzaminator na wniosek osoby egzaminowanej, przy użyciu systemu teleinformatycznego ośrodka egzaminowania:
 1) dokonuje wydruku wyników tej części egzaminu w postaci arkusza zawierającego:
 a) nazwisko i imię osoby egzaminowanej,
 b) numer identyfikujący profil kandydata na kierowcę, numer PESEL osoby egzaminowanej albo imię i nazwisko oraz datę urodzenia – jeżeli osoba nie posiada numeru PESEL,
@@ -330,6 +338,7 @@ e) liczbę błędów – oddzielnie dla każdej kategorii prawa jazdy lub pozwol
 f) wynik egzaminu – oddzielnie dla każdej kategorii prawa jazdy lub pozwolenia, wraz z podaniem sumy uzyskanych punktów;
 2) przedstawia tej osobie do wglądu pytania egzaminacyjne wraz z informacją o brzmieniu odpowiedzi prawidłowych – dotyczy osób, które uzyskały negatywny wynik z części teoretycznej egzaminu.
 2. Arkusz, o którym mowa w ust. 1 pkt 1, przekazuje się osobie egzaminowanej.
+§ 23. 1. Część praktyczna egzaminu polega na:
 1) wykonaniu na placu manewrowym zadań określonych:
 a) dla prawa jazdy kategorii AM, A1, A2, A, B1 lub B w tabeli nr 1 załącznika nr 1 do rozporządzenia – zgodnie z techniką kierowania pojazdem i kryteriami oceny określonymi w tabeli nr 3 załącznika nr 1 do rozporządzenia,
 b) dla pozwolenia w poz. 1 tabeli nr 4 załącznika nr 1 do rozporządzenia oraz dwóch losowo wybranych zadań określonych w poz. 2–5 tabeli nr 4 załącznika nr 1 do rozporządzenia – zgodnie z techniką kierowania pojazdem i kryteriami oceny określonymi w tabeli nr 5 załącznika nr 1 do rozporządzenia,
@@ -340,7 +349,8 @@ b) w czasie nie krótszym niż określono w tabeli nr 7 załącznika nr 1 do
 3) w przypadku egzaminu przeprowadzanego w zakresie prawa jazdy kategorii B1, B lub pozwolenia egzaminator może zakończyć egzamin po upływie 25 minut, jeżeli zostały wykonane wszystkie wymagane zadania egzaminacyjne, a wynik egzaminu jest pozytywny.
 2. Osoba ubiegająca się o uprawnienie do kierowania pojazdami wynikające z art. 6 ust. 1 pkt 6 lit. c ustawy podczas części praktycznej egzaminu wykonuje zadania określone dla prawa jazdy kategorii B+E w sposób określony dla tej kategorii prawa jazdy.
 3. Osoba egzaminowana w zakresie prawa jazdy kategorii AM czterokołowcem lekkim lub motorowerem trójkołowym podczas części praktycznej egzaminu wykonuje zadania określone dla prawa jazdy kategorii B1 w sposób określony dla tej kategorii z zachowaniem czasu i miejsca przeprowadzania egzaminu określonego dla prawa jazdy kategorii AM.
-Dziennik Ustaw – 14 – Poz. 2659 ﻿ § 24. 1. Osoby egzaminowane w zakresie pozwolenia w ramach części praktycznej egzaminu przeprowadzanej w ruchu drogowym wykonują możliwe do zrealizowania ze względu na położenie torowiska i sieci trakcyjnej zadania określone w tabeli nr 8 załącznika nr 1 do rozporządzenia.
+Dziennik Ustaw – 14 – Poz. 2659 ﻿
+§ 24. 1. Osoby egzaminowane w zakresie pozwolenia w ramach części praktycznej egzaminu przeprowadzanej w ruchu drogowym wykonują możliwe do zrealizowania ze względu na położenie torowiska i sieci trakcyjnej zadania określone w tabeli nr 8 załącznika nr 1 do rozporządzenia.
 2. Osoby egzaminowane w zakresie prawa jazdy kategorii AM i T wykonują w ramach części praktycznej egzaminu przeprowadzanej w ruchu drogowym możliwe do zrealizowania ze względu na położenie miejsca przeprowadzania tej części egzaminu oraz ze względu na bezpieczeństwo osoby egzaminowanej zadania egzaminacyjne określone w tabeli nr 6 załącznika nr 1 do rozporządzenia – zgodnie z przepisami ruchu drogowego i techniką kierowania pojazdem.
 § 25. Zadania egzaminacyjne przeprowadzane w ramach części praktycznej egzaminu w zakresie prawa jazdy kategorii AM określa egzaminator prowadzący egzamin w zależności od miejsca, w którym jest przeprowadzany ten egzamin.
 § 26. Przed rozpoczęciem części praktycznej egzaminu egzaminator:
@@ -387,6 +397,7 @@ wysokość tyczki wynosi co najmniej 1,5 m dla tyczek stosowanych na stanowiska
 3) mogą posiadać wewnętrzną linię ograniczającą pas w postaci linii przerywanej;
 4) wyposaża się w krawężnik o wysokości 15 cm umieszczony na krawędzi jezdni, w sposób uniemożliwiający jego przesunięcie – dotyczy zadania określonego w poz. 5 tabeli nr 1 załącznika nr 1 do rozporządzenia.
 Dziennik Ustaw – 16 – Poz. 2659 ﻿
+§ 30. 1. Wyniki poszczególnych części egzaminu oddzielnie dla każdej kategorii prawa jazdy lub pozwolenia:
 1) egzaminator wpisuje do listy osób zakwalifikowanych na egzamin bezpośrednio po zakończeniu dla określonej osoby egzaminu, przez umieszczenie w odpowiednich rubrykach litery lub cyfry:
 a) „P” – jeżeli wynik jest pozytywny,
 b) „N” – jeżeli wynik jest negatywny,
@@ -404,7 +415,8 @@ d) „78” – jeżeli egzamin był przeprowadzony pojazdem z automatyczną sk
 1) określonym w art. 57 i w art. 67 ust. 1 pkt 9 ustawy oraz w przypadku awarii systemu teleinformatycznego, pojazdu, urządzenia rejestrującego lub wystąpienia innej przyczyny nieleżącej po stronie osoby egzaminowanej uniemożliwiającej przeprowadzanie egzaminu – przyjmuje się, iż osoba nie przystąpiła do egzaminu; osoba egzaminowana nie wnosi kolejnej opłaty za egzamin;
 2) niezapewnienia pojazdu w przypadkach, o których mowa odpowiednio w art. 54 ust. 5 pkt 1 lub 2 ustawy, lub stroju ochronnego, o którym mowa w § 13 ust. 1 pkt 3, lub wskazanego przez osobę egzaminowaną tłumacza, o którym mowa w § 13 ust. 1 pkt 4 – przyjmuje się, iż osoba nie przystąpiła do egzaminu;
 3) przystąpienia do egzaminu osoby określonej w art. 50 ust. 2 lub 3 ustawy lub znajdującej się w stanie nietrzeźwości, w stanie po użyciu alkoholu lub środka działającego podobnie do alkoholu, oraz w przypadku niezgłoszenia się na egzamin w wyznaczonym terminie przez osobę skierowaną na egzamin w trybie art. 99 ust. 1 pkt 1 ustawy – przyjmuje się, iż osoba uzyskała negatywny wynik egzaminu.
-Dziennik Ustaw – 17 – Poz. 2659 ﻿ § 34. 1. Po zakończeniu egzaminu dla osób umieszczonych na liście osób zakwalifikowanych na egzamin, egzaminator przekazuje tę listę koordynatorowi.
+Dziennik Ustaw – 17 – Poz. 2659 ﻿
+§ 34. 1. Po zakończeniu egzaminu dla osób umieszczonych na liście osób zakwalifikowanych na egzamin, egzaminator przekazuje tę listę koordynatorowi.
 2. Po przeprowadzeniu wszystkich egzaminów w danym dniu sporządza się w tym dniu protokół egzaminacyjny według wzoru określonego w załączniku nr 7 do rozporządzenia, umieszczając w odpowiednich rubrykach litery lub cyfry, o których mowa w § 30 ust. 1 pkt 1.
 3. Przyczynę przerwania lub nieprzeprowadzenia egzaminu opisuje się w protokole egzaminacyjnym.
 4. Dyrektor zatwierdza protokół egzaminacyjny, o którym mowa w ust. 2, najpóźniej następnego dnia roboczego po dniu, w którym został sporządzony.
@@ -439,9 +451,11 @@ Dziennik Ustaw – 18 – Poz. 2659 ﻿
 6. W przypadku, gdy niemożliwe jest przekazanie w postaci elektronicznej informacji i załączników określonych w ust. 4 i 5 przez ośrodek egzaminowania do właściwego organu wydającego pozwolenie wojskowe dla żołnierza dzsw, przekazanie tej informacji i załączników przez ośrodek egzaminowania do tego organu następuje w postaci papierowej za pośrednictwem operatora pocztowego w rozumieniu art. 3 pkt 12 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe.
 § 40. 1. W przypadku osoby egzaminowanej w zakresie prawa jazdy kategorii AM, A1, A2, A, B1, B, B+E lub T egzaminator bezpośrednio po zakończeniu tego egzaminu aktualizuje profil kandydata na kierowcę, zgodnie z art. 10c ustawy.
 2. W przypadku zmiany przez egzaminatora wyniku egzaminu w zakresie kategorii AM, A1, A2, A, B1, B, B+E lub T egzaminator bezpośrednio po dokonaniu zmiany aktualizuje profil kandydata na kierowcę, zgodnie z art. 10c ustawy.
+§  41. Warunkiem przeprowadzenia kursu kwalifikacyjnego dla kandydatów na egzaminatorów, o  którym mowa w art. 58 ust. 1 pkt 6 ustawy, jest potwierdzenie posiadania specjalistycznej wiedzy przez osoby prowadzące wykłady i ćwiczenia w zakresie przedmiotów:
 1) „Przepisy ruchu drogowego”, „Zasady prowadzenia egzaminu państwowego oraz etyka zawodu egzaminatora” – przez udokumentowanie posiadania doświadczenia pedagogicznego, uprawnień egzaminatora w zakresie objętym nauczaniem oraz co najmniej 3-letniej praktyki zawodowej w egzaminowaniu kandydatów na kierowców lub motorniczych;
 2) „Technika kierowania i  obsługi pojazdu” – przez udokumentowanie posiadania doświadczenia pedagogicznego, uprawnień instruktora lub egzaminatora w zakresie objętym nauczaniem, co najmniej 3-letniej praktyki zawodowej w szkoleniu lub egzaminowaniu kandydatów na kierowców lub motorniczych.
-Dziennik Ustaw – 19 – Poz. 2659 ﻿ § 42. 1. Ośrodek egzaminowania, przyjmując kandydata na egzaminatora lub egzaminatora na kurs kwalifikacyjny dla kandydatów na egzaminatorów:
+Dziennik Ustaw – 19 – Poz. 2659 ﻿
+§ 42. 1. Ośrodek egzaminowania, przyjmując kandydata na egzaminatora lub egzaminatora na kurs kwalifikacyjny dla kandydatów na egzaminatorów:
 1) zapoznaje go ze stosowanym na kursie regulaminem wewnętrznym zatwierdzonym przez dyrektora;
 2) sprawdza, czy spełnia on wymogi, o których mowa w art. 58 ust. 1 pkt 1–5, 8 i 9 ustawy;
 3) rejestruje go przed rozpoczęciem zajęć teoretycznych w:
@@ -574,6 +588,7 @@ e) dziesięciokrotne przeprowadzenie części praktycznej egzaminu w zakresie o
 § 45. 1. Ośrodek egzaminowania przechowuje książkę ewidencji osób szkolonych przez okres 10 lat od daty dokonania w niej ostatniego wpisu, a następnie archiwizuje.
 2. W razie utraty książki, o której mowa w ust. 1, lub zniszczenia w stopniu powodującym jej nieczytelność, podlega ona każdorazowo odtworzeniu w zakresie posiadanych przez ośrodek egzaminowania kart przeprowadzonych zajęć.
 3. Dzienniki lekcyjne i karty przeprowadzonych zajęć przechowuje się przez okres 10 lat od dnia dokonania w nich ostatniego wpisu, a następnie archiwizuje.
+§ 46. 1. Ramowy program 3-dniowych warsztatów doskonalenia zawodowego egzaminatorów obejmuje zajęcia teoretyczne oraz zajęcia praktyczne.
 2. Zajęcia teoretyczne obejmują co najmniej następujące tematy:
 1) utrwalenie i uzupełnienie wiedzy w zakresie tematyki określonej w § 43 ust. 1 tabela nr 1 poz. 1–4;
 2) omówienie najczęstszych błędów popełnianych przez egzaminatorów i osoby egzaminowane podczas przeprowadzania egzaminu.
@@ -599,6 +614,7 @@ Dziennik Ustaw – 25 – Poz. 2659 ﻿
 8) imię i nazwisko oraz podpis dyrektora, który wystawił zaświadczenie;
 9) datę wystawienia zaświadczenia;
 10)	 kategorie uprawnień w zakresie których przeprowadzone były warsztaty doskonalące.
+§ 49. Komisja weryfikacyjna, o której mowa w art. 64 ust. 1 ustawy, przeprowadza egzamin weryfikacyjny dla grup nie mniejszych niż 20 i nie większych niż 40 osób. Przepis nie dotyczy egzaminów w zakresie pozwolenia na kierowanie tramwajem.
 § 50. 1. Egzamin weryfikacyjny składa się z części:
 1) teoretycznej – obejmującej sprawdzenie znajomości wybranych zagadnień z przepisów ruchu drogowego, zagadnień dotyczących techniki kierowania i obsługi pojazdu, techniki i taktyki jazdy, zasad przeprowadzania egzaminu, etyki zawodu egzaminatora oraz bezpieczeństwa ruchu drogowego – przeprowadzanej w formie testu;
 2) praktycznej – obejmującej sprawdzenie umiejętności wykonywania i oceny wykonania zadań egzaminacyjnych, realizowanej na placu manewrowym i w ruchu drogowym.
@@ -670,6 +686,7 @@ Dziennik Ustaw – 28 – Poz. 2659 ﻿
 3) najechanie albo potrącenie pachołka lub tyczki – w przypadku kandydata na egzaminatora kierującego pojazdem;
 4) ruszenie tramwajem w niewłaściwym kierunku – w przypadku kandydata na egzaminatora kierującego pojazdem.
 § 58. Jeżeli osoba egzaminowana uzyskała negatywny wynik z części teoretycznej lub praktycznej egzaminu weryfikacyjnego albo nie zgłosiła się na egzamin, przewodniczący komisji wyznacza kolejny termin egzaminu po wcześniejszym zgłoszeniu tej osoby przez właściwy organ ewidencyjny i uiszczeniu przez nią opłaty za egzamin.
+§ 59. Właściwy organ ewidencyjny, wpisując osobę do ewidencji egzaminatorów:
 1) nadaje jej numer uprawnień, składający się z 5 znaków, z tym że:
 a) pierwszy znak od lewej jest wyróżnikiem województwa ustalonym w przepisach w sprawie rejestracji i oznaczania pojazdów,
 b) pozostałe cztery znaki są numerem porządkowym w ewidencji egzaminatorów;
@@ -685,6 +702,7 @@ d) A, wpisuje jej z urzędu uprawnienia do egzaminowania odpowiednio w zakresi
 3. Legitymacja podlega zwrotowi w przypadku rozwiązania z egzaminatorem umowy o pracę.
 4. Dyrektor po wydaniu legitymacji przekazuje właściwemu dla egzaminatora organowi prowadzącemu ewidencję egzaminatorów, o którym mowa w art. 58 ust. 2 ustawy, informację o numerze wydanej legitymacji oraz jej terminie ważności.
 Dziennik Ustaw – 29 – Poz. 2659 ﻿
+§ 61. Osoby zatrudnione na stanowisku egzaminatora nadzorującego lub takie, którym powierzono wykonywanie tej funkcji przed dniem wejścia w życie rozporządzenia, uważa się za spełniające wymagania określone w rozporządzeniu.
 § 62. 1. Dotychczasowe numery uprawnień egzaminatorów oraz wydane legitymacje egzaminatorów zachowują ważność przez okres na jaki zostały wydane.
 2. Zaświadczenia o ukończeniu kursu kwalifikacyjnego wydane przed dniem wejścia w życie rozporządzenia zachowują ważność.
 § 63. 1. Wnioski o wyznaczenie terminu egzaminu państwowego oraz wnioski o wpis do ewidencji egzaminatorów sporządzone według wzorów określonych w przepisach dotychczasowych mogą być składane do dnia 1 lipca 2024 r.
@@ -694,7 +712,7 @@ Dziennik Ustaw – 29 – Poz. 2659 ﻿
 § 64. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2024 r.6) Minister Infrastruktury: A. Adamczyk
 6) Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Infrastruktury z dnia 28 czerwca 2019 r. w sprawie egzaminowania osób ubiegających się o uprawnienia do kierowania pojazdami, szkolenia, egzaminowania i uzyskiwania uprawnień przez egzaminatorów oraz wzorów dokumentów stosowanych w tych sprawach (Dz. U. poz. 1206, z 2021 r. poz. 1426 oraz z 2023 r.
 poz. 1531), które traci moc z dniem wejścia w życie niniejszego rozporządzenia zgodnie z art. 7 ust. 2 ustawy z dnia 4 listopada 2022 r. o zmianie ustawy – Prawo o ruchu drogowym oraz ustawy o kierujących pojazdami (Dz. U. poz. 2589).
-Dziennik Ustaw – 30 – Poz. 2659 ﻿ Załączniki do rozporządzenia Ministra Infrastruktury z dnia 24 listopada 2023 r. (Dz. U. poz. 2659) Załącznik nr 1 ZADANIA EGZAMINACYJNE, KRYTERIA OCENY WYKONANIA TYCH ZADAŃ ORAZ ZACHOWANIA OSOBY EGZAMINOWANEJ MOGĄCE SKUTKOWAĆ PRZERWANIEM EGZAMINU TABELA NR 1 WŽǌ͘ ĂĚĂŶŝĂĞŐǌĂŵŝŶĂĐǇũŶĞ <ĂƚĞŐŽƌŝĞƉƌĂǁĂũĂǌĚǇ 1 Przygotowanie do jazdy, sprawdzenie stanu technicznego podstawowych elementów pojazdu odpowiedzialnych bezpośrednio za bezpieczeństwo jazdy.
+Dziennik Ustaw – 30 – Poz. 2659 ﻿ Załączniki do rozporządzenia Ministra Infrastruktury z dnia 24 listopada 2023 r. (Dz. U. poz. 2659) Załącznik nr 1 ZADANIA EGZAMINACYJNE, KRYTERIA OCENY WYKONANIA TYCH ZADAŃ ORAZ ZACHOWANIA OSOBY EGZAMINOWANEJ MOGĄCE SKUTKOWAĆ PRZERWANIEM EGZAMINU TABELA NR 1 WŽǌ͘  ĂĚĂŶŝĂĞŐǌĂŵŝŶĂĐǇũŶĞ <ĂƚĞŐŽƌŝĞƉƌĂǁĂũĂǌĚǇ 1 Przygotowanie do jazdy, sprawdzenie stanu technicznego podstawowych elementów pojazdu odpowiedzialnych bezpośrednio za bezpieczeństwo jazdy.
 AM, A1, A2, A, B1, B, B+E, C1, C1+E, C, C+E, D1, D1+E, D, D+E, T 2 Ruszanie z miejsca oraz jazda pasem ruchu do przodu i do tyłu.
 Rysunek nr 1.
 AM*, B1, B, B+E, C1, C1+E, C, C+E, D1, D1+E, D, D+E, T 3 Parkowanie skośne (wjazd przodem – wyjazd tyłem).
@@ -1017,27 +1035,27 @@ Wnioskuję również o: - przeprowadzenie części praktycznej egzaminu pojazdem
 3) W przypadku przekazania wniosku w postaci papierowej dołącza się oryginał zaświadczenia i poświadczone za zgodność z oryginałem kopie orzeczeń, o których mowa w pkt 2 i 3.
 4) Kwalifikowany podpis elektroniczny, podpis zaufany albo podpis osobisty lub w przypadku przekazania dokumentu w postaci papierowej – podpis własnoręczny.
 
-#### Rozdział 1 Przepisy ogólne § 1. Rozporządzenie określa:
+#### Rozdział 1 Przepisy ogólne
 
-#### Rozdział 2 Ośrodek egzaminowania § 3. 1. Ośrodek egzaminowania posiada:
+#### Rozdział 2 Ośrodek egzaminowania
 
-#### Rozdział 3 Egzamin § 9. 1. Egzamin jest przeprowadzany w ośrodku egzaminowania.
+#### Rozdział 3 Egzamin
 
-#### Rozdział 4 Warunki i tryb przeprowadzania części teoretycznej egzaminu § 19. 1. Część teoretyczna egzaminu jest przeprowadzana:
+#### Rozdział 4 Warunki i tryb przeprowadzania części teoretycznej egzaminu
 
-#### Rozdział 5 Warunki i tryb przeprowadzania części praktycznej egzaminu § 23. 1. Część praktyczna egzaminu polega na:
+#### Rozdział 5 Warunki i tryb przeprowadzania części praktycznej egzaminu
 
-#### Rozdział 6 Wynik egzaminu § 30. 1. Wyniki poszczególnych części egzaminu oddzielnie dla każdej kategorii prawa jazdy lub pozwolenia:
+#### Rozdział 6 Wynik egzaminu
 
-#### Rozdział 7 Kurs kwalifikacyjny dla kandydatów na egzaminatorów §  41. Warunkiem przeprowadzenia kursu kwalifikacyjnego dla kandydatów na egzaminatorów, o  którym mowa w art. 58 ust. 1 pkt 6 ustawy, jest potwierdzenie posiadania specjalistycznej wiedzy przez osoby prowadzące wykłady i ćwiczenia w zakresie przedmiotów:
+#### Rozdział 7 Kurs kwalifikacyjny dla kandydatów na egzaminatorów
 
-#### Rozdział 8 Warsztaty doskonalenia zawodowego egzaminatorów § 46. 1. Ramowy program 3-dniowych warsztatów doskonalenia zawodowego egzaminatorów obejmuje zajęcia teoretyczne oraz zajęcia praktyczne.
+#### Rozdział 8 Warsztaty doskonalenia zawodowego egzaminatorów
 
-#### Rozdział 9 Egzamin weryfikacyjny § 49. Komisja weryfikacyjna, o której mowa w art. 64 ust. 1 ustawy, przeprowadza egzamin weryfikacyjny dla grup nie mniejszych niż 20 i nie większych niż 40 osób. Przepis nie dotyczy egzaminów w zakresie pozwolenia na kierowanie tramwajem.
+#### Rozdział 9 Egzamin weryfikacyjny
 
-#### Rozdział 10 Dokumenty stwierdzające uprawnienia egzaminatorów § 59. Właściwy organ ewidencyjny, wpisując osobę do ewidencji egzaminatorów:
+#### Rozdział 10 Dokumenty stwierdzające uprawnienia egzaminatorów
 
-#### Rozdział 11 Przepisy przejściowe i końcowe § 61. Osoby zatrudnione na stanowisku egzaminatora nadzorującego lub takie, którym powierzono wykonywanie tej funkcji przed dniem wejścia w życie rozporządzenia, uważa się za spełniające wymagania określone w rozporządzeniu.
+#### Rozdział 11 Przepisy przejściowe i końcowe
 
 ## Załącznik nr 2 — WZÓR WNIOSKU O WYZNACZENIE TERMINU EGZAMINU PRZED WYDANIEM POZWOLENIA WOJSKOWEGO Dziennik Ustaw – 45 – Poz. 2659 ﻿ format A5, układ pionowy …………….………………………………………                       ……………………………………………… (nazwa ośrodka egzaminowania i adres )                                                   (miejscowość i data) ZAŚWIADCZENIE NR ………………/………….1) Poświadczam przyjęcie dokumentów od Pana/Pani ..………………..………………………………………….
 
@@ -1368,7 +1386,7 @@ q) oświetlenia wnętrza wagonu;
 2) właściwe ustawienie zwrotnicy i odpowiedni najazd na iglicę zwrotnic.
 4 4 Właściwa kolejność wykonywania czynności umożliwiających jazdę jednym sprawnym wagonem lub przy wykorzystaniu jednej z grup silników.
 5 5 Zatrzymanie wagonu w odpowiednim miejscu na stanowisku postojowym oraz jego zabezpieczenie na okres postoju.
-Dziennik Ustaw – 63 – Poz. 2659 ﻿ &ŽƌŵĂƚ͗ϭϬ͕ϱǆϭϰ͕ϴŵŵ;ϲͿ AWERS  Załącznik nr 12 WZÓR LEGITYMACJI EGZAMINATORA Dziennik Ustaw – 64 – Poz. 2659 ﻿ REWERS Opis:
+Dziennik Ustaw – 63 – Poz. 2659 ﻿ &ŽƌŵĂƚ͗ ϭϬ͕ ϱǆϭϰ͕ ϴŵŵ;ϲͿ AWERS  Załącznik nr 12 WZÓR LEGITYMACJI EGZAMINATORA Dziennik Ustaw – 64 – Poz. 2659 ﻿ REWERS Opis:
 1. Awers i rewers: blankiet legitymacji egzaminatora jest wykonanyna papierze ogramaturze 120 g/mϮ.
 2. Zabezpieczenia zastosowane w papierze: - papier zabezpieczony chemicznie, niewykazujący luminescencji w promieniowaniu ultrafioletowym, - dwutonowy, bieżący znak wodny, - włókna zabezpieczające widoczne w świetle widzialnym oraz aktywne w promieniowaniu ultrafioletowym, - losowo rozmieszczone drobiny niewidoczne w świetle widzialnym i wykazujące luminescencję wpromieniowaniu ultrafioletowym typu „gwiezdny pył” („gwieździste niebo”).
 3. Zabezpieczenia zastosowane w druku: - tło giloszowe wykonane w technice druku irysowego z elementami reliefu, - element graficzny wykonany farbą irydyscentną, - elementy graficzne wykonane farbą aktywną w promieniowaniu ultrafioletowym, - mikrodruki.

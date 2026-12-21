@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 30 lipca 2015 r. w sprawie ogłoszenia jednolitego tekstu ustawy o rolniczych badaniach rynkowych
 
+*USTAWA z dnia 30 marca 2001 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2015 poz. 1160 |
@@ -22,21 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2015-07-30 |
 | Data wydania | 2015-08-13 |
-| Ostatnia zmiana | 2024-03-14 |
+| Ostatnia zmiana | 2026-09-09 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20150001160) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2015/1160/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2011 r. Nr 197, poz. 1172 i Nr 232, poz. 1378 oraz z 2015 r. poz. 1045) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 30 marca 2001 r. o rolniczych badaniach rynkowych (Dz. U. Nr 42, poz. 471), z uwzględnieniem zmian wprowadzonych:
-1) ustawą z dnia 24 lipca 2002 r. o zmianie ustawy o warunkach zdrowotnych żywności i żywienia oraz innych ustaw (Dz. U. Nr 135, poz. 1145 oraz z 2003 r. Nr 208, poz. 2020),
-2) ustawą z dnia 22 stycznia 2004 r. o wyrobie i rozlewie wyrobów winiarskich, obrocie tymi wyrobami i organizacji rynku wina (Dz. U. Nr 34, poz. 292),
-3) ustawą z dnia 24 sierpnia 2007 r. o zmianie niektórych ustaw w związku z członkostwem Rzeczypospolitej Polskiej w Unii Europejskiej (Dz. U. Nr 176, poz. 1238),
-4) ustawą z dnia 12 maja 2011 r. o wyrobie i rozlewie wyrobów winiarskich, obrocie tymi wyrobami i organizacji rynku wina (Dz. U. Nr 120, poz. 690) oraz zmian wynikających z przepisów ogłoszonych przed dniem 28 lipca 2015 r.
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje:
-1) art. 15 ustawy z dnia 24 lipca 2002 r. o zmianie ustawy o warunkach zdrowotnych żywności i żywienia oraz innych ustaw (Dz. U. Nr 135, poz. 1145 oraz z 2003 r. Nr 208, poz. 2020), który stanowi: „ Art. 15. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia, z tym że: 1) art. 1 pkt 9 wchodzi w życie z dniem 1 stycznia 2003 r., 2) art. 1 pkt 12 wchodzi w życie z dniem 10 listopada 2002 r., 3) (uchylony).”;
-2) art. 39 ustawy z dnia 22 stycznia 2004 r. o wyrobie i rozlewie wyrobów winiarskich, obrocie tymi wyrobami i organizacji rynku wina (Dz. U. Nr 34, poz. 292), który stanowi: „ Art. 39. Ustawa wchodzi w życie z dniem uzyskania przez Rzeczpospolitą Polską członkostwa w Unii Europejskiej.”;
-3) art. 45 ustawy z dnia 24 sierpnia 2007 r. o zmianie niektórych ustaw w związku z członkostwem Rzeczypospolitej Polskiej w Unii Europejskiej (Dz. U. Nr 176, poz. 1238), który stanowi: „ Art. 45. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia, z wyjątkiem art. 11 pkt 2 lit. b i c, który wchodzi w życie po upływie 90 dni od dnia ogłoszenia.”;
-4) art. 102 ustawy z dnia 12 maja 2011 r. o wyrobie i rozlewie wyrobów winiarskich, obrocie tymi wyrobami i organizacji rynku wina (Dz. U. Nr 120, poz. 690), który stanowi: „ Art. 102. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”. Marszałek Sejmu: M. Kidawa-Błońska
-USTAWA z dnia 30 marca 2001 r.
-o rolniczych badaniach rynkowych
 
 **Art. 1.** Ustawa reguluje sposób prowadzenia rolniczych badań rynkowych polegających na zbieraniu i opracowywaniu informacji o poziomie cen i wielkości obrotu artykułami rolno-spożywczymi niezależnie od miejsca jego prowadzenia, związanych z danym przedsiębiorcą.
 
@@ -102,11 +91,13 @@ o rolniczych badaniach rynkowych
 
 **Art. 8.**
 
-- **5)** 1. Kontrolę prawidłowości przekazywanych danych rynkowych przez przedsiębiorców, o których mowa w art. 4 ust. 1, prowadzi Inspekcja Jakości Handlowej Artykułów Rolno-Spożywczych.
+1. Kontrolę prawidłowości przekazywanych danych rynkowych przez przedsiębiorców, o których mowa w art. 4 ust. 1, prowadzi Inspekcja Jakości Handlowej Artykułów Rolno-Spożywczych.
 
 2. Kontrolę przeprowadza się zgodnie z przepisami o jakości handlowej artykułów rolno-spożywczych obowiązującymi w tym zakresie.
 
-3. Główny Inspektor Jakości Handlowej Artykułów Rolno-Spożywczych przekazuje ministrowi właściwemu do spraw rynków rolnych kopię protokołu z kontroli w terminie 7 dni od dnia podpisania tego protokołu.
+3. Główny Inspektor Jakości Handlowej Artykułów Rolno-Spożywczych, zwany dalej „Głównym Inspektorem”, w celu przedstawienia wyników kontroli, o której mowa w ust. 1, przekazuje ministrowi właściwemu do spraw rynków rolnych kopię protokołu kontroli w terminie 14 dni od dnia podpisania tego protokołu.
+
+3a. Kopię protokołu kontroli, o której mowa w ust. 1, przechowuje się przez okres niezbędny do analizy wyników tej kontroli, niedłuższy niż 5 lat.
 
 4. Minister właściwy do spraw rynków rolnych określi, w drodze rozporządzenia, przedsiębiorców i rodzaj artykułów rolno-spożywczych objętych kontrolą prawidłowości przekazywania danych rynkowych, a także częstotliwość przeprowadzania takiej kontroli, mając na względzie konieczność uzyskania informacji dotyczących wiarygodności przekazywanych danych rynkowych oraz zapewnienie możliwości porównania danych ujętych w dokumentach ze stanem faktycznym.
 
@@ -119,10 +110,30 @@ o rolniczych badaniach rynkowych
 **Art. 10.** Kto:
 
 - **1)** ujawnia lub w sposób niezgodny z ustawą wykorzystuje dane rynkowe, z którymi zapoznał się w związku z wykonywaniem pracy lub czynności na zlecenie prowadzącego rolnicze badania rynkowe,
-- **2)** będąc obowiązanym do nieodpłatnego przekazywania danych rynkowych nie przekazuje lub wbrew obowiązkowi określonemu w ustawie przekazuje dane rynkowe niezgodne ze stanem faktycznym,
+- **2)** (uchylony)
 - **3)** będąc obowiązanym do nieodpłatnego przekazywania danych rynkowych uniemożliwia wykonanie kontroli prawidłowości przekazywania danych rynkowych albo na żądanie osoby upoważnionej do kontroli nie przekazuje informacji związanych z przedmiotem kontroli, w szczególności nie udziela pisemnych lub ustnych wyjaśnień w sprawach objętych kontrolą – podlega karze grzywny.
 
-**Art. 11.** Orzekanie w sprawach o czyny wymienione w art. 10 następuje na podstawie przepisów o postępowaniu w sprawach o wykroczenia.
+**Art. 11.** Orzekanie w sprawach o czyny wymienione w art. 10 pkt 1 i 3 następuje na podstawie przepisów o postępowaniu w sprawach o wykroczenia.
+
+**Art. 11a.**
+
+1. Kto wbrew obowiązkowi określonemu w art. 4 ust. 1 nie przekazuje danych rynkowych, o których mowa w przepisach wydanych na podstawie art. 9 ust. 1, lub nie przekazuje tych danych w terminach określonych w tych przepisach, lub przekazuje je niezgodnie z formą lub zakresem określonym w tych przepisach, lub przekazuje dane rynkowe zawierające nieprawdziwe lub niekompletne informacje, podlega administracyjnej karze pieniężnej w wysokości do trzykrotnego przeciętnego wynagrodzenia w gospodarce narodowej ogłaszanego przez Prezesa Głównego Urzędu Statystycznego w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” na podstawie art. 20 pkt 1 lit. a ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2025 r. poz. 1749 oraz z 2026 r. poz. 26 i 425), za rok poprzedzający rok nałożenia kary, nieniższej jednak niż 1000 zł.
+
+2. Administracyjną karę pieniężną wymierza, w drodze decyzji, Główny Inspektor albo wojewódzki inspektor jakości handlowej artykułów rolno-spożywczych, zwany dalej „wojewódzkim inspektorem”, właściwy ze względu na miejsce przeprowadzenia kontroli.
+
+3. Ustalając wysokość administracyjnej kary pieniężnej, Główny Inspektor albo wojewódzki inspektor uwzględnia stopień szkodliwości czynu, zakres naruszenia, dotychczasową działalność kontrolowanego przedsiębiorcy i wielkość jego przychodu.
+
+4. Przed ustaleniem wysokości administracyjnej kary pieniężnej Główny Inspektor albo wojewódzki inspektor może żądać okazania dokumentów związanych z ustaleniem okoliczności, o których mowa w ust. 3, w szczególności dotyczących przychodu kontrolowanego przedsiębiorcy.
+
+5. W przypadku niskiego stopnia szkodliwości czynu, niewielkiego zakresu naruszenia lub braku stwierdzenia istotnych uchybień w dotychczasowej działalności kontrolowanego przedsiębiorcy można odstąpić od wymierzenia administracyjnej kary pieniężnej.
+
+6. O odstąpieniu od wymierzenia administracyjnej kary pieniężnej rozstrzyga, w drodze decyzji, Główny Inspektor albo wojewódzki inspektor.
+
+7. Termin zapłaty administracyjnej kary pieniężnej wynosi 30 dni od dnia, w którym decyzja o wymierzeniu kary stała się ostateczna.
+
+8. Administracyjna kara pieniężna jest wpłacana na rachunek bankowy odpowiednio Głównego Inspektoratu Jakości Handlowej Artykułów Rolno-Spożywczych albo wojewódzkiego inspektoratu jakości handlowej artykułów rolno-spożywczych.
+
+9. W zakresie nieuregulowanym w niniejszej ustawie i w ustawie z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691) do administracyjnych kar pieniężnych stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622, 825, 846, 875, 1098 i 1154), z tym że uprawnienia organów podatkowych przysługują Głównemu Inspektorowi albo wojewódzkiemu inspektorowi właściwemu ze względu na miejsce przeprowadzenia kontroli.
 
 **Art. 12.** Ustawa wchodzi w życie z dniem 1 stycznia 2002 r.
 

@@ -31,7 +31,9 @@ saos_id|date|court|case_number|type|score|saos_url
 77215|1996-08-07|SN|III PO 12/96|Postanowienie|69|https://www.saos.org.pl/judgments/77215
 547208|2026-04-13|SO|III AUa 137/26|Wyrok|56|https://www.saos.org.pl/judgments/547208
 545384|2026-03-31|SO|III AUa 778/25|Wyrok|56|https://www.saos.org.pl/judgments/545384
+548225|2025-07-16|SO|III AUa 434/23|Wyrok|56|https://www.saos.org.pl/judgments/548225
 543344|2025-07-16|SO|III AUa 57/25|Wyrok|56|https://www.saos.org.pl/judgments/543344
+548219|2025-07-02|SO|III AUa 345/23|Wyrok|56|https://www.saos.org.pl/judgments/548219
 537889|2025-04-15|SO|III AUa 10/24|Wyrok|56|https://www.saos.org.pl/judgments/537889
 534703|2025-02-27|SO|III AUa 1273/23|Wyrok|56|https://www.saos.org.pl/judgments/534703
 539087|2025-01-28|SO|III AUa 129/24|Wyrok|56|https://www.saos.org.pl/judgments/539087
@@ -101,6 +103,7 @@ saos_id|date|court|case_number|type|score|saos_url
 1156|2012-08-27|SO|III AUa 1554/11|Wyrok|56|https://www.saos.org.pl/judgments/1156
 537950|2025-08-13|SO|III AUz 154/25|Postanowienie|47|https://www.saos.org.pl/judgments/537950
 537953|2025-06-11|SO|III AUz 75/25|Postanowienie|47|https://www.saos.org.pl/judgments/537953
+551527|2025-05-30|SO|III AUz 33/25|Postanowienie|47|https://www.saos.org.pl/judgments/551527
 505247|2023-10-18|SO|III AUz 80/23|Postanowienie|47|https://www.saos.org.pl/judgments/505247
 490289|2023-05-17|SO|III AUz 65/23|Postanowienie|47|https://www.saos.org.pl/judgments/490289
 486370|2023-01-18|SO|III AUz 235/22|Postanowienie|47|https://www.saos.org.pl/judgments/486370

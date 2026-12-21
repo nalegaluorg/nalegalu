@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2015-09-11 |
 | Data wydania | 2015-11-18 |
-| Ostatnia zmiana | 2026-02-17 |
+| Ostatnia zmiana | 2026-08-19 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20150001916) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2015/1916/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -201,8 +201,8 @@ source: pdf
 - **20)** podejmowanie interwencji w związku z naruszeniem przepisów art. 13 i art. 15 ustawy z dnia 26 października 1982 r. o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi, jeżeli interwencji nie podejmuje gmina;
 - **21)** dokonywanie okresowych ocen programów profilaktycznych, leczniczych, rehabilitacyjnych i readaptacyjnych pod względem ich skuteczności w zakresie ograniczenia używania alkoholu, środków odurzających, substancji psychotropowych, środków zastępczych lub nowych substancji psychoaktywnych;
 - **22)** prowadzenie krajowego systemu informacji o alkoholu, środkach odurzających, substancjach psychotropowych, środkach zastępczych oraz nowych substancjach psychoaktywnych, a także monitorowanie działań, które są podejmowane na rzecz rozwiązywania problemów alkoholowych i przeciwdziałania narkomanii na poziomie krajowym i międzynarodowym, w szczególności:
-    - **a)** pełnienie roli punktu obserwacyjnego (Focal Point) Europejskiego Centrum Monitorowania Narkotyków i Narkomanii,
-    - **b)** współpraca z Europejskim Centrum Monitorowania Narkotyków i Narkomanii oraz Europejską Siecią Informacji o Narkotykach i Narkomanii (Reitox);
+    - **a)** pełnienie roli ośrodka krajowego, o którym mowa w art. 33 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2023/1322 z dnia 27 czerwca 2023 r. w sprawie Agencji Unii Europejskiej ds. Narkotyków (EUDA) i uchylenia rozporządzenia (UE) nr 1920/2006 (Dz. Urz. UE L 166 z 30.06.2023, str. 6),
+    - **b)** współpraca z Agencją Unii Europejskiej do spraw Narkotyków oraz Europejską Siecią Informacji o Narkotykach i Narkomanii (Reitox);
 
 - **23)** dofinansowywanie kosztów szkolenia specjalizacyjnego w dziedzinie psychoterapii uzależnień, o którym mowa w ustawie z dnia 24 lutego 2017 r. o uzyskiwaniu tytułu specjalisty w dziedzinach mających zastosowanie w ochronie zdrowia (Dz. U. z 2025 r. poz. 342) oraz w przepisach wydanych na podstawie art. 46 tej ustawy;
 - **24)** obsługa techniczno-organizacyjna Rady do Spraw Przeciwdziałania Uzależnieniom;

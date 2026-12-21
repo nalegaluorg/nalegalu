@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2015-10-09 |
 | Data wydania | 2015-11-20 |
-| Ostatnia zmiana | 2026-02-17 |
+| Ostatnia zmiana | 2026-11-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20150001926) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2015/1926/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -38,7 +38,7 @@ source: pdf
 
 **Art. 2.** Użyte w ustawie określenia oznaczają:
 
-- **1)** podmiot odpowiedzialny – przedsiębiorcę w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2019 r. poz. 1292 i 1495 oraz z 2020 r. poz. 424 i 1086) lub jego przedstawiciela albo oddział przedsiębiorcy zagranicznego w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2020 r. poz. 1252), a także przedsiębiorcę lub jego przedstawiciela, który ma siedzibę na terytorium państwa członkowskiego Unii Europejskiej, Konfederacji Szwajcarskiej lub państwa członkowskiego Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stron umowy o Europejskim Obszarze Gospodarczym – który uzyskał pozwolenie na obrót;
+- **1)** podmiot odpowiedzialny – przedsiębiorcę w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507) lub jego przedstawiciela albo oddział przedsiębiorcy zagranicznego w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2026 r. poz. 1313), a także przedsiębiorcę lub jego przedstawiciela, który ma siedzibę na terytorium państwa członkowskiego Unii Europejskiej, Konfederacji Szwajcarskiej lub państwa członkowskiego Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stron umowy o Europejskim Obszarze Gospodarczym – który uzyskał pozwolenie na obrót;
 - **2)** pozwolenie – pozwolenie w rozumieniu art. 3 ust. 1 lit. o rozporządzenia 528/2012, z wyłączeniem pozwolenia na obrót produktem biobójczym;
 - **3)** pozwolenie na obrót – pozwolenie na udostępnianie na rynku i stosowanie na terytorium Rzeczypospolitej Polskiej produktu biobójczego, zgodnie z art. 89 ust. 2 rozporządzenia 528/2012, z wyłączeniem produktów biobójczych podlegających przepisom wskazanym w art. 2 ust. 2 i 5 rozporządzenia 528/2012.
 
@@ -54,13 +54,16 @@ source: pdf
 
 1. Produkty biobójcze stosuje się w sposób racjonalny przez zastosowanie połączeń środków fizycznych, chemicznych, biologicznych i innych pozwalających na ograniczenie wykorzystania produktów biobójczych do niezbędnego minimum oraz w sposób zgodny z zaleceniami na etykiecie i ulotce informacyjnej.
 
-2. Produkty biobójcze oraz wyroby poddane działaniu produktów biobójczych, udostępniane na rynku, stosowane lub wprowadzane do obrotu na terytorium Rzeczypospolitej Polskiej, są oznakowane w języku polskim. <3. Produkty biobójcze, na które wydano pozwolenie, zezwolenie na handel równoległy albo pozwolenie na obrót, są udostępniane na rynku do stosowania:
+2. Produkty biobójcze oraz wyroby poddane działaniu produktów biobójczych, udostępniane na rynku, stosowane lub wprowadzane do obrotu na terytorium Rzeczypospolitej Polskiej, są oznakowane w języku polskim.
 
-- **1)** profesjonalnego – przez użytkownika będącego osobą fizyczną, która stosuje produkt biobójczy w celach innych niż własne niezarobkowe potrzeby, w tym w ramach działalności gospodarczej lub zawodowej; 2) powszechnego – przez użytkownika będącego osobą fizyczną, która stosuje produkt biobójczy w celach związanych z własnymi niezarobkowymi potrzebami.
+3. Produkty biobójcze, na które wydano pozwolenie, zezwolenie na handel równoległy albo pozwolenie na obrót, są udostępniane na rynku do stosowania:
+
+- **1)** profesjonalnego – przez użytkownika będącego osobą fizyczną, która stosuje produkt biobójczy w celach innych niż własne niezarobkowe potrzeby, w tym w ramach działalności gospodarczej lub zawodowej;
+- **2)** powszechnego – przez użytkownika będącego osobą fizyczną, która stosuje produkt biobójczy w celach związanych z własnymi niezarobkowymi potrzebami.
 
 **Art. 6a.**
 
-1. Produkty biobójcze przeznaczone do fumigacji, zawierające substancje czynne, które mogą stwarzać szczególne zagrożenie dla zdrowia ludzi, zwierząt lub dla środowiska, wymienione w wykazie określonym w przepisach wydanych na podstawie art. 25 ust. 7 ustawy z dnia 8 marca 2013 r. o środkach ochrony roślin (Dz. U. z 2024 r. poz. 630 oraz z 2025 r. poz. 1168, 1697 i 000):
+1. Produkty biobójcze przeznaczone do fumigacji, zawierające substancje czynne, które mogą stwarzać szczególne zagrożenie dla zdrowia ludzi, zwierząt lub dla środowiska, wymienione w wykazie określonym w przepisach wydanych na podstawie art. 25 ust. 7 ustawy z dnia 8 marca 2013 r. o środkach ochrony roślin (Dz. U. z 2026 r. poz. 624):
 
 - **1)** są udostępniane na rynku do stosowania profesjonalnego wyłącznie osobom, które:
     - **a)** ukończyły szkolenie, o którym mowa w art. 64 ust. 1a pkt 3 ustawy z dnia 8 marca 2013 r. o środkach ochrony roślin,
@@ -70,7 +73,7 @@ source: pdf
 
 2. Przedsiębiorca wykonujący działalność gospodarczą polegającą na udostępnianiu na rynku produktów biobójczych określonych w ust. 1 jest obowiązany:
 
-- **1)** potwierdzać sprzedaż tych produktów biobójczych fakturą w rozumieniu przepisów ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2025 r. poz. 775, 894, 896, 1203 i 1541) zawierającą imię, nazwisko oraz adres i miejsce zamieszkania albo nazwę oraz adres i siedzibę nabywcy tych produktów biobójczych, dane o ilości sprzedanych produktów biobójczych i numer ich partii;
+- **1)** potwierdzać sprzedaż tych produktów biobójczych fakturą w rozumieniu przepisów ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2026 r. poz. 1263, 1270 i 1446) zawierającą imię, nazwisko oraz adres i miejsce zamieszkania albo nazwę oraz adres i siedzibę nabywcy tych produktów biobójczych, dane o ilości sprzedanych produktów biobójczych i numer ich partii;
 - **2)** prowadzić ewidencję nabywców tych produktów biobójczych zawierającą:
     - **a)** następujące dane nabywcy produktów biobójczych: – imię i nazwisko oraz numer zaświadczenia potwierdzającego ukończenie przez tego nabywcę szkolenia, o którym mowa w art. 64 ust. 1a pkt 3 ustawy z dnia 8 marca 2013 r. o środkach ochrony roślin – jeżeli tym nabywcą jest osoba fizyczna, – nazwę, siedzibę i adres, a w przypadku gdy nabycia tych produktów biobójczych dokonuje na rzecz nabywcy inna osoba – imię i nazwisko osoby dokonującej zakupu produktu biobójczego na rzecz tego nabywcy i numer zaświadczenia potwierdzającego ukończenie przez tę osobę szkolenia, o którym mowa w art. 64 ust. 1a pkt 3 ustawy z dnia 8 marca 2013 r. o środkach ochrony roślin – jeżeli tym nabywcą nie jest osoba fizyczna,
     - **b)** nazwę produktu biobójczego i numer pozwolenia, zezwolenia na handel równoległy albo pozwolenia na obrót,
@@ -79,7 +82,7 @@ source: pdf
 
 3. Ewidencja, o której mowa w ust. 2 pkt 2, jest prowadzona w celu wykonywania zadań ustawowych przez organy wymienione w art. 39 ust. 1. Informacje zawarte w ewidencji przechowuje się przez 5 lat.
 
-4. Produkty biobójcze określone w ust. 1 nie mogą być udostępniane na rynku w ramach umowy zawartej na odległość w rozumieniu art. 2 pkt 1 ustawy z dnia 30 maja 2014 r. o prawach konsumenta (Dz. U. z 2024 r. poz. 1796 oraz z 2025 r. poz. 1172).
+4. Produkty biobójcze określone w ust. 1 nie mogą być udostępniane na rynku w ramach umowy zawartej na odległość w rozumieniu art. 2 pkt 1 ustawy z dnia 30 maja 2014 r. o prawach konsumenta (Dz. U. z 2026 r. poz. 1244 i 1353).
 
 **Art. 7.**
 
@@ -101,7 +104,7 @@ source: pdf
 
 3. Wykaz Produktów Biobójczych prowadzi Prezes Urzędu w formie systemu teleinformatycznego.
 
-4. Wykaz Produktów Biobójczych jest publikowany na stronie podmiotowej Urzędu Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych w Biuletynie Informacji Publicznej. Prezes Urzędu aktualizuje Wykaz Produktów Biobójczych nie rzadziej niż raz na miesiąc.
+4. Wykaz Produktów Biobójczych jest publikowany na stronie podmiotowej Urzędu Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych w Biuletynie Informacji Publicznej. Prezes Urzędu aktualizuje Wykaz Produktów Biobójczych nierzadziej niż raz na miesiąc.
 
 5. Dokumenty stanowiące podstawę wpisów i zmian wpisów w Wykazie Produktów Biobójczych stanowią akta rejestrowe.
 
@@ -151,7 +154,9 @@ source: pdf
 - **4)** art. 3 rozporządzenia wykonawczego Komisji (UE) nr 414/2013 z dnia 6 maja 2013 r. określającego procedurę wydawania pozwoleń dla takich samych produktów biobójczych zgodnie z rozporządzeniem Parlamentu Europejskiego i Rady (UE) nr 528/2012 (Dz. Urz. UE L 125 z 07.05.2013, str. 4, z późn. zm. ), zwanego dalej „rozporządzeniem 414/2013”, jeżeli wnioskodawca, w terminie określonym przez Prezesa Urzędu, nie przedstawi wymaganych informacji, o których mowa w art. 3 ust. 1 lub 2 tego rozporządzenia;
 - **5)** art. 3 rozporządzenia delegowanego Komisji (UE) nr 492/2014 z dnia 7 marca 2014 r. uzupełniającego rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 528/2012 w odniesieniu do zasad odnawiania pozwoleń na produkty biobójcze w procedurze wzajemnego uznawania (Dz. Urz. UE L 139 z 14.05.2014, str. 1), jeżeli wnioskodawca, w terminie określonym przez Prezesa Urzędu, nie przedstawi wymaganych informacji, o których mowa w art. 3 ust. 7 tego rozporządzenia.
 
-**Art. 12.** <1.> Prezes Urzędu uchyla, w drodze decyzji administracyjnej:
+**Art. 12.**
+
+1. Prezes Urzędu uchyla, w drodze decyzji administracyjnej:
 
 - **1)** pozwolenie krajowe, zezwolenie na handel równoległy albo pozwolenie wydane na podstawie art. 26 rozporządzenia 528/2012:
     - **a)** w przypadkach, o których mowa w art. 48 ust. 1 rozporządzenia 528/2012,
@@ -211,7 +216,7 @@ source: pdf
 
 5. Wniosek, o którym mowa w ust. 1, i dokumenty, o których mowa w ust. 2, są składane w postaci papierowej albo elektronicznej.
 
-6. Właściciel sprawozdania z badań, o których mowa w ust. 2 pkt 2, może ze względu na tajemnicę przedsiębiorstwa w rozumieniu art. 11 ust. 2 ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji (Dz. U. z 2020 r. poz. 1913) złożyć do Prezesa Urzędu bezpośrednio lub za pośrednictwem podmiotu odpowiedzialnego wniosek o nieujawnianie sprawozdania osobom trzecim.
+6. Właściciel sprawozdania z badań, o których mowa w ust. 2 pkt 2, może ze względu na tajemnicę przedsiębiorstwa w rozumieniu art. 11 ust. 2 ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji (Dz. U. z 2026 r. poz. 85) złożyć do Prezesa Urzędu bezpośrednio lub za pośrednictwem podmiotu odpowiedzialnego wniosek o nieujawnianie sprawozdania osobom trzecim.
 
 **Art. 18.** Podmiot odpowiedzialny, który uzyskał pozwolenie na obrót, może udostępniać na rynku produkt biobójczy, którego dostawca lub dostawca zawartej w nim substancji czynnej znajduje się w wykazie, o którym mowa w art. 95 rozporządzenia 528/2012.
 
@@ -269,7 +274,7 @@ source: pdf
 - **3)** ma działanie zaburzające funkcjonowanie układu hormonalnego, lub
 - **4)** charakteryzuje się neurotoksycznością rozwojową lub immunotoksycznością – określa zakres jego udostępniania na rynku, z wyłączeniem dopuszczalności sprzedaży detalicznej lub powszechnego stosowania.
 
-**Art. 23.** Prezes Urzędu po uzyskaniu informacji dotyczących zagrożenia dla zdrowia ludzi, zwierząt lub środowiska albo informacji wskazujących, że nie są spełniane warunki określone w pozwoleniu na obrót, dokonuje przeglądu dokumentacji stanowiącej podstawę wydania pozwolenia na obrót oraz, w razie potrzeby, może zażądać od podmiotu odpowiedzialnego przedstawienia w terminie nie krótszym niż 14 dni dodatkowych danych lub informacji w tym zakresie. Na uzasadniony wniosek podmiotu odpowiedzialnego termin ten może zostać przedłużony, nie dłużej jednak niż o 30 dni.
+**Art. 23.** Prezes Urzędu po uzyskaniu informacji dotyczących zagrożenia dla zdrowia ludzi, zwierząt lub środowiska albo informacji wskazujących, że nie są spełniane warunki określone w pozwoleniu na obrót, dokonuje przeglądu dokumentacji stanowiącej podstawę wydania pozwolenia na obrót oraz, w razie potrzeby, może zażądać od podmiotu odpowiedzialnego przedstawienia w terminie niekrótszym niż 14 dni dodatkowych danych lub informacji w tym zakresie. Na uzasadniony wniosek podmiotu odpowiedzialnego termin ten może zostać przedłużony, niedłużej jednak niż o 30 dni.
 
 **Art. 24.**
 
@@ -281,7 +286,7 @@ source: pdf
 - **4)** podmiot odpowiedzialny nie dostarczył danych lub informacji, o których mowa w art. 23, w terminie określonym przez Prezesa Urzędu albo dostarczone dane lub informacje nie potwierdzają braku zagrożenia dla zdrowia ludzi, zwierząt lub środowiska albo spełnienia warunków określonych w pozwoleniu na obrót;
 - **5)** podmiot odpowiedzialny nie dostarczył informacji, o których mowa w art. 26.
 
-2. O wszczęciu postępowania z urzędu w sprawie uchylenia pozwolenia na obrót, Prezes Urzędu zawiadamia podmiot odpowiedzialny, wzywając go, w razie potrzeby, do złożenia dodatkowych wyjaśnień w terminie nie dłuższym niż 30 dni.
+2. O wszczęciu postępowania z urzędu w sprawie uchylenia pozwolenia na obrót, Prezes Urzędu zawiadamia podmiot odpowiedzialny, wzywając go, w razie potrzeby, do złożenia dodatkowych wyjaśnień w terminie niedłuższym niż 30 dni.
 
 3. (uchylony)
 
@@ -311,7 +316,7 @@ source: pdf
 
 2. Do wniosku, o którym mowa w ust. 1, podmiot wstępujący w prawa i obowiązki dotychczasowego podmiotu odpowiedzialnego dołącza dokument potwierdzający przejście praw i obowiązków oraz oświadczenie, że nie uległy zmianie pozostałe elementy pozwolenia na obrót oraz dane zawarte w dokumentacji stanowiącej podstawę jego wydania.
 
-3. Pozwolenie na obrót na rzecz podmiotu odpowiedzialnego wstępującego w prawa i obowiązki dotychczasowego podmiotu odpowiedzialnego jest wydawane nie później niż w terminie 30 dni od dnia otrzymania kompletnego wniosku. Nowe pozwolenie na obrót zachowuje numer dotychczasowego pozwolenia na obrót.
+3. Pozwolenie na obrót na rzecz podmiotu odpowiedzialnego wstępującego w prawa i obowiązki dotychczasowego podmiotu odpowiedzialnego jest wydawane niepóźniej niż w terminie 30 dni od dnia otrzymania kompletnego wniosku. Nowe pozwolenie na obrót zachowuje numer dotychczasowego pozwolenia na obrót.
 
 **Art. 29.**
 
@@ -323,7 +328,7 @@ source: pdf
 
 1. Dokumentacja przedłożona w postępowaniu o wydanie pozwolenia na obrót może być udostępniana osobom mającym w tym interes prawny, z zachowaniem przepisów o ochronie informacji niejawnych oraz ochronie informacji stanowiących tajemnicę przedsiębiorstwa w rozumieniu art. 11 ust. 2 ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji.
 
-2. Informacje o środowisku i jego ochronie, o których mowa w ustawie z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2024 r. poz. 1112, 1881 i 1940 oraz z 2025 r. poz. 1535), zawarte w dokumentacji przedłożonej w postępowaniu o wydanie pozwolenia na obrót są udostępniane bez konieczności wykazywania interesu prawnego i faktycznego.
+2. Informacje o środowisku i jego ochronie, o których mowa w ustawie z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2026 r. poz. 670, 875, 1097 i 1157), zawarte w dokumentacji przedłożonej w postępowaniu o wydanie pozwolenia na obrót są udostępniane bez konieczności wykazywania interesu prawnego i faktycznego.
 
 3. Do informacji, o których mowa w ust. 2, stosuje się odpowiednio przepisy art. 8–16, art. 19, art. 20, art. 26 i art. 27 tej ustawy oraz przepisy wydane na podstawie art. 28 tej ustawy, z tym że przepisów art. 16 ust. 1 pkt 4–7 i 10 tej ustawy nie stosuje się, jeżeli informacja dotyczy:
 
@@ -360,7 +365,7 @@ source: pdf
 **Art. 36.** Pozwolenie na obrót, którego wszystkie substancje czynne zostały zatwierdzone, wygasa:
 
 - **1)** jeżeli nie złożono wniosku o wydanie pozwolenia lub wniosek o wydanie pozwolenia złożono bez dochowania wymaganego przepisami prawa terminu do jego złożenia – po upływie 180 dni od dnia zatwierdzenia ostatniej substancji czynnej;
-- **2)** w przypadku gdy nie później niż do dnia zatwierdzenia ostatniej substancji czynnej złożono wniosek o wydanie pozwolenia:
+- **2)** w przypadku gdy niepóźniej niż do dnia zatwierdzenia ostatniej substancji czynnej złożono wniosek o wydanie pozwolenia:
     - **a)** z dniem wydania pozwolenia albo
     - **b)** po upływie 180 dni od dnia wydania rozstrzygnięcia innego niż wydanie pozwolenia.
 
@@ -384,7 +389,7 @@ source: pdf
 - **2)** (uchylony)
 - **3)** Wojskowa Inspekcja Sanitarna – w zakresie wprowadzania do obrotu wyrobów poddanych działaniu produktów biobójczych i substancji czynnych przeznaczonych do stosowania w produktach biobójczych na terenach jednostek organizacyjnych podległych Ministrowi Obrony Narodowej, w rejonach zakwaterowania przejściowego jednostek wojskowych oraz w stosunku do wojsk obcych przebywających na terytorium Rzeczypospolitej Polskiej oraz przemieszczających się przez to terytorium;
 - **4)** Państwowa Inspekcja Pracy – w zakresie nadzoru i kontroli przestrzegania przepisów ustawy przez pracodawców;
-- **5)** Państwowa Straż Pożarna – w zakresie właściwego oznakowania miejsc składowania produktów biobójczych, zgodnie z kryteriami określonymi w ustawie z dnia 25 lutego 2011 r. o substancjach chemicznych i ich mieszaninach (Dz. U. z 2019 r. poz. 1225 oraz z 2020 r. poz. 284, 322 i 1337);
+- **5)** Państwowa Straż Pożarna – w zakresie właściwego oznakowania miejsc składowania produktów biobójczych, zgodnie z kryteriami określonymi w ustawie z dnia 25 lutego 2011 r. o substancjach chemicznych i ich mieszaninach (Dz. U. z 2022 r. poz. 1816);
 - **6)** Inspekcja Handlowa – w zakresie oznakowania opakowań jednostkowych produktów biobójczych i wyrobów poddanych działaniu produktów biobójczych w sprzedaży hurtowej i detalicznej;
 - **7)** Inspekcja Ochrony Środowiska – w zakresie postępowania z opakowaniami po produktach biobójczych i substancjach czynnych oraz w zakresie postępowania z produktami biobójczymi i substancjami czynnymi, które stały się odpadami w rozumieniu przepisów o odpadach.
 
@@ -404,7 +409,7 @@ source: pdf
 2. Obowiązanymi do zgłoszenia przypadku podejrzenia lub stwierdzenia zatrucia produktem biobójczym są:
 
 - **1)** lekarz, lekarz dentysta, ratownik medyczny, felczer, starszy felczer, pielęgniarka i położna oraz diagnosta laboratoryjny, wykonujący zawód w podmiocie leczniczym;
-- **2)** osoba wykonująca zawód medyczny w ramach praktyki zawodowej, o której mowa w art. 5 ust. 2 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2020 r. poz. 295, 567 i 1493);
+- **2)** osoba wykonująca zawód medyczny w ramach praktyki zawodowej, o której mowa w art. 5 ust. 2 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2026 r. poz. 156 i 972);
 - **3)** osoba wykonująca zawód medyczny w rozumieniu art. 2 ust. 1 pkt 2 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej, inna niż osoba, o której mowa w pkt 2;
 - **4)** podmiot odpowiedzialny albo posiadacz pozwolenia;
 - **5)** podmioty, o których mowa w art. 39 ust. 1.
@@ -530,7 +535,7 @@ source: pdf
 - **2)** nie potwierdza sprzedaży produktów biobójczych określonych w art. 6a ust. 1 fakturą zawierającą informacje i dane określone w art. 6a ust. 2 pkt 1 lub nie prowadzi ewidencji nabywców produktów biobójczych zgodnie z art. 6a ust. 2 lub 3, lub
 - **3)** udostępnia na rynku produkty biobójcze określone w art. 6a ust. 1 w ramach umowy zawartej na odległość w rozumieniu art. 2 pkt 1 ustawy z dnia 30 maja 2014 r. o prawach konsumenta – podlega karze grzywny w wysokości do 30 000 zł.
 
-2. Orzekanie w sprawach o czyny, o których mowa w ust. 1, następuje w trybie przepisów ustawy z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2025 r. poz. 860, 1178 i 1661).
+2. Orzekanie w sprawach o czyny, o których mowa w ust. 1, następuje w trybie przepisów ustawy z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2026 r. poz. 1336).
 
 **Art. 46.**
 
@@ -551,7 +556,7 @@ source: pdf
 
 2. Tej samej karze podlega dostawca wyrobu poddanego działaniu produktu biobójczego, który wbrew przepisom art. 58 ust. 5 rozporządzenia 528/2012 nie przekazuje konsumentowi, na jego wniosek, informacji na temat produktu biobójczego, którego działaniu poddany został ten wyrób.
 
-3. Orzekanie w sprawach o czyny, o których mowa w ust. 1 i 2, następuje w trybie przepisów ustawy z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2020 r. poz. 729, 956 i 1423).
+3. Orzekanie w sprawach o czyny, o których mowa w ust. 1 i 2, następuje w trybie przepisów ustawy z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia.
 
 #### Rozdział 9 Zmiany w przepisach obowiązujących
 
@@ -583,7 +588,7 @@ source: pdf
 
 2. Posiadacze pozwoleń na obrót wydanych na podstawie przepisów dotychczasowych mają obowiązek przedstawić Prezesowi Urzędu Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych informację, o której mowa w art. 17 ust. 2 pkt 5, w terminie 3 miesięcy od dnia wejścia w życie niniejszej ustawy.
 
-**Art. 57.** Dotychczasowe przepisy wykonawcze wydane na podstawie art. 49a ust. 3 i art. 49c ust. 4 ustawy uchylanej w art. 59 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 40 ust. 4 i art. 42 ust. 5, nie dłużej jednak niż przez okres 12 miesięcy od dnia wejścia w życie niniejszej ustawy.
+**Art. 57.** Dotychczasowe przepisy wykonawcze wydane na podstawie art. 49a ust. 3 i art. 49c ust. 4 ustawy uchylanej w art. 59 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 40 ust. 4 i art. 42 ust. 5, niedłużej jednak niż przez okres 12 miesięcy od dnia wejścia w życie niniejszej ustawy.
 
 **Art. 58.**
 
@@ -602,7 +607,7 @@ source: pdf
 
 2. Organem właściwym do monitorowania wykorzystania limitu wydatków, określonego w ust. 1, oraz odpowiedzialnym za wdrażanie mechanizmów korygujących, o których mowa w ust. 3, jest minister właściwy do spraw zdrowia.
 
-3. W przypadku zagrożenia przekroczenia przyjętego na dany rok budżetowy maksymalnego limitu wydatków, o którym mowa w ust. 1, w szczególności gdy wielkość wydatków po pierwszych trzech kwartałach roku budżetowego wyniesie więcej niż 80% limitu wydatków przewidzianych na dany rok, zostaną zastosowane mechanizmy korygujące polegające na:
+3. W przypadku zagrożenia przekroczenia przyjętego na dany rok budżetowy maksymalnego limitu wydatków, o którym mowa w ust. 1, w szczególności gdy wielkość wydatków po pierwszych trzech kwartałach roku budżetowego wyniesie więcej niż 80 % limitu wydatków przewidzianych na dany rok, zostaną zastosowane mechanizmy korygujące polegające na:
 
 - **1)** ograniczeniu wydatków inwestycyjnych Urzędu Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych,
 - **2)** ograniczeniu wydatków związanych z organizacją szkoleń pracowników Urzędu Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych,

@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 23 października 2008 r. o zmianie ustawy - Kodeks cywilny oraz ustawy - Prawo dewizowe*
 
-Łącznie: **122** orzeczeń
+Łącznie: **125** orzeczeń
 (pominięto 83 orzeczeń sądów rejonowych)
 
 ## art. 1 (6)
@@ -49,8 +49,11 @@ Orzeczenia powołujące: *Ustawa z dnia 23 października 2008 r. o zmianie ustaw
 
 - 2022-03-30 | SO | [I ACa 488/21](https://www.saos.org.pl/judgments/494239) | Wyrok
 
-## (ogólnie) (97)
+## (ogólnie) (100)
 
+- 2025-12-04 | SO | [I ACa 550/23](https://www.saos.org.pl/judgments/547873) | Wyrok
+- 2025-11-27 | SO | [I ACa 692/23](https://www.saos.org.pl/judgments/547879) | Wyrok
+- 2025-11-27 | SO | [I ACa 581/23](https://www.saos.org.pl/judgments/547875) | Wyrok
 - 2025-09-10 | SO | [I ACa 1932/22](https://www.saos.org.pl/judgments/537060) | Wyrok
 - 2025-09-08 | SO | [I ACa 2412/22](https://www.saos.org.pl/judgments/537072) | Wyrok
 - 2025-08-14 | SO | [I ACa 1819/22](https://www.saos.org.pl/judgments/537057) | Wyrok

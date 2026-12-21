@@ -22,7 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2009-03-31 |
 | Data wydania | 2009-04-10 |
-| Ostatnia zmiana | 2024-03-15 |
+| Ostatnia zmiana | 2026-10-09 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20090580485) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2009/485/text.pdf) |
 
 Sygn. akt K 28/08 W imieniu Rzeczypospolitej Polskiej Trybunał Konstytucyjny w składzie: Ewa Łętowska – przewodniczący Mirosław Granat – sprawozdawca Teresa Liszcz Marek Mazurkiewicz Janusz Niemcewicz, po rozpoznaniu, z udziałem wnioskodawcy oraz Sejmu i Prokuratora Generalnego, na rozprawie w dniu 31 marca 2009 r., wniosku Rzecznika Praw Obywatelskich o zbadanie zgodności: art. 103 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 1998 r. Nr 21, poz. 94, ze zm.) z art. 92 ust. 1 Konstytucji, o r z e k a: I

@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 24 sierpnia 2001 r - Kodeks postępowania w sprawach o wykroczenia.*
 
-Łącznie: **1760** orzeczeń w **411** artykułach
-(pominięto 7705 orzeczeń sądów rejonowych)
+Łącznie: **1789** orzeczeń w **412** artykułach
+(pominięto 7815 orzeczeń sądów rejonowych)
 
 Każdy artykuł ma osobny plik CSV z pełną listą orzeczeń.
 Orzeczenia posortowane wg ważności (score 0–100).
@@ -20,19 +20,19 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 2 § 1 | 6 | 2 | 0 | 4 | 1 | 1 | [art-2-par-1.csv](orzecznictwo/art-2-par-1.csv) |
 | art. 2 § 2 | 2 | 0 | 0 | 2 | 0 | 0 | [art-2-par-2.csv](orzecznictwo/art-2-par-2.csv) |
 | art. 3 | 32 | 0 | 0 | 32 | 0 | 0 | [art-3.csv](orzecznictwo/art-3.csv) |
-| art. 4 | 36 | 10 | 1 | 25 | 4 | 7 | [art-4.csv](orzecznictwo/art-4.csv) |
+| art. 4 | 37 | 10 | 1 | 26 | 4 | 7 | [art-4.csv](orzecznictwo/art-4.csv) |
 | art. 4 § 1 | 8 | 1 | 0 | 7 | 0 | 1 | [art-4-par-1.csv](orzecznictwo/art-4-par-1.csv) |
-| art. 5 | 298 | 1 | 27 | 270 | 0 | 1 | [art-5.csv](orzecznictwo/art-5.csv) |
-| art. 5 § 1 | 350 | 48 | 33 | 269 | 52 | 3 | [art-5-par-1.csv](orzecznictwo/art-5-par-1.csv) |
+| art. 5 | 302 | 1 | 27 | 274 | 0 | 1 | [art-5.csv](orzecznictwo/art-5.csv) |
+| art. 5 § 1 | 354 | 48 | 33 | 273 | 52 | 3 | [art-5-par-1.csv](orzecznictwo/art-5-par-1.csv) |
 | art. 5 § 2 | 2 | 0 | 1 | 1 | 0 | 0 | [art-5-par-2.csv](orzecznictwo/art-5-par-2.csv) |
 | art. 5 § 14 | 1 | 1 | 0 | 0 | 1 | 0 | [art-5-par-14.csv](orzecznictwo/art-5-par-14.csv) |
 | art. 6 | 1 | 0 | 1 | 0 | 0 | 0 | [art-6.csv](orzecznictwo/art-6.csv) |
 | art. 6 § 1 | 1 | 0 | 1 | 0 | 0 | 0 | [art-6-par-1.csv](orzecznictwo/art-6-par-1.csv) |
 | art. 7 | 7 | 0 | 1 | 6 | 0 | 0 | [art-7.csv](orzecznictwo/art-7.csv) |
 | art. 7 § 2 | 2 | 0 | 0 | 2 | 0 | 0 | [art-7-par-2.csv](orzecznictwo/art-7-par-2.csv) |
-| art. 8 | 425 | 14 | 4 | 407 | 8 | 7 | [art-8.csv](orzecznictwo/art-8.csv) |
+| art. 8 | 432 | 14 | 4 | 414 | 8 | 7 | [art-8.csv](orzecznictwo/art-8.csv) |
 | art. 8 § 1 | 1 | 0 | 0 | 1 | 0 | 0 | [art-8-par-1.csv](orzecznictwo/art-8-par-1.csv) |
-| art. 9 | 16 | 1 | 2 | 13 | 0 | 1 | [art-9.csv](orzecznictwo/art-9.csv) |
+| art. 9 | 17 | 1 | 2 | 14 | 0 | 1 | [art-9.csv](orzecznictwo/art-9.csv) |
 | art. 9 § 1 | 2 | 0 | 0 | 2 | 0 | 0 | [art-9-par-1.csv](orzecznictwo/art-9-par-1.csv) |
 | art. 9 § 2 | 11 | 0 | 2 | 9 | 0 | 0 | [art-9-par-2.csv](orzecznictwo/art-9-par-2.csv) |
 | art. 10 | 5 | 2 | 0 | 3 | 0 | 2 | [art-10.csv](orzecznictwo/art-10.csv) |
@@ -59,13 +59,13 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 18 § 2 | 1 | 0 | 0 | 1 | 0 | 0 | [art-18-par-2.csv](orzecznictwo/art-18-par-2.csv) |
 | art. 19 | 2 | 0 | 0 | 2 | 0 | 0 | [art-19.csv](orzecznictwo/art-19.csv) |
 | art. 19 § 1 | 3 | 0 | 1 | 2 | 1 | 0 | [art-19-par-1.csv](orzecznictwo/art-19-par-1.csv) |
-| art. 20 | 14 | 0 | 2 | 12 | 0 | 0 | [art-20.csv](orzecznictwo/art-20.csv) |
+| art. 20 | 16 | 0 | 2 | 14 | 0 | 0 | [art-20.csv](orzecznictwo/art-20.csv) |
 | art. 20 § 1 | 2 | 2 | 0 | 0 | 0 | 2 | [art-20-par-1.csv](orzecznictwo/art-20-par-1.csv) |
-| art. 20 § 3 | 18 | 5 | 2 | 11 | 1 | 4 | [art-20-par-3.csv](orzecznictwo/art-20-par-3.csv) |
+| art. 20 § 3 | 20 | 5 | 2 | 13 | 1 | 4 | [art-20-par-3.csv](orzecznictwo/art-20-par-3.csv) |
 | art. 20 § 4 | 1 | 0 | 1 | 0 | 0 | 0 | [art-20-par-4.csv](orzecznictwo/art-20-par-4.csv) |
 | art. 20 § 71 | 1 | 0 | 1 | 0 | 0 | 0 | [art-20-par-71.csv](orzecznictwo/art-20-par-71.csv) |
 | art. 20 § 81 | 1 | 0 | 1 | 0 | 0 | 0 | [art-20-par-81.csv](orzecznictwo/art-20-par-81.csv) |
-| art. 21 | 27 | 0 | 0 | 27 | 0 | 0 | [art-21.csv](orzecznictwo/art-21.csv) |
+| art. 21 | 28 | 0 | 0 | 28 | 0 | 0 | [art-21.csv](orzecznictwo/art-21.csv) |
 | art. 21 § 1 | 11 | 4 | 0 | 7 | 2 | 2 | [art-21-par-1.csv](orzecznictwo/art-21-par-1.csv) |
 | art. 21 § 4 | 2 | 1 | 0 | 1 | 1 | 0 | [art-21-par-4.csv](orzecznictwo/art-21-par-4.csv) |
 | art. 22 | 10 | 4 | 3 | 3 | 3 | 4 | [art-22.csv](orzecznictwo/art-22.csv) |
@@ -86,9 +86,10 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 27 | 4 | 1 | 1 | 2 | 0 | 1 | [art-27.csv](orzecznictwo/art-27.csv) |
 | art. 27 § 2 | 1 | 0 | 1 | 0 | 0 | 0 | [art-27-par-2.csv](orzecznictwo/art-27-par-2.csv) |
 | art. 27 § 4 | 1 | 0 | 0 | 1 | 0 | 0 | [art-27-par-4.csv](orzecznictwo/art-27-par-4.csv) |
-| art. 28 | 3 | 0 | 1 | 2 | 0 | 0 | [art-28.csv](orzecznictwo/art-28.csv) |
+| art. 28 | 4 | 0 | 1 | 3 | 0 | 0 | [art-28.csv](orzecznictwo/art-28.csv) |
 | art. 28 § 1 | 1 | 0 | 1 | 0 | 0 | 0 | [art-28-par-1.csv](orzecznictwo/art-28-par-1.csv) |
 | art. 28 § 2 | 1 | 0 | 0 | 1 | 0 | 0 | [art-28-par-2.csv](orzecznictwo/art-28-par-2.csv) |
+| art. 28 § 3 | 1 | 0 | 0 | 1 | 0 | 0 | [art-28-par-3.csv](orzecznictwo/art-28-par-3.csv) |
 | art. 29 | 3 | 0 | 0 | 3 | 0 | 0 | [art-29.csv](orzecznictwo/art-29.csv) |
 | art. 29 § 1 | 1 | 0 | 0 | 1 | 0 | 0 | [art-29-par-1.csv](orzecznictwo/art-29-par-1.csv) |
 | art. 29 § 2 | 1 | 0 | 0 | 1 | 0 | 0 | [art-29-par-2.csv](orzecznictwo/art-29-par-2.csv) |
@@ -104,7 +105,7 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 33 | 14 | 2 | 0 | 12 | 1 | 1 | [art-33.csv](orzecznictwo/art-33.csv) |
 | art. 33 § 2 | 1 | 0 | 0 | 1 | 0 | 0 | [art-33-par-2.csv](orzecznictwo/art-33-par-2.csv) |
 | art. 33 § 5 | 1 | 0 | 0 | 1 | 0 | 0 | [art-33-par-5.csv](orzecznictwo/art-33-par-5.csv) |
-| art. 34 | 31 | 0 | 0 | 31 | 0 | 0 | [art-34.csv](orzecznictwo/art-34.csv) |
+| art. 34 | 32 | 0 | 0 | 32 | 0 | 0 | [art-34.csv](orzecznictwo/art-34.csv) |
 | art. 35 | 3 | 0 | 0 | 3 | 0 | 0 | [art-35.csv](orzecznictwo/art-35.csv) |
 | art. 35 § 1 | 3 | 1 | 0 | 2 | 1 | 0 | [art-35-par-1.csv](orzecznictwo/art-35-par-1.csv) |
 | art. 35 § 2 | 1 | 0 | 0 | 1 | 0 | 0 | [art-35-par-2.csv](orzecznictwo/art-35-par-2.csv) |
@@ -120,8 +121,8 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 38 | 60 | 4 | 1 | 55 | 2 | 2 | [art-38.csv](orzecznictwo/art-38.csv) |
 | art. 38 § 1 | 67 | 9 | 8 | 50 | 12 | 4 | [art-38-par-1.csv](orzecznictwo/art-38-par-1.csv) |
 | art. 38 § 2 | 4 | 2 | 0 | 2 | 0 | 2 | [art-38-par-2.csv](orzecznictwo/art-38-par-2.csv) |
-| art. 39 | 83 | 0 | 0 | 83 | 0 | 0 | [art-39.csv](orzecznictwo/art-39.csv) |
-| art. 39 § 1 | 32 | 2 | 0 | 30 | 2 | 0 | [art-39-par-1.csv](orzecznictwo/art-39-par-1.csv) |
+| art. 39 | 84 | 0 | 0 | 84 | 0 | 0 | [art-39.csv](orzecznictwo/art-39.csv) |
+| art. 39 § 1 | 33 | 2 | 0 | 31 | 2 | 0 | [art-39-par-1.csv](orzecznictwo/art-39-par-1.csv) |
 | art. 39 § 2 | 47 | 0 | 0 | 47 | 0 | 0 | [art-39-par-2.csv](orzecznictwo/art-39-par-2.csv) |
 | art. 39 § 3 | 4 | 0 | 0 | 4 | 0 | 0 | [art-39-par-3.csv](orzecznictwo/art-39-par-3.csv) |
 | art. 39 § 4 | 14 | 1 | 0 | 13 | 0 | 1 | [art-39-par-4.csv](orzecznictwo/art-39-par-4.csv) |
@@ -132,15 +133,15 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 41 | 27 | 3 | 1 | 23 | 0 | 3 | [art-41.csv](orzecznictwo/art-41.csv) |
 | art. 41 § 1 | 31 | 9 | 1 | 21 | 1 | 8 | [art-41-par-1.csv](orzecznictwo/art-41-par-1.csv) |
 | art. 41 § 3 | 1 | 1 | 0 | 0 | 1 | 0 | [art-41-par-3.csv](orzecznictwo/art-41-par-3.csv) |
-| art. 42 | 36 | 0 | 1 | 35 | 0 | 0 | [art-42.csv](orzecznictwo/art-42.csv) |
-| art. 42 § 1 | 30 | 0 | 1 | 29 | 0 | 0 | [art-42-par-1.csv](orzecznictwo/art-42-par-1.csv) |
+| art. 42 | 37 | 0 | 1 | 36 | 0 | 0 | [art-42.csv](orzecznictwo/art-42.csv) |
+| art. 42 § 1 | 31 | 0 | 1 | 30 | 0 | 0 | [art-42-par-1.csv](orzecznictwo/art-42-par-1.csv) |
 | art. 42 § 2 | 3 | 2 | 0 | 1 | 1 | 1 | [art-42-par-2.csv](orzecznictwo/art-42-par-2.csv) |
-| art. 43 | 5 | 0 | 0 | 5 | 0 | 0 | [art-43.csv](orzecznictwo/art-43.csv) |
+| art. 43 | 6 | 0 | 0 | 6 | 0 | 0 | [art-43.csv](orzecznictwo/art-43.csv) |
 | art. 43(1) | 1 | 0 | 0 | 1 | 0 | 0 | [art-431.csv](orzecznictwo/art-431.csv) |
 | art. 44 | 7 | 0 | 0 | 7 | 0 | 0 | [art-44.csv](orzecznictwo/art-44.csv) |
 | art. 44 § 5 | 7 | 0 | 0 | 7 | 0 | 0 | [art-44-par-5.csv](orzecznictwo/art-44-par-5.csv) |
-| art. 45 | 167 | 0 | 18 | 149 | 0 | 0 | [art-45.csv](orzecznictwo/art-45.csv) |
-| art. 45 § 1 | 159 | 3 | 15 | 141 | 1 | 2 | [art-45-par-1.csv](orzecznictwo/art-45-par-1.csv) |
+| art. 45 | 170 | 0 | 18 | 152 | 0 | 0 | [art-45.csv](orzecznictwo/art-45.csv) |
+| art. 45 § 1 | 162 | 3 | 15 | 144 | 1 | 2 | [art-45-par-1.csv](orzecznictwo/art-45-par-1.csv) |
 | art. 45 § 2 | 13 | 2 | 2 | 9 | 0 | 2 | [art-45-par-2.csv](orzecznictwo/art-45-par-2.csv) |
 | art. 46 | 1 | 0 | 0 | 1 | 0 | 0 | [art-46.csv](orzecznictwo/art-46.csv) |
 | art. 46 § 2 | 1 | 0 | 0 | 1 | 0 | 0 | [art-46-par-2.csv](orzecznictwo/art-46-par-2.csv) |
@@ -205,10 +206,10 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 65 § 1 | 2 | 1 | 0 | 1 | 0 | 1 | [art-65-par-1.csv](orzecznictwo/art-65-par-1.csv) |
 | art. 65 § 2 | 4 | 0 | 1 | 3 | 0 | 0 | [art-65-par-2.csv](orzecznictwo/art-65-par-2.csv) |
 | art. 66 | 1 | 0 | 0 | 1 | 0 | 0 | [art-66.csv](orzecznictwo/art-66.csv) |
-| art. 67 | 6 | 0 | 0 | 6 | 0 | 0 | [art-67.csv](orzecznictwo/art-67.csv) |
+| art. 67 | 7 | 0 | 0 | 7 | 0 | 0 | [art-67.csv](orzecznictwo/art-67.csv) |
 | art. 67 § 1 | 1 | 0 | 0 | 1 | 0 | 0 | [art-67-par-1.csv](orzecznictwo/art-67-par-1.csv) |
 | art. 67 § 2 | 3 | 0 | 0 | 3 | 0 | 0 | [art-67-par-2.csv](orzecznictwo/art-67-par-2.csv) |
-| art. 67 § 3 | 3 | 0 | 0 | 3 | 0 | 0 | [art-67-par-3.csv](orzecznictwo/art-67-par-3.csv) |
+| art. 67 § 3 | 4 | 0 | 0 | 4 | 0 | 0 | [art-67-par-3.csv](orzecznictwo/art-67-par-3.csv) |
 | art. 68 | 1 | 0 | 0 | 1 | 0 | 0 | [art-68.csv](orzecznictwo/art-68.csv) |
 | art. 68 § 1 | 1 | 0 | 0 | 1 | 0 | 0 | [art-68-par-1.csv](orzecznictwo/art-68-par-1.csv) |
 | art. 69 | 2 | 0 | 0 | 2 | 0 | 0 | [art-69.csv](orzecznictwo/art-69.csv) |
@@ -217,19 +218,19 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 70 § 2 | 2 | 0 | 0 | 2 | 0 | 0 | [art-70-par-2.csv](orzecznictwo/art-70-par-2.csv) |
 | art. 70 § 4 | 1 | 0 | 0 | 1 | 0 | 0 | [art-70-par-4.csv](orzecznictwo/art-70-par-4.csv) |
 | art. 70 § 5 | 18 | 3 | 0 | 15 | 3 | 0 | [art-70-par-5.csv](orzecznictwo/art-70-par-5.csv) |
-| art. 71 | 30 | 0 | 0 | 30 | 0 | 0 | [art-71.csv](orzecznictwo/art-71.csv) |
+| art. 71 | 31 | 0 | 0 | 31 | 0 | 0 | [art-71.csv](orzecznictwo/art-71.csv) |
 | art. 71 § 1 | 3 | 1 | 0 | 2 | 1 | 0 | [art-71-par-1.csv](orzecznictwo/art-71-par-1.csv) |
 | art. 71 § 2 | 7 | 0 | 0 | 7 | 0 | 0 | [art-71-par-2.csv](orzecznictwo/art-71-par-2.csv) |
 | art. 71 § 3 | 1 | 0 | 0 | 1 | 0 | 0 | [art-71-par-3.csv](orzecznictwo/art-71-par-3.csv) |
-| art. 71 § 4 | 23 | 1 | 0 | 22 | 1 | 0 | [art-71-par-4.csv](orzecznictwo/art-71-par-4.csv) |
+| art. 71 § 4 | 24 | 1 | 0 | 23 | 1 | 0 | [art-71-par-4.csv](orzecznictwo/art-71-par-4.csv) |
 | art. 71 § 5 | 7 | 0 | 0 | 7 | 0 | 0 | [art-71-par-5.csv](orzecznictwo/art-71-par-5.csv) |
 | art. 71 § 74 | 1 | 0 | 0 | 1 | 0 | 0 | [art-71-par-74.csv](orzecznictwo/art-71-par-74.csv) |
 | art. 72 | 1 | 0 | 0 | 1 | 0 | 0 | [art-72.csv](orzecznictwo/art-72.csv) |
 | art. 72 § 3 | 1 | 0 | 0 | 1 | 0 | 0 | [art-72-par-3.csv](orzecznictwo/art-72-par-3.csv) |
 | art. 73 | 2 | 2 | 0 | 0 | 2 | 0 | [art-73.csv](orzecznictwo/art-73.csv) |
-| art. 74 | 9 | 0 | 0 | 9 | 0 | 0 | [art-74.csv](orzecznictwo/art-74.csv) |
+| art. 74 | 11 | 0 | 0 | 11 | 0 | 0 | [art-74.csv](orzecznictwo/art-74.csv) |
 | art. 74 § 1 | 6 | 1 | 0 | 5 | 0 | 1 | [art-74-par-1.csv](orzecznictwo/art-74-par-1.csv) |
-| art. 74 § 2 | 4 | 0 | 0 | 4 | 0 | 0 | [art-74-par-2.csv](orzecznictwo/art-74-par-2.csv) |
+| art. 74 § 2 | 6 | 0 | 0 | 6 | 0 | 0 | [art-74-par-2.csv](orzecznictwo/art-74-par-2.csv) |
 | art. 75 | 9 | 0 | 0 | 9 | 0 | 0 | [art-75.csv](orzecznictwo/art-75.csv) |
 | art. 75 § 1 | 5 | 1 | 0 | 4 | 1 | 0 | [art-75-par-1.csv](orzecznictwo/art-75-par-1.csv) |
 | art. 75 § 2 | 3 | 0 | 0 | 3 | 0 | 0 | [art-75-par-2.csv](orzecznictwo/art-75-par-2.csv) |
@@ -246,11 +247,11 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 79 § 3 | 1 | 0 | 0 | 1 | 0 | 0 | [art-79-par-3.csv](orzecznictwo/art-79-par-3.csv) |
 | art. 80 | 3 | 0 | 2 | 1 | 0 | 0 | [art-80.csv](orzecznictwo/art-80.csv) |
 | art. 80 § 1 | 1 | 0 | 0 | 1 | 0 | 0 | [art-80-par-1.csv](orzecznictwo/art-80-par-1.csv) |
-| art. 81 | 13 | 0 | 1 | 12 | 0 | 0 | [art-81.csv](orzecznictwo/art-81.csv) |
+| art. 81 | 14 | 0 | 1 | 13 | 0 | 0 | [art-81.csv](orzecznictwo/art-81.csv) |
 | art. 81 § 1 | 1 | 0 | 0 | 1 | 0 | 0 | [art-81-par-1.csv](orzecznictwo/art-81-par-1.csv) |
 | art. 81 § 2 | 1 | 0 | 0 | 1 | 0 | 0 | [art-81-par-2.csv](orzecznictwo/art-81-par-2.csv) |
-| art. 82 | 202 | 0 | 2 | 200 | 0 | 0 | [art-82.csv](orzecznictwo/art-82.csv) |
-| art. 82 § 1 | 164 | 5 | 1 | 158 | 5 | 0 | [art-82-par-1.csv](orzecznictwo/art-82-par-1.csv) |
+| art. 82 | 204 | 0 | 2 | 202 | 0 | 0 | [art-82.csv](orzecznictwo/art-82.csv) |
+| art. 82 § 1 | 166 | 5 | 1 | 160 | 5 | 0 | [art-82-par-1.csv](orzecznictwo/art-82-par-1.csv) |
 | art. 82 § 2 | 23 | 3 | 0 | 20 | 3 | 0 | [art-82-par-2.csv](orzecznictwo/art-82-par-2.csv) |
 | art. 82 § 3 | 22 | 1 | 0 | 21 | 1 | 0 | [art-82-par-3.csv](orzecznictwo/art-82-par-3.csv) |
 | art. 82 § 5 | 1 | 0 | 1 | 0 | 0 | 0 | [art-82-par-5.csv](orzecznictwo/art-82-par-5.csv) |
@@ -275,9 +276,9 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 92 | 24 | 0 | 1 | 23 | 0 | 0 | [art-92.csv](orzecznictwo/art-92.csv) |
 | art. 92 § 1 | 9 | 1 | 1 | 7 | 1 | 0 | [art-92-par-1.csv](orzecznictwo/art-92-par-1.csv) |
 | art. 92 § 2 | 1 | 0 | 0 | 1 | 0 | 0 | [art-92-par-2.csv](orzecznictwo/art-92-par-2.csv) |
-| art. 93 | 24 | 0 | 0 | 24 | 0 | 0 | [art-93.csv](orzecznictwo/art-93.csv) |
-| art. 93 § 1 | 29 | 9 | 0 | 20 | 8 | 1 | [art-93-par-1.csv](orzecznictwo/art-93-par-1.csv) |
-| art. 93 § 2 | 36 | 13 | 0 | 23 | 11 | 2 | [art-93-par-2.csv](orzecznictwo/art-93-par-2.csv) |
+| art. 93 | 28 | 0 | 0 | 28 | 0 | 0 | [art-93.csv](orzecznictwo/art-93.csv) |
+| art. 93 § 1 | 33 | 9 | 0 | 24 | 8 | 1 | [art-93-par-1.csv](orzecznictwo/art-93-par-1.csv) |
+| art. 93 § 2 | 40 | 13 | 0 | 27 | 11 | 2 | [art-93-par-2.csv](orzecznictwo/art-93-par-2.csv) |
 | art. 93 § 3 | 18 | 0 | 0 | 18 | 0 | 0 | [art-93-par-3.csv](orzecznictwo/art-93-par-3.csv) |
 | art. 93 § 4 | 22 | 3 | 0 | 19 | 3 | 0 | [art-93-par-4.csv](orzecznictwo/art-93-par-4.csv) |
 | art. 94 | 28 | 0 | 1 | 27 | 0 | 0 | [art-94.csv](orzecznictwo/art-94.csv) |
@@ -310,8 +311,8 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 103 § 2 | 8 | 1 | 0 | 7 | 0 | 1 | [art-103-par-2.csv](orzecznictwo/art-103-par-2.csv) |
 | art. 103 § 3 | 5 | 5 | 0 | 0 | 0 | 5 | [art-103-par-3.csv](orzecznictwo/art-103-par-3.csv) |
 | art. 103 § 4 | 5 | 3 | 0 | 2 | 3 | 0 | [art-103-par-4.csv](orzecznictwo/art-103-par-4.csv) |
-| art. 104 | 137 | 0 | 4 | 133 | 0 | 0 | [art-104.csv](orzecznictwo/art-104.csv) |
-| art. 104 § 1 | 161 | 27 | 6 | 128 | 30 | 0 | [art-104-par-1.csv](orzecznictwo/art-104-par-1.csv) |
+| art. 104 | 138 | 0 | 4 | 134 | 0 | 0 | [art-104.csv](orzecznictwo/art-104.csv) |
+| art. 104 § 1 | 162 | 27 | 6 | 129 | 30 | 0 | [art-104-par-1.csv](orzecznictwo/art-104-par-1.csv) |
 | art. 104 § 2 | 11 | 0 | 0 | 11 | 0 | 0 | [art-104-par-2.csv](orzecznictwo/art-104-par-2.csv) |
 | art. 104 § 7 | 1 | 0 | 0 | 1 | 0 | 0 | [art-104-par-7.csv](orzecznictwo/art-104-par-7.csv) |
 | art. 104 § 14 | 1 | 1 | 0 | 0 | 1 | 0 | [art-104-par-14.csv](orzecznictwo/art-104-par-14.csv) |
@@ -325,9 +326,9 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 107 § 2 | 4 | 0 | 2 | 2 | 2 | 0 | [art-107-par-2.csv](orzecznictwo/art-107-par-2.csv) |
 | art. 107 § 3 | 4 | 2 | 1 | 1 | 3 | 0 | [art-107-par-3.csv](orzecznictwo/art-107-par-3.csv) |
 | art. 107 § 33 | 1 | 1 | 0 | 0 | 1 | 0 | [art-107-par-33.csv](orzecznictwo/art-107-par-33.csv) |
-| art. 109 | 439 | 1 | 6 | 432 | 1 | 0 | [art-109.csv](orzecznictwo/art-109.csv) |
+| art. 109 | 441 | 1 | 6 | 434 | 1 | 0 | [art-109.csv](orzecznictwo/art-109.csv) |
 | art. 109 § 1 | 21 | 0 | 0 | 21 | 0 | 0 | [art-109-par-1.csv](orzecznictwo/art-109-par-1.csv) |
-| art. 109 § 2 | 440 | 17 | 12 | 411 | 23 | 1 | [art-109-par-2.csv](orzecznictwo/art-109-par-2.csv) |
+| art. 109 § 2 | 442 | 17 | 12 | 413 | 23 | 1 | [art-109-par-2.csv](orzecznictwo/art-109-par-2.csv) |
 | art. 110 | 8 | 5 | 2 | 1 | 5 | 1 | [art-110.csv](orzecznictwo/art-110.csv) |
 | art. 110 § 1 | 26 | 19 | 7 | 0 | 20 | 5 | [art-110-par-1.csv](orzecznictwo/art-110-par-1.csv) |
 | art. 110 § 2 | 7 | 7 | 0 | 0 | 7 | 0 | [art-110-par-2.csv](orzecznictwo/art-110-par-2.csv) |
@@ -350,19 +351,19 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 117 § 1 | 4 | 0 | 0 | 4 | 0 | 0 | [art-117-par-1.csv](orzecznictwo/art-117-par-1.csv) |
 | art. 117 § 2 | 2 | 0 | 0 | 2 | 0 | 0 | [art-117-par-2.csv](orzecznictwo/art-117-par-2.csv) |
 | art. 117 § 14 | 1 | 0 | 0 | 1 | 0 | 0 | [art-117-par-14.csv](orzecznictwo/art-117-par-14.csv) |
-| art. 118 | 568 | 2 | 3 | 563 | 3 | 0 | [art-118.csv](orzecznictwo/art-118.csv) |
-| art. 118 § 1 | 389 | 8 | 0 | 381 | 8 | 0 | [art-118-par-1.csv](orzecznictwo/art-118-par-1.csv) |
-| art. 118 § 2 | 218 | 20 | 3 | 195 | 20 | 1 | [art-118-par-2.csv](orzecznictwo/art-118-par-2.csv) |
-| art. 118 § 3 | 75 | 2 | 0 | 73 | 2 | 0 | [art-118-par-3.csv](orzecznictwo/art-118-par-3.csv) |
+| art. 118 | 576 | 2 | 3 | 571 | 3 | 0 | [art-118.csv](orzecznictwo/art-118.csv) |
+| art. 118 § 1 | 393 | 8 | 0 | 385 | 8 | 0 | [art-118-par-1.csv](orzecznictwo/art-118-par-1.csv) |
+| art. 118 § 2 | 221 | 20 | 3 | 198 | 20 | 1 | [art-118-par-2.csv](orzecznictwo/art-118-par-2.csv) |
+| art. 118 § 3 | 78 | 2 | 0 | 76 | 2 | 0 | [art-118-par-3.csv](orzecznictwo/art-118-par-3.csv) |
 | art. 118 § 4 | 57 | 1 | 0 | 56 | 1 | 0 | [art-118-par-4.csv](orzecznictwo/art-118-par-4.csv) |
 | art. 118 § 119 | 2 | 0 | 0 | 2 | 0 | 0 | [art-118-par-119.csv](orzecznictwo/art-118-par-119.csv) |
-| art. 119 | 608 | 20 | 10 | 578 | 21 | 1 | [art-119.csv](orzecznictwo/art-119.csv) |
-| art. 119 § 1 | 178 | 0 | 6 | 172 | 0 | 0 | [art-119-par-1.csv](orzecznictwo/art-119-par-1.csv) |
-| art. 119 § 2 | 44 | 0 | 0 | 44 | 0 | 0 | [art-119-par-2.csv](orzecznictwo/art-119-par-2.csv) |
+| art. 119 | 624 | 20 | 10 | 594 | 21 | 1 | [art-119.csv](orzecznictwo/art-119.csv) |
+| art. 119 § 1 | 191 | 0 | 6 | 185 | 0 | 0 | [art-119-par-1.csv](orzecznictwo/art-119-par-1.csv) |
+| art. 119 § 2 | 45 | 0 | 0 | 45 | 0 | 0 | [art-119-par-2.csv](orzecznictwo/art-119-par-2.csv) |
 | art. 119 § 4 | 1 | 0 | 0 | 1 | 0 | 0 | [art-119-par-4.csv](orzecznictwo/art-119-par-4.csv) |
-| art. 121 | 90 | 0 | 1 | 89 | 0 | 0 | [art-121.csv](orzecznictwo/art-121.csv) |
-| art. 121 § 1 | 70 | 0 | 0 | 70 | 0 | 0 | [art-121-par-1.csv](orzecznictwo/art-121-par-1.csv) |
-| art. 121 § 2 | 7 | 0 | 1 | 6 | 0 | 0 | [art-121-par-2.csv](orzecznictwo/art-121-par-2.csv) |
+| art. 121 | 96 | 0 | 1 | 95 | 0 | 0 | [art-121.csv](orzecznictwo/art-121.csv) |
+| art. 121 § 1 | 72 | 0 | 0 | 72 | 0 | 0 | [art-121-par-1.csv](orzecznictwo/art-121-par-1.csv) |
+| art. 121 § 2 | 8 | 0 | 1 | 7 | 0 | 0 | [art-121-par-2.csv](orzecznictwo/art-121-par-2.csv) |
 | art. 122 | 6 | 0 | 2 | 4 | 0 | 0 | [art-122.csv](orzecznictwo/art-122.csv) |
 | art. 122 § 1 | 3 | 0 | 1 | 2 | 0 | 0 | [art-122-par-1.csv](orzecznictwo/art-122-par-1.csv) |
 | art. 122 § 2 | 3 | 0 | 1 | 2 | 0 | 0 | [art-122-par-2.csv](orzecznictwo/art-122-par-2.csv) |

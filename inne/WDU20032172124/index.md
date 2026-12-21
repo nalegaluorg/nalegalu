@@ -132,9 +132,8 @@ source: pdf
 
 **Art. 37p.** Dyrektor izby celnej, o którym mowa w art. 37o ust. 1, przekazuje kwoty pobranej opłaty paliwowej na rachunek Funduszu, w terminie 14 dni od dnia jej pobrania.
 
-**Art. 37q.** Do ponoszenia i postępowania w sprawie opłaty paliwowej stosuje się odpowiednio przepisy ustawy z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa (Dz.U. z 1997 r. Nr 137, poz. 926, Nr 160, poz. 1083, z 1998 r. Nr 106, poz. 668, z 1999 r. Nr 11, poz. 95, Nr 92, poz. 1062, z 2000 r. Nr 94, poz. 1037, Nr 116, poz. 1216, Nr 120, poz. 1268, Nr 122, poz. 1315, z 2001 r. Nr 16, poz. 166, Nr 39, poz. 459, Nr 42, poz. 475, Nr 110, poz. 1189, Nr 125, poz. 1368, Nr 130, poz. 1452, z 2002 r. Nr 89, poz. 804, Nr 113, poz. 984, Nr 153, poz. 1271, Nr 169, poz. 1387 oraz z 2003 r. Nr 130, poz. 1188, Nr 137, poz. 1302 i Nr 170, poz.
+**Art. 37q.** Do ponoszenia i postępowania w sprawie opłaty paliwowej stosuje się odpowiednio przepisy ustawy z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa (Dz.U. z 1997 r. Nr 137, poz. 926, Nr 160, poz. 1083, z 1998 r. Nr 106, poz. 668, z 1999 r. Nr 11, poz. 95, Nr 92, poz. 1062, z 2000 r. Nr 94, poz. 1037, Nr 116, poz. 1216, Nr 120, poz. 1268, Nr 122, poz. 1315, z 2001 r. Nr 16, poz. 166, Nr 39, poz. 459, Nr 42, poz. 475, Nr 110, poz. 1189, Nr 125, poz. 1368, Nr 130, poz. 1452, z 2002 r. Nr 89, poz. 804, Nr 113, poz. 984, Nr 153, poz. 1271, Nr 169, poz. 1387 oraz z 2003 r. Nr 130, poz. 1188, Nr 137, poz. 1302 i Nr 170, poz. 1660), z zastrzeżeniem art. 37o ust. 3.
 
-- **1660)** , z zastrzeżeniem art. 37o ust. 3.
 - **8)** rozdział 6 otrzymuje brzmienie: „Rozdział 6 Krajowy Fundusz Drogowy
 
 **Art. 38.**

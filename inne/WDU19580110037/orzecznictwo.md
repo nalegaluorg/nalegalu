@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 25 lutego 1958 r. o uregulowaniu stanu prawnego mienia pozostającego pod zarządem państwowym.*
 
 Łącznie: **31** orzeczeń
-(pominięto 19 orzeczeń sądów rejonowych)
+(pominięto 21 orzeczeń sądów rejonowych)
 
 ## art. 1 (2)
 

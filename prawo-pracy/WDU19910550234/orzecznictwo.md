@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 23 maja 1991 r. o związkach zawodowych.*
 
-Łącznie: **435** orzeczeń
-(pominięto 378 orzeczeń sądów rejonowych)
+Łącznie: **437** orzeczeń
+(pominięto 384 orzeczeń sądów rejonowych)
 
 ## art. 1 (21)
 
@@ -481,7 +481,7 @@ Orzeczenia powołujące: *Ustawa z dnia 23 maja 1991 r. o związkach zawodowych.
 - 2023-12-18 | SO | [VIII Pa 38/23](https://www.saos.org.pl/judgments/512970) | Uzasadnienie
 - 2015-11-10 | SO | [VII Pz 135/15](https://www.saos.org.pl/judgments/188269) | Uzasadnienie
 
-## art. 32 (211)
+## art. 32 (213)
 
 - 2006-10-23 | TK | [SK 42/04](https://www.saos.org.pl/judgments/107697) | Wyrok ★
 - 2005-06-28 | TK | [SK 56/04](https://www.saos.org.pl/judgments/107282) | Wyrok ★
@@ -631,6 +631,7 @@ Orzeczenia powołujące: *Ustawa z dnia 23 maja 1991 r. o związkach zawodowych.
 - 2025-02-06 | SO | [VII Pa 92/23](https://www.saos.org.pl/judgments/542195) | Wyrok
 - 2023-08-31 | SO | [IV P 50/22](https://www.saos.org.pl/judgments/508760) | Wyrok
 - 2022-10-28 | SO | [VII Pa 81/20](https://www.saos.org.pl/judgments/478208) | Wyrok
+- 2022-07-06 | SO | [VII Pa 145/21](https://www.saos.org.pl/judgments/549802) | Wyrok
 - 2021-12-07 | SO | [VI Pa 11/21](https://www.saos.org.pl/judgments/511422) | Wyrok
 - 2021-07-22 | SO | [VI P 383/19](https://www.saos.org.pl/judgments/546881) | Wyrok
 - 2021-05-21 | SO | [III Pa 4/21](https://www.saos.org.pl/judgments/440324) | Wyrok
@@ -671,6 +672,7 @@ Orzeczenia powołujące: *Ustawa z dnia 23 maja 1991 r. o związkach zawodowych.
 - 2013-02-14 | SO | [V Pa 23/13](https://www.saos.org.pl/judgments/7024) | Wyrok
 - 2013-02-14 | SO | [V Pa 9/13](https://www.saos.org.pl/judgments/6503) | Wyrok
 - 2013-01-17 | SO | [V Pa 212/12](https://www.saos.org.pl/judgments/3838) | Wyrok
+- 2026-07-16 | SO | [VIII Pa 34/26](https://www.saos.org.pl/judgments/551268) | Uzasadnienie
 - 2025-04-24 | SO | [VIII Pa 519/24](https://www.saos.org.pl/judgments/530342) | Uzasadnienie
 - 2024-04-16 | SO | [VIII Pa 117/23](https://www.saos.org.pl/judgments/512920) | Uzasadnienie
 - 2023-12-18 | SO | [VIII Pa 38/23](https://www.saos.org.pl/judgments/512970) | Uzasadnienie

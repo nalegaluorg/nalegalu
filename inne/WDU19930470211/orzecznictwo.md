@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji.*
 
-Łącznie: **890** orzeczeń
-(pominięto 558 orzeczeń sądów rejonowych)
+Łącznie: **895** orzeczeń
+(pominięto 569 orzeczeń sądów rejonowych)
 
 ## art. 1 (20)
 
@@ -39,7 +39,7 @@ Orzeczenia powołujące: *Ustawa z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczc
 - 2014-01-22 | SO | [VI ACa 774/13](https://www.saos.org.pl/judgments/62417) | Wyrok
 - 2021-10-14 | SO | [VII U 1132/21](https://www.saos.org.pl/judgments/452871) | Wyrok
 
-## art. 3 (261)
+## art. 3 (262)
 
 - 2013-11-08 | SN | [I CSK 712/12](https://www.saos.org.pl/judgments/165551) | Wyrok ★
 - 2013-09-27 | SN | [I CSK 739/12](https://www.saos.org.pl/judgments/102934) | Wyrok ★
@@ -60,6 +60,7 @@ Orzeczenia powołujące: *Ustawa z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczc
 - 2025-12-04 | SO | [I AGa 84/23](https://www.saos.org.pl/judgments/545074) | Wyrok
 - 2025-03-25 | SO | [I AGa 88/23](https://www.saos.org.pl/judgments/528787) | Wyrok
 - 2024-10-21 | SO | [I AGa 279/22](https://www.saos.org.pl/judgments/520782) | Wyrok
+- 2024-06-06 | SO | [I AGa 221/22](https://www.saos.org.pl/judgments/555136) | Wyrok
 - 2024-04-04 | SO | [I AGa 302/22](https://www.saos.org.pl/judgments/495029) | Wyrok
 - 2023-11-23 | SO | [I AGa 336/22](https://www.saos.org.pl/judgments/495060) | Wyrok
 - 2023-10-17 | SO | [I AGa 52/23](https://www.saos.org.pl/judgments/495106) | Wyrok
@@ -365,7 +366,7 @@ Orzeczenia powołujące: *Ustawa z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczc
 - 2013-01-15 | SO | [I ACa 1268/12](https://www.saos.org.pl/judgments/14817) | Wyrok
 - 2015-11-26 | SO | [V ACz 1004/15](https://www.saos.org.pl/judgments/187090) | Postanowienie
 
-## art. 10 (58)
+## art. 10 (59)
 
 - 2008-11-21 | SN | [V CSK 213/08](https://www.saos.org.pl/judgments/89231) | Wyrok ★
 - 2005-01-05 | SN | [II CK 329/04](https://www.saos.org.pl/judgments/162858) | Wyrok ★
@@ -373,6 +374,7 @@ Orzeczenia powołujące: *Ustawa z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczc
 - 2002-10-22 | SN | [III CKN 271/01](https://www.saos.org.pl/judgments/81663) | Wyrok ★
 - 2002-06-19 | SN | [II CKN 1229/00](https://www.saos.org.pl/judgments/81464) | Wyrok ★
 - 2001-10-11 | SN | [II CKN 578/99](https://www.saos.org.pl/judgments/80892) | Wyrok ★
+- 2024-06-06 | SO | [I AGa 221/22](https://www.saos.org.pl/judgments/555136) | Wyrok
 - 2021-09-30 | SO | [VII AGa 335/20](https://www.saos.org.pl/judgments/469380) | Wyrok
 - 2021-08-27 | SO | [VII AGa 165/20](https://www.saos.org.pl/judgments/469378) | Wyrok
 - 2021-08-23 | SO | [VII AGa 1094/20](https://www.saos.org.pl/judgments/469376) | Wyrok
@@ -430,7 +432,7 @@ Orzeczenia powołujące: *Ustawa z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczc
 
 - 2016-05-13 | SO | [V ACa 177/16](https://www.saos.org.pl/judgments/251979) | Wyrok
 
-## art. 11 (117)
+## art. 11 (118)
 
 - 2005-01-26 | SN | [II PK 193/04](https://www.saos.org.pl/judgments/83178) | Wyrok ★
 - 2003-09-02 | SN | [I PK 389/02](https://www.saos.org.pl/judgments/82165) | Wyrok ★
@@ -522,6 +524,7 @@ Orzeczenia powołujące: *Ustawa z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczc
 - 2008-09-15 | KIO | [KIO/UZP 908/08](https://www.saos.org.pl/judgments/113102) | Wyrok
 - 2008-04-04 | KIO | [KIO/UZP 255/08](https://www.saos.org.pl/judgments/112555) | Wyrok
 - 2023-06-19 | SO | [III APa 45/22](https://www.saos.org.pl/judgments/525834) | Uzasadnienie
+- 2026-05-15 | SO | [VII P 17/24](https://www.saos.org.pl/judgments/548485) | Wyrok
 - 2020-11-26 | SO | [XII Ga 1053/19](https://www.saos.org.pl/judgments/526037) | Wyrok
 - 2020-07-07 | SO | [IV Ka 1066/18](https://www.saos.org.pl/judgments/430844) | Wyrok
 - 2019-01-30 | SO | [IV U 1294/18](https://www.saos.org.pl/judgments/374164) | Wyrok
@@ -1044,7 +1047,7 @@ Orzeczenia powołujące: *Ustawa z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczc
 - 2003-06-23 | TK | [Tw 73/02](https://www.saos.org.pl/judgments/106678) | Postanowienie ★
 - 2003-03-19 | TK | [Tw 73/02](https://www.saos.org.pl/judgments/206177) | Postanowienie ★
 
-## art. 18 (179)
+## art. 18 (181)
 
 - 2013-11-08 | SN | [I CSK 712/12](https://www.saos.org.pl/judgments/165551) | Wyrok ★
 - 2013-09-27 | SN | [I CSK 739/12](https://www.saos.org.pl/judgments/102934) | Wyrok ★
@@ -1056,6 +1059,7 @@ Orzeczenia powołujące: *Ustawa z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczc
 - 2001-02-02 | SN | [IV CKN 255/00](https://www.saos.org.pl/judgments/80300) | Wyrok ★
 - 2025-12-04 | SO | [I AGa 84/23](https://www.saos.org.pl/judgments/545074) | Wyrok
 - 2024-06-26 | SO | [III APa 2/23](https://www.saos.org.pl/judgments/528580) | Wyrok
+- 2024-06-06 | SO | [I AGa 221/22](https://www.saos.org.pl/judgments/555136) | Wyrok
 - 2023-11-23 | SO | [I AGa 336/22](https://www.saos.org.pl/judgments/495060) | Wyrok
 - 2023-10-17 | SO | [I AGa 52/23](https://www.saos.org.pl/judgments/495106) | Wyrok
 - 2023-08-10 | SO | [I AGa 255/22](https://www.saos.org.pl/judgments/494986) | Wyrok
@@ -1207,6 +1211,7 @@ Orzeczenia powołujące: *Ustawa z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczc
 - 2009-09-15 | SO | [I ACa 422/09](https://www.saos.org.pl/judgments/6457) | Wyrok
 - 2007-06-06 | SO | [V ACa 253/07](https://www.saos.org.pl/judgments/489) | Wyrok
 - 2005-11-09 | SO | [I ACa 1155/05](https://www.saos.org.pl/judgments/458545) | Wyrok
+- 2024-03-18 | SO | [I AGz 240/23](https://www.saos.org.pl/judgments/551912) | Postanowienie
 - 2015-11-26 | SO | [V ACz 1004/15](https://www.saos.org.pl/judgments/187090) | Postanowienie
 - 2015-10-12 | SO | [I ACz 1703/15](https://www.saos.org.pl/judgments/190437) | Postanowienie
 - 2015-01-21 | SO | [I ACz 2602/14](https://www.saos.org.pl/judgments/130537) | Postanowienie
@@ -1250,7 +1255,7 @@ Orzeczenia powołujące: *Ustawa z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczc
 - 2013-10-04 | SO | [I ACa 913/13](https://www.saos.org.pl/judgments/59843) | Wyrok
 - 2012-11-15 | SO | [I ACa 1024/12](https://www.saos.org.pl/judgments/6222) | Wyrok
 
-## art. 23 (26)
+## art. 23 (27)
 
 - 2002-04-03 | SN | [V KKN 223/00](https://www.saos.org.pl/judgments/81334) | Wyrok ★
 - 2023-09-28 | SO | [II AKa 42/22](https://www.saos.org.pl/judgments/501095) | Wyrok
@@ -1270,6 +1275,7 @@ Orzeczenia powołujące: *Ustawa z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczc
 - 2023-02-07 | SO | [II S 1/23](https://www.saos.org.pl/judgments/519179) | Postanowienie
 - 2023-06-20 | SO | [II AKa 273/22](https://www.saos.org.pl/judgments/491451) | Uzasadnienie
 - 2019-12-04 | SO | [II AKa 175/19](https://www.saos.org.pl/judgments/453588) | Uzasadnienie
+- 2026-05-15 | SO | [VII P 17/24](https://www.saos.org.pl/judgments/548485) | Wyrok
 - 2020-07-07 | SO | [IV Ka 1066/18](https://www.saos.org.pl/judgments/430844) | Wyrok
 - 2016-06-13 | SO | [II K 648/14](https://www.saos.org.pl/judgments/236878) | Wyrok
 - 2014-12-18 | SO | [III K 357/10](https://www.saos.org.pl/judgments/130852) | Wyrok
@@ -1317,9 +1323,10 @@ Orzeczenia powołujące: *Ustawa z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczc
 
 - 2011-08-11 | KIO | [KIO 1642/11](https://www.saos.org.pl/judgments/118635) | Wyrok
 
-## art. 26 (7)
+## art. 26 (8)
 
 - 2002-09-26 | SN | [I KZP 24/02](https://www.saos.org.pl/judgments/81588) | Uchwała ★
+- 2026-03-04 | SO | [I ACa 2116/22](https://www.saos.org.pl/judgments/551799) | Wyrok
 - 2018-12-20 | SO | [I AGa 204/18](https://www.saos.org.pl/judgments/414154) | Wyrok
 - 2016-02-11 | SO | [II AKa 360/15](https://www.saos.org.pl/judgments/253917) | Wyrok
 - 2015-09-18 | SO | [I ACa 359/15](https://www.saos.org.pl/judgments/181268) | Wyrok
@@ -1391,8 +1398,9 @@ Orzeczenia powołujące: *Ustawa z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczc
 
 - 2004-04-07 | SN | [III SK 28/04](https://www.saos.org.pl/judgments/82603) | Wyrok ★
 
-## (ogólnie) (87)
+## (ogólnie) (88)
 
+- 2025-09-26 | SO | [I AGa 133/24](https://www.saos.org.pl/judgments/547909) | Wyrok
 - 2023-02-08 | SO | [I AGa 175/21](https://www.saos.org.pl/judgments/486976) | Wyrok
 - 2021-10-19 | SO | [I ACa 755/20](https://www.saos.org.pl/judgments/450634) | Wyrok
 - 2021-09-07 | SO | [I AGa 123/20](https://www.saos.org.pl/judgments/451256) | Wyrok

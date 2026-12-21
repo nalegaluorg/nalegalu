@@ -2,21 +2,26 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 27 czerwca 1997 r. o służbie medycyny pracy.*
 
-Łącznie: **22** orzeczeń
+Łącznie: **23** orzeczeń
 (pominięto 13 orzeczeń sądów rejonowych)
 
 ## art. 4 (1)
 
 - 2018-05-23 | SO | [III APa 22/17](https://www.saos.org.pl/judgments/362833) | Wyrok
 
-## art. 6 (2)
+## art. 6 (3)
 
 - 2013-04-25 | SO | [I ACa 295/13](https://www.saos.org.pl/judgments/15162) | Wyrok
+- 2024-07-05 | SO | [III AUa 111/24](https://www.saos.org.pl/judgments/553665) | Uzasadnienie
 - 2013-11-29 | SO | [IV Pa 55/13](https://www.saos.org.pl/judgments/31956) | Wyrok
 
 ## art. 7 (1)
 
 - 2013-04-25 | SO | [I ACa 295/13](https://www.saos.org.pl/judgments/15162) | Wyrok
+
+## art. 9 (1)
+
+- 2024-07-05 | SO | [III AUa 111/24](https://www.saos.org.pl/judgments/553665) | Uzasadnienie
 
 ## art. 12 (4)
 

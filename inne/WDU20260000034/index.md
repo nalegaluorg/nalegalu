@@ -22,9 +22,9 @@ source: pdf
 | Typ aktu | Ustawa |
 | Status | obowiązujący |
 | W mocy | tak |
-| Data ogłoszenia | 2026-12-17 |
+| Data ogłoszenia | 2025-12-17 |
 | Data wydania | 2026-01-13 |
-| Ostatnia zmiana | 2026-01-19 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000034) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/34/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 27 października 2017 r. o finansowaniu zadań oświatowych (Dz. U. z 2025 r. poz. 439 i 1792) wprowadza się następujące zmiany:

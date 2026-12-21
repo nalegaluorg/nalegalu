@@ -29,8 +29,7 @@ source: pdf
 
 **Art. 1.** W ustawie z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. Nr 88, poz. 553, z późn. zm. ) wprowadza się następujące zmiany:
 
-- **1)** art. 113 otrzymuje brzmienie: „Art. 113. Niezależnie od przepisów obowiązujących w miejscu popełnienia przestępstwa, ustawę karną polską stosuje się do obywatela polskiego oraz cudzoziemca, którego nie postanowiono wydać, w razie popełnienia przez niego za granicą przestępstwa, do którego ścigania Rzeczpospolita Polska jest zobowiązana na mocy umowy międzynarodowej, lub przestępstwa określonego w Rzymskim Statucie Międzynarodowego Trybunału Karnego sporządzonym w Rzymie dnia 17 lipca 1998 r. (Dz. U. z 2003 r. Nr 78, poz.
-- **708)** .”;
+- **1)** art. 113 otrzymuje brzmienie: „Art. 113. Niezależnie od przepisów obowiązujących w miejscu popełnienia przestępstwa, ustawę karną polską stosuje się do obywatela polskiego oraz cudzoziemca, którego nie postanowiono wydać, w razie popełnienia przez niego za granicą przestępstwa, do którego ścigania Rzeczpospolita Polska jest zobowiązana na mocy umowy międzynarodowej, lub przestępstwa określonego w Rzymskim Statucie Międzynarodowego Trybunału Karnego sporządzonym w Rzymie dnia 17 lipca 1998 r. (Dz. U. z 2003 r. Nr 78, poz. 708).”;
 - **2)** w art. 115:
     - **a)** w § 13 w pkt 8 kropkę zastępuje się przecinkiem i dodaje się pkt 9 w brzmieniu: „9) pracownik międzynarodowego trybunału karnego, chyba że pełni wyłącznie czynności usługowe.”,
     - **b)** po § 21 dodaje się § 22 i 23 w brzmieniu: „§ 22. Handlem ludźmi jest werbowanie, transport, dostarczanie, przekazywanie, przechowywanie lub przyjmowanie osoby z zastosowaniem:

@@ -2,12 +2,13 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 19 listopada 2009 r. o grach hazardowych*
 
-Łącznie: **484** orzeczeń
-(pominięto 1254 orzeczeń sądów rejonowych)
+Łącznie: **486** orzeczeń
+(pominięto 1262 orzeczeń sądów rejonowych)
 
-## art. 1 (107)
+## art. 1 (108)
 
 - 2013-08-28 | SN | [V KK 15/13](https://www.saos.org.pl/judgments/102751) | Postanowienie
+- 2025-12-08 | SO | [II AKa 620/24](https://www.saos.org.pl/judgments/551862) | Wyrok
 - 2016-10-11 | SO | [I ACa 1665/15](https://www.saos.org.pl/judgments/262145) | Wyrok
 - 2016-07-28 | SO | [I ACa 220/16](https://www.saos.org.pl/judgments/253200) | Wyrok
 - 2015-12-02 | SO | [VI ACa 1683/14](https://www.saos.org.pl/judgments/216995) | Wyrok
@@ -1487,7 +1488,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 listopada 2009 r. o grach hazardowych
 - 2019-02-18 | SO | [VI Ka 357/18](https://www.saos.org.pl/judgments/374625) | Wyrok
 - 2017-08-18 | SO | [V Kz 591/17](https://www.saos.org.pl/judgments/299373) | Uzasadnienie
 
-## art. 15 (22)
+## art. 15 (23)
 
 - 2013-07-23 | TK | [P 4/11](https://www.saos.org.pl/judgments/111607) | Wyrok ★
 - 2010-12-31 | TK | [Tw 25/10](https://www.saos.org.pl/judgments/206298) | Postanowienie ★
@@ -1509,6 +1510,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 listopada 2009 r. o grach hazardowych
 - 2018-07-10 | SO | [IV Ka 599/18](https://www.saos.org.pl/judgments/359994) | Wyrok
 - 2017-09-11 | SO | [IV Ka 473/17](https://www.saos.org.pl/judgments/311792) | Wyrok
 - 2016-10-19 | KIO | [KIO 1890/15](https://www.saos.org.pl/judgments/264921) | Postanowienie
+- 2026-09-15 | SO | [I C 550/24](https://www.saos.org.pl/judgments/551918) | Uzasadnienie
 - 2026-05-15 | SO | [VI Ka 1466/25](https://www.saos.org.pl/judgments/546858) | Uzasadnienie
 - 2022-10-10 | SO | [X GC 521/22](https://www.saos.org.pl/judgments/488500) | Zarządzenie
 

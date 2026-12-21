@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2006-07-14 |
 | Data wydania | 2006-08-11 |
-| Ostatnia zmiana | 2026-01-20 |
+| Ostatnia zmiana | 2026-08-21 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20061441043) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2006/1043/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -40,8 +40,8 @@ source: pdf
 
 **Art. 2.** Użyte w ustawie określenia oznaczają:
 
-- **1)** granica – granicę państwową Rzeczypospolitej Polskiej w rozumieniu przepisów ustawy z dnia 12 października 1990 r. o ochronie granicy państwowej (Dz. U. z 2025 r. poz. 184);
-- **2)** dokument podróży – dokument podróży w rozumieniu przepisów ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2024 r. poz. 769, 1222 i 1688 oraz z 2025 r. poz. 619, 621 i 622);
+- **1)** granica – granicę państwową Rzeczypospolitej Polskiej w rozumieniu przepisów ustawy z dnia 12 października 1990 r. o ochronie granicy państwowej (Dz. U. z 2026 r. poz. 919);
+- **2)** dokument podróży – dokument podróży w rozumieniu przepisów ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2025 r. poz. 1079 i 1794 oraz z 2026 r. poz. 203);
 - **2a)** kraj pochodzenia – państwo, którego obywatelem jest cudzoziemiec, a w przypadku cudzoziemca, którego obywatelstwa nie da się ustalić lub który nie posiada obywatelstwa żadnego państwa – państwo, w którym stale zamieszkuje;
 - **3)** obywatel UE – cudzoziemca:
     - **a)** obywatela państwa członkowskiego Unii Europejskiej,
@@ -54,7 +54,7 @@ source: pdf
     - **b)** w przypadku członka rodziny obywatela Rzeczypospolitej Polskiej – cudzoziemca niebędącego obywatelem UE: – małżonka obywatela Rzeczypospolitej Polskiej w przypadku spełnienia łącznie następujących warunków: – – obywatel Rzeczypospolitej Polskiej bezpośrednio przed przyjazdem na terytorium Rzeczypospolitej Polskiej posiadał prawo pobytu powyżej 3 miesięcy lub prawo stałego pobytu w innym państwie członkowskim Unii Europejskiej, państwie członkowskim Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stronie umowy o Europejskim Obszarze Gospodarczym, Konfederacji Szwajcarskiej lub Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii Północnej, – – związek małżeński z obywatelem Rzeczypospolitej Polskiej został zawarty przed pobytem w innym państwie członkowskim Unii Europejskiej, państwie członkowskim Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stronie umowy o Europejskim Obszarze Gospodarczym, Konfederacji Szwajcarskiej lub Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii Północnej lub w trakcie pobytu w tym państwie, – – obywatel Rzeczypospolitej Polskiej zamierza ponownie zamieszkać na terytorium Rzeczypospolitej Polskiej na stałe, – małżonka obywatela Rzeczypospolitej Polskiej posiadającego poprzednio obywatelstwo innego państwa członkowskiego Unii Europejskiej, państwa członkowskiego Europejskiego Porozumienia o Wolnym Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym, Konfederacji Szwajcarskiej lub Zjednoczonego Królestwa Wielkiej Brytanii i Irlandii Północnej, – bezpośredniego zstępnego obywatela Rzeczypospolitej Polskiej lub jego małżonka, w wieku do 21 lat lub pozostającego na utrzymaniu obywatela Rzeczypospolitej Polskiej lub jego małżonka, w przypadku spełnienia łącznie następujących warunków: – – obywatel Rzeczypospolitej Polskiej bezpośrednio przed przyjazdem na terytorium Rzeczypospolitej Polskiej posiadał prawo pobytu powyżej 3 miesięcy lub prawo stałego pobytu w innym państwie członkowskim Unii Europejskiej, państwie członkowskim Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stronie umowy o Europejskim Obszarze Gospodarczym, Konfederacji Szwajcarskiej lub Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii Północnej, – – życie rodzinne z obywatelem Rzeczypospolitej Polskiej zostało rozwinięte lub umocnione przed pobytem w innym państwie członkowskim Unii Europejskiej, państwie członkowskim Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stronie umowy o Europejskim Obszarze Gospodarczym, Konfederacji Szwajcarskiej lub Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii Północnej lub w trakcie pobytu w tym państwie, – – obywatel Rzeczypospolitej Polskiej zamierza ponownie zamieszkać na terytorium Rzeczypospolitej Polskiej na stałe, – bezpośredniego wstępnego obywatela Rzeczypospolitej Polskiej lub jego małżonka, pozostającego na utrzymaniu obywatela Rzeczypospolitej Polskiej lub jego małżonka, w przypadku spełnienia łącznie następujących warunków: – – obywatel Rzeczypospolitej Polskiej bezpośrednio przed przyjazdem na terytorium Rzeczypospolitej Polskiej posiadał prawo pobytu powyżej 3 miesięcy lub prawo stałego pobytu w innym państwie członkowskim Unii Europejskiej, państwie członkowskim Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stronie umowy o Europejskim Obszarze Gospodarczym, Konfederacji Szwajcarskiej lub Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii Północnej, – – życie rodzinne z obywatelem Rzeczypospolitej Polskiej zostało rozwinięte lub umocnione przed pobytem w innym państwie członkowskim Unii Europejskiej, państwie członkowskim Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stronie umowy o Europejskim Obszarze Gospodarczym, Konfederacji Szwajcarskiej lub Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii Północnej lub w trakcie pobytu w tym państwie, – – obywatel Rzeczypospolitej Polskiej zamierza ponownie zamieszkać na terytorium Rzeczypospolitej Polskiej na stałe, – bezpośredniego wstępnego małoletniego obywatela Rzeczypospolitej Polskiej, w przypadku spełnienia łącznie następujących warunków: – – małoletni obywatel Rzeczypospolitej Polskiej bezpośrednio przed przyjazdem na terytorium Rzeczypospolitej Polskiej posiadał prawo pobytu powyżej 3 miesięcy lub prawo stałego pobytu w innym państwie członkowskim Unii Europejskiej, państwie członkowskim Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stronie umowy o Europejskim Obszarze Gospodarczym, Konfederacji Szwajcarskiej lub Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii Północnej, – – małoletni obywatel Rzeczypospolitej Polskiej zamierza ponownie zamieszkać na terytorium Rzeczypospolitej Polskiej na stałe, – – bezpośredni wstępny sprawuje faktyczną opiekę nad tym małoletnim obywatelem Rzeczypospolitej Polskiej, – – małoletni obywatel Rzeczypospolitej Polskiej pozostaje na utrzymaniu bezpośredniego wstępnego, – bezpośredniego wstępnego małoletniego obywatela Rzeczypospolitej Polskiej, w przypadku spełnienia łącznie następujących warunków: – – małoletni obywatel Rzeczypospolitej Polskiej zamierza zamieszkać na terytorium Rzeczypospolitej Polskiej na stałe, – – bezpośredni wstępny sprawuje samodzielnie faktyczną opiekę nad tym małoletnim obywatelem Rzeczypospolitej Polskiej, – – małoletni obywatel Rzeczypospolitej Polskiej pozostaje na utrzymaniu bezpośredniego wstępnego,
     - **c)** w przypadku członka rodziny obywatela UE, o którym mowa w pkt 3 lit. d – cudzoziemca, o którym mowa w art. 9 lit. a Umowy Wystąpienia;
 
-- **5)** osoba pracująca na własny rachunek – osobę fizyczną będącą przedsiębiorcą w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236, z późn. zm. ), a także każdą inną osobę fizyczną wykonującą działalność zarobkową we własnym imieniu i na własny rachunek, nawet gdy inne ustawy nie zaliczają tej działalności do działalności gospodarczej, lub osoby wykonującej taką działalność do przedsiębiorców;
+- **5)** osoba pracująca na własny rachunek – osobę fizyczną będącą przedsiębiorcą w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507), a także każdą inną osobę fizyczną wykonującą działalność zarobkową we własnym imieniu i na własny rachunek, nawet gdy inne ustawy nie zaliczają tej działalności do działalności gospodarczej, lub osoby wykonującej taką działalność do przedsiębiorców;
 - **6)** państwo członkowskie – państwo członkowskie Unii Europejskiej, państwo członkowskie Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stronę umowy o Europejskim Obszarze Gospodarczym, Konfederację Szwajcarską;
 - **7)** pracownik – osobę pozostającą w stosunku pracy, a także osobę wykonującą pracę w ramach umowy cywilnoprawnej;
 - **8)** wiza – wizę w rozumieniu przepisów ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach.
@@ -74,9 +74,9 @@ source: pdf
 
 **Art. 3.**
 
-1. Do postępowań w sprawach uregulowanych w ustawie stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572 oraz z 2025 r. poz. 769), o ile ustawa nie stanowi inaczej.
+1. Do postępowań w sprawach uregulowanych w ustawie stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691), o ile ustawa nie stanowi inaczej.
 
-2. Do postępowań w sprawach uregulowanych w ustawie, a należących do właściwości konsulów, stosuje się przepisy ustawy z dnia 25 czerwca 2015 r. – Prawo konsularne (Dz. U. z 2023 r. poz. 1329 oraz z 2025 r. poz. 1006), o ile ustawa nie stanowi inaczej.
+2. Do postępowań w sprawach uregulowanych w ustawie, a należących do właściwości konsulów, stosuje się przepisy ustawy z dnia 25 czerwca 2015 r. – Prawo konsularne (Dz. U. z 2026 r. poz. 711), o ile ustawa nie stanowi inaczej.
 
 3. W sprawach należących do właściwości wojewody, uregulowanych w ustawie, nie stosuje się przepisu art. 20 ustawy z dnia 23 stycznia 2009 r. o wojewodzie i administracji rządowej w województwie (Dz. U. z 2025 r. poz. 428).
 
@@ -193,7 +193,9 @@ source: pdf
 
 4. Odmowa wydania wizy przez konsula następuje w drodze decyzji.
 
-5. Od decyzji o odmowie wydania wizy wydanej przez konsula przysługuje odwołanie do ministra właściwego do spraw zagranicznych, a od decyzji o odmowie wydania wizy, wydanej przez komendanta placówki Straży Granicznej – do Komendanta Głównego Straży Granicznej. <6. Konsul, który wydał członkowi rodziny niebędącemu obywatelem UE wizę krajową, usuwa dane tego cudzoziemca zarejestrowane w EES, zgodnie z art. 35 ust. 6 rozporządzenia nr 2017/2226 w terminie 5 dni roboczych od umieszczenia tej wizy w dokumencie, o którym mowa w art. 78 ust. 1 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach.>
+5. Od decyzji o odmowie wydania wizy wydanej przez konsula przysługuje odwołanie do ministra właściwego do spraw zagranicznych, a od decyzji o odmowie wydania wizy, wydanej przez komendanta placówki Straży Granicznej – do Komendanta Głównego Straży Granicznej.
+
+6. Konsul, który wydał członkowi rodziny niebędącemu obywatelem UE wizę krajową, usuwa dane tego cudzoziemca zarejestrowane w EES, zgodnie z art. 35 ust. 6 rozporządzenia nr 2017/2226 w terminie 5 dni roboczych od umieszczenia tej wizy w dokumencie, o którym mowa w art. 78 ust. 1 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach.
 
 **Art. 10a.**
 
@@ -229,7 +231,11 @@ source: pdf
 - **1)** konsula – przysługuje odwołanie do ministra właściwego do spraw zagranicznych;
 - **2)** komendanta oddziału Straży Granicznej lub komendanta placówki Straży Granicznej – przysługuje odwołanie do Komendanta Głównego Straży Granicznej.
 
-**Art. 10e.** <1.> Wydanie decyzji o cofnięciu lub unieważnieniu wizy odnotowuje się w dokumencie podróży. <2. Organ, który unieważnił lub cofnął członkowi rodziny niebędącemu obywatelem UE wizę Schengen, niezwłocznie pobiera dane, o których mowa w art. 19 ust. 1 rozporządzenia nr 2017/2226, z Wizowego Systemu Informacyjnego i importuje je bezpośrednio do ostatniego wpisu dotyczącego wjazdu/wyjazdu tego cudzoziemca zarejestrowanego w EES, zgodnie z art. 13 rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 767/2008 z dnia 9 lipca 2008 r. w sprawie Wizowego Systemu Informacyjnego (VIS) oraz wymiany informacji pomiędzy państwami członkowskimi na temat wiz krótkoterminowych, wiz długoterminowych i dokumentów pobytowych (rozporządzenie w sprawie VIS) (Dz. Urz. UE L 218 z 13.08.2008, str. 60, z późn. zm. ).>
+**Art. 10e.**
+
+1. Wydanie decyzji o cofnięciu lub unieważnieniu wizy odnotowuje się w dokumencie podróży.
+
+2. Organ, który unieważnił lub cofnął członkowi rodziny niebędącemu obywatelem UE wizę Schengen, niezwłocznie pobiera dane, o których mowa w art. 19 ust. 1 rozporządzenia nr 2017/2226, z Wizowego Systemu Informacyjnego i importuje je bezpośrednio do ostatniego wpisu dotyczącego wjazdu/wyjazdu tego cudzoziemca zarejestrowanego w EES, zgodnie z art. 13 rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 767/2008 z dnia 9 lipca 2008 r. w sprawie Wizowego Systemu Informacyjnego (VIS) oraz wymiany informacji pomiędzy państwami członkowskimi na temat wiz krótkoterminowych, wiz długoterminowych i dokumentów pobytowych (rozporządzenie w sprawie VIS) (Dz. Urz. UE L 218 z 13.08.2008, str. 60, z późn. zm. ).
 
 **Art. 11.**
 
@@ -264,7 +270,7 @@ source: pdf
 
 3. Na zagrożenie dla interesu społecznego nie można się powoływać dla celów gospodarczych.
 
-**Art. 12.** Komendant placówki Straży Granicznej umożliwia obywatelowi UE lub członkowi rodziny niebędącemu obywatelem UE, przez okres nie dłuższy niż 72 godziny przed wydaniem decyzji o odmowie wjazdu na terytorium Rzeczypospolitej Polskiej, podjęcie działań zmierzających do uzyskania dokumentów, o których mowa odpowiednio w art. 9 ust. 1 lub 2, albo do udowodnienia w inny, niebudzący wątpliwości sposób, że osoby te są uprawnione do korzystania ze swobody przepływu osób.
+**Art. 12.** Komendant placówki Straży Granicznej umożliwia obywatelowi UE lub członkowi rodziny niebędącemu obywatelem UE, przez okres niedłuższy niż 72 godziny przed wydaniem decyzji o odmowie wjazdu na terytorium Rzeczypospolitej Polskiej, podjęcie działań zmierzających do uzyskania dokumentów, o których mowa odpowiednio w art. 9 ust. 1 lub 2, albo do udowodnienia w inny, niebudzący wątpliwości sposób, że osoby te są uprawnione do korzystania ze swobody przepływu osób.
 
 **Art. 13.**
 
@@ -287,9 +293,9 @@ source: pdf
 1. Bez konieczności zachowania warunków pobytu określonych w niniejszym rozdziale na terytorium Rzeczypospolitej Polskiej może przebywać:
 
 - **1)** obywatel UE i członek rodziny niebędący obywatelem UE – przez okres do 3 miesięcy;
-- **2)** obywatel UE, który wjechał na to terytorium w celu poszukiwania pracy – przez okres nie dłuższy niż 6 miesięcy od upływu okresu, o którym mowa w pkt 1, chyba że po upływie okresu 6 miesięcy wykaże, że aktywnie kontynuuje poszukiwanie pracy i ma rzeczywiste szanse na zatrudnienie.
+- **2)** obywatel UE, który wjechał na to terytorium w celu poszukiwania pracy – przez okres niedłuższy niż 6 miesięcy od upływu okresu, o którym mowa w pkt 1, chyba że po upływie okresu 6 miesięcy wykaże, że aktywnie kontynuuje poszukiwanie pracy i ma rzeczywiste szanse na zatrudnienie.
 
-1a. Jeżeli obywatel UE został zarejestrowany jako osoba poszukująca pracy we właściwym powiatowym urzędzie pracy, okres 6 miesięcy, o którym mowa w ust. 1 pkt 2, rozpoczyna bieg od dnia tego zarejestrowania, jeżeli do zarejestrowania doszło nie później niż w ciągu 14 dni od upływu okresu, o którym mowa w ust. 1 pkt 1.
+1a. Jeżeli obywatel UE został zarejestrowany jako osoba poszukująca pracy we właściwym powiatowym urzędzie pracy, okres 6 miesięcy, o którym mowa w ust. 1 pkt 2, rozpoczyna bieg od dnia tego zarejestrowania, jeżeli do zarejestrowania doszło niepóźniej niż w ciągu 14 dni od upływu okresu, o którym mowa w ust. 1 pkt 1.
 
 2. W okresie, o którym mowa w ust. 1:
 
@@ -300,7 +306,7 @@ source: pdf
 
 - **1)** jest pracownikiem lub osobą pracującą na własny rachunek na terytorium Rzeczypospolitej Polskiej;
 - **2)** posiada wystarczające środki finansowe do utrzymania siebie i członków rodziny na terytorium Rzeczypospolitej Polskiej, tak aby nie stanowić obciążenia dla pomocy społecznej, oraz:
-    - **a)** posiada ubezpieczenie zdrowotne w rozumieniu przepisów ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2024 r. poz. 146, z późn. zm. ) lub
+    - **a)** posiada ubezpieczenie zdrowotne w rozumieniu przepisów ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2025 r. poz. 1461, z późn. zm. ) lub
     - **b)** jest osobą uprawnioną do świadczeń opieki zdrowotnej na podstawie przepisów o koordynacji w rozumieniu art. 5 pkt 23 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych, lub
     - **c)** posiada dokument potwierdzający posiadanie prywatnego ubezpieczenia zdrowotnego, pokrywającego wszelkie wydatki, które mogą wyniknąć podczas pobytu na terytorium Rzeczypospolitej Polskiej w związku z potrzebą pomocy medycznej lub leczeniem szpitalnym, w którym ubezpieczyciel zobowiązuje się do pokrycia kosztów udzielonych ubezpieczonemu świadczeń zdrowotnych bezpośrednio na rzecz podmiotu udzielającego takich świadczeń, na podstawie wystawionego przez ten podmiot rachunku;
 
@@ -335,7 +341,7 @@ source: pdf
 
 2. Członek rodziny niebędący obywatelem UE zachowuje prawo pobytu w przypadku:
 
-- **1)** śmierci obywatela UE, o którym mowa w art. 16 lub art. 17, lub obywatela Rzeczypospolitej Polskiej, jeżeli przebywał z nim na terytorium Rzeczypospolitej Polskiej przez okres nie krótszy niż rok przed dniem jego śmierci;
+- **1)** śmierci obywatela UE, o którym mowa w art. 16 lub art. 17, lub obywatela Rzeczypospolitej Polskiej, jeżeli przebywał z nim na terytorium Rzeczypospolitej Polskiej przez okres niekrótszy niż rok przed dniem jego śmierci;
 - **2)** rozwodu lub unieważnienia małżeństwa z zamieszkującym na terytorium Rzeczypospolitej Polskiej obywatelem UE, o którym mowa w art. 16 lub art. 17, lub obywatelem Rzeczypospolitej Polskiej, jeżeli:
     - **a)** małżeństwo trwało co najmniej 3 lata przed wszczęciem postępowania w sprawie o rozwód lub o unieważnienie małżeństwa, w tym co najmniej rok w czasie pobytu obywatela UE lub obywatela Rzeczypospolitej Polskiej na terytorium Rzeczypospolitej Polskiej, lub
     - **b)** jako były małżonek obywatela UE lub obywatela Rzeczypospolitej Polskiej sprawuje opiekę nad jego dziećmi, na podstawie porozumienia między byłymi małżonkami lub na podstawie orzeczenia sądu, lub
@@ -360,7 +366,7 @@ source: pdf
 
 1. Zarejestrowanie pobytu następuje na wniosek obywatela UE, a wydanie karty pobytowej – na wniosek członka rodziny niebędącego obywatelem UE.
 
-2. Wniosek o zarejestrowanie pobytu lub o wydanie karty pobytowej składa się osobiście, nie później niż w następnym dniu po upływie 3 miesięcy od dnia wjazdu na terytorium Rzeczypospolitej Polskiej, z wyjątkiem następujących przypadków:
+2. Wniosek o zarejestrowanie pobytu lub o wydanie karty pobytowej składa się osobiście, niepóźniej niż w następnym dniu po upływie 3 miesięcy od dnia wjazdu na terytorium Rzeczypospolitej Polskiej, z wyjątkiem następujących przypadków:
 
 - **1)** wniosek o zarejestrowanie pobytu lub o wydanie karty pobytowej osobie małoletniej składają rodzice lub ustanowieni przez sąd lub inny organ opiekunowie albo jeden z rodziców lub ustanowionych przez sąd lub inny organ opiekunów;
 - **2)** wniosek o zarejestrowanie pobytu lub o wydanie karty pobytowej osobie ubezwłasnowolnionej całkowicie pozostającej pod władzą rodzicielską składają rodzice, a niepozostającej pod władzą rodzicielską składa opiekun ustanowiony przez sąd lub inny organ;
@@ -378,7 +384,7 @@ source: pdf
 
 5. Członkowi rodziny niebędącemu obywatelem UE wydaje się niezwłocznie zaświadczenie o złożeniu wniosku.
 
-**Art. 22.** Zarejestrowania pobytu i wydania zaświadczenia o zarejestrowaniu pobytu obywatela UE dokonuje się niezwłocznie, a kartę pobytową wydaje się nie później niż w terminie 6 miesięcy od dnia złożenia wniosku o jej wydanie, albo w tych terminach odmawia się zarejestrowania pobytu lub wydania karty.
+**Art. 22.** Zarejestrowania pobytu i wydania zaświadczenia o zarejestrowaniu pobytu obywatela UE dokonuje się niezwłocznie, a kartę pobytową wydaje się niepóźniej niż w terminie 6 miesięcy od dnia złożenia wniosku o jej wydanie, albo w tych terminach odmawia się zarejestrowania pobytu lub wydania karty.
 
 **Art. 23.**
 
@@ -564,7 +570,7 @@ source: pdf
 
 2. Obywatelowi UE lub członkowi rodziny niebędącemu obywatelem UE, który zawiadomił o utracie lub uszkodzeniu zaświadczenia o zarejestrowaniu pobytu obywatela UE lub karty pobytowej, wydaje się nieodpłatnie zaświadczenie potwierdzające ten fakt.
 
-3. Zaświadczenie, o którym mowa w ust. 2, jest ważne do czasu wymiany zaświadczenia o zarejestrowaniu pobytu obywatela UE lub karty pobytowej, nie dłużej jednak niż przez 2 miesiące.
+3. Zaświadczenie, o którym mowa w ust. 2, jest ważne do czasu wymiany zaświadczenia o zarejestrowaniu pobytu obywatela UE lub karty pobytowej, niedłużej jednak niż przez 2 miesiące.
 
 4. Zawiadomienia, o którym mowa w ust. 1, dokonuje się na formularzu zawierającym dane, o których mowa w art. 28 ust. 1, oraz podpis zawiadamiającego.
 
@@ -623,13 +629,13 @@ source: pdf
 - **2)** wydano mu decyzję o unieważnieniu zarejestrowania pobytu lub karty pobytowej;
 - **3)** uzyskał dokument potwierdzający prawo stałego pobytu lub kartę stałego pobytu.
 
-2. Obywatel UE lub członek rodziny niebędący obywatelem UE zwraca zaświadczenie o zarejestrowaniu pobytu obywatela UE lub kartę pobytową niezwłocznie, nie później jednak niż w terminie 14 dni od dnia, w którym:
+2. Obywatel UE lub członek rodziny niebędący obywatelem UE zwraca zaświadczenie o zarejestrowaniu pobytu obywatela UE lub kartę pobytową niezwłocznie, niepóźniej jednak niż w terminie 14 dni od dnia, w którym:
 
 - **1)** doręczono mu dokument potwierdzający nabycie obywatelstwa polskiego lub
 - **2)** decyzja, o której mowa w ust. 1 pkt 2, stała się ostateczna, lub
 - **3)** odebrał dokument potwierdzający prawo stałego pobytu lub kartę stałego pobytu.
 
-3. Podmiot uprawniony do pochówku na podstawie art. 10 ust. 1 ustawy z dnia 31 stycznia 1959 r. o cmentarzach i chowaniu zmarłych (Dz. U. z 2024 r. poz. 576 oraz z 2025 r. poz. 637) niezwłocznie zwraca zaświadczenie o zarejestrowaniu pobytu obywatela UE lub kartę pobytową organowi, który to zaświadczenie lub tę kartę wydał.
+3. Podmiot uprawniony do pochówku na podstawie art. 10 ust. 1 ustawy z dnia 31 stycznia 1959 r. o cmentarzach i chowaniu zmarłych (Dz. U. z 2025 r. poz. 1590) niezwłocznie zwraca zaświadczenie o zarejestrowaniu pobytu obywatela UE lub kartę pobytową organowi, który to zaświadczenie lub tę kartę wydał.
 
 4. Organ, któremu zwrócono zaświadczenie o zarejestrowaniu pobytu obywatela UE lub kartę pobytową, wydaje na wniosek obywatela UE lub członka rodziny niebędącego obywatelem UE nieodpłatnie zaświadczenie o zwrocie zaświadczenia o zarejestrowaniu pobytu obywatela UE lub karty pobytowej ważne przez okres 30 dni.
 
@@ -711,7 +717,7 @@ source: pdf
 
 **Art. 41a.**
 
-1. Obywatelowi UE lub członkowi rodziny niebędącemu obywatelem UE, w stosunku do którego istnieje domniemanie, że jest ofiarą handlu ludźmi w rozumieniu art. 115 § 22 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383), zwanej dalej „Kodeksem karnym”, wydaje się zaświadczenie potwierdzające istnienie tego domniemania.
+1. Obywatelowi UE lub członkowi rodziny niebędącemu obywatelem UE, w stosunku do którego istnieje domniemanie, że jest ofiarą handlu ludźmi w rozumieniu art. 115 § 22 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383, 1818 i 1872 oraz z 2026 r. poz. 902 i 988), zwanej dalej „Kodeksem karnym”, wydaje się zaświadczenie potwierdzające istnienie tego domniemania.
 
 2. W zaświadczeniu, o którym mowa w ust. 1, umieszcza się:
 
@@ -727,7 +733,7 @@ source: pdf
 
 2. Zaświadczenie, o którym mowa w art. 41a ust. 1, jest ważne przez okres 3 miesięcy od dnia jego wydania, a w przypadku małoletniego obywatela UE lub małoletniego członka rodziny niebędącego obywatelem UE – przez okres 4 miesięcy od dnia jego wydania.
 
-3. Obywatelowi UE lub członkowi rodziny niebędącemu obywatelem UE może być wydane kolejne zaświadczenie, o którym mowa w art. 41a ust. 1, na okres co najmniej 6 miesięcy, nie dłużej jednak niż na okres 3 lat, w przypadku gdy spełnione są następujące warunki:
+3. Obywatelowi UE lub członkowi rodziny niebędącemu obywatelem UE może być wydane kolejne zaświadczenie, o którym mowa w art. 41a ust. 1, na okres co najmniej 6 miesięcy, niedłużej jednak niż na okres 3 lat, w przypadku gdy spełnione są następujące warunki:
 
 - **1)** przebywa na terytorium Rzeczypospolitej Polskiej;
 - **2)** podjął współpracę z organem właściwym do prowadzenia postępowania w sprawie o przestępstwo, o którym mowa w art. 189a § 1 Kodeksu karnego, a w przypadku małoletniego cudzoziemca – otrzymał status pokrzywdzonego w postępowaniu w sprawie o przestępstwo, o którym mowa w art. 189a § 1 Kodeksu karnego;
@@ -802,7 +808,7 @@ source: pdf
 2. Pobytu na terytorium Rzeczypospolitej Polskiej nie przerywa opuszczenie tego terytorium na okres dłuższy niż określony w ust. 1 z powodu:
 
 - **1)** odbycia obowiązkowej służby wojskowej albo
-- **2)** ważnej sytuacji osobistej, w szczególności ciąży, porodu, choroby, studiów, szkolenia zawodowego, oddelegowania, która wymaga pobytu poza tym terytorium, pod warunkiem że okres ten jest nie dłuższy niż 12 kolejnych miesięcy.
+- **2)** ważnej sytuacji osobistej, w szczególności ciąży, porodu, choroby, studiów, szkolenia zawodowego, oddelegowania, która wymaga pobytu poza tym terytorium, pod warunkiem że okres ten jest niedłuższy niż 12 kolejnych miesięcy.
 
 3. Pobyt na terytorium Rzeczypospolitej Polskiej przerywa:
 
@@ -837,7 +843,7 @@ source: pdf
 
 6. Od członka rodziny niebędącego obywatelem UE ubiegającego się o wydanie karty stałego pobytu, który do dnia złożenia wniosku ukończył 6. rok życia, pobiera się odciski linii papilarnych.
 
-**Art. 50.** Dokument potwierdzający prawo stałego pobytu wydaje się niezwłocznie po złożeniu wniosku o jego wydanie, a kartę stałego pobytu – nie później niż w terminie 6 miesięcy od dnia złożenia wniosku o jej wydanie, albo w tych terminach odmawia się ich wydania.
+**Art. 50.** Dokument potwierdzający prawo stałego pobytu wydaje się niezwłocznie po złożeniu wniosku o jego wydanie, a kartę stałego pobytu – niepóźniej niż w terminie 6 miesięcy od dnia złożenia wniosku o jej wydanie, albo w tych terminach odmawia się ich wydania.
 
 **Art. 51.**
 
@@ -1255,7 +1261,7 @@ source: pdf
 
 3. Minister właściwy do spraw zdrowia określi, w drodze rozporządzenia, wykaz chorób, które uzasadniają podjęcie decyzji o wydaleniu obywatela UE lub członka rodziny niebędącego obywatelem UE z powodu zagrożenia dla zdrowia publicznego.
 
-4. W rozporządzeniu, o którym mowa w ust. 3, uwzględnia się choroby epidemiczne określone przez Światową Organizację Zdrowia oraz inne choroby wysoce zakaźne i szczególnie niebezpieczne, które podlegają zwalczaniu u obywateli polskich na podstawie ustawy z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi (Dz. U. z 2024 r. poz. 924 i 1897).
+4. W rozporządzeniu, o którym mowa w ust. 3, uwzględnia się choroby epidemiczne określone przez Światową Organizację Zdrowia oraz inne choroby wysoce zakaźne i szczególnie niebezpieczne, które podlegają zwalczaniu u obywateli polskich na podstawie ustawy z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi (Dz. U. z 2025 r. poz. 1675 oraz z 2026 r. poz. 26 i 791).
 
 **Art. 67.** Obywatelowi UE lub członkowi rodziny niebędącemu obywatelem UE, którzy posiadają prawo stałego pobytu, może być wydana decyzja o wydaleniu, w przypadku gdy ich pobyt na terytorium Rzeczypospolitej Polskiej stanowi poważne zagrożenie dla obronności lub bezpieczeństwa państwa lub ochrony bezpieczeństwa i porządku publicznego.
 
@@ -1299,7 +1305,7 @@ source: pdf
 
 **Art. 71.**
 
-1. W decyzji o wydaleniu obywatelowi UE lub członkowi rodziny niebędącemu obywatelem UE nakazuje się opuszczenie terytorium Rzeczypospolitej Polskiej w terminie nie krótszym niż 31 dni.
+1. W decyzji o wydaleniu obywatelowi UE lub członkowi rodziny niebędącemu obywatelem UE nakazuje się opuszczenie terytorium Rzeczypospolitej Polskiej w terminie niekrótszym niż 31 dni.
 
 2. W decyzji, o której mowa w ust. 1, nie określa się terminu opuszczenia terytorium Rzeczypospolitej Polskiej albo określa się termin krótszy niż 31 dni, gdy wymaga tego stopień zagrożenia dla obronności lub bezpieczeństwa państwa lub ochrony bezpieczeństwa i porządku publicznego.
 
@@ -1326,7 +1332,9 @@ source: pdf
 
 3. Komendant oddziału Straży Granicznej lub komendant placówki Straży Granicznej odnotowuje wydanie decyzji o wydaleniu w dokumencie podróży obywatela UE lub członka rodziny niebędącego obywatelem UE oraz niezwłocznie informuje o tym organ, który wystąpił z wnioskiem o jej wydanie.
 
-4. W przypadku doręczenia decyzji o wydaleniu w formie, o której mowa w ust. 2, organ Straży Granicznej, który wykonuje tę decyzję, odnotowuje fakt jej wydania w dokumencie podróży cudzoziemca. <5. Organ, który wydał decyzję o wydaleniu członka rodziny niebędącego obywatelem UE, obywatela Zjednoczonego Królestwa lub członka rodziny obywatela Zjednoczonego Królestwa, dodaje dane, o których mowa w art. 19 ust. 1 i 4 rozporządzenia nr 2017/2226, do ostatniego wpisu dotyczącego wjazdu/wyjazdu tego cudzoziemca, zarejestrowanego w EES.
+4. W przypadku doręczenia decyzji o wydaleniu w formie, o której mowa w ust. 2, organ Straży Granicznej, który wykonuje tę decyzję, odnotowuje fakt jej wydania w dokumencie podróży cudzoziemca.
+
+5. Organ, który wydał decyzję o wydaleniu członka rodziny niebędącego obywatelem UE, obywatela Zjednoczonego Królestwa lub członka rodziny obywatela Zjednoczonego Królestwa, dodaje dane, o których mowa w art. 19 ust. 1 i 4 rozporządzenia nr 2017/2226, do ostatniego wpisu dotyczącego wjazdu/wyjazdu tego cudzoziemca, zarejestrowanego w EES.
 
 **Art. 73a.**
 
@@ -1424,9 +1432,9 @@ source: pdf
 
 **Art. 78a.**
 
-1. Obywatel UE lub członek rodziny niebędący obywatelem UE, wobec którego zachodzą okoliczności uzasadniające wydanie mu decyzji o wydaleniu, w której nie określa się terminu opuszczenia terytorium Rzeczypospolitej Polskiej lub określa się termin krótszy niż 31 dni, albo który uchyla się od wykonania obowiązków określonych w tej decyzji, może być zatrzymany na okres nie dłuższy niż 48 godzin.
+1. Obywatel UE lub członek rodziny niebędący obywatelem UE, wobec którego zachodzą okoliczności uzasadniające wydanie mu decyzji o wydaleniu, w której nie określa się terminu opuszczenia terytorium Rzeczypospolitej Polskiej lub określa się termin krótszy niż 31 dni, albo który uchyla się od wykonania obowiązków określonych w tej decyzji, może być zatrzymany na okres niedłuższy niż 48 godzin.
 
-2. Obywatel UE lub członek rodziny niebędący obywatelem UE może także zostać zatrzymany na okres nie dłuższy niż 48 godzin w celu przymusowego wykonania decyzji o wydaleniu.
+2. Obywatel UE lub członek rodziny niebędący obywatelem UE może także zostać zatrzymany na okres niedłuższy niż 48 godzin w celu przymusowego wykonania decyzji o wydaleniu.
 
 3. Zatrzymania obywatela UE lub członka rodziny niebędącego obywatelem UE dokonuje Straż Graniczna lub Policja, a w przypadku, o którym mowa w ust. 2 – Straż Graniczna.
 
@@ -1485,7 +1493,7 @@ source: pdf
 
 **Art. 78f.**
 
-1. Sąd w postanowieniu o umieszczeniu obywatela UE lub członka rodziny niebędącego obywatelem UE w strzeżonym ośrodku lub o zastosowaniu wobec niego aresztu dla cudzoziemców wskazuje okres pobytu w strzeżonym ośrodku lub w areszcie dla cudzoziemców, nie dłuższy jednak niż 3 miesiące.
+1. Sąd w postanowieniu o umieszczeniu obywatela UE lub członka rodziny niebędącego obywatelem UE w strzeżonym ośrodku lub o zastosowaniu wobec niego aresztu dla cudzoziemców wskazuje okres pobytu w strzeżonym ośrodku lub w areszcie dla cudzoziemców, niedłuższy jednak niż 3 miesiące.
 
 2. Na postanowienie, o którym mowa w ust. 1, przysługuje zażalenie do sądu okręgowego w terminie 7 dni od dnia doręczenia postanowienia. Sąd rozpatruje zażalenie w terminie 7 dni.
 
@@ -1564,13 +1572,13 @@ source: pdf
 
 **Art. 80a.**
 
-1. Dane w postaci odcisków linii papilarnych pobranych w celu wydania karty pobytowej lub karty stałego pobytu przechowuje się w rejestrach, o których mowa w art. 79 pkt 2 lub 4, do czasu wpisania do tych rejestrów potwierdzenia odbioru tych kart przez organ, który je wydał, nie dłużej niż 90 dni od dnia wydania tych kart.
+1. Dane w postaci odcisków linii papilarnych pobranych w celu wydania karty pobytowej lub karty stałego pobytu przechowuje się w rejestrach, o których mowa w art. 79 pkt 2 lub 4, do czasu wpisania do tych rejestrów potwierdzenia odbioru tych kart przez organ, który je wydał, niedłużej niż 90 dni od dnia wydania tych kart.
 
 2. W przypadku wydania decyzji o odmowie wydania karty pobytowej lub karty stałego pobytu lub decyzji o odmowie ich wymiany dane w postaci odcisków linii papilarnych przechowuje się w rejestrach, o których mowa w art. 79 pkt 2 lub 4, do czasu wpisania informacji o wydaniu tych decyzji do rejestrów, gdy decyzje te stały się prawomocne.
 
 **Art. 80b.**
 
-1. Dane w postaci odcisków linii papilarnych pobranych w celu zarejestrowania pobytu obywatela Zjednoczonego Królestwa, wydania nowego lub wymiany zaświadczenia o zarejestrowaniu pobytu lub wydania dokumentu potwierdzającego prawo stałego pobytu obywatela Zjednoczonego Królestwa, wydania nowego lub wymiany dokumentu potwierdzającego prawo stałego pobytu przechowuje się w rejestrach, o których mowa w art. 79 pkt 1 lub 3, do czasu wpisania do tych rejestrów potwierdzenia odbioru zaświadczenia o zarejestrowaniu pobytu lub dokumentu potwierdzającego prawo stałego pobytu przez organ, który je wydał, nie dłużej niż 90 dni od daty wydania tych dokumentów.
+1. Dane w postaci odcisków linii papilarnych pobranych w celu zarejestrowania pobytu obywatela Zjednoczonego Królestwa, wydania nowego lub wymiany zaświadczenia o zarejestrowaniu pobytu lub wydania dokumentu potwierdzającego prawo stałego pobytu obywatela Zjednoczonego Królestwa, wydania nowego lub wymiany dokumentu potwierdzającego prawo stałego pobytu przechowuje się w rejestrach, o których mowa w art. 79 pkt 1 lub 3, do czasu wpisania do tych rejestrów potwierdzenia odbioru zaświadczenia o zarejestrowaniu pobytu lub dokumentu potwierdzającego prawo stałego pobytu przez organ, który je wydał, niedłużej niż 90 dni od daty wydania tych dokumentów.
 
 2. W przypadku wydania decyzji o odmowie zarejestrowania pobytu obywatela Zjednoczonego Królestwa, wydania dokumentu potwierdzającego prawo stałego pobytu obywatela Zjednoczonego Królestwa lub decyzji o odmowie wymiany zaświadczenia o zarejestrowaniu pobytu lub wymiany dokumentu potwierdzającego prawo stałego pobytu dane w postaci odcisków linii papilarnych przechowuje się w rejestrach, o których mowa w art. 79 pkt 1 lub 3, do czasu wpisania informacji o wydaniu tych decyzji do rejestrów, gdy decyzje te stały się prawomocne.
 
@@ -1583,7 +1591,7 @@ source: pdf
 - **3)** wbrew obowiązkowi nie zwraca zaświadczenia o zarejestrowaniu pobytu obywatela UE, karty pobytowej, dokumentu potwierdzającego prawo stałego pobytu lub karty stałego pobytu,
 - **4)** wbrew obowiązkowi nie zawiadamia o utracie zaświadczenia o zarejestrowaniu pobytu obywatela UE, karty pobytowej, dokumentu potwierdzającego prawo stałego pobytu lub karty stałego pobytu w terminie 3 dni od dnia ich utraty – podlega karze grzywny.
 
-**Art. 82.** Orzekanie w sprawach o czyny, o których mowa w art. 81, następuje w trybie określonym w ustawie z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2025 r. poz. 860).
+**Art. 82.** Orzekanie w sprawach o czyny, o których mowa w art. 81, następuje w trybie określonym w ustawie z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2025 r. poz. 860, z późn. zm. ).
 
 #### Rozdział 8 Zmiany w przepisach obowiązujących
 

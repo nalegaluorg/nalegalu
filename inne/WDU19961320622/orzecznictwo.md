@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 13 września 1996 r. o utrzymaniu czystości i porządku w gminach.*
 
-Łącznie: **302** orzeczeń
-(pominięto 482 orzeczeń sądów rejonowych)
+Łącznie: **311** orzeczeń
+(pominięto 524 orzeczeń sądów rejonowych)
 
 ## art. 1 (3)
 
@@ -105,7 +105,7 @@ Orzeczenia powołujące: *Ustawa z dnia 13 września 1996 r. o utrzymaniu czysto
 - 2019-07-01 | SO | [II C 704/17](https://www.saos.org.pl/judgments/389440) | Uzasadnienie
 - 2017-09-19 | SO | [III Ca 769/17](https://www.saos.org.pl/judgments/311607) | Uzasadnienie
 
-## art. 5 (156)
+## art. 5 (161)
 
 - 1997-11-05 | TK | [K 22/97](https://www.saos.org.pl/judgments/205755) | Wyrok ★
 - 2014-11-20 | SN | [V CSK 6/14](https://www.saos.org.pl/judgments/167398) | Wyrok ★
@@ -151,6 +151,10 @@ Orzeczenia powołujące: *Ustawa z dnia 13 września 1996 r. o utrzymaniu czysto
 - 2012-11-06 | SO | [I ACa 510/12](https://www.saos.org.pl/judgments/3635) | Wyrok
 - 2007-03-27 | SO | [I ACa 1542/06](https://www.saos.org.pl/judgments/5523) | Wyrok
 - 2015-10-21 | KIO | [KIO 2096/15](https://www.saos.org.pl/judgments/202092) | Wyrok
+- 2025-10-31 | SO | [II W 560/25](https://www.saos.org.pl/judgments/551006) | Wyrok
+- 2025-05-09 | SO | [II W 245/25](https://www.saos.org.pl/judgments/551001) | Wyrok
+- 2025-04-02 | SO | [II W 355/24](https://www.saos.org.pl/judgments/551002) | Wyrok
+- 2024-09-06 | SO | [II W 362/24](https://www.saos.org.pl/judgments/551004) | Wyrok
 - 2024-06-07 | SO | [II Ca 865/23](https://www.saos.org.pl/judgments/535729) | Wyrok
 - 2023-05-23 | SO | [VIII C 182/22](https://www.saos.org.pl/judgments/512417) | Wyrok
 - 2023-03-08 | SO | [VIII C 74/22](https://www.saos.org.pl/judgments/512640) | Wyrok
@@ -216,6 +220,7 @@ Orzeczenia powołujące: *Ustawa z dnia 13 września 1996 r. o utrzymaniu czysto
 - 2013-12-16 | SO | [IV Ka 470/13](https://www.saos.org.pl/judgments/42366) | Wyrok
 - 2013-06-04 | SO | [VII C 402/11](https://www.saos.org.pl/judgments/50282) | Wyrok
 - 2013-02-13 | SO | [VII C 200/12](https://www.saos.org.pl/judgments/40730) | Wyrok
+- 2025-04-25 | SO | [II W 355/24](https://www.saos.org.pl/judgments/551003) | Uzasadnienie
 - 2023-12-18 | SO | [III Ca 231/23](https://www.saos.org.pl/judgments/518401) | Uzasadnienie
 - 2022-10-11 | SO | [III Ca 534/22](https://www.saos.org.pl/judgments/491304) | Uzasadnienie
 - 2022-09-06 | SO | [I C 692/21](https://www.saos.org.pl/judgments/487061) | Uzasadnienie
@@ -276,7 +281,7 @@ Orzeczenia powołujące: *Ustawa z dnia 13 września 1996 r. o utrzymaniu czysto
 
 - 2021-06-08 | SO | [VIII C 159/21](https://www.saos.org.pl/judgments/450501) | Wyrok
 
-## art. 6 (31)
+## art. 6 (32)
 
 - 1997-11-05 | TK | [K 22/97](https://www.saos.org.pl/judgments/205755) | Wyrok ★
 - 2007-07-06 | SN | [II CNP 92/07](https://www.saos.org.pl/judgments/86242) | Postanowienie
@@ -306,6 +311,7 @@ Orzeczenia powołujące: *Ustawa z dnia 13 września 1996 r. o utrzymaniu czysto
 - 2013-12-23 | SO | [IV Ka 470/13](https://www.saos.org.pl/judgments/32148) | Wyrok
 - 2013-12-16 | SO | [IV Ka 470/13](https://www.saos.org.pl/judgments/42366) | Wyrok
 - 2015-11-20 | KIO | [KIO 2413/15](https://www.saos.org.pl/judgments/229738) | Postanowienie
+- 2025-04-25 | SO | [II W 355/24](https://www.saos.org.pl/judgments/551003) | Uzasadnienie
 - 2019-04-30 | SO | [III Ca 1942/18](https://www.saos.org.pl/judgments/389926) | Uzasadnienie
 - 2018-12-19 | SO | [III Ca 1280/18](https://www.saos.org.pl/judgments/369571) | Uzasadnienie
 - 2016-03-23 | SO | [III Ca 1896/15](https://www.saos.org.pl/judgments/222676) | Uzasadnienie
@@ -326,7 +332,7 @@ Orzeczenia powołujące: *Ustawa z dnia 13 września 1996 r. o utrzymaniu czysto
 - 2013-10-29 | SO | [I ACa 430/13](https://www.saos.org.pl/judgments/51877) | Wyrok
 - 2013-09-19 | SO | [VI ACa 170/13](https://www.saos.org.pl/judgments/30820) | Wyrok
 
-## art. 9 (10)
+## art. 9 (11)
 
 - 2021-10-21 | SO | [I ACa 146/21](https://www.saos.org.pl/judgments/483851) | Wyrok
 - 2013-11-06 | SO | [II AKo 100/13](https://www.saos.org.pl/judgments/141236) | Wyrok
@@ -336,6 +342,7 @@ Orzeczenia powołujące: *Ustawa z dnia 13 września 1996 r. o utrzymaniu czysto
 - 2013-07-04 | KIO | [KIO 1441/13](https://www.saos.org.pl/judgments/122937) | Wyrok
 - 2013-04-30 | KIO | [KIO 874/13](https://www.saos.org.pl/judgments/122488) | Wyrok
 - 2017-06-26 | SO | [VIII GC 259/17](https://www.saos.org.pl/judgments/318523) | Wyrok
+- 2025-04-25 | SO | [II W 355/24](https://www.saos.org.pl/judgments/551003) | Uzasadnienie
 - 2020-11-19 | SO | [I C 198/20](https://www.saos.org.pl/judgments/438191) | Uzasadnienie
 - 2019-07-01 | SO | [II C 704/17](https://www.saos.org.pl/judgments/389440) | Uzasadnienie
 
@@ -344,12 +351,18 @@ Orzeczenia powołujące: *Ustawa z dnia 13 września 1996 r. o utrzymaniu czysto
 - 2013-11-06 | SO | [II AKo 100/13](https://www.saos.org.pl/judgments/141236) | Wyrok
 - 2019-07-01 | SO | [II C 704/17](https://www.saos.org.pl/judgments/389440) | Uzasadnienie
 
-## art. 10 (24)
+## art. 10 (32)
 
 - 2017-10-19 | SO | [V ACa 624/16](https://www.saos.org.pl/judgments/334307) | Wyrok
 - 2016-04-12 | SO | [I ACa 1132/15](https://www.saos.org.pl/judgments/231072) | Wyrok
 - 2014-12-22 | SO | [VI ACa 339/14](https://www.saos.org.pl/judgments/156637) | Wyrok
 - 2013-11-06 | SO | [II AKo 100/13](https://www.saos.org.pl/judgments/141236) | Wyrok
+- 2025-10-31 | SO | [II W 560/25](https://www.saos.org.pl/judgments/551006) | Wyrok
+- 2025-10-21 | SO | [II W 499/25](https://www.saos.org.pl/judgments/551005) | Wyrok
+- 2025-05-09 | SO | [II W 245/25](https://www.saos.org.pl/judgments/551001) | Wyrok
+- 2025-04-02 | SO | [II W 355/24](https://www.saos.org.pl/judgments/551002) | Wyrok
+- 2024-09-06 | SO | [II W 362/24](https://www.saos.org.pl/judgments/551004) | Wyrok
+- 2023-12-11 | SO | [II W 191/22](https://www.saos.org.pl/judgments/554378) | Wyrok
 - 2022-12-13 | SO | [VI Ka 481/22](https://www.saos.org.pl/judgments/488855) | Wyrok
 - 2021-12-21 | SO | [VI Ka 447/21](https://www.saos.org.pl/judgments/479307) | Wyrok
 - 2021-04-29 | SO | [III W 1837/20](https://www.saos.org.pl/judgments/439056) | Wyrok
@@ -368,6 +381,8 @@ Orzeczenia powołujące: *Ustawa z dnia 13 września 1996 r. o utrzymaniu czysto
 - 2013-12-23 | SO | [IV Ka 470/13](https://www.saos.org.pl/judgments/32148) | Wyrok
 - 2013-12-16 | SO | [IV Ka 470/13](https://www.saos.org.pl/judgments/42366) | Wyrok
 - 2013-09-27 | SO | [IV Pa 45/13](https://www.saos.org.pl/judgments/27218) | Wyrok
+- 2025-04-25 | SO | [II W 355/24](https://www.saos.org.pl/judgments/551003) | Uzasadnienie
+- 2023-12-27 | SO | [II W 191/22](https://www.saos.org.pl/judgments/554377) | Uzasadnienie
 - 2020-02-05 | SO | [II W 665/18](https://www.saos.org.pl/judgments/408382) | Uzasadnienie
 - 2019-07-01 | SO | [II C 704/17](https://www.saos.org.pl/judgments/389440) | Uzasadnienie
 
@@ -396,16 +411,31 @@ Orzeczenia powołujące: *Ustawa z dnia 13 września 1996 r. o utrzymaniu czysto
 
 - 2018-02-27 | SO | [V ACa 338/17](https://www.saos.org.pl/judgments/366488) | Wyrok
 
-## art. 24 (1)
+## art. 24 (6)
 
+- 2025-10-31 | SO | [II W 560/25](https://www.saos.org.pl/judgments/551006) | Wyrok
+- 2025-10-21 | SO | [II W 499/25](https://www.saos.org.pl/judgments/551005) | Wyrok
+- 2025-05-09 | SO | [II W 245/25](https://www.saos.org.pl/judgments/551001) | Wyrok
+- 2025-04-02 | SO | [II W 355/24](https://www.saos.org.pl/judgments/551002) | Wyrok
+- 2024-09-06 | SO | [II W 362/24](https://www.saos.org.pl/judgments/551004) | Wyrok
 - 2022-12-13 | SO | [VI Ka 481/22](https://www.saos.org.pl/judgments/488855) | Wyrok
 
-## art. 24 § 1 (1)
+## art. 24 § 1 (6)
 
+- 2025-10-31 | SO | [II W 560/25](https://www.saos.org.pl/judgments/551006) | Wyrok
+- 2025-10-21 | SO | [II W 499/25](https://www.saos.org.pl/judgments/551005) | Wyrok
+- 2025-05-09 | SO | [II W 245/25](https://www.saos.org.pl/judgments/551001) | Wyrok
+- 2025-04-02 | SO | [II W 355/24](https://www.saos.org.pl/judgments/551002) | Wyrok
+- 2024-09-06 | SO | [II W 362/24](https://www.saos.org.pl/judgments/551004) | Wyrok
 - 2022-12-13 | SO | [VI Ka 481/22](https://www.saos.org.pl/judgments/488855) | Wyrok
 
-## art. 24 § 3 (1)
+## art. 24 § 3 (6)
 
+- 2025-10-31 | SO | [II W 560/25](https://www.saos.org.pl/judgments/551006) | Wyrok
+- 2025-10-21 | SO | [II W 499/25](https://www.saos.org.pl/judgments/551005) | Wyrok
+- 2025-05-09 | SO | [II W 245/25](https://www.saos.org.pl/judgments/551001) | Wyrok
+- 2025-04-02 | SO | [II W 355/24](https://www.saos.org.pl/judgments/551002) | Wyrok
+- 2024-09-06 | SO | [II W 362/24](https://www.saos.org.pl/judgments/551004) | Wyrok
 - 2022-12-13 | SO | [VI Ka 481/22](https://www.saos.org.pl/judgments/488855) | Wyrok
 
 ## art. 29 (1)
@@ -482,8 +512,9 @@ Orzeczenia powołujące: *Ustawa z dnia 13 września 1996 r. o utrzymaniu czysto
 
 - 2014-11-20 | SN | [V CSK 6/14](https://www.saos.org.pl/judgments/167398) | Wyrok ★
 
-## (ogólnie) (67)
+## (ogólnie) (68)
 
+- 2024-12-19 | SO | [I ACa 455/23](https://www.saos.org.pl/judgments/552160) | Wyrok
 - 2024-03-06 | SO | [I AGa 230/22](https://www.saos.org.pl/judgments/519656) | Wyrok
 - 2023-02-20 | SO | [V ACa 1/23](https://www.saos.org.pl/judgments/485142) | Wyrok
 - 2023-02-17 | SO | [I ACa 187/21](https://www.saos.org.pl/judgments/493828) | Wyrok

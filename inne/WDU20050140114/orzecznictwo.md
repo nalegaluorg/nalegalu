@@ -2,17 +2,18 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 17 grudnia 2004 r. o odpowiedzialności za naruszenie dyscypliny finansów publicznych*
 
-Łącznie: **139** orzeczeń
-(pominięto 70 orzeczeń sądów rejonowych)
+Łącznie: **141** orzeczeń
+(pominięto 71 orzeczeń sądów rejonowych)
 
 ## art. 4 (2)
 
 - 2008-07-07 | KIO | [KIO/UZP 624/08](https://www.saos.org.pl/judgments/112858) | Wyrok
 - 2014-10-07 | SO | [VII Pa 244/14](https://www.saos.org.pl/judgments/63364) | Uzasadnienie
 
-## art. 5 (17)
+## art. 5 (18)
 
 - 2012-11-07 | SN | [IV CSK 121/12](https://www.saos.org.pl/judgments/99572) | Wyrok ★
+- 2026-10-08 | SO | [I AGa 445/25](https://www.saos.org.pl/judgments/555722) | Wyrok
 - 2022-12-05 | SO | [I ACa 1492/21](https://www.saos.org.pl/judgments/493659) | Wyrok
 - 2022-09-22 | SO | [V ACa 109/22](https://www.saos.org.pl/judgments/477407) | Wyrok
 - 2021-03-16 | SO | [V ACa 19/21](https://www.saos.org.pl/judgments/435233) | Wyrok
@@ -188,8 +189,9 @@ Orzeczenia powołujące: *Ustawa z dnia 17 grudnia 2004 r. o odpowiedzialności 
 
 - 2010-03-18 | KIO | [KIO/UZP 138/10](https://www.saos.org.pl/judgments/115372) | Wyrok
 
-## (ogólnie) (36)
+## (ogólnie) (37)
 
+- 2024-10-03 | SO | [I AGa 35/23](https://www.saos.org.pl/judgments/552175) | Wyrok
 - 2021-04-15 | SO | [I ACa 17/21](https://www.saos.org.pl/judgments/445340) | Wyrok
 - 2021-01-19 | SO | [I ACa 671/19](https://www.saos.org.pl/judgments/435520) | Wyrok
 - 2020-06-05 | SO | [I ACa 210/20](https://www.saos.org.pl/judgments/414772) | Wyrok

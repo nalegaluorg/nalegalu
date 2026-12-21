@@ -47,6 +47,7 @@ saos_id|date|court|case_number|type|score|saos_url
 447411|2017-12-01|SO|I ACa 1217/16|Wyrok|56|https://www.saos.org.pl/judgments/447411
 29486|2013-11-18|SO|I ACa 588/13|Wyrok|56|https://www.saos.org.pl/judgments/29486
 22916|2013-09-26|SO|III AUa 399/13|Wyrok|56|https://www.saos.org.pl/judgments/22916
+556831|2025-05-12|SO|I ACz 436/25|Postanowienie|47|https://www.saos.org.pl/judgments/556831
 399748|2019-03-22|SO|I ACa 981/18|Postanowienie|47|https://www.saos.org.pl/judgments/399748
 389419|2019-01-17|SO|III AUz 97/18|Postanowienie|47|https://www.saos.org.pl/judgments/389419
 128476|2014-10-09|SO|I ACz 1581/14|Postanowienie|47|https://www.saos.org.pl/judgments/128476
@@ -55,6 +56,7 @@ saos_id|date|court|case_number|type|score|saos_url
 139329|2013-07-01|SO|I ACz 908/13|Postanowienie|47|https://www.saos.org.pl/judgments/139329
 24898|2013-03-28|SO|III APz 17/12|Postanowienie|47|https://www.saos.org.pl/judgments/24898
 136139|2012-11-06|SO|I ACz 941/12|Postanowienie|47|https://www.saos.org.pl/judgments/136139
+554920|2026-09-24|SO|II Ca 2061/26|Postanowienie|31|https://www.saos.org.pl/judgments/554920
 525939|2021-01-27|SO|XII Ga 837/19|Postanowienie|31|https://www.saos.org.pl/judgments/525939
 422431|2019-12-31|SO|I Ns 44/17|Postanowienie|31|https://www.saos.org.pl/judgments/422431
 360530|2018-11-08|SO|VI Cz 1146/18|Postanowienie|31|https://www.saos.org.pl/judgments/360530
@@ -70,6 +72,7 @@ saos_id|date|court|case_number|type|score|saos_url
 61890|2014-07-18|SO|II Ca 96/14|Postanowienie|31|https://www.saos.org.pl/judgments/61890
 68916|2014-07-17|SO|II Ca 1901/13|Postanowienie|31|https://www.saos.org.pl/judgments/68916
 23723|2013-09-26|SO|II Ca 407/13|Postanowienie|31|https://www.saos.org.pl/judgments/23723
+549512|2026-04-03|SO|I Ns 67/22|Zarządzenie|27|https://www.saos.org.pl/judgments/549512
 480165|2022-06-02|SO|III Ca 928/21|Uzasadnienie|27|https://www.saos.org.pl/judgments/480165
 461502|2021-06-28|SO|III Ca 412/20|Uzasadnienie|27|https://www.saos.org.pl/judgments/461502
 456338|2021-02-05|SO|III Ca 1371/20|Uzasadnienie|27|https://www.saos.org.pl/judgments/456338

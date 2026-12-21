@@ -36,11 +36,10 @@ source: pdf
 
 **Art. 3.** W ustawie z dnia 5 czerwca 1998 r. o samorządzie powiatowym (Dz.U. Nr 91, poz. 578 i Nr 155, poz. 1014, z 2000 r. Nr 12, poz. 136, Nr 26, poz. 306, Nr 48, poz. 552, Nr 62, poz. 718, Nr 88, poz. 985, Nr 91, poz. 1009 i Nr 95, poz. 1041 oraz z 2001 r. Nr 45, poz. 497) w art. 29 wprowadza się następujące zmiany:
 
-- Ordynacja wyborcza do rad gmin, rad powiatów i sejmików województw (Dz.U. Nr 95, poz. 602 i Nr 160, poz. 1060 oraz z 2001 r. Nr 45, poz.
+- Ordynacja wyborcza do rad gmin, rad powiatów i sejmików województw (Dz.U. Nr 95, poz. 602 i Nr 160, poz. 1060 oraz z 2001 r. Nr 45, poz. 497).”,
 
 - **a)** ust. 6 otrzymuje brzmienie: „6. Organy powiatu ulegają rozwiązaniu z mocy prawa również w przypadkach określonych w art. 197 ust. 1 pkt 4 oraz ust. 5 ustawy z dnia 16 lipca 1998 r.
-- **497)** .”,
-    - **b)** po ust. 6 dodaje się ust. 7 w brzmieniu: „7. W przypadku zmian w podziale terytorialnym państwa, których skutki określa art. 197 ust. 3 i 5 ustawy, o której mowa w ust. 6, stosuje się odpowiednio przepisy ust. 2-5 z uwzględnieniem zasady, że osobę, która w tym okresie pełni funkcję organów powiatu, wyznacza się dla każdego z powiatów powstałych w wyniku zmian w podziale terytorialnym państwa.”.
+- **b)** po ust. 6 dodaje się ust. 7 w brzmieniu: „7. W przypadku zmian w podziale terytorialnym państwa, których skutki określa art. 197 ust. 3 i 5 ustawy, o której mowa w ust. 6, stosuje się odpowiednio przepisy ust. 2-5 z uwzględnieniem zasady, że osobę, która w tym okresie pełni funkcję organów powiatu, wyznacza się dla każdego z powiatów powstałych w wyniku zmian w podziale terytorialnym państwa.”.
 
 **Art. 4.** W ustawie z dnia 5 czerwca 1998 r. o samorządzie województwa (Dz.U. Nr 91, poz. 576, Nr 155, poz. 1014, Nr 160, poz. 1060 i Nr 162, poz. 1126, z 2000 r. Nr 12, poz. 136, Nr 26, poz. 306, Nr 48, poz. 550 i 552, Nr 62, poz. 718, Nr 88, poz. 985, Nr 91, poz. 1009 i Nr 95, poz. 1041 oraz z 2001 r. Nr 45, poz. 497) w art. 33 wprowadza się następujące zmiany:
 

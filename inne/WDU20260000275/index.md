@@ -22,7 +22,6 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-02-26 |
 | Data wydania | 2026-03-05 |
-| Wejście w życie | 2026-03-20 |
-| Ostatnia zmiana | 2026-03-06 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000275) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/275/text.pdf) |
 

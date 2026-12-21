@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2004-03-12 |
 | Data wydania | 2004-04-15 |
-| Ostatnia zmiana | 2026-05-18 |
+| Ostatnia zmiana | 2026-09-04 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20040640593) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2004/593/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne
@@ -303,6 +303,8 @@ source: pdf
     - **b)** kierunków niezbędnych działań,
     - **c)** sposobu realizacji strategii oraz jej ram finansowych,
     - **d)** wskaźników realizacji działań.
+
+2a. Projekt strategii, o której mowa w ust. 1, gmina przekazuje do zaopiniowania przez koordynatora do spraw opieki długoterminowej, o którym mowa w art. 8 ust. 2 ustawy z dnia 11 czerwca 2026 r. o osobach starszych i koordynacji opieki długoterminowej (Dz. U. poz. 986).
 
 3. Strategia, o której mowa w ust. 1, opracowana przez gminę i powiat określa usługi społeczne w zakresie, o którym mowa w art. 2 ust. 1 pkt 1–14 ustawy z dnia 19 lipca 2019 r. o realizowaniu usług społecznych przez centrum usług społecznych, oraz zadania publiczne, o których mowa w art. 4 ust. 1 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2025 r. poz. 1338), zlecane w trybach, o których mowa w tej ustawie.
 
@@ -966,48 +968,72 @@ source: pdf
 
 **Art. 50.**
 
-1. Osobie samotnej, która z powodu wieku, choroby lub innych przyczyn wymaga pomocy innych osób, a jest jej pozbawiona, przysługuje pomoc w formie usług opiekuńczych lub specjalistycznych usług opiekuńczych.
+1. Osobie, która wymaga pomocy innych osób z powodu wieku, choroby lub innych przyczyn:
 
-1a. Usługi opiekuńcze w miejscu zamieszkania mogą być przyznane w formie usług sąsiedzkich.
+- **1)** przysługuje pomoc w formie usług opiekuńczych lub specjalistycznych usług opiekuńczych, jeżeli jest osobą samotną i jest pozbawiona pomocy, której wymaga;
+- **2)** może być przyznana pomoc w formie usług opiekuńczych lub specjalistycznych usług opiekuńczych, jeżeli jej rodzina, a także wspólnie niezamieszkujący małżonek, wstępni ani zstępni nie mogą zapewnić pomocy, której wymaga.
 
-2. Usługi opiekuńcze lub specjalistyczne usługi opiekuńcze mogą być przyznane również osobie, która wymaga pomocy innych osób, a rodzina, a także wspólnie niezamieszkujący małżonek, wstępni, zstępni nie mogą takiej pomocy zapewnić.
+1a. Usługi opiekuńcze obejmują pomoc w zaspokajaniu codziennych potrzeb życiowych, opiekę higieniczną, zaleconą przez lekarza pielęgnację w zakresie niewymagającym specjalistycznej wiedzy i kompetencji oraz, w miarę możliwości, zapewnienie kontaktów z otoczeniem.
 
-3. Usługi opiekuńcze obejmują pomoc w zaspokajaniu codziennych potrzeb życiowych, opiekę higieniczną, zaleconą przez lekarza pielęgnację oraz, w miarę możliwości, zapewnienie kontaktów z otoczeniem.
+2. Specjalistyczne usługi opiekuńcze obejmują dostosowane do szczególnych potrzeb wynikających z rodzaju schorzenia lub niepełnosprawności usługi świadczone przez osoby ze specjalistycznym przygotowaniem zawodowym.
+
+3. Usługi opiekuńcze w miejscu zamieszkania mogą być przyznane w formie usług sąsiedzkich.
 
 3a. Usługi sąsiedzkie obejmują pomoc w zaspokajaniu podstawowych potrzeb życiowych, podstawową opiekę higieniczno-pielęgnacyjną, przez którą należy rozumieć formy wsparcia niewymagające specjalistycznej wiedzy i kompetencji, oraz, w miarę potrzeb i możliwości, zapewnienie kontaktów z otoczeniem.
 
 3b. Organizatorem usług sąsiedzkich jest gmina właściwa ze względu na miejsce zamieszkania osoby korzystającej z usług sąsiedzkich lub podmiot uprawniony.
 
-4. Specjalistyczne usługi opiekuńcze są to usługi dostosowane do szczególnych potrzeb wynikających z rodzaju schorzenia lub niepełnosprawności, świadczone przez osoby ze specjalistycznym przygotowaniem zawodowym.
-
-4a. Osobą wykonującą usługi sąsiedzkie może być osoba, która:
+4. (uchylony) 4a. Osobą wykonującą usługi opiekuńcze może być osoba, która:
 
 - **1)** jest pełnoletnia;
-- **2)** nie jest członkiem rodziny osoby, na rzecz której są świadczone usługi sąsiedzkie;
-- **3)** nie jest oddzielnie zamieszkującym małżonkiem, wstępnym ani zstępnym osoby, na rzecz której są świadczone usługi sąsiedzkie;
-- **4)** złożyła organizatorowi usług sąsiedzkich oświadczenie o zdolności pod względem psychofizycznym do świadczenia takich usług;
-- **5)** zamieszkuje w najbliższej okolicy osoby, na rzecz której są świadczone usługi sąsiedzkie;
-- **6)** ukończyła szkolenie z zakresu udzielania pierwszej pomocy;
-- **7)** została zaakceptowana przez osobę, na rzecz której są świadczone usługi sąsiedzkie;
-- **8)** została zaakceptowana przez organizatora usług sąsiedzkich.
+- **2)** nie jest członkiem rodziny osoby, na rzecz której są świadczone usługi opiekuńcze;
+- **3)** nie jest oddzielnie zamieszkującym małżonkiem, wstępnym ani zstępnym osoby, na rzecz której są świadczone usługi opiekuńcze;
+- **4)** złożyła podmiotowi świadczącemu usługi opiekuńcze oświadczenie o zdolności pod względem psychofizycznym do świadczenia takich usług;
+- **5)** ukończyła szkolenie z zakresu udzielania pierwszej pomocy.
 
-4b. W przypadku nieukończenia szkolenia, o którym mowa w ust. 4a pkt 6, organizacja szkolenia należy do organizatora usług sąsiedzkich.
+4b. Osobą wykonującą usługi sąsiedzkie może być osoba, która:
 
-5. Ośrodek pomocy społecznej albo centrum usług społecznych, o którym mowa w ustawie z dnia 19 lipca 2019 r. o realizowaniu usług społecznych przez centrum usług społecznych, przyznając usługi opiekuńcze, ustala ich zakres, okres i miejsce świadczenia.
+- **1)** spełnia wymagania, o których mowa w ust. 4a pkt 1–3 i 5;
+- **2)** złożyła organizatorowi usług sąsiedzkich oświadczenie o zdolności pod względem psychofizycznym do świadczenia takich usług;
+- **3)** zamieszkuje w najbliższej okolicy osoby, na rzecz której są świadczone usługi sąsiedzkie;
+- **4)** została zaakceptowana przez osobę, na rzecz której są świadczone usługi sąsiedzkie;
+- **5)** została zaakceptowana przez organizatora usług sąsiedzkich.
+
+4c. Jeżeli osoba wykonująca usługi sąsiedzkie nie ukończyła szkolenia, o którym mowa w ust. 4a pkt 5, organizator usług sąsiedzkich jest obowiązany zorganizować to szkolenie.
+
+5. W decyzji o przyznaniu usług opiekuńczych ustala się ich zakres, okres i miejsce świadczenia.
 
 6. Rada gminy określa, w drodze uchwały, szczegółowe warunki przyznawania i odpłatności za usługi opiekuńcze i specjalistyczne usługi opiekuńcze, z wyłączeniem specjalistycznych usług opiekuńczych dla osób z zaburzeniami psychicznymi, oraz szczegółowe warunki częściowego lub całkowitego zwolnienia od opłat, jak również tryb ich pobierania.
 
 6a. W przypadku organizowania przez gminę usług opiekuńczych w formie usług sąsiedzkich rada gminy w uchwale, o której mowa w ust. 6, określa także szczegółowe warunki przyznawania usług sąsiedzkich, wymiar i zakres usług sąsiedzkich oraz sposób rozliczania wykonywania takich usług.
 
-6b. Rada gminy może postanowić o rozszerzeniu katalogu osób, o których mowa w ust. 1 i 2, o osoby, dla których wsparcie w postaci usług sąsiedzkich będzie miało charakter uzupełniający opiekę sprawowaną przez rodzinę, a także wspólnie niezamieszkującego małżonka, wstępnych i zstępnych.
+6b. Rada gminy może postanowić o rozszerzeniu katalogu osób, o których mowa w ust. 1, o osoby, dla których wsparcie w postaci usług sąsiedzkich będzie miało charakter uzupełniający opiekę sprawowaną przez rodzinę, a także wspólnie niezamieszkującego małżonka, wstępnych i zstępnych.
 
 7. Minister właściwy do spraw zabezpieczenia społecznego w porozumieniu z ministrem właściwym do spraw zdrowia określi, w drodze rozporządzenia, rodzaje specjalistycznych usług opiekuńczych i kwalifikacje osób świadczących te usługi oraz warunki i tryb ustalania i pobierania opłat za specjalistyczne usługi opiekuńcze świadczone osobom z zaburzeniami psychicznymi, jak również warunki częściowego lub całkowitego zwolnienia z tych opłat, ze względu na szczególne potrzeby osób korzystających z usług, uwzględniając sytuację materialną tych osób.
 
 **Art. 50a.**
 
-1. W szczególnie uzasadnionych przypadkach osobom, o których mowa w art. 50 ust. 1 i 2, w szczególności gdy doszło do nagłego pogorszenia stanu zdrowia lub gdy objęcie osób usługami opiekuńczymi lub specjalistycznymi usługami opiekuńczymi wynika z konieczności zapewnienia takim osobom odpowiedniej opieki, usługi te mogą być przyznane w trybie pilnym.
+1. W szczególnie uzasadnionych przypadkach osobom, o których mowa w art. 50 ust. 1, w szczególności gdy doszło do nagłego pogorszenia stanu zdrowia lub gdy objęcie osób usługami opiekuńczymi lub specjalistycznymi usługami opiekuńczymi wynika z konieczności zapewnienia takim osobom odpowiedniej opieki, usługi te mogą być przyznane w trybie pilnym.
 
 2. Przyznanie usług w trybie pilnym następuje niezwłocznie po przeprowadzeniu rodzinnego wywiadu środowiskowego, a wydanie decyzji o przyznaniu usług oraz decyzji ustalającej odpłatność za przyznane usługi może nastąpić po rozpoczęciu ich rzeczywistego świadczenia, niepóźniej jednak niż w terminie 10 dni od dnia rozpoczęcia świadczenia usług.
+
+**Art. 50b.**
+
+1. Usługi opiekuńcze w miejscu zamieszkania świadczy się zgodnie ze standardem świadczenia usług opiekuńczych w miejscu zamieszkania, uwzględniającym czynności wykonywane w obszarach wskazanych w art. 50 ust. 1a, określonym w przepisach wydanych na podstawie ust. 5, w sposób zapewniający uwzględnienie potrzeb osoby, na rzecz której są świadczone usługi.
+
+2. Gmina monitoruje i ocenia świadczenie usług opiekuńczych w miejscu zamieszkania.
+
+3. Monitorowanie, o którym mowa w ust. 2, obejmuje zbieranie i analizowanie informacji na temat świadczonych usług opiekuńczych w miejscu zamieszkania w celu dokonania oceny świadczenia tych usług.
+
+4. Ocena, o której mowa w ust. 2, jest dokonywana w celu zapewnienia odpowiedniej jakości usług opiekuńczych w miejscu zamieszkania świadczonych zgodnie ze standardem świadczenia tych usług i obejmuje w szczególności ocenę bezpieczeństwa, skuteczności i celowości tych usług.
+
+5. W przypadku stwierdzenia nieprawidłowości podczas świadczeniu usług opiekuńczych w miejscu zamieszkania gmina podejmuje w stosunku do podmiotu świadczącego te usługi działania mające na celu wyeliminowanie nieprawidłowości.
+
+6. Minister właściwy do spraw zabezpieczenia społecznego określi, w drodze rozporządzenia:
+
+- **1)** standard świadczenia usług opiekuńczych w miejscu zamieszkania,
+- **2)** sposób świadczenia usług opiekuńczych w miejscu zamieszkania,
+- **3)** sposób monitorowania i oceny świadczenia usług opiekuńczych w miejscu zamieszkania – kierując się potrzebą zapewnienia odpowiedniej jakości usług opiekuńczych w miejscu zamieszkania, uwzględniających indywidualne potrzeby i możliwości psychofizyczne osób korzystających z tych usług.
 
 **Art. 51.**
 
@@ -2339,6 +2365,12 @@ source: pdf
 
 3. Osoby kierujące jednostkami organizacyjnymi pomocy społecznej będącymi w strukturze ośrodka pomocy społecznej, centrum usług społecznych lub domu pomocy społecznej obowiązane są spełniać obowiązujące wymagania dla kierowników jednostek organizacyjnych pomocy społecznej.
 
+**Art. 111b.**
+
+1. Ośrodek pomocy społecznej, a w przypadku przekształcenia ośrodka pomocy społecznej w centrum usług społecznych na podstawie przepisów ustawy z dnia 19 lipca 2019 r. o realizowaniu usług społecznych przez centrum usług społecznych – centrum usług społecznych, oraz inne jednostki organizacyjne gminy, o których mowa w art. 111, współpracują z koordynatorem do spraw opieki długoterminowej, o którym mowa w art. 8 ust. 2 ustawy z dnia 11 czerwca 2026 r. o osobach starszych i koordynacji opieki długoterminowej, w zakresie wymiany informacji o dostępnych usługach i świadczeniach opieki długoterminowej w obszarze pomocy społecznej i ochrony zdrowia, w szczególności w zakresie upowszechniania informacji na temat realizowanych usług i świadczeń oraz ich dostępności.
+
+2. Informacje, o których mowa w ust. 1, w szczególności informacje na temat wolnych miejsc w domach pomocy społecznej, ośrodkach wsparcia oraz mieszkaniach wspomaganych, są przekazywane na bieżąco, przy czym nierzadziej niż raz w miesiącu, albo każdorazowo na wniosek koordynatora do spraw opieki długoterminowej.
+
 **Art. 112.**
 
 1. Zadania pomocy społecznej w powiatach wykonują jednostki organizacyjne – powiatowe centra pomocy rodzinie.
@@ -2376,6 +2408,12 @@ source: pdf
 2. W przypadku połączenia, o którym mowa w ust. 1, ośrodek interwencji kryzysowej działa w strukturze powiatowego centrum pomocy rodzinie.
 
 3. Osoby kierujące jednostkami organizacyjnymi pomocy społecznej będącymi w strukturze powiatowego centrum pomocy rodzinie są obowiązane spełniać wymagania dla kierowników jednostek organizacyjnych pomocy społecznej.
+
+**Art. 112b.**
+
+1. Powiatowe jednostki organizacyjne pomocy społecznej, realizujące usługi z obszaru opieki długoterminowej, współpracują z koordynatorem do spraw opieki długoterminowej, o którym mowa w art. 8 ust. 2 ustawy z dnia 11 czerwca 2026 r. o osobach starszych i koordynacji opieki długoterminowej, w zakresie wymiany informacji o dostępnych usługach i świadczeniach opieki długoterminowej w obszarze pomocy społecznej i ochrony zdrowia, w szczególności w zakresie upowszechniania informacji na temat realizowanych usług i świadczeń oraz ich dostępności.
+
+2. Informacje, o których mowa w ust. 1, w szczególności informacje na temat wolnych miejsc w domach pomocy społecznej, ośrodkach wsparcia oraz mieszkaniach wspomaganych, są przekazywane nierzadziej niż raz w miesiącu albo każdorazowo na wniosek koordynatora do spraw opieki długoterminowej.
 
 **Art. 113.**
 

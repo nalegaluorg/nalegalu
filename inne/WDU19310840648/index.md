@@ -1,0 +1,99 @@
+---
+title: "Protokół o klauzulach arbitrażowych, podpisany w Genewie dnia 24 września 1923 r."
+address: WDU19310840648
+eli: DU/1931/648
+publisher: DU
+year: 1931
+pos: 648
+act_type: Protokół
+status: obowiązujący
+domain: null
+source: pdf
+---
+
+# N I I{ ~ Us]' 1>\~ A If RZECZYPOSPOLIT EJ POLSKIEJ 17 N2 84. Rok 1931.
+
+| Pole | Wartość |
+|---|---|
+| Adres publikacyjny | Dz.U. 1931 nr 84 poz. 648 |
+| ISAP | WDU19310840648 |
+| Typ aktu | Protokół |
+| Status | obowiązujący |
+| W mocy | tak |
+| Data ogłoszenia | 1931-05-21 |
+| Data wydania | 1931-09-17 |
+| Ostatnia zmiana | 2014-12-31 |
+| Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19310840648) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1931/648/text.pdf) |
+
+T R E Ś Ć: Poz.: ROZPORZf\DZENIł\ RRDY MINISTRÓW: Poz.: f ROZPORZf\DZENIR MINISTRÓW: Poz: OBWIESZCZENIR PREZYDENTR RZECZYPOSPOLITEJ: Poz.: 1420 Dzieqnik Ustaw. Poz. 648. Nr.
+648.
+PROTOKóL klauzulach podpisaJlY w Genewie dn. 24 1923 r.
+(Ratyfikowany zgodnie z z dnia marca r. - Dz. U. R. P. Nr. 42, poz. 372).
+MY, IGNACY NOUS, IGNACY wszem wobec i zosobna, komu o' tern wie a tous ceux qui ces presentes verront, wiadome m . czynimy: S a l u Dnia dwudziestego czwartego Un Protocole relatif aux clauses dwudziestego trzeciego roku podpisany ayant ete signe a Geneve le vingt quatre septembre w Genewie o klauzulaoh mil neuf cent vingt troili, Protocole dont wych w brzmieniu PROTOKóL PROTOCOLE o klauzulach Ge Relatif aux d'arbitrage, On arbitration clauses, newa, dn. 24 1923 roku. Geneve, le 24 septembre 1923. Geneva, September 24, 1923.
+. Zare.jestrow.anyPrn. 281:ipca 1924 r., le 28 juillet 1924, par July 2.8, 1924 following iako prawomoc·ny. suite de ' son en vl,gpepr. its jnto force, podpisani, u Les soussignes dt1ment aptori The. undersigned, ses, declarent accepter, au nom apthorised, declare that they imieniu .Krajów, któ des pays qu'ils representent, les cept, on behalf of the countries re . pa dispositions suivantes: which theyrepresent the folIo stanowienia: win!!
+1. z 1: Chacun des Etats contrac- 1. Each o.f the Con'tracting cych uznaje strona 1ants reconnait la validite, entre States recognises the validity mi prawodawstwt:. parties soumises respectivement an agreement whether relating oddzielnych a la juridiction contrac exisHng or future cyc;h kompro tants differents, du compromis ween parties subject respecHvely misu, a klauzuli kompromi ainsi que de la cla\1se compromi to the ' jUl'isdiction of different sowej, przez kontrahenci ssoire par laquelle les parties i! Contractin!! States bywhich w kwestjach un contrat s'obligent, en parties to · a agree handlowych, a we wszel commerciale ou en toute autre submit to arbitration all or kich innych kwestjach matiere susceptible d'etre reglee differences {ha t may arise in uregulowaniu ar par voie d'arbitrage par compro nacHon with suoh cQntract na mocy komprOmisu, mis, a soumettre en tout ou partie ting to commerciFl-l matters or w lub w differends Peuvent surgir 'lny other matter of spory, które dudit contrat, a un arbitrage Jement by arbitratipp, whether z kontraktu, memesi ledit not the arbitriltiop is to take nawet gdy taki ma liet.l pan s un pays aufre que in country to whose jurisdic miejsce w innym kraju a la duquel est soumi tioo none of the parties is subject.
+ten, prawodawstwu pod se chacune des partie s au contral.
+lega ze Stron cych .
+Chaque Etat se zachowuje sobie o reserve la .liberte de ves the right to limit the obliga graniczenia vise cj-qessus aux tion to cpntraGts zania do które contrats qui sont considan%s com which are cOOqidered as commer uznane jako handlowe przez jego me par son droit cial upder its oational law.
+prawodawstwp. national. L'Etat contract!lnt qui Contracting whion avails które zrobi fera usage de cette fal:mJte en of this right will noWy tek z tego uprawnienia, zawiado· avisera le Secretaire general de la Secretary-General of the League o tern Sekretarza Generalnel!o Societa des Nations aux Hns de of Nations, in order that Dziennik Ustaw. Poz.
+Ligi Narodów celem zawiadomie cOmmunication aux autres Etats Colltracting Statas may be SD in nia o tern innych uma contradants. formed, Procedura oraz La procedure de 1'arbitrag;;!, . 2. The arbitral procedure, inukonstytuowanie ar y compris la constitution du cluding tha constitution of the regulowane jest bunal arbitral, est reglee par la Arbitral Tribunal, . shall be gove sownie do woli stron i przez pra volonte des parties et par la loi rned by the will of parties wa kraju, na którego terytorjum du pays sur le territoire duquel and by the law of the country in ma l' arbitrage a lieu. whose territory the arbitration takes place. .
+Les Etats contractants s'enga- The ·Contracting States czynnosci gent a faciliter les actes de pro to facilitate aU steps in the pro procesowe, odby códure qui doivent intervenir sur cedure which require to be taken waó na ichterytorjum, stosownie leur territoire, aux in their own territories, in accor do przepisów, które ich dispositions reglant, d'apres leur dance with the provisiQns of their prawodawstwa legislation, la procedure d'arbi law governing arbitral procedure wanie na mocy kom trage par compromis. applicable to existing differen promisu. ces.
+3. kontraHu Tout Etat contractant s'en Each Contracting State un a assurer par dertakes to ensura the exeCll wykonanie przez swoje la et conformement aux di tion by its authorities and in ac dza i stosowanie do przepisów sposition de sa loi nationale, des cordance with the provisions oE swojego prawodawstwa wyroków sentences arbitrales rendues sur its national laws of arbitral wydanych na jego son territoire en vertu des articl;::s awards made in its own territory terytorjum na mocy poprzednich precedents. under the preceding articles. .
+Les tribuna~x des ·· Etals The Tribunais of Co n którym spór od contractants, saisis d'un litige re tracting Parties, on being seized do kontraktu zawar latif a un contrat conclu entre of a dispute regarding a contract tego osobami wskazane personnes visees a l'articJe pre made between Persons to whom mi wart. pierwszym i mier et comportant un compromis Article applies and including cego kompromis lub ou une c1ause compromissoire an Arbitration whe w valable en vertu dudit article et ther referring to present or future brzmienia i susceptible mis en diHerences which i8 valid in vir ce zastosowaniu, tion, renverront les interesses, a tue of the said artide and ca zainteresowanych, na jed la demande de run d'eux, au ju pable of being carried into eHect, nego z nich, do decyzji arbitrów. gement des arbitres. shall refer the Partie s on the ap plication of either of them to the decision of the Arbitrators.
+. To nie Ce renvoi ne prejudicie pas a Such shalI not pre kwestji kompetencji w wy la competence des tribunaux au judice the competence of the ju pa,dku, gdy dla jakiegokolwiek p.o cas ou, pour un motifquelconque, dicial tribunais in case the agree wodu, kompromis, 1e c:ompTomili, la clallSe compro ment or the arbitration cannot prornisowa Iub lub missoire ou l'arbitrage sont deve proceed or becomes inoperative.
+nus ou inoperants.
+mnleJSZY, który , 5. Le present protocole, qui 5. The present ProtocoI, which otwarty do podpisu wszy restera. pl;lvert la signature de shalI remain open for signature stkich zostanie ratyfiko tous les Etats, sera ratifie. Les by aU S ta tes, shall be ra tified.
+wany. Dokumenty ratyfikacyjne ratificatlons seront cleposees ans The ratifications shaU be deposi w jak najkrót sitot que possible aurres du Se teq as soon as possible with the szym czasie Sekretarzowi Gene cretaire general de la des Secretary-General of tha Leaguc rajnemu Ligi Narodów, który za Natiop.s qui en notifiera le depot of Nations, who 8hall notify such wiadomi o ich wszystkie a tous les Etats signataires. to alI the Signatory States. .
+6. niniejszy uzyska 6. Le Protocole 6. The present Protocol will m.oc z· ra en vigueur aussit6t que deux come into force as soon as two ienia przynajmniej pwóch ratyfi ratifications aurant ete deposees. ratifications have been deposited.
+kacyj. Vlterieurement, ce Pro to cole en Thereafter it will take effect, in katcle z u trera en vigueur, pour chaque the case of each Contracting Sta w po no Etat contradant, un mois apres la te, One month after notifica przez Sekretarza Gene notification, par le SecnHaire ge tion by the of ff!.lnego Ligi o dokumen neral de la Socióte, du ciepót de the deposit of its ratification.
+tów ratyfikacyjnych przez dane sa ra tifica tion.
+1422 ' Ustaw. Poz. 648. " Nr. 84 niniejszy .'7. Lę"pn~sent Protocole pou~ra 7:The present Prototal may wypowiedziany przez z etr.e denonce par tout Etat be denounced by '<my Contracting Palisiw ... ,zapo ;hIoyennant preavis d'tih ongiving one year's nótice.
+uprzedni.ego a'n . tion sera Denunciation shall be na rok przedtem. Wy par'une notiffica tion adressee au a notification" addressed to powiedzenie przez odpo Secretaire general de la Societe Secretary-General of the League, des Nations. Celui-ci transmettra who will immediately transmit do Sekretarza Generalnego Ligi immediatement a tous h!s 'autres' copies oJ such noHfica<tion to' Narodów. natychmiast prze Etats signataires des exemplaires: the other Signatory States wszystkim innym de cette notification, en indiquant in form them .of the date Qn which podpisanym egzemplarze tej no la date de reception. La it was' received. The denuncia tyfikacji z oznaczeniem daty jej ciation prendra effet un an' apres tion shalI take effect one year otrzymania. Wypowiedzenie wej la dat e de notification au ·Secre7' ter the date on which it was noti dzie . w . w rok po dacie taire general. Elle ne sera valable fied to the Secretary-General, notyfikacji Sekretarzowi que pour l'Efat contractant qui shall operate only in respect Generalnemu. Jest dla te l' aura notifiee. · , , the notifying które je notyfiko . 8 . • L~s ,Etats contractants 'se 8. Contracting States may ront Jibres de declarer que leur declare that przez nie niniejszego ac-.cepiation du present Protocole the present Protocol does .nie na ca ne ,s' ,pas a l'etlsemble ou a, c1udeany or all the undermeri lub na z teryto un.e parfie· des territoires ci-apres tioned territories: that is to rjów wymienionych a mentionnes, a savoir: colonies, their colQnies,.' overseas posses kolonij, i possessions ou terri d' outre sions or protectorates terytorjówzamorskich, protekto mer, protector,ats ou territoires or the territories over which they ratów lub 'terytorjów mandato sur lesquels ils exen::ent un man-' exercise a mandate.
+wych. Te w dat. ..
+Ces Etats par la The ' said, States may subse~ oddzielne do w imie suite, adberer au Protocole sepa quentIy adhere on niu jakiegokolwiek z terytorjów pour l'un quelconque des half of any territory thus exclu w: ten.,sposób Przy ainsi exclus. Les ad ded. The Secretary-General w naj hesions communiquees .aus the League ófNations shall czasie komunikowane sitot,que possible au Secreta:ire informed as. soon as possible S'ekf;etarzowi Generalnemu Ligi generalge la des Na90n'S su ch He shall notify NarodÓw, który zanotyfikuje je qui leg a tous les Etats such adhesions to. all Signatory wszystkim et elles prendront eHe t States. They will take effect cym + moc un mOls apres leur notification par: 'month after· the notification w po ich <le Secretaire general a tous les. the Secretary.-General to all notyfikacji przez Sekretarza Ge Etats sig:nabires. gnatory States. .
+neralnegowszystkim Les E't~ts contractants pour Tre Contracting States may proto ront denoncer le Prp also denounce the Protocol sepa oddzielnie w imieniu jakiego tocole separement pour run quel rately 'on behalf of liIny of kolwiek z terytorjów wy conque des territoires vis es ci territories referred to above.
+miehionych. 7 -my dessus. L'article 7 applicable ticle 7 applies to su ch denuncia zastosowany do takiego wy a cette denonciation. {jon.
+Kopja protokó Une copie certifiee conforme A certified copy Qf the pre niniejszego Protocole ,sera sent Protocol will be przef . Sekretarza Generalnego mise' paf le Secretaire general by the Secretary-General to wszystkim contractants. .. the Contracting States.
+cym w Genewie dwu Fait a Geneve, le vingt -qua .. Done at Geneva on dziestegoczwartego dnia triem e jour de septembre, mil 'twenty -fourth day of September, ca neuf cent en un seul one thousand nine hundred dwudziestego trzeciego roku, w exemplaire, dont les textes anglais twenty-three, in a single copy, jednym egzemplarzu, którego tek et franc;ais feront egalement foi, et which the French and English sty angielski i frrncuski jed qui restera depose dans les texts are both authentic, n,akpwo . wiarygodne i J,dóry ves d,e Societe des Nations. which will be in the, archi w archiwach Ligi ves of the Secretariat of Narodów.
+Nr. 84. Dziennik Ustaw. 643. 1423 Zgodnie z drugim paragrafem pierw Conformement au seccnd paragraphe de l'ar· szego, Belgja ograniczenia tiele 'l-er, la Belgique sz reserve la liberte de re wskazanego w pierwszym paragrafie streind're auxcontrats qui sont 10, do umów, które przez jej commerciaux par son droit national, 'l'engagerrient prawo krajowe jako handlowe. - vise au premier paragraphe de l'articIe l-er. ' Paul Hymans Paul Hymans I-y DelegalBelgji. l-er Delegue de la Belgique.
+V. Sidzikauskas V. Sidzikauskas _ l-y Delegat Litwy. premier delegue de la Lithuanie.
+'A. Michalako~~ulos Ao Delegat Grecji. delegue de la Grece (z art. l). (avec la reserve ,de l'art.
+Robert Cedl Robert C ecU pierwszy Delegat Imperjum Brytyjskiego. first delegat e of the British Empire.
+mój podpis tyczy tylko I deelare that my signature applies only to ,Wielkiej Brytanji Irlandji, i, ". zatem nie Great . Britain Northern Ireland ,consequently obejmuje z ' kolonij, zamor does not incIude any of the colonies, overseas;posses _skich lub protektor'atów pod lub sions or' ptótedorates under His Britannic Majesty's Jego Brytyjskiej ani, . sovereigntyor autnority or any territory 1n respect of z terytorjów co którego Jego Brytyjskiej which His Majes,ty's Govt.exercises a mandate: wykonywa mandat.
+,·Afranio de Mello Franc_o Afranio de Mello Franco Delegat Brazylji. _ Delegue du Bresil.
+Juan J. Amezaga Juan Jo Amezaga B. Fernandez y Medina B. Feniandez Medina ' ,, ' (Urugwaj). (Uruguay).
+W zastosowaniu niniejszej pa.t application de l'alinea de l'artiCIe l-er konwencji, Francuski zastrzega sobie de hipresente Convention, le Gouvernement' fiOan" ograniczenia przewidzianego w tym <;:aisse-reserve la liberte de l'engage artykule, do umów" które uznane jako handlowe men! prevu aitdit article, aux' conttats qui sont Cle przez jego prawo ' clares co'mmerciaux par son dr bit national.
+8 niniejszej ,konwencji" "En .vertu de l'articIe 8 de la presente Conven.
+Francuski ni tion,' fran<;:ais declare que son ,ac niejszego nie na kolonje, po ceptation dupresent Protocole ne s'etend pas, aux lub terytorja zamorskie, ani na protekto colonies, possessions ou territoires ,d'outre-mer"non raty lub terytorja, nad któremi Francja wykonywa plus qu'aux protectorats ou territoires sur mandat. la France exerce un mandat. ' G. HanOfaux . -Go Hanofaux R. A. Amador Ro Ao Amador , Delegat p'anam'y. ' (Delegue de Panama}, Gabrasso Gabrasso (za (pour l'ltalie}; """ MQnaco zastrzega s.obie " Lą PrincipauŁe de Monaco se reservela ograniczenia do umów, które de sop engagement aux contrats uznane jako handlowe przez jego prawo krajowe. . qui, commerciaux par son drolt " national. - ' Za Monaco Pour la Principaute de Monaco d. 29.III: 24 le 29. III. 24 .' R. Elles-Privat Ro Elles-Privat ' Gottfried Aschmann Gottfried Aschmann (za Niemcy). (pour l'Allemagne).
+'W Imieniu Królewskiego Rządu Rumuński'ego ' ' A~ du Gouvernement Rayal roumain; 'je z sióne la presente Convention avec la le 1414 648.
+w a N. P. Comnene N. P. Comnene a cle K. Ishii K. lshii w J. Quinones de León J. Quinones de León l' a W. Doude van Troosfwijk JV. Doude van Troostwijk.
+H eikki Renvall H eikki Renvall a Nr. 84. Dziennik Ustaw'. Poz. 648. 1425 ostatecznego w sprawie. - Z base pour le jugement definitif de l'affaire. - Saul ratyfikacji. ratification.
+Genewa, 30 maja 1924. Geneve, le 30 mai 1924.
+Za Pour le Danemark: A.. Oldenburg A. Oldenburg Za 5 sierpnia 1924. Pour la Norvege, le 5 aout 1924.
+hr. L. Lange Chr. L. Lange Za Szwajcarski, 10 1924. Pour la Confederation Suisse, le 10 septembre 1924.
+MottiI.' Molta W zastosówimiu 2 1 niniejszego Par application de: l'alinea. 2 de l'article l-er zastrzega sobie du present Protocole, le Gouvernement letton se ograniczenia przewidzianego w tym reserve la liberte de restreindre I'engagement prevu artykule, do umów, które uznane za handlowe dans ledit artide aux contrats qui sont declares przez jego prawo krajowe. commerciaux par son droit nationaL Za 12 1924. Pour la LeUonie, le 12 septembre 1924.
+L. Seja L. Seja Za Salvador, 13 1924. J. Gus/auo Guerrero J. Gusfavo Guerrero Pour le Salvador, le 13 septembre 1924.
+Za Chili, 16 1924. Pour le Chili, le 16 septembre 1924.
+Armando Quezada A. Armando Quezada A.
+E. Villegas E. Villegas Holandja. Za trzy terytorja zamorskie, Indje Pays-Bas. Pour les troils territoires ,d'outre.
+Holenderskie, Surinam i Curac;ao. mer, Indes Neerlandaises, Surinam et Curac;ao.
+Holenderski zastrzega sobie Le Gouvernement neerlandais se n'!serve la li ograniczenia wskazanego w pierw berte de restreindre l' engagement vise au premier szym paragrafie pierwszego do umów, któ paragraphe de l' article premier aux eon trats qui re za handlowe przez prawo holender sont consideres comme commerciaux par le droit skie. Oprócz tego, swoje zapatrywanie, neerlandais. En outre declare son point de vue "uznanie w zasadzie klauzul "que la reconnaissance en principe de la validite wych nie dotyka w niczem ogranicza des clauses d' arbitrage ne porte nullement aHeinte które obecnie w ustawodaw aux dispositions restrictives qui se trouvent actuel stwach tych terytorjów; ani prawa wprowadzenia lement dans les legislations de ces territoires, ni au do nich w innych droit d'y introduire d'autres restrictions a l'avenir".
+W. Doude van Troostwijk W. Doude van Troostwijk 20 1924. 20 septenibre 1924.
+Za Paragwaj, Genewa, dn. 29 1924. Pour le Paraguay, Geneve, le 29 septembre 1924.
+R. V. Caballero Za Genewa, dn. 24 listopada 1924. Pour l'Autriche, Geneve, le 24 novembre 1924.
+E. Pfliigl E. Pf/iigl ten Syjamski czyni The Siamese Government in signing this to z nie przyjmuje przez to samo does so under reservation that it thereby do przeprowadzenia postano assumes no obligation to enforce the provisions of tej konwencji, któreby obecne lub this Convention in violation of existing or future klauzule traktatowe, cudzo Treaty provisions granting to Foreigners exemption ziemcom zwolnienie z pod jurysdykcji syjamskiej. from Siam es e jurisdiction.
+Phya Sanpakitch Preecha Phya Sanpakitch Preecha 19 maja 1925. 19th May 1925.
+W imieniu Rzeczypospolitej Polskiej Au nom du Gouvernement de la Republique niniejszy . z de Pologne je signe le present Protocole avec la re zgodnie z 2 pierwszego, serve que conformement a l' alinea 2 de l' article pre zanie, przewidziane w tym artykule, mier l'engagement prevu audit article s'appliquera jedynie do umów, które uznane jako han uniquement aux contrats qui sont declares commer dlowe przez prawo krajowe polskie. ciaux par le droit national polon ais.
+Genewa, 22 1925. Geneve,' le 22 septembre 1925.
+Kajetan D. Morawski Gaci/an D. Morawski i .
+(-) l.
+(-,--) 'W. Sławek (-) W.
+649.
+O I A D C Z E N I E R Z D O W E sprawie dokumentu ratyfikacyjnego o klauzulach podpisanego w Genewie dnia 24 1923 r.
+650. § RADY MINISTRÓW § zmianie granic powiatów hrubieszowskiego i toma szowskiego w województwie lubelskiem.
+Jan
+651.
+R. RADY MINISTRóW
+§ 1. o utworzeniu gminy wiejskiej Morskie" powiede morskim, województwjepomorskiem.
+wództwie.
+

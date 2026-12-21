@@ -20,6 +20,9 @@ saos_id|date|court|case_number|type|score|saos_url
 545991|2025-04-09|SO|I ACa 2779/23|Wyrok|56|https://www.saos.org.pl/judgments/545991
 545988|2025-03-26|SO|I ACa 2621/23|Wyrok|56|https://www.saos.org.pl/judgments/545988
 545987|2025-02-26|SO|I ACa 2580/23|Wyrok|56|https://www.saos.org.pl/judgments/545987
+552151|2025-01-31|SO|I ACa 2337/23|Wyrok|56|https://www.saos.org.pl/judgments/552151
+552146|2025-01-16|SO|I ACa 1525/23|Wyrok|56|https://www.saos.org.pl/judgments/552146
+550228|2024-11-27|SO|I ACa 1695/23|Wyrok|56|https://www.saos.org.pl/judgments/550228
 531492|2024-10-31|SO|I ACa 2307/23|Wyrok|56|https://www.saos.org.pl/judgments/531492
 519652|2024-09-13|SO|I ACa 724/23|Wyrok|56|https://www.saos.org.pl/judgments/519652
 541808|2024-08-30|SO|I ACa 2284/23|Wyrok|56|https://www.saos.org.pl/judgments/541808
@@ -177,6 +180,7 @@ saos_id|date|court|case_number|type|score|saos_url
 47456|2014-05-15|SO|V Ca 109/14|Wyrok|40|https://www.saos.org.pl/judgments/47456
 145485|2014-02-24|SO|II C 796/13|Wyrok|40|https://www.saos.org.pl/judgments/145485
 21961|2013-07-30|SO|IX GC 226/13|Wyrok|40|https://www.saos.org.pl/judgments/21961
+552851|2026-04-17|SO|II Co 1473/25|Postanowienie|31|https://www.saos.org.pl/judgments/552851
 502323|2024-06-28|SO|II Co 1756/23|Postanowienie|31|https://www.saos.org.pl/judgments/502323
 443658|2021-06-09|SO|II Co 931/21|Postanowienie|31|https://www.saos.org.pl/judgments/443658
 443653|2021-05-28|SO|II Co 154/21|Postanowienie|31|https://www.saos.org.pl/judgments/443653

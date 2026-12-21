@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2006-06-09 |
 | Data wydania | 2006-06-23 |
-| Ostatnia zmiana | 2026-02-24 |
+| Ostatnia zmiana | 2026-11-02 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20061040709) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2006/709/text.pdf) |
 
 #### Rozdział 1 Postanowienia ogólne
@@ -386,7 +386,7 @@ source: pdf
 
 1. Przy wykonywaniu czynności operacyjno-rozpoznawczych podejmowanych przez SKW w celu realizacji zadań określonych w art. 5 ust. 1 pkt 1, 5, 7 i 8 oraz ust. 2, gdy inne środki okazały się bezskuteczne albo będą nieprzydatne, sąd, na pisemny wniosek Szefa SKW, złożony po uzyskaniu pisemnej zgody Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego, może, w drodze postanowienia, zarządzić kontrolę operacyjną.
 
-1a. Wniosek, o którym mowa w ust. 1, przedstawia się wraz z materiałami uzasadniającymi potrzebę zastosowania kontroli operacyjnej.
+1a. Wniosek, o którym mowa w ust. 1, przedstawia się wraz z materiałami uzasadniającymi potrzebę zastosowania kontroli operacyjnej. Na żądanie Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego lub sądu Szef SKW załącza do wniosku, w całości albo we wskazanym zakresie, dalsze materiały zgromadzone przed złożeniem wniosku.
 
 2. Postanowienie, o którym mowa w ust. 1, wydaje Wojskowy Sąd Okręgowy w Warszawie.
 
@@ -413,14 +413,11 @@ source: pdf
 
 7a. Szef SKW może upoważnić swojego zastępcę do składania wniosków, o których mowa w ust. 1, 3, 6 i 7, lub do zarządzania kontroli operacyjnej w trybie ust. 3.
 
-8. Do wniosków, o których mowa w ust. 3, 6 i 7, stosuje się odpowiednio przepisy ust. 1a i 5. Sąd przed wydaniem postanowienia, o którym mowa w ust. 1, 3, 6 i 7, zapoznaje się z materiałami uzasadniającymi wniosek, w szczególności zgromadzonymi podczas stosowania kontroli operacyjnej zarządzonej w tej sprawie.
+8. Do wniosków, o których mowa w ust. 3, 6 i 7, stosuje się odpowiednio przepisy ust. 1a i 5. Sąd przed wydaniem postanowienia, o którym mowa w ust. 1, 3, 6 i 7, zapoznaje się z materiałami uzasadniającymi wniosek, w szczególności zgromadzonymi podczas stosowania kontroli operacyjnej zarządzonej w tej sprawie. Postanowienie, o którym mowa w ust. 1, 3, 6 i 7, sąd uzasadnia.
 
 9. Wnioski, o których mowa w ust. 1, 3, 6 i 7, sąd rozpoznaje jednoosobowo, przy czym czynności sądu związane z rozpoznawaniem tych wniosków powinny być realizowane w warunkach przewidzianych dla przekazywania, przechowywania i udostępniania informacji niejawnych oraz z odpowiednim zastosowaniem przepisów wydanych na podstawie art. 181 § 2 ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2025 r. poz. 46, 304, 1178, 1420 i 1872). W posiedzeniu sądu może wziąć udział wyłącznie prokurator i przedstawiciel Szefa SKW.
 
-10. Na postanowienia sądu, o których mowa w:
-
-- **1)** ust. 1, 3, 6 i 7 – przysługuje zażalenie Szefowi SKW;
-- **2)** ust. 3 i 14c – przysługuje zażalenie Pierwszemu Zastępcy Prokuratora Generalnego Prokuratorowi Krajowemu. Do zażalenia stosuje się odpowiednio przepisy ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego.
+10. Na postanowienia sądu, o których mowa w ust. 1, 3, 6 i 7, Pierwszemu Zastępcy Prokuratora Generalnego Prokuratorowi Krajowemu i Szefowi SKW przysługuje zażalenie. Do zażalenia stosuje się odpowiednio przepisy ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego.
 
 11. Przedsiębiorca telekomunikacyjny, operator pocztowy oraz usługodawca świadczący usługi drogą elektroniczną są obowiązani do zapewnienia na własny koszt warunków technicznych i organizacyjnych umożliwiających prowadzenie przez SKW kontroli operacyjnej.
 
@@ -430,7 +427,9 @@ source: pdf
 
 12. Kontrola operacyjna powinna być zakończona niezwłocznie po ustaniu przyczyn jej zarządzenia, najpóźniej jednak z upływem okresu, na który została wprowadzona.
 
-13. Szef SKW informuje Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego o wynikach kontroli operacyjnej po jej zakończeniu, a na jego żądanie również o przebiegu tej kontroli, przedstawiając zebrane w jej toku materiały.
+13. Szef SKW informuje sąd oraz Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego o wynikach kontroli operacyjnej po jej zakończeniu, a na ich żądanie informuje również o przebiegu tej kontroli w trakcie jej trwania, przedstawiając zgromadzone podczas jej stosowania materiały.
+
+13a. Wojskowy Sąd Okręgowy w Warszawie oraz Pierwszy Zastępca Prokuratora Generalnego Prokurator Krajowy w ramach nadzoru nad stosowaniem kontroli operacyjnej mogą w każdym czasie, biorąc pod uwagę przesłanki, o których mowa w ust. 5 pkt 2 i 4, wydać postanowienie o zakończeniu kontroli operacyjnej. Sąd oraz Pierwszy Zastępca Prokuratora Generalnego Prokurator Krajowy uzasadniają postanowienie. Na postanowienie sądu Szefowi SKW oraz Pierwszemu Zastępcy Prokuratora Generalnego Prokuratorowi Krajowemu przysługuje zażalenie. Do zażalenia stosuje się odpowiednio przepisy ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego.
 
 14. W przypadku uzyskania dowodów pozwalających na wszczęcie postępowania karnego lub mających znaczenie dla toczącego się postępowania karnego Szef SKW przekazuje Pierwszemu Zastępcy Prokuratora Generalnego Prokuratorowi Krajowemu wszystkie materiały zgromadzone podczas stosowania kontroli operacyjnej. W postępowaniu przed sądem, w odniesieniu do tych materiałów, stosuje się odpowiednio art. 393 § 1 zdanie pierwsze ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego.
 
@@ -448,11 +447,11 @@ source: pdf
 
 14i. Na postanowienie sądu w przedmiocie dopuszczenia do wykorzystania w postępowaniu karnym materiałów, o których mowa w ust. 14g pkt 2, Pierwszemu Zastępcy Prokuratora Generalnego Prokuratorowi Krajowemu przysługuje zażalenie. Do zażalenia stosuje się odpowiednio przepisy ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego.
 
-14j. Szef SKW jest obowiązany do wykonania zarządzenia sądu o zniszczeniu materiałów, o którym mowa w ust. 14h, oraz niezwłocznego, komisyjnego i protokolarnego zniszczenia materiałów, których wykorzystanie w postępowaniu karnym jest niedopuszczalne. Szef SKW niezwłocznie informuje Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego o zniszczeniu tych materiałów.
+14j. Szef SKW jest obowiązany do wykonania zarządzenia sądu o zniszczeniu materiałów, o którym mowa w ust. 14h, oraz komisyjnego i protokolarnego zniszczenia materiałów, których wykorzystanie w postępowaniu karnym jest niedopuszczalne. Zniszczenia materiałów dokonuje się w ciągu 3 miesięcy od dnia otrzymania zarządzenia sądu. W szczególnie uzasadnionych przypadkach Szef SKW może ten termin przedłużyć o kolejne 3 miesiące. Szef SKW niezwłocznie informuje sąd, o którym mowa w ust. 14h, oraz Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego o zniszczeniu tych materiałów.
 
-15. Zgromadzone podczas stosowania kontroli operacyjnej materiały, które nie stanowią informacji potwierdzających zaistnienie przestępstwa, podlegają niezwłocznemu, protokolarnemu, komisyjnemu zniszczeniu. Zniszczenie materiałów zarządza Szef SKW.
+15. Zgromadzone podczas stosowania kontroli operacyjnej materiały, które nie stanowią informacji potwierdzających zaistnienie przestępstwa, podlegają niezwłocznemu, protokolarnemu i komisyjnemu zniszczeniu niepóźniej jednak niż w terminie 3 miesięcy od dnia zakończenia kontroli operacyjnej. W szczególnie uzasadnionych przypadkach Szef SKW może ten termin przedłużyć o kolejne 3 miesiące. Zniszczenie materiałów zarządza Szef SKW.
 
-15a. O wydaniu i wykonaniu zarządzenia dotyczącego zniszczenia materiałów, o których mowa w ust. 15, Szef SKW jest obowiązany do niezwłocznego poinformowania Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego.
+15a. O wydaniu i wykonaniu zarządzenia dotyczącego zniszczenia materiałów, o których mowa w ust. 15, Szef SKW niezwłocznie, niepóźniej jednak niż w terminie 14 dni od dnia wykonania zarządzenia, informuje sąd oraz Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego.
 
 15b. Sąd, Pierwszy Zastępca Prokuratora Generalnego Prokurator Krajowy i Szef SKW prowadzą rejestry wniosków, zarządzeń, zgód i postanowień dotyczących kontroli operacyjnej. Rejestry prowadzi się w formie elektronicznej, z zachowaniem przepisów o ochronie informacji niejawnych.
 

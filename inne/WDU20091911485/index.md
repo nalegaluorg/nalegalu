@@ -20,9 +20,9 @@ source: pdf
 | Typ aktu | Orzeczenie |
 | Status | obowiązujący |
 | W mocy | tak |
-| Data ogłoszenia | 2009-10-10 |
+| Data ogłoszenia | 2009-11-10 |
 | Data wydania | 2009-11-16 |
-| Ostatnia zmiana | 2024-03-15 |
+| Ostatnia zmiana | 2026-10-09 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20091911485) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2009/1485/text.pdf) |
 
 Sygn. akt U 1/09 W imieniu Rzeczypospolitej Polskiej Trybunał Konstytucyjny w składzie: Ewa Łętowska – przewodniczący Marek Kotlinowski Janusz Niemcewicz – sprawozdawca, po rozpoznaniu, z udziałem wnioskodawcy oraz Ministra Obrony Narodowej i Prokuratora Generalnego, na rozprawie w dniu 10 listopada 2009 r., wniosku Rzecznika Praw Obywatelskich o zbadanie zgodności: załącznika nr 1 lp. 5 oraz lp. 7 pkt 2 lit. t do rozporządzenia Ministra Obrony Narodowej z dnia 25 czerwca 2004 r. w sprawie równoważników pieniężnych przysługujących w zamian za umundurowanie i wyekwipowanie (Dz. U. Nr 153, poz. 1615, ze zm.) z art. 66 ust. 3 pkt 1 i art. 66 ust. 4 ustawy z dnia 11 września 2003 r. o służbie wojskowej żołnierzy zawodowych (Dz. U. z 2008 r. Nr 141, poz. 892), z art. 32 w związku art. 2 Konstytucji, a także z art. 92 ust. 1 Konstytucji Rzeczypospolitej Polskiej, o r z e k a: Lp. 5 i lp. 7 pkt 2 lit. t załącznika nr 1 do rozporządzenia Ministra Obrony Narodowej z dnia 25 czerwca 2004 r. w sprawie równoważników pieniężnych przysługujących w zamian za umundurowanie i wyekwipowanie (Dz. U. Nr 153, poz.

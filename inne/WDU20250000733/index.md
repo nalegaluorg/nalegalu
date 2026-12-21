@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 21 maja 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o utrzymaniu czystości i porządku w gminach
 
+*USTAWA z dnia 13 września 1996 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2025 poz. 733 |
@@ -22,13 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-05-21 |
 | Data wydania | 2025-06-04 |
-| Ostatnia zmiana | 2025-06-05 |
+| Ostatnia zmiana | 2026-08-03 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000733) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/733/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 13 września 1996 r. o utrzymaniu czystości i porządku w gminach (Dz. U. z 2024 r. poz. 399), z uwzględnieniem zmiany wprowadzonej ustawą z dnia 21 listopada 2024 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi oraz niektórych innych ustaw (Dz. U. poz. 1717) oraz zmian wynikających z przepisów ogłoszonych przed dniem 14 maja 2025 r.
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje art. 46 ustawy z dnia 21 listopada 2024 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi oraz niektórych innych ustaw (Dz. U. poz. 1717), który stanowi: „ Art. 46. Ustawa wchodzi w życie z dniem następującym po dniu ogłoszenia, z wyjątkiem art. 19 pkt 7 w zakresie art. 43a, który wchodzi w życie z dniem ogłoszenia, z mocą od dnia 9 września 2024 r.”. Marszałek Sejmu: S. Hołownia
-USTAWA z dnia 13 września 1996 r.
-o utrzymaniu czystości i porządku w gminach
 
 #### Rozdział 1 Przepisy ogólne
 
@@ -86,7 +83,7 @@ o utrzymaniu czystości i porządku w gminach
 - **3)** wpływ mieszaniny nieczystości ciekłych na mechaniczno-biologiczne procesy oczyszczania;
 - **4)** ochronę wód przed zanieczyszczeniem.
 
-#### Rozdział 2 Zadania gmin
+#### Rozdział 2 Zadania gmin i związków metropolitalnych
 
 **Art. 2a.**
 
@@ -160,7 +157,7 @@ o utrzymaniu czystości i porządku w gminach
 - **3)** umów zawartych na odbieranie odpadów komunalnych od właścicieli nieruchomości w celu kontroli wykonywania przez właścicieli nieruchomości i przedsiębiorców obowiązków wynikających z ustawy;
 - **4)** aktualnych informacji wskazanych w ust. 5.
 
-4. Rada gminy lub zgromadzenie związku metropolitalnego może postanowić o zapewnieniu budowy, rozbudowy, modernizacji, utrzymaniu i eksploatacji własnej lub wspólnej z inną gminą lub gminami, lub wspólnej ze związkiem metropolitalnym instalacji do przetwarzania odpadów powstałych z przetworzenia odpadów komunalnych zgodnie z hierarchią sposobów postępowania z odpadami i zasadą bliskości, jeżeli na lokalnym rynku brak jest takich instalacji lub istniejące instalacje mają niewystarczające moce przerobowe.
+4. Rada gminy może postanowić o zapewnieniu budowy, rozbudowy, modernizacji, utrzymaniu i eksploatacji własnej lub wspólnej z inną gminą lub gminami, lub wspólnej ze związkiem metropolitalnym instalacji do przetwarzania odpadów powstałych z przetworzenia odpadów komunalnych zgodnie z hierarchią sposobów postępowania z odpadami i zasadą bliskości, jeżeli na lokalnym rynku brak jest takich instalacji lub istniejące instalacje mają niewystarczające moce przerobowe.
 
 5. Wójt, burmistrz lub prezydent miasta sporządza sprawozdanie dotyczące gospodarowania nieczystościami ciekłymi za poprzedni rok kalendarzowy, zawierające informacje o:
 
@@ -300,6 +297,12 @@ o utrzymaniu czystości i porządku w gminach
 1. Jeżeli gmina, która uzyskała zezwolenie, o którym mowa w art. 4b ust. 1, nie osiągnęła w danym roku poziomu przygotowania do ponownego użycia i recyklingu odpadów komunalnych, o którym mowa w art. 3b ust. 1, minister właściwy do spraw klimatu cofa to zezwolenie w drodze decyzji i określa termin jej wykonania. Postępowanie w sprawie cofnięcia zezwolenia wszczyna się z urzędu.
 
 2. Cofnięcie zezwolenia, o którym mowa w art. 4b ust. 1, kończy możliwość łącznego zbierania wybranych frakcji odpadów komunalnych w terminie określonym w ust. 1.
+
+**Art. 4ca.**
+
+1. Związek metropolitalny może, w ramach swoich zadań, zapewnić budowę, rozbudowę, modernizację, utrzymanie i eksploatację własnych lub wspólnych z inną gminą lub gminami instalacji do przetwarzania odpadów komunalnych, w tym instalacji komunalnych, o których mowa w art. 38b ust. 1 pkt 2 ustawy z dnia 14 grudnia 2012 r. o odpadach, lub instalacji do przetwarzania odpadów powstałych z przetworzenia odpadów komunalnych, zgodnie z hierarchią sposobów postępowania z odpadami i zasadą bliskości.
+
+2. W sprawach, o których mowa w ust. 1, jest wymagana uchwała zgromadzenia związku metropolitalnego.
 
 #### Rozdział 2a Obowiązki wytwórców odpadów komunalnych
 
@@ -902,7 +905,7 @@ o utrzymaniu czystości i porządku w gminach
 - **1)** posiadania wyposażenia umożliwiającego odbieranie odpadów komunalnych od właścicieli nieruchomości oraz zapewnienia jego odpowiedniego stanu technicznego;
 - **2)** utrzymania odpowiedniego stanu sanitarnego pojazdów i urządzeń do odbierania odpadów komunalnych od właścicieli nieruchomości;
 - **3)** spełnienia wymagań technicznych dotyczących wyposażenia pojazdów do odbierania odpadów komunalnych od właścicieli nieruchomości;
-- **4)** zapewnienia odpowiedniego usytuowania i wyposażenia bazy magazynowo-transportowej.
+- **4)** zapewnienia odpowiedniego usytuowania i wyposażenia bazy magazynowotransportowej.
 
 2. Minister właściwy do spraw klimatu w porozumieniu z ministrem właściwym do spraw gospodarki określi, w drodze rozporządzenia, szczegółowe wymagania, o których mowa w ust. 1, kierując się koniecznością ujednolicenia wymagań dotyczących odbierania odpadów komunalnych od właścicieli nieruchomości i zagospodarowania tych odpadów.
 
@@ -1117,7 +1120,7 @@ o utrzymaniu czystości i porządku w gminach
 - **2)** informacje o masie poszczególnych rodzajów odpadów komunalnych odebranych z terenu gminy oraz sposobie ich zagospodarowania, wraz ze wskazaniem nazwy i adresu instalacji, do których zostały przekazane;
 - **3)** informacje o działających na terenie gminy punktach selektywnego zbierania odpadów komunalnych, masie odpadów w nich zebranych oraz o sposobie ich zagospodarowania, wraz ze wskazaniem nazwy i adresu instalacji, do których zostały przekazane zebrane odpady komunalne;
 - **3a)** informacje o masie produktów przyjętych przez punkty selektywnego zbierania odpadów komunalnych do ponownego użycia oraz naprawy;
-- **4)** informacje o masie pozostałości z sortowania i pozostałości z mechaniczno-biologicznego przetwarzania, przekazanych do składowania powstałych z odebranych i zebranych z terenu gminy odpadów komunalnych;
+- **4)** informacje o masie pozostałości z sortowania i pozostałości z mechanicznobiologicznego przetwarzania, przekazanych do składowania powstałych z odebranych i zebranych z terenu gminy odpadów komunalnych;
 - **5)** informacje o osiągniętych poziomach:
     - **a)** przygotowania do ponownego użycia i recyklingu odpadów komunalnych,
     - **b)** (uchylona)
@@ -1151,7 +1154,7 @@ o utrzymaniu czystości i porządku w gminach
 - **2)** informacje o masie poszczególnych rodzajów odebranych z terenu województwa odpadów komunalnych oraz sposobie ich zagospodarowania, wraz ze wskazaniem nazwy i adresu instalacji, do których zostały przekazane;
 - **2a)** informacje o masie produktów przyjętych przez punkty selektywnego zbierania odpadów komunalnych do ponownego użycia oraz naprawy;
 - **3)** informacje o działających na terenie województwa punktach selektywnego zbierania odpadów komunalnych i podmiotach zbierających odpady komunalne, o których mowa w art. 9nb ust. 1;
-- **4)** informacje o masie pozostałości z sortowania i pozostałości z mechaniczno-biologicznego przetwarzania, przekazanych do składowania powstałych z odebranych i zebranych z terenu województwa odpadów komunalnych;
+- **4)** informacje o masie pozostałości z sortowania i pozostałości z mechanicznobiologicznego przetwarzania, przekazanych do składowania powstałych z odebranych i zebranych z terenu województwa odpadów komunalnych;
 - **5)** informacje o osiągniętych przez gminy lub związki międzygminne, które przejęły zadania gminy, o których mowa w art. 3 ust. 2, w zakresie gospodarowania odpadami komunalnymi, z terenu województwa poziomach:
     - **a)** przygotowania do ponownego użycia i recyklingu odpadów komunalnych,
     - **b)** (uchylona)
@@ -1390,7 +1393,7 @@ o utrzymaniu czystości i porządku w gminach
 
 **Art. 12b.**
 
-- **5)** 1. Kary pieniężne, o których mowa w art. 9x ust. 2 pkt 1 i 2, art. 9y ust. 2 pkt 1 i 2 oraz art. 9z ust. 2a pkt 1 i 2, oblicza się za 2024 r. i 2025 r. jako połowę iloczynu jednostkowej stawki opłaty za umieszczenie niesegregowanych (zmieszanych) odpadów komunalnych na składowisku, określonej w przepisach wydanych na podstawie art. 290 ust. 2 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska, i brakującej masy odpadów komunalnych wyrażonej w Mg, wymaganej do osiągnięcia odpowiedniego poziomu przygotowania do ponownego użycia i recyklingu odpadów komunalnych lub ograniczenia masy odpadów komunalnych ulegających biodegradacji przekazywanych do składowania.
+1. Kary pieniężne, o których mowa w art. 9x ust. 2 pkt 1 i 2, art. 9y ust. 2 pkt 1 i 2 oraz art. 9z ust. 2a pkt 1 i 2, oblicza się za 2024 r. i 2025 r. jako połowę iloczynu jednostkowej stawki opłaty za umieszczenie niesegregowanych (zmieszanych) odpadów komunalnych na składowisku, określonej w przepisach wydanych na podstawie art. 290 ust. 2 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska, i brakującej masy odpadów komunalnych wyrażonej w Mg, wymaganej do osiągnięcia odpowiedniego poziomu przygotowania do ponownego użycia i recyklingu odpadów komunalnych lub ograniczenia masy odpadów komunalnych ulegających biodegradacji przekazywanych do składowania.
 
 2. Kary pieniężne, o których mowa w art. 9x ust. 2 pkt 3, art. 9y ust. 2 pkt 3 oraz art. 9z ust. 2a pkt 3, oblicza się za 2025 r. jako połowę iloczynu jednostkowej stawki opłaty za umieszczenie niesegregowanych (zmieszanych) odpadów komunalnych na składowisku, określonej w przepisach wydanych na podstawie art. 290 ust. 2 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska, i masy składowanych odpadów komunalnych przekraczającej poziom składowania wyrażonej w Mg.
 

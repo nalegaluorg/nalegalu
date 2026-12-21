@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 13 lutego 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o pracowniczych planach kapitałowych
 
+*USTAWA z dnia 4 października 2018 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2026 poz. 192 |
@@ -22,17 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-02-13 |
 | Data wydania | 2026-02-19 |
-| Ostatnia zmiana | 2026-02-20 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000192) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/192/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 4 października 2018 r. o pracowniczych planach kapitałowych (Dz. U. z 2024 r. poz. 427), z uwzględnieniem zmian wprowadzonych:
-1) ustawą z dnia 5 sierpnia 2025 r. o uchyleniu ustawy o Centralnej Informacji Emerytalnej (Dz. U. poz. 1216),
-2) ustawą z dnia 4 grudnia 2025 r. o zmianie ustawy o funkcjonowaniu górnictwa węgla kamiennego oraz niektórych innych ustaw (Dz. U. poz. 1822) oraz zmian wynikających z przepisów ogłoszonych przed dniem 10 lutego 2026 r.
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje:
-1) art. 15 ustawy z dnia 5 sierpnia 2025 r. o uchyleniu ustawy o Centralnej Informacji Emerytalnej (Dz. U. poz. 1216), który stanowi: „ Art. 15. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia, z wyjątkiem art. 2 pkt 6, art. 3 pkt 2, art. 4 pkt 2 lit. c i pkt 3, art. 6 pkt 4, art. 7 pkt 5 i art. 12 pkt 2 lit. b, które wchodzą w życie z dniem 1 stycznia 2026 r.”;
-2) art. 8 ustawy z dnia 4 grudnia 2025 r. o zmianie ustawy o funkcjonowaniu górnictwa węgla kamiennego oraz niektórych innych ustaw (Dz. U. poz. 1822), który stanowi: „ Art. 8. Ustawa wchodzi w życie z dniem 1 stycznia 2026 r.”. Marszałek Sejmu: W. Czarzasty
-USTAWA z dnia 4 października 2018 r.
-o pracowniczych planach kapitałowych
 
 #### Rozdział 1 Przepisy ogólne
 
@@ -81,8 +74,8 @@ o pracowniczych planach kapitałowych
 
 - **16)** organ nadzoru – Komisję Nadzoru Finansowego, o której mowa w ustawie z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym (Dz. U. z 2025 r. poz. 640 i 1069);
 - **17)** osoba uprawniona – osobę fizyczną wskazaną przez uczestnika PPK, osobę, o której mowa w art. 832 § 2 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2025 r. poz. 1071, 1172 i 1508), lub spadkobiercę uczestnika PPK, które, na zasadach określonych w ustawie, otrzymają środki zgromadzone na rachunku PPK przez uczestnika PPK w przypadku jego śmierci;
-- **18)** osoby zatrudnione: poz. 1822), oraz młodocianych w rozumieniu art. 190 § 1 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy,
-    - **a)** pracowników, o których mowa w art. 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, 807, 1423 i 1661 oraz z 2026 r. poz. 25), z wyjątkiem pracowników przebywających na urlopach górniczych i urlopach dla pracowników zakładu przeróbki mechanicznej węgla, o których mowa w art. 11b i art. 11ba ustawy z dnia 7 września 2007 r. o funkcjonowaniu górnictwa węgla kamiennego (Dz. U. z 2024 r. poz. 1383 oraz z 2025 r.
+- **18)** osoby zatrudnione: – Kodeks pracy (Dz. U. z 2025 r. poz. 277, 807, 1423 i 1661 oraz z 2026 r. poz. 25), z wyjątkiem pracowników przebywających na urlopach górniczych i urlopach dla pracowników zakładu przeróbki mechanicznej węgla, o których mowa w art. 11b i art. 11ba ustawy z dnia 7 września 2007 r. o funkcjonowaniu górnictwa węgla kamiennego (Dz. U. z 2024 r. poz. 1383 oraz z 2025 r. poz. 1822), oraz młodocianych w rozumieniu art. 190 § 1 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy,
+    - **a)** pracowników, o których mowa w art. 2 ustawy z dnia 26 czerwca 1974 r.
     - **b)** osoby fizyczne wykonujące pracę nakładczą, które ukończyły 18. rok życia, o których mowa w przepisach wykonawczych wydanych na podstawie art. 303 § 1 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy,
     - **c)** członków rolniczych spółdzielni produkcyjnych lub spółdzielni kółek rolniczych, o których mowa w art. 138 i art. 180 ustawy z dnia 16 września 1982 r. – Prawo spółdzielcze (Dz. U. z 2024 r. poz. 593 oraz z 2025 r. poz. 1556),
     - **d)** osoby fizyczne, które ukończyły 18. rok życia, wykonujące pracę na podstawie umowy agencyjnej lub umowy zlecenia albo innej umowy o świadczenie usług, do której zgodnie z art. 750 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny stosuje się przepisy dotyczące zlecenia,
@@ -91,8 +84,8 @@ o pracowniczych planach kapitałowych
 
 - **19)** PFR – Polski Fundusz Rozwoju Spółka Akcyjna z siedzibą w Warszawie, o którym mowa w art. 2 pkt 8 lit. b ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym (Dz. U. z 2024 r. poz. 125, 834, 1823, 1897 i 1940);
 - **20)** płatnik – płatnika składek, o którym mowa w art. 4 pkt 2 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych;
-- **21)** podmiot zatrudniający:
-    - **a)** pracodawcę, o którym mowa w art. 3 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy – w stosunku do osób zatrudnionych, o których mowa w pkt 18 lit. a, jeżeli posiada numer indentyfikacyjny,
+- **21)** podmiot zatrudniający: – Kodeks pracy – w stosunku do osób zatrudnionych, o których mowa w pkt 18 lit. a, jeżeli posiada numer indentyfikacyjny,
+    - **a)** pracodawcę, o którym mowa w art. 3 ustawy z dnia 26 czerwca 1974 r.
     - **b)** nakładcę – w stosunku do osób zatrudnionych, o których mowa w pkt 18 lit. b,
     - **c)** rolnicze spółdzielnie produkcyjne lub spółdzielnie kółek rolniczych – w stosunku do osób zatrudnionych, o których mowa w pkt 18 lit. c,
     - **d)** zleceniodawcę – w stosunku do osób zatrudnionych, o których mowa w pkt 18 lit. d, jeżeli posiada numer indentyfikacyjny,
@@ -121,7 +114,8 @@ o pracowniczych planach kapitałowych
 - **34)** ustawa o działalności ubezpieczeniowej i reasekuracyjnej – ustawę z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (Dz. U. z 2025 r. poz. 1526);
 - **35)** ustawa o funduszach inwestycyjnych – ustawę z dnia 27 maja 2004 r. o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi (Dz. U. z 2026 r. poz. 60);
 - **36)** ustawa o obrocie instrumentami finansowymi – ustawę z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi (Dz. U. z 2024 r. poz. 722, z późn. zm. );
-- **37)** ustawa o organizacji i funkcjonowaniu funduszy emerytalnych – ustawę z dnia 28 sierpnia 1997 r. o organizacji i funkcjonowaniu funduszy emerytalnych (Dz. U. z 2024 r. poz. 1113 oraz z 2025 r. poz. 1069, 1216 i 1425);
+- **37)** ustawa o organizacji i funkcjonowaniu funduszy emerytalnych – ustawę z dnia 28 sierpnia 1997 r. o organizacji i funkcjonowaniu funduszy emerytalnych (Dz. U. z 2024 r. poz. 1113 oraz z 2025 r. poz. 1069, 1216 i
+- **1425)** ;
 - **38)** wkład własny – wymagane środki pieniężne przeznaczone na sfinansowanie części kosztów budowy lub przebudowy budynku mieszkalnego, zapłatę części ceny zakupu prawa własności budynku mieszkalnego, lokalu mieszkalnego stanowiącego odrębną nieruchomość lub spółdzielczego własnościowego prawa do lokalu mieszkalnego, nabycia prawa własności nieruchomości gruntowej lub jej części, nabycia udziału we współwłasności budynku mieszkalnego lub lokalu mieszkalnego stanowiącego odrębną nieruchomość lub udziału w nieruchomości gruntowej, które wnioskujący o kredyt deklaruje pokryć ze środków własnych w celu przyznania kredytu, o którym mowa w art. 3 ust. 1 ustawy z dnia 23 marca 2017 r. o kredycie hipotecznym oraz o nadzorze nad pośrednikami kredytu hipotecznego i agentami (Dz. U. z 2025 r. poz. 720);
 - **39)** wybrana instytucja finansowa – instytucję finansową, z którą, w imieniu i na rzecz uczestnika PPK, podmiot zatrudniający zawarł umowę o prowadzenie PPK, lub instytucję finansową, która zgodnie z ustawą, ustawą o funduszach inwestycyjnych lub ustawą o organizacji i funkcjonowaniu funduszy emerytalnych, wstąpiła w prawa i obowiązki wynikające z tej umowy;
 - **40)** wynagrodzenie – podstawę wymiaru składek na ubezpieczenie emerytalne i rentowe uczestnika PPK, o której mowa w ustawie z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, bez stosowania ograniczenia, o którym mowa w art. 19 ust. 1 tej ustawy, oraz z wyłączeniem podstawy wymiaru składek na ubezpieczenia emerytalne i rentowe osób przebywających na urlopie wychowawczym oraz pobierających zasiłek macierzyński lub zasiłek w wysokości zasiłku macierzyńskiego;
@@ -201,17 +195,23 @@ o pracowniczych planach kapitałowych
 
 4. PFR weryfikuje dane zawarte w informacji, o której mowa w ust. 2, z danymi dotyczącymi podmiotów zatrudniających, zawartymi w ewidencji PPK, o której mowa w rozdziale 10.
 
-5. W przypadku gdy w wyniku dokonanej weryfikacji, o której mowa w ust. 4, okaże się, że podmiot zatrudniający nie dopełnił obowiązku zawarcia umowy o zarządzanie PPK w terminie, o którym mowa w ust. 1, PFR wzywa w formie pisemnej podmiot zatrudniający do zawarcia, w terminie 30 dni od dnia otrzymania wezwania, umowy o zarządzanie PPK z funduszem zdefiniowanej daty zarządzanym przez wyznaczoną instytucję finansową albo do przekazania do PFR informacji o zawarciu umowy o zarządzanie PPK z inną instytucją finansową. Wezwanie uznaje się za skuteczne w momencie zwrotnego potwierdzenia odbioru lub poprzez nadanie przesyłką poleconą po bezskutecznej dwukrotnej próbie dostarczenia pisma za zwrotnym potwierdzeniem odbioru.
+5. W przypadku gdy w wyniku dokonanej weryfikacji, o której mowa w ust. 4, okaże się, że podmiot zatrudniający nie dopełnił obowiązku zawarcia umowy o zarządzanie PPK w terminie, o którym mowa w ust. 1, PFR wzywa podmiot zatrudniający, za pomocą profilu informacyjnego utworzonego w systemie teleinformatycznym udostępnionym przez ZUS, zwanego dalej „profilem informacyjnym ZUS”, do:
 
-5a. Podmiot zatrudniający, który na podstawie art. 133 ust. 1 nie stosuje przepisów ustawy, na wezwanie PFR, o którym mowa w ust. 5, przekazuje do PFR oświadczenie o prowadzeniu PPE wraz ze wskazaniem wysokości naliczanej i odprowadzanej składki podstawowej do PPE w rozumieniu ustawy z dnia 20 kwietnia 2004 r. o pracowniczych programach emerytalnych oraz procentowego udziału osób zatrudnionych, które uczestniczą w PPE.
+- **1)** zawarcia, w terminie 30 dni od dnia otrzymania wezwania, umowy o zarządzanie PPK z funduszem zdefiniowanej daty zarządzanym przez wyznaczoną instytucję finansową albo
+- **2)** przekazania do PFR informacji o zawarciu umowy o zarządzanie PPK z inną instytucją finansową.
 
-5b. Wezwanie, o którym mowa w ust. 5, może zawierać mechanicznie odtwarzany podpis osoby uprawnionej do jego podpisania.
+5a. Podmiot zatrudniający, który na podstawie art. 133 ust. 1 nie stosuje przepisów ustawy, na wezwanie PFR, o którym mowa w ust. 5, przekazuje do PFR oświadczenie o prowadzeniu PPE wraz ze wskazaniem wysokości naliczanej i odprowadzanej składki podstawowej do PPE w rozumieniu ustawy z dnia 20 kwietnia 2004 r. o pracowniczych programach emerytalnych oraz procentowego udziału osób zatrudnionych, które uczestniczą w PPE. 5aa. Wezwanie, o którym mowa w ust. 5, jest opatrzone kwalifikowanym podpisem elektronicznym, podpisem zaufanym, podpisem osobistym lub kwalifikowaną pieczęcią elektroniczną PFR, ze wskazaniem w treści pisma osoby opatrującej pismo pieczęcią. 5ab. PFR przekazuje wezwanie, o którym mowa w ust. 5, w postaci elektronicznej do ZUS w celu jego udostępnienia na profilu informacyjnym ZUS. 5ac. ZUS udostępnia wezwanie, o którym mowa w ust. 5, na profilu informacyjnym ZUS, nie wcześniej niż po upływie 14 dni roboczych od dnia jego otrzymania. 5ad. Wezwanie, o którym mowa w ust. 5, uznaje się za skuteczne:
 
-5c. Podmiot zatrudniający, który na podstawie art. 13 ust. 1 nie stosuje przepisów ustawy, na wezwanie PFR, o którym mowa w ust. 5, przekazuje do PFR oświadczenie o spełnianiu warunków, o których mowa w art. 13 ust. 1 pkt 1 albo 2.
+- **1)** w dniu jego odbioru przez podmiot zatrudniający na profilu informacyjnym ZUS;
+- **2)** po upływie 14 dni od dnia jego udostępnienia na profilu informacyjnym ZUS – w przypadku jego nieodebrania.
+
+5b. (uchylony) 5c. Podmiot zatrudniający, który na podstawie art. 13 ust. 1 nie stosuje przepisów ustawy, na wezwanie PFR, o którym mowa w ust. 5, przekazuje do PFR oświadczenie o spełnianiu warunków, o których mowa w art. 13 ust. 1 pkt 1 albo 2.
 
 6. W wezwaniu, o którym mowa w ust. 5, PFR informuje jednocześnie podmiot zatrudniający o karze za niedopełnienie obowiązku zawarcia umowy o zarządzanie PPK w terminie, o której mowa w art. 106.
 
 7. Fundusz zdefiniowanej daty zarządzany przez wyznaczoną instytucję finansową nie może odmówić zawarcia umowy o zarządzanie PPK.
+
+8. Koszty obsługi przez ZUS wezwań, o których mowa w ust. 5, za pomocą profilu informacyjnego ZUS powiększone o należny podatek od towarów i usług pokrywa PFR.
 
 **Art. 9.**
 
@@ -267,7 +267,8 @@ o pracowniczych planach kapitałowych
 
 1. Przepisów ustawy nie stosuje się do:
 
-- **1)** mikroprzedsiębiorcy, o którym mowa w art. 7 ust. 1 pkt 1 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826), jeżeli wszystkie osoby zatrudnione złożą podmiotowi zatrudniającemu deklarację, o której mowa w art. 23 ust. 2 – przepisy art. 23 ust. 5 i 6 stosuje się odpowiednio;
+- **1)** mikroprzedsiębiorcy, o którym mowa w art. 7 ust. 1 pkt 1 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i
+- **1826)** , jeżeli wszystkie osoby zatrudnione złożą podmiotowi zatrudniającemu deklarację, o której mowa w art. 23 ust. 2 – przepisy art. 23 ust. 5 i 6 stosuje się odpowiednio;
 - **2)** podmiotu zatrudniającego będącego osobą fizyczną, który zatrudnia, w zakresie niezwiązanym z działalnością gospodarczą tego podmiotu, osobę fizyczną, w zakresie niezwiązanym z działalnością gospodarczą tej osoby.
 
 2. Podmiot zatrudniający, który zawarł umowę o zarządzanie PPK oraz umowy o prowadzenie PPK, a następnie utworzył PPE i odprowadza składki podstawowe do PPE w wysokości co najmniej 3,5 % wynagrodzenia w rozumieniu art. 2 ust. 1 pkt 15 ustawy z dnia 20 kwietnia 2004 r. o pracowniczych programach emerytalnych, może, w porozumieniu z zakładową organizacją związkową działającą w podmiocie zatrudniającym, nie finansować, od miesiąca następującego po miesiącu, w którym PPE został zarejestrowany przez organ nadzoru, wpłat podstawowych i wpłat dodatkowych do PPK za osoby zatrudnione, które przystąpiły do PPE, zgodnie z przepisami ustawy z dnia 20 kwietnia 2004 r. o pracowniczych programach emerytalnych.
@@ -306,9 +307,7 @@ o pracowniczych planach kapitałowych
 
 1. Podmiot zatrudniający nie zawiera umowy o prowadzenie PPK w imieniu i na rzecz osoby zatrudnionej, która najpóźniej w pierwszym dniu zatrudnienia ukończyła 70. rok życia.
 
-2. Podmiot zatrudniający zawiera umowę o prowadzenie PPK w imieniu i na rzecz osoby zatrudnionej, która ukończyła
-
-55. rok życia i nie ukończyła 70. roku życia, wyłącznie na jej wniosek. Podmiot zatrudniający jest obowiązany do poinformowania osoby zatrudnionej, o której mowa w zdaniu pierwszym, o możliwości złożenia wniosku.
+2. Podmiot zatrudniający zawiera umowę o prowadzenie PPK w imieniu i na rzecz osoby zatrudnionej, która ukończyła 55. rok życia i nie ukończyła 70. roku życia, wyłącznie na jej wniosek. Podmiot zatrudniający jest obowiązany do poinformowania osoby zatrudnionej, o której mowa w zdaniu pierwszym, o możliwości złożenia wniosku.
 
 3. (uchylony)
 
@@ -458,7 +457,9 @@ o pracowniczych planach kapitałowych
 
 1. Maksymalny limit wpłat i dopłat możliwych do dokonania na wszystkie rachunki PPK uczestnika PPK wynosi w danym roku kalendarzowym równowartość w złotych kwoty 50 000 dolarów amerykańskich, według średniego kursu dolara amerykańskiego ogłaszanego przez Narodowy Bank Polski na ostatni dzień roboczy poprzedzający dzień 31 grudnia roku poprzedzającego dany rok kalendarzowy. Po przekroczeniu tego limitu dalsze wpłaty i dopłaty na rachunek PPK uczestnika PPK nie są dokonywane.
 
-2. PFR w terminie do 5 dnia roboczego miesiąca następującego po miesiącu, za który dokonano wpłaty i dopłaty, weryfikuje, czy wartość dokonanych wpłat i dopłat na rachunki uczestnika PPK nie przekroczyła limitu, o którym mowa w ust. 1. W przypadku gdy w wyniku przeprowadzonej weryfikacji okaże się, że doszło do przekroczenia tego limitu, PFR informuje o tym instytucje finansowe prowadzące rachunki PPK uczestnika PPK, uczestnika PPK oraz podmioty zatrudniające i wzywa instytucje finansowe prowadzące rachunki PPK uczestnika PPK, na które dokonano wpłat i dopłat po przekroczeniu limitu, do zwrotu wpłat i dopłat dokonanych na rachunek PPK uczestnika PPK po przekroczeniu tego limitu, wskazując wpłaty i dopłaty lub ich część podlegające zwrotowi.
+2. PFR w terminie do 5 dnia roboczego miesiąca następującego po miesiącu, za który dokonano wpłaty i dopłaty, weryfikuje, czy wartość dokonanych wpłat i dopłat na rachunki uczestnika PPK nie przekroczyła limitu, o którym mowa w ust.
+
+1. W przypadku gdy w wyniku przeprowadzonej weryfikacji okaże się, że doszło do przekroczenia tego limitu, PFR informuje o tym instytucje finansowe prowadzące rachunki PPK uczestnika PPK, uczestnika PPK oraz podmioty zatrudniające i wzywa instytucje finansowe prowadzące rachunki PPK uczestnika PPK, na które dokonano wpłat i dopłat po przekroczeniu limitu, do zwrotu wpłat i dopłat dokonanych na rachunek PPK uczestnika PPK po przekroczeniu tego limitu, wskazując wpłaty i dopłaty lub ich część podlegające zwrotowi.
 
 3. Zwrot wpłat jest dokonywany podmiotom, które ich dokonały. Zwrot dopłat jest dokonywany Funduszowi Pracy za pośrednictwem PFR.
 
@@ -552,7 +553,7 @@ o pracowniczych planach kapitałowych
 
 3. Za zgodą uczestnika PPK towarzystwo funduszy inwestycyjnych, PTE lub pracownicze towarzystwo emerytalne zarządzające wybraną instytucją finansową lub zakład ubezpieczeń będący wybraną instytucją finansową może uczestniczyć w postępowaniu przed sądem w sprawach, o których mowa w ust. 1.
 
-4. W przypadkach, o których mowa w ust. 2 i 3, do towarzystwa funduszy inwestycyjnych, PTE lub pracowniczego towarzystwa emerytalnego zarządzającego wybraną instytucją finansową lub do zakładu ubezpieczeń będącego wybraną instytucją finansową stosuje się odpowiednio przepisy art. 55–60 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2024 r. poz. 1568, z późn. zm. ).
+4. W przypadkach, o których mowa w ust. 2 i 3, do towarzystwa funduszy inwestycyjnych, PTE lub pracowniczego towarzystwa emerytalnego zarządzającego wybraną instytucją finansową lub do zakładu ubezpieczeń będącego wybraną instytucją finansową stosuje się odpowiednio przepisy art. 55– 60 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2024 r. poz. 1568, z późn. zm. ).
 
 #### Rozdział 5 Wpłata powitalna i dopłaty roczne do PPK
 
@@ -1176,7 +1177,7 @@ o pracowniczych planach kapitałowych
 - **1)** Państwowej Inspekcji Pracy dane, o których mowa w art. 73, w celu, o którym mowa w art. 10 ust. 1 pkt 15d ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy (Dz. U. z 2024 r. poz. 1712 oraz z 2025 r. poz. 321, 368, 620 i 769);
 - **2)** operatorowi portalu, o którym mowa w art. 77 ust. 2, oświadczenia i dokumenty, o których mowa w art. 60 ust. 1 i 2, informacje, dane oraz dokumenty, o których mowa w art. 71–73, w celu realizacji zadań, o których mowa w art. 77 ust. 3, oraz dane, o których mowa w art. 74 ust. 2, w celu realizacji zadania, o którym mowa w art. 77 ust. 3 pkt 4;
 - **3)** instytucjom finansowym dane, o których mowa w art. 74 ust. 2 pkt 1, w celu, o którym mowa w art. 75;
-- **4)** ministrowi właściwemu do spraw finansów publicznych, Narodowemu Bankowi Polskiemu oraz organowi nadzoru dane, o których mowa w art. 71–74, w celach analityczno-sprawozdawczych;
+- **4)** ministrowi właściwemu do spraw finansów publicznych, Narodowemu Bankowi Polskiemu oraz organowi nadzoru dane, o których mowa w art. 71– 74, w celach analityczno-sprawozdawczych;
 - **5)** ministrowi właściwemu do spraw pracy dane o liczbie uczestników PPK, którzy nabyli prawo do dopłaty rocznej za rok poprzedni, w trybie określonym w art. 34 ust. 2;
 - **6)** Zakładowi Ubezpieczeń Społecznych w postaci elektronicznej dane i informacje, o których mowa w art. 50b ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, w celu realizacji zadania, o którym mowa w tym przepisie.
 
@@ -1522,9 +1523,7 @@ o pracowniczych planach kapitałowych
 
 6. Jeżeli wysokość pierwszej raty po zmianie, dokonanej w trybie ust. 4, wyliczona przez podzielenie łącznej wartości wszystkich jednostek uczestnictwa, jednostek uczestnictwa ubezpieczeniowego funduszu kapitałowego lub jednostek rozrachunkowych zapisanych na rachunku PPK uczestnika PPK w dniu złożenia wniosku przez liczbę odpowiadającą nowej liczbie rat, wynikających z wniosku uczestnika PPK, jest mniejsza niż 50 zł, zmiana zadeklarowanej liczby rat jest niedopuszczalna.
 
-7. Jeżeli uczestnik PPK zawarł z zakładem ubezpieczeń umowę, na podstawie której po osiągnięciu przez niego
-
-60. roku życia nabędzie prawo do świadczenia okresowego lub dożywotniego, może dokonać wypłaty transferowej zgromadzonych w PPK środków do tego zakładu ubezpieczeń.
+7. Jeżeli uczestnik PPK zawarł z zakładem ubezpieczeń umowę, na podstawie której po osiągnięciu przez niego 60. roku życia nabędzie prawo do świadczenia okresowego lub dożywotniego, może dokonać wypłaty transferowej zgromadzonych w PPK środków do tego zakładu ubezpieczeń.
 
 **Art. 100.**
 
@@ -1674,7 +1673,9 @@ o pracowniczych planach kapitałowych
 - **3)** podmiotów zatrudniających, które zatrudniają co najmniej 20 osób zatrudnionych według stanu na dzień 31 grudnia 2019 r. – od dnia 1 lipca 2020 r.,
 - **4)** pozostałych podmiotów zatrudniających – od dnia 1 stycznia 2021 r. – z zastrzeżeniem ust. 4 oraz art. 137.
 
-2. Umowy o prowadzenie PPK podmiot zatrudniający zawiera w terminie do 10. dnia miesiąca następującego po upływie:
+2. Umowy o prowadzenie PPK podmiot zatrudniający zawiera w terminie do
+
+10. dnia miesiąca następującego po upływie:
 
 - **1)** 3 miesięcy od dnia, o którym mowa odpowiednio w ust. 1 pkt 1, 3 i 4,
 - **2)** 9 miesięcy od dnia, o którym mowa w ust. 1 pkt 2 – w imieniu i na rzecz osoby będącej w tym dniu osobą zatrudnioną, chyba że osoba ta przed upływem tego terminu złoży deklarację, o której mowa w art. 23 ust. 2.

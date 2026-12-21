@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 8 marca 1990 r. o samorządzie gminnym*
 
-Łącznie: **676** orzeczeń
-(pominięto 703 orzeczeń sądów rejonowych)
+Łącznie: **677** orzeczeń
+(pominięto 705 orzeczeń sądów rejonowych)
 
 ## art. 1 (13)
 
@@ -1130,7 +1130,7 @@ Orzeczenia powołujące: *Ustawa z dnia 8 marca 1990 r. o samorządzie gminnym*
 
 - 2013-03-20 | SO | [I ACa 129/13](https://www.saos.org.pl/judgments/23571) | Wyrok
 
-## (ogólnie) (125)
+## (ogólnie) (126)
 
 - 2025-12-10 | SO | [I ACa 236/23](https://www.saos.org.pl/judgments/539525) | Wyrok
 - 2023-06-28 | SO | [II AKa 147/22](https://www.saos.org.pl/judgments/500501) | Wyrok
@@ -1245,6 +1245,7 @@ Orzeczenia powołujące: *Ustawa z dnia 8 marca 1990 r. o samorządzie gminnym*
 - 2014-06-12 | SO | [II Ca 434/14](https://www.saos.org.pl/judgments/58076) | Postanowienie
 - 2014-01-15 | SO | [II Ca 2184/13](https://www.saos.org.pl/judgments/37200) | Postanowienie
 - 2011-05-06 | SO | [II C 1693/10](https://www.saos.org.pl/judgments/145905) | Postanowienie
+- 2026-06-29 | SO | [III Ca 321/24](https://www.saos.org.pl/judgments/553732) | Uzasadnienie
 - 2024-06-28 | SO | [III Ca 2273/21](https://www.saos.org.pl/judgments/533895) | Uzasadnienie
 - 2023-01-04 | SO | [III Ca 2320/21](https://www.saos.org.pl/judgments/506208) | Uzasadnienie
 - 2021-07-29 | SO | [I C 1373/18](https://www.saos.org.pl/judgments/449682) | Zarządzenie

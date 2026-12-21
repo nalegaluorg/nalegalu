@@ -2,27 +2,29 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 21 listopada 2008 r. o służbie cywilnej*
 
-Łącznie: **116** orzeczeń
-(pominięto 159 orzeczeń sądów rejonowych)
+Łącznie: **117** orzeczeń
+(pominięto 165 orzeczeń sądów rejonowych)
 
 ## art. 1 (1)
 
 - 2015-10-06 | SN | [III PK 158/14](https://www.saos.org.pl/judgments/243508) | Wyrok ★
 
-## art. 2 (5)
+## art. 2 (6)
 
 - 2010-08-24 | SN | [I PK 36/10](https://www.saos.org.pl/judgments/92804) | Wyrok ★
 - 2016-05-25 | SO | [I ACa 1035/15](https://www.saos.org.pl/judgments/258004) | Wyrok
 - 2015-02-18 | SO | [I ACa 741/14](https://www.saos.org.pl/judgments/134375) | Wyrok
 - 2021-10-20 | SO | [IV Pa 42/21](https://www.saos.org.pl/judgments/458216) | Wyrok
 - 2019-04-24 | SO | [VI P 152/16](https://www.saos.org.pl/judgments/387843) | Wyrok
+- 2026-06-23 | SO | [VIII Pa 6/26](https://www.saos.org.pl/judgments/548549) | Uzasadnienie
 
-## art. 3 (4)
+## art. 3 (5)
 
 - 2010-02-24 | SN | [I KZP 34/09](https://www.saos.org.pl/judgments/91909) | Uchwała ★
 - 2012-04-19 | SN | [II PK 203/11](https://www.saos.org.pl/judgments/97843) | Wyrok ★
 - 2011-03-15 | SN | [I PK 192/10](https://www.saos.org.pl/judgments/94441) | Wyrok ★
 - 2015-09-10 | SO | [III APa 68/14](https://www.saos.org.pl/judgments/184073) | Wyrok
+- 2026-06-23 | SO | [VIII Pa 6/26](https://www.saos.org.pl/judgments/548549) | Uzasadnienie
 
 ## art. 4 (8)
 

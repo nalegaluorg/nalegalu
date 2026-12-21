@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 21 listopada 2008 r. o emeryturach kapitałowych*
 
-Łącznie: **645** orzeczeń
-(pominięto 350 orzeczeń sądów rejonowych)
+Łącznie: **653** orzeczeń
+(pominięto 351 orzeczeń sądów rejonowych)
 
 ## art. 2 (1)
 
@@ -41,7 +41,7 @@ Orzeczenia powołujące: *Ustawa z dnia 21 listopada 2008 r. o emeryturach kapit
 - 2012-03-29 | SO | [III AUa 128/12](https://www.saos.org.pl/judgments/1438) | Wyrok
 - 2021-11-22 | SO | [VIII Ua 50/21](https://www.saos.org.pl/judgments/453462) | Uzasadnienie
 
-## art. 7 (56)
+## art. 7 (57)
 
 - 2014-05-07 | TK | [K 43/12](https://www.saos.org.pl/judgments/160144) | Wyrok ★
 - 2012-12-19 | TK | [K 9/12](https://www.saos.org.pl/judgments/110908) | Wyrok ★
@@ -61,6 +61,7 @@ Orzeczenia powołujące: *Ustawa z dnia 21 listopada 2008 r. o emeryturach kapit
 - 2019-02-22 | SO | [VII U 1500/18](https://www.saos.org.pl/judgments/389486) | Wyrok
 - 2017-06-14 | SO | [IV U 689/17](https://www.saos.org.pl/judgments/296614) | Wyrok
 - 2013-10-30 | SO | [V U 900/13](https://www.saos.org.pl/judgments/31644) | Wyrok
+- 2026-01-13 | SO | [VIII U 2047/25](https://www.saos.org.pl/judgments/548591) | Uzasadnienie
 - 2025-10-30 | SO | [VIII U 1498/25](https://www.saos.org.pl/judgments/543045) | Uzasadnienie
 - 2025-04-15 | SO | [VIII U 2007/24](https://www.saos.org.pl/judgments/532833) | Uzasadnienie
 - 2025-03-26 | SO | [VIII U 166/24](https://www.saos.org.pl/judgments/530593) | Uzasadnienie
@@ -100,7 +101,7 @@ Orzeczenia powołujące: *Ustawa z dnia 21 listopada 2008 r. o emeryturach kapit
 - 2017-02-07 | SO | [VIII U 1558/16](https://www.saos.org.pl/judgments/278587) | Zarządzenie
 - 2016-06-02 | SO | [VIII U 2545/15](https://www.saos.org.pl/judgments/229277) | Zarządzenie
 
-## art. 8 (24)
+## art. 8 (27)
 
 - 2025-06-11 | SO | [III AUa 1032/24](https://www.saos.org.pl/judgments/537891) | Wyrok
 - 2025-02-19 | SO | [III AUa 30/24](https://www.saos.org.pl/judgments/531377) | Wyrok
@@ -111,6 +112,9 @@ Orzeczenia powołujące: *Ustawa z dnia 21 listopada 2008 r. o emeryturach kapit
 - 2024-11-08 | SO | [VII U 326/23](https://www.saos.org.pl/judgments/517435) | Wyrok
 - 2021-08-06 | SO | [VII U 1573/20](https://www.saos.org.pl/judgments/448265) | Wyrok
 - 2017-06-14 | SO | [IV U 689/17](https://www.saos.org.pl/judgments/296614) | Wyrok
+- 2026-07-07 | SO | [VIII U 2167/26](https://www.saos.org.pl/judgments/551283) | Uzasadnienie
+- 2026-04-29 | SO | [VIII U 2465/25](https://www.saos.org.pl/judgments/550672) | Uzasadnienie
+- 2026-01-13 | SO | [VIII U 2047/25](https://www.saos.org.pl/judgments/548591) | Uzasadnienie
 - 2025-12-15 | SO | [VIII U 2443/25](https://www.saos.org.pl/judgments/542595) | Uzasadnienie
 - 2024-07-03 | SO | [VIII U 1911/23](https://www.saos.org.pl/judgments/513520) | Uzasadnienie
 - 2023-08-17 | SO | [VIII U 547/23](https://www.saos.org.pl/judgments/513936) | Uzasadnienie
@@ -127,13 +131,14 @@ Orzeczenia powołujące: *Ustawa z dnia 21 listopada 2008 r. o emeryturach kapit
 - 2018-05-02 | SO | [VIII U 2394/17](https://www.saos.org.pl/judgments/339161) | Zarządzenie
 - 2017-02-07 | SO | [VIII U 1558/16](https://www.saos.org.pl/judgments/278587) | Zarządzenie
 
-## art. 9 (9)
+## art. 9 (10)
 
 - 2025-11-19 | SO | [III AUa 497/25](https://www.saos.org.pl/judgments/545510) | Wyrok
 - 2025-06-11 | SO | [III AUa 1032/24](https://www.saos.org.pl/judgments/537891) | Wyrok
 - 2025-02-19 | SO | [III AUa 30/24](https://www.saos.org.pl/judgments/531377) | Wyrok
 - 2019-03-19 | SO | [III AUa 275/18](https://www.saos.org.pl/judgments/391172) | Wyrok
 - 2024-05-23 | SO | [VII U 249/24](https://www.saos.org.pl/judgments/512056) | Wyrok
+- 2026-01-13 | SO | [VIII U 2047/25](https://www.saos.org.pl/judgments/548591) | Uzasadnienie
 - 2025-11-21 | SO | [VIII U 636/25](https://www.saos.org.pl/judgments/542832) | Uzasadnienie
 - 2025-04-10 | SO | [VIII U 2067/24](https://www.saos.org.pl/judgments/532835) | Uzasadnienie
 - 2024-07-03 | SO | [VIII U 1911/23](https://www.saos.org.pl/judgments/513520) | Uzasadnienie
@@ -183,7 +188,7 @@ Orzeczenia powołujące: *Ustawa z dnia 21 listopada 2008 r. o emeryturach kapit
 
 - 2018-03-20 | SO | [III AUa 347/17](https://www.saos.org.pl/judgments/349052) | Wyrok
 
-## art. 24 (31)
+## art. 24 (35)
 
 - 2012-12-19 | TK | [K 9/12](https://www.saos.org.pl/judgments/110908) | Wyrok ★
 - 2010-11-18 | TK | [P 29/09](https://www.saos.org.pl/judgments/109715) | Wyrok ★
@@ -196,6 +201,7 @@ Orzeczenia powołujące: *Ustawa z dnia 21 listopada 2008 r. o emeryturach kapit
 - 2013-06-25 | SO | [III AUa 296/13](https://www.saos.org.pl/judgments/16445) | Wyrok
 - 2025-06-16 | SO | [III AUa 552/24](https://www.saos.org.pl/judgments/539413) | Uzasadnienie
 - 2020-01-16 | SO | [III AUa 468/19](https://www.saos.org.pl/judgments/409607) | Uzasadnienie
+- 2026-09-25 | SO | [VII U 165/26](https://www.saos.org.pl/judgments/555570) | Wyrok
 - 2025-10-14 | SO | [VII U 1767/23](https://www.saos.org.pl/judgments/538120) | Wyrok
 - 2021-08-06 | SO | [VII U 1573/20](https://www.saos.org.pl/judgments/448265) | Wyrok
 - 2021-02-22 | SO | [VII U 39/18](https://www.saos.org.pl/judgments/447735) | Wyrok
@@ -203,6 +209,9 @@ Orzeczenia powołujące: *Ustawa z dnia 21 listopada 2008 r. o emeryturach kapit
 - 2018-05-30 | SO | [VII U 228/18](https://www.saos.org.pl/judgments/375966) | Wyrok
 - 2018-01-16 | SO | [VII U 3216/17](https://www.saos.org.pl/judgments/335273) | Wyrok
 - 2017-06-14 | SO | [IV U 689/17](https://www.saos.org.pl/judgments/296614) | Wyrok
+- 2026-05-21 | SO | [VIII U 725/26](https://www.saos.org.pl/judgments/551192) | Uzasadnienie
+- 2026-02-13 | SO | [VIII U 1715/25](https://www.saos.org.pl/judgments/548579) | Uzasadnienie
+- 2026-01-13 | SO | [VIII U 2047/25](https://www.saos.org.pl/judgments/548591) | Uzasadnienie
 - 2024-07-03 | SO | [VIII U 1911/23](https://www.saos.org.pl/judgments/513520) | Uzasadnienie
 - 2023-06-19 | SO | [VIII U 612/23](https://www.saos.org.pl/judgments/491988) | Uzasadnienie
 - 2023-04-17 | SO | [VIII U 2310/22](https://www.saos.org.pl/judgments/486913) | Uzasadnienie
@@ -217,7 +226,7 @@ Orzeczenia powołujące: *Ustawa z dnia 21 listopada 2008 r. o emeryturach kapit
 - 2019-05-20 | SO | [VIII U 1191/18](https://www.saos.org.pl/judgments/381893) | Uzasadnienie
 - 2016-02-10 | SO | [VIII U 2767/15](https://www.saos.org.pl/judgments/205062) | Zarządzenie
 
-## art. 25 (26)
+## art. 25 (28)
 
 - 2010-07-15 | TK | [K 63/07](https://www.saos.org.pl/judgments/109684) | Wyrok ★
 - 2025-11-19 | SO | [III AUa 497/25](https://www.saos.org.pl/judgments/545510) | Wyrok
@@ -233,6 +242,8 @@ Orzeczenia powołujące: *Ustawa z dnia 21 listopada 2008 r. o emeryturach kapit
 - 2018-05-30 | SO | [VII U 228/18](https://www.saos.org.pl/judgments/375966) | Wyrok
 - 2018-01-16 | SO | [VII U 3216/17](https://www.saos.org.pl/judgments/335273) | Wyrok
 - 2016-07-19 | SO | [VII U 5363/16](https://www.saos.org.pl/judgments/247816) | Wyrok
+- 2026-05-21 | SO | [VIII U 725/26](https://www.saos.org.pl/judgments/551192) | Uzasadnienie
+- 2026-02-13 | SO | [VIII U 1715/25](https://www.saos.org.pl/judgments/548579) | Uzasadnienie
 - 2023-06-19 | SO | [VIII U 612/23](https://www.saos.org.pl/judgments/491988) | Uzasadnienie
 - 2023-04-17 | SO | [VIII U 2310/22](https://www.saos.org.pl/judgments/486913) | Uzasadnienie
 - 2023-04-05 | SO | [VIII U 2085/22](https://www.saos.org.pl/judgments/486157) | Uzasadnienie
@@ -526,7 +537,11 @@ Orzeczenia powołujące: *Ustawa z dnia 21 listopada 2008 r. o emeryturach kapit
 - 2013-03-14 | SO | [IV U 2834/12](https://www.saos.org.pl/judgments/11041) | Wyrok
 - 2014-04-30 | SO | [VIII U 867/14](https://www.saos.org.pl/judgments/44467) | Uzasadnienie
 
-## art. 42 (23)
+## art. 40 (1)
+
+- 2026-04-29 | SO | [VIII U 2465/25](https://www.saos.org.pl/judgments/550672) | Uzasadnienie
+
+## art. 42 (24)
 
 - 2025-01-29 | SO | [III AUa 619/24](https://www.saos.org.pl/judgments/530812) | Wyrok
 - 2025-01-28 | SO | [III AUa 896/23](https://www.saos.org.pl/judgments/539093) | Wyrok
@@ -544,6 +559,7 @@ Orzeczenia powołujące: *Ustawa z dnia 21 listopada 2008 r. o emeryturach kapit
 - 2015-10-09 | SO | [III AUa 714/15](https://www.saos.org.pl/judgments/184619) | Wyrok
 - 2014-03-12 | SO | [III AUa 783/13](https://www.saos.org.pl/judgments/45984) | Wyrok
 - 2017-05-26 | SO | [VII U 1621/16](https://www.saos.org.pl/judgments/315003) | Wyrok
+- 2026-06-23 | SO | [VIII U 3291/25](https://www.saos.org.pl/judgments/550833) | Uzasadnienie
 - 2025-06-04 | SO | [VIII U 572/25](https://www.saos.org.pl/judgments/535450) | Uzasadnienie
 - 2025-05-20 | SO | [VIII U 2935/24](https://www.saos.org.pl/judgments/535432) | Uzasadnienie
 - 2022-10-12 | SO | [VIII U 1137/20](https://www.saos.org.pl/judgments/476452) | Uzasadnienie
@@ -702,7 +718,7 @@ Orzeczenia powołujące: *Ustawa z dnia 21 listopada 2008 r. o emeryturach kapit
 
 - 2014-07-23 | SO | [III AUa 1187/13](https://www.saos.org.pl/judgments/56986) | Wyrok
 
-## (ogólnie) (231)
+## (ogólnie) (232)
 
 - 2025-05-14 | SO | [III AUa 270/25](https://www.saos.org.pl/judgments/531035) | Wyrok
 - 2023-07-28 | SO | [III AUa 292/23](https://www.saos.org.pl/judgments/504891) | Wyrok
@@ -887,6 +903,7 @@ Orzeczenia powołujące: *Ustawa z dnia 21 listopada 2008 r. o emeryturach kapit
 - 2012-07-11 | SO | [III AUa 350/12](https://www.saos.org.pl/judgments/1564) | Wyrok
 - 2012-07-05 | SO | [III AUa 473/12](https://www.saos.org.pl/judgments/1400) | Wyrok
 - 2012-06-21 | SO | [III AUa 504/12](https://www.saos.org.pl/judgments/1495) | Wyrok
+- 2026-08-03 | SO | [VII U 997/26](https://www.saos.org.pl/judgments/551783) | Wyrok
 - 2026-02-13 | SO | [VII U 1490/25](https://www.saos.org.pl/judgments/542905) | Wyrok
 - 2026-01-15 | SO | [VII U 1903/25](https://www.saos.org.pl/judgments/542027) | Wyrok
 - 2025-12-15 | SO | [VII U 1660/25](https://www.saos.org.pl/judgments/540815) | Wyrok

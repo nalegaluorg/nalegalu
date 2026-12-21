@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 25 sierpnia 2006 r. o systemie monitorowania i kontrolowania jakości paliw*
 
 Łącznie: **58** orzeczeń
-(pominięto 115 orzeczeń sądów rejonowych)
+(pominięto 116 orzeczeń sądów rejonowych)
 
 ## art. 2 (5)
 

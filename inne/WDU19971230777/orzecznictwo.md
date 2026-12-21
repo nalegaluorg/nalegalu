@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 28 sierpnia 1997 r. o zatrudnianiu osób pozbawionych wolności.*
 
 Łącznie: **7** orzeczeń
-(pominięto 5 orzeczeń sądów rejonowych)
+(pominięto 6 orzeczeń sądów rejonowych)
 
 ## art. 1 (4)
 

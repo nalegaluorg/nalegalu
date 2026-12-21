@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2000-12-15 |
 | Data wydania | 2001-01-23 |
-| Ostatnia zmiana | 2026-07-02 |
+| Ostatnia zmiana | 2026-07-13 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20010040027) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2001/27/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -42,7 +42,7 @@ source: pdf
 - **3)** budowanie lub nabywanie domów jednorodzinnych w celu przeniesienia na rzecz członków własności tych domów;
 - **4)** udzielanie pomocy członkom w budowie przez nich budynków mieszkalnych lub domów jednorodzinnych;
 - **5)** budowanie lub nabywanie budynków w celu wynajmowania lub sprzedaży znajdujących się w tych budynkach lokali mieszkalnych lub lokali o innym przeznaczeniu;
-- **6)** wykonywanie działalności jako obywatelska społeczność energetyczna w rozumieniu art. 3 pkt 13f ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2024 r. poz. 266).
+- **6)** wykonywanie działalności jako obywatelska społeczność energetyczna w rozumieniu art. 3 pkt 13f ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2026 r. poz. 43, 516 i 607).
 
 3. Spółdzielnia ma obowiązek zarządzania nieruchomościami stanowiącymi jej mienie lub nabyte na podstawie ustawy mienie jej członków.
 
@@ -52,7 +52,7 @@ source: pdf
 
 6. Spółdzielnia może prowadzić również inną działalność gospodarczą na zasadach określonych w odrębnych przepisach i w statucie, jeżeli działalność ta związana jest bezpośrednio z realizacją celu, o którym mowa w ust. 1.
 
-7. W zakresie nieuregulowanym w ustawie stosuje się przepisy ustawy z dnia 16 września 1982 r. – Prawo spółdzielcze (Dz. U. z 2021 r. poz. 648 oraz z 2023 r. poz. 1450), z zastrzeżeniem ust. 8 i 9.
+7. W zakresie nieuregulowanym w ustawie stosuje się przepisy ustawy z dnia 16 września 1982 r. – Prawo spółdzielcze (Dz. U. z 2026 r. poz. 521), z zastrzeżeniem ust. 8 i 9.
 
 8. Przepisów ustawy wymienionej w ust. 7, dotyczących wystąpienia ze spółdzielni, wykluczenia ze spółdzielni i wykreślenia z rejestru członków spółdzielni, nie stosuje się. Osoba będąca założycielem spółdzielni oraz właściciel lokalu będący członkiem spółdzielni może wystąpić z niej za wypowiedzeniem.
 
@@ -60,13 +60,13 @@ source: pdf
 
 **Art. 2.**
 
-1. Lokalem w rozumieniu ustawy jest samodzielny lokal mieszkalny, a także lokal o innym przeznaczeniu, o których mowa w przepisach ustawy z dnia 24 czerwca 1994 r. o własności lokali (Dz. U. z 2021 r. poz. 1048 oraz z 2023 r. poz. 1688).
+1. Lokalem w rozumieniu ustawy jest samodzielny lokal mieszkalny, a także lokal o innym przeznaczeniu, o których mowa w przepisach ustawy z dnia 24 czerwca 1994 r. o własności lokali (Dz. U. z 2026 r. poz. 232).
 
 2. Lokalem mieszkalnym w rozumieniu ustawy jest również pracownia twórcy przeznaczona do prowadzenia działalności w dziedzinie kultury i sztuki.
 
 3. Domem jednorodzinnym w rozumieniu ustawy jest dom mieszkalny, jak również samodzielna część domu bliźniaczego lub szeregowego przeznaczona przede wszystkim do zaspokojenia potrzeb mieszkaniowych. Do domów jednorodzinnych stosuje się przepisy ustawy dotyczące lokali.
 
-4. Wartością rynkową lokalu w rozumieniu ustawy jest wartość określona na podstawie przepisów działu IV rozdziału 1 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2023 r. poz. 344, z późn. zm. ).
+4. Wartością rynkową lokalu w rozumieniu ustawy jest wartość określona na podstawie przepisów działu IV rozdziału 1 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2026 r. poz. 399).
 
 5. Osobą bliską w rozumieniu ustawy jest zstępny, wstępny, rodzeństwo, dzieci rodzeństwa, małżonek, osoba przysposabiająca i przysposobiona oraz osoba, która pozostaje faktycznie we wspólnym pożyciu.
 
@@ -96,13 +96,13 @@ source: pdf
 - **6)** prawomocnego rozstrzygnięcia przez sąd w postępowaniu nieprocesowym lub wyboru dokonanego przez spółdzielnię, o których mowa w art. 15 ust. 4, w przypadkach przewidzianych w art. 15 ust. 2 i 3, jeżeli pisemne zapewnienie o gotowości zawarcia umowy o ustanowienie spółdzielczego lokatorskiego prawa do lokalu mieszkalnego zgłosiła więcej niż jedna osoba;
 - **7)** wpisania spółdzielni do Krajowego Rejestru Sądowego w przypadku osób będących założycielami spółdzielni.
 
-3. Przepisy ust. 1 i 3 stosuje się odpowiednio do osób, którym przysługuje prawo do miejsca postojowego w garażu wielostanowiskowym lub garażu wolnostojącego, o których mowa w art. 17 19 , lub do ułamkowego udziału we współwłasności garażu wielostanowiskowego, o którym mowa w art. 27 1 .
+3. Przepisy ust. 1 i 3 stosuje się odpowiednio do osób, którym przysługuje prawo do miejsca postojowego w garażu wielostanowiskowym lub garażu wolnostojącego, o których mowa w art. 17 , lub do ułamkowego udziału we współwłasności garażu wielostanowiskowego, o którym mowa w art. 27 .
 
 3. Członkiem spółdzielni może być najemca, o którym mowa w art. 48 ust. 1. Przepisy dotyczące członkostwa właścicieli lokali stosuje się odpowiednio.
 
 4. (uchylony)
 
-5. Jeżeli spółdzielcze własnościowe prawo do lokalu, prawo odrębnej własności lokalu albo ekspektatywa własności należy do kilku osób, członkiem spółdzielni może być tylko jedna z nich, chyba że przysługuje ono wspólnie małżonkom. W przypadku zgłoszenia się kilku uprawnionych rozstrzyga sąd w postępowaniu nieprocesowym. Po bezskutecznym upływie wyznaczonego przez spółdzielnię terminu wystąpienia do sądu, nie dłuższego niż 12 miesięcy, wyboru dokonuje spółdzielnia. Do czasu rozstrzygnięcia, o którym mowa w zdaniu drugim, lub wyboru, o którym mowa w zdaniu trzecim, osoby, którym przysługuje spółdzielcze własnościowe prawo do lokalu, prawo odrębnej własności lokalu albo ekspektatywa własności, mogą wyznaczyć spośród siebie pełnomocnika w celu wykonywania uprawnień wynikających z członkostwa w spółdzielni.
+5. Jeżeli spółdzielcze własnościowe prawo do lokalu, prawo odrębnej własności lokalu albo ekspektatywa własności należy do kilku osób, członkiem spółdzielni może być tylko jedna z nich, chyba że przysługuje ono wspólnie małżonkom. W przypadku zgłoszenia się kilku uprawnionych rozstrzyga sąd w postępowaniu nieprocesowym. Po bezskutecznym upływie wyznaczonego przez spółdzielnię terminu wystąpienia do sądu, niedłuższego niż 12 miesięcy, wyboru dokonuje spółdzielnia. Do czasu rozstrzygnięcia, o którym mowa w zdaniu drugim, lub wyboru, o którym mowa w zdaniu trzecim, osoby, którym przysługuje spółdzielcze własnościowe prawo do lokalu, prawo odrębnej własności lokalu albo ekspektatywa własności, mogą wyznaczyć spośród siebie pełnomocnika w celu wykonywania uprawnień wynikających z członkostwa w spółdzielni.
 
 6. Członkostwo w spółdzielni ustaje z chwilą:
 
@@ -142,7 +142,7 @@ source: pdf
 
 6. Odpowiedzialność osób, o których mowa w ust. 6, ogranicza się do wysokości opłat należnych za okres ich stałego zamieszkiwania lub faktycznego korzystania z lokalu.
 
-6. Opłaty, o których mowa w ust. 1–2 i 4, wnosi się co miesiąc z góry do 10 dnia miesiąca. Statut spółdzielni może określić inny termin wnoszenia opłat, nie wcześniejszy jednak niż ustawowy.
+6. Opłaty, o których mowa w ust. 1–2 i 4, wnosi się co miesiąc z góry do 10 dnia miesiąca. Statut spółdzielni może określić inny termin wnoszenia opłat, niewcześniejszy jednak niż ustawowy.
 
 6. Opłaty, o których mowa w ust. 1–2 i 4, przeznacza się wyłącznie na cele określone w tych przepisach.
 
@@ -150,7 +150,7 @@ source: pdf
 
 7. O zmianie wysokości opłat spółdzielnia jest obowiązana zawiadomić osoby, o których mowa w ust. 1–2 i 4, co najmniej na 3 miesiące naprzód na koniec miesiąca kalendarzowego. Zmiana wysokości opłat wymaga uzasadnienia na piśmie.
 
-7. W przypadku zmiany wysokości opłat na pokrycie kosztów niezależnych od spółdzielni, w szczególności energii, gazu, wody oraz odbioru ścieków, odpadów i nieczystości ciekłych, spółdzielnia jest obowiązana zawiadomić osoby, o których mowa w ust. 1–2 i 4, co najmniej na 14 dni przed upływem terminu do wnoszenia opłat, ale nie później niż ostatniego dnia miesiąca poprzedzającego ten termin. Przepis ust. 7 zdanie drugie stosuje się.
+7. W przypadku zmiany wysokości opłat na pokrycie kosztów niezależnych od spółdzielni, w szczególności energii, gazu, wody oraz odbioru ścieków, odpadów i nieczystości ciekłych, spółdzielnia jest obowiązana zawiadomić osoby, o których mowa w ust. 1–2 i 4, co najmniej na 14 dni przed upływem terminu do wnoszenia opłat, ale niepóźniej niż ostatniego dnia miesiąca poprzedzającego ten termin. Przepis ust. 7 zdanie drugie stosuje się.
 
 8. Członkowie spółdzielni, osoby niebędące członkami spółdzielni, którym przysługują spółdzielcze własnościowe prawa do lokali, oraz właściciele niebędący członkami spółdzielni mogą kwestionować zasadność zmiany wysokości opłat bezpośrednio na drodze sądowej. W przypadku wystąpienia na drogę sądową ponoszą oni opłaty w dotychczasowej wysokości. Ciężar udowodnienia zasadności zmiany wysokości opłat spoczywa na spółdzielni.
 
@@ -243,18 +243,18 @@ source: pdf
 - **2)** adwokat lub radca prawny;
 - **3)** inny członek tej samej spółdzielni.
 
-1. Do pełnomocnictwa udzielonego osobie bliskiej dołącza się oświadczenie, w którym pełnomocnik potwierdza pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń, wynikającej z art. 27 3a , że spełnia wymóg, o którym mowa w ust. 1 pkt 1. W oświadczeniu zamieszcza się klauzulę w brzmieniu: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”.
+1. Do pełnomocnictwa udzielonego osobie bliskiej dołącza się oświadczenie, w którym pełnomocnik potwierdza pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń, wynikającej z art. 27 , że spełnia wymóg, o którym mowa w ust. 1 pkt 1. W oświadczeniu zamieszcza się klauzulę w brzmieniu: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”.
 
 1. Pełnomocnictwo udzielone osobie bliskiej bez dołączonego oświadczenia, o którym mowa w ust. 1 zdanie pierwsze, jest nieważne.
 
-1. Członek spółdzielni lub pełnomocnik jest obowiązany do doręczenia spółdzielni pełnomocnictwa, a w przypadku gdy pełnomocnikiem jest osoba bliska członka – również oświadczenia, o którym mowa w ust. 1 zdanie pierwsze, nie później niż 3 dni przed terminem posiedzenia walnego zgromadzenia lub jego pierwszej części. 1 Pełnomocnik nie może brać udziału w głosowaniu, którego przedmiotem jest wybór i odwołanie członków rady nadzorczej lub członków zarządu spółdzielni.
+1. Członek spółdzielni lub pełnomocnik jest obowiązany do doręczenia spółdzielni pełnomocnictwa, a w przypadku gdy pełnomocnikiem jest osoba bliska członka – również oświadczenia, o którym mowa w ust. 1 zdanie pierwsze, niepóźniej niż 3 dni przed terminem posiedzenia walnego zgromadzenia lub jego pierwszej części. 1 Pełnomocnik nie może brać udziału w głosowaniu, którego przedmiotem jest wybór i odwołanie członków rady nadzorczej lub członków zarządu spółdzielni.
 
 2. Zarząd zwołuje walne zgromadzenie przynajmniej raz w roku w ciągu 6 miesięcy po upływie roku obrachunkowego.
 
 3. Zarząd zwołuje walne zgromadzenie także na żądanie:
 
 - **1)** rady nadzorczej;
-- **2)** przynajmniej jednej dziesiątej, nie mniej jednak niż trzech członków, jeżeli uprawnienia tego nie zastrzeżono w statucie dla większej liczby członków.
+- **2)** przynajmniej jednej dziesiątej, niemniej jednak niż trzech członków, jeżeli uprawnienia tego nie zastrzeżono w statucie dla większej liczby członków.
 
 4. Żądanie zwołania walnego zgromadzenia powinno być złożone pisemnie z podaniem celu jego zwołania.
 
@@ -272,7 +272,7 @@ source: pdf
 
 11. Członkowie mają prawo zgłaszać projekty uchwał i żądania, o których mowa w ust. 10, w terminie do 15 dni przed dniem posiedzenia walnego zgromadzenia lub jego pierwszej części. Projekt uchwały zgłaszanej przez członków spółdzielni musi być poparty przez co najmniej 10 członków.
 
-12. Członek ma prawo zgłaszania poprawek do projektów uchwał nie później niż na 3 dni przed posiedzeniem walnego zgromadzenia lub jego pierwszej części.
+12. Członek ma prawo zgłaszania poprawek do projektów uchwał niepóźniej niż na 3 dni przed posiedzeniem walnego zgromadzenia lub jego pierwszej części.
 
 13. Zarząd jest zobowiązany do przygotowania pod względem formalnym i przedłożenia pod głosowanie na walnym zgromadzeniu projektów uchwał i poprawek zgłoszonych przez członków spółdzielni.
 
@@ -298,11 +298,11 @@ source: pdf
 
 8. Jeżeli spółdzielnia, na mocy jednostronnej czynności prawnej, ustanowiła dla siebie odrębną własność lokalu mieszkalnego, przeniesienie własności lokalu mieszkalnego może nastąpić wyłącznie na rzecz członka, któremu przysługuje spółdzielcze prawo do tego lokalu.
 
-**Art. 9¹.** Spółdzielcze lokatorskie prawo do lokalu mieszkalnego dla lokalu mieszkalnego wybudowanego w ramach przedsięwzięcia inwestycyjno-budowlanego realizowanego przy wykorzystaniu finansowania zwrotnego, o którym mowa w przepisach ustawy z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa (Dz. U. z 2023 r. poz. 790, 1114, 1463 i 1693), może być ustanowione wyłącznie na rzecz osób spełniających warunki, o których mowa w art. 30 ust. 1 tej ustawy.
+**Art. 9¹.** Spółdzielcze lokatorskie prawo do lokalu mieszkalnego dla lokalu mieszkalnego wybudowanego w ramach przedsięwzięcia inwestycyjnobudowlanego realizowanego przy wykorzystaniu finansowania zwrotnego, o którym mowa w przepisach ustawy z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa (Dz. U. z 2025 r. poz. 1273 oraz z 2026 r. poz. 39), może być ustanowione wyłącznie na rzecz osób spełniających warunki, o których mowa w art. 30 ust. 1 tej ustawy.
 
 **Art. 9².**
 
-1. Lokale, o których mowa w art. 9 1 , nie mogą być wyodrębniane na własność.
+1. Lokale, o których mowa w art. 9 , nie mogą być wyodrębniane na własność.
 
 2. (uchylony)
 
@@ -335,11 +335,11 @@ source: pdf
 
 1. (uchylony) 1 . Z chwilą gdy orzeczenie sądu, o którym mowa w ust. 1 i 1 , stanie się prawomocne, spółdzielcze lokatorskie prawo do lokalu mieszkalnego wygasa. W przypadku, o którym mowa w ust. 1 , spółdzielcze lokatorskie prawo do lokalu mieszkalnego wygasa wobec jednego z małżonków albo wobec obojga małżonków.
 
-2. W przypadku wygaśnięcia spółdzielczego lokatorskiego prawa do lokalu mieszkalnego spółdzielnia, z zastrzeżeniem art. 15 i art. 16 1 , ogłasza nie później niż w ciągu 3 miesięcy od dnia opróżnienia lokalu, zgodnie z postanowieniami statutu, przetarg na ustanowienie odrębnej własności tego lokalu, zawiadamiając o przetargu w sposób określony w statucie oraz przez publikację ogłoszenia w prasie lokalnej. Warunkiem przeniesienia odrębnej własności lokalu jest wpłata wartości rynkowej lokalu.
+2. W przypadku wygaśnięcia spółdzielczego lokatorskiego prawa do lokalu mieszkalnego spółdzielnia, z zastrzeżeniem art. 15 i art. 16 , ogłasza niepóźniej niż w ciągu 3 miesięcy od dnia opróżnienia lokalu, zgodnie z postanowieniami statutu, przetarg na ustanowienie odrębnej własności tego lokalu, zawiadamiając o przetargu w sposób określony w statucie oraz przez publikację ogłoszenia w prasie lokalnej. Warunkiem przeniesienia odrębnej własności lokalu jest wpłata wartości rynkowej lokalu.
 
 2a. Spółdzielnia nie przenosi odrębnej własności lokalu, jeżeli:
 
-- **1)** osoba, której przysługiwało spółdzielcze lokatorskie prawo do lokalu mieszkalnego, a której prawo wygasło, zgłosi roszczenie o ponowne ustanowienie spółdzielczego lokatorskiego prawa do lokalu mieszkalnego w przypadku, o którym mowa w art. 16 1 ;
+- **1)** osoba, której przysługiwało spółdzielcze lokatorskie prawo do lokalu mieszkalnego, a której prawo wygasło, zgłosi roszczenie o ponowne ustanowienie spółdzielczego lokatorskiego prawa do lokalu mieszkalnego w przypadku, o którym mowa w art. 16 ;
 - **2)** osoba, o której mowa w art. 15 ust. 2, zgłosi roszczenie o ustanowienie spółdzielczego lokatorskiego prawa do tego lokalu.
 
 2. W wypadku wygaśnięcia spółdzielczego lokatorskiego prawa do lokalu mieszkalnego spółdzielnia wypłaca osobie uprawnionej wartość rynkową tego lokalu. Przysługująca osobie uprawnionej wartość rynkowa nie może być wyższa od kwoty, jaką spółdzielnia uzyska od osoby obejmującej lokal w wyniku przetargu przeprowadzonego przez spółdzielnię zgodnie z postanowieniami statutu.
@@ -369,13 +369,13 @@ source: pdf
 
 **Art. 12.**
 
-- **5)** 1. Na pisemne żądanie członka, któremu przysługuje spółdzielcze lokatorskie prawo do lokalu mieszkalnego, spółdzielnia jest obowiązana zawrzeć z tym członkiem umowę przeniesienia własności lokalu po dokonaniu przez niego:
+- **4)** 1. Na pisemne żądanie członka, któremu przysługuje spółdzielcze lokatorskie prawo do lokalu mieszkalnego, spółdzielnia jest obowiązana zawrzeć z tym członkiem umowę przeniesienia własności lokalu po dokonaniu przez niego:
 - **1)** spłaty przypadającej na ten lokal części zobowiązań spółdzielni związanych z budową, o których mowa w art. 10 ust. 1 pkt 1, w tym w szczególności odpowiedniej części zadłużenia kredytowego spółdzielni wraz z odsetkami, a jeżeli spółdzielnia skorzystała z pomocy uzyskanej ze środków publicznych lub z innych środków – spłaty przypadającej na ten lokal części umorzenia kredytu w kwocie podlegającej odprowadzeniu przez spółdzielnię do budżetu państwa;
 - **2)** spłaty zadłużenia z tytułu opłat, o których mowa w art. 4 ust. 1.
 
 1. (utracił moc) 1 . Spółdzielnia mieszkaniowa zawiera umowę, o której mowa w ust. 1, w terminie 6 miesięcy od dnia złożenia wniosku przez osobę uprawnioną, chyba że nieruchomość posiada nieuregulowany stan prawny w rozumieniu art. 113 ust. 6 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami lub spółdzielni nie przysługuje prawo własności lub użytkowania wieczystego gruntu, na którym wybudowała sama budynek lub wybudowali go jej poprzednicy prawni.
 
-1. W przypadku lokalu mieszkalnego wybudowanego z udziałem kredytu udzielonego przez Bank Gospodarstwa Krajowego ze środków Krajowego Funduszu Mieszkaniowego, spłata przypadającej na ten lokal części umorzenia kredytu, o której mowa w ust. 1 pkt 1, podlega odprowadzeniu przez spółdzielnię mieszkaniową do Funduszu Dopłat, o którym mowa w ustawie z dnia 5 grudnia 2002 r. o dopłatach do oprocentowania kredytów mieszkaniowych o stałej stopie procentowej (Dz. U. z 2023 r. poz. 1352).
+1. W przypadku lokalu mieszkalnego wybudowanego z udziałem kredytu udzielonego przez Bank Gospodarstwa Krajowego ze środków Krajowego Funduszu Mieszkaniowego, spłata przypadającej na ten lokal części umorzenia kredytu, o której mowa w ust. 1 pkt 1, podlega odprowadzeniu przez spółdzielnię mieszkaniową do Funduszu Dopłat, o którym mowa w ustawie z dnia 5 grudnia 2002 r. o dopłatach do oprocentowania kredytów mieszkaniowych o stałej stopie procentowej (Dz. U. z 2025 r. poz. 1224 oraz z 2026 r. poz. 635).
 
 2. (uchylony)
 
@@ -465,7 +465,7 @@ source: pdf
 
 5. (uchylony)
 
-6. Przedmiotem zbycia może być ułamkowa część spółdzielczego własnościowego prawa do lokalu. Pozostałym współuprawnionym z tytułu własnościowego prawa do lokalu przysługuje prawo pierwokupu. Umowa zbycia ułamkowej części własnościowego prawa do lokalu zawarta bezwarunkowo albo bez zawiadomienia uprawnionych o zbyciu lub z podaniem im do wiadomości istotnych postanowień umowy niezgodnie z rzeczywistością jest nieważna. Art. 17 3 –17 . (uchylone)
+6. Przedmiotem zbycia może być ułamkowa część spółdzielczego własnościowego prawa do lokalu. Pozostałym współuprawnionym z tytułu własnościowego prawa do lokalu przysługuje prawo pierwokupu. Umowa zbycia ułamkowej części własnościowego prawa do lokalu zawarta bezwarunkowo albo bez zawiadomienia uprawnionych o zbyciu lub z podaniem im do wiadomości istotnych postanowień umowy niezgodnie z rzeczywistością jest nieważna. Art. 17 [3] –17 . (uchylone)
 
 **Art. 17⁶.** Spółdzielnie mieszkaniowe są obowiązane prowadzić rejestr lokali, dla których zostały założone oddzielne księgi wieczyste.
 
@@ -540,7 +540,7 @@ source: pdf
 
 3. Przez byłego członka, o którym mowa w ust. 2, należy rozumieć członka, którego członkostwo ustało na skutek wykreślenia spółdzielni z rejestru w związku z zakończeniem postępowania likwidacyjnego lub upadłościowego i któremu przysługiwało spółdzielcze własnościowe prawo do lokalu.
 
-**Art. 17¹⁹.** Przepisy art. 17 ust. 6, art. 17 ust. 1, 3, 4 i 6, art. 17 6 , art. 17 7 , art. 17 –17 i art. 17 16 –17 stosuje się odpowiednio do miejsc postojowych w garażach wielostanowiskowych i garaży wolno stojących.
+**Art. 17¹⁹.** Przepisy art. 17 ust. 6, art. 17 ust. 1, 3, 4 i 6, art. 17 , art. 17 , art. 17 –17 i art. 17 –17 stosuje się odpowiednio do miejsc postojowych w garażach wielostanowiskowych i garaży wolno stojących.
 
 #### Rozdział 3 Prawo odrębnej własności lokalu
 
@@ -634,7 +634,7 @@ source: pdf
 
 5. Z żądaniem, o którym mowa w art. 16 ust. 1 ustawy o własności lokali, występuje zarząd spółdzielni na wniosek większości właścicieli lokali w budynku lub budynkach położonych w obrębie danej nieruchomości.
 
-**Art. 27¹.** Przepisy art. 18–22, art. 23 ust. 2, art. 24, art. 24 1 , art. 26 i art. 27 stosuje się odpowiednio do ułamkowego udziału we współwłasności garażu wielostanowiskowego.
+**Art. 27¹.** Przepisy art. 18–22, art. 23 ust. 2, art. 24, art. 24 , art. 26 i art. 27 stosuje się odpowiednio do ułamkowego udziału we współwłasności garażu wielostanowiskowego.
 
 #### Rozdział 3 Przepisy karne
 
@@ -642,12 +642,12 @@ source: pdf
 
 **Art. 27³.** Kto, będąc członkiem zarządu spółdzielni mieszkaniowej, pełnomocnikiem, albo likwidatorem, wbrew obowiązkowi dopuszcza do tego, że spółdzielnia:
 
-- **1)** nie udostępnia członkowi spółdzielni mieszkaniowej odpisów oraz kopii dokumentów, o których mowa w art. 8 1 ,
+- **1)** nie udostępnia członkowi spółdzielni mieszkaniowej odpisów oraz kopii dokumentów, o których mowa w art. 8 ,
 - **2)** nie rozlicza kosztów budowy lokalu w terminach, o których mowa w art. 10 ust. 3 albo art. 18 ust. 4 – podlega karze grzywny.
 
 **Art. 27³a.** Kto składa fałszywe oświadczenie, o którym mowa w art. 8 ust. 1 zdanie pierwsze, podlega karze grzywny.
 
-**Art. 27⁴.** W sprawach o czyny, o których mowa w art. 27 i art. 27 3a , orzekanie następuje w trybie przepisów Kodeksu postępowania w sprawach o wykroczenia.
+**Art. 27⁴.** W sprawach o czyny, o których mowa w art. 27 i art. 27 , orzekanie następuje w trybie przepisów Kodeksu postępowania w sprawach o wykroczenia.
 
 #### Rozdział 4 Zmiany w przepisach obowiązujących
 
@@ -770,7 +770,7 @@ source: pdf
 
 2. Wierzyciel, którego wierzytelność w dniu zawarcia umowy przeniesienia własności lokalu była zabezpieczona hipoteką na ograniczonym prawie rzeczowym, może dochodzić zaspokojenia z lokalu stanowiącego odrębną własność, powstałą w wyniku zawarcia tej umowy.
 
-3. Do księgi wieczystej prowadzonej dla ograniczonego prawa rzeczowego stosuje się art. 24 ust. 2 ustawy z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece (Dz. U. z 2023 r. poz. 1984).
+3. Do księgi wieczystej prowadzonej dla ograniczonego prawa rzeczowego stosuje się art. 24 ust. 2 ustawy z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece (Dz. U. z 2025 r. poz. 341, 1669, 1792 i 1793 oraz z 2026 r. poz. 119).
 
 **Art. 46.** (uchylony)
 
@@ -787,7 +787,7 @@ source: pdf
     - **a)** wynikającej ze zwaloryzowanej ceny nabycia budynku – jeżeli spółdzielnia nabyła budynek odpłatnie,
     - **b)** wynikającej z kosztów dokonanych przez spółdzielnię nakładów przeznaczonych na utrzymanie budynku, w którym znajduje się lokal w zakresie, w jakim koszty te nie zostały uwzględnione w świadczeniach wynikających z umowy najmu oraz wynikającej z poniesionych przez spółdzielnię kosztów w postępowaniu wieczystoksięgowym i kosztów wynagrodzenia notariusza związanych z zawarciem umowy nabycia budynku – jeżeli spółdzielnia nabyła budynek nieodpłatnie.
 
-1. Najemca nie jest obowiązany do spłaty kosztów poniesionych przez spółdzielnię tytułem nakładów przeznaczonych na utrzymanie budynku w takiej części, w jakiej znalazły pokrycie w otrzymanej przez spółdzielnię premii termomodernizacyjnej lub premii remontowej, o których mowa w ustawie z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków (Dz. U. z 2023 r. poz. 2496).
+1. Najemca nie jest obowiązany do spłaty kosztów poniesionych przez spółdzielnię tytułem nakładów przeznaczonych na utrzymanie budynku w takiej części, w jakiej znalazły pokrycie w otrzymanej przez spółdzielnię premii termomodernizacyjnej lub premii remontowej, o których mowa w ustawie z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków (Dz. U. z 2025 r. poz. 1419 i 1847 oraz z 2026 r. poz. 635).
 
 1. Rada nadzorcza może podjąć uchwałę określającą zasady udzielania bonifikaty od kwoty, o której mowa w ust. 1 pkt 2.
 
@@ -839,7 +839,7 @@ source: pdf
 
 **Art. 54.**
 
-1. Spółdzielnie istniejące w dniu wejścia ustawy w życie dokonają zmian swoich statutów stosownie do wymagań niniejszej ustawy i w trybie przewidzianym w ustawie – Prawo spółdzielcze. Zgłoszenia do rejestru tych zmian spółdzielnie dokonają nie później niż do dnia 31 grudnia 2002 r.
+1. Spółdzielnie istniejące w dniu wejścia ustawy w życie dokonają zmian swoich statutów stosownie do wymagań niniejszej ustawy i w trybie przewidzianym w ustawie – Prawo spółdzielcze. Zgłoszenia do rejestru tych zmian spółdzielnie dokonają niepóźniej niż do dnia 31 grudnia 2002 r.
 
 2. Do czasu zarejestrowania zmian statutów postanowienia dotychczasowych statutów pozostają w mocy. Jednakże w razie sprzeczności między nimi a przepisami niniejszej ustawy stosuje się przepisy tej ustawy.
 
