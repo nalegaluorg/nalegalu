@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1991-05-23 |
 | Data wydania | 1991-06-26 |
-| Ostatnia zmiana | 2026-04-29 |
+| Ostatnia zmiana | 2026-10-20 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19910550234) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1991/234/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -458,11 +458,13 @@ source: pdf
 
 9. Ochrona przewidziana w ust. 1 przysługuje osobie wykonującej pracę zarobkową pełniącej z wyboru funkcję związkową poza zakładową organizacją związkową, korzystającej u pracodawcy z urlopu bezpłatnego lub ze zwolnienia z obowiązku świadczenia pracy. Ochrona przysługuje w okresie tego urlopu lub zwolnienia oraz przez rok po upływie tego okresu. Zgodę, o której mowa w ust. 1, wyraża właściwy statutowo organ organizacji związkowej, w której dana osoba pełni albo pełniła tę funkcję.
 
-9. Pracodawca powiadamia na piśmie zarząd zakładowej organizacji związkowej o liczbie osób stanowiących kadrę kierowniczą, o których mowa w ust. 5. Powiadomienie następuje w terminie 7 dni od dnia otrzymania pisemnego wniosku zarządu zakładowej organizacji związkowej.
+9. Pracodawca powiadamia na piśmie zarząd zakładowej organizacji związkowej o liczbie osób stanowiących kadrę kierowniczą, o których mowa w ust. 5. Powiadomienie następuje w terminie 7 dni od dnia otrzymania wniosku zarządu zakładowej organizacji związkowej złożonego na piśmie lub w formie dokumentowej lub elektronicznej.
 
 9. Zarząd zakładowej organizacji związkowej lub komitet założycielski zakładowej organizacji związkowej wskazują pracodawcy na piśmie osoby, których stosunek prawny podlega ochronie, o której mowa w ust. 1, poprzez podanie imienia i nazwiska tych osób, a także czasu trwania ochrony. Zmiany we wskazaniu są dokonywane przez zarząd lub komitet założycielski zakładowej organizacji związkowej na piśmie w terminie 7 dni od dnia zaistnienia zmiany.
 
 10. (uchylony)
+
+**Art. 32¹.** Pracodawca i zakładowa organizacja związkowa w układzie zbiorowym pracy lub porozumieniu mogą przewidzieć przekazywanie informacji, o których mowa w art. 26 ust. 1 i art. 32 ust. 9 zdanie pierwsze, również w formie dokumentowej lub elektronicznej.
 
 **Art. 33.**
 

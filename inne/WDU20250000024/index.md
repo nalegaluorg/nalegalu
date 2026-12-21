@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 6 grudnia 2024 r. w sprawie ogłoszenia jednolitego tekstu ustawy o prawie autorskim i prawach pokrewnych
 
+*USTAWA z dnia 4 lutego 1994 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2025 poz. 24 |
@@ -22,25 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2024-12-06 |
 | Data wydania | 2025-01-09 |
-| Ostatnia zmiana | 2025-01-10 |
+| Ostatnia zmiana | 2026-12-15 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000024) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/24/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych (Dz. U. z 2022 r. poz. 2509), z uwzględnieniem zmian wprowadzonych:
-1) ustawą z dnia 12 lipca 2024 r. – Przepisy wprowadzające ustawę – Prawo komunikacji elektronicznej (Dz. U. poz. 1222),
-2) ustawą z dnia 26 lipca 2024 r. o zmianie ustawy o prawie autorskim i prawach pokrewnych, ustawy o ochronie baz danych oraz ustawy o zbiorowym zarządzaniu prawami autorskimi i prawami pokrewnymi (Dz. U. poz. 1254) oraz zmian wynikających z przepisów ogłoszonych przed dniem 3 grudnia 2024 r.
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje:
-1) art. 124 ustawy z dnia 12 lipca 2024 r. – Przepisy wprowadzające ustawę – Prawo komunikacji elektronicznej (Dz. U.
-poz. 1222), który stanowi: „Art. 124. Ustawa wchodzi w życie po upływie 3 miesięcy od dnia ogłoszenia, z wyjątkiem:
-1) art. 1, art. 39 pkt 11 lit. b w zakresie art. 16a ust. 4 pkt 2c i 2d, art. 46 pkt 5, art. 52 pkt 1, art. 63, art. 68 ust. 2, art. 80 ust. 3 i 5–8 oraz art. 120, które wchodzą w życie z dniem następującym po dniu ogłoszenia;
-2) art. 44 pkt 9 w zakresie art. 20 ust. 1 pkt 2 lit. b, który wchodzi w życie z dniem 1 grudnia 2024 r.;
-3) art. 39 pkt 24 i 27, które wchodzą w życie z dniem 1 stycznia 2025 r.;
-4) art. 39 pkt 31, który wchodzi w życie po upływie 14 dni od dnia ogłoszenia;
-5) art. 49 i art. 106, które wchodzą w życie z dniem 18 października 2024 r.”;
-2) art. 4 i art. 5 ustawy z dnia 26 lipca 2024 r. o zmianie ustawy o prawie autorskim i prawach pokrewnych, ustawy o ochronie baz danych oraz ustawy o zbiorowym zarządzaniu prawami autorskimi i prawami pokrewnymi (Dz. U.
-poz. 1254), które stanowią: „Art. 4. 1. Do obowiązujących w dniu wejścia w życie niniejszej ustawy zgód uprawnionego na rozpowszechnianie utworów lub przedmiotów praw pokrewnych nadawanych w procesie technicznym wprowadzenia bezpośredniego przepisy art. 6 ust. 1 pkt 4 i 5 ustawy zmienianej w art. 1, w brzmieniu nadanym niniejszą ustawą, stosuje się od dnia 7 czerwca 2025 r., jeżeli wygasają po tej dacie.
-2. Do obowiązujących w dniu wejścia w życie niniejszej ustawy umów o przeniesienie autorskich praw majątkowych lub umów o korzystanie z utworu określony w art. 47 ustawy zmienianej w art. 1 obowiązek informacyjny stosuje się w zakresie korzystania z utworu lub artystycznego wykonania mającego miejsce od dnia wejścia w życie niniejszej ustawy.
-
-**Art. 5.** Ustawa wchodzi w życie po upływie miesiąca od dnia ogłoszenia, z wyjątkiem art. 1 pkt 24, który wchodzi w życie po upływie 6 miesięcy od dnia ogłoszenia.”. Marszałek Sejmu: S. Hołownia USTAWA z dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych
 
 #### Rozdział 1 Przedmiot prawa autorskiego
 
@@ -110,7 +95,8 @@ poz. 1254), które stanowią: „Art. 4. 1. Do obowiązujących w dniu wejścia 
 - **10)** technicznymi zabezpieczeniami są wszelkie technologie, urządzenia lub ich elementy, których przeznaczeniem jest zapobieganie działaniom lub ograniczenie działań umożliwiających korzystanie z utworów lub artystycznych wykonań z naruszeniem prawa;
 - **11)** skutecznymi technicznymi zabezpieczeniami są techniczne zabezpieczenia umożliwiające podmiotom uprawnionym kontrolę nad korzystaniem z chronionego utworu lub artystycznego wykonania poprzez zastosowanie kodu dostępu lub mechanizmu zabezpieczenia, w szczególności szyfrowania, zakłócania lub każdej innej transformacji utworu lub artystycznego wykonania lub mechanizmu kontroli zwielokrotniania, które spełniają cel ochronny;
 - **12)** informacjami na temat zarządzania prawami są informacje identyfikujące utwór, twórcę, podmiot praw autorskich lub informacje o warunkach eksploatacji utworu, o ile zostały one dołączone do egzemplarza utworu lub są przekazywane w związku z jego rozpowszechnianiem, w tym kody identyfikacyjne;
-- **13)** instytucją oświatową są jednostki organizacyjne, o których mowa w art. 2 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2024 r. poz. 737, 854, 1562 i 1635), szkoły polskie, o których mowa w art. 4 pkt 29d tej ustawy, oraz szkoły podoficerskie, ośrodki szkolenia lub centra szkolenia, o których mowa w art. 91 ust. 1 pkt 1a–3 i ust. 2 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. z 2024 r. poz. 248, 834, 1089, 1222, 1248 i 1585), a także Centralna Komisja Egzaminacyjna, o której mowa w art. 9a ust. 1 ustawy z dnia 7 września 1991 r. o systemie oświaty (Dz. U. z 2024 r. poz. 750, 854 i 1473), oraz okręgowe komisje egzaminacyjne, o których mowa w art. 9c ust. 1 tej ustawy;
+- **13)** instytucją oświatową są jednostki organizacyjne, o których mowa w art. 2 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2024 r. poz. 737, 854, 1562 i 1635), szkoły polskie, o których mowa w art. 4 pkt 29d tej ustawy, oraz szkoły podoficerskie, ośrodki szkolenia lub centra szkolenia, o których mowa w art. 91 ust. 1 pkt 1a–3 i ust. 2 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. z 2024 r. poz. 248, 834, 1089, 1222, 1248 i 1585), a także Centralna Komisja Egzaminacyjna, o której mowa w art. 9a ust. 1 ustawy z dnia 7 września 1991 r. o systemie oświaty (Dz. U. z 2024 r. poz. 750, 854 i
+- **1473)** , oraz okręgowe komisje egzaminacyjne, o których mowa w art. 9c ust. 1 tej ustawy;
 - **14)** organizacją zbiorowego zarządzania jest organizacja zbiorowego zarządzania, w rozumieniu art. 3 pkt 2 ustawy z dnia 15 czerwca 2018 r. o zbiorowym zarządzaniu prawami autorskimi i prawami pokrewnymi (Dz. U. z 2024 r. poz. 1665), zwanej dalej „ustawą o zbiorowym zarządzaniu prawami autorskimi i prawami pokrewnymi”;
 - **15)** umową o zbiorowe zarządzanie jest umowa, o której mowa w art. 29 ustawy o zbiorowym zarządzaniu prawami autorskimi i prawami pokrewnymi;
 - **16)** umową o reprezentacji jest umowa w rozumieniu art. 3 pkt 9 ustawy o zbiorowym zarządzaniu prawami autorskimi i prawami pokrewnymi;
@@ -363,7 +349,7 @@ poz. 1254), które stanowią: „Art. 4. 1. Do obowiązujących w dniu wejścia 
 
 2. Zgoda uprawnionego na publiczne udostępnienie utworu przez dostawcę usług udostępniania treści online obejmuje również zgodę na publiczne udostępnienie tego utworu przez usługobiorcę za pośrednictwem tego dostawcy, jeżeli nie jest dokonywane przez usługobiorcę w celach zarobkowych lub nie przynosi mu znaczących przychodów.
 
-3. Do publicznego udostępniania, o którym mowa w ust. 1, nie stosuje się przepisu art. 14 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną.
+3. Do publicznego udostępniania, o którym mowa w ust. 1, nie stosuje się przepisu art. 6 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2065 z dnia 19 października 2022 r. w sprawie jednolitego rynku usług cyfrowych oraz zmiany dyrektywy 2000/31/WE (akt o usługach cyfrowych) (Dz. Urz. UE L 277 z 27.10.2022, str. 1, z późn. zm.).
 
 **Art. 22².**
 
@@ -483,7 +469,7 @@ poz. 1254), które stanowią: „Art. 4. 1. Do obowiązujących w dniu wejścia 
 
 **Art. 27.**
 
-- **16)** 1. Instytucje oświatowe oraz podmioty, o których mowa w art. 7 ust. 1 pkt 1, 2 i 4–8 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce, mogą na potrzeby zilustrowania treści przekazywanych w celach dydaktycznych lub w celu prowadzenia działalności naukowej korzystać z rozpowszechnionych utworów w oryginale i w tłumaczeniu, w tym zwielokrotniać rozpowszechnione drobne utwory lub fragmenty większych utworów nieprzekraczające 25 % objętości utworu, pod warunkiem że korzystanie to nie ma charakteru zarobkowego oraz odbywa się na odpowiedzialność tych instytucji lub podmiotów, na ich terenie lub w innym miejscu, lub za pośrednictwem bezpiecznego środowiska elektronicznego dostępnego, dzięki zastosowaniu procedur uwierzytelniających, tylko dla uczących się i nauczających lub prowadzących działalność naukową w danej instytucji lub danym podmiocie.
+1. Instytucje oświatowe oraz podmioty, o których mowa w art. 7 ust. 1 pkt 1, 2 i 4–8 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce, mogą na potrzeby zilustrowania treści przekazywanych w celach dydaktycznych lub w celu prowadzenia działalności naukowej korzystać z rozpowszechnionych utworów w oryginale i w tłumaczeniu, w tym zwielokrotniać rozpowszechnione drobne utwory lub fragmenty większych utworów nieprzekraczające 25 % objętości utworu, pod warunkiem że korzystanie to nie ma charakteru zarobkowego oraz odbywa się na odpowiedzialność tych instytucji lub podmiotów, na ich terenie lub w innym miejscu, lub za pośrednictwem bezpiecznego środowiska elektronicznego dostępnego, dzięki zastosowaniu procedur uwierzytelniających, tylko dla uczących się i nauczających lub prowadzących działalność naukową w danej instytucji lub danym podmiocie.
 
 2. Uznaje się, że korzystanie z utworu na potrzeby zilustrowania treści przekazywanych w celach dydaktycznych za pośrednictwem bezpiecznego środowiska elektronicznego, w sposób określony w ust. 1, odbywa się w państwie członkowskim Unii Europejskiej lub państwie członkowskim Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stronie umowy o Europejskim Obszarze Gospodarczym, w którym dana instytucja oświatowa lub dany podmiot mają siedzibę.
 
@@ -635,7 +621,7 @@ poz. 1254), które stanowią: „Art. 4. 1. Do obowiązujących w dniu wejścia 
 
 6. Dofinansowanie na wypłatę wynagrodzenia za użyczanie należnego podmiotom, o których mowa w art. 28 ust. 5, przeznacza się na wypłatę wynagrodzenia za użyczanie oraz na pokrycie uzasadnionych i udokumentowanych kosztów określenia wysokości wynagrodzenia za użyczanie i jego wypłaty.
 
-7. Dofinansowanie na wypłatę wynagrodzenia za użyczanie w danym roku kalendarzowym odpowiada 5 % wartości zakupów materiałów bibliotecznych dokonanych przez biblioteki publiczne w poprzednim roku kalendarzowym, przy czym 75 % tej kwoty, po potrąceniu kosztów określenia wysokości i wypłaty wynagrodzenia za użyczanie, jest wypłacane podmiotom, o których mowa w art. 28 ust. 5 pkt 1–3, a 25 % podmiotom, o których mowa w art. 28 ust. 5 pkt 4.
+7. Dofinansowanie na wypłatę wynagrodzenia za użyczanie w danym roku kalendarzowym odpowiada 10 % wartości zakupów materiałów bibliotecznych dokonanych przez biblioteki publiczne w poprzednim roku kalendarzowym, przy czym 75 % tej kwoty, po potrąceniu kosztów określenia wysokości i wypłaty wynagrodzenia za użyczanie, jest wypłacane podmiotom, o których mowa w art. 28 ust. 5 pkt 1–3, a 25 % podmiotom, o których mowa w art. 28 ust. 5 pkt 4.
 
 8. Dofinansowanie na wypłatę wynagrodzenia za użyczanie jest przekazywane na podstawie umowy zawieranej co roku między ministrem właściwym do spraw kultury i ochrony dziedzictwa narodowego a organizacją zbiorowego zarządzania, o której mowa w ust. 1.
 
@@ -906,7 +892,7 @@ poz. 1254), które stanowią: „Art. 4. 1. Do obowiązujących w dniu wejścia 
 
 **Art. 44.**
 
-- **25)** 1. W przypadku gdy wynagrodzenie twórcy jest niewspółmiernie niskie w stosunku do korzyści nabywcy autorskich praw majątkowych lub licencjobiorcy, twórca może żądać stosownego podwyższenia wynagrodzenia przez sąd.
+1. W przypadku gdy wynagrodzenie twórcy jest niewspółmiernie niskie w stosunku do korzyści nabywcy autorskich praw majątkowych lub licencjobiorcy, twórca może żądać stosownego podwyższenia wynagrodzenia przez sąd.
 
 2. Przepisu ust. 1 nie stosuje się do umów o korzystanie z utworów zawieranych z organizacją zbiorowego zarządzania prawami autorskimi albo z niezależnym podmiotem zarządzającym, o którym mowa w art. 2 ust. 1 pkt 3 ustawy o zbiorowym zarządzaniu prawami autorskimi i prawami pokrewnymi.
 
@@ -914,9 +900,8 @@ poz. 1254), które stanowią: „Art. 4. 1. Do obowiązujących w dniu wejścia 
 
 **Art. 46.** Jeżeli umowa nie stanowi inaczej, twórca zachowuje wyłączne prawo zezwalania na wykonywanie zależnego prawa autorskiego, mimo że w umowie postanowiono o przeniesieniu całości autorskich praw majątkowych.
 
-**Art. 47.**
+**Art. 47.** Jeżeli wynagrodzenie twórcy zależy od wysokości przychodów z korzystania z utworu, twórca ma prawo do:
 
-- **26)** Jeżeli wynagrodzenie twórcy zależy od wysokości przychodów z korzystania z utworu, twórca ma prawo do:
 - **1)** otrzymania informacji mającej istotne znaczenie dla określenia wysokości tego wynagrodzenia w przypadkach, w których nie stosuje się przepisu art. 47 ;
 - **2)** wglądu w niezbędnym zakresie do dokumentacji mającej istotne znaczenie dla określenia wysokości tego wynagrodzenia.
 
@@ -1002,7 +987,7 @@ poz. 1254), które stanowią: „Art. 4. 1. Do obowiązujących w dniu wejścia 
 
 **Art. 57.**
 
-- **28)** 1. Jeżeli nabywca autorskich praw majątkowych lub licencjobiorca, któremu udzielono licencji wyłącznej, o której mowa w art. 67 ust. 2, zobowiązany do rozpowszechnienia utworu nie przystąpi do jego rozpowszechnienia w uzgodnionym terminie, twórca może wyznaczyć mu dodatkowy termin na rozpowszechnienie utworu, nie krótszy niż sześć miesięcy, z zastrzeżeniem że w razie bezskutecznego upływu tego terminu będzie uprawniony do odstąpienia od umowy lub jej wypowiedzenia.
+1. Jeżeli nabywca autorskich praw majątkowych lub licencjobiorca, któremu udzielono licencji wyłącznej, o której mowa w art. 67 ust. 2, zobowiązany do rozpowszechnienia utworu nie przystąpi do jego rozpowszechnienia w uzgodnionym terminie, twórca może wyznaczyć mu dodatkowy termin na rozpowszechnienie utworu, nie krótszy niż sześć miesięcy, z zastrzeżeniem że w razie bezskutecznego upływu tego terminu będzie uprawniony do odstąpienia od umowy lub jej wypowiedzenia.
 
 2. Niezależnie od terminu uzgodnionego w umowie, twórca może odstąpić od umowy lub ją wypowiedzieć, jeżeli nabywca autorskich praw majątkowych lub licencjobiorca, któremu udzielono licencji wyłącznej, o której mowa w art. 67 ust. 2, zobowiązany do rozpowszechnienia utworu nie przystąpi do jego rozpowszechnienia w terminie pięciu lat, a w przypadku utworów architektonicznych, architektoniczno-urbanistycznych i urbanistycznych – w terminie dwudziestu lat od dnia przeniesienia autorskich praw majątkowych lub udzielenia licencji wyłącznej, o której mowa w art. 67 ust. 2. Przed odstąpieniem od umowy lub jej wypowiedzeniem twórca wyznacza dodatkowy termin na rozpowszechnienie utworu, nie krótszy niż sześć miesięcy.
 
@@ -1274,9 +1259,7 @@ poz. 1254), które stanowią: „Art. 4. 1. Do obowiązujących w dniu wejścia 
 
 **Art. 92.** Do artystycznych wykonań stosuje się odpowiednio przepisy art. 8–10, art. 12, art. 18, art. 21–21 , art. 41–45, art. 47–49, art. 52–55, art. 57–59, art. 62–68, art. 71 i art.78.
 
-**Art. 93.**
-
-- **37)** Do prawa do artystycznego wykonania stosuje się odpowiednio przepisy art. 33 pkt 10 ustawy z dnia 25 lutego 1964 r. – Kodeks rodzinny i opiekuńczy (Dz. U. z 2023 r. poz. 2809) i art. 15 .
+**Art. 93.** Do prawa do artystycznego wykonania stosuje się odpowiednio przepisy art. 33 pkt 10 ustawy z dnia 25 lutego 1964 r. – Kodeks rodzinny i opiekuńczy (Dz. U. z 2023 r. poz. 2809) i art. 15 .
 
 ##### Oddział 2 Prawa do fonogramów i wideogramów
 
@@ -1311,7 +1294,7 @@ poz. 1254), które stanowią: „Art. 4. 1. Do obowiązujących w dniu wejścia 
 
 1. Do fonogramów stosuje się odpowiednio przepis art. 21 ust. 1, chyba że nadawanie odbywa się na podstawie umowy z uprawnionym.
 
-2. Do fonogramów i wideogramów stosuje się odpowiednio przepisy art. 21 –21 .
+2. Do fonogramów i wideogramów stosuje się odpowiednio przepisy art. 21 – 21 .
 
 **Art. 95².**
 
@@ -1547,13 +1530,9 @@ poz. 1254), które stanowią: „Art. 4. 1. Do obowiązujących w dniu wejścia 
 
 ##### Oddział 4 Postanowienia wspólne dotyczące praw pokrewnych
 
-**Art. 100.**
+**Art. 100.** Wykonywanie praw pokrewnych podlega odpowiednio ograniczeniom wynikającym z przepisów art. 23–35.
 
-- **39)** Wykonywanie praw pokrewnych podlega odpowiednio ograniczeniom wynikającym z przepisów art. 23–35.
-
-**Art. 101.**
-
-- **39)** Do przedmiotów praw pokrewnych stosuje się odpowiednio przepisy art. 1 ust. 4, art. 6–6 , art. 8 ust. 2, art. 15, art. 22 –22 , art. 35 –35 , art. 35a–35e, art. 39, art. 51 ust. 3, art. 79 i art. 80.
+**Art. 101.** Do przedmiotów praw pokrewnych stosuje się odpowiednio przepisy art. 1 ust. 4, art. 6–6 , art. 8 ust. 2, art. 15, art. 22 –22 , art. 35 –35 , art. 35a–35e, art. 39, art. 51 ust. 3, art. 79 i art. 80.
 
 **Art. 102.**
 
@@ -1563,13 +1542,13 @@ poz. 1254), które stanowią: „Art. 4. 1. Do obowiązujących w dniu wejścia 
 
 **Art. 103.** Spory dotyczące praw pokrewnych należą do właściwości sądów okręgowych.
 
-#### Rozdział 12 (uchylony)
+#### Rozdział 12
 
-#### Rozdział 12 (uchylony)
+#### Rozdział 12
 
-#### Rozdział 12 (uchylony)
+#### Rozdział 12
 
-#### Rozdział 13 (uchylony)
+#### Rozdział 13
 
 #### Rozdział 14 Odpowiedzialność karna
 
@@ -1623,7 +1602,7 @@ poz. 1254), które stanowią: „Art. 4. 1. Do obowiązujących w dniu wejścia 
 
 **Art. 122.** Ściganie przestępstw określonych w art. 116 ust. 1, 2 i 4, art. 117 ust. 1, art. 118 ust. 1, art. 118 oraz art. 119 następuje na wniosek pokrzywdzonego.
 
-**Art. 122¹.** W sprawach o przestępstwa określone w art. 115–119 pokrzywdzonym jest również właściwa organizacja zbiorowego zarządzania prawami autorskimi lub prawami pokrewnymi.
+**Art. 122¹.** W sprawach o przestępstwa określone w art. 115– 119 pokrzywdzonym jest również właściwa organizacja zbiorowego zarządzania prawami autorskimi lub prawami pokrewnymi.
 
 **Art. 123.** Minister Sprawiedliwości, w drodze rozporządzenia, może wyznaczyć sądy rejonowe właściwe do rozpoznawania spraw o przestępstwa, o których mowa w art. 115–119 – na obszarze właściwości danego sądu okręgowego.
 
@@ -1673,6 +1652,25 @@ poz. 1254), które stanowią: „Art. 4. 1. Do obowiązujących w dniu wejścia 
 4. Umowy zawarte przed dniem wejścia w życie niniejszej ustawy nie obejmują praw pokrewnych, chyba że strony postanowiły inaczej.
 
 **Art. 127¹.** Prezes Rady Ministrów, na wniosek ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego, w drodze zarządzenia, utworzy zespół do spraw przeciwdziałania naruszeniom prawa autorskiego i praw pokrewnych oraz określi jego skład, zadania i tryb działania.
+
+**Art. 127².**
+
+1. W latach 2026–2035 maksymalny limit wydatków z tytułu wypłacanego przez ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego ze środków Funduszu Promocji Kultury dofinansowania na wypłatę wynagrodzenia za użyczanie, obliczanego zgodnie z art. 35 ust. 7, wynosi 124 336 000 zł, z tego:
+
+- **1)** w 2026 r. – 11 096 000 zł;
+- **2)** w 2027 r. – 11 384 000 zł;
+- **3)** w 2028 r. – 11 669 000 zł;
+- **4)** w 2029 r. – 11 949 000 zł;
+- **5)** w 2030 r. – 12 248 000 zł;
+- **6)** w 2031 r. – 12 554 000 zł;
+- **7)** w 2032 r. – 12 868 000 zł;
+- **8)** w 2033 r. – 13 190 000 zł;
+- **9)** w 2034 r. – 13 520 000 zł;
+- **10)** w 2035 r. – 13 858 000 zł.
+
+2. Minister właściwy do spraw kultury i ochrony dziedzictwa narodowego monitoruje wykorzystanie rocznych limitów wydatków, o których mowa w ust. 1, oraz wdraża mechanizm korygujący, o którym mowa w ust. 3.
+
+3. W przypadku gdy wielkość wydatków z tytułu dofinansowania na wypłatę wynagrodzenia za użyczanie, obliczona w danym roku zgodnie z art. 35 ust. 7, wyniesie więcej niż limit na dany rok określony w ust. 1, wielkość wydatków z tytułu dofinansowania na wypłatę wynagrodzenia za użyczanie obniża się do poziomu określonego przez limit.
 
 **Art. 128.** Traci moc ustawa z dnia 10 lipca 1952 r. o prawie autorskim (Dz. U. poz. 234, z 1975 r. poz. 184 oraz z 1989 r. poz. 192).
 

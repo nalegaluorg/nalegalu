@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2024-03-11 |
 | Data wydania | 2024-03-21 |
-| Ostatnia zmiana | 2026-01-07 |
+| Ostatnia zmiana | 2026-12-18 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240000425) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2024/425/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -82,7 +82,10 @@ source: pdf
     - **e)** rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 1272/2008 z dnia 16 grudnia 2008 r. w sprawie klasyfikacji, oznakowania i pakowania substancji i mieszanin, zmieniającego i uchylającego dyrektywy 67/548/EWG i 1999/45/WE oraz zmieniającego rozporządzenie (WE) nr 1907/2006 (Dz. Urz. UE L 353 z 31.12.2008, str. 1, z późn. zm.) – w zakresie zagrożeń dla środowiska;
 
 - **12a)** wykonywanie zadań wynikających z rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 995/2010 z dnia 20 października 2010 r. ustanawiającego obowiązki podmiotów wprowadzających do obrotu drewno i produkty z drewna (Dz. Urz. UE L 295 z 12.11.2010, str. 23);
-- **13)** wykonywanie zadań dotyczących przeprowadzania kontroli przestrzegania przepisów ustawy z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych (Dz. U. z 2023 r. poz. 589 i 2029) w zakresie emisji gazów cieplarnianych objętych systemem oraz szacowanie wielkości emisji gazów cieplarnianych z instalacji lub z operacji lotniczej, o którym mowa w art. 87 ust. 4 i art. 88 ust. 1 tej ustawy;
+- **13)** wykonywanie zadań, o których mowa w przepisach ustawy z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych (Dz. U. z 2025 r. poz. 1685 i 1863 oraz z 2026 r. poz. 1157), w zakresie:
+    - **a)** przeprowadzania kontroli w zakresie emisji gazów cieplarnianych objętych systemem i mechanizmem CORSIA oraz
+    - **b)** szacowania wielkości emisji z instalacji, z operacji lotniczej, z operacji CORSIA oraz skutków innych niż emisja dwutlenku węgla (CO );
+
 - **13a)** przeprowadzanie kontroli, o której mowa w art. 168a ust. 1 pkt 1 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska;
 - **14)** wykonywanie pomiarów wielkości emisji oraz poziomu substancji lub energii występujących w środowisku;
 - **15)** (uchylony)
@@ -213,8 +216,8 @@ source: pdf
 1a. Wykonywanie zadań Inspekcji Ochrony Środowiska w zakresie:
 
 - **1)** prowadzenia państwowego monitoringu środowiska oraz prowadzenia działalności laboratoryjnej,
-- **2)** prowadzenia działań edukacyjnych dla innych organów i podmiotów korzystających ze środowiska z zakresu korzystania ze środowiska,
-- **3)** wykonywania zadań, o których mowa w art. 5 ust. 1 pkt 2 ustawy z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych – należy do Głównego Inspektora Ochrony Środowiska.
+- **2)** prowadzenia działań edukacyjnych dla innych organów i podmiotów korzystających ze środowiska z zakresu korzystania ze środowiska
+- **3)** (uchylony) – należy do Głównego Inspektora Ochrony Środowiska.
 
 2. Główny Inspektor Ochrony Środowiska w zakresie zadań określonych w art. 2 ust. 1 współpracuje z:
 
@@ -228,7 +231,14 @@ source: pdf
 
 **Art. 5.**
 
-1. Wojewódzki inspektor ochrony środowiska kieruje działalnością Inspekcji Ochrony Środowiska na obszarze województwa.
+1. Wojewódzki inspektor ochrony środowiska kieruje działalnością Inspekcji Ochrony Środowiska na obszarze województwa, a w sprawach, o których mowa w art. 2 ust. 1 pkt 6 i 7 – także na obszarach morskich Rzeczypospolitej Polskiej w rozumieniu art. 2 ust. 1 ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej (Dz. U. z 2026 r. poz. 1305).
+
+1a. W sprawach, o których mowa w art. 2 ust. 1 pkt 6 i 7, terytorialny zakres działania na obszarach morskich Rzeczypospolitej Polskiej w rozumieniu art. 2 ust. 1 ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej:
+
+- **1)** Pomorskiego Wojewódzkiego Inspektora Ochrony Środowiska – obejmuje morskie wody wewnętrzne, morze terytorialne, strefę przyległą, wyłączną strefę ekonomiczną, morskie porty i przystanie oraz pas nadbrzeżny od wschodniej granicy państwa do linii wyznaczonej na obszarach morskich przebiegiem południka 16°41'56,70'' długości geograficznej wschodniej, a następnie granicą województwa pomorskiego i zachodniopomorskiego;
+- **2)** Zachodniopomorskiego Wojewódzkiego Inspektora Ochrony Środowiska – obejmuje morskie wody wewnętrzne, morze terytorialne, strefę przyległą, wyłączną strefę ekonomiczną, morskie porty i przystanie oraz pas nadbrzeżny od linii wyznaczonej na obszarach morskich przebiegiem południka 16°41'56,70'' długości geograficznej wschodniej, a następnie granicą województwa pomorskiego i zachodniopomorskiego, do zachodniej granicy państwa.
+
+1b. W odniesieniu do zadań realizowanych na obszarach należących do terytorialnego zakresu działania obu organów, o których mowa w ust. 1a, właściwy jest wojewódzki inspektor ochrony środowiska, na którego obszarze właściwości znajduje się obszarowo większa część realizowanego zadania.
 
 2. Wojewódzkiego inspektora ochrony środowiska powołuje i odwołuje wojewoda, za zgodą Głównego Inspektora Ochrony Środowiska.
 
@@ -248,6 +258,8 @@ source: pdf
 - **3)** (uchylony)
 - **4)** dokonuje na obszarze województwa analiz i ocen przestrzegania przepisów, o których mowa w art. 2 ust. 1;
 - **5)** przedkłada Głównemu Inspektorowi Ochrony Środowiska informacje o realizacji zadań Inspekcji Ochrony Środowiska na obszarze województwa za dany rok w terminie do 15 lutego roku następnego oraz na żądanie, w każdym czasie.
+
+4a. Przepis ust. 4 stosuje się odpowiednio w sprawach, o których mowa w art. 2 ust. 1 pkt 6 i 7, na obszarach morskich Rzeczypospolitej Polskiej w rozumieniu art. 2 ust. 1 ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej.
 
 5. Wojewódzki inspektor ochrony środowiska wykonuje zadania przy pomocy wojewódzkiego inspektoratu ochrony środowiska.
 
@@ -484,6 +496,20 @@ source: pdf
 
 - **1963)** .
 
+**Art. 10aa.**
+
+1. Wojewódzki inspektor ochrony środowiska może zwrócić się do właściwego miejscowo dyrektora urzędu morskiego o udzielenie mu – na obszarach morskich Rzeczypospolitej Polskiej w rozumieniu art. 2 ust. 1 ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej – niezbędnej pomocy w zakresie przeprowadzenia czynności kontrolnych w sprawach, o których mowa w art. 2 ust. 1 pkt 6 i 7.
+
+2. Pomoc, o której mowa w ust. 1, jest udzielana w terminie i zakresie uzgodnionych przez organ Inspekcji Ochrony Środowiska i właściwego miejscowo dyrektora urzędu morskiego.
+
+3. Pomoc, o której mowa w ust. 1, obejmuje zapewnienie:
+
+- **1)** możliwości udziału przedstawicieli organów Inspekcji Ochrony Środowiska w rejsach realizowanych przez organy administracji morskiej, jeżeli okaże się to konieczne do przeprowadzenia czynności kontrolnych w sprawach, o których mowa w art. 2 ust. 1 pkt 6 i 7, na obszarach morskich Rzeczypospolitej Polskiej w rozumieniu art. 2 ust. 1 ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej;
+- **2)** dostępu do dokumentacji będącej w posiadaniu dyrektora urzędu morskiego, niezbędnej do przeprowadzenia czynności kontrolnych w sprawach, o których mowa w art. 2 ust. 1 pkt 6 i 7, na obszarach morskich Rzeczypospolitej Polskiej w rozumieniu art. 2 ust. 1 ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej;
+- **3)** bezpieczeństwa inspektorowi.
+
+4. Pomoc, o której mowa w ust. 1, ma charakter nieodpłatny.
+
 **Art. 10b.**
 
 1. W przypadku powzięcia uzasadnionego podejrzenia popełnienia przestępstwa przeciwko środowisku określonego w art. 182, art. 183 lub art. 186 Kodeksu karnego lub wykroczeń przeciwko środowisku określonych w przepisach odrębnych, Główny Inspektor Ochrony Środowiska, wojewódzki inspektor ochrony środowiska lub upoważnieni inspektorzy Inspekcji Ochrony Środowiska mogą podjąć czynności, o których mowa w ust. 2.
@@ -623,15 +649,15 @@ source: pdf
 
 1. Koszty analiz i wykonywania pomiarów, w tym pobierania próbek, na podstawie których stwierdzono naruszenie wymagań ochrony środowiska, ponoszą jednostki organizacyjne lub osoby fizyczne, których działalność jest źródłem naruszania tych wymagań.
 
-1a. Koszty oszacowania wielkości emisji z instalacji albo z operacji lotniczej, o którym mowa w ustawie z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych, ponosi prowadzący instalację albo operator statku powietrznego.
+1a. Koszty oszacowania wielkości emisji z instalacji, z operacji lotniczej, z operacji CORSIA albo skutków innych niż emisja dwutlenku węgla (CO ), o którym mowa w ustawie z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych, ponosi prowadzący instalację, operator statku powietrznego albo operator CORSIA.
 
-2. Wysokość kosztów, o których mowa w ust. 1 i 1a, ustala, w drodze decyzji, organ Inspekcji Ochrony Środowiska stwierdzający naruszenie wymagań ochrony środowiska albo dokonujący oszacowania wielkości emisji z instalacji albo z operacji lotniczej.
+2. Wysokość kosztów, o których mowa w ust. 1 i 1a, ustala, w drodze decyzji, organ Inspekcji Ochrony Środowiska stwierdzający naruszenie wymagań ochrony środowiska albo dokonujący oszacowania wielkości emisji z instalacji, z operacji lotniczej, z operacji CORSIA albo skutków innych niż emisja dwutlenku węgla (CO ).
 
 3. Minister właściwy do spraw klimatu, w porozumieniu z ministrem właściwym do spraw finansów publicznych, kierując się potrzebą zapewnienia proporcjonalności kosztów, określi, w drodze rozporządzenia, warunki i sposób ustalania kosztów ponoszonych w związku z prowadzeniem:
 
 - **1)** kontroli przestrzegania wymagań ochrony środowiska;
 - **2)** (uchylony)
-- **3)** szacowania wielkości emisji z instalacji albo z operacji lotniczej, o którym mowa w ustawie z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych.
+- **3)** szacowania wielkości emisji z instalacji, z operacji lotniczej, z operacji CORSIA albo skutków innych niż emisja dwutlenku węgla (CO ), o którym mowa w ustawie z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych.
 
 **Art. 18a.** (uchylony)
 

@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1995-02-03 |
 | Data wydania | 1995-02-22 |
-| Ostatnia zmiana | 2026-07-01 |
+| Ostatnia zmiana | 2026-09-14 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19950160078) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1995/78/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -145,7 +145,7 @@ source: pdf
 
 2a. Nie wymaga uzyskania zgody ministra właściwego do spraw rozwoju wsi przeznaczenie na cele nierolnicze i nieleśne gruntów rolnych stanowiących użytki rolne klas I–III położonych na obszarze uzupełnienia zabudowy w rozumieniu przepisów o planowaniu i zagospodarowaniu przestrzennym.
 
-3. Wyrażenie zgody, o której mowa w ust. 2 pkt 1, 2 i 5, następuje na wniosek wójta (burmistrza, prezydenta miasta). Do wniosku dotyczącego gruntów leśnych stanowiących własność Skarbu Państwa wójt (burmistrz, prezydent miasta) dołącza opinię dyrektora regionalnej dyrekcji Lasów Państwowych, a w odniesieniu do gruntów parków narodowych – opinię dyrektora parku. <Termin na wyrażenie zgody wynosi 60 dni od dnia otrzymania wniosku. Brak wyrażenia zgody albo odmowy wyrażenia zgody w tym terminie uważa się za równoznaczny z wyrażeniem zgody.> 3a. Stroną w postępowaniu, o którym mowa w ust. 2, jest wójt (burmistrz, prezydent miasta).
+3. Wyrażenie zgody, o której mowa w ust. 2 pkt 1, 2 i 5, następuje na wniosek wójta (burmistrza, prezydenta miasta). Do wniosku dotyczącego gruntów leśnych stanowiących własność Skarbu Państwa wójt (burmistrz, prezydent miasta) dołącza opinię dyrektora regionalnej dyrekcji Lasów Państwowych, a w odniesieniu do gruntów parków narodowych – opinię dyrektora parku. <Termin na wyrażenie zgody wynosi 120 dni od dnia otrzymania wniosku. Brak wyrażenia zgody albo odmowy wyrażenia zgody w tym terminie uważa się za równoznaczny z wyrażeniem zgody.> 3a. Stroną w postępowaniu, o którym mowa w ust. 2, jest wójt (burmistrz, prezydent miasta).
 
 4. Do wniosku dotyczącego gruntów, o których mowa w ust. 2 pkt 1 i 2, marszałek województwa dołącza swoją opinię i przekazuje wniosek odpowiedniemu ministrowi w terminie do 30 dni od chwili złożenia wniosku przez wójta (burmistrza, prezydenta miasta).
 
@@ -364,7 +364,7 @@ source: pdf
 
 1. Osoba powodująca utratę albo ograniczenie wartości użytkowej gruntów jest obowiązana do ich rekultywacji na własny koszt.
 
-2. Rekultywacji na cele rolnicze gruntów rolnych, zdewastowanych lub zdegradowanych przez nieustalone osoby, w wyniku klęsk żywiołowych lub ruchów masowych ziemi, dokonuje właściwy organ wymieniony w art. 5, przy wykorzystaniu środków budżetu województwa, o których mowa w art. 22b ust. 1, a rekultywacji gruntów leśnych i gruntów przeznaczonych do zalesienia – przy wykorzystaniu środków pochodzących z budżetu państwa, na zasadach określonych w przepisach o lasach.
+2. Rekultywacji na cele rolnicze gruntów rolnych, zdewastowanych lub zdegradowanych przez nieustalone osoby, w wyniku klęsk żywiołowych lub ruchów masowych ziemi, dokonuje właściwy organ wymieniony w art. 5, przy wykorzystaniu środków budżetu województwa, o których mowa w art. 22b ust. 1, lub środków pochodzących z budżetu państwa z rezerwy celowej przeznaczonej na przeciwdziałanie klęskom żywiołowym i usuwanie ich skutków, a rekultywacji gruntów leśnych i gruntów przeznaczonych do zalesienia – przy wykorzystaniu środków pochodzących z budżetu państwa, na zasadach określonych w przepisach o lasach.
 
 2a. Rekultywacji na cele inne niż wymienione w ust. 2 pozostałych gruntów zdewastowanych lub zdegradowanych przez nieustalone osoby, w wyniku klęsk żywiołowych lub ruchów masowych ziemi, dokonuje właściwy organ wymieniony w art. 5, przy wykorzystaniu środków pochodzących z budżetu państwa lub środków osób zainteresowanych prowadzeniem działalności na zrekultywowanych gruntach.
 
@@ -376,24 +376,58 @@ source: pdf
 
 6. W przypadku zmiany osoby zobowiązanej do rekultywacji gruntów, w drodze decyzji właściwego organu wymienionego w art. 5, następuje przekazanie praw i obowiązków wynikających z wcześniej wydanych decyzji.
 
+7. W przypadku gruntów zdewastowanych lub gruntów zdegradowanych w wyniku klęsk żywiołowych lub ruchów masowych ziemi rekultywacji tych gruntów może dokonać właściciel tych gruntów, zgodnie z decyzją, o której mowa w art. 22 ust. 1, w której określa się również zakres rzeczowy i kosztorys prac rekultywacyjnych.
+
+8. Właściciel gruntów, który dokonuje rekultywacji na podstawie ust. 7, zgłasza staroście zakończenie rekultywacji w terminie 30 dni od dnia jej zakończenia.
+
+9. Decyzja o uznaniu rekultywacji za zakończoną stanowi podstawę przeprowadzenia gleboznawczej klasyfikacji gruntów.
+
+10. W przypadku niedokonania rekultywacji w terminie określonym w decyzji, o której mowa w art. 22 ust. 1, lub wykorzystania środków niezgodnie z przeznaczeniem, pobrania ich nienależnie albo pobrania ich w nadmiernej wysokości, starosta, w drodze decyzji, określa kwotę środków podlegających zwrotowi oraz termin ich zwrotu.
+
+11. Do zwrotu środków, o którym mowa w ust. 10, w tym do ustalania kwoty środków wykorzystanych niezgodnie z przeznaczeniem, pobranych nienależnie albo pobranych w nadmiernej wysokości oraz naliczania odsetek, stosuje się odpowiednio przepisy ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, z późn. zm. ) dotyczące zwrotu dotacji.
+
 **Art. 21.** Na terenach przewidywanego osiadania gruntów na skutek działalności górniczej zakład przemysłowy, na wniosek właściciela, rozpoczyna rekultywację przed wystąpieniem degradacji gruntów.
 
 **Art. 22.**
 
-1. Decyzje w sprawach rekultywacji i zagospodarowania określają:
+1. Decyzja o ustaleniu kierunku rekultywacji zawiera:
 
-- **1)** stopień ograniczenia lub utraty wartości użytkowej gruntów, ustalony na podstawie opinii, o których mowa w art. 28 ust. 5;
-- **2)** osobę obowiązaną do rekultywacji gruntów;
-- **3)** kierunek i termin wykonania rekultywacji gruntów;
-- **4)** uznanie rekultywacji gruntów za zakończoną.
+- **1)** imię i nazwisko albo nazwę podmiotu obowiązanego do przeprowadzenia rekultywacji;
+- **2)** wskazanie granic obszaru wymagającego podjęcia rekultywacji przez podanie:
+    - **a)** identyfikatora lub numeru działki ewidencyjnej lub działek ewidencyjnych, na których obszarze jest wymagane podjęcie rekultywacji, wraz z podaniem nazwy i numeru obrębu ewidencyjnego i nazwy miejscowości,
+    - **b)** powierzchni wymagającej podjęcia rekultywacji dla każdej działki ewidencyjnej lub działek ewidencyjnych;
 
-2. W sprawach, o których mowa w ust. 1, decyzje wydaje starosta, po zasięgnięciu opinii:
+- **3)** ustalenie kierunku i harmonogramu wykonania rekultywacji gruntów, biorąc pod uwagę przedłożoną dokumentację rekultywacji gruntów;
+- **4)** wskazanie sposobu przeprowadzenia rekultywacji wraz ze wskazaniem stopnia ograniczenia lub utraty wartości użytkowej gruntów, ustalonego na podstawie opinii, o których mowa w art. 28 ust. 5.
+
+2. Decyzja o uznaniu rekultywacji za zakończoną zawiera:
+
+- **1)** ocenę przeprowadzenia rekultywacji na podstawie przedłożonej dokumentacji rekultywacji gruntów;
+- **2)** wskazanie granic obszaru, na którym została zakończona rekultywacja, przez podanie:
+    - **a)** identyfikatora lub numeru działki ewidencyjnej lub działek ewidencyjnych, na których obszarze została zakończona rekultywacja, wraz z podaniem nazwy i numeru obrębu ewidencyjnego i nazwy miejscowości,
+    - **b)** powierzchni, na której została zakończona rekultywacja, dla każdej działki ewidencyjnej lub działek ewidencyjnych;
+
+- **3)** stwierdzenie, czy rekultywacja została przeprowadzona w kierunku zgodnym z ustaleniami zawartymi w decyzji o ustaleniu kierunku rekultywacji;
+- **4)** datę uznania rekultywacji za zakończoną oraz wskazanie, czy została ona przeprowadzona przez podmiot wskazany w decyzji o ustaleniu kierunku rekultywacji;
+- **5)** potwierdzenie odtworzenia warstwy gleby o właściwym składzie chemicznym i fizycznym, a w przypadku rekultywacji w kierunku leśnym – także wykonania nasadzeń gatunkami lasotwórczymi, zgodnie z przedłożoną dokumentacją rekultywacji gruntów.
+
+3. Wskazanie granic obszaru wymagającego podjęcia rekultywacji i obszaru, na którym została zakończona rekultywacja, następuje na mapie sytuacyjno-wysokościowej, z oznaczeniem terenu objętego rekultywacją i wskazaniem poszczególnych kierunków rekultywacji.
+
+4. Decyzje, o których mowa w ust. 1 i 2, wydaje starosta, po zasięgnięciu opinii:
 
 - **1)** dyrektora właściwego terenowo okręgowego urzędu górniczego – w odniesieniu do działalności górniczej;
-- **2)** dyrektora regionalnej dyrekcji Lasów Państwowych lub dyrektora parku narodowego – w odniesieniu do gruntów o projektowanym leśnym kierunku rekultywacji;
+- **2)** dyrektora regionalnej dyrekcji Lasów Państwowych lub dyrektora parku narodowego – w odniesieniu do rekultywacji prowadzonej na gruntach leśnych wyłączonych z produkcji lub na gruntach o projektowanym leśnym kierunku rekultywacji;
 - **3)** wójta (burmistrza, prezydenta miasta).
 
-3. Osoby obowiązane do rekultywacji gruntów zawiadamiają organ, o którym mowa w ust. 2, w terminie do dnia 28 lutego każdego roku o powstałych w ubiegłym roku zmianach w zakresie gruntów podlegających rekultywacji.
+5. Wydanie opinii, o której mowa w ust. 4, następuje w drodze postanowienia, na które służy stronie zażalenie.
+
+6. Niewydanie przez organy, o których mowa w ust. 4, opinii w terminie 30 dni od dnia wpłynięcia wniosku o jej wydanie traktuje się jako brak zastrzeżeń.
+
+7. Podmioty obowiązane do rekultywacji gruntów zawiadamiają organy, o których mowa w ust. 4, w terminie do dnia 28 lutego każdego roku, o powstałych w ubiegłym roku zmianach w zakresie gruntów podlegających rekultywacji.
+
+8. Podmioty obowiązane do rekultywacji gruntów sporządzają dokumentację rekultywacji gruntów na potrzeby wydania decyzji, o których mowa w ust. 1 i 2.
+
+9. Minister właściwy do spraw środowiska w porozumieniu z ministrem właściwym do spraw rozwoju wsi oraz ministrem właściwym do spraw klimatu określi, w drodze rozporządzenia, elementy dokumentacji rekultywacji gruntów, mając na względzie zapewnienie, aby ta dokumentacja zawierała elementy niezbędne do właściwego określenia kierunku, zakresu i sposobu przeprowadzenia rekultywacji.
 
 **Art. 22a.**
 
@@ -456,7 +490,8 @@ source: pdf
 - **2)** wglądu do dokumentów oraz żądania sporządzenia ich odpisów;
 - **3)** sprawdzania tożsamości osób w związku z prowadzoną kontrolą;
 - **4)** żądania wyjaśnień i zasięgania informacji;
-- **5)** pobierania próbek gleby lub roślin do analizy.
+- **5)** pobierania próbek gleby lub roślin do analizy;
+- **6)** wykonywania pomiarów geodezyjnych oraz dokumentowania stanu faktycznego.
 
 3. Kontrolę stosowania przepisów ustawy w odniesieniu do gruntów użytkowanych na cele obronności lub bezpieczeństwa państwa można przeprowadzać po uprzednim uzgodnieniu jej zakresu z jednostką nadrzędną użytkownika tych gruntów.
 
@@ -493,11 +528,13 @@ source: pdf
 - **1)** w art. 12 ust. 7 w odniesieniu do gruntów rolnych klas I–IV;
 - **2)** w art. 12 ust. 11 w odniesieniu do gruntów leśnych. Opłaty te uiszcza się do czasu wykonania obowiązku rekultywacji.
 
-5. Rozmiar ograniczenia wartości użytkowej gruntów ustala się na podstawie dwóch odrębnych opinii rzeczoznawców.
+5. Stopień ograniczenia wartości użytkowej gruntów ustala się na podstawie dwóch odrębnych opinii rzeczoznawców posiadających wiedzę i doświadczenie z zakresu gleboznawstwa, klasyfikacji gruntów oraz bonitacji gleb.
+
+5a. W przypadku gruntów zdewastowanych lub gruntów zdegradowanych w wyniku klęsk żywiołowych lub ruchów masowych ziemi stopień ograniczenia lub utraty wartości użytkowej gruntów ustala się na podstawie jednej opinii, o której mowa w ust. 5.
 
 6. W razie ograniczenia wartości użytkowej gruntów w wyniku zasadzenia drzew przydrożnych, nie pobiera się opłat, o których mowa w ust. 4.
 
-7. Przepisy ust. 1–5 stosuje się odpowiednio w odniesieniu do gruntów leśnych, z tym że decyzję wydaje dyrektor regionalnej dyrekcji Lasów Państwowych, a w parkach narodowych dyrektor parku.
+7. Przepisy ust. 1–5a stosuje się odpowiednio w odniesieniu do gruntów leśnych, z tym że decyzję wydaje dyrektor regionalnej dyrekcji Lasów Państwowych, a w parkach narodowych dyrektor parku.
 
 8. Opłaty, o których mowa w ust. 1–4, stosuje się niezależnie od kar przewidzianych w przepisach o ochronie środowiska oraz innych obowiązujących przepisach.
 

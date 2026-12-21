@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1984-11-15 |
 | Data wydania | 1984-11-28 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-08-03 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19840530272) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1984/272/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -143,7 +143,7 @@ source: pdf
 
 5. W odniesieniu do gminnego regularnego przewozu osób oraz przewozów osób i bagażu taksówkami przepisy porządkowe określa rada gminy, a na terenie miasta stołecznego Warszawy – Rada miasta stołecznego Warszawy.
 
-6. W odniesieniu do powiatowego regularnego przewozu osób przepisy porządkowe określa rada powiatu, a w odniesieniu do wojewódzkiego regularnego przewozu osób – sejmik województwa.
+6. W odniesieniu do powiatowego regularnego przewozu osób przepisy porządkowe określa rada powiatu, a w odniesieniu do wojewódzkiego regularnego przewozu osób – sejmik województwa, a w odniesieniu do metropolitalnego regularnego przewozu osób – zgromadzenie związku metropolitalnego.
 
 7. Rada gminy (Rada miasta stołecznego Warszawy) może wprowadzić obowiązek stosowania dodatkowych oznaczeń i dodatkowego wyposażenia technicznego w odniesieniu do taksówek.
 
@@ -160,7 +160,9 @@ source: pdf
 
 3. Na bilecie mogą być umieszczane inne informacje, w tym dane osobowe pasażera, jeżeli jest to niezbędne dla przewoźnika lub organizatora w regularnym przewozie osób.
 
-4. Dane i informacje, o których mowa w ust. 2 i 3, zapisywane są w pamięci elektronicznej biletu, jeżeli bilet ma formę elektroniczną.
+4. Dane i informacje, o których mowa w ust. 2 i 3, są zapisywane w pamięci elektronicznej biletu lub w systemie informatycznym realizującym sprzedaż on-line, jeżeli bilet ma formę elektroniczną.
+
+5. Jeżeli przewoźnik wprowadził rozwiązania taryfowo-techniczne, które umożliwiają ustalenie za pomocą środków technicznych danych, o których mowa w ust. 2, w trakcie podróży lub po jej zakończeniu, dopuszcza się zmianę tych danych, w tym wielokrotną, w toku realizacji umowy przewozowej, a także wystawienie biletu po zakończeniu podróży.
 
 **Art. 17.**
 
@@ -328,7 +330,7 @@ source: pdf
 
 - **2)** sposób ustalania wysokości przysługującej przewoźnikowi opłaty manipulacyjnej, mając na uwadze ponoszone koszty czynności związanych ze zwrotem lub umorzeniem opłaty dodatkowej.
 
-2. W odniesieniu do gminnego, powiatowego i wojewódzkiego regularnego przewozu osób, przepisy, o których mowa w ust. 1, określają odpowiednio rada gminy, rada powiatu albo sejmik województwa, a w mieście stołecznym Warszawie – Rada miasta stołecznego Warszawy.
+2. W odniesieniu do gminnego, powiatowego, wojewódzkiego lub metropolitalnego regularnego przewozu osób przepisy, o których mowa w ust. 1, określają odpowiednio rada gminy, rada powiatu, sejmik województwa albo zgromadzenie związku metropolitalnego, a w mieście stołecznym Warszawie – Rada miasta stołecznego Warszawy.
 
 #### Rozdział 3 Przewóz przesyłek towarowych
 

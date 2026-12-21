@@ -2,15 +2,14 @@
 
 Akty prawne z dziedziny: **Prawo pracy**.
 
-Łącznie: **62** aktów
+Łącznie: **61** aktów
 
 | Akt | Tytuł | Typ | Status | Orzecznictwo |
 |-----|-------|-----|--------|:---:|
 | [WDU20260000549](WDU20260000549/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 kwietnia  | Obwieszczenie | obowiązujący |  |
 | [WDU20260000025](WDU20260000025/index.md) | Ustawa z dnia 4 grudnia 2025 r. o zmianie ustawy - Kodeks pracy oraz ustawy | Ustawa | obowiązujący |  |
 | [WDU20250001423](WDU20250001423/index.md) | Ustawa z dnia 26 września 2025 r. o zmianie ustawy - Kodeks pracy oraz niek | Ustawa | obowiązujący |  |
-| [WDU20250000807](WDU20250000807/index.md) | Ustawa z dnia 4 czerwca 2025 r. o zmianie ustawy - Kodeks pracy | Ustawa | obowiązujący |  |
-| [WDU20250000277](WDU20250000277/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 14 lutego 20 | Obwieszczenie | obowiązujący |  |
+| [WDU20250000807](WDU20250000807/index.md) | Ustawa z dnia 4 czerwca 2025 r. o zmianie ustawy - Kodeks pracy | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20240001871](WDU20240001871/index.md) | Ustawa z dnia 6 grudnia 2024 r. o zmianie ustawy - Kodeks pracy oraz niektó | Ustawa | obowiązujący |  |
 | [WDU20240000908](WDU20240000908/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 14 czerwca 2 | Obwieszczenie | obowiązujący |  |
 | [WDU20240000878](WDU20240000878/index.md) | Ustawa z dnia 23 maja 2024 r. o zmianie ustawy - Kodeks pracy | Ustawa | akt objęty tekstem jednolitym |  |
@@ -69,4 +68,4 @@ Akty prawne z dziedziny: **Prawo pracy**.
 | [WDU19740240142](WDU19740240142/index.md) | Ustawa z dnia 26 czerwca 1974 r. - Przepisy wprowadzające Kodeks pracy. | Ustawa | obowiązujący | [tak](WDU19740240142/orzecznictwo.md) |
 | [WDU19740240141](WDU19740240141/index.md) | Ustawa z dnia 26 czerwca 1974 r. Kodeks pracy. | Ustawa | akt posiada tekst jednolity | [tak](WDU19740240141/orzecznictwo.md) |
 
-*62 aktów • [← Powrót do spisu głównego](../README.md)*
+*61 aktów • [← Powrót do spisu głównego](../README.md)*

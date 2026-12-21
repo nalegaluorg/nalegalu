@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2011-01-05 |
 | Data wydania | 2011-02-10 |
-| Ostatnia zmiana | 2026-06-09 |
+| Ostatnia zmiana | 2026-11-20 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20110300151) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2011/151/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -764,6 +764,7 @@ source: pdf
 1. Szkolenie osoby ubiegającej się o uzyskanie uprawnienia do kierowania motorowerem lub pojazdem silnikowym w formie kursu, z zastrzeżeniem ust. 3, jest prowadzone przez:
 
 - **1)** ośrodek szkolenia kierowców – jednostkę organizacyjną przedsiębiorcy wpisanego do rejestru przedsiębiorców prowadzących ośrodek szkolenia kierowców;
+- **1a)** branżowe centrum umiejętności w rozumieniu art. 4 pkt 30a ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe, prowadzące działalność w dziedzinie zawodowej transport drogowy, spedycja, logistyka, diagnostyka i naprawa pojazdów, elektromobilność lub przemysł motoryzacyjny, o których mowa w przepisach wydanych na podstawie art. 46c ust. 1 tej ustawy;
 - **2)** jednostkę wojskową – w zakresie szkolenia żołnierzy na potrzeby Sił Zbrojnych Rzeczypospolitej Polskiej;
 - **3)** jednostkę organizacyjną służb podległych ministrowi właściwemu do spraw wewnętrznych lub nadzorowanych przez tego ministra – w zakresie szkolenia osób na potrzeby tych służb oraz strażaków ratowników ochotniczej straży pożarnej, na zasadach określonych w ustawie z dnia 17 grudnia 2021 r. o ochotniczych strażach pożarnych (Dz. U. z 2025 r. poz. 244 i 900).
 
@@ -792,6 +793,8 @@ source: pdf
 
 - **1)** nauki jazdy przeprowadzanej w ruchu miejskim oraz w ruchu poza obszarem zabudowanym – dla szkolenia w zakresie uzyskiwania uprawnień do prowadzenia motoroweru lub pojazdu silnikowego dowolnej kategorii prawa jazdy;
 - **2)** nauki jazdy przeprowadzanej na placu manewrowym – dla szkolenia w zakresie uprawnień prawa jazdy kategorii B+E, C1, C1+E, C, C+E, D1, D1+E, D lub D+E.
+
+**Art. 26a.** W przypadku branżowego centrum umiejętności, o którym mowa w art. 26 ust. 1 pkt 1a, obowiązki kierownika podmiotu prowadzącego szkolenie, o których mowa w art. 23 ust. 4 oraz art. 27 ust. 2 i 5, wykonuje dyrektor tego branżowego centrum umiejętności.
 
 **Art. 27.**
 
@@ -914,7 +917,9 @@ source: pdf
 
 2. Szkoła może prowadzić szkolenie w zakresie określonym w art. 26 ust. 3 po spełnieniu wymagań, o których mowa w art. 28 ust. 2 pkt 1–3.
 
-3. Podmioty, o których mowa w ust. 1 i 2, są obowiązane przekazywać staroście właściwemu ze względu na siedzibę jednostki lub szkoły informacje w formie pisemnej:
+2a. Branżowe centrum umiejętności, o którym mowa w art. 26 ust. 1 pkt 1a, może prowadzić szkolenie osoby ubiegającej się o uzyskanie uprawnienia do kierowania motorowerem lub pojazdem silnikowym w formie kursu, po spełnieniu wymagań, o których mowa w art. 28 ust. 2 pkt 1–3.
+
+3. Podmioty, o których mowa w ust. 1–2a, są obowiązane przekazywać staroście właściwemu ze względu na siedzibę jednostki lub szkoły informacje w formie pisemnej:
 
 - **1)** o podjęciu działalności w zakresie szkolenia osób ubiegających się o uzyskanie uprawnień do kierowania pojazdami silnikowymi oraz dane, o których mowa w art. 30 ust. 2 – najpóźniej do dnia rozpoczęcia prowadzenia zajęć;
 - **2)** o zmianie danych, o których mowa w art. 30 ust. 2 – w terminie 14 dni od dnia ich zmiany;
@@ -946,7 +951,7 @@ source: pdf
 
 3. Starosta, o którym mowa w art. 29 ust. 3 i 5, wpisuje do ewidencji:
 
-- **1)** jednostkę wojskową, jednostkę organizacyjną służb podległych lub nadzorowanych przez ministra właściwego do spraw wewnętrznych oraz szkołę po otrzymaniu informacji, o której mowa w art. 29 ust. 3 pkt 1,
+- **1)** jednostkę wojskową, jednostkę organizacyjną służb podległych lub nadzorowanych przez ministra właściwego do spraw wewnętrznych, szkołę oraz branżowe centrum umiejętności, o którym mowa w art. 26 ust. 1 pkt 1a, po otrzymaniu informacji, o której mowa w art. 29 ust. 3 pkt 1;
 - **2)** podmiot wykonujący przewozy tramwajem po otrzymaniu wniosku o wpis do ewidencji, o którym mowa w art. 29 ust. 4 pkt 2, i po sprawdzeniu danych w nim zawartych – nadając im numery ewidencyjne oraz zawiadamiając je o nadanym numerze.
 
 4. Starosta odmawia wpisu podmiotu wykonującego przewozy tramwajem do ewidencji, jeżeli dane zawarte we wniosku nie odpowiadają stanowi faktycznemu.
@@ -1482,7 +1487,9 @@ source: pdf
 
 3. Nadzór nad szkołą, dla której podstawa programowa kształcenia w zawodzie szkolnictwa branżowego, o której mowa w przepisach wydanych na podstawie art. 46 ust. 1 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe, przewiduje przygotowanie do uzyskania umiejętności kierowania pojazdem silnikowym lub szkołą realizującą to szkolenie dla uczniów (słuchaczy) w ramach dodatkowych umiejętności zawodowych w zakresie wybranych zawodów, o których mowa w przepisach wydanych na podstawie art. 46 ust. 1 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe, lub szkołą, dla której podstawa programowa kształcenia ogólnego przewiduje uzyskanie karty rowerowej, sprawuje organ właściwy do wykonywania nadzoru pedagogicznego.
 
-4. Jednostka organizacyjna albo organ, o których mowa w ust. 1–3, w ramach nadzoru:
+3a. Nadzór nad szkoleniem osób ubiegających się o uzyskanie uprawnień do kierowania pojazdami, prowadzonym przez branżowe centrum umiejętności, o którym mowa w art. 26 ust. 1 pkt 1a, sprawuje starosta właściwy ze względu na siedzibę tego podmiotu.
+
+4. Jednostka organizacyjna albo organ, o których mowa w ust. 1–3a, w ramach nadzoru:
 
 - **1)** rozpatruje skargi dotyczące szkolenia;
 - **2)** przeprowadza kontrolę szkolenia;
@@ -1598,7 +1605,7 @@ source: pdf
 
 4a. Egzamin państwowy w zakresie prawa jazdy kategorii AM, A1, A2, A, B1 lub B może być także przeprowadzany w mieście niespełniającym warunków, o których mowa w ust. 4, wskazanym przez sejmik województwa na wniosek marszałka województwa.
 
-4b. Egzamin państwowy w zakresie prawa jazdy kategorii C, C+E, T, w części, o której mowa w ust. 3, może być także przeprowadzany poza granicami administracyjnymi miasta, o którym mowa w ust. 4.
+4b. Egzamin państwowy w zakresie prawa jazdy kategorii C, C+E, T, w części, o której mowa w ust. 3 pkt 1b, może być także przeprowadzany poza granicami administracyjnymi miasta, o którym mowa w ust. 4.
 
 5. Część praktyczna egzaminu państwowego w zakresie uzyskania uprawnienia do kierowania tramwajem jest przeprowadzana:
 
@@ -2323,8 +2330,8 @@ source: pdf
 
 - **1)** kandydat na instruktora i instruktor – w celu ustalenia istnienia lub braku przeciwwskazań do wykonywania czynności instruktora;
 - **2)** kandydat na egzaminatora i egzaminator – w celu ustalenia istnienia lub braku przeciwwskazań do wykonywania czynności egzaminatora;
-- **3)** kandydat do szkoły ponadpodstawowej lub uczeń szkoły ponadpodstawowej, prowadzącej kształcenie w zawodzie, dla którego podstawa programowa kształcenia w zawodzie szkolnictwa branżowego, o której mowa w przepisach wydanych na podstawie art. 46 ust. 1 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe, przewiduje przygotowanie do uzyskania umiejętności kierowania pojazdem silnikowym w zakresie prawa jazdy kategorii C lub C+E;
-- **4)** kandydat na kwalifikacyjny kurs zawodowy lub słuchacz kwalifikacyjnego kursu zawodowego, w zakresie kwalifikacji wyodrębnionej w zawodzie, dla której podstawa programowa kształcenia w zawodzie szkolnictwa branżowego, o której mowa w przepisach wydanych na podstawie art. 46 ust. 1 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe przewiduje przygotowanie do uzyskania umiejętności kierowania pojazdem silnikowym w zakresie prawa jazdy kategorii C lub C+E.
+- **3)** kandydat do szkoły ponadpodstawowej lub uczeń szkoły ponadpodstawowej, prowadzącej kształcenie w zawodzie, dla którego podstawa programowa kształcenia w zawodzie szkolnictwa branżowego, o której mowa w przepisach wydanych na podstawie art. 46 ust. 1 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe, przewiduje przygotowanie do uzyskania umiejętności kierowania pojazdem silnikowym w zakresie prawa jazdy kategorii C, C+E lub D;
+- **4)** kandydat na kwalifikacyjny kurs zawodowy lub słuchacz kwalifikacyjnego kursu zawodowego, w zakresie kwalifikacji wyodrębnionej w zawodzie, dla której podstawa programowa kształcenia w zawodzie szkolnictwa branżowego, o której mowa w przepisach wydanych na podstawie art. 46 ust. 1 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe przewiduje przygotowanie do uzyskania umiejętności kierowania pojazdem silnikowym w zakresie prawa jazdy kategorii C, C+E lub D.
 
 3. Badanie, o którym mowa w ust. 1 pkt 1 lit. a i pkt 2, przeprowadza się w zakresie:
 
@@ -2364,7 +2371,7 @@ source: pdf
 
 6. Badanie psychologiczne w zakresie psychologii transportu kandydatów i uczniów, o których mowa w art. 82 ust. 2 pkt 3, jest finansowane przez organ prowadzący szkołę w rozumieniu art. 4 pkt 16 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe.
 
-7. Badanie psychologiczne w zakresie psychologii transportu przeprowadzane dla kandydatów i uczniów, o których mowa w art. 82 ust. 2 pkt 3, nie może być podstawą do wydania prawa jazdy.
+7. Badanie psychologiczne w zakresie psychologii transportu przeprowadzane dla kandydatów i uczniów, o których mowa w art. 82 ust. 2 pkt 3, nie może być podstawą do wydania prawa jazdy. Przepis ten nie dotyczy kandydatów i uczniów szkoły ponadpodstawowej w zakresie uzyskania umiejętności kierowania pojazdem silnikowym w zakresie prawa jazdy kategorii D.
 
 **Art. 83a.** Skierowanie na badanie psychologiczne w zakresie psychologii transportu dla kandydatów i uczniów, o których mowa art. 82 ust. 2 pkt 3, wydaje dyrektor szkoły.
 
@@ -2656,7 +2663,7 @@ source: pdf
 
 **Art. 93a.**
 
-1. W przypadku osoby, która uzyskała prawo jazdy, o którym mowa w art. 91 ust. 3 pkt 3 lit. a, która w okresie od dnia wydania zagranicznego prawa jazdy do dnia wydania krajowego prawa jazdy przekroczyła liczbę 12 punktów za naruszenie przepisów ruchu drogowego, jest obowiązana ukończyć praktyczne szkolenie w zakresie zagrożeń w ruchu drogowym przed upływem 3 miesięcy od daty wydania krajowego prawa jazdy. Przepis art. 91 ust. 7 stosuje się odpowiednio.
+1. W przypadku osoby, która uzyskała prawo jazdy, o którym mowa w art. 91 ust. 3 pkt 3 lit. a, która w okresie od dnia wydania zagranicznego prawa jazdy do dnia wydania krajowego prawa jazdy przekroczyła liczbę 12 punktów za naruszenie przepisów ruchu drogowego, jest obowiązana ukończyć praktyczne szkolenie w zakresie zagrożeń w ruchu drogowym, o którym mowa w art. 91 ust. 6, przed upływem 3 miesięcy od daty wydania krajowego prawa jazdy. Przepis art. 91 ust. 7 stosuje się odpowiednio.
 
 2. Informację o obowiązku ukończenia praktycznego szkolenia w zakresie zagrożeń w ruchu drogowym, po sprawdzeniu w centralnej ewidencji kierowców informacji o przypisanych punktach za naruszenie przepisów ruchu drogowego, stwierdzonych prawomocnym rozstrzygnięciem, starosta przesyła osobie, o której mowa w ust. 1, niezwłocznie, nie później niż w dniu odbioru prawa jazdy.
 
@@ -2831,7 +2838,9 @@ source: pdf
 
 - **1)** skutków wypadków drogowych;
 - **2)** wpływu alkoholu lub środka działającego podobnie do alkoholu na funkcje percepcyjne kierującego oraz na podejmowane przez niego decyzje w ruchu drogowym;
-- **3)** psychologicznych aspektów kierowania pojazdem i uczestnictwa w ruchu drogowym. [4. Kursy reedukacyjne, o których mowa w ust. 2 i 3, prowadzone są przez osoby posiadające odpowiednią specjalistyczną wiedzę w tym zakresie.] <4. Kursy reedukacyjne, o których mowa w ust. 2 i 3, są prowadzone, z wyłączeniem możliwości odbycia szkolenia z wykorzystaniem środków porozumiewania się na odległość, przez osoby posiadające odpowiednią specjalistyczną wiedzę w tym zakresie.>
+- **3)** psychologicznych aspektów kierowania pojazdem i uczestnictwa w ruchu drogowym.
+
+4. Kursy reedukacyjne, o których mowa w ust. 2 i 3, są prowadzone, z wyłączeniem możliwości odbycia szkolenia z wykorzystaniem środków porozumiewania się na odległość, przez osoby posiadające odpowiednią specjalistyczną wiedzę w tym zakresie.
 
 5. Wojewódzki ośrodek ruchu drogowego wydaje zaświadczenie o ukończeniu kursu reedukacyjnego kierowcy, który uczestniczył we wszystkich przewidzianych w programie zajęciach.
 
@@ -2877,28 +2886,30 @@ source: pdf
     - **d)** jeżeli tachograf został odłączony;
 
 - **8)** osoba, której cofnięto świadectwo kwalifikacji zawodowej, nie wymieniła w terminie 60 dni prawa jazdy, w którym unieważniono wpis kodu 95,
-- **9)** kierujący pojazdem silnikowym lub motorowerem celowo kierował pojazdem w sposób powodujący poślizg kół (drift) lub powodujący utratę styczności z nawierzchnią chociażby jednego z kół pojazdu, z wyłączeniem kół na osiach podnoszonych w pojazdach kategorii N2, N3 i M3.
+- **9)** kierujący pojazdem silnikowym lub motorowerem celowo kierował pojazdem w sposób powodujący poślizg kół (drift) lub powodujący utratę styczności z nawierzchnią chociażby jednego z kół pojazdu, z wyłączeniem kół na osiach podnoszonych w pojazdach kategorii N2, N3 i M3;
+- **10)** kierujący pojazdem objeżdżał opuszczone zapory lub półzapory na przejeździe kolejowym, wjechał na przejazd kolejowy, jeżeli opuszczanie zapór lub półzapór zostało rozpoczęte lub podnoszenie ich nie zostało zakończone oraz wjechał na przejazd kolejowy za sygnalizator lub za inne urządzenie nadające sygnały, przy sygnale czerwonym, czerwonym migającym lub dwóch na przemian migających sygnałach czerwonych;
+- **11)** kierujący pojazdem wjechał na przejazd kolejowy, jeżeli po jego drugiej stronie nie było miejsca do kontynuowania jazdy.
 
 1a. Przepisu ust. 1 pkt 5 nie stosuje się, jeżeli liczba przewożonych osób w sposób, o którym mowa w tym przepisie, nie przekracza:
 
 - **1)** 5 – w przypadku przewożenia ich autobusem;
 - **2)** 2 – w przypadku przewożenia ich samochodem osobowym, samochodem ciężarowym lub w przyczepie ciągniętej przez ciągnik rolniczy lub pojazd wolnobieżny. 1aa. Przepisów ust. 1 pkt 4 i 5 nie stosuje się, jeżeli kierujący pojazdem dopuścił się co najmniej jednego z naruszeń, o których mowa w tych przepisach, działając w celu uchylenia bezpośredniego niebezpieczeństwa grożącego dobru chronionemu prawem, jeżeli niebezpieczeństwa tego nie można było uniknąć inaczej, a poświęcone dobro w postaci bezpieczeństwa na drodze przedstawiało wartość niższą od dobra ratowanego.
 
-1b. Administrator danych i informacji zgromadzonych w centralnej ewidencji kierowców przekazuje staroście informacje w przypadkach, o których mowa w ust. 1 pkt 1a, 2, 4, 5, 7 i 9, będące podstawą wydania decyzji administracyjnej o zatrzymaniu prawa jazdy.
+1b. Administrator danych i informacji zgromadzonych w centralnej ewidencji kierowców przekazuje staroście informacje w przypadkach, o których mowa w ust. 1 pkt 1a, 2, 4, 5, 7, 9, 10 i 11, będące podstawą wydania decyzji administracyjnej o zatrzymaniu prawa jazdy.
 
-1c. Starosta wydaje decyzję, o której mowa w ust. 1 pkt 4, 5, 7 lub 9, na okres 3 miesięcy, nadając jej rygor natychmiastowej wykonalności. 1ca. (uchylony) 1cb. Starosta, wydając decyzję, o której mowa w ust. 1 pkt 1a, nadaje jej rygor natychmiastowej wykonalności.
+1c. Starosta wydaje decyzję, o której mowa w ust. 1 pkt 4, 5, 7, 9, 10 lub 11, na okres 3 miesięcy, nadając jej rygor natychmiastowej wykonalności. 1ca. (uchylony) 1cb. Starosta, wydając decyzję, o której mowa w ust. 1 pkt 1a, nadaje jej rygor natychmiastowej wykonalności.
 
 1d. (uchylony) 1da. Jeżeli prawo jazdy zostało zatrzymane w trybie art. 135 ust. 1 pkt 2 lub 2a albo art. 135a ust. 1 pkt 2 lub 2a ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym, starosta wydaje decyzję w przedmiocie zatrzymania prawa jazdy w terminie 21 dni od dnia powzięcia informacji o tym fakcie.
 
-1e. Okres, o którym mowa w ust. 1c, oblicza się na zasadach określonych w ustawie z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego, przy czym dla ustalenia początku okresu jest właściwa data zatrzymania prawa jazdy. Jeżeli w chwili wydawania decyzji, o której mowa w ust. 1 pkt 4, 5, 7 lub 9, prawo jazdy było już w posiadaniu starosty z innego tytułu, okres zatrzymania prawa jazdy liczy się od dnia wydania tej decyzji.
+1e. Okres, o którym mowa w ust. 1c, oblicza się na zasadach określonych w ustawie z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego, przy czym dla ustalenia początku okresu jest właściwa data zatrzymania prawa jazdy. Jeżeli w chwili wydawania decyzji, o której mowa w ust. 1 pkt 4, 5, 7, 9, 10 lub 11, prawo jazdy było już w posiadaniu starosty z innego tytułu, okres zatrzymania prawa jazdy liczy się od dnia wydania tej decyzji.
 
 2. Zwrot zatrzymanego prawa jazdy lub pozwolenia na kierowanie tramwajem następuje po ustaniu przyczyny zatrzymania. Jeżeli od dnia zatrzymania prawa jazdy lub pozwolenia na kierowanie tramwajem upłynął okres przekraczający rok, warunkiem zwrotu prawa jazdy lub pozwolenia na kierowanie tramwajem jest uzyskanie pozytywnego wyniku kontrolnego sprawdzenia kwalifikacji. Warunek nie dotyczy prawa jazdy lub pozwolenia na kierowanie tramwajem zatrzymanych w związku z nieprzedłożeniem w wymaganym terminie odpowiedniego orzeczenia lekarskiego lub psychologicznego.
 
-2a. (uchylony) 2b. W przypadkach, o których mowa w ust. 1 pkt 4, 5, 7 lub 9, zwrot zatrzymanego prawa jazdy lub pozwolenia na kierowanie tramwajem następuje automatycznie przez odnotowanie zwrotu przez administratora danych i informacji zgromadzonych w centralnej ewidencji kierowców w systemie teleinformatycznym obsługującym tę ewidencję, po upływie okresu, o którym mowa w ust. 1c.
+2a. (uchylony) 2b. W przypadkach, o których mowa w ust. 1 pkt 4, 5, 7, 9, 10 lub 11, zwrot zatrzymanego prawa jazdy lub pozwolenia na kierowanie tramwajem następuje automatycznie przez odnotowanie zwrotu przez administratora danych i informacji zgromadzonych w centralnej ewidencji kierowców w systemie teleinformatycznym obsługującym tę ewidencję, po upływie okresu, o którym mowa w ust. 1c.
 
 2c. Warunkiem automatycznego zwrotu, o którym mowa w ust. 2b, jest uprzednie przekazanie do centralnej ewidencji kierowców przez organ, który wydał decyzję o zatrzymaniu prawa jazdy lub pozwolenia na kierowanie tramwajem, daty początku i końca okresu zatrzymania.
 
-3. Jeżeli sprawa o naruszenie, o którym mowa w ust. 1 pkt 4, 5, 7 lub 9, została skierowana do rozpoznania przez sąd lub organ orzekający o sprawie w postępowaniu dyscyplinarnym i nie zakończyła się prawomocnym rozstrzygnięciem w okresie 3 miesięcy od dnia zatrzymania prawa jazdy lub pozwolenia na kierowanie tramwajem, dokument ten podlega automatycznemu zwrotowi przez odnotowanie zwrotu przez administratora danych i informacji zgromadzonych w centralnej ewidencji kierowców w systemie teleinformatycznym obsługującym tę ewidencję.
+3. Jeżeli sprawa o naruszenie, o którym mowa w ust. 1 pkt 4, 5, 7, 9, 10 lub 11, została skierowana do rozpoznania przez sąd lub organ orzekający o sprawie w postępowaniu dyscyplinarnym i nie zakończyła się prawomocnym rozstrzygnięciem w okresie 3 miesięcy od dnia zatrzymania prawa jazdy lub pozwolenia na kierowanie tramwajem, dokument ten podlega automatycznemu zwrotowi przez odnotowanie zwrotu przez administratora danych i informacji zgromadzonych w centralnej ewidencji kierowców w systemie teleinformatycznym obsługującym tę ewidencję.
 
 **Art. 102a.**
 
@@ -2926,10 +2937,10 @@ source: pdf
     - **b)** stwierdzenia, że kierujący pojazdem znajdujący się w okresie próbnym, o którym mowa w art. 91 ust. 1 albo art. 92 ust. 1, naruszył zakaz, o którym mowa w art. 91 ust. 4 lub 5;
 
 - **4)** orzeczenia zakazu prowadzenia pojazdów;
-- **5)** kierowania pojazdem silnikowym pomimo wydania decyzji o zatrzymaniu prawa jazdy w trybie art. 102 ust. 1 pkt 1a, 2, 4, 5 lub 7 lub zatrzymania prawa jazdy na podstawie art. 135 ust. 1 pkt 2 lub 2a albo art. 135a ust. 1 pkt 2 lub 2a ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym – na okres 5 lat od dnia stwierdzenia tego zdarzenia;
+- **5)** kierowania pojazdem silnikowym pomimo wydania decyzji o zatrzymaniu prawa jazdy w trybie art. 102 ust. 1 pkt 1a, 2, 4, 5, 7, 9, 10 lub 11 lub zatrzymania prawa jazdy na podstawie art. 135 ust. 1 pkt 2 lub 2a albo art. 135a ust. 1 pkt 2 lub 2a ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym – na okres 5 lat od dnia stwierdzenia tego zdarzenia;
 - **6)** uchylenia sposobu wykonywania zakazu prowadzenia pojazdów na podstawie art. 182a § 3 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny wykonawczy.
 
-1a. Okres, o którym mowa w ust. 1 pkt 5, oblicza się na zasadach określonych w ustawie z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego, przy czym dla ustalenia początku okresu jest właściwa data stwierdzenia kierowania pojazdem silnikowym pomimo wydania decyzji o zatrzymaniu prawa jazdy w trybie art. 102 ust. 1 pkt 1a, 2, 4, 5 lub 7 lub zatrzymania prawa jazdy na podstawie art. 135 ust. 1 pkt 2 lub 2a albo art. 135a ust. 1 pkt 2 lub 2a ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym.
+1a. Okres, o którym mowa w ust. 1 pkt 5, oblicza się na zasadach określonych w ustawie z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego, przy czym dla ustalenia początku okresu jest właściwa data stwierdzenia kierowania pojazdem silnikowym pomimo wydania decyzji o zatrzymaniu prawa jazdy w trybie art. 102 ust. 1 pkt 1a, 2, 4, 5, 7, 9, 10 lub 11 lub zatrzymania prawa jazdy na podstawie art. 135 ust. 1 pkt 2 lub 2a albo art. 135a ust. 1 pkt 2 lub 2a ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym.
 
 2. Administrator danych i informacji zgromadzonych w ewidencji przekazuje staroście dane w przypadkach, o których mowa w ust. 1 pkt 2–6, będące podstawą decyzji administracyjnej o cofnięciu uprawnień do kierowania pojazdami.
 
@@ -2963,7 +2974,7 @@ source: pdf
 1. Zawieszeniu ulegają uprawnienia do kierowania pojazdami osoby, której:
 
 - **1)** zatrzymano dokument stwierdzający posiadanie uprawnienia do kierowania pojazdami lub zaistniały przesłanki do zatrzymania tego dokumentu w trybie art. 135 ust. 1 pkt 1 lit. a, c–f i pkt 2–3 oraz art. 135a ust. 1 pkt 1 lit. a, c–f i pkt 2–3 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym lub art. 16a ustawy z dnia 9 maja 2018 r. o zmianie ustawy – Prawo o ruchu drogowym oraz niektórych innych ustaw lub dokument ten nie może być wydany;
-- **2)** starosta wydał decyzję administracyjną o zatrzymaniu dokumentu stwierdzającego posiadanie uprawnienia do kierowania pojazdami na podstawie art. 102 ust. 1 pkt 1a– 5 lub 7 oraz art. 7 ust. 1 pkt 5 ustawy z dnia 20 marca 2015 r. o zmianie ustawy – Kodeks karny oraz niektórych innych ustaw (Dz. U. poz. 541, z późn. zm. ) lub art. 5 ust. 5 ustawy z dnia 7 września 2007 r. o pomocy osobom uprawnionym do alimentów (Dz. U. z 2025 r. poz. 438 i 620).
+- **2)** starosta wydał decyzję administracyjną o zatrzymaniu dokumentu stwierdzającego posiadanie uprawnienia do kierowania pojazdami na podstawie art. 102 ust. 1 pkt 1a–5, 7, 9, 10 lub 11 oraz art. 7 ust. 1 pkt 5 ustawy z dnia 20 marca 2015 r. o zmianie ustawy – Kodeks karny oraz niektórych innych ustaw (Dz. U. poz. 541, z późn. zm. ) lub art. 5 ust. 5 ustawy z dnia 7 września 2007 r. o pomocy osobom uprawnionym do alimentów (Dz. U. z 2025 r. poz. 438 i 620).
 
 2. Zawieszenie uprawnień do kierowania pojazdami następuje:
 
@@ -3075,7 +3086,7 @@ source: pdf
 
 **Art. 109.**
 
-1. Starosta wydaje zezwolenie na kierowanie pojazdem uprzywilejowanym, w drodze decyzji administracyjnej, za opłatą, <z wyjątkiem ust. 6,> osobie, która spełnia wymagania określone w art. 106 ust. 1 pkt 1–4, potwierdzone przedstawionym:
+1. Starosta wydaje zezwolenie na kierowanie pojazdem uprzywilejowanym, w drodze decyzji administracyjnej, za opłatą, z wyjątkiem ust. 6, osobie, która spełnia wymagania określone w art. 106 ust. 1 pkt 1–4, potwierdzone przedstawionym:
 
 - **1)** orzeczeniem lekarskim o braku przeciwwskazań zdrowotnych do kierowania pojazdem uprzywilejowanym;
 - **2)** orzeczeniem psychologicznym o braku przeciwwskazań psychologicznych do kierowania pojazdem uprzywilejowanym;
@@ -3093,7 +3104,9 @@ source: pdf
 
 - **2)** ważność zezwolenia na okres 5 lat, nie dłużej jednak niż na okres wynikający z terminu ważności orzeczenia lekarskiego i psychologicznego, o których mowa w ust. 1 pkt 1 i 2.
 
-2a. Do zezwolenia na kierowanie pojazdem uprzywilejowanym wydawanego funkcjonariuszom i kierującym, o których mowa w art. 106 ust. 3, nie stosuje się ust. 2 pkt 1 lit. a. <2b. Zakres zezwolenia na kierowanie pojazdem uprzywilejowanym, o którym mowa w ust. 2 pkt 1, określa się w zezwoleniu poprzez wpisanie kategorii prawa jazdy odpowiadających pojazdom uprzywilejowanym, na które wydawane jest zezwolenie, o których mowa odpowiednio w art. 108 ust. 1.
+2a. Do zezwolenia na kierowanie pojazdem uprzywilejowanym wydawanego funkcjonariuszom i kierującym, o których mowa w art. 106 ust. 3, nie stosuje się ust. 2 pkt 1 lit. a.
+
+2b. Zakres zezwolenia na kierowanie pojazdem uprzywilejowanym, o którym mowa w ust. 2 pkt 1, określa się w zezwoleniu poprzez wpisanie kategorii prawa jazdy odpowiadających pojazdom uprzywilejowanym, na które wydawane jest zezwolenie, o których mowa odpowiednio w art. 108 ust. 1.
 
 2c. Zakres zezwolenia na kierowanie pojazdem uprzywilejowanym wydawanego funkcjonariuszom i kierującym, o których mowa w art. 106 ust. 3, określa się na podstawie:
 
@@ -3112,7 +3125,9 @@ source: pdf
 
 5. Żołnierzom Sił Zbrojnych Rzeczypospolitej Polskiej, funkcjonariuszom oraz pracownikom: Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Służby Ochrony Państwa, Centralnego Biura Antykorupcyjnego, Inspekcji Transportu Drogowego, Służby Więziennej, Straży Granicznej, Państwowej Straży Pożarnej, Służby Celno-Skarbowej, a także pracownikom wojska zezwolenie na kierowanie pojazdem uprzywilejowanym wydaje nieodpłatnie odpowiedni organ jednostki, w której osoby te pełnią służbę lub są zatrudnione. Przepisy ust. 1, 1a i 2–4b stosuje się odpowiednio.
 
-5a. Inspektorom i ekspertom Biura Nadzoru Wewnętrznego zezwolenie na kierowanie pojazdem uprzywilejowanym wydaje nieodpłatnie Inspektor Nadzoru Wewnętrznego. [6. Koszty zezwoleń na kierowanie pojazdami uprzywilejowanymi ochotniczych straży pożarnych są finansowane z budżetu gminy.] <6. Wydanie zezwolenia na kierowanie pojazdami uprzywilejowanymi ochotniczych straży pożarnych, podmiotów uprawnionych do wykonywania ratownictwa wodnego, podmiotów uprawnionych do wykonywania ratownictwa górskiego i Morskiej Służby Poszukiwania i Ratownictwa jest zwolnione z opłaty.>
+5a. Inspektorom i ekspertom Biura Nadzoru Wewnętrznego zezwolenie na kierowanie pojazdem uprzywilejowanym wydaje nieodpłatnie Inspektor Nadzoru Wewnętrznego. [6. Koszty zezwoleń na kierowanie pojazdami uprzywilejowanymi ochotniczych straży pożarnych są finansowane z budżetu gminy.]
+
+6. Wydanie zezwolenia na kierowanie pojazdami uprzywilejowanymi ochotniczych straży pożarnych, podmiotów uprawnionych do wykonywania ratownictwa wodnego, podmiotów uprawnionych do wykonywania ratownictwa górskiego i Morskiej Służby Poszukiwania i Ratownictwa jest zwolnione z opłaty.
 
 7. Opłata, o której mowa w ust. 1, stanowi dochód powiatu.
 
@@ -3122,7 +3137,7 @@ source: pdf
 
 **Art. 110.**
 
-1. Kierować pojazdem przewożącym wartości pieniężne albo inne przedmioty wartościowe lub niebezpieczne, o których mowa w ustawie z dnia 22 sierpnia 1997 r. o ochronie osób i mienia (Dz. U. z 2025 r. poz. 532), może osoba posiadająca odpowiedni stan zdrowia, kwalifikacje i umiejętności oraz zezwolenie na kierowanie pojazdem przewożącym wartości pieniężne. Przepisy [art. 106–109] <art. 106–109a
+1. Kierować pojazdem przewożącym wartości pieniężne albo inne przedmioty wartościowe lub niebezpieczne, o których mowa w ustawie z dnia 22 sierpnia 1997 r. o ochronie osób i mienia (Dz. U. z 2025 r. poz. 532), może osoba posiadająca odpowiedni stan zdrowia, kwalifikacje i umiejętności oraz zezwolenie na kierowanie pojazdem przewożącym wartości pieniężne. Przepisy art. 106– 109a stosuje się odpowiednio.
 
 2. Decyzja w sprawie zezwolenia, o którym mowa w ust. 1, jest ostateczna.
 

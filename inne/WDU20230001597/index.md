@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2023-07-13 |
 | Data wydania | 2023-08-11 |
-| Ostatnia zmiana | 2026-06-15 |
+| Ostatnia zmiana | 2026-07-16 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230001597) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/1597/text.pdf) |
 
 **Art. 1.**
@@ -152,7 +152,7 @@ source: pdf
 
 **Art. 9–17.** (pominięte)
 
-**Art. 18.** W okresie do dnia 30 czerwca 2026 r., w przypadku gdy biogazownia rolnicza ma być lokalizowana na tym samym obszarze co inwestycje, o których mowa w:
+**Art. 18.** W okresie do dnia31 sierpnia 2026 r., w przypadku gdy biogazownia rolnicza ma być lokalizowana na tym samym obszarze co inwestycje, o których mowa w:
 
 - **1)** ustawie z dnia 20 grudnia 1996 r. o portach i przystaniach morskich (Dz. U. z 2023 r. poz. 1796), w zakresie inwestycji dotyczących infrastruktury portowej oraz infrastruktury zapewniającej dostęp do portów lub przystani morskich,
 - **2)** ustawie z dnia 10 kwietnia 2003 r. o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie dróg publicznych (Dz. U. z 2024 r. poz. 311),
@@ -170,7 +170,7 @@ source: pdf
 
 **Art. 19.**
 
-1. W okresie do dnia 30 czerwca 2026 r. biogazowni rolniczej nie lokalizuje się na terenach podlegających ochronie przed lokalizowaniem lub zabudową na podstawie odrębnych przepisów, chyba że w trybie przepisów przewidujących tę ochronę podmiot uprawniony, o którym mowa w art. 3 ust. 1, zwany dalej „inwestorem”, uzyska zgodę na jej lokalizację.
+1. W okresie do dnia 31 sierpnia 2026 r. biogazowni rolniczej nie lokalizuje się na terenach podlegających ochronie przed lokalizowaniem lub zabudową na podstawie odrębnych przepisów, chyba że w trybie przepisów przewidujących tę ochronę podmiot uprawniony, o którym mowa w art. 3 ust. 1, zwany dalej „inwestorem”, uzyska zgodę na jej lokalizację.
 
 2. Przepis ust. 1 stosuje się odpowiednio do otulin form ochrony przyrody i obszarów szczególnego zagrożenia powodzią.
 
@@ -182,7 +182,7 @@ source: pdf
 
 **Art. 20.**
 
-1. W okresie do dnia 30 czerwca 2026 r., w przypadku lokalizacji, o której mowa w art. 19 ust. 4, inwestor występuje, za pośrednictwem wójta (burmistrza, prezydenta miasta), z wnioskiem o ustalenie lokalizacji biogazowni rolniczej do właściwej rady gminy.
+1. W okresie do dnia 31 sierpnia 2026 r., w przypadku lokalizacji, o której mowa w art. 19 ust. 4, inwestor występuje, za pośrednictwem wójta (burmistrza, prezydenta miasta), z wnioskiem o ustalenie lokalizacji biogazowni rolniczej do właściwej rady gminy.
 
 2. Ustalenie lokalizacji, o której mowa w art. 19 ust. 4, nie może obejmować terenów przeznaczonych pod inwestycje celu publicznego o znaczeniu ponadlokalnym.
 

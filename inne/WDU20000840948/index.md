@@ -24,10 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2000-09-08 |
 | Data wydania | 2000-10-12 |
-| Ostatnia zmiana | 2026-01-16 |
+| Ostatnia zmiana | 2026-07-27 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20000840948) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2000/948/text.pdf) |
-
-do dnia 30 kwietnia 2004 r.
 
 #### Rozdział 1 Przepisy ogólne
 
@@ -53,9 +51,9 @@ do dnia 30 kwietnia 2004 r.
 
 5. (uchylony)
 
-6. Do zbywania akcji PKP SA stosuje się przepisy ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym (Dz. U. z 2024 r. poz. 125).
+6. Do zbywania akcji PKP SA stosuje się przepisy ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym (Dz. U. z 2026 r. poz. 373).
 
-7. Do PKP SA stosuje się przepisy ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96), zwanej dalej „Kodeksem spółek handlowych”, jeżeli przepisy ustawy nie stanowią inaczej.
+7. Do PKP SA stosuje się przepisy ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96 oraz z 2026 r. poz. 176, 187 i 644), zwanej dalej „Kodeksem spółek handlowych”, jeżeli przepisy ustawy nie stanowią inaczej.
 
 **Art. 2a.** Minister właściwy do spraw transportu zatwierdza zmiany do aktu założycielskiego spółki z ograniczoną odpowiedzialnością, działającej pod firmą „CARGOTOR spółka z ograniczoną odpowiedzialnością”, z siedzibą w Warszawie, zwaną dalej „Cargotor”, od dnia objęcia większości udziałów w kapitale zakładowym Cargotor przez PKP Polskie Linie Kolejowe Spółka Akcyjna, zwaną dalej „PLK SA”.
 
@@ -137,8 +135,8 @@ do dnia 30 kwietnia 2004 r.
 
 2. Spółki przewozowe, z dniem wpisu do rejestru handlowego , w zakresie wykonywanego przez nie rodzaju przewozów, wstępują w prawa i obowiązki PKP SA jako przewoźnika kolejowego, w rozumieniu:
 
-- **1)** ustawy z dnia 15 listopada 1984 r. – Prawo przewozowe (Dz. U. z 2020 r. poz. 8 oraz z 2023 r. poz. 1720);
-- **2)** ustawy z dnia 28 marca 2003 r. o transporcie kolejowym (Dz. U. z 2023 r. poz. 1786, 1720 i 2029).
+- **1)** ustawy z dnia 15 listopada 1984 r. – Prawo przewozowe (Dz. U. z 2024 r. poz. 1262 oraz z 2026 r. poz. 912);
+- **2)** ustawy z dnia 28 marca 2003 r. o transporcie kolejowym (Dz. U. z 2025 r. poz. 1234 oraz z 2026 r. poz. 41, 815 i 912).
 
 **Art. 15.**
 
@@ -182,7 +180,7 @@ do dnia 30 kwietnia 2004 r.
 
 4. Czynności związane z wnoszeniem wkładów do spółki określonej w art. 15 zwalnia się od podatku od czynności cywilnoprawnych.
 
-5. PKP SA wniesie w formie wkładu niepieniężnego do PLK SA linie kolejowe, w rozumieniu przepisów o transporcie kolejowym, obejmujące wszelkie nakłady, z wyłączeniem gruntów wchodzących w skład linii kolejowych niemających uregulowanego stanu prawnego oraz środków trwałych w budowie. Za grunty, o których mowa w zdaniu pierwszym, uważa się także grunty o uregulowanym stanie prawnym wymagające przeprowadzenia podziałów nieruchomości w rozumieniu przepisów ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2023 r. poz. 344, z późn. zm. ) w celu wydzielenia części gruntów wchodzących w skład infrastruktury kolejowej, niezbędnych do prowadzenia działalności w zakresie określonym w art. 15 ust. 1.
+5. PKP SA wniesie w formie wkładu niepieniężnego do PLK SA linie kolejowe, w rozumieniu przepisów o transporcie kolejowym, obejmujące wszelkie nakłady, z wyłączeniem gruntów wchodzących w skład linii kolejowych niemających uregulowanego stanu prawnego oraz środków trwałych w budowie. Za grunty, o których mowa w zdaniu pierwszym, uważa się także grunty o uregulowanym stanie prawnym wymagające przeprowadzenia podziałów nieruchomości w rozumieniu przepisów ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2026 r. poz. 399, 875 i 912) w celu wydzielenia części gruntów wchodzących w skład infrastruktury kolejowej, niezbędnych do prowadzenia działalności w zakresie określonym w art. 15 ust. 1.
 
 6. Grunty wchodzące w skład linii kolejowych, które nie mogą być wniesione w formie wkładu niepieniężnego z uwagi na nieuregulowany stan prawny, zostaną oddane PLK SA przez PKP SA do nieodpłatnego korzystania na podstawie umowy.
 
@@ -193,8 +191,8 @@ do dnia 30 kwietnia 2004 r.
 8. Do wnoszenia do PLK SA wkładów niepieniężnych, o których mowa w ust. 1, 5 i 7, nie stosuje się:
 
 - **1)** przepisów art. 431 § 7 Kodeksu spółek handlowych w zakresie wynikającym z przepisów art. 311 i art. 312 tego kodeksu;
-- **2)** uprawnienia, o którym mowa w art. 4 ust. 1 ustawy z dnia 11 kwietnia 2003 r. o kształtowaniu ustroju rolnego (Dz. U. z 2022 r. poz. 2569, z późn. zm. );
-- **3)** uprawnień, o których mowa w art. 37a ust. 1 i 2 ustawy z dnia 28 września 1991 r. o lasach (Dz. U. z 2023 r. poz. 1356, 1688 i 1933).
+- **2)** uprawnienia, o którym mowa w art. 4 ust. 1 ustawy z dnia 11 kwietnia 2003 r. o kształtowaniu ustroju rolnego (Dz. U. z 2026 r. poz. 941);
+- **3)** uprawnień, o których mowa w art. 37a ust. 1 i 2 ustawy z dnia 28 września 1991 r. o lasach (Dz. U. z 2026 r. poz. 663).
 
 9. Nieodpłatne korzystanie, o którym mowa w ust. 6, nie stanowi w PLK SA i PKP SA przychodu w rozumieniu przepisów o podatku dochodowym.
 
@@ -206,7 +204,7 @@ do dnia 30 kwietnia 2004 r.
 
 1. PKP SA nie może bez zgody PLK SA sprzedać lub ustanowić hipoteki na nieruchomości stanowiącej linię kolejową, w rozumieniu przepisów ustawy z dnia 28 marca 2003 r. o transporcie kolejowym, i przekazanej PLK SA na podstawie umowy, o której mowa w art. 17 ust. 6.
 
-2. PKP SA, PLK SA oraz spółki, o których mowa w art. 14 i 19, a także spółki utworzone przez PKP do dnia, w którym skuteczny stał się wpis PKP SA do rejestru przedsiębiorców, w których Skarb Państwa, PKP SA lub państwowe osoby prawne posiadają 100 % akcji lub udziałów, są obowiązane uzyskać zgodę ministra właściwego do spraw transportu na dokonanie czynności prawnej w zakresie rozporządzenia składnikami aktywów trwałych w rozumieniu przepisów ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2023 r. poz. 120, 295 i 1598), zaliczonymi do wartości niematerialnych i prawnych, rzeczowych aktywów trwałych lub inwestycji długoterminowych, w tym oddania tych składników do korzystania innym podmiotom na podstawie umów prawa cywilnego lub ich wniesienia jako wkładu do spółki, jeżeli wartość rynkowa przedmiotu rozporządzenia przekracza równowartość w złotych kwoty 50 000 euro, obliczoną na podstawie średniego kursu ogłoszonego przez Narodowy Bank Polski, według stanu z dnia wystąpienia o zgodę, z zastrzeżeniem ust. 2b i 6a.
+2. PKP SA, PLK SA oraz spółki, o których mowa w art. 14 i 19, a także spółki utworzone przez PKP do dnia, w którym skuteczny stał się wpis PKP SA do rejestru przedsiębiorców, w których Skarb Państwa, PKP SA lub państwowe osoby prawne posiadają 100 % akcji lub udziałów, są obowiązane uzyskać zgodę ministra właściwego do spraw transportu na dokonanie czynności prawnej w zakresie rozporządzenia składnikami aktywów trwałych w rozumieniu przepisów ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2026 r. poz. 522, 640 i 644), zaliczonymi do wartości niematerialnych i prawnych, rzeczowych aktywów trwałych lub inwestycji długoterminowych, w tym oddania tych składników do korzystania innym podmiotom na podstawie umów prawa cywilnego lub ich wniesienia jako wkładu do spółki, jeżeli wartość rynkowa przedmiotu rozporządzenia przekracza równowartość w złotych kwoty 50 000 euro, obliczoną na podstawie średniego kursu ogłoszonego przez Narodowy Bank Polski, według stanu z dnia wystąpienia o zgodę, z zastrzeżeniem ust. 2b i 6a.
 
 2a. Do czynności prawnych, o których mowa w ust. 2 i 3a, nie stosuje się przepisów art. 38–41 ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym.
 
@@ -214,8 +212,8 @@ do dnia 30 kwietnia 2004 r.
 
 - **1)** PKP SA, na której dokonanie jest wymagana zgoda walnego zgromadzenia PKP SA;
 - **2)** PKP SA, polegająca na zbywaniu budynków mieszkalnych lub lokali mieszkalnych wraz z prawem do odpowiedniej przynależnej do nich części gruntu oraz towarzyszącymi urządzeniami infrastruktury technicznej, jeżeli odbywa się na zasadach określonych w rozdziale 7;
-- **3)** PLK SA, polegająca na oddaniu, na okres nie dłuższy niż 6 miesięcy, do odpłatnego korzystania maszyn lub urządzeń przedsiębiorcom wykonującym roboty budowlane na rzecz PLK SA;
-- **4)** PLK SA lub PKP SA dokonywana ze Spółką Celową, o której mowa w art. 2 pkt 10 ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym (Dz. U. z 2023 r. poz. 892, 1113, 1688 i 1890), lub spółką, o której mowa w art. 15 ust. 1 tej ustawy, dotycząca aktywów trwałych zaliczanych do wartości niematerialnych i prawnych.
+- **3)** PLK SA, polegająca na oddaniu, na okres niedłuższy niż 6 miesięcy, do odpłatnego korzystania maszyn lub urządzeń przedsiębiorcom wykonującym roboty budowlane na rzecz PLK SA;
+- **4)** PLK SA lub PKP SA dokonywana ze Spółką Celową, o której mowa w art. 2 pkt 10 ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym (Dz. U. z 2024 r. poz. 1747 oraz z 2025 r. poz. 1531), lub spółką, o której mowa w art. 15 ust. 1 tej ustawy, dotycząca aktywów trwałych zaliczanych do wartości niematerialnych i prawnych.
 
 2c. Z wnioskiem o wyrażenie zgody, o której mowa w ust. 2, występują spółki: PKP SA, PLK SA lub spółki, o których mowa w art. 14 i 19, a także spółki utworzone przez PKP do dnia, w którym skuteczny stał się wpis PKP SA do rejestru przedsiębiorców, w których Skarb Państwa, PKP SA lub państwowe osoby prawne posiadają 100 % akcji lub udziałów, określając:
 
@@ -234,7 +232,7 @@ do dnia 30 kwietnia 2004 r.
 - **2)** projekt umowy, na podstawie której ma być dokonane rozporządzenie;
 - **3)** inne dokumenty potwierdzające dane i informacje zawarte we wniosku.
 
-2e. Zgoda, o której mowa w ust. 2, jest wyrażana na czas oznaczony, nie dłuższy niż rok. Zgoda może zostać wydana z zastrzeżeniem warunków.
+2e. Zgoda, o której mowa w ust. 2, jest wyrażana na czas oznaczony, niedłuższy niż rok. Zgoda może zostać wydana z zastrzeżeniem warunków.
 
 3. Nie podlega sprzedaży mienie wchodzące w skład linii kolejowej o państwowym znaczeniu, będącej własnością PKP SA, PLK SA lub Skarbu Państwa.
 
@@ -242,13 +240,13 @@ do dnia 30 kwietnia 2004 r.
 
 3b. Do wniosku złożonego przez Spółkę Celową, o której mowa w art. 2 pkt 10 ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym, lub spółkę, o której mowa w art. 15 ust. 1 tej ustawy, o wydanie zgody, o której mowa w ust. 3a, dołącza się opinię PKP SA i PLK SA.
 
-3c. Opinia, o której mowa w ust. 3b, jest wydawana na wniosek Spółki Celowej, o której mowa w art. 2 pkt 10 ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym, lub spółki, o której mowa w art. 15 ust. 1 tej ustawy, w terminie nie dłuższym niż 30 dni od dnia otrzymania wniosku o wydanie opinii. Niewydanie opinii w tym terminie traktuje się jako brak zastrzeżeń do wniosku o wydanie zgody, o której mowa w ust. 3a.
+3c. Opinia, o której mowa w ust. 3b, jest wydawana na wniosek Spółki Celowej, o której mowa w art. 2 pkt 10 ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym, lub spółki, o której mowa w art. 15 ust. 1 tej ustawy, w terminie niedłuższym niż 30 dni od dnia otrzymania wniosku o wydanie opinii. Niewydanie opinii w tym terminie traktuje się jako brak zastrzeżeń do wniosku o wydanie zgody, o której mowa w ust. 3a.
 
 4. Zgoda, o której mowa w ust. 2 lub 3a, lub odmowa zgody jest wyrażana w drodze decyzji administracyjnej.
 
 5. (uchylony)
 
-6. (uchylony) 6a. Do dokonywania przez PLK SA albo PKP SA czynności prawnych polegających na nieodpłatnym przejęciu przez właściwą miejscowo jednostkę samorządu terytorialnego albo wskazanego przez nią zarządcę linii kolejowej lub odcinka linii kolejowej w zarządzanie, w celu jej dalszej eksploatacji na okres nie dłuższy niż 3 lata, zgoda ministra właściwego do spraw transportu nie jest wymagana. Zgoda ministra właściwego do spraw transportu jest wymagana do kolejnej czynności prawnej dotyczącej tego samego przedmiotu rozporządzenia lub okresu dłuższego niż 3 lata.
+6. (uchylony) 6a. Do dokonywania przez PLK SA albo PKP SA czynności prawnych polegających na nieodpłatnym przejęciu przez właściwą miejscowo jednostkę samorządu terytorialnego albo wskazanego przez nią zarządcę linii kolejowej lub odcinka linii kolejowej w zarządzanie, w celu jej dalszej eksploatacji na okres niedłuższy niż 3 lata, zgoda ministra właściwego do spraw transportu nie jest wymagana. Zgoda ministra właściwego do spraw transportu jest wymagana do kolejnej czynności prawnej dotyczącej tego samego przedmiotu rozporządzenia lub okresu dłuższego niż 3 lata.
 
 7. Czynności prawne dokonane z naruszeniem ust. 2, 3a i 6a są nieważne.
 
@@ -289,13 +287,13 @@ do dnia 30 kwietnia 2004 r.
 
 5. Jeżeli stroną umowy, o której mowa w ust. 1, jest gmina, zobowiązania PKP SA z tytułu podatku od nieruchomości wobec gminy wraz z odsetkami za zwłokę lub opłatą prolongacyjną wygasają z dniem zawarcia umowy, o której mowa w ust. 1, do wysokości nieprzekraczającej wartości rynkowej prawa własności albo odpowiednio wartości rynkowej prawa użytkowania wieczystego nieruchomości ustalonej zgodnie z zasadami określonymi w ustawie z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami. Wraz z wygaśnięciem zobowiązań PKP SA wobec gminy z tytułu podatku od nieruchomości wraz z odsetkami za zwłokę lub opłatą prolongacyjną, wygasają roszczenia PKP SA o zapłatę ceny w tej samej wysokości.
 
-6. W przypadku, jeżeli stroną umowy, o której mowa w ust. 1, jest jednostka samorządu terytorialnego inna niż gmina, jednostka ta może zobowiązać się wobec PKP SA, że zamiast zapłaty całości lub części ceny na rzecz PKP SA, przekaże właściwej gminie środki w wysokości równej zobowiązaniom PKP SA wobec tej gminy z tytułu podatku od nieruchomości wraz z odsetkami za zwłokę lub opłatą prolongacyjną, jednak nie większej niż wartość rynkowa prawa własności albo odpowiednio wartość rynkowa prawa użytkowania wieczystego nieruchomości ustalona zgodnie z zasadami określonymi w ustawie z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami.
+6. W przypadku, jeżeli stroną umowy, o której mowa w ust. 1, jest jednostka samorządu terytorialnego inna niż gmina, jednostka ta może zobowiązać się wobec PKP SA, że zamiast zapłaty całości lub części ceny na rzecz PKP SA, przekaże właściwej gminie środki w wysokości równej zobowiązaniom PKP SA wobec tej gminy z tytułu podatku od nieruchomości wraz z odsetkami za zwłokę lub opłatą prolongacyjną, jednak niewiększej niż wartość rynkowa prawa własności albo odpowiednio wartość rynkowa prawa użytkowania wieczystego nieruchomości ustalona zgodnie z zasadami określonymi w ustawie z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami.
 
 7. Wraz z przekazaniem środków, o których mowa w ust. 6, wygasają do wysokości przekazanych środków zobowiązania PKP SA wobec gminy z tytułu podatku od nieruchomości wraz z odsetkami za zwłokę lub opłatą prolongacyjną oraz roszczenia PKP SA wobec odpowiedniej jednostki samorządu terytorialnego o zapłatę ceny w tej samej wysokości.
 
 8. Właściwy organ podatkowy, w związku z zawarciem umowy, o której mowa w ust. 1, wydaje decyzję stwierdzającą wygaśnięcie zobowiązania podatkowego, o którym mowa w ust. 5–7.
 
-9. Do decyzji, o której mowa w ust. 8, stosuje się przepisy ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2023 r. poz. 2383 i 2760).
+9. Do decyzji, o której mowa w ust. 8, stosuje się przepisy ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622, 825, 846 i 875).
 
 **Art. 18e.** Linie kolejowe niebędące liniami o znaczeniu państwowym przekazane jednostce samorządu terytorialnego zgodnie z art. 18a ust. 1 albo art. 39 ust. 3 lub 4, mogą być przez tę jednostkę, w porozumieniu z PKP SA albo PLK SA, za zgodą ministra właściwego do spraw transportu, przekazane nieodpłatnie na własność lub oddane do korzystania na podstawie umów prawa cywilnego innej jednostce samorządu terytorialnego w celu wykonywania przewozów kolejowych. Do wyrażenia zgody przez ministra właściwego do spraw transportu stosuje się odpowiednio przepisy art. 18 ust. 2c pkt 1 i 3–5, ust. 2d pkt 1 lit. a, pkt 2 i 3 oraz ust. 2e i 4.
 
@@ -391,11 +389,11 @@ do dnia 30 kwietnia 2004 r.
 
 **Art. 23.**
 
-1. Złożenie wniosku o wydanie decyzji o restrukturyzacji zobowiązań wraz z programem restrukturyzacji, w terminie nie później niż do dnia 30 września 2003 r., do organu właściwego do ustalenia bądź do potwierdzenia oraz pobierania należności, będącego organem pierwszej instancji, zwanego dalej „organem restrukturyzacyjnym”, w rozumieniu ustawy z dnia 30 sierpnia 2002 r. o restrukturyzacji niektórych należności publicznoprawnych od przedsiębiorców, wszczyna z mocy prawa postępowanie restrukturyzacyjne.
+1. Złożenie wniosku o wydanie decyzji o restrukturyzacji zobowiązań wraz z programem restrukturyzacji, w terminie niepóźniej niż do dnia 30 września 2003 r., do organu właściwego do ustalenia bądź do potwierdzenia oraz pobierania należności, będącego organem pierwszej instancji, zwanego dalej „organem restrukturyzacyjnym”, w rozumieniu ustawy z dnia 30 sierpnia 2002 r. o restrukturyzacji niektórych należności publicznoprawnych od przedsiębiorców, wszczyna z mocy prawa postępowanie restrukturyzacyjne.
 
 2. Po upływie roku od dnia wszczęcia postępowania restrukturyzacyjnego organ restrukturyzacyjny wydaje decyzję o zakończeniu restrukturyzacji, w której stwierdza umorzenie zobowiązań podlegających restrukturyzacji, jeżeli warunki, o których mowa w art. 28 ust. 1, zostały spełnione.
 
-3. Warunki określone w art. 28 ust. 1 pkt 1, 4 i 5 uważa się za spełnione w przypadku przedłożenia przez PKP SA organowi restrukturyzacyjnemu stosownego dokumentu, o którym mowa w art. 28 ust. 3.
+3. Warunki określone w art. 28 ust. 1 pkt 1 , 4 i 5 uważa się za spełnione w przypadku przedłożenia przez PKP SA organowi restrukturyzacyjnemu stosownego dokumentu, o którym mowa w art. 28 ust. 3.
 
 **Art. 24.** (uchylony)
 
@@ -409,9 +407,8 @@ do dnia 30 kwietnia 2004 r.
 
 1. Zobowiązania PKP SA z tytułu podatku dochodowego od osób prawnych, powstałe w rozliczeniu za lata 2011–2015, podlegają zapłacie w drodze przeniesienia własności akcji PLK SA, na warunkach określonych w ust. 2 i 4 oraz w art. 24d.
 
-2. Zobowiązania, o których mowa w ust. 1, podlegają zapłacie w sposób określony w tym przepisie do wysokości kwoty odpowiadającej iloczynowi stawki podatku, o której mowa w art. 19 ust. 1 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2023 r. poz. 2805 oraz z 2024 r. poz.
+2. Zobowiązania, o których mowa w ust. 1, podlegają zapłacie w sposób określony w tym przepisie do wysokości kwoty odpowiadającej iloczynowi stawki podatku, o której mowa w art. 19 ust. 1 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2026 r. poz. 554, 779, 846 i 912) oraz dochodu uzyskanego przez PKP SA w danym roku podatkowym z tytułu:
 
-- **232)** oraz dochodu uzyskanego przez PKP SA w danym roku podatkowym z tytułu:
 - **1)** nabycia w zamian za wkłady niepieniężne akcji lub udziałów w PKP Cargo SA, PKP Intercity SA, PLK SA, PKP Energetyka SA, Telekomunikacja Kolejowa sp. z o.o. i PKP Linia Hutnicza Szerokotorowa sp. z o.o., obliczonego jako różnica przychodu odpowiadającego wartości nominalnej objętych akcji lub udziałów i kosztu uzyskania tego przychodu, w rozumieniu ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych, oraz
 - **2)** wierzytelności podlegających zamianie na akcje PLK SA, wynikających z umowy zawartej między PKP SA i PLK SA na podstawie art. 17 ust. 5 w brzmieniu obowiązującym przed dniem 25 maja 2003 r.
 
@@ -419,7 +416,7 @@ do dnia 30 kwietnia 2004 r.
 
 4. PKP SA przysługuje prawo zapłaty podatku dochodowego od osób prawnych w sposób określony w ust. 1 także wówczas, gdy suma zapłaconych zaliczek przewyższa wysokość należnego podatku dochodowego od osób prawnych po pomniejszeniu o kwotę, o której mowa w ust. 2.
 
-5. Nadwyżka, wynikająca z różnicy zapłaconych zaliczek oraz należnego podatku pomniejszonego o wartość akcji PLK SA przeniesionych na rzecz Skarbu Państwa w trybie art. 24d, podlega zwrotowi PKP SA, jeżeli przeniesienie własności akcji nastąpi nie później, niż do dnia, w którym upływa termin do złożenia zeznania za dany rok podatkowy.
+5. Nadwyżka, wynikająca z różnicy zapłaconych zaliczek oraz należnego podatku pomniejszonego o wartość akcji PLK SA przeniesionych na rzecz Skarbu Państwa w trybie art. 24d, podlega zwrotowi PKP SA, jeżeli przeniesienie własności akcji nastąpi niepóźniej, niż do dnia, w którym upływa termin do złożenia zeznania za dany rok podatkowy.
 
 6. Do nadwyżki zaliczek, o której mowa w ust. 5, przepisy ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa dotyczące nadpłaty stosuje się odpowiednio.
 
@@ -437,7 +434,7 @@ do dnia 30 kwietnia 2004 r.
 
 4. Przepis ust. 1 stosuje się do zapłaty zobowiązań podatkowych PKP SA również w przypadku, gdy suma zapłaconych zaliczek przewyższa wysokość należnego podatku dochodowego od osób prawnych po pomniejszeniu o kwotę, o której mowa w ust. 2.
 
-5. Nadwyżka, wynikająca z różnicy zapłaconych zaliczek oraz należnego podatku dochodowego od osób prawnych pomniejszonego o wartość akcji PLK SA przeniesionych na rzecz Skarbu Państwa w trybie art. 24d, podlega zwrotowi PKP SA, jeżeli przeniesienie własności akcji nastąpi nie później niż do dnia, w którym upływa termin do złożenia zeznania za dany rok podatkowy.
+5. Nadwyżka, wynikająca z różnicy zapłaconych zaliczek oraz należnego podatku dochodowego od osób prawnych pomniejszonego o wartość akcji PLK SA przeniesionych na rzecz Skarbu Państwa w trybie art. 24d, podlega zwrotowi PKP SA, jeżeli przeniesienie własności akcji nastąpi niepóźniej niż do dnia, w którym upływa termin do złożenia zeznania za dany rok podatkowy.
 
 6. Do nadwyżki, o której mowa w ust. 5, przepisy rozdziału 9 działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa stosuje się odpowiednio.
 
@@ -488,7 +485,7 @@ do dnia 30 kwietnia 2004 r.
 
 2. Przychody z tytułu umorzeń, o których mowa w ust. 1, nie stanowią przychodu w rozumieniu przepisów o podatku dochodowym od osób prawnych.
 
-3. Minister właściwy do spraw transportu nadzoruje spełnianie warunków wymienionych w ust. 1 oraz wydaje decyzje potwierdzające spełnienie warunków określonych w ust. 1 pkt 1, 4 i 5.
+3. Minister właściwy do spraw transportu nadzoruje spełnianie warunków wymienionych w ust. 1 oraz wydaje decyzje potwierdzające spełnienie warunków określonych w ust. 1 pkt 1 , 4 i 5.
 
 4. (uchylony)
 
@@ -498,7 +495,7 @@ do dnia 30 kwietnia 2004 r.
 
 **Art. 30.** (uchylony)
 
-**Art. 31.** Przy sprzedaży wierzytelności PKP SA stosuje się przepisy ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2023 r. poz. 1610, 1615, 1890 i 1933) o zmianie wierzyciela, z tym że sprzedaż nie może być dokonana na rzecz dłużnika, jego zstępnych i wstępnych, podmiotu zależnego lub dominującego, w rozumieniu ustawy z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych (Dz. U. z 2022 r. poz. 2554 oraz z 2023 r. poz. 825 i 1723).
+**Art. 31.** Przy sprzedaży wierzytelności PKP SA stosuje się przepisy ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795) o zmianie wierzyciela, z tym że sprzedaż nie może być dokonana na rzecz dłużnika, jego zstępnych i wstępnych, podmiotu zależnego lub dominującego, w rozumieniu ustawy z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych (Dz. U. z 2025 r. poz. 592 oraz z 2026 r. poz. 176 i 644).
 
 **Art. 32.**
 
@@ -557,7 +554,7 @@ do dnia 30 kwietnia 2004 r.
 
 18. (uchylony)
 
-**Art. 33.** Do poręczeń lub gwarancji, o których mowa w art. 32 ust. 5 i ust. 6, nie stosuje się przepisów ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291), z wyjątkiem art. 4, art. 31, art. 44, art. 46 pkt 1 i art. 47.
+**Art. 33.** Do poręczeń lub gwarancji, o których mowa w art. 32 ust. 5 i ust. 6, nie stosuje się przepisów ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291 oraz z 2026 r. poz. 635 i 680), z wyjątkiem art. 4 , art. 31, art. 44, art. 46 pkt 1 i art. 47.
 
 **Art. 33a.** Wszelkie środki finansowe pochodzące z kredytów, pożyczek i obligacji przeznaczone na cele wymienione w art. 32 ust. 2 oraz na spłatę objętych poręczeniami lub gwarancjami Skarbu Państwa zobowiązań wraz z odsetkami oraz innymi kosztami bezpośrednio związanymi z tymi zobowiązaniami, a także środki finansowe gromadzone przez PKP SA na specjalnych rachunkach bankowych przeznaczone na spłatę tych kredytów, pożyczek i wykup obligacji wraz z odsetkami, nie podlegają egzekucji.
 
@@ -657,7 +654,7 @@ do dnia 30 kwietnia 2004 r.
 
 **Art. 33l.** Przepisy niniejszego rozdziału stosuje się również do spółek utworzonych na podstawie art. 14, 15 i art. 19.
 
-#### Rozdział 4b Rekompensata dla PKP Przewozy Regionalne sp. z o.o. z tytułu wykonywania przewozów pasażerskich w ramach obowiązku świadczenia usług publicznych w okresie od dnia 1 października 2001 r.
+#### Rozdział 4b Rekompensata dla PKP Przewozy Regionalne sp. z o.o. z tytułu wykonywania przewozów pasażerskich w ramach obowiązku świadczenia usług publicznych w okresie od dnia 1 października 2001 r. do dnia 30 kwietnia 2004 r.
 
 **Art. 33m.**
 
@@ -692,7 +689,7 @@ do dnia 30 kwietnia 2004 r.
 
 2. Pożyczki, o których mowa w ust. 1, zostaną udzielone na podstawie umów zawartych w 2008 r. i w 2009 r. pomiędzy Skarbem Państwa reprezentowanym przez ministra właściwego do spraw finansów publicznych a PKP SA.
 
-3. Pożyczki, o których mowa w ust. 1, mogą zostać przekazane PKP SA w ratach. Pierwsza rata każdej z pożyczek nie może stanowić mniej niż 35 % kwot określonych odpowiednio w ust. 1 pkt 1 i 2, a ich przekazanie powinno nastąpić nie później niż do dnia 30 czerwca odpowiednio 2008 r. i 2009 r.
+3. Pożyczki, o których mowa w ust. 1, mogą zostać przekazane PKP SA w ratach. Pierwsza rata każdej z pożyczek nie może stanowić mniej niż 35 % kwot określonych odpowiednio w ust. 1 pkt 1 i 2, a ich przekazanie powinno nastąpić niepóźniej niż do dnia 30 czerwca odpowiednio 2008 r. i 2009 r.
 
 4. Umowy, o których mowa w ust. 2, określą w szczególności terminy przekazywania rat pożyczek, wysokość odsetek, terminy i sposób zwrotu pożyczek wraz z odsetkami oraz innymi kosztami z nimi związanymi.
 
@@ -704,7 +701,7 @@ do dnia 30 kwietnia 2004 r.
 
 **Art. 33t.**
 
-1. Wykonanie zobowiązań PKP SA z tytułu pożyczek, o których mowa w art. 33r ust. 1, wraz z odsetkami oraz innymi kosztami z nimi związanymi nastąpi w terminach określonych w umowach, o których mowa w art. 33r ust. 2, jednak nie później niż do dnia 31 grudnia 2009 r.
+1. Wykonanie zobowiązań PKP SA z tytułu pożyczek, o których mowa w art. 33r ust. 1, wraz z odsetkami oraz innymi kosztami z nimi związanymi nastąpi w terminach określonych w umowach, o których mowa w art. 33r ust. 2, jednak niepóźniej niż do dnia 31 grudnia 2009 r.
 
 2. Zobowiązania PKP SA z tytułu udzielonych pożyczek, o których mowa w art. 33r ust. 1, wraz z odsetkami oraz innymi kosztami z nimi związanymi mogą być również uregulowane poprzez przeniesienie na rzecz Skarbu Państwa:
 
@@ -726,7 +723,7 @@ do dnia 30 kwietnia 2004 r.
 
 **Art. 33u.**
 
-1. Należące do Skarbu Państwa udziały w kapitale zakładowym PKP PR obejmują samorządy województw w dniu nabycia przez Skarb Państwa wszystkich udziałów w kapitale zakładowym PKP PR, nie wcześniej jednak niż w dniu wejścia w życie przepisów wydanych na podstawie ust. 3.
+1. Należące do Skarbu Państwa udziały w kapitale zakładowym PKP PR obejmują samorządy województw w dniu nabycia przez Skarb Państwa wszystkich udziałów w kapitale zakładowym PKP PR, niewcześniej jednak niż w dniu wejścia w życie przepisów wydanych na podstawie ust. 3.
 
 2. Samorządy województw obejmą udziały w kapitale zakładowym PKP PR w liczbie określonej w przepisach wydanych na podstawie ust. 3.
 
@@ -795,7 +792,7 @@ do dnia 30 kwietnia 2004 r.
 
 3. Emisja skarbowych papierów wartościowych następuje z dniem zarejestrowania skarbowych papierów wartościowych w depozycie papierów wartościowych oraz w kwocie równej wartości nominalnej wyemitowanych papierów wartościowych.
 
-4. Do emisji skarbowych papierów wartościowych nie stosuje się przepisów art. 98 i art. 102 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2023 r. poz. 1270, z późn. zm. ) oraz przepisów wydanych na podstawie art. 97 tej ustawy.
+4. Do emisji skarbowych papierów wartościowych nie stosuje się przepisów art. 98 i art. 102 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, z późn. zm. ) oraz przepisów wydanych na podstawie art. 97 tej ustawy.
 
 **Art. 33z.**
 
@@ -919,7 +916,7 @@ do dnia 30 kwietnia 2004 r.
 
 4a. Nieruchomości PKP SA mogą być:
 
-- **1)** zbywane w trybie bezprzetargowym według ceny rynkowej na rzecz Skarbu Państwa w celu włączenia do Zasobu Nieruchomości, o którym mowa w ustawie z dnia 20 lipca 2017 r. o Krajowym Zasobie Nieruchomości (Dz. U. z 2023 r. poz. 1054, 1688 i 1693), do Zasobu Spółki Celowej, o której mowa w ustawie z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym, w tym na własność tej Spółki;
+- **1)** zbywane w trybie bezprzetargowym według ceny rynkowej na rzecz Skarbu Państwa w celu włączenia do Zasobu Nieruchomości, o którym mowa w ustawie z dnia 20 lipca 2017 r. o Krajowym Zasobie Nieruchomości (Dz. U. z 2025 r. poz. 834 oraz z 2026 r. poz. 39 i 426), do Zasobu Spółki Celowej, o której mowa w ustawie z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym, w tym na własność tej Spółki;
 - **2)** przedmiotem zamiany z nieruchomościami, w stosunku do których: o Centralnym Porcie Komunikacyjnym, jest właścicielem lub użytkownikiem wieczystym,
     - **a)** na mocy ustawy z dnia 20 lipca 2017 r. o Krajowym Zasobie Nieruchomości, Krajowy Zasób Nieruchomości wykonuje prawo własności i inne prawa rzeczowe na rzecz Skarbu Państwa,
     - **b)** na mocy ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym, Spółka Celowa wykonuje prawo własności i inne prawa rzeczowe na rzecz Skarbu Państwa,
@@ -932,9 +929,9 @@ do dnia 30 kwietnia 2004 r.
 
 **Art. 39a.**
 
-1. W 2010 r. PKP SA wniesie w formie wkładu niepieniężnego do spółki Przewozy Regionalne sp. z o.o., zwanej dalej „PR”, nieruchomości niezbędne do prowadzenia działalności w zakresie kolejowych przewozów pasażerskich, określone uchwałą walnego zgromadzenia PKP SA, według wartości skorygowanej aktywów netto, nie wyższej niż 300 mln zł.
+1. W 2010 r. PKP SA wniesie w formie wkładu niepieniężnego do spółki Przewozy Regionalne sp. z o.o., zwanej dalej „PR”, nieruchomości niezbędne do prowadzenia działalności w zakresie kolejowych przewozów pasażerskich, określone uchwałą walnego zgromadzenia PKP SA, według wartości skorygowanej aktywów netto, niewyższej niż 300 mln zł.
 
-2. Skarb Państwa, reprezentowany przez ministra właściwego do spraw transportu, nabędzie ze środków, o których mowa w art. 3b ust. 1 ustawy z dnia 16 grudnia 2005 r. o Funduszu Kolejowym (Dz. U. z 2023 r. poz. 21 i 1720 oraz z 2024 r. poz. 123), od PKP SA udziały objęte w kapitale zakładowym PR w zamian za wniesiony wkład niepieniężny, o którym mowa w ust. 1, w terminie 14 dni od dnia zarejestrowania podwyższonego kapitału zakładowego w PR z tytułu wniesienia tego wkładu.
+2. Skarb Państwa, reprezentowany przez ministra właściwego do spraw transportu, nabędzie ze środków, o których mowa w art. 3b ust. 1 ustawy z dnia 16 grudnia 2005 r. o Funduszu Kolejowym (Dz. U. z 2024 r. poz. 1133 oraz z 2026 r. poz. 635), od PKP SA udziały objęte w kapitale zakładowym PR w zamian za wniesiony wkład niepieniężny, o którym mowa w ust. 1, w terminie 14 dni od dnia zarejestrowania podwyższonego kapitału zakładowego w PR z tytułu wniesienia tego wkładu.
 
 3. Z dniem nabycia przez Skarb Państwa od PKP SA udziałów w kapitale zakładowym PR podlegają one nieodpłatnemu przekazaniu na rzecz samorządów województw proporcjonalnie do liczby objętych przez nie udziałów w PR zgodnie z przepisami wydanymi na podstawie art. 33u ust. 3 ustawy.
 
@@ -942,7 +939,7 @@ do dnia 30 kwietnia 2004 r.
 
 **Art. 39b.**
 
-1. Mienie PKP SA lub mienie spółek, o których mowa w art. 14 ust. 1 i art. 15 ust. 1, będące pojazdem historycznym w rozumieniu art. 4 pkt 6h ustawy z dnia 28 marca 2003 r. o transporcie kolejowym można nieodpłatnie przekazać w drodze umowy darowizny na rzecz organizacji pozarządowej posiadającej osobowość prawną oraz status organizacji pożytku publicznego w rozumieniu ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2023 r. poz. 571) lub posiadającej świadectwo bezpieczeństwa lub certyfikat bezpieczeństwa, o których mowa w art. 4 pkt 18 i 18a ustawy z dnia 28 marca 2003 r. o transporcie kolejowym, oraz co najmniej pięcioletnie doświadczenie w zakresie sprawowania opieki nad zabytkami ruchomymi, będącymi wytworami techniki kolejowej, realizowanej w sposób określony w art. 5 ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami (Dz. U. z 2022 r. poz. 840 oraz z 2023 r. poz. 951, 1688 i 1904).
+1. Mienie PKP SA lub mienie spółek, o których mowa w art. 14 ust. 1 i art. 15 ust. 1, będące pojazdem historycznym w rozumieniu art. 4 pkt 6h ustawy z dnia 28 marca 2003 r. o transporcie kolejowym można nieodpłatnie przekazać w drodze umowy darowizny na rzecz organizacji pozarządowej posiadającej osobowość prawną oraz status organizacji pożytku publicznego w rozumieniu ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2025 r. poz. 1338) lub posiadającej świadectwo bezpieczeństwa lub certyfikat bezpieczeństwa, o których mowa w art. 4 pkt 18 i 18a ustawy z dnia 28 marca 2003 r. o transporcie kolejowym, oraz co najmniej pięcioletnie doświadczenie w zakresie sprawowania opieki nad zabytkami ruchomymi, będącymi wytworami techniki kolejowej, realizowanej w sposób określony w art. 5 ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami (Dz. U. z 2024 r. poz. 1292 i 1907, z 2025 r. poz. 1168 i 1673 oraz z 2026 r. poz. 483 i 875).
 
 2. Umowa, o której mowa w ust. 1, zawiera w szczególności:
 
@@ -951,7 +948,7 @@ do dnia 30 kwietnia 2004 r.
 - **3)** oświadczenie obdarowanego o posiadaniu co najmniej pięcioletniego doświadczenia w zakresie sprawowania opieki nad zabytkami ruchomymi, będącymi wytworami techniki kolejowej, realizowanej w sposób określony w art. 5 ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami;
 - **4)** zobowiązanie obdarowanego do nierozporządzania darowanym mieniem bez zgody darczyńcy;
 - **5)** zobowiązanie obdarowanego do utrzymania darowanego mienia w stanie niepogorszonym;
-- **6)** określenie zasad odpowiedzialności za niewykonanie lub nienależyte wykonanie umowy, w tym nakładania kary umownej za niewykonanie zobowiązań, o których mowa w pkt 4 i 5, w wysokości nie niższej niż trzykrotność wartości rynkowej darowanego mienia ustalonej na dzień zawarcia umowy;
+- **6)** określenie zasad odpowiedzialności za niewykonanie lub nienależyte wykonanie umowy, w tym nakładania kary umownej za niewykonanie zobowiązań, o których mowa w pkt 4 i 5, w wysokości nieniższej niż trzykrotność wartości rynkowej darowanego mienia ustalonej na dzień zawarcia umowy;
 - **7)** zobowiązanie obdarowanego do poddania się kontrolom darowanego mienia na żądanie darczyńcy.
 
 3. Informacje o zawarciu umowy, o której mowa w ust. 1, w tym wykaz darowanego mienia, udostępnia się na stronie internetowej darczyńcy.
@@ -965,7 +962,7 @@ do dnia 30 kwietnia 2004 r.
 - **1)** określenie celu darowizny;
 - **2)** wykaz darowanego mienia;
 - **3)** zobowiązanie obdarowanego do nierozporządzania darowanym mieniem bez zgody darczyńcy;
-- **4)** określenie zasad odpowiedzialności za niewykonanie lub nienależyte wykonanie umowy, w tym nakładania kary umownej za niewykonanie zobowiązania, o którym mowa w pkt 3, w wysokości nie niższej niż trzykrotność wartości rynkowej darowanego mienia ustalonej na dzień zawarcia umowy;
+- **4)** określenie zasad odpowiedzialności za niewykonanie lub nienależyte wykonanie umowy, w tym nakładania kary umownej za niewykonanie zobowiązania, o którym mowa w pkt 3, w wysokości nieniższej niż trzykrotność wartości rynkowej darowanego mienia ustalonej na dzień zawarcia umowy;
 - **5)** zobowiązanie obdarowanego do poddania się kontrolom darowanego mienia na żądanie darczyńcy.
 
 3. Informacje o zawarciu umowy, o której mowa w ust. 1, w tym wykaz darowanego mienia, udostępnia się na stronie internetowej darczyńcy.
@@ -974,7 +971,7 @@ do dnia 30 kwietnia 2004 r.
 
 **Art. 39e.** PKP SA jako użytkownik wieczysty nieruchomości wnoszący wkłady niepieniężne obejmujące nieruchomości do spółek utworzonych na podstawie art. 14 i art. 15 lub spółek, o których mowa w art. 78a, lub spółki, do których PKP SA wnosi na podstawie ustawy nieruchomości w ramach wkładu niepieniężnego, są uprawnione do żądania odłączenia z dotychczasowej księgi wieczystej części nieruchomości i założenia dla niej nowej księgi wieczystej albo jej przyłączenia do nieruchomości, dla której jest prowadzona księga wieczysta, albo połączenia kilku nieruchomości stanowiących całość gospodarczą lub graniczących ze sobą w księdze wieczystej w jedną nieruchomość.
 
-**Art. 39f.** Podmiot zarządzający zapleczem technicznym pasażerskiego i towarowego taboru kolejowego, zlokalizowanym na gruncie o nieuregulowanym na rzecz PKP SA stanie prawnym, stanowiącym teren zamknięty, o którym mowa w art. 2 pkt 9 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2023 r. poz. 1752, 1615, 1688 i 1762), w celu wykonania robót budowlanych dotyczących infrastruktury zaplecza, dysponuje nieruchomością lub jej częścią, na której położone jest to zaplecze, na cele budowlane w rozumieniu przepisów ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2023 r. poz. 682, z późn. zm. ), pod warunkiem że nieruchomość zarządzana jest przez podmiot zarządzający na podstawie umowy zawartej z PKP SA, której przedmiotem jest oddanie nieruchomości do korzystania, i PKP SA wyraziła zgodę na wykonanie robót budowlanych.
+**Art. 39f.** Podmiot zarządzający zapleczem technicznym pasażerskiego i towarowego taboru kolejowego, zlokalizowanym na gruncie o nieuregulowanym na rzecz PKP SA stanie prawnym, stanowiącym teren zamknięty, o którym mowa w art. 2 pkt 9 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151 i 1824 oraz z 2025 r. poz. 1019, 1542 i 1792), w celu wykonania robót budowlanych dotyczących infrastruktury zaplecza, dysponuje nieruchomością lub jej częścią, na której położone jest to zaplecze, na cele budowlane w rozumieniu przepisów ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2026 r. poz. 524, 605 i 646), pod warunkiem że nieruchomość zarządzana jest przez podmiot zarządzający na podstawie umowy zawartej z PKP SA, której przedmiotem jest oddanie nieruchomości do korzystania, i PKP SA wyraziła zgodę na wykonanie robót budowlanych.
 
 **Art. 40.**
 
@@ -1031,7 +1028,7 @@ do dnia 30 kwietnia 2004 r.
 
 2. (uchylony)
 
-3. Osobom zajmującym lokal, niespełniającym warunków, o których mowa w ust. 1 i ust. 2, może być sprzedany ten lokal bez możliwości zastosowania przepisu art. 44 ust. 2.
+3. Osobom zajmującym lokal, niespełniającym warunków, o których mowa w ust. 1 i ust. 2 , może być sprzedany ten lokal bez możliwości zastosowania przepisu art. 44 ust. 2.
 
 4. Osobom, o których mowa w ust. 1, przysługuje prawo pierwszeństwa w nabyciu lokalu mieszkalnego w rozumieniu ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami na zasadach preferencyjnych, o których mowa w niniejszej ustawie.
 
@@ -1061,7 +1058,7 @@ do dnia 30 kwietnia 2004 r.
 2. Sprzedaż lokalu mieszkalnego następuje po cenie ustalonej na zasadach określonych w przepisach o gospodarce nieruchomościami, pomniejszonej o:
 
 - **1)** 6 % za każdy rok pracy najemcy w PKP, PKP SA oraz w przedsiębiorstwach państwowych, jednostkach organizacyjnych i podmiotach, o których mowa w art. 42 ust. 1 pkt 3 i 3a,
-- **2)** oraz 3 % – za każdy rok najmu mieszkania od PKP albo PKP i PKP SA łącznie, – nie więcej jednak niż o 95 %.
+- **2)** oraz 3 % – za każdy rok najmu mieszkania od PKP albo PKP i PKP SA łącznie, – niewięcej jednak niż o 95 %.
 
 2a. Jeżeli osobą uprawnioną jest emeryt, rencista lub wdowa (wdowiec) po niej, to korzysta on (ona) z obniżki 95 % ceny.
 
@@ -1142,7 +1139,7 @@ do dnia 30 kwietnia 2004 r.
 
 **Art. 51.**
 
-1. Pracownikowi, zatrudnionemu u pracodawców określonych w art. 48, któremu w latach 2000–2001 ze względu na wiek oraz łączny staż pracy, wykonywanej stale i w pełnym wymiarze czasu pracy, brakuje nie więcej niż 3 lata do nabycia prawa do emerytury, w szczególności do emerytury kolejowej, może być przyznane prawo do urlopu kolejowego, w wymiarze do lat 3, pod warunkiem złożenia przez pracownika oświadczenia o wyrażeniu zgody na rozwiązanie stosunku pracy z dniem zakończenia urlopu kolejowego.
+1. Pracownikowi, zatrudnionemu u pracodawców określonych w art. 48, któremu w latach 2000–2001 ze względu na wiek oraz łączny staż pracy, wykonywanej stale i w pełnym wymiarze czasu pracy, brakuje niewięcej niż 3 lata do nabycia prawa do emerytury, w szczególności do emerytury kolejowej, może być przyznane prawo do urlopu kolejowego, w wymiarze do lat 3, pod warunkiem złożenia przez pracownika oświadczenia o wyrażeniu zgody na rozwiązanie stosunku pracy z dniem zakończenia urlopu kolejowego.
 
 2. Prawo do urlopu kolejowego może być przyznane pracownikowi, który był zatrudniony na kolei, w rozumieniu przepisów o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych, co najmniej 15 lat, w tym w zakładach pracy określonych w art. 48 łącznie i nieprzerwanie co najmniej 5 lat, niezależnie od formy stosunku pracy, przed skierowaniem na urlop kolejowy.
 
@@ -1170,7 +1167,7 @@ do dnia 30 kwietnia 2004 r.
 
 1. W okresie korzystania z urlopu kolejowego, o którym mowa w art. 51 ust. 1, pracownik otrzymuje świadczenie socjalne w wysokości 60 % miesięcznego ekwiwalentu pieniężnego, obliczanego jak wynagrodzenie za urlop wypoczynkowy, pomniejszone o kwotę odprowadzanych składek na ubezpieczenie emerytalne, rentowe oraz zdrowotne w części finansowanej przez ubezpieczonego.
 
-2. Świadczenie socjalne jest wypłacane miesięcznie, nie później niż w terminie wypłaty wynagrodzeń u pracodawcy.
+2. Świadczenie socjalne jest wypłacane miesięcznie, niepóźniej niż w terminie wypłaty wynagrodzeń u pracodawcy.
 
 3. Świadczenie socjalne, o którym mowa w ust. 1, podlega waloryzacji w trybie i na zasadach dotyczących emerytur.
 
@@ -1182,7 +1179,7 @@ do dnia 30 kwietnia 2004 r.
 
 **Art. 54.**
 
-1. W przypadkach wystąpienia okresowych trudności finansowych lub ograniczenia zadań w PKP, PKP SA, a także w spółkach utworzonych w trybie art. 14, 15 i art. 19, podmioty te mogą zwolnić pracownika z obowiązku świadczenia pracy. Zwolnienia dokonuje się na czas oznaczony, nie krótszy niż miesiąc i nie dłuższy niż rok.
+1. W przypadkach wystąpienia okresowych trudności finansowych lub ograniczenia zadań w PKP, PKP SA, a także w spółkach utworzonych w trybie art. 14, 15 i art. 19, podmioty te mogą zwolnić pracownika z obowiązku świadczenia pracy. Zwolnienia dokonuje się na czas oznaczony, niekrótszy niż miesiąc i niedłuższy niż rok.
 
 2. Przepis ust. 1 nie dotyczy pracowników, którzy spełniają wymóg wieku i stażu pracy określony w art. 51 ust. 1.
 
@@ -1243,7 +1240,7 @@ do dnia 30 kwietnia 2004 r.
 - **1)** ogłasza przetarg na wybór towarzystwa funduszy inwestycyjnych albo
 - **2)** tworzy towarzystwo funduszy inwestycyjnych.
 
-2. Uczestnikami przetargu, o którym mowa w ust. 1 pkt 1, mogą być wyłącznie towarzystwa funduszy inwestycyjnych w rozumieniu ustawy z dnia 27 maja 2004 r. o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi (Dz. U. z 2023 r. poz. 681, 825, 1723 i 1941).
+2. Uczestnikami przetargu, o którym mowa w ust. 1 pkt 1, mogą być wyłącznie towarzystwa funduszy inwestycyjnych w rozumieniu ustawy z dnia 27 maja 2004 r. o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi (Dz. U. z 2026 r. poz. 60, 176, 484, 644 i 846).
 
 3. Warunkiem uczestnictwa w przetargu, o którym mowa w ust. 1 pkt 1, jest przedstawienie przez towarzystwo funduszy inwestycyjnych projektu statutu Funduszu.
 
@@ -1315,7 +1312,7 @@ do dnia 30 kwietnia 2004 r.
 
 **Art. 74.**
 
-1. Byłemu pracownikowi kolejowemu pobierającemu emeryturę lub rentę z tytułu niezdolności do pracy, przyznaną na podstawie przepisów o zaopatrzeniu emerytalnym pracowników kolejowych i ich rodzin lub przepisów ustawy z dnia 12 czerwca 1975 r. o świadczeniach z tytułu wypadków przy pracy i chorób zawodowych (Dz. U. z 1983 r. poz. 144, z późn. zm. ) albo przepisów ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2022 r. poz. 504 i 1504), a także członkom rodziny tego pracownika pobierającym po nim rentę rodzinną przyznaną na podstawie wymienionych przepisów, przysługuje prawo do deputatu węglowego w ilości 1800 kg węgla kamiennego rocznie, w formie ekwiwalentu pieniężnego.
+1. Byłemu pracownikowi kolejowemu pobierającemu emeryturę lub rentę z tytułu niezdolności do pracy, przyznaną na podstawie przepisów o zaopatrzeniu emerytalnym pracowników kolejowych i ich rodzin lub przepisów ustawy z dnia 12 czerwca 1975 r. o świadczeniach z tytułu wypadków przy pracy i chorób zawodowych (Dz. U. z 1983 r. poz. 144, z późn. zm. ) albo przepisów ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2025 r. poz. 1749 oraz z 2026 r. poz. 26 i 425), a także członkom rodziny tego pracownika pobierającym po nim rentę rodzinną przyznaną na podstawie wymienionych przepisów, przysługuje prawo do deputatu węglowego w ilości 1800 kg węgla kamiennego rocznie, w formie ekwiwalentu pieniężnego.
 
 2. Za podstawę ustalenia wysokości ekwiwalentu pieniężnego, o którym mowa w ust. 1, przyjmuje się przeciętną średnioroczną cenę detaliczną 1000 kg węgla kamiennego z roku poprzedzającego rok, w którym ekwiwalent ma być wypłacany, ogłaszaną przez Prezesa Głównego Urzędu Statystycznego w terminie do dnia 20 stycznia każdego roku, w formie komunikatu, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, skorygowaną o przewidywany w ustawie budżetowej średnioroczny wskaźnik wzrostu cen towarów i usług konsumpcyjnych dla gospodarstw domowych emerytów i rencistów na rok planowany.
 
@@ -1339,7 +1336,7 @@ do dnia 30 kwietnia 2004 r.
 
 **Art. 74a.**
 
-1. Działalność socjalną dla emerytów i rencistów będących byłymi pracownikami PKP i ich rodzin prowadzą, na zasadach określonych w przepisach ustawy z dnia 4 marca 1994 r. o zakładowym funduszu świadczeń socjalnych (Dz. U. z 2022 r. poz. 923), spółki utworzone na podstawie art. 14, 15 i 19 oraz spółki, o których mowa w art. 78a, z wyłączeniem PKP PR. Przepis art. 5 ust. 5 ustawy z dnia 4 marca 1994 r. o zakładowym funduszu świadczeń socjalnych stosuje się odpowiednio.
+1. Działalność socjalną dla emerytów i rencistów będących byłymi pracownikami PKP i ich rodzin prowadzą, na zasadach określonych w przepisach ustawy z dnia 4 marca 1994 r. o zakładowym funduszu świadczeń socjalnych (Dz. U. z 2024 r. poz. 288 oraz z 2026 r. poz. 25), spółki utworzone na podstawie art. 14, 15 i 19 oraz spółki, o których mowa w art. 78a, z wyłączeniem PKP PR. Przepis art. 5 ust. 5 ustawy z dnia 4 marca 1994 r. o zakładowym funduszu świadczeń socjalnych stosuje się odpowiednio.
 
 2. Działalność, o której mowa w ust. 1, przejmuje spółka, która przejęła działalność jednostki organizacyjnej PKP, w której pracownik był zatrudniony bezpośrednio przed przejściem na emeryturę lub rentę.
 
@@ -1359,7 +1356,7 @@ do dnia 30 kwietnia 2004 r.
 
 **Art. 78a.**
 
-1. Spółki utworzone przez PKP do dnia, w którym skuteczny stał się wpis PKP SA do rejestru handlowego , mogą za zgodą ministra właściwego do spraw transportu prowadzić jednocześnie działalność w zakresie wykonywania przewozów kolejowych i zarządzania liniami kolejowymi o znaczeniu lokalnym, gdy jest to uzasadnione ważnym interesem społecznym lub gospodarczym.
+1. Spółki utworzone przez PKP do dnia, w którym skuteczny stał się wpis PKP SA do rejestru handlowego, mogą za zgodą ministra właściwego do spraw transportu prowadzić jednocześnie działalność w zakresie wykonywania przewozów kolejowych i zarządzania liniami kolejowymi o znaczeniu lokalnym, gdy jest to uzasadnione ważnym interesem społecznym lub gospodarczym.
 
 2. Do przekazania mienia spółkom, o których mowa w ust. 1, w tym linii kolejowych oraz innych nieruchomości niezbędnych do zarządzania liniami kolejowymi stosuje się odpowiednio zasady, warunki i tryb określone w art. 17.
 
@@ -1367,7 +1364,7 @@ do dnia 30 kwietnia 2004 r.
 
 **Art. 80.**
 
-1. W sprawach wszczętych na podstawie przepisów art. 13a–13f ustawy, o której mowa w art. 1 pkt 1, przed dniem wykreślenia PKP z rejestru przedsiębiorstw państwowych , stosuje się odpowiednio przepisy ustawy.
+1. W sprawach wszczętych na podstawie przepisów art. 13a–13f ustawy, o której mowa w art. 1 pkt 1, przed dniem wykreślenia PKP z rejestru przedsiębiorstw państwowych, stosuje się odpowiednio przepisy ustawy.
 
 2. W sprawach, o których mowa w art. 34–37, wszczętych przed dniem wejścia w życie ustawy stosuje się przepisy ustawy.
 
@@ -1389,13 +1386,13 @@ do dnia 30 kwietnia 2004 r.
 
 6. Sprawy, o których mowa w ust. 5, rozpoznaje sąd właściwy ze względu na miejsce położenia nieruchomości.
 
-7. Przekazanie nieruchomości jest nieodpłatne i pomniejsza z dniem przekazania majątek PKP SA, a także kapitał zapasowy o wartość bilansową przekazywanego mienia, w następnej kolejności może być pomniejszony kapitał rezerwowy oraz kapitał rezerwowy z aktualizacji wyceny. Pomniejszenie kapitału zapasowego i rezerwowego następuje z zachowaniem warunków określonych w art. 427 § 4 i 5 Kodeksu handlowego .
+7. Przekazanie nieruchomości jest nieodpłatne i pomniejsza z dniem przekazania majątek PKP SA, a także kapitał zapasowy o wartość bilansową przekazywanego mienia, w następnej kolejności może być pomniejszony kapitał rezerwowy oraz kapitał rezerwowy z aktualizacji wyceny. Pomniejszenie kapitału zapasowego i rezerwowego następuje z zachowaniem warunków określonych w art. 427 § 4 i 5 Kodeksu handlowego.
 
 8. Od dnia zawarcia umowy przechodzą na gminę wierzytelności związane z przekazywanymi nieruchomościami, w tym wierzytelności z tytułu zaległych czynszów.
 
 9. Kaucje mieszkaniowe wniesione przez najemców przekazujący wypłaca gminie najpóźniej w dniu zawarcia umowy w takiej wysokości, w jakiej należałoby je zwrócić najemcom w tym dniu.
 
-10. Umowy najmu lokali mieszkalnych, mieszczących się w przekazanych gminie budynkach, przekształcają się, z mocy prawa, z dniem przekazania – w umowy najmu zawarte na czas nieoznaczony. Do umów tych mają zastosowanie przepisy o najmie lokali mieszkalnych i dodatkach mieszkaniowych .
+10. Umowy najmu lokali mieszkalnych, mieszczących się w przekazanych gminie budynkach, przekształcają się, z mocy prawa, z dniem przekazania – w umowy najmu zawarte na czas nieoznaczony. Do umów tych mają zastosowanie przepisy o najmie lokali mieszkalnych i dodatkach mieszkaniowych.
 
 **Art. 82.**
 
@@ -1408,6 +1405,6 @@ do dnia 30 kwietnia 2004 r.
 - **1)** rozdziału 7, art. 65–67, art. 70, które wchodzą w życie w terminie, o którym mowa w art. 8 ust. 3;
 - **2)** art. 69 pkt 10, który wchodzi w życie z dniem 31 grudnia 2000 r.;
 - **3)** art. 69 pkt 9 i pkt 21 oraz art. 74, które wchodzą w życie z dniem 1 stycznia 2001 r.;
-- **4)** art. 71, który wchodzi w życie w terminie, o którym mowa w art. 8 ust. 3, jednak nie wcześniej niż dnia 2 stycznia 2001 r.
+- **4)** art. 71, który wchodzi w życie w terminie, o którym mowa w art. 8 ust. 3, jednak niewcześniej niż dnia 2 stycznia 2001 r.
 
 

@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-03-30 |
 | Data wydania | 2026-04-16 |
-| Ostatnia zmiana | 2026-06-05 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000522) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/522/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -150,7 +150,7 @@ source: pdf
     - **a)** przychody netto ze sprzedaży towarów i produktów, z uwzględnieniem dotacji, opustów, rabatów i innych zwiększeń lub zmniejszeń, bez podatku od towarów i usług oraz innych podatków bezpośrednio związanych z obrotem – w przypadku jednostek innych niż określone w lit. b–e,
     - **b)** przychody z umów z klientami, o których mowa w MSR – w przypadku jednostek stosujących MSR,
     - **c)** składkę przypisaną brutto – w przypadku zakładów ubezpieczeń i zakładów reasekuracji,
-    - **d)** sumę pozycji I, IV, VII, VIII i XI w rachunku zysków i strat określonych w załączniku nr 2 do ustawy – w przypadku banków krajowych, oddziałów instytucji kredytowych i oddziałów banków zagranicznych,
+    - **d)** sumę pozycji I, IV, VII, VIII i XI w rachunku zysków i strat określonych w załączniku nr 2 do ustawy – w przypadku banków krajowych, oddziałów instytucji kredytowych i [oddziałów banków zagranicznych] <oddziałów z państw trzecich>,
     - **e)** przychody w rozumieniu ram sprawozdawczości finansowej stosowanych przez jednostkę, na podstawie których są sporządzane sprawozdania finansowe jednostki – w przypadku jednostek mających siedzibę lub miejsce sprawowania zarządu poza terytorium Europejskiego Obszaru Gospodarczego, o których mowa w art. 63zd ust. 1 pkt 1 lit. b oraz pkt 2 lit.
 
 - **31)** kosztach i stratach – rozumie się przez to uprawdopodobnione zmniejszenia w okresie sprawozdawczym korzyści ekonomicznych, o wiarygodnie określonej wartości, w formie zmniejszenia wartości aktywów, albo zwiększenia wartości zobowiązań i rezerw, które doprowadzą do zmniejszenia kapitału własnego lub zwiększenia jego niedoboru w inny sposób niż wycofanie środków przez udziałowców lub właścicieli;
@@ -2144,7 +2144,7 @@ source: pdf
 
 1. Badaniu podlegają roczne skonsolidowane sprawozdania finansowe grup kapitałowych oraz roczne sprawo-zdania finansowe – kontynuujących działalność:
 
-- **1)** banków krajowych, oddziałów instytucji kredytowych, oddziałów banków zagranicznych, zakładów ubezpieczeń, zakładów reasekuracji, głównych oddziałów i oddziałów zakładów ubezpieczeń, głównych oddziałów i oddziałów zakładów reasekuracji oraz oddziałów zagranicznych firm inwestycyjnych;
+- **1)** banków krajowych, oddziałów instytucji kredytowych, [oddziałów banków zagranicznych] <oddziałów z państw trzecich>, zakładów ubezpieczeń, zakładów reasekuracji, głównych oddziałów i oddziałów zakładów ubezpieczeń, głównych oddziałów i oddziałów zakładów reasekuracji oraz oddziałów zagranicznych firm inwestycyjnych;
 - **1a)** spółdzielczych kas oszczędnościowo-kredytowych;
 - **2)** jednostek działających na podstawie przepisów o obrocie papierami wartościowymi, przepisów o świadczeniu usług finansowania społecznościowego dla przedsięwzięć gospodarczych oraz przepisów o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi oraz jednostek, o których mowa w art. 2 ust. 2b;
 - **2a)** jednostek działających na podstawie przepisów o organizacji i funkcjonowaniu funduszy emerytalnych;
@@ -2261,18 +2261,17 @@ source: pdf
 - **4)** sprawozdanie z działalności – w przypadku jednostek, o których mowa w art. 49 ust. 1,
 - **5)** sprawozdanie z atestacji sprawozdawczości zrównoważonego rozwoju – w przypadku jednostek, o których mowa w art. 63r ust. 1 – w terminie 15 dni od dnia zatwierdzenia rocznego sprawozdania finansowego.
 
-1a. (uchylony) 1b. Kierownik oddziału przedsiębiorcy zagranicznego składa we właściwym rejestrze sądowym roczne sprawozdanie finansowe oddziału.
+1a. (uchylony) 1b. Kierownik oddziału przedsiębiorcy zagranicznego składa we właściwym rejestrze sądowym roczne sprawozdanie finansowe oddziału. [1c. Kierownik oddziału, mających siedzibę poza terytorium Rzeczypospolitej Polskiej zakładu ubezpieczeń, zakładu reasekuracji, banku zagranicznego, instytucji kredytowej lub instytucji finansowej – w rozumieniu przepisów Prawa bankowego, zwanych dalej „instytucją kredytową lub finansową”, składa we właściwym rejestrze sądowym, sporządzone i zbadane zgodnie z przepisami prawa obowiązującymi w państwie siedziby instytucji kredytowej lub finansowej oraz przetłumaczone na język polski przez tłumacza przysięgłego, roczne sprawozdanie finansowe tej instytucji wraz ze sprawozdaniem z działalności oraz sprawozdaniem z badania.] <1c. Kierownik oddziału przedsiębiorcy zagranicznego będącego:
 
-1c. Kierownik oddziału, mających siedzibę poza terytorium Rzeczypospolitej Polskiej zakładu ubezpieczeń, zakładu reasekuracji, banku zagranicznego, instytucji kredytowej lub instytucji finansowej – w rozumieniu przepisów Prawa bankowego, zwanych dalej „instytucją kredytową lub finansową”, składa we właściwym rejestrze sądowym, sporządzone i zbadane zgodnie z przepisami prawa obowiązującymi w państwie siedziby instytucji kredytowej lub finansowej oraz przetłumaczone na język polski przez tłumacza przysięgłego, roczne sprawozdanie finansowe tej instytucji wraz ze sprawozdaniem z działalności oraz sprawozdaniem z badania.
+- **1)** instytucją kredytową albo instytucją finansową,
+- **2)** podmiotem albo bankiem zagranicznym, które utworzyły oddział z państwa trzeciego,
+- **3)** zakładem ubezpieczeń albo zakładem reasekuracji – składa we właściwym rejestrze sądowym, w terminie 60 dni od dnia zatwierdzenia rocznego sprawozdania finansowego, sporządzone i zbadane zgodnie z przepisami prawa obowiązującymi w państwie siedziby tego przedsiębiorcy zagranicznego oraz przetłumaczone na język polski, roczne sprawozdanie finansowe tego przedsiębiorcy zagranicznego wraz ze sprawozdaniem z działalności oraz sprawozdaniem z badania, przy czym tłumaczenie, które nie zostało wykonane przez tłumacza przysięgłego, zawiera o tym informację.
 
-1d. Przepis ust. 1c stosuje się odpowiednio do skonsolidowanego sprawozdania finansowego wraz ze skonsolidowanym sprawozdaniem z działalności oraz sprawozdaniem z badania.
+1e. Złożeniu we właściwym rejestrze sądowym nie podlega, z zastrzeżeniem ust. 1f, roczne sprawozdanie finansowe [oddziału instytucji kredytowej lub finansowej] <oddziału, o którym mowa w ust. 1c>.
 
-1e. Złożeniu we właściwym rejestrze sądowym nie podlega, z zastrzeżeniem ust. 1f, roczne sprawozdanie finansowe oddziału instytucji kredytowej lub finansowej.
+1f. Kierownik oddziału [instytucji kredytowej lub finansowej mającej] <przedsiębiorcy zagranicznego, o którym mowa w ust. 1c, mającego> siedzibę w państwie spoza Europejskiego Obszaru Gospodarczego, oprócz dokumentów wymienionych w ust. 1c, składa również we właściwym rejestrze sądowym podlegające obowiązkowi badania roczne sprawozdanie finansowe oddziału wraz ze sprawozdaniem z badania, jeżeli: 1) roczne sprawozdanie finansowe [tej instytucji kredytowej lub finansowej] <tego przedsiębiorcy zagranicznego> nie jest sporządzone według zasad przyjętych bądź równoważnych z przyjętymi w Europejskim Obszarze Gospodarczym lub [2) w państwie siedziby tej instytucji kredytowej lub finansowej nie jest spełniony warunek wzajemności w odniesieniu do instytucji kredytowych lub finansowych mających siedzibę w państwie z Europejskiego Obszaru Gospodarczego.]
 
-1f. Kierownik oddziału instytucji kredytowej lub finansowej mającej siedzibę w państwie spoza Europejskiego Obszaru Gospodarczego, oprócz dokumentów wymienionych w ust. 1c, składa również we właściwym rejestrze sądowym podlegające obowiązkowi badania roczne sprawozdanie finansowe oddziału wraz ze sprawozdaniem z badania, jeżeli:
-
-- **1)** roczne sprawozdanie finansowe tej instytucji kredytowej lub finansowej nie jest sporządzone według zasad przyjętych bądź równoważnych z przyjętymi w Europejskim Obszarze Gospodarczym lub
-- **2)** w państwie siedziby tej instytucji kredytowej lub finansowej nie jest spełniony warunek wzajemności w odniesieniu do instytucji kredytowych lub finansowych mających siedzibę w państwie z Europejskiego Obszaru Gospodarczego.
+- **2)** w państwie siedziby tego przedsiębiorcy zagranicznego nie jest spełniony warunek wzajemności w odniesieniu do takich przedsiębiorców zagranicznych mających siedzibę w państwie z Europejskiego Obszaru Gospodarczego.
 
 1g. Kierownik jednostki, o której mowa odpowiednio w art. 63f ust. 1 lub art. 63g ust. 1, składa we właściwym rejestrze sądowym odpowiednio sprawozdanie z płatności na rzecz administracji publicznej lub skonsolidowane sprawo-zdanie z płatności na rzecz administracji publicznej, wraz z rocznym sprawozdaniem finansowym, w terminie określonym w ust. 1.
 
@@ -2282,10 +2281,10 @@ source: pdf
 
 3a. Kierownik jednostki wraz ze sprawozdaniem finansowym, sprawozdaniem z działalności, skonsolidowanym sprawozdaniem finansowym, sprawozdaniem z działalności grupy kapitałowej, sprawozdaniem z płatności na rzecz administracji publicznej oraz skonsolidowanym sprawozdaniem z płatności na rzecz administracji publicznej składa we właściwym rejestrze sądowym również odmowę podpisu, do której ma zastosowanie art. 52 ust. 2, oraz oświadczenie lub odmowę złożenia oświadczenia, do których ma zastosowanie art. 52 ust. 2b, jeżeli zostały sporządzone.
 
-4. Kierownik jednostki dominującej niesporządzającej skonsolidowanego sprawozdania finansowego zgodnie z art. 56 ust. 2, składa we właściwym rejestrze sądowym przetłumaczone na język polski przez tłumacza przysięgłego:
+4. Kierownik jednostki dominującej niesporządzającej skonsolidowanego sprawozdania finansowego zgodnie z art. 56 ust. 2, składa we właściwym rejestrze sądowym przetłumaczone na język polski [przez tłumacza przysięgłego] :
 
 - **1)** skonsolidowane sprawozdanie finansowe jednostki dominującej wyższego szczebla wraz ze sprawozdaniem z badania,
-- **2)** skonsolidowane sprawozdanie z działalności jednostki dominującej wyższego szczebla – w ciągu 30 dni od dnia zatwierdzenia sprawozdania, o którym mowa w pkt 1, niepóźniej niż w ciągu 12 miesięcy od dnia bilansowego jednostki dominującej niesporządzającej skonsolidowanego sprawozdania finansowego.
+- **2)** skonsolidowane sprawozdanie z działalności jednostki dominującej wyższego szczebla [– w ciągu 30 dni od dnia zatwierdzenia sprawozdania, o którym mowa w pkt 1, niepóźniej niż w ciągu 12 miesięcy od dnia bilansowego jednostki dominującej niesporządzającej skonsolidowanego sprawozdania finansowego.] <– w ciągu 60 dni od dnia zatwierdzenia sprawozdania, o którym mowa w pkt 1, niepóźniej niż w ciągu 12 miesięcy od dnia bilansowego jednostki dominującej niesporządzającej skonsolidowanego sprawozdania finansowego, przy czym tłumaczenie, które nie zostało wykonane przez tłumacza przysięgłego, zawiera o tym informację.>
 
 5. Kierownik jednostki, o której mowa w art. 63r ust. 1, zamieszcza na stronie internetowej tej jednostki sprawozdanie z działalności w terminie 15 dni od dnia zatwierdzenia rocznego sprawozdania finansowego.
 

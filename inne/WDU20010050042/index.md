@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2000-12-15 |
 | Data wydania | 2001-01-24 |
-| Ostatnia zmiana | 2026-01-09 |
+| Ostatnia zmiana | 2026-10-16 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20010050042) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2001/42/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -219,6 +219,12 @@ source: pdf
 
 **Art. 13.** Członek samorządu zawodowego ma czynne i bierne prawo wyborcze.
 
+**Art. 13a.**
+
+1. Na wniosek okręgowej rady izby albo jej przewodniczącego lub Krajowej Rady Izby albo jej Prezesa pracodawca jest obowiązany zwolnić od pracy pracownika będącego członkiem organu izby lub członkiem izby wykonującym czynności na rzecz izby, bez prawa do wynagrodzenia.
+
+2. Krajowa Rada Izby określa zasady i tryb kompensacji wynagrodzenia przez organy samorządu zawodowego na czas zwolnień od pracy, o których mowa w ust. 1, oraz tryb zwrotu kosztów podróży i innych uzasadnionych wydatków poniesionych przez członka organu izby lub członka izby w związku z wykonywaniem czynności na rzecz izby.
+
 #### Rozdział 2 Okręgowe izby
 
 **Art. 14.**
@@ -286,7 +292,17 @@ source: pdf
 - **9)** występuje do okręgowego sądu dyscyplinarnego o wszczęcie postępowania dyscyplinarnego oraz prowadzi sprawy z zakresu odpowiedzialności zawodowej;
 - **10)** prowadzi rejestr ukaranych z tytułu odpowiedzialności dyscyplinarnej członków okręgowej izby.
 
-2. Okręgowa rada izby podejmuje uchwałę w sprawie wpisu na listę członków okręgowej izby oraz skreślenia z listy lub zawieszenia w prawach członka.
+2. Okręgowa rada izby podejmuje uchwałę w sprawie:
+
+- **1)** wpisu na listę członków okręgowej izby;
+- **2)** skreślenia z listy członków okręgowej izby, w terminie 30 dni od dnia powzięcia wiadomości o zaistnieniu zdarzenia, o którym mowa w art. 42 ust. 1 pkt 1, 2, 4 albo ust. 2;
+- **3)** zawieszenia w prawach członka, w terminie 30 dni od dnia powzięcia wiadomości o zaistnieniu zdarzenia, o którym mowa w art. 42 ust. 3 pkt 1, 3 albo
+
+4.
+
+2a. W wypadku, o którym mowa w art. 42 ust. 1 pkt 3, skreślenia z listy członków okręgowej izby dokonuje przewodniczący okręgowej rady izby niezwłocznie po otrzymaniu odpisu prawomocnego orzeczenia sądu dyscyplinarnego orzekającego karę, o której mowa w art. 54 ust. 1 pkt 4.
+
+2b. W wypadku, o którym mowa w art. 42 ust. 3 pkt 2, niezwłocznie po otrzymaniu odpisu prawomocnego orzeczenia sądu dyscyplinarnego orzekającego karę, o której mowa w art. 54 ust. 1 pkt 3, przewodniczący okręgowej rady izby wpisuje na liście członków okręgowej izby informację o zawieszeniu w prawach członka izby.
 
 3. Uchwała rady okręgowej izby w sprawie wpisu na listę członków powinna być podjęta w ciągu 2 miesięcy od dnia złożenia wniosku o wpis.
 
@@ -645,28 +661,28 @@ source: pdf
 1. Skreślenie z listy członków okręgowej izby następuje w wypadku:
 
 - **1)** wniosku członka;
-- **2)** orzeczenia o stwierdzeniu utraty uprawnień budowlanych;
+- **2)** orzeczenia o stwierdzeniu utraty uprawnień budowlanych, jeżeli ukarany utracił wszystkie posiadane uprawnienia budowlane;
 - **3)** orzeczenia kary, o której mowa w art. 54 ust. 1 pkt 4;
 - **4)** śmierci członka.
 
-2. Skreślenie z listy członków okręgowych izb może nastąpić także w wypadku nieuiszczania składek członkowskich przez okres 1 roku.
+2. Skreślenie z listy członków okręgowej izby może nastąpić także w wypadku nieuiszczania składek członkowskich, w wysokości lub terminach określonych uchwałą Krajowego Zjazdu Izby, przez okres roku.
 
 2a. Członek izby skreślony z listy członków okręgowej izby z przyczyn, o których mowa w ust. 1 pkt 1–3 oraz w ust. 2, podlega na swój wniosek ponownemu wpisowi na listę, jeżeli odbył szkolenie uzupełniające, z uwzględnieniem art. 54 ust. 1a. Tryb i zakres przeszkolenia ustala Krajowa Rada Izby.
 
 3. Zawieszenie w prawach członka izby następuje w wypadku:
 
-- **1)** orzeczenia kary, o której mowa w art. 96 ust. 1 pkt 3 ustawy – Prawo budowlane;
+- **1)** orzeczenia kary, o której mowa w art. 96 ust. 1 pkt 3 ustawy – Prawo budowlane, jeżeli zakaz obejmuje wszystkie samodzielne funkcje techniczne w budownictwie, do wykonywania których uprawniony był ukarany;
 - **2)** orzeczenia kary dyscyplinarnej o zawieszeniu w prawach członka izby;
-- **3)** nieuiszczania składek członkowskich przez okres dłuższy niż 6 miesięcy;
+- **3)** nieuiszczania składek członkowskich, w wysokości lub terminach określonych uchwałą Krajowego Zjazdu Izby, przez okres dłuższy niż 6 miesięcy;
 - **4)** wniosku członka izby, który czasowo zaprzestał wykonywania samodzielnej funkcji technicznej w budownictwie.
 
 **Art. 43.**
 
-1. Członkowi izby ukaranemu w trybie odpowiedzialności zawodowej izb architektów oraz inżynierów budownictwa lub dyscyplinarnej, do czasu zatarcia kary zawieszenia w prawach członka, nie przysługuje czynne i bierne prawo wyborcze.
+1. Członkowi izby zawieszonemu w prawach członka izby, do czasu zatarcia kary zawieszenia w prawach członka, nie przysługuje czynne i bierne prawo wyborcze.
 
-2. Członek izby, o którym mowa w ust. 1, nie może pełnić funkcji w organach izby, a jego mandat w tych organach wygasa.
+2. Członek izby zawieszony w prawach członka izby nie może pełnić funkcji w organach izby, a jego mandat w tych organach wygasa.
 
-3. Zawieszenie w prawach członka izby powoduje zakaz wykonywania samodzielnych funkcji technicznych w budownictwie, o których mowa w art. 14 ust. 1 pkt 1–5 ustawy – Prawo budowlane, na okres zawieszenia.
+3. Zawieszenie w prawach członka izby powoduje zakaz wykonywania samodzielnych funkcji technicznych w budownictwie, o których mowa w art. 12 ust. 1 pkt 1–5 ustawy – Prawo budowlane, na okres zawieszenia.
 
 **Art. 44.** Członek organów izby pełni swoje funkcje społecznie, chyba że Zjazd Krajowej Izby, w drodze uchwały, postanowi inaczej.
 
@@ -761,7 +777,7 @@ source: pdf
 
 **Art. 55.**
 
-1. Właściwy sąd dyscyplinarny przekazuje niezwłocznie okręgowej radzie odpis prawomocnego orzeczenia o nałożeniu kary z tytułu odpowiedzialności dyscyplinarnej w celu dokonania wpisu o ukaraniu w rejestrze, o którym mowa w art. 19 ust. 1 pkt 10.
+1. Właściwy sąd dyscyplinarny przekazuje niezwłocznie przewodniczącemu okręgowej rady izby odpis prawomocnego orzeczenia o nałożeniu kary z tytułu odpowiedzialności dyscyplinarnej w celu wykonania kary oraz dokonania wpisu o ukaraniu w rejestrze, o którym mowa w art. 19 ust. 1 pkt 10. Przewodniczący okręgowej rady izby niezwłocznie dokonuje wpisu o ukaraniu w tym rejestrze.
 
 2. (utracił moc) 2a. Zatarcie wpisu o ukaraniu z tytułu odpowiedzialności dyscyplinarnej następuje z urzędu po upływie:
 

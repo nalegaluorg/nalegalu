@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2015-09-11 |
 | Data wydania | 2015-10-19 |
-| Ostatnia zmiana | 2025-01-16 |
+| Ostatnia zmiana | 2026-11-18 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20150001639) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2015/1639/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 4 lutego 1994 r. o prawie autorskim i prawach pokrewnych (Dz. U. z 2006 r. Nr 90, poz. 631, z późn. zm. ) wprowadza się następujące zmiany:
@@ -341,22 +341,11 @@ source: pdf
 - **9)** w 2023 r. – 4 474 000 zł;
 - **10)** w 2024 r. – 4 577 000 zł.
 
-1a. W latach 2025–2034 maksymalny limit wydatków, o których mowa w ust. 1, na kolejne 10 lat wykonywania ustawy, w zakresie wydatków budżetu państwa, wynosi 61 641 000 zł, z tego:
+1a. (uchylony)
 
-- **1)** w 2025 r. – 5 463 000 zł;
-- **2)** w 2026 r. – 5 644 000 zł;
-- **3)** w 2027 r. – 5 785 000 zł;
-- **4)** w 2028 r. – 5 929 000 zł;
-- **5)** w 2029 r. – 6 077 000 zł;
-- **6)** w 2030 r. – 6 229 000 zł;
-- **7)** w 2031 r. – 6 385 000 zł;
-- **8)** w 2032 r. – 6 545 000 zł;
-- **9)** w 2033 r. – 6 708 000 zł;
-- **10)** w 2034 r. – 6 876 000 zł.
+2. (uchylony)
 
-2. Minister właściwy do spraw kultury i ochrony dziedzictwa narodowego monitoruje wykorzystanie rocznych limitów wydatków, o których mowa w ust. 1 i 1a, oraz wdraża mechanizm korygujący, o którym mowa w ust. 3.
-
-3. W przypadku gdy wielkość wydatków z tytułu dofinansowania na wypłatę wynagrodzenia za użyczanie przez biblioteki publiczne egzemplarzy utworów, o których mowa w art. 28 ust. 4 ustawy zmienianej w art. 1, obliczona w danym roku zgodnie z art. 35 ust. 7 tej ustawy, wyniesie więcej niż limit na dany rok określony w ust. 1 i 1a, wielkość wydatków z tytułu dofinansowania na wypłatę wynagrodzenia za użyczanie obniża się do poziomu określonego przez limit.
+3. (uchylony)
 
 **Art. 6.** Ustawa wchodzi w życie po upływie miesiąca od dnia ogłoszenia, z wyjątkiem art. 1 pkt 19, 21, 24 i 25, które wchodzą w życie z dniem 1 stycznia 2016 r.
 

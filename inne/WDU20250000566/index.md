@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 23 kwietnia 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o zasadach pozyskiwania informacji o niekaralności osób ubiegających się o zatrudnienie i osób zatrudnionych w podmiotach sektora finansowego
 
+*USTAWA z dnia 12 kwietnia 2018 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2025 poz. 566 |
@@ -22,14 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-04-23 |
 | Data wydania | 2025-04-29 |
-| Ostatnia zmiana | 2025-04-30 |
+| Ostatnia zmiana | 2026-10-08 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000566) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/566/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 12 kwietnia 2018 r. o zasadach pozyskiwania informacji o niekaralności osób ubiegających się o zatrudnienie i osób zatrudnionych w podmiotach sektora finansowego (Dz. U. z 2024 r. poz. 580), z uwzględnieniem zmiany wprowadzonej ustawą z dnia 20 grudnia 2024 r. o podmiotach obsługujących kredyty i nabywcach kredytów (Dz. U.
-z 2025 r. poz. 146) oraz zmian wynikających z przepisów ogłoszonych przed dniem 15 kwietnia 2025 r.
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje art. 76 ustawy z dnia 20 grudnia 2024 r. o podmiotach obsługujących kredyty i nabywcach kredytów (Dz. U. z 2025 r. poz. 146), który stanowi: „ Art. 76. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia, z wyjątkiem: 1) art. 65, art. 67 i art. 75, które wchodzą w życie z dniem następującym po dniu ogłoszenia; 2) art. 61 pkt 2 i art. 68, które wchodzą w życie po upływie 2 miesięcy od dnia ogłoszenia.”. Marszałek Sejmu: S. Hołownia
-USTAWA z dnia 12 kwietnia 2018 r.
-o zasadach pozyskiwania informacji o niekaralności osób ubiegających się o zatrudnienie i osób zatrudnionych w podmiotach sektora finansowego
 
 **Art. 1.**
 
@@ -57,7 +53,7 @@ o zasadach pozyskiwania informacji o niekaralności osób ubiegających się o z
 
 - **1)** bank krajowy, o którym mowa w art. 4 ust. 1 pkt 1 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2024 r. poz. 1646, 1685 i 1863 oraz z 2025 r. poz. 146 i 222);
 - **2)** instytucja kredytowa, o której mowa w art. 4 ust. 1 pkt 17 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe, oraz oddział instytucji kredytowej, o którym mowa w art. 4 ust. 1 pkt 18 tej ustawy;
-- **3)** oddział banku zagranicznego, o którym mowa w art. 4 ust. 1 pkt 20 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe;
+- **3)** oddział z państwa trzeciego, o którym mowa w art. 4 ust. 1 pkt 20a ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe;
 - **4)** przedstawicielstwo banku zagranicznego i przedstawicielstwo instytucji kredytowej, o których mowa w art. 42 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe;
 - **5)** przedsiębiorstwo pomocniczych usług bankowych, o którym mowa w art. 4 ust. 1 pkt 12 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe, mające siedzibę na terytorium państwa członkowskiego;
 - **6)** instytucja finansowa, o której mowa w art. 4 ust. 1 pkt 26 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 575/2013 z dnia 26 czerwca 2013 r. w sprawie wymogów ostrożnościowych dla instytucji kredytowych oraz zmieniającego rozporządzenie (UE) nr 648/2012 (Dz. Urz. UE L 176 z 27.06.2013, str. 1, z późn. zm. ), zwanego dalej „rozporządzeniem 575/2013”, lub instytucja finansowa, o której mowa w art. 4 ust. 1 pkt 14 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/2033 z dnia 27 listopada 2019 r. w sprawie wymogów ostrożnościowych dla firm inwestycyjnych oraz zmieniającego rozporządzenia (UE) nr 1093/2010, (UE) nr 575/2013, (UE) nr 600/2014 i (UE) nr 806/2014 (Dz. Urz. UE L 314 z 05.12.2019, str. 1, z późn. zm. ), zwanego dalej „rozporządzeniem 2019/2033”, mające siedzibę na terytorium państwa członkowskiego;
@@ -105,7 +101,7 @@ o zasadach pozyskiwania informacji o niekaralności osób ubiegających się o z
 - **44)** dominujący podmiot ubezpieczeniowy, o którym mowa w art. 3 ust. 1 pkt 5 ustawy z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej;
 - **45)** mieszany dominujący podmiot ubezpieczeniowy, o którym mowa w art. 3 ust. 1 pkt 21 ustawy z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej;
 - **46)** Krajowy Depozyt Papierów Wartościowych S.A., o którym mowa w art. 3 pkt 20 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi;
-- **47)** spółka, której Krajowy Depozyt Papierów Wartościowych S.A. przekazał wykonywanie czynności z zakresu zadań, o których mowa w art. 48 ust. 1 pkt 1–6 lub ust. 2 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi, zgodnie z art. 48 ust. 7 tej ustawy;
+- **47)** spółka, której Krajowy Depozyt Papierów Wartościowych S.A. przekazał wykonywanie czynności z zakresu zadań, o których mowa w art. 48 ust. 1 pkt 1– 6 lub ust. 2 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi, zgodnie z art. 48 ust. 7 tej ustawy;
 - **48)** centralny depozyt papierów wartościowych, o którym mowa w art. 3 pkt 21a ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi;
 - **49)** dom maklerski, o którym mowa w art. 95 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi;
 - **50)** zagraniczna firma inwestycyjna, o której mowa w art. 3 pkt 32 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi, oraz oddział zagranicznej firmy inwestycyjnej, o którym mowa w art. 117 tej ustawy;
@@ -193,7 +189,8 @@ o zasadach pozyskiwania informacji o niekaralności osób ubiegających się o z
 - **22)** art. 6 i art. 7 ustawy z dnia 5 lipca 2002 r. o ochronie niektórych usług świadczonych drogą elektroniczną opartych lub polegających na dostępie warunkowym (Dz. U. z 2025 r. poz. 177),
 - **23)** art. 522 i art. 523 ustawy z dnia 28 lutego 2003 r. – Prawo upadłościowe (Dz. U. z 2024 r. poz. 794 i 1222),
 - **24)** art. 225–232 ustawy z dnia 22 maja 2003 r. o działalności ubezpieczeniowej (Dz. U. z 2015 r. poz. 1206, 1273 i 1348) ,
-- **25)** art. 47 i art. 48 ustawy z dnia 22 maja 2003 r. o pośrednictwie ubezpieczeniowym (Dz. U. z 2016 r. poz. 2077, z 2017 r. poz. 60 i 2486 oraz z 2018 r. poz. 650 i 1629) ,
+- **25)** art. 47 i art. 48 ustawy z dnia 22 maja 2003 r. o pośrednictwie ubezpieczeniowym (Dz. U. z 2016 r. poz. 2077, z 2017 r. poz. 60 i 2486 oraz z 2018 r. poz. 650 i
+- **1629)** ,
 - **26)** art. 50 ustawy z dnia 20 kwietnia 2004 r. o pracowniczych programach emerytalnych (Dz. U. z 2024 r. poz. 556),
 - **27)** art. 40 ustawy z dnia 20 kwietnia 2004 r. o indywidualnych kontach emerytalnych oraz indywidualnych kontach zabezpieczenia emerytalnego (Dz. U. z 2024 r. poz. 707),
 - **28)** art. 287, art. 287a, art. 288a–293, art. 294a–296, art. 298 i art. 299 ustawy z dnia 27 maja 2004 r. o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi,
@@ -280,7 +277,7 @@ o zasadach pozyskiwania informacji o niekaralności osób ubiegających się o z
 
 **Art. 11.**
 
-1. Do osób, w przypadku których przed dniem wejścia w życie ustawy podmioty sektora finansowego rozpoczęły wykonywanie czynności zmierzających do podjęcia decyzji w sprawie ich zatrudnienia, jeżeli czynności te nie zostały przez te podmioty przed dniem wejścia w życie ustawy zakończone, stosuje się przepisy ustawy.
+1. Do osób, w przypadku których przed dniem wejścia w życie ustawy podmioty sektora finansowego roz-poczęły wykonywanie czynności zmierzających do podjęcia decyzji w sprawie ich zatrudnienia, jeżeli czynności te nie zostały przez te podmioty przed dniem wejścia w życie ustawy zakończone, stosuje się przepisy ustawy.
 
 2. Przepisy ustawy stosuje się także do osób, które w dniu wejścia w życie ustawy są zatrudnione w podmiotach sektora finansowego.
 

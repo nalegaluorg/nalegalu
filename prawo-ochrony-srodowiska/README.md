@@ -2,14 +2,18 @@
 
 Akty prawne z dziedziny: **Prawo ochrony środowiska**.
 
-Łącznie: **63** aktów
+Łącznie: **67** aktów
 
 | Akt | Tytuł | Typ | Status | Orzecznictwo |
 |-----|-------|-----|--------|:---:|
+| [WDU20260001632](WDU20260001632/index.md) | Ustawa z dnia 8 października 2026 r. o zmianie ustawy - Prawo ochrony środo | Ustawa | obowiązujący |  |
+| [WDU20260001453](WDU20260001453/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 22 październ | Obwieszczenie | obowiązujący |  |
+| [WDU20260001358](WDU20260001358/index.md) | Ustawa z dnia 4 września 2026 r. o zmianie ustawy - Prawo wodne | Ustawa | obowiązujący |  |
+| [WDU20260001335](WDU20260001335/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 września  | Obwieszczenie | obowiązujący |  |
+| [WDU20260001156](WDU20260001156/index.md) | Ustawa z dnia 17 lipca 2026 r. o zmianie ustawy - Prawo wodne | Ustawa | akt objęty tekstem jednolitym |  |
+| [WDU20260001033](WDU20260001033/index.md) | Ustawa z dnia 19 czerwca 2026 r. o zmianie ustawy - Prawo wodne | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20260000445](WDU20260000445/index.md) | Ustawa z dnia 27 lutego 2026 r. o zmianie ustawy o zmianie ustawy o szczegó | Ustawa | obowiązujący |  |
 | [WDU20250001812](WDU20250001812/index.md) | Ustawa z dnia 7 listopada 2025 r. o zmianie ustawy - Prawo ochrony środowis | Ustawa | obowiązujący |  |
-| [WDU20250000960](WDU20250000960/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 26 czerwca 2 | Obwieszczenie | obowiązujący |  |
-| [WDU20250000647](WDU20250000647/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 9 maja 2025  | Obwieszczenie | obowiązujący |  |
 | [WDU20250000216](WDU20250000216/index.md) | Ustawa z dnia 24 stycznia 2025 r. zmieniająca ustawę - Prawo wodne oraz ust | Ustawa | obowiązujący |  |
 | [WDU20240001940](WDU20240001940/index.md) | Ustawa z dnia 27 listopada 2024 r. o zmianie ustawy - Prawo ochrony środowi | Ustawa | obowiązujący |  |
 | [WDU20220001747](WDU20220001747/index.md) | Ustawa z dnia 23 czerwca 2022 r. o zmianie ustawy o finansach publicznych o | Ustawa | obowiązujący |  |
@@ -70,4 +74,4 @@ Akty prawne z dziedziny: **Prawo ochrony środowiska**.
 | [WDU20011001085](WDU20011001085/index.md) | Ustawa z dnia 27 lipca 2001 r. o wprowadzeniu ustawy - Prawo ochrony środow | Ustawa | obowiązujący | [tak](WDU20011001085/orzecznictwo.md) |
 | [WDU20010620627](WDU20010620627/index.md) | Ustawa z dnia 27 kwietnia 2001 r. Prawo ochrony środowiska. | Ustawa | akt posiada tekst jednolity | [tak](WDU20010620627/orzecznictwo.md) |
 
-*63 aktów • [← Powrót do spisu głównego](../README.md)*
+*67 aktów • [← Powrót do spisu głównego](../README.md)*

@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2006-12-08 |
 | Data wydania | 2006-12-29 |
-| Ostatnia zmiana | 2026-04-27 |
+| Ostatnia zmiana | 2026-12-14 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20062511844) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2006/1844/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -215,7 +215,7 @@ source: pdf
 
 **Art. 5b.**
 
-1. Jeżeli finansowe wsparcie, o którym mowa w art. 3, art. 5 ust. 1 pkt 1 i pkt 2 lit. a i art. 5a, jest udzielane na przedsięwzięcie, w wyniku którego powstaną lokale mieszkalne, których docelową grupę najemców będą stanowić również osoby starsze w rozumieniu art. 4 pkt 1 ustawy z dnia 11 września 2015 r. o osobach starszych (Dz. U. poz. 1705, z 2024 r. poz. 834 oraz z 2026 r. poz. 160), finansowe wsparcie jest udzielane także na utworzenie dodatkowych powierzchni użytkowych przeznaczonych na zaspokajanie potrzeb tych osób.
+1. Jeżeli finansowe wsparcie, o którym mowa w art. 3, art. 5 ust. 1 pkt 1 i pkt 2 lit. a i art. 5a, jest udzielane na przedsięwzięcie, w wyniku którego powstaną lokale mieszkalne, których docelową grupę najemców będą stanowić również osoby starsze w rozumieniu art. 2 pkt 7 ustawy z dnia 11 czerwca 2026 r. o osobach starszych i koordynacji opieki długoterminowej (Dz. U. poz. 986), finansowe wsparcie jest udzielane także na utworzenie dodatkowych powierzchni użytkowych przeznaczonych na zaspokajanie potrzeb tych osób.
 
 2. W przypadku przedsięwzięć, o których mowa w art. 5 ust. 1 pkt 1 i pkt 2 lit. a, koszty związane z utrzymaniem dodatkowych powierzchni użytkowych, o których mowa w ust. 1, ponoszą najemcy w częściach równych, z uwzględnieniem art. 7c.
 

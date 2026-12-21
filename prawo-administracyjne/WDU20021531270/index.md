@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2002-08-30 |
 | Data wydania | 2002-09-20 |
-| Ostatnia zmiana | 2026-06-25 |
+| Ostatnia zmiana | 2026-10-09 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20021531270) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2002/1270/text.pdf) |
 
 ### DZIAŁ I Przepisy wstępne
@@ -456,7 +456,7 @@ source: pdf
 
 **Art. 53.**
 
-§ 1. Skargę wnosi się w terminie trzydziestu dni od dnia doręczenia skarżącemu rozstrzygnięcia w sprawie albo aktu, o którym mowa w art. 3 § 2 pkt 4a.
+§ 1. Skargę wnosi się w terminie trzydziestu dni od dnia doręczenia skarżącemu rozstrzygnięcia w sprawie albo aktu, o którym mowa w art. 3 § 2 pkt 4a i 4b.
 
 § 2. Jeżeli ustawa nie przewiduje środków zaskarżenia w sprawie będącej przedmiotem skargi, skargę na akty lub czynności, o których mowa w art. 3 § 2 pkt 4, wnosi się w terminie trzydziestu dni od dnia, w którym skarżący dowiedział się o wydaniu aktu lub podjęciu innej czynności. Sąd, po wniesieniu skargi, może uznać, że uchybienie tego terminu nastąpiło bez winy skarżącego i rozpoznać skargę.
 
@@ -1879,7 +1879,7 @@ source: pdf
 
 § 1. Uchwały przewidziane w art. 15 § 1 pkt 2 i 3 Naczelny Sąd Administracyjny podejmuje w składzie siedmiu sędziów, całej Izby lub w pełnym składzie.
 
-§ 2. Uchwały, o których mowa w art. 15 § 1 pkt 2, Naczelny Sąd Administracyjny podejmuje na wniosek Prezesa Naczelnego Sądu Administracyjnego, Prokuratora Generalnego, Prokuratorii Generalnej Rzeczypospolitej Polskiej, Rzecznika Praw Obywatelskich, Rzecznika Małych i Średnich Przedsiębiorców, Rzecznika Praw Dziecka, a uchwały, o których mowa w art. 15 § 1 pkt 3, na podstawie postanowienia składu orzekającego.
+§ 2. Uchwały, o których mowa w art. 15 § 1 pkt 2, Naczelny Sąd Administracyjny podejmuje na wniosek Prezesa Naczelnego Sądu Administracyjnego, Prokuratora Generalnego, Prokuratorii Generalnej Rzeczypospolitej Polskiej, Rzecznika Praw Obywatelskich, Rzecznika Małych i Średnich Przedsiębiorców, Rzecznika Praw Dziecka, ministra właściwego do spraw finansów publicznych, a uchwały, o których mowa w art. 15 § 1 pkt 3, na podstawie postanowienia składu orzekającego.
 
 § 3. Prezes Naczelnego Sądu Administracyjnego kieruje wniosek do rozstrzygnięcia przez jeden ze składów określonych w § 1.
 

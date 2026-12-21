@@ -2,11 +2,18 @@
 
 Akty prawne z dziedziny: **Prawo karne**.
 
-Łącznie: **159** aktów
+Łącznie: **163** aktów
 
 | Akt | Tytuł | Typ | Status | Orzecznictwo |
 |-----|-------|-----|--------|:---:|
-| [WDU20260000902](WDU20260000902/index.md) | Ustawa z dnia 15 maja 2026 r. o zmianie ustawy - Kodeks karny | Ustawa | obowiązujący |  |
+| [WDU20260001657](WDU20260001657/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy - Kodeks postępowani | Ustawa | obowiązujący |  |
+| [WDU20260001600](WDU20260001600/index.md) | Ustawa z dnia 8 października 2026 r. o zmianie ustawy - Kodeks postępowania | Ustawa | obowiązujący |  |
+| [WDU20260001592](WDU20260001592/index.md) | Ustawa z dnia 22 października 2026 r. o zmianie ustawy - Kodeks karny wykon | Ustawa | obowiązujący |  |
+| [WDU20260001372](WDU20260001372/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 październi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001342](WDU20260001342/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 2 październi | Obwieszczenie | obowiązujący |  |
+| [WDU20260001307](WDU20260001307/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 4 września 2 | Obwieszczenie | obowiązujący |  |
+| [WDU20260000988](WDU20260000988/index.md) | Ustawa z dnia 11 czerwca 2026 r. o zmianie ustawy - Kodeks karny | Ustawa | akt objęty tekstem jednolitym |  |
+| [WDU20260000902](WDU20260000902/index.md) | Ustawa z dnia 15 maja 2026 r. o zmianie ustawy - Kodeks karny | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20260000901](WDU20260000901/index.md) | Ustawa z dnia 11 czerwca 2026 r. o zmianie ustawy - Kodeks postępowania kar | Ustawa | obowiązujący |  |
 | [WDU20260000882](WDU20260000882/index.md) | Ustawa z dnia 15 maja 2026 r. o zmianie ustawy - Kodeks postępowania karneg | Ustawa | obowiązujący |  |
 | [WDU20260000638](WDU20260000638/index.md) | Ustawa z dnia 27 marca 2026 r. o zmianie ustawy - Kodeks postępowania karne | Ustawa | obowiązujący |  |
@@ -16,10 +23,7 @@ Akty prawne z dziedziny: **Prawo karne**.
 | [WDU20250001814](WDU20250001814/index.md) | Ustawa z dnia 7 listopada 2025 r. o zmianie ustawy - Kodeks wykroczeń oraz  | Ustawa | obowiązujący |  |
 | [WDU20250001420](WDU20250001420/index.md) | Ustawa z dnia 12 września 2025 r. o zmianie ustawy - Kodeks postępowania ka | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20250001178](WDU20250001178/index.md) | Ustawa z dnia 9 lipca 2025 r. o zmianie ustawy - Kodeks postępowania karneg | Ustawa | obowiązujący |  |
-| [WDU20250000911](WDU20250000911/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 11 czerwca 2 | Obwieszczenie | obowiązujący |  |
-| [WDU20250000734](WDU20250000734/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 21 maja 2025 | Obwieszczenie | obowiązujący |  |
 | [WDU20250000633](WDU20250000633/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 10 kwietnia  | Obwieszczenie | obowiązujący |  |
-| [WDU20250000383](WDU20250000383/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 6 marca 2025 | Obwieszczenie | obowiązujący |  |
 | [WDU20240001228](WDU20240001228/index.md) | Ustawa z dnia 28 czerwca 2024 r. o zmianie ustawy - Kodeks karny oraz niekt | Ustawa | obowiązujący |  |
 | [WDU20230001834](WDU20230001834/index.md) | Ustawa z dnia 17 sierpnia 2023 r. o zmianie ustawy - Kodeks karny oraz niek | Ustawa | obowiązujący |  |
 | [WDU20230000818](WDU20230000818/index.md) | Ustawa z dnia 14 kwietnia 2023 r. o zmianie ustawy - Kodeks postępowania ka | Ustawa | obowiązujący |  |
@@ -143,7 +147,7 @@ Akty prawne z dziedziny: **Prawo karne**.
 | [WDU20021211033](WDU20021211033/index.md) | Ustawa z dnia 5 lipca 2002 r. zmieniająca ustawę o zmianie ustawy - Kodeks  | Ustawa | obowiązujący |  |
 | [WDU20020190185](WDU20020190185/index.md) | Ustawa z dnia 15 lutego 2002 r. o zmianie ustawy o podatku od towarów i usł | Ustawa | obowiązujący | [tak](WDU20020190185/orzecznictwo.md) |
 | [WDU20011511686](WDU20011511686/index.md) | Ustawa z dnia 29 listopada 2001 r. zmieniająca ustawę o zmianie ustawy - Ko | Ustawa | obowiązujący |  |
-| [WDU20010110082](WDU20010110082/index.md) | Ustawa z dnia 15 grudnia 2001 r. o zmianie ustawy - Kodeks karny skarbowy. | Ustawa | akt objęty tekstem jednolitym |  |
+| [WDU20010110082](WDU20010110082/index.md) | Ustawa z dnia 15 grudnia 2000 r. o zmianie ustawy - Kodeks karny skarbowy. | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20001221318](WDU20001221318/index.md) | Ustawa z dnia 15 grudnia 2000 r. zmieniająca ustawę o zmianie ustawy - Kode | Ustawa | obowiązujący |  |
 | [WDU20000931027](WDU20000931027/index.md) | Ustawa z dnia 9 września 2000 r. o zmianie ustawy - Kodeks karny, ustawy -  | Ustawa | obowiązujący | [tak](WDU20000931027/orzecznictwo.md) |
 | [WDU20000620717](WDU20000620717/index.md) | Ustawa z dnia 20 lipca 2000 r. o zmianie ustawy - Kodeks postępowania karne | Ustawa | obowiązujący | [tak](WDU20000620717/orzecznictwo.md) |
@@ -166,4 +170,4 @@ Akty prawne z dziedziny: **Prawo karne**.
 | [WDU19710120115](WDU19710120115/index.md) | Ustawa z dnia 20 maja 1971 r. przepisy wprowadzające Kodeks wykroczeń. | Ustawa | obowiązujący |  |
 | [WDU19710120114](WDU19710120114/index.md) | Ustawa z dnia 20 maja 1971 r. Kodeks wykroczeń. | Ustawa | akt posiada tekst jednolity | [tak](WDU19710120114/orzecznictwo.md) |
 
-*159 aktów • [← Powrót do spisu głównego](../README.md)*
+*163 aktów • [← Powrót do spisu głównego](../README.md)*

@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2018-04-12 |
 | Data wydania | 2018-06-12 |
-| Ostatnia zmiana | 2025-05-06 |
+| Ostatnia zmiana | 2026-10-08 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180001130) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2018/1130/text.pdf) |
 
 **Art. 1.**
@@ -53,7 +53,7 @@ source: pdf
 
 - **1)** bank krajowy, o którym mowa w art. 4 ust. 1 pkt 1 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2024 r. poz. 1646, 1685 i 1863 oraz z 2025 r. poz. 146 i 222);
 - **2)** instytucja kredytowa, o której mowa w art. 4 ust. 1 pkt 17 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe, oraz oddział instytucji kredytowej, o którym mowa w art. 4 ust. 1 pkt 18 tej ustawy;
-- **3)** oddział banku zagranicznego, o którym mowa w art. 4 ust. 1 pkt 20 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe;
+- **3)** oddział z państwa trzeciego, o którym mowa w art. 4 ust. 1 pkt 20a ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe;
 - **4)** przedstawicielstwo banku zagranicznego i przedstawicielstwo instytucji kredytowej, o których mowa w art. 42 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe;
 - **5)** przedsiębiorstwo pomocniczych usług bankowych, o którym mowa w art. 4 ust. 1 pkt 12 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe, mające siedzibę na terytorium państwa członkowskiego;
 - **6)** instytucja finansowa, o której mowa w art. 4 ust. 1 pkt 26 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 575/2013 z dnia 26 czerwca 2013 r. w sprawie wymogów ostrożnościowych dla instytucji kredytowych oraz zmieniającego rozporządzenie (UE) nr 648/2012 (Dz. Urz. UE L 176 z 27.06.2013, str. 1, z późn. zm. ), zwanego dalej „rozporządzeniem 575/2013”, lub instytucja finansowa, o której mowa w art. 4 ust. 1 pkt 14 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/2033 z dnia 27 listopada 2019 r. w sprawie wymogów ostrożnościowych dla firm inwestycyjnych oraz zmieniającego rozporządzenia (UE) nr 1093/2010, (UE) nr 575/2013, (UE) nr 600/2014 i (UE) nr 806/2014 (Dz. Urz. UE L 314 z 05.12.2019, str. 1, z późn. zm. ), zwanego dalej „rozporządzeniem 2019/2033”, mające siedzibę na terytorium państwa członkowskiego;

@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2021-05-20 |
 | Data wydania | 2021-06-18 |
-| Ostatnia zmiana | 2026-02-04 |
+| Ostatnia zmiana | 2026-12-01 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20210001093) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2021/1093/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2021 r. poz. 716 i 868) wprowadza się następujące zmiany:
@@ -1023,7 +1023,13 @@ source: pdf
 - **14)** w art. 92:
     - **a)** w ust. 1 oraz w ust. 5 wyrazy „30 czerwca 2021 r.” zastępuje się wyrazami „31 grudnia 2021 r.”,
     - **b)** w ust. 11 część wspólna otrzymuje brzmienie: „– ustala się na podstawie udostępnianych w formie elektronicznej przez operatora informacji rynku energii w rozumieniu art. 3 pkt 72 ustawy – Prawo energetyczne rzeczywistych wskazań urządzeń pomiarowo-rozliczeniowych w ujęciu dobowym w danym miesiącu; prawo dostępu do tych danych otrzymuje także operator rozliczeń energii odnawialnej, o którym mowa w art. 106, w celu weryfikacji wniosków, o których mowa w art. 93 ust. 1 pkt 4 i ust. 2 pkt 3.”,
-    - **c)** ust. 11a otrzymuje brzmienie: „11a. Operator systemu elektroenergetycznego, na którego obszarze działania została przyłączona instalacja odnawialnego źródła energii, przekazuje w formie elektronicznej za pośrednictwem centralnego systemu informacji rynku energii w rozumieniu art. 3 pkt 69 ustawy – Prawo energetyczne operatorowi rozliczeń energii odnawialnej, o którym mowa w art. 106, w terminie 10 dni po zakończeniu miesiąca, dane w ujęciu dobowym dotyczące ilości energii elektrycznej wytworzonej w instalacji odnawialnego źródła energii, określone na podstawie wskazań urządzeń pomiarowo-rozliczeniowych.”,
+    - **c)** ust. 11a otrzymuje brzmienie: „11a. Operator systemu elektroenergetycznego lub operator systemu gazowego, na których obszarze działania została przyłączona instalacja odnawialnego źródła energii, przekazują operatorowi rozliczeń energii odnawialnej, o którym mowa w art. 106, w terminie 10 dni po zakończeniu miesiąca, dane w ujęciu dobowym dotyczące odpowiednio ilości:
+
+- **1)** energii elektrycznej wytworzonej w instalacji odnawialnego źródła energii określonej na podstawie wskazań urządzeń pomiarowo-rozliczeniowych w punkcie wejścia do sieci, przy czym dane dotyczące energii elektrycznej:
+    - **a)** są przekazywane także sprzedawcy zobowiązanemu,
+    - **b)** operator systemu dystrybucyjnego elektroenergetycznego przekazuje w formie elektronicznej za pośrednictwem centralnego systemu informacji rynku energii w rozumieniu art. 3 pkt 69 ustawy – Prawo energetyczne;
+
+- **2)** biometanu wytworzonego w instalacji odnawialnego źródła energii służącej do wytwarzania biometanu i wprowadzonego do sieci gazowej określonej zgodnie z ust. 11 albo 11 .”,
     - **d)** dodaje się ust. 13–16 w brzmieniu: „13. Dopuszcza się pobieranie energii elektrycznej z sieci przez magazyn energii elektrycznej stanowiący część instalacji odnawialnego źródła energii lub hybrydowej instalacji odnawialnego źródła energii, pod warunkiem spełnienia wymagań, o których mowa w art. 45 ust. 8.
 
 14. Jeżeli instalacja odnawialnego źródła energii lub hybrydowa instalacja odnawialnego źródła energii obejmuje magazyn energii elektrycznej, ilość energii elektrycznej, o której mowa w ust. 11, oblicza się jako różnicę pomiędzy ilością energii elektrycznej wprowadzonej do sieci z tej instalacji a ilością energii elektrycznej pobranej z sieci przez magazyn energii elektrycznej, będący częścią tej instalacji, skorygowaną współczynnikiem sprawności magazynu energii elektrycznej.
@@ -1288,6 +1294,17 @@ source: pdf
 
 - **1)** w art. 20a ust. 1 i 6, w zakresie punktów poboru energii przyłączonych do sieci operatora, o którym mowa w tych przepisach, od dnia wskazanego w oświadczeniu, o którym mowa w art. 20a ust. 1;
 - **2)** w art. 20b ust. 1, w zakresie punktów poboru energii przyłączonych do sieci operatora, o którym mowa w tym przepisie, od dnia 19 października 2026 r.
+
+**Art. 20e.**
+
+1. Prezes Urzędu Regulacji Energetyki może odstąpić od wymierzenia kary pieniężnej, o której mowa w art. 56 ust. 1 pkt 30b, 30h, 30k, 30l i 30m ustawy zmienianej w art. 1, operatorowi systemu dystrybucyjnego elektroenergetycznego, o którym mowa w art. 20b ust. 1, który nie rozpoczął realizacji zadań, o których mowa w rozdziale 2d ustawy zmienianej w art. 1, od dnia 19 października 2026 r., jeżeli łącznie są spełnione następujące warunki:
+
+- **1)** operator ten zawarł umowę, o której mowa w art. 11zg ust. 1 ustawy zmienianej w art. 1, przed dniem 19 października 2026 r.;
+- **2)** operator ten rozpocznie realizację zadań, o których mowa w rozdziale 2d ustawy zmienianej w art. 1, najpóźniej z dniem 19 kwietnia 2028 r.
+
+2. Użytkownik systemu elektroenergetycznego, inny niż operator systemu dystrybucyjnego elektroenergetycznego, który wbrew obowiązkowi nie rozpoczął realizacji zadań, o których mowa w rozdziale 2d ustawy zmienianej w art. 1, od dnia 19 października 2026 r., nie podlega karom pieniężnym, o których mowa w art. 56 ust. 1 pkt 30b, 30h i 30k–30m ustawy zmienianej w art. 1, w zakresie, w jakim okoliczności stanowiące podstawę do wymierzenia tych kar pieniężnych wynikają z braku rozpoczęcia przez danego operatora systemu dystrybucyjnego elektroenergetycznego, o którym mowa w art. 20b ust. 1, realizacji zadań, o których mowa w rozdziale 2d ustawy zmienianej w art. 1.
+
+**Art. 20f.** Użytkownik systemu elektroenergetycznego, w tym operator systemu dystrybucyjnego elektroenergetycznego, operator systemu przesyłowego elektroenergetycznego lub sprzedawca energii elektrycznej, prowadzi rozliczenia, o których mowa w art. 4k ust. 1 ustawy zmienianej w art. 1, od dnia 19 października 2026 r. na podstawie informacji rynku energii niezarejestrowanych w centralnym systemie informacji rynku energii, jeżeli prowadzenie tych rozliczeń na podstawie informacji rynku energii zarejestrowanych w centralnym systemie informacji rynku energii nie jest możliwe z powodu braku rozpoczęcia przez danego operatora systemu dystrybucyjnego elektroenergetycznego, o którym mowa w art. 20b ust. 1, realizacji zadań, o których mowa w rozdziale 2d ustawy zmienianej w art. 1, od dnia 19 października 2026 r. Rozliczenia, o których mowa w zdaniu pierwszym, prowadzi się do dnia rozpoczęcia przez danego operatora systemu dystrybucyjnego elektroenergetycznego realizacji zadań, o których mowa w rozdziale 2d ustawy zmienianej w art. 1. W przypadku, o którym mowa w zdaniu pierwszym, dopuszcza się wykonywanie obowiązku, o którym mowa w art. 92 ust. 11a ustawy zmienianej w art. 7, bez pośrednictwa centralnego systemu informacji rynku energii do dnia rozpoczęcia przez danego operatora systemu dystrybucyjnego elektroenergetycznego realizacji zadań, o których mowa w rozdziale 2d ustawy zmienianej w art. 1.
 
 **Art. 21.** Użytkownicy systemu, o których mowa w art. 11zg ust. 1 ustawy zmienianej w art. 1, zawierają umowę, o której mowa w tym przepisie, w terminie 33 miesięcy od dnia wejścia w życie niniejszej ustawy.
 

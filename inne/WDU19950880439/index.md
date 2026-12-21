@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1995-06-29 |
 | Data wydania | 1995-07-31 |
-| Ostatnia zmiana | 2026-07-02 |
+| Ostatnia zmiana | 2026-12-14 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19950880439) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1995/439/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -54,8 +54,8 @@ source: pdf
 - **10)** (uchylony)
 - **11)** podmiot gospodarki narodowej – osobę prawną, jednostkę organizacyjną niemającą osobowości prawnej oraz osobę fizyczną prowadzącą działalność gospodarczą;
 - **11a)** respondent – osobę fizyczną, osobę prawną lub jednostkę organizacyjną niemającą osobowości prawnej, przekazującą dane dla celów statystycznych;
-- **11b)** osoba fizyczna prowadząca działalność gospodarczą – osobę fizyczną będącą przedsiębiorcą w rozumieniu art. 4 ust. 1 lub 2 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480), osobę fizyczną prowadzącą indywidualne gospodarstwo rolne lub inną osobę fizyczną prowadzącą działalność na własny rachunek, z wyjątkiem prowadzenia indywidualnego gospodarstwa rolnego na własne potrzeby lub działalności polegającej na produkcji wyrobów lub świadczeniu usług na własne potrzeby;
-- **12)** rejestry urzędowe – rejestry publiczne w rozumieniu ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2024 r. poz. 1557 i 1717) oraz inne rejestry i ewidencje prowadzone na podstawie ustaw lub wydanych na ich podstawie aktów wykonawczych, zawierające informacje o podmiotach gospodarki narodowej i ich działalności, informacje o osobach fizycznych, ich życiu i sytuacji oraz dotyczące zjawisk, zdarzeń i obiektów;
+- **11b)** osoba fizyczna prowadząca działalność gospodarczą – osobę fizyczną będącą przedsiębiorcą w rozumieniu art. 4 ust. 1 lub 2 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507), osobę fizyczną prowadzącą indywidualne gospodarstwo rolne lub inną osobę fizyczną prowadzącą działalność na własny rachunek, z wyjątkiem prowadzenia indywidualnego gospodarstwa rolnego na własne potrzeby lub działalności polegającej na produkcji wyrobów lub świadczeniu usług na własne potrzeby;
+- **12)** rejestry urzędowe – rejestry publiczne w rozumieniu ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703 oraz z 2026 r. poz. 160) oraz inne rejestry i ewidencje prowadzone na podstawie ustaw lub wydanych na ich podstawie aktów wykonawczych, zawierające informacje o podmiotach gospodarki narodowej i ich działalności, informacje o osobach fizycznych, ich życiu i sytuacji oraz dotyczące zjawisk, zdarzeń i obiektów;
 - **12a)** rejestr REGON – krajowy rejestr urzędowy podmiotów gospodarki narodowej;
 - **12b)** rejestr TERYT – krajowy rejestr urzędowy podziału terytorialnego kraju;
 - **12c)** numer identyfikacyjny REGON – numer identyfikacyjny podmiotu w rejestrze REGON;
@@ -158,7 +158,7 @@ source: pdf
 
 3. Organy i podmioty, o których mowa w ust. 1, z wyłączeniem podmiotów prowadzących niepubliczne systemy informacyjne, są obowiązane do:
 
-- **1)** stosowania standardów klasyfikacyjnych, numeru identyfikacyjnego REGON i oznaczeń kodowych przyjętych w rejestrze TERYT;”;
+- **1)** stosowania standardów klasyfikacyjnych, numeru identyfikacyjnego REGON i oznaczeń kodowych przyjętych w rejestrze TERYT;
 - **2)** przekazywania, na wniosek Prezesa Głównego Urzędu Statystycznego, informacji o zawartości informacyjnej eksploatowanych systemów informacyjnych administracji publicznej oraz rejestrów urzędowych;
 - **3)** informowania Prezesa Głównego Urzędu Statystycznego o projektowanym zakresie informacyjnym systemów informacyjnych administracji publicznej oraz rejestrów urzędowych na etapie ich tworzenia lub modernizacji.
 
@@ -189,7 +189,7 @@ source: pdf
 3. Do zadań Rady należy:
 
 - **1)** ustalanie, na podstawie propozycji przygotowanej przez Prezesa Głównego Urzędu Statystycznego, corocznie, na każdy następny rok projektu programu badań statystycznych;
-- **2)** przedstawianie Radzie Ministrów, nie później niż do dnia 30 czerwca każdego roku, projektu programu badań statystycznych statystyki publicznej;
+- **2)** przedstawianie Radzie Ministrów, niepóźniej niż do dnia 30 czerwca każdego roku, projektu programu badań statystycznych statystyki publicznej;
 - **3)** rekomendowanie przeprowadzenia badań nowych i badań cyklicznych o szerokim zasięgu obserwacji statystycznej oraz związanych z nimi prac metodologicznych i przygotowawczych, projektowanych na okres najbliższych dziesięciu lat;
 - **4)** ocena realizacji programu badań statystycznych statystyki publicznej oraz formułowanie opinii w innych sprawach mających istotne znaczenie dla rozwoju statystyki publicznej;
 - **5)** (uchylony)
@@ -298,13 +298,13 @@ source: pdf
 
 4. Wyniki badań oraz opracowania i analizy, o których mowa w ust. 2, stają się danymi statystyki publicznej i mogą być wykorzystywane, udostępniane i rozpowszechniane przez służby statystyki publicznej, jeżeli nie naruszy to uzasadnionego interesu zamawiającego lub zleceniodawcy i nie zastrzeżono w umowie ich wykorzystania wyłącznie na potrzeby zamawiającego lub zleceniodawcy.
 
-5. Prowadzenie badań oraz wykonywanie opracowań i analiz, o których mowa w ust. 2, następuje z zachowaniem przepisów ustawy z dnia 6 września 2001 r. o dostępie do informacji publicznej (Dz. U. z 2022 r. poz. 902), jeżeli służby statystyki publicznej użyły danych zgromadzonych w celu realizacji zadań określonych w ustawie, a wyniki badań, opracowania ani analizy nie służą wyłącznie realizacji zadania publicznego.
+5. Prowadzenie badań oraz wykonywanie opracowań i analiz, o których mowa w ust. 2, następuje z zachowaniem przepisów ustawy z dnia 6 września 2001 r. o dostępie do informacji publicznej (Dz. U. z 2022 r. poz. 902 oraz z 2025 r. poz. 1844), jeżeli służby statystyki publicznej użyły danych zgromadzonych w celu realizacji zadań określonych w ustawie, a wyniki badań, opracowania ani analizy nie służą wyłącznie realizacji zadania publicznego.
 
 #### Rozdział 2a Współdziałanie Prezesa Głównego Urzędu Statystycznego z Prezesem Narodowego Banku Polskiego
 
 **Art. 21a.**
 
-1. Prezes Głównego Urzędu Statystycznego i Prezes Narodowego Banku Polskiego współdziałają ze sobą, prowadząc badania statystyczne na podstawie niniejszej ustawy, ustawy z dnia 29 sierpnia 1997 r. o Narodowym Banku Polskim (Dz. U. z 2022 r. poz. 2025) oraz ustawy z dnia 27 lipca 2002 r. – Prawo dewizowe (Dz. U. z 2024 r. poz. 1131).
+1. Prezes Głównego Urzędu Statystycznego i Prezes Narodowego Banku Polskiego współdziałają ze sobą, prowadząc badania statystyczne na podstawie niniejszej ustawy, ustawy z dnia 29 sierpnia 1997 r. o Narodowym Banku Polskim (Dz. U. z 2022 r. poz. 2025 oraz z 2026 r. poz. 340) oraz ustawy z dnia 27 lipca 2002 r. – Prawo dewizowe (Dz. U. z 2024 r. poz. 1131).
 
 2. Współdziałanie, o którym mowa w ust. 1, polega w szczególności na:
 
@@ -321,7 +321,7 @@ source: pdf
 
 #### Rozdział 3 Służby statystyki publicznej
 
-**Art. 22.** Służby statystyki publicznej stanowią Prezes Głównego Urzędu Statystycznego, podlegli mu dyrektorzy urzędów statystycznych, jednostki przez niego nadzorowane utworzone na podstawie ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2024 r. poz. 1530, 1572 i 1717) oraz jednostki, o których mowa w art. 27.
+**Art. 22.** Służby statystyki publicznej stanowią Prezes Głównego Urzędu Statystycznego, podlegli mu dyrektorzy urzędów statystycznych, jednostki przez niego nadzorowane utworzone na podstawie ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, 1844 i 1846 oraz z 2026 r. poz. 426, 635 i 680) oraz jednostki, o których mowa w art. 27.
 
 **Art. 23.**
 
@@ -363,13 +363,13 @@ source: pdf
 
 7. Członek zespołu oraz osoba, o której mowa w ust. 6, mają obowiązek zachowania w tajemnicy informacji dotyczących osób ubiegających się o stanowisko, uzyskanych w trakcie naboru.
 
-8. W toku naboru zespół wyłania nie więcej niż 3 kandydatów, których przedstawia Szefowi Kancelarii Prezesa Rady Ministrów.
+8. W toku naboru zespół wyłania niewięcej niż 3 kandydatów, których przedstawia Szefowi Kancelarii Prezesa Rady Ministrów.
 
 9. Z przeprowadzonego naboru zespół sporządza protokół zawierający:
 
 - **1)** nazwę i adres urzędu;
 - **2)** określenie stanowiska, na które był prowadzony nabór, oraz liczbę kandydatów;
-- **3)** imiona, nazwiska i adresy nie więcej niż 3 najlepszych kandydatów uszeregowanych według poziomu spełniania przez nich wymagań określonych w ogłoszeniu o naborze;
+- **3)** imiona, nazwiska i adresy niewięcej niż 3 najlepszych kandydatów uszeregowanych według poziomu spełniania przez nich wymagań określonych w ogłoszeniu o naborze;
 - **4)** informację o zastosowanych metodach i technikach naboru;
 - **5)** uzasadnienie dokonanego wyboru albo powody niewyłonienia kandydata;
 - **6)** skład zespołu.
@@ -409,7 +409,9 @@ source: pdf
 - **14)** współpraca z wyspecjalizowanymi w dziedzinie statystyki organizacjami międzynarodowymi, regionalnymi oraz organami i urzędami innych krajów;
 - **15)** prowadzenie prac naukowych i badawczo-rozwojowych w zakresie metodologii badań statystycznych i standardów klasyfikacyjnych oraz zastosowań metod matematycznych i informatyki w statystyce;
 - **16)** prowadzenie szkolenia, dokształcania i doskonalenia w dziedzinie statystyki;
-- **17)** popularyzacja wiedzy o statystyce. <1a. Prezes Głównego Urzędu Statystycznego jest właściwym podmiotem, o którym mowa w art. 7 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/868 z dnia 30 maja 2022 r. w sprawie europejskiego zarządzania danymi i zmieniającego rozporządzenie (UE) 2018/1724 (akt w sprawie zarządzania danymi) (Dz. Urz. UE L 152 z 03.06.2022, str. 1, z późn. zm. ).>
+- **17)** popularyzacja wiedzy o statystyce.
+
+1a. Prezes Głównego Urzędu Statystycznego jest właściwym podmiotem, o którym mowa w art. 7 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/868 z dnia 30 maja 2022 r. w sprawie europejskiego zarządzania danymi i zmieniającego rozporządzenie (UE) 2018/1724 (akt w sprawie zarządzania danymi) (Dz. Urz. UE L 152 z 03.06.2022, str. 1, z późn. zm. ).
 
 2. Urzędy statystyczne wykonują zadania wymienione w ust. 1 pkt 1–5, 6 – w zakresie interpretacji, 7–12, 14, 16 i 17 w zakresie określonym w trybie ust. 4.
 
@@ -623,7 +625,7 @@ source: pdf
 
 4. (uchylony)
 
-5. Przekazanie służbom statystyki publicznej danych osobowych z katalogu danych, o których mowa w ust. 1, przez dostawców publicznie dostępnych usług telekomunikacyjnych nie stanowi naruszenia tajemnicy komunikowania się w sieciach telekomunikacyjnych, o której mowa w art. 386 ust. 1 ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej (Dz. U. poz. 1221).
+5. Przekazanie służbom statystyki publicznej danych osobowych z katalogu danych, o których mowa w ust. 1, przez dostawców publicznie dostępnych usług telekomunikacyjnych nie stanowi naruszenia tajemnicy komunikowania się w sieciach telekomunikacyjnych, o której mowa w art. 386 ust. 1 ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej (Dz. U. poz. 1221, z 2025 r. poz. 637 i 820 oraz z 2026 r. poz. 252).
 
 **Art. 35c.**
 
@@ -713,7 +715,7 @@ source: pdf
 
 2. OBS prowadzony jest w systemie teleinformatycznym.
 
-3. Dane osobowe, w zależności od podmiotu podlegającego obserwacji statystycznej, są przechowywane w OBS nie dłużej niż przez 100 lat.
+3. Dane osobowe, w zależności od podmiotu podlegającego obserwacji statystycznej, są przechowywane w OBS niedłużej niż przez 100 lat.
 
 **Art. 39b.**
 
@@ -805,9 +807,9 @@ source: pdf
 
 2. (uchylony) 2a. Wpisowi do rejestru REGON nie podlega osoba fizyczna w zakresie prowadzonej działalności:
 
-- **1)** oświatowej obejmującej prowadzenie przedszkola, szkoły, placówki lub innej jednostki organizacyjnej, o której mowa w art. 2 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2024 r. poz. 737, 854, 1562 i 1635);
-- **2)** o której mowa w art. 5 ust. 1 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców. 3. Wpisowi do rejestru REGON podlegają następujące informacje o podmiotach wymienionych w ust. 1 w zakresie prowadzonej przez nie działalności: [1) nazwa i adres siedziby, a w przypadku osób fizycznych prowadzących działalność gospodarczą – dodatkowo nazwisko i imiona oraz miejsce zamieszkania i identyfikator systemu ewidencji ludności (PESEL), o ile taki posiada;]
-- **1)** nazwa, adres siedziby – w przypadku podmiotu niebędącego osobą fizyczną prowadzącą działalność gospodarczą, adres miejsca wykonywania działalności, o ile takie miejsce posiada, adres do doręczeń oraz nazwa podmiotu, na którego adres jest kierowana korespondencja, a w przypadku osoby fizycznej prowadzącej działalność gospodarczą – dodatkowo imiona i nazwisko oraz adres miejsca zamieszkania i numer PESEL, [o ile taki posiada]; <a jeżeli takiego nie posiada – niepowtarzalny identyfikator nadany przez państwo członkowskie Unii Europejskiej do celów transgranicznej identyfikacji, o którym mowa w rozporządzeniu wykonawczym Komisji (UE) 2015/1501 z dnia 8 września 2015 r. w sprawie ram interoperacyjności na podstawie art. 12 ust. 8 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 910/2014 w sprawie identyfikacji elektronicznej i usług zaufania w odniesieniu do transakcji elektronicznych na rynku wewnętrznym (Dz. Urz. UE L 235 z 09.09.2015, str. 1, z późn. zm. )
+- **1)** oświatowej obejmującej prowadzenie przedszkola, szkoły, placówki lub innej jednostki organizacyjnej, o której mowa w art. 2 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2025 r. poz. 1043, z późn. zm. );
+- **2)** o której mowa w art. 5 ust. 1 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców. 3. Wpisowi do rejestru REGON podlegają następujące informacje o podmiotach wymienionych w ust. 1 w zakresie prowadzonej przez nie działalności: [1) nazwa i adres siedziby, a w przypadku osób fizycznych prowadzących działalność gospodarczą – dodatkowo nazwisko i imiona oraz miejsce zamieszkania i identyfikator systemu ewidencji ludności (PESEL), o ile taki posiada;] [<1) nazwa, adres siedziby – w przypadku podmiotu niebędącego osobą fizyczną prowadzącą działalność gospodarczą, adres miejsca wykonywania działalności, o ile takie miejsce posiada, adres do doręczeń oraz nazwa podmiotu, na którego adres jest kierowana korespondencja, a w przypadku osoby fizycznej prowadzącej działalność gospodarczą – dodatkowo imiona i nazwisko oraz adres miejsca zamieszkania i numer PESEL, o ile taki posiada;>]
+- **1)** nazwa, adres siedziby – w przypadku podmiotu niebędącego osobą fizyczną prowadzącą działalność gospodarczą, adres miejsca wykonywania działalności, o ile takie miejsce posiada, adres do doręczeń oraz nazwa podmiotu, na którego adres jest kierowana korespondencja, a w przypadku osoby fizycznej prowadzącej działalność gospodarczą – dodatkowo imiona i nazwisko oraz adres miejsca zamieszkania i numer PESEL, a jeżeli takiego nie posiada – niepowtarzalny identyfikator nadany przez państwo członkowskie Unii Europejskiej do celów transgranicznej identyfikacji, o którym mowa w rozporządzeniu wykonawczym Komisji (UE) 2015/1501 z dnia 8 września 2015 r. w sprawie ram interoperacyjności na podstawie art. 12 ust. 8 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 910/2014 w sprawie identyfikacji elektronicznej i usług zaufania w odniesieniu do transakcji elektronicznych na rynku wewnętrznym (Dz. Urz. UE L 235 z 09.09.2015, str. 1, z późn. zm. );
 - **2)** numer identyfikacji podatkowej (NIP) oraz informacje o jego unieważnieniu lub uchyleniu;
 - **2a)** numery identyfikacyjne REGON wspólników spółki cywilnej, o ile takie posiadają, nazwisko i imiona albo firma wspólników spółki cywilnej wraz z numerem PESEL osoby fizycznej prowadzącej działalność, o ile taki posiada;
 - **3)** forma prawna – podstawowa i szczególna – oraz forma własności;
@@ -843,11 +845,11 @@ source: pdf
 
 6b. Podmioty wpisane do Krajowego Rejestru Sądowego mogą złożyć dla jednostek lokalnych wniosek, o którym mowa w ust. 6.
 
-7. Złożenie wniosku o wpis do rejestru podmiotów, wniosku o zmianę cech objętych wpisem oraz wniosku o skreślenie z rejestru REGON dla: [1) przedsiębiorcy będącego osobą fizyczną – następuje na podstawie przepisów ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy (Dz. U. z 2022 r. poz. 541);]
+7. Złożenie wniosku o wpis do rejestru REGON, wniosku o zmianę cech objętych wpisem oraz wniosku o skreślenie z rejestru REGON dla: [1) przedsiębiorcy będącego osobą fizyczną – następuje na podstawie przepisów ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy (Dz. U. z 2026 r. poz. 30, 507 i 734);]
 
-- **1)** przedsiębiorcy będącego osobą fizyczną oraz spółki cywilnej, w której co najmniej jeden ze wspólników jest przedsiębiorcą wpisanym do Centralnej Ewidencji i Informacji o Działalności Gospodarczej wraz z informacjami o jej wspólnikach – następuje na podstawie przepisów ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy (Dz. U. z 2026 r. poz. 30 i 507);
+- **1)** przedsiębiorcy będącego osobą fizyczną oraz spółki cywilnej, w której co najmniej jeden ze wspólników jest przedsiębiorcą wpisanym do Centralnej Ewidencji i Informacji o Działalności Gospodarczej wraz z informacjami o jej wspólnikach – następuje na podstawie przepisów ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy (Dz. U. z 2026 r. poz. 30, 507 i 734);
 - **2)** (uchylony)
-- **3)** przedszkoli, szkół, placówek i innych jednostek organizacyjnych, o których mowa w art. 2 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe, i ich zespołów – następuje na podstawie przepisów ustawy z dnia 15 kwietnia 2011 r. o systemie informacji oświatowej.
+- **3)** przedszkoli, szkół, placówek i innych jednostek organizacyjnych, o których mowa w art. 2 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe, i ich zespołów – następuje na podstawie przepisów ustawy z dnia 15 kwietnia 2011 r. o systemie informacji oświatowej (Dz. U. z 2024 r. poz. 152, z późn. zm. ).
 
 8. Przepisu ust. 7 nie stosuje się, jeżeli zmiana dotyczy informacji objętych wpisem, które nie są przedmiotem wpisu w Rejestrze Szkół i Placówek Oświatowych.
 
@@ -936,7 +938,7 @@ source: pdf
 
 3. Informacje udostępniane w trybie ust. 2 i 2a nie mogą obejmować danych, o których mowa w art. 42 ust. 3 pkt 7 i 8.
 
-**Art. 45.** [1. W zakresie numeru identyfikacyjnego oraz informacji, o których mowa w art. 42 ust. 3 pkt 1–6 i 9, z wyłączeniem identyfikatora systemu ewidencji ludności PESEL i adresu zamieszkania osoby fizycznej prowadzącej działalność gospodarczą, o ile nie jest adresem prowadzenia działalności, rejestr podmiotów jest jawny i dostępny dla osób trzecich w formach określonych w ust. 2 i 3 oraz w art. 45a. Dodatkowo udostępniane są dane dotyczące numeru telefonu i faksu siedziby, adresu poczty elektronicznej oraz strony internetowej, o ile podmiot je poda do rejestru.] <1. W zakresie numeru identyfikacyjnego REGON oraz informacji, o których mowa w art. 42 ust. 3 pkt 1–4, 5 lit. a–i, j tiret pierwsze oraz lit. k i l, a także pkt 6 i 9, z wyłączeniem numeru PESEL <, niepowtarzalnego identyfikatora, o którym mowa w art. 42 ust. 3 pkt 1,> i adresu zamieszkania osoby fizycznej prowadzącej działalność gospodarczą, jeżeli nie został wskazany jako adres wykonywania działalności, rejestr REGON jest jawny i dostępny dla osób trzecich w formach określonych w ust. 2 i 3 oraz w art. 45a. Dodatkowo są udostępniane dane dotyczące: adresu do doręczeń oraz nazwy podmiotu, na którego adres jest kierowana korespondencja, numeru telefonu i faksu, adresu poczty elektronicznej, adresu do doręczeń elektronicznych oraz strony internetowej, w przypadku gdy podmiot nie sprzeciwił się ich udostępnieniu.> <1a. Sprzeciw, o którym mowa w ust. 1 zdanie drugie, jest zgłaszany przez podmiot na wniosku składanym w wybranym urzędzie statystycznym. Przepisy art. 42 ust. 6 i 7 stosuje się odpowiednio. 1b. Sprzeciw, o którym mowa w ust. 1 zdanie drugie, nie ma zastosowania do podmiotów publicznych i nie dotyczy danych ujawnianych w Centralnej Ewidencji i Informacji o Działalności Gospodarczej, Krajowym Rejestrze Sądowym oraz Rejestrze Szkół i Placówek Oświatowych, a także danych kontaktowych przekazywanych z Centralnego Rejestru Podmiotów – Krajowej Ewidencji Podatników, w przypadku gdy podmiot wyraził zgodę na ich udostępnienie. 1c. W przypadku podmiotów, które zgodnie z danymi i informacjami przekazanymi z Centralnej Ewidencji i Informacji o Działalności Gospodarczej nie podjęły działalności gospodarczej po uzyskaniu wpisu do rejestru REGON, informacje o wpisie tej działalności nie są udostępniane. 1d. W przypadku osób fizycznych prowadzących działalność gospodarczą, które zostały skreślone z rejestru REGON, informacje i dane, o których mowa w ust. 1, są udostępniane przez 10 lat od dnia ich skreślenia z rejestru. 2. Główny Urząd Statystyczny wydaje okresowo katalogi wybranych grup podmiotów wpisanych do rejestru REGON. 3. Główny Urząd Statystyczny oraz urzędy statystyczne udostępniają na indywidualne odpłatne zamówienia wyciągi danych zawartych w rejestrze REGON. 4. Katalogi i wyciągi, o których mowa w ust. 2 i 3, mogą być wydawane drukiem lub w innej formie z wykorzystaniem dostępnych środków techniki. <5. Dane zawarte w rejestrze REGON udostępnia się nieodpłatnie podmiotom wchodzącym w skład systemu szkolnictwa wyższego i nauki lub działającym na rzecz tego systemu, o których mowa w art. 7 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, z późn. zm. ), do celów prowadzenia przez nie badań naukowych, na pisemny wniosek tych podmiotów. 6. Jeżeli udostępnienie danych zawartych w rejestrze REGON do celów, o których mowa w ust. 5, wymaga poniesienia kosztów, dane te udostępnia się pod warunkiem uiszczenia przez wnioskodawcę opłaty w wysokości odpowiadającej tym kosztom.
+**Art. 45.** [1. W zakresie numeru identyfikacyjnego oraz informacji, o których mowa w art. 42 ust. 3 pkt 1–6 i 9, z wyłączeniem identyfikatora systemu ewidencji ludności PESEL i adresu zamieszkania osoby fizycznej prowadzącej działalność gospodarczą, o ile nie jest adresem prowadzenia działalności, rejestr podmiotów jest jawny i dostępny dla osób trzecich w formach określonych w ust. 2 i 3 oraz w art. 45a. Dodatkowo udostępniane są dane dotyczące numeru telefonu i faksu siedziby, adresu poczty elektronicznej oraz strony internetowej, o ile podmiot je poda do rejestru.] [<1. W zakresie numeru identyfikacyjnego REGON oraz informacji, o których mowa w art. 42 ust. 3 pkt 1–4, 5 lit. a–i, j tiret pierwsze oraz lit. k i l, a także pkt 6 i 9, z wyłączeniem numeru PESEL i adresu zamieszkania osoby fizycznej prowadzącej działalność gospodarczą, jeżeli nie został wskazany jako adres wykonywania działalności, rejestr REGON jest jawny i dostępny dla osób trzecich w formach określonych w ust. 2 i 3 oraz w art. 45a. Dodatkowo są udostępniane dane dotyczące: adresu do doręczeń oraz nazwy podmiotu, na którego adres jest kierowana korespondencja, numeru telefonu i faksu, adresu poczty elektronicznej, adresu do doręczeń elektronicznych oraz strony internetowej, w przypadku gdy podmiot nie sprzeciwił się ich udostępnieniu.>] <1. W zakresie numeru identyfikacyjnego REGON oraz informacji, o których mowa w art. 42 ust. 3 pkt 1–4, 5 lit. a–i, j tiret pierwsze oraz lit. k i l, a także pkt 6 i 9, z wyłączeniem numeru PESEL, niepowtarzalnego identyfikatora, o którym mowa w art. 42 ust. 3 pkt 1, i adresu zamieszkania osoby fizycznej prowadzącej działalność gospodarczą, jeżeli nie został wskazany jako adres wykonywania działalności, rejestr REGON jest jawny i dostępny dla osób trzecich w formach określonych w ust. 2 i 3 oraz w art. 45a. Dodatkowo są udostępniane dane dotyczące: adresu do doręczeń oraz nazwy podmiotu, na którego adres jest kierowana korespondencja, numeru telefonu i faksu, adresu poczty elektronicznej, adresu do doręczeń elektronicznych oraz strony internetowej, w przypadku gdy podmiot nie sprzeciwił się ich udostępnieniu.> <1a. Sprzeciw, o którym mowa w ust. 1 zdanie drugie, jest zgłaszany przez podmiot na wniosku składanym w wybranym urzędzie statystycznym. Przepisy art. 42 ust. 6 i 7 stosuje się odpowiednio. 1b. Sprzeciw, o którym mowa w ust. 1 zdanie drugie, nie ma zastosowania do podmiotów publicznych i nie dotyczy danych ujawnianych w Centralnej Ewidencji i Informacji o Działalności Gospodarczej, Krajowym Rejestrze Sądowym oraz Rejestrze Szkół i Placówek Oświatowych, a także danych kontaktowych przekazywanych z Centralnego Rejestru Podmiotów – Krajowej Ewidencji Podatników, w przypadku gdy podmiot wyraził zgodę na ich udostępnienie. 1c. W przypadku podmiotów, które zgodnie z danymi i informacjami przekazanymi z Centralnej Ewidencji i Informacji o Działalności Gospodarczej nie podjęły działalności gospodarczej po uzyskaniu wpisu do rejestru REGON, informacje o wpisie tej działalności nie są udostępniane. 1d. W przypadku osób fizycznych prowadzących działalność gospodarczą, które zostały skreślone z rejestru REGON, informacje i dane, o których mowa w ust. 1, są udostępniane przez 10 lat od dnia ich skreślenia z rejestru. 2. Główny Urząd Statystyczny wydaje okresowo katalogi wybranych grup podmiotów wpisanych do rejestru REGON. 3. Główny Urząd Statystyczny oraz urzędy statystyczne udostępniają na indywidualne odpłatne zamówienia wyciągi danych zawartych w rejestrze REGON. 4. Katalogi i wyciągi, o których mowa w ust. 2 i 3, mogą być wydawane drukiem lub w innej formie z wykorzystaniem dostępnych środków techniki. <5. Dane zawarte w rejestrze REGON udostępnia się nieodpłatnie podmiotom wchodzącym w skład systemu szkolnictwa wyższego i nauki lub działającym na rzecz tego systemu, o których mowa w art. 7 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, z późn. zm. ), do celów prowadzenia przez nie badań naukowych, na pisemny wniosek tych podmiotów. 6. Jeżeli udostępnienie danych zawartych w rejestrze REGON do celów, o których mowa w ust. 5, wymaga poniesienia kosztów, dane te udostępnia się pod warunkiem uiszczenia przez wnioskodawcę opłaty w wysokości odpowiadającej tym kosztom.
 
 **Art. 45a.** Główny Urząd Statystyczny udostępnia informacje, o których mowa w art. 45 ust. 1, zawarte w rejestrze REGON, na stronie internetowej Głównego Urzędu Statystycznego oraz za pomocą usług sieciowych.
 
@@ -966,19 +968,19 @@ source: pdf
 - **2)** identyfikatorów i nazw miejscowości;
 - **2a)** identyfikatorów i nazw ulic;
 - **3)** rejonów statystycznych i obwodów spisowych;
-- **4)** identyfikacji adresowej budynków i mieszkań. [2a. Przestrzennej identyfikacji informacji zawartych w systemach, o których mowa w ust. 2, dokonuje się na podstawie danych przestrzennych udostępnianych z rejestrów publicznych, o których mowa w art. 4 ust. 1a pkt 2, 4–6 i 8 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151).
-
-2b. Rejestr terytorialny, o którym mowa w ust. 1, stanowi część składową zintegrowanego systemu informacji o nieruchomościach, o którym mowa w art. 24b ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne. 3. Urzędowe rejestry i systemy informacyjne administracji publicznej są obowiązane do stosowania oznaczeń kodowych przyjętych w rejestrze terytorialnym.]
+- **4)** identyfikacji adresowej budynków i mieszkań. [2a. Przestrzennej identyfikacji informacji zawartych w systemach, o których mowa w ust. 2, dokonuje się na podstawie danych przestrzennych udostępnianych z rejestrów publicznych, o których mowa w art. 4 ust. 1a pkt 2, 4–6 i 8 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151 i 1824 oraz z 2025 r. poz. 1019, 1542 i 1792).] [2b. Rejestr terytorialny, o którym mowa w ust. 1, stanowi część składową zintegrowanego systemu informacji o nieruchomościach, o którym mowa w art. 24b ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne.] [3. Urzędowe rejestry i systemy informacyjne administracji publicznej są obowiązane do stosowania oznaczeń kodowych przyjętych w rejestrze terytorialnym.]
 
 **Art. 47a.**
 
-1. System identyfikatorów i nazw jednostek podziału terytorialnego obejmuje identyfikatory i nazwy jednostek określonych w przepisach wydanych na podstawie art. 3 ust. 1 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym (Dz. U. z 2025 r. poz. 1684) oraz w przepisach ustawy z dnia 24 lipca 1998 r. o wprowadzeniu zasadniczego trójstopniowego podziału terytorialnego państwa (Dz. U. poz. 603 i 656, z 1999 r. poz. 1182 oraz z 2001 r. poz. 497) i ustawy z dnia 15 marca 2002 r. o ustroju miasta stołecznego Warszawy (Dz. U. z 2018 r. poz. 1817).
+1. System identyfikatorów i nazw jednostek podziału terytorialnego obejmuje identyfikatory i nazwy jednostek określonych w przepisach wydanych na podstawie art. 3 ust. 1 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym (Dz. U. z 2025 r. poz. 1684 oraz z 2026 r. poz.
+
+- **252)** oraz w przepisach ustawy z dnia 24 lipca 1998 r. o wprowadzeniu zasadniczego trójstopniowego podziału terytorialnego państwa (Dz. U. poz. 603 i 656, z 1999 r. poz. 1182 oraz z 2001 r. poz. 497) i ustawy z dnia 15 marca 2002 r. o ustroju miasta stołecznego Warszawy (Dz. U. z 2018 r. poz. 1817).
 
 2. W systemie identyfikatorów i nazw jednostek podziału terytorialnego – w gminach, w których jedna z miejscowości posiada status miasta, a pozostałe miejscowości mają charakter wiejski – identyfikatory są nadawane dla gminy oraz dodatkowo dla miasta i obszaru wiejskiego.
 
 3. Aktualizacji systemu identyfikatorów i nazw jednostek podziału terytorialnego dokonuje się z urzędu na podstawie przepisów ustawy z dnia 15 marca 2002 r. o ustroju miasta stołecznego Warszawy oraz przepisów wydawanych na podstawie:
 
-- **1)** art. 4 ust. 1 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. z 2025 r. poz. 1153 i 1436);
+- **1)** art. 4 ust. 1 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. z 2026 r. poz. 662);
 - **2)** art. 3 ust. 1 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym;
 - **3)** art. 5a ustawy z dnia 24 lipca 1998 r. o wprowadzeniu zasadniczego trójstopniowego podziału terytorialnego państwa.
 
@@ -995,7 +997,7 @@ source: pdf
 2. Aktualizacji systemu identyfikatorów i nazw ulic dokonuje się z urzędu na podstawie:
 
 - **1)** przekazanych przez gminy informacji o nadaniu i zmianie nazw ulic;
-- **2)** danych przekazanych przez gminy za pośrednictwem systemu teleinformatycznego do prowadzenia ewidencji miejscowości, ulic i adresów, o której mowa w art. 47a ust. 1 pkt 1 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151 i 1824 oraz z 2025 r. poz. 1019 i 1542);
+- **2)** danych przekazanych przez gminy za pośrednictwem systemu teleinformatycznego do prowadzenia ewidencji miejscowości, ulic i adresów, o której mowa w art. 47a ust. 1 pkt 1 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151 i 1824 oraz z 2025 r. poz. 1019, 1542 i 1792);
 - **3)** przepisów, o których mowa w art. 47a ust. 3 i art. 47b ust. 1.
 
 **Art. 47d.**
@@ -1186,15 +1188,15 @@ source: pdf
 
 **Art. 62.**
 
-1. Prezes Głównego Urzędu Statystycznego zakończy prace i zorganizuje prowadzenie rejestru podmiotów gospodarki narodowej według zasad określonych w art. 41–46 nie później niż do dnia 31 grudnia 1997 r.
+1. Prezes Głównego Urzędu Statystycznego zakończy prace i zorganizuje prowadzenie rejestru podmiotów gospodarki narodowej według zasad określonych w art. 41–46 niepóźniej niż do dnia 31 grudnia 1997 r.
 
 2. Do dnia 31 grudnia 1997 r. funkcje rejestru podmiotów spełnia prowadzony w oparciu o art. 12 ust. 2 i 3 ustawy powołanej w art. 60 system kodowania podmiotów statystycznymi numerami identyfikacyjnymi REGON, zwany dalej „rejestrem REGON”.
 
-3. Osoby prawne, jednostki organizacyjne niemające osobowości prawnej oraz osoby fizyczne prowadzące działalność gospodarczą, nieposiadające w dniu wejścia w życie ustawy numeru identyfikacyjnego REGON, są obowiązane do złożenia w urzędach statystycznych właściwych dla ich siedziby, nie później niż w ciągu 2 miesięcy od dnia wejścia w życie ustawy, wniosku o nadanie tego numeru im i ich jednostkom wyodrębnionym. Urzędy statystyczne wprowadzą zgłaszające się podmioty do rejestru REGON i wydadzą, w ciągu miesiąca od dnia złożenia wniosku, zaświadczenie o nadanym numerze identyfikacyjnym.
+3. Osoby prawne, jednostki organizacyjne niemające osobowości prawnej oraz osoby fizyczne prowadzące działalność gospodarczą, nieposiadające w dniu wejścia w życie ustawy numeru identyfikacyjnego REGON, są obowiązane do złożenia w urzędach statystycznych właściwych dla ich siedziby, niepóźniej niż w ciągu 2 miesięcy od dnia wejścia w życie ustawy, wniosku o nadanie tego numeru im i ich jednostkom wyodrębnionym. Urzędy statystyczne wprowadzą zgłaszające się podmioty do rejestru REGON i wydadzą, w ciągu miesiąca od dnia złożenia wniosku, zaświadczenie o nadanym numerze identyfikacyjnym.
 
 4. Osoby prawne, jednostki organizacyjne niemające osobowości prawnej i osoby fizyczne prowadzące działalność gospodarczą mają obowiązek zgłaszania do rejestru REGON bezpośrednio w urzędzie statystycznym województwa, na którego terenie mają siedzibę, odpowiednio: wniosku o nadanie numeru identyfikacyjnego – w ciągu 14 dni od dnia powstania podmiotu, wniosku o zmianę cech objętych rejestrem – w ciągu 14 dni od zaistnienia zmiany oraz wniosku o skreślenie z rejestru – z dniem zaprzestania działalności.
 
-5. Prezes Głównego Urzędu Statystycznego wprowadzi, z urzędu, do rejestru REGON indywidualne gospodarstwa rolne sukcesywnie, nie później niż do dnia 31 grudnia 1997 r.
+5. Prezes Głównego Urzędu Statystycznego wprowadzi, z urzędu, do rejestru REGON indywidualne gospodarstwa rolne sukcesywnie, niepóźniej niż do dnia 31 grudnia 1997 r.
 
 6. Przepisy regulujące funkcjonowanie rejestru REGON, wydane na podstawie ustawy o statystyce państwowej ze zmianami określonymi w ust. 2, 4, 5 i 7, zachowują moc do czasu zakończenia prac nad utworzeniem rejestru podmiotów.
 
@@ -1204,7 +1206,7 @@ source: pdf
 
 **Art. 64.** (uchylony)
 
-**Art. 65.** Prezes Głównego Urzędu Statystycznego zaktualizuje prowadzony rejestr terytorialny w zakresie informacji, o których mowa w art. 47 ust. 2 pkt 1–3 – w terminie do dnia 31 grudnia 1997 r. oraz uzupełni go o identyfikację adresową ulic, nieruchomości, budynków i mieszkań – w ramach prac przygotowawczych do najbliższego Narodowego Spisu Powszechnego, nie później niż do dnia 30 czerwca 1998 r.
+**Art. 65.** Prezes Głównego Urzędu Statystycznego zaktualizuje prowadzony rejestr terytorialny w zakresie informacji, o których mowa w art. 47 ust. 2 pkt 1–3 – w terminie do dnia 31 grudnia 1997 r. oraz uzupełni go o identyfikację adresową ulic, nieruchomości, budynków i mieszkań – w ramach prac przygotowawczych do najbliższego Narodowego Spisu Powszechnego, niepóźniej niż do dnia 30 czerwca 1998 r.
 
 **Art. 66.**
 

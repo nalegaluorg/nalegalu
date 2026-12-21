@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2021-10-01 |
 | Data wydania | 2021-11-25 |
-| Ostatnia zmiana | 2026-05-22 |
+| Ostatnia zmiana | 2026-11-03 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20210002133) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2021/2133/text.pdf) |
 
 Art. 12‒14. (pominięte)
@@ -53,29 +53,29 @@ Art. 12‒14. (pominięte)
 
 **Art. 2.** Ilekroć w niniejszej ustawie jest mowa o:
 
-- **1)** banku – należy przez to rozumieć bank w rozumieniu art. 2 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2023 r. poz. 2488 oraz z 2024 r. poz. 879);
+- **1)** banku – należy przez to rozumieć bank w rozumieniu art. 2 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, z późn. zm. );
 - **1a)** bezpiecznym kredycie 2 % – należy przez to rozumieć kredyt zabezpieczony hipoteką, w tym kredyt, którego umowa przewiduje zabezpieczenie hipoteką po zakończeniu budowy domu jednorodzinnego lub wyodrębnieniu własności lokalu mieszkalnego, do którego rat przysługuje albo przysługiwała dopłata;
-- **2)** budowie – należy przez to rozumieć budowę w rozumieniu art. 3 pkt 6 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2024 r. poz. 725, 834 i
-- **1222)** , z wyłączeniem odbudowy, rozbudowy i nadbudowy obiektu budowlanego, w wyniku których nie dochodzi do wyodrębnienia własności nowego lokalu mieszkalnego;
+- **2)** budowie – należy przez to rozumieć budowę w rozumieniu art. 3 pkt 6 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2026 r. poz. 524, 605, 646 i
+- **1161)** , z wyłączeniem odbudowy, rozbudowy i nadbudowy obiektu budowlanego, w wyniku których nie dochodzi do wyodrębnienia własności nowego lokalu mieszkalnego;
 - **3)** domu jednorodzinnym – należy przez to rozumieć położony na terytorium Rzeczypospolitej Polskiej budynek mieszkalny jednorodzinny w rozumieniu art. 3 pkt 2a ustawy z dnia 7 lipca 1994 r. – Prawo budowlane;
-- **4)** dziecku – należy przez to rozumieć dziecko osoby prowadzącej gospodarstwo domowe albo przez nią przysposobione, będące osobą małoletnią w rozumieniu ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2024 r. poz. 1061 i 1237) lub osobą niepełnosprawną, której niepełnosprawność jest potwierdzona orzeczeniem o:
+- **4)** dziecku – należy przez to rozumieć dziecko osoby prowadzącej gospodarstwo domowe albo przez nią przysposobione, będące osobą małoletnią w rozumieniu ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795) lub osobą niepełnosprawną, której niepełnosprawność jest potwierdzona orzeczeniem o:
     - **a)** znacznym stopniu niepełnosprawności, o którym mowa w art. 3 ust. 1 pkt 1,
     - **b)** całkowitej niezdolności do pracy i niezdolności do samodzielnej egzystencji, o którym mowa w art. 5 pkt 1,
     - **c)** niezdolności do samodzielnej egzystencji, o którym mowa w art. 5 pkt 1a,
-    - **d)** niepełnosprawności, o której mowa w art. 4a ust. 1 – ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2024 r. poz. 44, 858, 1089, 1165 i 1494);
+    - **d)** niepełnosprawności, o której mowa w art. 4a ust. 1 – ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2026 r. poz. 884 i 1102);
 
 - **5)** gospodarstwie domowym – należy przez to rozumieć gospodarstwo domowe prowadzone samodzielnie przez pełnoletnią osobę fizyczną albo wspólnie przez małżonków lub rodziców co najmniej jednego wspólnego dziecka pozostającego pod ich władzą rodzicielską albo opieką prawną;
-- **5a)** inwestycji mieszkaniowej kooperatywy mieszkaniowej – należy przez to rozumieć inwestycję mieszkaniową w rozumieniu art. 2 ust. 1 ustawy z dnia 4 listopada 2022 r. o kooperatywach mieszkaniowych oraz zasadach zbywania nieruchomości należących do gminnego zasobu nieruchomości w celu wsparcia realizacji inwestycji mieszkaniowych (Dz. U. z 2023 r. poz. 28) realizowaną przez członków kooperatywy mieszkaniowej na terenie Rzeczypospolitej Polskiej;
+- **5a)** inwestycji mieszkaniowej kooperatywy mieszkaniowej – należy przez to rozumieć inwestycję mieszkaniową w rozumieniu art. 2 ust. 1 ustawy z dnia 4 listopada 2022 r. o kooperatywach mieszkaniowych oraz zasadach zbywania nieruchomości należących do gminnego zasobu nieruchomości w celu wsparcia realizacji inwestycji mieszkaniowych (Dz. U. z 2025 r. poz. 9) realizowaną przez członków kooperatywy mieszkaniowej na terenie Rzeczypospolitej Polskiej;
 - **6)** osobie wchodzącej w skład gospodarstwa domowego – należy przez to rozumieć osobę lub osoby prowadzące gospodarstwo domowe oraz dzieci pozostające pod władzą rodzicielską albo opieką prawną co najmniej jednej z tych osób i stale z nią zamieszkujące;
 - **7)** rodzinnym kredycie mieszkaniowym – należy przez to rozumieć kredyt zabezpieczony hipoteką, w tym kredyt, którego umowa przewiduje zabezpieczenie hipoteką po zakończeniu budowy domu jednorodzinnego lub wyodrębnieniu własności lokalu mieszkalnego, uprawniający do spłat rodzinnych;
-- **8)** lokalu mieszkalnym – należy przez to rozumieć położony na terytorium Rzeczypospolitej Polskiej samodzielny lokal mieszkalny w rozumieniu art. 2 ust. 2 zdanie pierwsze ustawy z dnia 24 czerwca 1994 r. o własności lokali (Dz. U. z 2021 r. poz. 1048 oraz z 2023 r. poz. 1688) znajdujący się w budynku, w skład którego wchodzą co najmniej dwa lokale mieszkalne;
-- **9)** spółdzielczym prawie – należy przez to rozumieć spółdzielcze własnościowe prawo do lokalu oraz ekspektatywę własności, o której mowa w art. 19 ustawy z dnia 15 grudnia 2000 r. o spółdzielniach mieszkaniowych (Dz. U. z 2024 r. poz. 558);
+- **8)** lokalu mieszkalnym – należy przez to rozumieć położony na terytorium Rzeczypospolitej Polskiej samodzielny lokal mieszkalny w rozumieniu art. 2 ust. 2 zdanie pierwsze ustawy z dnia 24 czerwca 1994 r. o własności lokali (Dz. U. z 2026 r. poz. 232) znajdujący się w budynku, w skład którego wchodzą co najmniej dwa lokale mieszkalne;
+- **9)** spółdzielczym prawie – należy przez to rozumieć spółdzielcze własnościowe prawo do lokalu oraz ekspektatywę własności, o której mowa w art. 19 ustawy z dnia 15 grudnia 2000 r. o spółdzielniach mieszkaniowych (Dz. U. z 2026 r. poz. 889);
 - **9a)** stopie oprocentowania kredytu – należy przez to rozumieć stopę oprocentowania kredytu uwzględniającą marżę;
 - **9b)** systemie ewidencji dopłat – należy przez to rozumieć prowadzony przez BGK i udostępniany bankom system elektroniczny służący monitorowaniu wydatków związanych z dopłatami do rat bezpiecznego kredytu 2 %;
 - **10)** średnim wskaźniku przeliczeniowym kosztu odtworzenia 1 m powierzchni użytkowej budynków mieszkalnych – należy przez to rozumieć średnią arytmetyczną wartości wskaźnika, o którym mowa w art. 2 ust. 1 pkt 12 ustawy z dnia 21 czerwca 2001 r. o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego (Dz. U. z 2023 r. poz. 725), ogłoszonego w dwóch ostatnich okresach dla:
     - **a)** miasta będącego siedzibą wojewody lub sejmiku województwa – w przypadku gdy lokal mieszkalny lub dom jednorodzinny jest położony na terenie miasta będącego siedzibą wojewody lub sejmiku województwa,
     - **b)** pozostałych gmin w województwie – w przypadku gdy lokal mieszkalny lub dom jednorodzinny jest położony na terenie gminy niesąsiadującej z miastem będącym siedzibą wojewody lub sejmiku województwa,
-    - **c)** miasta będącego siedzibą wojewody lub sejmiku województwa oraz pozostałych gmin w województwie, nie więcej jednak niż 120 % wartości ustalonej zgodnie z lit. b – w przypadku gdy lokal mieszkalny lub dom jednorodzinny jest położony na terenie gminy sąsiadującej z miastem będącym siedzibą wojewody lub sejmiku województwa;
+    - **c)** miasta będącego siedzibą wojewody lub sejmiku województwa oraz pozostałych gmin w województwie, niewięcej jednak niż 120 % wartości ustalonej zgodnie z lit. b – w przypadku gdy lokal mieszkalny lub dom jednorodzinny jest położony na terenie gminy sąsiadującej z miastem będącym siedzibą wojewody lub sejmiku województwa;
 
 - **11)** wkładzie budowlanym – należy przez to rozumieć wkład, o którym mowa w art. 18 ust. 2 ustawy z dnia 15 grudnia 2000 r. o spółdzielniach mieszkaniowych;
 - **12)** wkładzie własnym kredytobiorcy – należy przez to rozumieć środki własne kredytobiorcy przeznaczane na pokrycie części wydatków pokrywanych w pozostałej części rodzinnym kredytem mieszkaniowym albo bezpiecznym kredytem 2 %, w tym należącą do kredytobiorcy i nieobciążoną tym kredytem nieruchomość gruntową, w przypadku gdy kredytu tego udzielono w celu pokrycia wydatków ponoszonych w związku z budową domu jednorodzinnego na tej nieruchomości.
@@ -88,17 +88,17 @@ Art. 12‒14. (pominięte)
     - **a)** na terytorium Rzeczypospolitej Polskiej albo
     - **b)** poza terytorium Rzeczypospolitej Polskiej, jeżeli: – posiada obywatelstwo polskie albo – nie posiada obywatelstwa polskiego i prowadzi gospodarstwo domowe wspólnie z osobą posiadającą takie obywatelstwo, a kredyt ten jest mu udzielany wspólnie z tą osobą;
 
-- **2)** który w dniu złożenia wniosku o udzielenie tego kredytu nie jest ani nie był stroną umowy innego kredytu hipotecznego, zawartej w okresie 36 miesięcy przed dniem złożenia tego wniosku w celu pokrycia wydatków ponoszonych w związku z nabyciem lokalu mieszkalnego, domu jednorodzinnego albo spółdzielczego prawa do lokalu mieszkalnego albo domu jednorodzinnego, chyba że umowa ta została rozwiązana w związku z dokonanym na podstawie art. 43 ust. 1 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym (Dz. U. z 2024 r. poz. 695) skutecznym odstąpieniem przez kredytobiorcę od umowy deweloperskiej albo umowy, o której mowa w art. 2 ust. 1 pkt 2, 3 lub 5 tej ustawy.
+- **2)** który w dniu złożenia wniosku o udzielenie tego kredytu nie jest ani nie był stroną umowy innego kredytu hipotecznego, zawartej w okresie 36 miesięcy przed dniem złożenia tego wniosku w celu pokrycia wydatków ponoszonych w związku z nabyciem lokalu mieszkalnego, domu jednorodzinnego albo spółdzielczego prawa do lokalu mieszkalnego albo domu jednorodzinnego, chyba że umowa ta została rozwiązana w związku z dokonanym na podstawie art. 43 ust. 1 ustawy z dnia 20 maja 2021 r. o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym (Dz. U. z 2026 r. poz. 880 i 1077) skutecznym odstąpieniem przez kredytobiorcę od umowy deweloperskiej albo umowy, o której mowa w art. 2 ust. 1 pkt 2, 3 lub 5 tej ustawy.
 
 2. Rodzinnego kredytu mieszkaniowego i bezpiecznego kredytu 2 % udziela bank uprawniony do udzielania takich kredytów na podstawie umowy zawartej z BGK, zwany dalej „bankiem kredytującym”.
 
-2a. Bank kredytujący może udzielić rodzinnego kredytu mieszkaniowego lub bezpiecznego kredytu 2 %, jeżeli w dniu złożenia wniosku o udzielenie tego kredytu, zgodnie z ogólnodostępną ofertą tego banku możliwe jest zawarcie z tym bankiem umowy, o której mowa w art. 4 ust. 2 ustawy z dnia 26 maja 2023 r. o pomocy państwa w oszczędzaniu na cele mieszkaniowe (Dz. U. poz. 1114 oraz z 2024 r. poz. 1081), chyba że bank ten jest bankiem hipotecznym w rozumieniu działu III ustawy z dnia 29 sierpnia 1997 r. o listach zastawnych i bankach hipotecznych (Dz. U. z 2023 r. poz. 110).
+2a. Bank kredytujący może udzielić rodzinnego kredytu mieszkaniowego lub bezpiecznego kredytu 2 %, jeżeli w dniu złożenia wniosku o udzielenie tego kredytu, zgodnie z ogólnodostępną ofertą tego banku możliwe jest zawarcie z tym bankiem umowy, o której mowa w art. 4 ust. 2 ustawy z dnia 26 maja 2023 r. o pomocy państwa w oszczędzaniu na cele mieszkaniowe (Dz. U. z 2026 r. poz. 1210), chyba że bank ten jest bankiem hipotecznym w rozumieniu działu III ustawy z dnia 29 sierpnia 1997 r. o listach zastawnych i bankach hipotecznych (Dz. U. z 2023 r. poz. 110 oraz z 2026 r. poz. 644).
 
-2b. Bank kredytujący udziela rodzinnego kredytu mieszkaniowego i bezpiecznego kredytu 2 % ustalając stopę oprocentowania i wysokość prowizji, na warunkach nie gorszych niż warunki, na jakich w ramach oferty kredytowej tego banku, kredytobiorca uzyskałby kredyt hipoteczny na ten sam cel, spłacany w taki sam sposób, w takim samym okresie, w takiej samej wysokości i o takiej samej wysokości wkładu własnego, z tym że w przypadku objęcia części kredytu gwarancją, część tę uznaje się jako część wkładu własnego. Dniem ustalenia stopy oprocentowania i wysokości prowizji jest dzień przedstawienia kredytobiorcy przyjętej przez niego oferty banku kredytującego.
+2b. Bank kredytujący udziela rodzinnego kredytu mieszkaniowego i bezpiecznego kredytu 2 % ustalając stopę oprocentowania i wysokość prowizji, na warunkach niegorszych niż warunki, na jakich w ramach oferty kredytowej tego banku, kredytobiorca uzyskałby kredyt hipoteczny na ten sam cel, spłacany w taki sam sposób, w takim samym okresie, w takiej samej wysokości i o takiej samej wysokości wkładu własnego, z tym że w przypadku objęcia części kredytu gwarancją, część tę uznaje się jako część wkładu własnego. Dniem ustalenia stopy oprocentowania i wysokości prowizji jest dzień przedstawienia kredytobiorcy przyjętej przez niego oferty banku kredytującego.
 
 3. Rodzinny kredyt mieszkaniowy i bezpieczny kredyt 2 % mogą zostać udzielone:
 
-- **1)** bez wkładu własnego kredytobiorcy albo z wkładem własnym kredytobiorcy nie wyższym niż 200 000 zł;
+- **1)** bez wkładu własnego kredytobiorcy albo z wkładem własnym kredytobiorcy niewyższym niż 200 000 zł;
 - **2)** w walucie polskiej;
 - **3)** na okres co najmniej 15 lat.
 
@@ -109,7 +109,7 @@ Art. 12‒14. (pominięte)
 
 3b. W przypadku gdy wkład własny kredytobiorcy jest niższy niż 20 % całkowitej kwoty wydatków, w celu pokrycia których jest udzielany rodzinny kredyt mieszkaniowy albo bezpieczny kredyt 2 %, część tego kredytu, stanowiąca różnicę między kwotą odpowiadającą 20 % całkowitej kwoty wydatków, w celu pokrycia których jest udzielany ten kredyt, a wkładem własnym kredytobiorcy, jest objęta gwarancją.
 
-3c. Do rodzinnego kredytu mieszkaniowego ani bezpiecznego kredytu 2 % nie stosuje się przepisu art. 6 ust. 2 ustawy z dnia 23 marca 2017 r. o kredycie hipotecznym oraz o nadzorze nad pośrednikami kredytu hipotecznego i agentami (Dz. U. z 2022 r. poz. 2245 i 2339).
+3c. Do rodzinnego kredytu mieszkaniowego ani bezpiecznego kredytu 2 % nie stosuje się przepisu art. 6 ust. 2 ustawy z dnia 23 marca 2017 r. o kredycie hipotecznym oraz o nadzorze nad pośrednikami kredytu hipotecznego i agentami (Dz. U. z 2025 r. poz. 720 oraz z 2026 r. poz. 1206).
 
 4. Rodzinny kredyt mieszkaniowy może zostać udzielony do dnia 31 grudnia 2030 r.
 
@@ -161,7 +161,7 @@ Art. 12‒14. (pominięte)
 - **1)** lokal mieszkalny, którego prawo własności albo spółdzielcze prawo nabyto,
 - **2)** dom jednorodzinny, którego prawo własności albo spółdzielcze prawo nabyto lub który wybudowano – z wykorzystaniem środków rodzinnego kredytu mieszkaniowego albo bezpiecznego kredytu 2 %, nie może być wykorzystywany przez kredytobiorcę do prowadzenia działalności gospodarczej.
 
-9. W zakresie nieuregulowanym w ustawie do gwarancji stosuje się przepisy art. 2b ust. 1, art. 34ca ust. 2–5 i art. 47a ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291).
+9. W zakresie nieuregulowanym w ustawie do gwarancji stosuje się przepisy art. 2b ust. 1, art. 34ca ust. 2–5 i art. 47a ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291 oraz z 2026 r. poz. 635 i 680).
 
 #### Rozdział 2 Rodzinny kredyt mieszkaniowy
 
@@ -169,7 +169,7 @@ Art. 12‒14. (pominięte)
 
 1. Rodzinny kredyt mieszkaniowy może zostać udzielony, jeżeli:
 
-- **1)** osoby wchodzące w skład gospodarstwa domowego kredytobiorcy nie posiadają prawa własności lokalu mieszkalnego albo domu jednorodzinnego oraz w okresie pięciu lat poprzedzających złożenie wniosku o udzielenie tego kredytu nie dokonały zbycia takiego prawa w drodze darowizny na rzecz osoby zaliczanej do I albo II grupy podatkowej, o której mowa w art. 14 ust. 3 pkt 1 albo 2 ustawy z dnia 28 lipca 1983 r. o podatku od spadków i darowizn (Dz. U. z 2024 r. poz. 596 i 1473);
+- **1)** osoby wchodzące w skład gospodarstwa domowego kredytobiorcy nie posiadają prawa własności lokalu mieszkalnego albo domu jednorodzinnego oraz w okresie pięciu lat poprzedzających złożenie wniosku o udzielenie tego kredytu nie dokonały zbycia takiego prawa w drodze darowizny na rzecz osoby zaliczanej do I albo II grupy podatkowej, o której mowa w art. 14 ust. 3 pkt 1 albo 2 ustawy z dnia 28 lipca 1983 r. o podatku od spadków i darowizn (Dz. U. z 2026 r. poz. 478 i 775);
 - **2)** osobom wchodzącym w skład gospodarstwa domowego kredytobiorcy nie przysługuje spółdzielcze prawo dotyczące lokalu mieszkalnego albo domu jednorodzinnego;
 - **3)** osobom wchodzącym w skład gospodarstwa domowego kredytobiorcy nie udzielono innego rodzinnego kredytu mieszkaniowego;
 - **4)** cena lokalu mieszkalnego albo całkowity koszt nabycia spółdzielczego prawa, w przeliczeniu na 1 m powierzchni użytkowej lokalu mieszkalnego, nie przekracza kwoty stanowiącej iloczyn średniego wskaźnika przeliczeniowego kosztu odtworzenia 1 m powierzchni użytkowej budynków mieszkalnych oraz współczynnika:
@@ -182,23 +182,23 @@ Art. 12‒14. (pominięte)
 
 2. Warunki, o których mowa w ust. 1 pkt 1 i 2, uznaje się za spełnione również gdy w skład gospodarstwa domowego kredytobiorcy wchodzi:
 
-- **1)** dwoje dzieci, a osoby wchodzące w skład tego gospodarstwa domowego posiadają łącznie prawo własności albo spółdzielcze prawo dotyczące nie więcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego, którego powierzchnia użytkowa nie przekracza 50 m albo
-- **2)** troje dzieci, a osoby wchodzące w skład tego gospodarstwa domowego posiadają łącznie prawo własności albo spółdzielcze prawo dotyczące nie więcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego, którego powierzchnia użytkowa nie przekracza 75 m , albo
-- **3)** czworo dzieci, a osoby wchodzące w skład tego gospodarstwa domowego posiadają łącznie prawo własności albo spółdzielcze prawo dotyczące nie więcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego, którego powierzchnia użytkowa nie przekracza 90 m , albo
-- **4)** pięcioro albo więcej dzieci, a osoby wchodzące w skład tego gospodarstwa domowego posiadają łącznie prawo własności albo spółdzielcze prawo dotyczące nie więcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego – a wkład własny kredytobiorcy jest nie wyższy niż 10 % całkowitej kwoty wydatków, w celu pokrycia których jest udzielany rodzinny kredyt mieszkaniowy.
+- **1)** dwoje dzieci, a osoby wchodzące w skład tego gospodarstwa domowego posiadają łącznie prawo własności albo spółdzielcze prawo dotyczące niewięcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego, którego powierzchnia użytkowa nie przekracza 50 m albo
+- **2)** troje dzieci, a osoby wchodzące w skład tego gospodarstwa domowego posiadają łącznie prawo własności albo spółdzielcze prawo dotyczące niewięcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego, którego powierzchnia użytkowa nie przekracza 75 m , albo
+- **3)** czworo dzieci, a osoby wchodzące w skład tego gospodarstwa domowego posiadają łącznie prawo własności albo spółdzielcze prawo dotyczące niewięcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego, którego powierzchnia użytkowa nie przekracza 90 m , albo
+- **4)** pięcioro albo więcej dzieci, a osoby wchodzące w skład tego gospodarstwa domowego posiadają łącznie prawo własności albo spółdzielcze prawo dotyczące niewięcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego – a wkład własny kredytobiorcy jest niewyższy niż 10 % całkowitej kwoty wydatków, w celu pokrycia których jest udzielany rodzinny kredyt mieszkaniowy.
 
-2a. Warunek, o którym mowa w ust. 1 pkt 1, uznaje się za spełniony również, gdy darowizna na rzecz osoby zaliczanej do I albo II grupy podatkowej, o której mowa w art. 14 ust. 3 pkt 1 albo 2 ustawy z dnia 28 lipca 1983 r. o podatku od spadków i darowizn, dotyczyła udziału we współwłasności lokalu mieszkalnego albo domu jednorodzinnego nie większego niż 50 %, a osoba obdarowana posiadała wcześniej udział w tej współwłasności.
+2a. Warunek, o którym mowa w ust. 1 pkt 1, uznaje się za spełniony również, gdy darowizna na rzecz osoby zaliczanej do I albo II grupy podatkowej, o której mowa w art. 14 ust. 3 pkt 1 albo 2 ustawy z dnia 28 lipca 1983 r. o podatku od spadków i darowizn, dotyczyła udziału we współwłasności lokalu mieszkalnego albo domu jednorodzinnego niewiększego niż 50 %, a osoba obdarowana posiadała wcześniej udział w tej współwłasności.
 
-2b. Warunek, o którym mowa w ust. 1 pkt 1, uznaje się za spełniony również w przypadku, gdy osoby wchodzące w skład gospodarstwa domowego kredytobiorcy posiadają łącznie prawo własności nie więcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego:
+2b. Warunek, o którym mowa w ust. 1 pkt 1, uznaje się za spełniony również w przypadku, gdy osoby wchodzące w skład gospodarstwa domowego kredytobiorcy posiadają łącznie prawo własności niewięcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego:
 
-- **1)** w udziale nie wyższym niż 50 % i nabyte w drodze dziedziczenia, jeżeli nie zamieszkują w tym lokalu albo domu od co najmniej 12 miesięcy lub
+- **1)** w udziale niewyższym niż 50 % i nabyte w drodze dziedziczenia, jeżeli nie zamieszkują w tym lokalu albo domu od co najmniej 12 miesięcy lub
 - **2)** wyłączonego z użytkowania na podstawie decyzji organu nadzoru budowlanego, o której mowa w art. 68 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, wydanej:
     - **a)** w związku z katastrofą budowlaną lub ze skutkami powodzi, wiatru, osunięcia ziemi lub działania innego żywiołu lub
     - **b)** co najmniej 12 miesięcy przed dniem złożenia wniosku o udzielenie rodzinnego kredytu mieszkaniowego.
 
-2c. Warunek, o którym mowa w ust. 1 pkt 2, uznaje się za spełniony również w przypadku, gdy osobom wchodzącym w skład gospodarstwa domowego kredytobiorcy przysługuje łącznie spółdzielcze prawo do nie więcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego:
+2c. Warunek, o którym mowa w ust. 1 pkt 2, uznaje się za spełniony również w przypadku, gdy osobom wchodzącym w skład gospodarstwa domowego kredytobiorcy przysługuje łącznie spółdzielcze prawo do niewięcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego:
 
-- **1)** w udziale nie wyższym niż 50 % i nabyte w drodze dziedziczenia, jeżeli:
+- **1)** w udziale niewyższym niż 50 % i nabyte w drodze dziedziczenia, jeżeli:
     - **a)** nie zamieszkują w tym lokalu albo domu od co najmniej 12 miesięcy lub
     - **b)** rodzinny kredyt mieszkaniowy jest udzielany w celu pokrycia całości albo części wydatków, o których mowa w art. 4 ust. 1 pkt 3, odnoszących się do dalszych udziałów tym prawie lub
 
@@ -233,7 +233,7 @@ Art. 12‒14. (pominięte)
 3. Spłata rodzinna jest dokonywana w wysokości:
 
 - **1)** 20 000 zł – w przypadku powiększenia gospodarstwa domowego kredytobiorcy o drugie dziecko,
-- **2)** 60 000 zł – w przypadku powiększenia gospodarstwa domowego kredytobiorcy o trzecie albo kolejne dziecko – jednak nie wyższej niż wysokość pozostałej do spłaty części kapitałowej rodzinnego kredytu mieszkaniowego.
+- **2)** 60 000 zł – w przypadku powiększenia gospodarstwa domowego kredytobiorcy o trzecie albo kolejne dziecko – jednak niewyższej niż wysokość pozostałej do spłaty części kapitałowej rodzinnego kredytu mieszkaniowego.
 
 **Art. 8.**
 
@@ -270,13 +270,12 @@ Art. 12‒14. (pominięte)
 
 7. W przypadku gdy kredytobiorca:
 
-- **1)** został prawomocnie skazany za przestępstwo określone w art. 297 § 1 lub 2 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2024 r. poz. 17 i
-- **1228)** popełnione w związku z:
+- **1)** został prawomocnie skazany za przestępstwo określone w art. 297 § 1 lub 2 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383, 1818 i 1872 oraz z 2026 r. poz. 902 i 988) popełnione w związku z:
     - **a)** udzieleniem rodzinnego kredytu mieszkaniowego, w ramach którego dokonano na rzecz kredytobiorcy spłaty rodzinnej,
     - **b)** dokonaniem na rzecz kredytobiorcy spłaty rodzinnej – spłata rodzinna podlega zwrotowi do Rządowego Funduszu Mieszkaniowego w pełnej kwocie;
 
-- **2)** w okresie 5 lat od dnia dokonania spłaty rodzinnej: z 2023 r. poz. 2809), aa) dokonał zbycia spółdzielczego prawa dotyczącego lokalu mieszkalnego albo domu jednorodzinnego nabytego z wykorzystaniem środków z rodzinnego kredytu mieszkaniowego, z wyłączeniem zbycia części tego prawa na rzecz drugiego z kredytobiorców,
-    - **a)** dokonał zbycia prawa własności lokalu mieszkalnego albo domu jednorodzinnego nabytego albo wybudowanego z wykorzystaniem środków z rodzinnego kredytu mieszkaniowego, z wyłączeniem rozszerzenia wspólności ustawowej na podstawie art. 47 § 1 ustawy z dnia 25 lutego 1964 r. – Kodeks rodzinny i opiekuńczy (Dz. U.
+- **2)** w okresie 5 lat od dnia dokonania spłaty rodzinnej:
+    - **a)** dokonał zbycia prawa własności lokalu mieszkalnego albo domu jednorodzinnego nabytego albo wybudowanego z wykorzystaniem środków z rodzinnego kredytu mieszkaniowego, z wyłączeniem rozszerzenia wspólności ustawowej na podstawie art. 47 § 1 ustawy z dnia 25 lutego 1964 r. – Kodeks rodzinny i opiekuńczy (Dz. U. z 2026 r. poz. 236), aa) dokonał zbycia spółdzielczego prawa dotyczącego lokalu mieszkalnego albo domu jednorodzinnego nabytego z wykorzystaniem środków z rodzinnego kredytu mieszkaniowego, z wyłączeniem zbycia części tego prawa na rzecz drugiego z kredytobiorców,
     - **b)** wynajął lokal mieszkalny albo dom jednorodzinny, o którym mowa w lit. a, lub jego część innej osobie lub użyczył ten lokal albo dom innej osobie,
     - **c)** dokonał zmiany sposobu użytkowania lokalu mieszkalnego albo domu jednorodzinnego, o którym mowa w lit. a, lub jego części w sposób uniemożliwiający zaspokajanie potrzeb mieszkaniowych – część spłaty rodzinnej dokonanej na rzecz kredytobiorcy podlega zwrotowi do Rządowego Funduszu Mieszkaniowego w kwocie odpowiadającej iloczynowi kwoty dokonanej na rzecz tego kredytobiorcy spłaty rodzinnej oraz wskaźnika równego ilorazowi liczby pełnych miesięcy pozostających do zakończenia okresu 5 lat i liczby 60.
 
@@ -330,17 +329,17 @@ Art. 12‒14. (pominięte)
 
 3. Warunek, o którym mowa w ust. 1 pkt 1 lit. a, uznaje się za spełniony również w przypadku, gdy:
 
-- **1)** prawem własności lokalu mieszkalnego albo domu jednorodzinnego, które posiadał kredytobiorca lub osoba prowadząca z nim wspólnie gospodarstwo domowe, było nabyte w drodze dziedziczenia lub darowizny prawo własności nie więcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego, które kredytobiorca ten lub osoba ta zbyli przed ukończeniem 18 lat lub
+- **1)** prawem własności lokalu mieszkalnego albo domu jednorodzinnego, które posiadał kredytobiorca lub osoba prowadząca z nim wspólnie gospodarstwo domowe, było nabyte w drodze dziedziczenia lub darowizny prawo własności niewięcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego, które kredytobiorca ten lub osoba ta zbyli przed ukończeniem 18 lat lub
 - **2)** kredytobiorca i osoba prowadząca z nim wspólnie gospodarstwo domowe łącznie posiadają albo posiadali:
-    - **a)** nabyte w drodze dziedziczenia prawo własności nie więcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego w udziale nie wyższym niż 50 %, jeżeli nie zamieszkują w tym lokalu albo domu od co najmniej 12 miesięcy lub
-    - **b)** prawo własności nie więcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego wyłączonego z użytkowania na podstawie decyzji organu nadzoru budowlanego, o której mowa w art. 68 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, wydanej: – w związku z katastrofą budowlaną lub ze skutkami powodzi, wiatru, osunięcia ziemi lub działania innego żywiołu lub – co najmniej 12 miesięcy przed dniem złożenia wniosku o udzielenie bezpiecznego kredytu 2 %.
+    - **a)** nabyte w drodze dziedziczenia prawo własności niewięcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego w udziale niewyższym niż 50 %, jeżeli nie zamieszkują w tym lokalu albo domu od co najmniej 12 miesięcy lub
+    - **b)** prawo własności niewięcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego wyłączonego z użytkowania na podstawie decyzji organu nadzoru budowlanego, o której mowa w art. 68 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, wydanej: – w związku z katastrofą budowlaną lub ze skutkami powodzi, wiatru, osunięcia ziemi lub działania innego żywiołu lub – co najmniej 12 miesięcy przed dniem złożenia wniosku o udzielenie bezpiecznego kredytu 2 %.
 
 4. Warunek, o którym mowa w ust. 1 pkt 1 lit. b, uznaje się za spełniony również w przypadku, gdy:
 
-- **1)** spółdzielczym prawem do lokalu mieszkalnego albo domu jednorodzinnego, które posiadał kredytobiorca lub osoba prowadząca z nim wspólnie gospodarstwo domowe, było nabyte w drodze dziedziczenia lub darowizny spółdzielcze prawo do nie więcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego, które kredytobiorca ten lub osoba ta zbyli przed ukończeniem 18 lat lub
+- **1)** spółdzielczym prawem do lokalu mieszkalnego albo domu jednorodzinnego, które posiadał kredytobiorca lub osoba prowadząca z nim wspólnie gospodarstwo domowe, było nabyte w drodze dziedziczenia lub darowizny spółdzielcze prawo do niewięcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego, które kredytobiorca ten lub osoba ta zbyli przed ukończeniem 18 lat lub
 - **2)** kredytobiorcy i osobie prowadzącej z nim wspólnie gospodarstwo domowe łącznie przysługuje albo przysługiwało:
-    - **a)** nabyte w drodze dziedziczenia spółdzielcze prawo do nie więcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego w udziale nie wyższym niż 50 %, jeżeli nie zamieszkują w tym lokalu albo domu od co najmniej 12 miesięcy lub
-    - **b)** spółdzielcze prawo do nie więcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego wyłączonego z użytkowania na podstawie decyzji organu nadzoru budowlanego, o której mowa w art. 68 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, wydanej: – w związku z katastrofą budowlaną lub ze skutkami powodzi, wiatru, osunięcia ziemi lub działania innego żywiołu lub – co najmniej 12 miesięcy przed dniem złożenia wniosku o udzielenie bezpiecznego kredytu 2 %.
+    - **a)** nabyte w drodze dziedziczenia spółdzielcze prawo do niewięcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego w udziale niewyższym niż 50 %, jeżeli nie zamieszkują w tym lokalu albo domu od co najmniej 12 miesięcy lub
+    - **b)** spółdzielcze prawo do niewięcej niż jednego lokalu mieszkalnego albo domu jednorodzinnego wyłączonego z użytkowania na podstawie decyzji organu nadzoru budowlanego, o której mowa w art. 68 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, wydanej: – w związku z katastrofą budowlaną lub ze skutkami powodzi, wiatru, osunięcia ziemi lub działania innego żywiołu lub – co najmniej 12 miesięcy przed dniem złożenia wniosku o udzielenie bezpiecznego kredytu 2 %.
 
 5. Warunek, o którym mowa w ust. 1 pkt 2, uznaje się za spełniony również w przypadku, gdy bezpieczny kredyt 2 % jest udzielany wspólnie dwóm osobom prowadzącym gospodarstwo domowe, a 45 lat nie ukończyła wyłącznie jedna z nich.
 
@@ -365,7 +364,7 @@ Art. 12‒14. (pominięte)
 
 2. Wysokość dopłaty do raty bezpiecznego kredytu 2 % oblicza bank kredytujący zgodnie z wzorem: (W−2 %) 𝐷 = Ks x 12 gdzie poszczególne symbole oznaczają: D – kwotę dopłaty, Ks – część kapitałową bezpiecznego kredytu 2 % pozostającą do spłaty, W – obowiązujący w dniu ustalenia stopy oprocentowania bezpiecznego kredytu 2 % wskaźnik średniej kwartalnej stopy procentowej.
 
-3. W przypadku gdy w okresie karencji w spłacie kapitału bezpiecznego kredytu 2 % poprzedzającym spłatę pierwszej raty kapitałowo-odsetkowej wysokość raty odsetkowej przewyższa prognozowaną wysokość pierwszej pomniejszonej o dopłatę raty kapitałowo-odsetkowej, na wniosek kredytobiorcy, obejmuje się te raty odsetkowe dopłatą w wysokości stanowiącej różnicę między wysokością raty odsetkowej a prognozowaną wysokością pierwszej pomniejszonej o dopłatę raty kapitałowo-odsetkowej. Rat odsetkowych objętych dopłatą nie wlicza się do liczby rat, o której mowa w ust. 1, z tym że wysokość dopłaty do rat kapitałowo-odsetkowych, obliczoną zgodnie z ust. 2 pomniejsza się o kwotę stanowiącą iloraz łącznej kwoty dopłat do rat odsetkowych i liczby 120.
+3. W przypadku gdy w okresie karencji w spłacie kapitału bezpiecznego kredytu 2 % poprzedzającym spłatę pierwszej raty kapitałowo-odsetkowej wysokość raty odsetkowej przewyższa prognozowaną wysokość pierwszej pomniejszonej o dopłatę raty kapitałowo-odsetkowej, na wniosek kredytobiorcy, obejmuje się te raty odsetkowe dopłatą w wysokości stanowiącej różnicę między wysokością raty odsetkowej a prognozowaną wysokością pierwszej pomniejszonej o dopłatę raty kapitałowo-odsetkowej. Rat odsetkowych objętych dopłatą nie wlicza się do liczby rat, o której mowa w ust. 1, z tym że wysokość dopłaty do rat kapitałowoodsetkowych, obliczoną zgodnie z ust. 2 pomniejsza się o kwotę stanowiącą iloraz łącznej kwoty dopłat do rat odsetkowych i liczby 120.
 
 4. Wskaźnik średniej kwartalnej stopy procentowej ustala BGK, jako iloczyn współczynnika 0,9 i średniej ważonej stopy oprocentowania nowo udzielonych kredytów hipotecznych z okresowo stałą stopą procentową, innych niż bezpieczny kredyt 2 %, obliczonej na podstawie przekazywanej do BGK informacji banków kredytujących, gdzie wagą jest łączna kwota tych kredytów.
 
@@ -457,7 +456,7 @@ Art. 12‒14. (pominięte)
 
 **Art. 9d.**
 
-1. W przypadku gdy kwota pierwszej nieobjętej dopłatą raty bezpiecznego kredytu 2 % jest wyższa od kwoty pomniejszonej o dopłatę pierwszej raty tego kredytu, bank kredytujący, na wniosek kredytobiorcy, wydłuża okres spłaty tego kredytu, jednak o nie więcej niż 5 lat.
+1. W przypadku gdy kwota pierwszej nieobjętej dopłatą raty bezpiecznego kredytu 2 % jest wyższa od kwoty pomniejszonej o dopłatę pierwszej raty tego kredytu, bank kredytujący, na wniosek kredytobiorcy, wydłuża okres spłaty tego kredytu, jednak o niewięcej niż 5 lat.
 
 2. W przypadku gdy dopłaty do rat bezpiecznego kredytu 2 % wygasły w związku ze zdarzeniem, o którym mowa w art. 9b ust. 12, i nie zostały wznowione lub gdy w dniu wygaśnięcia tych dopłat kredytobiorca albo młodszy z kredytobiorców, którym kredytu tego udzielono wspólnie, ukończył 50 lat, przepisu ust. 1 nie stosuje się.
 
@@ -484,7 +483,7 @@ Art. 12‒14. (pominięte)
 - **2)** łącznej wysokości wkładu własnego kredytobiorcy, o której mowa w art. 3 ust. 3a, oraz rodzinnego kredytu mieszkaniowego lub bezpiecznego kredytu 2 %,
 - **3)** objętej gwarancją części rodzinnego kredytu mieszkaniowego lub bezpiecznego kredytu 2 %, o której mowa w art. 4a ust. 3,
 - **4)** kwot, o których mowa w art. 9a ust. 6,
-- **5)** łącznej wysokości objętej gwarancją części rodzinnego kredytu mieszkaniowego lub bezpiecznego kredytu 2 % oraz wkładu własnego kredytobiorcy, o której mowa w art. 4a ust. 2 pkt 1 – jednak o kwotę nie wyższą niż odpowiadająca proporcjonalnemu stosunkowi wzrostu średniej arytmetycznej cen 1 m powierzchni użytkowej budynku mieszkalnego ogłoszonej na podstawie art. 3b ust. 4 ustawy z dnia 30 listopada 1995 r. o pomocy państwa w spłacie niektórych kredytów mieszkaniowych, udzielaniu premii gwarancyjnych oraz refundacji bankom wypłaconych premii gwarancyjnych (Dz. U. z 2023 r. poz. 1446 oraz z 2024 r. poz. 858) przez Prezesa Głównego Urzędu Statystycznego dla czterech kwartałów roku poprzedzającego, do średniej arytmetycznej cen 1 m powierzchni użytkowej budynku mieszkalnego ogłoszonych na tej podstawie dla czterech kwartałów roku 2022.
+- **5)** łącznej wysokości objętej gwarancją części rodzinnego kredytu mieszkaniowego lub bezpiecznego kredytu 2 % oraz wkładu własnego kredytobiorcy, o której mowa w art. 4a ust. 2 pkt 1 – jednak o kwotę niewyższą niż odpowiadająca proporcjonalnemu stosunkowi wzrostu średniej arytmetycznej cen 1 m powierzchni użytkowej budynku mieszkalnego ogłoszonej na podstawie art. 3b ust. 4 ustawy z dnia 30 listopada 1995 r. o pomocy państwa w spłacie niektórych kredytów mieszkaniowych, udzielaniu premii gwarancyjnych oraz refundacji bankom wypłaconych premii gwarancyjnych (Dz. U. z 2024 r. poz. 1774) przez Prezesa Głównego Urzędu Statystycznego dla czterech kwartałów roku poprzedzającego, do średniej arytmetycznej cen 1 m powierzchni użytkowej budynku mieszkalnego ogłoszonych na tej podstawie dla czterech kwartałów roku 2022.
 
 2. Rada Ministrów, wydając rozporządzenie, o którym mowa w ust. 1, uwzględnia bieżące ceny transakcyjne i ofertowe na rynku lokali mieszkalnych, zmianę poziomu kosztów budowy lokali mieszkalnych oraz związane z tym możliwości zaspokajania potrzeb mieszkaniowych z wykorzystaniem instrumentów wsparcia określonych w ustawie.
 
@@ -549,7 +548,7 @@ Art. 12‒14. (pominięte)
 - **2)** opłat prowizyjnych z tytułu gwarancji;
 - **3)** wpływów z tytułu odzyskanych przez BGK kwot wypłaconych gwarancji;
 - **4)** wpływów z tytułu zwrotu kwot, o których mowa w art. 17 ust. 1 i 2 ustawy z dnia 26 maja 2023 r. o pomocy państwa w oszczędzaniu na cele mieszkaniowe oraz art. 8 ust. 7 i art. 9b ust. 12;
-- **5)** odsetek od wolnych środków Rządowego Funduszu Mieszkaniowego przekazanych w depozyt, o którym mowa w art. 48 ust. 4a ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, 1844 i 1846 oraz z 2026 r. poz. 426 i 635);
+- **5)** odsetek od wolnych środków Rządowego Funduszu Mieszkaniowego przekazanych w depozyt, o którym mowa w art. 48 ust. 4a ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, z późn. zm. );
 - **6)** wpływów z innych tytułów.
 
 3a. Wolne środki Rządowego Funduszu Mieszkaniowego w walutach obcych mogą być lokowane w bankach.
@@ -581,14 +580,16 @@ Art. 12‒14. (pominięte)
 
 8. Projekt rocznego planu finansowego Rządowego Funduszu Mieszkaniowego zatwierdza minister właściwy do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa w porozumieniu z ministrem właściwym do spraw finansów publicznych, w terminie do dnia 31 lipca roku poprzedzającego rok, którego ten plan dotyczy.
 
-8a. BGK przekazuje ministrowi właściwemu do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa oraz ministrowi właściwemu do spraw finansów publicznych, w terminach określonych w przepisach dotyczących sprawozdawczości budżetowej państwowych funduszy celowych, sprawozdanie miesięczne z realizacji planu finansowego Rządowego Funduszu Mieszkaniowego, narastająco za kolejne miesiące roku budżetowego, w szczegółowości nie mniejszej niż wynikająca z tego planu.
+8a. BGK przekazuje ministrowi właściwemu do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa oraz ministrowi właściwemu do spraw finansów publicznych, w terminach określonych w przepisach dotyczących sprawozdawczości budżetowej państwowych funduszy celowych, sprawozdanie miesięczne z realizacji planu finansowego Rządowego Funduszu Mieszkaniowego, narastająco za kolejne miesiące roku budżetowego, w szczegółowości niemniejszej niż wynikająca z tego planu.
 
 9. (uchylony)
 
 10. Środki budżetu państwa przekazuje do Rządowego Funduszu Mieszkaniowego minister właściwy do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa:
 
 - **1)** z części budżetu państwa, której jest dysponentem;
-- **2)** w wysokości umożliwiającej pokrycie kosztów i wydatków, o których mowa w ust. 1, nieznajdujących pokrycia w środkach, o których mowa w ust. 3 pkt 2–6.
+- **2)** w wysokości umożliwiającej pokrycie kosztów i wydatków, o których mowa w ust. 1, nieznajdujących pokrycia w środkach, o których mowa w ust. 3 pkt 2–
+
+6.
 
 #### Rozdział 6 Zmiany w przepisach
 

@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1998-10-13 |
 | Data wydania | 1998-11-10 |
-| Ostatnia zmiana | 2026-06-25 |
+| Ostatnia zmiana | 2026-12-11 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19981370887) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1998/887/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -87,7 +87,7 @@ source: pdf
 **Art. 4.** Użyte w ustawie określenia oznaczają:
 
 - **1)** ubezpieczeni – osoby fizyczne podlegające chociaż jednemu z ubezpieczeń społecznych, o których mowa w art. 1;
-- **2)** płatnik składek:
+- **2)** płatnik składek: z 2024 r. poz. 1571, z późn. zm. ), – organizacje pracodawców, – związki zawodowe, – ośrodki doradztwa rolniczego, – ośrodki poradnictwa zawodowego i psychologicznego – korzystające z publicznych środków wspólnotowych i publicznych środków krajowych na podstawie umowy o dofinansowanie projektu albo decyzji, o których mowa w przepisach ustawy z dnia 20 kwietnia 2004 r. o Narodowym Planie Rozwoju (Dz. U. z 2022 r. poz. 260) albo ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju (Dz. U. z 2025 r. poz. 198 i 1846), zaa) inne niż powiatowe urzędy pracy podmioty wypłacające stypendium w okresie szkolenia, stażu lub przygotowania zawodowego w ramach projektów lub programów finansowanych z udziałem środków funduszy strukturalnych Unii Europejskiej – w stosunku do osób pobierających stypendium w okresie szkolenia, stażu lub przygotowania zawodowego, zb) podmiot, w którym działa rada nadzorcza – w stosunku do członków rad nadzorczych, zc) przedsiębiorstwo w spadku – w stosunku do pracowników i zleceniobiorców przedsiębiorstwa w spadku oraz osób przebywających na urlopie wychowawczym udzielonym w ramach stosunku pracy albo pobierających zasiłek macierzyński, z wyłączeniem osób, którym zasiłek macierzyński wypłaca Zakład; obowiązki przedsiębiorstwa w spadku wykonuje zarządca sukcesyjny, a w przypadku jego braku – osoby, o których mowa w art. 14 ustawy z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw (Dz. U. z 2021 r. poz. 170 oraz z 2026 r. poz. 507), dokonujące czynności, o których mowa w art. 13 tej ustawy, zd) Kancelaria Prezydenta Rzeczypospolitej Polskiej – w stosunku do małżonka Prezydenta Rzeczypospolitej Polskiej, ze) ubezpieczony będący marynarzem zobowiązany do opłacenia składek na własne ubezpieczenia społeczne;
     - **a)** pracodawca – w stosunku do pracowników i osób odbywających służbę zastępczą oraz jednostka organizacyjna lub osoba fizyczna pozostająca z inną osobą fizyczną w stosunku prawnym uzasadniającym objęcie tej osoby ubezpieczeniami społecznymi, w tym z tytułu przebywania na urlopie wychowawczym albo pobierania zasiłku macierzyńskiego, z wyłączeniem osób, którym zasiłek macierzyński wypłaca Zakład,
     - **b)** jednostka wypłacająca świadczenia socjalne, zasiłki socjalne oraz wynagrodzenia przysługujące w okresie korzystania ze świadczenia górniczego lub w okresie korzystania ze stypendium na przekwalifikowanie – w stosunku do osób pobierających świadczenia socjalne wypłacane w okresie urlopu, osób pobierających zasiłek socjalny wypłacany na czas przekwalifikowania zawodowego i poszukiwania nowego zatrudnienia oraz osób pobierających wynagrodzenie przysługujące w okresie korzystania ze świadczenia górniczego lub w okresie korzystania ze stypendium na przekwalifikowanie,
     - **c)** podmiot, na którego rzecz wykonywana jest odpłatnie praca w czasie odbywania kary pozbawienia wolności lub tymczasowego aresztowania – w stosunku do osób, które ją wykonują, na podstawie skierowania do pracy, lub podlegają ubezpieczeniom społecznym z tytułu pobierania zasiłku macierzyńskiego, jeżeli zasiłek wypłaca ten podmiot,
@@ -98,15 +98,13 @@ source: pdf
     - **h)** (uchylona)
     - **i)** (uchylona)
     - **j)** (uchylona)
-    - **k)** ośrodek pomocy społecznej, a w przypadku przekształcenia ośrodka pomocy społecznej w centrum usług społecznych na podstawie przepisów ustawy z dnia 19 lipca 2019 r. o realizowaniu usług społecznych przez centrum usług społecznych (Dz. U. poz. 1818 oraz z 2025 r. poz. 620) – centrum usług społecznych – w stosunku do osób rezygnujących z zatrudnienia w związku z koniecznością sprawowania bezpośredniej, osobistej opieki nad długotrwale lub ciężko chorym członkiem rodziny oraz wspólnie niezamieszkującymi matką, ojcem lub rodzeństwem,
+    - **k)** ośrodek pomocy społecznej, a w przypadku przekształcenia ośrodka pomocy społecznej w centrum usług społecznych na podstawie przepisów ustawy z dnia 19 lipca 2019 r. o realizowaniu usług społecznych przez centrum usług społecznych (Dz. U. z 2026 r. poz. 165 i 912) – centrum usług społecznych – w stosunku do osób rezygnujących z zatrudnienia w związku z koniecznością sprawowania bezpośredniej, osobistej opieki nad długotrwale lub ciężko chorym członkiem rodziny oraz wspólnie niezamieszkującymi matką, ojcem lub rodzeństwem,
     - **l)** (uchylona) ł) powiatowy urząd pracy – w stosunku do osób pobierających zasiłek dla bezrobotnych lub stypendium, ł ) centrum integracji społecznej – w stosunku do osób pobierających świadczenie integracyjne, ł ) (uchylona)
     - **m)** Zakład – w stosunku do osób podlegających ubezpieczeniom społecznym z tytułu pobierania zasiłku macierzyńskiego albo zasiłku w wysokości zasiłku macierzyńskiego, jeżeli zasiłki te wypłaca Zakład, w stosunku do osób określonych w art. 6a ust. 1 i art. 6b ust. 1 oraz osób niepodejmujących zatrudnienia lub innej pracy zarobkowej, o których mowa w art. 6c ust. 1,
     - **n)** podmiot wypłacający stypendium sportowe – w stosunku do osób pobierających te stypendia,
     - **o)** (uchylona)
     - **p)** Krajowa Szkoła Administracji Publicznej im. Prezydenta Rzeczypospolitej Polskiej Lecha Kaczyńskiego – w stosunku do słuchaczy pobierających stypendium, pa) podmiot prowadzący szkołę doktorską – w stosunku do kształcących się w niej doktorantów, otrzymujących stypendium doktoranckie,
-    - **r)** osoba prowadząca pozarolniczą działalność – w stosunku do osób współpracujących przy prowadzeniu tej działalności, ra) osoba fizyczna, o której mowa w art. 18 ust. 1 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i
-
-- **1826)** – w stosunku do osób współpracujących przy prowadzeniu tej działalności, z 2024 r. poz. 1571, z późn. zm. ), – organizacje pracodawców, – związki zawodowe, – ośrodki doradztwa rolniczego, – ośrodki poradnictwa zawodowego i psychologicznego – korzystające z publicznych środków wspólnotowych i publicznych środków krajowych na podstawie umowy o dofinansowanie projektu albo decyzji, o których mowa w przepisach ustawy z dnia 20 kwietnia 2004 r. o Narodowym Planie Rozwoju (Dz. U. z 2022 r. poz. 260) albo ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju (Dz. U. z 2025 r. poz. 198 i 1846), zaa) inne niż powiatowe urzędy pracy podmioty wypłacające stypendium w okresie szkolenia, stażu lub przygotowania zawodowego w ramach projektów lub programów finansowanych z udziałem środków funduszy strukturalnych Unii Europejskiej – w stosunku do osób pobierających stypendium w okresie szkolenia, stażu lub przygotowania zawodowego, zb) podmiot, w którym działa rada nadzorcza – w stosunku do członków rad nadzorczych, zc) przedsiębiorstwo w spadku – w stosunku do pracowników i zleceniobiorców przedsiębiorstwa w spadku oraz osób przebywających na urlopie wychowawczym udzielonym w ramach stosunku pracy albo pobierających zasiłek macierzyński, z wyłączeniem osób, którym zasiłek macierzyński wypłaca Zakład; obowiązki przedsiębiorstwa w spadku wykonuje zarządca sukcesyjny, a w przypadku jego braku – osoby, o których mowa w art. 14 ustawy z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw (Dz. U. z 2021 r. poz. 170), dokonujące czynności, o których mowa w art. 13 tej ustawy, zd) Kancelaria Prezydenta Rzeczypospolitej Polskiej – w stosunku do małżonka Prezydenta Rzeczypospolitej Polskiej, ze) ubezpieczony będący marynarzem zobowiązany do opłacenia składek na własne ubezpieczenia społeczne;
+    - **r)** osoba prowadząca pozarolniczą działalność – w stosunku do osób współpracujących przy prowadzeniu tej działalności, ra) osoba fizyczna, o której mowa w art. 18 ust. 1 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507) – w stosunku do osób współpracujących przy prowadzeniu tej działalności,
     - **s)** wojewódzki urząd pracy – w stosunku do osób, których świadczenia pracownicze finansowane są ze środków Funduszu Gwarantowanych Świadczeń Pracowniczych, jeżeli świadczenia te wypłacane są przez ten urząd,
     - **t)** jednostka obsługi ekonomiczno-administracyjnej utworzona przez jednostkę samorządu terytorialnego – jeżeli rozlicza i opłaca składki za ubezpieczonych wykonujących pracę w podlegających jej szkołach, przedszkolach i innych jednostkach organizacyjnych systemu oświaty,
     - **u)** podmiot, w którym jest pełniona służba – w odniesieniu do żołnierzy zawodowych i funkcjonariuszy oddelegowanych do pełnienia w nim służby, jeżeli podmiot ten wypłaca im uposażenie,
@@ -118,13 +116,13 @@ source: pdf
 - **4)** zasiłki – zasiłki i świadczenie rehabilitacyjne z ubezpieczenia chorobowego oraz ubezpieczenia wypadkowego;
 - **5)** deklaracja rozliczeniowa – zestawienie informacji o należnych składkach na fundusze, na które składki pobiera Zakład, kwot rozliczanych w ciężar składek oraz kwot należnych do zapłaty;
 - **6)** imienny raport miesięczny – informacje o osobie podlegającej ubezpieczeniom społecznym przedkładane Zakładowi przez płatnika składek za dany miesiąc kalendarzowy;
-- **6a)** raport informacyjny – zestawienie informacji dotyczące ubezpieczonego, o którym mowa w art. 6 ust. 1 pkt 1 i 4, który został zgłoszony przez płatnika składek do ubezpieczeń społecznych po raz pierwszy po dniu 31 grudnia 1998 r., a przed dniem 1 stycznia 2019 r., obejmujące: o nauczycielskich świadczeniach kompensacyjnych (Dz. U. z 2026 r. poz. 86), w określonym wymiarze obowiązkowego wymiaru zajęć – za okres od dnia 1 stycznia 1999 r. do dnia 31 grudnia 2018 r., z wyjątkiem danych za nauczyciela, wychowawcę lub innego pracownika pedagogicznego, od którego płatnik składek uzyskał na piśmie informację o ustaleniu prawa do nauczycielskiego świadczenia kompensacyjnego na podstawie tej ustawy, z 2024 r. poz. 561 oraz z 2025 r. poz. 1661),
+- **6a)** raport informacyjny – zestawienie informacji dotyczące ubezpieczonego, o którym mowa w art. 6 ust. 1 pkt 1 i 4, który został zgłoszony przez płatnika składek do ubezpieczeń społecznych po raz pierwszy po dniu 31 grudnia 1998 r., a przed dniem 1 stycznia 2019 r., obejmujące: o nauczycielskich świadczeniach kompensacyjnych (Dz. U. z 2026 r. poz. 86), w określonym wymiarze obowiązkowego wymiaru zajęć – za okres od dnia 1 stycznia 1999 r. do dnia 31 grudnia 2018 r., z wyjątkiem danych za nauczyciela, wychowawcę lub innego pracownika pedagogicznego, od którego płatnik składek uzyskał na piśmie informację o ustaleniu prawa do nauczycielskiego świadczenia kompensacyjnego na podstawie tej ustawy,
     - **a)** dane dotyczące wypłaconego przychodu niezbędne do ustalenia podstawy wymiaru emerytury lub renty – za lata kalendarzowe przypadające w okresie od dnia 1 stycznia 1999 r. do dnia 31 grudnia 2018 r.,
     - **b)** dane dotyczące wykonywania pracy przez nauczyciela, wychowawcę lub innego pracownika pedagogicznego zatrudnionego w placówkach, o których mowa w art. 2 pkt 1 ustawy z dnia 22 maja 2009 r.
-    - **c)** dane dotyczące wykonywania pracy przez nauczyciela, wychowawcę lub innego pracownika pedagogicznego zatrudnionego w placówkach, o których mowa w art. 1 ustawy z dnia 26 stycznia 1982 r. – Karta Nauczyciela (Dz. U. z 2024 r. poz. 986, z późn. zm. ), w określonym wymiarze obowiązkowego wymiaru zajęć – za okres od dnia 1 stycznia 1999 r., z wyjątkiem danych za nauczyciela, wychowawcę lub innego pracownika pedagogicznego, od którego płatnik składek uzyskał na piśmie informację o ustaleniu prawa do emerytury na podstawie art. 88 lub art. 88a tej ustawy,
-    - **d)** dane dotyczące okresów wykonywania i wymiaru czasu pracy w szczególnych warunkach lub w szczególnym charakterze, o której mowa w art. 32 ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2025 r. poz. 1749 oraz z 2026 r. poz. 26) – za okres od dnia 1 stycznia 1999 r. do dnia 31 grudnia 2008 r., z wyjątkiem danych za ubezpieczonego, od którego płatnik składek uzyskał na piśmie informację o ustaleniu prawa do emerytury na podstawie art. 32, art. 33 lub art. 184 tej ustawy,
+    - **c)** dane dotyczące wykonywania pracy przez nauczyciela, wychowawcę lub innego pracownika pedagogicznego zatrudnionego w placówkach, o których mowa w art. 1 ustawy z dnia 26 stycznia 1982 r. – Karta Nauczyciela (Dz. U. z 2026 r. poz. 515), w określonym wymiarze obowiązkowego wymiaru zajęć – za okres od dnia 1 stycznia 1999 r., z wyjątkiem danych za nauczyciela, wychowawcę lub innego pracownika pedagogicznego, od którego płatnik składek uzyskał na piśmie informację o ustaleniu prawa do emerytury na podstawie art. 88 lub art. 88a tej ustawy,
+    - **d)** dane dotyczące okresów wykonywania i wymiaru czasu pracy w szczególnych warunkach lub w szczególnym charakterze, o której mowa w art. 32 ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2025 r. poz. 1749 oraz z 2026 r. poz. 26 i 425) – za okres od dnia 1 stycznia 1999 r. do dnia 31 grudnia 2008 r., z wyjątkiem danych za ubezpieczonego, od którego płatnik składek uzyskał na piśmie informację o ustaleniu prawa do emerytury na podstawie art. 32, art. 33 lub art. 184 tej ustawy,
     - **e)** dane dotyczące okresów wykonywania i wymiaru czasu pracy w szczególnych warunkach lub o szczególnym charakterze, o której mowa w art. 3 ust. 1 i 3 ustawy z dnia 19 grudnia 2008 r. o emeryturach pomostowych (Dz. U. z 2024 r. poz. 1696) – za okres od dnia 1 stycznia 1999 r. do dnia 31 grudnia 2008 r., z wyjątkiem danych za ubezpieczonego, od którego płatnik składek uzyskał na piśmie informację o ustaleniu prawa do emerytury pomostowej na podstawie tej ustawy,
-    - **f)** informację, czy w okresie zatrudnienia pracownikowi przysługiwał ekwiwalent pieniężny za deputat węglowy, o którym mowa w art. 74 ustawy z dnia 8 września 2000 r. o komercjalizacji i restrukturyzacji przedsiębiorstwa państwowego „Polskie Koleje Państwowe” (Dz. U.
+    - **f)** informację, czy w okresie zatrudnienia pracownikowi przysługiwał ekwiwalent pieniężny za deputat węglowy, o którym mowa w art. 74 ustawy z dnia 8 września 2000 r. o komercjalizacji i restrukturyzacji przedsiębiorstwa państwowego „Polskie Koleje Państwowe” (Dz. U. z 2026 r. poz. 967),
     - **g)** datę, tryb rozwiązania ostatniego stosunku pracy, podstawę prawną rozwiązania lub wygaśnięcia ostatniego stosunku pracy lub stosunku służbowego oraz informację, z czyjej inicjatywy stosunek pracy został rozwiązany;
 
 - **7)** konto ubezpieczonego – konto, na którym są ewidencjonowane składki i informacje dotyczące przebiegu ubezpieczeń społecznych danego ubezpieczonego oraz zatrudnienia pracownika;
@@ -137,18 +135,22 @@ source: pdf
 - **13)** (uchylony)
 - **14)** (uchylony)
 - **15)** numer NIP – numer identyfikacji podatkowej nadany zgodnie z przepisami o zasadach ewidencji i identyfikacji podatników i płatników;
-- **16)** rachunek bankowy – rachunek płatniczy prowadzony w kraju lub wydany w kraju instrument płatniczy w rozumieniu ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych (Dz. U. z 2025 r. poz. 611 i 1069);
+- **16)** rachunek bankowy – rachunek płatniczy prowadzony w kraju lub wydany w kraju instrument płatniczy w rozumieniu ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych (Dz. U. z 2026 r. poz. 623, 875, 1074 i 1206);
 - **16a)** numer rachunku składkowego – numer rachunku wygenerowany przez Zakład, zgodny ze standardem Numeru Rachunku Bankowego (NRB);
-- **17)** osoba sprawująca osobistą opiekę nad dzieckiem – osobę fizyczną sprawującą osobistą opiekę nad dzieckiem własnym lub swojego małżonka, lub dzieckiem przysposobionym, przez okres do 3 lat, niedłużej jednak niż do zakończenia roku kalendarzowego, w którym dziecko kończy 6. rok życia, a w przypadku dziecka, które z powodu stanu zdrowia potwierdzonego orzeczeniem o niepełnosprawności lub stopniu niepełnosprawności wymaga osobistej opieki tej osoby, przez okres do 6 lat, niedłużej jednak niż do ukończenia przez dziecko 18. roku życia;
-- **18)** system płatności – system płatności w rozumieniu art. 1 pkt 1 ustawy z dnia 24 sierpnia 2001 r. o ostateczności rozrachunku w systemach płatności i systemach rozrachunku papierów wartościowych oraz zasadach nadzoru nad tymi systemami (Dz. U. z 2024 r. poz. 585);
-- **19)** małżonek Prezydenta Rzeczypospolitej Polskiej – osobę będącą małżonkiem Prezydenta Rzeczypospolitej Polskiej, a w przypadku gdy Prezydent Rzeczypospolitej Polskiej nie ma małżonka – inną osobę wskazaną przez Prezydenta Rzeczypospolitej Polskiej;
-- **20)** podmiot zainteresowany: o organizacji i funkcjonowaniu funduszy emerytalnych (Dz. U. z 2024 r. poz. 1113 oraz z 2025 r. poz. 1069, 1216 i 1425), poz. 427 oraz z 2025 r. poz. 1216 i 1822), prowadzący Ewidencję Pracowniczych Planów Kapitałowych;
-    - **a)** podmiot prowadzący indywidualne konto emerytalne lub indywidualne konto zabezpieczenia emerytalnego, o którym mowa w art. 8 ust. 1 ustawy z dnia 20 kwietnia 2004 r. o indywidualnych kontach emerytalnych oraz indywidualnych kontach zabezpieczenia emerytalnego (Dz. U. z 2026 r. poz. 91),
-    - **b)** podmiot wykonujący działalność w zakresie pracowniczych programów emerytalnych: – pracownicze towarzystwo emerytalne, – towarzystwo funduszy inwestycyjnych zarządzające funduszem inwestycyjnym, – zakład ubezpieczeń zarządzający ubezpieczeniowym funduszem kapitałowym, – zarządzający zagraniczny, o którym mowa w art. 2 ust. 1 pkt 24 ustawy z dnia 20 kwietnia 2004 r. o pracowniczych programach emerytalnych (Dz. U. z 2024 r. poz. 556 oraz z 2025 r. poz. 1216),
-    - **c)** powszechne towarzystwo emerytalne zarządzające otwartym funduszem emerytalnym, o którym mowa w ustawie z dnia 28 sierpnia 1997 r.
-    - **d)** podmiot, o którym mowa w art. 58 ust. 2 ustawy z dnia 4 października 2018 r. o pracowniczych planach kapitałowych (Dz. U. z 2024 r.
+- **17)** osoba sprawująca osobistą opiekę nad dzieckiem – osobę fizyczną sprawującą osobistą opiekę nad dzieckiem własnym lub swojego małżonka, lub dzieckiem przysposobionym, przez okres do 3 lat, niedłużej jednak niż do zakończenia roku kalendarzowego, w którym dziecko kończy 6. rok życia, a w przypadku dziecka, które z powodu stanu zdrowia potwierdzonego orzeczeniem o niepełnosprawności lub stopniu niepełnosprawności wymaga osobistej opieki tej osoby, przez okres do 6 lat, niedłużej jednak niż do ukończenia przez dziecko
 
-- **21)** osoba wykonująca samodzielny zawód medyczny – fizjoterapeutę, o którym mowa w ustawie z dnia 25 września 2015 r. o zawodzie fizjoterapeuty (Dz. U. z 2023 r. poz. 1213 i 1234 oraz z 2026 r. poz. 26), oraz pielęgniarkę lub pielęgniarza, o których mowa w ustawie z dnia 15 lipca 2011 r. o zawodach pielęgniarki i położnej (Dz. U. z 2026 r. poz. 15 i 26).
+18. roku życia;
+
+- **18)** system płatności – system płatności w rozumieniu art. 1 pkt 1 ustawy z dnia 24 sierpnia 2001 r. o ostateczności rozrachunku w systemach płatności i systemach rozrachunku papierów wartościowych oraz zasadach nadzoru nad tymi systemami (Dz. U. z 2024 r. poz. 585 oraz z 2026 r. poz. 340 i 1206);
+- **19)** małżonek Prezydenta Rzeczypospolitej Polskiej – osobę będącą małżonkiem Prezydenta Rzeczypospolitej Polskiej, a w przypadku gdy Prezydent Rzeczypospolitej Polskiej nie ma małżonka – inną osobę wskazaną przez Prezydenta Rzeczypospolitej Polskiej;
+- **20)** podmiot zainteresowany: poz. 91), o organizacji i funkcjonowaniu funduszy emerytalnych (Dz. U. z 2026 r. poz. 1070 i 1098),
+    - **a)** podmiot prowadzący indywidualne konto emerytalne lub indywidualne konto zabezpieczenia emerytalnego, o którym mowa w art. 8 ust. 1 ustawy z dnia 20 kwietnia 2004 r. o indywidualnych kontach emerytalnych oraz indywidualnych kontach zabezpieczenia emerytalnego (Dz. U. z 2026 r.
+    - **b)** podmiot wykonujący działalność w zakresie pracowniczych programów emerytalnych: – pracownicze towarzystwo emerytalne, – towarzystwo funduszy inwestycyjnych zarządzające funduszem inwestycyjnym, – zakład ubezpieczeń zarządzający ubezpieczeniowym funduszem kapitałowym, – zarządzający zagraniczny, o którym mowa w art. 2 ust. 1 pkt 24 ustawy z dnia 20 kwietnia 2004 r. o pracowniczych programach emerytalnych (Dz. U. z 2026 r. poz. 777),
+    - **c)** powszechne towarzystwo emerytalne zarządzające otwartym funduszem emerytalnym, o którym mowa w ustawie z dnia 28 sierpnia 1997 r.
+    - **d)** podmiot, o którym mowa w art. 58 ust. 2 ustawy z dnia 4 października 2018 r. o pracowniczych planach kapitałowych (Dz. U. z 2026 r. poz. 192 i
+
+- **989)** , prowadzący Ewidencję Pracowniczych Planów Kapitałowych;
+- **21)** osoba wykonująca samodzielny zawód medyczny – fizjoterapeutę, o którym mowa w ustawie z dnia 25 września 2015 r. o zawodzie fizjoterapeuty (Dz. U. z 2026 r. poz. 584), oraz pielęgniarkę lub pielęgniarza, o których mowa w ustawie z dnia 15 lipca 2011 r. o zawodach pielęgniarki i położnej (Dz. U. z 2026 r. poz. 15, 26, 203, 986 i 1123).
 
 **Art. 5.**
 
@@ -175,7 +177,7 @@ source: pdf
 - **8)** osobami wykonującymi odpłatnie pracę, na podstawie skierowania do pracy, w czasie odbywania kary pozbawienia wolności lub tymczasowego aresztowania;
 - **9)** osobami pobierającymi zasiłek dla bezrobotnych, świadczenie integracyjne lub stypendium w okresie odbywania szkolenia, stażu lub uczestnictwa w zleconych przez starostę działaniach w zakresie reintegracji społecznej, na które zostały skierowane przez powiatowy urząd pracy, zwanymi dalej „bezrobotnymi”;
 - **9a)** osobami pobierającymi stypendium w okresie odbywania szkolenia, stażu lub przygotowania zawodowego dorosłych, na które zostały skierowane przez inne niż powiatowy urząd pracy podmioty kierujące na szkolenie, staż lub przygotowanie zawodowe dorosłych, zwanymi dalej „osobami pobierającymi stypendium”;
-- **9b)** (uchylony) 9c) osobami niepełnosprawnymi zarejestrowanymi w powiatowym urzędzie pracy jako poszukujące pracy niepozostające w zatrudnieniu pobierającymi stypendium na podstawie ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia (Dz. U. poz. 620, 1746 i 1794) w okresie odbywania szkolenia lub stażu, na które zostały skierowane przez powiatowy urząd pracy;
+- **9b)** (uchylony) 9c) osobami niepełnosprawnymi zarejestrowanymi w powiatowym urzędzie pracy jako poszukujące pracy niepozostające w zatrudnieniu pobierającymi stypendium na podstawie ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia (Dz. U. poz. 620, z późn. zm. ) w okresie odbywania szkolenia lub stażu, na które zostały skierowane przez powiatowy urząd pracy;
 - **10)** duchownymi;
 - **11)** żołnierzami niezawodowymi pełniącymi czynną służbę wojskową;
 - **12)** osobami odbywającymi służbę zastępczą;
@@ -202,12 +204,12 @@ source: pdf
 2b. Wójt, burmistrz lub prezydent miasta nie opłaca składki na ubezpieczenia emerytalne i rentowe:
 
 - **1)** za osobę pobierającą świadczenie pielęgnacyjne, specjalny zasiłek opiekuńczy albo zasiłek dla opiekuna, jeżeli podlega ona obowiązkowi ubezpieczenia społecznego z innego tytułu na podstawie ustawy lub na podstawie odrębnych przepisów lub
-- **2)** za osobę pobierającą świadczenie pielęgnacyjne wyłącznie na podstawie art. 17 ust. 4a ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych (Dz. U. z 2025 r. poz. 1208);
+- **2)** za osobę pobierającą świadczenie pielęgnacyjne wyłącznie na podstawie art. 17 ust. 4a ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych (Dz. U. z 2026 r. poz. 1240);
 - **3)** od podstawy odpowiadającej wysokości podwyższenia świadczenia pielęgnacyjnego pobieranego na podstawie art. 17 ust. 4a ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych w przypadku, o którym mowa w art. 17 ust. 3e ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych.
 
 2c. Wójt, burmistrz lub prezydent miasta, jeżeli wypłaca osobie świadczenie pielęgnacyjne, specjalny zasiłek opiekuńczy albo zasiłek dla opiekuna, może wystąpić do Zakładu Ubezpieczeń Społecznych o udzielenie informacji o przebiegu ubezpieczenia oraz za jaki okres za tę osobę powinien opłacać składkę na ubezpieczenia emerytalne i rentowe.
 
-2d. Sposób opłacania składek na ubezpieczenia emerytalne, rentowe, chorobowe i wypadkowe osób świadczących pracę na podstawie umowy uaktywniającej, reguluje ustawa z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798).
+2d. Sposób opłacania składek na ubezpieczenia emerytalne, rentowe, chorobowe i wypadkowe osób świadczących pracę na podstawie umowy uaktywniającej, reguluje ustawa z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798 oraz z 2026 r. poz. 1123).
 
 3. (uchylony) 3a. (uchylony)
 
@@ -217,7 +219,7 @@ source: pdf
 
 4b. Uczniowie szkół ponadpodstawowych lub studenci do ukończenia 26 lat, którzy pobierają stypendium w okresie odbywania szkolenia, stażu lub przygotowania zawodowego dorosłych, na które zostali skierowani przez inne niż powiatowy urząd pracy podmioty kierujące na szkolenie, staż lub przygotowanie zawodowe dorosłych, nie podlegają obowiązkowo ubezpieczeniom emerytalnemu i rentowym, pod warunkiem że stypendium pobierane jest w związku z realizacją takiego szkolenia, stażu lub przygotowania zawodowego dorosłych, których obowiązek odbycia wynika z programu nauczania. 4ba. Uczniowie szkół ponadpodstawowych lub studenci do ukończenia 26 lat, którzy pobierają stypendium finansowane z udziałem środków Europejskiego Funduszu Społecznego lub Europejskiego Funduszu Społecznego Plus w okresie odbywania szkolenia, stażu lub przygotowania zawodowego dorosłych, na które zostali skierowani przez inne niż powiatowy urząd pracy podmioty kierujące na szkolenie, staż lub przygotowanie zawodowe dorosłych, nie podlegają obowiązkowo ubezpieczeniom emerytalnemu i rentowym.
 
-4c. Osoby określone w ust. 1 pkt 1 i 4, nie podlegają obowiązkowo ubezpieczeniom emerytalnemu i rentowym w części pobieranego dodatku, o którym mowa w art. 16j ust. 6 ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty (Dz. U. z 2026 r. poz. 37).
+4c. Osoby określone w ust. 1 pkt 1 i 4, nie podlegają obowiązkowo ubezpieczeniom emerytalnemu i rentowym w części pobieranego dodatku, o którym mowa w art. 16j ust. 6 ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty (Dz. U. z 2026 r. poz. 37, 203 i 791).
 
 5. (uchylony)
 
@@ -251,7 +253,7 @@ source: pdf
 
 **Art. 6c.**
 
-1. Obowiązkowo ubezpieczeniom emerytalnemu i rentowym podlegają, z zastrzeżeniem art. 8 i art. 9, osoby fizyczne, które na obszarze Rzeczypospolitej Polskiej są osobami niepodejmującymi zatrudnienia lub innej pracy zarobkowej ze względu na potrzebę udzielenia wsparcia osobie pobierającej świadczenie wspierające, o którym mowa w ustawie z dnia 7 lipca 2023 r. o świadczeniu wspierającym (Dz. U. poz. 1429 i 2760 oraz z 2025 r. poz. 619), wspólnie z nią zamieszkujące i gospodarujące, przez okres sprawowania opieki.
+1. Obowiązkowo ubezpieczeniom emerytalnemu i rentowym podlegają, z zastrzeżeniem art. 8 i art. 9, osoby fizyczne, które na obszarze Rzeczypospolitej Polskiej są osobami niepodejmującymi zatrudnienia lub innej pracy zarobkowej ze względu na potrzebę udzielenia wsparcia osobie pobierającej świadczenie wspierające, o którym mowa w ustawie z dnia 7 lipca 2023 r. o świadczeniu wspierającym (Dz. U. z 2026 r. poz. 873), wspólnie z nią zamieszkujące i gospodarujące, przez okres sprawowania opieki.
 
 2. Prawo do objęcia ubezpieczeniami emerytalnym i rentowymi przysługuje jednej osobie sprawującej opiekę.
 
@@ -267,7 +269,7 @@ source: pdf
 
 3. Za osobę wykonującą pracę nakładczą uważa się osobę zatrudnioną na podstawie umowy o pracę nakładczą.
 
-4. Za członka spółdzielni uważa się członka rolniczej spółdzielni produkcyjnej, innej spółdzielni zajmującej się produkcją rolną oraz spółdzielni kółek rolniczych, zajmujących się produkcją rolną, działających zgodnie z art. 138–178 oraz art. 180 § 3 ustawy z dnia 16 września 1982 r. – Prawo spółdzielcze (Dz. U. z 2024 r. poz. 593 oraz z 2025 r. poz. 1556), który wykonuje pracę na rzecz spółdzielni na innej podstawie niż stosunek pracy lub wytwarza na jej rzecz produkty rolne w prowadzonym przez siebie gospodarstwie.
+4. Za członka spółdzielni uważa się członka rolniczej spółdzielni produkcyjnej, innej spółdzielni zajmującej się produkcją rolną oraz spółdzielni kółek rolniczych, zajmujących się produkcją rolną, działających zgodnie z art. 138–178 oraz art. 180 § 3 ustawy z dnia 16 września 1982 r. – Prawo spółdzielcze (Dz. U. z 2026 r. poz. 521), który wykonuje pracę na rzecz spółdzielni na innej podstawie niż stosunek pracy lub wytwarza na jej rzecz produkty rolne w prowadzonym przez siebie gospodarstwie.
 
 5. Na równi z członkiem spółdzielni, o którym mowa w ust. 4, traktuje się inne osoby, które wykonują pracę w spółdzielni lub w gospodarstwie rolnym spółdzielni na innej podstawie niż stosunek pracy, niebędące jej członkami i wynagradzane według zasad obowiązujących członków spółdzielni, w tym kandydatów na członka spółdzielni.
 
@@ -282,7 +284,7 @@ source: pdf
 - **4)** wspólnika jednoosobowej spółki z ograniczoną odpowiedzialnością oraz wspólników spółki jawnej, komandytowej lub partnerskiej;
 - **4a)** akcjonariusza prostej spółki akcyjnej wnoszącego do spółki wkład, którego przedmiotem jest świadczenie pracy lub usług;
 - **4b)** komplementariusza w spółce komandytowo-akcyjnej;
-- **5)** osobę prowadzącą publiczną lub niepubliczną szkołę, inną formę wychowania przedszkolnego, placówkę lub ich zespół, na podstawie przepisów ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2025 r. poz. 1043, 1160 i 1837).
+- **5)** osobę prowadzącą publiczną lub niepubliczną szkołę, inną formę wychowania przedszkolnego, placówkę lub ich zespół, na podstawie przepisów ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2026 r. poz. 820, 904, 982, 1036 i 1123).
 
 6a. Za osobę prowadzącą pozarolniczą działalność nie uważa się w rozumieniu niniejszej ustawy osoby fizycznej, o której mowa w art. 18 ust. 1 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców.
 
@@ -294,7 +296,7 @@ source: pdf
 
 10. Minister właściwy do spraw kultury w uzgodnieniu z ministrem właściwym do spraw zabezpieczenia społecznego powołuje, w drodze rozporządzenia, komisję, o której mowa w ust. 9, oraz szczegółowo określa jej zadania, a także skład i tryb działania.
 
-11. Za osobę współpracującą z osobami prowadzącymi pozarolniczą działalność, zleceniobiorcami oraz z osobami fizycznymi, wskazanymi w art. 18 ust. 1 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców, o której mowa w art. 6 ust. 1 pkt 4–5a, uważa się małżonka, dzieci własne, dzieci drugiego małżonka i dzieci przysposobione, rodziców, macochę i ojczyma oraz osoby przysposabiające, jeżeli pozostają z nimi we wspólnym gospodarstwie domowym i współpracują przy prowadzeniu tej działalności lub wykonywaniu umowy agencyjnej lub umowy zlecenia; nie dotyczy to osób, z którymi została zawarta umowa o pracę w celu przygotowania zawodowego.
+11. Za osobę współpracującą z osobami prowadzącymi pozarolniczą działalność, zleceniobiorcami oraz z osobami fizycznymi, wskazanymi w art. 18 ust. 1 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców, o której mowa w art. 6 ust. 1 pkt 4– 5a, uważa się małżonka, dzieci własne, dzieci drugiego małżonka i dzieci przysposobione, rodziców, macochę i ojczyma oraz osoby przysposabiające, jeżeli pozostają z nimi we wspólnym gospodarstwie domowym i współpracują przy prowadzeniu tej działalności lub wykonywaniu umowy agencyjnej lub umowy zlecenia; nie dotyczy to osób, z którymi została zawarta umowa o pracę w celu przygotowania zawodowego.
 
 12. Za stypendystę sportowego uważa się osobę pobierającą stypendium sportowe, z wyjątkiem osób uczących się lub studiujących, jeśli nie podlegają ubezpieczeniom emerytalnemu i rentowym z innego tytułu.
 
@@ -315,14 +317,14 @@ source: pdf
 - **6a)** Służby Kontrwywiadu Wojskowego i Służby Wywiadu Wojskowego;
 - **7)** Służby Ochrony Państwa.
 
-16. Za marynarza uważa się osobę zamieszkującą na terytorium Rzeczypospolitej Polskiej i wykonującą pracę na podstawie marynarskiej umowy o pracę, o której mowa w art. 2 pkt 2 ustawy z dnia 5 sierpnia 2015 r. o pracy na morzu (Dz. U. z 2026 r. poz. 102), zwanej dalej „marynarską umową o pracę”, lub innej umowy dotyczącej świadczenia przez marynarza pracy na morzu na statku o pojemności brutto (GT) 100 jednostek i wyższej oraz o przynależności polskiej albo innej niż polska, która dokonała zgłoszenia do ubezpieczeń społecznych, przedkładając jednocześnie kopię zaświadczenia wydanego przez agencję zatrudnienia albo dyrektora urzędu morskiego, jeżeli umowy międzynarodowe nie stanowią inaczej.
+16. Za marynarza uważa się osobę zamieszkującą na terytorium Rzeczypospolitej Polskiej i wykonującą pracę na podstawie marynarskiej umowy o pracę, o której mowa w art. 2 pkt 2 ustawy z dnia 5 sierpnia 2015 r. o pracy na morzu (Dz. U. z 2026 r. poz. 102 i 1079), zwanej dalej „marynarską umową o pracę”, lub innej umowy dotyczącej świadczenia przez marynarza pracy na morzu na statku o pojemności brutto (GT) 100 jednostek i wyższej oraz o przynależności polskiej albo innej niż polska, która dokonała zgłoszenia do ubezpieczeń społecznych, przedkładając jednocześnie kopię zaświadczenia wydanego przez agencję zatrudnienia albo dyrektora urzędu morskiego, jeżeli umowy międzynarodowe nie stanowią inaczej.
 
 17. Zaświadczenie, o którym mowa w ust. 16, wydaje marynarzowi:
 
 - **1)** niekorzystającemu z pośrednictwa w zawarciu marynarskiej umowy o pracę lub innej umowy dotyczącej świadczenia pracy na morzu z armatorem – dyrektor urzędu morskiego, o którym mowa w ustawie z dnia 5 sierpnia 2015 r. o pracy na morzu, właściwy dla miejsca zamieszkania marynarza albo
 - **2)** korzystającemu z pośrednictwa w zawarciu marynarskiej umowy o pracę lub innej umowy dotyczącej świadczenia pracy na morzu z armatorem – agencja zatrudnienia, o której mowa w art. 18 ust. 2 ustawy z dnia 5 sierpnia 2015 r. o pracy na morzu, pośrednicząca w zawarciu umowy.
 
-18. Podmioty, o których mowa w ust. 17, potwierdzają w zaświadczeniu, o którym mowa w ust. 16, posiadanie statusu marynarza oraz datę jego uzyskania w celu zgłoszenia do ubezpieczeń społecznych, a także datę rozpoczęcia i datę planowanego zakończenia pracy na statku morskim – na podstawie przedłożonych przez marynarza dokumentów w postaci marynarskiej umowy o pracę lub innej umowy dotyczącej świadczenia przez marynarza pracy na morzu, wpisów do książeczki żeglarskiej lub praktyki pływania potwierdzonej zgodnie z przepisami wydanymi na podstawie art. 68 ustawy z dnia 18 sierpnia 2011 r. o bezpieczeństwie morskim (Dz. U. z 2025 r. poz. 883 i 1535).
+18. Podmioty, o których mowa w ust. 17, potwierdzają w zaświadczeniu, o którym mowa w ust. 16, posiadanie statusu marynarza oraz datę jego uzyskania w celu zgłoszenia do ubezpieczeń społecznych, a także datę rozpoczęcia i datę planowanego zakończenia pracy na statku morskim – na podstawie przedłożonych przez marynarza dokumentów w postaci marynarskiej umowy o pracę lub innej umowy dotyczącej świadczenia przez marynarza pracy na morzu, wpisów do książeczki żeglarskiej lub praktyki pływania potwierdzonej zgodnie z przepisami wydanymi na podstawie art. 68 ustawy z dnia 18 sierpnia 2011 r. o bezpieczeństwie morskim (Dz. U. z 2026 r. poz. 529).
 
 19. Do terminów i trybu wydawania zaświadczenia, o którym mowa w ust. 16, stosuje się przepisy działu VII ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).
 
@@ -344,7 +346,7 @@ source: pdf
 
 1e. Osoba, o której mowa w art. 6 ust. 1 pkt 23, spełniająca jednocześnie warunki do objęcia obowiązkowo ubezpieczeniami emerytalnym i rentowymi z tytułu pobierania zasiłku macierzyńskiego lub zasiłku w wysokości zasiłku macierzyńskiego, podlega obowiązkowo ubezpieczeniom emerytalnemu i rentowym z obu tytułów.
 
-2. Osoba spełniająca warunki do objęcia obowiązkowo ubezpieczeniami emerytalnym i rentowymi z kilku tytułów, o których mowa w art. 6 ust. 1 pkt 2, 4– 6 i 10, jest objęta obowiązkowo ubezpieczeniami z tego tytułu, który powstał najwcześniej. Może ona jednak dobrowolnie, na swój wniosek, być objęta ubezpieczeniami emerytalnym i rentowymi także z pozostałych, wszystkich lub wybranych, tytułów lub zmienić tytuł ubezpieczeń, z zastrzeżeniem ust. 2c i 7.
+2. Osoba spełniająca warunki do objęcia obowiązkowo ubezpieczeniami emerytalnym i rentowymi z kilku tytułów, o których mowa w art. 6 ust. 1 pkt 2, 4–6 i 10, jest objęta obowiązkowo ubezpieczeniami z tego tytułu, który powstał najwcześniej. Może ona jednak dobrowolnie, na swój wniosek, być objęta ubezpieczeniami emerytalnym i rentowymi także z pozostałych, wszystkich lub wybranych, tytułów lub zmienić tytuł ubezpieczeń, z zastrzeżeniem ust. 2c i 7.
 
 2a. Osoba, o której mowa w art. 6 ust. 1 pkt 4, prowadząca jednocześnie pozarolniczą działalność, podlega obowiązkowo ubezpieczeniom emerytalnemu i rentowym z tytułu tej działalności, jeżeli z tytułu wykonywania umowy agencyjnej lub umowy zlecenia albo innej umowy o świadczenie usług, do której zgodnie z Kodeksem cywilnym stosuje się przepisy dotyczące zlecenia, oraz współpracy przy wykonywaniu tych umów podstawa wymiaru składek na ubezpieczenia emerytalne i rentowe jest niższa od najniższej podstawy wymiaru składek dla osób prowadzących pozarolniczą działalność, o której mowa w art. 18 ust. 8. Może ona dobrowolnie, na swój wniosek, być objęta ubezpieczeniami emerytalnym i rentowymi również z tytułu, o którym mowa w art. 6 ust. 1 pkt 4. Osoba, o której mowa w art. 6 ust. 1 pkt 4, prowadząca jednocześnie pozarolniczą działalność, dla której właściwa jest podstawa wymiaru składek na ubezpieczenia emerytalne i rentowe, o której mowa w art. 18a albo art. 18c, podlega obowiązkowo ubezpieczeniom emerytalnemu i rentowym z obu tytułów, z zastrzeżeniem ust. 2c.
 
@@ -482,7 +484,7 @@ source: pdf
 
 2. Składki na ubezpieczenie chorobowe podlegających temu ubezpieczeniu osób, wymienionych w ust. 1 pkt 1–4, 7a–9 i 11 oraz w ust. 1c, finansują w całości, z własnych środków, sami ubezpieczeni.
 
-3. Składki na ubezpieczenie wypadkowe osób wymienionych w ust. 1 pkt 1 i 3–10, osób współpracujących z osobami prowadzącymi pozarolniczą działalność, bezrobotnych pobierających stypendium oraz osób pobierających stypendium finansują w całości, z własnych środków, płatnicy składek.
+3. Składki na ubezpieczenie wypadkowe osób wymienionych w ust. 1 pkt 1 i 3– 10 , osób współpracujących z osobami prowadzącymi pozarolniczą działalność, bezrobotnych pobierających stypendium oraz osób pobierających stypendium finansują w całości, z własnych środków, płatnicy składek.
 
 4. Składki na ubezpieczenia emerytalne, rentowe, chorobowe i wypadkowe:
 
@@ -532,7 +534,7 @@ source: pdf
 
 **Art. 17.**
 
-1. Składki na ubezpieczenia emerytalne, rentowe, wypadkowe oraz chorobowe za ubezpieczonych, o których mowa w art. 16 ust. 1–3, 5, 6, 9, 9a, 9c i 10–12a, obliczają, rozliczają i przekazują co miesiąc do Zakładu w całości płatnicy składek.
+1. Składki na ubezpieczenia emerytalne, rentowe, wypadkowe oraz chorobowe za ubezpieczonych, o których mowa w art. 16 ust. 1–3, 5, 6, 9, 9a, 9c i 10– 12a, obliczają, rozliczają i przekazują co miesiąc do Zakładu w całości płatnicy składek.
 
 2. Płatnicy składek, o których mowa w ust. 1, obliczają części składek na ubezpieczenia emerytalne i rentowe oraz chorobowe finansowane przez ubezpieczonych i po potrąceniu ich ze środków ubezpieczonych przekazują do Zakładu.
 
@@ -566,7 +568,9 @@ source: pdf
 
 1. Podstawę wymiaru składek na ubezpieczenia emerytalne i rentowe ubezpieczonych wymienionych w art. 6 ust. 1 pkt 1–3 stanowi przychód, o którym mowa w art. 4 pkt 9 i 10, z zastrzeżeniem ust. 1a, 2, ust. 4 pkt 5 i ust. 12.
 
-1a. W przypadku ubezpieczonych, o których mowa w art. 8 ust. 2a, w podstawie wymiaru składek na ubezpieczenia emerytalne i rentowe uwzględnia się również przychód z tytułu umowy agencyjnej, umowy zlecenia lub innej umowy o świadczenie usług, do której zgodnie z Kodeksem cywilnym stosuje się przepisy dotyczące zlecenia albo umowy o dzieło. <1b. Za podstawę wymiaru składek na ubezpieczenia społeczne ubezpieczonego wymienionego w art. 6 ust. 1 pkt 1, wobec którego stwierdzono istnienie stosunku pracy decyzją, o której mowa w art. 11 ust. 1 pkt 7a ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy (Dz. U. z 2024 r. poz. 1712, z późn. zm. ), przyjmuje się kwoty wykazane z tytułu, o którym mowa w art. 6 ust. 1 pkt 4 albo 5, w okresie od dnia wydania decyzji do dnia, w którym decyzja ta stała się ostateczna, a w przypadku wniesienia odwołania do sądu – do dnia, w którym orzeczenie sądu stało się prawomocne.>
+1a. W przypadku ubezpieczonych, o których mowa w art. 8 ust. 2a, w podstawie wymiaru składek na ubezpieczenia emerytalne i rentowe uwzględnia się również przychód z tytułu umowy agencyjnej, umowy zlecenia lub innej umowy o świadczenie usług, do której zgodnie z Kodeksem cywilnym stosuje się przepisy dotyczące zlecenia albo umowy o dzieło.
+
+1b. Za podstawę wymiaru składek na ubezpieczenia społeczne ubezpieczonego wymienionego w art. 6 ust. 1 pkt 1, wobec którego stwierdzono istnienie stosunku pracy decyzją, o której mowa w art. 11 ust. 1 pkt 7a ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy (Dz. U. z 2024 r. poz. 1712, z późn. zm. ), przyjmuje się kwoty wykazane z tytułu, o którym mowa w art. 6 ust. 1 pkt 4 albo 5, w okresie od dnia wydania decyzji do dnia, w którym decyzja ta stała się ostateczna, a w przypadku wniesienia odwołania do sądu – do dnia, w którym orzeczenie sądu stało się prawomocne.
 
 2. W podstawie wymiaru składek na ubezpieczenia emerytalne i rentowe osób, o których mowa w art. 6 ust. 1 pkt 1–3, nie uwzględnia się wynagrodzenia za czas niezdolności do pracy wskutek choroby lub odosobnienia w związku z chorobą zakaźną oraz zasiłków.
 
@@ -681,7 +685,7 @@ source: pdf
 
 11. Przepisy niniejszego artykułu nie mają zastosowania do osób, które lub do których:
 
-- **1)** w poprzednim roku kalendarzowym miały zastosowanie przepisy dotyczące zryczałtowanego podatku dochodowego w formie karty podatkowej i które korzystały ze zwolnienia sprzedaży od podatku od towarów i usług na podstawie art. 113 ust. 1 i 9 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2025 r. poz. 775, 894, 896, 1203, 1541 i 1811);
+- **1)** w poprzednim roku kalendarzowym miały zastosowanie przepisy dotyczące zryczałtowanego podatku dochodowego w formie karty podatkowej i które korzystały ze zwolnienia sprzedaży od podatku od towarów i usług na podstawie art. 113 ust. 1 i 9 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2026 r. poz. 1263 i 1270);
 - **2)** spełniają warunki określone w art. 18a;
 - **3)** w poprzednim roku kalendarzowym prowadziły pozarolniczą działalność gospodarczą przez mniej niż 60 dni kalendarzowych;
 - **4)** w poprzednim roku kalendarzowym także prowadziły pozarolniczą działalność, o której mowa w art. 8 ust. 6 pkt 2–5;
@@ -764,7 +768,7 @@ source: pdf
 3a. Zakład nie odprowadza do otwartego funduszu emerytalnego i nie ewidencjonuje na subkoncie, o którym mowa w art. 40a, składek, o których mowa w ust. 3, w przypadku zawiadomienia przez właściwy organ emerytalny o ustaleniu prawa ubezpieczonego do emerytury obliczonej na podstawie:
 
 - **1)** art. 15, art. 15aa, art. 15c lub prawa do jej zwiększenia na podstawie art. 14 ustawy z dnia 10 grudnia 1993 r. o zaopatrzeniu emerytalnym żołnierzy zawodowych oraz ich rodzin (Dz. U. z 2025 r. poz. 305 oraz z 2026 r. poz. 26) lub
-- **2)** art. 15, art. 15aa, art. 15c, art. 15e lub prawa do jej zwiększenia na podstawie art. 14 ustawy z dnia 18 lutego 1994 r. o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Straży Marszałkowskiej, Służby Ochrony Państwa, Państwowej Straży Pożarnej, Służby Celno-Skarbowej i Służby Więziennej oraz ich rodzin (Dz. U. z 2024 r. poz. 1121, z późn. zm. ).
+- **2)** art. 15, art. 15aa, art. 15c, art. 15e lub prawa do jej zwiększenia na podstawie art. 14 ustawy z dnia 18 lutego 1994 r. o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Straży Marszałkowskiej, Służby Ochrony Państwa, Państwowej Straży Pożarnej, Służby Celno-Skarbowej i Służby Więziennej oraz ich rodzin (Dz. U. z 2026 r. poz. 505).
 
 3b. (uchylony) 3c. (uchylony) 3d. Zakład zaprzestaje odprowadzania do otwartego funduszu emerytalnego składek, o których mowa w ust. 3 pkt 1 lit. a, od dnia następującego po dniu poinformowania przez Zakład otwartego funduszu emerytalnego o obowiązku przekazania środków zgromadzonych na rachunku członka otwartego funduszu emerytalnego na fundusz emerytalny FUS w związku:
 
@@ -785,7 +789,7 @@ source: pdf
 
 **Art. 23.**
 
-1. Od nieopłaconych w terminie składek należne są od płatnika składek odsetki za zwłokę, na zasadach i w wysokości określonych w ustawie z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111, z późn. zm. ) z wyłączeniem art. 56a.
+1. Od nieopłaconych w terminie składek należne są od płatnika składek odsetki za zwłokę, na zasadach i w wysokości określonych w ustawie z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622, z późn. zm. ) z wyłączeniem art. 56a.
 
 1a. Odsetek za zwłokę nie nalicza się, jeżeli ich wysokość nie przekraczałaby 1 % kwoty minimalnego wynagrodzenia, z zastrzeżeniem ust. 1b–1f.
 
@@ -829,7 +833,7 @@ source: pdf
 
 4. Należności z tytułu składek ulegają przedawnieniu po upływie 5 lat, licząc od dnia, w którym stały się wymagalne, z zastrzeżeniem ust. 5–6.
 
-4a. Do kosztów egzekucyjnych i kosztów upomnienia przepisów ust. 4 oraz 5–6 nie stosuje się.
+4a. Do kosztów egzekucyjnych i kosztów upomnienia przepisów ust. 4 oraz 5– 6 nie stosuje się.
 
 5. Nie ulegają przedawnieniu należności z tytułu składek zabezpieczone hipoteką lub zastawem, jednakże po upływie terminu przedawnienia należności te mogą być egzekwowane tylko z przedmiotu hipoteki lub zastawu do wysokości zaległych składek i odsetek za zwłokę liczonych do dnia przedawnienia.
 
@@ -845,7 +849,9 @@ source: pdf
 
 5f. Bieg terminu przedawnienia ulega zawieszeniu od dnia wszczęcia przez Zakład postępowania w sprawie wydania decyzji ustalającej obowiązek podlegania ubezpieczeniom społecznym, podstawę wymiaru składek lub obowiązek opłacania składek na te ubezpieczenia do dnia, w którym decyzja stała się prawomocna.
 
-5g. Bieg terminu przedawnienia nie rozpoczyna się, a rozpoczęty ulega zawieszeniu od dnia objęcia restrukturyzacją należności z tytułu składek, o których mowa w art. 160 ustawy z dnia 15 maja 2015 r. – Prawo restrukturyzacyjne (Dz. U. z 2024 r. poz. 1428 oraz z 2025 r. poz. 1085, 1170 i 1172), do dnia zapłaty ostatniej raty w przypadku rozłożenia na raty lub do dnia zapłaty w przypadku odroczenia terminu płatności. <5h. Bieg terminu przedawnienia należności z tytułu składek ulega zawieszeniu od dnia wniesienia odwołania od decyzji w sprawie stwierdzenia istnienia stosunku pracy, o której mowa w art. 11 ust. 1 pkt 7a ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy, do dnia, w którym decyzja ta stała się ostateczna, a w przypadku wniesienia odwołania do sądu – do dnia, w którym orzeczenie sądu stało się prawomocne.>
+5g. Bieg terminu przedawnienia nie rozpoczyna się, a rozpoczęty ulega zawieszeniu od dnia objęcia restrukturyzacją należności z tytułu składek, o których mowa w art. 160 ustawy z dnia 15 maja 2015 r. – Prawo restrukturyzacyjne (Dz. U. z 2026 r. poz. 533 i 1206), do dnia zapłaty ostatniej raty w przypadku rozłożenia na raty lub do dnia zapłaty w przypadku odroczenia terminu płatności.
+
+5h. Bieg terminu przedawnienia należności z tytułu składek ulega zawieszeniu od dnia wniesienia odwołania od decyzji w sprawie stwierdzenia istnienia stosunku pracy, o której mowa w art. 11 ust. 1 pkt 7a ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy, do dnia, w którym decyzja ta stała się ostateczna, a w przypadku wniesienia odwołania do sądu – do dnia, w którym orzeczenie sądu stało się prawomocne.
 
 6. Bieg terminu przedawnienia, o którym mowa w ust. 4, ulega zawieszeniu od dnia śmierci spadkodawcy do dnia uprawomocnienia się postanowienia sądu o stwierdzeniu nabycia spadku albo zarejestrowania aktu poświadczenia dziedziczenia, niedłużej jednak niż do dnia, w którym upłynęły 2 lata od śmierci spadkodawcy.
 
@@ -948,7 +954,8 @@ source: pdf
 3. Całkowita nieściągalność, o której mowa w ust. 2, zachodzi, gdy:
 
 - **1)** dłużnik zmarł nie pozostawiając żadnego majątku lub pozostawił ruchomości niepodlegające egzekucji na podstawie odrębnych przepisów albo pozostawił przedmioty codziennego użytku domowego, których łączna wartość nie przekracza kwoty stanowiącej trzykrotność przeciętnego wynagrodzenia i jednocześnie brak jest następców prawnych oraz nie ma możliwości przeniesienia odpowiedzialności na osoby trzecie;
-- **2)** sąd oddalił wniosek o ogłoszenie upadłości dłużnika lub umorzył postępowanie upadłościowe z przyczyn, o których mowa w art. 13 i art. 361 pkt 1 ustawy z dnia 28 lutego 2003 r. – Prawo upadłościowe (Dz. U. z 2025 r. poz. 614, 1085, 1170 i 1172);
+- **2)** sąd oddalił wniosek o ogłoszenie upadłości dłużnika lub umorzył postępowanie upadłościowe z przyczyn, o których mowa w art. 13 i art. 361 pkt 1 ustawy z dnia 28 lutego 2003 r. – Prawo upadłościowe (Dz. U. z 2026 r. poz. 913 i
+- **1206)** ;
 - **3)** nastąpiło zaprzestanie prowadzenia działalności przy jednoczesnym braku majątku, z którego można egzekwować należności, małżonka, następców prawnych, możliwości przeniesienia odpowiedzialności na osoby trzecie w rozumieniu przepisów ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa;
 - **4)** nie nastąpiło zaspokojenie należności w zakończonym postępowaniu likwidacyjnym;
 - **4a)** wysokość nieopłaconej składki nie przekracza kwoty kosztów upomnienia w postępowaniu egzekucyjnym;
@@ -1014,7 +1021,7 @@ source: pdf
 - **6)** (uchylony)
 - **7)** inne rejestry niezbędne do realizacji zadań określonych odrębnymi przepisami;
 - **7a)** system służący do wymiany danych pomiędzy organami emerytalno-rentowymi;
-- **8)** skrzynkę doręczeń, o której mowa w art. 2 pkt 9 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2026 r. poz. 3).
+- **8)** skrzynkę doręczeń, o której mowa w art. 2 pkt 9 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2026 r. poz. 3 i 507).
 
 1a. (uchylony)
 
@@ -1098,7 +1105,9 @@ source: pdf
 
 4c. Zgłoszeń, o których mowa w ust. 3, marynarze dokonują niepóźniej niż ostatniego dnia okresu, o którym mowa w art. 8 ust. 20.
 
-4d. W przypadku braku dokonania przez marynarza zgłoszenia do ubezpieczeń społecznych albo dokonania takiego zgłoszenia po terminie nie powstaje obowiązek podlegania ubezpieczeniom emerytalnemu i rentowym z tytułu, o którym mowa w art. 6 ust. 1 pkt 24. <4e. Zgłoszenia do ubezpieczeń społecznych osób określonych w art. 6 ust. 1 pkt 1, wobec których stwierdzono istnienie stosunku pracy decyzją, o której mowa w art. 11 ust. 1 pkt 7a ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy, dokonuje się w terminie 7 dni od dnia, w którym decyzja ta stała się ostateczna, a w przypadku wniesienia odwołania do sądu – od dnia, w którym orzeczenie sądu stało się prawomocne.>
+4d. W przypadku braku dokonania przez marynarza zgłoszenia do ubezpieczeń społecznych albo dokonania takiego zgłoszenia po terminie nie powstaje obowiązek podlegania ubezpieczeniom emerytalnemu i rentowym z tytułu, o którym mowa w art. 6 ust. 1 pkt 24.
+
+4e. Zgłoszenia do ubezpieczeń społecznych osób określonych w art. 6 ust. 1 pkt 1, wobec których stwierdzono istnienie stosunku pracy decyzją, o której mowa w art. 11 ust. 1 pkt 7a ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy, dokonuje się w terminie 7 dni od dnia, w którym decyzja ta stała się ostateczna, a w przypadku wniesienia odwołania do sądu – od dnia, w którym orzeczenie sądu stało się prawomocne.
 
 5. Osoby, które są obejmowane ubezpieczeniami społecznymi na zasadach dobrowolności, zgłaszają wniosek o objęcie ich ubezpieczeniem w terminie przez nie wybranym. Przepisy ust. 2 i 3 stosuje się odpowiednio.
 
@@ -1110,7 +1119,7 @@ source: pdf
 
 8. (uchylony)
 
-9. Zgłoszeń do ubezpieczeń społecznych według ustalonego wzoru, z zastrzeżeniem ust. 9a, albo w formie dokumentu elektronicznego w rozumieniu przepisów ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703) z oprogramowania, o którym mowa w art. 47a ust. 1, albo w formie wydruku z tego oprogramowania dokonuje się w jednostce organizacyjnej Zakładu. Na podstawie pierwszego zgłoszenia do ubezpieczeń społecznych zakładane jest konto, o którym mowa w art. 33 ust. 1 pkt 1.
+9. Zgłoszeń do ubezpieczeń społecznych według ustalonego wzoru, z zastrzeżeniem ust. 9a, albo w formie dokumentu elektronicznego w rozumieniu przepisów ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2026 r. poz. 1241) z oprogramowania, o którym mowa w art. 47a ust. 1, albo w formie wydruku z tego oprogramowania dokonuje się w jednostce organizacyjnej Zakładu. Na podstawie pierwszego zgłoszenia do ubezpieczeń społecznych zakładane jest konto, o którym mowa w art. 33 ust. 1 pkt 1.
 
 9a. Zgłoszenia do ubezpieczeń osób, o których mowa w art. 6 ust. 1 pkt 19, dokonuje się poprzez wykazanie ubezpieczonego w imiennym raporcie miesięcznym.
 
@@ -1126,7 +1135,9 @@ source: pdf
 
 13b. Zakład informuje płatnika składek za pośrednictwem profilu informacyjnego utworzonego w systemie teleinformatycznym udostępnionym przez Zakład lub w sposób wskazany w art. 47a ust. 6 o dokonanych przez ubezpieczonego zmianach objętych zgłoszeniem do ubezpieczeń społecznych.
 
-14. O zmianach w stosunku do danych wykazanych w zgłoszeniu, o którym mowa w ust. 10, dotyczących tytułu ubezpieczenia oraz rodzajów ubezpieczeń i terminów ich powstania, płatnik składek zawiadamia Zakład poprzez złożenie zgłoszenia wyrejestrowania i ponownego zgłoszenia do ubezpieczeń społecznych zawierającego prawidłowe dane. O tych zmianach płatnik składek może zawiadomić Zakład z wykorzystaniem formularza elektronicznego, o którym mowa w art. 3 ust. 2 ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy (Dz. U. z 2026 r. poz. 30).
+14. O zmianach w stosunku do danych wykazanych w zgłoszeniu, o którym mowa w ust. 10, dotyczących tytułu ubezpieczenia oraz rodzajów ubezpieczeń i terminów ich powstania, płatnik składek zawiadamia Zakład poprzez złożenie zgłoszenia wyrejestrowania i ponownego zgłoszenia do ubezpieczeń społecznych zawierającego prawidłowe dane. O tych zmianach płatnik składek może zawiadomić Zakład z wykorzystaniem formularza elektronicznego, o którym mowa w art. 3 ust. 2 ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy (Dz. U. z 2026 r. poz. 30, 507 i
+
+- **734)** .
 
 14a. O zmianie w stosunku do danych wykazanych w zgłoszeniu, o którym mowa w ust. 10, dotyczącej tytułu ubezpieczenia związanego ze sposobem obliczania podstawy wymiaru składek, o którym mowa w art. 18c ust. 1, ubezpieczony zawiadamia Zakład przez złożenie zgłoszenia wyrejestrowania i ponownego zgłoszenia do ubezpieczeń społecznych zawierającego prawidłowe dane w terminie:
 
@@ -1169,7 +1180,9 @@ source: pdf
 
 **Art. 36aa.**
 
-1. Osoba sprawująca osobistą opiekę nad dzieckiem, która prowadziła pozarolniczą działalność gospodarczą przez okres co najmniej 6 miesięcy, może zawiesić wykonywanie działalności gospodarczej na okres do 3 lat w celu sprawowania osobistej opieki nad dzieckiem, niedłużej jednak niż do zakończenia roku kalendarzowego, w którym dziecko kończy 6. rok życia, a w przypadku dziecka, które z powodu stanu zdrowia potwierdzonego orzeczeniem o niepełnosprawności lub stopniu niepełnosprawności wymaga osobistej opieki osoby prowadzącej działalność gospodarczą, na okres do 6 lat, niedłużej jednak niż do ukończenia przez dziecko 18. roku życia. Przepis art. 6a ust. 2 stosuje się odpowiednio.
+1. Osoba sprawująca osobistą opiekę nad dzieckiem, która prowadziła pozarolniczą działalność gospodarczą przez okres co najmniej 6 miesięcy, może zawiesić wykonywanie działalności gospodarczej na okres do 3 lat w celu sprawowania osobistej opieki nad dzieckiem, niedłużej jednak niż do zakończenia roku kalendarzowego, w którym dziecko kończy 6. rok życia, a w przypadku dziecka, które z powodu stanu zdrowia potwierdzonego orzeczeniem o niepełnosprawności lub stopniu niepełnosprawności wymaga osobistej opieki osoby prowadzącej działalność gospodarczą, na okres do 6 lat, niedłużej jednak niż do ukończenia przez dziecko
+
+18. roku życia. Przepis art. 6a ust. 2 stosuje się odpowiednio.
 
 2. Z uprawnienia, o którym mowa w ust. 1, można korzystać w całości lub w niewięcej niż 5 częściach.
 
@@ -1225,7 +1238,7 @@ source: pdf
 - **2)** wskazanie miesiąca kalendarzowego, w którym płatnik składek zamierza skorzystać ze zwolnienia z opłacenia składek, o których mowa w art. 17a;
 - **3)** oświadczenia, że na dzień złożenia wniosku płatnik składek spełnia warunki, o których mowa w art. 17a ust. 1 pkt 2 i 3;
 - **4)** zaświadczenia o pomocy de minimis i pomocy de minimis w rolnictwie lub rybołówstwie, jaką otrzymał w okresie 3 lat poprzedzających dzień złożenia wniosku, albo oświadczenie o wielkości tej pomocy otrzymanej w tym okresie, albo oświadczenie o nieotrzymaniu takiej pomocy w tym okresie;
-- **5)** informacje niezbędne do udzielenia pomocy de minimis, dotyczące tego przedsiębiorcy i prowadzonej przez niego działalności gospodarczej oraz wielkości i przeznaczenia pomocy publicznej otrzymanej w odniesieniu do tych samych kosztów kwalifikowalnych, na których pokrycie ma być przeznaczona pomoc de minimis, o których mowa w art. 37 ust. 1 pkt 2 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2025 r. poz. 468 i 1652).
+- **5)** informacje niezbędne do udzielenia pomocy de minimis, dotyczące tego przedsiębiorcy i prowadzonej przez niego działalności gospodarczej oraz wielkości i przeznaczenia pomocy publicznej otrzymanej w odniesieniu do tych samych kosztów kwalifikowalnych, na których pokrycie ma być przeznaczona pomoc de minimis, o których mowa w art. 37 ust. 1 pkt 2 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500).
 
 3. Oświadczenia, o których mowa w ust. 2 pkt 3 i 4, są składane pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń. Składający oświadczenia jest obowiązany do zawarcia w nich klauzuli następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń.
 
@@ -1270,7 +1283,7 @@ source: pdf
 
 3. Jeżeli podmiot zgłaszający ubezpieczonych do ubezpieczeń społecznych wypłacał świadczenia podlegające rozliczeniu w ciężar składek na ubezpieczenia społeczne za okres wskazany w decyzji, sporządzane przez Zakład dokumenty, o których mowa w ust. 2, uwzględniają te świadczenia.
 
-4. Składki nienależnie opłacone przez podmiot zgłaszający ubezpieczonych do ubezpieczeń społecznych za okres wskazany w decyzji, o której mowa w ust. 1, Zakład zalicza z urzędu na poczet należności z tytułu składek płatnika składek. Zakład dokonuje zaliczenia ustalonej do zaliczenia kwoty na poczet zaległych lub bieżących składek, a w razie ich braku – na poczet przyszłych składek. Przepisów art. 24 ust. 6a–6f nie stosuje się.
+4. Składki nienależnie opłacone przez podmiot zgłaszający ubezpieczonych do ubezpieczeń społecznych za okres wskazany w decyzji, o której mowa w ust. 1, Zakład zalicza z urzędu na poczet należności z tytułu składek płatnika składek. Zakład dokonuje zaliczenia ustalonej do zaliczenia kwoty na poczet zaległych lub bieżących składek, a w razie ich braku – na poczet przyszłych składek. Przepisów art. 24 ust. 6a– 6f nie stosuje się.
 
 5. Kwotę do zaliczenia na poczet należności z tytułu składek na ubezpieczenia społeczne ustala się dla okresów rozliczeniowych wskazanych w decyzji, o której mowa w ust. 1, dla wszystkich ubezpieczonych płatnika składek, zgłoszonych za dany okres rozliczeniowy przez podmiot zgłaszający ubezpieczonych do ubezpieczeń społecznych według następującego wzoru: = x
 
@@ -1292,7 +1305,7 @@ source: pdf
 
 1a. Zakład odprowadza do wybranego przez ubezpieczonego otwartego funduszu emerytalnego składkę, o której mowa w art. 22 ust. 3 pkt 1 lit. a, poczynając od składki opłaconej za miesiąc, w którym Zakład otrzymał od otwartego funduszu emerytalnego zawiadomienie o zawarciu umowy.
 
-1b. Zakład informuje ubezpieczonego, który nie zawarł umowy z otwartym funduszem emerytalnym, o obowiązku złożenia pisemnego oświadczenia o stosunkach majątkowych istniejących między nim a jego współmałżonkiem oraz o tym, że może wskazać osoby uprawnione do otrzymania środków po jego śmierci. Przepis art. 82 ustawy z dnia 28 sierpnia 1997 r. o organizacji i funkcjonowaniu funduszy emerytalnych (Dz. U. z 2024 r. poz. 1113 oraz z 2025 r. poz. 1069, 1216 i 1425) stosuje się odpowiednio.
+1b. Zakład informuje ubezpieczonego, który nie zawarł umowy z otwartym funduszem emerytalnym, o obowiązku złożenia pisemnego oświadczenia o stosunkach majątkowych istniejących między nim a jego współmałżonkiem oraz o tym, że może wskazać osoby uprawnione do otrzymania środków po jego śmierci. Przepis art. 82 ustawy z dnia 28 sierpnia 1997 r. o organizacji i funkcjonowaniu funduszy emerytalnych (Dz. U. z 2026 r. poz. 1070 i 1098) stosuje się odpowiednio.
 
 1c. Minister właściwy do spraw zabezpieczenia społecznego określi, w drodze rozporządzenia, wzór oświadczenia, o którym mowa w ust. 1b, biorąc pod uwagę konieczność zapewnienia ochrony interesu ubezpieczonych oraz kompletności oświadczenia.
 
@@ -1444,7 +1457,7 @@ source: pdf
 
 4. Waloryzacja kwartalna polega na pomnożeniu kwoty składek, środków, odsetek za zwłokę i opłaty prolongacyjnej zewidencjonowanych na subkoncie przez wskaźnik kwartalnej waloryzacji, o którym mowa w ust. 7. W wyniku przeprowadzonej waloryzacji stan subkonta nie może ulec obniżeniu.
 
-5. Wskaźnik kwartalnej waloryzacji jest obliczany na podstawie ostatnio ogłoszonego wskaźnika rocznej waloryzacji, o którym mowa w art. 40c ust. 6, według następującego wzoru: 𝑊𝑅𝑊 −100 % 𝑊𝐾𝑊 = +100 % 4 – gdzie poszczególne symbole oznaczają: WKW – wskaźnik kwartalnej waloryzacji, WRW – wskaźnik rocznej waloryzacji, o którym mowa w art. 40c ust. 6.
+5. Wskaźnik kwartalnej waloryzacji jest obliczany na podstawie ostatnio ogłoszonego wskaźnika rocznej waloryzacji, o którym mowa w art. 40c ust. 6, według następującego wzoru: 𝑊𝑅𝑊 −100 % 𝑊𝐾𝑊 = +100 % – gdzie poszczególne symbole oznaczają: WKW – wskaźnik kwartalnej waloryzacji, WRW – wskaźnik rocznej waloryzacji, o którym mowa w art. 40c ust. 6.
 
 6. Wskaźnik kwartalnej waloryzacji ustala się z dokładnością do setnych części procentu.
 
@@ -1515,7 +1528,7 @@ source: pdf
 - **4c)** informację o zmianie formy opodatkowania;
 - **5)** podstawę wymiaru i kwotę składki na ubezpieczenie zdrowotne, z uwzględnieniem podziału na podmioty, które finansują składki;
 - **5a)** informacje o przychodach lub dochodach;
-- **5b)** informację o kwocie różnicy między roczną składką na ubezpieczenie zdrowotne a sumą składek na ubezpieczenie zdrowotne za poszczególne miesiące roku kalendarzowego albo roku składkowego, o którym mowa w art. 81 ust. 2 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2025 r. poz. 1461, 1537 i 1739 oraz z 2026 r. poz. 26);
+- **5b)** informację o kwocie różnicy między roczną składką na ubezpieczenie zdrowotne a sumą składek na ubezpieczenie zdrowotne za poszczególne miesiące roku kalendarzowego albo roku składkowego, o którym mowa w art. 81 ust. 2 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2025 r. poz. 1461, z późn. zm. );
 - **5c)** informację o kwocie należnego podatku dochodowego od osób fizycznych za dany rok kalendarzowy, w przypadku ubezpieczonych, o których mowa w art. 82 ust. 10 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych;
 - **6)** (uchylony)
 - **7)** rodzaje i okresy przerw w opłacaniu składek na ubezpieczenia społeczne;
@@ -1597,7 +1610,7 @@ source: pdf
 
 1. Zakład informuje ubezpieczonego o przekazaniu przez płatnika składek raportu informacyjnego w informacji o stanie konta, o której mowa w art. 50 ust. 1, przesyłanej za rok, w którym raport informacyjny został przekazany.
 
-2. Jeżeli do osoby uprawnionej do świadczenia, za którą został przekazany przez płatnika składek raport informacyjny, nie jest wysyłana informacja o stanie konta, Zakład informuje osobę, za którą został przekazany raport informacyjny, o przekazaniu tego raportu wraz z rocznym obliczeniem podatku lub imienną informacją o wysokości uzyskanego dochodu, o których mowa w art. 34 ust. 7 i 8 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2025 r. poz. 163, z późn. zm. ), przesyłanych za rok, w którym raport informacyjny został złożony.
+2. Jeżeli do osoby uprawnionej do świadczenia, za którą został przekazany przez płatnika składek raport informacyjny, nie jest wysyłana informacja o stanie konta, Zakład informuje osobę, za którą został przekazany raport informacyjny, o przekazaniu tego raportu wraz z rocznym obliczeniem podatku lub imienną informacją o wysokości uzyskanego dochodu, o których mowa w art. 34 ust. 7 i 8 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2026 r. poz. 592, z późn. zm. ), przesyłanych za rok, w którym raport informacyjny został złożony.
 
 3. Ubezpieczonemu albo osobie, o której mowa w ust. 2, którzy utworzyli profil informacyjny w systemie teleinformatycznym Zakładu, udostępnia się w tym systemie informację o przekazaniu przez płatnika składek raportu informacyjnego.
 
@@ -1634,7 +1647,7 @@ source: pdf
 
 5. Zgłoszenie płatnika składek – osoby prawnej lub jednostki organizacyjnej nieposiadającej osobowości prawnej zawiera w szczególności następujące dane: numery NIP i REGON, nazwę skróconą płatnika, nazwę zgodną z aktem prawnym konstytuującym płatnika, nazwę organu założycielskiego płatnika, występowanie obowiązku wpisu do rejestru lub ewidencji, nazwę organu rejestrowego lub ewidencyjnego, datę i numer wpisu do rejestru lub ewidencji, datę powstania obowiązku opłacania składek na ubezpieczenia społeczne, wykaz rachunków bankowych, adres siedziby i adres do korespondencji, adres prowadzenia działalności.
 
-5a. Zgłoszenie płatnika składek będącego przedsiębiorcą następuje na podstawie odrębnych przepisów. <5aa. Zgłoszenie płatnika składek będącego spółką cywilną, o której informacje są publikowane na podstawie art. 42a ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy następuje na podstawie przepisów tej ustawy.> 5b. Zgłoszenie płatnika składek wpisanego do Krajowego Rejestru Sądowego zawiera dane:
+5a. Zgłoszenie płatnika składek będącego przedsiębiorcą następuje na podstawie odrębnych przepisów. <5aa. Zgłoszenie płatnika składek będącego spółką cywilną, o której informacje są publikowane na podstawie art. 42a ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy następuje na podstawie przepisów tej ustawy.
 
 - **1)** objęte treścią wpisu w Krajowym Rejestrze Sądowym, z wyłączeniem rejestru dłużników niewypłacalnych;
 - **2)** uzupełniające: nazwę skróconą płatnika, datę powstania obowiązku opłacania składek na ubezpieczenia społeczne, wykaz rachunków bankowych, adres do korespondencji, adres prowadzenia działalności, w przypadku osobowych spółek handlowych i podmiotów podlegających wpisowi do rejestru przedsiębiorców na zasadach określonych dla spółek osobowych – dane dotyczące poszczególnych wspólników, w tym ich numer NIP.
@@ -1959,7 +1972,7 @@ source: pdf
 
 1g. Jeżeli ubezpieczonemu do osiągnięcia, stanowiącego w jego przypadku wiek emerytalny, 60 roku życia brakuje niewięcej niż 12 miesięcy, podaje się dodatkowo informację o możliwości skorzystania z prawa do okresowej emerytury kapitałowej.
 
-1h. Informacje o stanie konta Zakład udostępnia ubezpieczonym, którzy w systemie teleinformatycznym Zakładu utworzyli profil informacyjny. 1ha. Ubezpieczonemu, który utworzył profil informacyjny w systemie teleinformatycznym Zakładu, Zakład może udostępniać elementy informacji o stanie konta, w szczególności o hipotetycznej emeryturze, o której mowa w ust. 1c pkt 2, za pośrednictwem aplikacji mObywatel w rozumieniu ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2024 r. poz. 1275 i 1717 oraz z 2025 r. poz. 1019).
+1h. Informacje o stanie konta Zakład udostępnia ubezpieczonym, którzy w systemie teleinformatycznym Zakładu utworzyli profil informacyjny. 1ha. Ubezpieczonemu, który utworzył profil informacyjny w systemie teleinformatycznym Zakładu, Zakład może udostępniać elementy informacji o stanie konta, w szczególności o hipotetycznej emeryturze, o której mowa w ust. 1c pkt 2, za pośrednictwem aplikacji mObywatel w rozumieniu ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2026 r. poz. 1232).
 
 1i. Informacje o stanie konta, na żądanie ubezpieczonego, udostępnia się również w formie pisemnej, z uwzględnieniem ust. 2b–2d.
 
@@ -2010,7 +2023,7 @@ source: pdf
 - **2)** organom podatkowym,
 - **3)** Państwowej Inspekcji Pracy,
 - **4)** Biuru Nadzoru Wewnętrznego, Policji, Straży Granicznej,
-- **5)** komornikom sądowym i organom egzekucyjnym w rozumieniu ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2025 r. poz. 132, 620 i 1302),
+- **5)** komornikom sądowym i organom egzekucyjnym w rozumieniu ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2026 r. poz. 268, 516, 739 i 1003),
 - **6)** ministrowi właściwemu do spraw gospodarki w zakresie koniecznym do rozstrzygania spraw prowadzonych na podstawie art. 29, art. 32 oraz art. 34 ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy,
 - **7)** ministrowi właściwemu do spraw rodziny,
 - **8)** ministrowi właściwemu do spraw zabezpieczenia społecznego,
@@ -2024,8 +2037,7 @@ source: pdf
 3a. Dane zgromadzone na koncie ubezpieczonego będącego uczestnikiem w rozumieniu załącznika I lub II do rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1304/2013 z dnia 17 grudnia 2013 r. w sprawie Europejskiego Funduszu Społecznego i uchylającego rozporządzenie Rady (WE) nr 1081/2006 (Dz. Urz. UE L 347 z 20.12.2013, str. 470, z późn. zm. ) w odniesieniu do projektu finansowanego z udziałem środków Europejskiego Funduszu Społecznego lub w rozumieniu załącznika I lub II do rozporządzenia Parlamentu Europejskiego i Rady (UE) 2021/1057 z dnia 24 czerwca 2021 r. ustanawiającego Europejski Fundusz Społeczny Plus (EFS+) oraz uchylającego rozporządzenie (UE) nr 1296/2013 (Dz. Urz. UE L 231 z 30.06.2021, str. 21, z późn. zm. ) w odniesieniu do projektu finansowanego z udziałem środków Europejskiego Funduszu Społecznego Plus oraz ubezpieczonego będącego beneficjentem w rozumieniu rozporządzenia Parlamentu Europejskiego i Rady (UE) 2021/691 z dnia 28 kwietnia 2021 r. w sprawie Europejskiego Funduszu Dostosowania do Globalizacji dla Zwalnianych Pracowników (EFG) oraz uchylenia rozporządzenia (UE) nr 1309/2013 (Dz. Urz. UE L 153 z 03.05.2021, str. 48, z późn. zm. ) w odniesieniu do projektu finansowanego z udziałem środków Europejskiego Funduszu Dostosowania do Globalizacji, o których mowa w art. 40, i na koncie płatnika składek, o których mowa w art. 45, mogą być udostępniane, w zakresie niezbędnym, ministrowi właściwemu do spraw rozwoju regionalnego, ministrowi właściwemu do spraw pracy, ministrowi właściwemu do spraw zabezpieczenia społecznego oraz marszałkowi województwa w celu realizacji obowiązków wynikających z tych rozporządzeń dotyczących:
 
 - **1)** wyliczania wartości wskaźników odnoszących się do Europejskiego Funduszu Społecznego, Europejskiego Funduszu Społecznego Plus, Inicjatywy Na Rzecz Zatrudnienia Ludzi Młodych oraz Europejskiego Funduszu Dostosowania do Globalizacji,
-- **2)** weryfikacji kwalifikowalności uczestników projektów Europejskiego Funduszu Społecznego i Europejskiego Funduszu Społecznego Plus oraz Inicjatywy Na Rzecz Zatrudnienia Ludzi Młodych lub beneficjentów Europejskiego Funduszu Dostosowania do Globalizacji – w zakresie gromadzonym w systemie teleinformatycznym, o którym mowa odpowiednio w art. 69 ust. 1 ustawy z dnia 11 lipca 2014 r. o zasadach realizacji programów w zakresie polityki spójności finansowanych w perspektywie finansowej 2014–2020 (Dz. U. z 2020 r. poz. 818) oraz w art. 4 ust. 2 pkt 6 ustawy z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021–2027 (Dz. U. z 2025 r. poz. 1733 i
-- **1844)** , wraz z informacją o okresie zatrudnienia, kodzie tytułu zatrudnienia i wysokości składek odprowadzanych z tego tytułu.
+- **2)** weryfikacji kwalifikowalności uczestników projektów Europejskiego Funduszu Społecznego i Europejskiego Funduszu Społecznego Plus oraz Inicjatywy Na Rzecz Zatrudnienia Ludzi Młodych lub beneficjentów Europejskiego Funduszu Dostosowania do Globalizacji – w zakresie gromadzonym w systemie teleinformatycznym, o którym mowa odpowiednio w art. 69 ust. 1 ustawy z dnia 11 lipca 2014 r. o zasadach realizacji programów w zakresie polityki spójności finansowanych w perspektywie finansowej 2014–2020 (Dz. U. z 2020 r. poz. 818) oraz w art. 4 ust. 2 pkt 6 ustawy z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021–2027 (Dz. U. z 2025 r. poz. 1733 i 1844 oraz z 2026 r. poz. 912), wraz z informacją o okresie zatrudnienia, kodzie tytułu zatrudnienia i wysokości składek odprowadzanych z tego tytułu.
 
 3b. Dane, o których mowa w ust. 3a, mogą być, za zgodą uczestnika projektu, udostępniane, w zakresie niezbędnym, beneficjentowi projektu finansowanego z udziałem środków Europejskiego Funduszu Społecznego lub Europejskiego Funduszu Społecznego Plus oraz, za zgodą beneficjenta, udostępniane realizatorowi projektu finansowanego z udziałem środków Europejskiego Funduszu Dostosowania do Globalizacji w celu, o którym mowa w ust. 3a pkt 2.
 
@@ -2066,7 +2078,7 @@ source: pdf
 
 6. Dane zgromadzone na koncie ubezpieczonego, udostępnione ustnie, na wniosek ubezpieczonego Zakład potwierdza pisemnie.
 
-7. [W przypadkach, o których mowa w ust. 3–6, 12 i 13, wniosek powinien zawierać:] <W przypadkach, o których mowa w ust. 3–6, 12, 13 i 28, wniosek powinien zawierać:>
+7. W przypadkach, o których mowa w ust. 3–6, 12, 13 i 28, wniosek powinien zawierać:
 
 - **1)** w przypadku danych zgromadzonych na koncie ubezpieczonego – imię i nazwisko ubezpieczonego oraz numery, o których mowa w art. 35 ust. 1 pkt 1;
 - **2)** w przypadku danych zgromadzonych na koncie płatnika składek – imię i nazwisko lub nazwę skróconą płatnika składek oraz numery, o których mowa w art. 35 ust. 1 pkt 2, lub jeden z nich, jeżeli jest wystarczający do identyfikacji płatnika składek.
@@ -2075,13 +2087,15 @@ source: pdf
 
 9. Dane zgromadzone na kontach, o których mowa w ust. 3, udostępnia się bezpłatnie sądom, prokuratorom, organom podatkowym, Państwowej Inspekcji Pracy, Biuru Nadzoru Wewnętrznego, Policji, Straży Granicznej, komornikom sądowym w zakresie prowadzonej przez nich egzekucji świadczeń alimentacyjnych, w tym należności budżetu państwa z tytułu świadczeń wypłacanych w przypadku bezskuteczności egzekucji alimentów, ministrowi właściwemu do spraw gospodarki w zakresie koniecznym do rozstrzygania spraw prowadzonych na podstawie art. 29, art. 32 oraz art. 34 ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy, ministrowi właściwemu do spraw rodziny, ministrowi właściwemu do spraw zabezpieczenia społecznego, organom realizującym świadczenia rodzinne, świadczenia z funduszu alimentacyjnego oraz świadczenia wychowawcze, ośrodkom pomocy społecznej, a w przypadku przekształcenia ośrodka pomocy społecznej w centrum usług społecznych na podstawie przepisów ustawy z dnia 19 lipca 2019 r. o realizowaniu usług społecznych przez centrum usług społecznych – centrom usług społecznych, powiatowym centrom pomocy rodzinie, publicznym służbom zatrudnienia, Komisji Nadzoru Finansowego, Polskiemu Funduszowi Rozwoju Spółka Akcyjna z siedzibą w Warszawie, wojewodzie i Szefowi Urzędu do Spraw Cudzoziemców w zakresie prowadzonych postępowań dotyczących legalizacji pobytu cudzoziemców na terytorium Rzeczypospolitej Polskiej, ministrowi właściwemu do spraw zagranicznych oraz konsulowi, w zakresie niezbędnym do przeprowadzenia postępowania w sprawie wydania, cofnięcia lub unieważnienia wizy, oraz ministrowi właściwemu do spraw rozwoju regionalnego w zakresie wynikającym z ust. 3a i 3c.
 
-10. Dane zgromadzone na kontach, o których mowa w ust. 3, udostępnia się komornikom sądowym, w zakresie niezbędnym do wykonywania zadań, o których mowa w art. 3 ust. 3 pkt 1–3, oraz czynności, o których mowa w art. 3 ust. 4 pkt 1a ustawy z dnia 22 marca 2018 r. o komornikach sądowych (Dz. U. z 2024 r. poz. 1458, z 2025 r. poz. 1018 i 1172 oraz z 2026 r. poz. 26), odpłatnie, chyba że przepisy odrębne stanowią inaczej.
+10. Dane zgromadzone na kontach, o których mowa w ust. 3, udostępnia się komornikom sądowym, w zakresie niezbędnym do wykonywania zadań, o których mowa w art. 3 ust. 3 pkt 1–3, oraz czynności, o których mowa w art. 3 ust. 4 pkt 1a ustawy z dnia 22 marca 2018 r. o komornikach sądowych (Dz. U. z 2026 r. poz. 881), odpłatnie, chyba że przepisy odrębne stanowią inaczej.
 
-10a. Wysokość opłaty, o której mowa w ust. 10, nie może przekraczać 2 % wysokości prognozowanego przeciętnego wynagrodzenia miesięcznego przyjętego do ustalenia kwoty ograniczenia rocznej podstawy wymiaru składek, ogłoszonego w trybie art. 19 ust. 10 na dany rok kalendarzowy. 10aa. Opłatę, o której mowa w ust. 10, wnosi się w terminie 14 dni od dnia wystawienia przez Zakład rachunku. 10ab. Od nieuiszczonej w terminie opłaty, o której mowa w ust. 10, należne są od komornika sądowego odsetki w wysokości odsetek ustawowych za opóźnienie określonych przepisami prawa cywilnego. Odsetek nie nalicza się, jeżeli ich wysokość nie przekraczałaby trzykrotności wartości opłaty pobieranej przez operatora wyznaczonego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2025 r. poz. 366, 820 i 1456) za traktowanie przesyłki listowej jako przesyłki poleconej. 10ac. W sprawach o roszczenia z tytułu opłaty, o której mowa w ust. 10, i odsetek, o których mowa w ust. 10ab, stosuje się przepisy prawa cywilnego. 10ad. Udostępnienie danych, o których mowa w ust. 10, następuje w terminie 7 dni od dnia otrzymania wniosku komornika sądowego.
+10a. Wysokość opłaty, o której mowa w ust. 10, nie może przekraczać 2 % wysokości prognozowanego przeciętnego wynagrodzenia miesięcznego przyjętego do ustalenia kwoty ograniczenia rocznej podstawy wymiaru składek, ogłoszonego w trybie art. 19 ust. 10 na dany rok kalendarzowy. 10aa. Opłatę, o której mowa w ust. 10, wnosi się w terminie 14 dni od dnia wystawienia przez Zakład rachunku. 10ab. Od nieuiszczonej w terminie opłaty, o której mowa w ust. 10, należne są od komornika sądowego odsetki w wysokości odsetek ustawowych za opóźnienie określonych przepisami prawa cywilnego. Odsetek nie nalicza się, jeżeli ich wysokość nie przekraczałaby trzykrotności wartości opłaty pobieranej przez operatora wyznaczonego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2026 r. poz. 558) za traktowanie przesyłki listowej jako przesyłki poleconej. 10ac. W sprawach o roszczenia z tytułu opłaty, o której mowa w ust. 10, i odsetek, o których mowa w ust. 10ab, stosuje się przepisy prawa cywilnego. 10ad. Udostępnienie danych, o których mowa w ust. 10, następuje w terminie 7 dni od dnia otrzymania wniosku komornika sądowego.
 
 10b. Minister właściwy do spraw zabezpieczenia społecznego określi, w drodze rozporządzenia, wysokość opłaty, o której mowa w ust. 10, oraz sposób jej wnoszenia, uzależniając wysokość opłaty od formy złożenia wniosku, udostępnienia danych i wysokości ponoszonych przez Zakład kosztów związanych z udzielaniem informacji, w szczególności kosztów wyszukania informacji i sporządzenia zaświadczenia, oraz mając na względzie konieczność zapewnienia sprawnego poboru opłaty.
 
-11. Zakład przekazuje Straży Granicznej [oraz Państwowej Inspekcji Pracy] wykaz obejmujący dane płatników składek, którzy w ostatnim kwartale zgłosili do ubezpieczeń społecznych co najmniej jednego cudzoziemca, w terminie do końca ostatniego dnia roboczego miesiąca następującego po upływie kwartału, którego wykaz dotyczy. [12. Zakład udostępnia Straży Granicznej oraz Państwowej Inspekcji Pracy, w postaci elektronicznej, dane płatnika składek, który zgłosił do ubezpieczeń społecznych cudzoziemca, oraz dane ubezpieczonego cudzoziemca, w zakresie niezbędnym do realizacji ich ustawowych zadań.] <12. Zakład udostępnia Straży Granicznej, w postaci elektronicznej, dane płatnika składek, który zgłosił do ubezpieczeń społecznych cudzoziemca, oraz dane ubezpieczonego cudzoziemca, w zakresie niezbędnym do realizacji jej ustawowych zadań.>
+11. Zakład przekazuje Straży Granicznej wykaz obejmujący dane płatników składek, którzy w ostatnim kwartale zgłosili do ubezpieczeń społecznych co najmniej jednego cudzoziemca, w terminie do końca ostatniego dnia roboczego miesiąca następującego po upływie kwartału, którego wykaz dotyczy.
+
+12. Zakład udostępnia Straży Granicznej, w postaci elektronicznej, dane płatnika składek, który zgłosił do ubezpieczeń społecznych cudzoziemca, oraz dane ubezpieczonego cudzoziemca, w zakresie niezbędnym do realizacji jej ustawowych zadań.
 
 13. Dane:
 
@@ -2100,7 +2114,7 @@ source: pdf
     - **l)** obywatelstwo (obywatelstwa) cudzoziemca,
     - **m)** tytuł ubezpieczenia cudzoziemca;
 
-- **2)** ubezpieczonego cudzoziemca, o których mowa w ust. 12, obejmują: <13a. Zakład udostępnia, w postaci elektronicznej, Państwowej Inspekcji Pracy dane:
+- **2)** ubezpieczonego cudzoziemca, o których mowa w ust. 12, obejmują:
     - **a)** rodzaj, serię i numer dokumentu tożsamości,
     - **b)** numer PESEL, jeżeli został nadany,
     - **c)** imię i nazwisko,
@@ -2116,6 +2130,8 @@ source: pdf
     - **m)** daty wygaśnięcia obowiązku ubezpieczeń społecznych i wyrejestrowania ubezpieczonego z ubezpieczeń społecznych,
     - **n)** wymiar czasu pracy,
     - **o)** podstawę wymiaru składki na ubezpieczenia emerytalne i rentowe oraz datę opłacenia składki.
+
+13a. Zakład udostępnia, w postaci elektronicznej, Państwowej Inspekcji Pracy dane:
 
 - **1)** ubezpieczonego obejmujące:
     - **a)** imię i nazwisko,
@@ -2208,7 +2224,7 @@ source: pdf
 - **5)** datę wyrejestrowania z ubezpieczeń społecznych lub z ubezpieczenia zdrowotnego z innego tytułu niż wymienione w art. 6 ust. 1 pkt 9, 9a i 9c;
 - **6)** kod tytułu ubezpieczenia.
 
-16a. Zakład przekazuje za pośrednictwem systemu, o którym mowa w art. 1 ust. 1 ustawy z dnia 16 listopada 2022 r. o systemie teleinformatycznym eUmowy do obsługi niektórych umów (Dz. U. z 2024 r. poz. 1661, z 2025 r. poz. 620 oraz z 2026 r. poz. 734), drogą elektroniczną, płatnikowi składek dane ubezpieczonego obejmujące:
+16a. Zakład przekazuje za pośrednictwem systemu, o którym mowa w art. 1 ust. 1 ustawy z dnia 16 listopada 2022 r. o systemie teleinformatycznym eUmowy do obsługi niektórych umów (Dz. U. z 2026 r. poz. 1056), drogą elektroniczną, płatnikowi składek dane ubezpieczonego obejmujące:
 
 - **1)** imię i nazwisko,
 - **2)** datę urodzenia,
@@ -2274,9 +2290,7 @@ source: pdf
 
 17b. W przypadku zmiany danych, o których mowa w ust. 17a, Zakład niezwłocznie, nierzadziej niż 2 razy w miesiącu, przekazuje zmienione dane. Zmienione dane Zakład przekazuje do dnia 20 kwietnia roku następującego po roku kalendarzowym.
 
-17c. Zakład udostępnia Szefowi Krajowej Administracji Skarbowej lub dyrektorowi izby administracji skarbowej w związku z prowadzonym audytem, o którym mowa w art. 95 ust. 1 pkt 1–1e ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej (Dz. U. z 2025 r. poz. 1131, 1423, 1820 i
-
-- **1863)** , na ich żądanie, dane zgromadzone na koncie płatnika składek, o których mowa w art. 45, obejmujące stan zaległości w opłacaniu należnych składek na ubezpieczenia społeczne, ubezpieczenie zdrowotne, Fundusz Pracy, Fundusz Solidarnościowy, Fundusz Gwarantowanych Świadczeń Pracowniczych i Fundusz Emerytur Pomostowych.
+17c. Zakład udostępnia Szefowi Krajowej Administracji Skarbowej lub dyrektorowi izby administracji skarbowej w związku z prowadzonym audytem, o którym mowa w art. 95 ust. 1 pkt 1–1e ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej (Dz. U. z 2025 r. poz. 1131, z późn. zm. ), na ich żądanie, dane zgromadzone na koncie płatnika składek, o których mowa w art. 45, obejmujące stan zaległości w opłacaniu należnych składek na ubezpieczenia społeczne, ubezpieczenie zdrowotne, Fundusz Pracy, Fundusz Solidarnościowy, Fundusz Gwarantowanych Świadczeń Pracowniczych i Fundusz Emerytur Pomostowych.
 
 18. Zakład udostępnia ministrowi właściwemu do spraw rodziny lub ministrowi właściwemu do spraw zabezpieczenia społecznego, w postaci elektronicznej, wykaz zawierający dane wskazanych przez ministra osób pobierających świadczenia z pomocy społecznej, świadczenia rodzinne oraz świadczenia z funduszu alimentacyjnego, a także członków ich rodzin, którzy zostali zgłoszeni do ubezpieczeń społecznych lub ubezpieczenia zdrowotnego, w okresie wskazanym przez ministra właściwego do spraw rodziny lub ministra właściwego do spraw zabezpieczenia społecznego, obejmujące:
 
@@ -2286,9 +2300,9 @@ source: pdf
 - **4)** datę wyrejestrowania z ubezpieczeń społecznych lub z ubezpieczenia zdrowotnego,
 - **5)** kod i nazwę tytułu ubezpieczenia,
 - **6)** okres rozliczeniowy,
-- **7)** dane dotyczące płatników składek:
+- **7)** dane dotyczące płatników składek: o realizowaniu usług społecznych przez centrum usług społecznych – przez centra usług społecznych, organy właściwe oraz wojewodów.
     - **a)** numer NIP, a jeżeli płatnikowi składek nie nadano tego numeru – numer PESEL lub serię i numer dowodu osobistego albo paszportu,
-    - **b)** nazwę skróconą lub imię i nazwisko płatnika składek – w celu umożliwienia ośrodkom pomocy społecznej, a w przypadku przekształcenia ośrodka pomocy społecznej w centrum usług społecznych na podstawie przepisów ustawy z dnia 19 lipca 2019 r. o realizowaniu usług społecznych przez centrum usług społecznych – centrom usług społecznych, organom właściwym i wojewodom weryfikacji prawa do świadczeń z pomocy społecznej, świadczeń rodzinnych oraz świadczeń z funduszu alimentacyjnego, a także w celu monitorowania przez ministra właściwego do spraw rodziny, ministra właściwego do spraw zabezpieczenia społecznego oraz wojewodę realizacji świadczeń z pomocy społecznej, świadczeń rodzinnych oraz świadczeń z funduszu alimentacyjnego przez ośrodki pomocy społecznej, a w przypadku przekształcenia ośrodka pomocy społecznej w centrum usług społecznych na podstawie przepisów ustawy z dnia 19 lipca 2019 r. o realizowaniu usług społecznych przez centrum usług społecznych – przez centra usług społecznych, organy właściwe oraz wojewodów.
+    - **b)** nazwę skróconą lub imię i nazwisko płatnika składek – w celu umożliwienia ośrodkom pomocy społecznej, a w przypadku przekształcenia ośrodka pomocy społecznej w centrum usług społecznych na podstawie przepisów ustawy z dnia 19 lipca 2019 r. o realizowaniu usług społecznych przez centrum usług społecznych – centrom usług społecznych, organom właściwym i wojewodom weryfikacji prawa do świadczeń z pomocy społecznej, świadczeń rodzinnych oraz świadczeń z funduszu alimentacyjnego, a także w celu monitorowania przez ministra właściwego do spraw rodziny, ministra właściwego do spraw zabezpieczenia społecznego oraz wojewodę realizacji świadczeń z pomocy społecznej, świadczeń rodzinnych oraz świadczeń z funduszu alimentacyjnego przez ośrodki pomocy społecznej, a w przypadku przekształcenia ośrodka pomocy społecznej w centrum usług społecznych na podstawie przepisów ustawy z dnia 19 lipca 2019 r.
 
 19. Zakład udziela bezpłatnie sądowi rejestrowemu prowadzącemu postępowania o rozwiązanie podmiotu wpisanego do Krajowego Rejestru Sądowego bez przeprowadzania postępowania likwidacyjnego informacji niezbędnych do ustalenia, czy podmiot wpisany do tego rejestru posiada zbywalny majątek i czy faktycznie prowadzi działalność.
 
@@ -2320,9 +2334,9 @@ source: pdf
 
 24. Zakład przekazuje ministrowi właściwemu do spraw oświaty i wychowania dane, o których mowa w art. 26b ust. 16 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe, w celu prowadzenia monitoringu karier absolwentów, o którym mowa w art. 26b ust. 1 tej ustawy.
 
-24a. Zakład przekazuje do bazy danych systemu informacji oświatowej, o której mowa w ustawie z dnia 15 kwietnia 2011 r. o systemie informacji oświatowej (Dz. U. z 2024 r. poz. 152, z późn. zm. ), dane, o których mowa w art. 43a tej ustawy, w celu prowadzenia analiz dotyczących sytuacji kadrowej w systemie oświaty oraz efektywności wykorzystania środków publicznych przeznaczonych na finansowanie zadań oświatowych w zakresie zatrudnienia w szkołach, placówkach oświatowych i innych jednostkach wykonujących zadania z zakresu oświaty: nauczycieli, wychowawców i innych pracowników pedagogicznych, o których mowa w art. 1 ust. 1 i ust. 2 pkt 1–3 ustawy z dnia 26 stycznia 1982 r. – Karta Nauczyciela, nauczycieli, o których mowa w art. 16 ust. 1 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe, osób niebędących nauczycielami, o których mowa w art. 15 i art. 62 ust. 2 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe, a także osób, które wykonują zadania nauczyciela na podstawie umowy cywilnoprawnej.
+24a. Zakład przekazuje do bazy danych systemu informacji oświatowej, o której mowa w ustawie z dnia 15 kwietnia 2011 r. o systemie informacji oświatowej (Dz. U. z 2026 r. poz. 803), dane, o których mowa w art. 43a tej ustawy, w celu prowadzenia analiz dotyczących sytuacji kadrowej w systemie oświaty oraz efektywności wykorzystania środków publicznych przeznaczonych na finansowanie zadań oświatowych w zakresie zatrudnienia w szkołach, placówkach oświatowych i innych jednostkach wykonujących zadania z zakresu oświaty: nauczycieli, wychowawców i innych pracowników pedagogicznych, o których mowa w art. 1 ust. 1 i ust. 2 pkt 1– 3 ustawy z dnia 26 stycznia 1982 r. – Karta Nauczyciela, nauczycieli, o których mowa w art. 16 ust. 1 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe, osób niebędących nauczycielami, o których mowa w art. 15 i art. 62 ust. 2 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe, a także osób, które wykonują zadania nauczyciela na podstawie umowy cywilnoprawnej.
 
-25. Zakład udostępnia wojewódzkim zespołom do spraw orzekania o niepełnosprawności, drogą elektroniczną, w związku z postępowaniem o wydanie decyzji ustalającej poziom potrzeby wsparcia, o której mowa w art. 6b ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2025 r. poz. 913, 1301, 1665 i 1746 oraz z 2026 r. poz. 26), dane o posiadaniu przez osoby, które złożyły wniosek o wydanie tej decyzji, orzeczenia o niezdolności do pracy lub orzeczenia o niezdolności do samodzielnej egzystencji, o którym mowa w art. 5 tej ustawy, obejmujące:
+25. Zakład udostępnia wojewódzkim zespołom do spraw orzekania o niepełnosprawności, drogą elektroniczną, w związku z postępowaniem o wydanie decyzji ustalającej poziom potrzeby wsparcia, o której mowa w art. 6b ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2026 r. poz. 884 i 1102), dane o posiadaniu przez osoby, które złożyły wniosek o wydanie tej decyzji, orzeczenia o niezdolności do pracy lub orzeczenia o niezdolności do samodzielnej egzystencji, o którym mowa w art. 5 tej ustawy, obejmujące:
 
 - **1)** imię i nazwisko;
 - **2)** numer PESEL, a w razie gdy nie nadano numeru PESEL – serię i numer dokumentu potwierdzającego tożsamość oraz datę urodzenia;
@@ -2337,7 +2351,10 @@ source: pdf
 - **1)** imię i nazwisko;
 - **2)** numer PESEL, a w razie gdy nie nadano numeru PESEL – serię i numer dokumentu potwierdzającego tożsamość oraz datę urodzenia;
 - **3)** datę wydania orzeczenia;
-- **4)** dane o zaliczeniu do jednej z grup inwalidów oraz o okresie, na który została ustalona. <28. Zakład, na wniosek złożony w postaci elektronicznej, udostępnia bezpłatnie bankom, instytucjom finansowym, instytucjom kredytowym oraz instytucjom pożyczkowym, o których mowa w art. 4 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38), oraz osobom prawnym, jednostkom organizacyjnym lub osobom fizycznym będącym przedsiębiorcami, za zgodą płatnika składek, dane zgromadzone na koncie płatnika składek, o których mowa w art. 45, obejmujące:
+- **4)** dane o zaliczeniu do jednej z grup inwalidów oraz o okresie, na który została ustalona.
+
+28. Zakład, na wniosek złożony w postaci elektronicznej, udostępnia bezpłatnie bankom, instytucjom finansowym, instytucjom kredytowym oraz instytucjom pożyczkowym, o których mowa w art. 4 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, z późn. zm. ), oraz osobom prawnym, jednostkom organizacyjnym lub osobom fizycznym będącym przedsiębiorcami, za zgodą płatnika składek, dane zgromadzone na koncie płatnika składek, o których mowa w art. 45, obejmujące:
+
 - **1)** numer NIP lub numer identyfikacyjny REGON, a jeżeli nie nadano tych numerów lub jednego z nich – numer PESEL lub serię i numer dowodu osobistego albo paszportu,
 - **2)** nazwę skróconą lub imię i nazwisko,
 - **3)** okres rozliczeniowy,
@@ -2392,7 +2409,7 @@ source: pdf
 - **2)** (uchylony)
 - **3)** z wpłat z budżetu państwa oraz z innych instytucji, przekazanych na świadczenia, których wypłatę zlecono Zakładowi, z wyjątkiem świadczeń finansowanych z odrębnych rozdziałów budżetowych oraz wpłat z instytucji zagranicznych;
 - **4)** z oprocentowania rachunku bankowego FUS;
-- **4a)** z lokat dokonywanych w jednostki uczestnictwa funduszy rynku pieniężnego, o których mowa w art. 178 ustawy z dnia 27 maja 2004 r. o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi (Dz. U. z 2026 r. poz. 60);
+- **4a)** z lokat dokonywanych w jednostki uczestnictwa funduszy rynku pieniężnego, o których mowa w art. 178 ustawy z dnia 27 maja 2004 r. o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi (Dz. U. z 2026 r. poz. 60, z późn. zm. );
 - **4b)** z wpłat, o których mowa w art. 83 ust. 1 pkt 1 oraz art. 105 ust. 2 pkt 1 ustawy z dnia 4 października 2018 r. o pracowniczych planach kapitałowych;
 - **5)** z odsetek od nieterminowo regulowanych zobowiązań wobec FUS;
 - **6)** ze zwrotu nienależnie pobranych świadczeń, wraz z odsetkami;
@@ -2468,7 +2485,7 @@ source: pdf
 2. FRD zasilany jest:
 
 - **1)** ze środków, o których mowa w art. 22 ust. 4;
-- **2)** z przekazywanych środków ze zbycia akcji i udziałów należących do Skarbu Państwa w wysokości 40 % przychodów z ogólnej kwoty brutto w danym roku, pomniejszonej o kwoty obowiązkowych odpisów na fundusz celowy, o którym mowa w art. 56 ust. 1 ustawy z dnia 30 sierpnia 1996 r. o komercjalizacji i niektórych uprawnieniach pracowników (Dz. U. z 2025 r. poz. 1478 i 1840);
+- **2)** z przekazywanych środków ze zbycia akcji i udziałów należących do Skarbu Państwa w wysokości 40 % przychodów z ogólnej kwoty brutto w danym roku, pomniejszonej o kwoty obowiązkowych odpisów na fundusz celowy, o którym mowa w art. 56 ust. 1 ustawy z dnia 30 sierpnia 1996 r. o komercjalizacji i niektórych uprawnieniach pracowników (Dz. U. z 2026 r. poz. 809);
 - **3)** z przychodów od środków FRD ulokowanych zgodnie z art. 63 ust. 2 i art. 65 ust. 2 i 4;
 - **3a)** z oprocentowania na rachunkach bankowych Zakładu środków uzyskanych z egzekucji, w odniesieniu do których dyrektor oddziału Zakładu jest organem egzekucyjnym w przypadku zbiegu egzekucji;
 - **4)** z odsetek uzyskanych z lokat na rachunkach prowadzonych przez Zakład, a niestanowiących przychodów FUS i Zakładu;
@@ -2554,7 +2571,7 @@ source: pdf
 - **2)** papierach wartościowych emitowanych przez gminy, związki gmin i miasto stołeczne Warszawa;
 - **3)** dłużnych papierach wartościowych gwarantowanych przez Skarb Państwa;
 - **4)** akcjach i obligacjach zdematerializowanych zgodnie z przepisami ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi (Dz. U. z 2024 r. poz. 722, z późn. zm. );
-- **5)** obligacjach emitowanych przez spółki publiczne w rozumieniu ustawy z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych (Dz. U. z 2025 r. poz. 592).
+- **5)** obligacjach emitowanych przez spółki publiczne w rozumieniu ustawy z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych (Dz. U. z 2025 r. poz. 592 oraz z 2026 r. poz. 176, 644, 1034, 1074 i 1206).
 - **6)** (uchylony)
 
 3. Minister właściwy do spraw zabezpieczenia społecznego w porozumieniu z ministrem właściwym do spraw finansów publicznych, mając na względzie efektywność zarządzania, bezpieczeństwo i rentowność lokat, określi, w drodze rozporządzenia:
@@ -2611,9 +2628,9 @@ source: pdf
 - **5)** orzekanie przez lekarzy orzeczników oraz osoby wykonujące samodzielny zawód medyczny dla potrzeb ustalania uprawnień do świadczeń z ubezpieczeń społecznych, innych świadczeń należących do właściwości Zakładu oraz dla celów realizacji zadań zleconych Zakładowi na podstawie innych ustaw, a także kontrola orzecznictwa o czasowej niezdolności do pracy;
 - **6)** kontrola wykonywania przez płatników składek i przez ubezpieczonych obowiązków w zakresie ubezpieczeń społecznych oraz innych zadań zleconych Zakładowi;
 - **7)** informowanie o zadaniach wykonywanych przez Zakład;
-- **8)** popularyzacja wiedzy o zabezpieczeniu społecznym i innych zadaniach wykonywanych przez Zakład. [2. W ramach realizacji zadań określonych w ust. 1 pkt 1 lit. f i pkt 5 oraz zadań związanych z orzekaniem przez lekarzy orzeczników i komisji lekarskiej Zakładu dla potrzeb ustalania uprawnień do świadczeń innych niż z ubezpieczeń społecznych Zakład udziela zamówień na dodatkowe opinie lekarza konsultanta lub psychologa oraz wyniki czasowej obserwacji szpitalnej – zgodnie z potrzebami orzecznictwa lekarskiego z wyłączeniem przepisów ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2024 r. poz. 1320, z późn. zm. ).] <2. W ramach realizacji zadań określonych w ust. 1 pkt 5 Zakład:
+- **8)** popularyzacja wiedzy o zabezpieczeniu społecznym i innych zadaniach wykonywanych przez Zakład. [2. W ramach realizacji zadań określonych w ust. 1 pkt 1 lit. f i pkt 5 oraz zadań związanych z orzekaniem przez lekarzy orzeczników i komisji lekarskiej Zakładu dla potrzeb ustalania uprawnień do świadczeń innych niż z ubezpieczeń społecznych Zakład udziela zamówień na dodatkowe opinie lekarza konsultanta lub psychologa oraz wyniki czasowej obserwacji szpitalnej – zgodnie z potrzebami orzecznictwa lekarskiego z wyłączeniem przepisów ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2026 r. poz. 793).] <2. W ramach realizacji zadań określonych w ust. 1 pkt 5 Zakład:
 - **1)** udziela zamówień na opinie specjalistyczne lekarza konsultanta lub psychologa oraz wyniki obserwacji szpitalnej,
-- **2)** zawiera umowy, o których mowa w art. 85b ust. 1 – z wyłączeniem przepisów ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2024 r. poz. 1320, z późn. zm. ).
+- **2)** zawiera umowy, o których mowa w art. 85b ust. 1 – z wyłączeniem przepisów ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2026 r. poz. 793).
 
 3. Przepis ust. 1 pkt 2a stosuje się odpowiednio do osób uprawnionych do emerytur i rent wypłacanych przez Zakład w ramach zadań zleconych na mocy odrębnych przepisów.
 
@@ -2673,11 +2690,13 @@ source: pdf
 
 **Art. 68b.**
 
-1. Certyfikat umożliwiający podpisywanie dokumentów elektronicznych z wykorzystaniem sposobu potwierdzania pochodzenia oraz integralności danych dostępnego w systemie teleinformatycznym Zakładu, o którym mowa w art. 54 ust. 1 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa (Dz. U. z 2025 r. poz. 501 i 1083 oraz z 2026 r. poz. 26), Zakład udostępnia:
+1. Certyfikat umożliwiający podpisywanie dokumentów elektronicznych z wykorzystaniem sposobu potwierdzania pochodzenia oraz integralności danych dostępnego w systemie teleinformatycznym Zakładu, o którym mowa w art. 54 ust. 1 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa (Dz. U. z 2026 r. poz. 854 i 1123), Zakład udostępnia:
 
-- **1)** pracownikom medycznym oraz osobom wykonującym: o prawach pacjenta i Rzeczniku Praw Pacjenta (Dz. U. z 2024 r. poz. 581 oraz z 2026 r. poz. 26) – upoważnionym do wykonywania czynności określonych w art. 41a ust. 1 ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty lub art. 54a ust. 1 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa;
-    - **a)** zawód medyczny, o których mowa w art. 2 ust. 1 pkt 2 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2025 r. poz. 450, 620, 637 i 1211),
-    - **b)** czynności pomocnicze przy udzielaniu świadczeń zdrowotnych, o których mowa w art. 24 ust. 2 pkt 2 ustawy z dnia 6 listopada 2008 r.
+- **1)** pracownikom medycznym oraz osobom wykonującym:
+    - **a)** zawód medyczny, o których mowa w art. 2 ust. 1 pkt 2 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2026 r. poz. 156 i
+
+- **972)** ,
+    - **b)** czynności pomocnicze przy udzielaniu świadczeń zdrowotnych, o których mowa w art. 24 ust. 2 pkt 2 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta (Dz. U. z 2024 r. poz. 581 oraz z 2026 r. poz. 26 i 791) – upoważnionym do wykonywania czynności określonych w art. 41a ust. 1 ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty lub art. 54a ust. 1 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa;
 
 - **2)** lekarzom konsultantom – dla celów wydawania opinii specjalistycznych w postępowaniach dotyczących realizacji zadań, o których mowa w art. 68 ust. 1 pkt 5.
 
@@ -2925,7 +2944,7 @@ source: pdf
 1. Rada Nadzorcza Zakładu jest powoływana przez Prezesa Rady Ministrów na pięcioletnią kadencję, z zastrzeżeniem ust. 1a i 1b, przy czym:
 
 - **1)** 3 członków, w tym przewodniczący Rady, powoływanych jest na wniosek ministra właściwego do spraw zabezpieczenia społecznego złożony w porozumieniu z ministrem właściwym do spraw finansów publicznych;
-- **2)** 3 członków wskazują organizacje pracodawców reprezentatywne w rozumieniu ustawy z dnia 24 lipca 2015 r. o Radzie Dialogu Społecznego i innych instytucjach dialogu społecznego (Dz. U. z 2018 r. poz. 2232, z późn. zm. );
+- **2)** 3 członków wskazują organizacje pracodawców reprezentatywne w rozumieniu ustawy z dnia 24 lipca 2015 r. o Radzie Dialogu Społecznego i innych instytucjach dialogu społecznego (Dz. U. z 2026 r. poz. 836);
 - **3)** 3 członków wskazują organizacje związkowe reprezentatywne w rozumieniu ustawy z dnia 24 lipca 2015 r. o Radzie Dialogu Społecznego i innych instytucjach dialogu społecznego;
 - **4)** 1 członka wskazują ogólnokrajowe organizacje emerytów i rencistów.
 
@@ -3283,7 +3302,7 @@ source: pdf
 3. Zawiadomienie, o którym mowa w ust. 2, Zakład doręcza:
 
 - **1)** w sposób wskazany w art. 71ab ust. 1 i 1a – w przypadku osoby zainteresowanej posiadającej jednocześnie profil informacyjny w systemie teleinformatycznym Zakładu oraz adres do doręczeń elektronicznych wpisany do bazy adresów elektronicznych, o której mowa w art. 25 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych albo
-- **2)** przez operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2025 r. poz. 366, 820 i 1456), albo
+- **2)** przez operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe, albo
 - **3)** przez pracowników Zakładu lub przez inne upoważnione osoby.
 
 4. Zawiadomienie, o którym mowa w:
@@ -3299,7 +3318,9 @@ source: pdf
 
 6. Jeżeli stan zdrowia stwierdzony w zaświadczeniu lekarskim wydanym przez lekarza, pod którego opieką lekarską znajduje się osoba zainteresowana, wystawione niewcześniej niż na miesiąc przed datą złożenia wniosku o świadczenie, uniemożliwia osobiste zgłoszenie się na badanie, może ono być przeprowadzone w miejscu pobytu osoby zainteresowanej, za jej zgodą.
 
-7. W przypadku gdy osoba zainteresowana w terminie 7 dni od dnia wyznaczonego terminu badania, badania dodatkowego lub obserwacji szpitalnej albo ustania przyczyny niestawiennictwa lub uniemożliwienia przeprowadzenia badania, badania dodatkowego lub obserwacji szpitalnej złoży wniosek, w którym uprawdopodobni, że niestawiennictwo lub uniemożliwienie przeprowadzenia badania, badania dodatkowego lub obserwacji szpitalnej nastąpiło bez jej winy, Zakład wyznacza nowy termin badania, badania dodatkowego lub obserwacji szpitalnej. 8. W przypadku niezłożenia wniosku, o którym mowa w ust. 7, albo złożenia go po terminie, o którym mowa w ust. 7, Zakład umarza postępowanie w sprawie albo wstrzymuje wypłatę świadczenia.
+7. W przypadku gdy osoba zainteresowana w terminie 7 dni od dnia wyznaczonego terminu badania, badania dodatkowego lub obserwacji szpitalnej albo ustania przyczyny niestawiennictwa lub uniemożliwienia przeprowadzenia badania, badania dodatkowego lub obserwacji szpitalnej złoży wniosek, w którym uprawdopodobni, że niestawiennictwo lub uniemożliwienie przeprowadzenia badania, badania dodatkowego lub obserwacji szpitalnej nastąpiło bez jej winy, Zakład wyznacza nowy termin badania, badania dodatkowego lub obserwacji szpitalnej.
+
+8. W przypadku niezłożenia wniosku, o którym mowa w ust. 7, albo złożenia go po terminie, o którym mowa w ust. 7, Zakład umarza postępowanie w sprawie albo wstrzymuje wypłatę świadczenia.
 
 **Art. 85d.**
 
@@ -3317,7 +3338,9 @@ source: pdf
 
 4. Przed wydaniem orzeczenia dokumentacja dołączona do wniosku może zostać uzupełniona, w szczególności o dokumentację medyczną z przebiegu leczenia i rehabilitacji, opinię lekarza konsultanta lub psychologa, wyniki badań dodatkowych lub obserwacji szpitalnej.
 
-5. Lekarz konsultant i psycholog wydają opinie po przeprowadzeniu bezpośredniego badania osoby zainteresowanej oraz po analizie dokumentacji medycznej lub zawodowej. 6. Badanie, o którym mowa w ust. 3 pkt 1 i ust. 5, może być przeprowadzone z wykorzystaniem systemów teleinformatycznych lub systemów łączności, jeżeli ten sposób badania umożliwi dokonanie prawidłowej i kompleksowej oceny okoliczności wynikających z celu, dla którego jest wydawane orzeczenie.
+5. Lekarz konsultant i psycholog wydają opinie po przeprowadzeniu bezpośredniego badania osoby zainteresowanej oraz po analizie dokumentacji medycznej lub zawodowej.
+
+6. Badanie, o którym mowa w ust. 3 pkt 1 i ust. 5, może być przeprowadzone z wykorzystaniem systemów teleinformatycznych lub systemów łączności, jeżeli ten sposób badania umożliwi dokonanie prawidłowej i kompleksowej oceny okoliczności wynikających z celu, dla którego jest wydawane orzeczenie.
 
 **Art. 85e.**
 
@@ -3357,7 +3380,9 @@ source: pdf
 
 12. Orzeczenie jest doręczane w postaci elektronicznej albo w postaci jego wydruku, jeżeli doręczenie orzeczenia w postaci elektronicznej nie jest możliwe lub żąda tego osoba zainteresowana.
 
-13. Wydruk orzeczenia zawiera informację, że orzeczenie zostało wydane w postaci elektronicznej przy wykorzystaniu systemu teleinformatycznego Zakładu i opatrzone kwalifikowanym podpisem elektronicznym, kwalifikowaną pieczęcią elektroniczną, podpisem zaufanym, podpisem osobistym albo z wykorzystaniem sposobu potwierdzania pochodzenia oraz integralności danych dostępnego w systemie teleinformatycznym udostępnionym bezpłatnie przez Zakład. 14. Wydruk orzeczenia stanowi dowód tego, co zostało stwierdzone w orzeczeniu wydanym w postaci elektronicznej przy wykorzystaniu systemu teleinformatycznego Zakładu.
+13. Wydruk orzeczenia zawiera informację, że orzeczenie zostało wydane w postaci elektronicznej przy wykorzystaniu systemu teleinformatycznego Zakładu i opatrzone kwalifikowanym podpisem elektronicznym, kwalifikowaną pieczęcią elektroniczną, podpisem zaufanym, podpisem osobistym albo z wykorzystaniem sposobu potwierdzania pochodzenia oraz integralności danych dostępnego w systemie teleinformatycznym udostępnionym bezpłatnie przez Zakład.
+
+14. Wydruk orzeczenia stanowi dowód tego, co zostało stwierdzone w orzeczeniu wydanym w postaci elektronicznej przy wykorzystaniu systemu teleinformatycznego Zakładu.
 
 **Art. 85f.**
 
@@ -3365,7 +3390,7 @@ source: pdf
 
 2. Sprzeciw, o którym mowa w ust. 1, wnosi się do Zakładu.
 
-3. Zakład nie rozpatruje sprzeciwu wniesionego po terminie, o którym mowa w ust. 1. W uzasadnionych przypadkach Zakład, na wniosek osoby zainteresowanej, może przywrócić termin na złożenie sprzeciwu, w szczególności w razie odrzucenia przez sąd odwołania od decyzji w przypadku określonym w art. 477 § 3 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2024 r. poz. 1568, z późn. zm. ).
+3. Zakład nie rozpatruje sprzeciwu wniesionego po terminie, o którym mowa w ust. 1. W uzasadnionych przypadkach Zakład, na wniosek osoby zainteresowanej, może przywrócić termin na złożenie sprzeciwu, w szczególności w razie odrzucenia przez sąd odwołania od decyzji w przypadku określonym w art. 477 § 3 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2026 r. poz. 468, 473, 830, 1003 i 1046).
 
 4. Główny lekarz orzecznik albo zastępca głównego lekarza orzecznika, w terminie 14 dni od dnia wydania orzeczenia, może zgłosić zarzut wadliwości orzeczenia i przekazać sprawę do ponownego rozpatrzenia, z wyłączeniem orzeczeń wydawanych w postępowaniach, o których mowa w art. 59 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa. O zgłoszeniu zarzutu wadliwości orzeczenia Zakład niezwłocznie zawiadamia osobę zainteresowaną lub podmiot uprawniony do otrzymania orzeczenia w przypadkach przewidzianych przepisami innych ustaw.
 
@@ -3383,7 +3408,9 @@ source: pdf
 
 9. Od orzeczenia wydanego w wyniku ponownego rozpatrzenia sprawy sprzeciw lub zarzut wadliwości orzeczenia nie przysługuje.
 
-10. Do orzeczeń wydawanych w wyniku ponownego rozpatrzenia sprawy stosuje się odpowiednio art. 85c–85e. 11. Orzeczenie, wobec którego nie wniesiono sprzeciwu lub co do którego nie zgłoszono zarzutu wadliwości, albo orzeczenie wydane w wyniku ponownego rozpatrzenia sprawy stanowi podstawę do wydania decyzji w sprawie świadczenia albo do podjęcia rozstrzygnięcia w zakresie wskazanym przepisami innych ustaw.
+10. Do orzeczeń wydawanych w wyniku ponownego rozpatrzenia sprawy stosuje się odpowiednio art. 85c–85e.
+
+11. Orzeczenie, wobec którego nie wniesiono sprzeciwu lub co do którego nie zgłoszono zarzutu wadliwości, albo orzeczenie wydane w wyniku ponownego rozpatrzenia sprawy stanowi podstawę do wydania decyzji w sprawie świadczenia albo do podjęcia rozstrzygnięcia w zakresie wskazanym przepisami innych ustaw.
 
 **Art. 85g.**
 
@@ -3391,7 +3418,9 @@ source: pdf
 
 2. Do orzeczeń wydawanych w wyniku ponownego rozpatrzenia sprawy w przypadkach, o których mowa w ust. 1, stosuje się odpowiednio art. 85c–85e oraz art. 85f ust. 5–7.
 
-3. O uchyleniu orzeczenia poddanego kontroli lub o wydaniu orzeczenia w wyniku ponownego rozpatrzenia sprawy w przypadkach, o których mowa w ust. 1, Zakład informuje osobę zainteresowaną oraz podmiot uprawniony do otrzymania orzeczenia w przypadkach przewidzianych przepisami innych ustaw. 4. Od orzeczenia wydanego przez lekarza orzecznika w wyniku ponownego rozpatrzenia sprawy, w przypadkach, o których mowa w ust. 1, nie przysługuje sprzeciw, o którym mowa w art. 85f ust. 1, oraz zarzut wadliwości, o którym mowa w art. 85f ust. 4. Orzeczenie to stanowi podstawę do wydania decyzji w sprawie świadczenia albo do podjęcia rozstrzygnięcia w zakresie wskazanym przepisami innych ustaw.
+3. O uchyleniu orzeczenia poddanego kontroli lub o wydaniu orzeczenia w wyniku ponownego rozpatrzenia sprawy w przypadkach, o których mowa w ust. 1, Zakład informuje osobę zainteresowaną oraz podmiot uprawniony do otrzymania orzeczenia w przypadkach przewidzianych przepisami innych ustaw.
+
+4. Od orzeczenia wydanego przez lekarza orzecznika w wyniku ponownego rozpatrzenia sprawy, w przypadkach, o których mowa w ust. 1, nie przysługuje sprzeciw, o którym mowa w art. 85f ust. 1, oraz zarzut wadliwości, o którym mowa w art. 85f ust. 4. Orzeczenie to stanowi podstawę do wydania decyzji w sprawie świadczenia albo do podjęcia rozstrzygnięcia w zakresie wskazanym przepisami innych ustaw.
 
 **Art. 85h.**
 
@@ -3413,7 +3442,9 @@ source: pdf
 1. W celu realizacji zadań, o których mowa w art. 68 ust. 1 pkt 5, podmioty udzielające świadczeń zdrowotnych są obowiązane do nieodpłatnego udostępniania Zakładowi dokumentacji medycznej:
 
 - **1)** w postaci papierowej – przez sporządzenie jej wyciągu, odpisu, kopii lub wydruku – poświadczonych za zgodność z oryginałem;
-- **2)** w postaci elektronicznej – za pośrednictwem środków komunikacji elektronicznej albo na informatycznym nośniku danych. 2. Podmiot udzielający świadczeń zdrowotnych udostępnia niezwłocznie dokumentację medyczną, o której mowa w ust. 1, niepóźniej niż w terminie 14 dni od dnia otrzymania wniosku o jej udostępnienie.
+- **2)** w postaci elektronicznej – za pośrednictwem środków komunikacji elektronicznej albo na informatycznym nośniku danych.
+
+2. Podmiot udzielający świadczeń zdrowotnych udostępnia niezwłocznie dokumentację medyczną, o której mowa w ust. 1, niepóźniej niż w terminie 14 dni od dnia otrzymania wniosku o jej udostępnienie.
 
 **Art. 85j.**
 
@@ -3768,7 +3799,9 @@ source: pdf
 
 2. Kolejowe jednostki organizacyjne, o których mowa w ust. 1, dokonają wypłaty świadczeń w 1998 r. oraz przekażą dokumentację niezbędną Zakładowi do wypłaty świadczeń za okres od dnia wejścia w życie ustawy i dokumentację wymaganą do przyznania lub przeliczenia świadczeń, a także dokumentację niezbędną do dokonania rocznego rozliczenia podatku dochodowego od osób fizycznych za rok 1998.
 
-3. Minister właściwy do spraw transportu przekaże Zakładowi prawa majątkowe i środki rzeczowe w zakresie niezbędnym do przejęcia zadań, o których mowa w ust. 1.
+3. Minister właściwy do spraw transportu przekaże Zakładowi prawa majątkowe i środki rzeczowe w zakresie niezbędnym do przejęcia zadań, o których mowa w ust.
+
+1.
 
 4. Minister właściwy do spraw transportu, w porozumieniu z ministrem właściwym do spraw zabezpieczenia społecznego, określi, w drodze rozporządzenia, szczegółowe zasady i tryb przejęcia jednostek, o których mowa w ust. 1.
 

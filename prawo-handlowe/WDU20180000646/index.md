@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2018-03-06 |
 | Data wydania | 2018-03-30 |
-| Ostatnia zmiana | 2026-05-06 |
+| Ostatnia zmiana | 2026-12-15 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000646) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2018/646/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -47,17 +47,17 @@ source: pdf
 
 1. Nie stanowi działalności gospodarczej działalność wykonywana przez osobę fizyczną, której przychód należny z tej działalności nie przekracza w żadnym kwartale 225 % kwoty minimalnego wynagrodzenia, o którym mowa w ustawie z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę (Dz. U. z 2024 r. poz. 1773), i która w okresie ostatnich 60 miesięcy nie wykonywała działalności gospodarczej.
 
-2. Osoba wykonująca działalność, o której mowa w ust. 1, może złożyć [wniosek o wpis do Centralnej Ewidencji i Informacji o Działalności Gospodarczej] < wniosek o wpis do Centralnej Ewidencji i Informacji o Działalności Gospodarczej z informacją o podjęciu działalności gospodarczej>. Działalność ta staje się działalnością gospodarczą z dniem określonym we wniosku.
+2. Osoba wykonująca działalność, o której mowa w ust. 1, może złożyć wniosek o wpis do Centralnej Ewidencji i Informacji o Działalności Gospodarczej z informacją o podjęciu działalności gospodarczej. Działalność ta staje się działalnością gospodarczą z dniem określonym we wniosku.
 
 3. Jeżeli przychód należny z działalności, o której mowa w ust. 1, przekroczył w danym kwartale wysokość określoną w ust. 1, działalność ta staje się działalnością gospodarczą, począwszy od dnia, w którym nastąpiło przekroczenie wysokości, o którym mowa w ust. 1.
 
-4. W przypadku, o którym mowa w ust. 3, osoba wykonująca działalność gospodarczą składa [wniosek o wpis do Centralnej Ewidencji i Informacji o Działalności Gospodarczej] <wniosek o wpis do Centralnej Ewidencji i Informacji o Działalności Gospodarczej z informacją o podjęciu działalności gospodarczej> w terminie 7 dni od dnia, w którym nastąpiło przekroczenie wysokości, o którym mowa w ust. 1.
+4. W przypadku, o którym mowa w ust. 3, osoba wykonująca działalność gospodarczą składa wniosek o wpis do Centralnej Ewidencji i Informacji o Działalności Gospodarczej z informacją o podjęciu działalności gospodarczej w terminie 7 dni od dnia, w którym nastąpiło przekroczenie wysokości, o którym mowa w ust. 1.
 
 5. Przepisu ust. 1 nie stosuje się do działalności wykonywanej w ramach umowy spółki cywilnej.
 
 6. Przez przychód należny, o którym mowa w ust. 1, rozumie się kwoty należne, choćby nie zostały faktycznie otrzymane, po wyłączeniu wartości zwróconych towarów, udzielonych bonifikat i skont.
 
-7. Przepisu ust. 1 nie stosuje się do działalności wykonywanej przez osoby fizyczne będące osobami zagranicznymi innymi niż wymienione w art. 4 ust. 1 i 2 ustawy z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2025 r. poz. 89, 619 i 621).
+7. Przepisu ust. 1 nie stosuje się do działalności wykonywanej przez osoby fizyczne będące osobami zagranicznymi innymi niż wymienione w art. 4 ust. 1 i 2 ustawy z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2026 r. poz. 1313).
 
 **Art. 6.**
 
@@ -65,8 +65,8 @@ source: pdf
 
 - **1)** działalności wytwórczej w rolnictwie w zakresie upraw rolnych oraz chowu i hodowli zwierząt, ogrodnictwa, warzywnictwa, leśnictwa i rybactwa śródlądowego;
 - **2)** wynajmowania przez rolników pokoi, sprzedaży posiłków domowych i świadczenia w gospodarstwach rolnych innych usług związanych z pobytem turystów;
-- **3)** wyrobu wina przez producentów wina w rozumieniu art. 2 pkt 23 ustawy z dnia 2 grudnia 2021 r. o wyrobach winiarskich (Dz. U. z 2023 r. poz. 550 oraz z 2025 r. poz. 769) będących rolnikami wyrabiającymi mniej niż 100 hektolitrów wina w roku winiarskim wyłącznie z winogron pochodzących z własnych upraw winorośli;
-- **4)** działalności rolników w zakresie sprzedaży, o której mowa w art. 20 ust. 1c ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2025 r. poz. 163, z późn. zm. );
+- **3)** wyrobu wina przez producentów wina w rozumieniu art. 2 pkt 23 ustawy z dnia 2 grudnia 2021 r. o wyrobach winiarskich (Dz. U. z 2026 r. poz. 844) będących rolnikami wyrabiającymi mniej niż 100 hektolitrów wina w roku winiarskim wyłącznie z winogron pochodzących z własnych upraw winorośli;
+- **4)** działalności rolników w zakresie sprzedaży, o której mowa w art. 20 ust. 1c ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2026 r. poz. 592, z późn. zm. );
 - **5)** działalności prowadzonej przez koła gospodyń wiejskich na podstawie ustawy z dnia 9 listopada 2018 r. o kołach gospodyń wiejskich (Dz. U. z 2025 r. poz. 310), które spełniają warunki, o których mowa w art. 24 ust. 1 tej ustawy.
 
 2. Do działalności gospodarczej polegającej na świadczeniu usług stosuje się odpowiednio przepisy art. 7–11 i rozdziału 6 ustawy z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym na terytorium Rzeczypospolitej Polskiej.
@@ -135,7 +135,7 @@ source: pdf
 
 **Art. 17.**
 
-1. Działalność gospodarczą można podjąć w dniu złożenia [wniosku o wpis do Centralnej Ewidencji i Informacji o Działalności Gospodarczej] <wniosku o wpis do Centralnej Ewidencji i Informacji o Działalności Gospodarczej z informacją o podjęciu działalności gospodarczej> albo po dokonaniu wpisu do rejestru przedsiębiorców Krajowego Rejestru Sądowego, chyba że przepisy szczególne stanowią inaczej.
+1. Działalność gospodarczą można podjąć w dniu złożenia wniosku o wpis do Centralnej Ewidencji i Informacji o Działalności Gospodarczej z informacją o podjęciu działalności gospodarczej albo po dokonaniu wpisu do rejestru przedsiębiorców Krajowego Rejestru Sądowego, chyba że przepisy szczególne stanowią inaczej.
 
 2. Zasady wpisu do Centralnej Ewidencji i Informacji o Działalności Gospodarczej oraz rejestru przedsiębiorców Krajowego Rejestru Sądowego określają odrębne przepisy.
 
@@ -147,7 +147,7 @@ source: pdf
 
 2. Przedsiębiorca może zrezygnować z uprawnienia, o którym mowa w ust. 1, przez dokonanie zgłoszenia do ubezpieczeń społecznych.
 
-3. Przepisu ust. 1 nie stosuje się do przedsiębiorców spełniających warunki określone w art. 5a ustawy z dnia 20 grudnia 1990 r. o ubezpieczeniu społecznym rolników (Dz. U. z 2025 r. poz. 197, 620, 621 i 1160).
+3. Przepisu ust. 1 nie stosuje się do przedsiębiorców spełniających warunki określone w art. 5a ustawy z dnia 20 grudnia 1990 r. o ubezpieczeniu społecznym rolników (Dz. U. z 2025 r. poz. 1770).
 
 **Art. 19.** Dokonywanie lub przyjmowanie płatności związanych z wykonywaną działalnością gospodarczą następuje za pośrednictwem rachunku płatniczego przedsiębiorcy, w każdym przypadku gdy:
 
@@ -156,9 +156,9 @@ source: pdf
 
 **Art. 19a.**
 
-1. Przedsiębiorca zapewnia możliwość dokonywania zapłaty w każdym miejscu, w którym działalność gospodarcza jest faktycznie wykonywana, w szczególności w lokalu, poza lokalem przedsiębiorstwa lub w pojeździe wykorzystywanym do świadczenia usług transportu pasażerskiego, przy użyciu instrumentu płatniczego w rozumieniu ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych (Dz. U. z 2025 r. poz. 611 i 1069).
+1. Przedsiębiorca zapewnia możliwość dokonywania zapłaty w każdym miejscu, w którym działalność gospodarcza jest faktycznie wykonywana, w szczególności w lokalu, poza lokalem przedsiębiorstwa lub w pojeździe wykorzystywanym do świadczenia usług transportu pasażerskiego, przy użyciu instrumentu płatniczego w rozumieniu ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych (Dz. U. z 2026 r. poz. 623, 875, 1074 i 1206).
 
-2. Przepisu ust. 1 nie stosuje się do przedsiębiorcy, który nie ma obowiązku prowadzenia ewidencji sprzedaży przy zastosowaniu kas rejestrujących, o których mowa w ustawie z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2025 r. poz. 775, 894, 896 i 1203).
+2. Przepisu ust. 1 nie stosuje się do przedsiębiorcy, który nie ma obowiązku prowadzenia ewidencji sprzedaży przy zastosowaniu kas rejestrujących, o których mowa w ustawie z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2026 r. poz. 1263 i 1270).
 
 3. (uchylony)
 
@@ -180,7 +180,7 @@ source: pdf
 
 1. Przedsiębiorca wprowadzający towar do obrotu na terytorium Rzeczypospolitej Polskiej zamieszcza na tym towarze, jego opakowaniu, etykiecie lub w instrukcji lub do dostarczenia w inny, zwyczajowo przyjęty sposób, pisemne informacje w języku polskim:
 
-- **1)** określające firmę producenta w rozumieniu art. 3 pkt 8 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2023/988 z dnia 10 maja 2023 r. w sprawie ogólnego bezpieczeństwa produktów, zmieniającego rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1025/2012 i dyrektywę Parlamentu Europejskiego i Rady (UE) 2020/1828 oraz uchylającego dyrektywę 2001/95/WE Parlamentu Europejskiego i Rady i dyrektywę Rady 87/357/EWG (Dz. Urz. UE L 135 z 23.05.2023, str. 1, z późn. zm.3)) i jego adres, a także państwo siedziby wytwórcy, jeżeli ma on siedzibę poza terytorium państw członkowskich Unii Europejskiej i państw członkowskich Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – stron umowy o Europejskim Obszarze Gospodarczym;
+- **1)** określające firmę producenta w rozumieniu art. 3 pkt 8 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2023/988 z dnia 10 maja 2023 r. w sprawie ogólnego bezpieczeństwa produktów, zmieniającego rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1025/2012 i dyrektywę Parlamentu Europejskiego i Rady (UE) 2020/1828 oraz uchylającego dyrektywę 2001/95/WE Parlamentu Europejskiego i Rady i dyrektywę Rady 87/357/EWG (Dz. Urz. UE L 135 z 23.05.2023, str. 1, z późn. zm. ) i jego adres, a także państwo siedziby wytwórcy, jeżeli ma on siedzibę poza terytorium państw członkowskich Unii Europejskiej i państw członkowskich Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – stron umowy o Europejskim Obszarze Gospodarczym;
 - **2)** umożliwiające identyfikację towaru, chyba że przeznaczenie towaru jest oczywiste.
 
 2. Przepisu ust. 1 nie stosuje się do towarów, co do których odrębne przepisy szczegółowo regulują obowiązki przedsiębiorców w zakresie ich oznakowania.
@@ -245,13 +245,13 @@ source: pdf
 
 **Art. 23.**
 
-1. Przedsiębiorca wpisany do Centralnej Ewidencji i Informacji o Działalności Gospodarczej może zawiesić wykonywanie działalności gospodarczej na czas nieokreślony albo określony, nie krótszy jednak niż 30 dni.
+1. Przedsiębiorca wpisany do Centralnej Ewidencji i Informacji o Działalności Gospodarczej może zawiesić wykonywanie działalności gospodarczej na czas nieokreślony albo określony, niekrótszy jednak niż 30 dni.
 
 2. Przedsiębiorca wpisany do rejestru przedsiębiorców Krajowego Rejestru Sądowego może zawiesić wykonywanie działalności gospodarczej na okres od 30 dni do 24 miesięcy.
 
 3. Jeżeli okres zawieszenia wykonywania działalności gospodarczej obejmuje wyłącznie pełny miesiąc luty danego roku kalendarzowego, za minimalny okres zawieszenia wykonywania działalności gospodarczej przyjmuje się liczbę dni miesiąca lutego przypadającą w danym roku kalendarzowym.
 
-4. Do obliczania okresu zawieszenia wykonywania działalności gospodarczej stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572 oraz z 2025 r. poz. 769), zwanej dalej „Kodeksem postępowania administracyjnego”.
+4. Do obliczania okresu zawieszenia wykonywania działalności gospodarczej stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691), zwanej dalej „Kodeksem postępowania administracyjnego”.
 
 **Art. 24.**
 
@@ -259,13 +259,13 @@ source: pdf
 
 2. W przypadku przedsiębiorcy wpisanego do Centralnej Ewidencji i Informacji o Działalności Gospodarczej okres zawieszenia wykonywania działalności gospodarczej rozpoczyna się od dnia wskazanego we wniosku o wpis informacji o zawieszeniu wykonywania działalności gospodarczej i trwa do dnia wskazanego w tym wniosku albo we wniosku o wznowienie wykonywania działalności gospodarczej albo do dnia ustanowienia zarządu sukcesyjnego.
 
-3. W przypadku przedsiębiorcy wpisanego do rejestru przedsiębiorców Krajowego Rejestru Sądowego okres zawieszenia wykonywania działalności gospodarczej rozpoczyna się od dnia wskazanego we wniosku o wpis informacji o zawieszeniu wykonywania działalności gospodarczej, nie wcześniej niż w dniu złożenia wniosku, i trwa do dnia wskazanego we wniosku o wpis informacji o wznowieniu wykonywania działalności gospodarczej, który nie może być wcześniejszy niż dzień złożenia wniosku.
+3. W przypadku przedsiębiorcy wpisanego do rejestru przedsiębiorców Krajowego Rejestru Sądowego okres zawieszenia wykonywania działalności gospodarczej rozpoczyna się od dnia wskazanego we wniosku o wpis informacji o zawieszeniu wykonywania działalności gospodarczej, niewcześniej niż w dniu złożenia wniosku, i trwa do dnia wskazanego we wniosku o wpis informacji o wznowieniu wykonywania działalności gospodarczej, który nie może być wcześniejszy niż dzień złożenia wniosku.
 
 4. Wpis informacji o zawieszeniu wykonywania działalności gospodarczej oraz o wznowieniu wykonywania działalności gospodarczej w przypadku przedsiębiorców podlegających obowiązkowi wpisu do Centralnej Ewidencji i Informacji o Działalności Gospodarczej następuje na podstawie przepisów o Centralnej Ewidencji i Informacji o Działalności Gospodarczej.
 
 5. Wpis informacji o zawieszeniu wykonywania działalności gospodarczej oraz o wznowieniu wykonywania działalności gospodarczej w przypadku przedsiębiorców podlegających obowiązkowi wpisu do rejestru przedsiębiorców Krajowego Rejestru Sądowego następuje na podstawie przepisów o Krajowym Rejestrze Sądowym.
 
-6. W przypadku przedsiębiorcy wpisanego do rejestru przedsiębiorców Krajowego Rejestru Sądowego okres zawieszenia wykonywania działalności gospodarczej trwa nie dłużej niż do dnia poprzedzającego dzień automatycznego wpisu informacji o wznowieniu wykonywania działalności gospodarczej na zasadach określonych w ustawie z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym (Dz. U. z 2025 r. poz. 869).
+6. W przypadku przedsiębiorcy wpisanego do rejestru przedsiębiorców Krajowego Rejestru Sądowego okres zawieszenia wykonywania działalności gospodarczej trwa niedłużej niż do dnia poprzedzającego dzień automatycznego wpisu informacji o wznowieniu wykonywania działalności gospodarczej na zasadach określonych w ustawie z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym (Dz. U. z 2025 r. poz. 869, z późn. zm. ).
 
 7. W przypadku zobowiązań o charakterze publicznoprawnym zawieszenie wykonywania działalności gospodarczej wywiera skutki prawne od dnia, w którym rozpoczyna się zawieszenie wykonywania działalności gospodarczej, do dnia poprzedzającego dzień wznowienia wykonywania działalności gospodarczej.
 
@@ -282,7 +282,7 @@ source: pdf
 - **5)** wykonuje wszelkie obowiązki nakazane przepisami prawa;
 - **6)** może osiągać przychody finansowe, także z działalności prowadzonej przed datą zawieszenia wykonywania działalności gospodarczej;
 - **7)** może zostać poddany kontroli na zasadach przewidzianych dla przedsiębiorców wykonujących działalność gospodarczą;
-- **8)** może powołać albo odwołać zarządcę sukcesyjnego, o którym mowa w ustawie z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw (Dz. U. z 2021 r. poz. 170).
+- **8)** może powołać albo odwołać zarządcę sukcesyjnego, o którym mowa w ustawie z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw (Dz. U. z 2021 r. poz. 170 oraz z 2026 r. poz. 507).
 
 **Art. 26.** Z chwilą wykreślenia z Centralnej Ewidencji i Informacji o Działalności Gospodarczej przedsiębiorca będący osobą fizyczną nie może wykonywać działalności gospodarczej.
 
@@ -292,7 +292,7 @@ source: pdf
 
 **Art. 28.** W toku postępowania organy współdziałają ze sobą w zakresie niezbędnym do dokładnego wyjaśnienia stanu faktycznego i prawnego sprawy, mając na względzie interes społeczny i słuszny interes przedsiębiorców oraz sprawność postępowania, przy pomocy środków adekwatnych do charakteru, okoliczności i stopnia złożoności sprawy.
 
-**Art. 28a.** Organ, bez wszczynania postępowania, może w zakresie swojej właściwości wystąpić do przedsiębiorcy w sprawach związanych z wykonywaną przez niego działalnością gospodarczą. Przedsiębiorca, do którego zostało skierowane wystąpienie, może w terminie określonym przez organ, nie krótszym niż 14 dni od dnia otrzymania wystąpienia, przekazać stanowisko w sprawie, której ono dotyczy.
+**Art. 28a.** Organ, bez wszczynania postępowania, może w zakresie swojej właściwości wystąpić do przedsiębiorcy w sprawach związanych z wykonywaną przez niego działalnością gospodarczą. Przedsiębiorca, do którego zostało skierowane wystąpienie, może w terminie określonym przez organ, niekrótszym niż 14 dni od dnia otrzymania wystąpienia, przekazać stanowisko w sprawie, której ono dotyczy.
 
 **Art. 29.** Organ nie może żądać ani uzależniać swojego rozstrzygnięcia od przedłożenia dokumentów w formie oryginału, poświadczonej kopii lub poświadczonego tłumaczenia, chyba że obowiązek taki wynika z przepisów prawa.
 
@@ -361,19 +361,19 @@ source: pdf
 - **3)** uiszczenia jej w kwocie wyższej od należnej – w odpowiedniej części;
 - **4)** pozostawienia wniosku bez rozpatrzenia – w całości.
 
-11. Zwrot nienależnej opłaty za wniosek o wydanie interpretacji indywidualnej następuje nie później niż w terminie 7 dni od dnia zakończenia postępowania w sprawie wydania interpretacji indywidualnej.
+11. Zwrot nienależnej opłaty za wniosek o wydanie interpretacji indywidualnej następuje niepóźniej niż w terminie 7 dni od dnia zakończenia postępowania w sprawie wydania interpretacji indywidualnej.
 
-12. Interpretację indywidualną wydaje się bez zbędnej zwłoki, jednak nie później niż w terminie 30 dni od dnia wpływu do organu lub państwowej jednostki organizacyjnej kompletnego i opłaconego wniosku o wydanie interpretacji indywidualnej. W razie niewydania interpretacji indywidualnej w terminie uznaje się, że w dniu następującym po dniu, w którym upłynął termin wydania interpretacji indywidualnej, została wydana interpretacja indywidualna stwierdzająca prawidłowość stanowiska przedsiębiorcy przedstawionego we wniosku o wydanie interpretacji indywidualnej. Przepisy działu II rozdziału 8a Kodeksu postępowania administracyjnego stosuje się.
+12. Interpretację indywidualną wydaje się bez zbędnej zwłoki, jednak niepóźniej niż w terminie 30 dni od dnia wpływu do organu lub państwowej jednostki organizacyjnej kompletnego i opłaconego wniosku o wydanie interpretacji indywidualnej. W razie niewydania interpretacji indywidualnej w terminie uznaje się, że w dniu następującym po dniu, w którym upłynął termin wydania interpretacji indywidualnej, została wydana interpretacja indywidualna stwierdzająca prawidłowość stanowiska przedsiębiorcy przedstawionego we wniosku o wydanie interpretacji indywidualnej. Przepisy działu II rozdziału 8a Kodeksu postępowania administracyjnego stosuje się.
 
 13. W przypadku doręczenia interpretacji indywidualnej za pomocą środków komunikacji elektronicznej interpretację indywidualną uważa się za wydaną z zachowaniem terminu, o którym mowa w ust. 12, jeżeli zawiadomienie, o którym mowa w art. 46 § 4 Kodeksu postępowania administracyjnego, zostało przesłane przed upływem tego terminu.
 
-14. Właściwy do wydania interpretacji indywidualnej organ lub właściwa państwowa jednostka organizacyjna na wniosek przedsiębiorcy przekazuje mu, za pomocą środków komunikacji elektronicznej, informacje o dacie wydania interpretacji indywidualnej oraz o zawartej w niej ocenie jego stanowiska, nie później niż w dniu roboczym następującym po dniu wydania interpretacji indywidualnej.
+14. Właściwy do wydania interpretacji indywidualnej organ lub właściwa państwowa jednostka organizacyjna na wniosek przedsiębiorcy przekazuje mu, za pomocą środków komunikacji elektronicznej, informacje o dacie wydania interpretacji indywidualnej oraz o zawartej w niej ocenie jego stanowiska, niepóźniej niż w dniu roboczym następującym po dniu wydania interpretacji indywidualnej.
 
 15. Właściwy organ i właściwa państwowa jednostka organizacyjna niezwłocznie zamieszcza w Biuletynie Informacji Publicznej, na stronie podmiotowej urzędu obsługującego organ albo państwowej jednostki organizacyjnej, interpretacje indywidualne, po usunięciu danych identyfikujących przedsiębiorcę oraz inne podmioty wskazane w treści interpretacji indywidualnej. W przypadku uchylenia albo stwierdzenia nieważności interpretacji indywidualnej właściwy organ albo właściwa państwowa jednostka organizacyjna niezwłocznie usuwa interpretację indywidualną z Biuletynu Informacji Publicznej, z zamieszczeniem adnotacji o przyczynie usunięcia. W przypadku zmiany interpretacji indywidualnej właściwy organ albo właściwa państwowa jednostka organizacyjna niezwłocznie zamieszcza w Biuletynie Informacji Publicznej zmienioną interpretację indywidualną, z zamieszczeniem adnotacji o przyczynie zmiany.
 
 16. Do postępowań o wydanie interpretacji indywidualnej stosuje się przepisy Kodeksu postępowania administracyjnego, chyba że odrębne przepisy stanowią inaczej.
 
-17. Zasady i tryb udzielania interpretacji przepisów prawa podatkowego reguluje ustawa z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111, z późn. zm. ).
+17. Zasady i tryb udzielania interpretacji przepisów prawa podatkowego reguluje ustawa z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622, z późn. zm. ).
 
 **Art. 35.**
 
@@ -408,7 +408,7 @@ source: pdf
 - **1)** w przypadku niespełnienia warunków udzielenia koncesji;
 - **2)** ze względu na zagrożenie obronności lub bezpieczeństwa państwa lub obywateli;
 - **3)** jeżeli w wyniku przeprowadzonej rozprawy albo przetargu udzielono koncesji innemu przedsiębiorcy lub przedsiębiorcom;
-- **4)** w przypadku gdy wydano decyzję o stwierdzeniu niedopuszczalności wykonywania praw z udziałów albo akcji przedsiębiorcy, na podstawie przepisów ustawy z dnia 24 lipca 2015 r. o kontroli niektórych inwestycji (Dz. U. z 2024 r. poz. 1459 oraz z 2025 r. poz. 973), jeżeli jest to w interesie publicznym;
+- **4)** w przypadku gdy wydano decyzję o stwierdzeniu niedopuszczalności wykonywania praw z udziałów albo akcji przedsiębiorcy, na podstawie przepisów ustawy z dnia 24 lipca 2015 r. o kontroli niektórych inwestycji (Dz. U. z 2026 r. poz. 47 i 815), jeżeli jest to w interesie publicznym;
 - **5)** w przypadkach określonych w odrębnych przepisach.
 
 2. Organ koncesyjny może czasowo wstrzymać udzielanie koncesji, ze względu na przyczyny, o których mowa w ust. 1 pkt 2 lub 5, ogłaszając o tym w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”.
@@ -492,7 +492,7 @@ source: pdf
 
 1a. Organ kontroli zamieszcza w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego ten organ informację o zasadach umożliwiających przypisanie przedsiębiorców do właściwej dla nich kategorii ryzyka, na podstawie dotychczasowej okresowej analizy, o której mowa w ust. 1, w terminie 3 miesięcy od dnia przyjęcia kolejnej okresowej analizy, zastępującej dotychczasową okresową analizę, z wyjątkiem informacji niejawnych oraz innych informacji stanowiących tajemnicę prawnie chronioną. Zakres udostępnianych informacji podlega ograniczeniu również ze względu na prywatność osoby fizycznej oraz tajemnicę przedsiębiorcy.
 
-1b. Zakład Ubezpieczeń Społecznych realizuje obowiązek, o którym mowa w ust. 1a, w terminie 6 miesięcy od dnia przyjęcia kolejnej okresowej analizy, o której mowa w ust. 1, zastępującej dotychczasową okresową analizę.
+1b. Zakład Ubezpieczeń Społecznych realizuje obowiązek, o którym mowa w ust. 1a, w terminie 6 miesięcy od dnia przyjęcia kolejnej okresowej analizy, o której mowa w ust. 1, zastępującej dotychczasową okresową analizę. <1c. Okresowej analizy prawdopodobieństwa naruszenia prawa w ramach wykonywania działalności gospodarczej nie dokonuje się w stosunku do kontroli realizacji warunków zawartych w decyzji o wsparciu, o której mowa w art. 22 ustawy z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji (Dz. U. z 2025 r. poz. 469 oraz z 2026 r. poz. 1542).
 
 2. Przepisów ust. 1 i 1a nie stosuje się do kontroli:
 
@@ -502,7 +502,7 @@ source: pdf
     - **c)** popełnienia przestępstwa skarbowego lub wykroczenia skarbowego,
     - **d)** innego naruszenia prawnego zakazu lub niedopełnienia prawnego obowiązku – w wyniku wykonywania działalności gospodarczej objętej kontrolą;
 
-- **2)** działalności przedsiębiorców w zakresie objętym nadzorem, o którym mowa w art. 1 ust. 2 ustawy z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym (Dz. U. z 2025 r. poz. 640 i 1069);
+- **2)** działalności przedsiębiorców w zakresie objętym nadzorem, o którym mowa w art. 1 ust. 2 ustawy z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym (Dz. U. z 2026 r. poz. 935, 1003, 1098 i 1206);
 - **3)** w przypadku gdy jest ona niezbędna do przeprowadzenia postępowania w celu sprawdzenia wykonania zaleceń pokontrolnych organu, wykonania decyzji albo postanowień nakazujących usunięcie naruszeń prawa, w związku z przeprowadzoną kontrolą, albo do sprawdzenia wykonania wezwania, o którym mowa w art. 21a ust. 1, zobowiązania, o którym mowa w art. 21a ust. 2, lub weryfikacji powiadomienia, o którym mowa w art. 21a ust. 5 lub 6.
 
 2a. Przepisu ust. 1a nie stosuje się do:
@@ -510,7 +510,7 @@ source: pdf
 - **1)** kontroli działalności gospodarczej podlegającej koncesjonowaniu;
 - **2)** kontroli i analiz będących we właściwości organów Krajowej Administracji Skarbowej;
 - **3)** kontroli działalności gospodarczej w obszarach, w których udostępnienie informacji, o której mowa w ust. 1a, mogłoby stwarzać zagrożenie dla bezpieczeństwa, porządku publicznego, życia lub zdrowia ludzkiego, w tym w obszarach związanych z zapewnieniem prawidłowego funkcjonowania infrastruktury krytycznej lub realizacją przez przedsiębiorców zadań na rzecz państwowych służb odpowiedzialnych za bezpieczeństwo i porządek publiczny;
-- **4)** kontroli prowadzonej na podstawie ustawy z dnia 6 września 2001 r. o transporcie drogowym (Dz. U. z 2024 r. poz. 1539, 1544 i 1855).
+- **4)** kontroli prowadzonej na podstawie ustawy z dnia 6 września 2001 r. o transporcie drogowym (Dz. U. z 2025 r. poz. 1490, 1676, 1795 i 1843 oraz z 2026 r. poz. 875 i 982).
 
 3. Organ kontroli zamieszcza w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego organ ogólny schemat tych procedur kontroli, które wynikają z przepisów powszechnie obowiązującego prawa.
 
@@ -518,7 +518,7 @@ source: pdf
 
 1. Organ kontroli zawiadamia przedsiębiorcę o zamiarze wszczęcia kontroli.
 
-2. Kontrolę wszczyna się nie wcześniej niż po upływie 7 dni i nie później niż przed upływem 30 dni od dnia doręczenia zawiadomienia o zamiarze wszczęcia kontroli. Jeżeli kontrola nie zostanie wszczęta w terminie 30 dni od dnia doręczenia zawiadomienia, wszczęcie kontroli wymaga ponownego zawiadomienia.
+2. Kontrolę wszczyna się niewcześniej niż po upływie 7 dni i niepóźniej niż przed upływem 30 dni od dnia doręczenia zawiadomienia o zamiarze wszczęcia kontroli. Jeżeli kontrola nie zostanie wszczęta w terminie 30 dni od dnia doręczenia zawiadomienia, wszczęcie kontroli wymaga ponownego zawiadomienia.
 
 3. Zawiadomienie o zamiarze wszczęcia kontroli zawiera:
 
@@ -548,27 +548,26 @@ source: pdf
 
 - **1)** kontrola ma zostać przeprowadzona na podstawie ratyfikowanej umowy międzynarodowej albo bezpośrednio stosowanych przepisów prawa Unii Europejskiej;
 - **2)** przeprowadzenie kontroli jest niezbędne dla przeciwdziałania popełnieniu przestępstwa lub wykroczenia, przeciwdziałania popełnieniu przestępstwa skarbowego lub wykroczenia skarbowego lub zabezpieczenia dowodów jego popełnienia;
-- **3)** kontrola jest przeprowadzana na podstawie przepisów ustawy z dnia 25 sierpnia 2006 r. o systemie monitorowania i kontrolowania jakości paliw (Dz. U. z 2024 r. poz. 1209, 1940 i 1946 oraz z 2025 r. poz. 303);
+- **3)** kontrola jest przeprowadzana na podstawie przepisów ustawy z dnia 25 sierpnia 2006 r. o systemie monitorowania i kontrolowania jakości paliw (Dz. U. z 2025 r. poz. 1529);
 - **4)** przeprowadzenie kontroli jest uzasadnione bezpośrednim zagrożeniem życia, zdrowia lub środowiska;
-- **5)** kontrola jest prowadzona w toku postępowania prowadzonego na podstawie przepisów ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów (Dz. U. z 2024 r. poz. 1616 oraz z 2025 r. poz. 794);
-- **6)** przeprowadzenie kontroli jest niezbędne dla przeciwdziałania naruszeniu zakazów, o których mowa w art. 44b ust. 1 ustawy z dnia 29 lipca 2005 r. o przeciwdziałaniu narkomanii (Dz. U. z 2023 r. poz. 1939);
-- **7)** kontrola jest prowadzona na podstawie art. 23b lub art. 23r ust. 1 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2024 r. poz. 266, z późn. zm. );
-- **8)** kontrola jest przeprowadzana na podstawie przepisów ustawy z dnia 20 lipca 1991 r. o Inspekcji Ochrony Środowiska (Dz. U. z 2024 r. poz. 425) w zakresie poziomów pól elektromagnetycznych emitowanych z instalacji radiokomunikacyjnej, radionawigacyjnej lub radiolokacyjnej;
+- **5)** kontrola jest prowadzona w toku postępowania prowadzonego na podstawie przepisów ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów (Dz. U. z 2025 r. poz. 1714 oraz z 2026 r. poz. 1296);
+- **6)** przeprowadzenie kontroli jest niezbędne dla przeciwdziałania naruszeniu zakazów, o których mowa w art. 44b ust. 1 ustawy z dnia 29 lipca 2005 r. o przeciwdziałaniu narkomanii (Dz. U. z 2023 r. poz. 1939 oraz z 2026 r. poz. 1004);
+- **7)** kontrola jest prowadzona na podstawie art. 23b lub art. 23r ust. 1 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2026 r. poz. 43, 516, 607, 900, 1347 i 1348);
+- **8)** kontrola jest przeprowadzana na podstawie przepisów ustawy z dnia 20 lipca 1991 r. o Inspekcji Ochrony Środowiska (Dz. U. z 2024 r. poz. 425, z 2025 r. poz. 1863 oraz z 2026 r. poz. 1157) w zakresie poziomów pól elektromagnetycznych emitowanych z instalacji radiokomunikacyjnej, radionawigacyjnej lub radiolokacyjnej;
 - **9)** przedsiębiorca nie ma adresu zamieszkania lub adresu siedziby lub doręczanie pism na podane adresy było bezskuteczne lub utrudnione;
 - **10)** kontrola dotyczy przypadków określonych w art. 282c ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa;
-- **11)** kontrola jest przeprowadzana na podstawie przepisów ustawy z dnia 25 sierpnia 2006 r. o biokomponentach i biopaliwach ciekłych (Dz. U. z 2025 r. poz. 901);
-- **12)** kontrola jest przeprowadzana na podstawie przepisów ustawy z dnia 13 lutego 2020 r. o ochronie roślin przed agrofagami (Dz. U. z 2023 r. poz. 301);
+- **11)** kontrola jest przeprowadzana na podstawie przepisów ustawy z dnia 25 sierpnia 2006 r. o biokomponentach i biopaliwach ciekłych (Dz. U. z 2025 r. poz. 901 oraz z 2026 r. poz. 607 i 1347);
+- **12)** kontrola jest przeprowadzana na podstawie przepisów ustawy z dnia 13 lutego 2020 r. o ochronie roślin przed agrofagami (Dz. U. z 2023 r. poz. 301 oraz z 2025 r. poz. 1709);
 - **13)** kontrola jest przeprowadzana wyłącznie w celu sprawdzenia wykonania wezwania, o którym mowa w art. 21a ust. 1, zobowiązania, o którym mowa w art. 21a ust. 2, lub weryfikacji powiadomienia, o którym mowa w art. 21a ust. 5 lub 6;
-- **14)** kontrola jest prowadzona na podstawie przepisów ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej (Dz. U. poz. 1221 oraz z 2025 r. poz. 637 i
-- **820)** w zakresie wykorzystania częstotliwości radiowych;
-- **15)** kontrola jest przeprowadzana na podstawie przepisów art. 1 ust. 2 pkt 13a ustawy z dnia 12 października 1990 r. o Straży Granicznej (Dz. U. z 2025 r. poz. 914);
-- **16)** kontrola jest przeprowadzana na podstawie przepisów art. 10 ust. 1 pkt 4 ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy (Dz. U. z 2024 r. poz. 1712 oraz z 2025 r. poz. 321, 368, 620 i 769).
+- **14)** kontrola jest prowadzona na podstawie przepisów ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej (Dz. U. poz. 1221, z 2025 r. poz. 637 i 820 oraz z 2026 r. poz. 252, 815 i 1296) w zakresie wykorzystania częstotliwości radiowych;
+- **15)** kontrola jest przeprowadzana na podstawie przepisów art. 1 ust. 2 pkt 13a ustawy z dnia 12 października 1990 r. o Straży Granicznej (Dz. U. z 2026 r. poz. 367, z późn. zm. );
+- **16)** kontrola jest przeprowadzana na podstawie przepisów art. 10 ust. 1 pkt 4 ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy (Dz. U. z 2024 r. poz. 1712, z późn. zm. ).
 
 12. W trakcie prowadzonej kontroli organ kontroli może żądać udostępnienia dokumentów i informacji związanych z zakresem przedmiotowym kontroli innych niż te, o których mowa w ust. 3 pkt 4a.
 
 **Art. 49.**
 
-1. Czynności kontrolne mogą być wykonywane przez pracowników organu kontroli po okazaniu przedsiębiorcy albo osobie przez niego upoważnionej legitymacji służbowej upoważniającej do wykonywania takich czynności oraz po doręczeniu upoważnienia do przeprowadzenia kontroli, chyba że odrębne przepisy przewidują możliwość podjęcia kontroli po okazaniu legitymacji. W takim przypadku upoważnienie doręcza się przedsiębiorcy albo osobie przez niego upoważnionej w terminie określonym w tych przepisach, lecz nie później niż w terminie 3 dni roboczych od dnia wszczęcia kontroli.
+1. Czynności kontrolne mogą być wykonywane przez pracowników organu kontroli po okazaniu przedsiębiorcy albo osobie przez niego upoważnionej legitymacji służbowej upoważniającej do wykonywania takich czynności oraz po doręczeniu upoważnienia do przeprowadzenia kontroli, chyba że odrębne przepisy przewidują możliwość podjęcia kontroli po okazaniu legitymacji. W takim przypadku upoważnienie doręcza się przedsiębiorcy albo osobie przez niego upoważnionej w terminie określonym w tych przepisach, lecz niepóźniej niż w terminie 3 dni roboczych od dnia wszczęcia kontroli.
 
 2. Podjęcie czynności kontrolnych po okazaniu legitymacji służbowej, na podstawie odrębnych przepisów, może dotyczyć jedynie przypadków, gdy czynności kontrolne są niezbędne dla przeciwdziałania popełnieniu przestępstwa lub wykroczenia, przeciwdziałania popełnieniu przestępstwa skarbowego lub wykroczenia skarbowego lub zabezpieczenia dowodów jego popełnienia, a także gdy przeprowadzenie kontroli jest uzasadnione bezpośrednim zagrożeniem życia, zdrowia lub środowiska.
 
@@ -600,7 +599,7 @@ source: pdf
 
 9. Zakres kontroli nie może wykraczać poza zakres wskazany w upoważnieniu.
 
-10. W przypadku nieobecności przedsiębiorcy lub osoby przez niego upoważnionej czynności kontrolne mogą być wszczęte po okazaniu legitymacji służbowej pracownikowi przedsiębiorcy lub osobie zatrudnionej u przedsiębiorcy w ramach innego stosunku prawnego, którzy mogą być uznani za osobę, o której mowa w art. 97 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2025 r. poz. 1071 i 1172), lub w obecności przywołanego świadka, którym powinien być funkcjonariusz publiczny, niebędący jednak pracownikiem organu przeprowadzającego kontrolę.
+10. W przypadku nieobecności przedsiębiorcy lub osoby przez niego upoważnionej czynności kontrolne mogą być wszczęte po okazaniu legitymacji służbowej pracownikowi przedsiębiorcy lub osobie zatrudnionej u przedsiębiorcy w ramach innego stosunku prawnego, którzy mogą być uznani za osobę, o której mowa w art. 97 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795), lub w obecności przywołanego świadka, którym powinien być funkcjonariusz publiczny, niebędący jednak pracownikiem organu przeprowadzającego kontrolę.
 
 **Art. 50.**
 
@@ -628,7 +627,7 @@ source: pdf
 
 3. Za zgodą przedsiębiorcy kontrola lub poszczególne czynności kontrolne mogą być przeprowadzane również w siedzibie organu kontroli, jeżeli może to usprawnić prowadzenie kontroli.
 
-3a. Za zgodą przedsiębiorcy kontrola lub poszczególne czynności kontrolne mogą być przeprowadzone w sposób zdalny za pośrednictwem operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2025 r. poz. 366 i 820) lub za pomocą środków komunikacji elektronicznej w rozumieniu art. 2 pkt 5 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2024 r. poz. 1513), jeżeli może to usprawnić prowadzenie kontroli lub przemawia za tym charakter prowadzonej przez przedsiębiorcę działalności gospodarczej.
+3a. Za zgodą przedsiębiorcy kontrola lub poszczególne czynności kontrolne mogą być przeprowadzone w sposób zdalny za pośrednictwem operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2026 r. poz. 558) lub za pomocą środków komunikacji elektronicznej w rozumieniu art. 2 pkt 5 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2024 r. poz. 1513 oraz z 2026 r. poz. 1296), jeżeli może to usprawnić prowadzenie kontroli lub przemawia za tym charakter prowadzonej przez przedsiębiorcę działalności gospodarczej.
 
 4. Dokumenty oraz informacje zebrane w toku czynności wykonywanych przez organ kontroli z naruszeniem przepisów ust. 2 i 3a nie stanowią dowodu w postępowaniu kontrolnym.
 
@@ -653,8 +652,7 @@ source: pdf
 - **11)** prowadzona kontrola jest kontrolą amerykańskich rachunków raportowanych uregulowaną w ustawie z dnia 9 października 2015 r. o wykonywaniu Umowy między Rządem Rzeczypospolitej Polskiej a Rządem Stanów Zjednoczonych Ameryki w sprawie poprawy wypełniania międzynarodowych obowiązków podatkowych oraz wdrożenia ustawodawstwa FATCA (Dz. U. z 2024 r. poz. 1185);
 - **12)** kontrola jest przeprowadzana na podstawie przepisów ustawy z dnia 13 lutego 2020 r. o ochronie roślin przed agrofagami;
 - **13)** kontrola jest przeprowadzana wyłącznie w celu sprawdzenia wykonania wezwania, o którym mowa w art. 21a ust. 1, zobowiązania, o którym mowa w art. 21a ust. 2, lub weryfikacji powiadomienia, o którym mowa w art. 21a ust. 5 lub 6;
-- **14)** kontrola jest przeprowadzana na podstawie przepisów ustawy z dnia 8 marca 2013 r. o środkach ochrony roślin (Dz. U. z 2024 r. poz. 630 oraz z 2025 r. poz.
-- **1168)** – w przypadku gdy kontrolę tę przeprowadza się bez wcześniejszego uprzedzenia zgodnie z art. 9 ust. 4 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/625 z dnia 15 marca 2017 r. w sprawie kontroli urzędowych i innych czynności urzędowych przeprowadzanych w celu zapewnienia stosowania prawa żywnościowego i paszowego oraz zasad dotyczących zdrowia i dobrostanu zwierząt, zdrowia roślin i środków ochrony roślin, zmieniającego rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 999/2001, (WE) nr 396/2005, (WE) nr 1069/2009, (WE) nr 1107/2009, (UE) nr 1151/2012, (UE) nr 652/2014, (UE) 2016/429 i (UE) 2016/2031, rozporządzenia Rady (WE) nr 1/2005 i (WE) nr 1099/2009 oraz dyrektywy Rady 98/58/WE, 1999/74/WE, 2007/43/WE, 2008/119/WE i 2008/120/WE, oraz uchylającego rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 854/2004 i (WE) nr 882/2004, dyrektywy Rady 89/608/EWG, 89/662/ EWG, 90/425/EWG, 91/496/EWG, 96/23/WE, 96/93/WE i 97/78/WE oraz decyzję Rady 92/438/EWG (rozporządzenie w sprawie kontroli urzędowych) (Dz. Urz. UE L 95 z 07.04.2017, str. 1, z późn. zm. );
+- **14)** kontrola jest przeprowadzana na podstawie przepisów ustawy z dnia 8 marca 2013 r. o środkach ochrony roślin (Dz. U. z 2026 r. poz. 624) – w przypadku gdy kontrolę tę przeprowadza się bez wcześniejszego uprzedzenia zgodnie z art. 9 ust. 4 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/625 z dnia 15 marca 2017 r. w sprawie kontroli urzędowych i innych czynności urzędowych przeprowadzanych w celu zapewnienia stosowania prawa żywnościowego i paszowego oraz zasad dotyczących zdrowia i dobrostanu zwierząt, zdrowia roślin i środków ochrony roślin, zmieniającego rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 999/2001, (WE) nr 396/2005, (WE) nr 1069/2009, (WE) nr 1107/2009, (UE) nr 1151/2012, (UE) nr 652/2014, (UE) 2016/429 i (UE) 2016/2031, rozporządzenia Rady (WE) nr 1/2005 i (WE) nr 1099/2009 oraz dyrektywy Rady 98/58/WE, 1999/74/WE, 2007/43/WE, 2008/119/WE i 2008/120/WE, oraz uchylającego rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 854/2004 i (WE) nr 882/2004, dyrektywy Rady 89/608/EWG, 89/662/ EWG, 90/425/EWG, 91/496/EWG, 96/23/WE, 96/93/WE i 97/78/WE oraz decyzję Rady 92/438/EWG (rozporządzenie w sprawie kontroli urzędowych) (Dz. Urz. UE L 95 z 07.04.2017, str. 1, z późn. zm. );
 - **15)** kontrola jest przeprowadzana na podstawie przepisów art. 1 ust. 2 pkt 13a ustawy z dnia 12 października 1990 r. o Straży Granicznej;
 - **16)** kontrola jest przeprowadzana na podstawie przepisów art. 10 ust. 1 pkt 4 ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy.
 
@@ -691,7 +689,7 @@ source: pdf
 
 3. Przedłużenie czasu trwania kontroli jest możliwe jedynie z przyczyn niezależnych od organu kontroli i wymaga uzasadnienia na piśmie. Uzasadnienie doręcza się przedsiębiorcy. Przedłużenie czasu trwania kontroli nie może naruszać terminów, o których mowa w ust. 1.
 
-4. Przedłużenie czasu trwania kontroli możliwe jest także, jeżeli w toku kontroli zostanie ujawnione zaniżenie zobowiązania podatkowego w wysokości przekraczającej równowartość 10 % kwoty zadeklarowanego zobowiązania podatkowego, jednak nie niższej niż 500 złotych, lub zawyżenie straty w wysokości przekraczającej równowartość 50 % kwoty zadeklarowanej straty, jednak nie niższej niż 2500 złotych, albo w przypadku ujawnienia faktu niezłożenia deklaracji pomimo takiego obowiązku.
+4. Przedłużenie czasu trwania kontroli możliwe jest także, jeżeli w toku kontroli zostanie ujawnione zaniżenie zobowiązania podatkowego w wysokości przekraczającej równowartość 10 % kwoty zadeklarowanego zobowiązania podatkowego, jednak nieniższej niż 500 złotych, lub zawyżenie straty w wysokości przekraczającej równowartość 50 % kwoty zadeklarowanej straty, jednak nieniższej niż 2500 złotych, albo w przypadku ujawnienia faktu niezłożenia deklaracji pomimo takiego obowiązku.
 
 5. Organ kontroli zawiadamia przedsiębiorcę o ujawnionych okolicznościach, o których mowa w ust. 4, jednocześnie wskazując zgromadzony w tym zakresie materiał dowodowy. Uzasadnienie przedłużenia czasu trwania kontroli doręcza się przedsiębiorcy.
 
@@ -705,8 +703,8 @@ source: pdf
 
 1. Organ kontroli może przeprowadzić kontrolę planową przedsiębiorcy, który został przypisany do jednej z kategorii ryzyka, o których mowa w art. 47 ust. 1, w przypadku:
 
-- **1)** niskiego ryzyka – nie częściej niż raz w ciągu 5 lat;
-- **2)** średniego ryzyka – nie częściej niż raz w ciągu 3 lat;
+- **1)** niskiego ryzyka – nieczęściej niż raz w ciągu 5 lat;
+- **2)** średniego ryzyka – nieczęściej niż raz w ciągu 3 lat;
 - **3)** wysokiego ryzyka – tak często, jak to jest konieczne dla zapewnienia skutecznego stosowania odpowiednich przepisów, z uwzględnieniem wysokiego ryzyka wystąpienia nieprawidłowości oraz środków niezbędnych do jego ograniczania.
 
 2. Przepisu ust. 1 nie stosuje się w przypadkach, gdy ratyfikowane umowy międzynarodowe albo bezpośrednio stosowane przepisy prawa Unii Europejskiej, albo przepisy odrębne określają inaczej częstotliwość przeprowadzania kontroli.
@@ -816,7 +814,7 @@ source: pdf
 
 14. W razie przewlekłości czynności kontrolnych, po wydaniu postanowienia, o którym mowa w ust. 9 pkt 1, przedsiębiorca może wnieść do sądu administracyjnego skargę na przewlekłe prowadzenie kontroli. Wniesienie skargi nie powoduje wstrzymania czynności kontrolnych.
 
-15. Do skargi, o której mowa w ust. 14, stosuje się odpowiednio przepisy ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2024 r. poz. 935 i 1685 oraz z 2025 r. poz. 769) dotyczące skargi na przewlekłe prowadzenie postępowania.
+15. Do skargi, o której mowa w ust. 14, stosuje się odpowiednio przepisy ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2026 r. poz. 143 i 846) dotyczące skargi na przewlekłe prowadzenie postępowania.
 
 16. Do postępowań, o których mowa w ust. 6, 7 i 9, w zakresie nieuregulowanym stosuje się przepisy Kodeksu postępowania administracyjnego.
 
@@ -826,19 +824,19 @@ source: pdf
 
 2. Zawiadomione organy niezwłocznie powiadamiają wójta, burmistrza lub prezydenta miasta o podjętych czynnościach.
 
-3. W przypadku braku możliwości zawiadomienia, o którym mowa w ust. 1, wójt, burmistrz lub prezydent miasta może nakazać, w drodze decyzji, wstrzymanie wykonywania działalności gospodarczej na czas niezbędny, nie dłuższy niż 3 dni.
+3. W przypadku braku możliwości zawiadomienia, o którym mowa w ust. 1, wójt, burmistrz lub prezydent miasta może nakazać, w drodze decyzji, wstrzymanie wykonywania działalności gospodarczej na czas niezbędny, niedłuższy niż 3 dni.
 
 4. Decyzja nakazująca wstrzymanie wykonywania działalności gospodarczej w razie stwierdzenia zagrożenia życia lub zdrowia, niebezpieczeństwa powstania szkód majątkowych w znacznych rozmiarach lub bezpośredniego zagrożenia środowiska w wyniku wykonywania tej działalności podlega natychmiastowemu wykonaniu.
 
 **Art. 61.** Przepisów art. 54 i art. 55 nie stosuje się:
 
-- **1)** do działalności przedsiębiorców w zakresie objętym: o nadzorze nad rynkiem finansowym, o Państwowej Inspekcji Sanitarnej (Dz. U. z 2024 r. poz. 416) i ustawy z dnia 25 sierpnia 2006 r. o bezpieczeństwie żywności i żywienia (Dz. U. z 2023 r. poz. 1448), w zakresie dotyczącym bezpieczeństwa żywności,
+- **1)** do działalności przedsiębiorców w zakresie objętym: o nadzorze nad rynkiem finansowym, o Państwowej Inspekcji Sanitarnej (Dz. U. z 2024 r. poz. 416 oraz z 2026 r. poz. 605) i ustawy z dnia 25 sierpnia 2006 r. o bezpieczeństwie żywności i żywienia (Dz. U. z 2026 r. poz. 1399), w zakresie dotyczącym bezpieczeństwa żywności,
     - **a)** nadzorem, o którym mowa w art. 1 ust. 2 ustawy z dnia 21 lipca 2006 r.
     - **b)** nadzorem sanitarnym na podstawie ustawy z dnia 14 marca 1985 r.
     - **c)** nadzorem nad wyrobami na podstawie ustawy z dnia 7 kwietnia 2022 r. o wyrobach medycznych (Dz. U. z 2024 r. poz. 1620);
 
-- **2)** w odniesieniu do kontroli świadczeniodawców przeprowadzanej przez podmiot zobowiązany do finansowania świadczeń opieki zdrowotnej ze środków publicznych na podstawie ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2024 r. poz. 146, z późn. zm. );
-- **3)** do próby technicznej, o której mowa w art. 29d ustawy z dnia 16 lutego 2007 r. o zapasach ropy naftowej, produktów naftowych i gazu ziemnego oraz zasadach postępowania w sytuacjach zagrożenia bezpieczeństwa paliwowego państwa i zakłóceń na rynku naftowym (Dz. U. z 2024 r. poz. 1281 oraz z 2025 r. poz. 1168 i 1303).
+- **2)** w odniesieniu do kontroli świadczeniodawców przeprowadzanej przez podmiot zobowiązany do finansowania świadczeń opieki zdrowotnej ze środków publicznych na podstawie ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2025 r. poz. 1461, z późn. zm. );
+- **3)** do próby technicznej, o której mowa w art. 29d ustawy z dnia 16 lutego 2007 r. o zapasach ropy naftowej, produktów naftowych i gazu ziemnego oraz zasadach postępowania w sytuacjach zagrożenia bezpieczeństwa paliwowego państwa i zakłóceń na rynku naftowym (Dz. U. z 2026 r. poz. 599 i 900).
 
 **Art. 62.**
 
@@ -846,29 +844,29 @@ source: pdf
 
 - **1)** objętym kontrolą związaną z obejmowaniem towarów procedurą celną i powrotnym wywozem dokonywaną w urzędzie celno-skarbowym albo miejscu wyznaczonym lub uznanym przez organ celny, na podstawie przepisów celnych, albo graniczną kontrolą fitosanitarną dokonywaną na podstawie przepisów ustawy z dnia 13 lutego 2020 r. o ochronie roślin przed agrofagami;
 - **1a)** objętym kontrolą środków ochrony roślin wprowadzanych na terytorium Rzeczypospolitej Polskiej na podstawie przepisów ustawy z dnia 8 marca 2013 r. o środkach ochrony roślin – w przypadku gdy kontrolę tę przeprowadza się zgodnie z art. 44 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/625 z dnia 15 marca 2017 r. w sprawie kontroli urzędowych i innych czynności urzędowych przeprowadzanych w celu zapewnienia stosowania prawa żywnościowego i paszowego oraz zasad dotyczących zdrowia i dobrostanu zwierząt, zdrowia roślin i środków ochrony roślin, zmieniającego rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 999/2001, (WE) nr 396/2005, (WE) nr 1069/2009, (WE) nr 1107/2009, (UE) nr 1151/2012, (UE) nr 652/2014, (UE) 2016/429 i (UE) 2016/2031, rozporządzenia Rady (WE) nr 1/2005 i (WE) nr 1099/2009 oraz dyrektywy Rady 98/58/WE, 1999/74/WE, 2007/43/WE, 2008/119/WE i 2008/120/WE, oraz uchylającego rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 854/2004 i (WE) nr 882/2004, dyrektywy Rady 89/608/EWG, 89/662/EWG, 90/425/EWG, 91/496/EWG, 96/23/WE, 96/93/WE i 97/78/WE oraz decyzję Rady 92/438/EWG (rozporządzenie w sprawie kontroli urzędowych);
-- **2)** objętym kontrolą przemieszczających się środków transportu, osób z nich korzystających oraz towarów nimi przewożonych, na podstawie: poz. 18), poz. 1539, 1544 i 1855), poz. 1234),
+- **2)** objętym kontrolą przemieszczających się środków transportu, osób z nich korzystających oraz towarów nimi przewożonych, na podstawie: poz. 18), poz. 1490, 1676, 1795 i 1843 oraz z 2026 r. poz. 875 i 982), poz. 1324),
     - **a)** ustawy z dnia 21 grudnia 2000 r. o żegludze śródlądowej (Dz. U. z 2025 r.
-    - **b)** ustawy z dnia 6 września 2001 r. o transporcie drogowym (Dz. U. z 2024 r.
-    - **c)** ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze (Dz. U. z 2023 r. poz. 2110, z późn. zm. ),
-    - **d)** ustawy z dnia 28 marca 2003 r. o transporcie kolejowym (Dz. U. z 2025 r.
+    - **b)** ustawy z dnia 6 września 2001 r. o transporcie drogowym (Dz. U. z 2025 r.
+    - **c)** ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze (Dz. U. z 2026 r. poz. 1407),
+    - **d)** ustawy z dnia 28 marca 2003 r. o transporcie kolejowym (Dz. U. z 2026 r.
     - **e)** ustawy z dnia 13 lutego 2020 r. o ochronie roślin przed agrofagami,
-    - **f)** ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej (Dz. U. z 2025 r. poz. 1131),
+    - **f)** ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej (Dz. U. z 2025 r. poz. 1131, z późn. zm. ),
     - **g)** przepisów ustawy z dnia 8 marca 2013 r. o środkach ochrony roślin – w przypadku gdy kontrolę tę przeprowadza się zgodnie z art. 10 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/625 z dnia 15 marca 2017 r. w sprawie kontroli urzędowych i innych czynności urzędowych przeprowadzanych w celu zapewnienia stosowania prawa żywnościowego i paszowego oraz zasad dotyczących zdrowia i dobrostanu zwierząt, zdrowia roślin i środków ochrony roślin, zmieniającego rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 999/2001, (WE) nr 396/2005, (WE) nr 1069/2009, (WE) nr 1107/2009, (UE) nr 1151/2012, (UE) nr 652/2014, (UE) 2016/429 i (UE) 2016/2031, rozporządzenia Rady (WE) nr 1/2005 i (WE) nr 1099/2009 oraz dyrektywy Rady 98/58/WE, 1999/74/WE, 2007/43/WE, 2008/119/WE i 2008/120/WE, oraz uchylającego rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 854/2004 i (WE) nr 882/2004, dyrektywy Rady 89/608/EWG, 89/662/EWG, 90/425/EWG, 91/496/EWG, 96/23/WE, 96/93/WE i 97/78/WE oraz decyzję Rady 92/438/EWG (rozporządzenie w sprawie kontroli urzędowych);
 
-- **3)** obejmującym zakup produktów lub usług sprawdzającym rzetelność usługi, na podstawie ustawy z dnia 15 grudnia 2000 r. o Inspekcji Handlowej (Dz. U. z 2025 r. poz. 229);
-- **4)** obejmującym sprzedaż dokonywaną poza punktem stałej lokalizacji (sprzedaż obwoźna i obnośna na targowiskach w rozumieniu art. 15 ust. 2 ustawy z dnia 12 stycznia 1991 r. o podatkach i opłatach lokalnych (Dz. U. z 2025 r. poz. 707).
+- **3)** obejmującym zakup produktów lub usług sprawdzającym rzetelność usługi, na podstawie ustawy z dnia 15 grudnia 2000 r. o Inspekcji Handlowej (Dz. U. z 2026 r. poz. 656);
+- **4)** obejmującym sprzedaż dokonywaną poza punktem stałej lokalizacji (sprzedaż obwoźna i obnośna na targowiskach w rozumieniu art. 15 ust. 2 ustawy z dnia 12 stycznia 1991 r. o podatkach i opłatach lokalnych (Dz. U. z 2025 r. poz. 707 oraz z 2026 r. poz. 1354).
 
 2. Przepisów art. 47–49, art. 51, art. 54–55a i art. 57 nie stosuje się do działalności gospodarczej przedsiębiorców w zakresie objętym nadzorem weterynaryjnym na podstawie:
 
-- **1)** ustawy z dnia 29 stycznia 2004 r. o Inspekcji Weterynaryjnej (Dz. U. z 2024 r. poz. 12);
-- **2)** ustawy z dnia 21 sierpnia 1997 r. o ochronie zwierząt (Dz. U. z 2023 r. poz. 1580);
-- **3)** ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne (Dz. U. z 2025 r. poz. 750, 905 i 924);
+- **1)** ustawy z dnia 29 stycznia 2004 r. o Inspekcji Weterynaryjnej (Dz. U. z 2024 r. poz. 12 oraz z 2025 r. poz. 1795);
+- **2)** ustawy z dnia 21 sierpnia 1997 r. o ochronie zwierząt (Dz. U. z 2023 r. poz. 1580, z 2025 r. poz. 1696 i 1795 oraz z 2026 r. poz. 737, 755 i 1005);
+- **3)** ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne (Dz. U. z 2026 r. poz. 612, 791, 1004 i 1079);
 - **4)** (uchylony)
 - **5)** (uchylony)
 - **6)** ustawy z dnia 21 listopada 2025 r. o zdrowiu zwierząt (Dz. U. poz. 1795);
-- **7)** ustawy z dnia 16 grudnia 2005 r. o produktach pochodzenia zwierzęcego (Dz. U. z 2023 r. poz. 872);
+- **7)** ustawy z dnia 16 grudnia 2005 r. o produktach pochodzenia zwierzęcego (Dz. U. z 2026 r. poz. 981);
 - **8)** ustawy z dnia 22 lipca 2006 r. o paszach (Dz. U. z 2025 r. poz. 320);
-- **9)** ustawy z dnia 15 stycznia 2015 r. o ochronie zwierząt wykorzystywanych do celów naukowych lub edukacyjnych (Dz. U. z 2023 r. poz. 465).
+- **9)** ustawy z dnia 15 stycznia 2015 r. o ochronie zwierząt wykorzystywanych do celów naukowych lub edukacyjnych (Dz. U. z 2023 r. poz. 465 oraz z 2025 r. poz. 1795).
 
 **Art. 63.**
 
@@ -889,7 +887,7 @@ source: pdf
 
 **Art. 65.** Przepisów niniejszego rozdziału nie stosuje się do kontroli:
 
-- **1)** prowadzonej na podstawie ustawy z dnia 29 listopada 2000 r. – Prawo atomowe (Dz. U. z 2024 r. poz. 1277, 1897 i 1907);
+- **1)** prowadzonej na podstawie ustawy z dnia 29 listopada 2000 r. – Prawo atomowe (Dz. U. z 2026 r. poz. 1 i 1097);
 - **2)** celno-skarbowej prowadzonej w trybie określonym w dziale V rozdziale 1 ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej;
 - **3)** prowadzonej na podstawie ustawy z dnia 20 lipca 1991 r. o Inspekcji Ochrony Środowiska w zakresie gospodarki odpadami.
 
@@ -930,7 +928,7 @@ source: pdf
 
 **Art. 68b.**
 
-1. W przedkładanych Sejmowi projektach ustaw, które określają zasady podejmowania, wykonywania lub zakończenia działalności gospodarczej, termin wejścia w życie przepisów, z których wynika zwiększenie obciążeń regulacyjnych dla przedsiębiorców, wyznacza się na dzień przypadający nie wcześniej niż po upływie 6 miesięcy od dnia ogłoszenia.
+1. W przedkładanych Sejmowi projektach ustaw, które określają zasady podejmowania, wykonywania lub zakończenia działalności gospodarczej, termin wejścia w życie przepisów, z których wynika zwiększenie obciążeń regulacyjnych dla przedsiębiorców, wyznacza się na dzień przypadający niewcześniej niż po upływie 6 miesięcy od dnia ogłoszenia.
 
 2. Odstąpienie od zasady wyznaczania terminu wejścia w życie określonej w ust. 1 może nastąpić, jeżeli:
 
@@ -960,10 +958,10 @@ source: pdf
 
 4. Minister właściwy do spraw gospodarki przekazuje informacje przedłożone mu przez ministrów kierujących działami administracji rządowej zgodnie z ust. 1:
 
-- **1)** Radzie Dialogu Społecznego, o której mowa w ustawie z dnia 24 lipca 2015 r. o Radzie Dialogu Społecznego i innych instytucjach dialogu społecznego (Dz. U. z 2018 r. poz. 2232, z późn. zm. ),
-- **2)** Radzie Legislacyjnej, o której mowa w ustawie z dnia 8 sierpnia 1996 r. o Radzie Ministrów (Dz. U. z 2025 r. poz. 780),
-- **3)** Radzie Działalności Pożytku Publicznego, o której mowa w ustawie z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2025 r. poz. 1338),
-- **4)** Rzecznikowi Małych i Średnich Przedsiębiorców – wskazując termin do wyrażenia opinii nie krótszy niż 30 dni od dnia przekazania informacji.
+- **1)** Radzie Dialogu Społecznego, o której mowa w ustawie z dnia 24 lipca 2015 r. o Radzie Dialogu Społecznego i innych instytucjach dialogu społecznego (Dz. U. z 2026 r. poz. 836),
+- **2)** Radzie Legislacyjnej, o której mowa w ustawie z dnia 8 sierpnia 1996 r. o Radzie Ministrów (Dz. U. z 2025 r. poz. 780 oraz z 2026 r. poz. 160),
+- **3)** Radzie Działalności Pożytku Publicznego, o której mowa w ustawie z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2025 r. poz. 1338 oraz z 2026 r. poz. 1040),
+- **4)** Rzecznikowi Małych i Średnich Przedsiębiorców – wskazując termin do wyrażenia opinii niekrótszy niż 30 dni od dnia przekazania informacji.
 
 5. Minister właściwy do spraw gospodarki zajmuje stanowisko wobec opinii, o których mowa w ust. 4.
 
@@ -992,7 +990,7 @@ source: pdf
 
 5. Minister właściwy do spraw gospodarki przedstawia Sejmowi i Senatowi przyjęty przez Radę Ministrów program regulacyjny oraz koordynuje jego realizację.
 
-**Art. 71b.** Do programu regulacyjnego, o którym mowa w art. 71a, nie stosuje się ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju (Dz. U. z 2025 r. poz. 198).
+**Art. 71b.** Do programu regulacyjnego, o którym mowa w art. 71a, nie stosuje się ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju (Dz. U. z 2026 r. poz. 1366).
 
 #### Rozdział 7 Przepis końcowy
 

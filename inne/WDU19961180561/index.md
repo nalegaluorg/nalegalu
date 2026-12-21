@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1996-08-30 |
 | Data wydania | 1996-10-07 |
-| Ostatnia zmiana | 2026-06-29 |
+| Ostatnia zmiana | 2026-12-15 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19961180561) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1996/561/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne
@@ -393,7 +393,7 @@ source: pdf
 
 4. (uchylony) 4a. Minister właściwy do spraw finansów publicznych może przekazywać, w terminie do dnia 31 stycznia każdego roku, z Funduszu, o którym mowa w ust. 1, na przychody budżetu państwa, nadwyżkę stanowiącą różnicę między przychodami tego Funduszu uzyskanymi w poprzednim roku budżetowym a sumą wydatków poniesionych w poprzednim roku budżetowym oraz planowanych do poniesienia w danym roku budżetowym na cele, o których mowa w ust. 1.
 
-4b. (uchylony) 4c. (uchylony) 4d. (uchylony) 4d . Środki Funduszu, o którym mowa w ust. 1, mogą być przeznaczone na udzielanie przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych pożyczek na rzecz:
+4b. (uchylony) 4c. (uchylony) 4d. (uchylony) 4d . [Środki Funduszu, o którym mowa w ust. 1, mogą być przeznaczone na udzielanie przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych pożyczek na rzecz:] <Środki Funduszu, o którym mowa w ust. 1, mogą być, po uzyskaniu uprzedniej zgody dysponenta tego Funduszu, przeznaczone na udzielanie przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych pożyczek na rzecz:>
 
 - **1)** spółek z udziałem Skarbu Państwa lub państwowej osoby prawnej, w których ponad połowa akcji albo udziałów należy do Skarbu Państwa lub innych państwowych osób prawnych;
 - **2)** przedsiębiorców, w stosunku do których osoby, o których mowa w pkt 1, są przedsiębiorcami dominującymi, w rozumieniu art. 4 pkt 3 ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów.
@@ -414,9 +414,7 @@ source: pdf
 
 - **1)** wypłaty odszkodowań, o których mowa w ust. 1 pkt 1 i 2, 1a) wypłaty odszkodowań lub zadośćuczynień, o których mowa w ust. 1 pkt 2a,
 - **2)** udzielania dotacji, o których mowa w ust. 1 pkt 3,
-- **3)** udzielania pożyczek, o których mowa w ust. 4d – mając na względzie potrzebę zapewnienia prawidłowej gospodarki finansowej Funduszu, o którym mowa w ust. 1, oraz ochronę interesów Skarbu Państwa.
-
-7. Z przychodów uzyskanych z prywatyzacji przeznacza się, na zasadach i w trybie określonym w ustawie z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291 oraz z 2026 r. poz. 635 i 680) środki na rachunek rezerw poręczeniowych i gwarancyjnych Skarbu Państwa.
+- **3)** udzielania pożyczek, o których mowa w ust. 4d – mając na względzie potrzebę zapewnienia prawidłowej gospodarki finansowej Funduszu, o którym mowa w ust. 1, oraz ochronę interesów Skarbu Państwa. [7. Z przychodów uzyskanych z prywatyzacji przeznacza się, na zasadach i w trybie określonym w ustawie z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291 oraz z 2026 r. poz. 635 i 680) środki na rachunek rezerw poręczeniowych i gwarancyjnych Skarbu Państwa.]
 
 8. (uchylony)
 
@@ -523,20 +521,17 @@ source: pdf
 
 1a. W roku 2025 obejmowanie akcji przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, może być dokonywane poprzez konwersję wierzytelności Funduszu, o którym mowa w art. 56 ust. 1, z tytułu udzielonych pożyczek, o których mowa w art. 56 ust. 4d .
 
-1b. W roku 2026 środki Funduszu, o którym mowa w art. 56 ust. 1, mogą być, po uzyskaniu uprzedniej zgody dysponenta Funduszu, przeznaczane na obejmowanie przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, akcji w spółkach, z zastrzeżeniem że środki finansowe uzyskane przez spółki z tytułu tego objęcia będą przeznaczone na wzmocnienie potencjału militarnego lub bezpieczeństwa energetycznego, żywnościowego lub zdrowotnego.
+1b. W roku 2026 środki Funduszu, o którym mowa w art. 56 ust. 1, mogą być, po uzyskaniu uprzedniej zgody dysponenta Funduszu, przeznaczane na obejmowanie przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, akcji w spółkach, z zastrzeżeniem że środki finansowe uzyskane przez spółki z tytułu tego objęcia będą przeznaczone na wzmocnienie potencjału militarnego lub bezpieczeństwa energetycznego, żywnościowego lub zdrowotnego. <1c. W latach 2027–2030 środki Funduszu, o którym mowa w art. 56 ust. 1, mogą być, po uzyskaniu uprzedniej zgody dysponenta tego Funduszu, przeznaczane na obejmowanie przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, akcji w spółkach, z zastrzeżeniem że środki finansowe uzyskane przez spółki z tytułu tego objęcia będą przeznaczone na wzmocnienie potencjału militarnego lub bezpieczeństwa energetycznego, żywnościowego lub zdrowotnego.>
 
 2. Do nabywania lub obejmowania akcji przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, na podstawie ust. 1, stosuje się przepisy art. 9a i art. 9b ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym.
 
-2a. Do obejmowania akcji przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, na podstawie ust. 1b stosuje się przepisy art. 9b ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym.
+2a. Do obejmowania akcji przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, na podstawie ust. 1b stosuje się przepisy art. 9b ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym. <2b. Do obejmowania akcji przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, na podstawie ust. 1c stosuje się przepisy art. 9b ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym.> 3. Na rachunku Funduszu, o którym mowa w art. 56 ust. 1, gromadzi się: [1) całość przychodów z tytułu zbycia akcji nabytych, na podstawie ust. 1 oraz 5, ze środków Funduszu, o którym mowa w art. 56 ust. 1;] <1) całość przychodów z tytułu zbycia akcji nabytych lub objętych, na podstawie ust. 1–1c oraz 5, ze środków Funduszu, o którym mowa w art. 56 ust. 1;> [2) dochody uzyskane z tytułu posiadania akcji nabytych, na podstawie ust. 1 oraz 5, ze środków Funduszu, o którym mowa w art. 56 ust. 1.]
 
-3. Na rachunku Funduszu, o którym mowa w art. 56 ust. 1, gromadzi się:
-
-- **1)** całość przychodów z tytułu zbycia akcji nabytych, na podstawie ust. 1 oraz 5, ze środków Funduszu, o którym mowa w art. 56 ust. 1;
-- **2)** dochody uzyskane z tytułu posiadania akcji nabytych, na podstawie ust. 1 oraz 5, ze środków Funduszu, o którym mowa w art. 56 ust. 1.
+- **2)** dochody uzyskane z tytułu posiadania akcji nabytych lub objętych, na podstawie ust. 1–1c oraz 5, ze środków Funduszu, o którym mowa w art. 56 ust. 1.
 
 4. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, szczegółowy sposób postępowania w zakresie nabywania lub obejmowania przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, akcji, na podstawie ust. 1, mając na względzie potrzebę zapewnienia prawidłowej gospodarki finansowej Funduszu, o którym mowa w art. 56 ust. 1, oraz ochronę interesów Skarbu Państwa.
 
-4a. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, szczegółowy sposób postępowania w zakresie obejmowania przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, akcji na podstawie ust. 1b, mając na względzie potrzebę zapewnienia prawidłowej gospodarki finansowej Funduszu, o którym mowa w art. 56 ust. 1, oraz ochronę interesów Skarbu Państwa.
+4a. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, szczegółowy sposób postępowania w zakresie obejmowania przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, akcji na podstawie ust. 1b, mając na względzie potrzebę zapewnienia prawidłowej gospodarki finansowej Funduszu, o którym mowa w art. 56 ust. 1, oraz ochronę interesów Skarbu Państwa. <4b. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, szczegółowy sposób postępowania w zakresie obejmowania przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, akcji na podstawie ust. 1c, mając na względzie potrzebę zapewnienia prawidłowej gospodarki finansowej Funduszu, o którym mowa w art. 56 ust. 1, oraz ochronę interesów Skarbu Państwa.>
 
 5. Niezależnie od przepisów zawartych w ust. 1, w 2020 r. środki Funduszu, o którym mowa w art. 56 ust. 1, mogą zostać przeznaczone na objęcie przez Skarb Państwa, reprezentowany przez ministra właściwego do spraw aktywów państwowych, akcji w spółce Agencja Rozwoju Przemysłu S.A.
 
@@ -550,7 +545,7 @@ source: pdf
 
 10. Zmiany planu finansowego Funduszu, o którym mowa w art. 56 ust. 1, mogą być dokonywane w roku 2020 mimo niespełnienia wymogów określonych w art. 29 ust. 10–12 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych.
 
-11. W latach 2021–2024 w planie finansowym Funduszu, o którym mowa w art. 56 ust. 1, mogą być dokonywane zmiany mimo niespełnienia wymogów określonych w art. 29 ust. 12 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych.
+11. W latach 2021–2024 w planie finansowym Funduszu, o którym mowa w art. 56 ust. 1, mogą być dokonywane zmiany mimo niespełnienia wymogów określonych w art. 29 ust. 12 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych. <12. Koszty związane z operacjami na skarbowych papierach wartościowych posiadanych przez Fundusz, o którym mowa w art. 56 ust. 1, w tym z prowadzeniem rachunku papierów wartościowych, są pokrywane ze środków tego Funduszu.>
 
 **Art. 70.** (pominięty)
 

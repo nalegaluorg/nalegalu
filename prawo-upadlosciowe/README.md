@@ -20,6 +20,6 @@ Akty prawne z dziedziny: **Prawo upadłościowe**.
 | [WDU20080960606](WDU20080960606/index.md) | Ustawa z dnia 11 kwietnia 2008 r. o zmianie ustawy o państwowym przedsiębio | Ustawa | obowiązujący |  |
 | [WDU20050940785](WDU20050940785/index.md) | Ustawa z dnia 15 kwietnia 2005 r. o zmianie ustawy - Prawo upadłościowe i n | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20030600535](WDU20030600535/index.md) | Ustawa z dnia 28 lutego 2003 r. Prawo upadłościowe | Ustawa | akt posiada tekst jednolity | [tak](WDU20030600535/orzecznictwo.md) |
-| [WDU19960430189](WDU19960430189/index.md) | Ustawa z dnia 1 marca 1996 r. o zmianie Kodeksu postępowania cywilnego, roz | Ustawa | obowiązujący |  |
+| [WDU19960430189](WDU19960430189/index.md) | Ustawa z dnia 1 marca 1996 r. o zmianie Kodeksu postępowania cywilnego, roz | Ustawa | obowiązujący | [tak](WDU19960430189/orzecznictwo.md) |
 
 *15 aktów • [← Powrót do spisu głównego](../README.md)*

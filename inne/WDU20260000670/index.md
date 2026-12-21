@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 15 maja 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko
 
+*USTAWA z dnia 3 października 2008 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2026 poz. 670 |
@@ -22,25 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-05-15 |
 | Data wydania | 2026-05-22 |
-| Ostatnia zmiana | 2026-05-25 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000670) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/670/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2024 r. poz. 1112), z uwzględnieniem stanu prawnego na dzień 13 maja 2026 r. oraz zmian wprowadzonych:
-1) ustawą z dnia 7 lipca 2023 r. o zmianie ustawy o planowaniu i zagospodarowaniu przestrzennym oraz niektórych innych ustaw (Dz. U. poz. 1688, z 2024 r. poz. 1824 oraz z 2025 r. poz. 527);
-2) ustawą z dnia 13 lipca 2023 r. o zmianie ustawy o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko oraz niektórych innych ustaw (Dz. U. poz. 1890 oraz z 2025 r. poz. 527);
-3) ustawą z dnia 21 listopada 2024 r. o zmianie ustawy – Prawo energetyczne oraz niektórych innych ustaw (Dz. U.
-poz. 1881);
-4) ustawą z dnia 27 listopada 2024 r. o zmianie ustawy – Prawo ochrony środowiska oraz niektórych innych ustaw (Dz. U.
-poz. 1940);
-5) ustawą z dnia 9 października 2025 r. o zmianie ustawy o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych oraz niektórych innych ustaw (Dz. U. poz. 1535).
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje:
-1) art. 78 ustawy z dnia 7 lipca 2023 r. o zmianie ustawy o planowaniu i zagospodarowaniu przestrzennym oraz niektórych innych ustaw (Dz. U. poz. 1688, z 2024 r. poz. 1824 oraz z 2025 r. poz. 527), który stanowi: „ Art. 78. Ustawa wchodzi w życie po upływie 30 dni od dnia ogłoszenia, z wyjątkiem: 1) (uchylony) 2) art. 1 pkt 60 i art. 62, które wchodzą w życie z dniem 1 stycznia 2026 r.; 3) art. 1 pkt 10 w zakresie art. 8f i art. 8g ust. 3 i 4, pkt 12 w zakresie art. 13b pkt 1 i art. 13i ust. 3 pkt 4, 7 i 11, pkt 17 lit. d, g i lit. k w zakresie pkt 13c, pkt 25 w zakresie art. 27b ust. 4 pkt 3 i 7, pkt 29 lit. b, pkt 38 lit. b tiret drugie, tiret trzecie w zakresie pkt 7b i tiret piąte w zakresie pkt 11, pkt 39 w zakresie art. 37eb ust. 4 pkt 1 i art. 37ec ust. 2 pkt 3 i 8, pkt 45 lit. a tiret drugie i trzecie oraz tiret szóste w zakresie pkt 7, pkt 47 lit. a tiret czwarte i szóste, pkt 53, pkt 62 lit. b, lit. e w zakresie ust. 3b i lit. f, pkt 63 i 64, art. 6 pkt 1 lit. a i b, art. 11–13, art. 14 pkt 2 lit. b, art. 16 pkt 3, art. 22 pkt 1 i 3, art. 27 pkt 4–9, art. 37 pkt 2 lit. d w zakresie ust. 8 i 9, art. 39 pkt 2, art. 41 pkt 1 w zakresie pkt 4a, art. 43 pkt 1, 3, 5 i 10, pkt 11 lit. b i pkt 13 lit. a w zakresie ust. 1, art. 54, art. 56 ust. 2, art. 67 ust. 3 pkt 3 i art. 75–77, które wchodzą w życie z dniem 1 lipca 2026 r.”;
-2) art. 25 ustawy z dnia 13 lipca 2023 r. o zmianie ustawy o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko oraz niektórych innych ustaw (Dz. U. poz. 1890 oraz z 2025 r. poz. 527), który stanowi: „ Art. 25. Przepisy art. 59a ust. 4 pkt 13 oraz art. 103c ust. 11 pkt 2 lit. i ustawy zmienianej w art. 1 tracą moc z dniem 1 lipca 2026 r.”;
-3) art. 19 ustawy z dnia 21 listopada 2024 r. o zmianie ustawy – Prawo energetyczne oraz niektórych innych ustaw (Dz. U. poz. 1881), który stanowi: „ Art. 19. Ustawa wchodzi w życie po upływie miesiąca od dnia ogłoszenia, z wyjątkiem art. 1 pkt 20 lit. a tiret drugie w zakresie, w jakim dotyczy dziesięcioletniego planu rozwoju sieci wodorowej o zasięgu unijnym, który wchodzi w życie z dniem 1 stycznia 2027 r.”;
-4) art. 34 ustawy z dnia 27 listopada 2024 r. o zmianie ustawy – Prawo ochrony środowiska oraz niektórych innych ustaw (Dz. U. poz. 1940), który stanowi: „ Art. 34. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia, z wyjątkiem art. 1 pkt 4 w zakresie art. 18b ust. 2, który wchodzi w życie z dniem 1 lipca 2025 r.”;
-5) art. 32 ustawy z dnia 9 października 2025 r. o zmianie ustawy o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych oraz niektórych innych ustaw (Dz. U. poz. 1535), który stanowi: „ Art. 32. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia, z wyjątkiem: 1) art. 1 pkt 15 lit. d–f, które wchodzą w życie z dniem następującym po dniu ogłoszenia; 2) art. 11 pkt 2 i 3, które wchodzą w życie z dniem 30 grudnia 2025 r.; 3) art. 3, który wchodzi w życie z dniem 1 stycznia 2026 r.; 4) art. 11 pkt 1, który wchodzi w życie z dniem 20 października 2026 r.”. Marszałek Sejmu: W. Czarzasty
-USTAWA z dnia 3 października 2008 r.
-o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko
 
 ### DZIAŁ I Przepisy ogólne
 
@@ -82,10 +67,10 @@ o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeńst
     - **b)** uzyskanie wymaganych ustawą opinii i uzgodnień,
     - **c)** zapewnienie możliwości udziału społeczeństwa w postępowaniu;
 
-- **9)** organie administracji – rozumie się przez to: poz. 1531);
+- **9)** organie administracji – rozumie się przez to: o Centralnym Porcie Komunikacyjnym (Dz. U. z 2024 r. poz. 1747 oraz z 2025 r. poz. 1531);
     - **a)** ministrów, centralne organy administracji rządowej, wojewodów, działające w ich lub we własnym imieniu inne terenowe organy administracji rządowej, organy jednostek samorządu terytorialnego,
     - **b)** inne podmioty wykonujące zadania publiczne dotyczące środowiska i jego ochrony,
-    - **c)** Pełnomocnika Rządu do spraw Centralnego Portu Komunikacyjnego – w zakresie określonym w art. 5 pkt 8 ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym (Dz. U. z 2024 r. poz. 1747 oraz z 2025 r.
+    - **c)** Pełnomocnika Rządu do spraw Centralnego Portu Komunikacyjnego – w zakresie określonym w art. 5 pkt 8 ustawy z dnia 10 maja 2018 r.
 
 - **10)** organizacji ekologicznej – rozumie się przez to organizację społeczną, której statutowym celem jest ochrona środowiska;
 - **11)** podaniu informacji do publicznej wiadomości – rozumie się przez to:
@@ -281,7 +266,7 @@ o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeńst
 - **6)** o dokumentach, o których mowa w art. 46 i 47, wraz z podsumowaniem, o którym mowa w art. 55 ust. 3, po ich przyjęciu;
 - **7)** o prognozach oddziaływania na środowisko;
 - **8)** o postanowieniach, o których mowa w art. 63 ust. 1;
-- **9)** o wnioskach o wydanie decyzji i o decyzjach o środowiskowych uwarunkowaniach;
+- **9)** o wnioskach o wydanie decyzji o środowiskowych uwarunkowaniach i o decyzjach o środowiskowych uwarunkowaniach oraz o wnioskach o zmianę decyzji o środowiskowych uwarunkowaniach w trybie art. 72a i o zmienionych w tym trybie decyzjach;
 - **10)** o wnioskach o wydanie decyzji i o decyzjach, o których mowa w art. 72 ust. 1, wydawanych dla przedsięwzięć mogących znacząco oddziaływać na środowisko;
 - **11)** o postanowieniach, o których mowa w art. 79 ust. 2;
 - **12)** o postanowieniach, o których mowa w art. 90 ust. 1;
@@ -331,7 +316,7 @@ o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeńst
     - **a)** o zezwoleniach wydanych na podstawie art. 8 ust. 1–3 tej ustawy,
     - **b)** zawarte w Centralnym Rejestrze Danych o Inwazyjnych Gatunkach Obcych;
 
-- **25)** z zakresu ustawy z dnia 14 grudnia 2012 r. o odpadach o:
+- **25)** z zakresu ustawy z dnia 14 grudnia 2012 r. o odpadach o: o odpadach;
     - **a)** zezwoleniach na zbieranie odpadów, zezwoleniach na przetwarzanie odpadów oraz zezwoleniach na zbieranie i przetwarzanie odpadów,
     - **b)** zezwoleniach na zbieranie zakaźnych odpadów medycznych lub zakaźnych odpadów weterynaryjnych,
     - **c)** decyzjach zatwierdzających zmianę klasyfikacji odpadów niebezpiecznych na odpady inne niż niebezpieczne oraz decyzjach o wyrażeniu sprzeciwu,
@@ -346,11 +331,11 @@ o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeńst
     - **l)** zgodach na wydobywanie odpadów,
     - **m)** decyzjach wyrażających zgodę na zamknięcie składowiska odpadów,
     - **n)** decyzjach o zamknięciu składowiska odpadów lub jego wydzielonej części,
-    - **o)** decyzjach o przeniesienie praw i obowiązków wynikających z decyzji, o których mowa w art. 151 ust. 1 ustawy z dnia 14 grudnia 2012 r. o odpadach;
+    - **o)** decyzjach o przeniesienie praw i obowiązków wynikających z decyzji, o których mowa w art. 151 ust. 1 ustawy z dnia 14 grudnia 2012 r.
 
 - **26)** (uchylony)
 - **27)** z zakresu ustawy z dnia 13 września 1996 r. o utrzymaniu czystości i porządku w gminach (Dz. U. z 2025 r. poz. 733) – o wnioskach o wpis do rejestru działalności regulowanej w zakresie odbierania odpadów komunalnych od właścicieli nieruchomości i o wpisach do tego rejestru;
-- **28)** z zakresu ustawy z dnia 20 lipca 2017 r. – Prawo wodne (Dz. U. z 2025 r. poz. 960 i 1535 oraz z 2026 r. poz. 445 i 605) o: o ochronie przyrody;
+- **28)** z zakresu ustawy z dnia 20 lipca 2017 r. – Prawo wodne (Dz. U. z 2025 r. poz. 960 i 1535 oraz z 2026 r. poz. 445 i 605) o:
     - **a)** wnioskach o wydanie pozwolenia i o pozwoleniach wodnoprawnych na pobór wód,
     - **b)** decyzjach nakazujących usunięcie drzew i krzewów,
     - **c)** wstępnej ocenie stanu środowiska wód morskich,
@@ -358,7 +343,7 @@ o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeńst
     - **e)** programie monitoringu wód morskich,
     - **f)** programie ochrony wód morskich,
     - **g)** wystąpieniach, o których mowa w art. 147 tej ustawy,
-    - **h)** obszarach wód morskich objętych formami ochrony przyrody w rozumieniu ustawy z dnia 16 kwietnia 2004 r.
+    - **h)** obszarach wód morskich objętych formami ochrony przyrody w rozumieniu ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody;
 
 - **29)** z zakresu ustawy z dnia 20 lipca 1991 r. o Inspekcji Ochrony Środowiska (Dz. U. z 2024 r. poz. 425 oraz z 2025 r. poz. 1863) – o rejestrach poważnych awarii;
 - **30)** o rejestrach, o których mowa w art. 6b, art. 15v, art. 34, art. 40, art. 50 i art. 50a ustawy z dnia 22 czerwca 2001 r. o mikroorganizmach i organizmach genetycznie zmodyfikowanych (Dz. U. z 2022 r. poz. 546);
@@ -368,7 +353,7 @@ o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeńst
     - **a)** decyzjach odmawiających uwzględnienia sprzeciwu, o których mowa w art. 10 ust. 8 tej ustawy,
     - **b)** zezwoleniach, o których mowa w art. 51 tej ustawy,
     - **c)** decyzjach, o których mowa w art. 87 ust. 5 i art. 88 ust. 2 tej ustawy,
-    - **d)** raportach na temat wielkości emisji z instalacji lub operacji lotniczych, o których mowa w art. 80 ust. 3 i art. 86 ust. 10 tej ustawy,
+    - **d)** raportach na temat wielkości emisji, o których mowa w art. 80 ust. 3 i art. 86 ust. 10 tej ustawy,
     - **e)** sprawozdaniach z weryfikacji, o których mowa w art. 84 ust. 1 tej ustawy,
     - **f)** decyzjach o wymierzeniu kary pieniężnej, o których mowa w art. 102 ust. 1, art. 103 ust. 1–3, art. 104 ust. 1 i art. 105 tej ustawy;
 
@@ -742,9 +727,9 @@ o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeńst
     - **b)** prawdopodobieństwo wystąpienia oddziaływań skumulowanych lub transgranicznych,
     - **c)** prawdopodobieństwo wystąpienia ryzyka dla zdrowia ludzi lub zagrożenia dla środowiska;
 
-- **3)** cechy obszaru objętego oddziaływaniem na środowisko, w szczególności:
+- **3)** cechy obszaru objętego oddziaływaniem na środowisko, w szczególności: o ochronie przyrody oraz obszary podlegające ochronie zgodnie z prawem międzynarodowym.
     - **a)** obszary o szczególnych właściwościach naturalnych lub posiadające znaczenie dla dziedzictwa kulturowego, wrażliwe na oddziaływania, istniejące przekroczenia standardów jakości środowiska lub intensywne wykorzystywanie terenu,
-    - **b)** formy ochrony przyrody w rozumieniu ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody oraz obszary podlegające ochronie zgodnie z prawem międzynarodowym.
+    - **b)** formy ochrony przyrody w rozumieniu ustawy z dnia 16 kwietnia 2004 r.
 
 **Art. 50.** (uchylony)
 
@@ -818,7 +803,9 @@ o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeńst
 
 1. Organ opracowujący projekt, o którym mowa w art. 46 lub art. 47 ust. 1, bierze pod uwagę ustalenia zawarte w prognozie oddziaływania na środowisko, opinie organów, o których mowa w art. 57 i art. 58, oraz rozpatruje uwagi i wnioski zgłoszone w związku z udziałem społeczeństwa.
 
-2. Projekt, o którym mowa w art. 46 i art. 47 ust. 1, nie może zostać przyjęty, o ile nie zachodzą przesłanki, o których mowa w art. 34 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody, jeżeli ze strategicznej oceny oddziaływania na środowisko wynika, że może on znacząco negatywnie oddziaływać na obszar Natura 2000.
+2. Projekt, o którym mowa w art. 46 i art. 47 ust. 1, nie może zostać przyjęty, o ile nie zachodzą przesłanki, o których mowa w art. 34 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody, jeżeli ze strategicznej oceny oddziaływania na środowisko wynika, że może on znacząco negatywnie oddziaływać na obszar Natura
+
+2000.
 
 3. Do przyjętego dokumentu załącza się pisemne podsumowanie zawierające uzasadnienie wyboru przyjętego dokumentu w odniesieniu do rozpatrywanych rozwiązań alternatywnych, a także informację, w jaki sposób zostały wzięte pod uwagę i w jakim zakresie zostały uwzględnione:
 
@@ -910,7 +897,6 @@ o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeńst
 - **10)** strategicznej inwestycji w zakresie sieci przesyłowej oraz inwestycji towarzyszącej realizowanych na podstawie ustawy z dnia 24 lipca 2015 r. o przygotowaniu i realizacji strategicznych inwestycji w zakresie sieci przesyłowych (Dz. U. z 2024 r. poz. 1199),
 - **11)** inwestycji w zakresie infrastruktury dostępowej realizowanej na podstawie ustawy z dnia 24 lutego 2017 r. o inwestycjach w zakresie budowy drogi wodnej łączącej Zalew Wiślany z Zatoką Gdańską (Dz. U. z 2024 r. poz. 285),
 - **12)** Inwestycji lub Inwestycji Towarzyszącej realizowanych na podstawie ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym,
-- **13)** inwestycji mieszkaniowej oraz inwestycji towarzyszących realizowanych na podstawie ustawy z dnia 5 lipca 2018 r. o ułatwieniach w przygotowaniu i realizacji inwestycji mieszkaniowych oraz inwestycji towarzyszących (Dz. U. z 2025 r. poz. 1754),
 - **13)** (utracił moc)
 - **14)** strategicznej inwestycji w sektorze naftowym,
 - **15)** inwestycji w zakresie budowy Muzeum Westerplatte i Wojny 1939 – Oddziału Muzeum II Wojny Światowej w Gdańsku realizowanych na podstawie ustawy z dnia 19 lipca 2019 r. o inwestycjach w zakresie budowy Muzeum Westerplatte i Wojny 1939 – Oddziału Muzeum II Wojny Światowej w Gdańsku (Dz. U. z 2024 r. poz. 100),
@@ -923,7 +909,9 @@ o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeńst
 - **22)** inwestycji w zakresie infrastruktury portowej w rozumieniu ustawy z dnia 20 grudnia 1996 r. o portach i przystaniach morskich (Dz. U. z 2023 r. poz. 1796 oraz z 2026 r. poz. 176) przeznaczonej do obsługi budowy i eksploatacji morskich farm wiatrowych w rozumieniu ustawy z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych (Dz. U. z 2025 r. poz. 498 i 1535 oraz z 2026 r. poz. 516),
 - **23)** inwestycji w zakresie zespołów urządzeń służących do wyprowadzenia mocy w rozumieniu ustawy z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych – zwanych dalej „inwestycjami strategicznymi”.
 
-5. Przepisów ust. 1 i ust. 3 pkt 1 nie stosuje się również do urządzeń infrastruktury technicznej objętych pracami budowlanymi w celu usunięcia kolizji z planowaną do realizacji inwestycją strategiczną.
+5. Przepisów ust. 1 i ust. 3 pkt 1 nie stosuje się również do urządzeń infrastruktury technicznej objętych pracami budowlanymi w celu usunięcia kolizji z planowaną do realizacji inwestycją strategiczną. <6. W postępowaniu w sprawie wydania decyzji o środowiskowych uwarunkowaniach dla przedsięwzięcia, co do którego obowiązujący miejscowy plan zagospodarowania przestrzennego nie przewiduje możliwości jego lokalizacji, przepisów ust. 1 i 3 nie stosuje się w przypadku przedłożenia uchwały o przystąpieniu do sporządzania albo zmiany miejscowego planu zagospodarowania przestrzennego albo uchwały o wyrażeniu zgody na przystąpienie do sporządzenia zintegrowanego planu inwestycyjnego, o których mowa w ustawie z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym.
+
+7. W przypadku, o którym mowa w ust. 6, postępowanie w sprawie wydania decyzji o środowiskowych uwarunkowaniach umarza się, jeżeli wnioskodawca w terminie 5 lat od dnia wszczęcia tego postępowania nie przedłoży wypisu i wyrysu z miejscowego planu zagospodarowania przestrzennego.
 
 **Art. 60.** Rada Ministrów, uwzględniając możliwe oddziaływanie na środowisko przedsięwzięć oraz uwarunkowania, o których mowa w art. 63 ust. 1, określi, w drodze rozporządzenia:
 
@@ -1034,9 +1022,10 @@ o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeńst
 
 4. W postanowieniu, o którym mowa w ust. 1, organ określa jednocześnie zakres raportu o oddziaływaniu przedsięwzięcia na środowisko. W tym przypadku stosuje się przepisy art. 68.
 
-5. W przypadku, o którym mowa w ust. 1, organ wydaje postanowienie o zawieszeniu postępowania w sprawie wydania decyzji o środowiskowych uwarunkowaniach do czasu przedłożenia przez wnioskodawcę raportu o oddziaływaniu przedsięwzięcia na środowisko.
+5. W przypadku, o którym mowa w ust. 1, organ wydaje postanowienie o zawieszeniu postępowania w sprawie wydania decyzji o środowiskowych uwarunkowaniach do czasu przedłożenia przez wnioskodawcę raportu o oddziaływaniu przedsięwzięcia na środowisko. [5a. Jeżeli w terminie 3 lat od dnia zawieszenia postępowania, o którym mowa w ust. 5, strona nie złoży raportu o oddziaływaniu przedsięwzięcia na środowisko, żądanie wszczęcia postępowania w sprawie wydania decyzji o środowiskowych uwarunkowaniach uważa się za wycofane.] <5a. Żądanie wszczęcia postępowania w sprawie wydania decyzji o środowiskowych uwarunkowaniach uważa się za wycofane, jeżeli strona nie złoży raportu o oddziaływaniu przedsięwzięcia na środowisko w terminie:
 
-5a. Jeżeli w terminie 3 lat od dnia zawieszenia postępowania, o którym mowa w ust. 5, strona nie złoży raportu o oddziaływaniu przedsięwzięcia na środowisko, żądanie wszczęcia postępowania w sprawie wydania decyzji o środowiskowych uwarunkowaniach uważa się za wycofane.
+- **1)** 3 lat od dnia zawieszenia postępowania, o którym mowa w ust. 5;
+- **2)** 5 lat od dnia zawieszenia postępowania, o którym mowa w ust. 5 – w przypadku, o którym mowa w art. 59a ust. 6.
 
 6. Na postanowienie, o którym mowa w ust. 5, nie przysługuje zażalenie.
 
@@ -1045,7 +1034,6 @@ o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeńst
 1. Postanowienie, o którym mowa w art. 63 ust. 1, wydaje się po zasięgnięciu opinii:
 
 - **1)** regionalnego dyrektora ochrony środowiska;
-- **2)** organu, o którym mowa w art. 78, w przypadku przedsięwzięć wymagających decyzji, o których mowa w art. 72 ust. 1 pkt 1–3a, 10–19 i 21–29, oraz uchwały, o której mowa w art. 72 ust. 1b;
 - **2)** organu, o którym mowa w art. 78, w przypadku przedsięwzięć wymagających decyzji, o których mowa w art. 72 ust. 1 pkt 1–3a, 10–19 i 21–29;
 - **3)** organu właściwego do wydania pozwolenia zintegrowanego na podstawie ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska, jeżeli planowane przedsięwzięcie kwalifikowane jest jako instalacja, o której mowa w art. 201 ust. 1 tej ustawy;
 - **4)** organu właściwego do wydania oceny wodnoprawnej, o której mowa w przepisach ustawy z dnia 20 lipca 2017 r. – Prawo wodne.
@@ -1212,7 +1200,6 @@ o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeńst
 1. Postanowienie, o którym mowa w art. 69 ust. 3, wydaje się po zasięgnięciu opinii:
 
 - **1)** regionalnego dyrektora ochrony środowiska;
-- **2)** organu, o którym mowa w art. 78, w przypadku przedsięwzięć wymagających decyzji, o których mowa w art. 72 ust. 1 pkt 1–3a, 10–19 i 21–29, oraz uchwały, o której mowa w art. 72 ust. 1b;
 - **2)** organu, o którym mowa w art. 78, w przypadku przedsięwzięć wymagających decyzji, o których mowa w art. 72 ust. 1 pkt 1–3a, 10–19 i 21–29;
 - **3)** organu właściwego do wydania pozwolenia zintegrowanego na podstawie ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska, jeżeli planowane przedsięwzięcie kwalifikowane jest jako instalacja, o której mowa w art. 201 ust. 1 tej ustawy;
 - **4)** organu właściwego do wydania oceny wodnoprawnej, o której mowa w przepisach ustawy z dnia 20 lipca 2017 r. – Prawo wodne;
@@ -1267,7 +1254,7 @@ o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeńst
 - **17)** decyzji o zezwolenie na prowadzenie obiektu unieszkodliwiania odpadów wydobywczych – wydawanej na podstawie ustawy z dnia 10 lipca 2008 r. o odpadach wydobywczych (Dz. U. z 2022 r. poz. 2336);
 - **18)** decyzji o pozwoleniu na realizację inwestycji w rozumieniu przepisów ustawy z dnia 8 lipca 2010 r. o szczególnych zasadach przygotowania do realizacji inwestycji w zakresie budowli przeciwpowodziowych;
 - **18a)** decyzji o ustaleniu lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej oraz inwestycji towarzyszącej wydawanej na podstawie ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących;
-- **19)** zezwolenia na budowę obiektu jądrowego oraz zezwolenia na budowę składowiska odpadów promieniotwórczych, wydawanych na podstawie ustawy z dnia 29 listopada 2000 r. – Prawo atomowe;
+- **19)** zezwolenia na budowę obiektu jądrowego, zezwolenia na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej oraz zezwolenia na budowę składowiska odpadów promieniotwórczych, wydawanych na podstawie ustawy z dnia 29 listopada 2000 r. – Prawo atomowe;
 - **20)** decyzji o zezwoleniu na założenie lotniska – wydawanej na podstawie ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze (Dz. U. z 2025 r. poz. 1431 i 1668 oraz z 2026 r. poz. 176 i 607);
 - **21)** zezwolenia na zbieranie odpadów, zezwolenia na przetwarzanie odpadów i zezwolenia na zbieranie i przetwarzanie odpadów wydawanych na podstawie ustawy z dnia 14 grudnia 2012 r. o odpadach;
 - **22)** decyzji o ustaleniu lokalizacji strategicznej inwestycji w zakresie sieci przesyłowej oraz decyzji o ustaleniu lokalizacji inwestycji towarzyszącej wydawanych na podstawie ustawy z dnia 24 lipca 2015 r. o przygotowaniu i realizacji strategicznych inwestycji w zakresie sieci przesyłowych;
@@ -1280,11 +1267,7 @@ o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeńst
 - **29)** decyzji o ustaleniu lokalizacji inwestycji w zakresie elektrowni szczytowo-pompowej wydawanej na podstawie ustawy z dnia 14 kwietnia 2023 r. o przygotowaniu i realizacji inwestycji w zakresie elektrowni szczytowo-pompowych oraz inwestycji towarzyszących;
 - **29)** decyzji o zezwoleniu na realizację inwestycji w zakresie budowy strzelnic realizowanych przez uczelnie wydawanej na podstawie ustawy z dnia 7 lipca 2023 r. o inwestycjach w zakresie budowy strzelnic realizowanych przez uczelnie.
 
-1a. Wydanie decyzji o środowiskowych uwarunkowaniach następuje także przed dokonaniem zgłoszenia budowy lub wykonania robót budowlanych oraz zgłoszenia zmiany sposobu użytkowania obiektu budowlanego lub jego części na podstawie ustawy z dnia 7 lipca 1994 r. – Prawo budowlane.
-
-1b. Wydanie decyzji o środowiskowych uwarunkowaniach następuje również przed podjęciem uchwały o ustaleniu lokalizacji inwestycji mieszkaniowej lub inwestycji towarzyszącej w rozumieniu ustawy z dnia 5 lipca 2018 r. o ułatwieniach w przygotowaniu i realizacji inwestycji mieszkaniowych oraz inwestycji towarzyszących. Ilekroć przepisy ustawy mają zastosowanie do wszystkich decyzji, o których mowa w ust. 1, mają także odpowiednie zastosowanie do uchwały, o której mowa w zdaniu pierwszym.
-
-1b. (uchylony)
+1a. Wydanie decyzji o środowiskowych uwarunkowaniach następuje także przed dokonaniem zgłoszenia budowy lub wykonania robót budowlanych oraz zgłoszenia zmiany sposobu użytkowania obiektu budowlanego lub jego części na podstawie ustawy z dnia 7 lipca 1994 r. – Prawo budowlane. [1b. Wydanie decyzji o środowiskowych uwarunkowaniach następuje również przed podjęciem uchwały o ustaleniu lokalizacji inwestycji mieszkaniowej lub inwestycji towarzyszącej w rozumieniu ustawy z dnia 5 lipca 2018 r. o ułatwieniach w przygotowaniu i realizacji inwestycji mieszkaniowych oraz inwestycji towarzyszących. Ilekroć przepisy ustawy mają zastosowanie do wszystkich decyzji, o których mowa w ust. 1, mają także odpowiednie zastosowanie do uchwały, o której mowa w zdaniu pierwszym.]
 
 2. Wymogu uzyskania decyzji o środowiskowych uwarunkowaniach lub jej zmiany nie stosuje się w przypadku zmiany:
 
@@ -1328,13 +1311,11 @@ o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeńst
 
 4. Złożenie wniosku lub dokonanie zgłoszenia może nastąpić w terminie 10 lat od dnia, w którym decyzja o środowiskowych uwarunkowaniach stała się ostateczna, o ile strona, która złożyła wniosek o wydanie decyzji o środowiskowych uwarunkowaniach, lub podmiot, na który została przeniesiona ta decyzja, otrzymali, przed upływem terminu, o którym mowa w ust. 3, od organu, który wydał decyzję o środowiskowych uwarunkowaniach w pierwszej instancji, stanowisko, że aktualne są warunki realizacji przedsięwzięcia określone w decyzji o środowiskowych uwarunkowaniach lub postanowieniu, o którym mowa w art. 90 ust. 1, jeżeli było wydane. Zajęcie stanowiska następuje na wniosek uwzględniający informacje na temat stanu środowiska i możliwości realizacji warunków wynikających z decyzji o środowiskowych uwarunkowaniach lub postanowienia, o którym mowa w art. 90 ust. 1, jeżeli było wydane. Wniosek, o którym mowa w zdaniu drugim, składa się do organu niewcześniej niż po upływie 5 lat od dnia, w którym decyzja o środowiskowych uwarunkowaniach stała się ostateczna.
 
-4a. Zajęcie stanowiska następuje w drodze postanowienia, na które przysługuje zażalenie.
-
-4b. Złożenie wniosku o wydanie decyzji, o których mowa w ust. 1, wydawanych dla obiektu energetyki jądrowej lub inwestycji towarzyszącej, dla inwestycji w zakresie terminalu, a także dla inwestycji w zakresie morskiej farmy wiatrowej oraz zespołu urządzeń służących do wyprowadzenia mocy z morskiej farmy wiatrowej w rozumieniu odpowiednio art. 3 pkt 3 i 13 ustawy z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych, może nastąpić w terminie 10 lat od dnia, w którym decyzja o środowiskowych uwarunkowaniach stała się ostateczna.
+4a. Zajęcie stanowiska następuje w drodze postanowienia, na które przysługuje zażalenie. <4aa. W przypadku gdy organ właściwy do wydania decyzji o środowiskowych uwarunkowaniach nie wydał postanowienia, o którym mowa w ust. 4a, w terminie 90 dni od dnia doręczenia temu organowi wniosku, o którym mowa w ust. 4 zdanie drugie, uznaje się, że aktualność warunków realizacji przedsięwzięcia określonych w decyzji o środowiskowych uwarunkowaniach lub postanowieniu, o którym mowa w art. 90 ust. 1, jeżeli było wydane, została milcząco potwierdzona przez organ. Do milczącego zakończenia postępowania stosuje się przepisy Kodeksu postępowania administracyjnego.> 4b. Złożenie wniosku o wydanie decyzji, o których mowa w ust. 1, wydawanych dla obiektu energetyki jądrowej lub inwestycji towarzyszącej, dla inwestycji w zakresie terminalu, a także dla inwestycji w zakresie morskiej farmy wiatrowej oraz zespołu urządzeń służących do wyprowadzenia mocy z morskiej farmy wiatrowej w rozumieniu odpowiednio art. 3 pkt 3 i 13 ustawy z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych, może nastąpić w terminie 10 lat od dnia, w którym decyzja o środowiskowych uwarunkowaniach stała się ostateczna.
 
 5. W okresie, o którym mowa w ust. 3, 4 i 4b, dla danego przedsięwzięcia wydaje się jedną decyzję o środowiskowych uwarunkowaniach. Jedną decyzję o środowiskowych uwarunkowaniach wydaje się także w przypadku, gdy dla danego przedsięwzięcia jest wymagane uzyskanie więcej niż jednej z decyzji, o których mowa w ust. 1, lub gdy wnioskodawca uzyskuje odrębnie decyzje dla poszczególnych etapów realizacji przedsięwzięcia.
 
-5a. Dla obiektu energetyki jądrowej w rozumieniu ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących będącego równocześnie obiektem jądrowym w rozumieniu ustawy z dnia 29 listopada 2000 r. – Prawo atomowe wydaje się jedną decyzję o środowiskowych uwarunkowaniach. Decyzja o środowiskowych uwarunkowaniach uzyskana przed decyzją o ustaleniu lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej wydawaną na podstawie ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących wypełnia wymóg uzyskania decyzji o środowiskowych uwarunkowaniach przed wystąpieniem z wnioskiem o wydanie zezwolenia na budowę obiektu jądrowego przewidziany ustawą z dnia 29 listopada 2000 r. – Prawo atomowe.
+5a. Dla obiektu energetyki jądrowej w rozumieniu ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących będącego równocześnie obiektem jądrowym w rozumieniu ustawy z dnia 29 listopada 2000 r. – Prawo atomowe wydaje się jedną decyzję o środowiskowych uwarunkowaniach. Decyzja o środowiskowych uwarunkowaniach uzyskana przed decyzją o ustaleniu lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej wydawaną na podstawie ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących wypełnia wymóg uzyskania decyzji o środowiskowych uwarunkowaniach przed wystąpieniem z wnioskiem o wydanie zezwolenia na budowę obiektu jądrowego lub zezwolenia na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej przewidziany ustawą z dnia 29 listopada 2000 r. – Prawo atomowe.
 
 6. Organ właściwy do wydania decyzji, o których mowa w ust. 1, dotyczących przedsięwzięć mogących znacząco oddziaływać na środowisko, niezwłocznie po wydaniu decyzji, podaje do publicznej wiadomości informacje o wydanej decyzji i o możliwościach zapoznania się z jej treścią oraz z dokumentacją sprawy, a także udostępnia na okres 14 dni w Biuletynie Informacji Publicznej na stronie podmiotowej obsługującego go urzędu treść tej decyzji. W informacji wskazuje się dzień udostępnienia treści decyzji.
 
@@ -1355,9 +1336,9 @@ o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeńst
 
 **Art. 72a.**
 
-1. Organ właściwy do wydania decyzji o środowiskowych uwarunkowaniach jest obowiązany, za zgodą strony, na rzecz której decyzja została wydana, do przeniesienia tej decyzji na rzecz innego podmiotu, jeżeli przyjmuje on warunki zawarte w tej decyzji.
+1. Organ właściwy do wydania decyzji o środowiskowych uwarunkowaniach w pierwszej instancji jest obowiązany, za zgodą strony, na rzecz której decyzja ostateczna została wydana, do zmiany tej decyzji przez zmianę podmiotu lub podmiotów oznaczonych jako planujące podjęcie realizacji przedsięwzięcia, jeżeli podmioty wskazane we wniosku o zmianę decyzji oświadczą o zgodzie na przejęcie obowiązków wynikających z warunków określonych w decyzji o środowiskowych uwarunkowaniach. Podmioty wskazane w zmienionej decyzji jako planujące podjęcie realizacji przedsięwzięcia odpowiadają solidarnie za realizację warunków wynikających z tej decyzji.
 
-2. Stronami w postępowaniu o przeniesienie decyzji o środowiskowych uwarunkowaniach są podmioty, między którymi ma być dokonane przeniesienie decyzji.
+2. Stronami w postępowaniu, o którym mowa w ust. 1, są podmioty wymienione w tym przepisie.
 
 **Art. 72b.**
 
@@ -1367,6 +1348,14 @@ o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeńst
 
 - **1)** decyzji o przeniesieniu koncesji wydanej na podstawie art. 36 lub art. 49zd ustawy z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze lub
 - **2)** zaświadczenia, o którym mowa w art. 36a ust. 16 ustawy z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze.
+
+**Art. 72c.**
+
+1. Podmiot, który staje się właścicielem lub użytkownikiem wieczystym nieruchomości, na której jest realizowane lub zrealizowane przedsięwzięcie, dla którego została wydana decyzja o środowiskowych uwarunkowaniach, przejmuje prawa i obowiązki wynikające z tej decyzji.
+
+2. Jeżeli przedsięwzięcie, dla którego została wydana decyzja o środowiskowych uwarunkowaniach, wiąże się z prowadzeniem działalności określonej tą decyzją, prawa i obowiązki wynikające z tej decyzji z dniem objęcia tytułu prawnego do nieruchomości, na której jest lub będzie prowadzona ta działalność, przejmuje podmiot, który prowadzi lub będzie prowadził tę działalność.
+
+3. Podmioty, które przejmują obowiązki wynikające z decyzji o środowiskowych uwarunkowaniach, odpowiadają solidarnie za ich realizację.
 
 **Art. 73.**
 
@@ -1398,9 +1387,7 @@ o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeńst
 - **7)** (uchylony)
 - **8)** analizę kosztów i korzyści, o której mowa w art. 10a ust. 1 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2026 r. poz. 43, 516 i 607).
 
-1a. Jeżeli liczba stron postępowania w sprawie wydania decyzji o środowiskowych uwarunkowaniach przekracza 10, nie wymaga się dołączenia dokumentu, o którym mowa w ust. 1 pkt 6. W razie wątpliwości organ może wezwać podmiot planujący podjęcie realizacji przedsięwzięcia do dołączenia dokumentu, o którym mowa w ust. 1 pkt 6, w zakresie niezbędnym do wykazania, że liczba stron postępowania przekracza 10.
-
-1b. (uchylony) 1c. (uchylony) 1d. Minister właściwy do spraw środowiska w porozumieniu z ministrem właściwym do spraw klimatu może określić, w drodze rozporządzenia, formaty danych załączników do wniosku o wydanie decyzji o środowiskowych uwarunkowaniach, kierując się potrzebą poszerzania dostępu do informacji o środowisku.
+1a. Jeżeli liczba stron postępowania w sprawie wydania decyzji o środowiskowych uwarunkowaniach przekracza 10, nie wymaga się dołączenia dokumentu, o którym mowa w ust. 1 pkt 6. W razie wątpliwości organ może wezwać podmiot planujący podjęcie realizacji przedsięwzięcia do dołączenia dokumentu, o którym mowa w ust. 1 pkt 6, w zakresie niezbędnym do wykazania, że liczba stron postępowania przekracza 10. <1aa. W przypadku gdy obowiązujący miejscowy plan zagospodarowania przestrzennego nie przewiduje możliwości lokalizacji przedsięwzięcia, do wniosku załącza się uchwałę o przystąpieniu do sporządzania albo zmiany takiego planu albo uchwałę o wyrażeniu zgody na przystąpienie do sporządzenia zintegrowanego planu inwestycyjnego, o których mowa w ustawie z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym, przewidującego możliwość lokalizacji przedsięwzięcia. W przypadku niezałączenia uchwał, o których mowa w zdaniu pierwszym, organ właściwy do wydania decyzji o środowiskowych uwarunkowaniach odmawia zgody na realizację przedsięwzięcia.> 1b. (uchylony) 1c. (uchylony) 1d. Minister właściwy do spraw środowiska w porozumieniu z ministrem właściwym do spraw klimatu może określić, w drodze rozporządzenia, formaty danych załączników do wniosku o wydanie decyzji o środowiskowych uwarunkowaniach, kierując się potrzebą poszerzania dostępu do informacji o środowisku.
 
 2. Raport o oddziaływaniu przedsięwzięcia na środowisko i kartę informacyjną przedsięwzięcia przedkłada się w formie pisemnej w jednym egzemplarzu dla organu prowadzącego postępowanie oraz na informatycznych nośnikach danych z ich zapisem w formie elektronicznej w jednym egzemplarzu dla organu prowadzącego postępowanie oraz każdego organu opiniującego i uzgadniającego.
 
@@ -1454,7 +1441,7 @@ o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeńst
 
 1. Organem właściwym do wydania decyzji o środowiskowych uwarunkowaniach jest:
 
-- **1)** regionalny dyrektor ochrony środowiska – w przypadku:
+- **1)** regionalny dyrektor ochrony środowiska – w przypadku: o Centralnym Porcie Komunikacyjnym,
     - **a)** będących przedsięwzięciami mogącymi zawsze znacząco oddziaływać na środowisko: – dróg, – (uchylone) – napowietrznych linii elektroenergetycznych, – instalacji do przesyłu ropy naftowej, produktów naftowych, substancji chemicznych lub gazu, w tym wodoru, – sztucznych zbiorników wodnych, – obiektów jądrowych, – składowisk odpadów promieniotwórczych,
     - **b)** przedsięwzięć realizowanych na terenach zamkniętych ustalonych przez Ministra Obrony Narodowej,
     - **c)** przedsięwzięć realizowanych na obszarach morskich,
@@ -1474,7 +1461,7 @@ o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeńst
     - **r)** elektrowni wiatrowych,
     - **s)** strategicznej inwestycji w sektorze naftowym,
     - **t)** przedsięwzięć polegających na realizacji linii kolejowej,
-    - **u)** inwestycji w rozumieniu art. 2 pkt 3 ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym,
+    - **u)** inwestycji w rozumieniu art. 2 pkt 3 ustawy z dnia 10 maja 2018 r.
     - **w)** dla inwestycji w zakresie elektrowni szczytowo-pompowej oraz inwestycji towarzyszących realizowanych na podstawie ustawy z dnia 14 kwietnia 2023 r. o przygotowaniu i realizacji inwestycji w zakresie elektrowni szczytowo-pompowych oraz inwestycji towarzyszących;
 
 - **1a)** Generalny Dyrektor Ochrony Środowiska – w przypadku inwestycji w zakresie budowy obiektu energetyki jądrowej, o którym mowa w ustawie z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących;
@@ -1528,7 +1515,6 @@ o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeńst
 - **1)** uzgadnia warunki realizacji przedsięwzięcia z regionalnym dyrektorem ochrony środowiska i, w przypadku gdy przedsięwzięcie jest realizowane na obszarze morskim, z dyrektorem urzędu morskiego;
 - **1a)** uzgadnia warunki realizacji przedsięwzięcia z ministrem właściwym do spraw środowiska w zakresie istnienia rozwiązań alternatywnych realizacji przedsięwzięcia oraz przewidywanych działań mających na celu kompensację przyrodniczą negatywnych oddziaływań na środowisko przyrodnicze parku narodowego – w przypadku inwestycji liniowych celu publicznego w ich części przebiegającej przez obszar parku narodowego lub w przypadku realizowanych na obszarze parku narodowego inwestycji celu publicznego z zakresu łączności publicznej o nieliniowym charakterze lub inwestycji celu publicznego o nieliniowym charakterze związanych z ochroną ludności przed powodzią i suszą;
 - **1b)** uzgadnia warunki realizacji przedsięwzięcia z Generalnym Dyrektorem Ochrony Środowiska w zakresie istnienia rozwiązań alternatywnych realizacji przedsięwzięcia oraz przewidywanych działań mających na celu kompensację przyrodniczą negatywnych oddziaływań na środowisko przyrodnicze rezerwatu przyrody – w przypadku inwestycji liniowych celu publicznego w ich części przebiegającej przez obszar rezerwatu przyrody lub w przypadku realizowanych na obszarze rezerwatu przyrody inwestycji celu publicznego z zakresu łączności publicznej o nieliniowym charakterze lub inwestycji celu publicznego o nieliniowym charakterze związanych z ochroną ludności przed powodzią i suszą;
-- **2)** zasięga opinii organu, o którym mowa w art. 78, w przypadku przedsięwzięć wymagających decyzji, o których mowa w art. 72 ust. 1 pkt 1–3a, 10–19 i 21–29, oraz uchwały, o której mowa w art. 72 ust. 1b, chyba że – w przypadku przedsięwzięcia mogącego potencjalnie znacząco oddziaływać na środowisko – organ ten wyraził wcześniej opinię, że nie zachodzi potrzeba przeprowadzenia oceny oddziaływania na środowisko, lub nie wydał opinii, o której mowa w art. 64 ust. 1 pkt 2;
 - **2)** zasięga opinii organu, o którym mowa w art. 78, w przypadku przedsięwzięć wymagających decyzji, o których mowa w art. 72 ust. 1 pkt 1–3a, 10–19 i 21–29, chyba że – w przypadku przedsięwzięcia mogącego potencjalnie znacząco oddziaływać na środowisko – organ ten wyraził wcześniej opinię, że nie zachodzi potrzeba przeprowadzenia oceny oddziaływania na środowisko, lub nie wydał opinii, o której mowa w art. 64 ust. 1 pkt 2;
 - **3)** zasięga opinii organu właściwego do wydania pozwolenia zintegrowanego na podstawie ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska, jeżeli planowane przedsięwzięcie kwalifikowane jest jako instalacja, o której mowa w art. 201 ust. 1 tej ustawy;
 - **4)** uzgadnia warunki realizacji przedsięwzięcia z organem właściwym w sprawach ocen wodnoprawnych, o których mowa w przepisach ustawy z dnia 20 lipca 2017 r. – Prawo wodne, chyba że – w przypadku przedsięwzięcia mogącego potencjalnie znacząco oddziaływać na środowisko – organ ten wyraził wcześniej opinię, że nie zachodzi potrzeba przeprowadzenia oceny oddziaływania na środowisko;
@@ -1575,14 +1561,14 @@ o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeńst
 
 1. Organem Państwowej Inspekcji Sanitarnej właściwym do wydawania opinii, o których mowa w art. 64 ust. 1 pkt 2, art. 70 ust. 1 pkt 2, art. 77 ust. 1 pkt 2 i art. 90 ust. 2 pkt 2, jest:
 
-- **1)** państwowy wojewódzki inspektor sanitarny – w odniesieniu do: o przygotowaniu i realizacji inwestycji w zakresie elektrowni szczytowo-pompowych oraz inwestycji towarzyszących;
+- **1)** państwowy wojewódzki inspektor sanitarny – w odniesieniu do: o Państwowej Inspekcji Sanitarnej, o Centralnym Porcie Komunikacyjnym,
     - **a)** będących przedsięwzięciami mogącymi zawsze znacząco oddziaływać na środowisko: – dróg, – (uchylone) – napowietrznych linii elektroenergetycznych, – instalacji do przesyłu ropy naftowej, produktów naftowych, substancji chemicznych lub gazu, w tym wodoru, – sztucznych zbiorników wodnych,
-    - **b)** pozostałych przedsięwzięć mogących znacząco oddziaływać na środowisko w zakresie zadań określonych dla niego w ustawie z dnia 14 marca 1985 r. o Państwowej Inspekcji Sanitarnej,
+    - **b)** pozostałych przedsięwzięć mogących znacząco oddziaływać na środowisko w zakresie zadań określonych dla niego w ustawie z dnia 14 marca 1985 r.
     - **c)** inwestycji w zakresie terminalu,
     - **d)** strategicznej inwestycji w sektorze naftowym,
     - **e)** przedsięwzięć polegających na realizacji linii kolejowej,
-    - **f)** Inwestycji w rozumieniu art. 2 pkt 3 ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym,
-    - **g)** inwestycji w zakresie elektrowni szczytowo-pompowej realizowanej na podstawie ustawy z dnia 14 kwietnia 2023 r.
+    - **f)** Inwestycji w rozumieniu art. 2 pkt 3 ustawy z dnia 10 maja 2018 r.
+    - **g)** inwestycji w zakresie elektrowni szczytowo-pompowej realizowanej na podstawie ustawy z dnia 14 kwietnia 2023 r. o przygotowaniu i realizacji inwestycji w zakresie elektrowni szczytowo-pompowych oraz inwestycji towarzyszących;
 
 - **2)** państwowy powiatowy inspektor sanitarny lub państwowy graniczny inspektor sanitarny – w odniesieniu do pozostałych przedsięwzięć mogących znacząco oddziaływać na środowisko, w zakresie zadań określonych dla tych organów w ustawie z dnia 14 marca 1985 r. o Państwowej Inspekcji Sanitarnej.
 
@@ -1989,7 +1975,9 @@ o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeńst
 
 3a. W przypadku gdy przedsięwzięcie jest realizowane na obszarze morskim, przed wydaniem postanowienia, o którym mowa w ust. 1, regionalny dyrektor ochrony środowiska występuje do dyrektora urzędu morskiego o wydanie opinii.
 
-4. Przed wydaniem postanowienia, o którym mowa w ust. 1, regionalny dyrektor ochrony środowiska występuje do organu, o którym mowa w art. 96 ust. 1, o zapewnienie możliwości udziału społeczeństwa w trybie art. 33–36 i 38, przekazując temu organowi raport o oddziaływaniu przedsięwzięcia na obszar Natura 2000.
+4. Przed wydaniem postanowienia, o którym mowa w ust. 1, regionalny dyrektor ochrony środowiska występuje do organu, o którym mowa w art. 96 ust. 1, o zapewnienie możliwości udziału społeczeństwa w trybie art. 33–36 i 38, przekazując temu organowi raport o oddziaływaniu przedsięwzięcia na obszar Natura
+
+2000.
 
 5. Organ, o którym mowa w art. 96 ust. 1, przekazuje regionalnemu dyrektorowi ochrony środowiska zgłoszone przez społeczeństwo uwagi i wnioski oraz protokół z rozprawy administracyjnej otwartej dla społeczeństwa, jeżeli była przeprowadzona.
 
@@ -2086,9 +2074,7 @@ o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeńst
     - **e)** ministrowi właściwemu do spraw informatyzacji – w przypadku inwestycji, o której mowa w art. 59a ust. 4 pkt 7,
     - **f)** ministrowi właściwemu do spraw aktywów państwowych – w przypadku inwestycji, o której mowa w art. 59a ust. 4 pkt 9, albo Pełnomocnikowi Rządu do spraw Strategicznej Infrastruktury Energetycznej – w przypadku gdy inwestycja ta związana jest z wykonywaniem uprawnień, o których mowa w art. 12a ust. 2 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne,
     - **g)** ministrowi właściwemu do spraw gospodarki morskiej – w przypadku inwestycji, o której mowa w art. 59a ust. 4 pkt 11 i 16,
-    - **h)** Pełnomocnikowi Rządu do spraw Centralnego Portu Komunikacyjnego – w przypadku inwestycji, o której mowa w art. 59a ust. 4 pkt 12,
-    - **i)** ministrowi właściwemu do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa – w przypadku inwestycji, o której mowa w art. 59a ust. 4 pkt 13,
-    - **i)** (utraciła moc)
+    - **h)** Pełnomocnikowi Rządu do spraw Centralnego Portu Komunikacyjnego – w przypadku inwestycji, o której mowa w art. 59a ust. 4 pkt 12, [i) ministrowi właściwemu do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa – w przypadku inwestycji, o której mowa w art. 59a ust. 4 pkt 13,]
     - **j)** ministrowi właściwemu do spraw kultury i ochrony dziedzictwa narodowego – w przypadku inwestycji, o której mowa w art. 59a ust. 4 pkt 15 i 17,
     - **k)** ministrowi właściwemu do spraw kultury fizycznej – w przypadku inwestycji, o której mowa w art. 59a ust. 4 pkt 18,
     - **l)** Ministrowi Obrony Narodowej – w przypadku inwestycji, o której mowa w art. 59a ust. 4 pkt 20,
@@ -2103,7 +2089,7 @@ o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeńst
 
 - **2)** informuje organ właściwy do wydania decyzji, o której mowa w art. 72 ust. 1 pkt 1, 6, 10, 11, 14, 15, 17–18a, 20–23, 25 i 27, o powiadomieniu Komisji Europejskiej.
 
-13. Wydanie decyzji, o której mowa w art. 72 ust. 1 pkt 1, 6, 10, 11, 14, 15, 17–18a, 20–23, 25 i 27, następuje niewcześniej niż po upływie 7 dni od dnia powiadomienia Komisji Europejskiej.
+13. Wydanie decyzji, o której mowa w art. 72 ust. 1 pkt 1, 6, 10, 11, 14, 15, 17– 18a, 20–23, 25 i 27, następuje niewcześniej niż po upływie 7 dni od dnia powiadomienia Komisji Europejskiej.
 
 14. Organ właściwy do wydania decyzji, o której mowa w art. 72 ust. 1 pkt 1, 6, 10, 11, 14, 15, 17–18a, 20–23, 25 i 27, podaje do publicznej wiadomości treść tej decyzji.
 

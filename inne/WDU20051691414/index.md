@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2005-07-07 |
 | Data wydania | 2005-09-06 |
-| Ostatnia zmiana | 2026-03-03 |
+| Ostatnia zmiana | 2026-10-23 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20051691414) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2005/1414/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -123,7 +123,7 @@ source: pdf
 
 3. Uwagi mogą być zgłoszone przez osobę fizyczną we własnym imieniu albo na rzecz osoby prawnej lub podmiotu innego niż osoba prawna.
 
-**Art. 9b.** Zgłoszenia uwag dokonuje się z wykorzystaniem usługi elektronicznej udostępnionej przez ministra właściwego do spraw informatyzacji na podstawie porozumienia, o którym mowa w art. 19c ust. 1 pkt 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2024 r. poz. 1557 i 1717), po uwierzytelnieniu osoby zgłaszającej uwagi w sposób określony w art. 20a ust. 1 tej ustawy.
+**Art. 9b.** Zgłoszenia uwag dokonuje się z wykorzystaniem usługi elektronicznej udostępnionej przez ministra właściwego do spraw informatyzacji na podstawie porozumienia, o którym mowa w art. 19c ust. 1 pkt 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703 oraz z 2026 r. poz. 160), po uwierzytelnieniu osoby zgłaszającej uwagi w sposób określony w art. 20a ust. 1 tej ustawy.
 
 **Art. 9c.**
 

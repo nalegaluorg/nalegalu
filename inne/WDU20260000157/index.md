@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 5 lutego 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego
 
+*USTAWA z dnia 9 czerwca 2006 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2026 poz. 157 |
@@ -22,18 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-02-05 |
 | Data wydania | 2026-02-11 |
-| Ostatnia zmiana | 2026-02-13 |
+| Ostatnia zmiana | 2026-11-02 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000157) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/157/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego (Dz. U.
-z 2024 r. poz. 1405), z uwzględnieniem zmian wprowadzonych:
-1) ustawą z dnia 24 stycznia 2025 r. o zmianie ustawy – Prawo lotnicze oraz niektórych innych ustaw (Dz. U. poz. 179),
-2) ustawą z dnia 12 września 2025 r. o zmianie niektórych ustaw w związku z określeniem zasad zakwaterowania funkcjonariuszy Policji, Straży Granicznej, Państwowej Straży Pożarnej, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Służby Ochrony Państwa oraz poprawy niektórych warunków pełnienia służby (Dz. U. poz. 1366) oraz zmian wynikających z przepisów ogłoszonych przed dniem 5 lutego 2026 r.
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje:
-1) art. 33 ustawy z dnia 24 stycznia 2025 r. o zmianie ustawy – Prawo lotnicze oraz niektórych innych ustaw (Dz. U. poz. 179), który stanowi: „ Art. 33. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia, z wyjątkiem: 1) art. 1 pkt 3 lit. c, art. 7 i art. 20, które wchodzą w życie z dniem następującym po dniu ogłoszenia; 2) art. 1 pkt 25 i 26, które wchodzą w życie po upływie 9 miesięcy od dnia ogłoszenia.”;
-2) art. 23 ustawy z dnia 12 września 2025 r. o zmianie niektórych ustaw w związku z określeniem zasad zakwaterowania funkcjonariuszy Policji, Straży Granicznej, Państwowej Straży Pożarnej, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Służby Ochrony Państwa oraz poprawy niektórych warunków pełnienia służby (Dz. U. poz. 1366), który stanowi: „ Art. 23. Ustawa wchodzi w życie z dniem następującym po dniu ogłoszenia, z mocą od dnia 1 lipca 2025 r., z wyjątkiem art. 1 pkt 7, art. 2 pkt 2, 8, 16 i 17, art. 4 pkt 12, art. 6 pkt 6, art. 8 pkt 6, art. 9 pkt 1, 2 i 10 oraz art. 14, które wchodzą w życie z dniem następującym po dniu ogłoszenia.”. Marszałek Sejmu: W. Czarzasty
-USTAWA z dnia 9 czerwca 2006 r.
-o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego
 
 #### Rozdział 1 Postanowienia ogólne
 
@@ -372,7 +364,7 @@ o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego
 
 **Art. 29a.**
 
-1. W celu realizacji zadań, o których mowa w art. 5 ust. 1 pkt 1 lit. a–c, f oraz g, Szef SKW może zarządzić o zastosowaniu urządzeń uniemożliwiających telekomunikację na określonym obszarze, przez czas niezbędny do wykonywania czynności przez SKW, z uwzględnieniem konieczności minimalizacji skutków braku możliwości korzystania z usług telekomunikacyjnych.
+1. W celu realizacji zadań, o których mowa w art. 5 ust. 1 pkt 1 lit. a– c, f oraz g, Szef SKW może zarządzić o zastosowaniu urządzeń uniemożliwiających telekomunikację na określonym obszarze, przez czas niezbędny do wykonywania czynności przez SKW, z uwzględnieniem konieczności minimalizacji skutków braku możliwości korzystania z usług telekomunikacyjnych.
 
 2. O zastosowaniu urządzeń, o których mowa w ust. 1, Szef SKW niezwłocznie informuje Prezesa Urzędu Komunikacji Elektronicznej.
 
@@ -394,7 +386,7 @@ o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego
 
 1. Przy wykonywaniu czynności operacyjno-rozpoznawczych podejmowanych przez SKW w celu realizacji zadań określonych w art. 5 ust. 1 pkt 1, 5, 7 i 8 oraz ust. 2, gdy inne środki okazały się bezskuteczne albo będą nieprzydatne, sąd, na pisemny wniosek Szefa SKW, złożony po uzyskaniu pisemnej zgody Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego, może, w drodze postanowienia, zarządzić kontrolę operacyjną.
 
-1a. Wniosek, o którym mowa w ust. 1, przedstawia się wraz z materiałami uzasadniającymi potrzebę zastosowania kontroli operacyjnej.
+1a. Wniosek, o którym mowa w ust. 1, przedstawia się wraz z materiałami uzasadniającymi potrzebę zastosowania kontroli operacyjnej. Na żądanie Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego lub sądu Szef SKW załącza do wniosku, w całości albo we wskazanym zakresie, dalsze materiały zgromadzone przed złożeniem wniosku.
 
 2. Postanowienie, o którym mowa w ust. 1, wydaje Wojskowy Sąd Okręgowy w Warszawie.
 
@@ -421,22 +413,23 @@ o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego
 
 7a. Szef SKW może upoważnić swojego zastępcę do składania wniosków, o których mowa w ust. 1, 3, 6 i 7, lub do zarządzania kontroli operacyjnej w trybie ust. 3.
 
-8. Do wniosków, o których mowa w ust. 3, 6 i 7, stosuje się odpowiednio przepisy ust. 1a i 5. Sąd przed wydaniem postanowienia, o którym mowa w ust. 1, 3, 6 i 7, zapoznaje się z materiałami uzasadniającymi wniosek, w szczególności zgromadzonymi podczas stosowania kontroli operacyjnej zarządzonej w tej sprawie.
+8. Do wniosków, o których mowa w ust. 3, 6 i 7, stosuje się odpowiednio przepisy ust. 1a i 5. Sąd przed wydaniem postanowienia, o którym mowa w ust. 1, 3, 6 i 7, zapoznaje się z materiałami uzasadniającymi wniosek, w szczególności zgromadzonymi podczas stosowania kontroli operacyjnej zarządzonej w tej sprawie. Postanowienie, o którym mowa w ust. 1, 3, 6 i 7, sąd uzasadnia.
 
 9. Wnioski, o których mowa w ust. 1, 3, 6 i 7, sąd rozpoznaje jednoosobowo, przy czym czynności sądu związane z rozpoznawaniem tych wniosków powinny być realizowane w warunkach przewidzianych dla przekazywania, przechowywania i udostępniania informacji niejawnych oraz z odpowiednim zastosowaniem przepisów wydanych na podstawie art. 181 § 2 ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2025 r. poz. 46, 304, 1178, 1420 i 1872). W posiedzeniu sądu może wziąć udział wyłącznie prokurator i przedstawiciel Szefa SKW.
 
-10. Na postanowienia sądu, o których mowa w:
-
-- **1)** ust. 1, 3, 6 i 7 – przysługuje zażalenie Szefowi SKW;
-- **2)** ust. 3 i 14c – przysługuje zażalenie Pierwszemu Zastępcy Prokuratora Generalnego Prokuratorowi Krajowemu. Do zażalenia stosuje się odpowiednio przepisy ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego.
+10. Na postanowienia sądu, o których mowa w ust. 1, 3, 6 i 7, Pierwszemu Zastępcy Prokuratora Generalnego Prokuratorowi Krajowemu i Szefowi SKW przysługuje zażalenie. Do zażalenia stosuje się odpowiednio przepisy ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego.
 
 11. Przedsiębiorca telekomunikacyjny, operator pocztowy oraz usługodawca świadczący usługi drogą elektroniczną są obowiązani do zapewnienia na własny koszt warunków technicznych i organizacyjnych umożliwiających prowadzenie przez SKW kontroli operacyjnej.
 
-11a. Usługodawca świadczący usługi drogą elektroniczną będący mikroprzedsiębiorcą lub małym przedsiębiorcą w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826) zapewnia warunki techniczne i organizacyjne umożliwiające prowadzenie przez SKW kontroli operacyjnej stosownie do posiadanej infrastruktury.
+11a. Usługodawca świadczący usługi drogą elektroniczną będący mikroprzedsiębiorcą lub małym przedsiębiorcą w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i
+
+- **1826)** zapewnia warunki techniczne i organizacyjne umożliwiające prowadzenie przez SKW kontroli operacyjnej stosownie do posiadanej infrastruktury.
 
 12. Kontrola operacyjna powinna być zakończona niezwłocznie po ustaniu przyczyn jej zarządzenia, najpóźniej jednak z upływem okresu, na który została wprowadzona.
 
-13. Szef SKW informuje Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego o wynikach kontroli operacyjnej po jej zakończeniu, a na jego żądanie również o przebiegu tej kontroli, przedstawiając zebrane w jej toku materiały.
+13. Szef SKW informuje sąd oraz Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego o wynikach kontroli operacyjnej po jej zakończeniu, a na ich żądanie informuje również o przebiegu tej kontroli w trakcie jej trwania, przedstawiając zgromadzone podczas jej stosowania materiały.
+
+13a. Wojskowy Sąd Okręgowy w Warszawie oraz Pierwszy Zastępca Prokuratora Generalnego Prokurator Krajowy w ramach nadzoru nad stosowaniem kontroli operacyjnej mogą w każdym czasie, biorąc pod uwagę przesłanki, o których mowa w ust. 5 pkt 2 i 4, wydać postanowienie o zakończeniu kontroli operacyjnej. Sąd oraz Pierwszy Zastępca Prokuratora Generalnego Prokurator Krajowy uzasadniają postanowienie. Na postanowienie sądu Szefowi SKW oraz Pierwszemu Zastępcy Prokuratora Generalnego Prokuratorowi Krajowemu przysługuje zażalenie. Do zażalenia stosuje się odpowiednio przepisy ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego.
 
 14. W przypadku uzyskania dowodów pozwalających na wszczęcie postępowania karnego lub mających znaczenie dla toczącego się postępowania karnego Szef SKW przekazuje Pierwszemu Zastępcy Prokuratora Generalnego Prokuratorowi Krajowemu wszystkie materiały zgromadzone podczas stosowania kontroli operacyjnej. W postępowaniu przed sądem, w odniesieniu do tych materiałów, stosuje się odpowiednio art. 393 § 1 zdanie pierwsze ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego.
 
@@ -454,11 +447,11 @@ o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego
 
 14i. Na postanowienie sądu w przedmiocie dopuszczenia do wykorzystania w postępowaniu karnym materiałów, o których mowa w ust. 14g pkt 2, Pierwszemu Zastępcy Prokuratora Generalnego Prokuratorowi Krajowemu przysługuje zażalenie. Do zażalenia stosuje się odpowiednio przepisy ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego.
 
-14j. Szef SKW jest obowiązany do wykonania zarządzenia sądu o zniszczeniu materiałów, o którym mowa w ust. 14h, oraz niezwłocznego, komisyjnego i protokolarnego zniszczenia materiałów, których wykorzystanie w postępowaniu karnym jest niedopuszczalne. Szef SKW niezwłocznie informuje Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego o zniszczeniu tych materiałów.
+14j. Szef SKW jest obowiązany do wykonania zarządzenia sądu o zniszczeniu materiałów, o którym mowa w ust. 14h, oraz komisyjnego i protokolarnego zniszczenia materiałów, których wykorzystanie w postępowaniu karnym jest niedopuszczalne. Zniszczenia materiałów dokonuje się w ciągu 3 miesięcy od dnia otrzymania zarządzenia sądu. W szczególnie uzasadnionych przypadkach Szef SKW może ten termin przedłużyć o kolejne 3 miesiące. Szef SKW niezwłocznie informuje sąd, o którym mowa w ust. 14h, oraz Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego o zniszczeniu tych materiałów.
 
-15. Zgromadzone podczas stosowania kontroli operacyjnej materiały, które nie stanowią informacji potwierdzających zaistnienie przestępstwa, podlegają niezwłocznemu, protokolarnemu, komisyjnemu zniszczeniu. Zniszczenie materiałów zarządza Szef SKW.
+15. Zgromadzone podczas stosowania kontroli operacyjnej materiały, które nie stanowią informacji potwierdzających zaistnienie przestępstwa, podlegają niezwłocznemu, protokolarnemu i komisyjnemu zniszczeniu niepóźniej jednak niż w terminie 3 miesięcy od dnia zakończenia kontroli operacyjnej. W szczególnie uzasadnionych przypadkach Szef SKW może ten termin przedłużyć o kolejne 3 miesiące. Zniszczenie materiałów zarządza Szef SKW.
 
-15a. O wydaniu i wykonaniu zarządzenia dotyczącego zniszczenia materiałów, o których mowa w ust. 15, Szef SKW jest obowiązany do niezwłocznego poinformowania Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego.
+15a. O wydaniu i wykonaniu zarządzenia dotyczącego zniszczenia materiałów, o których mowa w ust. 15, Szef SKW niezwłocznie, niepóźniej jednak niż w terminie 14 dni od dnia wykonania zarządzenia, informuje sąd oraz Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego.
 
 15b. Sąd, Pierwszy Zastępca Prokuratora Generalnego Prokurator Krajowy i Szef SKW prowadzą rejestry wniosków, zarządzeń, zgód i postanowień dotyczących kontroli operacyjnej. Rejestry prowadzi się w formie elektronicznej, z zachowaniem przepisów o ochronie informacji niejawnych.
 
@@ -697,7 +690,7 @@ o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego
 
 **Art. 44b.**
 
-- **10)** 1. Szefowie SKW i SWW, zapewniając ochronę wykorzystywanych przez siebie urządzeń, obszarów lub obiektów, a także przebywających tam osób, mogą stosować środki i urządzenia, o których mowa w art. 33a ust. 2 ustawy z dnia 24 maja 2013 r. o środkach przymusu bezpośredniego i broni palnej.
+1. Szefowie SKW i SWW, zapewniając ochronę wykorzystywanych przez siebie urządzeń, obszarów lub obiektów, a także przebywających tam osób, mogą stosować środki i urządzenia, o których mowa w art. 33a ust. 2 ustawy z dnia 24 maja 2013 r. o środkach przymusu bezpośredniego i broni palnej.
 
 2. Bezzałogowy statek powietrzny, który znalazł się w miejscu lub przestrzeni powietrznej miejsca, o którym mowa w art. 44 ust. 1 lub 3, w tym również wskutek czynności, o której mowa w art. 44 ust. 2 pkt 7, podlega sprawdzeniu w celu wyjaśnienia istotnych okoliczności nieuprawnionego naruszenia przestrzeni powietrznej.
 

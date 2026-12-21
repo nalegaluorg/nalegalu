@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2021-01-21 |
 | Data wydania | 2021-03-15 |
-| Ostatnia zmiana | 2026-06-25 |
+| Ostatnia zmiana | 2026-12-11 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20210000464) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2021/464/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -187,8 +187,8 @@ source: pdf
     - **b)** pracownicy zagraniczni, którym Szef Służby Zagranicznej nadał stopień dyplomatyczny na czas pełnienia obowiązków w placówce zagranicznej,
     - **c)** dyplomaci delegowani;
 
-- **3)** personel pomocniczy;
-- **4)** personel obsługi.
+- **2a)** personel pomocniczy i personel obsługi, który stanowią: a) pracownicy krajowi, b) pracownicy delegowani. [3) personel pomocniczy;
+- **4)** personel obsługi.]
 
 **Art. 14.** Dyplomatą zawodowym może być osoba, która:
 
@@ -313,17 +313,7 @@ source: pdf
 
 7. (uchylony)
 
-**Art. 23.**
-
-1. Stopień dyplomatyczny, na czas wykonywania zadań w placówce zagranicznej, nadaje dyplomacie delegowanemu, który spełnia warunki, o których mowa w art. 31 ust. 1 pkt 1 i 5–7, Szef Służby Zagranicznej, w terminie miesiąca od dnia złożenia wniosku. Pracodawca będący jednostką sektora finansów publicznych, występując do Szefa Służby Zagranicznej o nadanie stopnia dyplomatycznego, bierze pod uwagę kwalifikacje, umiejętności oraz przebieg kariery zawodowej dyplomaty delegowanego.
-
-2. Czynności z zakresu prawa pracy wobec dyplomatów delegowanych i pracowników delegowanych wykonuje dyrektor generalny urzędu delegującego albo osoba wyznaczona do wykonywania czynności z zakresu prawa pracy w delegującej jednostce sektora finansów publicznych.
-
-3. Dyplomaci delegowani otrzymują wynagrodzenie i inne świadczenia określone w ustawie na zasadach przewidzianych dla dyplomatów zawodowych.
-
-4. Pracownicy delegowani otrzymują wynagrodzenie i inne świadczenia określone w ustawie na zasadach przewidzianych odpowiednio dla personelu pomocniczego lub personelu obsługi.
-
-5. Pracodawca, o którym mowa w ust. 1, może wystąpić do Szefa Służby Zagranicznej o nadanie dyplomacie delegowanemu wyższego stopnia dyplomatycznego, jeżeli uzasadnia to przebieg jego pracy zawodowej, z tym że takie wystąpienie może nastąpić niewcześniej niż po upływie 2 lat od nadania ostatniego stopnia. Szef Służby Zagranicznej nadaje wyższy stopień dyplomatyczny w terminie miesiąca od dnia złożenia wniosku.
+**Art. 23.** [1. Stopień dyplomatyczny, na czas wykonywania zadań w placówce zagranicznej, nadaje dyplomacie delegowanemu, który spełnia warunki, o których mowa w art. 31 ust. 1 pkt 1 i 5–7, Szef Służby Zagranicznej, w terminie miesiąca od dnia złożenia wniosku. Pracodawca będący jednostką sektora finansów publicznych, występując do Szefa Służby Zagranicznej o nadanie stopnia dyplomatycznego, bierze pod uwagę kwalifikacje, umiejętności oraz przebieg kariery zawodowej dyplomaty delegowanego.] <1. Szef Służby Zagranicznej nadaje dyplomacie delegowanemu, który spełnia warunki, o których mowa w art. 31 ust. 1 pkt 1 i 5–7, stopień dyplomatyczny na czas wykonywania zadań w placówce zagranicznej, w terminie miesiąca od dnia złożenia wniosku przez osobę wykonującą czynności z zakresu prawa pracy w jednostce delegującej. Występując do Szefa Służby Zagranicznej o nadanie stopnia dyplomatycznego, osoba wykonująca czynności z zakresu prawa pracy w jednostce delegującej bierze pod uwagę kwalifikacje, umiejętności oraz przebieg kariery zawodowej dyplomaty delegowanego.> [2. Czynności z zakresu prawa pracy wobec dyplomatów delegowanych i pracowników delegowanych wykonuje dyrektor generalny urzędu delegującego albo osoba wyznaczona do wykonywania czynności z zakresu prawa pracy w delegującej jednostce sektora finansów publicznych.] <2. Czynności z zakresu prawa pracy wobec dyplomatów delegowanych i pracowników delegowanych wykonuje dyrektor generalny służby zagranicznej w ramach środków finansowych na ten cel, będących w dyspozycji ministra właściwego do spraw zagranicznych.> <2a. Przepisu ust. 2 nie stosuje się do dyplomatów delegowanych i pracowników delegowanych zatrudnionych w wydziałach lub w zespołach zadaniowych podległych ministrowi innemu niż minister właściwy do spraw zagranicznych, będących odrębnymi jednostkami budżetowymi działającymi w strukturze placówek zagranicznych. 2b. Czynności z zakresu prawa pracy wobec osób, o których mowa w ust. 2a, wykonuje dyrektor generalny jednostki delegującej w ramach posiadanych środków finansowych.> [3. Dyplomaci delegowani otrzymują wynagrodzenie i inne świadczenia określone w ustawie na zasadach przewidzianych dla dyplomatów zawodowych.] <3. Dyplomaci delegowani otrzymują wynagrodzenie, urlopy dodatkowe, o których mowa w art. 53i ust. 1 pkt 1 oraz w art. 58 ust. 3 i 5, i inne świadczenia określone w ustawie na zasadach przewidzianych dla dyplomatów zawodowych.> [4. Pracownicy delegowani otrzymują wynagrodzenie i inne świadczenia określone w ustawie na zasadach przewidzianych odpowiednio dla personelu pomocniczego lub personelu obsługi.] <4. Pracownicy delegowani otrzymują wynagrodzenie, urlopy dodatkowe, o których mowa w art. 53i ust. 1 pkt 1 oraz w art. 58 ust. 3 i 5, i inne świadczenia określone w ustawie na zasadach przewidzianych odpowiednio dla personelu pomocniczego i personelu obsługi.> 5. [Pracodawca, o którym mowa w ust. 1,] <Osoba wykonująca czynności z zakresu prawa pracy w jednostce delegującej> może wystąpić do Szefa Służby Zagranicznej o nadanie dyplomacie delegowanemu wyższego stopnia dyplomatycznego, jeżeli uzasadnia to przebieg jego pracy zawodowej, z tym że takie wystąpienie może nastąpić niewcześniej niż po upływie 2 lat od nadania ostatniego stopnia. Szef Służby Zagranicznej nadaje wyższy stopień dyplomatyczny w terminie miesiąca od dnia złożenia wniosku.
 
 **Art. 24.** Członka służby zagranicznej, gdy jest to uzasadnione interesem służby zagranicznej, za jego zgodą, można oddelegować do wykonywania obowiązków w organizacjach i instytucjach międzynarodowych.
 
@@ -562,6 +552,28 @@ source: pdf
 2. Ambasador – specjalny przedstawiciel Prezydenta Rzeczypospolitej Polskiej nie wchodzi w skład służby zagranicznej.
 
 **Art. 42a.** Placówki zagraniczne podlegają inspekcjom wykonywanym na polecenie dyrektora generalnego służby zagranicznej.
+
+**Art. 42b.**
+
+1. Minister właściwy do spraw zagranicznych może zapewnić wspólną obsługę finansową placówek zagranicznych i powierzyć ją, w drodze zarządzenia, jednostkom mu podległym lub urzędowi, który zapewnia jego obsługę, zwanym dalej „jednostkami obsługującymi”.
+
+2. Minister właściwy do spraw zagranicznych w zarządzeniu określa w szczególności:
+
+- **1)** placówki zagraniczne objęte wspólną obsługą finansową, zwane dalej „jednostkami obsługiwanymi”;
+- **2)** jednostki obsługujące;
+- **3)** zakres obowiązków powierzonych jednostkom obsługującym.
+
+**Art. 42c.**
+
+1. Zakres wspólnej obsługi finansowej nie może obejmować kompetencji kierowników jednostek obsługiwanych do dysponowania środkami publicznymi oraz zaciągania zobowiązań, a także sporządzania i zatwierdzania planu finansowego oraz dokonywania przeniesień wydatków w tym planie.
+
+2. W przypadku powierzenia jednostce obsługującej obowiązków z zakresu rachunkowości i sprawozdawczości jednostek obsługiwanych obowiązki te są powierzane w całości.
+
+3. Jednostka obsługująca ma prawo żądania od jednostki obsługiwanej informacji oraz wglądu w dokumentację w zakresie niezbędnym do wykonywania zadań w ramach wspólnej obsługi finansowej tej jednostki.
+
+4. Jednostka obsługiwana ma prawo żądania od jednostki obsługującej informacji oraz wglądu w dokumentację w zakresie zadań wykonywanych przez jednostkę obsługującą w ramach wspólnej obsługi finansowej.
+
+5. Jednostka obsługująca jest uprawniona do przetwarzania danych osobowych przetwarzanych przez jednostkę obsługiwaną w zakresie i w celu niezbędnych do wykonywania zadań w ramach wspólnej obsługi finansowej tej jednostki.
 
 #### Rozdział 4 Nabór do służby zagranicznej
 
@@ -936,12 +948,12 @@ source: pdf
 
 4. Minister właściwy do spraw zagranicznych, w porozumieniu z ministrem właściwym do spraw zdrowia, określi, w drodze rozporządzenia, wykaz miejsc o klimacie szczególnie szkodliwym dla zdrowia przebywających w nich na placówkach zagranicznych członków służby zagranicznej.
 
-5. Członkowi służby zagranicznej, dyplomacie delegowanemu oraz pracownikowi delegowanemu przysługuje jednorazowy urlop dodatkowy w wymiarze 5 dni:
+5. Członkowi służby zagranicznej [, dyplomacie delegowanemu oraz pracownikowi delegowanemu] przysługuje jednorazowy urlop dodatkowy w wymiarze 5 dni:
 
 - **1)** bezpośrednio przed podjęciem pracy w placówce zagranicznej oraz
 - **2)** bezpośrednio po zakończeniu pracy w placówce zagranicznej, o ile przebywał w placówce zagranicznej co najmniej 3 lata.
 
-6. Do urlopu wypoczynkowego członka służby zagranicznej wykonującego obowiązki służbowe w placówce zagranicznej, dyplomaty delegowanego oraz pracownika delegowanego nie wlicza się przypadających w tym okresie dni niebędących dniami pracy w państwie przyjmującym.
+6. Do urlopu wypoczynkowego członka służby zagranicznej wykonującego obowiązki służbowe w placówce zagranicznej [, dyplomaty delegowanego oraz pracownika delegowanego] nie wlicza się przypadających w tym okresie dni niebędących dniami pracy w państwie przyjmującym.
 
 **Art. 59.**
 
@@ -974,7 +986,7 @@ source: pdf
 
 2. Z dniem wejścia w życie ustawy członkowie personelu dyplomatyczno-konsularnego wykonujący w placówce zagranicznej zadania innego niż minister właściwy do spraw zagranicznych ministra lub kierownika jednostki sektora finansów publicznych stają się dyplomatami delegowanymi.
 
-3. Pracodawcą osób, o których mowa w ust. 2, staje się delegujące ministerstwo lub jednostka sektora finansów publicznych. Osoby te zachowują posiadany stopień dyplomatyczny.
+3. [Pracodawcą osób, o których mowa w ust. 2, staje się delegujące ministerstwo lub jednostka sektora finansów publicznych.] Osoby [te] <, o których mowa w ust. 2,> zachowują posiadany stopień dyplomatyczny.
 
 4. Z dniem wejścia w życie ustawy pracownicy personelu pomocniczego i personelu obsługi wykonujący w placówce zagranicznej zadania innego niż minister właściwy do spraw zagranicznych ministra lub kierownika jednostki sektora finansów publicznych stają się pracownikami delegowanymi.
 

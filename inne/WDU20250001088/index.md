@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-07-25 |
 | Data wydania | 2025-08-08 |
-| Ostatnia zmiana | 2025-08-18 |
+| Ostatnia zmiana | 2026-12-04 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001088) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/1088/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -197,7 +197,35 @@ source: pdf
 
 1. Instytut może ustanawiać i finansować stypendia dla osób, o których mowa w art. 3 ust. 2 pkt 8, oraz zwycięzców konkursów, o których mowa w art. 3 ust. 2 pkt 7.
 
-2. Minister określi, w drodze rozporządzenia, szczegółowe warunki i tryb przyznawania oraz pozbawiania stypendiów, o których mowa w ust. 1, a także rodzaje i wysokość stypendiów, mając na celu maksymalne uproszczenie procedury ich przyznawania oraz zapewnienie jej jednolitości i przejrzystości.
+2. Minister określi, w drodze rozporządzenia, szczegółowe warunki i tryb przyznawania oraz pozbawiania stypendiów, o których mowa w ust. 1, a także rodzaje i wysokość stypendiów, mając na celu maksymalne uproszczenie procedury ich przyznawania oraz zapewnienie jej jednolitości i przejrzystości. <Rozdział 3a Program Kościuszkowski
+
+**Art. 15a.**
+
+1. Ustanawia się Program Kościuszkowski, zwany dalej „Programem”.
+
+2. Celem Programu jest wspieranie inicjatyw kulturalnych, w tym z dziedziny edukacji kulturalnej, które prezentują polskie dziedzictwo historyczne jako element łączący wspólnotę państwową.
+
+3. W ramach Programu dofinansowaniu podlegają w szczególności przedsięwzięcia obejmujące: działania edukacji kulturalnej, wystawy, wydarzenia rocznicowe, działania wydawnicze, digitalizację oraz projekty upowszechniające wiedzę o dziedzictwie historycznym Rzeczypospolitej Polskiej.
+
+4. O dofinansowanie w ramach Programu mogą ubiegać się organizacje pozarządowe, samorządowe instytucje kultury oraz jednostki samorządu terytorialnego.
+
+5. Wyniki konkursów, o których mowa w art. 15c ust. 1, podlegają niezwłocznej publikacji w Biuletynie Informacji Publicznej Instytutu wraz z uzasadnieniem wyboru projektów.
+
+6. Program jest finansowany z budżetu państwa.
+
+7. Minister określi, w drodze rozporządzenia, szczegółowy tryb ogłaszania konkursów, kryteria oceny wniosków oraz sposób dokumentowania i rozliczania dotacji w ramach Programu, mając na względzie przejrzystość procedur, równe traktowanie wnioskodawców oraz efektywność wydatkowania środków publicznych.
+
+**Art. 15b.**
+
+1. Wykonawcą Programu jest Instytut.
+
+2. Minister nadzoruje realizację Programu.
+
+**Art. 15c.**
+
+1. Instytut ogłasza konkursy na realizację przedsięwzięć w ramach Programu, zawiera umowy z podmiotami realizującymi przedsięwzięcia, określające w szczególności kwotę dotacji oraz sposób i termin realizacji przedsięwzięcia, kontroluje wykonanie umów i dokonuje ich rozliczenia.
+
+2. Minister określi, w drodze rozporządzenia, wzór umowy o realizację przedsięwzięcia w ramach Programu, wzory sprawozdań oraz szczegółowy sposób przeprowadzania kontroli i rozliczenia dotacji, kierując się koniecznością zapewnienia efektywnej i terminowej realizacji zadań w ramach Programu oraz ochrony środków publicznych.
 
 #### Rozdział 4 Przepisy dostosowujące, przejściowe i końcowe
 

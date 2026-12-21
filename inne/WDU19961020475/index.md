@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1996-07-05 |
 | Data wydania | 1996-08-19 |
-| Ostatnia zmiana | 2026-06-25 |
+| Ostatnia zmiana | 2026-10-09 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19961020475) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1996/475/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -37,7 +37,7 @@ source: pdf
 
 - **1)** udzielanie podatnikom, płatnikom i inkasentom oraz innym podmiotom, na ich zlecenie lub na ich rzecz, porad, opinii i wyjaśnień z zakresu ich obowiązków:
     - **a)** podatkowych i celnych,
-    - **b)** dotyczących opłat, do których stosuje się przepisy ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111, z późn. zm. ),
+    - **b)** dotyczących opłat, do których stosuje się przepisy ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622, 825, 846, 875, 1098 i 1154),
     - **c)** dotyczących egzekucji administracyjnej związanej z obowiązkami, o których mowa w lit. a i b;
 
 - **2)** prowadzenie, w imieniu i na rzecz podatników, płatników i inkasentów, ksiąg rachunkowych, ksiąg podatkowych i innych ewidencji do celów podatkowych oraz udzielanie im pomocy w tym zakresie;
@@ -48,7 +48,7 @@ source: pdf
     - **c)** o wymianie informacji podatkowych – oraz udzielanie im pomocy w tym zakresie;
 
 - **4)** reprezentowanie podatników, płatników i inkasentów oraz innych podmiotów w postępowaniu przed organami administracji publicznej i w zakresie sądowej kontroli decyzji, postanowień i innych aktów administracyjnych w sprawach wymienionych w pkt 1 i 3a;
-- **5)** wykonywanie niezależnego audytu funkcji podatkowej, o którym mowa w art. 20zo § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2021 r. poz. 1540 i 1598).
+- **5)** wykonywanie niezależnego audytu funkcji podatkowej, o którym mowa w art. 20zo § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa.
 
 1a. Przepis ust. 1 stosuje się odpowiednio do czynności wykonywanych na rzecz osób trzecich odpowiedzialnych za zaległości podatkowe oraz następców prawnych podatników, płatników lub inkasentów w rozumieniu przepisów ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa.
 
@@ -83,7 +83,7 @@ source: pdf
 - **1)** organizacje zawodowe posiadające osobowość prawną, spółdzielnie, stowarzyszenia lub izby gospodarcze, jeżeli przedmiotem ich działalności statutowej jest również doradztwo podatkowe świadczone wyłącznie na rzecz ich członków, wpisane do rejestru, o którym mowa w art. 14, na dzień 1 marca 2026 r.;
 - **2)** firmy audytorskie uprawnione na podstawie odrębnych przepisów do badania sprawozdań finansowych;
 - **3)** spółki z ograniczoną odpowiedzialnością lub spółki akcyjne, które spełniają łącznie następujące warunki:
-    - **a)** większość członków zarządu stanowią doradcy podatkowi, a jeżeli zarząd składa się z nie więcej niż 2 osób, to jedna z nich jest doradcą podatkowym,
+    - **a)** większość członków zarządu stanowią doradcy podatkowi, a jeżeli zarząd składa się z niewięcej niż 2 osób, to jedna z nich jest doradcą podatkowym,
     - **b)** większość głosów w zgromadzeniu wspólników (akcjonariuszy) oraz w organach nadzoru przysługuje doradcom podatkowym, [c) w spółce akcyjnej wydawane są wyłącznie akcje imienne,]
     - **d)** zbycie akcji lub udziałów albo ustanowienie na nich zastawu wymaga zezwolenia udzielonego przez zarząd spółki.
 
@@ -110,17 +110,17 @@ source: pdf
 - **5)** posiada wyższe wykształcenie;
 - **6)** odbyła w Polsce sześciomiesięczną praktykę zawodową;
 - **7)** złożyła z wynikiem pozytywnym egzamin na doradcę podatkowego;
-- **8)** wystąpiła z wnioskiem o wpis na listę, nie później niż w okresie 3 lat od spełnienia warunku określonego w pkt 7.
+- **8)** wystąpiła z wnioskiem o wpis na listę, niepóźniej niż w okresie 3 lat od spełnienia warunku określonego w pkt 7.
 
 2. Na listę doradców podatkowych wpisuje się również osoby, które spełniają warunki określone w ust. 1 pkt 2–5 oraz:
 
 - **1)** są członkami Państwowej Komisji Egzaminacyjnej do spraw Doradztwa Podatkowego, zwanej dalej „Komisją Egzaminacyjną”, przez okres co najmniej 2 kolejnych lat lub
 - **2)** posiadają co najmniej stopień naukowy doktora habilitowanego w dziedzinie nauk społecznych w dyscyplinie nauki prawne lub ekonomia i finanse w zakresie prawa finansowego lub finansów.
 
-3. Na listę doradców podatkowych wpisuje się również osoby fizyczne, których kwalifikacje do wykonywania zawodu doradcy podatkowego zostały uznane na zasadach określonych w ustawie z dnia 22 grudnia 2015 r. o zasadach uznawania kwalifikacji zawodowych nabytych w państwach członkowskich Unii Europejskiej (Dz. U. z 2021 r. poz. 1646), zwanej dalej „ustawą o uznawaniu kwalifikacji”, jeżeli:
+3. Na listę doradców podatkowych wpisuje się również osoby fizyczne, których kwalifikacje do wykonywania zawodu doradcy podatkowego zostały uznane na zasadach określonych w ustawie z dnia 22 grudnia 2015 r. o zasadach uznawania kwalifikacji zawodowych nabytych w państwach członkowskich Unii Europejskiej (Dz. U. z 2026 r. poz. 166), zwanej dalej „ustawą o uznawaniu kwalifikacji”, jeżeli:
 
 - **1)** spełniają warunki określone w ust. 1 pkt 2 i 3;
-- **2)** wystąpią z wnioskiem o wpis na listę, nie później niż w terminie 12 miesięcy od dnia doręczenia decyzji o uznaniu kwalifikacji wydanej na podstawie art. 25 ust. 1 ustawy o uznawaniu kwalifikacji.
+- **2)** wystąpią z wnioskiem o wpis na listę, niepóźniej niż w terminie 12 miesięcy od dnia doręczenia decyzji o uznaniu kwalifikacji wydanej na podstawie art. 25 ust. 1 ustawy o uznawaniu kwalifikacji.
 
 4. W przypadku osoby nieposiadającej polskiego obywatelstwa do stwierdzenia pełni praw publicznych właściwe są przepisy prawa państwa, którego obywatelstwo posiada dana osoba.
 
@@ -324,11 +324,13 @@ source: pdf
 
 4. Zakres tematyczny egzaminu, o którym mowa w ust. 3, ustalany jest w stosunku do sędziów, asesorów sądowych i prokuratorów po zasięgnięciu opinii Ministra Sprawiedliwości, w stosunku do adwokatów, radców prawnych, notariuszy i biegłych rewidentów – właściwego samorządu zawodowego, a w stosunku do osób, o których mowa w ust. 5 – ministra właściwego do spraw finansów publicznych.
 
-5. Przepisy ust. 2 i 3 stosuje się odpowiednio do funkcjonariuszy Służby CelnoSkarbowej w służbie stałej, posiadających ośmioletni staż służby w Służbie CelnoSkarbowej.
+5. Przepisy ust. 2 i 3 stosuje się odpowiednio do funkcjonariuszy Służby Celno-Skarbowej w służbie stałej, posiadających ośmioletni staż służby w Służbie Celno-Skarbowej.
 
 **Art. 21.**
 
-1. Do egzaminu na doradcę podatkowego jest dopuszczona osoba spełniająca warunki, o których mowa w art. 6 ust. 1 pkt 2, 3 i 5 <, która złożyła do Komisji Egzaminacyjnej wniosek o dopuszczenie do egzaminu i wyznaczenie terminu części pisemnej egzaminu>. <1a. Wniosek, o którym mowa w ust. 1, zawiera:
+1. Do egzaminu na doradcę podatkowego jest dopuszczona osoba spełniająca warunki, o których mowa w art. 6 ust. 1 pkt 2, 3 i 5, która złożyła do Komisji Egzaminacyjnej wniosek o dopuszczenie do egzaminu i wyznaczenie terminu części pisemnej egzaminu.
+
+1a. Wniosek, o którym mowa w ust. 1, zawiera:
 
 - **1)** imię i nazwisko;
 - **2)** adres do korespondencji oraz adres poczty elektronicznej;
@@ -342,7 +344,7 @@ source: pdf
 - **3)** potwierdzenie dokonania opłaty wstępnej i opłaty egzaminacyjnej za część pisemną egzaminu;
 - **4)** oświadczenie o prawdziwości danych zawartych we wniosku i załączanych dokumentach.
 
-1c. Oświadczenia, o których mowa w ust. 1b pkt 1 i 4, składa się pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. ‒ Kodeks karny (Dz. U. z 2025 r. poz. 383 i 1818) oraz zawiera się w nich klauzulę o następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”, która zastępuje pouczenie organu o odpowiedzialności karnej za złożenie fałszywego oświadczenia.
+1c. Oświadczenia, o których mowa w ust. 1b pkt 1 i 4, składa się pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. ‒ Kodeks karny (Dz. U. z 2025 r. poz. 383, 1818 i 1872 oraz z 2026 r. poz. 902 i 988) oraz zawiera się w nich klauzulę o następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”, która zastępuje pouczenie organu o odpowiedzialności karnej za złożenie fałszywego oświadczenia.
 
 1d. Do wniosku, o którym mowa w ust. 1, dołącza się również dokument:
 
@@ -354,7 +356,7 @@ source: pdf
 
 1f. W przypadku osoby ubiegającej się o dopuszczenie do egzaminu będącej osobą niepełnosprawną, która wraz z wnioskiem, o którym mowa w ust. 1 albo art. 24 ust. 6, złoży wniosek o wydłużenie czasu trwania egzaminu, do którego załączy:
 
-- **1)** kopię orzeczenia potwierdzającego niepełnosprawność w rozumieniu art. 2 pkt 10 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2025 r. poz. 913, 1301, 1665 i 1746) w okresie przeprowadzania egzaminu,
+- **1)** kopię orzeczenia potwierdzającego niepełnosprawność w rozumieniu art. 2 pkt 10 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2026 r. poz. 884 i 1102) w okresie przeprowadzania egzaminu,
 - **2)** zaświadczenie lekarskie wystawione przez lekarza specjalistę właściwego ze względu na charakter niepełnosprawności, stwierdzające wynikające z niepełnosprawności trudności w wykonywaniu czynności technicznych, takich jak:
     - **a)** odczytywanie tekstu,
     - **b)** posługiwanie się sprzętem komputerowym w sposób umożliwiający sporządzenie odpowiedzi na pytania i zadania egzaminacyjne – czas trwania egzaminu ulega wydłużeniu.
@@ -423,7 +425,7 @@ source: pdf
 - **1)** nieoddelegowanie sędziów i członków Krajowej Izby Doradców Podatkowych do pracy w Komisji Egzaminacyjnej przez organy, o których mowa w ust. 3 pkt 2 i 4,
 - **2)** niezgłoszenie się osób spełniających warunki, o których mowa w ust. 3 pkt 3 – w terminie wyznaczonym przez ministra właściwego do spraw finansów publicznych. Skład Komisji Egzaminacyjnej zostaje uzupełniony w możliwie najkrótszym terminie.
 
-6. Kadencja Komisji Egzaminacyjnej trwa 4 lata. Komisja Egzaminacyjna może działać do czasu powołania Komisji Egzaminacyjnej kolejnej kadencji, nie dłużej jednak niż przez okres 6 miesięcy od dnia zakończenia kadencji.
+6. Kadencja Komisji Egzaminacyjnej trwa 4 lata. Komisja Egzaminacyjna może działać do czasu powołania Komisji Egzaminacyjnej kolejnej kadencji, niedłużej jednak niż przez okres 6 miesięcy od dnia zakończenia kadencji.
 
 6a. Nie można pełnić funkcji członka Komisji Egzaminacyjnej przez więcej niż dwie kolejno po sobie następujące kadencje Komisji Egzaminacyjnej.
 
@@ -453,7 +455,9 @@ source: pdf
 - **2)** powołuje i odwołuje spośród swoich członków zespoły do przygotowania pytań i zadań egzaminacyjnych;
 - **3)** publikuje w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego ministra właściwego do spraw finansów publicznych przykładowe pytania i zadania egzaminacyjne wraz z odpowiedziami.
 
-13. Komisja Egzaminacyjna przeprowadza egzaminy w sześcioosobowych składach egzaminacyjnych. [13a. Komisja Egzaminacyjna może zawierać z uczelniami posiadającymi uprawnienia do nadawania stopnia naukowego doktora habilitowanego w zakresie nauk ekonomicznych lub nauk prawnych umowy, o których mowa w art. 61 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2021 r. poz. 478, 619 i 1630), określające realizowany przez uczelnię program studiów obejmujący zakres wiedzy i umiejętności wymaganych w części pisemnej egzaminu na doradcę podatkowego. Do podpisania umowy w imieniu Komisji Egzaminacyjnej uprawniony jest jej Przewodniczący.]
+13. Komisja Egzaminacyjna przeprowadza egzaminy w sześcioosobowych składach egzaminacyjnych.
+
+13a. (uchylony)
 
 14. Obsługę administracyjno-biurową Komisji Egzaminacyjnej zapewnia komórka organizacyjna w urzędzie obsługującym ministra właściwego do spraw finansów publicznych wskazana przez tego ministra.
 
@@ -463,7 +467,7 @@ source: pdf
 
 1. Komisja Egzaminacyjna może zawierać z uczelniami posiadającymi uprawnienia do nadawania stopnia naukowego doktora habilitowanego w dziedzinie nauk społecznych w dyscyplinie nauki prawne lub ekonomia i finanse umowy, o których mowa w art. 61 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, z późn. zm. ), określające program studiów realizowany przez uczelnię obejmujący efekty uczenia się w zakresie wiedzy i umiejętności z dziedzin, o których mowa w art. 20 ust. 1, wymaganych w części pisemnej egzaminu na doradcę podatkowego. Do podpisania umowy w imieniu Komisji Egzaminacyjnej jest uprawniony jej przewodniczący.
 
-2. Umowy, o których mowa w ust. 1, są zawierane na wniosek uczelni. Wniosek podlega opłacie nie wyższej niż równowartość czterokrotności minimalnego wynagrodzenia za pracę, o którym mowa w ustawie z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę (Dz. U. z 2024 r. poz. 1773), zwanego dalej „minimalnym wynagrodzeniem”. Opłata ta stanowi dochód budżetu państwa. W przypadku gdy umowa nie została zawarta, połowa opłaty podlega zwrotowi.
+2. Umowy, o których mowa w ust. 1, są zawierane na wniosek uczelni. Wniosek podlega opłacie niewyższej niż równowartość czterokrotności minimalnego wynagrodzenia za pracę, o którym mowa w ustawie z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę (Dz. U. z 2024 r. poz. 1773), zwanego dalej „minimalnym wynagrodzeniem”. Opłata ta stanowi dochód budżetu państwa. W przypadku gdy umowa nie została zawarta, połowa opłaty podlega zwrotowi.
 
 3. Wniosek, o którym mowa w ust. 2, zawiera:
 
@@ -473,7 +477,7 @@ source: pdf
 
 4. Do wniosku, o którym mowa w ust. 2, dołącza się dokumenty potwierdzające spełnianie przez uczelnię warunku określonego w ust. 1 i realizowanie przez nią programu studiów obejmującego efekty uczenia się w zakresie wiedzy i umiejętności z dziedzin, o których mowa w art. 20 ust. 1, wymaganych w części pisemnej egzaminu na doradcę podatkowego oraz potwierdzenie dokonania opłaty, o której mowa w ust. 2.
 
-5. Wniosek, o którym mowa w ust. 2, składa się nie później niż na 6 miesięcy przed dniem rozpoczęcia roku akademickiego, od którego miałaby zgodnie z wnioskiem obowiązywać umowa.
+5. Wniosek, o którym mowa w ust. 2, składa się niepóźniej niż na 6 miesięcy przed dniem rozpoczęcia roku akademickiego, od którego miałaby zgodnie z wnioskiem obowiązywać umowa.
 
 6. Umowy, o których mowa w ust. 1, są zawierane na okresy odpowiadające latom akademickim.
 
@@ -491,7 +495,7 @@ source: pdf
 11. W przypadku stwierdzenia przez Komisję Egzaminacyjną w wyniku bieżącej weryfikacji, o której mowa w ust. 9, że uczelnia:
 
 - **1)** utraciła uprawnienia do nadawania stopnia naukowego, o którym mowa w ust. 1, lub
-- **2)** nie realizuje programu studiów obejmującego efekty uczenia się w zakresie wiedzy i umiejętności z dziedzin, o których mowa w art. 20 ust. 1, wymaganych w części pisemnej egzaminu na doradcę podatkowego ‒ umowa ulega rozwiązaniu z końcem roku akademickiego, w którym Komisja Egzaminacyjna stwierdziła niespełnienie przez uczelnię warunku zawarcia tej umowy określonego w ust. 1, chyba że uczelnia nie później niż na 3 miesiące przed dniem rozpoczęcia następnego roku akademickiego spełni ten warunek.
+- **2)** nie realizuje programu studiów obejmującego efekty uczenia się w zakresie wiedzy i umiejętności z dziedzin, o których mowa w art. 20 ust. 1, wymaganych w części pisemnej egzaminu na doradcę podatkowego ‒ umowa ulega rozwiązaniu z końcem roku akademickiego, w którym Komisja Egzaminacyjna stwierdziła niespełnienie przez uczelnię warunku zawarcia tej umowy określonego w ust. 1, chyba że uczelnia niepóźniej niż na 3 miesiące przed dniem rozpoczęcia następnego roku akademickiego spełni ten warunek.
 
 **Art. 22c.** Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia:
 
@@ -506,7 +510,8 @@ source: pdf
 1. Przewodniczący Komisji Egzaminacyjnej:
 
 - **1)** reprezentuje ją na zewnątrz i kieruje jej pracami, w szczególności:
-    - **a)** wyznacza składy egzaminacyjne spośród członków Komisji Egzaminacyjnej oraz wyznacza przewodniczących i sekretarzy tych składów, <b) powołuje spośród członków Komisji Egzaminacyjnej trzyosobowe zespoły do spraw zawarcia i zmiany umowy, o której mowa w art. 22b ust. 1, i bieżącej weryfikacji umowy, o której mowa w art. 22b ust. 9, oraz wyznacza spośród członków tych zespołów ich przewodniczących;>
+    - **a)** wyznacza składy egzaminacyjne spośród członków Komisji Egzaminacyjnej oraz wyznacza przewodniczących i sekretarzy tych składów,
+    - **b)** powołuje spośród członków Komisji Egzaminacyjnej trzyosobowe zespoły do spraw zawarcia i zmiany umowy, o której mowa w art. 22b ust. 1, i bieżącej weryfikacji umowy, o której mowa w art. 22b ust. 9, oraz wyznacza spośród członków tych zespołów ich przewodniczących;
 
 - **2)** przygotowuje zestawy pytań i zadań egzaminacyjnych na poszczególne egzaminy spośród pytań i zadań egzaminacyjnych przygotowanych przez zespoły, o których mowa w art. 22 ust. 12 pkt 2;
 - **3)** przedstawia ministrowi właściwemu do spraw finansów publicznych coroczne sprawozdanie z działalności Komisji Egzaminacyjnej za każdy rok jej kadencji, uwzględniające udział każdego z członków Komisji Egzaminacyjnej w jej pracach, w terminie do końca miesiąca następującego po miesiącu, w którym upływa rok kadencji, za który jest przedstawiane sprawozdanie, a w przypadku upływu kadencji Komisji Egzaminacyjnej przed tym terminem – na miesiąc przed zakończeniem tej kadencji;
@@ -523,7 +528,9 @@ source: pdf
 
 **Art. 24.**
 
-1. Egzamin na doradcę podatkowego składa się z części pisemnej i ustnej. <1a. Egzamin jest przeprowadzany przy wykorzystaniu systemu teleinformatycznego e-Doradca, zwanego dalej „e-Doradcą”.>
+1. Egzamin na doradcę podatkowego składa się z części pisemnej i ustnej.
+
+1a. Egzamin jest przeprowadzany przy wykorzystaniu systemu teleinformatycznego e-Doradca, zwanego dalej „e-Doradcą”.
 
 2. Warunkiem dopuszczenia do części ustnej jest zdanie z wynikiem pozytywnym części pisemnej egzaminu.
 
@@ -531,11 +538,17 @@ source: pdf
 
 4. Kandydat może przystępować do części ustnej egzaminu lub powtarzać tę część egzaminu w okresie roku od dnia ogłoszenia wyniku części pisemnej egzaminu.
 
-5. Egzamin na doradcę podatkowego w stosunku do osób, które ukończyły studia, których program zrealizowany został w ramach umowy, o której mowa w [art. 22 ust. 13a] < art. 22b ust. 1>, obejmuje tylko część ustną.
+5. Egzamin na doradcę podatkowego w stosunku do osób, które ukończyły studia, których program zrealizowany został w ramach umowy, o której mowa w art. 22b ust. 1, obejmuje tylko część ustną.
 
-6. W przypadku, o którym mowa w ust. 5, kandydat może przystępować do części ustnej egzaminu lub powtarzać tę część egzaminu w okresie roku od dnia złożenia [wniosku o dopuszczenie do części ustnej egzaminu] <wniosku o dopuszczenie do egzaminu i wyznaczenie terminu części ustnej egzaminu> po raz pierwszy, nie później jednak niż w okresie 2 lat od ukończenia studiów. <7. Do wniosku, o którym mowa w ust. 6, stosuje się odpowiednio przepisy art. 21 ust. 1–1f, przy czym do wniosku dołącza się również suplement do dyplomu dokumentujący ukończenie studiów objętych umową, o której mowa w art. 22b ust. 1.
+6. W przypadku, o którym mowa w ust. 5, kandydat może przystępować do części ustnej egzaminu lub powtarzać tę część egzaminu w okresie roku od dnia złożenia wniosku o dopuszczenie do egzaminu i wyznaczenie terminu części ustnej egzaminu po raz pierwszy, niepóźniej jednak niż w okresie 2 lat od ukończenia studiów.
 
-8. W przypadku niezrealizowania przez osobę, która złożyła wniosek, o którym mowa w ust. 6, programu studiów objętego umową, o której mowa w art. 22b ust. 1, na warunkach określonych tą umową, Komisja Egzaminacyjna podejmuje decyzję o odmowie dopuszczenia do egzaminu. Przepisy art. 21 ust. 2a–2c stosuje się odpowiednio.> < Art. 24a. 1. Cykl egzaminacyjny rozpoczyna się z dniem wyznaczenia terminu części pisemnej egzaminu na doradcę podatkowego na skutek złożenia wniosku, o którym mowa w art. 21 ust. 1, i kończy się z dniem:
+7. Do wniosku, o którym mowa w ust. 6, stosuje się odpowiednio przepisy art. 21 ust. 1–1f, przy czym do wniosku dołącza się również suplement do dyplomu dokumentujący ukończenie studiów objętych umową, o której mowa w art. 22b ust. 1.
+
+8. W przypadku niezrealizowania przez osobę, która złożyła wniosek, o którym mowa w ust. 6, programu studiów objętego umową, o której mowa w art. 22b ust. 1, na warunkach określonych tą umową, Komisja Egzaminacyjna podejmuje decyzję o odmowie dopuszczenia do egzaminu. Przepisy art. 21 ust. 2a– 2c stosuje się odpowiednio.
+
+**Art. 24a.**
+
+1. Cykl egzaminacyjny rozpoczyna się z dniem wyznaczenia terminu części pisemnej egzaminu na doradcę podatkowego na skutek złożenia wniosku, o którym mowa w art. 21 ust. 1, i kończy się z dniem:
 
 - **1)** uzyskania przez kandydata na doradcę podatkowego pozytywnego wyniku z części ustnej tego egzaminu albo
 - **2)** upływu okresu, o którym mowa w art. 24 ust. 4, albo
@@ -594,8 +607,14 @@ source: pdf
 **Art. 24c.** Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, sposób korzystania z e-Doradcy, w tym:
 
 - **1)** udostępniania kont użytkowników,
-- **2)** uwierzytelniania użytkowników, 3) potwierdzania składania i doręczania pism w sprawach dotyczących egzaminu na doradcę podatkowego między Komisją Egzaminacyjną a kandydatem na doradcę podatkowego – mając na względzie potrzebę zapewnienia elektronicznej formy przeprowadzenia egzaminu i usprawnienia komunikacji między użytkownikami kont, z zachowaniem bezpieczeństwa, wiarygodności i niezaprzeczalności przekazywanych danych oraz potrzebę ich ochrony przed nieuprawnionym dostępem. < Art. 25. 1. Za:
-- **1)** złożenie wniosku, o którym mowa w art. 21 ust. 1, i wniosku, o którym mowa w art. 24 ust. 6, pobiera się opłatę wstępną nie wyższą niż równowartość minimalnego wynagrodzenia;
+- **2)** uwierzytelniania użytkowników,
+- **3)** potwierdzania składania i doręczania pism w sprawach dotyczących egzaminu na doradcę podatkowego między Komisją Egzaminacyjną a kandydatem na doradcę podatkowego – mając na względzie potrzebę zapewnienia elektronicznej formy przeprowadzenia egzaminu i usprawnienia komunikacji między użytkownikami kont, z zachowaniem bezpieczeństwa, wiarygodności i niezaprzeczalności przekazywanych danych oraz potrzebę ich ochrony przed nieuprawnionym dostępem.
+
+**Art. 25.**
+
+1. Za:
+
+- **1)** złożenie wniosku, o którym mowa w art. 21 ust. 1, i wniosku, o którym mowa w art. 24 ust. 6, pobiera się opłatę wstępną niewyższą niż równowartość minimalnego wynagrodzenia;
 - **2)** egzamin na doradcę podatkowego pobiera się opłaty egzaminacyjne, oddzielnie za część pisemną i ustną egzaminu, przy czym każda z tych opłat nie może być wyższa niż równowartość minimalnego wynagrodzenia.
 
 2. Opłata wstępna i opłaty egzaminacyjne stanowią dochód budżetu państwa.
@@ -607,7 +626,7 @@ source: pdf
 - **1)** wydania decyzji, o której mowa w art. 21 ust. 2 albo art. 24 ust. 8;
 - **2)** gdy część pisemna lub ustna egzaminu nie dojdzie do skutku z przyczyn nieleżących po stronie kandydata na doradcę podatkowego.
 
-5. W przypadku nieprzystąpienia przez kandydata na doradcę podatkowego do części pisemnej lub ustnej egzaminu, na jego wniosek złożony nie później niż w terminie 14 dni od wyznaczonego dla tego kandydata dnia przeprowadzenia części pisemnej lub ustnej egzaminu, połowa opłaty egzaminacyjnej uiszczonej za daną część egzaminu podlega zwrotowi, jednak tylko raz dla każdej z części egzaminu w trakcie cyklu egzaminacyjnego.
+5. W przypadku nieprzystąpienia przez kandydata na doradcę podatkowego do części pisemnej lub ustnej egzaminu, na jego wniosek złożony niepóźniej niż w terminie 14 dni od wyznaczonego dla tego kandydata dnia przeprowadzenia części pisemnej lub ustnej egzaminu, połowa opłaty egzaminacyjnej uiszczonej za daną część egzaminu podlega zwrotowi, jednak tylko raz dla każdej z części egzaminu w trakcie cyklu egzaminacyjnego.
 
 6. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, wysokość opłat, o których mowa w ust. 1, mając na uwadze koszty rozpatrywania wniosków, o których mowa w art. 21 ust. 1 i art. 24 ust. 6, i przeprowadzania egzaminu na doradcę podatkowego oraz wydatki związane z funkcjonowaniem Komisji Egzaminacyjnej.
 
@@ -623,7 +642,7 @@ source: pdf
 - **2)** pisemnym zobowiązaniu osób upoważnionych do przetwarzania danych osobowych do zachowania tych danych w tajemnicy;
 - **3)** zapewnieniu ochrony przed nieuprawnionym dostępem do e-Doradcy.
 
-3. Dane, o których mowa w ust. 2, są przechowywane wyłącznie przez okres nie dłuższy, niż jest to niezbędne, i w zakresie koniecznym do realizacji celów przetwarzania danych osobowych oraz podlegają przeglądowi nie rzadziej niż co 5 lat od dnia ich uzyskania.
+3. Dane, o których mowa w ust. 2, są przechowywane wyłącznie przez okres niedłuższy, niż jest to niezbędne, i w zakresie koniecznym do realizacji celów przetwarzania danych osobowych oraz podlegają przeglądowi nierzadziej niż co 5 lat od dnia ich uzyskania.
 
 4. Dane osobowe kandydatów na doradców podatkowych są usuwane po upływie:
 
@@ -653,17 +672,17 @@ source: pdf
 - **1)** (utracił moc) 1a) osoba fizyczna prowadząca działalność we własnym imieniu i na własny rachunek lub jako uczestnik spółki niemającej osobowości prawnej;
 - **2)** osoba pozostająca w stosunku pracy lub będąca stroną umowy cywilnoprawnej z:
     - **a)** podmiotami, o których mowa w pkt 1a, oraz z podmiotami, o których mowa w art. 3 i art. 4 ust. 1,
-    - **b)** pozostałymi przedsiębiorcami w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2021 r. poz. 162).
+    - **b)** pozostałymi przedsiębiorcami w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507).
 
-2. Doradcy podatkowi mogą wykonywać swój zawód, uczestnicząc w spółkach, o których mowa w ust. 1 pkt 1a, pod warunkiem że komplementariuszami w spółce komandytowej i spółce komandytowo-akcyjnej oraz wspólnikami w pozostałych spółkach są wyłącznie doradcy podatkowi, adwokaci, radcowie prawni, biegli rewidenci, rzecznicy patentowi lub prawnicy zagraniczni wykonujący stałą praktykę na podstawie przepisów ustawy z dnia 5 lipca 2002 r. o świadczeniu przez prawników zagranicznych pomocy prawnej w Rzeczypospolitej Polskiej (Dz. U. z 2020 r. poz. 823), z tym że większość komplementariuszy w spółce komandytowej i spółce komandytowo-akcyjnej oraz wspólników w pozostałych spółkach stanowią podmioty wymienione w art. 3. Jeżeli w spółce komandytowej i spółce komandytowo-akcyjnej jest nie więcej niż dwóch komplementariuszy lub pozostałe spółki składają się z dwóch wspólników, jeden z nich powinien być podmiotem wymienionym w art. 3.
+2. Doradcy podatkowi mogą wykonywać swój zawód, uczestnicząc w spółkach, o których mowa w ust. 1 pkt 1a, pod warunkiem że komplementariuszami w spółce komandytowej i spółce komandytowo-akcyjnej oraz wspólnikami w pozostałych spółkach są wyłącznie doradcy podatkowi, adwokaci, radcowie prawni, biegli rewidenci, rzecznicy patentowi lub prawnicy zagraniczni wykonujący stałą praktykę na podstawie przepisów ustawy z dnia 5 lipca 2002 r. o świadczeniu przez prawników zagranicznych pomocy prawnej w Rzeczypospolitej Polskiej (Dz. U. z 2020 r. poz. 823), z tym że większość komplementariuszy w spółce komandytowej i spółce komandytowo-akcyjnej oraz wspólników w pozostałych spółkach stanowią podmioty wymienione w art. 3. Jeżeli w spółce komandytowej i spółce komandytowo-akcyjnej jest niewięcej niż dwóch komplementariuszy lub pozostałe spółki składają się z dwóch wspólników, jeden z nich powinien być podmiotem wymienionym w art. 3.
 
-3. Doradca podatkowy wykonujący zawód w ramach stosunku pracy, o którym mowa w ust. 1 pkt 2 lit. b, wykonuje czynności doradztwa podatkowego jedynie na rzecz podmiotu, w którym jest zatrudniony. W przypadku gdy podmiotem zatrudniającym doradcę podatkowego jest podmiot zobowiązany do sporządzenia skonsolidowanego sprawozdania finansowego, o którym mowa w rozdziale 6 ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2023 r. poz. 120, z późn. zm. ), doradca podatkowy w ramach stosunku pracy może wykonywać czynności doradztwa podatkowego także na rzecz podmiotów objętych tym sprawozdaniem sporządzanym przez podmiot, w którym jest zatrudniony.
+3. Doradca podatkowy wykonujący zawód w ramach stosunku pracy, o którym mowa w ust. 1 pkt 2 lit. b, wykonuje czynności doradztwa podatkowego jedynie na rzecz podmiotu, w którym jest zatrudniony. W przypadku gdy podmiotem zatrudniającym doradcę podatkowego jest podmiot zobowiązany do sporządzenia skonsolidowanego sprawozdania finansowego, o którym mowa w rozdziale 6 ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2026 r. poz. 522, 640 i 644), doradca podatkowy w ramach stosunku pracy może wykonywać czynności doradztwa podatkowego także na rzecz podmiotów objętych tym sprawozdaniem sporządzanym przez podmiot, w którym jest zatrudniony.
 
 4. Doradca podatkowy wykonujący zawód na podstawie umowy cywilnoprawnej, o której mowa w ust. 1 pkt 2 lit. b, wykonuje czynności doradztwa podatkowego tylko na rzecz drugiej strony tej umowy.
 
 **Art. 27a.**
 
-1. Doradca podatkowy wykonujący zawód obowiązany jest posiadać adres do doręczeń elektronicznych, o którym mowa w art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. poz. 2320 oraz z 2021 r. poz. 72, 802, 1135, 1163 i 1598), wpisany do bazy adresów elektronicznych, o której mowa w art. 25 tej ustawy.
+1. Doradca podatkowy wykonujący zawód obowiązany jest posiadać adres do doręczeń elektronicznych, o którym mowa w art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2026 r. poz. 3 i 507), wpisany do bazy adresów elektronicznych, o której mowa w art. 25 tej ustawy.
 
 2. Krajowa Rada Doradców Podatkowych występuje do ministra właściwego do spraw informatyzacji o wykreślenie adresu do doręczeń elektronicznych z bazy adresów elektronicznych w przypadku wymierzenia kary dyscyplinarnej zawieszenia prawa wykonywania zawodu doradcy podatkowego albo pozbawienia prawa wykonywania zawodu doradcy podatkowego.
 
@@ -732,10 +751,7 @@ source: pdf
 
 3. Przepis ust. 1 i 2 stosuje się odpowiednio do osób zatrudnionych przez doradcę podatkowego oraz przez podmioty, o których mowa w art. 4 ust. 1, w zakresie wykonywania przez te osoby czynności doradztwa podatkowego.
 
-4. Obowiązek, o którym mowa w ust. 1, nie dotyczy informacji:
-
-- **1)** udostępnianych na podstawie przepisów o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu,
-- **2)** przekazywanych na podstawie przepisów rozdziału 11a działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa – w zakresie określonym tymi przepisami.
+4. Obowiązek, o którym mowa w ust. 1, nie dotyczy informacji udostępnianych na podstawie przepisów o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu w zakresie określonym tymi przepisami.
 
 5. Przepisy art. 15 ust. 1 i 3, art. 18 i art. 19 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Dz. Urz. UE L 119 z 04.05.2016, str. 1, z późn. zm. ) stosuje się w zakresie, w jakim nie naruszają obowiązku zachowania przez doradcę podatkowego lub osoby, o których mowa w ust. 3, tajemnicy zawodowej, o której mowa w ust. 1 i 3.
 
@@ -1024,7 +1040,7 @@ source: pdf
 
 2. Do przetwarzania danych osobowych administrator danych dopuszcza osoby posiadające pisemne upoważnienie.
 
-3. Dane osobowe przetwarzane w celu realizacji zadań lub obowiązków określonych w ustawie podlegają przeglądowi nie rzadziej niż co 5 lat od dnia ich uzyskania.
+3. Dane osobowe przetwarzane w celu realizacji zadań lub obowiązków określonych w ustawie podlegają przeglądowi nierzadziej niż co 5 lat od dnia ich uzyskania.
 
 #### Rozdział 9 Odpowiedzialność dyscyplinarna
 
@@ -1164,7 +1180,7 @@ source: pdf
 
 3. Do rozpoznania odwołania stosuje się przepisy Kodeksu postępowania cywilnego o apelacji. Od orzeczenia sądu apelacyjnego kasacja nie przysługuje.
 
-4. Prawomocne orzeczenie w zakresie kary pieniężnej oraz kosztów postępowania stanowi tytuł egzekucyjny w rozumieniu art. 777 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2024 r. poz. 1568, z późn. zm. ) i po nadaniu mu klauzuli wykonalności przez sąd rejonowy właściwy ze względu na siedzibę sądu dyscyplinarnego, który wydał to orzeczenie, podlega wykonaniu w drodze egzekucji prowadzonej w trybie tej ustawy.
+4. Prawomocne orzeczenie w zakresie kary pieniężnej oraz kosztów postępowania stanowi tytuł egzekucyjny w rozumieniu art. 777 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2026 r. poz. 468, 473, 830, 1003 i 1046) i po nadaniu mu klauzuli wykonalności przez sąd rejonowy właściwy ze względu na siedzibę sądu dyscyplinarnego, który wydał to orzeczenie, podlega wykonaniu w drodze egzekucji prowadzonej w trybie tej ustawy.
 
 5. W postępowaniu egzekucyjnym, o którym mowa w ust. 4, czynności przewidziane dla wierzyciela podejmuje przewodniczący Krajowej Rady Doradców Podatkowych albo upoważniony przez niego członek Krajowej Rady Doradców Podatkowych.
 
@@ -1210,7 +1226,7 @@ source: pdf
 
 **Art. 79.** W sprawach nieuregulowanych w ustawie do postępowania dyscyplinarnego stosuje się odpowiednio przepisy:
 
-- **1)** ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2025 r. poz. 46, 304, 1178 i 1420);
+- **1)** ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2026 r. poz. 490, 421, 638, 760, 882 i 901);
 - **2)** rozdziałów I–III ustawy z dnia 6 czerwca 1997 r. – Kodeks karny.
 
 **Art. 80.** Członkowie Sądu Dyscyplinarnego oraz Wyższego Sądu Dyscyplinarnego w zakresie orzekania są niezawiśli i podlegają tylko ustawom i zasadom etyki zawodowej.

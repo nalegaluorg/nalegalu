@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1997-08-21 |
 | Data wydania | 1997-09-23 |
-| Ostatnia zmiana | 2026-06-30 |
+| Ostatnia zmiana | 2026-12-09 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19971110724) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1997/724/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -39,7 +39,7 @@ source: pdf
 
 **Art. 2.**
 
-1. Ustawa reguluje postępowanie ze zwierzętami kręgowymi, w tym zwierzętami kręgowymi wykorzystywanymi w celach naukowych lub edukacyjnych w zakresie nieuregulowanym w ustawie z dnia 15 stycznia 2015 r. o ochronie zwierząt wykorzystywanych do celów naukowych lub edukacyjnych (Dz. U. z 2023 r. poz. 465).
+1. Ustawa reguluje postępowanie ze zwierzętami kręgowymi, w tym zwierzętami kręgowymi wykorzystywanymi w celach naukowych lub edukacyjnych w zakresie nieuregulowanym w ustawie z dnia 15 stycznia 2015 r. o ochronie zwierząt wykorzystywanych do celów naukowych lub edukacyjnych (Dz. U. z 2023 r. poz. 465 oraz z 2025 r. poz. 1795).
 
 2. (uchylony)
 
@@ -48,7 +48,7 @@ source: pdf
 **Art. 3a.** Do postępowań w sprawach:
 
 - **1)** o których mowa w art. 10, art. 13 oraz art. 24a,
-- **2)** dotyczących uchylenia, zmiany lub stwierdzenia nieważności decyzji wydanej na podstawie art. 10, art. 13 lub art. 24a oraz w sprawach wznowienia postępowania zakończonego wydaniem takiej decyzji – nie stosuje się przepisów art. 29 i art. 32 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2023 r. poz. 221, 641 i 803) oraz działu III ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy (Dz. U. z 2022 r. poz. 541).
+- **2)** dotyczących uchylenia, zmiany lub stwierdzenia nieważności decyzji wydanej na podstawie art. 10, art. 13 lub art. 24a oraz w sprawach wznowienia postępowania zakończonego wydaniem takiej decyzji – nie stosuje się przepisów art. 29 i art. 32 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507) oraz działu III ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy (Dz. U. z 2026 r. poz. 30, 507 i 734).
 
 **Art. 4.** Ilekroć w ustawie jest mowa o:
 
@@ -75,9 +75,8 @@ source: pdf
 - **21)** „zwierzętach wolno żyjących (dzikich)” – rozumie się przez to zwierzęta nieudomowione żyjące w warunkach niezależnych od człowieka;
 - **22)** (uchylony)
 - **23)** (uchylony)
-- **24)** „kurczętach brojlerach” – rozumie się przez to ptaki z gatunku Gallus gallus utrzymywane w celu pozyskania mięsa;
-- **25)** „schronisku dla zwierząt” – rozumie się przez to zakład w rozumieniu art. 4 pkt 27 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/429 z dnia 9 marca 2016 r. w sprawie przenośnych chorób zwierząt oraz zmieniającego i uchylającego niektóre akty w dziedzinie zdrowia zwierząt („Prawo o zdrowiu zwierząt”) (Dz. Urz. UE L 84 z 31.03.2016, str. 1, z późn. zm. ), w którym są utrzymywane zwierzęta bezdomne inne niż [zwierzęta gospodarskie.]<zwierzęta gospodarskie, z wyłączeniem domu tymczasowego;>
-- **26)** „domu tymczasowym” – rozumie się przez to gospodarstwo domowe, w którym zwierzę bezdomne zostało umieszczone przez podmiot prowadzący schronisko dla zwierząt albo przez organizację społeczną, której statutowym celem działania jest ochrona zwierząt, w celu zapewnienia temu zwierzęciu opieki.
+- **24)** „kurczętach brojlerach” – rozumie się przez to ptaki z gatunku Gallus gallus utrzymywane w celu pozyskania mięsa; [25) „schronisku dla zwierząt” – rozumie się przez to zakład w rozumieniu art. 4 pkt 27 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/429 z dnia 9 marca 2016 r. w sprawie przenośnych chorób zwierząt oraz zmieniającego i uchylającego niektóre akty w dziedzinie zdrowia zwierząt („Prawo o zdrowiu zwierząt”) (Dz. Urz. UE L 84 z 31.03.2016, str. 1, z późn. zm. ), w którym są utrzymywane zwierzęta bezdomne inne niż zwierzęta gospodarskie;] <25) „schronisku dla zwierząt” – rozumie się przez to zakład w rozumieniu art. 4 pkt 27 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/429 z dnia 9 marca 2016 r. w sprawie przenośnych chorób zwierząt oraz zmieniającego i uchylającego niektóre akty w dziedzinie zdrowia zwierząt („Prawo o zdrowiu zwierząt”) (Dz. Urz. UE L 84 z 31.03.2016, str. 1, z późn. zm. ), w którym są utrzymywane zwierzęta bezdomne inne niż zwierzęta gospodarskie, z wyłączeniem domu tymczasowego;> <26) „domu tymczasowym” – rozumie się przez to gospodarstwo domowe, w którym zwierzę bezdomne zostało umieszczone przez podmiot prowadzący schronisko dla zwierząt albo przez organizację społeczną, której statutowym celem działania jest ochrona zwierząt, w celu zapewnienia temu zwierzęciu opieki;>
+- **26)** „kojcu” – rozumie się przez to miejsce, w którym utrzymuje się psa na ograniczonej przestrzeni poza lokalem mieszkalnym, z której nieuwiązany pies nie może samodzielne wyjść, znajdujące się na ogrodzonym lub nieogrodzonym terenie.
 
 **Art. 5.** Każde zwierzę wymaga humanitarnego traktowania.
 
@@ -92,8 +91,8 @@ source: pdf
 - **5)** usuwania osobników bezpośrednio zagrażających ludziom lub innym zwierzętom, jeżeli nie jest możliwy inny sposób usunięcia zagrożenia,
 - **6)** polowań, odstrzałów i ograniczania populacji zwierząt łownych,
 - **7)** usypiania ślepych miotów,
-- **8)** czynności podlegających zakazom w stosunku do gatunków chronionych, określonym w ustawie z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz. U. z 2022 r. poz. 916, 1726, 2185 i 2375) wykonywanych na podstawie właściwych zezwoleń,
-- **9)** uśmiercania zwierząt należących do: poz. 1718 oraz z 2022 r. poz. 2375),
+- **8)** czynności podlegających zakazom w stosunku do gatunków chronionych, określonym w ustawie z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz. U. z 2026 r. poz. 1315) wykonywanych na podstawie właściwych zezwoleń,
+- **9)** uśmiercania zwierząt należących do: z 2023 r. poz. 1589 oraz z 2025 r. poz. 1795),
     - **a)** inwazyjnych gatunków obcych stwarzających zagrożenie dla Unii w rozumieniu art. 3 pkt 3 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1143/2014 z dnia 22 października 2014 r. w sprawie działań zapobiegawczych i zaradczych w odniesieniu do wprowadzania i rozprzestrzeniania inwazyjnych gatunków obcych (Dz. Urz. UE L 317 z 04.11.2014, str. 35, z późn. zm. ),
     - **b)** inwazyjnych gatunków obcych stwarzających zagrożenie dla Polski, umieszczonych na liście inwazyjnych gatunków obcych stwarzających zagrożenie dla Polski określonej w przepisach wydanych na podstawie art. 23 ust. 1 ustawy z dnia 11 sierpnia 2021 r. o gatunkach obcych (Dz. U.
     - **c)** inwazyjnych gatunków obcych, które prawdopodobnie spełniają kryteria uznania ich za inwazyjne gatunki obce stwarzające zagrożenie dla Unii, umieszczonych na liście inwazyjnych gatunków obcych, które prawdopodobnie spełniają kryteria uznania ich za inwazyjne gatunki obce stwarzające zagrożenie dla Unii, określonej w przepisach wydanych na podstawie art. 30 ust. 1 ustawy z dnia 11 sierpnia 2021 r. o gatunkach obcych – prowadzonych zgodnie z art. 33 oraz przepisami odrębnymi.
@@ -135,7 +134,7 @@ source: pdf
 
 - **1)** schronisku dla zwierząt, jeżeli jest to zwierzę domowe lub laboratoryjne, lub
 - **2)** gospodarstwu rolnemu wskazanemu przez wójta (burmistrza, prezydenta miasta), jeżeli jest to zwierzę gospodarskie, lub
-- **3)** ogrodowi zoologicznemu, schronisku dla zwierząt, azylowi dla zwierząt lub Centralnemu Azylowi dla Zwierząt, o którym mowa w ustawie z dnia 4 listopada 2022 r. o Centralnym Azylu dla Zwierząt (Dz. U. poz. 2375), jeżeli jest to zwierzę wykorzystywane do celów rozrywkowych, widowiskowych, filmowych, sportowych lub utrzymywane w ogrodach zoologicznych.
+- **3)** ogrodowi zoologicznemu, schronisku dla zwierząt, azylowi dla zwierząt lub Centralnemu Azylowi dla Zwierząt, o którym mowa w ustawie z dnia 4 listopada 2022 r. o Centralnym Azylu dla Zwierząt (Dz. U. z 2026 r. poz. 1049), jeżeli jest to zwierzę wykorzystywane do celów rozrywkowych, widowiskowych, filmowych, sportowych lub utrzymywane w ogrodach zoologicznych.
 
 1a. Decyzja, o której mowa w ust. 1, podejmowana jest z urzędu po uzyskaniu informacji od Policji, straży gminnej, lekarza weterynarii lub upoważnionego przedstawiciela organizacji społecznej, której statutowym celem działania jest ochrona zwierząt.
 
@@ -171,11 +170,38 @@ source: pdf
 
 **Art. 9.**
 
-1. Kto utrzymuje zwierzę domowe, ma obowiązek zapewnić mu pomieszczenie chroniące je przed zimnem, upałami i opadami atmosferycznymi, z dostępem do światła dziennego, umożliwiające swobodną zmianę pozycji ciała, odpowiednią karmę i stały dostęp do wody.
+1. Kto utrzymuje zwierzę domowe, ma obowiązek zapewnić mu pomieszczenie chroniące je przed zimnem, upałami i opadami atmosferycznymi, z dostępem do światła dziennego, umożliwiające swobodną zmianę pozycji ciała, odpowiednią karmę i stały dostęp do wody. [2. Zabrania się trzymania zwierząt domowych na uwięzi w sposób stały dłużej niż 12 godzin w ciągu doby lub powodujący u nich uszkodzenie ciała lub cierpienie oraz niezapewniający możliwości niezbędnego ruchu. Długość uwięzi nie może być krótsza niż 3 m.] <2. Zabrania się trzymania psów i kotów na uwięzi.
 
-2. Zabrania się trzymania zwierząt domowych na uwięzi w sposób stały dłużej niż 12 godzin w ciągu doby lub powodujący u nich uszkodzenie ciała lub cierpienie oraz niezapewniający możliwości niezbędnego ruchu. Długość uwięzi nie może być krótsza niż 3 m.
+3. Zakaz, o którym mowa w ust. 2, nie dotyczy prowadzenia psa lub kota na smyczy lub uwiązania na czas:
 
-**Art. 9a.** <1.> Osoba, która napotka porzuconego psa lub kota, w szczególności pozostawionego na uwięzi, ma obowiązek powiadomić o tym najbliższe schronisko dla zwierząt, straż gminną lub Policję. <2. Jeżeli pies lub kot, o którym mowa w ust. 1, pies lub kot odłowiony na podstawie uchwały rady gminy, o której mowa w art. 11a, lub pies dostarczony do schroniska dla zwierząt zgodnie z art. 33a ust. 3 pkt 2, został zarejestrowany zgodnie z przepisami ustawy z dnia 15 maja 2026 r. o Krajowym Rejestrze Oznakowanych Psów i Kotów (Dz. U. poz. 755), podmiot prowadzący schronisko dla zwierząt albo organizacja, o której mowa w art. 11 ust. 4, zapewniająca opiekę bezdomnym zwierzętom w domu tymczasowym wzywa właściciela tego psa lub kota do jego odebrania w terminie 14 dni od dnia doręczenia wezwania. Wezwanie doręcza się na piśmie utrwalonym w postaci papierowej albo elektronicznej. W przypadku odmowy odebrania psa lub kota lub bezskutecznego upływu terminu, o którym mowa w zadaniu pierwszym, podmiot prowadzący schronisko dla zwierząt albo organizacja, o której mowa w art. 11 ust. 4, zapewniająca opiekę bezdomnym zwierzętom w domu tymczasowym zawiadamia Policję o możliwości popełnienia przestępstwa, o którym mowa w art. 35 ust. 1a.
+- **1)** transportu tego zwierzęcia;
+- **2)** udziału tego zwierzęcia w wystawie, pokazie, konkursie, występie, treningu lub tresurze;
+- **3)** przeprowadzanego na tym zwierzęciu zabiegu lekarsko-weterynaryjnego, profilaktycznego lub pielęgnacyjnego;
+- **4)** krótkotrwały i incydentalny, poza miejscem stałego bytowania zwierzęcia, w sposób niepowodujący naruszenia dobrostanu zwierzęcia;
+- **5)** niezbędny, poza miejscem stałego bytowania zwierzęcia, w celu zapobieżenia:
+    - **a)** bezpośredniemu niebezpieczeństwu stwarzanemu przez to zwierzę dla życia lub zdrowia człowieka lub innego zwierzęcia,
+    - **b)** wyrządzeniu szkody przez to zwierzę – w sytuacji, gdy zastosowanie innego środka nie jest w danych okolicznościach możliwe.
+
+4. Psu utrzymywanemu poza lokalem mieszkalnym zapewnia się stałe, swobodne poruszanie się na ogrodzonym terenie.
+
+5. W przypadku braku możliwości zapewnienia psu utrzymywanemu poza lokalem mieszkalnym stałego, swobodnego poruszania się po terenie z powodu braku jego ogrodzenia lub stwarzania przez psa niebezpieczeństwa dla życia lub zdrowia człowieka lub innego zwierzęcia, dopuszcza się utrzymywanie psa w kojcu. Utrzymywanie psa w kojcu jest dopuszczalne pod warunkiem, że ma on powierzchnię umożliwiającą temu psu swobodne poruszanie się i możliwość realizacji naturalnych potrzeb oraz trwałą i stabilną konstrukcję, a co najmniej dwa jego boki zawierają prześwity przepuszczające światło i zapewniające swobodny przepływ powietrza.
+
+6. Psu utrzymywanemu w kojcu należy zapewnić codzienny ruch poza kojcem, adekwatny do wieku psa, jego stanu zdrowia oraz potrzeb gatunkowych i behawioralnych.
+
+7. Minister właściwy do spraw rolnictwa, po zasięgnięciu opinii Głównego Lekarza Weterynarii, określi, w drodze rozporządzenia, minimalne warunki utrzymywania psa w kojcu, w szczególności minimalną powierzchnię kojca, mając na względzie wysokość psa w kłębie, liczbę psów utrzymywanych w kojcu, szczególne wymagania suki karmiącej utrzymywanej w kojcu ze szczeniętami do
+
+3. miesiąca życia oraz konieczność zapewniania możliwości swobodnego poruszania się oraz realizacji naturalnych potrzeb zwierzęcia.
+
+8. Kto utrzymuje psa w kojcu, nieogrzewanym pomieszczeniu lub na otwartej przestrzeni, ma obowiązek zapewnić psu budę, wykonaną z drewna lub materiałów drewnopochodnych stanowiących barierę termiczną, z izolacją cieplną, chroniącą przed warunkami atmosferycznymi oraz o wielkości dostosowanej do wielkości psa. Budę ustawia się w sposób zapewniający izolację od podłoża. W przypadku utrzymywania więcej niż jednego psa w kojcu, nieogrzewanym pomieszczeniu lub na otwartej przestrzeni każdemu psu zapewnia się budę, z tym że w przypadku suki karmiącej szczenięta do 3. miesiąca życia, szczenięta takie przebywają w budzie zapewnionej dla karmiącej je suki.
+
+9. W przypadku psów:
+
+- **1)** wykorzystywanych do celów specjalnych – nie stosuje się przepisów ust. 2– 8;
+- **2)** pasterskich wykorzystywanych w czasie sezonowego wypasu kulturowego w trakcie wypasu oraz psów utrzymywanych w:
+    - **a)** schronisku dla zwierząt,
+    - **b)** celach hodowlanych w zakładzie w rozumieniu art. 4 pkt 27 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/429 z dnia 9 marca 2016 r. w sprawie przenośnych chorób zwierząt oraz zmieniającego i uchylającego niektóre akty w dziedzinie zdrowia zwierząt („Prawo o zdrowiu zwierząt”) podlegającym rejestracji na zasadach określonych w art. 84 tego rozporządzenia, w którym na rok kalendarzowy rodzą się więcej niż dwa mioty – nie stosuje się przepisów ust. 4–8.
+
+**Art. 9a.** <1.> Osoba, która napotka porzuconego psa lub kota, w szczególności pozostawionego na uwięzi, ma obowiązek powiadomić o tym najbliższe schronisko dla zwierząt, straż gminną lub Policję. <2. Jeżeli pies lub kot, o którym mowa w ust. 1, pies lub kot odłowiony na podstawie uchwały rady gminy, o której mowa w art. 11a, lub pies dostarczony do schroniska dla zwierząt zgodnie z art. 33a ust. 3 pkt 2, został zarejestrowany zgodnie z przepisami ustawy z dnia 15 maja 2026 r. o Krajowym Rejestrze Oznakowanych Psów i Kotów (Dz. U. poz. 755), podmiot prowadzący schronisko dla zwierząt albo organizacja, o której mowa w art. 11 ust. 4, zapewniająca opiekę bezdomnym zwierzętom w domu tymczasowym wzywa właściciela tego psa lub kota do jego odebrania w terminie 14 dni od dnia doręczenia wezwania. Wezwanie doręcza się na piśmie utrwalonym w postaci papierowej albo elektronicznej. W przypadku odmowy odebrania psa lub kota lub bezskutecznego upływu terminu, o którym mowa w zdaniu pierwszym, podmiot prowadzący schronisko dla zwierząt albo organizacja, o której mowa w art. 11 ust. 4, zapewniająca opiekę bezdomnym zwierzętom w domu tymczasowym zawiadamia Policję o możliwości popełnienia przestępstwa, o którym mowa w art. 35 ust. 1a.
 
 **Art. 10.**
 
@@ -222,33 +248,23 @@ source: pdf
 
 1. Zapobieganie bezdomności zwierząt i zapewnienie opieki bezdomnym zwierzętom oraz ich wyłapywanie należy do zadań własnych gmin.
 
-2. Minister właściwy do spraw administracji publicznej w porozumieniu z ministrem właściwym do spraw środowiska określi, w drodze rozporządzenia, zasady i warunki wyłapywania bezdomnych zwierząt.
-
-3. Zabrania się odławiania zwierząt bezdomnych bez zapewnienia im miejsca w schronisku dla zwierząt <lub w domu tymczasowym>, chyba że zwierzę stwarza poważne zagrożenie dla ludzi lub innych zwierząt. Odławianie bezdomnych zwierząt odbywa się wyłącznie na podstawie uchwały rady gminy, o której mowa w art. 11a. [4. Organizacje społeczne, których statutowym celem działania jest ochrona zwierząt, mogą zapewniać bezdomnym zwierzętom opiekę i w tym celu prowadzić schroniska dla zwierząt, w porozumieniu z właściwymi organami samorządu terytorialnego.] <4. Organizacje społeczne, których statutowym celem działania jest ochrona zwierząt, w porozumieniu z właściwymi organami samorządu terytorialnego, mogą zapewniać bezdomnym zwierzętom opiekę i w tym celu:
+2. Minister właściwy do spraw administracji publicznej w porozumieniu z ministrem właściwym do spraw środowiska określi, w drodze rozporządzenia, zasady i warunki wyłapywania bezdomnych zwierząt. [3. Zabrania się odławiania zwierząt bezdomnych bez zapewnienia im miejsca w schronisku dla zwierząt, chyba że zwierzę stwarza poważne zagrożenie dla ludzi lub innych zwierząt. Odławianie bezdomnych zwierząt odbywa się wyłącznie na podstawie uchwały rady gminy, o której mowa w art. 11a.] <3. Zabrania się odławiania zwierząt bezdomnych bez zapewnienia im miejsca w schronisku dla zwierząt lub w domu tymczasowym, chyba że zwierzę stwarza poważne zagrożenie dla ludzi lub innych zwierząt. Odławianie bezdomnych zwierząt odbywa się wyłącznie na podstawie uchwały rady gminy, o której mowa w art. 11a.> [4. Organizacje społeczne, których statutowym celem działania jest ochrona zwierząt, mogą zapewniać bezdomnym zwierzętom opiekę i w tym celu prowadzić schroniska dla zwierząt, w porozumieniu z właściwymi organami samorządu terytorialnego.] <4. Organizacje społeczne, których statutowym celem działania jest ochrona zwierząt, w porozumieniu z właściwymi organami samorządu terytorialnego, mogą zapewniać bezdomnym zwierzętom opiekę i w tym celu:
 
 - **1)** prowadzić schroniska dla zwierząt;
 - **2)** umieszczać te zwierzęta w domach tymczasowych.> <5. Gmina może refundować część albo całość kosztów oznakowania i rejestracji psów i kotów zgodnie z przepisami ustawy z dnia 15 maja 2026 r. o Krajowym Rejestrze Oznakowanych Psów i Kotów, poniesionych przez ich właścicieli, podmioty prowadzące schroniska dla zwierząt lub organizacje, o których mowa w ust. 4, zapewniające opiekę bezdomnym zwierzętom w domu tymczasowym, stosownie do posiadanych środków finansowych.
 
 **Art. 11a.**
 
-1. Rada gminy wypełniając obowiązek, o którym mowa w art. 11 ust. 1, określa, w drodze uchwały, corocznie do dnia 31 marca, program opieki nad zwierzętami bezdomnymi oraz zapobiegania bezdomności zwierząt.
+1. Rada gminy wypełniając obowiązek, o którym mowa w art. 11 ust. 1, określa, w drodze uchwały, corocznie do dnia 31 marca, program opieki nad zwierzętami bezdomnymi oraz zapobiegania bezdomności zwierząt. 2. Program, o którym mowa w ust. 1, obejmuje w szczególności: [1) zapewnienie bezdomnym zwierzętom miejsca w schronisku dla zwierząt;]
 
-2. Program, o którym mowa w ust. 1, obejmuje w szczególności:
-
-- **1)** zapewnienie bezdomnym zwierzętom miejsca w schronisku dla zwierząt <lub w domu tymczasowym>;
+- **1)** zapewnienie bezdomnym zwierzętom miejsca w schronisku dla zwierząt lub w domu tymczasowym;
 - **2)** opiekę nad wolno żyjącymi kotami, w tym ich dokarmianie;
 - **3)** odławianie bezdomnych zwierząt;
 - **4)** obligatoryjną sterylizację albo kastrację zwierząt w schroniskach dla zwierząt;
 - **5)** poszukiwanie właścicieli dla bezdomnych zwierząt;
 - **6)** usypianie ślepych miotów;
 - **7)** wskazanie gospodarstwa rolnego w celu zapewnienia miejsca dla zwierząt gospodarskich;
-- **8)** zapewnienie całodobowej opieki weterynaryjnej w przypadkach zdarzeń drogowych z udziałem zwierząt.
-
-3. Program, o którym mowa w ust. 1, może [obejmować plan znakowania zwierząt w gminie] <przewidywać refundację kosztów oznakowania i rejestracji psów lub kotów zgodnie z przepisami ustawy z dnia 15 maja 2026 r. o Krajowym Rejestrze Oznakowanych Psów i Kotów i określać jej tryb i warunki>.
-
-3a. Program, o którym mowa w ust. 1, może obejmować plan sterylizacji lub kastracji zwierząt w gminie, przy pełnym poszanowaniu praw właścicieli zwierząt lub innych osób, pod których opieką zwierzęta pozostają.
-
-4. Realizacja zadań, o których mowa w ust. 2 pkt 3–6, może zostać powierzona podmiotowi prowadzącemu schronisko dla zwierząt <lub organizacji, o której mowa w art. 11 ust. 4, zapewniającej opiekę bezdomnym zwierzętom w domu tymczasowym>.
+- **8)** zapewnienie całodobowej opieki weterynaryjnej w przypadkach zdarzeń drogowych z udziałem zwierząt. [3. Program, o którym mowa w ust. 1, może obejmować plan znakowania zwierząt w gminie.] <3. Program, o którym mowa w ust. 1, może przewidywać refundację kosztów oznakowania i rejestracji psów lub kotów zgodnie z przepisami ustawy z dnia 15 maja 2026 r. o Krajowym Rejestrze Oznakowanych Psów i Kotów i określać jej tryb i warunki.> 3a. Program, o którym mowa w ust. 1, może obejmować plan sterylizacji lub kastracji zwierząt w gminie, przy pełnym poszanowaniu praw właścicieli zwierząt lub innych osób, pod których opieką zwierzęta pozostają. [4. Realizacja zadań, o których mowa w ust. 2 pkt 3–6, może zostać powierzona podmiotowi prowadzącemu schronisko dla zwierząt.] <4. Realizacja zadań, o których mowa w ust. 2 pkt 3–6, może zostać powierzona podmiotowi prowadzącemu schronisko dla zwierząt lub organizacji, o której mowa w art. 11 ust. 4, zapewniającej opiekę bezdomnym zwierzętom w domu tymczasowym.>
 
 5. Program, o którym mowa w ust. 1, zawiera wskazanie wysokości środków finansowych przeznaczonych na jego realizację oraz sposób wydatkowania tych środków. Koszty realizacji programu ponosi gmina.
 
@@ -262,22 +278,17 @@ source: pdf
 
 8. Podmioty, o których mowa w ust. 7, w terminie 21 dni od dnia otrzymania projektu programu, o którym mowa w ust. 1, wydają opinie o projekcie. Niewydanie opinii w tym terminie uznaje się za akceptację przesłanego programu.
 
-**Art. 11b.** [1. Podmiot prowadzący schronisko dla zwierząt jest obowiązany do zapewnienia utrzymywanym w nim zwierzętom opieki, w tym opieki weterynaryjnej, i właściwych warunków bytowania.] <1. Podmiot prowadzący schronisko dla zwierząt i organizacja, o której mowa w art. 11 ust. 4, zapewniająca opiekę bezdomnym zwierzętom w domu tymczasowym są obowiązane do zapewnienia zwierzętom utrzymywanym odpowiednio w schronisku dla zwierząt albo w domu tymczasowym, opieki, w tym opieki weterynaryjnej, i właściwych warunków bytowania.> 2. Zwierzętom utrzymywanym w schronisku dla zwierząt <i w domu tymczasowym> w pomieszczeniach, kojcach lub klatkach zapewnia się możliwość swobodnego poruszania się, ochronę przed niekorzystnymi warunkami atmosferycznymi i stały dostęp do wody. <2a. Podmiot prowadzący schronisko dla zwierząt może zapewnić opiekę, o której mowa w ust. 1, także przez umieszczenie zwierzęcia wprowadzonego do tego schroniska w domu tymczasowym.> 3. [Podmiot prowadzący schronisko dla zwierząt jest obowiązany do:] <Podmiot prowadzący schronisko dla zwierząt i organizacja, o której mowa w art. 11 ust. 4, zapewniająca opiekę bezdomnym zwierzętom w domu tymczasowym są obowiązane do:> [1) oznakowania utrzymywanych w nim psów i kotów;] [2) prowadzenia dokumentacji dotyczącej utrzymywanych w nim zwierząt zawierającej:
+**Art. 11b.** [1. Podmiot prowadzący schronisko dla zwierząt jest obowiązany do zapewnienia utrzymywanym w nim zwierzętom opieki, w tym opieki weterynaryjnej, i właściwych warunków bytowania.] <1. Podmiot prowadzący schronisko dla zwierząt i organizacja, o której mowa w art. 11 ust. 4, zapewniająca opiekę bezdomnym zwierzętom w domu tymczasowym są obowiązane do zapewnienia zwierzętom utrzymywanym odpowiednio w schronisku dla zwierząt albo w domu tymczasowym, opieki, w tym opieki weterynaryjnej, i właściwych warunków bytowania.> [2. Zwierzętom utrzymywanym w schronisku dla zwierząt w pomieszczeniach, kojcach lub klatkach zapewnia się możliwość swobodnego poruszania się, ochronę przed niekorzystnymi warunkami atmosferycznymi i stały dostęp do wody.] <2. Zwierzętom utrzymywanym w schronisku dla zwierząt i w domu tymczasowym w pomieszczeniach, kojcach lub klatkach zapewnia się możliwość swobodnego poruszania się, ochronę przed niekorzystnymi warunkami atmosferycznymi i stały dostęp do wody.> <2a. Podmiot prowadzący schronisko dla zwierząt może zapewnić opiekę, o której mowa w ust. 1, także przez umieszczenie zwierzęcia wprowadzonego do tego schroniska w domu tymczasowym.> 3. [Podmiot prowadzący schronisko dla zwierząt jest obowiązany do:] <Podmiot prowadzący schronisko dla zwierząt i organizacja, o której mowa w art. 11 ust. 4, zapewniająca opiekę bezdomnym zwierzętom w domu tymczasowym są obowiązane do:> [1) oznakowania utrzymywanych w nim psów i kotów;] [2) prowadzenia dokumentacji dotyczącej utrzymywanych w nim zwierząt zawierającej:
 
 b) inne informacje związane z utrzymywaniem zwierzęcia w schronisku dla zwierząt niebędące danymi osobowymi.]
 
 - **a)** imię, nazwisko, miejsce zamieszkania i adres osoby, która nabyła zwierzę od podmiotu prowadzącego schronisko dla zwierząt, albo nazwę, siedzibę i adres podmiotu, który nabył zwierzę od podmiotu prowadzącego schronisko dla zwierząt,
-- **2)** prowadzenia dokumentacji dotyczącej zwierząt utrzymywanych odpowiednio w schronisku dla zwierząt lub w domu tymczasowym zawierającej: a) adres domu tymczasowego, w którym umieszczono określone zwierzęta, oraz imię i nazwisko osoby, która prowadzi ten dom tymczasowy, b) imię, nazwisko, miejsce zamieszkania i adres osoby, która nabyła zwierzę od podmiotu prowadzącego schronisko dla zwierząt albo od organizacji, o której mowa w art. 11 ust. 4, zapewniającej opiekę bezdomnym zwierzętom w domu tymczasowym albo nazwę, siedzibę i adres podmiotu, który nabył zwierzę od podmiotu prowadzącego schronisko dla zwierząt albo od organizacji, o której mowa w art. 11 ust. 4, zapewniającej opiekę bezdomnym zwierzętom w domu tymczasowym, c) inne informacje związane z utrzymywaniem zwierzęcia w schronisku dla zwierząt lub w domu tymczasowym niebędące danymi osobowymi.
-
-4. Minister właściwy do spraw rolnictwa określi, w drodze rozporządzenia:
-
-- **1)** minimalne warunki utrzymywania psów i kotów w schronisku dla zwierząt <i w domu tymczasowym>, w tym minimalne warunki dotyczące lokalizacji schroniska dla zwierząt,
-- **2)** zakres opieki sprawowanej nad psami i kotami utrzymywanymi w schronisku dla zwierząt <i w domu tymczasowym>, wymagania dotyczące osoby sprawującej tę opiekę, sposób dokumentowania tej opieki oraz wymagania dotyczące osoby, która odpowiada za przestrzeganie przepisów dotyczących minimalnych warunków utrzymywania psów i kotów w schronisku dla zwierząt oraz przepisów o ochronie zwierząt, [3) sposób i termin oznakowania psów i kotów utrzymywanych w schronisku dla zwierząt,]
-- **4)** szczegółowy zakres informacji niebędących danymi osobowymi, jakie są zawarte w dokumentacji dotyczącej zwierząt utrzymywanych w schronisku dla zwierząt <i w domu tymczasowym>, sposób prowadzenia lub udostępniania tej dokumentacji oraz okres jej przechowywania [– mając na względzie liczbę zwierząt utrzymywanych w schronisku dla zwierząt, zapewnienie tym zwierzętom opieki i właściwych warunków bytowania, w tym potrzebę ograniczenia negatywnego wpływu lokalizacji schroniska dla zwierząt na stan fizyczny i psychiczny utrzymywanych zwierząt, w którym najlepiej znoszą warunki bytowania narzucone przez człowieka, zapewnienie kontroli stanu zdrowia tych zwierząt i profilaktyki chorób, możliwości identyfikacji tych zwierząt i ograniczenia ich rozmnażania się oraz umożliwienie organom Inspekcji Weterynaryjnej sprawowania nadzoru nad schroniskami dla zwierząt.] <– mając na względzie liczbę zwierząt utrzymywanych w schronisku dla zwierząt i w domu tymczasowym, zapewnienie tym zwierzętom opieki i właściwych warunków bytowania, w tym potrzebę ograniczenia negatywnego wpływu lokalizacji schroniska dla zwierząt na stan fizyczny i psychiczny utrzymywanych zwierząt, w którym najlepiej znoszą warunki bytowania narzucone przez człowieka, zapewnienie kontroli stanu zdrowia tych zwierząt i profilaktyki chorób, możliwości identyfikacji tych zwierząt i ograniczenia ich rozmnażania się, a także potrzebę uwzględnienia specyfiki zapewniania opieki zwierzętom w domach tymczasowych oraz umożliwienie organom Inspekcji Weterynaryjnej sprawowania nadzoru nad schroniskami dla zwierząt i kontroli warunków utrzymywania zwierząt w domach tymczasowych.>
+- **2)** prowadzenia dokumentacji dotyczącej zwierząt utrzymywanych odpowiednio w schronisku dla zwierząt lub w domu tymczasowym zawierającej: a) adres domu tymczasowego, w którym umieszczono określone zwierzęta, oraz imię i nazwisko osoby, która prowadzi ten dom tymczasowy, b) imię, nazwisko, miejsce zamieszkania i adres osoby, która nabyła zwierzę od podmiotu prowadzącego schronisko dla zwierząt albo od organizacji, o której mowa w art. 11 ust. 4, zapewniającej opiekę bezdomnym zwierzętom w domu tymczasowym albo nazwę, siedzibę i adres podmiotu, który nabył zwierzę od podmiotu prowadzącego schronisko dla zwierząt albo od organizacji, o której mowa w art. 11 ust. 4, zapewniającej opiekę bezdomnym zwierzętom w domu tymczasowym, c) inne informacje związane z utrzymywaniem zwierzęcia w schronisku dla zwierząt lub w domu tymczasowym niebędące danymi osobowymi. 4. Minister właściwy do spraw rolnictwa określi, w drodze rozporządzenia: [1) minimalne warunki utrzymywania psów i kotów w schronisku dla zwierząt, w tym minimalne warunki dotyczące lokalizacji schroniska dla zwierząt,] <1) minimalne warunki utrzymywania psów i kotów w schronisku dla zwierząt i w domu tymczasowym, w tym minimalne warunki dotyczące lokalizacji schroniska dla zwierząt,
+- **4)** szczegółowy zakres informacji niebędących danymi osobowymi, jakie są zawarte w dokumentacji dotyczącej zwierząt utrzymywanych w schronisku dla zwierząt i w domu tymczasowym, sposób prowadzenia lub udostępniania tej dokumentacji oraz okres jej przechowywania [– mając na względzie liczbę zwierząt utrzymywanych w schronisku dla zwierząt, zapewnienie tym zwierzętom opieki i właściwych warunków bytowania, w tym potrzebę ograniczenia negatywnego wpływu lokalizacji schroniska dla zwierząt na stan fizyczny i psychiczny utrzymywanych zwierząt, w którym najlepiej znoszą warunki bytowania narzucone przez człowieka, zapewnienie kontroli stanu zdrowia tych zwierząt i profilaktyki chorób, możliwości identyfikacji tych zwierząt i ograniczenia ich rozmnażania się oraz umożliwienie organom Inspekcji Weterynaryjnej sprawowania nadzoru nad schroniskami dla zwierząt.] <– mając na względzie liczbę zwierząt utrzymywanych w schronisku dla zwierząt i w domu tymczasowym, zapewnienie tym zwierzętom opieki i właściwych warunków bytowania, w tym potrzebę ograniczenia negatywnego wpływu lokalizacji schroniska dla zwierząt na stan fizyczny i psychiczny utrzymywanych zwierząt, w którym najlepiej znoszą warunki bytowania narzucone przez człowieka, zapewnienie kontroli stanu zdrowia tych zwierząt i profilaktyki chorób, możliwości identyfikacji tych zwierząt i ograniczenia ich rozmnażania się, a także potrzebę uwzględnienia specyfiki zapewniania opieki zwierzętom w domach tymczasowych oraz umożliwienie organom Inspekcji Weterynaryjnej sprawowania nadzoru nad schroniskami dla zwierząt i kontroli warunków utrzymywania zwierząt w domach tymczasowych.>
 
 **Art. 11c.**
 
-1. Powiatowy lekarz weterynarii przeprowadza nie rzadziej niż raz w roku kontrolę w zakresie spełnienia przez podmiot prowadzący schronisko dla zwierząt wymagań określonych w ustawie i w przepisach wydanych na podstawie art. 11b ust. 4.
+1. Powiatowy lekarz weterynarii przeprowadza nierzadziej niż raz w roku kontrolę w zakresie spełnienia przez podmiot prowadzący schronisko dla zwierząt wymagań określonych w ustawie i w przepisach wydanych na podstawie art. 11b ust. 4.
 
 2. Wprowadzenie do schroniska dla zwierząt pierwszego zwierzęcia jest uzależnione od stwierdzenia przez powiatowego lekarza weterynarii w wyniku przeprowadzonej kontroli, o której mowa w ust. 1, że to schronisko dla zwierząt spełnia wymagania określone w ustawie i w przepisach wydanych na podstawie art. 11b ust. 4, co potwierdza protokół tej kontroli.
 
@@ -310,13 +321,13 @@ b) inne informacje związane z utrzymywaniem zwierzęcia w schronisku dla zwierz
 4a. Z zastrzeżeniem ust. 4b zabrania się utrzymywania cieląt:
 
 - **1)** powyżej 8 tygodnia życia w pojedynczych boksach;
-- **2)** na uwięzi, z wyjątkiem pory karmienia, a w czasie jej trwania nie dłużej niż jedną godzinę.
+- **2)** na uwięzi, z wyjątkiem pory karmienia, a w czasie jej trwania niedłużej niż jedną godzinę.
 
 4b. Przepis ust. 4a pkt 1 nie dotyczy gospodarstw rolnych, w których jednocześnie utrzymywane jest mniej niż 6 cieląt.
 
-4c. Zabrania się chowu lub hodowli w celach komercyjnych zwierząt futerkowych, o których mowa w art. 2 pkt 4 ustawy z dnia 10 grudnia 2020 r. o organizacji hodowli i rozrodzie zwierząt gospodarskich (Dz. U. z 2021 r. poz. 36), z wyjątkiem królika (Oryctolagus cuniculus), w szczególności w celu pozyskania z nich futer lub innych części zwierząt.
+4c. Zabrania się chowu lub hodowli w celach komercyjnych zwierząt futerkowych, o których mowa w art. 2 pkt 4 ustawy z dnia 10 grudnia 2020 r. o organizacji hodowli i rozrodzie zwierząt gospodarskich (Dz. U. z 2021 r. poz. 36 oraz z 2025 r. poz. 1795), z wyjątkiem królika (Oryctolagus cuniculus), w szczególności w celu pozyskania z nich futer lub innych części zwierząt.
 
-4d. Zabrania się podejmowania działalności, o której mowa w art. 1 pkt 1 lit. n ustawy z dnia 11 marca 2004 r. o ochronie zdrowia zwierząt oraz zwalczaniu chorób zakaźnych zwierząt, obejmującej utrzymywanie zwierząt futerkowych, o których mowa w art. 2 pkt 4 ustawy z dnia 10 grudnia 2020 r. o organizacji hodowli i rozrodzie zwierząt gospodarskich, z wyjątkiem królika (Oryctolagus cuniculus).
+4d. Zabrania się podejmowania działalności, o której mowa w art. 1 pkt 1 lit. n ustawy z dnia 11 marca 2004 r. o wymaganiach weterynaryjnych przy przemieszczaniu w celach niehandlowych zwierząt domowych towarzyszących podróżnym i zwierząt cyrkowych oraz o stosowaniu substancji o działaniu hormonalnym, tyreostatycznym i beta-agonistycznym, obejmującej utrzymywanie zwierząt futerkowych, o których mowa w art. 2 pkt 4 ustawy z dnia 10 grudnia 2020 r. o organizacji hodowli i rozrodzie zwierząt gospodarskich, z wyjątkiem królika (Oryctolagus cuniculus).
 
 5. Obsada zwierząt ponad ustalone normy powierzchni dla danego gatunku, wieku i stanu fizjologicznego jest zabroniona.
 
@@ -336,9 +347,9 @@ b) inne informacje związane z utrzymywaniem zwierzęcia w schronisku dla zwierz
 - **2)** sprawowały opiekę nad kurczętami brojlerami nieprzerwanie od dnia 30 czerwca 2009 r. do dnia 30 czerwca 2010 r., lub
 - **3)** ukończyły szkolenie w zakresie warunków utrzymywania zwierząt gospodarskich, które zostało przeprowadzone w okresie od dnia 1 maja 2004 r. do dnia 30 czerwca 2010 r., i mają zaświadczenie potwierdzające ukończenie takiego szkolenia, lub
 - **4)** są absolwentami szkół prowadzących kształcenie: – związanych z chowem lub hodowlą zwierząt, lub
-    - **a)** w zawodach ujętych w klasyfikacji zawodów szkolnictwa branżowego określonej w przepisach wydanych na podstawie art. 46 ust. 1 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2023 r. poz. 900), lub
+    - **a)** w zawodach ujętych w klasyfikacji zawodów szkolnictwa branżowego określonej w przepisach wydanych na podstawie art. 46 ust. 1 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2026 r. poz. 820, 904, 982, 1036 i 1123), lub
     - **b)** w zawodach ujętych w klasyfikacji zawodów szkolnictwa zawodowego określonej w przepisach wydanych na podstawie art. 46 ust. 1 ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe w brzmieniu obowiązującym przed dniem 1 września 2019 r., lub
-    - **c)** w zawodach ujętych w klasyfikacji zawodów szkolnictwa zawodowego określonej w przepisach wydanych na podstawie art. 24 ust. 1 ustawy z dnia 7 września 1991 r. o systemie oświaty (Dz. U. z 2022 r. poz. 2230) w brzmieniu obowiązującym przed dniem 1 września 2017 r.
+    - **c)** w zawodach ujętych w klasyfikacji zawodów szkolnictwa zawodowego określonej w przepisach wydanych na podstawie art. 24 ust. 1 ustawy z dnia 7 września 1991 r. o systemie oświaty (Dz. U. z 2025 r. poz. 881 i 1019 oraz z 2026 r. poz. 203 i 319) w brzmieniu obowiązującym przed dniem 1 września 2017 r.
 
 - **5)** są absolwentami szkół wyższych na kierunku weterynaria, zootechnika lub rolnictwo – zwane dalej „opiekunami”.
 
@@ -405,7 +416,7 @@ b) inne informacje związane z utrzymywaniem zwierzęcia w schronisku dla zwierz
 
 1. Podmiot prowadzący ubojnię gromadzi, pod nadzorem urzędowego lekarza weterynarii, dane dotyczące gospodarstwa, z którego pochodzą kurczęta brojlery, kurnika, w którym są utrzymywane kurczęta brojlery, i liczby kurcząt brojlerów padłych podczas transportu do ubojni oraz dane i informacje, o których mowa w art. 12f ust. 3 pkt 2 i 3.
 
-2. Urzędowy lekarz weterynarii określa na podstawie wyników badania poubojowego, określa poziom dobrostanu kurcząt brojlerów, w tym częstotliwość występowania przypadków kontaktowego zapalenia skóry, zarobaczenia i chorób ogólnoustrojowych w kurniku, w którym są utrzymywane kurczęta brojlery, lub w gospodarstwie, z którego pochodziły kurczęta brojlery poddane ubojowi.
+2. Urzędowy lekarz weterynarii określa na podstawie wyników badania poubojowego poziom dobrostanu kurcząt brojlerów, w tym częstotliwość występowania przypadków kontaktowego zapalenia skóry, zarobaczenia i chorób ogólnoustrojowych w kurniku, w którym są utrzymywane kurczęta brojlery, lub w gospodarstwie, z którego pochodziły kurczęta brojlery poddane ubojowi.
 
 3. W przypadku gdy wyniki badania poubojowego lub dane i informacje, o których mowa w art. 12f ust. 3 pkt 2 i 3, wskazują na niski poziom dobrostanu, urzędowy lekarz weterynarii przekazuje informacje zawierające wyniki badania poubojowego posiadaczowi kurnika lub opiekunom oraz powiatowemu lekarzowi weterynarii, właściwemu ze względu na lokalizację kurnika, w którym są utrzymywane kurczęta brojlery.
 
@@ -590,7 +601,7 @@ b) inne informacje związane z utrzymywaniem zwierzęcia w schronisku dla zwierz
 
 3. Zabiegi powodujące ból wykonuje się w znieczuleniu ogólnym albo miejscowym, z wyjątkiem tych zabiegów, które według zasad sztuki weterynaryjnej wykonuje się bez znieczulenia.
 
-#### Rozdział 9 (uchylony)
+#### Rozdział 9
 
 #### Rozdział 10 Ubój, uśmiercanie i ograniczenie populacji zwierząt
 
@@ -662,7 +673,7 @@ b) inne informacje związane z utrzymywaniem zwierzęcia w schronisku dla zwierz
 
 1. Inspekcja Weterynaryjna sprawuje nadzór nad przestrzeganiem przepisów o ochronie zwierząt.
 
-2. W zakresie wykonywania nadzoru, o którym mowa w ust. 1, pracownicy Inspekcji Weterynaryjnej oraz osoby wyznaczone przez organy tej Inspekcji posiadają uprawnienia określone w ustawie z dnia 29 stycznia 2004 r. o Inspekcji Weterynaryjnej (Dz. U. z 2022 r. poz. 2629 i 2727 oraz z 2023 r. poz. 412 i 588).
+2. W zakresie wykonywania nadzoru, o którym mowa w ust. 1, pracownicy Inspekcji Weterynaryjnej oraz osoby wyznaczone przez organy tej Inspekcji posiadają uprawnienia określone w ustawie z dnia 29 stycznia 2004 r. o Inspekcji Weterynaryjnej (Dz. U. z 2024 r. poz. 12 oraz z 2025 r. poz. 1795).
 
 3. Organizacje społeczne, których statutowym celem działania jest ochrona zwierząt, mogą współdziałać z Inspekcją Weterynaryjną w sprawowaniu nadzoru, o którym mowa w ust. 1.
 
@@ -741,7 +752,7 @@ b) inne informacje związane z utrzymywaniem zwierzęcia w schronisku dla zwierz
 - **1)** opiekunem w rozumieniu art. 2 lit. k rozporządzenia nr 1/2005, nie wypełnia obowiązków określonych w art. 8 tego rozporządzenia,
 - **2)** operatorem punktu gromadzenia zwierząt, nie wypełnia obowiązków określonych w art. 9 rozporządzenia nr 1/2005, podlega karze aresztu lub grzywny.
 
-**Art. 37ba.** Grzywny, o których mowa w art. 37b, pobierane przez organy Inspekcji Transportu Drogowego stanowią wpływy Funduszu rozwoju przewozów autobusowych, o którym mowa w ustawie z dnia 16 maja 2019 r. o Funduszu rozwoju przewozów autobusowych o charakterze użyteczności publicznej (Dz. U. z 2022 r. poz. 2464).
+**Art. 37ba.** Grzywny, o których mowa w art. 37b, pobierane przez organy Inspekcji Transportu Drogowego stanowią wpływy Funduszu rozwoju przewozów autobusowych, o którym mowa w ustawie z dnia 16 maja 2019 r. o Funduszu rozwoju przewozów autobusowych o charakterze użyteczności publicznej (Dz. U. z 2026 r. poz. 756 i 912).
 
 **Art. 37c.** (uchylony)
 
@@ -805,11 +816,11 @@ b) inne informacje związane z utrzymywaniem zwierzęcia w schronisku dla zwierz
 
 6. Przepisy ust. 1–5 stosuje się również w sytuacji, gdy skazany wejdzie w posiadanie zwierzęcia w okresie trwania zakazu.
 
-7. W razie skazania za przestępstwo polegające na niestosowaniu się do orzeczonego przez sąd zakazu posiadania wszelkich zwierząt albo określonej kategorii zwierząt, o którym mowa w art. 244 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2022 r. poz. 1138, z późn. zm. ), sąd orzeka przepadek zwierzęcia.
+7. W razie skazania za przestępstwo polegające na niestosowaniu się do orzeczonego przez sąd zakazu posiadania wszelkich zwierząt albo określonej kategorii zwierząt, o którym mowa w art. 244 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2026 r. poz. 1342), sąd orzeka przepadek zwierzęcia.
 
 **Art. 38b.**
 
-1. W razie orzeczenia zakazu, o którym mowa w art. 35 ust. 4 lub 4a, przepis art. 84 § 1 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny oraz przepisy art. 180, art. 181, art. 183, art. 184, art. 185 i art. 186a ustawy z dnia 6 czerwca 1997 r. – Kodeks karny wykonawczy (Dz. U. z 2023 r. poz. 127, z 2022 r. poz. 2600 oraz z 2023 r. poz. 818) stosuje się odpowiednio.
+1. W razie orzeczenia zakazu, o którym mowa w art. 35 ust. 4 lub 4a, przepis art. 84 § 1 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny oraz przepisy art. 180, art. 181, art. 183, art. 184, art. 185 i art. 186a ustawy z dnia 6 czerwca 1997 r. – Kodeks karny wykonawczy (Dz. U. z 2026 r. poz. 1307) stosuje się odpowiednio.
 
 2. W razie orzeczenia zakazu wykonywania określonych zawodów, prowadzenia określonej działalności lub wykonywania określonych czynności, o którym mowa w art. 35 ust. 4 lub 4a, sąd przesyła odpis wyroku także powiatowemu lekarzowi weterynarii, właściwemu dla miejsca zamieszkania skazanego.
 

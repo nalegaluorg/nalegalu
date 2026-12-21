@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2018-11-22 |
 | Data wydania | 2019-01-11 |
-| Ostatnia zmiana | 2026-01-09 |
+| Ostatnia zmiana | 2026-11-30 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20190000053) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2019/53/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -89,13 +89,13 @@ source: pdf
 
 - **1)** dowód osobisty;
 - **2)** dokumenty paszportowe;
-- **3)** książeczka żeglarska, o której mowa w art. 10 ust. 1 ustawy z dnia 5 sierpnia 2015 r. o pracy na morzu (Dz. U. z 2023 r. poz. 2257);
-- **4)** dokumenty wydawane na podstawie art. 44 ust. 1 oraz art. 83 ust. 1 ustawy z dnia 28 listopada 2014 r. – Prawo o aktach stanu cywilnego (Dz. U. z 2023 r. poz. 1378 i 1615);
-- **5)** dokumenty wydawane cudzoziemcowi na podstawie art. 37 oraz art. 226 pkt 1‒ 3 i 5 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2024 r. poz. 769 i 1222);
+- **3)** książeczka żeglarska, o której mowa w art. 10 ust. 1 ustawy z dnia 5 sierpnia 2015 r. o pracy na morzu (Dz. U. z 2026 r. poz. 102 i 1079);
+- **4)** dokumenty wydawane na podstawie art. 44 ust. 1 oraz art. 83 ust. 1 ustawy z dnia 28 listopada 2014 r. – Prawo o aktach stanu cywilnego (Dz. U. z 2026 r. poz. 393);
+- **5)** dokumenty wydawane cudzoziemcowi na podstawie art. 37 oraz art. 226 pkt 1‒ 3 i 5 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2025 r. poz. 1079 i 1794 oraz z 2026 r. poz. 203);
 - **6)** dokumenty wydawane członkom misji dyplomatycznych i urzędów konsularnych państw obcych oraz innym osobom zrównanym z nimi na podstawie ustaw, umów lub powszechnie ustalonych zwyczajów międzynarodowych, a także dokumenty wydawane członkom ich rodzin pozostającym z nimi we wspólnocie domowej na podstawie art. 61 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach;
-- **7)** dokument wydawany obywatelowi Unii Europejskiej na podstawie art. 48 ust. 1 ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin (Dz. U. z 2024 r. poz. 633);
+- **7)** dokument wydawany obywatelowi Unii Europejskiej na podstawie art. 48 ust. 1 ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin (Dz. U. z 2026 r. poz. 1065);
 - **8)** dokumenty wydawane członkowi rodziny obywatela Unii Europejskiej na podstawie art. 30 ust. 1 oraz art. 48 ust. 2 ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin;
-- **9)** dokumenty wydawane cudzoziemcowi na podstawie art. 89i ust. 1 ustawy z dnia 13 czerwca 2003 r. o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2023 r. poz. 1504 oraz z 2024 r. poz. 854);
+- **9)** dokumenty wydawane cudzoziemcowi na podstawie art. 89i ust. 1 ustawy z dnia 13 czerwca 2003 r. o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2026 r. poz. 862);
 - **9a)** tymczasowe zaświadczenie tożsamości cudzoziemca wydawane przez Szefa Urzędu do Spraw Cudzoziemców;
 - **10)** (uchylony)
 - **11)** (uchylony)
@@ -103,18 +103,18 @@ source: pdf
 - **13)** (uchylony)
 - **14)** (uchylony)
 - **15)** certyfikat członka załogi statku powietrznego;
-- **16)** książeczki wojskowe wydawane osobom objętym ewidencją wojskową na podstawie art. 53 ust. 1 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. z 2024 r. poz. 248, 834, 1089, 1222 i 1248);
+- **16)** książeczki wojskowe wydawane osobom objętym ewidencją wojskową na podstawie art. 53 ust. 1 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. z 2025 r. poz. 825, z późn. zm. );
 - **17)** legitymacje służbowe wydawane na podstawie art. 224 ust. 1 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny;
 - **18)** (uchylony)
 - **19)** karty tożsamości wydawane na podstawie art. 78 ust. 1 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny;
-- **20)** wpis w paszporcie, o którym mowa w art. 14 ust. 1 ustawy z dnia 27 stycznia 2022 r. o dokumentach paszportowych (Dz. U. z 2024 r. poz. 1063);
+- **20)** wpis w paszporcie, o którym mowa w art. 14 ust. 1 ustawy z dnia 27 stycznia 2022 r. o dokumentach paszportowych (Dz. U. z 2026 r. poz. 196);
 - **21)** naklejka wizowa;
 - **22)** Karta Polaka;
 - **23)** legitymacja dokumentująca niepełnosprawność lub stopień niepełnosprawności;
 - **24)** Prawo wykonywania zawodu lekarza;
 - **25)** Prawo wykonywania zawodu lekarza dentysty;
 - **26)** prawo jazdy;
-- **27)** profesjonalny dowód rejestracyjny oraz dowód rejestracyjny pojazdu, z wyłączeniem dowodów rejestracyjnych pojazdów, o których mowa w art. 73 ust. 3 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2024 r. poz. 1251);
+- **27)** profesjonalny dowód rejestracyjny oraz dowód rejestracyjny pojazdu, z wyłączeniem dowodów rejestracyjnych pojazdów, o których mowa w art. 73 ust. 3 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2024 r. poz. 1251, z późn. zm. );
 - **28)** (uchylony)
 - **29)** pozwolenie czasowe, o którym mowa w art. 71 ust. 1 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym;
 - **30)** karta do tachografu, o której mowa w art. 2 pkt 4 ustawy z dnia 5 lipca 2018 r. o tachografach (Dz. U. z 2024 r. poz. 1037);
@@ -268,8 +268,8 @@ source: pdf
 
 **Art. 20.** Wytwórca wyłączny oraz inne podmioty, o których mowa w art. 18, współdziałają z:
 
-- **1)** Szefem Agencji Bezpieczeństwa Wewnętrznego w zakresie sporządzania dokumentów, o których mowa w art. 35 ust. 4 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (Dz. U. z 2024 r. poz. 812, 1222 i 1562);
-- **2)** Szefem Służby Wywiadu Wojskowego w zakresie sporządzania dokumentów, o których mowa w art. 39 ust. 4 ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego (Dz. U. z 2024 r. poz. 1405);
+- **1)** Szefem Agencji Bezpieczeństwa Wewnętrznego w zakresie sporządzania dokumentów, o których mowa w art. 35 ust. 4 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (Dz. U. z 2026 r. poz. 937 i 1003);
+- **2)** Szefem Służby Wywiadu Wojskowego w zakresie sporządzania dokumentów, o których mowa w art. 39 ust. 4 ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego (Dz. U. z 2026 r. poz. 157);
 - **3)** organami, służbami i instytucjami państwowymi, o których mowa w art. 35 ust. 4 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu, w zakresie sporządzania dokumentów.
 
 **Art. 21.** Minister właściwy do spraw wewnętrznych po zasięgnięciu opinii Szefa Agencji Bezpieczeństwa Wewnętrznego określi, w drodze rozporządzenia, szczegółowe wymagania w zakresie bezpieczeństwa wytwarzania blankietów dokumentów publicznych, o których mowa w art. 5 ust. 3 i 4, w tym szczegółowe wewnętrzne zasady bezpieczeństwa wytwarzania blankietów dokumentów publicznych, mając na uwadze potrzebę ochrony materiałów i innych elementów używanych do wytwarzania blankietów dokumentów publicznych, półproduktów oraz wytworzonych blankietów dokumentów publicznych przed dostępem osób nieuprawnionych i utratą, a także konieczność prowadzenia przejrzystej ewidencji materiałów i innych elementów używanych do wytwarzania blankietów dokumentów publicznych, półproduktów i blankietów dokumentów publicznych na poszczególnych etapach procesu wytwarzania oraz ewidencji dostępu do pomieszczeń, w których są wytwarzane i przechowywane blankiety dokumentów publicznych, materiały i inne elementy używane do wytwarzania blankietów dokumentów publicznych oraz półprodukty.
@@ -283,7 +283,7 @@ source: pdf
 - **1)** wytwórcy wyłącznego w zakresie posiadania systemu zarządzania bezpieczeństwem potwierdzonego certyfikatem zgodności z normą ISO 14298;
 - **2)** podmiotów, o których mowa w art. 18, innych niż wytwórca wyłączny w zakresie, o którym mowa w art. 19, oraz w zakresie spełniania przez te podmioty warunków określonych w przepisach wydanych na podstawie art. 21.
 
-2. Do kontroli, o której mowa w ust. 1, w zakresie nieuregulowanym w niniejszej ustawie stosuje się przepisy rozdziału 5 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236 i 1222).
+2. Do kontroli, o której mowa w ust. 1, w zakresie nieuregulowanym w niniejszej ustawie stosuje się przepisy rozdziału 5 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507).
 
 3. Zadania organu kontroli wynikające z ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców wykonuje Minister.
 
@@ -518,7 +518,7 @@ source: pdf
 
 1. Członkowie Komisji spełniają wymagania określone w przepisach ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych w zakresie dostępu do informacji niejawnych oznaczonych klauzulą „tajne” oraz informacji niejawnych międzynarodowych o klauzuli „Secret UE/EU Secret”.
 
-2. Dopuszcza się możliwość powołania do składu Komisji w charakterze członków nie więcej niż 5 osób, które nie spełniają wymagań, o których mowa w ust. 1. Jeżeli członek Komisji nie posiada poświadczenia bezpieczeństwa upoważniającego do dostępu do informacji niejawnych o wymaganych klauzulach, osoba uprawniona niezwłocznie składa wniosek o przeprowadzenie postępowania sprawdzającego wobec tego członka Komisji.
+2. Dopuszcza się możliwość powołania do składu Komisji w charakterze członków niewięcej niż 5 osób, które nie spełniają wymagań, o których mowa w ust. 1. Jeżeli członek Komisji nie posiada poświadczenia bezpieczeństwa upoważniającego do dostępu do informacji niejawnych o wymaganych klauzulach, osoba uprawniona niezwłocznie składa wniosek o przeprowadzenie postępowania sprawdzającego wobec tego członka Komisji.
 
 3. Członek Komisji do czasu spełnienia wymagań, o których mowa w ust. 1, nie uczestniczy w posiedzeniach wymagających dostępu do informacji niejawnych oznaczonych tymi klauzulami.
 
@@ -550,11 +550,11 @@ source: pdf
 
 2. Przewodniczący Komisji powołuje pozostałych członków Zespołu spośród członków Komisji, o których mowa w art. 49 ust. 3 pkt 2 i 3.
 
-3. Przewodniczący Zespołu zwołuje pierwsze posiedzenie Zespołu nie później niż w terminie 7 dni od dnia powołania.
+3. Przewodniczący Zespołu zwołuje pierwsze posiedzenie Zespołu niepóźniej niż w terminie 7 dni od dnia powołania.
 
 4. Rozstrzygnięcia Zespołu zapadają większością głosów w głosowaniu jawnym. W razie równej liczby głosów rozstrzyga głos przewodniczącego Zespołu.
 
-**Art. 56.** Przewodniczący Komisji przedstawia Ministrowi informacje o pracach Komisji nie rzadziej niż raz na pół roku.
+**Art. 56.** Przewodniczący Komisji przedstawia Ministrowi informacje o pracach Komisji nierzadziej niż raz na pół roku.
 
 **Art. 57.**
 
@@ -580,15 +580,15 @@ source: pdf
 
 **Art. 73.**
 
-1. Dokumenty publiczne wydawane na podstawie przepisów dotychczasowych, wytwarzane według wzoru określonego w przepisach prawa powszechnie obowiązującego, które nie spełniają wymagań odnośnie do minimalnych zabezpieczeń określonych w niniejszej ustawie, mogą być nadal wydawane, nie dłużej jednak niż przez okres:
+1. Dokumenty publiczne wydawane na podstawie przepisów dotychczasowych, wytwarzane według wzoru określonego w przepisach prawa powszechnie obowiązującego, które nie spełniają wymagań odnośnie do minimalnych zabezpieczeń określonych w niniejszej ustawie, mogą być nadal wydawane, niedłużej jednak niż przez okres:
 
-- **1)** w przypadku dokumentów publicznych kategorii pierwszej i drugiej, z wyłączeniem dowodów rejestracyjnych pojazdów, o których mowa w art. 73 ust. 3 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym, kart pojazdów, o których mowa w art. 77 tej ustawy, dokumentów podróży przewidzianych w Konwencji dotyczącej statusu uchodźców, sporządzonej w Genewie dnia 28 lipca 1951 r. (Dz. U. z 1991 r. poz. 515 i 516), o których mowa w art. 89i ust. 1 ustawy z dnia 13 czerwca 2003 r. o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej, oraz polskich dokumentów podróży dla cudzoziemca, o których mowa w art. 226 pkt 2 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach, zaświadczeń, o których mowa w art. 34, art. 37 ust. 1, art. 41 ust. 1 i 3, art. 42 ust. 3 i 6 i art. 43 ust. 1 pkt 1 ustawy z dnia 21 maja 1999 r. o broni i amunicji (Dz. U. z 2024 r. poz. 485), oraz zgody, o której mowa w art. 43 ust. 1 pkt 2 tej ustawy, legitymacji posiadacza broni oraz legitymacji posiadacza terminowego pozwolenia na broń, o których mowa w przepisach wydanych na podstawie art. 31 ust. 1 oraz art. 39 ust. 3 tej ustawy, zaświadczenia uprawniającego do nabycia rodzaju i liczby egzemplarzy broni, o którym mowa w art. 12 ust. 2 tej ustawy, legitymacji osoby dopuszczonej do posiadania broni, o której mowa w art. 30 ust. 4 tej ustawy, świadectwa broni, o którym mowa w art. 9 ust. 8 tej ustawy, karty rejestracyjnej broni, o której mowa w art. 13 ust. 5 tej ustawy, zaświadczenia uprawniającego do nabycia broni lub amunicji, o którym mowa w przepisach wydanych na podstawie art. 44 tej ustawy, zgody na wywóz z terytorium Rzeczypospolitej Polskiej broni lub amunicji, a także książeczki żeglarskiej, o której mowa w art. 7 ust. 1 ustawy z dnia 5 sierpnia 2015 r. o pracy na morzu – trzech lat od dnia wejścia w życie niniejszej ustawy;
+- **1)** w przypadku dokumentów publicznych kategorii pierwszej i drugiej, z wyłączeniem dowodów rejestracyjnych pojazdów, o których mowa w art. 73 ust. 3 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym, kart pojazdów, o których mowa w art. 77 tej ustawy, dokumentów podróży przewidzianych w Konwencji dotyczącej statusu uchodźców, sporządzonej w Genewie dnia 28 lipca 1951 r. (Dz. U. z 1991 r. poz. 515 i 516), o których mowa w art. 89i ust. 1 ustawy z dnia 13 czerwca 2003 r. o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej, oraz polskich dokumentów podróży dla cudzoziemca, o których mowa w art. 226 pkt 2 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach, zaświadczeń, o których mowa w art. 34, art. 37 ust. 1, art. 41 ust. 1 i 3, art. 42 ust. 3 i 6 i art. 43 ust. 1 pkt 1 ustawy z dnia 21 maja 1999 r. o broni i amunicji (Dz. U. z 2024 r. poz. 485, z 2025 r. poz. 1795 oraz z 2026 r. poz. 187), oraz zgody, o której mowa w art. 43 ust. 1 pkt 2 tej ustawy, legitymacji posiadacza broni oraz legitymacji posiadacza terminowego pozwolenia na broń, o których mowa w przepisach wydanych na podstawie art. 31 ust. 1 oraz art. 39 ust. 3 tej ustawy, zaświadczenia uprawniającego do nabycia rodzaju i liczby egzemplarzy broni, o którym mowa w art. 12 ust. 2 tej ustawy, legitymacji osoby dopuszczonej do posiadania broni, o której mowa w art. 30 ust. 4 tej ustawy, świadectwa broni, o którym mowa w art. 9 ust. 8 tej ustawy, karty rejestracyjnej broni, o której mowa w art. 13 ust. 5 tej ustawy, zaświadczenia uprawniającego do nabycia broni lub amunicji, o którym mowa w przepisach wydanych na podstawie art. 44 tej ustawy, zgody na wywóz z terytorium Rzeczypospolitej Polskiej broni lub amunicji, a także książeczki żeglarskiej, o której mowa w art. 7 ust. 1 ustawy z dnia 5 sierpnia 2015 r. o pracy na morzu – trzech lat od dnia wejścia w życie niniejszej ustawy;
 - **2)** w przypadku dokumentów publicznych kategorii trzeciej – siedmiu lat od dnia wejścia w życie niniejszej ustawy;
 - **3)** w przypadku kart pojazdów, o których mowa w art. 77 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym – do dnia 3 września 2022 r.;
 - **4)** w przypadku dowodów rejestracyjnych pojazdów, o których mowa w art. 73 ust. 3 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym – do dnia poprzedzającego dzień określony w komunikacie, o którym mowa w ust. 1a;
 - **5)** w przypadku dokumentów podróży przewidzianych w Konwencji dotyczącej statusu uchodźców, sporządzonej w Genewie dnia 28 lipca 1951 r., o których mowa w art. 89i ust. 1 ustawy z dnia 13 czerwca 2003 r. o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej, oraz polskich dokumentów podróży dla cudzoziemca, o których mowa w art. 226 pkt 2 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach – do dnia 31 marca 2023 r.;
 - **6)** w przypadku zaświadczeń, o których mowa w art. 34, art. 37 ust. 1, art. 41 ust. 1 i 3, art. 42 ust. 3 i 6 i art. 43 ust. 1 pkt 1 ustawy z dnia 21 maja 1999 r. o broni i amunicji, oraz zgody, o której mowa w art. 43 ust. 1 pkt 2 tej ustawy, legitymacji posiadacza broni oraz legitymacji posiadacza terminowego pozwolenia na broń, o których mowa w przepisach wydanych na podstawie art. 31 ust. 1 oraz art. 39 ust. 3 tej ustawy, zaświadczenia uprawniającego do nabycia rodzaju i liczby egzemplarzy broni, o którym mowa w art. 12 ust. 2 tej ustawy, legitymacji osoby dopuszczonej do posiadania broni, o której mowa w art. 30 ust. 4 tej ustawy, świadectwa broni, o którym mowa w art. 9 ust. 8 tej ustawy, karty rejestracyjnej broni, o której mowa w art. 13 ust. 5 tej ustawy, zaświadczenia uprawniającego do nabycia broni lub amunicji, o którym mowa w przepisach wydanych na podstawie art. 44 tej ustawy, zgody na wywóz z terytorium Rzeczypospolitej Polskiej broni lub amunicji – do dnia 1 października 2024 r.;
-- **7)** w przypadku książeczki żeglarskiej, o której mowa w art. 7 ust. 1 ustawy z dnia 5 sierpnia 2015 r. o pracy na morzu – do momentu wykorzystania obecnego nakładu blankietów książeczek żeglarskich, nie później jednak niż do dnia 30 czerwca 2024 r.
+- **7)** w przypadku książeczki żeglarskiej, o której mowa w art. 7 ust. 1 ustawy z dnia 5 sierpnia 2015 r. o pracy na morzu – do momentu wykorzystania obecnego nakładu blankietów książeczek żeglarskich, niepóźniej jednak niż do dnia 30 czerwca 2024 r.
 
 1a. Minister właściwy do spraw informatyzacji ogłasza w Dzienniku Ustaw Rzeczypospolitej Polskiej komunikat określający termin wdrożenia rozwiązań technicznych umożliwiających wydawanie dowodów rejestracyjnych pojazdów, o których mowa w art. 73 ust. 3 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym zgodnie z art. 7.
 
@@ -602,7 +602,7 @@ source: pdf
 
 **Art. 75.** Wszczęte i niezakończone przed dniem wejścia w życie niniejszej ustawy postępowania o zamówienie dokumentów publicznych i ich personalizację oraz druków o strategicznym znaczeniu dla bezpieczeństwa państwa, określonych w przepisach wydanych na podstawie art. 4aa ustawy z dnia 29 stycznia 2004 r. – Prawo zamówień publicznych, są prowadzone na podstawie przepisów dotychczasowych.
 
-**Art. 76.** Podmioty inne niż Spółka, o których mowa w art. 18, nie później niż do dnia 1 sierpnia 2019 r. dostosują się do wymagań, o których mowa w art. 19 i przepisach wydanych na podstawie art. 21.
+**Art. 76.** Podmioty inne niż Spółka, o których mowa w art. 18, niepóźniej niż do dnia 1 sierpnia 2019 r. dostosują się do wymagań, o których mowa w art. 19 i przepisach wydanych na podstawie art. 21.
 
 **Art. 77.**
 

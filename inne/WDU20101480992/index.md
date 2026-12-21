@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2010-08-12 |
 | Data wydania | 2010-08-13 |
-| Ostatnia zmiana | 2026-03-02 |
+| Ostatnia zmiana | 2026-07-10 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20101480992) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2010/992/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -45,8 +45,8 @@ source: pdf
 
 1. O udzielenie pożyczki ubiegać się może przedsiębiorca, który w dniu wystąpienia powodzi:
 
-- **1)** wykonywał działalność gospodarczą na obszarze gmin lub miejscowości określonych w przepisach wydanych na podstawie art. 2 ustawy z dnia 11 sierpnia 2001 r. o szczególnych zasadach odbudowy, remontów, przebudowy i rozbiórek obiektów budowlanych zniszczonych lub uszkodzonych w wyniku działania żywiołu (Dz. U. z 2024 r. poz. 1190, 1473 i 1717 oraz z 2025 r. poz. 680);
-- **2)** zatrudniał nie więcej niż 50 pracowników;
+- **1)** wykonywał działalność gospodarczą na obszarze gmin lub miejscowości określonych w przepisach wydanych na podstawie art. 2 ustawy z dnia 11 sierpnia 2001 r. o szczególnych zasadach odbudowy, remontów, przebudowy i rozbiórek obiektów budowlanych zniszczonych lub uszkodzonych w wyniku działania żywiołu (Dz. U. z 2025 r. poz. 1094);
+- **2)** zatrudniał niewięcej niż 50 pracowników;
 - **3)** nie spełniał kryteriów przedsiębiorstwa zagrożonego w rozumieniu pkt 9– 11 Komunikatu Komisji Wytyczne wspólnotowe dotyczące pomocy państwa w celu ratowania i restrukturyzacji zagrożonych przedsiębiorstw (Dz. Urz. UE C 244 z 01.10.2004, str. 2, z późn. zm.);
 - **4)** nie korzystał z innej pomocy udzielanej ze środków publicznych na pokrycie tych samych szkód powstałych w wyniku powodzi.
 
@@ -64,7 +64,7 @@ source: pdf
 
 **Art. 6.**
 
-1. Pożyczka może być udzielona przedsiębiorcy jednokrotnie do wysokości poniesionej szkody, lecz nie więcej niż 50 000 zł.
+1. Pożyczka może być udzielona przedsiębiorcy jednokrotnie do wysokości poniesionej szkody, lecz niewięcej niż 50 000 zł.
 
 2. W przypadku, gdy przedsiębiorca posiadał w dniu wystąpienia powodzi umowę ubezpieczenia przedsiębiorstwa od następstw klęsk żywiołowych, kwota pożyczki nie może przekraczać różnicy między wysokością poniesionych szkód a wysokością odszkodowania określoną w umowie ubezpieczenia.
 
@@ -88,7 +88,7 @@ source: pdf
 
 **Art. 8.**
 
-1. Fundusz pożyczkowy jest obowiązany do zawarcia umowy pożyczki z przedsiębiorcą spełniającym warunki, o których mowa w art. 3, w terminie nie dłuższym niż 14 dni od dnia złożenia kompletnego wniosku o udzielenie pożyczki przez przedsiębiorcę, z zastrzeżeniem ust. 2.
+1. Fundusz pożyczkowy jest obowiązany do zawarcia umowy pożyczki z przedsiębiorcą spełniającym warunki, o których mowa w art. 3, w terminie niedłuższym niż 14 dni od dnia złożenia kompletnego wniosku o udzielenie pożyczki przez przedsiębiorcę, z zastrzeżeniem ust. 2.
 
 2. W przypadku wniosków złożonych przed dniem ogłoszenia pozytywnej decyzji Komisji Europejskiej o zgodności pomocy publicznej przewidzianej w ustawie z rynkiem wewnętrznym, termin, o którym mowa w ust. 1, biegnie od dnia ogłoszenia tej decyzji.
 
@@ -149,8 +149,7 @@ source: pdf
 
 1. Należności funduszu pożyczkowego z tytułu niespłaconych lub niezwróconych pożyczek mogą zostać umorzone w całości lub w części, jeżeli:
 
-- **1)** przedsiębiorca będący osobą fizyczną zmarł, nie pozostawiając żadnego majątku albo majątek pozostawiony nie podlega egzekucji na podstawie ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2025 r. poz. 132) lub ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2024 r. poz. 1568 i
-- **1841)** , albo pozostawił jedynie przedmioty codziennego użytku domowego;
+- **1)** przedsiębiorca będący osobą fizyczną zmarł, nie pozostawiając żadnego majątku albo majątek pozostawiony nie podlega egzekucji na podstawie ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2025 r. poz. 132, 620 i 1302) lub ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2024 r. poz. 1568, z późn. zm. ), albo pozostawił jedynie przedmioty codziennego użytku domowego;
 - **2)** przedsiębiorca będący osobą prawną został wykreślony z właściwego rejestru osób prawnych przy jednoczesnym braku majątku, z którego można by egzekwować należność, a odpowiedzialność z tytułu należności nie przechodzi z mocy prawa na osoby trzecie;
 - **3)** zachodzi uzasadnione przypuszczenie, że w postępowaniu egzekucyjnym nie uzyska się kwoty wyższej od kosztów dochodzenia i egzekucji tej należności lub postępowanie egzekucyjne okazało się nieskuteczne;
 - **4)** przedsiębiorca będący jednostką organizacyjną niebędącą osobą prawną uległ likwidacji;
@@ -158,17 +157,17 @@ source: pdf
 
 2. Decyzję w sprawie umorzenia należności, o których mowa w ust. 1, wydaje fundusz pożyczkowy. W przypadku gdy należność funduszu pożyczkowego przekracza 5000 zł, decyzja w sprawie jej umorzenia wymaga zgody ministra właściwego do spraw gospodarki.
 
-3. Do decyzji w sprawie umorzenia należności, o których mowa w ust. 1, stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572). Od decyzji wydanej przez fundusz pożyczkowy przysługuje odwołanie do ministra właściwego do spraw gospodarki.
+3. Do decyzji w sprawie umorzenia należności, o których mowa w ust. 1, stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691). Od decyzji wydanej przez fundusz pożyczkowy przysługuje odwołanie do ministra właściwego do spraw gospodarki.
 
 4. Umorzenie należności funduszu pożyczkowego na podstawie ust. 1 pkt 5 stanowi dla przedsiębiorcy pomoc de minimis udzielaną w zakresie i na zasadach określonych w bezpośrednio obowiązujących aktach prawa Unii Europejskiej dotyczących pomocy w ramach zasady de minimis.
 
-**Art. 13b.** Przed wydaniem decyzji o umorzeniu należności funduszu pożyczkowego na podstawie art. 13a ust. 1 pkt 5 fundusz pożyczkowy jest obowiązany wystąpić do przedsiębiorcy o przedłożenie dokumentacji, o której mowa w art. 37 ust. 1 i ust. 2 pkt 1 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2023 r. poz. 702 oraz z 2024 r. poz. 1635).
+**Art. 13b.** Przed wydaniem decyzji o umorzeniu należności funduszu pożyczkowego na podstawie art. 13a ust. 1 pkt 5 fundusz pożyczkowy jest obowiązany wystąpić do przedsiębiorcy o przedłożenie dokumentacji, o której mowa w art. 37 ust. 1 i ust. 2 pkt 1 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2025 r. poz. 468 i 1652).
 
 **Art. 14.** Spłata, o której mowa w art. 11 ust. 3 i art. 13 ust. 3, oraz zwrot, o którym mowa w art. 13 ust. 2 i 4, są dokonywane na rachunek bankowy funduszu pożyczkowego.
 
 **Art. 14a.**
 
-1. Do należności funduszu pożyczkowego z tytułu spłaty lub zwrotu pożyczki lub jej części, w zakresie nieuregulowanym w niniejszej ustawie, stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111).
+1. Do należności funduszu pożyczkowego z tytułu spłaty lub zwrotu pożyczki lub jej części, w zakresie nieuregulowanym w niniejszej ustawie, stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111, z późn. zm. ).
 
 2. Do dochodzenia należności funduszu pożyczkowego z tytułu spłaty lub zwrotu pożyczki lub jej części, stosuje się przepisy ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji.
 
@@ -263,13 +262,11 @@ source: pdf
 - **1)** kwoty umorzonych pożyczek przyznanych przedsiębiorcom, o których mowa w art. 1, w trybie i na zasadach określonych ustawą;
 - **2)** dotacje, o których mowa w art. 19, otrzymane przez fundusze pożyczkowe.
 
-2. Nie uważa się za koszty uzyskania przychodów w rozumieniu ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2025 r. poz. 278) wydatków i kosztów bezpośrednio sfinansowanych z dotacji, o których mowa w art. 19, otrzymanych przez fundusze pożyczkowe.
+2. Nie uważa się za koszty uzyskania przychodów w rozumieniu ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2025 r. poz. 278, z późn. zm. ) wydatków i kosztów bezpośrednio sfinansowanych z dotacji, o których mowa w art. 19, otrzymanych przez fundusze pożyczkowe.
 
-3. Do zwolnienia, o którym mowa w ust. 1 pkt 1, przepisy art. 8 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2025 r. poz.
-
-- **163)** oraz art. 5 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych stosuje się odpowiednio.
+3. Do zwolnienia, o którym mowa w ust. 1 pkt 1, przepisy art. 8 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2025 r. poz. 163, z późn. zm. ) oraz art. 5 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych stosuje się odpowiednio.
 
 #### Rozdział 5 Przepis końcowy
 
-**Art. 24.** Ustawa wchodzi w życie z dniem ogłoszenia .
+**Art. 24.** Ustawa wchodzi w życie z dniem ogłoszenia . Załącznik do ustawy z dnia 12 sierpnia 2010 r. (Dz. U. z 2026 r. poz. 238)
 

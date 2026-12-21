@@ -24,16 +24,15 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2001-05-25 |
 | Data wydania | 2001-06-22 |
-| Ostatnia zmiana | 2024-03-15 |
+| Ostatnia zmiana | 2026-10-09 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20010630640) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2001/640/text.pdf) |
 
 **Art. 1.** Ustawa określa skutki dla polskiego porządku prawnego wprowadzenia w państwach członkowskich Unii Europejskiej, należących do Unii Gospodarczej i Walutowej, wspólnej waluty euro, w tym zasady wymiany banknotów i monet nominowanych w walutach narodowych tych państw na banknoty i monety nominowane w euro.
 
 **Art. 2.** Użyte w ustawie określenia oznaczają:
 
-- **1)** waluta narodowa - walutę wymienialną będącą prawnym środkiem płatniczym w państwie członkowskim Unii Europejskiej należącym do Unii Gospodarczej i Walutowej,
-- **2)** euro - wspólną walutę państw członkowskich Unii Europejskiej należących do Unii Gospodarczej i Walutowej,
-- **3)** bank - bank krajowy oraz oddział banku zagranicznego w rozumieniu ustawy z dnia 29 sierpnia 1997 r. - Prawo bankowe (Dz. U. Nr 140, poz. 939, z 1998 r. Nr 160, poz. 1063 i Nr 162, poz. 1118, z 1999 r. Nr 11, poz. 95 i Nr 40, poz. 399, z 2000 r. Nr 93, poz. 1027, Nr 94, poz. 1037, Nr 114, poz. 1191, Nr 116, poz. 1216, Nr 119, poz. 1252 i Nr 122, poz. 1316 oraz z 2001 r. Nr 8, poz. 64), które posiadają upoważnienie do wykonywania czynności obrotu dewizowego.
+- **1)** waluta narodowa - walutę wymienialną będącą prawnym środkiem płatniczym w państwie członkowskim Unii Europejskiej należącym do Unii Gospodarczej i Walutowej, 2) euro - wspólną walutę państw członkowskich Unii Europejskiej należących do Unii Gospodarczej i Walutowej, [3) bank - bank krajowy oraz oddział banku zagranicznego w rozumieniu ustawy z dnia 29 sierpnia 1997 r. - Prawo bankowe (Dz. U. Nr 140, poz. 939, z 1998 r. Nr 160, poz. 1063 i Nr 162, poz. 1118, z 1999 r. Nr 11, poz. 95 i Nr 40, poz. 399, z 2000 r. Nr 93, poz. 1027, Nr 94, poz. 1037, Nr 114, poz. 1191, Nr 116, poz. 1216, Nr 119, poz. 1252 i Nr 122, poz. 1316 oraz z 2001 r. Nr 8, poz. 64), które posiadają upoważnienie do wykonywania czynności obrotu dewizowego.]
+- **3)** bank – bank krajowy w rozumieniu art. 4 ust. 1 pkt 1 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, z późn. zm. ) oraz oddział z państwa trzeciego w rozumieniu art. 4 ust. 1 pkt 20a tej ustawy, które posiadają upoważnienie do wykonywania czynności obrotu dewizowego.
 
 **Art. 3.**
 

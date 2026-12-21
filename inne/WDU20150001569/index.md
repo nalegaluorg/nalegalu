@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2015-08-05 |
 | Data wydania | 2015-10-09 |
-| Ostatnia zmiana | 2026-02-10 |
+| Ostatnia zmiana | 2026-11-18 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20150001569) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2015/1569/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -59,7 +59,7 @@ source: pdf
 - **5)** podróży morskiej – należy przez to rozumieć podróż marynarza na statku z portu jej rozpoczęcia do portu jej zakończenia, niezależnie od tego, czy w czasie tej podróży statek zawijał do innych portów;
 - **6)** praktykancie – należy przez to rozumieć:
     - **a)** ucznia szkoły ponadpodstawowej oraz kandydata i studenta uczelni, o których mowa w art. 74 ust. 2 ustawy z dnia 18 sierpnia 2011 r. o bezpieczeństwie morskim (Dz. U. z 2025 r. poz. 883 i 1535), odbywającego praktykę zawodową na statku szkolnym, którego ta szkoła lub uczelnia jest armatorem, albo na statku innego armatora na podstawie umowy zawartej między szkołą lub uczelnią a tym armatorem lub na podstawie umowy zawartej bezpośrednio między praktykantem a tym armatorem,
-    - **b)** każdego innego ucznia oraz kandydata i studenta, odbywającego praktykę zawodową na statku armatora na podstawie umowy zawartej między szkołą lub uczelnią a tym armatorem lub na podstawie umowy zawartej bezpośrednio między praktykantem a tym armatorem;
+    - **b)** każdego innego ucznia oraz kandydata i studenta, odbywającego praktykę zawodową na statku armatora na podstawie umowy zawartej między szkołą lub uczelnią działającą odpowiednio w polskim systemie oświaty lub systemie szkolnictwa wyższego i nauki a tym armatorem lub na podstawie umowy zawartej bezpośrednio między praktykantem a tym armatorem;
 
 - **7)** statku niekonwencyjnym – należy przez to rozumieć statek, do którego nie ma zastosowania Konwencja MLC, w szczególności statek uprawiający wyłącznie żeglugę na obszarach morskich Rzeczypospolitej Polskiej z wyjątkiem wyłącznej strefy ekonomicznej;
 - **8)** zbrojnej napaści – należy przez to rozumieć zbrojną napaść w rozumieniu Konwencji MLC.
@@ -88,7 +88,43 @@ source: pdf
 
 2a. Świadectwa zdrowia rejestruje i wydaje w systemie kontrolnoinformacyjnym dla portów polskich (PHICS) uprawniony lekarz.
 
-3. Do przeprowadzania badań lekarskich w celu wydawania świadectw zdrowia są uprawnieni lekarze posiadający specjalizację w dziedzinie medycyny morskiej i tropikalnej, medycyny pracy, medycyny transportu lub spełniający dodatkowe wymagania kwalifikacyjne określone w przepisach wydanych na podstawie art. 229 § 8 Kodeksu pracy.
+3. Do przeprowadzania badań lekarskich w celu wydawania świadectw zdrowia są uprawnieni lekarze posiadający specjalizację w dziedzinie medycyny morskiej i tropikalnej, medycyny pracy, medycyny transportu lub spełniający dodatkowe wymagania kwalifikacyjne określone w przepisach wydanych na podstawie art. 229 § 8 Kodeksu pracy. <3a. Dostępu do systemu kontrolno-informacyjnego dla portów polskich (PHICS) udziela uprawnionemu lekarzowi, na jego wniosek, dyrektor urzędu morskiego właściwy dla portu Szczecin.
+
+3b. Wniosek, o którym mowa w ust. 3a, zawiera:
+
+- **1)** imię (imiona) i nazwisko oraz numer PESEL uprawnionego lekarza;
+- **2)** wskazanie wojewódzkiego ośrodka medycyny pracy, w którym uprawniony lekarz zgłosił wykonywanie działalności;
+- **3)** numer prawa wykonywania zawodu uprawnionego lekarza;
+- **4)** służbowy numer telefonu kontaktowego oraz służbowy adres e-mail uprawnionego lekarza, na który zostanie wysłane potwierdzenie rejestracji w systemie kontrolno-informacyjnym dla portów polskich (PHICS) oraz dla potrzeb przesyłania powiadomień generowanych przez ten system;
+- **5)** nazwę, adres i numer telefonu gabinetu lekarskiego lub podmiotu leczniczego, w których uprawniony lekarz wykonuje badania lekarskie marynarzy, o których mowa w ust. 3;
+- **6)** oświadczenia uprawnionego lekarza o:
+    - **a)** wykonywaniu badań lekarskich marynarzy, o których mowa w ust. 3, i zapoznaniu się z aktualnymi przepisami prawa dotyczącymi wydawania świadectw zdrowia marynarzom,
+    - **b)** posiadaniu i stosowaniu zabezpieczeń technicznych i organizacyjnych chroniących przed nieuprawnionym dostępem do danych dotyczących badań lekarskich marynarzy, o których mowa w ust. 3,
+    - **c)** wyrażeniu zgody na upublicznienie jego imienia i nazwiska oraz nazwy, adresu i numeru telefonu gabinetu lekarskiego lub podmiotu leczniczego, w których wykonuje badania lekarskie marynarzy, o których mowa w ust. 3;
+
+- **7)** datę i podpis uprawnionego lekarza.
+
+3c. W przypadku gdy wniosek, o którym mowa w ust. 3a, jest składany w postaci elektronicznej, uprawniony lekarz opatruje go kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym lub uwierzytelnia w sposób zapewniający możliwość potwierdzenia pochodzenia i integralności weryfikowanych danych w postaci elektronicznej.
+
+3d. Dyrektor urzędu morskiego właściwy dla portu Szczecin odmawia, w drodze decyzji, udzielenia dostępu do systemu kontrolno-informacyjnego dla portów polskich (PHICS) lekarzowi, który nie jest uprawnionym lekarzem, o którym mowa w ust. 3, lub uprawnionemu lekarzowi, który nie złożył oświadczeń, o których mowa w ust. 3b pkt 6.
+
+3e. Wojewódzkie ośrodki medycyny pracy, na pisemny wniosek dyrektora urzędu morskiego właściwego dla portu Szczecin, przekazują aktualne informacje o uprawnionych lekarzach, o których mowa w ust. 3, obejmujące imię (imiona) i nazwisko, numer prawa wykonywania zawodu oraz adres miejsca wykonywania praktyki lekarskiej.
+
+3f. Wojewódzki ośrodek medycyny pracy zawiadamia dyrektora urzędu morskiego właściwego dla portu Szczecin o rozpoczęciu i zakończeniu działalności w zakresie badań lekarskich, o których mowa w ust. 3, w terminie 30 dni od dnia powzięcia tej informacji.
+
+3g. Dyrektor urzędu morskiego właściwy dla portu Szczecin prowadzi listę uprawnionych lekarzy, którym został udzielony dostęp do systemu kontrolno-informacyjnego dla portów polskich (PHICS), zawierającą następujące dane:
+
+- **1)** imię (imiona) i nazwisko uprawnionego lekarza;
+- **2)** określenie wojewódzkiego ośrodka medycyny pracy, w którym uprawniony lekarz zgłosił wykonywanie działalności;
+- **3)** adres miejsca wykonywania praktyki lekarskiej i numer telefonu kontaktowego gabinetu lekarskiego lub podmiotu leczniczego, w których uprawniony lekarz wykonuje badania lekarskie marynarzy, o których mowa w ust. 3.
+
+3h. Lista, o której mowa w ust. 3g, jest udostępniana na stronach internetowych urzędów morskich oraz w Biuletynie Informacji Publicznej na stronach podmiotowych tych urzędów.
+
+3i. Uprawniony lekarz, którego dane są zawarte na liście, o której mowa w ust. 3g, niezwłocznie zgłasza na piśmie utrwalonym w postaci papierowej lub elektronicznej dyrektorowi urzędu morskiego właściwego dla portu Szczecin każdą zmianę danych zawartych na tej liście.
+
+3j. Dyrektor urzędu morskiego właściwego dla portu Szczecin niezwłocznie zmienia dane na liście, o której mowa w ust. 3g, oraz powiadamia o każdej zmianie pozostałych dyrektorów urzędów morskich.
+
+3k. Dane uprawnionych lekarzy, o których mowa w ust. 3g, są przechowywane przez okres prowadzenia działalności przez uprawnionego lekarza oraz przez okres 30 miesięcy od dnia powzięcia przez dyrektora urzędu morskiego właściwego dla portu Szczecin informacji o zakończeniu działalności przez uprawnionego lekarza.
 
 4. W ramach badania lekarskiego uprawniony lekarz może skierować marynarza na konsultacje do lekarza specjalisty lub psychologa albo zlecić przeprowadzenie pomocniczych badań diagnostycznych.
 
@@ -187,11 +223,35 @@ source: pdf
 
 1. Książeczkę żeglarską wystawia dyrektor urzędu morskiego.
 
+1a. Dyrektorzy urzędów morskich prowadzą ewidencję wydanych i unieważnionych książeczek żeglarskich.
+
+1b. Ewidencja, o której mowa w ust. 1a, jest prowadzona w postaci papierowej i elektronicznej w systemie kontrolno-informacyjnym dla portów polskich (PHICS).
+
+1c. W ewidencji, o której mowa w ust. 1a, gromadzi się:
+
+- **1)** dane zawarte we wniosku osoby ubiegającej się o wystawienie lub wymianę książeczki żeglarskiej, określone w przepisach wydanych na podstawie art. 15;
+- **2)** wizerunek twarzy osoby, o której mowa w pkt 1;
+- **3)** odwzorowanie podpisu osoby, o której mowa w pkt 1;
+- **4)** dane dotyczące wniosku o wydanie lub wymianę książeczki żeglarskiej: numer wniosku, oznaczenie dyrektora urzędu morskiego, do którego złożono wniosek, datę przyjęcia wniosku, datę weryfikacji przesłanek odmowy wydania paszportu lub datę stwierdzenia legalności pobytu na terytorium Rzeczypospolitej Polskiej;
+- **5)** dane dotyczące książeczki żeglarskiej: serię i numer książeczki żeglarskiej oraz naklejki do personalizacji danych osobowych, datę wydania, datę ważności, oznaczenie dyrektora urzędu morskiego wydającego książeczkę żeglarską, datę odbioru, datę anulowania, przyczynę anulowania, datę unieważnienia, przyczynę unieważnienia, status książeczki żeglarskiej.
+
+1d. Dyrektor urzędu morskiego przechowuje dokumentację związaną z książeczkami żeglarskimi przez okres określony w jednolitym rzeczowym wykazie akt, obowiązującym w urzędzie.
+
+1e. Dokumentacja związana z książeczkami żeglarskimi podlega brakowaniu zgodnie z przepisami wydanymi na podstawie art. 5 ust. 2 pkt 1 ustawy z dnia 14 lipca 1983 r. o narodowym zasobie archiwalnym i archiwach (Dz. U. z 2020 r. poz. 164 oraz z 2025 r. poz. 1173).
+
+1f. Danych z ewidencji, o której mowa w ust. 1a, prowadzonej w postaci elektronicznej nie usuwa się.
+
+1g. Dyrektor urzędu morskiego udostępnia dane dotyczące książeczki żeglarskiej lub jej posiadacza na wniosek Policji, prokuratury, sądu, Straży Granicznej lub Państwowej Komisji Badania Wypadków Morskich złożony na piśmie utrwalonym w postaci papierowej, opatrzonym podpisem własnoręcznym, lub złożony na piśmie utrwalonym w postaci elektronicznej, opatrzonym kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym.
+
+1h. Dyrektorzy urzędów morskich, na wniosek właściwych organów administracji morskiej innych państw, armatorów lub ich przedstawicieli, potwierdzają, w postaci papierowej lub elektronicznej, autentyczność książeczek żeglarskich znajdujących się w ewidencji, o której mowa w ust. 1a, pod warunkiem wskazania serii i numeru książeczki żeglarskiej objętej wnioskiem.
+
 2. Poza granicami Rzeczypospolitej Polskiej książeczkę żeglarską może wystawić konsul Rzeczypospolitej Polskiej, w przypadku jej utraty, zniszczenia albo upływu terminu ważności, jedynie na czas określonej podróży morskiej. Przed wystawieniem książeczki żeglarskiej konsul może zażądać informacji o posiadaczu książeczki od kapitana statku lub dyrektora urzędu morskiego, który wydał utraconą, zniszczoną albo nieaktualną książeczkę żeglarską.
 
 3. Do postępowania w sprawie wystawienia książeczki żeglarskiej stosuje się przepisy działu II rozdziału 14 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).
 
 4. Do postępowania w sprawie wystawienia książeczki żeglarskiej nie stosuje się przepisów działu II rozdziału 8a ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego.
+
+**Art. 10a.** Książeczkę żeglarską wydaje się cudzoziemcowi, który legalnie przebywa na terytorium Rzeczypospolitej Polskiej, przy czym w przypadku cudzoziemca będącego osobą, o której mowa w art. 9 pkt 1, 4 i 5, jest wymagane posiadanie zezwolenia na pobyt stały lub zezwolenia na pobyt czasowy, lub zezwolenia na pobyt rezydenta długo-terminowego Unii Europejskiej.
 
 **Art. 11.**
 
@@ -215,7 +275,7 @@ source: pdf
 
 **Art. 12.** Dyrektor urzędu morskiego odmawia, w drodze decyzji, wystawienia książeczki żeglarskiej, jeżeli z wnioskiem wystąpiła osoba:
 
-- **1)** nieuprawniona;
+- **1)** nieuprawniona, w tym cudzoziemiec przebywający nielegalnie na terytorium Rzeczypospolitej Polskiej;
 - **2)** która jest niezdolna do wykonywania pracy na statku ze względu na stan zdrowia;
 - **3)** (uchylony)
 - **4)** wobec której zachodzą przesłanki odmowy wydania paszportu.
@@ -240,7 +300,10 @@ source: pdf
 1. Książeczka żeglarska traci ważność:
 
 - **1)** z upływem określonego w niej okresu ważności, niewcześniej jednak niż z dniem rozwiązania marynarskiej umowy o pracę, zawartej na czas określony lub na czas podróży morskiej;
-- **2)** w przypadku jej unieważnienia przez dyrektora urzędu morskiego.
+- **2)** w przypadku jej unieważnienia przez dyrektora urzędu morskiego;
+- **3)** w przypadku jej wymiany na nową książeczkę żeglarską;
+- **4)** w przypadku zgłoszenia dyrektorowi urzędu morskiego jej zaginięcia lub utraty;
+- **5)** w przypadku odnalezienia zagubionej książeczki żeglarskiej i przekazania jej dyrektorowi urzędu morskiego.
 
 2. Dyrektor urzędu morskiego unieważnia, w drodze decyzji, książeczkę żeglarską z przyczyn określonych w art. 12 pkt 4.
 
@@ -286,7 +349,7 @@ source: pdf
 
 5. Dyrektor urzędu morskiego przeprowadza audyt odnowieniowy w związku z upływem ważności dokumentu, o którym mowa w ust. 2, oraz może przeprowadzić audyt dodatkowy, w przypadku uzasadnionego podejrzenia, że działanie agencji zatrudnienia nie jest zgodne z ustawą lub wymaganiami określonymi w Konwencji MLC.
 
-6. W przypadku negatywnego wyniku audytu dodatkowego dyrektor urzędu morskiego unieważnia, w drodze decyzji, dokument, o którym mowa w ust. 2.
+6. Jeżeli w wyniku przeprowadzonego audytu dodatkowego zostały stwierdzone nieprawidłowości, dyrektor urzędu morskiego wskazuje te nieprawidłowości oraz wyznacza termin ich usunięcia. W przypadku nieusunięcia nieprawidłowości w wyznaczonym terminie dyrektor urzędu morskiego unieważnia, w drodze decyzji, dokument, o którym mowa w ust. 2.
 
 7. Minister właściwy do spraw gospodarki morskiej określi, w drodze rozporządzenia, zakres i tryb przeprowadzania audytów, o których mowa w ust. 4 i 5, oraz wzór dokumentu, o którym mowa w ust. 2, mając na uwadze konieczność zachowania obiektywizmu i prawidłowego przebiegu audytów oraz dane niezbędne do uwzględnienia w dokumencie, o którym mowa w ust. 2.
 
@@ -338,7 +401,9 @@ source: pdf
 - **3)** pisemne oświadczenie zawierające zobowiązanie armatora do:
     - **a)** przestrzegania przepisów wynikających z układu zbiorowego pracy, którym jest objęty marynarz, jeżeli taki układ na statku obowiązuje,
     - **b)** poniesienia kosztów repatriacji i innych zobowiązań finansowych wobec osoby zainteresowanej podjęciem pracy na statku,
-    - **c)** zawarcia umowy z agencją zatrudnienia – w przypadku gdy oferta pracy dotyczy pracy na statku o obcej przynależności.
+    - **c)** zawarcia umowy z agencją zatrudnienia – w przypadku gdy oferta pracy dotyczy pracy na statku o obcej przynależności;
+
+- **4)** kopię dowodu zabezpieczenia finansowego, o którym mowa w załączniku A4-I do Konwencji MLC, lub pisemne oświadczenie, że posiada zabezpieczenie finansowe, o którym mowa w załączniku A4-I do Konwencji MLC, lub informację, że statek nie jest objęty obowiązkiem posiadania zabezpieczenia finansowego odpowiedzialności armatora.
 
 3. Oświadczenie, o którym mowa w ust. 2 pkt 3, zawiera również: nazwę i adres armatora, datę sporządzenia oświadczenia oraz podpis uprawnionego przedstawiciela armatora, ze wskazaniem imienia, nazwiska oraz pełnionej funkcji.
 
@@ -353,14 +418,16 @@ source: pdf
 1. W przypadku pośrednictwa pracy dla osób poszukujących pracy na statku o obcej przynależności agencja zatrudnienia zawiera z:
 
 - **1)** osobą zainteresowaną podjęciem pracy na statku pisemną umowę, spełniającą wymagania określone w art. 338 ust. 3 ustawy o rynku pracy;
-- **2)** armatorem, do którego zamierza kierować osoby do pracy, pisemną umowę, spełniającą wymagania określone w art. 338 ust. 5 ustawy o rynku pracy.
+- **2)** armatorem, do którego zamierza kierować osoby do pracy, pisemną umowę, spełniającą wymagania określone w art. 338 ust. 5 ustawy o rynku pracy;
+- **3)** inną agencją zatrudnienia, jeżeli zamierza kierować osoby do pracy w jej imieniu, pisemną umowę, spełniającą wymagania określone w art. 338 ust. 5 ustawy o rynku pracy.
 
 2. (uchylony)
 
 3. Umowa, o której mowa w ust. 1 pkt 1, zawiera również:
 
 - **1)** nazwę i przynależność statku, na którym praca będzie wykonywana;
-- **2)** zobowiązanie agencji zatrudnienia do zwrotu osobie zainteresowanej podjęciem pracy na statku poniesionych przez nią kosztów pieniężnych z tytułu niewykonania lub nienależytego wykonania umowy z winy tej agencji.
+- **2)** zobowiązanie agencji zatrudnienia do zwrotu osobie zainteresowanej podjęciem pracy na statku poniesionych przez nią kosztów pieniężnych z tytułu niewykonania lub nienależytego wykonania umowy z winy tej agencji;
+- **3)** informację dla marynarza o jego prawach wynikających z ubezpieczenia lub innego zabezpieczenia finansowego, o których mowa w art. 23 ust. 1.
 
 4. Agencja zatrudnienia, która zawarła z osobą zainteresowaną podjęciem pracy na statku umowę, o której mowa w ust. 1 pkt 1, jest obowiązana zapewnić, aby osoba ta nie ponosiła kosztów bezpośrednio związanych ze skierowaniem do pracy za granicą, w tym kosztów dojazdu na statek i powrotu do miejsca repatriacji wskazanego w marynarskiej umowie o pracę, wydania wizy, badań lekarskich oraz tłumaczenia dokumentów.
 
@@ -397,9 +464,17 @@ source: pdf
 - **1)** imię i nazwisko;
 - **2)** okres, na jaki została zawarta marynarska umowa o pracę;
 - **3)** nazwę armatora, u którego praca jest wykonywana;
-- **4)** nazwę i przynależność statku, na którym praca jest wykonywana.
+- **4)** nazwę i przynależność statku, na którym praca jest wykonywana;
+- **5)** stanowisko, na którym praca jest wykonywana;
+- **6)** obywatelstwo.
 
 2. Wykaz osób, o którym mowa w ust. 1, agencja zatrudnienia jest obowiązana udostępniać organom administracji morskiej, na ich żądanie.
+
+3. Agencja zatrudnienia informuje marynarza o przetwarzaniu danych, o których mowa w ust. 1.
+
+4. Agencja zatrudnienia niezwłocznie zmienia nieprawidłowe dane, o których mowa w ust. 1.
+
+5. Agencja zatrudnienia przechowuje dane, o których mowa w ust. 1, przez okres 10 lat, licząc od końca roku kalendarzowego, w którym upłynął okres, na jaki została zawarta marynarska umowa o pracę, chyba że odrębne przepisy przewidują dłuższy okres przechowywania dokumentacji pracowniczej.
 
 #### Rozdział 4 Warunki zatrudnienia i organizacja pracy na statku
 
@@ -441,7 +516,7 @@ source: pdf
 - **2)** świadczenia armatora na rzecz marynarza z zakresu zabezpieczenia społecznego;
 - **3)** okres pracy na statku, po upływie którego marynarz nabywa prawo do repatriacji;
 - **4)** szczegółowe warunki dotyczące odszkodowania z tytułu utraty zatrudnienia w przypadku, o którym mowa w art. 33 ust. 1;
-- **5)** warunki i miejsce repatriacji oraz miejsce sprowadzenia zwłok w przypadku śmierci marynarza.
+- **5)** warunki i miejsce repatriacji oraz miejsce sprowadzenia zwłok albo prochów w przypadku śmierci marynarza.
 
 5. Armator, w razie potrzeby, może zmienić statek, na którym marynarz będzie wykonywał pracę, przy zachowaniu pozostałych warunków marynarskiej umowy o pracę. W takim przypadku armator potwierdza tę zmianę marynarzowi na piśmie.
 
@@ -468,7 +543,7 @@ source: pdf
 - **3)** z dniem odmowy pracy na statku udającym się w podróż morską do strefy konfliktów zbrojnych albo – jeżeli o skierowaniu statku do takiej strefy postanowiono po rozpoczęciu podróży morskiej – z dniem zejścia marynarza ze statku przed osiągnięciem takiej strefy;
 - **4)** w przypadku, o którym mowa w art. 39 ust. 1.
 
-2. Marynarska umowa o pracę zawarta na czas podróży morskiej rozwiązuje się w dniu przybycia statku do miejsca zakończenia podróży morskiej.
+2. Marynarska umowa o pracę zawarta na czas podróży morskiej rozwiązuje się następnego dnia po dniu przybycia statku do miejsca zakończenia podróży morskiej.
 
 3. Marynarz może rozwiązać marynarską umowę o pracę bez wypowiedzenia, jeżeli armator dopuścił się ciężkiego naruszenia podstawowych obowiązków wobec marynarza, w szczególności nie zapewnił mu bezpiecznych i higienicznych warunków pracy i życia na statku, wyżywienia i opieki zdrowotnej.
 
@@ -576,7 +651,7 @@ source: pdf
 5. Kapitan statku lub osoba przez niego upoważniona przeprowadza kontrole:
 
 - **1)** stanu pomieszczeń mieszkalnych na statku, w szczególności w zakresie utrzymania czystości i porządku;
-- **2)** zapasów żywności i wody pitnej;
+- **2)** zapasów żywności i wody pitnej w odniesieniu do ich ilości, wartości odżywczej, jakości i różnorodności;
 - **3)** miejsc przechowywania żywności i wody pitnej;
 - **4)** kuchni na statku oraz sprzętu do przyrządzania i wydawania posiłków.
 
@@ -628,7 +703,10 @@ source: pdf
 
 2. Czas pracy na statku przebywającym w morzu nie może przekraczać 56 godzin w siedmiodniowym tygodniu pracy, a dla pracowników niepełniących wacht – 46 godzin w sześciodniowym tygodniu pracy.
 
-3. Maksymalny czas pracy nie może przekraczać 14 godzin na dobę oraz 72 godzin na tydzień.
+3. Maksymalny czas pracy nie może przekraczać:
+
+- **1)** 14 godzin w każdym 24-godzinnym okresie oraz
+- **2)** 72 godzin w każdym 7-dniowym okresie.
 
 **Art. 45.**
 
@@ -717,7 +795,7 @@ source: pdf
 
 3. W przypadku rozwiązania marynarskiej umowy o pracę zawartej na czas nieokreślony, na czas określony lub na czas podróży morskiej, marynarzowi przysługuje ekwiwalent pieniężny za niewykorzystany urlop wypoczynkowy.
 
-4. Wymiar urlopu wypoczynkowego za okres krótszy niż miesiąc ustala się proporcjonalnie, biorąc za podstawę wymiar urlopu określony w ust. 1, przy czym niepełny dzień urlopu zaokrągla się w górę do dnia pełnego.
+4. Wymiar urlopu wypoczynkowego za okres krótszy niż miesiąc ustala się proporcjonalnie, biorąc za podstawę wymiar urlopu określony w ust. 1.
 
 5. Do udzielonego płatnego urlopu wypoczynkowego nie wlicza się w szczególności niedziel i świąt określonych w przepisach o dniach wolnych od pracy, okresu urlopu wyrównawczego oraz okresów urlopów określonych przepisami Kodeksu pracy.
 
@@ -742,6 +820,8 @@ source: pdf
 5. Urlopu wyrównawczego udziela się na zasadach określonych w art. 54.
 
 6. W przypadku rozwiązania marynarskiej umowy o pracę marynarzowi przysługuje ekwiwalent pieniężny za niewykorzystany urlop wyrównawczy, obliczany według zasad obowiązujących przy ustalaniu wynagrodzenia za czas urlopu wypoczynkowego.
+
+7. Ekwiwalent pieniężny, o którym mowa w ust. 6, może być wypłacony przez armatora, w przypadku gdy potrzeby eksploatacyjne statku uniemożliwiają wykorzystanie przez marynarza urlopu wyrównawczego zgodnie z ust. 1–5.
 
 **Art. 57.**
 
@@ -831,7 +911,7 @@ source: pdf
 
 7. Ubezpieczenie, o którym mowa w ust. 1, nie stanowi ubezpieczenia obowiązkowego w rozumieniu ustawy z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (Dz. U. z 2025 r. poz. 367, z późn. zm. ).
 
-8. Przepisów ust. 1–7 nie stosuje się do statków o pojemności brutto (GT) mniejszej niż 200 jednostek, uprawiających żeglugę wyłącznie na obszarach morskich Rzeczypospolitej Polskiej.
+8. Przepisów ust. 1–7 nie stosuje się do statków o pojemności brutto (GT) mniejszej niż 200 jednostek uprawiających żeglugę wyłącznie na obszarach morskich Rzeczypospolitej Polskiej oraz do statków służby państwowej specjalnego przeznaczenia w rozumieniu art. 5 pkt 6 ustawy o bezpieczeństwie morskim będących własnością Skarbu Państwa.
 
 **Art. 62b.**
 
@@ -859,9 +939,13 @@ source: pdf
 
 1. Armator jest obowiązany zapewnić, aby pomieszczenia pracy, pomieszczenia mieszkalne, rekreacyjne, higieniczno-sanitarne oraz mesy na statku spełniały wymagania określone w Konwencji MLC w zakresie powierzchni, oświetlenia, czystości powietrza, dopuszczalnego hałasu i drgań.
 
-2. Armator zapewnia marynarzowi na statku bezpłatne zakwaterowanie oraz warunki do rekreacji oraz, jeżeli to możliwe, inne udogodnienia mające na celu zaspokojenie potrzeb marynarzy.
+1a. Armator zapewnia taką organizację i wyposażenie kuchni, aby pozwalały one na przygotowanie marynarzom odpowiednich, zróżnicowanych, zbilansowanych i pożywnych posiłków, a posiłki były podawane w higienicznych warunkach.
 
-3. Armator, uwzględniając różnice kulturowe i religijne oraz czas trwania i charakter podróży morskiej, jest obowiązany zapewnić marynarzom bezpłatne wyżywienie o odpowiedniej jakości i wodę pitną.
+2. Armator zapewnia marynarzowi na statku bezpłatne zakwaterowanie i warunki do rekreacji oraz, jeżeli to możliwe, inne udogodnienia mające na celu zaspokojenie potrzeb marynarzy, w tym dostęp do urządzeń komunikacji telefonicznej między statkiem a lądem oraz do Internetu za ewentualną opłatą wskazaną przez armatora nieprzekraczającą kosztu zapewnienia tej usługi.
+
+3. Armator, uwzględniając różnice kulturowe i religijne oraz czas trwania i charakter podróży morskiej, zapewnia marynarzom bezpłatne wyżywienie o odpowiedniej wartości odżywczej, jakości, różnorodności i w odpowiedniej ilości oraz bezpłatną wodę pitną odpowiedniej jakości i w odpowiedniej ilości.
+
+4. Koszty armatora poniesione na podstawie ust. 1–3 nie stanowią przychodu marynarza w rozumieniu przepisów o podatku dochodowym.
 
 **Art. 64.**
 
@@ -877,11 +961,11 @@ source: pdf
 
 **Art. 66.**
 
-1. Armator jest obowiązany dostarczyć członkom załogi statku nieodpłatnie środki ochrony indywidualnej oraz odzież i obuwie robocze, zabezpieczające przed działaniem niebezpiecznych i szkodliwych dla zdrowia czynników występujących w środowisku pracy na morzu oraz poinformować ich o sposobach posługiwania się tymi środkami.
+1. Armator jest obowiązany dostarczyć członkowi załogi statku nieodpłatnie środki ochrony indywidualnej oraz odzież i obuwie robocze w odpowiednim rozmiarze, zabezpieczające przed działaniem niebezpiecznych i szkodliwych dla zdrowia czynników występujących w środowisku pracy na morzu oraz poinformować go o sposobach posługiwania się tymi środkami.
 
 2. Środki ochrony indywidualnej muszą spełniać wymagania określone w przepisach dotyczących oceny zgodności.
 
-3. Armator, w porozumieniu z kapitanem statku, ustala rodzaje środków ochrony indywidualnej oraz odzieży i obuwia roboczego, których stosowanie jest niezbędne na określonych stanowiskach pracy na statku.
+3. Armator, w porozumieniu z kapitanem statku, ustala rodzaje i rozmiary środków ochrony indywidualnej oraz odzieży i obuwia roboczego, których stosowanie jest niezbędne na określonych stanowiskach pracy na statku.
 
 4. Środki ochrony indywidualnej oraz odzież i obuwie robocze, o których mowa w ust. 1, stanowią własność armatora.
 
@@ -925,6 +1009,18 @@ source: pdf
 
 3. O wypadku przy pracy i podejrzeniu choroby zawodowej na statku kapitan statku niezwłocznie zawiadamia armatora.
 
+4. W przypadku śmierci marynarza na statku, niezależnie od jej przyczyn, kapitan statku przedstawia Państwowej Komisji Badania Wypadków Morskich informacje o tym zdarzeniu w terminie 7 dni od dnia powzięcia o nim wiadomości.
+
+5. Informacje, o których mowa w ust. 4, zawierają następujące dane:
+
+- **1)** rodzaj (klasyfikacja) zgonu;
+- **2)** typ statku i tonaż brutto;
+- **3)** miejsce zgonu (na morzu, w porcie, na kotwicowisku);
+- **4)** płeć marynarza;
+- **5)** wiek marynarza;
+- **6)** stanowisko, na którym był zatrudniony marynarz;
+- **7)** dział, w którym był zatrudniony marynarz.
+
 #### Rozdział 6 Ochrona zdrowia i ochrona socjalna
 
 **Art. 70.**
@@ -940,9 +1036,74 @@ source: pdf
 
 3. Koszty świadczeń opieki zdrowotnej ponosi armator, z wyjątkiem kosztów świadczeń udzielonych na podstawie ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2025 r. poz. 1461, 1537 i 1739 oraz z 2026 r. poz. 26) lub rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 883/2004 z dnia 29 kwietnia 2004 r. w sprawie koordynacji systemów zabezpieczenia społecznego (Dz. Urz. UE L 166 z 30.04.2004, str. 1, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 5, t. 5, str. 72).
 
-4. Armator jest uprawniony do nabywania produktów leczniczych i wyrobów medycznych na statek na podstawie zapotrzebowania, o którym mowa w art. 96 ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne (Dz. U. z 2025 r. poz. 750, 905, 924, 1416, 1537 i 1795).
+4. Armator statku o polskiej przynależności lub posiadający siedzibę albo oddział na terytorium Rzeczypospolitej Polskiej, lub którego statek zawija do portu na terytorium Rzeczypospolitej Polskiej, jest uprawniony do nabycia produktów leczniczych i wyrobów medycznych na statek z przeznaczeniem do skompletowania składu lub uzupełnienia apteczki okrętowej. Podstawę nabycia tych produktów lub wyrobów stanowi zapotrzebowanie wystawione przez tego armatora albo podmiot przez niego upoważniony, które podlega realizacji w aptece ogólnodostępnej.
 
 5. Przepisy ust. 1 i 2 stosuje się odpowiednio do praktykanta.
+
+6. Zapotrzebowanie, o którym mowa w ust. 4:
+
+- **1)** może zostać wystawione na produkty lecznicze lub wyroby medyczne zgodnie z przepisami wydanymi na podstawie art. 72;
+- **2)** może zostać wystawione przez armatora albo podmiot, o których mowa w ust. 4 zdanie drugie, nieczęściej niż raz na 14 dni;
+- **3)** nie może zostać wystawione na produkty lecznicze zawierające w składzie środek odurzający lub substancję psychotropową objęte zapotrzebowaniem, o którym mowa w przepisach wydanych na podstawie art. 42 ust. 4 ustawy z dnia 29 lipca 2005 r. o przeciwdziałaniu narkomanii (Dz. U. z 2023 r. poz. 1939 oraz z 2026 r. poz. 1004).
+
+7. Produkty lecznicze i wyroby medyczne nabyte na podstawie zapotrzebowania, o którym mowa w ust. 4, są przeznaczone do stosowania wyłącznie na statku wskazanym w tym zapotrzebowaniu.
+
+8. Zapotrzebowanie, o którym mowa w ust. 4, jest potwierdzane przez:
+
+- **1)** uprawnionego lekarza, o którym mowa w art. 4 ust. 3, albo
+- **2)** lekarza, o którym mowa w art. 71 ust. 2, albo
+- **3)** lekarza pełniącego obowiązki państwowego powiatowego lub granicznego inspektora sanitarnego.
+
+9. Zapotrzebowanie, o którym mowa w ust. 4, zawiera następujące informacje:
+
+- **1)** kolejny numer druku i datę wystawienia;
+- **2)** dane identyfikacyjne armatora, które mogą być nanoszone za pomocą nadruku albo pieczątki, zawierające:
+    - **a)** nazwę,
+    - **b)** adres,
+    - **c)** numer telefonu i adres poczty elektronicznej,
+    - **d)** numer identyfikacji podatkowej lub zagraniczny numer identyfikacyjny podatnika;
+
+- **3)** dane identyfikacyjne statku, o którym mowa w ust. 4, obejmujące:
+    - **a)** nazwę,
+    - **b)** przynależność,
+    - **c)** numer identyfikacyjny Międzynarodowej Organizacji Morskiej (IMO), a w razie jego braku numer statku we właściwym rejestrze statków wraz ze wskazaniem tego rejestru, lub morski numer identyfikacyjny (MMSI), lub sygnał wywoławczy;
+
+- **4)** nazwę handlową i międzynarodową produktu leczniczego lub nazwę wyrobu medycznego;
+- **5)** postać farmaceutyczną produktu leczniczego lub drogę jego podania;
+- **6)** moc produktu leczniczego;
+- **7)** wielkość opakowania, jeżeli dotyczy;
+- **8)** rodzaj i ilość produktu leczniczego lub wyrobu medycznego;
+- **9)** potwierdzenie lekarza, o którym mowa w ust. 8, zawierające jego podpis oraz naniesione w formie nadruku albo pieczątki, imię i nazwisko oraz numer prawa wykonywania zawodu albo identyfikator, o którym mowa w art. 17 ust. 2 pkt 4 albo 6 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia (Dz. U. z 2026 r. poz. 208, 252, 791 i 1007);
+- **10)** podpis i naniesione w formie nadruku albo pieczątki imię i nazwisko osoby wystawiającej zapotrzebowanie;
+- **11)** oświadczenie lekarza, o którym mowa w art. 71 ust. 2, lub osoby, o której mowa w pkt 10, że ujęte w wystawionym zapotrzebowaniu produkty lecznicze lub wyroby medyczne zostaną wykorzystane wyłącznie w celu zastosowania u osób przebywających na statku albo w celu ratowania zdrowia i życia innych osób przebywających na morzu.
+
+10. Kopię zapotrzebowania, o którym mowa w art. 70 ust. 4, które zostało zrealizowane, armator przechowuje przez okres 5 lat, licząc od końca roku kalendarzowego, w którym zapotrzebowanie zostało wystawione.
+
+11. Minister właściwy do spraw zdrowia w porozumieniu z ministrem właściwym do spraw gospodarki morskiej określi, w drodze rozporządzenia, sposób realizacji zapotrzebowania, o którym mowa w ust. 4, oraz wzór tego zapotrzebowania w języku polskim i angielskim, mając na względzie konieczność zapewnienia jednolitości zasad realizacji zapotrzebowań.
+
+**Art. 70a.**
+
+1. W przypadku gdy marynarz znajdujący się na statku o polskiej lub obcej przynależności przebywającym na obszarach morskich Rzeczypospolitej Polskiej potrzebuje natychmiastowej pomocy medycznej, armator jest obowiązany na swój koszt zapewnić transport marynarza na ląd do odpowiedniej placówki medycznej.
+
+2. Natychmiastowa pomoc medyczna jest wymagana w szczególności, w przypadku:
+
+- **1)** poważnych obrażeń lub choroby;
+- **2)** obrażeń lub choroby, które mogą prowadzić do czasowej lub trwałej niepełnosprawności;
+- **3)** choroby zakaźnej, która stwarza ryzyko przeniesienia na innych członków załogi;
+- **4)** obrażenia obejmującego złamanie kości, silne krwawienie, złamanie lub stan zapalny zęba lub poważne oparzenie;
+- **5)** silnego bólu, któremu nie można zaradzić na statku;
+- **6)** ryzyka samobójstwa;
+- **7)** zalecenia leczenia na lądzie w wyniku konsultacji telemedycznej.
+
+3. W przypadku gdy armator, o którym mowa w ust. 1, nie podejmuje działań zmierzających do transportu marynarza potrzebującego natychmiastowej pomocy medycznej na ląd, do odpowiedniej placówki medycznej, transport organizuje na wniosek marynarza lub osoby przez niego upoważnionej dyrektor Morskiej Służby Poszukiwania i Ratownictwa.
+
+4. W przypadku, o którym mowa w ust. 3, koszty transportu marynarza potrzebującego natychmiastowej pomocy medycznej na ląd do odpowiedniej placówki medycznej pokrywa armator statku.
+
+5. W przypadku, o którym mowa w ust. 3, dyrektor Morskiej Służby Poszukiwania i Ratownictwa w terminie 3 miesięcy od dnia transportu wydaje decyzję w sprawie obciążenia armatora kosztami transportu marynarza potrzebującego natychmiastowej pomocy medycznej na ląd do odpowiedniej placówki medycznej, określając ich wysokość oraz termin i sposób uiszczenia tych kosztów.
+
+6. Koszty transportu, o których mowa w ust. 5, podlegają egzekucji w trybie przepisów o postępowaniu egzekucyjnym w administracji.
+
+7. Koszty transportu, o których mowa w ust. 5, ulegają przedawnieniu z upływem 5 lat, licząc od dnia, w którym decyzja w sprawie obciążenia armatora kosztami transportu marynarza potrzebującego natychmiastowej pomocy medycznej na ląd do odpowiedniej placówki medycznej stała się ostateczna.
 
 **Art. 71.**
 
@@ -974,9 +1135,19 @@ source: pdf
 
 2. W przypadku niezdolności do pracy trwającej powyżej 3 miesięcy, wynikającej z uszkodzenia ciała lub choroby powstałej na skutek wykonywania pracy, marynarzowi, a w przypadku śmierci marynarza jego rodzinie, przysługuje odszkodowanie od armatora. Do odszkodowania stosuje się odpowiednio przepisy art. 93 § 2 i 3 Kodeksu pracy.
 
-3. Armator jest obowiązany pokryć koszty sprowadzenia zwłok marynarza do kraju oraz koszty pogrzebu w razie śmierci marynarza, mającej miejsce na statku lub na lądzie w czasie wykonywania pracy, a także w czasie repatriacji marynarza.
+3. Armator jest obowiązany pokryć koszty sprowadzenia zwłok albo prochów marynarza do kraju oraz koszty pogrzebu w razie śmierci marynarza, mającej miejsce na statku lub na lądzie w czasie wykonywania pracy, a także w czasie repatriacji marynarza.
 
-4. W przypadku, o którym mowa w ust. 3, zwłoki sprowadza się do miejsca wskazanego w marynarskiej umowie o pracę lub innego miejsca wskazanego w układzie zbiorowym pracy.
+4. W przypadku, o którym mowa w ust. 3, zwłoki albo prochy sprowadza się do miejsca wskazanego w marynarskiej umowie o pracę lub wskazanego przez rodzinę marynarza w najkrótszym możliwym czasie.
+
+5. W przypadku śmierci marynarza na statku przebywającym na obszarach morskich Rzeczypospolitej Polskiej lub na morzu pełnym, jeżeli statek ten następnie wpłynie na obszary morskie Rzeczypospolitej Polskiej, dyrektor Morskiej Służby Poszukiwania i Ratownictwa, w porozumieniu z armatorem, zapewni transport zwłok albo prochów marynarza do miejsca, o którym mowa w ust. 4.
+
+6. W przypadku, o którym mowa w ust. 4, koszty transportu zwłok albo prochów marynarza pokrywa armator statku.
+
+7. W przypadku, o którym mowa w ust. 5, dyrektor Morskiej Służby Poszukiwania i Ratownictwa w terminie 3 miesięcy od dnia transportu zwłok albo prochów marynarza wydaje decyzję w sprawie obciążenia armatora kosztami transportu zwłok albo prochów marynarza, określając ich wysokość oraz termin i sposób uiszczenia tych kosztów.
+
+8. Koszty transportu, o których mowa w ust. 7, podlegają egzekucji w trybie przepisów o postępowaniu egzekucyjnym w administracji.
+
+9. Koszty transportu, o których mowa w ust. 7, ulegają przedawnieniu z upływem 5 lat, licząc od dnia, w którym decyzja w sprawie obciążenia armatora kosztami transportu zwłok albo prochów marynarza stała się ostateczna.
 
 **Art. 74.** (uchylony)
 
@@ -1086,10 +1257,10 @@ source: pdf
 
 **Art. 85.**
 
-- **4)** 1. Armator będący przedsiębiorcą żeglugowym, który używa statek do przewozu ładunku lub pasażerów w żegludze międzynarodowej, w rozumieniu ustawy z dnia 24 sierpnia 2006 r. o podatku tonażowym (Dz. U. z 2021 r. poz. 985), jest obowiązany do wystawienia, po zakończeniu roku, niepóźniej niż do końca lutego następującego po tym roku, zaświadczenia marynarzowi zatrudnionemu na tym statku zawierającego:
+- **4)** 1. Armator, który używa statku, o którym mowa w art. 21 ust. 1 pkt 23c ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych, jest obowiązany do wystawienia, po zakończeniu roku, niepóźniej niż do końca lutego następującego po tym roku, zaświadczenia marynarzowi zatrudnionemu na tym statku zawierającego:
 - **1)** imię i nazwisko marynarza, jego adres zamieszkania i numer PESEL lub w przypadku jego braku – numer innego dokumentu potwierdzającego tożsamość;
-- **2)** liczbę dni przepracowanych w roku, którego dotyczy zaświadczenie, przez marynarza na statku spełniającym wymagania, o których mowa w art. 21 ust. 1 pkt 23c ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2025 r. poz. 163, z późn. zm. ), z podaniem okresów zatrudnienia i nazwy statku;
-- **3)** kwotę dochodu oraz zaliczek odprowadzonych na poczet podatku dochodowego od osób fizycznych marynarza przypadających za dni pracy, o których mowa w pkt 2;
+- **2)** (uchylony) 2a) nazwę statku;
+- **3)** (uchylony) 3a) informację o kwocie przychodu marynarza z tytułu pracy u armatora;
 - **4)** informacje dotyczące armatora, podawane w przypadku ubiegania się o pomoc inną niż pomoc de minimis lub pomoc de minimis w rolnictwie lub rybołówstwie, zgodnie z przepisami wydanymi na podstawie art. 37 ust. 6 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2025 r. poz. 468 i 1652), obejmujące: o statystyce publicznej (Dz. U. z 2024 r. poz. 1799 oraz z 2025 r. poz. 1792).
     - **a)** imię i nazwisko albo nazwę,
     - **b)** adres miejsca zamieszkania albo adres siedziby,
@@ -1098,6 +1269,11 @@ source: pdf
     - **e)** formę prawną,
     - **f)** wielkość,
     - **g)** klasę działalności, w związku z którą armator ubiega się o pomoc publiczną, według Polskiej Klasyfikacji Działalności (PKD), zgodnie z przepisami wydanymi na podstawie art. 40 ust. 2 ustawy z dnia 29 czerwca 1995 r.
+
+1a. Obowiązek, o którym mowa w ust. 1, może wykonać również:
+
+- **1)** kapitan statku – w imieniu armatora;
+- **2)** agencja zatrudnienia – na podstawie danych przedstawionych przez armatora.
 
 2. Zaświadczenie, o którym mowa w ust. 1, wystawia się w celu zastosowania zwolnienia, o którym mowa w art. 21 ust. 1 pkt 23c ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych.
 
@@ -1129,7 +1305,7 @@ source: pdf
 
 **Art. 88.**
 
-1. Na statku przechowuje się kopię Konwencji MLC, kopię Umowy zawartej między Stowarzyszeniem Armatorów Wspólnoty Europejskiej (ECSA) a Europejską Federacją Pracowników Transportu (ETF) w sprawie Konwencji o pracy na morzu z 2006 r., kopię ustawy oraz aktów wykonawczych wydanych na podstawie art. 5 ust. 7, art. 50 ust. 4, art. 94 ust. 2, art. 95 ust. 10, a także aktów wykonawczych wydanych na podstawie art. 204 Kodeksu pracy.
+1. Na statku przechowuje się kopię Konwencji MLC, kopię Umowy zawartej między Stowarzyszeniem Armatorów Wspólnoty Europejskiej (ECSA) a Europejską Federacją Pracowników Transportu (ETF) w sprawie Konwencji o pracy na morzu z 2006 r., kopię ustawy oraz aktów wykonawczych wydanych na podstawie art. 5 ust. 7, art. 50 ust. 4, art. 94a i art. 95 ust. 10, a także aktów wykonawczych wydanych na podstawie art. 204 § 1 i 3 Kodeksu pracy.
 
 2. Kopie aktów prawnych, o których mowa w ust. 1, mogą być przechowywane w postaci elektronicznej.
 
@@ -1175,6 +1351,12 @@ source: pdf
 4. Odmowa wydania certyfikatu tymczasowego następuje w drodze decyzji.
 
 5. Certyfikat tymczasowy traci ważność po zajściu okoliczności, o których mowa w art. 89 ust. 6 pkt 1 i 3–5.
+
+**Art. 90a.**
+
+1. Właściwy dyrektor urzędu morskiego udostępnia certyfikat i certyfikat tymczasowy w Biuletynie Informacji Publicznej na stronie podmiotowej obsługującego go urzędu.
+
+2. Właściwy dyrektor urzędu morskiego, w przypadku gdy certyfikat lub certyfikat tymczasowy utracą ważność na podstawie odpowiednio art. 89 ust. 6 lub art. 90 ust. 5 albo gdy certyfikat zostanie unieważniony zgodnie z art. 89 ust. 7, udostępnia informacje o tym w Biuletynie Informacji Publicznej na stronie podmiotowej obsługującego go urzędu.
 
 **Art. 91.**
 
@@ -1337,8 +1519,8 @@ source: pdf
 1. Do stosunków pracy na statkach niekonwencyjnych stosuje się odpowiednio przepisy ustawy dotyczące:
 
 - **1)** minimalnych wymagań dla marynarzy do pracy na statku, z uwzględnieniem obowiązujących wymagań międzynarodowych i krajowych dotyczących pracowników szkół i uczelni morskich;
-- **2)** warunków zatrudnienia i organizacji pracy na statku – z wyjątkiem przepisów art. 34, art. 40, art. 41, art. 43–47, art. 50, art. 51 ust. 2 i art. 53–56;
-- **3)** warunków pracy i życia na statku – z wyjątkiem przepisów art. 28 ust. 1 i 2, art. 63, art. 64 ust. 2–4, art. 65, art. 67 ust. 2 i 3 oraz art. 69 ust. 2, z tym że przepis art. 63 ust. 3 stosuje się do statków, o których mowa w art. 103, holowników, pogłębiarek oraz dźwigów pływających;
+- **2)** warunków zatrudnienia i organizacji pracy na statku – z wyjątkiem przepisów art. 28 ust. 1 i 2, art. 34, art. 40, art. 41, art. 43–47, art. 50, art. 51 ust. 2 i art. 53– 56;
+- **3)** warunków pracy i życia na statku – z wyjątkiem przepisów art. 63, art. 64 ust. 2– 4, art. 65, art. 67 ust. 2 i 3 oraz art. 69 ust. 2, z tym że przepis art. 63 ust. 3 stosuje się do statków, o których mowa w art. 103, a także specjalistycznych statków technicznych, w tym holowników, pogłębiarek i dźwigów pływających;
 - **4)** ochrony zdrowia i ochrony socjalnej.
 
 2. Do statków niekonwencyjnych mogą być stosowane przepisy ustawy dotyczące pośrednictwa pracy.
@@ -1479,7 +1661,7 @@ source: pdf
 - **2)** nie wypłaca marynarzowi świadczenia, o którym mowa w art. 32, lub odszkodowania w przypadku zatonięcia, zaginięcia lub utraty statku w inny sposób,
 - **3)** nie pokrywa kosztów poniesionych przez marynarza, pozostających w bezpośrednim związku z przesunięciem terminu urlopu wypoczynkowego lub odwołaniem z urlopu wypoczynkowego,
 - **4)** nie zapewnia, aby pomieszczenia pracy i pomieszczenia mieszkalne, rekreacyjne, higieniczno-sanitarne oraz mesy na statku spełniały wymagania określone w Konwencji MLC w zakresie powierzchni, oświetlenia, czystości powietrza, dopuszczalnego hałasu i drgań,
-- **5)** nie pokrywa kosztów związanych z chorobą lub uszkodzeniem ciała marynarza oraz kosztów opieki medycznej, o których mowa w art. 73 ust. 1, lub kosztów sprowadzenia zwłok w przypadku śmierci marynarza, o których mowa w art. 73 ust. 3,
+- **5)** nie pokrywa kosztów związanych z chorobą lub uszkodzeniem ciała marynarza oraz kosztów opieki medycznej, o których mowa w art. 73 ust. 1, lub kosztów sprowadzenia zwłok albo prochów w przypadku śmierci marynarza, o których mowa w art. 73 ust. 3,
 - **6)** nie posiada wymaganego zabezpieczenia finansowego na wypadek porzucenia marynarza lub zabezpieczenia finansowego odpowiedzialności armatora – podlega karze grzywny od 1000 zł do 30 000 zł.
 
 **Art. 113.**
@@ -1518,9 +1700,9 @@ source: pdf
 **Art. 116.** Kto, będąc armatorem lub działając w jego imieniu:
 
 - **1)** nie dokonuje repatriacji marynarza w przypadkach, o których mowa w art. 58 ust. 1,
-- **2)** nie zapewnia, aby stanowiska pracy, maszyny, instalacje i urządzenia na statku zapewniały bezpieczne i higieniczne warunki pracy i życia marynarzy oraz innych osób znajdujących się na statku, w szczególności nie stwarzały zagrożeń wypadkami lub zagrożeń dla zdrowia w wyniku narażenia na czynniki niebezpieczne, szkodliwe lub uciążliwe w środowisku pracy,
-- **3)** nie zapewnia marynarzowi bezpłatnego wyżywienia o odpowiedniej jakości i wody pitnej,
-- **4)** nie dostarcza członkom załogi statku nieodpłatnie środków ochrony indywidualnej oraz odzieży i obuwia roboczego, zabezpieczających przed działaniem niebezpiecznych i szkodliwych dla zdrowia czynników występujących w środowisku pracy na morzu oraz nie informuje ich o sposobach posługiwania się tymi środkami,
+- **2)** nie zapewnia, aby stanowiska pracy, maszyny, instalacje i urządzenia na statku zapewniały bezpieczne i higieniczne warunki pracy i życia marynarzy oraz innych osób znajdujących się na statku, w szczególności nie stwarzały zagrożeń wypadkami lub zagrożeń dla zdrowia w wyniku narażenia na czynniki niebezpieczne, szkodliwe lub uciążliwe w środowisku pracy, 2a) nie zapewnia organizacji i wyposażenia kuchni zgodnie z art. 63 ust. 1a, 2b) nie zapewnia marynarzowi na statku bezpłatnego zakwaterowania lub warunków do rekreacji zgodnie z art. 63 ust. 2, 2c) mimo że to możliwe, nie zapewnia na statku dostępu do urządzeń komunikacji telefonicznej między statkiem a lądem lub dostępu do Internetu zgodnie z art. 63 ust. 2 albo za korzystanie z takiego dostępu żąda opłaty przekraczającej koszt zapewnienia tej usługi,
+- **3)** nie zapewnia marynarzowi bezpłatnego wyżywienia i wody pitnej zgodnie z art. 63 ust. 3,
+- **4)** nie dostarcza członkowi załogi statku nieodpłatnie środków ochrony indywidualnej oraz odzieży i obuwia roboczego zgodnie z art. 66 ust. 1 lub nie informuje go o sposobach posługiwania się tymi środkami,
 - **5)** nie zapewnia marynarzowi dostępu do opieki medycznej, o której mowa w art. 70 ust. 1 i 2,
 - **6)** nie zapewnia, aby na statku, o którym mowa w art. 71 ust. 2, był zatrudniony lekarz,
 - **7)** nie zapewnia, aby w składzie załogi statku, o którym mowa w art. 71 ust. 3, znajdował się co najmniej jeden marynarz przeszkolony w zakresie sprawowania opieki medycznej nad chorym,
@@ -1574,6 +1756,10 @@ source: pdf
 
 **Art. 129.** Dotychczasowe przepisy wykonawcze wydane na podstawie art. 16, art. 19 ust. 4, art. 57 ust. 7 i art. 57a ust. 3 ustawy uchylanej w art. 131, zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych odpowiednio na podstawie art. 15, art. 36 ust. 6, art. 50 ust. 4 i art. 95 ust. 10 niniejszej ustawy, niedłużej jednak niż przez okres 6 miesięcy od dnia jej wejścia w życie.
 
+**Art. 129a.** Minister właściwy do spraw gospodarki morskiej ogłasza w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” oraz na stronie podmiotowej Biuletynu Informacji Publicznej urzędu go obsługującego komunikat określający dzień wdrożenia rozwiązań technicznych umożliwiających dostęp do systemu kontrolno-informacyjnego dla portów polskich (PHICS) uprawnionym lekarzom. Komunikat ogłasza się w terminie co najmniej 14 dni przed dniem wdrożenia rozwiązań technicznych określonym w tym komunikacie.
+
+**Art. 129b.** Do dnia wdrożenia rozwiązań technicznych, o których mowa w art. 129a, dyrektor urzędu morskiego właściwy dla portu Szczecin prowadzi listę uprawnionych lekarzy, o której mowa w art. 4 ust. 3g, na podstawie informacji uzyskanych w wojewódzkich ośrodkach medycyny pracy. Lista jest udostępniana na stronach internetowych urzędów morskich oraz w Biuletynie Informacji Publicznej na stronach podmiotowych urzędów morskich.
+
 **Art. 130.**
 
 1. W latach 2016–2025 maksymalny limit wydatków budżetu państwa będący skutkiem finansowym ustawy wynosi w:
@@ -1589,9 +1775,22 @@ source: pdf
 - **9)** 2024 r. – 48 300,00 zł;
 - **10)** 2025 r. – 1400,00 zł.
 
-2. W przypadku przekroczenia lub zagrożenia przekroczenia przyjętego na dany rok budżetowy maksymalnego limitu wydatków, o których mowa w ust. 1, zostaną zastosowane mechanizmy korygujące, polegające na racjonalizacji wykonywania działań.
+1a. W latach 2026–2035 maksymalny limit wydatków budżetu państwa będący skutkiem finansowym ustawy wynosi w:
 
-3. Organem właściwym do monitorowania wykorzystania limitu wydatków, o którym mowa w ust. 1, oraz wdrożenia mechanizmów korygujących, o których mowa w ust. 2, jest minister właściwy do spraw gospodarki morskiej.
+- **1)** 2026 r. – 70 000,00 zł;
+- **2)** 2027 r. – 2 114 000,00 zł;
+- **3)** 2028 r. – 1 895 000,00 zł;
+- **4)** 2029 r. – 14 000,00 zł;
+- **5)** 2030 r. – 2 590 000,00 zł;
+- **6)** 2031 r. – 2 189 000,00 zł;
+- **7)** 2032 r. – 70 000,00 zł;
+- **8)** 2033 r. – 3 038 000,00 zł;
+- **9)** 2034 r. – 2 670 000,00 zł;
+- **10)** 2035 r. – 2 434 000,00 zł.
+
+2. W przypadku przekroczenia lub zagrożenia przekroczenia przyjętego na dany rok budżetowy maksymalnego limitu wydatków, o których mowa w ust. 1 i ust. 1a, zostaną zastosowane mechanizmy korygujące, polegające na racjonalizacji wykonywania działań.
+
+3. Organem właściwym do monitorowania wykorzystania limitu wydatków, o którym mowa w ust. 1 i ust. 1a, oraz wdrożenia mechanizmów korygujących, o których mowa w ust. 2, jest minister właściwy do spraw gospodarki morskiej.
 
 **Art. 131.** Traci moc ustawa z dnia 23 maja 1991 r. o pracy na morskich statkach handlowych (Dz. U. z 2014 r. poz. 430).
 

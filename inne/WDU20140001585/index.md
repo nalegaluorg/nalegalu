@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2014-10-23 |
 | Data wydania | 2014-11-14 |
-| Ostatnia zmiana | 2025-05-08 |
+| Ostatnia zmiana | 2026-10-08 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20140001585) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2014/1585/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -36,9 +36,7 @@ source: pdf
 1. Użyte w ustawie określenia oznaczają:
 
 - **1)** całkowita kwota do zapłaty – sumę wypłaconej kwoty odwróconego kredytu hipotecznego, odsetek oraz innych kosztów niezapłaconych przez kredytobiorcę przed spłatą kredytu, należnych do dnia spłaty;
-- **2)** inne koszty – koszty, inne niż odsetki, które kredytobiorca jest zobowiązany ponieść w związku z umową odwróconego kredytu hipotecznego, w szczególności prowizje i inne opłaty.
-
-2. Ilekroć w niniejszej ustawie jest mowa o banku, należy przez to rozumieć także oddział banku zagranicznego, oddział instytucji kredytowej lub instytucję kredytową prowadzącą działalność transgraniczną, o których mowa w ustawie z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2024 r. poz. 1646, 1685 i 1863 oraz z 2025 r. poz. 146 i 222).
+- **2)** inne koszty – koszty, inne niż odsetki, które kredytobiorca jest zobowiązany ponieść w związku z umową odwróconego kredytu hipotecznego, w szczególności prowizje i inne opłaty. [2. Ilekroć w niniejszej ustawie jest mowa o banku, należy przez to rozumieć także oddział banku zagranicznego, oddział instytucji kredytowej lub instytucję kredytową prowadzącą działalność transgraniczną, o których mowa w ustawie z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2024 r. poz. 1646, 1685 i 1863 oraz z 2025 r. poz. 146 i 222).] <2. Ilekroć w niniejszej ustawie jest mowa o banku, należy przez to rozumieć także oddział z państwa trzeciego, oddział instytucji kredytowej lub instytucję kredytową prowadzącą działalność transgraniczną, o których mowa w ustawie z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, z późn. zm. ).>
 
 **Art. 3.** W sprawach związanych z umową odwróconego kredytu hipotecznego nie stosuje się art. 69 ust. 1 i 2, art. 70, art. 74–75a, art. 76a, art. 77, art. 78 i art. 78a ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe oraz art. 387 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2024 r. poz. 1061 i 1237).
 

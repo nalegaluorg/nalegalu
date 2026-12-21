@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1997-08-20 |
 | Data wydania | 1997-10-07 |
-| Ostatnia zmiana | 2026-06-18 |
+| Ostatnia zmiana | 2026-11-24 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19971210769) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1997/769/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -55,7 +55,7 @@ source: pdf
 
 **Art. 3b.**
 
-1. Minister Sprawiedliwości zamieszcza w Biuletynie Informacji Publicznej na swojej stronie podmiotowej, co najmniej w języku polskim oraz innym języku zrozumiałym dla jak największej liczby użytkowników obcojęzycznych, wzorce umów określone w przepisach wydanych na podstawie art. 23 § 5, art. 106 § 5, art. 157 § 5 i art. 300 § 5 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96) oraz informacje o:
+1. Minister Sprawiedliwości zamieszcza w Biuletynie Informacji Publicznej na swojej stronie podmiotowej, co najmniej w języku polskim oraz innym języku zrozumiałym dla jak największej liczby użytkowników obcojęzycznych, wzorce umów określone w przepisach wydanych na podstawie art. 23 § 5, art. 106 § 5, art. 157 § 5 i art. 300 § 5 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96 oraz z 2026 r. poz. 176, 187 i 644) oraz informacje o:
 
 - **1)** zasadach zawiązywania i rejestracji spółek oraz rejestracji oddziałów przedsiębiorców zagranicznych, wykorzystywania wzorców umów udostępnionych w systemie teleinformatycznym, dokumentach wymaganych w postępowaniu rejestrowym, językach, w których możliwe jest zawiązywanie i rejestracja spółek oraz rejestracja oddziałów, identyfikacji osób oraz obowiązujących opłatach;
 - **2)** zasadach dotyczących członkostwa w organie uprawnionym do reprezentowania podmiotu i organie nadzoru spółki, w tym dotyczących zakazu pełnienia funkcji w tych organach oraz o podmiotach odpowiedzialnych za informowanie o osobach pełniących funkcje w tych organach objętych zakazem;
@@ -72,11 +72,10 @@ source: pdf
 - **1)** prowadzenie zbioru informacji Rejestru oraz elektronicznego katalogu dokumentów spółek, zwanego dalej „katalogiem”;
 - **2)** udzielanie informacji z Rejestru oraz przechowywanie i udostępnianie kopii dokumentów z katalogu;
 - **3)** utworzenie i eksploatacja połączeń Rejestru i katalogu w systemie teleinformatycznym;
-- **4)** utworzenie i eksploatacja połączeń Rejestru z systemem integracji rejestrów.
+- **4)** utworzenie i eksploatacja połączeń Rejestru z systemem integracji rejestrów;
+- **5)** pełnienie funkcji organu zbierającego dane w rozumieniu art. 2 pkt 2 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2023/2859 z dnia 13 grudnia 2023 r. w sprawie ustanowienia europejskiego pojedynczego punktu dostępu zapewniającego scentralizowany dostęp do publicznie dostępnych informacji mających znaczenie dla usług finansowych, rynków kapitałowych i zrównoważonego rozwoju (Dz. Urz. UE L 2023/2859 z 20.12.2023, z późn. zm. ) w zakresie informacji, o których mowa w art. 63zf ust. 1 ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2026 r. poz. 522, 640, 644 i 1206).
 
-3. Centralna Informacja wydaje odpisy, wyciągi i zaświadczenia oraz udziela informacji z Rejestru, które mają moc dokumentów urzędowych, jeżeli zostały wydane w postaci papierowej lub elektronicznej;
-
-- **5)** pełnienie funkcji organu zbierającego dane w rozumieniu art. 2 pkt 2 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2023/2859 z dnia 13 grudnia 2023 r. w sprawie ustanowienia europejskiego pojedynczego punktu dostępu zapewniającego scentralizowany dostęp do publicznie dostępnych informacji mających znaczenie dla usług finansowych, rynków kapitałowych i zrównoważonego rozwoju (Dz. Urz. UE L 2023/2859 z 20.12.2023, z późn. zm. ) w zakresie informacji, o których mowa w art. 63zf ust. 1 ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2026 r. poz. 522, 640 i 644).
+3. Centralna Informacja wydaje odpisy, wyciągi i zaświadczenia oraz udziela informacji z Rejestru, które mają moc dokumentów urzędowych, jeżeli zostały wydane w postaci papierowej lub elektronicznej.
 
 3a. Centralna Informacja wydaje z katalogu, za pośrednictwem systemu teleinformatycznego, dokumenty złożone w postaci elektronicznej albo kopie dokumentów złożonych w postaci papierowej poświadczone za zgodność z dokumentami znajdującymi się w aktach rejestrowych podmiotu.
 
@@ -98,7 +97,7 @@ source: pdf
 
 4d. Minister Sprawiedliwości, w drodze decyzji administracyjnej, wyraża zgodę na udostępnianie informacji z Rejestru za pośrednictwem usług sieciowych.
 
-4e. Podmiot publiczny w rozumieniu art. 2 ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2024 r. poz. 1557 i 1717 oraz z 2025 r. poz. 1006, 1019, 1158 i 1301) albo podmiot niebędący podmiotem publicznym, który realizuje zadania publiczne na podstawie odrębnych przepisów albo na skutek powierzenia lub zlecenia przez podmiot publiczny ich realizacji, może wystąpić z wnioskiem o wyrażenie zgody, o której mowa w ust. 4d, jeżeli:
+4e. Podmiot publiczny w rozumieniu art. 2 ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2026 r. poz. 1241) albo podmiot niebędący podmiotem publicznym, który realizuje zadania publiczne na podstawie odrębnych przepisów albo na skutek powierzenia lub zlecenia przez podmiot publiczny ich realizacji, może wystąpić z wnioskiem o wyrażenie zgody, o której mowa w ust. 4d, jeżeli:
 
 - **1)** jest to niezbędne do realizacji przez ten podmiot zadań publicznych;
 - **2)** podmiot posiada i stosuje urządzenia lub systemy teleinformatyczne umożliwiające identyfikację osoby uzyskującej informacje z Rejestru, zakresu informacji oraz daty ich uzyskania;
@@ -196,10 +195,10 @@ source: pdf
 
 2. Sąd rejestrowy otrzymuje, za pośrednictwem systemu teleinformatycznego, informację, czy dane osoby, której dotyczy zapytanie, figurują w:
 
-- **1)** Krajowym Rejestrze Karnym, w zakresie skazań za przestępstwa, o których mowa w art. 18 § 2 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych, oraz w zakresie orzeczonych środków karnych, o których mowa w art. 39 pkt 2 i 2aa ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383);
-- **2)** rejestrze dłużników niewypłacalnych oraz Krajowym Rejestrze Zadłużonych w zakresie orzeczonych zakazów, o których mowa w art. 373 ustawy z dnia 28 lutego 2003 r. – Prawo upadłościowe (Dz. U. z 2025 r. poz. 614);
-- **3)** wykazie prowadzonym przez Komisję Nadzoru Finansowego na podstawie art. 4 ust. 7 ustawy z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym (Dz. U. z 2025 r. poz. 640);
-- **4)** wykazach prowadzonych przez organy właściwe do spraw cyberbezpieczeństwa na podstawie art. 42 ust. 11 ustawy z dnia 5 lipca 2018 r. o krajowym systemie cyberbezpieczeństwa (Dz. U. z 2026 r. poz. 20 i 252).
+- **1)** Krajowym Rejestrze Karnym, w zakresie skazań za przestępstwa, o których mowa w art. 18 § 2 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych, oraz w zakresie orzeczonych środków karnych, o których mowa w art. 39 pkt 2 i 2aa ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2026 r. poz. 1342);
+- **2)** rejestrze dłużników niewypłacalnych oraz Krajowym Rejestrze Zadłużonych w zakresie orzeczonych zakazów, o których mowa w art. 373 ustawy z dnia 28 lutego 2003 r. – Prawo upadłościowe (Dz. U. z 2026 r. poz. 913 i 1206);
+- **3)** wykazie prowadzonym przez Komisję Nadzoru Finansowego na podstawie art. 4 ust. 7 ustawy z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym (Dz. U. z 2026 r. poz. 935, 1003, 1098 i 1206);
+- **4)** wykazach prowadzonych przez organy właściwe do spraw cyberbezpieczeństwa na podstawie art. 42 ust. 11 ustawy z dnia 5 lipca 2018 r. o krajowym systemie cyberbezpieczeństwa (Dz. U. z 2026 r. poz. 20, 252, 815, 1003 i 1206).
 
 3. W przypadku gdy dane identyfikacyjne osoby objętej zapytaniem nie są wystarczające do jednoznacznej identyfikacji osoby, sąd rejestrowy przekazuje do właściwych rejestrów za pośrednictwem systemu integracji rejestrów informację o braku wystarczających danych do identyfikacji.
 
@@ -254,7 +253,7 @@ source: pdf
 
 **Art. 9.**
 
-1. Dla podmiotu wpisanego do Rejestru prowadzi się odrębne akta rejestrowe obejmujące w szczególności dokumenty stanowiące podstawę wpisu. [Akta rejestrowe dla podmiotów wpisanych do rejestru przedsiębiorców prowadzi się wyłącznie w systemie teleinformatycznym.]<Akta rejestrowe dla podmiotów wpisanych do rejestru, o którym mowa w art. 1 ust. 2 pkt 1, lub do rejestru, o którym mowa w art. 1 ust. 2 pkt 2, prowadzi się wyłącznie w systemie teleinformatycznym.> Akta rejestrowe prowadzone w postaci papierowej nie podlegają przetworzeniu na akta prowadzone w systemie teleinformatycznym. Akta rejestrowe prowadzone w systemie teleinformatycznym nie podlegają przetworzeniu na postać papierową. [1a. Przepis ust. 1 zdanie drugie stosuje się również do akt spraw o wpis do rejestru przedsiębiorców, jeżeli wniosek został prawomocnie zwrócony, odrzucony albo oddalony lub postępowanie umorzono, oraz do innych spraw należących do właściwości sądu rejestrowego.] <1a. Przepis ust. 1 zdanie drugie stosuje się również do akt spraw o wpis do rejestru, o którym mowa w art. 1 ust. 2 pkt 1, lub do rejestru, o którym mowa w art. 1 ust. 2 pkt 2, jeżeli wniosek został prawomocnie zwrócony, odrzucony albo oddalony lub postępowanie umorzono, oraz do innych spraw należących do właściwości sądu rejestrowego.>
+1. Dla podmiotu wpisanego do Rejestru prowadzi się odrębne akta rejestrowe obejmujące w szczególności dokumenty stanowiące podstawę wpisu. [Akta rejestrowe dla podmiotów wpisanych do rejestru przedsiębiorców prowadzi się wyłącznie w systemie teleinformatycznym.] <Akta rejestrowe dla podmiotów wpisanych do rejestru, o którym mowa w art. 1 ust. 2 pkt 1, lub do rejestru, o którym mowa w art. 1 ust. 2 pkt 2, prowadzi się wyłącznie w systemie teleinformatycznym.> Akta rejestrowe prowadzone w postaci papierowej nie podlegają przetworzeniu na akta prowadzone w systemie teleinformatycznym. Akta rejestrowe prowadzone w systemie teleinformatycznym nie podlegają przetworzeniu na postać papierową. [1a. Przepis ust. 1 zdanie drugie stosuje się również do akt spraw o wpis do rejestru przedsiębiorców, jeżeli wniosek został prawomocnie zwrócony, odrzucony albo oddalony lub postępowanie umorzono, oraz do innych spraw należących do właściwości sądu rejestrowego.] <1a. Przepis ust. 1 zdanie drugie stosuje się również do akt spraw o wpis do rejestru, o którym mowa w art. 1 ust. 2 pkt 1, lub do rejestru, o którym mowa w art. 1 ust. 2 pkt 2, jeżeli wniosek został prawomocnie zwrócony, odrzucony albo oddalony lub postępowanie umorzono, oraz do innych spraw należących do właściwości sądu rejestrowego.>
 
 2. Jeżeli przepis szczególny nakazuje zgłoszenie określonych danych sądowi rejestrowemu lub wpisanie ich do Rejestru, a dane te nie podlegają według przepisów ustawy wpisowi do określonego działu Rejestru, dokumenty zawierające te dane oraz dokumenty wymienione w art. 47a ust. 2 składa się do akt rejestrowych.
 
@@ -262,9 +261,9 @@ source: pdf
 
 4. Do wniosku o wpis podmiotu do Rejestru, wniosku dotyczącego zmiany umowy lub statutu podmiotu wpisanego do Rejestru, działającego na podstawie umowy lub statutu, dołącza się także tekst jednolity umowy lub statutu, z uwzględnieniem wprowadzonych zmian. Do tekstu jednolitego nie stosuje się przepisów o formie czynności prawnych. [5. Jeżeli wnioski i dokumenty dotyczące podmiotu wpisanego wyłącznie do rejestru, o którym mowa w art. 1 ust. 2 pkt 2, zostały złożone za pośrednictwem systemu teleinformatycznego, w aktach rejestrowych przechowuje się wydruk tych wniosków i dokumentów wraz ze wskazaniem osób, które je podpisały. Nie dotyczy to dokumentów, o których mowa w art. 9a ust. 2, składanych przez samodzielny publiczny zakład opieki zdrowotnej.]
 
-6. [Dla podmiotu wpisanego do rejestru przedsiębiorców prowadzi się zbiór dokumentów obejmujący dokumenty wytworzone w postaci papierowej.]<Dla podmiotu wpisanego do rejestru, o którym mowa w art. 1 ust. 2 pkt 1, lub do rejestru, o którym mowa w art. 1 ust. 2 pkt 2, prowadzi się zbiór dokumentów obejmujący dokumenty wytworzone w postaci papierowej.> Do zbioru dokumentów dołącza się akta rejestrowe podmiotu prowadzone w postaci papierowej.
+6. [Dla podmiotu wpisanego do rejestru przedsiębiorców prowadzi się zbiór dokumentów obejmujący dokumenty wytworzone w postaci papierowej.] <Dla podmiotu wpisanego do rejestru, o którym mowa w art. 1 ust. 2 pkt 1, lub do rejestru, o którym mowa w art. 1 ust. 2 pkt 2, prowadzi się zbiór dokumentów obejmujący dokumenty wytworzone w postaci papierowej.> Do zbioru dokumentów dołącza się akta rejestrowe podmiotu prowadzone w postaci papierowej.
 
-7. [Dokument w postaci papierowej, dotyczący podmiotu wpisanego do rejestru przedsiębiorców, stanowiący podstawę do podjęcia przez sąd czynności z urzędu, przetwarza się na postać elektroniczną oraz składa do zbioru dokumentów, o którym mowa w ust. 6.]<Dokument w postaci papierowej, dotyczący podmiotu wpisanego do rejestru, o którym mowa w art. 1 ust. 2 pkt 1, lub do rejestru, o którym mowa w art. 1 ust. 2 pkt 2, stanowiący podstawę do podjęcia przez sąd czynności z urzędu, przetwarza się na postać elektroniczną oraz składa do zbioru dokumentów, o którym mowa w ust. 6.> Dokument przetworzony na postać elektroniczną dołącza się do akt rejestrowych prowadzonych w systemie teleinformatycznym.
+7. [Dokument w postaci papierowej, dotyczący podmiotu wpisanego do rejestru przedsiębiorców, stanowiący podstawę do podjęcia przez sąd czynności z urzędu, przetwarza się na postać elektroniczną oraz składa do zbioru dokumentów, o którym mowa w ust. 6.] <Dokument w postaci papierowej, dotyczący podmiotu wpisanego do rejestru, o którym mowa w art. 1 ust. 2 pkt 1, lub do rejestru, o którym mowa w art. 1 ust. 2 pkt 2, stanowiący podstawę do podjęcia przez sąd czynności z urzędu, przetwarza się na postać elektroniczną oraz składa do zbioru dokumentów, o którym mowa w ust. 6.> Dokument przetworzony na postać elektroniczną dołącza się do akt rejestrowych prowadzonych w systemie teleinformatycznym.
 
 8. Przepis ust. 7 stosuje się odpowiednio do akt sprawy rozpoznanej przez sąd drugiej instancji oraz Sąd Najwyższy.
 
@@ -274,7 +273,7 @@ source: pdf
 
 1. Dla każdego podmiotu obowiązanego do składania dokumentów finansowych do Rejestru prowadzi się w systemie teleinformatycznym repozytorium dokumentów finansowych.
 
-2. Do repozytorium dokumentów finansowych są składane dokumenty, o których mowa w art. 63m ust. 4 pkt 1 i ust. 5, art. 63n ust. 5 pkt 1 i ust. 6, art. 63v pkt 3, art. 63za pkt 3, art. 63zd ust. 8 oraz art. 69 ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2023 r. poz. 120, 295 i 1598 oraz z 2024 r. poz. 619, 1685 i 1863).
+2. Do repozytorium dokumentów finansowych są składane dokumenty, o których mowa w art. 63m ust. 4 pkt 1 i ust. 5, art. 63n ust. 5 pkt 1 i ust. 6, art. 63v pkt 3, art. 63za pkt 3, art. 63zd ust. 8 oraz art. 69 ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2026 r. poz. 522, 640, 644 i 1206).
 
 3. Każdy ma prawo przeglądania repozytorium dokumentów finansowych.
 
@@ -315,9 +314,9 @@ source: pdf
 - **1)** zarejestrowaniu w systemie teleinformatycznym sprawy obejmująca numer w Rejestrze, sygnaturę sprawy i datę rejestracji sprawy albo
 - **2)** dokonaniu wpisu w pozycji Rejestru obejmująca numer w Rejestrze, sygnaturę sprawy, datę dokonania wpisu i numer wpisu – dotycząca podmiotu wpisanego do rejestru, o którym mowa w art. 1 ust. 2 pkt 1 lub 2, jest automatycznie przesyłana za pośrednictwem systemu teleinformatycznego każdemu, kto za pośrednictwem tego systemu wskazał numer w Rejestrze podmiotu, którego informacja ta ma dotyczyć.
 
-1a. Informacje, o których mowa w ust. 1, mogą być automatycznie przesyłane za pośrednictwem aplikacji mObywatel, o której mowa w ustawie z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2024 r. poz. 1275 i 1717 oraz z 2025 r. poz. 1019), użytkownikowi tej aplikacji, który za jej pośrednictwem wskazał numer w Rejestrze podmiotu, którego informacja ta ma dotyczyć, a z którym użytkownik ten jest powiązany przez numer PESEL.
+1a. Informacje, o których mowa w ust. 1, mogą być automatycznie przesyłane za pośrednictwem aplikacji mObywatel, o której mowa w ustawie z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2026 r. poz. 1232), użytkownikowi tej aplikacji, który za jej pośrednictwem wskazał numer w Rejestrze podmiotu, którego informacja ta ma dotyczyć, a z którym użytkownik ten jest powiązany przez numer PESEL.
 
-2. Informacje, o których mowa w ust. 1 i 1a, są przesyłane przez wskazany okres, niedłużej niż przez rok, albo do chwili rezygnacji z otrzymywania tych informacji. Dopuszczalne jest przedłużanie tego okresu, każdorazowo na czas nie dłuższy niż rok.
+2. Informacje, o których mowa w ust. 1 i 1a, są przesyłane przez wskazany okres, niedłużej niż przez rok, albo do chwili rezygnacji z otrzymywania tych informacji. Dopuszczalne jest przedłużanie tego okresu, każdorazowo na czas niedłuższy niż rok.
 
 3. Jednocześnie przesyła się informacje, o których mowa w ust. 1 i 1a, dotyczące niewięcej niż pięćdziesięciu podmiotów za pośrednictwem systemu teleinformatycznego i niewięcej niż pięćdziesięciu podmiotów za pośrednictwem aplikacji mObywatel.
 
@@ -366,9 +365,7 @@ source: pdf
 
 **Art. 19.**
 
-1. Wpis do Rejestru jest dokonywany na wniosek, chyba że przepis szczególny przewiduje wpis z urzędu. [2. Wnioski dotyczące podmiotu podlegającego wpisowi do rejestru przedsiębiorców składa się wyłącznie za pośrednictwem systemu teleinformatycznego.] <2. Wnioski dotyczące podmiotu podlegającego wpisowi do rejestru, o którym mowa w art. 1 ust. 2 pkt 1, lub do rejestru, o którym mowa w art. 1 ust. 2 pkt 2, składa się wyłącznie za pośrednictwem systemu teleinformatycznego.> [3. Wniosek o wpis w rejestrze, o którym mowa w art. 1 ust. 2 pkt 2, składa się na urzędowym formularzu lub jego kopii albo za pośrednictwem systemu teleinformatycznego. Formularz zawiera niezbędne pouczenia dla stron dotyczące sposobu jego wypełniania, wnoszenia i skutków niedostosowania wniosku do wymagań przewidzianych dla pism procesowych.
-
-4. Wnioski inne niż o wpis dotyczące podmiotów, o których mowa w art. 1 ust. 2 pkt 2, można składać także za pośrednictwem systemu teleinformatycznego.]
+1. Wpis do Rejestru jest dokonywany na wniosek, chyba że przepis szczególny przewiduje wpis z urzędu. [2. Wnioski dotyczące podmiotu podlegającego wpisowi do rejestru przedsiębiorców składa się wyłącznie za pośrednictwem systemu teleinformatycznego.] <2. Wnioski dotyczące podmiotu podlegającego wpisowi do rejestru, o którym mowa w art. 1 ust. 2 pkt 1, lub do rejestru, o którym mowa w art. 1 ust. 2 pkt 2, składa się wyłącznie za pośrednictwem systemu teleinformatycznego.> [3. Wniosek o wpis w rejestrze, o którym mowa w art. 1 ust. 2 pkt 2, składa się na urzędowym formularzu lub jego kopii albo za pośrednictwem systemu teleinformatycznego. Formularz zawiera niezbędne pouczenia dla stron dotyczące sposobu jego wypełniania, wnoszenia i skutków niedostosowania wniosku do wymagań przewidzianych dla pism procesowych.] [4. Wnioski inne niż o wpis dotyczące podmiotów, o których mowa w art. 1 ust. 2 pkt 2, można składać także za pośrednictwem systemu teleinformatycznego.]
 
 5. Wniosek w postępowaniu przed sądem rejestrowym składa się wraz z opłatą sądową.
 
@@ -376,7 +373,7 @@ source: pdf
 
 8. Nieprawidłowo wypełniony wniosek o wpis podlega zwróceniu bez wzywania do uzupełnienia braków, jeżeli z powodu nieprawidłowego wypełnienia nie jest możliwe nadanie wnioskowi prawidłowego biegu. [9. Wniosek o wpis złożony z naruszeniem ust. 3 podlega zwróceniu bez wzywania do uzupełnienia braków.]
 
-10. [W razie zwrócenia wniosku zgodnie z ust. 7–9 może on być ponownie złożony w terminie 7 dni od daty doręczenia zarządzenia o zwrocie.]<W razie zwrócenia wniosku zgodnie z ust. 7 i 8 może on być ponownie złożony w terminie 7 dni od daty doręczenia zarządzenia o zwrocie.> Jeżeli wniosek ponownie złożony nie zawiera braków, wywołuje on skutek od daty pierwotnego wniesienia. Skutek taki nie następuje w razie kolejnego zwrotu wniosku, chyba że zwrot nastąpił na skutek braków uprzednio niewskazanych. [11. Minister Sprawiedliwości określi, w drodze rozporządzenia, wzory, sposób i miejsca udostępniania urzędowych formularzy, mając na uwadze wymagania przewidziane dla pism procesowych oraz konieczność zapewnienia bezpieczeństwa i pewności obrotu gospodarczego.]
+10. [W razie zwrócenia wniosku zgodnie z ust. 7–9 może on być ponownie złożony w terminie 7 dni od daty doręczenia zarządzenia o zwrocie.] <W razie zwrócenia wniosku zgodnie z ust. 7 i 8 może on być ponownie złożony w terminie 7 dni od daty doręczenia zarządzenia o zwrocie.> Jeżeli wniosek ponownie złożony nie zawiera braków, wywołuje on skutek od daty pierwotnego wniesienia. Skutek taki nie następuje w razie kolejnego zwrotu wniosku, chyba że zwrot nastąpił na skutek braków uprzednio niewskazanych. [11. Minister Sprawiedliwości określi, w drodze rozporządzenia, wzory, sposób i miejsca udostępniania urzędowych formularzy, mając na uwadze wymagania przewidziane dla pism procesowych oraz konieczność zapewnienia bezpieczeństwa i pewności obrotu gospodarczego.]
 
 **Art. 19a.**
 
@@ -404,7 +401,7 @@ source: pdf
 
 **Art. 19c.**
 
-1. We wniosku o wpis do rejestru przedsiębiorców lub zmianę wpisu obejmującą nabycie lub objęcie udziałów, akcji lub ogółu praw i obowiązków oraz w przypadku złożenia do akt rejestrowych dokumentów w trybie art. 9 ust. 2, zawierających informacje o zmianach wspólników spółki, wnioskodawca zamieszcza oświadczenie, czy jest cudzoziemcem w rozumieniu ustawy z dnia 24 marca 1920 r. o nabywaniu nieruchomości przez cudzoziemców (Dz. U. z 2017 r. poz. 2278).
+1. We wniosku o wpis do rejestru przedsiębiorców lub zmianę wpisu obejmującą nabycie lub objęcie udziałów, akcji lub ogółu praw i obowiązków oraz w przypadku złożenia do akt rejestrowych dokumentów w trybie art. 9 ust. 2, zawierających informacje o zmianach wspólników spółki, wnioskodawca zamieszcza oświadczenie, czy jest cudzoziemcem w rozumieniu ustawy z dnia 24 marca 1920 r. o nabywaniu nieruchomości przez cudzoziemców (Dz. U. z 2017 r. poz. 2278 oraz z 2026 r. poz. 1099).
 
 2. W przypadku posiadania statusu cudzoziemca w rozumieniu ustawy z dnia 24 marca 1920 r. o nabywaniu nieruchomości przez cudzoziemców wnioskodawca we wniosku, o którym mowa w ust. 1, zamieszcza także oświadczenie, czy jest właścicielem lub wieczystym użytkownikiem nieruchomości położonych na terytorium Rzeczypospolitej Polskiej.
 
@@ -422,7 +419,7 @@ source: pdf
 
 3. Do zgłoszenia uchwały bądź postanowienia o zatwierdzeniu rocznego sprawozdania finansowego i rocznego skonsolidowanego sprawozdania finansowego grupy kapitałowej oraz podziale zysku lub pokryciu straty, jak również dokumentów, o których mowa w art. 69 ust. 1c, 1d, 3a i 4 ustawy z dnia 29 września 1994 r. o rachunkowości, a także sporządzonych do dnia 30 września 2018 r. innych dokumentów, o których mowa w art. 69 ust. 1, 1b, 1f, 1g i 3 tej ustawy, można dołączyć ich kopie podpisane w sposób określony w ust. 2.
 
-3a. Zgłoszenia może także dokonać adwokat, radca prawny lub prawnik zagraniczny, których dane Naczelna Rada Adwokacka i Krajowa Rada Radców Prawnych udostępniła sądom i Ministrowi Sprawiedliwości za pośrednictwem systemu teleinformatycznego, o którym mowa w art. 58a ustawy z dnia 26 maja 1982 r. – Prawo o adwokaturze (Dz. U. z 2024 r. poz. 1564) i art. 60 ustawy z dnia 6 lipca 1982 r. o radcach prawnych (Dz. U. z 2024 r. poz. 499), o ile w systemie tym ujawniony jest ich numer PESEL i są oni umocowani do dokonania zgłoszenia. W takim przypadku adwokat, radca prawny lub prawnik zagraniczny powołuje się na udzielone mu pełnomocnictwo oraz podpisuje zgłoszenie kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym.
+3a. Zgłoszenia może także dokonać adwokat, radca prawny lub prawnik zagraniczny, których dane Naczelna Rada Adwokacka i Krajowa Rada Radców Prawnych udostępniła sądom i Ministrowi Sprawiedliwości za pośrednictwem systemu teleinformatycznego, o którym mowa w art. 58a ustawy z dnia 26 maja 1982 r. – Prawo o adwokaturze (Dz. U. z 2024 r. poz. 1564, z 2025 r. poz. 1172 oraz z 2026 r. poz. 370, 846 i 1290) i art. 60 ustawy z dnia 6 lipca 1982 r. o radcach prawnych (Dz. U. z 2024 r. poz. 499, z 2025 r. poz. 1172 oraz z 2026 r. poz. 370, 731 i 846), o ile w systemie tym ujawniony jest ich numer PESEL i są oni umocowani do dokonania zgłoszenia. W takim przypadku adwokat, radca prawny lub prawnik zagraniczny powołuje się na udzielone mu pełnomocnictwo oraz podpisuje zgłoszenie kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym.
 
 3b. Adwokat, radca prawny lub prawnik zagraniczny zgłaszający uchwałę bądź postanowienie o zatwierdzeniu rocznego sprawozdania finansowego i rocznego skonsolidowanego sprawozdania finansowego grupy kapitałowej oraz podziale zysku lub pokryciu straty, jak również dokumenty, o których mowa w art. 69 ust. 1c, 1d, 3a i 4 ustawy z dnia 29 września 1994 r. o rachunkowości, a także sporządzone do dnia 30 września 2018 r. inne dokumenty, o których mowa w art. 69 ust. 1, 1b, 1f, 1g i 3 tej ustawy, może dołączyć do zgłoszenia ich kopie podpisane w sposób określony w ust.
 
@@ -442,13 +439,13 @@ source: pdf
 
 8. Do złożenia oświadczenia, o którym mowa w art. 70a ustawy z dnia 29 września 1994 r. o rachunkowości, stosuje się odpowiednio przepisy ust. 1, 2 i 7.
 
-9. Czynności, o których mowa w ust. 1–8, są wykonywane w systemie teleinformatycznym za pośrednictwem konta, o którym mowa w art. 53d ustawy z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych (Dz. U. z 2024 r. poz. 334 i 1907 oraz z 2025 r. poz. 526).
+9. Czynności, o których mowa w ust. 1–8, są wykonywane w systemie teleinformatycznym za pośrednictwem konta, o którym mowa w art. 53d ustawy z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych (Dz. U. z 2024 r. poz. 334, z późn. zm. ).
 
 10. Minister Sprawiedliwości określi, w drodze rozporządzenia, sposób składania zgłoszeń, o których mowa w ust. 1 i 8, sposób i tryb komunikacji ze zgłaszającym oraz sposób i tryb weryfikacji dokumentów dołączanych do zgłoszenia, mając na względzie zapewnienie identyfikacji zgłaszającego oraz konieczność zagwarantowania kompletności dokumentów dołączanych do zgłoszenia.
 
 **Art. 19f.**
 
-1. Składając za pośrednictwem systemu teleinformatycznego wniosek o wpis do rejestru, o którym mowa w art. 1 ust. 2 pkt 1, wnioskodawca wskazuje, a w przypadku wniosku o wpis do rejestru, o którym mowa w art. 1 ust. 2 pkt 2, może wskazać, następujące dane niezbędne do utworzenia adresu do doręczeń elektronicznych, o którym mowa w art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2024 r. poz. 1045 i 1841), zwanego dalej „adresem do doręczeń elektronicznych”, bądź wpisu adresu do doręczeń elektronicznych powiązanego z kwalifikowaną usługą rejestrowanego doręczenia elektronicznego do bazy adresów elektronicznych, o której mowa w art. 25 tej ustawy, zwanej dalej „bazą adresów elektronicznych”:
+1. Składając za pośrednictwem systemu teleinformatycznego wniosek o wpis do rejestru, o którym mowa w art. 1 ust. 2 pkt 1, wnioskodawca wskazuje, a w przypadku wniosku o wpis do rejestru, o którym mowa w art. 1 ust. 2 pkt 2, może wskazać, następujące dane niezbędne do utworzenia adresu do doręczeń elektronicznych, o którym mowa w art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2026 r. poz. 3 i 507), zwanego dalej „adresem do doręczeń elektronicznych”, bądź wpisu adresu do doręczeń elektronicznych powiązanego z kwalifikowaną usługą rejestrowanego doręczenia elektronicznego do bazy adresów elektronicznych, o której mowa w art. 25 tej ustawy, zwanej dalej „bazą adresów elektronicznych”:
 
 - **1)** adres do korespondencji;
 - **2)** imię i nazwisko administratora skrzynki doręczeń, o której mowa w art. 2 pkt 9 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych, jego adres poczty elektronicznej oraz numer PESEL, a jeżeli nie został nadany – niepowtarzalny identyfikator nadany przez państwo członkowskie Unii Europejskiej dla celów transgranicznej identyfikacji, o którym mowa w rozporządzeniu wykonawczym Komisji (UE) 2015/1501 z dnia 8 września 2015 r. w sprawie ram interoperacyjności na podstawie art. 12 ust. 8 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 910/2014 w sprawie identyfikacji elektronicznej i usług zaufania w odniesieniu do transakcji elektronicznych na rynku wewnętrznym (Dz. Urz. UE L 235 z 09.09.2015, str. 1, z późn. zm. ) – w przypadku zgłoszenia dotyczącego adresu do doręczeń elektronicznych powiązanego z publiczną usługą rejestrowanego doręczenia elektronicznego;
@@ -466,7 +463,7 @@ source: pdf
 
 1. Wpis do Rejestru polega na wprowadzeniu do systemu teleinformatycznego danych zawartych w postanowieniu sądu rejestrowego niezwłocznie po jego wydaniu.
 
-1a. Wpis w przedmiocie NIP i numeru identyfikacyjnego REGON polega również na ich automatycznym zamieszczeniu w Rejestrze po przekazaniu z Centralnego Rejestru Podmiotów – Krajowej Ewidencji Podatników i z rejestru REGON w rozumieniu art. 2 pkt 12a ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2024 r. poz. 1799 oraz z 2025 r. poz. 1792), zwanego dalej „rejestrem REGON”. 1aa. Wpis w przedmiocie adresu do doręczeń elektronicznych wpisanego do bazy adresów elektronicznych polega na jego automatycznym zamieszczeniu w Rejestrze po przekazaniu danych z bazy adresów elektronicznych.
+1a. Wpis w przedmiocie NIP i numeru identyfikacyjnego REGON polega również na ich automatycznym zamieszczeniu w Rejestrze po przekazaniu z Centralnego Rejestru Podmiotów – Krajowej Ewidencji Podatników i z rejestru REGON w rozumieniu art. 2 pkt 12a ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2026 r. poz. 851), zwanego dalej „rejestrem REGON”. 1aa. Wpis w przedmiocie adresu do doręczeń elektronicznych wpisanego do bazy adresów elektronicznych polega na jego automatycznym zamieszczeniu w Rejestrze po przekazaniu danych z bazy adresów elektronicznych.
 
 1b. Wpis jest dokonany z chwilą zamieszczenia danych w Rejestrze.
 
@@ -494,9 +491,9 @@ source: pdf
 
 **Art. 20a.**
 
-1. Wniosek o wpis sąd rejestrowy rozpoznaje nie później niż w terminie 7 dni od daty jego wpływu do sądu. [2. Wniosek o wpis spółki, której umowa została zawarta przy wykorzystaniu wzorca umowy udostępnionego w systemie teleinformatycznym, sąd rejestrowy rozpoznaje w terminie jednego dnia od daty jego wpływu.] <2. Wnioski o wpis spółki, której umowa została zawarta przy wykorzystaniu wzorca umowy udostępnionego w systemie teleinformatycznym oraz o wpis stowarzyszenia, którego statut został uchwalony przy wykorzystaniu wzorca statutu, udostępnionego w tym systemie, sąd rejestrowy rozpoznaje w terminie jednego dnia od daty ich wpływu.>
+1. Wniosek o wpis sąd rejestrowy rozpoznaje niepóźniej niż w terminie 7 dni od daty jego wpływu do sądu. [2. Wniosek o wpis spółki, której umowa została zawarta przy wykorzystaniu wzorca umowy udostępnionego w systemie teleinformatycznym, sąd rejestrowy rozpoznaje w terminie jednego dnia od daty jego wpływu.] <2. Wnioski o wpis spółki, której umowa została zawarta przy wykorzystaniu wzorca umowy udostępnionego w systemie teleinformatycznym oraz o wpis stowarzyszenia, którego statut został uchwalony przy wykorzystaniu wzorca statutu, udostępnionego w tym systemie, sąd rejestrowy rozpoznaje w terminie jednego dnia od daty ich wpływu.>
 
-3. Jeżeli rozpoznanie wniosku, o którym mowa w ust. 1 i 2, wymaga wezwania do usunięcia przeszkody do dokonania wpisu, wniosek powinien być rozpoznany w terminie 7 dni od usunięcia przeszkody przez wnioskodawcę, co nie uchybia terminom określonym w przepisach szczególnych. Jeżeli rozpoznanie wniosku wymaga wysłuchania uczestników postępowania albo przeprowadzenia rozprawy, wniosek należy rozpoznać nie później niż w terminie miesiąca.
+3. Jeżeli rozpoznanie wniosku, o którym mowa w ust. 1 i 2, wymaga wezwania do usunięcia przeszkody do dokonania wpisu, wniosek powinien być rozpoznany w terminie 7 dni od usunięcia przeszkody przez wnioskodawcę, co nie uchybia terminom określonym w przepisach szczególnych. Jeżeli rozpoznanie wniosku wymaga wysłuchania uczestników postępowania albo przeprowadzenia rozprawy, wniosek należy rozpoznać niepóźniej niż w terminie miesiąca.
 
 **Art. 20b.** W przypadku gdy wpis do rejestru uzależniony jest od zgody Prezesa Urzędu Ochrony Konkurencji i Konsumentów na dokonanie koncentracji, udzielonej na podstawie przepisów o ochronie konkurencji i konsumentów, sąd wyda postanowienie o wpisie do rejestru, na podstawie decyzji Prezesa Urzędu Ochrony Konkurencji i Konsumentów o wydaniu zgody na dokonanie koncentracji albo, gdy przedsiębiorca złożył oświadczenie, pod rygorem odpowiedzialności karnej, że zamiar koncentracji nie podlegał obowiązkowi zgłoszenia.
 
@@ -571,7 +568,7 @@ source: pdf
 
 **Art. 22.**
 
-1. Wniosek o wpis do Rejestru powinien być złożony nie później niż w terminie 7 dni od dnia zdarzenia uzasadniającego dokonanie wpisu, chyba że przepis szczególny stanowi inaczej.
+1. Wniosek o wpis do Rejestru powinien być złożony niepóźniej niż w terminie 7 dni od dnia zdarzenia uzasadniającego dokonanie wpisu, chyba że przepis szczególny stanowi inaczej.
 
 2. W przypadku wykreślenia z Rejestru przedmiotu przeważającej działalności na podstawie art. 20e ust. 1 pkt 3 podmiot wpisany do rejestru przedsiębiorców jest obowiązany do zgłoszenia przedmiotu przeważającej działalności według nowej Polskiej Klasyfikacji Działalności (PKD) przy pierwszym wniosku o zmianę danych w Rejestrze niepóźniej niż w terminie 5 lat od dnia tego wykreślenia. Jeżeli przedmiot działalności wynika z umowy spółki, aktu założycielskiego lub statutu, zgłoszenie nie wymaga dokonania zmiany w tych dokumentach.
 
@@ -674,7 +671,7 @@ source: pdf
 
 4. Roszczenia wierzycieli oraz osób, o których mowa w ust. 3, wygasają, jeżeli nie będą dochodzone przeciwko Skarbowi Państwa w terminie roku od chwili nabycia mienia przez Skarb Państwa. Jeżeli przed nabyciem mienia przez Skarb Państwa wierzyciel uzyskał tytuł egzekucyjny przeciwko podmiotowi wykreślonemu z Rejestru, roszczenie stwierdzone w tym tytule wygasa, jeżeli wierzyciel nie złoży wniosku o wszczęcie egzekucji w terminie roku od chwili nabycia mienia przez Skarb Państwa.
 
-5. W postępowaniach egzekucyjnych prowadzonych przeciwko Skarbowi Państwa nie stosuje się przepisu art. 1060 Kodeksu postępowania cywilnego. Skarb Państwa może uczestniczyć w podziale sumy uzyskanej z egzekucji wszczętej na rzecz innego wierzyciela, jeżeli wierzytelność Skarbu Państwa jest stwierdzona tytułem egzekucyjnym, tytułem wykonawczym stanowiącym podstawę wszczęcia egzekucji administracyjnej albo była zabezpieczona hipoteką albo zastawem rejestrowym lub skarbowym. Wierzytelność, która była zabezpieczona hipoteką albo zastawem rejestrowym lub skarbowym podlega zaspokojeniu w kolejności przewidzianej w art. 1025 § 1 pkt 5 Kodeksu postępowania cywilnego albo w art. 115 § 1 pkt 3 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2025 r. poz. 132 i 620).
+5. W postępowaniach egzekucyjnych prowadzonych przeciwko Skarbowi Państwa nie stosuje się przepisu art. 1060 Kodeksu postępowania cywilnego. Skarb Państwa może uczestniczyć w podziale sumy uzyskanej z egzekucji wszczętej na rzecz innego wierzyciela, jeżeli wierzytelność Skarbu Państwa jest stwierdzona tytułem egzekucyjnym, tytułem wykonawczym stanowiącym podstawę wszczęcia egzekucji administracyjnej albo była zabezpieczona hipoteką albo zastawem rejestrowym lub skarbowym. Wierzytelność, która była zabezpieczona hipoteką albo zastawem rejestrowym lub skarbowym podlega zaspokojeniu w kolejności przewidzianej w art. 1025 § 1 pkt 5 Kodeksu postępowania cywilnego albo w art. 115 § 1 pkt 3 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2026 r. poz. 1311).
 
 6. Jeżeli tytuł egzekucyjny został wystawiony przeciwko podmiotowi wykreślonemu z Rejestru, sąd na wniosek wierzyciela nadaje klauzulę wykonalności przeciwko Skarbowi Państwa. Przepis art. 792 Kodeksu postępowania cywilnego stosuje się odpowiednio.
 
@@ -682,7 +679,7 @@ source: pdf
 
 8. W przypadku gdy podmiotem wykreślonym z Rejestru jest spółdzielnia mieszkaniowa z chwilą nabycia przez Skarb Państwa jej mienia spółdzielcze lokatorskie prawo do lokalu mieszkalnego przekształca się w prawo najmu podlegające przepisom ustawy z dnia 21 czerwca 2001 r. o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego (Dz. U. z 2023 r. poz. 725), a spółdzielcze własnościowe prawo do lokalu przekształca się w prawo odrębnej własności lokalu lub we własność domu jednorodzinnego.
 
-9. Na wniosek osoby, która na podstawie ust. 8, nabyła odrębną własność lokalu albo własność domu jednorodzinnego, lub innej osoby mającej w tym interes prawny, sąd stwierdza nabycie tego prawa w postępowaniu nieprocesowym. Postanowienie o stwierdzeniu nabycia prawa odrębnej własności lokalu ustala wielkość udziału właściciela w nieruchomości wspólnej zgodnie z uchwałą zarządu spółdzielni mieszkaniowej, o której mowa w art. 42 ust. 2–5 ustawy z dnia 15 grudnia 2000 r. o spółdzielniach mieszkaniowych (Dz. U. z 2024 r. poz. 558), a w przypadku jej braku – zgodnie z art. 3 ust. 3 ustawy z dnia 24 czerwca 1994 r. o własności lokali (Dz. U. z 2021 r. poz. 1048 oraz z 2023 r. poz. 1688).
+9. Na wniosek osoby, która na podstawie ust. 8, nabyła odrębną własność lokalu albo własność domu jednorodzinnego, lub innej osoby mającej w tym interes prawny, sąd stwierdza nabycie tego prawa w postępowaniu nieprocesowym. Postanowienie o stwierdzeniu nabycia prawa odrębnej własności lokalu ustala wielkość udziału właściciela w nieruchomości wspólnej zgodnie z uchwałą zarządu spółdzielni mieszkaniowej, o której mowa w art. 42 ust. 2–5 ustawy z dnia 15 grudnia 2000 r. o spółdzielniach mieszkaniowych (Dz. U. z 2026 r. poz. 889), a w przypadku jej braku – zgodnie z art. 3 ust. 3 ustawy z dnia 24 czerwca 1994 r. o własności lokali (Dz. U. z 2026 r. poz. 232).
 
 10. Nabycie przez Skarb Państwa własności nieruchomości albo użytkowania wieczystego stwierdza, w drodze decyzji, starosta właściwy ze względu na miejsce położenia nieruchomości. Użytkowanie wieczyste ustanowione na nieruchomości, której właścicielem jest Skarb Państwa, nie wygasa. Jeżeli nie ma praw obciążających użytkowanie wieczyste lub prawa takie wygasły, ani nie zostało wszczęte postępowanie w celu dochodzenia lub zaspokojenia roszczeń określonych w ust. 3 lub 4, Skarb Państwa może złożyć wniosek o wykreślenie prawa użytkowania wieczystego z księgi wieczystej. Do wniosku należy dołączyć zaświadczenie starosty o wygaśnięciu lub nieistnieniu praw obciążających użytkowanie wieczyste oraz o nieistnieniu lub wygaśnięciu roszczeń określonych w ust. 3 lub 4. Użytkowanie wieczyste wygasa z chwilą uprawomocnienia się wpisu o wykreśleniu.
 
@@ -834,7 +831,7 @@ source: pdf
     - **g)** jeżeli statut przewiduje przyznanie uprawnień osobistych określonym akcjonariuszom lub tytuły uczestnictwa w dochodach lub majątku spółki niewynikających z akcji – zaznaczenie tych okoliczności,
     - **h)** w przypadku gdy spółka ma tylko jednego akcjonariusza – jego oznaczenie zgodnie z art. 35, a także wzmiankę, iż jest on jedynym akcjonariuszem spółki,
     - **i)** wzmiankę o uchwale o emisji obligacji zamiennych i akcji przyznawanych w zamian za te obligacje, wskazującą maksymalną wysokość podwyższenia kapitału zakładowego, a także wzmiankę o prawie obligatariuszy do udziału w zysku,
-    - **j)** wartość nominalną podwyższenia kapitału zakładowego w wyniku zamiany obligacji kapitałowych, o których mowa w art. 27a ustawy z dnia 15 stycznia 2015 r. o obligacjach (Dz. U. z 2024 r. poz. 708), na akcje,
+    - **j)** wartość nominalną podwyższenia kapitału zakładowego w wyniku zamiany obligacji kapitałowych, o których mowa w art. 27a ustawy z dnia 15 stycznia 2015 r. o obligacjach (Dz. U. z 2025 r. poz. 1667), na akcje,
     - **k)** wzmiankę o uchwale o emisji obligacji kapitałowych, o których mowa w art. 27a ustawy z dnia 15 stycznia 2015 r. o obligacjach, i akcji przyznawanych w zamian za te obligacje, wskazującą maksymalną wysokość podwyższenia kapitału zakładowego w wyniku zamiany obligacji kapitałowych na akcje, <l) dane podmiotu prowadzącego rejestr akcjonariuszy spółki albo depozyt papierów wartościowych, w których są zarejestrowane akcje, ze wskazaniem oznaczenia tego podmiotu;> 9a) w przypadku spółki europejskiej:
     - **a)** wysokość kapitału zakładowego, liczbę i wartość nominalną akcji,
     - **b)** jeżeli akcjonariusze wnoszą wkłady niepieniężne – zaznaczenie tej okoliczności, z podaniem wartości nominalnej objętych w zamian za nie akcji; nie dotyczy to spółki europejskiej przenoszącej siedzibę na terytorium Rzeczypospolitej Polskiej,
@@ -887,7 +884,7 @@ source: pdf
 
 **Art. 40.** W dziale 3 rejestru przedsiębiorców zamieszcza się następujące dane:
 
-- **1)** przedmiot działalności według Polskiej Klasyfikacji Działalności (PKD) – nie więcej niż dziesięć pozycji, w tym jeden przedmiot przeważającej działalności na poziomie podklasy, z tym że w przypadku oddziałów przedsiębiorców zagranicznych, głównych oddziałów zagranicznych zakładów ubezpieczeń oraz głównych oddziałów zagranicznych zakładów reasekuracji przedmiot działalności i przedmiot przeważającej działalności określa się dla oddziału;
+- **1)** przedmiot działalności według Polskiej Klasyfikacji Działalności (PKD) – niewięcej niż dziesięć pozycji, w tym jeden przedmiot przeważającej działalności na poziomie podklasy, z tym że w przypadku oddziałów przedsiębiorców zagranicznych, głównych oddziałów zagranicznych zakładów ubezpieczeń oraz głównych oddziałów zagranicznych zakładów reasekuracji przedmiot działalności i przedmiot przeważającej działalności określa się dla oddziału;
 - **2)** wzmiankę o złożeniu sprawozdania finansowego i rocznego skonsolidowanego sprawozdania finansowego grupy kapitałowej, z oznaczeniem dat ich złożenia i roku obrotowego;
 - **3)** wzmiankę o złożeniu sprawozdania z badania, jeżeli sprawozdanie podlegało obowiązkowi badania przez firmę audytorską, na podstawie przepisów o rachunkowości;
 - **4)** wzmiankę o złożeniu uchwały bądź postanowienia o zatwierdzeniu sprawozdania finansowego i skonsolidowanego sprawozdania grupy kapitałowej oraz podziale zysku lub pokryciu straty;
@@ -922,7 +919,7 @@ source: pdf
 - **1a)** informacje o wszczęciu i zakończeniu przymusowej restrukturyzacji;
 - **1b)** informacje o objęciu CCP, o którym mowa w art. 2 pkt 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 648/2012 z dnia 4 lipca 2012 r. w sprawie instrumentów pochodnych będących przedmiotem obrotu poza rynkiem regulowanym, kontrahentów centralnych i repozytoriów transakcji (Dz. Urz. UE L 201 z 27.07.2012, str. 1, z późn. zm.), z siedzibą na terytorium Rzeczypospolitej Polskiej, zwanego dalej „CCP”, restrukturyzacją i uporządkowaną likwidacją zgodnie z art. 22 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2021/23 z dnia 16 grudnia 2020 r. w sprawie ram na potrzeby prowadzenia działań naprawczych oraz restrukturyzacji i uporządkowanej likwidacji w odniesieniu do kontrahentów centralnych oraz zmieniającego rozporządzenia (UE) nr 1095/2010, (UE) nr 648/2012, (UE) nr 600/2014, (UE) nr 806/2014 i (UE) 2015/2365 oraz dyrektywy 2002/47/WE, 2004/25/WE, 2007/36/WE, 2014/59/UE i (UE) 2017/1132 (Dz. Urz. UE L 22 z 22.01.2021, str. 1), zwanego dalej „rozporządzeniem 2021/23”, oraz o zakończeniu restrukturyzacji i uporządkowanej likwidacji tego CCP;
 - **2)** dane o osobie likwidatora wraz ze sposobem reprezentacji, zarządcy oraz zarządcy komisarycznego;
-- **2a)** dane o osobie administratora, o którym mowa w art. 153 ust. 1 ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji (Dz. U. z 2025 r. poz. 643), lub zastępcy administratora, o którym mowa w art. 154a tej ustawy;
+- **2a)** dane o osobie administratora, o którym mowa w art. 153 ust. 1 ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji (Dz. U. z 2026 r. poz. 620, 644 i 1206), lub zastępcy administratora, o którym mowa w art. 154a tej ustawy;
 - **2b)** dane o osobach pełnomocników, o których mowa w art. 114 ust. 1 ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji;
 - **2c)** dane o osobie zarządcy nadzwyczajnego, o którym mowa w art. 50 rozporządzenia 2021/23;
 - **3)** informację o rozwiązaniu lub unieważnieniu spółki;
@@ -932,7 +929,7 @@ source: pdf
 - **5)** informacje o otwarciu postępowania restrukturyzacyjnego, o ogłoszeniu upadłości, o ukończeniu tych postępowań lub o uchyleniu układu, o osobie zarządcy przymusowego, syndyka, nadzorcy sądowego, zarządcy, zarządcy zagranicznego oraz o osobach powołanych w toku postępowania restrukturyzacyjnego albo upadłościowego do reprezentowania dłużnika albo upadłego (reprezentant dłużnika albo upadłego lub przedstawiciel dłużnika albo upadłego);
 - **6)** dla spółki europejskiej, europejskiego zgrupowania interesów gospodarczych i spółdzielni europejskiej – wzmiankę o złożeniu planu przeniesienia siedziby, a w przypadku wykreślenia z uwagi na zmianę siedziby – informację o państwie, do którego przeniesiono siedzibę, i rejestrze, do którego wpisano podmiot.
 
-1a. Po uzyskaniu informacji o otwarciu likwidacji przedsiębiorcy zagranicznego sąd rejestrowy przekazuje tę informację ministrowi właściwemu do spraw gospodarki niezwłocznie, nie później niż w terminie 7 dni roboczych od dnia zgłoszenia tej informacji przez tego przedsiębiorcę, chyba że informacja ta została zamieszczona w Rejestrze na podstawie art. 20 ust. 1h.
+1a. Po uzyskaniu informacji o otwarciu likwidacji przedsiębiorcy zagranicznego sąd rejestrowy przekazuje tę informację ministrowi właściwemu do spraw gospodarki niezwłocznie, niepóźniej niż w terminie 7 dni roboczych od dnia zgłoszenia tej informacji przez tego przedsiębiorcę, chyba że informacja ta została zamieszczona w Rejestrze na podstawie art. 20 ust. 1h.
 
 2. W przypadku oddziałów przedsiębiorców zagranicznych, głównych oddziałów zagranicznych zakładów ubezpieczeń oraz głównych oddziałów zagranicznych zakładów reasekuracji działających na terytorium Rzeczypospolitej Polskiej dane, o których mowa w ust. 1, zamieszcza się co do oddziałów i odpowiednio przedsiębiorców zagranicznych, zagranicznych zakładów ubezpieczeń lub zagranicznych zakładów reasekuracji.
 
@@ -1010,7 +1007,7 @@ source: pdf
 
 **Art. 49a.**
 
-1. Do rejestru stowarzyszeń, innych organizacji społecznych i zawodowych, fundacji oraz samodzielnych publicznych zakładów opieki zdrowotnej wpisuje się także organizacje pożytku publicznego, jeżeli nie mają, z innego tytułu, obowiązku dokonania wpisu do Krajowego Rejestru Sądowego po spełnieniu wymagań, o których mowa w art. 20 lub art. 21 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2024 r. poz. 1491, 1761 i 1940).
+1. Do rejestru stowarzyszeń, innych organizacji społecznych i zawodowych, fundacji oraz samodzielnych publicznych zakładów opieki zdrowotnej wpisuje się także organizacje pożytku publicznego, jeżeli nie mają, z innego tytułu, obowiązku dokonania wpisu do Krajowego Rejestru Sądowego po spełnieniu wymagań, o których mowa w art. 20 lub art. 21 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2025 r. poz. 1338 oraz z 2026 r. poz. 1040).
 
 2. Z wpisem, o którym mowa w ust. 1, nie wiąże się nabycie osobowości prawnej przez taką organizację, a w dziale 1 rejestru stowarzyszeń, innych organizacji społecznych i zawodowych, fundacji oraz samodzielnych publicznych zakładów opieki zdrowotnej ujawnia się informację, że organizacja pożytku publicznego nie posiada osobowości prawnej.
 

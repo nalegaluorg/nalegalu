@@ -24,8 +24,23 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2023-07-07 |
 | Data wydania | 2023-08-24 |
-| Ostatnia zmiana | 2025-12-01 |
+| Ostatnia zmiana | 2026-09-10 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230001688) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/1688/text.pdf) |
+
+b) dodaje się ust. 3 w brzmieniu: „3. Przez zgodność planu miejscowego z planem ogólnym rozumie się:
+1) ustalenie w planie miejscowym:
+a) przeznaczenia terenu zgodnego z profilem funkcjonalnym strefy planistycznej obejmującej teren,
+b) sposobu zagospodarowania i zabudowy terenów w zakresie: – minimalnego udziału powierzchni biologicznie czynnej nie mniejszego niż minimalny udział powierzchni biologicznie czynnej określony dla strefy planistycznej obejmującej teren, a w przypadku terenu położonego w obszarze zabudowy śródmiejskiej – nie mniejszego niż 2/3 minimalnego udziału powierzchni biologicznie czynnej określonego dla strefy planistycznej obejmującej teren, – maksymalnej nadziemnej intensywności zabudowy nie większej niż maksymalna nadziemna intensywność zabudowy określona dla strefy planistycznej obejmującej teren, – maksymalnego udziału powierzchni zabudowy nie większego niż maksymalny udział powierzchni zabudowy określony dla strefy planistycznej obejmującej teren;
+2) spełnienie wymogu, o którym mowa w art. 13f ust. 4.”;
+21) art. 23 otrzymuje brzmienie: „Art. 23. Podmioty, o których mowa w art. 13i ust. 3 pkt 5 oraz art. 17 pkt 6, w zakresie swojej właściwości rzeczowej i miejscowej są obowiązane do współpracy przy sporządzaniu odpowiednio projektu planu ogólnego albo projektu planu miejscowego, polegającej na wyrażaniu opinii, składaniu wniosków oraz udostępnianiu informacji.”;
+22) w art. 24:
+a) ust. 1 otrzymuje brzmienie: „1. Podmioty, o których mowa w art. 13i ust. 3 pkt 5 oraz art. 17 pkt 6, w zakresie swojej właściwości rzeczowej lub miejscowej, opiniują i uzgadniają, na swój koszt, odpowiednio projekt planu ogólnego albo projekt planu miejscowego. Uzgodnień dokonuje się w trybie art. 106 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2023 r. poz. 775 i 803), zwanej dalej „Kodeksem postępowania administracyjnego”, przy czym uzgodnienia projektu planu ogólnego albo projektu planu miejscowego z dyrektorem regionalnego zarządu gospodarki wodnej Państwowego Gospodarstwa Wodnego Wody Polskie w zakresie dotyczącym zabudowy i zagospodarowania terenu położonego na obszarach szczególnego zagrożenia powodzią dokonuje się w drodze decyzji, o której mowa w art. 166 ust. 5 ustawy z dnia 20 lipca 2017 r. – Prawo wodne (Dz. U.
+z 2023 r. poz. 1478 i 1688).”,
+b) po ust. 1 dodaje się ust. 1a w brzmieniu: „1a. Uzgodnieniu nie podlega uzasadnienie projektu planu ogólnego albo projektu planu miejscowego.”,
+c) ust. 2 otrzymuje brzmienie: „2. Wójt, burmistrz albo prezydent miasta może uznać za uzgodniony projekt planu ogólnego albo projekt planu miejscowego, w przypadku gdy podmioty, o których mowa w art. 13i ust. 3 pkt 5 lit. b oraz art. 17 pkt 6 lit. b, nie określą warunków na jakich to uzgodnienie może nastąpić.”;
+23) w art. 25 ust. 1 otrzymuje brzmienie: „1. Wójt, burmistrz albo prezydent miasta ustala termin dokonania uzgodnień albo przedstawienia opinii przez podmioty, o których mowa w art. 13i ust. 3 pkt 5 oraz w art. 17 pkt 6, nie krótszy niż 14 dni i nie dłuższy niż 30 dni od dnia wystąpienia o uzgodnienie albo przedstawienie opinii.”;
+24) użyty w art. 26 w ust. 1 i 2, w art. 27, w art. 28 w ust. 1, w art. 30 w ust. 1a dwukrotnie, w art. 32 w ust. 2 w zdaniu drugim oraz w art. 37j w ust. 5 wyraz „studium” zastępuje się wyrazami „planu ogólnego”;
+25) po art. 27 dodaje się art. 27a i art. 27b w brzmieniu: „Art. 27a. Plan miejscowy albo jego zmiana może być sporządzany w trakcie sporządzania planu ogólnego albo jego zmiany. W takim przypadku uchwalenie planu miejscowego albo jego zmiany może nastąpić najwcześniej po upływie terminu na wydanie przez wojewodę rozstrzygnięcia nadzorczego dotyczącego uchwały w sprawie planu ogólnego albo jego zmiany.
 
 **Art. 1.** W ustawie z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym (Dz. U. z 2023 r. poz. 977, 1506 i 1597) wprowadza się następujące zmiany:
 
@@ -35,8 +50,8 @@ source: pdf
 - **15)** potrzeby związane z kształtowaniem rolniczej przestrzeni produkcyjnej i rozwoju produkcji rolniczej.”,
     - **b)** w ust. 4 wprowadzenie do wyliczenia otrzymuje brzmienie: „W przypadku sytuowania nowej zabudowy, uwzględnienie wymagań ładu przestrzennego, walorów przyrodniczych przestrzeni, efektywnego gospodarowania przestrzenią oraz walorów ekonomicznych przestrzeni następuje poprzez:”;
 
-- **2)** w art. 2:
-    - **a)** po pkt 5 dodaje się pkt 5a w brzmieniu: „5a) „inwestycji uzupełniającej” – należy przez to rozumieć inwestycję w zakresie budowy, zmiany sposobu użytkowania lub przebudowy sieci uzbrojenia terenu w rozumieniu art. 2 pkt 11 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2021 r. poz. 1990, z 2022 r. poz. 1846 i 2185 oraz z 2023 r. poz. 803, 1615 i 1688), dróg publicznych, linii kolejowych, obiektów infrastruktury publicznego transportu zbiorowego, obiektów działalności kulturalnej, obiektów opieki nad dziećmi do lat 3, przedszkoli, szkół, placówek wsparcia dziennego, placówek opieki zdrowotnej, obiektów, w których prowadzona jest działalność z zakresu pomocy społecznej, obiektów służących działalności pożytku publicznego, obiektów sportu i rekreacji, obszarów zieleni publicznej, obiektów budowlanych przeznaczonych na działalność handlową lub usługową – o ile służą obsłudze inwestycji głównej;”,
+- **2)** w art. 2: poz. 1990, z 2022 r. poz. 1846 i 2185 oraz z 2023 r. poz. 803, 1615 i 1688), dróg publicznych, linii kolejowych, obiektów infrastruktury publicznego transportu zbiorowego, obiektów działalności kulturalnej, obiektów opieki nad dziećmi do lat 3, przedszkoli, szkół, placówek wsparcia dziennego, placówek opieki zdrowotnej, obiektów, w których prowadzona jest działalność z zakresu pomocy społecznej, obiektów służących działalności pożytku publicznego, obiektów sportu i rekreacji, obszarów zieleni publicznej, obiektów budowlanych przeznaczonych na działalność handlową lub usługową – o ile służą obsłudze inwestycji głównej;”,
+    - **a)** po pkt 5 dodaje się pkt 5a w brzmieniu: „5a) „inwestycji uzupełniającej” – należy przez to rozumieć inwestycję w zakresie budowy, zmiany sposobu użytkowania lub przebudowy sieci uzbrojenia terenu w rozumieniu art. 2 pkt 11 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2021 r.
     - **b)** uchyla się pkt 6,
     - **c)** w pkt 11 skreśla się wyrazy „(Dz. U. z 2021 r. poz. 1990)”,
     - **d)** w pkt 15 wyrazy „dokumentów planistycznych” zastępuje się wyrazami „aktów planowania przestrzennego”,
@@ -113,7 +128,7 @@ source: pdf
 - **2)** z poszanowaniem jawności i sprawności postępowania w sprawie sporządzania aktów planowania przestrzennego;
 - **3)** z użyciem opracowanych w niespecjalistycznym języku informacji o sporządzanych aktach planowania przestrzennego, w szczególności wyjaśniających konsekwencje sporządzanych aktów planowania przestrzennego.
 
-**Art. 8f.** Minister właściwy do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa na wniosek interesariusza, w zakresie określonym we wniosku, od dnia następującego po dniu otrzymania wniosku do dnia następującego po dniu otrzymania rezygnacji przekazuje interesariuszowi za pomocą poczty elektronicznej informacje o każdorazowym udostępnieniu w Rejestrze Urbanistycznym, zwanym dalej „Rejestrem”, danych lub informacji, o których mowa w art. 67h.
+**Art. 8f.** Minister właściwy do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa na wniosek interesariusza, w zakresie określonym we wniosku, od dnia następującego po dniu otrzymania wniosku do dnia następującego po dniu otrzymania rezygnacji, ale niedłużej niż przez rok, przekazuje interesariuszowi za pomocą poczty elektronicznej informacje o udostępnieniu w Rejestrze Urbanistycznym, zwanym dalej „Rejestrem”, danych lub informacji, o których mowa w art. 67h.
 
 **Art. 8g.**
 
@@ -226,7 +241,7 @@ source: pdf
 
 - **1)** politykę przestrzenną gminy określoną w strategii rozwoju gminy lub strategii rozwoju ponadlokalnego;
 - **2)** ustalenia planu zagospodarowania przestrzennego województwa;
-- **3)** znajdujące się na obszarze gminy:
+- **3)** znajdujące się na obszarze gminy: z 2022 r. poz. 840 oraz z 2023 r. poz. 951 i 1688), lub ujęte w wojewódzkiej lub gminnej ewidencji zabytków oraz dobra kultury współczesnej,
     - **a)** formy ochrony przyrody oraz ich otuliny,
     - **b)** obszary szczególnego zagrożenia powodzią, wały przeciwpowodziowe oraz pasy o szerokości 50 m od stopy wału,
     - **c)** obszary gruntów zmeliorowanych,
@@ -236,7 +251,7 @@ source: pdf
     - **g)** tereny górnicze i obszary górnicze wraz z filarami ochronnymi,
     - **h)** udokumentowane złoża kopalin, kompleksy podziemnego składowania dwutlenku węgla i podziemne bezzbiornikowe magazyny substancji,
     - **i)** obszary uzdrowisk oraz obszary ochrony uzdrowiskowej,
-    - **j)** zabytki objęte formami ochrony, o których mowa w ustawie z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami (Dz. U. z 2022 r. poz. 840 oraz z 2023 r. poz. 951 i 1688), lub ujęte w wojewódzkiej lub gminnej ewidencji zabytków oraz dobra kultury współczesnej,
+    - **j)** zabytki objęte formami ochrony, o których mowa w ustawie z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami (Dz. U.
     - **k)** obszary pomników zagłady i ich strefy ochronne,
     - **l)** tereny zamknięte i ich strefy ochronne,
     - **m)** obszary ograniczonego użytkowania,
@@ -367,8 +382,8 @@ source: pdf
 - **2)** zawiadamia o podjęciu uchwały o przystąpieniu do sporządzania planu ogólnego instytucje i organy właściwe do uzgadniania i opiniowania projektu planu ogólnego, określając termin składania wniosków do projektu planu ogólnego, nie krótszy jednak niż 21 dni od dnia zawiadomienia;
 - **3)** sporządza projekt planu ogólnego wraz z uzasadnieniem oraz prognozą oddziaływania na środowisko, o ile jest wymagana;
 - **4)** udostępnia w Rejestrze projekt planu ogólnego wraz z uzasadnieniem i prognozą oddziaływania na środowisko, o ile jest wymagana;
-- **5)** występuje o:
-    - **a)** opinie o projekcie planu ogólnego do: – gminnej lub innej właściwej, w rozumieniu art. 8, komisji urbanistyczno-architektonicznej, – wójtów, burmistrzów albo prezydentów miast gmin sąsiednich, – zarządu związku metropolitalnego, jeżeli gmina jest członkiem tego związku, – regionalnego dyrektora ochrony środowiska, jeżeli odstąpiono od przeprowadzenia strategicznej oceny oddziaływania na środowisko, – ministra właściwego do spraw zdrowia w zakresie zagospodarowania obszarów uzdrowisk oraz obszarów ochrony uzdrowiskowej, – marszałka województwa w odniesieniu do udokumentowanych złóż kopalin innych niż wymienione w art. 10 ust. 1 ustawy z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze (Dz. U. z 2023 r. poz. 633 i 1688) i wód podziemnych, – starosty jako właściwego organu ochrony środowiska w zakresie terenów zagrożonych ruchami masowymi ziemi oraz terenów, na których występują te ruchy, – właściwego państwowego wojewódzkiego inspektora sanitarnego, – właściwego organu Państwowej Straży Pożarnej i wojewódzkiego inspektora ochrony środowiska w zakresie zagospodarowania terenów w sąsiedztwie zakładów o zwiększonym lub dużym ryzyku wystąpienia poważnej awarii przemysłowej, w przypadku gdy sposób zagospodarowania terenów zwiększa ryzyko lub skutki poważnych awarii przemysłowych, oraz zmian, o których mowa w art. 250 ust. 5 i 7 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska, w istniejących zakładach o zwiększonym lub dużym ryzyku wystąpienia poważnej awarii przemysłowej, – właściwych zarządców infrastruktury kolejowej, – Prezesa Państwowej Agencji Atomistyki w zakresie lokalizacji obiektów jądrowych i składowisk odpadów promieniotwórczych – w przypadku projektów planów ogólnych obejmujących obszary, na których zlokalizowano obiekty jądrowe lub składowiska odpadów promieniotwórczych, – Spółki Celowej, o której mowa w art. 2 pkt 10 ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym (Dz. U. z 2023 r. poz. 892 i 1113), w zakresie dotyczącym lokalizacji Inwestycji i Inwestycji Towarzyszących oraz obszaru otoczenia CPK, o których mowa w tej ustawie, – właściwego terytorialnie nadleśniczego, – operatora systemu przesyłowego elektroenergetycznego w zakresie sposobu zagospodarowania gruntów leżących w odległości nie większej niż: – – 25 m od osi napowietrznej linii elektroenergetycznej najwyższych napięć, w przypadku gdy napięcie znamionowe tej linii elektroenergetycznej wynosi 220 kV, – – 40 m od osi napowietrznej linii elektroenergetycznej najwyższych napięć, w przypadku gdy napięcie znamionowe tej linii elektroenergetycznej przekracza 220 kV, lecz jest nie większe niż 400 kV, – – 70 m od osi napowietrznej linii elektroenergetycznej najwyższych napięć, w przypadku gdy napięcie znamionowe tej linii elektroenergetycznej przekracza 400 kV, – – 25 m od osi linii kablowej HVDC 450 kV oraz żyły powrotnej, – operatora systemu przesyłowego gazowego w zakresie terenów leżących w odległości nie większej niż: – – 65 m od osi gazociągu wysokiego ciśnienia o średnicy mniejszej niż 500 mm lub równej 500 mm, – – 100 m od osi gazociągu wysokiego ciśnienia o średnicy większej niż 500 mm, – operatora systemu dystrybucyjnego gazowego w zakresie terenów leżących w odległości nie większej niż: – – 65 m od osi gazociągu wysokiego ciśnienia o średnicy mniejszej niż 500 mm lub równej 500 mm, – – 100 m od osi gazociągu wysokiego ciśnienia o średnicy większej niż 500 mm, – – 35 m od osi gazociągu podwyższonego średniego ciśnienia o średnicy mniejszej niż 500 mm lub równej 500 mm, – – 50 m od osi gazociągu podwyższonego średniego ciśnienia o średnicy większej niż 500 mm, – podmiotu zajmującego się transportem ropy naftowej lub produktów naftowych rurociągami przesyłowymi dalekosiężnymi w zakresie terenów leżących w odległości nie większej niż 20 m od osi istniejącego rurociągu przesyłowego dalekosiężnego służącego do transportu ropy naftowej lub produktów naftowych, – ministra właściwego do spraw rozwoju wsi w zakresie kształtowania rolniczej przestrzeni produkcyjnej i rozwoju produkcji rolniczej,
+- **5)** występuje o: z 2023 r. poz. 633 i 1688) i wód podziemnych, – starosty jako właściwego organu ochrony środowiska w zakresie terenów zagrożonych ruchami masowymi ziemi oraz terenów, na których występują te ruchy, – właściwego państwowego wojewódzkiego inspektora sanitarnego, – właściwego organu Państwowej Straży Pożarnej i wojewódzkiego inspektora ochrony środowiska w zakresie zagospodarowania terenów w sąsiedztwie zakładów o zwiększonym lub dużym ryzyku wystąpienia poważnej awarii przemysłowej, w przypadku gdy sposób zagospodarowania terenów zwiększa ryzyko lub skutki poważnych awarii przemysłowych, oraz zmian, o których mowa w art. 250 ust. 5 i 7 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska, w istniejących zakładach o zwiększonym lub dużym ryzyku wystąpienia poważnej awarii przemysłowej, – właściwych zarządców infrastruktury kolejowej, – Prezesa Państwowej Agencji Atomistyki w zakresie lokalizacji obiektów jądrowych i składowisk odpadów promieniotwórczych – w przypadku projektów planów ogólnych obejmujących obszary, na których zlokalizowano obiekty jądrowe lub składowiska odpadów promieniotwórczych, – Spółki Celowej, o której mowa w art. 2 pkt 10 ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym (Dz. U. z 2023 r. poz. 892 i 1113), w zakresie dotyczącym lokalizacji Inwestycji i Inwestycji Towarzyszących oraz obszaru otoczenia CPK, o których mowa w tej ustawie, – właściwego terytorialnie nadleśniczego, – operatora systemu przesyłowego elektroenergetycznego w zakresie sposobu zagospodarowania gruntów leżących w odległości nie większej niż: – – 25 m od osi napowietrznej linii elektroenergetycznej najwyższych napięć, w przypadku gdy napięcie znamionowe tej linii elektroenergetycznej wynosi 220 kV, – – 40 m od osi napowietrznej linii elektroenergetycznej najwyższych napięć, w przypadku gdy napięcie znamionowe tej linii elektroenergetycznej przekracza 220 kV, lecz jest nie większe niż 400 kV, – – 70 m od osi napowietrznej linii elektroenergetycznej najwyższych napięć, w przypadku gdy napięcie znamionowe tej linii elektroenergetycznej przekracza 400 kV, – – 25 m od osi linii kablowej HVDC 450 kV oraz żyły powrotnej, – operatora systemu przesyłowego gazowego w zakresie terenów leżących w odległości nie większej niż: – – 65 m od osi gazociągu wysokiego ciśnienia o średnicy mniejszej niż 500 mm lub równej 500 mm, – – 100 m od osi gazociągu wysokiego ciśnienia o średnicy większej niż 500 mm, – operatora systemu dystrybucyjnego gazowego w zakresie terenów leżących w odległości nie większej niż: – – 65 m od osi gazociągu wysokiego ciśnienia o średnicy mniejszej niż 500 mm lub równej 500 mm, – – 100 m od osi gazociągu wysokiego ciśnienia o średnicy większej niż 500 mm, – – 35 m od osi gazociągu podwyższonego średniego ciśnienia o średnicy mniejszej niż 500 mm lub równej 500 mm, – – 50 m od osi gazociągu podwyższonego średniego ciśnienia o średnicy większej niż 500 mm, – podmiotu zajmującego się transportem ropy naftowej lub produktów naftowych rurociągami przesyłowymi dalekosiężnymi w zakresie terenów leżących w odległości nie większej niż 20 m od osi istniejącego rurociągu przesyłowego dalekosiężnego służącego do transportu ropy naftowej lub produktów naftowych, – ministra właściwego do spraw rozwoju wsi w zakresie kształtowania rolniczej przestrzeni produkcyjnej i rozwoju produkcji rolniczej,
+    - **a)** opinie o projekcie planu ogólnego do: – gminnej lub innej właściwej, w rozumieniu art. 8, komisji urbanistyczno-architektonicznej, – wójtów, burmistrzów albo prezydentów miast gmin sąsiednich, – zarządu związku metropolitalnego, jeżeli gmina jest członkiem tego związku, – regionalnego dyrektora ochrony środowiska, jeżeli odstąpiono od przeprowadzenia strategicznej oceny oddziaływania na środowisko, – ministra właściwego do spraw zdrowia w zakresie zagospodarowania obszarów uzdrowisk oraz obszarów ochrony uzdrowiskowej, – marszałka województwa w odniesieniu do udokumentowanych złóż kopalin innych niż wymienione w art. 10 ust. 1 ustawy z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze (Dz. U.
     - **b)** uzgodnienie projektu planu ogólnego z: – wojewodą, zarządem województwa, zarządem powiatu w zakresie odpowiednich zadań rządowych i samorządowych, – zarządem województwa w zakresie uwzględnienia rekomendacji i wniosków zawartych w audycie krajobrazowym oraz ustaleń zawartych w planie zagospodarowania przestrzennego województwa, – dyrektorem parku narodowego w zakresie ustaleń mogących mieć wpływ na ochronę przyrody parku narodowego, w części dotyczącej parku narodowego i jego otuliny, – regionalnym dyrektorem ochrony środowiska w zakresie ustaleń mogących: – – mieć negatywny wpływ na cele ochrony rezerwatu przyrody w części dotyczącej rezerwatu przyrody i jego otuliny, – – mieć negatywny wpływ na ochronę przyrody parku krajobrazowego w części dotyczącej parku krajobrazowego i jego otuliny, – – mieć negatywny wpływ na ochronę przyrody obszaru chronionego krajobrazu w części dotyczącej obszaru chronionego krajobrazu, – – znacząco negatywnie oddziaływać na obszar Natura 2000, w części dotyczącej istniejącego lub projektowanego obszaru Natura 2000, – dyrektorem regionalnego zarządu gospodarki wodnej Państwowego Gospodarstwa Wodnego Wody Polskie w zakresie dotyczącym zabudowy i zagospodarowania terenu położonego na obszarach szczególnego zagrożenia powodzią, – właściwym wojewódzkim konserwatorem zabytków w odniesieniu do wskaźników i parametrów zabudowy i zagospodarowania terenu, o których mowa w art. 13e ust. 2 i 3, w zakresie ochrony zabytków i opieki nad zabytkami, – ministrem właściwym do spraw środowiska w odniesieniu do udokumentowanych złóż kopalin wymienionych w art. 10 ust. 1 ustawy z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze, – właściwym organem nadzoru górniczego w zakresie zagospodarowania terenów górniczych, – właściwymi organami wojskowymi, ochrony granic oraz bezpieczeństwa państwa, – właściwymi zarządcami dróg w zakresie ustaleń dotyczących realizacji inwestycji drogowych, – dyrektorem właściwego urzędu morskiego w zakresie pasa technicznego, pasa ochronnego oraz morskich portów i przystani, – Prezesem Urzędu Transportu Kolejowego, jeżeli sposób zagospodarowania linii kolejowej o znaczeniu państwowym oraz gruntów w jej sąsiedztwie lub zmiana tego sposobu mogą mieć wpływ na bezpieczeństwo ruchu kolejowego lub rozwój sieci kolejowych, – właściwymi organami w zakresie ustalonym w art. 86 ust. 7 i art. 87 ust. 1 ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze (Dz. U. z 2022 r. poz. 1235, z późn. zm. );
 
 - **6)** wprowadza zmiany do projektu planu ogólnego wynikające z:
@@ -429,8 +444,8 @@ source: pdf
     - **b)** na użytkach rolnych klasy IV, o mocy zainstalowanej elektrycznej większej niż 150 kW lub wykorzystywanych do prowadzenia działalności gospodarczej w zakresie wytwarzania energii elektrycznej,
     - **c)** na gruntach innych niż wskazane w lit. a i b, o mocy zainstalowanej elektrycznej większej niż 1000 kW – następuje na podstawie planu miejscowego.”;
 
-- **15)** w art. 15:
-    - **a)** w ust. 1 wprowadzenie do wyliczenia otrzymuje brzmienie: „Wójt, burmistrz albo prezydent miasta sporządza projekt planu miejscowego, zawierający część tekstową i część graficzną, wraz z uzasadnieniem, uwzględniając politykę przestrzenną gminy określoną w strategii rozwoju gminy lub strategii rozwoju ponadlokalnego. W uzasadnieniu przedstawia się w szczególności:”,
+- **15)** w art. 15: W uzasadnieniu przedstawia się w szczególności:”,
+    - **a)** w ust. 1 wprowadzenie do wyliczenia otrzymuje brzmienie: „Wójt, burmistrz albo prezydent miasta sporządza projekt planu miejscowego, zawierający część tekstową i część graficzną, wraz z uzasadnieniem, uwzględniając politykę przestrzenną gminy określoną w strategii rozwoju gminy lub strategii rozwoju ponadlokalnego.
     - **b)** w ust. 2 pkt 6 otrzymuje brzmienie: „6) zasady kształtowania zabudowy oraz wskaźniki zagospodarowania terenu, maksymalną i minimalną nadziemną intensywność zabudowy, minimalny udział powierzchni biologicznie czynnej, maksymalny udział powierzchni zabudowy, maksymalną wysokość zabudowy, minimalną liczbę i sposób realizacji miejsc do parkowania, w tym miejsc przeznaczonych do parkowania pojazdów zaopatrzonych w kartę parkingową, oraz linie zabudowy i gabaryty obiektów;”,
     - **c)** ust. 2a otrzymuje brzmienie: „2a. Plan miejscowy przewidujący lokalizację obiektu handlu wielkopowierzchniowego sporządza się dla terenu położonego na obszarze obejmującym co najmniej obszar, na którym powinny nastąpić zmiany w strukturze funkcjonalno-przestrzennej w wyniku realizacji tego obiektu.”,
     - **d)** po ust. 2a dodaje się ust. 2b w brzmieniu: „2b. Plan miejscowy przewidujący lokalizację nowego lub rozszerzenie istniejącego cmentarza sporządza się co najmniej dla obszaru obejmującego strefę ochronną, związaną z ograniczeniami w zabudowie oraz zagospodarowaniu i użytkowaniu terenu w sąsiedztwie cmentarza.”,
@@ -440,8 +455,8 @@ source: pdf
 - **13)** linie zabudowy dla kondygnacji podziemnych.”,
     - **f)** ust. 4 otrzymuje brzmienie: „4. Plan miejscowy przewidujący możliwość lokalizacji budynków umożliwia również lokalizację zamontowanych na budynku instalacji odnawialnych źródeł energii wykorzystujących do wytwarzania energii wyłącznie energię promieniowania słonecznego oraz mikroinstalacji w rozumieniu art. 2 pkt 19 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii (Dz. U. z 2023 r. poz. 1436, 1597 i 1681), również w przypadku innego przeznaczenia terenu niż produkcyjne, chyba że ustalenia planu miejscowego zakazują lokalizacji takich instalacji.”;
 
-- **16)** w art. 16:
-    - **a)** po ust. 1 dodaje się ust. 1a w brzmieniu: „1a. W przypadku gdy granica lub ustalenia planu miejscowego, o których mowa w art. 15 ust. 2 i 3, mają wspólny przebieg z granicą obiektów przestrzennych w rozumieniu ustawy z dnia 4 marca 2010 r. o infrastrukturze informacji przestrzennej pochodzących z bazy danych, o której mowa w art. 4 ust. 1a pkt 2 lub 4 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, lub pochodzących ze zbiorów danych przestrzennych zgłoszonych do ewidencji zbiorów oraz usług danych przestrzennych, o której mowa w art. 13 ust. 2 ustawy z dnia 4 marca 2010 r. o infrastrukturze informacji przestrzennej, wyznacza się je z wykorzystaniem geometrii tych obiektów przestrzennych.”,
+- **16)** w art. 16: o infrastrukturze informacji przestrzennej pochodzących z bazy danych, o której mowa w art. 4 ust. 1a pkt 2 lub 4 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, lub pochodzących ze zbiorów danych przestrzennych zgłoszonych do ewidencji zbiorów oraz usług danych przestrzennych, o której mowa w art. 13 ust. 2 ustawy z dnia 4 marca 2010 r. o infrastrukturze informacji przestrzennej, wyznacza się je z wykorzystaniem geometrii tych obiektów przestrzennych.”,
+    - **a)** po ust. 1 dodaje się ust. 1a w brzmieniu: „1a. W przypadku gdy granica lub ustalenia planu miejscowego, o których mowa w art. 15 ust. 2 i 3, mają wspólny przebieg z granicą obiektów przestrzennych w rozumieniu ustawy z dnia 4 marca 2010 r.
     - **b)** ust. 2 otrzymuje brzmienie: „2. Minister właściwy do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa określi, w drodze rozporządzenia, sposób przygotowania projektu planu miejscowego w części tekstowej i graficznej, określając skale, klasy przeznaczenia terenu, stosowane oznaczenia, nazewnictwo, standardy, sposób prezentacji graficznej danych przestrzennych oraz sposób dokumentowania prac planistycznych w zakresie planu miejscowego, uwzględniając potrzeby kształtowania ładu przestrzennego, w tym przeciwdziałania powstawaniu konfliktów przestrzennych i rozpraszaniu zabudowy oraz możliwość dokonania oceny prawidłowości prac planistycznych.”;
 
 - **17)** w art. 17:
@@ -468,23 +483,9 @@ source: pdf
 - **18)** uchyla się art. 17a i art. 18;
 - **19)** w art. 19 ust. 1 otrzymuje brzmienie: „1. Jeżeli rada gminy stwierdzi konieczność dokonania zmian w przedstawionym do uchwalenia projekcie planu miejscowego, w tym także w wyniku uwzględnienia uwag do projektu planu miejscowego wymagających ponowienia uzgodnień, czynności, o których mowa w art. 17 pkt 5a, pkt 6 lit. b, pkt 9 lit. b, pkt 13c i 14, ponawia się w zakresie niezbędnym do dokonania tych zmian.”;
 - **20)** w art. 20:
-    - **a)** ust. 1 otrzymuje brzmienie: „1. Plan miejscowy uchwala rada gminy po stwierdzeniu zgodności z ustaleniami planu ogólnego, rozstrzygając jednocześnie o sposobie realizacji zapisanych w planie miejscowym inwestycji z zakresu infrastruktury technicznej, które należą do zadań własnych gminy, oraz zasadach ich finansowania, zgodnie z przepisami o finansach publicznych. Część tekstowa planu miejscowego stanowi treść uchwały w sprawie uchwalenia planu miejscowego, a część graficzna oraz wymagane rozstrzygnięcia stanowią załączniki do tej uchwały.”,
-    - **b)** dodaje się ust. 3 w brzmieniu: „3. Przez zgodność planu miejscowego z planem ogólnym rozumie się:
+    - **a)** ust. 1 otrzymuje brzmienie: „1. Plan miejscowy uchwala rada gminy po stwierdzeniu zgodności z ustaleniami planu ogólnego, rozstrzygając jednocześnie o sposobie realizacji zapisanych w planie miejscowym inwestycji z zakresu infrastruktury technicznej, które należą do zadań własnych gminy, oraz zasadach ich finansowania, zgodnie z przepisami o finansach publicznych.
 
-- **1)** ustalenie w planie miejscowym:
-    - **a)** przeznaczenia terenu zgodnego z profilem funkcjonalnym strefy planistycznej obejmującej teren,
-    - **b)** sposobu zagospodarowania i zabudowy terenów w zakresie: – minimalnego udziału powierzchni biologicznie czynnej nie mniejszego niż minimalny udział powierzchni biologicznie czynnej określony dla strefy planistycznej obejmującej teren, a w przypadku terenu położonego w obszarze zabudowy śródmiejskiej – nie mniejszego niż 2/3 minimalnego udziału powierzchni biologicznie czynnej określonego dla strefy planistycznej obejmującej teren, – maksymalnej nadziemnej intensywności zabudowy nie większej niż maksymalna nadziemna intensywność zabudowy określona dla strefy planistycznej obejmującej teren, – maksymalnego udziału powierzchni zabudowy nie większego niż maksymalny udział powierzchni zabudowy określony dla strefy planistycznej obejmującej teren;
-
-- **2)** spełnienie wymogu, o którym mowa w art. 13f ust. 4.”;
-- **21)** art. 23 otrzymuje brzmienie: „Art. 23. Podmioty, o których mowa w art. 13i ust. 3 pkt 5 oraz art. 17 pkt 6, w zakresie swojej właściwości rzeczowej i miejscowej są obowiązane do współpracy przy sporządzaniu odpowiednio projektu planu ogólnego albo projektu planu miejscowego, polegającej na wyrażaniu opinii, składaniu wniosków oraz udostępnianiu informacji.”;
-- **22)** w art. 24:
-    - **a)** ust. 1 otrzymuje brzmienie: „1. Podmioty, o których mowa w art. 13i ust. 3 pkt 5 oraz art. 17 pkt 6, w zakresie swojej właściwości rzeczowej lub miejscowej, opiniują i uzgadniają, na swój koszt, odpowiednio projekt planu ogólnego albo projekt planu miejscowego. Uzgodnień dokonuje się w trybie art. 106 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2023 r. poz. 775 i 803), zwanej dalej „Kodeksem postępowania administracyjnego”, przy czym uzgodnienia projektu planu ogólnego albo projektu planu miejscowego z dyrektorem regionalnego zarządu gospodarki wodnej Państwowego Gospodarstwa Wodnego Wody Polskie w zakresie dotyczącym zabudowy i zagospodarowania terenu położonego na obszarach szczególnego zagrożenia powodzią dokonuje się w drodze decyzji, o której mowa w art. 166 ust. 5 ustawy z dnia 20 lipca 2017 r. – Prawo wodne (Dz. U. z 2023 r. poz. 1478 i 1688).”,
-    - **b)** po ust. 1 dodaje się ust. 1a w brzmieniu: „1a. Uzgodnieniu nie podlega uzasadnienie projektu planu ogólnego albo projektu planu miejscowego.”,
-    - **c)** ust. 2 otrzymuje brzmienie: „2. Wójt, burmistrz albo prezydent miasta może uznać za uzgodniony projekt planu ogólnego albo projekt planu miejscowego, w przypadku gdy podmioty, o których mowa w art. 13i ust. 3 pkt 5 lit. b oraz art. 17 pkt 6 lit. b, nie określą warunków na jakich to uzgodnienie może nastąpić.”;
-
-- **23)** w art. 25 ust. 1 otrzymuje brzmienie: „1. Wójt, burmistrz albo prezydent miasta ustala termin dokonania uzgodnień albo przedstawienia opinii przez podmioty, o których mowa w art. 13i ust. 3 pkt 5 oraz w art. 17 pkt 6, nie krótszy niż 14 dni i nie dłuższy niż 30 dni od dnia wystąpienia o uzgodnienie albo przedstawienie opinii.”;
-- **24)** użyty w art. 26 w ust. 1 i 2, w art. 27, w art. 28 w ust. 1, w art. 30 w ust. 1a dwukrotnie, w art. 32 w ust. 2 w zdaniu drugim oraz w art. 37j w ust. 5 wyraz „studium” zastępuje się wyrazami „planu ogólnego”;
-- **25)** po art. 27 dodaje się art. 27a i art. 27b w brzmieniu: „Art. 27a. Plan miejscowy albo jego zmiana może być sporządzany w trakcie sporządzania planu ogólnego albo jego zmiany. W takim przypadku uchwalenie planu miejscowego albo jego zmiany może nastąpić najwcześniej po upływie terminu na wydanie przez wojewodę rozstrzygnięcia nadzorczego dotyczącego uchwały w sprawie planu ogólnego albo jego zmiany.
+## Część tekstowa planu miejscowego stanowi treść uchwały w sprawie uchwalenia planu miejscowego, a część graficzna oraz wymagane rozstrzygnięcia stanowią załączniki do tej uchwały.”,
 
 **Art. 27b.**
 
@@ -629,7 +630,7 @@ source: pdf
 
 - **1)** prowadzi z inwestorem, a w przypadku, o którym mowa w art. 37ed ust. 5, również z osobą trzecią będącą właścicielem lub użytkownikiem wieczystym nieruchomości, na której ma być realizowana inwestycja uzupełniająca, negocjacje w zakresie treści projektu umowy urbanistycznej oraz projektu zintegrowanego planu inwestycyjnego;
 - **2)** wprowadza zmiany do projektu zintegrowanego planu inwestycyjnego, wraz z uzasadnieniem, sporządza prognozę oddziaływania na środowisko, o ile jest wymagana, oraz projekt umowy urbanistycznej, uwzględniając wynik negocjacji, o których mowa w pkt 1;
-- **3)** udostępnia w Rejestrze projekt zintegrowanego planu inwestycyjnego wraz z uzasadnieniem, projektem umowy urbanistycznej i prognozą oddziaływania na środowisko, o ile jest wymagana;
+- **3)** udostępnia w Rejestrze projekt zintegrowanego planu inwestycyjnego wraz z uzasadnieniem, projektem umowy urbanistycznej albo założeniami umowy urbanistycznej, o których mowa w pkt 2, i prognozą oddziaływania na środowisko, o ile jest wymagana;
 - **4)** jednocześnie:
     - **a)** występuje o opinie, o których mowa w art. 17 pkt 6 lit. a,
     - **b)** występuje o uzgodnienia, o których mowa w art. 17 pkt 6 lit. b,
@@ -707,8 +708,8 @@ source: pdf
 2. Wójt, burmistrz albo prezydent miasta może prowadzić jedno postępowanie w sprawie uchwalenia zintegrowanego planu inwestycyjnego na podstawie kilku oddzielnych wniosków. W takim przypadku jest zawierana jedna umowa urbanistyczna oraz jest podejmowana jedna uchwała w przedmiocie zintegrowanego planu inwestycyjnego.”;
 
 - **40)** w art. 37g w ust. 2 pkt 6 otrzymuje brzmienie: „6) zakres niezbędnych do wybudowania inwestycji uzupełniających lub lokali mieszkalnych – w przypadkach, o których mowa w art. 37i.”;
-- **41)** w art. 37i: poz. 1610 i 1615) w przypadku realizacji infrastruktury technicznej nie stosuje się.”,
-    - **a)** ust. 1 otrzymuje brzmienie: „1. W miejscowym planie rewitalizacji można określić, w odniesieniu do nieruchomości niezabudowanej, że warunkiem realizacji na niej inwestycji głównej jest zobowiązanie się inwestora do budowy na swój koszt i do nieodpłatnego przekazania na rzecz gminy inwestycji uzupełniających lub lokali mieszkalnych – w zakresie wskazanym w tym planie. Przepisu art. 49 § 2 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2023 r.
+- **41)** w art. 37i:
+    - **a)** ust. 1 otrzymuje brzmienie: „1. W miejscowym planie rewitalizacji można określić, w odniesieniu do nieruchomości niezabudowanej, że warunkiem realizacji na niej inwestycji głównej jest zobowiązanie się inwestora do budowy na swój koszt i do nieodpłatnego przekazania na rzecz gminy inwestycji uzupełniających lub lokali mieszkalnych – w zakresie wskazanym w tym planie. Przepisu art. 49 § 2 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2023 r. poz. 1610 i 1615) w przypadku realizacji infrastruktury technicznej nie stosuje się.”,
     - **b)** uchyla się ust. 3,
     - **c)** po ust. 5 dodaje się ust. 5a w brzmieniu: „5a. Do umowy urbanistycznej, o której mowa w ust. 5, stosuje się odpowiednio przepisy art. 37ed ust. 5, 6, 9 i 10.”,
     - **d)** uchyla się ust. 6;
@@ -718,7 +719,9 @@ source: pdf
 
 2. Ilekroć w przepisach ustawy albo przepisach odrębnych jest mowa o miejscowym planie zagospodarowania przestrzennego, planie miejscowym lub planach zagospodarowania przestrzennego, należy przez to rozumieć również zintegrowany plan inwestycyjny i miejscowy plan rewitalizacji.”;
 
-- **44)** po art. 37n dodaje się art. 37na w brzmieniu: „Art. 37na. 1. Rada Ministrów może wystąpić do wojewody o wydanie zarządzenia w sprawie planu miejscowego dla inwestycji o szczególnym znaczeniu dla ochrony podstawowych interesów bezpieczeństwa Państwa lub gospodarki narodowej, o planowanych kosztach inwestycji wynoszących co najmniej 500 mln zł oraz liczbie nowych miejsc pracy wynoszącej co najmniej 50.
+- **44)** po art. 37n dodaje się art. 37na w brzmieniu: „Art. 37na. 1. Rada Ministrów może wystąpić do wojewody o wydanie zarządzenia w sprawie planu miejscowego dla inwestycji o szczególnym znaczeniu dla ochrony podstawowych interesów bezpieczeństwa Państwa lub gospodarki narodowej, o planowanych kosztach inwestycji wynoszących co najmniej 500 mln zł oraz liczbie nowych miejsc pracy wynoszącej co najmniej
+
+50.
 
 2. Po wystąpieniu, o którym mowa w ust. 1, wojewoda:
 
@@ -855,7 +858,7 @@ source: pdf
 - **7)** minimalnej liczby miejsc do parkowania.”;
 - **56)** po art. 61 dodaje się art. 61a w brzmieniu: „Art. 61a. W przypadku wywłaszczenia nieruchomości lub jej części do decyzji o warunkach zabudowy dotyczącej odtworzenia obiektu budowlanego o wymiarach i funkcji obiektu wywłaszczonego, na nieruchomości sąsiedniej lub części nieruchomości, która nie została wywłaszczona, nie stosuje się przepisu art. 61 ust. 1 pkt 1a, a warunki i szczegółowe zasady zagospodarowania terenu oraz jego zabudowy określone w tej decyzji nie muszą być zgodne z planem ogólnym.”;
 - **57)** w art. 63 w ust. 5 dodaje się zdanie trzecie w brzmieniu: „W przypadku decyzji wydanej dla zabudowy, o której mowa w art. 61 ust. 4, może ona zostać przeniesiona na rzecz innej osoby z zastrzeżeniem, że zabudowa ta będzie wchodziła w skład gospodarstwa rolnego tej osoby oraz powierzchnia tego gospodarstwa rolnego przekracza średnią powierzchnię gospodarstwa rolnego w danej gminie.”;
-- **58)** w art. 64 w ust. 1 wprowadzenie do wyliczenia otrzymuje brzmienie: „Przepisy art. 51 ust. 2–3, art. 52, art. 53 ust. 1a–1d, 3–5a i 5c–5f oraz art. 54–56 stosuje się odpowiednio do decyzji o warunkach zabudowy, z tym że:”;
+- **58)** w art. 64 w ust. 1 wprowadzenie do wyliczenia otrzymuje brzmienie: „Przepisy art. 51 ust. 2–3, art. 52, art. 53 ust. 1a–1d, 3–5a i 5c–5f oraz art. 54– 56 stosuje się odpowiednio do decyzji o warunkach zabudowy, z tym że:”;
 - **59)** w art. 64a uchyla się ust. 2;
 - **60)** po art. 64b dodaje się art. 64c w brzmieniu: „Art. 64c. Decyzja o warunkach zabudowy wygasa po upływie 5 lat od dnia, w którym stała się prawomocna.”;
 - **61)** w art. 65:
@@ -916,7 +919,7 @@ source: pdf
 1. W Rejestrze udostępnia się informacje i dane, o których mowa w art. 67d ust. 1, pochodzące z:
 
 - **1)** uchwał o przystąpieniu do sporządzania aktów planowania przestrzennego oraz gminnego programu rewitalizacji,
-- **2)** wniosków o sporządzenie lub zmianę planów ogólnych lub planów miejscowych oraz wniosków o uchwalenie zintegrowanych planów inwestycyjnych,
+- **2)** wniosków o sporządzenie lub zmianę planów ogólnych lub planów miejscowych, wniosków o uchwalenie zintegrowanych planów inwestycyjnych, zgód na przystąpienie do sporządzenia zintegrowanego planu inwestycyjnego oraz wycofań tych zgód,
 - **3)** diagnoz, o których mowa w art. 4 ust. 1 ustawy z dnia 9 października 2015 r. o rewitalizacji,
 - **4)** uchwał o szczegółowym trybie i harmonogramie opracowania projektu strategii rozwoju gminy lub strategii rozwoju ponadlokalnego,
 - **5)** diagnoz, o których mowa w art. 10a ust. 1 ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju, przygotowywanych w ramach opracowania projektu strategii rozwoju gminy lub strategii rozwoju ponadlokalnego,
@@ -925,10 +928,11 @@ source: pdf
 - **8)** uchwał o przyjęciu strategii rozwoju gminy lub strategii rozwoju ponadlokalnego,
 - **9)** wniosków o wydanie decyzji o warunkach zabudowy i zagospodarowania terenu, z wyłączeniem dotyczących inwestycji lokalizowanych na terenach zamkniętych ustalonych przez Ministra Obrony Narodowej decyzją, o której mowa w art. 4 ust. 2a ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne,
 - **10)** decyzji o warunkach zabudowy i zagospodarowania terenu, z wyłączeniem decyzji dotyczących inwestycji lokalizowanych na terenach zamkniętych ustalonych przez Ministra Obrony Narodowej decyzją, o której mowa w art. 4 ust. 2a ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne,
-- **11)** uchwał w sprawie aktualności planu ogólnego oraz planów miejscowych i oceny, o których mowa w art. 22 ustawy z dnia 9 października 2015 r. o rewitalizacji,
+- **11)** uchwał w sprawie aktualności planu ogólnego i planów miejscowych oraz ocen, o których mowa w art. 22 ustawy z dnia 9 października 2015 r. o rewitalizacji,
 - **12)** zarządzeń zastępczych wojewody w sprawie uchwalenia aktu planowania przestrzennego,
 - **13)** rozstrzygnięć nadzorczych wojewody stwierdzających nieważność aktów planowania przestrzennego,
-- **14)** wyroków sądów administracyjnych dotyczących decyzji o warunkach zabudowy i zagospodarowania terenu oraz aktów planowania przestrzennego – niezwłocznie po sporządzeniu tych dokumentów.
+- **14)** wyroków sądów administracyjnych dotyczących decyzji o warunkach zabudowy i zagospodarowania terenu,
+- **15)** wyroków sądów administracyjnych dotyczących aktów planowania przestrzennego – niezwłocznie po sporządzeniu lub otrzymaniu tych dokumentów.
 
 2. W Rejestrze udostępnia się także, na zasadach określonych w ust. 3–5, projekty aktów planowania przestrzennego, gminnych programów rewitalizacji, uchwał w sprawie wyznaczenia obszarów zdegradowanych i obszarów rewitalizacji, uchwał w sprawie ustanowienia na obszarze rewitalizacji Specjalnej Strefy Rewitalizacji oraz strategii rozwoju gminy lub strategii rozwoju ponadlokalnego.
 
@@ -950,7 +954,7 @@ source: pdf
 
 1. Organy wytwarzające informacje lub dane podlegające udostępnieniu w Rejestrze wprowadzają te informacje lub te dane do Rejestru.
 
-2. Przepisu ust. 1 nie stosuje się do sądów administracyjnych. W tym przypadku obowiązek, o którym mowa w ust. 1, wykonuje organ, który sporządził zaskarżony akt, a w przypadku decyzji administracyjnych organ właściwy do rozpoznania sprawy w pierwszej instancji.
+2. Przepisu ust. 1 nie stosuje się do sądów administracyjnych i samorządowych kolegiów odwoławczych. W tym przypadku obowiązek, o którym mowa w ust. 1, wykonuje organ, który sporządził zaskarżony akt, a w przypadku decyzji administracyjnych organ właściwy do rozpoznania sprawy w pierwszej instancji.
 
 3. Organy, o których mowa w ust. 1 i 2, mogą upoważnić do wprowadzania do Rejestru informacji lub danych podmioty, które wytworzyły te informacje lub dane.
 
@@ -1026,8 +1030,8 @@ source: pdf
 
 **Art. 10.** W ustawie z dnia 10 czerwca 1994 r. o zagospodarowaniu nieruchomości Skarbu Państwa przejętych od wojsk Federacji Rosyjskiej (Dz. U. poz. 363, z późn. zm. ) wprowadza się następujące zmiany:
 
-- **1)** w art. 5:
-    - **a)** ust. 2 otrzymuje brzmienie: „2. Do sporządzania i uchwalania miejscowego planu zagospodarowania przestrzennego, o którym mowa w ust. 1, rada gminy na wniosek lub za zgodą wojewody, może zastosować postępowanie uproszczone. Do postępowania uproszczonego, o którym mowa w zdaniu pierwszym, przepisów art. 27b ust. 1–3 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym (Dz. U. z 2023 r. poz. 977, 1506, 1597 i 1688) nie stosuje się.”,
+- **1)** w art. 5: o planowaniu i zagospodarowaniu przestrzennym (Dz. U. z 2023 r. poz. 977, 1506, 1597 i 1688) nie stosuje się.”,
+    - **a)** ust. 2 otrzymuje brzmienie: „2. Do sporządzania i uchwalania miejscowego planu zagospodarowania przestrzennego, o którym mowa w ust. 1, rada gminy na wniosek lub za zgodą wojewody, może zastosować postępowanie uproszczone. Do postępowania uproszczonego, o którym mowa w zdaniu pierwszym, przepisów art. 27b ust. 1–3 ustawy z dnia 27 marca 2003 r.
     - **b)** uchyla się ust. 3 i 4;
 
 - **2)** art. 6 otrzymuje brzmienie: „Art. 6. Koszty sporządzenia miejscowego planu zagospodarowania przestrzennego obciążają budżet gminy, chyba że gmina, na wniosek wojewody, zastosuje postępowanie uproszczone, o którym mowa w art. 5 ust. 2. Wówczas koszty sporządzenia miejscowego planu zagospodarowania przestrzennego obciążają budżet wojewody, a budżet gminy w zakresie, w jakim plan sporządza się w celu wykonania zadań własnych gminy.”.
@@ -1046,9 +1050,8 @@ source: pdf
 **Art. 14.** W ustawie z dnia 3 lutego 1995 r. o ochronie gruntów rolnych i leśnych (Dz. U. z 2022 r. poz. 2409 oraz z 2023 r. poz. 1597) wprowadza się następujące zmiany:
 
 - **1)** w art. 4 uchyla się pkt 29 i 30;
-- **2)** w art. 7:
-    - **a)** ust. 2a otrzymuje brzmienie: „2a. Nie wymaga uzyskania zgody ministra właściwego do spraw rozwoju wsi przeznaczenie na cele nierolnicze i nieleśne gruntów rolnych stanowiących użytki rolne klas I–III położonych na obszarze uzupełnienia zabudowy w rozumieniu przepisów o planowaniu i zagospodarowaniu przestrzennym.”,
-    - **b)** w ust. 3 dodaje się zdania trzecie i czwarte w brzmieniu: „Termin na wyrażenie zgody wynosi 60 dni od dnia otrzymania wniosku. Brak wyrażenia zgody albo odmowy wyrażenia zgody w tym terminie uważa się za równoznaczny z wyrażeniem zgody.”,
+- **2)** w art. 7: Brak wyrażenia zgody albo odmowy wyrażenia zgody w tym terminie uważa się za równoznaczny z wyrażeniem zgody.”,] <b) w ust. 3 dodaje się zdania trzecie i czwarte w brzmieniu: „Termin na wyrażenie zgody wynosi 120 dni od dnia otrzymania wniosku. Brak wyrażenia zgody albo odmowy wyrażenia zgody w tym terminie uważa się za równoznaczny z wyrażeniem zgody.”,>
+    - **a)** ust. 2a otrzymuje brzmienie: „2a. Nie wymaga uzyskania zgody ministra właściwego do spraw rozwoju wsi przeznaczenie na cele nierolnicze i nieleśne gruntów rolnych stanowiących użytki rolne klas I–III położonych na obszarze uzupełnienia zabudowy w rozumieniu przepisów o planowaniu i zagospodarowaniu przestrzennym.”, [b) w ust. 3 dodaje się zdania trzecie i czwarte w brzmieniu: „Termin na wyrażenie zgody wynosi 60 dni od dnia otrzymania wniosku.
     - **c)** uchyla się ust. 5;
 
 - **3)** w art. 10 w ust. 2 wyrazy „mapa planu zagospodarowania gminy lub miasta” zastępuje się wyrazami „część graficzna miejscowego planu zagospodarowania przestrzennego”;
@@ -1344,9 +1347,9 @@ source: pdf
 - **1)** w art. 28:
     - **a)** ust. 6 i 7 otrzymują brzmienie: „6. W przypadku gdy rozporządzenie, o którym mowa w ust. 1, wprowadza zakaz, o którym mowa w art. 29 ust. 1 pkt 4, decyzje wydane na podstawie art. 50 i art. 59 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym, dotyczące nieruchomości lub ich części znajdujących się na obszarze objętym rozporządzeniem, o którym mowa w ust. 1, wygasają z dniem wejścia w życie tego rozporządzenia lub jego zmiany, z wyjątkiem decyzji dotyczących rozbudowy, przebudowy, odbudowy istniejących obiektów liniowych.
 
-7. Przepisu ust. 6 nie stosuje się do decyzji wydanych na podstawie art. 50 i art. 59 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym, na podstawie których przed dniem wejścia w życie przepisów wykonawczych wydanych na podstawie ust. 1 wydano decyzje o pozwoleniu na budowę albo dokonano zgłoszeń, o których mowa w art. 30 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, do których właściwy organ nie wniósł sprzeciwu.”, o planowaniu i zagospodarowaniu przestrzennym, dotyczące nieruchomości lub jej części znajdujących się na obszarze, objętych rozporządzeniem, o którym mowa w ust. 1, umarza się.”;
+7. Przepisu ust. 6 nie stosuje się do decyzji wydanych na podstawie art. 50 i art. 59 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym, na podstawie których przed dniem wejścia w życie przepisów wykonawczych wydanych na podstawie ust. 1 wydano decyzje o pozwoleniu na budowę albo dokonano zgłoszeń, o których mowa w art. 30 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, do których właściwy organ nie wniósł sprzeciwu.”,
 
-- **b)** ust. 11 otrzymuje brzmienie: „11. W przypadku gdy rozporządzenie, o którym mowa w ust. 1, wprowadza zakaz, o którym mowa w art. 29 ust. 1 pkt 4, postępowania wszczęte i niezakończone przed dniem wejścia w życie rozporządzenia, o którym mowa w ust. 1, lub jego zmiany, w sprawie decyzji, o których mowa w art. 50 i art. 59 ustawy z dnia 27 marca 2003 r.
+- **b)** ust. 11 otrzymuje brzmienie: „11. W przypadku gdy rozporządzenie, o którym mowa w ust. 1, wprowadza zakaz, o którym mowa w art. 29 ust. 1 pkt 4, postępowania wszczęte i niezakończone przed dniem wejścia w życie rozporządzenia, o którym mowa w ust. 1, lub jego zmiany, w sprawie decyzji, o których mowa w art. 50 i art. 59 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym, dotyczące nieruchomości lub jej części znajdujących się na obszarze, objętych rozporządzeniem, o którym mowa w ust. 1, umarza się.”;
 - **2)** użyte w art. 29 w ust. 1 w pkt 2, w art. 29h w ust. 4 w pkt 1 i 2, w art. 120 w ust. 5 dwukrotnie, w art. 120c w pkt 1, w art. 120n w ust. 1 w pkt 4, w art. 120r w ust. 1 i 2, w art. 120w w ust. 3 w pkt 1 i 2 oraz w art. 120ze w ust. 4 dwukrotnie, w różnej liczbie, wyrazy „studium uwarunkowań i kierunków zagospodarowania przestrzennego gminy” zastępuje się użytymi w odpowiedniej liczbie wyrazami „planu ogólnego gminy”;
 - **3)** w art. 29 w ust. 1:
     - **a)** w pkt 8 uchyla się lit. i,
@@ -1382,9 +1385,9 @@ source: pdf
 
 **Art. 45.** W ustawie z dnia 5 lipca 2018 r. o ułatwieniach w przygotowaniu i realizacji inwestycji mieszkaniowych oraz inwestycji towarzyszących (Dz. U. z 2021 r. poz. 1538 oraz z 2023 r. poz. 553 i 803) wprowadza się następujące zmiany:
 
-- **1)** w art. 2:
-    - **a)** pkt 3 otrzymuje brzmienie: „3) inwestycja towarzysząca – inwestycję w zakresie budowy, zmiany sposobu użytkowania lub przebudowy: sieci uzbrojenia terenu w rozumieniu art. 2 pkt 11 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2021 r. poz. 1990, z 2022 r. poz. 1846 i 2185 oraz z 2023 r. poz. 803, 1615 i 1688), dróg publicznych, linii kolejowych, obiektów infrastruktury publicznego transportu zbiorowego, obiektów działalności kulturalnej, obiektów opieki nad dziećmi do lat 3, przedszkoli, szkół, placówek wsparcia dziennego, ambulatorium podstawowej opieki zdrowotnej, obiektów, w których prowadzona jest działalność z zakresu pomocy społecznej, obiektów służących działalności pożytku publicznego, obiektów sportu i rekreacji, obszarów zieleni publicznej, o których mowa w art. 2 pkt 25 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym, obiektów budowlanych przeznaczonych na działalność handlową lub usługową, o ile służą obsłudze mieszkańców budynków będących przedmiotem inwestycji mieszkaniowej;”,
-    - **b)** pkt 7 i 8 otrzymują brzmienie: „7) powierzchnia biologicznie czynna – powierzchnię biologicznie czynną w rozumieniu art. 2 pkt 28 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym;
+- **1)** w art. 2: poz. 1846 i 2185 oraz z 2023 r. poz. 803, 1615 i 1688), dróg publicznych, linii kolejowych, obiektów infrastruktury publicznego transportu zbiorowego, obiektów działalności kulturalnej, obiektów opieki nad dziećmi do lat 3, przedszkoli, szkół, placówek wsparcia dziennego, ambulatorium podstawowej opieki zdrowotnej, obiektów, w których prowadzona jest działalność z zakresu pomocy społecznej, obiektów służących działalności pożytku publicznego, obiektów sportu i rekreacji, obszarów zieleni publicznej, o których mowa w art. 2 pkt 25 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym, obiektów budowlanych przeznaczonych na działalność handlową lub usługową, o ile służą obsłudze mieszkańców budynków będących przedmiotem inwestycji mieszkaniowej;”, o planowaniu i zagospodarowaniu przestrzennym;
+    - **a)** pkt 3 otrzymuje brzmienie: „3) inwestycja towarzysząca – inwestycję w zakresie budowy, zmiany sposobu użytkowania lub przebudowy: sieci uzbrojenia terenu w rozumieniu art. 2 pkt 11 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2021 r. poz. 1990, z 2022 r.
+    - **b)** pkt 7 i 8 otrzymują brzmienie: „7) powierzchnia biologicznie czynna – powierzchnię biologicznie czynną w rozumieniu art. 2 pkt 28 ustawy z dnia 27 marca 2003 r.
 
 - **8)** obszar zabudowy śródmiejskiej – obszar zabudowy śródmiejskiej określony w planie ogólnym gminy.”;
 - **2)** w art. 5:
@@ -1395,9 +1398,9 @@ source: pdf
     - **a)** w ust. 4 skreśla się zdanie drugie,
     - **b)** w ust. 7: – pkt 7a otrzymuje brzmienie: „7a) określenie minimalnego udziału powierzchni ogólnodostępnego, nieogrodzonego urządzonego terenu wypoczynku oraz rekreacji lub sportu lokalizowanego w ramach powierzchni biologicznie czynnej na terenie inwestycji mieszkaniowej;”, – pkt 12 otrzymuje brzmienie: „12) wskazanie, że planowana inwestycja jest zgodna z planem ogólnym gminy, oraz nie jest sprzeczna z uchwałą o utworzeniu parku kulturowego;”;
 
-- **4)** w art. 12: z 2023 r. poz. 904 i 1586), przez zgodność, o której mowa w tym przepisie, należy rozumieć także zgodność z uchwałą, o której mowa w art. 8.”;
+- **4)** w art. 12:
     - **a)** w ust. 1 skreśla się wyrazy „lub studium uwarunkowań i kierunków zagospodarowania przestrzennego gminy”,
-    - **b)** dodaje się ust. 3 w brzmieniu: „3. W przypadku, o którym mowa w art. 13 ust. 1 ustawy z dnia 20 lipca 2018 r. o przekształceniu prawa użytkowania wieczystego gruntów zabudowanych na cele mieszkaniowe w prawo własności tych gruntów (Dz. U.
+    - **b)** dodaje się ust. 3 w brzmieniu: „3. W przypadku, o którym mowa w art. 13 ust. 1 ustawy z dnia 20 lipca 2018 r. o przekształceniu prawa użytkowania wieczystego gruntów zabudowanych na cele mieszkaniowe w prawo własności tych gruntów (Dz. U. z 2023 r. poz. 904 i 1586), przez zgodność, o której mowa w tym przepisie, należy rozumieć także zgodność z uchwałą, o której mowa w art. 8.”;
 
 - **5)** w art. 17:
     - **a)** w ust. 4a pkt 1 otrzymuje brzmienie: „1) minimalny udział powierzchni biologicznie czynnej wynoszący co najmniej 25% powierzchni terenu inwestycji mieszkaniowej, przy czym co najmniej 50% powierzchni biologicznie czynnej stanowić ma ogólnodostępny, nieogrodzony, urządzony teren wypoczynku oraz rekreacji lub sportu, o którym mowa w ust. 4;”,
@@ -1420,11 +1423,17 @@ source: pdf
 
 **Art. 50.** W ustawie z dnia 11 sierpnia 2021 r. o przygotowaniu i realizacji inwestycji w zakresie odbudowy Pałacu Saskiego, Pałacu Brühla oraz kamienic przy ulicy Królewskiej w Warszawie (Dz. U. poz. 1551) w art. 25 w ust. 2 wyrazy „studium uwarunkowań i kierunków zagospodarowania przestrzennego” zastępuje się wyrazami „planu ogólnego gminy”.
 
-**Art. 51.** Do dnia 31 grudnia 2025 r. ustalenia planu ogólnego gminy określa się, uwzględniając politykę przestrzenną gminy określoną w strategii rozwoju gminy lub strategii rozwoju ponadlokalnego, o ile gmina dysponuje strategią rozwoju gminy lub strategią rozwoju ponadlokalnego, których opracowanie zostało wszczęte od dnia wejścia w życie niniejszej ustawy.
+**Art. 51.**
+
+1. Ustalenia pierwszego planu ogólnego gminy w danej gminie określa się, uwzględniając politykę przestrzenną gminy określoną w strategii rozwoju gminy lub strategii rozwoju ponadlokalnego, o ile gmina dysponuje strategią rozwoju gminy lub strategią rozwoju ponadlokalnego, których opracowanie zostało wszczęte od dnia wejścia w życie niniejszej ustawy.
+
+2. Wójt, burmistrz albo prezydent miasta sporządza projekt miejscowego planu zagospodarowania przestrzennego, uwzględniając politykę przestrzenną gminy określoną w strategii rozwoju gminy lub strategii rozwoju ponadlokalnego, o ile gmina dysponuje strategią rozwoju gminy lub strategią rozwoju ponadlokalnego, których opracowanie zostało wszczęte od dnia wejścia w życie niniejszej ustawy.
+
+**Art. 51a.** Dopuszcza się stwierdzenie nieważności uchwały rady gminy w sprawie planu ogólnego gminy w części, również w odniesieniu do pierwszego planu ogólnego gminy w danej gminie.
 
 **Art. 52.**
 
-1. Do dnia 31 grudnia 2025 r. organy, o których mowa w art. 67i ustawy zmienianej w art. 1, udostępniają w Biuletynie Informacji Publicznej na stronie podmiotowej urzędów obsługujących te organy oraz w ich siedzibie informacje i dane, o których mowa w art. 67d ust. 1 ustawy zmienianej w art. 1, pochodzące z:
+1. Do dnia 30 września 2026 r. organy, o których mowa w art. 67i ustawy zmienianej w art. 1, udostępniają w Biuletynie Informacji Publicznej na stronie podmiotowej urzędów obsługujących te organy oraz w ich siedzibie informacje i dane, o których mowa w art. 67d ust. 1 ustawy zmienianej w art. 1, pochodzące z:
 
 - **1)** uchwał o przystąpieniu do sporządzania aktów planowania przestrzennego oraz gminnego programu rewitalizacji;
 - **2)** wniosków o sporządzenie lub zmianę planów ogólnych lub planów miejscowych oraz wniosków o uchwalenie zintegrowanych planów inwestycyjnych;
@@ -1438,33 +1447,35 @@ source: pdf
 - **10)** rozstrzygnięć nadzorczych wojewody stwierdzających nieważność aktów planowania przestrzennego;
 - **11)** zarządzeń zastępczych wojewody w sprawie uchwalenia aktu planowania przestrzennego.
 
-2. Do dnia 31 grudnia 2025 r. organy, o których mowa w art. 67i ustawy zmienianej w art. 1, udostępniają także, na zasadach określonych w ust. 3–5, projekty: aktów planowania przestrzennego, gminnych programów rewitalizacji, uchwał w sprawie wyznaczenia obszarów zdegradowanych i obszarów rewitalizacji, uchwał w sprawie ustanowienia na obszarze rewitalizacji Specjalnych Stref Rewitalizacji oraz strategii rozwoju gminy lub strategii rozwoju ponadlokalnego.
+2. Do dnia 30 września 2026 r. organy, o których mowa w art. 67i ustawy zmienianej w art. 1, udostępniają także, na zasadach określonych w ust. 3–5, projekty: aktów planowania przestrzennego, gminnych programów rewitalizacji, uchwał w sprawie wyznaczenia obszarów zdegradowanych i obszarów rewitalizacji, uchwał w sprawie ustanowienia na obszarze rewitalizacji Specjalnych Stref Rewitalizacji oraz strategii rozwoju gminy lub strategii rozwoju ponadlokalnego.
 
-3. Do dnia 31 grudnia 2025 r. projekty aktów planowania przestrzennego, przekazywane do uzgodnień i opiniowania, poddawane konsultacjom społecznym lub przedstawiane radzie gminy albo sejmikowi województwa, udostępnia się w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego organ sporządzający projekt oraz w jego siedzibie, a w przypadku projektu zarządzenia, o którym mowa w art. 37na ustawy zmienianej w art. 1, również w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu gminy właściwej ze względu na położenie inwestycji oraz w jej siedzibie, wraz z uzasadnieniem, wykazem, o którym mowa w art. 8k ust. 1 ustawy zmienianej w art. 1, raportem, o którym mowa w art. 8k ust. 2 ustawy zmienianej w art. 1, oraz prognozą oddziaływania na środowisko, o ile ich sporządzenie jest wymagane, najpóźniej w dniu odpowiednio przekazania, ogłoszenia o rozpoczęciu konsultacji społecznych lub przedstawienia.
+3. Do dnia 30 września 2026 r. projekty aktów planowania przestrzennego, przekazywane do uzgodnień i opiniowania, poddawane konsultacjom społecznym lub przedstawiane radzie gminy albo sejmikowi województwa, udostępnia się w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego organ sporządzający projekt oraz w jego siedzibie, a w przypadku projektu zarządzenia, o którym mowa w art. 37na ustawy zmienianej w art. 1, również w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu gminy właściwej ze względu na położenie inwestycji oraz w jej siedzibie, wraz z uzasadnieniem, wykazem, o którym mowa w art. 8k ust. 1 ustawy zmienianej w art. 1, raportem, o którym mowa w art. 8k ust. 2 ustawy zmienianej w art. 1, odpowiednio projektem umowy urbanistycznej, założeniami umowy urbanistycznej albo umową urbanistyczną oraz prognozą oddziaływania na środowisko, o ile ich sporządzenie jest wymagane, najpóźniej w dniu odpowiednio przekazania, ogłoszenia o rozpoczęciu konsultacji społecznych lub przedstawienia.
 
-4. Do dnia 31 grudnia 2025 r. projekty:
+4. Do dnia 30 września 2026 r. projekty:
 
 - **1)** gminnych programów rewitalizacji,
 - **2)** uchwał w sprawie wyznaczenia obszarów zdegradowanych i obszarów rewitalizacji,
 - **3)** uchwał w sprawie ustanowienia na obszarze rewitalizacji Specjalnych Stref Rewitalizacji – przekazywane do uzgodnień i opiniowania, poddawane konsultacjom społecznym lub przedstawiane radzie gminy udostępnia się w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego organ sporządzający projekt oraz w jego siedzibie, wraz z uzasadnieniem, raportem, o którym mowa w art. 6 ust. 7 ustawy zmienianej w art. 37 w brzmieniu nadanym niniejszą ustawą, oraz prognozą oddziaływania na środowisko, o ile ich sporządzenie jest wymagane, najpóźniej w dniu odpowiednio przekazania, ogłoszenia o rozpoczęciu konsultacji społecznych lub przedstawienia.
 
-5. Do dnia 31 grudnia 2025 r. projekty strategii rozwoju gminy lub strategii rozwoju ponadlokalnego przekazywane do konsultacji, o których mowa w art. 6 ust. 3 ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju, lub przedstawiane zarządowi województwa udostępnia się w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego organ sporządzający projekt oraz w jego siedzibie, najpóźniej w dniu przekazania lub przedstawienia.
+5. Do dnia 30 września 2026 r. projekty strategii rozwoju gminy lub strategii rozwoju ponadlokalnego przekazywane do konsultacji, o których mowa w art. 6 ust. 3 ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju, lub przedstawiane zarządowi województwa udostępnia się w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego organ sporządzający projekt oraz w jego siedzibie, najpóźniej w dniu przekazania lub przedstawienia.
 
-6. Do dnia 31 grudnia 2025 r. wójt, burmistrz albo prezydent miasta udostępnia w Biuletynie Informacji Publicznej na stronie podmiotowej obsługującego go urzędu oraz w swojej siedzibie i przekazuje radzie gminy wniosek, o którym mowa w art. 37ea ust. 1 ustawy zmienianej w art. 1, oraz ogłasza o tych czynnościach, w sposób określony w art. 8h ust. 1 pkt 2–4 tej ustawy, w terminie 3 dni roboczych od dnia otrzymania tego wniosku.
+6. Do dnia 30 września 2026 r. wójt, burmistrz albo prezydent miasta udostępnia w Biuletynie Informacji Publicznej na stronie podmiotowej obsługującego go urzędu oraz w swojej siedzibie i przekazuje radzie gminy wniosek, o którym mowa w art. 37ea ust. 1 ustawy zmienianej w art. 1, oraz ogłasza o tych czynnościach, w sposób określony w art. 8h ust. 1 pkt 2–4 tej ustawy, w terminie 14 dni od dnia otrzymania tego wniosku.
 
-7. Przepisy art. 8g ust. 1 i 6 oraz przepisy wykonawcze wydane na podstawie art. 8g ust. 5 ustawy zmienianej w art. 1 w brzmieniu nadanym niniejszą ustawą, w zakresie wniosku, o którym mowa w art. 8f tej ustawy, stosuje się od dnia 1 stycznia 2026 r.
+7. (uchylony)
 
-8. Do dnia 31 grudnia 2025 r. wójt, burmistrz albo prezydent miasta, na wniosek interesariusza, od dnia następującego po dniu otrzymania wniosku do dnia następującego po dniu otrzymania rezygnacji, przekazuje interesariuszowi za pomocą poczty elektronicznej informacje o każdorazowym udostępnieniu w Biuletynie Informacji Publicznej na stronie podmiotowej obsługującego go urzędu oraz w swojej siedzibie dokumentów, o których mowa w ust. 1–5. Wniosek składa się na piśmie utrwalonym w postaci papierowej lub elektronicznej, w tym za pomocą środków komunikacji elektronicznej, w szczególności poczty elektronicznej. Składając wniosek, interesariusz podaje swoje imię i nazwisko albo nazwę oraz adres zamieszkania albo siedziby oraz adres poczty elektronicznej, na który mają być przekazywane informacje.
+8. Do dnia 30 września 2026 r. wójt, burmistrz albo prezydent miasta, na wniosek interesariusza, od dnia następującego po dniu otrzymania wniosku do dnia następującego po dniu otrzymania rezygnacji, przekazuje interesariuszowi za pomocą poczty elektronicznej informacje o każdorazowym udostępnieniu w Biuletynie Informacji Publicznej na stronie podmiotowej obsługującego go urzędu oraz w swojej siedzibie dokumentów, o których mowa w ust. 1–5. Wniosek składa się na piśmie utrwalonym w postaci papierowej lub elektronicznej, w tym za pomocą środków komunikacji elektronicznej, w szczególności poczty elektronicznej. Składając wniosek, interesariusz podaje swoje imię i nazwisko albo nazwę oraz adres zamieszkania albo siedziby oraz adres poczty elektronicznej, na który mają być przekazywane informacje.
 
-9. Do dnia 31 grudnia 2025 r. ilekroć w ustawie zmienianej w art. 1 w brzmieniu nadanym niniejszą ustawą jest mowa o ponowieniu czynności polegającej na udostępnieniu dokumentu w Rejestrze Urbanistycznym, należy przez to rozumieć udostępnienie, o którym mowa w ust. 2–5.
+9. Do dnia 30 września 2026 r. ilekroć w ustawie zmienianej w art. 1 w brzmieniu nadanym niniejszą ustawą jest mowa o ponowieniu czynności polegającej na udostępnieniu dokumentu w Rejestrze Urbanistycznym, należy przez to rozumieć udostępnienie, o którym mowa w ust. 2–5.
 
-**Art. 53.** Do dnia 31 grudnia 2025 r. uchwały w przedmiocie ustalenia lokalizacji inwestycji mieszkaniowej oraz inwestycji towarzyszącej, o których mowa w przepisach ustawy zmienianej w art. 45, uchwala się zgodnie z ustaleniami strategii, o której mowa w art. 120zi ustawy zmienianej w art. 43.
+**Art. 52a.** Do dnia 30 czerwca 2029 r. do wojewody nie stosuje się przepisu art. 67i ust. 1 ustawy zmienianej w art. 1. W tym przypadku informacje lub dane podlegające udostępnieniu w Rejestrze Urbanistycznym wprowadza do tego rejestru organ stanowiący samorządu terytorialnego właściwy ze względu na miejsce, którego te informacje lub dane dotyczą.
+
+**Art. 53.** Do dnia 31 sierpnia 2026 r. uchwały w przedmiocie ustalenia lokalizacji inwestycji mieszkaniowej oraz inwestycji towarzyszącej, o których mowa w przepisach ustawy zmienianej w art. 45, uchwala się zgodnie z ustaleniami strategii, o której mowa w art. 120zi ustawy zmienianej w art. 43.
 
 **Art. 54.**
 
-1. Organy, o których mowa w art. 67i ustawy zmienianej w art. 1, które udostępniły informacje i dane na podstawie art. 52, wprowadzają do Rejestru Urbanistycznego te informacje i dane w terminie do dnia 31 marca 2026 r.
+1. Organy, o których mowa w art. 67i ustawy zmienianej w art. 1, które udostępniły informacje i dane na podstawie art. 52, wprowadzają do Rejestru Urbanistycznego te informacje i dane w terminie do dnia [30 września 2026 r.] <30 listopada 2026 r.>
 
-2. Organy, o których mowa w art. 67i ustawy zmienianej w art. 1, wprowadzają do Rejestru Urbanistycznego informacje i dane, o których mowa w art. 67h ust. 1 ustawy zmienianej w art. 1, dotyczące aktów planowania przestrzennego obowiązujących w dniu wejścia w życie ustawy w terminie do dnia 31 marca 2026 r.
+2. Organy, o których mowa w art. 67i ustawy zmienianej w art. 1, wprowadzają do Rejestru Urbanistycznego informacje i dane, o których mowa w art. 67h ust. 1 ustawy zmienianej w art. 1, dotyczące aktów planowania przestrzennego obowiązujących w dniu wejścia w życie ustawy w terminie do dnia [30 września 2026 r.] <30 listopada 2026 r.>
 
 **Art. 55.** Przepisy art. 52 i art. 54 stosuje się odpowiednio do miejscowego planu odbudowy.
 
@@ -1473,9 +1484,12 @@ source: pdf
 1. Organy, o których mowa w art. 67a ust. 1 ustawy zmienianej w art. 1, tworzą zbiory danych przestrzennych, o których mowa w tym przepisie, dla obowiązujących w dniu wejścia w życie ustawy:
 
 - **1)** uchwał ustalających zasady i warunki sytuowania obiektów małej architektury, tablic reklamowych i urządzeń reklamowych oraz ogrodzeń, ich gabaryty, standardy jakościowe oraz rodzaje materiałów budowlanych, z jakich mogą być wykonane,
-- **2)** audytów krajobrazowych – w terminie do dnia 31 marca 2026 r.
+- **2)** audytów krajobrazowych – w terminie do dnia 30 listopada 2026 r. [2. Organy, o których mowa w art. 67a ust. 1 ustawy zmienianej w art. 1, udostępniają w Rejestrze Urbanistycznym zbiory danych przestrzennych, o których mowa w tym przepisie, utworzone przed dniem wejścia w życie niniejszego przepisu, w terminie do dnia 30 września 2026 r., z tym że w zakresie, o którym mowa w art. 67a ust. 3b ustawy zmienianej w art. 1, w terminie do dnia 31 grudnia 2029 r.] <2. Organy, o których mowa w art. 67a ust. 1 ustawy zmienianej w art. 1, udostępniają w Rejestrze Urbanistycznym w terminie do dnia 30 listopada 2026 r. zbiory danych przestrzennych, o których mowa w tym przepisie, obejmujące co najmniej dane przestrzenne aktualne na dzień wejścia w życie niniejszego przepisu.>
 
-2. Organy, o których mowa w art. 67a ust. 1 ustawy zmienianej w art. 1, udostępniają w Rejestrze Urbanistycznym zbiory danych przestrzennych, o których mowa w tym przepisie, utworzone przed dniem wejścia w życie niniejszego przepisu, w terminie do dnia 31 marca 2026 r., z tym że w zakresie, o którym mowa w art. 67a ust. 3b ustawy zmienianej w art. 1, w terminie do dnia 31 grudnia 2029 r.
+3. Organy, o których mowa w art. 67a ust. 1 ustawy zmienianej w art. 1, tworzą i udostępniają w Rejestrze Urbanistycznym w terminie do dnia 31 grudnia 2032 r. zbiory danych przestrzennych obejmujące dane, o których mowa w art. 67a ust. 3b ustawy zmienianej w art. 1, dla:
+
+- **1)** obowiązujących w dniu wejścia w życie niniejszego przepisu miejscowych planów zagospodarowania przestrzennego;
+- **2)** projektów miejscowych planów zagospodarowania przestrzennego, w przypadku gdy przed dniem wejścia w życie niniejszego przepisu ogłoszono o terminie wyłożenia do publicznego wglądu albo ogłoszono o rozpoczęciu konsultacji społecznych projektów tych planów.
 
 **Art. 57.** Członkowie organów doradczych, o których mowa w art. 8 ust. 3 i 5 ustawy zmienianej w art. 1, pełnią swoją funkcję do czasu powołania nowych członków spełniających wymagania określone w art. 8 ust. 6 ustawy zmienianej w art. 1 w brzmieniu nadanym niniejszą ustawą, jednak nie dłużej niż przez 3 miesiące od dnia wejścia w życie niniejszej ustawy.
 
@@ -1483,14 +1497,18 @@ source: pdf
 
 **Art. 59.**
 
-1. Do spraw dotyczących ustalenia lokalizacji inwestycji celu publicznego lub wydania decyzji o warunkach zabudowy, wszczętych i niezakończonych decyzją ostateczną przed dniem wejścia w życie niniejszej ustawy, stosuje się przepisy ustawy zmienianej w art. 1 w brzmieniu dotychczasowym.
+1. Do spraw dotyczących wydania decyzji o warunkach zabudowy, wszczętych i niezakończonych decyzją ostateczną przed dniem wejścia w życie niniejszej ustawy, stosuje się przepisy ustawy zmienianej w art. 1 w brzmieniu dotychczasowym.
 
 2. Do spraw dotyczących ustalenia lokalizacji inwestycji celu publicznego lub wydania decyzji o warunkach zabudowy, wszczętych od dnia wejścia w życie niniejszej ustawy i przed dniem utraty mocy studium uwarunkowań i kierunków zagospodarowania przestrzennego gminy w danej gminie:
 
 - **1)** stosuje się przepisy art. 54 oraz art. 61 ust. 1 pkt 1, ust. 2, 3 i 5a ustawy zmienianej w art. 1 w brzmieniu dotychczasowym;
 - **2)** nie stosuje się przepisów art. 61 ust. 1 pkt 1a i ust. 1a ustawy zmienianej w art. 1.
 
-3. Ustalenie lokalizacji inwestycji celu publicznego lub wydanie decyzji o warunkach zabudowy na wniosek złożony od dnia 1 stycznia 2026 r. jest możliwe, jeżeli w danej gminie wszedł w życie plan ogólny gminy, a w przypadku gdy wniosek dotyczy terenu położonego w więcej niż jednej gminie – jeżeli w tych gminach weszły w życie plany ogólne gmin. Warunków, o których mowa w zdaniu pierwszym, nie stosuje się w odniesieniu do terenów zamkniętych.
+2a. Do spraw dotyczących ustalenia lokalizacji inwestycji celu publicznego, wszczętych od dnia wejścia w życie niniejszej ustawy i przed dniem wejścia w życie planu ogólnego gminy w danej gminie, stosuje się przepisy art. 54 ustawy zmienianej w art. 1 w brzmieniu dotychczasowym.
+
+3. Wydanie decyzji o warunkach zabudowy na wniosek złożony od dnia 1 września 2026 r. jest możliwe, jeżeli w danej gminie wszedł w życie plan ogólny gminy, a w przypadku gdy wniosek dotyczy terenu położonego w więcej niż jednej gminie – jeżeli w tych gminach weszły w życie plany ogólne gmin.
+
+4. Warunków, o których mowa w ust. 3, nie stosuje się w odniesieniu do terenów zamkniętych. Do spraw dotyczących wydania decyzji o warunkach zabudowy na terenach zamkniętych na wniosek złożony od dnia 1 września 2026 r. stosuje się odpowiednio przepisy ust. 2.
 
 **Art. 60.**
 
@@ -1500,12 +1518,15 @@ source: pdf
 
 **Art. 61.** Do budowy obiektów budowlanych, w przypadku których przed dniem wejścia w życie niniejszej ustawy dokonano zgłoszenia, o którym mowa w art. 29 ustawy zmienianej w art. 12, stosuje się przepis art. 59 ust. 2a ustawy zmienianej w art. 1 w brzmieniu dotychczasowym. Przepisu art. 59 ust. 2b ustawy zmienianej w art. 1 nie stosuje się.
 
-**Art. 62.** Do decyzji o warunkach zabudowy, które stały się prawomocne przed dniem wejścia w życie niniejszego przepisu, przepisu art. 64c ustawy zmienianej w art. 1 nie stosuje się.
+**Art. 61a.** Do spraw dotyczących wyrażenia zgody na przeznaczenie gruntów rolnych i leśnych na cele nierolnicze i nieleśne, o których mowa w przepisach ustawy zmienianej w art. 14, wszczętych i niezakończonych przed dniem wejścia w życie niniejszego przepisu, stosuje się przepis art. 7 ust. 3 ustawy zmienianej w art. 14 w brzmieniu dotychczasowym.
 
-**Art. 63.** Do dnia wejścia w życie planu ogólnego gminy w danej gminie obszary zabudowy śródmiejskiej określone w:
+**Art. 62.** Do decyzji o warunkach zabudowy, które stały się prawomocne przed dniem 1 stycznia 2026 r., lub które zostały wydane w sprawach wszczętych przed dniem 16 października 2025 r., przepisu art. 64c ustawy zmienianej w art. 1 nie stosuje się.
 
-- **1)** dotychczasowym studium uwarunkowań i kierunków zagospodarowania przestrzennego gmin,
-- **2)** dotychczasowych miejscowych planach zagospodarowania przestrzennego – są obszarami zabudowy śródmiejskiej w rozumieniu ustawy zmienianej w art. 1 w brzmieniu nadanym niniejszą ustawą.
+**Art. 63.**
+
+1. Do dnia wejścia w życie planu ogólnego gminy w danej gminie obszary zabudowy śródmiejskiej określone w dotychczasowym studium uwarunkowań i kierunków zagospodarowania przestrzennego gmin są obszarami zabudowy śródmiejskiej w rozumieniu ustawy zmienianej w art. 1 w brzmieniu nadanym niniejszą ustawą.
+
+2. Obszary zabudowy śródmiejskiej określone w dotychczasowych miejscowych planach zagospodarowania przestrzennego są obszarami zabudowy śródmiejskiej w rozumieniu ustawy zmienianej w art. 1 w brzmieniu nadanym niniejszą ustawą.
 
 **Art. 64.**
 
@@ -1517,7 +1538,7 @@ source: pdf
 
 **Art. 65.**
 
-1. Studia uwarunkowań i kierunków zagospodarowania przestrzennego gmin zachowują moc do dnia wejścia w życie planu ogólnego gminy w danej gminie, jednak nie dłużej niż do dnia 31 grudnia 2025 r., i stosuje się do nich przepisy dotychczasowe.
+1. Studia uwarunkowań i kierunków zagospodarowania przestrzennego gmin zachowują moc do dnia wejścia w życie planu ogólnego gminy w danej gminie, jednak nie dłużej niż do dnia 31 sierpnia 2026 r., i stosuje się do nich przepisy dotychczasowe.
 
 2. Do spraw opracowania i uchwalania studiów uwarunkowań i kierunków zagospodarowania przestrzennego gminy albo ich zmian stosuje się przepisy ustawy zmienianej w art. 1 w brzmieniu dotychczasowym, jeżeli:
 
@@ -1540,16 +1561,17 @@ source: pdf
 3. Do spraw opracowania i uchwalania miejscowych planów zagospodarowania przestrzennego albo ich zmian:
 
 - **1)** przepisy art. 2 pkt 28–35, art. 15 ust. 2 pkt 6, ust. 3 pkt 11–13, art. 16 ust. 1a oraz art. 17 pkt 6 ustawy zmienianej w art. 1 stosuje się w brzmieniu nadanym niniejszą ustawą – w przypadku gdy nie wystąpiono o opinie i uzgodnienia przed dniem wejścia w życie niniejszej ustawy;
-- **2)** przepisy art. 15 ust. 1 i art. 20 ustawy zmienianej w art. 1 stosuje się w brzmieniu dotychczasowym do dnia wejścia w życie planu ogólnego gminy w danej gminie, z wyłączeniem obowiązku sporządzenia przez wójta, burmistrza albo prezydenta miasta projektu miejscowego planu zagospodarowania przestrzennego zgodnie z zapisami studium uwarunkowań i kierunków zagospodarowania przestrzennego gminy oraz z wyłączeniem obowiązku stwierdzenia przez radę gminy, że miejscowy plan zagospodarowania przestrzennego nie narusza ustaleń tego studium:
+- **1a)** przepisy art. 15 ust. 1 ustawy zmienianej w art. 1 stosuje się w brzmieniu dotychczasowym do dnia wejścia w życie planu ogólnego gminy w danej gminie, z wyłączeniem obowiązku sporządzenia przez wójta, burmistrza albo prezydenta miasta projektu miejscowego planu zagospodarowania przestrzennego zgodnie z zapisami studium uwarunkowań i kierunków zagospodarowania przestrzennego gminy;
+- **2)** przepisy art. 20 ustawy zmienianej w art. 1 stosuje się w brzmieniu dotychczasowym do dnia wejścia w życie planu ogólnego gminy w danej gminie, z wyłączeniem obowiązku stwierdzenia przez radę gminy, że miejscowy plan zagospodarowania przestrzennego nie narusza ustaleń studium uwarunkowań i kierunków zagospodarowania przestrzennego gminy:
     - **a)** w zakresie lokalizacji urządzeń wytwarzających energię z odnawialnych źródeł energii oraz ich stref ochronnych, których nie stosuje się od dnia wejścia w życie niniejszej ustawy, lub
     - **b)** jeżeli miejscowy plan zagospodarowania przestrzennego albo jego zmiana dotyczy wyłącznie lokalizacji inwestycji celu publicznego, których nie stosuje się od dnia utraty mocy przez studium;
 
-- **3)** przepis art. 67a ust. 3b ustawy zmienianej w art. 1 stosuje się w brzmieniu nadanym niniejszą ustawą – w przypadku gdy nie ogłoszono terminu wyłożenia projektów tych planów do publicznego wglądu przed dniem wejścia w życie niniejszego przepisu;
+- **3)** przepis art. 67a ust. 3b ustawy zmienianej w art. 1 stosuje się w brzmieniu nadanym niniejszą ustawą – w przypadku gdy przed dniem wejścia w życie niniejszego przepisu nie ogłoszono o terminie wyłożenia do publicznego wglądu oraz nie ogłoszono o rozpoczęciu konsultacji społecznych projektów tych planów albo ich zmian;
 - **4)** przepisy niewymienione w pkt 1–3 stosuje się w brzmieniu dotychczasowym – w przypadku gdy postępowanie zostało wszczęte i niezakończone przed dniem wejścia w życie niniejszej ustawy.
 
 4. Od dnia utraty mocy studium uwarunkowań i kierunków zagospodarowania przestrzennego gminy w danej gminie, uchwalenie miejscowego planu zagospodarowania przestrzennego albo jego zmiany jest możliwe, jeżeli w danej gminie wszedł w życie plan ogólny gminy, chyba że:
 
-- **1)** przed dniem utraty mocy studium uwarunkowań, i kierunków zagospodarowania przestrzennego gminy w danej gminie ogłoszono o terminie wyłożenia projektu tego miejscowego planu zagospodarowania przestrzennego albo jego zmiany do publicznego wglądu,
+- **1)** przed dniem utraty mocy studium uwarunkowań i kierunków zagospodarowania przestrzennego gminy w danej gminie ogłoszono o terminie wyłożenia do publicznego wglądu albo ogłoszono o rozpoczęciu konsultacji społecznych projektu tego miejscowego planu zagospodarowania przestrzennego albo jego zmiany;
 - **2)** miejscowy plan zagospodarowania przestrzennego albo jego zmiana dotyczy wyłącznie lokalizacji inwestycji celu publicznego lub
 - **3)** miejscowy plan zagospodarowania przestrzennego albo jego zmiana dotyczy wyłącznie lokalizacji inwestycji w zakresie gospodarowania strategicznymi zasobami naturalnymi kraju w rozumieniu ustawy z dnia 6 lipca 2001 r. o zachowaniu narodowego charakteru strategicznych zasobów naturalnych kraju lub działalności, o której mowa w art. 21 ust. 1 pkt 1 i 2a ustawy z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze.
 
@@ -1587,15 +1609,23 @@ source: pdf
 
 **Art. 74.** Dotychczasowe plany ochrony parków narodowych, rezerwatów przyrody i parków krajobrazowych oraz plany zadań ochronnych i plany ochrony dla obszarów Natura 2000 zachowują moc do dnia wejścia w życie nowych planów ochrony lub planów zadań ochronnych dla danej formy ochrony przyrody i mogą być zmieniane.
 
-**Art. 75.** Uchwały w sprawie ustalenia lokalizacji inwestycji mieszkaniowej lub inwestycji towarzyszącej, o których mowa w przepisach ustawy zmienianej w art. 45, podjęte przed dniem 1 stycznia 2026 r., zachowują moc i stosuje się do nich przepisy dotychczasowe.
+**Art. 75.** Uchwały w sprawie ustalenia lokalizacji inwestycji mieszkaniowej lub inwestycji towarzyszącej, o których mowa w przepisach ustawy zmienianej w art. 45, podjęte przed dniem [1 lipca 2026 r.]<1 września 2026 r.>, zachowują moc i stosuje się do nich przepisy dotychczasowe.
 
-**Art. 76.** Do inwestycji mieszkaniowych lub inwestycji towarzyszących, o których mowa w ustawie zmienianej w art. 45, określonych we wniosku o ustalenie lokalizacji inwestycji złożonym przed dniem 1 stycznia 2026 r., stosuje się przepisy ustaw zmienianych w art. 11–13, art. 73 ust. 2b pkt 4 ustawy zmienianej w art. 16, art. 1b i art. 9a ustawy zmienianej w art. 22, art. 10 ust. 2 pkt 4a ustawy zmienianej w art. 41 oraz art. 28 ust. 6, 7 i 11, art. 29 ust. 1 pkt 8 lit. i oraz pkt 10, art. 99 ust. 4 pkt 4 lit. e tiret dwunaste, art. 120n ust. 1 pkt 9 lit. h, art. 120zl ust. 1 pkt 3 lit. i oraz art. 120zs ust. 1 ustawy zmienianej w art. 43 w brzmieniu obowiązującym w dniu 31 grudnia 2025 r. oraz art. 53.
+**Art. 76.**
 
-**Art. 77.** Środki, o których mowa w art. 39b ust. 1 pkt 5f ustawy zmienianej w art. 13 w brzmieniu dotychczasowym, pochodzące z umów i decyzji, o których mowa w art. 38 ust. 2 i 3 ustawy zmienianej w art. 45, zawartych i wydanych przed dniem 1 stycznia 2026 r. stanowią wpływy Krajowego Funduszu Drogowego, o którym mowa w art. 1 ust. 1a ustawy zmienianej w art. 13.
+1. Do inwestycji mieszkaniowych lub inwestycji towarzyszących, o których mowa w ustawie zmienianej w art. 45, określonych we wniosku o ustalenie lokalizacji inwestycji złożonym przed dniem [1 lipca 2026 r.] <1 września 2026 r.>, stosuje się przepisy ustaw zmienianych w art. 11–13, art. 73 ust. 2b pkt 4 ustawy zmienianej w art. 16, art. 1b i art. 9a ustawy zmienianej w art. 22, art. 10 ust. 2 pkt 4a ustawy zmienianej w art. 41, art. 28 ust. 6, 7 i 11, art. 29 ust. 1 pkt 8 lit. i oraz pkt 10, art. 99 ust. 4 pkt 4 lit. e tiret dwunaste, art. 120n ust. 1 pkt 9 lit. h, art. 120zl ust. 1 pkt 3 lit. i oraz art. 120zs ust. 1 ustawy zmienianej w art. 43 oraz przepisy ustawy zmienianej w art. 45 w brzmieniu obowiązującym w dniu [30 czerwca 2026 r.] <31 sierpnia 2026 r.> oraz art. 53.
+
+2. Do inwestycji mieszkaniowych lub inwestycji towarzyszących, o których mowa w ustawie zmienianej w art. 45, określonych we wniosku o ustalenie lokalizacji inwestycji złożonym przed dniem [1 lipca 2026 r.] <1 września 2026 r.> oraz przed dniem wejścia w życie planu ogólnego gminy w danej gminie stosuje się studia uwarunkowań i kierunków zagospodarowania przestrzennego gmin w brzmieniu dotychczasowym.
+
+**Art. 77.** Środki, o których mowa w art. 39b ust. 1 pkt 5f ustawy zmienianej w art. 13 w brzmieniu dotychczasowym, pochodzące z umów i decyzji, o których mowa w art. 38 ust. 2 i 3 ustawy zmienianej w art. 45, zawartych i wydanych przed dniem [1 lipca 2026 r.] <1 września 2026 r.> stanowią wpływy Krajowego Funduszu Drogowego, o którym mowa w art. 1 ust. 1a ustawy zmienianej w art. 13.
 
 **Art. 78.** Ustawa wchodzi w życie po upływie 30 dni od dnia ogłoszenia, z wyjątkiem:
 
-- **1)** art. 1 pkt 62 lit. e w zakresie ust. 3b oraz art. 67 ust. 3 pkt 3, które wchodzą w życie z dniem 1 stycznia 2025 r.;
-- **2)** art. 1 pkt 10 w zakresie art. 8f i art. 8g ust. 3 i 4, pkt 12 w zakresie art. 13b pkt 1 i art. 13i ust. 3 pkt 4, 7 i 11, pkt 17 lit. d, g i lit. k w zakresie pkt 13c, pkt 25 w zakresie art. 27b ust. 4 pkt 3 i 7, pkt 29 lit. b, pkt 38 lit. b tiret drugie, tiret trzecie w zakresie pkt 7b i tiret piąte w zakresie pkt 11, pkt 39 w zakresie art. 37eb ust. 4 pkt 1 i art. 37ec ust. 2 pkt 3 i 8, pkt 45 lit. a tiret drugie, trzecie i tiret szóste w zakresie pkt 7, pkt 47 lit. a tiret czwarte i szóste, pkt 53 i 60, pkt 62 lit. b i f, pkt 63 i 64, art. 6 pkt 1 lit. a i b, art. 11–13, art. 14 pkt 2 lit. b, art. 16 pkt 3, art. 22 pkt 1 i 3, art. 27 pkt 4–9, art. 37 pkt 2 lit. d w zakresie ust. 8 i 9, art. 39 pkt 2, art. 41 pkt 1 w zakresie pkt 4a, art. 43 pkt 1, 3, 5, 10, pkt 11 lit. b i pkt 13 lit. a w zakresie ust. 1, art. 54, art. 56 ust. 2, art. 62, art. 67 ust. 3 pkt 3 i art. 75–77, które wchodzą w życie z dniem 1 stycznia 2026 r.
+- **1)** (uchylony)
+- **2)** art. 1 pkt 60 i art. 62, które wchodzą w życie z dniem 1 stycznia 2026 r.;
+- **3)** art. 1 pkt 64 w zakresie oznaczenia i tytułu rozdziału 5b, art. 67d–67g, art. 67h ust. 1 pkt 1–8, 11–13 i 15 oraz ust. 6 i 7, art. 67i i art. 67j oraz art. 52a, które wchodzą w życie z dniem 1 lipca 2026 r.;
+- **4)** art. 1 pkt 12 w zakresie art. 13b pkt 1, pkt 29 lit. b, art. 6 pkt 1 lit. a i b, art. 11– 13, art. 14 pkt 2 lit. b, art. 16 pkt 3, art. 22 pkt 1 i 3, art. 27 pkt 4–9, art. 39 pkt 2, art. 41 pkt 1 w zakresie pkt 4a, art. 43 pkt 1, 3, 5 i 10, pkt 11 lit. b i pkt 13 lit. a w zakresie ust. 1, art. 61a i art. 75–77, które wchodzą w życie z dniem 1 września 2026 r.;
+- **5)** art. 1 pkt 10 w zakresie art. 8f i art. 8g ust. 3 i 4, pkt 12 w zakresie art. 13i ust. 3 pkt 4, 7 i 11, pkt 17 lit. d, g i lit. k w zakresie pkt 13c, pkt 25 w zakresie art. 27b ust. 4 pkt 3 i 7, pkt 38 lit. b tiret drugie, tiret trzecie w zakresie pkt 7b i tiret piąte w zakresie pkt 11, pkt 39 w zakresie art. 37eb ust. 4 pkt 1 i art. 37ec ust. 2 pkt 3 i 8, pkt 45 lit. a tiret drugie i trzecie oraz tiret szóste w zakresie pkt 7, pkt 47 lit. a tiret czwarte i szóste, pkt 62 lit. b i lit. f, pkt 63 i pkt 64 w zakresie art. 67h ust. 2–5, art. 37 pkt 2 lit. d w zakresie ust. 8 i 9, art. 54 i art. 56 ust. 2, które wchodzą w życie z dniem 1 października 2026 r.;
+- **6)** art. 1 pkt 53, pkt 62 lit. e w zakresie ust. 3b, pkt 64 w zakresie art. 67h ust. 1 pkt 9, 10 i 14, art. 56 ust. 3 oraz art. 67 ust. 3 pkt 3, które wchodzą w życie z dniem 1 lipca 2029 r. Załącznik do ustawy z dnia 7 (Dz. U. poz. 1688)
 
 

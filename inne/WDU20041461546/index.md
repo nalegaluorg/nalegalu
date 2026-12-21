@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2004-05-27 |
 | Data wydania | 2004-06-28 |
-| Ostatnia zmiana | 2026-06-25 |
+| Ostatnia zmiana | 2026-12-11 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20041461546) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2004/1546/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne
@@ -49,7 +49,7 @@ source: pdf
 - **10)** Krajowego Depozytu Papierów Wartościowych Spółki Akcyjnej oraz spółki, której Krajowy Depozyt Papierów Wartościowych Spółka Akcyjna przekazał wykonywanie czynności z zakresu zadań, o których mowa w art. 48 ust. 2 ustawy o obrocie instrumentami finansowymi;
 - **11)** izb rozliczeniowych, o których mowa w art. 68a ustawy o obrocie instrumentami finansowymi – w zakresie prowadzenia funduszy zabezpieczających płynność rozliczeń transakcji lub systemu gwarantującego prawidłowe wykonanie zobowiązań wynikających z transakcji;
 - **12)** giełdowych izb rozrachunkowych, o których mowa w art. 2 pkt 4 ustawy z dnia 26 października 2000 r. o giełdach towarowych (Dz. U. z 2025 r. poz. 1119) – w zakresie organizowania i zarządzania systemem gwarantującym prawidłowe wykonanie zobowiązań wynikających z transakcji;
-- **13)** kontrahenta centralnego (CCP) w rozumieniu rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 648/2012 z dnia 4 lipca 2012 r. w sprawie instrumentów pochodnych będących przedmiotem obrotu poza rynkiem regulowanym, kontrahentów centralnych i repozytoriów transakcji (Dz. Urz. UE L 201 z 27.07.2012, str. 1, z późn. zm.) – w zakresie prowadzenia funduszy na wypadek niewykonania zobowiązania, o których mowa w art. 42 tego rozporządzenia;
+- **13)** CCP – w zakresie prowadzenia funduszy na wypadek niewykonania zobowiązania, o których mowa w art. 42 rozporządzenia 648/2012;
 - **14)** banków krajowych, spółdzielczych kas oszczędnościowo-kredytowych, firm inwestycyjnych i zakładów reasekuracji – prowadzona w zakresie uregulowanym odrębnymi przepisami.
 
 **Art. 2.** Ilekroć w ustawie jest mowa o:
@@ -58,7 +58,7 @@ source: pdf
 - **1b)** ustawie o ofercie publicznej – rozumie się przez to ustawę z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych (Dz. U. z 2025 r. poz. 592);
 - **1c)** ustawie o nadzorze nad rynkiem kapitałowym – rozumie się przez to ustawę z dnia 29 lipca 2005 r. o nadzorze nad rynkiem kapitałowym (Dz. U. z 2024 r. poz. 1161 i 1222 oraz z 2025 r. poz. 146 i 1069);
 - **2)** ustawie o rachunkowości – rozumie się przez to ustawę z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2023 r. poz. 120, z późn. zm. );
-- **2a)** rozporządzeniu 584/2010 – rozumie się przez to rozporządzenie Komisji (UE) nr 584/2010 z dnia 1 lipca 2010 r. w sprawie wykonania dyrektywy Parlamentu Europejskiego i Rady 2009/65/WE w zakresie formatu i treści standardowego powiadomienia w formie pisemnej i zaświadczenia dotyczącego UCITS, wykorzystania łączności elektronicznej przez właściwe organy do celów powiadamiania oraz w zakresie procedur dotyczących kontroli na miejscu i dochodzeń oraz wymiany informacji między właściwymi organami (Dz. Urz. UE L 176 z 10.07.2010, str. 16);
+- **2a)** rozporządzeniu 584/2010 – rozumie się przez to rozporządzenie Komisji (UE) nr 584/2010 z dnia 1 lipca 2010 r. w sprawie wykonania dyrektywy Parlamentu Europejskiego i Rady 2009/65/WE w zakresie formatu i treści standardowego powiadomienia w formie pisemnej i zaświadczenia dotyczącego UCITS, wykorzystania łączności elektronicznej przez właściwe organy do celów powiadamiania oraz w zakresie procedur dotyczących kontroli na miejscu i dochodzeń oraz wymiany informacji między właściwymi organami (Dz. Urz. UE L 176 z 10.07.2010, str. 16); 2aa) rozporządzeniu 648/2012 – rozumie się przez to rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 648/2012 z dnia 4 lipca 2012 r. w sprawie instrumentów pochodnych będących przedmiotem obrotu poza rynkiem regulowanym, kontrahentów centralnych i repozytoriów transakcji (Dz. Urz. UE L 201 z 27.07.2012, str. 1, z późn. zm.);
 - **2b)** rozporządzeniu 231/2013 – rozumie się przez to rozporządzenie delegowane Komisji (UE) nr 231/2013 z dnia 19 grudnia 2012 r. uzupełniające dyrektywę Parlamentu Europejskiego i Rady 2011/61/UE w odniesieniu do zwolnień, ogólnych warunków dotyczących prowadzenia działalności, depozytariuszy, dźwigni finansowej, przejrzystości i nadzoru (Dz. Urz. UE L 83 z 22.03.2013, str. 1);
 - **2c)** rozporządzeniu 345/2013 – rozumie się przez to rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 345/2013 z dnia 17 kwietnia 2013 r. w sprawie europejskich funduszy venture capital (Dz. Urz. UE L 115 z 25.04.2013, str. 1);
 - **2d)** rozporządzeniu 346/2013 – rozumie się przez to rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 346/2013 z dnia 17 kwietnia 2013 r. w sprawie europejskich funduszy na rzecz przedsiębiorczości społecznej (Dz. Urz. UE L 115 z 25.04.2013, str. 18);
@@ -127,12 +127,13 @@ source: pdf
     - **e)** bank, o którym mowa w art. 119 ust. 1 ustawy o obrocie instrumentami finansowymi;
 
 - **14)** firmie inwestycyjnej – rozumie się przez to firmę inwestycyjną w rozumieniu ustawy o obrocie instrumentami finansowymi;
+- **14a)** CCP – rozumie się przez to podmiot, o którym mowa w art. 2 pkt 1 rozporządzenia 648/2012, prowadzący działalność na podstawie zezwolenia, o którym mowa w art. 14 rozporządzenia 648/2012, albo uznany przez Europejski Urząd Nadzoru Giełd i Papierów Wartościowych na podstawie art. 25 rozporządzenia 648/2012;
 - **15)** banku krajowym – rozumie się przez to bank, o którym mowa w art. 4 ust. 1 pkt 1 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe;
 - **16)** banku zagranicznym – rozumie się przez to bank, o którym mowa w art. 4 ust. 1 pkt 2 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe;
 - **17)** instytucji kredytowej – rozumie się przez to instytucję kredytową, o której mowa w art. 4 ust. 1 pkt 17 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe;
 - **17a)** instrumentach finansowych – rozumie się przez to instrumenty finansowe, o których mowa w art. 2 ust. 1 ustawy o obrocie instrumentami finansowymi;
 - **18)** instrumentach pochodnych – rozumie się przez to prawa majątkowe, których cena rynkowa zależy bezpośrednio lub pośrednio od ceny lub wartości papierów wartościowych, o których mowa w art. 3 pkt 1 lit. a ustawy o obrocie instrumentami finansowymi, oraz inne prawa majątkowe, których cena rynkowa bezpośrednio lub pośrednio zależy od kształtowania się ceny rynkowej walut obcych lub od zmiany wysokości stóp procentowych;
-- **19)** niewystandaryzowanych instrumentach pochodnych – rozumie się przez to instrumenty pochodne, które są przedmiotem obrotu poza rynkiem zorganizowanym, a ich treść jest lub może być przedmiotem negocjacji między stronami;
+- **19)** niewystandaryzowanych instrumentach pochodnych – rozumie się przez to instrumenty pochodne, które są przedmiotem obrotu poza rynkiem zorganizowanym;
 - **20)** bazie instrumentów pochodnych – rozumie się przez to papiery wartościowe, instrumenty rynku pieniężnego lub inne prawa majątkowe, a także określone indeksy, kursy walut, stopy procentowe, stanowiące podstawę do ustalenia ceny instrumentu pochodnego lub niewystandaryzowanego instrumentu pochodnego;
 - **20a)** instrumentach pochodnych właściwych AFI – rozumie się przez to instrumenty finansowe, o których mowa w art. 2 ust. 1 pkt 2 lit. c–i ustawy o obrocie instrumentami finansowymi, będące przedmiotem umów zawieranych przez alternatywną spółkę inwestycyjną lub unijny AFI zarządzany przez towarzystwo lub zarządzającego ASI;
 - **21)** instrumentach rynku pieniężnego – rozumie się przez to papiery wartościowe lub prawa majątkowe inkorporujące wyłącznie wierzytelności pieniężne:
@@ -754,7 +755,7 @@ source: pdf
 - **1)** nie przyjmuje wpłat na nabycie jednostek uczestnictwa lub tytułów uczestnictwa, nie otrzymuje i nie przekazuje wypłat z tytułu ich odkupienia oraz nie przechowuje jednostek uczestnictwa, tytułów uczestnictwa ani środków pieniężnych osób nabywających lub umarzających jednostki uczestnictwa lub tytuły uczestnictwa za pośrednictwem tego podmiotu;
 - **2)** nie wykonuje żadnych czynności, o których mowa w art. 69 ust. 2 ustawy o obrocie instrumentami finansowymi, poza czynnościami, o których mowa w ust. 2 i 2b;
 - **3)** prowadzi działalność, o której mowa w ust. 2 i 2b, wyłącznie na terytorium Rzeczypospolitej Polskiej;
-- **4)** przekazuje zlecenia nabycia lub odkupienia jednostek uczestnictwa lub tytułów uczestnictwa wyłącznie do funduszu inwestycyjnego, funduszu zagranicznego, funduszu inwestycyjnego otwartego z siedzibą w państwie należącym do EEA, firmy inwestycyjnej, banku, instytucji kredytowej, oddziału firmy inwestycyjnej posiadającej siedzibę w państwie członkowskim lub w państwie należącym do EEA, lub do oddziału banku zagranicznego.
+- **4)** przekazuje zlecenia nabycia lub odkupienia jednostek uczestnictwa lub tytułów uczestnictwa wyłącznie do funduszu inwestycyjnego, funduszu zagranicznego, funduszu inwestycyjnego otwartego z siedzibą w państwie należącym do EEA, firmy inwestycyjnej, banku, instytucji kredytowej, oddziału firmy inwestycyjnej posiadającej siedzibę w państwie członkowskim lub w państwie należącym do EEA, lub do [oddziału banku zagranicznego] <oddziału z państwa trzeciego>.
 
 2b. Podmiot, o którym mowa w ust. 2, jest uprawniony także do świadczenia nieodpłatnego doradztwa inwestycyjnego w odniesieniu do jednostek uczestnictwa lub tytułów uczestnictwa instytucji wspólnego inwestowania, w zakresie których podmiot ten posiada zezwolenie na pośredniczenie w przyjmowaniu i przekazywaniu zleceń.
 
@@ -2821,9 +2822,7 @@ source: pdf
 1. Komisja wykreśla zarządzającego ASI z rejestru zarządzających ASI z urzędu w przypadku:
 
 - **1)** ogłoszenia upadłości zarządzającego ASI lub otwarcia jego likwidacji;
-- **1a)** wykreślenia zarządzającego ASI z rejestru przedsiębiorców Krajowego Rejestru Sądowego;
-- **1b)** nieuiszczenia opłaty za wpis do rejestru zarządzających ASI, powiększonej o należne odsetki, w terminie 6 miesięcy od dnia doręczenia pisma informującego o wpisie do rejestru zarządzających ASI oraz wysokości związanej z tym opłaty;
-- **1c)** nieuiszczenia rocznej opłaty na pokrycie kosztów nadzoru nad rynkiem kapitałowym, o której mowa w art. 236 ust. 2g, powiększonej o należne odsetki, w terminie 6 miesięcy od dnia powstania obowiązku uiszczenia tej opłaty;
+- **1a)** wykreślenia zarządzającego ASI z rejestru przedsiębiorców Krajowego Rejestru Sądowego; [1b) nieuiszczenia opłaty za wpis do rejestru zarządzających ASI, powiększonej o należne odsetki, w terminie 6 miesięcy od dnia doręczenia pisma informującego o wpisie do rejestru zarządzających ASI oraz wysokości związanej z tym opłaty;] 1c) nieuiszczenia rocznej opłaty na pokrycie kosztów nadzoru nad rynkiem kapitałowym, o której mowa w art. 236 ust. 2g, powiększonej o należne odsetki, w terminie 6 miesięcy od dnia powstania obowiązku uiszczenia tej opłaty;
 - **1d)** nieprzekazania sprawozdania okresowego, o którym mowa w art. 222c ust. 1, uwzględniającego informacje określone w art. 222e ust. 1, w terminie 6 miesięcy od dnia upływu terminu na przekazanie tego sprawozdania;
 - **2)** niewykonywania działalności zarządzania ASI przez okres kolejnych 12 miesięcy;
 - **3)** wydania zgodnie z art. 70ze ust. 3 albo art. 229a ust. 2 ostatecznej decyzji o wykreśleniu zarządzającego ASI z rejestru zarządzających ASI;
@@ -2832,7 +2831,7 @@ source: pdf
 
 2. Na wniosek zarządzającego ASI, który nie zarządza żadną alternatywną spółką inwestycyjną, Komisja wykreśla go z rejestru zarządzających ASI przed upływem terminu określonego w ust. 1 pkt 2.
 
-3. W przypadku wykreślenia zarządzającego ASI z rejestru zarządzających ASI zgodnie z ust. 1 pkt 1–3 przepisy art. 70x ust. 3 i 4 oraz art. 70y stosuje się odpowiednio.
+3. W przypadku wykreślenia zarządzającego ASI z rejestru zarządzających ASI zgodnie z [ust. 1 pkt 1–3] <ust. 1 pkt 1, 1a lub 1c–3> przepisy art. 70x ust. 3 i 4 oraz art. 70y stosuje się odpowiednio.
 
 **Art. 70zg.** Minister właściwy do spraw instytucji finansowych określi, w drodze rozporządzenia, sposób prowadzenia rejestru zarządzających ASI przez Komisję, w tym sposób dokonywania wpisów oraz tryb jego udostępniania, uwzględniając zapewnienie sprawności postępowania.
 
@@ -3591,11 +3590,11 @@ source: pdf
 - **2)** (uchylony)
 - **3)** warunki, jakie powinny spełniać niewystandaryzowane instrumenty pochodne oraz podmioty będące stroną umowy z funduszem,
 - **4)** warunki i zasady zajmowania przez fundusz pozycji w instrumentach pochodnych,
-- **5)** sposób ustalenia oraz maksymalną wartość ryzyka kontrahenta wynikającą z transakcji niewystandaryzowanymi instrumentami pochodnymi,
+- **5)** sposób ustalenia oraz maksymalną wartość ryzyka kontrahenta wynikającą z transakcji instrumentami pochodnymi nierozliczanymi przez CCP,
 - **6)** sposób wyznaczenia maksymalnego zaangażowania funduszu w instrumenty pochodne,
 - **7)** (uchylony)
 - **8)** warunki, jakie muszą spełniać uznane indeksy,
-- **9)** warunki, jakie muszą spełniać indeksy stanowiące bazę instrumentów pochodnych, w tym niewystandaryzowanych instrumentów pochodnych – w celu zapewnienia ochrony interesów uczestników funduszu inwestycyjnego otwartego.
+- **9)** wykaz indeksów, które mogą stanowić bazę instrumentów pochodnych, w tym niewystandaryzowanych instrumentów pochodnych, oraz warunki, jakie muszą spełniać inne indeksy, aby mogły stanowić bazę takich instrumentów – w celu zapewnienia ochrony interesów uczestników funduszu inwestycyjnego otwartego.
 
 **Art. 94a.**
 
@@ -3623,9 +3622,9 @@ source: pdf
 
 3. Limit, o którym mowa w ust. 1, może być zwiększony do 10 %, jeżeli łączna wartość lokat w papiery wartościowe i instrumenty rynku pieniężnego podmiotów, w których fundusz ulokował ponad 5 % wartości aktywów, nie przekroczy 40 % wartości aktywów funduszu oraz gdy statut funduszu to przewiduje.
 
-4. Przepisów ust. 1 i 3 nie stosuje się do depozytów i transakcji, których przedmiotem są niewystandaryzowane instrumenty pochodne, zawieranych z podmiotami podlegającymi nadzorowi właściwego organu nadzoru nad rynkiem finansowym.
+4. Przepisów ust. 1 i 3 nie stosuje się do depozytów i transakcji, których przedmiotem są instrumenty pochodne, zawieranych z podmiotami podlegającymi nadzorowi właściwego organu nadzoru nad rynkiem finansowym.
 
-5. Łączna wartość lokat w papiery wartościowe lub instrumenty rynku pieniężnego wyemitowane przez jeden podmiot, depozyty w tym podmiocie oraz wartość ryzyka kontrahenta wynikająca z transakcji, których przedmiotem są niewystandaryzowane instrumenty pochodne, zawartych z tym podmiotem, nie może przekroczyć 20 % wartości aktywów funduszu.
+5. Łączna wartość lokat w papiery wartościowe lub instrumenty rynku pieniężnego wyemitowane przez jeden podmiot, depozyty w tym podmiocie oraz wartość ryzyka kontrahenta wynikająca z transakcji, których przedmiotem są instrumenty pochodne nierozliczane przez CCP, zawartych z tym podmiotem, nie może przekroczyć 20 % wartości aktywów funduszu.
 
 **Art. 97.**
 
@@ -3638,7 +3637,7 @@ source: pdf
 
 2. Suma lokat w papiery wartościowe, o których mowa w ust. 1, nie może przekraczać 80 % wartości aktywów funduszu.
 
-3. Łączna wartość lokat w papiery wartościowe lub instrumenty rynku pieniężnego wyemitowane przez ten sam bank hipoteczny, depozyty w tym podmiocie oraz wartość ryzyka kontrahenta wynikająca z transakcji, których przedmiotem są niewystandaryzowane instrumenty pochodne, zawartych z tym samym bankiem, nie może przekroczyć 35 % wartości aktywów funduszu.
+3. Łączna wartość lokat w papiery wartościowe lub instrumenty rynku pieniężnego wyemitowane przez ten sam bank hipoteczny, depozyty w tym podmiocie oraz wartość ryzyka kontrahenta wynikająca z transakcji, których przedmiotem są instrumenty pochodne nierozliczane przez CCP, zawartych z tym samym bankiem, nie może przekroczyć 35 % wartości aktywów funduszu.
 
 4. Lokat w listy zastawne nie uwzględnia się przy ustalaniu limitu, o którym mowa w art. 96 ust. 3.
 
@@ -3666,7 +3665,7 @@ source: pdf
 
 1. Fundusz inwestycyjny otwarty może lokować do 35 % wartości aktywów funduszu w papiery wartościowe emitowane przez Skarb Państwa, Narodowy Bank Polski, jednostkę samorządu terytorialnego, państwo członkowskie, jednostkę samorządu terytorialnego państwa członkowskiego, państwo należące do OECD lub międzynarodową instytucję finansową, której członkiem jest Rzeczpospolita Polska lub co najmniej jedno państwo członkowskie.
 
-2. Fundusz inwestycyjny otwarty może lokować do 35 % wartości aktywów funduszu w papiery wartościowe poręczone lub gwarantowane przez podmioty, o których mowa w ust. 1, przy czym łączna wartość lokat w papiery wartościowe lub instrumenty rynku pieniężnego wyemitowane przez podmiot, którego papiery wartościowe są poręczane lub gwarantowane, depozytów w tym podmiocie oraz wartość ryzyka kontrahenta wynikająca z transakcji, których przedmiotem są niewystandaryzowane instrumenty pochodne, zawartych z tym podmiotem, nie może przekroczyć 35 % wartości aktywów funduszu.
+2. Fundusz inwestycyjny otwarty może lokować do 35 % wartości aktywów funduszu w papiery wartościowe poręczone lub gwarantowane przez podmioty, o których mowa w ust. 1, przy czym łączna wartość lokat w papiery wartościowe lub instrumenty rynku pieniężnego wyemitowane przez podmiot, którego papiery wartościowe są poręczane lub gwarantowane, depozytów w tym podmiocie oraz wartość ryzyka kontrahenta wynikająca z transakcji, których przedmiotem są instrumenty pochodne nierozliczane przez CCP, zawartych z tym podmiotem, nie może przekroczyć 35 % wartości aktywów funduszu.
 
 3. Fundusz inwestycyjny otwarty może nie stosować ograniczeń, o których mowa w ust. 1 i 2, jeżeli statut tak stanowi oraz wskazuje emitenta, poręczyciela lub gwaranta.
 
@@ -3963,11 +3962,11 @@ source: pdf
 - **3)** warunki, jakie powinny spełniać niewystandaryzowane instrumenty pochodne oraz podmioty będące stroną umowy ze specjalistycznym funduszem inwestycyjnym otwartym stosującym zasady i ograniczenia inwestycyjne określone dla funduszu inwestycyjnego otwartego,
 - **4)** warunki i zasady zajmowania przez specjalistyczny fundusz inwestycyjny otwarty stosujący zasady i ograniczenia inwestycyjne określone dla funduszu inwestycyjnego otwartego pozycji w instrumentach pochodnych,
 - **5)** warunki zajmowania przez specjalistyczny fundusz inwestycyjny otwarty stosujący zasady i ograniczenia inwestycyjne określone dla funduszu inwestycyjnego zamkniętego pozycji w lokatach, o których mowa w art. 145 ust. 1 pkt 5 i 6,
-- **6)** sposób ustalenia oraz maksymalną wartość ryzyka kontrahenta wynikającą z transakcji, których przedmiotem są niewystandaryzowane instrumenty pochodne,
+- **6)** sposób ustalenia oraz maksymalną wartość ryzyka kontrahenta wynikającą z transakcji, których przedmiotem są instrumenty pochodne nierozliczane przez CCP,
 - **7)** sposób wyznaczenia maksymalnego zaangażowania specjalistycznego funduszu inwestycyjnego otwartego stosującego zasady i ograniczenia inwestycyjne określone dla funduszu inwestycyjnego otwartego w instrumenty pochodne,
 - **8)** sposób wyznaczenia maksymalnego zaangażowania specjalistycznego funduszu inwestycyjnego otwartego stosującego zasady i ograniczenia inwestycyjne określone dla funduszu inwestycyjnego zamkniętego w lokaty, o których mowa w art. 145 ust. 1 pkt 5 i 6,
 - **9)** warunki, jakie muszą spełniać uznane indeksy,
-- **10)** warunki, jakie muszą spełniać indeksy stanowiące bazę instrumentów pochodnych, w tym niewystandaryzowanych instrumentów pochodnych – w celu zapewnienia ochrony interesu uczestników specjalistycznego funduszu inwestycyjnego otwartego, mając na względzie możliwość stosowania przez specjalistyczny fundusz inwestycyjny otwarty zasad i ograniczeń inwestycyjnych określonych dla funduszu inwestycyjnego otwartego albo funduszu inwestycyjnego zamkniętego.
+- **10)** wykaz indeksów, które mogą stanowić bazę instrumentów pochodnych, w tym niewystandaryzowanych instrumentów pochodnych, oraz warunki, jakie muszą spełniać inne indeksy, aby mogły stanowić bazę takich instrumentów – w celu zapewnienia ochrony interesu uczestników specjalistycznego funduszu inwestycyjnego otwartego, mając na względzie możliwość stosowania przez specjalistyczny fundusz inwestycyjny otwarty zasad i ograniczeń inwestycyjnych określonych dla funduszu inwestycyjnego otwartego albo funduszu inwestycyjnego zamkniętego.
 
 #### Rozdział 3 Fundusze inwestycyjne zamknięte
 
@@ -4673,7 +4672,7 @@ source: pdf
 
 - **1)** warunki lokowania przez fundusz inwestycyjny zamknięty aktywów w niewystandaryzowane instrumenty pochodne,
 - **2)** warunki zajmowania przez fundusz inwestycyjny zamknięty pozycji w lokatach, o których mowa w art. 145 ust. 1 pkt 5 i 6,
-- **3)** sposób ustalenia oraz maksymalną wartość ryzyka kontrahenta wynikającą z transakcji, których przedmiotem są niewystandaryzowane instrumenty pochodne,
+- **3)** sposób ustalenia oraz maksymalną wartość ryzyka kontrahenta wynikającą z transakcji, których przedmiotem są instrumenty pochodne nierozliczane przez CCP,
 - **4)** sposób wyznaczenia oraz wartość maksymalnego zaangażowania funduszu inwestycyjnego zamkniętego w lokaty, o których mowa w art. 145 ust. 1 pkt 5 i 6,
 - **5)** (uchylony)
 - **6)** warunki, jakie muszą spełniać indeksy stanowiące bazę instrumentów pochodnych, w tym niewystandaryzowanych instrumentów pochodnych – w celu zapewnienia ochrony interesów uczestników funduszu inwestycyjnego zamkniętego.
@@ -7317,22 +7316,10 @@ source: pdf
 
 **Art. 235.** (uchylony)
 
-**Art. 236.**
-
-1. Udzielenie przez Komisję zezwolenia albo zgody, o których mowa w art. 46 ust. 3a, art. 46b ust. 2, art. 70g ust. 6, art. 80 ust. 1, art. 93 ust. 2 i 3, art. 208a ust. 1, art. 208i ust. 1 pkt 2 oraz art. 208zc ust. 2, podlega opłacie w wysokości nie większej niż równowartość w złotych 4500 euro.
-
-1a. W przypadku gdy zezwolenie na zarządzanie alternatywnymi funduszami inwestycyjnymi jest udzielane:
+**Art. 236.** [1. Udzielenie przez Komisję zezwolenia albo zgody, o których mowa w art. 46 ust. 3a, art. 46b ust. 2, art. 70g ust. 6, art. 80 ust. 1, art. 93 ust. 2 i 3, art. 208a ust. 1, art. 208i ust. 1 pkt 2 oraz art. 208zc ust. 2, podlega opłacie w wysokości nie większej niż równowartość w złotych 4500 euro.] <1. Wniosek o udzielenie zezwolenia albo zgody, o której mowa w art. 42b ust. 1, art. 46 ust. 3a, art. 46b ust. 2, art. 70g ust. 6, art. 80 ust. 1, art. 93 ust. 2 i 3, art. 208a ust. 1, art. 208i ust. 1 pkt 2 oraz art. 208zc ust. 2, podlega opłacie w wysokości niewiększej niż równowartość w złotych 4500 euro.> 1a. W przypadku gdy zezwolenie na zarządzanie alternatywnymi funduszami inwestycyjnymi jest udzielane:
 
 - **1)** towarzystwu – wysokość opłaty, o której mowa w ust. 1, nie może być większa niż równowartość w złotych 2000 euro;
-- **2)** spółce wraz z zezwoleniem na wykonywanie działalności przez towarzystwo – udzielenie obu tych zezwoleń podlega jednej opłacie w wysokości nie większej niż równowartość w złotych 4500 euro.
-
-1b. Udzielenie przez Komisję zezwolenia na wykonywanie działalności przez zarządzającego ASI podlega opłacie w wysokości nie większej niż równowartość w złotych 4500 euro.
-
-1c. Wpis zarządzającego ASI do rejestru zarządzających ASI podlega opłacie w wysokości nie większej niż równowartość w złotych 2000 euro.
-
-2. Wpis do rejestru, o którym mowa w art. 263, odpowiednio funduszu zagranicznego lub funduszu inwestycyjnego otwartego z siedzibą w państwie należącym do EEA, podlega opłacie w wysokości nie większej niż równowartość w złotych 4500 euro. W przypadku funduszu z wydzielonymi subfunduszami takiej opłacie podlega również wpis do rejestru drugiego i każdego następnego subfunduszu.
-
-2a. Towarzystwo funduszy inwestycyjnych jest obowiązane do wnoszenia rocznej opłaty ustalanej na podstawie średniej rocznej sumy wartości aktywów funduszy inwestycyjnych, wartości aktywów zbiorczych portfeli papierów wartościowych oraz wartości portfeli, w skład których wchodzi jeden lub większa liczba instrumentów finansowych, zwanej dalej „średnią roczną sumą aktywów”, zarządzanych przez dane towarzystwo, w wysokości nie wyższej niż iloczyn średniej rocznej sumy wartości aktywów zarządzanych przez dane towarzystwo oraz stawki nieprzekraczającej 0,008 %, jednak nie mniej niż równowartość w złotych 750 euro. Średnią roczną sumę aktywów wylicza się na podstawie sumy wartości aktywów funduszy inwestycyjnych, wartości aktywów zbiorczych portfeli papierów wartościowych oraz wartości portfeli, w skład których wchodzi jeden lub większa liczba instrumentów finansowych, ustalanej na ostatni dzień każdego miesiąca danego roku kalendarzowego, na podstawie danych wykazywanych w sprawozdaniach przekazywanych Komisji na podstawie art. 225 ust. 1.
+- **2)** spółce wraz z zezwoleniem na wykonywanie działalności przez towarzystwo – wniosek o udzielenie obu tych zezwoleń podlega jednej opłacie w wysokości niewiększej niż równowartość w złotych 4500 euro. <1aa. Złożenie zawiadomienia, o którym mowa w art. 54 ust. 1, podlega opłacie w wysokości niewiększej niż równowartość w złotych 4500 euro.> [1b. Udzielenie przez Komisję zezwolenia na wykonywanie działalności przez zarządzającego ASI podlega opłacie w wysokości nie większej niż równowartość w złotych 4500 euro.] <1b. Wniosek o udzielenie zezwolenia na wykonywanie działalności przez zarządzającego ASI podlega opłacie w wysokości niewiększej niż równowartość w złotych 4500 euro.> [1c. Wpis zarządzającego ASI do rejestru zarządzających ASI podlega opłacie w wysokości nie większej niż równowartość w złotych 2000 euro.] <1c. Wniosek o wpis zarządzającego ASI do rejestru zarządzających ASI podlega opłacie w wysokości niewiększej niż równowartość w złotych 2000 euro.> [2. Wpis do rejestru, o którym mowa w art. 263, odpowiednio funduszu zagranicznego lub funduszu inwestycyjnego otwartego z siedzibą w państwie należącym do EEA, podlega opłacie w wysokości nie większej niż równowartość w złotych 4500 euro. W przypadku funduszu z wydzielonymi subfunduszami takiej opłacie podlega również wpis do rejestru drugiego i każdego następnego subfunduszu.] <2. Złożenie zawiadomienia, o którym mowa w art. 253 ust. 1, podlega opłacie w wysokości niewiększej niż równowartość w złotych 4500 euro. W przypadku funduszu z wydzielonymi subfunduszami opłacie podlega również złożenie zawiadomienia dotyczącego drugiego i każdego następnego subfunduszu. Opłatę wnosi fundusz zagraniczny albo fundusz inwestycyjny otwarty z siedzibą w państwie należącym do EEA, którego dotyczy zawiadomienie. Średnią roczną sumę aktywów wylicza się na podstawie sumy wartości aktywów funduszy inwestycyjnych, wartości aktywów zbiorczych portfeli papierów wartościowych oraz wartości portfeli, w skład których wchodzi jeden lub większa liczba instrumentów finansowych, ustalanej na ostatni dzień każdego miesiąca danego roku kalendarzowego, na podstawie danych wykazywanych w sprawozdaniach przekazywanych Komisji na podstawie art. 225 ust. 1.
 
 2b. Podmiot prowadzący rejestr uczestników funduszu inwestycyjnego, inny niż bank i dom maklerski, jest obowiązany do wnoszenia opłaty rocznej w wysokości równowartości w złotych 1500 euro.
 
@@ -7344,13 +7331,9 @@ source: pdf
 
 2f. Zewnętrznie zarządzający ASI prowadzący działalność na podstawie zezwolenia jest obowiązany do wnoszenia rocznej opłaty ustalanej na podstawie średniej rocznej sumy wartości aktywów alternatywnych spółek inwestycyjnych oraz unijnych AFI, zarządzanych przez danego zarządzającego ASI, w wysokości nie wyższej niż iloczyn średniej rocznej sumy wartości tych aktywów oraz stawki nieprzekraczającej 0,008 %, jednak nie mniej niż równowartość w złotych 750 euro. Średnią roczną sumę wartości aktywów alternatywnych spółek inwestycyjnych oraz unijnych AFI wylicza się na podstawie sumy wartości aktywów alternatywnych spółek inwestycyjnych oraz unijnych AFI ustalanej na ostatni dzień każdego miesiąca danego roku kalendarzowego, na podstawie danych wykazywanych w sprawozdaniach przekazywanych Komisji na podstawie art. 225 ust. 2a.
 
-2g. Zarządzający ASI prowadzący działalność na podstawie wpisu do rejestru zarządzających ASI jest obowiązany do wnoszenia opłaty rocznej w wysokości równowartości w złotych 750 euro.
+2g. Zarządzający ASI prowadzący działalność na podstawie wpisu do rejestru zarządzających ASI jest obowiązany do wnoszenia opłaty rocznej w wysokości równowartości w złotych 750 euro. [2h. Wpis unijnego AFI do rejestru, o którym mowa w art. 263r ust. 1, podlega opłacie w wysokości nie większej niż równowartość w złotych 2500 euro. W przypadku funduszu z wydzielonymi subfunduszami takiej opłacie podlega również wpis do rejestru drugiego i każdego następnego subfunduszu.] <2h. Złożenie zawiadomienia, o którym mowa w art. 263b ust. 1 i art. 263c ust. 1, podlega opłacie w wysokości niewiększej niż równowartość w złotych 2500 euro. W przypadku funduszu z wydzielonymi subfunduszami opłacie podlega również złożenie zawiadomienia dotyczącego drugiego i każdego następnego subfunduszu. Opłatę wnosi unijny AFI, którego dotyczy zawiadomienie.> 2i. Fundusz zagraniczny oraz fundusz inwestycyjny otwarty z siedzibą w państwie należącym do EEA, wpisane do rejestru, o którym mowa w art. 263 ust. 1, są obowiązane do wnoszenia opłaty rocznej w wysokości nie większej niż równowartość w złotych 2000 euro. W przypadku gdy fundusz taki jest funduszem z wydzielonymi subfunduszami, opłata roczna jest zwiększana o nie więcej niż równowartość w złotych 200 euro za każdy subfundusz wydzielony w tym funduszu wpisany do rejestru, o którym mowa w art. 263 ust. 1, począwszy od drugiego subfunduszu.
 
-2h. Wpis unijnego AFI do rejestru, o którym mowa w art. 263r ust. 1, podlega opłacie w wysokości nie większej niż równowartość w złotych 2500 euro. W przypadku funduszu z wydzielonymi subfunduszami takiej opłacie podlega również wpis do rejestru drugiego i każdego następnego subfunduszu.
-
-2i. Fundusz zagraniczny oraz fundusz inwestycyjny otwarty z siedzibą w państwie należącym do EEA, wpisane do rejestru, o którym mowa w art. 263 ust. 1, są obowiązane do wnoszenia opłaty rocznej w wysokości nie większej niż równowartość w złotych 2000 euro. W przypadku gdy fundusz taki jest funduszem z wydzielonymi subfunduszami, opłata roczna jest zwiększana o nie więcej niż równowartość w złotych 200 euro za każdy subfundusz wydzielony w tym funduszu wpisany do rejestru, o którym mowa w art. 263 ust. 1, począwszy od drugiego subfunduszu.
-
-2j. Towarzystwo, zarządzający ASI, zarządzający z UE oraz osoba prawna, o której mowa w art. 263h ust. 1, wprowadzający do obrotu na terytorium Rzeczypospolitej Polskiej unijny AFI lub alternatywny fundusz inwestycyjny z siedzibą w państwie należącym do EEA, są obowiązani do wnoszenia opłaty rocznej w wysokości nie większej niż równowartość w złotych 2000 euro za każdy fundusz wpisany do rejestru, o którym mowa w art. 263r ust. 1. W przypadku gdy fundusz taki jest funduszem z wydzielonymi subfunduszami, opłata roczna jest zwiększana o nie więcej niż równowartość w złotych 500 euro za każdy subfundusz wydzielony w tym funduszu wpisany do rejestru, o którym mowa w art. 263r ust. 1, począwszy od drugiego subfunduszu.
+2j. Towarzystwo, zarządzający ASI, zarządzający z UE oraz osoba prawna, o której mowa w art. 263h ust. 1, wprowadzający do obrotu na terytorium Rzeczypospolitej Polskiej unijny AFI lub alternatywny fundusz inwestycyjny z siedzibą w państwie należącym do EEA, są obowiązani do wnoszenia opłaty rocznej w wysokości nie większej niż równowartość w złotych 2000 euro za każdy fundusz wpisany do rejestru, o którym mowa w art. 263r ust. 1. W przypadku gdy fundusz taki jest funduszem z wydzielonymi subfunduszami, opłata roczna jest zwiększana o nie więcej niż równowartość w złotych 500 euro za każdy subfundusz wydzielony w tym funduszu wpisany do rejestru, o którym mowa w art. 263r ust. 1, począwszy od drugiego subfunduszu. <2k. Do wniosków, o których mowa w ust. 1, ust. 1a pkt 2 oraz ust. 1b i 1c, a także zawiadomienia, o którym mowa w art. 54 ust. 1, dołącza się dokument potwierdzający wniesienie opłaty.>
 
 3. Przeznaczenie i rozdysponowanie wpływów z opłat, o których mowa w ust. 1–2j, oraz ustalenie wysokości, naliczanie i uiszczanie tych opłat następuje na zasadach, w trybie i na warunkach określonych w art. 17 ustawy o nadzorze nad rynkiem kapitałowym.
 
@@ -7743,8 +7726,7 @@ source: pdf
 - **1)** szczegółowy opis sposobów zbywania na terytorium Rzeczypospolitej Polskiej tytułów uczestnictwa emitowanych przez fundusz zagraniczny, w tym zasad i warunków wpłacania i wypłacania kwot związanych z ich nabywaniem i odkupywaniem, oraz sposobu udostępniania informacji o funduszu;
 - **2)** wskazanie imienia i nazwiska lub firmy (nazwy) oraz miejsca zamieszkania lub siedziby oraz adresu w Rzeczypospolitej Polskiej przedstawiciela funduszu zagranicznego na terytorium Rzeczypospolitej Polskiej – w przypadku jego ustanowienia przez fundusz zagraniczny;
 - **3)** wskazanie firmy oraz siedziby i adresu agenta płatności funduszu zagranicznego na terytorium Rzeczypospolitej Polskiej – w przypadku jego ustanowienia przez fundusz zagraniczny;
-- **4)** treść dodatkowej informacji dla inwestorów nabywających tytuły uczestnictwa na terytorium Rzeczypospolitej Polskiej;
-- **5)** informacje niezbędne do wystawienia przez Komisję dokumentu potwierdzającego wniesienie przez fundusz zagraniczny opłaty za dokonanie wpisu do rejestru, o którym mowa w art. 263 ust. 1, lub przekazania przez Komisję informacji o opłatach na rzecz Komisji, jakim podlega fundusz zagraniczny.
+- **4)** treść dodatkowej informacji dla inwestorów nabywających tytuły uczestnictwa na terytorium Rzeczypospolitej Polskiej; [5) informacje niezbędne do wystawienia przez Komisję dokumentu potwierdzającego wniesienie przez fundusz zagraniczny opłaty za dokonanie wpisu do rejestru, o którym mowa w art. 263 ust. 1, lub przekazania przez Komisję informacji o opłatach na rzecz Komisji, jakim podlega fundusz zagraniczny.]
 
 4. Do zawiadomienia, o którym mowa w ust. 1, załącza się:
 
@@ -7756,7 +7738,8 @@ source: pdf
     - **c)** kluczowe informacje dla inwestorów – w przypadku zbywania przez fundusz zagraniczny tytułów uczestnictwa wyłącznie inwestorom innym niż inwestorzy indywidualni oraz udostępniania tym inwestorom kluczowych informacji dla inwestorów;
 
 - **4)** ostatnie roczne i półroczne sprawozdanie finansowe funduszu zagranicznego, jeżeli zostały sporządzone;
-- **5)** zaświadczenie sporządzone przez właściwe organy państwa macierzystego funduszu zagranicznego stwierdzające, że fundusz zagraniczny działa zgodnie z prawem wspólnotowym regulującym zasady zbiorowego inwestowania w papiery wartościowe.
+- **5)** zaświadczenie sporządzone przez właściwe organy państwa macierzystego funduszu zagranicznego stwierdzające, że fundusz zagraniczny działa zgodnie z prawem wspólnotowym regulującym zasady zbiorowego inwestowania w papiery wartościowe;
+- **6)** dokument potwierdzający wniesienie przez fundusz zagraniczny opłaty, o której mowa w art. 236 ust. 2.
 
 5. Przez regulamin funduszu zagranicznego, o którym mowa w ust. 4 pkt 1, rozumie się również statut tego funduszu lub statut albo regulamin spółki, jeżeli fundusz utworzony jest w formie spółki.
 
@@ -8090,14 +8073,14 @@ source: pdf
 - **5)** wskazanie państwa, na terytorium którego unijny AFI ma być wprowadzany do obrotu;
 - **6)** opis zasad wprowadzania do obrotu unijnego AFI;
 - **7)** opis procedur ustanowionych w celu zapobiegania jego wprowadzaniu przez zarządzającego z UE lub podmioty działające na jego zlecenie do obrotu wśród klientów detalicznych;
-- **8)** informacje, o których mowa w art. 222a ust. 2, w zakresie, w jakim nie są objęte informacjami, o których mowa w pkt 1–7 i w ust. 3 pkt 1;
-- **9)** adres, na który Komisja ma przekazać informacje o opłatach na rzecz Komisji, jakim podlega unijny AFI, oraz informacje niezbędne do wystawienia przez Komisję dokumentu potwierdzającego wniesienie przez unijny AFI opłaty na rzecz Komisji;
+- **8)** informacje, o których mowa w art. 222a ust. 2, w zakresie, w jakim nie są objęte informacjami, o których mowa w pkt 1–7 i w ust. 3 pkt 1; [9) adres, na który Komisja ma przekazać informacje o opłatach na rzecz Komisji, jakim podlega unijny AFI, oraz informacje niezbędne do wystawienia przez Komisję dokumentu potwierdzającego wniesienie przez unijny AFI opłaty na rzecz Komisji;]
 - **10)** informacje na temat rozwiązań technicznych i organizacyjnych, o których mowa w art. 263a ust. 2a – w przypadku, o którym mowa w art. 263a ust. 1 pkt 2.
 
 3. Do zawiadomienia, o którym mowa w ust. 1, załącza się:
 
 - **1)** regulacje wewnętrzne unijnego AFI;
-- **2)** zaświadczenie wystawione przez właściwy organ nadzoru państwa macierzystego zarządzającego z UE stwierdzające, że zarządzający z UE jest uprawniony do zarządzania unijnymi AFI o określonej strategii inwestycyjnej.
+- **2)** zaświadczenie wystawione przez właściwy organ nadzoru państwa macierzystego zarządzającego z UE stwierdzające, że zarządzający z UE jest uprawniony do zarządzania unijnymi AFI o określonej strategii inwestycyjnej;
+- **3)** dokument potwierdzający wniesienie przez unijny AFI opłaty, o której mowa w art. 236 ust. 2h.
 
 4. Zawiadomienie, o którym mowa w ust. 1, oraz dołączane do niego dokumenty powinny być sporządzone w języku polskim lub angielskim albo przetłumaczone na język polski lub angielski.
 
@@ -8135,11 +8118,8 @@ source: pdf
 - **3)** opis unijnego AFI lub informacje na jego temat, które zostały udostępnione inwestorom;
 - **4)** wskazanie siedziby AFI podstawowego, jeżeli unijny AFI działa jako AFI powiązany;
 - **5)** opis procedur ustanowionych w celu zapobiegania jego wprowadzaniu przez towarzystwo albo zarządzającego ASI lub podmioty działające na ich zlecenie do obrotu wśród klientów detalicznych;
-- **6)** informacje, o których mowa w art. 222a ust. 2, w zakresie, w jakim nie są objęte informacjami, o których mowa w pkt 1–5 i w ust. 3;
-- **7)** adres, na który Komisja ma przekazać informacje o opłatach na rzecz Komisji, jakim podlega unijny AFI, oraz informacje niezbędne do wystawienia przez Komisję dokumentu potwierdzającego wniesienie przez unijny AFI opłaty na rzecz Komisji;
-- **8)** informacje na temat rozwiązań technicznych i organizacyjnych, o których mowa w art. 263a ust. 2a – w przypadku, o którym mowa w art. 263a ust. 1 pkt 2.
-
-3. Do zawiadomienia, o którym mowa w ust. 1, załącza się regulacje wewnętrzne unijnego AFI.
+- **6)** informacje, o których mowa w art. 222a ust. 2, w zakresie, w jakim nie są objęte informacjami, o których mowa w pkt 1–5 i w ust. 3; [7) adres, na który Komisja ma przekazać informacje o opłatach na rzecz Komisji, jakim podlega unijny AFI, oraz informacje niezbędne do wystawienia przez Komisję dokumentu potwierdzającego wniesienie przez unijny AFI opłaty na rzecz Komisji;]
+- **8)** informacje na temat rozwiązań technicznych i organizacyjnych, o których mowa w art. 263a ust. 2a – w przypadku, o którym mowa w art. 263a ust. 1 pkt 2. [3. Do zawiadomienia, o którym mowa w ust. 1, załącza się regulacje wewnętrzne unijnego AFI.] <3. Do zawiadomienia, o którym mowa w ust. 1, załącza się regulacje wewnętrzne unijnego AFI oraz dokument potwierdzający wniesienie przez unijny AFI opłaty, o której mowa w art. 236 ust. 2h.>
 
 4. Komisja może zgłosić, w drodze decyzji, sprzeciw wobec zamierzonego wprowadzania unijnego AFI do obrotu na terytorium Rzeczypospolitej Polskiej, jeżeli:
 
@@ -9124,6 +9104,8 @@ source: pdf
 
 4. Udostępnianie informacji przez towarzystwo lub fundusze inwestycyjne oraz przez zarządzającego ASI lub alternatywne spółki inwestycyjne na zasadach i w trybie określonych w Umowie między Rządem Rzeczypospolitej Polskiej a Rządem Stanów Zjednoczonych Ameryki w sprawie poprawy wypełniania międzynarodowych obowiązków podatkowych oraz wdrożenia ustawodawstwa FATCA, oraz towarzyszących Uzgodnień Końcowych, podpisanych w Warszawie dnia 7 października 2014 r. (Dz. U. z 2015 r. poz. 1647 oraz z 2017 r. poz. 158), oraz ustawie z dnia 9 marca 2017 r. o wymianie informacji podatkowych z innymi państwami (Dz. U. z 2025 r. poz. 1379) nie narusza obowiązku zachowania tajemnicy zawodowej.
 
+4a. Nie narusza obowiązku zachowania tajemnicy zawodowej przekazywanie Szefowi Krajowej Administracji Skarbowej informacji na podstawie przepisów działu III rozdziału 11a ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa w zakresie informacji o schematach podatkowych.
+
 5. Zachowuje się w tajemnicy informację o przekazaniu danych:
 
 - **1)** Agencji Bezpieczeństwa Wewnętrznego – na zasadach i w trybie określonych w art. 34a ust. 3–9 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu;
@@ -9153,6 +9135,7 @@ source: pdf
 
 - **3b)** przez towarzystwo, zarządzającego ASI, spółkę zarządzającą lub zarządzającego z UE – podmiotowi, o którym mowa w art. 58 ustawy z dnia 1 marca 2018 r. o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu, obowiązanemu do zgłoszenia informacji o beneficjentach rzeczywistych do Centralnego Rejestru Beneficjentów Rzeczywistych, o którym mowa w art. 55 tej ustawy, i ich aktualizacji – w zakresie niezbędnym do dokonania zgłoszenia informacji i ich aktualizacji;
 - **3c)** Komisji – w zakresie niezbędnym do wykonywania zadania określonego w art. 4 ust. 1 pkt 3b ustawy z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym (Dz. U. z 2025 r. poz. 640 i 1069);
+- **3d)** przez fundusz inwestycyjny – koordynatorowi OKI w rozumieniu art. 2 ust. 1 pkt 10 ustawy z dnia 3 lipca 2026 r. o osobistych kontach inwestycyjnych (Dz. U. poz. 1098), na zasadach określonych w art. 4 ust. 7 tej ustawy, informacji objętych tajemnicą zawodową, w celu wykonywania umowy parasolowej w rozumieniu art. 2 ust. 1 pkt 24 tej ustawy, oraz niezbędnych do wypełniania obowiązków określonych w tej ustawie;
 - **4)** przez Komisję lub jej upoważnionego przedstawiciela:
     - **a)** do publicznej wiadomości w zakresie dotyczącym, z zastrzeżeniem lit. b, treści podjętych uchwał i wydanych decyzji, także w sprawach indywidualnych – jeżeli ze względu na interes uczestników funduszy inwestycyjnych lub zbiorczych portfeli papierów wartościowych albo inwestorów alternatywnych spółek inwestycyjnych Komisja uznała przekazanie takiej informacji za uzasadnione,
     - **b)** do publicznej wiadomości za pośrednictwem agencji informacyjnej, o której mowa w art. 58 ustawy o ofercie publicznej, o podejrzeniu popełnienia przestępstwa pozostającego w związku z działalnością funduszu inwestycyjnego lub alternatywnej spółki inwestycyjnej – w przypadku gdy wymaga tego ochrona inwestorów przed poniesieniem uszczerbku majątkowego na rynku instrumentów finansowych lub towarów giełdowych;

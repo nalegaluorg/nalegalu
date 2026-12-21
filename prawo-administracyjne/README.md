@@ -2,12 +2,14 @@
 
 Akty prawne z dziedziny: **Prawo administracyjne**.
 
-Łącznie: **64** aktów
+Łącznie: **66** aktów
 
 | Akt | Tytuł | Typ | Status | Orzecznictwo |
 |-----|-------|-----|--------|:---:|
+| [WDU20260001273](WDU20260001273/index.md) | Ustawa z dnia 4 września 2026 r. o zmianie ustawy o samorządzie gminnym | Ustawa | obowiązujący |  |
 | [WDU20260000720](WDU20260000720/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 27 maja 2026 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000662](WDU20260000662/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 15 maja 2026 | Obwieszczenie | obowiązujący |  |
+| [WDU20260000143](WDU20260000143/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 21 stycznia  | Obwieszczenie | obowiązujący |  |
 | [WDU20250001882](WDU20250001882/index.md) | Ustawa z dnia 4 grudnia 2025 r. o zmianie ustawy o doradztwie podatkowym or | Ustawa | obowiązujący |  |
 | [WDU20250001691](WDU20250001691/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 listopada  | Obwieszczenie | obowiązujący |  |
 | [WDU20250001684](WDU20250001684/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 7 listopada  | Obwieszczenie | obowiązujący |  |
@@ -66,9 +68,9 @@ Akty prawne z dziedziny: **Prawo administracyjne**.
 | [WDU19981601060](WDU19981601060/index.md) | Ustawa z dnia 17 grudnia 1998 r. o zmianie ustawy o samorządzie województwa | Ustawa | obowiązujący |  |
 | [WDU19980990631](WDU19980990631/index.md) | Ustawa z dnia 24 lipca 1998 r. o wejściu w życie ustawy o samorządzie powia | Ustawa | obowiązujący | [tak](WDU19980990631/orzecznictwo.md) |
 | [WDU19980910578](WDU19980910578/index.md) | Ustawa z dnia 5 czerwca 1998 r. o samorządzie powiatowym. | Ustawa | akt posiada tekst jednolity | [tak](WDU19980910578/orzecznictwo.md) |
-| [WDU19980910576](WDU19980910576/index.md) | Ustawa z dnia 5 czerwca 1998 r. o samorządzie województwa. | Ustawa | akt posiada tekst jednolity |  |
+| [WDU19980910576](WDU19980910576/index.md) | Ustawa z dnia 5 czerwca 1998 r. o samorządzie województwa. | Ustawa | akt posiada tekst jednolity | [tak](WDU19980910576/orzecznictwo.md) |
 | [WDU19900340201](WDU19900340201/index.md) | Ustawa z dnia 24 maja 1990 r. o zmianie ustawy - Kodeks postępowania admini | Ustawa | akt objęty tekstem jednolitym | [tak](WDU19900340201/orzecznictwo.md) |
 | [WDU19900160095](WDU19900160095/index.md) | Ustawa z dnia 8 marca 1990 r. o samorządzie gminnym | Ustawa | akt posiada tekst jednolity | [tak](WDU19900160095/orzecznictwo.md) |
 | [WDU19600300168](WDU19600300168/index.md) | Ustawa z dnia 14 czerwca 1960 r. Kodeks postępowania administracyjnego. | Ustawa | akt posiada tekst jednolity | [tak](WDU19600300168/orzecznictwo.md) |
 
-*64 aktów • [← Powrót do spisu głównego](../README.md)*
+*66 aktów • [← Powrót do spisu głównego](../README.md)*

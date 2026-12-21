@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 24 listopada 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o samorządach zawodowych architektów oraz inżynierów budownictwa
 
+*USTAWA z dnia 15 grudnia 2000 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2025 poz. 1783 |
@@ -22,14 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-11-24 |
 | Data wydania | 2025-12-15 |
-| Ostatnia zmiana | 2025-12-16 |
+| Ostatnia zmiana | 2026-10-16 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001783) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/1783/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 15 grudnia 2000 r. o samorządach zawodowych architektów oraz inżynierów budownictwa (Dz. U.
-z 2023 r. poz. 551), z uwzględnieniem zmiany wprowadzonej ustawą z dnia 24 kwietnia 2025 r. o zmianie ustawy o cudzoziemcach oraz niektórych innych ustaw (Dz. U. poz. 619) oraz zmian wynikających z przepisów ogłoszonych przed dniem 21 listopada 2025 r.
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje art. 23 ustawy z dnia 24 kwietnia 2025 r. o zmianie ustawy o cudzoziemcach oraz niektórych innych ustaw (Dz. U. poz. 619), który stanowi: „ Art. 23. Ustawa wchodzi w życie pierwszego dnia miesiąca następującego po upływie 14 dni od dnia ogłoszenia.”. Marszałek Sejmu: W. Czarzasty
-USTAWA z dnia 15 grudnia 2000 r.
-o samorządach zawodowych architektów oraz inżynierów budownictwa
 
 #### Rozdział 1 Przepisy ogólne
 
@@ -223,6 +219,12 @@ o samorządach zawodowych architektów oraz inżynierów budownictwa
 
 **Art. 13.** Członek samorządu zawodowego ma czynne i bierne prawo wyborcze.
 
+**Art. 13a.**
+
+1. Na wniosek okręgowej rady izby albo jej przewodniczącego lub Krajowej Rady Izby albo jej Prezesa pracodawca jest obowiązany zwolnić od pracy pracownika będącego członkiem organu izby lub członkiem izby wykonującym czynności na rzecz izby, bez prawa do wynagrodzenia.
+
+2. Krajowa Rada Izby określa zasady i tryb kompensacji wynagrodzenia przez organy samorządu zawodowego na czas zwolnień od pracy, o których mowa w ust. 1, oraz tryb zwrotu kosztów podróży i innych uzasadnionych wydatków poniesionych przez członka organu izby lub członka izby w związku z wykonywaniem czynności na rzecz izby.
+
 #### Rozdział 2 Okręgowe izby
 
 **Art. 14.**
@@ -290,7 +292,17 @@ o samorządach zawodowych architektów oraz inżynierów budownictwa
 - **9)** występuje do okręgowego sądu dyscyplinarnego o wszczęcie postępowania dyscyplinarnego oraz prowadzi sprawy z zakresu odpowiedzialności zawodowej;
 - **10)** prowadzi rejestr ukaranych z tytułu odpowiedzialności dyscyplinarnej członków okręgowej izby.
 
-2. Okręgowa rada izby podejmuje uchwałę w sprawie wpisu na listę członków okręgowej izby oraz skreślenia z listy lub zawieszenia w prawach członka.
+2. Okręgowa rada izby podejmuje uchwałę w sprawie:
+
+- **1)** wpisu na listę członków okręgowej izby;
+- **2)** skreślenia z listy członków okręgowej izby, w terminie 30 dni od dnia powzięcia wiadomości o zaistnieniu zdarzenia, o którym mowa w art. 42 ust. 1 pkt 1, 2, 4 albo ust. 2;
+- **3)** zawieszenia w prawach członka, w terminie 30 dni od dnia powzięcia wiadomości o zaistnieniu zdarzenia, o którym mowa w art. 42 ust. 3 pkt 1, 3 albo
+
+4.
+
+2a. W wypadku, o którym mowa w art. 42 ust. 1 pkt 3, skreślenia z listy członków okręgowej izby dokonuje przewodniczący okręgowej rady izby niezwłocznie po otrzymaniu odpisu prawomocnego orzeczenia sądu dyscyplinarnego orzekającego karę, o której mowa w art. 54 ust. 1 pkt 4.
+
+2b. W wypadku, o którym mowa w art. 42 ust. 3 pkt 2, niezwłocznie po otrzymaniu odpisu prawomocnego orzeczenia sądu dyscyplinarnego orzekającego karę, o której mowa w art. 54 ust. 1 pkt 3, przewodniczący okręgowej rady izby wpisuje na liście członków okręgowej izby informację o zawieszeniu w prawach członka izby.
 
 3. Uchwała rady okręgowej izby w sprawie wpisu na listę członków powinna być podjęta w ciągu 2 miesięcy od dnia złożenia wniosku o wpis.
 
@@ -649,28 +661,28 @@ o samorządach zawodowych architektów oraz inżynierów budownictwa
 1. Skreślenie z listy członków okręgowej izby następuje w wypadku:
 
 - **1)** wniosku członka;
-- **2)** orzeczenia o stwierdzeniu utraty uprawnień budowlanych;
+- **2)** orzeczenia o stwierdzeniu utraty uprawnień budowlanych, jeżeli ukarany utracił wszystkie posiadane uprawnienia budowlane;
 - **3)** orzeczenia kary, o której mowa w art. 54 ust. 1 pkt 4;
 - **4)** śmierci członka.
 
-2. Skreślenie z listy członków okręgowych izb może nastąpić także w wypadku nieuiszczania składek członkowskich przez okres 1 roku.
+2. Skreślenie z listy członków okręgowej izby może nastąpić także w wypadku nieuiszczania składek członkowskich, w wysokości lub terminach określonych uchwałą Krajowego Zjazdu Izby, przez okres roku.
 
 2a. Członek izby skreślony z listy członków okręgowej izby z przyczyn, o których mowa w ust. 1 pkt 1–3 oraz w ust. 2, podlega na swój wniosek ponownemu wpisowi na listę, jeżeli odbył szkolenie uzupełniające, z uwzględnieniem art. 54 ust. 1a. Tryb i zakres przeszkolenia ustala Krajowa Rada Izby.
 
 3. Zawieszenie w prawach członka izby następuje w wypadku:
 
-- **1)** orzeczenia kary, o której mowa w art. 96 ust. 1 pkt 3 ustawy – Prawo budowlane;
+- **1)** orzeczenia kary, o której mowa w art. 96 ust. 1 pkt 3 ustawy – Prawo budowlane, jeżeli zakaz obejmuje wszystkie samodzielne funkcje techniczne w budownictwie, do wykonywania których uprawniony był ukarany;
 - **2)** orzeczenia kary dyscyplinarnej o zawieszeniu w prawach członka izby;
-- **3)** nieuiszczania składek członkowskich przez okres dłuższy niż 6 miesięcy;
+- **3)** nieuiszczania składek członkowskich, w wysokości lub terminach określonych uchwałą Krajowego Zjazdu Izby, przez okres dłuższy niż 6 miesięcy;
 - **4)** wniosku członka izby, który czasowo zaprzestał wykonywania samodzielnej funkcji technicznej w budownictwie.
 
 **Art. 43.**
 
-1. Członkowi izby ukaranemu w trybie odpowiedzialności zawodowej izb architektów oraz inżynierów budownictwa lub dyscyplinarnej, do czasu zatarcia kary zawieszenia w prawach członka, nie przysługuje czynne i bierne prawo wyborcze.
+1. Członkowi izby zawieszonemu w prawach członka izby, do czasu zatarcia kary zawieszenia w prawach członka, nie przysługuje czynne i bierne prawo wyborcze.
 
-2. Członek izby, o którym mowa w ust. 1, nie może pełnić funkcji w organach izby, a jego mandat w tych organach wygasa.
+2. Członek izby zawieszony w prawach członka izby nie może pełnić funkcji w organach izby, a jego mandat w tych organach wygasa.
 
-3. Zawieszenie w prawach członka izby powoduje zakaz wykonywania samodzielnych funkcji technicznych w budownictwie, o których mowa w art. 14 ust. 1 pkt 1–5 ustawy – Prawo budowlane, na okres zawieszenia.
+3. Zawieszenie w prawach członka izby powoduje zakaz wykonywania samodzielnych funkcji technicznych w budownictwie, o których mowa w art. 12 ust. 1 pkt 1–5 ustawy – Prawo budowlane, na okres zawieszenia.
 
 **Art. 44.** Członek organów izby pełni swoje funkcje społecznie, chyba że Zjazd Krajowej Izby, w drodze uchwały, postanowi inaczej.
 
@@ -765,7 +777,7 @@ o samorządach zawodowych architektów oraz inżynierów budownictwa
 
 **Art. 55.**
 
-1. Właściwy sąd dyscyplinarny przekazuje niezwłocznie okręgowej radzie odpis prawomocnego orzeczenia o nałożeniu kary z tytułu odpowiedzialności dyscyplinarnej w celu dokonania wpisu o ukaraniu w rejestrze, o którym mowa w art. 19 ust. 1 pkt 10.
+1. Właściwy sąd dyscyplinarny przekazuje niezwłocznie przewodniczącemu okręgowej rady izby odpis prawomocnego orzeczenia o nałożeniu kary z tytułu odpowiedzialności dyscyplinarnej w celu wykonania kary oraz dokonania wpisu o ukaraniu w rejestrze, o którym mowa w art. 19 ust. 1 pkt 10. Przewodniczący okręgowej rady izby niezwłocznie dokonuje wpisu o ukaraniu w tym rejestrze.
 
 2. (utracił moc) 2a. Zatarcie wpisu o ukaraniu z tytułu odpowiedzialności dyscyplinarnej następuje z urzędu po upływie:
 

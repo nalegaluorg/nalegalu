@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2024-07-24 |
 | Data wydania | 2024-07-29 |
-| Ostatnia zmiana | 2026-05-22 |
+| Ostatnia zmiana | 2026-12-10 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001133) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2024/1133/text.pdf) |
 
 **Art. 1.** Ustawa reguluje utworzenie Funduszu Kolejowego, zwanego dalej „Funduszem”, zasady gromadzenia środków Funduszu oraz zasady finansowania zadań ze środków Funduszu.
@@ -171,9 +171,7 @@ source: pdf
 
 1. Bank Gospodarstwa Krajowego może zaciągać kredyty i pożyczki oraz emitować obligacje w kraju i za granicą na rzecz Funduszu, z przeznaczeniem na realizację zadań inwestycyjnych finansowanych ze środków Funduszu.
 
-2. W celu realizacji zadań wynikających z planu finansowego Funduszu, o którym mowa w art. 9a, na zobowiązania Banku Gospodarstwa Krajowego z tytułu zaciągniętych kredytów i pożyczek oraz wyemitowanych obligacji mogą być udzielane przez Skarb Państwa gwarancje i poręczenia, zgodnie z przepisami ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291).
-
-3. Gwarancje i poręczenia, o których mowa w ust. 2, są zwolnione z opłat prowizyjnych.
+2. W celu realizacji zadań wynikających z planu finansowego Funduszu, o którym mowa w art. 9a, na zobowiązania Banku Gospodarstwa Krajowego z tytułu zaciągniętych kredytów i pożyczek oraz wyemitowanych obligacji mogą być udzielane przez Skarb Państwa gwarancje i poręczenia, zgodnie z przepisami ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291). [3. Gwarancje i poręczenia, o których mowa w ust. 2, są zwolnione z opłat prowizyjnych.] <3. Gwarancje i poręczenia, o których mowa w ust. 2, są zwolnione z opłat prowizyjnych oraz obowiązku ustanawiania zabezpieczeń.>
 
 4. Minister właściwy do spraw finansów publicznych wykonuje czynności zmierzające do odzyskania kwot zapłaconych z tytułu wykonania umowy poręczenia lub gwarancji zawartej pod warunkiem przeznaczenia kredytu, pożyczki lub środków pochodzących z emisji obligacji na realizację zadań wynikających z planu finansowego Funduszu, o którym mowa w art. 9a, na zasadach określonych w ustawie z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne, z wyłączeniem art. 43 tej ustawy, oraz dochodzi spłaty tych kwot ze środków Funduszu, z zastrzeżeniem ust. 5.
 

@@ -11,7 +11,9 @@ domain: null
 source: pdf
 ---
 
-# Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 25 maja 2023 r. w sprawie ogłoszenia jednolitego tekstu ustawy - Kodeks morski
+# Kodeks morski
+
+*USTAWA z dnia 18 września 2001 r.*
 
 | Pole | Wartość |
 |---|---|
@@ -22,18 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2023-05-25 |
 | Data wydania | 2023-07-10 |
-| Ostatnia zmiana | 2024-03-14 |
+| Ostatnia zmiana | 2026-08-19 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230001309) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/1309/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 18 września 2001 r. – Kodeks morski (Dz. U. z 2018 r. poz. 2175), z uwzględnieniem zmian wprowadzonych:
-1) ustawą z dnia 1 grudnia 2022 r. o zmianie ustawy o udziale Rzeczypospolitej Polskiej w Systemie Informacyjnym Schengen oraz Wizowym Systemie Informacyjnym oraz niektórych innych ustaw (Dz. U. poz. 2642),
-2) ustawą z dnia 13 stycznia 2023 r. o zmianie ustawy o bezpieczeństwie morskim oraz niektórych innych ustaw (Dz. U.
-poz. 261) oraz zmian wynikających z przepisów ogłoszonych przed dniem 23 maja 2023 r.
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje:
-1) art. 9 ustawy z dnia 1 grudnia 2022 r. o zmianie ustawy o udziale Rzeczypospolitej Polskiej w Systemie Informacyjnym Schengen oraz Wizowym Systemie Informacyjnym oraz niektórych innych ustaw (Dz. U. poz. 2642), który stanowi: „ Art. 9. Ustawa wchodzi w życie z dniem określonym w decyzji Komisji Europejskiej, zgodnie z art. 66 ust. 2 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2018/1861 z dnia 28 listopada 2018 r. w sprawie utworzenia, funkcjonowania i użytkowania Systemu Informacyjnego Schengen (SIS) w dziedzinie odpraw granicznych, zmiany konwencji wykonawczej do układu z Schengen oraz zmiany i uchylenia rozporządzenia (WE) nr 1987/2006 oraz art. 79 ust. 2 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2018/1862 z dnia 28 listopada 2018 r. w sprawie utworzenia, funkcjonowania i użytkowania Systemu Informacyjnego Schengen (SIS) w dziedzinie współpracy policyjnej i współpracy wymiarów sprawiedliwości w sprawach karnych, zmiany i uchylenia decyzji Rady 2007/533/WSiSW oraz uchylenia rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 1986/2006 i decyzji Komisji 2010/261/UE, z wyjątkiem art. 1 pkt 1, 12, 14 i 15 oraz art. 8 ust. 2, które wchodzą w życie po upływie 7 dni od dnia ogłoszenia.”;
-2) art. 21 ustawy z dnia 13 stycznia 2023 r. o zmianie ustawy o bezpieczeństwie morskim oraz niektórych innych ustaw (Dz. U. poz. 261), który stanowi: „ Art. 21. Ustawa wchodzi w życie po upływie 30 dni od dnia ogłoszenia, z wyjątkiem: 1) art. 1 pkt 4 w zakresie dodawanych przepisów art. 8a ust. 9 i 10, które wchodzą w życie po upływie 6 miesięcy od dnia ogłoszenia; 2) art. 1 pkt 17, pkt 18 lit. b–d i pkt 22 lit. a oraz art. 18 ust. 2, które wchodzą w życie po upływie 12 miesięcy od dnia ogłoszenia; 3) art. 2, art. 5 pkt 2 i 5, art. 8 pkt 9 i 18 oraz art. 16, które wchodzą w życie po upływie 14 dni od dnia ogłoszenia.”. Marszałek Sejmu: E. Witek
-USTAWA z dnia 18 września 2001 r.
-Kodeks morski
 
 ## TYTUŁ I Przepisy ogólne
 
@@ -57,7 +49,7 @@ Kodeks morski
 
 § 2. Morskim statkiem handlowym jest statek przeznaczony lub używany do prowadzenia działalności gospodarczej, a w szczególności do: przewozu ładunku lub pasażerów, rybołówstwa morskiego lub pozyskiwania innych zasobów morza, holowania, ratownictwa morskiego, wydobywania mienia zatopionego w morzu, pozyskiwania zasobów mineralnych dna morza oraz zasobów znajdującego się pod nim wnętrza Ziemi.
 
-**Art. 4.** Do statków morskich używanych wyłącznie do celów naukowo-badawczych stosuje się Kodeks morski z wyjątkiem przepisów o przewozie ładunku lub pasażerów oraz przepisów o awarii wspólnej.
+**Art. 4.** Do statków morskich używanych wyłącznie do celów naukowobadawczych stosuje się Kodeks morski z wyjątkiem przepisów o przewozie ładunku lub pasażerów oraz przepisów o awarii wspólnej.
 
 **Art. 4a.** Do statków morskich używanych do celów sportowych lub rekreacyjnych, w tym morskich jachtów rekreacyjnych i komercyjnych w rozumieniu ustawy z dnia 18 sierpnia 2011 r. o bezpieczeństwie morskim (Dz. U. z 2022 r. poz. 515, 1604, 2185 i 2687 oraz z 2023 r. poz. 261), stosuje się Kodeks morski z wyjątkiem przepisów o przewozie ładunku lub pasażerów oraz przepisów o awarii wspólnej.
 
@@ -332,6 +324,8 @@ Kodeks morski
 § 2. W razie zawieszenia przez izbę morską polskiej przynależności statku stanowiącego polską własność lub uważanego za stanowiący polską własność właściciel statku obowiązany jest zwrócić izbie morskiej certyfikat okrętowy w terminie 30 dni, licząc od dnia wydania statkowi odpowiedniego dokumentu przez zagraniczny organ rejestrowy. W razie niezwrócenia certyfikatu okrętowego stosuje się art. 33 § 2 i § 2a.
 
 § 3. Izba morska zawiadamia właściwe władze państwa rejestru stałego o ustaniu czasowej polskiej przynależności statku.
+
+**Art. 37a.** Izba morska właściwa dla portu macierzystego statku na wniosek Komendanta Centralnego Biura Śledczego Policji lub osoby przez niego upoważnionej złożony w związku z wykonywaniem zadań, o których mowa w art. 17 ust. 7 Konwencji Narodów Zjednoczonych o zwalczaniu nielegalnego obrotu środkami odurzającymi i substancjami psychotropowymi, sporządzonej w Wiedniu dnia 20 grudnia 1988 r. (Dz. U. z 1995 r. poz. 69), niezwłocznie informuje Komendanta Centralnego Biura Śledczego Policji o polskiej przynależności statku, którego dotyczy wniosek, lub o jej braku.
 
 **Art. 38.** Minister właściwy do spraw gospodarki morskiej określi, w drodze rozporządzenia, sposób prowadzenia rejestru okrętowego i tryb postępowania rejestrowego, wzory ksiąg rejestrowych, wzór certyfikatu okrętowego, certyfikatu statku w budowie i świadectwa o banderze, tryb ich wydawania oraz wysokość opłat rejestrowych, mając na uwadze przeznaczenie rejestru okrętowego.
 

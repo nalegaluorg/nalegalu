@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1994-02-18 |
 | Data wydania | 1994-04-25 |
-| Ostatnia zmiana | 2026-04-16 |
+| Ostatnia zmiana | 2026-09-17 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19940530214) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1994/214/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne
@@ -65,7 +65,7 @@ source: pdf
 - **6)** renta – policyjną rentę inwalidzką i policyjną rentę rodzinną;
 - **7)** wysługa emerytalna – okresy służby w Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służbie Kontrwywiadu Wojskowego, Służbie Wywiadu Wojskowego, Centralnym Biurze Antykorupcyjnym, Straży Granicznej, Straży Marszałkowskiej, Służbie Ochrony Państwa, Państwowej Straży Pożarnej, Służbie Celnej, Służbie Celno-Skarbowej lub Służbie Więziennej, z wyjątkiem okresów zawieszenia w czynnościach służbowych, a także okresy im równorzędne, łącznie z okresami, o których mowa w art. 14 i art. 16;
 - **8)** uposażenie – uposażenie zasadnicze wraz z dodatkami o charakterze stałym i nagrodą roczną, należne funkcjonariuszowi stosownie do przepisów o uposażeniu i nagrodach funkcjonariuszy;
-- **9)** najniższa emerytura lub renta – kwotę najniższej emerytury lub renty w rozumieniu ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2023 r. poz. 1251, 1429 i 1672 oraz z 2024 r. poz. 834 i 858), zwanej dalej „ustawą o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych”;
+- **9)** najniższa emerytura lub renta – kwotę najniższej emerytury lub renty w rozumieniu ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2025 r. poz. 1749 oraz z 2026 r. poz. 26), zwanej dalej „ustawą o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych”;
 - **10)** okresy składkowe i nieskładkowe – okresy uregulowane ustawą o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych;
 - **11)** (uchylony)
 - **12)** płatnik składek – płatnika składek, o którym mowa w przepisach o systemie ubezpieczeń społecznych.
@@ -80,22 +80,22 @@ source: pdf
 
 1. Podstawę wymiaru emerytury lub renty inwalidzkiej stanowi uposażenie należne funkcjonariuszowi na ostatnio zajmowanym stanowisku, z zastrzeżeniem ust. 2–4 i art. 33b.
 
-1a. Podstawę wymiaru emerytury funkcjonariusza Straży Marszałkowskiej, Służby Celnej lub Służby Celno-Skarbowej stanowi średnie uposażenie lub wynagrodzenie należne przez okres kolejnych 10 lat kalendarzowych wybranych przez funkcjonariusza, z zastrzeżeniem ust. 3 i 4 i art. 33b. Przepisy art. 18f ust. 2–3 i 5 stosuje się odpowiednio.
+1a. Podstawę wymiaru emerytury funkcjonariusza Straży Marszałkowskiej, Służby Celnej lub Służby Celno-Skarbowej stanowi średnie uposażenie lub wynagrodzenie należne przez okres kolejnych 10 lat kalendarzowych wybranych przez funkcjonariusza, z zastrzeżeniem ust. 3 i 4 i art. 33b. Przepisy art. 18f ust. 2– 3 i 5 stosuje się odpowiednio.
 
-1b. Świadczenia teleinformatycznego, o którym mowa w art. 5 ustawy z dnia 2 grudnia 2021 r. o szczególnych zasadach wynagradzania osób realizujących zadania z zakresu cyberbezpieczeństwa (Dz. U. z 2023 r. poz. 667 oraz z 2024 r. poz. 834), nie wlicza się do podstawy wymiaru emerytury lub renty inwalidzkiej, o której mowa w ust. 1 lub 1a.
+1b. Świadczenia teleinformatycznego, o którym mowa w art. 5 ustawy z dnia 2 grudnia 2021 r. o szczególnych zasadach wynagradzania osób realizujących zadania z zakresu cyberbezpieczeństwa (Dz. U. z 2024 r. poz. 1662, z 2025 r. poz. 1017 oraz z 2026 r. poz. 252), nie wlicza się do podstawy wymiaru emerytury lub renty inwalidzkiej, o której mowa w ust. 1 lub 1a.
 
 1c. Świadczenie za długoletnią służbę, o którym mowa w:
 
-- **1)** art. 120d ust. 1 i 2 ustawy z dnia 6 kwietnia 1990 r. o Policji (Dz. U. z 2024 r. poz. 145),
-- **2)** art. 117f ust. 1 i 2 ustawy z dnia 12 października 1990 r. o Straży Granicznej (Dz. U. z 2024 r. poz. 915),
-- **3)** art. 97f ust. 1 i 2 ustawy z dnia 24 sierpnia 1991 r. o Państwowej Straży Pożarnej (Dz. U. z 2024 r. poz. 127),
-- **4)** art. 125b ust. 1 i 2 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (Dz. U. z 2024 r. poz. 812),
-- **5)** art. 99c ust. 1 i 2 ustawy z dnia 9 czerwca 2006 r. o Centralnym Biurze Antykorupcyjnym (Dz. U. z 2024 r. poz. 184),
-- **6)** art. 83c ust. 1 i 2 ustawy z dnia 9 czerwca 2006 r. o służbie funkcjonariuszy Służby Kontrwywiadu Wojskowego oraz Służby Wywiadu Wojskowego (Dz. U. z 2023 r. poz. 2098),
-- **7)** art. 208g ust. 1 i 2 ustawy z dnia 9 kwietnia 2010 r. o Służbie Więziennej (Dz. U. z 2023 r. poz. 1683 i 1860),
-- **8)** art. 226a ust. 1 i 2 ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej (Dz. U. z 2023 r. poz. 615, z późn. zm. ),
-- **9)** art. 172d ust. 1 i 2 ustawy z dnia 8 grudnia 2017 r. o Służbie Ochrony Państwa (Dz. U. z 2024 r. poz. 325),
-- **10)** art. 81b ust. 1 i 2 ustawy z dnia 26 stycznia 2018 r. o Straży Marszałkowskiej (Dz. U. z 2023 r. poz. 1729) – wlicza się do podstawy wymiaru emerytury lub renty inwalidzkiej po osiągnięciu 32 lat wysługi emerytalnej.
+- **1)** art. 120d ust. 1 i 2 ustawy z dnia 6 kwietnia 1990 r. o Policji (Dz. U. z 2025 r. poz. 636, 718 i 1366 oraz z 2026 r. poz. 187),
+- **2)** art. 117f ust. 1 i 2 ustawy z dnia 12 października 1990 r. o Straży Granicznej (Dz. U. z 2026 r. poz. 367),
+- **3)** art. 97f ust. 1 i 2 ustawy z dnia 24 sierpnia 1991 r. o Państwowej Straży Pożarnej (Dz. U. z 2025 r. poz. 1312 i 1366 oraz z 2026 r. poz. 252),
+- **4)** art. 125b ust. 1 i 2 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (Dz. U. z 2025 r. poz. 902 i 1366 oraz z 2026 r. poz. 26),
+- **5)** art. 99c ust. 1 i 2 ustawy z dnia 9 czerwca 2006 r. o Centralnym Biurze Antykorupcyjnym (Dz. U. z 2025 r. poz. 712 i 718),
+- **6)** art. 83c ust. 1 i 2 ustawy z dnia 9 czerwca 2006 r. o służbie funkcjonariuszy Służby Kontrwywiadu Wojskowego oraz Służby Wywiadu Wojskowego (Dz. U. z 2025 r. poz. 694, 718 i 1366),
+- **7)** art. 208g ust. 1 i 2 ustawy z dnia 9 kwietnia 2010 r. o Służbie Więziennej (Dz. U. z 2025 r. poz. 1750 i 1823),
+- **8)** art. 226a ust. 1 i 2 ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej (Dz. U. z 2025 r. poz. 1131, 1423, 1820 i 1863),
+- **9)** art. 172d ust. 1 i 2 ustawy z dnia 8 grudnia 2017 r. o Służbie Ochrony Państwa (Dz. U. z 2025 r. poz. 34, z 2024 r. poz. 1871 oraz z 2025 r. poz. 179, 718, 1366 i 1823),
+- **10)** art. 81b ust. 1 i 2 ustawy z dnia 26 stycznia 2018 r. o Straży Marszałkowskiej (Dz. U. z 2025 r. poz. 607 i 718) – wlicza się do podstawy wymiaru emerytury lub renty inwalidzkiej po osiągnięciu 32 lat wysługi emerytalnej.
 
 2. Podstawę wymiaru renty inwalidzkiej dla funkcjonariuszy Policji, Straży Granicznej, Biura Ochrony Rządu, Państwowej Straży Pożarnej i Służby Więziennej w służbie kandydackiej stanowi odpowiednie uposażenie zasadnicze przewidziane dla najniższego stanowiska służbowego wraz z dodatkiem za posiadany stopień, z miesiąca, w którym nastąpiło zwolnienie funkcjonariusza ze służby.
 
@@ -107,7 +107,7 @@ source: pdf
 
 - **1)** waloryzacja, o której mowa w art. 88 tej ustawy, obejmuje emerytury i renty osób:
     - **a)** którym prawo do świadczenia ustalono przed dniem 1 marca,
-    - **b)** które nabyły prawo do renty rodzinnej po funkcjonariuszach zmarłych nie później niż w ostatnim dniu lutego.
+    - **b)** które nabyły prawo do renty rodzinnej po funkcjonariuszach zmarłych niepóźniej niż w ostatnim dniu lutego.
 
 - **2)** (uchylony)
 
@@ -158,7 +158,7 @@ source: pdf
 
 **Art. 10a.**
 
-1. W przypadku gdy emerytowi albo renciście nie przysługuje prawo do zaopatrzenia emerytalnego na podstawie ustawy z przyczyn, o których mowa w art. 10 ust. 2, od uposażenia wypłaconego funkcjonariuszowi po dniu 31 grudnia 1998 r. do dnia zwolnienia ze służby, od którego nie odprowadzono składki na ubezpieczenia emerytalne i rentowe, przekazuje się składki za ten okres przewidziane w ustawie z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2024 r. poz. 497 i 863).
+1. W przypadku gdy emerytowi albo renciście nie przysługuje prawo do zaopatrzenia emerytalnego na podstawie ustawy z przyczyn, o których mowa w art. 10 ust. 2, od uposażenia wypłaconego funkcjonariuszowi po dniu 31 grudnia 1998 r. do dnia zwolnienia ze służby, od którego nie odprowadzono składki na ubezpieczenia emerytalne i rentowe, przekazuje się składki za ten okres przewidziane w ustawie z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2026 r. poz. 199 i 252).
 
 2. Kwota należnych, zwaloryzowanych składek stanowi przychody Funduszu Ubezpieczeń Społecznych.
 
@@ -200,9 +200,9 @@ source: pdf
 - **3)** okresy służby w charakterze funkcjonariusza Służby Ochrony Kolei, jeżeli funkcjonariusz przeszedł bezpośrednio do służby w Milicji Obywatelskiej lub w Służbie Więziennej w terminie do dnia 1 kwietnia 1955 r.;
 - **4)** okresy zatrudnienia lub służby w zawodowych jednostkach ochrony przeciwpożarowej i nauki w szkołach pożarniczych, w charakterze członka Korpusu Technicznego Pożarnictwa, a także funkcjonariusza pożarnictwa w terminie do dnia 31 stycznia 1992 r.;
 - **5)** okresy zatrudnienia w Straży Marszałkowskiej na stanowiskach pracy: strażnik, strażnik specjalista do spraw logistyki, strażnik specjalista do spraw planowania i organizacji, strażnik specjalista do spraw zabezpieczenia technicznego, strażak, strażak specjalista do spraw zabezpieczenia przeciwpożarowego, komendant Straży Marszałkowskiej i zastępca komendanta Straży Marszałkowskiej;
-- **6)** okresy zatrudnienia: 720, 1165 i 2261);
+- **6)** okresy zatrudnienia: poz. 720, 1165 i 2261);
     - **a)** w komórkach organizacyjnych, o których mowa w art. 11g ust. 1 i 2 oraz art. 36,
-    - **b)** jako inspektorzy prowadzący czynności dochodzeniowo-śledcze, o których mowa w art. 38 ust. 4 i 5 – ustawy z dnia 28 września 1991 r. o kontroli skarbowej (Dz. U. z 2016 r. poz.
+    - **b)** jako inspektorzy prowadzący czynności dochodzeniowo-śledcze, o których mowa w art. 38 ust. 4 i 5 – ustawy z dnia 28 września 1991 r. o kontroli skarbowej (Dz. U. z 2016 r.
 
 - **7)** okresy zatrudnienia w Inspekcji Celnej;
 - **8)** okresy zatrudnienia, o których mowa w art. 18ga ust. 1 i 2, wskazane w zaświadczeniu, o którym mowa w art. 18ga ust. 3.
@@ -238,17 +238,17 @@ source: pdf
 - **3)** Komitet do Spraw Bezpieczeństwa Publicznego;
 - **4)** jednostki organizacyjne podległe organom, o których mowa w pkt 1–3, a w szczególności jednostki Milicji Obywatelskiej w okresie do dnia 14 grudnia 1954 r.;
 - **5)** służby i jednostki organizacyjne Ministerstwa Spraw Wewnętrznych, i ich poprzedniczki, oraz ich odpowiedniki terenowe:
-    - **a)** nadzorujące prace jednostek wypełniających zadania: wywiadowcze, kontrwywiadowcze, Służby Bezpieczeństwa, czynności operacyjnotechniczne niezbędne w działalności Służby Bezpieczeństwa, odpowiedzialne za szkolnictwo, dyscyplinę, kadry i ideowo-wychowawcze aspekty pracy w służbie bezpieczeństwa: – Gabinet Ministra Spraw Wewnętrznych, – Główny Inspektorat Ministra Spraw Wewnętrznych, z wyłączeniem Zespołu do spraw Milicji Obywatelskiej w wojewódzkich komendach Milicji Obywatelskiej oraz w wojewódzkich urzędach spraw wewnętrznych, – Wojskowa Służba Wewnętrzna Jednostek Wojskowych MSW, – Zarząd Ochrony Funkcjonariuszy,
+    - **a)** nadzorujące prace jednostek wypełniających zadania: wywiadowcze, kontrwywiadowcze, Służby Bezpieczeństwa, czynności operacyjnotechniczne niezbędne w działalności Służby Bezpieczeństwa, odpowiedzialne za szkolnictwo, dyscyplinę, kadry i ideowowychowawcze aspekty pracy w służbie bezpieczeństwa: – Gabinet Ministra Spraw Wewnętrznych, – Główny Inspektorat Ministra Spraw Wewnętrznych, z wyłączeniem Zespołu do spraw Milicji Obywatelskiej w wojewódzkich komendach Milicji Obywatelskiej oraz w wojewódzkich urzędach spraw wewnętrznych, – Wojskowa Służba Wewnętrzna Jednostek Wojskowych MSW, – Zarząd Ochrony Funkcjonariuszy,
     - **b)** wypełniające zadania wywiadowcze i kontrwywiadowcze: – Departament I, – Departament II, – Biuro Paszportów, od dnia 1 kwietnia 1964 r., – Biuro „A”, – Biuro Szyfrów, – Biuro Radiokontrwywiadu, – wydziały paszportów, od dnia 15 lipca 1964 r., – Zwiad Wojsk Ochrony Pogranicza, – Inspektorat I, – samodzielne grupy specjalne,
     - **c)** wypełniające zadania Służby Bezpieczeństwa: – Departament Ochrony Konstytucyjnego Porządku Państwa, – Departament Ochrony Gospodarki, – Departament Studiów i Analiz, – Departament III, – Departament IV, – Departament V, – Departament VI, – Główny Inspektorat Ochrony Przemysłu, od dnia 27 listopada 1981 r., – Biuro Śledcze, – Departament Społeczno-Administracyjny, – Biuro Studiów Służby Bezpieczeństwa, – Biuro Rejestracji Cudzoziemców, – Zarząd Kontroli Ruchu Granicznego, – Biuro Ochrony Rządu, – Samodzielna Sekcja Operacyjno-Ochronna, – Inspektorat Operacyjnej Ochrony Elektrowni Jądrowej w Żarnowcu,
     - **d)** wykonujące czynności operacyjno-techniczne niezbędne w działalności Służby Bezpieczeństwa: – Biuro „B”, – Biuro Informatyki, – Biuro „C”, – Biuro „T”, w tym Zakład Techniki Operacyjnej, – Departament Techniki, w tym Zakład Konstrukcji Sprzętu Operacyjnego, – Biuro „W”, – Departament PESEL, – Zarząd Łączności, od dnia 1 stycznia 1984 r., – Wydział Zabezpieczenia Operacyjnego, – Samodzielna Stacja „P”, – Inspektorat Analityczno-Informacyjny,
-    - **e)** odpowiedzialne za szkolnictwo, dyscyplinę, kadry i ideowo-wychowawcze aspekty pracy w Służbie Bezpieczeństwa: – Departament Kadr, z wyłączeniem terenowych odpowiedników jako całości w wojewódzkich, powiatowych i równorzędnych komendach Milicji Obywatelskiej oraz w wojewódzkich, rejonowych i równorzędnych urzędach spraw wewnętrznych, – Departament Szkolenia i Wychowania, z wyłączeniem terenowych odpowiedników jako całości w wojewódzkich, powiatowych i równorzędnych komendach Milicji Obywatelskiej oraz w wojewódzkich, rejonowych i równorzędnych urzędach spraw wewnętrznych, – Zarząd Polityczno-Wychowawczy, – Biuro Historyczne, – Akademia Spraw Wewnętrznych, a w jej ramach kadra naukowodydaktyczna, naukowa i naukowo-techniczna pełniąca służbę w Wydziale Bezpieczeństwa Państwa Akademii Spraw Wewnętrznych oraz na etatach Służby Bezpieczeństwa, a także słuchacze i studenci, którzy przed skierowaniem do Akademii Spraw Wewnętrznych pełnili służbę, o której mowa w pkt 5 i 6 oraz ust. 2 pkt 1, – Centrum Wyszkolenia Ministerstwa Spraw Wewnętrznych w Legionowie, a w jego ramach kadra naukowo-dydaktyczna, naukowa, naukowo-techniczna oraz słuchacze i studenci, – Wyższa Szkoła Oficerska Ministerstwa Spraw Wewnętrznych w Legionowie, a w jej ramach kadra naukowo-dydaktyczna, naukowa, naukowo-techniczna oraz słuchacze i studenci, – Szkoła Chorążych Biura „B”, a w jej ramach kadra naukowodydaktyczna, naukowa, naukowo-techniczna oraz słuchacze i studenci, – Szkoła Chorążych Milicji Obywatelskiej z siedzibą w Warszawie, a w jej ramach kadra naukowo-dydaktyczna, naukowa, naukowotechniczna oraz słuchacze i studenci, – Wydział Pracy Operacyjnej w Ośrodku Doskonalenia Kadry Kierowniczej MSW w Łodzi, a w jego ramach kadra naukowodydaktyczna, naukowa oraz naukowo-techniczna, – Samodzielna Sekcja Kadr, – Samodzielna Sekcja Kadr i Szkolenia, – Samodzielna Sekcja Informacji i Sprawozdawczości, – Samodzielna Sekcja Ogólno-Organizacyjna;
+    - **e)** odpowiedzialne za szkolnictwo, dyscyplinę, kadry i ideowowychowawcze aspekty pracy w Służbie Bezpieczeństwa: – Departament Kadr, z wyłączeniem terenowych odpowiedników jako całości w wojewódzkich, powiatowych i równorzędnych komendach Milicji Obywatelskiej oraz w wojewódzkich, rejonowych i równorzędnych urzędach spraw wewnętrznych, – Departament Szkolenia i Wychowania, z wyłączeniem terenowych odpowiedników jako całości w wojewódzkich, powiatowych i równorzędnych komendach Milicji Obywatelskiej oraz w wojewódzkich, rejonowych i równorzędnych urzędach spraw wewnętrznych, – Zarząd Polityczno-Wychowawczy, – Biuro Historyczne, – Akademia Spraw Wewnętrznych, a w jej ramach kadra naukowodydaktyczna, naukowa i naukowo-techniczna pełniąca służbę w Wydziale Bezpieczeństwa Państwa Akademii Spraw Wewnętrznych oraz na etatach Służby Bezpieczeństwa, a także słuchacze i studenci, którzy przed skierowaniem do Akademii Spraw Wewnętrznych pełnili służbę, o której mowa w pkt 5 i 6 oraz ust. 2 pkt 1, – Centrum Wyszkolenia Ministerstwa Spraw Wewnętrznych w Legionowie, a w jego ramach kadra naukowo-dydaktyczna, naukowa, naukowo-techniczna oraz słuchacze i studenci, – Wyższa Szkoła Oficerska Ministerstwa Spraw Wewnętrznych w Legionowie, a w jej ramach kadra naukowo-dydaktyczna, naukowa, naukowo-techniczna oraz słuchacze i studenci, – Szkoła Chorążych Biura „B”, a w jej ramach kadra naukowodydaktyczna, naukowa, naukowo-techniczna oraz słuchacze i studenci, – Szkoła Chorążych Milicji Obywatelskiej z siedzibą w Warszawie, a w jej ramach kadra naukowo-dydaktyczna, naukowa, naukowotechniczna oraz słuchacze i studenci, – Wydział Pracy Operacyjnej w Ośrodku Doskonalenia Kadry Kierowniczej MSW w Łodzi, a w jego ramach kadra naukowodydaktyczna, naukowa oraz naukowo-techniczna, – Samodzielna Sekcja Kadr, – Samodzielna Sekcja Kadr i Szkolenia, – Samodzielna Sekcja Informacji i Sprawozdawczości, – Samodzielna Sekcja Ogólno-Organizacyjna;
 
 - **6)** jednostki organizacyjne Ministerstwa Obrony Narodowej i ich poprzedniczki:
     - **a)** Informacja Wojskowa oraz podległe jej jednostki terenowe, w tym Organa informacji Powszechnej Organizacji „Służba Polsce” oraz Organa informacji Wojskowego Korpusu Górniczego,
     - **b)** Wojskowa Służba Wewnętrzna, w tym Zarząd Wojskowej Służby Wewnętrznej Korpusu Bezpieczeństwa Wewnętrznego i Wojsk Ochrony Pogranicza i jego poprzedniczki,
     - **c)** Zarząd II Sztabu Generalnego Wojska Polskiego,
-    - **d)** inne służby Sił Zbrojnych prowadzące działania operacyjno-rozpoznawcze lub dochodzeniowo-śledcze, w tym w rodzajach broni oraz w okręgach wojskowych.
+    - **d)** inne służby Sił Zbrojnych prowadzące działania operacyjnorozpoznawcze lub dochodzeniowo-śledcze, w tym w rodzajach broni oraz w okręgach wojskowych.
 
 2. Za służbę na rzecz totalitarnego państwa uznaje się również:
 
@@ -267,19 +267,19 @@ source: pdf
 
 **Art. 13c.** Za służbę na rzecz totalitarnego państwa nie uznaje się służby w rozumieniu art. 13b:
 
-- **1)** która rozpoczęła się po raz pierwszy nie wcześniej niż w dniu 12 września 1989 r.;
+- **1)** która rozpoczęła się po raz pierwszy niewcześniej niż w dniu 12 września 1989 r.;
 - **2)** której obowiązek wynikał z przepisów o powszechnym obowiązku obrony.
 
 **Art. 14.**
 
 1. Emerytowi uprawnionemu do emerytury obliczonej na podstawie art. 15 lub art. 15e dolicza się na jego wniosek do wysługi emerytalnej, z zastrzeżeniem ust. 2, następujące okresy przypadające po zwolnieniu ze służby:
 
-- **1)** zatrudnienia przed dniem 1 stycznia 1999 r. w wymiarze czasu pracy nie niższym niż połowa pełnego wymiaru czasu pracy;
+- **1)** zatrudnienia przed dniem 1 stycznia 1999 r. w wymiarze czasu pracy nieniższym niż połowa pełnego wymiaru czasu pracy;
 - **2)** opłacania składek na ubezpieczenia emerytalne i rentowe po dniu 31 grudnia 1998 r. lub okres nieopłacania składek z powodu przekroczenia w trakcie roku kalendarzowego kwoty rocznej podstawy wymiaru składek na te ubezpieczenia;
 - **3)** osadzenia w więzieniach lub innych miejscach odosobnienia na terytorium Polski na mocy skazania albo bez wyroku po dniu 31 grudnia 1955 r. za działalność polityczną;
 - **4)** świadczenia pracy po 1956 r. na rzecz organizacji politycznych i związków zawodowych, nielegalnych w rozumieniu przepisów obowiązujących do kwietnia 1989 r.;
 - **5)** niewykonywania pracy przed dniem 31 lipca 1990 r. na skutek represji politycznych;
-- **6)** internowania na podstawie art. 42 dekretu z dnia 12 grudnia 1981 r. o stanie wojennym (Dz. U. poz. 154, z 1982 r. poz. 18 oraz z 1989 r. poz. 178).
+- **6)** internowania na podstawie art. 42 dekretu z dnia 12 grudnia 1981 r. o stanie wojennym (Dz. U. poz. 154, z 1982 r. poz. 18, z 1989 r. poz. 178, z 1997 r. poz. 554 oraz z 2002 r. poz. 1301).
 
 2. Okresy, o których mowa w ust. 1, dolicza się do wysługi emerytalnej, jeżeli:
 
@@ -290,7 +290,7 @@ source: pdf
 
 4. Za każdy rok okresów, o których mowa w ust. 1, doliczanych do wysługi emerytalnej w myśl ust. 1–3 emeryturę obliczoną na podstawie art. 15 lub art. 15e zwiększa się o 1,3 % podstawy jej wymiaru.
 
-5. Ponowne ustalenie wysokości emerytury przez doliczenie nieuwzględnionych dotychczas w wymiarze świadczenia okresów, o których mowa w ust. 1, następuje z uwzględnieniem pełnych miesięcy na wniosek zgłoszony nie wcześniej niż po zakończeniu kwartału kalendarzowego, jeżeli emeryt pozostaje w ubezpieczeniu, chyba że ubezpieczenie ustało w kwartale kalendarzowym.
+5. Ponowne ustalenie wysokości emerytury przez doliczenie nieuwzględnionych dotychczas w wymiarze świadczenia okresów, o których mowa w ust. 1, następuje z uwzględnieniem pełnych miesięcy na wniosek zgłoszony niewcześniej niż po zakończeniu kwartału kalendarzowego, jeżeli emeryt pozostaje w ubezpieczeniu, chyba że ubezpieczenie ustało w kwartale kalendarzowym.
 
 6. W razie przyznania zwiększenia, o którym mowa w ust. 4, umowa między członkiem otwartego funduszu emerytalnego a tym funduszem ulega rozwiązaniu, a środki zgromadzone na rachunku członka w otwartym funduszu emerytalnym są niezwłocznie przekazywane na dochody budżetu państwa.
 
@@ -301,7 +301,7 @@ source: pdf
 1. Emerytura dla funkcjonariusza, który pozostawał w służbie przed dniem 2 stycznia 1999 r., wynosi 40 % podstawy jej wymiaru za 15 lat służby i wzrasta o:
 
 - **1)** 2,6 % podstawy wymiaru – za każdy dalszy rok tej służby;
-- **2)** 2,6 % podstawy wymiaru – za każdy rok okresów składkowych poprzedzających służbę, nie więcej jednak niż za trzy lata tych okresów;
+- **2)** 2,6 % podstawy wymiaru – za każdy rok okresów składkowych poprzedzających służbę, niewięcej jednak niż za trzy lata tych okresów;
 - **3)** 1,3 % podstawy wymiaru – za każdy rok okresów składkowych ponad trzyletni okres składkowy, o którym mowa w pkt 2;
 - **4)** 0,7 % podstawy wymiaru – za każdy rok okresów nieskładkowych poprzedzających służbę.
 
@@ -352,7 +352,7 @@ source: pdf
 
 6. Za każdy rok okresów, o których mowa w ust. 4, doliczanych do wysługi emerytalnej zgodnie z ust. 4 i 5, emeryturę obliczoną na podstawie ust. 1–3, zwiększa się o 1,3 % podstawy jej wymiaru.
 
-7. Ponowne ustalenie wysokości emerytury przez doliczenie nieuwzględnionych dotychczas w wymiarze świadczenia okresów, o których mowa w ust. 4, następuje z uwzględnieniem pełnych miesięcy na wniosek zgłoszony nie wcześniej niż po zakończeniu kwartału kalendarzowego, jeżeli emeryt pozostaje w ubezpieczeniu, chyba że ubezpieczenie ustało w kwartale kalendarzowym.
+7. Ponowne ustalenie wysokości emerytury przez doliczenie nieuwzględnionych dotychczas w wymiarze świadczenia okresów, o których mowa w ust. 4, następuje z uwzględnieniem pełnych miesięcy na wniosek zgłoszony niewcześniej niż po zakończeniu kwartału kalendarzowego, jeżeli emeryt pozostaje w ubezpieczeniu, chyba że ubezpieczenie ustało w kwartale kalendarzowym.
 
 8. W razie przyznania podwyższenia, o którym mowa w ust. 3, lub zwiększenia, o którym mowa w ust. 6, umowa między członkiem otwartego funduszu emerytalnego a tym funduszem ulega rozwiązaniu, a środki zgromadzone na rachunku członka w otwartym funduszu emerytalnym są niezwłocznie przekazywane na dochody budżetu państwa.
 
@@ -457,7 +457,7 @@ source: pdf
 
 3. Do wysługi emerytalnej zalicza się również okresy, o których mowa w art. 16 ust. 2.
 
-**Art. 18c.** Do okresów służby, od których uzależnione jest nabycie prawa do emerytury lub dalszych okresów służby, za które wzrasta podstawa wymiaru emerytury, zalicza się okres urlopu wychowawczego, udzielonego w trakcie pełnienia służby, w wymiarze łącznym nie większym niż 3 lata.
+**Art. 18c.** Do okresów służby, od których uzależnione jest nabycie prawa do emerytury lub dalszych okresów służby, za które wzrasta podstawa wymiaru emerytury, zalicza się okres urlopu wychowawczego, udzielonego w trakcie pełnienia służby, w wymiarze łącznym niewiększym niż 3 lata.
 
 **Art. 18d.** (uchylony)
 
@@ -522,7 +522,7 @@ source: pdf
 
 **Art. 18ga.**
 
-1. Jako okresy równorzędne ze służbą w Służbie Celnej traktuje się przypadające w okresie od dnia 1 września 2003 r. do dnia 30 czerwca 2010 r. okresy zatrudnienia w izbie celnej wraz z podległymi jednostkami organizacyjnymi Służby Celnej pracownika, o którym mowa w art. 32 ustawy z dnia 27 czerwca 2003 r. o utworzeniu Wojewódzkich Kolegiów Skarbowych oraz o zmianie niektórych ustaw regulujących zadania i kompetencje organów oraz organizację jednostek organizacyjnych podległych ministrowi właściwemu do spraw finansów publicznych (Dz. U. poz. 1302, z 2005 r. poz. 1042 oraz z 2011 r. poz. 1439), przeniesionego do izby celnej albo urzędu celnego na podstawie tego przepisu i wykonującego zadania w zakresie:
+1. Jako okresy równorzędne ze służbą w Służbie Celnej traktuje się przypadające w okresie od dnia 1 września 2003 r. do dnia 30 czerwca 2010 r. okresy zatrudnienia w izbie celnej wraz z podległymi jednostkami organizacyjnymi Służby Celnej pracownika, o którym mowa w art. 32 ustawy z dnia 27 czerwca 2003 r. o utworzeniu Wojewódzkich Kolegiów Skarbowych oraz o zmianie niektórych ustaw regulujących zadania i kompetencje organów oraz organizację jednostek organizacyjnych podległych ministrowi właściwemu do spraw finansów publicznych (Dz. U. poz. 1302 oraz z 2005 r. poz. 1042), przeniesionego do izby celnej albo urzędu celnego na podstawie tego przepisu i wykonującego zadania w zakresie:
 
 - **1)** wymiaru i poboru podatku od towarów i usług z tytułu importu towarów lub
 - **2)** kontroli, szczególnego nadzoru podatkowego, wymiaru i poboru podatku akcyzowego, lub
@@ -662,9 +662,9 @@ source: pdf
 **Art. 24.** <1.> Renta rodzinna przysługuje na zasadach i w wysokości określonych w ustawie o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych, z tym że:
 
 - **1)** w razie śmierci albo zaginięcia funkcjonariusza rentę rodzinną wymierza się od renty inwalidzkiej I grupy, jaka przysługiwałaby temu funkcjonariuszowi w dniu śmierci albo zaginięcia, bez uwzględnienia dodatku pielęgnacyjnego, z zastrzeżeniem art. 22a; przepis art. 22 ust. 2 stosuje się odpowiednio;
-- **1a)** w razie śmierci albo zaginięcia funkcjonariusza: o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu albo czynności operacyjno-rozpoznawcze, o których mowa w art. 25 pkt 1 albo w art. 26 pkt 1 ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego (Dz. U. z 2023 r. poz. 81, 1834 i 1860), lub kierował wykonywaniem takich czynności, o Państwowej Straży Pożarnej,
+- **1a)** w razie śmierci albo zaginięcia funkcjonariusza: o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego (Dz. U. z 2026 r. poz. 157), lub kierował wykonywaniem takich czynności, o Państwowej Straży Pożarnej,
     - **a)** w czasie pełnienia służby w kontyngencie policyjnym wydzielonym do realizacji zadań, o których mowa w art. 145a ust. 1 pkt 1–3 ustawy z dnia 6 kwietnia 1990 r. o Policji,
-    - **b)** w czasie pełnienia służby poza granicami państwa, na terytorium państw w całości lub części uznanych za strefę działań wojennych, jeżeli funkcjonariusz wykonywał czynności operacyjno-rozpoznawcze, o których mowa w art. 21 ust. 1 pkt 1 albo w art. 22 ustawy z dnia 24 maja 2002 r.
+    - **b)** w czasie pełnienia służby poza granicami państwa, na terytorium państw w całości lub części uznanych za strefę działań wojennych, jeżeli funkcjonariusz wykonywał czynności operacyjno-rozpoznawcze, o których mowa w art. 21 ust. 1 pkt 1 albo w art. 22 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu albo czynności operacyjno-rozpoznawcze, o których mowa w art. 25 pkt 1 albo w art. 26 pkt 1 ustawy z dnia 9 czerwca 2006 r.
     - **c)** w czasie pełnienia służby w kontyngencie Straży Granicznej wydzielonym do realizacji zadań, o których mowa w art. 147c pkt 1–3a ustawy z dnia 12 października 1990 r. o Straży Granicznej,
     - **d)** w czasie pełnienia służby poza granicami państwa, jeżeli funkcjonariusz wykonywał zadania w warunkach, o których mowa w art. 60a ustawy z dnia 16 marca 2001 r. o Biurze Ochrony Rządu,
     - **e)** w czasie pełnienia służby poza granicami państwa w grupie ratowniczej, o której mowa w art. 49b ust. 1 pkt 1 ustawy z dnia 24 sierpnia 1991 r.
@@ -672,7 +672,7 @@ source: pdf
 
 - **1b)** w razie śmierci funkcjonariusza Służby Kontrwywiadu Wojskowego lub Służby Wywiadu Wojskowego po zwolnieniu ze służby, jeżeli śmierć nastąpiła wskutek urazów doznanych w czasie pełnienia służby lub chorób powstałych w tym czasie, albo jeżeli śmierć nastąpiła wskutek wypadku pozostającego w związku z pełnieniem służby albo choroby powstałej w związku ze szczególnymi właściwościami lub warunkami służby, rentę rodzinną wymierza się od renty inwalidzkiej I grupy, jaka przysługiwałaby temu funkcjonariuszowi w dniu śmierci, bez uwzględnienia dodatku pielęgnacyjnego; przepis art. 22 ust. 2 stosuje się odpowiednio;
 - **1c)** w razie śmierci funkcjonariusza Służby Kontrwywiadu Wojskowego lub Służby Wywiadu Wojskowego po zwolnieniu ze służby, jeżeli śmierć nastąpiła wskutek wypadku albo choroby powstałej w czasie wykonywania zadań służbowych, o których mowa w art. 25 pkt 1 lub w art. 26 pkt 1 ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego, lub kierowania wykonywaniem takich czynności, renta rodzinna przysługuje małżonkowi bez względu na wiek i stan zdrowia;
-- **2)** rentę rodzinną po zmarłym emerycie lub renciście wymierza się od kwoty świadczenia, które przysługiwało zmarłemu, jednakże od kwoty nie niższej niż kwota renty inwalidzkiej II grupy, która przysługiwałaby zmarłemu, z zastrzeżeniem pkt 1b i art. 22a;
+- **2)** rentę rodzinną po zmarłym emerycie lub renciście wymierza się od kwoty świadczenia, które przysługiwało zmarłemu, jednakże od kwoty nieniższej niż kwota renty inwalidzkiej II grupy, która przysługiwałaby zmarłemu, z zastrzeżeniem pkt 1b i art. 22a;
 - **3)** w razie niedoliczenia do wysługi emerytalnej zmarłego emeryta, o którym mowa w art. 15 albo w art. 15aa ust. 3, albo w art. 15e, okresów, o których mowa odpowiednio w art. 14 ust. 1 albo w art. 15aa ust. 4, okresy te dolicza się na wniosek osoby uprawnionej do renty rodzinnej do wysługi emerytalnej zmarłego, na zasadach określonych odpowiednio w art. 14 albo w art. 15aa;
 - **3a)** w razie nieuwzględnienia w wysłudze emerytalnej zmarłego emeryta podwyższenia, o którym mowa w art. 15 ust. 3b lub w art. 18e ust. 2a, podwyższenie to uwzględnia się, na wniosek osoby uprawnionej do renty rodzinnej, w wysłudze emerytalnej zmarłego, na zasadach określonych w art. 15 ust. 3b lub w art. 18e ust. 2a;
 - **4)** o niezdolności do pracy i stopniu tej niezdolności oraz niezdolności do samodzielnej egzystencji, w rozumieniu ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych, uprawnionych członków rodziny orzeka lekarz orzecznik Zakładu Ubezpieczeń Społecznych;
@@ -734,7 +734,7 @@ source: pdf
 
 **Art. 28.**
 
-- **6)** 1. Osobom uprawnionym do policyjnego zaopatrzenia emerytalnego oraz członkom ich rodzin przysługuje prawo do bezpłatnych świadczeń leczniczych, położniczych i rehabilitacyjnych oraz zaopatrzenia w protezy ortopedyczne i środki pomocnicze ze służby zdrowia podległej Ministrowi Spraw Wewnętrznych albo wojskowej lub społecznej służby zdrowia.
+- **4)** 1. Osobom uprawnionym do policyjnego zaopatrzenia emerytalnego oraz członkom ich rodzin przysługuje prawo do bezpłatnych świadczeń leczniczych, położniczych i rehabilitacyjnych oraz zaopatrzenia w protezy ortopedyczne i środki pomocnicze ze służby zdrowia podległej Ministrowi Spraw Wewnętrznych albo wojskowej lub społecznej służby zdrowia.
 
 2. Zaopatrzenie w leki oraz w artykuły sanitarne przysługuje na zasadach i w zakresie określonych w odrębnej ustawie.
 
@@ -746,7 +746,7 @@ source: pdf
 
 2. Prawo do lokalu mieszkalnego, określone w ust. 1, przysługuje również członkom rodzin uprawnionym do renty rodzinnej po funkcjonariuszach, którzy w chwili śmierci spełniali warunki wymagane do uzyskania emerytury lub renty policyjnej, oraz po zmarłych emerytach i rencistach.
 
-3. Prawo do lokalu mieszkalnego, o którym mowa w ust. 1, przysługuje osobom wymienionym w ust. 2, do czasu przydzielenia zastępczego lokalu mieszkalnego, nie krócej jednak niż na czas posiadania uprawnień do policyjnej renty rodzinnej.
+3. Prawo do lokalu mieszkalnego, o którym mowa w ust. 1, przysługuje osobom wymienionym w ust. 2, do czasu przydzielenia zastępczego lokalu mieszkalnego, niekrócej jednak niż na czas posiadania uprawnień do policyjnej renty rodzinnej.
 
 4. Przepisów ust. 1–3 nie stosuje się do funkcjonariuszy Straży Marszałkowskiej, funkcjonariuszy Służby Celnej, funkcjonariuszy Służby Celno-Skarbowej, funkcjonariuszy Policji, funkcjonariuszy Straży Granicznej, strażaków Państwowej Straży Pożarnej, funkcjonariuszy Służby Ochrony Państwa, funkcjonariuszy Agencji Bezpieczeństwa Wewnętrznego, funkcjonariuszy Agencji Wywiadu, funkcjonariuszy Służby Kontrwywiadu Wojskowego oraz funkcjonariuszy Służby Wywiadu Wojskowego.
 
@@ -763,7 +763,7 @@ source: pdf
 1. Prawo do zaopatrzenia emerytalnego i wysokość świadczeń pieniężnych z tytułu tego zaopatrzenia ustala w formie decyzji:
 
 - **1)** w stosunku do funkcjonariuszy Policji, Urzędu Ochrony Państwa, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Straży Marszałkowskiej, Biura Ochrony Rządu, Służby Ochrony Państwa, Państwowej Straży Pożarnej, Służby Celnej, Służby Celno-Skarbowej oraz członków ich rodzin – organ emerytalny określony przez ministra właściwego do spraw wewnętrznych;
-- **1a)** w stosunku do funkcjonariuszy Służby Kontrwywiadu Wojskowego i Służby Wywiadu Wojskowego oraz członków ich rodzin – wojskowy organ emerytalny określony na podstawie art. 37 ustawy z dnia 10 grudnia 1993 r. o zaopatrzeniu emerytalnym żołnierzy zawodowych oraz ich rodzin (Dz. U. z 2024 r. poz. 242);
+- **1a)** w stosunku do funkcjonariuszy Służby Kontrwywiadu Wojskowego i Służby Wywiadu Wojskowego oraz członków ich rodzin – wojskowy organ emerytalny określony na podstawie art. 37 ustawy z dnia 10 grudnia 1993 r. o zaopatrzeniu emerytalnym żołnierzy zawodowych oraz ich rodzin (Dz. U. z 2025 r. poz. 305 oraz z 2026 r. poz. 26);
 - **2)** w stosunku do funkcjonariuszy Służby Więziennej i członków ich rodzin – organ emerytalny określony przez Ministra Sprawiedliwości.
 
 2. Decyzję, o której mowa w ust. 1, doręcza się zainteresowanemu na piśmie wraz z uzasadnieniem oraz pouczeniem.
@@ -772,7 +772,7 @@ source: pdf
 
 3. Postępowanie w sprawie ustalenia prawa do zaopatrzenia emerytalnego wszczyna się na wniosek zainteresowanego.
 
-3a. Postępowanie, o którym mowa w ust. 3, powinno być zakończone nie później niż w terminie 60 dni od dnia wpływu wniosku do właściwego organu emerytalnego.
+3a. Postępowanie, o którym mowa w ust. 3, powinno być zakończone niepóźniej niż w terminie 60 dni od dnia wpływu wniosku do właściwego organu emerytalnego.
 
 4. Od decyzji, o której mowa w ust. 1, przysługuje zainteresowanemu odwołanie do właściwego sądu, według zasad określonych w przepisach Kodeksu postępowania cywilnego.
 
@@ -784,7 +784,7 @@ source: pdf
 
 1. Organ emerytalny może przesyłać pisma i decyzje listem zwykłym.
 
-1a. Organ emerytalny określony przez ministra właściwego do spraw wewnętrznych, wojskowy organ emerytalny, o którym mowa w art. 32 ust. 1 pkt 1a, oraz organ emerytalny określony przez Ministra Sprawiedliwości może przesyłać pisma na adres do doręczeń elektronicznych, o którym mowa w art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2023 r. poz. 285, 1860 i 2699), wpisany do bazy adresów elektronicznych, o której mowa w art. 25 tej ustawy.
+1a. Organ emerytalny określony przez ministra właściwego do spraw wewnętrznych, wojskowy organ emerytalny, o którym mowa w art. 32 ust. 1 pkt 1a, oraz organ emerytalny określony przez Ministra Sprawiedliwości może przesyłać pisma na adres do doręczeń elektronicznych, o którym mowa w art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2026 r. poz. 3), wpisany do bazy adresów elektronicznych, o której mowa w art. 25 tej ustawy.
 
 1b. Organ emerytalny określony przez ministra właściwego do spraw wewnętrznych, wojskowy organ emerytalny, o którym mowa w art. 32 ust. 1 pkt 1a, oraz organ emerytalny określony przez Ministra Sprawiedliwości może doręczać pisma w postaci papierowej z wyłączeniem publicznej usługi hybrydowej, o której mowa w art. 2 pkt 7 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych:
 
@@ -833,7 +833,7 @@ source: pdf
 
 1. W przypadku ponownego przyjęcia emeryta do służby w Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służbie Kontrwywiadu Wojskowego, Służbie Wywiadu Wojskowego, Centralnym Biurze Antykorupcyjnym, Straży Granicznej, Straży Marszałkowskiej, Służbie Ochrony Państwa, Państwowej Straży Pożarnej, Służbie Celno-Skarbowej lub Służbie Więziennej i pełnienia tej służby nieprzerwanie przez okres co najmniej 12 miesięcy, na wniosek emeryta ustala się nową podstawę wymiaru emerytury, w sposób określony odpowiednio w art. 5 ust. 1 albo ust. 1a albo w art. 18f.
 
-2. Ponowne ustalenie podstawy wymiaru następuje nie wcześniej niż po zakończeniu służby.
+2. Ponowne ustalenie podstawy wymiaru następuje niewcześniej niż po zakończeniu służby.
 
 **Art. 33c.** Ponowne ustalenie wysokości emerytury przez doliczenie nieuwzględnionych dotychczas w wymiarze świadczenia okresów służby, o której mowa w art. 33a, następuje na wniosek emeryta zgłoszony po zakończeniu tej służby. Przepisy art. 15–15aa albo art. 18f stosuje się odpowiednio.
 
@@ -841,7 +841,7 @@ source: pdf
 
 1. Ponowne ustalenie wysokości emerytury przez doliczenie nieuwzględnionych dotychczas w wymiarze świadczenia okresów zatrudnienia, o których mowa w art. 18ga ust. 1 i 2, wskazanych w zaświadczeniu, o którym mowa w art. 18ga ust. 3, następuje na wniosek emeryta złożony do organu emerytalnego. Przepisy art. 15–15aa albo art. 18e stosuje się odpowiednio.
 
-2. Decyzję w sprawie ustalenia wysokości emerytury zgodnie z ust. 1 organ emerytalny wydaje nie później niż w terminie 6 miesięcy od miesiąca następującego po miesiącu złożenia wniosku, o którym mowa w ust. 1, z wyrównaniem wypłaty emerytury od miesiąca złożenia tego wniosku.
+2. Decyzję w sprawie ustalenia wysokości emerytury zgodnie z ust. 1 organ emerytalny wydaje niepóźniej niż w terminie 6 miesięcy od miesiąca następującego po miesiącu złożenia wniosku, o którym mowa w ust. 1, z wyrównaniem wypłaty emerytury od miesiąca złożenia tego wniosku.
 
 **Art. 34.**
 
@@ -886,8 +886,8 @@ source: pdf
 2. Organ emerytalny określony w przepisach wydanych na podstawie art. 32 ust. 2a przez ministra właściwego do spraw wewnętrznych jest instytucją łącznikową, w rozumieniu przepisów rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 987/2009 z dnia 16 września 2009 r. dotyczącego wykonywania rozporządzenia (WE) nr 883/2004 w sprawie koordynacji systemów zabezpieczenia społecznego, w odniesieniu do świadczeń podlegających przepisom o koordynacji systemów zabezpieczenia społecznego, przysługujących z budżetu państwa na podstawie przepisów niniejszej ustawy oraz:
 
 - **1)** przepisów ustawy z dnia 10 grudnia 1993 r. o zaopatrzeniu emerytalnym żołnierzy zawodowych oraz ich rodzin;
-- **2)** przepisów ustawy z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych (Dz. U. z 2024 r. poz. 334) dotyczących uposażeń sędziów w stanie spoczynku oraz uposażeń rodzinnych członków rodzin sędziów i sędziów w stanie spoczynku;
-- **3)** przepisów ustawy z dnia 28 stycznia 2016 r. – Prawo o prokuraturze (Dz. U. z 2024 r. poz. 390) dotyczących uposażeń prokuratorów w stanie spoczynku oraz uposażeń rodzinnych członków rodzin prokuratorów i prokuratorów w stanie spoczynku.
+- **2)** przepisów ustawy z dnia 27 lipca 2001 r. – Prawo o ustroju sądów powszechnych (Dz. U. z 2024 r. poz. 334, z późn. zm. ) dotyczących uposażeń sędziów w stanie spoczynku oraz uposażeń rodzinnych członków rodzin sędziów i sędziów w stanie spoczynku;
+- **3)** przepisów ustawy z dnia 28 stycznia 2016 r. – Prawo o prokuraturze (Dz. U. z 2024 r. poz. 390, z 2025 r. poz. 304 i 1178 oraz z 2026 r. poz. 26) dotyczących uposażeń prokuratorów w stanie spoczynku oraz uposażeń rodzinnych członków rodzin prokuratorów i prokuratorów w stanie spoczynku.
 
 3. Instytucją właściwą, instytucją miejsca zamieszkania, instytucją miejsca pobytu, w rozumieniu przepisów rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 883/2004 z dnia 29 kwietnia 2004 r. w sprawie koordynacji systemów zabezpieczenia społecznego (Dz. Urz. WE L 166 z 30.04.2004, str. 1, z późn. zm. ), w odniesieniu do świadczeń z zaopatrzenia emerytalnego, podlegających przepisom o koordynacji systemów zabezpieczenia społecznego, przyznanych na podstawie przepisów niniejszej ustawy zwolnionym ze służby funkcjonariuszom:
 
@@ -911,7 +911,7 @@ source: pdf
 - **2)** podmioty uprawnione do wypłaty zasiłku pogrzebowego i tryb jego refundacji,
 - **3)** wzór i tryb wydawania legitymacji emeryta−rencisty policyjnego, uwzględniając organ uprawniony do wydawania, wymiany i dokonywania wpisów, w tym wpisu o niezdolności do samodzielnej egzystencji, oraz przypadki wymiany legitymacji, mając na względzie zapewnienie realizacji prawa emeryta i rencisty do zaopatrzenia emerytalnego oraz zapewnienie sprawności postępowania w tym zakresie.
 
-**Art. 38a.** Legitymacja emeryta-rencisty policyjnego wydawana przez organ określony w przepisach wydanych przez ministra właściwego do spraw wewnętrznych na podstawie art. 38 może mieć postać spersonalizowanej dwustronnej karty identyfikacyjnej lub być udostępniona w postaci dokumentu mobilnego w rozumieniu art. 2 pkt 7 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2024 r. poz. 1275).
+**Art. 38a.** Legitymacja emeryta-rencisty policyjnego wydawana przez organ określony w przepisach wydanych przez ministra właściwego do spraw wewnętrznych na podstawie art. 38 może mieć postać spersonalizowanej dwustronnej karty identyfikacyjnej lub być udostępniona w postaci dokumentu mobilnego w rozumieniu art. 2 pkt 7 ustawy z dnia 26 maja 2023 r. o aplikacji mObywatel (Dz. U. z 2024 r. poz. 1275 i 1717 oraz z 2025 r. poz. 1019).
 
 ### DZIAŁ V Ustanie i zawieszanie prawa do świadczeń oraz zmniejszanie ich wysokości
 
@@ -941,13 +941,13 @@ source: pdf
 
 **Art. 41.**
 
-1. W razie osiągania przychodu z tytułu działalności podlegającej obowiązkowi ubezpieczenia społecznego, emerytura lub renta inwalidzka ulega zmniejszeniu na zasadach określonych w przepisach art. 104 ust. 1a–6, ust. 8 pkt 1 i 2 oraz ust. 8a–10 ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych, nie więcej niż o 25 % wysokości tej emerytury lub renty inwalidzkiej, z zastrzeżeniem ust. 2–3a.
+1. W razie osiągania przychodu z tytułu działalności podlegającej obowiązkowi ubezpieczenia społecznego, emerytura lub renta inwalidzka ulega zmniejszeniu na zasadach określonych w przepisach art. 104 ust. 1a–6, ust. 8 pkt 1 i 2 oraz ust. 8a–10 ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych, niewięcej niż o 25 % wysokości tej emerytury lub renty inwalidzkiej, z zastrzeżeniem ust. 2–3a.
 
 2. Przepisy art. 104 ust. 8 pkt 2 ustawy, o której mowa w ust. 1, stosuje się również do renty inwalidzkiej III grupy.
 
 3. W razie osiągania przychodu, określonego w ust. 1, w kwocie przekraczającej 130 % przeciętnego miesięcznego wynagrodzenia za kwartał kalendarzowy, ostatnio ogłoszonego przez Prezesa Głównego Urzędu Statystycznego, kwota emerytury lub renty inwalidzkiej ulega zmniejszeniu o 25 % jej wysokości.
 
-3a. W przypadku wypłacania emerytury lub renty inwalidzkiej w 50 % pełnej wysokości świadczenia albo w wysokości pomniejszonej zgodnie z art. 95a ust. 7 ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych, kwota emerytury lub renty inwalidzkiej, o której mowa w ust. 1 albo 3 ulega zmniejszeniu, o kwotę nie większą niż 25 % zmniejszonej wysokości tej emerytury lub renty inwalidzkiej.
+3a. W przypadku wypłacania emerytury lub renty inwalidzkiej w 50 % pełnej wysokości świadczenia albo w wysokości pomniejszonej zgodnie z art. 95a ust. 7 ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych, kwota emerytury lub renty inwalidzkiej, o której mowa w ust. 1 albo 3 ulega zmniejszeniu, o kwotę niewiększą niż 25 % zmniejszonej wysokości tej emerytury lub renty inwalidzkiej.
 
 4. Przepisów ust. 1 i 3 nie stosuje się wobec osób, których emerytura stanowi co najmniej 75 % podstawy jej wymiaru bez uwzględnienia podwyższenia z tytułu inwalidztwa pozostającego w związku ze służbą oraz wobec osób pobierających rentę inwalidzką z tytułu inwalidztwa powstałego wskutek wypadku pozostającego w związku ze służbą lub wskutek choroby powstałej w związku ze szczególnymi właściwościami bądź warunkami służby, z tytułu których przysługują świadczenia odszkodowawcze.
 
@@ -975,9 +975,9 @@ source: pdf
 
 **Art. 42.**
 
-1. Świadczenia pieniężne wypłaca się od dnia powstania prawa do tych świadczeń, nie wcześniej jednak niż od miesiąca, w którym złożono wniosek, o którym mowa w art. 32 ust. 3, lub w którym wydano decyzję z urzędu.
+1. Świadczenia pieniężne wypłaca się od dnia powstania prawa do tych świadczeń, niewcześniej jednak niż od miesiąca, w którym złożono wniosek, o którym mowa w art. 32 ust. 3, lub w którym wydano decyzję z urzędu.
 
-2. W razie zgłoszenia wniosku o rentę rodzinną w miesiącu przypadającym bezpośrednio po miesiącu, w którym nastąpiła śmierć lub zaginięcie funkcjonariusza albo w którym nastąpiła śmierć emeryta lub rencisty, rentę rodzinną wypłaca się od dnia śmierci lub zaginięcia, nie wcześniej jednak niż od dnia spełnienia warunków do renty przez uprawnionych członków rodziny.
+2. W razie zgłoszenia wniosku o rentę rodzinną w miesiącu przypadającym bezpośrednio po miesiącu, w którym nastąpiła śmierć lub zaginięcie funkcjonariusza albo w którym nastąpiła śmierć emeryta lub rencisty, rentę rodzinną wypłaca się od dnia śmierci lub zaginięcia, niewcześniej jednak niż od dnia spełnienia warunków do renty przez uprawnionych członków rodziny.
 
 3. Emerytury lub renty inwalidzkiej oraz dodatków nie wypłaca się za okres, za który funkcjonariusz otrzymał uposażenie lub świadczenie pieniężne przysługujące po zwolnieniu ze służby, określone odpowiednio w przepisach o uposażeniu funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Służby Ochrony Państwa, Państwowej Straży Pożarnej, Służby Celno-Skarbowej lub Służby Więziennej, chyba że emerytura lub renta inwalidzka byłaby korzystniejsza. W tym przypadku organ emerytalny potrąca z należnej emerytury lub renty inwalidzkiej oraz dodatków kwoty wypłacone z tytułu uposażenia lub świadczenia pieniężnego przysługującego po zwolnieniu ze służby.
 
@@ -1024,11 +1024,11 @@ source: pdf
 
 **Art. 46.**
 
-1. W razie ustania przyczyny powodującej wstrzymanie wypłaty świadczeń wypłatę wznawia się od miesiąca, w którym przyczyna ta ustała, nie wcześniej jednak niż od miesiąca, w którym zgłoszono wniosek o wznowienie wypłaty lub wydano decyzję z urzędu.
+1. W razie ustania przyczyny powodującej wstrzymanie wypłaty świadczeń wypłatę wznawia się od miesiąca, w którym przyczyna ta ustała, niewcześniej jednak niż od miesiąca, w którym zgłoszono wniosek o wznowienie wypłaty lub wydano decyzję z urzędu.
 
-1a. W przypadkach określonych w art. 45 ust. 1 pkt 2 lit. b wypłatę świadczeń wznawia się od miesiąca, w którym ją wstrzymano, jednak za okres nie dłuższy niż trzy lata wstecz, licząc od miesiąca, w którym zgłoszono wniosek o wznowienie wypłaty.
+1a. W przypadkach określonych w art. 45 ust. 1 pkt 2 lit. b wypłatę świadczeń wznawia się od miesiąca, w którym ją wstrzymano, jednak za okres niedłuższy niż trzy lata wstecz, licząc od miesiąca, w którym zgłoszono wniosek o wznowienie wypłaty.
 
-2. Jeżeli wstrzymanie wypłaty świadczeń nastąpiło na skutek błędu organu emerytalnego, wypłatę wznawia się poczynając od miesiąca, w którym ją wstrzymano, jednak za okres nie dłuższy niż trzy lata wstecz, licząc od miesiąca, w którym zgłoszono wniosek o wznowienie wypłaty lub wydano decyzję z urzędu.
+2. Jeżeli wstrzymanie wypłaty świadczeń nastąpiło na skutek błędu organu emerytalnego, wypłatę wznawia się poczynając od miesiąca, w którym ją wstrzymano, jednak za okres niedłuższy niż trzy lata wstecz, licząc od miesiąca, w którym zgłoszono wniosek o wznowienie wypłaty lub wydano decyzję z urzędu.
 
 3. Przepisy ust. 1 i 2 stosuje się odpowiednio w razie ponownego ustalenia prawa do świadczeń lub ich wysokości, z tym że w przypadku wznowienia postępowania albo wskutek kasacji okres jednego miesiąca lub trzech lat liczy się od miesiąca, w którym wniesiono wniosek o wznowienie postępowania lub wniesiono kasację.
 
@@ -1062,9 +1062,9 @@ source: pdf
 - **1)** dłuższy niż 12 miesięcy od dnia wydania decyzji, jeżeli osoba pobierająca świadczenie zawiadomiła właściwy organ emerytalny o okolicznościach powodujących ustanie lub zawieszenie prawa do świadczeń albo wstrzymanie ich wypłaty, a mimo to świadczenia były jej nadal wypłacane;
 - **2)** dłuższy niż 3 lata od dnia wydania decyzji w pozostałych przypadkach.
 
-3a. Kwoty nienależnie pobranych świadczeń pieniężnych w związku z osiągnięciem przychodów, o których mowa w art. 41, podlegają zwrotowi za okres nie dłuższy niż jeden rok kalendarzowy poprzedzający rok, w którym wydano decyzję o rozliczeniu świadczenia, jeżeli osoba pobierająca to świadczenie powiadomiła organ emerytalny o osiągnięciu przychodu, w pozostałych zaś przypadkach – za okres nie dłuższy niż trzy lata kalendarzowe poprzedzające rok wydania tej decyzji.
+3a. Kwoty nienależnie pobranych świadczeń pieniężnych w związku z osiągnięciem przychodów, o których mowa w art. 41, podlegają zwrotowi za okres niedłuższy niż jeden rok kalendarzowy poprzedzający rok, w którym wydano decyzję o rozliczeniu świadczenia, jeżeli osoba pobierająca to świadczenie powiadomiła organ emerytalny o osiągnięciu przychodu, w pozostałych zaś przypadkach – za okres niedłuższy niż trzy lata kalendarzowe poprzedzające rok wydania tej decyzji.
 
-4. Organ emerytalny może odstąpić od żądania zwrotu nienależnie pobranych świadczeń pieniężnych w całości lub w części, zmniejszyć wysokość potrąceń z tego tytułu ustaloną na podstawie ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych lub zawiesić dokonywanie tych potrąceń na okres nie dłuższy niż 12 miesięcy, jeżeli zachodzą szczególnie uzasadnione okoliczności.
+4. Organ emerytalny może odstąpić od żądania zwrotu nienależnie pobranych świadczeń pieniężnych w całości lub w części, zmniejszyć wysokość potrąceń z tego tytułu ustaloną na podstawie ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych lub zawiesić dokonywanie tych potrąceń na okres niedłuższy niż 12 miesięcy, jeżeli zachodzą szczególnie uzasadnione okoliczności.
 
 **Art. 49a.** Jeżeli organ emerytalny nie ustalił prawa do świadczenia lub nie wypłacił tego świadczenia w terminach określonych w ustawie, jest zobowiązany do wypłaty odsetek od tego świadczenia na zasadach określonych w art. 85 ust. 1, 1a i 2 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych.
 
@@ -1093,7 +1093,7 @@ source: pdf
 
 - **4)** nie uwzględnia się podwyższeń, o których mowa w art. 15 ust. 2 i 3.
 
-2. Emerytury i renty w wysokości ustalonej stosownie do ust. 1 przysługują od pierwszego dnia miesiąca następującego po miesiącu wejścia w życie ustawy. Realizacja podwyżki następuje nie później niż w ciągu 60 dni od dnia wejścia w życie ustawy.
+2. Emerytury i renty w wysokości ustalonej stosownie do ust. 1 przysługują od pierwszego dnia miesiąca następującego po miesiącu wejścia w życie ustawy. Realizacja podwyżki następuje niepóźniej niż w ciągu 60 dni od dnia wejścia w życie ustawy.
 
 3. Jeżeli kwota emerytury lub renty, ustalona w myśl ust. 1 i 2, byłaby niższa od kwoty świadczenia przysługującego na podstawie przepisów obowiązujących do dnia wejścia w życie ustawy, zachowuje się świadczenie w dotychczasowej wysokości do czasu, gdy jego wymiar, ustalony w myśl tych przepisów, przekroczy kwotę dotychczasowego świadczenia, z uwzględnieniem ust. 4 i 5.
 

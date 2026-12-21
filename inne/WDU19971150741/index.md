@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1997-08-21 |
 | Data wydania | 1997-09-29 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-12-15 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19971150741) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1997/741/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne
@@ -156,7 +156,7 @@ source: pdf
 
 1. Przepisy niniejszego działu stosuje się do nieruchomości stanowiącej własność Skarbu Państwa oraz własność jednostek samorządu terytorialnego.
 
-2. Przepisy dotyczące jednostek samorządu terytorialnego stosuje się odpowiednio do związków tych jednostek.
+2. Przepisy dotyczące jednostek samorządu terytorialnego stosuje się odpowiednio do związków tych jednostek oraz związków metropolitalnych.
 
 3. Przepisy dotyczące czynności cywilnoprawnych, dokonywanych między Skarbem Państwa a jednostkami samorządu terytorialnego, stosuje się odpowiednio do czynności cywilnoprawnych dokonywanych między tymi jednostkami.
 
@@ -549,7 +549,7 @@ source: pdf
 - **5)** sprzedaż nieruchomości następuje na rzecz jej użytkownika wieczystego;
 - **6)** przedmiotem zbycia jest nieruchomość lub jej części, jeśli mogą poprawić warunki zagospodarowania nieruchomości przyległej, stanowiącej własność lub oddanej w użytkowanie wieczyste osobie, która zamierza tę nieruchomość lub jej części nabyć, jeżeli nie mogą być zagospodarowane jako odrębne nieruchomości;
 - **7)** ma stanowić wkład niepieniężny (aport) do spółki albo wyposażenie nowo tworzonej państwowej lub samorządowej osoby prawnej, lub majątek tworzonej fundacji;
-- **8)** jest zbywana na rzecz zarządzającego specjalną strefą ekonomiczną, na której terenie jest położona;
+- **8)** jest zbywana na rzecz zarządzającego obszarem w rozumieniu art. 2 pkt 4 ustawy z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji (Dz. U. z 2025 r. poz. 469 oraz z 2026 r. poz. 1542) oraz jest położona na obszarze zarządzanym przez tego zarządzającego, a także jest przeznaczona na cele produkcyjne, usługowe lub produkcyjno-usługowe, zgodnie z obowiązującym miejscowym planem zagospodarowania przestrzennego;
 - **9)** przedmiotem zbycia jest udział w nieruchomości, a zbycie następuje na rzecz innych współwłaścicieli nieruchomości;
 - **10)** jest zbywana na rzecz kościołów i związków wyznaniowych, mających uregulowane stosunki z państwem, na cele działalności sakralnej;
 - **11)** jest sprzedawana partnerowi prywatnemu lub spółce, o której mowa w art. 14 ust. 1 albo 1a ustawy z dnia 19 grudnia 2008 r. o partnerstwie publiczno-prywatnym, jeżeli sprzedaż stanowi wniesienie wkładu własnego podmiotu publicznego, a wybór partnera prywatnego nastąpił w trybie przewidzianym w art. 4 ust. 1 lub 2 powołanej ustawy;
@@ -1329,7 +1329,7 @@ source: pdf
 
 3b. Jeżeli przedmiotem podziału jest nieruchomość zabudowana, a proponowany jej podział powoduje także podział budynku, granice projektowanych do wydzielenia działek gruntu powinny przebiegać wzdłuż pionowych płaszczyzn, które tworzone są przez ściany oddzielenia przeciwpożarowego usytuowane na całej wysokości budynku od fundamentu do przekrycia dachu. W budynkach, w których nie ma ścian oddzielenia przeciwpożarowego, granice projektowanych do wydzielenia działek gruntu powinny przebiegać wzdłuż pionowych płaszczyzn, które tworzone są przez ściany usytuowane na całej wysokości budynku od fundamentu do przekrycia dachu, wyraźnie dzielące budynek na dwie odrębnie wykorzystywane części.
 
-4. Zgodność proponowanego podziału nieruchomości z ustaleniami planu miejscowego, z wyjątkiem podziałów, o których mowa w art. 95, opiniuje wójt, burmistrz albo prezydent miasta. W przypadku podziału nieruchomości położonej na obszarze, dla którego brak jest planu miejscowego, opinia dotyczy spełnienia warunków, o których mowa w art. 94 ust. 1.
+4. [Zgodność proponowanego podziału nieruchomości z ustaleniami planu miejscowego, z wyjątkiem podziałów, o których mowa w art. 95, opiniuje wójt, burmistrz albo prezydent miasta.] <Osoba, która ma interes prawny w dokonaniu podziału nieruchomości, może wystąpić do wójta, burmistrza albo prezydenta miasta o opinię dotyczącą zgodności proponowanego podziału nieruchomości z ustaleniami planu miejscowego, z wyjątkiem podziałów, o których mowa w art. 95.> W przypadku podziału nieruchomości położonej na obszarze, dla którego brak jest planu miejscowego, opinia dotyczy spełnienia warunków, o których mowa w art. 94 ust. 1.
 
 5. Opinię, o której mowa w ust. 4, wyraża się w formie postanowienia, na które przysługuje zażalenie.
 

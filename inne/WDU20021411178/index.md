@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2002-07-27 |
 | Data wydania | 2002-09-05 |
-| Ostatnia zmiana | 2026-01-29 |
+| Ostatnia zmiana | 2026-10-08 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20021411178) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2002/1178/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -68,9 +68,8 @@ source: pdf
     - **a)** w kraju – jest działalność gospodarcza w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236),
     - **b)** za granicą – jest działalność gospodarcza w rozumieniu przepisów państwa, w którym jest ona wykonywana;
 
-- **20)** uprawnionym bankiem jest:
-    - **a)** bank mający siedzibę w kraju, który zgodnie z określonym w statucie przedmiotem działalności jest uprawniony do wykonywania czynności bankowej, o której mowa w art. 5 ust. 2 pkt 10 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2023 r. poz. 2488 oraz z 2024 r. poz. 879),
-    - **b)** utworzony w kraju oddział banku zagranicznego, który zgodnie z określonym w zezwoleniu na jego utworzenie przedmiotem działalności, jest uprawniony do wykonywania czynności bankowej, o której mowa w art. 5 ust. 2 pkt 10 ustawy wymienionej w lit. a,
+- **20)** uprawnionym bankiem jest: 5 ust. 2 pkt 10 ustawy wymienionej w lit. a,] <b) utworzony w kraju oddział z państwa trzeciego, który zgodnie z określonym w zezwoleniu na jego utworzenie przedmiotem działalności jest uprawniony do wykonywania czynności bankowej, o której mowa w art. 5 ust. 2 pkt 10 ustawy wymienionej w lit. a,>
+    - **a)** bank mający siedzibę w kraju, który zgodnie z określonym w statucie przedmiotem działalności jest uprawniony do wykonywania czynności bankowej, o której mowa w art. 5 ust. 2 pkt 10 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2023 r. poz. 2488 oraz z 2024 r. poz. 879), [b) utworzony w kraju oddział banku zagranicznego, który zgodnie z określonym w zezwoleniu na jego utworzenie przedmiotem działalności, jest uprawniony do wykonywania czynności bankowej, o której mowa w art.
     - **c)** utworzony w kraju oddział instytucji kredytowej, która jest uprawniona do wykonywania w państwie macierzystym czynności objętych czynnością bankową, o której mowa w art. 5 ust. 2 pkt 10 ustawy wymienionej w lit. a.
 
 1a. Rezydenta będącego osobą fizyczną, wykonującego za granicą działalność gospodarczą, traktuje się w zakresie czynności związanych z tą działalnością jak nierezydenta. Nierezydenta będącego osobą fizyczną, wykonującego w kraju działalność gospodarczą, traktuje się w zakresie czynności związanych z tą działalnością jak rezydenta.
@@ -182,7 +181,7 @@ source: pdf
 
 1. Działalność kantorowa jest działalnością regulowaną w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców i wymaga wpisu do rejestru działalności kantorowej, zwanego dalej „rejestrem”.
 
-2. Przepisów o działalności kantorowej nie stosuje się do banków, oddziałów banków zagranicznych oraz do instytucji kredytowych i oddziałów instytucji kredytowych.
+2. Przepisów o działalności kantorowej nie stosuje się do banków, [oddziałów banków zagranicznych] <oddziałów z państw trzecich> oraz do instytucji kredytowych i oddziałów instytucji kredytowych.
 
 **Art. 12.**
 
@@ -353,7 +352,7 @@ source: pdf
 
 1c. Przekazanie danych w sposób niezgodny z wymogami wskazanymi w ust. 1a lub 1b jest równoznaczne z nieprzekazaniem tych danych.
 
-2. Przepisu ust. 1 nie stosuje się do banków, oddziałów banków zagranicznych oraz oddziałów instytucji kredytowych.
+2. Przepisu ust. 1 nie stosuje się do banków, [oddziałów banków zagranicznych] <oddziałów z państw trzecich> oraz oddziałów instytucji kredytowych.
 
 3. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, sposób, zakres i terminy wykonywania obowiązku, o którym mowa w ust. 1, oraz wysokość kwot, których przekroczenie powoduje powstanie tego obowiązku, mając na uwadze zapewnienie danych niezbędnych do sporządzania bilansu płatniczego oraz międzynarodowej pozycji inwestycyjnej.
 

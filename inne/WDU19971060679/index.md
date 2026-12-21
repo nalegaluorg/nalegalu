@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1997-08-21 |
 | Data wydania | 1997-09-11 |
-| Ostatnia zmiana | 2026-02-27 |
+| Ostatnia zmiana | 2026-11-09 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19971060679) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1997/679/text.pdf) |
 
 **Art. 1.** Ustawa określa ograniczenia w prowadzeniu działalności gospodarczej przez osoby zajmujące kierownicze stanowiska państwowe w rozumieniu przepisów o wynagrodzeniu osób zajmujących kierownicze stanowiska państwowe.
@@ -43,6 +43,7 @@ source: pdf
 - **3a)** radców Prokuratorii Generalnej Rzeczypospolitej Polskiej i referendarzy zatrudnionych w Urzędzie Prokuratorii Generalnej Rzeczpospolitej Polskiej;
 - **3b)** Przewodniczącego i Zastępców Przewodniczącego Komisji Nadzoru Finansowego;
 - **3c)** pracowników zatrudnionych w Urzędzie Prokuratorii Generalnej Rzeczypospolitej Polskiej do wykonywania zadań, o których mowa w art. 1 ust. 2 ustawy z dnia 15 grudnia 2016 r. o Prokuratorii Generalnej Rzeczypospolitej Polskiej (Dz. U. z 2024 r. poz. 1192);
+- **3d)** Przewodniczącego i Zastępców Przewodniczącego Komisji Rozwoju i Bezpieczeństwa Sztucznej Inteligencji;
 - **4)** pracowników regionalnych izb obrachunkowych zajmujących stanowiska: prezesa, członka kolegium, naczelnika wydziału oraz inspektora do spraw kontroli;
 - **5)** pracowników samorządowych kolegiów odwoławczych zajmujących stanowiska: przewodniczącego, jego zastępcy oraz etatowego członka kolegium;
 - **6)** wójtów (burmistrzów, prezydentów miast), zastępców wójtów (burmistrzów, prezydentów miast), skarbników gmin, sekretarzy gmin, kierowników jednostek organizacyjnych gminy, osoby zarządzające i członków organów zarządzających gminnymi osobami prawnymi oraz inne osoby wydające decyzje administracyjne w imieniu wójta (burmistrza, prezydenta miasta);
@@ -85,7 +86,7 @@ source: pdf
 
 1. Naruszenie zakazów, o których mowa w art. 4 lub art. 4a, przez osoby:
 
-- **1)** wymienione w art. 2 pkt 1–4 stanowi przewinienie służbowe, które podlega odpowiedzialności dyscyplinarnej lub stanowi podstawę do rozwiązania stosunku pracy bez wypowiedzenia z winy pracownika;
+- **1)** wymienione w art. 2 pkt 1–3c i 4 stanowi przewinienie służbowe, które podlega odpowiedzialności dyscyplinarnej lub stanowi podstawę do rozwiązania stosunku pracy bez wypowiedzenia z winy pracownika;
 - **2)** wymienione w art. 2 pkt 5 i 7–10 stanowi podstawę do odwołania ze stanowiska;
 - **3)** pełniące funkcję wójta (burmistrza, prezydenta miasta) powoduje wygaśnięcie ich mandatu.
 
@@ -170,7 +171,9 @@ source: pdf
 - **1)** przewodniczący samorządowego kolegium odwoławczego – przewodniczącemu wojewódzkiego sejmiku samorządowego;
 - **2)** (uchylony)
 - **3)** prezes banku, o którym mowa w art. 2 pkt 7, z wyłączeniem Prezesa Narodowego Banku Polskiego – ministrowi właściwemu do spraw finansów publicznych;
-- **4)** prezes spółki, o której mowa w art. 2 pkt 9 – Prezesowi Rady Ministrów.
+- **4)** prezes spółki, o której mowa w art. 2 pkt 9 – Prezesowi Rady Ministrów;
+- **5)** Przewodniczący Komisji Rozwoju i Bezpieczeństwa Sztucznej Inteligencji – Prezesowi Rady Ministrów;
+- **6)** Zastępcy Przewodniczącego Komisji Rozwoju i Bezpieczeństwa Sztucznej Inteligencji – Przewodniczącemu tej Komisji.
 
 7. Osoby odbierające oświadczenie, o których mowa w ust. 6, dokonują analizy zawartych w nim danych.
 

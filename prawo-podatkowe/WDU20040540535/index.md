@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2004-03-11 |
 | Data wydania | 2004-04-05 |
-| Ostatnia zmiana | 2026-06-25 |
+| Ostatnia zmiana | 2026-12-10 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20040540535) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2004/535/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne
@@ -52,13 +52,13 @@ source: pdf
 - **7)** imporcie towarów – rozumie się przez to przywóz towarów z terytorium państwa trzeciego na terytorium Unii Europejskiej;
 - **8)** eksporcie towarów – rozumie się przez to dostawę towarów wysyłanych lub transportowanych z terytorium kraju poza terytorium Unii Europejskiej przez:
     - **a)** dostawcę lub na jego rzecz, lub
-    - **b)** nabywcę mającego siedzibę poza terytorium kraju lub na jego rzecz, z wyłączeniem towarów wywożonych przez samego nabywcę do celów wyposażenia lub zaopatrzenia statków rekreacyjnych oraz turystycznych statków powietrznych lub innych środków transportu służących do celów prywatnych – jeżeli wywóz towarów poza terytorium Unii Europejskiej jest potwierdzony przez właściwy organ celny określony w przepisach celnych;
+    - **b)** nabywcę mającego siedzibę poza terytorium kraju lub na jego rzecz, z wyłączeniem towarów wywożonych przez samego nabywcę do celów wyposażenia lub zaopatrzenia statków rekreacyjnych oraz turystycznych statków powietrznych lub innych środków transportu służących do celów prywatnych;
 
 - **9)** imporcie usług – rozumie się przez to świadczenie usług, z tytułu wykonania których podatnikiem jest usługobiorca, o którym mowa w art. 17 ust. 1 pkt 4;
 - **10)** nowych środkach transportu – rozumie się przez to przeznaczone do transportu osób lub towarów:
-    - **a)** pojazdy lądowe napędzane silnikiem o pojemności skokowej większej niż 48 centymetrów sześciennych lub o mocy większej niż 7,2 kilowata, jeżeli przejechały nie więcej niż 6000 kilometrów lub od momentu dopuszczenia ich do użytku upłynęło nie więcej niż 6 miesięcy; za moment dopuszczenia do użytku pojazdu lądowego uznaje się dzień, w którym został on pierwszy raz zarejestrowany w celu dopuszczenia do ruchu drogowego lub w którym po raz pierwszy podlegał on obowiązkowi rejestracji w celu dopuszczenia do ruchu drogowego w zależności od tego, która z tych dat jest wcześniejsza; jeżeli nie można ustalić dnia pierwszej rejestracji pojazdu lądowego lub dnia, w którym podlegał on pierwszej rejestracji, za moment dopuszczenia do użytku tego pojazdu uznaje się dzień, w którym został on wydany przez producenta pierwszemu nabywcy, lub dzień, w którym został po raz pierwszy użyty dla celów demonstracyjnych przez producenta,
-    - **b)** jednostki pływające o długości większej niż 7,5 metra, jeżeli były używane nie dłużej niż 100 godzin roboczych na wodzie lub od momentu ich dopuszczenia do użytku upłynęło nie więcej niż 3 miesiące, z wyjątkiem statków morskich, o których mowa w art. 83 ust. 1 pkt 1; za moment dopuszczenia do użytku jednostki pływającej uznaje się dzień, w którym została ona wydana przez producenta pierwszemu nabywcy, lub dzień, w którym została po raz pierwszy użyta dla celów demonstracyjnych przez producenta,
-    - **c)** statki powietrzne o maksymalnej masie startowej większej niż 1550 kilogramów, jeżeli były używane nie dłużej niż 40 godzin roboczych lub od momentu ich dopuszczenia do użytku upłynęło nie więcej niż 3 miesiące, z wyjątkiem środków transportu lotniczego, o których mowa w art. 83 ust. 1 pkt 6; za moment dopuszczenia do użytku statku powietrznego uznaje się dzień, w którym został on wydany przez producenta pierwszemu nabywcy, lub dzień, w którym został po raz pierwszy użyty dla celów demonstracyjnych przez producenta;
+    - **a)** pojazdy lądowe napędzane silnikiem o pojemności skokowej większej niż 48 centymetrów sześciennych lub o mocy większej niż 7,2 kilowata, jeżeli przejechały niewięcej niż 6000 kilometrów lub od momentu dopuszczenia ich do użytku upłynęło niewięcej niż 6 miesięcy; za moment dopuszczenia do użytku pojazdu lądowego uznaje się dzień, w którym został on pierwszy raz zarejestrowany w celu dopuszczenia do ruchu drogowego lub w którym po raz pierwszy podlegał on obowiązkowi rejestracji w celu dopuszczenia do ruchu drogowego w zależności od tego, która z tych dat jest wcześniejsza; jeżeli nie można ustalić dnia pierwszej rejestracji pojazdu lądowego lub dnia, w którym podlegał on pierwszej rejestracji, za moment dopuszczenia do użytku tego pojazdu uznaje się dzień, w którym został on wydany przez producenta pierwszemu nabywcy, lub dzień, w którym został po raz pierwszy użyty dla celów demonstracyjnych przez producenta,
+    - **b)** jednostki pływające o długości większej niż 7,5 metra, jeżeli były używane niedłużej niż 100 godzin roboczych na wodzie lub od momentu ich dopuszczenia do użytku upłynęło niewięcej niż 3 miesiące, z wyjątkiem statków morskich, o których mowa w art. 83 ust. 1 pkt 1; za moment dopuszczenia do użytku jednostki pływającej uznaje się dzień, w którym została ona wydana przez producenta pierwszemu nabywcy, lub dzień, w którym została po raz pierwszy użyta dla celów demonstracyjnych przez producenta,
+    - **c)** statki powietrzne o maksymalnej masie startowej większej niż 1550 kilogramów, jeżeli były używane niedłużej niż 40 godzin roboczych lub od momentu ich dopuszczenia do użytku upłynęło niewięcej niż 3 miesiące, z wyjątkiem środków transportu lotniczego, o których mowa w art. 83 ust. 1 pkt 6; za moment dopuszczenia do użytku statku powietrznego uznaje się dzień, w którym został on wydany przez producenta pierwszemu nabywcy, lub dzień, w którym został po raz pierwszy użyty dla celów demonstracyjnych przez producenta;
 
 - **11)** podatku od wartości dodanej – rozumie się przez to podatek od wartości dodanej nakładany na terytorium państwa członkowskiego, z wyjątkiem podatku od towarów i usług nakładanego tą ustawą;
 - **12)** obiektach budownictwa mieszkaniowego – rozumie się przez to budynki mieszkalne stałego zamieszkania sklasyfikowane w Polskiej Klasyfikacji Obiektów Budowlanych w dziale 11;
@@ -73,7 +73,7 @@ source: pdf
 - **17)** gospodarstwie leśnym – rozumie się przez to gospodarstwo prowadzone przez podatnika, na którym ciąży obowiązek podatkowy w podatku leśnym;
 - **18)** gospodarstwie rybackim – rozumie się przez to prowadzenie działalności w zakresie chowu i hodowli ryb oraz innych organizmów żyjących w wodzie;
 - **19)** rolniku ryczałtowym – rozumie się przez to rolnika dokonującego dostawy produktów rolnych lub świadczącego usługi rolnicze, korzystającego ze zwolnienia od podatku na podstawie art. 43 ust. 1 pkt 3, z wyjątkiem rolnika obowiązanego na podstawie odrębnych przepisów do prowadzenia ksiąg rachunkowych;
-- **20)** produktach rolnych – rozumie się przez to towary pochodzące z własnej działalności rolniczej rolnika ryczałtowego oraz towary, o których mowa w art. 20 ust. 1c i 1d ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2025 r. poz. 163, 340, 368 i 620);
+- **20)** produktach rolnych – rozumie się przez to towary pochodzące z własnej działalności rolniczej rolnika ryczałtowego oraz towary, o których mowa w art. 20 ust. 1c i 1d ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2026 r. poz. 592, 779, 846, 1079, 1098 i 1123);
 - **21)** usługach rolniczych – rozumie się przez to:
     - **a)** usługi związane z rolnictwem oraz chowem i hodowlą zwierząt, z wyłączeniem usług weterynaryjnych (PKWiU ex 01.6), z wyłączeniem usług podkuwania koni i prowadzenia schronisk dla zwierząt gospodarskich (PKWiU ex 01.62.10.0),
     - **b)** usługi związane z leśnictwem (PKWiU ex 02.40.10), z wyłączeniem patrolowania lasów wykonywanego na zlecenie przez jednostki inne niż leśne (PKWiU ex 02.40.10.3),
@@ -81,14 +81,10 @@ source: pdf
     - **d)** wynajem i dzierżawę maszyn i urządzeń rolniczych, bez obsługi (PKWiU 77.31.10.0);
 
 - **22)** sprzedaży – rozumie się przez to odpłatną dostawę towarów i odpłatne świadczenie usług na terytorium kraju, eksport towarów oraz wewnątrzwspólnotową dostawę towarów;
-- **22a)** wewnątrzwspólnotowej sprzedaży towarów na odległość – rozumie się przez to dostawę towarów wysyłanych lub transportowanych przez dostawcę lub na jego rzecz, w tym wtedy, gdy dostawca uczestniczy pośrednio w transporcie lub wysyłce towarów, z terytorium państwa członkowskiego innego niż terytorium państwa członkowskiego zakończenia wysyłki lub transportu towarów do nabywcy, który jest:
-    - **a)** podatnikiem podatku od towarów i usług lub osobą prawną niebędącą podatnikiem podatku od towarów i usług, którzy nie mają obowiązku rozliczania wewnątrzwspólnotowego nabycia towarów, o którym mowa w art. 9, lub
-    - **b)** podatnikiem podatku od wartości dodanej lub osobą prawną niebędącą podatnikiem podatku od wartości dodanej, którzy nie mają obowiązku rozliczania wewnątrzwspólnotowego nabycia towarów odpowiadającego wewnątrzwspólnotowemu nabyciu towarów, o którym mowa w art. 9, lub
+- **22a)** wewnątrzwspólnotowej sprzedaży towarów na odległość – rozumie się przez to dostawę towarów wysyłanych lub transportowanych przez dostawcę lub na jego rzecz, w tym wtedy, gdy dostawca uczestniczy pośrednio w transporcie lub wysyłce towarów, z terytorium państwa członkowskiego innego niż terytorium państwa członkowskiego zakończenia wysyłki lub transportu towarów do nabywcy, który jest: [a) podatnikiem podatku od towarów i usług lub osobą prawną niebędącą podatnikiem podatku od towarów i usług, którzy nie mają obowiązku rozliczania wewnątrzwspólnotowego nabycia towarów, o którym mowa w art. 9, lub] <a) podatnikiem, o którym mowa w art. 15, lub podatnikiem podatku od wartości dodanej, którzy nie mają obowiązku rozliczania wewnątrzwspólnotowego nabycia towarów, o którym mowa w art. 9, lub> [b) podatnikiem podatku od wartości dodanej lub osobą prawną niebędącą podatnikiem podatku od wartości dodanej, którzy nie mają obowiązku rozliczania wewnątrzwspólnotowego nabycia towarów odpowiadającego wewnątrzwspólnotowemu nabyciu towarów, o którym mowa w art. 9, lub] <b) osobą prawną niebędącą podatnikiem, o którym mowa w lit. a, która nie ma obowiązku rozliczania wewnątrzwspólnotowego nabycia towarów, o którym mowa w art. 9, lub>
     - **c)** podmiotem niebędącym podatnikiem – pod warunkiem że dostarczane towary nie są nowymi środkami transportu ani towarami, o których mowa w art. 22 ust. 1 pkt 2;
 
-- **22b)** sprzedaży na odległość towarów importowanych – rozumie się przez to dostawę towarów wysyłanych lub transportowanych przez dostawcę lub na jego rzecz, w tym wtedy, gdy dostawca uczestniczy pośrednio w transporcie lub wysyłce towarów, z terytorium państwa trzeciego do nabywcy na terytorium państwa członkowskiego, który jest:
-    - **a)** podatnikiem podatku od towarów i usług lub osobą prawną niebędącą podatnikiem podatku od towarów i usług, którzy nie mają obowiązku rozliczania wewnątrzwspólnotowego nabycia towarów, o którym mowa w art. 9, lub
-    - **b)** podatnikiem podatku od wartości dodanej lub osobą prawną niebędącą podatnikiem podatku od wartości dodanej, którzy nie mają obowiązku rozliczania wewnątrzwspólnotowego nabycia towarów odpowiadającego wewnątrzwspólnotowemu nabyciu towarów, o którym mowa w art. 9, lub
+- **22b)** sprzedaży na odległość towarów importowanych – rozumie się przez to dostawę towarów wysyłanych lub transportowanych przez dostawcę lub na jego rzecz, w tym wtedy, gdy dostawca uczestniczy pośrednio w transporcie lub wysyłce towarów, z terytorium państwa trzeciego do nabywcy na terytorium państwa członkowskiego, który jest: [a) podatnikiem podatku od towarów i usług lub osobą prawną niebędącą podatnikiem podatku od towarów i usług, którzy nie mają obowiązku rozliczania wewnątrzwspólnotowego nabycia towarów, o którym mowa w art. 9, lub] <a) podatnikiem, o którym mowa w art. 15, lub podatnikiem podatku od wartości dodanej, którzy nie mają obowiązku rozliczania wewnątrzwspólnotowego nabycia towarów, o którym mowa w art. 9, lub> [b) podatnikiem podatku od wartości dodanej lub osobą prawną niebędącą podatnikiem podatku od wartości dodanej, którzy nie mają obowiązku rozliczania wewnątrzwspólnotowego nabycia towarów odpowiadającego wewnątrzwspólnotowemu nabyciu towarów, o którym mowa w art. 9, lub] <b) osobą prawną niebędącą podatnikiem, o którym mowa w lit. a, która nie ma obowiązku rozliczania wewnątrzwspólnotowego nabycia towarów, o którym mowa w art. 9, lub>
     - **c)** podmiotem niebędącym podatnikiem – pod warunkiem że dostarczane towary nie są nowymi środkami transportu ani towarami, o których mowa w art. 22 ust. 1 pkt 2;
 
 - **23)** (uchylony)
@@ -102,13 +98,13 @@ source: pdf
 - **26)** usługach elektronicznych – rozumie się przez to usługi świadczone drogą elektroniczną, o których mowa w art. 7 rozporządzenia 282/2011;
 - **26a)** systemie gazowym – rozumie się przez to system gazowy znajdujący się na terytorium Unii Europejskiej lub jakąkolwiek sieć połączoną z takim systemem;
 - **27)** wyrobach akcyzowych – rozumie się przez to wyroby akcyzowe w rozumieniu przepisów o podatku akcyzowym, z wyłączeniem gazu dostarczanego w systemie gazowym;
-- **27a)** systemie elektroenergetycznym – rozumie się przez to system elektroenergetyczny w rozumieniu przepisów ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2024 r. poz. 266, 834, 859, 1847 i 1881 oraz z 2025 r. poz. 303);
+- **27a)** systemie elektroenergetycznym – rozumie się przez to system elektroenergetyczny w rozumieniu przepisów ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2026 r. poz. 43, 516, 607 i 900);
 - **27b)** wartości rynkowej – rozumie się przez to całkowitą kwotę, jaką, w celu uzyskania w danym momencie danych towarów lub usług, nabywca lub usługobiorca na takim samym etapie sprzedaży jak ten, na którym dokonywana jest dostawa towarów lub świadczenie usług, musiałby, w warunkach uczciwej konkurencji, zapłacić niezależnemu dostawcy lub usługodawcy na terytorium kraju; w przypadku gdy nie można ustalić porównywalnej dostawy towarów lub świadczenia usług, przez wartość rynkową rozumie się: 27ba) wartości rzeczywistej – rozumie się przez to wartość rzeczywistą, o której mowa w art. 1 pkt 48 rozporządzenia delegowanego Komisji (UE) 2015/2446 z dnia 28 lipca 2015 r. uzupełniającego rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 952/2013 w odniesieniu do szczegółowych zasad dotyczących niektórych przepisów unijnego kodeksu celnego (Dz. Urz. UE L 343 z 29.12.2015, str. 1, z późn. zm. ), zwanego dalej „rozporządzeniem 2015/2446”;
-    - **a)** w odniesieniu do towarów – kwotę nie mniejszą niż cena nabycia towarów lub towarów podobnych, a w przypadku braku ceny nabycia, koszt wytworzenia, określone w momencie dostawy,
-    - **b)** w odniesieniu do usług – kwotę nie mniejszą niż całkowity koszt poniesiony przez podatnika na wykonanie tych usług;
+    - **a)** w odniesieniu do towarów – kwotę niemniejszą niż cena nabycia towarów lub towarów podobnych, a w przypadku braku ceny nabycia, koszt wytworzenia, określone w momencie dostawy,
+    - **b)** w odniesieniu do usług – kwotę niemniejszą niż całkowity koszt poniesiony przez podatnika na wykonanie tych usług;
 
 - **27c)** (uchylony) 27d) (uchylony) 27e) zorganizowanej części przedsiębiorstwa – rozumie się przez to organizacyjnie i finansowo wyodrębniony w istniejącym przedsiębiorstwie zespół składników materialnych i niematerialnych, w tym zobowiązania, przeznaczonych do realizacji określonych zadań gospodarczych, który zarazem mógłby stanowić niezależne przedsiębiorstwo samodzielnie realizujące te zadania;
-- **27f)** (uchylony) 27g) czasopismach regionalnych lub lokalnych – rozumie się przez to wydawnictwa periodyczne (ex CN 4902 i ex CN 4911) o tematyce regionalnej lub lokalnej, także przeznaczone dla osób niewidomych i niedowidzących, publikowane nie częściej niż raz w tygodniu w postaci odrębnych zeszytów (numerów) objętych wspólnym tytułem, których zakończenia nie przewiduje się, ukazujące się na ogół w regularnych odstępach czasu w nakładzie w wersji drukowanej nie wyższym niż 15 000 egzemplarzy, z wyjątkiem:
+- **27f)** (uchylony) 27g) czasopismach regionalnych lub lokalnych – rozumie się przez to wydawnictwa periodyczne (ex CN 4902 i ex CN 4911) o tematyce regionalnej lub lokalnej, także przeznaczone dla osób niewidomych i niedowidzących, publikowane nieczęściej niż raz w tygodniu w postaci odrębnych zeszytów (numerów) objętych wspólnym tytułem, których zakończenia nie przewiduje się, ukazujące się na ogół w regularnych odstępach czasu w nakładzie w wersji drukowanej niewyższym niż 15 000 egzemplarzy, z wyjątkiem:
     - **a)** periodyków o treści ogólnej, stanowiących podstawowe źródło informacji bieżącej o aktualnych wydarzeniach krajowych lub zagranicznych, przeznaczonych dla szerokiego kręgu czytelników,
     - **b)** publikacji zawierających treści pornograficzne, publikacji zawierających treści nawołujące do nienawiści na tle różnic narodowościowych, etnicznych, rasowych, wyznaniowych albo ze względu na bezwyznaniowość lub znieważające z tych powodów grupę ludności lub poszczególne osoby oraz publikacji propagujących ustroje totalitarne,
     - **c)** wydawnictw, które zawierają głównie kompletne powieść, opowiadanie lub inne dzieło w formie tekstu ilustrowanego lub nie, albo w formie rysunków opatrzonych opisem lub nie,
@@ -116,7 +112,7 @@ source: pdf
     - **e)** publikacji zawierających informacje popularne, w szczególności porady oraz informacje o znanych i sławnych postaciach z życia publicznego,
     - **f)** czasopism w wersji drukowanej, na których nie zostanie uwidoczniona wysokość nakładu;
 
-- **28)** Ordynacji podatkowej – rozumie się przez to ustawę z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111, 497, 621 i 622);
+- **28)** Ordynacji podatkowej – rozumie się przez to ustawę z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622, 825, 846, 875 i 1098);
 - **29)** (uchylony)
 - **30)** ex – rozumie się przez to zakres towarów i usług węższy niż określony odpowiednio w danym dziale, pozycji, podpozycji lub kodzie Nomenklatury scalonej (CN) lub danym grupowaniu klasyfikacji wydanych na podstawie przepisów o statystyce publicznej;
 - **31)** fakturze – rozumie się przez to dokument w postaci papierowej lub w postaci elektronicznej zawierający dane wymagane ustawą i przepisami wydanymi na jej podstawie;
@@ -124,13 +120,13 @@ source: pdf
 - **32a)** fakturze ustrukturyzowanej – rozumie się przez to fakturę wystawioną przy użyciu Krajowego Systemu e-Faktur wraz z przydzielonym numerem identyfikującym tę fakturę w tym systemie;
 - **33)** terenach budowlanych – rozumie się przez to grunty przeznaczone pod zabudowę zgodnie z miejscowym planem zagospodarowania przestrzennego, a w przypadku braku takiego planu – zgodnie z decyzją o warunkach zabudowy i zagospodarowania terenu, o których mowa w przepisach o planowaniu i zagospodarowaniu przestrzennym;
 - **34)** pojazdach samochodowych – rozumie się przez to pojazdy samochodowe w rozumieniu przepisów o ruchu drogowym o dopuszczalnej masie całkowitej nieprzekraczającej 3,5 tony;
-- **35)** podmiocie prowadzącym skład podatkowy – rozumie się przez to podmiot, o którym mowa w art. 2 ust. 1 pkt 11 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym (Dz. U. z 2025 r. poz. 126, 222 i 340);
+- **35)** podmiocie prowadzącym skład podatkowy – rozumie się przez to podmiot, o którym mowa w art. 2 ust. 1 pkt 11 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym (Dz. U. z 2026 r. poz. 412, 414 i 846);
 - **36)** zarejestrowanym odbiorcy – rozumie się przez to podmiot, o którym mowa w art. 2 ust. 1 pkt 13 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym;
-- **37)** rachunku VAT – rozumie się przez to rachunek VAT, o którym mowa w: U. z 2024 r. poz. 1646, 1685 i 1863 oraz z 2025 r. poz. 146, 222 i 525),
-    - **a)** art. 62a ust. 1 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz.
-    - **b)** art. 3b ust. 1 ustawy z dnia 5 listopada 2009 r. o spółdzielczych kasach oszczędnościowo-kredytowych (Dz. U. z 2025 r. poz. 379);
+- **37)** rachunku VAT – rozumie się przez to rachunek VAT, o którym mowa w:
+    - **a)** art. 62a ust. 1 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, 176, 331, 340, 644 i 846),
+    - **b)** art. 3b ust. 1 ustawy z dnia 5 listopada 2009 r. o spółdzielczych kasach oszczędnościowo-kredytowych (Dz. U. z 2026 r. poz. 595 i 846);
 
-- **38)** ustawie o zarządzie sukcesyjnym – rozumie się przez to ustawę z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw (Dz. U. z 2021 r. poz. 170);
+- **38)** ustawie o zarządzie sukcesyjnym – rozumie się przez to ustawę z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw (Dz. U. z 2021 r. poz. 170 oraz z 2026 r. poz. 507);
 - **39)** przedsiębiorstwie w spadku – rozumie się przez to przedsiębiorstwo w spadku w rozumieniu ustawy o zarządzie sukcesyjnym;
 - **40)** zarządzie sukcesyjnym – rozumie się przez to zarząd sukcesyjny, o którym mowa w ustawie o zarządzie sukcesyjnym;
 - **41)** bonie – rozumie się przez to instrument, z którym wiąże się obowiązek jego przyjęcia jako wynagrodzenia lub części wynagrodzenia za dostawę towarów lub świadczenie usług, w przypadku którego towary, które mają zostać dostarczone, lub usługi, które mają zostać wykonane, lub tożsamość potencjalnych dostawców lub usługodawców są wskazane w samym instrumencie lub określone w powiązanej dokumentacji, w tym w warunkach wykorzystania tego instrumentu;
@@ -139,9 +135,10 @@ source: pdf
 - **44)** bonie różnego przeznaczenia – rozumie się przez to bon inny niż bon jednego przeznaczenia;
 - **45)** transferze bonu ‒ rozumie się przez to emisję bonu oraz każde przekazanie tego bonu po jego emisji;
 - **46)** systemie TAX FREE – rozumie się przez to system teleinformatyczny na Platformie Usług Elektronicznych Skarbowo-Celnych służący do obsługi dokumentów elektronicznych będących podstawą do dokonania zwrotu podatku podróżnym, w szczególności do wystawiania i obiegu dokumentów, oraz prowadzenia ewidencji;
+- **46a)** terminalu TAX FREE – rozumie się przez to narzędzie teleinformatyczne umożliwiające uzyskanie elektronicznego potwierdzenia wywozu towarów ujętych w dokumentach elektronicznych TAX FREE poza terytorium Unii Europejskiej;
 - **47)** grupie VAT – rozumie się przez to grupę podmiotów powiązanych finansowo, ekonomicznie i organizacyjnie, zarejestrowaną jako podatnik podatku;
 - **48)** przedstawicielu grupy VAT – rozumie się przez to podmiot reprezentujący grupę VAT w zakresie obowiązków tej grupy;
-- **49)** (uchylony) 49a) systemie kaucyjnym – rozumie się przez to system kaucyjny w rozumieniu art. 8 pkt 13a ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi (Dz. U. z 2024 r. poz. 927 i 1911);
+- **49)** (uchylony) 49a) systemie kaucyjnym – rozumie się przez to system kaucyjny w rozumieniu art. 8 pkt 13a ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi (Dz. U. z 2026 r. poz. 619);
 - **50)** wprowadzającym produkty w opakowaniach na napoje – rozumie się przez to podatnika będącego podmiotem, o którym mowa w art. 8 pkt 21a lub 21b ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, uczestniczącego w systemie kaucyjnym;
 - **51)** odpadzie opakowaniowym – rozumie się przez to odpad opakowaniowy w rozumieniu art. 8 pkt 8 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi zwracany w ramach systemu kaucyjnego;
 - **52)** podmiocie reprezentującym – rozumie się przez to podmiot, o którym mowa w art. 40h ust. 1 i 2 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi.
@@ -261,12 +258,11 @@ source: pdf
 
 **Art. 7a.**
 
-1. W przypadku gdy podatnik ułatwia, poprzez użycie interfejsu elektronicznego, takiego jak platforma, platforma handlowa, portal lub podobne środki, zwanego dalej „interfejsem elektronicznym”, sprzedaż na odległość towarów importowanych w przesyłkach o wartości rzeczywistej nieprzekraczającej wyrażonej w złotych kwoty odpowiadającej równowartości 150 euro, uznaje się, że podatnik ten samodzielnie otrzymał towary i dokonał ich dostawy.
+1. W przypadku gdy podatnik ułatwia, poprzez użycie interfejsu elektronicznego, takiego jak platforma, platforma handlowa, portal lub podobne środki, zwanego dalej „interfejsem elektronicznym”, sprzedaż na odległość towarów importowanych w przesyłkach o wartości rzeczywistej nieprzekraczającej wyrażonej w złotych kwoty odpowiadającej równowartości 150 euro, [uznaje się, że podatnik ten samodzielnie otrzymał towary i dokonał ich dostawy] <przyjmuje się, że podatnik ten sam otrzymał te towary i dokonał ich dostawy>.
 
-2. W przypadku gdy podatnik ułatwia, poprzez użycie interfejsu elektronicznego, dokonanie na terytorium Unii Europejskiej przez podatnika nieposiadającego siedziby działalności gospodarczej lub stałego miejsca prowadzenia działalności gospodarczej na terytorium Unii Europejskiej:
+2. W przypadku gdy podatnik ułatwia, poprzez użycie interfejsu elektronicznego, dokonanie na terytorium Unii Europejskiej przez podatnika nieposiadającego siedziby działalności gospodarczej lub stałego miejsca prowadzenia działalności gospodarczej na terytorium Unii Europejskiej: 1) wewnątrzwspólnotowej sprzedaży towarów na odległość lub [2) dostawy towarów na rzecz podmiotu niebędącego podatnikiem]
 
-- **1)** wewnątrzwspólnotowej sprzedaży towarów na odległość lub
-- **2)** dostawy towarów na rzecz podmiotu niebędącego podatnikiem – uznaje się, że podatnik, który ułatwia tę dostawę, samodzielnie otrzymał towary i dokonał ich dostawy.
+- **2)** dostawy towarów na rzecz: a) podatnika, o którym mowa w art. 15, lub podatnika podatku od wartości dodanej, którzy nie mają obowiązku rozliczania wewnątrzwspólnotowego nabycia towarów, o którym mowa w art. 9, lub b) osoby prawnej niebędącej podatnikiem, o którym mowa w lit. a, która nie ma obowiązku rozliczania wewnątrzwspólnotowego nabycia towarów, o którym mowa w art. 9, lub c) podmiotu niebędącego podatnikiem, innego niż określony w lit. b [– uznaje się, że podatnik, który ułatwia tę dostawę, samodzielnie otrzymał towary i dokonał ich dostawy.] <– przyjmuje się, że podatnik, który ułatwia tę dostawę, sam otrzymał te towary i dokonał ich dostawy.>
 
 3. Przez ułatwianie, o którym mowa w ust. 1 i 2, rozumie się ułatwianie w rozumieniu art. 5b rozporządzenia 282/2011.
 
@@ -374,10 +370,10 @@ source: pdf
 1. Wewnątrzwspólnotowe nabycie towarów, o którym mowa w art. 9, nie występuje w przypadku, gdy:
 
 - **1)** dotyczy towarów, do których miałyby odpowiednio zastosowanie przepisy art. 45 ust. 1 pkt 9, art. 80, art. 83 ust. 1 pkt 1, 3, 6, 10 i 18, z uwzględnieniem warunków określonych w tych przepisach;
-- **2)** dotyczy towarów innych niż wymienione w pkt 1 nabywanych przez:
+- **2)** dotyczy towarów innych niż wymienione w pkt 1 nabywanych przez: 113 ust. 1 i 9 albo art. 113a ust. 1,
     - **a)** rolników ryczałtowych dla prowadzonej przez nich działalności rolniczej,
     - **b)** podatników, którzy wykonują jedynie czynności inne niż opodatkowane podatkiem i którym nie przysługuje prawo do obniżenia kwoty podatku należnego o kwotę podatku naliczonego przy nabyciu towarów i usług,
-    - **c)** podatników, u których sprzedaż jest zwolniona od podatku na podstawie art. 113 ust. 1 i 9 albo art. 113a ust. 1,
+    - **c)** podatników, u których sprzedaż jest zwolniona od podatku na podstawie art.
     - **d)** osoby prawne, które nie są podatnikami – jeżeli całkowita wartość wewnątrzwspólnotowego nabycia towarów na terytorium kraju nie przekroczyła w trakcie roku podatkowego kwoty 50 000 zł;
 
 - **3)** dostawa towarów, w wyniku której ma miejsce wewnątrzwspólnotowe nabycie towarów na terytorium kraju:
@@ -402,7 +398,7 @@ source: pdf
 
 7. Wybór opodatkowania, o którym mowa w ust. 6, obowiązuje przez 2 kolejne lata, licząc od dnia dokonania wewnątrzwspólnotowego nabycia towarów, dla którego dokonano takiego wyboru.
 
-8. Podatnicy, o których mowa w ust. 6, mogą ponownie skorzystać z wyłączenia, o którym mowa w ust. 1, jeżeli zawiadomią na piśmie naczelnika urzędu skarbowego o rezygnacji z opodatkowania przed początkiem miesiąca, w którym rezygnują z opodatkowania, nie wcześniej jednak niż po upływie terminu określonego w ust. 7.
+8. Podatnicy, o których mowa w ust. 6, mogą ponownie skorzystać z wyłączenia, o którym mowa w ust. 1, jeżeli zawiadomią na piśmie naczelnika urzędu skarbowego o rezygnacji z opodatkowania przed początkiem miesiąca, w którym rezygnują z opodatkowania, niewcześniej jednak niż po upływie terminu określonego w ust. 7.
 
 9. (uchylony)
 
@@ -426,8 +422,8 @@ source: pdf
 - **5)** towary mają być przedmiotem czynności odpowiadającej wewnątrzwspólnotowej dostawie towarów, o której mowa w art. 13 ust. 1 i 2, dokonanej przez tego podatnika na terytorium państwa członkowskiego, z którego są przemieszczane na terytorium kraju;
 - **6)** towary mają być przedmiotem wykonanych na terytorium kraju na rzecz tego podatnika usług polegających na ich wycenie lub wykonaniu na nich prac, pod warunkiem że towary po wykonaniu tych usług zostaną z powrotem przemieszczone na terytorium państwa członkowskiego, z którego zostały pierwotnie wywiezione;
 - **7)** towary mają być czasowo używane na terytorium kraju w celu świadczenia usług przez tego podatnika posiadającego siedzibę działalności gospodarczej na terytorium państwa członkowskiego rozpoczęcia wysyłki lub transportu;
-- **8)** towary mają być czasowo używane przez tego podatnika na terytorium kraju, nie dłużej jednak niż przez 24 miesiące, pod warunkiem że import takich towarów z terytorium państwa trzeciego na terytorium kraju z uwagi na ich przywóz czasowy byłby zwolniony od cła;
-- **9)** przemieszczeniu podlega gaz w systemie gazowym, energia elektryczna w systemie elektroenergetycznym, energia cieplna lub chłodnicza przez sieci dystrybucji energii cieplnej lub chłodniczej.
+- **8)** towary mają być czasowo używane przez tego podatnika na terytorium kraju, niedłużej jednak niż przez 24 miesiące, pod warunkiem że import takich towarów z terytorium państwa trzeciego na terytorium kraju z uwagi na ich przywóz czasowy byłby zwolniony od cła;
+- **9)** przemieszczeniu podlega gaz w systemie gazowym, energia elektryczna [w systemie elektroenergetycznym], energia cieplna lub chłodnicza przez sieci dystrybucji energii cieplnej lub chłodniczej.
 
 2. W przypadku gdy ustaną okoliczności, o których mowa w ust. 1, przemieszczenie towarów uznaje się za wewnątrzwspólnotowe nabycie towarów.
 
@@ -455,8 +451,8 @@ source: pdf
 - **5)** towary mają być przedmiotem wewnątrzwspólnotowej dostawy towarów, o której mowa w ust. 1 i 2, dokonanej przez tego podatnika, jeżeli przemieszczenie towarów następuje na terytorium państwa członkowskiego inne niż terytorium państwa członkowskiego, do którego dokonywana jest ta wewnątrzwspólnotowa dostawa towarów;
 - **6)** towary mają być przedmiotem wykonanych na terytorium państwa członkowskiego innym niż terytorium kraju na rzecz tego podatnika usług polegających na ich wycenie lub wykonaniu na nich prac, pod warunkiem że towary po wykonaniu tych usług zostaną z powrotem przemieszczone na terytorium kraju;
 - **7)** towary mają być czasowo używane na terytorium państwa członkowskiego innym niż terytorium kraju, w celu świadczenia usług przez podatnika posiadającego siedzibę działalności gospodarczej na terytorium kraju, który przemieścił lub na rzecz którego przemieszczono te towary;
-- **8)** towary mają być czasowo używane przez tego podatnika na terytorium państwa członkowskiego innym niż terytorium kraju, nie dłużej jednak niż przez 24 miesiące, pod warunkiem że import takich towarów z terytorium państwa trzeciego z uwagi na ich przywóz czasowy byłby zwolniony od cła;
-- **9)** przemieszczeniu podlega gaz w systemie gazowym, energia elektryczna w systemie elektroenergetycznym, energia cieplna lub chłodnicza przez sieci dystrybucji energii cieplnej lub chłodniczej.
+- **8)** towary mają być czasowo używane przez tego podatnika na terytorium państwa członkowskiego innym niż terytorium kraju, niedłużej jednak niż przez 24 miesiące, pod warunkiem że import takich towarów z terytorium państwa trzeciego z uwagi na ich przywóz czasowy byłby zwolniony od cła;
+- **9)** przemieszczeniu podlega gaz w systemie gazowym, energia elektryczna [w systemie elektroenergetycznym], energia cieplna lub chłodnicza przez sieci dystrybucji energii cieplnej lub chłodniczej.
 
 5. W przypadku gdy ustaną okoliczności, o których mowa w ust. 4, przemieszczenie towarów uznaje się za wewnątrzwspólnotową dostawę towarów.
 
@@ -464,9 +460,7 @@ source: pdf
 
 7. Wewnątrzwspólnotowa dostawa towarów występuje również wówczas, gdy dokonującymi dostawy towarów są inne niż wymienione w ust. 6 podmioty, jeżeli przedmiotem dostawy są nowe środki transportu.
 
-8. Za wewnątrzwspólnotową dostawę towarów nie uznaje się dostawy towarów, o których mowa w art. 83 ust. 1 pkt 1, 3, 6, 10 i 18, oraz towarów opodatkowanych według zasad określonych w art. 120 ust. 4 i 5.
-
-#### Rozdział 3a Przemieszczenie towarów w procedurze magazynu typu call-off stock na terytorium kraju
+8. Za wewnątrzwspólnotową dostawę towarów nie uznaje się dostawy towarów, o których mowa w art. 83 ust. 1 pkt 1, 3, 6, 10 i 18, oraz towarów opodatkowanych według zasad określonych w art. 120 ust. 4 i 5. [Rozdział 3a Przemieszczenie towarów w procedurze magazynu typu call-off stock na terytorium kraju
 
 **Art. 13a.**
 
@@ -507,7 +501,7 @@ source: pdf
 
 **Art. 13f.**
 
-1. Podatnik lub podatnik podatku od wartości dodanej prowadzący magazyn, do którego wprowadzane są towary w procedurze magazynu typu call-off stock, w terminie 14 dni od dnia pierwszego wprowadzenia towarów do magazynu w tej procedurze, składa, zgodnie z wzorem dokumentu elektronicznego w rozumieniu ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2024 r. poz. 1557 i 1717), za pomocą środków komunikacji elektronicznej, zawiadomienie o prowadzeniu magazynu wykorzystywanego w procedurze magazynu typu call-off stock.
+1. Podatnik lub podatnik podatku od wartości dodanej prowadzący magazyn, do którego wprowadzane są towary w procedurze magazynu typu call-off stock, w terminie 14 dni od dnia pierwszego wprowadzenia towarów do magazynu w tej procedurze, składa, zgodnie z wzorem dokumentu elektronicznego w rozumieniu ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703 oraz z 2026 r. poz. 160), za pomocą środków komunikacji elektronicznej, zawiadomienie o prowadzeniu magazynu wykorzystywanego w procedurze magazynu typu call-off stock.
 
 2. Zawiadomienie, o którym mowa w ust. 1, zawiera następujące dane:
 
@@ -536,9 +530,7 @@ source: pdf
 - **1)** podatnik – składa do naczelnika urzędu skarbowego;
 - **2)** podatnik podatku od wartości dodanej – składa do naczelnika drugiego urzędu skarbowego.
 
-**Art. 13g.** Minister właściwy do spraw finansów publicznych udostępni na elektronicznej platformie usług administracji publicznej wzór dokumentu elektronicznego, o którym mowa w art. 13f ust. 1 i 5.
-
-#### Rozdział 3b Przemieszczenie towarów w procedurze magazynu typu call-off stock na terytorium państwa członkowskiego inne niż terytorium kraju
+**Art. 13g.** Minister właściwy do spraw finansów publicznych udostępni na elektronicznej platformie usług administracji publicznej wzór dokumentu elektronicznego, o którym mowa w art. 13f ust. 1 i 5.] [Rozdział 3b Przemieszczenie towarów w procedurze magazynu typu call-off stock na terytorium państwa członkowskiego inne niż terytorium kraju
 
 **Art. 13h.**
 
@@ -575,7 +567,7 @@ source: pdf
 
 1. Jeżeli w terminie, o którym mowa w art. 13i, nie nastąpiło przeniesienie prawa do rozporządzania towarami jak właściciel na rzecz podatnika podatku od wartości dodanej lub podatnika go zastępującego ani nie zaszła żadna z okoliczności określonych w art. 13k, uznaje się, że wewnątrzwspólnotowa dostawa towarów, o której mowa w art. 13 ust. 3, ma miejsce w dniu następującym po upływie tego terminu.
 
-2. Jeżeli w terminie, o którym mowa w art. 13i, nie nastąpiło przeniesienie prawa do rozporządzania towarami jak właściciel i towary zostały powrotnie przemieszczone na terytorium kraju, a podatnik, o którym mowa w art. 13h ust. 2 pkt 2, zarejestrował ich powrotne przemieszczenie w ewidencji, o której mowa w art. 109 ust. 11c, uznaje się, że nie miała miejsca wewnątrzwspólnotowa dostawa towarów, o której mowa w art. 13 ust. 3.
+2. Jeżeli w terminie, o którym mowa w art. 13i, nie nastąpiło przeniesienie prawa do rozporządzania towarami jak właściciel i towary zostały powrotnie przemieszczone na terytorium kraju, a podatnik, o którym mowa w art. 13h ust. 2 pkt 2, zarejestrował ich powrotne przemieszczenie w ewidencji, o której mowa w art. 109 ust. 11c, uznaje się, że nie miała miejsca wewnątrzwspólnotowa dostawa towarów, o której mowa w art. 13 ust. 3.]
 
 #### Rozdział 4 Opodatkowanie przy likwidacji działalności spółki i zaprzestaniu działalności przez osobę fizyczną
 
@@ -585,7 +577,7 @@ source: pdf
 
 - **1)** rozwiązania spółki cywilnej lub handlowej niemającej osobowości prawnej;
 - **2)** zaprzestania przez podatnika, o którym mowa w art. 15, będącego osobą fizyczną albo przedsiębiorstwem w spadku wykonywania czynności podlegających opodatkowaniu, obowiązanego, na podstawie art. 96 ust. 6, do zgłoszenia zaprzestania działalności naczelnikowi urzędu skarbowego;
-- **3)** wygaśnięcia zarządu sukcesyjnego albo uprawnienia do powołania zarządcy sukcesyjnego – w przypadku gdy zarząd sukcesyjny nie został ustanowiony i dokonano zgłoszenia, o którym mowa w art. 12 ust. 1c ustawy z dnia 13 października 1995 r. o zasadach ewidencji i identyfikacji podatników i płatników (Dz. U. z 2025 r. poz. 237).
+- **3)** wygaśnięcia zarządu sukcesyjnego albo uprawnienia do powołania zarządcy sukcesyjnego – w przypadku gdy zarząd sukcesyjny nie został ustanowiony i dokonano zgłoszenia, o którym mowa w art. 12 ust. 1c ustawy z dnia 13 października 1995 r. o zasadach ewidencji i identyfikacji podatników i płatników (Dz. U. z 2026 r. poz. 151, 507 i 1098).
 
 2. Przepisu ust. 1 nie stosuje się do podatników, u których sprzedaż jest zwolniona od podatku na podstawie art. 113 ust. 1 i 9 albo art. 113a ust. 1.
 
@@ -593,7 +585,7 @@ source: pdf
 
 4. Przepisy ust. 1 i 3 stosuje się do towarów, w stosunku do których przysługiwało prawo do obniżenia kwoty podatku należnego o kwotę podatku naliczonego.
 
-5. W przypadkach, o których mowa w ust. 1 i 3, podatnicy są obowiązani sporządzić spis z natury towarów na dzień rozwiązania spółki, zaprzestania wykonywania czynności podlegających opodatkowaniu albo wystąpienia przypadków, o których mowa w ust. 1 pkt 3, zwany dalej „spisem z natury”. Podatnicy są obowiązani złożyć informację o dokonanym spisie z natury, o ustalonej na jego podstawie wartości towarów i o kwocie podatku należnego, nie później niż w dniu złożenia deklaracji podatkowej składanej za okres obejmujący dzień rozwiązania spółki, zaprzestania wykonywania czynności podlegających opodatkowaniu albo wystąpienia przypadków, o których mowa w ust. 1 pkt 3.
+5. W przypadkach, o których mowa w ust. 1 i 3, podatnicy są obowiązani sporządzić spis z natury towarów na dzień rozwiązania spółki, zaprzestania wykonywania czynności podlegających opodatkowaniu albo wystąpienia przypadków, o których mowa w ust. 1 pkt 3, zwany dalej „spisem z natury”. [Podatnicy są obowiązani złożyć informację o dokonanym spisie z natury, o ustalonej na jego podstawie wartości towarów i o kwocie podatku należnego, niepóźniej niż w dniu złożenia deklaracji podatkowej składanej za okres obejmujący dzień rozwiązania spółki, zaprzestania wykonywania czynności podlegających opodatkowaniu albo wystąpienia przypadków, o których mowa w ust. 1 pkt 3.] <Informację o kwocie podatku należnego wynikającej ze sporządzonego spisu z natury wykazuje się w deklaracji podatkowej składanej za okres obejmujący dzień rozwiązania spółki, zaprzestania wykonywania czynności podlegających opodatkowaniu albo wystąpienia przypadków, o których mowa w ust. 1 pkt 3.>
 
 6. Obowiązek podatkowy w przypadku, o którym mowa w ust. 1, powstaje w dniu rozwiązania spółki, zaprzestania wykonywania czynności podlegających opodatkowaniu albo wystąpienia przypadków, o których mowa w ust. 1 pkt 3.
 
@@ -609,15 +601,15 @@ source: pdf
 
 9. (uchylony) 9a. Osobom fizycznym, o których mowa w ust. 1 pkt 2, osobom, które były wspólnikami spółek, o których mowa w ust. 1 pkt 1, w dniu ich rozwiązania, zwanym dalej „byłymi wspólnikami”, oraz osobom, o których mowa w ust. 7a, przysługuje prawo zwrotu różnicy podatku wykazanego w deklaracji podatkowej za okres, w którym odpowiednio te osoby, spółki albo podatnik, o którym mowa w art. 15 ust. 1a, i podatnik, którego działalność jest kontynuowana przez podatnika, o którym mowa w art. 15 ust. 1a, byli podatnikami zarejestrowanymi jako podatnicy VAT czynni.
 
-9b. W przypadku byłych wspólników zwrotu różnicy podatku dokonuje się na podstawie złożonej deklaracji podatkowej oraz złożonych nie później niż w dniu złożenia tej deklaracji:
+9b. W przypadku byłych wspólników zwrotu różnicy podatku dokonuje się na podstawie złożonej deklaracji podatkowej oraz złożonych niepóźniej niż w dniu złożenia tej deklaracji:
 
 - **1)** umowy spółki, aktualnej na dzień rozwiązania spółki;
-- **2)** wykazu rachunków bankowych byłych wspólników w banku mającym siedzibę na terytorium kraju lub ich rachunków w spółdzielczej kasie oszczędnościowo-kredytowej, której są członkami, na które ma być dokonany zwrot różnicy podatku.
+- **2)** wykazu rachunków bankowych byłych wspólników w banku mającym siedzibę na terytorium kraju lub ich rachunków w spółdzielczej kasie oszczędnościowokredytowej, której są członkami, na które ma być dokonany zwrot różnicy podatku.
 
 9c. Zwrotu różnicy podatku, o którym mowa w ust. 9b, dokonuje się:
 
 - **1)** w proporcjach wynikających z prawa do udziału w zysku określonego w umowie spółki; jeżeli ze złożonej umowy nie wynikają te udziały w zysku, przyjmuje się, że prawa do udziału w zysku są równe;
-- **2)** na rachunki, o których mowa w ust. 9b pkt 2. 9ca. W przypadku osób, o których mowa w ust. 7a, zwrotu różnicy podatku dokonuje się na podstawie złożonej deklaracji podatkowej oraz złożonych nie później niż w dniu złożenia tej deklaracji:
+- **2)** na rachunki, o których mowa w ust. 9b pkt 2. 9ca. W przypadku osób, o których mowa w ust. 7a, zwrotu różnicy podatku dokonuje się na podstawie złożonej deklaracji podatkowej oraz złożonych niepóźniej niż w dniu złożenia tej deklaracji:
 - **1)** dokumentów potwierdzających ich udział w przedsiębiorstwie w spadku;
 - **2)** wykazu rachunków bankowych tych osób w banku mającym siedzibę na terytorium kraju lub ich rachunków w spółdzielczej kasie oszczędnościowokredytowej, której są członkami, na które ma być dokonany zwrot różnicy podatku. 9cb. Zwrotu różnicy podatku, o którym mowa w ust. 9ca, dokonuje się:
 - **1)** w proporcjach wynikających z prawa do udziału w przedsiębiorstwie w spadku; jeżeli ze złożonych dokumentów nie wynikają te udziały, przyjmuje się, że prawa do udziału są równe;
@@ -664,13 +656,11 @@ source: pdf
 
 3a. Przepis ust. 3 pkt 3 stosuje się odpowiednio do usług twórców i artystów wykonawców w rozumieniu przepisów o prawie autorskim i prawach pokrewnych, wynagradzanych w formie honorariów za przekazanie lub udzielenie licencji do praw autorskich lub praw artystycznego wykonania albo ich wykonanie, w tym również wynagradzanych za pośrednictwem organizacji zbiorowego zarządzania prawami autorskimi lub prawami pokrewnymi.
 
-3b. Za zgodą naczelnika urzędu skarbowego, właściwego dla osoby prawnej podatnikami mogą być również jednostki organizacyjne osoby prawnej, będącej organizacją pożytku publicznego w rozumieniu przepisów ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2024 r. poz. 1491, 1761 i 1940) prowadzące działalność gospodarczą, jeżeli samodzielnie sporządzają sprawozdanie finansowe.
+3b. Za zgodą naczelnika urzędu skarbowego, właściwego dla osoby prawnej podatnikami mogą być również jednostki organizacyjne osoby prawnej, będącej organizacją pożytku publicznego w rozumieniu przepisów ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2025 r. poz. 1338 oraz z 2026 r. poz. 1040) prowadzące działalność gospodarczą, jeżeli samodzielnie sporządzają sprawozdanie finansowe.
 
-3c. Sprzedażą dokonywaną przez podatników, o których mowa w ust. 3b, jest także odpłatne przekazywanie towarów oraz świadczenie usług pomiędzy jednostkami organizacyjnymi wchodzącymi w skład osoby prawnej.
+3c. Sprzedażą dokonywaną przez podatników, o których mowa w ust. 3b, jest także odpłatne przekazywanie towarów oraz świadczenie usług pomiędzy jednostkami organizacyjnymi wchodzącymi w skład osoby prawnej. [4. W przypadku osób fizycznych prowadzących wyłącznie gospodarstwo rolne, leśne lub rybackie za podatnika uważa się osobę, która złoży zgłoszenie rejestracyjne, o którym mowa w art. 96 ust. 1.
 
-4. W przypadku osób fizycznych prowadzących wyłącznie gospodarstwo rolne, leśne lub rybackie za podatnika uważa się osobę, która złoży zgłoszenie rejestracyjne, o którym mowa w art. 96 ust. 1.
-
-5. Przepis ust. 4 stosuje się odpowiednio do osób fizycznych prowadzących wyłącznie działalność rolniczą w innych niż wymienione w ust. 4 przypadkach.
+5. Przepis ust. 4 stosuje się odpowiednio do osób fizycznych prowadzących wyłącznie działalność rolniczą w innych niż wymienione w ust. 4 przypadkach.]
 
 6. Nie uznaje się za podatnika organów władzy publicznej oraz urzędów obsługujących te organy w zakresie realizowanych zadań nałożonych odrębnymi przepisami prawa, dla realizacji których zostały one powołane, z wyłączeniem czynności wykonywanych na podstawie zawartych umów cywilnoprawnych.
 
@@ -718,15 +708,15 @@ source: pdf
 - **2)** dane identyfikacyjne podatników tworzących grupę VAT, w tym dane dotyczące oddziału w przypadku podatnika nieposiadającego siedziby na terytorium kraju, oraz wysokość kapitału zakładowego każdego z tych podatników;
 - **3)** wskazanie przedstawiciela grupy VAT, wyznaczonego spośród jej członków;
 - **4)** dane identyfikacyjne udziałowców (akcjonariuszy) i wysokość ich udziału w kapitale zakładowym podatników tworzących grupę VAT, posiadających ponad 50 % udziałów (akcji) w kapitale zakładowym tych podatników;
-- **5)** wskazanie okresu, na jaki grupa VAT została utworzona, nie krótszego niż 3 lata.
+- **5)** wskazanie okresu, na jaki grupa VAT została utworzona, niekrótszego niż 3 lata.
 
 11. Przedstawiciel grupy VAT reprezentuje grupę VAT w zakresie praw i obowiązków tej grupy VAT.
 
-12. Grupa VAT nabywa status podatnika z dniem wskazanym w umowie o utworzeniu grupy VAT, nie wcześniej jednak niż z dniem dokonania rejestracji, o której mowa w art. 96 ust. 4.
+12. Grupa VAT nabywa status podatnika z dniem wskazanym w umowie o utworzeniu grupy VAT, niewcześniej jednak niż z dniem dokonania rejestracji, o której mowa w art. 96 ust. 4.
 
 12a. Grupa VAT wstępuje w prawa i obowiązki członków grupy VAT w zakresie podatku na okres, w jakim grupa ta posiada status podatnika.
 
-13. W celu przedłużenia okresu funkcjonowania grupy VAT przedstawiciel grupy VAT składa do naczelnika urzędu skarbowego właściwego w sprawach opodatkowania istniejącej grupy VAT nową umowę zawartą pomiędzy członkami istniejącej grupy VAT, w terminie 30 dni przed wygaśnięciem dotychczasowej umowy. Do nowej umowy przepis ust. 7 stosuje się odpowiednio.
+13. W celu przedłużenia okresu funkcjonowania grupy VAT przedstawiciel grupy VAT składa do naczelnika urzędu skarbowego właściwego w sprawach opodatkowania istniejącej grupy VAT nową umowę zawartą pomiędzy członkami istniejącej grupy VAT, w terminie 30 dni przed wygaśnięciem dotychczasowej umowy. Do nowej umowy przepis [ust. 7] <ust. 10> stosuje się odpowiednio.
 
 14. Przedstawiciel grupy VAT jest obowiązany zgłosić naczelnikowi urzędu skarbowego zmiany w stanie faktycznym lub prawnym skutkujące naruszeniem warunków uznania grupy VAT za podatnika, w terminie 14 dni od dnia zaistnienia tych zmian.
 
@@ -749,8 +739,8 @@ source: pdf
     - **b)** usługobiorcą jest: – w przypadku usług, do których stosuje się art. 28b – podatnik, o którym mowa w art. 15, lub osoba prawna niebędąca podatnikiem, o którym mowa w art. 15, zarejestrowana lub obowiązana do zarejestrowania zgodnie z art. 97 ust. 4, – w przypadku transferu bonów jednego przeznaczenia, w przypadku których miejscem świadczenia usług, których te bony dotyczą, jest terytorium kraju – podatnik, o którym mowa w art. 15, lub osoba prawna niebędąca podatnikiem, o którym mowa w art. 15, – w pozostałych przypadkach – podatnik, o którym mowa w art. 15, posiadający siedzibę działalności gospodarczej lub stałe miejsce prowadzenia działalności gospodarczej na terytorium kraju lub osoba prawna niebędąca podatnikiem, o którym mowa w art. 15, posiadająca siedzibę na terytorium kraju i zarejestrowana lub obowiązana do zarejestrowania zgodnie z art. 97 ust. 4;
 
 - **5)** nabywające towary, jeżeli łącznie spełnione są następujące warunki:
-    - **a)** dokonującym ich dostawy na terytorium kraju jest podatnik nieposiadający siedziby działalności gospodarczej oraz stałego miejsca prowadzenia działalności gospodarczej na terytorium kraju, a w przypadku dostawy towarów: – innych niż gaz w systemie gazowym, energia elektryczna w systemie elektroenergetycznym, energia cieplna lub chłodnicza przez sieci dystrybucji energii cieplnej lub chłodniczej, – innej niż transfer bonów jednego przeznaczenia – podatnik ten nie jest zarejestrowany zgodnie z art. 96 ust. 4,
-    - **b)** nabywcą jest: – w przypadku nabycia gazu w systemie gazowym, energii elektrycznej w systemie elektroenergetycznym, energii cieplnej lub chłodniczej przez sieci dystrybucji energii cieplnej lub chłodniczej – podmiot zarejestrowany zgodnie z art. 96 ust. 4 lub art. 97 ust. 4, – w przypadku transferu bonów jednego przeznaczenia, w przypadku których miejscem dostawy towarów, których te bony dotyczą, jest terytorium kraju – podatnik, o którym mowa w art. 15, lub osoba prawna niebędąca podatnikiem, o którym mowa w art. 15, – w pozostałych przypadkach – podatnik, o którym mowa w art. 15, posiadający siedzibę działalności gospodarczej lub stałe miejsce prowadzenia działalności gospodarczej na terytorium kraju lub osoba prawna niebędąca podatnikiem, o którym mowa w art. 15, posiadająca siedzibę na terytorium kraju i zarejestrowana zgodnie z art. 97 ust. 4,
+    - **a)** dokonującym ich dostawy na terytorium kraju jest podatnik nieposiadający siedziby działalności gospodarczej oraz stałego miejsca prowadzenia działalności gospodarczej na terytorium kraju, a w przypadku dostawy towarów: – innych niż gaz w systemie gazowym, energia elektryczna [w systemie elektroenergetycznym], energia cieplna lub chłodnicza przez sieci dystrybucji energii cieplnej lub chłodniczej, – innej niż transfer bonów jednego przeznaczenia – podatnik ten nie jest zarejestrowany zgodnie z art. 96 ust. 4,
+    - **b)** nabywcą jest: – w przypadku nabycia gazu w systemie gazowym, energii elektrycznej [w systemie elektroenergetycznym], energii cieplnej lub chłodniczej przez sieci dystrybucji energii cieplnej lub chłodniczej – podmiot zarejestrowany zgodnie z art. 96 ust. 4 lub art. 97 ust. 4, – w przypadku transferu bonów jednego przeznaczenia, w przypadku których miejscem dostawy towarów, których te bony dotyczą, jest terytorium kraju – podatnik, o którym mowa w art. 15, lub osoba prawna niebędąca podatnikiem, o którym mowa w art. 15, – w pozostałych przypadkach – podatnik, o którym mowa w art. 15, posiadający siedzibę działalności gospodarczej lub stałe miejsce prowadzenia działalności gospodarczej na terytorium kraju lub osoba prawna niebędąca podatnikiem, o którym mowa w art. 15, posiadająca siedzibę na terytorium kraju i zarejestrowana zgodnie z art. 97 ust. 4,
     - **c)** dostawa towarów nie jest dokonywana w ramach wewnątrzwspólnotowej sprzedaży towarów na odległość lub sprzedaży na odległość towarów importowanych rozliczanej w procedurze szczególnej, o której mowa w dziale XII w rozdziale 9, lub na zasadach odpowiadających tym regulacjom;
 
 - **6)** obowiązane do zapłaty podatku na podstawie art. 42 ust. 8 lub ust. 10.
@@ -764,7 +754,7 @@ source: pdf
 - **1)** zarządu sukcesyjnego albo
 - **2)** uprawnienia do powołania zarządcy sukcesyjnego, jeżeli zarząd sukcesyjny nie został ustanowiony i dokonano zgłoszenia, o którym mowa w art. 12 ust. 1c ustawy z dnia 13 października 1995 r. o zasadach ewidencji i identyfikacji podatników i płatników.
 
-1j. Podatnika, o którym mowa w ust. 1i, uznaje się za podatnika kontynuującego prowadzenie działalności gospodarczej zmarłego podatnika.
+1j. Podatnika, o którym mowa w ust. 1i, uznaje się za podatnika kontynuującego prowadzenie działalności gospodarczej zmarłego podatnika. <1k. Przepisów ust. 1 pkt 4 i 5 nie stosuje się w przypadku sprzedaży zwolnionej od podatku na podstawie art. 43 ust. 1, art. 113a ust. 1 lub przepisów wydanych na podstawie art. 82 ust. 3.>
 
 2. W przypadkach wymienionych w ust. 1 pkt 4 i 5, usługodawca lub dokonujący dostawy towarów nie rozlicza podatku należnego.
 
@@ -784,7 +774,9 @@ source: pdf
 
 **Art. 17b.** Podmiot reprezentujący, który zawarł umowy z wprowadzającymi produkty w opakowaniach na napoje, jest płatnikiem podatku od kaucji pobranych przez tych wprowadzających za opakowania objęte systemem kaucyjnym, które nie zostały zwrócone w tym systemie.
 
-**Art. 18.** Organy egzekucyjne określone w ustawie z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2025 r. poz. 132 i 620) oraz komornicy sądowi wykonujący czynności egzekucyjne w rozumieniu przepisów Kodeksu postępowania cywilnego są płatnikami podatku od dostawy, dokonywanej w trybie egzekucji, towarów będących własnością dłużnika lub posiadanych przez niego z naruszeniem obowiązujących przepisów.
+**Art. 18.** Organy egzekucyjne określone w ustawie z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2026 r. poz. 268, 516, 739 i
+
+- **1003)** oraz komornicy sądowi wykonujący czynności egzekucyjne w rozumieniu przepisów Kodeksu postępowania cywilnego są płatnikami podatku od dostawy, dokonywanej w trybie egzekucji, towarów będących własnością dłużnika lub posiadanych przez niego z naruszeniem obowiązujących przepisów.
 
 #### Rozdział 2 Przedstawiciele podatkowi
 
@@ -803,7 +795,7 @@ source: pdf
 - **1)** posiada siedzibę działalności gospodarczej na terytorium kraju;
 - **2)** jest zarejestrowana jako podatnik VAT czynny, a w przypadku, o którym mowa w art. 18d ust. 1 – jako podatnik VAT UE;
 - **3)** przez ostatnie 24 miesiące nie zalegała z wpłatami poszczególnych podatków stanowiących dochód budżetu państwa, przekraczającymi odrębnie w każdym podatku odpowiednio 3 % kwoty należnych zobowiązań podatkowych w poszczególnych podatkach; udział zaległości w kwocie podatku ustala się w stosunku do kwoty należnych wpłat za okres rozliczeniowy, którego dotyczy zaległość;
-- **4)** przez ostatnie 24 miesiące osoba fizyczna będąca podatnikiem, a w przypadku podatników niebędących osobami fizycznymi – osoba będąca wspólnikiem spółki cywilnej lub handlowej niemającej osobowości prawnej, członkiem władz zarządzających, głównym księgowym, nie została prawomocnie skazana na podstawie ustawy z dnia 10 września 1999 r. – Kodeks karny skarbowy (Dz. U. z 2025 r. poz. 633) za popełnienie przestępstwa skarbowego;
+- **4)** przez ostatnie 24 miesiące osoba fizyczna będąca podatnikiem, a w przypadku podatników niebędących osobami fizycznymi – osoba będąca wspólnikiem spółki cywilnej lub handlowej niemającej osobowości prawnej, członkiem władz zarządzających, głównym księgowym, nie została prawomocnie skazana na podstawie ustawy z dnia 10 września 1999 r. – Kodeks karny skarbowy (Dz. U. z 2025 r. poz. 633 oraz z 2026 r. poz. 347, 421, 846 i 901) za popełnienie przestępstwa skarbowego;
 - **5)** jest uprawniona do zawodowego wykonywania doradztwa podatkowego zgodnie z przepisami o doradztwie podatkowym lub do usługowego prowadzenia ksiąg rachunkowych zgodnie z przepisami o rachunkowości.
 
 2. Wymóg, o którym mowa w ust. 1 pkt 3, uznaje się również za spełniony, jeżeli łącznie spełnione są następujące warunki:
@@ -847,7 +839,7 @@ source: pdf
 
 **Art. 19a.**
 
-1. Obowiązek podatkowy powstaje z chwilą dokonania dostawy towarów lub wykonania usługi, z zastrzeżeniem ust. 1a, 1b, 5 i 7–11, art. 14 ust. 6, art. 20, art. 21 ust. 1 i art. 138f.
+1. Obowiązek podatkowy powstaje z chwilą dokonania dostawy towarów lub wykonania usługi, z zastrzeżeniem ust. 1a, 1b, 5 i 7–11, art. 14 ust. 6, art. 20, art. 21 ust. 1 [i art. 138f] <, art. 138f i art. 138x ust. 2>.
 
 1a. W przypadku, o którym mowa w art. 8a ust. 1 i 3, obowiązek podatkowy powstaje z chwilą dokonania transferu bonu jednego przeznaczenia.
 
@@ -868,10 +860,10 @@ source: pdf
 
 - **1)** otrzymania całości lub części zapłaty z tytułu:
     - **a)** wydania towarów przez komitenta komisantowi na podstawie umowy komisu,
-    - **b)** przeniesienia z nakazu organu władzy publicznej lub podmiotu działającego w imieniu takiego organu lub przeniesienia z mocy prawa prawa własności towarów w zamian za odszkodowanie,
+    - **b)** przeniesienia z nakazu organu władzy publicznej lub podmiotu działającego w imieniu takiego organu lub przeniesienia z mocy prawa prawa własności towarów w zamian za odszkodowanie, < ba) świadczenia usług z nakazu organu władzy publicznej lub podmiotu działającego w jego imieniu lub świadczenia usług z mocy prawa w zamian za odszkodowanie,>
     - **c)** dokonywanej w trybie egzekucji dostawy towarów, o której mowa w art. 18,
     - **d)** świadczenia, na podstawie odrębnych przepisów, na zlecenie sądów powszechnych, administracyjnych, wojskowych lub prokuratury usług związanych z postępowaniem sądowym lub przygotowawczym, z wyjątkiem usług, do których stosuje się art. 28b, stanowiących import usług,
-    - **e)** świadczenia usług zwolnionych od podatku zgodnie z art. 43 ust. 1 pkt 37–41;
+    - **e)** świadczenia usług zwolnionych od podatku zgodnie z art. 43 ust. 1 pkt 37– 41;
 
 - **2)** otrzymania całości lub części dotacji, subwencji i innych dopłat o podobnym charakterze, o których mowa w art. 29a ust. 1;
 - **3)** wystawienia faktury w przypadkach, o których mowa w art. 106b ust. 1, z tytułu:
@@ -879,9 +871,12 @@ source: pdf
     - **b)** dostawy książek drukowanych (CN ex 4901 10 00, 4901 91 00, ex 4901 99 00 i 4903 00 00) – z wyłączeniem map i ulotek – oraz gazet, czasopism i magazynów, drukowanych (CN 4902), z wyjątkiem dostaw towarów, o których mowa w art. 7a ust. 1 i 2, dokonywanych na rzecz podatnika ułatwiającego dostawy towarów oraz przez tego podatnika,
     - **c)** czynności polegających na drukowaniu książek (CN ex 4901 10 00, 4901 91 00, ex 4901 99 00 i 4903 00 00) – z wyłączeniem map i ulotek – oraz gazet, czasopism i magazynów (CN 4902), z wyjątkiem usług, do których stosuje się art. 28b, stanowiących import usług;
 
-- **4)** wystawienia faktury z tytułu:
+- **4)** wystawienia faktury z tytułu: <5a. Przepisu ust. 5 nie stosuje się do:
     - **a)** dostaw energii elektrycznej, cieplnej lub chłodniczej oraz gazu przewodowego,
     - **b)** świadczenia usług: – telekomunikacyjnych, – wymienionych w poz. 24–37, 50 i 51 załącznika nr 3 do ustawy, – najmu, dzierżawy, leasingu lub usług o podobnym charakterze, – ochrony osób oraz usług ochrony, dozoru i przechowywania mienia, – stałej obsługi prawnej i biurowej, – dystrybucji energii elektrycznej, cieplnej lub chłodniczej oraz gazu przewodowego – z wyjątkiem usług, do których stosuje się art. 28b, stanowiących import usług.
+
+- **1)** dostaw towarów i świadczenia usług objętych procedurą szczególną, o której mowa w dziale XII w rozdziale 6a, dokonywanych przez podatnika zidentyfikowanego na potrzeby tej procedury;
+- **2)** usług objętych procedurą szczególną, o której mowa w dziale XII w rozdziale 7, świadczonych przez podmiot zagraniczny zidentyfikowany na potrzeby tej procedury.
 
 6. W przypadkach, o których mowa w ust. 5 pkt 1 i 2, obowiązek podatkowy powstaje w odniesieniu do otrzymanej kwoty.
 
@@ -904,7 +899,7 @@ source: pdf
 
 **Art. 20.**
 
-1. W wewnątrzwspólnotowej dostawie towarów obowiązek podatkowy powstaje z chwilą wystawienia faktury przez podatnika, nie później jednak niż 15. dnia miesiąca następującego po miesiącu, w którym dokonano tej dostawy, z zastrzeżeniem ust. 4.
+1. W wewnątrzwspólnotowej dostawie towarów obowiązek podatkowy powstaje z chwilą wystawienia faktury przez podatnika, niepóźniej jednak niż 15. dnia miesiąca następującego po miesiącu, w którym dokonano tej dostawy, z zastrzeżeniem ust. 4.
 
 1a. W przypadku wewnątrzwspólnotowej dostawy towarów wykonywanej w sposób ciągły przez okres dłuższy niż miesiąc uważa się ją za dokonaną z upływem każdego miesiąca do czasu zakończenia dostawy tych towarów.
 
@@ -914,7 +909,7 @@ source: pdf
 
 4. W przypadku, o którym mowa w art. 13 ust. 5, obowiązek podatkowy powstaje z chwilą ustania okoliczności, o których mowa w art. 13 ust. 4.
 
-5. W wewnątrzwspólnotowym nabyciu towarów obowiązek podatkowy powstaje z chwilą wystawienia faktury przez podatnika podatku od wartości dodanej, nie później jednak niż 15. dnia miesiąca następującego po miesiącu, w którym dokonano dostawy towaru będącego przedmiotem wewnątrzwspólnotowego nabycia, z zastrzeżeniem ust. 8 i 9. Przepis ust. 1a stosuje się odpowiednio.
+5. W wewnątrzwspólnotowym nabyciu towarów obowiązek podatkowy powstaje z chwilą wystawienia faktury przez podatnika podatku od wartości dodanej, niepóźniej jednak niż 15. dnia miesiąca następującego po miesiącu, w którym dokonano dostawy towaru będącego przedmiotem wewnątrzwspólnotowego nabycia, z zastrzeżeniem ust. 8 i 9. Przepis ust. 1a stosuje się odpowiednio.
 
 6. (uchylony)
 
@@ -922,7 +917,7 @@ source: pdf
 
 8. W przypadku, o którym mowa w art. 12 ust. 2, obowiązek podatkowy powstaje z chwilą ustania okoliczności, o których mowa w art. 12 ust. 1.
 
-9. W przypadku wewnątrzwspólnotowego nabycia nowych środków transportu obowiązek podatkowy powstaje z chwilą otrzymania tych towarów, nie później jednak niż z chwilą wystawienia faktury przez podatnika podatku od wartości dodanej.
+9. W przypadku wewnątrzwspólnotowego nabycia nowych środków transportu obowiązek podatkowy powstaje z chwilą otrzymania tych towarów, niepóźniej jednak niż z chwilą wystawienia faktury przez podatnika podatku od wartości dodanej.
 
 **Art. 20a.** (uchylony)
 
@@ -935,11 +930,11 @@ source: pdf
 1. Mały podatnik może wybrać metodę rozliczeń polegającą na tym, że obowiązek podatkowy w odniesieniu do dokonywanych przez niego dostaw towarów i świadczenia usług powstaje:
 
 - **1)** z dniem otrzymania całości lub części zapłaty – w przypadku dokonania dostawy towarów lub świadczenia usług na rzecz podatnika, o którym mowa w art. 15, zarejestrowanego jako podatnik VAT czynny,
-- **2)** z dniem otrzymania całości lub części zapłaty, nie później niż 180. dnia, licząc od dnia wydania towaru lub wykonania usługi – w przypadku dokonania dostawy towarów lub świadczenia usług na rzecz podmiotu innego niż wymieniony w pkt 1 – po uprzednim zawiadomieniu na piśmie naczelnika urzędu skarbowego w terminie do końca miesiąca poprzedzającego okres, za który będzie stosował tę metodę, zwaną dalej „metodą kasową”; otrzymanie zapłaty w części powoduje powstanie obowiązku podatkowego w tej części.
+- **2)** z dniem otrzymania całości lub części zapłaty, niepóźniej niż 180. dnia, licząc od dnia wydania towaru lub wykonania usługi – w przypadku dokonania dostawy towarów lub świadczenia usług na rzecz podmiotu innego niż wymieniony w pkt 1 – po uprzednim zawiadomieniu na piśmie naczelnika urzędu skarbowego w terminie do końca miesiąca poprzedzającego okres, za który będzie stosował tę metodę, zwaną dalej „metodą kasową”; otrzymanie zapłaty w części powoduje powstanie obowiązku podatkowego w tej części.
 
 2. Przepis ust. 1 stosuje się do czynności wykonanych w okresie, w którym podatnik stosuje metodę kasową.
 
-3. Mały podatnik może zrezygnować z metody kasowej, nie wcześniej jednak niż po upływie 12 miesięcy, w trakcie których rozliczał się tą metodą, po uprzednim zawiadomieniu na piśmie naczelnika urzędu skarbowego, w terminie do końca kwartału, w którym stosował tę metodę.
+3. Mały podatnik może zrezygnować z metody kasowej, niewcześniej jednak niż po upływie 12 miesięcy, w trakcie których rozliczał się tą metodą, po uprzednim zawiadomieniu na piśmie naczelnika urzędu skarbowego, w terminie do końca kwartału, w którym stosował tę metodę.
 
 4. Mały podatnik traci prawo do rozliczania podatku metodą kasową, począwszy od rozliczenia za miesiąc następujący po kwartale, w którym przekroczył kwotę określoną w art. 2 pkt 25.
 
@@ -951,7 +946,8 @@ source: pdf
 - **2)** nie ma zastosowania do:
     - **a)** dostawy towarów i świadczenia usług, o których mowa w art. 8a ust. 1 i 3,
     - **b)** dostawy towarów, o której mowa w art. 20 ust. 1‒4,
-    - **c)** dostaw towarów, o których mowa w art. 7a ust. 1 i 2, dokonywanych na rzecz podatnika ułatwiającego dostawy towarów oraz przez tego podatnika.
+    - **c)** dostaw towarów, o których mowa w art. 7a ust. 1 i 2, dokonywanych na rzecz podatnika ułatwiającego dostawy towarów oraz przez tego podatnika, <d) dostaw towarów i świadczenia usług objętych procedurą szczególną, o której mowa w dziale XII w rozdziale 6a, dokonywanych przez podatnika zidentyfikowanego na potrzeby tej procedury,
+    - **e)** usług objętych procedurą szczególną, o której mowa w dziale XII w rozdziale 7, świadczonych przez podmiot zagraniczny zidentyfikowany na potrzeby tej procedury.
 
 ### DZIAŁ V Miejsce świadczenia
 
@@ -968,8 +964,8 @@ source: pdf
 - **2)** towarów, które są instalowane lub montowane, z próbnym uruchomieniem lub bez niego, przez dokonującego ich dostawy lub przez podmiot działający na jego rzecz – miejsce, w którym towary są instalowane lub montowane; nie uznaje się za instalację lub montaż prostych czynności umożliwiających funkcjonowanie montowanego lub instalowanego towaru zgodnie z jego przeznaczeniem;
 - **3)** towarów niewysyłanych ani nietransportowanych – miejsce, w którym towary znajdują się w momencie dostawy;
 - **4)** dostawy towarów na pokładach statków, samolotów lub pociągów w trakcie części transportu pasażerów wykonywanej na terytorium Unii Europejskiej – miejsce rozpoczęcia transportu pasażerów;
-- **5)** dostawy gazu w systemie gazowym, energii elektrycznej w systemie elektroenergetycznym, energii cieplnej lub chłodniczej przez sieci dystrybucji energii cieplnej lub chłodniczej do podmiotu będącego podatnikiem, który wykonuje samodzielnie działalność gospodarczą, o której mowa w art. 15 ust. 2, lub działalność gospodarczą odpowiadającą tej działalności, bez względu na cel czy rezultat takiej działalności, z uwzględnieniem art. 15 ust. 6, którego głównym celem nabywania gazu, energii elektrycznej, energii cieplnej lub chłodniczej jest odprzedaż tych towarów w takich systemach lub sieciach dystrybucji i u którego własne zużycie takich towarów jest nieznaczne – miejsce, gdzie podmiot taki posiada siedzibę działalności gospodarczej, a w przypadku posiadania stałego miejsca prowadzenia działalności gospodarczej, do którego dostarczane są te towary – miejsce, gdzie podmiot ten posiada stałe miejsce prowadzenia działalności gospodarczej, a w przypadku braku siedziby działalności gospodarczej lub stałego miejsca prowadzenia działalności gospodarczej – miejsce, w którym posiada on stałe miejsce zamieszkania lub zwykłe miejsce pobytu;
-- **6)** dostawy gazu w systemie gazowym, energii elektrycznej w systemie elektroenergetycznym, energii cieplnej lub chłodniczej przez sieci dystrybucji energii cieplnej lub chłodniczej, jeżeli taka dostawa jest dokonywana do podmiotu innego niż podmiot, o którym mowa w pkt 5 – miejsce, w którym nabywca korzysta z tych towarów i je zużywa; jeżeli wszystkie te towary lub ich część nie są w rzeczywistości zużyte przez tego nabywcę, towary niezużyte uważa się za wykorzystane i zużyte w miejscu, w którym nabywca posiada siedzibę działalności gospodarczej, a w przypadku posiadania stałego miejsca prowadzenia działalności gospodarczej, do którego dostarczane są te towary – miejsce, gdzie nabywca posiada stałe miejsce prowadzenia działalności gospodarczej, a w przypadku braku siedziby działalności gospodarczej lub stałego miejsca prowadzenia działalności gospodarczej – miejsce, w którym posiada on stałe miejsce zamieszkania lub zwykłe miejsce pobytu.
+- **5)** dostawy gazu w systemie gazowym, energii elektrycznej, energii cieplnej lub chłodniczej przez sieci dystrybucji energii cieplnej lub chłodniczej do podmiotu będącego podatnikiem, który wykonuje samodzielnie działalność gospodarczą, o której mowa w art. 15 ust. 2, lub działalność gospodarczą odpowiadającą tej działalności, bez względu na cel czy rezultat takiej działalności, z uwzględnieniem art. 15 ust. 6, którego głównym celem nabywania gazu, energii elektrycznej, energii cieplnej lub chłodniczej jest odprzedaż tych towarów i u którego własne zużycie takich towarów jest nieznaczne – miejsce, gdzie podmiot taki posiada siedzibę działalności gospodarczej, a w przypadku posiadania stałego miejsca prowadzenia działalności gospodarczej, do którego dostarczane są te towary – miejsce, gdzie podmiot ten posiada stałe miejsce prowadzenia działalności gospodarczej, a w przypadku braku siedziby działalności gospodarczej lub stałego miejsca prowadzenia działalności gospodarczej – miejsce, w którym posiada on stałe miejsce zamieszkania lub zwykłe miejsce pobytu;
+- **6)** dostawy gazu w systemie gazowym, energii elektrycznej [w systemie elektroenergetycznym], energii cieplnej lub chłodniczej przez sieci dystrybucji energii cieplnej lub chłodniczej, jeżeli taka dostawa jest dokonywana do podmiotu innego niż podmiot, o którym mowa w pkt 5 – miejsce, w którym nabywca korzysta z tych towarów i je zużywa; jeżeli wszystkie te towary lub ich część nie są w rzeczywistości zużyte przez tego nabywcę, towary niezużyte uważa się za wykorzystane i zużyte w miejscu, w którym nabywca posiada siedzibę działalności gospodarczej, a w przypadku posiadania stałego miejsca prowadzenia działalności gospodarczej, do którego dostarczane są te towary – miejsce, gdzie nabywca posiada stałe miejsce prowadzenia działalności gospodarczej, a w przypadku braku siedziby działalności gospodarczej lub stałego miejsca prowadzenia działalności gospodarczej – miejsce, w którym posiada on stałe miejsce zamieszkania lub zwykłe miejsce pobytu.
 
 1a. Przepisów ust. 1 pkt 1a–1c nie stosuje się do towarów, o których mowa w art. 120 ust. 1:
 
@@ -1018,19 +1014,18 @@ source: pdf
 
 1. Przepis art. 22 ust. 1 pkt 1a nie ma zastosowania, jeżeli łącznie spełnione są następujące warunki:
 
-- **1)** dostawca posiada siedzibę działalności gospodarczej, a w razie braku takiej siedziby – stałe miejsce zamieszkania lub zwykłe miejsce pobytu, tylko na terytorium jednego państwa członkowskiego;
-- **2)** towary są wysyłane lub transportowane na terytorium państwa członkowskiego inne niż terytorium państwa członkowskiego, o którym mowa w pkt 1;
-- **3)** suma całkowitej wartości dostaw towarów wysyłanych lub transportowanych na terytorium państwa członkowskiego, o którym mowa w pkt 2, oraz całkowitej wartości usług, o których mowa w art. 28k ust. 1, świadczonych na rzecz podmiotów, o których mowa w art. 28k ust. 2 pkt 2, pomniejszona o kwotę podatku lub podatku od wartości dodanej, nie przekroczyła w trakcie roku podatkowego ani w poprzednim roku podatkowym kwoty 10 000 euro lub jej równowartości wyrażonej w walucie krajowej państwa członkowskiego, o którym mowa w pkt 1, przy czym w przypadku dostawcy posiadającego siedzibę działalności gospodarczej, a w razie braku takiej siedziby – stałe miejsce zamieszkania lub zwykłe miejsce pobytu, tylko na terytorium kraju, wyrażona w złotych równowartość kwoty w euro wynosi 42 000 zł.
+- **1)** dostawca posiada siedzibę działalności gospodarczej, a w razie braku takiej siedziby – stałe miejsce zamieszkania lub zwykłe miejsce pobytu, [tylko na terytorium jednego państwa członkowskiego]<na terytorium państwa członkowskiego>; <1a) dostawca, o którym mowa w pkt 1, nie posiada stałego miejsca prowadzenia działalności gospodarczej na terytorium Unii Europejskiej;> [2) towary są wysyłane lub transportowane na terytorium państwa członkowskiego inne niż terytorium państwa członkowskiego, o którym mowa w pkt 1;] <2) towary są wysyłane lub transportowane z terytorium państwa członkowskiego, o którym mowa w pkt 1, na terytorium innego państwa członkowskiego;> [3) suma całkowitej wartości dostaw towarów wysyłanych lub transportowanych na terytorium państwa członkowskiego, o którym mowa w pkt 2, oraz całkowitej wartości usług, o których mowa w art. 28k ust. 1, świadczonych na rzecz podmiotów, o których mowa w art. 28k ust. 2 pkt 2, pomniejszona o kwotę podatku lub podatku od wartości dodanej, nie przekroczyła w trakcie roku podatkowego ani w poprzednim roku podatkowym kwoty 10 000 euro lub jej równowartości wyrażonej w walucie krajowej państwa członkowskiego, o którym mowa w pkt 1, przy czym w przypadku dostawcy posiadającego siedzibę działalności gospodarczej, a w razie braku takiej siedziby – stałe miejsce zamieszkania lub zwykłe miejsce pobytu, tylko na terytorium kraju, wyrażona w złotych równowartość kwoty w euro wynosi 42 000 zł.]
+- **3)** suma całkowitej wartości dostaw towarów, o których mowa w pkt 2, oraz całkowitej wartości usług, o których mowa w art. 28k ust. 1, świadczonych na rzecz podmiotów, o których mowa w art. 28k ust. 2 pkt 2, pomniejszona o kwotę podatku lub podatku od wartości dodanej, nie przekroczyła w trakcie roku podatkowego ani w poprzednim roku podatkowym kwoty 10 000 euro lub jej równowartości wyrażonej w walucie krajowej państwa członkowskiego, o którym mowa w pkt 1, przy czym w przypadku dostawcy posiadającego siedzibę działalności gospodarczej, a w razie braku takiej siedziby – stałe miejsce zamieszkania lub zwykłe miejsce pobytu, na terytorium kraju, wyrażona w złotych równowartość kwoty w euro wynosi 42 000 zł.
 
 2. Jeżeli w trakcie roku podatkowego kwota, o której mowa w ust. 1 pkt 3, zostanie przekroczona, przepis art. 22 ust. 1 pkt 1a stosuje się, począwszy od dostawy, w związku z którą przekroczono tę kwotę.
 
-3. Dostawca, do którego ma zastosowanie przepis ust. 1, może wskazać jako miejsce dostawy miejsce, o którym mowa w art. 22 ust. 1 pkt 1a. Dostawca, którego towary w momencie rozpoczęcia ich wysyłki lub transportu znajdują się na terytorium kraju, wskazuje miejsce dostawy przez złożenie zawiadomienia o takim wyborze w terminie do 10. dnia miesiąca następującego po miesiącu, w którym dokonano tego wyboru, na zasadach określonych w art. 28p.
+3. Dostawca, do którego ma zastosowanie przepis ust. 1, może wskazać jako miejsce dostawy miejsce, o którym mowa w art. 22 ust. 1 pkt 1a. [Dostawca, którego towary w momencie rozpoczęcia ich wysyłki lub transportu znajdują się na terytorium kraju, wskazuje miejsce dostawy przez złożenie zawiadomienia o takim wyborze w terminie do 10. dnia miesiąca następującego po miesiącu, w którym dokonano tego wyboru, na zasadach określonych w art. 28p.]<Dostawca posiadający siedzibę działalności gospodarczej, a w razie braku takiej siedziby – stałe miejsce zamieszkania lub zwykłe miejsce pobytu, na terytorium kraju wskazuje miejsce dostawy przez złożenie zawiadomienia o takim wyborze w terminie do 10. dnia miesiąca następującego po miesiącu, w którym dokonano tego wyboru, na zasadach określonych w art. 28p.> <3a. W przypadku gdy dostawca został zidentyfikowany na potrzeby procedury szczególnej, o której mowa w dziale XII w rozdziale 6a, uznaje się, że dostawca ten dokonał wyboru, o którym mowa w ust. 3.>
 
 4. W terminie 30 dni od dnia dokonania pierwszej dostawy towarów po skorzystaniu z wyboru, o którym mowa w ust. 3, dostawca, z wyjątkiem dostawcy będącego podatnikiem zidentyfikowanym na potrzeby procedury szczególnej, o której mowa w dziale XII w rozdziale 6a, jest obowiązany przedstawić naczelnikowi urzędu skarbowego dokument potwierdzający zawiadomienie właściwego organu podatkowego w państwie członkowskim innym niż Rzeczpospolita Polska o zamiarze rozliczania w tym państwie członkowskim podatku od wartości dodanej z tytułu wewnątrzwspólnotowej sprzedaży towarów na odległość.
 
-5. W przypadku, o którym mowa w ust. 3, dostawca nie może zmienić miejsca dostawy towarów wcześniej niż po upływie 2 kolejnych lat, licząc od dnia dokonania pierwszej dostawy, dla której miejsce dostawy zostało określone zgodnie z art. 22 ust. 1 pkt 1a.
+5. [W przypadku, o którym mowa w ust. 3]<W przypadkach, o których mowa w ust. 3 i 3a>, dostawca nie może zmienić miejsca dostawy towarów wcześniej niż po upływie 2 kolejnych lat, licząc od dnia dokonania pierwszej dostawy, dla której miejsce dostawy zostało określone zgodnie z art. 22 ust. 1 pkt 1a.
 
-6. Dostawca, którego towary w momencie rozpoczęcia ich wysyłki lub transportu znajdują się na terytorium kraju, może ponownie określić miejsce dostawy towarów zgodnie z ust. 1, po uprzednim zawiadomieniu o rezygnacji z dokonanego wyboru, o którym mowa w ust. 3, przed początkiem miesiąca, w którym rezygnuje z określenia miejsca dostawy towarów zgodnie z art. 22 ust. 1 pkt 1a, na zasadach określonych w art. 28p.
+6. Dostawca [, którego towary w momencie rozpoczęcia ich wysyłki lub transportu znajdują się na terytorium kraju,] <posiadający siedzibę działalności gospodarczej, a w razie braku takiej siedziby – stałe miejsce zamieszkania lub zwykłe miejsce pobytu, na terytorium kraju> może ponownie określić miejsce dostawy towarów zgodnie z ust. 1, po uprzednim zawiadomieniu o rezygnacji z dokonanego wyboru, o którym mowa w ust. 3, przed początkiem miesiąca, w którym rezygnuje z określenia miejsca dostawy towarów zgodnie z art. 22 ust. 1 pkt 1a, na zasadach określonych w art. 28p.
 
 7. Warunkiem uznania dostawy towarów w ramach wewnątrzwspólnotowej sprzedaży towarów na odległość za dostawę dokonaną na terytorium państwa członkowskiego zakończenia wysyłki lub transportu towarów do nabywcy, w przypadku gdy towary w momencie rozpoczęcia ich wysyłki lub transportu znajdują się na terytorium kraju, jest otrzymanie przez dostawcę, przed upływem terminu do złożenia deklaracji podatkowej za dany okres rozliczeniowy, dowodów, że towary zostały dostarczone do nabywcy na terytorium państwa członkowskiego zakończenia wysyłki lub transportu towarów.
 
@@ -1174,17 +1169,18 @@ source: pdf
 
 2. Przepis ust. 1 nie ma zastosowania, w przypadku gdy łącznie są spełnione następujące warunki:
 
-- **1)** usługodawca posiada siedzibę działalności gospodarczej, a w razie braku takiej siedziby – stałe miejsce zamieszkania lub zwykłe miejsce pobytu, tylko na terytorium jednego państwa członkowskiego;
+- **1)** usługodawca posiada siedzibę działalności gospodarczej, a w razie braku takiej siedziby – stałe miejsce zamieszkania lub zwykłe miejsce pobytu, [tylko na terytorium jednego państwa członkowskiego]<na terytorium państwa członkowskiego>;
+- **1a)** usługodawca, o którym mowa w pkt 1, nie posiada stałego miejsca prowadzenia działalności gospodarczej na terytorium Unii Europejskiej;
 - **2)** usługi, o których mowa w ust. 1, są świadczone na rzecz podmiotów niebędących podatnikami, posiadających siedzibę, stałe miejsce zamieszkania lub zwykłe miejsce pobytu na terytorium państwa członkowskiego innym niż terytorium państwa członkowskiego, o którym mowa w pkt 1;
-- **3)** suma całkowitej wartości usług, o których mowa w ust. 1, świadczonych na rzecz podmiotów, o których mowa w pkt 2, oraz całkowitej wartości dostaw towarów, o których mowa w art. 22a ust. 1 pkt 3, pomniejszona o kwotę podatku lub podatku od wartości dodanej, nie przekroczyła w trakcie roku podatkowego ani w poprzednim roku podatkowym kwoty 10 000 euro lub jej równowartości wyrażonej w walucie krajowej państwa członkowskiego, o którym mowa w pkt 1, przy czym w przypadku usługodawcy posiadającego siedzibę działalności gospodarczej, a w razie braku takiej siedziby – stałe miejsce zamieszkania lub zwykłe miejsce pobytu, tylko na terytorium kraju wyrażona w złotych równowartość kwoty w euro wynosi 42 000 zł.
+- **3)** suma całkowitej wartości usług, o których mowa w ust. 1, świadczonych na rzecz podmiotów, o których mowa w pkt 2, oraz całkowitej wartości dostaw towarów, o których mowa w art. 22a ust. 1 pkt 3, pomniejszona o kwotę podatku lub podatku od wartości dodanej, nie przekroczyła w trakcie roku podatkowego ani w poprzednim roku podatkowym kwoty 10 000 euro lub jej równowartości wyrażonej w walucie krajowej państwa członkowskiego, o którym mowa w pkt 1, przy czym w przypadku usługodawcy posiadającego siedzibę działalności gospodarczej, a w razie braku takiej siedziby – stałe miejsce zamieszkania lub zwykłe miejsce pobytu, [tylko na terytorium kraju wyrażona w złotych] <na terytorium kraju, wyrażona w złotych> równowartość kwoty w euro wynosi 42 000 zł.
 
 3. Jeżeli w trakcie roku podatkowego kwota, o której mowa w ust. 2 pkt 3, zostanie przekroczona, przepis ust. 1 stosuje się począwszy od usługi, w związku ze świadczeniem której przekroczono tę kwotę.
 
-4. Podatnik, do którego ma zastosowanie przepis ust. 2, może wskazać jako miejsce świadczenia usług miejsce, o którym mowa w ust. 1. Podatnik posiadający siedzibę działalności gospodarczej, a w razie braku takiej siedziby – stałe miejsce zamieszkania lub zwykłe miejsce pobytu, tylko na terytorium kraju, wskazuje miejsce świadczenia usług przez złożenie zawiadomienia o takim wyborze w terminie do 10. dnia miesiąca następującego po miesiącu, w którym dokonano tego wyboru, na zasadach określonych w art. 28p.
+4. Podatnik, do którego ma zastosowanie przepis ust. 2, może wskazać jako miejsce świadczenia usług miejsce, o którym mowa w ust. 1. Podatnik posiadający siedzibę działalności gospodarczej, a w razie braku takiej siedziby – stałe miejsce zamieszkania lub zwykłe miejsce pobytu, [tylko] na terytorium kraju, wskazuje miejsce świadczenia usług przez złożenie zawiadomienia o takim wyborze w terminie do 10. dnia miesiąca następującego po miesiącu, w którym dokonano tego wyboru, na zasadach określonych w art. 28p. <4a. W przypadku gdy podatnik został zidentyfikowany na potrzeby procedury szczególnej, o której mowa w dziale XII w rozdziale 6a, uznaje się, że podatnik ten dokonał wyboru, o którym mowa w ust. 4.>
 
-5. W przypadku, o którym mowa w ust. 4, podatnik nie może zmienić miejsca świadczenia usług wcześniej niż po upływie 2 kolejnych lat, licząc od dnia wykonania pierwszej usługi, dla której miejsce świadczenia zostało określone zgodnie z ust. 1.
+5. [W przypadku, o którym mowa w ust. 4]<W przypadkach, o których mowa w ust. 4 i 4a>, podatnik nie może zmienić miejsca świadczenia usług wcześniej niż po upływie 2 kolejnych lat, licząc od dnia wykonania pierwszej usługi, dla której miejsce świadczenia zostało określone zgodnie z ust. 1.
 
-6. Podatnik posiadający siedzibę działalności gospodarczej, a w razie braku takiej siedziby – stałe miejsce zamieszkania lub zwykłe miejsce pobytu, tylko na terytorium kraju, może ponownie określić miejsce świadczenia usług zgodnie z ust. 2, po uprzednim zawiadomieniu o rezygnacji z dokonanego wyboru, o którym mowa w ust. 4, przed początkiem miesiąca, w którym rezygnuje z określania miejsca świadczenia usług zgodnie z ust. 1, na zasadach określonych w art. 28p.
+6. Podatnik posiadający siedzibę działalności gospodarczej, a w razie braku takiej siedziby – stałe miejsce zamieszkania lub zwykłe miejsce pobytu, [tylko] na terytorium kraju, może ponownie określić miejsce świadczenia usług zgodnie z ust. 2, po uprzednim zawiadomieniu o rezygnacji z dokonanego wyboru, o którym mowa w ust. 4, przed początkiem miesiąca, w którym rezygnuje z określania miejsca świadczenia usług zgodnie z ust. 1, na zasadach określonych w art. 28p.
 
 **Art. 28l.** W przypadku świadczenia na rzecz podmiotów niebędących podatnikami, posiadających siedzibę, stałe miejsce zamieszkania lub zwykłe miejsce pobytu poza terytorium Unii Europejskiej, usług:
 
@@ -1246,7 +1242,7 @@ source: pdf
 
 **Art. 29a.**
 
-1. Podstawą opodatkowania, z zastrzeżeniem ust. 2, 3 i 5, art. 30a– 30c, art. 32, art. 119 oraz art. 120 ust. 4 i 5, jest wszystko, co stanowi zapłatę, którą dokonujący dostawy towarów lub usługodawca otrzymał lub ma otrzymać z tytułu sprzedaży od nabywcy, usługobiorcy lub osoby trzeciej, włącznie z otrzymanymi dotacjami, subwencjami i innymi dopłatami o podobnym charakterze mającymi bezpośredni wpływ na cenę towarów dostarczanych lub usług świadczonych przez podatnika.
+1. Podstawą opodatkowania, z zastrzeżeniem ust. 2, 3 i 5, art. 30a–30c, art. 32, art. 119 [oraz art. 120 ust. 4 i 5] <, art. 120 ust. 4 i 5 oraz art. 138za>, jest wszystko, co stanowi zapłatę, którą dokonujący dostawy towarów lub usługodawca otrzymał lub ma otrzymać z tytułu sprzedaży od nabywcy, usługobiorcy lub osoby trzeciej, włącznie z otrzymanymi dotacjami, subwencjami i innymi dopłatami o podobnym charakterze mającymi bezpośredni wpływ na cenę towarów dostarczanych lub usług świadczonych przez podatnika.
 
 1a. Podstawa opodatkowania z tytułu dostawy towarów lub świadczenia usług dokonanych w zamian za bon różnego przeznaczenia realizowany w całości, w odniesieniu do tego bonu, jest równa:
 
@@ -1330,7 +1326,7 @@ source: pdf
 
 15a. W przypadku importu usług oraz dostawy towarów, dla której zgodnie z art. 17 ust. 1 pkt 5 podatnikiem jest ich nabywca, gdy podstawa opodatkowania uległa obniżeniu, korekty tej podstawy dokonuje się w rozliczeniu za okres rozliczeniowy, w którym zaistniała przyczyna obniżenia podstawy opodatkowania.
 
-15b. W przypadku, o którym mowa w ust. 15 pkt 6, obniżenia podstawy opodatkowania dokonuje się nie wcześniej niż za okres rozliczeniowy, w którym zostały łącznie spełnione przesłanki określone w ust. 15 pkt 6.
+15b. W przypadku, o którym mowa w ust. 15 pkt 6, obniżenia podstawy opodatkowania dokonuje się niewcześniej niż za okres rozliczeniowy, w którym zostały łącznie spełnione przesłanki określone w ust. 15 pkt 6.
 
 15c. Przepisu ust. 15 pkt 6 nie stosuje się w przypadku, gdy podatnik miał obowiązek przesłania faktury korygującej do Krajowego Systemu e-Faktur zgodnie z art. 106nda ust. 2, art. 106nf ust. 4 albo art. 106nh ust. 2, z wyłączeniem faktur korygujących wystawianych na rzecz nabywcy, o którym mowa w art. 106gb ust. 4 pkt 2–6, udostępnionych temu nabywcy w sposób inny niż przy użyciu Krajowego Systemu e-Faktur.
 
@@ -1338,7 +1334,7 @@ source: pdf
 
 17. W przypadku gdy podstawa opodatkowania uległa zwiększeniu, korekty tej podstawy dokonuje się w rozliczeniu za okres rozliczeniowy, w którym zaistniała przyczyna zwiększenia podstawy opodatkowania.
 
-18. W przypadku eksportu towarów i wewnątrzwspólnotowej dostawy towarów zwiększenie podstawy opodatkowania, o którym mowa w ust. 17, następuje nie wcześniej niż w deklaracji podatkowej składanej za okres rozliczeniowy, w którym wykazane zostały te transakcje.
+18. W przypadku eksportu towarów i wewnątrzwspólnotowej dostawy towarów zwiększenie podstawy opodatkowania, o którym mowa w ust. 17, następuje niewcześniej niż w deklaracji podatkowej składanej za okres rozliczeniowy, w którym wykazane zostały te transakcje.
 
 **Art. 30.** (uchylony)
 
@@ -1392,17 +1388,13 @@ source: pdf
 
 2b. Podatnik, który wybrał zasady przeliczania, o których mowa w ust. 2a, jest obowiązany do ich stosowania przez co najmniej 12 kolejnych miesięcy, licząc od miesiąca, w którym je wybrał.
 
-2c. W przypadku rezygnacji z zasad przeliczania, o których mowa w ust. 2a, podatnik jest obowiązany do stosowania zasad przeliczania, o których mowa w ust. 1 lub 2, przez co najmniej 12 kolejnych miesięcy, licząc od miesiąca następującego po miesiącu, w którym zrezygnował z zasad przeliczania, o których mowa w ust.
-
-2a.
+2c. W przypadku rezygnacji z zasad przeliczania, o których mowa w ust. 2a, podatnik jest obowiązany do stosowania zasad przeliczania, o których mowa w ust. 1 lub 2, przez co najmniej 12 kolejnych miesięcy, licząc od miesiąca następującego po miesiącu, w którym zrezygnował z zasad przeliczania, o których mowa w ust. 2a.
 
 2d. W przypadku gdy w okresie stosowania zasad przeliczania, o których mowa w ust. 2a, podatnik dokona transakcji niepodlegającej przeliczeniu zgodnie z tymi zasadami, jest on obowiązany do zastosowania dla tej transakcji zasad przeliczania, o których mowa w ust. 1 lub 2.
 
 3. W przypadku importu towarów przeliczenia na złote dokonuje się zgodnie z przepisami celnymi.
 
-4. W przypadku usług wstępu na imprezy masowe w rozumieniu ustawy z dnia 20 marca 2009 r. o bezpieczeństwie imprez masowych (Dz. U. z 2023 r. poz.
-
-- **616)** kwoty stosowane do określenia podstawy opodatkowania wyrażone w walucie obcej mogą być przeliczane na złote zgodnie z przepisami celnymi stosowanymi na potrzeby obliczania wartości celnej importowanych towarów.
+4. W przypadku usług wstępu na imprezy masowe w rozumieniu ustawy z dnia 20 marca 2009 r. o bezpieczeństwie imprez masowych (Dz. U. z 2023 r. poz. 616 oraz z 2026 r. poz. 875) kwoty stosowane do określenia podstawy opodatkowania wyrażone w walucie obcej mogą być przeliczane na złote zgodnie z przepisami celnymi stosowanymi na potrzeby obliczania wartości celnej importowanych towarów.
 
 5. Na potrzeby stosowania art. 7a ust. 1, art. 45 ust. 1 pkt 11, art. 48 ust. 2, art. 52 ust. 3, art. 56 ust. 1 i 2, art. 138a pkt 2 i art. 138i ust. 1 kwotę wyrażoną w euro przelicza się przy zastosowaniu kursu wymiany obowiązującego w pierwszym dniu roboczym października poprzedniego roku podatkowego, opublikowanego przez Europejski Bank Centralny, przy czym wyrażone w złotych kwoty wynikające z przeliczenia zaokrągla się do pełnych złotych w ten sposób, że końcówki kwot wynoszące mniej niż 50 groszy pomija się, a końcówki kwot wynoszące 50 i więcej groszy podwyższa się do pełnych złotych.
 
@@ -1448,19 +1440,17 @@ source: pdf
 
 1. Podatnicy, o których mowa w art. 17 ust. 1 pkt 1 i 2 oraz ust. 1b, są obowiązani do obliczenia i wykazania w:
 
-- **1)** zgłoszeniu celnym albo
-- **2)** rozliczeniu zamknięcia, o którym mowa w art. 175 rozporządzenia 2015/2446, w przypadkach, o których mowa w art. 324 lub art. 325 rozporządzenia 2015/2447 – kwoty podatku, z uwzględnieniem obowiązujących stawek, z zastrzeżeniem art.
+- **1)** zgłoszeniu celnym albo 2) rozliczeniu zamknięcia, o którym mowa w art. 175 rozporządzenia 2015/2446, w przypadkach, o których mowa w art. 324 lub art. 325 rozporządzenia 2015/2447 <, albo>
+- **3)** zgłoszeniu uzupełniającym w rozumieniu przepisów celnych – w przypadku stosowania uproszczeń, o których mowa w art. 166 i art. 182 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 952/2013 z dnia 9 października 2013 r. ustanawiającego unijny kodeks celny (Dz. Urz. UE L 269 z 10.10.2013, str. 1, z późn. zm.), zwanego dalej „unijnym kodeksem celnym”; – kwoty podatku, z uwzględnieniem obowiązujących stawek, z zastrzeżeniem art. 33b.
 
-33b.
-
-2. Jeżeli przed zwolnieniem towaru, o którym mowa w art. 194 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 952/2013 z dnia 9 października 2013 r. ustanawiającego unijny kodeks celny (Dz. Urz. UE L 269 z 10.10.2013, str. 1, z późn. zm. ), zwanego dalej „unijnym kodeksem celnym”, organ celny stwierdzi, że w zgłoszeniu celnym kwota podatku została wykazana nieprawidłowo, naczelnik urzędu celno-skarbowego wydaje decyzję, w której określa:
+2. [Jeżeli przed zwolnieniem towaru, o którym mowa w art. 194 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 952/2013 z dnia 9 października 2013 r. ustanawiającego unijny kodeks celny (Dz. Urz. UE L 269 z 10.10.2013, str. 1, z późn. zm. ), zwanego dalej „unijnym kodeksem celnym”, organ celny stwierdzi, że w zgłoszeniu celnym kwota podatku została wykazana nieprawidłowo, naczelnik urzędu celno-skarbowego wydaje decyzję, w której określa:] <Jeżeli przed zwolnieniem towaru, o którym mowa w art. 194 unijnego kodeksu celnego, organ celny stwierdzi, że w zgłoszeniu celnym kwota podatku została wykazana nieprawidłowo, naczelnik urzędu celno-skarbowego wydaje decyzję, w której określa:>
 
 - **1)** podatek w prawidłowej wysokości – w przypadku gdy decyzja jest wydawana przed zwolnieniem towaru;
 - **2)** różnicę między kwotą podatku w prawidłowej wysokości a kwotą podatku już wykazaną – w przypadku gdy decyzja jest wydawana po zwolnieniu towaru.
 
-2a. Jeżeli po zwolnieniu towaru, o którym mowa w art. 194 unijnego kodeksu celnego, organ celny stwierdzi, że w zgłoszeniu celnym, rozliczeniu zamknięcia albo decyzji kwota podatku została wykazana nieprawidłowo albo nie została określona w prawidłowej wysokości, naczelnik urzędu celno-skarbowego wydaje decyzję określającą różnicę między kwotą podatku w prawidłowej wysokości a kwotą podatku już wykazaną albo określoną.
+2a. Jeżeli po zwolnieniu towaru, o którym mowa w art. 194 unijnego kodeksu celnego, organ celny stwierdzi, że w zgłoszeniu celnym, rozliczeniu zamknięcia <, zgłoszeniu uzupełniającym> albo decyzji kwota podatku została wykazana nieprawidłowo albo nie została określona w prawidłowej wysokości, naczelnik urzędu celno-skarbowego wydaje decyzję określającą różnicę między kwotą podatku w prawidłowej wysokości a kwotą podatku już wykazaną albo określoną.
 
-3. Po przyjęciu zgłoszenia celnego lub po przedstawieniu rozliczenia zamknięcia podatnik może wystąpić z wnioskiem do naczelnika urzędu celno-skarbowego o wydanie decyzji określającej różnicę między kwotą podatku w prawidłowej wysokości a kwotą podatku już wykazaną albo określoną.
+3. Po przyjęciu zgłoszenia celnego <lub zgłoszenia uzupełniającego> lub po przedstawieniu rozliczenia zamknięcia podatnik może wystąpić z wnioskiem do naczelnika urzędu celno-skarbowego o wydanie decyzji określającej różnicę między kwotą podatku w prawidłowej wysokości a kwotą podatku już wykazaną albo określoną.
 
 4. Podatnik jest obowiązany w terminie 10 dni, licząc od dnia jego powiadomienia przez organ celny o wysokości należności podatkowych, do wpłacenia kwoty obliczonego podatku, z zastrzeżeniem art. 33a i art. 33b.
 
@@ -1473,13 +1463,13 @@ source: pdf
 7a. Przepisu ust. 7 nie stosuje się, gdy zabezpieczenie potencjalnego długu celnego wymaganego zgodnie z:
 
 - **1)** art. 148 ust. 2 lit. c lub art. 211 ust. 3 lit. c unijnego kodeksu celnego,
-- **2)** art. 115 ust. 1 lit. a i ust. 2 lit. a rozporządzenia 2015/2446 – dotyczy przypadków objęcia towarów czasowym składowaniem lub procedurą: końcowego przeznaczenia, składowania celnego, uszlachetniania czynnego lub odprawy czasowej z całkowitym zwolnieniem od należności celnych przywozowych, pod warunkiem że podatnik przedstawi organowi celnemu dokumenty potwierdzające, że jest zarejestrowany jako podatnik VAT czynny i nie posiada zaległości z tytułu cła i podatków stanowiących dochód budżetu państwa, składek na ubezpieczenia społeczne i zdrowotne oraz nie jest wobec niego prowadzone postępowanie egzekucyjne, likwidacyjne lub upadłościowe.
+- **2)** art. 115 ust. 1 lit. a i ust. 2 lit. a rozporządzenia 2015/2446 – dotyczy przypadków objęcia towarów czasowym składowaniem lub procedurą: końcowego przeznaczenia, składowania celnego, uszlachetniania czynnego lub odprawy czasowej z całkowitym zwolnieniem od należności celnych przywozowych, pod warunkiem że podatnik jest zarejestrowany jako podatnik VAT czynny oraz przedstawi organowi celnemu dokumenty potwierdzające, że nie posiada zaległości z tytułu cła i podatków stanowiących dochód budżetu państwa, składek na ubezpieczenia społeczne i zdrowotne oraz nie jest wobec niego prowadzone postępowanie egzekucyjne, likwidacyjne lub upadłościowe.
 
 7b. Wymóg przedstawienia przez podatnika dokumentów, o których mowa w ust. 7a, uważa się za spełniony również w przypadku złożenia przez podatnika oświadczeń o tej samej treści.
 
 7c. Oświadczenia, o których mowa w ust. 7b, składa się pod rygorem odpowiedzialności karnej za składanie fałszywych zeznań. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych zeznań.
 
-7d. Dokumentów, o których mowa w ust. 7a, nie przedstawia się, jeżeli organ celny dysponuje takimi dokumentami, przedstawionymi mu nie wcześniej niż 6 miesięcy przed dokonaniem importu, i dane w nich zawarte są aktualne.
+7d. Dokumentów, o których mowa w ust. 7a, nie przedstawia się, jeżeli organ celny dysponuje takimi dokumentami, przedstawionymi mu niewcześniej niż 6 miesięcy przed dokonaniem importu, i dane w nich zawarte są aktualne.
 
 7e. Jeżeli organ celny uzna, że w przypadkach, o których mowa w ust. 7a, istnieje ryzyko, że kwota podatku nie zostanie zapłacona w przewidzianym terminie, może w każdym czasie zażądać złożenia zabezpieczenia.
 
@@ -1491,35 +1481,33 @@ source: pdf
 
 2. Przepis ust. 1 stosuje się pod warunkiem:
 
-- **1)** przedstawienia przez podatnika naczelnikowi urzędu celno-skarbowego, wydanych nie wcześniej niż 6 miesięcy przed dokonaniem importu:
+- **1)** przedstawienia przez podatnika naczelnikowi urzędu celno-skarbowego, wydanych niewcześniej niż 6 miesięcy przed dokonaniem importu:
     - **a)** zaświadczeń o braku zaległości we wpłatach należnych składek na ubezpieczenie społeczne oraz we wpłatach poszczególnych podatków stanowiących dochód budżetu państwa, przekraczających odrębnie z każdego tytułu, w tym odrębnie w każdym podatku, odpowiednio 3 % kwoty należnych składek i należnych zobowiązań podatkowych w poszczególnych podatkach; udział zaległości w kwocie składek lub podatku ustala się w stosunku do kwoty należnych wpłat za okres rozliczeniowy, którego dotyczy zaległość,
-    - **b)** potwierdzenia zarejestrowania podatnika jako podatnika VAT czynnego;
+    - **b)** (uchylona)
 
 - **2)** (uchylony)
-- **3)** dokonywania zgłoszeń celnych przez przedstawiciela bezpośredniego lub pośredniego w rozumieniu przepisów celnych.
+- **3)** dokonywania zgłoszeń celnych <lub zgłoszeń uzupełniających lub przedstawiania rozliczeń zamknięcia> przez przedstawiciela bezpośredniego lub pośredniego w rozumieniu przepisów celnych.
 
 2a. Wymóg przedstawienia przez podatnika dokumentów, o których mowa w ust. 2 pkt 1, uważa się za spełniony również w przypadku złożenia przez podatnika oświadczeń o tej samej treści.
 
 2b. Oświadczenia, o których mowa w ust. 2a, składa się pod rygorem odpowiedzialności karnej za składanie fałszywych zeznań. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych zeznań.
 
-2c. Naczelnikiem urzędu celno-skarbowego, o którym mowa w ust. 2 pkt 1, jest naczelnik urzędu celno-skarbowego właściwy ze względu na siedzibę lub miejsce zamieszkania podatnika, a w przypadku podatników nieposiadających siedziby lub miejsca zamieszkania na terytorium kraju – Naczelnik Dolnośląskiego Urzędu Celno-Skarbowego we Wrocławiu.
+2c. Naczelnikiem urzędu celno-skarbowego, o którym mowa w ust. 2 pkt 1, jest naczelnik urzędu celno-skarbowego właściwy ze względu na siedzibę lub miejsce zamieszkania podatnika, a w przypadku podatników nieposiadających siedziby lub miejsca zamieszkania na terytorium kraju – Naczelnik Dolnośląskiego Urzędu CelnoSkarbowego we Wrocławiu.
 
 2d. Warunku, o którym mowa w ust. 2 pkt 3, nie stosuje się, jeżeli podatnik posiada status upoważnionego przedsiębiorcy w rozumieniu art. 38 unijnego kodeksu celnego lub posiada pozwolenie na stosowanie uproszczenia, o którym mowa w art. 166 oraz art. 182 unijnego kodeksu celnego.
 
-3. Warunku przedstawienia dokumentów, o których mowa w ust. 2 pkt 1, nie stosuje się, jeżeli naczelnik urzędu celno--skarbowego posiada złożone przez podatnika aktualne dokumenty.
+3. Warunku przedstawienia dokumentów, o których mowa w ust. 2 pkt 1, nie stosuje się, jeżeli naczelnik urzędu celno-skarbowego posiada złożone przez podatnika aktualne dokumenty.
 
-4. (uchylony)
-
-5. W przypadku gdy zgłoszenie celne dotyczące towarów, o których mowa w ust. 1, jest dokonywane przez przedstawiciela pośredniego w rozumieniu przepisów celnych, uprawnienie, o którym mowa w ust. 1, przysługuje podatnikowi, na rzecz którego jest składane zgłoszenie celne. Przepisy ust. 2–3 stosuje się odpowiednio.
+4. (uchylony) [5. W przypadku gdy zgłoszenie celne dotyczące towarów, o których mowa w ust. 1, jest dokonywane przez przedstawiciela pośredniego w rozumieniu przepisów celnych, uprawnienie, o którym mowa w ust. 1, przysługuje podatnikowi, na rzecz którego jest składane zgłoszenie celne. Przepisy ust. 2–3 stosuje się odpowiednio.] <5. W przypadku gdy zgłoszenie celne albo zgłoszenie uzupełniające, dotyczące towarów, o których mowa w ust. 1, jest dokonywane przez przedstawiciela pośredniego w rozumieniu przepisów celnych, uprawnienie, o którym mowa w ust. 1, przysługuje podatnikowi, na rzecz którego jest składane zgłoszenie celne albo zgłoszenie uzupełniające. Przepisy ust. 2–3 stosuje się odpowiednio.>
 
 6. (uchylony) 6a. W przypadku gdy podatnik nie rozliczył w całości lub w części podatku należnego z tytułu importu towarów na zasadach określonych w ust. 1, może dokonać korekty deklaracji podatkowej:
 
 - **1)** w terminie 4 miesięcy, licząc od miesiąca następującego po miesiącu, w którym powstał obowiązek podatkowy z tytułu importu tych towarów;
-- **2)** w terminie późniejszym niż określony w pkt 1, jednak nie później niż w terminie miesiąca po upływie terminu na złożenie zgłoszenia uzupełniającego – w przypadku gdy podatnik stosuje uproszczenie, o którym mowa w art. 166 unijnego kodeksu celnego, i posiada status upoważnionego przedsiębiorcy w rozumieniu art. 38 unijnego kodeksu celnego.
+- **2)** w terminie późniejszym niż określony w pkt 1, jednak niepóźniej niż w terminie miesiąca po upływie terminu na złożenie zgłoszenia uzupełniającego – w przypadku gdy podatnik stosuje uproszczenie, o którym mowa w art. 166 unijnego kodeksu celnego, i posiada status upoważnionego przedsiębiorcy w rozumieniu art. 38 unijnego kodeksu celnego.
 
-7. Podatnik, który wybrał rozliczenie podatku należnego z tytułu importu towarów na zasadach określonych w ust. 1 i nie rozliczył tego podatku w całości lub w części na tych zasadach w terminie, o którym mowa w ust. 6a, traci prawo do rozliczania w deklaracji podatkowej podatku należnego z tytułu importu towarów wykazanego w zgłoszeniu celnym, w odniesieniu do którego nie rozliczył w całości podatku w deklaracji podatkowej. Podatnik jest obowiązany do zapłaty kwoty podatku wraz z odsetkami naczelnikowi urzędu skarbowego właściwemu do poboru kwoty należności celnych przywozowych wynikających z długu celnego.
+7. Podatnik, który wybrał rozliczenie podatku należnego z tytułu importu towarów na zasadach określonych w ust. 1 i nie rozliczył tego podatku w całości lub w części na tych zasadach w terminie, o którym mowa w ust. 6a, traci prawo do rozliczania w deklaracji podatkowej podatku należnego z tytułu importu towarów wykazanego w zgłoszeniu celnym <, rozliczeniu zamknięcia albo zgłoszeniu uzupełniającym>, w odniesieniu do którego nie rozliczył w całości podatku w deklaracji podatkowej. Podatnik jest obowiązany do zapłaty kwoty podatku wraz z odsetkami naczelnikowi urzędu skarbowego właściwemu do poboru kwoty należności celnych przywozowych wynikających z długu celnego.
 
-8. W przypadku gdy zgłoszenie celne dotyczące towarów, o których mowa w ust. 1, jest dokonywane przez przedstawiciela bezpośredniego lub pośredniego w rozumieniu przepisów celnych, przepis ust. 7 stosuje się odpowiednio, z tym że obowiązek zapłaty kwoty podatku wraz z odsetkami ciąży solidarnie na podatniku oraz na działającym na jego rzecz przedstawicielu.
+8. W przypadku gdy zgłoszenie celne <, rozliczenie zamknięcia albo zgłoszenie uzupełniające> dotyczące towarów, o których mowa w ust. 1, jest dokonywane przez przedstawiciela bezpośredniego lub pośredniego w rozumieniu przepisów celnych, przepis ust. 7 stosuje się odpowiednio, z tym że obowiązek zapłaty kwoty podatku wraz z odsetkami ciąży solidarnie na podatniku oraz na działającym na jego rzecz przedstawicielu.
 
 8a. Obowiązek zapłaty kwoty podatku wraz z odsetkami, o którym mowa w ust. 8, nie ciąży na przedstawicielu, który działa na rzecz podatnika:
 
@@ -1538,13 +1526,17 @@ source: pdf
 
 1. W przypadku stosowania przez podatnika, o którym mowa w art. 17 ust. 1 pkt 1 i 2, odprawy scentralizowanej, o której mowa w art. 179 unijnego kodeksu celnego, w której realizację zaangażowane są administracje celne z co najmniej dwóch państw członkowskich, podatnik jest obowiązany do obliczenia i wykazania kwoty podatku należnego z tytułu importu towarów w deklaracji dla importu towarów, zwanej dalej „deklaracją importową”.
 
-2. Deklaracja importowa jest składana naczelnikowi urzędu celnoskarbowego w terminie do 16. dnia miesiąca następującego po miesiącu, w którym powstał obowiązek podatkowy z tytułu importu towarów, nie później jednak niż przed złożeniem deklaracji podatkowej. W przypadku gdy towary powinny być przedstawiane lub udostępniane do kontroli tylko w jednym urzędzie celnoskarbowym, podatnik może złożyć deklarację importową zbiorczą za okres miesięczny.
+1a. W przypadku gdy zgłoszenie celne lub zgłoszenie uzupełniające w ramach odprawy scentralizowanej realizowanej zgodnie z ust. 1 jest dokonywane przez przedstawiciela pośredniego w rozumieniu przepisów celnych, deklarację importową składa podatnik, na rzecz którego jest składane zgłoszenie celne lub zgłoszenie uzupełniające.
+
+2. Deklaracja importowa jest składana naczelnikowi urzędu celno-skarbowego, za pomocą środków komunikacji elektronicznej, w terminie do 16. dnia miesiąca następującego po miesiącu, w którym powstał obowiązek podatkowy z tytułu importu towarów, niepóźniej jednak niż przed złożeniem deklaracji podatkowej. W przypadku gdy towary powinny być przedstawiane lub udostępniane do kontroli tylko w jednym urzędzie celno-skarbowym, podatnik może złożyć deklarację importową zbiorczą za okres miesięczny.
+
+2a. Deklaracja importowa zawiera dane podatnika oraz dane pozwalające na prawidłowe rozliczenie podatku, w szczególności podstawę opodatkowania i wysokość podatku należnego.
 
 3. Podatnik jest obowiązany w terminie, o którym mowa w ust. 2, do wpłacenia kwot podatku wykazanych w deklaracjach importowych, z zastrzeżeniem art. 33a.
 
 4. W przypadku, o którym mowa w ust. 1, przepisy art. 33 ust. 2a, 3, 6 i 7 stosuje się odpowiednio.
 
-5. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, wzór deklaracji importowej, wraz z objaśnieniami co do sposobu jej wypełnienia, miejsce i sposób składania deklaracji importowej oraz właściwość miejscową naczelnika urzędu celno-skarbowego, o którym mowa w ust. 1, uwzględniając:
+5. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, szczegółowy zakres danych, jakie powinna zawierać deklaracja importowa, wraz z objaśnieniami co do sposobu jej wypełnienia i niezbędnymi pouczeniami, miejsce i sposób jej składania oraz właściwość miejscową naczelnika urzędu celno-skarbowego, o którym mowa w ust. 2, uwzględniając:
 
 - **1)** zakres zadań wykonywanych przez naczelnika urzędu celno-skarbowego;
 - **2)** specyfikę odprawy scentralizowanej;
@@ -1558,7 +1550,7 @@ source: pdf
 
 1a. W przypadku gdy w decyzji, o której mowa w ust. 1, kwota podatku nie została określona w prawidłowej wysokości, naczelnik urzędu celno-skarbowego wydaje decyzję określającą różnicę między kwotą podatku w prawidłowej wysokości a kwotą podatku już określoną.
 
-2. Do należności podatkowych określonych zgodnie z art. 33 ust. 1, z wyjątkiem przypadków określonych w art. 33a, stosuje się odpowiednio przepisy celne dotyczące powiadamiania dłużnika o kwocie należności wynikających z długu celnego.
+2. Do należności podatkowych określonych zgodnie z art. 33 ust. 1, z wyjątkiem przypadków określonych w art. 33a i art. 138i, stosuje się odpowiednio przepisy celne dotyczące powiadamiania dłużnika o kwocie należności wynikających z długu celnego.
 
 3. Od decyzji, o których mowa w ust. 1 i 1a oraz art. 33 ust. 2–3, służy stronie odwołanie do dyrektora izby administracji skarbowej, za pośrednictwem naczelnika urzędu celno-skarbowego, który wydał decyzję.
 
@@ -1566,7 +1558,7 @@ source: pdf
 
 - **1)** art. 5, art. 18, art. 19, art. 22 ust. 1 zdanie pierwsze i drugie, ust. 2 i 3, ust. 4 zdanie pierwsze, ust. 6 i 7, art. 23 ust. 1–3, art. 27, art. 28 ust. 1–3 i ust. 4 zdanie pierwsze, art. 29, art. 44 i art. 55 unijnego kodeksu celnego oraz przepisy wydane na podstawie art. 20, art. 21, art. 24, art. 25, art. 31 i art. 32 unijnego kodeksu celnego;
 - **2)** art. 10a, art. 10b, art. 73c, art. 76, art. 77, art. 83, art. 84, art. 86, art. 88–90 i art. 90b–90e ustawy z dnia 19 marca 2004 r. – Prawo celne;
-- **3)** Ordynacji podatkowej, z tym że w zakresie działu IV tej ustawy stosuje się przepisy art. 138a § 4, art. 141–143, art. 168, art. 170, art. 215 § 1 oraz rozdziałów 2, 5, 6, 9 i 10, rozdziału 11 – z wyłączeniem art. 200, rozdziałów 16a i 21–23, a do odwołań stosuje się także przepisy art. 140 § 1, art. 162 § 1– 3, art. 163 § 2, art. 169, art. 208, art. 210 § 1 pkt 1–6 i 8 oraz § 2, art. 220, art. 221, art. 222, art. 223, art. 226–229, art. 232, art. 233 § 1 i 2, art. 234 oraz art. 234a tej ustawy.
+- **3)** Ordynacji podatkowej, z tym że w zakresie działu IV tej ustawy stosuje się przepisy art. 138a § 4, art. 141–143, art. 168, art. 170, art. 215 § 1 oraz rozdziałów 2, 5, 6, 9 i 10, rozdziału 11 – z wyłączeniem art. 200, rozdziałów 16a i 21–23, a do odwołań stosuje się także przepisy art. 140 § 1, art. 162 § 1–3, art. 163 § 2, art. 169, art. 208, art. 210 § 1 pkt 1–6 i 8 oraz § 2, art. 220, art. 221, art. 222, art. 223, art. 226–229, art. 232, art. 233 § 1 i 2, art. 234 oraz art. 234a tej ustawy.
 
 5. Czynności podjęte w postępowaniach, o których mowa w ust. 1, 1a i 3 oraz art. 33 ust. 2–3, na podstawie przepisów Ordynacji podatkowej, z wyjątkiem rozstrzygnięć, o których mowa w art. 163 § 2, art. 169 § 4, art. 179 § 2, art. 215 § 1, art. 228 § 1, art. 262 § 5, art. 263 § 1, art. 268 § 3 oraz art. 270a tej ustawy:
 
@@ -1581,15 +1573,13 @@ source: pdf
 
 1. Podatnik jest obowiązany zapłacić kwotę podatku określoną w decyzjach naczelnika urzędu celno-skarbowego, o których mowa w art. 33 ust. 2–3 oraz art. 34, w terminie 10 dni, licząc od dnia doręczenia tych decyzji.
 
-1a. W przypadku gdy kwota podatku należnego z tytułu importu towarów została określona w decyzjach, o których mowa w art. 33 ust. 2–3 oraz w art. 34, naczelnik urzędu skarbowego właściwy do poboru kwoty należności celnych przywozowych wynikających z długu celnego pobiera od niepobranej kwoty podatku odsetki z uwzględnieniem wysokości i zasad obowiązujących na potrzeby odsetek za zwłokę od zaległości podatkowych, z zastrzeżeniem ust. 1aa i 1ab, z tym że ich wysokość jest liczona od dnia następującego po dniu powstania obowiązku podatkowego do dnia powiadomienia o wysokości należności podatkowych. 1aa. W przypadku gdy kwota podatku została określona w decyzjach, o których mowa w art. 33 ust. 2–3, odsetki pobiera się w wysokości:
+1a. W przypadku gdy kwota podatku należnego z tytułu importu towarów została określona w decyzjach, o których mowa w art. 33 ust. 2–3 oraz w art. 34, <w związku z powstaniem długu celnego na podstawie art. 79 unijnego kodeksu celnego lub w wyniku kontroli,> naczelnik urzędu skarbowego właściwy do poboru kwoty należności celnych przywozowych wynikających z długu celnego pobiera od niepobranej kwoty podatku odsetki z uwzględnieniem wysokości i zasad obowiązujących na potrzeby odsetek za zwłokę od zaległości podatkowych, z zastrzeżeniem ust. 1aa i 1ab, z tym że ich wysokość jest liczona od dnia następującego po dniu powstania obowiązku podatkowego do dnia powiadomienia o wysokości należności podatkowych. 1aa. W przypadku gdy kwota podatku została określona w decyzjach, o których mowa w art. 33 ust. 2–3, odsetki pobiera się w wysokości: [1) 50 % stawki odsetek za zwłokę, o której mowa w art. 56 § 1 Ordynacji podatkowej, jeżeli zgłaszający:
 
-- **1)** 50 % stawki odsetek za zwłokę, o której mowa w art. 56 § 1 Ordynacji podatkowej, jeżeli zgłaszający:
-    - **a)** złoży wniosek, o którym mowa w art. 33 ust. 3, nie później niż w terminie 6 miesięcy od dnia przyjęcia zgłoszenia celnego lub przedstawienia rozliczenia zamknięcia, oraz
-    - **b)** uiści w terminie 10 dni od dnia powiadomienia niepobraną na podstawie zgłoszenia celnego lub rozliczenia zamknięcia kwotę podatku wraz z odsetkami;
-
+- **a)** złoży wniosek, o którym mowa w art. 33 ust. 3, niepóźniej niż w terminie 6 miesięcy od dnia przyjęcia zgłoszenia celnego lub przedstawienia rozliczenia zamknięcia, oraz
+- **b)** uiści w terminie 10 dni od dnia powiadomienia niepobraną na podstawie zgłoszenia celnego lub rozliczenia zamknięcia kwotę podatku wraz z odsetkami;]
 - **2)** 150 % stawki odsetek za zwłokę, o której mowa w art. 56 § 1 Ordynacji podatkowej, jeżeli w wyniku kontroli zgłoszenia celnego lub rozliczenia zamknięcia dokonanej z urzędu stwierdzono zaniżenie kwoty podatku w wysokości przekraczającej 25 % kwoty należnej i wyższej niż pięciokrotna wysokość minimalnego wynagrodzenia za pracę w rozumieniu ustawy z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę (Dz. U. z 2024 r. poz. 1773), obowiązującego w dniu następującym po dniu upływu terminu płatności należności. 1ab. W przypadku gdy kwota podatku została określona w decyzji, o której mowa w art. 34, odsetki pobiera się w wysokości 150 % stawki odsetek za zwłokę, o której mowa w art. 56 § 1 Ordynacji podatkowej.
 
-1b. Od kwoty podatku wynikającego z decyzji, o których mowa w art. 33 ust. 2–3 oraz w art. 34, niezapłaconej w terminie, pobiera się odsetki za zwłokę zgodnie z przepisami Ordynacji podatkowej.
+1b. Od kwoty podatku wynikającego z decyzji, o których mowa w art. 33 ust. 2– 3 oraz w art. 34, niezapłaconej w terminie, pobiera się odsetki za zwłokę zgodnie z przepisami Ordynacji podatkowej.
 
 2. (uchylony)
 
@@ -1613,7 +1603,7 @@ source: pdf
 
 **Art. 41.**
 
-1. Stawka podatku wynosi 22 %, z zastrzeżeniem ust. 2–12c, art. 83, art. 119 ust. 7, art. 120 ust. 2 i 3, art. 122 i art. 129 ust. 1.
+1. Stawka podatku wynosi 22 %, z zastrzeżeniem ust. 2–12c, art. 83, art. 119 ust. 7, art. 120 ust. 2 i 3, art. 122 [i art. 129 ust. 1] <, art. 129 ust. 1 i art. 138s>.
 
 2. Dla towarów i usług wymienionych w załączniku nr 3 do ustawy, innych niż klasyfikowane według Polskiej Klasyfikacji Wyrobów i Usług w grupowaniu usługi związane z wyżywieniem (PKWiU 56), stawka podatku wynosi 7 %, z zastrzeżeniem art. 114 ust. 1 i art. 138i ust. 4.
 
@@ -1621,13 +1611,13 @@ source: pdf
 
 3. W wewnątrzwspólnotowej dostawie towarów stawka podatku wynosi 0 %, z zastrzeżeniem art. 42.
 
-4. W eksporcie towarów, o którym mowa w art. 2 pkt 8 lit. a, stawka podatku wynosi 0 %.
+4. W eksporcie towarów stawka podatku wynosi 0 %.
 
-5. W eksporcie towarów, o którym mowa w art. 2 pkt 8 lit. a, dokonywanym przez rolników ryczałtowych stawka podatku wynosi 0 %, pod warunkiem prowadzenia przez podatnika ewidencji określonej w art. 109 ust. 3.
+5. W eksporcie towarów dokonywanym przez rolników ryczałtowych stawka podatku wynosi 0 %, pod warunkiem prowadzenia przez podatnika ewidencji określonej w art. 109 ust. 3.
 
-6. Stawkę podatku 0 % stosuje się w eksporcie towarów, o którym mowa w ust. 4 i 5, pod warunkiem że podatnik przed upływem terminu do złożenia deklaracji podatkowej za dany okres rozliczeniowy otrzymał dokument potwierdzający wywóz towaru poza terytorium Unii Europejskiej.
+6. Stawkę podatku 0 % stosuje się w eksporcie towarów, o którym mowa w ust. 4 i 5, pod warunkiem że podatnik przed upływem terminu do złożenia deklaracji podatkowej za dany okres rozliczeniowy posiada dowody, z których wynika, że w wyniku dostawy towary zostały wywiezione poza terytorium Unii Europejskiej.
 
-6a. Dokumentem, o którym mowa w ust. 6, jest w szczególności:
+6a. Dowodami, o których mowa w ust. 6, są dokumenty potwierdzone przez właściwe organy celne określone w przepisach celnych, w szczególności:
 
 - **1)** dokument w postaci elektronicznej otrzymany z systemu teleinformatycznego służącego do obsługi zgłoszeń wywozowych albo potwierdzony przez właściwy organ celny wydruk tego dokumentu;
 - **2)** dokument w postaci elektronicznej pochodzący z systemu teleinformatycznego służącego do obsługi zgłoszeń wywozowych, otrzymany poza tym systemem, jeżeli zapewniona jest jego autentyczność;
@@ -1635,19 +1625,30 @@ source: pdf
 
 6b. W przypadku wywozu, o którym mowa w art. 140 ust. 2 rozporządzenia 2015/2446, dokumentem, o którym mowa w ust. 6, jest zaświadczenie, o którym mowa w art. 68b ustawy z dnia 19 marca 2004 r. – Prawo celne.
 
-7. Jeżeli warunek, o którym mowa w ust. 6, nie został spełniony, podatnik nie wykazuje tej dostawy w ewidencji, o której mowa w art. 109 ust. 3, za dany okres rozliczeniowy, lecz w okresie następnym, stosując stawkę podatku 0 %, pod warunkiem otrzymania dokumentu wymienionego w ust. 6 przed upływem terminu do złożenia deklaracji podatkowej za ten następny okres. W przypadku nieotrzymania tego dokumentu w terminie określonym w zdaniu poprzednim mają zastosowanie stawki właściwe dla dostawy tego towaru na terytorium kraju.
+6c. Dowodami, o których mowa w ust. 6, mogą być również:
 
-8. Przepis ust. 7 stosuje się w przypadku, gdy podatnik posiada dokument celny potwierdzający procedurę wywozu.
+- **1)** dokument przewozowy otrzymany od przewoźnika lub spedytora odpowiedzialnego za wywóz towarów z terytorium kraju, z którego wynika, że towary zostały dostarczone do miejsca ich przeznaczenia poza terytorium Unii Europejskiej, w tym dokument otrzymany w systemie elektronicznym tego przewoźnika lub spedytora;
+- **2)** dokument potwierdzający dostarczenie przesyłki do miejsca jej przeznaczenia poza terytorium Unii Europejskiej przez operatora pocztowego w rozumieniu art. 3 pkt 12 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2026 r. poz. 558), w tym dokument otrzymany w systemie elektronicznym tego operatora;
+- **3)** dokument wydany przez administrację celną państwa spoza terytorium Unii Europejskiej, potwierdzający przywóz i odprawę celną towarów w tym państwie, lub jego kopia, oraz pisemne oświadczenie nabywcy towarów, że towary zostały dostarczone do miejsca ich przeznaczenia poza terytorium Unii Europejskiej.
 
-9. Otrzymanie przez podatnika dokumentu potwierdzającego wywóz towaru poza terytorium Unii Europejskiej w terminie późniejszym niż określony w ust. 6 i 7 upoważnia podatnika do dokonania korekty podatku należnego w rozliczeniu za okres rozliczeniowy, w którym podatnik otrzymał ten dokument.
+7. Jeżeli warunek, o którym mowa w ust. 6, nie został spełniony, podatnik nie wykazuje tej dostawy w ewidencji, o której mowa w art. 109 ust. 3, za dany okres rozliczeniowy, lecz w okresie następnym, stosując stawkę podatku 0 %, pod warunkiem posiadania dowodów, o których mowa w ust. 6, przed upływem terminu do złożenia deklaracji podatkowej za ten następny okres.
 
-9a. Jeżeli podatnik otrzymał całość lub część zapłaty przed dokonaniem dostawy towarów, stawkę podatku 0 % w eksporcie towarów stosuje się w odniesieniu do otrzymanej zapłaty, pod warunkiem że wywóz towarów nastąpi w terminie 6 miesięcy, licząc od końca miesiąca, w którym podatnik otrzymał tę zapłatę, oraz podatnik w tym terminie otrzymał dokument, o którym mowa w ust. 6. Przepisy ust. 7, 9 i 11 stosuje się odpowiednio.
+7a. W przypadku gdy podatnik nie posiadał dowodów, o których mowa w ust. 6, w terminie, o którym mowa w ust. 7, do dostawy towaru stosuje się stawki właściwe dla dostawy tego towaru na terytorium kraju.
+
+8. (uchylony)
+
+9. W przypadku gdy podatnik otrzymał dowody, o których mowa w ust. 6, w terminie późniejszym niż określony w ust. 6 i 7, może dokonać korekty podatku należnego w rozliczeniu za okres rozliczeniowy, w którym otrzymał te dowody.
+
+9a. Jeżeli podatnik otrzymał całość lub część zapłaty przed dokonaniem eksportu towarów, o którym mowa w ust. 4 i 5, stawkę podatku 0 % stosuje się w odniesieniu do otrzymanej zapłaty, pod warunkiem że:
+
+- **1)** wywóz towarów nastąpi w terminie 6 miesięcy, licząc od końca miesiąca, w którym podatnik otrzymał tę zapłatę, oraz
+- **2)** podatnik w terminie, o którym mowa w pkt 1, posiadał dowody, o których mowa w ust. 6, przy czym przepisy ust. 7, 7a i 9 stosuje się odpowiednio.
 
 9b. Przepis ust. 9a stosuje się również, jeżeli wywóz towarów nastąpi w terminie późniejszym niż określony w ust. 9a, pod warunkiem że wywóz towarów w tym późniejszym terminie jest uzasadniony specyfiką realizacji tego rodzaju dostaw potwierdzoną warunkami dostawy, w których określono termin wywozu towarów.
 
 10. (uchylony)
 
-11. Przepisy ust. 4 i 5 stosuje się odpowiednio w eksporcie towarów, o którym mowa w art. 2 pkt 8 lit. b, jeżeli podatnik przed upływem terminu do złożenia deklaracji podatkowej za okres rozliczeniowy, w którym dokonał dostawy towarów, otrzymał dokument, o którym mowa w ust. 6, z którego wynika tożsamość towaru będącego przedmiotem dostawy i wywozu. Przepisy ust. 7 i 9 stosuje się odpowiednio.
+11. (uchylony)
 
 12. Stawkę podatku, o której mowa w ust. 2, stosuje się do:
 
@@ -1656,7 +1657,7 @@ source: pdf
     - **a)** obiektów budownictwa mieszkaniowego lub ich części, z wyłączeniem lokali użytkowych,
     - **b)** lokali mieszkalnych w budynkach niemieszkalnych sklasyfikowanych w Polskiej Klasyfikacji Obiektów Budowlanych w dziale 12 – w zakresie, w jakim wymienione roboty nie są objęte tą stawką na podstawie pkt 1.
 
-12a. Przez budownictwo objęte społecznym programem mieszkaniowym rozumie się obiekty budownictwa mieszkaniowego lub ich części, z wyłączeniem lokali użytkowych, lokale mieszkalne w budynkach niemieszkalnych sklasyfikowanych w Polskiej Klasyfikacji Obiektów Budowlanych w dziale 12, oraz obiekty sklasyfikowane w Polskiej Klasyfikacji Obiektów Budowlanych w klasie ex 1264 – wyłącznie budynki instytucji ochrony zdrowia świadczących usługi zakwaterowania z opieką lekarską i pielęgniarską, zwłaszcza dla ludzi starszych i niepełnosprawnych, a także mikroinstalację, o której mowa w art. 2 pkt 19 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii (Dz. U. z 2024 r. poz. 1361, 1847 i 1881 oraz z 2025 r. poz. 303), funkcjonalnie z nimi związaną, z zastrzeżeniem ust. 12b.
+12a. Przez budownictwo objęte społecznym programem mieszkaniowym rozumie się obiekty budownictwa mieszkaniowego lub ich części, z wyłączeniem lokali użytkowych, lokale mieszkalne w budynkach niemieszkalnych sklasyfikowanych w Polskiej Klasyfikacji Obiektów Budowlanych w dziale 12, oraz obiekty sklasyfikowane w Polskiej Klasyfikacji Obiektów Budowlanych w klasie ex 1264 – wyłącznie budynki instytucji ochrony zdrowia świadczących usługi zakwaterowania z opieką lekarską i pielęgniarską, zwłaszcza dla ludzi starszych i niepełnosprawnych, a także mikroinstalację, o której mowa w art. 2 pkt 19 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii (Dz. U. z 2026 r. poz. 68, 516, 900 i 912), funkcjonalnie z nimi związaną, z zastrzeżeniem ust. 12b.
 
 12b. Do budownictwa objętego społecznym programem mieszkaniowym określonego w ust. 12a nie zalicza się:
 
@@ -1690,7 +1691,7 @@ source: pdf
 
 - **1)** dostaw energii elektrycznej, cieplnej lub chłodniczej oraz gazu przewodowego,
 - **2)** świadczenia usług telekomunikacyjnych,
-- **3)** świadczenia usług wymienionych w poz. 24–37, 50 i 51 załącznika nr 3 do ustawy – dla których wystawiono fakturę, a po wystawieniu tej faktury uległa zmianie stawka podatku w odniesieniu do okresów, do których odnoszą się płatności lub rozliczenia objęte tą fakturą, może być stosowana stawka podatku obowiązująca przed dniem zmiany stawki podatku, pod warunkiem że w pierwszej fakturze wystawianej po dniu zmiany stawki podatku, nie później jednak niż w ciągu 12 miesięcy od dnia zmiany stawki podatku, uwzględniona zostanie korekta rozliczenia objętego fakturą wystawioną przed dniem zmiany stawki podatku.
+- **3)** świadczenia usług wymienionych w poz. 24–37, 50 i 51 załącznika nr 3 do ustawy – dla których wystawiono fakturę, a po wystawieniu tej faktury uległa zmianie stawka podatku w odniesieniu do okresów, do których odnoszą się płatności lub rozliczenia objęte tą fakturą, może być stosowana stawka podatku obowiązująca przed dniem zmiany stawki podatku, pod warunkiem że w pierwszej fakturze wystawianej po dniu zmiany stawki podatku, niepóźniej jednak niż w ciągu 12 miesięcy od dnia zmiany stawki podatku, uwzględniona zostanie korekta rozliczenia objętego fakturą wystawioną przed dniem zmiany stawki podatku.
 
 14f. Zmiana stawki podatku w odniesieniu do czynności, która zostanie wykonana w dniu zmiany stawki podatku lub po tym dniu, w związku z którą otrzymano całość lub część zapłaty, nie powoduje zmiany wysokości opodatkowania zapłaty otrzymanej przed dniem zmiany stawki podatku.
 
@@ -1699,7 +1700,7 @@ source: pdf
 14h. W przypadku:
 
 - **1)** opodatkowania podatkiem czynności uprzednio zwolnionych od podatku,
-- **2)** zwolnienia od podatku czynności uprzednio opodatkowanych podatkiem – przepisy ust. 14a–14g stosuje się odpowiednio.
+- **2)** zwolnienia od podatku czynności uprzednio opodatkowanych podatkiem – przepisy ust. 14a–14g stosuje się odpowiednio. <14i. Do różnicy w wartości kaucji, o której mowa w art. 29a ust. 12c, stosuje się stawkę podatku właściwą dla produktu w opakowaniu objętym systemem kaucyjnym, obowiązującą na ostatni dzień roku, w rozliczeniu za który dokonuje się opodatkowania.>
 
 15. (uchylony)
 
@@ -1806,11 +1807,11 @@ source: pdf
 
 - **1)** podatnika posiadającego numer identyfikacji podatkowej;
 - **2)** podmiotu innego niż wymieniony w pkt 1, dokonującego lub zamierzającego dokonywać czynności, o których mowa w art. 42a;
-- **3)** zamawiającego w rozumieniu ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2024 r. poz. 1320 oraz z 2025 r. poz. 620) – w zakresie mającym wpływ na sposób obliczenia ceny w związku z udzielanym zamówieniem publicznym;
-- **4)** podmiotu publicznego w rozumieniu ustawy z dnia 19 grudnia 2008 r. o partnerstwie publiczno-prywatnym (Dz. U. z 2023 r. poz. 1637) – w zakresie mającym wpływ na sposób obliczenia wynagrodzenia w związku z zawieraną umową o partnerstwie publiczno-prywatnym;
-- **5)** zamawiającego w rozumieniu ustawy z dnia 21 października 2016 r. o umowie koncesji na roboty budowlane lub usługi (Dz. U. z 2023 r. poz. 140 oraz z 2025 r. poz. 620) – w zakresie mającym wpływ na sposób obliczenia wynagrodzenia koncesjonariusza wraz z ewentualną płatnością od zamawiającego w związku z zawieraną umową koncesji na roboty budowlane lub usługi.
+- **3)** zamawiającego w rozumieniu ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2026 r. poz. 793) – w zakresie mającym wpływ na sposób obliczenia ceny w związku z udzielanym zamówieniem publicznym;
+- **4)** podmiotu publicznego w rozumieniu ustawy z dnia 19 grudnia 2008 r. o partnerstwie publiczno-prywatnym (Dz. U. z 2023 r. poz. 1637 oraz z 2026 r. poz. 426) – w zakresie mającym wpływ na sposób obliczenia wynagrodzenia w związku z zawieraną umową o partnerstwie publiczno-prywatnym;
+- **5)** zamawiającego w rozumieniu ustawy z dnia 21 października 2016 r. o umowie koncesji na roboty budowlane lub usługi (Dz. U. z 2025 r. poz. 1688) – w zakresie mającym wpływ na sposób obliczenia wynagrodzenia koncesjonariusza wraz z ewentualną płatnością od zamawiającego w związku z zawieraną umową koncesji na roboty budowlane lub usługi.
 
-1a. Do złożenia wniosku o wydanie WIS jest uprawniony wnioskodawca, o którym mowa w ust. 1, posiadający konto w e-Urzędzie Skarbowym, na którym został podany aktualny adres poczty elektronicznej lub numer telefonu w celu, o którym mowa w art. 35e ust. 8 ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej (Dz. U. z 2023 r. poz. 615, z późn. zm. ).
+1a. Do złożenia wniosku o wydanie WIS jest uprawniony wnioskodawca, o którym mowa w ust. 1, posiadający konto w e-Urzędzie Skarbowym, na którym został podany aktualny adres poczty elektronicznej lub numer telefonu w celu, o którym mowa w art. 35e ust. 8 ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej (Dz. U. z 2025 r. poz. 1131, z późn. zm. ).
 
 1b. Wymóg podania aktualnego adresu poczty elektronicznej lub numeru telefonu na koncie w e-Urzędzie Skarbowym dotyczy również wnioskodawcy, o którym mowa w ust. 1, posiadającego siedzibę, stałe miejsce zamieszkania lub zwykłe miejsce pobytu na terytorium kraju, jeżeli działa przez pełnomocnika lub przedstawiciela.
 
@@ -1864,7 +1865,7 @@ source: pdf
 
 2b. W przypadku zmiany WIS z powodu wystąpienia przesłanek, o których mowa w art. 42h ust. 3 pkt 4, i zastosowania się przez podmiot, na rzecz którego została ona wydana, do zmienionej WIS od dnia następującego po dniu, w którym WIS została doręczona, do dnia doręczenia decyzji o zmianie WIS, przepisy art. 14k–14m Ordynacji podatkowej stosuje się odpowiednio.
 
-2c. W przypadku uchylenia WIS z powodu wystąpienia przesłanek, o których mowa w art. 42h ust. 3 pkt 5 i 6, i zastosowania się przez podmiot, na rzecz którego została ona wydana, do uchylonej WIS od dnia następującego po dniu, w którym WIS została doręczona, do dnia doręczenia decyzji o uchyleniu WIS, przepisy art. 14k–14m Ordynacji podatkowej stosuje się odpowiednio.
+2c. W przypadku uchylenia WIS z powodu wystąpienia przesłanek, o których mowa w art. 42h ust. 3 pkt 5 i 6, i zastosowania się przez podmiot, na rzecz którego została ona wydana, do uchylonej WIS od dnia następującego po dniu, w którym WIS została doręczona, do dnia doręczenia decyzji o uchyleniu WIS, przepisy art. 14k– 14m Ordynacji podatkowej stosuje się odpowiednio.
 
 2d. W przypadku uchylenia WIS oraz wydania WIS w postępowaniu odwoławczym albo na podstawie prawomocnego orzeczenia sądu przepisy ust. 2b i 2c stosuje się odpowiednio.
 
@@ -1889,7 +1890,7 @@ source: pdf
 
 3. Opłata, o której mowa w ust. 1, pobierana za badania lub analizy wykonywane przez laboratoria jednostek organizacyjnych Krajowej Administracji Skarbowej stanowi dochód budżetu państwa i jest uiszczana na rachunek bankowy Krajowej Informacji Skarbowej.
 
-4. Na wezwanie organu wydającego WIS wnioskodawca jest obowiązany, w terminie określonym w wezwaniu, nie krótszym niż 7 dni, do uiszczenia zaliczki na pokrycie opłaty, o której mowa w ust. 1. W przypadku nieuiszczenia zaliczki w terminie określonym w wezwaniu organ wydający WIS wydaje postanowienie o pozostawieniu wniosku o wydanie WIS bez rozpatrzenia, na które służy zażalenie.
+4. Na wezwanie organu wydającego WIS wnioskodawca jest obowiązany, w terminie określonym w wezwaniu, niekrótszym niż 7 dni, do uiszczenia zaliczki na pokrycie opłaty, o której mowa w ust. 1. W przypadku nieuiszczenia zaliczki w terminie określonym w wezwaniu organ wydający WIS wydaje postanowienie o pozostawieniu wniosku o wydanie WIS bez rozpatrzenia, na które służy zażalenie.
 
 5. Wysokość opłaty, o której mowa w ust. 1, i termin jej uiszczenia są określane przez organ wydający WIS w drodze postanowienia, na które przysługuje zażalenie.
 
@@ -1901,7 +1902,7 @@ source: pdf
 
 **Art. 42g.**
 
-1. WIS wydaje się bez zbędnej zwłoki, jednak nie później niż w terminie 3 miesięcy od dnia otrzymania wniosku o wydanie WIS. Do tego terminu nie wlicza się terminów i okresów, o których mowa w art. 139 § 4 Ordynacji podatkowej, oraz dni, w których wystąpiła awaria e-Urzędu Skarbowego, w przypadku, o którym mowa w art. 35e ust. 4a ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej.
+1. WIS wydaje się bez zbędnej zwłoki, jednak niepóźniej niż w terminie 3 miesięcy od dnia otrzymania wniosku o wydanie WIS. Do tego terminu nie wlicza się terminów i okresów, o których mowa w art. 139 § 4 Ordynacji podatkowej, oraz dni, w których wystąpiła awaria e-Urzędu Skarbowego, w przypadku, o którym mowa w art. 35e ust. 4a ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej.
 
 2. W sprawach dotyczących WIS stosuje się odpowiednio przepisy działu IV Ordynacji podatkowej, z wyłączeniem rozdziałów 17, 18, 19 i 20.
 
@@ -1983,7 +1984,7 @@ source: pdf
     - **a)** w stosunku do tych obiektów nie przysługiwało dokonującemu ich dostawy prawo do obniżenia kwoty podatku należnego o kwotę podatku naliczonego,
     - **b)** dokonujący ich dostawy nie ponosił wydatków na ich ulepszenie, w stosunku do których miał prawo do obniżenia kwoty podatku należnego o kwotę podatku naliczonego, a jeżeli ponosił takie wydatki, to były one niższe niż 30 % wartości początkowej tych obiektów;
 
-- **11)** czynności wykonywane na rzecz członków spółdzielni, którym przysługują spółdzielcze prawa do lokali mieszkalnych, członków spółdzielni będących właścicielami lokali mieszkalnych lub na rzecz właścicieli lokali mieszkalnych niebędących członkami spółdzielni, za które są pobierane opłaty, zgodnie z art. 4 ust. 1, 2, 4 i 5 ustawy z dnia 15 grudnia 2000 r. o spółdzielniach mieszkaniowych (Dz. U. z 2024 r. poz. 558);
+- **11)** czynności wykonywane na rzecz członków spółdzielni, którym przysługują spółdzielcze prawa do lokali mieszkalnych, członków spółdzielni będących właścicielami lokali mieszkalnych lub na rzecz właścicieli lokali mieszkalnych niebędących członkami spółdzielni, za które są pobierane opłaty, zgodnie z art. 4 ust. 1, 2, 4 i 5 ustawy z dnia 15 grudnia 2000 r. o spółdzielniach mieszkaniowych (Dz. U. z 2026 r. poz. 889);
 - **12)** usługi zarządzania:
     - **a)** funduszami inwestycyjnymi, alternatywnymi funduszami inwestycyjnymi i zbiorczymi portfelami papierów wartościowych – w rozumieniu przepisów o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi,
     - **b)** portfelami inwestycyjnymi funduszy inwestycyjnych i alternatywnych funduszy inwestycyjnych, o których mowa w lit. a, lub ich częścią,
@@ -1991,7 +1992,7 @@ source: pdf
     - **d)** otwartymi funduszami emerytalnymi oraz dobrowolnymi funduszami emerytalnymi w rozumieniu przepisów o organizacji i funkcjonowaniu funduszy emerytalnych, a także Funduszem Gwarancyjnym utworzonym na podstawie tych przepisów,
     - **e)** pracowniczymi programami emerytalnymi w rozumieniu przepisów o pracowniczych programach emerytalnych,
     - **f)** obowiązkowym systemem rekompensat oraz funduszem rozliczeniowym utworzonymi na podstawie przepisów prawa o publicznym obrocie papierami wartościowymi, a także innymi środkami i funduszami, które są gromadzone lub tworzone w celu zabezpieczenia prawidłowego rozliczenia transakcji zawartych w obrocie na rynku regulowanym w rozumieniu tych przepisów albo w obrocie na giełdach towarowych w rozumieniu przepisów o giełdach towarowych, przez CCP, agenta rozrachunkowego lub izbę rozliczeniową w rozumieniu przepisów o ostateczności rozrachunku w systemach płatności i systemach rozrachunku papierów wartościowych oraz zasadach nadzoru nad tymi systemami,
-    - **g)** pracowniczymi planami kapitałowymi, w rozumieniu ustawy z dnia 4 października 2018 r. o pracowniczych planach kapitałowych (Dz. U. z 2024 r. poz. 427);
+    - **g)** pracowniczymi planami kapitałowymi, w rozumieniu ustawy z dnia 4 października 2018 r. o pracowniczych planach kapitałowych (Dz. U. z 2026 r. poz. 192 i 989);
 
 - **13)** udzielanie licencji lub upoważnienie do korzystania z licencji oraz przeniesienie autorskiego prawa majątkowego w rozumieniu przepisów prawa autorskiego – w odniesieniu do programu komputerowego – bez pobrania należności na rzecz placówek oświatowych, o których mowa w ust. 9;
 - **14)** świadczenie usług przez techników dentystycznych w ramach wykonywania ich zawodu, jak również dostawę protez dentystycznych lub sztucznych zębów przez dentystów oraz techników dentystycznych;
@@ -2003,7 +2004,9 @@ source: pdf
 - **19)** usługi w zakresie opieki medycznej, służące profilaktyce, zachowaniu, ratowaniu, przywracaniu i poprawie zdrowia, świadczone w ramach wykonywania zawodów:
     - **a)** lekarza i lekarza dentysty,
     - **b)** pielęgniarki i położnej,
-    - **c)** medycznych, o których mowa w art. 2 ust. 1 pkt 2 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2025 r. poz. 450, 620 i 637),
+    - **c)** medycznych, o których mowa w art. 2 ust. 1 pkt 2 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2026 r. poz. 156 i
+
+- **972)** ,
     - **d)** psychologa;
 
 - **19a)** świadczenie usług, o których mowa w pkt 18 i 19, jeżeli usługi te zostały nabyte przez podatnika we własnym imieniu ale na rzecz osoby trzeciej od podmiotów, o których mowa w pkt 18 i 19;
@@ -2017,8 +2020,10 @@ source: pdf
     - **e)** specjalistyczne ośrodki wsparcia dla osób doznających przemocy domowej;
 
 - **23)** usługi opieki nad osobami niepełnosprawnymi, przewlekle chorymi lub osobami w podeszłym wieku, świadczone w miejscu ich zamieszkania przez podmioty inne niż wymienione w pkt 22, oraz dostawę towarów ściśle z tymi usługami związaną;
-- **24)** usługi w zakresie opieki nad dziećmi i młodzieżą oraz dostawę towarów i świadczenie usług ściśle z tymi usługami związane, wykonywane: zm. ),
-    - **a)** w formach i na zasadach określonych w przepisach o pomocy społecznej, w przepisach o systemie oświaty oraz w przepisach ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2024 r. poz. 737, z późn.
+- **24)** usługi w zakresie opieki nad dziećmi i młodzieżą oraz dostawę towarów i świadczenie usług ściśle z tymi usługami związane, wykonywane:
+    - **a)** w formach i na zasadach określonych w przepisach o pomocy społecznej, w przepisach o systemie oświaty oraz w przepisach ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2026 r. poz. 820, 904, 982, 1036 i
+
+- **1123)** ,
     - **b)** przez podmioty sprawujące opiekę nad dziećmi w wieku do 3 lat;
 
 - **25)** usługi w zakresie obowiązkowych ubezpieczeń społecznych;
@@ -2058,8 +2063,7 @@ source: pdf
     - **d)** działalności agencji informacyjnych;
 
 - **35)** zapewnienie personelu przez kościoły i związki wyznaniowe, o których mowa w pkt 31 lit. a, lub instytucje filozoficzne dla działalności, o której mowa w pkt 18, 22, 24, 26 i 28–30, w celu zapewnienia opieki duchowej;
-- **36)** usługi w zakresie wynajmowania lub wydzierżawiania nieruchomości o charakterze mieszkalnym lub części nieruchomości, na własny rachunek, wyłącznie na cele mieszkaniowe lub na rzecz społecznych agencji najmu, o których mowa w art. 22a ust. 1 ustawy z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa (Dz. U. z 2024 r. poz. 1440 i
-- **1635)** ;
+- **36)** usługi w zakresie wynajmowania lub wydzierżawiania nieruchomości o charakterze mieszkalnym lub części nieruchomości, na własny rachunek, wyłącznie na cele mieszkaniowe lub na rzecz społecznych agencji najmu, o których mowa w art. 22a ust. 1 ustawy z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa (Dz. U. z 2025 r. poz. 1273 oraz z 2026 r. poz. 39 i 986);
 - **37)** usługi ubezpieczeniowe, usługi reasekuracyjne i usługi pośrednictwa w świadczeniu usług ubezpieczeniowych i reasekuracyjnych, a także usługi świadczone przez ubezpieczającego w zakresie zawieranych przez niego umów ubezpieczenia na cudzy rachunek, z wyłączeniem zbywania praw nabytych w związku z wykonywaniem umów ubezpieczenia i umów reasekuracji;
 - **38)** usługi udzielania kredytów lub pożyczek pieniężnych oraz usługi pośrednictwa w świadczeniu usług udzielania kredytów lub pożyczek pieniężnych, a także zarządzanie kredytami lub pożyczkami pieniężnymi przez kredytodawcę lub pożyczkodawcę;
 - **39)** usługi w zakresie udzielania poręczeń, gwarancji i wszelkich innych zabezpieczeń transakcji finansowych i ubezpieczeniowych oraz usługi pośrednictwa w świadczeniu tych usług, a także zarządzanie gwarancjami kredytowymi przez kredytodawcę lub pożyczkodawcę;
@@ -2068,11 +2072,11 @@ source: pdf
     - **a)** spółkach,
     - **b)** innych niż spółki podmiotach, jeżeli mają one osobowość prawną – z wyłączeniem usług przechowywania tych udziałów i zarządzania nimi;
 
-- **41)** usługi, których przedmiotem są instrumenty finansowe, o których mowa w ustawie z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi (Dz. U. z 2024 r. poz. 722 i 1863 oraz z 2025 r. poz. 146), z wyłączeniem przechowywania tych instrumentów i zarządzania nimi, oraz usługi pośrednictwa w tym zakresie.
+- **41)** usługi, których przedmiotem są instrumenty finansowe, o których mowa w ustawie z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi (Dz. U. z 2024 r. poz. 722, z późn. zm. ), z wyłączeniem przechowywania tych instrumentów i zarządzania nimi, oraz usługi pośrednictwa w tym zakresie.
 
 2. (uchylony)
 
-3. Rolnik ryczałtowy dokonujący dostawy produktów rolnych lub świadczący usługi rolnicze, które są zwolnione od podatku na podstawie ust. 1 pkt 3, może zrezygnować z tego zwolnienia pod warunkiem dokonania zgłoszenia rejestracyjnego, o którym mowa w art. 96 ust. 1 i 2.
+3. Rolnik ryczałtowy dokonujący dostawy produktów rolnych lub świadczący usługi rolnicze, które są zwolnione od podatku na podstawie ust. 1 pkt 3, może zrezygnować z tego zwolnienia pod warunkiem dokonania zgłoszenia rejestracyjnego, o którym mowa w art. 96 ust. 1 [i 2].
 
 4. (uchylony)
 
@@ -2157,9 +2161,9 @@ source: pdf
 - **1)** jest zarejestrowany jako podatnik VAT czynny;
 - **2)** złoży naczelnikowi urzędu skarbowego pisemne zawiadomienie o wyborze opodatkowania tych usług przed początkiem okresu rozliczeniowego, od którego rezygnuje ze zwolnienia.
 
-23. Podatnik, o którym mowa w ust. 22, może, nie wcześniej niż po upływie 2 lat, licząc od początku okresu rozliczeniowego, od którego wybrał opodatkowanie usług, o których mowa w ust. 1 pkt 7, 12 i 38–41, ponownie skorzystać ze zwolnienia od podatku tych usług, pod warunkiem złożenia naczelnikowi urzędu skarbowego pisemnego zawiadomienia o rezygnacji z opodatkowania, przed początkiem okresu rozliczeniowego, od którego ponownie będzie korzystał ze zwolnienia.
+23. Podatnik, o którym mowa w ust. 22, może, niewcześniej niż po upływie 2 lat, licząc od początku okresu rozliczeniowego, od którego wybrał opodatkowanie usług, o których mowa w ust. 1 pkt 7, 12 i 38–41, ponownie skorzystać ze zwolnienia od podatku tych usług, pod warunkiem złożenia naczelnikowi urzędu skarbowego pisemnego zawiadomienia o rezygnacji z opodatkowania, przed początkiem okresu rozliczeniowego, od którego ponownie będzie korzystał ze zwolnienia.
 
-24. Podatnik, który zrezygnował z opodatkowania zgodnie z ust. 23, może ponownie wybrać opodatkowanie zgodnie z ust. 22, nie wcześniej niż po upływie 2 lat, licząc od początku okresu rozliczeniowego, od którego ponownie korzysta ze zwolnienia.
+24. Podatnik, który zrezygnował z opodatkowania zgodnie z ust. 23, może ponownie wybrać opodatkowanie zgodnie z ust. 22, niewcześniej niż po upływie 2 lat, licząc od początku okresu rozliczeniowego, od którego ponownie korzysta ze zwolnienia.
 
 **Art. 44.** Zwalnia się od podatku wewnątrzwspólnotowe nabycie:
 
@@ -2185,7 +2189,7 @@ source: pdf
     - **a)** siły zbrojne Państw-Stron Traktatu Północnoatlantyckiego innych niż Rzeczpospolita Polska do użytku własnego takich sił lub towarzyszącego im personelu cywilnego lub też w celu zaopatrzenia ich mes lub kantyn, jeżeli siły te biorą udział we wspólnych działaniach obronnych,
     - **b)** siły zbrojne państw członkowskich innych niż Rzeczpospolita Polska do użytku własnego takich sił lub towarzyszącego im personelu cywilnego lub też w celu zaopatrzenia ich mes lub kantyn, jeżeli siły te biorą udział w działaniach obronnych prowadzonych w celu realizacji działania Unii Europejskiej w ramach wspólnej polityki bezpieczeństwa i obrony;
 
-- **10)** gazu w systemie gazowym lub gazu wprowadzanego do systemu gazowego lub sieci gazociągów kopalnianych ze statków przewożących gaz, a także energii elektrycznej w systemie elektroenergetycznym, energii cieplnej lub chłodniczej przez sieci dystrybucji energii cieplnej lub chłodniczej;
+- **10)** gazu w systemie gazowym lub gazu wprowadzanego do systemu gazowego lub sieci gazociągów kopalnianych ze statków przewożących gaz, a także energii elektrycznej [w systemie elektroenergetycznym], energii cieplnej lub chłodniczej przez sieci dystrybucji energii cieplnej lub chłodniczej;
 - **11)** towarów, z wyjątkiem towarów podlegających opodatkowaniu podatkiem akcyzowym, w przesyłkach o wartości rzeczywistej nieprzekraczającej wyrażonej w złotych kwoty odpowiadającej równowartości 150 euro, pod warunkiem że:
     - **a)** podatek albo podatek od wartości dodanej należny z tytułu sprzedaży na odległość towarów importowanych ma zostać zadeklarowany w procedurze szczególnej, o której mowa w dziale XII w rozdziale 9, albo na zasadach odpowiadających tym regulacjom,
     - **b)** w momencie importu towaru przekazano organowi celnemu ważny numer identyfikacyjny VAT, nadany zgodnie z art. 138e ust. 7 pkt 1 i 2 albo na zasadach odpowiadających tym regulacjom.
@@ -2228,7 +2232,7 @@ source: pdf
 
 6. Zwolnienie od podatku, o którym mowa w ust. 1, stosuje się także:
 
-- **1)** do importu rzeczy osobistego użytku osoby fizycznej, która miała miejsce zamieszkania na terytorium państwa trzeciego przez okres krótszy niż 12 miesięcy, ale nie krótszy niż 6 miesięcy, jeżeli osoba ta uprawdopodobni, że nie miała wpływu na skrócenie okresu tego zamieszkania;
+- **1)** do importu rzeczy osobistego użytku osoby fizycznej, która miała miejsce zamieszkania na terytorium państwa trzeciego przez okres krótszy niż 12 miesięcy, ale niekrótszy niż 6 miesięcy, jeżeli osoba ta uprawdopodobni, że nie miała wpływu na skrócenie okresu tego zamieszkania;
 - **2)** w przypadku gdy osoba, o której mowa w ust. 1, nie zachowała terminu określonego w ust. 3, jeżeli osoba ta uprawdopodobni, że uchybienie nastąpiło bez jej winy.
 
 **Art. 48.**
@@ -2244,7 +2248,7 @@ source: pdf
 
 4. Towary, o których mowa w ust. 1 i 2, podlegają zwolnieniu od podatku, jeżeli zostały zgłoszone do procedury dopuszczenia do obrotu przed upływem 4 miesięcy od dnia zawarcia związku małżeńskiego przez osobę uprawnioną do zwolnienia od podatku i jeżeli osoba ta przedstawiła dokument potwierdzający zawarcie związku małżeńskiego.
 
-5. Zwolnienie od podatku stosuje się także do towarów zgłoszonych do procedury dopuszczenia do obrotu przez osobę uprawnioną do korzystania ze zwolnienia przed ustalonym dniem zawarcia związku małżeńskiego, nie wcześniej jednak niż 2 miesiące przed tym dniem, jeżeli zostanie złożone zabezpieczenie w celu zagwarantowania pokrycia kwoty podatku.
+5. Zwolnienie od podatku stosuje się także do towarów zgłoszonych do procedury dopuszczenia do obrotu przez osobę uprawnioną do korzystania ze zwolnienia przed ustalonym dniem zawarcia związku małżeńskiego, niewcześniej jednak niż 2 miesiące przed tym dniem, jeżeli zostanie złożone zabezpieczenie w celu zagwarantowania pokrycia kwoty podatku.
 
 6. Towary, o których mowa w ust. 1 i 2, przez 12 miesięcy od dnia zgłoszenia do procedury dopuszczenia do obrotu nie mogą zostać oddane jako zabezpieczenie, sprzedane, wynajęte, użyczone, wydzierżawione lub w inny sposób odstąpione odpłatnie lub nieodpłatnie bez uprzedniego poinformowania o tym organu celnego.
 
@@ -2282,7 +2286,7 @@ source: pdf
 
 **Art. 52.**
 
-1. Zwalnia się od podatku import, z zastrzeżeniem ust. 2, towarów umieszczonych w przesyłce wysyłanej z terytorium państwa trzeciego przez osobę fizyczną i przeznaczonej dla osoby fizycznej przebywającej na terytorium kraju, jeżeli łącznie są spełnione następujące warunki:
+1. Zwalnia się od podatku import, z zastrzeżeniem ust. 2, towarów umieszczonych w przesyłce wysyłanej z terytorium państwa trzeciego przez osobę fizyczną i przeznaczonej dla osoby fizycznej, jeżeli łącznie są spełnione następujące warunki:
 
 - **1)** ilość i rodzaj towarów nie wskazują na ich przeznaczenie handlowe;
 - **2)** odbiorca nie jest obowiązany do uiszczenia opłat na rzecz nadawcy w związku z otrzymaniem przesyłki;
@@ -2297,7 +2301,7 @@ source: pdf
 
 - **2)** tytoń i wyroby tytoniowe:
     - **a)** papierosy – 50 sztuk lub
-    - **b)** cygaretki (cygara o ciężarze nie większym niż 3 g) – 25 sztuk, lub
+    - **b)** cygaretki (cygara o ciężarze niewiększym niż 3 g) – 25 sztuk, lub
     - **c)** cygara – 10 sztuk, lub
     - **d)** tytoń do palenia – 50 g;
 
@@ -2384,13 +2388,13 @@ source: pdf
 
 - **2)** wyroby tytoniowe, jeżeli są przywożone w transporcie lotniczym lub transporcie morskim przez podróżnego, który ukończył 17 lat:
     - **a)** papierosy – 200 sztuk lub
-    - **b)** cygaretki (cygara o masie nie większej niż 3 g/sztukę) – 100 sztuk, lub
+    - **b)** cygaretki (cygara o masie niewiększej niż 3 g/sztukę) – 100 sztuk, lub
     - **c)** cygara – 50 sztuk, lub
     - **d)** tytoń do palenia – 250 g;
 
 - **3)** wyroby tytoniowe, jeżeli są przywożone w transporcie innym niż lotniczy lub morski przez podróżnego, który ukończył 17 lat:
     - **a)** papierosy – 40 sztuk lub
-    - **b)** cygaretki (cygara o masie nie większej niż 3 g/sztukę) – 20 sztuk, lub
+    - **b)** cygaretki (cygara o masie niewiększej niż 3 g/sztukę) – 20 sztuk, lub
     - **c)** cygara – 10 sztuk, lub
     - **d)** tytoń do palenia – 50 g.
 
@@ -2684,7 +2688,7 @@ source: pdf
     - **b)** środków transportu przeznaczonych do działalności gospodarczej,
     - **c)** specjalnych kontenerów – w ilości do 200 litrów na środek transportu;
 
-- **2)** paliwa w przenośnych zbiornikach przewożonych przez prywatne środki transportu, przeznaczone do zużycia w tych pojazdach, nie więcej jednak niż 10 litrów;
+- **2)** paliwa w przenośnych zbiornikach przewożonych przez prywatne środki transportu, przeznaczone do zużycia w tych pojazdach, niewięcej jednak niż 10 litrów;
 - **3)** niezbędnych do eksploatacji środków transportu smarów znajdujących się w tych środkach.
 
 2. Na potrzeby stosowania zwolnienia, o którym mowa w ust. 1:
@@ -2716,11 +2720,9 @@ source: pdf
 - **1)** urzędowego obcych przedstawicielstw dyplomatycznych, urzędów konsularnych oraz misji specjalnych na terytorium kraju, a także organizacji międzynarodowych mających siedzibę lub placówkę na terytorium kraju,
 - **2)** osobistego uwierzytelnionych w Rzeczypospolitej Polskiej szefów przedstawicielstw dyplomatycznych państw obcych, osób należących do personelu dyplomatycznego tych przedstawicielstw i misji specjalnych, osób należących do personelu organizacji międzynarodowych oraz innych osób korzystających z przywilejów i immunitetów na podstawie ustaw, umów lub powszechnie uznanych zwyczajów międzynarodowych, jak również pozostających z nimi we wspólnocie domowej członków ich rodzin,
 - **3)** osobistego urzędników konsularnych państw obcych oraz pozostających z nimi we wspólnocie domowej członków ich rodzin,
-- **4)** osobistego osób niekorzystających z immunitetów, a należących do cudzoziemskiego personelu przedstawicielstw dyplomatycznych, urzędów konsularnych oraz misji specjalnych na terytorium kraju – na zasadzie wzajemności i pod warunkiem nieodstępowania towarów przez okres 3 lat od dnia dopuszczenia ich do obrotu osobom innym niż wymienione w pkt 1–
+- **4)** osobistego osób niekorzystających z immunitetów, a należących do cudzoziemskiego personelu przedstawicielstw dyplomatycznych, urzędów konsularnych oraz misji specjalnych na terytorium kraju – na zasadzie wzajemności i pod warunkiem nieodstępowania towarów przez okres 3 lat od dnia dopuszczenia ich do obrotu osobom innym niż wymienione w pkt 1–4.
 
-4.
-
-2. Na zasadzie wzajemności, zwolnienie, o którym mowa w ust. 1, w odniesieniu do pojazdu silnikowego w rozumieniu art. 2 pkt 32 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2024 r. poz. 1251) stosuje się także, jeżeli niezachowanie terminu określonego w ust. 1 było uzasadnione okolicznościami związanymi z ważnym interesem służby, dotyczącymi przesiedlenia osoby odstępującej pojazd silnikowy w celu podjęcia pracy w innym państwie, a osoba ta przebywała na terytorium kraju nie krócej niż 2 lata.
+2. Na zasadzie wzajemności, zwolnienie, o którym mowa w ust. 1, w odniesieniu do pojazdu silnikowego w rozumieniu art. 2 pkt 32 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2024 r. poz. 1251, z późn. zm. ) stosuje się także, jeżeli niezachowanie terminu określonego w ust. 1 było uzasadnione okolicznościami związanymi z ważnym interesem służby, dotyczącymi przesiedlenia osoby odstępującej pojazd silnikowy w celu podjęcia pracy w innym państwie, a osoba ta przebywała na terytorium kraju niekrócej niż 2 lata.
 
 **Art. 81.** Zwolnienia, o których mowa w art. 47–80, stosuje się w przypadku zastosowania zwolnień od cła, z wyjątkiem art. 56 i art. 74 ust. 1 pkt 19.
 
@@ -2776,10 +2778,9 @@ source: pdf
 - **16)** usług polegających na remoncie, przebudowie lub konserwacji środków transportu lotniczego oraz ich wyposażenia i sprzętu zainstalowanego na nich, używanych przez przewoźników lotniczych wykonujących głównie przewozy w transporcie międzynarodowym;
 - **17)** pozostałych usług świadczonych na rzecz armatorów morskich lub innych podmiotów wykonujących przewozy środkami transportu morskiego służących bezpośrednim potrzebom jednostek pływających, o których mowa w pkt 1, lub ich ładunków;
 - **18)** dostaw towarów służących zaopatrzeniu środków transportu lotniczego używanych przez przewoźników lotniczych wykonujących głównie przewozy w transporcie międzynarodowym;
-- **19)** usług polegających na wykonywaniu czynności bezpośrednio związanych z organizacją eksportu towarów, a w szczególności wystawianiu dokumentów spedytorskich, konosamentów i załatwianiu formalności celnych;
-- **20)** usług związanych bezpośrednio z importem towarów, w przypadku gdy wartość tych usług została włączona do podstawy opodatkowania, zgodnie z art. 30b ust. 4, z wyjątkiem usług:
+- **19)** usług polegających na wykonywaniu czynności bezpośrednio związanych z organizacją eksportu towarów, a w szczególności wystawianiu dokumentów spedytorskich, konosamentów i załatwianiu formalności celnych; [20) usług związanych bezpośrednio z importem towarów, w przypadku gdy wartość tych usług została włączona do podstawy opodatkowania, zgodnie z art. 30b ust. 4, z wyjątkiem usług:
     - **a)** w zakresie ubezpieczenia towarów,
-    - **b)** dotyczących importu towarów zwolnionych od podatku;
+    - **b)** dotyczących importu towarów zwolnionych od podatku;] < 20) usług związanych bezpośrednio z importem towarów, w przypadku gdy wartość tych usług została włączona do podstawy opodatkowania zgodnie z art. 30b ust. 4;>
 
 - **21)** usług związanych bezpośrednio z eksportem towarów:
     - **a)** dotyczących towarów eksportowanych polegających na ich pakowaniu, przewozie do miejsc formowania przesyłek zbiorowych, składowaniu, przeładunku, ważeniu, kontrolowaniu i nadzorowaniu bezpieczeństwa przewozu,
@@ -2877,11 +2878,11 @@ source: pdf
 - **2)** podatnik posiada dowód, że należność za usługę została zapłacona i przekazana na rachunek bankowy podatnika w banku mającym siedzibę na terytorium kraju lub na rachunek podatnika w spółdzielczej kasie oszczędnościowo-kredytowej, której jest członkiem;
 - **3)** podatnik posiada dokument potwierdzający wywóz towaru z terytorium kraju poza terytorium Unii Europejskiej, którego usługa dotyczy.
 
-10. Przepis ust. 9 stosuje się pod warunkiem, że podatnik otrzyma dokument potwierdzający wywóz towaru z terytorium kraju poza terytorium Unii Europejskiej, nie później jednak niż 40. dnia, licząc od daty wykonania usługi; otrzymanie dokumentu potwierdzającego wywóz towaru z terytorium kraju poza terytorium Unii Europejskiej w terminie późniejszym uprawnia podatnika do dokonania korekty kwoty podatku należnego w złożonej deklaracji podatkowej, w której wykazano usługę.
+10. Przepis ust. 9 stosuje się pod warunkiem, że podatnik otrzyma dokument potwierdzający wywóz towaru z terytorium kraju poza terytorium Unii Europejskiej, niepóźniej jednak niż 40. dnia, licząc od daty wykonania usługi; otrzymanie dokumentu potwierdzającego wywóz towaru z terytorium kraju poza terytorium Unii Europejskiej w terminie późniejszym uprawnia podatnika do dokonania korekty kwoty podatku należnego w złożonej deklaracji podatkowej, w której wykazano usługę.
 
 11. Jeżeli towar, który powstał w wyniku czynności, o których mowa w ust. 9, został zbyty na terytorium kraju, podatnicy, którzy dokonali tych czynności, są obowiązani do zapłacenia podatku według stawki właściwej dla dostawy tego towaru, przy czym podatek ustala się od wartości rynkowej towaru pomniejszonej o kwotę podatku.
 
-12. Przepis ust. 1 pkt 25 stosuje się pod warunkiem, że podatnik otrzyma zapłatę, nie później jednak niż 40. dnia, licząc od dnia wydania towaru; otrzymanie zapłaty w terminie późniejszym uprawnia podatnika do dokonania korekty kwoty podatku należnego.
+12. Przepis ust. 1 pkt 25 stosuje się pod warunkiem, że podatnik otrzyma zapłatę, niepóźniej jednak niż 40. dnia, licząc od dnia wydania towaru; otrzymanie zapłaty w terminie późniejszym uprawnia podatnika do dokonania korekty kwoty podatku należnego.
 
 13. Opodatkowaniu stawką podatku w wysokości 0 % podlegają towary wymienione w załączniku nr 8 do ustawy.
 
@@ -2942,7 +2943,7 @@ source: pdf
 
 - **5)** (uchylony)
 - **6)** różnica podatku, o której mowa w art. 30c ust. 2;
-- **7)** u podatnika, o którym mowa w art. 16, kwota stanowiąca równowartość 22 % kwoty należnej z tytułu dostawy nowego środka transportu, nie wyższa jednak niż kwota podatku zawartego w fakturze stwierdzającej nabycie tego środka lub dokumencie celnym, albo podatku zapłaconego przez tego podatnika od wewnątrzwspólnotowego nabycia tego środka.
+- **7)** u podatnika, o którym mowa w art. 16, kwota stanowiąca równowartość 22 % kwoty należnej z tytułu dostawy nowego środka transportu, niewyższa jednak niż kwota podatku zawartego w fakturze stwierdzającej nabycie tego środka lub dokumencie celnym, albo podatku zapłaconego przez tego podatnika od wewnątrzwspólnotowego nabycia tego środka.
 
 2a. W przypadku nabycia towarów i usług wykorzystywanych zarówno do celów wykonywanej przez podatnika działalności gospodarczej, jak i do celów innych niż działalność gospodarcza, z wyjątkiem celów osobistych, do których ma zastosowanie art. 7 ust. 2 i art. 8 ust. 2, oraz celów, o których mowa w art. 8 ust. 5 – w przypadku, o którym mowa w tym przepisie, gdy przypisanie tych towarów i usług w całości do działalności gospodarczej podatnika nie jest możliwe, kwotę podatku naliczonego, o której mowa w ust. 2, oblicza się zgodnie ze sposobem określenia zakresu wykorzystywania nabywanych towarów i usług do celów działalności gospodarczej, zwanym dalej „sposobem określenia proporcji”. Sposób określenia proporcji powinien najbardziej odpowiadać specyfice wykonywanej przez podatnika działalności i dokonywanych przez niego nabyć.
 
@@ -2960,7 +2961,7 @@ source: pdf
 
 2d. W celu obliczenia kwoty podatku naliczonego w przypadku, o którym mowa w ust. 2a, przyjmuje się dane za poprzedni rok podatkowy.
 
-2e. Podatnik rozpoczynający w danym roku podatkowym wykonywanie działalności gospodarczej i działalności innej niż działalność gospodarcza w celu obliczenia kwoty podatku naliczonego w przypadku, o którym mowa w ust. 2a, przyjmuje dane wyliczone szacunkowo. Podatnik jest obowiązany zawiadomić naczelnika urzędu skarbowego o przyjętych danych wyliczonych szacunkowo w terminie do 25. dnia miesiąca następującego po miesiącu, w którym ten sposób określenia proporcji został zastosowany po raz pierwszy, nie później jednak niż w dniu przesłania ewidencji, o której mowa w art. 109 ust. 3.
+2e. Podatnik rozpoczynający w danym roku podatkowym wykonywanie działalności gospodarczej i działalności innej niż działalność gospodarcza w celu obliczenia kwoty podatku naliczonego w przypadku, o którym mowa w ust. 2a, przyjmuje dane wyliczone szacunkowo. Podatnik jest obowiązany zawiadomić naczelnika urzędu skarbowego o przyjętych danych wyliczonych szacunkowo w terminie do 25. dnia miesiąca następującego po miesiącu, w którym ten sposób określenia proporcji został zastosowany po raz pierwszy, niepóźniej jednak niż w dniu przesłania ewidencji, o której mowa w art. 109 ust. 3.
 
 2f. Przepis ust. 2e stosuje się również, gdy podatnik uzna, że w odniesieniu do wykonywanej przez niego działalności i dokonywanych przez niego nabyć dane za poprzedni rok podatkowy byłyby niereprezentatywne.
 
@@ -2990,7 +2991,7 @@ source: pdf
 
 10a. (uchylony) 10b. Prawo do obniżenia kwoty podatku należnego o kwotę podatku naliczonego w przypadkach, o których mowa w:
 
-- **1)** ust. 2 pkt 1 oraz pkt 2 lit. a – powstaje nie wcześniej niż w rozliczeniu za okres, w którym podatnik otrzymał fakturę lub dokument celny;
+- **1)** ust. 2 pkt 1 oraz pkt 2 lit. a – powstaje niewcześniej niż w rozliczeniu za okres, w którym podatnik otrzymał fakturę lub dokument celny;
 - **2)** ust. 2 pkt 4 lit. c – powstaje zgodnie z ust. 10, pod warunkiem że podatnik:
     - **a)** (uchylona)
     - **b)** uwzględni kwotę podatku należnego z tytułu wewnątrzwspólnotowego nabycia towarów w deklaracji podatkowej, w której jest on obowiązany rozliczyć ten podatek;
@@ -3004,7 +3005,7 @@ source: pdf
 - **1)** w przypadku stosowania w imporcie towarów uproszczenia, o którym mowa w art. 182 unijnego kodeksu celnego – za okres rozliczeniowy, w którym podatnik dokonał wpisu do rejestru zgłaszającego; obniżenie kwoty podatku należnego następuje pod warunkiem dokonania przez podatnika zapłaty podatku wykazanego w dokumencie celnym stanowiącym zgłoszenie uzupełniające dotyczące tego okresu rozliczeniowego, z zastrzeżeniem art. 33a;
 - **2)** w przypadku decyzji, o których mowa w art. 33 ust. 2–3 oraz art. 34 – w rozliczeniu za okres, w którym podatnik otrzymał decyzję; obniżenie kwoty podatku należnego następuje pod warunkiem dokonania przez podatnika zapłaty podatku wynikającego z decyzji.
 
-10e. Prawo do obniżenia kwoty podatku należnego o kwotę podatku naliczonego w odniesieniu do nabytych przez małego podatnika towarów i usług, w okresie stosowania przez niego metody kasowej, powstaje nie wcześniej niż w rozliczeniu za okres, w którym podatnik dokonał zapłaty za te towary i usługi.
+10e. Prawo do obniżenia kwoty podatku należnego o kwotę podatku naliczonego w odniesieniu do nabytych przez małego podatnika towarów i usług, w okresie stosowania przez niego metody kasowej, powstaje niewcześniej niż w rozliczeniu za okres, w którym podatnik dokonał zapłaty za te towary i usługi.
 
 10f. Prawo do obniżenia kwoty podatku należnego o kwotę podatku naliczonego w przypadku podatnika, o którym mowa w art. 16, powstaje w rozliczeniu za okres, w którym powstał obowiązek podatkowy z tytułu dokonanej przez niego wewnątrzwspólnotowej dostawy towarów.
 
@@ -3017,9 +3018,9 @@ source: pdf
 13. Jeżeli podatnik nie dokonał obniżenia kwoty podatku należnego o kwotę podatku naliczonego w terminach, o których mowa w ust. 10, 10d, 10e i 11, może on obniżyć kwotę podatku należnego przez dokonanie korekty deklaracji podatkowej:
 
 - **1)** za okres, w którym powstało prawo do obniżenia kwoty podatku należnego, albo
-- **2)** za jeden z trzech następnych okresów rozliczeniowych, a w przypadku podatnika, o którym mowa w art. 99 ust. 2 i 3, za jeden z dwóch następnych okresów rozliczeniowych, po okresie rozliczeniowym, w którym powstało prawo do obniżenia kwoty podatku należnego – nie później jednak niż w ciągu 5 lat, licząc od początku roku, w którym powstało prawo do obniżenia kwoty podatku należnego.
+- **2)** za jeden z trzech następnych okresów rozliczeniowych, a w przypadku podatnika, o którym mowa w art. 99 ust. 2 i 3, za jeden z dwóch następnych okresów rozliczeniowych, po okresie rozliczeniowym, w którym powstało prawo do obniżenia kwoty podatku należnego – niepóźniej jednak niż w ciągu 5 lat, licząc od początku roku, w którym powstało prawo do obniżenia kwoty podatku należnego.
 
-13a. Jeżeli podatnik w odniesieniu do wewnątrzwspólnotowego nabycia towarów, dostawy towarów oraz świadczenia usług, dla których zgodnie z art. 17 podatnikiem jest nabywca towarów lub usług, nie dokonał obniżenia kwoty podatku należnego o kwotę podatku naliczonego w terminach, o których mowa w ust. 10 i 11, może on obniżyć kwotę podatku należnego przez dokonanie korekty deklaracji podatkowej za okres, w którym powstało prawo do obniżenia kwoty podatku należnego, nie później jednak niż w ciągu 5 lat, licząc od końca roku, w którym powstało prawo do obniżenia kwoty podatku należnego.
+13a. Jeżeli podatnik w odniesieniu do wewnątrzwspólnotowego nabycia towarów, dostawy towarów oraz świadczenia usług, dla których zgodnie z art. 17 podatnikiem jest nabywca towarów lub usług, nie dokonał obniżenia kwoty podatku należnego o kwotę podatku naliczonego w terminach, o których mowa w ust. 10 i 11, może on obniżyć kwotę podatku należnego przez dokonanie korekty deklaracji podatkowej za okres, w którym powstało prawo do obniżenia kwoty podatku należnego, niepóźniej jednak niż w ciągu 5 lat, licząc od końca roku, w którym powstało prawo do obniżenia kwoty podatku należnego.
 
 14. W przypadku podatników obowiązanych do dokonywania korekt kwot podatku naliczonego, o których mowa w art. 91 ust. 1 i 2, część kwoty podatku naliczonego obniżającą kwotę podatku należnego oblicza się w oparciu o proporcję właściwą dla roku podatkowego, w którym powstało prawo do obniżenia kwoty podatku należnego niezależnie od terminu obniżenia kwoty podatku.
 
@@ -3142,7 +3143,7 @@ source: pdf
     - **a)** od okresu rozliczeniowego, w którym podatnik po raz pierwszy odliczył podatek naliczony od wydatków związanych z tym pojazdem samochodowym, z zastrzeżeniem lit. b,
     - **b)** od okresu rozliczeniowego następującego po okresie rozliczeniowym, dla którego podatnik wykaże, że pojazd samochodowy spełniał wymagania, o których mowa w ust. 9 pkt 1 lub 2 – chyba że zachodzi przypadek, o którym mowa w ust. 4 pkt 1.
 
-12. Podatnicy wykorzystujący wyłącznie do działalności gospodarczej pojazdy samochodowe, dla których są obowiązani prowadzić ewidencję przebiegu pojazdu, mają obowiązek złożyć naczelnikowi urzędu skarbowego informację o tych pojazdach w terminie do 25. dnia miesiąca następującego po miesiącu, w którym poniosą pierwszy wydatek związany z tymi pojazdami, nie później jednak niż w dniu przesłania ewidencji, o której mowa w art. 109 ust. 3.
+12. Podatnicy wykorzystujący wyłącznie do działalności gospodarczej pojazdy samochodowe, dla których są obowiązani prowadzić ewidencję przebiegu pojazdu, mają obowiązek złożyć naczelnikowi urzędu skarbowego informację o tych pojazdach w terminie do 25. dnia miesiąca następującego po miesiącu, w którym poniosą pierwszy wydatek związany z tymi pojazdami, niepóźniej jednak niż w dniu przesłania ewidencji, o której mowa w art. 109 ust. 3.
 
 13. W przypadku niezłożenia w terminie informacji, o której mowa w ust. 12, uznaje się, że pojazd samochodowy jest wykorzystywany wyłącznie do działalności gospodarczej podatnika dopiero od pierwszego dnia miesiąca, w którym podatnik złoży tę informację.
 
@@ -3158,13 +3159,13 @@ source: pdf
 
 1. W przypadku gdy kwota podatku naliczonego, o której mowa w art. 86 ust. 2, jest w okresie rozliczeniowym wyższa od kwoty podatku należnego, podatnik ma prawo do obniżenia o tę różnicę kwoty podatku należnego za następne okresy lub do zwrotu różnicy na rachunek bankowy.
 
-2. Zwrot różnicy podatku, z zastrzeżeniem ust. 6, 6a i 6d, następuje w terminie 40 dni od dnia złożenia rozliczenia przez podatnika na rachunek bankowy podatnika w banku mającym siedzibę na terytorium kraju albo na rachunek podatnika w spółdzielczej kasie oszczędnościowo-kredytowej, której jest członkiem, wskazany w zgłoszeniu identyfikacyjnym, o którym mowa w odrębnych przepisach, lub na wskazany przez podatnika rachunek banku mającego siedzibę na terytorium kraju lub na rachunek spółdzielczej kasy oszczędnościowokredytowej, jako zabezpieczenie udzielanego przez ten bank lub przez tę kasę kredytu, na podstawie złożonego przez podatnika do naczelnika urzędu skarbowego, w terminie do złożenia deklaracji podatkowej, sporządzonego na piśmie, nieodwołalnego upoważnienia organu podatkowego, potwierdzonego przez bank lub spółdzielczą kasę oszczędnościowo-kredytową udzielających kredytu, do przekazania tego zwrotu. Jeżeli zasadność zwrotu wymaga dodatkowego zweryfikowania, naczelnik urzędu skarbowego może przedłużyć ten termin do czasu zakończenia weryfikacji rozliczenia podatnika dokonywanej w ramach czynności sprawdzających, kontroli podatkowej, kontroli celno-skarbowej lub postępowania podatkowego. Jeżeli przeprowadzone przez organ czynności wykażą zasadność zwrotu, o którym mowa w zdaniu poprzednim, urząd skarbowy wypłaca należną kwotę wraz z odsetkami w wysokości odpowiadającej opłacie prolongacyjnej stosowanej w przypadku odroczenia płatności podatku lub jego rozłożenia na raty.
+2. Zwrot różnicy podatku, z zastrzeżeniem ust. 6, 6a i 6d, następuje w terminie 40 dni od dnia złożenia rozliczenia przez podatnika na rachunek bankowy podatnika w banku mającym siedzibę na terytorium kraju albo na rachunek podatnika w spółdzielczej kasie oszczędnościowo-kredytowej, której jest członkiem, wskazany w zgłoszeniu identyfikacyjnym, o którym mowa w odrębnych przepisach, lub na wskazany przez podatnika rachunek banku mającego siedzibę na terytorium kraju lub na rachunek spółdzielczej kasy oszczędnościowo-kredytowej, jako zabezpieczenie udzielanego przez ten bank lub przez tę kasę kredytu, na podstawie złożonego przez podatnika do naczelnika urzędu skarbowego, w terminie do złożenia deklaracji podatkowej, sporządzonego na piśmie, nieodwołalnego upoważnienia organu podatkowego, potwierdzonego przez bank lub spółdzielczą kasę oszczędnościowokredytową udzielających kredytu, do przekazania tego zwrotu. Jeżeli zasadność zwrotu wymaga dodatkowego zweryfikowania, naczelnik urzędu skarbowego może przedłużyć ten termin do czasu zakończenia weryfikacji rozliczenia podatnika dokonywanej w ramach czynności sprawdzających, kontroli podatkowej, kontroli celno-skarbowej lub postępowania podatkowego. Jeżeli przeprowadzone przez organ czynności wykażą zasadność zwrotu, o którym mowa w zdaniu poprzednim, urząd skarbowy wypłaca należną kwotę wraz z odsetkami w wysokości odpowiadającej opłacie prolongacyjnej stosowanej w przypadku odroczenia płatności podatku lub jego rozłożenia na raty.
 
 2a. W przypadku wydłużenia terminu na podstawie ust. 2 zdanie drugie, urząd skarbowy na wniosek podatnika dokonuje zwrotu różnicy podatku w terminie wymienionym w ust. 2 zdanie pierwsze, jeżeli podatnik wraz z wnioskiem złoży w urzędzie skarbowym zabezpieczenie majątkowe w kwocie odpowiadającej kwocie wnioskowanego zwrotu podatku. Jeżeli wniosek wraz z zabezpieczeniem został złożony na 13 dni przed upływem terminu, o którym mowa w ust. 2, lub później, zwrotu dokonuje się w terminie 14 dni od dnia złożenia tego zabezpieczenia.
 
 2b. Weryfikacja zasadności zwrotu różnicy podatku może obejmować sprawdzenie rozliczenia podatnika, rozliczeń innych podmiotów biorących udział w obrocie towarami lub usługami, będącymi przedmiotem rozliczenia podatnika, oraz sprawdzenie zgodności tych rozliczeń z faktycznym przebiegiem transakcji.
 
-2c. Naczelnik urzędu skarbowego przedłuża podatnikowi termin zwrotu różnicy podatku, o którym mowa w ust. 2, 5a, 6 i 6d, na podstawie żądania zgłoszonego przez Komendanta Głównego Policji, Szefa Centralnego Biura Antykorupcyjnego, Szefa Agencji Bezpieczeństwa Wewnętrznego lub Prokuratora Generalnego w związku z prowadzonym postępowaniem na okres wskazany w żądaniu, nie dłuższy niż 3 miesiące. Żądanie zawiera uzasadnienie. Przepis ust. 2 zdanie trzecie stosuje się odpowiednio.
+2c. Naczelnik urzędu skarbowego przedłuża podatnikowi termin zwrotu różnicy podatku, o którym mowa w ust. 2, 5a, 6 i 6d, na podstawie żądania zgłoszonego przez Komendanta Głównego Policji, Szefa Centralnego Biura Antykorupcyjnego, Szefa Agencji Bezpieczeństwa Wewnętrznego lub Prokuratora Generalnego w związku z prowadzonym postępowaniem na okres wskazany w żądaniu, niedłuższy niż 3 miesiące. Żądanie zawiera uzasadnienie. Przepis ust. 2 zdanie trzecie stosuje się odpowiednio.
 
 3. (uchylony) 3a. (uchylony)
 
@@ -3176,9 +3177,9 @@ source: pdf
 - **4)** czeku potwierdzonego przez krajowy bank wystawcy czeku;
 - **5)** papierów wartościowych na okaziciela o określonym terminie wykupu wyemitowanych przez Skarb Państwa lub Narodowy Bank Polski, bankowych papierów wartościowych i listów zastawnych o określonym terminie wykupu, wyemitowanych we własnym imieniu i na własny rachunek przez podmiot mogący być gwarantem lub poręczycielem zgodnie z przepisami Ordynacji podatkowej.
 
-4b. Zabezpieczenie majątkowe, o którym mowa w ust. 2a, dotyczące zwrotu podatku w wysokości nie większej niż wyrażonej w złotych kwocie odpowiadającej równowartości 1000 euro, może być złożone w formie weksla. Przeliczenia kwoty wyrażonej w euro dokonuje się według średniego kursu euro ogłaszanego przez Narodowy Bank Polski na ostatni dzień roboczy okresu rozliczeniowego, którego dotyczy zwrot podatku, w zaokrągleniu do pełnych złotych.
+4b. Zabezpieczenie majątkowe, o którym mowa w ust. 2a, dotyczące zwrotu podatku w wysokości niewiększej niż wyrażonej w złotych kwocie odpowiadającej równowartości 1000 euro, może być złożone w formie weksla. Przeliczenia kwoty wyrażonej w euro dokonuje się według średniego kursu euro ogłaszanego przez Narodowy Bank Polski na ostatni dzień roboczy okresu rozliczeniowego, którego dotyczy zwrot podatku, w zaokrągleniu do pełnych złotych.
 
-4c. Do zabezpieczeń majątkowych, o których mowa w ust. 2a, przepisy art. 33e–33g Ordynacji podatkowej stosuje się odpowiednio.
+4c. Do zabezpieczeń majątkowych, o których mowa w ust. 2a, przepisy art. 33e– 33g Ordynacji podatkowej stosuje się odpowiednio.
 
 4d. Naczelnik urzędu skarbowego odmawia przyjęcia zabezpieczenia, jeżeli stwierdzi, że złożone zabezpieczenie:
 
@@ -3199,7 +3200,7 @@ source: pdf
 - **2)** w przypadku wszczęcia kontroli celno-skarbowej w zakresie rozliczenia, którego dotyczy zabezpieczenie – do upływu terminu 3 miesięcy od dnia zakończenia tej kontroli, a jeżeli w tym terminie doszło do przekształcenia kontroli celno-skarbowej w postępowanie podatkowe w zakresie rozliczenia, którego dotyczy zabezpieczenie – do zakończenia tego postępowania;
 - **3)** w przypadku stwierdzenia, że podatnik w złożonej deklaracji podatkowej wykazał kwotę zwrotu różnicy podatku lub zwrotu podatku naliczonego nienależną lub wyższą od kwoty należnej i ją otrzymał – do czasu uregulowania powstałej zaległości podatkowej.
 
-5. Podatnikom dokonującym dostawy towarów lub świadczenia usług poza terytorium kraju i niedokonującym sprzedaży opodatkowanej przysługuje zwrot kwoty podatku naliczonego, o której mowa w art. 86 ust. 8 pkt 1, w terminie określonym w ust. 2 zdanie pierwsze. Przepisy ust. 2 zdanie drugie i trzecie, ust. 2a–2c, 4a–4f oraz 6j–6m stosuje się odpowiednio.
+5. Podatnikom dokonującym dostawy towarów lub świadczenia usług poza terytorium kraju i niedokonującym sprzedaży opodatkowanej przysługuje zwrot kwoty podatku naliczonego, o której mowa w art. 86 ust. 8 pkt 1, w terminie określonym w ust. 2 zdanie pierwsze. Przepisy ust. 2 zdanie drugie i trzecie, ust. 2a–2c, 4a– 4f oraz 6j–6m stosuje się odpowiednio.
 
 5a. W przypadku gdy podatnik nie wykonał w okresie rozliczeniowym czynności opodatkowanych na terytorium kraju oraz czynności wymienionych w art. 86 ust. 8 pkt 1, podatnikowi przysługuje zwrot kwoty podatku naliczonego, podlegającego odliczeniu od podatku należnego w związku z prowadzoną działalnością gospodarczą na terytorium kraju lub poza tym terytorium, w terminie 180 dni od dnia złożenia rozliczenia, z zastrzeżeniem art. 86 ust. 19. Na sporządzony na piśmie wniosek podatnika urząd skarbowy dokonuje zwrotu, o którym mowa w zdaniu pierwszym, w terminie 60 dni, jeżeli podatnik złoży w urzędzie skarbowym zabezpieczenie majątkowe. Przepisy ust. 2 zdanie drugie i trzecie, ust. 2a–2c oraz ust. 4a–4f stosuje się odpowiednio.
 
@@ -3214,10 +3215,10 @@ source: pdf
     - **d)** importu towarów rozliczanego zgodnie z art. 33a, wewnątrzwspólnotowego nabycia towarów, świadczenia usług, dla którego podatnikiem jest ich usługobiorca, lub dostawy towarów, dla której podatnikiem jest ich nabywca, jeżeli w deklaracji podatkowej została wykazana kwota podatku należnego od tych transakcji,
 
 - **2)** kwota podatku naliczonego lub różnicy podatku, o której mowa w ust. 1, nierozliczona w poprzednich okresach rozliczeniowych i wykazana w deklaracji nie przekracza 3000 zł,
-- **3)** podatnik złoży w urzędzie skarbowym, nie później niż w dniu złożenia deklaracji, potwierdzenie zapłaty należności, o których mowa w pkt 1 lit. a,
-- **4)** podatnik przez kolejne 12 miesięcy poprzedzających bezpośrednio okres, w rozliczeniu za który występuje z wnioskiem o zwrot w terminie 25 dni: 99 ust. 1–3 – przy czym przepisy ust. 2 zdanie drugie i trzecie, ust. 2a–2c oraz ust. 4a–4f stosuje się odpowiednio.
+- **3)** podatnik złoży w urzędzie skarbowym, niepóźniej niż w dniu złożenia deklaracji, potwierdzenie zapłaty należności, o których mowa w pkt 1 lit. a,
+- **4)** podatnik przez kolejne 12 miesięcy poprzedzających bezpośrednio okres, w rozliczeniu za który występuje z wnioskiem o zwrot w terminie 25 dni:
     - **a)** był zarejestrowany jako podatnik VAT czynny,
-    - **b)** składał za każdy okres rozliczeniowy deklaracje, o których mowa w art.
+    - **b)** składał za każdy okres rozliczeniowy deklaracje, o których mowa w art. 99 ust. 1–3 – przy czym przepisy ust. 2 zdanie drugie i trzecie, ust. 2a–2c oraz ust. 4a–4f stosuje się odpowiednio.
 
 6a. Na wniosek podatnika, zawarty w złożonej deklaracji podatkowej, urząd skarbowy jest obowiązany dokonać zwrotu różnicy podatku, o której mowa w ust. 2, na rachunek VAT podatnika w terminie 25 dni, licząc od dnia złożenia rozliczenia.
 
@@ -3227,14 +3228,14 @@ source: pdf
 - **2)** pkt 3 – okres rozliczeniowy, którego dotyczy wniosek o zwrot;
 - **3)** pkt 4 – numer, za pomocą którego podatnik jest zidentyfikowany na potrzeby podatku.
 
-6c. Podatnikowi, w przypadku którego stwierdzono, że wbrew obowiązkowi, o którym mowa w art. 19a ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236, 1222 i 1871 oraz z 2025 r. poz. 222, 621 i 622), nie zapewniał możliwości dokonywania zapłaty przy użyciu instrumentu płatniczego w rozumieniu ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych (Dz. U. z 2025 r. poz. 611) w każdym miejscu, w którym działalność gospodarcza jest faktycznie wykonywana, w szczególności w lokalu, poza lokalem przedsiębiorstwa lub w pojeździe wykorzystywanym do świadczenia usług transportu pasażerskiego, nie przysługuje zwrot różnicy podatku, o której mowa w ust. 2, w terminie, o którym mowa w ust. 6, za okres rozliczeniowy:
+6c. Podatnikowi, w przypadku którego stwierdzono, że wbrew obowiązkowi, o którym mowa w art. 19a ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507), nie zapewniał możliwości dokonywania zapłaty przy użyciu instrumentu płatniczego w rozumieniu ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych (Dz. U. z 2026 r. poz. 623, 875 i 1074) w każdym miejscu, w którym działalność gospodarcza jest faktycznie wykonywana, w szczególności w lokalu, poza lokalem przedsiębiorstwa lub w pojeździe wykorzystywanym do świadczenia usług transportu pasażerskiego, nie przysługuje zwrot różnicy podatku, o której mowa w ust. 2, w terminie, o którym mowa w ust. 6, za okres rozliczeniowy:
 
 - **1)** w którym naruszenie tego obowiązku zostało stwierdzone oraz za 6 kolejnych okresów rozliczeniowych następujących po tym okresie rozliczeniowym;
 - **2)** za który podatnik wykazał zwrot różnicy podatku.
 
 6d. Urząd skarbowy jest obowiązany dokonać zwrotu różnicy podatku, o której mowa w ust. 2, w terminie 15 dni, licząc od dnia:
 
-- **1)** w którym upłynął termin do złożenia deklaracji, o której mowa w art. 99 ust. 1–3, w przypadku złożenia:
+- **1)** w którym upłynął termin do złożenia deklaracji, o której mowa w art. 99 ust. 1– 3, w przypadku złożenia:
     - **a)** deklaracji, w której podatnik wykazał zwrot różnicy podatku,
     - **b)** korekty deklaracji, w której podatnik wykazał zwrot różnicy podatku, jeżeli jej złożenie nastąpiło przed upływem terminu do złożenia deklaracji;
 
@@ -3243,10 +3244,10 @@ source: pdf
 6e. Przepis ust. 6d stosuje się w przypadku, gdy łącznie spełnione są następujące warunki:
 
 - **1)** za trzy kolejne okresy rozliczeniowe, a w przypadku podatnika, o którym mowa w art. 99 ust. 2 i 3, za jeden okres rozliczeniowy, poprzedzające bezpośrednio okres, w rozliczeniu za który podatnik występuje z wnioskiem o zwrot, udział procentowy:
-    - **a)** łącznej wartości sprzedaży wraz z podatkiem zaewidencjonowanej przy zastosowaniu kas rejestrujących, o których mowa w pkt 4 lit. c, w danym okresie rozliczeniowym w całkowitej wartości sprzedaży wraz z podatkiem dokonanej przez podatnika w danym okresie rozliczeniowym, był nie niższy niż 80 %,
-    - **b)** otrzymanych płatności zrealizowanych z wykorzystaniem instrumentów płatniczych, w tym również przy użyciu usługi polecenia przelewu w rozumieniu ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych z tytułu sprzedaży wraz z podatkiem, zaewidencjonowanej przy zastosowaniu kas rejestrujących, o których mowa w pkt 4 lit. c, dokumentowanej paragonami z oznaczeniem, z którego wynika, że płatność została dokonana przy użyciu karty płatniczej, przez wykonanie płatności mobilnej lub polecenia przelewu, zgodnym z formą otrzymanej płatności, w stosunku do łącznej wartości sprzedaży wraz z podatkiem zaewidencjonowanej przy zastosowaniu tych kas w danym okresie rozliczeniowym, był nie niższy niż 80 %;
+    - **a)** łącznej wartości sprzedaży wraz z podatkiem zaewidencjonowanej przy zastosowaniu kas rejestrujących, o których mowa w pkt 4 lit. c, w danym okresie rozliczeniowym w całkowitej wartości sprzedaży wraz z podatkiem dokonanej przez podatnika w danym okresie rozliczeniowym, był nieniższy niż 80 %,
+    - **b)** otrzymanych płatności zrealizowanych z wykorzystaniem instrumentów płatniczych, w tym również przy użyciu usługi polecenia przelewu w rozumieniu ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych z tytułu sprzedaży wraz z podatkiem, zaewidencjonowanej przy zastosowaniu kas rejestrujących, o których mowa w pkt 4 lit. c, dokumentowanej paragonami z oznaczeniem, z którego wynika, że płatność została dokonana przy użyciu karty płatniczej, przez wykonanie płatności mobilnej lub polecenia przelewu, zgodnym z formą otrzymanej płatności, w stosunku do łącznej wartości sprzedaży wraz z podatkiem zaewidencjonowanej przy zastosowaniu tych kas w danym okresie rozliczeniowym, był nieniższy niż 80 %;
 
-- **2)** przez kolejne 6 miesięcy poprzedzających bezpośrednio okres, w rozliczeniu za który podatnik występuje z wnioskiem o zwrot, łączna wartość sprzedaży wraz z podatkiem, zaewidencjonowanej przez tego podatnika przy zastosowaniu kas rejestrujących, o których mowa w pkt 4 lit. c, za każdy okres rozliczeniowy była nie niższa niż 40 tys. zł;
+- **2)** przez kolejne 6 miesięcy poprzedzających bezpośrednio okres, w rozliczeniu za który podatnik występuje z wnioskiem o zwrot, łączna wartość sprzedaży wraz z podatkiem, zaewidencjonowanej przez tego podatnika przy zastosowaniu kas rejestrujących, o których mowa w pkt 4 lit. c, za każdy okres rozliczeniowy była nieniższa niż 40 tys. zł;
 - **3)** za okres, w rozliczeniu za który podatnik występuje z wnioskiem o zwrot:
     - **a)** kwota różnicy podatku, o której mowa w ust. 2, wykazana przez podatnika nie przekracza dwukrotnej wysokości podatku wynikającego u tego podatnika ze sprzedaży zaewidencjonowanej w okresie rozliczeniowym przy zastosowaniu kas rejestrujących, o których mowa w pkt 4 lit. c,
     - **b)** kwota podatku naliczonego lub różnicy podatku, o której mowa w ust. 1, nierozliczona w poprzednich okresach rozliczeniowych i wykazana w deklaracji nie przekracza 3000 zł,
@@ -3257,7 +3258,9 @@ source: pdf
     - **b)** 3 miesiące poprzedzające bezpośrednio okres, w rozliczeniu za który występuje z wnioskiem o zwrot, posiadał rachunek rozliczeniowy lub imienny rachunek w spółdzielczej kasie oszczędnościowo-kredytowej, zawarty w wykazie, o którym mowa w art. 96b ust. 1,
     - **c)** 6 miesięcy poprzedzających bezpośrednio okres, w rozliczeniu za który występuje z wnioskiem o zwrot, prowadził ewidencję sprzedaży przy zastosowaniu wyłącznie kas rejestrujących, które umożliwiają połączenie i przesyłanie danych między kasą rejestrującą a Centralnym Repozytorium Kas, określone w art. 111a ust. 3.
 
-6f. Łączną wartość sprzedaży wraz z podatkiem, o której mowa w ust. 6e pkt 1 i 2, ustala się w oparciu o dane gromadzone w Centralnym Repozytorium Kas. [Do wartości tej nie wlicza się wartości sprzedaży dokumentowanej fakturami, o których mowa w art. 106h ust. 2.] 6g. Całkowitą wartość sprzedaży wraz z podatkiem, o której mowa w ust. 6e pkt 1 lit. a, ustala się w oparciu o dane zawarte w ewidencji, o której mowa w art. 109 ust. 3.
+6f. Łączną wartość sprzedaży wraz z podatkiem, o której mowa w ust. 6e pkt 1 i 2, ustala się w oparciu o dane gromadzone w Centralnym Repozytorium Kas.
+
+6g. Całkowitą wartość sprzedaży wraz z podatkiem, o której mowa w ust. 6e pkt 1 lit. a, ustala się w oparciu o dane zawarte w ewidencji, o której mowa w art. 109 ust. 3.
 
 6h. Do zwrotu różnicy podatku, o którym mowa w ust. 6d, przepisy ust. 2 zdanie drugie i trzecie, ust. 2a–2c oraz ust. 4a–4f stosuje się odpowiednio.
 
@@ -3267,7 +3270,7 @@ source: pdf
 
 - **1)** rozpoczęcia przechowywania pisma w placówce pocztowej – w przypadku, o którym mowa w art. 150 § 1 pkt 1 Ordynacji podatkowej,
 - **2)** złożenia pisma w urzędzie gminy (miasta) – w przypadku, o którym mowa w art. 150 § 1 pkt 2 Ordynacji podatkowej,
-- **3)** wpłynięcia tego postanowienia albo tej decyzji na adres do doręczeń elektronicznych – w przypadku, o którym mowa w art. 41 ust. 1 pkt 1 i 2 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2024 r. poz. 1045 i 1841),
+- **3)** wpłynięcia tego postanowienia albo tej decyzji na adres do doręczeń elektronicznych – w przypadku, o którym mowa w art. 41 ust. 1 pkt 1 i 2 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2026 r. poz. 3 i 507),
 - **4)** umieszczenia tego postanowienia albo tej decyzji na koncie w e-Urzędzie Skarbowym – w przypadku, o którym mowa w art. 35e ust. 10 ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej – doręczenie uważa się za dokonane z upływem terminu tych 4 dni.
 
 6k. Przepis ust. 6j pkt 1 stosuje się odpowiednio w przypadku, o którym mowa w art. 150a Ordynacji podatkowej.
@@ -3334,8 +3337,7 @@ source: pdf
 - **3)** (uchylony)
 - **4)** wystawione faktury, faktury korygujące lub dokumenty celne:
     - **a)** stwierdzają czynności, które nie zostały dokonane – w części dotyczącej tych czynności,
-    - **b)** podają kwoty niezgodne z rzeczywistością – w części dotyczącej tych pozycji, dla których podane zostały kwoty niezgodne z rzeczywistością,
-    - **c)** potwierdzają czynności, do których mają zastosowanie przepisy art. 58 i 83 Kodeksu cywilnego – w części dotyczącej tych czynności;
+    - **b)** podają kwoty niezgodne z rzeczywistością – w części dotyczącej tych pozycji, dla których podane zostały kwoty niezgodne z rzeczywistością, [c) potwierdzają czynności, do których mają zastosowanie przepisy art. 58 i 83 Kodeksu cywilnego – w części dotyczącej tych czynności;] <c) potwierdzają czynności dokonane w warunkach nadużycia prawa, o którym mowa w art. 5 ust. 5 – w części dotyczącej tych czynności;>
 
 - **5)** faktury, faktury korygujące wystawione przez nabywcę zgodnie z odrębnymi przepisami nie zostały zaakceptowane przez sprzedającego;
 - **6)** (uchylony)
@@ -3472,7 +3474,7 @@ source: pdf
 - **2)** wierzytelność została wpisana do rejestru długów prowadzonego na poziomie krajowym, lub
 - **3)** wobec dłużnika ogłoszono upadłość konsumencką na podstawie odrębnych przepisów.
 
-3. Korekta, o której mowa w ust. 1, może nastąpić w rozliczeniu za okres, w którym nieściągalność wierzytelności uznaje się za uprawdopodobnioną, pod warunkiem że do dnia złożenia przez wierzyciela deklaracji podatkowej za ten okres wierzytelność nie została uregulowana lub zbyta w jakiejkolwiek formie.
+3. Korekta, o której mowa w ust. 1, może nastąpić w rozliczeniu za okres, w którym nieściągalność wierzytelności uznaje się za uprawdopodobnioną, pod warunkiem że do dnia złożenia przez wierzyciela deklaracji podatkowej za ten okres wierzytelność nie została uregulowana lub zbyta w jakiejkolwiek formie. <3a. Mały podatnik, który wybrał metodę rozliczeń, o której mowa w art. 21 ust. 1 pkt 2, może dokonać korekty, o której mowa w ust. 1, zgodnie z ust. 3, niewcześniej jednak niż w rozliczeniu za okres, w którym powstał obowiązek podatkowy.>
 
 4. W przypadku gdy po złożeniu deklaracji podatkowej, w której dokonano korekty, o której mowa w ust. 1, należność została uregulowana lub zbyta w jakiejkolwiek formie, wierzyciel obowiązany jest do zwiększenia podstawy opodatkowania oraz kwoty podatku należnego w rozliczeniu za okres, w którym należność została uregulowana lub zbyta. W przypadku częściowego uregulowania należności, podstawę opodatkowania oraz kwotę podatku należnego zwiększa się w odniesieniu do tej części.
 
@@ -3523,7 +3525,7 @@ source: pdf
 
 7. (uchylony)
 
-8. Podatnicy, którzy w poprzednim roku podatkowym nie osiągnęli obrotu, o którym mowa w ust. 3, lub u których obrót ten w poprzednim roku podatkowym był niższy niż 30 000 zł, do obliczenia kwoty podatku naliczonego podlegającej odliczeniu od kwoty podatku należnego przyjmują proporcję wyliczoną szacunkowo. Podatnicy są obowiązani zawiadomić naczelnika urzędu skarbowego o przyjętej proporcji w terminie do 25. dnia miesiąca następującego po miesiącu, w którym ta proporcja została zastosowana po raz pierwszy, nie później jednak niż w dniu przesłania ewidencji, o której mowa w art. 109 ust. 3.
+8. Podatnicy, którzy w poprzednim roku podatkowym nie osiągnęli obrotu, o którym mowa w ust. 3, lub u których obrót ten w poprzednim roku podatkowym był niższy niż 30 000 zł, do obliczenia kwoty podatku naliczonego podlegającej odliczeniu od kwoty podatku należnego przyjmują proporcję wyliczoną szacunkowo. Podatnicy są obowiązani zawiadomić naczelnika urzędu skarbowego o przyjętej proporcji w terminie do 25. dnia miesiąca następującego po miesiącu, w którym ta proporcja została zastosowana po raz pierwszy, niepóźniej jednak niż w dniu przesłania ewidencji, o której mowa w art. 109 ust. 3.
 
 9. Przepis ust. 8 stosuje się również, gdy podatnik uzna, że w odniesieniu do niego kwota obrotu, o której mowa w tym przepisie, byłaby niereprezentatywna.
 
@@ -3547,7 +3549,7 @@ source: pdf
 
 10e. W przypadku podatnika, dla którego naczelnik urzędu skarbowego przywrócił zarejestrowanie zgodnie z art. 96 ust. 9k, proporcja, o której mowa w ust. 2, ustalona dla niego odrębnie przed utratą statusu podatnika przez grupę VAT, nie ulega zmianie do końca roku, w którym ta grupa utraciła ten status. Przepisy art. 91 ust. 1–9 stosuje się odpowiednio do każdego z podatników, który był członkiem grupy VAT. W przypadku, o którym mowa w zdaniu pierwszym, przepisów ust. 8 i 9 nie stosuje się.
 
-10f. W przypadku gdy podatnik, dla którego naczelnik urzędu skarbowego przywrócił zarejestrowanie zgodnie z art. 96 ust. 9k, uzna, że w odniesieniu do niego kwota obrotu dla ustalenia proporcji, o której mowa w ust. 10e, byłaby niereprezentatywna, do obliczenia kwoty podatku naliczonego podlegającej odliczeniu od kwoty podatku należnego przyjmuje proporcję wyliczoną szacunkowo. Podatnik jest obowiązany zawiadomić naczelnika urzędu skarbowego o przyjętej proporcji w terminie do 25. dnia miesiąca następującego po miesiącu, w którym ta proporcja została zastosowana po raz pierwszy, nie później jednak niż w dniu przesłania ewidencji, o której mowa w art. 109 ust. 3.
+10f. W przypadku gdy podatnik, dla którego naczelnik urzędu skarbowego przywrócił zarejestrowanie zgodnie z art. 96 ust. 9k, uzna, że w odniesieniu do niego kwota obrotu dla ustalenia proporcji, o której mowa w ust. 10e, byłaby niereprezentatywna, do obliczenia kwoty podatku naliczonego podlegającej odliczeniu od kwoty podatku należnego przyjmuje proporcję wyliczoną szacunkowo. Podatnik jest obowiązany zawiadomić naczelnika urzędu skarbowego o przyjętej proporcji w terminie do 25. dnia miesiąca następującego po miesiącu, w którym ta proporcja została zastosowana po raz pierwszy, niepóźniej jednak niż w dniu przesłania ewidencji, o której mowa w art. 109 ust. 3.
 
 10g. Przez obrót, o którym mowa w ust. 3, osiągnięty przez podatnika, który był w poprzednim roku podatkowym członkiem grupy VAT i dla którego naczelnik urzędu skarbowego przywrócił zarejestrowanie zgodnie z art. 96 ust. 9k, rozumie się obrót:
 
@@ -3583,7 +3585,7 @@ source: pdf
 
 **Art. 90c.**
 
-1. W przypadku nabytych towarów i usług, w odniesieniu do których kwotę podatku naliczonego oblicza się zgodnie z art. 86 ust. 2a, po zakończeniu roku podatkowego, w którym podatnikowi przysługiwało prawo do obniżenia kwoty podatku należnego o kwotę podatku naliczonego, o którym mowa w art. 86 ust. 1, podatnik jest obowiązany dokonać korekty podatku odliczonego przy ich nabyciu, uwzględniając dane dla zakończonego roku podatkowego. Przepisy art. 91 ust. 2–9 stosuje się odpowiednio.
+1. W przypadku nabytych towarów i usług, w odniesieniu do których kwotę podatku naliczonego oblicza się zgodnie z art. 86 ust. 2a, po zakończeniu roku podatkowego, w którym podatnikowi przysługiwało prawo do obniżenia kwoty podatku należnego o kwotę podatku naliczonego, o którym mowa w art. 86 ust. 1, podatnik jest obowiązany dokonać korekty podatku odliczonego przy ich nabyciu, uwzględniając dane dla zakończonego roku podatkowego. Przepisy art. 91 ust. 2– 9 stosuje się odpowiednio.
 
 2. W przypadku gdy korekty podatku odliczonego dokonuje podatnik, dla którego sposób określenia proporcji wskazują przepisy wydane na podstawie art. 86 ust. 22, może on uwzględnić dane za rok podatkowy poprzedzający poprzedni rok podatkowy, jeżeli takie dane przyjęto w celu obliczenia kwoty podatku naliczonego w przypadku, o którym mowa w art. 86 ust. 2a.
 
@@ -3668,9 +3670,7 @@ source: pdf
 
 1. Podmioty, o których mowa w art. 15 i art. 15a, są obowiązane przed dniem wykonania pierwszej czynności określonej w art. 5 złożyć naczelnikowi urzędu skarbowego zgłoszenie rejestracyjne, z zastrzeżeniem ust. 3.
 
-1a. Dostawca nieposiadający siedziby działalności gospodarczej na terytorium kraju, dokonujący wewnątrzwspólnotowej sprzedaży towarów na odległość, które w momencie rozpoczęcia wysyłki lub transportu znajdują się na terytorium kraju, składa zgłoszenie rejestracyjne do naczelnika urzędu skarbowego przed dniem dokonania dostawy.
-
-2. W przypadku osób fizycznych, o których mowa w art. 15 ust. 4 i 5, zgłoszenie rejestracyjne może być dokonane wyłącznie przez jedną z osób, na które będą wystawiane faktury przy zakupie towarów i usług i które będą wystawiały faktury przy sprzedaży produktów rolnych.
+1a. Dostawca nieposiadający siedziby działalności gospodarczej na terytorium kraju, dokonujący wewnątrzwspólnotowej sprzedaży towarów na odległość, które w momencie rozpoczęcia wysyłki lub transportu znajdują się na terytorium kraju, składa zgłoszenie rejestracyjne do naczelnika urzędu skarbowego przed dniem dokonania dostawy. [2. W przypadku osób fizycznych, o których mowa w art. 15 ust. 4 i 5, zgłoszenie rejestracyjne może być dokonane wyłącznie przez jedną z osób, na które będą wystawiane faktury przy zakupie towarów i usług i które będą wystawiały faktury przy sprzedaży produktów rolnych.]
 
 3. Podmioty wymienione w art. 15, u których sprzedaż jest zwolniona od podatku na podstawie art. 113 ust. 1 i 9 lub wykonujące wyłącznie czynności zwolnione od podatku na podstawie art. 43 ust. 1 lub przepisów wydanych na podstawie art. 82 ust. 3, mogą złożyć zgłoszenie rejestracyjne.
 
@@ -3680,7 +3680,7 @@ source: pdf
 
 3c. W przypadku gdy podmioty, o których mowa w ust. 3, zamierzają skorzystać ze zwolnienia, o którym mowa w art. 113b ust. 1, i dotychczas nie zostały zarejestrowane jako „podatnik VAT zwolniony”, są obowiązane złożyć zgłoszenie rejestracyjne przed złożeniem powiadomienia, o którym mowa w art. 113b ust. 2.
 
-3d. Przepisu ust. 1 nie stosuje się do podatnika, o którym mowa w art. 113a ust. 1. <3e. W przypadkach negatywnej weryfikacji danych przez naczelnika urzędu skarbowego dokonanej na podstawie art. 5 ust. 5c pkt 2 albo art. 8c ust. 2b pkt 2 ustawy z dnia 13 października 1995 r. o zasadach ewidencji i identyfikacji podatników i płatników, zgłoszenia będącego zgodnie z art. 42b ust. 3 pkt 2 i ust. 8 ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy (Dz. U. z 2022 r. poz. 541, z 2024 r. poz. 1841, z 2025 r. poz. 769 i 1541 oraz z 2026 r. poz. ...) integralną częścią wniosku o publikację informacji o spółce cywilnej pozostawia się bez rozpatrzenia. W przypadkach, o których mowa w zdaniu pierwszym, przepisów działu IV ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa nie stosuje się.
+3d. Przepisu ust. 1 nie stosuje się do podatnika, o którym mowa w art. 113a ust. 1. <3e. W przypadkach negatywnej weryfikacji danych przez naczelnika urzędu skarbowego dokonanej na podstawie art. 5 ust. 5c pkt 2 albo art. 8c ust. 2b pkt 2 ustawy z dnia 13 października 1995 r. o zasadach ewidencji i identyfikacji podatników i płatników, zgłoszenia będącego zgodnie z art. 42b ust. 3 pkt 2 i ust. 8 ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy (Dz. U. z 2026 r. poz. 30, 507 i 734) integralną częścią wniosku o publikację informacji o spółce cywilnej pozostawia się bez rozpatrzenia. W przypadkach, o których mowa w zdaniu pierwszym, przepisów działu IV ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa nie stosuje się.
 
 3f. W przypadku, o którym mowa w ust. 3e, naczelnik urzędu skarbowego przekazuje do Centralnej Ewidencji i Informacji o Działalności Gospodarczej wraz z informacją, o której mowa w art. 5 ust. 5c pkt 2 albo art. 8c ust. 2b pkt 2 ustawy z dnia 13 października 1995 r. o zasadach ewidencji i identyfikacji podatników i płatników w sposób i na zasadach określonych w tych przepisach, informację o pozostawieniu bez rozpatrzenia zgłoszenia rejestracyjnego lub aktualizacyjnego lub o zaprzestaniu wykonywania czynności podlegających opodatkowaniu, o którym mowa w art. 42b ust. 3 pkt 2 i ust. 8 ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy.
 
@@ -3697,8 +3697,8 @@ source: pdf
 - **2)** podmiot ten nie istnieje, lub
 - **3)** mimo podjętych udokumentowanych prób nie ma możliwości skontaktowania się z tym podmiotem albo jego pełnomocnikiem, lub
 - **4)** podmiot albo jego pełnomocnik nie stawia się na wezwania naczelnika urzędu skarbowego, lub
-- **5)** z posiadanych informacji wynika, że podatnik może prowadzić działania z zamiarem wykorzystania działalności banków w rozumieniu art. 119zg pkt 1 Ordynacji podatkowej lub spółdzielczych kas oszczędnościowo-kredytowych do celów mających związek z wyłudzeniami skarbowymi w rozumieniu art. 119zg pkt 9 Ordynacji podatkowej, lub
-- **6)** wobec tego podmiotu sąd orzekł, na podstawie odrębnych przepisów, zakaz prowadzenia działalności gospodarczej.
+- **5)** z posiadanych informacji wynika, że podatnik może prowadzić działania z zamiarem wykorzystania działalności banków w rozumieniu art. 119zg pkt 1 Ordynacji podatkowej lub spółdzielczych kas oszczędnościowo-kredytowych do celów mających związek z wyłudzeniami skarbowymi w rozumieniu art. 119zg pkt 9 Ordynacji podatkowej, lub 6) wobec tego podmiotu sąd orzekł, na podstawie odrębnych przepisów, zakaz prowadzenia działalności gospodarczej [.] <, lub>
+- **7)** podmiot nie ustanowił przedstawiciela podatkowego pomimo takiego obowiązku, lub 8) podmiot, który został wykreślony z rejestru na podstawie ust. 9a pkt 2, nie złożył zaległych deklaracji pomimo takiego obowiązku.
 
 4b. W przypadku zarejestrowania podatnika, którego zgłoszenie rejestracyjne zostało złożone przez pełnomocnika, pełnomocnik odpowiada solidarnie wraz z zarejestrowanym podatnikiem do kwoty 500 000 zł za zaległości podatkowe podatnika powstałe z tytułu czynności wykonanych w ciągu 6 miesięcy od dnia zarejestrowania podatnika jako podatnika VAT czynnego.
 
@@ -3718,7 +3718,12 @@ source: pdf
 - **1)** przed dniem, w którym traci prawo do tego zwolnienia – w przypadku utraty tego prawa,
 - **2)** przed początkiem miesiąca, od którego rezygnacja ze zwolnienia jest skuteczna zgodnie z art. 113a ust. 6 – w przypadku kontynuowania wykonywania czynności określonych w art. 5 – przy czym przepis ust. 4 stosuje się odpowiednio.
 
-6. Jeżeli podatnik zarejestrowany jako podatnik VAT zaprzestał wykonywania czynności podlegającej opodatkowaniu, jest on obowiązany zgłosić zaprzestanie działalności naczelnikowi urzędu skarbowego; zgłoszenie to stanowi dla naczelnika urzędu skarbowego podstawę do wykreślenia podatnika z rejestru jako podatnika VAT.
+6. Jeżeli podatnik zarejestrowany jako podatnik VAT zaprzestał wykonywania czynności podlegającej opodatkowaniu, jest on obowiązany zgłosić zaprzestanie działalności naczelnikowi urzędu skarbowego; zgłoszenie to stanowi dla naczelnika urzędu skarbowego podstawę do wykreślenia podatnika z rejestru jako podatnika VAT. <6a. Obowiązek zgłoszenia zaprzestania działalności, o którym mowa w ust. 6, nie dotyczy:
+
+- **1)** podatnika wpisanego do Centralnej Ewidencji i Informacji Działalności Gospodarczej, który złożył wniosek o wykreślenie z tej ewidencji na podstawie art. 15 ust. 1 pkt 2 ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy (Dz. U. z 2026 r. poz. 30, 507 i 734), pod warunkiem że podatnik ten nie prowadzi innej działalności opodatkowanej;
+- **2)** podatnika wpisanego do Krajowego Rejestru Sądowego, który złożył wniosek o wykreślenie z tego rejestru i dla którego wpis o wykreśleniu z rejestru został przekazany do Centralnego Rejestru Podmiotów – Krajowej Ewidencji Podatników na podstawie art. 20 ust. 1c pkt 1 ustawy z dnia 20 sierpnia 1997 r. o Krajowym Rejestrze Sądowym (Dz. U. z 2025 r. poz. 869, z późn. zm. ).
+
+6b. W przypadkach, o których mowa w ust. 6a, złożenie wniosku o wykreślenie stanowi dla naczelnika urzędu skarbowego podstawę do wykreślenia podatnika z rejestru jako podatnika VAT.
 
 7. W przypadku śmierci podatnika naczelnik urzędu skarbowego wykreśla z urzędu podatnika z rejestru jako podatnika VAT.
 
@@ -3729,31 +3734,27 @@ source: pdf
 - **3)** zaprzestania pełnienia funkcji przez zarządcę sukcesyjnego, albo
 - **4)** wygaśnięcia zarządu sukcesyjnego. 7ba. Z chwilą rejestracji grupy VAT jako podatnika naczelnik urzędu skarbowego, z urzędu, wykreśla z rejestru jako podatnika VAT członka grupy VAT. 7bb. Naczelnik urzędu skarbowego z urzędu wykreśla z rejestru jako podatnika VAT grupę VAT, która utraciła status podatnika, i zawiadamia o wykreśleniu przedstawiciela grupy VAT. 7bc. Naczelnik urzędu skarbowego wykreśla, z urzędu, podatnika, o którym mowa w art. 113a ust. 1, z rejestru jako podatnika VAT czynnego po uzyskaniu informacji o zidentyfikowaniu go za pomocą indywidualnego numeru identyfikacyjnego, o którym mowa w art. 113a ust. 2 pkt 2, i zawiadamia go o tym wykreśleniu. W przypadku gdy podatnik ten podlegał zarejestrowaniu jako podatnik VAT UE, naczelnik urzędu skarbowego pozostawia go w rejestrze, nadając mu status „podatnika VAT zwolnionego”. Przepisu ust. 12 nie stosuje się.
 
-7c. Osoba, która dokonała zgłoszenia, o którym mowa w art. 12 ust. 1c ustawy z dnia 13 października 1995 r. o zasadach ewidencji i identyfikacji podatników i płatników, a w przypadku jej śmierci, ograniczenia lub utraty zdolności do czynności prawnych – osoby, o których mowa w art. 14 ustawy o zarządzie sukcesyjnym, dokonujące czynności, o których mowa w art. 13 tej ustawy, są obowiązane do poinformowania naczelnika urzędu skarbowego o zaistnieniu zdarzeń, o których mowa w ust. 7b pkt 1 i 2, niezwłocznie, nie później niż w terminie 7 dni od dnia wystąpienia tych zdarzeń.
+7c. Osoba, która dokonała zgłoszenia, o którym mowa w art. 12 ust. 1c ustawy z dnia 13 października 1995 r. o zasadach ewidencji i identyfikacji podatników i płatników, a w przypadku jej śmierci, ograniczenia lub utraty zdolności do czynności prawnych – osoby, o których mowa w art. 14 ustawy o zarządzie sukcesyjnym, dokonujące czynności, o których mowa w art. 13 tej ustawy, są obowiązane do poinformowania naczelnika urzędu skarbowego o zaistnieniu zdarzeń, o których mowa w ust. 7b pkt 1 i 2, niezwłocznie, niepóźniej niż w terminie 7 dni od dnia wystąpienia tych zdarzeń.
 
-7d. Zarządca sukcesyjny, a w przypadku gdy zarządca sukcesyjny przestał pełnić swą funkcję przed wygaśnięciem zarządu sukcesyjnego – osoby, o których mowa w art. 14 ustawy o zarządzie sukcesyjnym, dokonujące czynności, o których mowa w art. 13 tej ustawy, są obowiązani do poinformowania naczelnika urzędu skarbowego o zaistnieniu zdarzeń, o których mowa w ust. 7b pkt 3 i 4, niezwłocznie, nie później niż w terminie 7 dni od dnia wystąpienia tych zdarzeń.
+7d. Zarządca sukcesyjny, a w przypadku gdy zarządca sukcesyjny przestał pełnić swą funkcję przed wygaśnięciem zarządu sukcesyjnego – osoby, o których mowa w art. 14 ustawy o zarządzie sukcesyjnym, dokonujące czynności, o których mowa w art. 13 tej ustawy, są obowiązani do poinformowania naczelnika urzędu skarbowego o zaistnieniu zdarzeń, o których mowa w ust. 7b pkt 3 i 4, niezwłocznie, niepóźniej niż w terminie 7 dni od dnia wystąpienia tych zdarzeń.
 
 8. W przypadku gdy zaprzestanie wykonywania czynności podlegających opodatkowaniu nie zostało zgłoszone zgodnie z ust. 6, naczelnik urzędu skarbowego wykreśla z urzędu podatnika z rejestru jako podatnika VAT.
 
 8a. Przepisu ust. 7 nie stosuje się w przypadku śmierci podatnika, gdy właściwy naczelnik urzędu skarbowego otrzymał z Centralnej Ewidencji i Informacji o Działalności Gospodarczej:
 
 - **1)** dane zarządcy sukcesyjnego, o którym mowa w art. 9 ust. 1 ustawy o zarządzie sukcesyjnym,
-- **2)** informacje o zmianach danych, o których mowa w pkt 1 – na podstawie art. 22 ust. 2 ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy [(Dz. U. z 2022 r. poz. 541 oraz z 2024 r. poz. 1841)] .
-
-8b. Właściwy naczelnik urzędu skarbowego przywraca zarejestrowanie podatnika, o którym mowa w ust. 7 lub art. 15 ust. 1a, w przypadkach, o których mowa w ust. 7b pkt 1 i 3, jako podatnika VAT ze statusem takim, jaki posiadał przed dniem wykreślenia, bez konieczności składania zgłoszenia rejestracyjnego w przypadku:
-
+- **2)** informacje o zmianach danych, o których mowa w pkt 1 [– na podstawie art. 22 ust. 2 ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy (Dz. U. z 2026 r. poz. 30, 507 i 734).] <– na podstawie art. 22 ust. 2 ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy.> 8b. Właściwy naczelnik urzędu skarbowego przywraca zarejestrowanie podatnika, o którym mowa w ust. 7 lub art. 15 ust. 1a, w przypadkach, o których mowa w ust. 7b pkt 1 i 3, jako podatnika VAT ze statusem takim, jaki posiadał przed dniem wykreślenia, bez konieczności składania zgłoszenia rejestracyjnego w przypadku:
 - **1)** dokonania zgłoszenia, o którym mowa w art. 12 ust. 1c ustawy z dnia 13 października 1995 r. o zasadach ewidencji i identyfikacji podatników i płatników, w tym ponownego dokonania tego zgłoszenia,
 - **2)** gdy zarządca sukcesyjny poinformuje o ustanowieniu zarządu sukcesyjnego,
 - **3)** gdy po wykreśleniu podatnika, zgodnie z ust. 7b pkt 3, zarządca sukcesyjny poinformuje o jego powołaniu – pod warunkiem złożenia niezwłocznie brakujących deklaracji za okresy poprzedzające okres, w którym dokonano zgłoszenia lub złożono informację, zgodnie z pkt 1–3.
 
-9. Naczelnik urzędu skarbowego wykreśla z urzędu podatnika z rejestru jako podatnika VAT bez konieczności zawiadamiania o tym podatnika, jeżeli:
+9. Naczelnik urzędu skarbowego wykreśla z urzędu podatnika z rejestru jako podatnika VAT bez konieczności zawiadamiania o tym podatnika, jeżeli: 1) podatnik nie istnieje lub [2) mimo podjętych udokumentowanych prób nie ma możliwości skontaktowania się z podatnikiem albo jego pełnomocnikiem, lub]
 
-- **1)** podatnik nie istnieje lub
-- **2)** mimo podjętych udokumentowanych prób nie ma możliwości skontaktowania się z podatnikiem albo jego pełnomocnikiem, lub
+- **2)** mimo podjętych udokumentowanych prób nie ma możliwości skontaktowania się z podatnikiem, jego pełnomocnikiem ani przedstawicielem podatkowym, lub
 - **3)** dane podane w zgłoszeniu rejestracyjnym okażą się niezgodne z prawdą, lub
 - **4)** podatnik albo jego pełnomocnik nie stawia się na wezwania naczelnika urzędu skarbowego, naczelnika urzędu celno-skarbowego, dyrektora izby administracji skarbowej lub Szefa Krajowej Administracji Skarbowej, lub
-- **5)** posiadane informacje wskazują na prowadzenie przez podatnika działań z zamiarem wykorzystania działalności banków w rozumieniu art. 119zg pkt 1 Ordynacji podatkowej lub spółdzielczych kas oszczędnościowo-kredytowych do celów mających związek z wyłudzeniami skarbowymi w rozumieniu art. 119zg pkt 9 Ordynacji podatkowej, lub
-- **6)** wobec tego podatnika sąd orzekł, na podstawie odrębnych przepisów, zakaz prowadzenia działalności gospodarczej.
+- **5)** posiadane informacje wskazują na prowadzenie przez podatnika działań z zamiarem wykorzystania działalności banków w rozumieniu art. 119zg pkt 1 Ordynacji podatkowej lub spółdzielczych kas oszczędnościowo-kredytowych do celów mających związek z wyłudzeniami skarbowymi w rozumieniu art. 119zg pkt 9 Ordynacji podatkowej, lub 6) wobec tego podatnika sąd orzekł, na podstawie odrębnych przepisów, zakaz prowadzenia działalności gospodarczej[.] <, lub >
+- **7)** podatnik nie ustanowił kolejnego przedstawiciela podatkowego pomimo takiego obowiązku – w przypadku zaprzestania pełnienia swojej funkcji przez poprzedniego przedstawiciela podatkowego.
 
 9a. Wykreśleniu z urzędu z rejestru jako podatnik VAT podlega także podatnik, który:
 
@@ -3766,7 +3767,7 @@ source: pdf
 9b. Jeżeli podatnik, o którym mowa w ust. 9a pkt 1, w okresie zawieszenia działalności gospodarczej będzie wykonywał czynności, o których mowa w art. 5 ust. 1, jest on obowiązany przed dniem:
 
 - **1)** zawieszenia działalności gospodarczej albo
-- **2)** rozpoczęcia wykonywania takich czynności w okresie zawieszenia działalności gospodarczej – zawiadomić o tym właściwego naczelnika urzędu skarbowego, wskazując okres, w którym będzie wykonywał te czynności.
+- **2)** rozpoczęcia wykonywania takich czynności w okresie zawieszenia działalności gospodarczej – zawiadomić o tym właściwego naczelnika urzędu skarbowego, wskazując okres <wyrażony datami>, w którym będzie wykonywał te czynności.
 
 9c. W przypadku złożenia zawiadomienia, o którym mowa w ust. 9b, naczelnik urzędu skarbowego nie wykreśla podatnika z rejestru albo przywraca zarejestrowanie podatnika jako podatnika VAT na okres wskazany w zawiadomieniu. Jeżeli okres wskazany w zawiadomieniu jest krótszy od okresu zawieszenia działalności gospodarczej, przepis ust. 9a pkt 1 stosuje się odpowiednio.
 
@@ -3782,9 +3783,7 @@ source: pdf
 
 9i. Naczelnik urzędu skarbowego przywraca zarejestrowanie podatnika, o którym mowa w ust. 9a pkt 4, bez konieczności składania zgłoszenia rejestracyjnego, jako podatnika VAT ze statusem takim, jaki posiadał przed dniem wykreślenia, jeżeli podatnik wykaże, że prowadzi działalność gospodarczą, a wystawienie faktury lub faktury korygującej, o których mowa w ust. 9a pkt 4, było wynikiem pomyłki lub nastąpiło bez wiedzy podatnika.
 
-9j. Naczelnik urzędu skarbowego przywraca zarejestrowanie podatnika, o którym mowa w ust. 9 pkt 5, jako podatnika VAT czynnego bez konieczności składania zgłoszenia rejestracyjnego, jeżeli podatnik udowodni, że prowadzone przez niego działania nie są realizowane z zamiarem, o którym mowa w ust. 9 pkt 5, albo wyjdą na jaw inne okoliczności lub dowody, z których wynikał brak tego zamiaru.
-
-9k. W momencie wykreślenia z rejestru grupy VAT naczelnik urzędu skarbowego przywraca zarejestrowanie członka tej grupy VAT jako podatnika VAT ze statusem takim, jaki posiadał przed dniem wykreślenia, bez konieczności składania zgłoszenia rejestracyjnego.
+9j. Naczelnik urzędu skarbowego przywraca zarejestrowanie podatnika, o którym mowa w ust. 9 pkt 5, jako podatnika VAT czynnego bez konieczności składania zgłoszenia rejestracyjnego, jeżeli podatnik udowodni, że prowadzone przez niego działania nie są realizowane z zamiarem, o którym mowa w ust. 9 pkt 5, albo wyjdą na jaw inne okoliczności lub dowody, z których wynikał brak tego zamiaru. <9ja. Naczelnik urzędu skarbowego na wniosek podatnika, o którym mowa w ust. 9 pkt 7, złożony w terminie 2 miesięcy od dnia wykreślenia z rejestru jako podatnika VAT, przywraca zarejestrowanie podatnika jako podatnika VAT czynnego bez konieczności składania zgłoszenia rejestracyjnego, jeżeli podatnik udowodni, że ustanowił przedstawiciela podatkowego.> 9k. W momencie wykreślenia z rejestru grupy VAT naczelnik urzędu skarbowego przywraca zarejestrowanie członka tej grupy VAT jako podatnika VAT ze statusem takim, jaki posiadał przed dniem wykreślenia, bez konieczności składania zgłoszenia rejestracyjnego.
 
 10. Podatnicy zarejestrowani jako podatnicy VAT czynni, u których następnie sprzedaż została zwolniona od podatku na podstawie art. 113 ust. 1 lub którzy następnie zgłosili, że będą wykonywać wyłącznie czynności zwolnione od podatku na podstawie art. 43, pozostają w rejestrze jako podatnicy VAT zwolnieni.
 
@@ -3796,9 +3795,7 @@ source: pdf
 
 11. (uchylony)
 
-12. Jeżeli dane zawarte w zgłoszeniu rejestracyjnym ulegną zmianie, podatnik jest obowiązany zgłosić zmianę do naczelnika urzędu skarbowego w terminie 7 dni, licząc od dnia, w którym nastąpiła zmiana. Obowiązek ten nie dotyczy przypadków, gdy następuje wyłącznie zmiana danych objętych obowiązkiem aktualizacji na podstawie ustawy z dnia 13 października 1995 r. o zasadach ewidencji i identyfikacji podatników i płatników. Zdanie drugie nie ma zastosowania w przypadku, gdy zgłaszana zmiana powoduje zmianę właściwości organu podatkowego.
-
-12a. W przypadku podatnika, o którym mowa w art. 15 ust. 1a, obowiązki określone w ust. 5 i 12 wykonuje zarządca sukcesyjny. W okresie od otwarcia spadku do dnia ustanowienia zarządu sukcesyjnego albo wygaśnięcia uprawnienia do powołania zarządcy sukcesyjnego, a także w okresie od dnia, w którym zarządca sukcesyjny przestał pełnić tę funkcję, do dnia powołania kolejnego zarządcy sukcesyjnego albo wygaśnięcia zarządu sukcesyjnego obowiązek aktualizowania danych za przedsiębiorstwo w spadku wykonują osoby, o których mowa w art. 14 ustawy o zarządzie sukcesyjnym, dokonujące czynności, o których mowa w art. 13 tej ustawy.
+12. Jeżeli dane zawarte w zgłoszeniu rejestracyjnym ulegną zmianie, podatnik jest obowiązany zgłosić zmianę do naczelnika urzędu skarbowego w terminie 7 dni, licząc od dnia, w którym nastąpiła zmiana. Obowiązek ten nie dotyczy przypadków, gdy następuje wyłącznie zmiana danych objętych obowiązkiem aktualizacji na podstawie ustawy z dnia 13 października 1995 r. o zasadach ewidencji i identyfikacji podatników i płatników. [Zdanie drugie nie ma zastosowania w przypadku, gdy zgłaszana zmiana powoduje zmianę właściwości organu podatkowego.] 12a. W przypadku podatnika, o którym mowa w art. 15 ust. 1a, obowiązki określone w ust. 5 i 12 wykonuje zarządca sukcesyjny. W okresie od otwarcia spadku do dnia ustanowienia zarządu sukcesyjnego albo wygaśnięcia uprawnienia do powołania zarządcy sukcesyjnego, a także w okresie od dnia, w którym zarządca sukcesyjny przestał pełnić tę funkcję, do dnia powołania kolejnego zarządcy sukcesyjnego albo wygaśnięcia zarządu sukcesyjnego obowiązek aktualizowania danych za przedsiębiorstwo w spadku wykonują osoby, o których mowa w art. 14 ustawy o zarządzie sukcesyjnym, dokonujące czynności, o których mowa w art. 13 tej ustawy.
 
 13. Na wniosek zainteresowanego naczelnik urzędu skarbowego jest obowiązany potwierdzić, czy podatnik jest zarejestrowany jako podatnik VAT czynny lub zwolniony. Zainteresowanym może być zarówno sam podatnik, jak i osoba trzecia mająca interes prawny w złożeniu wniosku.
 
@@ -3816,7 +3813,7 @@ source: pdf
 - **1)** w odniesieniu do których naczelnik urzędu skarbowego nie dokonał rejestracji albo które wykreślił z rejestru jako podatników VAT;
 - **2)** zarejestrowanych jako podatnicy VAT, w tym podmiotów, których rejestracja jako podatników VAT została przywrócona.
 
-2. Wykaz jest udostępniany w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego ministra właściwego do spraw finansów publicznych w sposób umożliwiający sprawdzenie, w tym automatycznie, czy podmiot znajduje się w wykazie na wybrany dzień, przypadający nie wcześniej niż w okresie 5 lat poprzedzających rok, w którym podmiot jest sprawdzany. Dane tego podmiotu są udostępniane według stanu na wybrany dzień, z wyjątkiem danych, o których mowa w ust. 3 pkt 1–3, które są udostępniane według stanu na dzień sprawdzenia.
+2. Wykaz jest udostępniany w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego ministra właściwego do spraw finansów publicznych w sposób umożliwiający sprawdzenie, w tym automatycznie, czy podmiot znajduje się w wykazie na wybrany dzień, przypadający niewcześniej niż w okresie 5 lat poprzedzających rok, w którym podmiot jest sprawdzany. Dane tego podmiotu są udostępniane według stanu na wybrany dzień, z wyjątkiem danych, o których mowa w [ust. 3 pkt 1–3] <ust. 3 pkt 1, 2 i 3>, które są udostępniane według stanu na dzień sprawdzenia.
 
 3. Wykaz zawiera następujące dane podmiotów, o których mowa w ust. 1:
 
@@ -3898,8 +3895,7 @@ source: pdf
 - **1)** dokonywaniu wewnątrzwspólnotowego nabycia towarów,
 - **2)** dokonywaniu wewnątrzwspólnotowej dostawy towarów,
 - **3)** świadczeniu usług, do których stosuje się art. 100 ust. 1 pkt 4, dla podatników podatku od wartości dodanej lub osób prawnych niebędących takimi podatnikami, zidentyfikowanych na potrzeby podatku od wartości dodanej,
-- **4)** nabywaniu usług, do których stosuje się art. 28b, dla których są podatnikami z tytułu importu usług,
-- **5)** przemieszczaniu towarów, w celu ich nabycia, z terytorium państwa członkowskiego innego niż terytorium kraju na terytorium kraju w procedurze magazynu typu call-off stock, o której mowa w dziale II rozdziale 3a – są obowiązane do posługiwania się numerem identyfikacji podatkowej poprzedzonym kodem PL.
+- **4)** nabywaniu usług, do których stosuje się art. 28b, dla których są podatnikami z tytułu importu usług [5) przemieszczaniu towarów, w celu ich nabycia, z terytorium państwa członkowskiego innego niż terytorium kraju na terytorium kraju w procedurze magazynu typu call-off stock, o której mowa w dziale II rozdziale 3a] – są obowiązane do posługiwania się numerem identyfikacji podatkowej poprzedzonym kodem PL.
 
 11. (uchylony)
 
@@ -3941,16 +3937,14 @@ source: pdf
 
 **Art. 99.**
 
-1. Podatnicy, o których mowa w art. 15, są obowiązani składać w urzędzie skarbowym deklaracje podatkowe za okresy miesięczne w terminie do
-
-25. dnia miesiąca następującego po każdym kolejnym miesiącu, z zastrzeżeniem ust. 2–10, art. 130c, art. 133 i art. 138g ust. 2.
+1. Podatnicy, o których mowa w art. 15, są obowiązani składać w urzędzie skarbowym deklaracje podatkowe za okresy miesięczne w terminie do 25. dnia miesiąca następującego po każdym kolejnym miesiącu, z zastrzeżeniem ust. 2– 10, art. 130c, art. 133 i art. 138g ust. 2.
 
 2. Mali podatnicy, którzy wybrali metodę kasową, składają w urzędzie skarbowym deklaracje podatkowe za okresy kwartalne w terminie do 25. dnia miesiąca następującego po każdym kolejnym kwartale.
 
 3. Deklaracje podatkowe, o których mowa w ust. 2, mogą, po uprzednim zawiadomieniu na piśmie naczelnika urzędu skarbowego, najpóźniej do 25. dnia drugiego miesiąca kwartału, za który będzie po raz pierwszy złożona kwartalna deklaracja podatkowa, składać również:
 
 - **1)** mali podatnicy, którzy nie wybrali metody kasowej;
-- **2)** podatnicy podlegający opodatkowaniu ryczałtem od dochodów spółek, o którym mowa w art. 28j ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2025 r. poz. 278, 340 i 620), jeżeli wartość sprzedaży (wraz z kwotą podatku) u tych podatników nie przekroczyła w poprzednim roku podatkowym wyrażonej w złotych kwoty odpowiadającej równowartości 4 000 000 euro, przy czym przeliczenia kwoty wyrażonej w euro dokonuje się według średniego kursu euro ogłaszanego przez Narodowy Bank Polski na pierwszy dzień roboczy października poprzedniego roku podatkowego, w zaokrągleniu do 1000 zł.
+- **2)** podatnicy podlegający opodatkowaniu ryczałtem od dochodów spółek, o którym mowa w art. 28j ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2026 r. poz. 554, 779, 846, 912 i 1123), jeżeli wartość sprzedaży (wraz z kwotą podatku) u tych podatników nie przekroczyła w poprzednim roku podatkowym wyrażonej w złotych kwoty odpowiadającej równowartości 4 000 000 euro, przy czym przeliczenia kwoty wyrażonej w euro dokonuje się według średniego kursu euro ogłaszanego przez Narodowy Bank Polski na pierwszy dzień roboczy października poprzedniego roku podatkowego, w zaokrągleniu do 1000 zł.
 
 3a. Przepisów ust. 2 i 3 nie stosuje się do podatników:
 
@@ -3979,11 +3973,11 @@ source: pdf
 - **1)** w którym zostało stwierdzone naruszenie tego obowiązku – jeżeli stwierdzenie naruszenia tego obowiązku nastąpiło w pierwszym lub drugim miesiącu kwartału, a w przypadku gdy stwierdzenie naruszenia tego obowiązku nastąpiło w drugim miesiącu kwartału – deklaracja za pierwszy miesiąc kwartału jest składana w terminie do 25. dnia miesiąca następującego po drugim miesiącu kwartału;
 - **2)** następujący po kwartale, w którym zostało stwierdzone naruszenie tego obowiązku – jeżeli stwierdzenie naruszenia tego obowiązku nastąpiło w trzecim miesiącu kwartału.
 
-4. Podatnicy, o których mowa w ust. 3, mogą ponownie składać deklaracje podatkowe za okresy miesięczne, nie wcześniej jednak niż po upływie 4 kwartałów, za które składali deklaracje kwartalne, po uprzednim zawiadomieniu na piśmie naczelnika urzędu skarbowego w terminie do dnia złożenia deklaracji podatkowej za pierwszy miesięczny okres rozliczeniowy, jednak nie później niż z dniem upływu terminu złożenia tej deklaracji.
+4. Podatnicy, o których mowa w ust. 3, mogą ponownie składać deklaracje podatkowe za okresy miesięczne, niewcześniej jednak niż po upływie 4 kwartałów, za które składali deklaracje kwartalne, po uprzednim zawiadomieniu na piśmie naczelnika urzędu skarbowego w terminie do dnia złożenia deklaracji podatkowej za pierwszy miesięczny okres rozliczeniowy, jednak niepóźniej niż z dniem upływu terminu złożenia tej deklaracji.
 
-4a. Podatnicy, którzy dokonali importu towarów na zasadach określonych w art. 33a ust. 1, mogą składać deklaracje podatkowe za okresy kwartalne na zasadach przewidzianych w ust. 2 i 3, nie wcześniej jednak niż po upływie 12 miesięcy następujących po ostatnim miesiącu kwartału, w którym dokonali tego importu.
+4a. Podatnicy, którzy dokonali importu towarów na zasadach określonych w art. 33a ust. 1, mogą składać deklaracje podatkowe za okresy kwartalne na zasadach przewidzianych w ust. 2 i 3, niewcześniej jednak niż po upływie 12 miesięcy następujących po ostatnim miesiącu kwartału, w którym dokonali tego importu.
 
-4b. Podatnicy, w przypadku których stwierdzono, że wbrew obowiązkowi, o którym mowa w art. 19a ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców, nie zapewniali możliwości dokonywania zapłaty przy użyciu instrumentu płatniczego w rozumieniu ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych w każdym miejscu, w którym działalność gospodarcza jest faktycznie wykonywana, w szczególności w lokalu, poza lokalem przedsiębiorstwa lub w pojeździe wykorzystywanym do świadczenia usług transportu pasażerskiego, mogą składać deklaracje podatkowe za okresy kwartalne na zasadach przewidzianych w ust. 2 i 3, nie wcześniej jednak niż po upływie 6 miesięcy następujących po ostatnim miesiącu kwartału, w którym zostało stwierdzone naruszenie tego obowiązku.
+4b. Podatnicy, w przypadku których stwierdzono, że wbrew obowiązkowi, o którym mowa w art. 19a ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców, nie zapewniali możliwości dokonywania zapłaty przy użyciu instrumentu płatniczego w rozumieniu ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych w każdym miejscu, w którym działalność gospodarcza jest faktycznie wykonywana, w szczególności w lokalu, poza lokalem przedsiębiorstwa lub w pojeździe wykorzystywanym do świadczenia usług transportu pasażerskiego, mogą składać deklaracje podatkowe za okresy kwartalne na zasadach przewidzianych w ust. 2 i 3, niewcześniej jednak niż po upływie 6 miesięcy następujących po ostatnim miesiącu kwartału, w którym zostało stwierdzone naruszenie tego obowiązku.
 
 5. Mali podatnicy, u których wartość sprzedaży przekroczyła kwotę określoną w art. 2 pkt 25, składają deklaracje podatkowe za okresy miesięczne począwszy od rozliczenia za pierwszy miesiąc kwartału:
 
@@ -4021,7 +4015,18 @@ source: pdf
 
 9. W przypadku gdy podatnicy wymienieni w art. 17 ust. 1 pkt 4 i 5 nie mają obowiązku składania deklaracji podatkowej, o którym mowa w ust. 1–3 lub 8, deklarację podatkową składa się w terminie do 25. dnia miesiąca następującego po miesiącu, w którym powstał obowiązek podatkowy.
 
-10. W przypadku gdy podatnicy, o których mowa w art. 15, oraz podmioty niebędące podatnikami wymienionymi w art. 15, niemające obowiązku składania deklaracji podatkowej, o którym mowa w ust. 1–3 lub w ust. 8, dokonują jedynie wewnątrzwspólnotowego nabycia nowych środków transportu, deklarację podatkową w zakresie nabywanych nowych środków transportu składa się w terminie 14 dni od dnia powstania obowiązku podatkowego z tego tytułu.
+10. W przypadku gdy podatnicy, o których mowa w art. 15, oraz podmioty niebędące podatnikami wymienionymi w art. 15, niemające obowiązku składania deklaracji podatkowej, o którym mowa w ust. 1–3 lub w ust. 8, dokonują jedynie wewnątrzwspólnotowego nabycia nowych środków transportu, deklarację podatkową w zakresie nabywanych nowych środków transportu składa się w terminie 14 dni od dnia powstania obowiązku podatkowego z tego tytułu. <10a. Podatnicy są obowiązani złożyć do naczelnika urzędu skarbowego, za pomocą środków komunikacji elektronicznej, informację o nabywanych środkach transportu w przypadku wewnątrzwspólnotowego nabycia nowych środków transportu lub innych środków transportu, od których podatek jest rozliczany zgodnie z:
+
+- **1)** ust. 1–3 albo 8 – jeżeli środek transportu ma być przez nabywcę zarejestrowany na terytorium kraju albo nie podlega rejestracji, a jest użytkowany na terytorium kraju,
+- **2)** ust. 10 – przy czym do informacji dołącza się kopię faktury potwierdzającej nabycie środka transportu przez podatnika.
+
+10b. Informację, o której mowa w ust. 10a, składa się w terminie do złożenia deklaracji, o których mowa w ust. 1–3, 8 albo 10.
+
+10c. Informacja, o której mowa w ust. 10a, zawiera:
+
+- **1)** informację o miejscu jej składania;
+- **2)** dane podatnika;
+- **3)** dane dotyczące środka transportu.
 
 11. Podatnicy, o których mowa w art. 16, składają w urzędzie skarbowym deklaracje podatkowe w terminie do ostatniego dnia miesiąca następującego po miesiącu, w którym powstał obowiązek podatkowy.
 
@@ -4031,11 +4036,9 @@ source: pdf
 
 11c. Deklaracje podatkowe, o których mowa w ust. 1–3, są składane zgodnie z wzorem dokumentu elektronicznego w rozumieniu ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne, który obejmuje deklarację i ewidencję, o której mowa w art. 109 ust. 3. Dokument elektroniczny, o którym mowa w zdaniu pierwszym, jest przesyłany w sposób określony w przepisach wydanych na podstawie art. 193a § 3 Ordynacji podatkowej i zgodnie z wymaganiami określonymi w tych przepisach.
 
-12. Zobowiązanie podatkowe, kwotę zwrotu różnicy podatku, kwotę zwrotu podatku naliczonego lub różnicy podatku, o której mowa w art. 87 ust. 1, przyjmuje się w kwocie wynikającej z deklaracji podatkowej, chyba że organ podatkowy określi je w innej wysokości.
+12. Zobowiązanie podatkowe, zwrot różnicy podatku, zwrot podatku naliczonego, różnicę podatku, o której mowa w art. 87 ust. 1, oraz podatek naliczony do odliczenia w następnych okresach rozliczeniowych przyjmuje się w wysokości wynikającej z deklaracji podatkowej, chyba że organ podatkowy określi je w innej wysokości.
 
-13. (uchylony) 13a. Minister właściwy do spraw finansów publicznych określi i udostępni na elektronicznej platformie usług administracji publicznej wzór dokumentu, o którym mowa w ust. 11c.
-
-13b. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, szczegółowy zakres danych, o których mowa w ust. 7c, wraz z objaśnieniami co do sposobu wypełniania i miejsca składania deklaracji podatkowych, o których mowa w ust. 1–3, oraz niezbędnymi pouczeniami, uwzględniając konieczność prawidłowego rozliczenia podatku oraz kontroli tego obowiązku przez organ podatkowy.
+13. (uchylony) 13a. Minister właściwy do spraw finansów publicznych określi i udostępni na elektronicznej platformie usług administracji publicznej wzór dokumentu, o którym mowa w ust. 11c. <13aa. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, szczegółowy zakres danych, jakie powinna zawierać informacja, o której mowa w ust. 10a, wraz z niezbędnymi pouczeniami oraz sposób jej składania, uwzględniając konieczność zapewnienia prawidłowej identyfikacji środka transportu oraz przejrzystości danych zawartych w tej informacji.> 13b. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, szczegółowy zakres danych, o których mowa w ust. 7c, wraz z objaśnieniami co do sposobu wypełniania i miejsca składania deklaracji podatkowych, o których mowa w ust. 1–3, oraz niezbędnymi pouczeniami, uwzględniając konieczność prawidłowego rozliczenia podatku oraz kontroli tego obowiązku przez organ podatkowy.
 
 14. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, wzory deklaracji podatkowych, o których mowa w ust. 8 i 9, wraz z objaśnieniami co do sposobu prawidłowego ich wypełnienia oraz terminu i miejsca ich składania, w celu umożliwienia rozliczenia podatku.
 
@@ -4058,15 +4061,12 @@ source: pdf
 - **1)** wewnątrzwspólnotowych dostawach towarów w rozumieniu art. 13 ust. 1 i 3, do których ma zastosowanie art. 42 ust. 1, na rzecz podatników podatku od wartości dodanej lub osób prawnych niebędących takimi podatnikami, zidentyfikowanych na potrzeby podatku od wartości dodanej,
 - **2)** wewnątrzwspólnotowych nabyciach towarów, o których mowa w art. 9 ust. 1 lub art. 11 ust. 1, od podatników podatku od wartości dodanej, zidentyfikowanych na potrzeby podatku od wartości dodanej,
 - **3)** dostawach towarów zgodnie z art. 136 ust. 1 lub 2, na rzecz podatników podatku od wartości dodanej lub osób prawnych niebędących takimi podatnikami, zidentyfikowanych na potrzeby podatku od wartości dodanej,
-- **4)** usługach, do których stosuje się art. 28b, na rzecz podatników podatku od wartości dodanej lub osób prawnych niebędących takimi podatnikami, zidentyfikowanych na potrzeby podatku od wartości dodanej, świadczonych na terytorium państwa członkowskiego innym niż terytorium kraju, innych niż zwolnionych od podatku od wartości dodanej lub opodatkowanych stawką 0 %, dla których zobowiązanym do zapłaty podatku od wartości dodanej jest usługobiorca,
-- **5)** przemieszczeniach towarów w procedurze magazynu typu call-off stock, o której mowa w dziale II rozdziale 3b, oraz o zmianach w zakresie tej procedury zawartych w informacjach – zwane dalej „informacjami podsumowującymi”.
+- **4)** usługach, do których stosuje się art. 28b, na rzecz podatników podatku od wartości dodanej lub osób prawnych niebędących takimi podatnikami, zidentyfikowanych na potrzeby podatku od wartości dodanej, świadczonych na terytorium państwa członkowskiego innym niż terytorium kraju, innych niż zwolnionych od podatku od wartości dodanej lub opodatkowanych stawką 0 %, dla których zobowiązanym do zapłaty podatku od wartości dodanej jest usługobiorca [5) przemieszczeniach towarów w procedurze magazynu typu call-off stock, o której mowa w dziale II rozdziale 3b, oraz o zmianach w zakresie tej procedury zawartych w informacjach] – zwane dalej „informacjami podsumowującymi”.
 
-2. Przepis ust. 1 pkt 2 w zakresie wewnątrzwspólnotowych nabyć towarów, o których mowa w art. 9 ust. 1, stosuje się również do osób prawnych niebędących podatnikami w rozumieniu art. 15, zarejestrowanych jako podatnicy VAT UE.
-
-3. Informacje podsumowujące składa się za okresy miesięczne, za pomocą środków komunikacji elektronicznej, w terminie do 25. dnia miesiąca następującego po miesiącu, w którym:
+2. Przepis ust. 1 pkt 2 w zakresie wewnątrzwspólnotowych nabyć towarów, o których mowa w art. 9 ust. 1, stosuje się również do osób prawnych niebędących podatnikami w rozumieniu art. 15, zarejestrowanych jako podatnicy VAT UE. [3. Informacje podsumowujące składa się za okresy miesięczne, za pomocą środków komunikacji elektronicznej, w terminie do 25. dnia miesiąca następującego po miesiącu, w którym:
 
 - **1)** powstał obowiązek podatkowy z tytułu dokonania transakcji, o których mowa w ust. 1 pkt 1–4;
-- **2)** dokonano przemieszczenia towarów lub zmiany w zakresie procedury, o których mowa w ust. 1 pkt 5.
+- **2)** dokonano przemieszczenia towarów lub zmiany w zakresie procedury, o których mowa w ust. 1 pkt 5.] <3. Informacje podsumowujące składa się za okresy miesięczne, za pomocą środków komunikacji elektronicznej, w terminie do 25. dnia miesiąca następującego po miesiącu, w którym powstał obowiązek podatkowy z tytułu dokonania transakcji, o których mowa w ust. 1.>
 
 4. (uchylony)
 
@@ -4078,11 +4078,10 @@ source: pdf
 
 8. Informacja podsumowująca powinna zawierać następujące dane:
 
-- **1)** nazwę lub imię i nazwisko podmiotu składającego informację podsumowującą oraz jego numer identyfikacji podatkowej podany w potwierdzeniu dokonanym przez naczelnika urzędu skarbowego zgodnie z art. 97 ust. 9, który zastosował dla transakcji i przemieszczeń, o których mowa w ust. 1;
+- **1)** nazwę lub imię i nazwisko podmiotu składającego informację podsumowującą oraz jego numer identyfikacji podatkowej podany w potwierdzeniu dokonanym przez naczelnika urzędu skarbowego zgodnie z art. 97 ust. 9, który zastosował dla transakcji [i przemieszczeń], o których mowa w ust. 1;
 - **2)** właściwy i ważny numer identyfikacyjny dla transakcji wewnątrzwspólnotowych nadany przez państwo członkowskie właściwe dla podatnika podatku od wartości dodanej lub osoby prawnej niebędącej takim podatnikiem, nabywających towary lub usługi, zawierający dwuliterowy kod stosowany dla podatku od wartości dodanej;
 - **3)** właściwy i ważny numer identyfikacyjny dla transakcji wewnątrzwspólnotowych nadany przez państwo członkowskie właściwe dla podatnika podatku od wartości dodanej dokonującego dostawy towarów, zawierający dwuliterowy kod stosowany dla podatku od wartości dodanej – w przypadku, o którym mowa w ust. 1 pkt 2;
-- **4)** łączną wartość wewnątrzwspólnotowego nabycia towarów, łączną wartość wewnątrzwspólnotowej dostawy towarów, w tym również łączną wartość dostawy towarów, o której mowa w ust. 1 pkt 3, łączną wartość świadczonych usług, o których mowa w ust. 1 pkt 4 – w odniesieniu do poszczególnych kontrahentów;
-- **5)** właściwy i ważny numer identyfikacyjny dla transakcji wewnątrzwspólnotowych podatnika podatku od wartości dodanej nadany mu przez państwo członkowskie, na terytorium którego towary zostały przemieszczone w procedurze magazynu typu call-off stock – w przypadku, o którym mowa w ust. 1 pkt 5.
+- **4)** łączną wartość wewnątrzwspólnotowego nabycia towarów, łączną wartość wewnątrzwspólnotowej dostawy towarów, w tym również łączną wartość dostawy towarów, o której mowa w ust. 1 pkt 3, łączną wartość świadczonych usług, o których mowa w ust. 1 pkt 4 – w odniesieniu do poszczególnych kontrahentów; [5) właściwy i ważny numer identyfikacyjny dla transakcji wewnątrzwspólnotowych podatnika podatku od wartości dodanej nadany mu przez państwo członkowskie, na terytorium którego towary zostały przemieszczone w procedurze magazynu typu call-off stock – w przypadku, o którym mowa w ust. 1 pkt 5.]
 
 9. W przypadku transakcji, o której mowa w art. 136, informacja podsumowująca powinna dodatkowo zawierać adnotację, że nabycie i dostawa zostały dokonane w ramach wewnątrzwspólnotowych transakcji trójstronnych.
 
@@ -4111,44 +4110,39 @@ source: pdf
 
 **Art. 103.**
 
-1. Podatnicy oraz podmioty wymienione w art. 108 są obowiązani, bez wezwania naczelnika urzędu skarbowego, do obliczania i wpłacania podatku za okresy miesięczne w terminie do 25. dnia miesiąca następującego po miesiącu, w którym powstał obowiązek podatkowy, na rachunek urzędu skarbowego, z zastrzeżeniem ust. 1a–4 oraz art. 33 i art. 33b.
+1. Podatnicy oraz podmioty wymienione w art. 108 są obowiązani, bez wezwania naczelnika urzędu skarbowego, do obliczania i wpłacania podatku za okresy miesięczne w terminie do 25. dnia miesiąca następującego po miesiącu, w którym powstał obowiązek podatkowy, na rachunek urzędu skarbowego, [z zastrzeżeniem ust. 1a–4] <z zastrzeżeniem ust. 1a, 2 i 3> oraz art. 33 i art. 33b.
 
-1a. Podatnicy, u których obowiązek składania deklaracji podatkowych za okresy miesięczne, na podstawie art. 99 ust. 3c pkt 1 lub ust. 5 pkt 1, powstał w drugim miesiącu kwartału, są obowiązani do obliczania i wpłacania podatku za pierwszy miesiąc kwartału w terminie do 25. dnia miesiąca następującego po drugim miesiącu kwartału.
+1a. Podatnicy, u których obowiązek składania deklaracji podatkowych za okresy miesięczne, na podstawie art. 99 ust. 3c pkt 1 <, ust. 3d pkt 1> lub ust. 5 pkt 1, powstał w drugim miesiącu kwartału, są obowiązani do obliczania i wpłacania podatku za pierwszy miesiąc kwartału w terminie do 25. dnia miesiąca następującego po drugim miesiącu kwartału.
 
-2. Podatnicy, o których mowa w art. 99 ust. 2 i 3, są obowiązani, bez wezwania naczelnika urzędu skarbowego, do obliczania i wpłacania podatku za okresy kwartalne w terminie do 25. dnia miesiąca następującego po kwartale, w którym powstał obowiązek podatkowy, na rachunek urzędu skarbowego, z zastrzeżeniem ust. 3 i 4 oraz art. 33.
+2. Podatnicy, o których mowa w art. 99 ust. 2 i 3, są obowiązani, bez wezwania naczelnika urzędu skarbowego, do obliczania i wpłacania podatku za okresy kwartalne w terminie do 25. dnia miesiąca następującego po kwartale, w którym powstał obowiązek podatkowy, na rachunek urzędu skarbowego, [z zastrzeżeniem ust. 3 i 4] <z zastrzeżeniem ust. 3> oraz art. 33.
 
 2a. (uchylony) 2b. (uchylony) 2c. (uchylony) 2d. (uchylony) 2e. (uchylony) 2f. (uchylony) 2g. (uchylony)
 
-3. W przypadku, o którym mowa w art. 99 ust. 10, podatnicy są obowiązani, bez wezwania naczelnika urzędu skarbowego, do obliczania i wpłacania podatku w terminie 14 dni od dnia powstania obowiązku podatkowego na rachunek urzędu skarbowego.
+3. W przypadku, o którym mowa w art. 99 ust. 10, podatnicy są obowiązani, bez wezwania naczelnika urzędu skarbowego, do obliczania i wpłacania podatku w terminie 14 dni od dnia powstania obowiązku podatkowego na rachunek urzędu skarbowego. [4. Przepis ust. 3 stosuje się również w przypadku wewnątrzwspólnotowego nabycia nowych środków transportu lub innych środków transportu, od których podatek jest rozliczany zgodnie z art. 99 ust. 1–3 lub 8, jeżeli środek transportu ma być przez nabywcę zarejestrowany na terytorium kraju lub jeżeli nie podlega rejestracji, a jest użytkowany na terytorium kraju.
 
-4. Przepis ust. 3 stosuje się również w przypadku wewnątrzwspólnotowego nabycia nowych środków transportu lub innych środków transportu, od których podatek jest rozliczany zgodnie z art. 99 ust. 1–3 lub 8, jeżeli środek transportu ma być przez nabywcę zarejestrowany na terytorium kraju lub jeżeli nie podlega rejestracji, a jest użytkowany na terytorium kraju.
-
-5. W przypadkach, o których mowa w ust. 3 i 4, podatnicy są obowiązani przedłożyć naczelnikowi urzędu skarbowego zgodnie z ustalonym wzorem informację o nabywanych środkach transportu. Do informacji dołącza się kopię faktury potwierdzającej nabycie środka transportu przez podatnika.
-
-5a. W przypadku wewnątrzwspólnotowego nabycia towarów, o których mowa w ust. 5aa, podatnik jest obowiązany, bez wezwania naczelnika urzędu skarbowego, do obliczania i wpłacania kwot podatku na rachunek urzędu skarbowego właściwego w zakresie wpłat podatku akcyzowego:
+5. W przypadkach, o których mowa w ust. 3 i 4, podatnicy są obowiązani przedłożyć naczelnikowi urzędu skarbowego zgodnie z ustalonym wzorem informację o nabywanych środkach transportu. Do informacji dołącza się kopię faktury potwierdzającej nabycie środka transportu przez podatnika.] 5a. W przypadku wewnątrzwspólnotowego nabycia towarów, o których mowa w ust. 5aa, podatnik jest obowiązany, bez wezwania naczelnika urzędu skarbowego, do obliczania i wpłacania kwot podatku na rachunek urzędu skarbowego właściwego w zakresie wpłat podatku akcyzowego:
 
 - **1)** w terminie 5 dni od dnia, w którym towary te zostały wprowadzone do określonego we właściwym zezwoleniu miejsca odbioru wyrobów akcyzowych – jeżeli towary są nabywane wewnątrzwspólnotowo w rozumieniu przepisów ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym przez zarejestrowanego odbiorcę z zastosowaniem procedury zawieszenia poboru akcyzy zgodnie z przepisami o podatku akcyzowym;
 - **2)** w terminie 5 dni od dnia wprowadzenia tych towarów z terytorium państwa członkowskiego innego niż terytorium kraju do składu podatkowego;
 - **3)** z chwilą przemieszczenia tych towarów na terytorium kraju – jeżeli towary są przemieszczane poza procedurą zawieszenia poboru akcyzy zgodnie z przepisami o podatku akcyzowym. 5aa. Przepis ust. 5a stosuje się do następujących towarów:
 - **1)** benzyn lotniczych (CN 2710 12 31);
 - **2)** benzyn silnikowych (CN 2710 12 25 – z wyłączeniem benzyn lakowych i przemysłowych, CN 2710 12 41, CN 2710 12 45, CN 2710 12 49, CN 2710 12 50, CN 2710 12 90, CN 2207 20 00);
-- **3)** gazu płynnego (LPG) – (CN 2711 12, CN 2711 13, CN 2711 14 00, CN 2711 19 00);
+- **3)** gazu płynnego (LPG) – (CN 2711 12, CN 2711 13, CN 2711 14 00, CN 2711 19
+- **00)** ;
 - **4)** olejów napędowych (CN 2710 19 43, CN 2710 20 11);
 - **5)** olejów opałowych (CN 2710 19 62, CN 2710 19 66, CN 2710 19 67, CN 2710 20 32, CN 2710 20 38, CN 2710 20 90);
 - **6)** paliw typu benzyny do silników odrzutowych (CN 2710 12 70);
 - **7)** paliw typu nafty do silników odrzutowych (CN 2710 19 21);
 - **8)** pozostałych olejów napędowych (CN 2710 19 46, CN 2710 19 47, CN 2710 19 48, CN 2710 20 16, CN 2710 20 19);
-- **9)** paliw ciekłych w rozumieniu ustawy z dnia 25 sierpnia 2006 r. o systemie monitorowania i kontrolowania jakości paliw (Dz. U. z 2024 r. poz. 1209, 1940 i 1946 oraz z 2025 r. poz. 303), które nie zostały ujęte w pkt 1–4 i 6–8;
-- **10)** biopaliw ciekłych w rozumieniu ustawy z dnia 25 sierpnia 2006 r. o biokomponentach i biopaliwach ciekłych (Dz. U. z 2024 r. poz. 20, 834 i 1946 oraz z 2025 r. poz. 303);
-- **11)** pozostałych towarów, o których mowa w art. 86 ust. 2 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym, wymienionych w załączniku nr 1 do tej ustawy, bez względu na kod CN. 5ab. Zmiany w Nomenklaturze Scalonej (CN) nie powodują zmian opodatkowania podatkiem towarów wymienionych w ust. 5aa, jeżeli nie zostały określone w ustawie. 5ac. Jeżeli termin płatności podatku określony zgodnie z ust. 5a przypada na dzień wcześniejszy niż dzień wystawienia faktury przez podatnika podatku od wartości dodanej, dokumentującej dokonanie dostawy towarów będących przedmiotem wewnątrzwspólnotowego nabycia, termin ten upływa w dniu następującym po dniu wystawienia tej faktury, nie później jednak niż 16. dnia miesiąca następującego po miesiącu dokonania dostawy towarów będących przedmiotem wewnątrzwspólnotowego nabycia.
+- **9)** paliw ciekłych w rozumieniu ustawy z dnia 25 sierpnia 2006 r. o systemie monitorowania i kontrolowania jakości paliw (Dz. U. z 2025 r. poz. 1529), które nie zostały ujęte w pkt 1–4 i 6–8;
+- **10)** biopaliw ciekłych w rozumieniu ustawy z dnia 25 sierpnia 2006 r. o biokomponentach i biopaliwach ciekłych (Dz. U. z 2025 r. poz. 901 oraz z 2026 r. poz. 607);
+- **11)** pozostałych towarów, o których mowa w art. 86 ust. 2 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym, wymienionych w załączniku nr 1 do tej ustawy, bez względu na kod CN. 5ab. Zmiany w Nomenklaturze Scalonej (CN) nie powodują zmian opodatkowania podatkiem towarów wymienionych w ust. 5aa, jeżeli nie zostały określone w ustawie. 5ac. Jeżeli termin płatności podatku określony zgodnie z ust. 5a przypada na dzień wcześniejszy niż dzień wystawienia faktury przez podatnika podatku od wartości dodanej, dokumentującej dokonanie dostawy towarów będących przedmiotem wewnątrzwspólnotowego nabycia, termin ten upływa w dniu następującym po dniu wystawienia tej faktury, niepóźniej jednak niż 16. dnia miesiąca następującego po miesiącu dokonania dostawy towarów będących przedmiotem wewnątrzwspólnotowego nabycia.
 
 5b. (uchylony) 5c. Przepisy ust. 5a pkt 1 i 2 oraz ust. 5ac stosuje się odpowiednio, jeżeli podatek jest pobierany przez płatnika.
 
 5d. Organem właściwym w zakresie zobowiązań z tytułu kwot podatku, o których mowa w ust. 5a, jest organ podatkowy właściwy w sprawie rozliczania podatku akcyzowego. 5da. Płatnik, o którym mowa w art. 17b, jest obowiązany, bez wezwania naczelnika urzędu skarbowego, do obliczania i wpłacania kwot podatku na rachunek właściwego urzędu skarbowego za okres roku, w terminie do ostatniego dnia miesiąca następującego po roku, dla którego ustalono różnicę w wartości kaucji wynikającą z wprowadzonych do obrotu w danym roku opakowań objętych systemem kaucyjnym i z opakowań lub odpadów opakowaniowych objętych tym systemem zwróconych do podmiotu reprezentującego w danym roku.
 
-6. (uchylony)
-
-7. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, wzór informacji, o której mowa w ust. 5, uwzględniając konieczność zapewnienia prawidłowej identyfikacji środka transportu, w tym jego przebieg oraz datę pierwszego dopuszczenia do użytku.
+6. (uchylony) [7. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, wzór informacji, o której mowa w ust. 5, uwzględniając konieczność zapewnienia prawidłowej identyfikacji środka transportu, w tym jego przebieg oraz datę pierwszego dopuszczenia do użytku.]
 
 **Art. 103a.** W przypadku gdy podatek jest pobierany przez płatnika, o którym mowa w art. 17a, wpłacanie kwot podatku przez podatnika, o którym mowa w art. 103 ust. 5a, może być dokonywane na rachunek VAT płatnika przy użyciu komunikatu przelewu, o którym mowa w art. 108a ust. 3, w którym podatnik wskazuje w miejsce informacji, o których mowa w art. 108a ust. 3:
 
@@ -4172,11 +4166,12 @@ source: pdf
 
 ### DZIAŁ XA Odpowiedzialność podatkowa nabywcy w szczególnych przypadkach
 
-**Art. 105a.**
+**Art. 105a.** [1. Podatnik, o którym mowa w art. 15, na rzecz którego dokonano dostawy towarów, o których mowa w załączniku nr 15 do ustawy, odpowiada solidarnie wraz z podmiotem dokonującym tej dostawy za jego zaległości podatkowe, w części podatku proporcjonalnie przypadającej na dostawę dokonaną na jego rzecz, jeżeli w momencie dokonania tej dostawy podatnik wiedział lub miał uzasadnione podstawy do tego, aby przypuszczać, że cała kwota podatku przypadająca na dokonaną na jego rzecz dostawę lub jej część nie zostanie wpłacona na rachunek urzędu skarbowego.] <1. Podatnik, o którym mowa w art. 15, na rzecz którego dokonano:
 
-1. Podatnik, o którym mowa w art. 15, na rzecz którego dokonano dostawy towarów, o których mowa w załączniku nr 15 do ustawy, odpowiada solidarnie wraz z podmiotem dokonującym tej dostawy za jego zaległości podatkowe, w części podatku proporcjonalnie przypadającej na dostawę dokonaną na jego rzecz, jeżeli w momencie dokonania tej dostawy podatnik wiedział lub miał uzasadnione podstawy do tego, aby przypuszczać, że cała kwota podatku przypadająca na dokonaną na jego rzecz dostawę lub jej część nie zostanie wpłacona na rachunek urzędu skarbowego.
-
-2. Podatnik miał uzasadnione podstawy do tego, aby przypuszczać, że cała kwota podatku przypadająca na dokonaną na jego rzecz dostawę towarów lub jej część nie zostanie wpłacona na rachunek urzędu skarbowego, jeżeli okoliczności towarzyszące tej dostawie towarów lub warunki, na jakich została ona dokonana, odbiegały od okoliczności lub warunków zwykle występujących w obrocie tymi towarami, w szczególności jeżeli cena za dostarczone podatnikowi towary była bez uzasadnienia ekonomicznego niższa od ich wartości rynkowej.
+- **1)** dostawy towarów, o których mowa w załączniku nr 15 do ustawy, lub
+- **2)** świadczenia usług, o których mowa w załączniku nr 16 do ustawy – odpowiada solidarnie wraz z podmiotem dokonującym tej dostawy towarów lub tego świadczenia usług za jego zaległości podatkowe w części podatku proporcjonalnie przypadającej na dostawę towarów lub świadczenie usług dokonane na jego rzecz, jeżeli w momencie dokonania tej dostawy towarów lub tego świadczenia usług wiedział lub miał uzasadnione podstawy do tego, aby przypuszczać, że cała kwota podatku przypadająca na dokonane na jego rzecz dostawę towarów lub świadczenie usług lub jej część nie zostanie wpłacona na rachunek urzędu skarbowego.> [2. Podatnik miał uzasadnione podstawy do tego, aby przypuszczać, że cała kwota podatku przypadająca na dokonaną na jego rzecz dostawę towarów lub jej część nie zostanie wpłacona na rachunek urzędu skarbowego, jeżeli okoliczności towarzyszące tej dostawie towarów lub warunki, na jakich została ona dokonana, odbiegały od okoliczności lub warunków zwykle występujących w obrocie tymi towarami, w szczególności jeżeli cena za dostarczone podatnikowi towary była bez uzasadnienia ekonomicznego niższa od ich wartości rynkowej.] <2. Podatnik miał uzasadnione podstawy do tego, aby przypuszczać, że cała kwota podatku przypadająca na dokonane na jego rzecz dostawę towarów lub świadczenie usług lub jej część nie zostanie wpłacona na rachunek urzędu skarbowego, jeżeli:
+- **1)** okoliczności towarzyszące tej dostawie towarów lub temu świadczeniu usług lub
+- **2)** warunki, na jakich ta dostawa towarów lub to świadczenie usług zostały dokonane – odbiegały od okoliczności lub warunków zwykle występujących w obrocie tymi towarami lub przy świadczeniu tych usług, w szczególności jeżeli cena za dostarczone podatnikowi towary lub wykonane usługi była bez uzasadnienia ekonomicznego niższa od ich wartości rynkowej.
 
 3. Przepisu ust. 1 nie stosuje się:
 
@@ -4184,11 +4179,11 @@ source: pdf
     - **a)** nabycie to jest dokonywane na stacjach paliw lub stacjach gazu płynnego, do standardowych zbiorników pojazdów używanych przez podatników nabywających te towary, do napędu tych pojazdów,
     - **b)** dostawy tych towarów dokonuje podatnik dostarczający gaz przewodowy za pośrednictwem własnych sieci przesyłowych lub dystrybucyjnych;
 
-- **2)** jeżeli powstanie zaległości podatkowych nie wiązało się z uczestnictwem podmiotu dokonującego dostawy towarów, o którym mowa w ust. 1, w nierzetelnym rozliczaniu podatku w celu odniesienia korzyści majątkowej;
+- **2)** jeżeli powstanie zaległości podatkowych nie wiązało się z uczestnictwem podmiotu dokonującego dostawy towarów lub świadczenia usług w nierzetelnym rozliczaniu podatku w celu odniesienia korzyści majątkowej;
 - **3)** (uchylony)
 - **4)** (uchylony)
 - **5)** do nabycia towarów udokumentowanego fakturą, w której kwota należności ogółem przekracza kwotę 15 000 zł lub jej równowartość wyrażoną w walucie obcej, przy czym do przeliczania na złote kwot wyrażonych w walucie obcej stosuje się zasady przeliczania kwot stosowane w celu określenia podstawy opodatkowania;
-- **6)** do nabycia towarów, za które podatnik dokonał zapłaty z zastosowaniem mechanizmu podzielonej płatności.
+- **7)** do nabycia usług, jeżeli nabycie jest udokumentowane fakturą, w której kwota należności ogółem jest poniżej kwoty 15 000 zł lub jej równowartości wyrażonej w walucie obcej, chyba że łączna wartość tych usług, nabywanych od jednego podmiotu świadczącego te usługi, bez kwoty podatku, w danym miesiącu była wyższa niż 50 000 zł, przy czym do przeliczania na złote kwot wyrażonych w walucie obcej stosuje się zasady przeliczania kwot stosowane w celu określenia podstawy opodatkowania.
 
 4. Jeżeli podatnik wykaże, że okoliczności lub warunki, o których mowa w ust. 2, nie miały wpływu na niezapłacenie podatku, przepisu ust. 1 nie stosuje się.
 
@@ -4243,7 +4238,7 @@ source: pdf
     - **a)** przypadku, gdy zapłata dotyczy czynności, o których mowa w art. 19a ust. 1b i ust. 5 pkt 4 oraz art. 106a pkt 3 i 4,
     - **b)** wewnątrzwspólnotowej dostawy towarów,
 
-- **2)** sprzedaż zwolnioną, o której mowa w ust. 2, z zastrzeżeniem art. 117 pkt 1 i art. 118 – jeżeli żądanie jej wystawienia zostało zgłoszone w terminie 3 miesięcy, licząc od końca miesiąca, w którym dostarczono towar lub wykonano usługę bądź otrzymano całość lub część zapłaty.
+- **2)** sprzedaż zwolnioną, o której mowa w ust. 2, z zastrzeżeniem [art. 117 pkt 1] <art. 117 ust. 1 pkt 1> i art. 118 – jeżeli żądanie jej wystawienia zostało zgłoszone w terminie 3 miesięcy, licząc od końca miesiąca, w którym dostarczono towar lub wykonano usługę bądź otrzymano całość lub część zapłaty.
 
 4. (uchylony) 4a. Podatnik korzystający z procedur szczególnych, o których mowa w dziale XII w rozdziałach 6a, 7 i 9, może wystawić fakturę dokumentującą czynności, o których mowa w art. 106a pkt 3 i 4.
 
@@ -4334,11 +4329,11 @@ source: pdf
 
 - **1)** w przypadku, o którym mowa w art. 106a pkt 2 lit. a – danych określonych w ust. 1 pkt 10 i 12–14;
 - **2)** w przypadku, o którym mowa w art. 106a pkt 2 lit. b – danych określonych w ust. 1 pkt 5 i 12–14;
-- **3)** w przypadku gdy kwota należności ogółem nie przekracza kwoty 450 zł albo kwoty 100 euro, jeżeli kwota ta określona jest w euro – danych określonych w ust. 1 pkt 3 dotyczących nabywcy i danych określonych w ust. 1 pkt 8, 9 i 11–14, pod warunkiem że zawiera dane pozwalające określić dla poszczególnych stawek podatku kwotę podatku.
+- **3)** w przypadku gdy kwota należności ogółem nie przekracza kwoty 450 zł albo kwoty 100 euro, jeżeli kwota ta określona jest w euro – danych określonych w ust. 1 pkt 3 dotyczących nabywcy i danych określonych w ust. 1 pkt 8, 9 i 11– 14, pod warunkiem że zawiera dane pozwalające określić dla poszczególnych stawek podatku kwotę podatku.
 
 6. Przepisu ust. 5 pkt 3 nie stosuje się w przypadku wewnątrzwspólnotowej sprzedaży towarów na odległość, sprzedaży na odległość towarów importowanych, sprzedaży, dla której nie jest na fakturze podawany numer, o którym mowa w ust. 1 pkt 5, wewnątrzwspólnotowej dostawy towarów oraz w przypadku, o którym mowa w art. 106a pkt 2 lit. a.
 
-7. Kwotę podatku w odniesieniu do dostarczanych towarów lub świadczonych usług objętych daną stawką podatku podatnik może obliczyć według następującego wzoru: WB×SP KP = 100+SP gdzie: KP – oznacza kwotę podatku, WB – oznacza wartość dostarczonych towarów lub wykonanych usług objętych stawką podatku, uwzględniającą kwotę podatku (wartość sprzedaży brutto), SP – oznacza stawkę podatku.
+7. Kwotę podatku w odniesieniu do dostarczanych towarów lub świadczonych usług objętych daną stawką podatku podatnik może obliczyć według następującego wzoru: 𝑊𝐵 ×𝑆𝑃 𝐾𝑃 = 100+𝑆𝑃 gdzie: 𝐾𝑃 – oznacza kwotę podatku, 𝑊B – oznacza wartość dostarczonych towarów lub wykonanych usług objętych stawką podatku, uwzględniającą kwotę podatku (wartość sprzedaży brutto), 𝑆𝑃 – oznacza stawkę podatku.
 
 8. W przypadku gdy podatnik oblicza kwotę podatku zgodnie z ust. 7, zamiast ceny jednostkowej netto podatnik może wykazywać na fakturze cenę wraz z kwotą podatku (cenę jednostkową brutto), a zamiast wartości sprzedaży netto – wartość sprzedaży brutto.
 
@@ -4348,7 +4343,7 @@ source: pdf
 
 11. Kwoty podatku wykazuje się w złotych. Kwoty podatku wyrażone w walucie obcej wykazuje się w złotych przy zastosowaniu zasad przeliczania na złote przyjętych dla przeliczania kwot stosowanych do określenia podstawy opodatkowania. Kwoty wykazywane w fakturze zaokrągla się do pełnych groszy, przy czym końcówki poniżej 0,5 grosza pomija się, a końcówki od 0,5 grosza zaokrągla się do 1 grosza.
 
-12. W przypadku stwierdzenia, że podatnik wystawił fakturę z naruszeniem ust. 1 pkt 18a, naczelnik urzędu skarbowego lub naczelnik urzędu celnoskarbowego ustala dodatkowe zobowiązanie podatkowe w wysokości odpowiadającej 30 % kwoty podatku przypadającej na dostawę towarów lub świadczenie usług wymienionych w załączniku nr 15 do ustawy, wykazanej na tej fakturze. W stosunku do osób fizycznych, które za ten sam czyn ponoszą odpowiedzialność za wykroczenie skarbowe albo za przestępstwo skarbowe, dodatkowego zobowiązania podatkowego nie ustala się.
+12. W przypadku stwierdzenia, że podatnik wystawił fakturę z naruszeniem ust. 1 pkt 18a, naczelnik urzędu skarbowego lub naczelnik urzędu celno-skarbowego ustala dodatkowe zobowiązanie podatkowe w wysokości odpowiadającej 30 % kwoty podatku przypadającej na dostawę towarów lub świadczenie usług wymienionych w załączniku nr 15 do ustawy, wykazanej na tej fakturze. W stosunku do osób fizycznych, które za ten sam czyn ponoszą odpowiedzialność za wykroczenie skarbowe albo za przestępstwo skarbowe, dodatkowego zobowiązania podatkowego nie ustala się.
 
 13. Przepisu ust. 12 nie stosuje się, jeżeli zapłata kwoty odpowiadającej kwocie podatku przypadającej na dostawę towarów lub świadczenie usług wymienionych w załączniku nr 15 do ustawy, wykazanej na fakturze, została dokonana z zastosowaniem mechanizmu podzielonej płatności.
 
@@ -4358,7 +4353,7 @@ source: pdf
 
 - **1)** dane, o których mowa w art. 106e ust. 1 pkt 1–6;
 - **2)** otrzymaną kwotę zapłaty;
-- **3)** kwotę podatku wyliczoną według wzoru: ZB×SP KP = 100+SP gdzie: KP – oznacza kwotę podatku, ZB – oznacza kwotę otrzymanej całości lub części zapłaty, SP – oznacza stawkę podatku;
+- **3)** kwotę podatku wyliczoną według wzoru: 𝑍𝐵 ×𝑆𝑃 𝐾𝑃 = 100+𝑆𝑃 gdzie: 𝐾𝑃 – oznacza kwotę podatku, 𝑍𝐵 – oznacza kwotę otrzymanej całości lub części zapłaty, 𝑆P – oznacza stawkę podatku;
 - **4)** dane dotyczące zamówienia lub umowy, a w szczególności: nazwę (rodzaj) towaru lub usługi, ilość zamówionych towarów, wartość zamówionych towarów lub usług bez kwoty podatku, stawki podatku, kwoty podatku oraz wartość zamówienia lub umowy z uwzględnieniem kwoty podatku.
 
 2. Przepisy art. 106e ust. 1 pkt 16–21 i 24–27 oraz ust. 2–6, 10 i 11 stosuje się odpowiednio.
@@ -4412,7 +4407,7 @@ source: pdf
 
 6. W przypadku gdy faktura ustrukturyzowana jest wystawiana na rzecz nabywcy, o którym mowa w ust. 4 pkt 5 i 6, i jest otrzymywana przez tego nabywcę przy użyciu Krajowego Systemu e-Faktur, podatnik jest obowiązany zapewnić temu nabywcy dostęp do tej faktury w Krajowym Systemie e-Faktur poprzez podanie kodu, o którym mowa w ust. 5, oraz danych umożliwiających zidentyfikowanie tej faktury w Krajowym Systemie e-Faktur.
 
-7. Ustrukturyzowaną fakturę elektroniczną, o której mowa w ustawie z dnia 9 listopada 2018 r. o elektronicznym fakturowaniu w zamówieniach publicznych, koncesjach na roboty budowlane lub usługi oraz partnerstwie publiczno-prywatnym (Dz. U. z 2020 r. poz. 1666 oraz z 2023 r. poz. 1598), przesłaną przy użyciu platformy w rozumieniu art. 1 pkt 1 tej ustawy lub systemu teleinformatycznego obsługiwanego przez OpenPEPPOL w rozumieniu art. 2 pkt 2 tej ustawy, spełniającą wymagania określone w normie europejskiej, o której mowa w art. 9 ust. 1 tej ustawy, po przesłaniu do Krajowego Systemu e-Faktur i przydzieleniu numeru identyfikującego fakturę w Krajowym Systemie e-Faktur, uznaje się za fakturę ustrukturyzowaną.
+7. Ustrukturyzowaną fakturę elektroniczną, o której mowa w ustawie z dnia 9 listopada 2018 r. o elektronicznym fakturowaniu w zamówieniach publicznych, koncesjach na roboty budowlane lub usługi oraz partnerstwie publiczno-prywatnym (Dz. U. z 2026 r. poz. 276), przesłaną przy użyciu platformy w rozumieniu art. 1 pkt 1 tej ustawy lub systemu teleinformatycznego obsługiwanego przez OpenPEPPOL w rozumieniu art. 2 pkt 2 tej ustawy, spełniającą wymagania określone w normie europejskiej, o której mowa w art. 9 ust. 1 tej ustawy, po przesłaniu do Krajowego Systemu e-Faktur i przydzieleniu numeru identyfikującego fakturę w Krajowym Systemie e-Faktur, uznaje się za fakturę ustrukturyzowaną.
 
 8. Minister właściwy do spraw finansów publicznych udostępnia na elektronicznej platformie usług administracji publicznej wzór faktury ustrukturyzowanej.
 
@@ -4475,7 +4470,9 @@ source: pdf
 1. W przypadku gdy faktura dotyczy sprzedaży zaewidencjonowanej przy zastosowaniu kasy rejestrującej, podatnik wraz z danymi identyfikującymi tę fakturę zostawia w dokumentacji:
 
 - **1)** numer dokumentu oraz numer unikatowy kasy rejestrującej zawarte na paragonie fiskalnym lub
-- **2)** paragon fiskalny w postaci papierowej dotyczący tej sprzedaży. [2. Przepis ust. 1 nie dotyczy sprzedaży dokumentowanej fakturą wystawianą przy zastosowaniu kasy rejestrującej, w przypadkach gdy wartość sprzedaży i kwota podatku są zaewidencjonowane w raporcie fiskalnym dobowym kasy.]
+- **2)** paragon fiskalny w postaci papierowej dotyczący tej sprzedaży.
+
+2. (uchylony)
 
 3. (uchylony)
 
@@ -4483,20 +4480,20 @@ source: pdf
 
 **Art. 106i.**
 
-1. Fakturę wystawia się nie później niż 15. dnia miesiąca następującego po miesiącu, w którym dokonano dostawy towaru lub wykonano usługę, z zastrzeżeniem ust. 2‒9.
+1. Fakturę wystawia się niepóźniej niż 15. dnia miesiąca następującego po miesiącu, w którym dokonano dostawy towaru lub wykonano usługę, z zastrzeżeniem ust. 2‒9.
 
-2. Jeżeli przed dokonaniem dostawy towaru lub wykonaniem usługi otrzymano całość lub część zapłaty, o której mowa w art. 106b ust. 1 pkt 4, fakturę wystawia się nie później niż 15. dnia miesiąca następującego po miesiącu, w którym otrzymano całość lub część zapłaty od nabywcy.
+2. Jeżeli przed dokonaniem dostawy towaru lub wykonaniem usługi otrzymano całość lub część zapłaty, o której mowa w art. 106b ust. 1 pkt 4, fakturę wystawia się niepóźniej niż 15. dnia miesiąca następującego po miesiącu, w którym otrzymano całość lub część zapłaty od nabywcy.
 
-3. Fakturę wystawia się nie później niż:
+3. Fakturę wystawia się niepóźniej niż:
 
 - **1)** 30. dnia od dnia wykonania usług – w przypadku, o którym mowa w art. 19a ust. 5 pkt 3 lit. a;
 - **2)** 60. dnia od dnia wydania towarów – w przypadku, o którym mowa w art. 19a ust. 5 pkt 3 lit. b, z zastrzeżeniem ust. 4;
 - **3)** 90. dnia od dnia wykonania czynności – w przypadku, o którym mowa w art. 19a ust. 5 pkt 3 lit. c;
 - **4)** z upływem terminu płatności – w przypadku, o którym mowa w art. 19a ust. 5 pkt 4.
 
-4. W przypadku dostawy towarów, o których mowa w art. 19a ust. 5 pkt 3 lit. b, gdy umowa przewiduje rozliczenie zwrotów wydawnictw, fakturę wystawia się nie później niż 120. dnia od pierwszego dnia wydania towarów.
+4. W przypadku dostawy towarów, o których mowa w art. 19a ust. 5 pkt 3 lit. b, gdy umowa przewiduje rozliczenie zwrotów wydawnictw, fakturę wystawia się niepóźniej niż 120. dnia od pierwszego dnia wydania towarów.
 
-5. W przypadku, o którym mowa w art. 29a ust. 12, fakturę wystawia się nie później niż:
+5. W przypadku, o którym mowa w art. 29a ust. 12, fakturę wystawia się niepóźniej niż:
 
 - **1)** 7. dnia od określonego w umowie dnia zwrotu opakowania;
 - **2)** 60. dnia od dnia wydania opakowania, jeżeli w umowie nie określono terminu zwrotu opakowania.
@@ -4504,7 +4501,7 @@ source: pdf
 6. W przypadkach, o których mowa w art. 106b ust. 3, fakturę wystawia się:
 
 - **1)** zgodnie z ust. 1 i 2 – jeżeli żądanie wystawienia faktury zostało zgłoszone do końca miesiąca, w którym dostarczono towar lub wykonano usługę bądź otrzymano całość lub część zapłaty;
-- **2)** nie później niż 15. dnia od dnia zgłoszenia żądania – jeżeli żądanie wystawienia faktury zostało zgłoszone po upływie miesiąca, o którym mowa w pkt 1.
+- **2)** niepóźniej niż 15. dnia od dnia zgłoszenia żądania – jeżeli żądanie wystawienia faktury zostało zgłoszone po upływie miesiąca, o którym mowa w pkt 1.
 
 6a. (uchylony)
 
@@ -4648,7 +4645,7 @@ source: pdf
 
 1. Podatnik obowiązany do wystawiania faktur ustrukturyzowanych może wystawiać faktury w postaci elektronicznej, zgodnie ze wzorem udostępnionym na podstawie art. 106gb ust. 8.
 
-2. W przypadku gdy podatnik wystawi fakturę w sposób określony w ust. 1, jest obowiązany niezwłocznie, nie później niż w następnym dniu roboczym po dniu jej wystawienia, przesłać tę fakturę do Krajowego Systemu e-Faktur w celu przydzielenia numeru identyfikującego tę fakturę w Krajowym Systemie e-Faktur.
+2. W przypadku gdy podatnik wystawi fakturę w sposób określony w ust. 1, jest obowiązany niezwłocznie, niepóźniej niż w następnym dniu roboczym po dniu jej wystawienia, przesłać tę fakturę do Krajowego Systemu e-Faktur w celu przydzielenia numeru identyfikującego tę fakturę w Krajowym Systemie e-Faktur.
 
 3. Faktura, o której mowa w ust. 1, jest otrzymywana przez nabywcę przy użyciu Krajowego Systemu e-Faktur.
 
@@ -4717,7 +4714,7 @@ source: pdf
 
 11. Fakturę korygującą fakturę, o której mowa w ust. 1, wystawia się po przydzieleniu tej fakturze numeru identyfikującego w Krajowym Systemie e-Faktur.
 
-12. W przypadku wystawienia w okresie trwania awarii, o której mowa w ust. 1, faktury korygującej do faktury ustrukturyzowanej przepisy ust. 1– 11 stosuje się odpowiednio.
+12. W przypadku wystawienia w okresie trwania awarii, o której mowa w ust. 1, faktury korygującej do faktury ustrukturyzowanej przepisy ust. 1–11 stosuje się odpowiednio.
 
 13. W przypadku gdy faktura, o której mowa w ust. 1, ulegnie zniszczeniu albo zaginie, podatnik:
 
@@ -4732,7 +4729,7 @@ source: pdf
 
 1. W okresie trwania niedostępności Krajowego Systemu e-Faktur, o której mowa w art. 106ne ust. 4, podatnik wystawia faktury w postaci elektronicznej zgodnie ze wzorem udostępnionym na podstawie art. 106gb ust. 8.
 
-2. Podatnik jest obowiązany przesłać faktury, o których mowa w ust. 1, do Krajowego Systemu e-Faktur w celu przydzielenia numeru identyfikującego te faktury w Krajowym Systemie e-Faktur nie później niż w następnym dniu roboczym po dniu zakończenia okresu trwania niedostępności Krajowego Systemu e-Faktur, o której mowa w art. 106ne ust. 4.
+2. Podatnik jest obowiązany przesłać faktury, o których mowa w ust. 1, do Krajowego Systemu e-Faktur w celu przydzielenia numeru identyfikującego te faktury w Krajowym Systemie e-Faktur niepóźniej niż w następnym dniu roboczym po dniu zakończenia okresu trwania niedostępności Krajowego Systemu e-Faktur, o której mowa w art. 106ne ust. 4.
 
 3. W przypadku gdy w terminie, o którym mowa w ust. 2, zostanie zamieszczony komunikat o wystąpieniu awarii, o którym mowa w:
 
@@ -4756,7 +4753,7 @@ source: pdf
 
 3. Karę pieniężną uiszcza się, bez wezwania naczelnika urzędu skarbowego, na rachunek bankowy właściwego urzędu skarbowego w terminie 14 dni od dnia doręczenia decyzji o nałożeniu tej kary.
 
-4. W przypadku niedopełnienia przez podatnika obowiązku, o którym mowa w art. 106ga ust. 1, art. 106nda ust. 2, art. 106nf ust. 4 lub art. 106nh ust. 2, nie wszczyna się postępowania w sprawach o przestępstwa skarbowe lub wykroczenia skarbowe. <5. W zakresie nieuregulowanym do nakładania kary pieniężnej stosuje się przepisy działu IVA ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572).
+4. W przypadku niedopełnienia przez podatnika obowiązku, o którym mowa w art. 106ga ust. 1, art. 106nda ust. 2, art. 106nf ust. 4 lub art. 106nh ust. 2, nie wszczyna się postępowania w sprawach o przestępstwa skarbowe lub wykroczenia skarbowe. <5. W zakresie nieuregulowanym do nakładania kary pieniężnej stosuje się przepisy działu IVA ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).
 
 6. Do postępowania w sprawie nakładania kary pieniężnej stosuje się odpowiednio przepisy działu IV Ordynacji podatkowej.
 
@@ -4784,7 +4781,7 @@ source: pdf
     - **b)** zgłoszenie o zamiarze zaprzestania wystawiania i przesyłania do Krajowego Systemu e-Faktur faktur z załącznikiem,
 
 - **8)** szczegółowy sposób postępowania w sprawie potwierdzenia możliwości wystawiania i przesyłania do Krajowego Systemu e-Faktur faktur z załącznikiem oraz w sprawie odebrania możliwości wystawiania i przesyłania do Krajowego Systemu e-Faktur faktur z załącznikiem,
-- **9)** wymagania techniczne, jakie powinny być spełnione przy wystawianiu i przesyłaniu do Krajowego Systemu e-Faktur faktur z załącznikiem” – uwzględniając konieczność zapewnienia prawidłowości identyfikacji i weryfikacji podmiotów, o których mowa w art. 106nb, zapewnienia dostępu do faktur ustrukturyzowanych, faktur, o których mowa w art. 106nda ust. 1, art. 106nf ust. 1 i art. 106nh ust. 1, po przesłaniu ich do Krajowego Systemu e-Faktur, oraz faktur VAT RR i faktur VAT RR KOREKTA wystawionych przy użyciu Krajowego Systemu e-Faktur, umożliwienia weryfikacji danych z tych faktur i zapewnienia autentyczności pochodzenia i integralności ich treści oraz możliwości zapoznania się z ich treścią, a także zapewnienia podatnikom możliwości wystawiania faktur z załącznikiem.
+- **9)** wymagania techniczne, jakie powinny być spełnione przy wystawianiu i przesyłaniu do Krajowego Systemu e-Faktur faktur z załącznikiem – uwzględniając konieczność zapewnienia prawidłowości identyfikacji i weryfikacji podmiotów, o których mowa w art. 106nb, zapewnienia dostępu do faktur ustrukturyzowanych, faktur, o których mowa w art. 106nda ust. 1, art. 106nf ust. 1 i art. 106nh ust. 1, po przesłaniu ich do Krajowego Systemu e-Faktur, oraz faktur VAT RR i faktur VAT RR KOREKTA wystawionych przy użyciu Krajowego Systemu e-Faktur, umożliwienia weryfikacji danych z tych faktur i zapewnienia autentyczności pochodzenia i integralności ich treści oraz możliwości zapoznania się z ich treścią, a także zapewnienia podatnikom możliwości wystawiania faktur z załącznikiem.
 
 **Art. 106s.** Minister właściwy do spraw finansów publicznych może określić, w drodze rozporządzenia, przypadki odpowiednio udokumentowanych dostaw towarów lub świadczenia usług, w których nie ma obowiązku wystawiania faktur ustrukturyzowanych, oraz przypadki, w których mimo braku obowiązku można wystawiać faktury ustrukturyzowane, uwzględniając:
 
@@ -4833,12 +4830,12 @@ source: pdf
 - **3)** numer faktury, w związku z którą dokonywana jest płatność, a w przypadku faktury ustrukturyzowanej – numer identyfikujący tę fakturę w Krajowym Systemie e-Faktur;
 - **4)** numer, za pomocą którego dostawca towaru lub usługodawca jest zidentyfikowany na potrzeby podatku.
 
-3a. W przypadku wystawienia na rzecz podatnika przez jednego dostawcę lub usługodawcę w okresie nie krótszym niż jeden dzień i nie dłuższym niż jeden miesiąc więcej niż jednej faktury zapłata z zastosowaniem mechanizmu podzielonej płatności może dotyczyć więcej niż jednej faktury.
+3a. W przypadku wystawienia na rzecz podatnika przez jednego dostawcę lub usługodawcę w okresie niekrótszym niż jeden dzień i niedłuższym niż jeden miesiąc więcej niż jednej faktury zapłata z zastosowaniem mechanizmu podzielonej płatności może dotyczyć więcej niż jednej faktury.
 
 3b. W przypadku, o którym mowa w ust. 3a, komunikat przelewu, o którym mowa w ust. 3:
 
-- **1)** obejmuje wszystkie faktury wystawione dla podatnika przez jednego dostawcę lub usługodawcę w okresie nie krótszym niż jeden dzień i nie dłuższym niż jeden miesiąc – w przypadku faktur innych niż faktury ustrukturyzowane;
-- **1a)** obejmuje dowolne faktury wystawione dla podatnika przez jednego dostawcę lub usługodawcę w okresie nie krótszym niż jeden dzień i nie dłuższym niż jeden miesiąc – w przypadku faktur ustrukturyzowanych;
+- **1)** obejmuje wszystkie faktury wystawione dla podatnika przez jednego dostawcę lub usługodawcę w okresie niekrótszym niż jeden dzień i niedłuższym niż jeden miesiąc – w przypadku faktur innych niż faktury ustrukturyzowane;
+- **1a)** obejmuje dowolne faktury wystawione dla podatnika przez jednego dostawcę lub usługodawcę w okresie niekrótszym niż jeden dzień i niedłuższym niż jeden miesiąc – w przypadku faktur ustrukturyzowanych;
 - **2)** zawiera kwotę odpowiadającą sumie kwot podatku wykazanych w fakturach, o których mowa w pkt 1 i 1a.
 
 3c. W przypadku, o którym mowa w ust. 3a, w komunikacie przelewu, o którym mowa w ust. 3, w miejsce informacji, o której mowa w ust. 3 pkt 3, wpisuje się:
@@ -4891,7 +4888,7 @@ source: pdf
 
 5a. Przepisu ust. 5 pkt 1 nie stosuje się w przypadku, gdy zaległości podatkowe zostały objęte decyzją wydaną na podstawie art. 67a § 1 pkt 2 Ordynacji podatkowej.
 
-6. Podatnik będący państwową jednostką budżetową dysponuje środkami zgromadzonymi na rachunkach VAT prowadzonych dla rachunków rozliczeniowych, o których mowa w art. 196 ust. 1 pkt 2 i 5 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2024 r. poz. 1530, 1572, 1717, 1756 i 1907 oraz z 2025 r. poz. 39), na podstawie przepisów tej ustawy.
+6. Podatnik będący państwową jednostką budżetową dysponuje środkami zgromadzonymi na rachunkach VAT prowadzonych dla rachunków rozliczeniowych, o których mowa w art. 196 ust. 1 pkt 2 i 5 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, z późn. zm. ), na podstawie przepisów tej ustawy.
 
 7. W przypadku rozwiązania spółki cywilnej lub spółki handlowej niemającej osobowości prawnej z wnioskiem, o którym mowa w ust. 1, mogą wystąpić również osoby, które były wspólnikami tych spółek. Przepisy ust. 2–5a stosuje się odpowiednio.
 
@@ -4937,13 +4934,13 @@ source: pdf
 - **1)** została wystawiona przez podmiot nieistniejący;
 - **2)** stwierdza czynności, które nie zostały dokonane;
 - **3)** podaje kwoty niezgodne z rzeczywistością;
-- **4)** potwierdza czynności, do których mają zastosowanie przepisy art. 58 i art. 83 Kodeksu cywilnego.
+- **4)** potwierdza czynności dokonane w warunkach nadużycia prawa, o którym mowa w art. 5 ust. 5.
 
 4. Przepisu ust. 2 nie stosuje się do zaległości podatkowej w podatku przekraczającej dwukrotność kwoty podatku naliczonego wykazanej w złożonej deklaracji podatkowej.
 
 **Art. 108d.**
 
-1. Jeżeli zapłata zobowiązania podatkowego z tytułu podatku następuje w całości z rachunku VAT w terminie wcześniejszym niż termin zapłaty podatku, kwotę zobowiązania podatkowego z tytułu podatku można obniżyć o kwotę wyliczoną według wzoru: n S = Z ×r× 360 w którym poszczególne symbole oznaczają: S – kwotę, o którą obniża się kwotę zobowiązania podatkowego z tytułu podatku, Z – kwotę zobowiązania podatkowego z tytułu podatku wynikającą z deklaracji podatkowej przed obniżeniem tego zobowiązania, r – stopę referencyjną Narodowego Banku Polskiego obowiązującą na dwa dni robocze przed dniem zapłaty podatku, n – liczbę dni od dnia, w którym obciążono rachunek bankowy albo rachunek w spółdzielczej kasie oszczędnościowo-kredytowej, dla których jest prowadzony rachunek VAT, z wyłączeniem tego dnia, do dnia, w którym upływa termin zapłaty podatku, włącznie z tym dniem.
+1. Jeżeli zapłata zobowiązania podatkowego z tytułu podatku następuje w całości z rachunku VAT w terminie wcześniejszym niż termin zapłaty podatku, kwotę zobowiązania podatkowego z tytułu podatku można obniżyć o kwotę wyliczoną według wzoru: 𝑛 𝑆 = 𝑍 ×𝑟× 360 w którym poszczególne symbole oznaczają: S – kwotę, o którą obniża się kwotę zobowiązania podatkowego z tytułu podatku, Z – kwotę zobowiązania podatkowego z tytułu podatku wynikającą z deklaracji podatkowej przed obniżeniem tego zobowiązania, r – stopę referencyjną Narodowego Banku Polskiego obowiązującą na dwa dni robocze przed dniem zapłaty podatku, n – liczbę dni od dnia, w którym obciążono rachunek bankowy albo rachunek w spółdzielczej kasie oszczędnościowo-kredytowej, dla których jest prowadzony rachunek VAT, z wyłączeniem tego dnia, do dnia, w którym upływa termin zapłaty podatku, włącznie z tym dniem.
 
 2. Kwotę, o którą obniża się kwotę zobowiązania podatkowego z tytułu podatku, zaokrągla się do pełnych złotych.
 
@@ -4967,7 +4964,7 @@ source: pdf
 
 7. W razie uzasadnionych wątpliwości dotyczących wniosku o zwrot kosztów lub dołączonych do niego dokumentów naczelnik drugiego urzędu skarbowego zwraca się do wnioskodawcy o dodatkowe wyjaśnienia.
 
-8. W przypadku, o którym mowa w ust. 7, zwrot kosztów, o których mowa w ust. 1, może nastąpić w terminie późniejszym niż określony w ust. 6 oraz w wysokości kwot faktycznie uznanych, nie później jednak niż w terminie 30 dni od dnia otrzymania dodatkowych wyjaśnień. Od kwot zwróconych w terminie późniejszym niż określony w ust. 6 nie przysługują odsetki za zwłokę.
+8. W przypadku, o którym mowa w ust. 7, zwrot kosztów, o których mowa w ust. 1, może nastąpić w terminie późniejszym niż określony w ust. 6 oraz w wysokości kwot faktycznie uznanych, niepóźniej jednak niż w terminie 30 dni od dnia otrzymania dodatkowych wyjaśnień. Od kwot zwróconych w terminie późniejszym niż określony w ust. 6 nie przysługują odsetki za zwłokę.
 
 9. Odmowa zwrotu kosztów, o których mowa w ust. 1, następuje w drodze postanowienia, na które służy zażalenie.
 
@@ -4989,7 +4986,7 @@ source: pdf
 
 **Art. 109.**
 
-1. Podatnicy, u których sprzedaż jest zwolniona od podatku na podstawie art. 113 ust. 1 i 9 albo art. 113a ust. 1, są obowiązani prowadzić ewidencję sprzedaży za dany dzień, nie później jednak niż przed dokonaniem sprzedaży w dniu następnym.
+1. Podatnicy, u których sprzedaż jest zwolniona od podatku na podstawie art. 113 ust. 1 i 9 albo art. 113a ust. 1, są obowiązani prowadzić ewidencję sprzedaży za dany dzień, niepóźniej jednak niż przed dokonaniem sprzedaży w dniu następnym.
 
 2. W przypadku stwierdzenia, że podatnik nie prowadzi ewidencji, o której mowa w ust. 1, albo prowadzi ją w sposób nierzetelny, a na podstawie dokumentacji nie jest możliwe ustalenie wartości sprzedaży, organ podatkowy określi, w drodze oszacowania, wartość sprzedaży opodatkowanej i ustali od niej kwotę podatku należnego. Jeżeli nie można określić przedmiotu opodatkowania, kwotę podatku ustala się przy zastosowaniu stawki 22 %.
 
@@ -5053,9 +5050,7 @@ source: pdf
 
 11. Podmioty, o których mowa w art. 10 ust. 1 pkt 2, są obowiązane prowadzić ewidencję, na podstawie której można określić wartość nabywanych przez nie towarów z innych państw członkowskich; prowadzenie ewidencji powinno zapewnić wskazanie dnia, w którym wartość nabywanych przez te podmioty towarów z innych państw członkowskich przekroczy kwotę 50 000 zł, z uwzględnieniem wartości towarów określonych w art. 10 ust. 3.
 
-11a. Dostawcy, o których mowa w art. 22a ust. 1 pkt 1, których towary w momencie rozpoczęcia ich wysyłki lub transportu znajdują się na terytorium kraju, oraz podatnicy, o których mowa w art. 28k ust. 2, posiadający siedzibę działalności gospodarczej, a w razie braku takiej siedziby – stałe miejsce zamieszkania lub zwykłe miejsce pobytu, tylko na terytorium kraju, są obowiązani prowadzić ewidencję, na podstawie której można określić łączną wartość dostaw dokonywanych na rzecz podmiotów, o których mowa w art. 2 pkt 22a, oraz świadczonych usług, o których mowa w art. 28k ust. 1. Ewidencja powinna zapewnić również wskazanie dostawy lub usługi, w związku z którymi nastąpiło przekroczenie kwoty, o której mowa w art. 22a ust. 1 pkt 3 lub art. 28k ust. 2 pkt 3.
-
-11b. Podatnicy, na rzecz których są przemieszczane towary z terytorium państwa członkowskiego innego niż terytorium kraju na terytorium kraju w procedurze magazynu typu call-off stock, o której mowa w dziale II rozdziale 3a, są obowiązani prowadzić ewidencję tych towarów zgodnie z wymogami, o których mowa w art. 54a ust. 2 rozporządzenia 282/2011.
+11a. Dostawcy, o których mowa w art. 22a ust. 1 pkt 1, których towary w momencie rozpoczęcia ich wysyłki lub transportu znajdują się na terytorium kraju, oraz podatnicy, o których mowa w art. 28k ust. 2, posiadający siedzibę działalności gospodarczej, a w razie braku takiej siedziby – stałe miejsce zamieszkania lub zwykłe miejsce pobytu, tylko na terytorium kraju, są obowiązani prowadzić ewidencję, na podstawie której można określić łączną wartość dostaw dokonywanych na rzecz podmiotów, o których mowa w art. 2 pkt 22a, oraz świadczonych usług, o których mowa w art. 28k ust. 1. Ewidencja powinna zapewnić również wskazanie dostawy lub usługi, w związku z którymi nastąpiło przekroczenie kwoty, o której mowa w art. 22a ust. 1 pkt 3 lub art. 28k ust. 2 pkt 3. [11b. Podatnicy, na rzecz których są przemieszczane towary z terytorium państwa członkowskiego innego niż terytorium kraju na terytorium kraju w procedurze magazynu typu call-off stock, o której mowa w dziale II rozdziale 3a, są obowiązani prowadzić ewidencję tych towarów zgodnie z wymogami, o których mowa w art. 54a ust. 2 rozporządzenia 282/2011.
 
 11c. Podatnicy, którzy przemieszczają towary z terytorium kraju na terytorium państwa członkowskiego inne niż terytorium kraju w procedurze magazynu typu call-off stock, o której mowa w dziale II rozdziale 3b, są obowiązani prowadzić ewidencję tych towarów zgodnie z wymogami, o których mowa w art. 54a ust. 1 rozporządzenia 282/2011.
 
@@ -5067,10 +5062,7 @@ source: pdf
 - **2)** numer identyfikacyjny, o którym mowa w art. 13a ust. 2 pkt 3, a w przypadku podatnika zastępującego – numer identyfikacyjny, o którym mowa w art. 13c pkt 3;
 - **3)** opis i ilość towarów wprowadzonych do magazynu oraz datę ich wprowadzenia;
 - **4)** opis i ilość towarów wyprowadzonych z magazynu oraz datę ich wyprowadzenia;
-- **5)** opis i ilość towarów zniszczonych, utraconych lub skradzionych oraz datę zniszczenia, utraty lub kradzieży towarów, które uprzednio zostały wprowadzone do magazynu, a jeżeli określenie takiej daty nie jest możliwe – datę stwierdzenia ich zniszczenia lub braku.
-
-11f. Podatnicy, o których mowa w art. 127 ust. 1, są obowiązani do prowadzenia, w postaci elektronicznej w systemie TAX FREE, ewidencji zawierającej dane pozwalające na prawidłowe rozliczenie podatku w systemie zwrotu podatku podróżnym, w szczególności dane:
-
+- **5)** opis i ilość towarów zniszczonych, utraconych lub skradzionych oraz datę zniszczenia, utraty lub kradzieży towarów, które uprzednio zostały wprowadzone do magazynu, a jeżeli określenie takiej daty nie jest możliwe – datę stwierdzenia ich zniszczenia lub braku.] 11f. Podatnicy, o których mowa w art. 127 ust. 1, są obowiązani do prowadzenia, w postaci elektronicznej w systemie TAX FREE, ewidencji zawierającej dane pozwalające na prawidłowe rozliczenie podatku w systemie zwrotu podatku podróżnym, w szczególności dane:
 - **1)** dotyczące dostawy towarów i podstawy opodatkowania, kwoty podatku należnego, stawki podatku;
 - **2)** podróżnych, niezbędne do ich identyfikacji;
 - **3)** dotyczące potwierdzenia wywozu towarów poza terytorium Unii Europejskiej;
@@ -5084,11 +5076,11 @@ source: pdf
 
 11h. Członkowie grupy VAT są obowiązani przesyłać do urzędu skarbowego, za pomocą środków komunikacji elektronicznej, ewidencję, o której mowa w ust. 11g, za okresy miesięczne w terminie do 25. dnia miesiąca następującego po każdym kolejnym miesiącu.
 
-11i. Ewidencja, o której mowa w ust. 11g, jest przesyłana zgodnie z wzorem dokumentu elektronicznego w rozumieniu ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne i w sposób określony w przepisach wydanych na podstawie art. 193a § 3 Ordynacji podatkowej. 11ia. Wprowadzający produkty w opakowaniach na napoje oraz podmiot reprezentujący są obowiązani do prowadzenia ewidencji w postaci elektronicznej zawierającej dane niezbędne do określenia podstawy opodatkowania, w tym o wprowadzonych do obrotu opakowaniach objętych systemem kaucyjnym, z podziałem na rodzaje tych opakowań, o ich liczbie i wartości pobranej kaucji w danym roku oraz o zwróconych opakowaniach i odpadach opakowaniowych objętych systemem kaucyjnym, z podziałem na rodzaje tych opakowań lub odpadów opakowaniowych, o ich liczbie i wartości zwróconej kaucji w danym roku. Ewidencja podmiotu reprezentującego jest prowadzona z podziałem na wprowadzających produkty w opakowaniach na napoje. 11ib. Ewidencja, o której mowa w ust. 11ia, jest udostępniana przez wprowadzającego produkty w opakowaniach na napoje oraz przez podmiot reprezentujący drogą elektroniczną na każde żądanie organu podatkowego. 11ic. Ewidencję, o której mowa w ust. 11ia, przechowuje się przez okres 5 lat od zakończenia roku, w rozliczeniu za który ustalono podstawę opodatkowania wynikającą z różnicy między wartością pobranej kaucji za opakowania objęte systemem kaucyjnym wprowadzone do obrotu w danym roku a wartością zwróconej kaucji za opakowania lub odpady opakowaniowe objęte systemem kaucyjnym w danym roku.
+11i. Ewidencja, o której mowa w ust. 11g, jest przesyłana zgodnie z wzorem dokumentu elektronicznego w rozumieniu ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne i w sposób określony w przepisach wydanych na podstawie art. 193a § 3 Ordynacji podatkowej. 11ia. Wprowadzający produkty w opakowaniach na napoje oraz podmiot reprezentujący są obowiązani do prowadzenia ewidencji w postaci elektronicznej zawierającej dane niezbędne do określenia podstawy opodatkowania, w tym o wprowadzonych do obrotu opakowaniach objętych systemem kaucyjnym, z podziałem na rodzaje tych opakowań, o ich liczbie i wartości pobranej kaucji w danym roku oraz o zwróconych opakowaniach i odpadach opakowaniowych objętych systemem kaucyjnym, z podziałem na rodzaje tych opakowań lub odpadów opakowaniowych, o ich liczbie i wartości zwróconej kaucji w danym roku. Ewidencja podmiotu reprezentującego jest prowadzona z podziałem na wprowadzających produkty w opakowaniach na napoje. 11ib. Ewidencja, o której mowa w ust. 11ia, jest udostępniana przez wprowadzającego produkty w opakowaniach na napoje oraz przez podmiot reprezentujący drogą elektroniczną na każde żądanie organu podatkowego. 11ic. Ewidencję, o której mowa w ust. 11ia, przechowuje się przez okres 5 lat od zakończenia roku, w rozliczeniu za który [ustalono podstawę opodatkowania] <wykazuje się podstawę opodatkowania> wynikającą z różnicy między wartością pobranej kaucji za opakowania objęte systemem kaucyjnym wprowadzone do obrotu w danym roku a wartością zwróconej kaucji za opakowania lub odpady opakowaniowe objęte systemem kaucyjnym w danym roku.
 
 11j. Minister właściwy do spraw finansów publicznych udostępni na elektronicznej platformie usług administracji publicznej wzór ewidencji, o której mowa w ust. 11g.
 
-11k. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, szczegółowy zakres danych zawartych w ewidencji, o której mowa w ust. 11g, oraz sposób wykazywania danych w ewidencji przesyłanej zgodnie z ust. 11h, uwzględniając konieczność przeciwdziałania uchylaniu się od opodatkowania lub unikaniu opodatkowania przez grupę VAT, kontroli obowiązków grupy VAT przez organ podatkowy oraz możliwości technicznoorganizacyjne prowadzenia przez członków grupy VAT tej ewidencji.
+11k. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, szczegółowy zakres danych zawartych w ewidencji, o której mowa w ust. 11g, oraz sposób wykazywania danych w ewidencji przesyłanej zgodnie z ust. 11h, uwzględniając konieczność przeciwdziałania uchylaniu się od opodatkowania lub unikaniu opodatkowania przez grupę VAT, kontroli obowiązków grupy VAT przez organ podatkowy oraz możliwości techniczno-organizacyjne prowadzenia przez członków grupy VAT tej ewidencji.
 
 12. Minister właściwy do spraw finansów publicznych może określić, w drodze rozporządzenia, szczegółowe dane, jakie powinny zawierać prowadzone przez podatnika ewidencje, o których mowa w ust. 9 i 10, a także wzory tych ewidencji, uwzględniając:
 
@@ -5115,7 +5107,7 @@ source: pdf
 
 3. Ewidencja, o której mowa w ust. 1, jest prowadzona w sposób umożliwiający sprawdzenie prawidłowości rozliczenia podatku lub podatku od wartości dodanej w odniesieniu do każdego towaru będącego przedmiotem dostawy lub każdej świadczonej usługi, o których mowa w ust. 1.
 
-4. Podatnik jest obowiązany udostępnić drogą elektroniczną, w zakresie wskazanym w żądaniu właściwego organu podatkowego, ewidencję, o której mowa w ust. 1, nie później niż w terminie 14 dni od dnia doręczenia tego żądania, w odniesieniu do:
+4. Podatnik jest obowiązany udostępnić drogą elektroniczną, w zakresie wskazanym w żądaniu właściwego organu podatkowego, ewidencję, o której mowa w ust. 1, niepóźniej niż w terminie 14 dni od dnia doręczenia tego żądania, w odniesieniu do:
 
 - **1)** dostaw towarów, w przypadku których wysyłka lub transport rozpoczyna się lub kończy na terytorium kraju;
 - **2)** świadczenia usług, w przypadku których miejsce świadczenia znajduje się na terytorium kraju.
@@ -5214,14 +5206,14 @@ source: pdf
 - **3)** udostępniać kasy rejestrujące do kontroli stanu ich nienaruszalności i prawidłowości pracy na każde żądanie właściwych organów;
 - **4)** poddawać kasy rejestrujące w terminach określonych w przepisach wydanych na podstawie ust. 7a pkt 4 obowiązkowemu przeglądowi technicznemu przez właściwy podmiot prowadzący serwis kas rejestrujących;
 - **5)** (uchylony)
-- **6)** przechowywać kopie dokumentów kasowych przez okres wymagany w art. 112, zgodnie z warunkami określonymi w ustawie z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2023 r. poz. 120, 295 i 1598 oraz z 2024 r. poz. 619, 1685 i 1863);
+- **6)** przechowywać kopie dokumentów kasowych przez okres wymagany w art. 112, zgodnie z warunkami określonymi w ustawie z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2026 r. poz. 522, 640 i 644);
 - **7)** stosować kasy rejestrujące wyłącznie do prowadzenia ewidencji własnej sprzedaży, z zastrzeżeniem ust. 3b;
 - **8)** wystawiać przy zastosowaniu kas rejestrujących dokumenty inne niż określone w pkt 1 dotyczące sprzedaży lub pracy tych kas;
 - **9)** prowadzić i przechowywać dokumentację o przebiegu eksploatacji kasy rejestrującej, z uwzględnieniem przepisów wydanych na podstawie ust. 7a i ust. 9 pkt 1;
 - **10)** (uchylony)
 - **11)** poddać obowiązkowemu przeglądowi technicznemu kasy rejestrujące, które zostały przez podatnika utracone, a następnie odzyskane, przed ich ponownym zastosowaniem do prowadzenia ewidencji;
 - **12)** zapewnić połączenie umożliwiające przesyłanie danych między kasą rejestrującą a Centralnym Repozytorium Kas, określone w art. 111a ust. 3;
-- **13)** zakończyć używanie kas rejestrujących w przypadku zakończenia działalności gospodarczej lub pracy kas rejestrujących, zapewniając zabezpieczenie danych z kasy rejestrującej. 3aa. Wykonanie obowiązku, o którym mowa w ust. 3a pkt 4, stwierdza się na podstawie wpisu wyniku przeglądu technicznego w książce kasy rejestrującej i zapisu daty dokonania tego przeglądu w Centralnym Repozytorium Kas. 3ab. W przypadku gdy z przyczyn niezależnych od podatnika nie jest możliwe zapewnienie połączenia, o którym mowa w art. 111a ust. 3:
+- **13)** zakończyć używanie kas rejestrujących w związku z zakończeniem działalności gospodarczej lub pracy kas rejestrujących, zapewniając zabezpieczenie danych z kasy rejestrującej, oraz złożyć do właściwego dla podatnika naczelnika urzędu skarbowego wniosek o wyrejestrowanie kasy rejestrującej w terminie określonym w przepisach wydanych na podstawie ust. 7a pkt 1. 3aa. Wykonanie obowiązku, o którym mowa w ust. 3a pkt 4, stwierdza się na podstawie wpisu wyniku przeglądu technicznego w książce kasy rejestrującej i zapisu daty dokonania tego przeglądu w Centralnym Repozytorium Kas. 3ab. W przypadku gdy z przyczyn niezależnych od podatnika nie jest możliwe zapewnienie połączenia, o którym mowa w art. 111a ust. 3:
 - **1)** czasowo – podatnik jest obowiązany prowadzić ewidencję sprzedaży i zapewnić to połączenie niezwłocznie po ustaniu tych przyczyn;
 - **2)** trwale – podatnik jest obowiązany prowadzić ewidencję sprzedaży i za zgodą naczelnika urzędu skarbowego zapewnić to połączenie w ustalonych z naczelnikiem urzędu skarbowego odstępach czasowych.
 
@@ -5234,7 +5226,7 @@ source: pdf
 4. Podatnicy, u których:
 
 - **1)** powstał obowiązek prowadzenia ewidencji sprzedaży i którzy w obowiązujących terminach rozpoczęli prowadzenie ewidencji sprzedaży przy zastosowaniu kas rejestrujących, o których mowa w ust. 6a,
-- **2)** nie powstał obowiązek prowadzenia ewidencji sprzedaży i którzy rozpoczęli prowadzenie ewidencji sprzedaży przy zastosowaniu kas rejestrujących, o których mowa w ust. 6a, oraz dotychczas nie używali kas rejestrujących lub kas, o których mowa w art. 145a ust. 1, do prowadzenia ewidencji sprzedaży – mają prawo do odliczenia od podatku należnego kwoty wydanej na zakup każdej z kas rejestrujących, w wysokości 90 % jej ceny zakupu (bez podatku), nie więcej jednak niż 700 zł, a w przypadku gdy kwota ta jest w okresie rozliczeniowym wyższa od kwoty podatku należnego, mają prawo do zwrotu ich różnicy na rachunek bankowy podatnika w banku mającym siedzibę na terytorium kraju lub na rachunek podatnika w spółdzielczej kasie oszczędnościowo-kredytowej, której jest członkiem, lub do odliczenia od podatku należnego tej różnicy za następne okresy rozliczeniowe, pod warunkiem że zakup kas rejestrujących nastąpił nie później niż w terminie 6 miesięcy od dnia rozpoczęcia prowadzenia tej ewidencji.
+- **2)** nie powstał obowiązek prowadzenia ewidencji sprzedaży i którzy rozpoczęli prowadzenie ewidencji sprzedaży przy zastosowaniu kas rejestrujących, o których mowa w ust. 6a, oraz dotychczas nie używali kas rejestrujących lub kas, o których mowa w art. 145a ust. 1, do prowadzenia ewidencji sprzedaży – mają prawo do odliczenia od podatku należnego kwoty wydanej na zakup każdej z kas rejestrujących, w wysokości 90 % jej ceny zakupu (bez podatku), nie więcej jednak niż 700 zł, a w przypadku gdy kwota ta jest w okresie rozliczeniowym wyższa od kwoty podatku należnego, mają prawo do zwrotu ich różnicy na rachunek bankowy podatnika w banku mającym siedzibę na terytorium kraju lub na rachunek podatnika w spółdzielczej kasie oszczędnościowo-kredytowej, której jest członkiem, lub do odliczenia od podatku należnego tej różnicy za następne okresy rozliczeniowe, pod warunkiem że zakup kas rejestrujących nastąpił niepóźniej niż w terminie 6 miesięcy od dnia rozpoczęcia prowadzenia tej ewidencji.
 
 5. W przypadku gdy podatnicy, o których mowa w ust. 4, wykonują wyłącznie czynności zwolnione od podatku lub są podatnikami, u których sprzedaż jest zwolniona od podatku na podstawie art. 113 ust. 1 i 9, urząd skarbowy dokonuje zwrotu kwoty określonej w ust. 4 na rachunek bankowy podatnika w banku mającym siedzibę na terytorium kraju lub na rachunek podatnika w spółdzielczej kasie oszczędnościowo-kredytowej, której jest członkiem, w terminie do 25. dnia od dnia złożenia wniosku przez podatnika.
 
@@ -5277,11 +5269,7 @@ source: pdf
 
 6j. W przypadku gdy do obrotu wprowadzono kasę rejestrującą, która wbrew deklaracji, o której mowa w ust. 6g pkt 2, nie spełnia funkcji wymienionych w ust. 6a lub wymagań technicznych dla kas rejestrujących, lub do której nie dołączono takiej deklaracji, naczelnik urzędu skarbowego nakłada, w drodze decyzji, na producenta krajowego, podmiot dokonujący wewnątrzwspólnotowego nabycia lub importu kasy rejestrującej albo inny podmiot wprowadzający do obrotu tę kasę karę pieniężną w wysokości 5000 zł.
 
-6k. Podstawą do wydania decyzji, o której mowa w ust. 6j, w zakresie wymaganych funkcji wymienionych w ust. 6a i wymagań technicznych dla kas rejestrujących jest opinia Prezesa Głównego Urzędu Miar, która zawiera opis braków w zakresie spełnienia tych funkcji lub wymagań technicznych. 6ka. W przypadku gdy podatnik nie podda kasy rejestrującej w terminach określonych w przepisach wydanych na podstawie ust. 7a pkt 4 obowiązkowemu przeglądowi technicznemu przez właściwy podmiot prowadzący serwis, naczelnik urzędu skarbowego nakłada, w drodze decyzji, na podatnika karę pieniężną w wysokości 300 zł.
-
-6l. Wpływy z kar pieniężnych, o których mowa w ust. 6j i 6ka, stanowią dochód budżetu państwa. Karę pieniężną uiszcza się, bez wezwania naczelnika urzędu skarbowego, na rachunek bankowy właściwego urzędu skarbowego w terminie 14 dni od dnia doręczenia decyzji, o której mowa w ust. 6j i 6ka.
-
-6m. W zakresie nieuregulowanym w ust. 6j–6l do kar pieniężnych stosuje się odpowiednio przepisy działu IV Ordynacji podatkowej.
+6k. Podstawą do wydania decyzji, o której mowa w ust. 6j, w zakresie wymaganych funkcji wymienionych w ust. 6a i wymagań technicznych dla kas rejestrujących jest opinia Prezesa Głównego Urzędu Miar, która zawiera opis braków w zakresie spełnienia tych funkcji lub wymagań technicznych. 6ka. W przypadku gdy podatnik nie podda kasy rejestrującej w terminach określonych w przepisach wydanych na podstawie ust. 7a pkt 4 obowiązkowemu przeglądowi technicznemu przez właściwy podmiot prowadzący serwis, naczelnik urzędu skarbowego nakłada, w drodze decyzji, na podatnika karę pieniężną w wysokości 300 zł. <6kb. W przypadku gdy podatnik nie złoży do właściwego dla podatnika naczelnika urzędu skarbowego wniosku o wyrejestrowanie kasy rejestrującej w terminie określonym w przepisach wydanych na podstawie ust. 7a pkt 1, naczelnik urzędu skarbowego nakłada, w drodze decyzji, na podatnika karę pieniężną w wysokości 300 zł.> [6l. Wpływy z kar pieniężnych, o których mowa w ust. 6j i 6ka, stanowią dochód budżetu państwa. Karę pieniężną uiszcza się, bez wezwania naczelnika urzędu skarbowego, na rachunek bankowy właściwego urzędu skarbowego w terminie 14 dni od dnia doręczenia decyzji, o której mowa w ust. 6j i 6ka.] <6l. Wpływy z kar pieniężnych, o których mowa w ust. 6j, 6ka i 6kb, stanowią dochód budżetu państwa. Karę pieniężną uiszcza się, bez wezwania naczelnika urzędu skarbowego, na rachunek bankowy właściwego urzędu skarbowego w terminie 14 dni od dnia doręczenia decyzji, o której mowa w ust. 6j, 6ka i 6kb.> 6m. W zakresie nieuregulowanym w ust. 6j–6l do kar pieniężnych stosuje się odpowiednio przepisy działu IV Ordynacji podatkowej.
 
 7. Minister właściwy do spraw finansów publicznych, w drodze rozporządzenia:
 
@@ -5358,10 +5346,9 @@ source: pdf
 
 2. Do kas rejestrujących, o których mowa w ust. 1, przepisy art. 111 i art. 111a stosuje się odpowiednio.
 
-3. Minister właściwy do spraw finansów publicznych może określić, w drodze rozporządzenia:
+3. Minister właściwy do spraw finansów publicznych może określić, w drodze rozporządzenia: 1) grupy podatników lub rodzaje czynności, w odniesieniu do których możliwe jest używanie kas rejestrujących, o których mowa w ust. 1, [2) wymagania techniczne dla kas rejestrujących, o których mowa w ust. 1, oraz sposób ich używania, w tym sposób prowadzenia ewidencji sprzedaży przy ich użyciu, sposób zakończenia ich używania w przypadku zakończenia działalności gospodarczej lub pracy tych kas oraz sposób wystawiania dokumentów z kas rejestrujących i szczególne przypadki wydawania nabywcy dowodu sprzedaży]
 
-- **1)** grupy podatników lub rodzaje czynności, w odniesieniu do których możliwe jest używanie kas rejestrujących, o których mowa w ust. 1,
-- **2)** wymagania techniczne dla kas rejestrujących, o których mowa w ust. 1, oraz sposób ich używania, w tym sposób prowadzenia ewidencji sprzedaży przy ich użyciu, sposób zakończenia ich używania w przypadku zakończenia działalności gospodarczej lub pracy tych kas oraz sposób wystawiania dokumentów z kas rejestrujących i szczególne przypadki wydawania nabywcy dowodu sprzedaży – uwzględniając potrzebę przeciwdziałania nieewidencjonowaniu lub nieprawidłowemu prowadzeniu ewidencji sprzedaży przez podatników oraz zabezpieczenia zaewidencjonowanych danych, a także bezpiecznego przesyłania tych danych między kasą a Centralnym Repozytorium Kas, konieczność zapewnienia nabywcy prawa do otrzymania dowodu nabycia towarów i usług z uwidocznioną kwotą podatku oraz możliwość sprawdzenia przez niego prawidłowości zaewidencjonowania sprzedaży i wystawiania dowodu potwierdzającego jej dokonanie oraz optymalne dla danego rodzaju sprzedaży rozwiązania techniczne dla tych kas.
+- **2)** wymagania techniczne dla kas rejestrujących, o których mowa w ust. 1, oraz sposób ich używania, w tym sposób prowadzenia ewidencji sprzedaży przy ich użyciu, sposób zakończenia ich używania w związku z zakończeniem działalności gospodarczej lub pracy tych kas oraz sposób wystawiania dokumentów z kas rejestrujących i szczególne przypadki wydawania nabywcy dowodu sprzedaży, a także warunki zorganizowania i prowadzenia serwisu kas rejestrujących, mające znaczenie dla prowadzenia ewidencji sprzedaży, w tym warunki, które powinny spełniać podmioty prowadzące serwis kas rejestrujących [– uwzględniając potrzebę przeciwdziałania nieewidencjonowaniu lub nieprawidłowemu prowadzeniu ewidencji sprzedaży przez podatników oraz zabezpieczenia zaewidencjonowanych danych, a także bezpiecznego przesyłania tych danych między kasą a Centralnym Repozytorium Kas, konieczność zapewnienia nabywcy prawa do otrzymania dowodu nabycia towarów i usług z uwidocznioną kwotą podatku oraz możliwość sprawdzenia przez niego prawidłowości zaewidencjonowania sprzedaży i wystawiania dowodu potwierdzającego jej dokonanie oraz optymalne dla danego rodzaju sprzedaży rozwiązania techniczne dla tych kas.] <– uwzględniając potrzebę przeciwdziałania nieprowadzeniu lub nieprawidłowemu prowadzeniu ewidencji sprzedaży przez podatników oraz zabezpieczenia zapisanych danych, a także potrzebę bezpiecznego przesyłania danych między kasą a Centralnym Repozytorium Kas, konieczność zapewnienia nabywcy prawa do otrzymania dowodu nabycia towarów i usług z uwidocznioną kwotą podatku, możliwość sprawdzenia przez nabywcę prawidłowości ujęcia w ewidencji sprzedaży i wystawiania dowodu potwierdzającego jej dokonanie oraz optymalne dla danego rodzaju sprzedaży rozwiązania techniczne dla tych kas, a także dostępność serwisu kas.>
 
 #### Rozdział 4 Terminy przechowywania dokumentów
 
@@ -5407,7 +5394,7 @@ source: pdf
 
 2a. Jeżeli w przypadku, o którym mowa w ust. 1, podatnik złożył deklarację lub korektę deklaracji zgodnie z art. 62 ust. 4 ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej i najpóźniej w dniu złożenia tej deklaracji lub tej korekty deklaracji wpłacił kwotę zobowiązania podatkowego lub zwrócił nienależną kwotę zwrotu, naczelnik urzędu celno-skarbowego ustala dodatkowe zobowiązanie podatkowe w wysokości do 15 % kwoty zaniżenia zobowiązania podatkowego, kwoty zawyżenia zwrotu różnicy podatku, zwrotu podatku naliczonego lub różnicy podatku do obniżenia podatku należnego za następne okresy rozliczeniowe.
 
-2b. Ustalając dodatkowe zobowiązanie podatkowe, o którym mowa w ust. 1– 2a, naczelnik urzędu skarbowego lub naczelnik urzędu celno-skarbowego bierze pod uwagę:
+2b. Ustalając dodatkowe zobowiązanie podatkowe, o którym mowa w ust. 1–2a, naczelnik urzędu skarbowego lub naczelnik urzędu celno-skarbowego bierze pod uwagę:
 
 - **1)** okoliczności powstania nieprawidłowości;
 - **2)** rodzaj i stopień naruszenia ciążącego na podatniku obowiązku, które skutkowało powstaniem nieprawidłowości;
@@ -5417,13 +5404,13 @@ source: pdf
 
 3. Przepisów ust. 1–2a nie stosuje się:
 
-- **1)** jeżeli przed dniem wszczęcia kontroli podatkowej lub kontroli celnoskarbowej podatnik:
+- **1)** jeżeli przed dniem wszczęcia kontroli podatkowej lub kontroli celno-skarbowej podatnik:
     - **a)** złożył odpowiednią korektę deklaracji podatkowej albo
     - **b)** złożył deklarację podatkową z wykazanymi kwotami podatku – oraz wpłacił na rachunek urzędu skarbowego kwotę wynikającą ze złożonej deklaracji albo korekty deklaracji podatkowej wraz z odsetkami za zwłokę;
 
 - **2)** w zakresie ustalania dodatkowego zobowiązania podatkowego, w przypadku gdy zaniżenie kwoty zobowiązania podatkowego lub zawyżenie kwoty zwrotu różnicy podatku, zwrotu podatku naliczonego lub różnicy podatku do obniżenia podatku należnego za następne okresy rozliczeniowe, wiąże się z:
     - **a)** popełnionymi w deklaracji błędami rachunkowymi lub oczywistymi omyłkami,
-    - **b)** nieujęciem podatku należnego lub podatku naliczonego w rozliczeniu za dany okres rozliczeniowy, a podatek należny lub podatek naliczony został ujęty w poprzednich okresach rozliczeniowych lub w okresach następnych po właściwym okresie rozliczeniowym, jeżeli nastąpiło to przed dniem wszczęcia kontroli podatkowej lub kontroli celnoskarbowej;
+    - **b)** nieujęciem podatku należnego lub podatku naliczonego w rozliczeniu za dany okres rozliczeniowy, a podatek należny lub podatek naliczony został ujęty w poprzednich okresach rozliczeniowych lub w okresach następnych po właściwym okresie rozliczeniowym, jeżeli nastąpiło to przed dniem wszczęcia kontroli podatkowej lub kontroli celno-skarbowej;
 
 - **3)** w zakresie ustalenia dodatkowego zobowiązania podatkowego w stosunku do osób fizycznych, które za ten sam czyn ponoszą odpowiedzialność za wykroczenie skarbowe albo za przestępstwo skarbowe.
 
@@ -5432,9 +5419,8 @@ source: pdf
 1. W przypadkach, o których mowa w art. 112b ust. 1 pkt 1, ust. 2 pkt 1 oraz ust. 2a, w zakresie, w jakim nieprawidłowość była skutkiem celowego działania podatnika lub jego kontrahenta, o którym podatnik miał wiedzę, i wynika w całości lub w części z obniżenia kwoty podatku należnego o kwotę podatku naliczonego wynikającą z faktury, która:
 
 - **1)** została wystawiona przez podmiot nieistniejący,
-- **2)** stwierdza czynności, które nie zostały dokonane – w części dotyczącej tych czynności,
-- **3)** podaje kwoty niezgodne z rzeczywistością – w części dotyczącej tych pozycji, dla których podane zostały kwoty niezgodne z rzeczywistością,
-- **4)** potwierdza czynności, do których mają zastosowanie przepisy art. 58 i art. 83 Kodeksu cywilnego – w części dotyczącej tych czynności – wysokość dodatkowego zobowiązania podatkowego w części dotyczącej podatku naliczonego wynikającego z powyższej faktury wynosi 100 %.
+- **2)** stwierdza czynności, które nie zostały dokonane – w części dotyczącej tych czynności, 3) podaje kwoty niezgodne z rzeczywistością – w części dotyczącej tych pozycji, dla których podane zostały kwoty niezgodne z rzeczywistością, [4) potwierdza czynności, do których mają zastosowanie przepisy art. 58 i art. 83 Kodeksu cywilnego – w części dotyczącej tych czynności]
+- **4)** potwierdza czynności dokonane w warunkach nadużycia prawa, o którym mowa w art. 5 ust. 5 – w części dotyczącej tych czynności – wysokość dodatkowego zobowiązania podatkowego w części dotyczącej podatku naliczonego wynikającego z powyższej faktury wynosi 100 %.
 
 2. Przepisu ust. 1 nie stosuje się w zakresie ustalenia dodatkowego zobowiązania podatkowego w stosunku do osób fizycznych, które za ten sam czyn ponoszą odpowiedzialność za wykroczenie skarbowe albo za przestępstwo skarbowe.
 
@@ -5444,7 +5430,7 @@ source: pdf
 
 **Art. 113.**
 
-1. Zwalnia się od podatku sprzedaż dokonywaną przez podatnika posiadającego siedzibę działalności gospodarczej na terytorium kraju, u którego wartość sprzedaży, z wyłączeniem podatku, nie przekroczyła w poprzednim ani bieżącym roku podatkowym kwoty 240 000 zł.
+1. Zwalnia się od podatku sprzedaż dokonywaną przez podatnika posiadającego siedzibę działalności gospodarczej na terytorium kraju, u którego wartość sprzedaży, z wyłączeniem podatku, nie przekroczyła w poprzednim ani bieżącym roku podatkowym kwoty 240 000 zł. <1a. Do wartości sprzedaży, o której mowa w ust. 1, wlicza się również czynności, o których mowa w art. 13 ust. 3, dokonywane przez podatnika, u którego sprzedaż jest zwolniona od podatku na podstawie ust. 1 lub 9.>
 
 2. Do wartości sprzedaży, o której mowa w ust. 1, nie wlicza się:
 
@@ -5475,7 +5461,7 @@ source: pdf
 
 10a. Jeżeli udokumentowane działania organów egzekucyjnych lub komorników sądowych, o których mowa w art. 18, nie doprowadziły, na skutek braku możliwości uzyskania niezbędnych informacji od dłużnika, do potwierdzenia spełnienia warunków zastosowania do dostawy towarów, o której mowa w art. 18, zwolnień, o których mowa w ust. 1 i 9, przyjmuje się, że warunki zastosowania zwolnień od podatku nie są spełnione.
 
-11. Podatnik, który utracił prawo do zwolnienia sprzedaży od podatku lub zrezygnował z tego zwolnienia, może, nie wcześniej niż po upływie roku, licząc od końca roku, w którym utracił prawo do zwolnienia lub zrezygnował z tego zwolnienia, ponownie skorzystać ze zwolnienia określonego w ust. 1.
+11. Podatnik, który utracił prawo do zwolnienia sprzedaży od podatku lub zrezygnował z tego zwolnienia, może, niewcześniej niż po upływie roku, licząc od końca roku, w którym utracił prawo do zwolnienia lub zrezygnował z tego zwolnienia, ponownie skorzystać ze zwolnienia określonego w ust. 1.
 
 11a. Przepis ust. 11 stosuje się odpowiednio do podatnika będącego osobą fizyczną, który przed zakończeniem działalności gospodarczej utracił prawo do zwolnienia od podatku lub zrezygnował z tego zwolnienia, a następnie rozpoczął ponownie wykonywanie czynności, o których mowa w art. 5.
 
@@ -5496,7 +5482,7 @@ source: pdf
     - **a)** prawnicze,
     - **b)** w zakresie doradztwa, z wyjątkiem doradztwa rolniczego związanego z uprawą i hodowlą roślin oraz chowem i hodowlą zwierząt, a także związanego ze sporządzaniem planu zagospodarowania i modernizacji gospodarstwa rolnego,
     - **c)** jubilerskie,
-    - **d)** ściągania długów, w tym factoringu;
+    - **d)** ściągania długów, w tym factoringu.
 
 - **3)** (uchylony)
 
@@ -5507,7 +5493,7 @@ source: pdf
 1. Zwalnia się od podatku sprzedaż dokonywaną przez podatnika posiadającego siedzibę działalności gospodarczej na terytorium państwa członkowskiego innym niż terytorium kraju, jeżeli łącznie są spełnione następujące warunki:
 
 - **1)** całkowita roczna wartość dostaw towarów i świadczenia usług dokonanych przez podatnika w roku podatkowym, dla których miejscem opodatkowania jest terytorium Unii Europejskiej, z wyłączeniem podatku od wartości dodanej, w tym wartość sprzedaży na terytorium kraju, z wyłączeniem podatku, zwana dalej „rocznym obrotem na terytorium Unii Europejskiej”, nie przekroczyła w poprzednim ani bieżącym roku podatkowym kwoty 100 000 euro;
-- **2)** wartość sprzedaży u tego podatnika, z wyłączeniem podatku, nie przekroczyła w poprzednim ani bieżącym roku podatkowym kwoty określonej w art. 113 ust. 1, przy czym przepisy art. 113 ust. 2 i 9 stosuje się odpowiednio;
+- **2)** wartość sprzedaży u tego podatnika, z wyłączeniem podatku, nie przekroczyła w poprzednim ani bieżącym roku podatkowym kwoty określonej w art. 113 ust. 1, przy czym przepisy [art. 113 ust. 2 i 9] <art. 113 ust. 1a, 2 i 9> stosuje się odpowiednio;
 - **3)** podatnik nie dokonuje na terytorium kraju dostaw towarów ani świadczenia usług, o których mowa w art. 113 ust. 13.
 
 2. Podatnik, o którym mowa w ust. 1, przed rozpoczęciem korzystania ze zwolnienia jest obowiązany:
@@ -5616,7 +5602,7 @@ source: pdf
 
 3. W zakresie usług, o których mowa w ust. 1, opodatkowanych w formie ryczałtu podatnik składa w terminie, o którym mowa w art. 99 ust. 1, skróconą deklarację podatkową. Przepisy art. 99 ust. 7a i 7b stosuje się odpowiednio.
 
-4. Podatnik, który wybrał opodatkowanie w formie ryczałtu, może zrezygnować z tej formy opodatkowania, nie wcześniej jednak niż po upływie 12 miesięcy, po uprzednim zawiadomieniu na piśmie naczelnika urzędu skarbowego, w terminie do końca miesiąca poprzedzającego miesiąc, od którego nie będzie rozliczał się w formie ryczałtu.
+4. Podatnik, który wybrał opodatkowanie w formie ryczałtu, może zrezygnować z tej formy opodatkowania, niewcześniej jednak niż po upływie 12 miesięcy, po uprzednim zawiadomieniu na piśmie naczelnika urzędu skarbowego, w terminie do końca miesiąca poprzedzającego miesiąc, od którego nie będzie rozliczał się w formie ryczałtu.
 
 5. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, wzór deklaracji podatkowej, o której mowa w ust. 3, wraz z objaśnieniami co do sposobu jej wypełnienia, uwzględniając termin i miejsce składania deklaracji podatkowej.
 
@@ -5648,7 +5634,9 @@ source: pdf
 - **10)** kwotę zryczałtowanego zwrotu podatku od wartości nabytych produktów rolnych;
 - **11)** wartość nabytych produktów rolnych wraz z kwotą zryczałtowanego zwrotu podatku;
 - **12)** kwotę należności ogółem wraz z kwotą zryczałtowanego zwrotu podatku, wyrażoną cyfrowo i słownie;
-- **13)** czytelne podpisy osób uprawnionych do wystawienia i otrzymania faktury lub podpisy oraz imiona i nazwiska tych osób. <2a. Kwoty należności ogółem wraz z kwotą zryczałtowanego zwrotu podatku oraz kwoty zryczałtowanego zwrotu podatku wykazuje się w złotych.
+- **13)** czytelne podpisy osób uprawnionych do wystawienia i otrzymania faktury lub podpisy oraz imiona i nazwiska tych osób.
+
+2a. Kwoty należności ogółem wraz z kwotą zryczałtowanego zwrotu podatku oraz kwoty zryczałtowanego zwrotu podatku wykazuje się w złotych.
 
 2b. Kwoty należności ogółem wraz z kwotą zryczałtowanego zwrotu podatku oraz kwoty zryczałtowanego zwrotu podatku wyrażone w walucie obcej wykazuje się w złotych przy zastosowaniu:
 
@@ -5659,7 +5647,11 @@ source: pdf
 
 2d. W przypadku dokonywania korekty, gdy kwoty należności ogółem wraz z kwotą zryczałtowanego zwrotu podatku lub kwoty zryczałtowanego zwrotu podatku określone w walucie obcej uległy zmianie, przeliczenia na złote tych kwot na fakturze VAT RR KOREKTA dokonuje się według kursu zastosowanego do przeliczenia tych kwot na korygowanej fakturze VAT RR.
 
-3. Faktura VAT RR powinna również zawierać oświadczenie dostawcy produktów rolnych w brzmieniu: „Oświadczam, że jestem rolnikiem ryczałtowym zwolnionym od podatku od towarów i usług na podstawie art. 43 ust. 1 pkt 3 ustawy o podatku od towarów i usług.”. [3a. Faktura VAT RR może być, za zgodą dostawcy, wystawiana, podpisywana i przesyłana w formie elektronicznej. W tym przypadku zamiast czytelnymi podpisami lub podpisami osób uprawnionych do wystawienia i otrzymania faktury VAT RR w formie elektronicznej, określonymi w ust. 2 pkt 13, faktura powinna być opatrzona, odpowiednio przez dostawcę i nabywcę, kwalifikowanym podpisem elektronicznym. Przez przekazanie dostawcy oryginału faktury VAT RR rozumie się jej przesłanie w formie elektronicznej.] <3a. Faktura VAT RR i faktura VAT RR KOREKTA mogą być, za zgodą dostawcy, wystawiane, podpisywane i przesyłane w postaci elektronicznej. W tym przypadku zamiast czytelnymi podpisami lub podpisami osób uprawnionych do wystawienia i otrzymania faktury VAT RR i faktury VAT RR KOREKTA w postaci elektronicznej, określonymi w ust. 2 pkt 13 i ust. 5e pkt 4, powinny być one opatrzone, odpowiednio przez dostawcę i nabywcę, kwalifikowanym podpisem elektronicznym. Przez przekazanie dostawcy oryginału faktury VAT RR i oryginału faktury VAT RR KOREKTA rozumie się przesłanie ich w postaci elektronicznej.> <3b. Faktura VAT RR i faktura VAT RR KOREKTA mogą być, za zgodą dostawcy, wystawiane przy użyciu Krajowego Systemu e-Faktur. W takim przypadku przepis art. 106na stosuje się odpowiednio.
+3. Faktura VAT RR powinna również zawierać oświadczenie dostawcy produktów rolnych w brzmieniu: „Oświadczam, że jestem rolnikiem ryczałtowym zwolnionym od podatku od towarów i usług na podstawie art. 43 ust. 1 pkt 3 ustawy o podatku od towarów i usług.”.
+
+3a. Faktura VAT RR i faktura VAT RR KOREKTA mogą być, za zgodą dostawcy, wystawiane, podpisywane i przesyłane w postaci elektronicznej. W tym przypadku zamiast czytelnymi podpisami lub podpisami osób uprawnionych do wystawienia i otrzymania faktury VAT RR i faktury VAT RR KOREKTA w postaci elektronicznej, określonymi w ust. 2 pkt 13 i ust. 5e pkt 4, powinny być one opatrzone, odpowiednio przez dostawcę i nabywcę, kwalifikowanym podpisem elektronicznym. Przez przekazanie dostawcy oryginału faktury VAT RR i oryginału faktury VAT RR KOREKTA rozumie się przesłanie ich w postaci elektronicznej.
+
+3b. Faktura VAT RR i faktura VAT RR KOREKTA mogą być, za zgodą dostawcy, wystawiane przy użyciu Krajowego Systemu e-Faktur. W takim przypadku przepis art. 106na stosuje się odpowiednio.
 
 3c. Faktura VAT RR i faktura VAT RR KOREKTA mogą być, za zgodą dostawcy, wystawiane w postaci elektronicznej zgodnie ze wzorem udostępnionym na podstawie ust. 14 i przesyłane do Krajowego Systemu e-Faktur w sposób określony w art. 106nda ust. 2.
 
@@ -5681,11 +5673,15 @@ source: pdf
 
 4. W przypadku umów kontraktacji lub innych umów o podobnym charakterze oświadczenie, o którym mowa w ust. 3, może być złożone tylko raz w okresie obowiązywania umowy. Oświadczenie to sporządza się jako osobny dokument. Dokument ten powinien zawierać elementy, o których mowa w ust. 2 pkt 1 i 2, oraz datę zawarcia i określenie przedmiotu umowy, datę sporządzenia tego dokumentu oraz czytelny podpis składającego oświadczenie. Dokument sporządza się w dwóch egzemplarzach. Oryginał jest przekazywany nabywcy.
 
-4a. Oświadczenie określone w ust. 4 może być wystawiane, podpisywane i przesyłane w postaci elektronicznej. W tym przypadku zamiast czytelnym podpisem składającego oświadczenie w postaci elektronicznej, określonym w ust. 4, dokument powinien być opatrzony przez składającego oświadczenie kwalifikowanym podpisem elektronicznym. Przez przekazanie nabywcy oryginału oświadczenia rozumie się jego przesłanie w postaci elektronicznej. [5. W przypadku rezygnacji ze zwolnienia od podatku określonego w art. 43 ust. 1 pkt 3 składający oświadczenie, o którym mowa w ust. 4, informuje o tym niezwłocznie nabywcę.] <5. W przypadku rezygnacji ze zwolnienia od podatku określonego w art. 43 ust. 1 pkt 3 lub utraty prawa do tego zwolnienia składający oświadczenie, o którym mowa w ust. 4, informuje o tym niezwłocznie nabywcę.> <5a. W przypadkach, o których mowa w ust. 3b i 3c, przepisów ust. 2 pkt 13, ust. 3a, 4, 4a i ust. 5e pkt 4 nie stosuje się.
+4a. Oświadczenie określone w ust. 4 może być wystawiane, podpisywane i przesyłane w postaci elektronicznej. W tym przypadku zamiast czytelnym podpisem składającego oświadczenie w postaci elektronicznej, określonym w ust. 4, dokument powinien być opatrzony przez składającego oświadczenie kwalifikowanym podpisem elektronicznym. Przez przekazanie nabywcy oryginału oświadczenia rozumie się jego przesłanie w postaci elektronicznej.
 
-5b. Fakturę VAT RR wystawia się nie później niż 7. dnia od dnia nabycia produktów rolnych.
+5. W przypadku rezygnacji ze zwolnienia od podatku określonego w art. 43 ust. 1 pkt 3 lub utraty prawa do tego zwolnienia składający oświadczenie, o którym mowa w ust. 4, informuje o tym niezwłocznie nabywcę.
 
-5c. W przypadku zawarcia umowy dotyczącej dostawy produktów rolnych wykonywanej w sposób ciągły przez okres dłuższy niż miesiąc fakturę VAT RR wystawia się nie później niż 7. dnia miesiąca następującego po miesiącu, w którym wykonywane były te dostawy.
+5a. W przypadkach, o których mowa w ust. 3b i 3c, przepisów ust. 2 pkt 13, ust. 3a, 4, 4a i ust. 5e pkt 4 nie stosuje się.
+
+5b. Fakturę VAT RR wystawia się niepóźniej niż 7. dnia od dnia nabycia produktów rolnych.
+
+5c. W przypadku zawarcia umowy dotyczącej dostawy produktów rolnych wykonywanej w sposób ciągły przez okres dłuższy niż miesiąc fakturę VAT RR wystawia się niepóźniej niż 7. dnia miesiąca następującego po miesiącu, w którym wykonywane były te dostawy.
 
 5d. W przypadku gdy po wystawieniu faktury VAT RR:
 
@@ -5720,7 +5716,10 @@ source: pdf
 
 - **1)** nabycie produktów rolnych jest związane z dostawą opodatkowaną;
 - **2)** zapłata należności za produkty rolne, obejmująca również kwotę zryczałtowanego zwrotu podatku, nastąpiła na rachunek bankowy rolnika ryczałtowego lub na jego rachunek w spółdzielczej kasie oszczędnościowokredytowej, której jest członkiem;
-- **3)** w dokumencie stwierdzającym dokonanie zapłaty należności za produkty rolne zostaną podane numer i data wystawienia faktury potwierdzającej nabycie tych produktów albo numer identyfikujący taką fakturę w Krajowym Systemie e-Faktur – w przypadku wystawienia faktury w sposób, o którym mowa w ust. 3b lub 3c, albo na fakturze potwierdzającej nabycie produktów rolnych podano dane identyfikacyjne dokumentu stwierdzającego dokonanie zapłaty. <6a. Jeżeli w wyniku zaistnienia zdarzeń, o których mowa w ust. 5d, uległa obniżeniu kwota zryczałtowanego zwrotu podatku, nabywca produktów rolnych jest obowiązany do odpowiedniego zmniejszenia kwoty podatku naliczonego o kwotę zryczałtowanego zwrotu podatku:
+- **3)** w dokumencie stwierdzającym dokonanie zapłaty należności za produkty rolne zostaną podane numer i data wystawienia faktury potwierdzającej nabycie tych produktów albo numer identyfikujący taką fakturę w Krajowym Systemie e-Faktur – w przypadku wystawienia faktury w sposób, o którym mowa w ust. 3b lub 3c, albo na fakturze potwierdzającej nabycie produktów rolnych podano dane identyfikacyjne dokumentu stwierdzającego dokonanie zapłaty.
+
+6a. Jeżeli w wyniku zaistnienia zdarzeń, o których mowa w ust. 5d, uległa obniżeniu kwota zryczałtowanego zwrotu podatku, nabywca produktów rolnych jest obowiązany do odpowiedniego zmniejszenia kwoty podatku naliczonego o kwotę zryczałtowanego zwrotu podatku:
+
 - **1)** w rozliczeniu za okres rozliczeniowy, w którym rolnik ryczałtowy dokonał zwrotu tej kwoty ze swojego rachunku bankowego lub z rachunku w spółdzielczej kasie oszczędnościowo-kredytowej, której jest członkiem – w przypadku zwrotu całości lub części tej kwoty przez rolnika ryczałtowego;
 - **2)** w rozliczeniu za okres rozliczeniowy, w którym nabywca produktów rolnych wystawił fakturę VAT RR KOREKTA – w przypadku gdy korekta nie wpływa na zmianę wartości nabytych produktów rolnych wraz z kwotą zryczałtowanego zwrotu podatku.
 
@@ -5743,7 +5742,9 @@ source: pdf
 
 9b. Przepisu ust. 6 pkt 3 nie stosuje się do dokumentów stwierdzających dokonanie zapłaty w formie zaliczki po spełnieniu warunków, o których mowa w ust. 9 pkt 1. W przypadku gdy zaliczki obejmują całą kwotę należności z tytułu nabycia produktów rolnych, przepisu ust. 6 pkt 3 nie stosuje się, pod warunkiem że podatnik po dokonaniu nabycia produktów rolnych wystawi i wyda rolnikowi ryczałtowemu dokument potwierdzający nabycie produktów rolnych, w którym zostaną również wykazane dane identyfikujące dokumenty potwierdzające dokonanie zapłaty zaliczki na rachunek bankowy rolnika ryczałtowego lub na jego rachunek w spółdzielczej kasie oszczędnościowo-kredytowej, której jest członkiem.
 
-10. Rolnik ryczałtowy jest obowiązany przechowywać oryginały faktur VAT RR oraz kopie oświadczeń, o których mowa w ust. 4, przez okres 5 lat, licząc od końca roku, w którym wystawiono fakturę. Obowiązek ten obejmuje również faktury VAT RR i oświadczenia wystawione w postaci elektronicznej. <11. Faktury VAT RR i faktury VAT RR KOREKTA wystawione w sposób, o którym mowa w ust. 3b i 3c, są przechowywane w Krajowym Systemie e-Faktur przez okres 10 lat, licząc od końca roku, w którym zostały wystawione. Przepisu ust. 10 nie stosuje się.
+10. Rolnik ryczałtowy jest obowiązany przechowywać oryginały faktur VAT RR oraz kopie oświadczeń, o których mowa w ust. 4, przez okres 5 lat, licząc od końca roku, w którym wystawiono fakturę. Obowiązek ten obejmuje również faktury VAT RR i oświadczenia wystawione w postaci elektronicznej.
+
+11. Faktury VAT RR i faktury VAT RR KOREKTA wystawione w sposób, o którym mowa w ust. 3b i 3c, są przechowywane w Krajowym Systemie e-Faktur przez okres 10 lat, licząc od końca roku, w którym zostały wystawione. Przepisu ust. 10 nie stosuje się.
 
 12. Jeżeli okres przechowywania faktur VAT RR i faktur VAT RR KOREKTA, o którym mowa w ust. 11, upłynie przed upływem terminu przedawnienia zobowiązania podatkowego, nabywca produktów rolnych, który wystawił faktury VAT RR i faktury VAT RR KOREKTA, przechowuje je poza Krajowym Systemem e-Faktur do czasu upływu terminu przedawnienia zobowiązania podatkowego. Przepisy art. 112 i art. 112a stosuje się odpowiednio.
 
@@ -5751,12 +5752,21 @@ source: pdf
 
 14. Minister właściwy do spraw finansów publicznych udostępnia na elektronicznej platformie usług administracji publicznej wzór faktury potwierdzającej nabycie produktów rolnych faktura VAT RR i faktura VAT RR KOREKTA.
 
-**Art. 117.** Rolnik ryczałtowy w zakresie prowadzonej działalności rolniczej dostarczający produkty rolne jest zwolniony z obowiązku:
+**Art. 117.** <1.> Rolnik ryczałtowy w zakresie prowadzonej działalności rolniczej dostarczający produkty rolne jest zwolniony z obowiązku:
 
 - **1)** wystawiania faktur;
 - **2)** prowadzenia ewidencji dostaw i nabyć towarów i usług;
 - **3)** składania w urzędzie skarbowym deklaracji podatkowej, o której mowa w art. 99 ust. 1;
-- **4)** dokonania zgłoszenia rejestracyjnego, o którym mowa w art. 96.
+- **4)** dokonania zgłoszenia rejestracyjnego, o którym mowa w art. 96. <2. Zwolnienie, o którym mowa w ust. 1 pkt 2, nie ma zastosowania do podatników wykonujących działalność rolniczą we wspólnym gospodarstwie rolnym, leśnym lub rybackim w przypadku funkcjonowania w ramach jednego gospodarstwa dwóch albo większej liczby odrębnych podatników, z których co najmniej jeden zrezygnował ze zwolnienia, o którym mowa w art. 43 ust. 1 pkt 3.
+
+3. W przypadku, o którym mowa w ust. 2, podatnicy są obowiązani prowadzić ewidencję, która zawiera dane dotyczące:
+
+- **1)** rodzaju i wartości dostarczanych produktów rolnych oraz świadczonych usług rolniczych, a także wysokości kwoty zryczałtowanego zwrotu podatku, w tym wartości jego korekty;
+- **2)** rodzaju i wartości nabywanych towarów i usług;
+- **3)** kontrahentów, obejmujące ich imię i nazwisko lub nazwę, adres miejsca zamieszkania lub adres siedziby, numer identyfikacji podatkowej lub inny numer umożliwiający ich identyfikację, jeżeli taki posiadają;
+- **4)** dowodów sprzedaży i nabycia.
+
+4. Ewidencję, o której mowa w ust. 3, należy przechowywać przez okres 5 lat od zakończenia roku, w którym dokonano dostawy produktów rolnych lub świadczenia usług rolniczych lub nabycia towarów lub usług.
 
 **Art. 118.** Przepisy art. 115, art. 116 ust. 1–3k i 5–14 oraz art. 117 stosuje się odpowiednio w przypadku wykonywania przez rolnika ryczałtowego usług rolniczych na rzecz podatników podatku, którzy rozliczają ten podatek.
 
@@ -5796,9 +5806,7 @@ source: pdf
 1. Na potrzeby stosowania niniejszego rozdziału:
 
 - **1)** przez dzieła sztuki rozumie się:
-    - **a)** obrazy, kolaże i podobne płyty dekoracyjne, rysunki i pastele, wykonane w całości przez artystę, z wyłączeniem planów i rysunków do celów architektonicznych, inżynieryjnych, przemysłowych, komercyjnych, topograficznych lub podobnych, ręcznie zdobionych produktów rzemiosła artystycznego, tkanin malowanych dla scenografii teatralnej, do wystroju pracowni artystycznych lub im podobnych zastosowań (CN
-
-- **9701)** ,
+    - **a)** obrazy, kolaże i podobne płyty dekoracyjne, rysunki i pastele, wykonane w całości przez artystę, z wyłączeniem planów i rysunków do celów architektonicznych, inżynieryjnych, przemysłowych, komercyjnych, topograficznych lub podobnych, ręcznie zdobionych produktów rzemiosła artystycznego, tkanin malowanych dla scenografii teatralnej, do wystroju pracowni artystycznych lub im podobnych zastosowań (CN 9701),
     - **b)** oryginalne sztychy, druki i litografie, sporządzone w ograniczonej liczbie egzemplarzy, czarno-białe lub kolorowe, złożone z jednego lub kilku arkuszy, w całości wykonane przez artystę, niezależnie od zastosowanego przez niego procesu lub materiału, z wyłączeniem wszelkich procesów mechanicznych lub fotomechanicznych (CN 9702),
     - **c)** oryginalne rzeźby oraz posągi z dowolnego materiału, pod warunkiem że zostały one wykonane w całości przez artystę; odlewy rzeźby, których liczba jest ograniczona do 8 egzemplarzy, a wykonanie było nadzorowane przez artystę lub jego spadkobierców (CN 9703),
     - **d)** gobeliny (CN 5805 00 00) oraz tkaniny ścienne (CN 6304) wykonane ręcznie na podstawie oryginalnych wzorów dostarczonych przez artystę, pod warunkiem że ich liczba jest ograniczona do 8 egzemplarzy,
@@ -5850,9 +5858,7 @@ source: pdf
 11. Przepisy ust. 4 i 5 mogą mieć również zastosowanie do dostawy:
 
 - **1)** dzieł sztuki nabytych od podatnika, o którym mowa w art. 15, innego niż podatnik, o którym mowa w ust. 4 i 5,
-- **2)** dzieł sztuki nabytych od podatnika podatku od wartości dodanej innego niż dokonujący dostawy towarów na zasadach odpowiadających regulacjom zawartym w ust. 4 i 5 – jeżeli dzieła sztuki nabyte przez podatnika, o którym mowa w ust. 4 i 5, nie podlegały opodatkowaniu podatkiem według stawki 7 % albo podatkiem od wartości dodanej według stawki odpowiadającej stawce, o której mowa w art. 98 ust. 1 dyrektywy 2006/112/WE.
-
-12. W przypadku dostawy towarów, o których mowa w ust. 11 pkt 1, kwotę nabycia, którą należy uwzględnić przy obliczaniu marży, o której mowa w ust. 4 i 5, przyjmuje się w wysokości równej kwocie podstawy opodatkowania zastosowanej przy imporcie towarów powiększonej o należny podatek z tytułu tego importu.
+- **2)** dzieł sztuki nabytych od podatnika podatku od wartości dodanej innego niż dokonujący dostawy towarów na zasadach odpowiadających regulacjom zawartym w ust. 4 i 5 – jeżeli dzieła sztuki nabyte przez podatnika, o którym mowa w ust. 4 i 5, nie podlegały opodatkowaniu podatkiem według stawki 7 % albo podatkiem od wartości dodanej według stawki odpowiadającej stawce, o której mowa w art. 98 ust. 1 dyrektywy 2006/112/WE. [12. W przypadku dostawy towarów, o których mowa w ust. 11 pkt 1, kwotę nabycia, którą należy uwzględnić przy obliczaniu marży, o której mowa w ust. 4 i 5, przyjmuje się w wysokości równej kwocie podstawy opodatkowania zastosowanej przy imporcie towarów powiększonej o należny podatek z tytułu tego importu.]
 
 13. Przepis ust. 11 stosuje się w przypadku, gdy podatnik zawiadomił na piśmie naczelnika urzędu skarbowego o przyjętym sposobie opodatkowania zgodnie z ust. 4 i 5 przed dokonaniem dostawy. Zawiadomienie jest ważne przez okres 2 lat, licząc od końca miesiąca, w którym podatnik zawiadomił naczelnika urzędu skarbowego. Po tym okresie, jeżeli podatnik chce stosować procedurę polegającą na opodatkowaniu marży, musi ponownie złożyć to zawiadomienie.
 
@@ -5860,13 +5866,11 @@ source: pdf
 
 15. Jeżeli podatnik oprócz zasad, o których mowa w ust. 4 i 5, stosuje również ogólne zasady opodatkowania, to jest on obowiązany prowadzić ewidencję zgodnie z art. 109 ust. 3, z uwzględnieniem podziału w zależności od sposobu opodatkowania; w odniesieniu do dostawy, o której mowa w ust. 4 i 5, ewidencja musi zawierać w szczególności kwoty nabycia towarów niezbędne do określenia kwoty marży, o której mowa w tych przepisach.
 
-16. (uchylony)
-
-17. W zakresie, w jakim podatnik dokonuje dostaw towarów opodatkowanych zgodnie z ust. 4 i 5, obniżenia kwoty lub zwrotu różnicy podatku należnego nie stosuje się do nabywanych przez tego podatnika:
+16. (uchylony) [17. W zakresie, w jakim podatnik dokonuje dostaw towarów opodatkowanych zgodnie z ust. 4 i 5, obniżenia kwoty lub zwrotu różnicy podatku należnego nie stosuje się do nabywanych przez tego podatnika:
 
 - **1)** dzieł sztuki, przedmiotów kolekcjonerskich i antyków przez niego importowanych;
 - **2)** dzieł sztuki nabytych od ich twórców lub spadkobierców twórców;
-- **3)** dzieł sztuki nabytych od podatnika niebędącego podatnikiem, o którym mowa w ust. 4 i 5.
+- **3)** dzieł sztuki nabytych od podatnika niebędącego podatnikiem, o którym mowa w ust. 4 i 5.] <17. W zakresie, w jakim podatnik dokonuje dostaw towarów opodatkowanych zgodnie z ust. 4 i 5, obniżenia kwoty lub zwrotu różnicy podatku należnego nie stosuje się do dzieł sztuki nabywanych przez tego podatnika od podatnika niebędącego podatnikiem, o którym mowa w ust. 4 i 5.>
 
 18. Przepisu ust. 17 nie stosuje się w sytuacji, gdy dostawa towarów podlega opodatkowaniu podatkiem na zasadach innych niż określone w ust. 4 i 5.
 
@@ -5983,7 +5987,7 @@ source: pdf
 
 11. Członkami władz spółek wymienionych w ust. 10 nie mogą być osoby karane za przestępstwa skarbowe lub za przestępstwa popełnione w celu osiągnięcia korzyści majątkowej.
 
-11a. Zaświadczenie, o którym mowa w ust. 8 pkt 6, Szef Krajowej Administracji Skarbowej wydaje na okres nie dłuższy niż 2 lata.
+11a. Zaświadczenie, o którym mowa w ust. 8 pkt 6, Szef Krajowej Administracji Skarbowej wydaje na okres niedłuższy niż 2 lata.
 
 11b. Warunek, o którym mowa w ust. 8 pkt 3, uważa się za spełniony również w przypadku, gdy podmioty uregulowały, wraz z odsetkami za zwłokę, zaległości przekraczające odrębnie z każdego tytułu, w tym odrębnie w każdym podatku, odpowiednio 3 % kwoty należnych składek na ubezpieczenie społeczne i należnych zobowiązań podatkowych w poszczególnych podatkach, w terminie 30 dni od dnia powstania tych zaległości.
 
@@ -6008,13 +6012,13 @@ source: pdf
 
 **Art. 128.**
 
-1. Zwrot podatku może być dokonany, jeżeli podróżny wywiózł zakupiony towar poza terytorium Unii Europejskiej nie później niż w ostatnim dniu trzeciego miesiąca następującego po miesiącu, w którym dokonał zakupu.
+1. Zwrot podatku może być dokonany, jeżeli podróżny wywiózł zakupiony towar poza terytorium Unii Europejskiej niepóźniej niż w ostatnim dniu trzeciego miesiąca następującego po miesiącu, w którym dokonał zakupu.
 
 1a. Zwrot podatku nie może być dokonany osobie innej niż podróżny, który dokonał nabycia towaru.
 
 2. Podstawą do dokonania zwrotu podatku jest dokument elektroniczny TAX FREE wraz z elektronicznym potwierdzeniem przez urząd celno-skarbowy wywozu towarów ujętych w tym dokumencie.
 
-3. Urząd celno-skarbowy potwierdza wywóz towarów w systemie TAX FREE po sprawdzeniu zgodności danych dotyczących podróżnego, zawartych w dokumencie elektronicznym TAX FREE, z danymi zawartymi w przedstawionym paszporcie lub innym dokumencie stwierdzającym tożsamość. Na żądanie podróżnego urząd celno-skarbowy potwierdza wywóz towarów pieczęcią organu celnego również na wydruku dokumentu elektronicznego TAX FREE.
+3. Urząd celno-skarbowy potwierdza wywóz towarów w systemie TAX FREE po sprawdzeniu zgodności danych dotyczących podróżnego, zawartych w dokumencie elektronicznym TAX FREE, z danymi zawartymi w przedstawionym paszporcie lub innym dokumencie stwierdzającym tożsamość. [Na żądanie podróżnego urząd celnoskarbowy potwierdza wywóz towarów pieczęcią organu celnego również na wydruku dokumentu elektronicznego TAX FREE.] <3a. Podróżny może także uzyskać potwierdzenie wywozu towarów, o którym mowa w ust. 3, z wykorzystaniem terminala TAX FREE umiejscowionego na wyznaczonym przejściu granicznym.>
 
 4. (uchylony)
 
@@ -6039,14 +6043,14 @@ source: pdf
 2. Otrzymanie przez podatnika dokumentu:
 
 - **1)** potwierdzającego wywóz towaru poza terytorium Unii Europejskiej,
-- **2)** o którym mowa w ust. 1 pkt 3 lit. b – w terminie późniejszym niż określony w ust. 1 pkt 2, nie później jednak niż przed upływem 10 miesięcy, licząc od końca miesiąca, w którym dokonano dostawy, upoważnia podatnika do dokonania korekty podatku należnego od tej dostawy w rozliczeniu za okres rozliczeniowy, w którym podatnik otrzymał ten dokument.
+- **2)** o którym mowa w ust. 1 pkt 3 lit. b – w terminie późniejszym niż określony w ust. 1 pkt 2, niepóźniej jednak niż przed upływem 10 miesięcy, licząc od końca miesiąca, w którym dokonano dostawy, upoważnia podatnika do dokonania korekty podatku należnego od tej dostawy w rozliczeniu za okres rozliczeniowy, w którym podatnik otrzymał ten dokument.
 
 **Art. 130.**
 
 1. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia:
 
 - **1)** wzór znaku, o którym mowa w art. 127 ust. 4 pkt 3;
-- **2)** pieczęć organu celnego, o której mowa w art. 128 ust. 3 i 5a;
+- **2)** pieczęć organu celnego, o której mowa w art. 128 ust. [3 i] 5a;
 - **3)** szczegółowe dane, które powinien zawierać dokument elektroniczny TAX FREE oraz wydruk tego dokumentu.
 
 2. Minister właściwy do spraw finansów publicznych, wydając rozporządzenie, o którym mowa w ust. 1, uwzględnia:
@@ -6064,7 +6068,7 @@ source: pdf
 - **2)** minimalną łączną wartość zakupów wynikającą z dokumentu, o którym mowa w art. 128 ust. 2, przy której można żądać zwrotu podatku,
 - **3)** maksymalną wysokość prowizji, o której mowa w art. 128 ust. 6 – uwzględniając sytuację gospodarczą państwa, sytuację w zakresie obrotu towarowego z zagranicą poszczególnymi grupami towarów, sytuację rynkową w obrocie towarami podlegającymi opodatkowaniu podatkiem oraz przepisy Unii Europejskiej.
 
-4. (uchylony)
+4. (uchylony) <5. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, wykaz przejść granicznych, na których można uzyskać potwierdzenie wywozu towarów, o którym mowa w art. 128 ust. 3, z wykorzystaniem terminala TAX FREE, uwzględniając specyfikę przejścia granicznego, możliwości organizacyjno-techniczne oraz istniejące potrzeby.>
 
 #### Rozdział 6a Procedura unijna dotycząca niektórych dostaw towarów oraz świadczenia niektórych usług
 
@@ -6108,7 +6112,7 @@ source: pdf
 
 - **1)** zmianach danych objętych zgłoszeniem, z wyjątkiem tych, których aktualizacji dokonał na podstawie art. 96 ust. 12 lub ustawy z dnia 13 października 1995 r. o zasadach ewidencji i identyfikacji podatników i płatników,
 - **2)** zmianach działalności objętej procedurą unijną, w wyniku których przestał spełniać warunki do jej stosowania,
-- **3)** zaprzestaniu dokonywania dostaw towarów lub świadczenia usług objętych procedurą unijną – nie później niż 10. dnia miesiąca następującego po miesiącu, w którym wystąpiła okoliczność wymagająca zawiadomienia.
+- **3)** zaprzestaniu dokonywania dostaw towarów lub świadczenia usług objętych procedurą unijną – niepóźniej niż 10. dnia miesiąca następującego po miesiącu, w którym wystąpiła okoliczność wymagająca zawiadomienia.
 
 8. W przypadku gdy podatnik zidentyfikowany na potrzeby procedury unijnej:
 
@@ -6150,7 +6154,7 @@ source: pdf
 - **1)** całkowitą wartość tych usług, wraz z jej podziałem na państwa członkowskie konsumpcji – dla każdego państwa członkowskiego, w którym podatnik ma stałe miejsce prowadzenia działalności gospodarczej;
 - **2)** numer, za pomocą którego podatnik jest zidentyfikowany na potrzeby podatku od wartości dodanej, a w przypadku jego braku – numer, za pomocą którego ten podatnik jest zidentyfikowany dla celów podatkowych w państwie członkowskim, w którym ma takie miejsce.
 
-5a. W przypadku stwierdzenia błędów w złożonej deklaracji VAT ich korekta dokonywana jest w deklaracji VAT składanej za bieżący okres rozliczeniowy, nie później jednak niż w ciągu 3 lat, licząc od dnia upływu terminu do złożenia deklaracji VAT, w której stwierdzono błędy. W deklaracji VAT, w której dokonuje się korekty, należy wskazać właściwe państwo członkowskie konsumpcji, okres rozliczeniowy i kwotę VAT, w odniesieniu do której dokonywana jest korekta.
+5a. W przypadku stwierdzenia błędów w złożonej deklaracji VAT ich korekta dokonywana jest w deklaracji VAT składanej za bieżący okres rozliczeniowy, niepóźniej jednak niż w ciągu 3 lat, licząc od dnia upływu terminu do złożenia deklaracji VAT, w której stwierdzono błędy. W deklaracji VAT, w której dokonuje się korekty, należy wskazać właściwe państwo członkowskie konsumpcji, okres rozliczeniowy i kwotę VAT, w odniesieniu do której dokonywana jest korekta.
 
 6. Kwoty w deklaracji VAT wyrażane są w euro.
 
@@ -6208,7 +6212,7 @@ source: pdf
 
 3. W przypadku gdy państwem członkowskim identyfikacji jest Rzeczpospolita Polska, zgłoszenia dokonuje się za pomocą środków komunikacji elektronicznej do właściwego naczelnika urzędu skarbowego.
 
-4. W przypadku, o którym mowa w ust. 3, zgłoszenie powinno zawierać w szczególności: nazwę podmiotu zagranicznego, jego adres wraz z kodem pocztowym, adres poczty elektronicznej, adres strony internetowej należącej do tego podmiotu, numer podatkowy przyznany mu w państwie siedziby działalności gospodarczej lub stałego miejsca prowadzenia działalności gospodarczej, jeżeli jest tam nadawany, oraz oświadczenie podmiotu zagranicznego, że nie posiada on siedziby działalności gospodarczej ani stałego miejsca prowadzenia działalności gospodarczej na terytorium Unii Europejskiej.
+4. W przypadku, o którym mowa w ust. 3, zgłoszenie powinno zawierać w szczególności: nazwę podmiotu zagranicznego, jego adres wraz z kodem pocztowym, adres poczty elektronicznej, [adres strony internetowej należącej do tego podmiotu] <adresy stron internetowych należących do tego podmiotu, o ile takie strony posiada>, numer podatkowy przyznany mu w państwie siedziby działalności gospodarczej lub stałego miejsca prowadzenia działalności gospodarczej, jeżeli jest tam nadawany, oraz oświadczenie podmiotu zagranicznego, że nie posiada on siedziby działalności gospodarczej ani stałego miejsca prowadzenia działalności gospodarczej na terytorium Unii Europejskiej.
 
 5. Właściwy naczelnik urzędu skarbowego, potwierdzając zgłoszenie, nadaje z wykorzystaniem środków komunikacji elektronicznej podmiotowi zagranicznemu numer identyfikacyjny na potrzeby rozliczania świadczonych przez niego usług.
 
@@ -6218,7 +6222,7 @@ source: pdf
 
 - **1)** zmianach danych objętych zgłoszeniem,
 - **2)** zmianach działalności objętej procedurą nieunijną, w wyniku których przestał spełniać warunki do jej stosowania,
-- **3)** zaprzestaniu świadczenia usług – nie później niż 10. dnia miesiąca następującego po miesiącu, w którym wystąpiła okoliczność wymagająca zawiadomienia.
+- **3)** zaprzestaniu świadczenia usług – niepóźniej niż 10. dnia miesiąca następującego po miesiącu, w którym wystąpiła okoliczność wymagająca zawiadomienia.
 
 7. W przypadku gdy:
 
@@ -6249,7 +6253,7 @@ source: pdf
 
 - **3)** dla wszystkich państw członkowskich konsumpcji – całkowitą kwotę podatku należnego.
 
-4a. W przypadku stwierdzenia błędów w złożonej deklaracji VAT ich korekta dokonywana jest w deklaracji VAT składanej za bieżący okres rozliczeniowy, nie później jednak niż w ciągu 3 lat, licząc od dnia upływu terminu do złożenia deklaracji VAT, w której stwierdzono błędy. W deklaracji VAT, w której dokonuje się korekty, należy wskazać właściwe państwo członkowskie konsumpcji, okres rozliczeniowy i kwotę VAT, w odniesieniu do której dokonywana jest korekta.
+4a. W przypadku stwierdzenia błędów w złożonej deklaracji VAT ich korekta dokonywana jest w deklaracji VAT składanej za bieżący okres rozliczeniowy, niepóźniej jednak niż w ciągu 3 lat, licząc od dnia upływu terminu do złożenia deklaracji VAT, w której stwierdzono błędy. W deklaracji VAT, w której dokonuje się korekty, należy wskazać właściwe państwo członkowskie konsumpcji, okres rozliczeniowy i kwotę VAT, w odniesieniu do której dokonywana jest korekta.
 
 5. Kwoty w deklaracji VAT wyrażane są w euro.
 
@@ -6407,7 +6411,7 @@ source: pdf
 
 - **1)** podatnik posiadający siedzibę działalności gospodarczej lub stałe miejsce prowadzenia działalności gospodarczej na terytorium Unii Europejskiej;
 - **2)** podatnik posiadający siedzibę działalności gospodarczej lub stałe miejsce prowadzenia działalności gospodarczej na terytorium Unii Europejskiej albo podatnik niemający siedziby na terytorium Unii Europejskiej, reprezentowany przez pośrednika;
-- **3)** podatnik posiadający siedzibę działalności gospodarczej na terytorium państwa trzeciego, z którym Unia Europejska zawarła porozumienie o wzajemnej pomocy o zakresie zbliżonym do zakresu dyrektywy Rady 2010/24/UE z dnia 16 marca 2010 r. w sprawie wzajemnej pomocy przy odzyskiwaniu wierzytelności dotyczących podatków, ceł i innych obciążeń (Dz. Urz. UE L 84 z 31.03.2010, str. 1) oraz rozporządzenia Rady (UE) nr 904/2010 z dnia 7 października 2010 r. w sprawie współpracy administracyjnej oraz zwalczania oszustw w dziedzinie podatku od wartości dodanej (Dz. Urz. UE L 268 z 12.10.2010, str. 1, z późn. zm. ).
+- **3)** podatnik posiadający siedzibę działalności gospodarczej na terytorium państwa trzeciego, z którym Unia Europejska zawarła porozumienie o wzajemnej pomocy o zakresie zbliżonym do zakresu dyrektywy Rady 2010/24/UE z dnia 16 marca 2010 r. w sprawie wzajemnej pomocy przy odzyskiwaniu wierzytelności dotyczących podatków, ceł i innych obciążeń (Dz. Urz. UE L 84 z 31.03.2010, str. 1) oraz rozporządzenia Rady (UE) nr 904/2010 z dnia 7 października 2010 r. w sprawie współpracy administracyjnej oraz zwalczania oszustw w dziedzinie podatku od wartości dodanej (Dz. Urz. UE L 268 z 12.10.2010, str. 1, z późn. zm. ). <1a. Przepisu ust. 1 nie stosuje się do podatników korzystających ze zwolnienia, o którym mowa w art. 113 ust. 1 i 9, art. 113a lub art. 113b, lub korzystających ze zwolnienia na zasadach odpowiadających tym regulacjom.>
 
 2. Podatnik korzystający z procedury importu stosuje ją do wszystkich transakcji sprzedaży na odległość towarów importowanych.
 
@@ -6460,14 +6464,14 @@ source: pdf
     - **a)** nazwę podatnika,
     - **b)** adres podatnika wraz z kodem pocztowym,
     - **c)** adres poczty elektronicznej podatnika,
-    - **d)** adresy stron internetowych należących do podatnika,
+    - **d)** adresy stron internetowych należących do podatnika, <o ile takie strony posiada,>
     - **e)** numer identyfikacji podatkowej podatnika przyznany w Rzeczypospolitej Polskiej lub numer identyfikacji podatkowej podatnika przyznany w innym państwie siedziby działalności gospodarczej lub stałego miejsca prowadzenia działalności gospodarczej, jeżeli jest tam nadawany;
 
 - **2)** zgłoszenie podatnika, o którym mowa w art. 138b ust. 1 pkt 2, dokonywane przez pośrednika zawiera:
     - **a)** nazwę podatnika,
     - **b)** adres podatnika wraz z kodem pocztowym,
     - **c)** adres poczty elektronicznej podatnika,
-    - **d)** adresy stron internetowych należących do podatnika,
+    - **d)** adresy stron internetowych należących do podatnika, <o ile takie strony posiada,>
     - **e)** numer identyfikacji podatkowej podatnika przyznany w Rzeczypospolitej Polskiej lub numer identyfikacji podatkowej podatnika przyznany w innym państwie siedziby działalności gospodarczej lub stałego miejsca prowadzenia działalności gospodarczej, jeżeli jest tam nadawany,
     - **f)** indywidualny numer identyfikacyjny na potrzeby działania jako pośrednik, nadany pośrednikowi zgodnie z ust. 7 pkt 3;
 
@@ -6495,7 +6499,7 @@ source: pdf
 
 - **1)** zmianach danych objętych zgłoszeniami, o których mowa w ust. 6, z wyjątkiem tych, których aktualizacji podatnik dokonał na podstawie art. 96 ust. 12 lub na podstawie przepisów ustawy z dnia 13 października 1995 r. o zasadach ewidencji i identyfikacji podatników i płatników,
 - **2)** zmianach działalności objętej procedurą importu, w wyniku których podatnik przestał spełniać warunki do korzystania z niej,
-- **3)** zaprzestaniu przez podatnika dokonywania sprzedaży na odległość towarów importowanych objętych procedurą importu – nie później niż do 10. dnia miesiąca następującego po miesiącu, w którym wystąpiła okoliczność wymagająca zawiadomienia.
+- **3)** zaprzestaniu przez podatnika dokonywania sprzedaży na odległość towarów importowanych objętych procedurą importu – niepóźniej niż do 10. dnia miesiąca następującego po miesiącu, w którym wystąpiła okoliczność wymagająca zawiadomienia.
 
 13. W przypadku gdy:
 
@@ -6535,7 +6539,7 @@ source: pdf
 
 - **3)** kwotę należnego VAT ogółem.
 
-5. W przypadku stwierdzenia błędów w złożonej deklaracji VAT ich korekta dokonywana jest w deklaracji VAT składanej za bieżący okres rozliczeniowy, nie później jednak niż w ciągu 3 lat, licząc od dnia upływu terminu do złożenia deklaracji VAT, w której stwierdzono błędy. W deklaracji VAT, w której dokonuje się korekty, należy wskazać właściwe państwo członkowskie konsumpcji, okres rozliczeniowy i kwotę VAT, w odniesieniu do której dokonywana jest korekta.
+5. W przypadku stwierdzenia błędów w złożonej deklaracji VAT ich korekta dokonywana jest w deklaracji VAT składanej za bieżący okres rozliczeniowy, niepóźniej jednak niż w ciągu 3 lat, licząc od dnia upływu terminu do złożenia deklaracji VAT, w której stwierdzono błędy. W deklaracji VAT, w której dokonuje się korekty, należy wskazać właściwe państwo członkowskie konsumpcji, okres rozliczeniowy i kwotę VAT, w odniesieniu do której dokonywana jest korekta.
 
 6. Kwoty w deklaracji VAT wyrażane są w euro.
 
@@ -6583,17 +6587,34 @@ source: pdf
 2. Przepis ust. 1 stosuje się pod warunkiem, że:
 
 - **1)** do towarów nie stosuje się procedury szczególnej, o której mowa w rozdziale 9, ani zasad odpowiadających tym regulacjom;
-- **2)** osoba odpowiedzialna za pobór podatku jest operatorem pocztowym w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2025 r. poz. 366) lub podatnikiem posiadającym status upoważnionego przedsiębiorcy w rozumieniu art. 38 unijnego kodeksu celnego.
+- **2)** osoba odpowiedzialna za pobór podatku:
+    - **a)** jest operatorem pocztowym w rozumieniu art. 3 pkt 12 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe lub podatnikiem posiadającym status upoważnionego przedsiębiorcy w rozumieniu art. 38 unijnego kodeksu celnego,
+    - **b)** złożyła naczelnikowi urzędu celno-skarbowego oświadczenie, że zamierza rozliczać podatek na zasadach określonych w ust. 1 i pobierać podatek od osoby, dla której towary są przeznaczone.
 
-3. Osoba odpowiedzialna za pobór podatku oblicza i pobiera podatek w prawidłowej wysokości od osoby, dla której towary są przeznaczone, nie później niż w momencie doręczenia tej osobie przesyłki i dokonuje płatności tego podatku. Osoba, dla której towary są przeznaczone, jest obowiązana do zapłaty podatku.
+3. Osoba odpowiedzialna za pobór podatku oblicza i pobiera podatek w prawidłowej wysokości od osoby, dla której towary są przeznaczone, niepóźniej niż w momencie doręczenia tej osobie przesyłki i dokonuje płatności tego podatku. Osoba, dla której towary są przeznaczone, jest obowiązana do zapłaty podatku.
 
 4. Dla importu towarów, o którym mowa w ust. 1, stawka podatku wynosi 22 %.
 
-5. Osoba odpowiedzialna za pobór podatku jest obowiązana składać za pomocą środków komunikacji elektronicznej deklarację miesięczną. Za deklarację miesięczną uznaje się sumę zgłoszeń celnych, dokonywanych według miejsca przedstawienia towarów organom celnym, zawierających całkowitą kwotę podatku pobranego w miesiącu, za który składane są te zgłoszenia celne.
+5. Osoba odpowiedzialna za pobór podatku jest obowiązana składać naczelnikowi urzędu celno-skarbowego, za pomocą środków komunikacji elektronicznej, deklarację miesięczną w terminie do 16. dnia miesiąca następującego po miesiącu, w którym został pobrany podatek.
+
+5a. Deklaracja miesięczna zawiera dane osoby odpowiedzialnej za pobór podatku oraz dane niezbędne do rozliczenia podatku ze zgłoszeń celnych dokonanych dla importu towarów, o którym mowa w ust. 1, pobranego w danym miesiącu.
 
 6. Osoba odpowiedzialna za pobór podatku jest obowiązana do wpłacenia pobranego podatku w terminie do 16. dnia miesiąca następującego po miesiącu, w którym podatek został pobrany.
 
-7. Osoba odpowiedzialna za pobór podatku jest obowiązana prowadzić w postaci elektronicznej ewidencję towarów importowanych objętych procedurą uregulowaną w przepisach niniejszego rozdziału w sposób pozwalający na prawidłowe obliczenie i pobór podatku oraz wykazanie całkowitej kwoty pobranego podatku w deklaracji miesięcznej, a także sprawdzenie przez organ celny prawidłowości pobranego i wykazanego podatku. Ewidencja zawiera dane w odniesieniu do każdego towaru będącego przedmiotem importu, w tym kwotę obliczonego podatku, datę doręczenia towaru i datę pobrania podatku.
+6a. W przypadku gdy przesyłka nie zostanie doręczona osobie, dla której towary są przeznaczone, osoba odpowiedzialna za pobór podatku jest obowiązana do zapłaty podatku wykazanego w zgłoszeniu celnym naczelnikowi urzędu skarbowego właściwemu do poboru kwoty należności celnych przywozowych wynikających z długu celnego, z wyjątkiem przypadku, w którym niedoręczona przesyłka została zwrócona do nadawcy poza terytorium Unii Europejskiej albo zniszczona zgodnie z przepisami ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe.
+
+7. Osoba odpowiedzialna za pobór podatku jest obowiązana prowadzić w postaci elektronicznej ewidencję towarów importowanych objętych procedurą uregulowaną w przepisach niniejszego rozdziału w sposób pozwalający na prawidłowe obliczenie i pobór podatku oraz wykazanie całkowitej kwoty pobranego podatku w deklaracji miesięcznej, a także sprawdzenie przez organ celny prawidłowości pobranego i wykazanego podatku.
+
+7a. Ewidencja, o której mowa w ust. 7, zawiera:
+
+- **1)** datę dokonania wpisu do ewidencji;
+- **2)** opis towarów będących przedmiotem importu;
+- **3)** numer i datę przyjęcia zgłoszenia celnego;
+- **4)** kwotę podatku obliczonego w zgłoszeniu celnym;
+- **5)** kwotę pobranego podatku;
+- **6)** datę:
+    - **a)** doręczenia towaru i pobrania podatku albo
+    - **b)** dokonania zwrotu niedoręczonej przesyłki poza terytorium Unii Europejskiej albo zniszczenia niedoręczonej przesyłki, ze wskazaniem szczegółowych informacji potwierdzających jej zwrot albo zniszczenie.
 
 8. Ewidencja jest przechowywana przez okres 10 lat, licząc od końca roku podatkowego, w którym powstał obowiązek podatkowy z tytułu importu towarów, i jest udostępniana przez osobę odpowiedzialną za pobór podatku drogą elektroniczną na każde żądanie organu celnego.
 
@@ -6622,6 +6643,8 @@ source: pdf
 
 16. Przepisu ust. 14 pkt 1 nie stosuje się, gdy kwota podatku określona w decyzji, o której mowa w ust. 9, nie przekracza 1 % kwoty podatku w prawidłowej wysokości.
 
+17. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, szczegółowy zakres danych, jakie powinna zawierać deklaracja miesięczna, wraz z niezbędnymi pouczeniami, miejsce i sposób jej składania oraz właściwość miejscową naczelnika urzędu celno-skarbowego, o którym mowa w ust. 2 pkt 2 lit. b i ust. 5, uwzględniając konieczność prawidłowego rozliczenia podatku oraz kontroli wykonania tego obowiązku.
+
 **Art. 138j.**
 
 1. Jeżeli organ celny stwierdzi, że osoba odpowiedzialna za pobór podatku obliczyła i pobrała podatek w nieprawidłowej wysokości, naczelnik urzędu celno-skarbowego wydaje decyzję określającą różnicę między kwotą podatku w prawidłowej wysokości a kwotą podatku obliczonego i pobranego. Do zapłaty podatku jest obowiązana osoba, dla której towary były przeznaczone.
@@ -6637,7 +6660,314 @@ source: pdf
 6. Do postępowania w sprawie ustalenia dodatkowego zobowiązania podatkowego, o którym mowa w ust. 2:
 
 - **1)** przepis art. 33 ust. 6 stosuje się odpowiednio;
-- **2)** przepisy Ordynacji podatkowej stosuje się.
+- **2)** przepisy Ordynacji podatkowej stosuje się. < Rozdział 11 Skład VAT i procedura składu VAT
+
+##### Oddział 1 Przepisy ogólne
+
+**Art. 138k.** Ilekroć w niniejszym rozdziale jest mowa o:
+
+- **1)** procedurze składu VAT – rozumie się przez to składowanie towarów, dla których prowadzący skład VAT wystawił dokument potwierdzający ich wprowadzenie do składu VAT, i obrót tymi towarami, zgodnie z warunkami określonymi w niniejszym rozdziale;
+- **2)** prowadzącym skład VAT – rozumie się przez to podmiot, któremu wydano zezwolenie na prowadzenie składu VAT;
+- **3)** składzie VAT – rozumie się przez to miejsce na terytorium kraju wskazane w zezwoleniu na prowadzenie składu VAT, do którego określone towary są wprowadzane, w którym są składowane i z którego są wyprowadzane, zgodnie z warunkami określonymi w niniejszym rozdziale.
+
+##### Oddział 2 Skład VAT
+
+**Art. 138l.**
+
+1. Skład VAT może być prowadzony wyłącznie na podstawie zezwolenia na prowadzenie składu VAT wydanego przez naczelnika urzędu skarbowego w drodze decyzji.
+
+2. Skład VAT może być prowadzony przez podmiot, który łącznie spełnia następujące warunki:
+
+- **1)** posiada siedzibę działalności gospodarczej na terytorium Unii Europejskiej;
+- **2)** jest zarejestrowany jako podatnik VAT czynny co najmniej od 12 miesięcy poprzedzających miesiąc złożenia wniosku o wydanie zezwolenia na prowadzenie składu VAT;
+- **3)** nie zalega z wpłatami poszczególnych podatków stanowiących dochód budżetu państwa, przekraczającymi odrębnie w każdym podatku odpowiednio 3 % kwoty należnych zobowiązań podatkowych w poszczególnych podatkach, przy czym udział zaległości w kwocie podatku ustala się w stosunku do kwoty należnych wpłat za okres rozliczeniowy, którego dotyczy zaległość;
+- **4)** przez ostatnie 24 miesiące poprzedzające miesiąc złożenia wniosku o wydanie zezwolenia na prowadzenie składu VAT nie zalegał z wpłatami podatków w zakresie, o którym mowa w pkt 3;
+- **5)** nie jest wobec niego prowadzone postępowanie egzekucyjne, likwidacyjne, upadłościowe lub restrukturyzacyjne;
+- **6)** podmiot ten, będący osobą fizyczną, a w przypadku podmiotu niebędącego osobą fizyczną – wspólnik spółki cywilnej lub handlowej niemającej osobowości prawnej, członek władz zarządzających ani główny księgowy, nie został prawomocnie skazany za przestępstwo przeciwko wiarygodności dokumentów, mieniu, obrotowi gospodarczemu, obrotowi pieniędzmi i papierami wartościowymi lub przestępstwo skarbowe ani nie orzeczono w stosunku do niego zakazu prowadzenia działalności gospodarczej;
+- **7)** posiada tytuł prawny do miejsca prowadzenia składu VAT.
+
+3. Skład VAT może być prowadzony w miejscu, które ma adres lub adresy, tworzy oznaczoną i wydzieloną całość oraz posiada zaplecze techniczne odpowiednie dla określonego rodzaju towarów znajdujących się w składzie VAT, jeżeli takie zaplecze jest wymagane przez odrębne przepisy.
+
+4. Wymóg, o którym mowa w ust. 2 pkt 3 i 4, uznaje się również za spełniony, jeżeli łącznie są spełnione następujące warunki:
+
+- **1)** podmiot, o którym mowa w ust. 2, uregulował, wraz z odsetkami za zwłokę, zaległości przekraczające odrębnie w każdym podatku odpowiednio 3 % kwoty należnych zobowiązań podatkowych w poszczególnych podatkach w terminie 30 dni od dnia powstania tych zaległości;
+- **2)** uregulowanie zaległości zgodnie z pkt 1 w ostatnich 24 miesiącach poprzedzających miesiąc złożenia wniosku o wydanie zezwolenia na prowadzenie składu VAT nie dotyczyło więcej niż dwóch okresów rozliczeniowych odrębnie w każdym podatku.
+
+5. Zezwolenia na prowadzenie składu VAT udziela się na wniosek, który zawiera:
+
+- **1)** dane podmiotu:
+    - **a)** nazwę lub imię i nazwisko,
+    - **b)** adres siedziby lub adres miejsca zamieszkania,
+    - **c)** numer identyfikacji podatkowej;
+
+- **2)** wskazanie towarów, które będą obejmowane procedurą składu VAT;
+- **3)** wskazanie lokalizacji składu VAT;
+- **4)** informację, czy w składzie VAT oprócz towarów objętych procedurą składu VAT będą składowane również inne towary.
+
+6. Do wniosku, o którym mowa w ust. 5, dołącza się dokumenty potwierdzające spełnienie warunków określonych w ust. 2 pkt 5–7 i ust. 3.
+
+7. Wymóg, o którym mowa w ust. 6, uznaje się za spełniony również w przypadku złożenia przez podmiot oświadczeń o spełnieniu warunków określonych w ust. 2 pkt 5–7 i ust. 3.
+
+8. Oświadczenia, o których mowa w ust. 7, składa się pod rygorem odpowiedzialności karnej za składanie fałszywych zeznań. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych zeznań.
+
+9. Naczelnik urzędu skarbowego odmawia, w drodze decyzji, wydania:
+
+- **1)** zezwolenia na prowadzenie składu VAT – w przypadku gdy nie są spełnione warunki, o których mowa w ust. 2 i 3;
+- **2)** kolejnego zezwolenia na prowadzenie składu VAT – w przypadku gdy w okresie 2 lat poprzedzających dzień złożenia wniosku, o którym mowa w ust. 5:
+    - **a)** cofnięto zezwolenie na prowadzenie składu VAT z powodów, o których mowa w art. 138n ust. 1 pkt 2 lub ust. 2, lub
+    - **b)** nie dopełniono obowiązków, o których mowa w art. 138n ust. 3 lub 4.
+
+10. Zezwolenie na prowadzenie składu VAT zawiera:
+
+- **1)** dane podmiotu:
+    - **a)** nazwę lub imię i nazwisko,
+    - **b)** adres siedziby lub adres miejsca zamieszkania,
+    - **c)** numer identyfikacji podatkowej;
+
+- **2)** określenie miejsca prowadzenia składu VAT;
+- **3)** wskazanie, czy w składzie VAT będą składowane wyłącznie towary własne prowadzącego skład VAT;
+- **4)** wskazanie, czy w składzie VAT mogą być składowane towary nieobjęte procedurą składu VAT.
+
+11. Zezwolenie na prowadzenie składu VAT jest wydawane na czas nieoznaczony.
+
+12. Prowadzący skład VAT jest obowiązany zgłosić naczelnikowi urzędu skarbowego zmiany w stanie faktycznym lub prawnym objętym zezwoleniem na prowadzenie składu VAT w terminie 14 dni od dnia zaistnienia tych zmian.
+
+**Art. 138m.** Naczelnik urzędu skarbowego zmienia, w drodze decyzji, zezwolenie na prowadzenie składu VAT:
+
+- **1)** w przypadku zmiany danych, o których mowa w art. 138l ust. 10 pkt 1, lub
+- **2)** na wniosek prowadzącego skład VAT – w odniesieniu do elementów, o których mowa w art. 138l ust. 10 pkt 2–4.
+
+**Art. 138n.**
+
+1. Naczelnik urzędu skarbowego cofa, w drodze decyzji, zezwolenie na prowadzenie składu VAT:
+
+- **1)** na wniosek prowadzącego skład VAT;
+- **2)** jeżeli w okresie prowadzenia składu VAT przestaje być spełniony którykolwiek z warunków, o których mowa w art. 138l ust. 2 pkt 1–3 i 5–7 oraz ust. 3.
+
+2. Naczelnik urzędu skarbowego cofa, w drodze decyzji, zezwolenie na prowadzenie składu VAT również w przypadku powtarzającego się naruszania przez podatnika obowiązków określonych w art. 138o lub art. 138v.
+
+3. W przypadku cofnięcia zezwolenia na prowadzenie składu VAT prowadzący skład VAT jest obowiązany niezwłocznie, niepóźniej niż w terminie 3 dni od dnia cofnięcia tego zezwolenia, poinformować o tym podmioty, na rzecz których świadczy usługi składowania towarów objętych procedurą składu VAT.
+
+4. W terminie 7 dni od dnia cofnięcia zezwolenia na prowadzenie składu VAT prowadzący skład VAT jest obowiązany, na dzień cofnięcia tego zezwolenia, sporządzić spis z natury towarów objętych procedurą składu VAT oraz dokonać wyceny tych towarów.
+
+**Art. 138o.**
+
+1. Prowadzący skład VAT jest obowiązany prowadzić w postaci elektronicznej ewidencję towarów objętych procedurą składu VAT.
+
+2. Ewidencja, o której mowa w ust. 1, zawiera:
+
+- **1)** dane prowadzącego skład VAT wskazane w zezwoleniu na prowadzenie składu VAT;
+- **2)** numer identyfikacji podatkowej podatnika będącego właścicielem towarów;
+- **3)** opis, ilość i wartość towarów wprowadzonych do składu VAT oraz datę ich wprowadzenia;
+- **4)** informacje o zmianie właściciela towarów obejmujące numer identyfikacji podatkowej poprzedniego właściciela towarów i datę zmiany;
+- **5)** informację o położeniu towarów w składzie VAT;
+- **6)** wartość i opis usług wykonanych na towarach oraz dane podmiotu wykonującego te usługi;
+- **7)** opis, ilość i wartość towarów wyprowadzonych ze składu VAT oraz datę ich wyprowadzenia ze składu VAT.
+
+3. Prowadzący skład VAT dokonuje wpisów w ewidencji, o której mowa w ust. 1, na podstawie dokumentu potwierdzającego wprowadzenie towaru do składu VAT.
+
+4. Ewidencja, o której mowa w ust. 1, jest prowadzona w sposób, który umożliwia określenie danych dotyczących składowanych towarów odrębnie dla każdego podatnika posiadającego zezwolenie na stosowanie procedury składu VAT.
+
+5. Wpisy do ewidencji, o której mowa w ust. 1, są dokonywane na bieżąco, niepóźniej niż w następnym dniu roboczym po zaistnieniu zdarzenia stanowiącego podstawę dokonania wpisu.
+
+6. Podatnik dokonujący dostawy towarów objętych procedurą składu VAT informuje prowadzącego skład VAT o zmianie właściciela towaru przez udostępnienie dokumentu, z którego wynika, że towar był przedmiotem kolejnej dostawy.
+
+7. Ewidencja, o której mowa w ust. 1, jest udostępniana przez prowadzącego skład VAT na żądanie naczelnika urzędu skarbowego.
+
+8. Ewidencja, o której mowa w ust. 1, jest przechowywana przez okres 5 lat od zakończenia roku, w którym nastąpiło zakończenie procedury składu VAT.
+
+**Art. 138p.** W składzie VAT mogą znajdować się towary objęte procedurą składu VAT oraz towary nieobjęte tą procedurą. W takim przypadku towary objęte procedurą składu VAT składuje się w wydzielonym miejscu wskazanym w ewidencji, o której mowa w art. 138o ust. 1.
+
+##### Oddział 3 Procedura składu VAT
+
+**Art. 138q.**
+
+1. Procedurą składu VAT mogą być objęte wyłącznie towary wskazane w przepisach wydanych na podstawie ust. 4 spośród towarów wymienionych w załączniku nr 17 do ustawy.
+
+2. Towary objęte procedurą składu VAT podlegają tej procedurze przez okres niedłuższy niż 24 miesiące.
+
+3. Na towarach objętych procedurą składu VAT mogą być wykonywane wyłącznie czynności, w wyniku których nie nastąpi zmiana klasyfikacji towaru według Nomenklatury scalonej (CN) lub klasyfikacji wydanych na podstawie przepisów o statystyce publicznej.
+
+4. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, towary spośród towarów wymienionych w załączniku nr 17 do ustawy, do których może być zastosowana procedura składu VAT, uwzględniając:
+
+- **1)** wspieranie określonych dziedzin działalności gospodarczej;
+- **2)** rozwój handlu międzynarodowego;
+- **3)** przebieg realizacji budżetu państwa.
+
+**Art. 138r.** Towary objęte procedurą składu VAT nie mogą być przedmiotem dostawy na rzecz osób fizycznych nieprowadzących działalności gospodarczej ani rolników ryczałtowych ani nie mogą być zużywane w składzie VAT.
+
+**Art. 138s.**
+
+1. Stawkę podatku w wysokości 0 % stosuje się do:
+
+- **1)** dostawy towarów obejmowanych procedurą składu VAT, jeżeli łącznie są spełnione następujące warunki:
+    - **a)** podatnik dokonujący dostawy towarów posiada zezwolenie na stosowanie procedury składu VAT,
+    - **b)** nabywca towarów posiada zezwolenie na stosowanie procedury składu VAT,
+    - **c)** podatnik dokonujący dostawy towarów posiada dokument potwierdzający wprowadzenie towaru do składu VAT;
+
+- **2)** wewnątrzwspólnotowego nabycia towarów, jeżeli łącznie są spełnione następujące warunki:
+    - **a)** nabywca towarów posiada zezwolenie na stosowanie procedury składu VAT,
+    - **b)** nabywca towarów posiada dokument potwierdzający wprowadzenie towaru do składu VAT.
+
+2. Stawkę podatku w wysokości 0 % stosuje się również do:
+
+- **1)** dostawy towarów objętych procedurą składu VAT, w wyniku której towary nie są wyprowadzane ze składu VAT, pod warunkiem że podatnik dokonujący dostawy towarów oraz nabywca towarów posiadają zezwolenie na stosowanie procedury składu VAT;
+- **2)** usług świadczonych w składzie VAT, które są bezpośrednio związane z towarami objętymi procedurą składu VAT.
+
+**Art. 138t.**
+
+1. Procedura składu VAT może być stosowana wyłącznie na podstawie zezwolenia na stosowanie procedury składu VAT wydanego przez naczelnika urzędu skarbowego w drodze decyzji.
+
+2. Procedura składu VAT może być stosowana przez podmiot, który łącznie spełnia następujące warunki:
+
+- **1)** jest zarejestrowany jako podatnik VAT czynny co najmniej od 12 miesięcy poprzedzających miesiąc złożenia wniosku o wydanie zezwolenia na stosowanie procedury składu VAT;
+- **2)** nie zalega z wpłatami poszczególnych podatków stanowiących dochód budżetu państwa, przekraczającymi odrębnie w każdym podatku odpowiednio 3 % kwoty należnych zobowiązań podatkowych w poszczególnych podatkach, przy czym udział zaległości w kwocie podatku ustala się w stosunku do kwoty należnych wpłat za okres rozliczeniowy, którego dotyczy zaległość;
+- **3)** przez ostatnie 24 miesiące poprzedzające miesiąc złożenia wniosku o wydanie zezwolenia na stosowanie procedury składu VAT nie zalegał z wpłatami podatków w zakresie, o którym mowa w pkt 2;
+- **4)** nie jest wobec niego prowadzone postępowanie egzekucyjne, likwidacyjne, upadłościowe lub restrukturyzacyjne;
+- **5)** roczne sprawozdanie finansowe tego podmiotu za poprzedni rok obrotowy podlegało badaniu ustawowemu, o którym mowa w art. 2 pkt 1 ustawy z dnia 11 maja 2017 r. o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym (Dz. U. z 2025 r. poz. 1891 oraz z 2026 r. poz. 640, 644 i 1206), lub równoważnemu badaniu w państwie członkowskim innym niż Rzeczpospolita Polska;
+- **6)** podmiot ten, będący osobą fizyczną, a w przypadku podmiotu niebędącego osobą fizyczną – wspólnik spółki cywilnej lub handlowej niemającej osobowości prawnej, członek władz zarządzających ani główny księgowy, nie został prawomocnie skazany za przestępstwo przeciwko wiarygodności dokumentów, mieniu, obrotowi gospodarczemu, obrotowi pieniędzmi i papierami wartościowymi lub przestępstwo skarbowe ani nie orzeczono w stosunku do niego zakazu prowadzenia działalności gospodarczej.
+
+3. Wymóg, o którym mowa w ust. 2 pkt 2 i 3, uznaje się również za spełniony, jeżeli łącznie są spełnione następujące warunki:
+
+- **1)** podmiot, o którym mowa w ust. 2, uregulował, wraz z odsetkami za zwłokę, zaległości przekraczające odrębnie w każdym podatku odpowiednio 3 % kwoty należnych zobowiązań podatkowych w poszczególnych podatkach, w terminie 30 dni od dnia powstania tych zaległości;
+- **2)** uregulowanie zaległości zgodnie z pkt 1 w ostatnich 24 miesiącach poprzedzających miesiąc złożenia wniosku o wydanie zezwolenia na stosowanie procedury składu VAT nie dotyczyło więcej niż dwóch okresów rozliczeniowych odrębnie w każdym podatku.
+
+4. Zezwolenia na stosowanie procedury składu VAT udziela się na wniosek, który zawiera następujące dane podmiotu:
+
+- **1)** nazwę lub imię i nazwisko;
+- **2)** adres siedziby lub adres miejsca zamieszkania;
+- **3)** numer identyfikacji podatkowej.
+
+5. Do wniosku, o którym mowa w ust. 4, dołącza się dokumenty potwierdzające spełnienie warunków określonych w ust. 2 pkt 4–6.
+
+6. Wymóg, o którym mowa w ust. 5, uznaje się za spełniony również w przypadku złożenia przez podmiot oświadczeń o spełnieniu warunków określonych w ust. 2 pkt 4–6.
+
+7. Oświadczenia, o których mowa w ust. 6, składa się pod rygorem odpowiedzialności karnej za składanie fałszywych zeznań. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych zeznań.
+
+8. Naczelnik urzędu skarbowego odmawia, w drodze decyzji, wydania:
+
+- **1)** zezwolenia na stosowanie procedury składu VAT – w przypadku gdy nie są spełnione warunki, o których mowa w ust. 2;
+- **2)** kolejnego zezwolenia na stosowanie procedury składu VAT – w przypadku gdy w okresie 2 lat poprzedzających dzień złożenia wniosku, o którym mowa w ust. 4, cofnięto zezwolenie na stosowanie procedury składu VAT z powodów, o których mowa w art. 138u ust. 2.
+
+9. Zezwolenie na stosowanie procedury składu VAT zawiera:
+
+- **1)** dane podmiotu:
+    - **a)** nazwę lub imię i nazwisko,
+    - **b)** adres siedziby lub adres miejsca zamieszkania,
+    - **c)** numer identyfikacji podatkowej;
+
+- **2)** datę upływu okresu, o którym mowa w ust. 10.
+
+10. Zezwolenie na stosowanie procedury składu VAT jest wydawane na okres 36 miesięcy, licząc od dnia jego wydania.
+
+11. Podmiot posiadający zezwolenie na stosowanie procedury składu VAT jest obowiązany zgłosić naczelnikowi urzędu skarbowego zmiany w stanie faktycznym lub prawnym objętym zezwoleniem na stosowanie procedury składu VAT w terminie 14 dni od dnia zaistnienia tych zmian.
+
+**Art. 138u.**
+
+1. Naczelnik urzędu skarbowego cofa, w drodze decyzji, zezwolenie na stosowanie procedury składu VAT:
+
+- **1)** na wniosek podmiotu posiadającego zezwolenie na stosowanie procedury składu VAT;
+- **2)** jeżeli w okresie stosowania procedury składu VAT przestaje być spełniony którykolwiek z warunków, o których mowa w art. 138t ust. 2 pkt 1, 2 i 4–6;
+- **3)** w przypadku dokonania sprzedaży towarów objętych procedurą składu VAT na rzecz osoby fizycznej nieprowadzącej działalności gospodarczej lub rolnika ryczałtowego, a także w przypadku zużycia towarów w składzie VAT.
+
+2. Naczelnik urzędu skarbowego cofa, w drodze decyzji, zezwolenie na stosowanie procedury składu VAT w przypadku powtarzającego się naruszania przez podatnika obowiązków określonych w art. 138w ust. 1, art. 138y ust. 1 lub art. 138z ust. 1.
+
+**Art. 138v.**
+
+1. W przypadku przyjęcia towaru do składu VAT prowadzący skład VAT jest obowiązany wystawić i przekazać odpowiednio dostawcy i nabywcy dokument potwierdzający wprowadzenie towaru do składu VAT.
+
+2. Dokument, o którym mowa w ust. 1, jest wystawiany w postaci papierowej lub elektronicznej.
+
+3. Dokument, o którym mowa w ust. 1, zawiera:
+
+- **1)** dane podmiotów wskazanych w ust. 1:
+    - **a)** nazwę lub imię i nazwisko,
+    - **b)** adres siedziby lub adres miejsca zamieszkania,
+    - **c)** numer identyfikacji podatkowej;
+
+- **2)** określenie towarów i ich ilości oraz oznaczeń identyfikujących te towary, jeżeli oznaczenia takie są dostępne;
+- **3)** datę wprowadzenia towaru do składu VAT.
+
+4. Prowadzący skład VAT przechowuje dokument, o którym mowa w ust. 1, przez okres 5 lat od zakończenia roku, w którym nastąpiło wprowadzenie towarów do składu VAT.
+
+**Art. 138w.**
+
+1. Podmiot posiadający zezwolenie na stosowanie procedury składu VAT składa do naczelnika urzędu skarbowego, za pomocą środków komunikacji elektronicznej, zgłoszenie podsumowujące za okresy tygodniowe, zawierające informacje o towarach wprowadzonych do składu VAT, w terminie do 3. dnia tygodnia następującego po tygodniu, w którym wprowadzono towary do składu VAT.
+
+2. Zgłoszenie podsumowujące, o którym mowa w ust. 1, zawiera:
+
+- **1)** informacje o miejscu i celu składania zgłoszenia;
+- **2)** dane składającego:
+    - **a)** nazwę lub imię i nazwisko,
+    - **b)** adres siedziby lub adres miejsca zamieszkania,
+    - **c)** numer identyfikacji podatkowej;
+
+- **3)** okres, za który jest składane zgłoszenie;
+- **4)** adres lub adresy składu VAT;
+- **5)** nazwę towarów wraz z klasyfikacją według Nomenklatury scalonej (CN);
+- **6)** ilość towarów;
+- **7)** wartość towarów.
+
+3. Minister właściwy do spraw finansów publicznych udostępnia na stronie podmiotowej urzędu obsługującego ministra właściwego do spraw finansów publicznych wzór zgłoszenia podsumowującego, o którym mowa w ust. 1.
+
+**Art. 138x.**
+
+1. Podatnikiem z tytułu zakończenia procedury składu VAT jest podmiot stosujący tę procedurę w momencie jej zakończenia.
+
+2. W przypadku zakończenia procedury składu VAT obowiązek podatkowy powstaje z dniem zakończenia tej procedury.
+
+3. Zakończenie procedury składu VAT następuje z dniem:
+
+- **1)** wyprowadzenia towarów ze składu VAT;
+- **2)** dokonania dostawy towarów objętych procedurą składu VAT na rzecz podmiotu nieposiadającego ważnego zezwolenia na stosowanie procedury składu VAT;
+- **3)** wykonania czynności na towarze objętym procedurą składu VAT, w wyniku których następuje zmiana klasyfikacji towaru według Nomenklatury scalonej (CN) lub klasyfikacji wydanych na podstawie przepisów o statystyce publicznej;
+- **4)** zniszczenia, utraty lub kradzieży towarów objętych procedurą składu VAT, a gdy nie można ustalić tego dnia – z dniem stwierdzenia tych zdarzeń;
+- **5)** następującym po dniu, w którym upłynął okres 24 miesięcy od dnia objęcia towarów procedurą składu VAT;
+- **6)** cofnięcia zezwolenia na prowadzenie składu VAT;
+- **7)** cofnięcia zezwolenia na stosowanie procedury składu VAT;
+- **8)** upływu okresu, o którym mowa w art. 138t ust. 10, chyba że przed upływem tego okresu podmiot otrzyma kolejne zezwolenie na stosowanie procedury składu VAT.
+
+**Art. 138y.**
+
+1. W przypadku zakończenia procedury składu VAT podatnik, o którym mowa w art. 138x ust. 1, składa, za pomocą środków komunikacji elektronicznej, do naczelnika urzędu skarbowego deklarację o zakończeniu procedury składu VAT, za okresy miesięczne, w terminie do 5. dnia miesiąca następującego po miesiącu, w którym nastąpiło zakończenie procedury składu VAT.
+
+2. Deklaracja, o której mowa w ust. 1, zawiera:
+
+- **1)** informacje o miejscu i celu składania deklaracji;
+- **2)** dane podatnika:
+    - **a)** nazwę lub imię i nazwisko,
+    - **b)** adres siedziby lub adres miejsca zamieszkania,
+    - **c)** numer identyfikacji podatkowej;
+
+- **3)** okres, za który jest składana deklaracja;
+- **4)** dane niezbędne do obliczenia wysokości podatku:
+    - **a)** datę zakończenia procedury składu VAT,
+    - **b)** nazwę towarów wraz z klasyfikacją według Nomenklatury scalonej (CN),
+    - **c)** informację, czy towar jest przedmiotem eksportu towarów lub wewnątrzwspólnotowej dostawy towarów zgodnie z art. 138z ust. 3,
+    - **d)** podstawę opodatkowania, stawkę podatku oraz wysokość podatku należnego i zapłaconego.
+
+3. Minister właściwy do spraw finansów publicznych udostępnia na stronie podmiotowej urzędu obsługującego ministra właściwego do spraw finansów publicznych wzór deklaracji, o której mowa w ust. 1.
+
+**Art. 138z.**
+
+1. W przypadku zakończenia procedury składu VAT podatnik, o którym mowa w art. 138x ust. 1, jest obowiązany, bez wezwania naczelnika urzędu skarbowego, do obliczania i wpłacania podatku na rachunek urzędu skarbowego w terminie 5 dni od dnia zakończenia procedury składu VAT.
+
+2. Prowadzący skład VAT odpowiada solidarnie wraz z podatnikiem, o którym mowa w art. 138x ust. 1, za jego zaległości podatkowe wynikające z wyprowadzenia towarów ze składu VAT, jeżeli w momencie dokonania tego wyprowadzenia towarów prowadzący skład VAT wiedział lub miał uzasadnione podstawy do tego, aby przypuszczać, że cała kwota zaległości podatkowych lub jej część nie zostanie wpłacona na rachunek urzędu skarbowego.
+
+3. Przepisu ust. 1 nie stosuje się w odniesieniu do towarów wyprowadzonych ze składu VAT, jeżeli wyprowadzenie następuje w ramach:
+
+- **1)** eksportu towarów, a podatnik, przed upływem terminu do złożenia deklaracji podatkowej, o której mowa w art. 99 ust. 1–3, za okres rozliczeniowy, w którym została zakończona procedura składu VAT, lub za okres następny, posiada dokumenty, o których mowa w art. 41 ust. 6;
+- **2)** wewnątrzwspólnotowej dostawy towarów, a podatnik, przed upływem terminu do złożenia deklaracji podatkowej, o której mowa w art. 99 ust. 1– 3, za okres rozliczeniowy, w którym została zakończona procedura składu VAT, lub:
+    - **a)** za okres następny – w przypadku gdy podatnik rozlicza się za okresy kwartalne,
+    - **b)** najpóźniej za kolejny po następnym okresie rozliczeniowym okres rozliczeniowy – w przypadku gdy podatnik rozlicza się za okresy miesięczne – posiada dowody, o których mowa w art. 42 ust. 1 pkt 2.
+
+4. Kwota podatku zapłacona z tytułu zakończenia procedury składu VAT zwiększa u podatnika kwotę podatku naliczonego, o której mowa w art. 86 ust. 2, w rozliczeniu za okres rozliczeniowy, w którym powstał obowiązek podatkowy z tytułu zakończenia procedury składu VAT.
+
+**Art. 138za.** Podstawę opodatkowania w przypadku, o którym mowa w art. 138z ust. 1, stanowi:
+
+- **1)** podstawa opodatkowania z tytułu dostawy lub wewnątrzwspólnotowego nabycia towarów, o których mowa w art. 138s ust. 1, powiększona o podstawę opodatkowania z tytułu usług, o których mowa w art. 138s ust. 2 pkt 2 – w przypadku gdy po objęciu towarów procedurą składu VAT nie były one przedmiotem dostawy, o której mowa w art. 138s ust. 2 pkt 1;
+- **2)** podstawa opodatkowania z tytułu ostatniej dostawy towarów w składzie VAT, poprzedzającej moment zakończenia procedury składu VAT zgodnie z art. 138x ust. 3, powiększona o podstawę opodatkowania z tytułu usług, o których mowa w art. 138s ust. 2 pkt 2, wykonanych na rzecz podatnika, o którym mowa w art. 138x ust. 1 – w przypadku gdy po objęciu towarów procedurą składu VAT były one przedmiotem co najmniej jednej dostawy, o której mowa w art. 138s ust. 2 pkt 1;
+- **3)** podstawa opodatkowania z tytułu usług, o których mowa w art. 138s ust. 2 pkt 2 – w przypadku gdy objęcie towarów procedurą składu VAT nie było dokonane w wyniku dostawy lub wewnątrzwspólnotowego nabycia towarów do składu VAT oraz gdy po objęciu towarów procedurą składu VAT nie były one przedmiotem dostawy, o której mowa w art. 138s ust. 2 pkt 1.
 
 ### DZIAŁ XIII Zmiany w przepisach obowiązujących, przepisy epizodyczne, przepisy przejściowe i końcowe
 
@@ -6655,11 +6985,9 @@ source: pdf
 
 3. Podatnicy prowadzący ewidencję sprzedaży przy zastosowaniu kas rejestrujących z elektronicznym lub papierowym zapisem kopii są obowiązani dokonać zgłoszenia kasy rejestrującej do naczelnika urzędu skarbowego w celu otrzymania numeru ewidencyjnego kasy.
 
-4. Podatnicy prowadzący ewidencję sprzedaży przy zastosowaniu kas rejestrujących z papierowym zapisem kopii są obowiązani dokonywać wydruku kopii dokumentów wystawianych przy zastosowaniu tych kas.
+4. Podatnicy prowadzący ewidencję sprzedaży przy zastosowaniu kas rejestrujących z papierowym zapisem kopii są obowiązani dokonywać wydruku kopii dokumentów wystawianych przy zastosowaniu tych kas. [5. W kasach rejestrujących z papierowym zapisem kopii pamięć fiskalna nie podlega wymianie.] < 5. W kasach rejestrujących z papierowym lub elektronicznym zapisem kopii pamięć fiskalna nie podlega wymianie.>
 
-5. W kasach rejestrujących z papierowym zapisem kopii pamięć fiskalna nie podlega wymianie.
-
-6. Producenci krajowi i podmioty dokonujące wewnątrzwspólnotowego nabycia lub importu kas rejestrujących z elektronicznym lub papierowym zapisem kopii w celu wprowadzenia ich na terytorium kraju do obrotu są obowiązani do uzyskania dla danego typu kas rejestrujących z elektronicznym lub papierowym zapisem kopii potwierdzenia Prezesa Głównego Urzędu Miar, że kasy te spełniają funkcje wymienione w ust. 2 oraz kryteria i warunki techniczne dla tych kas. Potwierdzenie to jest wydawane nie później niż do dnia upływu okresów wskazanych odpowiednio w ust. 7 pkt 1 i 2.
+6. Producenci krajowi i podmioty dokonujące wewnątrzwspólnotowego nabycia lub importu kas rejestrujących z elektronicznym lub papierowym zapisem kopii w celu wprowadzenia ich na terytorium kraju do obrotu są obowiązani do uzyskania dla danego typu kas rejestrujących z elektronicznym lub papierowym zapisem kopii potwierdzenia Prezesa Głównego Urzędu Miar, że kasy te spełniają funkcje wymienione w ust. 2 oraz kryteria i warunki techniczne dla tych kas. Potwierdzenie to jest wydawane niepóźniej niż do dnia upływu okresów wskazanych odpowiednio w ust. 7 pkt 1 i 2.
 
 7. Potwierdzenia o spełnieniu funkcji, kryteriów i warunków technicznych dla kas rejestrujących przez:
 
@@ -6673,9 +7001,9 @@ source: pdf
 
 9. Podstawą do wydania decyzji, o której mowa w ust. 8, w zakresie wymaganych funkcji, kryteriów lub warunków technicznych jest opinia Prezesa Głównego Urzędu Miar, która zawiera opis braków w zakresie spełnienia tych funkcji, kryteriów lub warunków technicznych.
 
-10. W przypadku gdy podatnik nie podda kasy rejestrującej w terminach określonych w przepisach wydanych na podstawie ust. 15 pkt 4 obowiązkowemu przeglądowi technicznemu przez właściwy podmiot prowadzący serwis, naczelnik urzędu skarbowego nakłada na podatnika, w drodze decyzji, karę pieniężną w wysokości 300 zł. Wykonanie obowiązku, o którym mowa w art. 111 ust. 3a pkt 4, stwierdza się na podstawie wpisu wyniku przeglądu technicznego w książce kasy.
+10. W przypadku gdy podatnik nie podda kasy rejestrującej w terminach określonych w przepisach wydanych na podstawie ust. 15 pkt 4 obowiązkowemu przeglądowi technicznemu przez właściwy podmiot prowadzący serwis, naczelnik urzędu skarbowego nakłada na podatnika, w drodze decyzji, karę pieniężną w wysokości 300 zł. Wykonanie obowiązku, o którym mowa w art. 111 ust. 3a pkt 4, stwierdza się na podstawie wpisu wyniku przeglądu technicznego w książce kasy. <10a. W przypadku gdy podatnik nie złoży do właściwego naczelnika urzędu skarbowego wniosku o wyrejestrowanie kasy rejestrującej w terminie określonym w przepisach wydanych na podstawie ust. 15 pkt 1, naczelnik urzędu skarbowego nakłada, w drodze decyzji, na podatnika karę pieniężną w wysokości 300 zł.>
 
-11. Wpływy z kar pieniężnych, o których mowa w ust. 8 i 10, stanowią dochód budżetu państwa. Karę pieniężną uiszcza się, bez wezwania naczelnika urzędu skarbowego, na rachunek bankowy właściwego urzędu skarbowego w terminie 14 dni od dnia doręczenia decyzji o jej wymierzeniu.
+11. Wpływy z kar pieniężnych, o których mowa w [ust. 8 i 10] <ust. 8, 10 i 10a>, stanowią dochód budżetu państwa. Karę pieniężną uiszcza się, bez wezwania naczelnika urzędu skarbowego, na rachunek bankowy właściwego urzędu skarbowego w terminie 14 dni od dnia doręczenia decyzji o jej wymierzeniu.
 
 11a. W zakresie nieuregulowanym w ust. 8–11 do kar pieniężnych stosuje się odpowiednio przepisy działu IV Ordynacji podatkowej.
 
@@ -6753,17 +7081,17 @@ source: pdf
 
 **Art. 145d.** Do usług napraw i konserwacji wyrobów medycznych, o których mowa w art. 145c, stosuje się stawkę podatku, o której mowa w art. 41 ust. 2.
 
-#### Rozdział 1c Czasowe odwrotne obciążenie podatkiem gazu w systemie gazowym, energii elektrycznej w systemie elektroenergetycznym i usług w zakresie przenoszenia uprawnień do emisji gazów cieplarnianych
+#### Rozdział 1c Czasowe odwrotne obciążenie podatkiem gazu w systemie gazowym, energii elektrycznej [w systemie elektroenergetycznym] i usług w zakresie przenoszenia uprawnień do emisji gazów cieplarnianych
 
 **Art. 145e.**
 
-1. W okresie od dnia 1 kwietnia 2023 r. do dnia 31 grudnia 2026 r. w przypadku dostawy gazu w systemie gazowym, dostawy energii elektrycznej w systemie elektroenergetycznym i świadczenia usług w zakresie przenoszenia uprawnień do emisji gazów cieplarnianych, o których mowa w ustawie z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych (Dz. U. z 2024 r. poz. 1505 oraz z 2025 r. poz. 303), podatnikami są osoby prawne, jednostki organizacyjne niemające osobowości prawnej oraz osoby fizyczne będące nabywcą tego gazu, tej energii lub usługobiorcą tych uprawnień, jeżeli łącznie są spełnione następujące warunki:
+1. W okresie od dnia 1 kwietnia 2023 r. do dnia 31 grudnia 2026 r. w przypadku dostawy gazu w systemie gazowym, dostawy energii elektrycznej [w systemie elektroenergetycznym] i świadczenia usług w zakresie przenoszenia uprawnień do emisji gazów cieplarnianych, o których mowa w ustawie z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych (Dz. U. z 2025 r. poz. 1685 i 1863), podatnikami są osoby prawne, jednostki organizacyjne niemające osobowości prawnej oraz osoby fizyczne będące nabywcą tego gazu, tej energii lub usługobiorcą tych uprawnień, jeżeli łącznie są spełnione następujące warunki:
 
 - **1)** w przypadku dostawy tego gazu lub tej energii – nabywcą jest podatnik zarejestrowany zgodnie z art. 96 ust. 4 jako podatnik VAT czynny, którego główna działalność w odniesieniu do nabywania gazu lub energii elektrycznej polega na ich odprzedaży i którego własne zużycie tych towarów jest nieznaczne;
 - **2)** w przypadku świadczenia tych usług – usługobiorcą jest podatnik zarejestrowany zgodnie z art. 96 ust. 4 jako podatnik VAT czynny;
-- **3)** dostawa tych towarów lub świadczenie tych usług są dokonywane w ramach transakcji zawartej bezpośrednio lub za pośrednictwem uprawnionego podmiotu na:
+- **3)** dostawa tych towarów lub świadczenie tych usług są dokonywane w ramach transakcji zawartej bezpośrednio lub za pośrednictwem uprawnionego podmiotu na: o obrocie instrumentami finansowymi;
     - **a)** giełdzie towarowej w rozumieniu przepisów o giełdach towarowych,
-    - **b)** rynku regulowanym lub OTF w rozumieniu ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi;
+    - **b)** rynku regulowanym lub OTF w rozumieniu ustawy z dnia 29 lipca 2005 r.
 
 - **4)** dostawcą lub usługodawcą jest podatnik zarejestrowany zgodnie z art. 96 ust. 4, u którego sprzedaż nie jest zwolniona od podatku na podstawie art. 113 ust. 1 i 9 albo art. 113a ust. 1.
 
@@ -6811,7 +7139,9 @@ source: pdf
 
 1. Kto wbrew obowiązkowi nie składa zawiadomienia, o którym mowa w art. 145i ust. 1, albo składa je po terminie lub podaje w nim dane niezgodne ze stanem rzeczywistym, podlega karze grzywny za wykroczenie skarbowe.
 
-2. Karze określonej w ust. 1 podlega także ten, kto wbrew obowiązkowi nie składa zawiadomienia o zmianie danych zawartych w zawiadomieniu, o którym mowa w art. 145i ust. 1, albo składa je po terminie lub podaje w nim dane niezgodne ze stanem rzeczywistym. <Rozdział 1ca Przepisy epizodyczne dotyczące systemu kaucyjnego
+2. Karze określonej w ust. 1 podlega także ten, kto wbrew obowiązkowi nie składa zawiadomienia o zmianie danych zawartych w zawiadomieniu, o którym mowa w art. 145i ust. 1, albo składa je po terminie lub podaje w nim dane niezgodne ze stanem rzeczywistym.
+
+#### Rozdział 1ca Przepisy epizodyczne dotyczące systemu kaucyjnego
 
 **Art. 145ka.**
 
@@ -6840,7 +7170,9 @@ source: pdf
 
 3. Do faktur i paragonów fiskalnych, o których mowa w ust. 1, nie stosuje się przepisu art. 106h ust. 1.
 
-4. Faktury, o których mowa w ust. 1 pkt 1, w przypadku których wartość sprzedaży oraz podatek należny zostały ujęte w raporcie fiskalnym dobowym z kasy rejestrującej, ujmuje się w ewidencji, o której mowa w art. 109 ust. 3, w okresie rozliczeniowym, w którym zostały wystawione. Faktury te nie zwiększają wartości sprzedaży oraz podatku należnego za okres, w którym zostały ujęte w tej ewidencji.
+4. Faktury, o których mowa w ust. 1 pkt 1, w przypadku których wartość sprzedaży oraz podatek należny zostały ujęte w raporcie fiskalnym dobowym z kasy rejestrującej, ujmuje się w ewidencji, o której mowa w art. 109 ust. 3, w okresie rozliczeniowym, w którym zostały wystawione. Faktury te nie zwiększają wartości sprzedaży oraz podatku należnego za okres, w którym zostały ujęte w tej ewidencji. <Rozdział 1e Czasowe uznanie dostaw gazu, energii elektrycznej, energii cieplnej lub chłodniczej za wewnątrzwspólnotową sprzedaż towarów na odległość
+
+**Art. 145o.** W okresie od dnia 1 stycznia 2027 r. do dnia 30 czerwca 2028 r., na potrzeby art. 130b ust. 1, dostawy gazu w systemie gazowym, energii elektrycznej, energii cieplnej lub chłodniczej przez sieci dystrybucji energii cieplnej lub chłodniczej, na warunkach przewidzianych w art. 22 ust. 1 pkt 6, dokonywane przez podatnika nieposiadającego siedziby działalności gospodarczej lub stałego miejsca prowadzenia działalności gospodarczej na terytorium państwa członkowskiego, w którym ma miejsce dostawa towarów, na rzecz podatnika lub osoby prawnej niebędącej podatnikiem, którzy nie mają obowiązku rozliczania wewnątrzwspólnotowego nabycia towarów, o którym mowa w art. 9, lub innego podmiotu niebędącego podatnikiem, uznaje się za wewnątrzwspólnotową sprzedaż towarów na odległość.
 
 #### Rozdział 2 Przepisy przejściowe i końcowe
 
@@ -6867,7 +7199,7 @@ source: pdf
 - **2)** urządzanie i zagospodarowanie terenu w ramach przedsięwzięć i zadań budownictwa mieszkaniowego, w szczególności drogi, dojścia, dojazdy, zieleń i małą architekturę,
 - **3)** urządzenia i ujęcia wody, stacje uzdatniania wody, oczyszczalnie ścieków, kotłownie oraz sieci wodociągowe, kanalizacyjne, cieplne, elektroenergetyczne, gazowe i telekomunikacyjne – jeżeli są one związane z obiektami budownictwa mieszkaniowego.
 
-4. Przez czasopisma specjalistyczne, o których mowa w ust. 1 pkt 3 lit. a tiret drugie i pkt 3 lit. b tiret drugie, należy rozumieć wydawnictwa periodyczne oznaczone symbolem ISSN, objęte kodem PKWiU 22.13, PCN 4902 i CN 4902, o tematyce szeroko pojętych zagadnień odnoszących się do działalności kulturalnej i twórczej, edukacyjnej, naukowej i popularnonaukowej, społecznej, zawodowej i metodycznej, regionalnej i lokalnej, a także przeznaczone dla niewidomych i niedowidzących, publikowane nie częściej niż raz w tygodniu w postaci odrębnych zeszytów (numerów) objętych wspólnym tytułem, których zakończenia nie przewiduje się, ukazujące się na ogół w regularnych odstępach czasu w nakładzie nie wyższym niż 15 000 egzemplarzy, z wyjątkiem:
+4. Przez czasopisma specjalistyczne, o których mowa w ust. 1 pkt 3 lit. a tiret drugie i pkt 3 lit. b tiret drugie, należy rozumieć wydawnictwa periodyczne oznaczone symbolem ISSN, objęte kodem PKWiU 22.13, PCN 4902 i CN 4902, o tematyce szeroko pojętych zagadnień odnoszących się do działalności kulturalnej i twórczej, edukacyjnej, naukowej i popularnonaukowej, społecznej, zawodowej i metodycznej, regionalnej i lokalnej, a także przeznaczone dla niewidomych i niedowidzących, publikowane nieczęściej niż raz w tygodniu w postaci odrębnych zeszytów (numerów) objętych wspólnym tytułem, których zakończenia nie przewiduje się, ukazujące się na ogół w regularnych odstępach czasu w nakładzie niewyższym niż 15 000 egzemplarzy, z wyjątkiem:
 
 - **1)** periodyków o treści ogólnej, stanowiących podstawowe źródło informacji bieżącej o aktualnych wydarzeniach krajowych i zagranicznych, przeznaczonych dla szerokiego kręgu czytelników;
 - **2)** publikacji zawierających treści pornograficzne, publikacji zawierających treści nawołujące do nienawiści na tle różnic narodowościowych, etnicznych, rasowych, wyznaniowych albo ze względu na bezwyznaniowość lub znieważające z tych powodów grupę ludności lub poszczególne osoby oraz publikacji propagujących ustroje totalitarne;
@@ -6886,7 +7218,7 @@ source: pdf
 
 **Art. 146aa.**
 
-1. W okresie od dnia 1 stycznia 2019 r. do końca roku następującego po roku, dla którego wartość relacji, o której mowa w art. 38a pkt 4 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych, jest nie większa niż 43 % oraz wartość, o której mowa w art. 112aa ust. 5 tej ustawy, jest nie mniejsza niż 6 %:
+1. W okresie od dnia 1 stycznia 2019 r. do końca roku następującego po roku, dla którego wartość relacji, o której mowa w art. 38a pkt 4 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych, jest niewiększa niż 43 % oraz wartość, o której mowa w art. 112aa ust. 5 tej ustawy, jest niemniejsza niż -6 %:
 
 - **1)** stawka podatku, o której mowa w art. 41 ust. 1 i 13, art. 109 ust. 2, art. 110 i art. 138i ust. 4, wynosi 23 %;
 - **2)** stawka podatku, o której mowa w art. 41 ust. 2, art. 120 ust. 2 i 3 oraz tytule załącznika nr 3 do ustawy, wynosi 8 %;
@@ -6896,7 +7228,7 @@ source: pdf
 1a. Jeżeli w roku następującym po roku, dla którego osiągnięte zostały wartości, o których mowa w ust. 1, zostaną spełnione warunki, o których mowa w art. 112d ust. 1 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych, stosowanie stawek, o których mowa w ust. 1, przedłuża się do końca roku następującego po roku, w którym:
 
 - **1)** kwota wydatków jest obliczana zgodnie z art. 112aa ust. 1 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych w związku ze spełnieniem warunków, o których mowa w art. 112d ust. 4 tej ustawy, oraz
-- **2)** wartość relacji, o której mowa w art. 38a pkt 4 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych, jest nie większa niż 43 % oraz wartość, o której mowa w art. 112aa ust. 5 tej ustawy, jest nie mniejsza niż -6 % – jednak nie dłużej niż do końca 2022 r.
+- **2)** wartość relacji, o której mowa w art. 38a pkt 4 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych, jest niewiększa niż 43 % oraz wartość, o której mowa w art. 112aa ust. 5 tej ustawy, jest niemniejsza niż -6 % – jednak niedłużej niż do końca 2022 r.
 
 2. (uchylony)
 
@@ -6907,14 +7239,14 @@ source: pdf
 - **1)** 18,70 % – dla towarów i usług objętych stawką podatku 23 %;
 - **2)** 7,41 % – dla towarów i usług objętych stawką podatku 8 %.
 
-**Art. 146c.** W okresie, o którym mowa w art. 146aa, na potrzeby art. 86 ust. 2 pkt 7, kwotą podatku naliczonego jest kwota stanowiąca równowartość 23 % kwoty należnej z tytułu dostawy nowego środka transportu, nie wyższa jednak niż kwota podatku zawartego w fakturze stwierdzającej nabycie tego środka lub dokumencie celnym, albo podatku zapłaconego przez podatnika od wewnątrzwspólnotowego nabycia tego środka.
+**Art. 146c.** W okresie, o którym mowa w art. 146aa, na potrzeby art. 86 ust. 2 pkt 7, kwotą podatku naliczonego jest kwota stanowiąca równowartość 23 % kwoty należnej z tytułu dostawy nowego środka transportu, niewyższa jednak niż kwota podatku zawartego w fakturze stwierdzającej nabycie tego środka lub dokumencie celnym, albo podatku zapłaconego przez podatnika od wewnątrzwspólnotowego nabycia tego środka.
 
 **Art. 146d.**
 
 1. Minister właściwy do spraw finansów publicznych, w drodze rozporządzenia:
 
 - **1)** w okresie, o którym mowa w art. 146aa, może obniżać stawki podatku do wysokości 0 %, 5 % lub 8 % dla dostaw niektórych towarów i świadczenia niektórych usług albo dla części tych dostaw lub części świadczenia usług oraz określać warunki stosowania obniżonych stawek;
-- **2)** na czas określony nie dłuższy niż do dnia 31 stycznia 2011 r. może obniżyć stawkę podatku w wysokości 8 % do wysokości 7 % dla dostaw niektórych towarów i świadczenia niektórych usług albo dla części tych dostaw lub części świadczenia usług oraz określić warunki stosowania tej stawki.
+- **2)** na czas określony niedłuższy niż do dnia 31 stycznia 2011 r. może obniżyć stawkę podatku w wysokości 8 % do wysokości 7 % dla dostaw niektórych towarów i świadczenia niektórych usług albo dla części tych dostaw lub części świadczenia usług oraz określić warunki stosowania tej stawki.
 
 2. Minister przy wydawaniu rozporządzeń, o których mowa w ust. 1, uwzględnia:
 
@@ -6927,8 +7259,7 @@ source: pdf
 1. W okresie od dnia 1 lutego 2022 r. do dnia 31 grudnia 2022 r. dla:
 
 - **1)** towarów spożywczych wymienionych w poz. 1–18 załącznika nr 10 do ustawy, innych niż klasyfikowane według Polskiej Klasyfikacji Wyrobów i Usług w grupowaniu usługi związane z wyżywieniem (PKWiU 56),
-- **2)** środków poprawiających właściwości gleby, stymulatorów wzrostu oraz podłoży do upraw, o których mowa w ustawie z dnia 10 lipca 2007 r. o nawozach i nawożeniu (Dz. U. z 2021 r. poz. 76 oraz z 2022 r. poz. 1370 i
-- **2364)** , z wyłączeniem podłoży mineralnych,
+- **2)** środków poprawiających właściwości gleby, stymulatorów wzrostu oraz podłoży do upraw, o których mowa w ustawie z dnia 10 lipca 2007 r. o nawozach i nawożeniu (Dz. U. z 2021 r. poz. 76 oraz z 2022 r. poz. 1370 i 2364), z wyłączeniem podłoży mineralnych,
 - **3)** nawozów i środków ochrony roślin, zwykle przeznaczonych do wykorzystania w produkcji rolnej, wymienionych w poz. 10 załącznika nr 3 do ustawy,
 - **4)** ziemi ogrodniczej wymienionej w poz. 12 załącznika nr 3 do ustawy,
 - **5)** gazu ziemnego (CN 2711 11 00 albo 2711 21 00) – stawka podatku wynosi 0 %.
@@ -6962,7 +7293,7 @@ source: pdf
 - **1)** 18,70 % – dla towarów i usług objętych stawką podatku 23 %;
 - **2)** 7,41 % – dla towarów i usług objętych stawką podatku 8 %.
 
-**Art. 146ec.** W roku 2023, na potrzeby art. 86 ust. 2 pkt 7, kwotą podatku naliczonego jest kwota stanowiąca równowartość 23 % kwoty należnej z tytułu dostawy nowego środka transportu, nie wyższa jednak niż kwota podatku zawartego w fakturze stwierdzającej nabycie tego środka lub dokumencie celnym, albo podatku zapłaconego przez podatnika od wewnątrzwspólnotowego nabycia tego środka.
+**Art. 146ec.** W roku 2023, na potrzeby art. 86 ust. 2 pkt 7, kwotą podatku naliczonego jest kwota stanowiąca równowartość 23 % kwoty należnej z tytułu dostawy nowego środka transportu, niewyższa jednak niż kwota podatku zawartego w fakturze stwierdzającej nabycie tego środka lub dokumencie celnym, albo podatku zapłaconego przez podatnika od wewnątrzwspólnotowego nabycia tego środka.
 
 **Art. 146ed.** Przepis art. 120 ust. 11 pkt 3 stosuje się odpowiednio do dostawy dzieł sztuki, które podlegały opodatkowaniu podatkiem według stawki 8 %, stosowanej do tych towarów zgodnie z art. 146ea.
 
@@ -6977,7 +7308,7 @@ source: pdf
 
 **Art. 146ef.**
 
-1. W okresie od dnia 1 stycznia 2024 r. do końca roku, w którym suma wydatków wymienionych w art. 40 ust. 1 pkt 2 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. z 2024 r. poz. 248, z późn. zm. ) określonych na ten rok w ustawie budżetowej, w brzmieniu obowiązującym na dzień 31 lipca tego roku, oraz planie finansowym Funduszu Wsparcia Sił Zbrojnych przedłożonym zgodnie z art. 42 ust. 4 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny albo projekcie tego planu przedstawionym do zatwierdzenia Ministrowi Obrony Narodowej zgodnie z art. 42 ust. 2 i 3 tej ustawy, jeżeli plan ten nie został przedłożony zgodnie z art. 42 ust. 4 tej ustawy, po wyłączeniu planowanych przepływów finansowych w ramach tej sumy wydatków, jest wyższa niż 3 % wartości produktu krajowego brutto określonego zgodnie z art. 40 ust. 2 tej ustawy:
+1. W okresie od dnia 1 stycznia 2024 r. do końca roku, w którym suma wydatków wymienionych w art. 40 ust. 1 pkt 2 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. z 2025 r. poz. 825, z późn. zm. ) określonych na ten rok w ustawie budżetowej, w brzmieniu obowiązującym na dzień 31 lipca tego roku, oraz planie finansowym Funduszu Wsparcia Sił Zbrojnych przedłożonym zgodnie z art. 42 ust. 4 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny albo projekcie tego planu przedstawionym do zatwierdzenia Ministrowi Obrony Narodowej zgodnie z art. 42 ust. 2 i 3 tej ustawy, jeżeli plan ten nie został przedłożony zgodnie z art. 42 ust. 4 tej ustawy, po wyłączeniu planowanych przepływów finansowych w ramach tej sumy wydatków, jest wyższa niż 3 % wartości produktu krajowego brutto określonego zgodnie z art. 40 ust. 2 tej ustawy:
 
 - **1)** stawka podatku, o której mowa w art. 41 ust. 1 i 13, art. 109 ust. 2, art. 110, art. 120 ust. 3a i art. 138i ust. 4, wynosi 23 %;
 - **2)** stawka podatku, o której mowa w art. 41 ust. 2, art. 120 ust. 2 i 3 oraz tytule załącznika nr 3 do ustawy, wynosi 8 %;
@@ -6991,7 +7322,7 @@ source: pdf
 - **1)** 18,70 % – dla towarów i usług objętych stawką podatku 23 %;
 - **2)** 7,41 % – dla towarów i usług objętych stawką podatku 8 %.
 
-**Art. 146eh.** W okresie, o którym mowa w art. 146ef, na potrzeby art. 86 ust. 2 pkt 7, kwotą podatku naliczonego jest kwota stanowiąca równowartość 23 % kwoty należnej z tytułu dostawy nowego środka transportu, nie wyższa jednak niż kwota podatku zawartego w fakturze stwierdzającej nabycie tego środka lub dokumencie celnym, albo podatku zapłaconego przez podatnika od wewnątrzwspólnotowego nabycia tego środka.
+**Art. 146eh.** W okresie, o którym mowa w art. 146ef, na potrzeby art. 86 ust. 2 pkt 7, kwotą podatku naliczonego jest kwota stanowiąca równowartość 23 % kwoty należnej z tytułu dostawy nowego środka transportu, niewyższa jednak niż kwota podatku zawartego w fakturze stwierdzającej nabycie tego środka lub dokumencie celnym, albo podatku zapłaconego przez podatnika od wewnątrzwspólnotowego nabycia tego środka.
 
 **Art. 146ei.** Przepis art. 120 ust. 11 pkt 1 stosuje się odpowiednio do dostawy dzieł sztuki, które nie podlegały opodatkowaniu podatkiem według stawki 8 %, stosowanej do tych towarów zgodnie z art. 146ef.
 
@@ -7050,7 +7381,7 @@ source: pdf
 
 - **1)** 23 %, w przypadkach i okresach, o których mowa w art. 146f ust. 1 pkt 3 albo ust. 2 pkt 3,
 - **2)** 24 %, w przypadkach i okresach, o których mowa w art. 146f ust. 1 pkt 1 albo ust. 2 pkt 1,
-- **3)** 25 %, w przypadkach i okresach, o których mowa w art. 146f ust. 1 pkt 2 albo ust. 2 pkt 2 – kwoty należnej z tytułu dostawy nowego środka transportu, nie wyższa jednak niż kwota podatku zawartego w fakturze stwierdzającej nabycie tego środka lub dokumencie celnym, albo podatku zapłaconego przez podatnika od wewnątrzwspólnotowego nabycia tego środka.
+- **3)** 25 %, w przypadkach i okresach, o których mowa w art. 146f ust. 1 pkt 2 albo ust. 2 pkt 2 – kwoty należnej z tytułu dostawy nowego środka transportu, niewyższa jednak niż kwota podatku zawartego w fakturze stwierdzającej nabycie tego środka lub dokumencie celnym, albo podatku zapłaconego przez podatnika od wewnątrzwspólnotowego nabycia tego środka.
 
 **Art. 146i.** Minister właściwy do spraw finansów publicznych, w drodze rozporządzenia, może obniżać stawki podatku dla dostaw niektórych towarów i świadczenia niektórych usług albo dla części tych dostaw lub części świadczenia usług oraz określać warunki stosowania obniżonych stawek, do wysokości:
 
@@ -7066,12 +7397,12 @@ source: pdf
 
 **Art. 146k.**
 
-1. W okresie od dnia 1 stycznia 2022 r. do dnia 30 czerwca 2023 r. dla zwrotu różnicy podatku, o którym mowa w art. 87 ust. 6d, warunek, o którym mowa w art. 87 ust. 6e pkt 1 lit. b, uznaje się za spełniony, jeżeli udział procentowy otrzymanych płatności zrealizowanych z wykorzystaniem instrumentów płatniczych, w tym również przy użyciu usługi polecenia przelewu w rozumieniu ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych, z tytułu sprzedaży wraz z podatkiem, zaewidencjonowanej przy zastosowaniu kas rejestrujących, które umożliwiają połączenie i przesyłanie danych między kasą rejestrującą a Centralnym Repozytorium Kas, określone w art. 111a ust. 3, dokumentowanej paragonami z oznaczeniem, z którego wynika, że płatność została dokonana przy użyciu karty płatniczej, przez wykonanie płatności mobilnej lub usługi polecenia przelewu, zgodnym z formą otrzymanej płatności, w stosunku do łącznej wartości sprzedaży wraz z podatkiem zaewidencjonowanej przy zastosowaniu tych kas w danym okresie rozliczeniowym, był nie niższy niż 65 %.
+1. W okresie od dnia 1 stycznia 2022 r. do dnia 30 czerwca 2023 r. dla zwrotu różnicy podatku, o którym mowa w art. 87 ust. 6d, warunek, o którym mowa w art. 87 ust. 6e pkt 1 lit. b, uznaje się za spełniony, jeżeli udział procentowy otrzymanych płatności zrealizowanych z wykorzystaniem instrumentów płatniczych, w tym również przy użyciu usługi polecenia przelewu w rozumieniu ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych, z tytułu sprzedaży wraz z podatkiem, zaewidencjonowanej przy zastosowaniu kas rejestrujących, które umożliwiają połączenie i przesyłanie danych między kasą rejestrującą a Centralnym Repozytorium Kas, określone w art. 111a ust. 3, dokumentowanej paragonami z oznaczeniem, z którego wynika, że płatność została dokonana przy użyciu karty płatniczej, przez wykonanie płatności mobilnej lub usługi polecenia przelewu, zgodnym z formą otrzymanej płatności, w stosunku do łącznej wartości sprzedaży wraz z podatkiem zaewidencjonowanej przy zastosowaniu tych kas w danym okresie rozliczeniowym, był nieniższy niż 65 %.
 
 1a. W okresie od dnia 1 lipca 2023 r. do dnia 30 czerwca 2025 r. dla zwrotu różnicy podatku, o którym mowa w art. 87 ust. 6d, warunek, o którym mowa w:
 
-- **1)** art. 87 ust. 6e pkt 1 lit. a, uznaje się za spełniony, jeżeli udział procentowy łącznej wartości sprzedaży wraz z podatkiem zaewidencjonowanej przy zastosowaniu kas rejestrujących, o których mowa w art. 87 ust. 6e pkt 4 lit. c, w danym okresie rozliczeniowym w całkowitej wartości sprzedaży wraz z podatkiem dokonanej przez podatnika w danym okresie rozliczeniowym, był nie niższy niż 70 %;
-- **2)** art. 87 ust. 6e pkt 1 lit. b, uznaje się za spełniony, jeżeli udział procentowy otrzymanych płatności zrealizowanych z wykorzystaniem instrumentów płatniczych, w tym również przy użyciu usługi polecenia przelewu w rozumieniu ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych, z tytułu sprzedaży wraz z podatkiem, zaewidencjonowanej przy zastosowaniu kas rejestrujących, które umożliwiają połączenie i przesyłanie danych między kasą rejestrującą a Centralnym Repozytorium Kas, określone w art. 111a ust. 3, dokumentowanej paragonami z oznaczeniem, z którego wynika, że płatność została dokonana przy użyciu karty płatniczej, przez wykonanie płatności mobilnej lub usługi polecenia przelewu, zgodnym z formą otrzymanej płatności, w stosunku do łącznej wartości sprzedaży wraz z podatkiem zaewidencjonowanej przy zastosowaniu tych kas w danym okresie rozliczeniowym, był nie niższy niż 55 %.
+- **1)** art. 87 ust. 6e pkt 1 lit. a, uznaje się za spełniony, jeżeli udział procentowy łącznej wartości sprzedaży wraz z podatkiem zaewidencjonowanej przy zastosowaniu kas rejestrujących, o których mowa w art. 87 ust. 6e pkt 4 lit. c, w danym okresie rozliczeniowym w całkowitej wartości sprzedaży wraz z podatkiem dokonanej przez podatnika w danym okresie rozliczeniowym, był nieniższy niż 70 %;
+- **2)** art. 87 ust. 6e pkt 1 lit. b, uznaje się za spełniony, jeżeli udział procentowy otrzymanych płatności zrealizowanych z wykorzystaniem instrumentów płatniczych, w tym również przy użyciu usługi polecenia przelewu w rozumieniu ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych, z tytułu sprzedaży wraz z podatkiem, zaewidencjonowanej przy zastosowaniu kas rejestrujących, które umożliwiają połączenie i przesyłanie danych między kasą rejestrującą a Centralnym Repozytorium Kas, określone w art. 111a ust. 3, dokumentowanej paragonami z oznaczeniem, z którego wynika, że płatność została dokonana przy użyciu karty płatniczej, przez wykonanie płatności mobilnej lub usługi polecenia przelewu, zgodnym z formą otrzymanej płatności, w stosunku do łącznej wartości sprzedaży wraz z podatkiem zaewidencjonowanej przy zastosowaniu tych kas w danym okresie rozliczeniowym, był nieniższy niż 55 %.
 
 2. Łączną wartość sprzedaży wraz z podatkiem, o której mowa w ust. 1 i 1a, ustala się w oparciu o dane gromadzone w Centralnym Repozytorium Kas. Do wartości tej nie wlicza się wartości sprzedaży dokumentowanej fakturami, o których mowa w art. 106h ust. 2.
 
@@ -7087,14 +7418,14 @@ source: pdf
 
 **Art. 149.**
 
-1. Warunek wywozu towarów, o którym mowa w art. 6 ust. 8a pkt 1 ustawy wymienionej w art. 175, po dniu 30 kwietnia 2004 r. uznaje się za spełniony, jeżeli nie później niż z upływem 6 miesięcy od dnia otrzymania zaliczki nastąpił:
+1. Warunek wywozu towarów, o którym mowa w art. 6 ust. 8a pkt 1 ustawy wymienionej w art. 175, po dniu 30 kwietnia 2004 r. uznaje się za spełniony, jeżeli niepóźniej niż z upływem 6 miesięcy od dnia otrzymania zaliczki nastąpił:
 
 - **1)** wywóz towaru w wykonaniu czynności określonych w art. 2 ust. 1 i 3 ustawy wymienionej w art. 175 na terytorium państwa członkowskiego inne niż terytorium kraju, a podatnik posiada dokument potwierdzający przyjęcie przez nabywcę towaru na terytorium państwa członkowskiego innym niż terytorium kraju;
 - **2)** eksport towarów, o którym mowa w art. 2 pkt 8.
 
 2. W przypadku, o którym mowa w art. 18 ust. 4–7 ustawy wymienionej w art. 175, otrzymanie dokumentu potwierdzającego wywóz towaru poza terytorium kraju po dniu 30 kwietnia 2004 r. upoważnia podatnika do dokonania korekty podatku należnego od dokonanej sprzedaży, w rozliczeniu za miesiąc, w którym podatnik dokument ten otrzymał.
 
-**Art. 150.** W przypadku, o którym mowa w art. 21d ustawy wymienionej w art. 175, otrzymanie po dniu 30 kwietnia 2004 r. dokumentu potwierdzającego wywóz towaru poza terytorium kraju upoważnia podatnika do dokonania korekty podatku należnego od tej sprzedaży, nie później jednak niż przed upływem 6 miesięcy, licząc od końca miesiąca, w którym dokonano sprzedaży w rozumieniu art. 4 pkt 8 ustawy wymienionej w art. 175.
+**Art. 150.** W przypadku, o którym mowa w art. 21d ustawy wymienionej w art. 175, otrzymanie po dniu 30 kwietnia 2004 r. dokumentu potwierdzającego wywóz towaru poza terytorium kraju upoważnia podatnika do dokonania korekty podatku należnego od tej sprzedaży, niepóźniej jednak niż przed upływem 6 miesięcy, licząc od końca miesiąca, w którym dokonano sprzedaży w rozumieniu art. 4 pkt 8 ustawy wymienionej w art. 175.
 
 **Art. 151.**
 
@@ -7172,7 +7503,7 @@ source: pdf
 
 2. Korekta kwoty podatku naliczonego, o której mowa w art. 91, za rok 2004 dotyczy okresu od dnia 1 maja do końca roku podatkowego. Do obliczenia proporcji przyjmuje się obroty osiągnięte w tym okresie. Obliczoną za ten okres proporcję stosuje się przy wyliczeniu kwoty podatku naliczonego podlegającego odliczeniu zgodnie z art. 90 w trakcie 2005 r. W stosunku do środków trwałych oraz wartości niematerialnych i prawnych nabytych przed 1 maja 2004 r. stosuje się przepisy art. 20 ust. 5 ustawy, o której mowa w art. 175.
 
-**Art. 164.** W stosunku do bonów paliwowych wydanych przez banki spółdzielcze przed dniem 1 maja 2004 r., stosuje się przepisy art. 40a, 40g, 40h i 40i ustawy, o której mowa w art. 175, nie dłużej jednak niż do dnia 30 września 2004 r.
+**Art. 164.** W stosunku do bonów paliwowych wydanych przez banki spółdzielcze przed dniem 1 maja 2004 r., stosuje się przepisy art. 40a, 40g, 40h i 40i ustawy, o której mowa w art. 175, niedłużej jednak niż do dnia 30 września 2004 r.
 
 **Art. 165.** Do czasu wejścia w życie przepisów wykonawczych wydanych na podstawie art. 111 ust. 7 i 9 zachowują moc przepisy dotychczasowe wydane na podstawie art. 29 ust. 3 i 4 ustawy wymienionej w art. 175.
 
@@ -7248,26 +7579,5 @@ source: pdf
 
 - **1)** art. 23 ust. 5, 6 i 17, art. 24 ust. 4 i 5, art. 114 ust. 1 i art. 159 stosuje się od dnia ogłoszenia ustawy;
 - **2)** art. 96–98, art. 157 i art. 158 stosuje się po upływie 7 dni od dnia ogłoszenia ustawy;
-- **3)** art. 1–14, art. 15 ust. 1–6, art. 16–22, art. 23 ust. 1–4 i ust. 7–16, art. 24 ust. 1– 3 i ust. 6–12, art. 25–40, art. 41 ust. 1–11 i 13–16, art. 42–95, art. 99–113, art. 114 ust. 2–5, art. 115–146, art. 148–151, art. 153, art. 156 i art. 162–171 stosuje się od dnia 1 maja 2004 r.;
-- **4)** art. 41 ust. 12 stosuje się od dnia 1 stycznia 2008 r.
-
-## Załączniki do ustawy z dnia 11 marca 2004 r.
-
-(Dz. U. z 2025 r. poz. 775) Załącznik nr 1 (uchylony) Załącznik nr 2 (uchylony) Załącznik nr 3
-1) Wykaz nie ma zastosowania do towarów i usług zwolnionych od podatku lub opodatkowanych stawkami niższymi niż stawka, której dotyczy załącznik.
-2) Usługi transportu pasażerskiego obejmują przewóz osób oraz ich podręcznego bagażu, również zwierzęcia, za który nie jest pobierana dodatkowa opłata;
-przewożony pojazd podróżnego nie jest traktowany jako podręczny bagaż.
-
-## Załącznik nr 4 — (uchylony) Załącznik nr 5 (uchylony) Załącznik nr 6
-
-1) ex – dotyczy tylko danego wyrobu/usługi z danego grupowania.
-2) Wykaz nie ma zastosowania dla zakresu sprzedaży towarów i świadczenia usług zwolnionych od podatku bądź opodatkowanych stawką 0 %.
-
-## Załącznik nr 7 — Załącznik nr 8 Załącznik nr 9 (uchylony) Załącznik nr 10
-
-a) napoje na bazie soi o zawartości białka 2,8 % masy lub większej (CN 2202 99 11),
-b) napoje na bazie soi o zawartości białka mniejszej niż 2,8 % masy; napoje na bazie orzechów objętych działem CN 08, zbóż objętych działem CN 10 lub nasion objętych działem CN 12 (CN 2202 99 15)
-1) Wykaz nie ma zastosowania do towarów i usług zwolnionych od podatku lub opodatkowanych stawką 0 %.
-
-## Załącznik nr 11 — (uchylony) Załącznik nr 12 Załącznik nr 13 (uchylony) Załącznik nr 14 (uchylony) Załącznik nr 15 POZ NAZWA TOWARU LUB USŁUGI (GRUPY TOWARÓW LUB PKWIU . USŁUG)
-
+- **3)** art. 1–14, art. 15 ust. 1–6, art. 16–22, art. 23 ust. 1–4 i ust. 7–16, art. 24 ust. 1–3 i ust. 6–12, art. 25–40, art. 41 ust. 1–11 i 13–16, art. 42–95, art. 99–113, art. 114 ust. 2–5, art. 115–146, art. 148–151, art. 153, art. 156 i art. 162–171 stosuje się od dnia 1 maja 2004 r.;
+- **4)** art. 41 ust. 12 stosuje się od dnia 1 stycznia 2008 r. Załączniki do ustawy z dnia 11 r. (Dz. U. z 2026 r. poz. 1263) <Załącznik < Załącznik

@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2022-04-28 |
 | Data wydania | 2022-05-20 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-12-18 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20220001079) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2022/1079/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -656,7 +656,7 @@ source: pdf
 
 4. ZIT są realizowane w wybranych obszarach tematycznych, wskazanych w regionalnych programach lub krajowych programach.
 
-5. ZIT są zarządzane przez związek ZIT utworzony w jednej z form współpracy jednostek samorządu terytorialnego, o których mowa w art. 64, art. 74 i art. 84 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. z 2025 r. poz. 1153 i 1436) albo w ustawie z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim (Dz. U. z 2025 r. poz. 186), a w przypadku udziału w związku ZIT powiatu stosuje się również przepisy art. 5 ust. 2, art. 72a, art. 73 i art. 75 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym (Dz. U. z 2024 r. poz. 107 i 1907).
+5. ZIT są zarządzane przez związek ZIT utworzony w jednej z form współpracy jednostek samorządu terytorialnego, o których mowa w art. 64, art. 74 i art. 84 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. z 2026 r. poz. 662 i 912), albo w ustawie z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim (Dz. U. z 2025 r. poz. 186 oraz z 2026 r. poz. 912), albo w ustawie z dnia 11 czerwca 2026 r. o związku metropolitalnym w województwie pomorskim (Dz. U. poz. 912), a w przypadku udziału w związku ZIT powiatu stosuje się również przepisy art. 5 ust. 2, art. 72a, art. 73 i art. 75 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym (Dz. U. z 2025 r. poz. 1684 oraz z 2026 r. poz. 252 i 912).
 
 6. Warunkami realizacji ZIT są:
 
@@ -1327,8 +1327,8 @@ source: pdf
 - **4)** Centralny Rejestr Beneficjentów Rzeczywistych;
 - **5)** centralny rejestr danych podatkowych;
 - **6)** rejestr podmiotów wykluczonych z możliwości otrzymywania środków przeznaczonych na realizację programów finansowanych z udziałem środków europejskich;
-- **7)** system udostępniania danych o pomocy publicznej;
-- **8)** system harmonogramowania, rejestracji i monitorowania pomocy publicznej;
+- **7)** Centralny Rejestr Pomocy Publicznej;
+- **8)** (uchylony)
 - **9)** Biuletyn Zamówień Publicznych;
 - **10)** centralny rejestr ubezpieczonych;
 - **11)** centralny rejestr płatników składek;

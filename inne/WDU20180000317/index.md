@@ -11,9 +11,7 @@ domain: null
 source: pdf
 ---
 
-# Ustawa z dnia 11 stycznia 2018 r. o elektromobilności i paliwach alternatywnych
-
-*USTAWA z dnia 11 stycznia 2018 r.*
+# Dz. U. 201 8 poz. 317
 
 | Pole | Wartość |
 |---|---|
@@ -24,8 +22,11 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2018-01-11 |
 | Data wydania | 2018-02-07 |
-| Ostatnia zmiana | 2026-01-30 |
+| Ostatnia zmiana | 2026-11-20 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000317) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2018/317/text.pdf) |
+
+USTAWA z dnia 11 stycznia 2018 r.
+o elektromobilności i paliwach alternatywnych
 
 #### Rozdział 1 Przepisy ogólne
 
@@ -39,10 +40,10 @@ source: pdf
 
 **Art. 2.** Użyte w ustawie określenia oznaczają:
 
-- **1)** autobus zeroemisyjny – autobus w rozumieniu art. 2 pkt 41 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2023 r. poz. 1047, z późn. zm. ) oraz trolejbus w rozumieniu art. 2 pkt 83 tej ustawy, wykorzystujące do napędu energię elektryczną, w tym energię wytworzoną z wodoru w zainstalowanych w nich ogniwach paliwowych, lub wyłącznie silnik, którego cykl pracy nie prowadzi do emisji gazów cieplarnianych lub innych substancji objętych systemem zarządzania emisjami gazów cieplarnianych i innych substancji, o którym mowa w ustawie z dnia 17 lipca 2009 r. o systemie zarządzania emisjami gazów cieplarnianych i innych substancji (Dz. U. z 2022 r. poz. 673 oraz z 2024 r. poz. 834);
+- **1)** autobus zeroemisyjny – autobus w rozumieniu art. 2 pkt 41 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2024 r. poz. 1251, z późn. zm. ) oraz trolejbus w rozumieniu art. 2 pkt 83 tej ustawy, wykorzystujące do napędu energię elektryczną, w tym energię wytworzoną z wodoru w zainstalowanych w nich ogniwach paliwowych, lub wyłącznie silnik, którego cykl pracy nie prowadzi do emisji gazów cieplarnianych lub innych substancji objętych systemem zarządzania emisjami gazów cieplarnianych i innych substancji, o którym mowa w ustawie z dnia 17 lipca 2009 r. o systemie zarządzania emisjami gazów cieplarnianych i innych substancji (Dz. U. z 2026 r. poz. 526);
 - **2)** bunkrowanie skroplonym gazem ziemnym (LNG) – napełnianie zbiorników jednostek pływających skroplonym gazem ziemnym (LNG) służącym do napędu tych jednostek lub do napędu urządzeń znajdujących się na tych jednostkach;
 - **3)** infrastruktura ładowania drogowego transportu publicznego – punkty ładowania wraz z niezbędną dla ich funkcjonowania infrastrukturą towarzyszącą oraz stacje wodoru, przeznaczone do ładowania lub tankowania pojazdów samochodowych wykorzystywanych w transporcie publicznym, w szczególności autobusów zeroemisyjnych;
-- **4)** jednostka pływająca – statek w rozumieniu art. 5 ust. 1 pkt 1 ustawy z dnia 21 grudnia 2000 r. o żegludze śródlądowej (Dz. U. z 2024 r. poz. 395 i 731) oraz statek morski w rozumieniu art. 2 § 1 ustawy z dnia 18 września 2001 r. – Kodeks morski (Dz. U. z 2023 r. poz. 1309);
+- **4)** jednostka pływająca – statek w rozumieniu art. 5 ust. 1 pkt 1 ustawy z dnia 21 grudnia 2000 r. o żegludze śródlądowej (Dz. U. z 2025 r. poz. 18) oraz statek morski w rozumieniu art. 2 § 1 ustawy z dnia 18 września 2001 r. – Kodeks morski (Dz. U. z 2023 r. poz. 1309 oraz z 2026 r. poz. 1004);
 - **5)** ładowanie – pobór energii elektrycznej przez:
     - **a)** pojazd elektryczny, pojazd hybrydowy, autobus zeroemisyjny,
     - **b)** niebędący pojazdem elektrycznym pojazd silnikowy, motorower, rower lub wózek rowerowy, w rozumieniu ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym – na potrzeby napędu tego pojazdu;
@@ -52,7 +53,7 @@ source: pdf
 - **7a)** operator punktu bunkrowania skroplonego gazu ziemnego (LNG) – podmiot odpowiedzialny za zarządzanie punktem bunkrowania skroplonego gazu ziemnego (LNG), bezpieczeństwo funkcjonowania, eksploatację, naprawę i modernizację tego punktu oraz za nadzór nad bunkrowaniem skroplonym gazem ziemnym (LNG) jednostek pływających w tym punkcie;
 - **8)** operator stacji gazu ziemnego – podmiot świadczący usługę tankowania gazu ziemnego w postaci sprężonego gazu ziemnego (CNG) lub skroplonego gazu ziemnego (LNG), w tym pochodzącego z biometanu;
 - **8a)** operator stacji wodoru – podmiot odpowiedzialny za zarządzanie stacją wodoru, bezpieczeństwo funkcjonowania, eksploatację, naprawę i modernizację tej stacji oraz mogący świadczyć usługę tankowania wodoru;
-- **9)** operator systemu dystrybucyjnego elektroenergetycznego – operatora systemu dystrybucyjnego w rozumieniu art. 3 pkt 25 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2024 r. poz. 266, 834 i 859), zajmującego się dystrybucją energii elektrycznej;
+- **9)** operator systemu dystrybucyjnego elektroenergetycznego – operatora systemu dystrybucyjnego w rozumieniu art. 3 pkt 25 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2026 r. poz. 43, 516, 607 i 900), zajmującego się dystrybucją energii elektrycznej;
 - **10)** operator systemu dystrybucyjnego gazowego – operatora systemu dystrybucyjnego w rozumieniu art. 3 pkt 25 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne, zajmującego się dystrybucją paliw gazowych;
 - **11)** paliwa alternatywne – energię elektryczną lub paliwa wykorzystywane do napędu silników:
     - **a)** pojazdów silnikowych w rozumieniu art. 2 pkt 32 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym,
@@ -63,7 +64,7 @@ source: pdf
 - **13)** pojazd hybrydowy – pojazd samochodowy w rozumieniu art. 2 pkt 33 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym, o napędzie spalinowo-elektrycznym, w którym energia elektryczna jest akumulowana przez podłączenie do zewnętrznego źródła zasilania;
 - **14)** pojazd napędzany gazem ziemnym – pojazd samochodowy w rozumieniu art. 2 pkt 33 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym, wykorzystujący do napędu sprężony gaz ziemny (CNG) lub skroplony gaz ziemny (LNG), w tym pochodzący z biometanu, oraz posiadający:
     - **a)** silnik jednopaliwowy albo
-    - **b)** silnik dwupaliwowy typu 1A, który pracuje w części gorącej cyklu testu dynamicznego ze średnim wskaźnikiem zużycia gazu nie niższym niż 90 % oraz który na biegu jałowym nie zużywa wyłącznie oleju napędowego i nie posiada trybu pracy silnika zasilanego wyłącznie olejem napędowym w innym trybie pracy pojazdu niż serwisowy lub awaryjny występującym w fabrycznej instalacji gazowej, z którą homologowany jest pojazd albo, w przypadku silnika o zapłonie iskrowym, który posiada awaryjny zbiornik benzyny silnikowej o pojemności nie większej niż 15 litrów;
+    - **b)** silnik dwupaliwowy typu 1A, który pracuje w części gorącej cyklu testu dynamicznego ze średnim wskaźnikiem zużycia gazu nieniższym niż 90 % oraz który na biegu jałowym nie zużywa wyłącznie oleju napędowego i nie posiada trybu pracy silnika zasilanego wyłącznie olejem napędowym w innym trybie pracy pojazdu niż serwisowy lub awaryjny występującym w fabrycznej instalacji gazowej, z którą homologowany jest pojazd albo, w przypadku silnika o zapłonie iskrowym, który posiada awaryjny zbiornik benzyny silnikowej o pojemności niewiększej niż 15 litrów;
 
 - **15)** pojazd napędzany wodorem – pojazd silnikowy w rozumieniu art. 2 pkt 32 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym, pojazd szynowy lub jednostkę pływającą, wykorzystujące do napędu energię elektryczną wytworzoną z wodoru w zainstalowanych w nich ogniwach paliwowych;
 - **15a)** poważne szkody dla celów środowiskowych – poważne szkody dla celów środowiskowych określone w art. 17 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2020/852 z dnia 18 czerwca 2020 r. w sprawie ustanowienia ram ułatwiających zrównoważone inwestycje, zmieniającego rozporządzenie (UE) 2019/2088 (Dz. Urz. UE L 198 z 22.06.2020, str. 13, z późn. zm.);
@@ -76,7 +77,7 @@ source: pdf
 - **21a)** punkt tankowania wodoru – urządzenie służące do zaopatrywania w wodór pojazdów napędzanych wodorem, w celu napędu silników tych pojazdów;
 - **22)** punkt zasilania jednostek pływających energią elektryczną z lądu – zespół urządzeń służących do zasilania energią elektryczną jednostek pływających w czasie postoju w porcie, gdy silniki pomocnicze tych jednostek są wyłączone;
 - **23)** sieć bazowa TEN-T – bazową transeuropejską sieć transportową, o której mowa w rozporządzeniu Parlamentu Europejskiego i Rady (UE) nr 1315/2013 z dnia 11 grudnia 2013 r. w sprawie unijnych wytycznych dotyczących rozwoju transeuropejskiej sieci transportowej i uchylającym decyzję nr 661/2010/UE (Dz. Urz. UE L 348 z 20.12.2013, str. 1, z późn. zm. );
-- **24)** skroplony gaz ziemny (LNG) – skroplony gaz ziemny w rozumieniu art. 2 ust. 1 pkt 7a ustawy z dnia 25 sierpnia 2006 r. o systemie monitorowania i kontrolowania jakości paliw (Dz. U. z 2024 r. poz. 1209);
+- **24)** skroplony gaz ziemny (LNG) – skroplony gaz ziemny w rozumieniu art. 2 ust. 1 pkt 7a ustawy z dnia 25 sierpnia 2006 r. o systemie monitorowania i kontrolowania jakości paliw (Dz. U. z 2025 r. poz. 1529);
 - **25)** sprężony gaz ziemny (CNG) – sprężony gaz ziemny w rozumieniu art. 2 ust. 1 pkt 7 ustawy z dnia 25 sierpnia 2006 r. o systemie monitorowania i kontrolowania jakości paliw;
 - **26)** stacja gazu ziemnego – zespół urządzeń, w tym punkt tankowania sprężonego gazu ziemnego (CNG) wraz z instalacjami pomocniczymi i zbiornikami magazynowymi wykorzystywanymi w procesie sprężania lub punkt tankowania skroplonego gazu ziemnego (LNG) wraz z instalacjami pomocniczymi i zbiornikami magazynowymi wykorzystywanymi w procesie regazyfikacji;
 - **27)** stacja ładowania:
@@ -88,7 +89,7 @@ source: pdf
 - **28a)** wodór niskoemisyjny – wodór niskoemisyjny w rozumieniu art. 3 pkt 3c ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne;
 - **28b)** (uchylony) 28c) wodór odnawialny – wodór odnawialny w rozumieniu art. 3 pkt 3d ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne;
 - **28d)** wodór odnawialny pochodzenia niebiologicznego – wodór odnawialny pochodzenia niebiologicznego w rozumieniu art. 3 pkt 3e ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne;
-- **29)** zamawiający – zamawiającego publicznego, o którym mowa w art. 4 ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2023 r. poz. 1605 i 1720), i zamawiającego sektorowego, o którym mowa w art. 5 tej ustawy.
+- **29)** zamawiający – zamawiającego publicznego, o którym mowa w art. 4 ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2026 r. poz. 793), i zamawiającego sektorowego, o którym mowa w art. 5 tej ustawy.
 
 #### Rozdział 2 Zasady rozwoju i funkcjonowania infrastruktury paliw alternatywnych
 
@@ -112,7 +113,7 @@ source: pdf
 - **8)** rozlicza straty energii elektrycznej wynikające z funkcjonowania stacji ładowania;
 - **9)** udostępnia w ogólnodostępnej stacji ładowania informacje dotyczące zasad korzystania z tej stacji oraz instrukcję jej obsługi;
 - **10)** zapewnia dostawcom usług ładowania dostęp do ogólnodostępnej stacji ładowania, na podstawie umowy zawartej na zasadach rynkowych;
-- **11)** uzgadnia z organem zarządzającym ruchem na drogach liczbę możliwych do wyznaczenia stanowisk postojowych przy ogólnodostępnych stacjach ładowania w przypadkach, o których mowa w art. 12b ust. 1 ustawy z dnia 21 marca 1985 r. o drogach publicznych (Dz. U. z 2024 r. poz. 320 i 1222).
+- **11)** uzgadnia z organem zarządzającym ruchem na drogach liczbę możliwych do wyznaczenia stanowisk postojowych przy ogólnodostępnych stacjach ładowania w przypadkach, o których mowa w art. 12b ust. 1 ustawy z dnia 21 marca 1985 r. o drogach publicznych (Dz. U. z 2025 r. poz. 889 oraz z 2026 r. poz. 815 i 982).
 
 2. Dostawca usługi ładowania:
 
@@ -143,7 +144,7 @@ source: pdf
 
 5a. Prezes URE na wniosek operatora systemu dystrybucyjnego elektroenergetycznego, który uzyskał decyzję, o której mowa w art. 9da ust. 1 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne, stwierdza, w drodze decyzji, wyłączenie w stosunku do tego operatora zakazu, o którym mowa w ust. 1.
 
-5b. Decyzję, o której mowa w ust. 5a, wydaje się na czas oznaczony, nie dłuższy niż okres, na jaki została wydana decyzja, o której mowa w art. 9da ust. 1 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne.
+5b. Decyzję, o której mowa w ust. 5a, wydaje się na czas oznaczony, niedłuższy niż okres, na jaki została wydana decyzja, o której mowa w art. 9da ust. 1 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne.
 
 5c. Prezes URE uchyla z urzędu decyzję, o której mowa w ust. 5a, w przypadku uchylenia decyzji, o której mowa w art. 9da ust. 1 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne.
 
@@ -151,15 +152,15 @@ source: pdf
 
 6. Prezes URE opracowuje wytyczne dotyczące przeprowadzenia przetargu, o którym mowa w ust. 2 pkt 1, zapewniające przeprowadzenie tego przetargu, w sposób przejrzysty i niedyskryminacyjny. Wytyczne Prezes URE publikuje w Biuletynie Informacji Publicznej Urzędu Regulacji Energetyki.
 
-7. Przepisy ust. 2–6 stosuje się wyłącznie do ogólnodostępnych stacji ładowania, o których mowa w art. 25 ustawy z dnia 2 grudnia 2021 r. o zmianie ustawy o elektromobilności i paliwach alternatywnych oraz niektórych innych ustaw (Dz. U. poz. 2269, z 2023 r. poz. 1681 oraz z 2024 r. poz. 1006), oraz do ogólnodostępnych stacji ładowania będących w dniu wejścia w życie tej ustawy własnością operatora systemu dystrybucyjnego elektroenergetycznego.
+7. Przepisy ust. 2–6 stosuje się wyłącznie do ogólnodostępnych stacji ładowania, o których mowa w art. 25 ustawy z dnia 2 grudnia 2021 r. o zmianie ustawy o elektromobilności i paliwach alternatywnych oraz niektórych innych ustaw (Dz. U. poz. 2269, z 2023 r. poz. 1681 oraz z 2024 r. poz. 1006 i 1853), oraz do ogólnodostępnych stacji ładowania będących w dniu wejścia w życie tej ustawy własnością operatora systemu dystrybucyjnego elektroenergetycznego.
 
 **Art. 3b.**
 
 1. Prezes URE, przynajmniej raz na 5 lat, przeprowadza konsultacje rynkowe celem ustalenia, czy istnieją podmioty zainteresowane nabyciem ogólnodostępnej stacji ładowania, której właścicielem, zgodnie z art. 3a ust. 2, jest operator systemu dystrybucyjnego elektroenergetycznego.
 
-2. Konsultacje rynkowe, o których mowa w ust. 1, Prezes URE przeprowadza również na wniosek właściciela danej ogólnodostępnej stacji ładowania, z tym że w odniesieniu do danej stacji wniosek można składać nie częściej niż raz na 3 lata i nie wcześniej niż rok po zakończeniu ostatnich konsultacji rynkowych. Przeprowadzenie konsultacji rynkowych na podstawie wniosku nie zwalnia Prezesa URE z przeprowadzenia konsultacji rynkowych zgodnie z ust. 1.
+2. Konsultacje rynkowe, o których mowa w ust. 1, Prezes URE przeprowadza również na wniosek właściciela danej ogólnodostępnej stacji ładowania, z tym że w odniesieniu do danej stacji wniosek można składać nieczęściej niż raz na 3 lata i niewcześniej niż rok po zakończeniu ostatnich konsultacji rynkowych. Przeprowadzenie konsultacji rynkowych na podstawie wniosku nie zwalnia Prezesa URE z przeprowadzenia konsultacji rynkowych zgodnie z ust. 1.
 
-3. Prezes URE wyznacza termin na zgłoszenie podmiotów zainteresowanych, o których mowa w ust. 1, nie krótszy niż 3 miesiące od dnia ogłoszenia konsultacji rynkowych, o których mowa w ust. 1. Informacje o ogłoszeniu konsultacji rynkowych oraz wynikach tych konsultacji Prezes URE publikuje w Biuletynie Informacji Publicznej Urzędu Regulacji Energetyki.
+3. Prezes URE wyznacza termin na zgłoszenie podmiotów zainteresowanych, o których mowa w ust. 1, niekrótszy niż 3 miesiące od dnia ogłoszenia konsultacji rynkowych, o których mowa w ust. 1. Informacje o ogłoszeniu konsultacji rynkowych oraz wynikach tych konsultacji Prezes URE publikuje w Biuletynie Informacji Publicznej Urzędu Regulacji Energetyki.
 
 4. Jeżeli w konsultacjach rynkowych, o których mowa w ust. 1, w terminie wyznaczonym zgodnie z ust. 3, zgłosił się co najmniej jeden podmiot zainteresowany nabyciem ogólnodostępnej stacji ładowania, Prezes URE wydaje decyzję, w której zobowiązuje operatora systemu dystrybucyjnego elektroenergetycznego do przeprowadzenia, w terminie 12 miesięcy od dnia wydania decyzji, przetargu na sprzedaż tej stacji. Przepisy art. 3a stosuje się.
 
@@ -167,7 +168,7 @@ source: pdf
 
 **Art. 4.** Dostawca usługi ładowania korzysta z ogólnodostępnej stacji ładowania na podstawie umowy zawartej z operatorem ogólnodostępnej stacji ładowania.
 
-**Art. 5.** Operator ogólnodostępnej stacji ładowania ponosi odpowiedzialność za szkody powstałe w związku z niespełnieniem przez ogólnodostępną stację ładowania wymagań technicznych, określonych w art. 13 oraz w przepisach wydanych na podstawie art. 17, lub w wyniku niezrealizowania obowiązków, o których mowa w art. 3 ust. 1 pkt 3 i 9, na zasadach określonych w art. 435 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2024 r. poz. 1061).
+**Art. 5.** Operator ogólnodostępnej stacji ładowania ponosi odpowiedzialność za szkody powstałe w związku z niespełnieniem przez ogólnodostępną stację ładowania wymagań technicznych, określonych w art. 13 oraz w przepisach wydanych na podstawie art. 17, lub w wyniku niezrealizowania obowiązków, o których mowa w art. 3 ust. 1 pkt 3 i 9, na zasadach określonych w art. 435 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795).
 
 **Art. 6.** Operator ogólnodostępnej stacji ładowania może wykonywać zadania dostawcy usługi ładowania.
 
@@ -187,11 +188,11 @@ source: pdf
 
 2. Jeżeli w pojeździe elektrycznym lub pojeździe hybrydowym zainstalowany jest układ pomiarowo-rozliczeniowy, który umożliwia komunikację z układem pomiarowo-rozliczeniowym służącym do pomiaru energii elektrycznej pobranej przez użytkownika pojazdu w budynku mieszkalnym jednorodzinnym albo lokalu mieszkalnym znajdującym się w budynku mieszkalnym wielorodzinnym, do którego posiada on tytuł prawny, sprzedawca energii elektrycznej uwzględnia pobraną podczas ładowania energię elektryczną w fakturze za energię elektryczną użytkownika tego pojazdu.
 
-**Art. 11.** Budowa i utrzymanie infrastruktury ładowania drogowego transportu publicznego oraz przedsięwzięcia niezbędne do przyłączania do sieci punktów ładowania stanowiących element tej infrastruktury, polegające w szczególności na modernizacji, rozbudowie albo budowie sieci, są celem publicznym w rozumieniu przepisów ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2024 r. poz. 1145 i 1222).
+**Art. 11.** Budowa i utrzymanie infrastruktury ładowania drogowego transportu publicznego oraz przedsięwzięcia niezbędne do przyłączania do sieci punktów ładowania stanowiących element tej infrastruktury, polegające w szczególności na modernizacji, rozbudowie albo budowie sieci, są celem publicznym w rozumieniu przepisów ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2026 r. poz. 399, 875 i 912).
 
 **Art. 12.**
 
-1. Budynki użyteczności publicznej oraz budynki mieszkalne wielorodzinne, usytuowane w gminach, o których mowa w art. 60 ust. 1, oraz związane z nimi wewnętrzne i zewnętrzne stanowiska postojowe, projektuje się i buduje, zapewniając moc przyłączeniową pozwalającą wyposażyć te stanowiska w punkty ładowania o mocy nie mniejszej niż 3,7 kW.
+1. Budynki użyteczności publicznej oraz budynki mieszkalne wielorodzinne, usytuowane w gminach, o których mowa w art. 60 ust. 1, oraz związane z nimi wewnętrzne i zewnętrzne stanowiska postojowe, projektuje się i buduje, zapewniając moc przyłączeniową pozwalającą wyposażyć te stanowiska w punkty ładowania o mocy niemniejszej niż 3,7 kW.
 
 2. Minister właściwy do spraw energii określi, w drodze rozporządzenia, sposób ustalania minimalnej mocy przyłączeniowej, o której mowa w ust. 1, kierując się koniecznością zapewnienia w budynkach, o których mowa w ust. 1, mocy przyłączeniowej pozwalającej instalować punkty ładowania oraz koniecznością stopniowego zwiększania liczby punktów ładowania i biorąc pod uwagę potrzebę zaspokojenia bieżącego zapotrzebowania na energię elektryczną wynikającego z używania tych budynków.
 
@@ -217,9 +218,9 @@ source: pdf
 - **1)** bezpośrednio przylega do tego budynku lub
 - **2)** nie przylega bezpośrednio do tego budynku.
 
-5. W przypadku budynków, o których mowa w ust. 3, będących zabytkiem nieruchomym w rozumieniu art. 3 pkt 2 ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami (Dz. U. z 2022 r. poz. 840 oraz z 2023 r. poz. 951, 1688 i 1904), wpisanych do rejestru zabytków lub gminnej ewidencji zabytków, instalacja punktu ładowania oraz kanałów na przewody i kable elektryczne wymaga uzyskania zgody wojewódzkiego konserwatora zabytków właściwego dla lokalizacji tego zabytku, udzielonej w drodze decyzji.
+5. W przypadku budynków, o których mowa w ust. 3, będących zabytkiem nieruchomym w rozumieniu art. 3 pkt 2 ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami (Dz. U. z 2024 r. poz. 1292 i 1907, z 2025 r. poz. 1168 i 1673 oraz z 2026 r. poz. 483 i 875), wpisanych do rejestru zabytków lub gminnej ewidencji zabytków, instalacja punktu ładowania oraz kanałów na przewody i kable elektryczne wymaga uzyskania zgody wojewódzkiego konserwatora zabytków właściwego dla lokalizacji tego zabytku, udzielonej w drodze decyzji.
 
-6. W przypadku budynków będących własnością małych i średnich przedsiębiorców, o których mowa w ustawie z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236 i 1222), przepisów ust. 1 i 3 w zakresie budynków niemieszkalnych nie stosuje się.
+6. W przypadku budynków będących własnością małych i średnich przedsiębiorców, o których mowa w ustawie z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507), przepisów ust. 1 i 3 w zakresie budynków niemieszkalnych nie stosuje się.
 
 **Art. 12b.**
 
@@ -255,7 +256,7 @@ source: pdf
 
 11. W przypadku budynku będącego zabytkiem nieruchomym w rozumieniu art. 3 pkt 2 ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami, wpisanego do rejestru zabytków lub gminnej ewidencji zabytków, instalacja punktu ładowania wymaga uzyskania zgody wojewódzkiego konserwatora zabytków właściwego dla lokalizacji tego zabytku, udzielonej w drodze decyzji.
 
-12. Przepisy ust. 1–11 stosuje się odpowiednio do spółdzielni mieszkaniowej w przypadkach, o których mowa w art. 26 ust. 2 i art. 27 ust. 2 ustawy z dnia 15 grudnia 2000 r. o spółdzielniach mieszkaniowych (Dz. U. z 2024 r. poz. 558), oraz do spółdzielni mieszkaniowej w budynkach mieszkalnych wielorodzinnych, w których nie występują lokale stanowiące własność podmiotów innych niż spółdzielnia mieszkaniowa.
+12. Przepisy ust. 1–11 stosuje się odpowiednio do spółdzielni mieszkaniowej w przypadkach, o których mowa w art. 26 ust. 2 i art. 27 ust. 2 ustawy z dnia 15 grudnia 2000 r. o spółdzielniach mieszkaniowych (Dz. U. z 2026 r. poz. 889), oraz do spółdzielni mieszkaniowej w budynkach mieszkalnych wielorodzinnych, w których nie występują lokale stanowiące własność podmiotów innych niż spółdzielnia mieszkaniowa.
 
 **Art. 12c.**
 
@@ -265,7 +266,7 @@ source: pdf
 
 3. Ekspertyzę sporządza osoba posiadająca uprawnienia budowlane w specjalności instalacyjnej w zakresie sieci, instalacji i urządzeń elektrycznych i elektroenergetycznych do projektowania bez ograniczeń.
 
-4. W przypadku gdy jest to niezbędne do sporządzenia ekspertyzy, osobie, która ją sporządza, udostępnia się wyniki okresowego badania instalacji elektrycznej, o którym mowa w art. 62 ust. 1 pkt 2 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2024 r. poz. 725, 834 i 1222), oraz dokumenty, w tym opracowania, o których mowa w art. 63 tej ustawy.
+4. W przypadku gdy jest to niezbędne do sporządzenia ekspertyzy, osobie, która ją sporządza, udostępnia się wyniki okresowego badania instalacji elektrycznej, o którym mowa w art. 62 ust. 1 pkt 2 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2026 r. poz. 524, 605 i 646), oraz dokumenty, w tym opracowania, o których mowa w art. 63 tej ustawy.
 
 5. Ekspertyza określa w szczególności:
 
@@ -388,7 +389,7 @@ source: pdf
 
 **Art. 22.**
 
-1. Operator systemu dystrybucyjnego gazowego wyłania operatora stacji gazu ziemnego w drodze przetargu i zawiera z nim umowę na świadczenie usług tankowania i prowadzenie stacji gazu ziemnego. Przepisy ustawy z dnia 21 października 2016 r. o umowie koncesji na roboty budowlane lub usługi (Dz. U. z 2023 r. poz. 140) stosuje się odpowiednio.
+1. Operator systemu dystrybucyjnego gazowego wyłania operatora stacji gazu ziemnego w drodze przetargu i zawiera z nim umowę na świadczenie usług tankowania i prowadzenie stacji gazu ziemnego. Przepisy ustawy z dnia 21 października 2016 r. o umowie koncesji na roboty budowlane lub usługi (Dz. U. z 2025 r. poz. 1688) stosuje się odpowiednio.
 
 2. W przypadku braku możliwości wyłonienia operatora stacji gazu ziemnego zgodnie z ust. 1, funkcję operatora stacji gazu ziemnego pełni przedsiębiorstwo energetyczne wykonujące działalność gospodarczą w zakresie obrotu paliwami gazowymi, do którego wniesiono na pokrycie kapitału zakładowego wkład niepieniężny, o którym mowa w art. 5b ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne.
 
@@ -606,11 +607,11 @@ source: pdf
 
 **Art. 29g.** Do kontroli stacji ładowania, punktu ładowania stanowiącego element infrastruktury ładowania drogowego transportu publicznego, stacji gazu ziemnego, stacji wodoru, punktu zasilania jednostek pływających energią elektryczną z lądu, punktu bunkrowania skroplonego gazu ziemnego (LNG) nie stosuje się przepisów rozdziału 5 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców.
 
-**Art. 30.** Podstawą ustalenia wysokości opłat, o których mowa w art. 15 ust. 3, art. 16 ust. 5, art. 18 ust. 5, art. 18a ust. 3, art. 26 ust. 3, art. 27 ust. 5, art. 28 ust. 5, art. 28a ust. 3, art. 29b ust. 3 i art. 29c ust. 5, jest przeciętne miesięczne wynagrodzenie w gospodarce narodowej w roku poprzednim ogłaszane przez Prezesa Głównego Urzędu Statystycznego w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, zgodnie z art. 5 ust. 7 ustawy z dnia 4 marca 1994 r. o zakładowym funduszu świadczeń socjalnych (Dz. U. z 2024 r. poz. 288), obowiązujące w dniu złożenia wniosku o przeprowadzenie badania technicznego lub sporządzenie opinii.
+**Art. 30.** Podstawą ustalenia wysokości opłat, o których mowa w art. 15 ust. 3, art. 16 ust. 5, art. 18 ust. 5, art. 18a ust. 3, art. 26 ust. 3, art. 27 ust. 5, art. 28 ust. 5, art. 28a ust. 3, art. 29b ust. 3 i art. 29c ust. 5, jest przeciętne miesięczne wynagrodzenie w gospodarce narodowej w roku poprzednim ogłaszane przez Prezesa Głównego Urzędu Statystycznego w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, zgodnie z art. 5 ust. 7 ustawy z dnia 4 marca 1994 r. o zakładowym funduszu świadczeń socjalnych (Dz. U. z 2024 r. poz. 288 oraz z 2026 r. poz. 25 i 1123), obowiązujące w dniu złożenia wniosku o przeprowadzenie badania technicznego lub sporządzenie opinii.
 
 **Art. 31.**
 
-1. Do postępowań w sprawie wydania decyzji o wstrzymaniu eksploatacji, o których mowa w art. 16 ust. 4, art. 18 ust. 4, art. 27 ust. 4, art. 28 ust. 4, art. 29c ust. 4 i art. 29f ust. 7 i 8, stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572).
+1. Do postępowań w sprawie wydania decyzji o wstrzymaniu eksploatacji, o których mowa w art. 16 ust. 4, art. 18 ust. 4, art. 27 ust. 4, art. 28 ust. 4, art. 29c ust. 4 i art. 29f ust. 7 i 8, stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).
 
 2. Organem wyższego stopnia w rozumieniu ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego w przypadku odwołania od decyzji, o których mowa w:
 
@@ -624,7 +625,7 @@ source: pdf
 
 **Art. 32.**
 
-1. Generalny Dyrektor Dróg Krajowych i Autostrad opracowuje plan lokalizacji ogólnodostępnych stacji ładowania oraz stacji gazu ziemnego wzdłuż pozostających w jego zarządzie dróg sieci bazowej TEN-T, na okres nie krótszy niż 5 lat.
+1. Generalny Dyrektor Dróg Krajowych i Autostrad opracowuje plan lokalizacji ogólnodostępnych stacji ładowania oraz stacji gazu ziemnego wzdłuż pozostających w jego zarządzie dróg sieci bazowej TEN-T, na okres niekrótszy niż 5 lat.
 
 2. Plan, o którym mowa w ust. 1, określa liczbę i miejsce położenia ogólnodostępnych stacji ładowania oraz stacji gazu ziemnego, z uwzględnieniem punktów tankowania sprężonego gazu ziemnego (CNG) oraz punktów tankowania skroplonego gazu ziemnego (LNG), niezbędnych do pokrycia zapotrzebowania na paliwa alternatywne w pojazdach poruszających się po drogach sieci bazowej TEN-T.
 
@@ -673,7 +674,7 @@ source: pdf
 
 **Art. 36.**
 
-1. Gmina, w której liczba mieszkańców jest większa niż 50 000, wykonuje przewozy pasażerskie w transporcie drogowym, w ramach komunikacji miejskiej w rozumieniu art. 4 ust. 1 pkt 4 ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym (Dz. U. z 2023 r. poz. 2778 oraz z 2024 r. poz. 1853), z przynajmniej częściowym wykorzystaniem autobusów zeroemisyjnych lub autobusów napędzanych gazem ziemnym pochodzącym z biometanu lub zleca, lub powierza wykonywanie takich przewozów podmiotom, które we flocie pojazdów przeznaczonych do wykonywania przewozów na jej obszarze przynajmniej częściowo wykorzystują autobusy zeroemisyjne lub autobusy napędzane gazem ziemnym pochodzącym z biometanu.
+1. Gmina, w której liczba mieszkańców jest większa niż 50 000, wykonuje przewozy pasażerskie w transporcie drogowym, w ramach komunikacji miejskiej w rozumieniu art. 4 ust. 1 pkt 4 ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym (Dz. U. z 2025 r. poz. 285, 1173 i 1843 oraz z 2026 r. poz. 475 i 912), z przynajmniej częściowym wykorzystaniem autobusów zeroemisyjnych lub autobusów napędzanych gazem ziemnym pochodzącym z biometanu lub zleca, lub powierza wykonywanie takich przewozów podmiotom, które we flocie pojazdów przeznaczonych do wykonywania przewozów na jej obszarze przynajmniej częściowo wykorzystują autobusy zeroemisyjne lub autobusy napędzane gazem ziemnym pochodzącym z biometanu.
 
 2. Gmina, w której liczba mieszkańców jest większa niż 100 000, oraz podmiot, któremu ta gmina zleciła lub powierzyła wykonywanie przewozów pasażerskich w transporcie drogowym w ramach komunikacji miejskiej w rozumieniu art. 4 ust. 1 pkt 4 ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym, nabywają na podstawie umowy sprzedaży, leasingu, najmu lub dzierżawy z opcją zakupu wyłącznie autobusy zeroemisyjne służące do wykonywania takich przewozów na obszarze tej gminy.
 
@@ -716,15 +717,15 @@ source: pdf
 - **3)** autobusy zeroemisyjne;
 - **4)** autobusy szkolne.
 
-3. Strefę czystego transportu ustanawia się na czas nieoznaczony lub oznaczony nie krótszy niż 5 lat.
+3. Strefę czystego transportu ustanawia się na czas nieoznaczony lub oznaczony niekrótszy niż 5 lat.
 
-3a. Jeżeli ocena poziomów substancji w powietrzu, o której mowa w art. 89 ust. 1 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2024 r. poz. 54, 834, 1089, 1222, 1847 i 1853), wykazała przekroczenie średniorocznego poziomu dopuszczalnego dwutlenku azotu w mieście, w którym liczba mieszkańców jest większa niż 100 000, to od dnia 1 stycznia roku następującego po roku, w którym prezydent tego miasta otrzymał wyniki oceny zgodnie z art. 89 ust. 1a tej ustawy, rada gminy ustanawia w drodze uchwały strefę czystego transportu w tym mieście.
+3a. Jeżeli ocena poziomów substancji w powietrzu, o której mowa w art. 89 ust. 1 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2025 r. poz. 647, z późn. zm. ), wykazała przekroczenie średniorocznego poziomu dopuszczalnego dwutlenku azotu w mieście, w którym liczba mieszkańców jest większa niż 100 000, to od dnia 1 stycznia roku następującego po roku, w którym prezydent tego miasta otrzymał wyniki oceny zgodnie z art. 89 ust. 1a tej ustawy, rada gminy ustanawia w drodze uchwały strefę czystego transportu w tym mieście.
 
 3b. Strefa czystego transportu, o której mowa w ust. 3a, może zostać zniesiona, jeżeli ocena poziomów substancji w powietrzu, o której mowa w art. 89 ust. 1 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska, w kolejnych trzech latach nie wykaże przekroczenia średniorocznego poziomu dopuszczalnego dwutlenku azotu w mieście, w którym ustanowiono strefę czystego transportu.
 
 4. Rada gminy, w uchwale ustanawiającej strefę czystego transportu, może ustanowić dodatkowe wyłączenia podmiotowe i przedmiotowe od zakazu wjazdu do tej strefy, inne niż określone w ust. 2.
 
-5. Rada gminy, w uchwale ustanawiającej strefę czystego transportu, może dopuścić wjazd do strefy, w godzinach określonych w tej uchwale, w okresie nie dłuższym niż 3 lata od dnia ustanowienia strefy, pojazdów innych niż określone w ust. 1 i 2 oraz korzystających z wyłączeń na podstawie ust. 4, pod warunkiem uiszczenia opłaty.
+5. Rada gminy, w uchwale ustanawiającej strefę czystego transportu, może dopuścić wjazd do strefy, w godzinach określonych w tej uchwale, w okresie niedłuższym niż 3 lata od dnia ustanowienia strefy, pojazdów innych niż określone w ust. 1 i 2 oraz korzystających z wyłączeń na podstawie ust. 4, pod warunkiem uiszczenia opłaty.
 
 6. Opłata za wjazd do strefy czystego transportu, o której mowa w ust. 5, stanowi dochód gminy, który może być wykorzystany wyłącznie na potrzeby:
 
@@ -733,7 +734,7 @@ source: pdf
 - **3)** zakupu tramwajów;
 - **4)** zakupu innych środków transportu zbiorowego;
 - **5)** (uchylony)
-- **6)** finansowania programów wsparcia zakupu rowerów w rozumieniu art. 2 pkt 47 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym, wyposażonych w uruchamiany naciskiem na pedały pomocniczy napęd elektryczny zasilany prądem o napięciu nie wyższym niż 48 V o znamionowej mocy ciągłej nie większej niż 250 W, którego moc wyjściowa zmniejsza się stopniowo i spada do zera po przekroczeniu prędkości 25 km/h.
+- **6)** finansowania programów wsparcia zakupu rowerów w rozumieniu art. 2 pkt 47 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym, wyposażonych w uruchamiany naciskiem na pedały pomocniczy napęd elektryczny zasilany prądem o napięciu niewyższym niż 48 V o znamionowej mocy ciągłej niewiększej niż 250 W, którego moc wyjściowa zmniejsza się stopniowo i spada do zera po przekroczeniu prędkości 25 km/h.
 
 7. Opłata za wjazd do strefy czystego transportu, o której mowa w ust. 5, nie może być wyższa niż:
 
@@ -781,7 +782,7 @@ source: pdf
 
 **Art. 40a.**
 
-1. W celu ograniczenia negatywnego oddziaływania emisji zanieczyszczeń z transportu na zdrowie ludzi i środowisko, dyrektor parku narodowego może ustalić, w drodze zarządzenia, o którym mowa w art. 8e ust. 1 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz. U. z 2024 r. poz. 1478), że działalność edukacyjna parku narodowego oraz udostępnianie obszaru parku narodowego będą realizowane przy użyciu pojazdów, o których mowa w art. 39 ust. 1 pkt 1–3.
+1. W celu ograniczenia negatywnego oddziaływania emisji zanieczyszczeń z transportu na zdrowie ludzi i środowisko, dyrektor parku narodowego może ustalić, w drodze zarządzenia, o którym mowa w art. 8e ust. 1 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz. U. z 2026 r. poz. 13, 426, 737 i 912), że działalność edukacyjna parku narodowego oraz udostępnianie obszaru parku narodowego będą realizowane przy użyciu pojazdów, o których mowa w art. 39 ust. 1 pkt 1–3.
 
 2. Do realizacji zadań w ramach działalności edukacyjnej parku narodowego oraz udostępniania obszaru parku narodowego przy użyciu pojazdów, o których mowa w ust. 1, nie mają zastosowania ograniczenia oraz zakazy ruchu ustanowione przez zarządcę drogi na odcinkach dróg publicznych znajdujących się na obszarze parku narodowego. Pojazdy, o których mowa w ust. 1, użytkuje się, uwzględniając w szczególności konieczność zapewnienia bezpieczeństwa wszystkim uczestnikom ruchu w rozumieniu art. 2 pkt 17 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym.
 
@@ -930,7 +931,7 @@ source: pdf
 
 1. Minister właściwy do spraw klimatu:
 
-- **1)** monitoruje poziom osiągnięcia celów określonych w Krajowych ramach, w szczególności na podstawie danych zawartych w rejestrze oraz wyników badań statystycznych prowadzonych zgodnie z programem badań statystycznych statystyki publicznej w rozumieniu ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2023 r. poz. 773 oraz z 2024 r. poz. 1222);
+- **1)** monitoruje poziom osiągnięcia celów określonych w Krajowych ramach, w szczególności na podstawie danych zawartych w rejestrze oraz wyników badań statystycznych prowadzonych zgodnie z programem badań statystycznych statystyki publicznej w rozumieniu ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2026 r. poz. 851);
 - **2)** dokonuje, corocznie, oceny poziomu osiągnięcia celów określonych w Krajowych ramach i publikuje ją na stronie internetowej obsługującego go urzędu;
 - **3)** na podstawie oceny, o której mowa w pkt 2, sporządza, co 3 lata, sprawozdanie z realizacji Krajowych ram, które przedstawia do zatwierdzenia Radzie Ministrów w terminie do dnia 15 października trzeciego roku objętego sprawozdaniem;
 - **4)** przekazuje Komisji Europejskiej zatwierdzone przez Radę Ministrów sprawozdanie, o którym mowa w pkt 3, w terminie do dnia 18 listopada trzeciego roku objętego sprawozdaniem.
@@ -1081,7 +1082,7 @@ source: pdf
 
 10. Wójt, burmistrz albo prezydent miasta przekazuje przyjęty plan operatorom systemów dystrybucyjnych elektroenergetycznych, informuje o jego przyjęciu Prezesa URE oraz publikuje ten plan na stronie internetowej obsługującego go urzędu.
 
-11. Na podstawie projektu planu przekazanego operatorowi systemu dystrybucyjnego elektroenergetycznego, operator ten opracowuje program przyłączania do systemu dystrybucyjnego elektroenergetycznego ogólnodostępnych stacji ładowania przewidzianych w projekcie planu. Wójt, burmistrz albo prezydent miasta wyznacza termin na opracowanie tego programu, nie krótszy niż 30 dni, licząc od dnia przekazania temu operatorowi projektu planu.
+11. Na podstawie projektu planu przekazanego operatorowi systemu dystrybucyjnego elektroenergetycznego, operator ten opracowuje program przyłączania do systemu dystrybucyjnego elektroenergetycznego ogólnodostępnych stacji ładowania przewidzianych w projekcie planu. Wójt, burmistrz albo prezydent miasta wyznacza termin na opracowanie tego programu, niekrótszy niż 30 dni, licząc od dnia przekazania temu operatorowi projektu planu.
 
 12. Program przyłączania, o którym mowa w ust. 11, określa techniczne i ekonomiczne warunki przyłączenia ogólnodostępnych stacji ładowania wskazanych w projekcie planu wraz z przewidywanymi terminami przyłączenia.
 
@@ -1203,7 +1204,7 @@ source: pdf
 
 1. Jeżeli termin sporządzenia przez operatora systemu dystrybucyjnego gazowego aktualizacji planu rozwoju w zakresie zaspokojenia obecnego i przyszłego zapotrzebowania na paliwa gazowe, o którym mowa w art. 16 ust. 4 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne, przypada po upływie 6 miesięcy od dnia wejścia w życie niniejszej ustawy, operator ten opracowuje program, o którym mowa w art. 20 ust. 1, w terminie 6 miesięcy od dnia wejścia w życie niniejszej ustawy na okres obowiązywania planu rozwoju aktualnego na dzień wejścia w życie niniejszej ustawy, i uzgadnia go z operatorem systemu przesyłowego gazowego, a następnie z Prezesem URE.
 
-2. W programie, o którym mowa w art. 20 ust. 1, operator systemu dystrybucyjnego gazowego określa liczbę planowanych punktów tankowania sprężonego gazu ziemnego (CNG), nie mniejszą niż określona w art. 60 ust. 2.
+2. W programie, o którym mowa w art. 20 ust. 1, operator systemu dystrybucyjnego gazowego określa liczbę planowanych punktów tankowania sprężonego gazu ziemnego (CNG), niemniejszą niż określona w art. 60 ust. 2.
 
 2a. Operator systemu dystrybucyjnego gazowego może pomniejszyć liczbę planowanych punktów, o której mowa w ust. 2, o liczbę punktów tankowania sprężonego gazu ziemnego (CNG) zlokalizowanych na obszarze gminy w dniu wejścia w życie ustawy.
 
@@ -1217,7 +1218,7 @@ source: pdf
 
 **Art. 81.** Organ właściwy do zarządzania ruchem na drogach realizuje obowiązek, o którym mowa w art. 12b i art. 13b ust. 6 pkt 1a ustawy zmienianej w art. 49 , w brzmieniu nadanym niniejszą ustawą, od pierwszego dnia miesiąca następującego po upływie 3 miesięcy od dnia wejścia w życie przepisów określających warunki dla oznakowania miejsc postojowych dla pojazdów elektrycznych.
 
-**Art. 82.** Dotychczasowe przepisy wykonawcze wydane na podstawie art. 46 ust. 3 ustawy zmienianej w art. 54 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 46 ust. 3 ustawy zmienianej w art. 54 , w brzmieniu nadanym niniejszą ustawą, jednak nie dłużej niż 36 miesięcy.
+**Art. 82.** Dotychczasowe przepisy wykonawcze wydane na podstawie art. 46 ust. 3 ustawy zmienianej w art. 54 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 46 ust. 3 ustawy zmienianej w art. 54 , w brzmieniu nadanym niniejszą ustawą, jednak niedłużej niż 36 miesięcy.
 
 **Art. 83.**
 

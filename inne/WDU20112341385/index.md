@@ -24,26 +24,28 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2011-09-16 |
 | Data wydania | 2011-11-03 |
-| Ostatnia zmiana | 2026-06-30 |
+| Ostatnia zmiana | 2026-12-03 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20112341385) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2011/1385/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
 
 **Art. 1.**
 
-1. Przepisy ustawy stosuje się w sprawach związanych z usuwaniem skutków powodzi w rozumieniu art. 16 pkt 43 ustawy z dnia 20 lipca 2017 r. – Prawo wodne (Dz. U. z 2025 r. poz. 960).
+1. Przepisy ustawy stosuje się w sprawach związanych z usuwaniem skutków powodzi w rozumieniu art. 16 pkt 43 ustawy z dnia 20 lipca 2017 r. – Prawo wodne (Dz. U. z 2025 r. poz. 960, z późn. zm. ).
 
 2. W przypadku wystąpienia powodzi o rozmiarach powodujących konieczność zastosowania szczególnych rozwiązań określonych w ustawie, gdy środki zastosowane przez właściwe organy administracji rządowej i organy jednostek samorządu terytorialnego okazały się niewystarczające, Rada Ministrów może określić, w drodze rozporządzenia, na podstawie danych przekazanych Prezesowi Rady Ministrów przez właściwych wojewodów:
 
 - **1)** wykaz gmin lub miejscowości poszkodowanych w wyniku wystąpienia powodzi, na terenie których stosuje się szczególne rozwiązania określone w ustawie,
 - **2)** rodzaj stosowanych rozwiązań – w zakresie określonym w rozdziale 2,
-- **3)** warunki lub okres stosowania rozwiązań określonych w rozdziale 2 lub termin na dokonanie określonych w rozdziale 2 czynności, nie dłuższy niż 12 miesięcy – w przypadku gdy określenia takich warunków lub takiego okresu lub terminu wymagają przepisy rozdziału 2 – kierując się zakresem niezbędnej do udzielenia pomocy, uwzględniając bieżące możliwości budżetu państwa i jednostek samorządu terytorialnego.
+- **3)** warunki lub okres stosowania rozwiązań określonych w rozdziale 2 lub termin na dokonanie określonych w rozdziale 2 czynności, niedłuższy niż 12 miesięcy – w przypadku gdy określenia takich warunków lub takiego okresu lub terminu wymagają przepisy rozdziału 2 – kierując się zakresem niezbędnej do udzielenia pomocy, uwzględniając bieżące możliwości budżetu państwa i jednostek samorządu terytorialnego.
 
-3. W przypadku wydania przez Radę Ministrów rozporządzenia, o którym mowa w ust. 2, przedsiębiorcy w rozumieniu art. 4 ust. 1 lub 2 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236, z późn. zm. ), z wyłączeniem przedsiębiorców wykonujących działalność wytwórczą w rolnictwie w zakresie upraw rolnych oraz chowu i hodowli zwierząt, ogrodnictwa, warzywnictwa, leśnictwa i rybactwa śródlądowego, którzy ponieśli szkodę w wyniku powodzi, mogą ubiegać się o pożyczki na zasadach określonych w rozdziale 3.
+3. W przypadku wydania przez Radę Ministrów rozporządzenia, o którym mowa w ust. 2, przedsiębiorcy w rozumieniu art. 4 ust. 1 lub 2 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507), z wyłączeniem przedsiębiorców wykonujących działalność wytwórczą w rolnictwie w zakresie upraw rolnych oraz chowu i hodowli zwierząt, ogrodnictwa, warzywnictwa, leśnictwa i rybactwa śródlądowego, którzy ponieśli szkodę w wyniku powodzi, mogą ubiegać się o pożyczki na zasadach określonych w rozdziale 3.
 
-3a. W przypadku wydania przez Radę Ministrów rozporządzenia, o którym mowa w ust. 2, podmioty wykonujące działalność leczniczą, które poniosły szkodę w wyniku powodzi, mogą ubiegać się o pożyczki na zasadach określonych w rozdziale 3.
+3a. W przypadku wydania przez Radę Ministrów rozporządzenia, o którym mowa w ust. 2, podmioty wykonujące działalność leczniczą, które poniosły szkodę w wyniku powodzi, mogą ubiegać się o pożyczki na zasadach określonych w rozdziale
 
-3b. W przypadku wydania przez Radę Ministrów rozporządzenia, o którym mowa w ust. 2, zaniechanie poboru podatku od dochodów (przychodów) osiąganych w związku z usuwaniem skutków powodzi przez podatników prowadzących działalność gospodarczą, określone w rozporządzeniu wydanym na podstawie art. 22 § 1 pkt 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111, z późn. zm. ), stanowi pomoc udzielaną na zasadach określonych w art. 3a i art. 4 ust. 1. Przepisu art. 22 § 1a ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa nie stosuje się.
+3.
+
+3b. W przypadku wydania przez Radę Ministrów rozporządzenia, o którym mowa w ust. 2, zaniechanie poboru podatku od dochodów (przychodów) osiąganych w związku z usuwaniem skutków powodzi przez podatników prowadzących działalność gospodarczą, określone w rozporządzeniu wydanym na podstawie art. 22 § 1 pkt 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622, z późn. zm. ), stanowi pomoc udzielaną na zasadach określonych w art. 3a i art. 4 ust. 1. Przepisu art. 22 § 1a ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa nie stosuje się.
 
 4. Po wydaniu przez Radę Ministrów rozporządzenia, o którym mowa w ust. 2, w celu umożliwienia zastosowania szczególnych rozwiązań określonych ustawą, Prezes Rady Ministrów może dokonywać, w drodze rozporządzenia, przeniesienia planowanych wydatków budżetowych między częściami i działami budżetu państwa, uwzględniając przeznaczenie środków publicznych na sfinansowanie zadań określonych przez dysponentów części wnioskujących o dokonanie przeniesień.
 
@@ -53,7 +55,7 @@ source: pdf
 
 1. Finansowanie szczególnych rozwiązań określonych ustawą następuje z rezerwy celowej przeznaczonej na przeciwdziałanie klęskom żywiołowym i usuwanie ich skutków, o ile ustawa nie stanowi inaczej.
 
-2. W roku budżetowym, w którym wystąpiła powódź, minister właściwy do spraw finansów publicznych może utworzyć rezerwę celową z przeznaczeniem na sfinansowanie usuwania skutków powodzi i przenieść do tej rezerwy kwoty planowanych wydatków budżetowych zablokowane na podstawie art. 177 ust. 1 pkt 2 i 3 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2024 r. poz. 1530, z późn. zm. ), z tym że wymogu uzyskania opinii sejmowej komisji właściwej do spraw budżetu, o której mowa w art. 177 ust. 6 tej ustawy, nie stosuje się.
+2. W roku budżetowym, w którym wystąpiła powódź, minister właściwy do spraw finansów publicznych może utworzyć rezerwę celową z przeznaczeniem na sfinansowanie usuwania skutków powodzi i przenieść do tej rezerwy kwoty planowanych wydatków budżetowych zablokowane na podstawie art. 177 ust. 1 pkt 2 i 3 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, z późn. zm. ), z tym że wymogu uzyskania opinii sejmowej komisji właściwej do spraw budżetu, o której mowa w art. 177 ust. 6 tej ustawy, nie stosuje się.
 
 3. Do podziału rezerwy celowej, o której mowa w ust. 2, nie stosuje się terminu, o którym mowa w art. 154 ust. 1 i 2 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych.
 
@@ -61,7 +63,7 @@ source: pdf
 
 **Art. 4.**
 
-1. Łączna wartość pomocy publicznej udzielonej na podstawie ustawy w celu naprawienia szkód powstałych w wyniku wystąpienia powodzi łącznie z wartością pomocy publicznej otrzymanej na ten cel na podstawie przepisów odrębnych nie może przekroczyć wartości szkody poniesionej przez beneficjenta pomocy bezpośrednio w wyniku powodzi, obejmującej szkody materialne dotyczące aktywów oraz utratę dochodu w wyniku całkowitego lub częściowego zawieszenia działalności przez okres nie dłuższy niż 6 miesięcy od wystąpienia powodzi, w związku z którą zostało wydane rozporządzenie, o którym mowa w art. 1 ust. 2, pomniejszonej o wartość uzyskanego odszkodowania.
+1. Łączna wartość pomocy publicznej udzielonej na podstawie ustawy w celu naprawienia szkód powstałych w wyniku wystąpienia powodzi łącznie z wartością pomocy publicznej otrzymanej na ten cel na podstawie przepisów odrębnych nie może przekroczyć wartości szkody poniesionej przez beneficjenta pomocy bezpośrednio w wyniku powodzi, obejmującej szkody materialne dotyczące aktywów oraz utratę dochodu w wyniku całkowitego lub częściowego zawieszenia działalności przez okres niedłuższy niż 6 miesięcy od wystąpienia powodzi, w związku z którą zostało wydane rozporządzenie, o którym mowa w art. 1 ust. 2, pomniejszonej o wartość uzyskanego odszkodowania.
 
 2. Beneficjent pomocy jest obowiązany do zwrotu, zgodnie z ust. 9 i 10, uzyskanej pomocy publicznej, w wysokości, w jakiej przekracza wartość poniesionych szkód obliczoną zgodnie z ust. 1.
 
@@ -93,49 +95,39 @@ source: pdf
 
 **Art. 5.**
 
-1. Rodzina lub osoba samotnie gospodarująca, w rozumieniu ustawy z dnia 12 marca 2004 r. o pomocy społecznej (Dz. U. z 2025 r. poz. 1214), poszkodowana w wyniku wystąpienia powodzi, w celu zaspokojenia niezbędnej potrzeby bytowej może otrzymać jednorazowy zasiłek powodziowy w kwocie do 2 tys. zł, zwany dalej „zasiłkiem”.
+1. Rodzina lub osoba samotnie gospodarująca, w rozumieniu ustawy z dnia 12 marca 2004 r. o pomocy społecznej (Dz. U. z 2026 r. poz. 639, 974 i 986), poszkodowana w wyniku wystąpienia powodzi, w celu zaspokojenia niezbędnej potrzeby bytowej może otrzymać jednorazowy zasiłek powodziowy w kwocie do 2 tys. zł, zwany dalej „zasiłkiem”.
 
 2. Zasiłek jest przyznawany niezależnie od dochodów rodziny lub osoby samotnie gospodarującej, w rozumieniu ustawy z dnia 12 marca 2004 r. o pomocy społecznej, i nie podlega zwrotowi, z zastrzeżeniem ust. 7.
 
 3. Zasiłek jest przyznawany na wniosek rodziny lub osoby samotnie gospodarującej, w rozumieniu ustawy z dnia 12 marca 2004 r. o pomocy społecznej, złożony w terminie określonym w przepisach wydanych na podstawie art. 1 ust. 2 do wójta (burmistrza, prezydenta miasta) gminy, na terenie której wnioskodawca poniósł szkodę w wyniku powodzi, albo gminy sąsiadującej, na terenie której przebywa w wyniku przeprowadzenia ewakuacji albo konieczności opuszczenia zagrożonego miejsca zamieszkania.
 
-4. Decyzję o przyznaniu zasiłku wydaje wójt (burmistrz, prezydent miasta), o którym mowa w ust. 3, niezwłocznie, nie później jednak niż w terminie 2 dni od dnia wpłynięcia wniosku do organu.
+4. Decyzję o przyznaniu zasiłku wydaje wójt (burmistrz, prezydent miasta), o którym mowa w ust. 3, niezwłocznie, niepóźniej jednak niż w terminie 2 dni od dnia wpłynięcia wniosku do organu.
 
 5. Do wniosku, o którym mowa w ust. 3, wnioskodawca dołącza oświadczenie, że w wyniku powodzi doznał szkody majątkowej wraz z określeniem jej wartości, nie ubiegał się o zasiłek na terenie innej gminy oraz że wyraża zgodę na weryfikację danych zawartych we wniosku. Oświadczenie jest składane pod rygorem poniesienia odpowiedzialności karnej za złożenie fałszywych zeznań.
 
-6. Zasiłek jest wypłacany przez wójta (burmistrza, prezydenta miasta), o którym mowa w ust. 3, niezwłocznie, nie później jednak niż w terminie 2 dni od dnia wydania decyzji w sprawie przyznania zasiłku, w wysokości:
+6. Zasiłek jest wypłacany przez wójta (burmistrza, prezydenta miasta), o którym mowa w ust. 3, niezwłocznie, niepóźniej jednak niż w terminie 2 dni od dnia wydania decyzji w sprawie przyznania zasiłku, w wysokości:
 
 - **1)** równej wartości szkody według oświadczenia, o którym mowa w ust. 5, jeżeli nie przekracza 2 tys. zł;
 - **2)** 2 tys. zł, jeżeli wartość szkody według oświadczenia, o którym mowa w ust. 5, jest równa bądź wyższa niż 2 tys. zł.
 
 6a. Wójt (burmistrz, prezydent miasta) może upoważnić, w formie pisemnej, pracownika urzędu gminy oraz gminnej jednostki organizacyjnej do wydawania decyzji, o której mowa w ust. 4, oraz do wypłaty zasiłku.
 
-7. Organ wypłacający zasiłek po jego wypłacie dokonuje weryfikacji prawdziwości danych zawartych we wniosku, o którym mowa w ust. 3. Jeżeli w wyniku weryfikacji ustalono, że rodzina lub osoba samotnie gospodarująca, w rozumieniu ustawy z dnia 12 marca 2004 r. o pomocy społecznej, która otrzymała zasiłek, nie poniosła szkody w wyniku wystąpienia powodzi, organ wypłacający zasiłek wydaje decyzję o jego zwrocie, określając termin jego zwrotu nie krótszy niż 7 dni. Do zwrotu zasiłku stosuje się przepisy o postępowaniu egzekucyjnym w administracji w zakresie egzekucji obowiązków o charakterze pieniężnym.
+7. Organ wypłacający zasiłek po jego wypłacie dokonuje weryfikacji prawdziwości danych zawartych we wniosku, o którym mowa w ust. 3. Jeżeli w wyniku weryfikacji ustalono, że rodzina lub osoba samotnie gospodarująca, w rozumieniu ustawy z dnia 12 marca 2004 r. o pomocy społecznej, która otrzymała zasiłek, nie poniosła szkody w wyniku wystąpienia powodzi, organ wypłacający zasiłek wydaje decyzję o jego zwrocie, określając termin jego zwrotu niekrótszy niż 7 dni. Do zwrotu zasiłku stosuje się przepisy o postępowaniu egzekucyjnym w administracji w zakresie egzekucji obowiązków o charakterze pieniężnym.
 
 8. Minister właściwy do spraw administracji publicznej określi, w drodze rozporządzenia, tryb wypłaty i szczegółowy tryb zwrotu zasiłku oraz wzór formularza wniosku, o którym mowa w ust. 3, uwzględniając konieczność uzyskania danych niezbędnych do identyfikacji rodziny lub osób, którym ma być przyznany zasiłek, oraz potrzebę określenia treści oświadczenia, o którym mowa w ust. 5, a także mając na względzie zapewnienie sprawnego i terminowego wypłacania zasiłku poszkodowanym oraz skuteczności zwrotu nienależnie uzyskanego zasiłku.
 
 9. Przyznawanie i wypłacanie zasiłku należy do zadań zleconych z zakresu administracji rządowej realizowanych przez gminę.
 
-**Art. 5a.**
-
-1. W celu zapewnienia opieki nad dziećmi w wieku do lat 3 w związku z wystąpieniem powodzi dopuszcza się niestosowanie przepisów art. 7 ust. 2 i 3, art. 15 ust. 1–3 oraz art. 38 ust. 1 i 1a ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798) oraz przepisów wydanych na podstawie art. 25 ust. 3 tej ustawy na terenie gmin objętych powodzią oraz innych gmin przyjmujących dzieci z terenu gmin objętych powodzią.
-
-2. Stosowanie wyłączenia określonego w ust. 1 nie może zakłócić realizacji funkcji opiekuńczej, wychowawczej i edukacyjnej.
-
-3. W przypadku zwiększenia liczby miejsc w instytucji opieki nad dziećmi w wieku do lat 3 podmiot prowadzący opiekę jest obowiązany do złożenia wniosku, o którym mowa odpowiednio w art. 35 ust. 1 pkt 1 lub art. 47a pkt 1 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3, oraz dołączenia oświadczenia, że zwiększenie liczby miejsc w instytucji opieki nad dziećmi w wieku do lat 3 ma na celu objęcie opieką dzieci z terenu gmin objętych powodzią. Do wniosków nie stosuje się przepisu art. 35b ust. 4 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3.
-
-4. W przypadku zwiększenia liczby dzieci zapisanych w instytucji opieki nad dziećmi w wieku do lat 3 podmiot prowadzący opiekę jest obowiązany do złożenia informacji, o której mowa odpowiednio w art. 35 ust. 1 pkt 2 lit. a lub art. 47a pkt 2 lit. a ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3, oraz do dołączenia oświadczenia, że zwiększenie liczby dzieci zapisanych w instytucji opieki nad dziećmi w wieku do lat 3 ma na celu objęcie opieką dzieci z terenu gmin objętych powodzią.
-
-5. W przypadku gdy odpowiednio żłobek lub klub dziecięcy są prowadzone przez podmioty, o których mowa w art. 8 ust. 1 pkt 2 lub 3 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3, lub dzienny opiekun jest zatrudniany przez podmioty, o których mowa w art. 8 ust. 1 pkt 2 lub 3 tej ustawy, odstąpienie na podstawie ust. 1 od każdego z warunków określonych odpowiednio w art. 7 ust. 2 i 3, art. 15 ust. 1–3, art. 35b ust. 4 oraz art. 38 ust. 1 i 1a ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 oraz w przepisach wydanych na podstawie art. 25 ust. 3 tej ustawy jest możliwe po uzyskaniu zmiany we wpisie na podstawie wniosku złożonego w trybie ust. 3 lub 4.
+**Art. 5a.** [1. W celu zapewnienia opieki nad dziećmi w wieku do lat 3 w związku z wystąpieniem powodzi dopuszcza się niestosowanie przepisów art. 7 ust. 2 i 3, art. 15 ust. 1–3 oraz art. 38 ust. 1 i 1a ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798 oraz z 2026 r. poz. 1123) oraz przepisów wydanych na podstawie art. 25 ust. 3 tej ustawy na terenie gmin objętych powodzią oraz innych gmin przyjmujących dzieci z terenu gmin objętych powodzią.] <1. W celu zapewnienia opieki nad dziećmi w wieku do lat 3 w związku z wystąpieniem powodzi dopuszcza się niestosowanie przepisów art. 7 ust. 2 i 3, art. 15 oraz art. 38 ust. 2 i 3 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798 oraz z 2026 r. poz. 1123) oraz przepisów wydanych na podstawie art. 25 ust. 3 tej ustawy na terenie gmin objętych powodzią oraz innych gmin przyjmujących dzieci z terenu gmin objętych powodzią.> 2. Stosowanie wyłączenia określonego w ust. 1 nie może zakłócić realizacji funkcji opiekuńczej, wychowawczej i edukacyjnej. 3. [W przypadku zwiększenia liczby miejsc w instytucji opieki nad dziećmi w wieku do lat 3 podmiot prowadzący opiekę jest obowiązany do złożenia wniosku, o którym mowa odpowiednio w art. 35 ust. 1 pkt 1 lub art. 47a pkt 1 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3, oraz dołączenia oświadczenia, że zwiększenie liczby miejsc w instytucji opieki nad dziećmi w wieku do lat 3 ma na celu objęcie opieką dzieci z terenu gmin objętych powodzią.] <W przypadku zwiększenia liczby miejsc w instytucji opieki nad dziećmi w wieku do lat 3 podmiot prowadzący opiekę jest obowiązany do złożenia wniosku, o którym mowa w art. 47x ust. 1 pkt 1 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3, oraz dołączenia oświadczenia, że zwiększenie liczby miejsc w instytucji opieki nad dziećmi w wieku do lat 3 ma na celu objęcie opieką dzieci z terenu gmin objętych powodzią.> [Do wniosków nie stosuje się przepisu art. 35b ust. 4 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3.] <Do wniosków nie stosuje się przepisu art. 47o ust. 2 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3. [4. W przypadku zwiększenia liczby dzieci zapisanych w instytucji opieki nad dziećmi w wieku do lat 3 podmiot prowadzący opiekę jest obowiązany do złożenia informacji, o której mowa odpowiednio w art. 35 ust. 1 pkt 2 lit. a lub art. 47a pkt 2 lit. a ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3, oraz do dołączenia oświadczenia, że zwiększenie liczby dzieci zapisanych w instytucji opieki nad dziećmi w wieku do lat 3 ma na celu objęcie opieką dzieci z terenu gmin objętych powodzią.] <4. W przypadku zwiększenia liczby dzieci zapisanych w instytucji opieki nad dziećmi w wieku do lat 3 podmiot prowadzący opiekę jest obowiązany do dokonania w rejestrze, o którym mowa w art. 47i ust. 1 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3, zmian, o których mowa w art. 47x ust. 1 pkt 2 tej ustawy. > [5. W przypadku gdy odpowiednio żłobek lub klub dziecięcy są prowadzone przez podmioty, o których mowa w art. 8 ust. 1 pkt 2 lub 3 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3, lub dzienny opiekun jest zatrudniany przez podmioty, o których mowa w art. 8 ust. 1 pkt 2 lub 3 tej ustawy, odstąpienie na podstawie ust. 1 od każdego z warunków określonych odpowiednio w art. 7 ust. 2 i 3, art. 15 ust. 1–3, art. 35b ust. 4 oraz art. 38 ust. 1 i 1a ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 oraz w przepisach wydanych na podstawie art. 25 ust. 3 tej ustawy jest możliwe po uzyskaniu zmiany we wpisie na podstawie wniosku złożonego w trybie ust. 3 lub 4.] <5. W przypadku gdy odpowiednio żłobek, klub dziecięcy lub punkt opieki dziennej są prowadzone przez podmioty, o których mowa w art. 8 ust. 1 pkt 2 lub 3 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3, odstąpienie na podstawie ust. 1 od każdego z warunków określonych odpowiednio w art. 7 ust. 2 i 3, art. 15, art. 38 ust. 2 i 3 oraz art. 47o ust. 2 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 oraz w przepisach wydanych na podstawie art. 25 ust. 3 tej ustawy jest możliwe po uzyskaniu zmiany we wpisie na podstawie wniosku złożonego w trybie ust. 3 lub 4.>
 
 **Art. 5b.**
 
-1. Na terenach dotkniętych wystąpieniem powodzi, w okresie wskazanym w przepisach wydanych na podstawie art. 1 ust. 2, pracodawca prowadzący placówkę opiekuńczo-wychowawczą, regionalną placówkę opiekuńczo-terapeutyczną lub interwencyjny ośrodek preadopcyjny, o których mowa w art. 2 ust. 3 ustawy z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej (Dz. U. z 2025 r. poz. 49), w celu zapewnienia opieki nad dziećmi umieszczonymi w systemie pieczy zastępczej oraz pracodawca prowadzący jednostkę organizacyjną pomocy społecznej, o której mowa w art. 6 pkt 5 ustawy z dnia 12 marca 2004 r. o pomocy społecznej, mogą po uzyskaniu uprzedniej zgody pracownika, na czas określony:
+1. Na terenach dotkniętych wystąpieniem powodzi, w okresie wskazanym w przepisach wydanych na podstawie art. 1 ust. 2, pracodawca prowadzący placówkę opiekuńczo-wychowawczą, regionalną placówkę opiekuńczo-terapeutyczną lub interwencyjny ośrodek preadopcyjny, o których mowa w art. 2 ust. 3 ustawy z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej (Dz. U. z 2026 r. poz. 980), w celu zapewnienia opieki nad dziećmi umieszczonymi w systemie pieczy zastępczej oraz pracodawca prowadzący jednostkę organizacyjną pomocy społecznej, o której mowa w art. 6 pkt 5 ustawy z dnia 12 marca 2004 r. o pomocy społecznej, mogą po uzyskaniu uprzedniej zgody pracownika, na czas określony:
 
-- **1)** polecić pracownikowi świadczenie pracy w godzinach nadliczbowych w niezbędnym wymiarze; przepisów art. 151 § 3 i 4 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277 i 807) nie stosuje się;
+- **1)** polecić pracownikowi świadczenie pracy w godzinach nadliczbowych w niezbędnym wymiarze; przepisów art. 151 § 3 i 4 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2026 r. poz. 1245) nie stosuje się;
 - **2)** zawiesić stosowanie przepisu art. 133 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, przy zachowaniu w każdej dobie nieprzerwanego odpoczynku dobowego, o którym mowa w art. 132 § 1 tej ustawy.
 
-2. W przypadku, o którym mowa w ust. 1 pkt 2, pracodawca udziela pracownikowi czasu wolnego od pracy, odpowiadającego okresowi nieprzerwanego odpoczynku, o którym mowa w art. 133 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, niezwłocznie po ustaniu okoliczności uniemożliwiających korzystanie z odpoczynku tygodniowego, nie później niż w terminie 3 miesięcy od daty zawieszenia odpoczynku. Udzielenie czasu wolnego nie może spowodować obniżenia wynagrodzenia należnego pracownikowi za pełny miesięczny wymiar czasu pracy. Wymiar czasu wolnego może w takim przypadku obejmować mniejszą liczbę godzin, niż określona w art. 133 § 1 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, nie może być jednak krótszy niż 24 godziny.
+2. W przypadku, o którym mowa w ust. 1 pkt 2, pracodawca udziela pracownikowi czasu wolnego od pracy, odpowiadającego okresowi nieprzerwanego odpoczynku, o którym mowa w art. 133 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, niezwłocznie po ustaniu okoliczności uniemożliwiających korzystanie z odpoczynku tygodniowego, niepóźniej niż w terminie 3 miesięcy od daty zawieszenia odpoczynku. Udzielenie czasu wolnego nie może spowodować obniżenia wynagrodzenia należnego pracownikowi za pełny miesięczny wymiar czasu pracy. Wymiar czasu wolnego może w takim przypadku obejmować mniejszą liczbę godzin, niż określona w art. 133 § 1 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, nie może być jednak krótszy niż 24 godziny.
 
 **Art. 5c.** W związku z przeciwdziałaniem negatywnym skutkom powodzi przy wyliczaniu średniego miesięcznego kosztu utrzymania w domu pomocy społecznej, o którym mowa w art. 6 pkt 15 ustawy z dnia 12 marca 2004 r. o pomocy społecznej, nie uwzględnia się wydatków i kosztów, które zostały pokryte ze środków finansowych pochodzących z programów finansowanych z udziałem środków europejskich, programów krajowych lub dotacji celowych z budżetu państwa udzielonych na podstawie art. 115 ustawy z dnia 12 marca 2004 r. o pomocy społecznej.
 
@@ -145,9 +137,9 @@ source: pdf
 
 2. Zasiłek losowy jest przyznawany niezależnie od dochodów rodziny lub osoby samotnie gospodarującej, w rozumieniu ustawy z dnia 12 marca 2004 r. o pomocy społecznej, i nie podlega zwrotowi, z zastrzeżeniem ust. 8.
 
-3. Zasiłek losowy jest przyznawany na wniosek rodziców dziecka lub ucznia, jego opiekunów prawnych, rodziców zastępczych, osób prowadzących rodzinny dom dziecka, opiekunów faktycznych w rozumieniu ustawy z dnia 11 lutego 2016 r. o pomocy państwa w wychowywaniu dzieci (Dz. U. z 2024 r. poz. 1576 oraz z 2025 r. poz. 619) albo pełnoletniego ucznia albo na wniosek innej osoby za zgodą rodziców dziecka lub ucznia, opiekunów prawnych, rodziców zastępczych, osób prowadzących rodzinny dom dziecka, opiekunów faktycznych w rozumieniu ustawy z dnia 11 lutego 2016 r. o pomocy państwa w wychowywaniu dzieci albo pełnoletniego ucznia, złożony w terminie określonym w przepisach wydanych na podstawie art. 1 ust. 2 do wójta (burmistrza, prezydenta miasta) gminy, na terenie której wnioskodawca poniósł szkodę w wyniku powodzi, albo gminy sąsiadującej, na terenie której przebywa w wyniku przeprowadzenia ewakuacji albo konieczności opuszczenia zagrożonego miejsca zamieszkania.
+3. Zasiłek losowy jest przyznawany na wniosek rodziców dziecka lub ucznia, jego opiekunów prawnych, rodziców zastępczych, osób prowadzących rodzinny dom dziecka, opiekunów faktycznych w rozumieniu ustawy z dnia 11 lutego 2016 r. o pomocy państwa w wychowywaniu dzieci (Dz. U. z 2026 r. poz. 508) albo pełnoletniego ucznia albo na wniosek innej osoby za zgodą rodziców dziecka lub ucznia, opiekunów prawnych, rodziców zastępczych, osób prowadzących rodzinny dom dziecka, opiekunów faktycznych w rozumieniu ustawy z dnia 11 lutego 2016 r. o pomocy państwa w wychowywaniu dzieci albo pełnoletniego ucznia, złożony w terminie określonym w przepisach wydanych na podstawie art. 1 ust. 2 do wójta (burmistrza, prezydenta miasta) gminy, na terenie której wnioskodawca poniósł szkodę w wyniku powodzi, albo gminy sąsiadującej, na terenie której przebywa w wyniku przeprowadzenia ewakuacji albo konieczności opuszczenia zagrożonego miejsca zamieszkania.
 
-4. Decyzję o przyznaniu zasiłku losowego wydaje wójt (burmistrz, prezydent miasta), o którym mowa w ust. 3, niezwłocznie, nie później jednak niż w terminie 2 dni od dnia wpłynięcia wniosku do organu.
+4. Decyzję o przyznaniu zasiłku losowego wydaje wójt (burmistrz, prezydent miasta), o którym mowa w ust. 3, niezwłocznie, niepóźniej jednak niż w terminie 2 dni od dnia wpłynięcia wniosku do organu.
 
 5. Wójt (burmistrz, prezydent miasta) może upoważnić, w formie pisemnej, każdego pracownika urzędu gminy oraz gminnej jednostki organizacyjnej do wydawania decyzji, o których mowa w ust. 4, oraz do wypłaty zasiłku.
 
@@ -155,29 +147,13 @@ source: pdf
 
 7. Zasiłek losowy jest wypłacany przez wójta (burmistrza, prezydenta miasta), o którym mowa w ust. 3, niezwłocznie.
 
-8. Organ wypłacający zasiłek losowy po jego wypłacie dokonuje weryfikacji prawdziwości danych zawartych we wniosku, o którym mowa w ust. 3. Jeżeli w wyniku weryfikacji ustalono, że rodzina lub osoba samotnie gospodarująca, w rozumieniu ustawy z dnia 12 marca 2004 r. o pomocy społecznej, która otrzymała zasiłek losowy, nie poniosły szkody w wyniku wystąpienia powodzi, organ wypłacający zasiłek losowy wydaje decyzję o jego zwrocie, określając termin zwrotu nie krótszy niż 7 dni. Do zwrotu zasiłku losowego stosuje się przepisy o postępowaniu egzekucyjnym w administracji w zakresie egzekucji obowiązków o charakterze pieniężnym.
+8. Organ wypłacający zasiłek losowy po jego wypłacie dokonuje weryfikacji prawdziwości danych zawartych we wniosku, o którym mowa w ust. 3. Jeżeli w wyniku weryfikacji ustalono, że rodzina lub osoba samotnie gospodarująca, w rozumieniu ustawy z dnia 12 marca 2004 r. o pomocy społecznej, która otrzymała zasiłek losowy, nie poniosły szkody w wyniku wystąpienia powodzi, organ wypłacający zasiłek losowy wydaje decyzję o jego zwrocie, określając termin zwrotu niekrótszy niż 7 dni. Do zwrotu zasiłku losowego stosuje się przepisy o postępowaniu egzekucyjnym w administracji w zakresie egzekucji obowiązków o charakterze pieniężnym.
 
 9. Minister właściwy do spraw oświaty i wychowania określi, w drodze rozporządzenia, tryb wypłaty i szczegółowy tryb zwrotu zasiłku losowego oraz wzór formularza wniosku, o którym mowa w ust. 3, uwzględniając konieczność uzyskania danych niezbędnych do identyfikacji rodziny lub osób, którym ma być przyznany zasiłek losowy, oraz potrzebę określenia treści oświadczenia, o którym mowa w ust. 6, a także mając na względzie zapewnienie sprawnego i terminowego wypłacania zasiłku losowego poszkodowanym oraz skuteczności zwrotu nienależnie uzyskanego zasiłku losowego.
 
 10. Przyznawanie i wypłacanie zasiłku losowego należy do zadań zleconych z zakresu administracji rządowej realizowanych przez gminę.
 
-**Art. 5e.**
-
-1. W przypadku zamknięcia żłobka, klubu dziecięcego, przedszkola, szkoły lub innej placówki, do których uczęszcza dziecko, albo niemożności sprawowania opieki przez nianię lub dziennego opiekuna na terenie gmin wskazanych w przepisach wydanych na podstawie art. 1 ust. 2 z powodu powodzi, ubezpieczonemu zwolnionemu od wykonywania pracy z powodu konieczności osobistego sprawowania opieki nad dzieckiem legitymującym się orzeczeniem o znacznym lub umiarkowanym stopniu niepełnosprawności do ukończenia 18 lat albo dzieckiem z orzeczeniem o niepełnosprawności lub orzeczeniem o potrzebie kształcenia specjalnego lub orzeczeniem o potrzebie zajęć rewalidacyjno-wychowawczych przysługuje dodatkowy zasiłek opiekuńczy.
-
-2. W przypadku zamknięcia szkoły, specjalnego ośrodka szkolno-wychowawczego, specjalnego ośrodka wychowawczego, młodzieżowego ośrodka socjoterapii, ośrodka rewalidacyjno-wychowawczego, ośrodka wsparcia, warsztatu terapii zajęciowej lub innej placówki pobytu dziennego o podobnym charakterze na terenie gmin wskazanych w przepisach wydanych na podstawie art. 1 ust. 2, do których uczęszcza dorosła osoba niepełnosprawna lub zagrożona niedostosowaniem społecznym, z powodu powodzi, ubezpieczonemu zwolnionemu od wykonywania pracy z powodu konieczności osobistego sprawowania opieki nad dorosłą osobą niepełnosprawną lub zagrożoną niedostosowaniem społecznym przysługuje dodatkowy zasiłek opiekuńczy.
-
-3. W przypadku zamknięcia żłobka, klubu dziecięcego, przedszkola, szkoły lub innej placówki, do których uczęszcza dziecko, albo niemożności sprawowania opieki przez nianię lub dziennego opiekuna z powodu powodzi na terenie gmin wskazanych w przepisach wydanych na podstawie art. 1 ust. 2, ubezpieczonemu zwolnionemu od wykonywania pracy z powodu konieczności osobistego sprawowania opieki nad dzieckiem, o którym mowa w art. 32 ust. 1 pkt 1 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa (Dz. U. z 2025 r. poz. 501 i 1083), przysługuje dodatkowy zasiłek opiekuńczy.
-
-4. Zasiłki, o których mowa w ust. 1–3, przysługują również funkcjonariuszom służb wymienionych w ustawie z dnia 18 lutego 1994 r. o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Straży Marszałkowskiej, Służby Ochrony Państwa, Państwowej Straży Pożarnej, Służby Celno-Skarbowej i Służby Więziennej oraz ich rodzin (Dz. U. z 2024 r. poz. 1121, 1243, 1562 i 1871), w trybie i na zasadach określonych w ustawie z dnia 6 kwietnia 1990 r. o Policji (Dz. U. z 2025 r. poz. 636 i 718), ustawie z dnia 12 października 1990 r. o Straży Granicznej (Dz. U. z 2025 r. poz. 914), ustawie z dnia 24 sierpnia 1991 r. o Państwowej Straży Pożarnej (Dz. U. z 2024 r. poz. 1443, 1473, 1717, 1871 i 1907 oraz z 2025 r. poz. 718), ustawie z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (Dz. U. z 2025 r. poz. 902), ustawie z dnia 9 czerwca 2006 r. o służbie funkcjonariuszy Służby Kontrwywiadu Wojskowego oraz Służby Wywiadu Wojskowego (Dz. U. z 2025 r. poz. 694 i
-
-- **718)** , ustawie z dnia 9 czerwca 2006 r. o Centralnym Biurze Antykorupcyjnym (Dz. U. z 2025 r. poz. 712 i 718), ustawie z dnia 9 kwietnia 2010 r. o Służbie Więziennej (Dz. U. z 2024 r. poz. 1869 i 1871 oraz z 2025 r. poz. 179, 240, 718 i 820), ustawie z dnia 8 grudnia 2017 r. o Służbie Ochrony Państwa (Dz. U. z 2025 r. poz. 34, z 2024 r. poz. 1871 oraz z 2025 r. poz. 179 i 718), ustawie z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej (Dz. U. z 2025 r. poz. 1131) oraz ustawie z dnia 26 stycznia 2018 r. o Straży Marszałkowskiej (Dz. U. z 2025 r. poz. 607 i 718).
-
-5. Dodatkowy zasiłek opiekuńczy przysługuje przez okres zamknięcia z powodu powodzi placówki, o której mowa w ust. 1–3, lub przez okres niemożności sprawowania opieki z powodu powodzi przez nianię lub dziennego opiekuna, jeżeli dziecko albo dorosła osoba niepełnosprawna lub zagrożona niedostosowaniem społecznym nie uczęszcza do innej placówki.
-
-6. Dodatkowy zasiłek opiekuńczy jest przyznawany w trybie i na zasadach określonych w ustawie z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa i nie wlicza się do okresu, o którym mowa w art. 33 ust. 1 tej ustawy. Za okres pobierania dodatkowego zasiłku opiekuńczego, zasiłek, o którym mowa w art. 32 ust. 1 tej ustawy, nie przysługuje.
-
-7. Dokumentem niezbędnym do przyznania i wypłaty dodatkowego zasiłku opiekuńczego jest, złożone w postaci papierowej lub elektronicznej, oświadczenie zawierające:
+**Art. 5e.** [1. W przypadku zamknięcia żłobka, klubu dziecięcego, przedszkola, szkoły lub innej placówki, do których uczęszcza dziecko, albo niemożności sprawowania opieki przez nianię lub dziennego opiekuna na terenie gmin wskazanych w przepisach wydanych na podstawie art. 1 ust. 2 z powodu powodzi, ubezpieczonemu zwolnionemu od wykonywania pracy z powodu konieczności osobistego sprawowania opieki nad dzieckiem legitymującym się orzeczeniem o znacznym lub umiarkowanym stopniu niepełnosprawności do ukończenia 18 lat albo dzieckiem z orzeczeniem o niepełnosprawności lub orzeczeniem o potrzebie kształcenia specjalnego lub orzeczeniem o potrzebie zajęć rewalidacyjno-wychowawczych przysługuje dodatkowy zasiłek opiekuńczy.] <1. W przypadku zamknięcia żłobka, klubu dziecięcego, punktu opieki dziennej, przedszkola, oddziału przedszkolnego w szkole podstawowej, innej formy wychowania przedszkolnego, szkoły lub innej placówki, do których uczęszcza dziecko, albo niemożności sprawowania opieki przez nianię na terenie gmin wskazanych w przepisach wydanych na podstawie art. 1 ust. 2 z powodu powodzi, ubezpieczonemu zwolnionemu od wykonywania pracy z powodu konieczności osobistego sprawowania opieki nad dzieckiem legitymującym się orzeczeniem o znacznym lub umiarkowanym stopniu niepełnosprawności do ukończenia 18 lat albo dzieckiem z orzeczeniem o niepełnosprawności lub orzeczeniem o potrzebie kształcenia specjalnego lub orzeczeniem o potrzebie zajęć rewalidacyjno-wychowawczych przysługuje dodatkowy zasiłek opiekuńczy.> 2. W przypadku zamknięcia szkoły, specjalnego ośrodka szkolno-wychowawczego, specjalnego ośrodka wychowawczego, młodzieżowego ośrodka socjoterapii, ośrodka rewalidacyjno-wychowawczego, ośrodka wsparcia, warsztatu terapii zajęciowej lub innej placówki pobytu dziennego o podobnym charakterze na terenie gmin wskazanych w przepisach wydanych na podstawie art. 1 ust. 2, do których uczęszcza dorosła osoba niepełnosprawna lub zagrożona niedostosowaniem społecznym, z powodu powodzi, ubezpieczonemu zwolnionemu od wykonywania pracy z powodu konieczności osobistego sprawowania opieki nad dorosłą osobą niepełnosprawną lub zagrożoną niedostosowaniem społecznym przysługuje dodatkowy zasiłek opiekuńczy. [3. W przypadku zamknięcia żłobka, klubu dziecięcego, przedszkola, szkoły lub innej placówki, do których uczęszcza dziecko, albo niemożności sprawowania opieki przez nianię lub dziennego opiekuna z powodu powodzi na terenie gmin wskazanych w przepisach wydanych na podstawie art. 1 ust. 2, ubezpieczonemu zwolnionemu od wykonywania pracy z powodu konieczności osobistego sprawowania opieki nad dzieckiem, o którym mowa w art. 32 ust. 1 pkt 1 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa (Dz. U. z 2026 r. poz. 854 i 1123), przysługuje dodatkowy zasiłek opiekuńczy.] <3. W przypadku zamknięcia żłobka, klubu dziecięcego, punktu opieki dziennej, przedszkola, oddziału przedszkolnego w szkole podstawowej, innej formy wychowania przedszkolnego, szkoły lub innej placówki, do których uczęszcza dziecko, albo niemożności sprawowania opieki przez nianię z powodu powodzi na terenie gmin wskazanych w przepisach wydanych na podstawie art. 1 ust. 2, ubezpieczonemu zwolnionemu od wykonywania pracy z powodu konieczności osobistego sprawowania opieki nad dzieckiem, o którym mowa w art. 32 ust. 1 pkt 1 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa (Dz. U. z 2026 r. poz. 854 i 1123), przysługuje dodatkowy zasiłek opiekuńczy.> 4. Zasiłki, o których mowa w ust. 1–3, przysługują również funkcjonariuszom służb wymienionych w ustawie z dnia 18 lutego 1994 r. o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Straży Marszałkowskiej, Służby Ochrony Państwa, Państwowej Straży Pożarnej, Służby Celno-Skarbowej i Służby Więziennej oraz ich rodzin (Dz. U. z 2026 r. poz. 505), w trybie i na zasadach określonych w ustawie z dnia 6 kwietnia 1990 r. o Policji (Dz. U. z 2025 r. poz. 636, z późn. zm. ), ustawie z dnia 12 października 1990 r. o Straży Granicznej (Dz. U. z 2026 r. poz. 367, 646, 815, 821, 864 i 1123), ustawie z dnia 24 sierpnia 1991 r. o Państwowej Straży Pożarnej (Dz. U. z 2025 r. poz. 1312 i 1366 oraz z 2026 r. poz. 252, 646, 821 i 1123), ustawie z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (Dz. U. z 2026 r. poz. 937, 1003 i 1123), ustawie z dnia 9 czerwca 2006 r. o służbie funkcjonariuszy Służby Kontrwywiadu Wojskowego oraz Służby Wywiadu Wojskowego (Dz. U. z 2025 r. poz. 694, 718 i 1366 oraz z 2026 r. poz. 1123), ustawie z dnia 9 czerwca 2006 r. o Centralnym Biurze Antykorupcyjnym (Dz. U. z 2025 r. poz. 712 i 718 oraz z 2026 r. poz. 1123), ustawie z dnia 9 kwietnia 2010 r. o Służbie Więziennej (Dz. U. z 2025 r. poz. 1750 i 1823 oraz z 2026 r. poz. 1123), ustawie z dnia 8 grudnia 2017 r. o Służbie Ochrony Państwa (Dz. U. z 2025 r. poz. 34, z późn. zm. ), ustawie z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej (Dz. U. z 2025 r. poz. 1131, z późn. zm. ) oraz ustawie z dnia 26 stycznia 2018 r. o Straży Marszałkowskiej (Dz. U. z 2025 r. poz. 607 i 718 oraz z 2026 r. poz. 1123). [5. Dodatkowy zasiłek opiekuńczy przysługuje przez okres zamknięcia z powodu powodzi placówki, o której mowa w ust. 1–3, lub przez okres niemożności sprawowania opieki z powodu powodzi przez nianię lub dziennego opiekuna, jeżeli dziecko albo dorosła osoba niepełnosprawna lub zagrożona niedostosowaniem społecznym nie uczęszcza do innej placówki.] <5. Dodatkowy zasiłek opiekuńczy przysługuje przez okres zamknięcia z powodu powodzi placówki, o której mowa w ust. 1–3, lub przez okres niemożności sprawowania opieki z powodu powodzi przez nianię, jeżeli dziecko albo dorosła osoba niepełnosprawna lub zagrożona niedostosowaniem społecznym nie uczęszcza do innej placówki.> 6. Dodatkowy zasiłek opiekuńczy jest przyznawany w trybie i na zasadach określonych w ustawie z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa i nie wlicza się do okresu, o którym mowa w art. 33 ust. 1 tej ustawy. Za okres pobierania dodatkowego zasiłku opiekuńczego, zasiłek, o którym mowa w art. 32 ust. 1 tej ustawy, nie przysługuje. 7. Dokumentem niezbędnym do przyznania i wypłaty dodatkowego zasiłku opiekuńczego jest, złożone w postaci papierowej lub elektronicznej, oświadczenie zawierające:
 
 - **1)** dane osoby, która ubiega się o dodatkowy zasiłek opiekuńczy:
     - **a)** imię i nazwisko,
@@ -203,25 +179,11 @@ source: pdf
 
 8. Oświadczenie, o którym mowa w ust. 7, składa się pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń.
 
-9. Do oświadczenia, o którym mowa w ust. 7, złożonego do Zakładu Ubezpieczeń Społecznych w postaci elektronicznej stosuje się art. 47c, art. 71ab i art. 71ac ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2025 r. poz. 350, z późn. zm. ).
+9. Do oświadczenia, o którym mowa w ust. 7, złożonego do Zakładu Ubezpieczeń Społecznych w postaci elektronicznej stosuje się art. 47c, art. 71ab i art. 71ac ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2026 r. poz. 199, 252, 426, 473, 507 i 734).
 
 10. Okresów pobierania zasiłków, o których mowa w ust. 1–3, nie wlicza się do okresów, o których mowa odpowiednio w art. 121b ust. 3, art. 125b ust. 3, art. 105b ust. 3, art. 136b ust. 3, art. 96b ust. 3, art. 102b ust. 3, art. 60c ust. 3, art. 194 ust. 3, art. 233 ust. 2 oraz art. 87 ust. 3 ustaw wymienionych w ust. 4.
 
-**Art. 5f.**
-
-1. W przypadku zamknięcia żłobka, klubu dziecięcego, przedszkola, szkoły lub innej placówki, do których uczęszcza dziecko, albo niemożności sprawowania opieki przez nianię lub dziennego opiekuna na terenie gminy wskazanej w przepisach wydanych na podstawie art. 1 ust. 2 z powodu powodzi osobie, o której mowa w art. 7 ust. 1 i 2 oraz art. 16 ust. 1 i 2 ustawy z dnia 20 grudnia 1990 r. o ubezpieczeniu społecznym rolników (Dz. U. z 2025 r. poz. 197, 620, 621 i 1160), przysługuje zasiłek opiekuńczy z powodu konieczności osobistego sprawowania opieki nad dzieckiem legitymującym się orzeczeniem o znacznym lub umiarkowanym stopniu niepełnosprawności do ukończenia 18 lat albo dzieckiem z orzeczeniem o niepełnosprawności lub orzeczeniem o potrzebie kształcenia specjalnego lub orzeczeniem o potrzebie zajęć rewalidacyjno-wychowawczych albo osobą dorosłą posiadającą orzeczenie o potrzebie kształcenia specjalnego lub orzeczenie o potrzebie zajęć rewalidacyjno-wychowawczych.
-
-2. W przypadku zamknięcia żłobka, klubu dziecięcego, przedszkola, szkoły lub innej placówki, do których uczęszcza dziecko, albo niemożności sprawowania opieki przez nianię lub dziennego opiekuna na terenie gminy wskazanej w przepisach wydanych na podstawie art. 1 ust. 2 z powodu powodzi, osobie, o której mowa w art. 7 ust. 1 i 2 oraz art. 16 ust. 1 i 2 ustawy z dnia 20 grudnia 1990 r. o ubezpieczeniu społecznym rolników, przysługuje zasiłek opiekuńczy z powodu konieczności osobistego sprawowania opieki nad dzieckiem, o którym mowa w art. 32 ust. 1 pkt 1 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa.
-
-3. Zasiłek opiekuńczy, o którym mowa w ust. 1 i 2, przysługuje przez okres zamknięcia z powodu powodzi placówki, o której mowa w ust. 1 i 2, lub przez okres niemożności sprawowania opieki z powodu powodzi przez nianię lub dziennego opiekuna, jeżeli dziecko nie uczęszcza do innej placówki.
-
-4. Zasiłek opiekuńczy, o którym mowa w ust. 1 i 2, za każdy dzień wynosi 1/30 kwoty emerytury podstawowej w rozumieniu art. 6 pkt 7 ustawy z dnia 20 grudnia 1990 r. o ubezpieczeniu społecznym rolników.
-
-5. Do przyznawania i wypłaty zasiłku opiekuńczego, o którym mowa w ust. 1 i 2, stosuje się odpowiednio przepisy ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa.
-
-6. Zasiłek opiekuńczy, o którym mowa w ust. 1 i 2, jest finansowany z budżetu państwa za pośrednictwem Kasy Rolniczego Ubezpieczenia Społecznego.
-
-7. Do zasiłku opiekuńczego, o którym mowa w ust. 1 i 2, nie stosuje się art. 29 ust. 13, 15 i 16 oraz art. 52 ust. 2 pkt 2 lit. b ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych.
+**Art. 5f.** [1. W przypadku zamknięcia żłobka, klubu dziecięcego, przedszkola, szkoły lub innej placówki, do których uczęszcza dziecko, albo niemożności sprawowania opieki przez nianię lub dziennego opiekuna na terenie gminy wskazanej w przepisach wydanych na podstawie art. 1 ust. 2 z powodu powodzi osobie, o której mowa w art. 7 ust. 1 i 2 oraz art. 16 ust. 1 i 2 ustawy z dnia 20 grudnia 1990 r. o ubezpieczeniu społecznym rolników (Dz. U. z 2025 r. poz. 1770), przysługuje zasiłek opiekuńczy z powodu konieczności osobistego sprawowania opieki nad dzieckiem legitymującym się orzeczeniem o znacznym lub umiarkowanym stopniu niepełnosprawności do ukończenia 18 lat albo dzieckiem z orzeczeniem o niepełnosprawności lub orzeczeniem o potrzebie kształcenia specjalnego lub orzeczeniem o potrzebie zajęć rewalidacyjno-wychowawczych albo osobą dorosłą posiadającą orzeczenie o potrzebie kształcenia specjalnego lub orzeczenie o potrzebie zajęć rewalidacyjno-wychowawczych.] <1. W przypadku zamknięcia żłobka, klubu dziecięcego, punktu opieki dziennej, przedszkola, oddziału przedszkolnego w szkole podstawowej, innej formy wychowania przedszkolnego, szkoły lub innej placówki, do których uczęszcza dziecko, albo niemożności sprawowania opieki przez nianię na terenie gminy wskazanej w przepisach wydanych na podstawie art. 1 ust. 2 z powodu powodzi, osobie, o której mowa w art. 7 ust. 1 i 2 oraz art. 16 ust. 1 i 2 ustawy z dnia 20 grudnia 1990 r. o ubezpieczeniu społecznym rolników (Dz. U. z 2025 r. poz. 1770), przysługuje zasiłek opiekuńczy z powodu konieczności osobistego sprawowania opieki nad dzieckiem legitymującym się orzeczeniem o znacznym lub umiarkowanym stopniu niepełnosprawności do ukończenia 18 lat albo dzieckiem z orzeczeniem o niepełnosprawności lub orzeczeniem o potrzebie kształcenia specjalnego lub orzeczeniem o potrzebie zajęć rewalidacyjno-wychowawczych albo osobą dorosłą posiadającą orzeczenie o potrzebie kształcenia specjalnego lub orzeczenie o potrzebie zajęć rewalidacyjno-wychowawczych. o ubezpieczeniu społecznym rolników, przysługuje zasiłek opiekuńczy z powodu konieczności osobistego sprawowania opieki nad dzieckiem, o którym mowa w art. 32 ust. 1 pkt 1 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa.] <2. W przypadku zamknięcia żłobka, klubu dziecięcego, punktu opieki dziennej, przedszkola, oddziału przedszkolnego w szkole podstawowej, innej formy wychowania przedszkolnego, szkoły lub innej placówki, do których uczęszcza dziecko, albo niemożności sprawowania opieki przez nianię na terenie gminy wskazanej w przepisach wydanych na podstawie art. 1 ust. 2 z powodu powodzi, osobie, o której mowa w art. 7 ust. 1 i 2 oraz art. 16 ust. 1 i 2 ustawy z dnia 20 grudnia 1990 r. o ubezpieczeniu społecznym rolników, przysługuje zasiłek opiekuńczy z powodu konieczności osobistego sprawowania opieki nad dzieckiem, o którym mowa w art. 32 ust. 1 pkt 1 ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa.> [3. Zasiłek opiekuńczy, o którym mowa w ust. 1 i 2, przysługuje przez okres zamknięcia z powodu powodzi placówki, o której mowa w ust. 1 i 2, lub przez okres niemożności sprawowania opieki z powodu powodzi przez nianię lub dziennego opiekuna, jeżeli dziecko nie uczęszcza do innej placówki.] <3. Zasiłek opiekuńczy, o którym mowa w ust. 1 i 2, przysługuje przez okres zamknięcia z powodu powodzi placówki, o której mowa w ust. 1 i 2, lub przez okres niemożności sprawowania opieki z powodu powodzi przez nianię, jeżeli dziecko nie uczęszcza do innej placówki.> 4. Zasiłek opiekuńczy, o którym mowa w ust. 1 i 2, za każdy dzień wynosi 1/30 kwoty emerytury podstawowej w rozumieniu art. 6 pkt 7 ustawy z dnia 20 grudnia 1990 r. o ubezpieczeniu społecznym rolników. 5. Do przyznawania i wypłaty zasiłku opiekuńczego, o którym mowa w ust. 1 i 2, stosuje się odpowiednio przepisy ustawy z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa. 6. Zasiłek opiekuńczy, o którym mowa w ust. 1 i 2, jest finansowany z budżetu państwa za pośrednictwem Kasy Rolniczego Ubezpieczenia Społecznego. 7. Do zasiłku opiekuńczego, o którym mowa w ust. 1 i 2, nie stosuje się art. 29 ust. 13, 15 i 16 oraz art. 52 ust. 2 pkt 2 lit. b ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych.
 
 **Art. 5g.**
 
@@ -231,7 +193,7 @@ source: pdf
 
 **Art. 6.**
 
-1. W okresie wskazanym w przepisach wydanych na podstawie art. 1 ust. 2 do zbywania na rzecz poszkodowanych będących osobami fizycznymi nieruchomości stanowiących własność Skarbu Państwa albo jednostek samorządu terytorialnego, przeznaczonych na cele mieszkaniowe w miejscowym planie zagospodarowania przestrzennego lub dla których została wydana decyzja o warunkach zabudowy i ustalająca przeznaczenie nieruchomości na cele mieszkaniowe, zgodnie z przepisami o planowaniu i zagospodarowaniu przestrzennym, stosuje się odpowiednio przepis art. 37 ust. 3 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2024 r. poz. 1145, 1222, 1717 i 1881 oraz z 2025 r. poz. 1077 i 1080).
+1. W okresie wskazanym w przepisach wydanych na podstawie art. 1 ust. 2 do zbywania na rzecz poszkodowanych będących osobami fizycznymi nieruchomości stanowiących własność Skarbu Państwa albo jednostek samorządu terytorialnego, przeznaczonych na cele mieszkaniowe w miejscowym planie zagospodarowania przestrzennego lub dla których została wydana decyzja o warunkach zabudowy i ustalająca przeznaczenie nieruchomości na cele mieszkaniowe, zgodnie z przepisami o planowaniu i zagospodarowaniu przestrzennym, stosuje się odpowiednio przepis art. 37 ust. 3 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2026 r. poz. 399, 875 i 912).
 
 2. W okresie wskazanym w przepisach wydanych na podstawie art. 1 ust. 2 w przypadku budowy urządzeń infrastruktury technicznej nie stosuje się przepisów działu III rozdziału 7 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami.
 
@@ -288,9 +250,9 @@ source: pdf
 
 10b. Do udzielania ulg w spłacie należności, o których mowa w ust. 10a, stosuje się odpowiednio przepisy art. 56, art. 57 i art. 58 ust. 2–4 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych.
 
-10c. Dysponent Funduszu Gwarantowanych Świadczeń Pracowniczych może przeprowadzać u marszałka województwa i w podległym mu wojewódzkim urzędzie pracy kontrole w zakresie określonym w art. 39a ustawy z dnia 13 lipca 2006 r. o ochronie roszczeń pracowniczych w razie niewypłacalności pracodawcy (Dz. U. z 2025 r. poz. 433 i 620).
+10c. Dysponent Funduszu Gwarantowanych Świadczeń Pracowniczych może przeprowadzać u marszałka województwa i w podległym mu wojewódzkim urzędzie pracy kontrole w zakresie określonym w art. 39a ustawy z dnia 13 lipca 2006 r. o ochronie roszczeń pracowniczych w razie niewypłacalności pracodawcy (Dz. U. z 2026 r. poz. 186 i 1206).
 
-10d. Marszałek województwa oraz upoważnione przez niego osoby przetwarzają dane osobowe pracodawców zawarte we wniosku, o którym mowa w ust. 6, i dane osobowe pracowników, o których mowa w ust. 1, w zakresie wynikającym z ust. 7. Przetwarzanie danych osobowych może następować w systemie teleinformatycznym, o którym mowa w art. 26 ust. 1 pkt 1 i 7 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia (Dz. U. poz. 620), zwanej dalej „ustawą o rynku pracy”.
+10d. Marszałek województwa oraz upoważnione przez niego osoby przetwarzają dane osobowe pracodawców zawarte we wniosku, o którym mowa w ust. 6, i dane osobowe pracowników, o których mowa w ust. 1, w zakresie wynikającym z ust. 7. Przetwarzanie danych osobowych może następować w systemie teleinformatycznym, o którym mowa w art. 26 ust. 1 pkt 1 i 7 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia (Dz. U. poz. 620, z późn. zm. ), zwanej dalej „ustawą o rynku pracy”.
 
 11. Minister właściwy do spraw pracy określi, w drodze rozporządzenia, wzór wniosku, o którym mowa w ust. 6, oraz wykazu, o którym mowa w ust. 7, uwzględniając konieczność uproszczenia postępowania.
 
@@ -304,21 +266,21 @@ source: pdf
 - **2)** o odmowie przyznania zwrotu kosztów, o których mowa w art. 7a ust. 6,
 - **3)** o zwrocie wypłaconego zwrotu kosztów, o których mowa w art. 7a ust. 6, w całości lub w części – marszałek województwa wydaje decyzję.
 
-3. Marszałek województwa nie dochodzi zwrotu kosztów, o których mowa w art. 7a ust. 6, jeżeli kwota podlegająca zwrotowi nie przekracza najniższych kosztów doręczenia w obrocie krajowym przesyłki poleconej za potwierdzeniem odbioru przez operatora wyznaczonego w rozumieniu art. 3 pkt 13 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2025 r. poz. 366 i 820), zwanego dalej „operatorem wyznaczonym”. Kwota ta jest zaliczana w koszty Funduszu Gwarantowanych Świadczeń Pracowniczych.
+3. Marszałek województwa nie dochodzi zwrotu kosztów, o których mowa w art. 7a ust. 6, jeżeli kwota podlegająca zwrotowi nie przekracza najniższych kosztów doręczenia w obrocie krajowym przesyłki poleconej za potwierdzeniem odbioru przez operatora wyznaczonego w rozumieniu art. 3 pkt 13 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2026 r. poz. 558), zwanego dalej „operatorem wyznaczonym”. Kwota ta jest zaliczana w koszty Funduszu Gwarantowanych Świadczeń Pracowniczych.
 
 4. Od decyzji, o których mowa w ust. 2, przysługuje odwołanie do samorządowego kolegium odwoławczego.
 
 **Art. 7c.**
 
-1. Zadania określone w art. 7a ust. 6, 9a, 9c–10a, 10d i art. 7b ust. 1–3 marszałkowie województw realizują przy pomocy wojewódzkich urzędów pracy.
+1. Zadania określone w art. 7a ust. 6, 9a, 9c–10a, 10d i art. 7b ust. 1– 3 marszałkowie województw realizują przy pomocy wojewódzkich urzędów pracy.
 
-2. Marszałek województwa może, na piśmie utrwalonym w postaci papierowej lub elektronicznej, upoważnić dyrektora wojewódzkiego urzędu pracy oraz na jego wniosek zastępcę dyrektora wojewódzkiego urzędu pracy lub innego pracownika tego urzędu do realizacji w imieniu marszałka województwa zadań określonych w art. 7a ust. 6, 9a, 9c–10a, 10d i art. 7b ust. 1–3, w tym do wydawania decyzji i postanowień w trybie ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572 oraz z 2025 r. poz. 769).
+2. Marszałek województwa może, na piśmie utrwalonym w postaci papierowej lub elektronicznej, upoważnić dyrektora wojewódzkiego urzędu pracy oraz na jego wniosek zastępcę dyrektora wojewódzkiego urzędu pracy lub innego pracownika tego urzędu do realizacji w imieniu marszałka województwa zadań określonych w art. 7a ust. 6, 9a, 9c–10a, 10d i art. 7b ust. 1–3, w tym do wydawania decyzji i postanowień w trybie ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).
 
 **Art. 8.**
 
 1. Faktyczna niemożność świadczenia pracy w związku z powodzią stanowi podstawę usprawiedliwienia nieobecności pracownika w pracy.
 
-2. Za czas usprawiedliwionej nieobecności w pracy z przyczyny, o której mowa w ust. 1, pracownikowi przysługuje prawo do odpowiedniej części minimalnego wynagrodzenia za pracę, ustalanego na podstawie odrębnych przepisów, przez okres nie dłuższy niż 10 dni roboczych wynikających z rozkładu czasu pracy pracownika.
+2. Za czas usprawiedliwionej nieobecności w pracy z przyczyny, o której mowa w ust. 1, pracownikowi przysługuje prawo do odpowiedniej części minimalnego wynagrodzenia za pracę, ustalanego na podstawie odrębnych przepisów, przez okres niedłuższy niż 10 dni roboczych wynikających z rozkładu czasu pracy pracownika.
 
 3. Przepis ust. 2 nie ma zastosowania do pracowników, których uprawnienie do wynagrodzenia za czas usprawiedliwionej nieobecności w pracy z powodu powodzi lub do innej formy rekompensaty utraconego wynagrodzenia z tego tytułu wynika z odrębnych przepisów.
 
@@ -330,15 +292,15 @@ source: pdf
 
 6. Przepisy ust. 1–5 stosuje się odpowiednio do osób wykonujących pracę na podstawie stosunku służbowego.
 
-**Art. 8a.** Pracodawca jest obowiązany do udzielenia na żądanie pracownika zamieszkującego na terenie obszaru wskazanego w przepisach wydanych na podstawie art. 1 ust. 2 w okresie wskazanym w tych przepisach w ramach przysługującego pracownikowi urlopu wypoczynkowego nie więcej niż 8 dni urlopu wypoczynkowego, w terminie wskazanym przez pracownika. Pracownik zgłasza żądanie udzielenia urlopu najpóźniej w dniu rozpoczęcia urlopu. W takim przypadku art. 167 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy nie stosuje się.
+**Art. 8a.** Pracodawca jest obowiązany do udzielenia na żądanie pracownika zamieszkującego na terenie obszaru wskazanego w przepisach wydanych na podstawie art. 1 ust. 2 w okresie wskazanym w tych przepisach w ramach przysługującego pracownikowi urlopu wypoczynkowego niewięcej niż 8 dni urlopu wypoczynkowego, w terminie wskazanym przez pracownika. Pracownik zgłasza żądanie udzielenia urlopu najpóźniej w dniu rozpoczęcia urlopu. W takim przypadku art. 167 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy nie stosuje się.
 
-**Art. 8b.** Pracownikowi zamieszkującemu na terenie obszaru wskazanego w przepisach wydanych na podstawie art. 1 ust. 2 w okresie wskazanym w tych przepisach można udzielić urlopu wypoczynkowego w dniu pracy w wymiarze godzinowym odpowiadającym części dobowego wymiaru czasu pracy. Urlop taki może być udzielony w wymiarze nie wyższym niż 5 dni.
+**Art. 8b.** Pracownikowi zamieszkującemu na terenie obszaru wskazanego w przepisach wydanych na podstawie art. 1 ust. 2 w okresie wskazanym w tych przepisach można udzielić urlopu wypoczynkowego w dniu pracy w wymiarze godzinowym odpowiadającym części dobowego wymiaru czasu pracy. Urlop taki może być udzielony w wymiarze niewyższym niż 5 dni.
 
 **Art. 8c.**
 
-1. Pracownik zamieszkujący na terenie obszaru wskazanego w przepisach wydanych na podstawie art. 1 ust. 2 w okresie wskazanym w tych przepisach może złożyć pracodawcy wniosek w postaci papierowej lub elektronicznej o obniżenie jego wymiaru czasu pracy do wymiaru nie niższego niż połowa pełnego wymiaru czasu pracy. Pracodawca jest obowiązany do uwzględnienia wniosku pracownika, chyba że nie jest to możliwe ze względu na organizację pracy lub rodzaj pracy wykonywanej przez pracownika. O przyczynie odmowy uwzględnienia wniosku pracodawca informuje pracownika w postaci papierowej lub elektronicznej w terminie 2 dni roboczych od dnia złożenia wniosku przez pracownika.
+1. Pracownik zamieszkujący na terenie obszaru wskazanego w przepisach wydanych na podstawie art. 1 ust. 2 w okresie wskazanym w tych przepisach może złożyć pracodawcy wniosek w postaci papierowej lub elektronicznej o obniżenie jego wymiaru czasu pracy do wymiaru nieniższego niż połowa pełnego wymiaru czasu pracy. Pracodawca jest obowiązany do uwzględnienia wniosku pracownika, chyba że nie jest to możliwe ze względu na organizację pracy lub rodzaj pracy wykonywanej przez pracownika. O przyczynie odmowy uwzględnienia wniosku pracodawca informuje pracownika w postaci papierowej lub elektronicznej w terminie 2 dni roboczych od dnia złożenia wniosku przez pracownika.
 
-2. Wniosek, o którym mowa w ust. 1, składa się na 2 dni przed dniem rozpoczęcia wykonywania pracy w obniżonym wymiarze czasu pracy. Jeżeli wniosek został złożony bez zachowania terminu, pracodawca obniża wymiar czasu pracy nie później niż z upływem 2 dni od dnia złożenia wniosku.
+2. Wniosek, o którym mowa w ust. 1, składa się na 2 dni przed dniem rozpoczęcia wykonywania pracy w obniżonym wymiarze czasu pracy. Jeżeli wniosek został złożony bez zachowania terminu, pracodawca obniża wymiar czasu pracy niepóźniej niż z upływem 2 dni od dnia złożenia wniosku.
 
 **Art. 8d.**
 
@@ -355,11 +317,11 @@ source: pdf
 
 1. W przypadku pracowników zamieszkałych na terenie obszaru wskazanego w przepisach wydanych na podstawie art. 1 ust. 2 w okresie wskazanym w tych przepisach zawiesza się wykonywanie obowiązków wynikających z przepisów art. 229 § 2 zdanie pierwsze, § 4a w zakresie badań okresowych i § 5 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
 
-2. Po zakończeniu okresu wskazanego w przepisach wydanych na podstawie art. 1 ust. 2 pracodawca i pracownik są obowiązani do niezwłocznego podjęcia wykonywania zawieszonych obowiązków, o których mowa w ust. 1, i wykonania ich w terminie nie dłuższym niż 30 dni od dnia zakończenia tego okresu.
+2. Po zakończeniu okresu wskazanego w przepisach wydanych na podstawie art. 1 ust. 2 pracodawca i pracownik są obowiązani do niezwłocznego podjęcia wykonywania zawieszonych obowiązków, o których mowa w ust. 1, i wykonania ich w terminie niedłuższym niż 30 dni od dnia zakończenia tego okresu.
 
-3. W przypadku braku dostępu do lekarza uprawnionego do przeprowadzenia badania wstępnego lub kontrolnego badanie takie może przeprowadzić i wydać odpowiednie orzeczenie lekarskie inny lekarz. Orzeczenie lekarskie wydane przez innego lekarza traci moc po upływie 30 dni od dnia zakończenia okresu wskazanego w przepisach wydanych na podstawie art. 1 ust. 2. Lekarz ten może przeprowadzić badanie i wydać orzeczenie lekarskie w trybie określonym w art. 2 ust. 4 ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty (Dz. U. z 2024 r. poz. 1287 i 1897 oraz z 2025 r. poz. 619 i 769). Do orzeczenia lekarskiego wydanego przez innego lekarza stosuje się odpowiednio art. 2 pkt 6 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia (Dz. U. z 2025 r. poz. 302 i 779). Orzeczenie lekarskie wydane przez innego lekarza włącza się do akt osobowych pracownika.
+3. W przypadku braku dostępu do lekarza uprawnionego do przeprowadzenia badania wstępnego lub kontrolnego badanie takie może przeprowadzić i wydać odpowiednie orzeczenie lekarskie inny lekarz. Orzeczenie lekarskie wydane przez innego lekarza traci moc po upływie 30 dni od dnia zakończenia okresu wskazanego w przepisach wydanych na podstawie art. 1 ust. 2. Lekarz ten może przeprowadzić badanie i wydać orzeczenie lekarskie w trybie określonym w art. 2 ust. 4 ustawy z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty (Dz. U. z 2026 r. poz. 37, 203 i 791). Do orzeczenia lekarskiego wydanego przez innego lekarza stosuje się odpowiednio art. 2 pkt 6 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia (Dz. U. z 2026 r. poz. 208, 252, 791 i 1007). Orzeczenie lekarskie wydane przez innego lekarza włącza się do akt osobowych pracownika.
 
-4. Orzeczenia lekarskie wydane w ramach wstępnych, okresowych i kontrolnych badań lekarskich, których ważność upłynęła w okresie wskazanym w przepisach wydanych na podstawie art. 1 ust. 2, zachowują ważność, nie dłużej jednak niż do upływu 30 dni od dnia zakończenia tego okresu.
+4. Orzeczenia lekarskie wydane w ramach wstępnych, okresowych i kontrolnych badań lekarskich, których ważność upłynęła w okresie wskazanym w przepisach wydanych na podstawie art. 1 ust. 2, zachowują ważność, niedłużej jednak niż do upływu 30 dni od dnia zakończenia tego okresu.
 
 **Art. 8f.**
 
@@ -370,13 +332,11 @@ source: pdf
 - **3)** pracownika przenoszonego na stanowisko, o którym mowa w pkt 1 i 2;
 - **4)** ucznia odbywającego praktyczną naukę zawodu oraz studenta odbywającego praktykę studencką.
 
-2. W przypadku gdy termin przeprowadzenia szkolenia okresowego w dziedzinie bezpieczeństwa i higieny pracy przypada w okresie wskazanym w przepisach wydanych na podstawie art. 1 ust. 2 – termin ten wydłuża się do
-
-30. dnia od dnia zakończenia tego okresu.
+2. W przypadku gdy termin przeprowadzenia szkolenia okresowego w dziedzinie bezpieczeństwa i higieny pracy przypada w okresie wskazanym w przepisach wydanych na podstawie art. 1 ust. 2 – termin ten wydłuża się do 30. dnia od dnia zakończenia tego okresu.
 
 **Art. 8g.**
 
-1. W przypadku gdy w okresie wskazanym w przepisach wydanych na podstawie art. 1 ust. 2 upływa kadencja rady pracowników lub społecznego inspektora pracy, powołanych u pracodawców działających na terenie obszaru wskazanego w tych przepisach, i nie istnieją warunki do przeprowadzenia wyborów rady pracowników lub społecznego inspektora pracy, kadencja rady pracowników lub społecznego inspektora pracy ulega przedłużeniu do czasu przeprowadzenia wyborów na nową kadencję, jednak nie dłużej niż do 30. dnia od dnia zakończenia tego okresu.
+1. W przypadku gdy w okresie wskazanym w przepisach wydanych na podstawie art. 1 ust. 2 upływa kadencja rady pracowników lub społecznego inspektora pracy, powołanych u pracodawców działających na terenie obszaru wskazanego w tych przepisach, i nie istnieją warunki do przeprowadzenia wyborów rady pracowników lub społecznego inspektora pracy, kadencja rady pracowników lub społecznego inspektora pracy ulega przedłużeniu do czasu przeprowadzenia wyborów na nową kadencję, jednak niedłużej niż do 30. dnia od dnia zakończenia tego okresu.
 
 2. Przepis ust. 1 stosuje się odpowiednio do kadencji organów statutowych związku zawodowego, związku lub organizacji przedsiębiorców, związków pracodawców, ich federacji i konfederacji.
 
@@ -398,7 +358,7 @@ source: pdf
 - **2)** dane pracownika i jego kwalifikacje oraz dotychczasowe stanowisko pracy;
 - **3)** określenie nowego stanowiska pracy;
 - **4)** określenie daty, z jaką nastąpi przeniesienie, rozpoczęcie i zakończenie świadczenia pracy;
-- **5)** informacje o wynagrodzeniu, w wysokości nie niższej niż dotychczasowe;
+- **5)** informacje o wynagrodzeniu, w wysokości nieniższej niż dotychczasowe;
 - **6)** oświadczenie, że przeniesienie nie narusza ważnego interesu jednostki, która dotychczas zatrudniała pracownika;
 - **7)** wskazanie potrzeb jednostki przyjmującej uzasadniających przeniesienie;
 - **8)** określenie zasad odpowiedzialności jednostki, która dotychczas zatrudniała pracownika, i jednostki przyjmującej za zobowiązania wynikające ze stosunku pracy.
@@ -419,7 +379,7 @@ source: pdf
 
 1. W okresie wskazanym w przepisach wydanych na podstawie art. 1 ust. 2 na terenach gmin dotkniętych wystąpieniem powodzi w przypadku zawieszenia lub czasowego zamknięcia działalności ośrodków wsparcia dla osób z zaburzeniami psychicznymi, o których mowa w art. 51a ust. 1 ustawy z dnia 12 marca 2004 r. o pomocy społecznej, wojewoda przekazuje miesięczną kwotę dotacji z budżetu państwa na pokrycie bieżących kosztów ich prowadzenia.
 
-2. Wysokość miesięcznej kwoty dotacji z budżetu państwa na pokrycie bieżących kosztów prowadzenia środowiskowego domu samopomocy w sytuacji, o której mowa w ust. 1, jest obliczana jako iloczyn aktualnej liczby osób posiadających decyzje o skierowaniu do środowiskowego domu samopomocy, nie większej niż statutowa liczba miejsc w tym domu oraz średniej miesięcznej wojewódzkiej kwoty dotacji na jednego uczestnika, wyliczonej dla województwa zgodnie z art. 51c ust. 3 pkt 1 ustawy z dnia 12 marca 2004 r. o pomocy społecznej, z uwzględnieniem zwiększeń, o których mowa w art. 51c ust. 4 i 5 tej ustawy.
+2. Wysokość miesięcznej kwoty dotacji z budżetu państwa na pokrycie bieżących kosztów prowadzenia środowiskowego domu samopomocy w sytuacji, o której mowa w ust. 1, jest obliczana jako iloczyn aktualnej liczby osób posiadających decyzje o skierowaniu do środowiskowego domu samopomocy, niewiększej niż statutowa liczba miejsc w tym domu oraz średniej miesięcznej wojewódzkiej kwoty dotacji na jednego uczestnika, wyliczonej dla województwa zgodnie z art. 51c ust. 3 pkt 1 ustawy z dnia 12 marca 2004 r. o pomocy społecznej, z uwzględnieniem zwiększeń, o których mowa w art. 51c ust. 4 i 5 tej ustawy.
 
 3. Wysokość miesięcznej kwoty dotacji z budżetu państwa na pokrycie bieżących kosztów prowadzenia klubu samopomocy dla osób z zaburzeniami psychicznymi w sytuacji, o której mowa w ust. 1, jest obliczana jako iloczyn statutowej liczby miejsc w klubie oraz średniej miesięcznej wojewódzkiej kwoty dotacji na jednego uczestnika, wyliczonej dla województwa zgodnie z art. 51c ust. 3 pkt 2 ustawy z dnia 12 marca 2004 r. o pomocy społecznej, z uwzględnieniem zwiększenia, o którym mowa w art. 51c ust. 4 tej ustawy.
 
@@ -427,13 +387,15 @@ source: pdf
 
 - **1)** wszelkie dokumenty oraz zeznania świadków pozwalające na udowodnienie okresów zatrudnienia (ubezpieczenia) oraz czasowej niezdolności do pracy z powodu choroby, macierzyństwa lub sprawowania opieki;
 - **2)** wszelkie dokumenty pozwalające na udowodnienie wysokości ich podstawy wymiaru;
-- **3)** wszelkie dokumenty pozwalające na udowodnienie niepełnosprawności albo stopnia niepełnosprawności, a także wszelkie dokumenty pozwalające na ustalenie poziomu potrzeby wsparcia dla potrzeb świadczenia wspierającego, o którym mowa w ustawie z dnia 7 lipca 2023 r. o świadczeniu wspierającym (Dz. U. poz. 1429 i 2760 oraz z 2025 r. poz. 619).
+- **3)** wszelkie dokumenty pozwalające na udowodnienie niepełnosprawności albo stopnia niepełnosprawności, a także wszelkie dokumenty pozwalające na ustalenie poziomu potrzeby wsparcia dla potrzeb świadczenia wspierającego, o którym mowa w ustawie z dnia 7 lipca 2023 r. o świadczeniu wspierającym (Dz. U. z 2026 r. poz. 873).
 
 **Art. 9a.**
 
 1. W stosunku do stron postępowań, zamieszkujących lub mających siedzibę na obszarze wskazanym w przepisach wydanych na podstawie art. 1 ust. 2, będących poszkodowanymi, terminy dotyczące czynności stron w postępowaniach podatkowych, administracyjnych i sądowoadministracyjnych nie rozpoczynają się, a rozpoczęte ulegają zawieszeniu na okres wskazany w tych przepisach i odpowiednio rozpoczynają swój bieg albo po okresie zawieszenia biegną dalej po upływie 14 dni od daty wskazanej w tych przepisach.
 
-2. Przepisy ust. 1 stosuje się odpowiednio do kontroli podatkowej i kontroli celno-skarbowej.
+2. Przepisy ust. 1 stosuje się odpowiednio do kontroli podatkowej i kontroli celno-skarbowej. <3. W sprawach umorzenia zaległości podatkowych, odsetek za zwłokę lub opłaty prolongacyjnej przepisów art. 67a § 3 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa oraz art. 22 ust. 1a ustawy z dnia 1 października 2024 r. o dochodach jednostek samorządu terytorialnego (Dz. U. z 2026 r. poz. 1252) nie stosuje się, jeżeli termin określony w tych przepisach upływa w okresie wskazanym w przepisach wydanych na podstawie art. 1 ust. 2 oraz w okresie 14 dni od dnia jego zakończenia, a organ podatkowy, do którego złożono wniosek o umorzenie, lub organ, którego stanowisko jest wymagane do rozpatrzenia tego wniosku, ma siedzibę na obszarze wskazanym w przepisach wydanych na podstawie art. 1 ust. 2.
+
+4. W sprawach zastosowania zwolnień i ulg określonych w art. 12 ust. 1 pkt 3–7 i ust. 6 ustawy z dnia 15 listopada 1984 r. o podatku rolnym (Dz. U. z 2025 r. poz. 1344 oraz z 2026 r. poz. 875) przepisu art. 13d ust. 2a tej ustawy nie stosuje się, jeżeli termin określony w tym przepisie upływa w okresie wskazanym w przepisach wydanych na podstawie art. 1 ust. 2 oraz w okresie 14 dni od dnia jego zakończenia, a organ podatkowy, do którego złożono wniosek, ma siedzibę na obszarze wskazanym w przepisach wydanych na podstawie art. 1 ust. 2.
 
 **Art. 10.** Środki z zakładowego funduszu świadczeń socjalnych mogą być przeznaczone na cele związane z pomocą dla poszkodowanych zatrudnionych u pracodawcy, który utworzył fundusz, a także dla poszkodowanych zatrudnionych u innego pracodawcy w okresie wskazanym w przepisach wydanych na podstawie art. 1 ust. 2.
 
@@ -442,7 +404,7 @@ source: pdf
 1. Środki Państwowego Funduszu Rehabilitacji Osób Niepełnosprawnych mogą być przeznaczone na:
 
 - **1)** utrzymanie zagrożonych likwidacją na skutek powodzi miejsc pracy osób niepełnosprawnych;
-- **2)** odtworzenie zniszczonej lub utraconej na skutek powodzi infrastruktury i wyposażenia warsztatów terapii zajęciowej, zakładów aktywności zawodowej, przedsiębiorstw osób niepełnosprawnych prowadzących działalność gospodarczą, placówek służących rehabilitacji społecznej lub zawodowej realizujących zadania na podstawie art. 36 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2025 r. poz. 913), zwanej dalej „ustawą o rehabilitacji”, oraz wspomaganych społeczności mieszkaniowych finansowanych na podstawie art. 47 ust. 1 pkt 4 ustawy o rehabilitacji;
+- **2)** odtworzenie zniszczonej lub utraconej na skutek powodzi infrastruktury i wyposażenia warsztatów terapii zajęciowej, zakładów aktywności zawodowej, przedsiębiorstw osób niepełnosprawnych prowadzących działalność gospodarczą, placówek służących rehabilitacji społecznej lub zawodowej realizujących zadania na podstawie art. 36 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2026 r. poz. 884 i 1102), zwanej dalej „ustawą o rehabilitacji”, oraz wspomaganych społeczności mieszkaniowych finansowanych na podstawie art. 47 ust. 1 pkt 4 ustawy o rehabilitacji;
 - **3)** pomoc dla osób niepełnosprawnych na zakup sprzętu rehabilitacyjnego, środków pomocniczych i przedmiotów ortopedycznych utraconych lub zniszczonych na skutek powodzi;
 - **4)** usunięcie powstałych na skutek powodzi szkód w obrębie zlikwidowanych uprzednio barier technicznych i architektonicznych w związku z indywidualnymi potrzebami osób niepełnosprawnych (finansowanie remontów, readaptacja oraz zakup sprzętu);
 - **4a)** usunięcie powstałych na skutek powodzi szkód w obrębie zlikwidowanych uprzednio barier technicznych i architektonicznych w przedszkolach, szkołach i placówkach systemu oświaty (finansowanie remontów, readaptacja oraz zakup sprzętu);
@@ -452,7 +414,7 @@ source: pdf
 
 3. Minister właściwy do spraw zabezpieczenia społecznego określi, w drodze rozporządzenia, szczegółowe warunki i tryb przyznawania środków, o których mowa w ust. 1, uwzględniając konieczność uproszczenia postępowania.
 
-**Art. 11a.** Środki Funduszu Solidarnościowego mogą być przeznaczone na odtworzenie infrastruktury i wyposażenia w ramach zawartych umów, o których mowa w art. 13 ust. 9 i 12 ustawy z dnia 23 października 2018 r. o Funduszu Solidarnościowym (Dz. U. z 2024 r. poz. 1848). Przepis art. 12 ust. 2 ustawy z dnia 23 października 2018 r. o Funduszu Solidarnościowym stosuje się odpowiednio.
+**Art. 11a.** Środki Funduszu Solidarnościowego mogą być przeznaczone na odtworzenie infrastruktury i wyposażenia w ramach zawartych umów, o których mowa w art. 13 ust. 9 i 12 ustawy z dnia 23 października 2018 r. o Funduszu Solidarnościowym (Dz. U. z 2024 r. poz. 1848 oraz z 2026 r. poz. 986). Przepis art. 12 ust. 2 ustawy z dnia 23 października 2018 r. o Funduszu Solidarnościowym stosuje się odpowiednio.
 
 **Art. 12.**
 
@@ -497,7 +459,7 @@ source: pdf
 - **3)** (uchylony)
 - **4)** wystąpić o odroczenie, o którym mowa w art. 14 ust. 1 – są obowiązane odpowiednio złożyć wniosek albo wystąpić o zgodę do dysponenta Państwowego Funduszu Rehabilitacji Osób Niepełnosprawnych w terminie określonym w przepisach wydanych na podstawie art. 1 ust. 2.
 
-**Art. 16.** Za okresy określone w przepisach wydanych na podstawie art. 1 ust. 2, nie dłużej niż do dnia 31 grudnia roku, w którym wystąpiła powódź, refundacja, o której mowa w art. 25a ust. 1 ustawy o rehabilitacji, może być dokonywana w przypadku nieterminowego opłacenia składek podlegających refundacji, jeżeli uchybienie terminu płatności składek było skutkiem powodzi.
+**Art. 16.** Za okresy określone w przepisach wydanych na podstawie art. 1 ust. 2, niedłużej niż do dnia 31 grudnia roku, w którym wystąpiła powódź, refundacja, o której mowa w art. 25a ust. 1 ustawy o rehabilitacji, może być dokonywana w przypadku nieterminowego opłacenia składek podlegających refundacji, jeżeli uchybienie terminu płatności składek było skutkiem powodzi.
 
 **Art. 17.**
 
@@ -546,7 +508,7 @@ source: pdf
 
 **Art. 19.**
 
-1. Starosta, na wniosek poszkodowanego bezrobotnego, przyznaje prawo do świadczenia w wysokości zasiłku dla bezrobotnych, o której mowa w art. 224 ust. 1 pkt 1 ustawy o rynku pracy, finansowanego z Funduszu Pracy, za okres poprzedzający dzień zarejestrowania się poszkodowanego bezrobotnego w powiatowym urzędzie pracy, przypadający w okresie wskazanym w przepisach wydanych na podstawie art. 1 ust. 2, nie dłuższy jednak niż 30 dni, jeżeli opóźnienie w rejestracji było spowodowane powodzią, a poszkodowany bezrobotny spełnia warunki określone w art. 218 ustawy o rynku pracy.
+1. Starosta, na wniosek poszkodowanego bezrobotnego, przyznaje prawo do świadczenia w wysokości zasiłku dla bezrobotnych, o której mowa w art. 224 ust. 1 pkt 1 ustawy o rynku pracy, finansowanego z Funduszu Pracy, za okres poprzedzający dzień zarejestrowania się poszkodowanego bezrobotnego w powiatowym urzędzie pracy, przypadający w okresie wskazanym w przepisach wydanych na podstawie art. 1 ust. 2, niedłuższy jednak niż 30 dni, jeżeli opóźnienie w rejestracji było spowodowane powodzią, a poszkodowany bezrobotny spełnia warunki określone w art. 218 ustawy o rynku pracy.
 
 2. W przypadku gdy świadczenie, o którym mowa w ust. 1, przysługuje bezrobotnemu za okres krótszy niż 30 dni, jest wypłacane w kwocie 1/30 wysokości zasiłku dla bezrobotnych, o której mowa w art. 224 ust. 1 pkt 1 ustawy o rynku pracy, za każdy dzień przysługiwania.
 
@@ -558,15 +520,15 @@ source: pdf
 
 **Art. 20.**
 
-1. Starosta może, w trybie określonym dla prac interwencyjnych, o których mowa w przepisach ustawy o rynku pracy, biorąc pod uwagę zakres i skalę zniszczeń u pracodawcy spowodowanych powodzią oraz możliwości utrzymania przez pracodawcę miejsc pracy, dokonywać ze środków Funduszu Pracy zwrotu, przez okres do 12 miesięcy, poniesionych przez pracodawcę kosztów na wynagrodzenia, nagrody oraz składki na ubezpieczenia społeczne z tytułu zatrudnienia skierowanych bezrobotnych zamieszkałych na obszarze gmin lub miejscowości określonych w przepisach wydanych na podstawie art. 1 ust. 2, w wysokości nieprzekraczającej miesięcznie iloczynu dwukrotnego minimalnego wynagrodzenia za pracę i liczby zatrudnionych bezrobotnych w przeliczeniu na pełny wymiar czasu pracy, pod warunkiem że pracodawca nie zmniejszy w tym okresie liczby zatrudnionych pracowników w stosunku do stanu na dzień podpisania umowy o refundację – jednak nie dłużej niż do dnia 31 grudnia roku następującego po roku, w którym wystąpiła powódź.
+1. Starosta może, w trybie określonym dla prac interwencyjnych, o których mowa w przepisach ustawy o rynku pracy, biorąc pod uwagę zakres i skalę zniszczeń u pracodawcy spowodowanych powodzią oraz możliwości utrzymania przez pracodawcę miejsc pracy, dokonywać ze środków Funduszu Pracy zwrotu, przez okres do 12 miesięcy, poniesionych przez pracodawcę kosztów na wynagrodzenia, nagrody oraz składki na ubezpieczenia społeczne z tytułu zatrudnienia skierowanych bezrobotnych zamieszkałych na obszarze gmin lub miejscowości określonych w przepisach wydanych na podstawie art. 1 ust. 2, w wysokości nieprzekraczającej miesięcznie iloczynu dwukrotnego minimalnego wynagrodzenia za pracę i liczby zatrudnionych bezrobotnych w przeliczeniu na pełny wymiar czasu pracy, pod warunkiem że pracodawca nie zmniejszy w tym okresie liczby zatrudnionych pracowników w stosunku do stanu na dzień podpisania umowy o refundację – jednak niedłużej niż do dnia 31 grudnia roku następującego po roku, w którym wystąpiła powódź.
 
 2. W przypadku gdy pracodawca nie dotrzyma warunku, o którym mowa w ust. 1, pomoc podlega wstrzymaniu od miesiąca, w którym nastąpiło niedotrzymanie warunku, w wysokości stanowiącej iloczyn przyznanej refundacji na jedną osobę i liczby zwolnionych pracowników.
 
 **Art. 21.**
 
-1. Starosta może, w trybie określonym dla prac interwencyjnych, o których mowa w przepisach ustawy o rynku pracy, biorąc pod uwagę zakres i skalę zniszczeń u pracodawcy spowodowanych powodzią oraz możliwości utrzymania przez pracodawcę miejsc pracy, dokonywać ze środków Funduszu Pracy zwrotu, przez okres do 12 miesięcy, poniesionych przez pracodawcę, którego zakład został zniszczony na skutek powodzi, kosztów na wynagrodzenia, nagrody oraz składki na ubezpieczenia społeczne zatrudnianych pracowników, w wysokości nieprzekraczającej miesięcznie iloczynu dwukrotnego minimalnego wynagrodzenia za pracę i liczby zatrudnionych pracowników, w przeliczeniu na pełny wymiar czasu pracy, pod warunkiem że pracodawca nie zmniejszy w tym okresie liczby zatrudnionych pracowników w stosunku do stanu na dzień podpisania umowy o refundację – jednak nie dłużej niż do dnia 31 grudnia roku następującego po roku, w którym wystąpiła powódź. Przepis art. 20 ust. 2 stosuje się odpowiednio.
+1. Starosta może, w trybie określonym dla prac interwencyjnych, o których mowa w przepisach ustawy o rynku pracy, biorąc pod uwagę zakres i skalę zniszczeń u pracodawcy spowodowanych powodzią oraz możliwości utrzymania przez pracodawcę miejsc pracy, dokonywać ze środków Funduszu Pracy zwrotu, przez okres do 12 miesięcy, poniesionych przez pracodawcę, którego zakład został zniszczony na skutek powodzi, kosztów na wynagrodzenia, nagrody oraz składki na ubezpieczenia społeczne zatrudnianych pracowników, w wysokości nieprzekraczającej miesięcznie iloczynu dwukrotnego minimalnego wynagrodzenia za pracę i liczby zatrudnionych pracowników, w przeliczeniu na pełny wymiar czasu pracy, pod warunkiem że pracodawca nie zmniejszy w tym okresie liczby zatrudnionych pracowników w stosunku do stanu na dzień podpisania umowy o refundację – jednak niedłużej niż do dnia 31 grudnia roku następującego po roku, w którym wystąpiła powódź. Przepis art. 20 ust. 2 stosuje się odpowiednio.
 
-2. Starosta może zwracać organizatorowi robót publicznych, który przy pracach związanych z usuwaniem skutków powodzi zatrudnił skierowane poszkodowane osoby fizyczne, które osobiście i na własny rachunek prowadzą działalność w zakresie produkcji rolnej, w pozostającym w ich posiadaniu gospodarstwie rolnym obejmującym obszar użytków rolnych o powierzchni przekraczającej 2 ha przeliczeniowe lub prowadzące dział specjalny produkcji rolnej, o którym mowa w przepisach o ubezpieczeniu społecznym rolników, oraz ich małżonków i pełnoletnich domowników przez okres do 12 miesięcy, jednak nie dłużej niż do dnia 31 grudnia roku następującego po roku, w którym wystąpiła powódź, poniesione koszty na wynagrodzenia oraz składki na ubezpieczenia społeczne z tytułu zatrudnienia skierowanych osób w wysokości nieprzekraczającej miesięcznie iloczynu dwukrotnego minimalnego wynagrodzenia za pracę i liczby zatrudnionych skierowanych osób w przeliczeniu na pełny wymiar czasu pracy.
+2. Starosta może zwracać organizatorowi robót publicznych, który przy pracach związanych z usuwaniem skutków powodzi zatrudnił skierowane poszkodowane osoby fizyczne, które osobiście i na własny rachunek prowadzą działalność w zakresie produkcji rolnej, w pozostającym w ich posiadaniu gospodarstwie rolnym obejmującym obszar użytków rolnych o powierzchni przekraczającej 2 ha przeliczeniowe lub prowadzące dział specjalny produkcji rolnej, o którym mowa w przepisach o ubezpieczeniu społecznym rolników, oraz ich małżonków i pełnoletnich domowników przez okres do 12 miesięcy, jednak niedłużej niż do dnia 31 grudnia roku następującego po roku, w którym wystąpiła powódź, poniesione koszty na wynagrodzenia oraz składki na ubezpieczenia społeczne z tytułu zatrudnienia skierowanych osób w wysokości nieprzekraczającej miesięcznie iloczynu dwukrotnego minimalnego wynagrodzenia za pracę i liczby zatrudnionych skierowanych osób w przeliczeniu na pełny wymiar czasu pracy.
 
 3. Skierowanie do prac określonych w ust. 2 odbywa się pod warunkiem, że zniszczeniu na skutek powodzi uległo co najmniej 30 % gospodarstwa rolnego lub upraw działu specjalnego produkcji rolnej albo straty w hodowli prowadzonej w dziale specjalnym produkcji rolnej powstałe na skutek powodzi przekroczyły 30 % hodowanych zwierząt.
 
@@ -580,7 +542,7 @@ source: pdf
 
 1a. Środki Funduszu Pracy na finansowanie świadczeń, o których mowa w art. 19–21, są przyznawane samorządom powiatów przez ministra właściwego do spraw pracy na wniosek właściwego miejscowo starosty.
 
-1b. Środki Funduszu Pracy przyznane na finansowanie świadczeń, o których mowa w art. 19–21, w części niewykorzystanej do końca roku budżetowego, podlegają rozliczeniu i zwrotowi na rachunek bankowy dysponenta Funduszu Pracy w terminie miesiąca od dnia zakończenia okresu finansowania tych świadczeń, nie później niż do dnia 31 stycznia następnego roku.
+1b. Środki Funduszu Pracy przyznane na finansowanie świadczeń, o których mowa w art. 19–21, w części niewykorzystanej do końca roku budżetowego, podlegają rozliczeniu i zwrotowi na rachunek bankowy dysponenta Funduszu Pracy w terminie miesiąca od dnia zakończenia okresu finansowania tych świadczeń, niepóźniej niż do dnia 31 stycznia następnego roku.
 
 1c. Środki zwrócone przez podmioty korzystające ze świadczeń, o których mowa w art. 19–21, na rachunek bankowy samorządu powiatu, rozliczone przez powiatowy urząd pracy w danym miesiącu, podlegają zwrotowi na rachunek bankowy dysponenta Funduszu Pracy w terminie do 10. dnia następnego miesiąca.
 
@@ -592,9 +554,9 @@ source: pdf
 
 1a. Świadczenie interwencyjne może być przyznane również na wsparcie dalszego prowadzenia:
 
-- **1)** działalności pożytku publicznego w rozumieniu ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2024 r. poz. 1491, 1761 i 1940) przez organizacje pozarządowe w rozumieniu art. 3 ust. 2 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie lub podmioty, o których mowa w art. 3 ust. 3 tej ustawy,
-- **2)** działalności pożytku publicznego w rozumieniu ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie i innej działalności o charakterze odpłatnym w rozumieniu art. 2 pkt 2 ustawy z dnia 5 sierpnia 2022 r. o ekonomii społecznej (Dz. U. z 2025 r. poz. 806) przez podmioty ekonomii społecznej, o których mowa w art. 2 pkt 5 tej ustawy,
-- **3)** działalności rolniczej w rozumieniu art. 2 ust. 2 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2025 r. poz. 163, z późn. zm. ) przez rolników w rozumieniu art. 6 pkt 1 ustawy z dnia 20 grudnia 1990 r. o ubezpieczeniu społecznym rolników podlegających na podstawie tej ustawy ubezpieczeniu społecznemu rolników – poszkodowanych w wyniku wystąpienia powodzi, którzy prowadzili tę działalność i posiadali status płatnika składek w rozumieniu art. 4 pkt 2 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych na dzień wydania rozporządzenia, o którym mowa w art. 1 ust. 2.
+- **1)** działalności pożytku publicznego w rozumieniu ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2025 r. poz. 1338 oraz z 2026 r. poz. 1040) przez organizacje pozarządowe w rozumieniu art. 3 ust. 2 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie lub podmioty, o których mowa w art. 3 ust. 3 tej ustawy,
+- **2)** działalności pożytku publicznego w rozumieniu ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie i innej działalności o charakterze odpłatnym w rozumieniu art. 2 pkt 2 ustawy z dnia 5 sierpnia 2022 r. o ekonomii społecznej (Dz. U. z 2025 r. poz. 806 oraz z 2026 r. poz. 986) przez podmioty ekonomii społecznej, o których mowa w art. 2 pkt 5 tej ustawy,
+- **3)** działalności rolniczej w rozumieniu art. 2 ust. 2 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2026 r. poz. 592, 779, 846, 1079, 1098 i 1123) przez rolników w rozumieniu art. 6 pkt 1 ustawy z dnia 20 grudnia 1990 r. o ubezpieczeniu społecznym rolników podlegających na podstawie tej ustawy ubezpieczeniu społecznemu rolników – poszkodowanych w wyniku wystąpienia powodzi, którzy prowadzili tę działalność i posiadali status płatnika składek w rozumieniu art. 4 pkt 2 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych na dzień wydania rozporządzenia, o którym mowa w art. 1 ust. 2.
 
 2. Świadczenie interwencyjne może być przyznane wyłącznie przedsiębiorcy, o którym mowa w ust. 1, lub organizacji albo podmiotowi, albo rolnikowi, o których mowa w ust. 1a, którzy:
 
@@ -611,13 +573,12 @@ source: pdf
 - **1)** oznaczenie wnioskodawcy: imię i nazwisko lub nazwę skróconą, adres do korespondencji, numer identyfikacji podatkowej (NIP) oraz numer identyfikacyjny REGON, a jeżeli ich nie nadano – numer PESEL lub serię i numer dowodu osobistego albo paszportu;
 - **2)** wskazanie sposobu ustalenia wysokości świadczenia interwencyjnego, o którym mowa w art. 22c ust. 1;
 - **3)** wysokość średniomiesięcznego przychodu uzyskanego z prowadzenia działalności gospodarczej lub działalności, o której mowa w art. 22a ust. 1a pkt 1 i 2, w roku kalendarzowym poprzedzającym rok wydania rozporządzenia, o którym mowa w art. 1 ust. 2, w przypadku wyboru sposobu ustalania wysokości świadczenia interwencyjnego, o którym mowa w art. 22c ust. 1 pkt 2;
-- **4)** numer rachunku płatniczego przedsiębiorcy lub organizacji albo podmiotu, albo rolnika, o których mowa w art. 22a ust. 1a, prowadzonego w kraju lub wydanego w kraju instrumentu płatniczego w rozumieniu ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych (Dz. U. z 2025 r. poz. 611 i
-- **1069)** , na który ma być przekazane świadczenie interwencyjne;
+- **4)** numer rachunku płatniczego przedsiębiorcy lub organizacji albo podmiotu, albo rolnika, o których mowa w art. 22a ust. 1a, prowadzonego w kraju lub wydanego w kraju instrumentu płatniczego w rozumieniu ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych (Dz. U. z 2026 r. poz. 623, 875, 1074 i 1206), na który ma być przekazane świadczenie interwencyjne;
 - **5)** wysokość wnioskowanego świadczenia interwencyjnego.
 
 2. Do wniosku, o którym mowa w ust. 1, przedsiębiorca lub organizacja albo podmiot, albo rolnik, o których mowa w art. 22a ust. 1a, dołącza:
 
-- **1)** oszacowanie, o którym mowa w art. 43 ust. 4 pkt 2, 3 lub ust. 6 zdanie drugie, wraz z dokumentacją, na podstawie której zostało ono dokonane, albo zobowiązanie do przesłania tego oszacowania wraz z tą dokumentacją w terminie 10 miesięcy od dnia otrzymania świadczenia interwencyjnego, a w przypadku rolnika – protokół oszacowania szkód sporządzony przez komisję, o której mowa w art. 4 ust. 7 ustawy z dnia 9 maja 2008 r. o Agencji Restrukturyzacji i Modernizacji Rolnictwa (Dz. U. z 2023 r. poz. 1199 oraz z 2025 r. poz. 39, 321 i 620), na którym wojewoda potwierdził wystąpienie szkód, sporządzając adnotację na tym protokole, albo zobowiązanie do przesłania tego protokołu w terminie 5 miesięcy od dnia otrzymania świadczenia interwencyjnego;
+- **1)** oszacowanie, o którym mowa w art. 43 ust. 4 pkt 2, 3 lub ust. 6 zdanie drugie, wraz z dokumentacją, na podstawie której zostało ono dokonane, albo zobowiązanie do przesłania tego oszacowania wraz z tą dokumentacją w terminie 10 miesięcy od dnia otrzymania świadczenia interwencyjnego, a w przypadku rolnika – protokół oszacowania szkód sporządzony przez komisję, o której mowa w art. 4 ust. 7 ustawy z dnia 9 maja 2008 r. o Agencji Restrukturyzacji i Modernizacji Rolnictwa (Dz. U. z 2026 r. poz. 942), na którym wojewoda potwierdził wystąpienie szkód, sporządzając adnotację na tym protokole, albo zobowiązanie do przesłania tego protokołu w terminie 5 miesięcy od dnia otrzymania świadczenia interwencyjnego;
 - **2)** dokument potwierdzający zawarcie umowy ubezpieczenia przedsiębiorstwa lub składników majątkowych organizacji albo podmiotu, o których mowa w art. 22a ust. 1a pkt 1 i 2, albo gospodarstwa rolnego prowadzonego przez rolnika, o którym mowa w art. 22a ust. 1a pkt 3, służących do prowadzenia działalności, o której mowa w art. 22a ust. 1a, od następstw klęsk żywiołowych – jeżeli zawarł taką umowę, albo oświadczenie o niezawarciu takiej umowy;
 - **3)** oświadczenie o faktycznym miejscu prowadzenia działalności gospodarczej lub działalności, o której mowa w art. 22a ust. 1a;
 - **4)** oświadczenie o prowadzeniu działalności gospodarczej lub działalności, o której mowa w art. 22a ust. 1a, na dzień wydania rozporządzenia, o którym mowa w art. 1 ust. 2;
@@ -631,7 +592,7 @@ source: pdf
 
 **Art. 22c.**
 
-1. Świadczenie interwencyjne jest przyznawane w wysokości wskazanej przez przedsiębiorcę lub organizację albo podmiot, albo rolnika, o których mowa w art. 22a ust. 1a, we wniosku, o którym mowa w art. 22b ust. 1 – nie wyższej jednak niż wysokość szkody określonej w art. 22a ust. 2 pkt 1. Wysokość przyznanego świadczenia nie może także przekraczać wysokości ustalonej zgodnie ze sposobem wskazanym przez:
+1. Świadczenie interwencyjne jest przyznawane w wysokości wskazanej przez przedsiębiorcę lub organizację albo podmiot, albo rolnika, o których mowa w art. 22a ust. 1a, we wniosku, o którym mowa w art. 22b ust. 1 – niewyższej jednak niż wysokość szkody określonej w art. 22a ust. 2 pkt 1. Wysokość przyznanego świadczenia nie może także przekraczać wysokości ustalonej zgodnie ze sposobem wskazanym przez:
 
 - **1)** przedsiębiorcę lub organizację albo podmiot, albo rolnika, o których mowa w art. 22a ust. 1a, w tym wniosku, jako kwota stanowiąca iloczyn liczby ubezpieczonych zgłoszonych do dobrowolnych ubezpieczeń społecznych, obowiązkowych ubezpieczeń społecznych, wyłącznie ubezpieczenia zdrowotnego, na dzień złożenia wniosku, o którym mowa w art. 22b ust. 1, albo na dzień wydania rozporządzenia, o którym mowa w art. 1 ust. 2, w zależności od tego, która liczba jest mniejsza, oraz kwoty określonej w tym rozporządzeniu albo
 - **2)** przedsiębiorcę lub organizację albo podmiot, o których mowa w art. 22a ust. 1a pkt 1 i 2, w tym wniosku, jako kwota stanowiąca iloczyn wysokości średniomiesięcznego przychodu uzyskanego z prowadzenia działalności gospodarczej lub działalności, o której mowa w art. 22a ust. 1a pkt 1 i 2, w roku kalendarzowym poprzedzającym rok wydania rozporządzenia, o którym mowa w art. 1 ust. 2, oraz współczynnika określonego w tym rozporządzeniu przy uwzględnieniu rozmiarów skutków powodzi oraz sytuacji budżetu państwa.
@@ -711,7 +672,7 @@ source: pdf
 
 3. Nie wydaje się decyzji o zwrocie wypłaconego świadczenia interwencyjnego, jeżeli kwota podlegająca zwrotowi nie przekracza dziesięciokrotności kosztów upomnienia w postępowaniu egzekucyjnym w administracji.
 
-4. Od decyzji, o których mowa w ust. 2, przysługuje odwołanie do właściwego sądu w terminie i według zasad określonych w przepisach ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2024 r. poz. 1568 i 1841 oraz z 2025 r. poz. 620 i 1172) dla postępowań w sprawach z zakresu ubezpieczeń społecznych. Przepisy art. 83 ust. 5–7 i art. 83a ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych stosuje się odpowiednio.
+4. Od decyzji, o których mowa w ust. 2, przysługuje odwołanie do właściwego sądu w terminie i według zasad określonych w przepisach ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2026 r. poz. 468, 473, 830, 1003 i 1046) dla postępowań w sprawach z zakresu ubezpieczeń społecznych. Przepisy art. 83 ust. 5–7 i art. 83a ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych stosuje się odpowiednio.
 
 5. Zakład wraz z odwołaniem przekazuje do sądu akta sprawy w postaci wydruków z systemu teleinformatycznego. Wydruki zastępują dokumenty elektroniczne.
 
@@ -768,7 +729,7 @@ source: pdf
 
 8. Wysokość dotacji celowej, o której mowa w ust. 1, nie może przekraczać różnicy między wysokością poniesionej szkody a wysokością odszkodowania oraz wsparcia ze środków publicznych uzyskanego z innych źródeł na pokrycie poniesionej szkody.
 
-**Art. 22j.** W okresie i na obszarze wskazanych w przepisach wydanych na podstawie art. 1 ust. 2 uzupełnianie w stałych zbiornikach pojazdu kolejowego w rozumieniu art. 4 pkt 6 ustawy z dnia 28 marca 2003 r. o transporcie kolejowym (Dz. U. z 2024 r. poz. 697 i 731) paliwa niezbędnego do jego działania lub działania jego podzespołów może odbywać się poza stacją paliw ciekłych oraz stacją kontenerową w rozumieniu odpowiednio art. 3 pkt 10h i 10i ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2024 r. poz. 266, z późn. zm. ) bezpośrednio ze środka transportu paliw ciekłych w rozumieniu art. 3 pkt 10j ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne.
+**Art. 22j.** W okresie i na obszarze wskazanych w przepisach wydanych na podstawie art. 1 ust. 2 uzupełnianie w stałych zbiornikach pojazdu kolejowego w rozumieniu art. 4 pkt 6 ustawy z dnia 28 marca 2003 r. o transporcie kolejowym (Dz. U. z 2025 r. poz. 1234 oraz z 2026 r. poz. 41, 815 i 912) paliwa niezbędnego do jego działania lub działania jego podzespołów może odbywać się poza stacją paliw ciekłych oraz stacją kontenerową w rozumieniu odpowiednio art. 3 pkt 10h i 10i ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2026 r. poz. 43, 516, 607 i 900) bezpośrednio ze środka transportu paliw ciekłych w rozumieniu art. 3 pkt 10j ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne.
 
 **Art. 23.**
 
@@ -786,7 +747,7 @@ source: pdf
 
 4. Po dokonaniu wypłaty wynagrodzenia pracownikom, pracodawca przekazuje na rachunek bankowy Funduszu różnicę między kwotą otrzymaną z Funduszu a kwotą wypłaconą pracownikom w terminie nieprzekraczającym 30 dni od dnia otrzymania środków w ramach nieoprocentowanej pożyczki.
 
-5. Zwrot pożyczki, o której mowa w ust. 1, następuje w dowolnym terminie, jednak nie później niż do dnia 31 grudnia roku następującego po roku wystąpienia powodzi na rachunek bankowy Funduszu Gwarantowanych Świadczeń Pracowniczych. Termin pracodawca określa we wniosku, o którym mowa w ust. 3. Do zwrotu pożyczki stosuje się przepisy o postępowaniu egzekucyjnym w administracji w zakresie egzekucji obowiązków o charakterze pieniężnym.
+5. Zwrot pożyczki, o której mowa w ust. 1, następuje w dowolnym terminie, jednak niepóźniej niż do dnia 31 grudnia roku następującego po roku wystąpienia powodzi na rachunek bankowy Funduszu Gwarantowanych Świadczeń Pracowniczych. Termin pracodawca określa we wniosku, o którym mowa w ust. 3. Do zwrotu pożyczki stosuje się przepisy o postępowaniu egzekucyjnym w administracji w zakresie egzekucji obowiązków o charakterze pieniężnym.
 
 5a. Decyzję o zwrocie pożyczki w całości lub w części wydaje marszałek województwa.
 
@@ -853,7 +814,7 @@ source: pdf
 **Art. 24.** Zmiany kwot przychodów i kosztów lub dochodów i wydatków ujętych w planach finansowych Państwowego Funduszu Rehabilitacji Osób Niepełnosprawnych, Funduszu Pracy, Funduszu Gwarantowanych Świadczeń Pracowniczych, Funduszu Solidarnościowego oraz Funduszu Rozwoju Kultury Fizycznej w zakresie wynikającym z niniejszej ustawy, w roku, w którym wystąpiła powódź, dokonuje się zgodnie z art. 29 ust. 12 i 13 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych, z tym że nie jest wymagana opinia sejmowej komisji do spraw budżetu w przypadku zmian powodujących zwiększenie:
 
 - **1)** łącznych kwot przychodów i kosztów lub łącznych kwot dochodów i wydatków, lub
-- **2)** planowanych wydatków ponad planowane dochody, jednak nie więcej niż o wysokość środków pieniężnych z poprzednich okresów, pozostających w dyspozycji państwowego funduszu celowego.
+- **2)** planowanych wydatków ponad planowane dochody, jednak niewięcej niż o wysokość środków pieniężnych z poprzednich okresów, pozostających w dyspozycji państwowego funduszu celowego.
 
 **Art. 24a.**
 
@@ -867,7 +828,7 @@ source: pdf
 
 **Art. 24b.**
 
-1. Poszkodowanej osobie fizycznej, której przysługuje prawo własności, albo poszkodowanym osobom fizycznym, którym łącznie przysługuje całość udziałów w prawie własności lokalu w rozumieniu ustawy z dnia 24 czerwca 1994 r. o własności lokali (Dz. U. z 2021 r. poz. 1048 oraz z 2023 r. poz. 1688), będącego lokalem o przeznaczeniu innym niż mieszkalne z uwzględnieniem pomieszczeń przynależnych i położonego na terenie gminy lub miejscowości wskazanych w przepisach wydanych na podstawie art. 1 ust. 2, zwanym dalej „wynajmującym”, która bezpośrednio w wyniku wystąpienia powodzi poniosła szkodę polegającą na utracie, uszkodzeniu lub zniszczeniu lokalu, może być w związku z tą powodzią przyznane jednorazowo wsparcie z przeznaczeniem na cele określone w ust. 4, zwane dalej „świadczeniem lokalowym”, jeżeli w miesiącu kalendarzowym poprzedzającym miesiąc, w którym weszły w życie przepisy wydane na podstawie art. 1 ust. 2, lokal ten był na podstawie umowy najmu wynajęty w celu prowadzenia działalności gospodarczej przedsiębiorcy w rozumieniu art. 4 ust. 1 lub 2 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców.
+1. Poszkodowanej osobie fizycznej, której przysługuje prawo własności, albo poszkodowanym osobom fizycznym, którym łącznie przysługuje całość udziałów w prawie własności lokalu w rozumieniu ustawy z dnia 24 czerwca 1994 r. o własności lokali (Dz. U. z 2026 r. poz. 232), będącego lokalem o przeznaczeniu innym niż mieszkalne z uwzględnieniem pomieszczeń przynależnych i położonego na terenie gminy lub miejscowości wskazanych w przepisach wydanych na podstawie art. 1 ust. 2, zwanym dalej „wynajmującym”, która bezpośrednio w wyniku wystąpienia powodzi poniosła szkodę polegającą na utracie, uszkodzeniu lub zniszczeniu lokalu, może być w związku z tą powodzią przyznane jednorazowo wsparcie z przeznaczeniem na cele określone w ust. 4, zwane dalej „świadczeniem lokalowym”, jeżeli w miesiącu kalendarzowym poprzedzającym miesiąc, w którym weszły w życie przepisy wydane na podstawie art. 1 ust. 2, lokal ten był na podstawie umowy najmu wynajęty w celu prowadzenia działalności gospodarczej przedsiębiorcy w rozumieniu art. 4 ust. 1 lub 2 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców.
 
 2. Świadczenie lokalowe nie przysługuje:
 
@@ -875,7 +836,7 @@ source: pdf
 - **2)** wynajmującemu, któremu w odniesieniu do lokalu, o którym mowa w ust. 1, zostały już przyznane środki finansowe w ramach innego instrumentu wsparcia dla poszkodowanych z przeznaczeniem na remont lokalu lub usuwanie szkód w tym lokalu, w tym w postaci zasiłku celowego przyznawanego na podstawie art. 40 ust. 2 ustawy z dnia 12 marca 2004 r. o pomocy społecznej osobie albo rodzinie, która poniosła stratę w wyniku powodzi, z przeznaczeniem na remont, odbudowę budynku mieszkalnego, lokalu mieszkalnego, budynku gospodarczego, a także odtworzenie budynku lub lokalu mieszkalnego w innym miejscu lub o innych wymiarach, zakup budynku lub lokalu mieszkalnego albo budynku mieszkalnego wraz z gruntem, na którym jest posadowiony, albo zakup działki budowlanej albo najem budynku lub lokalu mieszkalnego;
 - **3)** w przypadku lokalu, o którym mowa w ust. 1, wynajętego przedsiębiorcy, o którym mowa w ust. 1, który przeznaczył pomoc, o której mowa w art. 41 ust. 2, na usuwanie szkód w tym lokalu.
 
-3. Świadczenie lokalowe może zostać przyznane wynajmującemu pod warunkiem wpłacenia w terminie ryczałtu od przychodów ewidencjonowanych, o którym mowa w art. 21 ust. 1 albo 1a ustawy z dnia 20 listopada 1998 r. o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne (Dz. U. z 2025 r. poz. 843):
+3. Świadczenie lokalowe może zostać przyznane wynajmującemu pod warunkiem wpłacenia w terminie ryczałtu od przychodów ewidencjonowanych, o którym mowa w art. 21 ust. 1 albo 1a ustawy z dnia 20 listopada 1998 r. o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne (Dz. U. z 2025 r. poz. 843 oraz z 2026 r. poz. 779 i 1098):
 
 - **1)** za miesiąc kalendarzowy poprzedzający miesiąc, w którym weszły w życie przepisy wydane na podstawie art. 1 ust. 2 – w przypadku ryczałtu, o którym mowa w art. 21 ust. 1 ustawy z dnia 20 listopada 1998 r. o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne, albo
 - **2)** za kwartał poprzedzający miesiąc, w którym weszły w życie przepisy wydane na podstawie art. 1 ust. 2 – w przypadku ryczałtu, o którym mowa w art. 21 ust. 1a ustawy z dnia 20 listopada 1998 r. o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne.
@@ -917,7 +878,7 @@ source: pdf
 
 **Art. 24d.**
 
-1. Świadczenie lokalowe jest przyznawane w wysokości wskazanej przez wynajmującego we wniosku, o której mowa w art. 24c ust. 2 pkt 7, nie wyższej jednak niż wysokość szkód określonych w oszacowaniu szkód, o którym mowa w art. 24c ust. 3 pkt 1, pomniejszona o wartość wypłaconego odszkodowania, o którym mowa w art. 24c ust. 2 pkt 8.
+1. Świadczenie lokalowe jest przyznawane w wysokości wskazanej przez wynajmującego we wniosku, o której mowa w art. 24c ust. 2 pkt 7, niewyższej jednak niż wysokość szkód określonych w oszacowaniu szkód, o którym mowa w art. 24c ust. 3 pkt 1, pomniejszona o wartość wypłaconego odszkodowania, o którym mowa w art. 24c ust. 2 pkt 8.
 
 2. Maksymalną wysokość przyznawanego świadczenia lokalowego określają przepisy wydane na podstawie art. 1 ust. 2, biorąc pod uwagę rozmiary skutków powodzi.
 
@@ -956,7 +917,7 @@ source: pdf
 
 3. Termin zwrotu świadczenia lokalowego lub jego części nie może być dłuższy niż 30 dni kalendarzowych, liczonych od dnia uprawomocnienia się decyzji Zakładu Ubezpieczeń Społecznych, o której mowa w ust. 2.
 
-4. Do świadczenia lokalowego przepisy art. 22e ust. 7–9 oraz art. 22g ust. 3–8 stosuje się odpowiednio.
+4. Do świadczenia lokalowego przepisy art. 22e ust. 7–9 oraz art. 22g ust. 3– 8 stosuje się odpowiednio.
 
 5. Do ustalenia obowiązków następców prawnych z tytułu nienależnie wypłaconego świadczenia lokalowego stosuje się odpowiednio przepis art. 22e ust. 6.
 
@@ -990,13 +951,13 @@ source: pdf
 
 2. Kredyt uzyskany na podstawie przepisów ustawy z dnia 8 lipca 1999 r. o dopłatach do oprocentowania kredytów bankowych udzielonych na usuwanie skutków powodzi nie może zostać przeznaczony na spłatę kredytu lub pożyczki udzielanej ze środków publicznych lub z dopłatami do oprocentowania ze środków publicznych.
 
-**Art. 26.** Na wniosek poszkodowanego, będącego kredytobiorcą w rozumieniu ustawy z dnia 30 listopada 1995 r. o pomocy państwa w spłacie niektórych kredytów mieszkaniowych, udzielaniu premii gwarancyjnych oraz refundacji bankom wypłaconych premii gwarancyjnych (Dz. U. z 2024 r. poz. 1774), którego mieszkanie (dom jednorodzinny) zostało uszkodzone lub zniszczone na skutek powodzi, bank zawiesza spłatę kredytu wraz z odsetkami, bez względu na wysokość dochodu jego gospodarstwa domowego, na okres wskazany we wniosku, jednak nie dłuższy niż rok. Wniosek składa się w terminie określonym w przepisach wydanych na podstawie art. 1 ust. 2.
+**Art. 26.** Na wniosek poszkodowanego, będącego kredytobiorcą w rozumieniu ustawy z dnia 30 listopada 1995 r. o pomocy państwa w spłacie niektórych kredytów mieszkaniowych, udzielaniu premii gwarancyjnych oraz refundacji bankom wypłaconych premii gwarancyjnych (Dz. U. z 2024 r. poz. 1774), którego mieszkanie (dom jednorodzinny) zostało uszkodzone lub zniszczone na skutek powodzi, bank zawiesza spłatę kredytu wraz z odsetkami, bez względu na wysokość dochodu jego gospodarstwa domowego, na okres wskazany we wniosku, jednak niedłuższy niż rok. Wniosek składa się w terminie określonym w przepisach wydanych na podstawie art. 1 ust. 2.
 
 **Art. 26a.**
 
 1. Poszkodowanemu:
 
-- **1)** będącemu kredytobiorcą w rozumieniu ustawy z dnia 9 października 2015 r. o wsparciu kredytobiorców, którzy zaciągnęli kredyt mieszkaniowy i znajdują się w trudnej sytuacji finansowej (Dz. U. z 2024 r. poz. 1385), zwanej dalej „ustawą o wsparciu kredytobiorców”, oraz
+- **1)** będącemu kredytobiorcą w rozumieniu ustawy z dnia 9 października 2015 r. o wsparciu kredytobiorców, którzy zaciągnęli kredyt mieszkaniowy i znajdują się w trudnej sytuacji finansowej (Dz. U. z 2024 r. poz. 1385 oraz z 2026 r. poz. 635 i 1206), zwanej dalej „ustawą o wsparciu kredytobiorców”, oraz
 - **2)** którego dom jednorodzinny lub lokal mieszkalny, których dotyczy kredyt mieszkaniowy w rozumieniu ustawy o wsparciu kredytobiorców, zostały uszkodzone lub zniszczone na skutek powodzi, oraz który utracił, chociażby czasowo, możliwość korzystania z tego domu lub jego części lub tego lokalu albo
 - **3)** który całkowicie utracił źródło dochodu w wyniku powodzi oraz był zatrudniony lub prowadził działalność gospodarczą na obszarze gminy lub miejscowości wskazanej w przepisach wydanych na podstawie art. 1 ust. 2 – może zostać udzielone, na jego wniosek, wsparcie finansowe, z tym że do tego wsparcia przepisów art. 3 ust. 1 i art. 4 ustawy o wsparciu kredytobiorców nie stosuje się.
 
@@ -1020,7 +981,7 @@ source: pdf
 
 8. W zakresie nieuregulowanym w ust. 1–7 przepisy ustawy o wsparciu kredytobiorców stosuje się odpowiednio.
 
-9. W przypadku gdy kredytem mieszkaniowym, o którym mowa w ust. 2, jest bezpieczny kredyt 2 %, o którym mowa w ustawie z dnia 1 października 2021 r. o rodzinnym kredycie mieszkaniowym i bezpiecznym kredycie 2 % (Dz. U. z 2024 r. poz. 1724 oraz z 2025 r. poz. 1077), spłatę zobowiązań poszkodowanego dokonywaną zgodnie z ust. 4 uznaje się za dokonaną zgodnie z harmonogramem spłat rat kapitałowo-odsetkowych tego kredytu.
+9. W przypadku gdy kredytem mieszkaniowym, o którym mowa w ust. 2, jest bezpieczny kredyt 2 %, o którym mowa w ustawie z dnia 1 października 2021 r. o rodzinnym kredycie mieszkaniowym i bezpiecznym kredycie 2 % (Dz. U. z 2024 r. poz. 1724, z 2025 r. poz. 1077 oraz z 2026 r. poz. 635), spłatę zobowiązań poszkodowanego dokonywaną zgodnie z ust. 4 uznaje się za dokonaną zgodnie z harmonogramem spłat rat kapitałowo-odsetkowych tego kredytu.
 
 **Art. 27.** Przepisów art. 3d i art. 3e ustawy z dnia 30 listopada 1995 r. o pomocy państwa w spłacie niektórych kredytów mieszkaniowych, udzielaniu premii gwarancyjnych oraz refundacji bankom wypłaconych premii gwarancyjnych nie stosuje się w okresie wskazanym w przepisach wydanych na podstawie art. 1 ust. 2 do poszkodowanych, którym przysługuje premia gwarancyjna z tytułu dokonania czynności, o których mowa w art. 3 ust. 1 pkt 11–12 tej ustawy, jeżeli przedmiotem czynności był odpowiednio lokal mieszkalny, dom jednorodzinny albo budynek mieszkalny, uszkodzony lub zniszczony na skutek powodzi. Wniosek o likwidację książeczki mieszkaniowej i wypłatę premii gwarancyjnej składa się w terminie wskazanym w przepisach wydanych na podstawie art. 1 ust. 2.
 
@@ -1039,7 +1000,7 @@ source: pdf
 
 **Art. 27c.**
 
-1. Do lokalu mieszkalnego utworzonego z wykorzystaniem finansowego wsparcia, o którym mowa w ustawie z dnia 8 grudnia 2006 r. o finansowym wsparciu niektórych przedsięwzięć mieszkaniowych (Dz. U. z 2024 r. poz. 304 oraz z 2025 r. poz. 680 i 1077), nie stosuje się przepisu art. 21 ust. 1 pkt 1 tej ustawy w zakresie zakazu zbycia tego lokalu, w przypadku gdy w ramach zamiany gmina przenosi na poszkodowanego własność takiego lokalu mieszkalnego z mieszkaniowego zasobu gminy oraz jednocześnie poszkodowany przenosi na rzecz gminy:
+1. Do lokalu mieszkalnego utworzonego z wykorzystaniem finansowego wsparcia, o którym mowa w ustawie z dnia 8 grudnia 2006 r. o finansowym wsparciu niektórych przedsięwzięć mieszkaniowych (Dz. U. z 2026 r. poz. 511 i 986), nie stosuje się przepisu art. 21 ust. 1 pkt 1 tej ustawy w zakresie zakazu zbycia tego lokalu, w przypadku gdy w ramach zamiany gmina przenosi na poszkodowanego własność takiego lokalu mieszkalnego z mieszkaniowego zasobu gminy oraz jednocześnie poszkodowany przenosi na rzecz gminy:
 
 - **1)** prawo własności lokalu mieszkalnego, o którym mowa w ust. 2 pkt 1 lit. a, wraz ze związanym z własnością tego lokalu udziałem w nieruchomości wspólnej;
 - **2)** prawo własności nieruchomości, na której znajduje się lub znajdował budynek mieszkalny, o którym mowa w ust. 2 pkt 1 lit. a.
@@ -1047,7 +1008,7 @@ source: pdf
 2. Zamiana, o której mowa w ust. 1, może nastąpić w przypadku łącznego spełnienia następujących warunków:
 
 - **1)** lokal mieszkalny jest zbywany przez gminę na rzecz poszkodowanego, który łącznie spełnia następujące warunki:
-    - **a)** w wyniku powodzi, o której mowa w art. 1 ust. 2, utracił możliwość zamieszkiwania w należącym do niego, w tym także na zasadach współwłasności, lokalu mieszkalnym lub budynku mieszkalnym jednorodzinnym, w stosunku do którego została wydana decyzja, o której mowa w art. 66–68 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2025 r. poz. 418 i 1080),
+    - **a)** w wyniku powodzi, o której mowa w art. 1 ust. 2, utracił możliwość zamieszkiwania w należącym do niego, w tym także na zasadach współwłasności, lokalu mieszkalnym lub budynku mieszkalnym jednorodzinnym, w stosunku do którego została wydana decyzja, o której mowa w art. 66–68 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2026 r. poz. 524, 605, 646 i 1161),
     - **b)** nie jest właścicielem lub współwłaścicielem lokalu mieszkalnego lub budynku mieszkalnego jednorodzinnego innego niż lokal lub budynek, o którym mowa w lit. a,
     - **c)** po dniu wystąpienia powodzi, o której mowa w art. 1 ust. 2, nie dokonał zbycia prawa własności lokalu mieszkalnego lub budynku mieszkalnego jednorodzinnego, lub spółdzielczego własnościowego prawa do lokalu mieszkalnego lub budynku mieszkalnego jednorodzinnego;
 
@@ -1061,7 +1022,7 @@ source: pdf
 - **1)** większą od powierzchni użytkowej lokalu lub budynku mieszkalnego, o którym mowa w ust. 2 pkt 1 lit. a – zamiany dokonuje się po dokonaniu przez poszkodowanego na rzecz gminy dopłaty w kwocie stanowiącej wartość rynkową różnicy powierzchni tych lokali;
 - **2)** mniejszą od powierzchni użytkowej lokalu lub budynku mieszkalnego, o którym mowa w ust. 2 pkt 1 lit. a – zamiany dokonuje się bez dopłat.
 
-5. W przypadku, o którym mowa w ust. 4 pkt 1, przepisu art. 68 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami nie stosuje się, a środki uzyskane z dopłaty gmina przekazuje na rachunek Funduszu Dopłat, o którym mowa w art. 5 ust. 1 ustawy z dnia 5 grudnia 2002 r. o dopłatach do oprocentowania kredytów mieszkaniowych o stałej stopie procentowej (Dz. U. z 2025 r. poz. 1224), w terminie 30 dni od dnia ich otrzymania.
+5. W przypadku, o którym mowa w ust. 4 pkt 1, przepisu art. 68 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami nie stosuje się, a środki uzyskane z dopłaty gmina przekazuje na rachunek Funduszu Dopłat, o którym mowa w art. 5 ust. 1 ustawy z dnia 5 grudnia 2002 r. o dopłatach do oprocentowania kredytów mieszkaniowych o stałej stopie procentowej (Dz. U. z 2025 r. poz. 1224 oraz z 2026 r. poz. 635), w terminie 30 dni od dnia ich otrzymania.
 
 6. W przypadku gdy w wyniku powodzi poszkodowany utracił możliwość zamieszkiwania w lokalu mieszkalnym lub budynku mieszkalnym jednorodzinnym, do którego posiadał spółdzielcze własnościowe prawo do lokalu, lub udział w takim prawie i w stosunku do którego została wydana decyzja, o której mowa w art. 66–68 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, przepisy ust. 1–3 stosuje się odpowiednio.
 
@@ -1074,10 +1035,10 @@ source: pdf
 3. Finansowego wsparcia na pokrycie kosztów przedsięwzięcia, o którym mowa w art. 3 ust. 1 pkt 3 ustawy z dnia 8 grudnia 2006 r. o finansowym wsparciu niektórych przedsięwzięć mieszkaniowych, udziela się również:
 
 - **1)** gminie albo jednoosobowej spółce gminnej, jako beneficjentowi wsparcia, w przypadku przedsięwzięcia polegającego na remoncie lokalu mieszkalnego stanowiącego mieszkaniowy zasób gminy, zajmowanego przez lokatora na podstawie obowiązującej umowy najmu w wysokości:
-    - **a)** 70 % kosztów przedsięwzięcia, w przypadku gdy beneficjent wsparcia uzyskał premię, o której mowa w art. 11g ust. 1 ustawy z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków (Dz. U. z 2024 r. poz. 1446, z późn. zm. ), z tytułu realizacji przedsięwzięcia remontowego w budynku, w którym znajduje się ten lokal mieszkalny, i realizuje to przedsięwzięcie łącznie z remontem tego lokalu,
+    - **a)** 70 % kosztów przedsięwzięcia, w przypadku gdy beneficjent wsparcia uzyskał premię, o której mowa w art. 11g ust. 1 ustawy z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków (Dz. U. z 2026 r. poz. 920), z tytułu realizacji przedsięwzięcia remontowego w budynku, w którym znajduje się ten lokal mieszkalny, i realizuje to przedsięwzięcie łącznie z remontem tego lokalu,
     - **b)** 100 % kosztów przedsięwzięcia, w przypadku gdy temu przedsięwzięciu remontowemu poddawany jest lokal mieszkalny inny niż spełniający warunki, o których mowa w lit. a,
 
-- **2)** gminie albo związkowi międzygminnemu, jako beneficjentowi wsparcia, w przypadku przedsięwzięcia polegającego na remoncie lokalu mieszkalnego stanowiącego własność inwestora innego niż gmina, utworzonego z wykorzystaniem finansowego wsparcia, o którym mowa w art. 5 ust. 1 ustawy z dnia 8 grudnia 2006 r. o finansowym wsparciu niektórych przedsięwzięć mieszkaniowych, finansowania zwrotnego, o którym mowa w rozdziale 2a ustawy z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa (Dz. U. z 2024 r. poz. 1440 i 1635 oraz z 2025 r. poz. 1077), lub ze środków zlikwidowanego Krajowego Funduszu Mieszkaniowego, zgodnie z art. 18 pkt 1 ustawy z dnia 26 października 1995 r. o niektórych formach popierania budownictwa mieszkaniowego (w brzmieniu z dnia 30 maja 2009 r., Dz. U. z 2004 r. poz. 2157), i zajmowanego przez lokatora na podstawie obowiązującej umowy najmu, w wysokości 70 % kosztów tego przedsięwzięcia – w przypadku gdy przedsięwzięcie to dotyczy usuwania szkód powstałych na skutek powodzi, a szkody dotyczące objętego nim lokalu oszacowano na poziomie uszkodzeń wynoszącym co najmniej 5 %.
+- **2)** gminie albo związkowi międzygminnemu, jako beneficjentowi wsparcia, w przypadku przedsięwzięcia polegającego na remoncie lokalu mieszkalnego stanowiącego własność inwestora innego niż gmina, utworzonego z wykorzystaniem finansowego wsparcia, o którym mowa w art. 5 ust. 1 ustawy z dnia 8 grudnia 2006 r. o finansowym wsparciu niektórych przedsięwzięć mieszkaniowych, finansowania zwrotnego, o którym mowa w rozdziale 2a ustawy z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa (Dz. U. z 2026 r. poz. 1242), lub ze środków zlikwidowanego Krajowego Funduszu Mieszkaniowego, zgodnie z art. 18 pkt 1 ustawy z dnia 26 października 1995 r. o niektórych formach popierania budownictwa mieszkaniowego (w brzmieniu z dnia 30 maja 2009 r., Dz. U. z 2004 r. poz. 2157), i zajmowanego przez lokatora na podstawie obowiązującej umowy najmu, w wysokości 70 % kosztów tego przedsięwzięcia – w przypadku gdy przedsięwzięcie to dotyczy usuwania szkód powstałych na skutek powodzi, a szkody dotyczące objętego nim lokalu oszacowano na poziomie uszkodzeń wynoszącym co najmniej 5 %.
 
 4. Finansowego wsparcia na zasadach określonych w ust. 1 i 3 udziela się, jeżeli wniosek o to wsparcie złożono w terminie określonym w przepisach wydanych na podstawie art. 1 ust. 2. W przypadku gdy w terminie określonym w przepisach wydanych na podstawie art. 1 ust. 2 dokonano aktualizacji złożonego do Banku Gospodarstwa Krajowego przed dniem rozpoczęcia tego terminu wniosku o finansowe wsparcie udzielane zgodnie z przepisami ustawy z dnia 8 grudnia 2006 r. o finansowym wsparciu niektórych przedsięwzięć mieszkaniowych, dostosowującej ten wniosek do zasad określonych w ust. 1, wniosek ten uznaje się za spełniający warunek, o którym mowa w zdaniu pierwszym.
 
@@ -1097,16 +1058,16 @@ source: pdf
 7. Do wniosku o udzielenie finansowego wsparcia zgodnie z zasadami określonymi w:
 
 - **1)** ust. 1 – beneficjent wsparcia dołącza oświadczenie o:
-    - **a)** zapewnieniu pierwszeństwa w dostępie do lokali mieszkalnych tworzonych w ramach przedsięwzięcia poszkodowanym będącym osobami fizycznymi,
-    - **b)** (uchylona);
+    - **a)** zapewnieniu pierwszeństwa w dostępie do lokali mieszkalnych tworzonych w ramach przedsięwzięcia poszkodowanym będącym osobami fizycznymi;
+    - **b)** (uchylona)
 
-- **2)** ust. 3 – beneficjent wsparcia dołącza:
+- **2)** ust. 3 – beneficjent wsparcia dołącza: o społecznych formach rozwoju mieszkalnictwa, lub ze środków zlikwidowanego Krajowego Funduszu Mieszkaniowego, zgodnie z art. 18 pkt 1 ustawy z dnia 26 października 1995 r. o niektórych formach popierania budownictwa mieszkaniowego (w brzmieniu z dnia 30 maja 2009 r., Dz. U. z 2004 r. poz. 2157) – co do których szkody oszacowano na poziomie uszkodzeń wynoszącym co najmniej 5 %.
     - **a)** oświadczenie beneficjenta lub inwestora o uszkodzeniu na skutek powodzi lokali mieszkalnych objętych przedsięwzięciem, na pokrycie kosztów którego udzielone ma zostać finansowe wsparcie,
-    - **b)** informację o łącznej liczbie i łącznej powierzchni użytkowej znajdujących się na terenie danej gminy i uszkodzonych na skutek powodzi lokali mieszkalnych: – stanowiących mieszkaniowy zasób gminy lub – będących własnością inwestora innego niż gmina i utworzonych z wykorzystaniem finansowego wsparcia, o którym mowa w art. 5 ust. 1 ustawy z dnia 8 grudnia 2006 r. o finansowym wsparciu niektórych przedsięwzięć mieszkaniowych, finansowania zwrotnego, o którym mowa w rozdziale 2a ustawy z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa, lub ze środków zlikwidowanego Krajowego Funduszu Mieszkaniowego, zgodnie z art. 18 pkt 1 ustawy z dnia 26 października 1995 r. o niektórych formach popierania budownictwa mieszkaniowego (w brzmieniu z dnia 30 maja 2009 r., Dz. U. z 2004 r. poz. 2157) – co do których szkody oszacowano na poziomie uszkodzeń wynoszącym co najmniej 5 %.
+    - **b)** informację o łącznej liczbie i łącznej powierzchni użytkowej znajdujących się na terenie danej gminy i uszkodzonych na skutek powodzi lokali mieszkalnych: – stanowiących mieszkaniowy zasób gminy lub – będących własnością inwestora innego niż gmina i utworzonych z wykorzystaniem finansowego wsparcia, o którym mowa w art. 5 ust. 1 ustawy z dnia 8 grudnia 2006 r. o finansowym wsparciu niektórych przedsięwzięć mieszkaniowych, finansowania zwrotnego, o którym mowa w rozdziale 2a ustawy z dnia 26 października 1995 r.
 
 8. W informacji, o której mowa w ust. 7 pkt 2 lit. b tiret drugie, nie uwzględnia się lokali mieszkalnych, których właściciel wyraził pisemną zgodę na przeprowadzenie ich remontu dotyczącego usunięcia szkód powstałych na skutek powodzi przez najemcę.
 
-9. W przypadku finansowego wsparcia udzielanego zgodnie z zasadami określonymi w ust. 1 i 3 nie stosuje się przepisów art. 8a ust. 1, art. 13 ust. 1, la, 4 i 8–11 oraz art. 17 ust. 3a ustawy z dnia 8 grudnia 2006 r. o finansowym wsparciu niektórych przedsięwzięć mieszkaniowych.
+9. W przypadku finansowego wsparcia udzielanego zgodnie z zasadami określonymi w ust. 1 i 3 nie stosuje się przepisów art. 8a ust. 1, art. 13 ust. 1, la, 4 i 8– 11 oraz art. 17 ust. 3a ustawy z dnia 8 grudnia 2006 r. o finansowym wsparciu niektórych przedsięwzięć mieszkaniowych.
 
 10. W przypadku finansowego wsparcia udzielanego zgodnie z zasadami określonymi:
 
@@ -1115,7 +1076,7 @@ source: pdf
 
 11. W przypadku finansowego wsparcia udzielanego zgodnie z zasadami określonymi w ust. 1 do kosztów przedsięwzięcia, o którym mowa w art. 3 ust. 1 pkt 5 i 6 ustawy z dnia 8 grudnia 2006 r. o finansowym wsparciu niektórych przedsięwzięć mieszkaniowych, zalicza się:
 
-- **1)** cenę ustaloną w umowie sprzedaży, pomniejszoną o wartość rynkową gruntu, nie większą niż wartość rynkowa lokalu mieszkalnego, budynku mieszkalnego albo udziału we współwłasności budynku mieszkalnego, pomniejszoną o wartość rynkową gruntu, określoną w operacie szacunkowym przez rzeczoznawcę;
+- **1)** cenę ustaloną w umowie sprzedaży, pomniejszoną o wartość rynkową gruntu, niewiększą niż wartość rynkowa lokalu mieszkalnego, budynku mieszkalnego albo udziału we współwłasności budynku mieszkalnego, pomniejszoną o wartość rynkową gruntu, określoną w operacie szacunkowym przez rzeczoznawcę;
 - **2)** koszty remontu lokalu mieszkalnego, budynku mieszkalnego albo udziału we współwłasności budynku mieszkalnego objętego tym przedsięwzięciem.
 
 12. Wnioski o finansowe wsparcie udzielane zgodnie z zasadami określonymi w ust. 1 i 3 Bank Gospodarstwa Krajowego rozpatruje poza kolejnością, o której mowa w art. 8 ust. 3 ustawy z dnia 8 grudnia 2006 r. o finansowym wsparciu niektórych przedsięwzięć mieszkaniowych.
@@ -1138,12 +1099,12 @@ source: pdf
 1. W przypadku gdy przedsięwzięcie remontowe, o którym mowa w:
 
 - **1)** art. 6 ustawy z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków, dotyczy usuwania szkód powstałych na skutek powodzi, wysokość premii remontowej stanowi:
-    - **a)** 60 % kosztów przedsięwzięcia – w przypadku gdy temu przedsięwzięciu remontowemu poddawany jest budynek mieszkalny wielorodzinny wpisany do rejestru zabytków lub znajdujący się na obszarze wpisanym do rejestru zabytków, nie więcej jednak niż wykorzystana kwota kredytu, o którym mowa w art. 7 ust. 1 ustawy z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków,
+    - **a)** 60 % kosztów przedsięwzięcia – w przypadku gdy temu przedsięwzięciu remontowemu poddawany jest budynek mieszkalny wielorodzinny wpisany do rejestru zabytków lub znajdujący się na obszarze wpisanym do rejestru zabytków, niewięcej jednak niż wykorzystana kwota kredytu, o którym mowa w art. 7 ust. 1 ustawy z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków,
     - **b)** 50 % kosztów przedsięwzięcia – w przypadku gdy temu przedsięwzięciu remontowemu poddawany jest budynek mieszkalny wielorodzinny inny niż spełniający warunki, o których mowa w lit. a,
 
-- **2)** art. 11g ustawy z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków, związane jest z usuwaniem skutków powodzi premia MZG w rozumieniu art. 2 pkt 22 tej ustawy, zwana dalej „premią MZG”, przysługuje:
+- **2)** art. 11g ustawy z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków, związane jest z usuwaniem skutków powodzi premia MZG w rozumieniu art. 2 pkt 22 tej ustawy, zwana dalej „premią MZG”, przysługuje: o finansowym wsparciu niektórych przedsięwzięć mieszkaniowych, finansowania zwrotnego, o którym mowa w rozdziale 2a ustawy z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa, lub ze środków zlikwidowanego Krajowego Funduszu Mieszkaniowego, zgodnie z art. 18 pkt 1 ustawy z dnia 26 października 1995 r. o niektórych formach popierania budownictwa mieszkaniowego (w brzmieniu z dnia 30 maja 2009 r., Dz. U. z 2004 r. poz. 2157) – jeżeli wniosek o tę premię złożono w okresie określonym w przepisach wydanych na podstawie art. 1 ust. 2.
     - **a)** w wysokości 70 % kosztów tego przedsięwzięcia,
-    - **b)** jeżeli przedmiotem przedsięwzięcia jest budynek mieszkalny wielorodzinny, w którym wszystkie lokale mieszkalne wchodzą w skład mieszkaniowego zasobu gminy lub stanowią własność inwestora innego niż gmina i zostały utworzone z wykorzystaniem finansowego wsparcia, o którym mowa w art. 5 ust. 1 ustawy z dnia 8 grudnia 2006 r. o finansowym wsparciu niektórych przedsięwzięć mieszkaniowych, finansowania zwrotnego, o którym mowa w rozdziale 2a ustawy z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa, lub ze środków zlikwidowanego Krajowego Funduszu Mieszkaniowego, zgodnie z art. 18 pkt 1 ustawy z dnia 26 października 1995 r. o niektórych formach popierania budownictwa mieszkaniowego (w brzmieniu z dnia 30 maja 2009 r., Dz. U. z 2004 r. poz. 2157) – jeżeli wniosek o tę premię złożono w okresie określonym w przepisach wydanych na podstawie art. 1 ust. 2.
+    - **b)** jeżeli przedmiotem przedsięwzięcia jest budynek mieszkalny wielorodzinny, w którym wszystkie lokale mieszkalne wchodzą w skład mieszkaniowego zasobu gminy lub stanowią własność inwestora innego niż gmina i zostały utworzone z wykorzystaniem finansowego wsparcia, o którym mowa w art. 5 ust. 1 ustawy z dnia 8 grudnia 2006 r.
 
 2. W przypadku przedsięwzięcia, o którym mowa w ust. 1 pkt 2, prowadzonego przez inwestora innego niż gmina, art. 11g ust. 1 pkt 3 i 4, art. 11h, art. 11i ust. 2 oraz art. 11j ust. 3 pkt 2 lit. a, b i d–f ustawy z dnia 21 listopada 2008 r. o wspieraniu termomodernizacji i remontów oraz o centralnej ewidencji emisyjności budynków nie stosuje się.
 
@@ -1162,17 +1123,17 @@ source: pdf
 
 - **1)** opłaty skarbowej dokonanie czynności urzędowej, wydanie zaświadczenia lub zezwolenia (pozwolenia, koncesji) oraz złożenie dokumentu stwierdzającego udzielenie pełnomocnictwa lub prokury albo jego odpisu, wypisu lub kopii, w sprawach związanych z usuwaniem skutków powodzi;
 - **2)** opłaty za wydanie dokumentu paszportowego osoby, które przedstawią wydane przez właściwy organ gminy zaświadczenie potwierdzające, że dokumenty zostały utracone w związku z powodzią;
-- **3)** opłaty za udostępnianie danych i informacji zgromadzonych w bazach danych, o których mowa w art. 4 ust. 1a ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151 i 1824 oraz z 2025 r. poz. 1019), standardowych opracowań kartograficznych, o których mowa w art. 4 ust. 1e tej ustawy, oraz innych materiałów państwowego zasobu geodezyjnego i kartograficznego, a także wykonywanie czynności związanych z udostępnianiem tych informacji, opracowań i materiałów zgromadzonych w państwowym zasobie geodezyjnym i kartograficznym oraz wyrysów i wypisów z operatu ewidencyjnego – w przypadku konieczności uzyskania tych danych i informacji w związku z usuwaniem przez poszkodowanych skutków powodzi.
+- **3)** opłaty za udostępnianie danych i informacji zgromadzonych w bazach danych, o których mowa w art. 4 ust. 1a ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151 i 1824 oraz z 2025 r. poz. 1019, 1542 i 1792), standardowych opracowań kartograficznych, o których mowa w art. 4 ust. 1e tej ustawy, oraz innych materiałów państwowego zasobu geodezyjnego i kartograficznego, a także wykonywanie czynności związanych z udostępnianiem tych informacji, opracowań i materiałów zgromadzonych w państwowym zasobie geodezyjnym i kartograficznym oraz wyrysów i wypisów z operatu ewidencyjnego – w przypadku konieczności uzyskania tych danych i informacji w związku z usuwaniem przez poszkodowanych skutków powodzi.
 
 **Art. 30.**
 
 1. Zwalnia się od podatku dochodowego:
 
-- **1)** dochody (przychody) poszkodowanego otrzymane na usuwanie skutków powodzi z tytułu:
+- **1)** dochody (przychody) poszkodowanego otrzymane na usuwanie skutków powodzi z tytułu: o podatku od spadków i darowizn (Dz. U. z 2026 r. poz. 478 i 775);
     - **a)** nieodpłatnych lub częściowo odpłatnych świadczeń,
-    - **b)** darowizn, do których nie ma zastosowania ustawa z dnia 28 lipca 1983 r. o podatku od spadków i darowizn (Dz. U. z 2024 r. poz. 1837 oraz z 2025 r. poz. 769 i 1064);
+    - **b)** darowizn, do których nie ma zastosowania ustawa z dnia 28 lipca 1983 r.
 
-- **2)** przychody poszkodowanego otrzymane na podstawie art. 10–12, art. 17– 19 i art. 22i; wydatków i kosztów bezpośrednio sfinansowanych z tych przychodów nie uważa się za koszty uzyskania przychodów;
+- **2)** przychody poszkodowanego otrzymane na podstawie art. 10–12, art. 17–19 i art. 22i; wydatków i kosztów bezpośrednio sfinansowanych z tych przychodów nie uważa się za koszty uzyskania przychodów;
 - **3)** przychody otrzymane na podstawie art. 23;
 - **4)** dochody kredytobiorców z tytułu otrzymanego wsparcia finansowego, o którym mowa w art. 26a ust. 1.
 
@@ -1180,7 +1141,7 @@ source: pdf
 
 2. Zwalnia się od podatku od spadków i darowizn darowizny, jeżeli do dnia 31 grudnia roku następującego po roku, w którym wystąpiła powódź, zostaną przeznaczone przez obdarowanego na usunięcie skutków powodzi.
 
-3. Do środków trwałych, których dotyczą przepisy ust. 1 pkt 1 i ust. 2, nie stosuje się przepisów art. 23 ust. 1 pkt 45 i pkt 45a lit. a ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych oraz art. 16 ust. 1 pkt 48 i pkt 63 lit. a ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2025 r. poz. 278, z późn. zm. ).
+3. Do środków trwałych, których dotyczą przepisy ust. 1 pkt 1 i ust. 2, nie stosuje się przepisów art. 23 ust. 1 pkt 45 i pkt 45a lit. a ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych oraz art. 16 ust. 1 pkt 48 i pkt 63 lit. a ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2026 r. poz. 554, 779, 846, 912 i 1123).
 
 4. W przypadku gdy przerwa w prowadzeniu działalności gospodarczej, o której mowa w art. 34 ust. 1 ustawy z dnia 20 listopada 1998 r. o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne, została spowodowana powodzią, podatnik zawiadamia właściwego naczelnika urzędu skarbowego o okresie przerwy, w dniu rozpoczęcia działalności po tej przerwie.
 
@@ -1215,17 +1176,17 @@ source: pdf
 
 2. Świadczeń uzyskanych w związku z powodzią nie wlicza się do przychodu w rozumieniu ustawy o rynku pracy, od wysokości którego uzależniona jest możliwość uzyskania statusu bezrobotnego.
 
-3. Jeżeli zalaniu na skutek powodzi uległo co najmniej 30 % powierzchni gospodarstwa rolnego w okresie wskazanym w przepisach wydanych na podstawie art. 1 ust. 2, przy ustalaniu prawa do świadczeń z pomocy społecznej lub prawa do innych świadczeń lub form wsparcia przyznawanych na podstawie dochodu, o którym mowa w art. 3 pkt 1 ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych (Dz. U. z 2025 r. poz. 1208), lub w art. 8 ust. 1 ustawy z dnia 12 marca 2004 r. o pomocy społecznej, nie wlicza się do dochodu z gospodarstwa rolnego powierzchni gospodarstwa rolnego, która uległa zalaniu na skutek powodzi.
+3. Jeżeli zalaniu na skutek powodzi uległo co najmniej 30 % powierzchni gospodarstwa rolnego w okresie wskazanym w przepisach wydanych na podstawie art. 1 ust. 2, przy ustalaniu prawa do świadczeń z pomocy społecznej lub prawa do innych świadczeń lub form wsparcia przyznawanych na podstawie dochodu, o którym mowa w art. 3 pkt 1 ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych (Dz. U. z 2026 r. poz. 1240), lub w art. 8 ust. 1 ustawy z dnia 12 marca 2004 r. o pomocy społecznej, nie wlicza się do dochodu z gospodarstwa rolnego powierzchni gospodarstwa rolnego, która uległa zalaniu na skutek powodzi.
 
 4. Środki pochodzące ze świadczeń uzyskanych w związku z powodzią nie podlegają egzekucji sądowej ani administracyjnej.
 
-**Art. 33a.** W przypadku gdy miejscem zamieszkania osoby fizycznej, na rzecz której jest prowadzony rachunek oszczędnościowy, o którym mowa w art. 1 pkt 1 ustawy z dnia 26 maja 2023 r. o pomocy państwa w oszczędzaniu na cele mieszkaniowe (Dz. U. z 2024 r. poz. 1704 oraz z 2025 r. poz. 1077), jest gmina wskazana w przepisach wydanych na podstawie art. 1 ust. 2, warunek, o którym mowa w art. 6 ust. 2 ustawy z dnia 26 maja 2023 r. o pomocy państwa w oszczędzaniu na cele mieszkaniowe, uznaje się za spełniony również w przypadku, gdy wpłaty dokonano w co najmniej jednym z 6 kolejnych miesięcy następujących po dniu wydania tych przepisów.
+**Art. 33a.** W przypadku gdy miejscem zamieszkania osoby fizycznej, na rzecz której jest prowadzony rachunek oszczędnościowy, o którym mowa w art. 1 pkt 1 ustawy z dnia 26 maja 2023 r. o pomocy państwa w oszczędzaniu na cele mieszkaniowe (Dz. U. z 2026 r. poz. 1210), jest gmina wskazana w przepisach wydanych na podstawie art. 1 ust. 2, warunek, o którym mowa w art. 6 ust. 2 ustawy z dnia 26 maja 2023 r. o pomocy państwa w oszczędzaniu na cele mieszkaniowe, uznaje się za spełniony również w przypadku, gdy wpłaty dokonano w co najmniej jednym z 6 kolejnych miesięcy następujących po dniu wydania tych przepisów.
 
 **Art. 34.**
 
-1. Gmina otrzymuje z budżetu państwa dotację w wysokości równej sumie wypłaconych członkom ochotniczej straży pożarnej ekwiwalentów, o których mowa w art. 15 ustawy z dnia 17 grudnia 2021 r. o ochotniczych strażach pożarnych (Dz. U. z 2025 r. poz. 244 i 900), za uczestnictwo w działaniu ratowniczym związanym z powodzią.
+1. Gmina otrzymuje z budżetu państwa dotację w wysokości równej sumie wypłaconych członkom ochotniczej straży pożarnej ekwiwalentów, o których mowa w art. 15 ustawy z dnia 17 grudnia 2021 r. o ochotniczych strażach pożarnych (Dz. U. z 2025 r. poz. 244 i 900 oraz z 2026 r. poz. 180, 426 i 1159), za uczestnictwo w działaniu ratowniczym związanym z powodzią.
 
-2. Gmina może otrzymać dotację celową z budżetu państwa z przeznaczeniem dla ochotniczej straży pożarnej na zakup sprzętu specjalistycznego, którego utrata lub trwałe uszkodzenie nastąpiły na skutek działań ratowniczych lub działań pomocowych w rozumieniu przepisów ustawy z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej (Dz. U. z 2025 r. poz. 188) prowadzonych w trakcie powodzi.
+2. Gmina może otrzymać dotację celową z budżetu państwa z przeznaczeniem dla ochotniczej straży pożarnej na zakup sprzętu specjalistycznego, którego utrata lub trwałe uszkodzenie nastąpiły na skutek działań ratowniczych lub działań pomocowych w rozumieniu przepisów ustawy z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej (Dz. U. z 2025 r. poz. 188 oraz z 2026 r. poz. 815) prowadzonych w trakcie powodzi.
 
 3. Do udzielenia dotacji, o której mowa w ust. 2, nie stosuje się ograniczenia określonego w art. 128 ust. 2 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych.
 
@@ -1365,7 +1326,7 @@ source: pdf
 
 **Art. 36a.**
 
-1. W zakresie, w jakim wykorzystanie środków, o których mowa w art. 3b ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju (Dz. U. z 2025 r. poz. 198), zgodnie z celami niniejszej ustawy wiąże się z udzielaniem pomocy publicznej w rozumieniu art. 107 ust. 1 Traktatu o funkcjonowaniu Unii Europejskiej lub pomocy de minimis, zastosowanie mają szczegółowe warunki i tryb udzielania pomocy.
+1. W zakresie, w jakim wykorzystanie środków, o których mowa w art. 3b ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju (Dz. U. z 2025 r. poz. 198 i 1846), zgodnie z celami niniejszej ustawy wiąże się z udzielaniem pomocy publicznej w rozumieniu art. 107 ust. 1 Traktatu o funkcjonowaniu Unii Europejskiej lub pomocy de minimis, zastosowanie mają szczegółowe warunki i tryb udzielania pomocy.
 
 2. Minister właściwy do spraw rozwoju regionalnego może określić, w drodze rozporządzenia, szczegółowe przeznaczenie, warunki i tryb udzielania pomocy, o której mowa w ust. 1, a także podmioty udzielające tej pomocy, uwzględniając konieczność zapewnienia zgodności tej pomocy z rynkiem wewnętrznym, efektywnego i skutecznego jej wykorzystania oraz przejrzystości jej udzielania, w przypadku gdy przepisy odrębne nie określają szczegółowego przeznaczenia, warunków lub trybu udzielania tej pomocy.
 
@@ -1391,7 +1352,7 @@ source: pdf
 
 4. Złożenie wniosku o ponowne rozpatrzenie sprawy dotyczącej pozwolenia wodnoprawnego, o którym mowa w art. 389 ustawy z dnia 20 lipca 2017 r. – Prawo wodne, w zakresie poboru wód do zaopatrzenia ludności w wodę przeznaczoną do spożycia przez ludzi oraz odwodnienia obiektów lub wykopów budowlanych nie wstrzymują wykonania tych decyzji.
 
-5. Wydanie decyzji o środowiskowych uwarunkowaniach dla przedsięwzięć polegających na wykonaniu urządzeń wodnych lub robót, o których mowa w ust. 1–2, następuje zgodnie z przepisami ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2024 r. poz. 1112, 1881 i 1940), z wyłączeniem art. 74 ust. 1 pkt 5 i 6 oraz ust. 1a i art. 80 ust. 2 tej ustawy.
+5. Wydanie decyzji o środowiskowych uwarunkowaniach dla przedsięwzięć polegających na wykonaniu urządzeń wodnych lub robót, o których mowa w ust. 1–2, następuje zgodnie z przepisami ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2026 r. poz. 670, 875, 1097 i 1157), z wyłączeniem art. 74 ust. 1 pkt 5 i 6 oraz ust. 1a i art. 80 ust. 2 tej ustawy.
 
 6. Raport o oddziaływaniu przedsięwzięcia na środowisko i kartę informacyjną przedsięwzięcia przedkłada się w jednym egzemplarzu wraz z ich zapisem w formie elektronicznej na informatycznych nośnikach danych.
 
@@ -1420,7 +1381,7 @@ source: pdf
 
 1. Do wykonywania robót budowlanych, o których mowa w art. 30 ust. 5f ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, można przystąpić przed doręczeniem organowi administracji architektoniczno-budowlanej zgłoszenia, o którym mowa w art. 30 ust. 1b tej ustawy. Inwestor jest obowiązany do doręczenia tego zgłoszenia w terminie 14 dni od dnia rozpoczęcia robót budowlanych.
 
-2. Właściwa jednostka samorządu terytorialnego na potrzeby budowy przenośnych wolno stojących masztów antenowych podczas powodzi udostępnia niezwłocznie i nieodpłatnie przedsiębiorcy telekomunikacyjnemu lub użytkownikowi rządowemu, o którym mowa w art. 2 pkt 87 ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej (Dz. U. poz. 1221 oraz z 2025 r. poz. 637 i 820), dostępne i możliwe do wykorzystania nieruchomości ze swojego zasobu nieruchomości.
+2. Właściwa jednostka samorządu terytorialnego na potrzeby budowy przenośnych wolno stojących masztów antenowych podczas powodzi udostępnia niezwłocznie i nieodpłatnie przedsiębiorcy telekomunikacyjnemu lub użytkownikowi rządowemu, o którym mowa w art. 2 pkt 87 ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej (Dz. U. poz. 1221, z 2025 r. poz. 637 i 820 oraz z 2026 r. poz. 252 i 815), dostępne i możliwe do wykorzystania nieruchomości ze swojego zasobu nieruchomości.
 
 **Art. 39b.** Operatorzy ruchomej publicznej sieci telekomunikacyjnej w rozumieniu przepisów ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej są obowiązani do współpracy w zapewnieniu telekomunikacji na obszarze, na którym wprowadzono stan klęski żywiołowej, na czas obowiązywania tego stanu, poprzez wzajemne udostępnienie na tym obszarze usługi roamingu i korzystanie z niej.
 
@@ -1431,11 +1392,11 @@ source: pdf
 - **1)** zawiesić z urzędu postępowanie cywilne albo postępowanie sądowoadministracyjne, jeżeli strona lub inny uczestnik tego postępowania zostali dotknięci skutkami powodzi, wskutek czego ich uczestnictwo w postępowaniu byłoby niemożliwe lub znacznie utrudnione;
 - **2)** zawiesić na uzasadniony wniosek dłużnika natychmiastową wykonalność tytułu wykonawczego lub wstrzymać jego wykonanie, jeżeli dłużnik został dotknięty skutkami powodzi, wskutek czego prowadzenie egzekucji stałoby w sprzeczności z zasadami współżycia społecznego.
 
-2. Zawieszenia, o którym mowa w ust. 1, dokonuje się na okres nie dłuższy niż określony w przepisach wydanych na podstawie art. 1 ust. 2.
+2. Zawieszenia, o którym mowa w ust. 1, dokonuje się na okres niedłuższy niż określony w przepisach wydanych na podstawie art. 1 ust. 2.
 
 **Art. 39d.**
 
-1. W okresie określonym w przepisach wydanych na podstawie art. 1 ust. 2 poszkodowanemu będącemu osobą fizyczną przysługuje nieodpłatna pomoc prawna oraz nieodpłatne poradnictwo obywatelskie, na zasadach określonych w ustawie z dnia 5 sierpnia 2015 r. o nieodpłatnej pomocy prawnej, nieodpłatnym poradnictwie obywatelskim oraz edukacji prawnej (Dz. U. z 2024 r. poz. 1534 oraz z 2025 r. poz. 1166).
+1. W okresie określonym w przepisach wydanych na podstawie art. 1 ust. 2 poszkodowanemu będącemu osobą fizyczną przysługuje nieodpłatna pomoc prawna oraz nieodpłatne poradnictwo obywatelskie, na zasadach określonych w ustawie z dnia 5 sierpnia 2015 r. o nieodpłatnej pomocy prawnej, nieodpłatnym poradnictwie obywatelskim oraz edukacji prawnej (Dz. U. z 2026 r. poz. 44).
 
 2. Do nieodpłatnej pomocy prawnej oraz do nieodpłatnego poradnictwa obywatelskiego, o których mowa w ust. 1, nie stosuje się przepisów art. 4 i art. 7 ust. 3 pkt 2 ustawy z dnia 5 sierpnia 2015 r. o nieodpłatnej pomocy prawnej, nieodpłatnym poradnictwie obywatelskim oraz edukacji prawnej.
 
@@ -1466,10 +1427,10 @@ source: pdf
 - **1)** cel, na jaki dotacja została przyznana i termin jego wykonania;
 - **2)** szczegółowy opis zadania, w tym zasady wypłaty pomocy osobom fizycznym poszkodowanym w wyniku powodzi;
 - **3)** wysokość udzielonej dotacji i tryb płatności;
-- **4)** termin wykorzystania dotacji, nie dłuższy niż do dnia 31 grudnia danego roku budżetowego;
+- **4)** termin wykorzystania dotacji, niedłuższy niż do dnia 31 grudnia danego roku budżetowego;
 - **5)** tryb kontroli wykonywania zadania;
 - **6)** termin i sposób rozliczenia udzielonej dotacji;
-- **7)** termin zwrotu niewykorzystanej części dotacji, nie dłuższy niż 15 dni od określonego w umowie dnia wykonania zadania.
+- **7)** termin zwrotu niewykorzystanej części dotacji, niedłuższy niż 15 dni od określonego w umowie dnia wykonania zadania.
 
 5. W przypadku, o którym mowa w ust. 2, wojewoda niezwłocznie wydaje decyzję w sprawie zwrotu środków budżetu państwa przekazanych jednostce samorządu terytorialnego na wypłaty zasiłku, określając kwotę przypadającą do zwrotu. Kwotę przypadającą do zwrotu pomniejsza się o środki już przekazane na podstawie decyzji, o których mowa w art. 5 ust. 4.
 
@@ -1495,9 +1456,9 @@ source: pdf
 
 **Art. 40b.**
 
-1. W przypadku wystąpienia ograniczenia dostępu do świadczeń opieki zdrowotnej, świadczeniodawca posiadający umowę na udzielanie świadczeń opieki zdrowotnej, udzielający lub zamierzający udzielać świadczeń na terenie gmin wskazanych w przepisach wydanych na podstawie art. 1 ust. 2, w ramach realizacji posiadanej umowy, może dokonać zmiany miejsca lub warunków udzielania świadczeń, w tym dotyczących personelu medycznego realizującego tę umowę, po uzyskaniu zgody Prezesa Narodowego Funduszu Zdrowia, na okres nie dłuższy niż wskazany w tych przepisach.
+1. W przypadku wystąpienia ograniczenia dostępu do świadczeń opieki zdrowotnej, świadczeniodawca posiadający umowę na udzielanie świadczeń opieki zdrowotnej, udzielający lub zamierzający udzielać świadczeń na terenie gmin wskazanych w przepisach wydanych na podstawie art. 1 ust. 2, w ramach realizacji posiadanej umowy, może dokonać zmiany miejsca lub warunków udzielania świadczeń, w tym dotyczących personelu medycznego realizującego tę umowę, po uzyskaniu zgody Prezesa Narodowego Funduszu Zdrowia, na okres niedłuższy niż wskazany w tych przepisach.
 
-2. Do miejsca i warunków udzielania świadczeń, o których mowa w ust. 1, nie stosuje się wymagań określonych w przepisach wydanych na podstawie ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2024 r. poz. 146, z późn. zm. ) i ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej oraz w szczegółowych warunkach umów określonych przez Prezesa Narodowego Funduszu Zdrowia na podstawie art. 146 ust. 1 pkt 2 i art. 159 ust. 2 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych.
+2. Do miejsca i warunków udzielania świadczeń, o których mowa w ust. 1, nie stosuje się wymagań określonych w przepisach wydanych na podstawie ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2025 r. poz. 1461, z późn. zm. ) i ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej oraz w szczegółowych warunkach umów określonych przez Prezesa Narodowego Funduszu Zdrowia na podstawie art. 146 ust. 1 pkt 2 i art. 159 ust. 2 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych.
 
 3. Zmiana określonego w umowie, o której mowa w ust. 1, miejsca udzielania świadczeń opieki zdrowotnej następuje na zasadach określonych w przepisach wydanych na podstawie art. 137 ust. 2 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych.
 
@@ -1512,7 +1473,7 @@ source: pdf
 
 2. Wynagrodzenie, o którym mowa w ust. 1:
 
-- **1)** jest wypłacane pod warunkiem uzyskania zgody Prezesa Narodowego Funduszu Zdrowia, w której został określony rodzaj lub zakres świadczeń i okres jej obowiązywania, nie dłuższy niż okres wskazany w przepisach wydanych na podstawie art. 1 ust. 2;
+- **1)** jest wypłacane pod warunkiem uzyskania zgody Prezesa Narodowego Funduszu Zdrowia, w której został określony rodzaj lub zakres świadczeń i okres jej obowiązywania, niedłuższy niż okres wskazany w przepisach wydanych na podstawie art. 1 ust. 2;
 - **2)** obejmuje zwrot kosztów w wysokości odpowiadającej kwocie finansowania danego świadczenia gwarantowanego stosowanej w rozliczeniach między Narodowym Funduszem Zdrowia a świadczeniodawcami z tytułu realizacji umów o udzielanie świadczeń opieki zdrowotnej.
 
 3. Świadczenia opieki zdrowotnej, o których mowa w ust. 1, są finansowane przez Narodowy Fundusz Zdrowia ze środków pochodzących z budżetu państwa w formie dotacji celowej z części, której dysponentem jest minister właściwy do spraw zdrowia, w szczególności pochodzących z rezerwy celowej przeznaczonej na przeciwdziałanie klęskom żywiołowym i usuwanie ich skutków.
@@ -1523,7 +1484,7 @@ source: pdf
 
 **Art. 40cb.** W przypadku przeniesienia pacjenta do objęcia opieką przez innego świadczeniodawcę realizującego umowę zawartą z Narodowym Funduszem Zdrowia będącego skutkiem powodzi, w okresie wskazanym w przepisach wydanych na podstawie art. 1 ust. 2, ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych i przepisów wydanych na podstawie tej ustawy dotyczących skierowań oraz list oczekujących na udzielenie świadczenia nie stosuje się.
 
-**Art. 40cc.** Gmina poszkodowana w wyniku wystąpienia powodzi, wskazana w przepisach wydanych na podstawie art. 1 ust. 2, albo gmina z nią sąsiadująca, może przeznaczyć dochody, o których mowa w art. 9 ust. 3 pkt 1, art. 11 1 , art. 18 lub art. 18 ustawy z dnia 26 października 1982 r. o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi (Dz. U. z 2023 r. poz. 2151), w okresie wskazanym w przepisach wydanych na podstawie art. 1 ust. 2, na zadania związane z przeciwdziałaniem skutkom powodzi negatywnie wpływającym na realizację gminnych programów profilaktyki i rozwiązywania problemów alkoholowych oraz przeciwdziałania narkomanii, o których mowa w art. 4 ust. 2 tej ustawy, w szczególności w placówkach wsparcia dziennego, o których mowa w art. 9 pkt 2 ustawy z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej, i w ośrodkach, o których mowa w art. 3 ust. 1 pkt 4 ustawy z dnia 29 lipca 2005 r. o przeciwdziałaniu przemocy domowej.
+**Art. 40cc.** Gmina poszkodowana w wyniku wystąpienia powodzi, wskazana w przepisach wydanych na podstawie art. 1 ust. 2, albo gmina z nią sąsiadująca, może przeznaczyć dochody, o których mowa w art. 9 ust. 3 pkt 1, art. 11 , art. 18 lub art. 18 ustawy z dnia 26 października 1982 r. o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi (Dz. U. z 2023 r. poz. 2151 oraz z 2026 r. poz. 875), w okresie wskazanym w przepisach wydanych na podstawie art. 1 ust. 2, na zadania związane z przeciwdziałaniem skutkom powodzi negatywnie wpływającym na realizację gminnych programów profilaktyki i rozwiązywania problemów alkoholowych oraz przeciwdziałania narkomanii, o których mowa w art. 4 ust. 2 tej ustawy, w szczególności w placówkach wsparcia dziennego, o których mowa w art. 9 pkt 2 ustawy z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej, i w ośrodkach, o których mowa w art. 3 ust. 1 pkt 4 ustawy z dnia 29 lipca 2005 r. o przeciwdziałaniu przemocy domowej.
 
 **Art. 40d.**
 
@@ -1544,7 +1505,7 @@ source: pdf
 
 **Art. 40f.**
 
-1. W okresie wskazanym w przepisach wydanych na podstawie art. 1 ust. 2, Prezes Narodowego Funduszu Zdrowia, po zasięgnięciu opinii wojewody, może zawrzeć umowę o udzielanie świadczeń opieki zdrowotnej bez przeprowadzania konkursu ofert albo rokowań, o których mowa w art. 139 ust. 1 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych, na okres nie dłuższy niż 6 miesięcy. Informacja o umowach zawartych w tym trybie, zawierająca co najmniej nazwę świadczeniodawcy, wartość zawartej umowy oraz okres jej obowiązywania, jest publikowana przez Prezesa Narodowego Funduszu Zdrowia w Biuletynie Informacji Publicznej w terminie dwóch dni roboczych od zawarcia umowy.
+1. W okresie wskazanym w przepisach wydanych na podstawie art. 1 ust. 2, Prezes Narodowego Funduszu Zdrowia, po zasięgnięciu opinii wojewody, może zawrzeć umowę o udzielanie świadczeń opieki zdrowotnej bez przeprowadzania konkursu ofert albo rokowań, o których mowa w art. 139 ust. 1 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych, na okres niedłuższy niż 6 miesięcy. Informacja o umowach zawartych w tym trybie, zawierająca co najmniej nazwę świadczeniodawcy, wartość zawartej umowy oraz okres jej obowiązywania, jest publikowana przez Prezesa Narodowego Funduszu Zdrowia w Biuletynie Informacji Publicznej w terminie dwóch dni roboczych od zawarcia umowy.
 
 2. Prezes Narodowego Funduszu Zdrowia może zawrzeć umowę, o której mowa w ust. 1, w przypadku wystąpienia ograniczenia dostępu do świadczeń opieki zdrowotnej lub zwiększonych potrzeb zdrowotnych, których nie można było przewidzieć.
 
@@ -1560,7 +1521,7 @@ source: pdf
 
 2. Na terenie gmin wskazanych w przepisach wydanych na podstawie art. 1 ust. 2, w okresie wskazanym w tych przepisach, dopuszcza się możliwość odstąpienia od przeprowadzania przez organy Państwowej Inspekcji Sanitarnej planowych kontroli szpitali w zakresie przestrzegania przepisów określających wymagania higieniczne i zdrowotne.
 
-3. Na terenie gmin wskazanych w przepisach wydanych na podstawie art. 1 ust. 2, w okresie wskazanym w tych przepisach, dopuszcza się by w lokalu apteki ogólnodostępnej, w której wystąpiły szkody spowodowane powodzią, były świadczone usługi farmaceutyczne, w szczególności w zakresie wydawania lub sporządzania produktów leczniczych lub wydawania innego asortymentu aptecznego, w sytuacji wyłączenia z użytkowania pomieszczeń apteki określonych w przepisach wydanych na podstawie art. 97 ust. 5 lub art. 98 ust. 5 ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne (Dz. U. z 2025 r. poz. 750, 905 i 924), innych niż izba ekspedycyjna i komora przyjęć, jeżeli we wszystkich niewyłączonych z użytkowania pomieszczeniach zostaną w tym okresie zachowane wymagania sanitarnohigieniczne zgodne z wymaganiami określonymi w przepisach wydanych na podstawie art. 95 ust. 4 tej ustawy, a o zamiarze działania apteki ogólnodostępnej w taki sposób zostanie uprzednio powiadomiony – przez podmiot prowadzący tę aptekę – wojewódzki inspektor farmaceutyczny właściwy ze względu na lokalizację danej apteki.
+3. Na terenie gmin wskazanych w przepisach wydanych na podstawie art. 1 ust. 2, w okresie wskazanym w tych przepisach, dopuszcza się by w lokalu apteki ogólnodostępnej, w której wystąpiły szkody spowodowane powodzią, były świadczone usługi farmaceutyczne, w szczególności w zakresie wydawania lub sporządzania produktów leczniczych lub wydawania innego asortymentu aptecznego, w sytuacji wyłączenia z użytkowania pomieszczeń apteki określonych w przepisach wydanych na podstawie art. 97 ust. 5 lub art. 98 ust. 5 ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne (Dz. U. z 2026 r. poz. 612, 791, 1004 i 1079), innych niż izba ekspedycyjna i komora przyjęć, jeżeli we wszystkich niewyłączonych z użytkowania pomieszczeniach zostaną w tym okresie zachowane wymagania sanitarnohigieniczne zgodne z wymaganiami określonymi w przepisach wydanych na podstawie art. 95 ust. 4 tej ustawy, a o zamiarze działania apteki ogólnodostępnej w taki sposób zostanie uprzednio powiadomiony – przez podmiot prowadzący tę aptekę – wojewódzki inspektor farmaceutyczny właściwy ze względu na lokalizację danej apteki.
 
 4. Możliwość działania apteki ogólnodostępnej w sposób, o którym mowa w ust. 3, nie obejmuje przypadków, w których magazynowanie, sporządzanie lub przechowywanie produktów leczniczych, lub surowców farmaceutycznych, może następować zgodnie z przepisami wydanymi na podstawie art. 95 ust. 4 ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne wyłącznie w pomieszczeniach, które zostały wyłączone z użytkowania lub z wykorzystaniem wyposażenia apteki ogólnodostępnej znajdującego się w tych pomieszczeniach.
 
@@ -1587,7 +1548,7 @@ source: pdf
 
 **Art. 40l.**
 
-1. Do rozliczenia rzeczowych świadczeń opieki zdrowotnej realizowanych przez apteki, które w okresie sprawozdawczym, którego rozliczenie przypada w okresie wskazanym w przepisach wydanych na podstawie art. 1 ust. 2, poniosły szkody spowodowane powodzią, skutkujące utratą danych wynikających z realizacji recept nie stosuje się przepisów art. 45 ustawy z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych (Dz. U. z 2025 r. poz. 907 i 1192).
+1. Do rozliczenia rzeczowych świadczeń opieki zdrowotnej realizowanych przez apteki, które w okresie sprawozdawczym, którego rozliczenie przypada w okresie wskazanym w przepisach wydanych na podstawie art. 1 ust. 2, poniosły szkody spowodowane powodzią, skutkujące utratą danych wynikających z realizacji recept nie stosuje się przepisów art. 45 ustawy z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych (Dz. U. z 2026 r. poz. 253 i 791).
 
 2. Rozliczenie, o którym mowa w ust. 1, jest dokonywane:
 
@@ -1604,7 +1565,7 @@ source: pdf
 
 1. Właściwy minister może nałożyć na podmiot leczniczy, dla którego jest podmiotem tworzącym, w okresie wskazanym w przepisach wydanych na podstawie art. 1 ust. 2, obowiązek utworzenia i prowadzenia na terenie dotkniętym skutkami powodzi tymczasowego miejsca udzielania świadczeń opieki zdrowotnej.
 
-2. Podmiot leczniczy, o którym mowa w ust. 1, jest obowiązany do udzielania świadczeń ambulatoryjnej pomocy doraźnej osobom znajdującym się w stanie nagłego zagrożenia zdrowotnego w rozumieniu art. 3 pkt 8 ustawy z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym (Dz. U. z 2025 r. poz. 91 i 637).
+2. Podmiot leczniczy, o którym mowa w ust. 1, jest obowiązany do udzielania świadczeń ambulatoryjnej pomocy doraźnej osobom znajdującym się w stanie nagłego zagrożenia zdrowotnego w rozumieniu art. 3 pkt 8 ustawy z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym (Dz. U. z 2026 r. poz. 141).
 
 3. Dyrektor oddziału wojewódzkiego Narodowego Funduszu Zdrowia dokonuje zmian w umowie o udzielanie świadczeń opieki zdrowotnej zawartej z podmiotem leczniczym, o którym mowa w ust. 1, w szczególności w zakresie uzupełnienia personelu realizującego świadczenia opieki zdrowotnej oraz warunków ich realizacji.
 
@@ -1647,7 +1608,7 @@ source: pdf
 
 **Art. 40q.**
 
-1. Rada Ministrów może, w okresie wskazanym w przepisach wydanych na podstawie art. 1 ust. 2, na wniosek ministra właściwego do spraw zdrowia, postanowić, w drodze uchwały, o przeznaczeniu środków z Funduszu Medycznego, o którym mowa w ustawie z dnia 7 października 2020 r. o Funduszu Medycznym (Dz. U. z 2024 r. poz. 889), na realizację zadań, o których mowa w ust. 3c, art. 40a–40g, art. 40j–40m i art. 40p. W uchwale określa się wysokość środków na te zadania oraz okres jej obowiązywania.
+1. Rada Ministrów może, w okresie wskazanym w przepisach wydanych na podstawie art. 1 ust. 2, na wniosek ministra właściwego do spraw zdrowia, postanowić, w drodze uchwały, o przeznaczeniu środków z Funduszu Medycznego, o którym mowa w ustawie z dnia 7 października 2020 r. o Funduszu Medycznym (Dz. U. z 2026 r. poz. 499), na realizację zadań, o których mowa w ust. 3c, art. 40a–40g, art. 40j–40m i art. 40p. W uchwale określa się wysokość środków na te zadania oraz okres jej obowiązywania.
 
 2. Podjęcie uchwały, o której mowa w ust. 1, nie wyklucza możliwości finansowania zadań, o których mowa w art. 40a–40g, art. 40j–40m oraz art. 40p, ze środków pochodzących z rezerwy celowej przeznaczonej na przeciwdziałanie klęskom żywiołowym i usuwanie ich skutków.
 
@@ -1666,9 +1627,9 @@ source: pdf
 
 3e. Do inwestycji realizowanych w ramach zadań, o których mowa w ust. 3c, nie stosuje się przepisów dotyczących opinii o celowości inwestycji, o których mowa w ustawie z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych.
 
-4. Dysponent Funduszu Medycznego może ze środków tego funduszu przekazać środki w formie dotacji celowej na sfinansowanie lub dofinansowanie realizacji zadań przez Narodowy Fundusz Zdrowia, o których mowa w art. 40a– 40g, art. 40k–40m oraz art. 40p, na wniosek Narodowego Funduszu Zdrowia. Do przekazania i rozliczenia tych środków stosuje się odpowiednio przepisy wydane na podstawie art. 40a ust. 9.
+4. Dysponent Funduszu Medycznego może ze środków tego funduszu przekazać środki w formie dotacji celowej na sfinansowanie lub dofinansowanie realizacji zadań przez Narodowy Fundusz Zdrowia, o których mowa w art. 40a–40g, art. 40k–40m oraz art. 40p, na wniosek Narodowego Funduszu Zdrowia. Do przekazania i rozliczenia tych środków stosuje się odpowiednio przepisy wydane na podstawie art. 40a ust. 9.
 
-5. Do zmian planu finansowego Funduszu Medycznego będących skutkiem realizacji przepisów ust. 1–4, nie stosuje się przepisów art. 29 ust. 12– 15 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych.
+5. Do zmian planu finansowego Funduszu Medycznego będących skutkiem realizacji przepisów ust. 1–4, nie stosuje się przepisów art. 29 ust. 12–15 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych.
 
 **Art. 40r.**
 
@@ -1727,7 +1688,7 @@ source: pdf
 
 **Art. 40s.**
 
-1. W przypadku wystąpienia braku technicznych i organizacyjnych możliwości odbioru, zbierania lub zagospodarowania odpadów komunalnych, zgodnie z przepisami ochrony środowiska, wojewoda może, w drodze zarządzenia, zmienić lub wyłączyć wymagania dotyczące selektywnego zbierania odpadów komunalnych, określone w regulaminie utrzymania czystości i porządku na terenie gminy oraz w przepisach wydanych na podstawie art. 4a ust. 1 ustawy z dnia 13 września 1996 r. o utrzymaniu czystości i porządku w gminach (Dz. U. z 2025 r. poz. 733).
+1. W przypadku wystąpienia braku technicznych i organizacyjnych możliwości odbioru, zbierania lub zagospodarowania odpadów komunalnych, zgodnie z przepisami ochrony środowiska, wojewoda może, w drodze zarządzenia, zmienić lub wyłączyć wymagania dotyczące selektywnego zbierania odpadów komunalnych, określone w regulaminie utrzymania czystości i porządku na terenie gminy oraz w przepisach wydanych na podstawie art. 4a ust. 1 ustawy z dnia 13 września 1996 r. o utrzymaniu czystości i porządku w gminach (Dz. U. z 2025 r. poz. 733 oraz z 2026 r. poz. 912).
 
 2. W zarządzeniu, o którym mowa w ust. 1, wojewoda może, na wniosek wójta (burmistrza, prezydenta miasta), zmienić częstotliwość odbierania odpadów komunalnych oraz sposób świadczenia usług przez punkty selektywnego zbierania odpadów komunalnych, określone w uchwałach rady gminy wydanych na podstawie przepisów ustawy z dnia 13 września 1996 r. o utrzymaniu czystości i porządku w gminach.
 
@@ -1783,7 +1744,7 @@ source: pdf
 
 1. Drzewo lub krzew, które stwarza zagrożenie złomem lub wywrotem w wyniku wystąpienia powodzi, na obszarze i w terminie wskazanych w przepisach wydanych na podstawie art. 1 ust. 2, może być usunięte przez:
 
-- **1)** jednostki ochrony przeciwpożarowej, jednostki Sił Zbrojnych Rzeczypospolitej Polskiej, właścicieli urządzeń, o których mowa w art. 49 § 1 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2025 r. poz. 1071 i 1172), zarządców dróg, zarządców infrastruktury kolejowej, gminne lub powiatowe jednostki oczyszczania lub inne podmioty działające w tym zakresie na zlecenie gminy lub powiatu;
+- **1)** jednostki ochrony przeciwpożarowej, jednostki Sił Zbrojnych Rzeczypospolitej Polskiej, właścicieli urządzeń, o których mowa w art. 49 § 1 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795), zarządców dróg, zarządców infrastruktury kolejowej, gminne lub powiatowe jednostki oczyszczania lub inne podmioty działające w tym zakresie na zlecenie gminy lub powiatu;
 - **2)** inne podmioty lub osoby, po potwierdzeniu istnienia tego zagrożenia oraz braku rozwiązań alternatywnych przez organ właściwy do wydania zezwolenia na usunięcie drzewa lub krzewu; potwierdzenia dokonuje się na podstawie dokumentacji fotograficznej i oględzin.
 
 2. W przypadkach, o których mowa w ust. 1 pkt 1, podmioty określone w tych przepisach, w terminie 30 dni od dnia usunięcia drzewa lub krzewu, przekazują do organu właściwego do wydania zezwolenia na usunięcie drzewa lub krzewu pisemną informację o terminie, miejscu i przyczynie ich usunięcia oraz liczbie drzew lub powierzchni usuniętych krzewów, a także dokumentację fotograficzną przedstawiającą przeznaczone do usunięcia drzewo lub krzew.
@@ -1813,13 +1774,15 @@ source: pdf
 3. O udzielenie pożyczki ubiegać się może przedsiębiorca, który w czasie wystąpienia powodzi:
 
 - **1)** wykonywał działalność gospodarczą na obszarze gmin lub miejscowości określonych w przepisach wydanych na podstawie art. 1 ust. 2;
-- **2)** zatrudniał nie więcej niż 50 pracowników.
+- **2)** zatrudniał niewięcej niż 50 pracowników.
 
 4. O udzielenie pożyczki ubiegać się może również przedsiębiorca, który zawiesił wykonywanie działalności gospodarczej.
 
 **Art. 42.**
 
-1. Pożyczek udzielają fundusze pożyczkowe wybrane zgodnie z art. 51–54.
+1. Pożyczek udzielają fundusze pożyczkowe wybrane zgodnie z art. 51–
+
+54.
 
 2. Środki finansowe na udzielanie pożyczek są przekazywane funduszowi pożyczkowemu w formie dotacji po wydaniu rozporządzenia, o którym mowa w art. 1 ust. 2.
 
@@ -1827,7 +1790,7 @@ source: pdf
 
 **Art. 43.**
 
-1. Pożyczka może być udzielona przedsiębiorcy jednokrotnie do wysokości szkody poniesionej w wyniku powodzi, w związku z którą wydane zostało rozporządzenie, o którym mowa w art. 1 ust. 2, lecz nie więcej niż 200 000 zł.
+1. Pożyczka może być udzielona przedsiębiorcy jednokrotnie do wysokości szkody poniesionej w wyniku powodzi, w związku z którą wydane zostało rozporządzenie, o którym mowa w art. 1 ust. 2, lecz niewięcej niż 200 000 zł.
 
 2. W przypadku gdy przedsiębiorca przed wystąpieniem powodzi zawarł umowę ubezpieczenia przedsiębiorstwa od następstw klęsk żywiołowych, kwota pożyczki nie może przekraczać różnicy między wysokością poniesionych szkód a wysokością odszkodowania przyznanego na dzień złożenia wniosku o udzielenie pożyczki.
 
@@ -1865,7 +1828,7 @@ source: pdf
 
 **Art. 45.**
 
-1. Fundusz pożyczkowy jest obowiązany do zawarcia umowy pożyczki z przedsiębiorcą spełniającym warunki, o których mowa w art. 41 ust. 3 i 4, w terminie nie dłuższym niż 14 dni od dnia złożenia kompletnego wniosku o udzielenie pożyczki przez przedsiębiorcę.
+1. Fundusz pożyczkowy jest obowiązany do zawarcia umowy pożyczki z przedsiębiorcą spełniającym warunki, o których mowa w art. 41 ust. 3 i 4, w terminie niedłuższym niż 14 dni od dnia złożenia kompletnego wniosku o udzielenie pożyczki przez przedsiębiorcę.
 
 2. W przypadku braków formalnych we wniosku złożonym przez przedsiębiorcę, fundusz pożyczkowy, w terminie 3 dni od dnia jego złożenia, informuje przedsiębiorcę o konieczności uzupełnienia tego wniosku.
 
@@ -1942,7 +1905,7 @@ source: pdf
 
 1. Należności funduszu pożyczkowego z tytułu niespłaconych lub niezwróconych pożyczek lub ich części mogą zostać umorzone w całości lub w części, jeżeli:
 
-- **1)** przedsiębiorca będący osobą fizyczną zmarł, nie pozostawiając żadnego majątku albo majątek pozostawiony nie podlega egzekucji na podstawie ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2025 r. poz. 132 i 620) lub ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego, albo pozostawił jedynie przedmioty codziennego użytku domowego;
+- **1)** przedsiębiorca będący osobą fizyczną zmarł, nie pozostawiając żadnego majątku albo majątek pozostawiony nie podlega egzekucji na podstawie ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2026 r. poz. 268, 516, 739 i 1003) lub ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego, albo pozostawił jedynie przedmioty codziennego użytku domowego;
 - **2)** przedsiębiorca będący osobą prawną został wykreślony z właściwego rejestru osób prawnych przy jednoczesnym braku majątku, z którego można by egzekwować należność, a odpowiedzialność z tytułu należności nie przechodzi z mocy prawa na osoby trzecie;
 - **3)** zachodzi uzasadnione przypuszczenie, że w postępowaniu egzekucyjnym nie uzyska się kwoty wyższej od kosztów dochodzenia i egzekucji tej należności lub postępowanie egzekucyjne okazało się nieskuteczne;
 - **4)** przedsiębiorca będący jednostką organizacyjną niebędącą osobą prawną uległ likwidacji;
@@ -1954,7 +1917,7 @@ source: pdf
 
 4. Umorzenie należności funduszu pożyczkowego na podstawie ust. 1 pkt 5 stanowi dla przedsiębiorcy pomoc de minimis udzielaną w zakresie i na zasadach określonych w bezpośrednio obowiązujących aktach prawa Unii Europejskiej dotyczących pomocy w ramach zasady de minimis.
 
-**Art. 49b.** Przed wydaniem decyzji o umorzeniu należności funduszu pożyczkowego na podstawie art. 49a ust. 1 pkt 5 fundusz pożyczkowy jest obowiązany wystąpić do przedsiębiorcy o przedłożenie dokumentacji, o której mowa w art. 37 ust. 1 i ust. 2 pkt 1 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2025 r. poz. 468).
+**Art. 49b.** Przed wydaniem decyzji o umorzeniu należności funduszu pożyczkowego na podstawie art. 49a ust. 1 pkt 5 fundusz pożyczkowy jest obowiązany wystąpić do przedsiębiorcy o przedłożenie dokumentacji, o której mowa w art. 37 ust. 1 i ust. 2 pkt 1 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500).
 
 **Art. 50.** Spłata, o której mowa w art. 47 ust. 3 i art. 49 ust. 3, oraz zwrot, o którym mowa w art. 47a ust. 1 i art. 49 ust. 2 i 4, są dokonywane na rachunek bankowy funduszu pożyczkowego.
 
@@ -1970,7 +1933,7 @@ source: pdf
 
 2. Informacja o konkursie jest zamieszczana w Biuletynie Informacji Publicznej na stronie podmiotowej ministra właściwego do spraw gospodarki.
 
-3. W informacji, o której mowa w ust. 2, minister właściwy do spraw gospodarki podaje obszar, na którym mają być udzielane pożyczki w przypadku wystąpienia powodzi, przewidywany okres, w którym fundusz pożyczkowy będzie obowiązany do udzielania pożyczek, termin składania ofert nie krótszy niż 15 dni roboczych od dnia zamieszczenia informacji oraz zasady oceny ofert składanych przez fundusze pożyczkowe.
+3. W informacji, o której mowa w ust. 2, minister właściwy do spraw gospodarki podaje obszar, na którym mają być udzielane pożyczki w przypadku wystąpienia powodzi, przewidywany okres, w którym fundusz pożyczkowy będzie obowiązany do udzielania pożyczek, termin składania ofert niekrótszy niż 15 dni roboczych od dnia zamieszczenia informacji oraz zasady oceny ofert składanych przez fundusze pożyczkowe.
 
 **Art. 52.**
 
@@ -2044,6 +2007,124 @@ source: pdf
 
 3. Do zwolnienia, o którym mowa w ust. 1 pkt 1, przepisy art. 8 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych oraz art. 5 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych stosuje się odpowiednio.
 
+#### Rozdział 3a Rekultywacja, scalanie i wykup gruntów zdewastowanych w wyniku powodzi lub gruntów zdegradowanych w wyniku powodzi
+
+**Art. 57a.** Ilekroć w niniejszym rozdziale jest mowa o gruntach:
+
+- **1)** zdewastowanych w wyniku powodzi – należy przez to rozumieć grunty rolne lub leśne, które utraciły całkowicie wartość użytkową w wyniku wystąpienia powodzi;
+- **2)** zdegradowanych w wyniku powodzi – należy przez to rozumieć grunty rolne lub leśne, których wartość użytkowa została ograniczona w wyniku wystąpienia powodzi.
+
+**Art. 57b.** W zakresie nieuregulowanym w niniejszym rozdziale do:
+
+- **1)** rekultywacji gruntów stosuje się przepisy ustawy z dnia 3 lutego 1995 r. o ochronie gruntów rolnych i leśnych (Dz. U. z 2024 r. poz. 82 oraz z 2026 r. poz. 781, 875 i 1155);
+- **2)** scalania gruntów stosuje się odpowiednio przepisy ustawy z dnia 26 marca 1982 r. o scalaniu i wymianie gruntów (Dz. U. z 2023 r. poz. 1197).
+
+**Art. 57c.**
+
+1. W przypadku gruntów rolnych zdewastowanych w wyniku powodzi i gruntów rolnych zdegradowanych w wyniku powodzi, starosta, na wniosek właściciela tych gruntów złożony w terminie 6 miesięcy od dnia wystąpienia powodzi, dokonuje analizy zasadności ich rekultywacji na cele rolnicze oraz możliwości otrzymania przez właściciela tych gruntów w zamian gruntów o równej wartości szacunkowej ustalonej zgodnie z art. 57i w wyniku scalenia z wykorzystaniem gruntów stanowiących własność Skarbu Państwa, w tym gruntów wchodzących w skład Zasobu Własności Rolnej Skarbu Państwa.
+
+2. Analiza, o której mowa w ust. 1, obejmuje:
+
+- **1)** określenie stopnia utraty lub ograniczenia wartości użytkowej gruntów rolnych;
+- **2)** ocenę zasadności rekultywacji gruntów, o których mowa w ust. 1, na cele rolnicze;
+- **3)** ocenę zagrożenia ponowną dewastacją lub degradacją gruntów rolnych w wyniku wystąpienia powodzi.
+
+3. Stopień utraty lub ograniczenia wartości użytkowej gruntów rolnych ustala się na podstawie opinii upoważnionego przez starostę rzeczoznawcy, który posiada wiedzę i doświadczenie z zakresu gleboznawstwa, klasyfikacji gruntów oraz bonitacji gleb. Opinia rzeczoznawcy określa kierunek zagospodarowania tych gruntów albo kierunek ich rekultywacji oraz zawiera zakres rzeczowy rekultywacji wraz z kosztorysem prac. Przy sporządzaniu opinii rzeczoznawca nie jest związany ustaleniami miejscowego planu zagospodarowania przestrzennego dotyczącymi gruntów rolnych objętych opinią.
+
+4. Rekultywację gruntów, o których mowa w ust. 1, na cele rolnicze uznaje się za niezasadną, jeżeli analiza, o której mowa w ust. 1, wykaże, że:
+
+- **1)** koszt rekultywacji tych gruntów przekracza pięciokrotność średniej ceny 1 ha gruntów rolnych w województwie, w którym są one położone, wynikającej z danych statystyki publicznej udostępnianych przez Główny Urząd Statystyczny w Banku Danych Lokalnych, według ostatnich danych dostępnych dla roku poprzedzającego rok wystąpienia powodzi lub
+- **2)** grunty te są położone na obszarze, na którym prawdopodobieństwo wystąpienia powodzi jest wysokie i wynosi co najmniej 10 %, lub
+- **3)** grunty te są położone na obszarze istniejących lub planowanych polderów zalewowych albo planowanych do budowy zbiorników służących ochronie przeciwpowodziowej, wskazanych w aktach planowania przestrzennego lub planach zarządzania ryzykiem powodziowym.
+
+5. Jeżeli z analizy, o której mowa w ust. 1, wynika, że rekultywacja gruntów, o których mowa w ust. 1, na cele rolnicze jest niezasadna, starosta wydaje decyzję o odmowie przeprowadzenia tej rekultywacji.
+
+**Art. 57d.**
+
+1. Grunty zdewastowane w wyniku powodzi i grunty zdegradowane w wyniku powodzi, w odniesieniu do których starosta wydał decyzję o odmowie przeprowadzenia rekultywacji na cele rolnicze, wydziela się w wyniku scalenia na rzecz Skarbu Państwa. Dotychczasowemu właścicielowi tych gruntów wydziela się w zamian grunty o równej wartości szacunkowej ustalonej zgodnie z art. 57i.
+
+2. Grunty wydzielone w wyniku scalenia pod drogi dojazdowe do gruntów rolnych i leśnych stają się własnością gminy z dniem, w którym decyzja o zatwierdzeniu projektu scalenia gruntów stała się ostateczna.
+
+3. Grunty, o których mowa w ust. 1, stają się własnością Skarbu Państwa z dniem, w którym decyzja o zatwierdzeniu projektu scalenia gruntów stała się ostateczna, i z tym dniem wchodzą w skład zasobu nieruchomości Skarbu Państwa.
+
+**Art. 57e.**
+
+1. Postępowaniem scaleniowym prowadzonym na podstawie niniejszego rozdziału mogą być objęte grunty:
+
+- **1)** zdewastowane w wyniku powodzi lub grunty zdegradowane w wyniku powodzi;
+- **2)** sąsiadujące z gruntami, o których mowa w pkt 1, jeżeli objęcie ich postępowaniem scaleniowym jest uzasadnione celami scalenia;
+- **3)** stanowiące własność Skarbu Państwa, w tym grunty wchodzące w skład Zasobu Własności Rolnej Skarbu Państwa, możliwe do wykorzystania jako grunty o równej wartości szacunkowej za grunty, o których mowa w pkt 1 i 2;
+- **4)** sąsiadujące z gruntami, o których mowa w pkt 3, choćby nie stanowiły własności Skarbu Państwa, jeżeli objęcie ich postępowaniem scaleniowym jest uzasadnione celami scalenia.
+
+2. Starosta określa obszar scalenia, którym mogą być objęte grunty położone na terenie jednej gminy lub kilku gmin. Obszar scalenia nie musi stanowić zwartego kompleksu gruntów.
+
+3. W celu umożliwienia wydzielenia gruntów o równej wartości szacunkowej za grunty będące przedmiotem umowy dzierżawy, za zgodą dzierżawcy oraz podmiotu gospodarującego nieruchomością Skarbu Państwa stanowiącą przedmiot umowy dzierżawy, do scalenia mogą być włączone grunty będące przedmiotem tej umowy.
+
+**Art. 57f.**
+
+1. Postępowanie scaleniowe wszczyna się z urzędu.
+
+2. Przed wszczęciem postępowania scaleniowego starosta, w uzgodnieniu z samorządem województwa, dokonuje analizy możliwości przeprowadzenia postępowania scaleniowego, biorąc pod uwagę w szczególności:
+
+- **1)** wynik konsultacji z właścicielami gruntów zdewastowanych w wyniku powodzi lub gruntów zdegradowanych w wyniku powodzi;
+- **2)** informację od podmiotu gospodarującego nieruchomościami Skarbu Państwa o gruntach, które mogą zostać objęte scaleniem;
+- **3)** proponowany obszar scalenia;
+- **4)** zakres zagospodarowania poscaleniowego;
+- **5)** termin oraz szacowane koszty wykonania scalenia gruntów i zagospodarowania poscaleniowego;
+- **6)** wpływ planowanego scalenia gruntów oraz zagospodarowania poscaleniowego na środowisko, w tym na obszary Natura 2000.
+
+**Art. 57g.** Prace scaleniowe oraz zagospodarowanie poscaleniowe finansuje się ze środków budżetu państwa pochodzących z rezerwy celowej przeznaczonej na przeciwdziałanie klęskom żywiołowym i usuwanie ich skutków.
+
+**Art. 57h.**
+
+1. Prace scaleniowe koordynuje i wykonuje samorząd województwa przy pomocy jednostek organizacyjnych właściwego samorządu województwa utworzonych do realizacji tych zadań, a w przypadku braku takich jednostek – na podstawie porozumienia z innym samorządem województwa.
+
+2. Przez prace scaleniowe realizowane na gruntach zdewastowanych w wyniku powodzi lub gruntach zdegradowanych w wyniku powodzi rozumie się także prace i czynności niezbędne do:
+
+- **1)** określenia obszaru scalenia;
+- **2)** opracowania projektu scalenia gruntów;
+- **3)** wyznaczenia na gruncie projektu scalenia gruntów i okazania go uczestnikom scalenia;
+- **4)** stabilizacji punktów granicznych projektu scalenia gruntów trwałymi znakami granicznymi, chyba że warunki terenowe na to nie pozwalają.
+
+**Art. 57i.**
+
+1. Wartość gruntów objętych scaleniem szacuje się na podstawie danych z ewidencji gruntów i budynków według stanu ujawnionego w tej ewidencji na dzień poprzedzający dzień wystąpienia powodzi.
+
+2. Szacunek części składowych gruntów podlegających scaleniu jest wykonywany przez rzeczoznawcę majątkowego. W szacunku nie uwzględnia się wartości krzewów i drzew w wieku do 10 lat, niebędących nasadzeniami.
+
+**Art. 57j.**
+
+1. Decyzja starosty o zatwierdzeniu projektu scalenia gruntów stanowi podstawę do zmiany umowy dzierżawy przez podmiot gospodarujący nieruchomościami Skarbu Państwa albo rozwiązania umowy dzierżawy bez odszkodowania za wcześniejsze rozwiązanie tej umowy.
+
+2. Rozwiązanie umowy dzierżawy i wydanie nieruchomości następują w terminie 12 miesięcy od dnia, w którym decyzja o zatwierdzeniu projektu scalenia gruntów stała się ostateczna. Do rozwiązania umowy dzierżawy nie jest wymagana zgoda dzierżawcy.
+
+**Art. 57k.**
+
+1. Termin objęcia w posiadanie gruntów wydzielonych w wyniku scalenia nie może być dłuższy niż 12 miesięcy od dnia, w którym decyzja o zatwierdzeniu projektu scalenia gruntów stała się ostateczna.
+
+2. Jeżeli grunty wydzielone w wyniku scalenia były objęte umową dzierżawy, objęcie tych gruntów w posiadanie może nastąpić niewcześniej niż po ich wydaniu przez dzierżawcę zgodnie z art. 57j ust. 2.
+
+**Art. 57l.**
+
+1. W przypadku gdy w wyniku analizy, o której mowa w art. 57f ust. 2, starosta ustali, że w zamian za grunty zdewastowane w wyniku powodzi lub grunty zdegradowane w wyniku powodzi, w odniesieniu do których wydał decyzję o odmowie przeprowadzenia rekultywacji na cele rolnicze, nie ma możliwości wydzielenia na rzecz właściciela tych gruntów gruntów o równej wartości szacunkowej ustalonej zgodnie z art. 57i, starosta:
+
+- **1)** informuje właściciela tych gruntów o możliwości złożenia wniosku, o którym mowa w pkt 2;
+- **2)** na wniosek właściciela tych gruntów złożony w terminie 6 miesięcy od dnia doręczenia informacji, o której mowa w pkt 1, wydaje decyzję o ich wykupie na rzecz Skarbu Państwa.
+
+2. Jeżeli przypadek, o którym mowa w ust. 1, dotyczy części działki ewidencyjnej, wykupowi podlega geodezyjnie wydzielona część tej działki. Jeżeli pozostała część działki ewidencyjnej nie nadaje się do prawidłowego wykorzystywania na dotychczasowe cele, wykupowi podlega również ta część.
+
+3. W decyzji, o której mowa w ust. 1 pkt 2, określa się wartość gruntów podlegających wykupowi.
+
+4. Wartość gruntów podlegających wykupowi ustala się na podstawie opinii rzeczoznawcy majątkowego, według stanu tych gruntów na dzień poprzedzający dzień wystąpienia powodzi oraz według wartości rynkowej tych gruntów na dzień wydania decyzji, o której mowa w ust. 1 pkt 2.
+
+5. Przy ustalaniu stanu gruntów, o którym mowa w ust. 4, uwzględnia się dane ujawnione w ewidencji gruntów i budynków w zakresie użytków gruntowych, klas bonitacyjnych oraz powierzchni tych użytków.
+
+6. Z dniem, w którym decyzja, o której mowa w ust. 1 pkt 2, stała się ostateczna, grunty podlegające wykupowi stają się własnością Skarbu Państwa.
+
+7. Zapłata kwoty odpowiadającej wartości gruntów określonej w decyzji, o której mowa w ust. 1 pkt 2, następuje w terminie 14 dni od dnia, w którym decyzja ta stała się ostateczna.
+
+8. Wykup gruntów zdewastowanych w wyniku powodzi lub gruntów zdegradowanych w wyniku powodzi finansuje się ze środków budżetu państwa pochodzących z rezerwy celowej przeznaczonej na przeciwdziałanie klęskom żywiołowym i usuwanie ich skutków.
+
 #### Rozdział 4 Przepisy zmieniające, przepisy przejściowe i końcowe
 
 **Art. 58.** (pominięty)
@@ -2054,5 +2135,5 @@ source: pdf
 
 **Art. 61.** Pierwszy konkurs, o którym mowa w art. 51 ust. 1, minister właściwy do spraw gospodarki ogłosi w okresie 3 miesięcy od dnia wejścia w życie niniejszej ustawy.
 
-**Art. 62.** Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia . Załącznik do ustawy z dnia 16 września 2011 r. (Dz. U. z 2025 r. poz. 1402) Zaświadczenie Na podstawie art. 44 ust. 2 pkt 1 ustawy z dnia 16 września 2011 r. o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi (Dz. U. z 2025 r. poz. 000) potwierdzam, że przedsiębiorca …………………………………………………………………………...…….... ………………………………………………………………………………..…. ……………………………………………………………...…………………… w okresie …………………………………………………………………….…. poniósł szkodę w wyniku powodzi, która wystąpiła na terenie ………………………………………………………………………….……….
+**Art. 62.** Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia .
 

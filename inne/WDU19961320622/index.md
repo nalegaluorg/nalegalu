@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1996-09-13 |
 | Data wydania | 1996-11-20 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-08-10 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19961320622) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1996/622/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -83,7 +83,7 @@ source: pdf
 - **3)** wpływ mieszaniny nieczystości ciekłych na mechaniczno-biologiczne procesy oczyszczania;
 - **4)** ochronę wód przed zanieczyszczeniem.
 
-#### Rozdział 2 Zadania gmin
+#### Rozdział 2 Zadania gmin i związków metropolitalnych
 
 **Art. 2a.**
 
@@ -157,7 +157,7 @@ source: pdf
 - **3)** umów zawartych na odbieranie odpadów komunalnych od właścicieli nieruchomości w celu kontroli wykonywania przez właścicieli nieruchomości i przedsiębiorców obowiązków wynikających z ustawy;
 - **4)** aktualnych informacji wskazanych w ust. 5.
 
-4. Rada gminy lub zgromadzenie związku metropolitalnego może postanowić o zapewnieniu budowy, rozbudowy, modernizacji, utrzymaniu i eksploatacji własnej lub wspólnej z inną gminą lub gminami, lub wspólnej ze związkiem metropolitalnym instalacji do przetwarzania odpadów powstałych z przetworzenia odpadów komunalnych zgodnie z hierarchią sposobów postępowania z odpadami i zasadą bliskości, jeżeli na lokalnym rynku brak jest takich instalacji lub istniejące instalacje mają niewystarczające moce przerobowe.
+4. Rada gminy może postanowić o zapewnieniu budowy, rozbudowy, modernizacji, utrzymaniu i eksploatacji własnej lub wspólnej z inną gminą lub gminami, lub wspólnej ze związkiem metropolitalnym instalacji do przetwarzania odpadów powstałych z przetworzenia odpadów komunalnych zgodnie z hierarchią sposobów postępowania z odpadami i zasadą bliskości, jeżeli na lokalnym rynku brak jest takich instalacji lub istniejące instalacje mają niewystarczające moce przerobowe.
 
 5. Wójt, burmistrz lub prezydent miasta sporządza sprawozdanie dotyczące gospodarowania nieczystościami ciekłymi za poprzedni rok kalendarzowy, zawierające informacje o:
 
@@ -297,6 +297,12 @@ source: pdf
 1. Jeżeli gmina, która uzyskała zezwolenie, o którym mowa w art. 4b ust. 1, nie osiągnęła w danym roku poziomu przygotowania do ponownego użycia i recyklingu odpadów komunalnych, o którym mowa w art. 3b ust. 1, minister właściwy do spraw klimatu cofa to zezwolenie w drodze decyzji i określa termin jej wykonania. Postępowanie w sprawie cofnięcia zezwolenia wszczyna się z urzędu.
 
 2. Cofnięcie zezwolenia, o którym mowa w art. 4b ust. 1, kończy możliwość łącznego zbierania wybranych frakcji odpadów komunalnych w terminie określonym w ust. 1.
+
+**Art. 4ca.**
+
+1. Związek metropolitalny może, w ramach swoich zadań, zapewnić budowę, rozbudowę, modernizację, utrzymanie i eksploatację własnych lub wspólnych z inną gminą lub gminami instalacji do przetwarzania odpadów komunalnych, w tym instalacji komunalnych, o których mowa w art. 38b ust. 1 pkt 2 ustawy z dnia 14 grudnia 2012 r. o odpadach, lub instalacji do przetwarzania odpadów powstałych z przetworzenia odpadów komunalnych, zgodnie z hierarchią sposobów postępowania z odpadami i zasadą bliskości.
+
+2. W sprawach, o których mowa w ust. 1, jest wymagana uchwała zgromadzenia związku metropolitalnego.
 
 #### Rozdział 2a Obowiązki wytwórców odpadów komunalnych
 

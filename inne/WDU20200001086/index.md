@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2020-06-19 |
 | Data wydania | 2020-06-23 |
-| Ostatnia zmiana | 2025-12-11 |
+| Ostatnia zmiana | 2026-10-08 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20200001086) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2020/1086/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -45,9 +45,7 @@ source: pdf
 - **1)** od dnia wejścia w życie ustawy;
 - **2)** przed dniem wejścia w życie ustawy, jeżeli umowy te zostaną dostosowane do warunków określonych w ustawie.
 
-4. W przypadku, o którym mowa w ust. 3 pkt 2, przez umowę kredytu należy rozumieć umowę zmieniającą – dostosowującą umowę kredytu, zawartą przed dniem wejścia w życie ustawy, do warunków określonych w ustawie.
-
-5. Bankiem w rozumieniu ustawy jest bank krajowy, oddział instytucji kredytowej oraz oddział banku zagranicznego, o których mowa w art. 4 ust. 1 pkt 1, 18 i 20 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2024 r. poz. 1646, z późn. zm. ).
+4. W przypadku, o którym mowa w ust. 3 pkt 2, przez umowę kredytu należy rozumieć umowę zmieniającą – dostosowującą umowę kredytu, zawartą przed dniem wejścia w życie ustawy, do warunków określonych w ustawie. [5. Bankiem w rozumieniu ustawy jest bank krajowy, oddział instytucji kredytowej oraz oddział banku zagranicznego, o których mowa w art. 4 ust. 1 pkt 1, 18 i 20 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2024 r. poz. 1646, z późn. zm. ).] <5. Bankiem w rozumieniu ustawy jest bank krajowy, oddział instytucji kredytowej oraz oddział z państwa trzeciego w rozumieniu odpowiednio art. 4 ust. 1 pkt 1, 18 i 20a ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, z późn. zm. ).>
 
 **Art. 3.** Dopłaty nie stanowią przychodu w rozumieniu przepisów o podatku dochodowym od osób fizycznych oraz przepisów o podatku dochodowym od osób prawnych.
 

@@ -22,9 +22,9 @@ source: pdf
 | Typ aktu | Ustawa |
 | Status | akt posiada tekst jednolity |
 | W mocy | tak |
-| Data ogłoszenia | 2012-12-08 |
+| Data ogłoszenia | 2012-12-14 |
 | Data wydania | 2013-01-08 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-12-03 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20130000021) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2013/21/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne
@@ -49,7 +49,7 @@ source: pdf
 - **8)** ścieków;
 - **9)** produktów ubocznych pochodzenia zwierzęcego, w tym produktów przetworzonych, objętych rozporządzeniem (WE) nr 1069/2009, z wyjątkiem tych, które są odpadami przewidzianymi do składowania na składowisku odpadów albo do przekształcania termicznego lub do wykorzystania w zakładzie produkującym biogaz lub w kompostowni, zgodnie z tym rozporządzeniem;
 - **10)** zwłok zwierząt, które poniosły śmierć w inny sposób niż przez ubój, w tym zwierząt uśmierconych w celu wyeliminowania chorób epizootycznych, i które są unieszkodliwiane zgodnie z rozporządzeniem (WE) nr 1069/2009;
-- **11)** mas ziemnych lub skalnych przemieszczanych w związku z wydobywaniem kopalin ze złóż, jeżeli koncesja na wydobywanie kopalin ze złóż lub plan ruchu zakładu górniczego zatwierdzony decyzją, o których mowa w ustawie z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze (Dz. U. z 2023 r. poz. 633), lub miejscowy plan zagospodarowania przestrzennego dla terenu górniczego określają warunki i sposób ich zagospodarowania;
+- **11)** mas ziemnych lub skalnych przemieszczanych w związku z wydobywaniem kopalin ze złóż, jeżeli koncesja na wydobywanie kopalin ze złóż lub plan ruchu zakładu górniczego zatwierdzony decyzją, o których mowa w ustawie z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze (Dz. U. z 2026 r. poz. 69), lub miejscowy plan zagospodarowania przestrzennego dla terenu górniczego określają warunki i sposób ich zagospodarowania;
 - **12)** (uchylony)
 - **13)** substancji, które są przeznaczone do użycia jako materiały paszowe w rozumieniu art. 3 ust. 2 lit. g rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 767/2009 z dnia 13 lipca 2009 r. w sprawie wprowadzania na rynek i stosowania pasz, zmieniającego rozporządzenie (WE) nr 1831/2003 Parlamentu Europejskiego i Rady i uchylającego dyrektywę Rady 79/373/EWG, dyrektywę Komisji 80/511/EWG, dyrektywy Rady 82/471/EWG, 83/228/EWG, 93/74/EWG, 93/113/WE i 96/25/WE oraz decyzję Komisji 2004/217/WE (Dz. Urz. UE L 229 z 01.09.2009, str. 1, z późn. zm. ) i w których skład nie wchodzą produkty uboczne pochodzenia zwierzęcego w rozumieniu art. 3 pkt 1 rozporządzenia (WE) nr 1069/2009 oraz które nie zawierają tych produktów.
 
@@ -79,8 +79,8 @@ source: pdf
 - **10)** odpadach ulegających biodegradacji – rozumie się przez to odpady, które ulegają rozkładowi tlenowemu lub beztlenowemu przy udziale mikroorganizmów;
 - **11)** odpadach weterynaryjnych – rozumie się przez to odpady powstające w związku z badaniem, leczeniem zwierząt lub świadczeniem usług weterynaryjnych, a także w związku z prowadzeniem badań naukowych i doświadczeń na zwierzętach;
 - **12)** (uchylony)
-- **13)** odpadach z wypadków – rozumie się przez to odpady powstające podczas prowadzenia akcji ratowniczej lub gaśniczej, z wyłączeniem:
-    - **a)** odpadów powstałych w wyniku poważnej awarii lub poważnej awarii przemysłowej, w rozumieniu art. 3 pkt 23 i 24 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2022 r. poz. 2556 i 2687 oraz z 2023 r. poz. 877),
+- **13)** odpadach z wypadków – rozumie się przez to odpady powstające podczas prowadzenia akcji ratowniczej lub gaśniczej, z wyłączeniem: zm. ),
+    - **a)** odpadów powstałych w wyniku poważnej awarii lub poważnej awarii przemysłowej, w rozumieniu art. 3 pkt 23 i 24 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2025 r. poz. 647, z późn.
     - **b)** odpadów powstałych w wyniku szkody w środowisku, o której mowa w art. 6 pkt 11 ustawy z dnia 13 kwietnia 2007 r. o zapobieganiu szkodom w środowisku i ich naprawie (Dz. U. z 2020 r. poz. 2187);
 
 - **13a)** odpadach żywności – rozumie się przez to żywność w rozumieniu art. 2 rozporządzenia (WE) nr 178/2002 Parlamentu Europejskiego i Rady z dnia 28 stycznia 2002 r. ustanawiającego ogólne zasady i wymagania prawa żywnościowego, powołującego Europejski Urząd ds. Bezpieczeństwa Żywności oraz ustanawiającego procedury w zakresie bezpieczeństwa żywności (Dz. Urz. WE L 31 z 01.02.2002, str. 1, z późn. zm. ), która stała się odpadami;
@@ -88,7 +88,7 @@ source: pdf
 - **15)** odzysku energii – rozumie się przez to termiczne przekształcanie odpadów w celu odzyskania energii;
 - **15a)** odzysku materiałów – rozumie się przez to każdy odzysk inny niż odzysk energii i ponowne przetwarzanie na materiały, które mogą zostać wykorzystane jako paliwa lub inne środki wytwarzania energii; odzysk materiałów obejmuje w szczególności przygotowanie do ponownego użycia, recykling i prace ziemne;
 - **16)** olejach odpadowych – rozumie się przez to wszelkie mineralne lub syntetyczne oleje smarowe lub przemysłowe, które przestały się nadawać do użytku, do jakiego były pierwotnie przeznaczone, w szczególności zużyte oleje z silników spalinowych i oleje przekładniowe, oleje smarowe, oleje turbinowe oraz oleje hydrauliczne;
-- **17)** PCB – rozumie się przez to polichlorowane bifenyle, polichlorowane trifenyle, monometylotetrachlorodifenylometan, monometylodichlorodifenylometan, monometylodibromodifenylometan oraz mieszaniny zawierające jakąkolwiek z tych substancji w ilości powyżej 0,005% wagowo łącznie;
+- **17)** PCB – rozumie się przez to polichlorowane bifenyle, polichlorowane trifenyle, monometylotetrachlorodifenylometan, monometylodichlorodifenylometan, monometylodibromodifenylometan oraz mieszaniny zawierające jakąkolwiek z tych substancji w ilości powyżej 0,005 % wagowo łącznie;
 - **18)** ponownym użyciu – rozumie się przez to działanie polegające na wykorzystywaniu produktów lub części produktów niebędących odpadami ponownie do tego samego celu, do którego były przeznaczone;
 - **19)** posiadaczu odpadów – rozumie się przez to wytwórcę odpadów lub osobę fizyczną, osobę prawną oraz jednostkę organizacyjną nieposiadającą osobowości prawnej będące w posiadaniu odpadów; domniemywa się, że władający powierzchnią ziemi jest posiadaczem odpadów znajdujących się na nieruchomości;
 - **20)** pośredniku w obrocie odpadami – rozumie się przez to każdego, kto organizuje przetwarzanie odpadów w imieniu innych podmiotów, w tym również podmiot, który nie obejmuje odpadów fizycznie w posiadanie;
@@ -110,7 +110,7 @@ source: pdf
 
 - **30)** unieszkodliwianiu odpadów – rozumie się przez to proces niebędący odzyskiem, nawet jeżeli wtórnym skutkiem takiego procesu jest odzysk substancji lub energii;
 - **31)** współspalarni odpadów – rozumie się przez to zakład lub jego część, których głównym przedmiotem działalności jest wytwarzanie energii lub produktów, w których wraz z paliwami są przekształcane termicznie odpady w celu odzyskania zawartej w nich energii lub w celu ich unieszkodliwiania, obejmujące instalacje i urządzenia służące do prowadzenia procesu termicznego przekształcania wraz z oczyszczaniem gazów odlotowych i wprowadzaniem ich do atmosfery, kontrolą, sterowaniem i monitorowaniem procesów, instalacjami związanymi z przyjmowaniem, wstępnym przetwarzaniem i magazynowaniem odpadów dostarczonych do termicznego przekształcania oraz instalacjami związanymi z magazynowaniem i przetwarzaniem substancji otrzymanych w wyniku spalania i oczyszczania gazów odlotowych;
-- **32)** wytwórcy odpadów – rozumie się przez to każdego, którego działalność lub bytowanie powoduje powstawanie odpadów (pierwotny wytwórca odpadów), oraz każdego, kto przeprowadza wstępną obróbkę, mieszanie lub inne działania powodujące zmianę charakteru lub składu tych odpadów; wytwórcą odpadów powstających w wyniku świadczenia usług w zakresie budowy, rozbiórki, remontu obiektów, czyszczenia zbiorników lub urządzeń oraz sprzątania, konserwacji i napraw jest podmiot, który świadczy usługę, chyba że umowa o świadczenie usługi stanowi inaczej; wytwórcą odpadów zdawanych do portowych urządzeń do odbioru odpadów ze statków w rozumieniu art. 5 pkt 9 ustawy z dnia 12 maja 2022 r. o portowych urządzeniach do odbioru odpadów (Dz. U. poz. 1250) jest podmiot świadczący usługę odbioru odpadów w porcie lub przystani morskiej;
+- **32)** wytwórcy odpadów – rozumie się przez to każdego, którego działalność lub bytowanie powoduje powstawanie odpadów (pierwotny wytwórca odpadów), oraz każdego, kto przeprowadza wstępną obróbkę, mieszanie lub inne działania powodujące zmianę charakteru lub składu tych odpadów; wytwórcą odpadów powstających w wyniku świadczenia usług w zakresie budowy, rozbiórki, remontu obiektów, czyszczenia zbiorników lub urządzeń oraz sprzątania, konserwacji i napraw jest podmiot, który świadczy usługę, chyba że umowa o świadczenie usługi stanowi inaczej; wytwórcą odpadów zdawanych do portowych urządzeń do odbioru odpadów ze statków w rozumieniu art. 5 pkt 9 ustawy z dnia 12 maja 2022 r. o portowych urządzeniach do odbioru odpadów ze statków (Dz. U. poz. 1250) jest podmiot świadczący usługę odbioru odpadów w porcie lub przystani morskiej;
 - **33)** zapobieganiu powstawaniu odpadów – rozumie się przez to środki zastosowane w odniesieniu do produktu, materiału lub substancji, zanim staną się one odpadami, zmniejszające:
     - **a)** ilość odpadów, w tym również przez ponowne użycie lub wydłużenie okresu dalszego używania produktu,
     - **b)** negatywne oddziaływanie wytworzonych odpadów na środowisko i zdrowie ludzi,
@@ -126,7 +126,7 @@ source: pdf
 
 3b. Za odpady niepalne mogą zostać uznane także odpady należące do kategorii innych niż wymienione w załączniku nr 2a do ustawy, jeżeli nie mogą one brać udziału w procesie spalania (nie są zdolne do palenia się), a przez to nie mogą wpływać na rozwój pożaru oraz jego moc, w szczególności ze względu na sposób magazynowania lub składowania tych odpadów, ich skład chemiczny lub postać, niezależnie od przyjętych kodów odpadów zawartych w przepisach wydanych na podstawie art. 4 ust. 3.
 
-3c. Uznania odpadów, o których mowa w ust. 3b, za niepalne dokonuje się indywidualnie w każdym przypadku w odniesieniu do określonego stanu faktycznego. Przy dokonywaniu uznania odpadów za niepalne można na zasadzie dobrowolności, o której mowa w art. 8 ustawy z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej (Dz. U. z 2022 r. poz. 2057 oraz z 2023 r. poz. 1088), wykorzystać opinie rzeczoznawców do spraw zabezpieczeń przeciwpożarowych lub osób, o których mowa w art. 4 ust. 2a tej ustawy, a w przypadku braku takiej możliwości – instytutów badawczych lub ośrodków naukowych specjalizujących się w badaniach w zakresie palności.
+3c. Uznania odpadów, o których mowa w ust. 3b, za niepalne dokonuje się indywidualnie w każdym przypadku w odniesieniu do określonego stanu faktycznego. Przy dokonywaniu uznania odpadów za niepalne można na zasadzie dobrowolności, o której mowa w art. 8 ustawy z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej (Dz. U. z 2025 r. poz. 188 oraz z 2026 r. poz. 815), wykorzystać opinie rzeczoznawców do spraw zabezpieczeń przeciwpożarowych lub osób, o których mowa w art. 4 ust. 2a tej ustawy, a w przypadku braku takiej możliwości – instytutów badawczych lub ośrodków naukowych specjalizujących się w badaniach w zakresie palności.
 
 4. Odpady niebezpieczne oznaczają odpady wykazujące co najmniej jedną spośród właściwości niebezpiecznych. Właściwości powodujące, że odpady są odpadami niebezpiecznymi, oraz warunki uznania odpadów za niebezpieczne, z wyjątkiem warunków uznania odpadów za posiadające właściwości zakaźne, określają przepisy rozporządzenia Komisji (UE) nr 1357/2014 z dnia 18 grudnia 2014 r. zastępującego załącznik III do dyrektywy Parlamentu Europejskiego i Rady 2008/98/WE w sprawie odpadów oraz uchylającej niektóre dyrektywy (Dz. Urz. UE L 365 z 19.12.2014, str. 89, z późn. zm. ), zwanego dalej „rozporządzeniem (UE) nr 1357/2014”, oraz rozporządzenia Rady (UE) 2017/997 z dnia 8 czerwca 2017 r. zmieniającego załącznik III do dyrektywy Parlamentu Europejskiego i Rady 2008/98/WE w odniesieniu do niebezpiecznej właściwości HP 14 „Ekotoksyczne” (Dz. Urz. UE L 150 z 14.06.2017, str. 1), zwanego dalej „rozporządzeniem (UE) 2017/997”.
 
@@ -220,7 +220,7 @@ source: pdf
 
 4. Marszałek województwa, w drodze decyzji wydawanej po zasięgnięciu opinii wojewódzkiego inspektora ochrony środowiska właściwego ze względu na miejsce wytwarzania przedmiotu lub substancji, potwierdza spełnienie warunków uznania za produkt uboczny albo stwierdza niespełnienie tych warunków.
 
-4a. Decyzję potwierdzającą spełnienie warunków uznania przedmiotu lub substancji za produkt uboczny wydaje się na czas oznaczony, nie dłuższy niż 10 lat.
+4a. Decyzję potwierdzającą spełnienie warunków uznania przedmiotu lub substancji za produkt uboczny wydaje się na czas oznaczony, niedłuższy niż 10 lat.
 
 4b. Przed wydaniem opinii, o której mowa w ust. 4, wojewódzki inspektor ochrony środowiska może przeprowadzić kontrolę w zakresie objętym zgłoszeniem, o którym mowa w ust. 2.
 
@@ -235,7 +235,7 @@ source: pdf
 5. Przepisów ust. 1–4 nie stosuje się do przedmiotów lub substancji, które spełniają warunki uznania za produkt uboczny, stanowiących:
 
 - **1)** produkty przetworzenia drewna, takich jak: kora, strużyny, odziomki pomanipulacyjne, wałki połuszczarskie, trociny, wióry, zrębki, zrzyny, szczapy i inne pochodzące z przetworzenia tych produktów, w tym brykiety i pelety, stanowiących mechanicznie przetworzony naturalny surowiec drzewny niezawierający jakichkolwiek innych substancji;
-- **2)** substraty określone w przepisach wydanych na podstawie art. 4 ust. 3 ustawy z dnia 13 lipca 2023 r. o ułatwieniach w przygotowaniu i realizacji inwestycji w zakresie biogazowni rolniczych, a także ich funkcjonowaniu (Dz. U. poz. 1597), wykorzystywane do produkcji biogazu w rozumieniu art. 2 pkt 1 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii (Dz. U. z 2023 r. poz. 1436 i 1597) lub biogazu rolniczego w rozumieniu art. 2 pkt 2 tej ustawy.
+- **2)** substraty określone w przepisach wydanych na podstawie art. 4 ust. 3 ustawy z dnia 13 lipca 2023 r. o ułatwieniach w przygotowaniu i realizacji inwestycji w zakresie biogazowni rolniczych, a także ich funkcjonowaniu (Dz. U. z 2026 r. poz. 52 i 781), wykorzystywane do produkcji biogazu w rozumieniu art. 2 pkt 1 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii (Dz. U. z 2026 r. poz. 68, 516, 900 i 912) lub biogazu rolniczego w rozumieniu art. 2 pkt 2 tej ustawy.
 
 6. Jeżeli szczegółowe warunki uznania przedmiotu lub substancji za produkt uboczny, o których mowa w art. 10 pkt 5, nie zostały określone w przepisach prawa Unii Europejskiej, minister właściwy do spraw klimatu może określić, w drodze rozporządzenia, odrębnie dla jednej lub kilku spraw, dla niektórych przedmiotów lub substancji, szczegółowe warunki uznania przedmiotu lub substancji za produkt uboczny, kierując się względami ochrony środowiska oraz życia lub zdrowia ludzi.
 
@@ -414,7 +414,7 @@ source: pdf
 
 4. Koszty, o których mowa w ust. 2, są ustalane między podmiotami uczestniczącymi w systemie rozszerzonej odpowiedzialności producenta, tak aby nie przekraczały kosztów niezbędnych do świadczenia usług gospodarowania odpadami.
 
-5. Przepisu ust. 2 nie stosuje się do systemów rozszerzonej odpowiedzialności producenta ustanowionych przepisami ustawy z dnia 20 stycznia 2005 r. o recyklingu pojazdów wycofanych z eksploatacji (Dz. U. z 2020 r. poz. 2056), ustawy z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach (Dz. U. z 2022 r. poz. 1113) oraz ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym (Dz. U. z 2022 r. poz. 1622).
+5. Przepisu ust. 2 nie stosuje się do systemów rozszerzonej odpowiedzialności producenta ustanowionych przepisami ustawy z dnia 20 stycznia 2005 r. o recyklingu pojazdów wycofanych z eksploatacji (Dz. U. z 2020 r. poz. 2056), ustawy z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach (Dz. U. z 2025 r. poz. 809) oraz ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym (Dz. U. z 2024 r. poz. 573 oraz z 2026 r. poz. 176).
 
 **Art. 22a.** W ramach systemu rozszerzonej odpowiedzialności producenta wprowadzający produkty do obrotu na terytorium kraju, którzy realizują obowiązki samodzielnie, albo podmioty realizujące w ich imieniu obowiązki:
 
@@ -452,7 +452,7 @@ source: pdf
 
 5. W przypadku zbierania zakaźnych odpadów medycznych lub zakaźnych odpadów weterynaryjnych na terenach zamkniętych zezwolenie, o którym mowa w ust. 4, wydaje regionalny dyrektor ochrony środowiska właściwy ze względu na miejsce zbierania tych odpadów.
 
-6. Zezwolenie, o którym mowa w ust. 4 i 5, może być wydane na okres nie dłuższy niż rok.
+6. Zezwolenie, o którym mowa w ust. 4 i 5, może być wydane na okres niedłuższy niż rok.
 
 7. W przypadku, o którym mowa w ust. 4 i 5, przepisy art. 42 ust. 1 i art. 43 ust. 1 stosuje się odpowiednio.
 
@@ -472,7 +472,7 @@ source: pdf
 
 1. Transport odpadów odbywa się zgodnie z wymaganiami w zakresie ochrony środowiska oraz bezpieczeństwa życia i zdrowia ludzi, w szczególności w sposób uwzględniający właściwości chemiczne i fizyczne odpadów, w tym stan skupienia, oraz zagrożenia, które mogą powodować odpady, w tym zgodnie z wymaganiami określonymi w przepisach wydanych na podstawie ust. 7.
 
-2. Transport odpadów niebezpiecznych stanowiących towary niebezpieczne w rozumieniu art. 2 pkt 4 ustawy z dnia 19 sierpnia 2011 r. o przewozie towarów niebezpiecznych (Dz. U. z 2022 r. poz. 2147 oraz z 2023 r. poz. 1123) odbywa się z zachowaniem przepisów o transporcie towarów niebezpiecznych.
+2. Transport odpadów niebezpiecznych stanowiących towary niebezpieczne w rozumieniu art. 2 pkt 4 ustawy z dnia 19 sierpnia 2011 r. o przewozie towarów niebezpiecznych (Dz. U. z 2024 r. poz. 643) odbywa się z zachowaniem przepisów o transporcie towarów niebezpiecznych.
 
 3. Zlecający usługę transportu odpadów jest obowiązany wskazać transportującemu odpady wykonującemu usługę transportu odpadów miejsce przeznaczenia odpadów oraz posiadacza odpadów, do którego należy dostarczyć odpady.
 
@@ -494,18 +494,18 @@ source: pdf
 - **2)** przemieszczanie odpadów do nieuprawnionego odbiorcy,
 - **3)** naruszenie przepisów o międzynarodowym przemieszczaniu odpadów – pojazd wraz z odpadami może zostać zatrzymany przez Krajową Administrację Skarbową, Straż Graniczną, Policję, Inspekcję Transportu Drogowego oraz organy Inspekcji Ochrony Środowiska.
 
-2. Zatrzymany pojazd wraz z odpadami jest kierowany do najbliższego dostępnego miejsca wyznaczonego w wojewódzkim planie gospodarki odpadami spełniającego warunki magazynowania odpadów. Plan ten w części dotyczącej wyznaczenia miejsc spełniających warunki magazynowania odpadów podlega zaopiniowaniu przez właściwych starostów, na terenie działania których mają zostać wyznaczone te miejsca. Starosta wyraża opinię w terminie nie dłuższym niż miesiąc od dnia otrzymania planu. Nieudzielenie opinii w tym terminie uznaje się za opinię pozytywną.
+2. Zatrzymany pojazd wraz z odpadami jest kierowany do najbliższego dostępnego miejsca wyznaczonego w wojewódzkim planie gospodarki odpadami spełniającego warunki magazynowania odpadów. Plan ten w części dotyczącej wyznaczenia miejsc spełniających warunki magazynowania odpadów podlega zaopiniowaniu przez właściwych starostów, na terenie działania których mają zostać wyznaczone te miejsca. Starosta wyraża opinię w terminie niedłuższym niż miesiąc od dnia otrzymania planu. Nieudzielenie opinii w tym terminie uznaje się za opinię pozytywną.
 
 2a. Skierowanie, o którym mowa w ust. 2, polega na:
 
 - **1)** nadzorowaniu przejazdu tego pojazdu przez funkcjonariuszy lub inspektorów podmiotów, o których mowa w ust. 1, albo
 - **2)** usunięciu pojazdu przez jego przewiezienie lub holowanie.
 
-2b. Dyspozycję przewiezienia lub holowania pojazdu wydaje się podmiotowi, któremu starosta właściwy ze względu na miejsce kontroli powierzył zadanie usuwania pojazdów w trybie art. 130a ust. 5f ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2023 r. poz. 1047, 919, 1053, 1088, 1123 i 1193), a jeżeli jest to niemożliwe, dyspozycję wydaje się innemu przedsiębiorcy prowadzącemu działalność gospodarczą obejmującą usuwanie pojazdów.
+2b. Dyspozycję przewiezienia lub holowania pojazdu wydaje się podmiotowi, któremu starosta właściwy ze względu na miejsce kontroli powierzył zadanie usuwania pojazdów w trybie art. 130a ust. 5f ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2024 r. poz. 1251, z późn. zm. ), a jeżeli jest to niemożliwe, dyspozycję wydaje się innemu przedsiębiorcy prowadzącemu działalność gospodarczą obejmującą usuwanie pojazdów.
 
-2c. Jeżeli w związku z ujawnieniem przypadków, o których mowa w ust. 1, niezbędne jest przeprowadzenie czynności, o których mowa w art. 217, art. 228 oraz art. 308 § 1 i 2 ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2022 r. poz. 1375, z późn. zm. ), skierowanie, o którym mowa w ust. 2, jest realizowane po wykonaniu tych czynności.
+2c. Jeżeli w związku z ujawnieniem przypadków, o których mowa w ust. 1, niezbędne jest przeprowadzenie czynności, o których mowa w art. 217, art. 228 oraz art. 308 § 1 i 2 ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2026 r. poz. 490, 421, 638, 760, 882 i 901), skierowanie, o którym mowa w ust. 2, jest realizowane po wykonaniu tych czynności.
 
-3. Miejsca, o których mowa w ust. 2, wyznacza się uwzględniając jedno miejsce magazynowania odpadów na 1 mln mieszkańców w województwie, nie więcej jednak niż trzy miejsca w województwie.
+3. Miejsca, o których mowa w ust. 2, wyznacza się uwzględniając jedno miejsce magazynowania odpadów na 1 mln mieszkańców w województwie, niewięcej jednak niż trzy miejsca w województwie.
 
 4. Starosta w terminie 6 miesięcy od uchwalenia wojewódzkiego planu gospodarki odpadami utworzy miejsce, o którym mowa w ust. 2.
 
@@ -521,7 +521,7 @@ source: pdf
 
 10. W przypadku konieczności ustalenia podmiotu odpowiedzialnego za gospodarowanie odpadami zwrot pojazdu z miejsca, o którym mowa w ust. 2, następuje po przedstawieniu podmiotowi, o którym mowa w ust. 1, ostatecznej decyzji, o której mowa w art. 24b ust. 3, albo rozstrzygnięcia wydanego na podstawie przepisów o międzynarodowym przemieszczaniu odpadów.
 
-11. Jeżeli ustały przyczyny uzasadniające przechowywanie pojazdu w miejscu, o którym mowa w ust. 2, starosta właściwy ze względu na miejsce, na które został skierowany zatrzymany pojazd wraz z odpadami, zawiadamia uprawnionego o możliwości odebrania pojazdu. W przypadku nieodebrania pojazdu w terminie 60 dni od dnia otrzymania zawiadomienia stosuje się odpowiednio przepisy działu II rozdziału 6 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2022 r. poz. 479, z późn. zm. ), dotyczące egzekucji należności pieniężnych z ruchomości. Zawiadomienie zawiera pouczenie o skutkach nieodebrania pojazdu w terminie.
+11. Jeżeli ustały przyczyny uzasadniające przechowywanie pojazdu w miejscu, o którym mowa w ust. 2, starosta właściwy ze względu na miejsce, na które został skierowany zatrzymany pojazd wraz z odpadami, zawiadamia uprawnionego o możliwości odebrania pojazdu. W przypadku nieodebrania pojazdu w terminie 60 dni od dnia otrzymania zawiadomienia stosuje się odpowiednio przepisy działu II rozdziału 6 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2026 r. poz. 268, 516, 739 i 1003), dotyczące egzekucji należności pieniężnych z ruchomości. Zawiadomienie zawiera pouczenie o skutkach nieodebrania pojazdu w terminie.
 
 12. Od dnia następującego po upływie terminu wniesienia opłat, o których mowa w ust. 6, nalicza się odsetki ustawowe. Opłaty wraz z odsetkami podlegają egzekucji w trybie i na zasadach określonych w ustawie z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji.
 
@@ -551,11 +551,11 @@ source: pdf
 
 3. Magazynowanie odpadów jest prowadzone wyłącznie w ramach wytwarzania, zbierania lub przetwarzania odpadów.
 
-4. Odpady, z wyjątkiem odpadów przeznaczonych do składowania, mogą być magazynowane, jeżeli konieczność magazynowania wynika z procesów technologicznych lub organizacyjnych i nie przekracza terminów uzasadnionych zastosowaniem tych procesów, nie dłużej jednak niż przez 3 lata.
+4. Odpady, z wyjątkiem odpadów przeznaczonych do składowania, mogą być magazynowane, jeżeli konieczność magazynowania wynika z procesów technologicznych lub organizacyjnych i nie przekracza terminów uzasadnionych zastosowaniem tych procesów, niedłużej jednak niż przez 3 lata.
 
 4a. (uchylony) 4b. (uchylony)
 
-5. Odpady przeznaczone do składowania mogą być magazynowane wyłącznie w celu zebrania odpowiedniej ilości tych odpadów do transportu na składowisko odpadów, nie dłużej jednak niż przez rok.
+5. Odpady przeznaczone do składowania mogą być magazynowane wyłącznie w celu zebrania odpowiedniej ilości tych odpadów do transportu na składowisko odpadów, niedłużej jednak niż przez rok.
 
 6. Okresy magazynowania odpadów, o których mowa w ust. 4 i 5, są liczone łącznie dla wszystkich kolejnych posiadaczy tych odpadów.
 
@@ -582,8 +582,8 @@ source: pdf
 
 6g. Wojewódzki inspektor ochrony środowiska wykorzystuje dostęp do rejestrowanego obrazu w czasie rzeczywistym w przypadku:
 
-- **1)** prowadzonej kontroli, o której mowa w art. 9 ustawy z dnia 20 lipca 1991 r. o Inspekcji Ochrony Środowiska (Dz. U. z 2023 r. poz. 824 i 1195);
-- **2)** powzięcia uzasadnionego podejrzenia popełnienia przestępstwa przeciwko środowisku określonego w art. 182, art. 183 lub art. 186 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2022 r. poz. 1138, z późn. zm. ) albo wykroczenia określonego w art. 154 § 2 ustawy z dnia 20 maja 1971 r. – Kodeks wykroczeń (Dz. U. z 2022 r. poz. 2151, z późn. zm. ), albo wykroczeń, o których mowa w art. 10b ust. 1 pkt 1–15 ustawy z dnia 20 lipca 1991 r. o Inspekcji Ochrony Środowiska.
+- **1)** prowadzonej kontroli, o której mowa w art. 9 ustawy z dnia 20 lipca 1991 r. o Inspekcji Ochrony Środowiska (Dz. U. z 2024 r. poz. 425 oraz z 2025 r. poz. 1863);
+- **2)** powzięcia uzasadnionego podejrzenia popełnienia przestępstwa przeciwko środowisku określonego w art. 182, art. 183 lub art. 186 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383, 1818 i 1872 oraz z 2026 r. poz. 902 i 988) albo wykroczenia określonego w art. 154 § 2 ustawy z dnia 20 maja 1971 r. – Kodeks wykroczeń (Dz. U. z 2025 r. poz. 734, 1676, 1814, 1818 i 1872), albo wykroczeń, o których mowa w art. 10b ust. 1 pkt 1– 15 ustawy z dnia 20 lipca 1991 r. o Inspekcji Ochrony Środowiska.
 
 6h. Posiadacz odpadów obowiązany do uzyskania zezwolenia na zbieranie odpadów lub zezwolenia na przetwarzanie odpadów, pozwolenia na wytwarzanie odpadów uwzględniającego zbieranie lub przetwarzanie odpadów lub pozwolenia zintegrowanego uwzględniającego zbieranie lub przetwarzanie odpadów, prowadzący magazynowanie odpadów lub zarządzający składowiskiem odpadów zapewnia dostępność obrazu w czasie rzeczywistym wojewódzkiemu inspektorowi ochrony środowiska, o którym mowa w ust. 6f, przez przekazanie informacji umożliwiających logowanie do wizyjnego systemu kontroli miejsca magazynowania lub składowania odpadów w sposób zapewniający zachowanie tych informacji w poufności. Informacje te mogą podlegać weryfikacji przez wojewódzkiego inspektora ochrony środowiska, która polega na próbnym zalogowaniu się przez wojewódzkiego inspektora ochrony środowiska do wizyjnego systemu kontroli miejsca magazynowania lub składowania odpadów, w terminie ustalonym z podmiotem, którego ta weryfikacja dotyczy.
 
@@ -642,7 +642,7 @@ source: pdf
 - **2)** zakres i sposób przeprowadzenia działań mających na celu usunięcie odpadów przez ten organ;
 - **3)** termin rozpoczęcia i zakończenia działań, o których mowa w pkt 2.
 
-4. Decyzja, o której mowa w ust. 3, podlega natychmiastowemu wykonaniu. Przepisów art. 61 § 3 i 4 ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2023 r. poz. 259 i 803) nie stosuje się.
+4. Decyzja, o której mowa w ust. 3, podlega natychmiastowemu wykonaniu. Przepisów art. 61 § 3 i 4 ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2026 r. poz. 143 i 846) nie stosuje się.
 
 5. Decyzję, o której mowa w ust. 3, wydaje się po zasięgnięciu opinii w sprawie spełnienia przesłanek konieczności niezwłocznego usunięcia odpadów:
 
@@ -670,7 +670,7 @@ source: pdf
 - **1)** kosztów, o których mowa w ust. 6,
 - **2)** różnicy, o której mowa w ust. 8 – przedawnia się po upływie 10 lat od dnia, w którym decyzja, o której mowa odpowiednio w ust. 8 albo 9, stała się ostateczna.
 
-11. Do należności z tytułu obowiązku zwrotu kosztów poniesionych przez właściwy organ, w ramach realizacji działań polegających na usunięciu odpadów i gospodarowaniu nimi, stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2022 r. poz. 2651, z późn. zm. ), z tym że uprawnienia organów podatkowych przysługują właściwemu organowi.
+11. Do należności z tytułu obowiązku zwrotu kosztów poniesionych przez właściwy organ, w ramach realizacji działań polegających na usunięciu odpadów i gospodarowaniu nimi, stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622, 825, 846, 875 i 1098), z tym że uprawnienia organów podatkowych przysługują właściwemu organowi.
 
 12. Przepisów ust. 1–11 nie stosuje się, w przypadku gdy:
 
@@ -879,7 +879,7 @@ source: pdf
     - **b)** określenie polityki w zakresie gospodarki odpadami wraz z planowanymi technologiami i metodami jej realizacji lub polityki w zakresie postępowania z odpadami stwarzającymi problemy z ich zagospodarowaniem, w tym: – środki, jakie należy zastosować, aby udoskonalić z punktu widzenia ochrony środowiska przygotowanie do ponownego użycia, recykling, inny niż recykling odzysk oraz unieszkodliwianie odpadów, – środki zachęcające do selektywnego zbierania bioodpadów w celu ich kompostowania, fermentacji lub przetwarzania w inny sposób, który zapewnia wysoki poziom ochrony środowiska, stosowania bezpiecznych dla środowiska materiałów wyprodukowanych z bioodpadów, przy zachowaniu wysokiego poziomu ochrony życia i zdrowia ludzi oraz środowiska,
     - **c)** informacje dotyczące kryteriów lokalizacji instalacji gospodarowania odpadami oraz mocy przerobowych przyszłych instalacji unieszkodliwiania odpadów lub istotnych dla systemu gospodarki odpadami instalacji odzysku – jeżeli jest to konieczne;
 
-- **4a)** kierunki działań w celu zapobiegania powstawaniu odpadów z produktów, w tym opakowań jednorazowego użytku z tworzyw sztucznych, oraz działania służące zmniejszeniu stosowania produktów jednorazowego użytku z tworzyw sztucznych wymienionych w załączniku nr 6 do ustawy z dnia 11 maja 2001 r. o obowiązkach przedsiębiorców w zakresie gospodarowania niektórymi odpadami oraz o opłacie produktowej (Dz. U. z 2020 r. poz. 1903 oraz z 2023 r. poz. 877) będących opakowaniami;
+- **4a)** kierunki działań w celu zapobiegania powstawaniu odpadów z produktów, w tym opakowań jednorazowego użytku z tworzyw sztucznych, oraz działania służące zmniejszeniu stosowania produktów jednorazowego użytku z tworzyw sztucznych wymienionych w załączniku nr 6 do ustawy z dnia 11 maja 2001 r. o obowiązkach przedsiębiorców w zakresie gospodarowania niektórymi odpadami oraz o opłacie produktowej (Dz. U. z 2024 r. poz. 433 oraz z 2026 r. poz. 176) będących opakowaniami;
 - **5)** harmonogram, określenie wykonawców i sposobu finansowania oraz przewidywane koszty zadań wynikających z przyjętych kierunków działań, o których mowa w pkt 4;
 - **6)** informację o strategicznej ocenie oddziaływania planu na środowisko;
 - **6a)** ocenę, w jaki sposób plan wspiera działania zmierzające do osiągnięcia celów i spełnienia wymagań wynikających z przepisów prawa Unii Europejskiej w zakresie gospodarki odpadami;
@@ -903,7 +903,7 @@ source: pdf
 - **3)** wskaźniki jakościowe lub ilościowe w celu monitorowania i oceny wdrażania środków służących zapobieganiu powstawaniu odpadów żywności;
 - **4)** działania rekomendowane do realizacji w zakresie zapobiegania powstawaniu odpadów żywności.
 
-2. W przypadku przeprowadzenia strategicznej oceny oddziaływania planu gospodarki odpadami na środowisko podsumowanie, o którym mowa w art. 55 ust. 3 ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2023 r. poz. 1094 i 1113), a w przypadku odstąpienia od jej przeprowadzenia – uzasadnienie, o którym mowa w art. 42 pkt 2 tej ustawy, stanowi załącznik do planu.
+2. W przypadku przeprowadzenia strategicznej oceny oddziaływania planu gospodarki odpadami na środowisko podsumowanie, o którym mowa w art. 55 ust. 3 ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2026 r. poz. 670, 875 i 1097), a w przypadku odstąpienia od jej przeprowadzenia – uzasadnienie, o którym mowa w art. 42 pkt 2 tej ustawy, stanowi załącznik do planu.
 
 3. Plany gospodarki odpadami mogą zawierać, z uwzględnieniem uwarunkowań geograficznych i obszaru objętego planem, następujące informacje:
 
@@ -967,7 +967,7 @@ source: pdf
 
 5. Po zaopiniowaniu projektu wojewódzkiego planu gospodarki odpadami przez organy, o których mowa w ust. 4, zarząd województwa jest obowiązany przekazać projekt wojewódzkiego planu gospodarki odpadami do zaopiniowania, a projekt planu inwestycyjnego do uzgodnienia, ministrowi właściwemu do spraw klimatu.
 
-6. Organy, o których mowa w ust. 4 i 5, wyrażają opinie w terminie nie dłuższym niż miesiąc od dnia otrzymania projektu. Nieudzielenie opinii w tym terminie uznaje się za opinię pozytywną.
+6. Organy, o których mowa w ust. 4 i 5, wyrażają opinie w terminie niedłuższym niż miesiąc od dnia otrzymania projektu. Nieudzielenie opinii w tym terminie uznaje się za opinię pozytywną.
 
 6a. Jeżeli minister właściwy do spraw klimatu nie zgłasza uwag do projektu planu inwestycyjnego w terminie, o którym mowa w ust. 6, projekt uznaje się za uzgodniony.
 
@@ -983,7 +983,7 @@ source: pdf
 
 2. Minister właściwy do spraw klimatu, na rok przed przystąpieniem do opracowania projektu KPZPO, przekazuje ministrom, o których mowa w ust. 1, informację o zamiarze opracowania projektu KPZPO.
 
-3. Ministrowie, o których mowa w ust. 1, każdy w zakresie swojej właściwości, przygotowują i przekazują ministrowi właściwemu do spraw klimatu, nie później niż w terminie 6 miesięcy od dnia otrzymania informacji, o której mowa w ust. 2, informacje niezbędne do opracowania KPZPO, obejmujące w szczególności:
+3. Ministrowie, o których mowa w ust. 1, każdy w zakresie swojej właściwości, przygotowują i przekazują ministrowi właściwemu do spraw klimatu, niepóźniej niż w terminie 6 miesięcy od dnia otrzymania informacji, o której mowa w ust. 2, informacje niezbędne do opracowania KPZPO, obejmujące w szczególności:
 
 - **1)** wskazanie celów dotyczących zapobiegania powstawaniu odpadów;
 - **2)** wdrożone oraz proponowane działania;
@@ -1009,13 +1009,13 @@ source: pdf
 
 **Art. 37.**
 
-1. Plany gospodarki odpadami podlegają aktualizacji nie rzadziej niż co 6 lat.
+1. Plany gospodarki odpadami podlegają aktualizacji nierzadziej niż co 6 lat.
 
 1a. Aktualizacja polega na zmianie planu gospodarki odpadami co najmniej w zakresie wskazanym w art. 35 ust. 1, 3 i 4 i art. 35a ust. 1 i 2 albo na uchwaleniu nowego planu gospodarki odpadami.
 
 1b. Plany gospodarki odpadami mogą być zmieniane między aktualizacjami w zakresie innym niż wskazany w ust. 1a.
 
-2. Zarząd województwa przedkłada projekt zaktualizowanego wojewódzkiego planu gospodarki odpadami, w celu uchwalenia, sejmikowi województwa, nie później niż na miesiąc przed upływem terminu jego aktualizacji.
+2. Zarząd województwa przedkłada projekt zaktualizowanego wojewódzkiego planu gospodarki odpadami, w celu uchwalenia, sejmikowi województwa, niepóźniej niż na miesiąc przed upływem terminu jego aktualizacji.
 
 3. Przepisy art. 36 i art. 36a stosuje się odpowiednio do aktualizacji planów gospodarki odpadami, o której mowa w ust. 1, oraz do zmian planów gospodarki odpadami, o których mowa w ust. 1b.
 
@@ -1085,9 +1085,9 @@ source: pdf
 
 3. Organem właściwym jest:
 
-- **1)** marszałek województwa:
-    - **a)** dla przedsięwzięć mogących zawsze znacząco oddziaływać na środowisko w rozumieniu ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko,
-    - **b)** dla odpadów innych niż niebezpieczne poddawanych odzyskowi w procesie odzysku polegającym na wypełnianiu terenów niekorzystnie przekształconych, jeżeli ilość umieszczanych w wyrobisku lub zapadlisku odpadów jest nie mniejsza niż 10 Mg na dobę lub całkowita pojemność wyrobiska lub zapadliska jest nie mniejsza niż 25 000 Mg,
+- **1)** marszałek województwa: o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko,
+    - **a)** dla przedsięwzięć mogących zawsze znacząco oddziaływać na środowisko w rozumieniu ustawy z dnia 3 października 2008 r.
+    - **b)** dla odpadów innych niż niebezpieczne poddawanych odzyskowi w procesie odzysku polegającym na wypełnianiu terenów niekorzystnie przekształconych, jeżeli ilość umieszczanych w wyrobisku lub zapadlisku odpadów jest niemniejsza niż 10 Mg na dobę lub całkowita pojemność wyrobiska lub zapadliska jest niemniejsza niż 25 000 Mg,
     - **c)** dla instalacji komunalnych,
     - **d)** do wydania zezwolenia na zbieranie odpadów, w przypadku gdy maksymalna łączna masa wszystkich rodzajów odpadów magazynowanych w okresie roku przekracza 3000 Mg;
 
@@ -1101,7 +1101,7 @@ source: pdf
 
 6a. Organ właściwy wydaje zezwolenie na zbieranie odpadów lub zezwolenie na przetwarzanie odpadów po zasięgnięciu opinii wójta, burmistrza lub prezydenta miasta, właściwych ze względu na miejsce prowadzenia zbierania odpadów lub przetwarzania odpadów. Wymóg zasięgania opinii prezydenta miasta nie dotyczy prezydenta miasta na prawach powiatu, jeżeli jest on organem właściwym do wydania zezwolenia.
 
-6b. W przypadku niewydania opinii w terminie określonym w art. 106 § 3 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2023 r. poz. 775 i 803) przyjmuje się, że wydano opinię pozytywną.
+6b. W przypadku niewydania opinii w terminie określonym w art. 106 § 3 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691) przyjmuje się, że wydano opinię pozytywną.
 
 7. (uchylony)
 
@@ -1133,16 +1133,16 @@ source: pdf
 
 5a. Przepisu ust. 1a nie stosuje się w przypadku, gdy zezwolenie na przetwarzanie odpadów dotyczy odzysku poza instalacjami i urządzeniami lub przygotowania do ponownego użycia.
 
-6. W przypadku istotnej zmiany zezwolenia na zbieranie odpadów, zezwolenia na przetwarzanie odpadów lub pozwolenia na wytwarzanie odpadów uwzględniającego zbieranie lub przetwarzanie odpadów stosuje się przepisy ust. 1–5a.
+6. W przypadku istotnej zmiany zezwolenia na zbieranie odpadów, zezwolenia na przetwarzanie odpadów lub pozwolenia na wytwarzanie odpadów uwzględniającego zbieranie lub przetwarzanie odpadów stosuje się przepisy ust. 1– 5a.
 
-7. Do kontroli, o której mowa w ust. 1, 1a i 6, nie stosuje się art. 48 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2023 r. poz. 221, 641 i 803).
+7. Do kontroli, o której mowa w ust. 1, 1a i 6, nie stosuje się art. 48 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507).
 
 8. Przepisów dotyczących przeprowadzania kontroli przez komendanta powiatowego (miejskiego) Państwowej Straży Pożarnej oraz wykonania operatu przeciwpożarowego, o którym mowa w art. 42 ust. 4b pkt 1, nie stosuje się w przypadku:
 
 - **1)** zakładu stwarzającego zagrożenie wystąpienia poważnej awarii przemysłowej, o którym mowa w art. 3 pkt 48a ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska;
 - **2)** zezwoleń na zbieranie odpadów, zezwoleń na przetwarzanie odpadów oraz pozwoleń na wytwarzanie odpadów uwzględniających zbieranie lub przetwarzanie odpadów, które dotyczą wyłącznie odpadów niepalnych.
 
-9. Do kontroli, o której mowa w ust. 1a, stosuje się odpowiednio przepisy ustawy z dnia 24 sierpnia 1991 r. o Państwowej Straży Pożarnej (Dz. U. z 2022 r. poz. 1969 oraz z 2023 r. poz. 240, 347, 641 i 1088) dotyczące czynności kontrolno-rozpoznawczych.
+9. Do kontroli, o której mowa w ust. 1a, stosuje się odpowiednio przepisy ustawy z dnia 24 sierpnia 1991 r. o Państwowej Straży Pożarnej (Dz. U. z 2025 r. poz. 1312 i 1366 oraz z 2026 r. poz. 252, 646 i 821) dotyczące czynności kontrolno-rozpoznawczych.
 
 **Art. 41b.**
 
@@ -1218,7 +1218,7 @@ source: pdf
     - **a)** posiadacza odpadów będącego osobą fizyczną prowadzącą działalność gospodarczą,
     - **b)** wspólnika, prokurenta, członka zarządu lub członka rady nadzorczej posiadacza odpadów będącego osobą prawną albo jednostką organizacyjną nieposiadającą osobowości prawnej – za przestępstwa przeciwko środowisku lub przestępstwa, o których mowa w art. 163, art. 164 lub art. 168 w związku z art. 163 § 1 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny;
 
-- **2)** zaświadczenie o niekaralności posiadacza odpadów za przestępstwa przeciwko środowisku na podstawie przepisów ustawy z dnia 28 października 2002 r. o odpowiedzialności podmiotów zbiorowych za czyny zabronione pod groźbą kary (Dz. U. z 2023 r. poz. 659);
+- **2)** zaświadczenie o niekaralności posiadacza odpadów za przestępstwa przeciwko środowisku na podstawie przepisów ustawy z dnia 28 października 2002 r. o odpowiedzialności podmiotów zbiorowych za czyny zabronione pod groźbą kary (Dz. U. z 2024 r. poz. 1822 oraz z 2026 r. poz. 516);
 - **3)** oświadczenie o niekaralności osób, o których mowa w pkt 1, lub o liczbie prawomocnych wyroków skazujących te osoby, za wykroczenia określone w art. 183, art. 189 ust. 2 pkt 6 lub art. 191;
 - **4)** oświadczenie, że w stosunku do:
     - **a)** osoby, o której mowa w pkt 1 lit. a,
@@ -1230,7 +1230,7 @@ source: pdf
 
 3b. Oświadczenia, o których mowa w ust. 3a pkt 3–5, składa się pod rygorem odpowiedzialności karnej za składanie fałszywych zeznań. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych zeznań.
 
-3c. Do wniosku o wydanie zezwolenia na zbieranie odpadów oraz do wniosku o wydanie zezwolenia na przetwarzanie odpadów dołącza się decyzję o warunkach zabudowy i zagospodarowania terenu, o której mowa w art. 4 ust. 2 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym (Dz. U. z 2023 r. poz. 977), w przypadku gdy dla terenu, którego wniosek dotyczy, nie został uchwalony miejscowy plan zagospodarowania przestrzennego, chyba że uzyskanie decyzji o warunkach zabudowy i zagospodarowania terenu nie jest wymagane.
+3c. Do wniosku o wydanie zezwolenia na zbieranie odpadów oraz do wniosku o wydanie zezwolenia na przetwarzanie odpadów dołącza się decyzję o warunkach zabudowy i zagospodarowania terenu, o której mowa w art. 4 ust. 2 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym (Dz. U. z 2026 r. poz. 538, 781, 864 i 912), w przypadku gdy dla terenu, którego wniosek dotyczy, nie został uchwalony miejscowy plan zagospodarowania przestrzennego, chyba że uzyskanie decyzji o warunkach zabudowy i zagospodarowania terenu nie jest wymagane.
 
 3d. Do wniosku o wydanie zezwolenia na zbieranie odpadów oraz do wniosku o wydanie zezwolenia na przetwarzanie odpadów, poprzedzonych decyzją o środowiskowych uwarunkowaniach wydaną w postępowaniu wymagającym udziału społeczeństwa, dołącza się załącznik graficzny określający przewidywany teren, na którym będzie realizowane przedsięwzięcie, oraz przewidywany obszar, na który będzie oddziaływać przedsięwzięcie, o ile dołączenie tego załącznika było wymagane przez przepisy obowiązujące w dniu złożenia wniosku o wydanie decyzji o środowiskowych uwarunkowaniach, w szczególności mapę, o której mowa w art. 74 ust. 1 pkt 3a ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko.
 
@@ -1307,7 +1307,7 @@ source: pdf
 
 4. W zezwoleniu na przetwarzanie odpadów można dodatkowo określić uzasadnione technologicznie warunki eksploatacyjne odbiegające od normalnych oraz czas ich utrzymywania, uzasadniony względami technologicznymi.
 
-5. W przypadku nowej instalacji do przetwarzania odpadów, zezwolenie na przetwarzanie odpadów może dodatkowo określać warunki eksploatacyjne odbiegające od normalnych na czas potrzebny do rozruchu tej instalacji i osiągnięcia przez nią mocy przerobowej, nie dłuższy niż rok.
+5. W przypadku nowej instalacji do przetwarzania odpadów, zezwolenie na przetwarzanie odpadów może dodatkowo określać warunki eksploatacyjne odbiegające od normalnych na czas potrzebny do rozruchu tej instalacji i osiągnięcia przez nią mocy przerobowej, niedłuższy niż rok.
 
 6. Przepisu ust. 4 i 5 nie stosuje się do składowiska odpadów.
 
@@ -1325,11 +1325,24 @@ source: pdf
 
 **Art. 44.**
 
-1. Zezwolenie na zbieranie odpadów i zezwolenie na przetwarzanie odpadów wydaje się na czas oznaczony, nie dłuższy niż 10 lat.
+1. Zezwolenie na zbieranie odpadów i zezwolenie na przetwarzanie odpadów wydaje się na czas oznaczony, niedłuższy niż 10 lat.
 
-2. Zezwolenie na przetwarzanie dla prowadzącego zakład recyklingu statków wydaje się na czas oznaczony, nie dłuższy niż 5 lat.
+2. Zezwolenie na przetwarzanie dla prowadzącego zakład recyklingu statków wydaje się na czas oznaczony, niedłuższy niż 5 lat.
 
-3. Zezwolenie, o którym mowa w ust. 2, może być przedłużone na czas oznaczony, nie dłuższy niż kolejne 5 lat.
+3. Zezwolenie, o którym mowa w ust. 2, może być przedłużone na czas oznaczony, niedłuższy niż kolejne 5 lat. <4. Jeżeli właściwy organ w terminie 60 dni od dnia doręczenia temu organowi wniosku o przedłużenie okresu obowiązywania zezwolenia na zbieranie odpadów lub zezwolenia na przetwarzanie odpadów nie wyda decyzji o odmowie przedłużenia zezwolenia albo decyzji o przedłużeniu zezwolenia, uznaje się, że z dniem następującym po dniu, w którym upłynął termin na wydanie decyzji, zezwolenie na zbieranie odpadów lub zezwolenie na przetwarzanie odpadów zostało przedłużone na okres wskazany przez posiadacza odpadów, niedłuższy jednak niż do upływu 10 lat od dnia wydania zezwolenia, o którego przedłużenie ubiegał się posiadacz odpadów, na warunkach określonych w tym zezwoleniu. Przepisy działu II rozdziału 8a ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego stosuje się, z tym że organ niezwłocznie wydaje z urzędu zaświadczenie o milczącym załatwieniu sprawy.
+
+5. Przepisu ust. 4 nie stosuje się:
+
+- **1)** do zezwolenia na zbieranie zakaźnych odpadów medycznych lub zakaźnych odpadów weterynaryjnych, o których mowa w art. 23 ust. 4 i 5;
+- **2)** w przypadku gdy posiadacz odpadów ubiega się równocześnie o dokonanie innych niż przedłużenie okresu obowiązywania zmian w posiadanym zezwoleniu na zbieranie odpadów lub zezwoleniu na przetwarzanie odpadów.
+
+6. W przypadku gdy posiadacz odpadów ubiega się o przedłużenie zezwolenia na zbieranie odpadów lub zezwolenia na przetwarzanie odpadów, na warunkach określonych w ust. 4 i 5, do wniosku dołącza się dokumenty wskazane w art. 42 ust. 3a, 4a i 5.
+
+7. Oświadczenia, o których mowa w art. 42 ust. 3a pkt 3–5, składa się pod rygorem odpowiedzialności karnej za składanie fałszywych zeznań. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych zeznań.
+
+8. Do przedłużenia okresu obowiązywania zezwolenia na zbieranie odpadów lub zezwolenia na przetwarzanie odpadów przepisy art. 41 ust. 6a i 6b oraz art. 42 ust. 7 stosuje się.
+
+9. Ilekroć w ustawie jest mowa o zezwoleniu na zbieranie odpadów lub zezwoleniu na przetwarzanie odpadów, rozumie się przez to również zezwolenie przedłużone w trybie milczącego załatwienia sprawy, o którym mowa w ust. 4, wraz z zaświadczeniem, o którym mowa w tym przepisie.
 
 **Art. 45.**
 
@@ -1351,7 +1364,7 @@ source: pdf
     - **b)** który jedynie transportuje lub przechowuje pasze lecznicze lub produkty pośrednie wyłącznie w zaplombowanych opakowaniach lub pojemnikach,
     - **c)** prowadzący handel detaliczny paszami leczniczymi dla zwierząt domowych – który zbiera niezużyte lub przeterminowane pasze lecznicze lub produkty pośrednie od podmiotów, które jedynie kupują, przechowują lub transportują pasze lecznicze do stosowania wyłącznie w swoim gospodarstwie, od posiadaczy zwierząt futerkowych oraz posiadaczy zwierząt domowych;
 
-- **13)** zbierającego odpady opakowaniowe powstałe z opakowań, o których mowa w załączniku nr 1a do ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi (Dz. U. z 2024 r. poz. 927 i 1911), przekazane mu przez podmioty, o których mowa w pkt 1.
+- **13)** zbierającego odpady opakowaniowe powstałe z opakowań, o których mowa w załączniku nr 1a do ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi (Dz. U. z 2026 r. poz. 619), przekazane mu przez podmioty, o których mowa w pkt 1.
 
 2. Podmiot, o którym mowa w ust. 1 pkt 1, jest obowiązany posiadać umowę zawartą w formie pisemnej pod rygorem nieważności, z posiadaczem odpadów posiadającym zezwolenie na zbieranie odpadów lub zezwolenie na przetwarzanie odpadów wymienionych w ust. 1 pkt 1, dotyczącą co najmniej nieodpłatnego przyjmowania odpadów, z tym że w przypadku odpadów opakowaniowych powstałych z opakowań, o których mowa w załączniku nr 1a do ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, umowa może być zawarta ze zbierającym odpady opakowaniowe, o którym mowa w ust. 1 pkt 13.
 
@@ -1529,7 +1542,7 @@ source: pdf
 
 - **1)** wprowadzających produkty,
 - **2)** wprowadzających produkty w opakowaniach,
-- **3)** prowadzących jednostki handlu detalicznego lub hurtowego, w których są oferowane torby na zakupy z tworzywa sztucznego, objęte opłatą recyklingową, o której mowa w art. 40a ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi (Dz. U. z 2023 r. poz. 160 i 877),
+- **3)** prowadzących jednostki handlu detalicznego lub hurtowego, w których są oferowane torby na zakupy z tworzywa sztucznego, objęte opłatą recyklingową, o której mowa w art. 40a ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi,
 - **4)** gospodarujących odpadami,
 - **5)** będących przedsiębiorcami, o których mowa w art. 3b ust. 1 i 2 ustawy z dnia 11 maja 2001 r. o obowiązkach przedsiębiorców w zakresie gospodarowania niektórymi odpadami oraz o opłacie produktowej,
 - **6)** podmiotów reprezentujących prowadzących systemy kaucyjne, o których mowa w art. 40g ust. 2 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, zwanych dalej „podmiotami reprezentującymi” – zwany dalej „rejestrem”.
@@ -1540,7 +1553,7 @@ source: pdf
 
 4. Wpisu do rejestru z urzędu, w przypadkach, o których mowa w art. 51 ust. 1 pkt 1–5, dokonuje marszałek województwa, właściwy ze względu na miejsce wykonywania działalności.
 
-5. Rejestr jest prowadzony w systemie teleinformatycznym w rozumieniu art. 3 pkt 3 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2023 r. poz. 57 i 1123).
+5. Rejestr jest prowadzony w systemie teleinformatycznym w rozumieniu art. 3 pkt 3 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703 oraz z 2026 r. poz. 160).
 
 6. Rejestr stanowi integralną część Bazy danych o produktach i opakowaniach oraz o gospodarce odpadami.
 
@@ -1607,7 +1620,7 @@ source: pdf
     - **g)** przedsiębiorców prowadzących jednostki handlu detalicznego lub hurtowego, w których są oferowane torby na zakupy z tworzywa sztucznego, objęte opłatą recyklingową, o której mowa w art. 40a ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi,
     - **h)** podmiotów reprezentujących;
 
-- **7)** z zakresu ustawy z dnia 13 września 1996 r. o utrzymaniu czystości i porządku w gminach (Dz. U. z 2022 r. poz. 2519 oraz z 2023 r. poz. 877):
+- **7)** z zakresu ustawy z dnia 13 września 1996 r. o utrzymaniu czystości i porządku w gminach (Dz. U. z 2025 r. poz. 733 oraz z 2026 r. poz. 912):
     - **a)** punktów selektywnego zbierania odpadów komunalnych prowadzonych samodzielnie przez gminę lub wspólnie z inną gminą lub gminami,
     - **b)** podmiotów, które uzyskały wpis do rejestru działalności regulowanej w zakresie odbierania odpadów komunalnych od właścicieli nieruchomości.
 
@@ -1676,7 +1689,7 @@ source: pdf
 - **7)** z zakresu ustawy z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach w odniesieniu do:
     - **a)** wprowadzającego baterie lub akumulatory: – informację o rodzaju wprowadzanych baterii i akumulatorów, – informację o sposobie realizowania obowiązków wynikających z ustawy, a w przypadku realizacji obowiązków za pośrednictwem innego podmiotu – dane tego podmiotu, – informację o marce wprowadzanych baterii i akumulatorów, o ile posiada on taką informację,
     - **b)** prowadzącego zakład przetwarzania zużytych baterii lub zużytych akumulatorów: – informację o rodzajach przetwarzanych baterii i akumulatorów oraz o prowadzonych procesach przetwarzania i recyklingu, – informację o decyzjach związanych z gospodarką odpadami, – informację o rocznej mocy przerobowej zakładu przetwarzania, – informację o wdrożonym systemie jakości, systemie zarządzania środowiskowego albo o ich braku,
-    - **c)** podmiotu pośredniczącego: − wykaz wprowadzających baterie lub akumulatory, z którymi podmiot pośredniczący zawarł umowę, o której mowa w art. 28 ust. 4 tej ustawy, zawierający firmy przedsiębiorców oraz oznaczenia ich siedzib i numery rejestrowe, − informację o wdrożonym systemie zarządzania środowiskowego albo o jego braku;
+    - **c)** podmiotu pośredniczącego: – wykaz wprowadzających baterie lub akumulatory, z którymi podmiot pośredniczący zawarł umowę, o której mowa w art. 28 ust. 4 tej ustawy, zawierający firmy przedsiębiorców oraz oznaczenia ich siedzib i numery rejestrowe, – informację o wdrożonym systemie zarządzania środowiskowego albo o jego braku;
 
 - **7a)** z zakresu ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi w odniesieniu do:
     - **a)** organizacji odzysku opakowań: – wskazanie rodzajów opakowań, w stosunku do których organizacja odzysku opakowań zamierza wykonywać obowiązek zapewniania recyklingu odpadów opakowaniowych, – informację o wdrożonym systemie jakości, systemie zarządzania środowiskowego albo o ich braku,
@@ -1733,7 +1746,7 @@ source: pdf
 
 **Art. 53.**
 
-1. Marszałek województwa dokonuje wpisu do rejestru na wniosek podmiotu, po stwierdzeniu, że wniosek o wpis do rejestru nie zawiera braków formalnych, niezwłocznie, jednak nie później niż w terminie 30 dni od dnia otrzymania wniosku.
+1. Marszałek województwa dokonuje wpisu do rejestru na wniosek podmiotu, po stwierdzeniu, że wniosek o wpis do rejestru nie zawiera braków formalnych, niezwłocznie, jednak niepóźniej niż w terminie 30 dni od dnia otrzymania wniosku.
 
 2. Wniosek o wpis do rejestru składa się przy użyciu rejestrowego formularza elektronicznego za pośrednictwem strony internetowej określonej w przepisach wydanych na podstawie art. 84.
 
@@ -1741,7 +1754,7 @@ source: pdf
 
 3. Przedsiębiorca zagraniczny wykonujący działalność w zakresie, o którym mowa w art. 50 ust. 1, składa wniosek o wpis do rejestru:
 
-- **1)** za pośrednictwem osoby upoważnionej do jego reprezentowania, zgodnie z art. 16 ustawy z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2022 r. poz. 470), do marszałka województwa właściwego ze względu na siedzibę oddziału – jeżeli ustanowił oddział na terytorium Rzeczypospolitej Polskiej;
+- **1)** za pośrednictwem osoby upoważnionej do jego reprezentowania, zgodnie z art. 16 ustawy z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2025 r. poz. 89, 619, 621 i 1794 oraz z 2026 r. poz. 507), do marszałka województwa właściwego ze względu na siedzibę oddziału – jeżeli ustanowił oddział na terytorium Rzeczypospolitej Polskiej;
 - **2)** bezpośrednio do Marszałka Województwa Mazowieckiego – jeżeli nie ustanowił oddziału na terytorium Rzeczypospolitej Polskiej.
 
 3a. Przedsiębiorca zagraniczny, będący wprowadzającym baterie lub akumulatory w rozumieniu ustawy z dnia 24 kwietnia 2009 r. o bateriach i akumulatorach, składa wniosek o wpis do rejestru:
@@ -1846,8 +1859,8 @@ source: pdf
 
 2. Wpływy z opłat rejestrowych i opłat rocznych stanowią w:
 
-- **1)** 35,65% dochód budżetu województwa;
-- **2)** 64,35% dochód budżetu państwa.
+- **1)** 35,65 % dochód budżetu województwa;
+- **2)** 64,35 % dochód budżetu państwa.
 
 3. Dochód, o którym mowa w ust. 2, przeznacza się na prowadzenie rejestru oraz administrowanie i serwisowanie Bazy danych o produktach i opakowaniach oraz o gospodarce odpadami.
 
@@ -1910,7 +1923,7 @@ source: pdf
 
 3. Formularze rejestrowe, aktualizacyjne i o wykreśleniu z rejestru złożone za pośrednictwem strony internetowej, określonej w przepisach wydanych na podstawie art. 84 albo indywidualnego konta w Bazie danych o produktach i opakowaniach oraz o gospodarce odpadami nie wymagają opatrzenia ich podpisem.
 
-4. Pisma w sprawach dotyczących wpisu do rejestru, zmiany wpisu w rejestrze oraz wykreślenia z rejestru doręcza się za pomocą środków komunikacji elektronicznej w rozumieniu art. 2 pkt 5 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2020 r. poz. 344), chyba że przepis szczególny stanowi inaczej.
+4. Pisma w sprawach dotyczących wpisu do rejestru, zmiany wpisu w rejestrze oraz wykreślenia z rejestru doręcza się za pomocą środków komunikacji elektronicznej w rozumieniu art. 2 pkt 5 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2024 r. poz. 1513), chyba że przepis szczególny stanowi inaczej.
 
 5. Przepisu ust. 4 nie stosuje się do wezwania do przekazania informacji w przypadku, o którym mowa w art. 52 ust. 3, gdy marszałek województwa nie posiada adresu e-mail posiadacza odpadów.
 
@@ -2036,9 +2049,9 @@ source: pdf
 
 9. W przypadku awarii, o której mowa w ust. 7, kierujący środkiem transportu, którym są transportowane odpady lub odpady komunalne, jest obowiązany posiadać w trakcie transportu odpowiednio kartę przekazania odpadów lub jej kopię, lub kartę przekazania odpadów komunalnych lub jej kopię, sporządzoną w formie określonej w ust. 7.
 
-10. Informacje zawarte odpowiednio w karcie ewidencji odpadów, o której mowa w ust. 1 pkt 1 lit. b–e lub pkt 2, sporządzonej w formie określonej w ust. 7, wprowadza się do Bazy danych o produktach i opakowaniach oraz o gospodarce odpadami niezwłocznie po ustaniu awarii, nie później jednak niż w terminie 30 dni od dnia ustania awarii.
+10. Informacje zawarte odpowiednio w karcie ewidencji odpadów, o której mowa w ust. 1 pkt 1 lit. b–e lub pkt 2, sporządzonej w formie określonej w ust. 7, wprowadza się do Bazy danych o produktach i opakowaniach oraz o gospodarce odpadami niezwłocznie po ustaniu awarii, niepóźniej jednak niż w terminie 30 dni od dnia ustania awarii.
 
-11. Informacje zawarte w karcie przekazania odpadów albo w karcie przekazania odpadów komunalnych, sporządzonej w formie określonej w ust. 7, posiadacz odpadów, który przekazuje odpady, wprowadza do Bazy danych o produktach i opakowaniach oraz o gospodarce odpadami niezwłocznie po ustaniu awarii, nie później jednak niż w terminie 30 dni od dnia ustania awarii. Posiadacz odpadów, który przejmuje odpady, oraz transportujący odpady wprowadzają do Bazy danych o produktach i opakowaniach oraz o gospodarce odpadami odpowiednio informacje o przejęciu odpadów lub o potwierdzeniu transportu odpadów niezwłocznie po wystawieniu karty przekazania odpadów lub karty przekazania odpadów komunalnych przez posiadacza odpadów, który przekazuje odpady.
+11. Informacje zawarte w karcie przekazania odpadów albo w karcie przekazania odpadów komunalnych, sporządzonej w formie określonej w ust. 7, posiadacz odpadów, który przekazuje odpady, wprowadza do Bazy danych o produktach i opakowaniach oraz o gospodarce odpadami niezwłocznie po ustaniu awarii, niepóźniej jednak niż w terminie 30 dni od dnia ustania awarii. Posiadacz odpadów, który przejmuje odpady, oraz transportujący odpady wprowadzają do Bazy danych o produktach i opakowaniach oraz o gospodarce odpadami odpowiednio informacje o przejęciu odpadów lub o potwierdzeniu transportu odpadów niezwłocznie po wystawieniu karty przekazania odpadów lub karty przekazania odpadów komunalnych przez posiadacza odpadów, który przekazuje odpady.
 
 12. Wzór karty przekazania odpadów sporządzanej w przypadku awarii systemu teleinformatycznego, o której mowa w ust. 7, określa załącznik nr 5a do ustawy.
 
@@ -2139,11 +2152,11 @@ source: pdf
     - **c)** numer identyfikacji podatkowej (NIP), o ile został nadany, a w przypadku wprowadzającego baterie lub akumulatory – także europejski numer identyfikacji podatkowej, o ile został nadany;
     - **d)** (uchylona)
 
-- **2)** w zakresie opakowań i odpadów opakowaniowych informacje o: o gospodarce opakowaniami i odpadami opakowaniowymi, o gospodarce opakowaniami i odpadami opakowaniowymi,
+- **2)** w zakresie opakowań i odpadów opakowaniowych informacje o: o gospodarce opakowaniami i odpadami opakowaniowymi, o gospodarce opakowaniami i odpadami opakowaniowymi, dd) wysokości zwróconej kaucji za opakowania, o których mowa w poz. 3 załącznika nr 1a do ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, de) ilości przekazanych do odbiorcy opakowań z produktem, o których mowa w poz. 3 załącznika nr 1a do ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, df) ilości odebranych opakowań, o których mowa w poz. 3 załącznika nr 1a do ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, o gospodarce opakowaniami i odpadami opakowaniowymi,
     - **a)** masie wytworzonych i przywiezionych z zagranicy opakowań według rodzajów materiałów, z jakich zostały wykonane, w tym o: – opakowaniach jednorazowego użytku, – opakowaniach wielokrotnego użytku, – przestrzeganiu ograniczeń wynikających z art. 11 ust. 1 pkt 2 ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, – toksyczności lub zagrożeniach ze strony materiałów opakowaniowych lub składników stosowanych do produkcji opakowań,
     - **b)** liczbie wprowadzonych do obrotu lekkich toreb na zakupy z tworzywa sztucznego,
     - **c)** masie opakowań, w tym opakowań środków niebezpiecznych, w których zostały wprowadzone do obrotu produkty, z podziałem na poszczególne ich rodzaje, ca) masie opakowań, w których zostały wprowadzone do obrotu produkty będące napojami, z podziałem na poszczególne rodzaje opakowań, o których mowa w załączniku nr 1a do ustawy z dnia 13 czerwca 2013 r.
-    - **d)** masie poddanych recyklingowi odpadów opakowaniowych, w tym odpadów opakowaniowych powstałych z opakowań środków niebezpiecznych, z podziałem na poszczególne ich rodzaje oraz z uwzględnieniem podziału na odpady pochodzące z gospodarstw domowych i ze źródeł innych niż gospodarstwa domowe, a także z podziałem według sposobu ich recyklingu, da) masie tworzyw sztucznych pochodzących z recyklingu wykorzystanej do wytworzenia opakowań na napoje będących butelkami jednorazowego użytku z tworzyw sztucznych o pojemności do trzech litrów, włącznie z ich zakrętkami i wieczkami z tworzyw sztucznych, oraz masie wprowadzonych do obrotu takich opakowań, włącznie z ich zakrętkami i wieczkami z tworzyw sztucznych, z podziałem na butelki, których głównym składnikiem jest politereftalan etylenu, oraz pozostałe butelki, db) masie zebranych selektywnie odpadów opakowaniowych, z wyszczególnieniem zebranych w ramach systemu kaucyjnego, z podziałem na poszczególne rodzaje opakowań, o których mowa w załączniku nr 1a do ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, dc) wysokości pobranej kaucji za opakowania, o których mowa w poz. 3 załącznika nr 1a do ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, dd) wysokości zwróconej kaucji za opakowania, o których mowa w poz. 3 załącznika nr 1a do ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, de) ilości przekazanych do odbiorcy opakowań z produktem, o których mowa w poz. 3 załącznika nr 1a do ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, df) ilości odebranych opakowań, o których mowa w poz. 3 załącznika nr 1a do ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi,
+    - **d)** masie poddanych recyklingowi odpadów opakowaniowych, w tym odpadów opakowaniowych powstałych z opakowań środków niebezpiecznych, z podziałem na poszczególne ich rodzaje oraz z uwzględnieniem podziału na odpady pochodzące z gospodarstw domowych i ze źródeł innych niż gospodarstwa domowe, a także z podziałem według sposobu ich recyklingu, da) masie tworzyw sztucznych pochodzących z recyklingu wykorzystanej do wytworzenia opakowań na napoje będących butelkami jednorazowego użytku z tworzyw sztucznych o pojemności do trzech litrów, włącznie z ich zakrętkami i wieczkami z tworzyw sztucznych, oraz masie wprowadzonych do obrotu takich opakowań, włącznie z ich zakrętkami i wieczkami z tworzyw sztucznych, z podziałem na butelki, których głównym składnikiem jest politereftalan etylenu, oraz pozostałe butelki, db) masie zebranych selektywnie odpadów opakowaniowych, z wyszczególnieniem zebranych w ramach systemu kaucyjnego, z podziałem na poszczególne rodzaje opakowań, o których mowa w załączniku nr 1a do ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, dc) wysokości pobranej kaucji za opakowania, o których mowa w poz. 3 załącznika nr 1a do ustawy z dnia 13 czerwca 2013 r.
     - **e)** osiągniętych poziomach recyklingu odpadów opakowaniowych, w tym odpadów opakowaniowych powstałych z opakowań środków niebezpiecznych, z podziałem na poszczególne ich rodzaje, ea) osiągniętym poziomie udziału wagowego tworzyw sztucznych pochodzących z recyklingu w wytworzonych opakowaniach na napoje będących butelkami jednorazowego użytku z tworzyw sztucznych o pojemności do trzech litrów, włącznie z ich zakrętkami i wieczkami z tworzyw sztucznych, eb) osiągniętym poziomie udziału wagowego tworzyw sztucznych pochodzących z recyklingu w wytworzonych opakowaniach na napoje będących butelkami jednorazowego użytku z tworzyw sztucznych o pojemności do trzech litrów, włącznie z ich zakrętkami i wieczkami z tworzyw sztucznych, których głównym składnikiem jest politereftalan etylenu, ec) osiągniętych poziomach selektywnego zbierania w ramach systemu kaucyjnego opakowań i odpadów opakowaniowych, z podziałem na poszczególne rodzaje opakowań, o których mowa w załączniku nr 1a do ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi, ed) osiągniętych poziomach selektywnego zbierania opakowań i odpadów opakowaniowych, z podziałem na poszczególne rodzaje opakowań, o których mowa w załączniku nr 1a do ustawy z dnia 13 czerwca 2013 r.
     - **f)** wysokości należnej opłaty produktowej, obliczonej oddzielnie, z podziałem na poszczególne rodzaje opakowań i dla wszystkich opakowań razem, w tym opakowań środków niebezpiecznych – w przypadku nieosiągnięcia wymaganego poziomu recyklingu, poziomu udziału wagowego tworzyw sztucznych pochodzących z recyklingu w opakowaniach na napoje będących butelkami jednorazowego użytku z tworzyw sztucznych o pojemności do trzech litrów, poziomu udziału wagowego tworzyw sztucznych pochodzących z recyklingu w wytworzonych opakowaniach na napoje będących butelkami jednorazowego użytku z tworzyw sztucznych o pojemności do trzech litrów, których głównym składnikiem jest politereftalan etylenu, oraz poziomu selektywnego zbierania odpadów opakowaniowych powstałych z opakowań na napoje będących butelkami jednorazowego użytku z tworzyw sztucznych o pojemności do trzech litrów, fa) wysokości należnej opłaty produktowej, obliczonej oddzielnie, z podziałem na poszczególne rodzaje opakowań, o których mowa w załączniku nr 1a do ustawy z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi,
     - **g)** masie wywiezionych za granicę opakowań, według rodzajów materiałów, z jakich zostały wykonane, z podziałem na opakowania jednorazowego użytku oraz opakowania wielokrotnego użytku – w przypadku przedsiębiorcy, który eksportuje lub dokonuje wewnątrzwspólnotowej dostawy opakowań lub produktów w opakowaniach,
@@ -2184,10 +2197,10 @@ source: pdf
     - **b)** liczbie dni, w których do zapewnienia sieci zbierania pojazdów brakowało kolejnych stacji demontażu lub punktów zbierania pojazdów,
     - **c)** wysokości należnej opłaty za brak sieci zbierania pojazdów;
 
-- **5)** w zakresie sprzętu oraz zużytego sprzętu w rozumieniu ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym: o zużytym sprzęcie elektrycznym i elektronicznym, przez wprowadzającego sprzęt lub organizację odzysku sprzętu elektrycznego i elektronicznego, za pośrednictwem której autoryzowany przedstawiciel lub wprowadzający sprzęt realizuje obowiązki wynikające z tej ustawy, zawierający: – imię i nazwisko lub nazwę podmiotu prowadzącego zakład przetwarzania, z którym została zawarta umowa, oraz adres zamieszkania lub siedziby, – numer identyfikacji podatkowej (NIP), o ile został nadany, – adresy zakładów przetwarzania, – numer i nazwę grupy sprzętu, z którego powstał przyjmowany przez prowadzącego zakład przetwarzania zużyty sprzęt, – informację o zdolnościach przetwórczych zakładów przetwarzania, – wskazanie, na jaki okres zawarto umowy z prowadzącymi zakłady przetwarzania, o zużytym sprzęcie elektrycznym i elektronicznym, – osiągniętego przychodu netto z tytułu wprowadzania do obrotu sprzętu elektrycznego i elektronicznego na terytorium kraju w poprzednim roku kalendarzowym;
+- **5)** w zakresie sprzętu oraz zużytego sprzętu w rozumieniu ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym: o zużytym sprzęcie elektrycznym i elektronicznym, przez wprowadzającego sprzęt lub organizację odzysku sprzętu elektrycznego i elektronicznego, za pośrednictwem której autoryzowany przedstawiciel lub wprowadzający sprzęt realizuje obowiązki wynikające z tej ustawy, zawierający: – imię i nazwisko lub nazwę podmiotu prowadzącego zakład przetwarzania, z którym została zawarta umowa, oraz adres zamieszkania lub siedziby, – numer identyfikacji podatkowej (NIP), o ile został nadany, – adresy zakładów przetwarzania, – numer i nazwę grupy sprzętu, z którego powstał przyjmowany przez prowadzącego zakład przetwarzania zużyty sprzęt, – informację o zdolnościach przetwórczych zakładów przetwarzania, – wskazanie, na jaki okres zawarto umowy z prowadzącymi zakłady przetwarzania,
     - **a)** informacje o: – masie sprzętu wprowadzonego do obrotu, z podziałem na grupy sprzętu, z wyodrębnieniem paneli fotowoltaicznych, oraz na sprzęt przeznaczony dla gospodarstw domowych i na sprzęt inny niż przeznaczony dla gospodarstw domowych, – masie zebranego zużytego sprzętu pochodzącego z gospodarstw domowych oraz z innych źródeł niż gospodarstwa domowe, masie zużytego sprzętu przetworzonego w zakładzie przetwarzania, masie zużytego sprzętu przygotowanego do ponownego użycia, masie odpadów powstałych ze zużytego sprzętu przygotowanych do ponownego użycia, poddanych recyklingowi, innym niż recykling procesom odzysku oraz unieszkodliwianiu, z podziałem na grupy sprzętu, z wyodrębnieniem paneli fotowoltaicznych, – masie odpadów powstałych ze zużytego sprzętu wywiezionych z terytorium kraju w celu poddania ich recyklingowi, innym niż recykling procesom odzysku, oraz unieszkodliwianiu, z podziałem na odpady wywiezione na terytorium innego niż Rzeczpospolita Polska państwa członkowskiego w rozumieniu art. 4 pkt 5 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym oraz na terytorium państwa niebędącego tym państwem członkowskim, z podziałem na grupy sprzętu, z wyodrębnieniem paneli fotowoltaicznych, – osiągniętym minimalnym rocznym poziomie zbierania zużytego sprzętu, z podziałem na grupy sprzętu, z wyodrębnieniem paneli fotowoltaicznych, poziomie odzysku oraz poziomie przygotowania do ponownego użycia i recyklingu zużytego sprzętu, z podziałem na grupy sprzętu, – wysokości należnej opłaty produktowej, obliczonej oddzielnie, dla poszczególnych grup sprzętu, a w przypadku grupy sprzętu nr 4 obliczonej oddzielnie dla paneli fotowoltaicznych oraz pozostałego sprzętu z tej grupy – w przypadku nieosiągnięcia wymaganego minimalnego rocznego poziomu zbierania zużytego sprzętu, – wysokości należnej opłaty produktowej, obliczonej oddzielnie, dla poszczególnych grup sprzętu – w przypadku nieosiągnięcia wymaganego poziomu odzysku lub poziomu przygotowania do ponownego użycia i recyklingu zużytego sprzętu,
     - **b)** wykaz zakładów przetwarzania, z których prowadzącymi została zawarta umowa, o której mowa w art. 23 ust. 1 ustawy z dnia 11 września 2015 r.
-    - **c)** informacje o sposobie przeprowadzenia publicznych kampanii edukacyjnych ze wskazaniem, czy obowiązek ten był zrealizowany samodzielnie, czy za pośrednictwem organizacji odzysku sprzętu elektrycznego i elektronicznego, przy czym w przypadku wprowadzającego sprzęt przeprowadzającego publiczne kampanie edukacyjne samodzielnie informacje o wysokości: – środków przeznaczonych na ten cel lub wysokości należnych środków, o których mowa w art. 15 ust. 3 pkt 2 ustawy z dnia 11 września 2015 r.
+    - **c)** informacje o sposobie przeprowadzenia publicznych kampanii edukacyjnych ze wskazaniem, czy obowiązek ten był zrealizowany samodzielnie, czy za pośrednictwem organizacji odzysku sprzętu elektrycznego i elektronicznego, przy czym w przypadku wprowadzającego sprzęt przeprowadzającego publiczne kampanie edukacyjne samodzielnie informacje o wysokości: – środków przeznaczonych na ten cel lub wysokości należnych środków, o których mowa w art. 15 ust. 3 pkt 2 ustawy z dnia 11 września 2015 r. o zużytym sprzęcie elektrycznym i elektronicznym, – osiągniętego przychodu netto z tytułu wprowadzania do obrotu sprzętu elektrycznego i elektronicznego na terytorium kraju w poprzednim roku kalendarzowym;
 
 - **6)** w zakresie baterii i akumulatorów oraz zużytych baterii i zużytych akumulatorów:
     - **a)** informacje o rodzaju i masie wprowadzonych do obrotu baterii i akumulatorów,
@@ -2340,7 +2353,7 @@ source: pdf
 
 1. Marszałek województwa weryfikuje informacje zawarte w sprawozdaniach, o których mowa w art. 73, art. 74a i art. 75, za poprzedni rok kalendarzowy, w terminie do dnia 30 września następnego roku.
 
-2. Jeżeli z weryfikacji, o której mowa w ust. 1, wynika, że informacje zawarte w sprawozdaniu są niezgodne ze stanem faktycznym, marszałek województwa wzywa za pośrednictwem Bazy danych o produktach i opakowaniach oraz o gospodarce odpadami do korekty sprawozdania, określając termin przekazania korekty nie dłuższy niż 14 dni od dnia otrzymania wezwania. Przepis art. 76 ust. 2 stosuje się odpowiednio.
+2. Jeżeli z weryfikacji, o której mowa w ust. 1, wynika, że informacje zawarte w sprawozdaniu są niezgodne ze stanem faktycznym, marszałek województwa wzywa za pośrednictwem Bazy danych o produktach i opakowaniach oraz o gospodarce odpadami do korekty sprawozdania, określając termin przekazania korekty niedłuższy niż 14 dni od dnia otrzymania wezwania. Przepis art. 76 ust. 2 stosuje się odpowiednio.
 
 3. W przypadku niedokonania korekty sprawozdania w wyznaczonym terminie, o którym mowa w ust. 2, uznaje się, że posiadacz odpadów nie wykonał obowiązku przekazania sprawozdania.
 
@@ -2433,7 +2446,7 @@ source: pdf
 
 3. Marszałek województwa zamieszcza w BDO kopie ostatecznych decyzji w zakresie gospodarki odpadami, o których mowa w art. 79 ust. 2.
 
-4. Organy właściwe do wydawania decyzji w zakresie gospodarki odpadami oraz innych decyzji wydawanych na podstawie niniejszej ustawy przekazują do właściwego marszałka województwa – w terminie nie dłuższym niż 30 dni od dnia, w którym decyzja stała się ostateczna – kopie ostatecznych decyzji w formie dokumentu elektronicznego w rozumieniu przepisów ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne – w celu umieszczenia ich w BDO.
+4. Organy właściwe do wydawania decyzji w zakresie gospodarki odpadami oraz innych decyzji wydawanych na podstawie niniejszej ustawy przekazują do właściwego marszałka województwa – w terminie niedłuższym niż 30 dni od dnia, w którym decyzja stała się ostateczna – kopie ostatecznych decyzji w formie dokumentu elektronicznego w rozumieniu przepisów ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne – w celu umieszczenia ich w BDO.
 
 5. Właściwym marszałkiem województwa, o którym mowa w ust. 4, jest marszałek tego województwa, na obszarze którego znajduje się obszar właściwości organu, który wydał decyzję w I instancji.
 
@@ -2636,12 +2649,12 @@ source: pdf
 12. Zakazuje się stosowania komunalnych osadów ściekowych:
 
 - **1)** na obszarach parków narodowych i rezerwatów przyrody;
-- **2)** na terenach ochrony pośredniej stref ochronnych ujęć wody, w przypadku ich ustanowienia w akcie prawa miejscowego wydanym na podstawie art. 135 ust. 1 pkt 2 ustawy z dnia 20 lipca 2017 r. – Prawo wodne (Dz. U. z 2022 r. poz. 2625 i 2687 oraz z 2023 r. poz. 295, 412 i 877);
+- **2)** na terenach ochrony pośredniej stref ochronnych ujęć wody, w przypadku ich ustanowienia w akcie prawa miejscowego wydanym na podstawie art. 135 ust. 1 pkt 2 ustawy z dnia 20 lipca 2017 r. – Prawo wodne (Dz. U. z 2025 r. poz. 960 i 1535 oraz z 2026 r. poz. 445, 605, 815 i 1033);
 - **3)** w pasie gruntu o szerokości 50 m bezpośrednio przylegającego do brzegów jezior i cieków;
 - **4)** na obszarach szczególnego zagrożenia powodzią oraz na terenach czasowo podtopionych i bagiennych;
 - **5)** na terenach czasowo zamarzniętych i pokrytych śniegiem;
 - **6)** na gruntach o dużej przepuszczalności, stanowiących w szczególności piaski luźne i słabogliniaste oraz piaski gliniaste lekkie, jeżeli poziom wód gruntowych znajduje się na głębokości mniejszej niż 1,5 m poniżej powierzchni gruntu;
-- **7)** na gruntach rolnych o spadku przekraczającym 10%;
+- **7)** na gruntach rolnych o spadku przekraczającym 10 %;
 - **8)** na obszarach ochronnych zbiorników wód śródlądowych, w przypadku ich ustanowienia w akcie prawa miejscowego wydanym na podstawie art. 141 ust. 1 ustawy z dnia 20 lipca 2017 r. – Prawo wodne;
 - **9)** na terenach objętych pozostałymi formami ochrony przyrody niewymienionymi w pkt 1, jeżeli osady ściekowe zostały wytworzone poza tymi terenami;
 - **10)** na terenach położonych w odległości mniejszej niż 100 m od ujęcia wody, domu mieszkalnego lub zakładu produkcji żywności;
@@ -2758,7 +2771,7 @@ source: pdf
 - **2)** informację o rodzaju i wielkości statków, które można poddać recyklingowi statków;
 - **3)** informację o ograniczeniach i uwarunkowaniach w funkcjonowaniu zakładu recyklingu statków, w tym dotyczące gospodarowania odpadami niebezpiecznymi;
 - **4)** informację o maksymalnej rocznej wielkości recyklingu statków, którą oblicza się jako sumę masy statków wyrażoną w tonach masy statku pustego (LDT) w rozumieniu art. 3 ust. 1 pkt 24 rozporządzenia 1257/2013;
-- **5)** zaświadczenie o zgodności z wymogami, o których mowa w art. 13 ust. 1 lit. b– j rozporządzenia 1257/2013, wydane przez uznaną organizację upoważnioną zgodnie z art. 8 ust. 1 ustawy z dnia 18 sierpnia 2011 r. o bezpieczeństwie morskim (Dz. U. z 2022 r. poz. 515, 1604, 2185 i 2687 oraz z 2023 r. poz. 261), wydane nie wcześniej niż 3 miesiące przed dniem złożenia wniosku.
+- **5)** zaświadczenie o zgodności z wymogami, o których mowa w art. 13 ust. 1 lit. b–j rozporządzenia 1257/2013, wydane przez uznaną organizację upoważnioną zgodnie z art. 8 ust. 1 ustawy z dnia 18 sierpnia 2011 r. o bezpieczeństwie morskim (Dz. U. z 2026 r. poz. 529), wydane niewcześniej niż 3 miesiące przed dniem złożenia wniosku.
 
 2. Do wniosku o przedłużenie zezwolenia na przetwarzanie dla prowadzącego zakład recyklingu statków dołącza się zaświadczenie, o którym mowa w ust. 1 pkt 5.
 
@@ -2972,7 +2985,7 @@ source: pdf
 
 1. Zakazuje się składowania na składowisku odpadów następujących odpadów:
 
-- **1)** występujących w postaci ciekłej, w tym odpadów zawierających wodę w ilości powyżej 95% masy całkowitej, z wyłączeniem szlamów;
+- **1)** występujących w postaci ciekłej, w tym odpadów zawierających wodę w ilości powyżej 95 % masy całkowitej, z wyłączeniem szlamów;
 - **2)** o właściwościach wybuchowych, żrących, utleniających, wysoce łatwopalnych lub łatwopalnych;
 - **3)** zakaźnych medycznych i zakaźnych weterynaryjnych;
 - **4)** powstających w wyniku badań naukowych i prac rozwojowych lub działalności dydaktycznej, które nie są zidentyfikowane lub są nowe i których oddziaływanie na środowisko jest nieznane;
@@ -3130,7 +3143,7 @@ source: pdf
 
 **Art. 131.**
 
-1. Zarządzający składowiskiem odpadów jest obowiązany do ustanowienia zabezpieczenia roszczeń nie później niż 3 miesiące od dnia, w którym decyzja zatwierdzająca instrukcję prowadzenia składowiska odpadów stała się ostateczna.
+1. Zarządzający składowiskiem odpadów jest obowiązany do ustanowienia zabezpieczenia roszczeń niepóźniej niż 3 miesiące od dnia, w którym decyzja zatwierdzająca instrukcję prowadzenia składowiska odpadów stała się ostateczna.
 
 2. Zarządzający składowiskiem odpadów jest obowiązany utrzymywać ustanowione zabezpieczenie roszczeń przez okres zarządzania przez niego składowiskiem odpadów.
 
@@ -3157,7 +3170,7 @@ source: pdf
 
 2. Zarządzający składowiskiem odpadów utrzymuje i prowadzi składowisko odpadów w sposób zapewniający właściwe funkcjonowanie urządzeń technicznych stanowiących wyposażenie składowiska odpadów oraz zachowanie wymagań sanitarnych, bezpieczeństwa i higieny pracy, przeciwpożarowych, a także wymagań ochrony środowiska, zgodnie z instrukcją prowadzenia składowiska odpadów i decyzją zatwierdzającą tę instrukcję.
 
-3. Zmiany na składowisku odpadów, o których mowa w art. 129 ust. 4 pkt 2–7, 9–11 i 17, wymagają wydania decyzji zatwierdzającej nową instrukcję prowadzenia składowiska odpadów.
+3. Zmiany na składowisku odpadów, o których mowa w art. 129 ust. 4 pkt 2– 7, 9–11 i 17, wymagają wydania decyzji zatwierdzającej nową instrukcję prowadzenia składowiska odpadów.
 
 4. W decyzji zatwierdzającej nową instrukcję prowadzenia składowiska odpadów organ, o którym mowa w art. 129 ust. 1, orzeka o wygaśnięciu dotychczasowej decyzji zatwierdzającej instrukcję prowadzenia składowiska odpadów.
 
@@ -3218,7 +3231,7 @@ source: pdf
 
 2. Usunięcie przyczyn i skutków stwierdzonych zagrożeń dla środowiska oraz dla życia i zdrowia ludzi odbywa się na koszt zarządzającego składowiskiem odpadów.
 
-3. Wojewódzki inspektor ochrony środowiska lub państwowy wojewódzki inspektor sanitarny przekazuje kopie wydanych decyzji, o których mowa w art. 139 ust. 1 i 2, art. 140 ust. 1, 2 i 6, właściwemu organowi, o którym mowa w art. 129 ust. 1, w terminie nie dłuższym niż 30 dni od dnia, w którym decyzja stała się ostateczna.
+3. Wojewódzki inspektor ochrony środowiska lub państwowy wojewódzki inspektor sanitarny przekazuje kopie wydanych decyzji, o których mowa w art. 139 ust. 1 i 2, art. 140 ust. 1, 2 i 6, właściwemu organowi, o którym mowa w art. 129 ust. 1, w terminie niedłuższym niż 30 dni od dnia, w którym decyzja stała się ostateczna.
 
 **Art. 142.** W przypadku wstrzymania użytkowania składowiska odpadów na okres dłuższy niż rok cofa się zezwolenie na przetwarzanie odpadów.
 
@@ -3342,7 +3355,7 @@ source: pdf
 - **4)** termin zakończenia rekultywacji składowiska odpadów lub jego wydzielonej części;
 - **5)** sposób sprawowania nadzoru nad zrekultywowanym składowiskiem odpadów lub jego wydzieloną częścią, w tym monitoringu, oraz warunki wykonywania tego nadzoru.
 
-5. Decyzję o zamknięciu składowiska odpadów lub jego wydzielonej części wydaje się nie później niż w terminie 6 miesięcy od dnia wykonania ekspertyzy dotyczącej zamknięcia składowiska odpadów lub jego wydzielonej części.
+5. Decyzję o zamknięciu składowiska odpadów lub jego wydzielonej części wydaje się niepóźniej niż w terminie 6 miesięcy od dnia wykonania ekspertyzy dotyczącej zamknięcia składowiska odpadów lub jego wydzielonej części.
 
 6. Przepis art. 147 ust. 2 stosuje się odpowiednio.
 
@@ -3353,7 +3366,7 @@ source: pdf
 2. Na pokrycie kosztów związanych:
 
 - **1)** ze sporządzeniem ekspertyzy dotyczącej zamknięcia składowiska odpadów lub jego wydzielonej części oraz nowej instrukcji prowadzenia składowiska odpadów,
-- **2)** z zamknięciem składowiska odpadów lub jego wydzielonej części w przypadkach, o których mowa w art. 149 ust. 2 − mogą być przeznaczone środki finansowe z ustanowionego zabezpieczenia roszczeń.
+- **2)** z zamknięciem składowiska odpadów lub jego wydzielonej części w przypadkach, o których mowa w art. 149 ust. 2 – mogą być przeznaczone środki finansowe z ustanowionego zabezpieczenia roszczeń.
 
 **Art. 151.**
 
@@ -3449,9 +3462,9 @@ source: pdf
 2. Zarządzający spalarnią odpadów lub współspalarnią odpadów, przyjmując odpady do ich termicznego przekształcenia, jest obowiązany również do:
 
 - **1)** ustalenia masy odpadów;
-- **2)** sprawdzenia zgodności przyjmowanych odpadów z danymi zawartymi w: w sprawie przemieszczania odpadów – w przypadku przywozu odpadów z zagranicy,
+- **2)** sprawdzenia zgodności przyjmowanych odpadów z danymi zawartymi w:
     - **a)** karcie przekazania odpadów,
-    - **b)** dokumentach wymaganych na podstawie rozporządzenia (WE) nr 1013/2006 Parlamentu Europejskiego i Rady z dnia 14 czerwca 2006 r.
+    - **b)** dokumentach wymaganych na podstawie rozporządzenia (WE) nr 1013/2006 Parlamentu Europejskiego i Rady z dnia 14 czerwca 2006 r. w sprawie przemieszczania odpadów – w przypadku przywozu odpadów z zagranicy,
     - **c)** dokumentach wymaganych przepisami o transporcie towarów niebezpiecznych – w przypadku transportu odpadów stanowiących towary niebezpieczne.
 
 3. Zarządzający spalarnią odpadów lub współspalarnią odpadów, przyjmując odpady niebezpieczne do ich termicznego przekształcenia, jest obowiązany również do:
@@ -3481,7 +3494,7 @@ source: pdf
 
 **Art. 161.**
 
-1. W przypadku niewykonania przez zarządzającego spalarnią odpadów lub współspalarnią odpadów obowiązków, o których mowa w art. 155–160, wojewódzki inspektor ochrony środowiska, kierując się stopniem niewykonania obowiązków oraz zagrożeniem dla życia, zdrowia ludzi lub dla środowiska, może wydać decyzję o wstrzymaniu termicznego przekształcania odpadów w tej spalarni lub współspalarni.
+1. W przypadku niewykonania przez zarządzającego spalarnią odpadów lub współspalarnią odpadów obowiązków, o których mowa w art. 155– 160, wojewódzki inspektor ochrony środowiska, kierując się stopniem niewykonania obowiązków oraz zagrożeniem dla życia, zdrowia ludzi lub dla środowiska, może wydać decyzję o wstrzymaniu termicznego przekształcania odpadów w tej spalarni lub współspalarni.
 
 2. W przypadku, o którym mowa w ust. 1, na wniosek zarządzającego spalarnią odpadów lub współspalarnią odpadów, wojewódzki inspektor ochrony środowiska, kierując się stopniem niewykonania obowiązków oraz zagrożeniem dla życia, zdrowia ludzi lub dla środowiska, może, w drodze postanowienia, ustalić termin do usunięcia stwierdzonych nieprawidłowości, zawieszając na ten czas postępowanie. Termin ten nie może być dłuższy niż rok od dnia doręczenia postanowienia.
 
@@ -3512,7 +3525,7 @@ source: pdf
 - **5)** drewna, z wyjątkiem drewna zanieczyszczonego impregnatami i powłokami ochronnymi, które mogą zawierać związki chlorowcoorganiczne lub metale ciężkie, w skład których wchodzą w szczególności odpady drewna pochodzącego z budowy, remontów i rozbiórki obiektów budowlanych oraz infrastruktury drogowej;
 - **6)** pochodzące z poszukiwań i eksploatacji zasobów ropy i gazu ziemnego na platformach wydobywczych na morzu oraz spalanych na tych platformach.
 
-2. Przepisów art. 155–162 nie stosuje się również do eksperymentalnych instalacji wykorzystywanych do badań, rozwoju i testowania prowadzonych w celu poprawy procesu spalania, w których jest przetwarzane mniej niż 50 Mg odpadów rocznie, pod warunkiem że instalacje te są eksploatowane w okresie nie dłuższym niż rok.
+2. Przepisów art. 155–162 nie stosuje się również do eksperymentalnych instalacji wykorzystywanych do badań, rozwoju i testowania prowadzonych w celu poprawy procesu spalania, w których jest przetwarzane mniej niż 50 Mg odpadów rocznie, pod warunkiem że instalacje te są eksploatowane w okresie niedłuższym niż rok.
 
 2a. Przepisów art. 155–162 nie stosuje się również do instalacji do zgazowania lub pirolizy odpadów, jeżeli gazy powstałe w wyniku procesów zgazowania lub pirolizy są oczyszczone w takim stopniu, że przed spaleniem nie stanowią już odpadów i nie mogą spowodować emisji większych niż w wyniku spalania gazu ziemnego.
 
@@ -3533,7 +3546,7 @@ source: pdf
 
 1. Świadectwo stwierdzające kwalifikacje w zakresie gospodarowania odpadami wydaje marszałek województwa, po złożeniu przez zainteresowanego, z wynikiem pozytywnym, egzaminu w zakresie gospodarowania odpadami.
 
-2. Za wydanie świadectwa stwierdzającego kwalifikacje w zakresie gospodarowania odpadami pobiera się opłatę w wysokości 1% przeciętnego miesięcznego wynagrodzenia w sektorze przedsiębiorstw za ostatni kwartał, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”.
+2. Za wydanie świadectwa stwierdzającego kwalifikacje w zakresie gospodarowania odpadami pobiera się opłatę w wysokości 1 % przeciętnego miesięcznego wynagrodzenia w sektorze przedsiębiorstw za ostatni kwartał, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”.
 
 **Art. 166.**
 
@@ -3541,7 +3554,7 @@ source: pdf
 
 2. Do wniosku, o którym mowa w ust. 1, dołącza się dowód uiszczenia opłaty za przeprowadzenie egzaminu w zakresie gospodarowania odpadami.
 
-3. Za przeprowadzenie egzaminu w zakresie gospodarowania odpadami pobiera się opłatę w wysokości 34% przeciętnego miesięcznego wynagrodzenia, o którym mowa w art. 165 ust. 2.
+3. Za przeprowadzenie egzaminu w zakresie gospodarowania odpadami pobiera się opłatę w wysokości 34 % przeciętnego miesięcznego wynagrodzenia, o którym mowa w art. 165 ust. 2.
 
 **Art. 167.**
 
@@ -3557,7 +3570,7 @@ source: pdf
 
 4. Członkom komisji egzaminacyjnej za udział w pracach komisji przysługuje wynagrodzenie, w wysokości określonej w przepisach wydanych na podstawie ust. 7.
 
-5. W przypadku uzyskania negatywnego wyniku z egzaminu w zakresie gospodarowania odpadami zainteresowany może ponownie przystąpić do egzaminu nie wcześniej niż po upływie 6 miesięcy od dnia przeprowadzenia egzaminu, z którego uzyskał wynik negatywny.
+5. W przypadku uzyskania negatywnego wyniku z egzaminu w zakresie gospodarowania odpadami zainteresowany może ponownie przystąpić do egzaminu niewcześniej niż po upływie 6 miesięcy od dnia przeprowadzenia egzaminu, z którego uzyskał wynik negatywny.
 
 6. Opłaty, o których mowa w art. 165 ust. 2 i art. 166 ust. 3, ponosi zainteresowany. Wpływy z tych opłat stanowią dochód budżetu państwa.
 
@@ -3617,9 +3630,7 @@ source: pdf
 
 2. Tej samej karze podlega, kto wbrew przepisowi art. 33 ust. 1 prowadzi procesy przetwarzania odpadów w sposób niezapewniający, aby odpady powstające z tych procesów nie stwarzały zagrożenia dla życia lub zdrowia ludzi oraz dla środowiska.
 
-**Art. 177.**
-
-1. Kto, nie mając zawartej umowy, o której mowa w art. 45 ust. 2, zbiera odpady podlega karze aresztu albo grzywny.
+**Art. 177.** Kto, nie mając zawartej umowy, o której mowa w art. 45 ust. 2 lub 2b, zbiera odpady podlega karze aresztu albo grzywny.
 
 **Art. 178.** Kto gospodaruje odpadami niezgodnie z informacjami zgłoszonymi do rejestru, o których mowa w art. 52 podlega karze aresztu albo grzywny.
 
@@ -3632,7 +3643,7 @@ source: pdf
 2. Kto nie dopełnia ciążących na nim obowiązków w zakresie:
 
 - **1)** posiadania w trakcie transportu odpadów potwierdzenia wygenerowanego z BDO, zgodnie z art. 69 ust. 1a,
-- **2)** posiadania w trakcie transportu odpadów komunalnych potwierdzenia wygenerowanego z BDO, zgodnie z art. 71a ust. 3
+- **2)** posiadania w trakcie transportu odpadów komunalnych potwierdzenia wygenerowanego z BDO, zgodnie z art. 71a ust. 3 – podlega karze grzywny.
 
 3. Tej samej karze podlega, kto wbrew przepisowi art. 72 nie przechowuje przez określony czas, nie udostępnia lub nie przedkłada dokumentów i wszelkich danych, o których mowa w art. 72 ust. 1.
 
@@ -3712,7 +3723,7 @@ source: pdf
 - **1)** przyjmując odpady do ich termicznego przekształcenia, nie ustala masy odpadów lub nie sprawdza zgodności przyjmowanych odpadów z danymi zawartymi w dokumentach, o których mowa w art. 160 ust. 2 pkt 2, lub
 - **2)** przyjmując odpady niebezpieczne do ich termicznego przekształcenia, nie zapoznaje się z opisem odpadów lub nie pobiera, lub nie przechowuje próbek tych odpadów, zgodnie z art. 160 ust. 3 podlega karze aresztu albo grzywny.
 
-**Art. 193.** Orzekanie w sprawach, o których mowa w art. 171–192 następuje na zasadach i w trybie określonych w ustawie z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2022 r. poz. 1124).
+**Art. 193.** Orzekanie w sprawach, o których mowa w art. 171–192 następuje na zasadach i w trybie określonych w ustawie z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2025 r. poz. 860, z późn. zm. ).
 
 #### Rozdział 2 Administracyjne kary pieniężne
 
@@ -3741,11 +3752,11 @@ source: pdf
 
 2. Przepisów ust. 1 i 4 nie stosuje się, w przypadku gdy za naruszenie może być ustalona opłata podwyższona, o której mowa w art. 293 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska.
 
-3. Administracyjna kara pieniężna za naruszenia, o których mowa w ust. 1, wynosi nie mniej niż 1000 zł i nie może przekroczyć 1 000 000 zł.
+3. Administracyjna kara pieniężna za naruszenia, o których mowa w ust. 1, wynosi niemniej niż 1000 zł i nie może przekroczyć 1 000 000 zł.
 
-4. Administracyjną karę pieniężną wymierza się za zbieranie odpadów lub przetwarzanie odpadów bez wymaganego zezwolenia, o którym mowa w art. 41. Kara wynosi nie mniej niż 1000 zł i nie może przekroczyć 1 000 000 zł.
+4. Administracyjną karę pieniężną wymierza się za zbieranie odpadów lub przetwarzanie odpadów bez wymaganego zezwolenia, o którym mowa w art. 41. Kara wynosi niemniej niż 1000 zł i nie może przekroczyć 1 000 000 zł.
 
-5. Administracyjną karę pieniężną wymierza się za gospodarowanie odpadami niezgodnie z posiadanym zezwoleniem, o którym mowa w art. 41. Kara wynosi nie mniej niż 1000 zł i nie może przekroczyć 1 000 000 zł.
+5. Administracyjną karę pieniężną wymierza się za gospodarowanie odpadami niezgodnie z posiadanym zezwoleniem, o którym mowa w art. 41. Kara wynosi niemniej niż 1000 zł i nie może przekroczyć 1 000 000 zł.
 
 6. (uchylony) 6a. (uchylony)
 
@@ -3760,7 +3771,7 @@ source: pdf
 - **1)** posiadacza odpadów,
 - **2)** miejsca przeznaczenia odpadów – wskazanego przez zlecającego usługę transportu odpadów.
 
-2. Kara, o której mowa w ust. 1, wynosi nie mniej niż 1000 zł i nie może przekroczyć 100 000 zł.
+2. Kara, o której mowa w ust. 1, wynosi niemniej niż 1000 zł i nie może przekroczyć 100 000 zł.
 
 **Art. 195.** Kto, wbrew obowiązkowi, o którym mowa w art. 233 ust. 2, transportuje odpady bez uzyskania zezwolenia na transport odpadów lub wpisu do rejestru podlega administracyjnej karze pieniężnej w wysokości od 2000 do 10 000 zł.
 
@@ -3813,7 +3824,7 @@ source: pdf
 
 **Art. 223.** Wytwórcy odpadów, którzy na podstawie przepisów dotychczasowych dokonali zmiany klasyfikacji odpadów niebezpiecznych na inne niż niebezpieczne, są obowiązani do przedłożenia zgłoszenia, o którym mowa w art. 8 ust. 1, w terminie dwóch lat od dnia wejścia w życie niniejszej ustawy.
 
-**Art. 224.** Posiadacz odpadów prowadzący zbieranie odpadów, które powstały podczas unieszkodliwiania zakaźnych odpadów medycznych lub zakaźnych odpadów weterynaryjnych metodami innymi niż termiczne przekształcanie odpadów, może prowadzić działalność w tym zakresie zgodnie z decyzjami wydanymi na podstawie przepisów dotychczasowych, nie dłużej jednak niż 3 miesiące od dnia wejścia w życie niniejszej ustawy, o ile wcześniej nie straciły ważności.
+**Art. 224.** Posiadacz odpadów prowadzący zbieranie odpadów, które powstały podczas unieszkodliwiania zakaźnych odpadów medycznych lub zakaźnych odpadów weterynaryjnych metodami innymi niż termiczne przekształcanie odpadów, może prowadzić działalność w tym zakresie zgodnie z decyzjami wydanymi na podstawie przepisów dotychczasowych, niedłużej jednak niż 3 miesiące od dnia wejścia w życie niniejszej ustawy, o ile wcześniej nie straciły ważności.
 
 **Art. 225.** Zezwolenia na spalanie odpadów poza instalacjami lub urządzeniami, o których mowa w art. 13 ust. 4 ustawy, o której mowa w art. 252, zachowują ważność na czas, na jaki zostały wydane.
 
@@ -3821,7 +3832,7 @@ source: pdf
 
 **Art. 226a.**
 
-11¹. W okresie do dnia 31 grudnia 2026 r. zezwolenie na zbieranie odpadów lub zezwolenie na przetwarzanie odpadów nie wygasa ze względu na upływ czasu, na jaki zostało wydane, jeżeli posiadacz odpadów w terminie nie później niż trzy miesiące przed upływem tego czasu złoży wniosek o wydanie nowego zezwolenia na zbieranie odpadów lub zezwolenia na przetwarzanie odpadów.
+- **10)** 1. W okresie do dnia 31 grudnia 2026 r. zezwolenie na zbieranie odpadów lub zezwolenie na przetwarzanie odpadów nie wygasa ze względu na upływ czasu, na jaki zostało wydane, jeżeli posiadacz odpadów w terminie niepóźniej niż trzy miesiące przed upływem tego czasu złoży wniosek o wydanie nowego zezwolenia na zbieranie odpadów lub zezwolenia na przetwarzanie odpadów.
 
 2. Dotychczasowe zezwolenie na zbieranie odpadów zezwolenie na przetwarzanie odpadów wygasa w dniu następującym po dniu, w którym:
 
@@ -3875,13 +3886,13 @@ source: pdf
 
 1. Zezwolenia na zbieranie odpadów oraz zezwolenia na odzysk lub unieszkodliwianie odpadów wydane na podstawie przepisów dotychczasowych stają się odpowiednio zezwoleniami na zbieranie odpadów i zezwoleniami na przetwarzanie odpadów, w rozumieniu przepisów niniejszej ustawy.
 
-2. Zezwolenia na zbieranie odpadów oraz zezwolenia na odzysk lub unieszkodliwianie odpadów, wydane na podstawie przepisów dotychczasowych, zachowują ważność na czas, na jaki zostały wydane, nie dłużej jednak niż przez trzy lata od dnia wejścia w życie niniejszej ustawy.
+2. Zezwolenia na zbieranie odpadów oraz zezwolenia na odzysk lub unieszkodliwianie odpadów, wydane na podstawie przepisów dotychczasowych, zachowują ważność na czas, na jaki zostały wydane, niedłużej jednak niż przez trzy lata od dnia wejścia w życie niniejszej ustawy.
 
-3. Decyzje wydane na podstawie art. 31 ust. 3 i art. 32 ust. 3 ustawy, o której mowa w art. 252, zachowują ważność w zakresie zbierania, odzysku lub unieszkodliwiania odpadów na czas, na jaki zostały wydane, nie dłużej niż przez trzy lata od dnia wejścia w życie niniejszej ustawy.
+3. Decyzje wydane na podstawie art. 31 ust. 3 i art. 32 ust. 3 ustawy, o której mowa w art. 252, zachowują ważność w zakresie zbierania, odzysku lub unieszkodliwiania odpadów na czas, na jaki zostały wydane, niedłużej niż przez trzy lata od dnia wejścia w życie niniejszej ustawy.
 
 4. Przed upływem terminu, o którym mowa w ust. 3, posiadacz odpadów może prowadzić zbieranie lub przetwarzanie odpadów na podstawie decyzji, o której mowa w ust. 3.
 
-5. W okresie nie dłuższym niż trzy lata od dnia wejścia w życie niniejszej ustawy, posiadacz odpadów może zlecić wykonanie obowiązku gospodarowania odpadami podmiotom posiadającym decyzje, o których mowa w ust. 1–3; przekazanie odpadów takiemu posiadaczowi powoduje przejście odpowiedzialności za gospodarowanie odpadami na tego posiadacza.
+5. W okresie niedłuższym niż trzy lata od dnia wejścia w życie niniejszej ustawy, posiadacz odpadów może zlecić wykonanie obowiązku gospodarowania odpadami podmiotom posiadającym decyzje, o których mowa w ust. 1–3; przekazanie odpadów takiemu posiadaczowi powoduje przejście odpowiedzialności za gospodarowanie odpadami na tego posiadacza.
 
 6. Pozwolenia zintegrowane, wydane przed dniem wejścia w życie niniejszej ustawy, obejmujące wytwarzanie i gospodarowanie odpadami, zachowują ważność na czas, na jaki zostały wydane.
 
@@ -3889,7 +3900,7 @@ source: pdf
 
 **Art. 233.**
 
-1. Zezwolenia na transport odpadów wydane na podstawie przepisów dotychczasowych zachowują ważność na czas na jaki zostały wydane, nie dłużej jednak niż do czasu upływu terminu do złożenia wniosku o wpis do rejestru, o którym mowa w art. 49 ust. 1, lub z dniem uzyskania wpisu do tego rejestru, w przypadku gdy wpis nastąpił w terminie wcześniejszym.
+1. Zezwolenia na transport odpadów wydane na podstawie przepisów dotychczasowych zachowują ważność na czas na jaki zostały wydane, niedłużej jednak niż do czasu upływu terminu do złożenia wniosku o wpis do rejestru, o którym mowa w art. 49 ust. 1, lub z dniem uzyskania wpisu do tego rejestru, w przypadku gdy wpis nastąpił w terminie wcześniejszym.
 
 2. Do czasu utworzenia rejestru, o którym mowa w art. 49 ust. 1, transportujący odpady są obowiązani do uzyskania zezwolenia na transport odpadów lub wpisu do rejestru, o którym mowa w art. 33 ust. 5 ustawy, o której mowa w art. 252, na podstawie przepisów dotychczasowych.
 
@@ -3913,7 +3924,7 @@ source: pdf
 
 8. Podmioty, które posiadają w dniu wejścia w życie niniejszej ustawy wpis do dotychczasowych rejestrów, są zwolnione z obowiązku uiszczenia opłaty rejestrowej.
 
-9. Po upływie 6 miesięcy od dnia utworzenia rejestru lub z dniem uzyskania wpisu do rejestru, o którym mowa w art. 49 ust. 1, przez podmiot, o którym mowa w ust. 2– 4, wygasają wpisy do rejestru prowadzonego na podstawie przepisów dotychczasowych odpowiednio przez Głównego Inspektora Ochrony Środowiska lub przez starostę.
+9. Po upływie 6 miesięcy od dnia utworzenia rejestru lub z dniem uzyskania wpisu do rejestru, o którym mowa w art. 49 ust. 1, przez podmiot, o którym mowa w ust. 2–4, wygasają wpisy do rejestru prowadzonego na podstawie przepisów dotychczasowych odpowiednio przez Głównego Inspektora Ochrony Środowiska lub przez starostę.
 
 10. Przepisy art. 208 pkt 2, art. 209 pkt 10 w zakresie uchylenia art. 37 pkt 1, art. 213 pkt 11, art. 214 pkt 35, art. 219 pkt 1 oraz art. 220 pkt 19 i 20 stosuje się od dnia utworzenia rejestru.
 
@@ -4175,19 +4186,19 @@ source: pdf
 
 **Art. 250.**
 
-1. Przepisy wykonawcze wydane na podstawie art. 4 ust. 1 pkt 2, art. 7 ust. 4, art. 13 ust. 2a i 2b, art. 33 ust. 3, art. 40 ust. 7 i 8, art. 42 ust. 2 i 3, art. 43 ust. 7, art. 44 ust. 8 i 9, art. 47 oraz art. 55 ust. 3 i 5 ustawy, o której mowa w art. 252, zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 7 ust. 2, art. 27 ust. 10, art. 30 ust. 4 i 5, art. 33 ust. 2, art. 94 ust. 2, art. 95 ust. 11, art. 96 ust. 13, art. 100 ust. 1 i 2, art. 118, art. 121 ust. 3, art. 159 ust. 2 oraz art. 160 ust. 8 niniejszej ustawy, nie dłużej jednak niż przez okres 36 miesięcy od dnia wejścia w życie niniejszej ustawy.
+1. Przepisy wykonawcze wydane na podstawie art. 4 ust. 1 pkt 2, art. 7 ust. 4, art. 13 ust. 2a i 2b, art. 33 ust. 3, art. 40 ust. 7 i 8, art. 42 ust. 2 i 3, art. 43 ust. 7, art. 44 ust. 8 i 9, art. 47 oraz art. 55 ust. 3 i 5 ustawy, o której mowa w art. 252, zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 7 ust. 2, art. 27 ust. 10, art. 30 ust. 4 i 5, art. 33 ust. 2, art. 94 ust. 2, art. 95 ust. 11, art. 96 ust. 13, art. 100 ust. 1 i 2, art. 118, art. 121 ust. 3, art. 159 ust. 2 oraz art. 160 ust. 8 niniejszej ustawy, niedłużej jednak niż przez okres 36 miesięcy od dnia wejścia w życie niniejszej ustawy.
 
 2. Przepisy wykonawcze wydane na podstawie art. 14 ust. 10 ustawy, o której mowa w art. 252, zachowują moc przez okres 36 miesięcy od dnia wejścia w życie niniejszej ustawy.
 
 3. Przepisy wydane na podstawie art. 33 ust. 4 i 11 ustawy, o której mowa w art. 252, zachowują moc w zakresie transportu odpadów do czasu utworzenia rejestru, o którym mowa w art. 49 ust. 1.
 
-4. Przepisy wykonawcze wydane na podstawie art. 400k ust. 7 ustawy, o której mowa w art. 207 , zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 400k ust. 7 ustawy, o której mowa w art. 207 , w brzmieniu nadanym niniejszą ustawą, nie dłużej jednak niż 24 miesiące od dnia wejścia w życie niniejszej ustawy.
+4. Przepisy wykonawcze wydane na podstawie art. 400k ust. 7 ustawy, o której mowa w art. 207 , zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 400k ust. 7 ustawy, o której mowa w art. 207 , w brzmieniu nadanym niniejszą ustawą, niedłużej jednak niż 24 miesiące od dnia wejścia w życie niniejszej ustawy.
 
-5. Przepisy wykonawcze wydane na podstawie art. 38 ust. 4 ustawy, o której mowa w art. 213 , zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 38 ust. 4 ustawy, o której mowa w art. 213 , w brzmieniu nadanym niniejszą ustawą, nie dłużej jednak niż 24 miesiące od dnia wejścia w życie niniejszej ustawy.
+5. Przepisy wykonawcze wydane na podstawie art. 38 ust. 4 ustawy, o której mowa w art. 213 , zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 38 ust. 4 ustawy, o której mowa w art. 213 , w brzmieniu nadanym niniejszą ustawą, niedłużej jednak niż 24 miesiące od dnia wejścia w życie niniejszej ustawy.
 
-6. Przepisy wykonawcze wydane na podstawie art. 33 ust. 5 i art. 55 ustawy, o której mowa w art. 214 , zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 33 ust. 5 i art. 55 ustawy, o której mowa w art. 214 , w brzmieniu nadanym niniejszą ustawą, nie dłużej jednak niż 24 miesiące od dnia wejścia w życie niniejszej ustawy.
+6. Przepisy wykonawcze wydane na podstawie art. 33 ust. 5 i art. 55 ustawy, o której mowa w art. 214 , zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 33 ust. 5 i art. 55 ustawy, o której mowa w art. 214 , w brzmieniu nadanym niniejszą ustawą, niedłużej jednak niż 24 miesiące od dnia wejścia w życie niniejszej ustawy.
 
-7. Przepisy wykonawcze wydane na podstawie art. 72 ust. 3 oraz art. 121 ust. 2 ustawy, o której mowa w art. 220 , zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 72 ust. 3 oraz art. 121 ust. 2 ustawy, o której mowa w art. 220 , w brzmieniu nadanym niniejszą ustawą, nie dłużej jednak niż 24 miesiące od dnia wejścia w życie niniejszej ustawy.
+7. Przepisy wykonawcze wydane na podstawie art. 72 ust. 3 oraz art. 121 ust. 2 ustawy, o której mowa w art. 220 , zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 72 ust. 3 oraz art. 121 ust. 2 ustawy, o której mowa w art. 220 , w brzmieniu nadanym niniejszą ustawą, niedłużej jednak niż 24 miesiące od dnia wejścia w życie niniejszej ustawy.
 
 **Art. 251.**
 
@@ -4281,11 +4292,11 @@ source: pdf
 
 8. Minister właściwy do spraw gospodarki monitoruje wykorzystanie limitu wydatków, o których mowa w ust. 1a, oraz w razie potrzeby wdraża mechanizmy korygujące, o których mowa w ust. 9.
 
-9. W przypadku gdy wielkość wydatków po pierwszym półroczu danego roku budżetowego wyniesie więcej niż 65% limitu wydatków przewidzianych na dany rok, minister właściwy do spraw gospodarki obniża wielkość środków przeznaczonych na wydatki w drugim półroczu o kwotę stanowiącą różnicę między wielkością tego limitu a kwotą przekroczenia wydatków.
+9. W przypadku gdy wielkość wydatków po pierwszym półroczu danego roku budżetowego wyniesie więcej niż 65 % limitu wydatków przewidzianych na dany rok, minister właściwy do spraw gospodarki obniża wielkość środków przeznaczonych na wydatki w drugim półroczu o kwotę stanowiącą różnicę między wielkością tego limitu a kwotą przekroczenia wydatków.
 
 10. Minister właściwy do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa monitoruje wykorzystanie limitu wydatków, o których mowa w ust. 1b, oraz w razie potrzeby wdraża mechanizmy korygujące, o których mowa w ust. 11.
 
-11. W przypadku gdy wielkość wydatków po pierwszym półroczu danego roku budżetowego wyniesie więcej niż 65% limitu wydatków przewidzianych na dany rok, minister właściwy do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa obniża wielkość środków przeznaczonych na wydatki w drugim półroczu o kwotę stanowiącą różnicę między wielkością tego limitu a kwotą przekroczenia wydatków.
+11. W przypadku gdy wielkość wydatków po pierwszym półroczu danego roku budżetowego wyniesie więcej niż 65 % limitu wydatków przewidzianych na dany rok, minister właściwy do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa obniża wielkość środków przeznaczonych na wydatki w drugim półroczu o kwotę stanowiącą różnicę między wielkością tego limitu a kwotą przekroczenia wydatków.
 
 **Art. 252.** Traci moc ustawa z dnia 27 kwietnia 2001 r. o odpadach (Dz. U. z 2010 r. poz. 1243, z późn. zm. ).
 
@@ -4295,114 +4306,72 @@ source: pdf
 - **2)** art. 178, art. 179, art. 194 ust. 1 pkt 5, art. 213 pkt 8, które wchodzą w życie po upływie 36 miesięcy od dnia wejścia w życie ustawy, z tym że wymienione przepisy stosuje się od daty utworzenia BDO ogłoszonej w komunikacie, o którym mowa w art. 238 ust. 2;
 - **3)** art. 207 pkt 18, który wchodzi w życie z dniem 1 stycznia 2016 r.
 
-## Załączniki do ustawy z dnia 14 grudnia 2012 r.
+1537. TO
 
-(Dz. U. z 2023 r. poz. 1587) Załącznik nr NIEWYCZERPUJĄCY WYKAZ PROCESÓW ODZYSKU R1 Wykorzystanie głównie jako paliwa lub innego środka wytwarzania energii(*) R2 Odzysk/regeneracja rozpuszczalników R3 Recykling lub odzysk substancji organicznych, które nie są stosowane jako rozpuszczalniki (w tym kompostowanie i inne biologiczne procesy przekształcania)(**) R4 Recykling lub odzysk metali i związków metali(***) R5 Recykling lub odzysk innych materiałów nieorganicznych(****) R6 Regeneracja kwasów lub zasad R7 Odzysk składników stosowanych do redukcji zanieczyszczeń R8 Odzysk składników z katalizatorów R9 Powtórna rafinacja lub inne sposoby ponownego użycia olejów R10 Obróbka na powierzchni ziemi przynosząca korzyści dla rolnictwa lub poprawę stanu środowiska R11 Wykorzystywanie odpadów uzyskanych w wyniku któregokolwiek z procesów wymienionych w pozycji R1–R10 R12 Wymiana odpadów w celu poddania ich któremukolwiek z procesów wymienionych w pozycji R1–R11(*****) R13 Magazynowanie odpadów poprzedzające którykolwiek z procesów wymienionych w pozycji R1–R12 (z wyjątkiem wstępnego magazynowania u wytwórcy odpadów) Załącznik nr NIEWYCZERPUJĄCY WYKAZ PROCESÓW UNIESZKODLIWIANIA D1 Składowanie w gruncie lub na powierzchni ziemi (np. składowiska itp.) D2 Przetwarzanie w glebie i ziemi (np. biodegradacja odpadów płynnych lub szlamów w glebie i ziemi itd.) D3 Głębokie zatłaczanie (np. zatłaczanie odpadów w postaci umożliwiającej pompowanie do odwiertów, wysadów solnych lub naturalnie powstających komór itd.) D4 Retencja powierzchniowa (np. umieszczanie odpadów ciekłych i szlamów w dołach, poletkach osadowych lub lagunach itd.) D5 Składowanie na składowiskach w sposób celowo zaprojektowany (np. umieszczanie w uszczelnionych oddzielnych komorach, przykrytych i izolowanych od siebie wzajemnie i od środowiska itd.) D6 Odprowadzanie do wód z wyjątkiem mórz i oceanów D7 Odprowadzanie do mórz i oceanów, w tym lokowanie na dnie mórz D8 Obróbka biologiczna, niewymieniona w innej pozycji niniejszego załącznika, w wyniku której powstają ostateczne związki lub mieszanki, które są unieszkodliwiane za pomocą któregokolwiek spośród procesów wymienionych w poz. D1–D12 D9 Obróbka fizyczno-chemiczna, niewymieniona w innej pozycji niniejszego załącznika, w wyniku której powstają ostateczne związki lub mieszaniny unieszkodliwiane za pomocą któregokolwiek spośród procesów wymienionych w pozycjach D1–D12 (np. odparowanie, suszenie, kalcynacja itp.) D10 Przekształcanie termiczne na lądzie D11 Przekształcanie termiczne na morzu D12 Trwałe składowanie (np. umieszczanie pojemników w kopalniach itd.) D13 Sporządzanie mieszanki lub mieszanie przed poddaniem odpadów któremukolwiek z procesów wymienionych w pozycjach D1–D12 D14 Przepakowywanie przed poddaniem któremukolwiek z procesów wymienionych w pozycjach D1–D13 D15 Magazynowanie poprzedzające którykolwiek z procesów wymienionych w pozycjach D1–D14 (z wyjątkiem wstępnego magazynowania u wytwórcy odpadów) _____________________ Załącznik nr 2a NIEWYCZERPUJĄCY WYKAZ KATEGORII ODPADÓW NIEPALNYCH
-1) odpady obojętne określone w przepisach wydanych na podstawie art. 118;
-2) odpady spełniające kryteria dopuszczenia odpadów do składowania na składowisku odpadów obojętnych, określone w przepisach wydanych na podstawie art. 118;
-3) odpady budowlane i rozbiórkowe, z wyłączeniem odpadów drewna, odpadów tworzyw sztucznych, odpadów papieru i odpadów oklein;
-4) szkło;
-5) odpady zeszklone i z procesów zeszkliwiania;
-6) minerały (np. piasek i kamienie, kruszywo);
-7) gleba i ziemia, w tym urobek z pogłębiania;
-8) odpady metali;
-9) odpady fosfogipsów;
-10) odpady gipsów;
-11) żużle, popioły paleniskowe, pyły z kotłów, popioły lotne, w tym piaski ze złóż fluidalnych, mieszanki popiołowo-żużlowe;
-12) rdzenie i formy odlewnicze;
-13) odpady materiałów ceramicznych;
-14) odpady powstałe z materiałów ogniotrwałych;
-15) odpady spoiw mineralnych, w tym cementu, wapna i tynku;
-16) odpadowy siarczan żelazowy;
-17) osady z dekarbonizacji wody;
-18) odpady z fizykochemicznej obróbki kamienia wapiennego – z przesiewu i przepału kamienia wapiennego.
-Załącznik nr Załącznik nr SKŁADNIKI, KTÓRE MOGĄ POWODOWAĆ, ŻE ODPADY SĄ ODPADAMI NIEBEZPIECZNYMI
-1) beryl, związki berylu,
-2) związki wanadu,
-3) związki chromu (VI),
-4) związki kobaltu,
-5) związki niklu,
-6) związki miedzi,
-7) związki cynku,
-8) arsen, związki arsenu,
-9) selen, związki selenu,
-10) związki srebra,
-11) kadm, związki kadmu,
-12) związki cyny,
-13) antymon, związki antymonu,
-14) tellur, związki telluru,
-15) związki baru z wyjątkiem siarczanu baru,
-16) rtęć, związki rtęci,
-17) tal, związki talu,
-18) ołów, związki ołowiu,
-19) siarczki nieorganiczne,
-20) nieorganiczne związki fluoru, z wyjątkiem fluorku wapnia,
-21) cyjanki nieorganiczne,
-22) następujące metale alkaliczne lub metale ziem alkalicznych: lit, sód, potas, wapń, magnez w postaci niezwiązanej,
-23) kwaśne roztwory lub kwasy w postaci stałej,
-24) roztwory zasadowe i zasady w postaci stałej,
-25) azbest (pył i włókna),
-26) fosfor, związki fosforu, z wyjątkiem fosforanów mineralnych,
-27) karbonylki metali,
-28) nadtlenki,
-29) chlorany,
-30) nadchlorany,
-31) azydki,
-32) farmaceutyki oraz związki stosowane w medycynie lub w weterynarii,
-33) biocydy i substancje fitofarmaceutyczne,
-34) substancje zakaźne,
-35) kreozoty,
-36) izocyjaniany, tiocyjaniany,
-37) cyjanki organiczne (np. nitryle),
-38) fenole, związki fenolowe,
-39) halogenowane rozpuszczalniki,
-40) rozpuszczalniki organiczne, z wyjątkiem rozpuszczalników halogenowanych,
-41) związki halogenoorganiczne, z wyjątkiem obojętnych materiałów spolimeryzowanych i innych substancji, o których mowa w niniejszym załączniku,
-42) aromatyczne, policykliczne i heterocykliczne związki organiczne,
-43) aminy alifatyczne,
-44) aminy aromatyczne,
-45) etery,
-46) substancje o właściwościach wybuchowych, z wyjątkiem substancji wyszczególnionych w innych punktach niniejszego załącznika,
-47) organiczne związki siarki,
-48) jakiekolwiek pochodne polichlorowanego dibenzofuranu,
-49) jakiekolwiek pochodne polichlorowanej dibenzo-p-dioksyny,
-50) węglowodory i ich związki z tlenem, azotem lub siarką nieuwzględnione w inny sposób w niniejszym załączniku.
+1537. TO
 
-## Załącznik nr 4 — a PRZYKŁADOWE INSTRUMENTY EKONOMICZNE I INNE ŚRODKI, KTÓRE MAJĄ ZACHĘCAĆ DO STOSOWANIA HIERARCHII SPOSOBÓW POSTĘPOWANIA Z ODPADAMI
+1537. TO
 
-1. Opłaty za składowanie i spalanie odpadów oraz ograniczenia w stosowaniu tych procesów zachęcające do zapobiegania powstawaniu odpadów i do recyklingu, przy utrzymaniu składowania jako najmniej pożądanej metody gospodarowania odpadami.
-2. Systemy opłat proporcjonalnych do ilości odpadów pobieranych od wytwórców odpadów na podstawie rzeczywistej ilości wytwarzanych odpadów zachęcających do segregowania u źródła odpadów podlegających recyklingowi oraz do zmniejszenia ilości odpadów mieszanych.
-3. Zachęty podatkowe do nieodpłatnego oddawania produktów, zwłaszcza żywności.
-4. Systemy rozszerzonej odpowiedzialności producenta w odniesieniu do różnych rodzajów odpadów oraz środki służące poprawie ich skuteczności, rentowności zarządzania.
-5. Systemy zwrotu kaucji i inne środki zachęcające do wydajnego zbierania zużytych produktów i materiałów.
-6. Należyte planowanie inwestycji w infrastrukturę gospodarowania odpadami, w tym z wykorzystaniem funduszy unijnych.
-7. Zrównoważone zamówienia publiczne zachęcające do lepszego gospodarowania odpadami i wykorzystywania produktów i materiałów pochodzących recyklingu.
-8. Stopniowe znoszenie dopłat niezgodnych z hierarchią postępowania z odpadami.
-9. Stosowanie środków fiskalnych lub innych środków wspierających wykorzystywanie produktów i materiałów przygotowanych do ponownego użycia lub poddanych recyklingowi.
-10. Wspieranie badań i innowacji dotyczących zaawansowanych technologii recyklingu i regeneracji produktów.
-11. Wykorzystanie najlepszych dostępnych technik przetwarzania odpadów.
-12. Zachęty gospodarcze dla organów jednostek samorządu terytorialnego oraz administracji rządowej w województwie, zwłaszcza wspierające zapobieganie powstawaniu odpadów oraz rozbudowę systemów selektywnego zbierania, bez wspierania składowania i spalania.
-13. Publiczne kampanie podnoszenia poziomu świadomości, zwłaszcza dotyczące selektywnego zbierania odpadów, zapobiegania ich powstawaniu i zmniejszania ich ilości, a także uwzględnianie tych zagadnień w edukacji i szkoleniach.
-14. Systemy koordynacji działań wszystkich organów publicznych uczestniczących w gospodarowaniu odpadami, w tym z wykorzystaniem środków elektronicznych.
-15. Wspieranie stałego dialogu i współpracy między wszystkimi zainteresowanymi stronami dotyczących gospodarowania odpadami oraz zachęcanie do zawierania dobrowolnych porozumień i do sporządzania przez przedsiębiorstwa sprawozdań dotyczących odpadów.
-Załącznik nr PRZYKŁADY ŚRODKÓW SŁUŻĄCYCH ZAPOBIEGANIU POWSTAWANIU ODPADÓW Środki, które mogą mieć wpływ na warunki ramowe związane z wytwarzaniem odpadów
-1. Wykorzystanie środków planowania lub innych instrumentów ekonomicznych wspierających efektywne wykorzystanie zasobów.
-2. Promocja badań i rozwoju w obszarze pozyskiwania czystszych i bardziej oszczędnych produktów i technologii oraz upowszechnianie i wykorzystywanie wyników takich badań i rozwoju.
-3. Opracowanie na wszystkich poziomach skutecznych i przydatnych wskaźników presji na środowisko związanej z wytwarzaniem odpadów, przy czym celem tych wskaźników ma być przyczynienie się do zapobiegania powstawaniu odpadów, od porównywania produktów na poziomie Wspólnoty, przez działania podjęte przez władze lokalne, po środki ogólnokrajowe.
-Środki, które mogą mieć wpływ na fazę projektu, produkcji i dystrybucji
-4. Promocja ekoprojektowania (systematycznego uwzględniania aspektów środowiskowych przy projektowaniu produktu z zamiarem poprawienia charakterystyki oddziaływania, jakie dany produkt wywiera na środowisko przez cały cykl życia).
-5. Dostarczanie informacji o technikach zapobiegania powstawaniu odpadów z zamiarem ułatwiania wprowadzania najlepszych dostępnych technik w przemyśle.
-6. Organizacja szkoleń dla właściwych organów w zakresie wprowadzania wymogów dotyczących zapobiegania powstawaniu odpadów do decyzji wydawanych na podstawie ustawy o odpadach i ustawy – Prawo ochrony środowiska.
-7. Objęcie środkami zapobiegania wytwarzaniu odpadów instalacji niepodlegających pozwoleniom zintegrowanym. W odpowiednich przypadkach środki takie mogą zawierać oceny i plany zapobiegania powstawaniu odpadów.
-8. Wykorzystanie kampanii informacyjnych oraz zapewnienie wsparcia finansowego, decyzyjnego i innego rodzaju wsparcia dla przedsiębiorstw. Środki takie będą szczególnie skuteczne, jeżeli będą skierowane i dostosowane do małych i średnich przedsiębiorstw i będą działały przez sieci istniejących powiązań gospodarczych.
-9. Stosowanie dobrowolnych umów, paneli konsumentów i producentów lub negocjacji sektorowych, zmierzających do tego, aby dane przedsiębiorstwa lub sektory przemysłu wyznaczały własne plany lub cele zapobiegania powstawaniu odpadów lub udoskonalały nieoszczędne produkty lub opakowania.
-10. Promocja wiarygodnych systemów zarządzania środowiskiem, w tym EMAS i ISO 14001.
-Środki, które mogą mieć wpływ na fazę konsumpcji i użytkowania
-11. Instrumenty ekonomiczne, takie jak zachęty do czystych zakupów lub wprowadzenie obowiązkowej zapłaty przez konsumentów za dany artykuł lub element opakowania, który w przeciwnym wypadku byłby wydawany bezpłatnie.
-12. Wykorzystanie kampanii informacyjnych i kierowanie informacji do ogółu społeczeństwa lub konkretnej grupy konsumentów.
-13. Promocja wiarygodnego etykietowania ekologicznego.
-14. Porozumienia z sektorem przemysłu, np. dotyczące paneli produktów podobnych do prowadzonych w ramach zintegrowanych polityk produktowych lub umowy z detalistami w sprawie dostępności informacji o zapobieganiu powstawaniu odpadów oraz w sprawie produktów powodujących mniejsze oddziaływanie na środowisko.
-15. W kontekście zamówień publicznych i zaopatrzenia przedsiębiorstw włączanie kryteriów związanych z ochroną środowiska i zapobieganiem powstawaniu odpadów do zaproszeń do składania ofert i kontraktów, zgodnie z Podręcznikiem na temat ekologicznych zamówień publicznych, opublikowanym przez Komisję Europejską 29 października 2004 r.
-16. Propagowanie ponownego użycia lub naprawy wyrzucanych produktów lub ich składników, w szczególności przez stosowanie środków edukacyjnych, ekonomicznych, logistycznych i innych, takich jak wspieranie lub tworzenie akredytowanych sieci napraw i ponownego użycia, zwłaszcza w regionach gęsto zaludnionych.
-WZÓR KARTY PRZEKAZANIA ODPADÓW WZÓR KARTY PRZEKAZANIA ODPADÓW KOMUNALNYCH – WZÓR KARTY PRZEKAZANIA ODPADÓW KOMUNALNYCH – TRYB ODBIORU ODPADÓW WZÓR KARTY EWIDENCJI ODPADÓW WZÓR KARTY EWIDENCJI ZUŻYTEGO SPRZĘTU ELEKTRYCZNEGO WZÓR KARTY EWIDENCJI POJAZDÓW WYCOFANYCH WZÓR KARTY EWIDENCJI ODPADÓW NIEBEZPIECZNYCH Załącznik nr
+1537. TO
 
+1537. TO
+
+1537. TO
+
+1537. TO
+
+1537. TO
+
+1537. TO
+
+1537. TO
+
+1537. TO
+
+1537. TO
+
+1537. TO
+
+1537. TO
+
+1537. TO
+
+1537. TO
+
+1537. TO
+
+1537. TO
+
+1537. TO
+
+1537. TO
+
+1537. TO
+
+1537. TO
+
+1537. TO
+
+1537. TO
+
+1537. TO
+
+1537. TO
+
+1537. TO
+
+1537. TO
+
+1537. TO
+
+1537. TO
+
+1537. TO
+
+1537. TO
+
+1537. TO
+
+1537. TO
+
+1537. TO

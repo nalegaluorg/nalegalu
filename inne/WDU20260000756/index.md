@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 27 maja 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o Funduszu rozwoju przewozów autobusowych o charakterze użyteczności publicznej
 
+*USTAWA z dnia 16 maja 2019 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2026 poz. 756 |
@@ -22,21 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-05-27 |
 | Data wydania | 2026-06-10 |
-| Ostatnia zmiana | 2026-06-11 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000756) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/756/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 16 maja 2019 r. o Funduszu rozwoju przewozów autobusowych o charakterze użyteczności publicznej (Dz. U.
-z 2024 r. poz. 402), z uwzględnieniem stanu prawnego na dzień 20 maja 2026 r. oraz zmian wprowadzonych:
-1) ustawą z dnia 16 czerwca 2023 r. o zmianie ustawy o publicznym transporcie zbiorowym oraz niektórych innych ustaw (Dz. U. poz. 1720 oraz z 2024 r. poz. 1572);
-2) ustawą z dnia 21 lutego 2025 r. o zmianie ustawy o biokomponentach i biopaliwach ciekłych oraz niektórych innych ustaw (Dz. U. poz. 303);
-3) ustawą z dnia 21 listopada 2025 r. o zmianie ustawy – Prawo o ruchu drogowym oraz niektórych innych ustaw (Dz. U.
-poz. 1843).
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje:
-1) art. 28 ustawy z dnia 16 czerwca 2023 r. o zmianie ustawy o publicznym transporcie zbiorowym oraz niektórych innych ustaw (Dz. U. poz. 1720 oraz z 2024 r. poz. 1572), który stanowi: „ Art. 28. Ustawa wchodzi w życie po upływie 30 dni od dnia ogłoszenia, z wyjątkiem: 1) art. 1 pkt 1 i 21–28 oraz art. 3, które wchodzą w życie z dniem 1 stycznia 2026 r.; 2) art. 1 pkt 2 lit. a tiret pierwsze, art. 7, art. 10, art. 11, art. 14 oraz art. 20, które wchodzą w życie z dniem następującym po dniu ogłoszenia; 3) art. 4 i art. 19, które wchodzą w życie z dniem 1 czerwca 2024 r.; 4) art. 5 pkt 1, 2, 4, 5 i 6 lit. b, art. 8 pkt 9 i 10 oraz art. 9, które wchodzą w życie po upływie 14 dni od dnia ogłoszenia; 5) art. 12 pkt 1–3, 4 lit. a i pkt 5–11, które wchodzą w życie z dniem 1 stycznia 2025 r.”;
-2) art. 24 ustawy z dnia 21 lutego 2025 r. o zmianie ustawy o biokomponentach i biopaliwach ciekłych oraz niektórych innych ustaw (Dz. U. poz. 303), który stanowi: „ Art. 24. Ustawa wchodzi w życie z dniem 1 kwietnia 2025 r., z wyjątkiem: 1) art. 6 pkt 3, który wchodzi w życie z dniem 31 marca 2025 r.; 2) art. 4 pkt 3 w zakresie art. 30h–30j oraz art. 5 pkt 15, które wchodzą w życie z dniem 1 lipca 2025 r.; 3) art. 5 pkt 7, 12 i 13, które wchodzą w życie z dniem 31 grudnia 2025 r.; 4) art. 1 pkt 2 lit. a tiret trzecie w zakresie pkt 3e i 3f, pkt 3 lit. 1, lit. o oraz lit. t w zakresie pkt 32c, pkt 7, pkt 12, pkt 14 lit. a–c, e, f i h–j, pkt 16, pkt 19 lit. f, pkt 21, pkt 29, pkt 32, pkt 42–44, pkt 48 lit. a tiret czwarte–szóste i lit. b–g, pkt 49, pkt 51 i pkt 52 lit. a tiret pierwsze, art. 2 pkt 1, art. 3 pkt 1 lit. a i pkt 2 lit. b oraz art. 7, które wchodzą w życie z dniem 1 stycznia 2026 r.; 5) art. 1 pkt 36 lit. a tiret trzecie, lit. b tiret drugie, lit. c i d, pkt 37–39 oraz art. 2 pkt 2, które wchodzą w życie z dniem 1 stycznia 2027 r.; 6) art. 3 pkt 1 lit. b i pkt 2 lit. a, art. 4 pkt 3 w zakresie oznaczenia i tytułu rozdziału 2a i art. 30k oraz art. 4 pkt 4–8, które wchodzą w życie z dniem 1 stycznia 2030 r.”;
-3) art. 8 ustawy z dnia 21 listopada 2025 r. o zmianie ustawy – Prawo o ruchu drogowym oraz niektórych innych ustaw (Dz. U. poz. 1843), który stanowi: „ Art. 8. Ustawa wchodzi w życie po upływie 6 miesięcy od dnia ogłoszenia, z wyjątkiem: 1) art. 1 pkt 7–9, które wchodzą w życie z dniem 5 lipca 2026 r.; 2) art. 2, art. 4 i art. 5, które wchodzą w życie z dniem następującym po dniu ogłoszenia, z mocą od dnia 1 stycznia 2026 r.”. Marszałek Sejmu: W. Czarzasty
-USTAWA z dnia 16 maja 2019 r.
-o Funduszu rozwoju przewozów autobusowych o charakterze użyteczności publicznej
 
 ### DZIAŁ I Przepisy ogólne
 
@@ -47,18 +36,22 @@ o Funduszu rozwoju przewozów autobusowych o charakterze użyteczności publiczn
 - **1)** utworzenie i funkcjonowanie Funduszu rozwoju przewozów autobusowych o charakterze użyteczności publicznej, zwanego dalej „Funduszem”;
 - **2)** zasady dofinansowania ze środków Funduszu realizacji zadań własnych organizatorów dotyczących zapewnienia funkcjonowania publicznego transportu zbiorowego w zakresie przewozów autobusowych o charakterze użyteczności publicznej.
 
-2. Przepisów ustawy nie stosuje się do przewozów realizowanych w ramach komunikacji miejskiej.
+2. Przepisów ustawy nie stosuje się do przewozów realizowanych w ramach komunikacji miejskiej, z wyjątkiem możliwości objęcia dopłatą ze środków Funduszu metropolitalnych przewozów pasażerskich na odcinkach linii komunikacyjnej realizowanych poza granicami miasta.
 
-**Art. 2.** Użyte w przepisach ustawy określenia oznaczają:
+**Art. 2.**
+
+1. Użyte w przepisach ustawy określenia oznaczają:
 
 - **1)** cena usługi – kwotę deficytu pojedynczej linii komunikacyjnej w przewozach autobusowych o charakterze użyteczności publicznej wyrażoną w złotych w odniesieniu do 1 wozokilometra;
 - **2)** kwota deficytu pojedynczej linii komunikacyjnej w przewozach autobusowych o charakterze użyteczności publicznej – ujemny wynik finansowy netto wyliczony dla tej linii nieuwzględniający rozsądnego zysku, o których mowa w rozporządzeniu (WE) 1370/2007 Parlamentu Europejskiego i Rady z dnia 23 października 2007 r. dotyczącym usług publicznych w zakresie kolejowego i drogowego transportu pasażerskiego oraz uchylającym rozporządzenie Rady (EWG) nr 1191/69 i (EWG) nr 1107/70 (Dz. Urz. UE L 315 z 03.12.2007, str. 1, z późn. zm. );
-- **3)** organizator – organizatora publicznego transportu zbiorowego, o którym mowa w art. 7 ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym (Dz. U. z 2025 r. poz. 285, 1173 i 1843 oraz z 2026 r. poz. 475), z wyłączeniem związku metropolitalnego i ministra właściwego do spraw transportu;
+- **3)** organizator – organizatora publicznego transportu zbiorowego, o którym mowa w art. 7 ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym (Dz. U. z 2025 r. poz. 285, 1173 i 1843 oraz z 2026 r. poz. 475 i 912), z wyłączeniem ministra właściwego do spraw transportu;
 - **4)** operator – operatora publicznego transportu zbiorowego w rozumieniu art. 4 ust. 1 pkt 8 ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym;
 - **5)** plan transportowy – plan zrównoważonego rozwoju publicznego transportu zbiorowego, o którym mowa w art. 9 ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym;
 - **6)** przewóz o charakterze użyteczności publicznej – przewóz o charakterze użyteczności publicznej w rozumieniu art. 4 ust. 1 pkt 12 ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym;
 - **7)** umowa o świadczenie usług w zakresie publicznego transportu zbiorowego – umowę o świadczenie usług w zakresie publicznego transportu zbiorowego w rozumieniu art. 4 ust. 1 pkt 24 ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym;
 - **8)** wozokilometr – jednostkę miary pracy eksploatacyjnej autobusu, przy czym 1 wozokilometr to przejazd 1 autobusu na odległość 1 kilometra.
+
+2. Ilekroć w ustawie jest mowa o związku powiatowo-gminnym, należy przez to rozumieć także związek metropolitalny, o którym mowa w ustawie z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim (Dz. U. z 2025 r. poz. 186 oraz z 2026 r. poz. 912) oraz w ustawie z dnia 11 czerwca 2026 r. o związku metropolitalnym w województwie pomorskim (Dz. U. poz. 912).
 
 ### DZIAŁ II Fundusz rozwoju przewozów autobusowych o charakterze użyteczności publicznej
 
@@ -160,7 +153,11 @@ o Funduszu rozwoju przewozów autobusowych o charakterze użyteczności publiczn
 - **3)** datę uruchomienia każdej linii, o której mowa w pkt 2, w każdym roku budżetowym objętym umową, o której mowa w art. 11d ust. 1;
 - **4)** planowaną wielkość pracy eksploatacyjnej wyrażonej w wozokilometrach wykonywaną na każdej linii, o której mowa w pkt 2, w każdym roku budżetowym objętym umową, o której mowa w art. 11d ust. 1;
 - **5)** planowaną kwotę deficytu każdej linii, o której mowa w pkt 2, w każdym roku budżetowym objętym umową, o której mowa w art. 11d ust. 1;
-- **6)** planowaną łączną kwotę dopłaty oraz planowaną łączną kwotę dopłaty dla każdej linii w każdym roku budżetowym objętym umową, o której mowa w art. 11d ust. 1.
+- **6)** planowaną łączną kwotę dopłaty oraz planowaną łączną kwotę dopłaty dla każdej linii w każdym roku budżetowym objętym umową, o której mowa w art. 11d ust.
+
+1.
+
+4a. Jeżeli gmina lub powiat wchodzące w skład związku metropolitalnego powierzyły w drodze porozumienia organizację transportu zbiorowego związkowi metropolitalnemu, związek metropolitalny składa wniosek, o którym mowa w ust. 1 pkt 4, dotyczący odpowiednio gminnych przewozów pasażerskich lub powiatowych przewozów pasażerskich do właściwego wojewody.
 
 5. Do wniosku, o którym mowa w ust. 1 pkt 4, organizator dołącza dokumenty potwierdzające dane i informacje zawarte we wniosku.
 
@@ -182,6 +179,8 @@ o Funduszu rozwoju przewozów autobusowych o charakterze użyteczności publiczn
 - **6)** realizację potrzeb osób niepełnosprawnych oraz osób o ograniczonej zdolności ruchowej w zakresie dostępu do przewozów na liniach komunikacyjnych w przewozach autobusowych o charakterze użyteczności publicznej, dla których organizator złożył wniosek;
 - **7)** w przypadku jednostki samorządu terytorialnego będącej organizatorem – indywidualny wskaźnik zamożności, o którym mowa w przepisach ustawy z dnia 1 października 2024 r. o dochodach jednostek samorządu terytorialnego (Dz. U. poz. 1572 i 1717 oraz z 2025 r. poz. 1659), a w przypadku związku jednostek samorządu terytorialnego – średnią arytmetyczną indywidualnych wskaźników zamożności jednostek samorządu terytorialnego wchodzących w skład związku;
 - **8)** zapewnienie dostępności komunikacyjnej terenów objętych przedsięwzięciami lub inwestycjami powiązanymi z przedsięwzięciem infrastrukturalnym, o których mowa w art. 5c ust. 1 ustawy z dnia 8 grudnia 2006 r. o finansowym wsparciu niektórych przedsięwzięć mieszkaniowych (Dz. U. z 2026 r. poz. 511).
+
+1a. W przypadku wniosku dotyczącego metropolitalnych przewozów pasażerskich kryteria stosuje się w odniesieniu do części linii komunikacyjnej, która może podlegać dopłacie.
 
 2. Pierwszeństwo w objęciu dopłatą przyznaje się organizatorom w następującej kolejności:
 

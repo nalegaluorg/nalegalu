@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2005-12-16 |
 | Data wydania | 2006-02-02 |
-| Ostatnia zmiana | 2026-03-31 |
+| Ostatnia zmiana | 2026-07-29 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20060170127) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2006/127/text.pdf) |
 
 **Art. 1.**
@@ -54,7 +54,7 @@ source: pdf
 - **1)** rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 1069/2009 z dnia 21 października 2009 r. określającego przepisy sanitarne dotyczące produktów ubocznych pochodzenia zwierzęcego, nieprzeznaczonych do spożycia przez ludzi, i uchylającego rozporządzenie (WE) nr 1774/2002 (rozporządzenie o produktach ubocznych pochodzenia zwierzęcego) (Dz. Urz. UE L 300 z 14.11.2009, str. 1, z późn. zm.) oraz przepisach Unii Europejskiej wydanych w trybie tego rozporządzenia;
 - **2)** rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 999/2001 z dnia 22 maja 2001 r. ustanawiającego zasady dotyczące zapobiegania, kontroli i zwalczania niektórych przenośnych gąbczastych encefalopatii (Dz. Urz. WE L 147 z 31.05.2001, str. 1, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 3, t. 32, str. 289), zwanego dalej „rozporządzeniem nr 999/2001”.
 
-**Art. 4.** Do postępowania w sprawach indywidualnych rozstrzyganych w drodze decyzji administracyjnej stosuje się przepisy Kodeksu postępowania administracyjnego, chyba że prawodawstwo weterynaryjne, w rozumieniu art. 2 ustawy z dnia 29 stycznia 2004 r. o Inspekcji Weterynaryjnej (Dz. U. z 2022 r. poz. 2629 i 2727 oraz z 2023 r. poz. 412 i 588), stanowi inaczej.
+**Art. 4.** Do postępowania w sprawach indywidualnych rozstrzyganych w drodze decyzji administracyjnej stosuje się przepisy Kodeksu postępowania administracyjnego, chyba że prawodawstwo weterynaryjne, w rozumieniu art. 2 ustawy z dnia 29 stycznia 2004 r. o Inspekcji Weterynaryjnej (Dz. U. z 2024 r. poz. 12 oraz z 2025 r. poz. 1795), stanowi inaczej.
 
 **Art. 5.** Użyte w ustawie określenia oznaczają:
 
@@ -64,7 +64,7 @@ source: pdf
 - **3)** wprowadzanie na rynek – wprowadzanie na rynek w rozumieniu art. 3 ust. 8 rozporządzenia nr 178/2002;
 - **4)** sprzedaż bezpośrednia – działalność, o której mowa w art. 1 ust. 3 lit. c–e rozporządzenia nr 853/2004;
 - **5)** produkty pochodzenia zwierzęcego o tradycyjnym charakterze – produkty rolne i środki spożywcze, o których mowa w przepisach krajowych lub przepisach Unii Europejskiej dotyczących oznaczeń geograficznych, nazw pochodzenia lub gwarantowanych tradycyjnych specjalności produktów rolnych i środków spożywczych, lub produkty rolne i środki spożywcze umieszczone na liście produktów tradycyjnych, prowadzonej przez ministra właściwego do spraw rynków rolnych;
-- **6)** rolniczy handel detaliczny – rolniczy handel detaliczny w rozumieniu art. 3 ust. 3 pkt 29b ustawy z dnia 25 sierpnia 2006 r. o bezpieczeństwie żywności i żywienia (Dz. U. z 2022 r. poz. 2132 oraz z 2023 r. poz. 588);
+- **6)** rolniczy handel detaliczny – rolniczy handel detaliczny w rozumieniu art. 3 ust. 3 pkt 29b ustawy z dnia 25 sierpnia 2006 r. o bezpieczeństwie żywności i żywienia (Dz. U. z 2023 r. poz. 1448 oraz z 2025 r. poz. 1424);
 - **7)** zakład – przedsiębiorstwo w rozumieniu art. 2 ust. 1 lit. c rozporządzenia nr 852/2004.
 
 **Art. 6.**
@@ -109,7 +109,7 @@ source: pdf
 **Art. 8a.** Do postępowania w sprawach:
 
 - **1)** o których mowa w art. 19–21a,
-- **2)** dotyczących uchylenia, zmiany lub stwierdzenia nieważności decyzji wydanej na podstawie art. 19–21a oraz w sprawach wznowienia postępowania zakończonego wydaniem takiej decyzji – nie stosuje się przepisów art. 32 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2023 r. poz. 221 i 641).
+- **2)** dotyczących uchylenia, zmiany lub stwierdzenia nieważności decyzji wydanej na podstawie art. 19–21a oraz w sprawach wznowienia postępowania zakończonego wydaniem takiej decyzji – nie stosuje się przepisów art. 32 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507).
 
 **Art. 8b.** Minister właściwy do spraw rolnictwa, w przypadku gdy z przepisów Unii Europejskiej wydanych w trybie art. 14 ust. 2 rozporządzenia nr 852/2004, art. 12 ust. 2 rozporządzenia nr 853/2004 lub art. 144 lub art. 145 rozporządzenia 2017/625 wynika możliwość podjęcia lub wykonania przez państwo członkowskie Unii Europejskiej, właściwy organ, urzędowego lekarza weterynarii lub osoby niebędące urzędowymi lekarzami weterynarii określonych zadań lub czynności w zakresie higieny lub kontroli urzędowych i innych czynności urzędowych w odniesieniu do produktów pochodzenia zwierzęcego lub żywności, o której mowa w art. 6 ust. 1 pkt 2 lit. b, może określić, w drodze rozporządzenia:
 
@@ -366,8 +366,7 @@ source: pdf
 
 - **1)** (uchylony)
 - **2)** (uchylony)
-- **3)** kopię zezwolenia na pobyt rezydenta długoterminowego UE udzielonego przez inne państwo członkowskie Unii Europejskiej – w przypadku gdy wnioskodawca będący cudzoziemcem, w rozumieniu przepisów ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2023 r. poz. 519, 185 i
-- **547)** , zamierza prowadzić działalność gospodarczą na podstawie przepisów obowiązujących w tym zakresie na terytorium Rzeczypospolitej Polskiej, albo
+- **3)** kopię zezwolenia na pobyt rezydenta długoterminowego UE udzielonego przez inne państwo członkowskie Unii Europejskiej – w przypadku gdy wnioskodawca będący cudzoziemcem, w rozumieniu przepisów ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2025 r. poz. 1079 i 1794 oraz z 2026 r. poz. 203), zamierza prowadzić działalność gospodarczą na podstawie przepisów obowiązujących w tym zakresie na terytorium Rzeczypospolitej Polskiej, albo
 - **4)** (uchylony)
 - **5)** oświadczenie podmiotu potwierdzające utrzymywanie pszczół, jeżeli wniosek jest składany przez podmiot niepodlegający obowiązkowi:
     - **a)** wpisu do Krajowego Rejestru Sądowego,
@@ -379,9 +378,9 @@ source: pdf
 
 3a. Oświadczenia, o których mowa w ust. 3 pkt 5–7, składa się pod rygorem odpowiedzialności karnej za składanie fałszywych zeznań. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych zeznań.
 
-3b. W przypadku zmiany danych, o których mowa w ust. 2 pkt 1 lub 1a, podmiot prowadzący przedsiębiorstwo spożywcze składa oświadczenie o zmianie tych danych niezwłocznie, nie później jednak niż w terminie 30 dni od dnia powstania zmiany. Przepis ust. 3a stosuje się odpowiednio.
+3b. W przypadku zmiany danych, o których mowa w ust. 2 pkt 1 lub 1a, podmiot prowadzący przedsiębiorstwo spożywcze składa oświadczenie o zmianie tych danych niezwłocznie, niepóźniej jednak niż w terminie 30 dni od dnia powstania zmiany. Przepis ust. 3a stosuje się odpowiednio.
 
-3c. Niezwłocznie po otrzymaniu oświadczenia, o którym mowa w ust. 3b, jednak nie później niż w terminie 5 dni od dnia jego otrzymania, powiatowy lekarz weterynarii aktualizuje dane objęte tym oświadczeniem odpowiednio w rejestrze zakładów, o którym mowa w art. 20 ust. 1 pkt 1 lit. a, w wykazie podmiotów podlegających rejestracji, o którym mowa w art. 20 ust. 1 pkt 1 lit. b, lub w wykazie zakładów zatwierdzonych, o którym mowa w art. 20 ust. 1 pkt 1 lit. c.
+3c. Niezwłocznie po otrzymaniu oświadczenia, o którym mowa w ust. 3b, jednak niepóźniej niż w terminie 5 dni od dnia jego otrzymania, powiatowy lekarz weterynarii aktualizuje dane objęte tym oświadczeniem odpowiednio w rejestrze zakładów, o którym mowa w art. 20 ust. 1 pkt 1 lit. a, w wykazie podmiotów podlegających rejestracji, o którym mowa w art. 20 ust. 1 pkt 1 lit. b, lub w wykazie zakładów zatwierdzonych, o którym mowa w art. 20 ust. 1 pkt 1 lit. c.
 
 4. Powiatowy lekarz weterynarii, wydając decyzję administracyjną, o której mowa w art. 20 ust. 1 pkt 2 lit. a–c, nadaje zakładowi weterynaryjny numer identyfikacyjny.
 
@@ -443,20 +442,20 @@ source: pdf
 
 2. W przypadku rozwiązania lub wygaśnięcia umowy, na podstawie której nastąpiło wydzierżawienie w całości zakładu wpisanego do rejestru, o którym mowa w art. 20 ust. 1 pkt 1 lit. a, albo ustanowienie użytkowania na całym takim zakładzie, prawa i obowiązki wynikające z decyzji, o których mowa w art. 19 ust. 2, art. 20 ust. 1 pkt 2 i art. 21a ust. 1, związanych z tym zakładem przechodzą na podmiot, który wydzierżawił w całości ten zakład albo ustanowił użytkowanie na całym takim zakładzie, chyba że użytkowanie lub dzierżawa wygasły na skutek nabycia tego zakładu przez dotychczasowego użytkownika lub dzierżawcę.
 
-3. Zbyciem zakładu wpisanego do rejestru, o którym mowa w art. 20 ust. 1 pkt 1 lit. a, jest również wniesienie tego zakładu tytułem wkładu do osoby prawnej albo jednostki organizacyjnej, o której mowa w art. 331 § 1 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2025 r. poz. 1071 i 1172).
+3. Zbyciem zakładu wpisanego do rejestru, o którym mowa w art. 20 ust. 1 pkt 1 lit. a, jest również wniesienie tego zakładu tytułem wkładu do osoby prawnej albo jednostki organizacyjnej, o której mowa w art. 33 § 1 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795).
 
 4. Przepisów ust. 1–3 nie stosuje się do uprawnień i obowiązków wynikających z decyzji, o której mowa w art. 21a ust. 1, jeżeli przejście na inny podmiot nadanego na mocy tej decyzji uprawnienia do produkcji na rynek danego państwa trzeciego byłoby niezgodne z wymaganiami określonymi przez to państwo trzecie.
 
 5. Przepisów ust. 1–3 nie stosuje się w przypadku zbycia zakładu wpisanego do rejestru, o którym mowa w art. 20 ust. 1 pkt 1 lit. a, który jest wydzierżawiony albo na którym ustanowiono użytkowanie.
 
-6. W przypadku zbycia zakładu wpisanego do rejestru, o którym mowa w art. 20 ust. 1 pkt 1 lit. a, nie stosuje się przepisów art. 42 ust. 1–3 i przepisów rozdziału 7a ustawy z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw (Dz. U. z 2021 r. poz. 170).
+6. W przypadku zbycia zakładu wpisanego do rejestru, o którym mowa w art. 20 ust. 1 pkt 1 lit. a, nie stosuje się przepisów art. 42 ust. 1–3 i przepisów rozdziału 7a ustawy z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw (Dz. U. z 2021 r. poz. 170 oraz z 2026 r. poz. 507).
 
 **Art. 21g.**
 
-1. Podmiot, na który przeszły na podstawie art. 21f albo art. 494 § 1 i 2, art. 531 § 1 i 2 albo art. 553 § 1 i 2 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96) prawa i obowiązki wynikające z decyzji, o których mowa w art. 19 ust. 2, art. 20 ust. 1 pkt 2 lit. a–e i art. 21a ust. 1, związanych z zakładem wpisanym do rejestru, o którym mowa w art. 20 ust. 1 pkt 1 lit. a, składa do powiatowego lekarza weterynarii właściwego ze względu na położenie tego zakładu wniosek o potwierdzenie przejścia na ten podmiot praw i obowiązków wynikających z tych decyzji oraz:
+1. Podmiot, na który przeszły na podstawie art. 21f albo art. 494 § 1 i 2, art. 531 § 1 i 2 albo art. 553 § 1 i 2 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96 oraz z 2026 r. poz. 176, 187 i 644) prawa i obowiązki wynikające z decyzji, o których mowa w art. 19 ust. 2, art. 20 ust. 1 pkt 2 lit. a–e i art. 21a ust. 1, związanych z zakładem wpisanym do rejestru, o którym mowa w art. 20 ust. 1 pkt 1 lit. a, składa do powiatowego lekarza weterynarii właściwego ze względu na położenie tego zakładu wniosek o potwierdzenie przejścia na ten podmiot praw i obowiązków wynikających z tych decyzji oraz:
 
 - **1)** dokumenty potwierdzające wystąpienie zdarzeń prawnych, w wyniku których z mocy prawa doszło do przejścia na ten podmiot praw i obowiązków wynikających z tych decyzji,
-- **2)** dokumenty, o których mowa w art. 21 ust. 3 pkt 3 i 5–7 – w przypadkach, o których mowa w tych przepisach – niezwłocznie, jednak nie później niż w terminie 30 dni od dnia wystąpienia zdarzeń, o których mowa w pkt 1.
+- **2)** dokumenty, o których mowa w art. 21 ust. 3 pkt 3 i 5–7 – w przypadkach, o których mowa w tych przepisach – niezwłocznie, jednak niepóźniej niż w terminie 30 dni od dnia wystąpienia zdarzeń, o których mowa w pkt 1.
 
 2. Wniosek, o którym mowa w ust. 1, zawiera dane, o których mowa w art. 21 ust. 2 pkt 1 i 1a.
 
@@ -466,9 +465,9 @@ source: pdf
 
 **Art. 21h.** Niezłożenie w terminie wniosku, o którym mowa w art. 21g ust. 1, powoduje utratę przez ten podmiot, z upływem ostatniego dnia tego terminu, praw i obowiązków wynikających z decyzji, o których mowa w art. 19 ust. 2, art. 20 ust. 1 pkt 2 lit. a–e i art. 21a ust. 1, związanych z zakładem wpisanym do rejestru, o którym mowa w art. 20 ust. 1 pkt 1 lit. a.
 
-**Art. 21i.** Po wydaniu decyzji, o której mowa w art. 21g ust. 4, powiatowy lekarz weterynarii aktualizuje informacje zawarte w rejestrze, o którym mowa w art. 20 ust. 1 pkt 1 lit. a, oraz wykazach, o których mowa w art. 20 ust. 1 pkt 1 lit. b i c.
+**Art. 21i.** ) Po wydaniu decyzji, o której mowa w art. 21g ust. 4, powiatowy lekarz weterynarii aktualizuje informacje zawarte w rejestrze, o którym mowa w art. 20 ust. 1 pkt 1 lit. a, oraz wykazach, o których mowa w art. 20 ust. 1 pkt 1 lit. b i c.
 
-**Art. 21j.** Po wydaniu decyzji na podstawie art. 42 ust. 2 lub 5 ustawy z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw o przeniesieniu na inny podmiot decyzji związanej z zakładem wpisanym do rejestru, o którym mowa w art. 20 ust. 1 pkt 1 lit. a, powiatowy lekarz weterynarii właściwy ze względu na położenie tego zakładu aktualizuje informacje zawarte w rejestrze, o którym mowa w art. 20 ust. 1 pkt 1 lit. a, oraz wykazach, o których mowa w art. 20 ust. 1 pkt 1 lit. b i c.
+**Art. 21j.** ) Po wydaniu decyzji na podstawie art. 42 ust. 2 lub 5 ustawy z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw o przeniesieniu na inny podmiot decyzji związanej z zakładem wpisanym do rejestru, o którym mowa w art. 20 ust. 1 pkt 1 lit. a, powiatowy lekarz weterynarii właściwy ze względu na położenie tego zakładu aktualizuje informacje zawarte w rejestrze, o którym mowa w art. 20 ust. 1 pkt 1 lit. a, oraz wykazach, o których mowa w art. 20 ust. 1 pkt 1 lit. b i c.
 
 **Art. 22.**
 
@@ -531,7 +530,7 @@ source: pdf
 
 - **1)** powiadamiania, przyjmowania zawiadomień i przekazywania uwag zgodnie z:
     - **a)** art. 13 ust. 5 i 6 rozporządzenia nr 852/2004 – w odniesieniu do produktów pochodzenia zwierzęcego i żywności, o której mowa w art. 6 ust. 1 pkt 2 lit. b,
-    - **b)** art. 10 ust. 5 i 6 rozporządzenia nr 853/2004;
+    - **b)** art. 10 ust. 5 i 6 rozporządzenia nr 853/2004.
 
 - **2)** (uchylony)
 - **3)** (uchylony)
@@ -719,5 +718,5 @@ source: pdf
 
 **Art. 41.** Traci moc ustawa z dnia 29 stycznia 2004 r. o wymaganiach weterynaryjnych dla produktów pochodzenia zwierzęcego (Dz. U. poz. 288 oraz z 2005 r. poz. 68 i 188).
 
-**Art. 42.** Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia . Załącznik do ustawy z dnia 16 grudnia 2005 r. (Dz. U. z 2023 r. poz. 872)
+**Art. 42.** Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia . Załącznik do ustawy z dnia 16 grudnia 2005 r. (Dz. U. z 2026 r. poz. 000)
 

@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2015-03-20 |
 | Data wydania | 2015-05-20 |
-| Ostatnia zmiana | 2026-05-07 |
+| Ostatnia zmiana | 2026-08-20 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20150000693) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2015/693/text.pdf) |
 
 **Art. 1.** Ustawa reguluje:
@@ -90,9 +90,9 @@ source: pdf
 
 6. Szef Urzędu do Spraw Kombatantów i Osób Represjonowanych może zwrócić się do właściwej wojewódzkiej rady konsultacyjnej do spraw działaczy opozycji antykomunistycznej oraz osób represjonowanych z powodów politycznych o zaopiniowanie wniosku o potwierdzenie statusu działacza opozycji antykomunistycznej lub osoby represjonowanej z powodów politycznych.
 
-7. Prezes Instytutu Pamięci Narodowej – Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu obowiązany jest wydać decyzję, o której mowa w ust. 3 pkt 2, nie później niż w terminie 3 miesięcy od dnia złożenia wniosku o jej wydanie.
+7. Prezes Instytutu Pamięci Narodowej – Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu obowiązany jest wydać decyzję, o której mowa w ust. 3 pkt 2, niepóźniej niż w terminie 3 miesięcy od dnia złożenia wniosku o jej wydanie.
 
-8. W przypadku wznowienia postępowania na podstawie art. 145 § 1 pkt 5 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572) przepisu art. 146 § 1 tej ustawy nie stosuje się.
+8. W przypadku wznowienia postępowania na podstawie art. 145 § 1 pkt 5 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691) przepisu art. 146 § 1 tej ustawy nie stosuje się.
 
 **Art. 6.**
 
@@ -114,7 +114,7 @@ source: pdf
 
 1. Prawo do świadczenia pieniężnego i pomocy pieniężnej przysługuje działaczowi opozycji antykomunistycznej lub osobie represjonowanej z powodów politycznych o potwierdzonym statusie działacza opozycji antykomunistycznej lub osoby represjonowanej z powodów politycznych, zwanym dalej „osobą uprawnioną”.
 
-2. W przypadku gdy podstawą potwierdzenia statusu działacza opozycji antykomunistycznej lub osoby represjonowanej z powodów politycznych były wyłącznie okoliczności i zdarzenia będące podstawą uprawnień kombatanckich na podstawie ustawy z dnia 24 stycznia 1991 r. o kombatantach oraz niektórych osobach będących ofiarami represji wojennych i okresu powojennego (Dz. U. z 2022 r. poz. 2039), osobie uprawnionej przysługuje – według jej wyboru – prawo do świadczenia pieniężnego albo prawo do dodatku kombatanckiego, świadczenia w wysokości dodatku kombatanckiego, ryczałtu energetycznego i dodatku kompensacyjnego.
+2. W przypadku gdy podstawą potwierdzenia statusu działacza opozycji antykomunistycznej lub osoby represjonowanej z powodów politycznych były wyłącznie okoliczności i zdarzenia będące podstawą uprawnień kombatanckich na podstawie ustawy z dnia 24 stycznia 1991 r. o kombatantach oraz niektórych osobach będących ofiarami represji wojennych i okresu powojennego (Dz. U. z 2022 r. poz. 2039 oraz z 2026 r. poz. 26), osobie uprawnionej przysługuje – według jej wyboru – prawo do świadczenia pieniężnego albo prawo do dodatku kombatanckiego, świadczenia w wysokości dodatku kombatanckiego, ryczałtu energetycznego i dodatku kompensacyjnego.
 
 3. Warunkiem przyznania przez Szefa Urzędu do Spraw Kombatantów i Osób Represjonowanych osobom, o których mowa w ust. 1, świadczenia pieniężnego jest przedłożenie przez taką osobę zaświadczenia organu emerytalnego lub rentowego o dokonanej rezygnacji z pobierania dodatku kombatanckiego, świadczenia w wysokości dodatku kombatanckiego, ryczałtu energetycznego i dodatku kompensacyjnego w okresie pobierania świadczenia pieniężnego. Informację o przyznaniu świadczenia pieniężnego Urząd do Spraw Kombatantów i Osób Represjonowanych przekazuje właściwemu organowi emerytalnemu lub rentowemu.
 
@@ -136,9 +136,7 @@ source: pdf
 
 **Art. 9.**
 
-1. Świadczenie pieniężne przyznaje się miesięcznie w wysokości najniższej emerytury ogłaszanej przez Prezesa Zakładu Ubezpieczeń Społecznych na podstawie art. 94 ust. 2 pkt 1 lit. a ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2023 r. poz. 1251, 1429 i
-
-- **1672)** , zwanej dalej „najniższą emeryturą”.
+1. Świadczenie pieniężne przyznaje się miesięcznie w wysokości najniższej emerytury ogłaszanej przez Prezesa Zakładu Ubezpieczeń Społecznych na podstawie art. 94 ust. 2 pkt 1 lit. a ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2025 r. poz. 1749 oraz z 2026 r. poz. 26 i 425), zwanej dalej „najniższą emeryturą”.
 
 2. (uchylony)
 
@@ -181,9 +179,9 @@ source: pdf
 
 7. Pomoc pieniężna okresowa jest przyznawana do wysokości 100 % najniższej emerytury miesięcznie.
 
-8. Pomoc pieniężna okresowa jest przyznawana na okres do 6 miesięcy i nie częściej niż raz na 12 miesięcy.
+8. Pomoc pieniężna okresowa jest przyznawana na okres do 6 miesięcy i nieczęściej niż raz na 12 miesięcy.
 
-9. Pomoc pieniężna jednorazowa jest przyznawana nie częściej niż 2 razy w roku kalendarzowym.
+9. Pomoc pieniężna jednorazowa jest przyznawana nieczęściej niż 2 razy w roku kalendarzowym.
 
 10. W szczególnie uzasadnionych przypadkach Szef Urzędu do Spraw Kombatantów i Osób Represjonowanych może przyznać pomoc pieniężną na innych warunkach niż określone w ust. 4–7 i ust. 9.
 
@@ -207,7 +205,7 @@ source: pdf
 
 2. Decyzje w sprawie świadczenia wyrównawczego, sporządzone z wykorzystaniem systemu teleinformatycznego, mogą zamiast podpisu zawierać nadruk imienia i nazwiska wraz ze stanowiskiem służbowym osoby upoważnionej do ich wydania.
 
-3. Od decyzji o odmowie przyznania prawa do świadczenia wyrównawczego, o której mowa w ust. 1, wnioskodawcy przysługuje prawo odwołania do właściwego sądu w terminie i na zasadach określonych w przepisach ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2023 r. poz. 1550, z późn. zm. ).
+3. Od decyzji o odmowie przyznania prawa do świadczenia wyrównawczego, o której mowa w ust. 1, wnioskodawcy przysługuje prawo odwołania do właściwego sądu w terminie i na zasadach określonych w przepisach ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2026 r. poz. 468, 473 i 830).
 
 **Art. 10d.**
 
@@ -227,7 +225,7 @@ source: pdf
 
 4. Przepis ust. 3 stosuje się również do osób uprawnionych do świadczenia wyrównawczego, zamieszkałych za granicą w państwie, z którym Rzeczypospolitej Polskiej nie łączy umowa międzynarodowa w dziedzinie ubezpieczeń społecznych przewidująca transfer emerytur i rent.
 
-**Art. 10f.** Do świadczenia wyrównawczego stosuje się odpowiednio art. 84 i art. 85 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2024 r. poz. 497).
+**Art. 10f.** Do świadczenia wyrównawczego stosuje się odpowiednio art. 84 i art. 85 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2026 r. poz. 199, 252, 426, 473, 507 i 734).
 
 **Art. 10g.**
 
@@ -252,11 +250,11 @@ source: pdf
 
 **Art. 11.**
 
-1. Do spraw związanych z przyznawaniem pomocy pieniężnej i świadczenia pieniężnego przepisy art. 6 pkt 3, 10, 14 i 16, art. 8 ust. 3–13, art. 10 ust. 1, art. 11 ust. 1, art. 12, art. 13, art. 98, art. 100, art. 104, art. 105, art. 106 ust. 1, 3, 3a i 5, art. 107 ust. 5b–5d i art. 109 ustawy z dnia 12 marca 2004 r. o pomocy społecznej (Dz. U. z 2023 r. poz. 901, 1693, 1938 i 2760 oraz z 2024 r. poz. 743) stosuje się odpowiednio.
+1. Do spraw związanych z przyznawaniem pomocy pieniężnej i świadczenia pieniężnego przepisy art. 6 pkt 3, 10, 14 i 16, art. 8 ust. 3–13, art. 10 ust. 1, art. 11 ust. 1, art. 12, art. 13, art. 98, art. 100, art. 104, art. 105, art. 106 ust. 1, 3, 3a i 5, art. 107 ust. 5b–5d i art. 109 ustawy z dnia 12 marca 2004 r. o pomocy społecznej (Dz. U. z 2026 r. poz. 639) stosuje się odpowiednio.
 
 2. Jako kwotę dochodu, o którym mowa w art. 8 ust. 9 ustawy z dnia 12 marca 2004 r. o pomocy społecznej, przyjmuje się kwotę ustaloną zgodnie z art. 9 ust. 6 tej ustawy.
 
-3. Do dochodu nie wlicza się także pozostałych świadczeń pieniężnych, o których mowa w art. 36 pkt 1 ustawy z dnia 12 marca 2004 r. o pomocy społecznej, kwoty zasiłku pielęgnacyjnego, o którym mowa w art. 16 ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych (Dz. U. z 2024 r. poz. 323), kwoty dodatku pielęgnacyjnego, o którym mowa w art. 75 ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych oraz świadczenia pieniężnego lub pomocy pieniężnej.
+3. Do dochodu nie wlicza się także pozostałych świadczeń pieniężnych, o których mowa w art. 36 pkt 1 ustawy z dnia 12 marca 2004 r. o pomocy społecznej, kwoty zasiłku pielęgnacyjnego, o którym mowa w art. 16 ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych (Dz. U. z 2025 r. poz. 1208 oraz z 2026 r. poz. 203), kwoty dodatku pielęgnacyjnego, o którym mowa w art. 75 ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych oraz świadczenia pieniężnego lub pomocy pieniężnej.
 
 **Art. 11a.**
 
@@ -303,7 +301,7 @@ source: pdf
 
 3. Osoba uprawniona do ulgowego przejazdu, o którym mowa w ust. 2 pkt 2, korzystająca z przejazdu w klasie 1, obowiązana jest do uiszczenia dopłaty w wysokości stanowiącej różnicę między należnością za pełnopłatny przejazd w klasie 1 a należnością za pełnopłatny przejazd w klasie 2.
 
-**Art. 13b.** Szef Urzędu do Spraw Kombatantów i Osób Represjonowanych może zlecić organizacjom pozarządowym na podstawie przepisów ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2023 r. poz. 571) wykonywanie zadań opiekuńczych na rzecz osób uprawnionych.
+**Art. 13b.** Szef Urzędu do Spraw Kombatantów i Osób Represjonowanych może zlecić organizacjom pozarządowym na podstawie przepisów ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2025 r. poz. 1338) wykonywanie zadań opiekuńczych na rzecz osób uprawnionych.
 
 **Art. 14.** Instytut Pamięci Narodowej – Komisja Ścigania Zbrodni przeciwko Narodowi Polskiemu udziela pomocy w sporządzeniu wniosku o potwierdzenie statusu działacza opozycji antykomunistycznej lub osoby represjonowanej z powodów politycznych.
 
@@ -338,7 +336,7 @@ source: pdf
 
 5. Właściwa w sprawie opiniowania wniosków jest rada działająca w województwie, w którym osoba składająca wniosek prowadziła działalność, o której mowa w art. 2 lub art. 3, lub w którym miało miejsce wystąpienie wolnościowe, o którym mowa w art. 3 pkt 3.
 
-6. Członkom rady przysługuje zwrot kosztów przejazdów na posiedzenia rady na zasadach określonych w przepisach wydanych na podstawie art. 77 § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2023 r. poz. 1465).
+6. Członkom rady przysługuje zwrot kosztów przejazdów na posiedzenia rady na zasadach określonych w przepisach wydanych na podstawie art. 77 § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, 807, 1423 i 1661 oraz z 2026 r. poz. 25 i 473).
 
 7. Minister właściwy do spraw zabezpieczenia społecznego określi, w drodze rozporządzenia, organizację i tryb pracy rady, uwzględniając efektywność działania rady, w tym biorąc pod uwagę, aby częstotliwość posiedzeń rady uzależniona była od liczby przekazanych wniosków oraz konieczności ich terminowego zaopiniowania.
 

@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2006-07-21 |
 | Data wydania | 2006-09-04 |
-| Ostatnia zmiana | 2026-06-03 |
+| Ostatnia zmiana | 2026-11-09 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20061571119) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2006/1119/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -35,22 +35,23 @@ source: pdf
 
 2. Nadzór nad rynkiem finansowym obejmuje:
 
-- **1)** nadzór bankowy, sprawowany zgodnie z przepisami ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2024 r. poz. 1646, 1685 i 1863 oraz z 2025 r. poz. 146 i 222), zwanej dalej „ustawą – Prawo bankowe”, ustawy z dnia 29 sierpnia 1997 r. o Narodowym Banku Polskim (Dz. U. z 2022 r. poz. 2025), ustawy z dnia 29 sierpnia 1997 r. o listach zastawnych i bankach hipotecznych (Dz. U. z 2023 r. poz. 110), ustawy z dnia 7 grudnia 2000 r. o funkcjonowaniu banków spółdzielczych, ich zrzeszaniu się i bankach zrzeszających (Dz. U. z 2025 r. poz. 265) oraz rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 575/2013 z dnia 26 czerwca 2013 r. w sprawie wymogów ostrożnościowych dla instytucji kredytowych oraz zmieniającego rozporządzenie (UE) nr 648/2012 (Dz. Urz. UE L 176 z 27.06.2013, str. 1, z późn. zm. ), zwanego dalej „rozporządzeniem nr 575/2013”;
-- **2)** nadzór emerytalny, sprawowany zgodnie z przepisami ustawy z dnia 28 sierpnia 1997 r. o organizacji i funkcjonowaniu funduszy emerytalnych (Dz. U. z 2024 r. poz. 1113), ustawy z dnia 20 kwietnia 2004 r. o pracowniczych programach emerytalnych (Dz. U. z 2024 r. poz. 556), ustawy z dnia 20 kwietnia 2004 r. o indywidualnych kontach emerytalnych oraz indywidualnych kontach zabezpieczenia emerytalnego (Dz. U. z 2024 r. poz. 707), ustawy z dnia 22 maja 2003 r. o nadzorze ubezpieczeniowym i emerytalnym (Dz. U. z 2024 r. poz. 583), ustawy z dnia 21 listopada 2008 r. o emeryturach kapitałowych (Dz. U. z 2018 r. poz. 926) oraz ustawy z dnia 4 października 2018 r. o pracowniczych planach kapitałowych (Dz. U. z 2024 r. poz. 427);
-- **3)** nadzór ubezpieczeniowy, sprawowany zgodnie z przepisami ustawy z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (Dz. U. z 2024 r. poz. 838, 1565 i 1863 oraz z 2025 r. poz. 146), zwanej dalej „ustawą o działalności ubezpieczeniowej i reasekuracyjnej”, ustawy z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (Dz. U. z 2024 r. poz. 1214), ustawy z dnia 22 maja 2003 r. o nadzorze ubezpieczeniowym i emerytalnym oraz ustawy z dnia 7 lipca 2005 r. o ubezpieczeniach upraw rolnych i zwierząt gospodarskich (Dz. U. z 2025 r. poz. 251);
-- **4)** nadzór nad rynkiem kapitałowym, sprawowany zgodnie z przepisami ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi (Dz. U. z 2024 r. poz. 722 i 1863 oraz z 2025 r. poz. 146), ustawy z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych (Dz. U. z 2024 r. poz. 620 i 1863 oraz z 2025 r. poz. 146), ustawy z dnia 27 maja 2004 r. o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi (Dz. U. z 2024 r. poz. 1034 i 1863 oraz z 2025 r. poz. 146), zwanej dalej „ustawą o funduszach inwestycyjnych”, ustawy z dnia 26 października 2000 r. o giełdach towarowych (Dz. U. z 2024 r. poz. 910 i 1881), ustawy z dnia 29 lipca 2005 r. o nadzorze nad rynkiem kapitałowym (Dz. U. z 2024 r. poz. 1161 i 1222 oraz z 2025 r. poz. 146), rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1227/2011 z dnia 25 października 2011 r. w sprawie integralności i przejrzystości hurtowego rynku energii (Dz. Urz. UE L 326 z 08.12.2011, str. 1) w zakresie dotyczącym produktów energetycznych sprzedawanych w obrocie hurtowym, które są instrumentami finansowymi i do których stosuje się art. 2 ust. 1 lit. a–d i ust. 3 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 596/2014 z dnia 16 kwietnia 2014 r. w sprawie nadużyć na rynku (rozporządzenie w sprawie nadużyć na rynku) oraz uchylającego dyrektywę 2003/6/WE Parlamentu Europejskiego i Rady i dyrektywy Komisji 2003/124/WE, 2003/125/WE i 2004/72/WE (Dz. Urz. UE L 173 z 12.06.2014, str. 1, z późn. zm. ), zwanego dalej „rozporządzeniem nr 596/2014”, rozporządzenia nr 575/2013, rozporządzenia nr 596/2014, rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 236/2012 z dnia 14 marca 2012 r. w sprawie krótkiej sprzedaży i wybranych aspektów dotyczących swapów ryzyka kredytowego (Dz. Urz. UE L 86 z 24.03.2012, str. 1, z późn. zm. ), rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 648/2012 z dnia 4 lipca 2012 r. w sprawie instrumentów pochodnych będących przedmiotem obrotu poza rynkiem regulowanym, kontrahentów centralnych i repozytoriów transakcji (Dz. Urz. UE L 201 z 27.07.2012, str. 1, z późn. zm. ), rozporządzenia Komisji (UE) nr 1031/2010 z dnia 12 listopada 2010 r. w sprawie harmonogramu, kwestii administracyjnych oraz pozostałych aspektów sprzedaży na aukcji uprawnień do emisji gazów cieplarnianych na mocy dyrektywy 2003/87/WE Parlamentu Europejskiego i Rady ustanawiającej system handlu przydziałami emisji gazów cieplarnianych we Wspólnocie (Dz. Urz. UE L 302 z 18.11.2010, str. 1, z późn. zm. ), rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 909/2014 z dnia 23 lipca 2014 r. w sprawie usprawnienia rozrachunku papierów wartościowych w Unii Europejskiej i w sprawie centralnych depozytów papierów wartościowych, zmieniającego dyrektywy 98/26/WE i 2014/65/UE oraz rozporządzenie (UE) nr 236/2012 (Dz. Urz. UE L 257 z 28.08.2014, str. 1, z późn. zm. ), zwanego dalej „rozporządzeniem nr 909/2014”, rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/1129 z dnia 14 czerwca 2017 r. w sprawie prospektu, który ma być publikowany w związku z ofertą publiczną papierów wartościowych lub dopuszczeniem ich do obrotu na rynku regulowanym oraz uchylenia dyrektywy 2003/71/WE (Dz. Urz. UE L 168 z 30.06.2017, str. 12, z późn. zm. ), zwanego dalej „rozporządzeniem 2017/1129, rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/2033 z dnia 27 listopada 2019 r. w sprawie wymogów ostrożnościowych dla firm inwestycyjnych oraz zmieniającego rozporządzenia (UE) nr 1093/2010, (UE) nr 575/2013, (UE) nr 600/2014 i (UE) nr 806/2014 (Dz. Urz. UE L 314 z 05.12.2019, str. 1, z późn. zm. ), rozporządzenia Parlamentu Europejskiego i Rady (UE) 2021/23 z dnia 16 grudnia 2020 r. w sprawie ram na potrzeby prowadzenia działań naprawczych oraz restrukturyzacji i uporządkowanej likwidacji w odniesieniu do kontrahentów centralnych oraz zmieniającego rozporządzenia (UE) nr 1095/2010, (UE) nr 648/2012, (UE) nr 600/2014, (UE) nr 806/2014 i (UE) 2015/2365 oraz dyrektywy 2002/47/WE, 2004/25/WE, 2007/36/WE, 2014/59/UE i (UE) 2017/1132 (Dz. Urz. UE L 22 z 22.01.2021, str. 1) oraz rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/858 z dnia 30 maja 2022 r. w sprawie systemu pilotażowego na potrzeby infrastruktur rynkowych opartych na technologii rozproszonego rejestru, a także zmiany rozporządzeń (UE) nr 600/2014 i (UE) nr 909/2014 oraz dyrektywy 2014/65/UE (Dz. Urz. UE L 151 z 02.06.2022, str. 1);
-- **5)** nadzór nad instytucjami płatniczymi, małymi instytucjami płatniczymi, dostawcami świadczącymi wyłącznie usługę dostępu do informacji o rachunku, biurami usług płatniczych, instytucjami pieniądza elektronicznego, oddziałami zagranicznych instytucji pieniądza elektronicznego sprawowany zgodnie z przepisami ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych (Dz. U. z 2024 r. poz. 30, 731 i 1222 oraz z 2025 r. poz. 146);
+- **1)** nadzór bankowy, sprawowany zgodnie z przepisami ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, 176, 331, 340, 644 i 846), zwanej dalej „ustawą – Prawo bankowe”, ustawy z dnia 29 sierpnia 1997 r. o Narodowym Banku Polskim (Dz. U. z 2022 r. poz. 2025 oraz z 2026 r. poz. 340), ustawy z dnia 29 sierpnia 1997 r. o listach zastawnych i bankach hipotecznych (Dz. U. z 2023 r. poz. 110 oraz z 2026 r. poz. 644), ustawy z dnia 7 grudnia 2000 r. o funkcjonowaniu banków spółdzielczych, ich zrzeszaniu się i bankach zrzeszających (Dz. U. z 2026 r. poz. 618) oraz rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 575/2013 z dnia 26 czerwca 2013 r. w sprawie wymogów ostrożnościowych dla instytucji kredytowych oraz zmieniającego rozporządzenie (UE) nr 648/2012 (Dz. Urz. UE L 176 z 27.06.2013, str. 1, z późn. zm. ), zwanego dalej „rozporządzeniem nr 575/2013”;
+- **2)** nadzór emerytalny, sprawowany zgodnie z przepisami ustawy z dnia 28 sierpnia 1997 r. o organizacji i funkcjonowaniu funduszy emerytalnych (Dz. U. z 2024 r. poz. 1113, z 2025 r. poz. 1069, 1216 i 1425 oraz z 2026 r. poz. 176 i 644), ustawy z dnia 20 kwietnia 2004 r. o pracowniczych programach emerytalnych (Dz. U. z 2026 r. poz. 777), ustawy z dnia 20 kwietnia 2004 r. o indywidualnych kontach emerytalnych oraz indywidualnych kontach zabezpieczenia emerytalnego (Dz. U. z 2026 r. poz. 91), ustawy z dnia 22 maja 2003 r. o nadzorze ubezpieczeniowym i emerytalnym (Dz. U. z 2025 r. poz. 1591), ustawy z dnia 21 listopada 2008 r. o emeryturach kapitałowych (Dz. U. z 2018 r. poz. 926) oraz ustawy z dnia 4 października 2018 r. o pracowniczych planach kapitałowych (Dz. U. z 2026 r. poz. 192);
+- **3)** nadzór ubezpieczeniowy, sprawowany zgodnie z przepisami ustawy z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (Dz. U. z 2025 r. poz. 1526 oraz z 2026 r. poz. 176, 644 i 846), zwanej dalej „ustawą o działalności ubezpieczeniowej i reasekuracyjnej”, ustawy z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (Dz. U. z 2026 r. poz. 12 i 644), ustawy z dnia 22 maja 2003 r. o nadzorze ubezpieczeniowym i emerytalnym oraz ustawy z dnia 7 lipca 2005 r. o ubezpieczeniach upraw rolnych i zwierząt gospodarskich (Dz. U. z 2025 r. poz. 251);
+- **4)** nadzór nad rynkiem kapitałowym, sprawowany zgodnie z przepisami ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi (Dz. U. z 2024 r. poz. 722, z późn. zm. ), ustawy z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych (Dz. U. z 2025 r. poz. 592 oraz z 2026 r. poz. 176 i 644), ustawy z dnia 27 maja 2004 r. o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi (Dz. U. z 2026 r. poz. 60, 176, 484, 644 i 846), zwanej dalej „ustawą o funduszach inwestycyjnych”, ustawy z dnia 26 października 2000 r. o giełdach towarowych (Dz. U. z 2025 r. poz. 1119 oraz z 2026 r. poz. 176 i 516), ustawy z dnia 29 lipca 2005 r. o nadzorze nad rynkiem kapitałowym (Dz. U. z 2024 r. poz. 1161 i 1222, z 2025 r. poz. 146 i 1069 oraz z 2026 r. poz. 340 i 644), rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1227/2011 z dnia 25 października 2011 r. w sprawie integralności i przejrzystości hurtowego rynku energii (Dz. Urz. UE L 326 z 08.12.2011, str. 1) w zakresie dotyczącym produktów energetycznych sprzedawanych w obrocie hurtowym, które są instrumentami finansowymi i do których stosuje się art. 2 ust. 1 lit. a–d i ust. 3 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 596/2014 z dnia 16 kwietnia 2014 r. w sprawie nadużyć na rynku (rozporządzenie w sprawie nadużyć na rynku) oraz uchylającego dyrektywę 2003/6/WE Parlamentu Europejskiego i Rady i dyrektywy Komisji 2003/124/WE, 2003/125/WE i 2004/72/WE (Dz. Urz. UE L 173 z 12.06.2014, str. 1, z późn. zm. ), zwanego dalej „rozporządzeniem nr 596/2014”, rozporządzenia nr 575/2013, rozporządzenia nr 596/2014, rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 236/2012 z dnia 14 marca 2012 r. w sprawie krótkiej sprzedaży i wybranych aspektów dotyczących swapów ryzyka kredytowego (Dz. Urz. UE L 86 z 24.03.2012, str. 1, z późn. zm. ), rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 648/2012 z dnia 4 lipca 2012 r. w sprawie instrumentów pochodnych będących przedmiotem obrotu poza rynkiem regulowanym, kontrahentów centralnych i repozytoriów transakcji (Dz. Urz. UE L 201 z 27.07.2012, str. 1, z późn. zm. ), rozporządzenia Komisji (UE) nr 1031/2010 z dnia 12 listopada 2010 r. w sprawie harmonogramu, kwestii administracyjnych oraz pozostałych aspektów sprzedaży na aukcji uprawnień do emisji gazów cieplarnianych na mocy dyrektywy 2003/87/WE Parlamentu Europejskiego i Rady ustanawiającej system handlu przydziałami emisji gazów cieplarnianych we Wspólnocie (Dz. Urz. UE L 302 z 18.11.2010, str. 1, z późn. zm. ), rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 909/2014 z dnia 23 lipca 2014 r. w sprawie usprawnienia rozrachunku papierów wartościowych w Unii Europejskiej i w sprawie centralnych depozytów papierów wartościowych, zmieniającego dyrektywy 98/26/WE i 2014/65/UE oraz rozporządzenie (UE) nr 236/2012 (Dz. Urz. UE L 257 z 28.08.2014, str. 1, z późn. zm. ), zwanego dalej „rozporządzeniem nr 909/2014”, rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/1129 z dnia 14 czerwca 2017 r. w sprawie prospektu, który ma być publikowany w związku z ofertą publiczną papierów wartościowych lub dopuszczeniem ich do obrotu na rynku regulowanym oraz uchylenia dyrektywy 2003/71/WE (Dz. Urz. UE L 168 z 30.06.2017, str. 12, z późn. zm. ), zwanego dalej „rozporządzeniem 2017/1129”, rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/2033 z dnia 27 listopada 2019 r. w sprawie wymogów ostrożnościowych dla firm inwestycyjnych oraz zmieniającego rozporządzenia (UE) nr 1093/2010, (UE) nr 575/2013, (UE) nr 600/2014 i (UE) nr 806/2014 (Dz. Urz. UE L 314 z 05.12.2019, str. 1, z późn. zm. ), rozporządzenia Parlamentu Europejskiego i Rady (UE) 2021/23 z dnia 16 grudnia 2020 r. w sprawie ram na potrzeby prowadzenia działań naprawczych oraz restrukturyzacji i uporządkowanej likwidacji w odniesieniu do kontrahentów centralnych oraz zmieniającego rozporządzenia (UE) nr 1095/2010, (UE) nr 648/2012, (UE) nr 600/2014, (UE) nr 806/2014 i (UE) 2015/2365 oraz dyrektywy 2002/47/WE, 2004/25/WE, 2007/36/WE, 2014/59/UE i (UE) 2017/1132 (Dz. Urz. UE L 22 z 22.01.2021, str. 1) oraz rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/858 z dnia 30 maja 2022 r. w sprawie systemu pilotażowego na potrzeby infrastruktur rynkowych opartych na technologii rozproszonego rejestru, a także zmiany rozporządzeń (UE) nr 600/2014 i (UE) nr 909/2014 oraz dyrektywy 2014/65/UE (Dz. Urz. UE L 151 z 02.06.2022, str. 1);
+- **4a)** nadzór nad prowadzeniem osobistych kont inwestycyjnych zgodnie z przepisami ustawy z dnia 3 lipca 2026 r. o osobistych kontach inwestycyjnych (Dz. U. poz. 1098);
+- **5)** nadzór nad instytucjami płatniczymi, małymi instytucjami płatniczymi, dostawcami świadczącymi wyłącznie usługę dostępu do informacji o rachunku, biurami usług płatniczych, instytucjami pieniądza elektronicznego, oddziałami zagranicznych instytucji pieniądza elektronicznego sprawowany zgodnie z przepisami ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych (Dz. U. z 2026 r. poz. 623 i 875);
 - **5a)** nadzór nad agencjami ratingowymi w zakresie przewidzianym przepisami rozporządzenia Parlamentu Europejskiego i Rady nr 1060/2009 z dnia 16 września 2009 r. w sprawie agencji ratingowych (Dz. Urz. WE L 302 z 17.11.2009, str. 1);
 - **5b)** (uchylony)
-- **6)** nadzór uzupełniający, sprawowany zgodnie z przepisami ustawy z dnia 15 kwietnia 2005 r. o nadzorze uzupełniającym nad instytucjami kredytowymi, zakładami ubezpieczeń, zakładami reasekuracji i firmami inwestycyjnymi wchodzącymi w skład konglomeratu finansowego (Dz. U. z 2020 r. poz. 1413);
-- **7)** nadzór nad spółdzielczymi kasami oszczędnościowo-kredytowymi i Krajową Spółdzielczą Kasą Oszczędnościowo-Kredytową, sprawowany zgodnie z przepisami ustawy z dnia 5 listopada 2009 r. o spółdzielczych kasach oszczędnościowo-kredytowych (Dz. U. z 2025 r. poz. 379);
-- **8)** nadzór nad pośrednikami kredytu hipotecznego oraz ich agentami, sprawowany zgodnie z przepisami ustawy z dnia 23 marca 2017 r. o kredycie hipotecznym oraz o nadzorze nad pośrednikami kredytu hipotecznego i agentami (Dz. U. z 2022 r. poz. 2245 i 2339 oraz z 2025 r. poz. 146);
+- **6)** nadzór uzupełniający, sprawowany zgodnie z przepisami ustawy z dnia 15 kwietnia 2005 r. o nadzorze uzupełniającym nad instytucjami kredytowymi, zakładami ubezpieczeń, zakładami reasekuracji i firmami inwestycyjnymi wchodzącymi w skład konglomeratu finansowego (Dz. U. z 2020 r. poz. 1413 oraz z 2026 r. poz. 644);
+- **7)** nadzór nad spółdzielczymi kasami oszczędnościowo-kredytowymi i Krajową Spółdzielczą Kasą Oszczędnościowo-Kredytową, sprawowany zgodnie z przepisami ustawy z dnia 5 listopada 2009 r. o spółdzielczych kasach oszczędnościowo-kredytowych (Dz. U. z 2026 r. poz. 595 i 846);
+- **8)** nadzór nad pośrednikami kredytu hipotecznego oraz ich agentami, sprawowany zgodnie z przepisami ustawy z dnia 23 marca 2017 r. o kredycie hipotecznym oraz o nadzorze nad pośrednikami kredytu hipotecznego i agentami (Dz. U. z 2025 r. poz. 720);
 - **9)** nadzór w zakresie przewidzianym przepisami rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 2016/1011 z dnia 8 czerwca 2016 r. w sprawie indeksów stosowanych jako wskaźniki referencyjne w instrumentach finansowych i umowach finansowych lub do pomiaru wyników funduszy inwestycyjnych i zmieniającego dyrektywy 2008/48/WE i 2014/17/UE oraz rozporządzenie (UE) nr 596/2014 (Dz. Urz. UE L 171 z 29.06.2016, str. 1, z późn. zm. ), zwanego dalej „rozporządzeniem 2016/1011”;
 - **10)** nadzór w zakresie przewidzianym przepisami rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/2402 z dnia 12 grudnia 2017 r. w sprawie ustanowienia ogólnych ram dla sekurytyzacji oraz utworzenia szczególnych ram dla prostych, przejrzystych i standardowych sekurytyzacji, a także zmieniającego dyrektywy 2009/65/WE, 2009/138/WE i 2011/61/UE oraz rozporządzenia (WE) nr 1060/2009 i (UE) nr 648/2012 (Dz. Urz. UE L 347 z 28.12.2017, str. 35), zwanego dalej „rozporządzeniem 2017/2402”;
 - **11)** nadzór w zakresie przewidzianym przepisami rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/2088 z dnia 27 listopada 2019 r. w sprawie ujawniania informacji związanych ze zrównoważonym rozwojem w sektorze usług finansowych (Dz. Urz. UE L 317 z 09.12.2019, str. 1, z późn. zm. ), zwanego dalej „rozporządzeniem 2019/2088”, oraz przepisami art. 5–7 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2020/852 z dnia 18 czerwca 2020 r. w sprawie ustanowienia ram ułatwiających zrównoważone inwestycje, zmieniającego rozporządzenie (UE) 2019/2088 (Dz. Urz. UE L 198 z 22.06.2020, str. 13), zwanego dalej „rozporządzeniem 2020/852”;
 - **12)** nadzór w zakresie przewidzianym przepisami rozporządzenia Parlamentu Europejskiego i Rady (UE) 2020/1503 z dnia 7 października 2020 r. w sprawie europejskich dostawców usług finansowania społecznościowego dla przedsięwzięć gospodarczych oraz zmieniającego rozporządzenie (UE) 2017/1129 i dyrektywę (UE) 2019/1937 (Dz. Urz. UE L 347 z 20.10.2020, str.
-- **1)** , zwanego dalej „rozporządzeniem 2020/1503”, oraz ustawy z dnia 7 lipca 2022 r. o finansowaniu społecznościowym dla przedsięwzięć gospodarczych i pomocy kredytobiorcom (Dz. U. z 2024 r. poz. 984 i 1863);
-- **13)** nadzór nad instytucjami pożyczkowymi sprawowany zgodnie z przepisami ustawy z dnia 12 maja 2011 r. o kredycie konsumenckim (Dz. U. z 2024 r. poz. 1497 oraz z 2025 r. poz. 146);
+- **1)** , zwanego dalej „rozporządzeniem 2020/1503”, oraz ustawy z dnia 7 lipca 2022 r. o finansowaniu społecznościowym dla przedsięwzięć gospodarczych i pomocy kredytobiorcom (Dz. U. z 2025 r. poz. 1900);
+- **13)** nadzór nad instytucjami pożyczkowymi sprawowany zgodnie z przepisami ustawy z dnia 12 maja 2011 r. o kredycie konsumenckim (Dz. U. z 2025 r. poz. 1362);
 - **14)** nadzór w zakresie przewidzianym przepisami rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/1238 z dnia 20 czerwca 2019 r. w sprawie ogólnoeuropejskiego indywidualnego produktu emerytalnego (OIPE) (Dz. Urz. UE L 198 z 25.07.2019, str. 1), zwanego dalej „rozporządzeniem 2019/1238”;
 - **15)** nadzór nad podmiotami obsługującymi kredyty, dostawcami usług obsługi kredytów, nabywcami kredytów oraz przedstawicielami sprawowany zgodnie z przepisami ustawy z dnia 20 grudnia 2024 r. o podmiotach obsługujących kredyty i nabywcach kredytów (Dz. U. z 2025 r. poz. 146);
 - **16)** nadzór w zakresie przewidzianym przepisami rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2554 z dnia 14 grudnia 2022 r. w sprawie operacyjnej odporności cyfrowej sektora finansowego i zmieniającego rozporządzenia (WE) nr 1060/2009, (UE) nr 648/2012, (UE) nr 600/2014, (UE) nr 909/2014 oraz (UE) 2016/1011 (Dz. Urz. UE L 333 z 27.12.2022, str. 1, z późn. zm. ), zwanego dalej „rozporządzeniem 2022/2554”;
@@ -84,8 +85,13 @@ source: pdf
 
 **Art. 3aa.** Komisja jest organem zbierającym dane w rozumieniu art. 2 pkt 2 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2023/2859 z dnia 13 grudnia 2023 r. w sprawie ustanowienia europejskiego pojedynczego punktu dostępu zapewniającego scentralizowany dostęp do publicznie dostępnych informacji mających znaczenie dla usług finansowych, rynków kapitałowych i zrównoważonego rozwoju (Dz. Urz. UE L 2023/2859 z 20.12.2023, z późn. zm. ) w zakresie informacji, o których mowa w:
 
-- **1)** art. 21a ust. 1 rozporządzenia nr 596/2014; 2) art. 29a ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1286/2014 z dnia 26 listopada 2014 r. w sprawie dokumentów zawierających kluczowe informacje, dotyczących detalicznych produktów zbiorowego inwestowania i ubezpieczeniowych produktów inwestycyjnych (PRIIP) (Dz. Urz. UE L 352 z 09.12.2014, str. 1, z późn. zm. ), zwanego dalej „rozporządzeniem nr 1286/2014”; 3) art. 70a ust. 1 rozporządzenia 2019/1238; 4) art. 18a ust. 1 rozporządzenia 2019/2088;
-- **5)** art. 110a ust. 3 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2023/1114 z dnia 31 maja 2023 r. w sprawie rynków kryptoaktywów oraz zmiany rozporządzeń (UE) nr 1093/2010 i (UE) nr 1095/2010 oraz dyrektyw 2013/36/UE i (UE) 2019/1937 (Dz. Urz. UE L 150 z 09.06.2023, str. 40, z późn. zm. ); 6) art. 15a ust. 1 akapit pierwszy lit. b rozporządzenia 2023/2631; 7) art. 1 ust. 1 lit. b rozporządzenia Parlamentu Europejskiego i Rady (UE) 2023/2859 z dnia 13 grudnia 2023 r. w sprawie ustanowienia europejskiego pojedynczego punktu dostępu zapewniającego scentralizowany dostęp do publicznie dostępnych informacji mających znaczenie dla usług finansowych, rynków kapitałowych i zrównoważonego rozwoju.
+- **1)** art. 21a ust. 1 rozporządzenia nr 596/2014;
+- **2)** art. 29a ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1286/2014 z dnia 26 listopada 2014 r. w sprawie dokumentów zawierających kluczowe informacje, dotyczących detalicznych produktów zbiorowego inwestowania i ubezpieczeniowych produktów inwestycyjnych (PRIIP) (Dz. Urz. UE L 352 z 09.12.2014, str. 1, z późn. zm. ), zwanego dalej „rozporządzeniem nr 1286/2014”;
+- **3)** art. 70a ust. 1 rozporządzenia 2019/1238;
+- **4)** art. 18a ust. 1 rozporządzenia 2019/2088;
+- **5)** art. 110a ust. 3 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2023/1114 z dnia 31 maja 2023 r. w sprawie rynków kryptoaktywów oraz zmiany rozporządzeń (UE) nr 1093/2010 i (UE) nr 1095/2010 oraz dyrektyw 2013/36/UE i (UE) 2019/1937 (Dz. Urz. UE L 150 z 09.06.2023, str. 40, z późn. zm. );
+- **6)** art. 15a ust. 1 akapit pierwszy lit. b rozporządzenia 2023/2631;
+- **7)** art. 1 ust. 1 lit. b rozporządzenia Parlamentu Europejskiego i Rady (UE) 2023/2859 z dnia 13 grudnia 2023 r. w sprawie ustanowienia europejskiego pojedynczego punktu dostępu zapewniającego scentralizowany dostęp do publicznie dostępnych informacji mających znaczenie dla usług finansowych, rynków kapitałowych i zrównoważonego rozwoju.
 
 **Art. 3b.** Komisja jest właściwym organem w rozumieniu art. 4 pkt 8 rozporządzenia nr 1286/2014.
 
@@ -93,7 +99,7 @@ source: pdf
 
 1. Komisja może, zgodnie z art. 7 ust. 1 rozporządzenia nr 1286/2014, określić, w drodze decyzji, język inny niż język polski, w jakim sporządza się dokument zawierający kluczowe informacje dotyczące detalicznego produktu zbiorowego inwestowania, o którym mowa w art. 4 pkt 1 rozporządzenia nr 1286/2014, zwanego dalej „PRIP”, jeżeli produkt ten jest dystrybuowany na terytorium Rzeczypospolitej Polskiej.
 
-2. Do decyzji, o której mowa w ust. 1, przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572) stosuje się odpowiednio.
+2. Do decyzji, o której mowa w ust. 1, przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691) stosuje się odpowiednio.
 
 3. Decyzja, o której mowa w ust. 1, jest natychmiast wykonalna.
 
@@ -125,7 +131,7 @@ source: pdf
 
 3. Komisja, nakładając sankcje, o których mowa w ust. 1, uwzględnia okoliczności, o których mowa w art. 25 rozporządzenia nr 1286/2014.
 
-4. W przypadku gdy osoba prawna lub jednostka organizacyjna nieposiadająca osobowości prawnej, o której mowa w ust. 1 pkt 5 lit. a, jest jednostką dominującą albo jednostką zależną jednostki dominującej, która ma obowiązek sporządzać skonsolidowane sprawozdania finansowe zgodnie z ustawą z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2023 r. poz. 120, 295 i 1598 oraz z 2024 r. poz. 619, 1685 i 1863), karę pieniężną, o której mowa w ust. 1 pkt 5 lit. a, ustala się na podstawie przychodów netto ze sprzedaży towarów i usług oraz operacji finansowych, a w przypadku zakładu ubezpieczeń – składki przypisanej brutto, wykazanych w ostatnim rocznym skonsolidowanym sprawozdaniu finansowym zatwierdzonym przez organ zatwierdzający jednostki dominującej.
+4. W przypadku gdy osoba prawna lub jednostka organizacyjna nieposiadająca osobowości prawnej, o której mowa w ust. 1 pkt 5 lit. a, jest jednostką dominującą albo jednostką zależną jednostki dominującej, która ma obowiązek sporządzać skonsolidowane sprawozdania finansowe zgodnie z ustawą z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2026 r. poz. 522, 640 i 644), karę pieniężną, o której mowa w ust. 1 pkt 5 lit. a, ustala się na podstawie przychodów netto ze sprzedaży towarów i usług oraz operacji finansowych, a w przypadku zakładu ubezpieczeń – składki przypisanej brutto, wykazanych w ostatnim rocznym skonsolidowanym sprawozdaniu finansowym zatwierdzonym przez organ zatwierdzający jednostki dominującej.
 
 5. Komisja przekazuje do publicznej wiadomości informację w szczególności o treści rozstrzygnięcia ostatecznej decyzji, o której mowa w ust. 1, oraz rodzaju i charakterze naruszenia, imieniu i nazwisku osoby fizycznej lub firmie (nazwie) podmiotu, na który została nałożona sankcja, zgodnie z zasadami określonymi w art. 29 rozporządzenia nr 1286/2014.
 
@@ -154,9 +160,9 @@ source: pdf
 - **3)** żądania od kontrolowanego podmiotu lub od osoby przez niego upoważnionej udzielenia ustnych lub pisemnych wyjaśnień związanych z przedmiotem kontroli;
 - **4)** wglądu do dokumentów związanych z przedmiotem kontroli, w szczególności dokumentów finansowych, księgowych, handlowych, akt postępowań prowadzonych na podstawie właściwych przepisów prawa, ksiąg, ewidencji, dokumentów wewnętrznych, w tym regulaminów oraz instrukcji, dotyczących działalności kontrolowanego podmiotu, oraz żądania sporządzenia, na koszt kontrolowanego podmiotu, kopii i odpisów tych dokumentów oraz wyciągów z nich, w zakresie niezbędnym do prawidłowego przeprowadzenia i zakończenia kontroli;
 - **5)** żądania od kontrolowanego podmiotu poświadczenia za zgodność z oryginałem pozyskiwanych od niego dokumentów;
-- **6)** wglądu do danych zawartych w systemie informatycznym związanych z przedmiotem kontroli, w szczególności dokumentów finansowych, księgowych, handlowych, akt postępowań prowadzonych na podstawie właściwych przepisów prawa, ksiąg, ewidencji, dokumentów wewnętrznych, w tym regulaminów oraz instrukcji, dotyczących działalności kontrolowanego podmiotu, oraz żądania sporządzenia, na koszt kontrolowanego podmiotu, kopii tych danych lub wyciągów z nich, w tym w postaci dokumentu elektronicznego w rozumieniu art. 3 pkt 2 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2024 r. poz. 1557 i 1717), w zakresie niezbędnym do prawidłowego przeprowadzenia i zakończenia kontroli.
+- **6)** wglądu do danych zawartych w systemie informatycznym związanych z przedmiotem kontroli, w szczególności dokumentów finansowych, księgowych, handlowych, akt postępowań prowadzonych na podstawie właściwych przepisów prawa, ksiąg, ewidencji, dokumentów wewnętrznych, w tym regulaminów oraz instrukcji, dotyczących działalności kontrolowanego podmiotu, oraz żądania sporządzenia, na koszt kontrolowanego podmiotu, kopii tych danych lub wyciągów z nich, w tym w postaci dokumentu elektronicznego w rozumieniu art. 3 pkt 2 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703 oraz z 2026 r. poz. 160), w zakresie niezbędnym do prawidłowego przeprowadzenia i zakończenia kontroli.
 
-**Art. 3e.** Do kontroli, o której mowa w art. 3d ust. 2, stosuje się odpowiednio przepisy rozdziału 5 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236, 1222 i 1871 oraz z 2025 r. poz. 222).
+**Art. 3e.** Do kontroli, o której mowa w art. 3d ust. 2, stosuje się odpowiednio przepisy rozdziału 5 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507).
 
 **Art. 3f.** Komisja, w zakresie niezbędnym do sprawowania nadzoru, o którym mowa w art. 1 ust. 2 pkt 10, może żądać od jednostki specjalnego przeznaczenia do celów sekurytyzacji, jednostki inicjującej lub jednostki sponsorującej w rozumieniu odpowiednio art. 2 pkt 2, 3 i 5 rozporządzenia 2017/2402 udzielenia informacji poufnych, o których mowa w art. 7 ust. 1 rozporządzenia 2017/2402, w tym informacji ustawowo chronionych.
 
@@ -167,9 +173,9 @@ source: pdf
 - **1)** nakazać osobie fizycznej, osobie prawnej lub jednostce organizacyjnej nieposiadającej osobowości prawnej zaprzestanie danego zachowania oraz powstrzymanie się od takiego zachowania w przyszłości;
 - **2)** wystąpić do właściwego organu jednostki specjalnego przeznaczenia do celów sekurytyzacji, jednostki inicjującej lub jednostki sponsorującej w rozumieniu odpowiednio art. 2 pkt 2, 3 i 5 rozporządzenia 2017/2402 z wnioskiem o odwołanie członka zarządu tych jednostek odpowiedzialnego za to naruszenie;
 - **3)** zawiesić w wykonywaniu czynności członka zarządu podmiotów, o których mowa w pkt 2, odpowiedzialnego za to naruszenie do czasu podjęcia uchwały w sprawie wniosku o jego odwołanie;
-- **4)** zakazać osobie odpowiedzialnej za to naruszenie pełnienia funkcji członka zarządu lub funkcji kierowniczych w jednostkach specjalnego przeznaczenia do celów sekurytyzacji, jednostkach inicjujących lub jednostkach sponsorujących w rozumieniu odpowiednio art. 2 pkt 2, 3 i 5 rozporządzenia 2017/2402 przez okres nie krótszy niż miesiąc i nie dłuższy niż rok;
-- **5)** zakazać dokonywania w trybie art. 27 ust. 1 rozporządzenia 2017/2402 zgłoszenia o spełnianiu określonych wymogów dotyczących sekurytyzacji, przez okres nie krótszy niż miesiąc i nie dłuższy niż rok – w przypadku, o którym mowa w art. 32 ust. 1 lit. e i f rozporządzenia 2017/2402;
-- **6)** cofnąć osobie trzeciej, o której mowa w art. 27 ust. 2 rozporządzenia 2017/2402, upoważnienie udzielone na podstawie art. 28 ust. 1 rozporządzenia 2017/2402, na okres nie krótszy niż miesiąc i nie dłuższy niż rok – w przypadku, o którym mowa w art. 32 ust. 1 lit. h rozporządzenia 2017/2402;
+- **4)** zakazać osobie odpowiedzialnej za to naruszenie pełnienia funkcji członka zarządu lub funkcji kierowniczych w jednostkach specjalnego przeznaczenia do celów sekurytyzacji, jednostkach inicjujących lub jednostkach sponsorujących w rozumieniu odpowiednio art. 2 pkt 2, 3 i 5 rozporządzenia 2017/2402 przez okres niekrótszy niż miesiąc i niedłuższy niż rok;
+- **5)** zakazać dokonywania w trybie art. 27 ust. 1 rozporządzenia 2017/2402 zgłoszenia o spełnianiu określonych wymogów dotyczących sekurytyzacji, przez okres niekrótszy niż miesiąc i niedłuższy niż rok – w przypadku, o którym mowa w art. 32 ust. 1 lit. e i f rozporządzenia 2017/2402;
+- **6)** cofnąć osobie trzeciej, o której mowa w art. 27 ust. 2 rozporządzenia 2017/2402, upoważnienie udzielone na podstawie art. 28 ust. 1 rozporządzenia 2017/2402, na okres niekrótszy niż miesiąc i niedłuższy niż rok – w przypadku, o którym mowa w art. 32 ust. 1 lit. h rozporządzenia 2017/2402;
 - **7)** nałożyć karę pieniężną do wysokości nieprzekraczającej:
     - **a)** w przypadku osoby prawnej lub jednostki organizacyjnej nieposiadającej osobowości prawnej: ‒ kwoty 20 869 500 zł lub 10 % przychodów netto ze sprzedaży towarów i usług oraz operacji finansowych, a w przypadku zakładu ubezpieczeń – 10 % składki przypisanej brutto, wykazanych w ostatnim sprawozdaniu finansowym za rok obrotowy, zatwierdzonym przez organ zatwierdzający, albo ‒ dwukrotności kwoty korzyści uzyskanych lub strat unikniętych w wyniku naruszenia – w przypadku gdy jest możliwe ich ustalenie,
     - **b)** w przypadku osoby fizycznej: ‒ kwoty 20 869 500 zł, albo ‒ dwukrotności kwoty korzyści uzyskanych lub strat unikniętych w wyniku naruszenia – w przypadku gdy jest możliwe ich ustalenie.
@@ -188,7 +194,7 @@ source: pdf
 
 **Art. 3h.**
 
-1. Zawarcie umowy, której przedmiotem jest zobowiązanie kwalifikowalne, o którym mowa w art. 2 pkt 90a ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji (Dz. U. z 2024 r. poz. 487 oraz z 2025 r. poz. 146), lub instrument wyemitowany w celu zaliczenia do instrumentów dodatkowych w Tier I, o których mowa w art. 2 pkt 22a tej ustawy, lub instrumentów w Tier II, o których mowa w art. 2 pkt 23b tej ustawy, z inwestorem innym niż którykolwiek z podmiotów wymienionych w art. 3 pkt 39b lit. a–m ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi, zwanym dalej „klientem detalicznym”, oraz pośrednictwo w zawarciu takiej umowy są dopuszczalne, o ile kwota nominalna tego zobowiązania lub instrumentu nie jest niższa niż 400 000 zł albo równowartość tej kwoty wyrażona w innej walucie, ustalona przy zastosowaniu średniego kursu tej waluty ogłaszanego przez Narodowy Bank Polski w dniu podjęcia przez emitenta decyzji o emisji danego instrumentu albo zawarcia tej umowy.
+1. Zawarcie umowy, której przedmiotem jest zobowiązanie kwalifikowalne, o którym mowa w art. 2 pkt 90a ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji (Dz. U. z 2026 r. poz. 620 i 644), lub instrument wyemitowany w celu zaliczenia do instrumentów dodatkowych w Tier I, o których mowa w art. 2 pkt 22a tej ustawy, lub instrumentów w Tier II, o których mowa w art. 2 pkt 23b tej ustawy, z inwestorem innym niż którykolwiek z podmiotów wymienionych w art. 3 pkt 39b lit. a–m ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi, zwanym dalej „klientem detalicznym”, oraz pośrednictwo w zawarciu takiej umowy są dopuszczalne, o ile kwota nominalna tego zobowiązania lub instrumentu nie jest niższa niż 400 000 zł albo równowartość tej kwoty wyrażona w innej walucie, ustalona przy zastosowaniu średniego kursu tej waluty ogłaszanego przez Narodowy Bank Polski w dniu podjęcia przez emitenta decyzji o emisji danego instrumentu albo zawarcia tej umowy.
 
 2. W przypadku naruszenia ust. 1 Komisja może, w drodze decyzji:
 
@@ -211,7 +217,7 @@ source: pdf
 
 **Art. 3ha.**
 
-1. W przypadku naruszenia art. 27c ustawy z dnia 15 stycznia 2015 r. o obligacjach (Dz. U. z 2024 r. poz. 708) Komisja może, w drodze decyzji:
+1. W przypadku naruszenia art. 27c ustawy z dnia 15 stycznia 2015 r. o obligacjach (Dz. U. z 2025 r. poz. 1667) Komisja może, w drodze decyzji:
 
 - **1)** nakazać osobie oferującej podmiotowi innemu niż podmiot wymieniony w art. 3 pkt 39b lit. a–m ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi zawarcie umowy, której przedmiotem jest obligacja kapitałowa, zaprzestanie działań skutkujących naruszeniem art. 27c ustawy z dnia 15 stycznia 2015 r. o obligacjach oraz powstrzymanie się od takich działań w przyszłości;
 - **2)** nałożyć na osobę oferującą podmiotowi innemu niż podmiot wymieniony w art. 3 pkt 39b lit. a–m ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi zawarcie umowy, której przedmiotem jest obligacja kapitałowa, karę pieniężną do wysokości nieprzekraczającej:
@@ -233,7 +239,7 @@ source: pdf
 - **1)** nakazać uczestnikowi rynku finansowego zaprzestanie działań skutkujących powstaniem naruszeń i niepodejmowanie tych działań w przyszłości;
 - **2)** wystąpić do właściwego organu uczestnika rynku finansowego z wnioskiem o odwołanie członka zarządu odpowiedzialnego za naruszenie;
 - **3)** zawiesić w wykonywaniu czynności członka zarządu uczestnika rynku finansowego odpowiedzialnego za naruszenie do czasu podjęcia uchwały w sprawie wniosku o jego odwołanie;
-- **4)** zakazać osobie odpowiedzialnej za naruszenie pełnienia funkcji członka zarządu lub funkcji kierowniczych w podmiotach będących uczestnikami rynku finansowego przez okres nie krótszy niż miesiąc i nie dłuższy niż rok;
+- **4)** zakazać osobie odpowiedzialnej za naruszenie pełnienia funkcji członka zarządu lub funkcji kierowniczych w podmiotach będących uczestnikami rynku finansowego przez okres niekrótszy niż miesiąc i niedłuższy niż rok;
 - **5)** nałożyć na uczestnika rynku finansowego karę pieniężną do wysokości nieprzekraczającej kwoty 21 569 000 zł lub 3 % przychodów netto ze sprzedaży towarów i usług oraz operacji finansowych, a w przypadku zakładu ubezpieczeń – 3 % składki przypisanej brutto, wykazanych w ostatnim sprawozdaniu finansowym za rok obrotowy, zatwierdzonym przez organ zatwierdzający, albo trzykrotności kwoty korzyści uzyskanych lub strat unikniętych w wyniku naruszenia – w przypadku gdy jest możliwe ich ustalenie;
 - **6)** nałożyć na osobę odpowiedzialną za naruszenie, która w tym okresie pełniła obowiązki członka zarządu uczestnika rynku finansowego, karę pieniężną w wysokości nieprzekraczającej kwoty 3 019 660 zł.
 
@@ -252,7 +258,7 @@ source: pdf
 - **5)** nałożyć na uczestnika rynku finansowego karę pieniężną do wysokości nieprzekraczającej kwoty 21 569 000 zł lub 3 % przychodów netto ze sprzedaży towarów i usług oraz operacji finansowych, a w przypadku zakładu ubezpieczeń – 3 % składki przypisanej brutto, wykazanych w ostatnim sprawozdaniu finansowym za rok obrotowy, zatwierdzonym przez organ zatwierdzający, albo trzykrotności kwoty korzyści uzyskanych lub strat unikniętych w wyniku naruszenia – w przypadku gdy jest możliwe ich ustalenie;
 - **6)** wystąpić do właściwego organu uczestnika rynku finansowego z wnioskiem o odwołanie członka zarządu odpowiedzialnego za to naruszenie;
 - **7)** zawiesić w wykonywaniu czynności członka zarządu uczestnika rynku finansowego odpowiedzialnego za naruszenie do czasu podjęcia uchwały w sprawie wniosku o jego odwołanie;
-- **8)** zakazać osobie odpowiedzialnej za naruszenie pełnienia funkcji członka zarządu lub funkcji kierowniczych w podmiotach będących uczestnikami rynku finansowego przez okres nie krótszy niż miesiąc i nie dłuższy niż rok;
+- **8)** zakazać osobie odpowiedzialnej za naruszenie pełnienia funkcji członka zarządu lub funkcji kierowniczych w podmiotach będących uczestnikami rynku finansowego przez okres niekrótszy niż miesiąc i niedłuższy niż rok;
 - **9)** nałożyć na osobę odpowiedzialną za naruszenie, która w tym okresie pełniła obowiązki członka zarządu uczestnika rynku finansowego, karę pieniężną w wysokości nieprzekraczającej kwoty 3 019 660 zł.
 
 2. W przypadku gdy uczestnik rynku finansowego, o którym mowa w art. 2 pkt 1 rozporządzenia 2019/2088, jest jednostką dominującą albo jednostką zależną jednostki dominującej, która ma obowiązek sporządzać skonsolidowane sprawozdania finansowe zgodnie z ustawą z dnia 29 września 1994 r. o rachunkowości, karę pieniężną, o której mowa w ust. 1 pkt 5, ustala się na podstawie kwoty całkowitego skonsolidowanego rocznego przychodu podmiotu dominującego ujawnionej w ostatnim zbadanym skonsolidowanym sprawozdaniu finansowym za rok obrotowy.
@@ -266,7 +272,7 @@ source: pdf
 - **1)** nakazać doradcy finansowemu zaprzestanie działań skutkujących powstaniem naruszeń i niepodejmowanie takich działań w przyszłości;
 - **2)** wystąpić do właściwego organu doradcy finansowego z wnioskiem o odwołanie członka zarządu odpowiedzialnego za naruszenie;
 - **3)** zawiesić w wykonywaniu czynności członka zarządu doradcy finansowego odpowiedzialnego za naruszenie do czasu podjęcia uchwały w sprawie wniosku o jego odwołanie;
-- **4)** zakazać osobie odpowiedzialnej za naruszenie pełnienia funkcji członka zarządu lub funkcji kierowniczych w podmiotach będących doradcami finansowymi przez okres nie krótszy niż miesiąc i nie dłuższy niż rok;
+- **4)** zakazać osobie odpowiedzialnej za naruszenie pełnienia funkcji członka zarządu lub funkcji kierowniczych w podmiotach będących doradcami finansowymi przez okres niekrótszy niż miesiąc i niedłuższy niż rok;
 - **5)** nałożyć na doradcę finansowego karę pieniężną do wysokości nieprzekraczającej:
     - **a)** w przypadku osoby prawnej lub jednostki organizacyjnej nieposiadającej osobowości prawnej: ‒ kwoty 21 569 000 zł lub 3 % przychodów netto ze sprzedaży towarów i usług oraz operacji finansowych, a w przypadku zakładu ubezpieczeń – 3 % składki przypisanej brutto, wykazanych w ostatnim sprawozdaniu finansowym za rok obrotowy, zatwierdzonym przez organ zatwierdzający, albo ‒ trzykrotności kwoty korzyści uzyskanych lub strat unikniętych w wyniku naruszenia – w przypadku gdy jest możliwe ich ustalenie,
     - **b)** w przypadku osoby fizycznej: ‒ kwoty 3 019 660 zł albo ‒ trzykrotności kwoty korzyści uzyskanych lub strat unikniętych w wyniku naruszenia – w przypadku gdy jest możliwe ich ustalenie;
@@ -302,7 +308,7 @@ source: pdf
 - **3)** żądania od kontrolowanego podmiotu lub od osoby przez niego upoważnionej udzielenia ustnych lub pisemnych wyjaśnień związanych z przedmiotem kontroli;
 - **4)** wglądu do dokumentów związanych z przedmiotem kontroli, w szczególności dokumentów finansowych, księgowych, handlowych, akt postępowań prowadzonych na podstawie właściwych przepisów prawa, ksiąg, ewidencji, dokumentów wewnętrznych, w tym regulaminów oraz instrukcji, dotyczących działalności kontrolowanego podmiotu, oraz żądania sporządzenia, na koszt kontrolowanego podmiotu, kopii i odpisów tych dokumentów oraz wyciągów z nich, w zakresie niezbędnym do prawidłowego przeprowadzenia i zakończenia kontroli;
 - **5)** żądania od kontrolowanego podmiotu poświadczenia za zgodność z oryginałem pozyskiwanych od niego dokumentów;
-- **6)** wglądu do danych zawartych w systemie informatycznym związanych z przedmiotem kontroli, w szczególności doku-mentów finansowych, księgowych, handlowych, akt postępowań prowadzonych na podstawie właściwych przepisów prawa, ksiąg, ewidencji, dokumentów wewnętrznych, w tym regulaminów oraz instrukcji, dotyczących działalności kontrolowanego podmiotu, oraz żądania sporządzenia, na koszt kontrolowanego podmiotu, kopii tych danych lub wyciągów z nich, w tym w postaci dokumentu elektronicznego w rozumieniu art. 3 pkt 2 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne, w zakresie niezbędnym do prawidłowego przeprowadzenia i zakończenia kontroli.
+- **6)** wglądu do danych zawartych w systemie informatycznym związanych z przedmiotem kontroli, w szczególności dokumentów finansowych, księgowych, handlowych, akt postępowań prowadzonych na podstawie właściwych przepisów prawa, ksiąg, ewidencji, dokumentów wewnętrznych, w tym regulaminów oraz instrukcji, dotyczących działalności kontrolowanego podmiotu, oraz żądania sporządzenia, na koszt kontrolowanego podmiotu, kopii tych danych lub wyciągów z nich, w tym w postaci dokumentu elektronicznego w rozumieniu art. 3 pkt 2 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne, w zakresie niezbędnym do prawidłowego przeprowadzenia i zakończenia kontroli.
 
 **Art. 3p.** Do kontroli, o której mowa w art. 3o ust. 2, stosuje się przepisy rozdziału 5 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców.
 
@@ -341,7 +347,7 @@ source: pdf
 2. Kara pieniężna, o której mowa w ust. 1, jest nakładana:
 
 - **1)** w przypadku osoby prawnej lub jednostki organizacyjnej nieposiadającej osobowości prawnej w wysokości do:
-    - **a)** kwoty 21 731 500 zł, ale do wysokości nie większej niż 10 % wszystkich przychodów podmiotu, na który jest nakładana kara pieniężna, a w przypadku zakładu ubezpieczeń – do wysokości 10 % składki przypisanej brutto, wykazanych w ostatnim sprawozdaniu finansowym za rok obrotowy, zatwierdzonym przez organ zatwierdzający, albo
+    - **a)** kwoty 21 731 500 zł, ale do wysokości niewiększej niż 10 % wszystkich przychodów podmiotu, na który jest nakładana kara pieniężna, a w przypadku zakładu ubezpieczeń – do wysokości 10 % składki przypisanej brutto, wykazanych w ostatnim sprawozdaniu finansowym za rok obrotowy, zatwierdzonym przez organ zatwierdzający, albo
     - **b)** dwukrotności kwoty korzyści uzyskanych w wyniku naruszenia – w przypadku gdy jest możliwe ich ustalenie;
 
 - **2)** w przypadku osoby fizycznej w wysokości do:
@@ -380,9 +386,9 @@ source: pdf
 - **2)** podejmowanie działań służących prawidłowemu funkcjonowaniu rynku finansowego;
 - **3)** podejmowanie działań mających na celu rozwój rynku finansowego i jego konkurencyjności;
 - **3a)** podejmowanie działań mających na celu wspieranie rozwoju innowacyjności rynku finansowego;
-- **3b)** podejmowanie działań mających na celu przeciwdziałanie: poz. 1017 i 1069);
+- **3b)** podejmowanie działań mających na celu przeciwdziałanie:
     - **a)** poważnym incydentom oraz zagrożeniom systemów teleinformatycznych w rozumieniu art. 3 pkt 3 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne,
-    - **b)** cyberzagrożeniom w rozumieniu art. 3 pkt 12 rozporządzenia 2022/2554 oraz incydentom związanym z ICT w rozumieniu art. 3 pkt 8 rozporządzenia 2022/2554 sieci i systemów informatycznych w rozumieniu art. 3 pkt 2 rozporządzenia 2022/2554 – wykorzystywanych przez podmioty podlegające nadzorowi Komisji, w tym przez wykonywanie zadań organu właściwego do spraw cyberbezpieczeństwa w zakresie określonym przepisami ustawy z dnia 5 lipca 2018 r. o krajowym systemie cyberbezpieczeństwa (Dz. U. z 2024 r. poz. 1077 i 1222 oraz z 2025 r.
+    - **b)** cyberzagrożeniom w rozumieniu art. 3 pkt 12 rozporządzenia 2022/2554 oraz incydentom związanym z ICT w rozumieniu art. 3 pkt 8 rozporządzenia 2022/2554 sieci i systemów informatycznych w rozumieniu art. 3 pkt 2 rozporządzenia 2022/2554 – wykorzystywanych przez podmioty podlegające nadzorowi Komisji, w tym przez wykonywanie zadań organu właściwego do spraw cyberbezpieczeństwa w zakresie określonym przepisami ustawy z dnia 5 lipca 2018 r. o krajowym systemie cyberbezpieczeństwa (Dz. U. z 2026 r. poz. 20, 252 i 815);
 
 - **4)** podejmowanie działań edukacyjnych i informacyjnych w zakresie funkcjonowania rynku finansowego, jego zagrożeń oraz podmiotów na nim funkcjonujących w celu ochrony uzasadnionych interesów uczestników rynku finansowego, w szczególności poprzez nieodpłatne publikowanie – w formie i czasie przez siebie określonym – ostrzeżeń i komunikatów w publicznym radiu i telewizji w rozumieniu przepisów ustawy z dnia 29 grudnia 1992 r. o radiofonii i telewizji (Dz. U. z 2022 r. poz. 1722 oraz z 2024 r. poz. 96 i 1222);
 - **5)** udział w przygotowywaniu projektów aktów prawnych w zakresie nadzoru nad rynkiem finansowym;
@@ -455,7 +461,7 @@ source: pdf
 - **7)** przedstawiciel Prezesa Urzędu Ochrony Konkurencji i Konsumentów;
 - **8)** przedstawiciel ministra – członka Rady Ministrów właściwego do spraw koordynowania działalności służb specjalnych, a jeżeli nie został wyznaczony – przedstawiciel Prezesa Rady Ministrów.
 
-2a. Do Przewodniczącego Komisji, jego Zastępców oraz członków Komisji przepis art. 21 akapit trzeci rozporządzenia, o którym mowa w art. 4 ust. 1 pkt 6a, oraz art. 95 ustawy z dnia 11 maja 2017 r. o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym (Dz. U. z 2024 r. poz. 1035 i 1863) stosuje się.
+2a. Do Przewodniczącego Komisji, jego Zastępców oraz członków Komisji przepis art. 21 akapit trzeci rozporządzenia, o którym mowa w art. 4 ust. 1 pkt 6a, oraz art. 95 ustawy z dnia 11 maja 2017 r. o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym (Dz. U. z 2025 r. poz. 1891 oraz z 2026 r. poz. 640 i 644) stosuje się.
 
 2b. W przypadku gdy minister właściwy do spraw instytucji finansowych, minister właściwy do spraw gospodarki, minister właściwy do spraw zabezpieczenia społecznego lub Prezes Narodowego Banku Polskiego nie spełniają warunków, o których mowa w art. 21 akapit trzeci rozporządzenia, o którym mowa w art. 4 ust. 1 pkt 6a, wyznaczają swoich przedstawicieli zgodnie z ust. 2.
 
@@ -467,18 +473,18 @@ source: pdf
 
 **Art. 6.**
 
-1. W sprawach cywilnych wynikających ze stosunków związanych z uczestnictwem w obrocie na rynku finansowym albo dotyczących podmiotów wykonujących działalność na tym rynku Przewodniczącemu Komisji przysługują uprawnienia prokuratora wynikające z przepisów ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2024 r. poz. 1568 i 1841).
+1. W sprawach cywilnych wynikających ze stosunków związanych z uczestnictwem w obrocie na rynku finansowym albo dotyczących podmiotów wykonujących działalność na tym rynku Przewodniczącemu Komisji przysługują uprawnienia prokuratora wynikające z przepisów ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2026 r. poz. 468, 473 i 830).
 
 2. W sprawach o przestępstwa:
 
-- **1)** określone w ustawie z dnia 28 sierpnia 1997 r. o organizacji i funkcjonowaniu funduszy emerytalnych, ustawie – Prawo bankowe, ustawie z dnia 26 października 2000 r. o giełdach towarowych, ustawie o działalności ubezpieczeniowej i reasekuracyjnej, ustawie z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń, ustawie z dnia 20 kwietnia 2004 r. o pracowniczych programach emerytalnych, ustawie z dnia 20 kwietnia 2004 r. o indywidualnych kontach emerytalnych oraz indywidualnych kontach zabezpieczenia emerytalnego, ustawie o funduszach inwestycyjnych, ustawie z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi, ustawie z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych, ustawie z dnia 21 listopada 2008 r. o emeryturach kapitałowych, ustawie z dnia 19 sierpnia 2011 r. o usługach płatniczych, ustawie z dnia 7 lipca 2022 r. o finansowaniu społecznościowym dla przedsięwzięć gospodarczych i pomocy kredytobiorcom, ustawie z dnia 12 maja 2011 r. o kredycie konsumenckim, ustawie z dnia 23 marca 2017 r. o kredycie hipotecznym oraz o nadzorze nad pośrednikami kredytu hipotecznego i agentami oraz ustawie z dnia 20 grudnia 2024 r. o podmiotach obsługujących kredyty i nabywcach kredytów,
+- **1)** określone w ustawie z dnia 28 sierpnia 1997 r. o organizacji i funkcjonowaniu funduszy emerytalnych, ustawie – Prawo bankowe, ustawie z dnia 26 października 2000 r. o giełdach towarowych, ustawie o działalności ubezpieczeniowej i reasekuracyjnej, ustawie z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń, ustawie z dnia 20 kwietnia 2004 r. o pracowniczych programach emerytalnych, ustawie z dnia 20 kwietnia 2004 r. o indywidualnych kontach emerytalnych oraz indywidualnych kontach zabezpieczenia emerytalnego, ustawie o funduszach inwestycyjnych, ustawie z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi, ustawie z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych, ustawie z dnia 21 listopada 2008 r. o emeryturach kapitałowych, ustawie z dnia 19 sierpnia 2011 r. o usługach płatniczych, ustawie z dnia 7 lipca 2022 r. o finansowaniu społecznościowym dla przedsięwzięć gospodarczych i pomocy kredytobiorcom, ustawie z dnia 12 maja 2011 r. o kredycie konsumenckim, [ustawie z dnia 23 marca 2017 r. o kredycie hipotecznym oraz o nadzorze nad pośrednikami kredytu hipotecznego i agentami oraz ustawie z dnia 20 grudnia 2024 r. o podmiotach obsługujących kredyty i nabywcach kredytów,] < ustawie z dnia 23 marca 2017 r. o kredycie hipotecznym oraz o nadzorze nad pośrednikami kredytu hipotecznego i agentami, ustawie z dnia 20 grudnia 2024 r. o podmiotach obsługujących kredyty i nabywcach kredytów oraz ustawie z dnia 3 lipca 2026 r. o osobistych kontach inwestycyjnych,
 - **2)** dotyczące czynów skierowanych przeciwko interesom uczestników rynku, pozostających w związku z działalnością podmiotów wykonujących działalność na tym rynku – Przewodniczącemu Komisji, na jego wniosek, przysługują uprawnienia pokrzywdzonego w postępowaniu karnym.
 
 **Art. 6a.** Minister Sprawiedliwości, w drodze rozporządzenia, może określić właściwość powszechnych jednostek organizacyjnych prokuratury w sprawach o poszczególne przestępstwa przeciwko rynkowi finansowemu, mając na względzie zapewnienie sprawnego toku postępowania karnego.
 
 **Art. 6b.**
 
-1. Komisja podaje do publicznej wiadomości informację o złożeniu zawiadomienia o podejrzeniu popełnienia przestępstwa określonego w art. 215 i art. 216 ustawy z dnia 28 sierpnia 1997 r. o organizacji i funkcjonowaniu funduszy emerytalnych, art. 171 ust. 1–3 ustawy – Prawo bankowe, art. 57 ustawy z dnia 26 października 2000 r. o giełdach towarowych, art. 430 ustawy o działalności ubezpieczeniowej i reasekuracyjnej, art. 89 i art. 90 ustawy z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń, art. 50 ust. 1 i 2 ustawy z dnia 20 kwietnia 2004 r. o pracowniczych programach emerytalnych, art. 40 ustawy z dnia 20 kwietnia 2004 r. o indywidualnych kontach emerytalnych oraz indywidualnych kontach zabezpieczenia emerytalnego, art. 287 i art. 290–296 ustawy o funduszach inwestycyjnych, art. 178 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi, art. 99 i art. 99a ustawy z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych, art. 150 i art. 151 ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych, art. 59h i art. 59i ustawy z dnia 12 maja 2011 r. o kredycie konsumenckim, art. 37 i art. 38 ustawy z dnia 7 lipca 2022 r. o finansowaniu społecznościowym dla przedsięwzięć gospodarczych i pomocy kredytobiorcom, art. 76 i art. 77 ustawy z dnia 23 marca 2017 r. o kredycie hipotecznym oraz o nadzorze nad pośrednikami kredytu hipotecznego i agentami lub art. 50 ustawy z dnia 20 grudnia 2024 r. o podmiotach obsługujących kredyty i nabywcach kredytów.
+1. Komisja podaje do publicznej wiadomości informację o złożeniu zawiadomienia o podejrzeniu popełnienia przestępstwa określonego w art. 215 i art. 216 ustawy z dnia 28 sierpnia 1997 r. o organizacji i funkcjonowaniu funduszy emerytalnych, art. 171 ust. 1–3 ustawy – Prawo bankowe, art. 57 ustawy z dnia 26 października 2000 r. o giełdach towarowych, art. 430 ustawy o działalności ubezpieczeniowej i reasekuracyjnej, art. 89 i art. 90 ustawy z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń, art. 50 ust. 1 i 2 ustawy z dnia 20 kwietnia 2004 r. o pracowniczych programach emerytalnych, art. 40 ustawy z dnia 20 kwietnia 2004 r. o indywidualnych kontach emerytalnych oraz indywidualnych kontach zabezpieczenia emerytalnego, art. 287 i art. 290–296 ustawy o funduszach inwestycyjnych, art. 178 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi, art. 99 i art. 99a ustawy z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych, art. 150 i art. 151 ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych, art. 59h i art. 59i ustawy z dnia 12 maja 2011 r. o kredycie konsumenckim, art. 37 i art. 38 ustawy z dnia 7 lipca 2022 r. o finansowaniu społecznościowym dla przedsięwzięć gospodarczych i pomocy kredytobiorcom, [art. 76 i art. 77 ustawy z dnia 23 marca 2017 r. o kredycie hipotecznym oraz o nadzorze nad pośrednikami kredytu hipotecznego i agentami lub art. 50 ustawy z dnia 20 grudnia 2024 r. o podmiotach obsługujących kredyty i nabywcach kredytów] <art. 76 i art. 77 ustawy z dnia 23 marca 2017 r. o kredycie hipotecznym oraz o nadzorze nad pośrednikami kredytu hipotecznego i agentami, art. 50 ustawy z dnia 20 grudnia 2024 r. o podmiotach obsługujących kredyty i nabywcach kredytów lub art. 31 ustawy z dnia 3 lipca 2026 r. o osobistych kontach inwestycyjnych
 
 2. Informacja, o której mowa w ust. 1, nie może zawierać danych osobowych. Do publicznej wiadomości podaje się firmę (nazwę) podmiotu, w związku z działalnością którego złożone zostało zawiadomienie o podejrzeniu popełnienia przestępstwa, a w przypadku gdy podmiot ten prowadzi działalność pod innym oznaczeniem, do publicznej wiadomości podaje się także to oznaczenie.
 
@@ -489,6 +495,8 @@ source: pdf
 5. Na podstawie zawiadomienia przekazanego Komisji przez prokuratora, informacje, o których mowa w ust. 1, uzupełnia się każdorazowo o wzmiankę o prawomocnej odmowie wszczęcia postępowania przygotowawczego albo o prawomocnym umorzeniu postępowania przygotowawczego, a w przypadku wniesienia aktu oskarżenia o wzmiankę o prawomocnym orzeczeniu sądu.
 
 6. W przypadku gdy w związku z podejrzeniem popełnienia przestępstwa określonego w ust. 1, postępowanie przygotowawcze prowadzone jest z urzędu lub na podstawie zawiadomienia podmiotu innego niż Komisja, prokurator zawiadamia o tym Komisję, wskazując w zawiadomieniu firmę (nazwę) lub inne oznaczenie prowadzonej przez dany podmiot działalności, w związku z którą prowadzone jest postępowanie. Przepisy ust. 2–5 stosuje się odpowiednio, z zastrzeżeniem, że na liście, o której mowa w ust. 4, zamieszcza się informację jedynie w przypadku gdy Przewodniczący Komisji skorzystał z uprawnień przysługujących mu na podstawie art. 6 ust. 2.
+
+6a. Zawiadomienia, o których mowa w ust. 5 i 6, prokurator przekazuje Komisji także w przypadku przestępstw określonych w art. 171 ust. 4–10 ustawy – Prawo bankowe.
 
 7. W przypadku prawomocnej odmowy wszczęcia postępowania przygotowawczego, prawomocnego umorzenia postępowania przygotowawczego albo wydania przez sąd prawomocnego orzeczenia kończącego postępowanie karne innego niż wyrok skazujący lub wyrok warunkowo umarzający postępowanie karne Komisja na pisemny wniosek podmiotu, w związku z działalnością którego zostało złożone zawiadomienie, o którym mowa w ust. 1, lub wniosek, o którym mowa w art. 6 ust. 2, usuwa informację zamieszczoną na liście, o której mowa w ust. 4, dotyczącą tego podmiotu wraz ze wszystkimi wzmiankami, którymi tę informację uzupełniono, z zastrzeżeniem ust. 8–10.
 
@@ -525,15 +533,26 @@ source: pdf
 - **1)** prawomocnego skazania za umyślne przestępstwo lub przestępstwo skarbowe, lub
 - **2)** rezygnacji ze stanowiska, lub
 - **3)** utraty obywatelstwa polskiego, lub
-- **4)** utraty zdolności do pełnienia powierzonych obowiązków na skutek długotrwałej choroby, trwającej dłużej niż 3 miesiące.
+- **4)** utraty zdolności do pełnienia powierzonych obowiązków na skutek długotrwałej choroby, trwającej dłużej niż 3 miesiące, lub
+- **5)** niezłożenia oświadczenia o braku konfliktu interesów, o którym mowa w art. 15b.
 
-2. Kadencja Przewodniczącego Komisji wygasa w razie jego śmierci lub odwołania.
+2. Kadencja Przewodniczącego Komisji wygasa w razie jego śmierci, odwołania lub pełnienia przez daną osobę funkcji Przewodniczącego Komisji lub Zastępcy Przewodniczącego łącznie przez 14 lat.
 
 3. W razie wygaśnięcia kadencji Przewodniczącego Komisji, do czasu powołania nowego Przewodniczącego Komisji, jego obowiązki pełni Zastępca Przewodniczącego wskazany przez Prezesa Rady Ministrów.
 
 4. Przepis ust. 3 stosuje się odpowiednio, w sytuacji gdy Przewodniczący Komisji nie może przejściowo pełnić obowiązków, a żaden z Zastępców Przewodniczącego nie został przez niego upoważniony. W takim przypadku Zastępca Przewodniczącego wskazany przez Prezesa Rady Ministrów pełni obowiązki do czasu przejęcia obowiązków przez Przewodniczącego Komisji.
 
-**Art. 9.** Zastępców Przewodniczącego powołuje i odwołuje Prezes Rady Ministrów na wniosek Przewodniczącego Komisji. Zastępcą Przewodniczącego może być osoba, która spełnia wymogi określone w art. 7 ust. 1.
+**Art. 9.**
+
+1. Zastępców Przewodniczącego powołuje Prezes Rady Ministrów na wniosek Przewodniczącego Komisji. Zastępcą Przewodniczącego może być osoba, która spełnia wymogi określone w art. 7 ust. 1.
+
+2. Prezes Rady Ministrów odwołuje Zastępcę Przewodniczącego w przypadku zaistnienia przesłanek, o których mowa w art. 8 ust. 1, albo na wniosek Przewodniczącego Komisji wraz z uzasadnieniem. Przepis art. 8 ust. 2 stosuje się odpowiednio.
+
+**Art. 9a.**
+
+1. Prezes Rady Ministrów podaje do publicznej wiadomości przyczyny odwołania Przewodniczącego Komisji lub Zastępcy Przewodniczącego, jeżeli odwołana osoba nie zgłosi sprzeciwu.
+
+2. Sprzeciw może być zgłoszony w terminie 7 dni od dnia otrzymania przez odwołaną osobę decyzji Prezesa Rady Ministrów o jej odwołaniu wraz z uzasadnieniem.
 
 **Art. 10.**
 
@@ -541,7 +560,21 @@ source: pdf
 
 2. (uchylony)
 
-3. Do pracowników Urzędu Komisji stosuje się ustawę z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277).
+3. Do pracowników Urzędu Komisji stosuje się ustawę z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, 807, 1423 i 1661 oraz z 2026 r. poz. 25 i
+
+- **473)** .
+
+3a. Pracownicy Urzędu Komisji bezpośrednio zaangażowani w nadzór lub podejmowanie decyzji, niezależnie od okresu zatrudnienia, nie mogą świadczyć pracy w ramach stosunku pracy lub na podstawie umowy zlecenia, umowy o dzieło, umowy agencyjnej albo innej umowy o podobnym charakterze, na rzecz podmiotów:
+
+- **1)** w odniesieniu do których byli bezpośrednio zaangażowani w nadzór lub podejmowanie decyzji, w tym bezpośrednich lub pośrednich jednostek dominujących lub jednostek zależnych w rozumieniu ustawy z dnia 29 września 1994 r. o rachunkowości lub podmiotów powiązanych w rozumieniu art. 11a ust. 1 pkt 4 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2026 r. poz. 554, 779, 846, 912 i 1123) z nimi – przez okres 6 miesięcy od dnia zakończenia świadczenia pracy w Urzędzie Komisji;
+- **2)** świadczących usługi na rzecz któregokolwiek z podmiotów, o których mowa w pkt 1, chyba że tych pracowników obowiązuje ścisłe wykluczenie z uczestnictwa w świadczeniu tych usług w okresie zakazu świadczenia pracy – przez okres 6 miesięcy od dnia zakończenia świadczenia pracy w Urzędzie Komisji;
+- **3)** prowadzących działalność lobbingową w rozumieniu ustawy z dnia 7 lipca 2005 r. o działalności lobbingowej w procesie stanowienia prawa (Dz. U. z 2026 r. poz. 936), które brały udział w pracach nad projektami aktów prawnych w zakresie rynku finansowego, w sprawach, za które pracownik odpowiadał w okresie zatrudnienia – przez okres 3 miesięcy od dnia zakończenia świadczenia pracy w Urzędzie Komisji.
+
+3b. W okresie obowiązywania zakazu, o którym mowa w ust. 3a, osobie objętej tym zakazem przysługuje rekompensata w wysokości 100 % miesięcznego wynagrodzenia otrzymanego z tytułu ostatniego wynagrodzenia za pracę za każdy miesiąc obowiązywania zakazu.
+
+3c. Rekompensata, o której mowa w ust. 3b, nie przysługuje za okres, za jaki osoba objęta zakazem, o którym mowa w ust. 3a, otrzymuje wynagrodzenie za pracę w okresie wypowiedzenia.
+
+3d. Urząd Komisji może, z urzędu lub na wniosek osoby objętej zakazem, o którym mowa w ust. 3a, skrócić okres obowiązywania tego zakazu, jednak czas obowiązywania tego zakazu nie może być, także w wyniku jego skrócenia, krótszy niż 3 miesiące.
 
 4. Porządek i czas pracy w Urzędzie Komisji oraz obowiązki pracodawcy i pracownika określa regulamin pracy ustalany przez Przewodniczącego Komisji.
 
@@ -584,7 +617,9 @@ source: pdf
 
 5. Do postępowania Komisji i przed Komisją stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego, chyba że przepisy szczególne stanowią inaczej.
 
-5a. Do spraw z zakresu właściwości Komisji nie stosuje się przepisów art. 29 i art. 32 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców oraz działu III ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy (Dz. U. z 2022 r. poz. 541 oraz z 2024 r. poz. 1841).
+5a. Do spraw z zakresu właściwości Komisji nie stosuje się przepisów art. 29 i art. 32 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców oraz działu III ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy (Dz. U. z 2026 r. poz. 30, 507 i
+
+- **734)** .
 
 6. Do decyzji Komisji stosuje się odpowiednio przepis art. 127 § 3 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego, chyba że przepisy szczególne stanowią inaczej.
 
@@ -598,7 +633,7 @@ source: pdf
 
 **Art. 11a.**
 
-1. Na wniosek podmiotu prowadzącego działalność regulowaną w przepisach, o których mowa w art. 1 ust. 2, mającego siedzibę poza terytorium Rzeczypospolitej Polskiej pisemna i ustna komunikacja Komisji z takim podmiotem może odbywać się w języku angielskim. W takim przypadku czynności, o których mowa w art. 5 ustawy z dnia 7 października 1999 r. o języku polskim (Dz. U. z 2024 r. poz. 1556), mogą być dokonywane w języku polskim lub angielskim.
+1. Na wniosek podmiotu prowadzącego działalność regulowaną w przepisach, o których mowa w art. 1 ust. 2, mającego siedzibę poza terytorium Rzeczypospolitej Polskiej pisemna i ustna komunikacja Komisji z takim podmiotem może odbywać się w języku angielskim. W takim przypadku czynności, o których mowa w art. 5 ustawy z dnia 7 października 1999 r. o języku polskim (Dz. U. z 2026 r. poz. 81 i 676), mogą być dokonywane w języku polskim lub angielskim.
 
 2. Przepisu ust. 1 nie stosuje się do postępowań, do których stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego, postępowań wyjaśniających, o których mowa w art. 18a ust. 1, oraz do czynności kontrolnych i wizyt nadzorczych, o których mowa w przepisach odrębnych.
 
@@ -625,7 +660,7 @@ source: pdf
 - **3)** numer w rejestrze przedsiębiorców w Krajowym Rejestrze Sądowym, o ile podmiot taki numer posiada;
 - **4)** adres do korespondencji, w przypadku gdy jest on inny niż adres siedziby albo miejsca zamieszkania podmiotu.
 
-4. Interpretacja Komisji jest wydawana bez zbędnej zwłoki, nie później jednak niż w terminie 45 dni od dnia złożenia wniosku o jej wydanie, a w przypadkach szczególnie skomplikowanych – nie później niż w terminie 60 dni od dnia złożenia wniosku. Komisja informuje podmiot, o którym mowa w ust. 1, o tym, że uznaje przypadek za szczególnie skomplikowany.
+4. Interpretacja Komisji jest wydawana bez zbędnej zwłoki, niepóźniej jednak niż w terminie 45 dni od dnia złożenia wniosku o jej wydanie, a w przypadkach szczególnie skomplikowanych – niepóźniej niż w terminie 60 dni od dnia złożenia wniosku. Komisja informuje podmiot, o którym mowa w ust. 1, o tym, że uznaje przypadek za szczególnie skomplikowany.
 
 5. Wniosek o interpretację Komisji podlega opłacie w wysokości 1000 zł. Wniosek nieopłacony pozostawia się bez rozpoznania. Opłata nie podlega zwrotowi.
 
@@ -678,20 +713,20 @@ source: pdf
 
 2. Upoważnienie, o którym mowa w ust. 1, nie może dotyczyć określonych w przepisach odrębnych rozstrzygnięć co do istoty sprawy w zakresie:
 
-- **1)** rynku bankowego w sprawach: 1 ustawy – Prawo bankowe, ia) wydawania nakazu, o którym mowa w art. 25l ust. 5 oraz art. 25n ust. 4 ustawy – Prawo bankowe, z 2024 r. poz. 559 oraz z 2025 r. poz. 146), zg) wydawania decyzji, o której mowa w art. 61 ust. 3 ustawy z dnia 5 sierpnia 2015 r. o nadzorze makroostrożnościowym nad systemem finansowym i zarządzaniu kryzysowym w systemie finansowym, zh) wydawania decyzji, o której mowa w art. 48q ust. 3 lub art. 48s ust. 1 ustawy – Prawo bankowe, zi) wydawania decyzji, o której mowa w art. 174 ust. 3a ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji;
+- **1)** rynku bankowego w sprawach: 1 ustawy – Prawo bankowe, ia) wydawania nakazu, o którym mowa w art. 25l ust. 5 oraz art. 25n ust. 4 ustawy – Prawo bankowe, z 2025 r. poz. 819 oraz z 2026 r. poz. 644), zg) wydawania decyzji, o której mowa w art. 61 ust. 3 ustawy z dnia 5 sierpnia 2015 r. o nadzorze makroostrożnościowym nad systemem finansowym i zarządzaniu kryzysowym w systemie finansowym, zh) wydawania decyzji, o której mowa w art. 48q ust. 3 lub art. 48s ust. 1 ustawy – Prawo bankowe, zi) wydawania decyzji, o której mowa w art. 174 ust. 3a ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji;
     - **a)** wydawania i uchylania zezwolenia na utworzenie banku,
     - **b)** wydawania zezwolenia na utworzenie za granicą banku przez bank krajowy,
     - **c)** wydawania zezwolenia na utworzenie oddziału banku krajowego za granicą,
-    - **d)** wydawania i uchylania zezwolenia na utworzenie oddziału banku zagranicznego,
+    - **d)** wydawania i uchylania zezwolenia na utworzenie [oddziału banku zagranicznego] <oddziału z państwa trzeciego>,
     - **e)** wydawania decyzji, o których mowa w art. 25h oraz art. 25n ust. 5a i 5d ustawy – Prawo bankowe,
     - **f)** (uchylona)
     - **g)** (uchylona)
     - **h)** (uchylona)
     - **i)** wydawania zakazu, o którym mowa w art. 25l ust. 1 i 2 oraz art. 25n ust.
-    - **j)** wydawania zgody na powołanie dwóch członków zarządu banku w formie spółki akcyjnej, w tym prezesa,
+    - **j)** wydawania zgody na powołanie członków zarządu, o których mowa w art. 22b ust. 1 ustawy – Prawo bankowe,
     - **k)** wydawania zgody na powołanie dwóch członków zarządu banku państwowego, w tym prezesa,
-    - **l)** wydawania zgody na powołanie prezesa zarządu banku spółdzielczego,
-    - **m)** wydawania zgody na powołanie dyrektora i jednego z zastępców dyrektora oddziału banku zagranicznego,
+    - **l)** (uchylony)
+    - **m)** wydawania zgody na powołanie dyrektora i jednego z zastępców dyrektora [oddziału banku zagranicznego] <oddziału z państwa trzeciego>,
     - **n)** wydawania zezwolenia, o którym mowa w art. 124 ustawy – Prawo bankowe,
     - **o)** wydawania zezwolenia, o którym mowa w art. 124a ustawy – Prawo bankowe, na nabycie przedsiębiorstwa bankowego przez bank,
     - **p)** wystąpienia z wnioskiem o odwołanie prezesa, wiceprezesa lub innego członka zarządu banku, albo zawieszenie w czynnościach członka zarządu banku,
@@ -814,7 +849,86 @@ source: pdf
 
 **Art. 14.** Prezes Rady Ministrów, w drodze zarządzenia, nadaje Urzędowi Komisji statut, w którym określa jego organizację wewnętrzną.
 
-**Art. 15.** Przewodniczący Komisji, jego Zastępcy, członkowie Komisji oraz pracownicy Urzędu Komisji nie mogą być akcjonariuszami lub udziałowcami podmiotów podlegających nadzorowi Komisji, z wyjątkiem posiadania akcji dopuszczonych do obrotu zorganizowanego, w rozumieniu ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi. Nie mogą być również członkami organów tych podmiotów, ani podejmować w nich zatrudnienia na podstawie umowy o pracę, umowy zlecenia, umowy o dzieło, umowy agencyjnej albo na podstawie innej umowy o podobnym charakterze, ani wykonywać innych czynności, które pozostawałyby w sprzeczności z ich obowiązkami albo mogłyby wywołać podejrzenie o stronniczość lub interesowność.
+**Art. 14a.** Przewodniczący Komisji, jego Zastępcy oraz pracownicy Urzędu Komisji:
+
+- **1)** wykonują obowiązki i uprawnienia niezależnie od wpływów politycznych i innych wpływów zewnętrznych;
+- **2)** nie mogą zwracać się o instrukcje do organów administracji rządowej, innego podmiotu publicznego lub prywatnego oraz przyjmować od tych organów i podmiotów instrukcji podczas wykonywania obowiązków i uprawnień;
+- **3)** powstrzymują się od działań, które mogłyby skutkować konfliktem interesów.
+
+**Art. 15.**
+
+1. Przewodniczący Komisji, jego Zastępcy, członkowie Komisji oraz pracownicy Urzędu Komisji nie mogą być członkami organów podmiotów podlegających nadzorowi Komisji ani nie mogą podejmować w nich zatrudnienia na podstawie umowy o pracę, umowy zlecenia, umowy o dzieło, umowy agencyjnej albo innej umowy o podobnym charakterze, ani nie mogą wykonywać innych czynności, które pozostawałyby w sprzeczności z ich obowiązkami albo mogłyby wywołać podejrzenie o stronniczość lub interesowność.
+
+2. Przewodniczący Komisji, jego Zastępcy, członkowie Komisji oraz pracownicy Urzędu Komisji nie mogą:
+
+- **1)** nabywać udziałów w podmiotach nadzorowanych, także przez bezpośrednie lub pośrednie jednostki dominujące lub jednostki zależne w rozumieniu ustawy z dnia 29 września 1994 r. o rachunkowości lub przez podmioty powiązane w rozumieniu art. 11a ust. 1 pkt 4 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych z tymi podmiotami;
+- **2)** dokonywać obrotu instrumentami finansowymi w rozumieniu ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi emitowanymi przez podmioty nadzorowane lub odnoszonymi do nich, także przez bezpośrednie lub pośrednie jednostki dominujące lub jednostki zależne w rozumieniu ustawy z dnia 29 września 1994 r. o rachunkowości lub przez podmioty powiązane w rozumieniu art. 11a ust. 1 pkt 4 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych z tymi podmiotami.
+
+3. Zakaz, o którym mowa w ust. 2, nie dotyczy:
+
+- **1)** instrumentów zarządzanych przez osoby trzecie, pod warunkiem że właściciele tych instrumentów są wykluczeni z uczestnictwa w zarządzaniu portfelem,
+- **2)** tytułów uczestnictwa w instytucjach wspólnego inwestowania, o których mowa w art. 3 pkt 3 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi, i praw uczestnictwa alternatywnych spółek inwestycyjnych – chyba że osoby trzecie, instytucje wspólnego inwestowania i alternatywne spółki inwestycyjne inwestują głównie w instrumenty emitowane przez podmioty nadzorowane lub odnoszone do nich.
+
+4. Zakaz, o którym mowa w ust. 2, nie dotyczy również gromadzenia środków na indywidualnych kontach emerytalnych oraz na indywidualnych kontach zabezpieczenia emerytalnego w rozumieniu ustawy z dnia 20 kwietnia 2004 r. o indywidualnych kontach emerytalnych oraz indywidualnych kontach zabezpieczenia emerytalnego, ustawy z dnia 20 kwietnia 2004 r. o pracowniczych programach emerytalnych oraz ustawy z dnia 7 lipca 2023 r. o ogólnoeuropejskim indywidualnym produkcie emerytalnym, a także uczestnictwa w pracowniczych planach kapitałowych w rozumieniu ustawy z dnia 4 października 2018 r. o pracowniczych planach kapitałowych.
+
+**Art. 15a.**
+
+1. Przewodniczący Komisji i jego Zastępcy nie mogą świadczyć pracy w ramach stosunku pracy lub na podstawie umowy zlecenia, umowy o dzieło, umowy agencyjnej albo innej umowy o podobnym charakterze przez okres:
+
+- **1)** 12 miesięcy od dnia zakończenia świadczenia pracy w Urzędzie Komisji – na rzecz podmiotów, w odniesieniu do których byli bezpośrednio zaangażowani w nadzór lub podejmowanie decyzji, w tym bezpośrednich lub pośrednich jednostek dominujących lub jednostek zależnych w rozumieniu ustawy z dnia 29 września 1994 r. o rachunkowości lub podmiotów powiązanych w rozumieniu art. 11a ust. 1 pkt 4 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych z nimi;
+- **2)** 12 miesięcy od dnia zakończenia świadczenia pracy w Urzędzie Komisji – na rzecz podmiotów świadczących usługi na rzecz któregokolwiek z podmiotów, o których mowa w pkt 1, chyba że Przewodniczącego Komisji lub jego Zastępcę obowiązuje ścisłe wykluczenie z uczestnictwa w świadczeniu tych usług w okresie zakazu świadczenia pracy;
+- **3)** 3 miesięcy od dnia zakończenia świadczenia pracy w Urzędzie Komisji – na rzecz podmiotów prowadzących działalność lobbingową w rozumieniu ustawy z dnia 7 lipca 2005 r. o działalności lobbingowej w procesie stanowienia prawa, podejmowaną wobec Urzędu Komisji w sprawach, za które odpowiadali w okresie pełnienia funkcji Przewodniczącego Komisji lub Zastępcy Przewodniczącego.
+
+2. W okresie obowiązywania zakazu, o którym mowa w ust. 1, Przewodniczącemu Komisji lub Zastępcy Przewodniczącego przysługuje rekompensata w wysokości do 100 % ostatniego miesięcznego wynagrodzenia otrzymanego przed ustaniem pełnienia funkcji za każdy miesiąc obowiązywania tego zakazu.
+
+3. Rekompensata, o której mowa w ust. 2, nie przysługuje za okres, za jaki Przewodniczący Komisji lub Zastępca Przewodniczącego otrzymuje wynagrodzenie za pracę w okresie wypowiedzenia.
+
+4. Urząd Komisji może, na wniosek osoby objętej zakazem, o którym mowa w ust. 1 pkt 1 i 2, skrócić okres obowiązywania tego zakazu, jednak czas obowiązywania tego zakazu nie może być, także w wyniku jego skrócenia, krótszy niż 3 miesiące.
+
+**Art. 15b.**
+
+1. Przewodniczący Komisji, jego Zastępcy oraz pracownicy Urzędu Komisji składają oświadczenie o braku konfliktu interesów.
+
+2. Oświadczenie, o którym mowa w ust. 1, zawiera informacje na temat posiadanych:
+
+- **1)** akcji, udziałów i obligacji,
+- **2)** tytułów uczestnictwa w instytucjach wspólnego inwestowania, o których mowa w art. 3 pkt 3 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi,
+- **3)** praw uczestnictwa alternatywnych spółek inwestycyjnych – w tym o polityce inwestycyjnej hedgingowej lub zakładającej równoczesne lokowanie aktywów zarówno w instrumenty dłużne, jak i w instrumenty kapitałowe lub zakładającej odzwierciedlanie składu uznanego indeksu akcji lub dłużnych papierów wartościowych również z zastosowaniem instrumentów pochodnych, których posiadanie może budzić obawy co do konfliktu interesów.
+
+3. Oświadczenie, o którym mowa w ust. 1, jest składane przed powołaniem na funkcję Przewodniczącego Komisji lub Zastępcy Przewodniczącego lub przed nawiązaniem stosunku pracy w Urzędzie Komisji, a następnie raz w roku, do dnia 31 stycznia.
+
+4. Oświadczenie, o którym mowa w ust. 1:
+
+- **1)** Przewodniczący Komisji składa Prezesowi Rady Ministrów;
+- **2)** Zastępcy Przewodniczącego i pracownicy Urzędu Komisji składają Przewodniczącemu Komisji.
+
+5. Oświadczenie, o którym mowa w ust. 1, składa się pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń.
+
+**Art. 15c.**
+
+1. Przewodniczący Komisji, jego Zastępcy oraz pracownicy Urzędu Komisji są obowiązani do zbycia, w terminie 6 miesięcy od dnia nawiązania stosunku pracy z Urzędem Komisji, posiadanych w momencie powołania lub zatrudnienia udziałów oraz instrumentów finansowych, o których mowa w art. 2 ust. 1 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi, których posiadanie może prowadzić do konfliktu interesów.
+
+2. W przypadku gdy odrębne przepisy lub orzeczenie sądu zakazują zbycia posiadanych udziałów oraz instrumentów finansowych, o których mowa w art. 2 ust. 1 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi, i nie jest możliwe dochowanie terminu, o którym mowa w ust. 1, obowiązek ten jest wykonywany w terminie 30 dni od dnia ustania tego zakazu.
+
+3. W przypadku gdy nie jest możliwe wypełnienie obowiązku, o którym mowa w ust. 1, osoba, o której mowa w ust. 1, niezwłocznie składa pisemne wyjaśnienia wskazujące okoliczności uniemożliwiające wypełnienie tego obowiązku.
+
+4. Wyjaśnienia, o których mowa w ust. 3:
+
+- **1)** Przewodniczący Komisji składa Prezesowi Rady Ministrów;
+- **2)** Zastępcy Przewodniczącego i pracownicy Urzędu Komisji składają Przewodniczącemu Komisji.
+
+5. Przepisy ust. 1–4 stosuje się odpowiednio w przypadku, gdy nabycie udziałów oraz instrumentów finansowych, o których mowa w art. 2 ust. 1 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi, nastąpi w trakcie pełnienia funkcji Przewodniczącego Komisji lub Zastępcy Przewodniczącego lub zatrudnienia w Urzędzie Komisji.
+
+**Art. 15d.** Przewodniczący Komisji, Zastępcy Przewodniczącego, członkowie Komisji oraz pracownicy Urzędu Komisji nie ponoszą odpowiedzialności za szkodę wynikłą ze zgodnego z przepisami prawa działania lub zaniechania, które pozostaje w związku ze sprawowanym przez Komisję nadzorem nad rynkiem finansowym.
+
+**Art. 15e.**
+
+1. Urząd Komisji informuje na piśmie:
+
+- **1)** Przewodniczącego Komisji oraz Zastępców Przewodniczącego o zakazie, o którym mowa w art. 15a ust. 1, i jego skutkach, w terminie 7 dni od dnia powołania na funkcję Przewodniczącego Komisji lub Zastępcy Przewodniczącego;
+- **2)** pracowników Urzędu Komisji o zakazie, o którym mowa w art. 10 ust. 3a, i jego skutkach, przed nawiązaniem stosunku pracy.
+
+2. Przewodniczący Komisji, Zastępcy Przewodniczącego oraz pracownicy Urzędu Komisji potwierdzają w oświadczeniu składanym na piśmie zapoznanie się z informacją, o której mowa w ust. 1.
 
 **Art. 16.**
 
@@ -874,25 +988,27 @@ source: pdf
 
 **Art. 17ca.**
 
-1. Przewodniczący Komisji przekazuje Szefowi Agencji Bezpieczeństwa Wewnętrznego, Szefowi Centralnego Biura Antykorupcyjnego, Szefowi Krajowej Administracji Skarbowej, Generalnemu Inspektorowi Informacji Finansowej, Komendantowi Głównemu Policji, Komendantowi Głównemu Straży Granicznej, Prezesowi Urzędu Ochrony Konkurencji i Konsumentów, Prezesowi Urzędu Komunikacji Elektronicznej, Ministrowi Sprawiedliwości, Prokuratorowi Generalnemu oraz Prokuratorowi Krajowemu dokumenty i informacje, w tym chronione na podstawie odrębnych ustaw, w zakresie niezbędnym do realizacji ustawowych zadań Agencji Bezpieczeństwa Wewnętrznego, Centralnego Biura Antykorupcyjnego, Krajowej Administracji Skarbowej, Generalnego Inspektora Informacji Finansowej, Policji, Straży Granicznej, Prezesa Urzędu Ochrony Konkurencji i Konsumentów, Prezesa Urzędu Komunikacji Elektronicznej, Ministra Sprawiedliwości oraz Prokuratury.
+1. Przewodniczący Komisji przekazuje Szefowi Agencji Bezpieczeństwa Wewnętrznego, Szefowi Służby Kontrwywiadu Wojskowego, Szefowi Służby Wywiadu Wojskowego, Szefowi Centralnego Biura Antykorupcyjnego, Szefowi Krajowej Administracji Skarbowej, Generalnemu Inspektorowi Informacji Finansowej, Komendantowi Głównemu Policji, Komendantowi Głównemu Straży Granicznej, Prezesowi Urzędu Ochrony Konkurencji i Konsumentów, Prezesowi Urzędu Komunikacji Elektronicznej, Ministrowi Sprawiedliwości, Prokuratorowi Generalnemu oraz Prokuratorowi Krajowemu dokumenty i informacje, w tym chronione na podstawie odrębnych ustaw, w zakresie niezbędnym do realizacji ustawowych zadań Agencji Bezpieczeństwa Wewnętrznego, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Krajowej Administracji Skarbowej, Generalnego Inspektora Informacji Finansowej, Policji, Straży Granicznej, Prezesa Urzędu Ochrony Konkurencji i Konsumentów, Prezesa Urzędu Komunikacji Elektronicznej, Ministra Sprawiedliwości oraz prokuratury.
 
-2. Szef Agencji Bezpieczeństwa Wewnętrznego, Szef Centralnego Biura Antykorupcyjnego, Szef Krajowej Administracji Skarbowej, Generalny Inspektor Informacji Finansowej, Komendant Główny Policji, Komendant Główny Straży Granicznej, Prezes Urzędu Ochrony Konkurencji i Konsumentów, Prezes Urzędu Komunikacji Elektronicznej, Minister Sprawiedliwości, Prokurator Generalny oraz Prokurator Krajowy przekazują Przewodniczącemu Komisji dokumenty i informacje, w tym chronione na podstawie odrębnych ustaw, w zakresie niezbędnym do realizacji ustawowych zadań Komisji.
+2. Szef Agencji Bezpieczeństwa Wewnętrznego, Szef Służby Kontrwywiadu Wojskowego, Szef Służby Wywiadu Wojskowego, Szef Centralnego Biura Antykorupcyjnego, Szef Krajowej Administracji Skarbowej, Generalny Inspektor Informacji Finansowej, Komendant Główny Policji, Komendant Główny Straży Granicznej, Prezes Urzędu Ochrony Konkurencji i Konsumentów, Prezes Urzędu Komunikacji Elektronicznej, Minister Sprawiedliwości, Prokurator Generalny oraz Prokurator Krajowy przekazują Przewodniczącemu Komisji dokumenty i informacje, w tym chronione na podstawie odrębnych ustaw, w zakresie niezbędnym do realizacji ustawowych zadań Komisji.
 
-2a. Informacje przekazywane przez Szefa Agencji Bezpieczeństwa Wewnętrznego zgodnie z ust. 2 nie obejmują informacji, o których mowa w art. 39 ust. 3 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (Dz. U. z 2024 r. poz. 812, 1222, 1562, 1684 i 1871 oraz z 2025 r. poz. 179).
+2a. Informacje przekazywane przez Szefa Agencji Bezpieczeństwa Wewnętrznego zgodnie z ust. 2 nie obejmują informacji, o których mowa w art. 39 ust. 3 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (Dz. U. z 2025 r. poz. 902 i 1366 oraz z 2026 r. poz. 26 i 815).
 
 2b. Prokurator Generalny i Prokurator Krajowy nie przekazują dokumentów i informacji, o których mowa w ust. 2, jeżeli mogłoby to zagrażać dobru postępowania karnego.
+
+2c. Informacje przekazywane przez Szefa Służby Kontrwywiadu Wojskowego zgodnie z ust. 2 nie obejmują informacji, o których mowa w art. 43 ust. 3 ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego (Dz. U. z 2026 r. poz. 157).
 
 3. W celu określenia zasad współpracy oraz przekazywania dokumentów i informacji, w zakresie określonym w ust. 1 i 2, zawierane są odpowiednie porozumienia.
 
 **Art. 17caa.**
 
-1. Przewodniczący Komisji i minister właściwy do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa mogą przekazywać sobie dokumenty i informacje, w tym chronione na podstawie odrębnych ustaw, dotyczące działalności zawodowej wykonywanej przez rzeczoznawców majątkowych w zakresie niezbędnym do realizacji ustawowych zadań Komisji lub zadań ministra właściwego do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa określonych w ustawie z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2024 r. poz. 1145, 1222, 1717 i 1881).
+1. Przewodniczący Komisji i minister właściwy do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa mogą przekazywać sobie dokumenty i informacje, w tym chronione na podstawie odrębnych ustaw, dotyczące działalności zawodowej wykonywanej przez rzeczoznawców majątkowych w zakresie niezbędnym do realizacji ustawowych zadań Komisji lub zadań ministra właściwego do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa określonych w ustawie z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2026 r. poz. 399 i 875).
 
 2. Dokumenty i informacje, o których mowa w ust. 1, otrzymane od Przewodniczącego Komisji, minister właściwy do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa może przekazywać Komisji Odpowiedzialności Zawodowej, o której mowa w przepisach ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami.
 
 3. W celu określenia zasad współpracy oraz przekazywania dokumentów i informacji, w zakresie określonym w ust. 1 i 2, mogą zostać zawarte odpowiednie porozumienia.
 
-**Art. 17cb.** Przewodniczący Komisji przekazuje Prezesowi Prokuratorii Generalnej Rzeczypospolitej Polskiej niezbędne informacje i dokumenty w celu realizacji zastępstwa, o którym mowa w ustawie z dnia 15 grudnia 2016 r. o Prokuratorii Generalnej Rzeczypospolitej Polskiej (Dz. U. z 2024 r. poz. 1192).
+**Art. 17cb.** Przewodniczący Komisji przekazuje Prezesowi Prokuratorii Generalnej Rzeczypospolitej Polskiej niezbędne informacje i dokumenty w celu realizacji zastępstwa, o którym mowa w ustawie z dnia 15 grudnia 2016 r. o Prokuratorii Generalnej Rzeczypospolitej Polskiej (Dz. U. z 2024 r. poz. 1192, z 2025 r. poz. 1172 oraz z 2026 r. poz. 370).
 
 **Art. 17cc.**
 
@@ -925,7 +1041,7 @@ source: pdf
 
 2. Komisja współpracuje z Agencją do spraw Współpracy Organów Regulacji Energetyki, z organem właściwym do spraw regulacji gospodarki paliwami i energią oraz organem właściwym w sprawach ochrony konkurencji i konsumentów, w zakresie niezbędnym do wykonywania obowiązków wynikających z rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1227/2011 z dnia 25 października 2011 r. w sprawie integralności i przejrzystości hurtowego rynku energii.
 
-3. Komisja współpracuje z ministrem właściwym do spraw klimatu i Krajowym ośrodkiem bilansowania i zarządzania emisjami, o którym mowa w art. 3 ust. 1 ustawy z dnia 17 lipca 2009 r. o systemie zarządzania emisjami gazów cieplarnianych i innych substancji (Dz. U. z 2022 r. poz. 673 oraz z 2024 r. poz. 834 i 1940) – w zakresie administrowania systemem handlu uprawnieniami do emisji gazów cieplarnianych.
+3. Komisja współpracuje z ministrem właściwym do spraw klimatu i Krajowym ośrodkiem bilansowania i zarządzania emisjami, o którym mowa w art. 3 ust. 1 ustawy z dnia 17 lipca 2009 r. o systemie zarządzania emisjami gazów cieplarnianych i innych substancji (Dz. U. z 2026 r. poz. 526) – w zakresie administrowania systemem handlu uprawnieniami do emisji gazów cieplarnianych.
 
 **Art. 17e.**
 
@@ -945,7 +1061,13 @@ source: pdf
 
 4. Komisja udostępnia podmiotom określonym w ust. 1 posiadane informacje lub dokumenty, pochodzące od właściwych organów nadzoru nad rynkiem finansowym lub od jednostek analityki finansowej z państw członkowskich Unii Europejskiej lub państw członkowskich Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stron umowy o Europejskim Obszarze Gospodarczym, wyłącznie za zgodą podmiotu, od którego informacje pochodzą, i wyłącznie do celu, na który ten podmiot wyraził zgodę.
 
-**Art. 17g.** W celu określenia zasad współpracy oraz wymiany dokumentów i informacji z Komisją Europejską, Europejskim Bankiem Centralnym, Europejskim Urzędem Nadzoru Bankowego, Europejskim Urzędem Nadzoru Ubezpieczeń i Pracowniczych Programów Emerytalnych, Europejskim Urzędem Nadzoru Giełd i Papierów Wartościowych, Europejską Radą ds. Ryzyka Systemowego, Europejskim Systemem Banków Centralnych, właściwymi organami nadzoru nad rynkiem finansowym oraz jednostkami analityki finansowej Komisja może zawierać odpowiednie porozumienia.
+**Art. 17g.**
+
+1. W celu określenia zasad współpracy oraz wymiany dokumentów i informacji z Komisją Europejską, Europejskim Bankiem Centralnym, Europejskim Urzędem Nadzoru Bankowego, Europejskim Urzędem Nadzoru Ubezpieczeń i Pracowniczych Programów Emerytalnych, Europejskim Urzędem Nadzoru Giełd i Papierów Wartościowych, Europejską Radą ds. Ryzyka Systemowego, Europejskim Systemem Banków Centralnych, właściwymi organami nadzoru nad rynkiem finansowym oraz jednostkami analityki finansowej Komisja może zawierać odpowiednie porozumienia.
+
+2. Komisja zawiera porozumienia z właściwymi organami nadzoru nad rynkiem finansowym w celu zapewnienia odpowiedniego wykonywania nałożonych na podmioty środków nadzorczych oraz koordynacji działań w tym zakresie w celu uniknięcia zbiegu i nakładania się sankcji i środków nadzorczych stosowanych w sprawach transgranicznych.
+
+**Art. 17h.** Komisja współpracuje z Komisją Rozwoju i Bezpieczeństwa Sztucznej Inteligencji. Komisja oraz Komisja Rozwoju i Bezpieczeństwa Sztucznej Inteligencji dokonują wzajemnej wymiany informacji lub dokumentów, w tym informacji chronionych na podstawie odrębnych ustaw, w zakresie niezbędnym do wykonywania ich ustawowo określonych zadań.
 
 **Art. 18.**
 
@@ -1016,7 +1138,7 @@ source: pdf
 1. W pierwszym wezwaniu do złożenia:
 
 - **1)** wyjaśnień, o których mowa w art. 18a ust. 3, upoważniony pracownik poucza składającego wyjaśnienia o przysługujących mu prawach i obowiązkach oraz skutkach prawnych utrudniania lub udaremniania postępowania;
-- **2)** oświadczeń, o których mowa w art. 18a ust. 3, upoważniony pracownik poucza składającego to oświadczenie o prawach i obowiązkach, w tym prawie odmowy złożenia oświadczenia w przypadkach, o których mowa w art. 83 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego, skutkach prawnych utrudniania lub udaremniania postępowania oraz o odpowiedzialności karnej na podstawie art. 233 § 1 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383).
+- **2)** oświadczeń, o których mowa w art. 18a ust. 3, upoważniony pracownik poucza składającego to oświadczenie o prawach i obowiązkach, w tym prawie odmowy złożenia oświadczenia w przypadkach, o których mowa w art. 83 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego, skutkach prawnych utrudniania lub udaremniania postępowania oraz o odpowiedzialności karnej na podstawie art. 233 § 1 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383, 1818 i 1872).
 
 2. Do wezwania, o którym mowa w ust. 1, dołącza się kopię upoważnienia, o którym mowa w art. 18c.
 
@@ -1044,7 +1166,7 @@ source: pdf
 
 1. W toku postępowania Przewodniczący Komisji lub Zastępca Przewodniczącego Komisji może wydać postanowienie o zajęciu dokumentu lub innego nośnika informacji niezbędnego dla dalszego postępowania.
 
-2. Osobę, w której dyspozycji pozostaje dokument lub inny nośnik informacji podlegający zajęciu, wzywa się do jego dobrowolnego wydania, a w razie niewydania upoważniony pracownik może zwrócić się do organu Policji o pomoc. Przepisy art. 46 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2025 r. poz. 132) stosuje się odpowiednio.
+2. Osobę, w której dyspozycji pozostaje dokument lub inny nośnik informacji podlegający zajęciu, wzywa się do jego dobrowolnego wydania, a w razie niewydania upoważniony pracownik może zwrócić się do organu Policji o pomoc. Przepisy art. 46 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2026 r. poz. 268, 516 i 739) stosuje się odpowiednio.
 
 3. Zajęte dokumenty lub inne nośniki informacji, po sporządzeniu ich spisu i opisu oraz protokołu zajęcia, upoważniony pracownik zabezpiecza przed zniszczeniem lub zniekształceniem.
 
@@ -1056,7 +1178,7 @@ source: pdf
 
 **Art. 18h.**
 
-1. W granicach koniecznych do sprawdzenia, czy zachodzi uzasadnione podejrzenie popełnienia przestępstwa określonego w ustawach, o których mowa w art. 1 ust. 2, lub do wszczęcia postępowania administracyjnego w sprawie naruszenia przepisów prawa w zakresie podlegającym nadzorowi Komisji, Przewodniczący Komisji może zażądać od Szefa Krajowej Administracji Skarbowej udostępnienia określonych informacji stanowiących tajemnicę skarbową w rozumieniu działu VII ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111).
+1. W granicach koniecznych do sprawdzenia, czy zachodzi uzasadnione podejrzenie popełnienia przestępstwa określonego w ustawach, o których mowa w art. 1 ust. 2, lub do wszczęcia postępowania administracyjnego w sprawie naruszenia przepisów prawa w zakresie podlegającym nadzorowi Komisji, Przewodniczący Komisji może zażądać od Szefa Krajowej Administracji Skarbowej udostępnienia określonych informacji stanowiących tajemnicę skarbową w rozumieniu działu VII ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622, 825, 846 i 875).
 
 2. Przekazanie informacji zgodnie z ust. 1 nie stanowi naruszenia obowiązku zachowania tajemnicy skarbowej.
 
@@ -1101,7 +1223,7 @@ source: pdf
 - **1)** usunięcia w określonym terminie dających się usunąć skutków naruszenia objętego danym postępowaniem;
 - **2)** naprawienia w określonym terminie, w całości albo części, szkód wyrządzonych w wyniku naruszenia objętego danym postępowaniem, w tym także w przypadkach, gdy szkoda ujawni się w przyszłości.
 
-6. W ramach zawieranego układu Komisja może obniżyć wysokość kary pieniężnej nie mniej niż o 20 % i nie więcej niż o 90 %, a w przypadku, o którym mowa w art. 18z – nie mniej niż o 30 % i nie więcej niż o 90 %, w stosunku do kary pieniężnej, która zostałaby nałożona bez zawarcia układu, lub złagodzić dolegliwość innej sankcji.
+6. W ramach zawieranego układu Komisja może obniżyć wysokość kary pieniężnej niemniej niż o 20 % i niewięcej niż o 90 %, a w przypadku, o którym mowa w art. 18z – niemniej niż o 30 % i niewięcej niż o 90 %, w stosunku do kary pieniężnej, która zostałaby nałożona bez zawarcia układu, lub złagodzić dolegliwość innej sankcji.
 
 7. W przypadku gdy przepis prawa przewiduje za dane naruszenie możliwość jednoczesnego nałożenia kary pieniężnej i cofnięcia zezwolenia, nałożenia zakazu albo zastosowania innej sankcji, złagodzenie sankcji może polegać na odstąpieniu od cofnięcia zezwolenia, nałożenia zakazu albo zastosowania innej sankcji i nałożeniu wyłącznie kary pieniężnej, w wysokości obniżonej zgodnie z ust. 6, albo bez obniżenia jej wysokości.
 
@@ -1117,7 +1239,7 @@ source: pdf
 
 **Art. 18l.**
 
-1. W postanowieniu, o którym mowa w art. 18k ust. 1, Komisja wyznacza termin na zawarcie układu nie dłuższy niż 3 miesiące. W uzasadnionych przypadkach Komisja może, w drodze postanowienia, przedłużyć termin na zawarcie układu o dodatkowy okres, nie dłuższy jednak niż 3 miesiące.
+1. W postanowieniu, o którym mowa w art. 18k ust. 1, Komisja wyznacza termin na zawarcie układu niedłuższy niż 3 miesiące. W uzasadnionych przypadkach Komisja może, w drodze postanowienia, przedłużyć termin na zawarcie układu o dodatkowy okres, niedłuższy jednak niż 3 miesiące.
 
 2. Podmiot układający się w terminie 14 dni od dnia doręczenia postanowienia, o którym mowa w art. 18k ust. 1, składa Komisji oświadczenie o woli zawarcia układu.
 
@@ -1141,13 +1263,13 @@ source: pdf
 
 2. W przypadku gdy podmiot układający się podjął zobowiązanie, o którym mowa w art. 18k ust. 5, w projekcie układu zamieszcza się również treść tego zobowiązania, wskazując zakres działań, jakie zamierza podjąć, sposób oraz czas ich wykonania, a także sposób zabezpieczenia ich finansowania, o których mowa w art. 18m ust. 3 zdanie pierwsze.
 
-3. W postanowieniu, o którym mowa w ust. 1, Komisja wyznacza termin nie krótszy niż 14 dni na przyjęcie układu. Bieg terminu wyznaczonego zgodnie z art. 18l ust. 1 ulega zawieszeniu do końca terminu, o którym mowa w zdaniu pierwszym.
+3. W postanowieniu, o którym mowa w ust. 1, Komisja wyznacza termin niekrótszy niż 14 dni na przyjęcie układu. Bieg terminu wyznaczonego zgodnie z art. 18l ust. 1 ulega zawieszeniu do końca terminu, o którym mowa w zdaniu pierwszym.
 
 4. Postanowienie, o którym mowa w ust. 1, zawiera pouczenie o sposobie i skutkach przyjęcia układu, w szczególności o skutku wynikającym z art. 18o ust. 4, oraz o skutku niezłożenia oświadczenia, o którym mowa w art. 18o ust. 1, w wyznaczonym terminie.
 
 **Art. 18o.**
 
-1. Zawarcie układu następuje w wyniku złożenia przez podmiot układający się oświadczenia o następującej treści: „Oświadczam, że przyjmuję w całości i bez zastrzeżeń układ w sprawie warunków nadzwyczajnego złagodzenia sankcji zgodnie z postanowieniem Komisji Nadzoru Finansowego z dnia ..................... r. wydanym na podstawie art. 18n ust. 1 ustawy z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym (Dz. U. z 2025 r. poz. 000).”.
+1. Zawarcie układu następuje w wyniku złożenia przez podmiot układający się oświadczenia o następującej treści: „Oświadczam, że przyjmuję w całości i bez zastrzeżeń układ w sprawie warunków nadzwyczajnego złagodzenia sankcji zgodnie z postanowieniem Komisji Nadzoru Finansowego z dnia ..................... r. wydanym na podstawie art. 18n ust. 1 ustawy z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym (Dz. U. z 2026 r. poz. 000).”.
 
 2. Złożenie oświadczenia o przyjęciu układu o innej treści niż określona w ust. 1, jest bezskuteczne.
 
@@ -1181,7 +1303,7 @@ source: pdf
 
 **Art. 18t.**
 
-1. Podmiot, który zawarł układ, jest obowiązany do informowania Komisji, nie rzadziej niż raz na 3 miesiące, o wywiązywaniu się ze zobowiązań podjętych w ramach układu.
+1. Podmiot, który zawarł układ, jest obowiązany do informowania Komisji, nierzadziej niż raz na 3 miesiące, o wywiązywaniu się ze zobowiązań podjętych w ramach układu.
 
 2. Na żądanie Komisji podmiot, który zawarł układ, przedstawia harmonogram wywiązywania się ze zobowiązań podjętych w ramach układu.
 
@@ -1287,9 +1409,9 @@ source: pdf
 
 1. Jeżeli na podstawie informacji zgromadzonych w toku kontroli Komisja uzna, że mogło dojść do naruszenia przez kontrolowany podmiot finansowy przepisów rozporządzenia 2022/2554, przepisów aktów delegowanych wydanych na podstawie art. 15, art. 16 ust. 3, art. 18 ust. 3, art. 20 lit. a, art. 26 ust. 11, art. 28 ust. 10, art. 30 ust. 5 oraz art. 41 ust. 1 lit. d rozporządzenia 2022/2554 lub przepisów aktów wykonawczych wydanych na podstawie art. 20 lit. b oraz art. 28 ust. 9 rozporządzenia 2022/2554, lub zidentyfikuje inne nieprawidłowości dotyczące zarządzania przez kontrolowany podmiot finansowy ryzykiem związanym z ICT, przekazuje temu podmiotowi zalecenia pokontrolne dotyczące usunięcia nieprawidłowości.
 
-2. Kontrolowany podmiot finansowy w wyznaczonym terminie, nie krótszym niż 21 dni, informuje Komisję o sposobie wykonania zaleceń pokontrolnych.
+2. Kontrolowany podmiot finansowy w wyznaczonym terminie, niekrótszym niż 21 dni, informuje Komisję o sposobie wykonania zaleceń pokontrolnych.
 
-**Art. 18zf.** W postępowaniu wyjaśniającym, o którym mowa w art. 18a, prowadzonym w celu ustalenia, czy istnieją podstawy do wszczęcia postępowania administracyjnego w sprawie naruszenia przepisów art. 5–10, art. 11 ust. 1–10, art. 12–14, art. 16 ust. 1 i 2, art. 17, art. 18 ust. 1 i 2, art. 19 ust. 1–5, art. 23–25, art. 26 ust. 1–8, art. 27, art. 28 ust. 1–8, art. 29, art. 30 ust. 1–3, art. 31 ust. 12, art. 42 oraz art. 45 ust. 3 rozporządzenia 2022/2554, przepisów aktów delegowanych wydanych na podstawie art. 15, art. 16 ust. 3, art. 18 ust. 3, art. 20 lit. a, art. 26 ust. 11, art. 28 ust. 10, art. 30 ust. 5 oraz art. 41 ust. 1 lit. d rozporządzenia 2022/2554 lub przepisów aktów wykonawczych wydanych na podstawie art. 20 lit. b oraz art. 28 ust. 9 rozporządzenia 2022/2554, Przewodniczący Komisji może zażądać od dostawcy usług telekomunikacyjnych udostępnienia informacji stanowiących tajemnicę komunikacji elektronicznej w rozumieniu art. 386 ust. 1 ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej (Dz. U. poz. 1221 oraz z 2025 r. poz. 637 i 820), przechowywanych przez dostawcę usług telekomunikacyjnych, dotyczących podmiotu dokonującego czynności faktycznych lub prawnych mających związek z wyjaśnianymi okolicznościami, w tym danych abonenta pozwalających na jego identyfikację, czasu ich dokonania i innych informacji związanych z połączeniem lub przekazem, niestanowiących treści komunikatu elektronicznego.
+**Art. 18zf.** W postępowaniu wyjaśniającym, o którym mowa w art. 18a, prowadzonym w celu ustalenia, czy istnieją podstawy do wszczęcia postępowania administracyjnego w sprawie naruszenia przepisów art. 5–10, art. 11 ust. 1–10, art. 12–14, art. 16 ust. 1 i 2, art. 17, art. 18 ust. 1 i 2, art. 19 ust. 1–5, art. 23–25, art. 26 ust. 1–8, art. 27, art. 28 ust. 1–8, art. 29, art. 30 ust. 1–3, art. 31 ust. 12, art. 42 oraz art. 45 ust. 3 rozporządzenia 2022/2554, przepisów aktów delegowanych wydanych na podstawie art. 15, art. 16 ust. 3, art. 18 ust. 3, art. 20 lit. a, art. 26 ust. 11, art. 28 ust. 10, art. 30 ust. 5 oraz art. 41 ust. 1 lit. d rozporządzenia 2022/2554 lub przepisów aktów wykonawczych wydanych na podstawie art. 20 lit. b oraz art. 28 ust. 9 rozporządzenia 2022/2554, Przewodniczący Komisji może zażądać od dostawcy usług telekomunikacyjnych udostępnienia informacji stanowiących tajemnicę komunikacji elektronicznej w rozumieniu art. 386 ust. 1 ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej (Dz. U. poz. 1221, z 2025 r. poz. 637 i 820 oraz z 2026 r. poz. 252 i 815), przechowywanych przez dostawcę usług telekomunikacyjnych, dotyczących podmiotu dokonującego czynności faktycznych lub prawnych mających związek z wyjaśnianymi okolicznościami, w tym danych abonenta pozwalających na jego identyfikację, czasu ich dokonania i innych informacji związanych z połączeniem lub przekazem, niestanowiących treści komunikatu elektronicznego.
 
 **Art. 18zg.**
 
@@ -1325,7 +1447,7 @@ source: pdf
 1. Podmioty finansowe przekazują Komisji informacje, o których mowa w:
 
 - **1)** art. 28 ust. 3 akapit trzeci rozporządzenia 2022/2554, w terminie określonym w decyzjach Europejskiego Urzędu Nadzoru Bankowego, Europejskiego Urzędu Nadzoru Ubezpieczeń i Pracowniczych Programów Emerytalnych oraz Europejskiego Urzędu Nadzoru Giełd i Papierów Wartościowych;
-- **2)** art. 28 ust. 3 akapit piąty rozporządzenia 2022/2554, niezwłocznie, nie później niż w terminie 14 dni przed dniem związania się postanowieniami umownymi albo od dnia, w którym dana funkcja stała się krytyczna lub istotna.
+- **2)** art. 28 ust. 3 akapit piąty rozporządzenia 2022/2554, niezwłocznie, niepóźniej niż w terminie 14 dni przed dniem związania się postanowieniami umownymi albo od dnia, w którym dana funkcja stała się krytyczna lub istotna.
 
 2. Centralne depozyty papierów wartościowych w rozumieniu art. 3 pkt 21a ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi przekazują Komisji kopie wyników testów ciągłości działania w zakresie ICT lub podobnych testów zgodnie z art. 11 ust. 9 rozporządzenia 2022/2554.
 
@@ -1380,7 +1502,7 @@ source: pdf
 1. W przypadku naruszenia obowiązku, o którym mowa w przepisach art. 5–10, art. 11 ust. 1–10, art. 12–14, art. 16 ust. 1 i 2, art. 17, art. 18 ust. 1 i 2, art. 19 ust. 1–5, art. 23–25, art. 26 ust. 1–8, art. 27, art. 28 ust. 1–8, art. 29, art. 30 ust. 1–3, art. 31 ust. 12, art. 42 oraz art. 45 ust. 3 rozporządzenia 2022/2554, przepisach aktów delegowanych wydanych na podstawie art. 15, art. 16 ust. 3, art. 18 ust. 3, art. 20 lit. a, art. 26 ust. 11, art. 28 ust. 10, art. 30 ust. 5 oraz art. 41 ust. 1 lit. d rozporządzenia 2022/2554 lub przepisach aktów wykonawczych wydanych na podstawie art. 20 lit. b oraz art. 28 ust. 9 rozporządzenia 2022/2554, Komisja może, w drodze decyzji:
 
 - **1)** nakazać osobie fizycznej, osobie prawnej lub jednostce organizacyjnej nieposiadającej osobowości prawnej zaprzestanie danego zachowania oraz powstrzymanie się od takiego zachowania w przyszłości;
-- **2)** zakazać osobie odpowiedzialnej za to naruszenie pełnienia funkcji członka zarządu lub rady nadzorczej albo innej funkcji kierowniczej podmiotu finansowego przez okres nie krótszy niż miesiąc i nie dłuższy niż rok;
+- **2)** zakazać osobie odpowiedzialnej za to naruszenie pełnienia funkcji członka zarządu lub rady nadzorczej albo innej funkcji kierowniczej podmiotu finansowego przez okres niekrótszy niż miesiąc i niedłuższy niż rok;
 - **3)** nałożyć karę pieniężną do wysokości nieprzekraczającej:
     - **a)** w przypadku osoby prawnej lub jednostki organizacyjnej nieposiadającej osobowości prawnej: – kwoty 20 869 500 zł lub 10 % całkowitego rocznego przychodu, a w przypadku zakładu ubezpieczeń lub zakładu reasekuracji – 10 % składki przypisanej brutto, wykazanych w ostatnim sprawozdaniu finansowym za rok obrotowy, zatwierdzonym przez organ zatwierdzający, albo – dwukrotności kwoty korzyści uzyskanych lub strat unikniętych w wyniku tego naruszenia – w przypadku gdy jest możliwe ich ustalenie,
     - **b)** w przypadku osoby fizycznej odpowiedzialnej za to naruszenie, która w tym okresie pełniła obowiązki członka zarządu albo innego organu zarządzającego tego podmiotu finansowego – kwoty 3 042 410 zł,
@@ -1478,11 +1600,11 @@ source: pdf
 
 1. W przypadku naruszenia lub uzasadnionego podejrzenia naruszenia przez podmiot, o którym mowa w art. 18zq ust. 1 pkt 1, obowiązków, o których mowa w przepisach tytułu II rozdziału 2 rozporządzenia 2023/2631, podmiot, o którym mowa w art. 18zq ust. 1 pkt 2, obowiązków, o których mowa w art. 14 ust. 1, art. 15, art. 18 lub art. 19 rozporządzenia 2023/2631, lub podmiot, o którym mowa w art. 18zq ust. 1 pkt 3, obowiązków, o których mowa w przepisach tytułu II rozdziału 2, art. 18 lub art. 19 rozporządzenia 2023/2631, Komisja może, w drodze decyzji:
 
-- **1)** nakazać podmiotowi, o którym mowa w art. 18zq ust. 1 pkt 1 albo 2, oferującemu, o którym mowa w art. 2 lit. i rozporządzenia 2017/1129, podmiotowi, o którym mowa w art. 11a ust. 2 ustawy z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych, lub innemu podmiotowi działającemu w ich imieniu lub na ich zlecenie wstrzymanie rozpoczęcia prowadzenia reklamy europejskich zielonych obligacji lub przerwanie jej prowadzenia na okres nie dłuższy niż 10 dni roboczych, wskazując nieprawidłowości, które należy usunąć w tym okresie, lub
+- **1)** nakazać podmiotowi, o którym mowa w art. 18zq ust. 1 pkt 1 albo 2, oferującemu, o którym mowa w art. 2 lit. i rozporządzenia 2017/1129, podmiotowi, o którym mowa w art. 11a ust. 2 ustawy z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych, lub innemu podmiotowi działającemu w ich imieniu lub na ich zlecenie wstrzymanie rozpoczęcia prowadzenia reklamy europejskich zielonych obligacji lub przerwanie jej prowadzenia na okres niedłuższy niż 10 dni roboczych, wskazując nieprawidłowości, które należy usunąć w tym okresie, lub
 - **2)** zakazać podmiotowi, o którym mowa w art. 18zq ust. 1 pkt 1 albo 2, oferującemu, o którym mowa w art. 2 lit. i rozporządzenia 2017/1129, podmiotowi, o którym mowa w art. 11a ust. 2 ustawy z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych, lub innemu podmiotowi działającemu w ich imieniu lub na ich zlecenie rozpoczęcia prowadzenia reklamy europejskich zielonych obligacji lub nakazać przerwanie jej prowadzenia, lub
-- **3)** nakazać podmiotowi, o którym mowa w art. 18zq ust. 1 pkt 1 albo 2, oferującemu, o którym mowa w art. 2 lit. i rozporządzenia 2017/1129, lub innemu podmiotowi uczestniczącemu w ofercie, subskrypcji lub sprzedaży w imieniu lub na zlecenie podmiotu, o którym mowa w art. 18zq ust. 1 pkt 1 albo 2, lub oferującego, o którym mowa w art. 2 lit. i rozporządzenia 2017/1129, wstrzymanie rozpoczęcia oferty publicznej, subskrypcji lub sprzedaży europejskich zielonych obligacji albo przerwanie ich przebiegu na okres nie dłuższy niż 10 dni roboczych, wskazując nieprawidłowości, które należy usunąć w tym okresie, lub
+- **3)** nakazać podmiotowi, o którym mowa w art. 18zq ust. 1 pkt 1 albo 2, oferującemu, o którym mowa w art. 2 lit. i rozporządzenia 2017/1129, lub innemu podmiotowi uczestniczącemu w ofercie, subskrypcji lub sprzedaży w imieniu lub na zlecenie podmiotu, o którym mowa w art. 18zq ust. 1 pkt 1 albo 2, lub oferującego, o którym mowa w art. 2 lit. i rozporządzenia 2017/1129, wstrzymanie rozpoczęcia oferty publicznej, subskrypcji lub sprzedaży europejskich zielonych obligacji albo przerwanie ich przebiegu na okres niedłuższy niż 10 dni roboczych, wskazując nieprawidłowości, które należy usunąć w tym okresie, lub
 - **4)** zakazać podmiotowi, o którym mowa w art. 18zq ust. 1 pkt 1 albo 2, oferującemu, o którym mowa w art. 2 lit. i rozporządzenia 2017/1129, lub innemu podmiotowi uczestniczącemu w ofercie, subskrypcji lub sprzedaży w imieniu lub na zlecenie podmiotu, o którym mowa w art. 18zq ust. 1 pkt 1 albo 2, lub oferującego, o którym mowa w art. 2 lit. i rozporządzenia 2017/1129, rozpoczęcia oferty publicznej, subskrypcji lub sprzedaży europejskich zielonych obligacji albo dalszego ich prowadzenia, lub
-- **5)** nakazać podmiotowi, o którym mowa w art. 18zq ust. 1 pkt 1 albo 2, podmiotowi, o którym mowa w art. 11a ust. 2 ustawy z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych, lub podmiotowi występującemu w ich imieniu lub na ich zlecenie wstrzymanie ubiegania się o dopuszczenie lub wprowadzenie europejskich zielonych obligacji do obrotu na rynku regulowanym na okres nie dłuższy niż 10 dni roboczych, wskazując nieprawidłowości, które należy usunąć w tym okresie, lub
+- **5)** nakazać podmiotowi, o którym mowa w art. 18zq ust. 1 pkt 1 albo 2, podmiotowi, o którym mowa w art. 11a ust. 2 ustawy z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych, lub podmiotowi występującemu w ich imieniu lub na ich zlecenie wstrzymanie ubiegania się o dopuszczenie lub wprowadzenie europejskich zielonych obligacji do obrotu na rynku regulowanym na okres niedłuższy niż 10 dni roboczych, wskazując nieprawidłowości, które należy usunąć w tym okresie, lub
 - **6)** zakazać podmiotowi, o którym mowa w art. 18zq ust. 1 pkt 1 albo 2, podmiotowi, o którym mowa w art. 11a ust. 2 ustawy z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych, lub podmiotowi występującemu w ich imieniu lub na ich zlecenie ubiegania się o dopuszczenie lub wprowadzenie europejskich zielonych obligacji do obrotu na rynku regulowanym.
 
 2. Przed wydaniem decyzji, o której mowa w ust. 1, Komisja może zalecić na piśmie utrwalonym w postaci papierowej albo elektronicznej zaprzestanie naruszania obowiązków wynikających z przepisów tytułu II rozdziału 2 oraz art. 18 i art. 19 rozporządzenia 2023/2631.
@@ -1579,7 +1701,7 @@ source: pdf
 - **1)** naruszyć stabilność systemu finansowego lub
 - **2)** wyrządzić niewspółmierną i znaczącą szkodę podmiotom, które dopuściły się naruszenia.
 
-5. W przypadku gdy Komisja nie przekazała do publicznej wiadomości informacji o imieniu i nazwisku osoby fizycznej lub firmie (nazwie) podmiotu, może upublicznić te dane, jeżeli ustały przesłanki, o których mowa w ust. 3, nie później jednak niż w terminie 5 lat, licząc od dnia wydania decyzji o zastosowaniu środka, o którym mowa w art. 18zz ust. 1, 2, 8 i 9, wobec tej osoby lub tego podmiotu.
+5. W przypadku gdy Komisja nie przekazała do publicznej wiadomości informacji o imieniu i nazwisku osoby fizycznej lub firmie (nazwie) podmiotu, może upublicznić te dane, jeżeli ustały przesłanki, o których mowa w ust. 3, niepóźniej jednak niż w terminie 5 lat, licząc od dnia wydania decyzji o zastosowaniu środka, o którym mowa w art. 18zz ust. 1, 2, 8 i 9, wobec tej osoby lub tego podmiotu.
 
 6. Informacje, o których mowa w ust. 1, są dostępne na stronie internetowej Komisji przez co najmniej 5 lat, licząc od dnia ich udostępnienia, z tym że informacje dotyczące imienia i nazwiska osoby fizycznej, wobec której został zastosowany środek, o którym mowa w art. 18zz ust. 1, 2, 8 i 9, są dostępne na tej stronie przez rok.
 
@@ -1617,7 +1739,7 @@ source: pdf
 
 3. Wpłaty wnoszone przez podmioty nadzorowane, o których mowa w art. 1 ust. 2 pkt 5a, obejmują opłatę od wniosku o wydanie decyzji w sprawie rejestracji agencji ratingowej.
 
-4. Wysokość opłaty od wniosku o wydanie decyzji, o której mowa w ust. 3, wynosi 1,5 % wartości przychodów agencji ratingowej wskazanych w ostatnim zatwierdzonym rocznym sprawozdaniu finansowym, jednak nie mniej niż 20 000 zł i nie więcej niż 80 000 zł.
+4. Wysokość opłaty od wniosku o wydanie decyzji, o której mowa w ust. 3, wynosi 1,5 % wartości przychodów agencji ratingowej wskazanych w ostatnim zatwierdzonym rocznym sprawozdaniu finansowym, jednak niemniej niż 20 000 zł i niewięcej niż 80 000 zł.
 
 5. Do należności z tytułu wpłat i opłat, o których mowa w ust. 2 pkt 1–3 oraz w ust. 3, stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa oraz przepisy ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji.
 
@@ -1649,7 +1771,7 @@ source: pdf
 
 3. Sporządzone przez Komisję roczne sprawozdanie finansowe Urzędu Komisji jest przekazywane wraz ze sprawozdaniem z badania Prezesowi Rady Ministrów w celu zatwierdzenia.
 
-4. Zatwierdzone sprawozdanie finansowe Urzędu Komisji jest przekazywane ministrowi właściwemu do spraw instytucji finansowych w terminach określonych w przepisach wydanych na podstawie art. 41 ust. 4 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2024 r. poz. 1530, 1572, 1717, 1756 i 1907 oraz z 2025 r. poz. 39).
+4. Zatwierdzone sprawozdanie finansowe Urzędu Komisji Przewodniczący Komisji przekazuje ministrowi właściwemu do spraw instytucji finansowych w terminie 14 dni od dnia jego zatwierdzenia.
 
 **Art. 19d.**
 
@@ -1664,7 +1786,7 @@ source: pdf
 
 **Art. 19e.**
 
-1. Wpływy z tytułu kar pieniężnych nakładanych przez Komisję na podstawie art. 3c ust. 1 pkt 5, art. 3g ust. 1 pkt 7, art. 3h ust. 2 pkt 2, art. 3ha ust. 1 pkt 2, art. 3s ust. 1, art. 11c ust. 7, art. 18u, art. 18zm ust. 1 pkt 3 i art. 18zz ust. 1 pkt 2 i 3 i ust. 2 oraz na podstawie ustaw, o których mowa w art. 1 ust. 2, stanowią przychód Funduszu Edukacji Finansowej, o którym mowa w ustawie z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej (Dz. U. z 2024 r. poz. 1109 oraz z 2025 r. poz. 146 i 1069).
+1. Wpływy z tytułu kar pieniężnych nakładanych przez Komisję na podstawie art. 3c ust. 1 pkt 5, art. 3g ust. 1 pkt 7, art. 3h ust. 2 pkt 2, art. 3ha ust. 1 pkt 2, art. 3s ust. 1, art. 11c ust. 7, art. 18u, art. 18zm ust. 1 pkt 3 i art. 18zz ust. 1 pkt 2 i 3 i ust. 2 oraz na podstawie ustaw, o których mowa w art. 1 ust. 2, stanowią przychód Funduszu Edukacji Finansowej, o którym mowa w ustawie z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej (Dz. U. z 2026 r. poz. 823).
 
 2. Do należności z tytułu kar pieniężnych nakładanych przez Komisję na podstawie art. 3c ust. 1 pkt 5, art. 3g ust. 1 pkt 7, art. 3h ust. 2 pkt 2, art. 3ha ust. 1 pkt 2, art. 3s ust. 1, art. 11c ust. 7, art. 18u, art. 18zm ust. 1 pkt 3 i art. 18zz ust. 1 pkt 2 i 3 i ust. 2 oraz na podstawie ustaw, o których mowa w art. 1 ust. 2, stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa oraz przepisy ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji.
 
@@ -1677,11 +1799,11 @@ source: pdf
 
 1. Kształtowanie wysokości wynagrodzeń i nagród dla Przewodniczącego Komisji, jego Zastępców i pracowników Urzędu Komisji oraz wynagrodzeń członków Komisji, o których mowa w art. 5 ust. 2, powinno zapewnić sprawne wykonywanie nadzoru nad rynkiem finansowym i realizację celów określonych w art. 2.
 
-1a. Członkowie Komisji, o których mowa w art. 5 ust. 2, otrzymują miesięczne wynagrodzenie w wysokości do 100 % przeciętnego wynagrodzenia w gospodarce narodowej w poprzednim roku kalendarzowym, ogłaszanego w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 20 pkt 1 lit. a ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2024 r. poz. 1631 i 1674). Wysokość miesięcznego wynagrodzenia każdego z członków Komisji, o których mowa w art. 5 ust. 2, jest obliczana proporcjonalnie do udziału danego członka Komisji w posiedzeniach Komisji w danym miesiącu.
+1a. Członkowie Komisji, o których mowa w art. 5 ust. 2, otrzymują miesięczne wynagrodzenie w wysokości do 100 % przeciętnego wynagrodzenia w gospodarce narodowej w poprzednim roku kalendarzowym, ogłaszanego w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 20 pkt 1 lit. a ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2025 r. poz. 1749 oraz z 2026 r. poz. 26 i 425). Wysokość miesięcznego wynagrodzenia każdego z członków Komisji, o których mowa w art. 5 ust. 2, jest obliczana proporcjonalnie do udziału danego członka Komisji w posiedzeniach Komisji w danym miesiącu.
 
 1b. Do wynagrodzeń, o których mowa w ust. 1a, nie stosuje się art. 4 ust. 2 ustawy z dnia 31 lipca 1981 r. o wynagrodzeniu osób zajmujących kierownicze stanowiska państwowe (Dz. U. z 2023 r. poz. 624).
 
-2. Prezes Rady Ministrów określi, w drodze rozporządzenia, sposób ustalania wysokości środków przeznaczonych na wynagrodzenia i nagrody dla Przewodniczącego Komisji i jego Zastępców oraz ustalania wysokości tych wynagrodzeń i nagród, a także sposób ustalania wysokości środków przeznaczonych na wynagrodzenia dla członków Komisji, o których mowa w art. 5 ust. 2, oraz ustalania wysokości tych wynagrodzeń, uwzględniając organizację Urzędu Komisji i Komisji, konieczność zapewnienia właściwej realizacji zadań Urzędu Komisji i Komisji w zakresie sprawowanego nadzoru oraz poziom płac w instytucjach nadzorowanych.
+2. Prezes Rady Ministrów określi, w drodze rozporządzenia, sposób ustalania wysokości środków przeznaczonych na wynagrodzenia i nagrody dla Przewodniczącego Komisji i jego Zastępców oraz ustalania wysokości tych wynagrodzeń i nagród, sposób ustalania wysokości środków przeznaczonych na wynagrodzenia dla członków Komisji, o których mowa w art. 5 ust. 2, oraz ustalania wysokości tych wynagrodzeń, a także sposób ustalania wysokości rekompensaty, o której mowa w art. 15a ust. 2, uwzględniając organizację Urzędu Komisji i Komisji, konieczność zapewnienia właściwej realizacji zadań Urzędu Komisji i Komisji w zakresie sprawowanego nadzoru oraz poziom płac w instytucjach nadzorowanych.
 
 #### Rozdział 3a Przepisy karne
 
@@ -1750,7 +1872,7 @@ source: pdf
 
 1. Z dniem utworzenia Urzędu Komisji Nadzoru Finansowego pracownicy likwidowanych urzędów, o których mowa w art. 65 ust. 3, stają się z mocy prawa pracownikami Urzędu Komisji Nadzoru Finansowego.
 
-2. Do urzędników służby cywilnej likwidowanych urzędów, o których mowa w art. 65 ust. 3, do czasu przyjęcia przez nich nowych warunków pracy i płacy w Urzędzie Komisji, nie dłużej jednak niż przez 6 miesięcy od dnia likwidacji, stosuje się przepisy ustawy z dnia 18 grudnia 1998 r. o służbie cywilnej (Dz. U. z 1999 r. poz. 483, z późn. zm. ).
+2. Do urzędników służby cywilnej likwidowanych urzędów, o których mowa w art. 65 ust. 3, do czasu przyjęcia przez nich nowych warunków pracy i płacy w Urzędzie Komisji, niedłużej jednak niż przez 6 miesięcy od dnia likwidacji, stosuje się przepisy ustawy z dnia 18 grudnia 1998 r. o służbie cywilnej (Dz. U. z 1999 r. poz. 483, z późn. zm. ).
 
 3. Do urzędników służby cywilnej likwidowanych urzędów, o których mowa w art. 65 ust. 3, którzy nie otrzymają w terminie 3 miesięcy od ostatniego dnia miesiąca, w którym powstał Urząd Komisji Nadzoru Finansowego, propozycji nowych warunków pracy i płacy lub jeżeli odmówią ich przyjęcia, z upływem 6 miesięcy od ostatniego dnia miesiąca, w którym powstał Urząd Komisji Nadzoru Finansowego, stosuje się art. 54 ustawy z dnia 18 grudnia 1998 r. o służbie cywilnej.
 

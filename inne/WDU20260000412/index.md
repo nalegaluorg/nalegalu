@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-03-12 |
 | Data wydania | 2026-03-27 |
-| Ostatnia zmiana | 2026-04-02 |
+| Ostatnia zmiana | 2026-12-02 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000412) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/412/text.pdf) |
 
 Właściwość organów podatkowych
@@ -168,12 +168,12 @@ Podstawa opodatkowania i stawki akcyzy
 
 - **32a)** wysyłający podmiot zagraniczny – podmiot posiadający siedzibę lub stałe miejsce prowadzenia działalności gospodarczej na terytorium państwa członkowskiego, który wysyła lub dostarcza, bezpośrednio lub pośrednio, z terytorium państwa członkowskiego, poza procedurą zawieszenia poboru akcyzy i Systemem, wyroby akcyzowe wymienione w załączniku nr 2 do ustawy, od których na terytorium państwa członkowskiego została zapłacona akcyza lub które są objęte na terytorium państwa członkowskiego zerową stawką akcyzy, osobie fizycznej na terytorium kraju, nie na potrzeby prowadzenia działalności gospodarczej;
 - **33)** procesy mineralogiczne – procesy sklasyfikowane w nomenklaturze NACE pod kodem DI 26 „produkcja produktów z pozostałych surowców niemetalicznych” w rozporządzeniu Rady (EWG) nr 3037/90 z dnia 9 października 1990 r. w sprawie statystycznej klasyfikacji działalności gospodarczej we Wspólnocie Europejskiej (Dz. Urz. UE L 293 z 24.10.1990, str. 1, z późn. zm.; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 02, t. 04, str. 177, z późn. zm.);
-- **34)** papierosy elektroniczne – jednorazowe papierosy elektroniczne i wielorazowe papierosy elektroniczne;
-- **34a)** jednorazowe papierosy elektroniczne – urządzenia umożliwiające wytworzenie i spożycie aerozolu z płynu do papierosów elektronicznych zawartego w tych urządzeniach, które nie są przeznaczone do ponownego napełniania płynem do papierosów elektronicznych lub wymiany zbiornika z płynem do papierosów elektronicznych, również te, które wymagają zewnętrznego zasilania lub sterowania;
-- **34b)** wielorazowe papierosy elektroniczne – urządzenia umożliwiające wytworzenie i spożycie aerozolu z płynu do papierosów elektronicznych, które są przeznaczone do ponownego napełniania płynem do papierosów elektronicznych lub wymiany zbiornika z płynem do papierosów elektronicznych, również te, które wymagają zewnętrznego zasilania lub sterowania;
+- **34)** papierosy elektroniczne – jednorazowe papierosy elektroniczne, wielorazowe papierosy elektroniczne na wymienne wkłady i pozostałe papierosy elektroniczne;
+- **34a)** jednorazowe papierosy elektroniczne – urządzenia umożliwiające wytworzenie i spożycie aerozolu z płynu do papierosów elektronicznych zawartego w tych urządzeniach, które nie są przeznaczone lub przystosowane do ponownego napełniania lub uzupełniania tym płynem, również te, które wymagają zewnętrznego zasilania lub sterowania, inne niż wkłady;
+- **34b)** wielorazowe papierosy elektroniczne na wymienne wkłady – urządzenia zasilające lub sterujące służące do wytworzenia i spożycia aerozolu z płynu do papierosów elektronicznych zawartego we wkładach; 34ba) pozostałe papierosy elektroniczne – urządzenia umożliwiające wytworzenie i spożycie aerozolu z płynu do papierosów elektronicznych, również te, które wymagają zewnętrznego zasilania lub sterowania, inne niż jednorazowe papierosy elektroniczne, wielorazowe papierosy elektroniczne na wymienne wkłady lub wkłady; 34bb) wkłady – zbiorniki lub inne wyroby przeznaczone lub przystosowane wyłącznie do wielorazowych papierosów elektronicznych na wymienne wkłady lub urządzeń wielofunkcyjnych, z płynem do papierosów elektronicznych lub bez tego płynu, przeznaczone albo nieprzeznaczone do ponownego napełniania lub uzupełniania tym płynem;
 - **34c)** podgrzewacze – urządzenia umożliwiające wytworzenie i spożycie aerozolu z wyrobów nowatorskich bez ich spalania, również te, które wymagają zewnętrznego zasilania lub sterowania;
 - **34d)** urządzenia wielofunkcyjne – urządzenia wielorazowe umożliwiające wytworzenie i spożycie aerozolu zarówno z płynu do papierosów elektronicznych, jak i z wyrobów nowatorskich, również te, które wymagają zewnętrznego zasilania lub sterowania;
-- **34e)** urządzenia do waporyzacji – wielorazowe papierosy elektroniczne, podgrzewacze i urządzenia wielofunkcyjne, z wyłączeniem urządzeń przeznaczonych wyłącznie do celów medycznych;
+- **34e)** urządzenia do waporyzacji – wielorazowe papierosy elektroniczne na wymienne wkłady, pozostałe papierosy elektroniczne, podgrzewacze i urządzenia wielofunkcyjne, z wyłączeniem urządzeń przeznaczonych wyłącznie do celów medycznych;
 - **34f)** zestaw części do urządzenia do waporyzacji – komplet części, który może służyć do wytworzenia urządzenia do waporyzacji poprzez złożenie lub połączenie części wchodzących w skład tego kompletu;
 - **35)** płyn do papierosów elektronicznych – roztwór przeznaczony do wykorzystania w papierosach elektronicznych, zarówno z nikotyną, jak i bez nikotyny, w tym bazę do tego roztworu zawierającą glikol lub glicerynę, przy czym roztwór uważa się za przeznaczony do wykorzystania w papierosach elektronicznych, gdy jest używany albo ze względu na jego skład i właściwości fizykochemiczne może być użyty w papierosach elektronicznych, bez względu na miejsce jego sprzedaży bądź oferowania na sprzedaż;
 - **36)** wyroby nowatorskie – wyroby będące:
@@ -3654,9 +3654,8 @@ Podstawa opodatkowania i stawki akcyzy
 1. Zabezpieczenie akcyzowe może zostać złożone w formie:
 
 - **1)** depozytu w gotówce;
-- **2)** gwarancji bankowej lub ubezpieczeniowej;
-- **3)** czeku potwierdzonego przez osobę prawną mającą siedzibę na terytorium Unii Europejskiej lub terytorium państwa członkowskiego Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym lub przez oddział banku zagranicznego, którzy prowadzą na terytorium kraju działalność bankową w rozumieniu przepisów ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38 i
-- **176)** ;
+- **2)** gwarancji bankowej lub ubezpieczeniowej; [3) czeku potwierdzonego przez osobę prawną mającą siedzibę na terytorium Unii Europejskiej lub terytorium państwa członkowskiego Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym lub przez oddział banku zagranicznego, którzy prowadzą na terytorium kraju działalność bankową w rozumieniu przepisów ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38 i 176);]
+- **3)** czeku potwierdzonego przez osobę prawną mającą siedzibę na terytorium Unii Europejskiej lub terytorium państwa członkowskiego Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym lub przez oddział z państwa trzeciego w rozumieniu art. 4 ust. 1 pkt 20a ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, z późn. zm. ), które prowadzą na terytorium kraju działalność bankową w rozumieniu przepisów tej ustawy;
 - **4)** weksla własnego;
 - **5)** innego dokumentu mającego wartość płatniczą;
 - **6)** hipoteki na nieruchomości.
@@ -3678,7 +3677,7 @@ Podstawa opodatkowania i stawki akcyzy
 
 2. Gwarant odpowiada całym swoim majątkiem, solidarnie z podatnikiem, jego następcami prawnymi oraz osobą, której udzielił gwarancji bankowej lub ubezpieczeniowej, złożonej przez tę osobę jako zabezpieczenie akcyzowe zamiast podmiotu obowiązanego do złożenia zabezpieczenia akcyzowego lub łącznie z nim, za zobowiązanie podatkowe objęte gwarancją do czasu jego wygaśnięcia oraz za opłatę paliwową objętą gwarancją do czasu wygaśnięcia obowiązku jej zapłaty, wraz z odsetkami za zwłokę – do wysokości kwoty gwarancji.
 
-3. Gwarantem może być jedynie osoba prawna mająca siedzibę na terytorium Unii Europejskiej lub terytorium państwa członkowskiego Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym, oddział banku zagranicznego oraz główny oddział zakładu ubezpieczeń, które prowadzą na terytorium kraju działalność bankową lub ubezpieczeniową, w rozumieniu przepisów, odpowiednio, ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe lub ustawy z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (Dz. U. z 2025 r. poz. 1526 oraz z 2026 r. poz. 176), oraz:
+3. Gwarantem może być jedynie osoba prawna mająca siedzibę na terytorium Unii Europejskiej lub terytorium państwa członkowskiego Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym, [oddział banku zagranicznego] <oddział z państwa trzeciego> oraz główny oddział zakładu ubezpieczeń, które prowadzą na terytorium kraju działalność bankową lub ubezpieczeniową, w rozumieniu przepisów, odpowiednio, ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe lub ustawy z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (Dz. U. z 2025 r. poz. 1526 oraz z 2026 r. poz. 176), oraz:
 
 - **1)** posiadają na podstawie tych przepisów uprawnienie do udzielania gwarancji bankowych lub ubezpieczeniowych na całym terytorium kraju;
 - **2)** zawiadomią na piśmie ministra właściwego do spraw finansów publicznych o zamiarze udzielania gwarancji bankowych lub ubezpieczeniowych, składanych jako zabezpieczenie akcyzowe.
@@ -3944,7 +3943,9 @@ Podstawa opodatkowania i stawki akcyzy
 
 6. Właściwy naczelnik urzędu skarbowego dokonuje weryfikacji wniosku o zwrot akcyzy w oparciu o dokumenty, o których mowa w ust. 3–4a.
 
-6a. W przypadku niedokonania przez właściwego naczelnika urzędu skarbowego zwrotu akcyzy, o którym mowa w ust. 1, 2 i 2e, w terminach określonych w przepisach wydanych na podstawie ust. 7, zwrot ten traktuje się jako nadpłatę podatku podlegającą oprocentowaniu w rozumieniu przepisów ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa.
+6a. W przypadku niedokonania przez właściwego naczelnika urzędu skarbowego zwrotu akcyzy, o którym mowa w ust. 1, 2 i 2e, w terminach określonych w przepisach wydanych na podstawie ust. 7, oprocentowanie zwrotu akcyzy przysługuje od dnia następującego po dniu upływu tych terminów.
+
+6b. Do oprocentowania zwrotu akcyzy stosuje się odpowiednio przepisy art. 78 § 1 i 2 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa.
 
 7. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, tryb i terminy dokonywania zwrotu akcyzy, o którym mowa w ust. 1, 2 i 2e, minimalną kwotę zwrotu oraz wzór wniosku o zwrot akcyzy, uwzględniając:
 
@@ -4441,11 +4442,7 @@ Podstawa opodatkowania i stawki akcyzy
 
 2. Produkcją alkoholu etylowego w rozumieniu ustawy jest wytwarzanie, przetwarzanie, oczyszczanie, skażanie lub odwadnianie alkoholu etylowego, a także jego rozlew.
 
-3. Podstawą opodatkowania alkoholu etylowego jest liczba hektolitrów alkoholu etylowego 100 % vol. w temperaturze 20 °C zawartego w gotowym wyrobie.
-
-4. Stawka akcyzy na alkohol etylowy wynosi 8811,00 zł od 1 hektolitra alkoholu etylowego 100 % vol. zawartego w gotowym wyrobie.
-
-4a. Stawka akcyzy na alkohol etylowy wyprodukowany przez małą gorzelnię wynosi 50 % stawki akcyzy, o której mowa w ust. 4.
+3. Podstawą opodatkowania alkoholu etylowego jest liczba hektolitrów alkoholu etylowego 100 % vol. w temperaturze 20 °C zawartego w gotowym wyrobie. [4. Stawka akcyzy na alkohol etylowy wynosi 8811,00 zł od 1 hektolitra alkoholu etylowego 100 % vol. zawartego w gotowym wyrobie.] <4. Stawka akcyzy na alkohol etylowy wynosi 10 109,00 zł od 1 hektolitra alkoholu etylowego 100 % vol. zawartego w gotowym wyrobie.> 4a. Stawka akcyzy na alkohol etylowy wyprodukowany przez małą gorzelnię wynosi 50 % stawki akcyzy, o której mowa w ust. 4.
 
 4b. Przepisu ust. 4a nie stosuje się do podatników, którzy wyłącznie rozlewają alkohol etylowy wytworzony przez inne gorzelnie.
 
@@ -4469,9 +4466,7 @@ Podstawa opodatkowania i stawki akcyzy
 
 3. Podstawą opodatkowania piwa jest liczba hektolitrów gotowego wyrobu na 1 stopień Plato.
 
-3a. Do celów pomiaru w stopniach Plato uwzględnia się wszystkie składniki piwa, w tym składniki dodane po zakończeniu fermentacji.
-
-4. Stawka akcyzy na piwo wynosi 12,04 zł od 1 hektolitra za każdy stopień Plato gotowego wyrobu.
+3a. Do celów pomiaru w stopniach Plato uwzględnia się wszystkie składniki piwa, w tym składniki dodane po zakończeniu fermentacji. [4. Stawka akcyzy na piwo wynosi 12,04 zł od 1 hektolitra za każdy stopień Plato gotowego wyrobu.] <4. Stawka akcyzy na piwo wynosi 13,82 zł od 1 hektolitra za każdy stopień Plato gotowego wyrobu.>
 
 5. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, szczegółowe metody ustalania parametrów służących do określenia podstawy opodatkowania piwa, o których mowa w ust. 3, w szczególności wyznaczania liczby stopni Plato w piwie gotowym, uwzględniając przepisy prawa Unii Europejskiej w zakresie akcyzy oraz technologię wytwarzania piwa.
 
@@ -4490,9 +4485,7 @@ Podstawa opodatkowania i stawki akcyzy
 
 2. Produkcją wina w rozumieniu ustawy jest wytwarzanie lub przetwarzanie wina, a także jego rozlew.
 
-3. Podstawą opodatkowania wina jest liczba hektolitrów gotowego wyrobu.
-
-4. Stawka akcyzy na wino wynosi 245,00 zł od 1 hektolitra gotowego wyrobu.
+3. Podstawą opodatkowania wina jest liczba hektolitrów gotowego wyrobu. [4. Stawka akcyzy na wino wynosi 245,00 zł od 1 hektolitra gotowego wyrobu.] <4. Stawka akcyzy na wino wynosi 280,83 zł od 1 hektolitra gotowego wyrobu.>
 
 5. Stawka akcyzy na wino wyprodukowane przez małego producenta wina wynosi 50 % stawki akcyzy, o której mowa w ust. 4.
 
@@ -4526,10 +4519,10 @@ Podstawa opodatkowania i stawki akcyzy
 
 3. Podstawą opodatkowania napojów fermentowanych jest liczba hektolitrów gotowego wyrobu.
 
-4. Stawki akcyzy na napoje fermentowane wynoszą:
+4. Stawki akcyzy na napoje fermentowane wynoszą: [1) na cydr i perry o kodach CN 2206 00 31, 2206 00 51 oraz 2206 00 81, o rzeczywistej objętościowej mocy alkoholu nieprzekraczającej 5,0 % objętości – 97,00 zł od 1 hektolitra gotowego wyrobu;
 
-- **1)** na cydr i perry o kodach CN 2206 00 31, 2206 00 51 oraz 2206 00 81, o rzeczywistej objętościowej mocy alkoholu nieprzekraczającej 5,0 % objętości – 97,00 zł od 1 hektolitra gotowego wyrobu;
-- **2)** na pozostałe napoje fermentowane – 245,00 zł od 1 hektolitra gotowego wyrobu.
+- **1)** na cydr i perry o kodach CN 2206 00 31, 2206 00 51 oraz 2206 00 81, o rzeczywistej objętościowej mocy alkoholu nieprzekraczającej 5,0 % objętości – 116,40 zł od 1 hektolitra gotowego wyrobu; 2) na pozostałe napoje fermentowane – 245,00 zł od 1 hektolitra gotowego wyrobu.]
+- **2)** na pozostałe napoje fermentowane – 280,83 zł od 1 hektolitra gotowego wyrobu.
 
 5. Stawka akcyzy na napoje fermentowane wyprodukowane przez małego producenta napojów fermentowanych wynosi 50 % stawki akcyzy, o której mowa w ust. 4.
 
@@ -4559,9 +4552,7 @@ Podstawa opodatkowania i stawki akcyzy
 
 2. Produkcją wyrobów pośrednich w rozumieniu ustawy jest wytwarzanie lub przetwarzanie wyrobów pośrednich, a także ich rozlew.
 
-3. Podstawą opodatkowania wyrobów pośrednich jest liczba hektolitrów gotowego wyrobu.
-
-4. Stawka akcyzy na wyroby pośrednie wynosi 490,00 zł od 1 hektolitra gotowego wyrobu.
+3. Podstawą opodatkowania wyrobów pośrednich jest liczba hektolitrów gotowego wyrobu. [4. Stawka akcyzy na wyroby pośrednie wynosi 490,00 zł od 1 hektolitra gotowego wyrobu.] <4. Stawka akcyzy na wyroby pośrednie wynosi 562,93 zł od 1 hektolitra gotowego wyrobu.>
 
 5. Stawka akcyzy na wyroby pośrednie wyprodukowane przez małego producenta wyrobów pośrednich wynosi 50 % stawki akcyzy, o której mowa w ust. 4. Stawka ma zastosowanie do wyrobów pośrednich zawierających w swoim składzie co najmniej 75 % objętościowych wina lub napoju fermentowanego spełniającego warunki, o których mowa w art. 96 ust. 9.
 
@@ -4747,11 +4738,7 @@ Podstawa opodatkowania i stawki akcyzy
 
 2. Za produkcję płynu do papierosów elektronicznych nie uznaje się wytwarzania tego płynu przez konsumenta ręcznie domowym sposobem w gospodarstwie domowym na własne potrzeby.
 
-3. Podstawą opodatkowania płynu do papierosów elektronicznych jest jego ilość wyrażona w mililitrach.
-
-4. Stawka akcyzy na płyn do papierosów elektronicznych wynosi 1,80 zł za każdy mililitr.
-
-4a. W przypadku płynu do papierosów elektronicznych zawartego w jednym jednorazowym papierosie elektronicznym akcyzę obliczoną według stawki, o której mowa w ust. 4, powiększa się o kwotę 40 zł.
+3. Podstawą opodatkowania płynu do papierosów elektronicznych jest jego ilość wyrażona w mililitrach. [4. Stawka akcyzy na płyn do papierosów elektronicznych wynosi 1,80 zł za każdy mililitr.] <4. Stawka akcyzy na płyn do papierosów elektronicznych wynosi 2,20 zł za każdy mililitr.> 4a. W przypadku płynu do papierosów elektronicznych zawartego w jednym jednorazowym papierosie elektronicznym akcyzę obliczoną według stawki, o której mowa w ust. 4, powiększa się o kwotę 50,00 zł.
 
 5. W przypadku produkcji, o której mowa w ust. 1, niezgodnej z art. 47, stawka akcyzy na płyn do papierosów elektronicznych wynosi dwukrotność stawki, o której mowa w ust. 4.
 
@@ -4783,7 +4770,7 @@ Podstawa opodatkowania i stawki akcyzy
 
 2. Podstawą opodatkowania urządzeń do waporyzacji jest liczba ich sztuk.
 
-3. Stawka akcyzy na urządzenia do waporyzacji wynosi 40,00 zł za sztukę.
+3. Stawka akcyzy na urządzenia do waporyzacji wynosi 50,00 zł za sztukę.
 
 4. W przypadku produkcji, o której mowa w ust. 1, niezgodnej z art. 47, stawka akcyzy na urządzenia do waporyzacji wynosi dwukrotność stawki, o której mowa w ust. 3.
 
@@ -4793,7 +4780,7 @@ Podstawa opodatkowania i stawki akcyzy
 
 1. Podstawą opodatkowania zestawów części do urządzeń do waporyzacji jest liczba sztuk tych zestawów.
 
-2. Stawka akcyzy na zestawy części do urządzeń do waporyzacji wynosi 40,00 zł za sztukę.
+2. Stawka akcyzy na zestawy części do urządzeń do waporyzacji wynosi 50,00 zł za sztukę.
 
 **Art. 99cc.**
 
@@ -5047,6 +5034,10 @@ Podstawa opodatkowania i stawki akcyzy
 
 5c. Właściwy naczelnik urzędu skarbowego dokonuje wypłaty kwoty z tytułu zwrotu akcyzy na wniosek organu podatkowego, który określił wysokość kwoty zwrotu akcyzy.
 
+5d. W przypadku niedokonania przez właściwego naczelnika urzędu skarbowego zwrotu akcyzy w terminach określonych w przepisach wydanych na podstawie ust. 6 oprocentowanie zwrotu akcyzy przysługuje od dnia następującego po dniu upływu tych terminów.
+
+5e. Do oprocentowania zwrotu akcyzy stosuje się odpowiednio przepisy art. 78 § 1 i 2 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa.
+
 6. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, szczegółowe warunki i tryb zwrotu akcyzy od samochodu osobowego, minimalną kwotę zwrotu akcyzy, wzór wniosku o zwrot akcyzy oraz terminy zwrotu akcyzy, uwzględniając konieczność prawidłowego określenia kwot zwracanej akcyzy oraz ekonomiczną opłacalność dokonania zwrotu akcyzy.
 
 **Art. 108.** (uchylony)
@@ -5131,7 +5122,7 @@ Podstawa opodatkowania i stawki akcyzy
 
 **Art. 110a.**
 
-1. Zwalnia się od akcyzy samochód osobowy stanowiący specjalistyczny środek transportu sanitarnego, przeznaczony do działalności leczniczej polegającej na udzielaniu świadczeń zdrowotnych przez podmioty lecznicze wpisane do rejestru podmiotów wykonujących działalność leczniczą w rozumieniu ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej, spełniający cechy techniczne i jakościowe, z wyłączeniem wyposażenia w wyroby medyczne, określone w Polskich Normach przenoszących europejskie normy zharmonizowane, których szczegółowe dane zostały określone w Polskiej Normie PN-EN 1789+A1.
+1. Zwalnia się od akcyzy samochód osobowy stanowiący specjalistyczny środek transportu sanitarnego, przeznaczony do działalności leczniczej polegającej na udzielaniu świadczeń zdrowotnych przez podmioty lecznicze wpisane do rejestru podmiotów wykonujących działalność leczniczą w rozumieniu ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej, spełniający cechy techniczne i jakościowe, z wyłączeniem wyposażenia w wyroby medyczne, określone w Polskich Normach przenoszących europejskie normy zharmonizowane, których szczegółowe dane zostały określone w Polskiej Normie PNEN 1789+A1.
 
 2. Zwolnienie, o którym mowa w ust. 1, dotyczy ambulansów drogowych:
 
@@ -5140,7 +5131,7 @@ Podstawa opodatkowania i stawki akcyzy
 
 2a. W przypadku, o którym mowa w ust. 1, właściwy naczelnik urzędu skarbowego wydaje na wniosek zainteresowanego podmiotu zaświadczenie stwierdzające zwolnienie od akcyzy. 2aa. Przepisy art. 109a ust. 3–8 stosuje się odpowiednio.
 
-2b. Zmiany Polskiej Normy PN-EN 1789+A1 nie powodują zmian w opodatkowaniu akcyzą samochodów osobowych, jeżeli nie zostały określone w niniejszej ustawie.
+2b. Zmiany Polskiej Normy PNEN 1789+A1 nie powodują zmian w opodatkowaniu akcyzą samochodów osobowych, jeżeli nie zostały określone w niniejszej ustawie.
 
 **Art. 110b.**
 
@@ -5352,19 +5343,7 @@ Podstawa opodatkowania i stawki akcyzy
 
 2. Decyzja, o której mowa w ust. 1, określa w szczególności rodzaj, nazwę i pochodzenie wyrobu akcyzowego, zawartość i rodzaj opakowania jednostkowego wyrobu akcyzowego, szczegółowy sposób naniesienia znaków akcyzy oraz czas, na jaki wydano decyzję.
 
-**Art. 122.**
-
-1. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia:
-
-- **1)** postacie znaków akcyzy i ich wzory, kryteria jakościowe znaków akcyzy, elementy znaków akcyzy oraz szczegółowe sposoby ich nanoszenia na typowe dla danego rodzaju wyrobów akcyzowych opakowania jednostkowe;
-- **2)** wzór wniosku o wskazanie sposobu nanoszenia znaków akcyzy na nietypowe opakowania jednostkowe wyrobów akcyzowych.
-
-2. Minister właściwy do spraw finansów publicznych wydając rozporządzenie, o którym mowa w ust. 1, uwzględnia:
-
-- **1)** konieczność zapewnienia kontroli nad obrotem wyrobami akcyzowymi oraz nad prawidłowością nanoszenia znaków akcyzy;
-- **2)** rodzaje wyrobów akcyzowych podlegających obowiązkowi oznaczania znakami akcyzy;
-- **3)** różnorodność stosowanych opakowań jednostkowych;
-- **4)** konieczność zastosowania w znakach akcyzy odpowiednich zabezpieczeń.
+**Art. 122.** (uchylony)
 
 **Art. 123.**
 
@@ -5377,13 +5356,9 @@ Podstawa opodatkowania i stawki akcyzy
 - **1)** zwracane do wytwórcy albo
 - **2)** niezwłocznie niszczone pod nadzorem właściwego naczelnika urzędu celno-skarbowego.
 
-4. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia:
+4. (uchylony)
 
-- **1)** szczegółowe przypadki, w których znaki akcyzy mogą być zdjęte z opakowań jednostkowych wyrobów akcyzowych lub z wyrobów akcyzowych;
-- **2)** warunki i tryb zdejmowania znaków akcyzy;
-- **3)** wzór wniosku o zdjęcie znaków akcyzy.
-
-5. Minister właściwy do spraw finansów publicznych, wydając rozporządzenie, o którym mowa w ust. 4, uwzględni przypadki zwrotu wyrobów akcyzowych w związku z występującymi w nich wadami fizycznymi oraz przypadki wyprowadzenia wyrobów akcyzowych poza terytorium kraju, a także konieczność zapewnienia bezpieczeństwa systemu znaków akcyzy.
+5. (uchylony)
 
 **Art. 124.** Minister właściwy do spraw finansów publicznych może, w drodze rozporządzenia, wprowadzić obowiązek kasowania nanoszonych na opakowania jednostkowe wyrobów akcyzowych lub na wyroby akcyzowe znaków akcyzy w celu uniemożliwienia ich powtórnego wykorzystania, określając również szczegółowe warunki, sposób i tryb kasowania znaków akcyzy, z uwzględnieniem konieczności zapewnienia bezpieczeństwa systemu znaków akcyzy.
 
@@ -5423,7 +5398,7 @@ Podstawa opodatkowania i stawki akcyzy
 
 5. Niezłożenie wstępnego zapotrzebowania lub zmiany wstępnego zapotrzebowania powoduje, że wynikające z tego skutki braku znaków akcyzy obciążają podmiot obowiązany do oznaczania wyrobów akcyzowych znakami akcyzy, który nie dopełnił obowiązku w tym zakresie.
 
-6. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, wzór wstępnego zapotrzebowania na znaki akcyzy, uwzględniając konieczność zapewnienia podmiotom obowiązanym do oznaczania wyrobów akcyzowych znakami akcyzy odpowiedniej liczby i odpowiednich rodzajów tych znaków.
+6. (uchylony)
 
 **Art. 126.**
 
@@ -5455,12 +5430,7 @@ Podstawa opodatkowania i stawki akcyzy
 
 5. Wpływy uzyskane ze sprzedaży legalizacyjnych znaków akcyzy oraz wpływy z tytułu kwot wpłacanych na pokrycie kosztów wytworzenia podatkowych znaków akcyzy stanowią dochód budżetu państwa.
 
-6. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, wysokość:
-
-- **1)** kwot stanowiących wartość podatkowych znaków akcyzy,
-- **2)** kwot wpłacanych na pokrycie kosztów wytworzenia podatkowych znaków akcyzy,
-- **3)** należności z tytułu sprzedaży legalizacyjnych znaków akcyzy,
-- **4)** kosztów wytworzenia legalizacyjnych znaków akcyzy – uwzględniając konieczność zabezpieczenia wpływów z tytułu akcyzy, wysokość kwot akcyzy od wyrobów akcyzowych objętych obowiązkiem oznaczania znakami akcyzy oraz nakłady ponoszone na wytworzenie znaków akcyzy.
+6. (uchylony)
 
 **Art. 127.**
 
@@ -5486,10 +5456,7 @@ Podstawa opodatkowania i stawki akcyzy
 
 2. Wydanie znaków akcyzy przez wytwórcę następuje na podstawie upoważnienia do odbioru znaków akcyzy wydanego przez naczelnika urzędu skarbowego właściwego w sprawach znaków akcyzy.
 
-**Art. 129.** Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia:
-
-- **1)** wzór wniosku o wydanie podatkowych znaków akcyzy lub o sprzedaż legalizacyjnych znaków akcyzy oraz o wydanie upoważnienia do odbioru znaków akcyzy, a także wzór tego upoważnienia,
-- **2)** szczegółowy wykaz i sposób składania dokumentów załączanych przez wnioskodawcę do tego wniosku – uwzględniając konieczność identyfikacji rodzaju i liczby wydawanych znaków akcyzy oraz identyfikacji podmiotów obowiązanych do oznaczania wyrobów akcyzowych znakami akcyzy, a także częstotliwość składania wniosków.
+**Art. 129.** (uchylony)
 
 #### Rozdział 4 Prawa i obowiązki wynikające ze stosowania znaków akcyzy
 
@@ -5551,7 +5518,7 @@ Podstawa opodatkowania i stawki akcyzy
 - **4)** przekazanie znaków akcyzy przez właściciela wyrobów akcyzowych, o którym mowa w art. 13 ust. 3, lub podmiot, o którym mowa w art. 116 ust. 1 pkt 7, podmiotowi prowadzącemu skład podatkowy w celu naniesienia ich na opakowania jednostkowe wyrobów akcyzowych lub na wyroby akcyzowe;
 - **5)** zabezpieczenie znaków akcyzy przez właściwy organ administracji publicznej w związku z kontrolą systemu znaków akcyzy.
 
-10. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, sposób przewozu i przechowywania znaków akcyzy, mając na celu potrzebę zapewnienia odpowiedniej kontroli nad wydanymi znakami akcyzy.
+10. (uchylony)
 
 **Art. 132.**
 
@@ -5565,7 +5532,7 @@ Podstawa opodatkowania i stawki akcyzy
 
 4. Znaki akcyzy uszkodzone oraz znaki akcyzy, które nie będą wykorzystywane do oznaczania wyrobów akcyzowych, powinny być zwrócone podmiotowi, który je wydał, w terminie 30 dni od dnia ich otrzymania przez podmiot, któremu znaki akcyzy zostały wydane, od podmiotu, któremu znaki akcyzy zostały przekazane w celu naniesienia ich na opakowania jednostkowe wyrobów akcyzowych lub na wyroby akcyzowe.
 
-5. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, szczegółowy zakres i termin dokonywania rozliczeń znaków akcyzy, uwzględniając konieczność zapewnienia prawidłowego i terminowego ich rozliczenia.
+5. (uchylony)
 
 **Art. 133.**
 
@@ -5622,9 +5589,9 @@ Podstawa opodatkowania i stawki akcyzy
 
 10. Znaki akcyzy odbierane na zasadach określonych w ust. 9 mogą być nanoszone na opakowania jednostkowe wyrobów nowatorskich, płynu do papierosów elektronicznych lub wyrobów tytoniowych, z wyłączeniem cygar i cygaretek, lub na wyroby nowatorskie, płyn do papierosów elektronicznych lub wyroby tytoniowe, z wyłączeniem cygar i cygaretek, przed dniem 1 stycznia roku kalendarzowego odpowiadającego rokowi wytworzenia znaków akcyzy nadrukowanemu na tych znakach, z tym że wyprowadzenie tak oznaczonych wyrobów ze składu podatkowego poza procedurą zawieszenia poboru akcyzy, import albo nabycie wewnątrzwspólnotowe nie może nastąpić przed dniem 1 stycznia roku kalendarzowego odpowiadającego rokowi wytworzenia znaków akcyzy nadrukowanemu na tych znakach.
 
-**Art. 137.** Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, sposób zwrotu znaków akcyzy, uwzględniając konieczność zapewnienia ochrony tych znaków.
+**Art. 137.** (uchylony)
 
-**Art. 138.**
+**Art. 137a.**
 
 1. W razie wystąpienia strat znaków akcyzy wskutek ich utraty, uszkodzenia albo zniszczenia w procesie oznaczania wyrobów akcyzowych tymi znakami, w granicach dopuszczalnej normy strat, podmiotowi prowadzącemu skład podatkowy, właścicielowi wyrobów akcyzowych, o którym mowa w art. 13 ust. 3, podmiotowi, o którym mowa w art. 116 ust. 1 pkt 7, jeżeli oznaczenie następuje w składzie podatkowym na terytorium kraju, oraz podmiotowi dokonującemu produkcji, o której mowa w art. 47 ust. 1 pkt 1, 2, 4 i 5, przysługuje odpowiednio zwrot wpłaconych kwot stanowiących wartość podatkowych znaków akcyzy albo prawo do otrzymania w zamian nowych znaków akcyzy.
 
@@ -5637,10 +5604,22 @@ Podstawa opodatkowania i stawki akcyzy
 
 4. W zamian za znaki akcyzy utracone, uszkodzone lub zniszczone w procesie oznaczania wyrobów akcyzowych wydaje się znaki akcyzy odpowiadające, co do rodzaju i serii, znakom akcyzy utraconym, uszkodzonym i zniszczonym.
 
-5. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia:
+#### Rozdział 5 Przepisy upoważniające o charakterze obligatoryjnym w sprawie oznaczania wyrobów akcyzowych znakami akcyzy
 
-- **1)** normy dopuszczalnych strat znaków akcyzy powstałych w procesie oznaczania wyrobów akcyzowych w stosunku do łącznej liczby znaków akcyzy wykorzystanych w ciągu miesiąca kalendarzowego do oznaczenia wyrobów akcyzowych,
-- **2)** zespół czynności, które składają się na proces oznaczania wyrobów akcyzowych znakami akcyzy – uwzględniając konieczność kontroli prawidłowości wykorzystania znaków akcyzy przez podmioty obowiązane do oznaczania wyrobów akcyzowych znakami akcyzy.
+**Art. 137b.** Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia:
+
+- **1)** postacie znaków akcyzy, ich wzory, kryteria jakościowe, jakie powinny spełniać znaki akcyzy, i elementy znaków akcyzy oraz szczegółowe sposoby nanoszenia znaków akcyzy na typowe dla danego rodzaju wyrobów akcyzowych opakowania jednostkowe, uwzględniając konieczność zapewnienia kontroli nad obrotem wyrobami akcyzowymi oraz prawidłowością nanoszenia znaków akcyzy, a także rodzaje wyrobów akcyzowych podlegających obowiązkowi oznaczania znakami akcyzy oraz konieczność zastosowania w znakach akcyzy odpowiednich zabezpieczeń;
+- **2)** wzór wniosku o wskazanie sposobu nanoszenia znaków akcyzy na nietypowe opakowania jednostkowe wyrobów akcyzowych, uwzględniając różnorodność stosowanych opakowań jednostkowych;
+- **3)** szczegółowe przypadki, w których znaki akcyzy mogą być zdjęte z opakowań jednostkowych wyrobów akcyzowych lub z wyrobów akcyzowych, warunki i tryb zdejmowania znaków akcyzy oraz wzór wniosku o zdjęcie znaków akcyzy, uwzględniając przypadki zwrotu wyrobów akcyzowych w związku z występującymi w nich wadami fizycznymi oraz przypadki wyprowadzenia wyrobów akcyzowych poza terytorium kraju, a także konieczność zapewnienia bezpieczeństwa systemu znaków akcyzy;
+- **4)** wzór wstępnego zapotrzebowania na znaki akcyzy, uwzględniając konieczność zapewnienia podmiotom obowiązanym do oznaczania wyrobów akcyzowych znakami akcyzy odpowiedniej liczby i odpowiednich rodzajów tych znaków;
+- **5)** wysokość kwot stanowiących wartość podatkowych znaków akcyzy, wysokość kwot wpłacanych na pokrycie kosztów wytworzenia podatkowych znaków akcyzy, wysokość należności z tytułu sprzedaży legalizacyjnych znaków akcyzy oraz wysokość kosztów wytworzenia legalizacyjnych znaków akcyzy, uwzględniając konieczność zabezpieczenia wpływów z tytułu akcyzy, wysokość akcyzy należnej od wyrobów akcyzowych objętych obowiązkiem oznaczania znakami akcyzy oraz nakłady ponoszone na wytworzenie znaków akcyzy;
+- **6)** wzór wniosku o wydanie podatkowych znaków akcyzy lub o sprzedaż legalizacyjnych znaków akcyzy oraz o wydanie upoważnienia do odbioru znaków akcyzy, a także wzór tego upoważnienia oraz szczegółowy wykaz i sposób składania dokumentów załączanych przez wnioskodawcę do wniosku o wydanie podatkowych znaków akcyzy lub o sprzedaż legalizacyjnych znaków akcyzy oraz o wydanie upoważnienia do odbioru znaków akcyzy, uwzględniając konieczność identyfikacji rodzaju i liczby wydawanych znaków akcyzy oraz identyfikacji podmiotów obowiązanych do oznaczania wyrobów akcyzowych znakami akcyzy, a także częstotliwość składania wniosków;
+- **7)** sposób przewozu i przechowywania znaków akcyzy, uwzględniając potrzebę zapewnienia odpowiedniej kontroli nad wydanymi znakami akcyzy;
+- **8)** szczegółowy zakres i termin dokonywania rozliczeń znaków akcyzy, uwzględniając konieczność zapewnienia prawidłowego i terminowego ich rozliczenia;
+- **9)** sposób zwrotu znaków akcyzy, uwzględniając konieczność zapewnienia ochrony znaków akcyzy;
+- **10)** normy dopuszczalnych strat znaków akcyzy powstałych w procesie oznaczania wyrobów akcyzowych w stosunku do łącznej liczby znaków akcyzy wykorzystanych w ciągu miesiąca kalendarzowego do oznaczenia wyrobów akcyzowych oraz zespół czynności, które składają się na proces oznaczania wyrobów akcyzowych znakami akcyzy, uwzględniając konieczność kontroli prawidłowości wykorzystania znaków akcyzy przez podmioty obowiązane do oznaczania wyrobów akcyzowych znakami akcyzy.
+
+**Art. 138.** (uchylony)
 
 ### DZIAŁ VIA Ewidencje i inne dokumentacje
 

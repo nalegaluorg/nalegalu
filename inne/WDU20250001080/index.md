@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-07-25 |
 | Data wydania | 2025-08-07 |
-| Ostatnia zmiana | 2026-06-30 |
+| Ostatnia zmiana | 2026-10-16 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001080) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/1080/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -44,14 +44,14 @@ source: pdf
 
 2. Ilekroć w niniejszej ustawie jest mowa o:
 
-- **1)** inwestorze kluczowej inwestycji – należy przez to rozumieć:
+- **1)** inwestorze kluczowej inwestycji – należy przez to rozumieć: 4;
     - **a)** jednostkę organizacyjną podległą Ministrowi Obrony Narodowej lub przez niego nadzorowaną,
     - **b)** służby specjalne w rozumieniu art. 11 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (Dz. U. z 2025 r. poz. 902),
     - **c)** ministra właściwego do spraw wewnętrznych lub jednostki organizacyjne podległe temu ministrowi lub przez niego nadzorowane,
     - **d)** organy podległe ministrowi właściwemu do spraw wewnętrznych lub przez niego nadzorowane,
-    - **e)** urzędy lub jednostki organizacyjne podległe organom, o których mowa w lit. e, lub przez nie nadzorowane,
+    - **e)** urzędy lub jednostki organizacyjne podległe organom, o których mowa w lit. d, lub przez nie nadzorowane,
     - **f)** spółkę prowadzącą działalność w ramach przemysłowego potencjału obronnego w rozumieniu art. 4 pkt 1 ustawy z dnia 7 października 1999 r. o wspieraniu restrukturyzacji przemysłowego potencjału obronnego i modernizacji technicznej Sił Zbrojnych Rzeczypospolitej Polskiej (Dz. U. z 2020 r. poz. 1663),
-    - **g)** innego wykonawcę wskazanego w programie, o którym mowa w art. 14 ust. 4;
+    - **g)** innego wykonawcę wskazanego w programie, o którym mowa w art. 14 ust.
 
 - **2)** inwestorze strategicznej inwestycji – należy przez to rozumieć:
     - **a)** jednostkę organizacyjną podległą Ministrowi Obrony Narodowej lub przez niego nadzorowaną, z wyłączeniem Agencji Mienia Wojskowego oraz Zakładu Inwestycji Organizacji Traktatu Północnoatlantyckiego,
@@ -106,8 +106,8 @@ source: pdf
     - **b)** granic obszaru, w stosunku do którego decyzja o zezwoleniu na realizację strategicznej inwestycji w zakresie potrzeb obronności państwa ma wywołać skutek, o którym mowa w art. 9 ust. 1 pkt 10 lit. i,
     - **c)** granic obszaru, w stosunku do którego decyzja o zezwoleniu na realizację strategicznej inwestycji w zakresie potrzeb obronności państwa ma wywołać skutek, o którym mowa w art. 30 ust. 1;
 
-- **3)** informacje niezbędne do ustanowienia strefy ochronnej terenu zamkniętego:
-    - **a)** określenie granic strefy ochronnej terenu zamkniętego, przedstawionych na kopii aktualnej mapy zasadniczej lub w przypadku jej braku na kopii aktualnej mapy ewidencyjnej obejmujących lokalizację przestrzenną obszaru objętego proponowaną strefą ochronną terenu zamkniętego przedstawioną w postaci wektorowej w obowiązującym państwowym systemie odniesień przestrzennych, z zastosowaniem formatu danych, o którym mowa w przepisach wydanych na podstawie art. 18 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2024 r. poz. 1557 i 1717 oraz z 2025 r. poz. 1006 i 1019),
+- **3)** informacje niezbędne do ustanowienia strefy ochronnej terenu zamkniętego: 1006 i 1019),
+    - **a)** określenie granic strefy ochronnej terenu zamkniętego, przedstawionych na kopii aktualnej mapy zasadniczej lub w przypadku jej braku na kopii aktualnej mapy ewidencyjnej obejmujących lokalizację przestrzenną obszaru objętego proponowaną strefą ochronną terenu zamkniętego przedstawioną w postaci wektorowej w obowiązującym państwowym systemie odniesień przestrzennych, z zastosowaniem formatu danych, o którym mowa w przepisach wydanych na podstawie art. 18 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2024 r. poz. 1557 i 1717 oraz z 2025 r. poz.
     - **b)** wykaz działek ewidencyjnych leżących w całości albo części na obszarze, na którym ma być ustanowiona strefa ochronna terenu zamkniętego, wraz z identyfikatorami tych działek w postaci tabelarycznej zawierającej dane z ewidencji gruntów i budynków,
     - **c)** określenie aktualnego stanu zagospodarowania obszaru, na którym ma zostać ustanowiona strefa ochronna terenu zamkniętego,
     - **d)** zakazy i ograniczenia w zagospodarowaniu lub korzystaniu z terenów, mające obowiązywać na obszarze strefy ochronnej terenu zamkniętego, o których mowa w art. 38;
@@ -126,11 +126,11 @@ source: pdf
 - **11)** wskazanie nieruchomości lub ich części, z których korzystanie będzie ograniczone, zgodnie z art. 9 ust. 1 pkt 10 lit. i;
 - **12)** wskazanie gruntów stanowiących własność Skarbu Państwa pokrytych wodami, w przypadku inwestycji realizowanych na śródlądowych wodach płynących, o których mowa w art. 211 ust. 2 ustawy z dnia 20 lipca 2017 r. – Prawo wodne, gruntów stanowiących pas drogowy drogi publicznej lub gruntów objętych obszarem kolejowym, jeżeli inwestycja wymaga przejścia przez te grunty;
 - **13)** trzy egzemplarze projektu zagospodarowania działki lub terenu oraz projektu architektoniczno-budowlanego wraz z zaświadczeniem, o którym mowa w art. 12 ust. 7 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2025 r. poz. 418 i 1080), z uwzględnieniem art. 12 ust. 7a oraz art. 34 ust. 3da pkt 2 tej ustawy, aktualnym na dzień opracowania projektu;
-- **14)** opinie: poz. 884), poz. 184),
+- **14)** opinie: poz. 884), 3 pkt 2 ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym (Dz. U. z 2023 r. poz. 122 oraz z 2024 r. poz. 834, 1222, 1473, 1572 i 1907), 2 pkt 10a tej ustawy, poz. 1530, 1572, 1717, 1756 i 1907 oraz z 2025 r. poz. 39);
     - **a)** ministra właściwego do spraw zdrowia – w odniesieniu do obiektów budowlanych lokalizowanych na obszarach, którym został nadany status uzdrowiska albo obszaru ochrony uzdrowiskowej,
     - **b)** ministra właściwego do spraw środowiska – w odniesieniu do złóż strategicznych,
     - **c)** ministra właściwego do spraw gospodarki morskiej – w odniesieniu do nieruchomości, o których mowa w art. 3 ust. 1 pkt 1 ustawy z dnia 20 grudnia 1996 r. o portach i przystaniach morskich (Dz. U. z 2023 r. poz. 1796),
-    - **d)** Prezesa Urzędu Lotnictwa Cywilnego oraz ministra właściwego do spraw wewnętrznych – w odniesieniu do obiektów budowanych w granicach powierzchni ograniczających przeszkody lub powierzchni ograniczających zabudowę lub stanowiących przeszkody lotnicze, o których mowa w ustawie z dnia 3 lipca 2002 r. – Prawo lotnicze (Dz. U. z 2023 r. poz. 2110, z późn. zm. ),
+    - **d)** Prezesa Urzędu Lotnictwa Cywilnego oraz Komendanta Głównego Policji albo Komendanta Głównego Straży Granicznej – w odniesieniu do obiektów budowanych w granicach powierzchni ograniczających przeszkody lub powierzchni ograniczających zabudowę lub stanowiących przeszkody lotnicze, o których mowa w ustawie z dnia 3 lipca 2002 r. – Prawo lotnicze (Dz. U. z 2023 r. poz. 2110, z późn. zm. ),
     - **e)** właściwego dyrektora urzędu morskiego – w odniesieniu do obszarów pasa nadbrzeżnego, o którym mowa w art. 36 ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej, oraz portów i przystani morskich w rozumieniu art. 2 pkt 2 ustawy z dnia 20 grudnia 1996 r. o portach i przystaniach morskich,
     - **f)** właściwego wojewódzkiego konserwatora zabytków – w odniesieniu do zabytków objętych formami ochrony zabytków, o których mowa w art. 7 pkt 1 i 2–4 ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami (Dz. U. z 2024 r. poz. 1292 i 1907), lub ujętych w wojewódzkiej lub gminnej ewidencji zabytków,
     - **g)** ministra właściwego do spraw kultury i ochrony dziedzictwa narodowego – w odniesieniu do zabytków objętych formami ochrony zabytków, o których mowa w art. 7 pkt 1 i 1a ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami, odpowiednio w sprawie skreślenia zabytku z rejestru zabytków i Listy Skarbów Dziedzictwa,
@@ -138,20 +138,20 @@ source: pdf
     - **i)** dyrektora właściwego regionalnego zarządu gospodarki Wodnej Państwowego Gospodarstwa Wodnego Wody Polskie – w odniesieniu do inwestycji obejmujących wykonywanie urządzeń wodnych, o których mowa w art. 16 pkt 65 ustawy z dnia 20 lipca 2017 r. – Prawo wodne, oraz lokalizowania nowych obiektów budowlanych na obszarach szczególnego zagrożenia powodzią, o których mowa w art. 16 pkt 34 tej ustawy,
     - **j)** właściwego regionalnego dyrektora ochrony środowiska – w odniesieniu do innych niż park narodowy i jego otulina obszarów objętych ochroną na podstawie ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody,
     - **k)** dyrektora właściwej regionalnej dyrekcji Państwowego Gospodarstwa Leśnego Lasy Państwowe – w odniesieniu do gruntów leśnych stanowiących własność Skarbu Państwa, będących w zarządzie Państwowego Gospodarstwa Leśnego Lasy Państwowe, zwanego dalej „Lasami Państwowymi”,
-    - **l)** dyrektora Rządowego Centrum Bezpieczeństwa – w odniesieniu do obiektów, które zostały zakwalifikowane jako infrastruktura krytyczna w rozumieniu art. 3 pkt 2 ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym (Dz. U. z 2023 r. poz. 122 oraz z 2024 r. poz. 834, 1222, 1473, 1572 i 1907),
+    - **l)** dyrektora Rządowego Centrum Bezpieczeństwa – w odniesieniu do obiektów, które zostały zakwalifikowane jako infrastruktura krytyczna w rozumieniu art.
     - **m)** właściwego organu nadzoru górniczego – w odniesieniu do inwestycji w granicach terenu górniczego,
-    - **n)** Spółki Celowej w rozumieniu art. 2 pkt 10 ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym (Dz. U. z 2024 r. poz. 1747) – w odniesieniu do obszaru otoczenia Centralnego Portu Komunikacyjnego lub obszarów objętych Strategicznym Studium Lokalizacyjnym w rozumieniu art. 2 pkt 10a tej ustawy,
+    - **n)** Spółki Celowej w rozumieniu art. 2 pkt 10 ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym (Dz. U. z 2024 r. poz. 1747) – w odniesieniu do obszaru otoczenia Centralnego Portu Komunikacyjnego lub obszarów objętych Strategicznym Studium Lokalizacyjnym w rozumieniu art.
     - **o)** właściwego podmiotu wykonującego prawa właścicielskie, zgodnie z art. 212 ust. 1 ustawy z dnia 20 lipca 2017 r. – Prawo wodne w stosunku do gruntów stanowiących własność Skarbu Państwa pokrytych wodami – w odniesieniu do sposobu, miejsca i warunków umieszczenia inwestycji na tych gruntach,
     - **p)** właściwego zarządcy infrastruktury kolejowej lub innego właściwego podmiotu zarządzającego obszarem kolejowym – w odniesieniu do obszarów kolejowych w rozumieniu art. 4 pkt 8 ustawy z dnia 28 marca 2003 r. o transporcie kolejowym (Dz. U. z 2024 r. poz. 697 i 731),
     - **q)** organów właściwych w sprawach ochrony gruntów rolnych i leśnych oraz melioracji wodnych – w odniesieniu do gruntów wykorzystywanych na cele rolne i leśne, o których mowa w ustawie z dnia 3 lutego 1995 r. o ochronie gruntów rolnych i leśnych (Dz. U. z 2024 r. poz. 82),
     - **r)** właściwego miejscowo zarządu województwa, zarządu powiatu oraz wójta (burmistrza, prezydenta miasta) – w odniesieniu do realizowanej inwestycji,
     - **s)** właściwego organu, o którym mowa w art. 10 ust. 1 ustawy z dnia 14 marca 1985 r. o Państwowej Inspekcji Sanitarnej (Dz. U. z 2024 r. poz. 416) – w odniesieniu do oddziaływania obiektu na zabudowania sąsiednie oraz w zakresie rozwiązań higieniczno-sanitarnych,
     - **t)** właściwego zarządcy drogi – w odniesieniu do obszarów pasa drogowego, w zakresie potrzeb przebudowy drogi publicznej, lokalizacji i parametrów technicznych zjazdów – jeżeli wniosek dotyczy przebudowy drogi publicznej, budowy lub przebudowy zjazdów, oraz sposobu, miejsca i warunków umieszczenia w pasie drogowym urządzeń niezwiązanych z potrzebami zarządzania drogami lub potrzebami ruchu drogowego – zgodnie z ustawą z dnia 21 marca 1985 r. o drogach publicznych (Dz. U. z 2025 r. poz. 889),
-    - **u)** właściwego miejscowo komendanta oddziału Straży Granicznej – w odniesieniu do obszarów strefy nadgranicznej, o której mowa w ustawie z dnia 12 października 1990 r. o ochronie granicy państwowej (Dz. U. z 2025 r.
+    - **u)** właściwego miejscowo komendanta oddziału Straży Granicznej – w odniesieniu do obszarów strefy nadgranicznej, o której mowa w ustawie z dnia 12 października 1990 r. o ochronie granicy państwowej (Dz. U. z 2025 r. poz. 184),
     - **v)** ministra właściwego do spraw środowiska – w odniesieniu do głównych zbiorników wód podziemnych,
     - **w)** właściwego marszałka województwa – w odniesieniu do zasobów ujęć wód podziemnych,
     - **x)** właściwego miejscowo wojewody – w odniesieniu do ustanowionych stref ochronnych ujęć wód podziemnych i obszarów ochronnych zbiorników wód podziemnych,
-    - **y)** właściwych instytucji zarządzających funduszami europejskimi oraz instytucji pośredniczących zawierających umowy o dofinansowanie – w odniesieniu do nieruchomości, na których są realizowane lub zrealizowano operacje przy wykorzystaniu środków, o których mowa w art. 5 ust. 1 pkt 2 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2024 r. poz. 1530, 1572, 1717, 1756 i 1907 oraz z 2025 r. poz. 39);
+    - **y)** właściwych instytucji zarządzających funduszami europejskimi oraz instytucji pośredniczących zawierających umowy o dofinansowanie – w odniesieniu do nieruchomości, na których są realizowane lub zrealizowano operacje przy wykorzystaniu środków, o których mowa w art. 5 ust. 1 pkt 2 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2024 r.
 
 - **15)** aktualne na dzień złożenia wniosku wypisy oraz wyrysy lub mapy z ewidencji gruntów i budynków.
 
@@ -286,7 +286,9 @@ source: pdf
     - **h)** obowiązku budowy lub przebudowy zjazdów,
     - **i)** określenia ograniczeń w korzystaniu z nieruchomości dla realizacji obowiązków, o których mowa w lit. b, c oraz e–h,
     - **j)** zezwolenia na wykonanie obowiązków określonych w lit. b, c oraz e–h,
-    - **k)** działań, rozwiązań i obowiązków określonych na podstawie art. 5 ust. 4 lub 5.
+    - **k)** działań, rozwiązań i obowiązków określonych na podstawie art. 5 ust. 4 lub
+
+5.
 
 2. Do ograniczeń w korzystaniu, o których mowa w ust. 1 pkt 10 lit. i, przepisy art. 124 ust. 4–7 i art. 124a ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami stosuje się odpowiednio.
 
@@ -597,7 +599,8 @@ source: pdf
 
 1. Wojewoda, na wniosek:
 
-- **1)** Szefa Centralnego Wojskowego Centrum Rekrutacji, o którym mowa w ustawie z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. z 2025 r. poz. 825, 1014 i 1080),
+- **1)** Szefa Centralnego Wojskowego Centrum Rekrutacji, o którym mowa w ustawie z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. z 2025 r. poz. 825, 1014 i
+- **1080)** ,
 - **2)** inwestora strategicznej inwestycji o wydanie decyzji o zezwoleniu na realizację strategicznej inwestycji w zakresie potrzeb obronności państwa, o którym mowa w art. 4 ust. 1, o ile zawarto w nim informacje niezbędne do ustanowienia strefy ochronnej terenu zamkniętego – ustanawia, w drodze aktu prawa miejscowego, strefę ochronną terenu zamkniętego, wskazując granice tej strefy oraz zakazy i ograniczenia w zagospodarowaniu lub korzystaniu z terenów obowiązujące na jej obszarze.
 
 2. Wniosek, o którym mowa w ust. 1 pkt 1, składa się w postaci papierowej, w dwóch egzemplarzach, albo w postaci elektronicznej, opatrując wniosek kwalifikowanym podpisem elektronicznym.
@@ -704,19 +707,4 @@ source: pdf
 **Art. 46.** Wójt (burmistrz, prezydent miasta) przekazuje, w terminie 60 dni od dnia wejścia w życie niniejszej ustawy, właściwemu wojewodzie niezrealizowane wnioski otrzymane od Szefa Centralnego Wojskowego Centrum Rekrutacji, o którym mowa w ustawie zmienianej w art. 45, dotyczące ustalenia strefy ochronnej terenu zamkniętego w trybie ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym. Do rozpatrzenia tych wniosków stosuje się przepisy rozdziału 5.
 
 **Art. 47.** Ustawa wchodzi w życie po upływie 30 dni od dnia ogłoszenia.
-
-## Załącznik
-
-DOPUSZCZALNE POZIOMY HAŁASU DLA TERENÓW ZAMKNIĘTYCH, O KTÓRYCH MOWA W ART. 3 UST. 1 USTAWY Z DNIA 25 LIPCA 2025 R. O SZCZEGÓLNYCH ZASADACH PRZYGOTOWANIA I REALIZACJI STRATEGICZNYCH INWESTYCJI W ZAKRESIE POTRZEB OBRONNOŚCI PAŃSTWA LUB KLUCZOWYCH INWESTYCJI W ZAKRESIE POTRZEB OBRONNOŚCI PAŃSTWA LUB BEZPIECZEŃSTWA PUBLICZNEGO ORAZ USTANAWIANIA STREF OCHRONNYCH TERENÓW ZAMKNIĘTYCH Dopuszczalny poziom hałasu w [dB] dla terenów zamkniętych ustalonych przez Ministra Obrony Narodowej lub ministra właściwego do spraw aktywów państwowych Lp. Rodzaj terenu L L L L przedział czasu przedział czasu przedział czasu przedział czasu odniesienia odniesienia odniesienia odniesienia równy równy równy równy 16 godzinom 8 godzinom 16 godzinom 8 godzinom
-a) Strefa ochronna „A” uzdrowiska 1 50 45 50 45
-b) Tereny szpitali poza miastem
-a) Tereny zabudowy mieszkaniowej jednorodzinnej
-b) Tereny zabudowy związane ze stałym lub czasowym poby2 tem dzieci 61 56 64 59 i młodzieży
-c) Tereny domów opieki społecznej
-d) Tereny szpitali w miastach
-a) Tereny zabudowy mieszkaniowej wielorodzinnej i zamieszkania zbiorowego
-b) Tereny zabudowy 3 zagrodowej 65 56 68 59
-c) Tereny rekreacyjno-wypoczynkowe
-d) Tereny mieszkaniowo-usługowe Tereny w strefie 4 śródmiejskiej miast 68 60 70 65 powyżej 100 tys.
-mieszkańców
 

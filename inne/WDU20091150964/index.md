@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2009-06-19 |
 | Data wydania | 2009-07-21 |
-| Ostatnia zmiana | 2025-11-26 |
+| Ostatnia zmiana | 2026-10-08 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20091150964) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2009/964/text.pdf) |
 
 **Art. 1.**
@@ -39,7 +39,7 @@ source: pdf
 
 - **1)** lokal mieszkalny – samodzielny lokal mieszkalny w rozumieniu art. 2 ust. 2 zdanie pierwsze ustawy z dnia 24 czerwca 1994 r. o własności lokali (Dz. U. z 2021 r. poz. 1048 oraz z 2023 r. poz. 1688), położony na terytorium Rzeczypospolitej Polskiej, oraz taki lokal mieszkalny wraz z pomieszczeniami przynależnymi w rozumieniu art. 2 ust. 4 tej ustawy;
 - **2)** dom jednorodzinny – budynek mieszkalny w rozumieniu przepisów ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2025 r. poz. 418 i 1080), położony na terytorium Rzeczypospolitej Polskiej, w którym nie znajduje się będący własnością kredytobiorcy lokal użytkowy;
-- **3)** instytucja kredytująca – bank krajowy, oddział instytucji kredytowej, oddział banku zagranicznego, o których mowa w art. 4 ust. 1 pkt 1, 18 i 20 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2024 r. poz. 1646, z późn. zm. ) albo spółdzielczą kasę oszczędnościowo-kredytową, które udzieliły kredytu mieszkaniowego.
+- **3)** instytucja kredytująca – bank krajowy, oddział instytucji kredytowej, oddział z państwa trzeciego, o których mowa w art. 4 ust. 1 pkt 1, 18 i 20a ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, z późn. zm. ), albo spółdzielczą kasę oszczędnościowo-kredytową, które udzieliły kredytu mieszkaniowego.
 
 2. Kredytem mieszkaniowym w rozumieniu ustawy jest kredyt udzielony na:
 
