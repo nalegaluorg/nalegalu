@@ -22,7 +22,6 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-05-14 |
 | Data wydania | 2026-05-22 |
-| Wejście w życie | 2026-05-23 |
-| Ostatnia zmiana | 2026-05-25 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000674) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/674/text.pdf) |
 

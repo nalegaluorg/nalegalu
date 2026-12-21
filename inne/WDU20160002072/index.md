@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2016-11-30 |
 | Data wydania | 2016-12-19 |
-| Ostatnia zmiana | 2024-03-14 |
+| Ostatnia zmiana | 2026-11-10 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160002072) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2016/2072/text.pdf) |
 
 ### DZIAŁ I Organizacja Trybunału Konstytucyjnego

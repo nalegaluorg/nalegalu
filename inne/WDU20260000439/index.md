@@ -22,8 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-03-26 |
 | Data wydania | 2026-03-31 |
-| Wejście w życie | 2026-04-15 |
-| Ostatnia zmiana | 2026-04-01 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000439) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/439/text.pdf) |
 
 1. Legitymacja szkolna jest kartą wykonaną z polichlorku winylu (PCV) formatu ID-1, która może zawierać układ elektroniczny z interfejsem bezstykowym.

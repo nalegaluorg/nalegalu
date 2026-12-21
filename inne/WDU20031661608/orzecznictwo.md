@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 9 lipca 2003 r. o zatrudnianiu pracowników tymczasowych*
 
-Łącznie: **164** orzeczeń
-(pominięto 56 orzeczeń sądów rejonowych)
+Łącznie: **166** orzeczeń
+(pominięto 57 orzeczeń sądów rejonowych)
 
 ## art. 1 (14)
 
@@ -78,12 +78,13 @@ Orzeczenia powołujące: *Ustawa z dnia 9 lipca 2003 r. o zatrudnianiu pracownik
 - 2015-11-13 | SO | [III AUa 769/15](https://www.saos.org.pl/judgments/193084) | Wyrok
 - 2017-06-01 | SO | [VII U 2595/15](https://www.saos.org.pl/judgments/298744) | Wyrok
 
-## art. 5 (6)
+## art. 5 (7)
 
 - 2009-10-27 | SN | [II UK 63/09](https://www.saos.org.pl/judgments/91125) | Wyrok ★
 - 2019-01-30 | SO | [III AUa 761/18](https://www.saos.org.pl/judgments/369039) | Wyrok
 - 2013-05-21 | SO | [III APa 6/13](https://www.saos.org.pl/judgments/13690) | Wyrok
 - 2024-04-10 | SO | [VI P 142/18](https://www.saos.org.pl/judgments/515801) | Wyrok
+- 2026-04-15 | SO | [VIII P 11/22](https://www.saos.org.pl/judgments/548860) | Uzasadnienie
 - 2018-09-13 | SO | [VIII Pa 115/18](https://www.saos.org.pl/judgments/353010) | Uzasadnienie
 - 2018-01-16 | SO | [VIII Pa 248/17](https://www.saos.org.pl/judgments/324263) | Uzasadnienie
 
@@ -126,7 +127,7 @@ Orzeczenia powołujące: *Ustawa z dnia 9 lipca 2003 r. o zatrudnianiu pracownik
 - 2017-02-07 | SO | [III AUa 1472/16](https://www.saos.org.pl/judgments/409859) | Wyrok
 - 2014-05-20 | SO | [III AUa 30/14](https://www.saos.org.pl/judgments/52378) | Wyrok
 
-## art. 9 (40)
+## art. 9 (42)
 
 - 2009-10-27 | SN | [II UK 63/09](https://www.saos.org.pl/judgments/91125) | Wyrok ★
 - 2021-06-30 | SO | [III AUa 378/21](https://www.saos.org.pl/judgments/442418) | Wyrok
@@ -157,12 +158,14 @@ Orzeczenia powołujące: *Ustawa z dnia 9 lipca 2003 r. o zatrudnianiu pracownik
 - 2014-03-19 | SO | [I ACa 1233/13](https://www.saos.org.pl/judgments/42417) | Wyrok
 - 2013-05-21 | SO | [III APa 6/13](https://www.saos.org.pl/judgments/13690) | Wyrok
 - 2021-12-29 | SO | [III APa 21/21](https://www.saos.org.pl/judgments/468380) | Uzasadnienie
+- 2026-06-16 | SO | [VII Pa 175/24](https://www.saos.org.pl/judgments/549496) | Wyrok
 - 2024-10-14 | SO | [VII U 1216/16](https://www.saos.org.pl/judgments/517429) | Wyrok
 - 2022-12-08 | SO | [VII U 1219/16](https://www.saos.org.pl/judgments/481316) | Wyrok
 - 2022-05-12 | SO | [VII U 1214/16](https://www.saos.org.pl/judgments/471165) | Wyrok
 - 2021-08-04 | SO | [VII U 1269/16](https://www.saos.org.pl/judgments/448762) | Wyrok
 - 2021-08-04 | SO | [VII U 1213/16](https://www.saos.org.pl/judgments/448757) | Wyrok
 - 2018-04-23 | SO | [VII U 295/18](https://www.saos.org.pl/judgments/345966) | Wyrok
+- 2026-04-15 | SO | [VIII P 11/22](https://www.saos.org.pl/judgments/548860) | Uzasadnienie
 - 2025-07-14 | SO | [VIII U 1750/24](https://www.saos.org.pl/judgments/535198) | Uzasadnienie
 - 2020-09-15 | SO | [VIII P 2/17](https://www.saos.org.pl/judgments/422025) | Uzasadnienie
 - 2020-04-16 | SO | [VIII Pa 157/19](https://www.saos.org.pl/judgments/412089) | Zarządzenie

@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 kwietnia 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o usługach płatniczych
 
+*USTAWA z dnia 19 sierpnia 2011 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2026 poz. 623 |
@@ -22,17 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-04-17 |
 | Data wydania | 2026-05-11 |
-| Ostatnia zmiana | 2026-05-12 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000623) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/623/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych (Dz. U. z 2025 r. poz. 611), z uwzględnieniem stanu prawnego na dzień 13 kwietnia 2026 r. oraz zmian wprowadzonych:
-1) ustawą z dnia 25 czerwca 2025 r. o zmianie niektórych ustaw w związku z zapewnieniem operacyjnej odporności cyfrowej sektora finansowego oraz emitowaniem europejskich zielonych obligacji (Dz. U. poz. 1069);
-2) ustawą z dnia 23 stycznia 2026 r. o zmianie niektórych ustaw związanych z funkcjonowaniem rynku finansowego oraz ochroną uczestników tego rynku (Dz. U. poz. 340).
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje:
-1) art. 18 i art. 20 ustawy z dnia 25 czerwca 2025 r. o zmianie niektórych ustaw w związku z zapewnieniem operacyjnej odporności cyfrowej sektora finansowego oraz emitowaniem europejskich zielonych obligacji (Dz. U. poz. 1069), które stanowią: „ Art. 18. Dotychczasowe przepisy wykonawcze wydane na podstawie art. 61 ust. 3 ustawy zmienianej w art. 10 zachowują moc do dnia wejścia w życie nowych przepisów wykonawczych wydanych na podstawie art. 61 ust. 3 ustawy zmienianej w art. 10, jednak nie dłużej niż przez 12 miesięcy od dnia wejścia w życie niniejszej ustawy.” „Art. 20. Ustawa wchodzi w życie z dniem następującym po dniu ogłoszenia.”;
-2) art. 12 ustawy z dnia 23 stycznia 2026 r. o zmianie niektórych ustaw związanych z funkcjonowaniem rynku finansowego oraz ochroną uczestników tego rynku (Dz. U. poz. 340), który stanowi: „ Art. 12. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia, z wyjątkiem art. 7 pkt 2, 3, 6 i 7, które wchodzą w życie z dniem 9 stycznia 2027 r.”. Marszałek Sejmu: W. Czarzasty
-USTAWA z dnia 19 sierpnia 2011 r.
-o usługach płatniczych
 
 ### DZIAŁ I Przepisy ogólne
 
@@ -77,7 +70,7 @@ o usługach płatniczych
 
 - **8)** hybrydowa instytucja pieniądza elektronicznego – instytucję pieniądza elektronicznego wykonującą oprócz wydawania pieniądza elektronicznego, usług płatniczych lub działalności, o której mowa w art. 132j ust. 1 pkt 1 i 2 oraz ust. 3, inną działalność gospodarczą;
 - **9)** hybrydowa instytucja płatnicza – instytucję płatniczą wykonującą oprócz usług płatniczych, wydawania pieniądza elektronicznego lub działalności, o której mowa w art. 74 ust. 1 pkt 1 i 2 oraz ust. 3, inną działalność gospodarczą;
-- **9a)** hybrydowe biuro usług płatniczych – biuro usług płatniczych wykonujące oprócz usługi płatniczej, o której mowa w art. 3 ust. 1 pkt 6, inną działalność gospodarczą; 9aa) hybrydowa mała instytucja płatnicza – małą instytucję płatniczą wykonującą oprócz którejkolwiek z usług płatniczych, o których mowa w art. 3 ust. 1 pkt 1–6, lub działalności, o której mowa w art. 74 ust. 1 pkt 1 i ust. 3, inną działalność gospodarczą; 9ab) ICT – technologie informacyjno-komunikacyjne, o których mowa w przepisach rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2554 z dnia 14 grudnia 2022 r. w sprawie operacyjnej odporności cyfrowej sektora finansowego i zmieniającego rozporządzenia (WE) nr 1060/2009, (UE) nr 648/2012, (UE) nr 600/2014, (UE) nr 909/2014 oraz (UE) 2016/1011 (Dz. Urz. UE L 333 z 27.12.2022, str. 1, z późn. zm. ), zwanym dalej „rozporządzeniem 2022/2554”;
+- **9a)** hybrydowe biuro usług płatniczych – biuro usług płatniczych wykonujące oprócz usługi płatniczej, o której mowa w art. 3 ust. 1 pkt 6, inną działalność gospodarczą; 9aa) hybrydowa mała instytucja płatnicza – małą instytucję płatniczą wykonującą oprócz którejkolwiek z usług płatniczych, o których mowa w art. 3 ust. 1 pkt 1– 6, lub działalności, o której mowa w art. 74 ust. 1 pkt 1 i ust. 3, inną działalność gospodarczą; 9ab) ICT – technologie informacyjno-komunikacyjne, o których mowa w przepisach rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2554 z dnia 14 grudnia 2022 r. w sprawie operacyjnej odporności cyfrowej sektora finansowego i zmieniającego rozporządzenia (WE) nr 1060/2009, (UE) nr 648/2012, (UE) nr 600/2014, (UE) nr 909/2014 oraz (UE) 2016/1011 (Dz. Urz. UE L 333 z 27.12.2022, str. 1, z późn. zm. ), zwanym dalej „rozporządzeniem 2022/2554”;
 - **9b)** identyfikator dostawcy – kombinację cyfr pozwalającą na jednoznaczne zidentyfikowanie dostawcy usług płatniczych prowadzącego rachunki płatnicze i uczestniczącego w systemach płatności, o którym mowa w art. 4 ust. 2 pkt 4–6, 8 i 9;
 - **9c)** incydent – niespodziewane zdarzenie, które ma niekorzystny wpływ na integralność, dostępność, poufność, autentyczność lub ciągłość świadczenia usług płatniczych albo stwarza znaczne prawdopodobieństwo, że taki wpływ będzie mieć, lub serię takich zdarzeń;
 - **9d)** indywidualne dane uwierzytelniające – indywidualne dane zapewniane użytkownikowi przez dostawcę usług płatniczych do celów uwierzytelnienia;
@@ -91,7 +84,7 @@ o usługach płatniczych
 - **15a)** karta płatnicza – kartę uprawniającą do wypłaty gotówki lub umożliwiającą złożenie zlecenia płatniczego za pośrednictwem akceptanta lub agenta rozliczeniowego, akceptowaną przez akceptanta w celu otrzymania przez niego należnych mu środków, w tym kartę płatniczą w rozumieniu art. 2 pkt 15 rozporządzenia (UE) 2015/751; 15aa) (uchylony) 15ab) (uchylony) 15b) krajowa instytucja pieniądza elektronicznego – osobę prawną, która uzyskała zezwolenie, o którym mowa w art. 132a ust. 1, na prowadzenie działalności w charakterze instytucji pieniądza elektronicznego;
 - **16)** krajowa instytucja płatnicza – osobę prawną, która zgodnie z art. 60 ust. 1 uzyskała zezwolenie na prowadzenie działalności w charakterze instytucji płatniczej;
 - **16a)** krajowa transakcja płatnicza – transakcję płatniczą, w przypadku której dostawca płatnika i dostawca odbiorcy prowadzą działalność na terytorium Rzeczypospolitej Polskiej, w tym krajową transakcję płatniczą w rozumieniu art. 2 pkt 9 rozporządzenia (UE) 2015/751;
-- **16b)** kredyt w rachunku płatniczym – kredyt w rachunku oszczędnościowo-rozliczeniowym w rozumieniu art. 5 pkt 4 ustawy z dnia 12 maja 2011 r. o kredycie konsumenckim (Dz. U. z 2025 r. poz. 1362), zwanej dalej „ustawą o kredycie konsumenckim”, oraz kredyt płatniczy, o którym mowa w art. 74 ust. 3;
+- **16b)** kredyt w rachunku płatniczym – kredyt w rachunku oszczędnościoworozliczeniowym w rozumieniu art. 5 pkt 4 ustawy z dnia 12 maja 2011 r. o kredycie konsumenckim (Dz. U. z 2025 r. poz. 1362), zwanej dalej „ustawą o kredycie konsumenckim”, oraz kredyt płatniczy, o którym mowa w art. 74 ust. 3;
 - **17)** macierzyste państwo członkowskie – państwo członkowskie, na terenie którego dostawca lub wydawca pieniądza elektronicznego ma swoją siedzibę albo, jeżeli podmiot ten nie posiada siedziby zgodnie z właściwym dla niego prawem państwa członkowskiego, państwo członkowskie, w którym znajduje się jego główne miejsce wykonywania działalności;
 - **17a)** numer rozliczeniowy – unikatowy numer identyfikujący dostawcę usług płatniczych prowadzącego rachunki płatnicze i uczestniczącego w systemach płatności;
 - **17b)** mała instytucja płatnicza – osobę fizyczną, osobę prawną oraz jednostkę organizacyjną niebędącą osobą prawną, której ustawa przyznaje zdolność prawną, wpisaną do rejestru, o którym mowa w art. 4 ust. 3, prowadzącą działalność w zakresie którejkolwiek z usług płatniczych, o których mowa w art. 3 ust. 1 pkt 1–6, i nieprowadzącą działalności w zakresie usług płatniczych, o których mowa w art. 3 ust. 1 pkt 7 lub 8;
@@ -190,7 +183,7 @@ o usługach płatniczych
 2. Dostawcą może być wyłącznie:
 
 - **1)** bank krajowy w rozumieniu art. 4 ust. 1 pkt 1 ustawy – Prawo bankowe;
-- **2)** oddział banku zagranicznego w rozumieniu art. 4 ust. 1 pkt 20 ustawy – Prawo bankowe;
+- **2)** oddział z państwa trzeciego w rozumieniu art. 4 ust. 1 pkt 20a ustawy – Prawo bankowe;
 - **3)** instytucja kredytowa w rozumieniu art. 4 ust. 1 pkt 17 ustawy – Prawo bankowe i odpowiednio oddział instytucji kredytowej w rozumieniu art. 4 ust. 1 pkt 18 ustawy – Prawo bankowe;
 - **4)** instytucja pieniądza elektronicznego i oddział instytucji pieniądza elektronicznego – w przypadku gdy oddział znajduje się w państwie członkowskim, a siedziba takiej instytucji pieniądza elektronicznego znajduje się poza państwem członkowskim, o ile usługi płatnicze świadczone przez oddział są związane z wydawaniem pieniądza elektronicznego;
 - **5)** oddział podmiotu świadczącego w innym niż Rzeczpospolita Polska państwie członkowskim, zgodnie z prawem tego państwa, pocztowe usługi płatnicze, uprawnionego zgodnie z prawem tego państwa do świadczenia usług płatniczych oraz Poczta Polska Spółka Akcyjna w zakresie, w jakim odrębne przepisy upoważniają ją do świadczenia usług płatniczych;
@@ -230,7 +223,7 @@ o usługach płatniczych
 
 1. Dostawcy prowadzący rachunki płatnicze umożliwiające świadczenie usług, o których mowa w art. 3 ust. 1 pkt 2 lit. a lub c, nadają tym rachunkom unikatowy identyfikator.
 
-2. Przepisu ust. 1 nie stosuje się do rachunków bankowych służących do wykonywania transakcji płatniczych prowadzonych dla użytkownika przez bank krajowy, oddział banku zagranicznego, oddział instytucji kredytowej oraz NBP.
+2. Przepisu ust. 1 nie stosuje się do rachunków bankowych służących do wykonywania transakcji płatniczych prowadzonych dla użytkownika przez bank krajowy, [oddział banku zagranicznego] <oddział z państwa trzeciego>, oddział instytucji kredytowej oraz NBP.
 
 3. NBP nadaje numery rozliczeniowe dostawcom prowadzącym rachunki płatnicze i uczestniczącym w systemach płatności, z wyłączeniem dostawców, którym numery rozliczeniowe nadaje się na podstawie ustawy z dnia 29 sierpnia 1997 r. o Narodowym Banku Polskim (Dz. U. z 2022 r. poz. 2025 oraz z 2026 r. poz. 340) oraz ustawy – Prawo bankowe, oraz prowadzi wykaz tych numerów.
 
@@ -291,10 +284,10 @@ o usługach płatniczych
 - **4)** transakcji płatniczych obejmujących wykonywane niezawodowo gromadzenie i dostarczanie gotówki w ramach działalności nienastawionej na zysk lub charytatywnej, o której mowa w art. 4 ust. 1 pkt 3 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2025 r. poz. 1338);
 - **5)** usług, w ramach których odbiorca, na żądanie płatnika zgłoszone przed wykonaniem transakcji płatniczej mającej na celu dokonanie zapłaty za zakupione towary lub usługi, w ramach tej transakcji płatniczej wypłaca płatnikowi gotówkę (usług „cash back”);
 - **6)** wymiany walutowej z gotówki na gotówkę bez pośrednictwa rachunku płatniczego;
-- **7)** transakcji płatniczych opartych na jednym z następujących dokumentów w postaci papierowej, wystawionych na dostawcę w celu postawienia środków pieniężnych do dyspozycji odbiorcy: z 1937 r. poz. 175),
+- **7)** transakcji płatniczych opartych na jednym z następujących dokumentów w postaci papierowej, wystawionych na dostawcę w celu postawienia środków pieniężnych do dyspozycji odbiorcy:
     - **a)** czeku zgodnego z Konwencją w sprawie jednolitej ustawy o czekach (Dz. U. z 1937 r. poz. 181),
     - **b)** czeku podobnego do czeku, o którym mowa w lit. a, który podlega przepisom państw członkowskich niebędących stroną konwencji, o której mowa w lit. a,
-    - **c)** weksla trasowanego zgodnego z Konwencją w sprawie jednolitej ustawy o wekslach trasowanych i własnych (Dz. U.
+    - **c)** weksla trasowanego zgodnego z Konwencją w sprawie jednolitej ustawy o wekslach trasowanych i własnych (Dz. U. z 1937 r. poz. 175),
     - **d)** weksla trasowanego podobnego do weksla, o którym mowa w lit. c, który podlega przepisom państw członkowskich niebędących stroną konwencji, o której mowa w lit. c,
     - **e)** znaku legitymacyjnego, w tym voucherów,
     - **f)** czeku podróżnego,
@@ -361,7 +354,8 @@ o usługach płatniczych
 
 **Art. 6f.**
 
-- **10)** 1. Dostawca, o którym mowa w art. 4 ust. 2 pkt 1–4, 6, 9 i 11, w terminach określonych w art. 15 ust. 3 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 260/2012 z dnia 14 marca 2012 r. ustanawiającego wymogi techniczne i handlowe w odniesieniu do poleceń przelewu i poleceń zapłaty w euro oraz zmieniającego rozporządzenie (WE) nr 924/2009 oraz zgodnie z terminami określonymi w wykonawczych standardach technicznych przyjętych przez Komisję Europejską na podstawie art. 15 ust. 5 tego rozporządzenia, przekazuje KNF powiadomienie zawierające informacje za poprzedni rok kalendarzowy o:
+1. Dostawca, o którym mowa w art. 4 ust. 2 pkt 1–4, 6, 9 i 11, w terminach określonych w art. 15 ust. 3 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 260/2012 z dnia 14 marca 2012 r. ustanawiającego wymogi techniczne i handlowe w odniesieniu do poleceń przelewu i poleceń zapłaty w euro oraz zmieniającego rozporządzenie (WE) nr 924/2009 oraz zgodnie z terminami określonymi w wykonawczych standardach technicznych przyjętych przez Komisję Europejską na podstawie art. 15 ust. 5 tego rozporządzenia, przekazuje KNF powiadomienie zawierające informacje za poprzedni rok kalendarzowy o:
+
 - **1)** wysokości opłat za wykonywanie poleceń przelewu w walucie polskiej oraz w euro i poleceń przelewu natychmiastowego w walucie polskiej oraz poleceń przelewu natychmiastowego w euro oraz za prowadzenie rachunków płatniczych w walucie polskiej oraz w euro;
 - **2)** odsetku poleceń przelewu natychmiastowego w walucie polskiej oraz poleceń przelewu natychmiastowego w euro, które zostały odrzucone, oddzielnie dla krajowych transakcji płatniczych i transgranicznych transakcji płatniczych, ze względu na zastosowanie ukierunkowanych finansowych środków ograniczających, o których mowa w art. 2 pkt 1e rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 260/2012 z dnia 14 marca 2012 r. ustanawiającego wymogi techniczne i handlowe w odniesieniu do poleceń przelewu i poleceń zapłaty w euro oraz zmieniającego rozporządzenie (WE) nr 924/2009;
 - **3)** wolumenie i wartości poleceń przelewu natychmiastowego w walucie polskiej oraz poleceń przelewu natychmiastowego w euro dotyczących krajowych transakcji płatniczych i transgranicznych transakcji płatniczych wykonanych przez dostawców, o których mowa w art. 4 ust. 2 pkt 1–4, 6, 9 i 11, w poprzednim roku kalendarzowym.
@@ -411,10 +405,11 @@ o usługach płatniczych
 
 **Art. 9a.**
 
-- **13)** 1. Instytucja płatnicza lub instytucja pieniądza elektronicznego ubiegające się o uczestnictwo w systemach płatności w rozumieniu art. 1 pkt 1 ustawy o ostateczności rozrachunku, o których mowa w art. 15 tej ustawy, oraz uczestniczące w tych systemach posiadają i aktualizują:
+1. Instytucja płatnicza lub instytucja pieniądza elektronicznego ubiegające się o uczestnictwo w systemach płatności w rozumieniu art. 1 pkt 1 ustawy o ostateczności rozrachunku, o których mowa w art. 15 tej ustawy, oraz uczestniczące w tych systemach posiadają i aktualizują:
+
 - **1)** opis środków podjętych w celu ochrony środków pieniężnych użytkowników;
 - **2)** opis zasad zarządzania i mechanizmów kontroli wewnętrznej w odniesieniu do usług płatniczych lub usług w zakresie wydawania pieniądza elektronicznego, w tym procedur dotyczących podejmowania decyzji, procedur zarządzania ryzykiem i procedur księgowych;
-- **3)** opis rozwiązań w zakresie korzystania z usług technologii informacyjno-komunikacyjnych, stosowanych zgodnie z art. 6 i art. 7 rozporządzenia 2022/2554;
+- **3)** opis rozwiązań w zakresie korzystania z usług technologii informacyjnokomunikacyjnych, stosowanych zgodnie z art. 6 i art. 7 rozporządzenia 2022/2554;
 - **4)** plan likwidacji na wypadek upadłości, dostosowany do przewidywanej wielkości i modelu biznesowego instytucji płatniczej lub instytucji pieniądza elektronicznego.
 
 2. W przypadku gdy krajowa instytucja płatnicza lub krajowa instytucja pieniądza elektronicznego chronią środki pieniężne użytkowników przez ich deponowanie w sposób określony odpowiednio w art. 78 ust. 1 pkt 2 lit. a lub art. 132n ust. 1 pkt 2 lit. a lub inwestowanie zgodnie z przepisami wykonawczymi wydanymi odpowiednio na podstawie art. 79 lub art. 132o lub unijna instytucja płatnicza lub unijna instytucja pieniądza elektronicznego chronią środki pieniężne użytkowników w sposób określony w przepisach prawa macierzystego państwa członkowskiego, opis, o którym mowa w ust. 1 pkt 1, zawiera:
@@ -430,7 +425,7 @@ o usługach płatniczych
 
 4. W przypadku gdy krajowa instytucja płatnicza lub krajowa instytucja pieniądza elektronicznego chronią środki pieniężne użytkowników w sposób określony odpowiednio w art. 78 ust. 2 lub art. 132n ust. 2 oraz w przypadku gdy unijna instytucja płatnicza lub unijna instytucja pieniądza elektronicznego chronią środki pieniężne w sposób określony w przepisach macierzystego państwa członkowskiego opis, o którym mowa w ust. 1 pkt 1, zawiera:
 
-- **1)** potwierdzenie, że umowa gwarancji bankowej albo ubezpieczeniowej albo umowa ubezpieczenia nie została zawarta z zakładem ubezpieczeń, bankiem krajowym, instytucją kredytową, oddziałem instytucji kredytowej lub oddziałem banku zagranicznego, które należą do tej samej grupy co instytucja płatnicza lub instytucja pieniądza elektronicznego;
+- **1)** potwierdzenie, że umowa gwarancji bankowej albo ubezpieczeniowej albo umowa ubezpieczenia nie została zawarta z zakładem ubezpieczeń, bankiem krajowym, instytucją kredytową, oddziałem instytucji kredytowej lub [oddziałem banku zagranicznego] <oddziałem z państwa trzeciego>, które należą do tej samej grupy co instytucja płatnicza lub instytucja pieniądza elektronicznego;
 - **2)** informacje na temat procesu uzgodnień służących zapewnieniu, aby umowa gwarancji bankowej albo ubezpieczeniowej albo umowa ubezpieczenia były wystarczające do wypełnienia przez cały czas obowiązków instytucji płatniczej lub instytucji pieniądza elektronicznego w zakresie ochrony środków pieniężnych;
 - **3)** wskazanie czasu trwania i warunków odnowienia ochrony ubezpieczeniowej lub gwarancyjnej.
 
@@ -562,9 +557,7 @@ o usługach płatniczych
 
 10b. Zalecenia i wystąpienia, o których mowa w ust. 10a pkt 2, doręcza się na adres do doręczeń elektronicznych.
 
-11. W przypadku stwierdzenia naruszenia, o którym mowa odpowiednio w art. 3–5 i art. 8–12 rozporządzenia (UE) 2015/751, dokonanego przez unijną instytucję płatniczą, art. 107 ust. 1 i 3–8 stosuje się odpowiednio.
-
-12. Czynności podejmowane przez KNF w zakresie nadzoru nad przestrzeganiem przepisów rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 260/2012 z dnia 14 marca 2012 r. ustanawiającego wymogi techniczne i handlowe w odniesieniu do poleceń przelewu i poleceń zapłaty w euro oraz zmieniającego rozporządzenie (WE) nr 924/2009 przez dostawców, o których mowa w art. 4 ust. 2 pkt 1–4, 6, 9 i 11, polegają w szczególności na:
+11. W przypadku stwierdzenia naruszenia, o którym mowa odpowiednio w art. 3–5 i art. 8–12 rozporządzenia (UE) 2015/751, dokonanego przez unijną instytucję płatniczą, art. 107 ust. 1 i 3–8 stosuje się odpowiednio. <12. Czynności podejmowane przez KNF w zakresie nadzoru nad przestrzeganiem przepisów rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 260/2012 z dnia 14 marca 2012 r. ustanawiającego wymogi techniczne i handlowe w odniesieniu do poleceń przelewu i poleceń zapłaty w euro oraz zmieniającego rozporządzenie (WE) nr 924/2009 przez dostawców, o których mowa w art. 4 ust. 2 pkt 1–4, 6, 9 i 11, polegają w szczególności na:
 
 - **1)** monitorowaniu przestrzegania przepisów rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 260/2012 z dnia 14 marca 2012 r. ustanawiającego wymogi techniczne i handlowe w odniesieniu do poleceń przelewu i poleceń zapłaty w euro oraz zmieniającego rozporządzenie (WE) nr 924/2009;
 - **2)** przeciwdziałaniu próbom naruszenia zakazów lub ograniczeń określonych w art. 5a–5d rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 260/2012 z dnia 14 marca 2012 r. ustanawiającego wymogi techniczne i handlowe w odniesieniu do poleceń przelewu i poleceń zapłaty w euro oraz zmieniającego rozporządzenie (WE) nr 924/2009.
@@ -970,9 +963,9 @@ o usługach płatniczych
 
 **Art. 27.** Dostawca przekazuje użytkownikowi następujące informacje:
 
-- **1)** imię i nazwisko albo nazwę (firmę) dostawcy, siedzibę i adres albo miejsce zamieszkania i adres oraz adres głównego miejsca wykonywania działalności, adres poczty elektronicznej oraz, w razie korzystania z usług agenta lub oddziału w państwie członkowskim, w którym dana usługa płatnicza jest oferowana, adres tego agenta lub oddziału, a także wszelkie inne adresy mające znaczenie do celów porozumiewania się z dostawcą, w tym wskazanie wszystkich miejsc, w których jest wykonywana działalność, oraz informacje o:
+- **1)** imię i nazwisko albo nazwę (firmę) dostawcy, siedzibę i adres albo miejsce zamieszkania i adres oraz adres głównego miejsca wykonywania działalności, adres poczty elektronicznej oraz, w razie korzystania z usług agenta lub oddziału w państwie członkowskim, w którym dana usługa płatnicza jest oferowana, adres tego agenta lub oddziału, a także wszelkie inne adresy mające znaczenie do celów porozumiewania się z dostawcą, w tym wskazanie wszystkich miejsc, w których jest wykonywana działalność, oraz informacje o: UE L 319 z 05.12.2007, str. 1, z późn. zm.), do którego dostawca jest wpisany w innym państwie członkowskim, z podaniem numeru wpisu w tym rejestrze – w przypadku unijnej instytucji płatniczej, jej agenta lub oddziału;
     - **a)** organie sprawującym nadzór nad dostawcą oraz o rejestrze, ze wskazaniem numeru, pod jakim dostawca jest wpisany do tego rejestru, chyba że dostawca w zakresie świadczenia usług płatniczych nie podlega nadzorowi lub nie podlega obowiązkowi uzyskania wpisu do rejestru albo
-    - **b)** właściwym organie nadzorczym oraz o publicznym rejestrze, o którym mowa w art. 13 dyrektywy 2007/64/WE Parlamentu Europejskiego i Rady z dnia 13 listopada 2007 r. w sprawie usług płatniczych w ramach rynku wewnętrznego zmieniającej dyrektywy 97/7/WE, 2002/65/WE, 2005/60/WE i 2006/48/WE i uchylającej dyrektywę 97/5/WE (Dz. Urz. UE L 319 z 05.12.2007, str. 1, z późn. zm.), do którego dostawca jest wpisany w innym państwie członkowskim, z podaniem numeru wpisu w tym rejestrze – w przypadku unijnej instytucji płatniczej, jej agenta lub oddziału;
+    - **b)** właściwym organie nadzorczym oraz o publicznym rejestrze, o którym mowa w art. 13 dyrektywy 2007/64/WE Parlamentu Europejskiego i Rady z dnia 13 listopada 2007 r. w sprawie usług płatniczych w ramach rynku wewnętrznego zmieniającej dyrektywy 97/7/WE, 2002/65/WE, 2005/60/WE i 2006/48/WE i uchylającej dyrektywę 97/5/WE (Dz. Urz.
 
 - **2)** dotyczące korzystania z usługi płatniczej:
     - **a)** opis najważniejszych cech świadczonej usługi płatniczej,
@@ -1127,9 +1120,7 @@ o usługach płatniczych
 
 4. Jeżeli KNF lub inny właściwy organ nadzoru otrzyma od EUNB lub EBC informację o incydencie, który ma znaczenie dla krajowego rynku finansowego, niezwłocznie podejmuje niezbędne działania w celu ochrony bezpieczeństwa systemu finansowego.
 
-**Art. 32ga.**
-
-- **18)** Przepisów art. 32g nie stosuje się do dostawców, o których mowa w art. 4 ust. 2 pkt 1–4, 6 i 9–12.
+**Art. 32ga.** Przepisów art. 32g nie stosuje się do dostawców, o których mowa w art. 4 ust. 2 pkt 1–4, 6 i 9–12.
 
 **Art. 32h.**
 
@@ -1174,20 +1165,10 @@ o usługach płatniczych
 - **1)** wezwać tego użytkownika do usunięcia naruszeń i przedstawienia informacji o sposobie usunięcia tych naruszeń w terminie 14 dni od dnia doręczenia wezwania albo
 - **2)** powiadomić o naruszeniach właściwe organy nadzorcze macierzystego państwa członkowskiego użytkownika – w przypadku użytkowników stale zamieszkujących lub mających siedzibę na terytorium państwa członkowskiego innego niż Rzeczpospolita Polska.
 
-2. W wezwaniu, o którym mowa w ust. 1 pkt 1, KNF poucza użytkownika o wskazanych w ust. 3 możliwych skutkach nieusunięcia naruszeń lub braku odpowiedzi na wezwanie.
-
-3. W przypadku nieusunięcia naruszeń, o których mowa w ust. 1, lub w przypadku braku odpowiedzi na wezwanie, o którym mowa w ust. 1 pkt 1, KNF może, w drodze decyzji, nałożyć na użytkownika karę pieniężną do wysokości 100 000 zł.
-
-3. W przypadku nieusunięcia naruszeń, o których mowa w ust. 1, lub w przypadku braku odpowiedzi na wezwanie, o którym mowa w ust. 1 pkt 1, KNF może, w drodze decyzji, nałożyć na użytkownika karę pieniężną do wysokości 100 000 zł, chyba że naruszenie dotyczy przepisów art. 5a–5d rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 260/2012 z dnia 14 marca 2012 r. ustanawiającego wymogi techniczne i handlowe w odniesieniu do poleceń przelewu i poleceń zapłaty w euro oraz zmieniającego rozporządzenie (WE) nr 924/2009.
-
-3a. W przypadku nieusunięcia naruszeń, o których mowa w ust. 1, dotyczących przepisów art. 5a–5d rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 260/2012 z dnia 14 marca 2012 r. ustanawiającego wymogi techniczne i handlowe w odniesieniu do poleceń przelewu i poleceń zapłaty w euro oraz zmieniającego rozporządzenie (WE) nr 924/2009 lub w przypadku braku odpowiedzi na wezwanie, o którym mowa w ust. 1 pkt 1, KNF może, w drodze decyzji, nałożyć na użytkownika:
+2. W wezwaniu, o którym mowa w ust. 1 pkt 1, KNF poucza użytkownika o wskazanych w ust. 3 możliwych skutkach nieusunięcia naruszeń lub braku odpowiedzi na wezwanie. [3. W przypadku nieusunięcia naruszeń, o których mowa w ust. 1, lub w przypadku braku odpowiedzi na wezwanie, o którym mowa w ust. 1 pkt 1, KNF może, w drodze decyzji, nałożyć na użytkownika karę pieniężną do wysokości 100 000 zł.] <3. W przypadku nieusunięcia naruszeń, o których mowa w ust. 1, lub w przypadku braku odpowiedzi na wezwanie, o którym mowa w ust. 1 pkt 1, KNF może, w drodze decyzji, nałożyć na użytkownika karę pieniężną do wysokości 100 000 zł, chyba że naruszenie dotyczy przepisów art. 5a–5d rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 260/2012 z dnia 14 marca 2012 r. ustanawiającego wymogi techniczne i handlowe w odniesieniu do poleceń przelewu i poleceń zapłaty w euro oraz zmieniającego rozporządzenie (WE) nr 924/2009.> <3a. W przypadku nieusunięcia naruszeń, o których mowa w ust. 1, dotyczących przepisów art. 5a–5d rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 260/2012 z dnia 14 marca 2012 r. ustanawiającego wymogi techniczne i handlowe w odniesieniu do poleceń przelewu i poleceń zapłaty w euro oraz zmieniającego rozporządzenie (WE) nr 924/2009 lub w przypadku braku odpowiedzi na wezwanie, o którym mowa w ust. 1 pkt 1, KNF może, w drodze decyzji, nałożyć na użytkownika:
 
 - **1)** który jest osobą prawną lub jednostką organizacyjną niebędącą osobą prawną – karę pieniężną do wysokości 10 % łącznych przychodów netto z tytułu świadczenia usług płatniczych wykazanych w jego ostatnim zbadanym sprawozdaniu finansowym, a w przypadku braku obowiązku badania sprawozdania finansowego – do wysokości 10 % przychodu wykazanego w ostatnim zatwierdzonym sprawozdaniu finansowym;
-- **2)** który jest osobą fizyczną – karę pieniężną do wysokości 21 500 000 zł.
-
-4. Ustalając wysokość kary pieniężnej, o której mowa w ust. 3, KNF uwzględnia rodzaj i wagę naruszenia, rozmiar prowadzonej działalności oraz sytuację finansową użytkownika, który dopuścił się naruszenia.
-
-4. Ustalając wysokość kary pieniężnej, o której mowa w ust. 3 i 3a, KNF uwzględnia rodzaj i wagę naruszenia, rozmiar prowadzonej działalności oraz sytuację finansową użytkownika, który dopuścił się naruszenia.
+- **2)** który jest osobą fizyczną – karę pieniężną do wysokości 21 500 000 zł.> [4. Ustalając wysokość kary pieniężnej, o której mowa w ust. 3, KNF uwzględnia rodzaj i wagę naruszenia, rozmiar prowadzonej działalności oraz sytuację finansową użytkownika, który dopuścił się naruszenia.] <4. Ustalając wysokość kary pieniężnej, o której mowa w ust. 3 i 3a, KNF uwzględnia rodzaj i wagę naruszenia, rozmiar prowadzonej działalności oraz sytuację finansową użytkownika, który dopuścił się naruszenia.>
 
 **Art. 35.**
 
@@ -1751,7 +1732,9 @@ o usługach płatniczych
 - **2)** ze skutkiem od dnia określonego w upoważnieniu zaprzestaje akceptowania przychodzących na rachunek płatniczy poleceń przelewu i poleceń zapłaty w przypadku gdy nie zapewnia automatycznego przekierowywania przychodzących poleceń przelewu i poleceń zapłaty na rachunek płatniczy posiadany lub otwarty przez konsumenta u dostawcy przyjmującego, a w przypadku odmowy przyjęcia transakcji informuje płatnika lub odbiorcę o przyczynach odmowy;
 - **3)** anuluje zlecenia stałe ze skutkiem od dnia określonego w upoważnieniu;
 - **4)** przekazuje środki pieniężne pozostające na rachunku płatniczym prowadzonym przez niego na rachunek płatniczy prowadzony przez dostawcę przyjmującego, w dniu określonym w upoważnieniu;
-- **5)** zamyka rachunek płatniczy w dniu określonym w upoważnieniu, jeżeli nie istnieją na nim nieuregulowane zobowiązania uniemożliwiające jego zamknięcie, i pod warunkiem zakończenia czynności wymienionych w pkt 1, 2 i 4.
+- **5)** zamyka rachunek płatniczy w dniu określonym w upoważnieniu, jeżeli nie istnieją na nim nieuregulowane zobowiązania uniemożliwiające jego zamknięcie, i pod warunkiem zakończenia czynności wymienionych w pkt 1, 2 i
+
+4.
 
 4. W przypadku gdy nieuregulowane zobowiązania uniemożliwiają zamknięcie rachunku płatniczego konsumenta w terminie, o którym mowa w ust. 3 pkt 5, dostawca przekazujący niezwłocznie informuje o tym konsumenta.
 
@@ -1802,7 +1785,7 @@ o usługach płatniczych
 
 **Art. 59iq.**
 
-1. Dostawca przyjmujący lub dostawca przekazujący niezwłocznie wyrównuje każdą szkodę finansową konsumenta wynikającą bezpośrednio z niewywiązania się przez danego dostawcę z obowiązków wynikających z art. 59ik–59io.
+1. Dostawca przyjmujący lub dostawca przekazujący niezwłocznie wyrównuje każdą szkodę finansową konsumenta wynikającą bezpośrednio z niewywiązania się przez danego dostawcę z obowiązków wynikających z art. 59ik– 59io.
 
 2. Przez straty, o których mowa w art. 361 § 2 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny, należy rozumieć opłaty i odsetki pobrane przez dostawcę przekazującego, które nie zostałyby pobrane w przypadku gdyby dostawca wypełnił obowiązki wynikające z art. 59ik–59io, a przez korzyści, o których mowa w tym przepisie, należy rozumieć odsetki wynikające z oprocentowania środków na rachunku, które zostałyby naliczone, gdyby dostawca wypełnił obowiązki wynikające z art. 59ik–59io.
 
@@ -1965,7 +1948,8 @@ o usługach płatniczych
     - **b)** adres biegłego rewidenta albo adres firmy audytorskiej,
     - **c)** numer wpisu do rejestru biegłych rewidentów albo numer wpisu na listę firm audytorskich;
 
-- **11)** w przypadku, o którym mowa w art. 61b ust. 1 – dokument potwierdzający posiadanie ubezpieczenia odpowiedzialności cywilnej, gwarancji bankowej, gwarancji ubezpieczeniowej lub innego zabezpieczenia roszczeń użytkownika.
+- **11)** w przypadku, o którym mowa w art. 61b ust. 1 – dokument potwierdzający posiadanie ubezpieczenia odpowiedzialności cywilnej, gwarancji bankowej, gwarancji ubezpieczeniowej lub innego zabezpieczenia roszczeń użytkownika;
+- **12)** dokument potwierdzający wniesienie opłaty, o której mowa w art. 114 ust. 1 pkt 1.
 
 2. Wnioskodawca oraz instytucja płatnicza po uzyskaniu zezwolenia niezwłocznie powiadamiają KNF o zmianie mającej istotny wpływ na dokładność informacji i dokumentów dołączonych do wniosku zgodnie z ust. 1.
 
@@ -2345,7 +2329,7 @@ o usługach płatniczych
 
 1. Przy obliczaniu funduszy własnych krajowej instytucji płatniczej, która:
 
-- **1)** należy do tej samej grupy co inna krajowa instytucja płatnicza, bank krajowy, oddział banku zagranicznego, oddział instytucji kredytowej, krajowa instytucja pieniądza elektronicznego, oddział zagranicznej instytucji pieniądza elektronicznego, firma inwestycyjna, podmiot zarządzający aktywami lub zakład ubezpieczeń,
+- **1)** należy do tej samej grupy co inna krajowa instytucja płatnicza, bank krajowy, [oddział banku zagranicznego] <oddział z państwa trzeciego>, oddział instytucji kredytowej, krajowa instytucja pieniądza elektronicznego, oddział zagranicznej instytucji pieniądza elektronicznego, firma inwestycyjna, podmiot zarządzający aktywami lub zakład ubezpieczeń,
 - **2)** prowadzi działalność w charakterze hybrydowej instytucji płatniczej – nie mogą być w jakikolwiek sposób uwzględniane fundusze, które zostały uwzględnione w funduszach własnych innego podmiotu grupy lub hybrydowej instytucji płatniczej obliczanych w związku z wymogami kapitałowymi wynikającymi z odrębnych przepisów.
 
 2. Minister właściwy do spraw instytucji finansowych, po zasięgnięciu opinii KNF, może, w drodze rozporządzenia, określić sposób przeciwdziałania wielokrotnemu zaliczaniu tych samych elementów do funduszy własnych, w przypadkach, o których mowa w ust. 1, kierując się koniecznością zapewnienia realnego poziomu określonych przez ustawę wymogów kapitałowych.
@@ -2356,10 +2340,10 @@ o usługach płatniczych
 
 - **1)** środki pieniężne przyjęte w celu wykonania transakcji płatniczych, w wysokości podlegającej przekazaniu odbiorcy albo innemu dostawcy w celu przekazania odbiorcy, nie są w żadnym momencie podczas przechowywania łączone ze środkami pieniężnymi posiadanymi przez krajową instytucję płatniczą z innego tytułu;
 - **2)** środki pieniężne przyjęte w celu wykonania transakcji płatniczych, które nie zostały przekazane odbiorcy lub innemu dostawcy do końca dnia roboczego następującego po dniu otrzymania tych środków, są co najmniej w wysokości podlegającej przekazaniu odbiorcy albo innemu dostawcy w celu przekazania odbiorcy:
-    - **a)** składane na wyodrębnionym do tego celu rachunku bankowym w banku krajowym, instytucji kredytowej, oddziale banku zagranicznego lub banku centralnym państwa członkowskiego według uznania tego banku centralnego lub
+    - **a)** składane na wyodrębnionym do tego celu rachunku bankowym w banku krajowym, instytucji kredytowej, [oddziale banku zagranicznego] <oddziale z państwa trzeciego> lub banku centralnym państwa członkowskiego według uznania tego banku centralnego lub
     - **b)** inwestowane w bezpieczne, płynne aktywa o niskim ryzyku, deponowane na wyodrębnionym do tego celu rachunku.
 
-2. Przepisu ust. 1 nie stosuje się, jeżeli środki pieniężne przyjęte w celu wykonania transakcji płatniczych są objęte umową gwarancji bankowej albo ubezpieczeniowej albo umową ubezpieczenia zawartą z zakładem ubezpieczeń, bankiem krajowym, oddziałem banku zagranicznego, instytucją kredytową, które nie należą do tej samej grupy co krajowa instytucja płatnicza, na kwotę równą kwocie, która w przypadku zastosowania zasad określonych w ust. 1 podlegałaby wydzieleniu z innych środków pieniężnych posiadanych przez krajową instytucję płatniczą oraz złożeniu na wyodrębnionym rachunku bankowym lub zainwestowaniu.
+2. Przepisu ust. 1 nie stosuje się, jeżeli środki pieniężne przyjęte w celu wykonania transakcji płatniczych są objęte umową gwarancji bankowej albo ubezpieczeniowej albo umową ubezpieczenia zawartą z zakładem ubezpieczeń, bankiem krajowym, [oddziałem banku zagranicznego] <oddziałem z państwa trzeciego>, instytucją kredytową, które nie należą do tej samej grupy co krajowa instytucja płatnicza, na kwotę równą kwocie, która w przypadku zastosowania zasad określonych w ust. 1 podlegałaby wydzieleniu z innych środków pieniężnych posiadanych przez krajową instytucję płatniczą oraz złożeniu na wyodrębnionym rachunku bankowym lub zainwestowaniu.
 
 3. Umowa gwarancji bankowej albo ubezpieczeniowej albo umowa ubezpieczenia obejmuje zwrot przez gwaranta lub zakład ubezpieczeń wpłat wniesionych przez użytkowników w przypadku niewykonania lub nienależytego wykonania transakcji płatniczej wynikającej z umowy o świadczenie usług płatniczych przez krajową instytucję płatniczą, do wysokości dokonanej wpłaty.
 
@@ -2784,14 +2768,12 @@ o usługach płatniczych
 
 5. Należności z tytułu wpłat, o których mowa w ust. 1, podlegają egzekucji w trybie przepisów ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2026 r. poz. 268), zwanej dalej „ustawą o postępowaniu egzekucyjnym w administracji”.
 
-**Art. 114.**
-
-1. Opłacie podlega:
+**Art. 114.** [1. Opłacie podlega:
 
 - **1)** wydanie oraz zmiana zezwolenia, o którym mowa w art. 60 ust. 1, z wyjątkiem sytuacji, w której zmiana zezwolenia polega wyłącznie na ograniczeniu rodzaju usług płatniczych, do których świadczenia jest uprawniona instytucja płatnicza;
-- **2)** dokonanie wpisu do rejestru, z wyłączeniem wpisu związanego z wydaniem lub zmianą zezwolenia, o którym mowa w art. 60 ust. 1.
-
-2. Wysokość opłaty, o której mowa w ust. 1, nie może być wyższa niż równowartość w walucie polskiej kwoty 1500 euro, ustalonej z zastosowaniem kursu średniego ogłaszanego przez NBP, obowiązującego w dniu wydania albo zmiany zezwolenia lub dokonania wpisu do rejestru.
+- **2)** dokonanie wpisu do rejestru, z wyłączeniem wpisu związanego z wydaniem lub zmianą zezwolenia, o którym mowa w art. 60 ust. 1.] <1. Opłacie podlega:
+- **1)** wniosek o wydanie oraz zmianę zezwolenia, o którym mowa w art. 60 ust. 1, z wyjątkiem przypadku, gdy zmiana zezwolenia polega wyłącznie na ograniczeniu rodzaju usług płatniczych, do których świadczenia jest uprawniona instytucja płatnicza;
+- **2)** wniosek o dokonanie wpisu do rejestru, z wyłączeniem wpisu związanego z wydaniem lub ze zmianą zezwolenia, o którym mowa w art. 60 ust. 1.> [2. Wysokość opłaty, o której mowa w ust. 1, nie może być wyższa niż równowartość w walucie polskiej kwoty 1500 euro, ustalonej z zastosowaniem kursu średniego ogłaszanego przez NBP, obowiązującego w dniu wydania albo zmiany zezwolenia lub dokonania wpisu do rejestru.] <2. Wysokość opłaty, o której mowa w ust. 1, nie może być wyższa niż równowartość w walucie polskiej kwoty 1500 euro ustalonej z zastosowaniem kursu średniego ogłaszanego przez NBP obowiązującego w dniu uiszczenia opłaty.>
 
 3. Opłaty, o których mowa w ust. 1, są przeznaczane na pokrycie kosztów nadzoru. Suma opłat dokonanych w danym roku przez instytucje płatnicze pomniejsza łączną kwotę należnych od tych instytucji zgodnie z art. 113 wpłat na pokrycie kosztów nadzoru.
 
@@ -2799,9 +2781,8 @@ o usługach płatniczych
 
 **Art. 115.** Prezes Rady Ministrów określi, w drodze rozporządzenia:
 
-- **1)** terminy uiszczania, wysokość i sposób obliczania wpłat, o których mowa w art. 113 ust. 1,
-- **2)** sposób i terminy rozliczenia należności z tytułu wpłat, o których mowa w art. 113 ust. 1,
-- **3)** wysokość, a także sposób i terminy uiszczania opłat, o których mowa w art. 114 – uwzględniając charakter czynności, z którymi wiąże się obowiązek uiszczenia opłat oraz konieczność zapewnienia skuteczności sprawowanego nadzoru, mając zarazem na względzie, aby wysokość wpłat na pokrycie kosztów nadzoru i opłat nie wpływała w istotny sposób na zwiększenie kosztów działalności podmiotów obowiązanych do ich uiszczenia.
+- **1)** terminy uiszczania, wysokość i sposób obliczania wpłat, o których mowa w art. 113 ust. 1, 2) sposób i terminy rozliczenia należności z tytułu wpłat, o których mowa w art. 113 ust. 1, [3) wysokość, a także sposób i terminy uiszczania opłat, o których mowa w art. 114]
+- **3)** wysokość i sposób uiszczania opłat, o których mowa w art. 114 – uwzględniając charakter czynności, z którymi wiąże się obowiązek uiszczenia opłat oraz konieczność zapewnienia skuteczności sprawowanego nadzoru, mając zarazem na względzie, aby wysokość wpłat na pokrycie kosztów nadzoru i opłat nie wpływała w istotny sposób na zwiększenie kosztów działalności podmiotów obowiązanych do ich uiszczenia.
 
 **Art. 116.** (uchylony)
 
@@ -2849,13 +2830,15 @@ o usługach płatniczych
     - **d)** o którym mowa w art. 64a ust. 1 pkt 4 lit. b–e i g;
 
 - **3)** dokument potwierdzający posiadanie przez wnioskodawcę ubezpieczenia odpowiedzialności cywilnej z tytułu prowadzenia odpowiedniej działalności gospodarczej, gwarancji bankowej, gwarancji ubezpieczeniowej lub innego zabezpieczenia roszczeń użytkownika;
-- **4)** oświadczenie wnioskodawcy o następującej treści: „Oświadczam, że dane zawarte we wniosku są kompletne i zgodne z prawdą. Znane mi są i spełniam warunki wykonywania działalności gospodarczej w charakterze dostawcy świadczącego wyłącznie usługę dostępu do informacji o rachunku określone w ustawie z dnia 19 sierpnia 2011 r. o usługach płatniczych (Dz. U. z 2026 r. poz. 623).”, a także klauzulę o następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”, która zastępuje pouczenie organu uprawnionego do odebrania oświadczenia o odpowiedzialności karnej za złożenie fałszywego oświadczenia.
+- **4)** oświadczenie wnioskodawcy o następującej treści: „Oświadczam, że dane zawarte we wniosku są kompletne i zgodne z prawdą. Znane mi są i spełniam warunki wykonywania działalności gospodarczej w charakterze dostawcy świadczącego wyłącznie usługę dostępu do informacji o rachunku określone w ustawie z dnia 19 sierpnia 2011 r. o usługach płatniczych (Dz. U. z 2026 r. poz. 000).”, a także klauzulę o następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”, która zastępuje pouczenie organu uprawnionego do odebrania oświadczenia o odpowiedzialności karnej za złożenie fałszywego oświadczenia.
 
 4a. W przypadku konieczności zapewnienia KNF dostępu do informacji mających wpływ na ocenę ryzyka w odniesieniu do świadczenia przez wnioskodawcę usług płatniczych, KNF może zażądać przekazania zatwierdzonych procedur wewnętrznych dotyczących obszarów, o których mowa w art. 64a ust. 1 pkt 1 lit. a, pkt 2, pkt 3 lit. a oraz pkt 4 lit. b–e i g.
 
-5. KNF dokonuje wpisu dostawcy świadczącego wyłącznie usługę dostępu do informacji o rachunku w terminie 3 miesięcy od dnia wpływu do KNF wniosku o wpis lub jego uzupełnienia, wraz z oświadczeniem, o którym mowa w ust. 4 pkt 4.
+5. KNF dokonuje wpisu dostawcy świadczącego wyłącznie usługę dostępu do informacji o rachunku w terminie 3 miesięcy od dnia wpływu do KNF wniosku o wpis lub jego uzupełnienia, wraz z oświadczeniem, o którym mowa w ust. 4 pkt 4. <5a. KNF zawiadamia wnioskodawcę o terminie wpływu do KNF wniosku o wpis, o którym mowa w ust. 1, niewymagającego uzupełnienia.>
 
-6. Za dzień rozpoczęcia działalności w charakterze dostawcy świadczącego wyłącznie usługę dostępu do informacji o rachunku uważa się dzień dokonania wpisu do rejestru dostawców świadczących wyłącznie usługę dostępu do informacji o rachunku.
+6. Za dzień rozpoczęcia działalności w charakterze dostawcy świadczącego wyłącznie usługę dostępu do informacji o rachunku uważa się dzień dokonania wpisu do rejestru dostawców świadczących wyłącznie usługę dostępu do informacji o rachunku. <6a. Jeżeli w terminie określonym w ust. 5 KNF nie dokona wpisu do rejestru dostawców świadczących wyłącznie usługę dostępu do informacji o rachunku lub nie wyda decyzji o odmowie wpisu przedsiębiorcy do tego rejestru, za dzień rozpoczęcia działalności w charakterze dostawcy świadczącego wyłącznie usługę dostępu do informacji o rachunku uznaje się dzień następujący po upływie 4 miesięcy od dnia wpływu do KNF wniosku o wpis, o którym mowa w ust. 1, niewymagającego uzupełnienia, chyba że najpóźniej w ostatnim dniu roboczym poprzedzającym dzień upływu tego terminu przedsiębiorca wycofa wniosek o wpis.
+
+6b. KNF niezwłocznie dokonuje wpisu do rejestru dostawców świadczących wyłącznie usługę dostępu do informacji o rachunku przedsiębiorcy, który rozpoczął działalność w charakterze dostawcy świadczącego wyłącznie usługę dostępu do informacji o rachunku zgodnie z ust. 6a. Do dnia dokonania wpisu do tego rejestru uznaje się, że przedsiębiorca od dnia określonego w ust. 6a wykonuje działalność w charakterze dostawcy świadczącego wyłącznie usługę dostępu do informacji o rachunku na podstawie wpisu do rejestru dostawców świadczących wyłącznie usługę dostępu do informacji o rachunku.
 
 7. KNF wydaje z urzędu zaświadczenie o dokonaniu wpisu do rejestru dostawców świadczących wyłącznie usługę dostępu do informacji o rachunku.
 
@@ -2975,7 +2958,7 @@ o usługach płatniczych
 2. Do wniosku, o którym mowa w ust. 1, dołącza się:
 
 - **1)** wykaz usług płatniczych, które wnioskodawca zamierza świadczyć, wraz z przedstawieniem tych usług w formie schematu graficznego z opisem tych usług oraz wskazaniem, do którego z rodzajów usług określonych w art. 3 ust. 1 pkt 1–6 należą te usługi;
-- **2)** oświadczenie wnioskodawcy o następującej treści: „Oświadczam, że dane zawarte we wniosku są kompletne i zgodne z prawdą. Znane mi są i spełniam warunki wykonywania działalności gospodarczej w charakterze małej instytucji płatniczej, określone w ustawie z dnia 19 sierpnia 2011 r. o usługach płatniczych (Dz. U. z 2026 r. poz. 623).”, a także klauzulę o następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”, która zastępuje pouczenie organu uprawnionego do odebrania oświadczenia o odpowiedzialności karnej za złożenie fałszywego oświadczenia;
+- **2)** oświadczenie wnioskodawcy o następującej treści: „Oświadczam, że dane zawarte we wniosku są kompletne i zgodne z prawdą. Znane mi są i spełniam warunki wykonywania działalności gospodarczej w charakterze małej instytucji płatniczej, określone w ustawie z dnia 19 sierpnia 2011 r. o usługach płatniczych (Dz. U. z 2026 r. poz. 000).”, a także klauzulę o następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”, która zastępuje pouczenie organu uprawnionego do odebrania oświadczenia o odpowiedzialności karnej za złożenie fałszywego oświadczenia;
 - **3)** opis rozwiązań organizacyjnych, o których mowa w art. 117h ust. 1 pkt 1;
 - **4)** program, plan finansowy oraz aktualną procedurę, o których mowa w art. 117h ust. 2;
 - **5)** opis działalności gospodarczej, o której mowa w art. 117f ust. 5, ze wskazaniem jej rodzaju, którą wnioskodawca prowadzi lub zamierza prowadzić;
@@ -2987,9 +2970,11 @@ o usługach płatniczych
 
 **Art. 117k.**
 
-1. KNF dokonuje wpisu małej instytucji płatniczej w terminie 3 miesięcy od dnia wpływu do KNF wniosku o wpis lub jego uzupełnienia, wraz z oświadczeniem, o którym mowa w art. 117j ust. 2 pkt 2.
+1. KNF dokonuje wpisu małej instytucji płatniczej w terminie 3 miesięcy od dnia wpływu do KNF wniosku o wpis lub jego uzupełnienia, wraz z oświadczeniem, o którym mowa w art. 117j ust. 2 pkt 2. <1a. KNF zawiadamia wnioskodawcę o terminie wpływu do KNF wniosku o wpis, o którym mowa w art. 117g ust. 1, niewymagającego uzupełnienia.>
 
-2. Za dzień rozpoczęcia działalności w charakterze małej instytucji płatniczej uważa się dzień dokonania wpisu do rejestru małych instytucji płatniczych.
+2. Za dzień rozpoczęcia działalności w charakterze małej instytucji płatniczej uważa się dzień dokonania wpisu do rejestru małych instytucji płatniczych. <2a. Jeżeli w terminie określonym w ust. 1 KNF nie dokona wpisu do rejestru małych instytucji płatniczych lub nie wyda decyzji o odmowie wpisu przedsiębiorcy do tego rejestru, za dzień rozpoczęcia działalności w charakterze małej instytucji płatniczej uznaje się dzień następujący po upływie 4 miesięcy od dnia wpływu do KNF wniosku o wpis, o którym mowa w art. 117g ust. 1, niewymagającego uzupełnienia, chyba że najpóźniej w ostatnim dniu roboczym poprzedzającym dzień upływu tego terminu przedsiębiorca wycofa wniosek o wpis.
+
+2b. KNF niezwłocznie dokonuje wpisu do rejestru małych instytucji płatniczych przedsiębiorcy, który rozpoczął działalność w charakterze małej instytucji płatniczej zgodnie z ust. 2a. Do dnia dokonania wpisu do tego rejestru uznaje się, że przedsiębiorca od dnia określonego w ust. 2a wykonuje działalność w charakterze małej instytucji płatniczej na podstawie wpisu do rejestru małych instytucji płatniczych.
 
 3. KNF wydaje z urzędu zaświadczenie o dokonaniu wpisu do rejestru małych instytucji płatniczych.
 
@@ -3139,16 +3124,18 @@ o usługach płatniczych
 
 1. Wpis do rejestru biur usług płatniczych następuje na pisemny wniosek przedsiębiorcy zawierający dane, o których mowa w art. 136 pkt 2–4.
 
-2. Do wniosku, o którym mowa w ust. 1, dołącza się oświadczenie wnioskodawcy o następującej treści: „Oświadczam, że dane zawarte we wniosku są kompletne i zgodne z prawdą. Znane mi są i spełniam warunki wykonywania działalności gospodarczej w charakterze biura usług płatniczych określone w ustawie z dnia 19 sierpnia 2011 r. o usługach płatniczych (Dz. U. z 2026 r. poz. 623).”. Składający oświadczenie zawiera w nim klauzulę o następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu uprawnionego do odebrania oświadczenia o odpowiedzialności karnej za złożenie fałszywego oświadczenia.
+2. Do wniosku, o którym mowa w ust. 1, dołącza się oświadczenie wnioskodawcy o następującej treści: „Oświadczam, że dane zawarte we wniosku są kompletne i zgodne z prawdą. Znane mi są i spełniam warunki wykonywania działalności gospodarczej w charakterze biura usług płatniczych określone w ustawie z dnia 19 sierpnia 2011 r. o usługach płatniczych (Dz. U. z 2026 r. poz. 000).”. Składający oświadczenie zawiera w nim klauzulę o następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu uprawnionego do odebrania oświadczenia o odpowiedzialności karnej za złożenie fałszywego oświadczenia.
 
 2a. Do wniosku, o którym mowa w ust. 1, dołącza się informacje o danych kontaktowych dla celów sprawowania nadzoru przez KNF, obejmujące co najmniej:
 
 - **1)** dane kontaktowe wnioskodawcy, w tym imię i nazwisko, numer telefonu oraz adres poczty elektronicznej osoby uprawnionej do jego reprezentowania;
 - **2)** adres wnioskodawcy wskazany do doręczeń korespondencji w formie pisemnej.
 
-3. KNF dokonuje wpisu biura usług płatniczych w terminie 14 dni od dnia wpływu do KNF wniosku o wpis wraz z oświadczeniem, o którym mowa w ust. 2, oraz informacjami, o których mowa w ust. 2a.
+3. KNF dokonuje wpisu biura usług płatniczych w terminie 14 dni od dnia wpływu do KNF wniosku o wpis wraz z oświadczeniem, o którym mowa w ust. 2, oraz informacjami, o których mowa w ust. 2a. <3a. KNF zawiadamia wnioskodawcę o terminie wpływu do KNF wniosku o wpis, o którym mowa w art. 119 ust. 1, niewymagającego uzupełnienia.>
 
-4. Za dzień rozpoczęcia działalności w charakterze biura usług płatniczych uważa się dzień dokonania wpisu do rejestru.
+4. Za dzień rozpoczęcia działalności w charakterze biura usług płatniczych uważa się dzień dokonania wpisu do rejestru. <4a. Jeżeli w terminie określonym w ust. 3 KNF nie dokona wpisu do rejestru biur usług płatniczych lub nie wyda decyzji o odmowie wpisu przedsiębiorcy do tego rejestru, za dzień rozpoczęcia działalności w charakterze biura usług płatniczych uznaje się dzień następujący po upływie 45 dni od dnia wpływu do KNF wniosku o wpis, o którym mowa w art. 119 ust. 1, niewymagającego uzupełnienia, chyba że najpóźniej w ostatnim dniu roboczym poprzedzającym dzień upływu tego terminu przedsiębiorca wycofa wniosek o wpis.
+
+4b. KNF niezwłocznie dokonuje wpisu do rejestru biur usług płatniczych przedsiębiorcy, który rozpoczął działalność w charakterze biura usług płatniczych zgodnie z ust. 4a. Do dnia dokonania wpisu do tego rejestru uznaje się, że przedsiębiorca od dnia określonego w ust. 4a wykonuje działalność w charakterze biura usług płatniczych na podstawie wpisu do rejestru biur usług płatniczych.
 
 5. Wnioskodawca oraz biuro usług płatniczych powiadamia KNF o zmianie danych, o których mowa w ust. 2a, niezwłocznie, jednak niepóźniej niż w terminie 14 dni od dnia uzyskania informacji o zmianie.
 
@@ -3176,7 +3163,7 @@ o usługach płatniczych
 
 1. Biuro usług płatniczych jest zobowiązane do ochrony środków pieniężnych otrzymanych od użytkowników, w tym za pośrednictwem agenta lub innego dostawcy, w celu wykonania transakcji płatniczych.
 
-2. Obowiązek, o którym mowa w ust. 1, biuro usług płatniczych wykonuje przez zawarcie odpowiednio z bankiem krajowym, instytucją kredytową, oddziałem banku zagranicznego albo zakładem ubezpieczeń, które nie należą do tej samej grupy co dane biuro usług płatniczych, umowy gwarancji bankowej albo ubezpieczeniowej albo umowy ubezpieczenia.
+2. Obowiązek, o którym mowa w ust. 1, biuro usług płatniczych wykonuje przez zawarcie odpowiednio z bankiem krajowym, instytucją kredytową, [oddziałem banku zagranicznego] <oddziałem z państwa trzeciego> albo zakładem ubezpieczeń, które nie należą do tej samej grupy co dane biuro usług płatniczych, umowy gwarancji bankowej albo ubezpieczeniowej albo umowy ubezpieczenia.
 
 3. Umowa gwarancji bankowej albo ubezpieczeniowej albo umowa ubezpieczenia obejmuje zwrot przez gwaranta lub zakład ubezpieczeń wpłat wniesionych przez użytkowników w przypadku niewykonania lub nienależytego wykonania transakcji płatniczej wynikającej z umowy o świadczenie usług płatniczych przez biuro usług płatniczych, do wysokości dokonanej wpłaty.
 
@@ -3529,7 +3516,7 @@ o usługach płatniczych
 
 - **1)** środki pieniężne otrzymane w zamian za wydany pieniądz elektroniczny nie są w żadnym momencie podczas przechowywania łączone ze środkami pieniężnymi posiadanymi przez krajową instytucję pieniądza elektronicznego z innego tytułu;
 - **2)** środki pieniężne otrzymane w zamian za wydany pieniądz elektroniczny są:
-    - **a)** składane na wyodrębnionym do tego celu rachunku bankowym w banku krajowym, instytucji kredytowej, oddziale banku zagranicznego lub banku centralnym państwa członkowskiego według uznania tego banku centralnego lub
+    - **a)** składane na wyodrębnionym do tego celu rachunku bankowym w banku krajowym, instytucji kredytowej, [oddziale banku zagranicznego] <oddziale z państwa trzeciego> lub banku centralnym państwa członkowskiego według uznania tego banku centralnego lub
     - **b)** inwestowane w bezpieczne, płynne aktywa o niskim ryzyku, deponowane na wyodrębnionym do tego celu rachunku.
 
 2. Przepisu ust. 1 nie stosuje się, jeżeli środki są objęte ochroną w sposób określony w art. 78 ust. 2; przepisy art. 78 ust. 3–8 stosuje się odpowiednio, z tym że umowa, o której mowa w art. 78 ust. 2, obejmuje zwrot wpłat wniesionych przez stronę umowy o wydanie pieniądza elektronicznego na poczet wydania pieniądza elektronicznego w przypadku jego niewydania w wysokości odpowiadającej wartości wniesionej wpłaty, do wysokości niewydanego pieniądza elektronicznego.
@@ -3616,8 +3603,8 @@ o usługach płatniczych
 
 4. KNF w ramach sprawowanego nadzoru nad krajowymi instytucjami pieniądza elektronicznego może:
 
-- **1)** wydawać krajowej instytucji pieniądza elektronicznego zalecenia w zakresie:
-    - **a)** zapewnienia zgodności działalności krajowej instytucji pieniądza elektronicznego z przepisami ustawy, rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 924/2009 z dnia 16 września 2009 r. w sprawie płatności transgranicznych we Wspólnocie oraz uchylającego rozporządzenie (WE) nr 2560/2001 oraz rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 260/2012 z dnia 14 marca 2012 r. ustanawiającego wymogi techniczne i handlowe w odniesieniu do poleceń przelewu i poleceń zapłaty w euro oraz zmieniającego rozporządzenie (WE) nr 924/2009,
+- **1)** wydawać krajowej instytucji pieniądza elektronicznego zalecenia w zakresie: w sprawie płatności transgranicznych we Wspólnocie oraz uchylającego rozporządzenie (WE) nr 2560/2001 oraz rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 260/2012 z dnia 14 marca 2012 r. ustanawiającego wymogi techniczne i handlowe w odniesieniu do poleceń przelewu i poleceń zapłaty w euro oraz zmieniającego rozporządzenie (WE) nr 924/2009,
+    - **a)** zapewnienia zgodności działalności krajowej instytucji pieniądza elektronicznego z przepisami ustawy, rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 924/2009 z dnia 16 września 2009 r.
     - **b)** zwiększenia funduszy własnych, jeżeli ich wysokość jest niższa niż wynikałoby to z przepisów ustawy lub decyzji, o której mowa w art. 132m ust. 8,
     - **c)** podjęcia środków koniecznych do osiągnięcia i przestrzegania norm, o których mowa w art. 132b ust. 1 i art. 132m,
     - **d)** opracowania i stosowania procedur, które zapewnią utrzymywanie oraz bieżące monitorowanie poziomu funduszy własnych,
@@ -3687,20 +3674,19 @@ o usługach płatniczych
 
 4. Należności z tytułu wpłat, o których mowa w ust. 1, podlegają egzekucji w trybie przepisów ustawy o postępowaniu egzekucyjnym w administracji.
 
-**Art. 132zf.**
-
-1. Opłacie podlega:
+**Art. 132zf.** [1. Opłacie podlega:
 
 - **1)** wydanie oraz zmiana zezwolenia, o którym mowa w art. 132a ust. 1, z wyjątkiem przypadku, w którym zmiana zezwolenia polega wyłącznie na ograniczeniu rodzaju usług płatniczych, do świadczenia których jest uprawniona krajowa instytucja pieniądza elektronicznego;
-- **2)** dokonanie wpisu do rejestru, z wyłączeniem wpisu związanego z wydaniem lub zmianą zezwolenia, o którym mowa w art. 132a ust. 1.
+- **2)** dokonanie wpisu do rejestru, z wyłączeniem wpisu związanego z wydaniem lub zmianą zezwolenia, o którym mowa w art. 132a ust. 1.] <1. Opłacie podlega:
+- **1)** wniosek o wydanie oraz zmianę zezwolenia, o którym mowa w art. 132a ust. 1, z wyjątkiem przypadku, gdy zmiana zezwolenia polega wyłącznie na ograniczeniu rodzaju usług płatniczych, do których świadczenia jest uprawniona krajowa instytucja pieniądza elektronicznego;
+- **2)** wniosek o dokonanie wpisu do rejestru, z wyłączeniem wpisu związanego z wydaniem lub ze zmianą zezwolenia, o którym mowa w art. 132a ust. 1.
 
 2. Opłaty, o których mowa w ust. 1, są przeznaczane na pokrycie kosztów nadzoru. Suma opłat dokonanych w danym roku przez krajowe instytucje pieniądza elektronicznego pomniejsza łączną kwotę wpłat na pokrycie kosztów nadzoru należnych od tych instytucji zgodnie z art. 132ze; przepisy art. 114 ust. 2 i 4 stosuje się odpowiednio.
 
 **Art. 132zg.** Prezes Rady Ministrów określi, w drodze rozporządzenia:
 
-- **1)** terminy uiszczania, wysokość i sposób obliczania wpłat, o których mowa w art. 132ze ust. 1,
-- **2)** sposób i terminy rozliczenia należności z tytułu wpłat, o których mowa w art. 132ze ust. 1,
-- **3)** wysokość, sposób i terminy uiszczania opłat, o których mowa w art. 132zf – uwzględniając charakter czynności, z którymi wiąże się obowiązek uiszczenia opłat, oraz konieczność zapewnienia skuteczności sprawowanego nadzoru nad krajowymi instytucjami pieniądza elektronicznego, mając zarazem na względzie, aby wysokość wpłat na pokrycie kosztów nadzoru i opłat nie wpływała w istotny sposób na zwiększenie kosztów działalności podmiotów obowiązanych do ich uiszczenia.
+- **1)** terminy uiszczania, wysokość i sposób obliczania wpłat, o których mowa w art. 132ze ust. 1, 2) sposób i terminy rozliczenia należności z tytułu wpłat, o których mowa w art. 132ze ust. 1, [3) wysokość, sposób i terminy uiszczania opłat, o których mowa w art. 132zf]
+- **3)** wysokość i sposób uiszczania opłat, o których mowa w art. 132zf – uwzględniając charakter czynności, z którymi wiąże się obowiązek uiszczenia opłat, oraz konieczność zapewnienia skuteczności sprawowanego nadzoru nad krajowymi instytucjami pieniądza elektronicznego, mając zarazem na względzie, aby wysokość wpłat na pokrycie kosztów nadzoru i opłat nie wpływała w istotny sposób na zwiększenie kosztów działalności podmiotów obowiązanych do ich uiszczenia.
 
 **Art. 132zh.**
 
@@ -3718,12 +3704,12 @@ o usługach płatniczych
 
 **Art. 132zj.**
 
-1. Oddziały zagranicznych instytucji pieniądza elektronicznego są obowiązane do wnoszenia wpłat na pokrycie kosztów nadzoru. Wpłaty są wnoszone w wysokości stanowiącej iloczyn ustalanej na dzień 1 stycznia danego roku średniej arytmetycznej sum zobowiązań finansowych z tytułu wydanego pieniądza elektronicznego obliczonych na koniec każdego dnia kalendarzowego w okresie poprzednich dwunastu miesięcy kalendarzowych oraz stawki nieprzekraczającej 0,075 %. Przepisy art. 132ze ust. 2 i 4 stosuje się odpowiednio.
-
-2. Opłacie podlega:
+1. Oddziały zagranicznych instytucji pieniądza elektronicznego są obowiązane do wnoszenia wpłat na pokrycie kosztów nadzoru. Wpłaty są wnoszone w wysokości stanowiącej iloczyn ustalanej na dzień 1 stycznia danego roku średniej arytmetycznej sum zobowiązań finansowych z tytułu wydanego pieniądza elektronicznego obliczonych na koniec każdego dnia kalendarzowego w okresie poprzednich dwunastu miesięcy kalendarzowych oraz stawki nieprzekraczającej 0,075 %. Przepisy art. 132ze ust. 2 i 4 stosuje się odpowiednio. [2. Opłacie podlega:
 
 - **1)** wydanie oraz zmiana zezwolenia, o którym mowa w art. 132zh ust. 1;
-- **2)** dokonanie wpisu do rejestru, z wyłączeniem wpisu związanego z wydaniem lub zmianą zezwolenia, o którym mowa w art. 132zh ust. 1.
+- **2)** dokonanie wpisu do rejestru, z wyłączeniem wpisu związanego z wydaniem lub zmianą zezwolenia, o którym mowa w art. 132zh ust. 1.] <2. Opłacie podlega:
+- **1)** wniosek o wydanie oraz zmianę zezwolenia, o którym mowa w art. 132zh ust. 1;
+- **2)** wniosek o dokonanie wpisu do rejestru, z wyłączeniem wpisu związanego z wydaniem lub ze zmianą zezwolenia, o którym mowa w art. 132zh ust. 1.
 
 3. Opłaty, o których mowa w ust. 2, są przeznaczane na pokrycie kosztów nadzoru. Suma opłat dokonanych w danym roku przez oddziały zagranicznych instytucji pieniądza elektronicznego pomniejsza łączną kwotę wpłat na pokrycie kosztów nadzoru należnych od tych instytucji zgodnie z ust. 1; przepisy art. 114 ust. 2 i 4 stosuje się odpowiednio.
 
@@ -3941,6 +3927,7 @@ o usługach płatniczych
 **Art. 136.** Rejestr biur usług płatniczych zawiera odpowiednio:
 
 - **1)** numer wpisu do rejestru;
+- **1a)** datę rozpoczęcia działalności w charakterze biura usług płatniczych – w przypadku jej rozpoczęcia zgodnie z art. 119a ust. 4a;
 - **2)** dane dotyczące biura usług płatniczych, obejmujące:
     - **a)** nazwę (firmę),
     - **b)** numer w rejestrze przedsiębiorców w Krajowym Rejestrze Sądowym, o ile biuro usług płatniczych taki numer posiada, oraz numer identyfikacji podatkowej (NIP),
@@ -3993,6 +3980,7 @@ o usługach płatniczych
 **Art. 136c.** Rejestr dostawców świadczących wyłącznie usługę dostępu do informacji o rachunku zawiera:
 
 - **1)** numer wpisu do rejestru;
+- **1a)** datę rozpoczęcia działalności w charakterze dostawcy świadczącego wyłącznie usługę dostępu do informacji o rachunku – w przypadku jej rozpoczęcia zgodnie z art. 117b ust. 6a;
 - **2)** dane dotyczące dostawcy świadczącego wyłącznie usługę dostępu do informacji o rachunku, obejmujące:
     - **a)** imię i nazwisko albo nazwę (firmę),
     - **b)** numer w rejestrze przedsiębiorców w Krajowym Rejestrze Sądowym, o ile dostawca świadczący wyłącznie usługę dostępu do informacji o rachunku taki numer posiada, oraz numer identyfikacji podatkowej (NIP),
@@ -4015,6 +4003,7 @@ o usługach płatniczych
 **Art. 136d.** Rejestr małych instytucji płatniczych zawiera:
 
 - **1)** numer wpisu do rejestru;
+- **1a)** datę rozpoczęcia działalności w charakterze małej instytucji płatniczej – w przypadku jej rozpoczęcia zgodnie z art. 117k ust. 2a;
 - **2)** dane dotyczące małej instytucji płatniczej, obejmujące:
     - **a)** imię i nazwisko albo nazwę (firmę),
     - **b)** numer w rejestrze przedsiębiorców w Krajowym Rejestrze Sądowym, o ile mała instytucja płatnicza taki numer posiada, oraz numer identyfikacji podatkowej (NIP),
@@ -4069,7 +4058,7 @@ o usługach płatniczych
 
 1. Krajowe instytucje płatnicze, małe instytucje płatnicze, dostawcy świadczący wyłącznie usługę dostępu do informacji o rachunku, biura usług płatniczych, kasy oszczędnościowo-kredytowe, krajowe instytucje pieniądza elektronicznego, oddziały zagranicznych instytucji pieniądza elektronicznego, podmioty wykonujące działalność określoną w art. 6 pkt 11 lit. a lub b, do których ma zastosowanie przepis art. 6c ust. 1, oraz podmioty prowadzące działalność określoną w art. 6 pkt 12 są obowiązane zapewnić zgodność danych wpisanych do rejestru ze stanem faktycznym.
 
-2. Podmioty, o których mowa w ust. 1, są obowiązane poinformować KNF o każdej zmianie danych objętych wpisem do rejestru, niepóźniej niż w terminie 14 dni od dnia uzyskania informacji o zmianie, składając stosowny wniosek.
+2. Podmioty, o których mowa w ust. 1, są obowiązane poinformować KNF o każdej zmianie danych objętych wpisem do rejestru, niepóźniej niż w terminie 14 dni od dnia uzyskania informacji o zmianie, składając stosowny wniosek. <Do wniosku dołącza się dokument potwierdzający wniesienie opłaty, o której mowa w art. 114 ust. 1 pkt 2.>
 
 3. W przypadku naruszenia obowiązku, o którym mowa w ust. 2, KNF może nałożyć na podmiot, o którym mowa w ust. 1, karę pieniężną w wysokości nieprzekraczającej 500 zł za każdy dzień opóźnienia, niewiększej jednak niż 100 000 zł; przepisy art. 105 ust. 2, 4 i 5 stosuje się odpowiednio.
 
@@ -4325,7 +4314,7 @@ o usługach płatniczych
 
 **Art. 180.**
 
-1. Maksymalny limit wydatków budżetu państwa na lata 2011–2020 wynosi 73 010,73 tys. zł, z tym że w roku:
+1. Maksymalny limit wydatków budżetu państwa na lata 2011– 2020 wynosi 73 010,73 tys. zł, z tym że w roku:
 
 - **1)** 2011 – 6150 tys. zł;
 - **2)** 2012 – 6396 tys. zł;

@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2024-10-11 |
 | Data wydania | 2024-11-06 |
-| Ostatnia zmiana | 2026-01-21 |
+| Ostatnia zmiana | 2026-10-29 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001622) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2024/1622/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -627,7 +627,7 @@ source: pdf
 
 3. Odpisy na Fundusz przekazane przez podmioty, o których mowa w art. 21, na rachunek Funduszu stanowią dla tych podmiotów koszty uzyskania przychodu w rozumieniu ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych albo ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych.
 
-4. Zarządca rozliczeń, po odliczeniu kwot, o których mowa w art. 28 ust. 7 pkt 2 lit. b oraz w art. 28b ust. 3 pkt 2, przekazuje na rachunek Funduszu Przeciwdziałania COVID-19 środki finansowe zgromadzone z odpisu na Fundusz wraz z odsetkami, jeżeli takie powstaną, w kwocie nie wyższej niż prognozowane zapotrzebowanie na środki finansowe na wypłaty rekompensat, zaliczek, o których mowa w art. 8, i prognozowanych nadwyżek, o których mowa w art. 27 ust. 3 pkt 2 lit. b oraz art. 30 ust. 7 pkt 2 lit. b, oraz rekompensat i zaliczek, o których mowa w ustawie z dnia 7 października 2022 r. o szczególnych rozwiązaniach służących ochronie odbiorców energii elektrycznej w 2023 roku oraz w 2024 roku w związku z sytuacją na rynku energii elektrycznej, w terminie do 15. dnia roboczego każdego miesiąca następującego po miesiącu rozliczenia.
+4. Zarządca rozliczeń, w terminie do 15. dnia roboczego każdego miesiąca następującego po miesiącu rozliczenia, przekazuje na rachunek Funduszu Przeciwdziałania COVID-19 środki finansowe zgromadzone z odpisu na Fundusz wraz z odsetkami, jeżeli takie powstaną, pomniejszone o kwoty, wynikające z decyzji Prezesa URE wydanych na podstawie art. 28 ust. 7 pkt 2 lit. b wydanych w miesiącu poprzedzającym dany miesiąc oraz wniosków, o których mowa w art. 28b ust. 3 pkt 2, złożonych w miesiącu poprzedzającym dany miesiąc, a także innych środków podlegających zwrotowi podmiotom, o których mowa w art. 21.
 
 4a. Kwotę w wysokości 576 000 000 złotych pochodzącą ze środków zgromadzonych z odpisu na Fundusz można przeznaczyć na wypłatę rekompensat lub zaliczek, o których mowa odpowiednio w art. 62g ust. 1, art. 62h ust. 1 pkt 2 i art. 62i ust. 11 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne oraz w art. 8, art. 11 i art. 12 ustawy z dnia 26 stycznia 2022 r. o szczególnych rozwiązaniach służących ochronie odbiorców paliw gazowych w związku z sytuacją na rynku gazu (Dz. U. poz. 202, z późn. zm. ).
 
@@ -744,7 +744,7 @@ source: pdf
 - **1)** zaniżona, Prezes URE, w terminie 30 dni od dnia zakończenia kontroli, wydaje decyzję administracyjną o obowiązku przekazania na rachunek Funduszu przez podmiot, o którym mowa w art. 21, kwoty stanowiącej różnicę między odpisem na Fundusz obliczonym przez Prezesa URE a odpisem na Fundusz w wysokości wskazanej w sprawozdaniu, o którym mowa w art. 25 ust. 1, art. 28a ust. 1 pkt 2 lub art. 28b ust. 1 pkt 2, a w przypadku braku sprawozdania, o którym mowa w art. 25 ust. 1, art. 28a ust. 1 pkt 2 lub art. 28b ust. 1 pkt 2, kwoty obliczonej przez Prezesa URE, w terminie 30 dni od dnia doręczenia decyzji;
 - **2)** zawyżona, Prezes URE, w terminie 30 dni od dnia zakończenia kontroli, wydaje decyzję administracyjną w przedmiocie: 25 ust. 1,
     - **a)** pomniejszenia odpisu na Fundusz w miesiącu następującym po miesiącu, w którym została wydana decyzja, o kwotę stanowiącą dodatnią różnicę między odpisem na Fundusz obliczonym przez Prezesa URE a odpisem na Fundusz w wysokości wskazanej w sprawozdaniu, o którym mowa w art.
-    - **b)** przekazania z rachunku Funduszu Przeciwdziałania COVID-19, o którym mowa w art. 65 ust. 1 ustawy z dnia 31 marca 2020 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych oraz niektórych innych ustaw, na wniosek zarządcy rozliczeń na rachunek Funduszu z przeznaczeniem na wypłatę na rzecz podmiotu, o którym mowa w art. 21, kwoty stanowiącej dodatnią różnicę między odpisem na Fundusz obliczonym przez Prezesa URE a odpisem na Fundusz w wysokości wskazanej w sprawozdaniu, o którym mowa w art. 25 ust. 1 – w przypadku gdy nadwyżka dotyczy ostatniego miesiąca objętego obowiązkiem, o którym mowa w art. 21, albo kiedy decyzja została wydana po okresie obowiązywania tego obowiązku, w terminie 30 dni od dnia jej doręczenia.
+    - **b)** obowiązku przekazania z rachunku Funduszu na rzecz podmiotu, o którym mowa w art. 21, kwoty stanowiącej dodatnią różnicę między odpisem na Fundusz obliczonym przez Prezesa URE a odpisem na Fundusz w wysokości wskazanej w sprawozdaniu, o którym mowa w art. 25 ust. 1, z uwzględnieniem wcześniej dokonanych wpłat – w przypadku gdy nadwyżka dotyczy ostatniego miesiąca objętego obowiązkiem, o którym mowa w art. 21, albo kiedy decyzja została wydana po okresie obowiązywania tego obowiązku, w terminie 60 dni od dnia jej doręczenia.
 
 8. Od kwoty, o której mowa w ust. 7 pkt 1, naliczane są odsetki ustawowe za opóźnienie od dnia otrzymania decyzji administracyjnej, o której mowa w tym przepisie.
 

@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 29 września 1994 r. o rachunkowości.*
 
-Łącznie: **1243** orzeczeń
-(pominięto 1264 orzeczeń sądów rejonowych)
+Łącznie: **1269** orzeczeń
+(pominięto 1295 orzeczeń sądów rejonowych)
 
 ## art. 1 (6)
 
@@ -14,10 +14,11 @@ Orzeczenia powołujące: *Ustawa z dnia 29 września 1994 r. o rachunkowości.*
 - 2015-02-12 | SO | [I ACa 1158/14](https://www.saos.org.pl/judgments/151829) | Wyrok
 - 2016-04-08 | SO | [XIII Ga 41/16](https://www.saos.org.pl/judgments/216504) | Uzasadnienie
 
-## art. 2 (150)
+## art. 2 (155)
 
 - 2014-12-03 | SN | [III CSK 113/14](https://www.saos.org.pl/judgments/167618) | Wyrok ★
 - 2001-07-19 | SN | [II UKN 477/00](https://www.saos.org.pl/judgments/80738) | Wyrok ★
+- 2026-04-07 | SO | [I ACa 3596/24](https://www.saos.org.pl/judgments/555275) | Wyrok
 - 2025-11-24 | SO | [I ACa 1961/25](https://www.saos.org.pl/judgments/539990) | Wyrok
 - 2025-09-24 | SO | [I ACa 3325/24](https://www.saos.org.pl/judgments/543527) | Wyrok
 - 2025-06-13 | SO | [I ACa 3694/24](https://www.saos.org.pl/judgments/541176) | Wyrok
@@ -25,10 +26,12 @@ Orzeczenia powołujące: *Ustawa z dnia 29 września 1994 r. o rachunkowości.*
 - 2025-02-24 | SO | [I ACa 4025/24](https://www.saos.org.pl/judgments/536878) | Wyrok
 - 2025-01-28 | SO | [I ACa 184/24](https://www.saos.org.pl/judgments/540336) | Wyrok
 - 2024-12-17 | SO | [I ACa 3328/24](https://www.saos.org.pl/judgments/533648) | Wyrok
+- 2024-12-12 | SO | [I ACa 513/24](https://www.saos.org.pl/judgments/550239) | Wyrok
 - 2024-12-12 | SO | [V ACa 960/23](https://www.saos.org.pl/judgments/532610) | Wyrok
 - 2024-12-09 | SO | [I ACa 3772/23](https://www.saos.org.pl/judgments/547167) | Wyrok
 - 2024-11-07 | SO | [I ACa 2956/23](https://www.saos.org.pl/judgments/532222) | Wyrok
 - 2024-11-06 | SO | [I ACa 2080/24](https://www.saos.org.pl/judgments/534112) | Wyrok
+- 2024-10-30 | SO | [I ACa 2576/24](https://www.saos.org.pl/judgments/554554) | Wyrok
 - 2024-10-16 | SO | [I ACa 3129/23](https://www.saos.org.pl/judgments/531625) | Wyrok
 - 2024-10-09 | SO | [I ACa 1554/24](https://www.saos.org.pl/judgments/530876) | Wyrok
 - 2024-10-09 | SO | [I ACa 3116/23](https://www.saos.org.pl/judgments/529415) | Wyrok
@@ -42,6 +45,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 września 1994 r. o rachunkowości.*
 - 2024-08-22 | SO | [I ACa 2731/23](https://www.saos.org.pl/judgments/528527) | Wyrok
 - 2024-06-05 | SO | [I ACa 3077/23](https://www.saos.org.pl/judgments/525878) | Wyrok
 - 2024-05-31 | SO | [I ACa 372/24](https://www.saos.org.pl/judgments/522374) | Wyrok
+- 2024-05-28 | SO | [I ACa 950/24](https://www.saos.org.pl/judgments/555134) | Wyrok
 - 2024-05-09 | SO | [I ACa 3927/23](https://www.saos.org.pl/judgments/494139) | Wyrok
 - 2024-04-25 | SO | [I ACa 1435/23](https://www.saos.org.pl/judgments/518173) | Wyrok
 - 2024-04-03 | SO | [I ACa 484/24](https://www.saos.org.pl/judgments/524773) | Wyrok
@@ -149,6 +153,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 września 1994 r. o rachunkowości.*
 - 2013-12-11 | SO | [VI ACa 625/13](https://www.saos.org.pl/judgments/67372) | Wyrok
 - 2012-11-06 | SO | [I ACa 820/12](https://www.saos.org.pl/judgments/18022) | Wyrok
 - 2012-06-20 | SO | [I ACa 556/12](https://www.saos.org.pl/judgments/2086) | Wyrok
+- 2025-03-07 | SO | [I ACa 185/24](https://www.saos.org.pl/judgments/555816) | Uzasadnienie
 - 2024-11-28 | SO | [I ACa 539/24](https://www.saos.org.pl/judgments/535780) | Uzasadnienie
 - 2024-01-25 | SO | [V ACa 2338/23](https://www.saos.org.pl/judgments/547106) | Uzasadnienie
 - 2023-03-24 | SO | [I ACa 853/21](https://www.saos.org.pl/judgments/486420) | Uzasadnienie
@@ -242,7 +247,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 września 1994 r. o rachunkowości.*
 - 2014-10-23 | SO | [VII Pa 261/14](https://www.saos.org.pl/judgments/65611) | Uzasadnienie
 - 2014-03-03 | SO | [VII Pa 15/14](https://www.saos.org.pl/judgments/37024) | Uzasadnienie
 
-## art. 4 (89)
+## art. 4 (90)
 
 - 2001-02-13 | TK | [K 19/99](https://www.saos.org.pl/judgments/206112) | Wyrok ★
 - 2001-04-03 | SN | [I PKN 818/00](https://www.saos.org.pl/judgments/80472) | Wyrok ★
@@ -324,6 +329,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 września 1994 r. o rachunkowości.*
 - 2015-03-10 | SO | [III K 59/12](https://www.saos.org.pl/judgments/135428) | Wyrok
 - 2014-05-30 | SO | [VI Ka 1366/13](https://www.saos.org.pl/judgments/56932) | Wyrok
 - 2013-03-12 | SO | [VIII K 933/12](https://www.saos.org.pl/judgments/10625) | Wyrok
+- 2026-11-23 | SO | [VIII Pa 89/26](https://www.saos.org.pl/judgments/557214) | Uzasadnienie
 - 2023-11-15 | SO | [II K 234/22](https://www.saos.org.pl/judgments/502816) | Uzasadnienie
 - 2020-07-15 | SO | [VIII Pa 37/20](https://www.saos.org.pl/judgments/422491) | Uzasadnienie
 - 2018-10-15 | SO | [I C 451/17](https://www.saos.org.pl/judgments/366695) | Uzasadnienie
@@ -391,12 +397,13 @@ Orzeczenia powołujące: *Ustawa z dnia 29 września 1994 r. o rachunkowości.*
 - 2019-06-24 | SO | [I C 3/19](https://www.saos.org.pl/judgments/399968) | Wyrok
 - 2017-02-03 | SO | [IV Ka 1135/16](https://www.saos.org.pl/judgments/281800) | Wyrok
 
-## art. 8 (4)
+## art. 8 (5)
 
 - 2021-09-28 | SO | [VI ACa 769/19](https://www.saos.org.pl/judgments/464905) | Wyrok
 - 2020-06-16 | SO | [V ACa 290/19](https://www.saos.org.pl/judgments/434755) | Wyrok
 - 2017-03-14 | SO | [III AUa 1676/15](https://www.saos.org.pl/judgments/313903) | Wyrok
 - 2015-08-07 | SO | [VI ACa 1031/14](https://www.saos.org.pl/judgments/177908) | Wyrok
+- 2025-07-07 | SO | [VI K 58/24](https://www.saos.org.pl/judgments/555954) | Uzasadnienie
 
 ## art. 9 (1)
 
@@ -788,8 +795,9 @@ Orzeczenia powołujące: *Ustawa z dnia 29 września 1994 r. o rachunkowości.*
 - 2015-08-07 | SO | [VI ACa 1031/14](https://www.saos.org.pl/judgments/177908) | Wyrok
 - 2012-12-11 | SO | [I ACa 702/12](https://www.saos.org.pl/judgments/7672) | Wyrok
 
-## art. 26 (26)
+## art. 26 (27)
 
+- 2026-04-10 | SO | [I AGa 276/23](https://www.saos.org.pl/judgments/555979) | Wyrok
 - 2023-12-11 | SO | [V AGa 51/22](https://www.saos.org.pl/judgments/543904) | Wyrok
 - 2023-01-25 | SO | [I AGa 17/21](https://www.saos.org.pl/judgments/488050) | Wyrok
 - 2019-03-28 | SO | [V AGa 1/19](https://www.saos.org.pl/judgments/413988) | Wyrok
@@ -817,8 +825,9 @@ Orzeczenia powołujące: *Ustawa z dnia 29 września 1994 r. o rachunkowości.*
 - 2020-12-17 | SO | [II1 C 77/20](https://www.saos.org.pl/judgments/433895) | Postanowienie
 - 2020-07-15 | SO | [VIII Pa 37/20](https://www.saos.org.pl/judgments/422491) | Uzasadnienie
 
-## art. 27 (2)
+## art. 27 (3)
 
+- 2022-12-21 | SO | [I C 342/20](https://www.saos.org.pl/judgments/552958) | Wyrok
 - 2016-09-29 | SO | [II K 205/11](https://www.saos.org.pl/judgments/292489) | Wyrok
 - 2016-04-07 | SO | [VI Ka 87/16](https://www.saos.org.pl/judgments/303597) | Wyrok
 
@@ -856,7 +865,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 września 1994 r. o rachunkowości.*
 - 2024-05-31 | SO | [III Ca 1375/22](https://www.saos.org.pl/judgments/534192) | Uzasadnienie
 - 2019-02-12 | SO | [III Ca 1490/18](https://www.saos.org.pl/judgments/378773) | Uzasadnienie
 
-## art. 29 (15)
+## art. 29 (16)
 
 - 2025-09-22 | SO | [I ACa 1793/23](https://www.saos.org.pl/judgments/534806) | Wyrok
 - 2022-10-25 | SO | [V ACa 115/22](https://www.saos.org.pl/judgments/480034) | Wyrok
@@ -869,6 +878,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 września 1994 r. o rachunkowości.*
 - 2014-05-23 | SO | [I ACa 1732/13](https://www.saos.org.pl/judgments/51653) | Wyrok
 - 2014-01-29 | SO | [I ACa 652/13](https://www.saos.org.pl/judgments/38782) | Wyrok
 - 2012-03-27 | SO | [II AKa 63/12](https://www.saos.org.pl/judgments/135901) | Wyrok
+- 2022-12-21 | SO | [I C 342/20](https://www.saos.org.pl/judgments/552958) | Wyrok
 - 2021-09-23 | SO | [III C 22/19](https://www.saos.org.pl/judgments/505307) | Wyrok
 - 2017-08-03 | SO | [XVIII C 424/17](https://www.saos.org.pl/judgments/315231) | Wyrok
 - 2017-06-23 | SO | [XVIII C 697/16](https://www.saos.org.pl/judgments/304213) | Wyrok
@@ -879,9 +889,10 @@ Orzeczenia powołujące: *Ustawa z dnia 29 września 1994 r. o rachunkowości.*
 - 2018-05-04 | SO | [VI ACa 1450/16](https://www.saos.org.pl/judgments/358119) | Wyrok
 - 2014-09-16 | SO | [VI ACa 1810/13](https://www.saos.org.pl/judgments/69054) | Wyrok
 
-## art. 30 (127)
+## art. 30 (135)
 
 - 2008-12-05 | SN | [III CSK 228/08](https://www.saos.org.pl/judgments/165048) | Wyrok ★
+- 2026-04-07 | SO | [I ACa 3596/24](https://www.saos.org.pl/judgments/555275) | Wyrok
 - 2025-11-24 | SO | [I ACa 1961/25](https://www.saos.org.pl/judgments/539990) | Wyrok
 - 2025-09-24 | SO | [I ACa 3325/24](https://www.saos.org.pl/judgments/543527) | Wyrok
 - 2025-08-08 | SO | [I ACa 1879/24](https://www.saos.org.pl/judgments/533355) | Wyrok
@@ -893,9 +904,12 @@ Orzeczenia powołujące: *Ustawa z dnia 29 września 1994 r. o rachunkowości.*
 - 2025-02-24 | SO | [I ACa 4025/24](https://www.saos.org.pl/judgments/536878) | Wyrok
 - 2025-01-28 | SO | [I ACa 184/24](https://www.saos.org.pl/judgments/540336) | Wyrok
 - 2024-12-17 | SO | [I ACa 3328/24](https://www.saos.org.pl/judgments/533648) | Wyrok
+- 2024-12-13 | SO | [I ACa 569/24](https://www.saos.org.pl/judgments/550240) | Wyrok
+- 2024-12-12 | SO | [I ACa 513/24](https://www.saos.org.pl/judgments/550239) | Wyrok
 - 2024-12-09 | SO | [I ACa 3772/23](https://www.saos.org.pl/judgments/547167) | Wyrok
 - 2024-11-07 | SO | [I ACa 2956/23](https://www.saos.org.pl/judgments/532222) | Wyrok
 - 2024-11-06 | SO | [I ACa 2080/24](https://www.saos.org.pl/judgments/534112) | Wyrok
+- 2024-10-30 | SO | [I ACa 2576/24](https://www.saos.org.pl/judgments/554554) | Wyrok
 - 2024-10-16 | SO | [I ACa 3129/23](https://www.saos.org.pl/judgments/531625) | Wyrok
 - 2024-10-09 | SO | [I ACa 1554/24](https://www.saos.org.pl/judgments/530876) | Wyrok
 - 2024-10-09 | SO | [I ACa 3116/23](https://www.saos.org.pl/judgments/529415) | Wyrok
@@ -907,8 +921,10 @@ Orzeczenia powołujące: *Ustawa z dnia 29 września 1994 r. o rachunkowości.*
 - 2024-09-04 | SO | [I ACa 2736/23](https://www.saos.org.pl/judgments/528767) | Wyrok
 - 2024-08-30 | SO | [I ACa 2296/23](https://www.saos.org.pl/judgments/531491) | Wyrok
 - 2024-08-22 | SO | [I ACa 2731/23](https://www.saos.org.pl/judgments/528527) | Wyrok
+- 2024-07-04 | SO | [V ACa 173/24](https://www.saos.org.pl/judgments/554820) | Wyrok
 - 2024-06-05 | SO | [I ACa 3077/23](https://www.saos.org.pl/judgments/525878) | Wyrok
 - 2024-05-31 | SO | [I ACa 372/24](https://www.saos.org.pl/judgments/522374) | Wyrok
+- 2024-05-28 | SO | [I ACa 950/24](https://www.saos.org.pl/judgments/555134) | Wyrok
 - 2024-04-25 | SO | [I ACa 1435/23](https://www.saos.org.pl/judgments/518173) | Wyrok
 - 2024-04-03 | SO | [I ACa 484/24](https://www.saos.org.pl/judgments/524773) | Wyrok
 - 2024-03-22 | SO | [I ACa 36/24](https://www.saos.org.pl/judgments/528299) | Wyrok
@@ -995,11 +1011,13 @@ Orzeczenia powołujące: *Ustawa z dnia 29 września 1994 r. o rachunkowości.*
 - 2017-07-11 | SO | [VI ACa 681/16](https://www.saos.org.pl/judgments/315763) | Wyrok
 - 2016-07-21 | SO | [VI ACa 779/15](https://www.saos.org.pl/judgments/250025) | Wyrok
 - 2014-08-26 | SO | [I ACa 715/14](https://www.saos.org.pl/judgments/131749) | Wyrok
+- 2025-03-07 | SO | [I ACa 185/24](https://www.saos.org.pl/judgments/555816) | Uzasadnienie
 - 2024-11-28 | SO | [I ACa 539/24](https://www.saos.org.pl/judgments/535780) | Uzasadnienie
 - 2024-01-25 | SO | [V ACa 2338/23](https://www.saos.org.pl/judgments/547106) | Uzasadnienie
 - 2023-03-24 | SO | [I ACa 853/21](https://www.saos.org.pl/judgments/486420) | Uzasadnienie
 - 2024-10-14 | SO | [XIV C 618/21](https://www.saos.org.pl/judgments/518545) | Wyrok
 - 2023-01-12 | SO | [II Ca 234/22](https://www.saos.org.pl/judgments/484873) | Wyrok
+- 2022-12-21 | SO | [I C 342/20](https://www.saos.org.pl/judgments/552958) | Wyrok
 - 2022-04-28 | SO | [XV Ca 280/22](https://www.saos.org.pl/judgments/514942) | Wyrok
 - 2021-09-23 | SO | [III C 22/19](https://www.saos.org.pl/judgments/505307) | Wyrok
 - 2018-05-25 | SO | [II C 689/17](https://www.saos.org.pl/judgments/352903) | Wyrok
@@ -1019,6 +1037,10 @@ Orzeczenia powołujące: *Ustawa z dnia 29 września 1994 r. o rachunkowości.*
 
 - 2016-01-20 | SO | [I ACa 1427/15](https://www.saos.org.pl/judgments/214206) | Wyrok
 - 2012-08-17 | SO | [V ACa 621/12](https://www.saos.org.pl/judgments/6191) | Wyrok
+
+## art. 34 (1)
+
+- 2025-07-07 | SO | [VI K 58/24](https://www.saos.org.pl/judgments/555954) | Uzasadnienie
 
 ## art. 35 (23)
 
@@ -1087,21 +1109,23 @@ Orzeczenia powołujące: *Ustawa z dnia 29 września 1994 r. o rachunkowości.*
 
 - 2019-12-20 | SO | [VI ACa 441/18](https://www.saos.org.pl/judgments/424412) | Wyrok
 
-## art. 42 (4)
+## art. 42 (5)
 
 - 2017-05-30 | SO | [VI ACa 915/16](https://www.saos.org.pl/judgments/318482) | Wyrok
 - 2017-05-23 | SO | [I ACa 1560/16](https://www.saos.org.pl/judgments/330401) | Wyrok
 - 2016-04-05 | SO | [I ACa 1022/15](https://www.saos.org.pl/judgments/240695) | Wyrok
 - 2014-05-23 | SO | [I ACa 795/12](https://www.saos.org.pl/judgments/54546) | Wyrok
+- 2026-10-02 | SO | [VIII U 2369/25](https://www.saos.org.pl/judgments/554679) | Uzasadnienie
 
 ## art. 44 (2)
 
 - 2017-12-20 | SO | [III AUa 636/17](https://www.saos.org.pl/judgments/325964) | Wyrok
 - 2015-10-07 | SO | [I ACa 368/15](https://www.saos.org.pl/judgments/189795) | Wyrok
 
-## art. 45 (37)
+## art. 45 (39)
 
 - 2006-02-15 | SN | [IV CSK 22/05](https://www.saos.org.pl/judgments/164044) | Wyrok ★
+- 2024-06-17 | SO | [V ACa 1315/23](https://www.saos.org.pl/judgments/554758) | Wyrok
 - 2023-01-12 | SO | [I AGa 32/21](https://www.saos.org.pl/judgments/495044) | Wyrok
 - 2021-10-28 | SO | [V ACa 403/21](https://www.saos.org.pl/judgments/454232) | Wyrok
 - 2020-12-15 | SO | [I ACa 630/20](https://www.saos.org.pl/judgments/437009) | Wyrok
@@ -1133,6 +1157,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 września 1994 r. o rachunkowości.*
 - 2012-11-22 | SO | [I ACa 542/12](https://www.saos.org.pl/judgments/3864) | Wyrok
 - 2012-10-05 | SO | [I ACa 701/12](https://www.saos.org.pl/judgments/5858) | Wyrok
 - 2024-09-30 | SO | [I C 606/21](https://www.saos.org.pl/judgments/525434) | Wyrok
+- 2022-12-21 | SO | [I C 342/20](https://www.saos.org.pl/judgments/552958) | Wyrok
 - 2016-09-15 | SO | [II C 1036/15](https://www.saos.org.pl/judgments/261065) | Wyrok
 - 2014-10-03 | SO | [XII Ga 201/14](https://www.saos.org.pl/judgments/68070) | Wyrok
 - 2015-03-13 | SO | [VI Gz 56/15](https://www.saos.org.pl/judgments/135046) | Postanowienie
@@ -1229,8 +1254,9 @@ Orzeczenia powołujące: *Ustawa z dnia 29 września 1994 r. o rachunkowości.*
 - 2016-01-11 | SO | [XIII Ga 653/15](https://www.saos.org.pl/judgments/195345) | Uzasadnienie
 - 2014-06-09 | SO | [XIII Ga 678/13](https://www.saos.org.pl/judgments/49321) | Uzasadnienie
 
-## art. 50 (1)
+## art. 50 (2)
 
+- 2023-07-31 | SO | [I ACa 237/22](https://www.saos.org.pl/judgments/556811) | Wyrok
 - 2012-10-05 | SO | [I ACa 701/12](https://www.saos.org.pl/judgments/5858) | Wyrok
 
 ## art. 52 (86)
@@ -1555,7 +1581,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 września 1994 r. o rachunkowości.*
 - 2003-10-02 | SN | [I PK 412/02](https://www.saos.org.pl/judgments/82218) | Wyrok ★
 - 2015-03-23 | SO | [III K 59/12](https://www.saos.org.pl/judgments/135427) | Uzasadnienie
 
-## art. 76 (13)
+## art. 76 (14)
 
 - 2024-08-28 | SO | [I AGa 12/24](https://www.saos.org.pl/judgments/531513) | Wyrok
 - 2023-02-15 | SO | [I AGa 182/22](https://www.saos.org.pl/judgments/483674) | Wyrok
@@ -1569,9 +1595,10 @@ Orzeczenia powołujące: *Ustawa z dnia 29 września 1994 r. o rachunkowości.*
 - 2012-11-27 | SO | [II AKa 247/12](https://www.saos.org.pl/judgments/136973) | Wyrok
 - 2016-09-13 | SO | [II K 745/12](https://www.saos.org.pl/judgments/254912) | Wyrok
 - 2016-07-25 | SO | [XVIII C 1825/15](https://www.saos.org.pl/judgments/270131) | Wyrok
+- 2026-03-03 | SO | [VIII U 3258/25](https://www.saos.org.pl/judgments/548900) | Uzasadnienie
 - 2015-03-23 | SO | [III K 59/12](https://www.saos.org.pl/judgments/135427) | Uzasadnienie
 
-## art. 77 (181)
+## art. 77 (182)
 
 - 2013-08-28 | SN | [V KK 80/13](https://www.saos.org.pl/judgments/102754) | Wyrok ★
 - 2013-06-19 | SN | [V KK 78/13](https://www.saos.org.pl/judgments/102222) | Postanowienie
@@ -1688,6 +1715,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 września 1994 r. o rachunkowości.*
 - 2018-09-03 | SO | [II AKa 77/18](https://www.saos.org.pl/judgments/411282) | Uzasadnienie
 - 2025-11-21 | SO | [II K 637/25](https://www.saos.org.pl/judgments/543181) | Wyrok
 - 2025-07-29 | SO | [II K 77/24](https://www.saos.org.pl/judgments/547685) | Wyrok
+- 2025-04-10 | SO | [III K 38/25](https://www.saos.org.pl/judgments/550722) | Wyrok
 - 2023-10-05 | SO | [VI Ka 277/23](https://www.saos.org.pl/judgments/511079) | Wyrok
 - 2023-02-08 | SO | [II K 28/21](https://www.saos.org.pl/judgments/486350) | Wyrok
 - 2022-12-30 | SO | [III K 450/22](https://www.saos.org.pl/judgments/481708) | Wyrok
@@ -1773,10 +1801,11 @@ Orzeczenia powołujące: *Ustawa z dnia 29 września 1994 r. o rachunkowości.*
 - 2016-03-09 | SO | [IV Ka 25/16](https://www.saos.org.pl/judgments/214459) | Wyrok
 - 2017-08-17 | SO | [VII Kz 333/17](https://www.saos.org.pl/judgments/309140) | Postanowienie
 
-## art. 79 (112)
+## art. 79 (113)
 
 - 2014-10-16 | SN | [II KK 279/14](https://www.saos.org.pl/judgments/167017) | Wyrok ★
 - 2025-06-30 | SO | [II AKa 347/24](https://www.saos.org.pl/judgments/543175) | Wyrok
+- 2025-01-21 | SO | [I AGa 45/24](https://www.saos.org.pl/judgments/552177) | Wyrok
 - 2024-10-23 | SO | [II AKa 78/24](https://www.saos.org.pl/judgments/528639) | Wyrok
 - 2024-04-26 | SO | [II AKa 221/23](https://www.saos.org.pl/judgments/500685) | Wyrok
 - 2023-10-18 | SO | [II AKa 438/22](https://www.saos.org.pl/judgments/501114) | Wyrok
@@ -2028,9 +2057,11 @@ Orzeczenia powołujące: *Ustawa z dnia 29 września 1994 r. o rachunkowości.*
 
 - 2019-12-20 | SO | [VI ACa 441/18](https://www.saos.org.pl/judgments/424412) | Wyrok
 
-## (ogólnie) (392)
+## (ogólnie) (401)
 
+- 2026-04-07 | SO | [I ACa 10/26](https://www.saos.org.pl/judgments/553074) | Wyrok
 - 2026-01-13 | SO | [I ACa 2287/25](https://www.saos.org.pl/judgments/542512) | Wyrok
+- 2025-09-24 | SO | [III AUa 839/23](https://www.saos.org.pl/judgments/548250) | Wyrok
 - 2025-07-09 | SO | [III AUa 1226/24](https://www.saos.org.pl/judgments/537900) | Wyrok
 - 2025-06-06 | SO | [I AGa 26/23](https://www.saos.org.pl/judgments/541888) | Wyrok
 - 2025-04-09 | SO | [III AUa 651/24](https://www.saos.org.pl/judgments/527777) | Wyrok
@@ -2038,6 +2069,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 września 1994 r. o rachunkowości.*
 - 2024-12-05 | SO | [III AUa 522/23](https://www.saos.org.pl/judgments/531135) | Wyrok
 - 2024-11-15 | SO | [I ACa 297/24](https://www.saos.org.pl/judgments/531494) | Wyrok
 - 2024-11-14 | SO | [III APa 11/23](https://www.saos.org.pl/judgments/530918) | Wyrok
+- 2024-09-09 | SO | [V AGa 139/23](https://www.saos.org.pl/judgments/554395) | Wyrok
 - 2024-08-28 | SO | [I ACa 2443/23](https://www.saos.org.pl/judgments/541812) | Wyrok
 - 2024-07-31 | SO | [I ACa 1841/23](https://www.saos.org.pl/judgments/541802) | Wyrok
 - 2024-07-24 | SO | [I ACa 2533/23](https://www.saos.org.pl/judgments/521102) | Wyrok
@@ -2068,6 +2100,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 września 1994 r. o rachunkowości.*
 - 2022-05-19 | SO | [VI ACa 1056/21](https://www.saos.org.pl/judgments/481140) | Wyrok
 - 2022-02-18 | SO | [VII AGa 60/21](https://www.saos.org.pl/judgments/469680) | Wyrok
 - 2022-02-07 | SO | [V AGa 62/19](https://www.saos.org.pl/judgments/532783) | Wyrok
+- 2021-12-21 | SO | [I ACa 545/21](https://www.saos.org.pl/judgments/547872) | Wyrok
 - 2021-12-21 | SO | [I ACa 354/20](https://www.saos.org.pl/judgments/460272) | Wyrok
 - 2021-12-14 | SO | [II AKa 244/20](https://www.saos.org.pl/judgments/459098) | Wyrok
 - 2021-11-22 | SO | [I ACa 348/20](https://www.saos.org.pl/judgments/455124) | Wyrok
@@ -2086,6 +2119,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 września 1994 r. o rachunkowości.*
 - 2021-01-19 | SO | [I ACa 505/19](https://www.saos.org.pl/judgments/438057) | Wyrok
 - 2020-12-15 | SO | [III AUa 836/20](https://www.saos.org.pl/judgments/428736) | Wyrok
 - 2020-11-27 | SO | [I AGa 72/20](https://www.saos.org.pl/judgments/432683) | Wyrok
+- 2020-11-05 | SO | [I ACa 236/20](https://www.saos.org.pl/judgments/550952) | Wyrok
 - 2020-11-03 | SO | [I AGa 99/20](https://www.saos.org.pl/judgments/433387) | Wyrok
 - 2020-09-30 | SO | [I AGa 99/20](https://www.saos.org.pl/judgments/443855) | Wyrok
 - 2020-07-16 | SO | [I ACa 786/19](https://www.saos.org.pl/judgments/429856) | Wyrok
@@ -2297,6 +2331,8 @@ Orzeczenia powołujące: *Ustawa z dnia 29 września 1994 r. o rachunkowości.*
 - 2022-11-03 | SO | [II AKa 3/22](https://www.saos.org.pl/judgments/477805) | Uzasadnienie
 - 2022-10-19 | SO | [II AKa 268/21](https://www.saos.org.pl/judgments/489699) | Uzasadnienie
 - 2015-06-30 | SO | [II AKa 77/15](https://www.saos.org.pl/judgments/202812) | Uzasadnienie
+- 2026-08-05 | SO | [VII U 670/24](https://www.saos.org.pl/judgments/554542) | Wyrok
+- 2026-08-05 | SO | [VII U 686/24](https://www.saos.org.pl/judgments/551781) | Wyrok
 - 2026-03-16 | SO | [VI GC 201/25](https://www.saos.org.pl/judgments/547160) | Wyrok
 - 2025-05-28 | SO | [VII U 601/24](https://www.saos.org.pl/judgments/530844) | Wyrok
 - 2025-04-24 | SO | [VII U 145/23](https://www.saos.org.pl/judgments/528747) | Wyrok
@@ -2306,6 +2342,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 września 1994 r. o rachunkowości.*
 - 2023-08-17 | SO | [VI P 288/19](https://www.saos.org.pl/judgments/519361) | Wyrok
 - 2023-06-21 | SO | [VII U 326/20](https://www.saos.org.pl/judgments/512076) | Wyrok
 - 2023-03-02 | SO | [I C 2206/20](https://www.saos.org.pl/judgments/496817) | Wyrok
+- 2022-11-23 | SO | [I C 1892/18](https://www.saos.org.pl/judgments/547954) | Wyrok
 - 2022-10-28 | SO | [IV Ca 1558/22](https://www.saos.org.pl/judgments/481546) | Wyrok
 - 2022-09-12 | SO | [I C 731/20](https://www.saos.org.pl/judgments/486203) | Wyrok
 - 2022-05-25 | SO | [VIII C 58/22](https://www.saos.org.pl/judgments/469973) | Wyrok
@@ -2384,6 +2421,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 września 1994 r. o rachunkowości.*
 - 2015-02-06 | SO | [VI Gz 34/15](https://www.saos.org.pl/judgments/130007) | Postanowienie
 - 2014-04-15 | SO | [IX GCo 41/14](https://www.saos.org.pl/judgments/44791) | Postanowienie
 - 2013-12-11 | SO | [VI Gz 329/13](https://www.saos.org.pl/judgments/29204) | Postanowienie
+- 2026-05-28 | SO | [VIII U 1658/25](https://www.saos.org.pl/judgments/551166) | Uzasadnienie
 - 2026-01-21 | SO | [XIII Ga 398/24](https://www.saos.org.pl/judgments/540908) | Uzasadnienie
 - 2023-11-09 | SO | [VIII Pa 77/23](https://www.saos.org.pl/judgments/513031) | Uzasadnienie
 - 2022-12-19 | SO | [III K 324/20](https://www.saos.org.pl/judgments/482137) | Zarządzenie

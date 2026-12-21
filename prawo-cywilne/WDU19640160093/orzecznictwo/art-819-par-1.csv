@@ -11,6 +11,7 @@ saos_id|date|court|case_number|type|score|saos_url
 163328|2005-06-15|SN|IV CK 697/04|Wyrok|78|https://www.saos.org.pl/judgments/163328
 80284|2001-01-24|SN|V CKN 189/00|Wyrok|78|https://www.saos.org.pl/judgments/80284
 531182|2025-04-25|SO|I ACa 2621/23|Wyrok|56|https://www.saos.org.pl/judgments/531182
+555124|2024-04-29|SO|I ACa 15/23|Wyrok|56|https://www.saos.org.pl/judgments/555124
 542814|2024-02-26|SO|V ACa 1261/23|Wyrok|56|https://www.saos.org.pl/judgments/542814
 494542|2024-01-17|SO|I ACa 755/22|Wyrok|56|https://www.saos.org.pl/judgments/494542
 517860|2023-11-28|SO|I ACa 230/22|Wyrok|56|https://www.saos.org.pl/judgments/517860
@@ -27,6 +28,7 @@ saos_id|date|court|case_number|type|score|saos_url
 470716|2021-03-12|SO|V AGa 360/19|Wyrok|56|https://www.saos.org.pl/judgments/470716
 516806|2021-03-11|SO|I ACa 1228/19|Wyrok|56|https://www.saos.org.pl/judgments/516806
 434011|2020-09-25|SO|I AGa 2/20|Wyrok|56|https://www.saos.org.pl/judgments/434011
+550955|2020-09-11|SO|I ACa 40/20|Wyrok|56|https://www.saos.org.pl/judgments/550955
 426165|2020-07-02|SO|V ACa 554/19|Wyrok|56|https://www.saos.org.pl/judgments/426165
 426733|2020-05-18|SO|I ACa 895/19|Wyrok|56|https://www.saos.org.pl/judgments/426733
 414422|2020-03-09|SO|I ACa 826/19|Wyrok|56|https://www.saos.org.pl/judgments/414422
@@ -187,6 +189,8 @@ saos_id|date|court|case_number|type|score|saos_url
 72485|2014-10-27|SO|VI Ga 339/14|Wyrok|40|https://www.saos.org.pl/judgments/72485
 68355|2014-03-27|SO|VII C 1480/13|Wyrok|40|https://www.saos.org.pl/judgments/68355
 236086|2013-03-28|SO|I C 8/13|Wyrok|40|https://www.saos.org.pl/judgments/236086
+552114|2026-08-28|SO|III Ca 708/26|Uzasadnienie|27|https://www.saos.org.pl/judgments/552114
+548834|2026-06-21|SO|I C 977/25|Zarządzenie|27|https://www.saos.org.pl/judgments/548834
 540053|2025-09-04|SO|XIII Ga 304/25|Zarządzenie|27|https://www.saos.org.pl/judgments/540053
 530649|2024-12-20|SO|VI C 512/24|Uzasadnienie|27|https://www.saos.org.pl/judgments/530649
 498880|2024-02-23|SO|I C 621/23|Uzasadnienie|27|https://www.saos.org.pl/judgments/498880

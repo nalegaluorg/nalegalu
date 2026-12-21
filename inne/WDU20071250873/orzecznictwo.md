@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 14 czerwca 2007 r. o zmianie ustawy o spółdzielniach mieszkaniowych oraz o zmianie niektórych innych ustaw*
 
-Łącznie: **124** orzeczeń
+Łącznie: **125** orzeczeń
 (pominięto 40 orzeczeń sądów rejonowych)
 
 ## art. 1 (24)
@@ -215,8 +215,9 @@ Orzeczenia powołujące: *Ustawa z dnia 14 czerwca 2007 r. o zmianie ustawy o sp
 
 - 2008-12-17 | TK | [P 16/08](https://www.saos.org.pl/judgments/108569) | Wyrok ★
 
-## (ogólnie) (29)
+## (ogólnie) (30)
 
+- 2025-02-25 | SO | [I ACa 1718/23](https://www.saos.org.pl/judgments/552147) | Wyrok
 - 2022-03-23 | SO | [I ACa 223/21](https://www.saos.org.pl/judgments/465704) | Wyrok
 - 2018-08-02 | SO | [VI ACa 63/17](https://www.saos.org.pl/judgments/375086) | Wyrok
 - 2018-06-29 | SO | [VI ACa 196/17](https://www.saos.org.pl/judgments/371118) | Wyrok

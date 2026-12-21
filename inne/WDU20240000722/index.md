@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2024-03-21 |
 | Data wydania | 2024-05-14 |
-| Ostatnia zmiana | 2026-06-05 |
+| Ostatnia zmiana | 2026-10-08 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240000722) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2024/722/text.pdf) |
 
 System rekompensat
@@ -1884,6 +1884,11 @@ System rekompensat
 
 3. W przypadku nieodebrania pisma doręczanego na adres do doręczeń elektronicznych wpisany do bazy adresów elektronicznych doręczenie uważa się za dokonane po upływie 2 dni roboczych, licząc od dnia wystawienia dowodu wysłania, o którym mowa w art. 40 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych.
 
+**Art. 47j.** W postępowaniach prowadzonych na podstawie art. 14, art. 15, art. 49 i art. 49a rozporządzenia 648/2012 doręczenie:
+
+- **1)** wniosków, o których mowa w art. 17 ust. 1, art. 17a ust. 1, art. 49 ust. 1 i art. 49a ust. 1 rozporządzenia 648/2012,
+- **2)** decyzji, o których mowa w art. 17 ust. 4, art. 17a ust. 4, art. 49 ust. 1e i art. 49a ust. 5 rozporządzenia 648/2012 – uważa się za dokonane w dniu ich opublikowania w centralnej bazie danych, o której mowa w art. 17c rozporządzenia 648/2012.
+
 **Art. 48.**
 
 1. Do zadań Krajowego Depozytu należy:
@@ -2528,6 +2533,12 @@ System rekompensat
 
 5. W zakresie wykonywania przez agenta firmy inwestycyjnej czynności na rzecz banku, o którym mowa w ust. 2, stosuje się odpowiednio art. 79–81.
 
+6. Do banku, o którym mowa w ust. 2, zamierzającego wykonywać czynności, o których mowa w art. 69 ust. 2 pkt 1–7 i ust. 4, na terytorium innego państwa członkowskiego stosuje się odpowiednio art. 104 ust. 13 oraz stosuje się odpowiednio przepisy art. 48a–48g ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe.
+
+7. Do banku, o którym mowa w ust. 2, zamierzającego wykonywać czynności, o których mowa w art. 69 ust. 2 pkt 1–7 i ust. 4, na terytorium innego państwa członkowskiego za pośrednictwem agenta firmy inwestycyjnej stosuje się odpowiednio art. 104.
+
+8. Do banku, o którym mowa w ust. 2, zamierzającego wykonywać czynności, o których mowa w art. 69 ust. 2 pkt 1–7 i ust. 4, na terytorium państwa niebędącego państwem członkowskim stosuje się odpowiednio art. 39 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe.
+
 **Art. 71.** (uchylony)
 
 **Art. 72.** Przez oferowanie instrumentów finansowych rozumie się podejmowanie na rzecz emitenta papierów wartościowych, wystawcy instrumentu finansowego lub oferującego instrument finansowy czynności prowadzących do nabycia przez inne podmioty instrumentów finansowych, przez:
@@ -2550,7 +2561,7 @@ System rekompensat
 
 2c. Przepisów ust. 2a i 2b nie stosuje się do wykonywania przez firmę inwestycyjną zleceń nabycia lub zbycia instrumentów finansowych, wymienionych w art. 2 ust. 1 pkt 2 lit. c–i, o ile depozyt zabezpieczający wymagany dla danego instrumentu finansowego jest określany przez CCP, który będzie zobowiązany do rozliczania transakcji zawartej wskutek złożonego zlecenia.
 
-2d. Przepisów ust. 2a–2c nie stosuje się do świadczenia usług maklerskich przez dom maklerski lub bank prowadzący działalność maklerską poza terytorium Rzeczypospolitej Polskiej na podstawie art. 104.
+2d. Przepisów ust. 2a–2c nie stosuje się do świadczenia usług maklerskich przez dom maklerski lub bank prowadzący działalność maklerską poza terytorium Rzeczypospolitej Polskiej.
 
 3. (uchylony)
 
@@ -4356,7 +4367,7 @@ System rekompensat
 
 3. Udzielającemu pożyczki podporządkowanej nie przysługuje prawo wypowiedzenia umowy pożyczki podporządkowanej ani odstąpienia od tej umowy.
 
-4. Umowa pożyczki podporządkowanej uprawnia udzielającego pożyczki podporządkowanej do otrzymywania przez czas nieoznaczony odsetek od kwoty udzielonej pożyczki podporządkowanej. Przepisów art. 359 § 2 1 –2 , art. 365 i art. 395 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny nie stosuje się.
+4. Umowa pożyczki podporządkowanej uprawnia udzielającego pożyczki podporządkowanej do otrzymywania przez czas nieoznaczony odsetek od kwoty udzielonej pożyczki podporządkowanej. Przepisów art. 359 § 2 –2 , art. 365 i art. 395 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny nie stosuje się.
 
 5. Wierzytelność wynikająca z pożyczki podporządkowanej może być przedmiotem przeniesienia wyłącznie między podmiotami wymienionymi w art. 3 pkt 39b lit. a–m.
 
@@ -4448,14 +4459,14 @@ System rekompensat
 2. Łączna wartość aktywów, o której mowa w ust. 1, stanowi sumę:
 
 - **1)** aktywów każdego z podmiotów, o których mowa w art. 110fa ust. 1 pkt 1–5, należących do grupy z państwa trzeciego, działających na terytorium państw członkowskich, wynikających z bilansu skonsolidowanego albo bilansów tych podmiotów sporządzonych na poziomie jednostkowym, jeżeli podmiot nie ma obowiązku sporządzania skonsolidowanego bilansu, oraz
-- **2)** aktywów każdego należącego do grupy z państwa trzeciego oddziału utworzonego przez bank zagraniczny w rozumieniu ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe, który otrzymał zezwolenie na prowadzenie działalności w państwie członkowskim, oraz każdego należącego do grupy z państwa trzeciego oddziału zagranicznej osoby prawnej mającej siedzibę na terytorium państwa innego niż państwo członkowskie, który otrzymał zezwolenie na prowadzenie działalności maklerskiej w państwie członkowskim.
+- **2)** aktywów każdego należącego do grupy z państwa trzeciego [oddziału utworzonego przez bank zagraniczny w rozumieniu ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe] <oddziału z państwa trzeciego w rozumieniu art. 4 ust. 1 pkt 20a ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe> , który otrzymał zezwolenie na prowadzenie działalności w państwie członkowskim, oraz każdego należącego do grupy z państwa trzeciego oddziału zagranicznej osoby prawnej mającej siedzibę na terytorium państwa innego niż państwo członkowskie, który otrzymał zezwolenie na prowadzenie działalności maklerskiej w państwie członkowskim.
 
 3. Równowartość w złotych aktywów, o których mowa w ust. 1, oblicza się według średniego kursu euro ogłaszanego przez Narodowy Bank Polski, obowiązującego w ostatnim dniu roku obrotowego.
 
 4. Komisja przekazuje Europejskiemu Urzędowi Nadzoru Bankowego informację o grupie z państwa trzeciego działającej na terytorium Rzeczypospolitej Polskiej zawierającą:
 
 - **1)** nazwy podmiotów należących do grupy z państwa trzeciego, nad którymi Komisja sprawuje nadzór, i wartość ich aktywów;
-- **2)** nazwę oddziału banku zagranicznego w rozumieniu ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe, należącego do grupy z państwa trzeciego, rodzaj czynności bankowych, do których wykonywania oddział został upoważniony, i wartość jego aktywów;
+- **2)** nazwę [oddziału banku zagranicznego w rozumieniu ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe] <oddziału z państwa trzeciego w rozumieniu art. 4 ust. 1 pkt 20a ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe>, należącego do grupy z państwa trzeciego, rodzaj czynności bankowych, do których wykonywania oddział został upoważniony, i wartość jego aktywów;
 - **3)** nazwę oddziału zagranicznej osoby prawnej prowadzącej działalność maklerską, o której mowa w art. 115, należącego do grupy z państwa trzeciego, rodzaj czynności, o których mowa w art. 69, do których wykonywania oddział został upoważniony, i wartość jego aktywów;
 - **4)** nazwę podmiotu będącego pośrednią unijną jednostką dominującą oraz nazwę grupy z państwa trzeciego, do której pośrednia unijna jednostka dominująca należy.
 
@@ -4514,7 +4525,7 @@ System rekompensat
 
 **Art. 110j.**
 
-1. W przypadku gdy Komisja sprawuje nad grupą firm inwestycyjnych nadzór na zasadzie skonsolidowanej lub nadzór nad zgodnością z grupowym testem kapitałowym, może ustanowić kolegium złożone z właściwych organów nadzoru, zwane dalej „kolegium”, w celu ułatwienia wykonywania zadań w zakresie koordynacji działań i współpracy Komisji i właściwych organów nadzoru nad zagranicznymi firmami inwestycyjnymi, a także zapewnienia koordynacji działań i współpracy z właściwymi organami nadzoru z państw niebędących państwami członkowskimi, w szczególności gdy jest to konieczne do celów stosowania art. 23 ust. 1 akapit pierwszy lit. c i ust. 2 rozporządzenia 2019/2033, a także w celu umożliwienia dokonywania wymiany i aktualizacji stosownych informacji na temat modelu dotyczącego depozytu zabezpieczającego z właściwymi organami nadzoru sprawującymi nadzór nad kwalifikującymi się kontrahentami centralnymi w rozumieniu art. 4 ust. 1 pkt 45 rozporządzenia 2019/2033.
+1. W przypadku gdy Komisja sprawuje nad grupą firm inwestycyjnych nadzór na zasadzie skonsolidowanej lub nadzór nad zgodnością z grupowym testem kapitałowym, może ustanowić kolegium złożone z właściwych organów nadzoru, zwane dalej „kolegium”, w celu ułatwienia wykonywania zadań w zakresie koordynacji działań i współpracy Komisji i właściwych organów nadzoru nad zagranicznymi firmami inwestycyjnymi, a także zapewnienia koordynacji działań i współpracy z właściwymi organami nadzoru z państw niebędących państwami członkowskimi, w szczególności gdy jest to konieczne do celów stosowania art. 23 ust. 1 akapit pierwszy lit. c i ust. 2 rozporządzenia 2019/2033, a także w celu umożliwienia dokonywania wymiany i aktualizacji stosownych informacji na temat modelu dotyczącego depozytu zabezpieczającego z właściwymi organami nadzoru sprawującymi nadzór nad kwalifikującymi się kontrahentami centralnymi w rozumieniu art. 4 ust. 1 pkt 88 rozporządzenia 575/2013.
 
 2. W skład kolegium wchodzą właściwe organy nadzoru sprawujące nadzór nad podmiotami zależnymi od domu maklerskiego, unijnej dominującej inwestycyjnej spółki holdingowej lub unijnej dominującej finansowej spółki holdingowej o działalności mieszanej. W uzasadnionych przypadkach w skład kolegium mogą wchodzić także właściwe organy nadzoru z państw niebędących państwami członkowskimi, jeżeli podmiot z takiego państwa wchodzi w skład grupy firm inwestycyjnych, a w państwie tym obowiązują przepisy dotyczące zachowania tajemnicy zawodowej, które, w opinii Komisji, są równoważne z zasadami określonymi w dziale VI, a w opinii wszystkich właściwych organów nadzoru z innych państw członkowskich wchodzących w skład kolegium są zgodne z zasadami wynikającymi z ich równoważnych przepisów prawa. Prawo udziału w kolegium przysługuje także Europejskiemu Urzędowi Nadzoru Bankowego.
 
@@ -4526,7 +4537,7 @@ System rekompensat
 
 - **1)** wymianę informacji, o której mowa w art. 110i;
 - **2)** koordynowanie wniosków o udzielenie informacji, w przypadku gdy jest to niezbędne do ułatwienia nadzoru na zasadzie skonsolidowanej, zgodnie z art. 7 rozporządzenia 2019/2033;
-- **3)** koordynowanie wniosków o udzielenie informacji, w przypadku gdy większa liczba właściwych organów nadzoru wchodzących w skład kolegium zwraca się do właściwego organu nadzoru państwa członkowskiego, w którym ma siedzibę członek rozliczający w rozumieniu art. 4 ust. 1 pkt 3 rozporządzenia 2019/2033, albo do właściwego organu nadzoru państwa członkowskiego sprawującego nadzór nad kwalifikującym się kontrahentem centralnym w rozumieniu art. 4 ust. 1 pkt 45 rozporządzenia 2019/2033, o informacje o modelu i parametrach dotyczących depozytu zabezpieczającego stosowanych do obliczania wymogu dotyczącego tego depozytu dla domu maklerskiego lub zagranicznych firm inwestycyjnych należących do tej samej grupy firm inwestycyjnych co dom maklerski;
+- **3)** koordynowanie wniosków o udzielenie informacji, w przypadku gdy większa liczba właściwych organów nadzoru wchodzących w skład kolegium zwraca się do właściwego organu nadzoru państwa członkowskiego, w którym ma siedzibę członek rozliczający w rozumieniu art. 4 ust. 1 pkt 3 rozporządzenia 2019/2033, albo do właściwego organu nadzoru państwa członkowskiego sprawującego nadzór nad kwalifikującym się kontrahentem centralnym w rozumieniu art. 4 ust. 1 pkt 88 rozporządzenia 575/2013, o informacje o modelu i parametrach dotyczących depozytu zabezpieczającego stosowanych do obliczania wymogu dotyczącego tego depozytu dla domu maklerskiego lub zagranicznych firm inwestycyjnych należących do tej samej grupy firm inwestycyjnych co dom maklerski;
 - **4)** wymianę informacji między właściwymi organami nadzoru oraz wymianę informacji z Europejskim Urzędem Nadzoru Bankowego zgodnie z art. 21 rozporządzenia 1093/2010, a także z Europejskim Urzędem Nadzoru Giełd i Papierów Wartościowych zgodnie z art. 21 rozporządzenia 1095/2010;
 - **5)** osiąganie porozumienia w odniesieniu do przekazywania zadań i obowiązków między właściwymi organami nadzoru na zasadzie dobrowolności;
 - **6)** ustalenie wymogów nadzorczych w sposób zapobiegający zbędnemu powielaniu wymogów nadzorczych.
@@ -4753,7 +4764,8 @@ System rekompensat
 - **9)** nałożyć na dom maklerski dodatkowe wymogi w zakresie płynności zgodnie z art. 110yb;
 - **10)** nałożyć dodatkowe obowiązki sprawozdawcze lub zwiększyć częstotliwość sprawozdawczości w stosunku do obowiązków określonych w przepisach rozporządzenia 2019/2033, w tym w zakresie sprawozdawczości dotyczącej adekwatności kapitałowej i płynności, gdy jest to niezbędne do celów sprawowanego nadzoru i nie prowadzi do przekazywania danych tożsamych z danymi przekazywanymi na podstawie przepisów tego rozporządzenia;
 - **11)** nakazać ograniczenie ryzyka, na jakie jest narażone bezpieczeństwo sieci i systemów informacyjnych domu maklerskiego;
-- **12)** nakazać dostosowanie funduszy własnych i aktywów płynnych w przypadku istotnych zmian w działalności domu maklerskiego.
+- **12)** nakazać dostosowanie funduszy własnych i aktywów płynnych w przypadku istotnych zmian w działalności domu maklerskiego;
+- **13)** nakazać ograniczenie ekspozycji domu maklerskiego wobec kontrahenta centralnego w rozumieniu art. 2 pkt 1 rozporządzenia 648/2012 lub wyrównanie ekspozycji domu maklerskiego w ramach rachunków domu maklerskiego, zgodnie z art. 7a rozporządzenia 648/2012, w przypadku gdy ryzyko koncentracji z tytułu ekspozycji wobec tego kontrahenta centralnego jest nadmierne.
 
 2. (uchylony)
 
@@ -5475,7 +5487,7 @@ System rekompensat
 - **1)** przepisy ustawy oraz bezpośrednio obowiązujące przepisy prawa Unii Europejskiej dotyczące banku prowadzącego działalność maklerską;
 - **2)** przepisy ustaw odrębnych dotyczące firmy inwestycyjnej, jeżeli znajdują zastosowanie do banku państwowego prowadzącego działalność maklerską.
 
-2. Do banku państwowego prowadzącego działalność maklerską nie stosuje się przepisu art. 114 ust. 1.
+2. Do banku państwowego prowadzącego działalność maklerską nie stosuje się przepisów art. 114 ust. 1–1c.
 
 **Art. 112.** (uchylony)
 
@@ -5500,7 +5512,13 @@ System rekompensat
 
 **Art. 114.**
 
-1. Do banku prowadzącego działalność maklerską stosuje się odpowiednio przepisy art. 25e, art. 104 i art. 104a.
+1. Do banku prowadzącego działalność maklerską stosuje się odpowiednio przepisy art. 25e i art. 104a.
+
+1a. Do banku prowadzącego działalność maklerską zamierzającego prowadzić działalność maklerską na terytorium innego państwa członkowskiego stosuje się odpowiednio art. 104 ust. 13 oraz stosuje się odpowiednio art. 48a–48g ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe.
+
+1b. Do banku prowadzącego działalność maklerską zamierzającego prowadzić działalność maklerską na terytorium innego państwa członkowskiego za pośrednictwem agenta firmy inwestycyjnej stosuje się odpowiednio art. 104.
+
+1c. Do banku prowadzącego działalność maklerską zamierzającego prowadzić działalność maklerską na terytorium państwa niebędącego państwem członkowskim stosuje się odpowiednio art. 39 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe.
 
 2. Do sprawozdania finansowego banku, w części dotyczącej wyłącznie działalności maklerskiej, stosuje się odpowiednio art. 100 ust. 3 i 4.
 
@@ -6677,6 +6695,7 @@ System rekompensat
 - **1)** bezpośrednio osobie, której ta informacja dotyczy, lub innemu podmiotowi, jeżeli osoba, której informacje dotyczą, upoważni podmiot udzielający informacji do przekazania określonych informacji wskazanej przez siebie osobie lub jednostce organizacyjnej, na piśmie lub w postaci elektronicznej spełniającej wymogi, o których mowa w art. 13 ust. 2 i 3;
 - **2)** w zawiadomieniu o przestępstwie oraz dokumentach przekazywanych w uzupełnieniu do zawiadomienia;
 - **2a)** Szefowi Krajowej Administracji Skarbowej oraz izbie rozliczeniowej, o której mowa w art. 67 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe, w zakresie niezbędnym do wykonywania odpowiednio zadań i obowiązków, o których mowa w ustawie z dnia 1 grudnia 2022 r. o Systemie Informacji Finansowej (Dz. U. z 2023 r. poz. 180);
+- **2b)** Szefowi Krajowej Administracji Skarbowej w celu wykonania obowiązków wynikających z przepisów działu III rozdziału 11a ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622, 825 i 846) w zakresie informacji o schematach podatkowych;
 - **3)** Generalnemu Inspektorowi Informacji Finansowej – w zakresie i na zasadach określonych w przepisach o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu;
 - **4)** organowi Krajowej Administracji Skarbowej lub osobom przez ten organ upoważnionym – w zakresie niezbędnym do realizacji jego zadań wynikających z ustawy z dnia 16 listopada 2016 r. o Krajowej Administracji Skarbowej;
 - **5)** Szefowi Krajowego Centrum Informacji Kryminalnych – na zasadach określonych w odrębnych przepisach, w zakresie niezbędnym do realizacji jego ustawowych zadań;
@@ -6747,8 +6766,8 @@ System rekompensat
 - **22a)** przez Krajowy Depozyt lub spółkę, której Krajowy Depozyt przekazał wykonywanie czynności z zakresu zadań, o których mowa w art. 48 ust. 1 pkt 1– 6, firmę inwestycyjną, bank państwowy prowadzący działalność maklerską, bank, o którym mowa w art. 70 ust. 2, lub bank powierniczy, spółce, której akcje są zarejestrowane w depozycie papierów wartościowych, lub jej akcjonariuszowi – w przypadku i zakresie określonych w art. 328 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych;
 - **23)** przez pośredników w rozumieniu przepisów działu IIIA – w zakresie i na zasadach określonych zgodnie z przepisami działu IIIA;
 - **23a)** przez firmę inwestycyjną podmiotowi objętemu systemem gwarantowania w rozumieniu ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji, prowadzącemu rachunek tej firmy inwestycyjnej, na którym są zdeponowane środki pieniężne powierzone przez jej klientów w związku ze świadczeniem usług maklerskich – w zakresie niezbędnym do realizacji zadań tego podmiotu, o których mowa w art. 29 ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji, w związku z art. 26 ust. 3 tej ustawy.
-- **24)** przez firmę inwestycyjną, bank państwowy prowadzący działalność maklerską, bank, o którym mowa w art. 70 ust. 2, lub bank powierniczy, spółce, której akcje są zarejestrowane w rejestrze akcjonariuszy prowadzonym przez tę firmę lub ten bank, lub jej akcjonariuszowi – w przypadku i zakresie określonych w art. 300 i w art. 328 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych;
-- **25)** (uchylony)
+- **24)** przez firmę inwestycyjną, bank państwowy prowadzący działalność maklerską, bank, o którym mowa w art. 70 ust. 2, lub bank powierniczy, spółce, której akcje są zarejestrowane w rejestrze akcjonariuszy prowadzonym przez tę firmę lub ten bank, lub jej akcjonariuszowi – w przypadku i zakresie określonych w art. 300 i w art. 328 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych; 25) (uchylony)
+- **26)** przez firmę inwestycyjną, bank państwowy prowadzący działalność maklerską lub bank, o którym mowa w art. 70 ust. 2, funduszowi inwestycyjnemu – na zasadach określonych w art. 4 ust. 7 ustawy z dnia 3 lipca 2026 r. o osobistych kontach inwestycyjnych (Dz. U. poz. 1098), w zakresie niezbędnym do wykonywania przez ten fundusz obowiązków określonych w tej ustawie, w okresie obowiązywania umowy parasolowej w rozumieniu art. 2 ust. 1 pkt 24 tej ustawy oraz przez okres niezbędny do wykonania obowiązków wynikających z przepisów prawa po rozwiązaniu tej umowy.
 
 2. Osoby, o których mowa w art. 148 ust. 1, są obowiązane do zachowania w tajemnicy informacji dotyczących udzielania:
 
@@ -6796,15 +6815,7 @@ System rekompensat
 
 ### DZIAŁ VII Opłaty
 
-**Art. 162.**
-
-1. Udzielenie zezwolenia, pozwolenia lub zgody przewidzianych niniejszą ustawą, rozporządzeniem 2019/2033 lub rozporządzeniem 575/2013 ‒ w zakresie zezwoleń, pozwoleń lub zgód udzielanych domom maklerskim, lub rozporządzeniem 648/2012 podlega opłacie w wysokości nie większej niż równowartość w złotych 4500 euro.
-
-1a. Udzielenie bankowi państwowemu zezwolenia, o którym mowa w art. 111a ust. 1, podlega opłacie w wysokości nie większej niż równowartość w złotych 4500 euro.
-
-2. (uchylony)
-
-3. Wydanie decyzji w sprawie zatwierdzenia zmian w regulaminie:
+**Art. 162.** [1. Udzielenie zezwolenia, pozwolenia lub zgody przewidzianych niniejszą ustawą, rozporządzeniem 2019/2033 lub rozporządzeniem 575/2013 ‒ w zakresie zezwoleń, pozwoleń lub zgód udzielanych domom maklerskim, lub rozporządzeniem 648/2012 podlega opłacie w wysokości nie większej niż równowartość w złotych 4500 euro.] <1. Wniosek o udzielenie zezwolenia, pozwolenia lub zgody przewidzianych niniejszą ustawą, rozporządzeniem 2019/2033 lub rozporządzeniem 575/2013 – w zakresie zezwoleń, pozwoleń lub zgód udzielanych domom maklerskim, lub rozporządzeniem 648/2012 podlega opłacie w wysokości niewiększej niż równowartość w złotych 4500 euro.> [1a. Udzielenie bankowi państwowemu zezwolenia, o którym mowa w art. 111a ust. 1, podlega opłacie w wysokości nie większej niż równowartość w złotych 4500 euro.] <1a. Wniosek o udzielenie bankowi państwowemu zezwolenia, o którym mowa w art. 111a ust. 1, podlega opłacie w wysokości niewiększej niż równowartość w złotych 4500 euro.> 2. (uchylony) 3. [Wydanie decyzji w sprawie zatwierdzenia zmian w regulaminie:] <Wniosek o wydanie decyzji w sprawie zatwierdzenia zmian w regulaminie:>
 
 - **1)** Krajowego Depozytu, w tym także w odrębnym regulaminie mającym zastosowanie do pełnienia przez Krajowy Depozyt funkcji giełdowej izby rozrachunkowej,
 - **2)** spółki, której Krajowy Depozyt przekazał wykonywanie czynności z zakresu zadań, o których mowa w art. 48 ust. 1 pkt 1–6 i ust. 2, w tym także w odrębnym regulaminie mającym zastosowanie do pełnienia przez spółkę, której Krajowy Depozyt przekazał wykonywanie czynności, o których mowa w art. 48 ust. 2, funkcji giełdowej izby rozrachunkowej,
@@ -6820,17 +6831,13 @@ System rekompensat
 
 7. Przekazanie Komisji przez właściwy organ nadzoru innego państwa członkowskiego, który udzielił zagranicznej firmie inwestycyjnej zezwolenia na prowadzenie działalności maklerskiej, odpowiednich informacji dotyczących działalności maklerskiej, jaka ma być przez tę firmę inwestycyjną prowadzona na terytorium Rzeczypospolitej Polskiej w sposób określony w art. 117 ust. 3b pkt 2, podlega opłacie w wysokości nie większej niż równowartość w złotych 4500 euro, wnoszonej przez zagraniczną firmę inwestycyjną, której takie odpowiednie informacje dotyczą.
 
-8. Zagraniczna firma inwestycyjna, o której mowa w ust. 7, nie ponosi opłaty, o której mowa w tym przepisie, jeżeli na zasadzie wzajemności polskie podmioty prowadzące działalność maklerską w sposób określony w art. 104 ust. 3 pkt 1 na terytorium państwa, w którym firma ta ma swoją siedzibę, nie ponoszą tego rodzaju opłaty.
-
-8a. Udzielenie zezwolenia zatwierdzonemu podmiotowi publikującemu lub zatwierdzonemu mechanizmowi sprawozdawczemu podlega opłacie w wysokości nie większej niż równowartość w złotych 4500 euro.
-
-9. Udzielenie zezwolenia przewidzianego rozporządzeniem 2016/1011 podlega opłacie w wysokości równowartości w złotych 4500 euro.
-
-10. Dokonanie rejestracji przewidzianej rozporządzeniem 2016/1011 podlega opłacie w wysokości równowartości w złotych 2250 euro.
+8. Zagraniczna firma inwestycyjna, o której mowa w ust. 7, nie ponosi opłaty, o której mowa w tym przepisie, jeżeli na zasadzie wzajemności polskie podmioty prowadzące działalność maklerską w sposób określony w art. 104 ust. 3 pkt 1 na terytorium państwa, w którym firma ta ma swoją siedzibę, nie ponoszą tego rodzaju opłaty. [8a. Udzielenie zezwolenia zatwierdzonemu podmiotowi publikującemu lub zatwierdzonemu mechanizmowi sprawozdawczemu podlega opłacie w wysokości nie większej niż równowartość w złotych 4500 euro.] <8a. Wniosek o udzielenie zezwolenia zatwierdzonemu podmiotowi publikującemu lub zatwierdzonemu mechanizmowi sprawozdawczemu podlega opłacie w wysokości niewiększej niż równowartość w złotych 4500 euro.> [9. Udzielenie zezwolenia przewidzianego rozporządzeniem 2016/1011 podlega opłacie w wysokości równowartości w złotych 4500 euro.] <9. Wniosek o udzielenie zezwolenia przewidzianego rozporządzeniem 2016/1011 podlega opłacie w wysokości równowartości w złotych 4500 euro.> [10. Dokonanie rejestracji przewidzianej rozporządzeniem 2016/1011 podlega opłacie w wysokości równowartości w złotych 2250 euro.] <10. Wniosek o dokonanie rejestracji przewidzianej rozporządzeniem 2016/1011 podlega opłacie w wysokości równowartości w złotych 2250 euro.>
 
 11. (uchylony)
 
-12. (uchylony)
+12. (uchylony) <13. Złożenie zawiadomienia, o którym mowa w art. 106 ust. 1, podlega opłacie w wysokości niewiększej niż równowartość w złotych 4500 euro.
+
+14. Do wniosków, zawiadomień i informacji, o których mowa w ust. 1, 1a, 3, 5–7, 8a–10 i 13, dołącza się dokument potwierdzający wniesienie opłaty.
 
 **Art. 163.**
 
@@ -7778,6 +7785,14 @@ System rekompensat
 
 3. Na kontrahentów niefinansowych, którzy nie wykonują lub nienależycie wykonują obowiązki określone w ust. 1, i którzy nie mają obowiązku sporządzenia sprawozdania finansowego, Komisja może, w drodze decyzji, nałożyć karę pieniężną do wysokości 500 000 zł.
 
+**Art. 173ba.**
+
+1. W celu przymuszenia kontrahenta finansowego lub kontrahenta niefinansowego do wykonania obowiązków, o których mowa w art. 7a rozporządzenia 648/2012, Komisja może nałożyć na niego, w drodze decyzji, okresową karę pieniężną w wysokości nieprzekraczającej 3 % średniego dziennego obrotu osiągniętego w roku obrotowym poprzedzającym rok nałożenia kary za każdy dzień opóźnienia w wykonaniu tych obowiązków.
+
+2. Okresowa kara pieniężna jest naliczana od dnia określonego w decyzji o nałożeniu tej kary.
+
+3. Okresową karę pieniężną nakłada się na okres nieprzekraczający 6 miesięcy, licząc od dnia doręczenia decyzji. Po upływie okresu, na który kara została nałożona, Komisja weryfikuje, czy obowiązek, w związku z którym kara została nałożona, został wykonany i w przypadku jego niewykonania może ponownie zastosować środek, o którym mowa w ust. 1.
+
 **Art. 173c.**
 
 1. W przypadku gdy:
@@ -7794,6 +7809,12 @@ System rekompensat
 4. W przypadku gdy podmioty, o których mowa w ust. 1, nie wykonują lub nienależycie wykonują obowiązki, o których mowa w ust. 1, Komisja może, w drodze decyzji, nałożyć na osoby odpowiedzialne za ich niewykonanie lub nienależyte wykonanie karę pieniężną do wysokości 100 000 zł.
 
 5. (uchylony)
+
+**Art. 173ca.**
+
+1. W przypadku gdy podmiot podlegający obowiązkowi zgłaszania na podstawie art. 9 rozporządzenia 648/2012 przekazuje informacje zawierające powtarzające się oczywiste błędy, Komisja może, w drodze decyzji, nakazać zaprzestanie tego naruszenia i nałożyć na niego okresową karę pieniężną w wysokości nieprzekraczającej 1 % średniego dziennego obrotu osiągniętego w roku obrotowym poprzedzającym rok nałożenia kary za każdy dzień trwania naruszenia aż do czasu należytego wykonania obowiązku.
+
+2. Okresową karę pieniężną nakłada się na okres nieprzekraczający 6 miesięcy, licząc od dnia określonego w decyzji nakazującej zaprzestanie naruszenia i nakładającej okresową karę pieniężną.
 
 **Art. 173d.**
 

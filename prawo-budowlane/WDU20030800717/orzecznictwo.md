@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym*
 
-Łącznie: **502** orzeczeń
-(pominięto 262 orzeczeń sądów rejonowych)
+Łącznie: **505** orzeczeń
+(pominięto 271 orzeczeń sądów rejonowych)
 
 ## art. 1 (6)
 
@@ -224,11 +224,12 @@ Orzeczenia powołujące: *Ustawa z dnia 27 marca 2003 r. o planowaniu i zagospod
 - 2012-12-06 | SO | [V ACa 539/12](https://www.saos.org.pl/judgments/3357) | Wyrok
 - 2016-03-10 | SO | [IV Ka 66/16](https://www.saos.org.pl/judgments/214466) | Uzasadnienie
 
-## art. 15 (14)
+## art. 15 (15)
 
 - 2007-02-06 | TK | [Ts 68/06](https://www.saos.org.pl/judgments/108268) | Postanowienie ★
 - 2015-11-19 | SN | [IV CSK 11/15](https://www.saos.org.pl/judgments/243831) | Wyrok ★
 - 2005-01-06 | SN | [III CK 129/04](https://www.saos.org.pl/judgments/162851) | Wyrok ★
+- 2026-03-31 | SO | [I ACa 2227/24](https://www.saos.org.pl/judgments/552944) | Wyrok
 - 2021-11-03 | SO | [I AGa 101/21](https://www.saos.org.pl/judgments/458978) | Wyrok
 - 2017-03-22 | SO | [I ACa 830/16](https://www.saos.org.pl/judgments/288702) | Wyrok
 - 2015-10-19 | SO | [I ACa 1994/14](https://www.saos.org.pl/judgments/181194) | Wyrok
@@ -334,7 +335,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 marca 2003 r. o planowaniu i zagospod
 - 2017-08-23 | SO | [XII C 2207/13](https://www.saos.org.pl/judgments/307175) | Wyrok
 - 2014-01-21 | SO | [XV Ca 1211/13](https://www.saos.org.pl/judgments/47666) | Postanowienie
 
-## art. 36 (255)
+## art. 36 (257)
 
 - 2012-10-16 | TK | [K 4/10](https://www.saos.org.pl/judgments/110900) | Wyrok ★
 - 2010-03-18 | TK | [K 8/08](https://www.saos.org.pl/judgments/109666) | Wyrok ★
@@ -366,6 +367,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 marca 2003 r. o planowaniu i zagospod
 - 2025-12-29 | SO | [I ACa 146/25](https://www.saos.org.pl/judgments/540833) | Wyrok
 - 2025-12-01 | SO | [I ACa 1579/22](https://www.saos.org.pl/judgments/544873) | Wyrok
 - 2025-11-14 | SO | [I ACa 1901/23](https://www.saos.org.pl/judgments/544437) | Wyrok
+- 2025-07-08 | SO | [I ACa 1635/23](https://www.saos.org.pl/judgments/557089) | Wyrok
 - 2024-09-10 | SO | [I ACa 918/23](https://www.saos.org.pl/judgments/494731) | Wyrok
 - 2024-09-04 | SO | [I ACa 925/22](https://www.saos.org.pl/judgments/529110) | Wyrok
 - 2024-02-28 | SO | [I ACa 1126/21](https://www.saos.org.pl/judgments/519728) | Wyrok
@@ -492,6 +494,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 marca 2003 r. o planowaniu i zagospod
 - 2015-06-23 | SO | [VI ACa 1024/14](https://www.saos.org.pl/judgments/175502) | Wyrok
 - 2015-05-08 | SO | [I ACa 345/15](https://www.saos.org.pl/judgments/322977) | Wyrok
 - 2015-03-24 | SO | [I ACa 1152/14](https://www.saos.org.pl/judgments/152535) | Wyrok
+- 2015-03-11 | SO | [I ACa 958/14](https://www.saos.org.pl/judgments/556828) | Wyrok
 - 2015-03-10 | SO | [I ACa 922/14](https://www.saos.org.pl/judgments/149048) | Wyrok
 - 2015-02-12 | SO | [I ACa 1607/14](https://www.saos.org.pl/judgments/151991) | Wyrok
 - 2014-12-30 | SO | [I ACa 988/14](https://www.saos.org.pl/judgments/535669) | Wyrok
@@ -600,7 +603,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 marca 2003 r. o planowaniu i zagospod
 
 - 2019-11-20 | SO | [I ACa 687/18](https://www.saos.org.pl/judgments/404120) | Wyrok
 
-## art. 37 (100)
+## art. 37 (101)
 
 - 2010-02-09 | TK | [P 58/08](https://www.saos.org.pl/judgments/109726) | Wyrok ★
 - 2012-07-25 | TK | [SK 13/12](https://www.saos.org.pl/judgments/110989) | Postanowienie ★
@@ -662,6 +665,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 marca 2003 r. o planowaniu i zagospod
 - 2015-06-30 | SO | [I ACa 111/15](https://www.saos.org.pl/judgments/172165) | Wyrok
 - 2015-05-08 | SO | [I ACa 345/15](https://www.saos.org.pl/judgments/322977) | Wyrok
 - 2015-03-27 | SO | [I ACa 74/15](https://www.saos.org.pl/judgments/152191) | Wyrok
+- 2015-03-11 | SO | [I ACa 958/14](https://www.saos.org.pl/judgments/556828) | Wyrok
 - 2015-02-12 | SO | [I ACa 1607/14](https://www.saos.org.pl/judgments/151991) | Wyrok
 - 2014-12-10 | SO | [I ACa 545/14](https://www.saos.org.pl/judgments/74930) | Wyrok
 - 2014-10-07 | SO | [I ACa 678/14](https://www.saos.org.pl/judgments/65556) | Wyrok

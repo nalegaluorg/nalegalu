@@ -20,9 +20,8 @@ source: pdf
 | Typ aktu | Rozporządzenie |
 | Status | obowiązujący |
 | W mocy | tak |
-| Data ogłoszenia | 2025-10-26 |
+| Data ogłoszenia | 2025-10-16 |
 | Data wydania | 2025-10-21 |
-| Wejście w życie | 2025-10-22 |
-| Ostatnia zmiana | 2025-10-22 |
+| Ostatnia zmiana | 2026-10-02 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001430) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/1430/text.pdf) |
 

@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2011-09-16 |
 | Data wydania | 2011-11-03 |
-| Ostatnia zmiana | 2025-10-31 |
+| Ostatnia zmiana | 2026-11-24 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20112341386) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2011/1386/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne

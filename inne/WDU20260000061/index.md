@@ -22,21 +22,17 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-01-15 |
 | Data wydania | 2026-01-20 |
-| Ostatnia zmiana | 2026-01-21 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000061) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/61/text.pdf) |
 
 w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Środowiska w sprawie nadania statutu Regionalnej Dyrekcji Ochrony Środowiska we Wrocławiu
 1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Ministra Środowiska z dnia 10 listopada 2008 r. w sprawie nadania statutu Regionalnej Dyrekcji Ochrony Środowiska we Wrocławiu (Dz. U. z 2023 r. poz. 1987), z uwzględnieniem zmian wprowadzonych rozporządzeniem Ministra Klimatu i Środowiska z dnia 5 września 2024 r. zmieniającym rozporządzenie w sprawie nadania statutu Regionalnej Dyrekcji Ochrony Środowiska we Wrocławiu (Dz. U. poz. 1338).
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 rozporządzenia Ministra Klimatu i Środowiska z dnia 5 września 2024 r. zmieniającego rozporządzenie w sprawie nadania statutu Regionalnej Dyrekcji Ochrony Środowiska we Wrocławiu (Dz. U. poz. 1338), który stanowi: „ § 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”. Minister Klimatu i Środowiska: P. Hennig-Kloska
-ROZPORZĄDZENIE MINISTRA ŚRODOWISKA z dnia 10 listopada 2008 r.
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 rozporządzenia Ministra Klimatu i Środowiska z dnia 5 września 2024 r. zmieniającego rozporządzenie w sprawie nadania statutu Regionalnej Dyrekcji Ochrony Środowiska we Wrocławiu (Dz. U. poz. 1338), który stanowi: „§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”.
+Minister Klimatu i Środowiska: P. Hennig-Kloska ROZPORZĄDZENIE MINISTRA ŚRODOWISKA z dnia 10 listopada 2008 r.
 w sprawie nadania statutu Regionalnej Dyrekcji Ochrony Środowiska we Wrocławiu Na podstawie art. 124 ust. 3 ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2024 r. poz. 1112, 1881 i 1940 oraz z 2025 r. poz. 1535) zarządza się, co następuje:
-
-**§ 1.** Regionalnej Dyrekcji Ochrony Środowiska we Wrocławiu nadaje się statut, stanowiący załącznik do rozporządzenia.
-
-**§ 2.** Rozporządzenie wchodzi w życie z dniem 15 listopada 2008 r. STATUT REGIONALNEJ DYREKCJI OCHRONY ŚRODOWISKA WE WROCŁAWIU
-
-## Załącznik
-
+§ 1. Regionalnej Dyrekcji Ochrony Środowiska we Wrocławiu nadaje się statut, stanowiący załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 15 listopada 2008 r.
+STATUT REGIONALNEJ DYREKCJI OCHRONY ŚRODOWISKA WE WROCŁAWIU
 § 1. Regionalna Dyrekcja Ochrony Środowiska we Wrocławiu, zwana dalej „RDOŚ”, działa na podstawie ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2024 r. poz. 1112, 1881 i 1940 oraz z 2025 r. poz. 1535), zwanej dalej „ustawą”, oraz niniejszego statutu.
 § 2. 1. RDOŚ jest urzędem administracji rządowej, obsługującym Regionalnego Dyrektora Ochrony Środowiska we Wrocławiu, zwanego dalej „Regionalnym Dyrektorem”.
 2. RDOŚ jest państwową jednostką budżetową, działającą na obszarze województwa dolnośląskiego.

@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 3 marca 2000 r. o wynagradzaniu osób kierujących niektórymi podmiotami prawnymi.*
 
-Łącznie: **95** orzeczeń
-(pominięto 78 orzeczeń sądów rejonowych)
+Łącznie: **97** orzeczeń
+(pominięto 84 orzeczeń sądów rejonowych)
 
 ## art. 1 (23)
 
@@ -136,7 +136,7 @@ Orzeczenia powołujące: *Ustawa z dnia 3 marca 2000 r. o wynagradzaniu osób ki
 
 - 2005-03-16 | SN | [I PK 199/04](https://www.saos.org.pl/judgments/83288) | Wyrok ★
 
-## art. 8 (20)
+## art. 8 (21)
 
 - 2009-10-20 | TK | [SK 15/08](https://www.saos.org.pl/judgments/109080) | Wyrok ★
 - 2004-12-01 | SN | [III CZP 65/04](https://www.saos.org.pl/judgments/83036) | Uchwała ★
@@ -156,6 +156,7 @@ Orzeczenia powołujące: *Ustawa z dnia 3 marca 2000 r. o wynagradzaniu osób ki
 - 2012-11-15 | SO | [I ACa 1036/12](https://www.saos.org.pl/judgments/8691) | Wyrok
 - 2021-05-13 | SO | [VII Pa 9/21](https://www.saos.org.pl/judgments/448248) | Wyrok
 - 2020-11-09 | SO | [VI P 92/20](https://www.saos.org.pl/judgments/446808) | Wyrok
+- 2026-05-14 | SO | [VIII P 32/25](https://www.saos.org.pl/judgments/549426) | Uzasadnienie
 - 2018-11-08 | SO | [VIII Pa 179/18](https://www.saos.org.pl/judgments/368414) | Uzasadnienie
 - 2016-03-08 | SO | [VII Pa 10/16](https://www.saos.org.pl/judgments/211426) | Uzasadnienie
 
@@ -320,7 +321,7 @@ Orzeczenia powołujące: *Ustawa z dnia 3 marca 2000 r. o wynagradzaniu osób ki
 
 - 2006-07-11 | SN | [I PK 9/06](https://www.saos.org.pl/judgments/84445) | Wyrok ★
 
-## (ogólnie) (8)
+## (ogólnie) (9)
 
 - 2021-10-06 | SO | [III AUa 296/21](https://www.saos.org.pl/judgments/462893) | Wyrok
 - 2015-02-24 | SO | [I ACa 1706/14](https://www.saos.org.pl/judgments/133382) | Wyrok
@@ -329,5 +330,6 @@ Orzeczenia powołujące: *Ustawa z dnia 3 marca 2000 r. o wynagradzaniu osób ki
 - 2018-01-08 | SO | [VII P 525/17](https://www.saos.org.pl/judgments/328053) | Wyrok
 - 2015-11-30 | SO | [VII P 342/15](https://www.saos.org.pl/judgments/198853) | Wyrok
 - 2015-06-15 | SO | [VII P 125/15](https://www.saos.org.pl/judgments/191717) | Wyrok
+- 2026-06-16 | SO | [VIII Pa 2/26](https://www.saos.org.pl/judgments/548542) | Uzasadnienie
 - 2016-01-05 | SO | [VII Pa 271/15](https://www.saos.org.pl/judgments/196585) | Uzasadnienie
 

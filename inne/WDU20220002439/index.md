@@ -20,9 +20,9 @@ source: pdf
 | Typ aktu | Rozporządzenie |
 | Status | obowiązujący |
 | W mocy | tak |
-| Data ogłoszenia | 2022-11-24 |
+| Data ogłoszenia | 2022-10-24 |
 | Data wydania | 2022-11-28 |
-| Ostatnia zmiana | 2024-10-16 |
+| Ostatnia zmiana | 2026-10-30 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20220002439) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2022/2439/text.pdf) |
 
 o godle, barwach i hymnie Rzeczypospolitej Polskiej oraz o pieczęciach państwowych (Dz. U. z 2019 r. poz. 1509). Obramowanie krzyża w kolorze oksydowanego srebra.

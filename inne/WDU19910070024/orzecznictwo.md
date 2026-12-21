@@ -2,10 +2,10 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społecznym rolników.*
 
-Łącznie: **1914** orzeczeń
-(pominięto 1706 orzeczeń sądów rejonowych)
+Łącznie: **1944** orzeczeń
+(pominięto 1715 orzeczeń sądów rejonowych)
 
-## art. 1 (43)
+## art. 1 (44)
 
 - 2025-02-26 | SO | [III AUa 941/23](https://www.saos.org.pl/judgments/540488) | Wyrok
 - 2023-10-19 | SO | [III AUa 35/23](https://www.saos.org.pl/judgments/504931) | Wyrok
@@ -45,15 +45,17 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2021-09-20 | SO | [III AUa 1582/19](https://www.saos.org.pl/judgments/459010) | Uzasadnienie
 - 2019-04-09 | SO | [IV U 207/19](https://www.saos.org.pl/judgments/394171) | Wyrok
 - 2014-07-24 | SO | [IV U 2071/13](https://www.saos.org.pl/judgments/61123) | Wyrok
+- 2026-09-28 | SO | [VIII Ua 37/26](https://www.saos.org.pl/judgments/553636) | Uzasadnienie
 - 2023-05-30 | SO | [VIII U 1554/22](https://www.saos.org.pl/judgments/489775) | Uzasadnienie
 - 2020-04-09 | SO | [VIII Ua 132/19](https://www.saos.org.pl/judgments/410980) | Zarządzenie
 - 2019-05-13 | SO | [VIII U 2498/18](https://www.saos.org.pl/judgments/382357) | Zarządzenie
 - 2016-06-01 | SO | [VIII U 1047/15](https://www.saos.org.pl/judgments/226113) | Uzasadnienie
 - 2016-05-12 | SO | [VIII U 2587/14](https://www.saos.org.pl/judgments/223725) | Uzasadnienie
 
-## art. 2 (27)
+## art. 2 (29)
 
 - 2012-06-21 | SN | [III CZP 29/12](https://www.saos.org.pl/judgments/98442) | Uchwała ★
+- 2025-12-09 | SO | [III AUa 954/25](https://www.saos.org.pl/judgments/548260) | Wyrok
 - 2025-01-29 | SO | [III AUa 619/24](https://www.saos.org.pl/judgments/530812) | Wyrok
 - 2024-05-08 | SO | [III AUa 1236/23](https://www.saos.org.pl/judgments/504705) | Wyrok
 - 2023-04-26 | SO | [III AUa 195/23](https://www.saos.org.pl/judgments/504840) | Wyrok
@@ -74,6 +76,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2023-07-04 | SO | [VII U 339/23](https://www.saos.org.pl/judgments/512080) | Wyrok
 - 2021-11-26 | SO | [VII U 886/21](https://www.saos.org.pl/judgments/455782) | Wyrok
 - 2017-10-13 | SO | [VII U 648/17](https://www.saos.org.pl/judgments/320114) | Wyrok
+- 2026-10-22 | SO | [VIII U 2784/26](https://www.saos.org.pl/judgments/554688) | Uzasadnienie
 - 2024-11-14 | SO | [VIII U 1304/24](https://www.saos.org.pl/judgments/526797) | Uzasadnienie
 - 2024-10-07 | SO | [VIII U 1044/24](https://www.saos.org.pl/judgments/524615) | Uzasadnienie
 - 2024-09-03 | SO | [VIII U 1224/24](https://www.saos.org.pl/judgments/518729) | Uzasadnienie
@@ -81,7 +84,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2023-07-11 | SO | [VIII U 2422/20](https://www.saos.org.pl/judgments/492146) | Uzasadnienie
 - 2022-01-17 | SO | [VIII U 1421/21](https://www.saos.org.pl/judgments/458912) | Zarządzenie
 
-## art. 3 (151)
+## art. 3 (154)
 
 - 2025-12-17 | SO | [III AUa 752/25](https://www.saos.org.pl/judgments/545045) | Wyrok
 - 2025-06-17 | SO | [III AUa 875/23](https://www.saos.org.pl/judgments/529277) | Wyrok
@@ -217,6 +220,9 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2016-01-12 | SO | [IV U 1263/15](https://www.saos.org.pl/judgments/231987) | Wyrok
 - 2013-09-04 | SO | [V U 1165/11](https://www.saos.org.pl/judgments/21053) | Wyrok
 - 2013-03-14 | SO | [IV U 1805/12](https://www.saos.org.pl/judgments/10972) | Wyrok
+- 2026-10-22 | SO | [VIII U 2784/26](https://www.saos.org.pl/judgments/554688) | Uzasadnienie
+- 2026-09-25 | SO | [VIII U 518/26](https://www.saos.org.pl/judgments/553898) | Uzasadnienie
+- 2026-02-26 | SO | [VIII U 2026/25](https://www.saos.org.pl/judgments/548587) | Uzasadnienie
 - 2025-07-09 | SO | [VIII U 2309/24](https://www.saos.org.pl/judgments/535204) | Uzasadnienie
 - 2025-07-07 | SO | [VIII U 454/25](https://www.saos.org.pl/judgments/535232) | Uzasadnienie
 - 2025-01-10 | SO | [VIII U 1246/24](https://www.saos.org.pl/judgments/527866) | Uzasadnienie
@@ -235,7 +241,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2016-12-01 | SO | [VIII U 3059/15](https://www.saos.org.pl/judgments/256732) | Zarządzenie
 - 2016-11-10 | SO | [VIII U 2036/16](https://www.saos.org.pl/judgments/254792) | Zarządzenie
 
-## art. 4 (38)
+## art. 4 (40)
 
 - 2024-11-19 | SO | [III AUa 873/23](https://www.saos.org.pl/judgments/518117) | Wyrok
 - 2023-11-15 | SO | [III AUa 413/22](https://www.saos.org.pl/judgments/504976) | Wyrok
@@ -272,15 +278,19 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2015-03-25 | SO | [IV U 641/14](https://www.saos.org.pl/judgments/154269) | Wyrok
 - 2014-01-08 | SO | [IV U 1831/13](https://www.saos.org.pl/judgments/35774) | Wyrok
 - 2013-05-20 | SO | [IV U 2851/12](https://www.saos.org.pl/judgments/14752) | Wyrok
+- 2026-09-28 | SO | [VIII Ua 37/26](https://www.saos.org.pl/judgments/553636) | Uzasadnienie
+- 2026-01-22 | SO | [VIII U 1155/25](https://www.saos.org.pl/judgments/548557) | Uzasadnienie
 - 2023-12-27 | SO | [VIII U 1179/23](https://www.saos.org.pl/judgments/513157) | Uzasadnienie
 - 2019-01-14 | SO | [VIII U 1053/18](https://www.saos.org.pl/judgments/369835) | Zarządzenie
 - 2017-12-01 | SO | [VIII U 2765/16](https://www.saos.org.pl/judgments/324394) | Uzasadnienie
 
-## art. 5 (265)
+## art. 5 (272)
 
 - 2009-02-16 | TK | [Ts 210/08](https://www.saos.org.pl/judgments/109391) | Postanowienie ★
 - 2014-11-13 | SN | [I UK 117/14](https://www.saos.org.pl/judgments/167323) | Wyrok ★
 - 1994-12-01 | SN | [III ARN 67/94](https://www.saos.org.pl/judgments/76720) | Wyrok ★
+- 2025-12-10 | SO | [III AUa 518/25](https://www.saos.org.pl/judgments/548231) | Wyrok
+- 2025-11-26 | SO | [III AUa 498/24](https://www.saos.org.pl/judgments/551507) | Wyrok
 - 2024-11-19 | SO | [III AUa 873/23](https://www.saos.org.pl/judgments/518117) | Wyrok
 - 2024-08-28 | SO | [III AUa 18/24](https://www.saos.org.pl/judgments/504824) | Wyrok
 - 2024-08-14 | SO | [III AUa 907/23](https://www.saos.org.pl/judgments/505202) | Wyrok
@@ -521,6 +531,11 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2013-03-14 | SO | [IV U 1805/12](https://www.saos.org.pl/judgments/10972) | Wyrok
 - 2013-03-07 | SO | [IV U 2361/12](https://www.saos.org.pl/judgments/9557) | Wyrok
 - 2013-01-03 | SO | [IV U 1918/12](https://www.saos.org.pl/judgments/7641) | Wyrok
+- 2026-10-22 | SO | [VIII U 2784/26](https://www.saos.org.pl/judgments/554688) | Uzasadnienie
+- 2026-09-28 | SO | [VIII Ua 37/26](https://www.saos.org.pl/judgments/553636) | Uzasadnienie
+- 2026-08-21 | SO | [VIII U 146/26](https://www.saos.org.pl/judgments/550480) | Uzasadnienie
+- 2026-02-26 | SO | [VIII U 2026/25](https://www.saos.org.pl/judgments/548587) | Uzasadnienie
+- 2026-01-22 | SO | [VIII U 1155/25](https://www.saos.org.pl/judgments/548557) | Uzasadnienie
 - 2025-09-23 | SO | [VIII U 2584/24](https://www.saos.org.pl/judgments/535106) | Uzasadnienie
 - 2025-07-07 | SO | [VIII U 454/25](https://www.saos.org.pl/judgments/535232) | Uzasadnienie
 - 2025-01-10 | SO | [VIII U 1246/24](https://www.saos.org.pl/judgments/527866) | Uzasadnienie
@@ -544,9 +559,14 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2016-12-01 | SO | [VIII U 3059/15](https://www.saos.org.pl/judgments/256732) | Zarządzenie
 - 2016-11-10 | SO | [VIII U 2036/16](https://www.saos.org.pl/judgments/254792) | Zarządzenie
 
-## art. 6 (646)
+## art. 6 (655)
 
+- 2026-02-11 | SO | [III AUa 77/24](https://www.saos.org.pl/judgments/552980) | Wyrok
+- 2026-02-11 | SO | [III AUa 987/25](https://www.saos.org.pl/judgments/549593) | Wyrok
 - 2025-12-17 | SO | [III AUa 752/25](https://www.saos.org.pl/judgments/545045) | Wyrok
+- 2025-12-09 | SO | [III AUa 954/25](https://www.saos.org.pl/judgments/548260) | Wyrok
+- 2025-11-26 | SO | [III AUa 498/24](https://www.saos.org.pl/judgments/551507) | Wyrok
+- 2025-07-30 | SO | [III AUa 1222/24](https://www.saos.org.pl/judgments/552776) | Wyrok
 - 2025-03-05 | SO | [III AUa 162/24](https://www.saos.org.pl/judgments/531772) | Wyrok
 - 2025-02-26 | SO | [III AUa 941/23](https://www.saos.org.pl/judgments/540488) | Wyrok
 - 2024-11-19 | SO | [III AUa 873/23](https://www.saos.org.pl/judgments/518117) | Wyrok
@@ -1107,6 +1127,10 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2013-07-15 | SO | [IV U 1906/12](https://www.saos.org.pl/judgments/19239) | Wyrok
 - 2013-06-25 | SO | [V U 792/13](https://www.saos.org.pl/judgments/16588) | Wyrok
 - 2013-01-03 | SO | [IV U 1918/12](https://www.saos.org.pl/judgments/7641) | Wyrok
+- 2026-09-28 | SO | [VIII Ua 37/26](https://www.saos.org.pl/judgments/553636) | Uzasadnienie
+- 2026-09-25 | SO | [VIII U 518/26](https://www.saos.org.pl/judgments/553898) | Uzasadnienie
+- 2026-05-18 | SO | [VIII U 4152/25](https://www.saos.org.pl/judgments/550691) | Uzasadnienie
+- 2026-01-22 | SO | [VIII U 1155/25](https://www.saos.org.pl/judgments/548557) | Uzasadnienie
 - 2025-05-26 | SO | [VIII U 1605/24](https://www.saos.org.pl/judgments/534945) | Uzasadnienie
 - 2024-11-14 | SO | [VIII U 1304/24](https://www.saos.org.pl/judgments/526797) | Uzasadnienie
 - 2024-10-30 | SO | [VIII U 2113/23](https://www.saos.org.pl/judgments/526023) | Uzasadnienie
@@ -1193,11 +1217,12 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2015-12-17 | SO | [VIII U 4248/14](https://www.saos.org.pl/judgments/192295) | Zarządzenie
 - 2015-06-10 | SO | [VII Pa 91/15](https://www.saos.org.pl/judgments/170046) | Uzasadnienie
 
-## art. 7 (288)
+## art. 7 (294)
 
 - 1993-02-23 | TK | [K 10/92](https://www.saos.org.pl/judgments/205551) | Wyrok ★
 - 2014-11-13 | SN | [I UK 117/14](https://www.saos.org.pl/judgments/167323) | Wyrok ★
 - 2025-12-17 | SO | [III AUa 752/25](https://www.saos.org.pl/judgments/545045) | Wyrok
+- 2025-11-26 | SO | [III AUa 498/24](https://www.saos.org.pl/judgments/551507) | Wyrok
 - 2025-06-17 | SO | [III AUa 875/23](https://www.saos.org.pl/judgments/529277) | Wyrok
 - 2024-08-28 | SO | [III AUa 18/24](https://www.saos.org.pl/judgments/504824) | Wyrok
 - 2024-08-14 | SO | [III AUa 907/23](https://www.saos.org.pl/judgments/505202) | Wyrok
@@ -1450,6 +1475,11 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2013-05-20 | SO | [IV U 2851/12](https://www.saos.org.pl/judgments/14752) | Wyrok
 - 2013-03-14 | SO | [IV U 1805/12](https://www.saos.org.pl/judgments/10972) | Wyrok
 - 2013-01-03 | SO | [IV U 1918/12](https://www.saos.org.pl/judgments/7641) | Wyrok
+- 2026-10-22 | SO | [VIII U 2784/26](https://www.saos.org.pl/judgments/554688) | Uzasadnienie
+- 2026-09-28 | SO | [VIII Ua 37/26](https://www.saos.org.pl/judgments/553636) | Uzasadnienie
+- 2026-09-25 | SO | [VIII U 518/26](https://www.saos.org.pl/judgments/553898) | Uzasadnienie
+- 2026-02-26 | SO | [VIII U 2026/25](https://www.saos.org.pl/judgments/548587) | Uzasadnienie
+- 2026-01-22 | SO | [VIII U 1155/25](https://www.saos.org.pl/judgments/548557) | Uzasadnienie
 - 2025-07-09 | SO | [VIII U 2309/24](https://www.saos.org.pl/judgments/535204) | Uzasadnienie
 - 2025-07-07 | SO | [VIII U 454/25](https://www.saos.org.pl/judgments/535232) | Uzasadnienie
 - 2025-03-26 | SO | [VIII U 810/24](https://www.saos.org.pl/judgments/530617) | Uzasadnienie
@@ -1484,7 +1514,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2016-12-01 | SO | [VIII U 3059/15](https://www.saos.org.pl/judgments/256732) | Zarządzenie
 - 2016-11-10 | SO | [VIII U 2036/16](https://www.saos.org.pl/judgments/254792) | Zarządzenie
 
-## art. 8 (31)
+## art. 8 (35)
 
 - 1993-02-23 | TK | [K 10/92](https://www.saos.org.pl/judgments/205551) | Wyrok ★
 - 2025-01-29 | SO | [III AUa 619/24](https://www.saos.org.pl/judgments/530812) | Wyrok
@@ -1510,6 +1540,10 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2017-06-23 | SO | [VII U 411/17](https://www.saos.org.pl/judgments/312716) | Wyrok
 - 2016-11-24 | SO | [VII U 545/16](https://www.saos.org.pl/judgments/268416) | Wyrok
 - 2016-09-15 | SO | [VII U 273/16](https://www.saos.org.pl/judgments/256894) | Wyrok
+- 2026-10-22 | SO | [VIII U 2784/26](https://www.saos.org.pl/judgments/554688) | Uzasadnienie
+- 2026-09-25 | SO | [VIII U 518/26](https://www.saos.org.pl/judgments/553898) | Uzasadnienie
+- 2026-02-26 | SO | [VIII U 2026/25](https://www.saos.org.pl/judgments/548587) | Uzasadnienie
+- 2026-01-22 | SO | [VIII U 1155/25](https://www.saos.org.pl/judgments/548557) | Uzasadnienie
 - 2025-07-07 | SO | [VIII U 454/25](https://www.saos.org.pl/judgments/535232) | Uzasadnienie
 - 2024-11-14 | SO | [VIII U 1304/24](https://www.saos.org.pl/judgments/526797) | Uzasadnienie
 - 2024-10-17 | SO | [VIII U 937/24](https://www.saos.org.pl/judgments/526676) | Uzasadnienie
@@ -1531,7 +1565,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2020-04-09 | SO | [VIII Ua 132/19](https://www.saos.org.pl/judgments/410980) | Zarządzenie
 - 2017-05-31 | SO | [VIII U 2767/16](https://www.saos.org.pl/judgments/289472) | Uzasadnienie
 
-## art. 10 (29)
+## art. 10 (30)
 
 - 1996-12-03 | TK | [K 25/95](https://www.saos.org.pl/judgments/205707) | Wyrok ★
 - 1993-02-23 | TK | [K 10/92](https://www.saos.org.pl/judgments/205551) | Wyrok ★
@@ -1551,6 +1585,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2016-04-07 | SO | [VII U 1620/15](https://www.saos.org.pl/judgments/218206) | Wyrok
 - 2015-12-10 | SO | [IV U 492/14](https://www.saos.org.pl/judgments/274564) | Wyrok
 - 2015-11-10 | SO | [VII U 1931/14](https://www.saos.org.pl/judgments/203564) | Wyrok
+- 2026-06-02 | SO | [VIII Ua 11/26](https://www.saos.org.pl/judgments/548670) | Uzasadnienie
 - 2024-03-21 | SO | [VIII Ua 3/24](https://www.saos.org.pl/judgments/514283) | Uzasadnienie
 - 2023-08-17 | SO | [VIII Ua 33/23](https://www.saos.org.pl/judgments/514287) | Uzasadnienie
 - 2022-11-22 | SO | [VIII Ua 32/22](https://www.saos.org.pl/judgments/477933) | Uzasadnienie
@@ -1603,13 +1638,14 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2012-10-03 | SO | [III AUa 277/12](https://www.saos.org.pl/judgments/173) | Wyrok
 - 2019-11-29 | SO | [III Ua 12/19](https://www.saos.org.pl/judgments/400384) | Wyrok
 
-## art. 13 (6)
+## art. 13 (7)
 
 - 2021-11-10 | SO | [III AUa 744/21](https://www.saos.org.pl/judgments/452065) | Wyrok
 - 2018-07-10 | SO | [III AUa 431/18](https://www.saos.org.pl/judgments/352375) | Wyrok
 - 2019-11-29 | SO | [III Ua 12/19](https://www.saos.org.pl/judgments/400384) | Wyrok
 - 2018-02-19 | SO | [IV U 181/17](https://www.saos.org.pl/judgments/328835) | Wyrok
 - 2016-02-29 | SO | [IV U 28/16](https://www.saos.org.pl/judgments/215841) | Wyrok
+- 2026-06-02 | SO | [VIII Ua 11/26](https://www.saos.org.pl/judgments/548670) | Uzasadnienie
 - 2023-04-05 | SO | [VIII U 1909/22](https://www.saos.org.pl/judgments/486090) | Uzasadnienie
 
 ## art. 14 (13)
@@ -1636,11 +1672,12 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2017-01-19 | SO | [VIII Ua 93/16](https://www.saos.org.pl/judgments/280350) | Uzasadnienie
 - 2016-12-19 | SO | [VIII Ua 38/16](https://www.saos.org.pl/judgments/263515) | Uzasadnienie
 
-## art. 16 (290)
+## art. 16 (295)
 
 - 2014-11-13 | SN | [I UK 117/14](https://www.saos.org.pl/judgments/167323) | Wyrok ★
 - 2000-01-20 | SN | [II UKN 334/99](https://www.saos.org.pl/judgments/79492) | Wyrok ★
 - 2025-12-17 | SO | [III AUa 752/25](https://www.saos.org.pl/judgments/545045) | Wyrok
+- 2025-11-26 | SO | [III AUa 498/24](https://www.saos.org.pl/judgments/551507) | Wyrok
 - 2025-06-17 | SO | [III AUa 875/23](https://www.saos.org.pl/judgments/529277) | Wyrok
 - 2024-08-29 | SO | [III AUa 328/23](https://www.saos.org.pl/judgments/530698) | Wyrok
 - 2024-08-28 | SO | [III AUa 18/24](https://www.saos.org.pl/judgments/504824) | Wyrok
@@ -1893,6 +1930,10 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2013-05-20 | SO | [IV U 2851/12](https://www.saos.org.pl/judgments/14752) | Wyrok
 - 2013-03-14 | SO | [IV U 1805/12](https://www.saos.org.pl/judgments/10972) | Wyrok
 - 2013-01-03 | SO | [IV U 1918/12](https://www.saos.org.pl/judgments/7641) | Wyrok
+- 2026-10-22 | SO | [VIII U 2784/26](https://www.saos.org.pl/judgments/554688) | Uzasadnienie
+- 2026-09-25 | SO | [VIII U 518/26](https://www.saos.org.pl/judgments/553898) | Uzasadnienie
+- 2026-02-26 | SO | [VIII U 2026/25](https://www.saos.org.pl/judgments/548587) | Uzasadnienie
+- 2026-01-22 | SO | [VIII U 1155/25](https://www.saos.org.pl/judgments/548557) | Uzasadnienie
 - 2025-07-09 | SO | [VIII U 2309/24](https://www.saos.org.pl/judgments/535204) | Uzasadnienie
 - 2025-01-10 | SO | [VIII U 1246/24](https://www.saos.org.pl/judgments/527866) | Uzasadnienie
 - 2024-11-14 | SO | [VIII U 1304/24](https://www.saos.org.pl/judgments/526797) | Uzasadnienie
@@ -1929,8 +1970,10 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2016-11-10 | SO | [VIII U 2036/16](https://www.saos.org.pl/judgments/254792) | Zarządzenie
 - 2014-04-14 | SO | [VII Pa 59/14](https://www.saos.org.pl/judgments/42749) | Uzasadnienie
 
-## art. 17 (39)
+## art. 17 (45)
 
+- 2026-02-11 | SO | [III AUa 987/25](https://www.saos.org.pl/judgments/549593) | Wyrok
+- 2025-12-09 | SO | [III AUa 954/25](https://www.saos.org.pl/judgments/548260) | Wyrok
 - 2024-05-08 | SO | [III AUa 1236/23](https://www.saos.org.pl/judgments/504705) | Wyrok
 - 2023-11-15 | SO | [III AUa 413/22](https://www.saos.org.pl/judgments/504976) | Wyrok
 - 2023-10-19 | SO | [III AUa 35/23](https://www.saos.org.pl/judgments/504931) | Wyrok
@@ -1963,6 +2006,10 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2016-11-24 | SO | [VII U 545/16](https://www.saos.org.pl/judgments/268416) | Wyrok
 - 2016-09-15 | SO | [VII U 273/16](https://www.saos.org.pl/judgments/256894) | Wyrok
 - 2013-03-07 | SO | [IV U 2361/12](https://www.saos.org.pl/judgments/9557) | Wyrok
+- 2026-10-22 | SO | [VIII U 2784/26](https://www.saos.org.pl/judgments/554688) | Uzasadnienie
+- 2026-09-25 | SO | [VIII U 518/26](https://www.saos.org.pl/judgments/553898) | Uzasadnienie
+- 2026-02-26 | SO | [VIII U 2026/25](https://www.saos.org.pl/judgments/548587) | Uzasadnienie
+- 2026-01-22 | SO | [VIII U 1155/25](https://www.saos.org.pl/judgments/548557) | Uzasadnienie
 - 2025-07-07 | SO | [VIII U 454/25](https://www.saos.org.pl/judgments/535232) | Uzasadnienie
 - 2024-11-14 | SO | [VIII U 1304/24](https://www.saos.org.pl/judgments/526797) | Uzasadnienie
 - 2024-10-17 | SO | [VIII U 937/24](https://www.saos.org.pl/judgments/526676) | Uzasadnienie
@@ -1990,11 +2037,14 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2019-06-07 | SO | [VIII U 281/19](https://www.saos.org.pl/judgments/385878) | Zarządzenie
 - 2017-09-18 | SO | [VIII U 810/17](https://www.saos.org.pl/judgments/308925) | Zarządzenie
 
-## art. 19 (257)
+## art. 19 (261)
 
 - 2005-09-29 | SN | [I UK 16/05](https://www.saos.org.pl/judgments/83744) | Wyrok ★
 - 2004-12-15 | SN | [I UK 109/04](https://www.saos.org.pl/judgments/83071) | Wyrok ★
+- 2026-02-11 | SO | [III AUa 987/25](https://www.saos.org.pl/judgments/549593) | Wyrok
 - 2025-12-17 | SO | [III AUa 752/25](https://www.saos.org.pl/judgments/545045) | Wyrok
+- 2025-12-09 | SO | [III AUa 954/25](https://www.saos.org.pl/judgments/548260) | Wyrok
+- 2025-07-24 | SO | [III AUa 502/24](https://www.saos.org.pl/judgments/551509) | Wyrok
 - 2025-02-19 | SO | [III AUa 215/24](https://www.saos.org.pl/judgments/531370) | Wyrok
 - 2025-02-19 | SO | [III AUa 608/24](https://www.saos.org.pl/judgments/530811) | Wyrok
 - 2024-08-29 | SO | [III AUa 328/23](https://www.saos.org.pl/judgments/530698) | Wyrok
@@ -2142,6 +2192,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2012-10-03 | SO | [III AUa 46/12](https://www.saos.org.pl/judgments/14475) | Wyrok
 - 2024-01-10 | SO | [III AUa 657/23](https://www.saos.org.pl/judgments/540951) | Uzasadnienie
 - 2022-01-10 | SO | [III AUa 389/19](https://www.saos.org.pl/judgments/453707) | Zarządzenie
+- 2026-06-08 | SO | [VII U 415/26](https://www.saos.org.pl/judgments/550935) | Wyrok
 - 2025-11-25 | SO | [VII U 1609/23](https://www.saos.org.pl/judgments/539756) | Wyrok
 - 2025-10-01 | SO | [VII U 756/24](https://www.saos.org.pl/judgments/536291) | Wyrok
 - 2025-03-20 | SO | [VII U 1875/24](https://www.saos.org.pl/judgments/524221) | Wyrok
@@ -2250,10 +2301,13 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2016-03-14 | SO | [VIII U 4682/14](https://www.saos.org.pl/judgments/212417) | Uzasadnienie
 - 2016-01-22 | SO | [VIII U 1006/15](https://www.saos.org.pl/judgments/198900) | Zarządzenie
 
-## art. 20 (252)
+## art. 20 (256)
 
 - 2014-04-25 | SN | [II BU 6/13](https://www.saos.org.pl/judgments/104987) | Postanowienie
+- 2026-02-11 | SO | [III AUa 987/25](https://www.saos.org.pl/judgments/549593) | Wyrok
 - 2025-12-17 | SO | [III AUa 752/25](https://www.saos.org.pl/judgments/545045) | Wyrok
+- 2025-12-09 | SO | [III AUa 954/25](https://www.saos.org.pl/judgments/548260) | Wyrok
+- 2025-07-24 | SO | [III AUa 502/24](https://www.saos.org.pl/judgments/551509) | Wyrok
 - 2025-02-19 | SO | [III AUa 608/24](https://www.saos.org.pl/judgments/530811) | Wyrok
 - 2025-01-29 | SO | [III AUa 619/24](https://www.saos.org.pl/judgments/530812) | Wyrok
 - 2025-01-28 | SO | [III AUa 896/23](https://www.saos.org.pl/judgments/539093) | Wyrok
@@ -2463,6 +2517,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2016-01-20 | SO | [VII U 1562/15](https://www.saos.org.pl/judgments/322949) | Wyrok
 - 2013-09-11 | SO | [V U 695/13](https://www.saos.org.pl/judgments/27009) | Wyrok
 - 2013-03-15 | SO | [V U 324/13](https://www.saos.org.pl/judgments/9270) | Wyrok
+- 2026-06-23 | SO | [VIII U 3291/25](https://www.saos.org.pl/judgments/550833) | Uzasadnienie
 - 2025-06-18 | SO | [VIII U 2313/24](https://www.saos.org.pl/judgments/534072) | Uzasadnienie
 - 2025-06-04 | SO | [VIII U 572/25](https://www.saos.org.pl/judgments/535450) | Uzasadnienie
 - 2025-05-20 | SO | [VIII U 2935/24](https://www.saos.org.pl/judgments/535432) | Uzasadnienie
@@ -2505,9 +2560,10 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2016-10-28 | SO | [VIII U 1876/15](https://www.saos.org.pl/judgments/252805) | Zarządzenie
 - 2016-03-14 | SO | [VIII U 4682/14](https://www.saos.org.pl/judgments/212417) | Uzasadnienie
 
-## art. 21 (217)
+## art. 21 (220)
 
 - 1997-05-20 | SN | [II UKN 121/97](https://www.saos.org.pl/judgments/77683) | Wyrok ★
+- 2026-02-11 | SO | [III AUa 987/25](https://www.saos.org.pl/judgments/549593) | Wyrok
 - 2025-12-17 | SO | [III AUa 752/25](https://www.saos.org.pl/judgments/545045) | Wyrok
 - 2024-11-06 | SO | [III AUa 754/23](https://www.saos.org.pl/judgments/517070) | Wyrok
 - 2023-04-26 | SO | [III AUa 611/22](https://www.saos.org.pl/judgments/490939) | Wyrok
@@ -2677,6 +2733,8 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2014-11-12 | SO | [IV U 809/14](https://www.saos.org.pl/judgments/126331) | Wyrok
 - 2014-02-05 | SO | [IV U 2051/13](https://www.saos.org.pl/judgments/38271) | Wyrok
 - 2013-11-14 | SO | [VII U 808/13](https://www.saos.org.pl/judgments/188384) | Wyrok
+- 2026-05-18 | SO | [VIII U 4152/25](https://www.saos.org.pl/judgments/550691) | Uzasadnienie
+- 2026-04-17 | SO | [VIII U 1132/24](https://www.saos.org.pl/judgments/550476) | Uzasadnienie
 - 2025-10-20 | SO | [VIII U 906/25](https://www.saos.org.pl/judgments/537027) | Uzasadnienie
 - 2025-06-18 | SO | [VIII U 2313/24](https://www.saos.org.pl/judgments/534072) | Uzasadnienie
 - 2024-10-08 | SO | [VIII U 1787/23](https://www.saos.org.pl/judgments/518738) | Uzasadnienie
@@ -2725,7 +2783,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2015-12-17 | SO | [VIII U 4443/14](https://www.saos.org.pl/judgments/192300) | Zarządzenie
 - 2015-12-15 | SO | [VIII U 4313/14](https://www.saos.org.pl/judgments/192855) | Zarządzenie
 
-## art. 22 (41)
+## art. 22 (42)
 
 - 2022-09-08 | SO | [III AUa 1716/21](https://www.saos.org.pl/judgments/528929) | Wyrok
 - 2021-03-17 | SO | [III AUa 494/20](https://www.saos.org.pl/judgments/435578) | Wyrok
@@ -2766,11 +2824,14 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2015-01-09 | SO | [VIII U 2411/14](https://www.saos.org.pl/judgments/131887) | Wyrok
 - 2013-10-17 | SO | [IV U 1664/13](https://www.saos.org.pl/judgments/27558) | Wyrok
 - 2013-06-19 | SO | [V U 380/13](https://www.saos.org.pl/judgments/16494) | Wyrok
+- 2026-10-15 | SO | [VIII U 4076/25](https://www.saos.org.pl/judgments/554705) | Uzasadnienie
 - 2022-05-24 | SO | [VIII U 2750/21](https://www.saos.org.pl/judgments/467132) | Uzasadnienie
 - 2019-02-20 | SO | [VIII U 1589/18](https://www.saos.org.pl/judgments/380525) | Uzasadnienie
 
-## art. 24 (43)
+## art. 24 (46)
 
+- 2026-02-11 | SO | [III AUa 987/25](https://www.saos.org.pl/judgments/549593) | Wyrok
+- 2025-07-30 | SO | [III AUa 1222/24](https://www.saos.org.pl/judgments/552776) | Wyrok
 - 2024-11-19 | SO | [III AUa 873/23](https://www.saos.org.pl/judgments/518117) | Wyrok
 - 2023-01-18 | SO | [III AUa 292/22](https://www.saos.org.pl/judgments/484456) | Wyrok
 - 2020-08-05 | SO | [III AUa 663/19](https://www.saos.org.pl/judgments/418805) | Wyrok
@@ -2807,6 +2868,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2016-06-22 | SO | [VII U 540/16](https://www.saos.org.pl/judgments/238015) | Wyrok
 - 2014-11-12 | SO | [IV U 809/14](https://www.saos.org.pl/judgments/126331) | Wyrok
 - 2014-06-04 | SO | [V U 1755/13](https://www.saos.org.pl/judgments/55629) | Wyrok
+- 2026-01-28 | SO | [VIII U 2248/25](https://www.saos.org.pl/judgments/548595) | Uzasadnienie
 - 2023-05-08 | SO | [VIII U 1441/22](https://www.saos.org.pl/judgments/488294) | Uzasadnienie
 - 2023-02-13 | SO | [VIII U 2738/21](https://www.saos.org.pl/judgments/483252) | Uzasadnienie
 - 2022-03-10 | SO | [VIII U 2207/21](https://www.saos.org.pl/judgments/461885) | Uzasadnienie
@@ -2815,8 +2877,12 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2018-12-17 | SO | [VIII U 999/18](https://www.saos.org.pl/judgments/368666) | Zarządzenie
 - 2018-11-13 | SO | [VIII U 633/18](https://www.saos.org.pl/judgments/367083) | Zarządzenie
 
-## art. 25 (65)
+## art. 25 (69)
 
+- 2026-06-11 | SO | [III AUa 1031/25](https://www.saos.org.pl/judgments/549487) | Wyrok
+- 2026-02-11 | SO | [III AUa 987/25](https://www.saos.org.pl/judgments/549593) | Wyrok
+- 2025-07-30 | SO | [III AUa 1222/24](https://www.saos.org.pl/judgments/552776) | Wyrok
+- 2025-02-04 | SO | [III AUa 1139/23](https://www.saos.org.pl/judgments/550083) | Wyrok
 - 2024-11-19 | SO | [III AUa 873/23](https://www.saos.org.pl/judgments/518117) | Wyrok
 - 2021-03-17 | SO | [III AUa 494/20](https://www.saos.org.pl/judgments/435578) | Wyrok
 - 2019-12-03 | SO | [III AUa 934/19](https://www.saos.org.pl/judgments/417462) | Wyrok
@@ -2883,8 +2949,10 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2018-05-17 | SO | [VIII U 71/18](https://www.saos.org.pl/judgments/344951) | Uzasadnienie
 - 2018-05-14 | SO | [VIII U 1809/17](https://www.saos.org.pl/judgments/340989) | Zarządzenie
 
-## art. 26 (20)
+## art. 26 (22)
 
+- 2026-02-11 | SO | [III AUa 987/25](https://www.saos.org.pl/judgments/549593) | Wyrok
+- 2025-07-30 | SO | [III AUa 1222/24](https://www.saos.org.pl/judgments/552776) | Wyrok
 - 2024-11-19 | SO | [III AUa 873/23](https://www.saos.org.pl/judgments/518117) | Wyrok
 - 2021-03-17 | SO | [III AUa 494/20](https://www.saos.org.pl/judgments/435578) | Wyrok
 - 2017-11-14 | SO | [III AUa 316/17](https://www.saos.org.pl/judgments/316431) | Wyrok
@@ -2906,8 +2974,9 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2023-02-13 | SO | [VIII U 2738/21](https://www.saos.org.pl/judgments/483252) | Uzasadnienie
 - 2018-11-13 | SO | [VIII U 633/18](https://www.saos.org.pl/judgments/367083) | Zarządzenie
 
-## art. 27 (24)
+## art. 27 (26)
 
+- 2026-02-11 | SO | [III AUa 987/25](https://www.saos.org.pl/judgments/549593) | Wyrok
 - 2022-05-31 | SO | [III AUa 125/22](https://www.saos.org.pl/judgments/482089) | Wyrok
 - 2021-11-16 | SO | [III AUa 384/21](https://www.saos.org.pl/judgments/453926) | Wyrok
 - 2017-10-19 | SO | [III AUa 872/16](https://www.saos.org.pl/judgments/321303) | Wyrok
@@ -2921,6 +2990,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2019-03-21 | SO | [VII U 246/18](https://www.saos.org.pl/judgments/391064) | Wyrok
 - 2018-08-29 | SO | [VII U 957/18](https://www.saos.org.pl/judgments/376118) | Wyrok
 - 2017-04-04 | SO | [V U 137/17](https://www.saos.org.pl/judgments/284061) | Wyrok
+- 2026-05-18 | SO | [VIII U 4152/25](https://www.saos.org.pl/judgments/550691) | Uzasadnienie
 - 2025-10-20 | SO | [VIII U 906/25](https://www.saos.org.pl/judgments/537027) | Uzasadnienie
 - 2024-10-21 | SO | [VIII U 2258/23](https://www.saos.org.pl/judgments/526668) | Uzasadnienie
 - 2024-01-11 | SO | [VIII U 1786/22](https://www.saos.org.pl/judgments/513463) | Uzasadnienie
@@ -2933,11 +3003,13 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2018-09-11 | SO | [VIII U 1482/17](https://www.saos.org.pl/judgments/353020) | Zarządzenie
 - 2017-10-02 | SO | [VIII U 2002/15](https://www.saos.org.pl/judgments/307921) | Zarządzenie
 
-## art. 28 (165)
+## art. 28 (168)
 
 - 1999-12-20 | TK | [Ts 74/99](https://www.saos.org.pl/judgments/105368) | Postanowienie ★
 - 1999-10-05 | TK | [Ts 74/99](https://www.saos.org.pl/judgments/105367) | Postanowienie ★
 - 2014-04-25 | SN | [II BU 6/13](https://www.saos.org.pl/judgments/104987) | Postanowienie
+- 2026-02-11 | SO | [III AUa 77/24](https://www.saos.org.pl/judgments/552980) | Wyrok
+- 2025-04-24 | SO | [III AUa 823/24](https://www.saos.org.pl/judgments/556531) | Wyrok
 - 2025-03-05 | SO | [III AUa 162/24](https://www.saos.org.pl/judgments/531772) | Wyrok
 - 2024-11-19 | SO | [III AUa 873/23](https://www.saos.org.pl/judgments/518117) | Wyrok
 - 2023-11-30 | SO | [III AUa 276/23](https://www.saos.org.pl/judgments/519199) | Wyrok
@@ -3084,6 +3156,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2013-04-19 | SO | [IV U 177/13](https://www.saos.org.pl/judgments/12707) | Wyrok
 - 2013-01-25 | SO | [V U 1642/12](https://www.saos.org.pl/judgments/5442) | Wyrok
 - 2014-09-23 | SO | [IV Ca 182/14](https://www.saos.org.pl/judgments/62901) | Postanowienie
+- 2026-05-18 | SO | [VIII U 4152/25](https://www.saos.org.pl/judgments/550691) | Uzasadnienie
 - 2025-07-15 | SO | [VIII U 2111/24](https://www.saos.org.pl/judgments/535097) | Uzasadnienie
 - 2025-05-26 | SO | [VIII U 1605/24](https://www.saos.org.pl/judgments/534945) | Uzasadnienie
 - 2023-05-08 | SO | [VIII U 1441/22](https://www.saos.org.pl/judgments/488294) | Uzasadnienie
@@ -3105,7 +3178,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 
 - 2019-12-11 | SO | [III AUa 422/19](https://www.saos.org.pl/judgments/399678) | Wyrok
 
-## art. 29 (23)
+## art. 29 (24)
 
 - 2024-04-25 | SO | [III AUa 661/23](https://www.saos.org.pl/judgments/505104) | Wyrok
 - 2024-02-07 | SO | [III AUa 1566/22](https://www.saos.org.pl/judgments/504785) | Wyrok
@@ -3125,6 +3198,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2019-07-10 | SO | [IV U 1373/18](https://www.saos.org.pl/judgments/394105) | Wyrok
 - 2017-11-20 | SO | [VII U 788/17](https://www.saos.org.pl/judgments/324213) | Wyrok
 - 2017-02-28 | SO | [IV U 1627/16](https://www.saos.org.pl/judgments/282596) | Wyrok
+- 2026-01-28 | SO | [VIII U 2248/25](https://www.saos.org.pl/judgments/548595) | Uzasadnienie
 - 2024-10-08 | SO | [VIII U 1787/23](https://www.saos.org.pl/judgments/518738) | Uzasadnienie
 - 2021-03-17 | SO | [VIII U 2321/20](https://www.saos.org.pl/judgments/436828) | Uzasadnienie
 - 2020-10-27 | SO | [VIII U 879/20](https://www.saos.org.pl/judgments/422675) | Uzasadnienie
@@ -3150,7 +3224,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2015-04-13 | SO | [VIII U 5785/13](https://www.saos.org.pl/judgments/156175) | Wyrok
 - 2017-02-13 | SO | [VIII U 2417/16](https://www.saos.org.pl/judgments/272047) | Uzasadnienie
 
-## art. 33 (104)
+## art. 33 (110)
 
 - 2025-02-19 | SO | [III AUa 608/24](https://www.saos.org.pl/judgments/530811) | Wyrok
 - 2025-01-29 | SO | [III AUa 619/24](https://www.saos.org.pl/judgments/530812) | Wyrok
@@ -3224,6 +3298,8 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2012-04-04 | SO | [III AUa 123/12](https://www.saos.org.pl/judgments/1534) | Wyrok
 - 2018-11-26 | SO | [III AUa 341/18](https://www.saos.org.pl/judgments/369547) | Postanowienie
 - 2017-03-16 | SO | [III AUa 979/16](https://www.saos.org.pl/judgments/305696) | Postanowienie
+- 2024-09-16 | SO | [III AUa 485/24](https://www.saos.org.pl/judgments/553678) | Uzasadnienie
+- 2026-06-08 | SO | [VII U 415/26](https://www.saos.org.pl/judgments/550935) | Wyrok
 - 2025-10-14 | SO | [VII U 1767/23](https://www.saos.org.pl/judgments/538120) | Wyrok
 - 2024-11-06 | SO | [VII U 1766/23](https://www.saos.org.pl/judgments/518716) | Wyrok
 - 2020-02-04 | SO | [VII U 4403/19](https://www.saos.org.pl/judgments/409902) | Wyrok
@@ -3233,6 +3309,10 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2017-10-11 | SO | [VII U 930/17](https://www.saos.org.pl/judgments/320116) | Wyrok
 - 2017-04-25 | SO | [V U 173/17](https://www.saos.org.pl/judgments/293702) | Wyrok
 - 2016-04-12 | SO | [III U 87/16](https://www.saos.org.pl/judgments/222051) | Wyrok
+- 2026-10-15 | SO | [VIII U 4076/25](https://www.saos.org.pl/judgments/554705) | Uzasadnienie
+- 2026-06-24 | SO | [VIII U 3211/25](https://www.saos.org.pl/judgments/550831) | Uzasadnienie
+- 2026-06-23 | SO | [VIII U 3291/25](https://www.saos.org.pl/judgments/550833) | Uzasadnienie
+- 2026-01-28 | SO | [VIII U 2248/25](https://www.saos.org.pl/judgments/548595) | Uzasadnienie
 - 2025-06-18 | SO | [VIII U 2313/24](https://www.saos.org.pl/judgments/534072) | Uzasadnienie
 - 2025-06-04 | SO | [VIII U 572/25](https://www.saos.org.pl/judgments/535450) | Uzasadnienie
 - 2025-05-20 | SO | [VIII U 2935/24](https://www.saos.org.pl/judgments/535432) | Uzasadnienie
@@ -3276,7 +3356,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2017-01-19 | SO | [VIII Ua 93/16](https://www.saos.org.pl/judgments/280350) | Uzasadnienie
 - 2016-12-19 | SO | [VIII Ua 38/16](https://www.saos.org.pl/judgments/263515) | Uzasadnienie
 
-## art. 36 (110)
+## art. 36 (114)
 
 - 2014-04-25 | SN | [II BU 6/13](https://www.saos.org.pl/judgments/104987) | Postanowienie
 - 2024-02-07 | SO | [III AUa 1566/22](https://www.saos.org.pl/judgments/504785) | Wyrok
@@ -3372,6 +3452,10 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2016-02-03 | SO | [VII U 752/15](https://www.saos.org.pl/judgments/215901) | Wyrok
 - 2013-07-17 | SO | [V U 435/13](https://www.saos.org.pl/judgments/18128) | Wyrok
 - 2013-03-14 | SO | [IV U 1805/12](https://www.saos.org.pl/judgments/10972) | Wyrok
+- 2026-10-22 | SO | [VIII U 2784/26](https://www.saos.org.pl/judgments/554688) | Uzasadnienie
+- 2026-09-25 | SO | [VIII U 518/26](https://www.saos.org.pl/judgments/553898) | Uzasadnienie
+- 2026-02-26 | SO | [VIII U 2026/25](https://www.saos.org.pl/judgments/548587) | Uzasadnienie
+- 2026-01-22 | SO | [VIII U 1155/25](https://www.saos.org.pl/judgments/548557) | Uzasadnienie
 - 2025-07-07 | SO | [VIII U 454/25](https://www.saos.org.pl/judgments/535232) | Uzasadnienie
 - 2024-11-14 | SO | [VIII U 1304/24](https://www.saos.org.pl/judgments/526797) | Uzasadnienie
 - 2024-10-17 | SO | [VIII U 937/24](https://www.saos.org.pl/judgments/526676) | Uzasadnienie
@@ -3389,9 +3473,10 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2017-04-20 | SO | [VIII U 209/17](https://www.saos.org.pl/judgments/281939) | Zarządzenie
 - 2016-11-10 | SO | [VIII U 2036/16](https://www.saos.org.pl/judgments/254792) | Zarządzenie
 
-## art. 37 (71)
+## art. 37 (74)
 
 - 2025-12-17 | SO | [III AUa 752/25](https://www.saos.org.pl/judgments/545045) | Wyrok
+- 2025-12-09 | SO | [III AUa 954/25](https://www.saos.org.pl/judgments/548260) | Wyrok
 - 2024-03-21 | SO | [III AUa 743/22](https://www.saos.org.pl/judgments/505151) | Wyrok
 - 2023-08-17 | SO | [III AUa 768/22](https://www.saos.org.pl/judgments/505159) | Wyrok
 - 2022-06-22 | SO | [III AUa 364/21](https://www.saos.org.pl/judgments/478751) | Wyrok
@@ -3452,6 +3537,8 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2019-05-22 | SO | [VII U 52/19](https://www.saos.org.pl/judgments/390914) | Wyrok
 - 2016-09-27 | SO | [V U 548/16](https://www.saos.org.pl/judgments/252719) | Wyrok
 - 2013-03-14 | SO | [IV U 1805/12](https://www.saos.org.pl/judgments/10972) | Wyrok
+- 2026-10-22 | SO | [VIII U 2784/26](https://www.saos.org.pl/judgments/554688) | Uzasadnienie
+- 2026-09-25 | SO | [VIII U 518/26](https://www.saos.org.pl/judgments/553898) | Uzasadnienie
 - 2024-11-14 | SO | [VIII U 1304/24](https://www.saos.org.pl/judgments/526797) | Uzasadnienie
 - 2024-10-30 | SO | [VIII U 2113/23](https://www.saos.org.pl/judgments/526023) | Uzasadnienie
 - 2024-10-17 | SO | [VIII U 937/24](https://www.saos.org.pl/judgments/526676) | Uzasadnienie
@@ -3463,7 +3550,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2017-03-24 | SO | [VIII Ua 75/16](https://www.saos.org.pl/judgments/284149) | Uzasadnienie
 - 2017-01-23 | SO | [VIII U 238/16](https://www.saos.org.pl/judgments/266017) | Uzasadnienie
 
-## art. 38 (57)
+## art. 38 (58)
 
 - 2023-10-19 | SO | [III AUa 35/23](https://www.saos.org.pl/judgments/504931) | Wyrok
 - 2022-09-21 | SO | [III AUa 213/21](https://www.saos.org.pl/judgments/475992) | Wyrok
@@ -3518,12 +3605,13 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2014-04-15 | SO | [IV U 346/14](https://www.saos.org.pl/judgments/61386) | Wyrok
 - 2014-01-08 | SO | [IV U 1831/13](https://www.saos.org.pl/judgments/35774) | Wyrok
 - 2013-05-20 | SO | [IV U 2851/12](https://www.saos.org.pl/judgments/14752) | Wyrok
+- 2026-01-22 | SO | [VIII U 1155/25](https://www.saos.org.pl/judgments/548557) | Uzasadnienie
 - 2025-03-26 | SO | [VIII U 810/24](https://www.saos.org.pl/judgments/530617) | Uzasadnienie
 - 2023-12-27 | SO | [VIII U 1179/23](https://www.saos.org.pl/judgments/513157) | Uzasadnienie
 - 2023-11-21 | SO | [VIII U 2311/22](https://www.saos.org.pl/judgments/513714) | Uzasadnienie
 - 2021-07-21 | SO | [VIII U 2322/20](https://www.saos.org.pl/judgments/451214) | Zarządzenie
 
-## art. 39 (33)
+## art. 39 (36)
 
 - 2024-08-28 | SO | [III AUa 18/24](https://www.saos.org.pl/judgments/504824) | Wyrok
 - 2024-08-14 | SO | [III AUa 907/23](https://www.saos.org.pl/judgments/505202) | Wyrok
@@ -3550,6 +3638,9 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2012-11-09 | SO | [III AUa 706/12](https://www.saos.org.pl/judgments/3061) | Wyrok
 - 2012-11-06 | SO | [III AUa 859/12](https://www.saos.org.pl/judgments/2782) | Wyrok
 - 2010-04-09 | SO | [I ACa 26/10](https://www.saos.org.pl/judgments/23258) | Postanowienie
+- 2026-10-22 | SO | [VIII U 2784/26](https://www.saos.org.pl/judgments/554688) | Uzasadnienie
+- 2026-09-25 | SO | [VIII U 518/26](https://www.saos.org.pl/judgments/553898) | Uzasadnienie
+- 2026-02-26 | SO | [VIII U 2026/25](https://www.saos.org.pl/judgments/548587) | Uzasadnienie
 - 2024-11-14 | SO | [VIII U 1304/24](https://www.saos.org.pl/judgments/526797) | Uzasadnienie
 - 2024-09-03 | SO | [VIII U 1224/24](https://www.saos.org.pl/judgments/518729) | Uzasadnienie
 - 2024-02-12 | SO | [VIII U 869/23](https://www.saos.org.pl/judgments/514173) | Uzasadnienie
@@ -3615,11 +3706,13 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 
 - 2015-03-04 | SO | [III AUa 1511/14](https://www.saos.org.pl/judgments/149506) | Wyrok
 
-## art. 44 (30)
+## art. 44 (32)
 
 - 1999-12-20 | TK | [Ts 74/99](https://www.saos.org.pl/judgments/105368) | Postanowienie ★
 - 1999-10-05 | TK | [Ts 74/99](https://www.saos.org.pl/judgments/105367) | Postanowienie ★
 - 2014-04-25 | SN | [II BU 6/13](https://www.saos.org.pl/judgments/104987) | Postanowienie
+- 2025-07-30 | SO | [III AUa 1222/24](https://www.saos.org.pl/judgments/552776) | Wyrok
+- 2024-02-21 | SO | [III AUa 567/23](https://www.saos.org.pl/judgments/557265) | Wyrok
 - 2023-11-30 | SO | [III AUa 276/23](https://www.saos.org.pl/judgments/519199) | Wyrok
 - 2021-02-03 | SO | [III AUa 651/20](https://www.saos.org.pl/judgments/469190) | Wyrok
 - 2019-09-04 | SO | [III AUa 269/19](https://www.saos.org.pl/judgments/392354) | Wyrok
@@ -3707,8 +3800,9 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 
 - 2022-09-01 | SO | [VII U 1602/21](https://www.saos.org.pl/judgments/474427) | Wyrok
 
-## art. 52 (255)
+## art. 52 (260)
 
+- 2025-04-24 | SO | [III AUa 823/24](https://www.saos.org.pl/judgments/556531) | Wyrok
 - 2025-03-05 | SO | [III AUa 162/24](https://www.saos.org.pl/judgments/531772) | Wyrok
 - 2025-02-19 | SO | [III AUa 608/24](https://www.saos.org.pl/judgments/530811) | Wyrok
 - 2024-12-06 | SO | [III AUa 545/24](https://www.saos.org.pl/judgments/521000) | Wyrok
@@ -3880,6 +3974,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2021-02-03 | SO | [III AUa 974/19](https://www.saos.org.pl/judgments/431674) | Postanowienie
 - 2016-02-25 | SO | [III AUz 99/15](https://www.saos.org.pl/judgments/212909) | Postanowienie
 - 2013-05-17 | SO | [III AUa 1915/12](https://www.saos.org.pl/judgments/13001) | Postanowienie
+- 2024-09-16 | SO | [III AUa 485/24](https://www.saos.org.pl/judgments/553678) | Uzasadnienie
 - 2025-10-14 | SO | [VII U 1767/23](https://www.saos.org.pl/judgments/538120) | Wyrok
 - 2024-11-06 | SO | [VII U 1766/23](https://www.saos.org.pl/judgments/518716) | Wyrok
 - 2024-04-12 | SO | [VII U 762/22](https://www.saos.org.pl/judgments/512200) | Wyrok
@@ -3923,6 +4018,9 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2014-04-01 | SO | [V U 1779/14](https://www.saos.org.pl/judgments/47472) | Wyrok
 - 2013-04-19 | SO | [IV U 177/13](https://www.saos.org.pl/judgments/12707) | Wyrok
 - 2013-01-25 | SO | [V U 1642/12](https://www.saos.org.pl/judgments/5442) | Wyrok
+- 2026-10-15 | SO | [VIII U 4076/25](https://www.saos.org.pl/judgments/554705) | Uzasadnienie
+- 2026-09-25 | SO | [VIII U 518/26](https://www.saos.org.pl/judgments/553898) | Uzasadnienie
+- 2026-05-18 | SO | [VIII U 4152/25](https://www.saos.org.pl/judgments/550691) | Uzasadnienie
 - 2025-12-01 | SO | [VIII U 1344/24](https://www.saos.org.pl/judgments/542581) | Uzasadnienie
 - 2025-07-15 | SO | [VIII U 2111/24](https://www.saos.org.pl/judgments/535097) | Uzasadnienie
 - 2025-05-26 | SO | [VIII U 1605/24](https://www.saos.org.pl/judgments/534945) | Uzasadnienie
@@ -4009,7 +4107,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2019-02-26 | SO | [VIII Pa 192/18](https://www.saos.org.pl/judgments/380383) | Uzasadnienie
 - 2014-08-04 | SO | [VII Pa 176/14](https://www.saos.org.pl/judgments/56161) | Uzasadnienie
 
-## art. 62 (27)
+## art. 62 (28)
 
 - 2014-11-13 | SN | [I UK 117/14](https://www.saos.org.pl/judgments/167323) | Wyrok ★
 - 2024-02-07 | SO | [III AUa 1566/22](https://www.saos.org.pl/judgments/504785) | Wyrok
@@ -4037,6 +4135,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2013-01-15 | SO | [III AUa 652/12](https://www.saos.org.pl/judgments/11130) | Wyrok
 - 2013-01-09 | SO | [III AUa 633/12](https://www.saos.org.pl/judgments/7564) | Wyrok
 - 2013-05-17 | SO | [III AUa 1915/12](https://www.saos.org.pl/judgments/13001) | Postanowienie
+- 2026-09-25 | SO | [VIII U 518/26](https://www.saos.org.pl/judgments/553898) | Uzasadnienie
 - 2022-02-08 | SO | [VIII U 2664/21](https://www.saos.org.pl/judgments/458947) | Zarządzenie
 
 ## art. 62 § 1 (2)
@@ -4238,10 +4337,11 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2017-07-03 | SO | [III Ca 380/17](https://www.saos.org.pl/judgments/300434) | Uzasadnienie
 - 2014-04-28 | SO | [III Ca 1470/13](https://www.saos.org.pl/judgments/49000) | Uzasadnienie
 
-## art. 93 (3)
+## art. 93 (4)
 
 - 1994-11-08 | SN | [II URN 44/94](https://www.saos.org.pl/judgments/76699) | Wyrok ★
 - 1994-11-08 | SN | [II URN 41/94](https://www.saos.org.pl/judgments/76697) | Wyrok ★
+- 2025-12-09 | SO | [III AUa 954/25](https://www.saos.org.pl/judgments/548260) | Wyrok
 - 2020-09-09 | SO | [III AUa 458/20](https://www.saos.org.pl/judgments/421270) | Wyrok
 
 ## art. 98 (2)
@@ -4372,8 +4472,9 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2019-08-13 | SO | [III AUa 1001/18](https://www.saos.org.pl/judgments/394048) | Wyrok
 - 2012-08-09 | SO | [III AUa 834/12](https://www.saos.org.pl/judgments/1523) | Wyrok
 
-## art. 184 (5)
+## art. 184 (6)
 
+- 2026-02-11 | SO | [III AUa 987/25](https://www.saos.org.pl/judgments/549593) | Wyrok
 - 2018-07-10 | SO | [III AUa 1946/17](https://www.saos.org.pl/judgments/366758) | Wyrok
 - 2013-07-17 | SO | [III AUa 404/13](https://www.saos.org.pl/judgments/16248) | Wyrok
 - 2018-06-12 | SO | [VII U 548/18](https://www.saos.org.pl/judgments/360249) | Wyrok
@@ -4425,8 +4526,9 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 
 - 1997-02-25 | TK | [K 21/95](https://www.saos.org.pl/judgments/205752) | Wyrok ★
 
-## (ogólnie) (186)
+## (ogólnie) (190)
 
+- 2024-01-18 | SO | [III AUa 598/23](https://www.saos.org.pl/judgments/551340) | Wyrok
 - 2023-11-22 | SO | [III AUa 1026/23](https://www.saos.org.pl/judgments/504660) | Wyrok
 - 2023-07-28 | SO | [III AUa 292/23](https://www.saos.org.pl/judgments/504891) | Wyrok
 - 2023-02-28 | SO | [III AUa 708/21](https://www.saos.org.pl/judgments/486682) | Wyrok
@@ -4530,6 +4632,8 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2012-10-09 | SO | [III AUa 534/12](https://www.saos.org.pl/judgments/533708) | Wyrok
 - 2012-10-03 | SO | [I ACa 91/12](https://www.saos.org.pl/judgments/5865) | Wyrok
 - 2012-08-30 | SO | [I ACa 519/12](https://www.saos.org.pl/judgments/630) | Wyrok
+- 2024-11-18 | SO | [III AUa 1011/24](https://www.saos.org.pl/judgments/550339) | Uzasadnienie
+- 2026-08-03 | SO | [VII U 997/26](https://www.saos.org.pl/judgments/551783) | Wyrok
 - 2026-02-13 | SO | [VII U 1490/25](https://www.saos.org.pl/judgments/542905) | Wyrok
 - 2026-01-15 | SO | [VII U 1903/25](https://www.saos.org.pl/judgments/542027) | Wyrok
 - 2025-12-15 | SO | [VII U 1660/25](https://www.saos.org.pl/judgments/540815) | Wyrok
@@ -4586,6 +4690,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 1990 r. o ubezpieczeniu społ
 - 2013-06-25 | SO | [IV U 2611/12](https://www.saos.org.pl/judgments/30733) | Wyrok
 - 2019-11-14 | SO | [I Ns 319/16](https://www.saos.org.pl/judgments/397403) | Postanowienie
 - 2018-07-13 | SO | [I Ns 73/18](https://www.saos.org.pl/judgments/362617) | Postanowienie
+- 2026-03-17 | SO | [VIII U 2197/25](https://www.saos.org.pl/judgments/549432) | Uzasadnienie
 - 2023-11-21 | SO | [VIII U 2259/20](https://www.saos.org.pl/judgments/513689) | Uzasadnienie
 - 2023-06-07 | SO | [VIII U 2049/22](https://www.saos.org.pl/judgments/489787) | Uzasadnienie
 - 2023-03-13 | SO | [III Ca 2325/21](https://www.saos.org.pl/judgments/506210) | Uzasadnienie

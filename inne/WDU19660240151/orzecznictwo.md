@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji.*
 
-Łącznie: **415** orzeczeń
-(pominięto 276 orzeczeń sądów rejonowych)
+Łącznie: **426** orzeczeń
+(pominięto 280 orzeczeń sądów rejonowych)
 
 ## art. 1 (13)
 
@@ -113,8 +113,9 @@ Orzeczenia powołujące: *Ustawa z dnia 17 czerwca 1966 r. o postępowaniu egzek
 
 - 2013-10-24 | SO | [III AUa 1675/13](https://www.saos.org.pl/judgments/382003) | Wyrok
 
-## art. 15 (30)
+## art. 15 (31)
 
+- 2025-10-23 | SO | [III AUa 512/24](https://www.saos.org.pl/judgments/551510) | Wyrok
 - 2024-12-19 | SO | [III AUa 414/23](https://www.saos.org.pl/judgments/531130) | Wyrok
 - 2024-12-18 | SO | [III AUa 279/23](https://www.saos.org.pl/judgments/531376) | Wyrok
 - 2024-03-06 | SO | [II AKa 121/23](https://www.saos.org.pl/judgments/500457) | Wyrok
@@ -146,8 +147,9 @@ Orzeczenia powołujące: *Ustawa z dnia 17 czerwca 1966 r. o postępowaniu egzek
 - 2019-08-21 | SO | [XIII Ga 1537/18](https://www.saos.org.pl/judgments/391311) | Uzasadnienie
 - 2018-02-05 | SO | [II C 282/17](https://www.saos.org.pl/judgments/336127) | Uzasadnienie
 
-## art. 15 § 1 (23)
+## art. 15 § 1 (24)
 
+- 2025-10-23 | SO | [III AUa 512/24](https://www.saos.org.pl/judgments/551510) | Wyrok
 - 2024-12-19 | SO | [III AUa 414/23](https://www.saos.org.pl/judgments/531130) | Wyrok
 - 2024-12-18 | SO | [III AUa 279/23](https://www.saos.org.pl/judgments/531376) | Wyrok
 - 2024-03-06 | SO | [II AKa 121/23](https://www.saos.org.pl/judgments/500457) | Wyrok
@@ -212,8 +214,9 @@ Orzeczenia powołujące: *Ustawa z dnia 17 czerwca 1966 r. o postępowaniu egzek
 
 - 2018-12-06 | SO | [VIII U 1615/18](https://www.saos.org.pl/judgments/368453) | Uzasadnienie
 
-## art. 18 (9)
+## art. 18 (10)
 
+- 2026-06-17 | SO | [III AUa 1054/25](https://www.saos.org.pl/judgments/549401) | Wyrok
 - 2024-12-18 | SO | [III AUa 279/23](https://www.saos.org.pl/judgments/531376) | Wyrok
 - 2020-02-13 | SO | [III AUa 343/19](https://www.saos.org.pl/judgments/414822) | Wyrok
 - 2013-06-12 | SO | [III AUa 1568/12](https://www.saos.org.pl/judgments/15437) | Wyrok
@@ -315,7 +318,7 @@ Orzeczenia powołujące: *Ustawa z dnia 17 czerwca 1966 r. o postępowaniu egzek
 
 - 2014-09-17 | SO | [III AUa 2735/13](https://www.saos.org.pl/judgments/65354) | Wyrok
 
-## art. 26 (31)
+## art. 26 (32)
 
 - 2026-04-23 | SO | [III AUa 753/25](https://www.saos.org.pl/judgments/547775) | Wyrok
 - 2022-05-18 | SO | [III AUa 377/22](https://www.saos.org.pl/judgments/472282) | Wyrok
@@ -339,6 +342,7 @@ Orzeczenia powołujące: *Ustawa z dnia 17 czerwca 1966 r. o postępowaniu egzek
 - 2013-09-10 | SO | [II Ca 1722/13](https://www.saos.org.pl/judgments/37185) | Postanowienie
 - 2013-06-17 | SO | [I Cz 436/13](https://www.saos.org.pl/judgments/142045) | Postanowienie
 - 2013-04-19 | SO | [I Ca 64/13](https://www.saos.org.pl/judgments/138489) | Postanowienie
+- 2026-05-06 | SO | [VIII U 799/25](https://www.saos.org.pl/judgments/550699) | Uzasadnienie
 - 2025-12-12 | SO | [VIII U 1561/23](https://www.saos.org.pl/judgments/542660) | Uzasadnienie
 - 2024-10-09 | SO | [VIII U 429/23](https://www.saos.org.pl/judgments/524132) | Uzasadnienie
 - 2024-03-01 | SO | [III Ca 2586/22](https://www.saos.org.pl/judgments/529946) | Uzasadnienie
@@ -371,18 +375,19 @@ Orzeczenia powołujące: *Ustawa z dnia 17 czerwca 1966 r. o postępowaniu egzek
 
 - 2018-10-17 | SO | [I ACa 185/18](https://www.saos.org.pl/judgments/366936) | Wyrok
 
-## art. 26 § 5 (8)
+## art. 26 § 5 (9)
 
 - 2026-04-23 | SO | [III AUa 753/25](https://www.saos.org.pl/judgments/547775) | Wyrok
 - 2014-09-22 | SO | [III AUa 2679/13](https://www.saos.org.pl/judgments/65049) | Wyrok
 - 2013-06-12 | SO | [III AUa 1568/12](https://www.saos.org.pl/judgments/15437) | Wyrok
 - 2021-12-14 | SO | [III AUa 1251/20](https://www.saos.org.pl/judgments/520592) | Uzasadnienie
 - 2015-11-05 | SO | [VI Ga 265/15](https://www.saos.org.pl/judgments/187587) | Postanowienie
+- 2026-05-06 | SO | [VIII U 799/25](https://www.saos.org.pl/judgments/550699) | Uzasadnienie
 - 2025-12-12 | SO | [VIII U 1561/23](https://www.saos.org.pl/judgments/542660) | Uzasadnienie
 - 2024-10-09 | SO | [VIII U 429/23](https://www.saos.org.pl/judgments/524132) | Uzasadnienie
 - 2016-07-19 | SO | [III Ca 670/16](https://www.saos.org.pl/judgments/246993) | Uzasadnienie
 
-## art. 27 (22)
+## art. 27 (23)
 
 - 2006-07-27 | SN | [III CSK 57/06](https://www.saos.org.pl/judgments/164434) | Wyrok ★
 - 2024-12-18 | SO | [III AUa 279/23](https://www.saos.org.pl/judgments/531376) | Wyrok
@@ -402,17 +407,19 @@ Orzeczenia powołujące: *Ustawa z dnia 17 czerwca 1966 r. o postępowaniu egzek
 - 2013-09-10 | SO | [II Ca 1722/13](https://www.saos.org.pl/judgments/37185) | Postanowienie
 - 2013-06-17 | SO | [I Cz 436/13](https://www.saos.org.pl/judgments/142045) | Postanowienie
 - 2013-04-19 | SO | [I Ca 64/13](https://www.saos.org.pl/judgments/138489) | Postanowienie
+- 2026-01-22 | SO | [VIII U 1155/25](https://www.saos.org.pl/judgments/548557) | Uzasadnienie
 - 2024-02-09 | SO | [III Ca 1290/22](https://www.saos.org.pl/judgments/529742) | Uzasadnienie
 - 2024-01-29 | SO | [VIII U 1289/23](https://www.saos.org.pl/judgments/513204) | Uzasadnienie
 - 2022-06-02 | SO | [VIII U 121/22](https://www.saos.org.pl/judgments/471446) | Uzasadnienie
 - 2019-08-21 | SO | [XIII Ga 1537/18](https://www.saos.org.pl/judgments/391311) | Uzasadnienie
 
-## art. 27 § 1 (6)
+## art. 27 § 1 (7)
 
 - 2024-12-18 | SO | [III AUa 279/23](https://www.saos.org.pl/judgments/531376) | Wyrok
 - 2014-09-22 | SO | [III AUa 2679/13](https://www.saos.org.pl/judgments/65049) | Wyrok
 - 2014-02-18 | SO | [II Cz 2177/13](https://www.saos.org.pl/judgments/43121) | Postanowienie
 - 2013-06-17 | SO | [I Cz 436/13](https://www.saos.org.pl/judgments/142045) | Postanowienie
+- 2026-01-22 | SO | [VIII U 1155/25](https://www.saos.org.pl/judgments/548557) | Uzasadnienie
 - 2024-01-29 | SO | [VIII U 1289/23](https://www.saos.org.pl/judgments/513204) | Uzasadnienie
 - 2022-06-02 | SO | [VIII U 121/22](https://www.saos.org.pl/judgments/471446) | Uzasadnienie
 
@@ -695,8 +702,9 @@ Orzeczenia powołujące: *Ustawa z dnia 17 czerwca 1966 r. o postępowaniu egzek
 
 - 2014-09-22 | SO | [III AUa 2679/13](https://www.saos.org.pl/judgments/65049) | Wyrok
 
-## art. 59 (59)
+## art. 59 (61)
 
+- 2026-05-27 | SO | [III AUa 971/25](https://www.saos.org.pl/judgments/549053) | Wyrok
 - 2022-05-06 | SO | [I ACa 86/21](https://www.saos.org.pl/judgments/494662) | Wyrok
 - 2021-10-19 | SO | [III AUa 1703/19](https://www.saos.org.pl/judgments/475351) | Wyrok
 - 2021-03-31 | SO | [III AUa 380/19](https://www.saos.org.pl/judgments/462897) | Wyrok
@@ -731,6 +739,7 @@ Orzeczenia powołujące: *Ustawa z dnia 17 czerwca 1966 r. o postępowaniu egzek
 - 2012-12-11 | SO | [III AUa 418/12](https://www.saos.org.pl/judgments/2952) | Wyrok
 - 2012-10-18 | SO | [III AUa 1176/10](https://www.saos.org.pl/judgments/3101) | Wyrok
 - 2014-04-30 | SO | [III AUz 67/14](https://www.saos.org.pl/judgments/51448) | Postanowienie
+- 2026-06-26 | SO | [VII U 876/26](https://www.saos.org.pl/judgments/550665) | Wyrok
 - 2025-09-25 | SO | [VII U 1873/24](https://www.saos.org.pl/judgments/537136) | Wyrok
 - 2025-04-24 | SO | [VII U 145/23](https://www.saos.org.pl/judgments/528747) | Wyrok
 - 2023-11-15 | SO | [VII U 1589/21](https://www.saos.org.pl/judgments/512004) | Wyrok
@@ -978,8 +987,9 @@ Orzeczenia powołujące: *Ustawa z dnia 17 czerwca 1966 r. o postępowaniu egzek
 
 - 2018-05-21 | SO | [I ACa 571/17](https://www.saos.org.pl/judgments/345160) | Wyrok
 
-## art. 71 (8)
+## art. 71 (9)
 
+- 2026-01-21 | SO | [III AUa 802/25](https://www.saos.org.pl/judgments/552981) | Wyrok
 - 2021-03-31 | SO | [III AUa 380/19](https://www.saos.org.pl/judgments/462897) | Wyrok
 - 2019-07-12 | SO | [I ACa 532/18](https://www.saos.org.pl/judgments/435508) | Wyrok
 - 2019-05-22 | SO | [I ACa 531/18](https://www.saos.org.pl/judgments/429718) | Wyrok
@@ -989,8 +999,9 @@ Orzeczenia powołujące: *Ustawa z dnia 17 czerwca 1966 r. o postępowaniu egzek
 - 2024-04-16 | SO | [VIII U 502/23](https://www.saos.org.pl/judgments/513908) | Uzasadnienie
 - 2019-04-30 | SO | [III Ca 66/19](https://www.saos.org.pl/judgments/389959) | Uzasadnienie
 
-## art. 71 § 1 (1)
+## art. 71 § 1 (2)
 
+- 2026-01-21 | SO | [III AUa 802/25](https://www.saos.org.pl/judgments/552981) | Wyrok
 - 2024-04-16 | SO | [VIII U 502/23](https://www.saos.org.pl/judgments/513908) | Uzasadnienie
 
 ## art. 76 (1)
@@ -1186,14 +1197,25 @@ Orzeczenia powołujące: *Ustawa z dnia 17 czerwca 1966 r. o postępowaniu egzek
 
 - 2016-12-22 | SO | [I ACa 593/16](https://www.saos.org.pl/judgments/268922) | Wyrok
 
-## art. 104 (2)
+## art. 104 (4)
 
 - 2016-01-20 | SO | [VI ACa 1236/14](https://www.saos.org.pl/judgments/224647) | Wyrok
 - 2015-09-02 | SO | [I ACa 220/15](https://www.saos.org.pl/judgments/191805) | Wyrok
+- 2026-05-27 | SO | [II K 172/25](https://www.saos.org.pl/judgments/550843) | Wyrok
+- 2026-05-27 | SO | [II K 172/25](https://www.saos.org.pl/judgments/550844) | Uzasadnienie
+
+## art. 104 § 1 (2)
+
+- 2026-05-27 | SO | [II K 172/25](https://www.saos.org.pl/judgments/550843) | Wyrok
+- 2026-05-27 | SO | [II K 172/25](https://www.saos.org.pl/judgments/550844) | Uzasadnienie
 
 ## art. 104 § 2 (1)
 
 - 2015-09-02 | SO | [I ACa 220/15](https://www.saos.org.pl/judgments/191805) | Wyrok
+
+## art. 104 § 105 (1)
+
+- 2026-05-27 | SO | [II K 172/25](https://www.saos.org.pl/judgments/550844) | Uzasadnienie
 
 ## art. 105 (1)
 
@@ -1286,10 +1308,11 @@ Orzeczenia powołujące: *Ustawa z dnia 17 czerwca 1966 r. o postępowaniu egzek
 - 2021-11-03 | SO | [III AUa 1624/20](https://www.saos.org.pl/judgments/472758) | Wyrok
 - 2013-10-23 | SO | [I ACa 602/13](https://www.saos.org.pl/judgments/28402) | Wyrok
 
-## art. 116 (18)
+## art. 116 (19)
 
 - 2021-02-25 | SO | [III AUa 789/19](https://www.saos.org.pl/judgments/446902) | Wyrok
 - 2017-10-24 | SO | [III AUa 591/17](https://www.saos.org.pl/judgments/321297) | Wyrok
+- 2026-06-26 | SO | [VII U 876/26](https://www.saos.org.pl/judgments/550665) | Wyrok
 - 2025-09-25 | SO | [VII U 1873/24](https://www.saos.org.pl/judgments/537136) | Wyrok
 - 2025-04-24 | SO | [VII U 145/23](https://www.saos.org.pl/judgments/528747) | Wyrok
 - 2023-11-15 | SO | [VII U 1589/21](https://www.saos.org.pl/judgments/512004) | Wyrok
@@ -1307,9 +1330,10 @@ Orzeczenia powołujące: *Ustawa z dnia 17 czerwca 1966 r. o postępowaniu egzek
 - 2017-10-03 | SO | [VII U 278/15](https://www.saos.org.pl/judgments/320373) | Wyrok
 - 2025-09-22 | SO | [VIII U 2325/23](https://www.saos.org.pl/judgments/535101) | Uzasadnienie
 
-## art. 116 § 1 (9)
+## art. 116 § 1 (10)
 
 - 2017-10-24 | SO | [III AUa 591/17](https://www.saos.org.pl/judgments/321297) | Wyrok
+- 2026-06-26 | SO | [VII U 876/26](https://www.saos.org.pl/judgments/550665) | Wyrok
 - 2022-12-30 | SO | [VII U 4237/19](https://www.saos.org.pl/judgments/483751) | Wyrok
 - 2022-09-23 | SO | [VII U 454/16](https://www.saos.org.pl/judgments/477176) | Wyrok
 - 2019-11-13 | SO | [VII U 887/16](https://www.saos.org.pl/judgments/407865) | Wyrok
@@ -1496,8 +1520,10 @@ Orzeczenia powołujące: *Ustawa z dnia 17 czerwca 1966 r. o postępowaniu egzek
 
 - 2019-04-30 | SO | [III Ca 66/19](https://www.saos.org.pl/judgments/389959) | Uzasadnienie
 
-## (ogólnie) (114)
+## (ogólnie) (116)
 
+- 2026-08-21 | SO | [III AUa 259/26](https://www.saos.org.pl/judgments/551486) | Wyrok
+- 2023-12-06 | SO | [III AUa 434/23](https://www.saos.org.pl/judgments/557262) | Wyrok
 - 2022-12-20 | SO | [III AUa 361/22](https://www.saos.org.pl/judgments/519201) | Wyrok
 - 2022-12-14 | SO | [I ACa 757/21](https://www.saos.org.pl/judgments/494545) | Wyrok
 - 2022-11-17 | SO | [III AUa 159/22](https://www.saos.org.pl/judgments/492024) | Wyrok

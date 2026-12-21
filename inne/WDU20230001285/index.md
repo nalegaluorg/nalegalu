@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2023-04-14 |
 | Data wydania | 2023-07-06 |
-| Ostatnia zmiana | 2026-06-30 |
+| Ostatnia zmiana | 2026-10-08 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230001285) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/1285/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -42,7 +42,7 @@ source: pdf
 
 1. (uchylony)
 
-2. Przepisów ustawy nie stosuje się do banków, oddziałów banków zagranicznych oraz spółdzielczych kas oszczędnościowo-kredytowych.
+2. Przepisów ustawy nie stosuje się do banków, [oddziałów banków zagranicznych] <oddziałów z państw trzecich> oraz spółdzielczych kas oszczędnościowo-kredytowych.
 
 **Art. 3.** Użyte w ustawie określenia oznaczają:
 
@@ -373,7 +373,7 @@ source: pdf
 
 1. Działalność lombardowa jest działalnością regulowaną w rozumieniu ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236) i wymaga wpisu do rejestru przedsiębiorców wykonujących działalność lombardową, zwanego dalej „rejestrem”.
 
-2. Za dzień rozpoczęcia działalności przez przedsiębiorcę wykonującego działalność lombardową uważa się dzień dokonania wpisu do rejestru.
+2. Za dzień rozpoczęcia działalności przez przedsiębiorcę wykonującego działalność lombardową uważa się dzień dokonania wpisu do rejestru<, z wyjątkiem przypadku określonego w art. 39 ust. 6a>.
 
 **Art. 38.**
 
@@ -386,13 +386,14 @@ source: pdf
 - **3)** numer rejestrowy;
 - **4)** listę adresów lokali, w których będzie wykonywana działalność lombardowa;
 - **5)** numer w Krajowym Rejestrze Sądowym;
+- **5a)** datę rozpoczęcia działalności lombardowej – w przypadku jej rozpoczęcia zgodnie z art. 39 ust. 6a;
 - **6)** wzmiankę o wykreśleniu przedsiębiorcy z rejestru.
 
 3. Rejestr jest prowadzony w systemie teleinformatycznym i jest udostępniany na stronie internetowej Komisji Nadzoru Finansowego.
 
 **Art. 39.**
 
-1. Komisja Nadzoru Finansowego dokonuje wpisu do rejestru na wniosek przedsiębiorcy zamierzającego rozpocząć wykonywanie działalności lombardowej. Wniosek o wpis do rejestru jest składany wyłącznie za pośrednictwem systemu teleinformatycznego udostępnianego na stronie internetowej Komisji Nadzoru Finansowego.
+1. Komisja Nadzoru Finansowego dokonuje wpisu do rejestru na wniosek przedsiębiorcy zamierzającego rozpocząć wykonywanie działalności lombardowej. Wniosek o wpis do rejestru jest składany wyłącznie za pośrednictwem systemu teleinformatycznego udostępnianego na stronie internetowej Komisji Nadzoru Finansowego <, który zapewnia udostępnienie przedsiębiorcy informacji o dniu otrzymania przez Komisję Nadzoru Finansowego wniosku albo uzupełnionego wniosku złożonego przez tego przedsiębiorcę>.
 
 2. Wniosek, o którym mowa w ust. 1, zawiera:
 
@@ -409,11 +410,13 @@ source: pdf
 - **2)** informację uzyskaną z Krajowego Rejestru Karnego w zakresie skazania za przestępstwa, o których mowa w art. 36, dotyczącą każdego z członków zarządu, rady nadzorczej, komisji rewizyjnej lub prokurentów przedsiębiorcy wykonującego działalność lombardową lub ich oświadczenia o następującej treści: „Świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny oświadczam, że nie byłem skazany za przestępstwa, o których mowa w art. 36 ustawy z dnia 14 kwietnia 2023 r. o konsumenckiej pożyczce lombardowej.”; klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń;
 - **3)** dowód uiszczenia opłaty za wniosek o wpis do rejestru.
 
-4. Komisja Nadzoru Finansowego dokonuje wpisu do rejestru w terminie 14 dni od dnia otrzymania wniosku.
+4. Komisja Nadzoru Finansowego dokonuje wpisu do rejestru w terminie 14 dni od dnia otrzymania wniosku. <4a. W przypadku wezwania przedsiębiorcy do uzupełnienia wniosku o wpis do rejestru termin, o którym mowa w ust. 4, liczy się od dnia otrzymania uzupełnionego wniosku.>
 
 5. Wpis jest dokonany z chwilą zamieszczenia danych w rejestrze.
 
-6. Komisja Nadzoru Finansowego, dokonując wpisu do rejestru, nadaje przedsiębiorcy numer rejestrowy.
+6. Komisja Nadzoru Finansowego, dokonując wpisu do rejestru, nadaje przedsiębiorcy numer rejestrowy. <6a. Jeżeli w terminie określonym w ust. 4 Komisja Nadzoru Finansowego nie zamieści danych w rejestrze lub nie wyda decyzji, o której mowa w art. 40 ust. 1, za dzień rozpoczęcia działalności przez przedsiębiorcę wykonującego działalność lombardową uważa się dzień następujący po upływie 45 dni od dnia otrzymania przez Komisję Nadzoru Finansowego odpowiednio wniosku o wpis do rejestru albo uzupełnionego wniosku, chyba że najpóźniej w ostatnim dniu roboczym poprzedzającym dzień upływu tego terminu przedsiębiorca wycofa wniosek.
+
+6b. Komisja Nadzoru Finansowego niezwłocznie dokonuje wpisu do rejestru przedsiębiorcy, który rozpoczął działalność lombardową zgodnie z ust. 6a. Do dnia dokonania wpisu do rejestru uważa się, że przedsiębiorca od dnia określonego w ust. 6a wykonuje działalność lombardową na podstawie wpisu do rejestru.
 
 7. Komisja Nadzoru Finansowego przetwarza dane wpisane do rejestru oraz zapewnia bezpieczeństwo tych danych.
 

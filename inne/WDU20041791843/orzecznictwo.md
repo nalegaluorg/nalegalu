@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 17 czerwca 2004 r. o skardze na naruszenie prawa strony do rozpoznania sprawy w postępowaniu przygotowawczym prowadzonym lub nadzorowanym przez prokuratora i postępowaniu sądowym bez nieuzasadnionej zwłoki*
 
-Łącznie: **1435** orzeczeń
+Łącznie: **1436** orzeczeń
 (pominięto 554 orzeczeń sądów rejonowych)
 
 ## art. 1 (63)
@@ -1922,7 +1922,7 @@ Orzeczenia powołujące: *Ustawa z dnia 17 czerwca 2004 r. o skardze na naruszen
 - 2016-08-18 | SO | [II S 204/16](https://www.saos.org.pl/judgments/415527) | Postanowienie
 - 2016-01-29 | SO | [II S 257/15](https://www.saos.org.pl/judgments/417188) | Postanowienie
 
-## art. 15 (57)
+## art. 15 (58)
 
 - 2005-06-28 | SN | [III SPZP 1/05](https://www.saos.org.pl/judgments/83549) | Uchwała ★
 - 2005-01-19 | SN | [III SPP 115/04](https://www.saos.org.pl/judgments/83154) | Uchwała ★
@@ -1975,6 +1975,7 @@ Orzeczenia powołujące: *Ustawa z dnia 17 czerwca 2004 r. o skardze na naruszen
 - 2012-10-12 | SO | [I ACa 591/12](https://www.saos.org.pl/judgments/5851) | Wyrok
 - 2011-05-19 | SO | [I ACa 451/11](https://www.saos.org.pl/judgments/25335) | Wyrok
 - 2009-01-27 | SO | [I ACa 1316/08](https://www.saos.org.pl/judgments/20528) | Wyrok
+- 2026-05-25 | SO | [II S 29/26](https://www.saos.org.pl/judgments/553834) | Postanowienie
 - 2025-06-11 | SO | [II S 17/25](https://www.saos.org.pl/judgments/532759) | Postanowienie
 - 2021-11-10 | SO | [I C 986/18](https://www.saos.org.pl/judgments/483481) | Wyrok
 - 2014-08-27 | SO | [IV Ca 138/14](https://www.saos.org.pl/judgments/61527) | Wyrok

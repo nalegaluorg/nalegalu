@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 5 stycznia 2011 r. - Kodeks wyborczy*
 
-Łącznie: **265** orzeczeń
-(pominięto 238 orzeczeń sądów rejonowych)
+Łącznie: **269** orzeczeń
+(pominięto 240 orzeczeń sądów rejonowych)
 
 ## art. 1 (1)
 
@@ -754,7 +754,7 @@ Orzeczenia powołujące: *Ustawa z dnia 5 stycznia 2011 r. - Kodeks wyborczy*
 
 - 2012-07-18 | TK | [K 14/12](https://www.saos.org.pl/judgments/110913) | Wyrok ★
 
-## art. 111 (88)
+## art. 111 (92)
 
 - 2015-06-09 | SN | [III SW 23/15](https://www.saos.org.pl/judgments/245635) | Postanowienie
 - 2017-06-02 | SO | [I ACa 5/17](https://www.saos.org.pl/judgments/292620) | Wyrok
@@ -815,6 +815,9 @@ Orzeczenia powołujące: *Ustawa z dnia 5 stycznia 2011 r. - Kodeks wyborczy*
 - 2013-09-07 | SO | [I ACz 775/13](https://www.saos.org.pl/judgments/140281) | Postanowienie
 - 2012-10-11 | SO | [I ACz 1877/12](https://www.saos.org.pl/judgments/2887) | Postanowienie
 - 2012-09-06 | SO | [I ACz 1253/12](https://www.saos.org.pl/judgments/127) | Postanowienie
+- 2026-10-09 | SO | [I Ns 27/26](https://www.saos.org.pl/judgments/553786) | Postanowienie
+- 2026-10-07 | SO | [I Ns 25/26](https://www.saos.org.pl/judgments/553785) | Postanowienie
+- 2026-09-23 | SO | [I Ns 23/26](https://www.saos.org.pl/judgments/553784) | Postanowienie
 - 2024-04-03 | SO | [XIV Ns 63/24](https://www.saos.org.pl/judgments/514904) | Postanowienie
 - 2019-10-11 | SO | [I Ns 41/19](https://www.saos.org.pl/judgments/394674) | Postanowienie
 - 2019-10-11 | SO | [I Ns 40/19](https://www.saos.org.pl/judgments/394673) | Postanowienie
@@ -842,10 +845,11 @@ Orzeczenia powołujące: *Ustawa z dnia 5 stycznia 2011 r. - Kodeks wyborczy*
 - 2014-11-07 | SO | [I Ns 96/14](https://www.saos.org.pl/judgments/413869) | Postanowienie
 - 2014-11-07 | SO | [I Ns 95/14](https://www.saos.org.pl/judgments/413868) | Postanowienie
 - 2014-10-30 | SO | [I Ns 322/14](https://www.saos.org.pl/judgments/126315) | Postanowienie
+- 2026-09-17 | SO | [I Ns 21/26](https://www.saos.org.pl/judgments/553783) | Uzasadnienie
 - 2018-10-11 | SO | [I Ns 114/18](https://www.saos.org.pl/judgments/358881) | Uzasadnienie
 - 2014-11-15 | SO | [I Ns 102/14](https://www.saos.org.pl/judgments/413794) | Uzasadnienie
 
-## art. 111 § 1 (65)
+## art. 111 § 1 (67)
 
 - 2013-02-26 | TK | [Ts 5/12](https://www.saos.org.pl/judgments/160088) | Postanowienie ★
 - 2011-06-09 | SN | [III SW 4/11](https://www.saos.org.pl/judgments/95175) | Postanowienie ★
@@ -892,6 +896,7 @@ Orzeczenia powołujące: *Ustawa z dnia 5 stycznia 2011 r. - Kodeks wyborczy*
 - 2014-10-22 | SO | [I ACz 894/14](https://www.saos.org.pl/judgments/70956) | Postanowienie
 - 2014-10-14 | SO | [I ACz 862/14](https://www.saos.org.pl/judgments/67989) | Postanowienie
 - 2012-09-06 | SO | [I ACz 1253/12](https://www.saos.org.pl/judgments/127) | Postanowienie
+- 2026-09-23 | SO | [I Ns 23/26](https://www.saos.org.pl/judgments/553784) | Postanowienie
 - 2024-04-03 | SO | [XIV Ns 63/24](https://www.saos.org.pl/judgments/514904) | Postanowienie
 - 2019-10-11 | SO | [I Ns 41/19](https://www.saos.org.pl/judgments/394674) | Postanowienie
 - 2018-10-26 | SO | [I Ns 41/18](https://www.saos.org.pl/judgments/359517) | Postanowienie
@@ -911,6 +916,7 @@ Orzeczenia powołujące: *Ustawa z dnia 5 stycznia 2011 r. - Kodeks wyborczy*
 - 2014-11-07 | SO | [I Ns 96/14](https://www.saos.org.pl/judgments/413869) | Postanowienie
 - 2014-11-07 | SO | [I Ns 95/14](https://www.saos.org.pl/judgments/413868) | Postanowienie
 - 2014-10-30 | SO | [I Ns 322/14](https://www.saos.org.pl/judgments/126315) | Postanowienie
+- 2026-09-17 | SO | [I Ns 21/26](https://www.saos.org.pl/judgments/553783) | Uzasadnienie
 - 2018-10-11 | SO | [I Ns 114/18](https://www.saos.org.pl/judgments/358881) | Uzasadnienie
 
 ## art. 111 § 2 (13)

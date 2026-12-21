@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 23 lipca 2003 r. o zmianie ustawy o systemie ubezpieczeń społecznych oraz niektórych innych ustaw*
 
-Łącznie: **68** orzeczeń
+Łącznie: **69** orzeczeń
 (pominięto 6 orzeczeń sądów rejonowych)
 
 ## art. 1 (5)
@@ -65,7 +65,7 @@ Orzeczenia powołujące: *Ustawa z dnia 23 lipca 2003 r. o zmianie ustawy o syst
 
 - 2009-11-05 | SN | [II UK 102/09](https://www.saos.org.pl/judgments/165110) | Wyrok ★
 
-## (ogólnie) (47)
+## (ogólnie) (48)
 
 - 2025-01-28 | SO | [III AUa 896/23](https://www.saos.org.pl/judgments/539093) | Wyrok
 - 2025-01-22 | SO | [III AUa 99/24](https://www.saos.org.pl/judgments/539095) | Wyrok
@@ -106,6 +106,7 @@ Orzeczenia powołujące: *Ustawa z dnia 23 lipca 2003 r. o zmianie ustawy o syst
 - 2021-04-19 | SO | [VII U 64/21](https://www.saos.org.pl/judgments/448274) | Wyrok
 - 2020-07-28 | SO | [VII U 4729/19](https://www.saos.org.pl/judgments/448516) | Wyrok
 - 2020-02-19 | SO | [VII U 4606/19](https://www.saos.org.pl/judgments/409504) | Wyrok
+- 2026-06-23 | SO | [VIII U 3291/25](https://www.saos.org.pl/judgments/550833) | Uzasadnienie
 - 2025-06-04 | SO | [VIII U 572/25](https://www.saos.org.pl/judgments/535450) | Uzasadnienie
 - 2025-05-20 | SO | [VIII U 2935/24](https://www.saos.org.pl/judgments/535432) | Uzasadnienie
 - 2022-10-12 | SO | [VIII U 1137/20](https://www.saos.org.pl/judgments/476452) | Uzasadnienie

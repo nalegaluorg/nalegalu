@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2002-08-29 |
 | Data wydania | 2002-09-25 |
-| Ostatnia zmiana | 2026-03-25 |
+| Ostatnia zmiana | 2026-11-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20021561301) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2002/1301/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -37,7 +37,7 @@ source: pdf
 
 1a. Przez zewnętrzne zagrożenie państwa, o którym mowa w ust. 1, rozumie się celowe działania, godzące w niepodległość, niepodzielność terytorium, ważny interes gospodarczy Rzeczypospolitej Polskiej lub zmierzające do uniemożliwienia albo poważnego zakłócenia normalnego funkcjonowania państwa, podejmowane przez zewnętrzne w stosunku do niej podmioty.
 
-1b. Przez cyberprzestrzeń, o której mowa w ust. 1, rozumie się przestrzeń przetwarzania i wymiany informacji tworzoną przez systemy teleinformatyczne, określone w art. 3 pkt 3 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2024 r. poz. 1557 i 1717), wraz z powiązaniami pomiędzy nimi oraz relacjami z użytkownikami.
+1b. Przez cyberprzestrzeń, o której mowa w ust. 1, rozumie się przestrzeń przetwarzania i wymiany informacji tworzoną przez systemy teleinformatyczne, określone w art. 3 pkt 3 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2026 r. poz. 1241), wraz z powiązaniami pomiędzy nimi oraz relacjami z użytkownikami.
 
 2. We wniosku, o którym mowa w ust. 1, Rada Ministrów określa przyczyny i obszar, na którym ma być wprowadzony stan wojenny, a także odpowiednie do stopnia i charakteru zagrożenia, w zakresie dopuszczonym niniejszą ustawą, rodzaje ograniczeń wolności i praw człowieka i obywatela.
 
@@ -110,7 +110,7 @@ source: pdf
 - **6)** współdziała z ministrem właściwym do spraw wewnętrznych w zakresie świadczeń, o których mowa w pkt 3;
 - **7)** koordynuje realizację zadań państwa-gospodarza wynikających z umów międzynarodowych.
 
-**Art. 12a.** W celu zabezpieczenia realizacji przewidzianych w art. 26 ust. 1a i 3, art. 41 pkt 6, 9 i 9l, art. 41a ust. 2, art. 44, art. 51, art. 52, art. 52f ustawy z dnia 5 lipca 2018 r. o krajowym systemie cyberbezpieczeństwa (Dz. U. z 2026 r. poz. 20 i 252) zadań CSIRT MON oraz zadań Ministra Obrony Narodowej, Minister Obrony Narodowej, w drodze decyzji niepodlegającej ogłoszeniu, wydzieli z Dowództwa Komponentu Wojsk Obrony Cyberprzestrzeni oraz z jednostek podporządkowanych Dowódcy Komponentu Wojsk Obrony Cyberprzestrzeni zespoły specjalistów oraz zasoby materiałowe i sprzętowe, które będą podlegać Ministrowi Obrony Narodowej w przypadku mianowania Naczelnego Dowódcy Sił Zbrojnych i przejęcia przez niego dowodzenia Siłami Zbrojnymi.
+**Art. 12a.** W celu zabezpieczenia realizacji przewidzianych w art. 26 ust. 1a i 3, art. 41 pkt 6, 9 i 9l, art. 41a ust. 2, art. 44, art. 51, art. 52, art. 52f ustawy z dnia 5 lipca 2018 r. o krajowym systemie cyberbezpieczeństwa (Dz. U. z 2026 r. poz. 20, 252, 815, 1003 i 1206) zadań CSIRT MON oraz zadań Ministra Obrony Narodowej, Minister Obrony Narodowej, w drodze decyzji niepodlegającej ogłoszeniu, wydzieli z Dowództwa Komponentu Wojsk Obrony Cyberprzestrzeni oraz z jednostek podporządkowanych Dowódcy Komponentu Wojsk Obrony Cyberprzestrzeni zespoły specjalistów oraz zasoby materiałowe i sprzętowe, które będą podlegać Ministrowi Obrony Narodowej w przypadku mianowania Naczelnego Dowódcy Sił Zbrojnych i przejęcia przez niego dowodzenia Siłami Zbrojnymi.
 
 **Art. 13.**
 
@@ -131,7 +131,7 @@ source: pdf
 
 **Art. 13a.** W czasie stanu wojennego starosta (prezydent miasta na prawach powiatu) kieruje realizacją zadań obrony cywilnej na terenie powiatu.
 
-**Art. 13b.** W przypadku gdy na starostę (prezydenta miasta na prawach powiatu) zostały nałożone obowiązki wyłączające jego ochronę wynikającą z art. 65 ust. 1 Protokołu dodatkowego do Konwencji Genewskich z 12 sierpnia 1949 r. dotyczącego ochrony ofiar międzynarodowych konfliktów zbrojnych (Protokół I), sporządzonego w Genewie dnia 8 czerwca 1977 r. bądź z innych przyczyn nie może on realizować zadań obrony cywilnej, do realizacji tych zadań starosta upoważnia komendanta powiatowego Państwowej Straży Pożarnej.
+**Art. 13b.** W przypadku gdy na starostę (prezydenta miasta na prawach powiatu) zostały nałożone obowiązki wyłącza-jące jego ochronę wynikającą z art. 65 ust. 1 Protokołu dodatkowego do Konwencji Genewskich z 12 sierpnia 1949 r. dotyczącego ochrony ofiar międzynarodowych konfliktów zbrojnych (Protokół I), sporządzonego w Genewie dnia 8 czerwca 1977 r. bądź z innych przyczyn nie może on realizować zadań obrony cywilnej, do realizacji tych zadań starosta upoważnia komendanta powiatowego Państwowej Straży Pożarnej.
 
 **Art. 13c.** W czasie stanu wojennego wójt (burmistrz, prezydent miasta) kieruje realizacją zadań obrony cywilnej na terenie gminy.
 
@@ -203,7 +203,7 @@ source: pdf
 
 5. Zatrzymane publikacje, przesyłki pocztowe i kurierskie oraz korespondencję telekomunikacyjną, których treść lub zawartość pochodzi z przestępstwa, była przeznaczona do popełnienia przestępstwa albo została objęta zakazem posiadania, organ cenzury i kontroli przekazuje niezwłocznie, a najpóźniej bezpośrednio po zniesieniu stanu wojennego, organom właściwym do prowadzenia postępowania karnego lub orzeczenia przepadku rzeczy.
 
-6. Decyzje organów cenzury i kontroli są ostateczne i mogą być zaskarżone bezpośrednio do sądu administracyjnego. Przepisu art. 52 ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2024 r. poz. 935 i 1685) nie stosuje się.
+6. Decyzje organów cenzury i kontroli są ostateczne i mogą być zaskarżone bezpośrednio do sądu administracyjnego. Przepisu art. 52 ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2026 r. poz. 143 i 846) nie stosuje się.
 
 7. Cenzura prewencyjna nie obejmuje należących do kościołów i innych związków wyznaniowych środków społecznego przekazu stanowiących źródła informacji na temat religii i służących wypełnianiu funkcji religijnych.
 
@@ -283,7 +283,7 @@ source: pdf
 2. Organem administracji rządowej właściwym do powołania i odwołania zarządcy komisarycznego jest:
 
 - **1)** dla przedsiębiorstw państwowych – organ założycielski;
-- **2)** dla spółek handlowych, w których Skarb Państwa posiada co najmniej 50 % akcji lub udziałów – minister wykonujący prawa z tytułu posiadania akcji lub udziałów należących do Skarbu Państwa, z zastrzeżeniem pkt 4;
+- **2)** dla spółek handlowych, w których Skarb Państwa posiada co najmniej 50 % akcji lub udziałów – minister wykonujący prawa z tytułu posiadania akcji lub udziałów należących do Skarbu Państwa, z zastrzeżeniem pkt 4 ;
 - **3)** dla pozostałych spółek – właściwy terytorialnie wojewoda, z zastrzeżeniem pkt 4.
 - **4)** (uchylony)
 

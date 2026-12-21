@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1990-10-12 |
 | Data wydania | 1990-11-19 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-12-08 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19900780462) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1990/462/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -465,7 +465,7 @@ source: pdf
 - **8)** określonych w art. 232, art. 233 § 1, 1a, 4 i 6, art. 234, art. 235, art. 236 § 1 i art. 239 § 1 Kodeksu karnego, jeżeli dotyczą przestępstw, o których mowa w pkt 1–7,
 - **9)** o których mowa w pkt 1–8 lub, o których mowa w art. 45 § 2 Kodeksu karnego albo art. 33 § 2 Kodeksu karnego skarbowego – w celu ujawnienia mienia zagrożonego przepadkiem w związku z tymi przestępstwami – gdy inne środki okazały się bezskuteczne albo będą nieprzydatne, sąd, na pisemny wniosek Komendanta Głównego Straży Granicznej lub Komendanta BSWSG, po uzyskaniu pisemnej zgody Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego, albo na pisemny wniosek komendanta oddziału Straży Granicznej, po uzyskaniu pisemnej zgody właściwego prokuratora okręgowego, może, w drodze postanowienia, zarządzić kontrolę operacyjną.
 
-1a. Wniosek, o którym mowa w ust. 1, przedstawia się wraz z materiałami uzasadniającymi potrzebę zastosowania kontroli operacyjnej.
+1a. Wniosek, o którym mowa w ust. 1, przedstawia się wraz z materiałami uzasadniającymi potrzebę zastosowania kontroli operacyjnej. Na żądanie właściwego prokuratora, o którym mowa w ust. 1, lub sądu organ Straży Granicznej załącza do wniosku, w całości albo we wskazanym przez prokuratora lub sąd zakresie, dalsze materiały zgromadzone przed złożeniem wniosku.
 
 2. Pisemną zgodę komendantowi oddziału Straży Granicznej, o którym mowa w ust. 1, wydaje prokurator okręgowy właściwy ze względu na siedzibę tego komendanta.
 
@@ -508,7 +508,7 @@ source: pdf
 
 10b. Wnioski, postanowienia, pisemne zgody i zarządzenia, o których mowa w ust. 1, 4, 9 i 10, w odniesieniu do spraw realizowanych przez BSWSG, Komendant BSWSG przekazuje do wiadomości Inspektorowi Nadzoru Wewnętrznego.
 
-11. Do wniosków, o których mowa w ust. 4, 9 i 10, stosuje się odpowiednio ust. 1a i 8. Sąd przed wydaniem postanowienia, o którym mowa w ust. 1, 4, 9 lub 10, zapoznaje się z materiałami uzasadniającymi wniosek, w szczególności zgromadzonymi podczas stosowania kontroli operacyjnej zarządzonej w tej sprawie.
+11. Do wniosków, o których mowa w ust. 4, 9 i 10, stosuje się odpowiednio ust. 1a i 8. Sąd przed wydaniem postanowienia, o którym mowa w ust. 1, 4, 9 lub 10, zapoznaje się z materiałami uzasadniającymi wniosek, w szczególności zgromadzonymi podczas stosowania kontroli operacyjnej zarządzonej w tej sprawie. Postanowienie, o którym mowa w ust. 1, 4, 9 i 10, sąd uzasadnia.
 
 12. Wnioski, o których mowa w ust. 1, 4, 9 i 10, sąd okręgowy rozpoznaje na posiedzeniu, jednoosobowo, przy czym czynności sądu związane z rozpoznaniem tych wniosków są wykonywane w warunkach przewidzianych dla przekazywania, przechowywania i udostępniania informacji niejawnych oraz z odpowiednim zastosowaniem przepisów wydanych na podstawie art. 181 § 2 Kodeksu postępowania karnego. W posiedzeniu sądu może wziąć udział wyłącznie prokurator i przedstawiciel organu Straży Granicznej wnioskującego o zarządzenie kontroli operacyjnej.
 
@@ -518,7 +518,9 @@ source: pdf
 
 14. Kontrola operacyjna powinna być zakończona niezwłocznie po ustaniu przyczyn jej zarządzenia, najpóźniej jednak z upływem okresu, na który została wprowadzona.
 
-15. Organ Straży Granicznej, o którym mowa w ust. 1, informuje właściwego prokuratora o wynikach kontroli operacyjnej po jej zakończeniu, a na jego żądanie również o przebiegu tej kontroli.
+15. Organ Straży Granicznej, o którym mowa w ust. 1, informuje sąd oraz właściwego prokuratora, o którym mowa w ust. 1, o wynikach kontroli operacyjnej po jej zakończeniu, a na ich żądanie informuje również o przebiegu tej kontroli w trakcie jej trwania, przedstawiając zgromadzone podczas jej stosowania materiały.
+
+15a. Sąd okręgowy oraz właściwy prokurator, o którym mowa w ust. 1, w ramach nadzoru nad stosowaniem kontroli operacyjnej mogą w każdym czasie, biorąc pod uwagę przesłanki, o których mowa w ust. 8 pkt 3 i 5, wydać postanowienie o zakończeniu kontroli operacyjnej. Sąd i prokurator uzasadniają postanowienie. Na postanowienie sądu właściwemu prokuratorowi, o którym mowa w ust. 1, oraz organowi Straży Granicznej, który stosował kontrolę operacyjną, przysługuje zażalenie. Do zażalenia stosuje się odpowiednio przepisy Kodeksu postępowania karnego.
 
 16. W przypadku uzyskania dowodów pozwalających na wszczęcie postępowania karnego lub mających znaczenie dla toczącego się postępowania karnego Komendant Główny Straży Granicznej, Komendant BSWSG lub komendant oddziału Straży Granicznej przekazuje prokuratorowi, o którym mowa w ust. 1, wszystkie materiały zgromadzone podczas stosowania kontroli operacyjnej. W postępowaniu przed sądem, w odniesieniu do tych materiałów, stosuje się odpowiednio art. 393 § 1 zdanie pierwsze Kodeksu postępowania karnego.
 
@@ -536,7 +538,7 @@ source: pdf
 
 16i. Na postanowienie sądu w przedmiocie dopuszczenia do wykorzystania w postępowaniu karnym materiałów, o których mowa w ust. 16g pkt 2, prokuratorowi przysługuje zażalenie. Do zażalenia stosuje się odpowiednio przepisy Kodeksu postępowania karnego.
 
-16j. Organ Straży Granicznej jest obowiązany do wykonania zarządzenia sądu o zniszczeniu materiałów, o którym mowa w ust. 16h, oraz niezwłocznego, komisyjnego i protokolarnego zniszczenia materiałów, których wykorzystanie w postępowaniu karnym jest niedopuszczalne. Organ Straży Granicznej niezwłocznie informuje prokuratora, o którym mowa w ust. 16g, o zniszczeniu tych materiałów.
+16j. Organ Straży Granicznej jest obowiązany do wykonania zarządzenia sądu o zniszczeniu materiałów, o którym mowa w ust. 16h, oraz komisyjnego i protokolarnego zniszczenia materiałów, których wykorzystanie w postępowaniu karnym jest niedopuszczalne. Zniszczenia materiałów dokonuje się w ciągu 3 miesięcy od dnia otrzymania zarządzenia sądu. W szczególnie uzasadnionych przypadkach organ Straży Granicznej może ten termin przedłużyć o kolejne 3 miesiące. Organ Straży Granicznej niezwłocznie informuje sąd, o którym mowa w ust. 16h, oraz prokuratora, o którym mowa w ust. 16g, o zniszczeniu tych materiałów.
 
 17. Osobie, w stosunku do której była stosowana kontrola operacyjna, nie udostępnia się materiałów zgromadzonych podczas tej kontroli. Przepis nie narusza uprawnień wynikających z art. 321 Kodeksu postępowania karnego.
 
@@ -544,14 +546,13 @@ source: pdf
 
 18. Organ Straży Granicznej, który wnioskował o zarządzenie kontroli operacyjnej, dokonuje niezwłocznie po zakończeniu kontroli protokolarnego, komisyjnego zniszczenia zgromadzonych podczas stosowania kontroli operacyjnej materiałów niezawierających dowodów pozwalających na wszczęcie postępowania karnego lub niemających znaczenia dla toczącego się postępowania karnego.
 
-18a. O wydaniu i wykonaniu zarządzenia dotyczącego zniszczenia materiałów, o których mowa w ust. 18, organ Straży Granicznej jest obowiązany do niezwłocznego poinformowania prokuratora, o którym mowa w ust. 1.
+18a. O wydaniu i wykonaniu zarządzenia dotyczącego zniszczenia materiałów, o których mowa w ust. 18, organ Straży Granicznej niezwłocznie, niepóźniej jednak niż w terminie 14 dni od dnia wykonania zarządzenia, informuje sąd oraz właściwego prokuratora, o którym mowa w ust. 1.
 
-19. Na postanowienia sądu, o których mowa w:
+19. Na postanowienia sądu, o których mowa w ust. 1, 4, 9 i 10, właściwemu prokuratorowi, o którym mowa w ust. 1, oraz organowi Straży Granicznej, który złożył wniosek o wydanie tego postanowienia, przysługuje zażalenie. Do zażalenia stosuje się odpowiednio przepisy Kodeksu postępowania karnego.
 
-- **1)** ust. 1, 4, 9 i 10 – przysługuje zażalenie organowi Straży Granicznej, który złożył wniosek o wydanie tego postanowienia;
-- **2)** ust. 4 i 16c – przysługuje zażalenie właściwemu prokuratorowi, o którym mowa w ust. 1. Do zażalenia stosuje się odpowiednio przepisy Kodeksu postępowania karnego.
+20. Minister właściwy do spraw wewnętrznych, w porozumieniu z Ministrem Sprawiedliwości, ministrem właściwym do spraw łączności oraz ministrem właściwym do spraw informatyzacji, określi, w drodze rozporządzenia, sposób sporządzania dokumentacji w związku z zarządzeniem kontroli operacyjnej, dokumentowania kontroli operacyjnej, przechowywania i przekazywania wniosków i zarządzeń, a także przechowywania, przekazywania oraz przetwarzania, kopiowania i niszczenia materiałów uzyskanych podczas tej kontroli, zakres danych gromadzonych w rejestrach, o których mowa w ust. 17a, oraz wzory stosowanych druków i rejestrów, mając na względzie potrzebę zapewnienia niejawnego charakteru podejmowanych czynności i uzyskanych materiałów.
 
-20. Minister właściwy do spraw wewnętrznych, w porozumieniu z Ministrem Sprawiedliwości, ministrem właściwym do spraw łączności oraz ministrem właściwym do spraw informatyzacji, określi, w drodze rozporządzenia, sposób dokumentowania kontroli operacyjnej oraz przechowywania i przekazywania wniosków i zarządzeń, a także przechowywania, przekazywania oraz przetwarzania i niszczenia materiałów uzyskanych podczas stosowania tej kontroli, uwzględniając potrzebę zapewnienia niejawnego charakteru podejmowanych czynności i uzyskanych materiałów oraz wzory stosowanych druków i rejestrów.
+21. Minister właściwy do spraw wewnętrznych przedstawia corocznie Sejmowi i Senatowi informację o działalności określonej w ust. 1–19, w tym informacje i dane, o których mowa w art. 10c ust. 1. Informacja powinna być przedstawiona Sejmowi i Senatowi do dnia 30 czerwca roku następnego po roku nią objętym.
 
 **Art. 9f.**
 
@@ -1321,9 +1322,293 @@ source: pdf
 
 3. Minister Obrony Narodowej określi, w drodze zarządzenia niepodlegającego ogłoszeniu, sposób realizacji przez okręty wojenne Marynarki Wojennej uprawnień wynikających z ratyfikowanych przez Rzeczpospolitą Polską umów międzynarodowych i międzynarodowego prawa zwyczajowego.
 
+**Art. 20a.**
+
+1. W ramach Straży Granicznej funkcjonuje Lotnictwo Straży Granicznej, w skład którego wchodzą personel lotniczy, personel pokładowy i statki powietrzne Lotnictwa Straży Granicznej, pozostające w strukturach jednostek organizacyjnych Straży Granicznej oraz komórek organizacyjnych Komendy Głównej Straży Granicznej.
+
+2. Lotnictwo Straży Granicznej może być wykorzystywane do realizacji ustawowych zadań Straży Granicznej, szkoleń przeprowadzanych w celu utrzymania gotowości operacyjnej tego lotnictwa oraz innych zadań wynikających z przepisów, w tym przepisów prawa Unii Europejskiej oraz umów i porozumień międzynarodowych, obejmujących w szczególności:
+
+- **1)** współpracę z innymi podmiotami realizującymi zadania w zakresie zapewnienia bezpieczeństwa i porządku publicznego oraz bezpieczeństwa państwa;
+- **2)** udział w działaniach związanych z reagowaniem w przypadku wystąpienia sytuacji kryzysowych, w tym zdarzeń o charakterze terrorystycznym;
+- **3)** wykonywanie działań na rzecz innych organów, instytucji i służb w celu ochrony porządku publicznego, ratowania życia lub zdrowia, zapobiegania i likwidacji skutków zagrożeń dla mienia w znacznych rozmiarach i środowiska naturalnego, prowadzenia akcji ratowniczych w czasie pożarów, klęsk żywiołowych lub likwidacji miejscowych zagrożeń, a także ćwiczeń lub szkoleń organizowanych w tym celu;
+- **4)** współpracę z Europejską Agencją Straży Granicznej i Przybrzeżnej (Frontex) w zakresie wykonywania wspólnych operacji, w szczególności poza granicami Rzeczypospolitej Polskiej;
+- **5)** współpracę z właściwymi władzami lotniczymi oraz innymi organami, służbami lub instytucjami państwowymi realizującymi zadania w zakresie lotnictwa;
+- **6)** udział w pracach Komisji Badania Wypadków Lotniczych Lotnictwa Państwowego;
+- **7)** prowadzenie badań incydentów lotniczych Lotnictwa Straży Granicznej, od badania których odstąpiła Komisja Badania Wypadków Lotniczych Lotnictwa Państwowego.
+
+3. W ramach Lotnictwa Straży Granicznej właściwa komórka organizacyjna Komendy Głównej Straży Granicznej lub właściwa jednostka organizacyjna Straży Granicznej zapewnia obsługę i gotowość operacyjną statków powietrznych Lotnictwa Straży Granicznej.
+
+4. Zadania, o których mowa w ust. 2 i 3, mogą być wykonywane również poza granicami Rzeczypospolitej Polskiej.
+
+5. W przypadku podjęcia decyzji, o której mowa w art. 2 ust. 6 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2018/1139 z dnia 4 lipca 2018 r. w sprawie wspólnych zasad w dziedzinie lotnictwa cywilnego i utworzenia Agencji Unii Europejskiej ds. Bezpieczeństwa Lotniczego oraz zmieniającego rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 2111/2005, (WE) nr 1008/2008, (UE) nr 996/2010, (UE) nr 376/2014 i dyrektywy Parlamentu Europejskiego i Rady 2014/30/UE i 2014/53/UE, a także uchylającego rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 552/2004 i (WE) nr 216/2008 i rozporządzenie Rady (EWG) nr 3922/91 (Dz. Urz. UE L 212 z 22.08.2018, str. 1, z późn. zm. ), w zakresie określonym tą decyzją do Lotnictwa Straży Granicznej stosuje się przepisy tego rozporządzenia.
+
+6. Decyzję, o której mowa w art. 2 ust. 6 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2018/1139 z dnia 4 lipca 2018 r. w sprawie wspólnych zasad w dziedzinie lotnictwa cywilnego i utworzenia Agencji Unii Europejskiej ds. Bezpieczeństwa Lotniczego oraz zmieniającego rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 2111/2005, (WE) nr 1008/2008, (UE) nr 996/2010, (UE) nr 376/2014 i dyrektywy Parlamentu Europejskiego i Rady 2014/30/UE i 2014/53/UE, a także uchylającego rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 552/2004 i (WE) nr 216/2008 i rozporządzenie Rady (EWG) nr 3922/91, w odniesieniu do Lotnictwa Straży Granicznej podejmuje Komendant Główny Straży Granicznej w porozumieniu z Prezesem Urzędu Lotnictwa Cywilnego. O podjęciu tej decyzji Prezes Urzędu Lotnictwa Cywilnego powiadamia Komisję Europejską i Agencję Unii Europejskiej ds. Bezpieczeństwa Lotniczego.
+
+**Art. 20b.**
+
+1. Do wykonywania lotów w zakresie sterowania statkiem powietrznym Lotnictwa Straży Granicznej oraz jego obsługi technicznej w Lotnictwie Straży Granicznej są uprawnieni członkowie personelu lotniczego Lotnictwa Straży Granicznej oraz funkcjonariusze i pracownicy Straży Granicznej uczestniczący w szkoleniu lotniczym.
+
+2. Do wykonywania lotów w zakresie obsługi określonych urządzeń i systemów pokładowych w Lotnictwie Straży Granicznej niezwiązanej ze sterowaniem statkiem powietrznym Lotnictwa Straży Granicznej są uprawnieni członkowie personelu pokładowego Lotnictwa Straży Granicznej oraz funkcjonariusze i pracownicy Straży Granicznej uczestniczący w szkoleniu lotniczym.
+
+3. Członkiem personelu lotniczego Lotnictwa Straży Granicznej jest funkcjonariusz lub pracownik Straży Granicznej, który posiada ważną licencję wydaną przez Komendanta Głównego Straży Granicznej, zwaną dalej „licencją Lotnictwa Straży Granicznej”, wraz z ważnymi odpowiednimi uprawnieniami wpisanymi do tej licencji i jest wpisany do wykazu personelu lotniczego Lotnictwa Straży Granicznej.
+
+4. Członkiem personelu pokładowego Lotnictwa Straży Granicznej jest funkcjonariusz lub pracownik Straży Granicznej, który posiada odpowiednie kwalifikacje do obsługi określonych urządzeń i systemów pokładowych w Lotnictwie Straży Granicznej w trakcie wykonywania lotów oraz ważne wymagane uprawnienia, wpisany do wykazu personelu pokładowego Lotnictwa Straży Granicznej ze wskazaniem tych uprawnień i okresu ich ważności, a także spełnia wymagania w zakresie braku przeciwwskazań zdrowotnych do wykonywania przez niego funkcji członka personelu pokładowego Lotnictwa Straży Granicznej potwierdzone orzeczeniem lotniczo-lekarskim.
+
+5. Licencja Lotnictwa Straży Granicznej jest świadectwem stwierdzającym posiadanie określonych kwalifikacji oraz dokumentem upoważniającym do wykonywania określonych czynności lotniczych wyłącznie w Lotnictwie Straży Granicznej.
+
+6. Komendant Główny Straży Granicznej wydaje licencję Lotnictwa Straży Granicznej dla specjalności lotniczej:
+
+- **1)** pilot Lotnictwa Straży Granicznej;
+- **2)** mechanik pokładowy Lotnictwa Straży Granicznej;
+- **3)** mechanik lotniczy Lotnictwa Straży Granicznej.
+
+7. Licencję Lotnictwa Straży Granicznej wydaje się odrębnie dla każdego rodzaju specjalności lotniczej członków personelu lotniczego Lotnictwa Straży Granicznej.
+
+8. Licencję Lotnictwa Straży Granicznej może uzyskać funkcjonariusz lub pracownik Straży Granicznej, który łącznie spełnia następujące warunki:
+
+- **1)** posiada co najmniej ukończone specjalistyczne szkolenie o kierunku lotniczym oraz wykształcenie średnie lub średnie branżowe;
+- **2)** spełnia wymagania w zakresie sprawności psychicznej i fizycznej potwierdzone orzeczeniem o braku przeciwwskazań zdrowotnych do wykonywania funkcji członka personelu lotniczego Lotnictwa Straży Granicznej dla danej specjalności lotniczej;
+- **3)** ukończył oraz zaliczył szkolenie lotnicze w określonej specjalności lotniczej;
+- **4)** uzyskał pozytywny wynik egzaminu lotniczego, o którym mowa w art. 20c ust. 1.
+
+9. Przy wydawaniu licencji Lotnictwa Straży Granicznej dla poszczególnych specjalności lotniczych Komendant Główny Straży Granicznej może uznać kwalifikacje i uprawnienia nabyte w lotnictwie państwowym lub lotnictwie cywilnym.
+
+10. W przypadku, o którym mowa w ust. 9, uznanie kwalifikacji lub uprawnień nabytych w lotnictwie państwowym lub lotnictwie cywilnym jest dokonywane na podstawie dokumentów potwierdzających uzyskanie kwalifikacji lub uprawnień w lotnictwie państwowym lub lotnictwie cywilnym, wydanych przez właściwe w danym zakresie jednostki organizacyjne lotnictwa państwowego albo uprawnione organy lotnictwa cywilnego, po złożeniu z wynikiem pozytywnym egzaminu lotniczego, o którym mowa w art. 20c ust. 1.
+
+11. Jeżeli dla uznania kwalifikacji lub uprawnień nabytych w lotnictwie państwowym lub lotnictwie cywilnym w celu wydania licencji Lotnictwa Straży Granicznej jest wymagana udokumentowana praktyka lotnicza, zalicza się tę praktykę na podstawie dokumentów potwierdzających wykonywanie w lotnictwie państwowym lub lotnictwie cywilnym odpowiednich czynności lotniczych, wydanych przez właściwe w danym zakresie jednostki organizacyjne lotnictwa państwowego lub lotnictwa cywilnego.
+
+12. Komendant Główny Straży Granicznej może zezwolić osobom niebędącym funkcjonariuszami lub pracownikami Straży Granicznej, w zakresie posiadanych przez nie uprawnień, na wykonywanie czynności lotniczych w ramach Lotnictwa Straży Granicznej w trakcie szkolenia lotniczego.
+
+13. Wykaz personelu lotniczego Lotnictwa Straży Granicznej oraz wykaz personelu pokładowego Lotnictwa Straży Granicznej prowadzi Komendant Główny Straży Granicznej.
+
+14. Wykaz personelu lotniczego Lotnictwa Straży Granicznej zawiera dane członka personelu lotniczego:
+
+- **1)** imię i nazwisko;
+- **2)** datę urodzenia;
+- **3)** numer licencji Lotnictwa Straży Granicznej;
+- **4)** informacje na temat posiadanych uprawnień lotniczych i okresu ich ważności.
+
+15. Wykaz personelu pokładowego Lotnictwa Straży Granicznej zawiera dane członka personelu pokładowego:
+
+- **1)** imię i nazwisko;
+- **2)** datę urodzenia;
+- **3)** informacje na temat posiadanych uprawnień i okresu ich ważności.
+
+**Art. 20c.**
+
+1. Warunkiem uzyskania licencji Lotnictwa Straży Granicznej jest pozytywny wynik egzaminu lotniczego składającego się z części teoretycznej i praktycznej, złożonego przed Lotniczą Komisją Egzaminacyjną Lotnictwa Straży Granicznej, zwaną dalej „Komisją Egzaminacyjną”.
+
+2. Komendant Główny Straży Granicznej powołuje członków Komisji Egzaminacyjnej spośród funkcjonariuszy i pracowników Straży Granicznej posiadających odpowiednie kwalifikacje, wiedzę i doświadczenie w zakresie lotnictwa.
+
+**Art. 20d.** Komendant Główny Straży Granicznej określi, w drodze zarządzenia:
+
+- **1)** skład Komisji Egzaminacyjnej;
+- **2)** szczegółowe wymagania w zakresie kwalifikacji, wiedzy i doświadczenia, które muszą spełniać członkowie Komisji Egzaminacyjnej;
+- **3)** sposób i tryb przeprowadzania egzaminów lotniczych;
+- **4)** wzory wymaganych dokumentów związanych z przeprowadzeniem egzaminów.
+
+**Art. 20e.**
+
+1. Licencję Lotnictwa Straży Granicznej o specjalności lotniczej pilot Lotnictwa Straży Granicznej może uzyskać funkcjonariusz lub pracownik Straży Granicznej, który:
+
+- **1)** ukończył oraz zaliczył szkolenie lotnicze w tej specjalności wymagane programem szkolenia obowiązującym w Lotnictwie Straży Granicznej;
+- **2)** spełnia wymagania w zakresie sprawności psychicznej i fizycznej potwierdzone orzeczeniem o braku przeciwwskazań zdrowotnych do wykonywania funkcji pilota wydanym przez centrum medycyny lotniczej lub lekarza orzecznika medycyny lotniczej;
+- **3)** posiada udokumentowaną praktykę w charakterze pilota danego typu statku powietrznego.
+
+2. Licencję Lotnictwa Straży Granicznej o specjalności lotniczej mechanik pokładowy Lotnictwa Straży Granicznej może uzyskać funkcjonariusz lub pracownik Straży Granicznej, który:
+
+- **1)** ukończył oraz zaliczył szkolenie lotnicze w tej specjalności wymagane programem szkolenia obowiązującym w Lotnictwie Straży Granicznej;
+- **2)** spełnia wymagania w zakresie sprawności psychicznej i fizycznej potwierdzone orzeczeniem o braku przeciwwskazań zdrowotnych do wykonywania funkcji mechanika pokładowego wydanym przez centrum medycyny lotniczej lub lekarza orzecznika medycyny lotniczej;
+- **3)** posiada udokumentowaną praktykę w charakterze mechanika lotniczego danego typu statku powietrznego.
+
+3. Licencję Lotnictwa Straży Granicznej o specjalności lotniczej mechanik lotniczy Lotnictwa Straży Granicznej może uzyskać funkcjonariusz lub pracownik Straży Granicznej, który:
+
+- **1)** ukończył oraz zaliczył szkolenie lotnicze w tej specjalności wymagane programem szkolenia obowiązującym w Lotnictwie Straży Granicznej;
+- **2)** posiada udokumentowaną praktykę w charakterze mechanika lotniczego danego typu statku powietrznego.
+
+**Art. 20f.**
+
+1. Komendant Główny Straży Granicznej wydaje licencję Lotnictwa Straży Granicznej wraz z wpisanymi do niej uprawnieniami funkcjonariuszowi lub pracownikowi Straży Granicznej, który łącznie spełnił wymagania wskazane w art. 20e dla odpowiedniej specjalności lotniczej oraz zaliczył z wynikiem pozytywnym egzamin lotniczy, o którym mowa w art. 20c ust. 1.
+
+2. Komendant Główny Straży Granicznej wznawia, cofa, zawiesza i przywraca licencję Lotnictwa Straży Granicznej wraz z wpisanymi do niej uprawnieniami.
+
+**Art. 20g.**
+
+1. Ważność licencji Lotnictwa Straży Granicznej jest uzależniona od wyniku okresowego sprawdzenia sprawności psychicznej i fizycznej członka personelu lotniczego Lotnictwa Straży Granicznej stwierdzonej w badaniach lotniczo-lekarskich oraz utrzymania w okresie ważności licencji Lotnictwa Straży Granicznej wiedzy i umiejętności niemniejszych niż wymagane do uzyskania tej licencji lub uprawnień do niej wpisanych.
+
+2. Ważność uprawnień wpisanych do licencji Lotnictwa Straży Granicznej jest uzależniona od wyniku okresowego sprawdzenia posiadanych wiedzy i umiejętności, które nie mogą być mniejsze niż wymagane do uzyskania wpisu uprawnienia do tej licencji.
+
+3. Do przedłużania ważności, wznawiania i weryfikowania uprawnień wpisanych do licencji Lotnictwa Straży Granicznej stosuje się odpowiednio przepisy określone dla uzyskania tych uprawnień.
+
+4. Przedłużenia ważności uprawnień wpisanych do licencji Lotnictwa Straży Granicznej dokonuje się w okresie ich ważności.
+
+5. Komendant Główny Straży Granicznej cofa albo zawiesza licencję Lotnictwa Straży Granicznej lub wpisane do niej uprawnienia w przypadku stwierdzenia, że członek personelu lotniczego Lotnictwa Straży Granicznej:
+
+- **1)** uzyskał licencję Lotnictwa Straży Granicznej lub uprawnienia wpisane do niej na podstawie sfałszowanych dokumentów;
+- **2)** sfałszował zapisy w licencji Lotnictwa Straży Granicznej lub poświadczył nieprawdę w dokumentach obsługi technicznej;
+- **3)** utracił kwalifikacje wymagane do wykonywania określonych czynności lotniczych;
+- **4)** wykonywał czynności lotnicze w sposób zagrażający bezpieczeństwu;
+- **5)** wykonywał czynności lotnicze pod wpływem alkoholu, środka odurzającego lub innego podobnie działającego środka.
+
+6. Licencja Lotnictwa Straży Granicznej może zostać cofnięta albo zawieszona na wniosek posiadacza licencji.
+
+7. W przypadku uzasadnionego podejrzenia zaistnienia okoliczności, o których mowa w ust. 5, Komendant Główny Straży Granicznej może zawiesić licencję Lotnictwa Straży Granicznej i zatrzymać ją na czas trwania postępowania w przedmiocie cofnięcia albo zawieszenia tej licencji. Przepis ten stosuje się odpowiednio do cofania albo zawieszania uprawnień wpisanych do licencji Lotnictwa Straży Granicznej.
+
+8. W przypadku postępowania prowadzonego przez uprawnione organy państwowe w celu stwierdzenia, czy zaistniały okoliczności, o których mowa w ust. 5, na czas prowadzenia tego postępowania Komendant Główny Straży Granicznej może zawiesić licencję Lotnictwa Straży Granicznej i zatrzymać ją, jeżeli istnieje uzasadniona obawa, że dalsze wykonywanie czynności lotniczych może zagrażać bezpieczeństwu lotów, a organ prowadzący postępowanie nie zatrzymał tego dokumentu. Przepis ten stosuje się odpowiednio do zawieszania uprawnień wpisanych do licencji Lotnictwa Straży Granicznej.
+
+9. Komendant Główny Straży Granicznej przywraca licencję Lotnictwa Straży Granicznej lub wpisane do niej uprawnienia albo cofa zawieszenie tej licencji lub tych uprawnień w przypadku ustąpienia okoliczności określonych w ust. 5–8.
+
+**Art. 20h.** Komendant Główny Straży Granicznej, mając na uwadze zapewnienie bezpieczeństwa lotów, określi, w drodze zarządzenia, dla specjalności lotniczych:
+
+- **1)** uprawnienia wpisane do licencji Lotnictwa Straży Granicznej oraz szczegółowe warunki i sposób wydawania, wznawiania, cofania, zawieszania i przywracania tej licencji oraz wynikających z niej uprawnień, a także szczegółowe warunki i sposób przedłużania ważności uprawnień;
+- **2)** szczegółowe warunki i sposób prowadzenia szkolenia lotniczego oraz uzyskiwania kwalifikacji lotniczych;
+- **3)** szczegółowe warunki i sposób sprawdzania kwalifikacji lotniczych w zakresie wiedzy, umiejętności i praktyki;
+- **4)** minimalne wymagania w zakresie wiedzy i praktyki lotniczej wymaganej dla poszczególnych specjalności lotniczych i uprawnień wpisanych do licencji Lotnictwa Straży Granicznej;
+- **5)** szczegółowe procedury w zakresie uznania kwalifikacji lub uprawnień nabytych w lotnictwie państwowym lub lotnictwie cywilnym;
+- **6)** warunki korzystania z uprawnień wpisanych do licencji Lotnictwa Straży Granicznej;
+- **7)** sposób i tryb prowadzenia wykazu personelu lotniczego i personelu pokładowego Lotnictwa Straży Granicznej;
+- **8)** wzory licencji Lotnictwa Straży Granicznej.
+
+**Art. 20i.**
+
+1. Sprawność psychiczną i fizyczną członka personelu lotniczego, kandydata na członka personelu lotniczego oraz członka personelu pokładowego Lotnictwa Straży Granicznej w określonych specjalnościach lotniczych sprawdza się w trakcie badań lotniczo-lekarskich.
+
+2. Członek personelu lotniczego lub członek personelu pokładowego Lotnictwa Straży Granicznej nie może wykonywać lotów lub innych czynności lotniczych w przypadku utraty wymaganej sprawności psychicznej i fizycznej.
+
+3. Członek personelu lotniczego lub członek personelu pokładowego Lotnictwa Straży Granicznej, który jest świadomy utraty sprawności psychicznej lub fizycznej wymaganej do wykonywania swojej funkcji, jest obowiązany do natychmiastowego poddania się badaniom lotniczo-lekarskim.
+
+4. Badania lotniczo-lekarskie członków personelu lotniczego, kandydatów na członków personelu lotniczego oraz członków personelu pokładowego Lotnictwa Straży Granicznej są przeprowadzane odpłatnie. Koszty tych badań ponosi przełożony, o którym mowa w art. 75a ust. 1.
+
+5. Centra medycyny lotniczej lub lekarze orzecznicy medycyny lotniczej, o których mowa w art. 106 ust. 1 ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze, przeprowadzają badania lotniczo-lekarskie członków personelu lotniczego, kandydatów na członków personelu lotniczego oraz członków personelu pokładowego Lotnictwa Straży Granicznej i wydają orzeczenia o ich zdolności lub niezdolności do wykonywania lotów i innych czynności.
+
+6. Od orzeczeń lotniczo-lekarskich wydanych przez centra medycyny lotniczej lub lekarzy orzeczników medycyny lotniczej osobom zainteresowanym przysługuje odwołanie na zasadach określonych w art. 106 ust. 3 i 5 ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze.
+
+7. Dla licencji Lotnictwa Straży Granicznej o specjalności lotniczej:
+
+- **1)** pilot Lotnictwa Straży Granicznej – wydaje się orzeczenie lotniczo-lekarskie klasy 1 odpowiadające orzeczeniu lotniczo-lekarskiemu wydawanemu dla licencji, o której mowa w art. 94 ust. 6 pkt 1 lit. c–e, h oraz i ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze;
+- **2)** mechanik pokładowy Lotnictwa Straży Granicznej – wydaje się orzeczenie lotniczo-lekarskie klasy 2 odpowiadające orzeczeniu lotniczo-lekarskiemu wydawanemu dla licencji mechanika pokładowego, o której mowa w art. 94 ust. 6 pkt 1 lit. s ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze.
+
+8. Dla członków personelu pokładowego Lotnictwa Straży Granicznej wydaje się orzeczenie lotniczo-lekarskie klasy 2 odpowiadające orzeczeniu lotniczo-lekarskiemu wydawanemu dla licencji mechanika pokładowego, o której mowa w art. 94 ust. 6 pkt 1 lit. s ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze.
+
+**Art. 20j.** Komendant Główny Straży Granicznej, w celu zachowania odpowiedniego poziomu bezpieczeństwa operacji lotniczych oraz zapobieżenia skutkom skumulowanego zmęczenia członków personelu lotniczego Lotnictwa Straży Granicznej, określi, w drodze zarządzenia, w odniesieniu do pracowników Straży Granicznej będących członkami tego personelu:
+
+- **1)** maksymalny okres wykonywania zadań na statkach powietrznych Lotnictwa Straży Granicznej;
+- **2)** przerwy w wykonywaniu zadań na statkach powietrznych Lotnictwa Straży Granicznej;
+- **3)** okresy wypoczynku należne w związku z wykonywaniem zadań na statkach powietrznych Lotnictwa Straży Granicznej;
+- **4)** ograniczenia czasu lotu.
+
+**Art. 20k.**
+
+1. Do użytkowania w Lotnictwie Straży Granicznej dopuszcza się statki powietrzne, dla których wydano świadectwo zdatności do lotu statku powietrznego Lotnictwa Straży Granicznej, zwane dalej „świadectwem zdatności do lotu”, które zostały wpisane do rejestru statków powietrznych lotnictwa służb porządku publicznego.
+
+2. Świadectwo zdatności do lotu wydaje Komendant Główny Straży Granicznej.
+
+3. Zdatność statków powietrznych Lotnictwa Straży Granicznej do lotu, ich zespołów napędowych oraz innych podzespołów podlega ocenie w całym procesie ich eksploatacji.
+
+4. Osoba lub podmiot wykonujący czynności związane z obsługą techniczną statku powietrznego Lotnictwa Straży Granicznej niezwłocznie zawiadamia kierownika komórki organizacyjnej zlecającej wykonanie czynności o wszelkich zdarzeniach i okolicznościach mogących mieć istotne znaczenie dla zdatności do lotu statku powietrznego Lotnictwa Straży Granicznej.
+
+5. Zgodność stanu technicznego każdego statku powietrznego Lotnictwa Straży Granicznej z warunkami technicznymi ujętymi w stosownych instrukcjach i dokumentach zapewnienia zdatności do lotu stwierdza się przez wydanie lub odnowienie terminu ważności świadectwa zdatności do lotu.
+
+6. Świadectwo zdatności do lotu wydaje się lub odnawia się termin jego ważności na okres niedłuższy niż 12 miesięcy od dnia wydania lub odnowienia terminu ważności tego świadectwa.
+
+7. Komendant Główny Straży Granicznej odmawia wydania lub odnowienia terminu ważności świadectwa zdatności do lotu, jeżeli statek powietrzny Lotnictwa Straży Granicznej nie spełnia wymagań w zakresie zdatności do lotu.
+
+8. Komendant Główny Straży Granicznej może upoważnić inspektora techniki lotniczej do wydawania świadectw zdatności do lotu, zezwoleń na wykonywanie lotów, o których mowa w ust. 18, oraz wykonywania innych czynności związanych z wydaniem, unieważnianiem, zawieszeniem lub odnowieniem terminu ważności świadectw zdatności do lotu.
+
+9. Inspektorem techniki lotniczej może zostać osoba, która łącznie spełnia następujące wymagania:
+
+- **1)** jest członkiem personelu lotniczego Lotnictwa Straży Granicznej;
+- **2)** posiada praktykę lotniczą przy bezpośredniej obsłudze statków powietrznych w okresie niekrótszym niż 10 lat potwierdzoną posiadaniem uprawnień nadanych przez odpowiedni organ lotnictwa państwowego lub lotnictwa cywilnego.
+
+10. Inspektor techniki lotniczej przed wydaniem lub odnowieniem terminu ważności świadectwa zdatności do lotu określa zdatność statku powietrznego Lotnictwa Straży Granicznej do lotu na wniosek złożony przez kierownika właściwej komórki organizacyjnej Lotnictwa Straży Granicznej. Inspektor techniki lotniczej przeprowadza ocenę zdatności statku powietrznego Lotnictwa Straży Granicznej do lotu w miejscu i terminie uzgodnionym z wnioskodawcą.
+
+11. Statek powietrzny Lotnictwa Straży Granicznej jest przedstawiany do oceny mającej na celu wydanie lub odnowienie terminu ważności świadectwa zdatności do lotu przez:
+
+- **1)** mechanika lotniczego, składającego oświadczenie o przygotowaniu statku powietrznego do przeprowadzenia oceny jego zdatności do lotu;
+- **2)** podmiot posiadający uprawnienia do obsługi państwowych lub cywilnych statków powietrznych.
+
+12. Ocena zdatności do lotu statku powietrznego Lotnictwa Straży Granicznej obejmuje:
+
+- **1)** ocenę dokumentacji statku powietrznego;
+- **2)** ocenę stanu technicznego statku powietrznego;
+- **3)** sprawdzenie statusu biuletynów i części o ograniczonej żywotności;
+- **4)** próby funkcjonalne statku powietrznego;
+- **5)** loty próbne-kontrolne.
+
+13. Świadectwo zdatności do lotu zawiesza się lub unieważnia się po dokonaniu negatywnej oceny zdatności do lotu statku powietrznego Lotnictwa Straży Granicznej.
+
+14. Świadectwo zdatności do lotu zawiesza się w przypadku:
+
+- **1)** zawieszenia dopuszczenia do lotu typu statku powietrznego Lotnictwa Straży Granicznej w lotnictwie państwowym lub lotnictwie cywilnym;
+- **2)** poważnych uszkodzeń lub usterek technicznych statku powietrznego Lotnictwa Straży Granicznej;
+- **3)** potrzeby wymiany takich zespołów jak silnik, przekładnia, śmigło, łopaty wirnika nośnego, piasta wirnika nośnego, tarcza sterująca, piasta śmigła ogonowego lub łopaty śmigła ogonowego;
+- **4)** upływu resursu statku powietrznego Lotnictwa Straży Granicznej;
+- **5)** udziału statku powietrznego Lotnictwa Straży Granicznej w wypadku lotniczym.
+
+15. Odnowienie terminu ważności świadectwa zdatności do lotu następuje:
+
+- **1)** z urzędu – po ustaniu przyczyn, o których mowa w ust. 14 pkt 1 i 2;
+- **2)** na wniosek użytkownika statku powietrznego Lotnictwa Straży Granicznej, po dokonaniu pozytywnej oceny zdatności do lotu tego statku powietrznego:
+    - **a)** w przypadkach, o których mowa w ust. 14 pkt 3–5 – po ustaniu przyczyny zawieszenia,
+    - **b)** w przypadku upływu okresu ważności świadectwa zdatności do lotu,
+    - **c)** w okresie ważności świadectwa zdatności do lotu – na kolejny okres.
+
+16. Świadectwo zdatności do lotu unieważnia się w przypadku:
+
+- **1)** unieważnienia dopuszczenia do lotu typu statku powietrznego Lotnictwa Straży Granicznej w lotnictwie państwowym lub lotnictwie cywilnym;
+- **2)** nieodpowiedniego stanu technicznego statku powietrznego Lotnictwa Straży Granicznej;
+- **3)** naruszenia zasad użytkowania statku powietrznego Lotnictwa Straży Granicznej albo użytkowania go przez osoby nieuprawnione.
+
+17. Ważne świadectwo zdatności do lotu w czasie wykonywania lotów przez statek powietrzny Lotnictwa Straży Granicznej znajduje się na jego pokładzie.
+
+18. W szczególnych okolicznościach Komendant Główny Straży Granicznej może zezwolić na wykonanie lotu przez statek powietrzny Lotnictwa Straży Granicznej nieposiadający ważnego świadectwa zdatności do lotu w celu przeprowadzenia prób lub badań tego statku powietrznego w trakcie lotu lub przebazowania w miejsce, w którym ten statek powietrzny ma być naprawiony.
+
+19. W okolicznościach, o których mowa w ust. 18, zezwolenie na wykonanie lotu wydaje Komendant Główny Straży Granicznej lub upoważniony przez niego inspektor techniki lotniczej.
+
+20. Zezwolenie, o którym mowa w ust. 18, wydaje się po pozytywnym rozpatrzeniu wniosku przesłanego drogą służbową przez kierownika właściwej wewnętrznej komórki organizacyjnej Lotnictwa Straży Granicznej.
+
+21. Zezwolenie, o którym mowa w ust. 18, określa warunki wykonywania lotu, w szczególności:
+
+- **1)** rodzaj, typ i znak rejestracyjny statku powietrznego Lotnictwa Straży Granicznej;
+- **2)** przyczynę uzasadniającą wykonanie lotu w szczególnych okolicznościach;
+- **3)** planowane miejsce startu i miejsce lądowania lub rejon lotu;
+- **4)** ograniczenia i inne informacje, jeżeli zostaną określone podczas oceny, o której mowa w ust. 22;
+- **5)** okres ważności zezwolenia, niedłuższy niż 30 dni.
+
+22. Wydanie świadectwa zdatności do lotu, odnowienie jego terminu ważności oraz wydanie zezwolenia na lot w szczególnych okolicznościach mogą nastąpić po dokonaniu pozytywnej oceny zdatności statku powietrznego Lotnictwa Straży Granicznej do lotu wykonanej przez inspektora techniki lotniczej.
+
+**Art. 20l.** Komendant Główny Straży Granicznej, mając na uwadze zapewnienie bezpieczeństwa lotów, określi, w drodze zarządzenia:
+
+- **1)** szczegółowy sposób i tryb dokonywania oceny zdatności i dopuszczenia do lotu oraz tryb wydawania świadectw zdatności do lotu;
+- **2)** procedury zarządzania zdatnością do lotu, organizacji i wykonywania obsługi technicznej statków powietrznych Lotnictwa Straży Granicznej;
+- **3)** szczegółowe wymagania w zakresie dopuszczenia do użytkowania statków powietrznych Lotnictwa Straży Granicznej, związanych z nimi wyrobów, części i wyposażenia oraz ich modyfikacji;
+- **4)** wzory dokumentów dotyczących zdatności do lotów i eksploatacji statków powietrznych Lotnictwa Straży Granicznej oraz wzór upoważnienia do wykonywania czynności inspektora techniki lotniczej;
+- **5)** szczegółowe wymagania w zakresie systemu zarządzania bezpieczeństwem oraz systemu monitorowania zgodności dotyczących zdatności do lotu.
+
+**Art. 20m.** Komendant Główny Straży Granicznej, mając na uwadze zapewnienie bezpieczeństwa lotów, określi, w drodze zarządzenia, wymagania w zakresie:
+
+- **1)** procedur dotyczących operacji lotniczych, w tym norm i zasad użytkowania statków powietrznych Lotnictwa Straży Granicznej oraz dokumentów obowiązujących przy ich eksploatacji;
+- **2)** systemu zarządzania bezpieczeństwem oraz systemu monitorowania zgodności dotyczących operacji lotniczych.
+
+**Art. 20n.**
+
+1. Komendant Główny Straży Granicznej przedstawia w terminach do dnia 31 stycznia i dnia 31 lipca każdego roku ministrowi właściwemu do spraw wewnętrznych sprawozdania półroczne z wykonywania przez Lotnictwo Straży Granicznej operacji lotniczych, z uwzględnieniem:
+
+- **1)** liczby, rodzajów i czasu wykonanych lotów;
+- **2)** liczby statków powietrznych Lotnictwa Straży Granicznej z podziałem na typy i wskazaniem miejsca ich bazowania;
+- **3)** ukompletowania kadrowego;
+- **4)** zmian w rejestrach statków powietrznych Lotnictwa Straży Granicznej oraz lotnisk i lądowisk;
+- **5)** przeprowadzonych wewnętrznych i zewnętrznych szkoleń lotniczych;
+- **6)** zadań nadzoru lotniczego przekazanych do realizacji innym podmiotom na podstawie art. 1 ust. 6b ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze;
+- **7)** wyników przeprowadzonych inspekcji lub audytów ze wskazaniem zaleceń lub stwierdzonych niezgodności;
+- **8)** zaistniałych zdarzeń lotniczych;
+- **9)** przyjętych zaleceń dotyczących bezpieczeństwa i podjętych działań zapobiegawczych lub naprawczych.
+
+2. Komendant Główny Straży Granicznej przekazuje niezwłocznie ministrowi właściwemu do spraw wewnętrznych informację o zaistnieniu wypadku lub poważnego incydentu lotniczego.
+
 **Art. 21.** Jeżeli w czasie korzystania lub w związku z korzystaniem przez Straż Graniczną z pomocy osób, o których mowa w art. 9b ust. 1, osoby te utraciły życie albo poniosły uszczerbek na zdrowiu lub szkodę w mieniu, odszkodowanie przysługuje na zasadach i w trybie określonych w rozporządzeniu ministra właściwego do spraw wewnętrznych.
 
-#### Rozdział 4
+#### Rozdział 4 (uchylony)
 
 #### Rozdział 5 Użycie lub wykorzystanie środków przymusu bezpośredniego i broni palnej
 
@@ -1357,9 +1642,51 @@ source: pdf
 
 **Art. 30.**
 
-1. W czasie wykonywania zadań określonych w ustawie jednostki pływające Straży Granicznej podnoszą, niezależnie od bandery, flagę Straży Granicznej.
+1. Jednostki pływające Straży Granicznej oznakowuje się przez umieszczenie na nich:
 
-2. Minister właściwy do spraw wewnętrznych określi, w drodze rozporządzenia, wzór flagi Straży Granicznej, okoliczności i warunki jej podnoszenia oraz sposób oznakowania jednostek pływających i statków powietrznych, a także znaki rozpoznawcze używane przez statki powietrzne w nocy, uwzględniając sposób umieszczania bandery i flagi na jednostkach pływających oraz znaków, umożliwiający szybką identyfikację jednostek pływających i statków powietrznych.
+- **1)** bandery;
+- **2)** flagi Straży Granicznej;
+- **3)** dodatkowego znaku rozpoznawczego Straży Granicznej;
+- **4)** numeru burtowego;
+- **5)** napisu „STRAŻ GRANICZNA” i umieszczonego pod nim napisu „POLISH BORDER GUARD” – z wyłączeniem jednostek pływających o długości kadłuba poniżej 5 metrów;
+- **6)** kolorów białego, niebieskiego, zielonego lub czarnego – na widocznych ich częściach.
+
+2. Flagę Straży Granicznej jednostki pływające Straży Granicznej podnoszą, niezależnie od bandery, w czasie wykonywania zadań określonych w ustawie.
+
+3. Nie umieszcza się bandery i flagi Straży Granicznej na jednostkach pływających Straży Granicznej, na których ze względów konstrukcyjnych nie jest to możliwe.
+
+4. W czasie wykonywania przez jednostki pływające Straży Granicznej zadań w nocy oraz w warunkach ograniczonej widoczności jednostki te używają znaków rozpoznawczych.
+
+5. Jednostki pływające Straży Granicznej mogą być oznaczone nadaną im nazwą własną.
+
+6. W czasie wykonywania czynności operacyjno-rozpoznawczych lub w związku z wykonywaniem tych czynności albo w przypadku wymagającym zapewnienia niejawnego charakteru podejmowanych czynności jednostka pływająca Straży Granicznej może nie spełniać wymogów określonych w ust. 1 i 2.
+
+**Art. 30a.**
+
+1. Statki powietrzne Lotnictwa Straży Granicznej oznakowuje się w sposób wskazujący, że są statkami powietrznymi lotnictwa służb porządku publicznego wykorzystywanymi przez Straż Graniczną przez umieszczenie na nich:
+
+- **1)** znaku polskiej przynależności państwowej statku powietrznego Lotnictwa Straży Granicznej;
+- **2)** znaku rejestracyjnego;
+- **3)** dodatkowego znaku rozpoznawczego Straży Granicznej;
+- **4)** znaków rozpoznawczych używanych przez statki powietrzne w nocy;
+- **5)** napisu „STRAŻ GRANICZNA” i umieszczonego pod nim napisu „POLISH BORDER GUARD”.
+
+2. Statek powietrzny Lotnictwa Straży Granicznej, jeżeli jest to uzasadnione charakterem wykonywanych zadań, może być oznakowany z wykorzystaniem kolorystyki umożliwiającej jego podwyższone maskowanie.
+
+3. W czasie wykonywania czynności operacyjno-rozpoznawczych lub w związku z wykonywaniem tych czynności albo w przypadku wymagającym zapewnienia niejawnego charakteru podejmowanych czynności statek powietrzny Lotnictwa Straży Granicznej może nie spełniać wymogów określonych w ust. 1.
+
+4. Bezzałogowy statek powietrzny używany przez Straż Graniczną oznakowuje się w sposób określony w rozporządzeniu wykonawczym Komisji (UE) 2019/947 z dnia 24 maja 2019 r. w sprawie przepisów i procedur dotyczących eksploatacji bezzałogowych statków powietrznych (Dz. Urz. UE L 152 z 11.06.2019, str. 45, z późn. zm. ).
+
+**Art. 30b.** Minister właściwy do spraw wewnętrznych określi, w drodze rozporządzenia:
+
+- **1)** wzór flagi Straży Granicznej,
+- **2)** wzór dodatkowego znaku rozpoznawczego Straży Granicznej,
+- **3)** wzór znaku polskiej przynależności państwowej statku powietrznego Lotnictwa Straży Granicznej,
+- **4)** sposób oznakowania jednostek pływających Straży Granicznej,
+- **5)** sposób umieszczania bandery i flagi na jednostkach pływających Straży Granicznej,
+- **6)** znaki rozpoznawcze używane w nocy przez statki powietrzne Lotnictwa Straży Granicznej,
+- **7)** sposób oznakowania statków powietrznych Lotnictwa Straży Granicznej,
+- **8)** sposób maskowania oznakowania statków powietrznych Lotnictwa Straży Granicznej – uwzględniając konieczność szybkiej identyfikacji jednostek pływających Straży Granicznej i statków powietrznych Lotnictwa Straży Granicznej oraz mając na względzie konieczność prawidłowego i bezpiecznego oznakowania jednostek pływających Straży Granicznej i statków powietrznych Lotnictwa Straży Granicznej.
 
 #### Rozdział 8 Służba w Straży Granicznej
 
@@ -1561,9 +1888,13 @@ source: pdf
 
 4. Kandydat do służby kontraktowej nieposiadający wykształcenia średniego lub średniego branżowego może być mianowany na stanowisko służbowe zaszeregowane do stopnia etatowego w korpusie szeregowych, jeżeli podczas postępowania kwalifikacyjnego, o którym mowa w art. 31 ust. 2, zostanie stwierdzone, że kandydat posiada specjalistyczne kwalifikacje, uprawnienia, doświadczenie zawodowe lub umiejętności pożądane ze względu na potrzeby kadrowe Straży Granicznej.
 
-5. Przyjęcie do służby na okres służby kontraktowej następuje po przeprowadzeniu postępowania kwalifikacyjnego, o którym mowa w art. 31 ust. 2, z wyjątkiem etapu wymienionego w pkt 7, a w przypadku funkcjonariusza zwolnionego ze służby w Straży Granicznej – po przeprowadzeniu postępowania kwalifikacyjnego, o którym mowa odpowiednio w art. 31 ust. 10 i 11, z wyjątkiem etapu wymienionego w art. 31 ust. 11 pkt 5, oraz dodatkowo po przeprowadzeniu etapu wymienionego w art. 31 ust. 2 pkt 3, w przypadku kandydata, o którym mowa w art. 31 ust. 11.
+5. Przyjęcie do służby na okres służby kontraktowej następuje:
 
-6. Do postępowania kwalifikacyjnego, o którym mowa w ust. 5, stosuje się odpowiednio art. 31 ust. 5, 6, 9, 15 pkt 2, 4, 5 i 6, ust. 17 i 19–21.
+- **1)** po przeprowadzeniu postępowania kwalifikacyjnego, o którym mowa w art. 31 ust. 2, z wyjątkiem etapu wymienionego w pkt 7;
+- **2)** w przypadku kandydata zwolnionego ze służby w Straży Granicznej – po przeprowadzeniu postępowania kwalifikacyjnego, o którym mowa odpowiednio w art. 31 ust. 10 i 11, z wyjątkiem etapu wymienionego w art. 31 ust. 11 pkt 5, oraz dodatkowo po przeprowadzeniu etapu wymienionego w art. 31 ust. 2 pkt 3, w przypadku kandydata, o którym mowa w art. 31 ust. 11;
+- **3)** w przypadku kandydata ubiegającego się o przyjęcie do służby w Lotnictwie Straży Granicznej na członka personelu lotniczego oraz pokładowego – po przeprowadzeniu postępowania kwalifikacyjnego, o którym mowa w art. 31 ust. 7, z wyjątkiem etapu wymienionego w pkt 5, chyba że postępowanie dotyczy kandydata zwolnionego ze służby w Straży Granicznej – w takim przypadku po przeprowadzeniu postępowania kwalifikacyjnego, o którym mowa odpowiednio w art. 31 ust. 10 i 11, z wyjątkiem etapu wymienionego w art. 31 ust. 11 pkt 5.
+
+6. Do postępowania kwalifikacyjnego, o którym mowa w ust. 5, stosuje się odpowiednio art. 31 ust. 5, 6, 9, ust. 15 pkt 1, 2, 4–6, ust. 17 i 19–21.
 
 7. Kontrakt zawiera się na okres od 3 do 5 lat. Zawarcie kontraktu z tą samą osobą może nastąpić najwyżej dwukrotnie.
 
@@ -1650,7 +1981,7 @@ source: pdf
 
 **Art. 36b.**
 
-1. Przełożony, o którym mowa w art. 36 ust. 1, realizuje w stosunku do funkcjonariusza pełniącego służbę w formie zdalnej obowiązki określone w art. 75a–75c w czasie pełnienia przez niego służby w formie zdalnej, z wyłączeniem obowiązków określonych w art. 208 § 1, art. 209 1 –209 , art. 210 § 1–5, art. 212 pkt 1 i 4, art. 213, art. 214 i art. 233 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6 Kodeksu pracy.
+1. Przełożony, o którym mowa w art. 36 ust. 1, realizuje w stosunku do funkcjonariusza pełniącego służbę w formie zdalnej obowiązki określone w art. 75a–75c w czasie pełnienia przez niego służby w formie zdalnej, z wyłączeniem obowiązków określonych w art. 208 § 1, art. 209 –209 , art. 210 § 1–5, art. 212 pkt 1 i 4, art. 213, art. 214 i art. 233 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6 Kodeksu pracy.
 
 2. Przełożony, o którym mowa w art. 36 ust. 1, lub osoba przez niego upoważniona przed rozpoczęciem przez funkcjonariusza służby pełnionej w formie zdalnej przekazują funkcjonariuszowi pełniącemu służbę w formie zdalnej informacje dotyczące:
 
@@ -2642,7 +2973,7 @@ source: pdf
 
 2. W sprawach bezpieczeństwa i higieny służby stosuje się odpowiednio przepisy działu dziesiątego Kodeksu pracy, a także przepisy wykonawcze wydane na jego podstawie, z wyłączeniem przepisów art. 207 § 2 pkt 7, art. 209 § 4, art. 228 § 1 i 2, art. 229 § 1–1 , 4a i 8 w zakresie niedotyczącym wskazówek metodycznych w sprawie przeprowadzania badań profilaktycznych pracowników oraz dokumentowania i kontroli badań okresowych i kontrolnych, art. 230–232, art. 234 § 1–3 , art. 235–235 , art. 237–237 , art. 237 § 1 pkt 1 i § 2–4, art. 237 § 1, art. 237 § 4 oraz art. 237 § 4.
 
-3. Przepisów art. 209 2 , art. 209 i art. 210 § 1–5 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6 Kodeksu pracy nie stosuje się do wykonywanych przez funkcjonariusza zadań określonych w:
+3. Przepisów art. 209 , art. 209 i art. 210 § 1–5 oraz przepisów wykonawczych wydanych na podstawie art. 210 § 6 Kodeksu pracy nie stosuje się do wykonywanych przez funkcjonariusza zadań określonych w:
 
 - **1)** art. 1 ust. 2 pkt 1, 2, 4–5b, 5d, 7, 10, 12–13a oraz ust. 2a;
 - **2)** art. 1 ust. 2 pkt 14 i ust. 3, jeżeli charakter tych działań ma związek z zadaniami określonymi w pkt 1.
@@ -2736,7 +3067,7 @@ source: pdf
     - **c)** funkcjonariuszowi – studentowi WSSG, zakwaterowanemu w WSSG, za czas faktycznego przebywania w miejscu zakwaterowania;
 
 - **2)** funkcjonariuszowi służby kandydackiej przebywającemu na urlopie lub pełnodobowej przepustce;
-- **3)** w przypadku skierowania funkcjonariusza zaliczonego do personelu latającego do wykonywania lotów poza miejsce pełnienia służby na czas powyżej 8 godzin.
+- **3)** w przypadku skierowania funkcjonariusza zaliczonego do personelu lotniczego lub personelu pokładowego Lotnictwa Straży Granicznej do wykonywania lotów poza miejsce pełnienia służby na czas powyżej 8 godzin.
 
 8. Funkcjonariusz, któremu przysługuje wyżywienie w naturze lub świadczenie pieniężne w zamian za wyżywienie w naturze z kilku tytułów, otrzymuje wyżywienie w naturze albo świadczenie pieniężne w zamian za wyżywienie tylko z jednego tytułu, według najkorzystniejszej dla niego normy wyżywienia, z wyłączeniem przypadków, w których funkcjonariusz uczestniczy w uroczystym posiłku organizowanym w punkcie żywienia Straży Granicznej albo jest żywiony według normy, która przysługuje największej grupie funkcjonariuszy uprawnionych do wyżywienia w danym punkcie żywienia Straży Granicznej.
 
@@ -2783,7 +3114,7 @@ source: pdf
 
 **Art. 83.**
 
-1. Funkcjonariuszowi przysługują uprawnienia pracownika związane z rodzicielstwem określone w Kodeksie pracy, z wyjątkiem art. 186 i art. 188 1 , jeżeli przepisy niniejszej ustawy nie stanowią inaczej.
+1. Funkcjonariuszowi przysługują uprawnienia pracownika związane z rodzicielstwem określone w Kodeksie pracy, z wyjątkiem art. 186 i art. 188 , jeżeli przepisy niniejszej ustawy nie stanowią inaczej.
 
 2. Jeżeli oboje rodzice lub opiekunowie są funkcjonariuszami albo jedno z nich jest funkcjonariuszem, a drugie pozostaje w stosunku pracy, z uprawnień, o których mowa w ust. 1, może korzystać jedno z nich.
 
@@ -3811,8 +4142,7 @@ source: pdf
 - **2)** oddawania krwi lub jej składników w jednostkach organizacyjnych publicznej służby krwi lub z powodu okresowego badania lekarskiego dawców krwi;
 - **3)** konieczności osobistego sprawowania opieki nad chorym dzieckiem własnym lub małżonka funkcjonariusza, dzieckiem przysposobionym, dzieckiem przyjętym na wychowanie i utrzymanie, do ukończenia przez nie 14. roku życia;
 - **4)** konieczności osobistego sprawowania opieki nad chorym członkiem rodziny; za członków rodziny uważa się małżonka, rodziców, rodzica dziecka funkcjonariusza, ojczyma, macochę, teściów, dziadków, wnuki, rodzeństwo oraz dzieci w wieku powyżej 14 lat, jeżeli pozostają we wspólnym gospodarstwie domowym z funkcjonariuszem w okresie sprawowania nad nimi opieki;
-- **5)** konieczności osobistego sprawowania opieki nad dzieckiem własnym lub małżonka funkcjonariusza, dzieckiem przysposobionym, dzieckiem przyjętym na wychowanie i utrzymanie, do ukończenia przez nie 8. roku życia, w przypadku:
-    - **a)** nieprzewidzianego zamknięcia żłobka, klubu dziecięcego, przedszkola lub szkoły, do których dziecko uczęszcza, a także w przypadku choroby niani, z którą rodzice mają zawartą umowę uaktywniającą, o której mowa w art. 50 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798), lub dziennego opiekuna, sprawujących opiekę nad dzieckiem,
+- **5)** konieczności osobistego sprawowania opieki nad dzieckiem własnym lub małżonka funkcjonariusza, dzieckiem przysposobionym, dzieckiem przyjętym na wychowanie i utrzymanie, do ukończenia przez nie 8. roku życia, w przypadku: [a) nieprzewidzianego zamknięcia żłobka, klubu dziecięcego, przedszkola lub szkoły, do których dziecko uczęszcza, a także w przypadku choroby niani, z którą rodzice mają zawartą umowę uaktywniającą, o której mowa w art. 50 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798), lub dziennego opiekuna, sprawujących opiekę nad dzieckiem,] <a) nieprzewidzianego zamknięcia żłobka, klubu dziecięcego, punktu opieki dziennej, przedszkola, oddziału przedszkolnego w szkole podstawowej, innej formy wychowania przedszkolnego lub szkoły, do których dziecko uczęszcza, a także w przypadku choroby niani, z którą rodzice mają zawartą umowę uaktywniającą, o której mowa w art. 50 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798 oraz z 2026 r. poz. 1123), sprawującej opiekę nad dzieckiem,>
     - **b)** porodu lub choroby małżonka funkcjonariusza lub rodzica dziecka funkcjonariusza, stale opiekujących się dzieckiem, jeżeli poród lub choroba uniemożliwia temu małżonkowi lub rodzicowi sprawowanie opieki nad dzieckiem,
     - **c)** pobytu małżonka funkcjonariusza lub rodzica dziecka funkcjonariusza, stale opiekujących się dzieckiem, w szpitalu lub innym zakładzie leczniczym podmiotu leczniczego wykonującego działalność leczniczą w rodzaju stacjonarne i całodobowe świadczenia zdrowotne.
 
@@ -3887,9 +4217,7 @@ source: pdf
 
 6. Jeżeli w wyniku kontroli zostanie ustalone, że zwolnienie lekarskie zostało sfałszowane, funkcjonariusz traci prawo do uposażenia za cały okres zwolnienia.
 
-7. Kontrola prawidłowości wykorzystania zwolnień lekarskich polega na ustaleniu, czy funkcjonariusz w okresie orzeczonej niezdolności do służby, w tym sprawowania osobistej opieki nad dzieckiem lub innym członkiem rodziny, nie wykorzystuje zwolnienia lekarskiego w sposób niezgodny z jego celem, a w szczególności czy nie wykonuje pracy zarobkowej.
-
-8. Kontrola oświadczenia funkcjonariusza, o którym mowa w art. 125c ust. 1 pkt 3, polega na ustaleniu, czy nastąpiło nieprzewidziane zamknięcie żłobka, klubu dziecięcego, przedszkola lub szkoły, do których uczęszcza dziecko funkcjonariusza, lub na ustaleniu, czy niania lub dzienny opiekun dziecka przebywali na zwolnieniu lekarskim.
+7. Kontrola prawidłowości wykorzystania zwolnień lekarskich polega na ustaleniu, czy funkcjonariusz w okresie orzeczonej niezdolności do służby, w tym sprawowania osobistej opieki nad dzieckiem lub innym członkiem rodziny, nie wykorzystuje zwolnienia lekarskiego w sposób niezgodny z jego celem, a w szczególności czy nie wykonuje pracy zarobkowej. [8. Kontrola oświadczenia funkcjonariusza, o którym mowa w art. 125c ust. 1 pkt 3, polega na ustaleniu, czy nastąpiło nieprzewidziane zamknięcie żłobka, klubu dziecięcego, przedszkola lub szkoły, do których uczęszcza dziecko funkcjonariusza, lub na ustaleniu, czy niania lub dzienny opiekun dziecka przebywali na zwolnieniu lekarskim.] <8. Kontrola oświadczenia funkcjonariusza, o którym mowa w art. 125c ust. 1 pkt 3, polega na ustaleniu, czy nastąpiło nieprzewidziane zamknięcie żłobka, klubu dziecięcego, punktu opieki dziennej, przedszkola, oddziału przedszkolnego w szkole podstawowej, innej formy wychowania przedszkolnego lub szkoły, do których uczęszcza dziecko funkcjonariusza, lub na ustaleniu, czy niania przebywała na zwolnieniu lekarskim.>
 
 9. Kontrolę prawidłowości wykorzystania zwolnienia lekarskiego oraz oświadczenia funkcjonariusza, o którym mowa w art. 125c ust. 1 pkt 3, przeprowadza osoba upoważniona przez przełożonego funkcjonariusza.
 

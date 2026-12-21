@@ -102,8 +102,10 @@ saos_id|date|court|case_number|type|score|saos_url
 80280|2001-01-25|SN|III CKN 1382/00|Postanowienie|69|https://www.saos.org.pl/judgments/80280
 79316|1999-10-15|SN|I PKN 325/99|Postanowienie|69|https://www.saos.org.pl/judgments/79316
 76799|1995-03-07|SN|III SW 1/95|Postanowienie|69|https://www.saos.org.pl/judgments/76799
+551322|2026-03-13|SO|I ACa 224/23|Wyrok|56|https://www.saos.org.pl/judgments/551322
 536704|2025-02-25|SO|I AGa 270/23|Wyrok|56|https://www.saos.org.pl/judgments/536704
 534907|2024-12-20|SO|VII AGa 119/24|Wyrok|56|https://www.saos.org.pl/judgments/534907
+551830|2024-04-08|SO|I ACa 469/23|Wyrok|56|https://www.saos.org.pl/judgments/551830
 519032|2023-12-19|SO|I ACa 2017/22|Wyrok|56|https://www.saos.org.pl/judgments/519032
 504695|2023-09-28|SO|III AUa 1187/23|Wyrok|56|https://www.saos.org.pl/judgments/504695
 494347|2023-09-11|SO|I ACa 583/22|Wyrok|56|https://www.saos.org.pl/judgments/494347
@@ -338,6 +340,7 @@ saos_id|date|court|case_number|type|score|saos_url
 32764|2013-12-09|SO|V U 999/13|Postanowienie|31|https://www.saos.org.pl/judgments/32764
 138757|2013-05-28|SO|I Cz 274/13|Postanowienie|31|https://www.saos.org.pl/judgments/138757
 8826|2013-04-11|SO|VI Gz 41/13|Postanowienie|31|https://www.saos.org.pl/judgments/8826
+553352|2026-07-07|SO|III Ca 2415/24|Uzasadnienie|27|https://www.saos.org.pl/judgments/553352
 513029|2024-02-06|SO|VIII Pa 77/22|Uzasadnienie|27|https://www.saos.org.pl/judgments/513029
 529792|2023-12-19|SO|III Ca 330/22|Uzasadnienie|27|https://www.saos.org.pl/judgments/529792
 486753|2023-04-13|SO|VIII Pa 107/22|Uzasadnienie|27|https://www.saos.org.pl/judgments/486753

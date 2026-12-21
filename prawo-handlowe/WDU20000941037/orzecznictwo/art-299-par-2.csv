@@ -113,9 +113,13 @@ saos_id|date|court|case_number|type|score|saos_url
 93686|2010-12-09|SN|IV CZ 98/10|Postanowienie|69|https://www.saos.org.pl/judgments/93686
 91843|2010-02-08|SN|V CNP 83/09|Postanowienie|69|https://www.saos.org.pl/judgments/91843
 86825|2007-11-15|SN|II CSK 418/07|Postanowienie|69|https://www.saos.org.pl/judgments/86825
+556833|2026-05-11|SO|I AGa 306/22|Wyrok|56|https://www.saos.org.pl/judgments/556833
+556143|2026-04-17|SO|I AGa 201/23|Wyrok|56|https://www.saos.org.pl/judgments/556143
+549959|2026-03-10|SO|I AGa 97/23|Wyrok|56|https://www.saos.org.pl/judgments/549959
 535190|2025-09-12|SO|VII AGa 7/25|Wyrok|56|https://www.saos.org.pl/judgments/535190
 542622|2025-08-20|SO|I AGa 332/23|Wyrok|56|https://www.saos.org.pl/judgments/542622
 539642|2025-03-24|SO|I AGa 15/18|Wyrok|56|https://www.saos.org.pl/judgments/539642
+552177|2025-01-21|SO|I AGa 45/24|Wyrok|56|https://www.saos.org.pl/judgments/552177
 542483|2024-10-07|SO|V AGa 511/22|Wyrok|56|https://www.saos.org.pl/judgments/542483
 525621|2024-06-10|SO|I AGa 244/21|Wyrok|56|https://www.saos.org.pl/judgments/525621
 526541|2024-05-15|SO|I AGa 121/22|Wyrok|56|https://www.saos.org.pl/judgments/526541
@@ -482,6 +486,9 @@ saos_id|date|court|case_number|type|score|saos_url
 543078|2025-09-22|SO|III AUa 987/25|Uzasadnienie|42|https://www.saos.org.pl/judgments/543078
 500520|2024-07-09|SO|II AKa 155/23|Uzasadnienie|42|https://www.saos.org.pl/judgments/500520
 401247|2019-04-03|SO|I AGa 101/18|Uzasadnienie|42|https://www.saos.org.pl/judgments/401247
+555508|2026-03-02|SO|V GC 494/23|Wyrok|40|https://www.saos.org.pl/judgments/555508
+550055|2025-07-25|SO|V GC 1395/18|Wyrok|40|https://www.saos.org.pl/judgments/550055
+554396|2025-06-17|SO|V GC 483/24|Wyrok|40|https://www.saos.org.pl/judgments/554396
 526324|2024-01-26|SO|V GC 393/17|Wyrok|40|https://www.saos.org.pl/judgments/526324
 477176|2022-09-23|SO|VII U 454/16|Wyrok|40|https://www.saos.org.pl/judgments/477176
 466320|2020-11-18|SO|XIII GC 769/20|Wyrok|40|https://www.saos.org.pl/judgments/466320

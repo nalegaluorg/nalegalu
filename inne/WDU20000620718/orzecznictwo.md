@@ -2,12 +2,13 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych.*
 
-Łącznie: **272** orzeczeń
-(pominięto 23 orzeczeń sądów rejonowych)
+Łącznie: **289** orzeczeń
+(pominięto 39 orzeczeń sądów rejonowych)
 
-## art. 2 (112)
+## art. 2 (116)
 
 - 2007-01-12 | SN | [IV CSK 318/06](https://www.saos.org.pl/judgments/84979) | Wyrok ★
+- 2025-11-26 | SO | [III AUa 473/25](https://www.saos.org.pl/judgments/551501) | Wyrok
 - 2022-09-27 | SO | [I ACa 1084/21](https://www.saos.org.pl/judgments/477843) | Wyrok
 - 2022-08-24 | SO | [I ACa 325/22](https://www.saos.org.pl/judgments/473572) | Wyrok
 - 2022-07-29 | SO | [I ACa 680/21](https://www.saos.org.pl/judgments/488029) | Wyrok
@@ -27,6 +28,9 @@ Orzeczenia powołujące: *Ustawa z dnia 20 lipca 2000 r. o ogłaszaniu aktów no
 - 2018-07-05 | SO | [I ACa 1106/17](https://www.saos.org.pl/judgments/370149) | Wyrok
 - 2017-10-19 | SO | [I ACa 419/17](https://www.saos.org.pl/judgments/481108) | Wyrok
 - 2013-10-23 | SO | [VI ACa 420/13](https://www.saos.org.pl/judgments/43253) | Wyrok
+- 2026-06-09 | SO | [III AUa 391/26](https://www.saos.org.pl/judgments/550283) | Uzasadnienie
+- 2025-12-29 | SO | [III AUa 2811/25](https://www.saos.org.pl/judgments/550193) | Uzasadnienie
+- 2026-06-02 | SO | [VII U 682/26](https://www.saos.org.pl/judgments/548496) | Wyrok
 - 2026-04-22 | SO | [VII U 1959/25](https://www.saos.org.pl/judgments/546609) | Wyrok
 - 2025-12-04 | SO | [VII U 464/25](https://www.saos.org.pl/judgments/539759) | Wyrok
 - 2022-03-31 | SO | [XII C 2202/14](https://www.saos.org.pl/judgments/467144) | Wyrok
@@ -120,7 +124,7 @@ Orzeczenia powołujące: *Ustawa z dnia 20 lipca 2000 r. o ogłaszaniu aktów no
 - 2018-03-19 | SO | [XII C 2226/14](https://www.saos.org.pl/judgments/334006) | Uzasadnienie
 - 2017-10-25 | SO | [XII C 1416/17](https://www.saos.org.pl/judgments/316976) | Uzasadnienie
 
-## art. 4 (32)
+## art. 4 (33)
 
 - 2014-11-18 | TK | [K 23/12](https://www.saos.org.pl/judgments/206461) | Wyrok ★
 - 2009-06-30 | TK | [K 14/07](https://www.saos.org.pl/judgments/108971) | Wyrok ★
@@ -151,16 +155,18 @@ Orzeczenia powołujące: *Ustawa z dnia 20 lipca 2000 r. o ogłaszaniu aktów no
 - 2004-06-09 | SN | [I PK 708/03](https://www.saos.org.pl/judgments/82717) | Wyrok ★
 - 2009-01-29 | SN | [V CZ 93/08](https://www.saos.org.pl/judgments/89588) | Postanowienie
 - 2005-05-19 | SN | [III CO 7/05](https://www.saos.org.pl/judgments/163277) | Postanowienie
+- 2026-07-15 | SO | [III AUa 1406/24](https://www.saos.org.pl/judgments/551255) | Wyrok
 - 2018-08-08 | SO | [I ACa 93/18](https://www.saos.org.pl/judgments/359854) | Wyrok
 - 2015-06-15 | SO | [I ACa 1802/14](https://www.saos.org.pl/judgments/173380) | Wyrok
 - 2023-11-02 | SO | [IV Pa 39/23](https://www.saos.org.pl/judgments/508849) | Wyrok
 
-## art. 5 (7)
+## art. 5 (8)
 
 - 2005-03-22 | TK | [U 4/04](https://www.saos.org.pl/judgments/107571) | Postanowienie ★
 - 2004-07-13 | TK | [Tw 41/03](https://www.saos.org.pl/judgments/107131) | Postanowienie ★
 - 2004-03-22 | TK | [Tw 41/03](https://www.saos.org.pl/judgments/107129) | Postanowienie ★
 - 2003-08-21 | TK | [Tw 21/03](https://www.saos.org.pl/judgments/106658) | Postanowienie ★
+- 2026-07-15 | SO | [III AUa 1406/24](https://www.saos.org.pl/judgments/551255) | Wyrok
 - 2020-12-22 | SO | [I ACa 745/19](https://www.saos.org.pl/judgments/431091) | Wyrok
 - 2015-02-10 | SO | [III AUa 378/14](https://www.saos.org.pl/judgments/156376) | Wyrok
 - 2023-03-24 | SO | [III Ca 1944/21](https://www.saos.org.pl/judgments/505977) | Uzasadnienie
@@ -170,12 +176,19 @@ Orzeczenia powołujące: *Ustawa z dnia 20 lipca 2000 r. o ogłaszaniu aktów no
 - 2004-06-18 | TK | [Tw 13/04](https://www.saos.org.pl/judgments/107090) | Postanowienie ★
 - 2003-02-12 | TK | [U 1/02](https://www.saos.org.pl/judgments/106684) | Postanowienie ★
 
-## art. 9 (105)
+## art. 9 (117)
 
 - 2002-12-10 | TK | [K 27/02](https://www.saos.org.pl/judgments/206152) | Wyrok ★
+- 2026-05-20 | SO | [III AUa 943/25](https://www.saos.org.pl/judgments/548259) | Wyrok
 - 2026-04-28 | SO | [III AUa 595/25](https://www.saos.org.pl/judgments/545511) | Wyrok
+- 2025-11-19 | SO | [III AUa 198/25](https://www.saos.org.pl/judgments/551481) | Wyrok
 - 2025-07-07 | SO | [III AUa 147/25](https://www.saos.org.pl/judgments/542880) | Wyrok
+- 2026-06-09 | SO | [III AUa 391/26](https://www.saos.org.pl/judgments/550283) | Uzasadnienie
+- 2025-12-29 | SO | [III AUa 2811/25](https://www.saos.org.pl/judgments/550193) | Uzasadnienie
 - 2025-06-11 | SO | [III AUa 631/25](https://www.saos.org.pl/judgments/541214) | Uzasadnienie
+- 2026-10-29 | SO | [VII U 425/25](https://www.saos.org.pl/judgments/555795) | Wyrok
+- 2026-06-02 | SO | [VII U 1967/25](https://www.saos.org.pl/judgments/549091) | Wyrok
+- 2026-06-02 | SO | [VII U 682/26](https://www.saos.org.pl/judgments/548496) | Wyrok
 - 2026-04-22 | SO | [VII U 1959/25](https://www.saos.org.pl/judgments/546609) | Wyrok
 - 2026-03-07 | SO | [VII U 1167/25](https://www.saos.org.pl/judgments/545128) | Wyrok
 - 2026-01-19 | SO | [VII U 99/25](https://www.saos.org.pl/judgments/542232) | Wyrok
@@ -190,6 +203,11 @@ Orzeczenia powołujące: *Ustawa z dnia 20 lipca 2000 r. o ogłaszaniu aktów no
 - 2025-11-05 | SO | [VII U 1589/24](https://www.saos.org.pl/judgments/537511) | Wyrok
 - 2025-10-13 | SO | [VII U 1575/24](https://www.saos.org.pl/judgments/538313) | Wyrok
 - 2025-10-06 | SO | [VII U 1620/24](https://www.saos.org.pl/judgments/537135) | Wyrok
+- 2026-09-25 | SO | [VIII U 2882/26](https://www.saos.org.pl/judgments/554696) | Uzasadnienie
+- 2026-09-22 | SO | [VIII U 2259/26](https://www.saos.org.pl/judgments/553996) | Uzasadnienie
+- 2025-11-21 | SO | [VIII U 2308/25](https://www.saos.org.pl/judgments/548605) | Uzasadnienie
+- 2025-11-13 | SO | [VIII U 2233/25](https://www.saos.org.pl/judgments/548593) | Uzasadnienie
+- 2025-10-30 | SO | [VIII U 2180/25](https://www.saos.org.pl/judgments/553993) | Uzasadnienie
 - 2025-09-11 | SO | [VIII U 1965/25](https://www.saos.org.pl/judgments/535298) | Uzasadnienie
 - 2025-09-05 | SO | [VIII U 1220/25](https://www.saos.org.pl/judgments/535285) | Uzasadnienie
 - 2025-09-03 | SO | [VIII U 1392/25](https://www.saos.org.pl/judgments/535293) | Uzasadnienie
@@ -278,8 +296,10 @@ Orzeczenia powołujące: *Ustawa z dnia 20 lipca 2000 r. o ogłaszaniu aktów no
 - 2024-12-17 | SO | [VIII U 1982/24](https://www.saos.org.pl/judgments/526910) | Uzasadnienie
 - 2024-12-16 | SO | [VIII U 1924/24](https://www.saos.org.pl/judgments/526907) | Uzasadnienie
 
-## art. 10 (12)
+## art. 10 (17)
 
+- 2024-02-21 | SO | [III AUa 567/23](https://www.saos.org.pl/judgments/557265) | Wyrok
+- 2024-01-18 | SO | [III AUa 598/23](https://www.saos.org.pl/judgments/551340) | Wyrok
 - 2023-12-14 | SO | [III APa 8/23](https://www.saos.org.pl/judgments/504635) | Wyrok
 - 2022-09-20 | SO | [III AUa 1530/21](https://www.saos.org.pl/judgments/526426) | Wyrok
 - 2022-03-29 | SO | [III AUa 1202/21](https://www.saos.org.pl/judgments/475415) | Wyrok
@@ -290,6 +310,9 @@ Orzeczenia powołujące: *Ustawa z dnia 20 lipca 2000 r. o ogłaszaniu aktów no
 - 2020-11-19 | SO | [III AUa 88/20](https://www.saos.org.pl/judgments/440489) | Wyrok
 - 2020-11-19 | SO | [III AUa 115/20](https://www.saos.org.pl/judgments/440467) | Wyrok
 - 2016-05-25 | SO | [I ACa 1035/15](https://www.saos.org.pl/judgments/258004) | Wyrok
+- 2026-06-09 | SO | [III AUa 391/26](https://www.saos.org.pl/judgments/550283) | Uzasadnienie
+- 2025-12-29 | SO | [III AUa 2811/25](https://www.saos.org.pl/judgments/550193) | Uzasadnienie
+- 2026-06-02 | SO | [VII U 682/26](https://www.saos.org.pl/judgments/548496) | Wyrok
 - 2026-04-22 | SO | [VII U 1959/25](https://www.saos.org.pl/judgments/546609) | Wyrok
 - 2025-12-04 | SO | [VII U 464/25](https://www.saos.org.pl/judgments/539759) | Wyrok
 
@@ -423,11 +446,15 @@ Orzeczenia powołujące: *Ustawa z dnia 20 lipca 2000 r. o ogłaszaniu aktów no
 - 2025-07-07 | SO | [III AUa 147/25](https://www.saos.org.pl/judgments/542880) | Wyrok
 - 2025-06-11 | SO | [III AUa 631/25](https://www.saos.org.pl/judgments/541214) | Uzasadnienie
 
-## art. 21 (3)
+## art. 21 (7)
 
 - 2002-12-10 | TK | [K 27/02](https://www.saos.org.pl/judgments/206152) | Wyrok ★
+- 2026-06-09 | SO | [III AUa 391/26](https://www.saos.org.pl/judgments/550283) | Uzasadnienie
+- 2025-12-29 | SO | [III AUa 2811/25](https://www.saos.org.pl/judgments/550193) | Uzasadnienie
+- 2026-06-02 | SO | [VII U 682/26](https://www.saos.org.pl/judgments/548496) | Wyrok
 - 2026-04-22 | SO | [VII U 1959/25](https://www.saos.org.pl/judgments/546609) | Wyrok
 - 2025-12-04 | SO | [VII U 464/25](https://www.saos.org.pl/judgments/539759) | Wyrok
+- 2026-04-13 | SO | [VII Ca 106/26](https://www.saos.org.pl/judgments/554504) | Postanowienie
 
 ## art. 25 (1)
 

@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 14 lutego 1991 r. Prawo o notariacie.*
 
-Łącznie: **689** orzeczeń
-(pominięto 745 orzeczeń sądów rejonowych)
+Łącznie: **699** orzeczeń
+(pominięto 755 orzeczeń sądów rejonowych)
 
 ## art. 1 (22)
 
@@ -506,6 +506,10 @@ Orzeczenia powołujące: *Ustawa z dnia 14 lutego 1991 r. Prawo o notariacie.*
 - 1999-05-13 | SN | [III SZ 1/99](https://www.saos.org.pl/judgments/79038) | Wyrok ★
 - 1997-01-22 | SN | [III RN 56/96](https://www.saos.org.pl/judgments/77424) | Wyrok ★
 
+## art. 15 (1)
+
+- 2025-03-27 | SO | [II AKa 179/24](https://www.saos.org.pl/judgments/556567) | Wyrok
+
 ## art. 15 § 1 (1)
 
 - 2000-05-11 | SN | [III RN 117/99](https://www.saos.org.pl/judgments/79700) | Wyrok ★
@@ -525,10 +529,11 @@ Orzeczenia powołujące: *Ustawa z dnia 14 lutego 1991 r. Prawo o notariacie.*
 - 1997-10-07 | SN | [III RN 61/97](https://www.saos.org.pl/judgments/77861) | Wyrok ★
 - 1996-11-26 | SN | [III RN 30/96](https://www.saos.org.pl/judgments/77336) | Wyrok ★
 
-## art. 17 (2)
+## art. 17 (3)
 
 - 2000-05-11 | SN | [III RN 117/99](https://www.saos.org.pl/judgments/79700) | Wyrok ★
 - 1999-12-02 | SN | [III SZ 4/99](https://www.saos.org.pl/judgments/79412) | Wyrok ★
+- 2025-03-27 | SO | [II AKa 179/24](https://www.saos.org.pl/judgments/556567) | Wyrok
 
 ## art. 18 (5)
 
@@ -916,7 +921,7 @@ Orzeczenia powołujące: *Ustawa z dnia 14 lutego 1991 r. Prawo o notariacie.*
 - 2017-01-13 | SO | [XIII Ga 902/16](https://www.saos.org.pl/judgments/263546) | Uzasadnienie
 - 2016-07-25 | SO | [III Ca 592/16](https://www.saos.org.pl/judgments/247699) | Uzasadnienie
 
-## art. 80 (103)
+## art. 80 (104)
 
 - 2015-03-05 | SN | [I CNP 27/14](https://www.saos.org.pl/judgments/168455) | Postanowienie
 - 2024-07-09 | SO | [I AGa 130/23](https://www.saos.org.pl/judgments/521111) | Wyrok
@@ -994,6 +999,7 @@ Orzeczenia powołujące: *Ustawa z dnia 14 lutego 1991 r. Prawo o notariacie.*
 - 2015-02-03 | SO | [II C 982/13](https://www.saos.org.pl/judgments/129958) | Wyrok
 - 2014-10-16 | SO | [I C 1617/13](https://www.saos.org.pl/judgments/72956) | Wyrok
 - 2014-06-25 | SO | [I C 615/11](https://www.saos.org.pl/judgments/147921) | Wyrok
+- 2025-06-25 | SO | [V Ns 150/24](https://www.saos.org.pl/judgments/556120) | Postanowienie
 - 2024-12-12 | SO | [IV Po 19/24](https://www.saos.org.pl/judgments/518486) | Postanowienie
 - 2021-02-09 | SO | [II Ca 1032/20](https://www.saos.org.pl/judgments/438415) | Postanowienie
 - 2016-05-11 | SO | [IV Ca 617/16](https://www.saos.org.pl/judgments/229165) | Postanowienie
@@ -1098,7 +1104,7 @@ Orzeczenia powołujące: *Ustawa z dnia 14 lutego 1991 r. Prawo o notariacie.*
 - 2014-05-13 | SO | [II C 1542/13](https://www.saos.org.pl/judgments/58319) | Uzasadnienie
 - 2014-03-24 | SO | [III Ca 1198/13](https://www.saos.org.pl/judgments/42932) | Uzasadnienie
 
-## art. 80 § 3 (56)
+## art. 80 § 3 (57)
 
 - 1997-01-29 | TK | [W 6/96](https://www.saos.org.pl/judgments/205780) | Uchwała ★
 - 2015-01-13 | TK | [SK 34/12](https://www.saos.org.pl/judgments/160585) | Wyrok ★
@@ -1142,6 +1148,7 @@ Orzeczenia powołujące: *Ustawa z dnia 14 lutego 1991 r. Prawo o notariacie.*
 - 2017-02-15 | SO | [I C 761/16](https://www.saos.org.pl/judgments/277435) | Wyrok
 - 2016-10-25 | SO | [III C 1614/14](https://www.saos.org.pl/judgments/261779) | Wyrok
 - 2014-10-16 | SO | [I C 1617/13](https://www.saos.org.pl/judgments/72956) | Wyrok
+- 2025-06-25 | SO | [V Ns 150/24](https://www.saos.org.pl/judgments/556120) | Postanowienie
 - 2021-02-09 | SO | [II Ca 1032/20](https://www.saos.org.pl/judgments/438415) | Postanowienie
 - 2021-09-27 | SO | [III Ca 808/20](https://www.saos.org.pl/judgments/459286) | Uzasadnienie
 - 2021-03-31 | SO | [III Ca 1208/19](https://www.saos.org.pl/judgments/456983) | Uzasadnienie
@@ -1157,7 +1164,7 @@ Orzeczenia powołujące: *Ustawa z dnia 14 lutego 1991 r. Prawo o notariacie.*
 - 2014-05-13 | SO | [II C 1542/13](https://www.saos.org.pl/judgments/58319) | Uzasadnienie
 - 2014-03-24 | SO | [III Ca 1198/13](https://www.saos.org.pl/judgments/42932) | Uzasadnienie
 
-## art. 80 § 4 (13)
+## art. 80 § 4 (14)
 
 - 2020-10-07 | SO | [V ACa 380/20](https://www.saos.org.pl/judgments/424916) | Wyrok
 - 2019-02-15 | SO | [V AGa 642/18](https://www.saos.org.pl/judgments/413995) | Wyrok
@@ -1168,6 +1175,7 @@ Orzeczenia powołujące: *Ustawa z dnia 14 lutego 1991 r. Prawo o notariacie.*
 - 2015-04-07 | SO | [I ACa 221/14](https://www.saos.org.pl/judgments/173768) | Wyrok
 - 2014-01-08 | SO | [I ACa 401/12](https://www.saos.org.pl/judgments/34967) | Wyrok
 - 2015-02-03 | SO | [II C 982/13](https://www.saos.org.pl/judgments/129958) | Wyrok
+- 2025-06-25 | SO | [V Ns 150/24](https://www.saos.org.pl/judgments/556120) | Postanowienie
 - 2016-05-11 | SO | [IV Ca 617/16](https://www.saos.org.pl/judgments/229165) | Postanowienie
 - 2022-11-21 | SO | [X GC 667/22](https://www.saos.org.pl/judgments/488533) | Zarządzenie
 - 2016-02-23 | SO | [III Ca 1059/15](https://www.saos.org.pl/judgments/213871) | Uzasadnienie
@@ -1186,7 +1194,7 @@ Orzeczenia powołujące: *Ustawa z dnia 14 lutego 1991 r. Prawo o notariacie.*
 
 - 2025-03-24 | SO | [II AKa 215/23](https://www.saos.org.pl/judgments/531031) | Uzasadnienie
 
-## art. 81 (64)
+## art. 81 (65)
 
 - 1997-01-29 | TK | [W 6/96](https://www.saos.org.pl/judgments/205780) | Uchwała ★
 - 2015-01-13 | TK | [SK 34/12](https://www.saos.org.pl/judgments/160585) | Wyrok ★
@@ -1242,6 +1250,7 @@ Orzeczenia powołujące: *Ustawa z dnia 14 lutego 1991 r. Prawo o notariacie.*
 - 2014-06-05 | SO | [I C 1991/13](https://www.saos.org.pl/judgments/147738) | Wyrok
 - 2013-12-09 | SO | [I C 975/10](https://www.saos.org.pl/judgments/248168) | Wyrok
 - 2013-11-14 | SO | [I C 1478/13](https://www.saos.org.pl/judgments/143564) | Wyrok
+- 2025-06-25 | SO | [V Ns 150/24](https://www.saos.org.pl/judgments/556120) | Postanowienie
 - 2022-12-21 | SO | [VI Cz 423/22](https://www.saos.org.pl/judgments/480858) | Postanowienie
 - 2016-11-16 | SO | [II Ca 1915/16](https://www.saos.org.pl/judgments/282760) | Postanowienie
 - 2015-10-06 | SO | [V Ca 139/15](https://www.saos.org.pl/judgments/187098) | Postanowienie
@@ -1275,12 +1284,13 @@ Orzeczenia powołujące: *Ustawa z dnia 14 lutego 1991 r. Prawo o notariacie.*
 
 - 2013-02-22 | SO | [VI ACa 1361/11](https://www.saos.org.pl/judgments/12618) | Wyrok
 
-## art. 83 (5)
+## art. 83 (6)
 
 - 1997-01-29 | TK | [W 6/96](https://www.saos.org.pl/judgments/205780) | Uchwała ★
 - 2015-01-13 | TK | [SK 34/12](https://www.saos.org.pl/judgments/160585) | Wyrok ★
 - 2020-01-10 | SO | [I ACa 525/19](https://www.saos.org.pl/judgments/407797) | Wyrok
 - 2019-08-08 | SO | [I ACa 292/19](https://www.saos.org.pl/judgments/392883) | Wyrok
+- 2025-06-25 | SO | [V Ns 150/24](https://www.saos.org.pl/judgments/556120) | Postanowienie
 - 2013-11-19 | SO | [I Ca 106/13](https://www.saos.org.pl/judgments/142036) | Postanowienie
 
 ## art. 83 § 1 (5)
@@ -1360,7 +1370,7 @@ Orzeczenia powołujące: *Ustawa z dnia 14 lutego 1991 r. Prawo o notariacie.*
 
 - 2015-04-07 | SO | [I ACa 221/14](https://www.saos.org.pl/judgments/173768) | Wyrok
 
-## art. 86 (44)
+## art. 86 (47)
 
 - 2007-01-11 | SN | [II CSK 356/06](https://www.saos.org.pl/judgments/84941) | Wyrok ★
 - 2024-04-25 | SO | [II AKa 215/22](https://www.saos.org.pl/judgments/518576) | Wyrok
@@ -1386,6 +1396,9 @@ Orzeczenia powołujące: *Ustawa z dnia 14 lutego 1991 r. Prawo o notariacie.*
 - 2016-06-03 | SO | [I C 100/15](https://www.saos.org.pl/judgments/286242) | Wyrok
 - 2015-06-11 | SO | [II C 1747/13](https://www.saos.org.pl/judgments/177575) | Wyrok
 - 2013-12-09 | SO | [I C 975/10](https://www.saos.org.pl/judgments/248168) | Wyrok
+- 2026-08-10 | SO | [II Ca 3694/25](https://www.saos.org.pl/judgments/556749) | Postanowienie
+- 2026-07-17 | SO | [I Ca 107/26](https://www.saos.org.pl/judgments/551618) | Postanowienie
+- 2026-02-09 | SO | [II Ca 875/25](https://www.saos.org.pl/judgments/551399) | Postanowienie
 - 2023-03-31 | SO | [II Ca 1987/21](https://www.saos.org.pl/judgments/501779) | Postanowienie
 - 2017-03-30 | SO | [II Ca 1240/16](https://www.saos.org.pl/judgments/521430) | Postanowienie
 - 2017-01-23 | SO | [I Ns 932/13](https://www.saos.org.pl/judgments/269931) | Postanowienie
@@ -1847,7 +1860,7 @@ Orzeczenia powołujące: *Ustawa z dnia 14 lutego 1991 r. Prawo o notariacie.*
 
 - 2014-02-19 | SO | [I ACa 1011/13](https://www.saos.org.pl/judgments/39090) | Wyrok
 
-## art. 95 (15)
+## art. 95 (17)
 
 - 2013-02-06 | SN | [V CSK 130/12](https://www.saos.org.pl/judgments/100657) | Postanowienie
 - 2023-02-23 | SO | [I ACa 139/22](https://www.saos.org.pl/judgments/483714) | Wyrok
@@ -1857,6 +1870,8 @@ Orzeczenia powołujące: *Ustawa z dnia 14 lutego 1991 r. Prawo o notariacie.*
 - 2017-07-05 | SO | [I ACa 152/17](https://www.saos.org.pl/judgments/314084) | Wyrok
 - 2015-04-07 | SO | [I ACa 221/14](https://www.saos.org.pl/judgments/173768) | Wyrok
 - 2014-01-08 | SO | [I ACa 401/12](https://www.saos.org.pl/judgments/34967) | Wyrok
+- 2026-02-16 | SO | [II Ca 1996/25](https://www.saos.org.pl/judgments/551390) | Postanowienie
+- 2025-06-25 | SO | [V Ns 150/24](https://www.saos.org.pl/judgments/556120) | Postanowienie
 - 2016-11-21 | SO | [VI Gz 244/16](https://www.saos.org.pl/judgments/257731) | Postanowienie
 - 2016-02-23 | SO | [II Ns 1763/15](https://www.saos.org.pl/judgments/212033) | Postanowienie
 - 2014-12-17 | SO | [II Ca 1813/14](https://www.saos.org.pl/judgments/132505) | Postanowienie
@@ -1865,7 +1880,7 @@ Orzeczenia powołujące: *Ustawa z dnia 14 lutego 1991 r. Prawo o notariacie.*
 - 2015-08-10 | SO | [III Ca 613/15](https://www.saos.org.pl/judgments/185348) | Uzasadnienie
 - 2014-09-24 | SO | [III Ca 580/13](https://www.saos.org.pl/judgments/71785) | Uzasadnienie
 
-## art. 96 (41)
+## art. 96 (42)
 
 - 2021-04-12 | SO | [V AGa 126/19](https://www.saos.org.pl/judgments/452847) | Wyrok
 - 2019-12-12 | SO | [V ACa 834/17](https://www.saos.org.pl/judgments/404948) | Wyrok
@@ -1902,6 +1917,7 @@ Orzeczenia powołujące: *Ustawa z dnia 14 lutego 1991 r. Prawo o notariacie.*
 - 2014-02-14 | SO | [XV Cz 117/14](https://www.saos.org.pl/judgments/43634) | Postanowienie
 - 2014-02-14 | SO | [XV Cz 111/14](https://www.saos.org.pl/judgments/43633) | Postanowienie
 - 2014-02-14 | SO | [XV Cz 10/14](https://www.saos.org.pl/judgments/43632) | Postanowienie
+- 2026-10-05 | SO | [III Ca 1474/25](https://www.saos.org.pl/judgments/553299) | Uzasadnienie
 - 2023-03-02 | SO | [II Ca 3135/22](https://www.saos.org.pl/judgments/533149) | Uzasadnienie
 - 2019-10-28 | SO | [II C 1609/18](https://www.saos.org.pl/judgments/396529) | Zarządzenie
 - 2017-01-16 | SO | [III Ca 1011/16](https://www.saos.org.pl/judgments/268089) | Uzasadnienie
@@ -2216,7 +2232,7 @@ Orzeczenia powołujące: *Ustawa z dnia 14 lutego 1991 r. Prawo o notariacie.*
 
 - 2025-03-24 | SO | [II AKa 215/23](https://www.saos.org.pl/judgments/531031) | Uzasadnienie
 
-## (ogólnie) (64)
+## (ogólnie) (67)
 
 - 2025-01-14 | SO | [I ACa 3233/23](https://www.saos.org.pl/judgments/534659) | Wyrok
 - 2024-01-10 | SO | [I AGa 4/18](https://www.saos.org.pl/judgments/495079) | Wyrok
@@ -2258,6 +2274,7 @@ Orzeczenia powołujące: *Ustawa z dnia 14 lutego 1991 r. Prawo o notariacie.*
 - 2017-01-27 | SO | [I C 2538/15](https://www.saos.org.pl/judgments/279586) | Wyrok
 - 2016-09-29 | SO | [I C 1002/15](https://www.saos.org.pl/judgments/253826) | Wyrok
 - 2015-08-26 | SO | [I C 365/14](https://www.saos.org.pl/judgments/182319) | Wyrok
+- 2026-02-26 | SO | [II Ca 2897/24](https://www.saos.org.pl/judgments/551393) | Postanowienie
 - 2020-07-06 | SO | [I Ns 1348/16](https://www.saos.org.pl/judgments/423217) | Postanowienie
 - 2020-02-04 | SO | [II Ns 1003/18](https://www.saos.org.pl/judgments/409600) | Postanowienie
 - 2018-09-25 | SO | [II Ns 822/18](https://www.saos.org.pl/judgments/357038) | Postanowienie
@@ -2269,6 +2286,8 @@ Orzeczenia powołujące: *Ustawa z dnia 14 lutego 1991 r. Prawo o notariacie.*
 - 2015-10-15 | SO | [II Ns 460/14](https://www.saos.org.pl/judgments/184019) | Postanowienie
 - 2014-06-05 | SO | [II Ca 202/14](https://www.saos.org.pl/judgments/51944) | Postanowienie
 - 2014-01-29 | SO | [II Cz 1536/13](https://www.saos.org.pl/judgments/34462) | Postanowienie
+- 2026-09-18 | SO | [III Ca 655/26](https://www.saos.org.pl/judgments/553404) | Uzasadnienie
+- 2026-09-10 | SO | [III Ca 917/25](https://www.saos.org.pl/judgments/552344) | Uzasadnienie
 - 2023-03-27 | SO | [III Ca 2199/21](https://www.saos.org.pl/judgments/506142) | Uzasadnienie
 - 2022-12-27 | SO | [III Ca 1331/21](https://www.saos.org.pl/judgments/505590) | Uzasadnienie
 - 2021-04-27 | SO | [I Ns 306/20](https://www.saos.org.pl/judgments/444578) | Zarządzenie

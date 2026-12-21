@@ -1,0 +1,41 @@
+---
+title: "Porozumienie o przywilejach i immunitetach Międzynarodowej Agencji Energii Atomowej, przyjęte przez Radę Zarządzających Agencji dnia 1 lipca 1959 r."
+address: WDU19700280222
+eli: DU/1970/222
+publisher: DU
+year: 1970
+pos: 222
+act_type: Porozumienie
+status: obowiązujący
+domain: null
+source: pdf
+---
+
+# POLSKIEJ ,RZE'CZYPOSI>-OLIT·EJ 'LUDOWEJ, Warszawa, dola ,24 listopada" 1970: f.
+
+| Pole | Wartość |
+|---|---|
+| Adres publikacyjny | Dz.U. 1970 nr 28 poz. 222 |
+| ISAP | WDU19700280222 |
+| Typ aktu | Porozumienie |
+| Status | obowiązujący |
+| W mocy | tak |
+| Data ogłoszenia | 1970-06-15 |
+| Ostatnia zmiana | 2014-12-31 |
+| Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19700280222) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1970/222/text.pdf) |
+
+T IlBS c: Poz.: , UMOW A
+222.;;...·Porozumienie o przywilejach ~1' imrilUnitetach Między,narodowej Agencji Ęnergii ·Atomowej, przyjęte przez RaAgencji dnia l lipca 1959 r, • 298 d11ia3b spra·wie . '. . PolskI, do 1'0r6zumfenia o przywilejach iimqiuhitetach Agencji Energii Atomowej, przez Agencji dnia l lipca 19'59 r. . 298 .RADY MINISTRÓW 224 - z dnia 6.·listopada. 1970 r. w sprawie nadzoru 1 kontroli sprawowanych przez organy administracji. wodnej. • 30Q O:B W I E S Z C Z E N J E ,225 ,Komisji , Planowania przy Radzie Ministrów z: dnia 21 1970 r. w ,sprawi,e ' ,jednolitego .te.kstu Rady Ministrów z dnia 4 1958 sprawIe zasad i' trybu przekazywania w ,ramachadministrapji instytucji ,niei' innych obiektów ., 300 OSWIADCZENIA 226 - z dnia·l 4 1970,r; w sprpwie uczes,tnictwa ·Mauritiusa w Konwencji . kolizji . praw· w przedmiocieforrriy testamentowych; w Hadze dnia 5 19,61 r. . 303 '2i7 - z dnia 22: październik~ 1970 r. (dotyczące ratyfikacji przez Kamerun I Panamę Międzynatodowejkonw:encjl . (nr 10) w sprawie wieku dopuszczania dzieci do pracy w rolhictwle, 'Genewie' dnia 16' da 1921 r. ,. '. ' . •' 303 228 - z dnia 22 ":1970r. Izrael. Kamerun i wepcji (nr pracy dla marynJfzy, w Genui dnia 10 lipca 1920 r; 303 ·279 .. ;~zqnia:27 pażdziel:l1lka: 1970r< w sprawie ,ratyfikacji przez Tunezję I hnjlmę KOllwencjl (nr 22j'.,dotyczi\cej . umowyhajmu .marynarzy, w Genewie 'dnia 24 czerwca 1926 r.. ' . ' • ' . . . . ' . ,,30a ~ 230 ~. z/dnla>27 paździer'nika 19:70 r . •w 'sprawie ratyfikacji przez Ukraińską SocjaHslyczrt4 Rep~bli![ęRadzi~k4 Konwencji(nC 27) .wskazywania wagi na ,na kach, dnia., 21 · €zerwcal929 r. '.'. ",.,i'.. . 304 " 231 -'- z' dnia 27 r. w .sprawie ratyfikacji przez Socjalistycznycb Republik.
+l · .Konwencji (nr '69) kwalilikac;yjne.. g9 kuchariy w Seattle cjnia 27 czerwca 1946 r. • • . ." . '.. .... . 304 ,232 ~z .dnia29 p.a~d~ierhika 1970- T.W· sprawie Przystąpienia Suazido Konwencji VI sprawie pewnycli 'ż~'gadkoli,zji ustaw·. o w Hadze dnia 12 kwietnia 193Q r. .. 304 , 233 .... ·zdpia 29. r. w sprawie. RepublikJ Cypru do Konwencji o, ujedpostajniliniu "niektóryc,\1 przewozu umowny, w Guadalajilra' dnia 18 1961 r. . " ' . ' .: . a04
+23.- z dnia 29 'PaździeTllika 1970 r .. w ·sprawie ratyfikacji przez Panamę'j Mauritius 'Międzynarod~węj konwencji . (nr 11) o j ·koahcji pracowników rolnych, Genewie dnia r. 305 235 .-:, źdnia 30 'październik~1970 i\ w sprawie J"atyfikacjlprzez Ukraińską Socjalistyczną Republikę' Radiieck4 ',-i· Konwencji (nr. 23) repatriacji ,marynarzy, Genewie /dnia 23, ezeTwca 1926' r. . • 305 236-:- z;d'nia 30. października .1910 r. w spr~wie ratyfikacji przez tunezję I Pana~ęMiędzynarodowejkonwencjl (hr '16) o. lekarskich dzieci I zatrudnionych na, statkacb,przy\ w Qenewie, dnia' 11 listopada 1921 r.. . • . . ' . . . . . . . . '. ' . 305 dnia '30 r. ·w 'sprawie ratyftkacjl przez Mauritius kGllwen'cjj' nr 'l,. nr 5, 7,. nr 12, . nr. 17, nr. 29, nr 42 l nr 98 Organizacji Pra!=y 305 238 .,-, z dni? 30, paź,dziernlka 1970 wsprawie~,ralyflkacjiprzez Ukraińską Socjalistyczną Republikę .Radziecką Konwencji (nr 73) lekarskiego marynarzy, w SeaUle dnia, 29 ca 1946 r. . . . . . :- .. .....•......• 306 _,239,- z dnia 3i ,października' i970.r. ,w "s'prawie"l,przyjęGia, przez W.ęgrY" Konwencji o Międzyrzą.dowej Morskiej o' 'Ot.ganizaoji' poradózej, woj..·Genewie .dnia 6IUA*<a. 1948 r.
+z 1910 .r . • orpz, Nepal ,Konstytucji Pocztowego i innycb aktów XV Kongresu Swiatowego '• .
+Pocztowego, Wo Wiedniu , dnia 10 lipca 1964 r, . 306 r 241 - ·z dnla 3'1 1970. . r..o 'w' sprawie przez Uban'o oraz-..
+o liniach Londynie dnia ó kwietnia 1966 r. , . . .. 306 242 ;;~~Jlnią,'31ipaźdzlernika:.tę'łO ro. ,w sprawie.. uczestniclwil : szeregu. państw w Międzv.narodq.wei'.o ~on)Ve!1~jl,:wsW'a JoorID>'. pod.ptsu. w,Now,ym:l JOFku,dnia •• , "'19'66'T <", ..' . ;~. ., ..•.. " .' "' " ,. •. . . .' ...... \ ' . / . 30T 243 --";·z'"'dni!ł9t·P:~~9zi~r~ika· J 970 it; :'W ,(s:prawję:A~I',i.Wtą.pienlaStitnów Zjednoczonych Ameryki d~ Konwencji do : r. '. ' ._ przez . :" Ogólne - , Zgromadzenie '13 lqtego; 1946' 307 -' Dziennik Ustaw Nr, 28 -, , p O Ił O zu t.ł fE N JE , o przywtJeJacb~HDlmunłtetach ~lędz}'narQdowe.J Agencji EnergII Atomowej, przyjęte prze:z Ra~ę ,Zarządzających.Ag~ncji ,dnia ldipc:a-1959 r.
+W imieniu Polskiej RAbA PANSTWA POLSKIEJ; RZECZYPOSPOLITEJ LUDOWEJ , pddaj~ do powszechnej wiadomości: Dnia} lipca 1959ro zostało przy jęte, przez Radę z'ar1.4d~ających Międzynarodowej Agen,cji Energii Atomowej ,Po rozumienie o przywil,ejach iimmpnitetach" Międzynarodowej Agencji Energii Atomowej: rP9 zaz~ajomienib się z pówyz~zym; Porozumieniem Rada Państwa uznała je i "uznaje ;za. słuszne z za~!rzeżelłi,ein do /§, 26 i § '34 tego Porozumienia, spory interpretacji albo stosowania Porozumienia v,rnoszone do Trybunalu tyllco za wszystkich stron sporu oraz, Polslca Ludowa zastrzega' s'Obie,.,prawo nieprzyjęcia opinii doradczej Trybunału jako ostatecznego rozstrzygnięcia. sporUj 'oświad cza, postanawia to Porozumienie w. imieniu Polsldej Ludowej, oraz przyrzeka, • ono niezmiennie zachowywane. ' , Na dowód czegowyda'ny zo~tał Akt niniejszy, opatrzony ',pieczęcią Polskiej'Rzeczypospolilej Ludo~ejo Dano w W,arszawi~, dnia 15 czerwca 197,0 roku.
+L. S.
+Miirisfer Spraw Zagrimicznych: w zo.J. Wjni~wjcz (Tekst porcizum!e91a zamieszczony jest w załącźnllću do qlniejszegO}lUmeru.o) ·· 223 OSWIADCZENIE. ~lĄnOWE z dnia 31 }aździer:nika 1970 r.
+w sprawie przystąpieniił '.Polski dQ' P~rozumienia, o pl'zywlle Jachl immunitetach Międzynarodowej Agencji Ęnergll " . przez J lipca 1959r.
+'Podaje) się niniejslymdo wiadomąści,że zgodnie z §,38 deralriej, ,o· tyle, o 'ile prawo to nie' zostaJó: ,u<:hylon,e Porozumienia przez ',' podwójnego 'opodatk,owapia;, wilj Agencji Energii Atomowej, ,przy I. .. ' ,' jętego przez Radę Za Irak ' '. dnia 23liśtopada 1960 r;, " Agepcji l lipca 1959 .. ro, r., 'Idnia Npwa~elandia' ~ • . ..,' ., dnia 22 ,czerwca ' 1961 24 lipca 1910 ro Dyrektorowi Generalnemu Jn(.ije, .. ;. . •.• dnia r., 10 .lmirca 1961 rodowej Energii Atomowej przez Szwecja .••. . •• ', ' dnia" 8 ,1961 r o, Wielka Bryta~nia. (fnia ~ 19 wrze~nia: t961 r.': DOKument ten zawrera 'zastrzeżenie tlo §26 i§ 34 tego pb}Ozumienia, ',albo sloso-, z klóre\Jo ma," obecnie wnoszone do 'brzmienie: WE!'go T:rybuna!uŚprawi'ec:lliwości tylko ia zgodą wszystkich ,,1. Rząd Zjednoczonego Królestwa Wielkiej ~i'ytanii stron -sporu oraz że Polska Rzeczpos:polUa, Ludowa zast.r~ do przyznania ",jakiejkolwiek ga so,bie pra wo nieprzy opinii .. doradczej 'osobie.: która jest obywatelem ZjednOCZ()ilegp .'J(ró jakoostatecznego'cozstrzygilięcia sporuo ' lest'fa' i kolonii, albo, przy stosowaniu Porozu Il1 ienia Ponadto 'podaje, się, do wiadomości, że ,następujące pań- dO' Rodezji -jakiejkolwiek .·osobie, .stwa złożyłys.wo.j.e dokum~nty przyjęcia wymienionego po- która. 'je'śt obywatelem ' Zjednoczonego' -Królestwa rozumienia: I lub ..' obywatelem ,Rodezji' -... :}'.AmmunHetów przewi-/ Finlandia. dnia 29 lipca , 1960 r:, dzianydl w:,.," ;'.;" 'Nierrilecka"'Rep'ublika ~.':, ' na Fedetal- , § 18 pkt a (IiI), (V) i, (VI), o . . '~·..o .. ;. ". dz:iIa 4 sieti;nia 1%0 r.§' 18 •p kt b.L w takim zakresie;' w jakim: ::postano , •• Ni.e!llicckiej Republiki, Federal-' - wienili tego piżepisu ' wymagają',przyznania' przywi nej zaSl.pegasohie,w lejów· 1. immunitetów, o.: klóI.ych., mo:.wa w ,§, 2~ +.
+(II) lego 'Porozumienia, pra: ·t,.
+woopodatkowan.ia obywateli Nim€ ieckiE!j Republiki Fe- .. ' §2Ó Iub§ 23 pkt a i f, '.
+

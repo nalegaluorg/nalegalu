@@ -2,10 +2,10 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 16 lutego 2007 r. o zmianie ustawy - Kodeks cywilny*
 
-Łącznie: **348** orzeczeń
+Łącznie: **350** orzeczeń
 (pominięto 148 orzeczeń sądów rejonowych)
 
-## art. 1 (59)
+## art. 1 (60)
 
 - 2013-01-22 | TK | [P 46/09](https://www.saos.org.pl/judgments/111639) | Wyrok ★
 - 2015-10-28 | SN | [II CSK 787/14](https://www.saos.org.pl/judgments/243699) | Wyrok ★
@@ -19,6 +19,7 @@ Orzeczenia powołujące: *Ustawa z dnia 16 lutego 2007 r. o zmianie ustawy - Kod
 - 2010-07-15 | SN | [IV CSK 146/10](https://www.saos.org.pl/judgments/92641) | Wyrok ★
 - 2009-09-24 | SN | [IV CSK 43/09](https://www.saos.org.pl/judgments/90925) | Wyrok ★
 - 2009-01-28 | SN | [IV CSK 386/08](https://www.saos.org.pl/judgments/89567) | Wyrok ★
+- 2022-02-08 | SO | [I ACa 1007/21](https://www.saos.org.pl/judgments/547821) | Wyrok
 - 2021-11-30 | SO | [I ACa 954/20](https://www.saos.org.pl/judgments/465123) | Wyrok
 - 2021-11-05 | SO | [I ACa 380/20](https://www.saos.org.pl/judgments/516911) | Wyrok
 - 2020-11-27 | SO | [I ACa 164/20](https://www.saos.org.pl/judgments/432389) | Wyrok
@@ -358,7 +359,7 @@ Orzeczenia powołujące: *Ustawa z dnia 16 lutego 2007 r. o zmianie ustawy - Kod
 
 - 2018-12-12 | SO | [I ACa 1394/16](https://www.saos.org.pl/judgments/372829) | Wyrok
 
-## (ogólnie) (112)
+## (ogólnie) (113)
 
 - 2025-07-03 | SO | [I ACa 2462/23](https://www.saos.org.pl/judgments/541967) | Wyrok
 - 2023-03-29 | SO | [I ACa 741/22](https://www.saos.org.pl/judgments/539275) | Wyrok
@@ -398,6 +399,7 @@ Orzeczenia powołujące: *Ustawa z dnia 16 lutego 2007 r. o zmianie ustawy - Kod
 - 2017-06-06 | SO | [I ACa 45/17](https://www.saos.org.pl/judgments/331971) | Wyrok
 - 2017-04-06 | SO | [I ACa 1080/16](https://www.saos.org.pl/judgments/283339) | Wyrok
 - 2017-01-20 | SO | [I ACa 2131/15](https://www.saos.org.pl/judgments/277238) | Wyrok
+- 2016-10-19 | SO | [I ACa 413/16](https://www.saos.org.pl/judgments/547868) | Wyrok
 - 2016-10-14 | SO | [I ACa 532/16](https://www.saos.org.pl/judgments/253452) | Wyrok
 - 2016-07-28 | SO | [I ACa 404/16](https://www.saos.org.pl/judgments/250696) | Wyrok
 - 2016-06-30 | SO | [I ACa 670/16](https://www.saos.org.pl/judgments/388505) | Wyrok

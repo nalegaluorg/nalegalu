@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 12 stycznia 1991 r. o podatkach i opłatach lokalnych.*
 
 Łącznie: **139** orzeczeń
-(pominięto 89 orzeczeń sądów rejonowych)
+(pominięto 91 orzeczeń sądów rejonowych)
 
 ## art. 1 (40)
 

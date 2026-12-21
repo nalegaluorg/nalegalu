@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2010-09-24 |
 | Data wydania | 2010-11-19 |
-| Ostatnia zmiana | 2026-03-26 |
+| Ostatnia zmiana | 2026-12-10 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20102171427) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2010/1427/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -511,7 +511,7 @@ source: pdf
 
 - **1)** podmiotom, o których mowa w art. 46 ust. 1, w zakresie niezbędnym do realizacji ustawowych zadań;
 - **2)** podmiotom, o których mowa w art. 46 ust. 2 pkt 1, po wykazaniu interesu faktycznego;
-- **3)** podmiotom, o których mowa w art. 4 ust. 1 pkt 1, 17, 18 i 20 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe, oraz instytucji utworzonej na podstawie art. 105 ust. 4 tej ustawy;
+- **3)** podmiotom, o których mowa w art. 4 ust. 1 pkt 1, 17, 18 i 20a ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe, oraz instytucji utworzonej na podstawie art. 105 ust. 4 tej ustawy;
 - **4)** notariuszom;
 - **5)** dostawcom publicznie dostępnych usług telekomunikacyjnych;
 - **6)** spółdzielczym kasom oszczędnościowo-kredytowym;
@@ -1196,9 +1196,9 @@ source: pdf
 
 3. Udostępnianie danych w drodze weryfikacji, o której mowa w ust. 1, polega na porównaniu przekazanych danych z danymi zawartymi w rejestrze PESEL. Wynikiem udostępniania danych w tym trybie jest potwierdzenie zgodności przekazanych danych albo raport niezgodności danych.
 
-**Art. 49a.**
+**Art. 49a.** [1. Podmiotom, o których mowa w art. 4 ust. 1 pkt 1, 17, 18 i 20 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe, spółdzielczym kasom oszczędnościowo-kredytowym, Krajowej Spółdzielczej Kasie Oszczędnościowo-Kredytowej, firmom inwestycyjnym, o których mowa w art. 3 pkt 33 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi (Dz. U. z 2024 r. poz. 722, z późn. zm. ), lub towarzystwom funduszy inwestycyjnych, o których mowa w art. 2 pkt 3 ustawy z dnia 27 maja 2004 r. o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi (Dz. U. z 2026 r. poz. 60 i
 
-1. Podmiotom, o których mowa w art. 4 ust. 1 pkt 1, 17, 18 i 20 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe, spółdzielczym kasom oszczędnościowo-kredytowym, Krajowej Spółdzielczej Kasie Oszczędnościowo-Kredytowej, firmom inwestycyjnym, o których mowa w art. 3 pkt 33 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi (Dz. U. z 2024 r. poz. 722, z późn. zm. ), lub towarzystwom funduszy inwestycyjnych, o których mowa w art. 2 pkt 3 ustawy z dnia 27 maja 2004 r. o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi (Dz. U. z 2026 r. poz. 60 i 176), udostępnia się odpłatnie z rejestru PESEL dane o seriach, numerach i datach ważności ważnych dowodów osobistych ich klientów, wydanych na skutek zmiany dowodu osobistego, odpowiednio na warunkach określonych w art. 48 ust. 1 pkt 1 i 2, w celu weryfikacji aktualności i aktualizacji tych danych.
+- **176)** , udostępnia się odpłatnie z rejestru PESEL dane o seriach, numerach i datach ważności ważnych dowodów osobistych ich klientów, wydanych na skutek zmiany dowodu osobistego, odpowiednio na warunkach określonych w art. 48 ust. 1 pkt 1 i 2, w celu weryfikacji aktualności i aktualizacji tych danych.] <1. Podmiotom, o których mowa w art. 4 ust. 1 pkt 1, 17, 18 i 20a ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe, spółdzielczym kasom oszczędnościowo-kredytowym, Krajowej Spółdzielczej Kasie Oszczędnościowo-Kredytowej, firmom inwestycyjnym, o których mowa w art. 3 pkt 33 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi (Dz. U. z 2024 r. poz. 722, z późn. zm. ), lub towarzystwom funduszy inwestycyjnych, o których mowa w art. 2 pkt 3 ustawy z dnia 27 maja 2004 r. o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi (Dz. U. z 2026 r. poz. 60, z późn. zm. ), udostępnia się odpłatnie z rejestru PESEL dane o seriach, numerach i datach ważności ważnych dowodów osobistych ich klientów, wydanych na skutek zmiany dowodu osobistego, odpowiednio na warunkach określonych w art. 48 ust. 1 pkt 1 i 2, w celu weryfikacji aktualności i aktualizacji tych danych.>
 
 2. Podmiotom, o których mowa w ust. 1, dane mogą być udostępniane za pośrednictwem instytucji utworzonej na podstawie art. 105 ust. 4 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe.
 
@@ -1241,10 +1241,10 @@ source: pdf
 
 **Art. 55.** Opłaty pobrane za udostępnienie danych stanowią dochód budżetu państwa.
 
-**Art. 56.** Rada Ministrów określi, w drodze rozporządzenia: [1) wysokość, sposób i terminy uiszczania opłaty za udostępnienie danych jednostkowych z rejestru mieszkańców oraz rejestru PESEL, a także za udostępnianie danych za pomocą urządzeń teletransmisji, w drodze weryfikacji, o której mowa w art. 49 ust. 1, oraz sposób dokumentowania uiszczenia opłaty,]
+**Art. 56.** Rada Ministrów określi, w drodze rozporządzenia:
 
 - **1)** wysokość, sposób i terminy uiszczania opłaty za udostępnianie danych jednostkowych z rejestru mieszkańców oraz rejestru PESEL, za udostępnianie danych za pomocą urządzeń teletransmisji danych, w drodze weryfikacji, o której mowa w art. 49 ust. 1, a także za udostępnianie serii, numeru i daty ważności ważnego dowodu osobistego, o którym mowa w art. 49a ust. 1, oraz sposób dokumentowania uiszczenia opłaty,
-- **2)** sposób obliczania wysokości oraz sposób i terminy uiszczania opłaty za udostępnianie danych podmiotom, o których mowa w art. 46 ust. 2 pkt 2, a także sposób dokumentowania uiszczenia opłaty – uwzględniając, że wysokość opłaty powinna być zróżnicowana w zależności od sposobu i zakresu udostępniania danych. <– mając na uwadze sposób udostępniania danych, a także uwzględniając, że wysokość opłaty powinna być zróżnicowana w zależności od sposobu i zakresu udostępniania danych, a sposób i terminy uiszczania opłat nie powinny stwarzać nadmiernych obciążeń dla podmiotów występujących o udostępnianie danych.>
+- **2)** sposób obliczania wysokości oraz sposób i terminy uiszczania opłaty za udostępnianie danych podmiotom, o których mowa w art. 46 ust. 2 pkt 2, a także sposób dokumentowania uiszczenia opłaty – mając na uwadze sposób udostępniania danych, a także uwzględniając, że wysokość opłaty powinna być zróżnicowana w zależności od sposobu i zakresu udostępniania danych, a sposób i terminy uiszczania opłat nie powinny stwarzać nadmiernych obciążeń dla podmiotów występujących o udostępnianie danych.
 
 **Art. 57.**
 

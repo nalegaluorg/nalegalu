@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2017-12-08 |
 | Data wydania | 2018-01-03 |
-| Ostatnia zmiana | 2026-05-29 |
+| Ostatnia zmiana | 2026-11-03 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000009) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2018/9/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne
@@ -58,7 +58,7 @@ source: pdf
 - **6)** jednostka fizyczna połączenia międzysystemowego – element techniczny łączący system z systemem przesyłowym elektroenergetycznym innego państwa członkowskiego Unii Europejskiej, dostarczający moc do systemu;
 - **7)** jednostka fizyczna redukcji zapotrzebowania – jednostkę fizyczną dostarczającą moc do systemu przez czasowe ograniczenie poboru energii elektrycznej z sieci elektroenergetycznej w wyniku wykorzystania:
     - **a)** sterowanego odbioru lub
-    - **b)** niebędącej odrębną jednostką fizyczną wytwórczą jednostki wytwórczej, o której mowa w art. 3 pkt 43 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2024 r. poz. 266, 834, 859, 1847 i 1881oraz z 2025 r. poz. 303), lub magazynem energii elektrycznej, wraz z urządzeniami i instalacjami odbiorcy końcowego;
+    - **b)** niebędącej odrębną jednostką fizyczną wytwórczą jednostki wytwórczej, o której mowa w art. 3 pkt 43 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2026 r. poz. 43, 516, 607 i 900), lub magazynem energii elektrycznej, wraz z urządzeniami i instalacjami odbiorcy końcowego;
 
 - **8)** jednostka fizyczna wytwórcza – jednostkę fizyczną będącą jednostką wytwórczą, o której mowa w art. 3 pkt 43 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne, lub magazynem energii elektrycznej;
 - **9)** jednostka fizyczna wytwórcza istniejąca – jednostkę fizyczną wytwórczą przyłączoną do systemu i oddaną do eksploatacji przed rozpoczęciem certyfikacji ogólnej, do udziału w której zostanie zgłoszona ta jednostka;
@@ -71,10 +71,10 @@ source: pdf
 - **16)** jednostka fizyczna zagraniczna wytwórcza – jednostkę fizyczną wytwórczą zlokalizowaną w państwie członkowskim Unii Europejskiej, którego system elektroenergetyczny jest bezpośrednio połączony z systemem;
 - **17)** jednostka fizyczna zagraniczna redukcji zapotrzebowania – jednostkę fizyczną redukcji zapotrzebowania zlokalizowaną w państwie członkowskim Unii Europejskiej, którego system elektroenergetyczny jest bezpośrednio połączony z systemem;
 - **17a)** jednostka wytwórcza – jednostkę wytwórczą, o której mowa w art. 3 pkt 43 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne, lub inny wyodrębniony zespół urządzeń służących do wytwarzania energii elektrycznej;
-- **17b)** limit emisji – emisję wynoszącą nie więcej niż 550 g dwutlenku węgla pochodzącego z paliw kopalnych na kWh wytworzonej energii elektrycznej;
+- **17b)** limit emisji – emisję wynoszącą niewięcej niż 550 g dwutlenku węgla pochodzącego z paliw kopalnych na kWh wytworzonej energii elektrycznej;
 - **17c)** linia bezpośrednia – linię bezpośrednią w rozumieniu art. 3 pkt 11f ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne;
 - **18)** magazyn energii elektrycznej – magazyn energii elektrycznej, o którym mowa w art. 3 pkt 10k ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne;
-- **19)** moc osiągalna brutto jednostki fizycznej wytwórczej – potwierdzoną testami maksymalną moc czynną, przy której jednostka fizyczna wytwórcza może pracować przy parametrach nominalnych przez czas nie krótszy niż 4 kolejne godziny, bez uszczerbku dla trwałości tej jednostki;
+- **19)** moc osiągalna brutto jednostki fizycznej wytwórczej – potwierdzoną testami maksymalną moc czynną, przy której jednostka fizyczna wytwórcza może pracować przy parametrach nominalnych przez czas niekrótszy niż 4 kolejne godziny, bez uszczerbku dla trwałości tej jednostki;
 - **20)** moc osiągalna netto jednostki fizycznej wytwórczej – moc osiągalną brutto jednostki fizycznej wytwórczej pomniejszoną o moc zużywaną przez urządzenia i układy technologiczne tej jednostki niezbędne do wytwarzania energii elektrycznej lub energii elektrycznej i ciepła;
 - **21)** moc osiągalna jednostki fizycznej redukcji zapotrzebowania – wielkość maksymalnego czasowego ograniczenia mocy pobieranej z sieci elektroenergetycznej przez jednostkę fizyczną redukcji zapotrzebowania, zmierzonego we wszystkich punktach pomiarowo-rozliczeniowych tej jednostki w miejscach połączenia z siecią;
 - **22)** moc osiągalna netto jednostki rynku mocy – sumę mocy osiągalnych netto wszystkich jednostek fizycznych wytwórczych albo sumę mocy osiągalnych wszystkich jednostek fizycznych redukcji zapotrzebowania wchodzących w skład jednostki rynku mocy;
@@ -108,15 +108,15 @@ source: pdf
 - **4)** certyfikację do aukcji uzupełniającej – w celu utworzenia jednostek rynku mocy i dopuszczenia ich do aukcji uzupełniającej;
 - **5)** certyfikację do aukcji dogrywkowej – w celu utworzenia jednostek rynku mocy i dopuszczenia ich do aukcji dogrywkowej.
 
-2. Certyfikację ogólną rozpoczyna się nie później niż w 2. tygodniu każdego roku, a kończy nie później niż w 11. tygodniu tego roku.
+2. Certyfikację ogólną rozpoczyna się niepóźniej niż w 2. tygodniu każdego roku, a kończy niepóźniej niż w 11. tygodniu tego roku.
 
-3. Certyfikację do aukcji głównej rozpoczyna się 14 tygodni przed aukcją główną, a kończy nie później niż w 4. tygodniu przed aukcją główną.
+3. Certyfikację do aukcji głównej rozpoczyna się 14 tygodni przed aukcją główną, a kończy niepóźniej niż w 4. tygodniu przed aukcją główną.
 
-3a. Certyfikacja do aukcji dogrywkowej trwa 5 tygodni i rozpoczyna się w 4. tygodniu po dniu wejścia w życie rozporządzenia, o którym mowa w art. 39a ust. 4, a kończy nie później niż 14 dni przed rozpoczęciem aukcji dogrywkowej.
+3a. Certyfikacja do aukcji dogrywkowej trwa 5 tygodni i rozpoczyna się w 4. tygodniu po dniu wejścia w życie rozporządzenia, o którym mowa w art. 39a ust. 4, a kończy niepóźniej niż 14 dni przed rozpoczęciem aukcji dogrywkowej.
 
-4. Certyfikację do aukcji dodatkowych rozpoczyna się nie później niż 16 tygodni przed aukcjami dodatkowymi, a kończy nie później niż w 4. tygodniu przed aukcjami dodatkowymi.
+4. Certyfikację do aukcji dodatkowych rozpoczyna się niepóźniej niż 16 tygodni przed aukcjami dodatkowymi, a kończy niepóźniej niż w 4. tygodniu przed aukcjami dodatkowymi.
 
-4a. Certyfikacja do aukcji uzupełniającej trwa nie krócej niż 4 tygodnie i rozpoczyna się nie wcześniej niż po ogłoszeniu ostatecznych wyników aukcji dodatkowych na dany rok dostaw, a kończy nie później niż 10 dni przed rozpoczęciem aukcji uzupełniającej.
+4a. Certyfikacja do aukcji uzupełniającej trwa niekrócej niż 4 tygodnie i rozpoczyna się niewcześniej niż po ogłoszeniu ostatecznych wyników aukcji dodatkowych na dany rok dostaw, a kończy niepóźniej niż 10 dni przed rozpoczęciem aukcji uzupełniającej.
 
 5. W procesie certyfikacji operator systemu dystrybucyjnego współpracuje z operatorem w sposób i w terminach określonych w regulaminie rynku mocy, o którym mowa w art. 83. Operator systemu dystrybucyjnego, którego sieć dystrybucyjna nie posiada bezpośrednich połączeń z siecią przesyłową, współpracuje z operatorem za pośrednictwem operatora systemu dystrybucyjnego, z którego siecią jest połączony, a który jednocześnie posiada bezpośrednie połączenie z siecią przesyłową.
 
@@ -131,7 +131,7 @@ source: pdf
 3. W przypadku magazynów energii elektrycznej wchodzących w skład jednostek fizycznych tworzących daną jednostkę rynku mocy, na potrzeby weryfikacji spełnienia limitu emisji, przyjmuje się, że wskaźnik jednostkowej emisji dwutlenku węgla EJ w przypadku magazynów energii elektrycznej:
 
 - **1)** niepołączonych bezpośrednio z jednostką wytwórczą i zasilanych wyłącznie z sieci – jest równy zero;
-- **2)** połączonych bezpośrednio z jedną lub z większą liczbą jednostek wytwórczych – jest równy najwyższemu spośród wskaźników jednostkowej emisji dwutlenku węgla wyznaczonych odpowiednio dla bezpośrednio połączonych jednos-tek wytwórczych.
+- **2)** połączonych bezpośrednio z jedną lub z większą liczbą jednostek wytwórczych – jest równy najwyższemu spośród wskaźników jednostkowej emisji dwutlenku węgla wyznaczonych odpowiednio dla bezpośrednio połączonych jednostek wytwórczych.
 
 **Art. 4.**
 
@@ -139,8 +139,8 @@ source: pdf
 
 2. Operator przeprowadza aukcje wstępne:
 
-- **1)** do aukcji głównej i aukcji dodatkowych – po wejściu w życie rozporządzenia, o którym mowa w art. 34 ust. 1, nie później jednak niż 2 tygodnie przed certyfikacją do aukcji głównej;
-- **2)** do aukcji uzupełniającej – po ogłoszeniu parametrów aukcji uzupełniającej, o którym mowa w art. 34b ust. 2 albo art. 3 ust. 2 ustawy z dnia 24 stycznia 2025 r. o zmianie ustawy o rynku mocy (Dz. U. poz. 159), nie później jednak niż przed rozpoczęciem certyfikacji do aukcji uzupełniającej.
+- **1)** do aukcji głównej i aukcji dodatkowych – po wejściu w życie rozporządzenia, o którym mowa w art. 34 ust. 1, niepóźniej jednak niż 2 tygodnie przed certyfikacją do aukcji głównej;
+- **2)** do aukcji uzupełniającej – po ogłoszeniu parametrów aukcji uzupełniającej, o którym mowa w art. 34b ust. 2 albo art. 3 ust. 2 ustawy z dnia 24 stycznia 2025 r. o zmianie ustawy o rynku mocy (Dz. U. poz. 159), niepóźniej jednak niż przed rozpoczęciem certyfikacji do aukcji uzupełniającej.
 
 3. Aukcję wstępną, aukcję główną, aukcje dodatkowe oraz aukcję uzupełniającą prowadzi się w postaci elektronicznej za pomocą dedykowanego systemu teleinformatycznego.
 
@@ -157,7 +157,7 @@ source: pdf
 1. Operator zapewnia możliwość udziału mocy zlokalizowanej w systemach elektroenergetycznych państwa członkowskiego Unii Europejskiej, którego system elektroenergetyczny jest bezpośrednio połączony z systemem, przez:
 
 - **1)** dopuszczenie jednostek rynku mocy składających się z jednostek fizycznych połączenia międzysystemowego do udziału w aukcjach mocy albo
-- **2)** organizację aukcji wstępnych odrębnie dla poszczególnych stref, o których mowa w ust. 6, oraz dopuszczenie jednos-tek rynku mocy składających się z jednostek fizycznych zagranicznych do udziału w aukcjach mocy.
+- **2)** organizację aukcji wstępnych odrębnie dla poszczególnych stref, o których mowa w ust. 6, oraz dopuszczenie jednostek rynku mocy składających się z jednostek fizycznych zagranicznych do udziału w aukcjach mocy.
 
 2. W odniesieniu do każdej ze stref określonych w ust. 6 stosuje się jedno z rozwiązań określonych w ust. 1 na podstawie zawartej umowy między operatorem a operatorem systemu przesyłowego bezpośrednio połączonego z systemem.
 
@@ -212,13 +212,13 @@ source: pdf
 2. Oferta, o której mowa w ust. 1, zawiera:
 
 - **1)** cenę w złotych za 1 kW;
-- **2)** wielkość oferowanej mocy w MW – nie mniejszą niż 2 MW;
+- **2)** wielkość oferowanej mocy w MW – niemniejszą niż 2 MW;
 - **3)** jednostkowy wskaźnik emisji dwutlenku węgla;
 - **4)** informację, czy uczestnik aukcji wstępnej zgadza się na przyjęcie oferty części oferowanej mocy.
 
 3. Oferent może złożyć w trakcie jednej aukcji wstępnej więcej niż jedną ofertę, z zastrzeżeniem, że suma wielkości mocy w złożonych przez niego ofertach nie może być większa niż dopuszczalna wielkość wynikająca z ustanowionego zabezpieczenia. W przypadku gdy wielkość złożonych przez danego oferenta ofert przekracza wielkość wynikającą z ustanowionego zabezpieczenia, ważne oferty danego oferenta wybiera się, stosując odpowiednio przepisy ust. 4 i 5.
 
-4. Po upływie czasu na składanie ofert złożone oferty szereguje się od najtańszej do najdroższej, a w przypadku ofert z jednakową ceną – od oferty z najniższym jednostkowym wskaźnikiem emisji dwutlenku węgla, a następnie począwszy od oferty najtańszej przyjmuje się oferty, których łączna wielkość mocy jest nie większa niż wielkość parametru, o którym mowa w art. 32 ust. 1 pkt 7, dla aukcji głównej lub aukcji dodatkowej albo wielkość parametru, o którym mowa w art. 34a ust. 1 pkt 4, dla aukcji uzupełniającej.
+4. Po upływie czasu na składanie ofert złożone oferty szereguje się od najtańszej do najdroższej, a w przypadku ofert z jednakową ceną – od oferty z najniższym jednostkowym wskaźnikiem emisji dwutlenku węgla, a następnie począwszy od oferty najtańszej przyjmuje się oferty, których łączna wielkość mocy jest niewiększa niż wielkość parametru, o którym mowa w art. 32 ust. 1 pkt 7, dla aukcji głównej lub aukcji dodatkowej albo wielkość parametru, o którym mowa w art. 34a ust. 1 pkt 4, dla aukcji uzupełniającej.
 
 5. Jeżeli ostatnia oferta, której wybranie wraz z ofertami, o których mowa w ust. 4, spowodowałoby, że łączna wielkość mocy byłaby większa niż wielkość parametru, o którym mowa w art. 32 ust. 1 pkt 7, dla aukcji głównej lub aukcji dodatkowej albo wielkość parametru, o którym mowa w art. 34a ust. 1 pkt 4, dla aukcji uzupełniającej, a oferta ta jest:
 
@@ -329,17 +329,17 @@ source: pdf
 
 1. Dostawca mocy może złożyć wniosek o utworzenie jednostki rynku mocy składającej się z:
 
-- **1)** jednostki fizycznej wytwórczej o mocy osiągalnej netto nie mniejszej niż 2 MW;
-- **2)** jednostki fizycznej redukcji zapotrzebowania o mocy osiągalnej redukcji zapotrzebowania nie mniejszej niż 2 MW;
-- **3)** grupy jednostek fizycznych wytwórczych, których łączna moc osiągalna netto wynosi nie mniej niż 2 MW, lecz nie więcej niż 50 MW, a maksymalna moc osiągalna netto pojedynczej jednostki fizycznej w grupie tych jednostek jest nie większa niż 10 MW;
-- **4)** grupy jednostek fizycznych redukcji zapotrzebowania, których łączna moc osiągalna redukcji zapotrzebowania wynosi nie mniej niż 2 MW, lecz nie więcej niż 50 MW;
-- **5)** jednej jednostki fizycznej zagranicznej wytwórczej o mocy osiągalnej netto nie mniejszej niż 2 MW;
-- **6)** jednej jednostki fizycznej zagranicznej redukcji zapotrzebowania o mocy osiągalnej redukcji zapotrzebowania nie mniejszej niż 2 MW;
-- **7)** grupy jednostek fizycznych zagranicznych wytwórczych, których łączna moc osiągalna netto wynosi nie mniej niż 2 MW, lecz nie więcej niż 50 MW, a maksymalna moc osiągalna netto pojedynczej jednostki fizycznej w grupie tych jednostek jest nie większa niż 10 MW;
-- **8)** grupy jednostek fizycznych zagranicznych redukcji zapotrzebowania, których łączna moc osiągalna redukcji zapotrzebowania wynosi nie mniej niż 2 MW, lecz nie więcej niż 50 MW;
-- **9)** jednej jednostki redukcji zapotrzebowania planowanej o mocy osiągalnej redukcji zapotrzebowania nie mniejszej niż 2 MW;
-- **10)** grupy jednostek redukcji zapotrzebowania planowanych, których łączna moc osiągalna redukcji zapotrzebowania wynosi nie mniej niż 2 MW, lecz nie więcej niż 50 MW;
-- **11)** grupy składającej się z co najmniej jednej jednostki fizycznej redukcji zapotrzebowania i co najmniej jednej jednostki redukcji zapotrzebowania planowanej, których łączna moc osiągalna redukcji zapotrzebowania wynosi nie mniej niż 2 MW, lecz nie więcej niż 50 MW.
+- **1)** jednostki fizycznej wytwórczej o mocy osiągalnej netto niemniejszej niż 2 MW;
+- **2)** jednostki fizycznej redukcji zapotrzebowania o mocy osiągalnej redukcji zapotrzebowania niemniejszej niż 2 MW;
+- **3)** grupy jednostek fizycznych wytwórczych, których łączna moc osiągalna netto wynosi niemniej niż 2 MW, lecz niewięcej niż 50 MW, a maksymalna moc osiągalna netto pojedynczej jednostki fizycznej w grupie tych jednostek jest niewiększa niż 10 MW;
+- **4)** grupy jednostek fizycznych redukcji zapotrzebowania, których łączna moc osiągalna redukcji zapotrzebowania wynosi niemniej niż 2 MW, lecz niewięcej niż 50 MW;
+- **5)** jednej jednostki fizycznej zagranicznej wytwórczej o mocy osiągalnej netto niemniejszej niż 2 MW;
+- **6)** jednej jednostki fizycznej zagranicznej redukcji zapotrzebowania o mocy osiągalnej redukcji zapotrzebowania niemniejszej niż 2 MW;
+- **7)** grupy jednostek fizycznych zagranicznych wytwórczych, których łączna moc osiągalna netto wynosi niemniej niż 2 MW, lecz niewięcej niż 50 MW, a maksymalna moc osiągalna netto pojedynczej jednostki fizycznej w grupie tych jednostek jest niewiększa niż 10 MW;
+- **8)** grupy jednostek fizycznych zagranicznych redukcji zapotrzebowania, których łączna moc osiągalna redukcji zapotrzebowania wynosi niemniej niż 2 MW, lecz niewięcej niż 50 MW;
+- **9)** jednej jednostki redukcji zapotrzebowania planowanej o mocy osiągalnej redukcji zapotrzebowania niemniejszej niż 2 MW;
+- **10)** grupy jednostek redukcji zapotrzebowania planowanych, których łączna moc osiągalna redukcji zapotrzebowania wynosi niemniej niż 2 MW, lecz niewięcej niż 50 MW;
+- **11)** grupy składającej się z co najmniej jednej jednostki fizycznej redukcji zapotrzebowania i co najmniej jednej jednostki redukcji zapotrzebowania planowanej, których łączna moc osiągalna redukcji zapotrzebowania wynosi niemniej niż 2 MW, lecz niewięcej niż 50 MW.
 
 2. W skład jednostki rynku mocy na dany rok dostaw nie może wchodzić jednostka fizyczna:
 
@@ -352,8 +352,8 @@ source: pdf
     - **b)** układ hybrydowy w rozumieniu art. 2 pkt 34 ustawy wymienionej w pkt 1;
 
 - **3)** w odniesieniu do której wytwórca lub odbiorca energii elektrycznej będzie w danym roku świadczył na rzecz operatora usługę określoną w instrukcji, o której mowa w art. 9g ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne, o charakterze świadczenia i wynagradzania zbliżonym do obowiązku mocowego na rynku mocy;
-- **3a)** w odniesieniu do której wytwórcy energii elektrycznej z odnawialnych źródeł energii będzie w danym roku dostaw przysługiwało prawo do pokrycia ujemnego salda, o którym mowa w art. 40 ust. 1 pkt 3 ustawy z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych (Dz. U. z 2025 r. poz. 498);
-- **4)** (uchylony) 4a) w skład której wchodzi jednostka wytwórcza, która w roku dostaw nie będzie spełniała limitu emisji i rozpoczęła produkcję komercyjną nie wcześniej niż w dniu 4 lipca 2019 r. – w przypadku certyfikacji do aukcji głównej oraz do aukcji dodatkowych;
+- **3a)** w odniesieniu do której wytwórcy energii elektrycznej z odnawialnych źródeł energii będzie w danym roku dostaw przysługiwało prawo do pokrycia ujemnego salda, o którym mowa w art. 40 ust. 1 pkt 3 ustawy z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych (Dz. U. z 2025 r. poz. 498 i 1535 oraz z 2026 r. poz. 516);
+- **4)** (uchylony) 4a) w skład której wchodzi jednostka wytwórcza, która w roku dostaw nie będzie spełniała limitu emisji i rozpoczęła produkcję komercyjną niewcześniej niż w dniu 4 lipca 2019 r. – w przypadku certyfikacji do aukcji głównej oraz do aukcji dodatkowych;
 - **5)** zagraniczna, w odniesieniu do której dostawca mocy będzie w roku dostaw korzystał z odpowiedniego systemu wsparcia wytwarzania energii ze źródeł odnawialnych lub wysokosprawnej kogeneracji.
 
 3. Prezes URE ogłasza w Biuletynie Informacji Publicznej na swojej stronie podmiotowej wykaz usług, o których mowa w ust. 2 pkt 3, i aktualizuje go niezwłocznie w przypadku zmiany instrukcji, o której mowa w art. 9g ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne, dotyczącej tych usług.
@@ -368,7 +368,7 @@ source: pdf
 
 3. Uczestnik aukcji wstępnej, który w wyniku aukcji wstępnej właściwej dla danej aukcji mocy został wpisany do rejestru rynku mocy, może ubiegać się o utworzenie jednostki rynku mocy składającej się z jednej lub większej liczby jednostek fizycznych zagranicznych w miejsce każdej przyjętej oferty.
 
-4. Łączna wielkość obowiązku mocowego, którą zamierza oferować uczestnik aukcji wstępnej jako dostawca mocy, jest nie mniejsza niż 2 MW i nie większa od wielkości wynikającej z zaakceptowanej oferty oraz nie większa od sumy iloczynów mocy osiągalnych poszczególnych jednostek fizycznych zagranicznych i właściwych korekcyjnych współczynników dyspozycyjności.
+4. Łączna wielkość obowiązku mocowego, którą zamierza oferować uczestnik aukcji wstępnej jako dostawca mocy, jest niemniejsza niż 2 MW i niewiększa od wielkości wynikającej z zaakceptowanej oferty oraz niewiększa od sumy iloczynów mocy osiągalnych poszczególnych jednostek fizycznych zagranicznych i właściwych korekcyjnych współczynników dyspozycyjności.
 
 5. Dostawcą mocy w odniesieniu do jednostki rynku mocy składającej się z jednostek fizycznych połączenia międzysystemowego jest wyłącznie operator systemu przesyłowego elektroenergetycznego, z którym jednostka ta łączy system.
 
@@ -386,11 +386,11 @@ source: pdf
 
 1. Wniosek o certyfikację jednostki rynku mocy wytwórczej zawiera:
 
-- **1)** w przypadku wniosku o certyfikację innego niż wniosek o utworzenie jednostki rynku mocy i dopuszczenie jej do udziału wyłącznie w rynku wtórnym – wielkość obowiązku mocowego, którą będzie oferował dostawca mocy dla tej jednostki w aukcji mocy, nie większą niż iloczyn mocy osiągalnej netto jednostki i korekcyjnego współczynnika dyspozycyjności;
+- **1)** w przypadku wniosku o certyfikację innego niż wniosek o utworzenie jednostki rynku mocy i dopuszczenie jej do udziału wyłącznie w rynku wtórnym – wielkość obowiązku mocowego, którą będzie oferował dostawca mocy dla tej jednostki w aukcji mocy, niewiększą niż iloczyn mocy osiągalnej netto jednostki i korekcyjnego współczynnika dyspozycyjności;
 - **2)** wystawione przez operatora lub właściwego ze względu na lokalizację operatora systemu dystrybucyjnego potwierdzenie spełniania określonych w regulaminie rynku mocy, o którym mowa w art. 83, wymogów technicznych, niezbędnych do poprawnego prowadzenia rozliczeń, przez wszystkie układy pomiarowe jednostek fizycznych wchodzących w skład jednostki rynku mocy;
 - **3)** kopie koncesji na wytwarzanie energii elektrycznej przez jednostki fizyczne wchodzące w skład jednostki rynku mocy, jeżeli są wymagane zgodnie z ustawą z dnia 10 kwietnia 1997 r. – Prawo energetyczne lub kopie promes koncesji;
 - **4)** moc osiągalną netto każdej z jednostek fizycznych w okresie dostaw;
-- **5)** informacje potwierdzające zdolność dostawy mocy osiągalnej netto przez poszczególne jednostki fizyczne wchodzące w skład jednostki rynku mocy w okresie dostaw przez nieprzerwany okres nie krótszy niż 4 godziny, w tym informacje o zastosowanej technologii i sposobie zapewnienia dostępności odpowiedniej ilości paliwa na potrzeby wykonania obowiązku mocowego;
+- **5)** informacje potwierdzające zdolność dostawy mocy osiągalnej netto przez poszczególne jednostki fizyczne wchodzące w skład jednostki rynku mocy w okresie dostaw przez nieprzerwany okres niekrótszy niż 4 godziny, w tym informacje o zastosowanej technologii i sposobie zapewnienia dostępności odpowiedniej ilości paliwa na potrzeby wykonania obowiązku mocowego;
 - **6)** informacje zawierające:
     - **a)** (uchylona)
     - **b)** (uchylona)
@@ -415,7 +415,7 @@ source: pdf
 - **3)** poświadczoną kopię:
     - **a)** umowy o przyłączenie do sieci albo warunków przyłączenia, jeżeli umowa taka nie została zawarta,
     - **b)** prawomocnego pozwolenia na budowę wydanego dla jednostki fizycznej, jeżeli jest ono wymagane na podstawie przepisów prawa budowlanego i zostało wydane,
-    - **c)** prawomocnej decyzji o środowiskowych uwarunkowaniach zgody na realizację przedsięwzięcia wydanej na podstawie przepisów ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2024 r. poz. 1112, 1881 i 1940), jeżeli jest wymagana i została wydana;
+    - **c)** prawomocnej decyzji o środowiskowych uwarunkowaniach zgody na realizację przedsięwzięcia wydanej na podstawie przepisów ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2026 r. poz. 670, 875, 1097 i 1157), jeżeli jest wymagana i została wydana;
 
 - **4)** informacje potwierdzające możliwość pozyskania finansowania;
 - **5)** harmonogram rzeczowo-finansowy inwestycji;
@@ -425,7 +425,7 @@ source: pdf
 
 - **1)** planowane lub poniesione nakłady finansowe oraz zakres rzeczowy prac związanych z tymi nakładami;
 - **2)** moc osiągalną netto w okresie dostaw w przypadku rezygnacji z modernizacji;
-- **3)** wielkość obowiązku mocowego, która będzie oferowana w aukcji mocy w przypadku rezygnacji z modernizacji, nie wyższą niż:
+- **3)** wielkość obowiązku mocowego, która będzie oferowana w aukcji mocy w przypadku rezygnacji z modernizacji, niewyższą niż:
     - **a)** wielkość obowiązku mocowego, którą dostawca mocy oferował w przypadku modernizacji,
     - **b)** iloczyn korekcyjnego współczynnika dyspozycyjności i mocy, o której mowa w pkt 2;
 
@@ -459,7 +459,7 @@ source: pdf
 - **1)** planowane lub poniesione nakłady finansowe oraz zakres rzeczowy prac związanych z tymi nakładami;
 - **2)** niezależną ekspertyzę potwierdzającą:
     - **a)** nakłady finansowe, o których mowa w pkt 1, oraz
-    - **b)** w przypadku gdy w skład jednostki rynku mocy wchodzi co najmniej jedna jednostka wytwórcza: – parametry techniczne wszystkich jednostek wytwórczych wchodzących w skład jednostek fizycznych redukcji zapotrzebowania będących częścią danej jednostki rynku mocy redukcji zapotrzebowania oraz planowane spełnienie przez nie wymagań emisyjnych, zgodnie z dyrektywą Parlamentu Europejskiego i Rady 2010/75/UE z dnia 24 listopada 2010 r. w sprawie emisji przemysłowych (zintegrowane zapobieganie zanieczyszczeniom i ich kontrola) lub odpowiednio z dyrektywą Parlamentu Europejskiego i Rady (UE) 2015/2193 z dnia 25 listopada 2015 r. w sprawie ograniczenia emisji niektórych zanieczyszczeń do powietrza ze średnich obiektów energetycznego spalania, oraz – planowane spełnienie limitu emisji przez wszystkie jednostki wytwórcze wchodzące w skład jednostek fizycz-nych tworzących daną jednostkę rynku mocy redukcji zapotrzebowania w każdym roku dostaw;
+    - **b)** w przypadku gdy w skład jednostki rynku mocy wchodzi co najmniej jedna jednostka wytwórcza: – parametry techniczne wszystkich jednostek wytwórczych wchodzących w skład jednostek fizycznych redukcji zapotrzebowania będących częścią danej jednostki rynku mocy redukcji zapotrzebowania oraz planowane spełnienie przez nie wymagań emisyjnych, zgodnie z dyrektywą Parlamentu Europejskiego i Rady 2010/75/UE z dnia 24 listopada 2010 r. w sprawie emisji przemysłowych (zintegrowane zapobieganie zanieczyszczeniom i ich kontrola) lub odpowiednio z dyrektywą Parlamentu Europejskiego i Rady (UE) 2015/2193 z dnia 25 listopada 2015 r. w sprawie ograniczenia emisji niektórych zanieczyszczeń do powietrza ze średnich obiektów energetycznego spalania, oraz – planowane spełnienie limitu emisji przez wszystkie jednostki wytwórcze wchodzące w skład jednostek fizycznych tworzących daną jednostkę rynku mocy redukcji zapotrzebowania w każdym roku dostaw;
 
 - **3)** informację o okresie, na jaki dostawca mocy zamierza zawrzeć umowę mocową, z uwzględnieniem art. 25 ust. 4 pkt 2–4.
 
@@ -488,7 +488,7 @@ source: pdf
 
 3. Na potrzeby udziału w rynku wtórnym, na podstawie certyfikatu, o którym mowa w art. 23 pkt 1, dla danej jednostki rynku mocy stosuje się, w całym okresie obowiązywania certyfikatu, korekcyjny współczynnik dyspozycyjności, który został określony dla pierwszego okresu dostaw objętego tym certyfikatem.
 
-4. W przypadku jednostki rynku mocy, dla której w toku aukcji mocy nie została zawarta umowa mocowa lub została zawarta umowa mocowa na nie więcej niż 1 okres dostaw, certyfikat wydany na podstawie art. 23 pkt 1 upoważnia do udziału w rynku wtórnym wyłącznie w roku dostaw, w odniesieniu do którego prowadzona była dana aukcja mocy, z uwzględnieniem art. 24 ust. 2.
+4. W przypadku jednostki rynku mocy, dla której w toku aukcji mocy nie została zawarta umowa mocowa lub została zawarta umowa mocowa na niewięcej niż 1 okres dostaw, certyfikat wydany na podstawie art. 23 pkt 1 upoważnia do udziału w rynku wtórnym wyłącznie w roku dostaw, w odniesieniu do którego prowadzona była dana aukcja mocy, z uwzględnieniem art. 24 ust. 2.
 
 **Art. 24.**
 
@@ -527,8 +527,8 @@ source: pdf
 
 4. Certyfikat uprawnia dostawcę mocy do oferowania obowiązku mocowego w przypadku:
 
-- **1)** nowej jednostki rynku mocy wytwórczej spełniającej parametr, o którym mowa w art. 32 ust. 1 pkt 4 lit. a, na nie więcej niż piętnaście kolejnych okresów dostaw;
-- **2)** nowej jednostki rynku mocy wytwórczej, modernizowanej jednostki rynku mocy wytwórczej albo jednostki rynku mocy redukcji zapotrzebowania, o której mowa w art. 20 ust. 4, spełniającej parametr, o którym mowa w art. 32 ust. 1 pkt 4 lit. b, na nie więcej niż pięć kolejnych okresów dostaw;
+- **1)** nowej jednostki rynku mocy wytwórczej spełniającej parametr, o którym mowa w art. 32 ust. 1 pkt 4 lit. a, na niewięcej niż piętnaście kolejnych okresów dostaw;
+- **2)** nowej jednostki rynku mocy wytwórczej, modernizowanej jednostki rynku mocy wytwórczej albo jednostki rynku mocy redukcji zapotrzebowania, o której mowa w art. 20 ust. 4, spełniającej parametr, o którym mowa w art. 32 ust. 1 pkt 4 lit. b, na niewięcej niż pięć kolejnych okresów dostaw;
 - **3)** istniejącej jednostki rynku mocy wytwórczej, jednostki rynku mocy redukcji zapotrzebowania, innej niż określona w pkt 2, nowej jednostki rynku mocy wytwórczej, innej niż określona w pkt 1 i 2, jednostki rynku mocy składającej się z jednostek fizycznych zagranicznych lub jednostki rynku mocy składającej się z jednostek fizycznych połączenia międzysystemowego – na jeden okres dostaw, w toku aukcji głównej;
 - **4)** istniejącej jednostki rynku mocy wytwórczej, jednostki rynku mocy redukcji zapotrzebowania, jednostki rynku mocy składającej się z jednostek fizycznych zagranicznych lub jednostki rynku mocy składającej się z jednostek fizycznych połączenia międzysystemowego – na jeden okres dostaw, w toku aukcji dodatkowej lub aukcji uzupełniającej.
 
@@ -653,7 +653,7 @@ source: pdf
 5. Dostawca mocy, w odniesieniu do jednostki rynku mocy posiadającej status:
 
 - **1)** cenobiorcy, może w aukcji mocy składać oferty wyjścia z ceną mniejszą lub równą cenie maksymalnej określonej dla cenobiorców;
-- **2)** cenotwórcy, może w aukcji mocy składać oferty wyjścia z ceną nie wyższą niż cena maksymalna aukcji mocy.
+- **2)** cenotwórcy, może w aukcji mocy składać oferty wyjścia z ceną niewyższą niż cena maksymalna aukcji mocy.
 
 6. Cena określona w ofercie wyjścia złożonej w danej rundzie:
 
@@ -666,11 +666,11 @@ source: pdf
 8. Przed rozpoczęciem każdej rundy operator podaje uczestnikom aukcji oraz do publicznej wiadomości informacje obejmujące co najmniej:
 
 - **1)** cenę wywoławczą tej i kolejnej rundy;
-- **2)** przybliżoną łączną wielkość obowiązków mocowych oferowanych przez dostawców mocy po cenie nie wyższej niż cena wywoławcza tej rundy.
+- **2)** przybliżoną łączną wielkość obowiązków mocowych oferowanych przez dostawców mocy po cenie niewyższej niż cena wywoławcza tej rundy.
 
 9. Dostawca mocy, który w aukcji głównej oferuje obowiązek mocowy w odniesieniu do modernizowanej jednostki rynku mocy wytwórczej i nie złożył dla tej jednostki oferty wyjścia, może jednorazowo w dowolnej rundzie złożyć oświadczenie o zamiarze rezygnacji z modernizacji, wraz ze wskazaniem ceny, poniżej której nie zrealizuje tej modernizacji (cena minimalna modernizacji), przy czym cena ta nie może być wyższa niż cena wywoławcza tej rundy i musi być wyższa niż cena wywoławcza kolejnej rundy.
 
-10. W przypadku gdy dostawca mocy złożył oświadczenie, o którym mowa w ust. 9, umowa mocowa może być zawarta w odniesieniu do tej modernizowanej jednostki wyłącznie po cenie nie mniejszej niż cena minimalna modernizacji. Jeżeli cena na aukcji spadnie poniżej ceny minimalnej modernizacji, wówczas ta jednostka zmienia status z modernizowanej jednostki rynku mocy wytwórczej na istniejącą jednostkę rynku mocy wytwórczą o statusie cenobiorcy, w odniesieniu do której jest oferowany obowiązek mocowy, o którym mowa w art. 24 ust. 1 pkt 6. W takim przypadku oferowany czas trwania obowiązku mocowego ulega skróceniu do jednego okresu dostaw.
+10. W przypadku gdy dostawca mocy złożył oświadczenie, o którym mowa w ust. 9, umowa mocowa może być zawarta w odniesieniu do tej modernizowanej jednostki wyłącznie po cenie niemniejszej niż cena minimalna modernizacji. Jeżeli cena na aukcji spadnie poniżej ceny minimalnej modernizacji, wówczas ta jednostka zmienia status z modernizowanej jednostki rynku mocy wytwórczej na istniejącą jednostkę rynku mocy wytwórczą o statusie cenobiorcy, w odniesieniu do której jest oferowany obowiązek mocowy, o którym mowa w art. 24 ust. 1 pkt 6. W takim przypadku oferowany czas trwania obowiązku mocowego ulega skróceniu do jednego okresu dostaw.
 
 **Art. 31.** Popyt w aukcji mocy wyznacza się na podstawie:
 
@@ -688,8 +688,8 @@ source: pdf
 - **2)** cena maksymalna określona dla cenobiorcy, wyznaczona na podstawie kapitałowych i operacyjnych kosztów stałych;
 - **3)** maksymalna liczba rund aukcji;
 - **4)** jednostkowe poziomy nakładów inwestycyjnych odniesione do mocy osiągalnej netto, warunkujące kwalifikację jednostki rynku mocy jako:
-    - **a)** nowej jednostki rynku mocy wytwórczej – uprawnionej do oferowania obowiązków mocowych na nie więcej niż 15 okresów dostaw w aukcji głównej,
-    - **b)** nowej jednostki rynku mocy wytwórczej, modernizowanej jednostki rynku mocy wytwórczej albo jednostki rynku mocy redukcji zapotrzebowania – uprawnionej do oferowania obowiązków mocowych na nie więcej niż 5 okresów dostaw w aukcji głównej;
+    - **a)** nowej jednostki rynku mocy wytwórczej – uprawnionej do oferowania obowiązków mocowych na niewięcej niż 15 okresów dostaw w aukcji głównej,
+    - **b)** nowej jednostki rynku mocy wytwórczej, modernizowanej jednostki rynku mocy wytwórczej albo jednostki rynku mocy redukcji zapotrzebowania – uprawnionej do oferowania obowiązków mocowych na niewięcej niż 5 okresów dostaw w aukcji głównej;
 
 - **5)** minimalne wielkości obowiązków mocowych planowanych do pozyskania w wyniku aukcji dodatkowych na poszczególne kwartały roku dostaw, którego dotyczy aukcja główna;
 - **6)** korekcyjne współczynniki dyspozycyjności dla poszczególnych grup technologii;
@@ -725,7 +725,7 @@ source: pdf
 
 1. Minister właściwy do spraw energii, po zasięgnięciu opinii Prezesa URE, określa, w drodze rozporządzenia, parametry najbliższej aukcji wstępnej, parametry najbliższej aukcji głównej i najbliższych aukcji dodatkowych, o których mowa w art. 32 ust. 1 i 3, mając na względzie politykę energetyczną państwa, adekwatność stosowanych parametrów do potrzeb systemu, zapewnienie bezpieczeństwa systemu, równoprawne i niedyskryminacyjne traktowanie dostawców mocy oraz mając na względzie przewidywaną dostępność zdolności przesyłowych oraz ich udział w zapewnieniu bezpieczeństwa dostaw energii elektrycznej.
 
-2. Minister właściwy do spraw energii wydaje rozporządzenie, o którym mowa w ust. 1, po otrzymaniu propozycji, o której mowa w art. 33a ust. 1, i nie później niż 18 tygodni przed rozpoczęciem każdej aukcji głównej.
+2. Minister właściwy do spraw energii wydaje rozporządzenie, o którym mowa w ust. 1, po otrzymaniu propozycji, o której mowa w art. 33a ust. 1, i niepóźniej niż 18 tygodni przed rozpoczęciem każdej aukcji głównej.
 
 **Art. 34a.**
 
@@ -740,7 +740,7 @@ source: pdf
 
 2. Przez aktywne obowiązki mocowe, o których mowa w ust. 1 pkt 1 i 4, rozumie się obowiązki mocowe ujęte w umowach mocowych, które nie zostały rozwiązane.
 
-3. Na potrzeby wyznaczenia parametru, o którym mowa w ust. 1 pkt 1, po zakończeniu aukcji dodatkowych na dany okres dostaw i nie później niż 30 dni przed terminem, o którym mowa w art. 34b ust. 2, operator opracowuje ocenę wystarczalności zasobów na poziomie krajowym, o której mowa w art. 24 rozporządzenia 2019/943, albo jej aktualizację, z uwzględnieniem wyników przeprowadzonych aukcji dodatkowych na dany rok dostaw.
+3. Na potrzeby wyznaczenia parametru, o którym mowa w ust. 1 pkt 1, po zakończeniu aukcji dodatkowych na dany okres dostaw i niepóźniej niż 30 dni przed terminem, o którym mowa w art. 34b ust. 2, operator opracowuje ocenę wystarczalności zasobów na poziomie krajowym, o której mowa w art. 24 rozporządzenia 2019/943, albo jej aktualizację, z uwzględnieniem wyników przeprowadzonych aukcji dodatkowych na dany rok dostaw.
 
 4. Operator publikuje na swojej stronie internetowej ocenę wystarczalności zasobów na poziomie krajowym, o której mowa w ust. 3, albo jej aktualizację, niezwłocznie po zasięgnięciu opinii ministra właściwego do spraw energii oraz Prezesa URE. Minister właściwy do spraw energii oraz Prezes URE przedstawiają opinie w terminie 7 dni od dnia przedłożenia przez operatora oceny wystarczalności zasobów na poziomie krajowym albo jej aktualizacji.
 
@@ -761,7 +761,7 @@ source: pdf
 1. W przypadku wystąpienia awarii dedykowanego systemu teleinformatycznego, za pomocą którego aukcja jest lub ma zostać przeprowadzona:
 
 - **1)** Prezes URE może, na wniosek operatora, wstrzymać rozpoczęcie aukcji mocy, w drodze postanowienia;
-- **2)** operator może wstrzymać, nie dłużej niż na 24 godziny, rozpoczęcie aukcji mocy lub zawiesić rozpoczętą aukcję mocy, niezwłocznie powiadamiając Prezesa URE oraz ministra właściwego do spraw energii wraz z podaniem przyczyn jej wstrzymania lub zawieszenia.
+- **2)** operator może wstrzymać, niedłużej niż na 24 godziny, rozpoczęcie aukcji mocy lub zawiesić rozpoczętą aukcję mocy, niezwłocznie powiadamiając Prezesa URE oraz ministra właściwego do spraw energii wraz z podaniem przyczyn jej wstrzymania lub zawieszenia.
 
 2. Prezes URE niezwłocznie po ustaniu przyczyn wstrzymania aukcji mocy ogłasza, w drodze postanowienia, nowy termin rozpoczęcia wstrzymanej aukcji mocy.
 
@@ -773,7 +773,7 @@ source: pdf
 
 1. Aukcja mocy kończy się, gdy zakończyła się:
 
-- **1)** runda, w której łączna wielkość obowiązków mocowych, dla których nie zostały złożone oferty wyjścia, z uwzględnieniem złożonych oświadczeń o rezygnacji z modernizacji, jest nie większa niż popyt na moc lub
+- **1)** runda, w której łączna wielkość obowiązków mocowych, dla których nie zostały złożone oferty wyjścia, z uwzględnieniem złożonych oświadczeń o rezygnacji z modernizacji, jest niewiększa niż popyt na moc lub
 - **2)** ostatnia runda.
 
 2. Operator wskazuje jednostki rynku mocy, w odniesieniu do których w wyniku aukcji mocy zostaną zawarte umowy mocowe, uwzględniając:
@@ -811,17 +811,17 @@ source: pdf
 - **1)** jeżeli miało to istotny wpływ na wynik aukcji – Prezes URE, w drodze decyzji, unieważnia aukcję mocy,
 - **2)** minister właściwy do spraw energii lub Prezes URE może, w drodze decyzji, unieważnić aukcję mocy – w terminie do 14 dni od dnia zakończenia aukcji mocy.
 
-2. W przypadku gdy wykonanie umów mocowych zawartych w wyniku aukcji będzie stanowiło zagrożenie dla bezpieczeństwa dostaw energii, minister właściwy do spraw energii, nie później niż 14 dni od dnia zakończenia aukcji mocy może, w drodze decyzji, unieważnić aukcję mocy.
+2. W przypadku gdy wykonanie umów mocowych zawartych w wyniku aukcji będzie stanowiło zagrożenie dla bezpieczeństwa dostaw energii, minister właściwy do spraw energii, niepóźniej niż 14 dni od dnia zakończenia aukcji mocy może, w drodze decyzji, unieważnić aukcję mocy.
 
 2a. W przypadku stwierdzenia braku przesłanek do wydania przez ministra właściwego do spraw energii decyzji na podstawie ust. 1 pkt 2 lub ust. 2 w przedmiocie unieważnienia aukcji mocy minister właściwy do spraw energii informuje o tym niezwłocznie Prezesa URE.
 
-3. Prezes URE ogłasza ostateczne wyniki aukcji mocy w Biuletynie Informacji Publicznej na swojej stronie podmiotowej, nie później niż w pierwszym dniu roboczym następującym po 21. dniu od dnia zakończenia aukcji mocy.
+3. Prezes URE ogłasza ostateczne wyniki aukcji mocy w Biuletynie Informacji Publicznej na swojej stronie podmiotowej, niepóźniej niż w pierwszym dniu roboczym następującym po 21. dniu od dnia zakończenia aukcji mocy.
 
 4. Jeżeli aukcja mocy zostanie unieważniona z przyczyn określonych w ust. 1 lub 2, minister właściwy do spraw energii ogłasza termin przeprowadzenia nowej aukcji mocy w terminie 14 dni od dnia wydania decyzji o unieważnieniu aukcji. Certyfikaty wydane przed unieważnioną aukcją mocy zachowują ważność i stanowią podstawę dopuszczenia do udziału w nowej aukcji.
 
 **Art. 39a.**
 
-1. Jeżeli po przeprowadzeniu aukcji głównej operator stwierdzi, że nie będzie zapewnione średnioterminowe lub długoterminowe bezpieczeństwo dostaw energii elektrycznej do odbiorców końcowych, przekazuje ministrowi właściwemu do spraw energii oraz Prezesowi URE, nie później niż do dnia 28 lutego roku następującego po roku przeprowadzenia aukcji głównej:
+1. Jeżeli po przeprowadzeniu aukcji głównej operator stwierdzi, że nie będzie zapewnione średnioterminowe lub długoterminowe bezpieczeństwo dostaw energii elektrycznej do odbiorców końcowych, przekazuje ministrowi właściwemu do spraw energii oraz Prezesowi URE, niepóźniej niż do dnia 28 lutego roku następującego po roku przeprowadzenia aukcji głównej:
 
 - **1)** rekomendację dotyczącą potrzeby przeprowadzenia aukcji dogrywkowej dla okresu dostaw, którego dotyczyła dana aukcja główna;
 - **2)** uzasadnienie rekomendacji, o której mowa w pkt 1, zawierające wyniki analizy bezpieczeństwa dostaw energii elektrycznej z uwzględnieniem wyników aukcji głównej;
@@ -835,7 +835,7 @@ source: pdf
 
 - **1)** rekomendacji, o której mowa w ust. 1 pkt 1,
 - **2)** uzasadnienia, o którym mowa w ust. 1 pkt 2,
-- **3)** propozycji parametrów aukcji dogrywkowej, o których mowa w art. 32 ust. 1 pkt 1–4, 6 i 7 – może określić, po zasięgnięciu opinii Prezesa URE, w drodze rozporządzenia, do dnia 30 kwietnia roku następującego po roku przeprowadzenia aukcji głównej, parametry aukcji dogrywkowej, mając na względzie politykę energetyczną państwa, adekwatność stosowanych parametrów do potrzeb systemu, zapewnienie bezpieczeństwa systemu, równoprawne i nie-dyskryminacyjne traktowanie dostawców mocy oraz mając na względzie przewidywaną dostępność zdolności przesyłowych oraz ich udział w zapewnieniu bezpieczeństwa dostaw energii elektrycznej.
+- **3)** propozycji parametrów aukcji dogrywkowej, o których mowa w art. 32 ust. 1 pkt 1–4, 6 i 7 – może określić, po zasięgnięciu opinii Prezesa URE, w drodze rozporządzenia, do dnia 30 kwietnia roku następującego po roku przeprowadzenia aukcji głównej, parametry aukcji dogrywkowej, mając na względzie politykę energetyczną państwa, adekwatność stosowanych parametrów do potrzeb systemu, zapewnienie bezpieczeństwa systemu, równoprawne i niedyskryminacyjne traktowanie dostawców mocy oraz mając na względzie przewidywaną dostępność zdolności przesyłowych oraz ich udział w zapewnieniu bezpieczeństwa dostaw energii elektrycznej.
 
 5. Parametrami aukcji dogrywkowej są parametry, o których mowa w art. 32 ust. 1 pkt 1–4, 6 i 7, przy czym parametry, o których mowa w art. 32 ust. 1 pkt 7, wyznacza się odpowiednio dla stref, o których mowa w art. 6 ust. 6, jako różnicę między tymi parametrami określonymi w przepisach wydanych na podstawie art. 34 ust. 1, w odniesieniu do aukcji głównej dla okresu dostaw, dla którego będzie prowadzona aukcja dogrywkowa i wolumenów obowiązków mocowych, którymi zostały objęte jednostki rynku mocy zagraniczne w toku tej aukcji głównej.
 
@@ -920,7 +920,7 @@ source: pdf
 
 5. Jeżeli umowa mocowa dotyczy nowej albo modernizowanej jednostki rynku mocy albo jednostki rynku mocy redukcji zapotrzebowania, o której mowa w art. 20 ust. 4, wynagrodzenie staje się należne pod warunkiem wykazania przez dostawcę mocy spełnienia wymagań, o których mowa w art. 52.
 
-**Art. 44a.** W trakcie trwania okresu rezygnacji, o którym mowa w art. 24a ust. 3 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2025 r. poz. 468), w odniesieniu do danej jednostki rynku mocy przyjmuje się, że jej obowiązek mocowy wynosi zero.
+**Art. 44a.** W trakcie trwania okresu rezygnacji, o którym mowa w art. 24a ust. 3 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500), w odniesieniu do danej jednostki rynku mocy przyjmuje się, że jej obowiązek mocowy wynosi zero.
 
 **Art. 45.** Umowę mocową zawiera się w formie elektronicznej pod rygorem nieważności.
 
@@ -961,7 +961,7 @@ source: pdf
 
 1. W przypadku umowy mocowej zawartej na więcej niż 1 okres dostaw w odniesieniu do nowej lub modernizowanej jednostki rynku mocy wytwórczej, dla której uległa zmianie moc osiągalna netto jednostki fizycznej wytwórczej tworzącej tę jednostkę rynku mocy, a zmiana ta nie była większa niż 5 % mocy określonej w certyfikacji do aukcji głównej, w wyniku której dana jednostka rynku mocy zawarła tę umowę mocową, dostawca mocy może wystąpić do operatora z wnioskiem o dokonanie zmiany tej mocy.
 
-2. Wniosek, o którym mowa w ust. 1, zawiera uzasadnienie zmiany i może zostać złożony przez dostawcę mocy jednokrotnie, nie później niż z chwilą przedstawienia informacji, o których mowa w art. 52 ust. 2.
+2. Wniosek, o którym mowa w ust. 1, zawiera uzasadnienie zmiany i może zostać złożony przez dostawcę mocy jednokrotnie, niepóźniej niż z chwilą przedstawienia informacji, o których mowa w art. 52 ust. 2.
 
 3. Na podstawie wniosku, o którym mowa w ust. 1, w terminie 14 dni od dnia otrzymania tego wniosku, operator dokonuje zmiany iloczynu mocy osiągalnej netto i korekcyjnego współczynnika dyspozycyjności ujętego w certyfikacie oraz, w przypadku zmniejszenia mocy osiągalnej netto, proporcjonalnego zmniejszenia wielkości obowiązku mocowego określonego w umowie mocowej, przez wpis zaktualizowanych danych w rejestrze. Zmniejszenie wielkości obowiązku mocowego skutkuje odpowiednio zmniejszeniem wysokości wynagrodzenia należnego dostawcy mocy za wykonywanie obowiązku mocowego zgodnie z zawartą umową mocową oraz zatrzymaniem przez operatora odpowiedniej części zabezpieczenia finansowego, o którym mowa w art. 50 ust. 1.
 
@@ -977,7 +977,7 @@ source: pdf
 
 3. Umowa mocowa, w odniesieniu do której złożono oświadczenie, o którym mowa w ust. 1, zwana dalej „umową wypowiadaną”, ulega rozwiązaniu z chwilą wskazania operatorowi przez dostawcę mocy:
 
-- **1)** umowy mocowej spełniającej wymagania określone w ust. 4 pkt 1 oraz ust. 5 i 6, zawartej w toku aukcji mocy przeprowadzonej po złożeniu oświadczenia, o którym mowa w ust. 1, i nie później niż 12 miesięcy przed rozpoczęciem pierwszego okresu dostaw umowy wypowiadanej, oraz
+- **1)** umowy mocowej spełniającej wymagania określone w ust. 4 pkt 1 oraz ust. 5 i 6, zawartej w toku aukcji mocy przeprowadzonej po złożeniu oświadczenia, o którym mowa w ust. 1, i niepóźniej niż 12 miesięcy przed rozpoczęciem pierwszego okresu dostaw umowy wypowiadanej, oraz
 - **2)** umowy mocowej spełniającej wymagania określone w ust. 4 pkt 2 i ust. 6, zawartej w toku aukcji mocy przeprowadzonej po złożeniu oświadczenia, o którym mowa w ust. 1, i przed rozpoczęciem pierwszego okresu dostaw umowy wypowiadanej.
 
 4. Wielkość obowiązku mocowego objętego umową mocową, o której mowa w ust. 3:
@@ -991,7 +991,7 @@ source: pdf
 
 - **1)** dotyczy nowej jednostki rynku mocy wytwórczej, która w okresie dostaw będzie spełniała limit emisji, oraz
 - **2)** obejmuje co najmniej taką samą liczbę okresów dostaw co umowa wypowiadana, oraz
-- **3)** jest zawarta przez dostawcę mocy będącego stroną umowy wypowiadanej albo przez podmiot należący do grupy kapitałowej, w rozumieniu art. 4 pkt 14 ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów (Dz. U. z 2024 r. poz. 1616), do której należy ten dostawca mocy, z uwzględnieniem ust. 7.
+- **3)** jest zawarta przez dostawcę mocy będącego stroną umowy wypowiadanej albo przez podmiot należący do grupy kapitałowej, w rozumieniu art. 4 pkt 14 ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów (Dz. U. z 2025 r. poz. 1714), do której należy ten dostawca mocy, z uwzględnieniem ust. 7.
 
 7. W przypadku gdy nie jest możliwe określenie przedsiębiorcy sprawującego kontrolę, w rozumieniu art. 4 pkt 4 ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów, nad dostawcą mocy będącym spółką kapitałową, umowa mocowa, o której mowa w ust. 3 pkt 1 lub 2, może być zawarta przez podmiot wchodzący w skład grupy kapitałowej, do której należy podmiot posiadający co najmniej 50 % udziałów lub akcji w kapitale zakładowym dostawcy mocy.
 
@@ -1044,13 +1044,13 @@ source: pdf
 
 **Art. 49a.** Przepisu art. 48 ust. 2 pkt 2 lit. f nie stosuje się w odniesieniu do:
 
-- **1)** obowiązku mocowego, który powstał nie później niż w dniu 31 grudnia 2019 r. w wyniku aukcji mocy, również w przypadku, gdy ten obowiązek mocowy został przeniesiony, w całości lub w części, na inną jednostkę rynku mocy w wyniku transakcji na rynku wtórnym, niezależnie od liczby transakcji, którym podlegał;
+- **1)** obowiązku mocowego, który powstał niepóźniej niż w dniu 31 grudnia 2019 r. w wyniku aukcji mocy, również w przypadku, gdy ten obowiązek mocowy został przeniesiony, w całości lub w części, na inną jednostkę rynku mocy w wyniku transakcji na rynku wtórnym, niezależnie od liczby transakcji, którym podlegał;
 - **2)** jednostki rynku mocy, która uzyskała certyfikat na dany okres dostaw w certyfikacji do aukcji mocy przeprowadzonej przed aukcją główną na rok dostaw 2025, jeżeli przed zgłoszeniem do rejestru transakcji w zakresie obrotu wtórnego obowiązkiem mocowym dostawca mocy złożył poprzez rejestr oświadczenie o planowanym spełnieniu limitu emisji w danym roku dostaw;
 - **3)** obowiązku mocowego, który powstał w wyniku zawarcia umowy mocowej w ramach aukcji uzupełniającej, również w przypadku, gdy ten obowiązek mocowy został przeniesiony, w całości lub w części, na inną jednostkę rynku mocy w wyniku transakcji na rynku wtórnym, niezależnie od liczby transakcji, którym podlegał.
 
 **Art. 49b.** W przypadku jednostki rynku mocy, która rozliczyła w danym okresie przywołania na rynku mocy niewykonanie obowiązku mocowego poprzez realokację wielkości wykonania obowiązku mocowego przez inną jednostkę rynku mocy, ewentualna nadwyżka wykonania skorygowanego obowiązku mocowego powstała w wyniku realokacji nie stanowi podstawy do wypłaty premii, o której mowa w art. 66 ust. 1.
 
-**Art. 49c.** Do umów, których przedmiotem jest obrót wtórny obowiązkiem mocowym lub realokacja wielkości wykonania obowiązku mocowego, o których mowa w art. 48 ust. 1, przepisów ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2024 r. poz. 1320) nie stosuje się.
+**Art. 49c.** Do umów, których przedmiotem jest obrót wtórny obowiązkiem mocowym lub realokacja wielkości wykonania obowiązku mocowego, o których mowa w art. 48 ust. 1, przepisów ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2026 r. poz. 793) nie stosuje się.
 
 #### Rozdział 8 Zabezpieczenia
 
@@ -1087,11 +1087,11 @@ source: pdf
 
 2. Dostawca mocy, który w wyniku aukcji głównej zawarł umowę mocową na więcej niż 1 rok dostaw, przed rozpoczęciem pierwszego okresu dostaw, którego dotyczy zawarta umowa mocowa, przedstawia operatorowi:
 
-- **1)** w przypadku nowej lub modernizowanej jednostki rynku mocy – dokumenty potwierdzające możliwość dostarczenia mocy przez tę jednostkę, w wielkości nie mniejszej niż 95 % obowiązku mocowego tej jednostki, przez ciągłą pracę przez okres co najmniej godziny;
+- **1)** w przypadku nowej lub modernizowanej jednostki rynku mocy – dokumenty potwierdzające możliwość dostarczenia mocy przez tę jednostkę, w wielkości niemniejszej niż 95 % obowiązku mocowego tej jednostki, przez ciągłą pracę przez okres co najmniej godziny;
 - **2)** dokumenty potwierdzające zrealizowanie zakresu rzeczowego inwestycji odpowiadającego nakładom finansowym, o których mowa w pkt 3 lit. a;
 - **2a)** w przypadku nowej jednostki rynku mocy wytwórczej – wykaz punktów pomiarowych przyporządkowanych jednostce fizycznej tworzącej daną jednostkę rynku mocy;
 - **3)** niezależną ekspertyzę potwierdzającą:
-    - **a)** poniesienie nakładów finansowych na daną jednostkę rynku mocy w wysokości nie mniejszej niż wymagany poziom nakładów, obliczony jako iloczyn mocy osiągalnej netto danej jednostki rynku mocy i jednostkowego poziomu nakładów finansowych określonego dla danej aukcji głównej, o którym mowa odpowiednio w art. 32 ust. 1 pkt 4 lit. a albo b, oraz
+    - **a)** poniesienie nakładów finansowych na daną jednostkę rynku mocy w wysokości niemniejszej niż wymagany poziom nakładów, obliczony jako iloczyn mocy osiągalnej netto danej jednostki rynku mocy i jednostkowego poziomu nakładów finansowych określonego dla danej aukcji głównej, o którym mowa odpowiednio w art. 32 ust. 1 pkt 4 lit. a albo b, oraz
     - **b)** spełnienie wymagań emisyjnych, o których mowa odpowiednio w art. 19 ust. 2 pkt 2 lit. b, ust. 3 pkt 4 lit. b, lub parametrów technicznych, o których mowa w art. 20 ust. 4 pkt 2 lit. b, oraz ba) spełnienie limitu emisji, o którym mowa odpowiednio w art. 19 ust. 2 pkt 2 lit. ba i w ust. 3 pkt 4 lit. ba lub w art. 20 ust. 4 pkt 2 lit. b tiret drugie,
     - **c)** spełnienie parametru, o którym mowa odpowiednio w art. 25 ust. 5 pkt 1 albo 2 – w przypadku jednostki rynku mocy wytwórczej, która na podstawie art. 25 ust. 5, w wyniku aukcji głównej zawarła umowę mocową na okres dłuższy niż wynikający z art. 25 ust. 4;
 
@@ -1105,8 +1105,8 @@ source: pdf
 
 1. W przypadku niepotwierdzonej jednostki rynku mocy:
 
-- **1)** objętej umową mocową – nie później niż na miesiąc przed rozpoczęciem okresu dostaw określonego w umowie mocowej,
-- **2)** nieobjętej umową mocową – nie później niż na miesiąc przed rozpoczęciem ostatniego kwartału roku dostaw określonego w certyfikacie wydanym dla tej jednostki rynku mocy – dostawca mocy wykonuje test zdolności redukcji zapotrzebowania, zwany dalej „testem”, polegający na dostarczaniu mocy w sposób ciągły przez okres co najmniej godziny.
+- **1)** objętej umową mocową – niepóźniej niż na miesiąc przed rozpoczęciem okresu dostaw określonego w umowie mocowej,
+- **2)** nieobjętej umową mocową – niepóźniej niż na miesiąc przed rozpoczęciem ostatniego kwartału roku dostaw określonego w certyfikacie wydanym dla tej jednostki rynku mocy – dostawca mocy wykonuje test zdolności redukcji zapotrzebowania, zwany dalej „testem”, polegający na dostarczaniu mocy w sposób ciągły przez okres co najmniej godziny.
 
 2. Test przeprowadza operator po otrzymaniu od dostawcy mocy zgłoszenia o gotowości do przeprowadzenia testu. W przypadku jednostki rynku mocy redukcji zapotrzebowania, w skład której wchodzą jednostki fizyczne przyłączone do sieci dystrybucyjnej, operator przeprowadza test we współpracy z operatorem systemu dystrybucyjnego.
 
@@ -1114,10 +1114,10 @@ source: pdf
 
 4. Jeżeli w wyniku testu dostawca mocy dostarczył moc w wysokości:
 
-- **1)** nie mniejszej niż 80 % iloczynu mocy osiągalnej i korekcyjnego współczynnika dyspozycyjności wskazanych w certyfikacie, uznaje się to za pozytywny wynik testu, a operator wydaje potwierdzenie zdolności redukcji zapotrzebowania;
+- **1)** niemniejszej niż 80 % iloczynu mocy osiągalnej i korekcyjnego współczynnika dyspozycyjności wskazanych w certyfikacie, uznaje się to za pozytywny wynik testu, a operator wydaje potwierdzenie zdolności redukcji zapotrzebowania;
 - **2)** mniejszej niż 80 % iloczynu mocy osiągalnej i korekcyjnego współczynnika dyspozycyjności wskazanych w certyfikacie, uznaje się to za negatywny wynik testu.
 
-5. Dostawca mocy, na podstawie wniosku złożonego nie później niż 3 dni robocze od dnia uzyskania od operatora informacji o wyniku testu, otrzymuje potwierdzenie, o którym mowa w ust. 4 pkt 1, mimo negatywnego wyniku testu, jeżeli dostarczył moc w wysokości nie mniejszej niż 50 % iloczynu mocy osiągalnej i korekcyjnego współczynnika dyspozycyjności wskazanego w certyfikacie. Potwierdzenie określa moc osiągalną odpowiadającą rzeczywiście wykonanemu obowiązkowi mocowemu podczas testu. W takim przypadku obowiązek mocowy tej jednostki oraz moc osiągalną obniża się odpowiednio. Zmniejszenie wielkości obowiązku mocowego skutkuje odpowiednio zmniejszeniem wysokości wynagrodzenia należnego dostawcy mocy za wykonywanie obowiązku mocowego zgodnie z zawartą umową mocową.
+5. Dostawca mocy, na podstawie wniosku złożonego niepóźniej niż 3 dni robocze od dnia uzyskania od operatora informacji o wyniku testu, otrzymuje potwierdzenie, o którym mowa w ust. 4 pkt 1, mimo negatywnego wyniku testu, jeżeli dostarczył moc w wysokości niemniejszej niż 50 % iloczynu mocy osiągalnej i korekcyjnego współczynnika dyspozycyjności wskazanego w certyfikacie. Potwierdzenie określa moc osiągalną odpowiadającą rzeczywiście wykonanemu obowiązkowi mocowemu podczas testu. W takim przypadku obowiązek mocowy tej jednostki oraz moc osiągalną obniża się odpowiednio. Zmniejszenie wielkości obowiązku mocowego skutkuje odpowiednio zmniejszeniem wysokości wynagrodzenia należnego dostawcy mocy za wykonywanie obowiązku mocowego zgodnie z zawartą umową mocową.
 
 **Art. 53a.**
 
@@ -1217,13 +1217,13 @@ source: pdf
 7. Skorygowany obowiązek mocowy uznaje się za wykonany w okresie przywołania na rynku mocy przez jednostki rynku mocy składające się z jednostek fizycznych zagranicznych, jeżeli:
 
 - **1)** zmierzony przepływ mocy ze strefy, o której mowa w art. 6 ust. 6, w której zlokalizowana jest dana jednostka, był w okresie przywołania na rynku mocy większy lub równy sumie wszystkich wielkości skorygowanego obowiązku mocowego przynależnych do wykonania przez jednostki rynku mocy zlokalizowane w danej strefie, albo
-- **2)** moc dostarczana przez daną jednostkę do systemu bezpośrednio połączonego z systemem w wyniku wytwarzania lub obniżenia poboru energii elektrycznej była nie niższa od skorygowanego obowiązku mocowego tej jednostki, albo
-- **3)** moc dostarczana przez daną jednostkę do systemu bezpośrednio połączonego z systemem w wyniku wytwarzania energii elektrycznej lub redukcji zapotrzebowania, powiększona o niewykorzystane ważne oferty wytwarzania lub obniżenia poboru energii elektrycznej złożone przez tę jednostkę na giełdzie energii, była nie niższa od skorygowanego obowiązku mocowego tej jednostki, albo
-- **4)** moc dostarczana przez daną jednostkę do systemu bezpośrednio połączonego z systemem w wyniku wytwarzania energii elektrycznej lub redukcji zapotrzebowania, powiększona o niewykorzystane ważne oferty wytwarzania lub obniżenia poboru energii elektrycznej złożone przez tę jednostkę na giełdzie energii i rynku bilansującym, była nie niższa od skorygowanego obowiązku mocowego tej jednostki.
+- **2)** moc dostarczana przez daną jednostkę do systemu bezpośrednio połączonego z systemem w wyniku wytwarzania lub obniżenia poboru energii elektrycznej była nieniższa od skorygowanego obowiązku mocowego tej jednostki, albo
+- **3)** moc dostarczana przez daną jednostkę do systemu bezpośrednio połączonego z systemem w wyniku wytwarzania energii elektrycznej lub redukcji zapotrzebowania, powiększona o niewykorzystane ważne oferty wytwarzania lub obniżenia poboru energii elektrycznej złożone przez tę jednostkę na giełdzie energii, była nieniższa od skorygowanego obowiązku mocowego tej jednostki, albo
+- **4)** moc dostarczana przez daną jednostkę do systemu bezpośrednio połączonego z systemem w wyniku wytwarzania energii elektrycznej lub redukcji zapotrzebowania, powiększona o niewykorzystane ważne oferty wytwarzania lub obniżenia poboru energii elektrycznej złożone przez tę jednostkę na giełdzie energii i rynku bilansującym, była nieniższa od skorygowanego obowiązku mocowego tej jednostki.
 
-8. W przypadku jednostek rynku mocy redukcji zapotrzebowania składających się z jednostek fizycznych zagranicznych redukcji zapotrzebowania, warunek ważności oferty, o którym mowa w ust. 7 pkt 3 i 4, obejmuje wysokość oferty cenowej na redukcję zapotrzebowania nie wyższą od dwukrotności średniej ceny na giełdzie energii elektrycznej w danym roku dostaw.
+8. W przypadku jednostek rynku mocy redukcji zapotrzebowania składających się z jednostek fizycznych zagranicznych redukcji zapotrzebowania, warunek ważności oferty, o którym mowa w ust. 7 pkt 3 i 4, obejmuje wysokość oferty cenowej na redukcję zapotrzebowania niewyższą od dwukrotności średniej ceny na giełdzie energii elektrycznej w danym roku dostaw.
 
-9. Operator ogłasza okres przywołania na rynku mocy, publikując ostrzeżenia na swojej stronie internetowej i dokonując wpisu w rejestrze. Ostrzeżenie publikuje się nie później niż osiem godzin przed rozpoczęciem okresu przywołania na rynku mocy.
+9. Operator ogłasza okres przywołania na rynku mocy, publikując ostrzeżenia na swojej stronie internetowej i dokonując wpisu w rejestrze. Ostrzeżenie publikuje się niepóźniej niż osiem godzin przed rozpoczęciem okresu przywołania na rynku mocy.
 
 10. Operator może nie ogłaszać okresu przywołania na rynku mocy mimo obniżenia wielkości nadwyżki mocy dostępnej w procesach planowania dobowego pracy systemu poniżej wartości wymaganej, określonej zgodnie z art. 9g ust. 4 pkt 9 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne, w przypadkach określonych w przepisach wydanych na podstawie art. 68.
 
@@ -1247,7 +1247,9 @@ source: pdf
 - **1)** ograniczeń sieciowych wynikających z poleceń ruchowych operatora lub operatora systemu dystrybucyjnego;
 - **2)** zdarzenia nagłego, nieprzewidywalnego i niezależnego od woli stron, którego skutkom nie można było zapobiec ani przeciwdziałać przy zachowaniu należytej staranności, uniemożliwiającego dostawcy mocy wykonanie obowiązku mocowego w wielkości wyższej niż 40 % (siła wyższa).
 
-4a. Przy rozliczaniu wykonania obowiązku mocowego w zakresie dostarczenia mocy w okresie przywołania na rynku mocy lub w testowym okresie przywołania na rynku mocy przez jednostkę rynku mocy, w której skład wchodzą wyłącznie jednostki fizyczne uczestniczące aktywnie w bilansowaniu systemu w ramach mechanizmu centralnego bilansowania, będące magazynem energii elektrycznej, uwzględnia się brak możliwości dostarczenia całości lub części tej mocy do systemu, jeżeli wynikał on z poleceń zmiany grafiku pracy tej jednostki, wydanych przez operatora. [5. Operator systemu dystrybucyjnego przekazuje operatorowi dane pomiarowe oraz inne wymagane informacje dotyczące jednostek fizycznych na potrzeby przeprowadzania testu, weryfikacji dokumentów i informacji, o których mowa w art. 52 ust. 2, weryfikacji wniosków, o których mowa w art. 47a, wykonywania obowiązku mocowego, w tym testowych okresów przywołania na rynku mocy i demonstracji, oraz na potrzeby rozliczeń. Przepis art. 9c ust. 3a ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne stosuje się odpowiednio.] <5. Operator systemu dystrybucyjnego przekazuje operatorowi dane pomiarowe, za pośrednictwem centralnego systemu informacji rynku energii w rozumieniu art. 3 pkt 69 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne, oraz inne wymagane informacje dotyczące jednostek fizycznych na potrzeby przeprowadzania testu, weryfikacji dokumentów i informacji, o których mowa w art. 52 ust. 2, weryfikacji wniosków, o których mowa w art. 47a, wykonywania obowiązku mocowego, w tym testowych okresów przywołania na rynku mocy i demonstracji, oraz na potrzeby rozliczeń. Przepis art. 9c ust. 3a ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne stosuje się odpowiednio.>
+4a. Przy rozliczaniu wykonania obowiązku mocowego w zakresie dostarczenia mocy w okresie przywołania na rynku mocy lub w testowym okresie przywołania na rynku mocy przez jednostkę rynku mocy, w której skład wchodzą wyłącznie jednostki fizyczne uczestniczące aktywnie w bilansowaniu systemu w ramach mechanizmu centralnego bilansowania, będące magazynem energii elektrycznej, uwzględnia się brak możliwości dostarczenia całości lub części tej mocy do systemu, jeżeli wynikał on z poleceń zmiany grafiku pracy tej jednostki, wydanych przez operatora.
+
+5. Operator systemu dystrybucyjnego przekazuje operatorowi dane pomiarowe, za pośrednictwem centralnego systemu informacji rynku energii w rozumieniu art. 3 pkt 69 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne, oraz inne wymagane informacje dotyczące jednostek fizycznych na potrzeby przeprowadzania testu, weryfikacji dokumentów i informacji, o których mowa w art. 52 ust. 2, weryfikacji wniosków, o których mowa w art. 47a, wykonywania obowiązku mocowego, w tym testowych okresów przywołania na rynku mocy i demonstracji, oraz na potrzeby rozliczeń. Przepis art. 9c ust. 3a ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne stosuje się odpowiednio.
 
 6. Operator informuje dostawcę mocy oraz zarządcę rozliczeń o należnym za dany miesiąc wynagrodzeniu za wykonywanie obowiązku mocowego, w terminie 7 dni po zakończeniu każdego miesiąca.
 
@@ -1294,7 +1296,7 @@ source: pdf
 
 1. Rozliczeń finansowych rynku mocy dokonuje zarządca rozliczeń rynku mocy, zwany dalej „zarządcą rozliczeń”.
 
-2. Zadania zarządcy rozliczeń wykonuje Zarządca Rozliczeń S.A., o którym mowa w rozdziale 7 ustawy z dnia 29 czerwca 2007 r. o zasadach pokrywania kosztów powstałych u wytwórców w związku z przedterminowym rozwiązaniem umów długoterminowych sprzedaży mocy i energii elektrycznej (Dz. U. z 2022 r. poz. 311).
+2. Zadania zarządcy rozliczeń wykonuje Zarządca Rozliczeń S.A., o którym mowa w rozdziale 7 ustawy z dnia 29 czerwca 2007 r. o zasadach pokrywania kosztów powstałych u wytwórców w związku z przedterminowym rozwiązaniem umów długoterminowych sprzedaży mocy i energii elektrycznej (Dz. U. z 2022 r. poz. 311 oraz z 2026 r. poz. 176).
 
 3. Wynagrodzenie, o którym mowa w art. 60 ust. 1, wypłaca dostawcy mocy zarządca rozliczeń na podstawie pisemnej dyspozycji operatora zawierającej zestawienie kwot brutto należnych za dany miesiąc poszczególnym dostawcom mocy.
 
@@ -1304,19 +1306,19 @@ source: pdf
 
 2. Pomniejszenia wynagrodzenia, o którym mowa w ust. 1, dokonuje się proporcjonalnie przez cały okres trwania umowy mocowej, zmniejszając cenę obowiązku mocowego, z zastrzeżeniem, że w przypadku nowej jednostki rynku mocy wytwórczej, która nie spełniła wymagań, o których mowa w art. 52 ust. 2, przed rozpoczęciem pierwszego okresu dostaw, za okres trwania umowy mocowej, na potrzeby pomniejszenia wynagrodzenia, przyjmuje się okres od dnia przedstawienia operatorowi dokumentów i informacji, o których mowa w art. 52 ust. 2.
 
-3. Pomniejszenie wynagrodzenia, o którym mowa w ust. 1, dokonywane jest w odniesieniu do całego obowiązku moco-wego, dla wszystkich okresów dostaw, nowej i modernizowanej jednostki rynku mocy, którym została ona objęta w wyniku aukcji mocy.
+3. Pomniejszenie wynagrodzenia, o którym mowa w ust. 1, dokonywane jest w odniesieniu do całego obowiązku mocowego, dla wszystkich okresów dostaw, nowej i modernizowanej jednostki rynku mocy, którym została ona objęta w wyniku aukcji mocy.
 
 4. Cena obowiązku mocowego ustalona z uwzględnieniem ust. 3 ma zastosowanie także w odniesieniu do obowiązków mocowych, które zostały przeniesione w ramach obrotu wtórnego obowiązkiem mocowym na inną jednostkę rynku mocy, w tym jednostkę rynku mocy innego dostawcy mocy, niezależnie od liczby transakcji, którym podlegały.
 
 5. Pomniejszenie wynagrodzenia, o którym mowa w ust. 1, dokonywane jest na podstawie informacji, o której mowa w art. 52 ust. 2 pkt 4, z uwzględnieniem ust. 6.
 
-6. Jeżeli pomiędzy przedstawieniem informacji, o której mowa w art. 52 ust. 2 pkt 4, a rozpoczęciem okresu dostaw dostawcy mocy została udzielona pomoc publiczna, o której mowa w ust. 1, dostawca mocy obowiązany jest, przed rozpoczęciem okresu dostaw, do aktualizacji informacji, o której mowa w art. 52 ust. 2 pkt 4. W przypadku dokonania aktu-alizacji, o której mowa w zdaniu pierwszym, przepisy ust. 1–5 stosuje się odpowiednio.
+6. Jeżeli pomiędzy przedstawieniem informacji, o której mowa w art. 52 ust. 2 pkt 4, a rozpoczęciem okresu dostaw dostawcy mocy została udzielona pomoc publiczna, o której mowa w ust. 1, dostawca mocy obowiązany jest, przed rozpoczęciem okresu dostaw, do aktualizacji informacji, o której mowa w art. 52 ust. 2 pkt 4. W przypadku dokonania aktualizacji, o której mowa w zdaniu pierwszym, przepisy ust. 1–5 stosuje się odpowiednio.
 
 **Art. 63.**
 
 1. Wynagrodzenie za wykonywanie obowiązku mocowego dla jednostki rynku mocy, w skład której wchodzi jednostka wytwórcza będąca instalacją spalania wielopaliwowego w rozumieniu art. 2 pkt 15 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii i układem hybrydowym w rozumieniu art. 2 pkt 34 tej ustawy, koryguje się w związku z otrzymywaniem świadectw pochodzenia i pokrywaniem ujemnego salda, w rozumieniu tej ustawy.
 
-1a. Wynagrodzenie za wykonywanie obowiązku mocowego dla jednostki rynku mocy wytwórczej, w skład której wchodzi jednostka fizyczna będąca jednostką kogeneracji w rozumieniu ustawy z dnia 14 grudnia 2018 r. o promowaniu energii elektrycznej z wysokosprawnej kogeneracji (Dz. U. z 2024 r. poz. 639 i 1847), koryguje się w związku z otrzymywaniem:
+1a. Wynagrodzenie za wykonywanie obowiązku mocowego dla jednostki rynku mocy wytwórczej, w skład której wchodzi jednostka fizyczna będąca jednostką kogeneracji w rozumieniu ustawy z dnia 14 grudnia 2018 r. o promowaniu energii elektrycznej z wysokosprawnej kogeneracji (Dz. U. z 2025 r. poz. 602 oraz z 2026 r. poz. 516 i 900), koryguje się w związku z otrzymywaniem:
 
 - **1)** premii gwarantowanej albo
 - **2)** premii gwarantowanej indywidualnej, albo
@@ -1342,7 +1344,7 @@ source: pdf
 - **1)** jednostki fizycznej zagranicznej – wypłaca się po przedstawieniu przez operatora systemu przesyłowego, właściwego ze względu na lokalizację tej jednostki, danych pomiarowo-rozliczeniowych za dany okres lub innych informacji pozwalających na dokonanie rozliczeń lub po pozyskaniu przez operatora danych niezbędnych do dokonania rozliczeń w przypadku, o którym mowa w art. 57 ust. 7 pkt 1;
 - **2)** jednostki fizycznej połączenia międzysystemowego – dzieli się w równych częściach między dostawcę mocy i operatora.
 
-**Art. 65.** Wynagrodzenie za wykonywanie obowiązku mocowego oraz premię, o której mowa w art. 66 ust. 1, powiększa się o należny podatek od towarów i usług w rozumieniu ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2024 r. poz. 361, 852, 1473, 1721 i 1911 oraz z 2025 r. poz. 222).
+**Art. 65.** Wynagrodzenie za wykonywanie obowiązku mocowego oraz premię, o której mowa w art. 66 ust. 1, powiększa się o należny podatek od towarów i usług w rozumieniu ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2026 r. poz. 1263).
 
 **Art. 66.**
 
@@ -1368,8 +1370,8 @@ source: pdf
 
 3. Za dostarczenie mocy do systemu na potrzeby demonstracji uważa się, w przypadku:
 
-- **1)** jednostki rynku mocy redukcji zapotrzebowania – ograniczenie mocy pobieranej z sieci elektroenergetycznej w wielkości nie mniejszej niż najwyższy obowiązek mocowy tej jednostki w kwartale dostaw;
-- **2)** jednostki rynku mocy wytwórczej – wytworzenie energii elektrycznej w wielkości nie mniejszej niż najwyższy obowiązek mocowy tej jednostki w kwartale dostaw.
+- **1)** jednostki rynku mocy redukcji zapotrzebowania – ograniczenie mocy pobieranej z sieci elektroenergetycznej w wielkości niemniejszej niż najwyższy obowiązek mocowy tej jednostki w kwartale dostaw;
+- **2)** jednostki rynku mocy wytwórczej – wytworzenie energii elektrycznej w wielkości niemniejszej niż najwyższy obowiązek mocowy tej jednostki w kwartale dostaw.
 
 4. Dostawca mocy zwraca operatorowi wynagrodzenie za wykonywanie obowiązku mocowego należne na podstawie umowy dotyczącej jednostki rynku mocy, w odniesieniu do której nie dokonał demonstracji zgodnie z ust. 1–3. Obowiązek zwrotu wynagrodzenia obejmuje wynagrodzenie należne za cały kwartał, za który dostawca mocy nie dokonał demonstracji.
 
@@ -1380,10 +1382,10 @@ source: pdf
 
 6. Wynik testowego okresu przywołania na rynku mocy dla dostawcy mocy, wobec którego operator ogłosił testowy okres przywołania na rynku mocy, jest:
 
-- **1)** pozytywny, jeżeli dostarczona moc przez jednostkę rynku mocy jest nie mniejsza od pełnej wielkości obowiązku mocowego tej jednostki w testowym okresie przywołania na rynku mocy, z uwzględnieniem art. 58 ust. 4a, albo
+- **1)** pozytywny, jeżeli dostarczona moc przez jednostkę rynku mocy jest niemniejsza od pełnej wielkości obowiązku mocowego tej jednostki w testowym okresie przywołania na rynku mocy, z uwzględnieniem art. 58 ust. 4a, albo
 - **2)** negatywny, w przypadku innym niż określony w pkt 1.
 
-7. Operator może ogłosić testowy okres przywołania na rynku mocy w odniesieniu do jednej jednostki rynku mocy nie częściej niż raz na kwartał. Jeżeli wynik testowego okresu przywołania na rynku mocy jest negatywny, operator może ogłaszać kolejne testowe okresy przywołania na rynku mocy w tym samym kwartale, po zgłoszeniu gotowości przez dostawcę mocy, aż do uzyskania jego pozytywnego wyniku.
+7. Operator może ogłosić testowy okres przywołania na rynku mocy w odniesieniu do jednej jednostki rynku mocy nieczęściej niż raz na kwartał. Jeżeli wynik testowego okresu przywołania na rynku mocy jest negatywny, operator może ogłaszać kolejne testowe okresy przywołania na rynku mocy w tym samym kwartale, po zgłoszeniu gotowości przez dostawcę mocy, aż do uzyskania jego pozytywnego wyniku.
 
 8. W przypadku negatywnego wyniku testowego okresu przywołania na rynku mocy, dostawca mocy każdorazowo uiszcza karę za niewykonanie obowiązku mocowego. Przepisy art. 59 ust. 2 i 4–7 stosuje się odpowiednio.
 
@@ -1395,7 +1397,7 @@ source: pdf
 
 **Art. 67a.**
 
-1. Nie później niż w terminie 90 dni kalendarzowych od zakończenia każdego roku dostaw, dostawca mocy, w odniesieniu do każdej jednostki rynku mocy certyfikowanej na zakończony rok dostaw, innej niż jednostka rynku mocy składająca się z jednostek fizycznych połączenia międzysystemowego, składa do operatora oświadczenie o:
+1. Niepóźniej niż w terminie 90 dni kalendarzowych od zakończenia każdego roku dostaw, dostawca mocy, w odniesieniu do każdej jednostki rynku mocy certyfikowanej na zakończony rok dostaw, innej niż jednostka rynku mocy składająca się z jednostek fizycznych połączenia międzysystemowego, składa do operatora oświadczenie o:
 
 - **1)** spełnieniu limitu emisji przez daną jednostkę rynku mocy w danym roku dostaw albo
 - **2)** niespełnieniu limitu emisji przez daną jednostkę rynku mocy w danym roku dostaw.
@@ -1419,7 +1421,7 @@ source: pdf
 - **3)** zwraca wypłacone wynagrodzenie za wykonywanie obowiązku mocowego w roku dostaw, którego dotyczyło oświadczenie – w zakresie wynagrodzenia, które zostało wypłacone;
 - **4)** nie otrzymuje wynagrodzenia za wykonywanie obowiązku mocowego w roku dostaw, którego dotyczyło oświadczenie – w zakresie wynagrodzenia, które nie zostało wypłacone.
 
-9. Przepisów ust. 8 pkt 3 i 4 nie stosuje się w odniesieniu do wynagrodzenia należnego za wykonywanie obowiązku mocowego, który powstał nie później niż w dniu 31 grudnia 2019 r. w wyniku aukcji mocy lub który powstał w wyniku aukcji uzupełniającej, również w przypadku, gdy ten obowiązek mocowy, w całości lub w części, został przeniesiony na inną jednostkę rynku mocy w wyniku transakcji na rynku wtórnym, niezależnie od liczby transakcji, którym podlegał.
+9. Przepisów ust. 8 pkt 3 i 4 nie stosuje się w odniesieniu do wynagrodzenia należnego za wykonywanie obowiązku mocowego, który powstał niepóźniej niż w dniu 31 grudnia 2019 r. w wyniku aukcji mocy lub który powstał w wyniku aukcji uzupełniającej, również w przypadku, gdy ten obowiązek mocowy, w całości lub w części, został przeniesiony na inną jednostkę rynku mocy w wyniku transakcji na rynku wtórnym, niezależnie od liczby transakcji, którym podlegał.
 
 10. Środki finansowe pozyskane w przypadkach, o których mowa w ust. 8 pkt 1 i 2, przeznacza się na powiększenie puli premii, która będzie wypłacona za kolejny rok dostaw.
 
@@ -1469,7 +1471,7 @@ source: pdf
 - **2a)** przedsiębiorstwa energetycznego wykonującego działalność gospodarczą w zakresie magazynowania energii elektrycznej;
 - **3)** przedsiębiorstwa energetycznego wykonującego działalność gospodarczą w zakresie przesyłania lub dystrybucji energii elektrycznej, niebędącego płatnikiem opłaty mocowej.
 
-5. Przedsiębiorstwo energetyczne wytwarzające energię elektryczną pobiera opłatę mocową od przyłączonych bez-pośrednio do urządzeń, instalacji lub sieci tego przedsiębiorstwa:
+5. Przedsiębiorstwo energetyczne wytwarzające energię elektryczną pobiera opłatę mocową od przyłączonych bezpośrednio do urządzeń, instalacji lub sieci tego przedsiębiorstwa:
 
 - **1)** odbiorcy końcowego;
 - **2)** przedsiębiorstwa energetycznego świadczącego usługi przesyłania lub dystrybucji energii elektrycznej, niebędącego płatnikiem opłaty mocowej.
@@ -1493,7 +1495,7 @@ source: pdf
 9. Odbiorca końcowy przyłączony jednocześnie:
 
 - **1)** do sieci operatora, płatnika opłaty mocowej lub przedsiębiorstwa energetycznego wykonującego działalność gospodarczą w zakresie przesyłania, dystrybucji lub wytwarzania energii elektrycznej oraz
-- **2)** do wydzielonej jednostki wytwórczej w rozumieniu art. 3 pkt 11fa ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne linią bezpośrednią lub do urządzeń lub instalacji przedsiębiorstwa energetycznego wykonującego działalność gospodarczą w zakresie obrotu energią elektryczną, które linią bezpośrednią realizuje dostawy energii elektrycznej w celu bezpośredniego dostarczenia energii do jego własnych obiektów, podmiotów od niego zależnych i odbiorców końcowych – wnosi opłatę mocową za energię elektryczną pobraną linią bezpośrednią, do podmiotów, o których mowa w pkt 1, bez-pośrednio lub przez przedsiębiorstwo energetyczne wykonujące działalność gospodarczą w zakresie obrotu energią elektryczną.
+- **2)** do wydzielonej jednostki wytwórczej w rozumieniu art. 3 pkt 11fa ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne linią bezpośrednią lub do urządzeń lub instalacji przedsiębiorstwa energetycznego wykonującego działalność gospodarczą w zakresie obrotu energią elektryczną, które linią bezpośrednią realizuje dostawy energii elektrycznej w celu bezpośredniego dostarczenia energii do jego własnych obiektów, podmiotów od niego zależnych i odbiorców końcowych – wnosi opłatę mocową za energię elektryczną pobraną linią bezpośrednią, do podmiotów, o których mowa w pkt 1, bezpośrednio lub przez przedsiębiorstwo energetyczne wykonujące działalność gospodarczą w zakresie obrotu energią elektryczną.
 
 **Art. 70.** Stawkę opłaty mocowej dla odbiorców końcowych ustala się jako stawkę stosowaną do wolumenu energii elektrycznej pobranej z sieci lub dostarczonej linią bezpośrednią w wybranych godzinach doby, wyrażoną w złotych za kWh energii elektrycznej.
 
@@ -1502,9 +1504,9 @@ source: pdf
 1. Na potrzeby obliczenia wysokości opłaty mocowej należnej od odbiorców końcowych, w zależności od wielkości różnicy średniego zużycia energii elektrycznej w godzinach, o których mowa w art. 74 ust. 4 pkt 2, w okresie kwalifikacji, i średniego zużycia energii elektrycznej w godzinach innych niż godziny, o których mowa w art. 74 ust. 4 pkt 2, w dni robocze od poniedziałku do piątku, z wyłączeniem dni ustawowo wolnych od pracy, w okresie kwalifikacji, wyróżnia się następujące grupy odbiorców końcowych:
 
 - **1)** odbiorca końcowy K1 – w przypadku gdy wielkość różnicy wynosi mniej niż 5 %;
-- **2)** odbiorca końcowy K2 – w przypadku gdy wielkość różnicy wynosi nie mniej niż 5 % i mniej niż 10 %;
-- **3)** odbiorca końcowy K3 – w przypadku gdy wielkość różnicy wynosi nie mniej niż 10 % i mniej niż 15 %;
-- **4)** odbiorca końcowy K4 – w przypadku gdy wielkość różnicy wynosi nie mniej niż 15 % albo gdy wolumen energii elektrycznej pobranej z sieci lub dostarczonej linią bezpośrednią, i zużytej w godzinach innych niż godziny, o których mowa w art. 74 ust. 4 pkt 2, w dni robocze od poniedziałku do piątku, z wyłączeniem dni ustawowo wolnych od pracy, w okresie kwalifikacji, wynosi 0,000 MWh.
+- **2)** odbiorca końcowy K2 – w przypadku gdy wielkość różnicy wynosi niemniej niż 5 % i mniej niż 10 %;
+- **3)** odbiorca końcowy K3 – w przypadku gdy wielkość różnicy wynosi niemniej niż 10 % i mniej niż 15 %;
+- **4)** odbiorca końcowy K4 – w przypadku gdy wielkość różnicy wynosi niemniej niż 15 % albo gdy wolumen energii elektrycznej pobranej z sieci lub dostarczonej linią bezpośrednią, i zużytej w godzinach innych niż godziny, o których mowa w art. 74 ust. 4 pkt 2, w dni robocze od poniedziałku do piątku, z wyłączeniem dni ustawowo wolnych od pracy, w okresie kwalifikacji, wynosi 0,000 MWh.
 
 2. Różnicę średniego zużycia energii elektrycznej w godzinach, o których mowa w art. 74 ust. 4 pkt 2, w okresie kwalifikacji, i średniego zużycia energii elektrycznej w godzinach innych niż godziny, o których mowa w art. 74 ust. 4 pkt 2, w dni robocze od poniedziałku do piątku, z wyłączeniem dni ustawowo wolnych od pracy, w okresie kwalifikacji, oblicza się zgodnie z wzorem: ∆s = ( −1)∙100 % gdzie poszczególne symbole oznaczają: ∆s – różnicę średniego zużycia energii elektrycznej w godzinach, o których mowa w art. 74 ust. 4 pkt 2, w okresie kwalifikacji, i średniego zużycia energii elektrycznej w godzinach innych niż godziny, o których mowa w art. 74 ust. 4 pkt 2, w dni robocze od poniedziałku do piątku, z wyłączeniem dni ustawowo wolnych od pracy, w okresie kwalifikacji, n – godzinę przypadającą na godziny, o których mowa w art. 74 ust. 4 pkt 2, w okresie kwalifikacji, N – liczbę godzin przypadającą na godziny, o których mowa w art. 74 ust. 4 pkt 2, w okresie kwalifikacji, m – godzinę przypadającą w godzinach innych niż godziny, o których mowa w art. 74 ust. 4 pkt 2, w dni robocze od poniedziałku do piątku, z wyłączeniem dni ustawowo wolnych od pracy, w okresie kwalifikacji, M – liczbę godzin przypadających w godzinach innych niż godziny, o których mowa w art. 74 ust. 4 pkt 2, w dni robocze od poniedziałku do piątku, z wyłączeniem dni ustawowo wolnych od pracy, w okresie kwalifikacji, Z – wolumen energii elektrycznej pobranej z sieci lub dostarczonej linią bezpośrednią, i zużytej przez odbiorcę końcowego w godzinie n, wyrażony w MWh, z dokładnością do trzech miejsc po przecinku, Z – wolumen energii elektrycznej pobranej z sieci lub dostarczonej linią bezpośrednią, i zużytej przez odbiorcę końcowego w godzinie m, wyrażony w MWh, z dokładnością do trzech miejsc po przecinku.
 
@@ -1547,11 +1549,11 @@ source: pdf
 
 8. Do wniosku, o którym mowa w ust. 2, dołącza się oświadczenie o spełnieniu warunku, o którym mowa w ust. 4 pkt 1 i 2, o następującej treści: „Oświadczam, że znane mi są i spełniam warunki określone w art. 70b ust. 4 pkt 1 i 2 ustawy z dnia 8 grudnia 2017 r. o rynku mocy.”.
 
-9. Wniosek, o którym mowa w ust. 2, może być złożony w formie pisemnej lub drogą elektroniczną za pomocą systemu teleinformatycznego, w którym uwierzytelnienie użytkownika nastąpiło przy użyciu profilu zaufanego, profilu osobistego lub innego środka identyfikacji elektronicznej wydanego w systemie identyfikacji elektronicznej przyłączonym do węzła krajowego identyfikacji elektronicznej, o którym mowa w art. 21a ust. 1 pkt 2 lit. a ustawy z dnia 5 września 2016 r. o usługach zaufania oraz identyfikacji elektronicznej (Dz. U. z 2024 r. poz. 1725), adekwatnie do poziomu bezpieczeństwa środka identyfikacji elektronicznej wymaganego dla usług świadczonych w tym systemie, danych weryfikowanych za pomocą kwalifikowanego certyfikatu podpisu elektronicznego, jeżeli te dane pozwalają na identyfikację i uwierzytelnienie wymagane w celu realizacji usługi online, albo innych technologii, jeżeli zostaną udostępnione w tym systemie.
+9. Wniosek, o którym mowa w ust. 2, może być złożony w formie pisemnej lub drogą elektroniczną za pomocą systemu teleinformatycznego, w którym uwierzytelnienie użytkownika nastąpiło przy użyciu profilu zaufanego, profilu osobistego lub innego środka identyfikacji elektronicznej wydanego w systemie identyfikacji elektronicznej przyłączonym do węzła krajowego identyfikacji elektronicznej, o którym mowa w art. 21a ust. 1 pkt 2 lit. a ustawy z dnia 5 września 2016 r. o usługach zaufania oraz identyfikacji elektronicznej (Dz. U. z 2024 r. poz. 1725 oraz z 2026 r. poz. 252), adekwatnie do poziomu bezpieczeństwa środka identyfikacji elektronicznej wymaganego dla usług świadczonych w tym systemie, danych weryfikowanych za pomocą kwalifikowanego certyfikatu podpisu elektronicznego, jeżeli te dane pozwalają na identyfikację i uwierzytelnienie wymagane w celu realizacji usługi online, albo innych technologii, jeżeli zostaną udostępnione w tym systemie.
 
 10. Przedsiębiorstwo energetyczne wykonujące działalność gospodarczą w zakresie przesyłania, dystrybucji lub wytwarzania energii elektrycznej rozpatruje wniosek, o którym mowa w ust. 2, w terminie 30 dni od dnia otrzymania kompletnego i prawidłowo złożonego wniosku.
 
-11. W przypadku gdy wniosek, o którym mowa w ust. 2, zawiera błędne informacje lub nie zawiera wszystkich infor-macji, o których mowa w ust. 7, lub oświadczenia, o którym mowa w ust. 8, przedsiębiorstwo energetyczne wykonujące działalność gospodarczą w zakresie przesyłania, dystrybucji lub wytwarzania energii elektrycznej niezwłocznie wzywa odbiorcę końcowego do uzupełnienia wniosku w terminie 14 dni od dnia doręczenia wezwania. Przepis ust. 9 stosuje się odpowiednio.
+11. W przypadku gdy wniosek, o którym mowa w ust. 2, zawiera błędne informacje lub nie zawiera wszystkich informacji, o których mowa w ust. 7, lub oświadczenia, o którym mowa w ust. 8, przedsiębiorstwo energetyczne wykonujące działalność gospodarczą w zakresie przesyłania, dystrybucji lub wytwarzania energii elektrycznej niezwłocznie wzywa odbiorcę końcowego do uzupełnienia wniosku w terminie 14 dni od dnia doręczenia wezwania. Przepis ust. 9 stosuje się odpowiednio.
 
 12. Przedsiębiorstwo energetyczne wykonujące działalność gospodarczą w zakresie przesyłania, dystrybucji lub wytwarzania energii elektrycznej może odmówić połączenia punktów, o których mowa w ust. 1 pkt 1 lub 2, w przypadku gdy wniosek, o którym mowa w ust. 2, nie został uzupełniony w terminie, o którym mowa w ust. 11.
 
@@ -1569,7 +1571,7 @@ source: pdf
 
 1a. W kalkulacji całkowitego kosztu rynku mocy w danym roku, o której mowa w ust. 1, uwzględnia się dotychczas dokonane waloryzacje cen obowiązków mocowych oraz waloryzację cen obowiązków mocowych dla wieloletnich umów mocowych, która zostanie dokonana w odniesieniu do obowiązków mocowych obejmujących rok, na który są wyznaczane stawki opłaty mocowej, z wykorzystaniem średniorocznego wskaźnika cen towarów i usług konsumpcyjnych ogółem, określonego w komunikacie Prezesa Głównego Urzędu Statystycznego, ogłoszonym w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, dla roku poprzedzającego rok ustalania stawek opłaty mocowej.
 
-1b. Prezes URE kalkuluje stawki opłaty mocowej na lata przypadające po zakończeniu ostatniego okresu dostaw wynikającego z umów mocowych, nie dłużej niż przez okres trzech lat, w celu pełnego pokrycia całkowitego kosztu rynku mocy.
+1b. Prezes URE kalkuluje stawki opłaty mocowej na lata przypadające po zakończeniu ostatniego okresu dostaw wynikającego z umów mocowych, niedłużej niż przez okres trzech lat, w celu pełnego pokrycia całkowitego kosztu rynku mocy.
 
 1c. Nadwyżka środków zgromadzonych na rachunku opłaty mocowej ponad całkowity koszt rynku mocy po zakończeniu okresu pobierania tej opłaty, po pokryciu wszystkich zobowiązań wynikających z umów mocowych oraz kosztów, o których mowa w art. 77 ust. 3 i 4, stanowi przychód operatora.
 
@@ -1609,7 +1611,7 @@ source: pdf
 
 2. Operator:
 
-- **1)** pobiera od podmiotów, o których mowa w art. 69 ust. 2, opłatę mocową w należnej wysokości, pomniejszonej o wierzytelności z tytułu opłaty mocowej z poprzednich okresów rozliczeniowych odpisane w tym okresie rozliczeniowym jako wierzytelności nieściągalne w rozumieniu przepisów art. 16 ust. 2 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2025 r. poz. 278 i 340);
+- **1)** pobiera od podmiotów, o których mowa w art. 69 ust. 2, opłatę mocową w należnej wysokości, pomniejszonej o wierzytelności z tytułu opłaty mocowej z poprzednich okresów rozliczeniowych odpisane w tym okresie rozliczeniowym jako wierzytelności nieściągalne w rozumieniu przepisów art. 16 ust. 2 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (Dz. U. z 2026 r. poz. 554, 779, 846, 912 i 1123);
 - **2)** gromadzi środki pieniężne z opłaty mocowej.
 
 3. Podmioty, o których mowa w art. 69 ust. 2, przekazują operatorowi środki pieniężne z opłaty mocowej należne za dany okres rozliczeniowy w sposób i w terminach określonych w przepisach wydanych na podstawie art. 76.
@@ -1640,7 +1642,7 @@ source: pdf
 
 1. Środki zgromadzone z tytułu opłaty mocowej, a także zatrzymane zabezpieczenia finansowe i kary, z wyłączeniem kar, o których mowa w art. 85, zwroty wynagrodzenia za wykonywanie obowiązku mocowego, o którym mowa w art. 67 ust. 4, środki pozyskane na podstawie art. 67a ust. 8, oraz odsetki od tych środków, stanowią własność operatora.
 
-2. Operator powierza zarządcy rozliczeń środki, o których mowa w ust. 1, zgromadzone za dany okres rozliczeniowy, pomniejszone o należny podatek od towarów i usług, powiększone o kwotę stanowiącą równowartość podatku od towarów i usług wskazanego w pisemnej dyspozycji zapłaty, o której mowa w art. 61 ust. 3, dokonując wpłaty na wyodrębniony rachunek bankowy prowadzony dla zarządcy rozliczeń, zwany dalej „rachunkiem opłaty mocowej”, do końca miesiąca następującego po zakończeniu okresu rozliczeniowego. W przypadku gdy kwota podatku od towarów i usług wskazana na fakturach dostawców mocy jest większa od kwoty podatku od towarów i usług należnego od środków, o których mowa w ust. 1, kwotę tej różnicy operator wpłaca na rachunek opłaty mocowej w terminie 3 miesięcy od zakończenia okresu roz-liczeniowego.
+2. Operator powierza zarządcy rozliczeń środki, o których mowa w ust. 1, zgromadzone za dany okres rozliczeniowy, pomniejszone o należny podatek od towarów i usług, powiększone o kwotę stanowiącą równowartość podatku od towarów i usług wskazanego w pisemnej dyspozycji zapłaty, o której mowa w art. 61 ust. 3, dokonując wpłaty na wyodrębniony rachunek bankowy prowadzony dla zarządcy rozliczeń, zwany dalej „rachunkiem opłaty mocowej”, do końca miesiąca następującego po zakończeniu okresu rozliczeniowego. W przypadku gdy kwota podatku od towarów i usług wskazana na fakturach dostawców mocy jest większa od kwoty podatku od towarów i usług należnego od środków, o których mowa w ust. 1, kwotę tej różnicy operator wpłaca na rachunek opłaty mocowej w terminie 3 miesięcy od zakończenia okresu rozliczeniowego.
 
 3. Zarządca rozliczeń zarządza powierzonymi środkami z opłaty mocowej i innych tytułów przewidzianych ustawą na rachunku opłaty mocowej, na zasadach określonych w art. 54 ust. 1 ustawy z dnia 29 czerwca 2007 r. o zasadach pokrywania kosztów powstałych u wytwórców w związku z przedterminowym rozwiązaniem umów długoterminowych sprzedaży mocy i energii elektrycznej, oraz zapewnia płynność finansową rozliczeń umów mocowych, w tym może zaciągać zadłużenie na realizację wypłat wynagrodzenia za wykonanie obowiązku mocowego. Spłata zadłużenia łącznie z kosztami obsługi tego zadłużenia następuje ze środków zgromadzonych na rachunku opłaty mocowej.
 
@@ -1648,7 +1650,7 @@ source: pdf
 
 5. Środki zgromadzone na rachunku opłaty przejściowej, o którym mowa w art. 17 ust. 3 ustawy wymienionej w ust. 3, mogą zostać przeznaczone na pokrycie niedoboru środków na rachunku opłaty mocowej, jeżeli nie spowoduje to niewykonania zobowiązań wynikających z ustawy, o której mowa w ust. 3. Wykorzystane środki z rachunku opłaty przejściowej podlegają zwrotowi w pełnej wysokości na rachunek opłaty przejściowej.
 
-6. Czynności, o których mowa w ust. 3 oraz 5, nie stanowią umowy pożyczki w rozumieniu ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2024 r. poz. 1061 i 1237) oraz ustawy z dnia 9 września 2000 r. o podatku od czynności cywilnoprawnych (Dz. U. z 2024 r. poz. 295) i nie podlegają opodatkowaniu tym podatkiem.
+6. Czynności, o których mowa w ust. 3 oraz 5, nie stanowią umowy pożyczki w rozumieniu ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795) oraz ustawy z dnia 9 września 2000 r. o podatku od czynności cywilnoprawnych (Dz. U. z 2026 r. poz. 191) i nie podlegają opodatkowaniu tym podatkiem.
 
 7. Nadwyżkę finansową wynikającą z różnicy ceny zamknięcia aukcji oraz ceny dla jednostek rynku mocy składających się z jednostek fizycznych zagranicznych w jednej strefie operator wykorzystuje w sposób określony w art. 19 ust. 2 i 3 rozporządzenia 2019/943 oraz na pokrycie kosztów operatora systemu przesyłowego bezpośrednio połączonego z systemem, z którym została zawarta umowa, o której mowa w art. 6 ust. 4.
 
@@ -1706,7 +1708,7 @@ source: pdf
 
 1. Od decyzji Prezesa URE wydanych na podstawie niniejszej ustawy, stronie służy odwołanie do Sądu Okręgowego w Warszawie – sądu ochrony konkurencji i konsumentów, w terminie 14 dni od dnia jej doręczenia.
 
-2. Postępowanie w sprawie odwołania od decyzji Prezesa URE toczy się według przepisów ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2024 r. poz. 1568 i 1841) o postępowaniu w sprawach z zakresu regulacji energetyki.
+2. Postępowanie w sprawie odwołania od decyzji Prezesa URE toczy się według przepisów ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2026 r. poz. 468, 473, 830, 1003 i 1046) o postępowaniu w sprawach z zakresu regulacji energetyki.
 
 #### Rozdział 2 Regulamin rynku mocy
 
@@ -1760,7 +1762,7 @@ source: pdf
 
 **Art. 84.**
 
-1. Operator informuje na swojej stronie internetowej o publicznym dostępie do projektu regulaminu rynku mocy oraz o możliwości zgłaszania uwag, określając miejsce i termin ich zgłaszania, nie krótszy niż 14 dni od dnia udostępnienia projektu.
+1. Operator informuje na swojej stronie internetowej o publicznym dostępie do projektu regulaminu rynku mocy oraz o możliwości zgłaszania uwag, określając miejsce i termin ich zgłaszania, niekrótszy niż 14 dni od dnia udostępnienia projektu.
 
 2. Operator przedkłada Prezesowi URE, do zatwierdzenia, projekt regulaminu rynku mocy wraz z informacją o zgłoszonych uwagach oraz sposobie ich uwzględnienia. Operator zamieszcza te dokumenty na swojej stronie internetowej oraz przekazuje je ministrowi właściwemu do spraw energii.
 
@@ -1848,7 +1850,7 @@ source: pdf
 
 2. Za odbiorców końcowych rozliczanych w sposób ryczałtowy, o których mowa w ust. 1 pkt 1, uznaje się odbiorców końcowych:
 
-- **1)** pobierających energię elektryczną w punktach poboru energii o napięciu znamionowym nie wyższym niż 1 kV, zużywających energię elektryczną na potrzeby:
+- **1)** pobierających energię elektryczną w punktach poboru energii o napięciu znamionowym niewyższym niż 1 kV, zużywających energię elektryczną na potrzeby:
     - **a)** gospodarstw domowych,
     - **b)** pomieszczeń gospodarczych związanych z prowadzeniem gospodarstw domowych, o ile nie jest w nich wykonywana działalność gospodarcza,
     - **c)** lokali o charakterze zbiorowego mieszkania, o ile nie jest w nich wykonywana działalność gospodarcza,
@@ -1859,8 +1861,8 @@ source: pdf
     - **h)** węzłów cieplnych i hydroforni, będących w zarządzie administracji domów mieszkalnych,
     - **i)** garaży, w których nie jest wykonywana działalność gospodarcza;
 
-- **2)** zaliczonych przez przedsiębiorstwo energetyczne do odrębnej grupy taryfowej utworzonej zgodnie z przepisami wydanymi na podstawie art. 46 ust. 3 i 4 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne dla odbiorców przyłączonych do sieci, niezależnie od poziomu napięcia znamionowego sieci, których instalacje, za zgodą tego przedsiębiorstwa, nie są wyposażone w układy pomiarowo-rozliczeniowe, celem zasilania, w szczególności silników syren alarmowych, stacji ochrony katodowej gazociągów oraz oświetlania reklam, a także w przypadku krótkotrwałego poboru energii elektrycznej trwającego nie dłużej niż rok;
-- **3)** innych niż wymienieni w pkt 1 i 2, zasilanych z sieci o napięciu znamionowym nie wyższym niż 1 kV i o mocy umownej nie większej niż 16 kW.
+- **2)** zaliczonych przez przedsiębiorstwo energetyczne do odrębnej grupy taryfowej utworzonej zgodnie z przepisami wydanymi na podstawie art. 46 ust. 3 i 4 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne dla odbiorców przyłączonych do sieci, niezależnie od poziomu napięcia znamionowego sieci, których instalacje, za zgodą tego przedsiębiorstwa, nie są wyposażone w układy pomiarowo-rozliczeniowe, celem zasilania, w szczególności silników syren alarmowych, stacji ochrony katodowej gazociągów oraz oświetlania reklam, a także w przypadku krótkotrwałego poboru energii elektrycznej trwającego niedłużej niż rok;
+- **3)** innych niż wymienieni w pkt 1 i 2, zasilanych z sieci o napięciu znamionowym niewyższym niż 1 kV i o mocy umownej niewiększej niż 16 kW.
 
 3. Na potrzeby przypisania odbiorcy końcowego, o którym mowa w ust. 1 pkt 1, do właściwej wysokości stawki opłaty mocowej, zgodnie z art. 89b ust. 3, kwalifikacja odbywa się na podstawie ilości energii elektrycznej zużytej przez tego odbiorcę końcowego w okresie jednego roku kończącego się z dniem ostatniego dokonanego odczytu. W przypadku odbiorcy końcowego, który zużywał energię elektryczną w okresie krótszym niż jeden rok, odbiorcę końcowego kwalifikuje się do danego przedziału zużycia, przyjmując całkowitą ilość zużytej energii do dnia dokonania ostatniego odczytu.
 
@@ -1960,7 +1962,7 @@ source: pdf
 - **2)** 2022 r. – przeprowadza się w dniu 5 grudnia 2018 r.;
 - **3)** 2023 r. – przeprowadza się w dniu 21 grudnia 2018 r.
 
-**Art. 95.** Jednostka rynku mocy wytwórcza składająca się z jednostki fizycznej wytwórczej istniejącej, która rozpoczęła wytwarzanie energii elektrycznej po dniu 1 lipca 2017 r., dla której wykazane zostanie spełnienie parametrów, o których mowa w art. 32 ust. 1 pkt 4, w pierwszej aukcji głównej jest uprawniona do posiadania statusu cenotwórcy oraz do zawarcia umowy mocowej na okres nie dłuższy niż odpowiednio 5 lub 15 okresów dostaw albo na okres dostaw dłuższy o dwa lata niż maksymalny określony odpowiednio w art. 25 ust. 4 pkt 1 lub 2, jeżeli jednostka ta spełni warunki, o których mowa w art. 25 ust. 5.
+**Art. 95.** Jednostka rynku mocy wytwórcza składająca się z jednostki fizycznej wytwórczej istniejącej, która rozpoczęła wytwarzanie energii elektrycznej po dniu 1 lipca 2017 r., dla której wykazane zostanie spełnienie parametrów, o których mowa w art. 32 ust. 1 pkt 4, w pierwszej aukcji głównej jest uprawniona do posiadania statusu cenotwórcy oraz do zawarcia umowy mocowej na okres niedłuższy niż odpowiednio 5 lub 15 okresów dostaw albo na okres dostaw dłuższy o dwa lata niż maksymalny określony odpowiednio w art. 25 ust. 4 pkt 1 lub 2, jeżeli jednostka ta spełni warunki, o których mowa w art. 25 ust. 5.
 
 **Art. 96.**
 
@@ -1984,7 +1986,7 @@ source: pdf
 
 3. Operator informuje Prezesa URE oraz ministra właściwego do spraw energii o utworzeniu rejestru oraz dedykowanego systemu teleinformatycznego, o którym mowa w art. 4 ust. 3, niezwłocznie odpowiednio po upływie terminów, o których mowa w ust. 1 i 2.
 
-**Art. 98.** Prezes URE ogłasza wykaz, o którym mowa w art. 16 ust. 3, nie później niż 2 tygodnie przed rozpoczęciem pierwszej certyfikacji ogólnej.
+**Art. 98.** Prezes URE ogłasza wykaz, o którym mowa w art. 16 ust. 3, niepóźniej niż 2 tygodnie przed rozpoczęciem pierwszej certyfikacji ogólnej.
 
 **Art. 99.**
 
@@ -1994,13 +1996,13 @@ source: pdf
 
 **Art. 100.** Obowiązek, o którym mowa w art. 49a ust. 1 ustawy zmienianej w art. 86 , w brzmieniu nadanym niniejszą ustawą, za rok 2018 przedsiębiorstwo energetyczne zajmujące się wytwarzaniem energii elektrycznej realizuje w odniesieniu do energii elektrycznej wytworzonej od dnia 1 stycznia 2018 r.
 
-**Art. 101.** Dotychczasowe przepisy wykonawcze wydane na podstawie art. 53 ust. 4 ustawy zmienianej w art. 89 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 53 ust. 4 ustawy zmienianej w art. 89 , w brzmieniu nadanym niniejszą ustawą, jednak nie dłużej niż 24 miesiące od dnia wejścia w życie niniejszej ustawy i mogą być zmieniane w tym okresie.
+**Art. 101.** Dotychczasowe przepisy wykonawcze wydane na podstawie art. 53 ust. 4 ustawy zmienianej w art. 89 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 53 ust. 4 ustawy zmienianej w art. 89 , w brzmieniu nadanym niniejszą ustawą, jednak niedłużej niż 24 miesiące od dnia wejścia w życie niniejszej ustawy i mogą być zmieniane w tym okresie.
 
-**Art. 102.** Dotychczasowe przepisy wykonawcze wydane na podstawie art. 34 ust. 3 ustawy zmienianej w art. 86 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 34 ust. 6 ustawy zmienianej w art. 86 , w brzmieniu nadanym niniejszą ustawą, jednak nie dłużej niż przez okres 12 miesięcy od dnia wejścia w życie niniejszej ustawy.
+**Art. 102.** Dotychczasowe przepisy wykonawcze wydane na podstawie art. 34 ust. 3 ustawy zmienianej w art. 86 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 34 ust. 6 ustawy zmienianej w art. 86 , w brzmieniu nadanym niniejszą ustawą, jednak niedłużej niż przez okres 12 miesięcy od dnia wejścia w życie niniejszej ustawy.
 
 **Art. 103.**
 
-1. Rada Ministrów, nie później niż w 2024 r., na podstawie analiz bilansowych krajowego systemu elektroenergetycznego i oceny stopnia rozwoju rynku energii, dokona oceny funkcjonowania rynku mocy i przedłoży Sejmowi Rzeczypospolitej Polskiej informację o skutkach jej obowiązywania wraz z propozycjami zmian rynku mocy albo zniesienia rynku mocy.
+1. Rada Ministrów, niepóźniej niż w 2024 r., na podstawie analiz bilansowych krajowego systemu elektroenergetycznego i oceny stopnia rozwoju rynku energii, dokona oceny funkcjonowania rynku mocy i przedłoży Sejmowi Rzeczypospolitej Polskiej informację o skutkach jej obowiązywania wraz z propozycjami zmian rynku mocy albo zniesienia rynku mocy.
 
 2. W przypadku zniesienia rynku mocy lub zaprzestania organizowania aukcji mocy w przypadku, o którym mowa w ust. 1, zawarte umowy mocowe zachowują moc i podlegają wykonaniu.
 

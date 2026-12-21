@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-05-21 |
 | Data wydania | 2025-05-28 |
-| Ostatnia zmiana | 2026-02-03 |
+| Ostatnia zmiana | 2026-09-16 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000694) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/694/text.pdf) |
 
 #### Rozdział 1 Postanowienia ogólne
@@ -210,7 +210,7 @@ source: pdf
 
 **Art. 11a.**
 
-1. W sprawach bezpieczeństwa i higieny służby stosuje się odpowiednio przepisy działu dziesiątego ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277), zwanej dalej „Kodeksem pracy”, a także przepisy wykonawcze wydane na jego podstawie, z wyłączeniem przepisów art. 207 § 2 pkt 7, art. 209 § 4, art. 228, art. 229 § 1–1 i 4, art. 230, art. 231, art. 234 § 2, art. 235–235 , art. 237–237 , art. 237 7 , art. 237 8 , art. 237 § 1 i 2 w zakresie dotyczącym odzieży i obuwia roboczego, art. 237 § 3, art. 237 § 4 oraz art. 237 11a –237 .
+1. W sprawach bezpieczeństwa i higieny służby stosuje się odpowiednio przepisy działu dziesiątego ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277), zwanej dalej „Kodeksem pracy”, a także przepisy wykonawcze wydane na jego podstawie, z wyłączeniem przepisów art. 207 § 2 pkt 7, art. 209 § 4, art. 228, art. 229 § 1–1 i 4, art. 230, art. 231, art. 234 § 2, art. 235–235 , art. 237–237 , art. 237 , art. 237 , art. 237 § 1 i 2 w zakresie dotyczącym odzieży i obuwia roboczego, art. 237 § 3, art. 237 § 4 oraz art. 237 –237 .
 
 2. W zakresie określonym w ust. 1:
 
@@ -218,7 +218,7 @@ source: pdf
 - **2)** przełożony wykonuje obowiązki osoby kierującej pracownikami;
 - **3)** funkcjonariusz realizuje obowiązki i uprawnienia pracownika.
 
-3. Przepisy art. 209 2 , art. 209 3 , art. 210 § 1–5 oraz przepisy wykonawcze wydane na podstawie art. 210 § 6 Kodeksu pracy stosuje się, jeżeli nie zagraża to prawidłowemu wykonywaniu czynności służbowych podejmowanych przez:
+3. Przepisy art. 209 , art. 209 , art. 210 § 1–5 oraz przepisy wykonawcze wydane na podstawie art. 210 § 6 Kodeksu pracy stosuje się, jeżeli nie zagraża to prawidłowemu wykonywaniu czynności służbowych podejmowanych przez:
 
 - **1)** funkcjonariuszy SKW, w celu realizacji zadań, o których mowa w art. 5 ust. 1 i w art. 44 ust. 1 i 2 ustawy z dnia 9 czerwca 2006 r. o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego;
 - **2)** funkcjonariuszy SWW, w celu realizacji zadań, o których mowa w art. 6 ust. 1 i w art. 44 ust. 1 i 2 ustawy, o której mowa w pkt 1.
@@ -618,7 +618,7 @@ source: pdf
 
 9. Minister Obrony Narodowej określi, w drodze rozporządzenia, tryb i terminy przekazywania do Zakładu Ubezpieczeń Społecznych składek, o których mowa w ust. 1, 3, 4 i 7, oraz jednostki do tego właściwe, mając na uwadze konieczność zapewnienia prawidłowego i niezwłocznego wykonywania czynności związanych z przekazywaniem tych składek.
 
-**Art. 53.** Funkcjonariuszowi przysługują uprawnienia pracownika związane z rodzicielstwem określone w Kodeksie pracy, z wyjątkiem art. 186 7 , jeżeli przepisy niniejszej ustawy nie stanowią inaczej. Przepis art. 189 stosuje się odpowiednio.
+**Art. 53.** Funkcjonariuszowi przysługują uprawnienia pracownika związane z rodzicielstwem określone w Kodeksie pracy, z wyjątkiem art. 186 , jeżeli przepisy niniejszej ustawy nie stanowią inaczej. Przepis art. 189 stosuje się odpowiednio.
 
 **Art. 54.** Minister Obrony Narodowej określi, w drodze rozporządzeń, odrębnie dla SKW i SWW, przebieg służby funkcjonariuszy. Rozporządzenie powinno określać zwłaszcza:
 
@@ -1364,8 +1364,7 @@ source: pdf
 - **2)** oddawania krwi lub jej składników w jednostkach organizacyjnych publicznej służby krwi lub z powodu okresowego badania lekarskiego dawców krwi;
 - **3)** konieczności osobistego sprawowania opieki nad chorym dzieckiem własnym lub małżonka funkcjonariusza, dzieckiem przysposobionym, dzieckiem przyjętym na wychowanie i utrzymanie, do ukończenia przez nie 14. roku życia;
 - **4)** konieczności osobistego sprawowania opieki nad chorym członkiem rodziny; za członków rodziny uważa się małżonka, rodziców, rodzica dziecka funkcjonariusza, ojczyma, macochę, teściów, dziadków, wnuki, rodzeństwo oraz dzieci w wieku powyżej 14 lat, jeżeli pozostają we wspólnym gospodarstwie domowym z funkcjonariuszem w okresie sprawowania nad nimi opieki;
-- **5)** konieczności osobistego sprawowania opieki nad dzieckiem własnym lub małżonka funkcjonariusza, dzieckiem przysposobionym, dzieckiem przyjętym na wychowanie i utrzymanie, do ukończenia przez nie 8. roku życia, w przypadku:
-    - **a)** nieprzewidzianego zamknięcia żłobka, klubu dziecięcego, przedszkola lub szkoły, do których dziecko uczęszcza, a także w przypadku choroby niani, z którą rodzice mają zawartą umowę uaktywniającą, o której mowa w art. 50 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2024 r. poz. 338, 743 i 858 oraz z 2025 r. poz. 620), lub dziennego opiekuna, sprawujących opiekę nad dzieckiem,
+- **5)** konieczności osobistego sprawowania opieki nad dzieckiem własnym lub małżonka funkcjonariusza, dzieckiem przysposobionym, dzieckiem przyjętym na wychowanie i utrzymanie, do ukończenia przez nie 8. roku życia, w przypadku: [a) nieprzewidzianego zamknięcia żłobka, klubu dziecięcego, przedszkola lub szkoły, do których dziecko uczęszcza, a także w przypadku choroby niani, z którą rodzice mają zawartą umowę uaktywniającą, o której mowa w art. 50 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2024 r. poz. 338, 743 i 858 oraz z 2025 r. poz. 620), lub dziennego opiekuna, sprawujących opiekę nad dzieckiem,] <a) nieprzewidzianego zamknięcia żłobka, klubu dziecięcego, punktu opieki dziennej, przedszkola, oddziału przedszkolnego w szkole podstawowej, innej formy wychowania przedszkolnego lub szkoły, do których dziecko uczęszcza, a także w przypadku choroby niani, z którą rodzice mają zawartą umowę uaktywniającą, o której mowa w art. 50 ustawy z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3 (Dz. U. z 2025 r. poz. 798 oraz z 2026 r. poz. 1123), sprawującej opiekę nad dzieckiem,>
     - **b)** porodu lub choroby małżonka funkcjonariusza lub rodzica dziecka funkcjonariusza, stale opiekujących się dzieckiem, jeżeli poród lub choroba uniemożliwia temu małżonkowi lub rodzicowi sprawowanie opieki nad dzieckiem,
     - **c)** pobytu małżonka funkcjonariusza lub rodzica dziecka funkcjonariusza, stale opiekujących się dzieckiem, w szpitalu lub innym zakładzie leczniczym podmiotu leczniczego wykonującego działalność leczniczą w rodzaju stacjonarne i całodobowe świadczenia zdrowotne.
 
@@ -1434,9 +1433,7 @@ source: pdf
 
 6. Jeżeli w wyniku kontroli zostanie ustalone, że zwolnienie lekarskie zostało sfałszowane, funkcjonariusz traci prawo do uposażenia za cały okres zwolnienia.
 
-7. Kontrola prawidłowości wykorzystania zwolnień lekarskich polega na ustaleniu, czy funkcjonariusz w okresie orzeczonej niezdolności do służby, w tym sprawowania osobistej opieki nad dzieckiem lub innym członkiem rodziny, nie wykorzystuje zwolnienia lekarskiego w sposób niezgodny z jego celem, a w szczególności czy nie wykonuje pracy zarobkowej.
-
-8. Kontrola oświadczenia funkcjonariusza, o którym mowa w art. 96c ust. 1 pkt 3, polega na ustaleniu, czy nastąpiło nieprzewidziane zamknięcie żłobka, klubu dziecięcego, przedszkola lub szkoły, do których uczęszcza dziecko funkcjonariusza, lub na ustaleniu, czy niania lub dzienny opiekun dziecka przebywali na zwolnieniu lekarskim.
+7. Kontrola prawidłowości wykorzystania zwolnień lekarskich polega na ustaleniu, czy funkcjonariusz w okresie orzeczonej niezdolności do służby, w tym sprawowania osobistej opieki nad dzieckiem lub innym członkiem rodziny, nie wykorzystuje zwolnienia lekarskiego w sposób niezgodny z jego celem, a w szczególności czy nie wykonuje pracy zarobkowej. [8. Kontrola oświadczenia funkcjonariusza, o którym mowa w art. 96c ust. 1 pkt 3, polega na ustaleniu, czy nastąpiło nieprzewidziane zamknięcie żłobka, klubu dziecięcego, przedszkola lub szkoły, do których uczęszcza dziecko funkcjonariusza, lub na ustaleniu, czy niania lub dzienny opiekun dziecka przebywali na zwolnieniu lekarskim.] <8. Kontrola oświadczenia funkcjonariusza, o którym mowa w art. 96c ust. 1 pkt 3, polega na ustaleniu, czy nastąpiło nieprzewidziane zamknięcie żłobka, klubu dziecięcego, punktu opieki dziennej, przedszkola, oddziału przedszkolnego w szkole podstawowej, innej formy wychowania przedszkolnego lub szkoły, do których uczęszcza dziecko funkcjonariusza, lub na ustaleniu, czy niania przebywała na zwolnieniu lekarskim.>
 
 9. Kontrolę prawidłowości wykorzystania zwolnienia lekarskiego oraz oświadczenia funkcjonariusza, o którym mowa w art. 96c ust. 1 pkt 3, przeprowadza osoba upoważniona przez przełożonego funkcjonariusza.
 

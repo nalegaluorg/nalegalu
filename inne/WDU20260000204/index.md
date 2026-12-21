@@ -22,8 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2022-09-20 |
 | Data wydania | 2026-02-24 |
-| Wejście w życie | 2026-02-01 |
-| Ostatnia zmiana | 2026-02-25 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000204) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/204/text.pdf) |
 
 W imieniu Rzeczypospolitej Polskiej PREZYDENT RZECZYPOSPOLITEJ POLSKIEJ podaje do powszechnej wiadomości: Dnia 20 września 2022 roku w Nowym Jorku została podpisana Umowa między Rządem Rzeczypospolitej Polskiej a Rządem Federacyjnej Republiki Brazylii o wymianie i wzajemnej ochronie informacji niejawnych, w następującym brzmieniu: Po zaznajomieniu się z powyższą Umową, w imieniu Rzeczypospolitej Polskiej oświadczam, że: – została ona uznana za słuszną zarówno w całości, jak i każde z postanowień w niej zawartych, – jest przyjęta, ratyfikowana i potwierdzona, – będzie niezmiennie zachowywana.

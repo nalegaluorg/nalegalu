@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 12 grudnia 1997 r. o dodatkowym wynagrodzeniu rocznym dla pracowników jednostek sfery budżetowej.*
 
-Łącznie: **120** orzeczeń
-(pominięto 120 orzeczeń sądów rejonowych)
+Łącznie: **121** orzeczeń
+(pominięto 132 orzeczeń sądów rejonowych)
 
 ## art. 1 (16)
 
@@ -24,7 +24,7 @@ Orzeczenia powołujące: *Ustawa z dnia 12 grudnia 1997 r. o dodatkowym wynagrod
 - 2024-07-18 | SO | [VIII Pa 156/24](https://www.saos.org.pl/judgments/517459) | Uzasadnienie
 - 2024-06-25 | SO | [VIII Pa 135/24](https://www.saos.org.pl/judgments/512931) | Uzasadnienie
 
-## art. 2 (31)
+## art. 2 (32)
 
 - 2012-07-09 | TK | [P 59/11](https://www.saos.org.pl/judgments/110972) | Wyrok ★
 - 2011-07-12 | TK | [K 26/09](https://www.saos.org.pl/judgments/110280) | Wyrok ★
@@ -55,6 +55,7 @@ Orzeczenia powołujące: *Ustawa z dnia 12 grudnia 1997 r. o dodatkowym wynagrod
 - 2016-01-20 | SO | [I Ca 445/15](https://www.saos.org.pl/judgments/205228) | Wyrok
 - 2015-08-18 | SO | [IV P 79/15](https://www.saos.org.pl/judgments/177209) | Wyrok
 - 2013-09-30 | SO | [IV Pa 34/13](https://www.saos.org.pl/judgments/29576) | Wyrok
+- 2026-07-22 | SO | [IV P 260/25](https://www.saos.org.pl/judgments/550723) | Zarządzenie
 - 2021-09-07 | SO | [VIII Pa 76/21](https://www.saos.org.pl/judgments/452904) | Uzasadnienie
 - 2017-04-20 | SO | [VIII Pa 11/17](https://www.saos.org.pl/judgments/285945) | Uzasadnienie
 
@@ -69,7 +70,7 @@ Orzeczenia powołujące: *Ustawa z dnia 12 grudnia 1997 r. o dodatkowym wynagrod
 
 - 2017-04-20 | SO | [VIII Pa 11/17](https://www.saos.org.pl/judgments/285945) | Uzasadnienie
 
-## art. 4 (25)
+## art. 4 (26)
 
 - 2011-07-07 | SN | [III PZP 3/11](https://www.saos.org.pl/judgments/95385) | Uchwała ★
 - 2007-01-08 | SN | [I UZP 5/06](https://www.saos.org.pl/judgments/84934) | Uchwała ★
@@ -79,6 +80,7 @@ Orzeczenia powołujące: *Ustawa z dnia 12 grudnia 1997 r. o dodatkowym wynagrod
 - 2014-04-09 | SO | [III APa 3/14](https://www.saos.org.pl/judgments/65758) | Wyrok
 - 2013-03-27 | SO | [III AUa 1325/12](https://www.saos.org.pl/judgments/8616) | Wyrok
 - 2011-10-14 | SO | [I ACa 225/11](https://www.saos.org.pl/judgments/23257) | Wyrok
+- 2026-07-22 | SO | [IV P 260/25](https://www.saos.org.pl/judgments/550723) | Zarządzenie
 - 2025-03-18 | SO | [VIII Pa 26/25](https://www.saos.org.pl/judgments/529452) | Uzasadnienie
 - 2025-01-15 | SO | [VIII Pa 464/24](https://www.saos.org.pl/judgments/526358) | Uzasadnienie
 - 2025-01-02 | SO | [VIII Pa 350/24](https://www.saos.org.pl/judgments/526346) | Uzasadnienie
@@ -97,7 +99,7 @@ Orzeczenia powołujące: *Ustawa z dnia 12 grudnia 1997 r. o dodatkowym wynagrod
 - 2021-09-07 | SO | [VIII Pa 76/21](https://www.saos.org.pl/judgments/452904) | Uzasadnienie
 - 2021-06-14 | SO | [VIII Pa 95/20](https://www.saos.org.pl/judgments/441496) | Uzasadnienie
 
-## art. 5 (16)
+## art. 5 (17)
 
 - 1999-10-05 | TK | [U 4/99](https://www.saos.org.pl/judgments/205990) | Wyrok ★
 - 2000-02-01 | SN | [III ZP 20/99](https://www.saos.org.pl/judgments/79533) | Uchwała ★
@@ -109,6 +111,7 @@ Orzeczenia powołujące: *Ustawa z dnia 12 grudnia 1997 r. o dodatkowym wynagrod
 - 2024-11-13 | SO | [VI P 385/24](https://www.saos.org.pl/judgments/530171) | Wyrok
 - 2018-03-08 | SO | [VII U 3304/17](https://www.saos.org.pl/judgments/398074) | Wyrok
 - 2013-12-19 | SO | [V Pa 165/13](https://www.saos.org.pl/judgments/35874) | Wyrok
+- 2026-07-22 | SO | [IV P 260/25](https://www.saos.org.pl/judgments/550723) | Zarządzenie
 - 2024-12-12 | SO | [VIII Pa 362/24](https://www.saos.org.pl/judgments/526244) | Uzasadnienie
 - 2024-11-05 | SO | [VIII Pa 383/24](https://www.saos.org.pl/judgments/522350) | Uzasadnienie
 - 2024-07-18 | SO | [VIII Pa 156/24](https://www.saos.org.pl/judgments/517459) | Uzasadnienie

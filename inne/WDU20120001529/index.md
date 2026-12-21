@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2012-11-23 |
 | Data wydania | 2012-12-29 |
-| Ostatnia zmiana | 2026-05-05 |
+| Ostatnia zmiana | 2026-11-27 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20120001529) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2012/1529/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne

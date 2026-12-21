@@ -2,15 +2,16 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 16 grudnia 2005 r. o finansowaniu infrastruktury transportu lądowego*
 
-Łącznie: **24** orzeczeń
+Łącznie: **25** orzeczeń
 (pominięto 58 orzeczeń sądów rejonowych)
 
-## art. 3 (24)
+## art. 3 (25)
 
 - 2007-12-19 | TK | [K 52/05](https://www.saos.org.pl/judgments/108091) | Wyrok ★
 - 2015-06-16 | TK | [Ts 169/15](https://www.saos.org.pl/judgments/206929) | Postanowienie ★
 - 2023-05-31 | SO | [V AGa 257/21](https://www.saos.org.pl/judgments/538633) | Wyrok
 - 2022-12-30 | SO | [VI ACa 618/22](https://www.saos.org.pl/judgments/510580) | Wyrok
+- 2021-11-08 | SO | [I AGa 234/21](https://www.saos.org.pl/judgments/556832) | Wyrok
 - 2018-09-07 | SO | [I AGa 178/18](https://www.saos.org.pl/judgments/357913) | Wyrok
 - 2015-10-06 | SO | [I ACa 647/15](https://www.saos.org.pl/judgments/490793) | Wyrok
 - 2021-11-04 | SO | [I C 1569/20](https://www.saos.org.pl/judgments/491362) | Wyrok
@@ -43,6 +44,10 @@ Orzeczenia powołujące: *Ustawa z dnia 16 grudnia 2005 r. o finansowaniu infras
 ## art. 7 (1)
 
 - 2022-12-30 | SO | [VI ACa 618/22](https://www.saos.org.pl/judgments/510580) | Wyrok
+
+## art. 16 (1)
+
+- 2021-11-08 | SO | [I AGa 234/21](https://www.saos.org.pl/judgments/556832) | Wyrok
 
 ## art. 19 (2)
 

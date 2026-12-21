@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 16 września 2011 r. o redukcji niektórych obowiązków obywateli i przedsiębiorców*
 
-Łącznie: **300** orzeczeń
-(pominięto 86 orzeczeń sądów rejonowych)
+Łącznie: **303** orzeczeń
+(pominięto 87 orzeczeń sądów rejonowych)
 
 ## art. 2 (4)
 
@@ -21,11 +21,13 @@ Orzeczenia powołujące: *Ustawa z dnia 16 września 2011 r. o redukcji niektór
 
 - 2018-06-05 | SO | [III AUa 134/18](https://www.saos.org.pl/judgments/433009) | Wyrok
 
-## art. 11 (136)
+## art. 11 (138)
 
 - 2015-11-24 | TK | [SK 57/13](https://www.saos.org.pl/judgments/206806) | Postanowienie ★
 - 2015-09-08 | SN | [I UK 405/14](https://www.saos.org.pl/judgments/243296) | Wyrok ★
 - 2013-05-29 | SN | [I UK 613/12](https://www.saos.org.pl/judgments/101917) | Wyrok ★
+- 2026-06-17 | SO | [III AUa 1054/25](https://www.saos.org.pl/judgments/549401) | Wyrok
+- 2026-03-18 | SO | [III AUa 387/25](https://www.saos.org.pl/judgments/555409) | Wyrok
 - 2025-01-13 | SO | [III AUa 62/23](https://www.saos.org.pl/judgments/531302) | Wyrok
 - 2022-12-28 | SO | [III AUa 239/22](https://www.saos.org.pl/judgments/487292) | Wyrok
 - 2022-05-26 | SO | [III AUa 1991/19](https://www.saos.org.pl/judgments/474974) | Wyrok
@@ -164,8 +166,9 @@ Orzeczenia powołujące: *Ustawa z dnia 16 września 2011 r. o redukcji niektór
 
 - 2018-02-22 | SO | [III AUa 736/17](https://www.saos.org.pl/judgments/332121) | Wyrok
 
-## art. 24 (15)
+## art. 24 (16)
 
+- 2025-03-26 | SO | [III AUa 1291/21](https://www.saos.org.pl/judgments/550084) | Wyrok
 - 2025-01-13 | SO | [III AUa 62/23](https://www.saos.org.pl/judgments/531302) | Wyrok
 - 2022-11-24 | SO | [III AUa 533/21](https://www.saos.org.pl/judgments/492030) | Wyrok
 - 2019-12-17 | SO | [III AUa 326/19](https://www.saos.org.pl/judgments/405248) | Wyrok
@@ -182,10 +185,11 @@ Orzeczenia powołujące: *Ustawa z dnia 16 września 2011 r. o redukcji niektór
 - 2017-01-17 | SO | [V U 999/16](https://www.saos.org.pl/judgments/275726) | Wyrok
 - 2024-07-24 | SO | [VIII U 1114/24](https://www.saos.org.pl/judgments/524103) | Uzasadnienie
 
-## art. 27 (113)
+## art. 27 (114)
 
 - 2016-03-03 | SN | [II UK 86/15](https://www.saos.org.pl/judgments/244756) | Wyrok ★
 - 2013-05-29 | SN | [I UK 613/12](https://www.saos.org.pl/judgments/101917) | Wyrok ★
+- 2025-03-26 | SO | [III AUa 1291/21](https://www.saos.org.pl/judgments/550084) | Wyrok
 - 2024-12-19 | SO | [III AUa 414/23](https://www.saos.org.pl/judgments/531130) | Wyrok
 - 2024-01-18 | SO | [III AUa 252/23](https://www.saos.org.pl/judgments/504877) | Wyrok
 - 2023-06-28 | SO | [III AUa 3/22](https://www.saos.org.pl/judgments/504896) | Wyrok

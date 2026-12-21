@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1995-11-09 |
 | Data wydania | 1996-01-30 |
-| Ostatnia zmiana | 2025-07-04 |
+| Ostatnia zmiana | 2026-09-25 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19960100055) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1996/55/text.pdf) |
 
 **Art. 1.** Organy administracji rządowej i samorządu terytorialnego są obowiązane do podejmowania działań zmierzających do ochrony zdrowia przed następstwami używania tytoniu oraz mogą wspierać w tym zakresie działalność medycznych samorządów zawodowych, organizacji społecznych, fundacji, instytucji i zakładów pracy, a także współdziałać z kościołami i innymi związkami wyznaniowymi.
@@ -35,7 +35,7 @@ source: pdf
 - **2)** cygaretka – rodzaj małego cygara o maksymalnej wadze jednostkowej 3 g;
 - **3)** cygaro – zrolowany tytoń, który może być spożywany w drodze procesu spalania, przeznaczony do palenia wyłącznie w postaci:
     - **a)** tytoniu zrolowanego o zewnętrznym owinięciu z naturalnego tytoniu,
-    - **b)** tytoniu zrolowanego z poszarpanym, wymieszanym wkładem, owiniętego liściem tytoniu w naturalnym kolorze cygara z odtworzonego tytoniu pokrywającym wyrób w całości, łącznie z filtrem, tam, gdzie zachodzi taka konieczność, ale nie ustnik, w przypadku cygar z ustnikiem, gdzie waga sztuki, wyłączając filtr lub ustnik, wynosi nie mniej niż 2,3 g i nie więcej niż 10 g, a obwód równy przynajmniej jednej trzeciej długości wynosi nie mniej niż 34 mm;
+    - **b)** tytoniu zrolowanego z poszarpanym, wymieszanym wkładem, owiniętego liściem tytoniu w naturalnym kolorze cygara z odtworzonego tytoniu pokrywającym wyrób w całości, łącznie z filtrem, tam, gdzie zachodzi taka konieczność, ale nie ustnik, w przypadku cygar z ustnikiem, gdzie waga sztuki, wyłączając filtr lub ustnik, wynosi niemniej niż 2,3 g i niewięcej niż 10 g, a obwód równy przynajmniej jednej trzeciej długości wynosi niemniej niż 34 mm;
 
 - **4)** dodatek – substancję inną niż tytoń, dodaną do wyrobu tytoniowego, jego opakowania jednostkowego lub opakowania zbiorczego;
 - **5)** dystrybutor – przedsiębiorcę uczestniczącego w procesie dostarczania lub udostępniania papierosów elektronicznych lub pojemników zapasowych na dowolnym etapie, którego działalność nie wpływa na właściwości wyrobów związane z bezpieczeństwem ich używania;
@@ -170,7 +170,7 @@ source: pdf
 
 1a. Dopuszcza się używanie wyrobów tytoniowych, w tym nowatorskich wyrobów tytoniowych, lub papierosów elektronicznych w palarniach oraz innych miejscach wyznaczonych na terenie obiektów jednostek organizacyjnych lub organów podległych lub nadzorowanych przez Ministra Obrony Narodowej, ministra właściwego do spraw wewnętrznych i Ministra Sprawiedliwości oraz w urzędach obsługujących tych ministrów, a także w środkach przewozu osób używanych przez te podmioty.
 
-1b. Osadzeni w areszcie śledczym lub zakładzie karnym, którzy w trakcie pobytu w areszcie śledczym lub zakładzie karnym zaprzestaną używania wyrobów tytoniowych, w tym nowatorskich wyrobów tytoniowych lub papierosów elektronicznych, w celi mieszkalnej, składają dyrektorowi aresztu śledczego lub zakładu karnego pisemne oświadczenie w tej sprawie. Oświadczenie wiąże przez okres 12 miesięcy od dnia jego złożenia, nie dłużej jednak niż do dnia zwolnienia składającego oświadczenie z aresztu śledczego lub zakładu karnego, chyba że dyrektor aresztu śledczego lub zakładu karnego wyrazi zgodę na skrócenie tego okresu.
+1b. Osadzeni w areszcie śledczym lub zakładzie karnym, którzy w trakcie pobytu w areszcie śledczym lub zakładzie karnym zaprzestaną używania wyrobów tytoniowych, w tym nowatorskich wyrobów tytoniowych lub papierosów elektronicznych, w celi mieszkalnej, składają dyrektorowi aresztu śledczego lub zakładu karnego pisemne oświadczenie w tej sprawie. Oświadczenie wiąże przez okres 12 miesięcy od dnia jego złożenia, niedłużej jednak niż do dnia zwolnienia składającego oświadczenie z aresztu śledczego lub zakładu karnego, chyba że dyrektor aresztu śledczego lub zakładu karnego wyrazi zgodę na skrócenie tego okresu.
 
 1c. Oświadczenie, o którym mowa w ust. 1b, zawiera:
 
@@ -315,7 +315,7 @@ source: pdf
 - **3)** na plakatach, w tym plakatach wielkoformatowych;
 - **4)** w środkach usług informatycznych.
 
-2. Zabrania się sponsorowania przez firmę tytoniową, w tym producenta lub importera wyrobów tytoniowych oraz producenta lub importera powiązanych wyrobów, działalności sportowej, kulturalnej, oświatowej, zdrowotnej i społecznopolitycznej.
+2. Zabrania się sponsorowania przez firmę tytoniową, w tym producenta lub importera wyrobów tytoniowych oraz producenta lub importera powiązanych wyrobów, działalności sportowej, kulturalnej, oświatowej, zdrowotnej i społeczno-politycznej.
 
 3. Zabrania się eksponowania w punkcie detalicznym przedmiotów imitujących opakowania wyrobów tytoniowych oraz przedmiotów imitujących opakowania woreczków nikotynowych, papierosów elektronicznych lub pojemników zapasowych.
 
@@ -345,7 +345,7 @@ source: pdf
 
 4. Do wykazu składników, o którym mowa w ust. 1 pkt 1, należy dołączyć:
 
-- **1)** oświadczenie określające powody użycia takich składników w wyrobach tytoniowych wraz z informacją, czy składniki zostały zarejestrowane na podstawie rozporządzenia nr 1907/2006, oraz klasyfikację tych składników zgodnie z rozporządzeniem Parlamentu Europejskiego i Rady (WE) nr 1272/2008 z dnia 16 grudnia 2008 r. w sprawie klasyfikacji, oznakowania i pakowania substancji i mieszanin, zmieniającym i uchylającym dyrektywy 67/548/EWG i 1999/45/WE oraz zmieniającym rozporządzenie (WE) nr 1907/2006 (Dz. Urz. UE L 353 z 31.12.2008, str. 1, z późn. zm.), zwanym dalej „rozporządzeniem nr 1272/2008”;
+- **1)** oświadczenie określające powody użycia takich składników w wyrobach tytoniowych wraz z informacją, czy składniki zostały zarejestrowane na podstawie rozporządzenia nr 1907/2006, oraz klasyfikację tych składników zgodnie z rozporządzeniem Parlamentu Europejskiego i Rady (WE) nr 1272/2008 z dnia 16 grudnia 2008 r. w sprawie klasyfikacji, oznakowania i pakowania substancji i mieszanin, zmieniającym i uchylającym dyrektywy 67/548/EWG i 1999/45/WE oraz zmieniającym rozporządzenie (WE) nr 1907/2006 (Dz. Urz. UE L 353 z 31.12.2008, str. 1, z późn. zm.), zwanym dalej „rozporządzeniem nr 1272/2008;
 - **2)** istotne dane toksykologiczne dotyczące tych składników w postaci spalonej lub niespalonej, w zależności od przypadku, ze szczególnym odniesieniem do ich wpływu na zdrowie konsumentów, przy uwzględnieniu w szczególności ich skutków uzależniających;
 - **3)** dokument techniczny przedstawiający ogólny opis używanych dodatków i ich właściwości – w przypadku papierosów i tytoniu do samodzielnego skręcania papierosów.
 
@@ -370,7 +370,9 @@ source: pdf
 
 **Art. 8aa.**
 
-1. Wykaz priorytetowy dodatków zawartych w papierosach i tytoniu do samodzielnego skręcania papierosów określa decyzja wykonawcza Komisji (UE) 2016/787 z dnia 18 maja 2016 r. ustanawiająca wykaz priorytetowy podlegających zwiększonym obowiązkom sprawozdawczym dodatków zawartych w papierosach i tytoniu do samodzielnego skręcania papierosów (Dz. Urz. UE L 131 z 20.05.2015, str. 88).
+1. Wykaz priorytetowy dodatków zawartych w papierosach i tytoniu do samodzielnego skręcania papierosów określa decyzja wykonawcza Komisji (UE) 2016/787 z dnia 18 maja 2016 r. ustanawiająca wykaz priorytetowy podlegających zwiększonym obowiązkom sprawozdawczym dodatków zawartych w papierosach i tytoniu do samodzielnego skręcania papierosów (Dz. Urz. UE L 131 z 20.05.2016, str.
+
+- **88)** .
 
 2. Producent i importer papierosów i tytoniu do samodzielnego skręcania papierosów zawierających dodatek, który znajduje się w wykazie, o którym mowa w ust. 1, jest obowiązany do przeprowadzenia kompleksowego badania w celu stwierdzenia, czy dodatek:
 
@@ -385,7 +387,7 @@ source: pdf
 
 5. Producent lub importer papierosów i tytoniu do samodzielnego skręcania papierosów sporządza sprawozdanie zawierające wyniki badań, o których mowa w ust. 2, streszczenie oraz kompleksowy przegląd zawierający kompilację dostępnej literatury naukowej na temat dodatku, o którym mowa w ust. 2, oraz streszczający wewnętrzne dane dotyczące skutków stosowania tego dodatku.
 
-6. Producent lub importer przekazuje sprawozdanie Komisji Europejskiej, a jego kopię Prezesowi Biura, jeżeli wyrób, o którym mowa w ust. 5, zawierający dany dodatek jest wprowadzony do obrotu nie później niż 18 miesięcy po dniu umieszczenia tego dodatku w wykazie, o którym mowa w ust. 1. Komisja Europejska lub Prezes Biura może żądać od producentów lub importerów informacji uzupełniających na temat danego dodatku. Informacje uzupełniające umieszcza się w sprawozdaniu.
+6. Producent lub importer przekazuje sprawozdanie Komisji Europejskiej, a jego kopię Prezesowi Biura, jeżeli wyrób, o którym mowa w ust. 5, zawierający dany dodatek jest wprowadzony do obrotu niepóźniej niż 18 miesięcy po dniu umieszczenia tego dodatku w wykazie, o którym mowa w ust. 1. Komisja Europejska lub Prezes Biura może żądać od producentów lub importerów informacji uzupełniających na temat danego dodatku. Informacje uzupełniające umieszcza się w sprawozdaniu.
 
 7. Prezes Biura może poddać przekazane sprawozdanie ocenie, szczególnie pod względem kompleksowości, metodyki i wniosków, przeprowadzanej przez instytut badawczy nadzorowany przez ministra właściwego do spraw zdrowia, którego zakres działania określony w statucie wskazuje na możliwość dokonywania tego rodzaju oceny oraz który jest niezależny od przemysłu wyrobów tytoniowych.
 
@@ -464,8 +466,8 @@ source: pdf
 - **4)** są widoczne w takiej samej formie na obu stronach opakowania jednostkowego i opakowania zbiorczego;
 - **5)** są widoczne przy górnej krawędzi opakowania jednostkowego i opakowania zbiorczego i są umieszczone w tym samym kierunku co wszystkie inne informacje umieszczone na tej płaszczyźnie opakowania;
 - **6)** w przypadku opakowań jednostkowych papierosów mają następujące wymiary:
-    - **a)** wysokość nie mniejszą niż 44 mm,
-    - **b)** szerokość nie mniejszą niż 52 mm.
+    - **a)** wysokość niemniejszą niż 44 mm,
+    - **b)** szerokość niemniejszą niż 52 mm.
 
 2. Informacje, o których mowa w ust. 1 pkt 2, umieszcza i aktualizuje minister właściwy do spraw zdrowia na stronie internetowej obsługującego go urzędu.
 
@@ -498,7 +500,7 @@ source: pdf
 
 **Art. 9d.**
 
-1. Na opakowaniu jednostkowym i opakowaniu zbiorczym wyrobów tytoniowych bezdymnych zamieszcza się następujące ostrzeżenie zdrowotne:
+1. Na opakowaniu jednostkowym i opakowaniu zbiorczym wyrobów tytoniowych bezdymnych zamieszcza się następujące ostrzeżenie zdrowotne: „Ten wyrób tytoniowy szkodzi Twojemu zdrowiu i powoduje uzależnienie”.
 
 2. W przypadku gdy akt delegowany określi brzmienie ostrzeżenia zdrowotnego inne niż określone w ust. 1, na opakowaniu jednostkowym i opakowaniu zbiorczym wyrobów tytoniowych bezdymnych zamieszcza się ostrzeżenie zdrowotne określone w tym akcie delegowanym.
 
@@ -552,7 +554,7 @@ source: pdf
 - **1)** przekazać na żądanie Prezesa Biura próbkę papierosów umożliwiającą dokonanie pomiaru w celu przeprowadzenia weryfikacji, o której mowa w ust. 6, w terminie 14 dni od dnia otrzymania żądania;
 - **2)** umożliwić na żądanie właściwego organu Państwowej Inspekcji Sanitarnej pobranie próbki papierosów, zgodnie z normą ISO: 8243, umożliwiającej dokonanie pomiaru w celu przeprowadzenia weryfikacji, o której mowa w ust. 6.
 
-7a. Główny Inspektor Sanitarny w ramach sprawowania bieżącego nadzoru sanitarnego przez organy Państwowej Inspekcji Sanitarnej, w zakresie, o którym mowa w art. 4 ust. 1 pkt 10 ustawy z dnia 14 marca 1985 r. o Państwowej Inspekcji Sanitarnej (Dz. U. z 2024 r. poz. 416), w uzgodnieniu z Prezesem Biura, sporządza plan poboru próbek papierosów na dany rok na terytorium Rzeczypospolitej Polskiej, w celu przeprowadzenia weryfikacji, o której mowa w ust. 6, w terminie do dnia 30 listopada roku poprzedzającego realizację tego planu.
+7a. Główny Inspektor Sanitarny w ramach sprawowania bieżącego nadzoru sanitarnego przez organy Państwowej Inspekcji Sanitarnej, w zakresie, o którym mowa w art. 4 ust. 1 pkt 10 ustawy z dnia 14 marca 1985 r. o Państwowej Inspekcji Sanitarnej (Dz. U. z 2024 r. poz. 416 oraz z 2026 r. poz. 605), w uzgodnieniu z Prezesem Biura, sporządza plan poboru próbek papierosów na dany rok na terytorium Rzeczypospolitej Polskiej, w celu przeprowadzenia weryfikacji, o której mowa w ust. 6, w terminie do dnia 30 listopada roku poprzedzającego realizację tego planu.
 
 8. Weryfikacja, o której mowa w ust. 6, podlega opłacie w wysokości przeciętnego miesięcznego wynagrodzenia w sektorze przedsiębiorstw bez wypłat nagród z zysku za ubiegły rok ogłaszanego, w drodze obwieszczenia, przez Prezesa Głównego Urzędu Statystycznego. Opłata stanowi dochód budżetu państwa. Opłatę wnosi producent lub importer papierosów na rachunek bankowy wskazany przez Prezesa Biura w terminie 14 dni od dnia otrzymania wezwania do wniesienia opłaty.
 
@@ -646,7 +648,7 @@ source: pdf
 
 9. Podmiot wydający identyfikatory, dostawcy usług gromadzenia i przechowywania danych w ośrodku oraz dostawcy elementów uniemożliwiających naruszenie opakowania, a także w stosownych przypadkach ich podwykonawcy, zgodnie z rozporządzeniem wykonawczym Komisji (UE) 2018/574, dostarczają co roku, najpóźniej do dnia 19 maja, ministrowi właściwemu do spraw finansów publicznych dokumenty niezbędne do oceny spełnienia kryteriów niezależności, o których mowa w art. 35 ust. 2 tego rozporządzenia, w tym coroczne deklaracje zgodności z kryteriami niezależności zawierające pełne wykazy usług świadczonych na rzecz przemysłu tytoniowego w ostatnim roku kalendarzowym, jak również indywidualne oświadczenia o niezależności finansowej od przemysłu tytoniowego złożone przez wszystkich członków kierownictwa niezależnego dostawcy.
 
-10. W przypadku wystąpienia okoliczności mających wpływ na treść informacji zawartych w dokumentach, o których mowa w ust. 9, podmiot wydający identyfikatory, dostawcy usług gromadzenia i przechowywania danych w ośrodku oraz dostawcy elementów uniemożliwiających naruszenie opakowania, a także w stosownych przypadkach ich podwykonawcy składają zaktualizowane dokumenty, o których mowa w ust. 9, nie później niż w terminie miesiąca od dnia wystąpienia okoliczności mających wpływ na ich treść.
+10. W przypadku wystąpienia okoliczności mających wpływ na treść informacji zawartych w dokumentach, o których mowa w ust. 9, podmiot wydający identyfikatory, dostawcy usług gromadzenia i przechowywania danych w ośrodku oraz dostawcy elementów uniemożliwiających naruszenie opakowania, a także w stosownych przypadkach ich podwykonawcy składają zaktualizowane dokumenty, o których mowa w ust. 9, niepóźniej niż w terminie miesiąca od dnia wystąpienia okoliczności mających wpływ na ich treść.
 
 11. Podmiot wydający identyfikatory, o którym mowa w ust. 1, niezwłocznie informuje ministra właściwego do spraw finansów publicznych o każdorazowym wyznaczeniu go jako podmiotu wydającego identyfikatory lub do realizacji jego zadań, przez inne państwo członkowskie Unii Europejskiej, a także o zmianach w tym zakresie.
 
@@ -661,7 +663,7 @@ source: pdf
 
 2. Zabezpieczeniem, o którym mowa w ust. 1, jest:
 
-- **1)** znak akcyzy, o którym mowa w ustawie z dnia 6 grudnia 2008 r. o podatku akcyzowym (Dz. U. z 2023 r. poz. 1542, 1598 i 1723), albo
+- **1)** znak akcyzy, o którym mowa w ustawie z dnia 6 grudnia 2008 r. o podatku akcyzowym (Dz. U. z 2026 r. poz. 412, 414 i 846), albo
 - **2)** inne zabezpieczenie, o którym mowa w art. 3 decyzji wykonawczej Komisji (UE) 2018/576, w przypadku opakowań jednostkowych wyrobów tytoniowych:
     - **a)** sprzedawanych w wolnych obszarach celnych podróżnym udającym się do krajów trzecich,
     - **b)** niebędących wyrobami akcyzowymi w rozumieniu ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym.
@@ -670,7 +672,7 @@ source: pdf
 
 4. Dostawcy elementów potwierdzających autentyczność, a także w stosownych przypadkach ich podwykonawcy, zgodnie z decyzją wykonawczą Komisji (UE) 2018/576, dostarczają co roku, najpóźniej do dnia 19 maja, ministrowi właściwemu do spraw finansów publicznych, dokumenty niezbędne do oceny spełnienia kryteriów niezależności, o których mowa w art. 8 ust. 1 tej decyzji, w tym deklaracje zgodności z kryteriami niezależności zawierające pełne wykazy usług świadczonych na rzecz przemysłu tytoniowego w ostatnim roku kalendarzowym, jak również indywidualne oświadczenia o niezależności finansowej od przemysłu tytoniowego złożone przez wszystkich członków kierownictwa niezależnego dostawcy.
 
-5. W przypadku wystąpienia okoliczności mających wpływ na treść informacji zawartych w dokumentach, o których mowa w ust. 4, podmiot wydający identyfikatory, dostawcy usług gromadzenia i przechowywania danych w ośrodku oraz dostawcy elementów uniemożliwiających naruszenie opakowania, a także w stosownych przypadkach ich podwykonawcy składają zaktualizowane dokumenty, o których mowa w ust. 4, nie później niż w terminie miesiąca od dnia wystąpienia okoliczności mających wpływ na ich treść.
+5. W przypadku wystąpienia okoliczności mających wpływ na treść informacji zawartych w dokumentach, o których mowa w ust. 4, podmiot wydający identyfikatory, dostawcy usług gromadzenia i przechowywania danych w ośrodku oraz dostawcy elementów uniemożliwiających naruszenie opakowania, a także w stosownych przypadkach ich podwykonawcy składają zaktualizowane dokumenty, o których mowa w ust. 4, niepóźniej niż w terminie miesiąca od dnia wystąpienia okoliczności mających wpływ na ich treść.
 
 6. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, rodzaje elementów potwierdzających autentyczność, o których mowa w art. 3 decyzji wykonawczej Komisji (UE) 2018/576, w przypadku zabezpieczenia umieszczanego na opakowaniach jednostkowych wyrobów tytoniowych, o których mowa w ust. 2 pkt 2, uwzględniając potrzebę zapewnienia sprawnego funkcjonowania systemu identyfikowalności.
 
@@ -900,7 +902,7 @@ source: pdf
 - **1)** być widoczne na dwóch największych płaszczyznach opakowania jednostkowego i opakowania zbiorczego;
 - **2)** zajmować 30 % płaszczyzny opakowania jednostkowego i opakowania zbiorczego.
 
-6. Opakowania jednostkowe i opakowania zbiorcze woreczków nikotynowych nie mogą mieć elementów lub cech, o których mowa w art. 8 ust. 4– 6, z wyjątkiem art. 8 ust. 4 pkt 1 w zakresie informacji o zawartości nikotyny oraz art. 8 ust. 4 pkt 3 w zakresie informacji o środkach aromatyzujących.
+6. Opakowania jednostkowe i opakowania zbiorcze woreczków nikotynowych nie mogą mieć elementów lub cech, o których mowa w art. 8 ust. 4–6, z wyjątkiem art. 8 ust. 4 pkt 1 w zakresie informacji o zawartości nikotyny oraz art. 8 ust. 4 pkt 3 w zakresie informacji o środkach aromatyzujących.
 
 **Art. 11hc.**
 
@@ -914,7 +916,7 @@ source: pdf
 
 2. Prezes Biura jest wierzycielem uprawnionym do żądania wykonania w drodze egzekucji administracyjnej należności, o których mowa w ust. 1.
 
-**Art. 11j.** Kontrolę przestrzegania przez przedsiębiorców przepisów ustawy w zakresie niezastrzeżonym dla innych organów przeprowadza Inspekcja Handlowa, działając na podstawie ustawy z dnia 15 grudnia 2000 r. o Inspekcji Handlowej (Dz. U. z 2025 r. poz. 229).
+**Art. 11j.** Kontrolę przestrzegania przez przedsiębiorców przepisów ustawy w zakresie niezastrzeżonym dla innych organów przeprowadza Inspekcja Handlowa, działając na podstawie ustawy z dnia 15 grudnia 2000 r. o Inspekcji Handlowej (Dz. U. z 2026 r. poz. 656).
 
 **Art. 12.** Kto:
 
@@ -963,7 +965,7 @@ source: pdf
 
 **Art. 15.**
 
-1. W razie popełnienia czynu określonego w art. 12 pkt 5–8, art. 12a–12c lub w art. 13 ust. 1 pkt 1 sąd może orzec przepadek wyrobów tytoniowych lub woreczków nikotynowych stanowiących przedmiot czynu zabronionego, choćby nie stanowiły one własności sprawcy.
+1. W razie popełnienia czynu określonego w art. 12 pkt 5–8, art. 12a– 12c lub w art. 13 ust. 1 pkt 1 sąd może orzec przepadek wyrobów tytoniowych lub woreczków nikotynowych stanowiących przedmiot czynu zabronionego, choćby nie stanowiły one własności sprawcy.
 
 2. W razie popełnienia czynu określonego w art. 12 pkt 3 sąd może orzec przepadek przedmiotów imitujących opakowania wyrobów tytoniowych, woreczków nikotynowych, papierosów elektronicznych lub pojemników zapasowych stanowiących przedmiot czynu zabronionego, choćby nie stanowiły one własności sprawcy.
 
@@ -989,9 +991,9 @@ source: pdf
 
 4. Karę pieniężną uiszcza się na rachunek budżetu państwa prowadzony przez Prezesa Biura, w terminie 14 dni od dnia, w którym decyzja o wymierzeniu tej kary stała się ostateczna. Od kary pieniężnej nieuiszczonej w terminie nalicza się odsetki ustawowe.
 
-5. W sprawach dotyczących administracyjnych kar pieniężnych stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2023 r. poz. 2383 i 2760 oraz z 2024 r. poz. 879), z tym że uprawnienia organu podatkowego przysługują Prezesowi Biura.
+5. W sprawach dotyczących administracyjnych kar pieniężnych stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622, 825, 846, 875 i 1098), z tym że uprawnienia organu podatkowego przysługują Prezesowi Biura.
 
 **Art. 16.** (pominięty)
 
-**Art. 17.** Ustawa wchodzi w życie po upływie 3 miesięcy od dnia ogłoszenia . Załącznik do ustawy z dnia 9 listopada 1995 r. (Dz. U. z 2024 r. poz. 1162)
+**Art. 17.** Ustawa wchodzi w życie po upływie 3 miesięcy od dnia ogłoszenia .
 

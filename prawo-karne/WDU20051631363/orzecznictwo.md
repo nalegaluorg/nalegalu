@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2005 r. o zmianie ustawy - Kodeks karny, ustawy - Kodeks postępowania karnego i ustawy - Kodeks karny wykonawczy*
 
-Łącznie: **11** orzeczeń
+Łącznie: **12** orzeczeń
 (pominięto 5 orzeczeń sądów rejonowych)
 
 ## art. 1 (7)
@@ -23,8 +23,9 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2005 r. o zmianie ustawy - Kode
 
 - 2010-10-27 | SN | [V KK 119/10](https://www.saos.org.pl/judgments/93300) | Wyrok ★
 
-## (ogólnie) (2)
+## (ogólnie) (3)
 
 - 2016-08-11 | SO | [II AKa 247/16](https://www.saos.org.pl/judgments/252110) | Wyrok
+- 2026-11-15 | SO | [II AKa 151/26](https://www.saos.org.pl/judgments/556520) | Uzasadnienie
 - 2016-04-25 | SO | [III K 15/16](https://www.saos.org.pl/judgments/231971) | Wyrok
 

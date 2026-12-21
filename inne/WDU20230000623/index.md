@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2023-03-10 |
 | Data wydania | 2023-03-31 |
-| Ostatnia zmiana | 2025-12-15 |
+| Ostatnia zmiana | 2026-10-08 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230000623) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/623/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -40,7 +40,7 @@ source: pdf
 **Art. 4.** Podatnikami podatku są:
 
 - **1)** banki krajowe w rozumieniu art. 4 ust. 1 pkt 1 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2022 r. poz. 2324, 2339, 2640 i 2707 oraz z 2023 r. poz. 180);
-- **2)** oddziały banków zagranicznych w rozumieniu art. 4 ust. 1 pkt 20 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe;
+- **2)** oddziały z państw trzecich w rozumieniu art. 4 ust. 1 pkt 20a ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe;
 - **3)** oddziały instytucji kredytowych w rozumieniu art. 4 ust. 1 pkt 18 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe;
 - **4)** spółdzielcze kasy oszczędnościowo-kredytowe w rozumieniu art. 2 ustawy z dnia 5 listopada 2009 r. o spółdzielczych kasach oszczędnościowo-kredytowych (Dz. U. z 2022 r. poz. 924, z późn. zm. );
 - **5)** krajowe zakłady ubezpieczeń w rozumieniu art. 3 ust. 1 pkt 18 ustawy z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (Dz. U. z 2022 r. poz. 2283 i 2640);

@@ -11,12 +11,15 @@ saos_id|date|court|case_number|type|score|saos_url
 95683|2011-09-08|SN|III CZ 39/11|Postanowienie|69|https://www.saos.org.pl/judgments/95683
 95063|2011-05-25|SN|II CZ 21/11|Postanowienie|69|https://www.saos.org.pl/judgments/95063
 93989|2011-01-28|SN|I CSK 205/10|Postanowienie|69|https://www.saos.org.pl/judgments/93989
+548942|2026-05-20|SO|III AUa 6/25|Wyrok|56|https://www.saos.org.pl/judgments/548942
 543147|2026-01-13|SO|I ACa 74/25|Wyrok|56|https://www.saos.org.pl/judgments/543147
 547465|2025-12-03|SO|I ACa 511/23|Wyrok|56|https://www.saos.org.pl/judgments/547465
+551501|2025-11-26|SO|III AUa 473/25|Wyrok|56|https://www.saos.org.pl/judgments/551501
 538676|2025-11-26|SO|I ACa 1908/23|Wyrok|56|https://www.saos.org.pl/judgments/538676
 545508|2025-11-04|SO|III AUa 1418/25|Wyrok|56|https://www.saos.org.pl/judgments/545508
 544449|2025-04-09|SO|I AGa 154/24|Wyrok|56|https://www.saos.org.pl/judgments/544449
 525478|2025-03-31|SO|I ACa 148/24|Wyrok|56|https://www.saos.org.pl/judgments/525478
+555812|2025-01-24|SO|I ACa 1432/23|Wyrok|56|https://www.saos.org.pl/judgments/555812
 536906|2025-01-16|SO|I ACa 658/23|Wyrok|56|https://www.saos.org.pl/judgments/536906
 540045|2024-12-16|SO|V AGa 384/22|Wyrok|56|https://www.saos.org.pl/judgments/540045
 526111|2024-06-19|SO|I ACa 1479/24|Wyrok|56|https://www.saos.org.pl/judgments/526111
@@ -438,6 +441,7 @@ saos_id|date|court|case_number|type|score|saos_url
 31148|2013-05-21|SO|VI Ga 62/13|Wyrok|40|https://www.saos.org.pl/judgments/31148
 138454|2013-05-08|SO|II Ca 135/13|Wyrok|40|https://www.saos.org.pl/judgments/138454
 7418|2013-01-10|SO|II Ca 711/12|Wyrok|40|https://www.saos.org.pl/judgments/7418
+555306|2026-09-11|SO|II Ca 53/25|Postanowienie|31|https://www.saos.org.pl/judgments/555306
 498622|2024-04-22|SO|I C 5507/23|Postanowienie|31|https://www.saos.org.pl/judgments/498622
 445530|2021-07-13|SO|II Ca 2586/20|Postanowienie|31|https://www.saos.org.pl/judgments/445530
 445531|2021-07-06|SO|II Ca 583/21|Postanowienie|31|https://www.saos.org.pl/judgments/445531

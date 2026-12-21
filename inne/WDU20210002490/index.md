@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2021-12-17 |
 | Data wydania | 2021-12-31 |
-| Ostatnia zmiana | 2026-04-17 |
+| Ostatnia zmiana | 2026-09-10 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20210002490) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2021/2490/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -46,9 +46,19 @@ source: pdf
 - **1)** działaniach ratowniczych – należy przez to rozumieć działania, o których mowa w art. 2 pkt 2 ustawy z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej (Dz. U. z 2025 r. poz. 188);
 - **2)** akcjach ratowniczych – należy przez to rozumieć akcje, o których mowa w art. 7 pkt 1 ustawy z dnia 24 sierpnia 1991 r. o Państwowej Straży Pożarnej (Dz. U. z 2024 r. poz. 1443, 1473, 1717, 1871 i 1907).
 
+**Art. 2a.**
+
+1. Ochotnicze straże pożarne mogą używać psów ratowniczych, zwanych dalej „psami ratowniczymi OSP”.
+
+2. Psy ratownicze OSP mogą być używane po odbyciu szkolenia i zdaniu egzaminu, o których mowa w przepisach wydanych na podstawie art. 124z ustawy z dnia 24 sierpnia 1991 r. o Państwowej Straży Pożarnej.
+
+3. Opiekunem psa ratowniczego OSP jest osoba, która ukończyła szkolenie, o którym mowa w przepisach wydanych na podstawie art. 124z ustawy z dnia 24 sierpnia 1991 r. o Państwowej Straży Pożarnej.
+
+4. Psy ratownicze OSP mogą być używane w Państwowej Straży Pożarnej na podstawie art. 124o ust. 2 pkt 3 ustawy z dnia 24 sierpnia 1991 r. o Państwowej Straży Pożarnej.
+
 **Art. 3.** Do zadań ochotniczych straży pożarnych należy w szczególności podejmowanie działań w celu ochrony życia, zdrowia, mienia lub środowiska przez:
 
-- **1)** prowadzenie działań ratowniczych, udział w działaniach ratowniczych oraz akcjach ratowniczych, a także udział w działaniach prowadzonych przez inne służby, inspekcje i straże;
+- **1)** prowadzenie działań ratowniczych, udział w działaniach ratowniczych oraz akcjach ratowniczych, a także udział w działaniach prowadzonych przez inne służby, inspekcje i straże, w tym, o ile przewiduje to umowa, o której mowa w art. 7 ust. 1, z wykorzystaniem psów ratowniczych OSP;
 - **2)** udział w działaniach ratowniczych i akcjach ratowniczych poza granicami kraju na podstawie umów międzynarodowych;
 - **3)** udział w alarmowaniu i ostrzeganiu ludności o zagrożeniach;
 - **4)** udział w ochronie ludności i obronie cywilnej;
@@ -136,7 +146,11 @@ source: pdf
 
 **Art. 11.**
 
-1. Szkolenia, w tym szkolenia specjalistyczne strażaków ratowników OSP oraz kandydatów na strażaków ratowników OSP, prowadzi nieodpłatnie Państwowa Straż Pożarna na podstawie programów opracowywanych przez Komendanta Głównego Państwowej Straży Pożarnej i zatwierdzanych przez ministra właściwego do spraw wewnętrznych oraz na podstawie programu kursu w zakresie kwalifikowanej pierwszej pomocy, o którym mowa w ustawie z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym (Dz. U. z 2025 r. poz. 91). [2. W ramach szkoleń, o których mowa w ust. 1, są realizowane kursy przygotowujące do uzyskiwania przez strażaków ratowników OSP kwalifikacji i uprawnień do prowadzenia pojazdów uprzywilejowanych o dopuszczalnej masie całkowitej powyżej 3,5 t.] <2. W ramach szkolenia, o którym mowa w art. 8 pkt 5, są realizowane treści kształcenia przygotowujące do nabycia umiejętności prowadzenia pojazdów uprzywilejowanych oraz kierowania ruchem drogowym.> [3. Skierowanie strażaków ratowników OSP na kursy, o których mowa w ust. 2, wymaga zawarcia umowy między właściwym komendantem powiatowym (miejskim) Państwowej Straży Pożarnej a strażakiem ratownikiem OSP na pełnienie funkcji kierowcy w danej ochotniczej straży pożarnej na okres nie krótszy niż 5 lat, liczony od momentu uzyskania kwalifikacji i uprawnień. O zawarciu umowy właściwy komendant powiatowy (miejski) Państwowej Straży Pożarnej powiadamia właściwego wójta (burmistrza, prezydenta miasta).]
+1. Szkolenia, w tym szkolenia specjalistyczne strażaków ratowników OSP oraz kandydatów na strażaków ratowników OSP, prowadzi nieodpłatnie Państwowa Straż Pożarna na podstawie programów opracowywanych przez Komendanta Głównego Państwowej Straży Pożarnej i zatwierdzanych przez ministra właściwego do spraw wewnętrznych oraz na podstawie programu kursu w zakresie kwalifikowanej pierwszej pomocy, o którym mowa w ustawie z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym (Dz. U. z 2025 r. poz. 91).
+
+2. W ramach szkolenia, o którym mowa w art. 8 pkt 5, są realizowane treści kształcenia przygotowujące do nabycia umiejętności prowadzenia pojazdów uprzywilejowanych oraz kierowania ruchem drogowym.
+
+3. (uchylony)
 
 4. Ukończenie przez strażaka ratownika OSP będącego ratownikiem w rozumieniu art. 13 ust. 1–1b ustawy z dnia 8 września 2006 r. o Państwowym Ratownictwie Medycznym szkoleń z poszczególnych dziedzin ratowniczych w zakresie podstawowym, o których mowa w zasadach określonych na podstawie art. 10 ust. 1 pkt 8 ustawy z dnia 24 sierpnia 1991 r. o Państwowej Straży Pożarnej, uznaje się za równorzędne z ukończeniem szkolenia w zawodzie strażak.
 

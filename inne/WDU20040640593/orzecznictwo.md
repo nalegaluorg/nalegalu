@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 12 marca 2004 r. o pomocy społecznej*
 
-Łącznie: **186** orzeczeń
-(pominięto 193 orzeczeń sądów rejonowych)
+Łącznie: **194** orzeczeń
+(pominięto 200 orzeczeń sądów rejonowych)
 
 ## art. 2 (6)
 
@@ -48,7 +48,7 @@ Orzeczenia powołujące: *Ustawa z dnia 12 marca 2004 r. o pomocy społecznej*
 - 2013-12-23 | SO | [I ACa 774/13](https://www.saos.org.pl/judgments/32888) | Wyrok
 - 2012-10-17 | SO | [I ACa 431/12](https://www.saos.org.pl/judgments/11351) | Wyrok
 
-## art. 8 (10)
+## art. 8 (11)
 
 - 2008-05-06 | TK | [K 18/05](https://www.saos.org.pl/judgments/108525) | Wyrok ★
 - 2006-10-03 | TK | [K 30/05](https://www.saos.org.pl/judgments/107598) | Wyrok ★
@@ -60,6 +60,7 @@ Orzeczenia powołujące: *Ustawa z dnia 12 marca 2004 r. o pomocy społecznej*
 - 2022-12-21 | SO | [II AKa 387/22](https://www.saos.org.pl/judgments/484723) | Uzasadnienie
 - 2021-10-18 | SO | [III AUa 719/20](https://www.saos.org.pl/judgments/448044) | Zarządzenie
 - 2018-03-20 | SO | [VIII U 801/17](https://www.saos.org.pl/judgments/358339) | Wyrok
+- 2026-08-20 | SO | [VIII U 2140/26](https://www.saos.org.pl/judgments/550491) | Uzasadnienie
 
 ## art. 11 (1)
 
@@ -79,13 +80,14 @@ Orzeczenia powołujące: *Ustawa z dnia 12 marca 2004 r. o pomocy społecznej*
 
 - 2018-11-23 | SO | [III Ca 871/18](https://www.saos.org.pl/judgments/366174) | Uzasadnienie
 
-## art. 17 (14)
+## art. 17 (15)
 
 - 2007-10-30 | TK | [P 28/06](https://www.saos.org.pl/judgments/108113) | Wyrok ★
 - 2023-04-28 | SO | [III AUa 480/22](https://www.saos.org.pl/judgments/505021) | Wyrok
 - 2021-08-02 | SO | [V ACa 226/21](https://www.saos.org.pl/judgments/449507) | Wyrok
 - 2018-02-21 | SO | [III AUz 12/18](https://www.saos.org.pl/judgments/343347) | Postanowienie
 - 2008-09-19 | KIO | [KIO/UZP 943/08](https://www.saos.org.pl/judgments/113128) | Wyrok
+- 2026-02-24 | SO | [VI U 8/25](https://www.saos.org.pl/judgments/549423) | Wyrok
 - 2018-11-23 | SO | [IV Ua 44/18](https://www.saos.org.pl/judgments/367953) | Wyrok
 - 2016-12-29 | SO | [VII Ua 89/16](https://www.saos.org.pl/judgments/401399) | Wyrok
 - 2015-03-12 | SO | [VII U 363/12](https://www.saos.org.pl/judgments/308256) | Wyrok
@@ -96,8 +98,9 @@ Orzeczenia powołujące: *Ustawa z dnia 12 marca 2004 r. o pomocy społecznej*
 - 2015-07-23 | SO | [VII Pz 57/15](https://www.saos.org.pl/judgments/171771) | Uzasadnienie
 - 2015-07-23 | SO | [VII Pa 123/15](https://www.saos.org.pl/judgments/171767) | Uzasadnienie
 
-## art. 18 (1)
+## art. 18 (2)
 
+- 2022-09-26 | SO | [I AGa 146/21](https://www.saos.org.pl/judgments/556142) | Uzasadnienie
 - 2021-09-13 | SO | [III Ca 1784/20](https://www.saos.org.pl/judgments/459188) | Uzasadnienie
 
 ## art. 19 (2)
@@ -105,11 +108,12 @@ Orzeczenia powołujące: *Ustawa z dnia 12 marca 2004 r. o pomocy społecznej*
 - 2008-01-04 | SN | [I PK 187/07](https://www.saos.org.pl/judgments/86959) | Wyrok ★
 - 2012-10-31 | SO | [I ACa 1095/12](https://www.saos.org.pl/judgments/5126) | Wyrok
 
-## art. 20 (3)
+## art. 20 (4)
 
 - 2023-06-15 | SO | [I ACa 1386/22](https://www.saos.org.pl/judgments/516370) | Wyrok
 - 2014-05-15 | SO | [I ACa 331/14](https://www.saos.org.pl/judgments/75814) | Wyrok
 - 2013-05-08 | SO | [I ACa 446/12](https://www.saos.org.pl/judgments/11833) | Wyrok
+- 2022-09-26 | SO | [I AGa 146/21](https://www.saos.org.pl/judgments/556142) | Uzasadnienie
 
 ## art. 21 (1)
 
@@ -222,33 +226,45 @@ Orzeczenia powołujące: *Ustawa z dnia 12 marca 2004 r. o pomocy społecznej*
 - 2016-04-19 | SO | [VI Ca 1132/15](https://www.saos.org.pl/judgments/219952) | Postanowienie
 - 2015-09-17 | SO | [II Ca 1174/15](https://www.saos.org.pl/judgments/180563) | Postanowienie
 
-## art. 57 (1)
+## art. 54 (1)
 
+- 2026-07-15 | SO | [III AUa 1035/25](https://www.saos.org.pl/judgments/551412) | Wyrok
+
+## art. 57 (2)
+
+- 2026-07-15 | SO | [III AUa 1035/25](https://www.saos.org.pl/judgments/551412) | Wyrok
 - 2017-07-31 | SO | [VI Ka 114/17](https://www.saos.org.pl/judgments/306456) | Wyrok
 
 ## art. 58 (1)
 
 - 2016-08-26 | SO | [I ACa 274/16](https://www.saos.org.pl/judgments/248096) | Wyrok
 
-## art. 59 (1)
+## art. 59 (2)
 
+- 2026-07-15 | SO | [III AUa 1035/25](https://www.saos.org.pl/judgments/551412) | Wyrok
 - 2017-12-07 | SO | [III Ca 1054/17](https://www.saos.org.pl/judgments/325703) | Uzasadnienie
 
 ## art. 60 (1)
 
 - 2021-11-17 | SO | [III AUa 345/20](https://www.saos.org.pl/judgments/460640) | Wyrok
 
-## art. 61 (4)
+## art. 61 (6)
 
 - 2021-11-17 | SO | [III AUa 345/20](https://www.saos.org.pl/judgments/460640) | Wyrok
 - 2018-12-13 | SO | [III AUa 938/18](https://www.saos.org.pl/judgments/455739) | Wyrok
 - 2014-07-29 | SO | [I ACa 1100/13](https://www.saos.org.pl/judgments/57152) | Wyrok
+- 2026-01-07 | SO | [VIII U 322/25](https://www.saos.org.pl/judgments/548639) | Uzasadnienie
+- 2025-11-12 | SO | [VIII U 403/25](https://www.saos.org.pl/judgments/548644) | Uzasadnienie
 - 2017-08-23 | SO | [III Ca 561/17](https://www.saos.org.pl/judgments/303490) | Uzasadnienie
 
 ## art. 67 (2)
 
 - 2007-11-19 | TK | [Ts 152/06](https://www.saos.org.pl/judgments/108340) | Postanowienie ★
 - 2007-04-13 | SN | [I CSK 488/06](https://www.saos.org.pl/judgments/85637) | Wyrok ★
+
+## art. 68 (1)
+
+- 2026-07-28 | SO | [III AUa 830/25](https://www.saos.org.pl/judgments/551413) | Wyrok
 
 ## art. 72 (1)
 
@@ -419,8 +435,9 @@ Orzeczenia powołujące: *Ustawa z dnia 12 marca 2004 r. o pomocy społecznej*
 
 - 2014-07-08 | SO | [II Ca 139/14](https://www.saos.org.pl/judgments/153753) | Wyrok
 
-## (ogólnie) (64)
+## (ogólnie) (65)
 
+- 2026-06-03 | SO | [III AUa 968/25](https://www.saos.org.pl/judgments/548943) | Wyrok
 - 2020-09-29 | SO | [I ACa 730/19](https://www.saos.org.pl/judgments/430814) | Wyrok
 - 2020-09-15 | SO | [I ACa 732/19](https://www.saos.org.pl/judgments/428462) | Wyrok
 - 2020-03-18 | SO | [I ACa 317/19](https://www.saos.org.pl/judgments/409050) | Wyrok

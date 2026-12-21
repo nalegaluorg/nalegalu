@@ -361,9 +361,7 @@ source: pdf
 
 **Art. 32b.**
 
-1. Świadczeniodawca sporządzający dokumentację medyczną dotyczącą diagnostyki onkologicznej lub leczenia onkologicznego ma obowiązek sporządzić i przekazać nieodpłatnie świadczeniobiorcy posiadającemu kartę diagnostyki i leczenia onkologicznego kopię tej dokumentacji, za której wykonanie świadczeniodawca nie pobiera opłaty, o której mowa w art. 28 ust. 1 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta (Dz. U. z 2012 r. poz. 159 i 742 oraz z 2013 r. poz.
-
-- **1245)** . Kopia dokumentacji medycznej dotyczącej diagnostyki onkologicznej i leczenia onkologicznego stanowi załącznik do karty diagnostyki i leczenia onkologicznego.
+1. Świadczeniodawca sporządzający dokumentację medyczną dotyczącą diagnostyki onkologicznej lub leczenia onkologicznego ma obowiązek sporządzić i przekazać nieodpłatnie świadczeniobiorcy posiadającemu kartę diagnostyki i leczenia onkologicznego kopię tej dokumentacji, za której wykonanie świadczeniodawca nie pobiera opłaty, o której mowa w art. 28 ust. 1 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta (Dz. U. z 2012 r. poz. 159 i 742 oraz z 2013 r. poz. 1245). Kopia dokumentacji medycznej dotyczącej diagnostyki onkologicznej i leczenia onkologicznego stanowi załącznik do karty diagnostyki i leczenia onkologicznego.
 
 2. W przypadku:
 

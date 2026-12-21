@@ -197,6 +197,7 @@ saos_id|date|court|case_number|type|score|saos_url
 139678|2013-07-16|SO|I ACz 626/13|Postanowienie|47|https://www.saos.org.pl/judgments/139678
 160637|2014-12-30|KIO|KIO 2640/14|Wyrok|44|https://www.saos.org.pl/judgments/160637
 161117|2014-08-27|KIO|KIO 1563/14|Wyrok|44|https://www.saos.org.pl/judgments/161117
+550281|2026-05-27|SO|III AUa 31/26|Uzasadnienie|42|https://www.saos.org.pl/judgments/550281
 468380|2021-12-29|SO|III APa 21/21|Uzasadnienie|42|https://www.saos.org.pl/judgments/468380
 472279|2020-03-05|SO|III AUa 2298/18|Uzasadnienie|42|https://www.saos.org.pl/judgments/472279
 544422|2026-02-27|SO|VII U 2274/25|Wyrok|40|https://www.saos.org.pl/judgments/544422
@@ -217,6 +218,8 @@ saos_id|date|court|case_number|type|score|saos_url
 259222|2016-10-13|SO|VII P 10/15|Wyrok|40|https://www.saos.org.pl/judgments/259222
 196232|2015-11-27|SO|II K 615/14|Wyrok|40|https://www.saos.org.pl/judgments/196232
 7423|2013-01-31|SO|V Pa 10/13|Wyrok|40|https://www.saos.org.pl/judgments/7423
+551157|2026-08-31|SO|VIII Pa 61/26|Uzasadnienie|27|https://www.saos.org.pl/judgments/551157
+550412|2026-07-24|SO|VIII Pa 35/26|Uzasadnienie|27|https://www.saos.org.pl/judgments/550412
 536860|2025-10-08|SO|VIII Pa 162/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/536860
 527596|2025-01-02|SO|VIII P 14/21|Uzasadnienie|27|https://www.saos.org.pl/judgments/527596
 528255|2024-11-21|SO|VIII P 21/19|Uzasadnienie|27|https://www.saos.org.pl/judgments/528255

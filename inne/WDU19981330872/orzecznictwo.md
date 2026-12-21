@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 13 października 1998 r. Przepisy wprowadzające ustawy reformujące administrację publiczną.*
 
-Łącznie: **216** orzeczeń
+Łącznie: **218** orzeczeń
 (pominięto 60 orzeczeń sądów rejonowych)
 
 ## art. 14 (3)
@@ -190,7 +190,7 @@ Orzeczenia powołujące: *Ustawa z dnia 13 października 1998 r. Przepisy wprowa
 - 2000-03-21 | TK | [K 14/99](https://www.saos.org.pl/judgments/206012) | Wyrok ★
 - 2020-09-07 | SO | [I ACa 954/18](https://www.saos.org.pl/judgments/424273) | Wyrok
 
-## art. 73 (69)
+## art. 73 (70)
 
 - 2015-05-26 | TK | [Kp 2/13](https://www.saos.org.pl/judgments/206695) | Wyrok ★
 - 2012-10-16 | TK | [K 4/10](https://www.saos.org.pl/judgments/110900) | Wyrok ★
@@ -235,6 +235,7 @@ Orzeczenia powołujące: *Ustawa z dnia 13 października 1998 r. Przepisy wprowa
 - 2014-04-10 | SN | [IV CSK 461/13](https://www.saos.org.pl/judgments/165737) | Postanowienie
 - 2011-04-15 | SN | [III CZP 7/11](https://www.saos.org.pl/judgments/94738) | Postanowienie
 - 2004-11-10 | SN | [II CK 185/04](https://www.saos.org.pl/judgments/162718) | Postanowienie
+- 2026-03-24 | SO | [I ACa 1463/23](https://www.saos.org.pl/judgments/552943) | Wyrok
 - 2022-05-31 | SO | [I ACa 825/21](https://www.saos.org.pl/judgments/494620) | Wyrok
 - 2019-01-08 | SO | [I ACa 291/18](https://www.saos.org.pl/judgments/385606) | Wyrok
 - 2018-11-14 | SO | [I ACa 1064/17](https://www.saos.org.pl/judgments/364352) | Wyrok
@@ -328,7 +329,7 @@ Orzeczenia powołujące: *Ustawa z dnia 13 października 1998 r. Przepisy wprowa
 
 - 2012-10-26 | SO | [V ACa 195/12](https://www.saos.org.pl/judgments/2593) | Wyrok
 
-## art. 94 (17)
+## art. 94 (18)
 
 - 2003-10-20 | TK | [U 2/02](https://www.saos.org.pl/judgments/106685) | Wyrok ★
 - 2000-01-11 | TK | [K 7/99](https://www.saos.org.pl/judgments/206008) | Wyrok ★
@@ -337,6 +338,7 @@ Orzeczenia powołujące: *Ustawa z dnia 13 października 1998 r. Przepisy wprowa
 - 2002-09-19 | SN | [II CKN 1090/00](https://www.saos.org.pl/judgments/81563) | Wyrok ★
 - 2016-02-26 | SN | [IV CSK 339/15](https://www.saos.org.pl/judgments/244667) | Postanowienie
 - 2007-07-05 | SN | [II CSK 156/07](https://www.saos.org.pl/judgments/86248) | Postanowienie
+- 2026-03-31 | SO | [I ACa 2227/24](https://www.saos.org.pl/judgments/552944) | Wyrok
 - 2023-06-15 | SO | [I ACa 1386/22](https://www.saos.org.pl/judgments/516370) | Wyrok
 - 2021-11-18 | SO | [I ACa 395/20](https://www.saos.org.pl/judgments/461764) | Wyrok
 - 2019-10-16 | SO | [I ACa 398/18](https://www.saos.org.pl/judgments/398240) | Wyrok

@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2007-06-15 |
 | Data wydania | 2007-07-09 |
-| Ostatnia zmiana | 2024-06-27 |
+| Ostatnia zmiana | 2026-08-10 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20071230850) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2007/850/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne

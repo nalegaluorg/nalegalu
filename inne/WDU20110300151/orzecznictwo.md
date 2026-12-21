@@ -2,14 +2,14 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 5 stycznia 2011 r. o kierujących pojazdami*
 
-Łącznie: **94** orzeczeń
-(pominięto 229 orzeczeń sądów rejonowych)
+Łącznie: **98** orzeczeń
+(pominięto 242 orzeczeń sądów rejonowych)
 
 ## art. 1 (1)
 
 - 2014-02-20 | SO | [I ACa 841/13](https://www.saos.org.pl/judgments/44528) | Wyrok
 
-## art. 3 (12)
+## art. 3 (13)
 
 - 2020-11-04 | SO | [I ACa 547/20](https://www.saos.org.pl/judgments/428459) | Wyrok
 - 2019-07-03 | SO | [I ACa 351/19](https://www.saos.org.pl/judgments/447464) | Wyrok
@@ -17,6 +17,7 @@ Orzeczenia powołujące: *Ustawa z dnia 5 stycznia 2011 r. o kierujących pojazd
 - 2018-11-21 | SO | [I ACa 245/18](https://www.saos.org.pl/judgments/371340) | Wyrok
 - 2018-07-20 | SO | [I ACa 100/18](https://www.saos.org.pl/judgments/354891) | Wyrok
 - 2017-05-31 | SO | [VI ACa 627/16](https://www.saos.org.pl/judgments/324085) | Wyrok
+- 2026-11-09 | SO | [VI Ka 1184/25](https://www.saos.org.pl/judgments/555789) | Wyrok
 - 2018-11-20 | SO | [IV 1Ka 170/18](https://www.saos.org.pl/judgments/366189) | Wyrok
 - 2017-12-15 | SO | [II W 265/17](https://www.saos.org.pl/judgments/327211) | Wyrok
 - 2017-04-14 | SO | [IV W 383/16](https://www.saos.org.pl/judgments/283000) | Wyrok
@@ -42,8 +43,9 @@ Orzeczenia powołujące: *Ustawa z dnia 5 stycznia 2011 r. o kierujących pojazd
 - 2014-02-12 | TK | [K 23/10](https://www.saos.org.pl/judgments/160141) | Wyrok ★
 - 2022-06-22 | SO | [II AKa 497/21](https://www.saos.org.pl/judgments/471945) | Wyrok
 
-## art. 6 (12)
+## art. 6 (13)
 
+- 2025-02-28 | SO | [I ACa 720/24](https://www.saos.org.pl/judgments/552169) | Wyrok
 - 2019-07-03 | SO | [I ACa 351/19](https://www.saos.org.pl/judgments/447464) | Wyrok
 - 2017-08-09 | SO | [I ACa 200/17](https://www.saos.org.pl/judgments/304314) | Wyrok
 - 2016-06-29 | SO | [III AUa 890/15](https://www.saos.org.pl/judgments/251739) | Wyrok
@@ -145,6 +147,10 @@ Orzeczenia powołujące: *Ustawa z dnia 5 stycznia 2011 r. o kierujących pojazd
 
 - 2014-07-17 | TK | [K 59/13](https://www.saos.org.pl/judgments/206476) | Wyrok ★
 
+## art. 39 (1)
+
+- 2025-02-18 | SO | [VII W 439/24](https://www.saos.org.pl/judgments/550667) | Uzasadnienie
+
 ## art. 42 (1)
 
 - 2017-10-03 | SO | [XVII Ka 979/17](https://www.saos.org.pl/judgments/318046) | Wyrok
@@ -225,8 +231,9 @@ Orzeczenia powołujące: *Ustawa z dnia 5 stycznia 2011 r. o kierujących pojazd
 - 2024-12-06 | SO | [VI Ka 1107/24](https://www.saos.org.pl/judgments/517688) | Wyrok
 - 2021-10-07 | SO | [VI Ka 729/20](https://www.saos.org.pl/judgments/449572) | Uzasadnienie
 
-## art. 94 (11)
+## art. 94 (12)
 
+- 2026-11-09 | SO | [VI Ka 1184/25](https://www.saos.org.pl/judgments/555789) | Wyrok
 - 2024-12-06 | SO | [VI Ka 1107/24](https://www.saos.org.pl/judgments/517688) | Wyrok
 - 2024-05-20 | SO | [VI W 19/24](https://www.saos.org.pl/judgments/511673) | Wyrok
 - 2024-05-17 | SO | [VI Ka 260/24](https://www.saos.org.pl/judgments/511071) | Wyrok
@@ -239,8 +246,9 @@ Orzeczenia powołujące: *Ustawa z dnia 5 stycznia 2011 r. o kierujących pojazd
 - 2025-05-13 | SO | [II W 633/24](https://www.saos.org.pl/judgments/538948) | Uzasadnienie
 - 2021-10-07 | SO | [VI Ka 729/20](https://www.saos.org.pl/judgments/449572) | Uzasadnienie
 
-## art. 94 § 1 (11)
+## art. 94 § 1 (12)
 
+- 2026-11-09 | SO | [VI Ka 1184/25](https://www.saos.org.pl/judgments/555789) | Wyrok
 - 2024-12-06 | SO | [VI Ka 1107/24](https://www.saos.org.pl/judgments/517688) | Wyrok
 - 2024-05-20 | SO | [VI W 19/24](https://www.saos.org.pl/judgments/511673) | Wyrok
 - 2024-05-17 | SO | [VI Ka 260/24](https://www.saos.org.pl/judgments/511071) | Wyrok
@@ -336,12 +344,13 @@ Orzeczenia powołujące: *Ustawa z dnia 5 stycznia 2011 r. o kierujących pojazd
 - 2014-07-17 | TK | [K 59/13](https://www.saos.org.pl/judgments/206476) | Wyrok ★
 - 2014-02-26 | SN | [I KZP 29/13](https://www.saos.org.pl/judgments/104543) | Postanowienie
 
-## (ogólnie) (9)
+## (ogólnie) (10)
 
 - 2023-02-22 | SO | [I ACa 746/21](https://www.saos.org.pl/judgments/494530) | Wyrok
 - 2021-10-18 | SO | [III AUa 708/20](https://www.saos.org.pl/judgments/472011) | Wyrok
 - 2016-04-12 | SO | [I ACa 1827/15](https://www.saos.org.pl/judgments/227036) | Wyrok
 - 2014-09-10 | SO | [I ACa 788/14](https://www.saos.org.pl/judgments/72649) | Wyrok
+- 2026-07-22 | SO | [VI Ka 1483/25](https://www.saos.org.pl/judgments/549494) | Wyrok
 - 2017-02-03 | SO | [VII Ka 1016/16](https://www.saos.org.pl/judgments/273277) | Wyrok
 - 2015-10-01 | SO | [I C 1636/14](https://www.saos.org.pl/judgments/460327) | Wyrok
 - 2014-11-26 | SO | [II Ka 277/14](https://www.saos.org.pl/judgments/72682) | Wyrok

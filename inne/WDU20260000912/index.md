@@ -11,7 +11,9 @@ domain: null
 source: pdf
 ---
 
-# RZECZYPOSPOLITEJ POLSKIEJ Poz. 912
+# Ustawa z dnia 11 czerwca 2026 r. o związku metropolitalnym w województwie pomorskim
+
+*USTAWA z dnia 11 czerwca 2026 r.*
 
 | Pole | Wartość |
 |---|---|
@@ -22,12 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-06-11 |
 | Data wydania | 2026-07-07 |
-| Wejście w życie | 2026-07-31 |
-| Ostatnia zmiana | 2026-07-08 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000912) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/912/text.pdf) |
-
-USTAWA z dnia 11 czerwca 2026 r.
-o związku metropolitalnym w województwie pomorskim
 
 #### Rozdział 1 Przepisy ogólne
 
@@ -652,9 +650,9 @@ o związku metropolitalnym w województwie pomorskim
 
 1. Wysokość udziału związku metropolitalnego w podatku dochodowym od osób fizycznych, od dochodów podatników tego podatku zamieszkałych w gminach wchodzących w skład związku metropolitalnego, wynosi 0,49 %, a podatników tego podatku zamieszkałych w gminach niewchodzących w skład związku metropolitalnego położonych w granicach powiatów wchodzących w skład związku metropolitalnego wynosi 0,14 %.
 
-2. Kwotę rocznego dochodu związku metropolitalnego z tytułu udziału w podatku dochodowym od osób fizycznych, od dochodów podatników tego podatku, stanowi suma dochodu związku metropolitalnego z tytułu udziału w podatku dochodowym od osób fizycznych mieszkańców gmin wchodzących w skład związku metropolitalnego i dochodu związku metropolitalnego z tytułu udziału w podatku dochodowym od osób fizycznych mieszkańców gmin niewchodzących w skład związku metropolitalnego położonych w granicach powiatów wchodzących w skład związku metropolitalnego, ustalana według wzoru: 𝐷𝑧𝑚 = 𝐷𝑧𝑚(𝑔𝑚) + 𝐷𝑧𝑚(𝑝) , gdzie: 𝐷𝑧𝑚 – oznacza roczny dochód związku metropolitalnego z tytułu udziału w podatku dochodowym mieszkańców, 𝐷𝑧𝑚(𝑔𝑚) – oznacza dochód związku metropolitalnego z tytułu udziału w podatku dochodowym od osób fizycznych mieszkańców gmin wchodzących w skład związku metropolitalnego, 𝐷𝑧𝑚(𝑝) – oznacza dochód związku metropolitalnego z tytułu udziału w podatku dochodowym od osób fizycznych mieszkańców gmin niewchodzących w skład związku metropolitalnego położonych w granicach powiatów wchodzących w skład związku metropolitalnego.
+2. Kwotę rocznego dochodu związku metropolitalnego z tytułu udziału w podatku dochodowym od osób fizycznych, od dochodów podatników tego podatku, stanowi suma dochodu związku metropolitalnego z tytułu udziału w podatku dochodowym od osób fizycznych mieszkańców gmin wchodzących w skład związku metropolitalnego i dochodu związku metropolitalnego z tytułu udziału w podatku dochodowym od osób fizycznych mieszkańców gmin niewchodzących w skład związku metropolitalnego położonych w granicach powiatów wchodzących w skład związku metropolitalnego, ustalana według wzoru: 𝐷𝑧𝑚 = 𝐷𝑧𝑚(𝑔𝑚) + 𝐷𝑧𝑚(𝑝), gdzie: 𝐷𝑧𝑚 – oznacza roczny dochód związku metropolitalnego z tytułu udziału w podatku dochodowym mieszkańców, 𝐷𝑧𝑚(𝑔𝑚) – oznacza dochód związku metropolitalnego z tytułu udziału w podatku dochodowym od osób fizycznych mieszkańców gmin wchodzących w skład związku metropolitalnego, 𝐷𝑧𝑚(𝑝) – oznacza dochód związku metropolitalnego z tytułu udziału w podatku dochodowym od osób fizycznych mieszkańców gmin niewchodzących w skład związku metropolitalnego położonych w granicach powiatów wchodzących w skład związku metropolitalnego.
 
-3. Dochód związku metropolitalnego z tytułu udziału w podatku dochodowym od osób fizycznych mieszkańców gmin wchodzących w skład związku metropolitalnego ustala się, mnożąc zwaloryzowane zgodnie z art. 11 ust. 2 ustawy z dnia 1 października 2024 r. o dochodach jednostek samorządu terytorialnego (Dz. U. poz. 1572 i 1717, z 2025 r. poz. 1659 oraz z 2026 r. poz. 875) dochody podatników tego podatku zamieszkałych w gminach wchodzących w skład związku metropolitalnego przez 0,0049 według wzoru: 𝐷𝑧𝑚(𝑔𝑚) = 0,0049 × 𝐷𝑚𝑔 , gdzie: 𝐷𝑧𝑚(𝑔𝑚) – oznacza dochód związku metropolitalnego z tytułu udziału w podatku dochodowym od osób fizycznych mieszkańców gmin wchodzących w skład związku metropolitalnego, 𝐷𝑚𝑔 – oznacza dochody mieszkańców gmin wchodzących w skład związku metropolitalnego.
+3. Dochód związku metropolitalnego z tytułu udziału w podatku dochodowym od osób fizycznych mieszkańców gmin wchodzących w skład związku metropolitalnego ustala się, mnożąc zwaloryzowane zgodnie z art. 11 ust. 2 ustawy z dnia 1 października 2024 r. o dochodach jednostek samorządu terytorialnego (Dz. U. poz. 1572 i 1717, z 2025 r. poz. 1659 oraz z 2026 r. poz. 875) dochody podatników tego podatku zamieszkałych w gminach wchodzących w skład związku metropolitalnego przez 0,0049 według wzoru: 𝐷𝑧𝑚(𝑔𝑚) = 0,0049 × 𝐷𝑚𝑔, gdzie: 𝐷𝑧𝑚(𝑔𝑚) – oznacza dochód związku metropolitalnego z tytułu udziału w podatku dochodowym od osób fizycznych mieszkańców gmin wchodzących w skład związku metropolitalnego, 𝐷𝑚𝑔 – oznacza dochody mieszkańców gmin wchodzących w skład związku metropolitalnego.
 
 4. Dochód związku metropolitalnego z tytułu udziału w podatku dochodowym od osób fizycznych mieszkańców gmin niewchodzących w skład związku metropolitalnego położonych w granicach powiatów wchodzących w skład związku metropolitalnego ustala się, mnożąc zwaloryzowane zgodnie z art. 11 ust. 2 ustawy z dnia 1 października 2024 r. o dochodach jednostek samorządu terytorialnego dochody podatników tego podatku zamieszkałych w gminach niewchodzących w skład związku metropolitalnego położonych w granicach powiatów wchodzących w skład związku metropolitalnego przez 0,0014 według wzoru: 𝐷𝑧𝑚(𝑝) = 0,0014 × 𝐷𝑚𝑝, gdzie: 𝐷𝑧𝑚(𝑝) – oznacza dochód związku metropolitalnego z tytułu udziału w podatku dochodowym od osób fizycznych mieszkańców gmin niewchodzących w skład związku metropolitalnego położonych w granicach powiatów wchodzących w skład związku metropolitalnego, 𝐷𝑚𝑝 – oznacza dochody mieszkańców gmin niewchodzących w skład związku metropolitalnego położonych w granicach powiatów wchodzących w skład związku metropolitalnego.
 
@@ -788,7 +786,8 @@ o związku metropolitalnym w województwie pomorskim
 
 **Art. 77.** W ustawie z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, 1844 i 1846 oraz z 2026 r. poz. 426, 635 i 680) wprowadza się następujące zmiany:
 
-- **1)** w art. 53 w ust. 5 zdanie pierwsze otrzymuje brzmienie: „Kierownik jednostki obsługującej, o której mowa w art. 10b ust. 1 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. z 2026 r. poz. 662 i 912), art. 6b ust. 1 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym (Dz. U. z 2025 r. poz. 1684 oraz z 2026 r. poz. 252 i 912), art. 8d ust. 1 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa (Dz. U. z 2026 r. poz. 720), art. 16b ust. 1 ustawy z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim (Dz. U. z 2025 r. poz. 186 oraz z 2026 r. poz. 912) i art. 22 ust. 1 ustawy z dnia 11 czerwca 2026 r. o związku metropolitalnym w województwie pomorskim (Dz. U. poz. 912), jest odpowiedzialny za gospodarkę finansową oraz rachunkowość i sprawozdawczość jednostki obsługiwanej, o której mowa w art. 10a pkt 1 i 2 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym, art. 6a pkt 1 i 2 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym, art. 8c pkt 1 i 2 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa, art. 16a ustawy z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim i art. 21 ustawy z dnia 11 czerwca 2026 r. o związku metropolitalnym w województwie pomorskim, w zakresie obowiązków powierzonych uchwałą, o której mowa w art. 10b ust. 2 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym, art. 6b ust. 2 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym, art. 8d ust. 2 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa, art. 16b ust. 2 ustawy z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim i art. 22 ust. 2 ustawy z dnia 11 czerwca 2026 r. o związku metropolitalnym w województwie pomorskim, albo porozumieniem, o którym mowa w art. 10b ust. 3 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym, art. 6b ust. 3 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym i art. 8d ust. 3 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa.”;
+- **1)** w art. 53 w ust. 5 zdanie pierwsze otrzymuje brzmienie: „Kierownik jednostki obsługującej, o której mowa w art. 10b ust. 1 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. z 2026 r. poz. 662 i
+- **912)** , art. 6b ust. 1 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym (Dz. U. z 2025 r. poz. 1684 oraz z 2026 r. poz. 252 i 912), art. 8d ust. 1 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa (Dz. U. z 2026 r. poz. 720), art. 16b ust. 1 ustawy z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim (Dz. U. z 2025 r. poz. 186 oraz z 2026 r. poz. 912) i art. 22 ust. 1 ustawy z dnia 11 czerwca 2026 r. o związku metropolitalnym w województwie pomorskim (Dz. U. poz. 912), jest odpowiedzialny za gospodarkę finansową oraz rachunkowość i sprawozdawczość jednostki obsługiwanej, o której mowa w art. 10a pkt 1 i 2 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym, art. 6a pkt 1 i 2 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym, art. 8c pkt 1 i 2 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa, art. 16a ustawy z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim i art. 21 ustawy z dnia 11 czerwca 2026 r. o związku metropolitalnym w województwie pomorskim, w zakresie obowiązków powierzonych uchwałą, o której mowa w art. 10b ust. 2 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym, art. 6b ust. 2 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym, art. 8d ust. 2 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa, art. 16b ust. 2 ustawy z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim i art. 22 ust. 2 ustawy z dnia 11 czerwca 2026 r. o związku metropolitalnym w województwie pomorskim, albo porozumieniem, o którym mowa w art. 10b ust. 3 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym, art. 6b ust. 3 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym i art. 8d ust. 3 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa.”;
 - **2)** w art. 54 w ust. 2a po wyrazach „o samorządzie województwa” dodaje się przecinek i wyrazy „art. 16a ustawy z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim i art. 21 ustawy z dnia 11 czerwca 2026 r. o związku metropolitalnym w województwie pomorskim”.
 
 **Art. 78.** W ustawie z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym (Dz. U. z 2025 r. poz. 285, 1173 i 1843 oraz z 2026 r. poz. 475) w art. 4 w ust. 1 pkt 5a otrzymuje brzmienie: „5a) metropolitalne przewozy pasażerskie – przewóz osób w ramach publicznego transportu zbiorowego wykonywany w granicach związku metropolitalnego, a w przypadku linii komunikacyjnej w transporcie kolejowym – także przewóz do najbliższej stacji w gminie sąsiadującej ze związkiem metropolitalnym umożliwiający przesiadki w celu odbycia dalszej podróży lub techniczne odwrócenie biegu pociągu, oraz przewóz powrotny; inne przewozy niż gminne, powiatowe, powiatowo-gminne, wojewódzkie i międzywojewódzkie;”.
@@ -806,10 +805,10 @@ o związku metropolitalnym w województwie pomorskim
 
 **Art. 81.** W ustawie z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim (Dz. U. z 2025 r. poz. 186) wprowadza się następujące zmiany:
 
-- **1)** w art. 1:
+- **1)** w art. 1: Mieszkańcami związku metropolitalnego są mieszkańcy gmin wchodzących w skład tego związku.”;
     - **a)** ust. 2 otrzymuje brzmienie: „2. Związek metropolitalny jest zrzeszeniem gmin lub powiatów województwa śląskiego charakteryzujących się istnieniem silnych powiązań funkcjonalnych i zaawansowaniem procesów urbanizacyjnych, położonych na obszarze spójnym pod względem przestrzennym, który zamieszkuje co najmniej 1 000 000 mieszkańców.”,
     - **b)** po ust. 2 dodaje się ust. 2a w brzmieniu: „2a. Powiat może wchodzić w skład związku metropolitalnego pod warunkiem, że w skład tego związku wchodzi co najmniej jedna gmina położona na obszarze tego powiatu.”,
-    - **c)** dodaje się ust. 4 w brzmieniu: „4. Obszar związku metropolitalnego ustala się na podstawie granic administracyjnych gmin wchodzących w skład tego związku. Mieszkańcami związku metropolitalnego są mieszkańcy gmin wchodzących w skład tego związku.”;
+    - **c)** dodaje się ust. 4 w brzmieniu: „4. Obszar związku metropolitalnego ustala się na podstawie granic administracyjnych gmin wchodzących w skład tego związku.
 
 - **2)** w art. 3:
     - **a)** po ust. 1 dodaje się ust. 1a w brzmieniu: „1a. Statut związku metropolitalnego określa w szczególności:
@@ -817,8 +816,8 @@ o związku metropolitalnym w województwie pomorskim
 - **1)** zasady rozpatrywania przez zgromadzenie związku metropolitalnego, zwane dalej „zgromadzeniem”, wniosków gmin i powiatów o włączenie do związku metropolitalnego albo wyłączenie z tego związku oraz sposób dokonywania rozliczeń majątkowych w tych przypadkach;
 - **2)** organizację wewnętrzną związku metropolitalnego i tryb działania jego organów;
 - **3)** sposób i tryb udzielania przez delegatów zgromadzenia upoważnienia do udziału w sesji zgromadzenia w przypadku, o którym mowa w art. 21 ust. 4;
-- **4)** zasady i formy udziału mieszkańców związku metropolitalnego w działalności tego związku, w tym w konsultacjach społecznych.”, Po upływie tego terminu projekt uznaje się za zaopiniowany pozytywnie.”;
-    - **b)** po ust. 2 dodaje się ust. 2a w brzmieniu: „2a. Projekt statutu związku metropolitalnego i jego zmian podlega zaopiniowaniu przez zarząd województwa śląskiego. Zarząd województwa śląskiego wydaje opinię w terminie 2 miesięcy od dnia doręczenia projektu.
+- **4)** zasady i formy udziału mieszkańców związku metropolitalnego w działalności tego związku, w tym w konsultacjach społecznych.”,
+    - **b)** po ust. 2 dodaje się ust. 2a w brzmieniu: „2a. Projekt statutu związku metropolitalnego i jego zmian podlega zaopiniowaniu przez zarząd województwa śląskiego. Zarząd województwa śląskiego wydaje opinię w terminie 2 miesięcy od dnia doręczenia projektu. Po upływie tego terminu projekt uznaje się za zaopiniowany pozytywnie.”;
 
 - **3)** w art. 4:
     - **a)** w ust. 1 pkt 2 otrzymuje brzmienie: „2) włączyć do związku gminy lub powiaty lub wyłączyć je z niego oraz zmienić nazwę związku metropolitalnego i siedzibę jego władz”,
@@ -1029,10 +1028,11 @@ o związku metropolitalnym w województwie pomorskim
 **Art. 83.** W ustawie z dnia 16 maja 2019 r. o Funduszu rozwoju przewozów autobusowych o charakterze użyteczności publicznej (Dz. U. z 2026 r. poz. 756) wprowadza się następujące zmiany:
 
 - **1)** w art. 1 ust. 2 otrzymuje brzmienie: „2. Przepisów ustawy nie stosuje się do przewozów realizowanych w ramach komunikacji miejskiej, z wyjątkiem możliwości objęcia dopłatą ze środków Funduszu metropolitalnych przewozów pasażerskich na odcinkach linii komunikacyjnej realizowanych poza granicami miasta.”;
-- **2)** w art. 2:
-    - **a)** pkt 3 otrzymuje brzmienie: „3) organizator – organizatora publicznego transportu zbiorowego, o którym mowa w art. 7 ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym (Dz. U. z 2025 r. poz. 285, 1173 i 1843 oraz z 2026 r. poz. 475 i 912), z wyłączeniem ministra właściwego do spraw transportu;”,
-    - **b)** dotychczasową treść oznacza się jako ust. 1 i dodaje się ust. 2 w brzmieniu: „2. Ilekroć w ustawie jest mowa o związku powiatowo-gminnym, należy przez to rozumieć także związek metropolitalny, o którym mowa w ustawie z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim (Dz. U. z 2025 r. poz. 186 oraz z 2026 r. poz. 912) oraz w ustawie z dnia 11 czerwca 2026 r. o związku metropolitalnym w województwie pomorskim (Dz. U. poz. 912).”;
+- **2)** w art. 2: o publicznym transporcie zbiorowym (Dz. U. z 2025 r. poz. 285, 1173 i 1843 oraz z 2026 r. poz. 475 i 912), z wyłączeniem ministra właściwego do spraw transportu;”,
+    - **a)** pkt 3 otrzymuje brzmienie: „3) organizator – organizatora publicznego transportu zbiorowego, o którym mowa w art. 7 ustawy z dnia 16 grudnia 2010 r.
+    - **b)** dotychczasową treść oznacza się jako ust. 1 i dodaje się ust. 2 w brzmieniu: „2. Ilekroć w ustawie jest mowa o związku powiatowo-gminnym, należy przez to rozumieć także związek metropolitalny, o którym mowa w ustawie z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim (Dz. U. z 2025 r. poz. 186 oraz z 2026 r. poz.
 
+- **912)** oraz w ustawie z dnia 11 czerwca 2026 r. o związku metropolitalnym w województwie pomorskim (Dz. U. poz. 912).”;
 - **3)** w art. 10a po ust. 4 dodaje się ust. 4a w brzmieniu: „4a. Jeżeli gmina lub powiat wchodzące w skład związku metropolitalnego powierzyły w drodze porozumienia organizację transportu zbiorowego związkowi metropolitalnemu, związek metropolitalny składa wniosek, o którym mowa w ust. 1 pkt 4, dotyczący odpowiednio gminnych przewozów pasażerskich lub powiatowych przewozów pasażerskich do właściwego wojewody.”;
 - **4)** w art. 11a po ust. 1 dodaje się ust. 1a w brzmieniu: „1a. W przypadku wniosku dotyczącego metropolitalnych przewozów pasażerskich kryteria stosuje się w odniesieniu do części linii komunikacyjnej, która może podlegać dopłacie.”.
 
@@ -1043,22 +1043,19 @@ o związku metropolitalnym w województwie pomorskim
 2. Do programu usług społecznych przyjmowanego przez zgromadzenie związku metropolitalnego odpowiednio stosuje się art. 4–7.”;
 
 - **2)** w art. 8 w ust. 1 dodaje się zdanie drugie w brzmieniu: „Gmina wchodząca w skład związku metropolitalnego może powierzyć utworzenie i prowadzenie centrum związkowi metropolitalnemu.”;
-- **3)** w art. 9:
+- **3)** w art. 9: poz. 912) albo w art. 48 ustawy z dnia 11 czerwca 2026 r. o związku metropolitalnym w województwie pomorskim (Dz. U. poz. 912), albo przez utworzenie nowej jednostki organizacyjnej.”;
     - **a)** w ust. 1 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu: „3) gminy lub gmin, które powierzyły utworzenie i prowadzenie centrum związkowi metropolitalnemu.”,
-    - **b)** w ust. 2 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu: „3) pkt 3 – centrum tworzy się w trybie, o którym mowa w art. 13 ustawy z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim (Dz. U. z 2025 r. poz. 186 oraz z 2026 r. poz. 912) albo w art. 48 ustawy z dnia 11 czerwca 2026 r. o związku metropolitalnym w województwie pomorskim (Dz. U. poz. 912), albo przez utworzenie nowej jednostki organizacyjnej.”;
+    - **b)** w ust. 2 w pkt 2 kropkę zastępuje się średnikiem i dodaje się pkt 3 w brzmieniu: „3) pkt 3 – centrum tworzy się w trybie, o którym mowa w art. 13 ustawy z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim (Dz. U. z 2025 r. poz. 186 oraz z 2026 r.
 
-- **4)** w art. 10 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu:
-
-  > „4) ust. 1 pkt 3 – jest zawarcie porozumienia, na podstawie którego gmina lub gminy wchodzące w skład związku metropolitalnego powierzają temu związkowi prowadzenie wybranych usług społecznych z co najmniej trzech zakresów, o których mowa w art. 2 ust. 1.  
-  > Art. 11 stosuje się odpowiednio.”;  
+- **4)** w art. 10 w pkt 3 kropkę zastępuje się średnikiem i dodaje się pkt 4 w brzmieniu: „4) ust. 1 pkt 3 – jest zawarcie porozumienia, na podstawie którego gmina lub gminy wchodzące w skład związku metropolitalnego powierzają temu związkowi prowadzenie wybranych usług społecznych z co najmniej trzech zakresów, o których mowa w art. 2 ust. 1. Art. 11 stosuje się odpowiednio.”;
 - **5)** art. 15 i art. 16 otrzymują brzmienie: „Art. 15. Centrum, o którym mowa w art. 9 ust. 1 pkt 2 i 3, może realizować usługi społeczne na rzecz gminy innej niż będąca stroną porozumienia, o którym mowa w art. 10 pkt 2 i 3, po uprzednim zawarciu przez tę gminę porozumienia z gminą, która utworzyła centrum, lub ze związkiem metropolitalnym. Do porozumienia, o którym mowa w zdaniu pierwszym, art. 11 stosuje się odpowiednio.
 
 **Art. 16.** Centrum, o którym mowa w art. 9 ust. 1 pkt 2 i 3, może realizować wyłącznie usługi społeczne i działania związane z realizacją tych usług oraz działania wspierające.”;
 
 - **6)** art. 18 otrzymuje brzmienie: „Art. 18. Dyrektor centrum przedstawia corocznie radzie gminy, która utworzyła centrum, a w przypadku, o którym mowa w art. 8 ust. 1 zdanie 2, zgromadzeniu związku metropolitalnego sprawozdanie z działalności centrum za poprzedni rok kalendarzowy oraz przedstawia wnioski wynikające z rozeznania potrzeb i potencjału wspólnoty samorządowej w zakresie usług społecznych. W przypadku centrum, o którym mowa w art. 9 ust. 1 pkt 2 i 3, dokumenty, o których mowa w zdaniu pierwszym, przedstawia się w odniesieniu do każdej z gmin, która zawarła porozumienie, o którym mowa w art. 10 pkt 2 i 4, lub porozumienie, o którym mowa w art. 15.”;
 - **7)** w art. 20 w ust. 4 po wyrazach „pkt 2” dodaje się wyrazy „i 3”;
-- **8)** w art. 21:
-    - **a)** w ust. 4 wyrazy „art. 9 ust. 1 pkt 2” zastępuje się wyrazami „art. 9 ust. 1 pkt 2 i 3” oraz wyrazy „art. 10 pkt 2” zastępuje się wyrazami „art. 10 pkt 2 i 4”,
+- **8)** w art. 21: 9 ust. 1 pkt 2 i 3” oraz wyrazy „art. 10 pkt 2” zastępuje się wyrazami „art. 10 pkt 2 i 4”,
+    - **a)** w ust. 4 wyrazy „art. 9 ust. 1 pkt 2” zastępuje się wyrazami „art.
     - **b)** w ust. 5 w zdaniu pierwszym po wyrazach „radzie gminy” dodaje się przecinek i wyrazy „a w przypadku, o którym mowa w art. 8 ust. 1 zdanie drugie, przewodniczącemu zarządu związku metropolitalnego oraz zgromadzeniu związku metropolitalnego”;
 
 - **9)** w art. 25 w ust. 1 dodaje się zdanie drugie w brzmieniu: „W przypadku, o którym mowa w art. 8 ust. 1 zdanie drugie, dyrektor centrum jest powoływany i odwoływany przez zarząd związku metropolitalnego.”;
@@ -1070,7 +1067,7 @@ o związku metropolitalnym w województwie pomorskim
 
 **Art. 85.** W ustawie z dnia 24 lutego 2022 r. o ochronie dziedzictwa narodowego związanego z nazwami obiektów przestrzeni publicznej oraz pomnikami (Dz. U. poz. 857) w art. 5 ust. 2 otrzymuje brzmienie: „2. Przepisy art. 91 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. z 2026 r. poz. 662 i 912), art. 79 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym (Dz. U. z 2025 r. poz. 1684 oraz z 2026 r. poz. 252 i 912) oraz art. 82 ustawy z dnia 5 czerwca 1998 r. o samorządzie województwa (Dz. U. z 2026 r. poz. 720) stosuje się odpowiednio.”.
 
-**Art. 86.** W ustawie z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021–2027 (Dz. U. z 2025 r. poz. 1733 i 1844) w art. 34 ust. 5 otrzymuje brzmienie: „5. ZIT są zarządzane przez związek ZIT utworzony w jednej z form współpracy jednostek samorządu terytorialnego, o których mowa w art. 64, art. 74 i art. 84 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. z 2026 r. poz. 662 i 912), albo w ustawie z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim (Dz. U. z 2025 r. poz. 186 oraz z 2026 r. poz. 912), albo w ustawie z dnia 11 czerwca 2026 r. o związku metropolitalnym w województwie pomorskim (Dz. U. poz. 912), a w przypadku udziału w związku ZIT powiatu stosuje się również przepisy art. 5 ust. 2, art. 72a, art. 73 i art. 75 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym (Dz. U. z 2025 r. poz. 1684 oraz z 2026 r. poz. 252 i 912).”.
+**Art. 86.** W ustawie z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021– 2027 (Dz. U. z 2025 r. poz. 1733 i 1844) w art. 34 ust. 5 otrzymuje brzmienie: „5. ZIT są zarządzane przez związek ZIT utworzony w jednej z form współpracy jednostek samorządu terytorialnego, o których mowa w art. 64, art. 74 i art. 84 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. z 2026 r. poz. 662 i 912), albo w ustawie z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim (Dz. U. z 2025 r. poz. 186 oraz z 2026 r. poz. 912), albo w ustawie z dnia 11 czerwca 2026 r. o związku metropolitalnym w województwie pomorskim (Dz. U. poz. 912), a w przypadku udziału w związku ZIT powiatu stosuje się również przepisy art. 5 ust. 2, art. 72a, art. 73 i art. 75 ustawy z dnia 5 czerwca 1998 r. o samorządzie powiatowym (Dz. U. z 2025 r. poz. 1684 oraz z 2026 r. poz. 252 i 912).”.
 
 #### Rozdział 9 Przepisy przejściowe, dostosowujące i końcowe
 

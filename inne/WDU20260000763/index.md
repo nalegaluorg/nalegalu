@@ -22,8 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-06-11 |
 | Data wydania | 2026-06-12 |
-| Wejście w życie | 2026-06-12 |
-| Ostatnia zmiana | 2026-06-15 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000763) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/763/text.pdf) |
 
 1) PP (pole nr 1 i 2) – dwuliterowy kod umożliwiający identyfikację państwa członkowskiego Unii Europejskiej przesyłającego dane, dla Rzeczypospolitej Polskiej kod ma wartość „PL”;

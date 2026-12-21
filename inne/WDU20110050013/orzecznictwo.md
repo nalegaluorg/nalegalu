@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym*
 
-Łącznie: **29** orzeczeń
-(pominięto 70 orzeczeń sądów rejonowych)
+Łącznie: **30** orzeczeń
+(pominięto 71 orzeczeń sądów rejonowych)
 
 ## art. 1 (1)
 
@@ -73,6 +73,10 @@ Orzeczenia powołujące: *Ustawa z dnia 16 grudnia 2010 r. o publicznym transpor
 - 2015-02-16 | KIO | [KIO 229/15](https://www.saos.org.pl/judgments/162095) | Wyrok
 - 2014-07-22 | KIO | [KIO 1402/14](https://www.saos.org.pl/judgments/160990) | Wyrok
 - 2013-11-21 | KIO | [KIO 2591/13](https://www.saos.org.pl/judgments/123799) | Wyrok
+
+## art. 49 (1)
+
+- 2026-01-08 | SO | [II K 240/25](https://www.saos.org.pl/judgments/549218) | Uzasadnienie
 
 ## art. 50 (1)
 

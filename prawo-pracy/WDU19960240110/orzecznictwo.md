@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 2 lutego 1996 r. o zmianie ustawy - Kodeks pracy oraz o zmianie niektórych ustaw.*
 
 Łącznie: **96** orzeczeń
-(pominięto 38 orzeczeń sądów rejonowych)
+(pominięto 39 orzeczeń sądów rejonowych)
 
 ## art. 1 (14)
 

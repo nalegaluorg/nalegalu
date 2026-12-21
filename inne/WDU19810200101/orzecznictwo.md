@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 31 lipca 1981 r. o wynagrodzeniu osób zajmujących kierownicze stanowiska państwowe.*
 
 Łącznie: **153** orzeczeń
-(pominięto 33 orzeczeń sądów rejonowych)
+(pominięto 38 orzeczeń sądów rejonowych)
 
 ## art. 2 (13)
 

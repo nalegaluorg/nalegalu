@@ -214,9 +214,7 @@ source: pdf
 
 - **943)** w art. 9 w ust. 1 w zdaniu drugim wyrazy „niezbędnych Sądowi Lustracyjnemu w postępowaniu lustracyjnym” zastępuje się wyrazami „ , które Sąd Apelacyjny w Warszawie lub Rzecznik Interesu Publicznego uznają za niezbędne w związku z wykonywaniem ich zadań, określonych w ustawie z dnia 11 kwietnia 1997 r. o ujawnieniu pracy lub służby w organach bezpieczeństwa państwa lub współpracy z nimi w latach 1944-1990 osób pełniących funkcje publiczne (Dz.U. Nr 70, poz. 443 i z 1998 r. Nr 131, poz. 860)”.
 
-**Art. 5.** Osoba, o której mowa w art. 40 ust. 1 ustawy z dnia 11 kwietnia 1997 r. o ujawnieniu pracy lub służby w organach bezpieczeństwa państwa lub współpracy z nimi w latach 1944 – 1990 osób pełniących funkcje publiczne (Dz.U. Nr 70, poz.
-
-- **443)** , składa do Sądu Apelacyjnego w Warszawie oświadczenie, o którym mowa w art. 6 ust. 1 powołanej ustawy, w terminie 14 dni od dnia wejścia w życie niniejszej ustawy.
+**Art. 5.** Osoba, o której mowa w art. 40 ust. 1 ustawy z dnia 11 kwietnia 1997 r. o ujawnieniu pracy lub służby w organach bezpieczeństwa państwa lub współpracy z nimi w latach 1944 – 1990 osób pełniących funkcje publiczne (Dz.U. Nr 70, poz. 443), składa do Sądu Apelacyjnego w Warszawie oświadczenie, o którym mowa w art. 6 ust. 1 powołanej ustawy, w terminie 14 dni od dnia wejścia w życie niniejszej ustawy.
 
 **Art. 6.**
 

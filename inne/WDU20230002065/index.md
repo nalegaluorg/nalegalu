@@ -8,7 +8,7 @@ pos: 2065
 act_type: Rozporządzenie
 status: obowiązujący
 domain: null
-source: "isap-pdf"
+source: pdf
 ---
 
 # DZIENNIK USTAW RZECZYPOSPOLITEJ  POLSKIEJ Warszawa, dnia 29 września 2023 r.
@@ -26,7 +26,8 @@ source: "isap-pdf"
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230002065) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/2065/text.pdf) |
 
 Poz. 2065 2065 ROZPORZĄDZENIE MINISTRA FINANSÓW1) z dnia 27 września 2023 r.
-w sprawie sprawozdania finansowego komitetu wyborczego Na podstawie art. 142 § 7 ustawy z dnia 5 stycznia 2011 r. – Kodeks wyborczy (Dz. U. z 2022 r. poz. 1277 i 2418 oraz z 2023 r. poz. 497) zarządza się, co następuje: § 1. Rozporządzenie określa:
+w sprawie sprawozdania finansowego komitetu wyborczego Na podstawie art. 142 § 7 ustawy z dnia 5 stycznia 2011 r. – Kodeks wyborczy (Dz. U. z 2022 r. poz. 1277 i 2418 oraz z 2023 r. poz. 497) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
 1) zakres danych zawartych w sprawozdaniu finansowym o przychodach, wydatkach i zobowiązaniach finansowych komitetu wyborczego, zwanym dalej „sprawozdaniem”;
 2) wzór sprawozdania i sposób prezentacji danych zawartych w sprawozdaniu;
 3) wykaz rodzajów dokumentów, jakie należy załączyć do sprawozdania;

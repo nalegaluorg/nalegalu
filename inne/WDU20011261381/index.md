@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2001-09-06 |
 | Data wydania | 2001-10-31 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-11-27 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20011261381) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2001/1381/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -2238,6 +2238,18 @@ source: pdf
 
 17. Do postępowania prowadzonego w zakresie wydania sprzeciwu, o którym mowa w ust. 3, nie stosuje się art. 10, przepisów działu II rozdział 2 i 5 oraz art. 98 Kodeksu postępowania administracyjnego.
 
+**Art. 37ava.**
+
+1. Przepisu art. 37av ust. 1 pkt 2 nie stosuje się do przedsiębiorcy będącego podmiotem prowadzącym aptekę ogólnodostępną – w przypadku realizacji zapotrzebowania wystawionego na podstawie art. 70 ust. 4 ustawy z dnia 5 sierpnia 2015 r. o pracy na morzu (Dz. U. z 2026 r. poz. 102 i 1079).
+
+2. Armator w rozumieniu art. 7 ustawy z dnia 18 września 2001 r. – Kodeks morski (Dz. U. z 2023 r. poz. 1309 oraz z 2026 r. poz. 1004) lub armator w rozumieniu art. 2 pkt 1 ustawy z dnia 5 sierpnia 2015 r. o pracy na morzu zgłasza Głównemu Inspektorowi Farmaceutycznemu zamiar wywozu poza terytorium Rzeczypospolitej Polskiej produktów leczniczych lub wyrobów medycznych, zawartych w wykazie, o którym mowa w art. 37av ust. 14, przed przedstawieniem zapotrzebowania do realizacji w aptece ogólnodostępnej. Zgłoszenie zawiera informacje, o których mowa w art. 70 ust. 9 pkt 2–8 i 10 ustawy z dnia 5 sierpnia 2015 r. o pracy na morzu.
+
+3. Główny Inspektor Farmaceutyczny może wnieść, w drodze decyzji, sprzeciw wobec zgłoszenia, o którym mowa w ust. 2, w terminie 7 dni od dnia jego otrzymania. Decyzja w sprawie wniesienia sprzeciwu podlega natychmiastowemu wykonaniu.
+
+4. W przypadku braku wniesienia sprzeciwu Główny Inspektor Farmaceutyczny wydaje postanowienie o niewniesieniu sprzeciwu, które podlega publikacji w Biuletynie Informacji Publicznej Głównego Inspektora Farmaceutycznego. Z chwilą publikacji tego postanowienia uznaje się je za skutecznie doręczone. Postanowienie to jest ważne przez 30 dni od dnia jego publikacji i umożliwia realizację zapotrzebowania, którego ono dotyczy.
+
+5. Od sprzeciwu, o którym mowa w ust. 3, wniosek o ponowne rozpatrzenie sprawy nie przysługuje.
+
 **Art. 37aw.** Czynność prawna polegająca na zbyciu produktów leczniczych, środków spożywczych specjalnego przeznaczenia żywieniowego lub wyrobów medycznych, określonych w obwieszczeniu, o którym mowa w art. 37av ust. 14:
 
 - **1)** bez uprzedniego zgłoszenia Głównemu Inspektorowi Farmaceutycznemu,
@@ -3407,7 +3419,7 @@ source: pdf
 - **2)** przyjmowanie i wydawanie, w tym przywóz z zagranicy i wywóz za granicę produktów leczniczych i wyrobów medycznych przeznaczonych na pomoc humanitarną, z wyłączeniem środków odurzających i substancji psychotropowych oraz zawierających prekursory kategorii 1, jeżeli odbiorca wyrazi zgodę na ich przyjęcie – pod warunkiem że produkty te będą spełniać wymagania określone odrębnymi przepisami;
 - **3)** przyjmowanie, przechowywanie i wydawanie przez stacje sanitarno-epidemiologiczne szczepionek zakupionych w ramach Programu Szczepień Ochronnych;
 - **4)** sprzedaż przez naczelników urzędów skarbowych towarów w przypadkach, o których mowa w art. 37azd ust. 1 pkt 1;
-- **5)** przyjmowanie, przechowywanie i wydawanie produktów leczniczych i wyrobów medycznych przez jednostki organizacyjne podległe Ministrowi Obrony Narodowej, Szefowi Służby Kontrwywiadu Wojskowego lub Szefowi Służby Wywiadu Wojskowego.
+- **5)** przyjmowanie, przechowywanie i wydawanie produktów leczniczych i wyrobów medycznych przez jednostki organizacyjne podległe Ministrowi Obrony Narodowej, Szefowi Służby Kontrwywiadu Wojskowego lub Szefowi Służby Wywiadu Wojskowego, a także przez jednostki organizacyjne Państwowej Straży Pożarnej oraz Służby Ochrony Państwa.
 
 9. Minister właściwy do spraw zdrowia określa, w drodze rozporządzenia, wymagania, jakie powinny spełniać produkty lecznicze będące przedmiotem pomocy humanitarnej, oraz szczegółowe procedury postępowania dotyczące przyjmowania i wydawania produktów leczniczych przeznaczonych na pomoc humanitarną.
 
@@ -4261,13 +4273,28 @@ source: pdf
 
 **Art. 94a.**
 
-1. Zabroniona jest reklama aptek i punktów aptecznych oraz ich działalności. Nie stanowi reklamy informacja o lokalizacji i godzinach pracy apteki lub punktu aptecznego.
+1. Reklamą apteki lub punktu aptecznego jest działalność polegająca na zachęcaniu do skorzystania z oferty apteki lub punktu aptecznego, mająca na celu zwiększenie sprzedaży asortymentu dostępnego w aptece lub punkcie aptecznym, świadczonych w nich usług lub realizowanych w nich świadczeń lub programów wynikających z powszechnie obowiązujących przepisów prawa.
 
-1a. Zabroniona jest reklama placówek obrotu pozaaptecznego i ich działalności odnosząca się do produktów leczniczych lub wyrobów medycznych.
+1a. Zabroniona jest reklama placówek obrotu pozaaptecznego i ich działalności odnosząca się do produktów leczniczych.
+
+1b. Reklama, o której mowa w ust. 1, nie może:
+
+- **1)** polegać na oferowaniu w sposób pośredni lub bezpośredni jakiejkolwiek korzyści w zamian za nabycie asortymentu dostępnego w aptece lub punkcie aptecznym lub w zamian za skorzystanie ze świadczonych w nich usług, realizowanych w nich świadczeń lub programów wynikających z powszechnie obowiązujących przepisów prawa lub w zamian za przedstawienie dowodu skorzystania z tej oferty;
+- **2)** stanowić reklamy porównawczej w rozumieniu art. 16 ust. 3 ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji (Dz. U. z 2026 r. poz. 85);
+- **3)** być kierowana do osób, które nie ukończyły 18. roku życia, zawierać żadnego elementu, który jest do nich kierowany, ani posługiwać się ich wizerunkiem lub głosem;
+- **4)** wykorzystywać wizerunku lub głosu osób znanych publicznie, osób posiadających wykształcenie medyczne lub sugerujących posiadanie takiego wykształcenia ani polegać na odwoływaniu się do zaleceń tych osób;
+- **5)** wykorzystywać wizerunku lub głosu osób posiadających wykształcenie farmaceutyczne lub sugerujących posiadanie takiego wykształcenia ani polegać na odwoływaniu się do zaleceń tych osób w sposób naruszający zasady wykonywania zawodu farmaceuty, dotyczące w szczególności niezależności, godności i prestiżu zawodu farmaceuty, tajemnicy zawodowej i rzetelności wobec pacjentów i innych przedstawicieli zawodu farmaceuty;
+- **6)** zawierać treści sugerujących, że w przypadku braku skorzystania z oferty nastąpi pogorszenie lub brak poprawy stanu zdrowia;
+- **7)** być reklamą, o której mowa w art. 16 ust. 1 pkt 1–3 ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji;
+- **8)** być łączona, w ramach przekazu, z informacjami o produktach, usługach lub działalności, które nie są związane z przedmiotem działalności apteki lub punktu aptecznego.
+
+1c. Działania lub czynności określone w ust. 1b stanowią niedozwoloną formę reklamy, o której mowa w ust. 1, niezależnie od tego, czy jest prowadzona, finansowana lub organizowana przez podmiot prowadzący aptekę lub punkt apteczny czy przez podmiot trzeci.
+
+1d. Przez wizerunek lub głos, o którym mowa w ust. 1b pkt 3–5, należy rozumieć wizerunek lub głos faktycznej osoby lub wygenerowane cyfrowo.
 
 2. Wojewódzki inspektor farmaceutyczny sprawuje nadzór nad przestrzeganiem przepisów ustawy w zakresie działalności reklamowej aptek, punktów aptecznych i placówek obrotu pozaaptecznego.
 
-3. W razie stwierdzenia naruszenia przepisu ust. 1 lub 1a wojewódzki inspektor farmaceutyczny nakazuje, w drodze decyzji, zaprzestanie prowadzenia takiej reklamy.
+3. W przypadku stwierdzenia naruszenia przepisów ust. 1a lub 1b wojewódzki inspektor farmaceutyczny nakazuje, w drodze decyzji, zaprzestanie prowadzenia, finansowania lub organizowania reklamy naruszającej te przepisy, a ponadto może nakazać publikację całości lub części decyzji w miejscach jej rozpowszechniania, publikację sprostowania reklamy lub usunięcie stwierdzonych naruszeń.
 
 4. Decyzji, o której mowa w ust. 3, nadaje się rygor natychmiastowej wykonalności.
 
@@ -4358,7 +4385,7 @@ source: pdf
 
 **Art. 96.**
 
-1. Produkty lecznicze, środki spożywcze specjalnego przeznaczenia żywieniowego i wyroby medyczne są wydawane z apteki ogólnodostępnej przez farmaceutę lub technika farmaceutycznego w ramach jego uprawnień zawodowych na podstawie recepty, bez recepty, na podstawie zapotrzebowania podmiotu wykonującego działalność leczniczą, zwanego dalej „zapotrzebowaniem”. W przypadku recepty w postaci elektronicznej, produkty lecznicze, środki spożywcze specjalnego przeznaczenia żywieniowego i wyroby medyczne są wydawane po:
+1. Produkty lecznicze, środki spożywcze specjalnego przeznaczenia żywieniowego i wyroby medyczne są wydawane z apteki ogólnodostępnej przez farmaceutę lub technika farmaceutycznego w ramach jego uprawnień zawodowych na podstawie recepty, bez recepty, na podstawie zapotrzebowania podmiotu wykonującego działalność leczniczą, zwanego dalej „zapotrzebowaniem”, albo zapotrzebowania, o którym mowa w art. 70 ust. 4 ustawy z dnia 5 sierpnia 2015 r. o pracy na morzu, zwanego dalej „zapotrzebowaniem armatora”, albo zapotrzebowania, o którym mowa w przepisach wydanych na podstawie art. 42 ust. 4 ustawy z dnia 29 lipca 2005 r. o przeciwdziałaniu narkomanii. W przypadku recepty w postaci elektronicznej, produkty lecznicze, środki spożywcze specjalnego przeznaczenia żywieniowego i wyroby medyczne są wydawane po:
 
 - **1)** udostępnieniu klucza dostępu do recepty lub pakietu recept, o którym mowa w art. 96b ust. 1 pkt 1, albo
 - **2)** udostępnieniu kodu dostępu, o którym mowa w art. 96b ust. 1 pkt 2, oraz numeru PESEL, albo
@@ -4402,7 +4429,11 @@ source: pdf
 
 2d. Podmiot wykonujący działalność leczniczą prowadzi ewidencję zapotrzebowań. Zapotrzebowania przechowuje się przez okres 5 lat, licząc od dnia 1 stycznia roku następującego po roku, w którym zapotrzebowanie zostało wystawione.
 
-2e. Podmiot wykonujący działalność leczniczą umożliwia wgląd do ewidencji zapotrzebowań organom Państwowej Inspekcji Farmaceutycznej oraz, na ich żądanie, przekazuje ich kopie.
+2e. Podmiot wykonujący działalność leczniczą umożliwia wgląd do ewidencji zapotrzebowań organom Państwowej Inspekcji Farmaceutycznej oraz, na ich żądanie, przekazuje ich kopie. 2ea. Zapotrzebowanie armatora jest realizowane:
+
+- **1)** niepóźniej niż w terminie 14 dni od daty jego wystawienia;
+- **2)** w dniu przedstawienia go do realizacji albo w innym terminie uzgodnionym przez farmaceutę lub technika farmaceutycznego w ramach jego uprawnień zawodowych z podmiotem przedstawiającym to zapotrzebowanie do realizacji;
+- **3)** za pełną odpłatnością. 2eb. Zapotrzebowanie armatora, którym objęto produkty lecznicze lub wyroby medyczne zawarte w wykazie, o którym mowa w art. 37av ust. 14, jest realizowane po potwierdzeniu przez farmaceutę lub technika farmaceutycznego w ramach jego uprawnień zawodowych, że w zakresie produktów leczniczych lub wyrobów medycznych określonych w tym zapotrzebowaniu opublikowano postanowienie, o którym mowa w art. 37ava ust. 4. 2ec. Zapotrzebowanie armatora, o którym mowa w ust. 2eb, wraz z informacją o adresie Biuletynu Informacji Publicznej Głównego Inspektora Farmaceutycznego, w którym opublikowano postanowienie, o którym mowa w art. 37ava ust. 4, przechowuje się w aptece ogólnodostępnej, w której zostało ono zrealizowane, przez okres 5 lat, licząc od końca roku kalendarzowego, w którym nastąpiła jego realizacja.
 
 2f. Produkty lecznicze, środki spożywcze specjalnego przeznaczenia żywieniowego i wyroby medyczne są wydawane z apteki zakładowej lub działu farmacji szpitalnej w podmiotach leczniczych utworzonych przez Ministra Obrony Narodowej albo Ministra Sprawiedliwości na podstawie wystawionego przez te podmioty zapotrzebowania:
 
@@ -4957,7 +4988,10 @@ source: pdf
 - **8)** apteka prowadzi sprzedaż wysyłkową produktów leczniczych wydawanych z przepisu lekarza lub stosowanych wyłącznie w lecznictwie zamkniętym;
 - **9)** apteka w sposób uporczywy narusza przepisy art. 95 ust. 1b lub 1c lub art. 95a;
 - **10)** podmiot prowadzący aptekę nie wykonuje obowiązku, o którym mowa w art. 35 ust. 2 ustawy z dnia 10 grudnia 2020 r. o zawodzie farmaceuty;
-- **11)** apteka zbywa produkty lecznicze, środki spożywcze specjalnego przeznaczenia żywieniowego lub wyroby medyczne niezgodnie z art. 37azg ust. 2.
+- **11)** apteka zbywa produkty lecznicze, środki spożywcze specjalnego przeznaczenia żywieniowego lub wyroby medyczne niezgodnie z art. 37azg ust. 2;
+- **12)** apteka zrealizowała zapotrzebowanie armatora:
+    - **a)** bez dokonania potwierdzenia, o którym mowa w art. 96 ust. 2eb, lub
+    - **b)** którym objęto produkty lecznicze lub wyroby medyczne zawarte w wykazie, o którym mowa w art. 37av ust. 14, w przypadku braku opublikowania postanowienia, o którym mowa w art. 37ava ust. 4.
 
 2a. Wojewódzki inspektor farmaceutyczny cofa zezwolenie na prowadzenie apteki ogólnodostępnej podmiotowi, nad którym nastąpiło przejęcie kontroli wbrew zakazowi, o którym mowa w art. 99 ust. 3aa. Wojewódzki inspektor farmaceutyczny cofa zezwolenia w liczbie niezbędnej do przywrócenia stanu zgodnego z prawem, począwszy od zezwoleń wydanych najpóźniej, chyba że uzna, iż szczególnie ważny interes pacjentów korzystających z usług poszczególnych aptek przemawia za cofnięciem innych zezwoleń.
 
@@ -5113,7 +5147,8 @@ source: pdf
 - **6)** (uchylony)
 - **7)** reklamy:
     - **a)** produktów leczniczych,
-    - **b)** działalności aptek i punktów aptecznych;
+    - **b)** działalności aptek i punktów aptecznych,
+    - **c)** placówek obrotu pozaaptecznego i ich działalności;
 
 - **8)** sprzeciwu, o którym mowa w art. 37av ust. 3.
 
@@ -5875,9 +5910,11 @@ source: pdf
 
 **Art. 129b.**
 
-1. Karze pieniężnej w wysokości do 50 000 złotych podlega ten kto wbrew przepisom art. 94a prowadzi reklamę apteki, punktu aptecznego, placówki obrotu pozaaptecznego oraz ich działalności.
+1. Kto prowadzi, finansuje lub organizuje reklamę z naruszeniem art. 94a ust. 1a lub 1b, podlega karze pieniężnej w wysokości do 1 000 000 zł 1a. Kto nie wykonuje nałożonego na niego decyzją wydaną na podstawie art. 94a ust. 3 nakazu zaprzestania prowadzenia, finansowania lub organizowania reklamy albo po jej wykonaniu ponownie prowadzi, finansuje lub organizuje reklamę objętą tą decyzją, podlega karze pieniężnej w wysokości do 1 000 000 zł.
 
-2. Karę pieniężną, określoną w ust. 1, nakłada Wojewódzki Inspektor Farmaceutyczny w drodze decyzji. Przy ustalaniu wysokości kary uwzględnia się w szczególności okres, stopień oraz okoliczności naruszenia przepisów ustawy, a także uprzednie naruszenie przepisów.
+1b. Jeżeli prowadzenie, finansowanie lub organizowanie reklamy z naruszeniem art. 94a ust. 1b dotyczy więcej niż jednej apteki lub jednego punktu aptecznego, karę pieniężną, o której mowa w ust. 1, nakłada się odrębnie w odniesieniu do reklamy każdej apteki i każdego punktu aptecznego, których dotyczy naruszenie.
+
+2. Karę pieniężną, określoną w ust. 1 i 1a, nakłada wojewódzki inspektor farmaceutyczny w drodze decyzji. Przy ustalaniu wysokości kary uwzględnia się okres, stopień oraz okoliczności naruszenia przepisów ustawy, uprzednie naruszenie przepisów ustawy, a także możliwości finansowe podmiotu podlegającego tej karze.
 
 3. Wojewódzki inspektor farmaceutyczny jest wierzycielem w rozumieniu przepisów o postępowaniu egzekucyjnym w administracji.
 

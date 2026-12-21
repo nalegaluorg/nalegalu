@@ -146,9 +146,7 @@ source: pdf
 - **3)** otwierania rachunków lub zarządzania nimi;
 - **4)** organizacji wpłat i dopłat na kapitał zakładowy i akcyjny, organizacji wkładu do tworzenia lub prowadzenia działalności spółek lub zarządzania nimi;
 - **5)** tworzenia, działalności przedsiębiorców w innej formie organizacyjnej, a także zarządzania nimi.”,
-    - **g)** ust. 4 otrzymuje brzmienie: „4. Rejestr transakcji, o których mowa w ust. 1 i 3, jest przechowywany przez okres 5 lat, licząc od pierwszego dnia roku następującego po roku, w którym transakcje zostały zarejestrowane. W przypadku likwidacji, połączenia, podziału oraz przekształcenia instytucji obowiązanej, do przechowywania rejestrów i dokumentacji stosuje się odpowiednio przepisy art. 76 ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2009 r. Nr 152, poz. 1223, Nr 157, poz. 1241 i Nr 165, poz.
-
-- **1316)** .”,
+    - **g)** ust. 4 otrzymuje brzmienie: „4. Rejestr transakcji, o których mowa w ust. 1 i 3, jest przechowywany przez okres 5 lat, licząc od pierwszego dnia roku następującego po roku, w którym transakcje zostały zarejestrowane. W przypadku likwidacji, połączenia, podziału oraz przekształcenia instytucji obowiązanej, do przechowywania rejestrów i dokumentacji stosuje się odpowiednio przepisy art. 76 ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2009 r. Nr 152, poz. 1223, Nr 157, poz. 1241 i Nr 165, poz. 1316).”,
     - **h)** po ust. 4 dodaje się ust. 4a i 4b w brzmieniu: „4a. Informacje o transakcjach przeprowadzanych przez instytucje obowiązane oraz dokumenty dotyczące transakcji są przechowywane przez okres 5 lat, licząc od pierwszego dnia roku następującego po roku, w którym dokonano ostatniego zapisu związanego z transakcją.
 
 4b. Przepisy ust. 4 i 4a stosuje się odpowiednio do informacji zarejestrowanych na podstawie ust. 3a i 3b.”;

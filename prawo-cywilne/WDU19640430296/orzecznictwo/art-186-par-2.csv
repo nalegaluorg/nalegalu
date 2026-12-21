@@ -1,6 +1,8 @@
 saos_id|date|court|case_number|type|score|saos_url
 243861|2015-11-18|SN|III CZP 60/15|Uchwała|89|https://www.saos.org.pl/judgments/243861
 165647|2014-02-26|SN|III CZP 117/13|Uchwała|89|https://www.saos.org.pl/judgments/165647
+555191|2026-04-10|SO|I ACa 1076/23|Wyrok|56|https://www.saos.org.pl/judgments/555191
+552948|2026-04-02|SO|I ACa 976/23|Wyrok|56|https://www.saos.org.pl/judgments/552948
 546734|2026-01-19|SO|I ACa 1817/22|Wyrok|56|https://www.saos.org.pl/judgments/546734
 546737|2026-01-13|SO|I ACa 1930/22|Wyrok|56|https://www.saos.org.pl/judgments/546737
 540997|2025-05-14|SO|I ACa 1466/22|Wyrok|56|https://www.saos.org.pl/judgments/540997
@@ -8,6 +10,8 @@ saos_id|date|court|case_number|type|score|saos_url
 543519|2025-01-29|SO|I ACa 2097/22|Wyrok|56|https://www.saos.org.pl/judgments/543519
 520760|2024-12-23|SO|V ACa 1818/24|Wyrok|56|https://www.saos.org.pl/judgments/520760
 533527|2024-11-27|SO|I ACa 661/23|Wyrok|56|https://www.saos.org.pl/judgments/533527
+551966|2024-04-16|SO|I ACa 2183/22|Wyrok|56|https://www.saos.org.pl/judgments/551966
+554431|2024-03-19|SO|I ACa 2314/22|Wyrok|56|https://www.saos.org.pl/judgments/554431
 532968|2023-11-30|SO|I ACa 1675/22|Wyrok|56|https://www.saos.org.pl/judgments/532968
 494472|2023-11-29|SO|I ACa 687/23|Wyrok|56|https://www.saos.org.pl/judgments/494472
 539163|2023-11-17|SO|I ACa 2000/22|Wyrok|56|https://www.saos.org.pl/judgments/539163

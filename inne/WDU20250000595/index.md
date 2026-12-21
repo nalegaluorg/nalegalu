@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-04-10 |
 | Data wydania | 2025-05-06 |
-| Ostatnia zmiana | 2026-03-05 |
+| Ostatnia zmiana | 2026-10-08 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000595) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/595/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -1376,7 +1376,7 @@ source: pdf
 
 4. W gwarancjach, o których mowa w ust. 3 pkt 1, gwarant zobowiązuje się na piśmie do zapłacenia, bezwarunkowo i nieodwołalnie, na każde wezwanie organu udzielającego koncesji lub zezwolenia, kwoty należnego podatku od gier wraz z odsetkami za zwłokę oraz kwoty na pokrycie roszczeń uczestników gier hazardowych – za zgodą podmiotu je urządzającego albo określonych w prawomocnym orzeczeniu sądowym.
 
-5. Gwarantem może być wyłącznie osoba prawna mająca siedzibę na terytorium Wspólnoty Europejskiej lub terytorium państwa członkowskiego Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym, oddział banku zagranicznego oraz główny oddział zakładu ubezpieczeń, prowadzące na terytorium Rzeczypospolitej Polskiej działalność bankową lub ubezpieczeniową, posiadające uprawnienie do udzielania gwarancji bankowych lub ubezpieczeniowych na całym tym terytorium.
+5. Gwarantem może być wyłącznie osoba prawna mająca siedzibę na terytorium Wspólnoty Europejskiej lub terytorium państwa członkowskiego Europejskiego Stowarzyszenia Wolnego Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym, [oddział banku zagranicznego] <oddział z państwa trzeciego w rozumieniu art. 4 ust. 1 pkt 20a ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe> oraz główny oddział zakładu ubezpieczeń, prowadzące na terytorium Rzeczypospolitej Polskiej działalność bankową lub ubezpieczeniową, posiadające uprawnienie do udzielania gwarancji bankowych lub ubezpieczeniowych na całym tym terytorium.
 
 6. Kwota, o której mowa w ust. 3 pkt 2, powinna zostać złożona w walucie polskiej.
 
@@ -1683,9 +1683,10 @@ source: pdf
 
 2. Fundusz Wspierania Rozwoju Społeczeństwa Obywatelskiego jest państwowym funduszem celowym.
 
-3. Celem Funduszu Wspierania Rozwoju Społeczeństwa Obywatelskiego jest wspieranie społeczeństwa obywatelskiego na drodze do wszechstronnego rozwoju poprzez wdrażanie systemowych rozwiązań służących wzmocnieniu i podnoszeniu jakości działania całego sektora pozarządowego.
+3. Celem Funduszu Wspierania Rozwoju Społeczeństwa Obywatelskiego jest wspieranie społeczeństwa obywatelskiego na drodze do wszechstronnego rozwoju poprzez wdrażanie systemowych rozwiązań służących wzmocnieniu i podnoszeniu jakości działania całego sektora pozarządowego. [4. Przychodem Funduszu Wspierania Rozwoju Społeczeństwa Obywatelskiego jest 4 % wpływów z dopłat, o których mowa w art. 80 ust. 1.] <4. Przychodami Funduszu Wspierania Rozwoju Społeczeństwa Obywatelskiego są:
 
-4. Przychodem Funduszu Wspierania Rozwoju Społeczeństwa Obywatelskiego jest 4 % wpływów z dopłat, o których mowa w art. 80 ust. 1.
+- **1)** 4 % wpływów z dopłat, o których mowa w art. 80 ust. 1;
+- **2)** środki finansowe, o których mowa w art. 27ac ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie.
 
 5. Wydatki Funduszu Wspierania Rozwoju Społeczeństwa Obywatelskiego są przeznaczone wyłącznie na:
 

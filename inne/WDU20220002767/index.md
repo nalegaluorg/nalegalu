@@ -22,7 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2022-12-15 |
 | Data wydania | 2022-12-27 |
-| Ostatnia zmiana | 2025-12-17 |
+| Ostatnia zmiana | 2026-11-05 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20220002767) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2022/2767/text.pdf) |
 
 1. Ustalanie osobistej stawki wynagrodzenia zasadniczego nauczyciela proporcjonalnie do okresu zatrudnienia, w którym nauczyciel pobierał wynagrodzenie Dla każdego nauczyciela wylicza się oddzielnie osobistą stawkę wynagrodzenia zasadniczego proporcjonalnie do okresu zatrudnienia, w którym nauczyciel pobierał wynagrodzenie, według wzoru: gdzie znaczenie poszczególnych 𝐒𝐒 symboli = 𝐀𝐀 jest × następujące: 𝐁𝐁 × 𝐂𝐂 S osobista stawka wynagrodzenia zasadniczego nauczyciela, z uwzględnieniem okresu zatrudnienia C jako nauczyciel początkujący, nauczyciel mianowany lub nauczyciel dyplomowany, A stawka wynagrodzenia zasadniczego nauczyciela zatrudnionego w pełnym wymiarze zajęć, B tygodniowy obowiązkowy wymiar godzin zajęć nauczyciela w przeliczeniu na pełny wymiar zajęć, C okres zatrudnienia nauczyciela rozumiany jako okres, w którym nauczyciel był zatrudniony jako nauczyciel początkujący, nauczyciel mianowany lub nauczyciel dyplomowany, i pobierał wynagrodzenie w roku podlegającym analizie (np. jeżeli nauczyciel był zatrudniony i pobierał wynagrodzenie przez 5 miesięcy, to C wynosi 5/12).

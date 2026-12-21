@@ -300,9 +300,7 @@ source: pdf
 
 **Art. 7.**
 
-1. Z dniem 1 stycznia 2011 r. pracownicy jednostki stają się pracownikami Głównego Inspektoratu Transportu Drogowego zatrudnionymi na stanowiskach urzędniczych w rozumieniu ustawy z dnia 21 listopada 2008 r. o służbie cywilnej (Dz. U. Nr 227, poz. 1505 oraz z 2009 r. Nr 157, poz. 1241 i Nr 219, poz.
-
-- **1706)** . Przepis art. 23 § 4 Kodeksu pracy stosuje się odpowiednio.
+1. Z dniem 1 stycznia 2011 r. pracownicy jednostki stają się pracownikami Głównego Inspektoratu Transportu Drogowego zatrudnionymi na stanowiskach urzędniczych w rozumieniu ustawy z dnia 21 listopada 2008 r. o służbie cywilnej (Dz. U. Nr 227, poz. 1505 oraz z 2009 r. Nr 157, poz. 1241 i Nr 219, poz. 1706). Przepis art. 23 § 4 Kodeksu pracy stosuje się odpowiednio.
 
 2. Dyrektor Generalny Głównego Inspektoratu Transportu Drogowego niezwłocznie zawiadamia na piśmie pracowników, o których mowa w ust. 1, o zmianach, jakie mają nastąpić w ich stosunkach pracy.
 

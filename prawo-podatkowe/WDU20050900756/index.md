@@ -296,9 +296,7 @@ source: pdf
     - **a)** dodaje się poz. 7a w brzmieniu:
     - **b)** w poz. 11 w rubryce „Nazwa usługi (grupy usług)”: - pkt 4 otrzymuje brzmienie: „4) wstępu na spektakle, koncerty, przedstawienia i imprezy w zakresie twórczości i wykonawstwa artystycznego i literackiego (PKWiU 92.31.2), związane z funkcjonowaniem obiektów kulturalnych (PKWiU 92.32.10), świadczone przez wesołe miasteczka, parki rozrywki, cyrki, dyskoteki, sale balowe (PKWiU 92.33,
 
-92. 34.11, 92.34.12) oraz wstępu na imprezy sportowe,”, - po pkt 5 dodaje się pkt 5a i 5b w brzmieniu: „5a) usług związanych z produkcją filmów i nagrań wideo (PKWiU
-
-92. 11), usług związanych z dystrybucją filmów i nagrań wideo (PKWiU 92.12), usług związanych z produkcją filmów i nagrań na innych nośnikach, usług związanych z dystrybucją filmów i nagrań na innych nośnikach, 5b) wstępu do parków rekreacyjnych, plaż i innych miejsc o charakterze kulturalnym (PKWiU ex 92.72),”,
+92. 34.11, 92.34.12) oraz wstępu na imprezy sportowe,”, - po pkt 5 dodaje się pkt 5a i 5b w brzmieniu: „5a) usług związanych z produkcją filmów i nagrań wideo (PKWiU 92.11), usług związanych z dystrybucją filmów i nagrań wideo (PKWiU 92.12), usług związanych z produkcją filmów i nagrań na innych nośnikach, usług związanych z dystrybucją filmów i nagrań na innych nośnikach, 5b) wstępu do parków rekreacyjnych, plaż i innych miejsc o charakterze kulturalnym (PKWiU ex 92.72),”,
 
 - **c)** objaśnienie pod załącznikiem otrzymuje brzmienie: „Objaśnienia: ex – dotyczy tylko danej usługi z danego grupowania, dotyczy wyłącznie usług związanych z rekreacją i sportem świadczonych przez podmioty, które nie mają jako celu systematycznego dążenia do osiągania zysków, zaś wszelkie zyski, które mimo wszystko osiągną, przeznaczą na utrzymanie lub poprawę świadczonych usług.”;
 - **39)** dodaje się załącznik nr 9 w brzmieniu: „Załącznik nr 9 Wykaz przeznaczeń pojazdów specjalnych, o których mowa w art. 86 ust. 4 pkt 5 Poz. Przeznaczenia pojazdów specjalnych

@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 26 czerwca 2009 r. o zmianie ustawy o księgach wieczystych i hipotece oraz niektórych innych ustaw*
 
-Łącznie: **286** orzeczeń
-(pominięto 177 orzeczeń sądów rejonowych)
+Łącznie: **291** orzeczeń
+(pominięto 179 orzeczeń sądów rejonowych)
 
 ## art. 1 (10)
 
@@ -34,7 +34,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 czerwca 2009 r. o zmianie ustawy o ks
 - 2015-12-09 | SN | [I UK 530/14](https://www.saos.org.pl/judgments/244066) | Wyrok ★
 - 2013-09-05 | SO | [II Ka 322/13](https://www.saos.org.pl/judgments/21553) | Wyrok
 
-## art. 10 (131)
+## art. 10 (134)
 
 - 2015-10-08 | SN | [III CZP 55/15](https://www.saos.org.pl/judgments/243473) | Uchwała ★
 - 2014-03-14 | SN | [III CZP 121/13](https://www.saos.org.pl/judgments/165655) | Uchwała ★
@@ -50,6 +50,9 @@ Orzeczenia powołujące: *Ustawa z dnia 26 czerwca 2009 r. o zmianie ustawy o ks
 - 2014-07-04 | SN | [II CSK 574/13](https://www.saos.org.pl/judgments/166227) | Postanowienie
 - 2014-02-28 | SN | [IV CSK 319/13](https://www.saos.org.pl/judgments/104576) | Postanowienie
 - 2014-01-16 | SN | [IV CSK 207/13](https://www.saos.org.pl/judgments/104101) | Postanowienie
+- 2026-03-25 | SO | [I AGa 96/25](https://www.saos.org.pl/judgments/550963) | Wyrok
+- 2026-03-09 | SO | [I ACa 38/26](https://www.saos.org.pl/judgments/550994) | Wyrok
+- 2026-02-02 | SO | [I ACa 1194/25](https://www.saos.org.pl/judgments/547825) | Wyrok
 - 2025-10-31 | SO | [I ACa 1322/23](https://www.saos.org.pl/judgments/544653) | Wyrok
 - 2025-03-11 | SO | [I ACa 701/23](https://www.saos.org.pl/judgments/537077) | Wyrok
 - 2024-03-19 | SO | [I ACa 259/22](https://www.saos.org.pl/judgments/520886) | Wyrok
@@ -248,8 +251,9 @@ Orzeczenia powołujące: *Ustawa z dnia 26 czerwca 2009 r. o zmianie ustawy o ks
 - 2017-03-08 | SO | [III C 1075/16](https://www.saos.org.pl/judgments/453773) | Wyrok
 - 2019-10-09 | SO | [I C 456/19](https://www.saos.org.pl/judgments/398134) | Uzasadnienie
 
-## art. 77 (8)
+## art. 77 (9)
 
+- 2026-03-25 | SO | [I AGa 96/25](https://www.saos.org.pl/judgments/550963) | Wyrok
 - 2022-11-17 | SO | [I ACa 469/21](https://www.saos.org.pl/judgments/494221) | Wyrok
 - 2021-11-30 | SO | [I ACa 430/20](https://www.saos.org.pl/judgments/465235) | Wyrok
 - 2021-05-26 | SO | [I ACa 1363/19](https://www.saos.org.pl/judgments/445677) | Wyrok
@@ -340,8 +344,9 @@ Orzeczenia powołujące: *Ustawa z dnia 26 czerwca 2009 r. o zmianie ustawy o ks
 
 - 2014-10-10 | SN | [III CSK 264/13](https://www.saos.org.pl/judgments/166901) | Postanowienie
 
-## (ogólnie) (116)
+## (ogólnie) (118)
 
+- 2026-09-23 | SO | [I ACa 803/25](https://www.saos.org.pl/judgments/554284) | Wyrok
 - 2024-06-20 | SO | [I ACa 491/22](https://www.saos.org.pl/judgments/528528) | Wyrok
 - 2023-02-17 | SO | [I ACa 1506/21](https://www.saos.org.pl/judgments/488006) | Wyrok
 - 2022-07-06 | SO | [I ACa 79/22](https://www.saos.org.pl/judgments/470406) | Wyrok
@@ -405,6 +410,7 @@ Orzeczenia powołujące: *Ustawa z dnia 26 czerwca 2009 r. o zmianie ustawy o ks
 - 2013-04-24 | SO | [V ACa 129/13](https://www.saos.org.pl/judgments/60142) | Wyrok
 - 2013-02-07 | SO | [I ACa 1419/12](https://www.saos.org.pl/judgments/8677) | Wyrok
 - 2013-11-25 | SO | [V ACz 1123/13](https://www.saos.org.pl/judgments/29131) | Postanowienie
+- 2025-03-31 | SO | [I ACa 2017/23](https://www.saos.org.pl/judgments/555020) | Uzasadnienie
 - 2025-01-27 | SO | [XIV C 828/23](https://www.saos.org.pl/judgments/521459) | Wyrok
 - 2021-06-28 | SO | [XII C 1868/19](https://www.saos.org.pl/judgments/447403) | Wyrok
 - 2020-12-17 | SO | [XII C 487/16](https://www.saos.org.pl/judgments/428285) | Wyrok

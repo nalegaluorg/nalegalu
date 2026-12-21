@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 9 listopada 2000 r. o utworzeniu Polskiej Agencji Rozwoju Przedsiębiorczości.*
 
 Łącznie: **17** orzeczeń
-(pominięto 16 orzeczeń sądów rejonowych)
+(pominięto 17 orzeczeń sądów rejonowych)
 
 ## art. 1 (1)
 

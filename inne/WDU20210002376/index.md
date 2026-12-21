@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2021-10-29 |
 | Data wydania | 2021-12-21 |
-| Ostatnia zmiana | 2025-06-26 |
+| Ostatnia zmiana | 2026-12-01 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20210002376) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2021/2376/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 20 lutego 2015 r. o odnawialnych źródłach energii (Dz. U. z 2021 r. poz. 610, 1093 i 1873) wprowadza się następujące zmiany:
@@ -116,9 +116,9 @@ source: pdf
 
 - **i)** ust. 6 i 6a otrzymują brzmienie: „6. Sprzedawca, o którym mowa w art. 40 ust. 1a, udostępnia prosumentowi energii odnawialnej, prosumentowi zbiorowemu energii odnawialnej lub prosumentowi wirtualnemu energii odnawialnej, w przejrzystej i zrozumiałej formie, szczegółowe informacje dotyczące rozliczenia, o którym mowa w ust. 3 i 3a, w tym dane pomiarowe obejmujące ilości odnawialnej energii elektrycznej wprowadzonej do i pobranej z sieci dystrybucyjnej elektroenergetycznej przez prosumenta energii odnawialnej, prosumenta zbiorowego energii odnawialnej lub prosumenta wirtualnego energii odnawialnej, ustalone na zasadach określonych w ust. 2a–2d, a w przypadku rozliczenia, o którym mowa w ust. 3a, również dane obejmujące wartości energii elektrycznej wprowadzonej do sieci oraz pobranej z sieci przez prosumenta energii odnawialnej, prosumenta zbiorowego energii odnawialnej lub prosumenta wirtualnego energii odnawialnej.
 
-6a. Sprzedawca, o którym mowa w art. 40 ust. 1a, zapewnia od 1 lipca 2022 r. funkcjonowanie systemu teleinformatycznego, za pomocą którego udostępnia prosumentowi energii odnawialnej, prosumentowi zbiorowemu energii odnawialnej lub prosumentowi wirtualnemu energii odnawialnej dane, o których mowa w ust. 2a, oraz informacje i dane, o których mowa w ust. 6.”, poz. 1740 i 2320 oraz z 2021 r. poz. 1509) stosuje się przepisy o ochronie praw odbiorcy końcowego oraz przepisy dotyczące ochrony konsumenta.
+6a. Sprzedawca, o którym mowa w art. 40 ust. 1a, zapewnia od 1 lipca 2022 r. funkcjonowanie systemu teleinformatycznego, za pomocą którego udostępnia prosumentowi energii odnawialnej, prosumentowi zbiorowemu energii odnawialnej lub prosumentowi wirtualnemu energii odnawialnej dane, o których mowa w ust. 2a, oraz informacje i dane, o których mowa w ust. 6.”, z 2020 r. poz. 1740 i 2320 oraz z 2021 r. poz. 1509) stosuje się przepisy o ochronie praw odbiorcy końcowego oraz przepisy dotyczące ochrony konsumenta.
 
-- **j)** ust. 7 i 8 otrzymują brzmienie: „7. W zakresie nieuregulowanym ustawą do rozliczenia, o którym mowa w ust. 1–3a, w przypadku prosumenta energii odnawialnej, prosumenta zbiorowego energii odnawialnej lub prosumenta wirtualnego energii odnawialnej będącego konsumentem w rozumieniu przepisów ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2020 r.
+- **j)** ust. 7 i 8 otrzymują brzmienie: „7. W zakresie nieuregulowanym ustawą do rozliczenia, o którym mowa w ust. 1–3a, w przypadku prosumenta energii odnawialnej, prosumenta zbiorowego energii odnawialnej lub prosumenta wirtualnego energii odnawialnej będącego konsumentem w rozumieniu przepisów ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U.
 
 8. Wytwarzanie i wprowadzanie do sieci dystrybucyjnej elektroenergetycznej energii elektrycznej, o której mowa w ust. 1 oraz ust. 1a, przez prosumenta energii odnawialnej, prosumenta zbiorowego energii odnawialnej lub prosumenta wirtualnego energii odnawialnej niebędącego przedsiębiorcą, o którym mowa w ustawie – Prawo przedsiębiorców, nie stanowi działalności gospodarczej w rozumieniu art. 3 tej ustawy.”,
 
@@ -364,7 +364,7 @@ source: pdf
 
 **Art. 8a.**
 
-1. Do prosumenta wirtualnego energii odnawialnej w rozumieniu art. 2 pkt 27b ustawy zmienianej w art. 1, którego miejsce przyłączenia instalacji odnawialnego źródła energii oraz miejsce dostarczania energii elektrycznej znajdują się na obszarze działania różnych operatorów systemu dystrybucyjnego elektroenergetycznego w rozumieniu art. 3 pkt 25 ustawy zmienianej w art. 3, przepisy art. 2 pkt 27b i 29b, art. 4 ust. 1a pkt 2, ust. 1c, 1d, ust. 2 pkt 3, ust. 2b–2d, 3–4c i 6–13a, art. 4a ust. 1 i 3–7, art. 4b ust. 2, 3 i 11, art. 4c, art. 5 ust. 1a–1c i 2– 4, art. 6a ust. 1 pkt 1 lit. a, art. 18a, art. 22a, art. 40 ust. 1a–1b i 1d, art. 41 ust. 1 i 21 ustawy zmienianej w art. 1 oraz art. 3 pkt 55a, art. 6c ust. 1a i 4, art. 9 ust. 4a i art. 31a ust. 1 i 3 ustawy zmienianej w art. 3 stosuje się od dnia 20 października 2026 r.
+1. Do prosumenta wirtualnego energii odnawialnej w rozumieniu art. 2 pkt 27b ustawy zmienianej w art. 1, którego miejsce przyłączenia instalacji odnawialnego źródła energii oraz miejsce dostarczania energii elektrycznej znajdują się na obszarze działania różnych operatorów systemu dystrybucyjnego elektroenergetycznego w rozumieniu art. 3 pkt 25 ustawy zmienianej w art. 3, przepisy art. 2 pkt 27b i 29b, art. 4 ust. 1a pkt 2, ust. 1c, 1d, ust. 2 pkt 3, ust. 2b– 2d, 3–4c i 6–13a, art. 4a ust. 1 i 3–7, art. 4b ust. 2, 3 i 11, art. 4c, art. 5 ust. 1a–1c, 2–4, 5 i 6, art. 6a ust. 1 pkt 1 lit. a, art. 18a, art. 22a, art. 40 ust. 1a–1b i 1d, art. 41 ust. 1 i 21 ustawy zmienianej w art. 1 oraz art. 3 pkt 55a, art. 6c ust. 1a i 4, art. 9 ust. 4a i art. 31a ust. 1 i 3 ustawy zmienianej w art. 3 stosuje się od dnia 1 lipca 2027 r.
 
 2. Do prosumenta wirtualnego energii odnawialnej w rozumieniu art. 2 pkt 27b ustawy zmienianej w art. 1, którego miejsce przyłączenia instalacji odnawialnego źródła energii oraz miejsce dostarczania energii elektrycznej znajdują się na obszarze działania tego samego operatora systemu dystrybucyjnego elektroenergetycznego w rozumieniu art. 3 pkt 25 ustawy zmienianej w art. 3, przepisy art. 4 ust. 2c pkt 3 i 4 ustawy zmienianej w art. 1 stosuje się od dnia 1 października 2025 r.
 

@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Polskim.*
 
-Łącznie: **659** orzeczeń
-(pominięto 52 orzeczeń sądów rejonowych)
+Łącznie: **749** orzeczeń
+(pominięto 59 orzeczeń sądów rejonowych)
 
 ## art. 1 (1)
 
@@ -46,7 +46,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Po
 
 - 2003-11-24 | TK | [K 26/03](https://www.saos.org.pl/judgments/106335) | Wyrok ★
 
-## art. 17 (20)
+## art. 17 (22)
 
 - 2004-09-23 | SN | [I PK 494/03](https://www.saos.org.pl/judgments/82840) | Wyrok ★
 - 2025-07-01 | SO | [I ACa 1700/22](https://www.saos.org.pl/judgments/537055) | Wyrok
@@ -58,7 +58,9 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Po
 - 2023-08-24 | SO | [I ACa 1505/22](https://www.saos.org.pl/judgments/493670) | Wyrok
 - 2023-06-28 | SO | [I ACa 1245/22](https://www.saos.org.pl/judgments/533423) | Wyrok
 - 2023-06-06 | SO | [V ACa 516/21](https://www.saos.org.pl/judgments/543900) | Wyrok
+- 2023-05-17 | SO | [I ACa 977/22](https://www.saos.org.pl/judgments/552052) | Wyrok
 - 2023-04-26 | SO | [I ACa 1743/22](https://www.saos.org.pl/judgments/518632) | Wyrok
+- 2023-04-21 | SO | [I ACa 1046/22](https://www.saos.org.pl/judgments/549668) | Wyrok
 - 2023-03-20 | SO | [V ACa 795/22](https://www.saos.org.pl/judgments/486728) | Wyrok
 - 2023-01-19 | SO | [I ACa 1892/22](https://www.saos.org.pl/judgments/489798) | Wyrok
 - 2022-11-28 | SO | [VI ACa 124/22](https://www.saos.org.pl/judgments/510559) | Wyrok
@@ -73,15 +75,43 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Po
 
 - 2000-06-28 | TK | [K 25/99](https://www.saos.org.pl/judgments/206021) | Wyrok ★
 
-## art. 24 (558)
+## art. 24 (636)
 
+- 2026-10-07 | SO | [I ACa 514/24](https://www.saos.org.pl/judgments/556038) | Wyrok
+- 2026-06-11 | SO | [I ACa 2106/24](https://www.saos.org.pl/judgments/552489) | Wyrok
+- 2026-05-22 | SO | [I ACa 3057/24](https://www.saos.org.pl/judgments/557234) | Wyrok
+- 2026-05-20 | SO | [I ACa 2144/24](https://www.saos.org.pl/judgments/555967) | Wyrok
+- 2026-05-12 | SO | [I ACa 2208/25](https://www.saos.org.pl/judgments/555970) | Wyrok
+- 2026-05-06 | SO | [I ACa 282/25](https://www.saos.org.pl/judgments/551815) | Wyrok
+- 2026-04-24 | SO | [I ACa 3019/24](https://www.saos.org.pl/judgments/554555) | Wyrok
+- 2026-04-21 | SO | [I ACa 1465/24](https://www.saos.org.pl/judgments/554897) | Wyrok
+- 2026-04-21 | SO | [I ACa 1331/24](https://www.saos.org.pl/judgments/554896) | Wyrok
+- 2026-04-17 | SO | [I ACa 2750/24](https://www.saos.org.pl/judgments/554348) | Wyrok
+- 2026-04-08 | SO | [I ACa 4592/24](https://www.saos.org.pl/judgments/552292) | Wyrok
+- 2026-04-07 | SO | [I ACa 3596/24](https://www.saos.org.pl/judgments/555275) | Wyrok
+- 2026-04-07 | SO | [I ACa 1233/24](https://www.saos.org.pl/judgments/553075) | Wyrok
+- 2026-04-07 | SO | [I ACa 1071/23](https://www.saos.org.pl/judgments/552286) | Wyrok
+- 2026-03-27 | SO | [I ACa 2267/24](https://www.saos.org.pl/judgments/551033) | Wyrok
+- 2026-03-25 | SO | [I ACa 4620/24](https://www.saos.org.pl/judgments/551710) | Wyrok
+- 2026-03-20 | SO | [I ACa 1497/25](https://www.saos.org.pl/judgments/550878) | Wyrok
+- 2026-03-20 | SO | [I ACa 2377/24](https://www.saos.org.pl/judgments/549537) | Wyrok
+- 2026-03-17 | SO | [I ACa 1112/25](https://www.saos.org.pl/judgments/549022) | Wyrok
+- 2026-03-12 | SO | [I ACa 1411/25](https://www.saos.org.pl/judgments/552815) | Wyrok
 - 2026-02-27 | SO | [I ACa 1317/24](https://www.saos.org.pl/judgments/547007) | Wyrok
 - 2026-02-27 | SO | [I ACa 3975/23](https://www.saos.org.pl/judgments/546886) | Wyrok
 - 2026-02-26 | SO | [I ACa 1306/24](https://www.saos.org.pl/judgments/545908) | Wyrok
+- 2026-02-24 | SO | [I ACa 1257/24](https://www.saos.org.pl/judgments/550993) | Wyrok
+- 2026-02-24 | SO | [I ACa 625/24](https://www.saos.org.pl/judgments/549873) | Wyrok
 - 2026-02-23 | SO | [I ACa 1170/24](https://www.saos.org.pl/judgments/546550) | Wyrok
+- 2026-02-20 | SO | [I ACa 1895/24](https://www.saos.org.pl/judgments/554548) | Wyrok
+- 2026-02-11 | SO | [I ACa 61/25](https://www.saos.org.pl/judgments/551835) | Wyrok
 - 2026-02-09 | SO | [I ACa 805/23](https://www.saos.org.pl/judgments/547470) | Wyrok
+- 2026-02-06 | SO | [I ACa 3363/23](https://www.saos.org.pl/judgments/547863) | Wyrok
+- 2026-02-05 | SO | [I ACa 2466/24](https://www.saos.org.pl/judgments/554553) | Wyrok
 - 2026-02-03 | SO | [I ACa 397/24](https://www.saos.org.pl/judgments/545351) | Wyrok
+- 2026-01-22 | SO | [I ACa 451/23](https://www.saos.org.pl/judgments/551828) | Wyrok
 - 2026-01-16 | SO | [I ACa 2244/25](https://www.saos.org.pl/judgments/544995) | Wyrok
+- 2026-01-15 | SO | [I ACa 339/23](https://www.saos.org.pl/judgments/549871) | Wyrok
 - 2026-01-13 | SO | [I ACa 2287/25](https://www.saos.org.pl/judgments/542512) | Wyrok
 - 2026-01-09 | SO | [I ACa 1093/24](https://www.saos.org.pl/judgments/543367) | Wyrok
 - 2025-12-23 | SO | [I ACa 3549/23](https://www.saos.org.pl/judgments/542422) | Wyrok
@@ -92,12 +122,14 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Po
 - 2025-12-02 | SO | [I ACa 3879/23](https://www.saos.org.pl/judgments/540248) | Wyrok
 - 2025-12-01 | SO | [I ACa 33/23](https://www.saos.org.pl/judgments/541495) | Wyrok
 - 2025-11-28 | SO | [I ACa 435/24](https://www.saos.org.pl/judgments/543867) | Wyrok
+- 2025-11-27 | SO | [I ACa 581/23](https://www.saos.org.pl/judgments/547875) | Wyrok
 - 2025-11-25 | SO | [I ACa 4241/24](https://www.saos.org.pl/judgments/540056) | Wyrok
 - 2025-11-24 | SO | [I ACa 1961/25](https://www.saos.org.pl/judgments/539990) | Wyrok
 - 2025-11-04 | SO | [I ACa 3433/23](https://www.saos.org.pl/judgments/538136) | Wyrok
 - 2025-11-03 | SO | [I ACa 2075/24](https://www.saos.org.pl/judgments/539886) | Wyrok
 - 2025-11-03 | SO | [I ACa 1984/23](https://www.saos.org.pl/judgments/538677) | Wyrok
 - 2025-10-31 | SO | [I ACa 753/25](https://www.saos.org.pl/judgments/544198) | Wyrok
+- 2025-10-29 | SO | [I ACa 7/25](https://www.saos.org.pl/judgments/551837) | Wyrok
 - 2025-10-06 | SO | [I ACa 2092/22](https://www.saos.org.pl/judgments/537065) | Wyrok
 - 2025-09-30 | SO | [I ACa 887/23](https://www.saos.org.pl/judgments/536340) | Wyrok
 - 2025-09-24 | SO | [I ACa 3325/24](https://www.saos.org.pl/judgments/543527) | Wyrok
@@ -108,6 +140,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Po
 - 2025-09-11 | SO | [I ACa 2002/24](https://www.saos.org.pl/judgments/547347) | Wyrok
 - 2025-08-21 | SO | [I ACa 2120/22](https://www.saos.org.pl/judgments/537068) | Wyrok
 - 2025-08-08 | SO | [I ACa 2112/23](https://www.saos.org.pl/judgments/533089) | Wyrok
+- 2025-07-24 | SO | [I ACa 542/23](https://www.saos.org.pl/judgments/549466) | Wyrok
 - 2025-07-23 | SO | [I ACa 1746/22](https://www.saos.org.pl/judgments/537056) | Wyrok
 - 2025-07-22 | SO | [I ACa 2069/22](https://www.saos.org.pl/judgments/542618) | Wyrok
 - 2025-07-18 | SO | [I ACa 707/23](https://www.saos.org.pl/judgments/537991) | Wyrok
@@ -116,6 +149,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Po
 - 2025-07-07 | SO | [I ACa 265/25](https://www.saos.org.pl/judgments/532221) | Wyrok
 - 2025-07-01 | SO | [I ACa 1700/22](https://www.saos.org.pl/judgments/537055) | Wyrok
 - 2025-06-18 | SO | [I ACa 770/23](https://www.saos.org.pl/judgments/536335) | Wyrok
+- 2025-06-17 | SO | [I ACa 2106/23](https://www.saos.org.pl/judgments/547845) | Wyrok
 - 2025-06-17 | SO | [I ACa 444/24](https://www.saos.org.pl/judgments/546672) | Wyrok
 - 2025-06-13 | SO | [I ACa 3694/24](https://www.saos.org.pl/judgments/541176) | Wyrok
 - 2025-06-10 | SO | [I ACa 2834/23](https://www.saos.org.pl/judgments/539264) | Wyrok
@@ -128,32 +162,47 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Po
 - 2025-05-22 | SO | [I ACa 1929/22](https://www.saos.org.pl/judgments/540310) | Wyrok
 - 2025-05-16 | SO | [I ACa 2785/23](https://www.saos.org.pl/judgments/546653) | Wyrok
 - 2025-05-15 | SO | [I ACa 1948/22](https://www.saos.org.pl/judgments/542112) | Wyrok
+- 2025-05-12 | SO | [I ACa 2593/23](https://www.saos.org.pl/judgments/549747) | Wyrok
+- 2025-05-06 | SO | [I ACa 3207/23](https://www.saos.org.pl/judgments/549824) | Wyrok
+- 2025-04-30 | SO | [I ACa 2326/23](https://www.saos.org.pl/judgments/555834) | Wyrok
 - 2025-04-24 | SO | [I ACa 3091/23](https://www.saos.org.pl/judgments/532976) | Wyrok
 - 2025-04-17 | SO | [I ACa 2618/23](https://www.saos.org.pl/judgments/546620) | Wyrok
+- 2025-04-15 | SO | [I ACa 3075/23](https://www.saos.org.pl/judgments/555855) | Wyrok
 - 2025-04-15 | SO | [I ACa 3574/23](https://www.saos.org.pl/judgments/546624) | Wyrok
 - 2025-04-11 | SO | [I ACa 2325/23](https://www.saos.org.pl/judgments/546616) | Wyrok
 - 2025-04-11 | SO | [I ACa 368/22](https://www.saos.org.pl/judgments/541175) | Wyrok
+- 2025-04-09 | SO | [I ACa 2674/23](https://www.saos.org.pl/judgments/555849) | Wyrok
 - 2025-04-08 | SO | [I ACa 1478/22](https://www.saos.org.pl/judgments/539516) | Wyrok
 - 2025-03-28 | SO | [I ACa 2181/22](https://www.saos.org.pl/judgments/547710) | Wyrok
 - 2025-03-28 | SO | [I ACa 829/23](https://www.saos.org.pl/judgments/546008) | Wyrok
 - 2025-03-28 | SO | [I ACa 3220/23](https://www.saos.org.pl/judgments/525563) | Wyrok
+- 2025-03-27 | SO | [I ACa 2309/23](https://www.saos.org.pl/judgments/555831) | Wyrok
 - 2025-03-27 | SO | [I ACa 4026/24](https://www.saos.org.pl/judgments/539015) | Wyrok
 - 2025-03-27 | SO | [I ACa 1377/22](https://www.saos.org.pl/judgments/538034) | Wyrok
 - 2025-03-26 | SO | [I ACa 2676/23](https://www.saos.org.pl/judgments/545989) | Wyrok
 - 2025-03-26 | SO | [V ACa 721/23](https://www.saos.org.pl/judgments/533055) | Wyrok
 - 2025-03-18 | SO | [I ACa 2077/23](https://www.saos.org.pl/judgments/525561) | Wyrok
 - 2025-02-28 | SO | [I ACa 2053/22](https://www.saos.org.pl/judgments/543518) | Wyrok
+- 2025-02-26 | SO | [I ACa 2552/23](https://www.saos.org.pl/judgments/552158) | Wyrok
 - 2025-02-25 | SO | [I ACa 1966/22](https://www.saos.org.pl/judgments/536598) | Wyrok
 - 2025-02-24 | SO | [I ACa 4025/24](https://www.saos.org.pl/judgments/536878) | Wyrok
 - 2025-02-17 | SO | [I ACa 1123/24](https://www.saos.org.pl/judgments/536903) | Wyrok
+- 2025-02-13 | SO | [I ACa 2198/23](https://www.saos.org.pl/judgments/555826) | Wyrok
+- 2025-02-13 | SO | [I ACa 2416/23](https://www.saos.org.pl/judgments/552155) | Wyrok
+- 2025-02-06 | SO | [I ACa 1948/23](https://www.saos.org.pl/judgments/551963) | Wyrok
+- 2025-01-31 | SO | [I ACa 3420/23](https://www.saos.org.pl/judgments/555865) | Wyrok
 - 2025-01-28 | SO | [I ACa 184/24](https://www.saos.org.pl/judgments/540336) | Wyrok
 - 2025-01-28 | SO | [I ACa 1248/22](https://www.saos.org.pl/judgments/539639) | Wyrok
 - 2025-01-28 | SO | [I ACa 708/22](https://www.saos.org.pl/judgments/536604) | Wyrok
+- 2025-01-17 | SO | [I ACa 2319/23](https://www.saos.org.pl/judgments/552149) | Wyrok
+- 2025-01-16 | SO | [I ACa 1525/23](https://www.saos.org.pl/judgments/552146) | Wyrok
 - 2024-12-20 | SO | [I ACa 1623/22](https://www.saos.org.pl/judgments/535142) | Wyrok
+- 2024-12-19 | SO | [I ACa 1694/23](https://www.saos.org.pl/judgments/550227) | Wyrok
 - 2024-12-19 | SO | [I ACa 1626/22](https://www.saos.org.pl/judgments/533846) | Wyrok
 - 2024-12-19 | SO | [V ACa 174/23](https://www.saos.org.pl/judgments/520759) | Wyrok
 - 2024-12-17 | SO | [I ACa 3328/24](https://www.saos.org.pl/judgments/533648) | Wyrok
 - 2024-12-13 | SO | [I ACa 1618/23](https://www.saos.org.pl/judgments/547129) | Wyrok
+- 2024-12-12 | SO | [I ACa 513/24](https://www.saos.org.pl/judgments/550239) | Wyrok
 - 2024-12-12 | SO | [I ACa 3001/22](https://www.saos.org.pl/judgments/547463) | Wyrok
 - 2024-12-12 | SO | [V ACa 960/23](https://www.saos.org.pl/judgments/532610) | Wyrok
 - 2024-12-10 | SO | [I ACa 48/24](https://www.saos.org.pl/judgments/546803) | Wyrok
@@ -173,6 +222,8 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Po
 - 2024-11-07 | SO | [I ACa 1036/22](https://www.saos.org.pl/judgments/531805) | Wyrok
 - 2024-11-06 | SO | [I ACa 2080/24](https://www.saos.org.pl/judgments/534112) | Wyrok
 - 2024-11-06 | SO | [I ACa 1605/22](https://www.saos.org.pl/judgments/532220) | Wyrok
+- 2024-10-30 | SO | [I ACa 2576/24](https://www.saos.org.pl/judgments/554554) | Wyrok
+- 2024-10-29 | SO | [V ACa 2257/24](https://www.saos.org.pl/judgments/551658) | Wyrok
 - 2024-10-16 | SO | [I ACa 1997/23](https://www.saos.org.pl/judgments/531964) | Wyrok
 - 2024-10-16 | SO | [I ACa 3129/23](https://www.saos.org.pl/judgments/531625) | Wyrok
 - 2024-10-14 | SO | [V ACa 736/22](https://www.saos.org.pl/judgments/542482) | Wyrok
@@ -181,6 +232,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Po
 - 2024-10-04 | SO | [I ACa 3035/23](https://www.saos.org.pl/judgments/529414) | Wyrok
 - 2024-10-03 | SO | [I ACa 309/24](https://www.saos.org.pl/judgments/531022) | Wyrok
 - 2024-09-30 | SO | [I ACa 2417/24](https://www.saos.org.pl/judgments/531021) | Wyrok
+- 2024-09-24 | SO | [I ACa 3005/23](https://www.saos.org.pl/judgments/551818) | Wyrok
 - 2024-09-20 | SO | [I ACa 253/24](https://www.saos.org.pl/judgments/529478) | Wyrok
 - 2024-09-19 | SO | [I ACa 2958/23](https://www.saos.org.pl/judgments/532704) | Wyrok
 - 2024-09-16 | SO | [I ACa 3040/23](https://www.saos.org.pl/judgments/529107) | Wyrok
@@ -192,17 +244,24 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Po
 - 2024-09-03 | SO | [I ACa 891/22](https://www.saos.org.pl/judgments/494696) | Wyrok
 - 2024-09-02 | SO | [I ACa 586/23](https://www.saos.org.pl/judgments/546674) | Wyrok
 - 2024-08-30 | SO | [I ACa 2282/23](https://www.saos.org.pl/judgments/541807) | Wyrok
+- 2024-08-23 | SO | [V ACa 826/22](https://www.saos.org.pl/judgments/553436) | Wyrok
 - 2024-08-22 | SO | [I ACa 2731/23](https://www.saos.org.pl/judgments/528527) | Wyrok
+- 2024-08-21 | SO | [V ACa 1828/23](https://www.saos.org.pl/judgments/554886) | Wyrok
+- 2024-08-07 | SO | [I ACa 1777/23](https://www.saos.org.pl/judgments/555196) | Wyrok
 - 2024-07-31 | SO | [I ACa 1841/23](https://www.saos.org.pl/judgments/541802) | Wyrok
 - 2024-07-24 | SO | [I ACa 2022/23](https://www.saos.org.pl/judgments/522031) | Wyrok
 - 2024-07-18 | SO | [I ACa 1790/23](https://www.saos.org.pl/judgments/521099) | Wyrok
+- 2024-07-15 | SO | [I ACa 268/23](https://www.saos.org.pl/judgments/555273) | Wyrok
 - 2024-07-08 | SO | [I ACa 1909/22](https://www.saos.org.pl/judgments/543858) | Wyrok
 - 2024-07-04 | SO | [I ACa 1698/23](https://www.saos.org.pl/judgments/543857) | Wyrok
+- 2024-07-01 | SO | [V ACa 1633/22](https://www.saos.org.pl/judgments/554048) | Wyrok
 - 2024-07-01 | SO | [I ACa 2999/23](https://www.saos.org.pl/judgments/529106) | Wyrok
 - 2024-07-01 | SO | [I ACa 263/22](https://www.saos.org.pl/judgments/526941) | Wyrok
 - 2024-06-27 | SO | [I ACa 1625/23](https://www.saos.org.pl/judgments/541800) | Wyrok
 - 2024-06-19 | SO | [I ACa 1479/24](https://www.saos.org.pl/judgments/526111) | Wyrok
+- 2024-06-14 | SO | [I ACa 1454/23](https://www.saos.org.pl/judgments/555814) | Wyrok
 - 2024-06-13 | SO | [I ACa 2955/23](https://www.saos.org.pl/judgments/527980) | Wyrok
+- 2024-06-11 | SO | [I ACa 197/23](https://www.saos.org.pl/judgments/555821) | Wyrok
 - 2024-06-11 | SO | [I ACa 1247/22](https://www.saos.org.pl/judgments/527883) | Wyrok
 - 2024-06-05 | SO | [I ACa 3077/23](https://www.saos.org.pl/judgments/525878) | Wyrok
 - 2024-06-05 | SO | [I ACa 663/23](https://www.saos.org.pl/judgments/525692) | Wyrok
@@ -210,21 +269,32 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Po
 - 2024-06-04 | SO | [I ACa 1012/22](https://www.saos.org.pl/judgments/525558) | Wyrok
 - 2024-05-31 | SO | [I ACa 372/24](https://www.saos.org.pl/judgments/522374) | Wyrok
 - 2024-05-29 | SO | [I ACa 3537/23](https://www.saos.org.pl/judgments/528769) | Wyrok
+- 2024-05-28 | SO | [I ACa 950/24](https://www.saos.org.pl/judgments/555134) | Wyrok
 - 2024-05-28 | SO | [I ACa 524/23](https://www.saos.org.pl/judgments/522375) | Wyrok
 - 2024-05-16 | SO | [I ACa 2679/23](https://www.saos.org.pl/judgments/524544) | Wyrok
 - 2024-05-15 | SO | [I ACa 1494/23](https://www.saos.org.pl/judgments/518179) | Wyrok
+- 2024-05-10 | SO | [I ACa 76/24](https://www.saos.org.pl/judgments/555133) | Wyrok
 - 2024-05-09 | SO | [I ACa 3927/23](https://www.saos.org.pl/judgments/494139) | Wyrok
 - 2024-05-06 | SO | [I ACa 2961/23](https://www.saos.org.pl/judgments/525356) | Wyrok
 - 2024-04-18 | SO | [I ACa 707/22](https://www.saos.org.pl/judgments/521593) | Wyrok
 - 2024-04-16 | SO | [I ACa 2457/22](https://www.saos.org.pl/judgments/533364) | Wyrok
+- 2024-04-12 | SO | [I ACa 395/23](https://www.saos.org.pl/judgments/551971) | Wyrok
+- 2024-04-12 | SO | [I ACa 595/23](https://www.saos.org.pl/judgments/551834) | Wyrok
+- 2024-04-11 | SO | [I ACa 2748/23](https://www.saos.org.pl/judgments/551814) | Wyrok
+- 2024-04-03 | SO | [I ACa 2945/22](https://www.saos.org.pl/judgments/551817) | Wyrok
 - 2024-04-03 | SO | [I ACa 484/24](https://www.saos.org.pl/judgments/524773) | Wyrok
 - 2024-03-28 | SO | [I ACa 1412/23](https://www.saos.org.pl/judgments/531477) | Wyrok
 - 2024-03-22 | SO | [I ACa 36/24](https://www.saos.org.pl/judgments/528299) | Wyrok
+- 2024-03-21 | SO | [I ACa 2121/22](https://www.saos.org.pl/judgments/551800) | Wyrok
 - 2024-03-21 | SO | [I ACa 3401/23](https://www.saos.org.pl/judgments/520889) | Wyrok
 - 2024-03-20 | SO | [I ACa 2951/23](https://www.saos.org.pl/judgments/544823) | Wyrok
 - 2024-03-20 | SO | [I ACa 2837/23](https://www.saos.org.pl/judgments/544822) | Wyrok
+- 2024-03-19 | SO | [I ACa 2314/22](https://www.saos.org.pl/judgments/554431) | Wyrok
+- 2024-03-15 | SO | [I ACa 2604/22](https://www.saos.org.pl/judgments/554432) | Wyrok
+- 2024-03-15 | SO | [I ACa 2044/23](https://www.saos.org.pl/judgments/551794) | Wyrok
 - 2024-03-14 | SO | [I ACa 1020/22](https://www.saos.org.pl/judgments/520064) | Wyrok
 - 2024-03-12 | SO | [I ACa 2967/23](https://www.saos.org.pl/judgments/519729) | Wyrok
+- 2024-03-08 | SO | [I ACa 2112/22](https://www.saos.org.pl/judgments/551798) | Wyrok
 - 2024-03-08 | SO | [I ACa 2032/23](https://www.saos.org.pl/judgments/546552) | Wyrok
 - 2024-03-06 | SO | [I ACa 1003/22](https://www.saos.org.pl/judgments/521086) | Wyrok
 - 2024-03-04 | SO | [V ACa 513/22](https://www.saos.org.pl/judgments/544782) | Wyrok
@@ -333,6 +403,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Po
 - 2023-06-20 | SO | [I ACa 1176/22](https://www.saos.org.pl/judgments/493424) | Wyrok
 - 2023-06-20 | SO | [I ACa 1151/22](https://www.saos.org.pl/judgments/493406) | Wyrok
 - 2023-06-19 | SO | [I ACa 2628/22](https://www.saos.org.pl/judgments/493973) | Wyrok
+- 2023-06-16 | SO | [I ACa 1524/22](https://www.saos.org.pl/judgments/552032) | Wyrok
 - 2023-06-15 | SO | [I ACa 651/22](https://www.saos.org.pl/judgments/517003) | Wyrok
 - 2023-06-14 | SO | [I ACa 843/22](https://www.saos.org.pl/judgments/523894) | Wyrok
 - 2023-06-14 | SO | [I ACa 405/22](https://www.saos.org.pl/judgments/494156) | Wyrok
@@ -342,6 +413,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Po
 - 2023-06-06 | SO | [I ACa 1498/22](https://www.saos.org.pl/judgments/516379) | Wyrok
 - 2023-06-06 | SO | [I ACa 927/22](https://www.saos.org.pl/judgments/494749) | Wyrok
 - 2023-06-01 | SO | [I ACa 505/22](https://www.saos.org.pl/judgments/494255) | Wyrok
+- 2023-05-31 | SO | [I ACa 726/22](https://www.saos.org.pl/judgments/552047) | Wyrok
 - 2023-05-30 | SO | [I ACa 1289/22](https://www.saos.org.pl/judgments/516367) | Wyrok
 - 2023-05-30 | SO | [I ACa 628/23](https://www.saos.org.pl/judgments/491172) | Wyrok
 - 2023-05-25 | SO | [I ACa 2434/22](https://www.saos.org.pl/judgments/493938) | Wyrok
@@ -350,6 +422,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Po
 - 2023-05-24 | SO | [I ACa 572/23](https://www.saos.org.pl/judgments/490693) | Wyrok
 - 2023-05-24 | SO | [I ACa 1151/22](https://www.saos.org.pl/judgments/490100) | Wyrok
 - 2023-05-23 | SO | [I ACa 536/22](https://www.saos.org.pl/judgments/492217) | Wyrok
+- 2023-05-17 | SO | [I ACa 977/22](https://www.saos.org.pl/judgments/552052) | Wyrok
 - 2023-05-17 | SO | [I ACa 634/22](https://www.saos.org.pl/judgments/494415) | Wyrok
 - 2023-05-16 | SO | [V ACa 123/22](https://www.saos.org.pl/judgments/528511) | Wyrok
 - 2023-05-10 | SO | [I ACa 1573/21](https://www.saos.org.pl/judgments/532700) | Wyrok
@@ -408,6 +481,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Po
 - 2023-02-06 | SO | [I ACa 1300/22](https://www.saos.org.pl/judgments/485062) | Wyrok
 - 2023-01-30 | SO | [I ACa 777/22](https://www.saos.org.pl/judgments/488038) | Wyrok
 - 2023-01-26 | SO | [I ACa 1065/22](https://www.saos.org.pl/judgments/493314) | Wyrok
+- 2023-01-25 | SO | [V ACa 1097/22](https://www.saos.org.pl/judgments/549310) | Wyrok
 - 2023-01-24 | SO | [V ACa 926/22](https://www.saos.org.pl/judgments/509870) | Wyrok
 - 2023-01-24 | SO | [V ACa 866/22](https://www.saos.org.pl/judgments/509863) | Wyrok
 - 2023-01-20 | SO | [I ACa 596/22](https://www.saos.org.pl/judgments/494367) | Wyrok
@@ -458,6 +532,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Po
 - 2022-09-29 | SO | [VI ACa 740/21](https://www.saos.org.pl/judgments/477484) | Wyrok
 - 2022-09-28 | SO | [I ACa 168/22](https://www.saos.org.pl/judgments/516389) | Wyrok
 - 2022-09-28 | SO | [V ACa 102/22](https://www.saos.org.pl/judgments/509692) | Wyrok
+- 2022-09-27 | SO | [I ACa 1008/21](https://www.saos.org.pl/judgments/555011) | Wyrok
 - 2022-09-23 | SO | [I ACa 379/22](https://www.saos.org.pl/judgments/494123) | Wyrok
 - 2022-09-22 | SO | [I ACa 498/22](https://www.saos.org.pl/judgments/516434) | Wyrok
 - 2022-09-15 | SO | [I ACa 328/22](https://www.saos.org.pl/judgments/494069) | Wyrok
@@ -571,13 +646,17 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Po
 - 2019-12-19 | SO | [I ACa 1/19](https://www.saos.org.pl/judgments/493247) | Wyrok
 - 2019-12-11 | SO | [I ACa 91/19](https://www.saos.org.pl/judgments/410124) | Wyrok
 - 2019-06-18 | SO | [I ACa 537/18](https://www.saos.org.pl/judgments/387752) | Wyrok
+- 2026-05-11 | SO | [I ACa 2776/24](https://www.saos.org.pl/judgments/555033) | Uzasadnienie
+- 2025-03-07 | SO | [I ACa 185/24](https://www.saos.org.pl/judgments/555816) | Uzasadnienie
 - 2025-02-27 | SO | [I ACa 72/24](https://www.saos.org.pl/judgments/527701) | Uzasadnienie
 - 2024-11-28 | SO | [I ACa 539/24](https://www.saos.org.pl/judgments/535780) | Uzasadnienie
 - 2024-11-22 | SO | [I ACa 2224/24](https://www.saos.org.pl/judgments/536599) | Uzasadnienie
 - 2022-08-26 | SO | [I ACa 387/22](https://www.saos.org.pl/judgments/490040) | Uzasadnienie
 - 2022-07-07 | SO | [I ACa 922/21](https://www.saos.org.pl/judgments/494736) | Uzasadnienie
 - 2024-12-20 | SO | [II Ca 1459/23](https://www.saos.org.pl/judgments/530374) | Wyrok
+- 2024-07-04 | SO | [XV Ca 855/23](https://www.saos.org.pl/judgments/550221) | Wyrok
 - 2024-07-02 | SO | [II Ca 1503/23](https://www.saos.org.pl/judgments/522908) | Wyrok
+- 2024-06-06 | SO | [XV Ca 1587/23](https://www.saos.org.pl/judgments/550217) | Wyrok
 - 2024-01-31 | SO | [XV Ca 788/23](https://www.saos.org.pl/judgments/514950) | Wyrok
 - 2023-12-15 | SO | [II Ca 2206/22](https://www.saos.org.pl/judgments/501827) | Wyrok
 - 2023-05-25 | SO | [XV Ca 594/23](https://www.saos.org.pl/judgments/514944) | Wyrok
@@ -592,6 +671,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Po
 - 2022-10-12 | SO | [II Ca 111/22](https://www.saos.org.pl/judgments/482219) | Wyrok
 - 2022-06-06 | SO | [XV Ca 398/22](https://www.saos.org.pl/judgments/482790) | Wyrok
 - 2022-04-20 | SO | [I C 797/20](https://www.saos.org.pl/judgments/464986) | Wyrok
+- 2026-07-14 | SO | [III Ca 1054/25](https://www.saos.org.pl/judgments/553281) | Uzasadnienie
 - 2024-07-22 | SO | [III Ca 159/22](https://www.saos.org.pl/judgments/541319) | Uzasadnienie
 - 2024-07-02 | SO | [III Ca 237/24](https://www.saos.org.pl/judgments/541136) | Uzasadnienie
 - 2024-06-17 | SO | [III Ca 2000/22](https://www.saos.org.pl/judgments/536467) | Uzasadnienie
@@ -644,9 +724,10 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Po
 - 2011-06-15 | TK | [K 2/09](https://www.saos.org.pl/judgments/110254) | Wyrok ★
 - 2012-10-05 | SO | [I ACa 701/12](https://www.saos.org.pl/judgments/5858) | Wyrok
 
-## art. 30 (16)
+## art. 30 (17)
 
 - 2025-11-24 | SO | [I ACa 1961/25](https://www.saos.org.pl/judgments/539990) | Wyrok
+- 2024-12-12 | SO | [I ACa 513/24](https://www.saos.org.pl/judgments/550239) | Wyrok
 - 2024-12-12 | SO | [V ACa 960/23](https://www.saos.org.pl/judgments/532610) | Wyrok
 - 2024-11-06 | SO | [I ACa 2080/24](https://www.saos.org.pl/judgments/534112) | Wyrok
 - 2024-10-16 | SO | [I ACa 3129/23](https://www.saos.org.pl/judgments/531625) | Wyrok
@@ -669,13 +750,20 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Po
 - 2008-08-07 | KIO | [KIO/UZP 766/08](https://www.saos.org.pl/judgments/112975) | Wyrok
 - 2008-04-02 | KIO | [KIO/UZP 237/08](https://www.saos.org.pl/judgments/112538) | Wyrok
 
-## art. 32 (153)
+## art. 32 (183)
 
 - 2002-02-14 | SN | [III CZP 81/01](https://www.saos.org.pl/judgments/81208) | Uchwała ★
+- 2026-10-07 | SO | [I ACa 514/24](https://www.saos.org.pl/judgments/556038) | Wyrok
+- 2026-05-22 | SO | [I ACa 3057/24](https://www.saos.org.pl/judgments/557234) | Wyrok
+- 2026-05-20 | SO | [I ACa 2144/24](https://www.saos.org.pl/judgments/555967) | Wyrok
+- 2026-04-08 | SO | [I ACa 4592/24](https://www.saos.org.pl/judgments/552292) | Wyrok
+- 2026-04-07 | SO | [I ACa 1071/23](https://www.saos.org.pl/judgments/552286) | Wyrok
+- 2026-03-27 | SO | [I ACa 2267/24](https://www.saos.org.pl/judgments/551033) | Wyrok
 - 2026-02-23 | SO | [I ACa 1170/24](https://www.saos.org.pl/judgments/546550) | Wyrok
 - 2026-02-09 | SO | [I ACa 805/23](https://www.saos.org.pl/judgments/547470) | Wyrok
 - 2026-01-09 | SO | [I ACa 1093/24](https://www.saos.org.pl/judgments/543367) | Wyrok
 - 2025-12-01 | SO | [I ACa 33/23](https://www.saos.org.pl/judgments/541495) | Wyrok
+- 2025-11-27 | SO | [I ACa 581/23](https://www.saos.org.pl/judgments/547875) | Wyrok
 - 2025-11-25 | SO | [I ACa 4241/24](https://www.saos.org.pl/judgments/540056) | Wyrok
 - 2025-11-04 | SO | [I ACa 3433/23](https://www.saos.org.pl/judgments/538136) | Wyrok
 - 2025-11-03 | SO | [I ACa 2075/24](https://www.saos.org.pl/judgments/539886) | Wyrok
@@ -683,24 +771,31 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Po
 - 2025-09-23 | SO | [I ACa 172/23](https://www.saos.org.pl/judgments/543515) | Wyrok
 - 2025-09-19 | SO | [I ACa 35/23](https://www.saos.org.pl/judgments/544342) | Wyrok
 - 2025-09-11 | SO | [I ACa 2002/24](https://www.saos.org.pl/judgments/547347) | Wyrok
+- 2025-07-24 | SO | [I ACa 542/23](https://www.saos.org.pl/judgments/549466) | Wyrok
 - 2025-07-22 | SO | [I ACa 2069/22](https://www.saos.org.pl/judgments/542618) | Wyrok
 - 2025-07-18 | SO | [I ACa 707/23](https://www.saos.org.pl/judgments/537991) | Wyrok
 - 2025-07-17 | SO | [I ACa 1698/22](https://www.saos.org.pl/judgments/543136) | Wyrok
 - 2025-07-17 | SO | [I ACa 1506/22](https://www.saos.org.pl/judgments/542508) | Wyrok
+- 2025-06-17 | SO | [I ACa 2106/23](https://www.saos.org.pl/judgments/547845) | Wyrok
 - 2025-06-04 | SO | [I ACa 35/24](https://www.saos.org.pl/judgments/539267) | Wyrok
 - 2025-05-29 | SO | [I ACa 1659/22](https://www.saos.org.pl/judgments/542110) | Wyrok
 - 2025-05-22 | SO | [I ACa 1929/22](https://www.saos.org.pl/judgments/540310) | Wyrok
 - 2025-05-15 | SO | [I ACa 1948/22](https://www.saos.org.pl/judgments/542112) | Wyrok
+- 2025-05-12 | SO | [I ACa 2593/23](https://www.saos.org.pl/judgments/549747) | Wyrok
 - 2025-04-24 | SO | [I ACa 3091/23](https://www.saos.org.pl/judgments/532976) | Wyrok
 - 2025-04-17 | SO | [I ACa 2618/23](https://www.saos.org.pl/judgments/546620) | Wyrok
+- 2025-04-15 | SO | [I ACa 3075/23](https://www.saos.org.pl/judgments/555855) | Wyrok
 - 2025-04-11 | SO | [I ACa 2325/23](https://www.saos.org.pl/judgments/546616) | Wyrok
 - 2025-04-08 | SO | [I ACa 1478/22](https://www.saos.org.pl/judgments/539516) | Wyrok
 - 2025-03-28 | SO | [I ACa 829/23](https://www.saos.org.pl/judgments/546008) | Wyrok
 - 2025-03-28 | SO | [I ACa 3220/23](https://www.saos.org.pl/judgments/525563) | Wyrok
+- 2025-03-27 | SO | [I ACa 2309/23](https://www.saos.org.pl/judgments/555831) | Wyrok
 - 2025-03-27 | SO | [I ACa 1377/22](https://www.saos.org.pl/judgments/538034) | Wyrok
 - 2025-03-18 | SO | [I ACa 2077/23](https://www.saos.org.pl/judgments/525561) | Wyrok
 - 2025-02-28 | SO | [I ACa 2053/22](https://www.saos.org.pl/judgments/543518) | Wyrok
+- 2025-02-26 | SO | [I ACa 2552/23](https://www.saos.org.pl/judgments/552158) | Wyrok
 - 2025-02-17 | SO | [I ACa 1123/24](https://www.saos.org.pl/judgments/536903) | Wyrok
+- 2025-02-13 | SO | [I ACa 2416/23](https://www.saos.org.pl/judgments/552155) | Wyrok
 - 2025-01-28 | SO | [I ACa 1248/22](https://www.saos.org.pl/judgments/539639) | Wyrok
 - 2024-12-19 | SO | [I ACa 1626/22](https://www.saos.org.pl/judgments/533846) | Wyrok
 - 2024-12-13 | SO | [I ACa 1618/23](https://www.saos.org.pl/judgments/547129) | Wyrok
@@ -711,19 +806,30 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Po
 - 2024-11-15 | SO | [I ACa 1118/23](https://www.saos.org.pl/judgments/533421) | Wyrok
 - 2024-11-14 | SO | [I ACa 1356/23](https://www.saos.org.pl/judgments/533844) | Wyrok
 - 2024-11-07 | SO | [I ACa 1036/22](https://www.saos.org.pl/judgments/531805) | Wyrok
+- 2024-10-29 | SO | [V ACa 2257/24](https://www.saos.org.pl/judgments/551658) | Wyrok
 - 2024-10-16 | SO | [I ACa 1997/23](https://www.saos.org.pl/judgments/531964) | Wyrok
 - 2024-09-10 | SO | [I ACa 821/23](https://www.saos.org.pl/judgments/544199) | Wyrok
 - 2024-09-09 | SO | [V ACa 873/23](https://www.saos.org.pl/judgments/547621) | Wyrok
 - 2024-09-03 | SO | [I ACa 891/22](https://www.saos.org.pl/judgments/494696) | Wyrok
 - 2024-09-02 | SO | [I ACa 586/23](https://www.saos.org.pl/judgments/546674) | Wyrok
+- 2024-08-21 | SO | [V ACa 1828/23](https://www.saos.org.pl/judgments/554886) | Wyrok
 - 2024-07-31 | SO | [I ACa 1841/23](https://www.saos.org.pl/judgments/541802) | Wyrok
 - 2024-07-08 | SO | [I ACa 1909/22](https://www.saos.org.pl/judgments/543858) | Wyrok
+- 2024-07-01 | SO | [V ACa 1633/22](https://www.saos.org.pl/judgments/554048) | Wyrok
 - 2024-06-27 | SO | [I ACa 1625/23](https://www.saos.org.pl/judgments/541800) | Wyrok
+- 2024-06-14 | SO | [I ACa 1454/23](https://www.saos.org.pl/judgments/555814) | Wyrok
+- 2024-06-13 | SO | [I ACa 580/23](https://www.saos.org.pl/judgments/555131) | Wyrok
+- 2024-06-11 | SO | [I ACa 197/23](https://www.saos.org.pl/judgments/555821) | Wyrok
 - 2024-06-11 | SO | [I ACa 1247/22](https://www.saos.org.pl/judgments/527883) | Wyrok
 - 2024-06-05 | SO | [I ACa 663/23](https://www.saos.org.pl/judgments/525692) | Wyrok
 - 2024-06-04 | SO | [I ACa 1012/22](https://www.saos.org.pl/judgments/525558) | Wyrok
 - 2024-05-28 | SO | [I ACa 524/23](https://www.saos.org.pl/judgments/522375) | Wyrok
+- 2024-04-12 | SO | [I ACa 395/23](https://www.saos.org.pl/judgments/551971) | Wyrok
 - 2024-03-28 | SO | [I ACa 1412/23](https://www.saos.org.pl/judgments/531477) | Wyrok
+- 2024-03-15 | SO | [I ACa 2604/22](https://www.saos.org.pl/judgments/554432) | Wyrok
+- 2024-03-15 | SO | [I ACa 2044/23](https://www.saos.org.pl/judgments/551794) | Wyrok
+- 2024-03-15 | SO | [V ACa 46/23](https://www.saos.org.pl/judgments/548405) | Wyrok
+- 2024-03-08 | SO | [I ACa 2112/22](https://www.saos.org.pl/judgments/551798) | Wyrok
 - 2024-03-01 | SO | [V ACa 1242/23](https://www.saos.org.pl/judgments/541869) | Wyrok
 - 2024-02-29 | SO | [I ACa 2190/22](https://www.saos.org.pl/judgments/533360) | Wyrok
 - 2024-02-12 | SO | [I ACa 742/22](https://www.saos.org.pl/judgments/519093) | Wyrok
@@ -753,9 +859,11 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Po
 - 2023-06-22 | SO | [I ACa 1447/22](https://www.saos.org.pl/judgments/493629) | Wyrok
 - 2023-06-21 | SO | [I ACa 1144/21](https://www.saos.org.pl/judgments/493392) | Wyrok
 - 2023-06-20 | SO | [I ACa 1176/22](https://www.saos.org.pl/judgments/493424) | Wyrok
+- 2023-06-16 | SO | [I ACa 1524/22](https://www.saos.org.pl/judgments/552032) | Wyrok
 - 2023-06-14 | SO | [I ACa 843/22](https://www.saos.org.pl/judgments/523894) | Wyrok
 - 2023-06-13 | SO | [I ACa 953/22](https://www.saos.org.pl/judgments/494781) | Wyrok
 - 2023-06-01 | SO | [I ACa 505/22](https://www.saos.org.pl/judgments/494255) | Wyrok
+- 2023-05-31 | SO | [I ACa 726/22](https://www.saos.org.pl/judgments/552047) | Wyrok
 - 2023-05-25 | SO | [I ACa 2434/22](https://www.saos.org.pl/judgments/493938) | Wyrok
 - 2023-05-24 | SO | [I ACa 572/23](https://www.saos.org.pl/judgments/490693) | Wyrok
 - 2023-04-27 | SO | [I ACa 205/22](https://www.saos.org.pl/judgments/493879) | Wyrok
@@ -778,6 +886,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Po
 - 2022-11-04 | SO | [V ACa 229/22](https://www.saos.org.pl/judgments/477907) | Wyrok
 - 2022-10-28 | SO | [V ACa 491/22](https://www.saos.org.pl/judgments/509806) | Wyrok
 - 2022-10-21 | SO | [V ACa 434/22](https://www.saos.org.pl/judgments/509789) | Wyrok
+- 2022-09-27 | SO | [I ACa 1008/21](https://www.saos.org.pl/judgments/555011) | Wyrok
 - 2022-09-13 | SO | [I ACa 66/22](https://www.saos.org.pl/judgments/486017) | Wyrok
 - 2022-09-07 | SO | [V ACa 102/22](https://www.saos.org.pl/judgments/475734) | Wyrok
 - 2022-08-24 | SO | [I ACa 186/22](https://www.saos.org.pl/judgments/485158) | Wyrok
@@ -811,7 +920,9 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Po
 - 2016-11-02 | SO | [I ACa 446/16](https://www.saos.org.pl/judgments/262362) | Wyrok
 - 2022-08-26 | SO | [I ACa 387/22](https://www.saos.org.pl/judgments/490040) | Uzasadnienie
 - 2024-12-20 | SO | [II Ca 1459/23](https://www.saos.org.pl/judgments/530374) | Wyrok
+- 2024-07-04 | SO | [XV Ca 855/23](https://www.saos.org.pl/judgments/550221) | Wyrok
 - 2024-07-02 | SO | [II Ca 1503/23](https://www.saos.org.pl/judgments/522908) | Wyrok
+- 2024-06-06 | SO | [XV Ca 1587/23](https://www.saos.org.pl/judgments/550217) | Wyrok
 - 2024-01-31 | SO | [XV Ca 788/23](https://www.saos.org.pl/judgments/514950) | Wyrok
 - 2023-12-15 | SO | [II Ca 2206/22](https://www.saos.org.pl/judgments/501827) | Wyrok
 - 2023-05-25 | SO | [XV Ca 594/23](https://www.saos.org.pl/judgments/514944) | Wyrok
@@ -880,8 +991,9 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Po
 
 - 2025-04-08 | SO | [I ACa 1478/22](https://www.saos.org.pl/judgments/539516) | Wyrok
 
-## (ogólnie) (61)
+## (ogólnie) (70)
 
+- 2026-05-18 | SO | [I ACa 3474/24](https://www.saos.org.pl/judgments/554278) | Wyrok
 - 2026-02-13 | SO | [I ACa 1317/24](https://www.saos.org.pl/judgments/543850) | Wyrok
 - 2025-12-18 | SO | [I ACa 731/25](https://www.saos.org.pl/judgments/545921) | Wyrok
 - 2025-11-28 | SO | [I ACa 433/24](https://www.saos.org.pl/judgments/545920) | Wyrok
@@ -893,8 +1005,12 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Po
 - 2025-05-28 | SO | [I ACa 3051/23](https://www.saos.org.pl/judgments/546659) | Wyrok
 - 2025-05-16 | SO | [I ACa 2853/23](https://www.saos.org.pl/judgments/546656) | Wyrok
 - 2025-04-15 | SO | [I ACa 2424/23](https://www.saos.org.pl/judgments/546617) | Wyrok
+- 2025-04-11 | SO | [I ACa 43/25](https://www.saos.org.pl/judgments/555869) | Wyrok
 - 2025-04-11 | SO | [I ACa 2445/23](https://www.saos.org.pl/judgments/546618) | Wyrok
+- 2025-03-27 | SO | [I ACa 2322/23](https://www.saos.org.pl/judgments/555833) | Wyrok
+- 2025-03-27 | SO | [I ACa 2233/23](https://www.saos.org.pl/judgments/555828) | Wyrok
 - 2025-03-06 | SO | [I ACa 2223/23](https://www.saos.org.pl/judgments/547547) | Wyrok
+- 2025-02-10 | SO | [I ACa 1574/23](https://www.saos.org.pl/judgments/555815) | Wyrok
 - 2024-11-29 | SO | [I ACa 1310/23](https://www.saos.org.pl/judgments/547434) | Wyrok
 - 2024-11-29 | SO | [I ACa 1281/23](https://www.saos.org.pl/judgments/547127) | Wyrok
 - 2024-11-21 | SO | [I ACa 1219/23](https://www.saos.org.pl/judgments/539158) | Wyrok
@@ -904,6 +1020,8 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Po
 - 2024-05-28 | SO | [I ACa 2943/22](https://www.saos.org.pl/judgments/522265) | Wyrok
 - 2024-05-23 | SO | [I ACa 2846/22](https://www.saos.org.pl/judgments/494010) | Wyrok
 - 2024-04-30 | SO | [I ACa 2893/22](https://www.saos.org.pl/judgments/531185) | Wyrok
+- 2024-04-16 | SO | [I ACa 3886/23](https://www.saos.org.pl/judgments/551827) | Wyrok
+- 2024-03-19 | SO | [I ACa 2050/23](https://www.saos.org.pl/judgments/554430) | Wyrok
 - 2024-03-18 | SO | [I ACa 521/24](https://www.saos.org.pl/judgments/520176) | Wyrok
 - 2024-02-29 | SO | [I ACa 2533/22](https://www.saos.org.pl/judgments/546054) | Wyrok
 - 2024-02-27 | SO | [I ACa 2340/22](https://www.saos.org.pl/judgments/533220) | Wyrok
@@ -928,6 +1046,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Po
 - 2023-06-23 | SO | [I ACa 1229/22](https://www.saos.org.pl/judgments/493464) | Wyrok
 - 2023-06-16 | SO | [I ACa 993/22](https://www.saos.org.pl/judgments/531192) | Wyrok
 - 2023-06-12 | SO | [I ACa 204/23](https://www.saos.org.pl/judgments/493876) | Wyrok
+- 2023-05-29 | SO | [I ACa 908/22](https://www.saos.org.pl/judgments/552051) | Wyrok
 - 2023-04-21 | SO | [I ACa 1043/22](https://www.saos.org.pl/judgments/493290) | Wyrok
 - 2023-04-06 | SO | [I ACa 461/22](https://www.saos.org.pl/judgments/518780) | Wyrok
 - 2023-03-31 | SO | [I ACa 859/22](https://www.saos.org.pl/judgments/518785) | Wyrok
@@ -939,6 +1058,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. o Narodowym Banku Po
 - 2023-01-27 | SO | [I ACa 255/22](https://www.saos.org.pl/judgments/488717) | Wyrok
 - 2023-01-24 | SO | [I ACa 400/22](https://www.saos.org.pl/judgments/488903) | Wyrok
 - 2022-05-17 | SO | [I ACa 1505/21](https://www.saos.org.pl/judgments/475585) | Wyrok
+- 2026-10-05 | SO | [III Ca 1386/26](https://www.saos.org.pl/judgments/553292) | Uzasadnienie
 - 2023-02-15 | SO | [III Ca 624/22](https://www.saos.org.pl/judgments/506643) | Uzasadnienie
 - 2022-12-21 | SO | [III Ca 615/22](https://www.saos.org.pl/judgments/506637) | Uzasadnienie
 - 2022-11-08 | SO | [III Ca 561/22](https://www.saos.org.pl/judgments/491397) | Uzasadnienie

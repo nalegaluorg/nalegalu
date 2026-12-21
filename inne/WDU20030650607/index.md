@@ -1,0 +1,63 @@
+---
+title: "Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 4 kwietnia 2003 r. w sprawie sposobów postępowania w zakresie kontroli weterynaryjnej w przypadku wprowadzania i wyprowadzania towarów do składu celnego, wolnego obszaru celnego lub składu wolnocłowego"
+address: WDU20030650607
+eli: DU/2003/607
+publisher: DU
+year: 2003
+pos: 607
+act_type: Rozporządzenie
+status: "nieobowiązujący - uchylona podstawa prawna"
+domain: null
+source: pdf
+---
+
+# Dziennik Ustaw Nr 65 — 4229 — Poz. 607 ROZPORZÑDZENIE MINISTRA ROLNICTWA IROZWOJU WSI zdnia 4 kwietnia 2003 r.
+
+| Pole | Wartość |
+|---|---|
+| Adres publikacyjny | Dz.U. 2003 nr 65 poz. 607 |
+| ISAP | WDU20030650607 |
+| Typ aktu | Rozporządzenie |
+| Status | nieobowiązujący - uchylona podstawa prawna |
+| W mocy | tak |
+| Data ogłoszenia | 2003-04-04 |
+| Data wydania | 2003-04-16 |
+| Ostatnia zmiana | 2026-10-06 |
+| Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20030650607) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2003/607/text.pdf) |
+
+wsprawie sposobów postępowania wzakresie kontroli weterynaryjnej wprzypadku wprowadzania iwyprowadzania towarów do składu celnego, wolnego obszaru celnego lub składu wolnocłowego Na podstawie art. 11 ust. 10 pkt 1 ustawy z dnia 5. Kontrolę fizyczną towarów, o których mowa 24 kwietnia 1997 r. o zwalczaniu chorób zakaênych wust. 3 i4, przeprowadza się, jeżeli wystąpi podejrzezwierząt, badaniu zwierząt rzeênych i mięsa oraz o In- nie zagrożenia zdrowia zwierząt lub zagrożenia zdrospekcji Weterynaryjnej (Dz. U. z1999 r. Nr 66, poz. 752, wia publicznego.
+zpóên. zm. ) zarządza się, co następuje:
+6. Każda partia przesyłki towarów niespełniających
+§ 1. Towary przywożone zzamiarem ich składowa- wymagań przywozowych przechowywana w składzie nia w składzie celnym, wolnym obszarze celnym lub celnym lub składzie w wolnym obszarze celnym albo składzie wolnocłowym podlegają kontroli weterynaryj- w składzie wolnocłowym podlega oznaczeniu numenej wpunkcie kontroli granicznej. rem weterynaryjnego świadectwa przekroczenia granicy wystawionego dla danej przesyłki.
+§ 2. Kontrola weterynaryjna, o której mowa w § 1, obejmuje kontrolę dokumentów weterynaryjnych, § 5. 1. Towary niespełniające wymagań przywozokontrolę tożsamości i kontrolę fizyczną w celu spraw- wych przemieszcza się poza skład celny lub skład połodzenia, czy towary przywożone odpowiadają lub nie żony wwolnym obszarze celnym albo wskładzie wolodpowiadają wymaganiom przywozowym. nocłowym jedynie w celu wywozu, nieszkodliwego usunięcia po wcześniejszym ich zdenaturowaniu,
+§ 3. Przemieszczanie towarów do składu celnego, aprodukty przeznaczone do spożycia przez ludzi — na wolnego obszaru celnego lub składu wolnocłowego zaopatrzenie międzynarodowego środka transportu następuje pod nadzorem urzędu celnego pod zamknię- komunikacji morskiej.
+ciem celnym.
+2. Przemieszczanie towarów, o których mowa
+§ 4. 1. Towary niespełniające wymagań przywozo- w ust. 1, odbywa się wyłącznie w zaplombowanych wych składuje się w składzie celnym wyłącznie w taki i szczelnych dla cieczy środkach transportu lub kontesposób, aby były odizolowane od towarów spełniają- nerach, aśrodki transportu lądowego po przewiezieniu cych wymagania przywozowe. towarów, w razie potrzeby, podlegają oczyszczeniu izdezynfekowaniu.
+2. Towary, októrych mowa wust. 1, mogą być poddane obróbce w takim zakresie, w jakim jest ona nie- 3. Towarom niespełniającym wymagań przywozozbędna dla składowania lub podziału przesyłki towa- wych przemieszczanym ze składu celnego lub składu rów na przesyłki częściowe, ale bez naruszenia izmia- położonego w wolnym obszarze celnym albo składzie ny ich opakowań jednostkowych. wolnocłowym towarzyszy oryginał weterynaryjnego świadectwa przekroczenia granicy.
+3. Przesyłki towarów niespełniających wymagań przywozowych wprowadzane do składu celnego, wol- 4. W razie podziału w składzie celnym, w składzie nego obszaru celnego lub składu wolnocłowego pod- położonym w wolnym obszarze celnym albo w skłalegają kontroli dokumentów. dzie wolnocłowym na kilka części przesyłki produktów niespełniających wymagań przywozowych, przezna4. Towary niespełniające wymagań przywozowych, czonych na zaopatrzenie międzynarodowego środka w czasie przechowywania w składzie celnym lub transportu komunikacji morskiej, powiatowy lekarz w składzie położonym w wolnym obszarze celnym al- weterynarii wystawia świadectwo weterynaryjne dla bo wskładzie wolnocłowym oraz przed opuszczeniem każdej partii przesyłki, zawierające numer weterynaryjskładu celnego, podlegają kontroli dokumentów ikon- nego świadectwa przekroczenia granicy.
+troli tożsamości w celu sprawdzenia ich pochodzenia iprzeznaczenia. 5. Wzór świadectwa weterynaryjnego, o którym mowa w ust. 4, określa załącznik do rozporządze——————— nia.
+6. Przesyłka produktów niespełniających wymagań przywozowych, przeznaczona na zaopatrzenie międzynarodowego środka transportu komunikacji morskiej, składająca się z produktów pochodzących z różnych przesyłek, może być zaopatrzona wjedno świadectwo weterynaryjne wystawione przez powiatowego lekarza weterynarii.
+Dziennik Ustaw Nr 65 — 4230 — Poz. 607
+7. Kopie świadectw weterynaryjnych towarzyszą- § 6. Rozporządzenie wchodzi w życie po upływie cych przesyłce towarów przemieszczanych ze składu 14 dni od dnia ogłoszenia.
+celnego, wolnego obszaru celnego lub składu wolnocłowego pozostają wdokumentacji powiatowego lekarza weterynarii. Minister Rolnictwa iRozwoju Wsi: A. Tański WZÓR Âwiadectwo weterynaryjne Nr ...
+1. Pochodzenie produktu: Produkty pochodzą ze składu celnego, składu położonego w wolnym obszarze celnym, składzie wolnocłowym (adres składu) ...................................................................................................................................................
+zatwierdzonego do składowania produktów niespełniających wymagań przywozowych (nr zatwierdzenia składu) .........................................................................................................................................................................
+2. Przeznaczenie produktów: Nazwa statku ...............................................................................................................................................................
+Port postoju statku ......................................................................................................................................................
+Port oraz numer pomieszczeń magazynowych, wktórych przechowywany będzie produkt ..............................
+3. Szczegółowe dane dotyczące przesyłki: Data wysyłki produktów .............................................................................................................................................
+Rodzaj produktów .......................................................................................................................................................
+Państwo pochodzenia produktów ..............................................................................................................................
+Liczba opakowań jednostkowych produktów wprzesyłce ......................................................................................
+Waga przesyłki brutto .................................................................................................................................................
+Waga przesyłki netto ...................................................................................................................................................
+Numer weterynaryjnego świadectwa przekroczenia granicy ...................................................................................
+4. Zaświadczenie: Niniejszym zaświadczam, że produkty opisane wyżej zostały dopuszczone do wysyłki na statek lub pomieszczeń magazynowych wporcie opisanych wyżej.
+Sporządzono w..........................................................................., dnia .......................................................................
+Pieczęć podpis ..................................................................................................
+..................................................................................................
+5. Potwierdzenie dostarczenia przesyłki: Potwierdzam dostarczenie na statek opisany wczęści 2 przesyłki opisanej wczęści 3 świadectwa Miejscowość ........................................................................................, dnia ..............................................................
+Pieczęć podpis ..................................................................................................
+..................................................................................................
+

@@ -8,7 +8,7 @@ pos: 1219
 act_type: Rozporządzenie
 status: obowiązujący
 domain: null
-source: "isap-pdf"
+source: pdf
 ---
 
 # DZIENNIK USTAW RZECZYPOSPOLITEJ  POLSKIEJ Warszawa, dnia 9 sierpnia 2024 r.
@@ -26,7 +26,8 @@ source: "isap-pdf"
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001219) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2024/1219/text.pdf) |
 
 Poz. 1219 1219 ROZPORZĄDZENIE MINISTRA SPORTU I TURYSTYKI1) z dnia 30 lipca 2024 r.
-w sprawie zakresu informacji objętych zleceniem na przeprowadzenie ekspozycji pozamedycznych związanych z oceną fizycznego rozwoju dzieci i młodzieży pod kątem kariery sportowej, tanecznej lub kariery w innej dziedzinie opartej na sprawności fizycznej2) Na podstawie art. 33zi ust. 4 ustawy z dnia 29 listopada 2000 r. – Prawo atomowe (Dz. U. z 2023 r. poz. 1173 i 1890 oraz z 2024 r. poz. 834) zarządza się, co następuje: § 1. Rozporządzenie określa:
+w sprawie zakresu informacji objętych zleceniem na przeprowadzenie ekspozycji pozamedycznych związanych z oceną fizycznego rozwoju dzieci i młodzieży pod kątem kariery sportowej, tanecznej lub kariery w innej dziedzinie opartej na sprawności fizycznej2) Na podstawie art. 33zi ust. 4 ustawy z dnia 29 listopada 2000 r. – Prawo atomowe (Dz. U. z 2023 r. poz. 1173 i 1890 oraz z 2024 r. poz. 834) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
 1) zakres informacji objętych zleceniem na przeprowadzenie ekspozycji służących ocenie fizycznego rozwoju dzieci i młodzieży pod kątem kariery sportowej, tanecznej lub kariery w innej dziedzinie opartej na sprawności fizycznej, zwanym dalej „zleceniem”;
 2) wzór zlecenia.
 § 2. Zlecenie zawiera:

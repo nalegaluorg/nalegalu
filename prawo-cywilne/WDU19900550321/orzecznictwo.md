@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 28 lipca 1990 r. o zmianie ustawy - Kodeks cywilny.*
 
-Łącznie: **487** orzeczeń
-(pominięto 464 orzeczeń sądów rejonowych)
+Łącznie: **492** orzeczeń
+(pominięto 469 orzeczeń sądów rejonowych)
 
 ## art. 1 (48)
 
@@ -97,7 +97,7 @@ Orzeczenia powołujące: *Ustawa z dnia 28 lipca 1990 r. o zmianie ustawy - Kode
 - 2007-05-25 | SN | [I CSK 84/07](https://www.saos.org.pl/judgments/85910) | Wyrok ★
 - 2023-09-20 | SO | [I ACa 447/22](https://www.saos.org.pl/judgments/494193) | Wyrok
 
-## art. 9 (100)
+## art. 9 (101)
 
 - 2002-04-23 | TK | [Ts 168/01](https://www.saos.org.pl/judgments/106225) | Postanowienie ★
 - 2002-02-06 | TK | [Ts 168/01](https://www.saos.org.pl/judgments/106224) | Postanowienie ★
@@ -172,6 +172,7 @@ Orzeczenia powołujące: *Ustawa z dnia 28 lipca 1990 r. o zmianie ustawy - Kode
 - 2015-05-20 | SO | [I Ns 11/15](https://www.saos.org.pl/judgments/170675) | Postanowienie
 - 2014-04-02 | SO | [II Ca 2452/13](https://www.saos.org.pl/judgments/50160) | Postanowienie
 - 2013-11-05 | SO | [II Ca 2304/12](https://www.saos.org.pl/judgments/33133) | Postanowienie
+- 2025-02-11 | SO | [VII Ns 851/21](https://www.saos.org.pl/judgments/555000) | Uzasadnienie
 - 2024-04-10 | SO | [III Ca 1242/23](https://www.saos.org.pl/judgments/531994) | Uzasadnienie
 - 2023-10-20 | SO | [III Ca 757/22](https://www.saos.org.pl/judgments/518440) | Uzasadnienie
 - 2022-10-26 | SO | [I Ns 240/22](https://www.saos.org.pl/judgments/475956) | Zarządzenie
@@ -205,7 +206,7 @@ Orzeczenia powołujące: *Ustawa z dnia 28 lipca 1990 r. o zmianie ustawy - Kode
 - 2019-10-03 | SO | [I AGa 46/19](https://www.saos.org.pl/judgments/435540) | Wyrok
 - 2014-06-18 | SO | [XII C 1135/13](https://www.saos.org.pl/judgments/52652) | Wyrok
 
-## art. 10 (153)
+## art. 10 (154)
 
 - 2003-10-28 | TK | [P 3/03](https://www.saos.org.pl/judgments/106357) | Wyrok ★
 - 2006-01-19 | SN | [III CZP 100/05](https://www.saos.org.pl/judgments/84039) | Uchwała ★
@@ -339,6 +340,7 @@ Orzeczenia powołujące: *Ustawa z dnia 28 lipca 1990 r. o zmianie ustawy - Kode
 - 2014-02-21 | SO | [II Ca 1998/13](https://www.saos.org.pl/judgments/38830) | Postanowienie
 - 2014-01-31 | SO | [II Ca 994/13](https://www.saos.org.pl/judgments/47573) | Postanowienie
 - 2013-11-05 | SO | [II Ca 45/13](https://www.saos.org.pl/judgments/33139) | Postanowienie
+- 2026-07-30 | SO | [I C 1460/23](https://www.saos.org.pl/judgments/554518) | Zarządzenie
 - 2023-01-13 | SO | [III Ca 1182/22](https://www.saos.org.pl/judgments/505527) | Uzasadnienie
 - 2022-10-26 | SO | [I Ns 240/22](https://www.saos.org.pl/judgments/475956) | Zarządzenie
 - 2021-07-20 | SO | [I Ns 118/20](https://www.saos.org.pl/judgments/470413) | Uzasadnienie
@@ -590,7 +592,7 @@ Orzeczenia powołujące: *Ustawa z dnia 28 lipca 1990 r. o zmianie ustawy - Kode
 
 - 2007-05-16 | SN | [III CSK 452/06](https://www.saos.org.pl/judgments/85873) | Wyrok ★
 
-## (ogólnie) (135)
+## (ogólnie) (138)
 
 - 2023-02-23 | SO | [I ACa 139/22](https://www.saos.org.pl/judgments/483714) | Wyrok
 - 2023-02-01 | SO | [V ACa 433/22](https://www.saos.org.pl/judgments/483396) | Wyrok
@@ -627,6 +629,8 @@ Orzeczenia powołujące: *Ustawa z dnia 28 lipca 1990 r. o zmianie ustawy - Kode
 - 2014-12-10 | SO | [II C 182/14](https://www.saos.org.pl/judgments/75609) | Wyrok
 - 2014-04-14 | SO | [II Ca 81/14](https://www.saos.org.pl/judgments/50176) | Wyrok
 - 2014-02-13 | SO | [IV Ca 695/13](https://www.saos.org.pl/judgments/37549) | Wyrok
+- 2026-07-08 | SO | [II Ca 3327/23](https://www.saos.org.pl/judgments/556745) | Postanowienie
+- 2025-07-24 | SO | [II Ca 2285/23](https://www.saos.org.pl/judgments/549479) | Postanowienie
 - 2024-09-26 | SO | [I Ns 111/22](https://www.saos.org.pl/judgments/516222) | Postanowienie
 - 2023-12-12 | SO | [I Ns 1113/22](https://www.saos.org.pl/judgments/518249) | Postanowienie
 - 2023-01-30 | SO | [II Ca 1528/22](https://www.saos.org.pl/judgments/484974) | Postanowienie
@@ -692,6 +696,7 @@ Orzeczenia powołujące: *Ustawa z dnia 28 lipca 1990 r. o zmianie ustawy - Kode
 - 2014-05-13 | SO | [XV Ca 60/14](https://www.saos.org.pl/judgments/171527) | Postanowienie
 - 2013-10-22 | SO | [IV Ca 1189/12](https://www.saos.org.pl/judgments/33809) | Postanowienie
 - 2013-03-13 | SO | [I Ca 43/13](https://www.saos.org.pl/judgments/137837) | Postanowienie
+- 2026-04-03 | SO | [I Ns 67/22](https://www.saos.org.pl/judgments/549512) | Zarządzenie
 - 2024-05-22 | SO | [III Ca 1584/22](https://www.saos.org.pl/judgments/534206) | Uzasadnienie
 - 2024-01-17 | SO | [III Ca 1360/22](https://www.saos.org.pl/judgments/529499) | Uzasadnienie
 - 2023-05-04 | SO | [III Ca 1841/22](https://www.saos.org.pl/judgments/505905) | Uzasadnienie

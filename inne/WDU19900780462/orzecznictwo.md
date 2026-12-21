@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 12 października 1990 r. o Straży Granicznej.*
 
-Łącznie: **87** orzeczeń
-(pominięto 38 orzeczeń sądów rejonowych)
+Łącznie: **90** orzeczeń
+(pominięto 43 orzeczeń sądów rejonowych)
 
 ## art. 1 (4)
 
@@ -16,7 +16,7 @@ Orzeczenia powołujące: *Ustawa z dnia 12 października 1990 r. o Straży Grani
 
 - 2019-08-14 | SO | [II AKa 202/18](https://www.saos.org.pl/judgments/393153) | Wyrok
 
-## art. 9 (20)
+## art. 9 (22)
 
 - 2025-03-26 | SO | [II AKa 508/24](https://www.saos.org.pl/judgments/545277) | Wyrok
 - 2024-05-24 | SO | [II AKa 97/24](https://www.saos.org.pl/judgments/518261) | Wyrok
@@ -35,9 +35,15 @@ Orzeczenia powołujące: *Ustawa z dnia 12 października 1990 r. o Straży Grani
 - 2013-04-18 | SO | [II AKa 46/13](https://www.saos.org.pl/judgments/138763) | Wyrok
 - 2013-02-12 | SO | [I ACa 499/12](https://www.saos.org.pl/judgments/10170) | Wyrok
 - 2013-02-04 | SO | [II AKa 246/12](https://www.saos.org.pl/judgments/138286) | Wyrok
+- 2026-05-18 | SO | [II AKa 168/23](https://www.saos.org.pl/judgments/552405) | Uzasadnienie
 - 2019-03-04 | SO | [II AKa 179/17](https://www.saos.org.pl/judgments/383277) | Uzasadnienie
 - 2019-01-10 | SO | [II AKa 18/18](https://www.saos.org.pl/judgments/399509) | Uzasadnienie
+- 2015-10-05 | SO | [II AKa 112/15](https://www.saos.org.pl/judgments/555065) | Uzasadnienie
 - 2021-05-06 | SO | [IV Ka 445/20](https://www.saos.org.pl/judgments/445547) | Uzasadnienie
+
+## art. 10 (1)
+
+- 2015-10-05 | SO | [II AKa 112/15](https://www.saos.org.pl/judgments/555065) | Uzasadnienie
 
 ## art. 11 (2)
 
@@ -103,10 +109,15 @@ Orzeczenia powołujące: *Ustawa z dnia 12 października 1990 r. o Straży Grani
 
 - 2015-07-08 | SN | [II UK 309/14](https://www.saos.org.pl/judgments/242993) | Wyrok ★
 
-## art. 49 (2)
+## art. 47 (1)
+
+- 2015-10-05 | SO | [II AKa 112/15](https://www.saos.org.pl/judgments/555065) | Uzasadnienie
+
+## art. 49 (3)
 
 - 2002-04-18 | SN | [III RN 200/00](https://www.saos.org.pl/judgments/81346) | Wyrok ★
 - 2022-11-10 | SO | [III APa 3/22](https://www.saos.org.pl/judgments/492022) | Wyrok
+- 2015-10-05 | SO | [II AKa 112/15](https://www.saos.org.pl/judgments/555065) | Uzasadnienie
 
 ## art. 56 (1)
 
@@ -141,12 +152,13 @@ Orzeczenia powołujące: *Ustawa z dnia 12 października 1990 r. o Straży Grani
 
 - 2001-01-11 | SN | [I PKN 183/00](https://www.saos.org.pl/judgments/80221) | Wyrok ★
 
-## art. 82 (5)
+## art. 82 (6)
 
 - 1995-01-25 | TK | [W 14/94](https://www.saos.org.pl/judgments/205680) | Uchwała ★
 - 1995-05-26 | SN | [I PZP 13/95](https://www.saos.org.pl/judgments/76849) | Uchwała ★
 - 2013-06-04 | SN | [II PK 294/12](https://www.saos.org.pl/judgments/101980) | Wyrok ★
 - 2001-03-08 | SN | [III KKO 5/00](https://www.saos.org.pl/judgments/80397) | Postanowienie
+- 2026-08-31 | SO | [VIII Pa 61/26](https://www.saos.org.pl/judgments/551157) | Uzasadnienie
 - 2022-04-21 | SO | [IV P 65/21](https://www.saos.org.pl/judgments/465561) | Uzasadnienie
 
 ## art. 92 (2)

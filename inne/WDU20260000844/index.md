@@ -22,15 +22,29 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-05-29 |
 | Data wydania | 2026-06-25 |
-| Ostatnia zmiana | 2026-06-29 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000844) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/844/text.pdf) |
 
 1. Na podstawie art. 16 ust. 1 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 2 grudnia 2021 r. o wyrobach winiarskich (Dz. U. z 2023 r. poz. 550), z uwzględnieniem stanu prawnego na dzień 28 maja 2026 r. oraz zmian wprowadzonych:
 1) ustawą z dnia 21 maja 2025 r. o zmianie niektórych ustaw w celu deregulacji prawa gospodarczego i administracyjnego oraz doskonalenia zasad opracowywania prawa gospodarczego (Dz. U. poz. 769);
 2) ustawą z dnia 21 listopada 2025 r. o zdrowiu zwierząt (Dz. U. poz. 1795).
 2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje:
-1) art. 31 i art. 48 ustawy z dnia 21 maja 2025 r. o zmianie niektórych ustaw w celu deregulacji prawa gospodarczego i administracyjnego oraz doskonalenia zasad opracowywania prawa gospodarczego (Dz. U. poz. 769), które stanowią: „ Art. 31. 1. Do spraw prowadzonych na podstawie ustawy zmienianej w art. 1, wszczętych i niezakończonych przed dniem wejścia w życie niniejszej ustawy, stosuje się przepisy ustawy zmienianej w art. 1, w brzmieniu dotychczasowym. 2. Do wszczętych i niezakończonych przed dniem wejścia w życie niniejszej ustawy postępowań, o których mowa w: 1) ustawie zmienianej w art. 3 – stosuje się przepisy tej ustawy w brzmieniu dotychczasowym; 2) ustawie zmienianej w art. 8 – stosuje się przepisy tej ustawy w brzmieniu dotychczasowym; 3) ustawie zmienianej w art. 9 – stosuje się przepisy tej ustawy w brzmieniu dotychczasowym; 4) ustawie zmienianej w art. 12 – stosuje się przepisy tej ustawy w brzmieniu dotychczasowym; 5) ustawie zmienianej w art. 13 – stosuje się przepisy tej ustawy w brzmieniu dotychczasowym; 6) ustawie zmienianej w art. 14 – stosuje się przepisy tej ustawy w brzmieniu dotychczasowym; 7) ustawie zmienianej w art. 15 – stosuje się przepisy tej ustawy w brzmieniu dotychczasowym, z wyjątkiem określonym w art. 39; 8) ustawie zmienianej w art. 17 – stosuje się przepisy tej ustawy w brzmieniu dotychczasowym; 9) ustawie zmienianej w art. 20 – stosuje się przepisy tej ustawy w brzmieniu dotychczasowym; 10) ustawie zmienianej w art. 30 – stosuje się przepisy tej ustawy w brzmieniu dotychczasowym.” „Art. 48. Ustawa wchodzi w życie po upływie 30 dni od dnia ogłoszenia, z wyjątkiem: 1) art. 6, art. 11, art. 18, art. 22, art. 24 pkt 4, 7 i 9, art. 38 oraz art. 40 ust. 1 i 2, które wchodzą w życie z dniem 1 stycznia 2026 r.; 2) art. 28 oraz art. 44, które wchodzą w życie po upływie 9 miesięcy od dnia ogłoszenia.”;
-2) art. 147 ustawy z dnia 21 listopada 2025 r. o zdrowiu zwierząt (Dz. U. poz. 1795), który stanowi: „ Art. 147. Ustawa wchodzi w życie po upływie 3 miesięcy od dnia ogłoszenia, z wyjątkiem art. 126 pkt 11, który wchodzi w życie z dniem następującym po dniu ogłoszenia.”. Marszałek Sejmu: W. Czarzasty
+1) art. 31 i art. 48 ustawy z dnia 21 maja 2025 r. o zmianie niektórych ustaw w celu deregulacji prawa gospodarczego i administracyjnego oraz doskonalenia zasad opracowywania prawa gospodarczego (Dz. U. poz. 769), które stanowią: „Art. 31. 1. Do spraw prowadzonych na podstawie ustawy zmienianej w art. 1, wszczętych i niezakończonych przed dniem wejścia w życie niniejszej ustawy, stosuje się przepisy ustawy zmienianej w art. 1, w brzmieniu dotychczasowym.
+2. Do wszczętych i niezakończonych przed dniem wejścia w życie niniejszej ustawy postępowań, o których mowa w:
+1) ustawie zmienianej w art. 3 – stosuje się przepisy tej ustawy w brzmieniu dotychczasowym;
+2) ustawie zmienianej w art. 8 – stosuje się przepisy tej ustawy w brzmieniu dotychczasowym;
+3) ustawie zmienianej w art. 9 – stosuje się przepisy tej ustawy w brzmieniu dotychczasowym;
+4) ustawie zmienianej w art. 12 – stosuje się przepisy tej ustawy w brzmieniu dotychczasowym;
+5) ustawie zmienianej w art. 13 – stosuje się przepisy tej ustawy w brzmieniu dotychczasowym;
+6) ustawie zmienianej w art. 14 – stosuje się przepisy tej ustawy w brzmieniu dotychczasowym;
+7) ustawie zmienianej w art. 15 – stosuje się przepisy tej ustawy w brzmieniu dotychczasowym, z wyjątkiem określonym w art. 39;
+8) ustawie zmienianej w art. 17 – stosuje się przepisy tej ustawy w brzmieniu dotychczasowym;
+9) ustawie zmienianej w art. 20 – stosuje się przepisy tej ustawy w brzmieniu dotychczasowym;
+10) ustawie zmienianej w art. 30 – stosuje się przepisy tej ustawy w brzmieniu dotychczasowym.” „Art. 48. Ustawa wchodzi w życie po upływie 30 dni od dnia ogłoszenia, z wyjątkiem:
+1) art. 6, art. 11, art. 18, art. 22, art. 24 pkt 4, 7 i 9, art. 38 oraz art. 40 ust. 1 i 2, które wchodzą w życie z dniem 1 stycznia 2026 r.;
+2) art. 28 oraz art. 44, które wchodzą w życie po upływie 9 miesięcy od dnia ogłoszenia.”;
+2) art. 147 ustawy z dnia 21 listopada 2025 r. o zdrowiu zwierząt (Dz. U. poz. 1795), który stanowi: „Art. 147. Ustawa wchodzi w życie po upływie 3 miesięcy od dnia ogłoszenia, z wyjątkiem art. 126 pkt 11, który wchodzi w życie z dniem następującym po dniu ogłoszenia.”.
+Marszałek Sejmu: W. Czarzasty
 USTAWA z dnia 2 grudnia 2021 r.
 o wyrobach winiarskich
 

@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 1 kwietnia 2011 r. o zmianie ustawy o przeciwdziałaniu narkomanii oraz niektórych innych ustaw*
 
 Łącznie: **51** orzeczeń
-(pominięto 23 orzeczeń sądów rejonowych)
+(pominięto 24 orzeczeń sądów rejonowych)
 
 ## art. 1 (10)
 

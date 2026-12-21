@@ -6,6 +6,10 @@ saos_id|date|court|case_number|type|score|saos_url
 104575|2014-02-28|SN|IV CSK 304/13|Postanowienie|69|https://www.saos.org.pl/judgments/104575
 540753|2026-01-09|SO|I ACa 1771/25|Wyrok|56|https://www.saos.org.pl/judgments/540753
 531443|2025-06-18|SO|III AUa 3038/20|Wyrok|56|https://www.saos.org.pl/judgments/531443
+552158|2025-02-26|SO|I ACa 2552/23|Wyrok|56|https://www.saos.org.pl/judgments/552158
+552155|2025-02-13|SO|I ACa 2416/23|Wyrok|56|https://www.saos.org.pl/judgments/552155
+552149|2025-01-17|SO|I ACa 2319/23|Wyrok|56|https://www.saos.org.pl/judgments/552149
+550227|2024-12-19|SO|I ACa 1694/23|Wyrok|56|https://www.saos.org.pl/judgments/550227
 531501|2024-11-26|SO|I ACa 424/24|Wyrok|56|https://www.saos.org.pl/judgments/531501
 531806|2024-10-16|SO|I ACa 1154/22|Wyrok|56|https://www.saos.org.pl/judgments/531806
 521101|2024-07-18|SO|I ACa 1813/23|Wyrok|56|https://www.saos.org.pl/judgments/521101
@@ -102,6 +106,7 @@ saos_id|date|court|case_number|type|score|saos_url
 6976|2012-11-13|SO|I ACz 1547/12|Postanowienie|47|https://www.saos.org.pl/judgments/6976
 1818|2012-10-15|SO|III APz 16/12|Postanowienie|47|https://www.saos.org.pl/judgments/1818
 439992|2020-07-17|SO|I ACa 676/19|Uzasadnienie|42|https://www.saos.org.pl/judgments/439992
+554610|2025-07-30|SO|III Pa 4/25|Wyrok|40|https://www.saos.org.pl/judgments/554610
 405515|2019-11-28|SO|V Pa 77/19|Wyrok|40|https://www.saos.org.pl/judgments/405515
 371040|2018-11-15|SO|II Ca 1282/18|Wyrok|40|https://www.saos.org.pl/judgments/371040
 365320|2018-06-05|SO|V Ga 110/18|Wyrok|40|https://www.saos.org.pl/judgments/365320

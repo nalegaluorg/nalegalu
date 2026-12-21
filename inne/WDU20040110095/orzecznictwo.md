@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 18 grudnia 2003 r. o zakładach leczniczych dla zwierząt*
 
 Łącznie: **15** orzeczeń
-(pominięto 6 orzeczeń sądów rejonowych)
+(pominięto 7 orzeczeń sądów rejonowych)
 
 ## art. 1 (2)
 

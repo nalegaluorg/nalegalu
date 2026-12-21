@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Konwencja o Ochronie Praw Człowieka i Podstawowych Wolności sporządzona w Rzymie dnia 4 listopada 1950 r., zmieniona następnie Protokołami nr 3, 5 i 8 oraz uzupełniona Protokołem nr 2.*
 
-Łącznie: **2542** orzeczeń
-(pominięto 618 orzeczeń sądów rejonowych)
+Łącznie: **2564** orzeczeń
+(pominięto 627 orzeczeń sądów rejonowych)
 
 ## art. 0 (1)
 
@@ -259,7 +259,7 @@ Orzeczenia powołujące: *Konwencja o Ochronie Praw Człowieka i Podstawowych Wo
 
 - 2019-08-13 | SO | [II AKz 716/19](https://www.saos.org.pl/judgments/444407) | Postanowienie
 
-## art. 6 (637)
+## art. 6 (640)
 
 - 2015-12-09 | TK | [K 35/15](https://www.saos.org.pl/judgments/206684) | Wyrok ★
 - 2015-12-03 | TK | [K 34/15](https://www.saos.org.pl/judgments/206683) | Wyrok ★
@@ -725,6 +725,8 @@ Orzeczenia powołujące: *Konwencja o Ochronie Praw Człowieka i Podstawowych Wo
 - 2025-07-07 | SO | [III AUa 147/25](https://www.saos.org.pl/judgments/542880) | Wyrok
 - 2025-07-07 | SO | [III AUa 166/25](https://www.saos.org.pl/judgments/541209) | Wyrok
 - 2025-03-13 | SO | [III AUa 904/23](https://www.saos.org.pl/judgments/534710) | Wyrok
+- 2024-12-09 | SO | [III AUa 216/24](https://www.saos.org.pl/judgments/550346) | Wyrok
+- 2024-11-27 | SO | [I ACa 1695/23](https://www.saos.org.pl/judgments/550228) | Wyrok
 - 2023-12-14 | SO | [III APa 8/23](https://www.saos.org.pl/judgments/504635) | Wyrok
 - 2023-09-13 | SO | [I ACa 847/21](https://www.saos.org.pl/judgments/494650) | Wyrok
 - 2023-05-24 | SO | [I ACa 930/21](https://www.saos.org.pl/judgments/494752) | Wyrok
@@ -858,6 +860,7 @@ Orzeczenia powołujące: *Konwencja o Ochronie Praw Człowieka i Podstawowych Wo
 - 2013-03-18 | SO | [V ACz 168/13](https://www.saos.org.pl/judgments/7473) | Postanowienie
 - 2012-12-03 | KIO | [KIO 2538/12](https://www.saos.org.pl/judgments/121476) | Wyrok
 - 2025-12-16 | SO | [II AKa 236/25](https://www.saos.org.pl/judgments/540568) | Uzasadnienie
+- 2025-01-09 | SO | [III AUz 201/24](https://www.saos.org.pl/judgments/553864) | Uzasadnienie
 - 2024-10-30 | SO | [II AKa 267/24](https://www.saos.org.pl/judgments/519471) | Uzasadnienie
 - 2024-02-13 | SO | [II AKo 24/24](https://www.saos.org.pl/judgments/501341) | Uzasadnienie
 - 2020-06-29 | SO | [II AKa 38/20](https://www.saos.org.pl/judgments/420290) | Uzasadnienie
@@ -1867,9 +1870,10 @@ Orzeczenia powołujące: *Konwencja o Ochronie Praw Człowieka i Podstawowych Wo
 
 - 2007-07-26 | SN | [V CSK 121/07](https://www.saos.org.pl/judgments/86373) | Postanowienie
 
-## art. 173 (4)
+## art. 173 (5)
 
 - 2025-07-07 | SO | [III AUa 166/25](https://www.saos.org.pl/judgments/541209) | Wyrok
+- 2024-12-09 | SO | [III AUa 216/24](https://www.saos.org.pl/judgments/550346) | Wyrok
 - 2023-12-14 | SO | [III APa 8/23](https://www.saos.org.pl/judgments/504635) | Wyrok
 - 2022-02-28 | SO | [III AUa 1032/21](https://www.saos.org.pl/judgments/459842) | Wyrok
 - 2024-11-13 | SO | [III AUa 49/24](https://www.saos.org.pl/judgments/520847) | Postanowienie
@@ -1895,9 +1899,10 @@ Orzeczenia powołujące: *Konwencja o Ochronie Praw Człowieka i Podstawowych Wo
 
 - 2010-11-24 | SN | [I KZP 21/10](https://www.saos.org.pl/judgments/93481) | Postanowienie ★
 
-## art. 187 (3)
+## art. 187 (4)
 
 - 2024-07-25 | SO | [III AUa 153/23](https://www.saos.org.pl/judgments/516731) | Wyrok
+- 2024-07-05 | SO | [III AUa 394/24](https://www.saos.org.pl/judgments/550350) | Wyrok
 - 2024-06-20 | SO | [III AUa 1933/22](https://www.saos.org.pl/judgments/504838) | Wyrok
 - 2024-06-20 | SO | [III AUa 10/23](https://www.saos.org.pl/judgments/504655) | Wyrok
 
@@ -1991,7 +1996,7 @@ Orzeczenia powołujące: *Konwencja o Ochronie Praw Człowieka i Podstawowych Wo
 
 - 2014-11-26 | SN | [III CSK 307/13](https://www.saos.org.pl/judgments/167537) | Wyrok ★
 
-## (ogólnie) (1402)
+## (ogólnie) (1420)
 
 - 2026-04-01 | SO | [II AKa 403/24](https://www.saos.org.pl/judgments/546819) | Wyrok
 - 2025-11-19 | SO | [III AUa 497/25](https://www.saos.org.pl/judgments/545510) | Wyrok
@@ -2021,9 +2026,11 @@ Orzeczenia powołujące: *Konwencja o Ochronie Praw Człowieka i Podstawowych Wo
 - 2024-02-29 | SO | [III AUa 19/23](https://www.saos.org.pl/judgments/504833) | Wyrok
 - 2024-02-23 | SO | [II AKa 366/21](https://www.saos.org.pl/judgments/501016) | Wyrok
 - 2024-02-22 | SO | [III AUa 451/22](https://www.saos.org.pl/judgments/504999) | Wyrok
+- 2024-02-21 | SO | [III AUa 567/23](https://www.saos.org.pl/judgments/557265) | Wyrok
 - 2024-02-05 | SO | [II AKa 313/22](https://www.saos.org.pl/judgments/500929) | Wyrok
 - 2024-01-30 | SO | [III AUa 2/23](https://www.saos.org.pl/judgments/504844) | Wyrok
 - 2024-01-24 | SO | [III AUa 1505/22](https://www.saos.org.pl/judgments/504770) | Wyrok
+- 2024-01-18 | SO | [III AUa 598/23](https://www.saos.org.pl/judgments/551340) | Wyrok
 - 2024-01-18 | SO | [III AUa 802/22](https://www.saos.org.pl/judgments/505177) | Wyrok
 - 2023-12-29 | SO | [III AUa 894/21](https://www.saos.org.pl/judgments/505200) | Wyrok
 - 2023-12-29 | SO | [III AUa 742/22](https://www.saos.org.pl/judgments/505150) | Wyrok
@@ -2157,6 +2164,7 @@ Orzeczenia powołujące: *Konwencja o Ochronie Praw Człowieka i Podstawowych Wo
 - 2022-06-30 | SO | [III AUa 114/22](https://www.saos.org.pl/judgments/477339) | Wyrok
 - 2022-06-23 | SO | [III AUa 48/22](https://www.saos.org.pl/judgments/478393) | Wyrok
 - 2022-06-22 | SO | [III AUa 538/21](https://www.saos.org.pl/judgments/483383) | Wyrok
+- 2022-06-15 | SO | [III AUa 1492/21](https://www.saos.org.pl/judgments/555223) | Wyrok
 - 2022-05-31 | SO | [III AUa 93/22](https://www.saos.org.pl/judgments/483791) | Wyrok
 - 2022-05-26 | SO | [III AUa 355/21](https://www.saos.org.pl/judgments/478391) | Wyrok
 - 2022-05-26 | SO | [III AUa 386/21](https://www.saos.org.pl/judgments/477343) | Wyrok
@@ -2494,7 +2502,12 @@ Orzeczenia powołujące: *Konwencja o Ochronie Praw Człowieka i Podstawowych Wo
 - 2008-11-12 | SO | [I ACa 481/08](https://www.saos.org.pl/judgments/12103) | Wyrok
 - 2007-07-03 | SO | [III AUa 177/07](https://www.saos.org.pl/judgments/46862) | Wyrok
 - 2006-02-16 | SO | [II AKa 370/05](https://www.saos.org.pl/judgments/473488) | Wyrok
+- 2026-05-27 | SO | [II S 37/26](https://www.saos.org.pl/judgments/553843) | Postanowienie
+- 2026-05-25 | SO | [II S 29/26](https://www.saos.org.pl/judgments/553834) | Postanowienie
+- 2026-03-27 | SO | [II S 5/26](https://www.saos.org.pl/judgments/552073) | Postanowienie
 - 2026-02-02 | SO | [II AKz 815/25](https://www.saos.org.pl/judgments/540884) | Postanowienie
+- 2025-08-12 | SO | [II S 27/25](https://www.saos.org.pl/judgments/551000) | Postanowienie
+- 2025-08-12 | SO | [II S 25/25](https://www.saos.org.pl/judgments/550999) | Postanowienie
 - 2025-06-11 | SO | [II S 17/25](https://www.saos.org.pl/judgments/532759) | Postanowienie
 - 2024-11-18 | SO | [II S 29/24](https://www.saos.org.pl/judgments/518975) | Postanowienie
 - 2024-09-23 | SO | [II S 25/24](https://www.saos.org.pl/judgments/504347) | Postanowienie
@@ -2557,7 +2570,10 @@ Orzeczenia powołujące: *Konwencja o Ochronie Praw Człowieka i Podstawowych Wo
 - 2013-02-21 | SO | [III AUz 22/13](https://www.saos.org.pl/judgments/6585) | Postanowienie
 - 2012-12-06 | SO | [II AKz 500/12](https://www.saos.org.pl/judgments/136182) | Postanowienie
 - 2012-09-21 | SO | [I ACa 760/12](https://www.saos.org.pl/judgments/36) | Postanowienie
+- 2026-05-27 | SO | [III AUa 31/26](https://www.saos.org.pl/judgments/550281) | Uzasadnienie
 - 2026-01-12 | SO | [II AKa 11/23](https://www.saos.org.pl/judgments/543167) | Uzasadnienie
+- 2025-12-29 | SO | [III AUa 2811/25](https://www.saos.org.pl/judgments/550193) | Uzasadnienie
+- 2025-06-24 | SO | [II AKa 194/23](https://www.saos.org.pl/judgments/555067) | Uzasadnienie
 - 2025-03-24 | SO | [II AKa 215/23](https://www.saos.org.pl/judgments/531031) | Uzasadnienie
 - 2025-01-07 | SO | [II AKzw 1058/24](https://www.saos.org.pl/judgments/531105) | Uzasadnienie
 - 2024-11-25 | SO | [III S 5/24](https://www.saos.org.pl/judgments/518855) | Uzasadnienie
@@ -2739,7 +2755,14 @@ Orzeczenia powołujące: *Konwencja o Ochronie Praw Człowieka i Podstawowych Wo
 - 2013-08-28 | SO | [II Ca 708/13](https://www.saos.org.pl/judgments/378046) | Wyrok
 - 2013-02-06 | SO | [V U 1440/12](https://www.saos.org.pl/judgments/4943) | Wyrok
 - 2013-01-15 | SO | [IV U 2568/12](https://www.saos.org.pl/judgments/6489) | Wyrok
+- 2026-09-29 | SO | [II Ca 821/25](https://www.saos.org.pl/judgments/555307) | Postanowienie
+- 2026-09-11 | SO | [II Ca 53/25](https://www.saos.org.pl/judgments/555306) | Postanowienie
+- 2026-03-17 | SO | [V Ca 34/26](https://www.saos.org.pl/judgments/548407) | Postanowienie
+- 2026-03-03 | SO | [II Ca 173/25](https://www.saos.org.pl/judgments/555305) | Postanowienie
 - 2025-11-06 | SO | [II Ca 2109/24](https://www.saos.org.pl/judgments/545030) | Postanowienie
+- 2025-10-31 | SO | [II Ca 1898/24](https://www.saos.org.pl/judgments/555343) | Postanowienie
+- 2025-08-19 | SO | [II Ca 901/24](https://www.saos.org.pl/judgments/555308) | Postanowienie
+- 2025-07-24 | SO | [II Ca 2285/23](https://www.saos.org.pl/judgments/549479) | Postanowienie
 - 2024-11-22 | SO | [II Ca 1404/23](https://www.saos.org.pl/judgments/535711) | Postanowienie
 - 2024-10-18 | SO | [I Ns 517/23](https://www.saos.org.pl/judgments/517742) | Postanowienie
 - 2024-06-04 | SO | [II Ca 966/22](https://www.saos.org.pl/judgments/533030) | Postanowienie

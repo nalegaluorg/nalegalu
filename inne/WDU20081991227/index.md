@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2008-10-03 |
 | Data wydania | 2008-11-07 |
-| Ostatnia zmiana | 2026-06-30 |
+| Ostatnia zmiana | 2026-11-03 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20081991227) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2008/1227/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne
@@ -266,7 +266,7 @@ source: pdf
 - **6)** o dokumentach, o których mowa w art. 46 i 47, wraz z podsumowaniem, o którym mowa w art. 55 ust. 3, po ich przyjęciu;
 - **7)** o prognozach oddziaływania na środowisko;
 - **8)** o postanowieniach, o których mowa w art. 63 ust. 1;
-- **9)** o wnioskach o wydanie decyzji i o decyzjach o środowiskowych uwarunkowaniach;
+- **9)** o wnioskach o wydanie decyzji o środowiskowych uwarunkowaniach i o decyzjach o środowiskowych uwarunkowaniach oraz o wnioskach o zmianę decyzji o środowiskowych uwarunkowaniach w trybie art. 72a i o zmienionych w tym trybie decyzjach;
 - **10)** o wnioskach o wydanie decyzji i o decyzjach, o których mowa w art. 72 ust. 1, wydawanych dla przedsięwzięć mogących znacząco oddziaływać na środowisko;
 - **11)** o postanowieniach, o których mowa w art. 79 ust. 2;
 - **12)** o postanowieniach, o których mowa w art. 90 ust. 1;
@@ -353,7 +353,7 @@ source: pdf
     - **a)** decyzjach odmawiających uwzględnienia sprzeciwu, o których mowa w art. 10 ust. 8 tej ustawy,
     - **b)** zezwoleniach, o których mowa w art. 51 tej ustawy,
     - **c)** decyzjach, o których mowa w art. 87 ust. 5 i art. 88 ust. 2 tej ustawy,
-    - **d)** raportach na temat wielkości emisji z instalacji lub operacji lotniczych, o których mowa w art. 80 ust. 3 i art. 86 ust. 10 tej ustawy,
+    - **d)** raportach na temat wielkości emisji, o których mowa w art. 80 ust. 3 i art. 86 ust. 10 tej ustawy,
     - **e)** sprawozdaniach z weryfikacji, o których mowa w art. 84 ust. 1 tej ustawy,
     - **f)** decyzjach o wymierzeniu kary pieniężnej, o których mowa w art. 102 ust. 1, art. 103 ust. 1–3, art. 104 ust. 1 i art. 105 tej ustawy;
 
@@ -896,7 +896,8 @@ source: pdf
 - **9)** inwestycji w zakresie budowy obiektów energetyki jądrowej lub inwestycji towarzyszących realizowanych na podstawie ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących (Dz. U. z 2025 r. poz. 1156),
 - **10)** strategicznej inwestycji w zakresie sieci przesyłowej oraz inwestycji towarzyszącej realizowanych na podstawie ustawy z dnia 24 lipca 2015 r. o przygotowaniu i realizacji strategicznych inwestycji w zakresie sieci przesyłowych (Dz. U. z 2024 r. poz. 1199),
 - **11)** inwestycji w zakresie infrastruktury dostępowej realizowanej na podstawie ustawy z dnia 24 lutego 2017 r. o inwestycjach w zakresie budowy drogi wodnej łączącej Zalew Wiślany z Zatoką Gdańską (Dz. U. z 2024 r. poz. 285),
-- **12)** Inwestycji lub Inwestycji Towarzyszącej realizowanych na podstawie ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym, [13) inwestycji mieszkaniowej oraz inwestycji towarzyszących realizowanych na podstawie ustawy z dnia 5 lipca 2018 r. o ułatwieniach w przygotowaniu i realizacji inwestycji mieszkaniowych oraz inwestycji towarzyszących (Dz. U. z 2025 r. poz. 1754),]
+- **12)** Inwestycji lub Inwestycji Towarzyszącej realizowanych na podstawie ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym,
+- **13)** (utracił moc)
 - **14)** strategicznej inwestycji w sektorze naftowym,
 - **15)** inwestycji w zakresie budowy Muzeum Westerplatte i Wojny 1939 – Oddziału Muzeum II Wojny Światowej w Gdańsku realizowanych na podstawie ustawy z dnia 19 lipca 2019 r. o inwestycjach w zakresie budowy Muzeum Westerplatte i Wojny 1939 – Oddziału Muzeum II Wojny Światowej w Gdańsku (Dz. U. z 2024 r. poz. 100),
 - **16)** inwestycji w zakresie budowy portu zewnętrznego realizowanej na podstawie ustawy z dnia 9 sierpnia 2019 r. o inwestycjach w zakresie budowy portów zewnętrznych (Dz. U. z 2024 r. poz. 1852 oraz z 2025 r. poz. 409),
@@ -908,7 +909,9 @@ source: pdf
 - **22)** inwestycji w zakresie infrastruktury portowej w rozumieniu ustawy z dnia 20 grudnia 1996 r. o portach i przystaniach morskich (Dz. U. z 2023 r. poz. 1796 oraz z 2026 r. poz. 176) przeznaczonej do obsługi budowy i eksploatacji morskich farm wiatrowych w rozumieniu ustawy z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych (Dz. U. z 2025 r. poz. 498 i 1535 oraz z 2026 r. poz. 516),
 - **23)** inwestycji w zakresie zespołów urządzeń służących do wyprowadzenia mocy w rozumieniu ustawy z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych – zwanych dalej „inwestycjami strategicznymi”.
 
-5. Przepisów ust. 1 i ust. 3 pkt 1 nie stosuje się również do urządzeń infrastruktury technicznej objętych pracami budowlanymi w celu usunięcia kolizji z planowaną do realizacji inwestycją strategiczną.
+5. Przepisów ust. 1 i ust. 3 pkt 1 nie stosuje się również do urządzeń infrastruktury technicznej objętych pracami budowlanymi w celu usunięcia kolizji z planowaną do realizacji inwestycją strategiczną. <6. W postępowaniu w sprawie wydania decyzji o środowiskowych uwarunkowaniach dla przedsięwzięcia, co do którego obowiązujący miejscowy plan zagospodarowania przestrzennego nie przewiduje możliwości jego lokalizacji, przepisów ust. 1 i 3 nie stosuje się w przypadku przedłożenia uchwały o przystąpieniu do sporządzania albo zmiany miejscowego planu zagospodarowania przestrzennego albo uchwały o wyrażeniu zgody na przystąpienie do sporządzenia zintegrowanego planu inwestycyjnego, o których mowa w ustawie z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym.
+
+7. W przypadku, o którym mowa w ust. 6, postępowanie w sprawie wydania decyzji o środowiskowych uwarunkowaniach umarza się, jeżeli wnioskodawca w terminie 5 lat od dnia wszczęcia tego postępowania nie przedłoży wypisu i wyrysu z miejscowego planu zagospodarowania przestrzennego.
 
 **Art. 60.** Rada Ministrów, uwzględniając możliwe oddziaływanie na środowisko przedsięwzięć oraz uwarunkowania, o których mowa w art. 63 ust. 1, określi, w drodze rozporządzenia:
 
@@ -1019,9 +1022,10 @@ source: pdf
 
 4. W postanowieniu, o którym mowa w ust. 1, organ określa jednocześnie zakres raportu o oddziaływaniu przedsięwzięcia na środowisko. W tym przypadku stosuje się przepisy art. 68.
 
-5. W przypadku, o którym mowa w ust. 1, organ wydaje postanowienie o zawieszeniu postępowania w sprawie wydania decyzji o środowiskowych uwarunkowaniach do czasu przedłożenia przez wnioskodawcę raportu o oddziaływaniu przedsięwzięcia na środowisko.
+5. W przypadku, o którym mowa w ust. 1, organ wydaje postanowienie o zawieszeniu postępowania w sprawie wydania decyzji o środowiskowych uwarunkowaniach do czasu przedłożenia przez wnioskodawcę raportu o oddziaływaniu przedsięwzięcia na środowisko. [5a. Jeżeli w terminie 3 lat od dnia zawieszenia postępowania, o którym mowa w ust. 5, strona nie złoży raportu o oddziaływaniu przedsięwzięcia na środowisko, żądanie wszczęcia postępowania w sprawie wydania decyzji o środowiskowych uwarunkowaniach uważa się za wycofane.] <5a. Żądanie wszczęcia postępowania w sprawie wydania decyzji o środowiskowych uwarunkowaniach uważa się za wycofane, jeżeli strona nie złoży raportu o oddziaływaniu przedsięwzięcia na środowisko w terminie:
 
-5a. Jeżeli w terminie 3 lat od dnia zawieszenia postępowania, o którym mowa w ust. 5, strona nie złoży raportu o oddziaływaniu przedsięwzięcia na środowisko, żądanie wszczęcia postępowania w sprawie wydania decyzji o środowiskowych uwarunkowaniach uważa się za wycofane.
+- **1)** 3 lat od dnia zawieszenia postępowania, o którym mowa w ust. 5;
+- **2)** 5 lat od dnia zawieszenia postępowania, o którym mowa w ust. 5 – w przypadku, o którym mowa w art. 59a ust. 6.
 
 6. Na postanowienie, o którym mowa w ust. 5, nie przysługuje zażalenie.
 
@@ -1250,7 +1254,7 @@ source: pdf
 - **17)** decyzji o zezwolenie na prowadzenie obiektu unieszkodliwiania odpadów wydobywczych – wydawanej na podstawie ustawy z dnia 10 lipca 2008 r. o odpadach wydobywczych (Dz. U. z 2022 r. poz. 2336);
 - **18)** decyzji o pozwoleniu na realizację inwestycji w rozumieniu przepisów ustawy z dnia 8 lipca 2010 r. o szczególnych zasadach przygotowania do realizacji inwestycji w zakresie budowli przeciwpowodziowych;
 - **18a)** decyzji o ustaleniu lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej oraz inwestycji towarzyszącej wydawanej na podstawie ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących;
-- **19)** zezwolenia na budowę obiektu jądrowego oraz zezwolenia na budowę składowiska odpadów promieniotwórczych, wydawanych na podstawie ustawy z dnia 29 listopada 2000 r. – Prawo atomowe;
+- **19)** zezwolenia na budowę obiektu jądrowego, zezwolenia na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej oraz zezwolenia na budowę składowiska odpadów promieniotwórczych, wydawanych na podstawie ustawy z dnia 29 listopada 2000 r. – Prawo atomowe;
 - **20)** decyzji o zezwoleniu na założenie lotniska – wydawanej na podstawie ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze (Dz. U. z 2025 r. poz. 1431 i 1668 oraz z 2026 r. poz. 176 i 607);
 - **21)** zezwolenia na zbieranie odpadów, zezwolenia na przetwarzanie odpadów i zezwolenia na zbieranie i przetwarzanie odpadów wydawanych na podstawie ustawy z dnia 14 grudnia 2012 r. o odpadach;
 - **22)** decyzji o ustaleniu lokalizacji strategicznej inwestycji w zakresie sieci przesyłowej oraz decyzji o ustaleniu lokalizacji inwestycji towarzyszącej wydawanych na podstawie ustawy z dnia 24 lipca 2015 r. o przygotowaniu i realizacji strategicznych inwestycji w zakresie sieci przesyłowych;
@@ -1307,13 +1311,11 @@ source: pdf
 
 4. Złożenie wniosku lub dokonanie zgłoszenia może nastąpić w terminie 10 lat od dnia, w którym decyzja o środowiskowych uwarunkowaniach stała się ostateczna, o ile strona, która złożyła wniosek o wydanie decyzji o środowiskowych uwarunkowaniach, lub podmiot, na który została przeniesiona ta decyzja, otrzymali, przed upływem terminu, o którym mowa w ust. 3, od organu, który wydał decyzję o środowiskowych uwarunkowaniach w pierwszej instancji, stanowisko, że aktualne są warunki realizacji przedsięwzięcia określone w decyzji o środowiskowych uwarunkowaniach lub postanowieniu, o którym mowa w art. 90 ust. 1, jeżeli było wydane. Zajęcie stanowiska następuje na wniosek uwzględniający informacje na temat stanu środowiska i możliwości realizacji warunków wynikających z decyzji o środowiskowych uwarunkowaniach lub postanowienia, o którym mowa w art. 90 ust. 1, jeżeli było wydane. Wniosek, o którym mowa w zdaniu drugim, składa się do organu niewcześniej niż po upływie 5 lat od dnia, w którym decyzja o środowiskowych uwarunkowaniach stała się ostateczna.
 
-4a. Zajęcie stanowiska następuje w drodze postanowienia, na które przysługuje zażalenie.
-
-4b. Złożenie wniosku o wydanie decyzji, o których mowa w ust. 1, wydawanych dla obiektu energetyki jądrowej lub inwestycji towarzyszącej, dla inwestycji w zakresie terminalu, a także dla inwestycji w zakresie morskiej farmy wiatrowej oraz zespołu urządzeń służących do wyprowadzenia mocy z morskiej farmy wiatrowej w rozumieniu odpowiednio art. 3 pkt 3 i 13 ustawy z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych, może nastąpić w terminie 10 lat od dnia, w którym decyzja o środowiskowych uwarunkowaniach stała się ostateczna.
+4a. Zajęcie stanowiska następuje w drodze postanowienia, na które przysługuje zażalenie. <4aa. W przypadku gdy organ właściwy do wydania decyzji o środowiskowych uwarunkowaniach nie wydał postanowienia, o którym mowa w ust. 4a, w terminie 90 dni od dnia doręczenia temu organowi wniosku, o którym mowa w ust. 4 zdanie drugie, uznaje się, że aktualność warunków realizacji przedsięwzięcia określonych w decyzji o środowiskowych uwarunkowaniach lub postanowieniu, o którym mowa w art. 90 ust. 1, jeżeli było wydane, została milcząco potwierdzona przez organ. Do milczącego zakończenia postępowania stosuje się przepisy Kodeksu postępowania administracyjnego.> 4b. Złożenie wniosku o wydanie decyzji, o których mowa w ust. 1, wydawanych dla obiektu energetyki jądrowej lub inwestycji towarzyszącej, dla inwestycji w zakresie terminalu, a także dla inwestycji w zakresie morskiej farmy wiatrowej oraz zespołu urządzeń służących do wyprowadzenia mocy z morskiej farmy wiatrowej w rozumieniu odpowiednio art. 3 pkt 3 i 13 ustawy z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych, może nastąpić w terminie 10 lat od dnia, w którym decyzja o środowiskowych uwarunkowaniach stała się ostateczna.
 
 5. W okresie, o którym mowa w ust. 3, 4 i 4b, dla danego przedsięwzięcia wydaje się jedną decyzję o środowiskowych uwarunkowaniach. Jedną decyzję o środowiskowych uwarunkowaniach wydaje się także w przypadku, gdy dla danego przedsięwzięcia jest wymagane uzyskanie więcej niż jednej z decyzji, o których mowa w ust. 1, lub gdy wnioskodawca uzyskuje odrębnie decyzje dla poszczególnych etapów realizacji przedsięwzięcia.
 
-5a. Dla obiektu energetyki jądrowej w rozumieniu ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących będącego równocześnie obiektem jądrowym w rozumieniu ustawy z dnia 29 listopada 2000 r. – Prawo atomowe wydaje się jedną decyzję o środowiskowych uwarunkowaniach. Decyzja o środowiskowych uwarunkowaniach uzyskana przed decyzją o ustaleniu lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej wydawaną na podstawie ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących wypełnia wymóg uzyskania decyzji o środowiskowych uwarunkowaniach przed wystąpieniem z wnioskiem o wydanie zezwolenia na budowę obiektu jądrowego przewidziany ustawą z dnia 29 listopada 2000 r. – Prawo atomowe.
+5a. Dla obiektu energetyki jądrowej w rozumieniu ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących będącego równocześnie obiektem jądrowym w rozumieniu ustawy z dnia 29 listopada 2000 r. – Prawo atomowe wydaje się jedną decyzję o środowiskowych uwarunkowaniach. Decyzja o środowiskowych uwarunkowaniach uzyskana przed decyzją o ustaleniu lokalizacji inwestycji w zakresie budowy obiektu energetyki jądrowej wydawaną na podstawie ustawy z dnia 29 czerwca 2011 r. o przygotowaniu i realizacji inwestycji w zakresie obiektów energetyki jądrowej oraz inwestycji towarzyszących wypełnia wymóg uzyskania decyzji o środowiskowych uwarunkowaniach przed wystąpieniem z wnioskiem o wydanie zezwolenia na budowę obiektu jądrowego lub zezwolenia na wykonanie wstępnych robót budowlanych przy obiekcie energetyki jądrowej przewidziany ustawą z dnia 29 listopada 2000 r. – Prawo atomowe.
 
 6. Organ właściwy do wydania decyzji, o których mowa w ust. 1, dotyczących przedsięwzięć mogących znacząco oddziaływać na środowisko, niezwłocznie po wydaniu decyzji, podaje do publicznej wiadomości informacje o wydanej decyzji i o możliwościach zapoznania się z jej treścią oraz z dokumentacją sprawy, a także udostępnia na okres 14 dni w Biuletynie Informacji Publicznej na stronie podmiotowej obsługującego go urzędu treść tej decyzji. W informacji wskazuje się dzień udostępnienia treści decyzji.
 
@@ -1334,9 +1336,9 @@ source: pdf
 
 **Art. 72a.**
 
-1. Organ właściwy do wydania decyzji o środowiskowych uwarunkowaniach jest obowiązany, za zgodą strony, na rzecz której decyzja została wydana, do przeniesienia tej decyzji na rzecz innego podmiotu, jeżeli przyjmuje on warunki zawarte w tej decyzji.
+1. Organ właściwy do wydania decyzji o środowiskowych uwarunkowaniach w pierwszej instancji jest obowiązany, za zgodą strony, na rzecz której decyzja ostateczna została wydana, do zmiany tej decyzji przez zmianę podmiotu lub podmiotów oznaczonych jako planujące podjęcie realizacji przedsięwzięcia, jeżeli podmioty wskazane we wniosku o zmianę decyzji oświadczą o zgodzie na przejęcie obowiązków wynikających z warunków określonych w decyzji o środowiskowych uwarunkowaniach. Podmioty wskazane w zmienionej decyzji jako planujące podjęcie realizacji przedsięwzięcia odpowiadają solidarnie za realizację warunków wynikających z tej decyzji.
 
-2. Stronami w postępowaniu o przeniesienie decyzji o środowiskowych uwarunkowaniach są podmioty, między którymi ma być dokonane przeniesienie decyzji.
+2. Stronami w postępowaniu, o którym mowa w ust. 1, są podmioty wymienione w tym przepisie.
 
 **Art. 72b.**
 
@@ -1346,6 +1348,14 @@ source: pdf
 
 - **1)** decyzji o przeniesieniu koncesji wydanej na podstawie art. 36 lub art. 49zd ustawy z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze lub
 - **2)** zaświadczenia, o którym mowa w art. 36a ust. 16 ustawy z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze.
+
+**Art. 72c.**
+
+1. Podmiot, który staje się właścicielem lub użytkownikiem wieczystym nieruchomości, na której jest realizowane lub zrealizowane przedsięwzięcie, dla którego została wydana decyzja o środowiskowych uwarunkowaniach, przejmuje prawa i obowiązki wynikające z tej decyzji.
+
+2. Jeżeli przedsięwzięcie, dla którego została wydana decyzja o środowiskowych uwarunkowaniach, wiąże się z prowadzeniem działalności określonej tą decyzją, prawa i obowiązki wynikające z tej decyzji z dniem objęcia tytułu prawnego do nieruchomości, na której jest lub będzie prowadzona ta działalność, przejmuje podmiot, który prowadzi lub będzie prowadził tę działalność.
+
+3. Podmioty, które przejmują obowiązki wynikające z decyzji o środowiskowych uwarunkowaniach, odpowiadają solidarnie za ich realizację.
 
 **Art. 73.**
 
@@ -1377,9 +1387,7 @@ source: pdf
 - **7)** (uchylony)
 - **8)** analizę kosztów i korzyści, o której mowa w art. 10a ust. 1 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2026 r. poz. 43, 516 i 607).
 
-1a. Jeżeli liczba stron postępowania w sprawie wydania decyzji o środowiskowych uwarunkowaniach przekracza 10, nie wymaga się dołączenia dokumentu, o którym mowa w ust. 1 pkt 6. W razie wątpliwości organ może wezwać podmiot planujący podjęcie realizacji przedsięwzięcia do dołączenia dokumentu, o którym mowa w ust. 1 pkt 6, w zakresie niezbędnym do wykazania, że liczba stron postępowania przekracza 10.
-
-1b. (uchylony) 1c. (uchylony) 1d. Minister właściwy do spraw środowiska w porozumieniu z ministrem właściwym do spraw klimatu może określić, w drodze rozporządzenia, formaty danych załączników do wniosku o wydanie decyzji o środowiskowych uwarunkowaniach, kierując się potrzebą poszerzania dostępu do informacji o środowisku.
+1a. Jeżeli liczba stron postępowania w sprawie wydania decyzji o środowiskowych uwarunkowaniach przekracza 10, nie wymaga się dołączenia dokumentu, o którym mowa w ust. 1 pkt 6. W razie wątpliwości organ może wezwać podmiot planujący podjęcie realizacji przedsięwzięcia do dołączenia dokumentu, o którym mowa w ust. 1 pkt 6, w zakresie niezbędnym do wykazania, że liczba stron postępowania przekracza 10. <1aa. W przypadku gdy obowiązujący miejscowy plan zagospodarowania przestrzennego nie przewiduje możliwości lokalizacji przedsięwzięcia, do wniosku załącza się uchwałę o przystąpieniu do sporządzania albo zmiany takiego planu albo uchwałę o wyrażeniu zgody na przystąpienie do sporządzenia zintegrowanego planu inwestycyjnego, o których mowa w ustawie z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym, przewidującego możliwość lokalizacji przedsięwzięcia. W przypadku niezałączenia uchwał, o których mowa w zdaniu pierwszym, organ właściwy do wydania decyzji o środowiskowych uwarunkowaniach odmawia zgody na realizację przedsięwzięcia.> 1b. (uchylony) 1c. (uchylony) 1d. Minister właściwy do spraw środowiska w porozumieniu z ministrem właściwym do spraw klimatu może określić, w drodze rozporządzenia, formaty danych załączników do wniosku o wydanie decyzji o środowiskowych uwarunkowaniach, kierując się potrzebą poszerzania dostępu do informacji o środowisku.
 
 2. Raport o oddziaływaniu przedsięwzięcia na środowisko i kartę informacyjną przedsięwzięcia przedkłada się w formie pisemnej w jednym egzemplarzu dla organu prowadzącego postępowanie oraz na informatycznych nośnikach danych z ich zapisem w formie elektronicznej w jednym egzemplarzu dla organu prowadzącego postępowanie oraz każdego organu opiniującego i uzgadniającego.
 

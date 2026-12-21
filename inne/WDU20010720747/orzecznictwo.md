@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 7 czerwca 2001 r. o zbiorowym zaopatrzeniu w wodę i zbiorowym odprowadzaniu ścieków.*
 
-Łącznie: **243** orzeczeń
-(pominięto 488 orzeczeń sądów rejonowych)
+Łącznie: **246** orzeczeń
+(pominięto 497 orzeczeń sądów rejonowych)
 
 ## art. 1 (3)
 
@@ -11,7 +11,7 @@ Orzeczenia powołujące: *Ustawa z dnia 7 czerwca 2001 r. o zbiorowym zaopatrzen
 - 2017-09-21 | SO | [I ACa 328/17](https://www.saos.org.pl/judgments/334771) | Wyrok
 - 2017-01-20 | SO | [X GC 314/16](https://www.saos.org.pl/judgments/270078) | Uzasadnienie
 
-## art. 2 (72)
+## art. 2 (73)
 
 - 2013-11-28 | SN | [IV CSK 168/13](https://www.saos.org.pl/judgments/103651) | Wyrok ★
 - 2008-03-14 | SN | [IV CSK 516/07](https://www.saos.org.pl/judgments/87604) | Wyrok ★
@@ -23,6 +23,7 @@ Orzeczenia powołujące: *Ustawa z dnia 7 czerwca 2001 r. o zbiorowym zaopatrzen
 - 2021-05-27 | SO | [I AGa 112/20](https://www.saos.org.pl/judgments/456023) | Wyrok
 - 2021-04-30 | SO | [I AGa 431/18](https://www.saos.org.pl/judgments/446721) | Wyrok
 - 2021-02-26 | SO | [I AGa 234/19](https://www.saos.org.pl/judgments/440979) | Wyrok
+- 2020-10-01 | SO | [I ACa 73/20](https://www.saos.org.pl/judgments/550957) | Wyrok
 - 2020-06-19 | SO | [I ACa 811/19](https://www.saos.org.pl/judgments/436932) | Wyrok
 - 2020-06-05 | SO | [V ACa 761/19](https://www.saos.org.pl/judgments/417745) | Wyrok
 - 2020-05-27 | SO | [I ACa 696/19](https://www.saos.org.pl/judgments/429606) | Wyrok
@@ -229,13 +230,14 @@ Orzeczenia powołujące: *Ustawa z dnia 7 czerwca 2001 r. o zbiorowym zaopatrzen
 
 - 2016-10-21 | SO | [I ACa 434/16](https://www.saos.org.pl/judgments/335586) | Wyrok
 
-## art. 15 (41)
+## art. 15 (42)
 
 - 2007-03-14 | SN | [I CSK 454/06](https://www.saos.org.pl/judgments/85418) | Wyrok ★
 - 2004-05-13 | SN | [III SK 39/04](https://www.saos.org.pl/judgments/82667) | Wyrok ★
 - 2022-10-07 | SO | [V AGa 125/20](https://www.saos.org.pl/judgments/532781) | Wyrok
 - 2021-11-09 | SO | [VII AGa 842/20](https://www.saos.org.pl/judgments/469682) | Wyrok
 - 2021-05-27 | SO | [I AGa 112/20](https://www.saos.org.pl/judgments/456023) | Wyrok
+- 2020-10-01 | SO | [I ACa 73/20](https://www.saos.org.pl/judgments/550957) | Wyrok
 - 2020-06-19 | SO | [I ACa 811/19](https://www.saos.org.pl/judgments/436932) | Wyrok
 - 2019-02-20 | SO | [VII AGa 1747/18](https://www.saos.org.pl/judgments/380177) | Wyrok
 - 2019-01-22 | SO | [I AGa 18/18](https://www.saos.org.pl/judgments/388350) | Wyrok
@@ -523,8 +525,9 @@ Orzeczenia powołujące: *Ustawa z dnia 7 czerwca 2001 r. o zbiorowym zaopatrzen
 
 - 2017-03-08 | SO | [I ACa 701/16](https://www.saos.org.pl/judgments/283751) | Wyrok
 
-## (ogólnie) (24)
+## (ogólnie) (26)
 
+- 2024-12-19 | SO | [I ACa 455/23](https://www.saos.org.pl/judgments/552160) | Wyrok
 - 2024-11-14 | SO | [III APa 11/23](https://www.saos.org.pl/judgments/530918) | Wyrok
 - 2024-02-29 | SO | [I ACa 720/22](https://www.saos.org.pl/judgments/494508) | Wyrok
 - 2020-10-22 | SO | [I ACa 424/20](https://www.saos.org.pl/judgments/430355) | Wyrok
@@ -547,6 +550,7 @@ Orzeczenia powołujące: *Ustawa z dnia 7 czerwca 2001 r. o zbiorowym zaopatrzen
 - 2015-07-09 | SO | [VI Ga 146/15](https://www.saos.org.pl/judgments/171455) | Wyrok
 - 2014-07-07 | SO | [VI Ga 141/14](https://www.saos.org.pl/judgments/59942) | Wyrok
 - 2013-06-14 | SO | [I C 125/13](https://www.saos.org.pl/judgments/139224) | Wyrok
+- 2026-09-29 | SO | [III Ca 906/26](https://www.saos.org.pl/judgments/553420) | Uzasadnienie
 - 2018-12-06 | SO | [III Ca 1295/18](https://www.saos.org.pl/judgments/368352) | Uzasadnienie
 - 2016-12-05 | SO | [I C 116/16](https://www.saos.org.pl/judgments/280517) | Uzasadnienie
 

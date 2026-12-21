@@ -22,9 +22,9 @@ source: pdf
 | Typ aktu | Obwieszczenie |
 | Status | obowiązujący |
 | W mocy | tak |
-| Data ogłoszenia | 2026-12-19 |
+| Data ogłoszenia | 2025-12-19 |
 | Data wydania | 2026-01-07 |
-| Ostatnia zmiana | 2026-05-25 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000009) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/9/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne

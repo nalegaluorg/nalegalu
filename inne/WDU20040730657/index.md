@@ -1,0 +1,71 @@
+---
+title: Rozporządzenie Rady Ministrów z dnia 14 kwietnia 2004 r. w sprawie szczegółowych warunków i trybu udzielania pomocy finansowej na wspieranie działalności rolniczej na obszarach o niekorzystnych warunkach gospodarowania objętej planem rozwoju obszarów wiejskich
+address: WDU20040730657
+eli: DU/2004/657
+publisher: DU
+year: 2004
+pos: 657
+act_type: Rozporządzenie
+status: obowiązujący
+domain: null
+source: pdf
+---
+
+# Dziennik Ustaw Nr 73 — 4314 — Poz. 656 i 657 ROZPORZÑDZENIE RADY MINISTRÓW z dnia 6 kwietnia 2004 r.
+
+| Pole | Wartość |
+|---|---|
+| Adres publikacyjny | Dz.U. 2004 nr 73 poz. 657 |
+| ISAP | WDU20040730657 |
+| Typ aktu | Rozporządzenie |
+| Status | obowiązujący |
+| W mocy | tak |
+| Data ogłoszenia | 2004-04-14 |
+| Data wydania | 2004-04-22 |
+| Ostatnia zmiana | 2020-08-12 |
+| Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20040730657) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2004/657/text.pdf) |
+
+w sprawie wprowadzenia środków przewidzianych przepisami o ogólnym bezpieczeństwie produktów w odniesieniu do produktów zawierających ftalany, które stwarzają poważne zagrożenie Na podstawie art. 28 ust. 2 ustawy zdnia 12 grud- 2. Zabawką w rozumieniu ust. 1 jest dowolny pronia 2003 r. o ogólnym bezpieczeństwie produktów dukt lub materiał zaprojektowany lub w sposób oczy(Dz.U. Nr 229, poz. 2275) zarządza się, co następuje: wisty przeznaczony do używania w czasie zabawy przez dzieci.
+§ 1. 1. Przepisy rozporządzenia stosuje się do zabawek i artykułów pielęgnacyjnych przeznaczonych do 3. Artykułem pielęgnacyjnym przeznaczonym do opieki nad dziećmi, wykonanych wcałości lub częścio- opieki nad dziećmi w rozumieniu ust. 1 jest produkt wo zmiękkiego PVC, które zawierają więcej niż 0,1 %: przeznaczony do ssania przez dziecko lub do uła1) ftalanu di-izononylu (DINP) — kod CAS 28553-12-0, twiania zasypiania, odpoczynku albo do karmienia kod EINECS 249-079-5, dziecka.
+2) ftalanu di (2-etyloheksylu) (DEHP) — kod CAS 117- 4. Maksymalną procentową zawartość ftalanów, -81-7, kod EINECS 204-211-0, o której mowa w ust. 1, określa się w odniesieniu do masy zabawki lub artykułu pielęgnacyjnego przezna3) ftalanu dibutylu (DBP) — kod CAS 84-74-2, kod czonego do opieki nad dziećmi ibierze się pod uwagę EINECS 201-557-4, łączną masę wszystkich wymienionych w ust. 1 ftala4) ftalanu di-izodecylu (DIDP) — kod CAS 26761-40-0, nów zawartych w zabawce lub artykule pielęgnacyjkod EINECS 247-977-1, nym przeznaczonym do opieki nad dziećmi.
+5) ftalanu di-n-oktylu (DNOP) — kod CAS 117-84-0, § 2. Wodniesieniu do produktów, októrych mowa kod EINECS 204-214-7, w § 1:
+6) ftalanu butylobenzylu (BBP) — kod CAS 85-68-7, 1) zakazuje się: kod EINECS 201-622-7
+a) wprowadzania na rynek, — jeżeli wyroby te w normalnych lub dających się b) wprowadzania na terytorium Rzeczypospolitej przewidzieć warunkach mogą być wkładane do ust Polskiej, przez dzieci w wieku poniżej 3 lat.
+c) wywozu z terytorium Rzeczypospolitej Polskiej;
+2) w przypadku produktów wprowadzonych na rynek, nakazuje się natychmiastowe wycofanie z rynku.
+§ 3. Rozporządzenie wchodzi w życie z dniem uzyskania przez Rzeczpospolitą Polską członkostwa wUnii Europejskiej.
+Prezes Rady Ministrów: L. Miller 657 ROZPORZÑDZENIE RADY MINISTRÓW z dnia 14 kwietnia 2004 r.
+wsprawie szczegółowych warunków itrybu udzielania pomocy finansowej na wspieranie działalności rolniczej na obszarach o niekorzystnych warunkach gospodarowania objętej planem rozwoju obszarów wiejskich Na podstawie art. 3 ust. 2 pkt 1 ustawy zdnia 28 li- ropejskiego Funduszu Orientacji i Gwarancji Rolnej stopada 2003 r. o wspieraniu rozwoju obszarów wiej- (Dz. U. Nr 229, poz. 2273 oraz z2004 r. Nr 42, poz. 386) skich ze środków pochodzących zSekcji Gwarancji Eu- zarządza się, co następuje: Dziennik Ustaw Nr 73 — 4315 — Poz. 657
+§ 1. 1. Rozporządzenie określa szczegółowe wa- 7) ochrony siedlisk przyrodniczych, runki i tryb udzielania, wstrzymywania, zwracania izmniejszania pomocy finansowej na wspieranie dzia- 8) ochrony gleb, łalności rolniczej na obszarach o niekorzystnych wa- 9) gospodarki wodnej runkach gospodarowania (ONW), zwaną dalej Ńpłatnością ONW”, objętej planem rozwoju obszarów wiej- — określone w załączniku nr 1 do rozporządzenia.
+skich, zwanym dalej ŃPlanem”, a także przestrzenny zasięg wdrażania tego działania. § 4. 1. Wysokość płatności ONW, w danym roku kalendarzowym, ustala się jako iloczyn stawek płatno2. Płatność ONW jest przyznawana na wspieranie ści na hektar gruntu rolnego ideklarowanej przez prodziałalności rolniczej na obszarach o niekorzystnych ducenta rolnego powierzchni działek rolnych w rozuwarunkach gospodarowania do wysokości limitu sta- mieniu przepisów o krajowym systemie ewidencji nowiącego równowartość w złotych kwoty w euro producentów, ewidencji gospodarstw rolnych oraz określonej w Planie. ewidencji wniosków o przyznanie płatności.
+§ 2. 1. Płatność ONW udziela się producentowi rol- 2. Płatność ONW jest udzielana producentowi rolnemu: nemu do położonych na obszarach o niekorzystnych warunkach gospodarowania, zwanych dalej Ńobszara1) który zobowiąże się do przestrzegania wymagań, mi ONW”, działek rolnych użytkowanych jako grunty októrych mowa wart. 14 ust. 2 i3 rozporządzenia orne, sady, łąki trwałe oraz pastwiska trwałe, wwyso1257/1999/WE z dnia 17 maja 1999 r. w sprawie kości równowartości w złotych: wsparcia rozwoju wsi przez Europejski Fundusz 1) 38 euro na 1 ha — na obszarze nizinnym wstrefie Orientacji i Gwarancji Rolnej (EFOiGR), nowelizu- nizinnej I, jącego i uchylającego niektóre rozporządzenia (Dz. Urz. WE L 160, z26.06.1999, zpóên. zm.) , oraz 2) 56 euro na 1 ha — na obszarze nizinnym wstrefie nizinnej II,
+2) jeżeli łączna powierzchnia działek rolnych, na których jest prowadzona działalność rolnicza, wynosi 3) 56 euro na 1 ha — na obszarze ze specyficznymi co najmniej hektar. utrudnieniami,
+2. Za działalność rolniczą, o której mowa w ust. 1 4) 68 euro na 1 ha — na obszarze górskim pkt 2, uważa się produkcję roślinną izwierzęcą, wtym również produkcję materiału siewnego, szkółkarskie- — stanowiących stawki podstawowe.
+go, hodowlanego i reprodukcyjnego, produkcję wa- 3. Płatność ONW do powierzchni działek rolnych rzywniczą, roślin ozdobnych igrzybów uprawnych, sa- przekraczającej 50 ha jest udzielana w wysokości: downictwo, hodowlę iprodukcję materiału zarodowego ssaków, ptaków i owadów użytkowych, produkcję 1) 50 % stawki podstawowej — za powierzchnię od zwierzęcą typu przemysłowego fermowego oraz chów 50,01 ha do 100 ha;
+i hodowlę ryb.
+2) 25 % stawki podstawowej — za powierzchnię od
+§ 3. Działalność rolnicza jest prowadzona zgodnie 100,01 ha do 300 ha.
+z zasadami zwykłej dobrej praktyki rolniczej, o której mowa w art. 14 ust. 2 rozporządzenia 1257/1999/WE, 4. Do powierzchni działek rolnych wynoszącej pojeżeli w gospodarstwie rolnym są przestrzegane wy- wyżej 300 ha, płatność ONW nie przysługuje.
+magania w zakresie: 5. Wykaz obszarów ONW, z wyszczególnieniem
+1) stosowania nawozów i ich przechowywania, gmin wiejskich i części wiejskiej gmin miejsko-wiejskich oraz obrębów geodezyjnych, zaliczonych do po2) rolniczego wykorzystania ścieków na terenie go- szczególnych stref wramach obszarów ONW, stanowi spodarstwa rolnego, załącznik nr 2 do rozporządzenia.
+3) rolniczego wykorzystania komunalnych osadów § 5. 1. Przy obliczaniu wysokości płatności ONW bieściekowych, rze się pod uwagę kolejno te działki rolne położone na
+4) stosowania i przechowywania środków ochrony obszarach ONW, dla których obowiązują stawki podstaroślin, wowe — od najwyższej do najniższej.
+5) gospodarki na użytkach zielonych, 2. Wprzypadku gdy działka rolna jest położona na obszarach ONW, dla których obowiązują różne stawki
+6) utrzymywania czystości i porządku w gospodar- podstawowe, wówczas stosuje się stawkę podstawostwie rolnym, wą, określoną dla obszaru ONW, na którym jest położona największa część działki rolnej.
+3. W przypadku gdy działka rolna jest położona w równych częściach na obszarach ONW, dla których obowiązują różne stawki podstawowe, stosuje się wyższą stawkę podstawową.
+Dziennik Ustaw Nr 73 — 4316 — Poz. 657
+§ 6. 1. Płatność ONW przyznaje, w drodze decyzji zwykłej dobrej praktyki rolniczej, płatność ONW należadministracyjnej, kierownik biura powiatowego Agen- na za dany rok podlega: cji Restrukturyzacji i Modernizacji Rolnictwa, zwanej dalej ŃAgencją,” właściwy ze względu na miejsce za- 1) zmniejszeniu o 7 % za każde uchybienie inne niż mieszkania albo siedzibę producenta rolnego. stwierdzone podczas poprzedniej kontroli;
+2. Płatność ONW jest udzielana na wniosek produ- 2) wstrzymaniu — w przypadku wystąpienia uchycenta rolnego oprzyznanie płatności ONW, zwany da- bienia, które zostało już stwierdzone podczas polej Ńwnioskiem”. przedniej kontroli.
+3. Wniosek składa się corocznie, na formularzu udo- § 9. 1. Zmniejszenie albo wstrzymanie płatności stępnionym przez Agencję, wterminie od dnia 15 marca ONW następuje na podstawie decyzji administracyjdo dnia 15 maja danego roku. nej kierownika biura powiatowego Agencji.
+4. Wniosek może być wycofany przez producenta 2. Wprzypadku zaniechania działalności rolniczej na rolnego przed dniem, w którym Agencja poinformo- działkach rolnych położonych na obszarze ONW wokrewała tego producenta o stwierdzeniu nieprawidłowo- sie objętym zobowiązaniem, októrym mowa w§ 2 ust. 1 ści w złożonym wniosku lub o zamiarze przeprowa- pkt 1, producent rolny zwraca płatność ONW wraz zoddzenia kontroli na miejscu. setkami ustawowymi za cały okres jej pobierania.
+5. Decyzje administracyjne w sprawie przyznania 3. Tryb ustalania kwot nienależnie lub nadmiernie popłatności ONW wydaje się w terminie 6 miesięcy od branych środków ztytułu płatności ONW określają przednia złożenia wniosku. pisy oAgencji Restrukturyzacji iModernizacji Rolnictwa.
+6. Płatność ONW wypłaca się w terminie 30 dni od dnia, w którym decyzja o przyznaniu płatności § 10. Producent rolny, któremu przyznano płatność ONW stała się ostateczna. ONW, przechowuje przez okres 5 lat:
+1) dowody zakupu nawozów i środków ochrony ro§ 7. 1. Wprzypadku gdy wokresie od dnia złożenia ślin;
+wniosku do dnia wydania decyzji administracyjnej wsprawie płatności ONW nastąpi przeniesienie posia- 2) plan nawożenia i kopię pozwolenia wodnoprawdania gospodarstwa rolnego na rzecz innego produ- nego w przypadku rolniczego wykorzystania ściecenta rolnego w wyniku umowy sprzedaży, dzierżawy ków i komunalnych osadów ściekowych;
+lub innej umowy, płatność ONW przysługuje temu producentowi rolnemu, jeżeli w terminie 35 dni od 3) atest dla opryskiwacza ciągnikowego oraz dokudnia przeniesienia posiadania gospodarstwa rolnego menty potwierdzające: złoży on wniosek do kierownika biura powiatowego a) ukończenie szkolenia w zakresie stosowania Agencji izobowiąże się do kontynuowania działalności środków ochrony roślin w produkcji roślinnej, rolniczej do końca okresu objętego zobowiązaniem, o którym mowa w § 2 ust. 1 pkt 1, złożonym przez po- b) prowadzenie ewidencji zabiegów wykonywaprzedniego posiadacza gospodarstwa rolnego. nych przy użyciu środków ochrony roślin.
+2. Przepis ust. 1 stosuje się odpowiednio w przy- § 11. 1. Decyzje administracyjne wsprawie przyznapadku gdy przeniesienie posiadania gospodarstwa nia płatności ONW za 2004 r. kierownik biura powiatorolnego nastąpiło po dniu wydania decyzji administra- wego Agencji wydaje po zatwierdzeniu przez Komisję cyjnej wsprawie płatności ONW, przy czym producent Europejską Planu zawierającego wykaz obszarów ONW rolny, na którego zostało przeniesione posiadanie go- określonych wzałączniku nr 2 do rozporządzenia.
+spodarstwa rolnego, składa wniosek w terminie, o którym mowa w § 6 ust. 3. 2. Wprzypadku gdy Komisja Europejska, zatwierdzając Plan, nie zatwierdzi danego obszaru ONW ujętego
+§ 8. 1. Jeżeli w wyniku pierwszej kontroli na miej- w wykazie, określonego w załączniku nr 2 do rozporząscu zostanie stwierdzone, że zasady zwykłej dobrej dzenia, postępowanie administracyjne w sprawie przypraktyki rolniczej nie są przestrzegane, uchybienia te znania płatności ONW, wszczęte na podstawie wniosku są odnotowywane w protokole kontroli, a producent dotyczącego tego obszaru, podlega umorzeniu.
+rolny jest pouczany o konsekwencjach dalszego nieprzestrzegania tych zasad; wzmianka o pouczeniu jest § 12. Rozporządzenie wchodzi wżycie zdniem uzyodnotowywana w protokole kontroli. skania przez Rzeczpospolitą Polską członkostwa w Unii Europejskiej.
+2. Jeżeli w wyniku następnej kontroli na miejscu zostanie stwierdzone dalsze nieprzestrzeganie zasad Prezes Rady Ministrów: L. Miller Dziennik Ustaw Nr 73 — 4317 — Poz. 657 Dziennik Ustaw Nr 73 — 4318 — Poz. 657 Dziennik Ustaw Nr 73 — 4319 — Poz. 657 Dziennik Ustaw Nr 73 — 4320 — Poz. 657 Dziennik Ustaw Nr 73 — 4321 — Poz. 657 Dziennik Ustaw Nr 73 — 4322 — Poz. 657 Dziennik Ustaw Nr 73 — 4323 — Poz. 657 Dziennik Ustaw Nr 73 — 4324 — Poz. 657 Dziennik Ustaw Nr 73 — 4325 — Poz. 657 Dziennik Ustaw Nr 73 — 4326 — Poz. 657 Dziennik Ustaw Nr 73 — 4327 — Poz. 657 Dziennik Ustaw Nr 73 — 4328 — Poz. 657 Dziennik Ustaw Nr 73 — 4329 — Poz. 657 Dziennik Ustaw Nr 73 — 4330 — Poz. 657 Dziennik Ustaw Nr 73 — 4331 — Poz. 657 Dziennik Ustaw Nr 73 — 4332 — Poz. 657 Dziennik Ustaw Nr 73 — 4333 — Poz. 657 Część B. Obręby geodezyjne zaliczone do poszczególnych stref w ramach obszarów ONW Dziennik Ustaw Nr 73 — 4334 — Poz. 657 Dziennik Ustaw Nr 73 — 4335 — Poz. 657 Dziennik Ustaw Nr 73 — 4336 — Poz. 657 Dziennik Ustaw Nr 73 — 4337 — Poz. 657 Dziennik Ustaw Nr 73 — 4338 — Poz. 657 Dziennik Ustaw Nr 73 — 4339 — Poz. 657 Dziennik Ustaw Nr 73 — 4340 — Poz. 657 Dziennik Ustaw Nr 73 — 4341 — Poz. 657 Dziennik Ustaw Nr 73 — 4342 — Poz. 657 Dziennik Ustaw Nr 73 — 4343 — Poz. 657 Dziennik Ustaw Nr 73 — 4344 — Poz. 657 Dziennik Ustaw Nr 73 — 4345 — Poz. 657 Dziennik Ustaw Nr 73 — 4346 — Poz. 657 Dziennik Ustaw Nr 73 — 4347 — Poz. 657 Dziennik Ustaw Nr 73 — 4348 — Poz. 657 Dziennik Ustaw Nr 73 — 4349 — Poz. 657 Dziennik Ustaw Nr 73 — 4350 — Poz. 657 Dziennik Ustaw Nr 73 — 4351 — Poz. 657 Dziennik Ustaw Nr 73 — 4352 — Poz. 657 Dziennik Ustaw Nr 73 — 4353 — Poz. 657 Dziennik Ustaw Nr 73 — 4354 — Poz. 657 Dziennik Ustaw Nr 73 — 4355 — Poz. 657 Dziennik Ustaw Nr 73 — 4356 — Poz. 657 Dziennik Ustaw Nr 73 — 4357 — Poz. 657
+

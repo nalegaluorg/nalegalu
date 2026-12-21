@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2015-07-10 |
 | Data wydania | 2015-09-07 |
-| Ostatnia zmiana | 2025-07-02 |
+| Ostatnia zmiana | 2026-12-15 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20150001322) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2015/1322/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -752,7 +752,7 @@ source: pdf
 - **7)** sprzedaży jednostkom samorządu terytorialnego, a także samorządowym jednostkom organizacyjnym, na ich wniosek, nieruchomości lub ich części stanowiących przedmiot najmu przez te podmioty;
 - **8)** sprzedaży, likwidacji lub utylizacji mienia ruchomego.
 
-2. Prezes Agencji, na wniosek Ministra Obrony Narodowej złożony w porozumieniu z ministrem właściwym do spraw gospodarki, może nieodpłatnie, w drodze umowy, przekazać na własność zarządzającemu specjalną strefą ekonomiczną w rozumieniu ustawy z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych (Dz. U. z 2023 r. poz. 1604) nieruchomości przeznaczone w miejscowym planie zagospodarowania przestrzennego na cele inwestycyjne. Koszty związane z przygotowaniem geodezyjnym i prawnym nieruchomości ponosi zarządzający.
+2. [Prezes Agencji, na wniosek Ministra Obrony Narodowej złożony w porozumieniu z ministrem właściwym do spraw gospodarki, może nieodpłatnie, w drodze umowy, przekazać na własność zarządzającemu specjalną strefą ekonomiczną w rozumieniu ustawy z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych (Dz. U. z 2023 r. poz. 1604) nieruchomości przeznaczone w miejscowym planie zagospodarowania przestrzennego na cele inwestycyjne.] <Prezes Agencji, na wniosek Ministra Obrony Narodowej złożony w porozumieniu z ministrem właściwym do spraw gospodarki, może nieodpłatnie, w drodze umowy, przekazać na własność zarządzającemu obszarem w rozumieniu art. 2 pkt 4 ustawy z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji (Dz. U. z 2025 r. poz. 469 oraz z 2026 r. poz. 1542) nieruchomości przeznaczone w miejscowym planie zagospodarowania przestrzennego na cele inwestycyjne.
 
 3. Mienie ruchome przydatne do celów ochrony przeciwpożarowej, likwidacji skutków klęsk żywiołowych i zagrożeń środowiska oraz do innych celów związanych z bezpieczeństwem państwa Agencja może sprzedawać, w drodze przetargu ograniczonego, jednostkom samorządu terytorialnego oraz prowadzącym działalność statutową w tym zakresie stowarzyszeniom i fundacjom, a także przedsiębiorcom wykonującym zadania w dziedzinie obronności i bezpieczeństwa państwa.
 

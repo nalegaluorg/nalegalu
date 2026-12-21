@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2017-07-20 |
 | Data wydania | 2017-08-23 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-12-17 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20170001566) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2017/1566/text.pdf) |
 
 ### DZIAŁ I Zasady ogólne
@@ -41,20 +41,19 @@ source: pdf
 
 **Art. 5.** Przepisy ustawy stosuje się do wyłącznej strefy ekonomicznej Rzeczypospolitej Polskiej w przypadkach określonych w ustawie.
 
-**Art. 6.** Przepisów ustawy nie stosuje się do morskich wód wewnętrznych oraz wód morza terytorialnego w zakresie, w jakim korzystanie z tych wód oraz gruntów pokrytych tymi wodami jest uregulowane w przepisach ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej (Dz. U. z 2024 r. poz. 1125 oraz z 2025 r. poz. 409).
+**Art. 6.** Przepisów ustawy nie stosuje się do morskich wód wewnętrznych oraz wód morza terytorialnego w zakresie, w jakim korzystanie z tych wód oraz gruntów pokrytych tymi wodami jest uregulowane w przepisach ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej (Dz. U. z 2024 r. poz. 1125, z 2025 r. poz. 409, 1535 i 1668 oraz z 2026 r. poz. 252).
 
 **Art. 7.**
 
-1. W zakresie uregulowanym w przepisach ustawy z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze (Dz. U. z 2024 r. poz. 1290 oraz z 2025 r. poz.
+1. W zakresie uregulowanym w przepisach ustawy z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze (Dz. U. z 2026 r. poz. 69) przepisów ustawy nie stosuje się do:
 
-- **769)** przepisów ustawy nie stosuje się do:
 - **1)** poszukiwania i rozpoznawania wód podziemnych;
 - **2)** solanek, wód leczniczych oraz termalnych;
 - **3)** wprowadzania do górotworu wód pochodzących z odwodnienia zakładów górniczych oraz wykorzystanych wód, o których mowa w pkt 2.
 
 2. Przepisów ustawy nie stosuje się do korzystania z wody zgromadzonej za pomocą urządzeń oraz instalacji technicznych niebędących urządzeniami wodnymi.
 
-**Art. 8.** Przepisów ustawy nie stosuje się do usług wodnych w zakresie magazynowania, uzdatniania lub dystrybucji wód powierzchniowych i wód podziemnych oraz odbioru ścieków, objętych przepisami ustawy z dnia 7 czerwca 2001 r. o zbiorowym zaopatrzeniu w wodę i zbiorowym odprowadzaniu ścieków (Dz. U. z 2024 r. poz. 757).
+**Art. 8.** Przepisów ustawy nie stosuje się do usług wodnych w zakresie magazynowania, uzdatniania lub dystrybucji wód powierzchniowych i wód podziemnych oraz odbioru ścieków, objętych przepisami ustawy z dnia 7 czerwca 2001 r. o zbiorowym zaopatrzeniu w wodę i zbiorowym odprowadzaniu ścieków (Dz. U. z 2024 r. poz. 757 oraz z 2026 r. poz. 605).
 
 **Art. 9.**
 
@@ -110,7 +109,7 @@ source: pdf
     - **d)** region wodny Narwi,
     - **e)** region wodny Bugu,
     - **f)** region wodny Środkowej Wisły,
-    - **g)** region wodny Dolnej Wisły,
+    - **g)** region wodny Dolnej Wisły;
 
 - **2)** na obszarze dorzecza Odry:
     - **a)** region wodny Górnej Odry,
@@ -168,7 +167,7 @@ source: pdf
 - **9)** starosta;
 - **10)** wójt, burmistrz lub prezydent miasta.
 
-2. Do postępowania przed organami, o których mowa w ust. 1 pkt 3–6, stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572 oraz z 2025 r. poz. 769).
+2. Do postępowania przed organami, o których mowa w ust. 1 pkt 3–6, stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).
 
 3. Prezes Wód Polskich pełni funkcję organu wyższego stopnia w rozumieniu przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego w stosunku do dyrektorów regionalnych zarządów gospodarki wodnej Wód Polskich w sprawach określonych ustawą.
 
@@ -228,8 +227,9 @@ source: pdf
     - **b)** powstania szkód w ekosystemach lądowych zależnych od wód podziemnych;
 
 - **15)** dorzeczu – rozumie się przez to obszar lądu, z którego całkowity odpływ wód powierzchniowych do wód morskich następuje ciekami naturalnymi przez jedno ujście, estuarium lub deltę;
+- **15a)** dużej liczbie kąpiących się – rozumie się przez to liczbę kąpiących się, którą rada gminy kieruje się, gdy wyznacza kąpielisko, uwzględniając w szczególności wcześniejsze tendencje, udostępnianą infrastrukturę, udogodnienia lub inne środki podjęte w celu promowania kąpieli;
 - **16)** gruntach pokrytych wodami – rozumie się przez to grunty tworzące dna i brzegi cieków naturalnych, jezior oraz innych naturalnych zbiorników wodnych w granicach linii brzegu, a także grunty wchodzące w skład sztucznych zbiorników wodnych, stopni wodnych oraz jezior podpiętrzonych, będące gruntami pokrytymi wodami powierzchniowymi przed wykonaniem urządzeń piętrzących;
-- **17)** gatunku – rozumie się przez to gatunek w rozumieniu art. 5 pkt 1 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz. U. z 2024 r. poz. 1478 i 1940);
+- **17)** gatunku – rozumie się przez to gatunek w rozumieniu art. 5 pkt 1 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz. U. z 2026 r. poz. 13, 426, 737 i 912);
 - **18)** gatunku obcym – rozumie się przez to gatunek obcy w rozumieniu art. 3 pkt 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1143/2014 z dnia 22 października 2014 r. w sprawie działań zapobiegawczych i zaradczych w odniesieniu do wprowadzania i rozprzestrzeniania inwazyjnych gatunków obcych (Dz. Urz. UE L 317 z 04.11.2014, str. 35);
 - **19)** jednolitych częściach wód podziemnych – rozumie się przez to określoną objętość wód podziemnych występującą w obrębie warstwy wodonośnej lub zespołu warstw wodonośnych;
 - **20)** jednolitych częściach wód powierzchniowych – rozumie się przez to oddzielny i znaczący element wód powierzchniowych, taki jak:
@@ -240,18 +240,18 @@ source: pdf
 
 - **21)** kanałach – rozumie się przez to sztuczne koryta prowadzące wody w sposób ciągły lub okresowy, o szerokości dna co najmniej 1,5 m przy ich ujściu lub ujęciu;
 - **22)** kąpielisku – rozumie się przez to wyznaczony przez radę gminy wydzielony i oznakowany fragment wód powierzchniowych, wykorzystywany przez dużą liczbę osób kąpiących się, pod warunkiem że w stosunku do tego kąpieliska nie wydano stałego zakazu kąpieli; kąpieliskiem nie jest: pływalnia, basen pływacki lub uzdrowiskowy, zamknięty zbiornik wodny podlegający oczyszczaniu lub wykorzystywaniu w celach terapeutycznych, sztuczny, zamknięty zbiornik wodny, oddzielony od wód powierzchniowych i wód podziemnych;
-- **23)** klasyfikacji wody w kąpielisku – rozumie się przez to przyporządkowanie wody w kąpielisku do odpowiedniej klasy ze względu na jej właściwości, dokonane przez organy Państwowej Inspekcji Sanitarnej na podstawie oceny jakości wody;
+- **23)** klasyfikacji wody w kąpielisku – rozumie się przez to przyporządkowanie wody w kąpielisku do odpowiedniej klasy ze względu na jej właściwości, dokonane przez organy Państwowej Inspekcji Sanitarnej na podstawie oceny jakości wody z bieżącego sezonu kąpielowego oraz trzech poprzedzających go sezonów kąpielowych;
 - **24)** kosztach środowiskowych – rozumie się przez to wartość materialną strat w środowisku powodowanych przez korzystanie z wód;
 - **25)** kosztach zasobowych – rozumie się przez to wartość utraconych korzyści, które mogłyby być osiągnięte, gdyby zasoby wodne i ich zdolność do samoodtwarzania nie były zmniejszane przez podmioty aktualnie je użytkujące;
 - **26)** liście obserwacyjnej – rozumie się przez to sporządzaną przez Komisję Europejską listę zawierającą wykaz substancji lub grup substancji szczególnie szkodliwych dla środowiska wodnego, zawierającą matryce do monitorowania tych substancji i odpowiednie metody analizy tych substancji;
 - **27)** matrycy – rozumie się przez to element środowiska wodnego będący wodą, osadami, florą lub fauną;
 - **28)** miejscu okazjonalnie wykorzystywanym do kąpieli – rozumie się przez to wykorzystywany do kąpieli wydzielony i oznakowany fragment wód powierzchniowych niebędący kąpieliskiem;
 - **29)** morskich wodach wewnętrznych – rozumie się przez to morskie wody wewnętrzne, o których mowa w art. 4 ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej;
-- **30)** najlepszych dostępnych technikach – rozumie się przez to najlepsze dostępne techniki w rozumieniu art. 3 pkt 10 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2025 r. poz. 647);
+- **30)** najlepszych dostępnych technikach – rozumie się przez to najlepsze dostępne techniki w rozumieniu art. 3 pkt 10 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2025 r. poz. 647, z późn. zm. );
 - **30a)** nawozach – rozumie się przez to każdą substancję zawierającą związek azotu lub związki azotu rolniczo wykorzystywaną w celu zwiększenia wzrostu roślinności, a także odchody zwierzęce, pozostałości z gospodarstw rybackich oraz osady ściekowe;
 - **30b)** nawozach naturalnych – rozumie się przez to nawozy pochodzące od zwierząt gospodarskich – obornik, gnojówka, gnojowica, pomiot ptasi, przeznaczone do rolniczego wykorzystania, w tym również w formie przetworzonej:
-    - **a)** nawóz naturalny płynny: – gnojowica – mieszanina kału i moczu zwierząt z domieszką wody, – gnojówka – odciek z obornika (przefermentowany mocz zwierząt),
-    - **b)** nawóz naturalny stały: – obornik – mieszanina kału i moczu zwierząt wraz ze ściółką, w szczególności słomą, trocinami lub korą, – pomiot ptasi – odchody drobiu z bezściołowego systemu utrzymywania zwierząt gospodarskich;
+    - **a)** nawóz naturalny płynny: – gnojowica – mieszanina kału i moczu zwierząt z domieszką wody, – gnojówka – odciek z obornika (przefermentowany mocz zwierząt),
+    - **b)** nawóz naturalny stały: – obornik – mieszanina kału i moczu zwierząt wraz ze ściółką, w szczególności słomą, trocinami lub korą, – pomiot ptasi – odchody drobiu z bezściołowego systemu utrzymywania zwierząt gospodarskich;
 
 - **31)** obszarze dorzecza – rozumie się przez to obszar lądu i morza składający się z jednego lub wielu sąsiadujących ze sobą dorzeczy wraz ze związanymi z nimi wodami podziemnymi, morskimi wodami wewnętrznymi, wodami przejściowymi i wodami przybrzeżnymi, będący główną jednostką przestrzenną gospodarowania wodami;
 - **32)** obszarach chronionych – rozumie się przez to:
@@ -286,6 +286,7 @@ source: pdf
 - **50)** silnie zmienionej jednolitej części wód powierzchniowych – rozumie się przez to jednolitą część wód powierzchniowych, której charakter został w znacznym stopniu zmieniony w następstwie fizycznych przeobrażeń będących wynikiem działalności człowieka;
 - **50a)** systemie oczyszczania lub podczyszczania ścieków zasolonych ‒ rozumie się przez to urządzenia lub zespół urządzeń do oczyszczania lub podczyszczania ścieków przemysłowych lub wód pochodzących z odwodnienia zakładów górniczych, zawierających chlorki i siarczany, pozwalające zmniejszyć sumaryczne stężenie chlorków i siarczanów do poziomu stężenia poniżej 1500 mg/l, a w przypadku zakładów innych niż zakłady odprowadzające ścieki o zwiększonym zasoleniu – system pozwalający zmniejszyć sumaryczne stężenie chlorków i siarczanów co najmniej o 500 mg/l, nie wliczając w to wartości oczyszczenia lub podczyszczenia ścieków przemysłowych lub wód pochodzących z odwodnienia zakładów górniczych, zawierających chlorki i siarczany, wynikających z obowiązków oczyszczania lub podczyszczania tych ścieków lub wód nałożonych na zakład w pozwoleniu wodnoprawnym lub pozwoleniu zintegrowanym;
 - **50b)** systemie retencyjno-dozującym – rozumie się przez to zespół urządzeń służący do wprowadzania ścieków przemysłowych lub wód pochodzących z odwodnienia zakładów górniczych, zawierających chlorki i siarczany, z zakładów do końcowego odbiornika tych ścieków lub wód i ich retencjonowania w okresach obowiązywania na obszarze, na którym są zlokalizowane odbiorniki ścieków, ostrzeżenia przed suszą hydrologiczną, wydanego przez państwową służbę hydrologiczno-meteorologiczną, umożliwiający okresowe wstrzymanie lub ograniczenie wprowadzania tych ścieków lub wód do wód;
+- **50c)** stałym zakazie kąpieli – rozumie się przez to zakaz kąpieli trwający przez co najmniej jeden pełny sezon kąpielowy;
 - **51)** stanie ekologicznym – rozumie się przez to określoną jakość struktury i funkcjonowania ekosystemu wodnego związanego z jednolitymi częściami wód powierzchniowych niewyznaczonymi jako silnie zmienione jednolite części wód powierzchniowych lub sztuczne jednolite części wód powierzchniowych;
 - **52)** stanie ilościowym wód podziemnych – rozumie się przez to określony poziom, na jakim pobór wody ma wpływ na jednolitą część wód podziemnych;
 - **53)** stanie wód podziemnych – rozumie się przez to ogólny stan jednolitych części wód podziemnych, który określa się na podstawie oceny stanu ilościowego wód podziemnych oraz oceny stanu chemicznego tych wód, przy czym o ogólnym stanie decyduje gorszy ze stanów;
@@ -312,9 +313,9 @@ source: pdf
 
 - **59)** systemie kanalizacji zbiorczej – rozumie się przez to sieć w rozumieniu art. 2 pkt 7 ustawy z dnia 7 czerwca 2001 r. o zbiorowym zaopatrzeniu w wodę i zbiorowym odprowadzaniu ścieków, zakończoną oczyszczalnią ścieków albo końcowym punktem zrzutu ścieków;
 - **60)** sztucznej jednolitej części wód powierzchniowych – rozumie się przez to jednolitą część wód powierzchniowych powstałą w wyniku działalności człowieka;
-- **61)** ściekach – rozumie się przez to wprowadzane do wód lub do ziemi:
+- **61)** ściekach – rozumie się przez to wprowadzane do wód lub do ziemi: poz. 105 oraz z 2025 r. poz. 1795),
     - **a)** wody zużyte na cele bytowe lub gospodarcze,
-    - **b)** ciekłe odchody zwierzęce, z wyjątkiem gnojówki i gnojowicy przeznaczonych do rolniczego wykorzystania w sposób i na zasadach określonych w przepisach działu III rozdziału 4 oraz w przepisach ustawy z dnia 10 lipca 2007 r. o nawozach i nawożeniu (Dz. U. z 2024 r. poz. 105),
+    - **b)** ciekłe odchody zwierzęce, z wyjątkiem gnojówki i gnojowicy przeznaczonych do rolniczego wykorzystania w sposób i na zasadach określonych w przepisach działu III rozdziału 4 oraz w przepisach ustawy z dnia 10 lipca 2007 r. o nawozach i nawożeniu (Dz. U. z 2024 r.
     - **c)** wody odciekowe ze składowisk odpadów oraz obiektów unieszkodliwiania odpadów wydobywczych, w których są składowane odpady wydobywcze niebezpieczne oraz odpady wydobywcze inne niż niebezpieczne i obojętne, miejsc magazynowania, prowadzenia odzysku lub unieszkodliwiania odpadów, wykorzystane solanki, wody lecznicze i termalne,
     - **d)** wody pochodzące z obiegów chłodzących elektrowni lub elektrociepłowni,
     - **e)** wody pochodzące z odwodnienia zakładów górniczych, z wyjątkiem wód wtłaczanych do górotworu, jeżeli rodzaje i ilość substancji zawartych w wodzie wtłaczanej do górotworu są tożsame z rodzajami i ilościami substancji zawartych w pobranej wodzie, z wyłączeniem niezanieczyszczonych wód pochodzących z odwodnienia zakładów górniczych,
@@ -340,11 +341,12 @@ source: pdf
 - **67)** wodach granicznych – rozumie się przez to wody, którymi przebiega granica państwa, lub wody w tych miejscach, w których są one przecięte granicą państwa;
 - **68)** wodach podziemnych – rozumie się przez to wszystkie wody znajdujące się pod powierzchnią ziemi w strefie nasycenia, w tym wody gruntowe pozostające w bezpośredniej styczności z gruntem lub podglebiem;
 - **69)** wodach opadowych lub roztopowych – rozumie się przez to wody będące skutkiem opadów atmosferycznych;
-- **70)** wodzie przeznaczonej do spożycia przez ludzi – rozumie się przez to: Bezpieczeństwa Żywności oraz ustanawiającego procedury w zakresie bezpieczeństwa żywności (Dz. Urz. WE L 31 z 01.02.2002, str. 1, z późn. zm. – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 15, t. 6, str. 463) do wytworzenia, przetworzenia, konserwowania lub wprowadzania do obrotu produktów lub substancji przeznaczonych do spożycia przez ludzi, z wyłączeniem wody wykorzystywanej przez to przedsiębiorstwo spożywcze, której jakość nie może wpływać na bezpieczeństwo środków spożywczych w ich końcowej postaci, oraz pod warunkiem, że podmiot prowadzący to przedsiębiorstwo spożywcze spełnia wymagania określone w rozporządzeniu WE nr 852/2004 Parlamentu Europejskiego i Rady z dnia 29 kwietnia 2004 r. w sprawie higieny środków spożywczych (Dz. Urz. UE L 139 z 30.04.2004, str. 1, z późn. zm. – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 13, t. 34, str. 319);
+- **69a)** wodzie odzyskanej ze ścieków komunalnych – rozumie się przez to oczyszczone ścieki komunalne spełniające warunki określone w przepisach wydanych na podstawie art. 99 ust. 1, wykorzystywane w obiegach chłodzących elektrowni lub elektrociepłowni;
+- **70)** wodzie przeznaczonej do spożycia przez ludzi – rozumie się przez to:
     - **a)** wodę w stanie pierwotnym lub po uzdatnieniu, przeznaczoną do picia, wytwarzania, przygotowania żywności lub innych celów gospodarczych zarówno w obiektach publicznych, jak i prywatnych, niezależnie od jej pochodzenia i od tego, czy jest dostarczana z sieci wodociągowej, cystern, w tym również przewoźnych zbiorników, lub rozlewana do butelek lub pojemników,
-    - **b)** wodę wykorzystywaną przez przedsiębiorstwo spożywcze w rozumieniu art. 3 ust. 2 rozporządzenia (WE) nr 178/2002 Parlamentu Europejskiego i Rady z dnia 28 stycznia 2002 r. ustanawiającego ogólne zasady i wymagania prawa żywnościowego, powołującego Europejski Urząd ds.
+    - **b)** wodę wykorzystywaną przez przedsiębiorstwo spożywcze w rozumieniu art. 3 ust. 2 rozporządzenia (WE) nr 178/2002 Parlamentu Europejskiego i Rady z dnia 28 stycznia 2002 r. ustanawiającego ogólne zasady i wymagania prawa żywnościowego, powołującego Europejski Urząd ds. Bezpieczeństwa Żywności oraz ustanawiającego procedury w zakresie bezpieczeństwa żywności (Dz. Urz. WE L 31 z 01.02.2002, str. 1, z późn. zm. – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 15, t. 6, str. 463) do wytworzenia, przetworzenia, konserwowania lub wprowadzania do obrotu produktów lub substancji przeznaczonych do spożycia przez ludzi, z wyłączeniem wody wykorzystywanej przez to przedsiębiorstwo spożywcze, której jakość nie może wpływać na bezpieczeństwo środków spożywczych w ich końcowej postaci, oraz pod warunkiem, że podmiot prowadzący to przedsiębiorstwo spożywcze spełnia wymagania określone w rozporządzeniu WE nr 852/2004 Parlamentu Europejskiego i Rady z dnia 29 kwietnia 2004 r. w sprawie higieny środków spożywczych (Dz. Urz. UE L 139 z 30.04.2004, str. 1, z późn. zm. – Dz. Urz. UE Polskie wydanie specjalne, rozdz. 13, t. 34, str. 319);
 
-- **71)** współrzędnych – rozumie się przez to współrzędne w geodezyjnym układzie odniesienia PL-ETRF2000, o których mowa w przepisach wydanych na podstawie art. 3 ust. 5 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151 i 1824);
+- **71)** współrzędnych – rozumie się przez to współrzędne w geodezyjnym układzie odniesienia PL-ETRF2000, o których mowa w przepisach wydanych na podstawie art. 3 ust. 5 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151 i 1824 oraz z 2025 r. poz. 1019, 1542 i 1792);
 - **72)** wyłącznej strefie ekonomicznej Rzeczypospolitej Polskiej – rozumie się przez to wyłączną strefę ekonomiczną, o której mowa w art. 15 ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej;
 - **73)** zakładach – rozumie się przez to podmioty korzystające z wód w ramach usług wodnych, wykonujące urządzenia wodne lub wykonujące inne działania wymagające zgody wodnoprawnej;
 - **73a)** zakładzie odprowadzającym ścieki o zwiększonym zasoleniu – rozumie się przez to zakład wprowadzający do śródlądowych wód powierzchniowych płynących ścieki przemysłowe o sumarycznym stężeniu chlorków i siarczanów powyżej 1500 mg/l lub wody pochodzące z odwodnienia zakładów górniczych, zawierające chlorki i siarczany, niezależnie od sumy stężeń chlorków i siarczanów, jeżeli sumaryczna zawartość stężeń chlorków i siarczanów w odbiornikach tych ścieków lub wód, wyliczona przy założeniu pełnego wymieszania, przekracza 1000 mg/l;
@@ -369,12 +371,13 @@ source: pdf
     - **b)** obiektów mostowych, rurociągów, linii energetycznych, linii telekomunikacyjnych oraz innych urządzeń, wraz z infrastrukturą towarzyszącą, prowadzonych przez wody powierzchniowe oraz przez wały przeciwpowodziowe,
     - **c)** robót w wodach oraz innych robót, które mogą być przyczyną zmiany naturalnych przepływów wód, stanu wód stojących i stanu wód podziemnych poza granicami nieruchomości gruntowej, na której są prowadzone te roboty;
 
-- **4)** wykonania urządzeń wodnych – stosuje się odpowiednio do odbudowy, rozbudowy, nadbudowy, przebudowy, rozbiórki lub likwidacji tych urządzeń, z wyłączeniem robót związanych z utrzymywaniem urządzeń wodnych w celu zachowania ich funkcji.
+- **4)** wykonania urządzeń wodnych – stosuje się odpowiednio do odbudowy, rozbudowy, nadbudowy, przebudowy, rozbiórki lub likwidacji tych urządzeń, z wyłączeniem robót związanych z utrzymywaniem urządzeń wodnych w celu zachowania ich funkcji;
+- **5)** wód pochodzących z obiegów chłodzących elektrowni lub elektrociepłowni – stosuje się odpowiednio do wody odzyskanej ze ścieków komunalnych lub mieszaniny wód pochodzących z obiegów chłodzących elektrowni lub elektrociepłowni z wodą odzyskaną ze ścieków komunalnych.
 
 2. Ilekroć w ustawie jest mowa odpowiednio o właściwym organie Inspekcji Ochrony Środowiska lub o właściwych organach Inspekcji Ochrony Środowiska, należy przez to rozumieć:
 
-- **1)** w art. 37 ust. 12, art. 39 ust. 8 pkt 2, art. 109 ust. 14, art. 110 ust. 3, art. 111 ust. 2, art. 116, art. 118 ust. 1 i 2, art. 119 ust. 3, art. 151 ust. 1–11 i 14, art. 152 ust. 1 i 2, art. 154 ust. 1–5, art. 171 ust. 4 pkt 2, art. 297, art. 325 ust. 6, art. 349 ust. 3– 7, 9–13 i 15, art. 351 ust. 1 i 3–6 oraz art. 352 ust. 1 i 2 – Głównego Inspektora Ochrony Środowiska;
-- **2)** w art. 105b ust. 6, art. 108 ust. 1, 2, 5 i 6, art. 109 ust. 1 i 13, art. 109a, art. 282 ust. 8 i 9, art. 283 ust. 4 i 5, art. 284–287, art. 289, art. 296 ust. 1, 4, 7, 8, 10 i 12– 16, art. 300 ust. 1, art. 304 ust. 1 pkt 2, art. 400 ust. 9 oraz art. 416 ust. 4 – wojewódzkiego inspektora ochrony środowiska.
+- **1)** w art. 37 ust. 12, art. 39 ust. 8 pkt 2, art. 109 ust. 14, art. 110 ust. 3, art. 111 ust. 2, art. 116, art. 118 ust. 1 i 2, art. 119 ust. 3, art. 151 ust. 1–11 i 14, art. 152 ust. 1 i 2, art. 154 ust. 1–5, art. 171 ust. 4 pkt 2, art. 297, art. 325 ust. 6, art. 349 ust. 3–7, 9–13 i 15, art. 351 ust. 1 i 3–6 oraz art. 352 ust. 1 i 2 – Głównego Inspektora Ochrony Środowiska;
+- **2)** w art. 105b ust. 6, art. 108 ust. 1, 2, 5 i 6, art. 109 ust. 1 i 13, art. 109a, art. 282 ust. 8 i 9, art. 283 ust. 4 i 5, art. 284–287, art. 289, art. 296 ust. 1, 4, 7, 8, 10 i 12–16, art. 300 ust. 1, art. 304 ust. 1 pkt 2, art. 400 ust. 9 oraz art. 416 ust. 4 – wojewódzkiego inspektora ochrony środowiska.
 
 #### Rozdział 3 Wody oraz jednolite części wód
 
@@ -482,9 +485,10 @@ source: pdf
 - **9)** (uchylony)
 - **10)** chów ryb w sadzach;
 - **11)** zapewnienie wody dla funkcjonowania urządzeń umożliwiających migrację ryb;
-- **12)** korzystanie z wód do nawadniania gruntów lub upraw, a także na potrzeby działalności rolniczej w rozumieniu art. 2 ust. 2 ustawy z dnia 15 listopada 1984 r. o podatku rolnym (Dz. U. z 2024 r. poz. 1176, 1635 i 1757), w ilości większej niż średniorocznie 5 m na dobę;
+- **12)** korzystanie z wód do nawadniania gruntów lub upraw, a także na potrzeby działalności rolniczej w rozumieniu art. 2 ust. 2 ustawy z dnia 15 listopada 1984 r. o podatku rolnym (Dz. U. z 2025 r. poz. 1344 oraz z 2026 r. poz. 875), w ilości większej niż średniorocznie 5 m na dobę;
 - **13)** korzystanie z wód na potrzeby działalności gospodarczej, innej niż działalność rolnicza w rozumieniu art. 2 ust. 2 ustawy z dnia 15 listopada 1984 r. o podatku rolnym;
 - **14)** rolnicze wykorzystanie ścieków, jeżeli ich łączna ilość jest większa niż 5 m na dobę;
+- **14a)** wykorzystywanie wody odzyskanej ze ścieków komunalnych;
 - **15)** chów lub hodowlę ryb oraz innych organizmów wodnych w sztucznych zbiornikach wodnych usytuowanych na wodach płynących, przeznaczonych na te cele.
 - **16)** (uchylony)
 
@@ -564,9 +568,9 @@ source: pdf
 
 9. W przypadku gdy organizatorem kąpieliska jest wójt, burmistrz lub prezydent miasta, przepisy ust. 5 stosuje się odpowiednio.
 
-10. Wójt, burmistrz lub prezydent miasta podaje do publicznej wiadomości projekt uchwały, o której mowa w ust. 2, w sposób zwyczajowo przyjęty, określając formę, miejsce i termin składania uwag oraz propozycji zmian do tego projektu uchwały, nie krótszy niż 21 dni od dnia podania do publicznej wiadomości.
+10. Wójt, burmistrz lub prezydent miasta podaje do publicznej wiadomości projekt uchwały, o której mowa w ust. 2, w sposób zwyczajowo przyjęty, określając formę, miejsce i termin składania uwag oraz propozycji zmian do tego projektu uchwały, niekrótszy niż 21 dni od dnia podania do publicznej wiadomości.
 
-11. Wójt, burmistrz lub prezydent miasta rozpatruje uwagi oraz propozycje, o których mowa w ust. 10, w terminie nie dłuższym niż 14 dni od dnia upływu terminu ich składania.
+11. Wójt, burmistrz lub prezydent miasta rozpatruje uwagi oraz propozycje, o których mowa w ust. 10, w terminie niedłuższym niż 14 dni od dnia upływu terminu ich składania.
 
 12. Projekt uchwały, o której mowa w ust. 2, wraz z wnioskami, o których mowa w ust. 3, i dokumentami, o których mowa w ust. 5, wójt, burmistrz lub prezydent miasta, najpóźniej do dnia 28 lutego, przekazuje do zaopiniowania Wodom Polskim, właścicielowi wód oraz właściwemu organowi Inspekcji Ochrony Środowiska i państwowemu powiatowemu lub państwowemu granicznemu inspektorowi sanitarnemu, a w przypadku kąpieliska położonego na: terenie parku narodowego – także dyrektorowi parku narodowego, polskich obszarach morskich – także właściwemu dyrektorowi urzędu morskiego, śródlądowej drodze wodnej – także właściwemu dyrektorowi urzędu żeglugi śródlądowej. Wody Polskie, właściciel wód, właściwy organ Inspekcji Ochrony Środowiska, państwowy powiatowy lub państwowy graniczny inspektor sanitarny, dyrektor parku narodowego, dyrektor urzędu żeglugi śródlądowej oraz dyrektor urzędu morskiego wyrażają opinie do przekazanego projektu uchwały, o której mowa w ust. 2, w terminie 14 dni. Brak opinii w tym terminie uznaje się za wyrażenie opinii pozytywnej.
 
@@ -598,7 +602,7 @@ source: pdf
 
 **Art. 39.**
 
-1. Miejsce okazjonalnie wykorzystywane do kąpieli, funkcjonujące przez okres nie dłuższy niż 30 kolejnych dni w roku kalendarzowym, może zostać utworzone w przypadku, gdy nie jest uzasadnione utworzenie kąpieliska.
+1. Miejsce okazjonalnie wykorzystywane do kąpieli, funkcjonujące przez okres niedłuższy niż 30 kolejnych dni w roku kalendarzowym, może zostać utworzone w przypadku, gdy nie jest uzasadnione utworzenie kąpieliska.
 
 2. Utworzenie miejsca okazjonalnie wykorzystywanego do kąpieli wymaga zgłoszenia wójtowi, burmistrzowi lub prezydentowi miasta właściwemu ze względu na planowaną lokalizację tego miejsca. Wniesienie tego zgłoszenia oznacza także dokonanie za pośrednictwem wójta, burmistrza lub prezydenta miasta zgłoszenia wodnoprawnego na wyznaczenie miejsca okazjonalnie wykorzystywanego do kąpieli w zakresie i na warunkach wskazanych w zgłoszeniu utworzenia miejsca okazjonalnie wykorzystywanego do kąpieli.
 
@@ -699,11 +703,11 @@ source: pdf
 
 **Art. 42.**
 
-1. Organizator miejsca okazjonalnie wykorzystywanego do kąpieli wykonuje badanie jakości wody nie wcześniej niż 10 dni przed dniem rozpoczęcia funkcjonowania tego miejsca oraz przynajmniej raz w trakcie jego funkcjonowania, a także każdorazowo w przypadku wzrokowego stwierdzenia zanieczyszczenia wody w miejscu okazjonalnie wykorzystywanym do kąpieli.
+1. Organizator miejsca okazjonalnie wykorzystywanego do kąpieli wykonuje badanie jakości wody niewcześniej niż 10 dni przed dniem rozpoczęcia funkcjonowania tego miejsca oraz przynajmniej raz w trakcie jego funkcjonowania, a także każdorazowo w przypadku wzrokowego stwierdzenia zanieczyszczenia wody w miejscu okazjonalnie wykorzystywanym do kąpieli.
 
 2. Organizator miejsca okazjonalnie wykorzystywanego do kąpieli informuje państwowego powiatowego lub państwowego granicznego inspektora sanitarnego o planowanym terminie wykonania badań jakości wody w miejscu okazjonalnie wykorzystywanym do kąpieli.
 
-3. Organizator miejsca okazjonalnie wykorzystywanego do kąpieli przekazuje, w terminie nie dłuższym niż 3 dni od dnia otrzymania wyniku badania, właściwemu państwowemu powiatowemu lub państwowemu granicznemu inspektorowi sanitarnemu wyniki badań, o których mowa w ust. 1, oraz informacje o wystąpieniu zmian, które mogą wpływać na pogorszenie jakości wody.
+3. Organizator miejsca okazjonalnie wykorzystywanego do kąpieli przekazuje, w terminie niedłuższym niż 3 dni od dnia otrzymania wyniku badania, właściwemu państwowemu powiatowemu lub państwowemu granicznemu inspektorowi sanitarnemu wyniki badań, o których mowa w ust. 1, oraz informacje o wystąpieniu zmian, które mogą wpływać na pogorszenie jakości wody.
 
 **Art. 43.**
 
@@ -719,13 +723,15 @@ source: pdf
 
 3. Do informacji, o której mowa w ust. 1 i 2, dołącza się wykaz kąpielisk.
 
+4. W terminie 30 dni od dnia przekazania wykazu kąpielisk, o którym mowa w ust. 3, Komisji Europejskiej Główny Inspektor Sanitarny przekazuje ten wykaz Prezesowi Wód Polskich oraz Głównemu Inspektorowi Ochrony Środowiska.
+
 **Art. 45.**
 
 1. Organizator jest obowiązany oznakować odpowiednio kąpielisko albo miejsce okazjonalnie wykorzystywane do kąpieli.
 
-2. Jeżeli został wprowadzony stały zakaz kąpieli, o którym mowa w art. 346 ust. 5, właściwy wójt, burmistrz lub prezydent miasta jest obowiązany oznakować obszar czytelną informacją o zakazie kąpieli.
+2. Jeżeli został wprowadzony stały zakaz kąpieli właściwy wójt, burmistrz lub prezydent miasta jest obowiązany oznakować obszar czytelną informacją o zakazie kąpieli.
 
-3. W przypadku zaprzestania prowadzenia przez organizatora kąpieliska lub miejsca okazjonalnie wykorzystywanego do kąpieli tracą one swój status, a organizator jest obowiązany oznakować obszar czytelną informacją o zaprzestaniu prowadzenia kąpieliska lub miejsca okazjonalnie wykorzystywanego do kąpieli i usunąć oznakowanie tych miejsc niezwłocznie, nie później niż w terminie 3 dni od dnia zamknięcia odpowiednio kąpieliska i miejsca okazjonalnie wykorzystywanego do kąpieli.
+3. W przypadku zaprzestania prowadzenia przez organizatora kąpieliska lub miejsca okazjonalnie wykorzystywanego do kąpieli tracą one swój status, a organizator jest obowiązany oznakować obszar czytelną informacją o zaprzestaniu prowadzenia kąpieliska lub miejsca okazjonalnie wykorzystywanego do kąpieli i usunąć oznakowanie tych miejsc niezwłocznie, niepóźniej niż w terminie 3 dni od dnia zamknięcia odpowiednio kąpieliska i miejsca okazjonalnie wykorzystywanego do kąpieli.
 
 **Art. 46.**
 
@@ -739,6 +745,12 @@ source: pdf
 
 3. Do łączenia albo podziału kąpielisk przepisy art. 37 ust. 2–12 stosuje się odpowiednio, z tym że łączenie albo podział kąpielisk wymaga uzasadnienia.
 
+**Art. 46a.**
+
+1. W terminie do dnia 31 stycznia w odniesieniu do poprzedniego roku Główny Inspektor Sanitarny przekazuje właściwym ze względu na lokalizację kąpieliska organom właściwym w sprawach gospodarowania wodami informacje o kąpieliskach, w których woda nie została zaklasyfikowana jako doskonała lub dobra.
+
+2. Organy właściwe w sprawach gospodarowania wodami w ramach posiadanych kompetencji podejmują praktyczne i proporcjonalne środki w celu zwiększania liczby kąpielisk, w których woda jest klasyfikowana jako doskonała lub dobra, ze szczególnym uwzględnieniem kąpielisk, o których mowa w ust. 1.
+
 **Art. 47.**
 
 1. Kąpielisko może funkcjonować, jeżeli jakość wody w nim została sklasyfikowana co najmniej jako dostateczna zgodnie z art. 344 ust. 1 pkt 2.
@@ -748,7 +760,8 @@ source: pdf
 - **1)** ochronę zdrowia ludzkiego i poprawę jakości wody, w tym wprowadzenia zakazu kąpieli w danym sezonie kąpielowym albo tymczasowego zakazu kąpieli;
 - **2)** ustalenie przyczyn nieosiągnięcia dostatecznej klasyfikacji jakości wody w kąpielisku;
 - **3)** zapobieżenie, zmniejszenie lub wyeliminowanie przyczyn zanieczyszczenia wody w kąpielisku;
-- **4)** przekazanie społeczeństwu informacji dotyczącej jakości wody w kąpielisku w sposób niebudzący wątpliwości co do stwierdzonych zagrożeń.
+- **4)** przekazanie społeczeństwu informacji dotyczącej jakości wody w kąpielisku w sposób niebudzący wątpliwości co do stwierdzonych zagrożeń;
+- **5)** ostrzeżenie społeczeństwa za pomocą znaku ostrzegawczego określonego w przepisach wydanych na podstawie art. 49 oraz poinformowanie o przyczynach zanieczyszczenia oraz podjętych działaniach na podstawie profilu wody w kąpielisku.
 
 3. (uchylony)
 
@@ -821,17 +834,17 @@ source: pdf
 
 8. Jednostkowe stawki opłat za udostępnienie informacji, o których mowa w ust. 3 pkt 2, wynoszą:
 
-- **1)** za wyszukiwanie informacji – 10 zł, jeżeli udostępnienie wymaga wyszukania do dziesięciu dokumentów; opłata ulega zwiększeniu o nie więcej niż 1 zł za każdy kolejny dokument wymagający wyszukania;
+- **1)** za wyszukiwanie informacji – 10 zł, jeżeli udostępnienie wymaga wyszukania do dziesięciu dokumentów; opłata ulega zwiększeniu o niewięcej niż 1 zł za każdy kolejny dokument wymagający wyszukania;
 - **2)** za przekształcanie informacji w formę wskazaną we wniosku – 3 zł za każdy informatyczny nośnik danych;
 - **3)** za przekształcanie informacji polegające na skanowaniu dokumentów – 0,30 zł za każdą stronę;
 - **4)** za sporządzanie kopii dokumentów lub danych w formacie 210 mm x 297 mm (A4):
     - **a)** za stronę kopii czarno-białej – 0,60 zł,
     - **b)** za stronę kopii kolorowej – 6 zł.
 
-9. Za przesłanie kopii dokumentów lub danych za pośrednictwem operatora pocztowego pobiera się opłatę za przesyłkę pocztową danego rodzaju i danej kategorii wagowej w wysokości podanej w obowiązującym cenniku usług powszechnych operatora wyznaczonego w rozumieniu art. 3 pkt 13 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2025 r. poz. 366 i 820) zwiększoną o:
+9. Za przesłanie kopii dokumentów lub danych za pośrednictwem operatora pocztowego pobiera się opłatę za przesyłkę pocztową danego rodzaju i danej kategorii wagowej w wysokości podanej w obowiązującym cenniku usług powszechnych operatora wyznaczonego w rozumieniu art. 3 pkt 13 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2026 r. poz. 558) zwiększoną o:
 
-- **1)** nie więcej niż 4 zł – za kopię dokumentów lub danych w formie wydruku lub kserokopii;
-- **2)** nie więcej niż 10 zł – za kopię dokumentów lub danych na informatycznym nośniku danych dostarczonym przez podmiot, który złożył wniosek o udostępnienie informacji, o których mowa w ust. 3 pkt 2.
+- **1)** niewięcej niż 4 zł – za kopię dokumentów lub danych w formie wydruku lub kserokopii;
+- **2)** niewięcej niż 10 zł – za kopię dokumentów lub danych na informatycznym nośniku danych dostarczonym przez podmiot, który złożył wniosek o udostępnienie informacji, o których mowa w ust. 3 pkt 2.
 
 10. Opłatę za udostępnienie informacji, o których mowa w ust. 3 pkt 2, oraz opłatę, o której mowa w ust. 9, uiszcza się przed udostępnieniem tych informacji przez wpłatę do kasy albo na rachunek bankowy urzędu zapewniającego obsługę właściwego organu administracji publicznej.
 
@@ -999,7 +1012,7 @@ source: pdf
 
 **Art. 65.**
 
-1. Dopuszczalne jest czasowe pogorszenie stanu jednolitych części wód, jeżeli jest ono wynikiem zjawisk o charakterze naturalnym lub skutkiem siły wyższej, nadzwyczajnych lub niemożliwych do przewidzenia, w szczególności ekstremalnych zjawisk powodziowych lub długotrwałej suszy, zdarzeń o charakterze terrorystycznym, zakłócenia funkcjonowania infrastruktury krytycznej w rozumieniu art. 3 pkt 2 ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym (Dz. U. z 2023 r. poz. 122 oraz z 2024 r. poz. 834, 1222, 1473, 1572 i 1907) lub niedających się przewidzieć katastrof, oraz jeżeli zostaną spełnione następujące warunki:
+1. Dopuszczalne jest czasowe pogorszenie stanu jednolitych części wód, jeżeli jest ono wynikiem zjawisk o charakterze naturalnym lub skutkiem siły wyższej, nadzwyczajnych lub niemożliwych do przewidzenia, w szczególności ekstremalnych zjawisk powodziowych lub długotrwałej suszy, zdarzeń o charakterze terrorystycznym, zakłócenia funkcjonowania infrastruktury krytycznej w rozumieniu art. 3 pkt 2 ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym (Dz. U. z 2026 r. poz. 574, 815 i 1206) lub niedających się przewidzieć katastrof, oraz jeżeli zostaną spełnione następujące warunki:
 
 - **1)** zostały podjęte działania mające na celu zapobieżenie dalszemu pogorszeniu stanu wód, które nie zagrożą realizacji celów środowiskowych dla pozostałych wód;
 - **2)** w planie gospodarowania wodami na obszarze dorzecza zostały ustalone warunki i wskaźniki kwalifikowania okoliczności i zjawisk powodujących czasowe pogorszenie stanu jednolitych części wód;
@@ -1024,7 +1037,7 @@ source: pdf
 - **1)** podejmowane są wszelkie działania, aby łagodzić skutki negatywnych oddziaływań na stan jednolitych części wód;
 - **2)** przyczyny zmian i działań, o których mowa w art. 66 i art. 67, są szczegółowo przedstawione w planie gospodarowania wodami na obszarze dorzecza i są aktualizowane co 6 lat;
 - **3)** przyczyny zmian i działań, o których mowa w art. 66, są uzasadnione nadrzędnym interesem publicznym, a pozytywne efekty związane z ochroną zdrowia, utrzymaniem bezpieczeństwa oraz zrównoważonym rozwojem przeważają nad korzyściami dla społeczeństwa i środowiska związanymi z osiągnięciem celów środowiskowych, o których mowa w art. 55, utraconymi w następstwie tych zmian i działań;
-- **4)** zakładane korzyści wynikające ze zmian i działań, o których mowa w pkt 1–3, nie mogą zostać osiągnięte przy zastosowaniu innych działań, znacząco korzystniejszych z punktu widzenia interesów środowiska, ze względu na negatywne uwarunkowania wykonalności technicznej lub nieproporcjonalnie wysokie koszty.
+- **4)** zakładane korzyści wynikające ze zmian i działań, o których mowa w pkt 1– 3, nie mogą zostać osiągnięte przy zastosowaniu innych działań, znacząco korzystniejszych z punktu widzenia interesów środowiska, ze względu na negatywne uwarunkowania wykonalności technicznej lub nieproporcjonalnie wysokie koszty.
 
 **Art. 69.** Wyznaczanie jednolitych części wód powierzchniowych jako sztucznych lub silnie zmienionych, o którym mowa w art. 64 ust. 1, ustalanie mniej rygorystycznych celów środowiskowych, o którym mowa w art. 63 ust. 1, dopuszczanie czasowego pogorszenia stanu jednolitych części wód, o którym mowa w art. 65 ust. 1, oraz stosowanie przepisów art. 66, nie może trwale uniemożliwiać ani zagrażać realizacji:
 
@@ -1061,9 +1074,9 @@ source: pdf
     - **d)** jezior, jeżeli czas dopływu ścieków do jeziora byłby krótszy niż 24 godziny,
     - **e)** cieków naturalnych oraz kanałów będących dopływami jezior, jeżeli czas dopływu ścieków do jeziora byłby krótszy niż 24 godziny;
 
-- **3)** do ziemi:
+- **3)** do ziemi: o ochronie przyrody, a także stref ochronnych ujęć wody ustanowionych na podstawie art. 135 ust. 1 oraz obszarów ochronnych zbiorników wód śródlądowych ustanowionych na podstawie art. 141 ust. 1,
     - **a)** zawierających substancje szczególnie szkodliwe dla środowiska wodnego określone w przepisach wydanych na podstawie art. 99 ust. 1 pkt 1, jeżeli byłoby to niezgodne z warunkami określonymi w przepisach wydanych na podstawie art. 99 ust. 1 pkt 2,
-    - **b)** jeżeli byłoby to sprzeczne z warunkami wynikającymi z istniejących form ochrony przyrody, stref ochrony zwierząt łownych albo ostoi utworzonych na podstawie przepisów ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody, a także stref ochronnych ujęć wody ustanowionych na podstawie art. 135 ust. 1 oraz obszarów ochronnych zbiorników wód śródlądowych ustanowionych na podstawie art. 141 ust. 1,
+    - **b)** jeżeli byłoby to sprzeczne z warunkami wynikającymi z istniejących form ochrony przyrody, stref ochrony zwierząt łownych albo ostoi utworzonych na podstawie przepisów ustawy z dnia 16 kwietnia 2004 r.
     - **c)** jeżeli stopień oczyszczania ścieków lub miąższość utworów skalnych nad zwierciadłem wód podziemnych nie stanowi zabezpieczenia tych wód przed zanieczyszczeniem,
     - **d)** w pasie technicznym,
     - **e)** w odległości mniejszej niż 1 kilometr od granic kąpielisk, miejsc okazjonalnie wykorzystywanych do kąpieli oraz plaż publicznych nad wodami.
@@ -1085,7 +1098,7 @@ source: pdf
 - **6)** ścieków oczyszczonych do jezior, jeżeli:
     - **a)** zakład korzystał z wyłączenia z zakazu określonego w art. 15 ustawy z dnia 3 czerwca 2005 r. o zmianie ustawy – Prawo wodne oraz niektórych innych ustaw (Dz. U. poz. 1087),
     - **b)** czas dopływu oczyszczonych ścieków do jeziora byłby krótszy niż 24 godziny, także w przypadku wprowadzania ścieków oczyszczonych do wód cieków naturalnych oraz kanałów będących dopływami jezior, oraz
-    - **c)** są prowadzone pomiary: w sposób ciągły – ilości ścieków, a także w sposób okresowy, nie rzadziej niż raz na kwartał – jakości ścieków – o ile organ właściwy w sprawach pozwoleń wodnoprawnych ustali, że takie dopuszczenie nie koliduje z celami środowiskowymi dla wód lub wymaganiami jakościowymi dla wód.
+    - **c)** są prowadzone pomiary: w sposób ciągły – ilości ścieków, a także w sposób okresowy, nierzadziej niż raz na kwartał – jakości ścieków – o ile organ właściwy w sprawach pozwoleń wodnoprawnych ustali, że takie dopuszczenie nie koliduje z celami środowiskowymi dla wód lub wymaganiami jakościowymi dla wód.
 
 2. Właściwy organ Wód Polskich może, w drodze decyzji, zwolnić od zakazu wprowadzania do ziemi, w odległości mniejszej niż 1 kilometr od granic kąpielisk, miejsc okazjonalnie wykorzystywanych do kąpieli oraz plaż publicznych nad wodami, ścieków i wód innych niż wymienione w ust. 1 pkt 1, jeżeli wystąpi istotna potrzeba ekonomiczna lub społeczna, a zwolnienie nie spowoduje zagrożenia dla jakości wód.
 
@@ -1134,12 +1147,12 @@ source: pdf
 
 13. Decyzja, o której mowa w ust. 3, wygasa, jeżeli w terminie 3 lat od dnia, w którym stała się ostateczna, nie uzyskano wymaganej zgody wodnoprawnej.
 
-14. Jeżeli nie spowoduje to zagrożenia dla jakości wód w przypadku wystąpienia powodzi, termin, o którym mowa w ust. 13, może być przedłużony przez właściwy organ Wód Polskich, w drodze decyzji, na czas nie dłuższy niż 3 lata, jeżeli wnioskodawca przed wygaśnięciem decyzji wystąpi z wnioskiem do tego organu.
+14. Jeżeli nie spowoduje to zagrożenia dla jakości wód w przypadku wystąpienia powodzi, termin, o którym mowa w ust. 13, może być przedłużony przez właściwy organ Wód Polskich, w drodze decyzji, na czas niedłuższy niż 3 lata, jeżeli wnioskodawca przed wygaśnięciem decyzji wystąpi z wnioskiem do tego organu.
 
 **Art. 78.** Ścieki wprowadzane do wód lub do ziemi w ramach zwykłego korzystania z wód albo usług wodnych powinny być oczyszczone w stopniu wymaganym przepisami ustawy i nie mogą:
 
-- **1)** zawierać: o odpadach oraz zanieczyszczeń pływających,
-    - **a)** odpadów w rozumieniu art. 3 ust. 1 pkt 6 ustawy z dnia 14 grudnia 2012 r.
+- **1)** zawierać:
+    - **a)** odpadów w rozumieniu art. 3 ust. 1 pkt 6 ustawy z dnia 14 grudnia 2012 r. o odpadach oraz zanieczyszczeń pływających,
     - **b)** substancji priorytetowych określonych w przepisach wydanych na podstawie art. 114,
     - **c)** chorobotwórczych drobnoustrojów pochodzących z obiektów, w których leczeni są chorzy na choroby zakaźne;
 
@@ -1195,6 +1208,8 @@ source: pdf
     - **b)** 20 % dla łąk, pastwisk oraz plantacji drzew leśnych;
 
 - **5)** na obszarach szczególnego zagrożenia powodzią w okresie prognozowanego wezbrania wód.
+
+**Art. 84a.** Dopuszcza się mieszanie wody odzyskanej ze ścieków komunalnych z wodami pobieranymi do celów zapewnienia funkcjonowania systemów chłodzenia elektrowni lub elektrociepłowni.
 
 **Art. 85.**
 
@@ -1253,7 +1268,7 @@ source: pdf
 
 - **1)** być wyposażona w sieć kanalizacyjną gwarantującą zbieranie co najmniej 98 % ładunku zanieczyszczeń z obszaru aglomeracji wyrażonego w równoważnej liczbie mieszkańców;
 - **2)** ładunek zanieczyszczeń niezebrany siecią kanalizacyjną, o której mowa w pkt 1:
-    - **a)** w przypadku gdy stanowi nie więcej niż 2 % ładunku zanieczyszczeń z obszaru aglomeracji – jest mniejszy niż 2000 równoważnej liczby mieszkańców oraz
+    - **a)** w przypadku gdy stanowi niewięcej niż 2 % ładunku zanieczyszczeń z obszaru aglomeracji – jest mniejszy niż 2000 równoważnej liczby mieszkańców oraz
     - **b)** jest oczyszczany w innych systemach oczyszczania ścieków, zapewniających taki sam poziom ochrony środowiska jak dla całej aglomeracji;
 
 - **3)** zapewniać wydajność oczyszczalni ścieków pozwalającą odebrać całość ładunku zanieczyszczeń powstających w aglomeracji wyrażonego w równoważnej liczbie mieszkańców oraz
@@ -1270,7 +1285,7 @@ source: pdf
 
 **Art. 89.**
 
-1. Gminy przedkładają Wodom Polskim corocznie, nie później niż do dnia 28 lutego, sprawozdania z realizacji krajowego programu oczyszczania ścieków komunalnych za rok ubiegły, zawierające informacje o:
+1. Gminy przedkładają Wodom Polskim corocznie, niepóźniej niż do dnia 28 lutego, sprawozdania z realizacji krajowego programu oczyszczania ścieków komunalnych za rok ubiegły, zawierające informacje o:
 
 - **1)** stanie wyposażenia aglomeracji w systemy kanalizacji zbiorczej, oczyszczalnie ścieków komunalnych oraz indywidualne systemy oczyszczania ścieków;
 - **2)** postępie realizacji przedsięwzięć określonych w krajowym programie oczyszczania ścieków komunalnych;
@@ -1395,7 +1410,7 @@ source: pdf
 1. Jeżeli zakład posiada system retencyjno-dozujący, to na obszarze, na którym są zlokalizowane odbiorniki ścieków, zgodnie z ostrzeżeniami przed suszą hydrologiczną zakład ten jest obowiązany przez okres suszy hydrologicznej do:
 
 - **1)** wstrzymania wprowadzania ścieków przemysłowych lub wód pochodzących z odwodnienia zakładów górniczych, zawierających chlorki i siarczany, do wód lub
-- **2)** ograniczenia wprowadzania ścieków przemysłowych lub wód pochodzących z odwodnienia zakładów górniczych, zawierających chlorki i siarczany, do wód co najmniej do poziomu 1/2 wysokości określonej w pozwoleniu wodnoprawnym albo w pozwoleniu zintegrowanym maksymalnej ilości ścieków wprowadzanych do wód – jednak nie dłużej niż do osiągnięcia maksymalnego wypełnienia urządzeń wchodzących w skład tego systemu służących do retencji tych wód lub ścieków, biorąc pod uwagę przewidywaną długość okresu suszy hydrologicznej, a także ewentualną potrzebę zapewnienia zdolności retencyjnych systemu retencyjno-dozującego w okresie następnej suszy, która mogłaby wystąpić w najbliższym okresie.
+- **2)** ograniczenia wprowadzania ścieków przemysłowych lub wód pochodzących z odwodnienia zakładów górniczych, zawierających chlorki i siarczany, do wód co najmniej do poziomu 1/2 wysokości określonej w pozwoleniu wodnoprawnym albo w pozwoleniu zintegrowanym maksymalnej ilości ścieków wprowadzanych do wód – jednak niedłużej niż do osiągnięcia maksymalnego wypełnienia urządzeń wchodzących w skład tego systemu służących do retencji tych wód lub ścieków, biorąc pod uwagę przewidywaną długość okresu suszy hydrologicznej, a także ewentualną potrzebę zapewnienia zdolności retencyjnych systemu retencyjno-dozującego w okresie następnej suszy, która mogłaby wystąpić w najbliższym okresie.
 
 2. Po zakończeniu okresu suszy zakład, o którym mowa w ust. 1, jest obowiązany do zwiększania zdolności retencyjnych systemu retencyjno-dozującego, jeżeli warunki środowiskowe na to pozwalają.
 
@@ -1410,8 +1425,8 @@ source: pdf
 2. Ilekroć w niniejszym rozdziale jest mowa o:
 
 - **1)** dużych jednostkach przeliczeniowych (DJP) – rozumie się przez to umowną jednostkę przeliczeniową zwierząt gospodarskich odpowiadającą zwierzęciu o masie 500 kg albo zwierzętom o łącznej masie 500 kg;
-- **1a)** działce rolnej – rozumie się przez to działkę rolną w rozumieniu art. 2 pkt 4 ustawy z dnia 8 lutego 2023 r. o Planie Strategicznym dla Wspólnej Polityki Rolnej na lata 2023–2027 (Dz. U. z 2024 r. poz. 1741 oraz z 2025 r. poz. 321);
-- **1b)** produktach pofermentacyjnych – rozumie się przez to płynne lub stałe substancje organiczne powstające w wyniku procesu produkcji biogazu rolniczego w rozumieniu art. 2 pkt 2 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii (Dz. U. z 2024 r. poz. 1361, 1847 i 1881 oraz z 2025 r. poz. 303 i 759);
+- **1a)** działce rolnej – rozumie się przez to działkę rolną w rozumieniu art. 2 pkt 4 ustawy z dnia 8 lutego 2023 r. o Planie Strategicznym dla Wspólnej Polityki Rolnej na lata 2023–2027 (Dz. U. z 2024 r. poz. 1741, z 2025 r. poz. 321 oraz z 2026 r. poz. 305);
+- **1b)** produktach pofermentacyjnych – rozumie się przez to płynne lub stałe substancje organiczne powstające w wyniku procesu produkcji biogazu rolniczego w rozumieniu art. 2 pkt 2 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii (Dz. U. z 2026 r. poz. 68, 516, 900 i 912);
 - **1c)** terenach o dużym nachyleniu – rozumie się przez to stok o nachyleniu większym niż 10 %, co oznacza wzrost pochylenia terenu o 1 m na długości 10 m;
 - **2)** (uchylony)
 - **3)** związkach azotu – rozumie się przez to wszelkie substancje zawierające azot, z wyjątkiem gazowego azotu cząsteczkowego.
@@ -1450,7 +1465,7 @@ source: pdf
     - **j)** określenie średnich rocznych wielkości produkcji nawozów naturalnych i koncentracji zawartego w nich azotu w zależności od gatunku zwierzęcia gospodarskiego, jego wieku i wydajności oraz systemu utrzymania,
     - **k)** określenie sposobu obliczania dawki nawozów azotowych mineralnych,
     - **l)** określenie maksymalnych dawek nawozów azotowych dla upraw w plonie głównym,
-    - **m)** określenie sposobu ustalania wielkości rocznej dawki nawozów naturalnych wykorzystywanych rolniczo zawierającej nie więcej niż 170 kg azotu w czystym składniku na 1 ha użytków rolnych,
+    - **m)** określenie sposobu ustalania wielkości rocznej dawki nawozów naturalnych wykorzystywanych rolniczo zawierającej niewięcej niż 170 kg azotu w czystym składniku na 1 ha użytków rolnych,
     - **n)** określenie odległości, w jakich nie stosuje się nawozów w pobliżu wód powierzchniowych, w tym na terenach o dużym nachyleniu, w zależności od rodzaju stosowanego nawozu, występowania uprawy roślin, rodzaju wód powierzchniowych oraz sposobu stosowania nawozu,
     - **o)** warunki przechowywania kiszonek;
 
@@ -1500,7 +1515,7 @@ source: pdf
 - **2)** posiadają gospodarstwo rolne o powierzchni powyżej 100 ha użytków rolnych, uprawiają uprawy intensywne na gruntach ornych na powierzchni powyżej 50 ha lub utrzymują obsadę większą niż 60 dużych jednostek przeliczeniowych (DJP), według stanu średniorocznego,
 - **3)** nabywają nawóz naturalny lub produkt pofermentacyjny do bezpośredniego rolniczego wykorzystania w celu nawożenia lub poprawy właściwości gleby od podmiotu importującego nawóz naturalny lub produkt pofermentacyjny z terytoriów państw trzecich lub od podmiotu prowadzącego działalność, o której mowa w pkt 1 – są obowiązane do opracowania planu nawożenia azotem.
 
-2. Plan nawożenia azotem opracowuje się w terminie pozwalającym na prawidłowe i bezpieczne stosowanie nawozów, nie później niż do dnia rozpoczęcia stosowania nawozów.
+2. Plan nawożenia azotem opracowuje się w terminie pozwalającym na prawidłowe i bezpieczne stosowanie nawozów, niepóźniej niż do dnia rozpoczęcia stosowania nawozów.
 
 3. Plan nawożenia azotem zawiera rozplanowanie stosowania nawozów na poszczególnych działkach rolnych w gospodarstwie rolnym, z uwzględnieniem potrzeb pokarmowych roślin w warunkach danego siedliska.
 
@@ -1518,9 +1533,9 @@ source: pdf
 
 **Art. 105b.**
 
-1. Podmiot prowadzący działalność, o której mowa w art. 105a ust. 1 pkt 1, jest obowiązany do uzyskania pozytywnej opinii okręgowej stacji chemicznorolniczej, zwanej dalej „okręgową stacją”, o planie nawożenia azotem – nie później niż do dnia rozpoczęcia stosowania nawozów.
+1. Podmiot prowadzący działalność, o której mowa w art. 105a ust. 1 pkt 1, jest obowiązany do uzyskania pozytywnej opinii okręgowej stacji chemiczno-rolniczej, zwanej dalej „okręgową stacją”, o planie nawożenia azotem – niepóźniej niż do dnia rozpoczęcia stosowania nawozów.
 
-2. Okręgowa stacja wydaje opinię o planie nawożenia azotem, za którą pobiera opłatę nie wyższą niż 400 zł dla gospodarstwa rolnego.
+2. Okręgowa stacja wydaje opinię o planie nawożenia azotem, za którą pobiera opłatę niewyższą niż 400 zł dla gospodarstwa rolnego.
 
 3. Górna jednostkowa stawka opłaty za wydanie opinii o planie nawożenia azotem wynosi 20 zł dla każdej działki rolnej.
 
@@ -1528,7 +1543,7 @@ source: pdf
 
 5. Minister właściwy do spraw rolnictwa w porozumieniu z ministrem właściwym do spraw finansów publicznych określi, w drodze rozporządzenia, wysokość jednostkowej stawki opłaty za wydanie opinii o planie nawożenia azotem dla poszczególnej działki rolnej oraz termin i sposób uiszczania tej opłaty, biorąc pod uwagę koszty ponoszone przez okręgową stację przy wydawaniu opinii o planie nawożenia azotem, potrzeby pokarmowe roślin w warunkach danego siedliska oraz zapewniając powszechnie dostępny system płatności.
 
-6. Podmiot prowadzący działalność, o której mowa w art. 105a ust. 1 pkt 1, doręcza kopię planu nawożenia azotem wójtowi, burmistrzowi lub prezydentowi miasta oraz właściwemu organowi Inspekcji Ochrony Środowiska, właściwym ze względu na miejsce stosowania nawozów, wraz z kopią pozytywnej opinii okręgowej stacji o tym planie, nie później niż do dnia rozpoczęcia stosowania nawozów.
+6. Podmiot prowadzący działalność, o której mowa w art. 105a ust. 1 pkt 1, doręcza kopię planu nawożenia azotem wójtowi, burmistrzowi lub prezydentowi miasta oraz właściwemu organowi Inspekcji Ochrony Środowiska, właściwym ze względu na miejsce stosowania nawozów, wraz z kopią pozytywnej opinii okręgowej stacji o tym planie, niepóźniej niż do dnia rozpoczęcia stosowania nawozów.
 
 **Art. 105c.**
 
@@ -1540,7 +1555,7 @@ source: pdf
 
 1. Minister właściwy do spraw gospodarki wodnej w uzgodnieniu z ministrem właściwym do spraw rolnictwa opracowuje projekt programu działań.
 
-2. Minister właściwy do spraw gospodarki wodnej, opracowując projekt programu działań, zapewnia możliwość udziału społeczeństwa na zasadach i w trybie określonych w przepisach ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2024 r. poz. 1112, 1881 i 1940).
+2. Minister właściwy do spraw gospodarki wodnej, opracowując projekt programu działań, zapewnia możliwość udziału społeczeństwa na zasadach i w trybie określonych w przepisach ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2026 r. poz. 670, 875, 1097 i 1157).
 
 3. Minister właściwy do spraw gospodarki wodnej uzgadnia zakres i sposób uwzględnienia uwag do projektu programu działań z ministrem właściwym do spraw rolnictwa.
 
@@ -1562,9 +1577,9 @@ source: pdf
 
 2. Wyniki kontroli, o której mowa w ust. 1, właściwy organ Inspekcji Ochrony Środowiska przekazuje ministrowi właściwemu do spraw gospodarki wodnej oraz ministrowi właściwemu do spraw rolnictwa w terminie do dnia 30 czerwca każdego roku za rok poprzedni.
 
-3. Kontrolę, o której mowa w ust. 1, wykonuje się na podstawie przepisów ustawy z dnia 20 lipca 1991 r. o Inspekcji Ochrony Środowiska (Dz. U. z 2024 r. poz. 425).
+3. Kontrolę, o której mowa w ust. 1, wykonuje się na podstawie przepisów ustawy z dnia 20 lipca 1991 r. o Inspekcji Ochrony Środowiska (Dz. U. z 2024 r. poz. 425, z 2025 r. poz. 1863 oraz z 2026 r. poz. 1157).
 
-4. Na potrzeby wykonywania kontroli, o której mowa w ust. 1, organy Inspekcji Ochrony Środowiska są uprawnione do wykorzystywania danych zgromadzonych w systemie ewidencji producentów oraz ewidencji gospodarstw rolnych oraz ewidencji wniosków o przyznanie płatności, o których mowa w przepisach ustawy z dnia 18 grudnia 2003 r. o krajowym systemie ewidencji producentów, ewidencji gospodarstw rolnych oraz ewidencji wniosków o przyznanie płatności (Dz. U. z 2023 r. poz. 885 oraz z 2025 r. poz. 368).
+4. Na potrzeby wykonywania kontroli, o której mowa w ust. 1, organy Inspekcji Ochrony Środowiska są uprawnione do wykorzystywania danych zgromadzonych w systemie ewidencji producentów oraz ewidencji gospodarstw rolnych oraz ewidencji wniosków o przyznanie płatności, o których mowa w przepisach ustawy z dnia 18 grudnia 2003 r. o krajowym systemie ewidencji producentów, ewidencji gospodarstw rolnych oraz ewidencji wniosków o przyznanie płatności (Dz. U. z 2026 r. poz. 610).
 
 5. Agencja Restrukturyzacji i Modernizacji Rolnictwa udostępnia nieodpłatnie właściwym organom Inspekcji Ochrony Środowiska dane, o których mowa w ust. 4.
 
@@ -1579,7 +1594,7 @@ source: pdf
 
 2. Decyzje, o których mowa w ust. 1, podlegają natychmiastowemu wykonaniu.
 
-3. Do podmiotów prowadzących produkcję rolną oraz działalność, o których mowa w art. 102 ust. 1, niebędących przedsiębiorcami w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236, z późn. zm. ), przepisy rozdziału 5 tej ustawy stosuje się odpowiednio.
+3. Do podmiotów prowadzących produkcję rolną oraz działalność, o których mowa w art. 102 ust. 1, niebędących przedsiębiorcami w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507), przepisy rozdziału 5 tej ustawy stosuje się odpowiednio.
 
 4. Podmioty prowadzące produkcję rolną oraz działalność, o których mowa w art. 102 ust. 1, ponoszą opłatę za:
 
@@ -1599,7 +1614,7 @@ source: pdf
 
 7. Opłatę, o której mowa w ust. 4, uiszcza się w terminie 14 dni od dnia, w którym decyzja, o której mowa w ust. 1, stała się ostateczna.
 
-8. Opłata, o której mowa w ust. 4, nieuiszczona w terminie podlega przymusowemu ściągnięciu w trybie określonym w przepisach ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2025 r. poz. 132 i 620).
+8. Opłata, o której mowa w ust. 4, nieuiszczona w terminie podlega przymusowemu ściągnięciu w trybie określonym w przepisach ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2026 r. poz. 268, 516, 739 i 1003).
 
 9. Obowiązek uiszczenia opłaty, o której mowa w ust. 4, przedawnia się z upływem 5 lat od dnia następującego po dniu, w którym upłynął termin płatności tej opłaty.
 
@@ -1607,9 +1622,9 @@ source: pdf
 
 11. Stawki opłaty, o których mowa w ust. 5, ustalone w roku poprzednim, podlegają każdego roku kalendarzowego zmianie w stopniu odpowiadającym średniorocznemu wskaźnikowi cen towarów i usług konsumpcyjnych ogółem za rok poprzedni, ogłaszanemu przez Prezesa Głównego Urzędu Statystycznego, w formie komunikatu, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”.
 
-12. Minister właściwy do spraw gospodarki wodnej, nie później niż do dnia 31 października każdego roku, ogłasza, w drodze obwieszczenia, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, wysokość stawek opłaty, o której mowa w ust. 5, obowiązującej od dnia 1 stycznia roku następnego.
+12. Minister właściwy do spraw gospodarki wodnej, niepóźniej niż do dnia 31 października każdego roku, ogłasza, w drodze obwieszczenia, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, wysokość stawek opłaty, o której mowa w ust. 5, obowiązującej od dnia 1 stycznia roku następnego.
 
-13. Do ponoszenia opłaty, o której mowa w ust. 4, stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111, 497, 621, 622, 769 i 820), z tym że uprawnienia organów podatkowych przysługują właściwemu organowi Inspekcji Ochrony Środowiska.
+13. Do ponoszenia opłaty, o której mowa w ust. 4, stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622, z późn. zm. ), z tym że uprawnienia organów podatkowych przysługują właściwemu organowi Inspekcji Ochrony Środowiska.
 
 14. Organem wyższego stopnia w rozumieniu przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego w sprawach decyzji, o których mowa w ust. 1, jest właściwy organ Inspekcji Ochrony Środowiska.
 
@@ -1686,7 +1701,7 @@ source: pdf
 
 2. Wybierając reprezentatywne punkty pomiarowo-kontrolne, o których mowa w ust. 1, oraz określając terminy badania substancji szczególnie szkodliwych dla środowiska wodnego zawartych na liście obserwacyjnej, właściwy organ Inspekcji Ochrony Środowiska uwzględnia sposoby użytkowania oraz możliwość pojawienia się danej substancji szczególnie szkodliwej dla środowiska wodnego w tym środowisku lub obszarze zasilania ujęcia wody wykorzystywanego do poboru wody przeznaczonej do spożycia przez ludzi.
 
-3. Monitoring każdej substancji szczególnie szkodliwej dla środowiska wodnego zawartej na liście obserwacyjnej rozpoczyna się nie później niż z dniem, w którym upływa 6 miesięcy od dnia umieszczenia tej substancji na tej liście.
+3. Monitoring każdej substancji szczególnie szkodliwej dla środowiska wodnego zawartej na liście obserwacyjnej rozpoczyna się niepóźniej niż z dniem, w którym upływa 6 miesięcy od dnia umieszczenia tej substancji na tej liście.
 
 **Art. 119.**
 
@@ -1811,7 +1826,7 @@ source: pdf
 - **1)** ujęć wody dostarczających więcej niż 10 m wody na dobę lub służących zaopatrzeniu w wodę więcej niż 50 osób;
 - **2)** indywidualnych ujęć wody dostarczających do 10 m wody na dobę lub służących zaopatrzeniu w wodę do 50 osób, jeżeli woda jest dostarczana, jako woda przeznaczona do spożycia przez ludzi, w ramach działalności handlowej, usługowej, przemysłowej albo do budynków użyteczności publicznej.
 
-6. Analiza ryzyka jest aktualizowana nie rzadziej niż co 10 lat, a w przypadku ujęć wody dostarczających mniej niż 1000 m wody na rok – nie rzadziej niż co 20 lat.
+6. Analiza ryzyka jest aktualizowana nierzadziej niż co 10 lat, a w przypadku ujęć wody dostarczających mniej niż 1000 m wody na rok – nierzadziej niż co 20 lat.
 
 **Art. 134.**
 
@@ -2081,7 +2096,7 @@ source: pdf
 
 13. Wstępna ocena stanu środowiska wód morskich podlega przeglądowi co 6 lat i w razie potrzeby aktualizacji.
 
-14. Minister właściwy do spraw gospodarki morskiej, minister właściwy do spraw rybołówstwa i minister właściwy do spraw gospodarki wodnej przeprowadzają przegląd i w razie potrzeby aktualizację odpowiednio analiz, o których mowa w art. 150 ust. 1 pkt 2 i 3, oraz zestawień, o których mowa w art. 150 ust. 3, i przekazują ich wyniki wraz z danymi i informacjami wykorzystanymi do dokonania ich aktualizacji oraz uzyskanymi przy ich aktualizacji właściwemu organowi Inspekcji Ochrony Środowiska, nie później niż na 5 miesięcy przed terminem przeprowadzenia przeglądu wstępnej oceny stanu środowiska wód morskich.
+14. Minister właściwy do spraw gospodarki morskiej, minister właściwy do spraw rybołówstwa i minister właściwy do spraw gospodarki wodnej przeprowadzają przegląd i w razie potrzeby aktualizację odpowiednio analiz, o których mowa w art. 150 ust. 1 pkt 2 i 3, oraz zestawień, o których mowa w art. 150 ust. 3, i przekazują ich wyniki wraz z danymi i informacjami wykorzystanymi do dokonania ich aktualizacji oraz uzyskanymi przy ich aktualizacji właściwemu organowi Inspekcji Ochrony Środowiska, niepóźniej niż na 5 miesięcy przed terminem przeprowadzenia przeglądu wstępnej oceny stanu środowiska wód morskich.
 
 15. Aktualizacja wstępnej oceny stanu środowiska wód morskich obejmuje, oprócz danych zawartych we wstępnej ocenie stanu środowiska wód morskich:
 
@@ -2096,7 +2111,7 @@ source: pdf
 
 1. Właściwy organ Inspekcji Ochrony Środowiska udostępnia Komisji Europejskiej dane i informacje wykorzystane do opracowania wstępnej oceny stanu środowiska wód morskich oraz uzyskane przy jej opracowaniu, zgodnie z przepisami ustawy z dnia 4 marca 2010 r. o infrastrukturze informacji przestrzennej (Dz. U. z 2025 r. poz. 242).
 
-2. Nie później niż w terminie 6 miesięcy od dnia udostępnienia Komisji Europejskiej danych i informacji, o których mowa w ust. 1, właściwy organ Inspekcji Ochrony Środowiska udostępnia je również Europejskiej Agencji Środowiska, o której mowa w przepisach rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 401/2009 z dnia 23 kwietnia 2009 r. w sprawie Europejskiej Agencji Środowiska oraz Europejskiej Sieci Informacji i Obserwacji Środowiska (Dz. Urz. UE L 126 z 21.05.2009, str. 13).
+2. Niepóźniej niż w terminie 6 miesięcy od dnia udostępnienia Komisji Europejskiej danych i informacji, o których mowa w ust. 1, właściwy organ Inspekcji Ochrony Środowiska udostępnia je również Europejskiej Agencji Środowiska, o której mowa w przepisach rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 401/2009 z dnia 23 kwietnia 2009 r. w sprawie Europejskiej Agencji Środowiska oraz Europejskiej Sieci Informacji i Obserwacji Środowiska (Dz. Urz. UE L 126 z 21.05.2009, str. 13).
 
 3. Przepisy ust. 1 i 2 stosuje się odpowiednio do danych i informacji wykorzystanych do aktualizacji wstępnej oceny stanu środowiska wód morskich oraz uzyskanych przy jej aktualizacji.
 
@@ -2243,11 +2258,11 @@ source: pdf
 
 1. Program ochrony wód morskich określa:
 
-- **1)** działania podstawowe niezbędne do osiągnięcia lub utrzymania dobrego stanu środowiska wód morskich, w tym działania prawne, administracyjne, ekonomiczne, edukacyjne i kontrolne: z 2024 r. poz. 433),
+- **1)** działania podstawowe niezbędne do osiągnięcia lub utrzymania dobrego stanu środowiska wód morskich, w tym działania prawne, administracyjne, ekonomiczne, edukacyjne i kontrolne: U. z 2024 r. poz. 433 oraz z 2026 r. poz. 176),
     - **a)** wpływające na dozwoloną intensywność działalności człowieka,
     - **b)** wpływające na dozwolony stopień zakłóceń w ekosystemach morskich,
     - **c)** wpływające na lokalizację oraz termin realizacji planowanych przedsięwzięć,
-    - **d)** przyczyniające się do identyfikacji zanieczyszczeń wód morskich, w tym ich zanieczyszczeń zawierającymi tworzywa sztuczne narzędziami połowowymi stanowiącymi odpady, w rozumieniu art. 2 pkt 4b ustawy z dnia 11 maja 2001 r. o obowiązkach przedsiębiorców w zakresie gospodarowania niektórymi odpadami oraz o opłacie produktowej (Dz. U.
+    - **d)** przyczyniające się do identyfikacji zanieczyszczeń wód morskich, w tym ich zanieczyszczeń zawierającymi tworzywa sztuczne narzędziami połowowymi stanowiącymi odpady, w rozumieniu art. 2 pkt 4b ustawy z dnia 11 maja 2001 r. o obowiązkach przedsiębiorców w zakresie gospodarowania niektórymi odpadami oraz o opłacie produktowej (Dz.
     - **e)** które ze względu na interes gospodarczy zachęcają użytkowników ekosystemów morskich do działania w sposób pozwalający na osiągnięcie lub utrzymanie dobrego stanu środowiska wód morskich,
     - **f)** służące przywróceniu poprzedniego stanu naruszonych elementów ekosystemów morskich,
     - **g)** zapewniające wszystkim zainteresowanym udział w osiągnięciu dobrego stanu środowiska wód morskich oraz mające na celu wzrost świadomości społecznej w zakresie osiągnięcia lub utrzymania dobrego stanu środowiska wód morskich;
@@ -2290,7 +2305,7 @@ source: pdf
 
 2. Na potrzeby opracowania projektu programu ochrony wód morskich Wody Polskie, na rok przed przystąpieniem do jego opracowania, przekazują organom, o których mowa w ust. 1, zakres informacji niezbędnych do przygotowania opisu działań planowanych do określenia w programie ochrony wód morskich oraz informują o terminie przystąpienia do opracowania tego programu.
 
-3. Organy, o których mowa w ust. 1, każdy w zakresie swojej właściwości, przygotowują i przekazują Wodom Polskim, nie później niż na 6 miesięcy przed terminem opracowania projektu programu ochrony wód morskich, propozycję działań planowanych do określenia w programie ochrony wód morskich, wskazując w niej:
+3. Organy, o których mowa w ust. 1, każdy w zakresie swojej właściwości, przygotowują i przekazują Wodom Polskim, niepóźniej niż na 6 miesięcy przed terminem opracowania projektu programu ochrony wód morskich, propozycję działań planowanych do określenia w programie ochrony wód morskich, wskazując w niej:
 
 - **1)** rodzaj tych działań (prawne, administracyjne, ekonomiczne, edukacyjne, kontrolne);
 - **2)** sposób wdrożenia tych działań oraz koszty i korzyści z nich wynikające.
@@ -2462,7 +2477,7 @@ source: pdf
 
 1. Projekt wstępnej oceny ryzyka powodziowego przygotowują Wody Polskie.
 
-2. Projekt wstępnej oceny ryzyka powodziowego od strony morza, w tym morskich wód wewnętrznych, przygotowuje minister właściwy do spraw gospodarki morskiej i przekazuje Wodom Polskim nie później niż na 6 miesięcy przed terminem przygotowania wstępnej oceny ryzyka powodziowego. Projekt wstępnej oceny ryzyka powodziowego od strony morza, w tym morskich wód wewnętrznych, stanowi integralny element projektu wstępnej oceny ryzyka powodziowego, o której mowa w ust. 1.
+2. Projekt wstępnej oceny ryzyka powodziowego od strony morza, w tym morskich wód wewnętrznych, przygotowuje minister właściwy do spraw gospodarki morskiej i przekazuje Wodom Polskim niepóźniej niż na 6 miesięcy przed terminem przygotowania wstępnej oceny ryzyka powodziowego. Projekt wstępnej oceny ryzyka powodziowego od strony morza, w tym morskich wód wewnętrznych, stanowi integralny element projektu wstępnej oceny ryzyka powodziowego, o której mowa w ust. 1.
 
 3. Wody Polskie przekazują projekt wstępnej oceny ryzyka powodziowego do zaopiniowania wojewodom oraz do uzgodnienia ministrowi właściwemu do spraw żeglugi śródlądowej w zakresie dotyczącym śródlądowych dróg wodnych.
 
@@ -2532,7 +2547,7 @@ source: pdf
 
 1. Projekty map zagrożenia powodziowego oraz map ryzyka powodziowego sporządzają Wody Polskie w uzgodnieniu z właściwymi wojewodami.
 
-2. Projekty map zagrożenia powodziowego oraz map ryzyka powodziowego od strony morza, w tym morskich wód wewnętrznych, przygotowują dyrektorzy urzędów morskich i przekazują Wodom Polskim nie później niż na 6 miesięcy przed terminem przygotowania map zagrożenia powodziowego oraz map ryzyka powodziowego. Projekty map zagrożenia powodziowego oraz map ryzyka powodziowego od strony morza, w tym morskich wód wewnętrznych, stanowią integralny element projektów map zagrożenia powodziowego oraz map ryzyka powodziowego.
+2. Projekty map zagrożenia powodziowego oraz map ryzyka powodziowego od strony morza, w tym morskich wód wewnętrznych, przygotowują dyrektorzy urzędów morskich i przekazują Wodom Polskim niepóźniej niż na 6 miesięcy przed terminem przygotowania map zagrożenia powodziowego oraz map ryzyka powodziowego. Projekty map zagrożenia powodziowego oraz map ryzyka powodziowego od strony morza, w tym morskich wód wewnętrznych, stanowią integralny element projektów map zagrożenia powodziowego oraz map ryzyka powodziowego.
 
 3. Wody Polskie przekazują ministrowi właściwemu do spraw gospodarki wodnej do zatwierdzenia projekty map zagrożenia powodziowego i map ryzyka powodziowego.
 
@@ -2604,7 +2619,7 @@ source: pdf
 
 1. Projekty planów zarządzania ryzykiem powodziowym przygotowują Wody Polskie w uzgodnieniu z ministrem właściwym do spraw transportu w zakresie infrastruktury transportowej, z właściwymi wojewodami oraz po zasięgnięciu opinii marszałków województw. Marszałkowie województw przedstawiają opinię w terminie 45 dni od dnia otrzymania projektów planów zarządzania ryzykiem powodziowym, przy czym brak opinii we wskazanym terminie uznaje się za pozytywne zaopiniowanie projektów.
 
-2. Projekty planów zarządzania ryzykiem powodziowym od strony morza, w tym morskich wód wewnętrznych, przygotowuje minister właściwy do spraw gospodarki morskiej i przekazuje Wodom Polskim nie później niż na 15 miesięcy przed terminem przygotowania planów zarządzania ryzykiem powodziowym.
+2. Projekty planów zarządzania ryzykiem powodziowym od strony morza, w tym morskich wód wewnętrznych, przygotowuje minister właściwy do spraw gospodarki morskiej i przekazuje Wodom Polskim niepóźniej niż na 15 miesięcy przed terminem przygotowania planów zarządzania ryzykiem powodziowym.
 
 3. Projekty planów zarządzania ryzykiem powodziowym od strony morza, w tym morskich wód wewnętrznych, stanowią integralny element projektów planów zarządzania ryzykiem powodziowym, o których mowa w ust. 1.
 
@@ -2675,7 +2690,7 @@ source: pdf
 
 **Art. 175a.**
 
-1. W celu zapewnienia właściwych warunków przepływu wód powodziowych, a także ograniczenia potencjalnych strat majątkowych, na obszarze nieruchomości nabytych przez Wody Polskie na podstawie art. 258a ust. 1 oraz art. 17–21 ustawy z dnia 9 maja 2025 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi oraz niektórych innych ustaw (Dz. U. poz. 680) zakazuje się:
+1. W celu zapewnienia właściwych warunków przepływu wód powodziowych, a także ograniczenia potencjalnych strat majątkowych, na obszarze nieruchomości nabytych przez Wody Polskie na podstawie art. 258a ust. 1 oraz art. 17–21 ustawy z dnia 9 maja 2025 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi oraz niektórych innych ustaw (Dz. U. poz. 680 oraz z 2026 r. poz. 445) zakazuje się:
 
 - **1)** budowy, rozbudowy i odbudowy obiektów budowlanych z wyjątkiem obiektów małej architektury;
 - **2)** wykonywania innych obiektów lub urządzeń.
@@ -2713,7 +2728,7 @@ source: pdf
 
 7. Decyzja, o której mowa w ust. 4, wygasa, jeżeli w terminie 6 lat od dnia, w którym stała się ostateczna, nie uzyskano wymaganego pozwolenia wodnoprawnego albo nie dokonano zgłoszenia wodnoprawnego lub nie rozpoczęto wykonywania robót lub czynności, o których mowa w ust. 1.
 
-8. W przypadku wykonania robót lub czynności, o których mowa w ust. 1 pkt 1– 5, nieobjętych decyzją, o której mowa w ust. 4, przepisy art. 77 ust. 10 i 11 stosuje się odpowiednio.
+8. W przypadku wykonania robót lub czynności, o których mowa w ust. 1 pkt 1–5, nieobjętych decyzją, o której mowa w ust. 4, przepisy art. 77 ust. 10 i 11 stosuje się odpowiednio.
 
 9. W celu zapewnienia właściwej szczelności lub stabilności wałów przeciwpowodziowych właściwy organ Wód Polskich, w drodze decyzji, może nakazać usunięcie drzew lub krzewów z wałów przeciwpowodziowych oraz z terenów, o których mowa w ust. 1 pkt 2.
 
@@ -2804,7 +2819,7 @@ source: pdf
 
 7. Organy administracji rządowej i samorządowej oraz instytuty badawcze są obowiązane do nieodpłatnego przekazywania posiadanych danych niezbędnych do przygotowania planu przeciwdziałania skutkom suszy podmiotom przygotowującym i sporządzającym ten dokument.
 
-8. Aktualizacji planu przeciwdziałania skutkom suszy dokonuje się nie rzadziej niż co 6 lat.
+8. Aktualizacji planu przeciwdziałania skutkom suszy dokonuje się nierzadziej niż co 6 lat.
 
 9. Przepisy ust. 1–7 stosuje się odpowiednio do aktualizacji planu przeciwdziałania skutkom suszy.
 
@@ -2849,9 +2864,7 @@ source: pdf
 
 2. W kosztach utrzymywania urządzeń wodnych uczestniczy ten, kto odnosi z nich korzyści. Przepis stosuje się także w przypadku ochrony przed powodzią lub suszą, żeglugi, poboru wód, energetycznego wykorzystania urządzeń wodnych, wprowadzania ścieków lub odprowadzania wody do urządzeń wodnych oraz innych usług wodnych, a także działalności gospodarczej związanej z wykorzystaniem urządzeń wodnych do celów rekreacyjnych, z wyłączeniem działalności wykonywanej przez uprawnionych do rybactwa.
 
-3. Na wniosek właściciela urządzenia wodnego organ właściwy w sprawach pozwoleń wodnoprawnych na wykonywanie urządzeń wodnych, w drodze decyzji, dokonuje podziału kosztów utrzymywania urządzeń wodnych, o których mowa w ust.
-
-2.
+3. Na wniosek właściciela urządzenia wodnego organ właściwy w sprawach pozwoleń wodnoprawnych na wykonywanie urządzeń wodnych, w drodze decyzji, dokonuje podziału kosztów utrzymywania urządzeń wodnych, o których mowa w ust. 2.
 
 4. We wniosku, o którym mowa w ust. 3, właściciel urządzenia wodnego wskazuje podmioty odnoszące korzyści, określa zakres odnoszonych korzyści oraz proponowaną wielkość udziału w kosztach utrzymywania urządzenia wodnego.
 
@@ -2883,7 +2896,7 @@ source: pdf
 - **4)** stanu urządzeń umożliwiających migrację ryb, w tym zachowania ich funkcji kompensacyjnych;
 - **5)** zmian na górnym i na dolnym stanowisku budowli.
 
-5. W ramach realizacji obowiązku, o którym mowa w ust. 4, budowle piętrzące stanowiące własność Skarbu Państwa, zaliczone na podstawie przepisów w sprawie warunków technicznych, jakim powinny odpowiadać budowle hydrotechniczne i ich usytuowanie, wydanych na podstawie art. 7 ust. 2 pkt 2 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2025 r. poz. 418) – do I lub II klasy, poddaje się badaniom i pomiarom pozwalającym opracować ocenę stanu technicznego i stanu bezpieczeństwa dla tych budowli, wykonywanym przez państwową służbę do spraw bezpieczeństwa budowli piętrzących.
+5. W ramach realizacji obowiązku, o którym mowa w ust. 4, budowle piętrzące stanowiące własność Skarbu Państwa, zaliczone na podstawie przepisów w sprawie warunków technicznych, jakim powinny odpowiadać budowle hydrotechniczne i ich usytuowanie, wydanych na podstawie art. 7 ust. 2 pkt 2 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2026 r. poz. 524, 605, 646 i 1161) – do I lub II klasy, poddaje się badaniom i pomiarom pozwalającym opracować ocenę stanu technicznego i stanu bezpieczeństwa dla tych budowli, wykonywanym przez państwową służbę do spraw bezpieczeństwa budowli piętrzących.
 
 6. Właściciel budowli piętrzącej, zaliczonej na podstawie przepisów ustawy z dnia 7 lipca 1994 r. – Prawo budowlane do XXVII kategorii, przekazuje jeden egzemplarz oceny stanu technicznego i stanu bezpieczeństwa budowli piętrzącej państwowej służbie do spraw bezpieczeństwa budowli piętrzących w terminie miesiąca od dnia jej odbioru.
 
@@ -2919,7 +2932,7 @@ source: pdf
 
 8. Stawka opłaty, o której mowa w ust. 3, ustalona w roku poprzednim podlega każdego roku kalendarzowego zmianie w stopniu odpowiadającym średniorocznemu wskaźnikowi cen towarów i usług konsumpcyjnych ogółem za rok poprzedni, ogłaszanemu przez Prezesa Głównego Urzędu Statystycznego, w formie komunikatu, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”.
 
-9. Minister właściwy do spraw gospodarki wodnej, nie później niż do dnia 31 października każdego roku, ogłasza, w drodze obwieszczenia, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, wysokość stawki opłaty obowiązującej od dnia 1 stycznia roku następnego.
+9. Minister właściwy do spraw gospodarki wodnej, niepóźniej niż do dnia 31 października każdego roku, ogłasza, w drodze obwieszczenia, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, wysokość stawki opłaty obowiązującej od dnia 1 stycznia roku następnego.
 
 10. Do ponoszenia opłaty, o której mowa w ust. 2, stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa, z tym że uprawnienia organów podatkowych przysługują Wodom Polskim.
 
@@ -3088,7 +3101,7 @@ source: pdf
 
 3. Opinię, o której mowa w ust. 1, inwestor załącza do:
 
-- **1)** wniosku o wydanie decyzji o pozwoleniu na realizację inwestycji, o którym mowa w art. 6 ust. 1 ustawy z dnia 8 lipca 2010 r. o szczególnych zasadach przygotowania do realizacji inwestycji w zakresie budowli przeciwpowodziowych (Dz. U. z 2024 r. poz. 274 oraz z 2025 r. poz. 680);
+- **1)** wniosku o wydanie decyzji o pozwoleniu na realizację inwestycji, o którym mowa w art. 6 ust. 1 ustawy z dnia 8 lipca 2010 r. o szczególnych zasadach przygotowania do realizacji inwestycji w zakresie budowli przeciwpowodziowych (Dz. U. z 2026 r. poz. 104 i 436);
 - **2)** wniosku o pozwolenie na budowę;
 - **3)** odpowiedniej zgody wodnoprawnej, jeżeli jest wymagana.
 
@@ -3123,7 +3136,7 @@ source: pdf
 
 7. Wyszukiwanie danych zawartych w ewidencji melioracji wodnych, sporządzanie kopii dokumentów oraz ich przesyłanie odbywa się na podstawie przepisów ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko.
 
-8. Ewidencję melioracji wodnych prowadzi się i aktualizuje w sposób zapewniający interoperacyjność na poziomie organizacyjnym, semantycznym i technologicznym w rozumieniu przepisów ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2024 r. poz. 1557 i 1717).
+8. Ewidencję melioracji wodnych prowadzi się i aktualizuje w sposób zapewniający interoperacyjność na poziomie organizacyjnym, semantycznym i technologicznym w rozumieniu przepisów ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703 oraz z 2026 r. poz. 160).
 
 9. Organy realizujące zadania określone w ustawie mogą, w drodze porozumień, utrzymywać wspólne elementy infrastruktury technicznej przeznaczonej do przechowywania i udostępniania zbiorów danych, o których mowa w ust. 4, mając na względzie minimalizację kosztów budowy i utrzymania tej infrastruktury oraz optymalizację dostępności zbiorów danych, ich bezpieczeństwo i jakość, a także zapewnienie ich autentyczności i integralności.
 
@@ -3184,7 +3197,8 @@ source: pdf
 3. Urządzenia wodne inne niż urządzenia melioracji wodnych, służące celom, o których mowa w art. 195, mogą być wykonywane na koszt osób prawnych lub osób fizycznych, a także współfinansowane z:
 
 - **1)** publicznych środków wspólnotowych w rozumieniu przepisów ustawy z dnia 20 kwietnia 2004 r. o Narodowym Planie Rozwoju (Dz. U. z 2022 r. poz. 260);
-- **2)** innych środków publicznych, na zasadach określonych w przepisach ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju (Dz. U. z 2025 r. poz. 198), w przepisach ustawy z dnia 11 lipca 2014 r. o zasadach realizacji programów w zakresie polityki spójności finansowanych w perspektywie finansowej 2014–2020 (Dz. U. z 2020 r. poz. 818), w przepisach ustawy z dnia 20 lutego 2015 r. o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich w ramach Programu Rozwoju Obszarów Wiejskich na lata 2014–2020 (Dz. U. z 2023 r. poz. 2298) oraz w przepisach ustawy z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021–2027 (Dz. U. poz. 1079 oraz z 2024 r. poz. 1717).
+- **2)** innych środków publicznych, na zasadach określonych w przepisach ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju (Dz. U. z 2025 r. poz. 198 i 1846), w przepisach ustawy z dnia 11 lipca 2014 r. o zasadach realizacji programów w zakresie polityki spójności finansowanych w perspektywie finansowej 2014–2020 (Dz. U. z 2020 r. poz. 818), w przepisach ustawy z dnia 20 lutego 2015 r. o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich w ramach Programu Rozwoju Obszarów Wiejskich na lata 2014–2020 (Dz. U. z 2023 r. poz. 2298 oraz z 2026 r. poz.
+- **680)** oraz w przepisach ustawy z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021–2027 (Dz. U. z 2025 r. poz. 1733 i 1844 oraz z 2026 r. poz. 912).
 
 4. Rozstrzygnięcia w sprawach, o których mowa w ust. 2, dokonuje, w drodze decyzji, właściwy organ Wód Polskich w uzgodnieniu z właściwym wojewodą, na wniosek zainteresowanych właścicieli gruntów.
 
@@ -3226,7 +3240,7 @@ source: pdf
 
 **Art. 204.**
 
-1. W przypadku wykonania urządzeń melioracji wodnych w trybie, o którym mowa w art. 199 ust. 2, właścicielowi gruntu przysługuje odszkodowanie za szkody powstałe w trakcie robót związanych z wykonywaniem urządzeń melioracji wodnych, na zasadach określonych w przepisach ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2024 r. poz. 1061 i 1237 oraz z 2025 r. poz. 769), z tym że roszczenie o odszkodowanie przedawnia się z upływem 3 miesięcy od dnia, w którym poszkodowany dowiedział się o powstaniu szkody.
+1. W przypadku wykonania urządzeń melioracji wodnych w trybie, o którym mowa w art. 199 ust. 2, właścicielowi gruntu przysługuje odszkodowanie za szkody powstałe w trakcie robót związanych z wykonywaniem urządzeń melioracji wodnych, na zasadach określonych w przepisach ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795), z tym że roszczenie o odszkodowanie przedawnia się z upływem 3 miesięcy od dnia, w którym poszkodowany dowiedział się o powstaniu szkody.
 
 2. Zainteresowanemu właścicielowi gruntu nie przysługuje odszkodowanie za zajęcie gruntu pod urządzenia melioracji wodnych, a także za szkody w uprawach rolnych, związane z wykonywaniem tych urządzeń, jeżeli szkody te powstały przy prawidłowej organizacji i technologii robót.
 
@@ -3305,7 +3319,7 @@ source: pdf
 
 1. Prawa właścicielskie Skarbu Państwa w stosunku do wód, o których mowa w art. 214, znajdujących się na terenie nieruchomości stanowiącej własność Skarbu Państwa, wykonują podmioty reprezentujące Skarb Państwa w stosunku do tych nieruchomości na podstawie przepisów odrębnych.
 
-2. Grunty pod śródlądowymi wodami stojącymi stanowiące własność Skarbu Państwa wchodzą w skład zasobu nieruchomości Skarbu Państwa, o którym mowa w art. 20 pkt 1 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2024 r. poz. 1145, 1222, 1717 i 1881).
+2. Grunty pod śródlądowymi wodami stojącymi stanowiące własność Skarbu Państwa wchodzą w skład zasobu nieruchomości Skarbu Państwa, o którym mowa w art. 20 pkt 1 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2026 r. poz. 399, 875 i 912).
 
 **Art. 216.**
 
@@ -3327,7 +3341,7 @@ source: pdf
 
 2. Prawo, o którym mowa w ust. 1, nie dotyczy gruntów pod śródlądowymi wodami stojącymi stanowiącymi własność Skarbu Państwa znajdujących się w granicach parku narodowego.
 
-3. Minister właściwy do spraw gospodarki wodnej zbywa grunty, o których mowa w ust. 1, po cenie nie niższej niż ich wartość rynkowa, określona przy zastosowaniu sposobów jej ustalania przewidzianych w przepisach o gospodarce nieruchomościami.
+3. Minister właściwy do spraw gospodarki wodnej zbywa grunty, o których mowa w ust. 1, po cenie nieniższej niż ich wartość rynkowa, określona przy zastosowaniu sposobów jej ustalania przewidzianych w przepisach o gospodarce nieruchomościami.
 
 4. Zbycie, o którym mowa w ust. 1, może nastąpić z inicjatywy ministra właściwego do spraw gospodarki wodnej albo na wniosek właściwego starosty.
 
@@ -3477,7 +3491,9 @@ source: pdf
 
 21. Przepisy ust. 8–12 stosuje się odpowiednio do postępowań dotyczących ustalenia linii brzegu wszczętych na podstawie przepisów działu II rozdziału 12 i 13 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego.
 
-22. W postępowaniach dotyczących udzielania zgód wodnoprawnych związanych z usuwaniem skutków powodzi nie stosuje się przepisów ust. 14, 16 i 17.
+22. W postępowaniach dotyczących udzielania zgód wodnoprawnych związanych z usuwaniem skutków powodzi nie stosuje się przepisów ust. 14, 16 i
+
+17.
 
 23. W postępowaniach dotyczących udzielania zgód wodnoprawnych związanych z usuwaniem skutków powodzi, dla wskazania przebiegu granic działek ewidencyjnych między gruntami tworzącymi dna i brzegi cieków naturalnych, jezior oraz innych naturalnych zbiorników wodnych a gruntami przyległymi stosuje się procedury określone w przepisach wydanych na podstawie art. 26 ust. 2 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne.
 
@@ -3585,7 +3601,7 @@ source: pdf
 
 1. Zakazuje się grodzenia nieruchomości przyległych do publicznych śródlądowych wód powierzchniowych oraz do brzegu wód morskich i morza terytorialnego w odległości mniejszej niż 1,5 m od linii brzegu, a także zakazywania lub uniemożliwiania przechodzenia przez ten obszar.
 
-2. Zakaz, o którym mowa w ust. 1, nie dotyczy grodzenia terenów ochrony bezpośredniej stref ochronnych ustanowionych na podstawie przepisów ustawy oraz obrębów hodowlanych ustanowionych na podstawie przepisów ustawy z dnia 18 kwietnia 1985 r. o rybactwie śródlądowym (Dz. U. z 2022 r. poz. 883).
+2. Zakaz, o którym mowa w ust. 1, nie dotyczy grodzenia terenów ochrony bezpośredniej stref ochronnych ustanowionych na podstawie przepisów ustawy oraz obrębów hodowlanych ustanowionych na podstawie przepisów ustawy z dnia 18 kwietnia 1985 r. o rybactwie śródlądowym (Dz. U. z 2022 r. poz. 883 oraz z 2025 r. poz. 1795).
 
 3. Przepisu ust. 1 nie stosuje się na terenach zamkniętych w rozumieniu art. 2 pkt 9 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne.
 
@@ -3644,7 +3660,9 @@ source: pdf
 
 3. Ustalenia i podziału kosztów, o których mowa w ust. 1 i 2, dokonuje, na wniosek zakładu, w drodze decyzji, organ właściwy w sprawie pozwoleń wodnoprawnych na wykonywanie urządzeń wodnych.
 
-4. We wniosku, o którym mowa w ust. 3, wskazuje się właściciela wód oraz określa się proponowaną wielkość udziału w kosztach, o których mowa w ust. 1 lub 2.
+4. We wniosku, o którym mowa w ust. 3, wskazuje się właściciela wód oraz określa się proponowaną wielkość udziału w kosztach, o których mowa w ust. 1 lub
+
+2.
 
 5. Przepisy ust. 1–4 oraz art. 236 stosuje się odpowiednio do zabudowy potoków górskich, kształtowania nowych koryt cieków naturalnych oraz do wykonywania polderów przeciwpowodziowych.
 
@@ -3658,7 +3676,7 @@ source: pdf
 
 **Art. 239.**
 
-1. Wody Polskie są państwową osobą prawną w rozumieniu art. 9 pkt 14 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2024 r. poz. 1530, 1572, 1717, 1756 i 1907 oraz z 2025 r. poz. 39).
+1. Wody Polskie są państwową osobą prawną w rozumieniu art. 9 pkt 14 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, z późn. zm. ).
 
 2. Siedzibą Wód Polskich jest Warszawa.
 
@@ -3712,7 +3730,7 @@ source: pdf
 3. Regionalne zarządy gospodarki wodnej wykonują następujące zadania Wód Polskich:
 
 - **1)** z uwzględnieniem przepisów art. 397 ust. 3 prowadzą sprawy dotyczące:
-    - **a)** decyzji, o których mowa w art. 76 ust. 2, art. 77 ust. 3, 8, 11 i 14, art. 166 ust. 5, art. 175 ust. 1, art. 175a ust. 3, art. 176 ust. 4 i 9, art. 182 ust. 1, art. 199 ust. 4, art. 201 ust. 1, art. 202 ust. 1, art. 206 oraz w art. 343 ust. 2, 3 i 6;
+    - **a)** decyzji, o których mowa w art. 76 ust. 2, art. 77 ust. 3, 8, 11 i 14, art. 166 ust. 5, art. 175 ust. 1, art. 175a ust. 3, art. 176 ust. 4 i 9, art. 182 ust. 1, art. 199 ust. 4, art. 201 ust. 1, art. 202 ust. 1, art. 206 oraz w art. 343 ust. 2, 3 i 6,
     - **b)** zgód wodnoprawnych, o których mowa w art. 388 ust. 1 pkt 1, 3 i 4;
 
 - **2)** opiniują projekty uchwał, o których mowa w art. 37 ust. 2;
@@ -3732,6 +3750,7 @@ source: pdf
 - **12)** wykonują uprawnienia właściciela wód w zakresie rybactwa śródlądowego w stosunku do śródlądowych wód płynących stanowiących własność Skarbu Państwa;
 - **13)** sporządzają projekty dokumentacji planistycznych, o których mowa w art. 317 ust. 1 pkt 1–6 i 8;
 - **14)** wykonują kontrolę gospodarowania wodami, o której mowa w art. 335 ust. 1 pkt 1;
+- **14a)** informują właściwego państwowego powiatowego lub państwowego granicznego inspektora sanitarnego o podjętych działaniach i ustaleniach, o których mowa w art. 346 ust. 9;
 - **15)** realizują i współdziałają w realizacji działań służących prowadzeniu zrównoważonego gospodarowania wodami, w tym osiągnięciu celów, o których mowa w art. 56, art. 57, art. 59 oraz w art. 61, w regionach wodnych;
 - **16)** planują zadania związane z utrzymaniem wód i pozostałego mienia Skarbu Państwa związanego z gospodarką wodną, w tym obwałowań oraz obszaru międzywala;
 - **17)** planują przedsięwzięcia związane z odbudową ekosystemów zdegradowanych przez eksploatację zasobów wodnych;
@@ -3744,8 +3763,8 @@ source: pdf
 - **24)** współdziałają z wojewodami w zakresie opracowywania wojewódzkiego planu zarządzania ryzykiem oraz wojewódzkiego planu reagowania kryzysowego;
 - **25)** podejmują działania mające na celu bilansowanie ilościowe i jakościowe wód powierzchniowych i podziemnych;
 - **26)** podejmują działania mające na celu zapewnienie na potrzeby ludności, przemysłu oraz rolnictwa wody w odpowiedniej ilości i jakości;
-- **27)** pełnią funkcję organu regulacyjnego, o którym mowa w art. 27a ust. 1 pkt 1 ustawy z dnia 7 czerwca 2001 r. o zbiorowym zaopatrzeniu w wodę i zbiorowym odprowadzaniu ścieków (Dz. U. z 2024 r. poz. 757);
-- **27a)** podejmują działania zapobiegające ryzku lub służące jego kontroli, o których mowa w art. 4f ust. 6 ustawy z dnia 7 czerwca 2001 r. o zbiorowym zaopatrzeniu w wodę i zbiorowym odprowadzaniu ścieków;
+- **27)** pełnią funkcję organu regulacyjnego, o którym mowa w art. 27a ust. 1 pkt 1 ustawy z dnia 7 czerwca 2001 r. o zbiorowym zaopatrzeniu w wodę i zbiorowym odprowadzaniu ścieków (Dz. U. z 2024 r. poz. 757 oraz z 2026 r. poz. 605);
+- **27a)** podejmują działania zapobiegające ryzyku lub służące jego kontroli, o których mowa w art. 4f ust. 6 ustawy z dnia 7 czerwca 2001 r. o zbiorowym zaopatrzeniu w wodę i zbiorowym odprowadzaniu ścieków;
 - **27b)** po konsultacji z dostawcą wody w rozumieniu art. 2 pkt 1 ustawy z dnia 7 czerwca 2001 r. o zbiorowym zaopatrzeniu w wodę i zbiorowym odprowadzaniu ścieków identyfikują podmioty odpowiedzialne za zanieczyszczenie wody, które stwarza ryzyko, o którym mowa w art. 4f ust. 6 tej ustawy, zgodnie z art. 4f ust. 9 tej ustawy;
 - **28)** prowadzą system informacyjny gospodarowania wodami, o którym mowa w art. 329, oraz udostępniają gromadzone w tym systemie dane;
 - **29)** współpracują z Krajowym Zarządem Gospodarki Wodnej w zakresie opracowywania krajowego programu oczyszczania ścieków komunalnych i jego aktualizacji;
@@ -3754,8 +3773,8 @@ source: pdf
 
 4. Zarządy zlewni wykonują następujące zadania Wód Polskich:
 
-- **1)** z uwzględnieniem przepisów art. 397 ust. 3 prowadzą sprawy dotyczące: 226 ust. 4, art. 237 ust. 3, art. 271 ust. 7, art. 272 ust. 19, art. 273 ust. 6, art. 275 ust. 15 i 19, art. 310 ust. 7 oraz art. 311 ust. 6,
-    - **a)** decyzji, o których mowa w art. 80, art. 132, art. 135 ust. 1 pkt 1 i ust. 3, art.
+- **1)** z uwzględnieniem przepisów art. 397 ust. 3 prowadzą sprawy dotyczące: 6, art. 275 ust. 15 i 19, art. 310 ust. 7 oraz art. 311 ust. 6,
+    - **a)** decyzji, o których mowa w art. 80, art. 132, art. 135 ust. 1 pkt 1 i ust. 3, art. 226 ust. 4, art. 237 ust. 3, art. 271 ust. 7, art. 272 ust. 19, art. 273 ust.
     - **b)** zgód wodnoprawnych, o których mowa w art. 388 ust. 1 pkt 1;
 
 - **2)** współuczestniczą w zapewnieniu ochrony ludności i mienia przed powodzią i przeciwdziałaniu skutkom suszy, na poziomie zlewni;
@@ -3777,7 +3796,7 @@ source: pdf
 - **14)** programują, planują i nadzorują wykonywanie urządzeń melioracji wodnych w trybie, o którym mowa w art. 199 ust. 2;
 - **15)** prowadzą ewidencje, o których mowa w art. 194 ust. 2, art. 196 ust. 1 i art. 302 ust. 1, oraz udostępniają dane zawarte w tych ewidencjach;
 - **16)** (uchylony)
-- **17)** dokonują uzgodnienia, o którym mowa w art. 53 ust. 4 pkt 6 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym (Dz. U. z 2024 r. poz. 1130, 1907 i 1940 oraz z 2025 r. poz. 527 i 680), w zakresie melioracji wodnych;
+- **17)** dokonują uzgodnienia, o którym mowa w art. 53 ust. 4 pkt 6 ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym (Dz. U. z 2026 r. poz. 538, 781, 864 i 912), w zakresie melioracji wodnych;
 - **18)** prowadzą sprawy dotyczące powiadomień, o których mowa w art. 395a ust. 1 pkt 1, w przypadku robót, czynności lub urządzeń wodnych wykonywanych przez podmioty inne niż Wody Polskie.
 
 5. Nadzory wodne, z uwzględnieniem przepisów art. 397 ust. 3, wykonują następujące zadania Wód Polskich:
@@ -3844,11 +3863,11 @@ source: pdf
 
 4. Minister właściwy do spraw gospodarki wodnej odwołuje zastępców Prezesa Wód Polskich na wniosek Prezesa Wód Polskich.
 
-5. Powołanie, o którym mowa w ust. 1 i 3, stanowi nawiązanie stosunku pracy na podstawie powołania w rozumieniu przepisów ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277 i 807).
+5. Powołanie, o którym mowa w ust. 1 i 3, stanowi nawiązanie stosunku pracy na podstawie powołania w rozumieniu przepisów ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, z późn. zm. ).
 
 6. Funkcji Prezesa Wód Polskich oraz zastępcy Prezesa Wód Polskich nie można łączyć z zatrudnieniem w administracji rządowej i samorządowej, z członkostwem w radach nadzorczych spółek z udziałem Skarbu Państwa, z członkostwem w radach nadzorczych spółek z udziałem jednostek samorządu terytorialnego, a także z mandatem posła, senatora lub radnego jednostki samorządu terytorialnego.
 
-7. Do Prezesa Wód Polskich, jego zastępców oraz osób, które Prezes Wód Polskich upoważnił do wydawania decyzji, stosuje się przepisy dotyczące oświadczeń o stanie majątkowym, o których mowa w przepisach ustawy z dnia 21 sierpnia 1997 r. o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne (Dz. U. z 2025 r. poz. 499).
+7. Do Prezesa Wód Polskich, jego zastępców oraz osób, które Prezes Wód Polskich upoważnił do wydawania decyzji, stosuje się przepisy dotyczące oświadczeń o stanie majątkowym, o których mowa w przepisach ustawy z dnia 21 sierpnia 1997 r. o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne (Dz. U. z 2025 r. poz. 499 oraz z 2026 r. poz. 160, 177 i 1003).
 
 8. Oświadczenie o stanie majątkowym Prezes Wód Polskich składa ministrowi właściwemu do spraw gospodarki wodnej.
 
@@ -3941,7 +3960,7 @@ source: pdf
 
 4. Członkowie komitetów konsultacyjnych wybierają przewodniczących komitetów konsultacyjnych, którzy kierują pracami tych komitetów.
 
-5. Posiedzenia komitetów konsultacyjnych odbywają się nie rzadziej niż raz na 3 miesiące, o ile przewodniczący komitetu konsultacyjnego nie zarządzi inaczej.
+5. Posiedzenia komitetów konsultacyjnych odbywają się nierzadziej niż raz na 3 miesiące, o ile przewodniczący komitetu konsultacyjnego nie zarządzi inaczej.
 
 6. Do właściwości komitetów konsultacyjnych należy w szczególności:
 
@@ -4049,17 +4068,17 @@ source: pdf
 
 7. Do wykonywania przez inspektora regionalnej inspekcji wodnej czynności, o których mowa w ust. 3 pkt 2–10 i ust. 4, stosuje się odpowiednio przepisy o Policji.
 
-8. Inspektorzy regionalnej inspekcji wodnej w związku z pełnieniem obowiązków służbowych korzystają z ochrony przewidzianej dla funkcjonariuszy publicznych na zasadach określonych w przepisach ustawy z dnia 6 czerwca 1997 r. – Kodeks karny.
+8. Inspektorzy regionalnej inspekcji wodnej w związku z pełnieniem obowiązków służbowych korzystają z ochrony przewidzianej dla funkcjonariuszy publicznych na zasadach określonych w przepisach ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383, 1818 i 1872 oraz z 2026 r. poz. 902 i 988).
 
 **Art. 251e.**
 
-1. Inspektorzy regionalnej inspekcji wodnej wykonujący zadania określone w art. 251d ust. 3 mogą być wyposażeni w broń palną na zasadach i w trybie przepisów ustawy z dnia 21 maja 1999 r. o broni i amunicji (Dz. U. z 2024 r. poz. 485).
+1. Inspektorzy regionalnej inspekcji wodnej wykonujący zadania określone w art. 251d ust. 3 mogą być wyposażeni w broń palną na zasadach i w trybie przepisów ustawy z dnia 21 maja 1999 r. o broni i amunicji (Dz. U. z 2024 r. poz. 485, z 2025 r. poz. 1795 oraz z 2026 r. poz. 187).
 
 2. Minister właściwy do spraw gospodarki wodnej w porozumieniu z ministrem właściwym do spraw wewnętrznych określi, w drodze rozporządzenia, szczegółowe zasady i warunki posiadania, przechowywania i ewidencjonowania broni palnej oraz amunicji do niej, oraz środków przymusu bezpośredniego, mając na względzie konieczność uniemożliwienia dostępu do broni, amunicji i środków przymusu bezpośredniego osobom trzecim oraz potrzebę ochrony ewidencji przed uszkodzeniem, zniszczeniem lub utratą.
 
 **Art. 251f.**
 
-1. W przypadkach, o których mowa w art. 11 pkt 1–3, 8, 10 i 12–14 ustawy z dnia 24 maja 2013 r. o środkach przymusu bezpośredniego i broni palnej (Dz. U. z 2025 r. poz. 555 i 820), inspektor regionalnej inspekcji wodnej może użyć środków przymusu bezpośredniego, o których mowa w art. 12 ust. 1 pkt 1, 2 lit. a, pkt 7, 12 lit. a i pkt 13 tej ustawy, lub wykorzystać te środki.
+1. W przypadkach, o których mowa w art. 11 pkt 1–3, 8, 10 i 12– 14 ustawy z dnia 24 maja 2013 r. o środkach przymusu bezpośredniego i broni palnej (Dz. U. z 2026 r. poz. 244, 737 i 815), inspektor regionalnej inspekcji wodnej może użyć środków przymusu bezpośredniego, o których mowa w art. 12 ust. 1 pkt 1, 2 lit. a, pkt 7, 12 lit. a i pkt 13 tej ustawy, lub wykorzystać te środki.
 
 2. W przypadkach, o których mowa w art. 45 pkt 1 lit. a i pkt 2 oraz w art. 47 pkt 1, 2 lit. a, pkt 3, 5 i 6 ustawy z dnia 24 maja 2013 r. o środkach przymusu bezpośredniego i broni palnej, inspektor regionalnej inspekcji wodnej może użyć broni palnej lub ją wykorzystać.
 
@@ -4087,7 +4106,7 @@ source: pdf
 
 **Art. 251i.**
 
-1. Inspekcja Wodna może przekazać dane osobowe państwu trzeciemu lub organizacjom międzynarodowym, na ich wniosek, w przypadku gdy są spełnione warunki przekazywania informacji określone w art. 18a–18d ustawy z dnia 16 września 2011 r. o wymianie informacji z organami ścigania państw członkowskich Unii Europejskiej, państw trzecich, agencjami Unii Europejskiej oraz organizacjami międzynarodowymi (Dz. U. z 2023 r. poz. 783 oraz z 2025 r. poz. 820).
+1. Inspekcja Wodna może przekazać dane osobowe państwu trzeciemu lub organizacjom międzynarodowym, na ich wniosek, w przypadku gdy są spełnione warunki przekazywania informacji określone w art. 18a–18d ustawy z dnia 16 września 2011 r. o wymianie informacji z organami ścigania państw członkowskich Unii Europejskiej, państw trzecich, agencjami Unii Europejskiej oraz organizacjami międzynarodowymi (Dz. U. z 2026 r. poz. 230 i 760).
 
 2. Wystąpienie z żądaniem, o którym mowa w art. 18 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Dz. Urz. UE L 119 z 04.05.2016, str. 1, z późn. zm. ), nie wstrzymuje wykonywania przez Inspekcję Wodną zadań, o których mowa w art. 251b i art. 251c.
 
@@ -4193,9 +4212,9 @@ source: pdf
 7. Wody Polskie reprezentują Skarb Państwa oraz wykonują prawa właścicielskie Skarbu Państwa w stosunku do będących własnością Skarbu Państwa innych niż określone w ust. 3:
 
 - **1)** nieruchomości gruntowych związanych z gospodarką wodną, w tym nieruchomości położonych w międzywalu, wraz z położonymi na tych nieruchomościach budynkami, budowlami oraz innymi urządzeniami i lokalami;
-- **2)** nieruchomości innych niż wymienione w pkt 1: o zmianie ustawy o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi oraz niektórych innych ustaw.
+- **2)** nieruchomości innych niż wymienione w pkt 1:
     - **a)** służących do realizacji zadań określonych w przepisach ustawy,
-    - **b)** zlokalizowanych na obszarach szczególnego zagrożenia powodzią nabytych na podstawie art. 258a ust. 1 i art. 17–21 ustawy z dnia 9 maja 2025 r.
+    - **b)** zlokalizowanych na obszarach szczególnego zagrożenia powodzią nabytych na podstawie art. 258a ust. 1 i art. 17–21 ustawy z dnia 9 maja 2025 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi oraz niektórych innych ustaw.
 
 8. Wody Polskie reprezentują Skarb Państwa oraz wykonują prawa właścicielskie Skarbu Państwa w stosunku do stanowiących własność Skarbu Państwa urządzeń wodnych posadowionych na gruntach pokrytych śródlądowymi wodami płynącymi oraz na gruntach, o których mowa w art. 218 ust. 3, z wyłączeniem urządzeń wodnych, w stosunku do których prawa właścicielskie Skarbu Państwa oraz reprezentację Skarbu Państwa wykonują starosta realizujący zadanie z zakresu administracji rządowej lub podmioty, którym to mienie zostało powierzone.
 
@@ -4241,7 +4260,7 @@ source: pdf
 
 10. Zapotrzebowanie, o którym mowa w ust. 9, otrzymane od Wód Polskich jest przekazywane za pośrednictwem ministra właściwego do spraw gospodarki wodnej do ministra właściwego do spraw budżetu.
 
-**Art. 258b.** Do nabycia nieruchomości, o których mowa w art. 258 ust. 7 pkt 2, lub w trybie, o którym mowa w art. 258a, nie stosuje się przepisów art. 27a ustawy z dnia 16 września 2011 r. o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi (Dz. U. z 2024 r. poz. 654, 1473, 1635 i 1717 oraz z 2025 r. poz. 620 i 680).
+**Art. 258b.** Do nabycia nieruchomości, o których mowa w art. 258 ust. 7 pkt 2, lub w trybie, o którym mowa w art. 258a, nie stosuje się przepisów art. 27a ustawy z dnia 16 września 2011 r. o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi (Dz. U. z 2025 r. poz. 1402 i 1847 oraz z 2026 r. poz. 875, 1123 i 1155).
 
 **Art. 259.** Parki narodowe wykonują prawo użytkowania wieczystego w stosunku do gruntów pokrytych wodami znajdujących się w granicach parku narodowego, z wyłączeniem gruntów pokrytych wodami granicznymi, gruntów pokrytych wodami śródlądowych dróg wodnych, które są sklasyfikowane w klasie wyższej niż klasa I, na podstawie przepisów ustawy z dnia 21 grudnia 2000 r. o żegludze śródlądowej, oraz śródlądowych dróg wodnych o szczególnym znaczeniu transportowym.
 
@@ -4293,8 +4312,8 @@ source: pdf
 - **1)** grunty pokryte wodami oddawane w użytkowanie podmiotom wykonującym prawa właścicielskie Skarbu Państwa w stosunku do tych gruntów;
 - **2)** grunty pokryte wodami oddawane w użytkowanie jednostkom samorządu terytorialnego, klubom sportowym, w tym uczniowskim klubom sportowym, związkom sportowym oraz uprawnionym do rybactwa, na potrzeby, o których mowa w ust. 1 pkt 6, jeżeli podmioty te zapewniają powszechny i bezpłatny dostęp do wód;
 - **3)** grunty pokryte wodami pod strefami ochronnymi na obszarach morskich wód wewnętrznych i morza terytorialnego, w tym pod strefami bezpieczeństwa, o których mowa w art. 24 ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej, oddawane w użytkowanie podmiotom, które uzyskały pozwolenie, o którym mowa w art. 26 ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej, lub decyzję, o której mowa w art. 5 ustawy z dnia 24 lipca 2015 r. o przygotowaniu i realizacji strategicznych inwestycji w zakresie sieci przesyłowych (Dz. U. z 2024 r. poz. 1199), dotyczące:
-    - **a)** zespołu urządzeń służących do wyprowadzenia mocy w rozumieniu ustawy z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych lub jego elementów,
-    - **b)** elementów sieci przesyłowej elektroenergetycznej, za których ruch sieciowy jest odpowiedzialny operator systemu przesyłowego elektroenergetycznego w rozumieniu przepisów ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2024 r. poz. 266, z późn. zm. ).
+    - **a)** zespołu urządzeń służących do wyprowadzenia mocy w rozumieniu ustawy z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych (Dz. U. z 2025 r. poz. 498 i 1535 oraz z 2026 r. poz. 516) lub jego elementów,
+    - **b)** elementów sieci przesyłowej elektroenergetycznej, za których ruch sieciowy jest odpowiedzialny operator systemu przesyłowego elektroenergetycznego w rozumieniu przepisów ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2026 r. poz. 43, 516, 607 i 900).
 
 7. Umowa użytkowania może zostać w każdym czasie rozwiązana przez każdą ze stron w przypadku cofnięcia lub wygaśnięcia albo ograniczenia pozwolenia wodnoprawnego, o ile ograniczenie to dotyczyło przedmiotu użytkowania, a także w przypadku zakończenia działalności objętej zgłoszeniem wodnoprawnym.
 
@@ -4339,7 +4358,7 @@ source: pdf
 
 2. (uchylony)
 
-3. Do czynności prawnych dokonywanych przez Wody Polskie stosuje się art. 38–41 ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym (Dz. U. z 2024 r. poz. 125, 834, 1823, 1897 i 1940).
+3. Do czynności prawnych dokonywanych przez Wody Polskie stosuje się art. 38–41 ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym (Dz. U. z 2026 r. poz. 373).
 
 4. (uchylony)
 
@@ -4383,7 +4402,7 @@ source: pdf
 - **9)** zawierana jest umowa zamiany;
 - **10)** dotyczy korzystania z wału przeciwpowodziowego w zakresie, o którym mowa w art. 179;
 - **11)** zawierana jest kolejna umowa, której przedmiotem jest ta sama nieruchomość;
-- **12)** zawierana jest umowa na czas oznaczony, nie dłuższy niż 6 miesięcy na cele związane z działalnością o charakterze sezonowym lub okolicznościowym;
+- **12)** zawierana jest umowa na czas oznaczony, niedłuższy niż 6 miesięcy na cele związane z działalnością o charakterze sezonowym lub okolicznościowym;
 - **13)** zawierana jest umowa dzierżawy z właścicielem nieruchomości przylegającej do nieruchomości, o której mowa w art. 258 ust. 5 lub 7, z przeznaczeniem na poszerzenie istniejącej działki siedliskowej lub rekreacyjnej, z wyłączeniem prowadzenia działalności gospodarczej;
 - **14)** zawierana jest umowa dotycząca przeznaczenia nieruchomości na cele rolne.
 
@@ -4401,7 +4420,7 @@ source: pdf
 - **4)** przeznaczenie nieruchomości i sposób jej zagospodarowania;
 - **5)** termin zagospodarowania nieruchomości;
 - **6)** wartość nieruchomości określoną przez rzeczoznawcę majątkowego;
-- **7)** cenę nieruchomości w wysokości nie niższej niż wartość nieruchomości, o której mowa w pkt 6;
+- **7)** cenę nieruchomości w wysokości nieniższej niż wartość nieruchomości, o której mowa w pkt 6;
 - **8)** wysokość opłat z tytułu najmu albo dzierżawy lub ustanowienia ograniczonego prawa rzeczowego;
 - **9)** terminy wnoszenia opłat;
 - **10)** zasady aktualizacji opłat;
@@ -4462,7 +4481,8 @@ source: pdf
 1. Opłatę za usługi wodne uiszcza się także za:
 
 - **1)** zmniejszenie naturalnej retencji terenowej na skutek wykonywania na nieruchomości o powierzchni powyżej 3500 m robót lub obiektów budowlanych trwale związanych z gruntem, mających wpływ na zmniejszenie tej retencji przez wyłączenie więcej niż 70 % powierzchni nieruchomości z powierzchni biologicznie czynnej na obszarach nieujętych w systemy kanalizacji otwartej lub zamkniętej;
-- **2)** wydobywanie z wód powierzchniowych, w tym z morskich wód wewnętrznych wraz z wodami wewnętrznymi Zatoki Gdańskiej oraz wód morza terytorialnego, kamienia, żwiru, piasku oraz innych materiałów, a także wycinanie roślin z wód lub brzegu.
+- **2)** wydobywanie z wód powierzchniowych, w tym z morskich wód wewnętrznych wraz z wodami wewnętrznymi Zatoki Gdańskiej oraz wód morza terytorialnego, kamienia, żwiru, piasku oraz innych materiałów, a także wycinanie roślin z wód lub brzegu;
+- **3)** wykorzystywanie wody odzyskanej ze ścieków komunalnych.
 
 2. Opłaty, o której mowa w ust. 1 pkt 1, nie ponosi się za jezdnie dróg publicznych oraz drogi kolejowe, z których wody opadowe lub roztopowe są odprowadzane do wód lub do ziemi przy pomocy urządzeń wodnych umożliwiających retencję lub infiltrację tych wód.
 
@@ -4483,13 +4503,13 @@ source: pdf
 
 2a. Opłaty stałej nie ponosi się także za pobór wód do celów ochrony przyrody w lasach lub ochrony przeciwpożarowej lasu.
 
-3. Opłatę za usługi wodne za odprowadzanie do wód – wód pochodzących z odwodnienia gruntów w granicach administracyjnych miast ponosi się wyłącznie w formie opłaty stałej.
+3. Opłatę za usługi wodne za odprowadzanie do wód – wód pochodzących z odwodnienia gruntów w granicach administracyjnych miast ponosi się wyłącznie w formie opłaty stałej. <3a. Opłatę za usługi wodne za wykorzystywanie wody odzyskanej ze ścieków komunalnych ponosi się wyłącznie w formie opłaty stałej.>
 
 4. Opłatę za pobór wód do celów elektrowni wodnych ponosi się wyłącznie za ilość energii elektrycznej wyprodukowanej w obiekcie energetyki wodnej z wykorzystaniem wody pobranej zwrotnie, rozumianej jako woda, która została pobrana, wykorzystana, a następnie odprowadzona w tej samej ilości i niepogorszonej jakości, oraz za pobraną bezzwrotnie wodę technologiczną nieprzeznaczoną wprost do produkcji energii elektrycznej.
 
 4a. Opłatę za pobór wód do celów, o których mowa w ust. 2 pkt 4, ponosi się wyłącznie za ilość energii cieplnej wyprodukowanej lub pobranej przez instalacje z wykorzystaniem wody, która została pobrana, wykorzystana, a następnie odprowadzona do wód lub tej samej warstwy wodonośnej w tej samej ilości i niepogorszonej jakości, z wyjątkiem zmiany jej temperatury, oraz za pobraną bezzwrotnie wodę technologiczną nieprzeznaczoną wprost do celów ogrzewania lub chłodzenia.
 
-5. Opłatę zmienną za pobór wód do celów zapewnienia funkcjonowania systemów chłodzenia elektrowni lub elektrociepłowni ponosi się wyłącznie za różnicę między ilością wód pobranych do tych celów a ilością wód z obiegów chłodzących elektrowni lub elektrociepłowni wprowadzanych do wód lub do ziemi.
+5. Opłatę zmienną za pobór wód do celów zapewnienia funkcjonowania systemów chłodzenia elektrowni lub elektrociepłowni ponosi się wyłącznie za różnicę między ilością wód pobranych do tych celów a ilością wód z obiegów chłodzących elektrowni lub elektrociepłowni wprowadzanych do wód lub do ziemi. <5a. Ustalając wysokość opłaty zmiennej, o której mowa w ust. 5, uwzględnia się proporcjonalnie ilość wody odzyskanej ze ścieków komunalnych, zmieszanej z wodą pobieraną do celów zapewnienia funkcjonowania systemów chłodzenia elektrowni lub elektrociepłowni.>
 
 6. Wysokość opłaty za usługi wodne zależy odpowiednio od ilości pobranych wód, od tego, czy pobrano wody powierzchniowe czy wody podziemne, oraz od przeznaczenia wody.
 
@@ -4514,10 +4534,10 @@ source: pdf
 
 - **1)** pobór wód podziemnych,
 - **2)** pobór wód powierzchniowych,
-- **3)** odprowadzanie do wód:
+- **3)** odprowadzanie do wód: b) wód pochodzących z odwodnienia gruntów w granicach administracyjnych miast,
     - **a)** wód opadowych lub roztopowych ujętych w otwarte lub zamknięte systemy kanalizacji deszczowej służące do odprowadzania opadów atmosferycznych albo systemy kanalizacji zbiorczej w granicach administracyjnych miast,
-    - **b)** wód pochodzących z odwodnienia gruntów w granicach administracyjnych miast,
 
+- **3a)** wykorzystywanie wody odzyskanej ze ścieków komunalnych,
 - **4)** wprowadzanie ścieków do wód lub do ziemi – ustalają Wody Polskie oraz przekazują podmiotom obowiązanym do ponoszenia opłat za usługi wodne w formie informacji rocznej, zawierającej także sposób obliczenia tej opłaty.
 
 2. Wysokość opłaty stałej za pobór wód podziemnych ustala się jako iloczyn jednostkowej stawki opłaty, czasu wyrażonego w dniach i maksymalnej ilości wody podziemnej wyrażonej w m /s, która może być pobrana na podstawie pozwolenia wodnoprawnego albo pozwolenia zintegrowanego.
@@ -4529,7 +4549,7 @@ source: pdf
 - **1)** wód opadowych lub roztopowych ujętych w otwarte lub zamknięte systemy kanalizacji deszczowej służące do odprowadzania opadów atmosferycznych albo systemy kanalizacji zbiorczej w granicach administracyjnych miast,
 - **2)** wód pochodzących z odwodnienia gruntów w granicach administracyjnych miast – ustala się jako iloczyn jednostkowej stawki opłaty, czasu wyrażonego w dniach i określonej w pozwoleniu wodnoprawnym albo w pozwoleniu zintegrowanym maksymalnej ilości wód, wyrażonej w m /s, odprowadzanych do wód.
 
-4a. Na potrzeby ustalenia wysokości opłaty stałej za odprowadzanie do wód – wód opadowych lub roztopowych ujętych w otwarte lub zamknięte systemy kanalizacji deszczowej, za czas ich wprowadzania uznaje się średnią roczną liczbę zrzutów wód opadowych lub roztopowych ustaloną w pozwoleniu wodnoprawnym z przelewów kanalizacji deszczowej.
+4a. Na potrzeby ustalenia wysokości opłaty stałej za odprowadzanie do wód – wód opadowych lub roztopowych ujętych w otwarte lub zamknięte systemy kanalizacji deszczowej, za czas ich wprowadzania uznaje się średnią roczną liczbę zrzutów wód opadowych lub roztopowych ustaloną w pozwoleniu wodnoprawnym z przelewów kanalizacji deszczowej. <4b. Wysokość opłaty stałej za wykorzystywanie wody odzyskanej ze ścieków komunalnych ustala się jako iloczyn jednostkowej stawki opłaty, czasu wyrażonego w dniach oraz określonej w pozwoleniu wodnoprawnym maksymalnej ilości tej wody, wyrażonej w m /s, która może być przeznaczona do wykorzystywania.>
 
 5. Wysokość opłaty stałej za wprowadzanie ścieków do wód lub do ziemi ustala się jako iloczyn jednostkowej stawki opłaty, czasu wyrażonego w dniach i określonej w pozwoleniu wodnoprawnym albo w pozwoleniu zintegrowanym maksymalnej ilości ścieków wprowadzanych do wód lub do ziemi, wyrażonej w m /s. Na potrzeby ustalenia wysokości opłaty stałej za wprowadzanie ścieków z przelewów burzowych komunalnej kanalizacji ogólnospławnej do wód, za czas wprowadzania tych ścieków do wód uznaje się, ustaloną w pozwoleniu wodnoprawnym, średnią roczną liczbę zrzutów z przelewów burzowych komunalnej kanalizacji ogólnospławnej.
 
@@ -4537,7 +4557,7 @@ source: pdf
 
 5b. W przypadku realizacji przedsięwzięcia w zakresie obiektów liniowych, opłatę stałą ponosi się za okres od dnia przystąpienia do użytkowania urządzenia wodnego służącego do realizacji usług wodnych.
 
-6. Podmiot obowiązany do ponoszenia opłat za usługi wodne wnosi opłatę stałą na rachunek bankowy Wód Polskich w 4 równych ratach kwartalnych nie później niż do końca miesiąca następującego po upływie każdego kwartału.
+6. Podmiot obowiązany do ponoszenia opłat za usługi wodne wnosi opłatę stałą na rachunek bankowy Wód Polskich w 4 równych ratach kwartalnych niepóźniej niż do końca miesiąca następującego po upływie każdego kwartału.
 
 7. Jeżeli podmiot obowiązany do ponoszenia opłat za usługi wodne zaniechał wykonania obowiązku, o którym mowa w ust. 6, właściwy organ Wód Polskich określa wysokość opłaty stałej w drodze decyzji.
 
@@ -4634,7 +4654,7 @@ source: pdf
     - **c)** datę udzielenia pozwolenia wodnoprawnego,
     - **d)** datę obowiązywania pozwolenia wodnoprawnego.
 
-16d. Deklaracja, o której mowa w ust. 16c, zawiera:
+16d. Deklaracja, o której mowa w ust. 16c, z awiera:
 
 - **1)** oznaczenie podmiotu składającego deklarację, określające:
     - **a)** nazwę,
@@ -4676,7 +4696,7 @@ source: pdf
 
 1. Podmiot obowiązany do ponoszenia opłat za usługi wodne, któremu przekazano informację, o której mowa w art. 271 ust. 1 oraz w art. 272 ust. 17 albo 22, może złożyć reklamację, jeżeli nie zgadza się z wysokością opłaty.
 
-2. Reklamację składa się odpowiednio do Wód Polskich albo właściwego wójta, burmistrza lub prezydenta miasta, w terminie nie dłuższym niż 14 dni od dnia otrzymania odpowiednio informacji, o której mowa w art. 271 ust. 1 oraz w art. 272 ust. 17 albo 22.
+2. Reklamację składa się odpowiednio do Wód Polskich albo właściwego wójta, burmistrza lub prezydenta miasta, w terminie niedłuższym niż 14 dni od dnia otrzymania odpowiednio informacji, o której mowa w art. 271 ust. 1 oraz w art. 272 ust. 17 albo 22.
 
 3. Złożenie reklamacji nie wstrzymuje wykonania obowiązku, o którym mowa w art. 271 ust. 6 oraz w art. 272 ust. 18 albo 23.
 
@@ -4696,7 +4716,7 @@ source: pdf
 
 **Art. 273a.** W przypadku złożenia reklamacji, o której mowa w art. 273 ust. 1, przepisów art. 10 § 1 oraz art. 61 § 4 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego nie stosuje się.
 
-**Art. 274.** Górne jednostkowe stawki opłat za usługi wodne, o których mowa w art. 268 ust. 1 pkt 1–3 oraz w art. 269, wynoszą:
+**Art. 274.** [Górne jednostkowe stawki opłat za usługi wodne, o których mowa w art. 268 ust. 1 pkt 1–3 oraz w art. 269, wynoszą:] <Górne jednostkowe stawki opłat za usługi wodne, o których mowa w art. 268 ust. 1 pkt 1–3 oraz w art. 269 ust. 1 pkt 1 i 2, wynoszą:
 
 - **1)** za pobór wód w formie opłaty stałej:
     - **a)** za pobór wód podziemnych – 500 zł na dobę za 1 m /s za określony w pozwoleniu wodnoprawnym albo w pozwoleniu zintegrowanym maksymalny pobór wód,
@@ -4887,6 +4907,14 @@ source: pdf
 
 4. Współczynnik różnicujący jednostkową stawkę opłaty za usługę wodną w zakresie, o którym mowa w ust. 2 pkt 2 lit. f, wynosi 0,35.
 
+**Art. 277a.**
+
+1. Jednostkowa stawka opłaty za usługi wodne za wykorzystywanie wody odzyskanej ze ścieków komunalnych, w formie opłaty stałej, wynosi 50 zł na dobę za 1 m /s za określoną w pozwoleniu wodnoprawnym maksymalną ilość tej wody, która może być przeznaczona do wykorzystywania.
+
+2. Stawka opłaty, o której mowa w ust. 1, podlega każdego roku kalendarzowego zmianie w stopniu odpowiadającym średniorocznemu wskaźnikowi cen towarów i usług konsumpcyjnych ogółem za rok poprzedni, ogłaszanemu przez Prezesa Głównego Urzędu Statystycznego, w formie komunikatu, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”.
+
+3. Minister właściwy do spraw gospodarki wodnej, niepóźniej niż do dnia 31 października każdego roku, ogłasza, w drodze obwieszczenia, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” wysokość stawki opłaty, o której mowa w ust. 1, obowiązującej od dnia 1 stycznia roku następnego.
+
 **Art. 278.**
 
 1. Wysokość opłaty za wprowadzenie ścieków do wód lub do ziemi ustala się, biorąc pod uwagę substancję wyrażoną jako wskaźnik, o którym mowa w art. 272 ust. 6, który powoduje opłatę najwyższą.
@@ -4975,7 +5003,7 @@ source: pdf
 **Art. 286.** Właściwy organ Inspekcji Ochrony Środowiska stwierdza przekroczenie określonych w pozwoleniu wodnoprawnym albo pozwoleniu zintegrowanym warunków wprowadzania ścieków do wód lub do ziemi, o których mowa w art. 283 ust. 1, na podstawie pomiarów, o których mowa w art. 284 pkt 1, jeżeli podmiot obowiązany do ponoszenia opłat za usługi wodne:
 
 - **1)** prowadzi wymagane pomiary ilości, stanu i składu ścieków albo minimalnego procentu redukcji substancji zanieczyszczających w procesie oczyszczania ścieków, a w przypadku ścieków przemysłowych, dopuszczalnej ilości substancji zanieczyszczających, w szczególności substancji szczególnie szkodliwych dla środowiska wodnego, o których mowa w przepisach wydanych na podstawie art. 99 ust. 1 pkt 1, wyrażone w jednostkach masy przypadających na jednostkę wykorzystywanego surowca, materiału, paliwa lub powstającego produktu, minimalnej procentowej redukcji stężeń substancji w ściekach oraz dopuszczalnej masy substancji, w tym substancji szczególnie szkodliwych dla środowiska wodnego, w odprowadzanych ściekach przypadającej na jednostkę masy wykorzystanego surowca, materiału, paliwa lub wytworzonego produktu;
-- **2)** zapewnił wykonanie pomiarów, w tym pobieranie próbek, przez akredytowane laboratorium w rozumieniu przepisów ustawy z dnia 30 sierpnia 2002 r. o systemie oceny zgodności (Dz. U. z 2023 r. poz. 215) w zakresie badań, do których wykonywania jest obowiązany.
+- **2)** zapewnił wykonanie pomiarów, w tym pobieranie próbek, przez akredytowane laboratorium w rozumieniu przepisów ustawy z dnia 30 sierpnia 2002 r. o systemie oceny zgodności (Dz. U. z 2023 r. poz. 215 oraz z 2025 r. poz. 1826) w zakresie badań, do których wykonywania jest obowiązany.
 
 **Art. 287.** Właściwy organ Inspekcji Ochrony Środowiska może nie uznać przedkładanych mu wyników wymaganych pomiarów ilości, stanu i składu ścieków albo minimalnego procentu redukcji substancji zanieczyszczających w procesie oczyszczania ścieków, a w przypadku ścieków przemysłowych, dopuszczalnej ilości substancji zanieczyszczających, w szczególności substancji szczególnie szkodliwych dla środowiska wodnego, o których mowa w przepisach wydanych na podstawie art. 99 ust. 1 pkt 1, wyrażone w jednostkach masy przypadających na jednostkę wykorzystywanego surowca, materiału, paliwa lub powstającego produktu oraz przewidywany sposób i efekt ich oczyszczania, minimalnej procentowej redukcji stężeń substancji w ściekach oraz dopuszczalnej masy substancji, w tym substancji szczególnie szkodliwych dla środowiska wodnego w odprowadzanych ściekach przypadającej na jednostkę masy wykorzystanego surowca, materiału, paliwa lub wytworzonego produktu, jeżeli pomiary te nasuwają zastrzeżenia.
 
@@ -5022,7 +5050,7 @@ source: pdf
 
 1. Stawki opłaty podwyższonej, o których mowa w art. 291 oraz określone w przepisach wydanych na podstawie art. 292 ust. 1, ustalone w roku poprzednim, podlegają każdego roku kalendarzowego zmianie w stopniu odpowiadającym średniorocznemu wskaźnikowi cen towarów i usług konsumpcyjnych ogółem za rok poprzedni, ogłaszanemu przez Prezesa Głównego Urzędu Statystycznego, w formie komunikatu, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”.
 
-2. Minister właściwy do spraw gospodarki wodnej nie później niż do dnia 31 października każdego roku ogłasza, w drodze obwieszczenia, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, wysokość stawek opłaty podwyższonej, o których mowa w art. 291, oraz stawek określonych w przepisach wydanych na podstawie art. 292 ust. 1, obowiązujących od dnia 1 stycznia roku następnego.
+2. Minister właściwy do spraw gospodarki wodnej niepóźniej niż do dnia 31 października każdego roku ogłasza, w drodze obwieszczenia, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, wysokość stawek opłaty podwyższonej, o których mowa w art. 291, oraz stawek określonych w przepisach wydanych na podstawie art. 292 ust. 1, obowiązujących od dnia 1 stycznia roku następnego.
 
 **Art. 294.**
 
@@ -5034,7 +5062,7 @@ source: pdf
 
 **Art. 296.**
 
-1. Termin płatności opłaty podwyższonej, o której mowa w art. 280 pkt 2, właściwy organ Inspekcji Ochrony Środowiska odracza na wniosek podmiotu korzystającego z usług wodnych obowiązanego do jej uiszczenia, jeżeli realizuje on terminowo przedsięwzięcie inwestycyjne, którego wykonanie zapewni usunięcie przyczyn ponoszenia tej opłaty w okresie nie dłuższym niż 5 lat od dnia złożenia wniosku.
+1. Termin płatności opłaty podwyższonej, o której mowa w art. 280 pkt 2, właściwy organ Inspekcji Ochrony Środowiska odracza na wniosek podmiotu korzystającego z usług wodnych obowiązanego do jej uiszczenia, jeżeli realizuje on terminowo przedsięwzięcie inwestycyjne, którego wykonanie zapewni usunięcie przyczyn ponoszenia tej opłaty w okresie niedłuższym niż 5 lat od dnia złożenia wniosku.
 
 2. Odroczenie terminu płatności opłaty podwyższonej, o której mowa w art. 280 pkt 2, może dotyczyć części albo całości tej opłaty.
 
@@ -5046,14 +5074,14 @@ source: pdf
 
 - **1)** wskazanie wysokości opłaty podwyższonej, o której mowa w art. 280 pkt 2, o której odroczenie terminu płatności występuje wnioskodawca;
 - **2)** opis realizowanego przedsięwzięcia, o którym mowa w ust. 1;
-- **3)** harmonogram realizacji przedsięwzięcia, o którym mowa w ust. 1, ze wskazaniem etapów nie dłuższych niż 6 miesięcy;
+- **3)** harmonogram realizacji przedsięwzięcia, o którym mowa w ust. 1, ze wskazaniem etapów niedłuższych niż 6 miesięcy;
 - **4)** dowody potwierdzające możliwość finansowania przedsięwzięcia, o którym mowa w ust. 1.
 
 6. Decyzja o odroczeniu terminu płatności opłaty podwyższonej, o której mowa w art. 280 pkt 2, określa:
 
 - **1)** opłatę podwyższoną, której termin płatności został odroczony, oraz jej wysokość;
 - **2)** realizowane przez wnioskodawcę przedsięwzięcie, o którym mowa w ust. 1;
-- **3)** harmonogram realizacji przedsięwzięcia, o którym mowa w ust. 1, ze wskazaniem etapów nie dłuższych niż 6 miesięcy;
+- **3)** harmonogram realizacji przedsięwzięcia, o którym mowa w ust. 1, ze wskazaniem etapów niedłuższych niż 6 miesięcy;
 - **4)** termin odroczenia płatności opłaty podwyższonej, o której mowa w art. 280 pkt 2.
 
 7. Właściwy organ Inspekcji Ochrony Środowiska, w drodze decyzji, odmawia odroczenia terminu płatności opłaty podwyższonej, o której mowa w art. 280 pkt 2, jeżeli:
@@ -5090,15 +5118,10 @@ source: pdf
     - **c)** użytkownikami wieczystymi gruntów,
     - **d)** posiadaczami nieruchomości lub ich części albo obiektów budowlanych lub ich części, stanowiących własność Skarbu Państwa lub jednostki samorządu terytorialnego – które na skutek wykonywania robót i obiektów mających wpływ na zmniejszenie naturalnej retencji terenowej doprowadziły do zmniejszenia tej retencji;
 
-- **3)** podmioty wydobywające z wód powierzchniowych, w tym z morskich wód wewnętrznych wraz z wodami wewnętrznymi Zatoki Gdańskiej oraz wód morza terytorialnego, kamień, żwir, piasek oraz inne materiały, a także wycinające rośliny z wód lub brzegu.
+- **3)** podmioty wydobywające z wód powierzchniowych, w tym z morskich wód wewnętrznych wraz z wodami wewnętrznymi Zatoki Gdańskiej oraz wód morza terytorialnego, kamień, żwir, piasek oraz inne materiały, a także wycinające rośliny z wód lub brzegu;
+- **4)** podmioty wykorzystujące wodę odzyskaną ze ścieków komunalnych w obiegach chłodzących elektrowni lub elektrociepłowni.
 
-**Art. 299.**
-
-1. Opłaty za usługi wodne podmioty, o których mowa w art. 298 pkt 1 i 3, wnoszą na rachunek bankowy Wód Polskich.
-
-2. Opłaty podwyższone, o których mowa w art. 280, wnosi się na rachunek bankowy Wód Polskich.
-
-3. Wpływy z tytułu opłat za usługi wodne oraz opłat podwyższonych stanowią przychody Wód Polskich, z wyjątkiem wpływów z:
+**Art. 299.** [1. Opłaty za usługi wodne podmioty, o których mowa w art. 298 pkt 1 i 3, wnoszą na rachunek bankowy Wód Polskich.] <1. Opłaty za usługi wodne podmioty, o których mowa w art. 298 pkt 1, 3 i 4, wnoszą na rachunek bankowy Wód Polskich.> 2. Opłaty podwyższone, o których mowa w art. 280, wnosi się na rachunek bankowy Wód Polskich. 3. Wpływy z tytułu opłat za usługi wodne oraz opłat podwyższonych stanowią przychody Wód Polskich, z wyjątkiem wpływów z:
 
 - **1)** opłat za wprowadzanie ścieków do wód lub do ziemi, o których mowa w art. 268 ust. 1 pkt 2,
 - **2)** opłaty podwyższonej, o której mowa w art. 280 pkt 2 lit. b – które w 10 % stanowią przychód Wód Polskich, a w 90 % stanowią przychód Narodowego Funduszu Ochrony Środowiska i Gospodarki Wodnej.
@@ -5107,7 +5130,7 @@ source: pdf
 
 5. Wpływy z tytułu opłat za usługi wodne z tytułu zmniejszenia naturalnej retencji terenowej, o której mowa w art. 269 ust. 1 pkt 1, stanowią w 90 % przychód Wód Polskich, a w 10 % dochód budżetu właściwej gminy.
 
-6. Wpływy z tytułu opłat za zmniejszenie naturalnej retencji terenowej, o której mowa w art. 269 ust. 1 pkt 1, w części stanowiącej przychód Wód Polskich, gminy przekazują na rachunek bankowy Wód Polskich w terminie do końca następnego miesiąca po ich wpływie na rachunek bankowy właściwych urzędów gmin (miast).
+6. Wpływy z tytułu opłat za zmniejszenie naturalnej retencji terenowej, o której mowa w art. 269 ust. 1 pkt 1, w części stanowiącej przychód Wód Polskich, gminy przekazują na rachunek bankowy Wód Polskich w terminie do końca następnego miesiąca po ich wpływie na rachunek bankowy właściwych urzędów gmin (miast). <7. Wpływy z tytułu opłaty za usługi wodne za wykorzystywanie wody odzyskanej ze ścieków komunalnych stanowią przychód Wód Polskich.>
 
 **Art. 300.**
 
@@ -5241,13 +5264,13 @@ source: pdf
 
 9. Zaskarżenie decyzji, o której mowa w ust. 7, nie wstrzymuje jej wykonania.
 
-10. Należności za korzystanie ze śluz lub pochylni przez statki przeznaczone do uprawiania sportu lub rekreacji i inne małe statki (statki do 15 ton nośności lub służące do przewozu nie więcej niż 12 pasażerów) pobiera się bezpośrednio w miejscu przejścia przez śluzę lub przejścia przez pochylnię. Za pobraną należność wystawia się potwierdzenie uiszczenia należności.
+10. Należności za korzystanie ze śluz lub pochylni przez statki przeznaczone do uprawiania sportu lub rekreacji i inne małe statki (statki do 15 ton nośności lub służące do przewozu niewięcej niż 12 pasażerów) pobiera się bezpośrednio w miejscu przejścia przez śluzę lub przejścia przez pochylnię. Za pobraną należność wystawia się potwierdzenie uiszczenia należności.
 
 **Art. 311.**
 
 1. Podmiot obowiązany do ponoszenia należności, któremu przekazano informację, o której mowa w art. 310 ust. 5, może złożyć reklamację, jeżeli nie zgadza się z wysokością należności.
 
-2. Reklamację składa się do Wód Polskich, w terminie nie dłuższym niż 14 dni od dnia otrzymania informacji, o której mowa w art. 310 ust. 5.
+2. Reklamację składa się do Wód Polskich, w terminie niedłuższym niż 14 dni od dnia otrzymania informacji, o której mowa w art. 310 ust. 5.
 
 3. Złożenie reklamacji nie wstrzymuje wykonania obowiązku, o którym mowa w art. 310 ust. 6.
 
@@ -5293,15 +5316,15 @@ source: pdf
 
 4. Maksymalne stawki należności, o których mowa w ust. 1, oraz jednostkowe stawki należności określone w przepisach wydanych na podstawie ust. 2, ustalone w roku poprzednim, podlegają każdego roku kalendarzowego zmianie w stopniu odpowiadającym średniorocznemu wskaźnikowi cen towarów i usług konsumpcyjnych ogółem za rok poprzedni, ogłaszanemu przez Prezesa Głównego Urzędu Statystycznego, w formie komunikatu, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”.
 
-5. Minister właściwy do spraw gospodarki wodnej, nie później niż do dnia 31 października każdego roku, ogłasza, w drodze obwieszczenia, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, wysokość stawek należności obowiązujących od dnia 1 stycznia roku następnego.
+5. Minister właściwy do spraw gospodarki wodnej, niepóźniej niż do dnia 31 października każdego roku, ogłasza, w drodze obwieszczenia, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, wysokość stawek należności obowiązujących od dnia 1 stycznia roku następnego.
 
-6. Wysokość stawek należności za korzystanie ze śluz lub pochylni przez statki przeznaczone do uprawiania sportu lub rekreacji i inne małe statki (statki do 15 ton nośności lub służące do przewozu nie więcej niż 12 pasażerów), określonych w przepisach wydanych na podstawie ust. 2, zaokrągla się w dół lub w górę do pełnych dziesiątek groszy.
+6. Wysokość stawek należności za korzystanie ze śluz lub pochylni przez statki przeznaczone do uprawiania sportu lub rekreacji i inne małe statki (statki do 15 ton nośności lub służące do przewozu niewięcej niż 12 pasażerów), określonych w przepisach wydanych na podstawie ust. 2, zaokrągla się w dół lub w górę do pełnych dziesiątek groszy.
 
 **Art. 313.**
 
 1. Należności nie ponosi się za:
 
-- **1)** statki przeznaczone do uprawiania sportu lub rekreacji i inne małe statki (statki do 15 ton nośności lub służące do przewozu nie więcej niż 12 pasażerów), z wyłączeniem należności za korzystanie ze śluz lub pochylni;
+- **1)** statki przeznaczone do uprawiania sportu lub rekreacji i inne małe statki (statki do 15 ton nośności lub służące do przewozu niewięcej niż 12 pasażerów), z wyłączeniem należności za korzystanie ze śluz lub pochylni;
 - **2)** statki jednostek organizacyjnych właściciela wód lub urządzeń wodnych zlokalizowanych na wodach oraz jednostek państwowej służby hydrologiczno-meteorologicznej;
 - **3)** okręty i jednostki pływające sił zbrojnych, jednostek organizacyjnych podległych lub nadzorowanych przez ministra właściwego do spraw wewnętrznych i Krajowej Administracji Skarbowej oraz jednostki ratownicze;
 - **4)** statki Państwowej i Społecznej Straży Rybackiej;
@@ -5311,13 +5334,15 @@ source: pdf
 
 2. Od uczniów szkół podstawowych i szkół ponadpodstawowych, studentów szkół wyższych do 26. roku życia oraz od osób niepełnosprawnych należności za korzystanie ze śluz obniża się o połowę.
 
-3. W przypadku śluzowania kajaków obsługiwanych przez uczniów szkół podstawowych i szkół ponadpodstawowych oraz od studentów szkół wyższych do 26. roku życia należności za korzystanie ze śluz ponosi się jak za jedno przejście przez śluzę, w liczbie maksymalnej określonej przez pojemność śluzy.
+3. W przypadku śluzowania kajaków obsługiwanych przez uczniów szkół podstawowych i szkół ponadpodstawowych oraz od studentów szkół wyższych do
+
+26. roku życia należności za korzystanie ze śluz ponosi się jak za jedno przejście przez śluzę, w liczbie maksymalnej określonej przez pojemność śluzy.
 
 4. Jeżeli zwolnienie z obowiązku ponoszenia należności, o którym mowa w ust. 1, stanowi pomoc publiczną lub pomoc de minimis, zwolnienie następuje z uwzględnieniem warunków dopuszczalności tej pomocy określonych w przepisach prawa Unii Europejskiej.
 
 **Art. 314.**
 
-1. Do należności, z wyłączeniem należności za korzystanie ze śluz lub pochylni przez statki przeznaczone do uprawiania sportu lub rekreacji i inne małe statki (statki do 15 ton nośności lub służące do przewozu nie więcej niż 12 pasażerów), stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa, z tym że uprawnienia organów podatkowych przysługują Wodom Polskim.
+1. Do należności, z wyłączeniem należności za korzystanie ze śluz lub pochylni przez statki przeznaczone do uprawiania sportu lub rekreacji i inne małe statki (statki do 15 ton nośności lub służące do przewozu niewięcej niż 12 pasażerów), stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa, z tym że uprawnienia organów podatkowych przysługują Wodom Polskim.
 
 2. Postępowanie w sprawie należności nieuiszczonej w terminie wszczyna się z urzędu, w stosunku do zakładu, który zalega z jej uiszczeniem, po upływie 6 miesięcy od dnia, w którym upłynął termin jej płatności.
 
@@ -5444,7 +5469,7 @@ source: pdf
 - **1)** określenie odcinków śródlądowych wód powierzchniowych, w obrębie których występują zagrożenia dla swobodnego przepływu wód oraz spływu lodów, wraz z identyfikacją tych zagrożeń;
 - **2)** wykaz będących własnością Skarbu Państwa budowli regulacyjnych i urządzeń wodnych o istotnym znaczeniu dla zarządzania wodami.
 
-3. W planie gospodarowania wodami na obszarze dorzecza należy zapewnić rozpoczęcie realizacji działań, o których mowa w ust. 1 pkt 7, nie później niż w terminie 3 lat od dnia ogłoszenia planu.
+3. W planie gospodarowania wodami na obszarze dorzecza należy zapewnić rozpoczęcie realizacji działań, o których mowa w ust. 1 pkt 7, niepóźniej niż w terminie 3 lat od dnia ogłoszenia planu.
 
 4. Wykaz inwestycji i działań, o których mowa w ust. 1 pkt 22, obejmuje:
 
@@ -5560,7 +5585,7 @@ source: pdf
 
 6. Dla potrzeb sporządzania planu gospodarowania wodami na obszarze dorzecza przeprowadza się analizy ekonomiczne związane z korzystaniem z wód, z uwzględnieniem zasady zwrotu kosztów usług wodnych oraz długoterminowych prognoz dotyczących możliwości zaspokojenia potrzeb w zakresie korzystania z zasobów wodnych na obszarze dorzecza obejmujących śródlądowe wody powierzchniowe i wody podziemne, morskie wody wewnętrzne oraz wody przejściowe i wody przybrzeżne znajdujące się na obszarze dorzecza.
 
-7. Działania ujęte w aktualizacjach planów gospodarowania wodami na obszarze dorzecza należy rozpocząć nie później niż w terminie 3 lat od dnia ogłoszenia tej aktualizacji.
+7. Działania ujęte w aktualizacjach planów gospodarowania wodami na obszarze dorzecza należy rozpocząć niepóźniej niż w terminie 3 lat od dnia ogłoszenia tej aktualizacji.
 
 **Art. 325.**
 
@@ -5826,7 +5851,7 @@ source: pdf
 - **8)** oceny sposobu i poprawności wykonywania pomiarów dotyczących korzystania z wód przez zakład;
 - **9)** nakładania grzywien w drodze mandatu karnego.
 
-2. Wykonujący kontrolę, o której mowa w art. 335 ust. 1, w związku z pełnieniem obowiązków służbowych, korzystają z ochrony przewidzianej dla funkcjonariuszy publicznych na zasadach określonych w przepisach ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383).
+2. Wykonujący kontrolę, o której mowa w art. 335 ust. 1, w związku z pełnieniem obowiązków służbowych, korzystają z ochrony przewidzianej dla funkcjonariuszy publicznych na zasadach określonych w przepisach ustawy z dnia 6 czerwca 1997 r. – Kodeks karny.
 
 3. Na terenach zamkniętych w rozumieniu art. 2 pkt 9 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne wstęp na teren zamknięty następuje za zgodą i pod nadzorem zarządzającego tym terenem.
 
@@ -5852,7 +5877,7 @@ source: pdf
 - **1)** podjęcie kontroli jest niezbędne dla przeciwdziałania popełnieniu przestępstwa lub wykroczenia,
 - **2)** przeprowadzenie kontroli jest uzasadnione bezpośrednim zagrożeniem życia, zdrowia lub środowiska naturalnego – pracownicy urzędu zapewniającego obsługę ministra właściwego do spraw gospodarki wodnej oraz Wód Polskich są uprawnieni do jej przeprowadzania, po okazaniu legitymacji służbowej.
 
-5. W przypadkach, o których mowa w ust. 4, kontrolowanemu należy niezwłocznie, nie później niż w terminie 7 dni od dnia podjęcia kontroli, o której mowa w art. 335 ust. 1, doręczyć upoważnienie do przeprowadzenia tej kontroli.
+5. W przypadkach, o których mowa w ust. 4, kontrolowanemu należy niezwłocznie, niepóźniej niż w terminie 7 dni od dnia podjęcia kontroli, o której mowa w art. 335 ust. 1, doręczyć upoważnienie do przeprowadzenia tej kontroli.
 
 6. Kontrolę, o której mowa w art. 335 ust. 1, można przeprowadzić bez udziału kontrolowanego lub osoby przez niego upoważnionej, w obecności innego pracownika kontrolowanego lub w obecności przywołanego świadka, którym powinien być funkcjonariusz publiczny.
 
@@ -5873,9 +5898,20 @@ source: pdf
 2. Protokół kontroli podpisują:
 
 - **1)** organy wykonujące kontrolę albo minister właściwy do spraw gospodarki wodnej, albo ich upoważnieni pracownicy;
-- **2)** kontrolowany albo upoważniony przedstawiciel kontrolowanego, którzy mogą wnieść do protokołu kontroli umotywowane zastrzeżenia i uwagi.
+- **2)** kontrolowany albo upoważniony przedstawiciel kontrolowanego.
 
-3. W przypadku odmowy podpisania protokołu kontroli przez kontrolowanego albo jego upoważnionego przedstawiciela czyni się o tym wzmiankę w protokole kontroli, a odmawiający podpisu może w terminie 7 dni od dnia dokonania odmowy podpisania protokołu kontroli przedstawić swoje stanowisko na piśmie organowi wykonującemu kontrolę albo ministrowi właściwemu do spraw gospodarki wodnej.
+3. W przypadku odmowy podpisania protokołu kontroli przez kontrolowanego albo jego upoważnionego przedstawiciela czyni się o tym wzmiankę w protokole kontroli.
+
+3a. Kontrolowany albo jego upoważniony przedstawiciel mogą:
+
+- **1)** wnieść umotywowane zastrzeżenia do protokołu kontroli w terminie 7 dni od dnia jego podpisania;
+- **2)** przedstawić swoje stanowisko na piśmie organowi wykonującemu kontrolę albo ministrowi właściwemu do spraw gospodarki wodnej w terminie 7 dni od dnia odmowy podpisania protokołu kontroli.
+
+3b. Organ wykonujący kontrolę albo minister właściwy do spraw gospodarki wodnej rozpatrują wniesione zastrzeżenia albo przedstawione stanowisko w terminie 7 dni od dnia ich otrzymania.
+
+3c. W przypadku uwzględnienia wniesionych zastrzeżeń albo przedstawionego stanowiska organ wykonujący kontrolę albo minister właściwy do spraw gospodarki wodnej zmieniają lub uzupełniają protokół kontroli i ponownie przedkładają go do podpisu kontrolowanemu albo jego upoważnionemu przedstawicielowi. Do zmienionego lub uzupełnionego protokołu kontroli stosuje się ust. 2 i 3.
+
+3d. W przypadku nieuwzględnienia wniesionych zastrzeżeń albo przedstawionego stanowiska organ wykonujący kontrolę albo minister właściwy do spraw gospodarki wodnej niezwłocznie przekazują swoje stanowisko na piśmie kontrolowanemu albo jego upoważnionemu przedstawicielowi.
 
 4. Odmowa podpisania protokołu kontroli nie stanowi przeszkody do podjęcia środków prawnych przewidzianych w przepisach ustawy.
 
@@ -5953,31 +5989,37 @@ source: pdf
 
 - **1)** ustala do dnia 1 czerwca w porozumieniu z właściwym państwowym powiatowym lub państwowym granicznym inspektorem sanitarnym harmonogram pobrania próbek wody z kąpieliska w sezonie kąpielowym, zwany dalej „harmonogramem pobrania próbek”;
 - **2)** systematycznie wizualnie nadzoruje wodę w kąpielisku i wodę zasilającą kąpielisko pod kątem występowania zanieczyszczeń niekorzystnie wpływających na jakość wody i stanowiących zagrożenie dla zdrowia kąpiących się osób;
-- **3)** pobiera próbki wody w kąpielisku w punktach ustalonych z właściwym państwowym powiatowym lub państwowym granicznym inspektorem sanitarnym nie później niż 4 dni po terminie wyznaczonym w harmonogramie pobrania próbek;
+- **3)** pobiera próbki wody w kąpielisku w punktach ustalonych z właściwym państwowym powiatowym lub państwowym granicznym inspektorem sanitarnym niepóźniej niż 4 dni po terminie wyznaczonym w harmonogramie pobrania próbek;
 - **4)** pobiera dodatkowe próbki wody w kąpielisku w terminie 7 dni po ustaniu krótkotrwałego zanieczyszczenia;
 - **5)** wykonuje badania wody z kąpieliska w zakresie określonym w przepisach wydanych na podstawie art. 48 ust. 1 pkt 2 i metodami określonymi w przepisach wydanych na podstawie art. 48 ust. 1 pkt 3;
 - **6)** dokumentuje i przekazuje państwowemu powiatowemu lub państwowemu granicznemu inspektorowi sanitarnemu wyniki badania wody w przypadku:
     - **a)** przekroczenia wymagań określonych w przepisach wydanych na podstawie art. 48 ust. 1 pkt 1, w dniu pozyskania wyniku badania,
-    - **b)** spełniania wymagań określonych w przepisach wydanych na podstawie art. 48 ust. 1 pkt 1, w terminie nie dłuższym niż 3 dni od dnia otrzymania wyniku badania;
+    - **b)** spełniania wymagań określonych w przepisach wydanych na podstawie art. 48 ust. 1 pkt 1, w terminie niedłuższym niż 3 dni od dnia otrzymania wyniku badania;
 
 - **7)** informuje właściwego państwowego powiatowego lub państwowego granicznego inspektora sanitarnego o wystąpieniu zmian, które mogą mieć wpływ na pogorszenie jakości wody w kąpielisku, oraz o każdym zawieszeniu harmonogramu pobrania próbek w ramach kontroli wewnętrznej i jego przyczynach;
-- **8)** informuje kąpiące się osoby o jakości wody w kąpielisku i zaleceniach organów Państwowej Inspekcji Sanitarnej.
+- **8)** informuje kąpiące się osoby o jakości wody w kąpielisku i zaleceniach organów Państwowej Inspekcji Sanitarnej;
+- **9)** przeprowadza kontrole wody w zakresie wystąpienia zakwitu sinic, jeżeli profil wody w kąpielisku wskazuje na możliwość ich rozmnożenia – w celu szybkiego wykrycia zagrożenia dla zdrowia kąpiących się;
+- **10)** przeprowadza kontrole wody, jeżeli profil wody w kąpielisku wskazuje na tendencję do rozmnażania się makroalg lub fitoplanktonu morskiego, i przekazuje niezwłocznie ich wyniki właściwemu państwowemu powiatowemu lub państwowemu granicznemu inspektorowi sanitarnemu w celu dokonania oceny możliwości ich akceptowania oraz oceny zagrożenia dla zdrowia oraz podejmuje odpowiednie środki zarządzania, w tym informuje społeczeństwo o zaleceniach właściwego państwowego powiatowego lub państwowego granicznego inspektora sanitarnego.
 
 6. Organizator kąpieliska nieodpłatnie przekazuje Głównemu Inspektorowi Sanitarnemu profil wody w kąpielisku w formie papierowej lub elektronicznej za pośrednictwem internetowego serwisu kąpieliskowego, o którym mowa w art. 347 ust. 3, przed otwarciem sezonu kąpielowego.
 
 **Art. 345.**
 
-1. Harmonogram pobrania próbek uwzględnia terminy pobierania i analizy jednej próbki pobranej nie wcześniej niż 10 dni przed otwarciem sezonu kąpielowego oraz nie mniej niż trzech próbek w sezonie kąpielowym, w okresie funkcjonowania kąpieliska, tak aby przerwa między badaniami nie przekraczała miesiąca.
+1. Harmonogram pobrania próbek uwzględnia terminy pobierania i analizy jednej próbki pobranej niewcześniej niż 10 dni przed otwarciem sezonu kąpielowego oraz niemniej niż trzech próbek rozłożonych równomiernie w całym sezonie kąpielowym w okresie funkcjonowania kąpieliska, tak aby przerwa między badaniami nie przekraczała miesiąca.
 
-2. W odniesieniu do kąpieliska, w którym sezon kąpielowy nie przekracza 8 tygodni, harmonogram pobrania próbek uwzględnia terminy pobierania i analizy jednej próbki pobranej nie wcześniej niż 10 dni przed otwarciem sezonu kąpielowego oraz nie mniej niż dwóch próbek w sezonie kąpielowym, w okresie funkcjonowania kąpieliska, tak aby przerwa między badaniami nie przekraczała miesiąca.
+2. W odniesieniu do kąpieliska, w którym sezon kąpielowy nie przekracza 8 tygodni, harmonogram pobrania próbek uwzględnia terminy pobierania i analizy jednej próbki pobranej niewcześniej niż 10 dni przed otwarciem sezonu kąpielowego oraz niemniej niż dwóch próbek rozłożonych równomiernie w całym sezonie kąpielowym w okresie funkcjonowania kąpieliska, tak aby przerwa między badaniami nie przekraczała miesiąca.
 
-3. Stosowanie harmonogramu pobrania próbek może zostać zawieszone w przypadku wystąpienia sytuacji wyjątkowej będącej zdarzeniem mającym niekorzystny wpływ na jakość wody w kąpielisku o prawdopodobieństwie występowania mniejszym niż raz na 4 lata. W terminie nie dłuższym niż 3 dni od dnia ustania sytuacji wyjątkowej, należy powrócić do stosowania obowiązującego harmonogramu pobrania próbek i uzupełnić brakujące próbki nowymi.
+3. Stosowanie harmonogramu pobrania próbek może zostać zawieszone w przypadku wystąpienia sytuacji wyjątkowej będącej zdarzeniem mającym niekorzystny wpływ na jakość wody w kąpielisku o prawdopodobieństwie występowania mniejszym niż raz na 4 lata. W terminie niedłuższym niż 3 dni od dnia ustania sytuacji wyjątkowej, należy powrócić do stosowania obowiązującego harmonogramu pobrania próbek i uzupełnić brakujące próbki nowymi.
 
 4. W przypadku zawieszenia stosowania harmonogramu pobrania próbek właściwy państwowy powiatowy lub państwowy graniczny inspektor sanitarny sporządza sprawozdanie, przedstawiając przyczyny zawieszenia, i przekazuje je Głównemu Inspektorowi Sanitarnemu celem przekazania wraz ze sprawozdaniem rocznym Komisji Europejskiej.
 
 **Art. 346.**
 
-1. W przypadku stwierdzenia w wyniku przeprowadzonej kontroli wewnętrznej lub urzędowej, że woda w kąpielisku nie spełnia wymagań określonych w przepisach wydanych na podstawie art. 48 ust. 1 pkt 1, w szczególności wystąpienia krótkotrwałego zanieczyszczenia lub nadmiernego zakwitu sinic, państwowy powiatowy lub państwowy graniczny inspektor sanitarny zobowiązuje organizatora kąpieliska, w drodze decyzji, do ustalenia przyczyny zanieczyszczenia i podjęcia działań dla ochrony zdrowia ludzkiego i poprawy jakości wody.
+1. W przypadku stwierdzenia w wyniku przeprowadzonej kontroli wewnętrznej lub urzędowej, że woda w kąpielisku nie spełnia wymagań określonych w przepisach wydanych na podstawie art. 48 ust. 1 pkt 1, w szczególności w przypadku stwierdzenia wystąpienia krótkotrwałego zanieczyszczenia lub zakwitu sinic, państwowy powiatowy lub państwowy graniczny inspektor sanitarny zobowiązuje organizatora kąpieliska, w drodze decyzji, do ustalenia przyczyny zanieczyszczenia i podjęcia działań w celu ochrony zdrowia ludzkiego i poprawy jakości wody. W przypadku niespełnienia wymagań dotyczących parametrów mikrobiologicznych określonych w przepisach wydanych na podstawie art. 48 ust. 1 pkt 1 państwowy powiatowy lub państwowy graniczny inspektor sanitarny dodatkowo informuje o niespełnieniu tych wymagań Wody Polskie, właściwy organ Inspekcji Ochrony Środowiska i wójta, burmistrza lub prezydenta miasta, a w przypadku kąpieliska położonego na:
+
+- **1)** terenie parku narodowego – także dyrektora parku narodowego;
+- **2)** polskich obszarach morskich – także właściwego dyrektora urzędu morskiego;
+- **3)** śródlądowej drodze wodnej – także właściwego dyrektora urzędu żeglugi śródlądowej.
 
 2. W przypadku określonym w ust. 1 państwowy powiatowy lub państwowy graniczny inspektor sanitarny:
 
@@ -5990,11 +6032,13 @@ source: pdf
 
 5. Państwowy powiatowy lub państwowy graniczny inspektor sanitarny wprowadza, w drodze decyzji, stały zakaz kąpieli, w przypadku gdy jakość wody w kąpielisku została zaklasyfikowana jako niedostateczna w 5 kolejnych sezonach kąpielowych.
 
-6. W przypadku kąpielisk zlokalizowanych w częściach wód przekraczających granicę państwa lub zlokalizowanych przy tej granicy właściwy państwowy powiatowy lub państwowy graniczny inspektor sanitarny niezwłocznie, nie później niż w terminie 1 dnia od dnia wydania decyzji, o której mowa w ust. 1 i 5, informuje wojewodę o działaniach podjętych zgodnie z ust. 2 pkt 1 oraz art. 47 ust. 2.
+6. W każdym przypadku, gdy na obszarze dorzecza zostało stwierdzone zdarzenie powodujące transgraniczne negatywne oddziaływanie na jakość wody w kąpielisku, organy, o których mowa w art. 14 ust. 1 pkt 4 i 7–10, informują Głównego Inspektora Sanitarnego o tej sytuacji, prowadzą z nim i między sobą wymianę informacji oraz podejmują wspólne działania mające na celu kontrolę tego negatywnego oddziaływania. Główny Inspektor Sanitarny współpracuje z organami, o których mowa w art. 14 ust. 1 pkt 4 i 7–10, prowadzi z nimi wymianę informacji oraz koordynuje działania właściwego państwowego powiatowego lub państwowego granicznego inspektora sanitarnego w zakresie sprawowanego nadzoru nad jakością wody w kąpieliskach.
 
-7. Wojewoda niezwłocznie, nie później niż w terminie 2 dni od dnia uzyskania informacji, o której mowa w ust. 6, zawiadamia odpowiednie władze państwa członkowskiego Unii Europejskiej lub państwa niebędącego państwem członkowskim Unii Europejskiej.
+7. Wojewoda niezwłocznie, niepóźniej niż w terminie 2 dni od dnia uzyskania informacji, o której mowa w ust. 6, zawiadamia odpowiednie władze państwa członkowskiego Unii Europejskiej lub państwa niebędącego państwem członkowskim Unii Europejskiej o stwierdzeniu transgranicznego negatywnego oddziaływania na jakość wody w kąpielisku, prowadzi z nimi wymianę informacji oraz wspólne działania mające na celu kontrolę tego negatywnego oddziaływania.
 
 8. W przypadkach, o których mowa w ust. 1–7, wójt, burmistrz lub prezydent miasta, organy Państwowej Inspekcji Sanitarnej oraz organizator kąpieliska przekazują społeczeństwu informacje dotyczące jakości wody w kąpielisku w sposób niebudzący wątpliwości co do stwierdzonych zagrożeń.
+
+9. W przypadku, o którym mowa w ust. 1, Wody Polskie, właściwy organ Inspekcji Ochrony Środowiska oraz wójt, burmistrz lub prezydent miasta informują właściwego państwowego powiatowego lub państwowego granicznego inspektora sanitarnego o działaniach i ustaleniach podjętych w ramach swoich ustawowych kompetencji.
 
 **Art. 347.**
 
@@ -6002,19 +6046,24 @@ source: pdf
 
 2. Główny Inspektor Sanitarny sporządza po sezonie kąpielowym sprawozdanie o jakości wody w kąpieliskach i przekazuje je corocznie do dnia 31 grudnia Komisji Europejskiej wraz z informacją o podjętych środkach zarządzania oraz przypadkach i przyczynach zawieszenia stosowania harmonogramu pobrania próbek w ramach kontroli wewnętrznej.
 
-3. Państwowa Inspekcja Sanitarna prowadzi i aktualizuje internetowy serwis kąpieliskowy zawierający informacje dotyczące kąpielisk, w szczególności:
+2a. Na podstawie sprawozdania, o którym mowa w ust. 2, Główny Inspektor Sanitarny przekazuje Prezesowi Wód Polskich oraz Głównemu Inspektorowi Ochrony Środowiska zestawienie kąpielisk, w których woda została zaklasyfikowana jako niedostateczna lub dostateczna lub w przypadku których nastąpiło pogorszenie klasyfikacji wody, corocznie w terminie 30 dni od dnia przekazania tego zestawienia Komisji Europejskiej – w celu podejmowania praktycznych i proporcjonalnych środków, które mogłyby się przyczynić do zwiększenia liczby kąpielisk, w których woda jest klasyfikowana jako doskonała lub dobra.
+
+3. Państwowa Inspekcja Sanitarna prowadzi w kilku językach i aktualizuje internetowy serwis kąpieliskowy zawierający informacje dotyczące kąpielisk, w szczególności:
 
 - **1)** wykaz kąpielisk;
 - **2)** klasyfikację wody w każdym kąpielisku na przestrzeni ostatnich 3 lat oraz profil wody w kąpielisku, a także wyniki kontroli przeprowadzonej na podstawie art. 344 ust. 1 i 4;
 - **3)** bieżącą ocenę jakości wody w kąpielisku;
 - **4)** informację o zakazie kąpieli wraz ze wskazaniem przyczyn wprowadzenia zakazu kąpieli oraz informację o innych zaleceniach dotyczących jakości wody w kąpielisku;
 - **5)** ogólny opis wody w kąpielisku sporządzony w oparciu o profil wody w kąpielisku, przedstawiony w języku nietechnicznym;
-- **6)** informacje o:
-    - **a)** możliwości występowania krótkotrwałych zanieczyszczeń,
-    - **b)** liczbie dni, w których kąpiel była zakazana w czasie poprzedniego sezonu kąpielowego z uwagi na krótkotrwałe zanieczyszczenie,
-    - **c)** ostrzeżeniu o każdym występującym lub przewidywanym krótkotrwałym zanieczyszczeniu – w przypadku wód w kąpieliskach, w których można spodziewać się wystąpienia takich zanieczyszczeń;
+- **6)** w przypadku kąpielisk, w których mogą wystąpić krótkotrwałe zanieczyszczenia – informacje o:
+    - **a)** możliwości występowania krótkotrwałych zanieczyszczeń, w tym o prawdopodobieństwie takich zanieczyszczeń oraz przypuszczalnym okresie ich trwania,
+    - **b)** liczbie dni, w których w poprzednim sezonie kąpielowym kąpiel była zakazana z powodu krótkotrwałego zanieczyszczenia,
+    - **c)** ostrzeżeniu o każdym występującym lub przewidywanym krótkotrwałym zanieczyszczeniu,
+    - **d)** przyczynach krótkotrwałego zanieczyszczenia oraz środkach podjętych w celu zapobieżenia narażeniu kąpiących się na kontakt z tym zanieczyszczeniem oraz w celu zwalczania przyczyn tego zanieczyszczenia,
+    - **e)** warunkach, które mogą prowadzić do wystąpienia krótkotrwałego zanieczyszczenia;
 
-- **7)** dane o rodzaju oraz spodziewanym czasie trwania sytuacji wyjątkowej, której występowania nie przewiduje się przeciętnie częściej niż raz na 4 lata.
+- **7)** dane o rodzaju oraz spodziewanym czasie trwania sytuacji wyjątkowej, której występowania nie przewiduje się przeciętnie częściej niż raz na 4 lata;
+- **8)** w przypadku kąpielisk, w których woda jest klasyfikowana jako niedostateczna – informacje o przyczynach zanieczyszczenia i środkach podjętych w celu zapobieżenia narażeniu kąpiących się na kontakt z tym zanieczyszczeniem oraz w celu zwalczania przyczyn tego zanieczyszczenia.
 
 4. Organizator kąpieliska wprowadza do internetowego serwisu kąpieliskowego dane o temperaturze wody, temperaturze powietrza i sile wiatru.
 
@@ -6143,7 +6192,7 @@ source: pdf
 
 9. Do poprawionego programu monitoringu wód morskich stosuje się odpowiednio przepisy ust. 1, 2, 7, 8 i 11.
 
-10. Jeżeli Komisja Europejska odrzuci program monitoringu wód morskich w całości, opracowuje się nowy program monitoringu wód morskich zgodnie z ust. 1– 8 i 11.
+10. Jeżeli Komisja Europejska odrzuci program monitoringu wód morskich w całości, opracowuje się nowy program monitoringu wód morskich zgodnie z ust. 1–8 i 11.
 
 11. Minister właściwy do spraw gospodarki wodnej zatwierdza program monitoringu wód morskich i jego aktualizacje.
 
@@ -6161,7 +6210,7 @@ source: pdf
 
 1. Właściwy organ Inspekcji Ochrony Środowiska udostępnia Komisji Europejskiej dane i informacje wykorzystane do opracowania programu monitoringu wód morskich oraz uzyskane przy jego opracowaniu zgodnie z przepisami ustawy z dnia 4 marca 2010 r. o infrastrukturze informacji przestrzennej.
 
-2. Nie później niż w terminie 6 miesięcy od dnia udostępnienia Komisji Europejskiej danych i informacji, o których mowa w ust. 1, właściwy organ Inspekcji Ochrony Środowiska udostępnia te dane i informacje również Europejskiej Agencji Środowiska, o której mowa w przepisach rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 401/2009 z dnia 23 kwietnia 2009 r. w sprawie Europejskiej Agencji Środowiska oraz Europejskiej Sieci Informacji i Obserwacji Środowiska.
+2. Niepóźniej niż w terminie 6 miesięcy od dnia udostępnienia Komisji Europejskiej danych i informacji, o których mowa w ust. 1, właściwy organ Inspekcji Ochrony Środowiska udostępnia te dane i informacje również Europejskiej Agencji Środowiska, o której mowa w przepisach rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 401/2009 z dnia 23 kwietnia 2009 r. w sprawie Europejskiej Agencji Środowiska oraz Europejskiej Sieci Informacji i Obserwacji Środowiska.
 
 3. Przepisy ust. 1 i 2 stosuje się odpowiednio do danych i informacji wykorzystanych do aktualizacji programu monitoringu wód morskich oraz uzyskanych przy jego aktualizacji.
 
@@ -6173,7 +6222,7 @@ source: pdf
 
 1. Minister właściwy do spraw gospodarki wodnej jest naczelnym organem administracji rządowej właściwym w sprawach gospodarowania wodami.
 
-2. Minister właściwy do spraw gospodarki wodnej składa Sejmowi Rzeczypospolitej Polskiej co 2 lata, nie później niż do dnia 31 sierpnia, informację o gospodarowaniu wodami dotyczącą:
+2. Minister właściwy do spraw gospodarki wodnej składa Sejmowi Rzeczypospolitej Polskiej co 2 lata, niepóźniej niż do dnia 31 sierpnia, informację o gospodarowaniu wodami dotyczącą:
 
 - **1)** stanu zasobów wodnych państwa i stanu ich wykorzystywania;
 - **2)** realizacji planów gospodarowania wodami na obszarach dorzeczy;
@@ -6189,7 +6238,7 @@ source: pdf
 
 2. Minister właściwy do spraw gospodarki wodnej koordynuje realizację zadań publicznych w gospodarce wodnej, w szczególności:
 
-- **1)** wydaje Prezesowi Wód Polskich wytyczne i polecenia dotyczące sposobu realizacji zadań oraz żąda przekazania informacji w tym zakresie, wskazując termin ich przekazania, nie dłuższy niż 3 miesiące i nie krótszy niż 14 dni od dnia przekazania żądania;
+- **1)** wydaje Prezesowi Wód Polskich wytyczne i polecenia dotyczące sposobu realizacji zadań oraz żąda przekazania informacji w tym zakresie, wskazując termin ich przekazania, niedłuższy niż 3 miesiące i niekrótszy niż 14 dni od dnia przekazania żądania;
 - **2)** akceptuje przygotowane przez Prezesa Wód Polskich propozycje dotyczące sposobu realizacji zadań w zakresie inwestycji.
 
 3. Minister właściwy do spraw gospodarki wodnej wykonuje obowiązki informacyjne i sprawozdawcze wobec Komisji Europejskiej w zakresie określonym w przepisach ustawy.
@@ -6308,7 +6357,7 @@ source: pdf
 
 6. Minister właściwy do spraw gospodarki wodnej powołuje Sekretarza Państwowej Rady spośród osób zatrudnionych w urzędzie zapewniającym jego obsługę. Minister właściwy do spraw gospodarki wodnej odwołuje Sekretarza Państwowej Rady.
 
-7. Ta sama osoba może pełnić funkcję Przewodniczącego Państwowej Rady nie dłużej niż przez dwie kadencje.
+7. Ta sama osoba może pełnić funkcję Przewodniczącego Państwowej Rady niedłużej niż przez dwie kadencje.
 
 8. Kadencja Państwowej Rady trwa 4 lata.
 
@@ -6358,7 +6407,7 @@ source: pdf
 
 **Art. 374.** Państwowy Instytut Geologiczny – Państwowy Instytut Badawczy posiada i utrzymuje bazę danych historycznych z zakresu hydrogeologii.
 
-**Art. 375.** Instytut Meteorologii i Gospodarki Wodnej – Państwowy Instytut Badawczy oraz Państwowy Instytut Geologiczny – Państwowy Instytut Badawczy są państwowymi instytutami badawczymi w rozumieniu ustawy z dnia 30 kwietnia 2010 r. o instytutach badawczych (Dz. U. z 2024 r. poz. 534).
+**Art. 375.** Instytut Meteorologii i Gospodarki Wodnej – Państwowy Instytut Badawczy oraz Państwowy Instytut Geologiczny – Państwowy Instytut Badawczy są państwowymi instytutami badawczymi w rozumieniu ustawy z dnia 30 kwietnia 2010 r. o instytutach badawczych (Dz. U. z 2026 r. poz. 741).
 
 **Art. 376.** Do zadań państwowej służby hydrologiczno-meteorologicznej należy:
 
@@ -6391,7 +6440,7 @@ source: pdf
 2. Państwowa służba do spraw bezpieczeństwa budowli piętrzących przekazuje:
 
 - **1)** wyniki badań i pomiarów, o których mowa w ust. 1 pkt 1, oraz oceny stanu technicznego i stanu bezpieczeństwa budowli piętrzących Wodom Polskim niezwłocznie po ich opracowaniu;
-- **2)** raport, o którym mowa w ust. 1 pkt 4, ministrowi właściwemu do spraw gospodarki wodnej, Wodom Polskim oraz Głównemu Inspektorowi Nadzoru Budowlanego nie później niż do dnia 30 kwietnia każdego roku.
+- **2)** raport, o którym mowa w ust. 1 pkt 4, ministrowi właściwemu do spraw gospodarki wodnej, Wodom Polskim oraz Głównemu Inspektorowi Nadzoru Budowlanego niepóźniej niż do dnia 30 kwietnia każdego roku.
 
 **Art. 378.**
 
@@ -6404,9 +6453,7 @@ source: pdf
     - **a)** organizują, nadzorują i eksploatują podstawową sieć i specjalne sieci pomiarowo-obserwacyjne oraz system gromadzenia, przetwarzania i wymiany danych,
     - **b)** opracowują oceny oraz analizy charakterystyk hydrologicznych i meteorologicznych dla potrzeb projektowych,
     - **c)** przygotowują dane i oceny dla potrzeb bilansowania zasobów wód powierzchniowych, rozpoznawania, kształtowania oraz ochrony zasobów wodnych kraju,
-    - **d)** prowadzą prace rozwojowe i metodyczne w zakresie określonym w pkt 1–
-
-3.
+    - **d)** prowadzą prace rozwojowe i metodyczne w zakresie określonym w pkt 1–3.
 
 2. Podstawową sieć pomiarowo-obserwacyjną stanowią:
 
@@ -6537,7 +6584,7 @@ source: pdf
 
 2. Stanowiska, o których mowa w ust. 1, ustala dyrektor Instytutu Meteorologii i Gospodarki Wodnej – Państwowego Instytutu Badawczego.
 
-3. Zmianowy rozkład czasu pracy pracowników, o których mowa w ust. 1 pkt 1, polega na wykonywaniu powierzonych im zadań nie dłużej niż przez 48 godzin, po których następuje co najmniej 48 godzin wolnych od pracy.
+3. Zmianowy rozkład czasu pracy pracowników, o których mowa w ust. 1 pkt 1, polega na wykonywaniu powierzonych im zadań niedłużej niż przez 48 godzin, po których następuje co najmniej 48 godzin wolnych od pracy.
 
 4. Podstawowy rozkład czasu pracy pracowników, o których mowa w ust. 1 pkt 2, polega na wykonywaniu powierzonych im zadań w dobowym wymiarze czasu pracy nieprzekraczającym 8 godzin w okresie rozliczeniowym nieprzekraczającym 3 miesięcy.
 
@@ -6581,7 +6628,7 @@ source: pdf
 - **5)** informacje przekazywane na potrzeby obronności państwa;
 - **6)** utrzymanie specjalnych sieci pomiarowo-obserwacyjnych.
 
-3a. Instytut Meteorologii i Gospodarki Wodnej – Państwowy Instytut Badawczy w zakresie, w jakim wykonuje zadania państwowej służby hydrologicznometeorologicznej oraz państwowej służby do spraw bezpieczeństwa budowli piętrzących, może otrzymywać na zasadach określonych w przepisach ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych dotacje podmiotowe z budżetu państwa przeznaczone na dofinansowanie ich bieżącej działalności określonej w art. 376–379.
+3a. Instytut Meteorologii i Gospodarki Wodnej – Państwowy Instytut Badawczy w zakresie, w jakim wykonuje zadania państwowej służby hydrologiczno-meteorologicznej oraz państwowej służby do spraw bezpieczeństwa budowli piętrzących, może otrzymywać na zasadach określonych w przepisach ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych dotacje podmiotowe z budżetu państwa przeznaczone na dofinansowanie ich bieżącej działalności określonej w art. 376–379.
 
 3b. Państwowy Instytut Geologiczny – Państwowy Instytut Badawczy w zakresie, w jakim wykonuje zadania państwowej służby geologicznej, może otrzymywać na zasadach określonych w przepisach ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych dotacje podmiotowe z budżetu państwa przeznaczone na dofinansowanie jej bieżącej działalności określonej w art. 380 i art. 381.
 
@@ -6652,9 +6699,9 @@ source: pdf
 - **3)** decyzji o zezwoleniu na realizację inwestycji drogowej – wydawanej na podstawie przepisów ustawy z dnia 10 kwietnia 2003 r. o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie dróg publicznych (Dz. U. z 2024 r. poz. 311);
 - **4)** decyzji o zezwoleniu na realizację inwestycji w zakresie lotniska użytku publicznego w rozumieniu przepisów ustawy z dnia 12 lutego 2009 r. o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie lotnisk użytku publicznego (Dz. U. z 2024 r. poz. 1464);
 - **5)** (uchylony)
-- **6)** decyzji o pozwoleniu na realizację inwestycji w rozumieniu przepisów ustawy z dnia 8 lipca 2010 r. o szczególnych zasadach przygotowania do realizacji inwestycji w zakresie budowli przeciwpowodziowych (Dz. U. z 2024 r. poz. 274 oraz z 2025 r. poz. 680);
-- **7)** zezwolenia na budowę obiektu jądrowego oraz zezwolenia na budowę składowiska odpadów promieniotwórczych wydawanych na podstawie przepisów ustawy z dnia 29 listopada 2000 r. – Prawo atomowe (Dz. U. z 2024 r. poz. 1277, 1897 i 1907);
-- **8)** decyzji o zezwoleniu na założenie lotniska – wydawanej na podstawie przepisów ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze (Dz. U. z 2023 r. poz. 2110, z późn. zm. ).
+- **6)** decyzji o pozwoleniu na realizację inwestycji w rozumieniu przepisów ustawy z dnia 8 lipca 2010 r. o szczególnych zasadach przygotowania do realizacji inwestycji w zakresie budowli przeciwpowodziowych (Dz. U. z 2026 r. poz. 104 i 436);
+- **7)** zezwolenia na budowę obiektu jądrowego oraz zezwolenia na budowę składowiska odpadów promieniotwórczych wydawanych na podstawie przepisów ustawy z dnia 29 listopada 2000 r. – Prawo atomowe (Dz. U. z 2026 r. poz. 1 i 1097);
+- **8)** decyzji o zezwoleniu na założenie lotniska – wydawanej na podstawie przepisów ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze (Dz. U. z 2025 r. poz. 1431 i 1668 oraz z 2026 r. poz. 176, 607, 864 i 1157).
 - **9)** (uchylony)
 
 3. Wydanie pozwolenia wodnoprawnego, o którym mowa w art. 389 pkt 6–10 oraz w art. 390 ust. 1 pkt 1, lub przyjęcie zgłoszenia wodnoprawnego następuje także przed dokonaniem zgłoszenia budowy lub wykonania robót budowlanych oraz zgłoszenia zmiany sposobu użytkowania obiektu budowlanego lub jego części na podstawie przepisów ustawy z dnia 7 lipca 1994 r. – Prawo budowlane.
@@ -6721,7 +6768,7 @@ source: pdf
 - **7)** wykonanie urządzeń odwadniających obiekty budowlane i odprowadzanie nimi wody, o zasięgu oddziaływania niewykraczającym poza granice terenu, którego zakład jest właścicielem;
 - **8)** odprowadzanie wód z wykopów budowlanych lub z próbnych pompowań otworów hydrogeologicznych;
 - **9)** wykonanie stawów, które nie są napełniane w ramach usług wodnych, ale wyłącznie wodami opadowymi lub roztopowymi, lub wodami gruntowymi o powierzchni nieprzekraczającej 5000 m oraz głębokości nieprzekraczającej 3 m od naturalnej powierzchni terenu, o zasięgu oddziaływania niewykraczającym poza granice terenu, którego zakład jest właścicielem, lub terenu znajdującego się w zasięgu oddziaływania, gdy zakład posiada uprzednią pisemną zgodę właścicieli gruntów objętych oddziaływaniem na wykonanie stawu;
-- **10)** przebudowa rowu polegająca na wykonaniu przepustu lub innego przekroju zamkniętego na długości nie większej niż 10 m;
+- **10)** przebudowa rowu polegająca na wykonaniu przepustu lub innego przekroju zamkniętego na długości niewiększej niż 10 m;
 - **11)** przebudowa lub odbudowa urządzeń odwadniających zlokalizowanych w pasie drogowym dróg publicznych, obszarze kolejowym, na lotniskach lub lądowiskach;
 - **12)** wydobywanie kamienia, żwiru, piasku, innych materiałów z wód w związku z utrzymywaniem wód, śródlądowych dróg wodnych oraz remontem urządzeń wodnych, wykonywane w ramach obowiązków właściciela wód;
 - **13)** wykonanie urządzeń wodnych służących do wprowadzania do ziemi ścieków oczyszczonych w przydomowej oczyszczalni ścieków na potrzeby zwykłego korzystania z wód;
@@ -6752,7 +6799,7 @@ source: pdf
 - **14)** lokalizowanie, na okres do 180 dni, tymczasowych obiektów budowlanych na obszarach szczególnego zagrożenia powodzią;
 - **15)** przebudowa rowów w celu zatrzymywania wody, jeżeli zasięg oddziaływania nie wykracza poza granice terenu, którego zakład jest właścicielem, lub terenu znajdującego się w zasięgu oddziaływania, gdy zakład posiada uprzednią pisemną zgodę właścicieli gruntów objętych oddziaływaniem na przebudowę rowów w celu zatrzymywania wody;
 - **16)** przebudowa obiektów drenarskich w celu hamowania odpływu wody, jeżeli zasięg oddziaływania nie wykracza poza granice terenu, którego zakład jest właścicielem, lub terenu znajdującego się w zasięgu oddziaływania, gdy zakład posiada uprzednią pisemną zgodę właścicieli gruntów objętych oddziaływaniem na przebudowę obiektów drenarskich w celu hamowania odpływu wody;
-- **17)** ułożenie i utrzymywanie na obszarach morskich wód wewnętrznych i morza terytorialnego kabli służących do wyprowadzenia mocy z morskich farm wiatrowych w rozumieniu art. 3 pkt 3 ustawy z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych (Dz. U. z 2025 r. poz. 498), dla których wydane zostało pozwolenie, o którym mowa w art. 26 ust. 1 ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej.
+- **17)** ułożenie i utrzymywanie na obszarach morskich wód wewnętrznych i morza terytorialnego kabli służących do wyprowadzenia mocy z morskich farm wiatrowych w rozumieniu art. 3 pkt 3 ustawy z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych, dla których wydane zostało pozwolenie, o którym mowa w art. 26 ust. 1 ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej.
 
 **Art. 395a.**
 
@@ -6773,7 +6820,7 @@ source: pdf
 
 3. Do powiadomienia dołącza się pisemne zgody właścicieli gruntów, na które będą oddziaływać planowane roboty, czynności lub urządzenia wodne, jeżeli uzyskanie tych zgód jest wymagane.
 
-4. Jeżeli powiadomienie nie zawiera elementów, o których mowa w ust. 2, odpowiednio właściwy organ Wód Polskich albo minister właściwy do spraw gospodarki wodnej wzywa zakład do uzupełnienia braków w powiadomieniu w wyznaczonym terminie, nie krótszym niż 7 dni od dnia doręczenia tego wezwania, wskazując elementy powiadomienia wymagające uzupełnienia, a także skutki braku uzupełnienia powiadomienia.
+4. Jeżeli powiadomienie nie zawiera elementów, o których mowa w ust. 2, odpowiednio właściwy organ Wód Polskich albo minister właściwy do spraw gospodarki wodnej wzywa zakład do uzupełnienia braków w powiadomieniu w wyznaczonym terminie, niekrótszym niż 7 dni od dnia doręczenia tego wezwania, wskazując elementy powiadomienia wymagające uzupełnienia, a także skutki braku uzupełnienia powiadomienia.
 
 5. Brak uzupełnienia powiadomienia w sposób określony w wezwaniu, o którym mowa w ust. 4, w terminie wyznaczonym w tym wezwaniu powoduje uznanie powiadomienia za niedokonane.
 
@@ -6856,7 +6903,7 @@ source: pdf
 
 10. Stawki opłat, o których mowa w ust. 2–5, ustalone w roku poprzednim, podlegają każdego roku kalendarzowego zmianie w stopniu odpowiadającym średniorocznemu wskaźnikowi cen towarów i usług konsumpcyjnych ogółem za rok poprzedni, ogłaszanemu przez Prezesa Głównego Urzędu Statystycznego, w formie komunikatu, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”.
 
-11. Minister właściwy do spraw gospodarki wodnej, nie później niż do dnia 31 października każdego roku, ogłasza, w drodze obwieszczenia, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” wysokość stawek opłat, o których mowa w ust. 2–5, obowiązujących od dnia 1 stycznia roku następnego.
+11. Minister właściwy do spraw gospodarki wodnej, niepóźniej niż do dnia 31 października każdego roku, ogłasza, w drodze obwieszczenia, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” wysokość stawek opłat, o których mowa w ust. 2–5, obowiązujących od dnia 1 stycznia roku następnego.
 
 12. Opłata za zgodę wodnoprawną, o której mowa w ust. 3–5, podlega zwrotowi, jeżeli nie wszczęto postępowania w sprawie:
 
@@ -6889,15 +6936,15 @@ source: pdf
 
 **Art. 400.**
 
-1. Pozwolenie wodnoprawne wydaje się w drodze decyzji na czas określony, nie dłuższy niż 30 lat, liczony od dnia, w którym decyzja stała się ostateczna.
+1. Pozwolenie wodnoprawne wydaje się w drodze decyzji na czas określony, niedłuższy niż 30 lat, liczony od dnia, w którym decyzja stała się ostateczna.
 
-2. Pozwolenie wodnoprawne na wprowadzanie ścieków do wód lub do ziemi wydaje się na okres nie dłuższy niż 10 lat, liczony od dnia, w którym decyzja stała się ostateczna.
+2. Pozwolenie wodnoprawne na wprowadzanie ścieków do wód lub do ziemi wydaje się na okres niedłuższy niż 10 lat, liczony od dnia, w którym decyzja stała się ostateczna.
 
-3. Pozwolenie wodnoprawne na wprowadzanie do wód lub do urządzeń kanalizacyjnych, będących własnością innych podmiotów, ścieków przemysłowych zawierających substancje szczególnie szkodliwe dla środowiska wodnego, określone w przepisach wydanych na podstawie art. 99 ust. 1 pkt 1 albo art. 100 ust. 1, wydaje się na okres nie dłuższy niż 4 lata, liczony od dnia, w którym decyzja stała się ostateczna.
+3. Pozwolenie wodnoprawne na wprowadzanie do wód lub do urządzeń kanalizacyjnych, będących własnością innych podmiotów, ścieków przemysłowych zawierających substancje szczególnie szkodliwe dla środowiska wodnego, określone w przepisach wydanych na podstawie art. 99 ust. 1 pkt 1 albo art. 100 ust. 1, wydaje się na okres niedłuższy niż 4 lata, liczony od dnia, w którym decyzja stała się ostateczna.
 
 4. Prawa i obowiązki określone w pozwoleniu wodnoprawnym na wprowadzenie ścieków do wód lub do ziemi i odprowadzanie do wód – wód opadowych lub roztopowych obowiązują od dnia, w którym decyzja o pozwoleniu wodnoprawnym stała się ostateczna, chyba że w pozwoleniu wodnoprawnym została określona inna data, od której obowiązuje to pozwolenie.
 
-5. Pozwolenie wodnoprawne na wydobywanie z wód powierzchniowych, w tym z morskich wód wewnętrznych wraz z wodami wewnętrznymi Zatoki Gdańskiej oraz wód morza terytorialnego, kamienia, żwiru, piasku oraz innych materiałów, a także wycinanie roślin z wód lub brzegu wydaje się na okres nie dłuższy niż 5 lat, liczony od dnia, w którym decyzja stała się ostateczna.
+5. Pozwolenie wodnoprawne na wydobywanie z wód powierzchniowych, w tym z morskich wód wewnętrznych wraz z wodami wewnętrznymi Zatoki Gdańskiej oraz wód morza terytorialnego, kamienia, żwiru, piasku oraz innych materiałów, a także wycinanie roślin z wód lub brzegu wydaje się na okres niedłuższy niż 5 lat, liczony od dnia, w którym decyzja stała się ostateczna.
 
 6. Obowiązek ustalenia okresu, na jaki wydaje się pozwolenie wodnoprawne, nie dotyczy pozwoleń wodnoprawnych na wykonanie urządzeń wodnych, pozwoleń wodnoprawnych na regulację wód, pozwoleń wodnoprawnych na zmianę ukształtowania terenu na gruntach przylegających do wód, mającą wpływ na warunki przepływu wód, pozwoleń wodnoprawnych na lokalizowanie na obszarach szczególnego zagrożenia powodzią nowych przedsięwzięć mogących znacząco oddziaływać na środowisko lub nowych obiektów budowlanych oraz pozwoleń wodnoprawnych na wykonywanie robót lub obiektów budowlanych mających wpływ na zmniejszenie naturalnej retencji terenowej.
 
@@ -6951,6 +6998,7 @@ source: pdf
 - **2)** ilość wód opadowych lub roztopowych, odprowadzanych do wód lub do ziemi, w tym maksymalną ilość m na sekundę i średnią ilość m na rok, oraz powierzchnię rzeczywistą i zredukowaną zlewni odwadnianej przez każdy wylot;
 - **3)** ilość ścieków wprowadzanych do wód lub do ziemi, lub do urządzeń kanalizacyjnych, w tym maksymalną ilość m na sekundę, średnią ilość m na dobę oraz dopuszczalną ilość m na rok, oraz stan i skład wprowadzanych ścieków albo minimalny procent redukcji substancji zanieczyszczających w procesie oczyszczania ścieków, a w przypadku ścieków przemysłowych – dopuszczalne ilości substancji zanieczyszczających, w szczególności ilości substancji szczególnie szkodliwych dla środowiska wodnego, o których mowa w przepisach wydanych na podstawie art. 99 ust. 1 pkt 1, wyrażone w jednostkach masy przypadających na jednostkę wykorzystywanego surowca, materiału, paliwa lub powstającego produktu oraz przewidywany sposób i efekt ich oczyszczania;
 - **4)** terminy pobierania i odprowadzania wody oraz wprowadzania ścieków dla zakładów charakteryzujących się okresową lub zmienną sezonowo działalnością, z wyszczególnieniem parametrów korzystania z wód w zróżnicowanych okresach działalności zakładu;
+- **4a)** ilość wody odzyskanej ze ścieków komunalnych, wykorzystywanej w obiegach chłodzących elektrowni lub elektrociepłowni, w tym maksymalną ilość m na sekundę;
 - **5)** ilość, stan i skład ścieków wykorzystywanych rolniczo, roczne wielkości dawek polewowych i terminy ich stosowania, numery i powierzchnie nawożonych działek;
 - **6)** sposób i zakres prowadzenia pomiarów ilości i jakości pobieranej wody w stanie pierwotnym;
 - **7)** termin rozpoczęcia, sposób i zakres prowadzenia pomiarów ilości i jakości ścieków wprowadzanych do wód, do ziemi lub do urządzeń kanalizacyjnych albo wykorzystywanych rolniczo;
@@ -7014,7 +7062,7 @@ source: pdf
 
 4. Do wniosku o wydanie pozwolenia wodnoprawnego na pobór wód podziemnych oraz na odwodnienie zakładu górniczego lub obiektu budowlanego dołącza się dokumentację hydrogeologiczną, jeżeli jest wymagana.
 
-5. Do wniosku o wydanie pozwolenia wodnoprawnego na wprowadzanie do urządzeń kanalizacyjnych ścieków przemysłowych zawierających substancje szczególnie szkodliwe dla środowiska wodnego, określone w przepisach wydanych na podstawie art. 100 ust. 1, dołącza się zgodę właściciela tych urządzeń lub obowiązującą na dzień złożenia wniosku umowę obejmującą zobowiązanie do odbioru tych ścieków zawartą z właścicielem tych urządzeń.
+5. Do wniosku o wydanie pozwolenia wodnoprawnego na wprowadzanie do urządzeń kanalizacyjnych ścieków przemysłowych zawierających substancje szczególnie szkodliwe dla środowiska wodnego, określone w przepisach wydanych na podstawie art. 100 ust. 1, dołącza się zgodę właściciela tych urządzeń lub obowiązującą na dzień złożenia wniosku umowę obejmującą zobowiązanie do odbioru tych ścieków zawartą z właścicielem tych urządzeń. <5a. Do wniosku o wydanie pozwolenia wodnoprawnego na wykorzystywanie wody odzyskanej ze ścieków komunalnych dołącza się zgodę przedsiębiorstwa wodociągowo-kanalizacyjnego w rozumieniu art. 2 pkt 4 ustawy z dnia 7 czerwca 2001 r. o zbiorowym zaopatrzeniu w wodę i zbiorowym odprowadzaniu ścieków eksploatującego oczyszczalnię ścieków, z której będzie pobierana ta woda.>
 
 6. (uchylony)
 
@@ -7119,7 +7167,7 @@ source: pdf
 - **6)** ilość wód opadowych i roztopowych odprowadzanych do urządzeń do retencjonowania wody z terenów uszczelnionych wyrażoną w m /rok;
 - **7)** średnią ilość wód opadowych i roztopowych wyrażoną w m /rok;
 - **8)** informację, czy wody opadowe lub roztopowe są ujmowane w system kanalizacji otwartej lub zamkniętej;
-- **9)** stosunek pojemności urządzeń do retencjonowania wody do rocznej ilości wód opadowych i roztopowych.
+- **9)** stosunek pojemności urządzeń do retencjonowania wody do rocznej ilości wód opadowych i roztopowych. <8. Operat, na podstawie którego wydaje się pozwolenie wodnoprawne na wykorzystywanie wody odzyskanej ze ścieków komunalnych, oprócz danych, o których mowa w ust. 1 i 2, zawiera maksymalną ilość tej wody, wyrażoną w m /s. >
 
 **Art. 409a.** Instrukcję gospodarowania wodą zatwierdza się w pozwoleniu wodnoprawnym na korzystanie z wód i doręcza się wszystkim zakładom, których dotyczy ta instrukcja, oraz właścicielowi wód.
 
@@ -7165,7 +7213,7 @@ source: pdf
 
 3. W postępowaniu o udzielenie przyrzeczenia, o którym mowa w ust. 1, stosuje się przepisy art. 389–393 oraz art. 395–411.
 
-3a. Jeżeli przedmiotem wniosku o udzielenie przyrzeczenia wydania pozwolenia wodnoprawnego są usługi wodne lub korzystanie z wód związane z urządzeniem wodnym, które nie zostało wykonane do dnia złożenia takiego wniosku, wniosek o udzielenie takiego przyrzeczenia może zostać złożony nie wcześniej niż z dniem złożenia wniosku o wydanie pozwolenia wodnoprawnego na wykonanie tego urządzenia wodnego albo wniosku o udzielenie przyrzeczenia wydania takiego pozwolenia wodnoprawnego.
+3a. Jeżeli przedmiotem wniosku o udzielenie przyrzeczenia wydania pozwolenia wodnoprawnego są usługi wodne lub korzystanie z wód związane z urządzeniem wodnym, które nie zostało wykonane do dnia złożenia takiego wniosku, wniosek o udzielenie takiego przyrzeczenia może zostać złożony niewcześniej niż z dniem złożenia wniosku o wydanie pozwolenia wodnoprawnego na wykonanie tego urządzenia wodnego albo wniosku o udzielenie przyrzeczenia wydania takiego pozwolenia wodnoprawnego.
 
 3b. Składając wniosek o udzielenie przyrzeczenia wydania pozwolenia wodnoprawnego na usługi wodne lub korzystanie z wód związane z urządzeniem wodnym, które nie zostało wykonane do dnia złożenia takiego wniosku, wnioskodawca nie jest obowiązany dołączać informacji lub dokumentów, które były dołączone do wniosku o wydanie pozwolenia wodnoprawnego na wykonanie urządzenia wodnego albo do wniosku o udzielenie przyrzeczenia wydania pozwolenia wodnoprawnego.
 
@@ -7202,17 +7250,15 @@ source: pdf
 
 6. W razie stwierdzenia, że informacje zawarte w operacie wodnoprawnym, o którym mowa w ust. 3, nie są aktualne lub zachodzą okoliczności, o których mowa w art. 399 ust. 1, organ właściwy w sprawach pozwoleń wodnoprawnych, w drodze decyzji, odmawia przedłużenia okresu, o którym mowa w ust. 1 pkt 1.
 
-7. W razie stwierdzenia, że informacje zawarte w operacie wodnoprawnym, o którym mowa w ust. 3, są aktualne lub nie zachodzą okoliczności, o których mowa w art. 399 ust. 1, organ właściwy w sprawach pozwoleń wodnoprawnych ustala, w drodze decyzji, kolejny okres obowiązywania pozwolenia wodnoprawnego, nie dłuższy niż 20 lat, a w przypadku pozwolenia wodnoprawnego na:
+7. W razie stwierdzenia, że informacje zawarte w operacie wodnoprawnym, o którym mowa w ust. 3, są aktualne lub nie zachodzą okoliczności, o których mowa w art. 399 ust. 1, organ właściwy w sprawach pozwoleń wodnoprawnych ustala, w drodze decyzji, kolejny okres obowiązywania pozwolenia wodnoprawnego, niedłuższy niż 20 lat, a w przypadku pozwolenia wodnoprawnego na:
 
-- **1)** wprowadzanie ścieków do wód lub do ziemi – na okres nie dłuższy niż 10 lat,
-- **2)** wprowadzanie ścieków przemysłowych zawierających substancje szczególnie szkodliwe do urządzeń kanalizacyjnych będących własnością innych podmiotów – na okres nie dłuższy niż 4 lata,
-- **3)** wydobywanie z wód powierzchniowych, w tym z morskich wód wewnętrznych wraz z wodami wewnętrznymi Zatoki Gdańskiej oraz wód morza terytorialnego, kamienia, żwiru, piasku oraz innych materiałów, a także wycinanie roślin z wód lub brzegu – na okres nie dłuższy niż 5 lat – liczony od dnia, w którym decyzja stała się ostateczna.
+- **1)** wprowadzanie ścieków do wód lub do ziemi – na okres niedłuższy niż 10 lat,
+- **2)** wprowadzanie ścieków przemysłowych zawierających substancje szczególnie szkodliwe do urządzeń kanalizacyjnych będących własnością innych podmiotów – na okres niedłuższy niż 4 lata,
+- **3)** wydobywanie z wód powierzchniowych, w tym z morskich wód wewnętrznych wraz z wodami wewnętrznymi Zatoki Gdańskiej oraz wód morza terytorialnego, kamienia, żwiru, piasku oraz innych materiałów, a także wycinanie roślin z wód lub brzegu – na okres niedłuższy niż 5 lat – liczony od dnia, w którym decyzja stała się ostateczna.
 
 8. Do postępowań, o których mowa w ust. 2, przepisy art. 401 stosuje się odpowiednio.
 
-9. Terminy, o których mowa w ust. 1 pkt 3 i 4, dla pozwolenia wodnoprawnego na wykonanie urządzeń wodnych mogą zostać przedłużone, w drodze decyzji, na okres nie dłuższy niż 3 lata, jeżeli wnioskodawca przed wygaśnięciem pozwolenia wodnoprawnego wystąpi z wnioskiem do organu właściwego w sprawach pozwoleń wodnoprawnych oraz jeżeli nie będzie to sprzeczne z przepisami art. 396 i nie będzie wymagać przeprowadzenia oceny oddziaływania na środowisko lub na obszar Natura
-
-2000.
+9. Terminy, o których mowa w ust. 1 pkt 3 i 4, dla pozwolenia wodnoprawnego na wykonanie urządzeń wodnych mogą zostać przedłużone, w drodze decyzji, na okres niedłuższy niż 3 lata, jeżeli wnioskodawca przed wygaśnięciem pozwolenia wodnoprawnego wystąpi z wnioskiem do organu właściwego w sprawach pozwoleń wodnoprawnych oraz jeżeli nie będzie to sprzeczne z przepisami art. 396 i nie będzie wymagać przeprowadzenia oceny oddziaływania na środowisko lub na obszar Natura 2000.
 
 10. Do wniosku w sprawie rozpatrywanej przez ministra właściwego do spraw gospodarki wodnej, o którym mowa:
 
@@ -7311,7 +7357,7 @@ source: pdf
 
 1. Zgłoszenia wodnoprawnego należy dokonać przed terminem zamierzonego rozpoczęcia wykonywania czynności, robót lub urządzeń wodnych.
 
-2. Do wykonywania czynności, robót lub urządzeń wodnych podlegających obowiązkowi zgłoszenia wodnoprawnego można przystąpić, jeżeli w terminie 30 dni od dnia doręczenia zgłoszenia organ właściwy w sprawach zgłoszeń wodnoprawnych nie wniesie, w drodze decyzji, sprzeciwu i nie później niż po upływie 3 lat od określonego w zgłoszeniu terminu ich rozpoczęcia. Dokonanie zgłoszenia wodnoprawnego nie zwalnia z obowiązku uzyskania uzgodnień i decyzji wymaganych na podstawie przepisów odrębnych.
+2. Do wykonywania czynności, robót lub urządzeń wodnych podlegających obowiązkowi zgłoszenia wodnoprawnego można przystąpić, jeżeli w terminie 30 dni od dnia doręczenia zgłoszenia organ właściwy w sprawach zgłoszeń wodnoprawnych nie wniesie, w drodze decyzji, sprzeciwu i niepóźniej niż po upływie 3 lat od określonego w zgłoszeniu terminu ich rozpoczęcia. Dokonanie zgłoszenia wodnoprawnego nie zwalnia z obowiązku uzyskania uzgodnień i decyzji wymaganych na podstawie przepisów odrębnych.
 
 3. Po upływie 3 lat od określonego w zgłoszeniu wodnoprawnym terminu rozpoczęcia czynności, robót lub urządzeń wodnych podlegających obowiązkowi zgłoszenia wodnoprawnego, zgłoszenie wodnoprawne staje się bezprzedmiotowe.
 
@@ -7476,7 +7522,7 @@ source: pdf
 - **4)** ochrony przed powodzią;
 - **5)** odwadniania gruntów zabudowanych lub zurbanizowanych.
 
-4. Spółki wodne prowadzą księgi rachunkowe oraz sporządzają sprawozdania finansowe zgodnie z przepisami ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2023 r. poz. 120, 295 i 1598 oraz z 2024 r. poz. 619, 1685 i 1863).
+4. Spółki wodne prowadzą księgi rachunkowe oraz sporządzają sprawozdania finansowe zgodnie z przepisami ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2026 r. poz. 522, 640, 644 i 1206).
 
 **Art. 442.** Do prowadzenia działalności, o której mowa w art. 441 ust. 3 pkt 1 i 2, stosuje się odpowiednio przepisy art. 8–10 i art. 12 ustawy z dnia 7 czerwca 2001 r. o zbiorowym zaopatrzeniu w wodę i zbiorowym odprowadzaniu ścieków oraz przepisy wydane na podstawie art. 11 i art. 13 tej ustawy.
 
@@ -7652,7 +7698,7 @@ source: pdf
 
 4. W przypadku wykonywania prawa głosu przy wykorzystaniu środków bezpośredniego porozumiewania się na odległość spółka wodna niezwłocznie przesyła członkowi potwierdzenie otrzymania głosu.
 
-5. Na wniosek członka spółki wodnej, złożony nie później niż po upływie trzech miesięcy od dnia walnego zgromadzenia, spółka wodna przesyła członkowi lub jego pełnomocnikowi potwierdzenie, że jego głos został prawidłowo zarejestrowany oraz policzony, chyba że takie potwierdzenie zostało przekazane członkowi lub jego pełnomocnikowi wcześniej.
+5. Na wniosek członka spółki wodnej, złożony niepóźniej niż po upływie trzech miesięcy od dnia walnego zgromadzenia, spółka wodna przesyła członkowi lub jego pełnomocnikowi potwierdzenie, że jego głos został prawidłowo zarejestrowany oraz policzony, chyba że takie potwierdzenie zostało przekazane członkowi lub jego pełnomocnikowi wcześniej.
 
 6. Do walnego zgromadzenia delegatów przepisy ust. 1–5 stosuje się odpowiednio.
 
@@ -7670,7 +7716,7 @@ source: pdf
 
 6. Uchwały walnego zgromadzenia podjęte w trybie określonym w ust. 2 podpisują:
 
-- **1)** 1 członek zarządu – gdy w skład zarządu wchodzą nie więcej niż 2 osoby;
+- **1)** 1 członek zarządu – gdy w skład zarządu wchodzą niewięcej niż 2 osoby;
 - **2)** 2 członków zarządu – w pozostałych przypadkach.
 
 7. Do walnego zgromadzenia delegatów przepisy ust. 1–6 stosuje się odpowiednio.
@@ -7687,7 +7733,7 @@ source: pdf
 
 5. Do składania oświadczeń w imieniu spółki wodnej, jeżeli statut spółki wodnej nie stanowi inaczej, są uprawnieni:
 
-- **1)** 1 członek zarządu – gdy w skład zarządu wchodzą nie więcej niż 2 osoby;
+- **1)** 1 członek zarządu – gdy w skład zarządu wchodzą niewięcej niż 2 osoby;
 - **2)** 2 członków zarządu – w pozostałych przypadkach.
 
 6. Zarząd ma prawo obciążania członków spółki wodnej kosztami świadczeń lub prac niewykonanych w terminie.
@@ -7716,9 +7762,9 @@ source: pdf
 
 2. Komisja rewizyjna może podejmować uchwały na piśmie lub przy wykorzystaniu środków bezpośredniego porozumiewania się na odległość, chyba że statut spółki wodnej stanowi inaczej.
 
-**Art. 461b.** Jeżeli kadencja zarządu upływa w okresie obowiązywania stanu zagrożenia epidemicznego albo stanu epidemii albo do 30 dni od dnia odwołania danego stanu, podlega ona przedłużeniu do czasu wyboru zarządu na nową kadencję, jednak nie dłużej niż do 60. dnia od dnia odwołania danego stanu, chyba że zarząd zapewni możliwość powołania zarządu na nową kadencję przy wykorzystaniu środków bezpośredniego porozumiewania się na odległość w sposób niewykluczający realizacji swoich praw przez osoby uprawnione do wyboru członków zarządu.
+**Art. 461b.** Jeżeli kadencja zarządu upływa w okresie obowiązywania stanu zagrożenia epidemicznego albo stanu epidemii albo do 30 dni od dnia odwołania danego stanu, podlega ona przedłużeniu do czasu wyboru zarządu na nową kadencję, jednak niedłużej niż do 60. dnia od dnia odwołania danego stanu, chyba że zarząd zapewni możliwość powołania zarządu na nową kadencję przy wykorzystaniu środków bezpośredniego porozumiewania się na odległość w sposób niewykluczający realizacji swoich praw przez osoby uprawnione do wyboru członków zarządu.
 
-**Art. 461c.** Jeżeli kadencja komisji rewizyjnej upływa w okresie obowiązywania stanu zagrożenia epidemicznego albo stanu epidemii albo do 30 dni od dnia odwołania danego stanu, podlega ona przedłużeniu do czasu wyboru komisji rewizyjnej na nową kadencję, jednak nie dłużej niż do 60. dnia od dnia odwołania danego stanu, chyba że zarząd zapewni możliwość powołania komisji rewizyjnej na nową kadencję przy wykorzystaniu środków bezpośredniego porozumiewania się na odległość w sposób niewykluczający realizacji swoich praw przez osoby uprawnione do wyboru członków komisji rewizyjnej.
+**Art. 461c.** Jeżeli kadencja komisji rewizyjnej upływa w okresie obowiązywania stanu zagrożenia epidemicznego albo stanu epidemii albo do 30 dni od dnia odwołania danego stanu, podlega ona przedłużeniu do czasu wyboru komisji rewizyjnej na nową kadencję, jednak niedłużej niż do 60. dnia od dnia odwołania danego stanu, chyba że zarząd zapewni możliwość powołania komisji rewizyjnej na nową kadencję przy wykorzystaniu środków bezpośredniego porozumiewania się na odległość w sposób niewykluczający realizacji swoich praw przez osoby uprawnione do wyboru członków komisji rewizyjnej.
 
 #### Rozdział 3 Nadzór i kontrola nad działalnością spółki wodnej
 
@@ -7730,7 +7776,7 @@ source: pdf
 
 3. Uchwały organów spółki wodnej sprzeczne z prawem lub statutem są nieważne.
 
-4. O nieważności uchwały organów spółki wodnej, podjętej w zakresie działalności, o której mowa w art. 441 ust. 1 i 3, w całości lub w części orzeka, w drodze decyzji, starosta, który w terminie nie dłuższym niż 30 dni od dnia doręczenia uchwały nadaje decyzję w placówce pocztowej operatora wyznaczonego w rozumieniu art. 3 pkt 13 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe albo w przypadku, o którym mowa w art. 39 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego, wprowadza decyzję do systemu teleinformatycznego.
+4. O nieważności uchwały organów spółki wodnej, podjętej w zakresie działalności, o której mowa w art. 441 ust. 1 i 3, w całości lub w części orzeka, w drodze decyzji, starosta, który w terminie niedłuższym niż 30 dni od dnia doręczenia uchwały nadaje decyzję w placówce pocztowej operatora wyznaczonego w rozumieniu art. 3 pkt 13 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe albo w przypadku, o którym mowa w art. 39 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego, wprowadza decyzję do systemu teleinformatycznego.
 
 5. Starosta, wszczynając postępowanie w sprawie stwierdzenia nieważności uchwały organu spółki wodnej, może wstrzymać jej wykonanie.
 
@@ -7750,7 +7796,7 @@ source: pdf
 
 2. W terminie 3 miesięcy od dnia, w którym decyzja, o której mowa w ust. 1, stała się ostateczna, osoba wyznaczona do pełnienia obowiązków zarządu jest obowiązana zwołać walne zgromadzenie w celu wybrania nowego zarządu.
 
-3. Jeżeli walne zgromadzenie nie dokona wyboru nowego zarządu, starosta ustanawia, w drodze decyzji, na koszt spółki wodnej, zarząd komisaryczny na czas oznaczony, nie dłuższy niż rok.
+3. Jeżeli walne zgromadzenie nie dokona wyboru nowego zarządu, starosta ustanawia, w drodze decyzji, na koszt spółki wodnej, zarząd komisaryczny na czas oznaczony, niedłuższy niż rok.
 
 #### Rozdział 4 Rozwiązanie spółki wodnej
 
@@ -7889,9 +7935,7 @@ source: pdf
 
 - **1)** dokonywania poboru wód podziemnych lub wód powierzchniowych bez wymaganego pozwolenia wodnoprawnego albo pozwolenia zintegrowanego – gdzie podstawę ustalenia wysokości kary pieniężnej stanowi 500 % opłaty zmiennej za pobór wód podziemnych lub wód powierzchniowych;
 - **2)** wprowadzania ścieków do wód lub ziemi bez wymaganego pozwolenia wodnoprawnego albo pozwolenia zintegrowanego na wprowadzanie ścieków do wód lub ziemi – gdzie podstawę ustalenia wysokości kary pieniężnej stanowi 500 % opłaty zmiennej za wprowadzanie ścieków do wód lub ziemi;
-- **3)** odprowadzania wód opadowych ujętych w otwarte lub zamknięte systemy kanalizacji deszczowej służące do odprowadzania opadów atmosferycznych albo systemy kanalizacji zbiorczej w granicach administracyjnych miast do wód – gdzie podstawę ustalenia wysokości kary pieniężnej stanowi 500 % opłaty zmiennej za odprowadzanie wód opadowych lub roztopowych ujętych w otwarte lub zamknięte systemy kanalizacji deszczowej służące do odprowadzania opadów atmosferycznych albo systemy kanalizacji zbiorczej w granicach administracyjnych miast do wód.
-
-4. Wpływy z tytułu administracyjnych kar pieniężnych stanowią dochód Wód Polskich, z wyjątkiem wpływów z tytułu administracyjnej kary pieniężnej, o której mowa w ust. 1, za wprowadzanie ścieków do wód lub ziemi bez wymaganego pozwolenia wodnoprawnego albo pozwolenia zintegrowanego na wprowadzanie ścieków do wód lub ziemi, które w 10 % stanowią przychód Wód Polskich, a w 90 % – przychód Narodowego Funduszu Ochrony Środowiska i Gospodarki Wodnej.
+- **3)** odprowadzania wód opadowych ujętych w otwarte lub zamknięte systemy kanalizacji deszczowej służące do odprowadzania opadów atmosferycznych albo systemy kanalizacji zbiorczej w granicach administracyjnych miast do wód – gdzie podstawę ustalenia wysokości kary pieniężnej stanowi 500 % opłaty zmiennej za odprowadzanie wód opadowych lub roztopowych ujętych w otwarte lub zamknięte systemy kanalizacji deszczowej służące do odprowadzania opadów atmosferycznych albo systemy kanalizacji zbiorczej w granicach administracyjnych miast do wód. [4. Wpływy z tytułu administracyjnych kar pieniężnych stanowią dochód Wód Polskich, z wyjątkiem wpływów z tytułu administracyjnej kary pieniężnej, o której mowa w ust. 1, za wprowadzanie ścieków do wód lub ziemi bez wymaganego pozwolenia wodnoprawnego albo pozwolenia zintegrowanego na wprowadzanie ścieków do wód lub ziemi, które w 10 % stanowią przychód Wód Polskich, a w 90 % – przychód Narodowego Funduszu Ochrony Środowiska i Gospodarki Wodnej.] <4. Wpływy z tytułu administracyjnych kar pieniężnych stanowią przychód Wód Polskich, z wyjątkiem wpływów z tytułu administracyjnej kary pieniężnej, o której mowa w ust. 1, za wprowadzanie ścieków do wód lub ziemi bez wymaganego pozwolenia wodnoprawnego albo pozwolenia zintegrowanego na wprowadzanie ścieków do wód lub ziemi, które w 10 % stanowią przychód Wód Polskich, a w 90 % – przychód Narodowego Funduszu Ochrony Środowiska i Gospodarki Wodnej.> <4a. Wpływy z tytułu administracyjnych kar pieniężnych za wykorzystywanie wody odzyskanej ze ścieków komunalnych bez wymaganego pozwolenia wodnoprawnego albo pozwolenia zintegrowanego stanowią przychód Wód Polskich.>
 
 5. W przypadku administracyjnej kary pieniężnej, o której mowa w ust. 1, wymierzanej Wodom Polskim wpływy z tytułu tej kary w części przeznaczonej dla Wód Polskich stanowią dochód budżetu państwa.
 
@@ -7952,7 +7996,7 @@ source: pdf
 
 2. Tej samej karze podlega, kto nie wykonuje obowiązków określonych w decyzji stwierdzającej wygaśnięcie lub cofnięcie pozwolenia wodnoprawnego.
 
-3. Nie popełnia wykroczenia, o którym mowa w ust. 1 i 2, kto wykorzystuje wody na potrzeby wytwarzania energii elektrycznej na polecenie operatora systemu przesyłowego elektroenergetycznego lub operatora systemu połączonego elektroenergetycznego w celu usunięcia zagrożenia bezpieczeństwa dostaw energii elektrycznej w rozumieniu ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2024 r. poz. 266, z późn. zm. ), jeżeli wykorzystanie tej wody nastąpiło w rozmiarze i w czasie niezbędnym do usunięcia tego zagrożenia.
+3. Nie popełnia wykroczenia, o którym mowa w ust. 1 i 2, kto wykorzystuje wody na potrzeby wytwarzania energii elektrycznej na polecenie operatora systemu przesyłowego elektroenergetycznego lub operatora systemu połączonego elektroenergetycznego w celu usunięcia zagrożenia bezpieczeństwa dostaw energii elektrycznej w rozumieniu ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne, jeżeli wykorzystanie tej wody nastąpiło w rozmiarze i w czasie niezbędnym do usunięcia tego zagrożenia.
 
 **Art. 477.** Kto wbrew:
 
@@ -8002,13 +8046,21 @@ source: pdf
 
 **Art. 478a.** Kto utrudnia lub udaremnia przeprowadzenie kontroli gospodarowania wodami albo wykrywanie i zwalczanie przestępstw lub wykroczeń przez Inspekcję Wodną, podlega karze ograniczenia wolności albo grzywny.
 
-**Art. 479.** Orzekanie w sprawach o czyny, o których mowa w art. 476‒478a, następuje na zasadach i w trybie przepisów ustawy z dnia 24 sierpnia 2001 r. ‒ Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2024 r. poz. 977 i 1544 oraz z 2025 r. poz. 620 i 621).
+**Art. 479.** Orzekanie w sprawach o czyny, o których mowa w art. 476‒478a, następuje na zasadach i w trybie przepisów ustawy z dnia 24 sierpnia 2001 r. ‒ Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2025 r. poz. 860, z późn. zm. ).
 
-### DZIAŁ XIII Zmiany w przepisach, przepisy przejściowe, dostosowujące i końcowe
+### DZIAŁ XIII Zmiany w przepisach, przepisy epizodyczne, przejściowe, dostosowujące i końcowe
 
 #### Rozdział 1 Zmiany w przepisach
 
 **Art. 480–524.** (pominięte)
+
+#### Rozdział 1a Przepisy epizodyczne
+
+**Art. 524a.**
+
+1. Zwalnia się z opłaty, o której mowa w art. 190 ust. 2, właściciela urządzenia wodnego do poboru wód podziemnych wykonanego bez wymaganego pozwolenia wodnoprawnego albo zgłoszenia wodnoprawnego do dnia wejścia w życie niniejszego przepisu, który w terminie do dnia 31 grudnia 2027 r. złoży kompletny wniosek o legalizację tego urządzenia wodnego.
+
+2. Właściciel, który złoży kompletny wniosek o legalizację urządzenia wodnego na podstawie ust. 1, nie podlega administracyjnej karze pieniężnej, o której mowa w art. 472aa ust. 1 pkt 2, za wykonanie urządzenia wodnego do poboru wód podziemnych wymagającego pozwolenia wodnoprawnego albo zgłoszenia wodnoprawnego bez odpowiednio pozwolenia wodnoprawnego lub pozwolenia zintegrowanego albo zgłoszenia wodnoprawnego.
 
 #### Rozdział 2 Przepisy przejściowe, dostosowujące i końcowe
 
@@ -8023,7 +8075,7 @@ source: pdf
 
 3. Minister właściwy do spraw gospodarki wodnej, w terminie 14 dni od dnia wejścia w życie tego przepisu, powołuje pełnomocnika do spraw organizacji Wód Polskich.
 
-4. Pełnomocnik, o którym mowa w ust. 3, wykonuje także określone w ustawie zadania i kompetencje Prezesa Wód Polskich do czasu powołania Prezesa Wód Polskich, nie dłużej jednak niż przez okres 6 miesięcy od dnia wejścia w życie ustawy.
+4. Pełnomocnik, o którym mowa w ust. 3, wykonuje także określone w ustawie zadania i kompetencje Prezesa Wód Polskich do czasu powołania Prezesa Wód Polskich, niedłużej jednak niż przez okres 6 miesięcy od dnia wejścia w życie ustawy.
 
 5. Wynagrodzenie pełnomocnika, o którym mowa w ust. 3, jest płatne z części budżetu państwa, której dysponentem jest minister właściwy do spraw gospodarki wodnej.
 
@@ -8040,7 +8092,7 @@ source: pdf
 - **5)** przeprowadzenia inwentaryzacji aktywów i pasywów zgodnie z przepisami ustawy z dnia 29 września 1994 r. o rachunkowości;
 - **6)** sporządzenia bilansu zamknięcia na dzień zakończenia czynności.
 
-9. Pełnomocnik, w terminie nie dłuższym niż do dnia 1 stycznia 2018 r., przekaże do urzędu zapewniającego obsługę ministra właściwego do spraw gospodarki wodnej dokumentację niezbędną do wykonywania zadań określonych w ustawie.
+9. Pełnomocnik, w terminie niedłuższym niż do dnia 1 stycznia 2018 r., przekaże do urzędu zapewniającego obsługę ministra właściwego do spraw gospodarki wodnej dokumentację niezbędną do wykonywania zadań określonych w ustawie.
 
 **Art. 526.** Z dniem wejścia w życie ustawy Wody Polskie wykonują zadania dotychczasowego Prezesa Krajowego Zarządu Gospodarki Wodnej, dotychczasowych dyrektorów regionalnych zarządów gospodarki wodnej oraz marszałków województw związane z utrzymaniem wód oraz pozostałego mienia Skarbu Państwa związanego z gospodarką wodną, a także inwestycjami w gospodarce wodnej.
 
@@ -8257,7 +8309,7 @@ source: pdf
 
 9. Z upływem miesiąca od dnia zawiadomienia pracowników starostw powiatowych, o których mowa w ust. 6, o treści wykazów, o których mowa w ust. 6, pracownicy starostw powiatowych wymienieni w tych wykazach stają się z mocy prawa pracownikami Wód Polskich. Przepisy art. 23 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy stosuje się odpowiednio.
 
-10. Nie później niż z upływem miesiąca od dnia, o którym mowa w ust. 4 i 9, pracownikom, o których mowa w ust. 4 i 9, mogą zostać zaproponowane nowe warunki pracy lub płacy przez Prezesa Wód Polskich albo pełnomocnika, o którym mowa w art. 525 ust. 3, albo wojewodę, z uwzględnieniem zakresu dotychczasowych obowiązków tych pracowników oraz zakresu obowiązków, które będą realizowane na nowych stanowiskach pracy.
+10. Niepóźniej niż z upływem miesiąca od dnia, o którym mowa w ust. 4 i 9, pracownikom, o których mowa w ust. 4 i 9, mogą zostać zaproponowane nowe warunki pracy lub płacy przez Prezesa Wód Polskich albo pełnomocnika, o którym mowa w art. 525 ust. 3, albo wojewodę, z uwzględnieniem zakresu dotychczasowych obowiązków tych pracowników oraz zakresu obowiązków, które będą realizowane na nowych stanowiskach pracy.
 
 11. Propozycja nowych warunków pracy lub płacy może obejmować nawiązanie stosunku pracy na stanowisku pracy w Wodach Polskich albo na stanowisku pracy w urzędzie wojewódzkim.
 
@@ -8268,15 +8320,13 @@ source: pdf
 14. Przepisu ust. 13 nie stosuje się do:
 
 - **1)** pracowników objętych szczególną ochroną stosunku pracy przewidzianą na podstawie odrębnych przepisów;
-- **2)** pracowników sprawujących opiekę nad dzieckiem, do ukończenia przez dziecko
-
-4. roku życia.
+- **2)** pracowników sprawujących opiekę nad dzieckiem, do ukończenia przez dziecko 4. roku życia.
 
 15. W razie wypowiedzenia, o którym mowa w ust. 13, pracownikom przysługują odpowiednie świadczenia przewidziane dla pracowników, z którymi stosunek pracy rozwiązuje się z przyczyn niedotyczących pracowników.
 
 16. W okresie 24 miesięcy od dnia wejścia w życie ustawy pracownicy, których stosunek pracy został wypowiedziany na podstawie ust. 13, korzystają z pierwszeństwa w zatrudnieniu w Wodach Polskich.
 
-**Art. 543.** Podmioty stosujące przed dniem wejścia w życie ustawy programy działań mających na celu ograniczenie odpływu azotu ze źródeł rolniczych, ustanowione w aktach prawa miejscowego wydanych na podstawie art. 47 ust. 7 ustawy uchylanej w art. 573, zakończą inwestycje związane z realizacją tych programów, finansowane ze środków publicznych na zasadach określonych w ustawie z dnia 20 lutego 2015 r. o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich w ramach Programu Rozwoju Obszarów Wiejskich na lata 2014–2020, nie później niż z upływem 12 miesięcy od dnia, w którym przestałyby obowiązywać programy działań mających na celu ograniczenie odpływu azotu ze źródeł rolniczych, ustanowione w aktach prawa miejscowego wydanych na podstawie art. 47 ust. 7 ustawy uchylanej w art. 573.
+**Art. 543.** Podmioty stosujące przed dniem wejścia w życie ustawy programy działań mających na celu ograniczenie odpływu azotu ze źródeł rolniczych, ustanowione w aktach prawa miejscowego wydanych na podstawie art. 47 ust. 7 ustawy uchylanej w art. 573, zakończą inwestycje związane z realizacją tych programów, finansowane ze środków publicznych na zasadach określonych w ustawie z dnia 20 lutego 2015 r. o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich w ramach Programu Rozwoju Obszarów Wiejskich na lata 2014–2020, niepóźniej niż z upływem 12 miesięcy od dnia, w którym przestałyby obowiązywać programy działań mających na celu ograniczenie odpływu azotu ze źródeł rolniczych, ustanowione w aktach prawa miejscowego wydanych na podstawie art. 47 ust. 7 ustawy uchylanej w art. 573.
 
 **Art. 544.**
 
@@ -8300,8 +8350,7 @@ source: pdf
 
 3. Do spraw wszczętych i niezakończonych przed dniem wejścia w życie niniejszej ustawy dotyczących pozwoleń na budowę, zgłoszeń, o których mowa w art. 30 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2017 r. poz. 1332 i 1529), a także decyzji wydawanych na podstawie:
 
-- **1)** ustawy z dnia 10 kwietnia 2003 r. o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie dróg publicznych (Dz. U. z 2017 r. poz. 1496 i
-- **1566)** ,
+- **1)** ustawy z dnia 10 kwietnia 2003 r. o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie dróg publicznych (Dz. U. z 2017 r. poz. 1496 i 1566),
 - **2)** ustawy z dnia 11 sierpnia 2001 r. o szczególnych zasadach odbudowy, remontów i rozbiórek obiektów budowlanych zniszczonych lub uszkodzonych w wyniku działania żywiołu (Dz. U. z 2016 r. poz. 1067 oraz z 2017 r. poz. 1566),
 - **3)** ustawy z dnia 12 lutego 2009 r. o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie lotnisk użytku publicznego (Dz. U. z 2017 r. poz. 1122 i 1566),
 - **4)** ustawy z dnia 16 września 2011 r. o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi (Dz. U. z 2016 r. poz. 825 oraz z 2017 r. poz. 1566),
@@ -8324,7 +8373,7 @@ source: pdf
 
 3c. W sprawach administracyjnych kar pieniężnych, o których mowa w art. 298 ust. 1 pkt 2 i 3 ustawy zmienianej w art. 493 , w brzmieniu obowiązującym przed dniem wejścia w życie niniejszej ustawy, których termin płatności został odroczony przed dniem wejścia w życie niniejszej ustawy, stosuje się przepisy dotychczasowe.
 
-3d. W terminie nie dłuższym niż 36 miesięcy od dnia wejścia w życie niniejszej ustawy wojewódzki inspektor ochrony środowiska wymierza, na podstawie przepisów dotychczasowych, administracyjne kary pieniężne, o których mowa w art. 298 ust. 1 pkt 2 i 3 ustawy zmienianej w art. 493 , w brzmieniu obowiązującym przed dniem wejścia w życie niniejszej ustawy, za przekroczenie określonych w pozwoleniach wodnoprawnych oraz pozwoleniach zintegrowanych warunków, dotyczących ilości pobranej wody oraz ilości ścieków, ich stanu, składu, minimalnej procentowej redukcji stężeń substancji w ściekach oraz masy substancji w odprowadzanych ściekach przypadającej na jednostkę masy wykorzystanego surowca, materiału, paliwa lub wytworzonego produktu, które wystąpiło do dnia 31 grudnia 2017 r.
+3d. W terminie niedłuższym niż 36 miesięcy od dnia wejścia w życie niniejszej ustawy wojewódzki inspektor ochrony środowiska wymierza, na podstawie przepisów dotychczasowych, administracyjne kary pieniężne, o których mowa w art. 298 ust. 1 pkt 2 i 3 ustawy zmienianej w art. 493 , w brzmieniu obowiązującym przed dniem wejścia w życie niniejszej ustawy, za przekroczenie określonych w pozwoleniach wodnoprawnych oraz pozwoleniach zintegrowanych warunków, dotyczących ilości pobranej wody oraz ilości ścieków, ich stanu, składu, minimalnej procentowej redukcji stężeń substancji w ściekach oraz masy substancji w odprowadzanych ściekach przypadającej na jednostkę masy wykorzystanego surowca, materiału, paliwa lub wytworzonego produktu, które wystąpiło do dnia 31 grudnia 2017 r.
 
 4. Do spraw wszczętych i niezakończonych przed dniem wejścia w życie ustawy, niewymienionych w ust. 1–3d, stosuje się przepisy dotychczasowe, z tym że organem wyższego stopnia w rozumieniu przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego jest Prezes Wód Polskich, jeżeli przed dniem wejścia w życie ustawy organem wyższego stopnia w rozumieniu przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego był w tych sprawach Prezes Krajowego Zarządu Gospodarki Wodnej albo dyrektor regionalnego zarządu gospodarki wodnej.
 
@@ -8371,23 +8420,19 @@ source: pdf
 
 **Art. 551.**
 
-1. W terminie nie dłuższym niż 6 miesięcy od dnia wejścia w życie ustawy organ, o którym mowa w art. 135 ust. 1 pkt 1, ustanowi strefy ochronne obejmujące wyłącznie teren ochrony bezpośredniej dla ujęć wody, dla których dotychczas nie ustanowiono takich stref ochronnych.
+1. W terminie niedłuższym niż 6 miesięcy od dnia wejścia w życie ustawy organ, o którym mowa w art. 135 ust. 1 pkt 1, ustanowi strefy ochronne obejmujące wyłącznie teren ochrony bezpośredniej dla ujęć wody, dla których dotychczas nie ustanowiono takich stref ochronnych.
 
 2. Właściciele ujęć wody, dla których nie ustanowiono strefy ochronnej obejmującej teren ochrony pośredniej na podstawie art. 58 ust. 1 ustawy uchylanej w art. 573, w terminie 5 lat od dnia wejścia w życie ustawy przeprowadzą analizę ryzyka, o której mowa w art. 133 ust. 3, i złożą wnioski o ustanowienie stref ochronnych obejmujących teren ochrony bezpośredniej oraz teren ochrony pośredniej, jeżeli jest to uzasadnione wynikami tej analizy.
 
 3. Przepisy art. 133 ust. 2 pkt 2, art. 134 ust. 2, art. 135 ust. 1 pkt 2, art. 137 oraz art. 138 stosuje się odpowiednio.
 
-**Art. 552.**
-
-1. Wymóg stosowania urządzeń pomiarowych umożliwiających pomiar ilości pobranej wody oraz ilości ścieków wprowadzonych do wód lub do ziemi, o którym mowa w art. 36, stosuje się od dnia 31 grudnia 2026 r.
-
-2. Ustalenie wysokości opłaty za usługi wodne w okresie od dnia wejścia w życie ustawy do dnia 31 grudnia 2026 r. następuje na podstawie:
+**Art. 552.** [1. Wymóg stosowania urządzeń pomiarowych umożliwiających pomiar ilości pobranej wody oraz ilości ścieków wprowadzonych do wód lub do ziemi, o którym mowa w art. 36, stosuje się od dnia 31 grudnia 2026 r.] <1. Wymóg stosowania urządzeń pomiarowych umożliwiających pomiar ilości pobranej wody oraz ilości ścieków wprowadzonych do wód lub do ziemi, o którym mowa w art. 36, stosuje się od dnia 1 stycznia 2030 r.> 2. [Ustalenie wysokości opłaty za usługi wodne w okresie od dnia wejścia w życie ustawy do dnia 31 grudnia 2026 r. następuje na podstawie:] <Ustalenie wysokości opłaty za usługi wodne w okresie od dnia wejścia w życie ustawy do dnia 31 grudnia 2029 r. następuje na podstawie:>
 
 - **1)** określonego w pozwoleniu wodnoprawnym albo w pozwoleniu zintegrowanym celu i zakresu korzystania z wód;
 - **2)** pomiarów dokonywanych przez organy administracji w ramach kontroli gospodarowania wodami lub ustaleń z przeglądów pozwoleń wodnoprawnych;
 - **3)** pomiarów dokonywanych przez organy administracji w ramach kontroli pozwoleń zintegrowanych.
 
-2a. Ustalenie wysokości opłaty za usługi wodne w okresie do dnia 31 grudnia 2026 r. następuje również na podstawie:
+2a. [Ustalenie wysokości opłaty za usługi wodne w okresie do dnia 31 grudnia 2026 r. następuje również na podstawie:] <Ustalenie wysokości opłaty za usługi wodne w okresie do dnia 31 grudnia 2029 r. następuje również na podstawie:>
 
 - **1)** odczytów z przyrządów pomiarowych dokonywanych w ramach kontroli gospodarowania wodami albo
 - **2)** oświadczeń podmiotów obowiązanych do ponoszenia opłat za usługi wodne, za poszczególne kwartały.
@@ -8395,10 +8440,7 @@ source: pdf
 2b. Podmioty obowiązane do ponoszenia opłat za usługi wodne są obowiązane składać oświadczenia, o których mowa w ust. 2a pkt 2, zgodnie z wzorami zamieszczonymi w Biuletynie Informacji Publicznej na stronie podmiotowej Wód Polskich:
 
 - **1)** Wodom Polskim w celu ustalenia wysokości opłat, o których mowa w art. 272 ust. 1–7 i 9 oraz art. 275 ust. 8 pkt 6,
-- **2)** wójtowi, burmistrzowi lub prezydentowi miasta, w celu ustalenia wysokości opłaty, o której mowa w art. 272 ust. 8 – w terminie 30 dni od dnia, w którym upływa dzień przypadający na koniec każdego kwartału, z tym że oświadczenia za IV kwartał 2026 r. podmioty korzystające z usług wodnych składają w terminie do 14 stycznia 2027 r.
-
-2c. Oświadczenia, o których mowa w ust. 2a pkt 2, zawierają:
-
+- **2)** wójtowi, burmistrzowi lub prezydentowi miasta, w celu ustalenia wysokości opłaty, o której mowa w art. 272 ust. 8 [– w terminie 30 dni od dnia, w którym upływa dzień przypadający na koniec każdego kwartału, z tym że oświadczenia za IV kwartał 2026 r. podmioty korzystające z usług wodnych składają w terminie do 14 stycznia 2027 r.] <– w terminie 30 dni od dnia, w którym upływa dzień przypadający na koniec każdego kwartału, z tym że oświadczenia za IV kwartał 2029 r. podmioty korzystające z usług wodnych składają w terminie do dnia 14 stycznia 2030 r.> 2c. Oświadczenia, o których mowa w ust. 2a pkt 2, zawierają:
 - **1)** oznaczenie podmiotu składającego oświadczenie, określające:
     - **a)** nazwę,
     - **b)** REGON,
@@ -8461,11 +8503,9 @@ source: pdf
 
 5. Przepisy art. 272 ust. 10 i 17–21 oraz art. 273 stosuje się odpowiednio.
 
-6. (uchylony)
+6. (uchylony) [7. Do dnia 31 grudnia 2026 r. Wody Polskie wyposażą w przyrządy pomiarowe podmioty obowiązane do ponoszenia opłaty za usługi wodne, o której mowa w art. 268 ust. 1.] <7. Do dnia 31 grudnia 2029 r. Wody Polskie wyposażą w przyrządy pomiarowe podmioty obowiązane do ponoszenia opłaty za usługi wodne, o której mowa w art. 268 ust. 1.>
 
-7. Do dnia 31 grudnia 2026 r. Wody Polskie wyposażą w przyrządy pomiarowe podmioty obowiązane do ponoszenia opłaty za usługi wodne, o której mowa w art. 268 ust. 1.
-
-**Art. 552a.** W przypadku gdy pozwolenie wodnoprawne albo pozwolenie zintegrowane nie określa zakresu korzystania z wód w m /s, ustalenia wysokości opłaty stałej za usługi wodne, o których mowa w art. 271 ust. 2–5, dokonuje się z uwzględnieniem wyrażonych w m na godzinę maksymalnych ilości możliwych do:
+**Art. 552a.** [W przypadku gdy pozwolenie wodnoprawne albo pozwolenie zintegrowane nie określa zakresu korzystania z wód w m /s, ustalenia wysokości opłaty stałej za usługi wodne, o których mowa w art. 271 ust. 2–5, dokonuje się z uwzględnieniem wyrażonych w m na godzinę maksymalnych ilości możliwych do:] <W przypadku gdy pozwolenie wodnoprawne albo pozwolenie zintegrowane nie określa zakresu korzystania z wód w m /s, ustalenia wysokości opłaty stałej za usługi wodne, o których mowa w art. 271 ust. 2–4a i 5, dokonuje się z uwzględnieniem wyrażonych w m na godzinę maksymalnych ilości możliwych do:>
 
 - **1)** pobrania wód podziemnych albo powierzchniowych,
 - **2)** odprowadzania do wód – wód opadowych lub roztopowych ujętych w otwarte lub zamknięte systemy kanalizacji deszczowej służące do odprowadzania opadów atmosferycznych albo systemy kanalizacji zbiorczej w granicach administracyjnych miast,
@@ -8554,9 +8594,9 @@ source: pdf
 
 1. Dotychczasowe akty prawa miejscowego wydane na podstawie art. 58 ust. 1, art. 60, art. 61u ust. 1, art. 88t ust. 1 oraz art. 114b ust. 5 ustawy uchylanej w art. 573 zachowują moc do dnia wejścia w życie aktów prawa miejscowego wydanych na podstawie art. 31 ust. 5, art. 135 ust. 1 pkt 2 i ust. 2, art. 141 ust. 1 i 4, art. 162 ust. 1 oraz art. 327 ust. 4 niniejszej ustawy i mogą być zmieniane.
 
-2. Dotychczasowe akty prawa miejscowego wydane na podstawie art. 43 ust. 2a ustawy uchylanej w art. 573 zachowują moc nie dłużej niż do dnia 31 grudnia 2020 r. i mogą być zmieniane.
+2. Dotychczasowe akty prawa miejscowego wydane na podstawie art. 43 ust. 2a ustawy uchylanej w art. 573 zachowują moc niedłużej niż do dnia 31 grudnia 2020 r. i mogą być zmieniane.
 
-3. Dotychczasowe akty prawa miejscowego wydane na podstawie art. 120 ust. 1 ustawy uchylanej w art. 573 zachowują moc nie dłużej niż do dnia 22 grudnia 2021 r. i mogą być zmieniane.
+3. Dotychczasowe akty prawa miejscowego wydane na podstawie art. 120 ust. 1 ustawy uchylanej w art. 573 zachowują moc niedłużej niż do dnia 22 grudnia 2021 r. i mogą być zmieniane.
 
 4. Dotychczasowe akty prawa miejscowego wydane na podstawie art. 15 ust. 1 ustawy zmienianej w art. 481 zachowują moc do dnia wejścia w życie aktów prawa miejscowego wydanych na podstawie art. 15 ust. 1 ustawy zmienianej w art. 481 w brzmieniu nadanym niniejszą ustawą i mogą być zmieniane.
 
@@ -8564,17 +8604,17 @@ source: pdf
 
 **Art. 566.**
 
-1. Przepisy wykonawcze wydane na podstawie art. 34g, art. 38a ust. 1, 3 i 7, art. 38l ust. 2, art. 45 ust. 1 pkt 1, 3 i 4, art. 45 ust. 2, art. 45a ust. 1, art. 50 ust. 1 i 3, art. 57 ust. 2, art. 64 ust. 2d, art. 66 ust. 1, art. 66a ust. 4, art. 78 ust. 3, art. 88j ust. 1, art. 88n ust. 3c, art. 95 ust. 3, art. 111 ust. 2, art. 121, art. 132 ust. 10 oraz art. 155b ust. 1 ustawy uchylanej w art. 573 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 48 ust. 1, art. 49, art. 51 ust. 4, art. 53 ust. 1 i 4, art. 74 ust. 1, art. 99 ust. 1 i 2, art. 100 ust. 1, art. 114, art. 126, art. 174 ust. 1, art. 178 ust. 2, art. 189 ust. 9, art. 193 ust. 3, art. 194 ust. 7, art. 210 ust. 1, art. 251 ust. 6, art. 322 ust. 1, art. 350 ust. 1, art. 387 ust. 3 oraz art. 413 niniejszej ustawy, jednak nie dłużej niż przez 18 miesięcy od dnia wejścia w życie niniejszej ustawy, i mogą być zmieniane.
+1. Przepisy wykonawcze wydane na podstawie art. 34g, art. 38a ust. 1, 3 i 7, art. 38l ust. 2, art. 45 ust. 1 pkt 1, 3 i 4, art. 45 ust. 2, art. 45a ust. 1, art. 50 ust. 1 i 3, art. 57 ust. 2, art. 64 ust. 2d, art. 66 ust. 1, art. 66a ust. 4, art. 78 ust. 3, art. 88j ust. 1, art. 88n ust. 3c, art. 95 ust. 3, art. 111 ust. 2, art. 121, art. 132 ust. 10 oraz art. 155b ust. 1 ustawy uchylanej w art. 573 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 48 ust. 1, art. 49, art. 51 ust. 4, art. 53 ust. 1 i 4, art. 74 ust. 1, art. 99 ust. 1 i 2, art. 100 ust. 1, art. 114, art. 126, art. 174 ust. 1, art. 178 ust. 2, art. 189 ust. 9, art. 193 ust. 3, art. 194 ust. 7, art. 210 ust. 1, art. 251 ust. 6, art. 322 ust. 1, art. 350 ust. 1, art. 387 ust. 3 oraz art. 413 niniejszej ustawy, jednak niedłużej niż przez 18 miesięcy od dnia wejścia w życie niniejszej ustawy, i mogą być zmieniane.
 
 2. Przepisy wykonawcze wydane na podstawie art. 88h ust. 13 ustawy uchylanej w art. 573 zachowują moc do dnia 22 marca 2023 r. i mogą być zmieniane.
 
-2a. Przepisy wykonawcze wydane na podstawie art. 114 ust. 5 ustawy uchylanej w art. 573 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 321, jednak nie dłużej niż do dnia 22 marca 2023 r., i mogą być zmieniane.
+2a. Przepisy wykonawcze wydane na podstawie art. 114 ust. 5 ustawy uchylanej w art. 573 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 321, jednak niedłużej niż do dnia 22 marca 2023 r., i mogą być zmieniane.
 
 3. Przepisy wykonawcze wydane na podstawie art. 61l ust. 8, art. 61o ust. 8 oraz art. 61s ust. 11 ustawy uchylanej w art. 573 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 154 ust. 8, art. 157 ust. 8 oraz art. 161 ust. 11.
 
-4. Przepisy wykonawcze wydane na podstawie art. 13 ust. 9 ustawy uchylanej w art. 573 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 6d ust. 26 ustawy zmienianej w art. 481 w brzmieniu nadanym niniejszą ustawą, jednak nie dłużej niż przez 18 miesięcy od dnia wejścia w życie niniejszej ustawy, i mogą być zmieniane.
+4. Przepisy wykonawcze wydane na podstawie art. 13 ust. 9 ustawy uchylanej w art. 573 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 6d ust. 26 ustawy zmienianej w art. 481 w brzmieniu nadanym niniejszą ustawą, jednak niedłużej niż przez 18 miesięcy od dnia wejścia w życie niniejszej ustawy, i mogą być zmieniane.
 
-5. Przepisy wykonawcze wydane na podstawie art. 286 ust. 3 ustawy zmienianej w art. 493 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 286 ust. 3 ustawy zmienianej w art. 493 w brzmieniu nadanym niniejszą ustawą, jednak nie dłużej niż przez 18 miesięcy od dnia wejścia w życie niniejszej ustawy, i mogą być zmieniane.
+5. Przepisy wykonawcze wydane na podstawie art. 286 ust. 3 ustawy zmienianej w art. 493 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 286 ust. 3 ustawy zmienianej w art. 493 w brzmieniu nadanym niniejszą ustawą, jednak niedłużej niż przez 18 miesięcy od dnia wejścia w życie niniejszej ustawy, i mogą być zmieniane.
 
 **Art. 567.** Minister właściwy do spraw gospodarki wodnej opracuje projekt programu działań, o którym mowa w art. 104 ust. 1, w terminie 3 miesięcy od dnia ogłoszenia ustawy.
 
@@ -8609,7 +8649,7 @@ source: pdf
 
 **Art. 569a.**
 
-1. Maksymalny limit wydatków z budżetu państwa, będących skutkiem finansowym wejścia w życie ustawy z dnia 9 maja 2025 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi oraz niektórych innych ustaw (Dz. U. poz. 680), przeznaczonych na nabycie nieruchomości przez Wody Polskie, o którym mowa w art. 258a, wynosi 850 000 000 zł, w tym w roku:
+1. Maksymalny limit wydatków z budżetu państwa, będących skutkiem finansowym wejścia w życie ustawy z dnia 9 maja 2025 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi oraz niektórych innych ustaw (Dz. U. poz. 680 oraz z 2026 r. poz. 445), przeznaczonych na nabycie nieruchomości przez Wody Polskie, o którym mowa w art. 258a, wynosi 850 000 000 zł, w tym w roku:
 
 - **1)** 2025 – 0 zł;
 - **2)** 2026 – 100 000 000 zł, w tym 50 000 000 zł przeznaczonych na nabycie nieruchomości przez Wody Polskie, w szczególnie uzasadnionych przypadkach, o których mowa w art. 258a ust. 2 pkt 2;
@@ -8653,8 +8693,7 @@ source: pdf
 
 - **1)** art. 102–112, art. 494, art. 502, art. 506, art. 515, art. 525 ust. 3–6 oraz 8 i 9, art. 539 ust. 3–5 i 7, art. 540 ust. 1–4, 6 i 7, art. 541, art. 542, art. 544 ust. 1, art. 554 oraz art. 570, które wchodzą w życie z dniem następującym po dniu ogłoszenia ;
 - **2)** art. 532 ust. 5 i 6, które wchodzą w życie z dniem 31 grudnia 2017 r.;
-- **3)** art. 524, który wchodzi w życie z dniem 1 stycznia 2019 r.;
-- **4)** (uchylony)
-- **5)** art. 36 ust. 1–3 oraz 6 i 7 oraz art. 303 ust. 1 i 4, które wchodzą w życie z dniem 1 stycznia 2027 r.
+- **3)** art. 524, który wchodzi w życie z dniem 1 stycznia 2019 r.; 4) (uchylony) [5) art. 36 ust. 1–3 oraz 6 i 7 oraz art. 303 ust. 1 i 4, które wchodzą w życie z dniem 1 stycznia 2027 r.]
+- **5)** art. 36 ust. 1–3 oraz 6 i 7 oraz art. 303 ust. 1 i 4, które wchodzą w życie z dniem 1 stycznia 2030 r.
 
 

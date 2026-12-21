@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 28 października 2002 r. o odpowiedzialności podmiotów zbiorowych za czyny zabronione pod groźbą kary.*
 
 Łącznie: **43** orzeczeń
-(pominięto 12 orzeczeń sądów rejonowych)
+(pominięto 14 orzeczeń sądów rejonowych)
 
 ## art. 1 (2)
 

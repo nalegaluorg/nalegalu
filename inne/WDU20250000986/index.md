@@ -27,17 +27,13 @@ source: pdf
 
 w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Sprawiedliwości w sprawie nadania statutu Krajowej Szkole Sądownictwa i Prokuratury
 1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Ministra Sprawiedliwości z dnia 19 sierpnia 2015 r. w sprawie nadania statutu Krajowej Szkole Sądownictwa i Prokuratury (Dz. U. z 2018 r. poz. 1129), z uwzględnieniem zmiany wprowadzonej rozporządzeniem Ministra Sprawiedliwości z dnia 5 kwietnia 2024 r. zmieniającym rozporządzenie w sprawie nadania statutu Krajowej Szkole Sądownictwa i Prokuratury (Dz. U. poz. 541).
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 rozporządzenia Ministra Sprawiedliwości z dnia 5 kwietnia 2024 r. zmieniającego rozporządzenie w sprawie nadania statutu Krajowej Szkole Sądownictwa i Prokuratury (Dz. U. poz. 541), który stanowi: „ § 2. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.”. Minister Sprawiedliwości: A. Bodnar
-ROZPORZĄDZENIE MINISTRA SPRAWIEDLIWOŚCI z dnia 19 sierpnia 2015 r.
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 rozporządzenia Ministra Sprawiedliwości z dnia 5 kwietnia 2024 r. zmieniającego rozporządzenie w sprawie nadania statutu Krajowej Szkole Sądownictwa i Prokuratury (Dz. U. poz. 541), który stanowi: „§ 2. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.”.
+Minister Sprawiedliwości: A. Bodnar ROZPORZĄDZENIE MINISTRA SPRAWIEDLIWOŚCI z dnia 19 sierpnia 2015 r.
 w sprawie nadania statutu Krajowej Szkole Sądownictwa i Prokuratury Na podstawie art. 3 ustawy z dnia 23 stycznia 2009 r. o Krajowej Szkole Sądownictwa i Prokuratury (Dz. U. z 2022 r.
 poz. 217 i 2695) zarządza się, co następuje:
-
-**§ 1.** Krajowej Szkole Sądownictwa i Prokuratury nadaje się statut, stanowiący załącznik do rozporządzenia.
-
-**§ 2.** Rozporządzenie wchodzi w życie z dniem 21 sierpnia 2015 r. STATUT KRAJOWEJ SZKOŁY SĄDOWNICTWA I PROKURATURY
-
-## Załącznik
-
+§ 1. Krajowej Szkole Sądownictwa i Prokuratury nadaje się statut, stanowiący załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 21 sierpnia 2015 r.
+STATUT KRAJOWEJ SZKOŁY SĄDOWNICTWA I PROKURATURY
 § 1. Krajowa Szkoła Sądownictwa i Prokuratury, zwana dalej „Krajową Szkołą”, działa na podstawie ustawy z dnia 23 stycznia 2009 r. o Krajowej Szkole Sądownictwa i Prokuratury (Dz. U. z 2022 r. poz. 217 i 2695) oraz niniejszego statutu.
 § 2. Krajową Szkołą kieruje Dyrektor Krajowej Szkoły przy pomocy zastępców.
 § 3. W skład Krajowej Szkoły wchodzą:

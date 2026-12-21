@@ -24,9 +24,10 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2011-01-05 |
 | Data wydania | 2011-01-31 |
-| Ostatnia zmiana | 2026-07-03 |
+| Ostatnia zmiana | 2026-11-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20110210112) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2011/112/text.pdf) |
 
+Ważność wyborów
 Wybory uzupełniające i przedterminowe
 
 ### DZIAŁ I Przepisy wstępne
@@ -55,10 +56,10 @@ Wybory uzupełniające i przedterminowe
 - **4)** radzie gminy – należy przez to rozumieć także radę miasta na prawach powiatu;
 - **5)** radzie – należy przez to rozumieć także sejmik województwa;
 - **6)** wójcie – należy przez to rozumieć także burmistrza i prezydenta miasta;
-- **7)** zakładzie leczniczym – należy przez to rozumieć zakład leczniczy, w którym podmiot leczniczy wykonuje działalność leczniczą w rodzaju świadczenia szpitalne lub stacjonarne i całodobowe świadczenia zdrowotne inne niż świadczenia szpitalne, w rozumieniu przepisów ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2024 r. poz. 799 i 1897 oraz z 2025 r. poz. 129);
-- **8)** domu pomocy społecznej – należy przez to rozumieć także placówkę zapewniającą całodobową opiekę osobom niepełnosprawnym, przewlekle chorym lub osobom w podeszłym wieku, o której mowa w ustawie z dnia 12 marca 2004 r. o pomocy społecznej (Dz. U. z 2024 r. poz. 1283 i 1572);
+- **7)** zakładzie leczniczym – należy przez to rozumieć zakład leczniczy, w którym podmiot leczniczy wykonuje działalność leczniczą w rodzaju świadczenia szpitalne lub stacjonarne i całodobowe świadczenia zdrowotne inne niż świadczenia szpitalne, w rozumieniu przepisów ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2026 r. poz. 156 i 972);
+- **8)** domu pomocy społecznej – należy przez to rozumieć także placówkę zapewniającą całodobową opiekę osobom niepełnosprawnym, przewlekle chorym lub osobom w podeszłym wieku, o której mowa w ustawie z dnia 12 marca 2004 r. o pomocy społecznej (Dz. U. z 2026 r. poz. 639, 974 i 986);
 - **9)** stałym zamieszkaniu – należy przez to rozumieć zamieszkanie w określonej miejscowości pod oznaczonym adresem z zamiarem stałego pobytu;
-- **10)** numerze ewidencyjnym PESEL – należy przez to rozumieć numer PESEL nadawany w trybie ustawy z dnia 24 września 2010 r. o ewidencji ludności (Dz. U. z 2024 r. poz. 736 i 854);
+- **10)** numerze ewidencyjnym PESEL – należy przez to rozumieć numer PESEL nadawany w trybie ustawy z dnia 24 września 2010 r. o ewidencji ludności (Dz. U. z 2026 r. poz. 384);
 - **11)** wyborcy niepełnosprawnym – należy przez to rozumieć wyborcę o ograniczonej sprawności fizycznej, psychicznej, umysłowej lub w zakresie zmysłów, która utrudnia mu wzięcie udziału w wyborach;
 - **12)** znaku „x” – rozumie się przez to co najmniej dwie linie, które przecinają się w obrębie kratki;
 - **13)** (uchylony)
@@ -80,7 +81,7 @@ Wybory uzupełniające i przedterminowe
 
 § 1. W przypadku niedokonania zawiadomienia o utworzeniu komitetu wyborczego w wyborach albo niedokonania zgłoszenia listy kandydatów lub kandydata w wyborach pełnomocnik wyborczy komitetu wyborczego dokonuje protokolarnego zniszczenia kart wykazu podpisów obywateli popierających utworzenie komitetu wyborczego albo zgłoszenie listy kandydatów lub kandydata.
 
-§ 2. Zniszczenie kart, o których mowa w § 1, powinno nastąpić nie później niż w ciągu 3 dni po upływie terminu na dokonanie zawiadomienia o utworzeniu komitetu wyborczego albo zgłoszenia listy kandydatów lub kandydata.
+§ 2. Zniszczenie kart, o których mowa w § 1, powinno nastąpić niepóźniej niż w ciągu 3 dni po upływie terminu na dokonanie zawiadomienia o utworzeniu komitetu wyborczego albo zgłoszenia listy kandydatów lub kandydata.
 
 § 3. Z czynności, o której mowa w § 1, sporządzany jest protokół potwierdzający zniszczenie, który pełnomocnik wyborczy niezwłocznie przekazuje organowi wyborczemu właściwemu do przyjęcia zawiadomienia o utworzeniu komitetu wyborczego albo komisji właściwej do przyjęcia zgłoszenia listy kandydatów lub kandydata.
 
@@ -126,7 +127,7 @@ Wybory uzupełniające i przedterminowe
 § 2. Nie ma prawa wybieralności w wyborach osoba:
 
 - **1)** skazana prawomocnym wyrokiem na karę pozbawienia wolności za przestępstwo umyślne ścigane z oskarżenia publicznego lub umyślne przestępstwo skarbowe, z tym że w przypadku wyborów, o których mowa w § 1 pkt 6, skazana prawomocnym wyrokiem sądu za umyślne przestępstwo ścigane z oskarżenia publicznego lub umyślne przestępstwo skarbowe;
-- **2)** wobec której wydano prawomocne orzeczenie sądu stwierdzające utratę prawa wybieralności, o którym mowa w art. 21a ust. 2a ustawy z dnia 18 października 2006 r. o ujawnianiu informacji o dokumentach organów bezpieczeństwa państwa z lat 1944–1990 oraz treści tych dokumentów (Dz. U. z 2024 r. poz. 1632, 1897 i 1940).
+- **2)** wobec której wydano prawomocne orzeczenie sądu stwierdzające utratę prawa wybieralności, o którym mowa w art. 21a ust. 2a ustawy z dnia 18 października 2006 r. o ujawnianiu informacji o dokumentach organów bezpieczeństwa państwa z lat 1944–1990 oraz treści tych dokumentów (Dz. U. z 2025 r. poz. 1519).
 
 § 3. Prawa wybieralności nie ma obywatel Unii Europejskiej niebędący obywatelem polskim oraz obywatel Zjednoczonego Królestwa Wielkiej Brytanii i Irlandii Północnej, pozbawiony prawa wybieralności odpowiednio w państwie członkowskim Unii Europejskiej, którego jest obywatelem, albo w Zjednoczonym Królestwie Wielkiej Brytanii i Irlandii Północnej.
 
@@ -160,11 +161,11 @@ Wybory uzupełniające i przedterminowe
 
 § 10. Utworzenie odrębnych obwodów głosowania następuje najpóźniej w 34 dniu przed dniem wyborów.
 
-§ 11. Komisarz wyborczy, tworząc obwody głosowania, ustala ich numery, granice oraz siedziby obwodowych komisji wyborczych. Granice obwodów głosowania ustala się z uwzględnieniem krajowego rejestru urzędowego podziału terytorialnego kraju, o którym mowa w art. 47 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2024 r. poz. 1799).
+§ 11. Komisarz wyborczy, tworząc obwody głosowania, ustala ich numery, granice oraz siedziby obwodowych komisji wyborczych. Granice obwodów głosowania ustala się z uwzględnieniem krajowego rejestru urzędowego podziału terytorialnego kraju, o którym mowa w art. 47 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2026 r. poz. 851).
 
 § 12. Postanowienie komisarza wyborczego o utworzeniu obwodów głosowania ogłasza się w wojewódzkim dzienniku urzędowym oraz podaje do publicznej wiadomości w sposób zwyczajowo przyjęty. Po jednym egzemplarzu postanowienia przekazuje się niezwłocznie wojewodzie i Państwowej Komisji Wyborczej.
 
-§ 13. Na postanowienia komisarza wyborczego, o których mowa w § 2, 4 i 9, wyborcom w liczbie co najmniej 15 przysługuje prawo wniesienia skargi do Naczelnego Sądu Administracyjnego, w terminie 3 dni od daty podania ich do publicznej wiadomości. Skargę wnosi się za pośrednictwem komisarza wyborczego. Komisarz wyborczy w terminie 2 dni przekazuje skargę Naczelnemu Sądowi Administracyjnemu wraz z kompletnymi i uporządkowanymi aktami sprawy i odpowiedzią na skargę oraz informacją o posiadaniu praw wyborczych przez wnoszących skargę, w postaci papierowej lub elektronicznej. Naczelny Sąd Administracyjny rozpoznaje sprawę na posiedzeniu niejawnym w składzie trzech sędziów nie później niż w ciągu 5 dni od dnia jej wpływu i wydaje orzeczenie, doręczając je niezwłocznie wnoszącym skargę oraz komisarzowi wyborczemu. Od orzeczenia Naczelnego Sądu Administracyjnego nie przysługuje środek prawny. Przepis art. 420 § 3 stosuje się.
+§ 13. Na postanowienia komisarza wyborczego, o których mowa w § 2, 4 i 9, wyborcom w liczbie co najmniej 15 przysługuje prawo wniesienia skargi do Naczelnego Sądu Administracyjnego, w terminie 3 dni od daty podania ich do publicznej wiadomości. Skargę wnosi się za pośrednictwem komisarza wyborczego. Komisarz wyborczy w terminie 2 dni przekazuje skargę Naczelnemu Sądowi Administracyjnemu wraz z kompletnymi i uporządkowanymi aktami sprawy i odpowiedzią na skargę oraz informacją o posiadaniu praw wyborczych przez wnoszących skargę, w postaci papierowej lub elektronicznej. Naczelny Sąd Administracyjny rozpoznaje sprawę na posiedzeniu niejawnym w składzie trzech sędziów niepóźniej niż w ciągu 5 dni od dnia jej wpływu i wydaje orzeczenie, doręczając je niezwłocznie wnoszącym skargę oraz komisarzowi wyborczemu. Od orzeczenia Naczelnego Sądu Administracyjnego nie przysługuje środek prawny. Przepis art. 420 § 3 stosuje się.
 
 § 14. (uchylony)
 
@@ -182,7 +183,7 @@ Wybory uzupełniające i przedterminowe
 
 § 2. Zmian w podziale na stałe obwody głosowania dokonuje się najpóźniej w 45 dniu przed dniem wyborów.
 
-§ 3. Do zmian w podziale na stałe obwody głosowania przepisy art. 12 § 11–15 stosuje się odpowiednio.
+§ 3. Do zmian w podziale na stałe obwody głosowania przepisy art. 12 § 11– 15 stosuje się odpowiednio.
 
 **Art. 13a.**
 
@@ -192,9 +193,9 @@ Wybory uzupełniające i przedterminowe
 
 § 2a. Jeżeli po terminie, o którym mowa w § 2, wskutek nadzwyczajnych wydarzeń głosowanie w ustalonej przez komisarza wyborczego siedzibie obwodowej komisji wyborczej byłoby niemożliwe, może on zarządzić, na czas określonych wyborów, zmianę siedziby obwodowej komisji wyborczej.
 
-§ 3. Do zmian siedzib obwodowych komisji wyborczych przepisy art. 12 § 11– 13 i 15 stosuje się odpowiednio, przy czym w przypadku, o którym mowa w § 2a, nie stosuje się przepisu art. 12 § 13.
+§ 3. Do zmian siedzib obwodowych komisji wyborczych przepisy art. 12 § 11–13 i 15 stosuje się odpowiednio, przy czym w przypadku, o którym mowa w § 2a, nie stosuje się przepisu art. 12 § 13.
 
-§ 4. Propozycje zmian siedzib obwodowych komisji wyborczych, w tym siedzib znajdujących się w lokalach, o których mowa w art. 16 § 1 pkt 3, zainteresowani mogą przedkładać komisarzowi wyborczemu na piśmie na co najmniej 55 dni przed dniem wyborów. Przedłożone propozycje zmian siedzib obwodowych komisji wyborczych komisarz wyborczy niezwłocznie umieszcza w Biuletynie Informacji Publicznej, o którym mowa w ustawie z dnia 6 września 2001 r. o dostępie do informacji publicznej (Dz. U. z 2022 r. poz. 902).
+§ 4. Propozycje zmian siedzib obwodowych komisji wyborczych, w tym siedzib znajdujących się w lokalach, o których mowa w art. 16 § 1 pkt 3, zainteresowani mogą przedkładać komisarzowi wyborczemu na piśmie na co najmniej 55 dni przed dniem wyborów. Przedłożone propozycje zmian siedzib obwodowych komisji wyborczych komisarz wyborczy niezwłocznie umieszcza w Biuletynie Informacji Publicznej, o którym mowa w ustawie z dnia 6 września 2001 r. o dostępie do informacji publicznej (Dz. U. z 2022 r. poz. 902 oraz z 2025 r. poz. 1844).
 
 **Art. 13b.** Jeżeli w lokalu, w którym w ostatnich wyborach do Sejmu i do Senatu, wyborach Prezydenta Rzeczypospolitej, wyborach do Parlamentu Europejskiego w Rzeczypospolitej Polskiej albo wyborach do organów jednostek samorządu terytorialnego przeprowadzanych w związku z zakończeniem kadencji rad przeprowadzano głosowanie, w dniu wyborów nie przeprowadza się głosowania lub ma w nim siedzibę obwodowa komisja wyborcza właściwa dla obwodu głosowania o zmienionych granicach, w dniu wyborów wójt umieszcza w miejscu łatwo dostępnym przy wejściu do tego lokalu informację umożliwiającą wyborcom dotarcie do właściwego lokalu wyborczego.
 
@@ -263,7 +264,8 @@ Wybory uzupełniające i przedterminowe
 - **3)** ustalania liczby wyborców;
 - **4)** sprawdzania posiadania prawa wybierania lub prawa udziału w referendum w związku z weryfikacją podpisów złożonych właściwemu organowi w związku z zamiarem przeprowadzenia referendum lub zgłoszeniem inicjatywy ustawodawczej przez obywateli lub obywatelskiej inicjatywy uchwałodawczej przez mieszkańców gminy, powiatu lub województwa;
 - **5)** ustalania liczby mieszkańców dla potrzeb określonych w art. 12 § 3, art. 182 § 1a, art. 202 § 1, art. 203 § 4, art. 260 § 3, art. 261 § 1 i 2, art. 373 § 2, art. 375 § 1, art. 378 § 3, art. 419 § 2, art. 463 § 1, art. 476 § 4 i art. 478 § 4;
-- **6)** realizacji innych zadań wynikających z przepisów kodeksu, ustawy z dnia 15 września 2000 r. o referendum lokalnym (Dz. U. z 2023 r. poz. 1317 oraz z 2024 r. poz. 1907), ustawy z dnia 14 marca 2003 r. o referendum ogólnokrajowym (Dz. U. z 2024 r. poz. 574 i 1907) i ustawy z dnia 24 czerwca 1999 r. o wykonywaniu inicjatywy ustawodawczej przez obywateli (Dz. U. z 2018 r. poz. 2120).
+- **6)** realizacji innych zadań wynikających z przepisów kodeksu, ustawy z dnia 15 września 2000 r. o referendum lokalnym (Dz. U. z 2025 r. poz. 472), ustawy z dnia 14 marca 2003 r. o referendum ogólnokrajowym (Dz. U. z 2025 r. poz.
+- **300)** i ustawy z dnia 24 czerwca 1999 r. o wykonywaniu inicjatywy ustawodawczej przez obywateli (Dz. U. z 2018 r. poz. 2120).
 
 § 4. Minister właściwy do spraw informatyzacji prowadzi w systemie teleinformatycznym Centralny Rejestr Wyborców, a także zapewnia jego utrzymanie i rozwój w celu realizacji zadań określonych w kodeksie, w tym:
 
@@ -385,7 +387,7 @@ Wybory uzupełniające i przedterminowe
 § 7. Wniosek, o którym mowa w § 3, może zostać złożony na piśmie utrwalonym w postaci:
 
 - **1)** papierowej, opatrzonym własnoręcznym podpisem;
-- **2)** elektronicznej, opatrzonym kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym, przy użyciu usługi elektronicznej udostępnionej przez ministra właściwego do spraw informatyzacji, po uwierzytelnieniu wnioskodawcy w sposób określony w art. 20a ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2024 r. poz. 1557 i 1717).
+- **2)** elektronicznej, opatrzonym kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym, przy użyciu usługi elektronicznej udostępnionej przez ministra właściwego do spraw informatyzacji, po uwierzytelnieniu wnioskodawcy w sposób określony w art. 20a ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703 oraz z 2026 r. poz. 160).
 
 § 8. Wyborca ujęty w stałym obwodzie głosowania na swój wniosek, który zostanie następnie zameldowany na pobyt stały pod innym adresem, jest z urzędu ujmowany w stałym obwodzie głosowania właściwym dla adresu zameldowania na pobyt stały.
 
@@ -466,7 +468,7 @@ Wybory uzupełniające i przedterminowe
 
 **Art. 23.**
 
-§ 1. Dane o obywatelach Unii Europejskiej niebędących obywatelami polskimi, korzystających z praw wyborczych w Rzeczypospolitej Polskiej w związku ze zgłoszeniem wniosku, o którym mowa w art. 19a § 1, minister właściwy do spraw informatyzacji przekazuje właściwym organom państw członkowskich Unii Europejskiej nie później niż na 5 dni przed dniem wyborów do Parlamentu Europejskiego w Rzeczypospolitej Polskiej.
+§ 1. Dane o obywatelach Unii Europejskiej niebędących obywatelami polskimi, korzystających z praw wyborczych w Rzeczypospolitej Polskiej w związku ze zgłoszeniem wniosku, o którym mowa w art. 19a § 1, minister właściwy do spraw informatyzacji przekazuje właściwym organom państw członkowskich Unii Europejskiej niepóźniej niż na 5 dni przed dniem wyborów do Parlamentu Europejskiego w Rzeczypospolitej Polskiej.
 
 § 2. Dane przekazywane w trybie § 1 obejmują dane, o których mowa w art. 18a § 3 pkt 1, 2 i 4–6.
 
@@ -482,7 +484,7 @@ Wybory uzupełniające i przedterminowe
 
 **Art. 25a.**
 
-§ 1. W celu organizacji wyborów do organów jednostek pomocniczych i jednostek niższego rzędu, o których mowa w art. 35 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. z 2024 r. poz. 1465, 1572, 1907 i 1940), przed organizacją tych wyborów z Centralnego Rejestru Wyborców mogą być przekazywane do systemu teleinformatycznego prowadzonego przez gminę:
+§ 1. W celu organizacji wyborów do organów jednostek pomocniczych i jednostek niższego rzędu, o których mowa w art. 35 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. z 2026 r. poz. 662 i 912), przed organizacją tych wyborów z Centralnego Rejestru Wyborców mogą być przekazywane do systemu teleinformatycznego prowadzonego przez gminę:
 
 - **1)** dane, o których mowa w art. 18a § 1 i 3, dotyczące osób, które wykonały obowiązek meldunkowy na terenie danej gminy lub posiadają adres stałego zamieszkania w tej gminie;
 - **2)** numery i granice stałych obwodów głosowania ustalone dla tej gminy oraz numery i granice okręgów wyborczych ustalone na potrzeby wyborów do rady gminy.
@@ -525,9 +527,9 @@ Wybory uzupełniające i przedterminowe
 
 § 8. W wyborach do rad gmin i w wyborach wójtów przepis § 7 stosuje się odpowiednio również do obywateli Zjednoczonego Królestwa Wielkiej Brytanii i Irlandii Północnej, uprawnionych do korzystania z praw wyborczych w Rzeczypospolitej Polskiej.
 
-§ 9. Spis wyborców sporządza się nie później niż w drugim dniu przed dniem wyborów w dwóch egzemplarzach w formie wydruku, oddzielnie dla każdego obwodu głosowania. Po upływie trzeciego dnia przed dniem wyborów spis sporządzany w Centralnym Rejestrze Wyborców sporządza się według stanu na trzeci dzień przed dniem wyborów.
+§ 9. Spis wyborców sporządza się niepóźniej niż w drugim dniu przed dniem wyborów w dwóch egzemplarzach w formie wydruku, oddzielnie dla każdego obwodu głosowania. Po upływie trzeciego dnia przed dniem wyborów spis sporządzany w Centralnym Rejestrze Wyborców sporządza się według stanu na trzeci dzień przed dniem wyborów.
 
-§ 10. Od 44 dnia przed dniem wyborów w Centralnym Rejestrze Wyborców generuje się w sposób automatyczny, jednak nie częściej niż raz na dobę, spisy wyborców dla każdego obwodu głosowania w formie elektronicznej, które są udostępniane gminom przez ministra właściwego do spraw informatyzacji.
+§ 10. Od 44 dnia przed dniem wyborów w Centralnym Rejestrze Wyborców generuje się w sposób automatyczny, jednak nieczęściej niż raz na dobę, spisy wyborców dla każdego obwodu głosowania w formie elektronicznej, które są udostępniane gminom przez ministra właściwego do spraw informatyzacji.
 
 § 11. W przypadku gdy z przyczyn technicznych gmina nie ma możliwości sporządzenia spisu wyborców zgodnie z § 9 do przeprowadzania głosowania w wyborach, które zostały zarządzone, wykorzystuje się ostatnio udostępniony spis zgodnie z § 10.
 
@@ -661,7 +663,7 @@ Wybory uzupełniające i przedterminowe
 
 § 2a. Wniosek, o którym mowa w § 2, zawiera nazwisko i imię (imiona), numer ewidencyjny PESEL, numer ważnego polskiego paszportu, adres pobytu wyborcy za granicą oraz dane kontaktowe w zakresie adresu poczty elektronicznej lub numeru telefonu komórkowego. W przypadku obywateli Unii Europejskiej niebędących obywatelami polskimi, zgłoszenie zawiera numer innego ważnego dokumentu stwierdzającego tożsamość, a także miejsce i datę jego wydania.
 
-§ 2b. W celu weryfikacji danych wyborcy konsul posiada dostęp do danych zawartych w rejestrze PESEL, o którym mowa w ustawie z dnia 24 września 2010 r. o ewidencji ludności, oraz w rejestrze dokumentów paszportowych, o którym mowa w ustawie z dnia 27 stycznia 2022 r. o dokumentach paszportowych (Dz. U. z 2024 r. poz. 1063).
+§ 2b. W celu weryfikacji danych wyborcy konsul posiada dostęp do danych zawartych w rejestrze PESEL, o którym mowa w ustawie z dnia 24 września 2010 r. o ewidencji ludności, oraz w rejestrze dokumentów paszportowych, o którym mowa w ustawie z dnia 27 stycznia 2022 r. o dokumentach paszportowych (Dz. U. z 2026 r. poz. 196).
 
 § 3. Przepisy art. 32 § 1, 4, 5, 8 i 9 stosuje się odpowiednio do wyborców, o których mowa w § 1, z tym że zaświadczenie wydaje konsul, który sporządził spis wyborców.
 
@@ -687,7 +689,7 @@ Wybory uzupełniające i przedterminowe
 - **1)** papierowej, opatrzonym własnoręcznym podpisem,
 - **2)** elektronicznej, opatrzonym kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym przy wykorzystaniu środków komunikacji elektronicznej, na zasadach określonych w ustawie z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne – wójt obowiązany jest udostępnić informację zawierającą dane określone w § 1 lub 2, zwaną dalej „informacją o danych”.
 
-§ 6. W przypadku zarządzonych wyborów wniosek o udostępnienie informacji o danych może być złożony nie później niż do 5 dnia przed dniem wyborów.
+§ 6. W przypadku zarządzonych wyborów wniosek o udostępnienie informacji o danych może być złożony niepóźniej niż do 5 dnia przed dniem wyborów.
 
 § 7. Informacja o danych jest udostępniana, w zależności od żądania wnioskodawcy, na piśmie utrwalonym w postaci papierowej, opatrzonym własnoręcznym podpisem lub w postaci elektronicznej, opatrzonym kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym.
 
@@ -743,13 +745,13 @@ Wybory uzupełniające i przedterminowe
 
 **Art. 37e.**
 
-§ 1. Wyborca niepełnosprawny o znacznym lub umiarkowanym stopniu niepełnosprawności w rozumieniu ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2024 r. poz. 44, 858, 1089, 1165, 1494 i 1961) oraz wyborca, który najpóźniej w dniu głosowania kończy 60 lat, mają prawo do bezpłatnego transportu z:
+§ 1. Wyborca niepełnosprawny o znacznym lub umiarkowanym stopniu niepełnosprawności w rozumieniu ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2026 r. poz. 884 i 1102) oraz wyborca, który najpóźniej w dniu głosowania kończy 60 lat, mają prawo do bezpłatnego transportu z:
 
 - **1)** miejsca zamieszkania, pod którym dany wyborca ujęty jest w spisie wyborców, albo miejsca podanego we wniosku o dopisanie do spisu wyborców w danej gminie, o którym mowa w art. 28 § 1, do lokalu wyborczego właściwego dla obwodu głosowania, w którego spisie wyborców ujęty jest ten wyborca, albo
 - **2)** miejsca pobytu do najbliższego lokalu wyborczego w dniu głosowania, w przypadku, o którym mowa w art. 32 § 1 – zwanego dalej „transportem do lokalu”;
 - **3)** lokalu wyborczego, o którym mowa w pkt 1 i 2, do miejsca, w którym dany wyborca rozpoczął podróż, zwanego dalej „transportem powrotnym”.
 
-§ 2. Transport do lokalu i transport powrotny zapewnia wójt gminy, w której w dniu wyborów nie funkcjonuje gminny przewóz pasażerski, o którym mowa w art. 4 ust. 1 pkt 3 ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym (Dz. U. z 2023 r. poz. 2778 oraz z 2024 r. poz. 1853), poza przewozem, o którym mowa w art. 37f § 1.
+§ 2. Transport do lokalu i transport powrotny zapewnia wójt gminy, w której w dniu wyborów nie funkcjonuje gminny przewóz pasażerski, o którym mowa w art. 4 ust. 1 pkt 3 ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym (Dz. U. z 2025 r. poz. 285, 1173 i 1843 oraz z 2026 r. poz. 475 i 912), poza przewozem, o którym mowa w art. 37f § 1.
 
 § 3. Wyborcy, o którym mowa w § 1, którego stan zdrowia nie pozwala na samodzielną podróż, może towarzyszyć opiekun.
 
@@ -763,7 +765,7 @@ Wybory uzupełniające i przedterminowe
 
 § 8. Wójt informuje wyborcę, który zgłosił zamiar skorzystania z prawa transportu do lokalu, o godzinie transportu do lokalu w dniu głosowania, najpóźniej na 3 dni przed dniem głosowania.
 
-§ 9. Wyborca, który zgłosił zamiar skorzystania z prawa do transportu do lokalu lub transportu powrotnego, może wycofać swoje zgłoszenie albo zrezygnować tylko z transportu powrotnego nie później niż na 2 dni przed dniem głosowania. Wycofanie zgłoszenia albo zrezygnowanie z transportu powrotnego może być dokonane ustnie, pisemnie lub w formie elektronicznej.
+§ 9. Wyborca, który zgłosił zamiar skorzystania z prawa do transportu do lokalu lub transportu powrotnego, może wycofać swoje zgłoszenie albo zrezygnować tylko z transportu powrotnego niepóźniej niż na 2 dni przed dniem głosowania. Wycofanie zgłoszenia albo zrezygnowanie z transportu powrotnego może być dokonane ustnie, pisemnie lub w formie elektronicznej.
 
 **Art. 37f.**
 
@@ -808,7 +810,7 @@ Wybory uzupełniające i przedterminowe
 
 § 6. Głosowanie w obwodach głosowania utworzonych na polskich statkach morskich oraz za granicą odbywa się między godziną 7 a 21 czasu miejscowego w każdym dniu głosowania. Jeżeli głosowanie miałoby być zakończone w dniu następnym po dniu głosowania w kraju, głosowanie przeprowadza się w dniu poprzedzającym.
 
-§ 7. Obwodowa komisja wyborcza może zarządzić wcześniejsze zakończenie głosowania w odrębnych obwodach głosowania oraz w obwodach głosowania utworzonych na polskich statkach morskich, jeżeli wszyscy wyborcy wpisani do spisu wyborców oddali swe głosy. Zarządzenie wcześniejszego zakończenia głosowania może nastąpić nie wcześniej niż o godzinie 18 . O zarządzeniu zakończenia głosowania przewodniczący obwodowej komisji wyborczej niezwłocznie zawiadamia osobę kierującą jednostką, o której mowa w art. 12 § 4 i 7, wójta oraz właściwą komisję wyborczą wyższego stopnia.
+§ 7. Obwodowa komisja wyborcza może zarządzić wcześniejsze zakończenie głosowania w odrębnych obwodach głosowania oraz w obwodach głosowania utworzonych na polskich statkach morskich, jeżeli wszyscy wyborcy wpisani do spisu wyborców oddali swe głosy. Zarządzenie wcześniejszego zakończenia głosowania może nastąpić niewcześniej niż o godzinie 18 . O zarządzeniu zakończenia głosowania przewodniczący obwodowej komisji wyborczej niezwłocznie zawiadamia osobę kierującą jednostką, o której mowa w art. 12 § 4 i 7, wójta oraz właściwą komisję wyborczą wyższego stopnia.
 
 **Art. 39a.** W lokalu wyborczym umieszcza się w miejscu widocznym dla wyborców godło państwowe.
 
@@ -882,7 +884,7 @@ Wybory uzupełniające i przedterminowe
 
 § 6c. Mąż zaufania przetwarza materiał zawierający zarejestrowany przebieg czynności, o których mowa w § 5, wyłącznie w celu, o którym mowa w § 6 lub 6a, i usuwa go niezwłocznie, po przekazaniu zgodnie z § 6a, z urządzenia rejestrującego oraz wszelkich, zarówno fizycznych, jak i wirtualnych, nośników pamięci, na których został zapisany, a których mąż zaufania pozostaje posiadaczem.
 
-§ 6d. Materiał zawierający zarejestrowany przebieg czynności, o których mowa w § 5, nieprzekazany zgodnie z § 6 lub 6a podlega usunięciu z urządzenia rejestrującego oraz wszelkich, zarówno fizycznych, jak i wirtualnych, nośników pamięci, na których został zapisany, nie później niż do końca dnia następującego po dniu, w którym obwodowa komisja wyborcza przekazała protokół głosowania w obwodzie komisji wyborczej wyższego stopnia zgodnie z art. 77 § 1.
+§ 6d. Materiał zawierający zarejestrowany przebieg czynności, o których mowa w § 5, nieprzekazany zgodnie z § 6 lub 6a podlega usunięciu z urządzenia rejestrującego oraz wszelkich, zarówno fizycznych, jak i wirtualnych, nośników pamięci, na których został zapisany, niepóźniej niż do końca dnia następującego po dniu, w którym obwodowa komisja wyborcza przekazała protokół głosowania w obwodzie komisji wyborczej wyższego stopnia zgodnie z art. 77 § 1.
 
 § 7. (uchylony)
 
@@ -1008,7 +1010,7 @@ Wybory uzupełniające i przedterminowe
 
 § 1a. Głosować korespondencyjnie może również wyborca:
 
-- **1)** podlegający w dniu głosowania obowiązkowej kwarantannie, izolacji lub izolacji w warunkach domowych, o których mowa w ustawie z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi (Dz. U. z 2024 r. poz. 924 i 1897);
+- **1)** podlegający w dniu głosowania obowiązkowej kwarantannie, izolacji lub izolacji w warunkach domowych, o których mowa w ustawie z dnia 5 grudnia 2008 r. o zapobieganiu oraz zwalczaniu zakażeń i chorób zakaźnych u ludzi (Dz. U. z 2025 r. poz. 1675 oraz z 2026 r. poz. 26 i 791);
 - **2)** który najpóźniej w dniu głosowania kończy 60 lat.
 
 § 2. (uchylony)
@@ -1026,9 +1028,9 @@ Wybory uzupełniające i przedterminowe
 § 2. Zgłoszenie, o którym mowa w § 1 i 1a, może być dokonane:
 
 - **1)** ustnie;
-- **2)** na piśmie utrwalonym w postaci:
+- **2)** na piśmie utrwalonym w postaci: 20a ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne;
     - **a)** papierowej, opatrzonym własnoręcznym podpisem,
-    - **b)** elektronicznej, opatrzonym kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym, przy użyciu usługi elektronicznej udostępnionej przez ministra właściwego do spraw informatyzacji, po uwierzytelnieniu tej osoby w sposób określony w art. 20a ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne;
+    - **b)** elektronicznej, opatrzonym kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym, przy użyciu usługi elektronicznej udostępnionej przez ministra właściwego do spraw informatyzacji, po uwierzytelnieniu tej osoby w sposób określony w art.
 
 - **3)** telefonicznie – w przypadku wyborcy niepełnosprawnego oraz wyborcy podlegającego w dniu głosowania obowiązkowej kwarantannie, izolacji lub izolacji w warunkach domowych.
 
@@ -1068,13 +1070,13 @@ Wybory uzupełniające i przedterminowe
 
 **Art. 53e.**
 
-§ 1. Wyborca, który zgłosił zamiar głosowania korespondencyjnego, otrzymuje, nie później niż 6 dni przed dniem wyborów, pakiet wyborczy, z wyjątkiem wyborcy podlegającego w dniu głosowania obowiązkowej kwarantannie, izolacji lub izolacji w warunkach domowych, który pakiet wyborczy otrzymuje nie później niż 2 dni przed dniem wyborców.
+§ 1. Wyborca, który zgłosił zamiar głosowania korespondencyjnego, otrzymuje, niepóźniej niż 6 dni przed dniem wyborów, pakiet wyborczy, z wyjątkiem wyborcy podlegającego w dniu głosowania obowiązkowej kwarantannie, izolacji lub izolacji w warunkach domowych, który pakiet wyborczy otrzymuje niepóźniej niż 2 dni przed dniem wyborców.
 
 § 2. W przypadkach, o których mowa w art. 295 § 1 i 2, wyborca, który zgłosił zamiar głosowania korespondencyjnego, otrzymuje pakiety wyborcze odrębne dla danych wyborów.
 
 § 3. (uchylony)
 
-§ 4. Pakiet wyborczy doręcza wyborcy urzędnik wyborczy za pośrednictwem operatora wyznaczonego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2023 r. poz. 1640 oraz z 2024 r. poz. 467, 1222 i 1717). Do przesyłki pakietu wyborczego w zakresie nieuregulowanym stosuje się przepisy ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe dotyczące przesyłki poleconej.
+§ 4. Pakiet wyborczy doręcza wyborcy urzędnik wyborczy za pośrednictwem operatora wyznaczonego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2026 r. poz. 558). Do przesyłki pakietu wyborczego w zakresie nieuregulowanym stosuje się przepisy ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe dotyczące przesyłki poleconej.
 
 § 5. (uchylony)
 
@@ -1117,7 +1119,9 @@ Wybory uzupełniające i przedterminowe
 
 § 5. Na kopercie na kartę do głosowania umieszcza się oznaczenie „koperta na kartę do głosowania”.
 
-§ 6. Na kopercie zwrotnej i kopercie na kartę do głosowania nie można umieszczać żadnych innych oznaczeń poza wymienionymi w § 3–5 oraz art. 53k § 3.
+§ 6. Na kopercie zwrotnej i kopercie na kartę do głosowania nie można umieszczać żadnych innych oznaczeń poza wymienionymi w § 3–5 oraz art. 53k
+
+§ 3
 
 § 6a. Czynności, o których mowa w § 1a–6, wykonuje obwodowa komisja wyborcza w obecności urzędnika wyborczego.
 
@@ -1211,9 +1215,9 @@ Wybory uzupełniające i przedterminowe
 § 2b. Wniosek może być złożony:
 
 - **1)** ustnie;
-- **2)** na piśmie utrwalonym w postaci:
+- **2)** na piśmie utrwalonym w postaci: 20a ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne.
     - **a)** papierowej, opatrzonym własnoręcznym podpisem,
-    - **b)** elektronicznej, opatrzonym kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym, przy użyciu usługi elektronicznej udostępnionej przez ministra właściwego do spraw informatyzacji, po uwierzytelnieniu tej osoby w sposób określony w art. 20a ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne.
+    - **b)** elektronicznej, opatrzonym kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym, przy użyciu usługi elektronicznej udostępnionej przez ministra właściwego do spraw informatyzacji, po uwierzytelnieniu tej osoby w sposób określony w art.
 
 § 3. Do wniosku, o którym mowa w § 2, załącza się:
 
@@ -1570,9 +1574,9 @@ Wybory uzupełniające i przedterminowe
 
 § 5. Skrót nazwy komitetu wyborczego musi umożliwiać jego identyfikację przez nawiązanie do pełnej nazwy komitetu.
 
-§ 6. Skrót nazwy komitetu wyborczego może składać się z nie więcej niż 45 znaków drukarskich, wliczając spacje.
+§ 6. Skrót nazwy komitetu wyborczego może składać się z niewięcej niż 45 znaków drukarskich, wliczając spacje.
 
-§ 7. Skrót nazwy komitetu wyborczego może być taki sam jak nazwa tego komitetu, pod warunkiem że nazwa komitetu składa się z nie więcej niż 45 znaków drukarskich, wliczając spacje.
+§ 7. Skrót nazwy komitetu wyborczego może być taki sam jak nazwa tego komitetu, pod warunkiem że nazwa komitetu składa się z niewięcej niż 45 znaków drukarskich, wliczając spacje.
 
 § 8. Skrót nazwy komitetu wyborczego musi odróżniać się wyraźnie od nazw i skrótów nazw innych komitetów wyborczych.
 
@@ -1708,7 +1712,7 @@ Wybory uzupełniające i przedterminowe
 
 § 1. Mężowi zaufania w związku z wykonywaniem zadań przysługuje zwolnienie od pracy na dzień głosowania oraz liczenia głosów, a także na dzień następujący po dniu, w którym zakończono liczenie głosów, z zachowaniem prawa do świadczeń z ubezpieczenia społecznego oraz uprawnień ze stosunku pracy.
 
-§ 2. Mężowie zaufania w razie zamiaru skorzystania ze zwolnienia od pracy, o którym mowa w § 1, są obowiązani, co najmniej na 3 dni przed przewidywanym terminem nieobecności w pracy, uprzedzić, w formie pisemnej, pracodawcę o przyczynie i przewidywanym okresie nieobecności w pracy, a następnie, nie później niż następnego dnia po upływie okresu nieobecności w pracy, dostarczyć pracodawcy zaświadczenie usprawiedliwiające nieobecność w pracy wykonywaniem zadań męża zaufania.
+§ 2. Mężowie zaufania w razie zamiaru skorzystania ze zwolnienia od pracy, o którym mowa w § 1, są obowiązani, co najmniej na 3 dni przed przewidywanym terminem nieobecności w pracy, uprzedzić, w formie pisemnej, pracodawcę o przyczynie i przewidywanym okresie nieobecności w pracy, a następnie, niepóźniej niż następnego dnia po upływie okresu nieobecności w pracy, dostarczyć pracodawcy zaświadczenie usprawiedliwiające nieobecność w pracy wykonywaniem zadań męża zaufania.
 
 § 3. Zaświadczenie, o którym mowa w § 2, zawiera:
 
@@ -1730,7 +1734,7 @@ Wybory uzupełniające i przedterminowe
 
 **Art. 103d.**
 
-§ 1. Wyborcom udostępnia się usługę prowadzoną w systemie teleinformatycznym, która służy do udzielenia poparcia w postaci elektronicznej liście kandydatów na posłów, liście kandydatów na posłów do Parlamentu Europejskiego, kandydatowi na Prezydenta Rzeczypospolitej Polskiej oraz kandydatowi na senatora, zwaną dalej „portalem poparcia”.
+- **3)** § 1. Wyborcom udostępnia się usługę prowadzoną w systemie teleinformatycznym, która służy do udzielenia poparcia w postaci elektronicznej liście kandydatów na posłów, liście kandydatów na posłów do Parlamentu Europejskiego, kandydatowi na Prezydenta Rzeczypospolitej Polskiej oraz kandydatowi na senatora, zwaną dalej „portalem poparcia”.
 
 § 2. Portal poparcia służy także do weryfikacji:
 
@@ -1854,7 +1858,7 @@ Wybory uzupełniające i przedterminowe
 - **1)** dacie udzielenia przez nią poparcia;
 - **2)** nazwie komitetu wyborczego, którego listę kandydatów albo kandydata poparła.
 
-§ 2. Pobranie informacji, o której mowa w § 1, następuje przy użyciu usługi elektronicznej udostępnionej przez ministra właściwego do spraw informatyzacji, po wierzytelnieniu w sposób określony w art. 20a ust. 1 ustawy z dnia 17 lutego 2005 r. informatyzacji działalności podmiotów realizujących zadania publiczne.
+§ 2. Pobranie informacji, o której mowa w § 1, następuje przy użyciu usługi elektronicznej udostępnionej przez ministra właściwego do spraw informatyzacji, po uwierzytelnieniu w sposób określony w art. 20a ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne.
 
 #### Rozdział 12 Kampania wyborcza
 
@@ -1898,7 +1902,7 @@ Wybory uzupełniające i przedterminowe
 
 § 1. Zabrania się komitetom wyborczym, kandydatom oraz wyborcom prowadzącym agitację wyborczą na rzecz komitetów wyborczych lub kandydatów organizowania loterii fantowych, innego rodzaju gier losowych oraz konkursów, w których wygranymi są nagrody pieniężne lub przedmioty o wartości wyższej niż wartość przedmiotów zwyczajowo używanych w celach reklamowych lub promocyjnych.
 
-§ 2. Zabrania się podawania lub dostarczania, w ramach prowadzonej agitacji wyborczej, napojów alkoholowych nieodpłatnie lub po cenach sprzedaży netto możliwych do uzyskania, nie wyższych od ceny nabycia lub kosztów wytworzenia.
+§ 2. Zabrania się podawania lub dostarczania, w ramach prowadzonej agitacji wyborczej, napojów alkoholowych nieodpłatnie lub po cenach sprzedaży netto możliwych do uzyskania, niewyższych od ceny nabycia lub kosztów wytworzenia.
 
 § 3. Zabrania się w ramach prowadzonej agitacji wyborczej, nieodpłatnego rozdawania przedmiotów o wartości wyższej niż wartość przedmiotów zwyczajowo używanych w celach reklamowych lub promocyjnych.
 
@@ -2001,7 +2005,7 @@ Wybory uzupełniające i przedterminowe
 
 **Art. 118.**
 
-§ 1. Audycje wyborcze komitetu wyborczego dostarczane są do publicznych nadawców radiowych i telewizyjnych nie później niż na 24 godziny przed dniem ich rozpowszechnienia.
+§ 1. Audycje wyborcze komitetu wyborczego dostarczane są do publicznych nadawców radiowych i telewizyjnych niepóźniej niż na 24 godziny przed dniem ich rozpowszechnienia.
 
 § 2. Czas audycji wyborczych dostarczonych przez komitety wyborcze nie może przekraczać czasu ustalonego dla nich na podstawie przepisów wydanych na podstawie art. 117 § 6.
 
@@ -2055,7 +2059,7 @@ Wybory uzupełniające i przedterminowe
 
 § 3. Informację o wydatkach, o których mowa w § 1 pkt 1–4, Szef Krajowego Biura Wyborczego podaje do publicznej wiadomości w terminie 5 miesięcy od dnia wyborów.
 
-§ 4. Zasady planowania finansowego oraz realizacji wydatków, o których mowa w § 1 i 2, a także sprawozdawczości finansowej określają przepisy ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2024 r. poz. 1530, 1572, 1717, 1756 i 1907 oraz z 2025 r. poz. 39).
+§ 4. Zasady planowania finansowego oraz realizacji wydatków, o których mowa w § 1 i 2, a także sprawozdawczości finansowej określają przepisy ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, z późn. zm. ).
 
 § 5. W budżecie państwa zapewnia się ponadto corocznie w części Rezerwy celowe środki na przeprowadzenie wyborów przedterminowych i uzupełniających.
 
@@ -2079,7 +2083,7 @@ Wybory uzupełniające i przedterminowe
 
 § 3. Można być pełnomocnikiem finansowym tylko jednego komitetu wyborczego.
 
-**Art. 128.** Komitety wyborcze prowadzą rachunkowość na zasadach określonych w ustawie z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2023 r. poz. 120, 295 i 1598 oraz z 2024 r. poz. 619, 1685 i 1863) dla jednostek nieprowadzących działalności gospodarczej.
+**Art. 128.** Komitety wyborcze prowadzą rachunkowość na zasadach określonych w ustawie z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2026 r. poz. 522, 640 i 644) dla jednostek nieprowadzących działalności gospodarczej.
 
 **Art. 129.**
 
@@ -2337,7 +2341,7 @@ Wybory uzupełniające i przedterminowe
 
 § 9. Egzekucja korzyści majątkowej lub jej równowartości następuje w trybie przepisów o postępowaniu egzekucyjnym w administracji. Organem egzekucyjnym jest naczelnik urzędu skarbowego, o którym mowa w § 6.
 
-§ 10. Przejęte rzeczy ruchome, wierzytelności i inne prawa majątkowe naczelnik urzędu skarbowego spienięża według przepisów ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2025 r. poz. 132), dotyczących egzekucji należności pieniężnych.
+§ 10. Przejęte rzeczy ruchome, wierzytelności i inne prawa majątkowe naczelnik urzędu skarbowego spienięża według przepisów ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2026 r. poz. 268, 516, 739 i 1003), dotyczących egzekucji należności pieniężnych.
 
 **Art. 150.**
 
@@ -2417,7 +2421,7 @@ Wybory uzupełniające i przedterminowe
 - **1)** zwolnienie od pracy na dzień głosowania oraz liczenia głosów, a także na dzień następujący po dniu, w którym zakończono liczenie głosów, z zachowaniem prawa do świadczeń z ubezpieczenia społecznego oraz uprawnień ze stosunku pracy,
 - **2)** do 5 dni zwolnienia od pracy z zachowaniem prawa do świadczeń z ubezpieczenia społecznego oraz uprawnień ze stosunku pracy, z wyjątkiem prawa do wynagrodzenia.
 
-§ 4a. Członkowie obwodowej lub terytorialnej komisji wyborczej w razie zamiaru skorzystania ze zwolnienia od pracy, o którym mowa w § 4, są obowiązani, co najmniej na 3 dni przed przewidywanym terminem nieobecności w pracy, uprzedzić, w formie pisemnej, pracodawcę o przyczynie i przewidywanym okresie nieobecności w pracy, a następnie, nie później niż następnego dnia po upływie okresu nieobecności w pracy, dostarczyć pracodawcy zaświadczenie usprawiedliwiające nieobecność w pracy wykonywaniem zadań komisji.
+§ 4a. Członkowie obwodowej lub terytorialnej komisji wyborczej w razie zamiaru skorzystania ze zwolnienia od pracy, o którym mowa w § 4, są obowiązani, co najmniej na 3 dni przed przewidywanym terminem nieobecności w pracy, uprzedzić, w formie pisemnej, pracodawcę o przyczynie i przewidywanym okresie nieobecności w pracy, a następnie, niepóźniej niż następnego dnia po upływie okresu nieobecności w pracy, dostarczyć pracodawcy zaświadczenie usprawiedliwiające nieobecność w pracy wykonywaniem zadań komisji.
 
 § 4b. Zaświadczenie, o którym mowa w § 4a, zawiera:
 
@@ -2437,7 +2441,7 @@ Wybory uzupełniające i przedterminowe
 - **2)** czynności podejmowanych przez obwodową komisję wyborczą,
 - **3)** przygotowań do prac obwodowej komisji wyborczej – korzystają z ochrony prawnej przewidzianej dla funkcjonariuszy publicznych i ponoszą odpowiedzialność jak funkcjonariusze publiczni.
 
-§ 6. Członkom komisji wyborczych przysługuje na podstawie przepisów ustawy z dnia 30 października 2002 r. o zaopatrzeniu z tytułu wypadków lub chorób zawodowych powstałych w szczególnych okolicznościach (Dz. U. z 2020 r. poz. 984 oraz z 2024 r. poz. 1243) zaopatrzenie z tytułu wypadku przy wykonywaniu zadań tych komisji.
+§ 6. Członkom komisji wyborczych przysługuje na podstawie przepisów ustawy z dnia 30 października 2002 r. o zaopatrzeniu z tytułu wypadków lub chorób zawodowych powstałych w szczególnych okolicznościach (Dz. U. z 2025 r. poz. 1565 oraz z 2026 r. poz. 26) zaopatrzenie z tytułu wypadku przy wykonywaniu zadań tych komisji.
 
 § 7. Państwowa Komisja Wyborcza, określi, w drodze uchwały:
 
@@ -2515,7 +2519,7 @@ Wybory uzupełniające i przedterminowe
 
 § 1a. Członkostwo osób powołanych w myśl art. 157 § 2 pkt 3 wygasa z mocy prawa po upływie 150 dni od dnia wyborów do Sejmu.
 
-§ 2. Uzupełnienie składu Państwowej Komisji Wyborczej następuje w trybie i na zasadach określonych w przepisach o jej powołaniu, jednak nie później niż w terminie 5 dni od dnia wygaśnięcia członkostwa w Państwowej Komisji Wyborczej. Przepis art. 157 § 7 stosuje się odpowiednio.
+§ 2. Uzupełnienie składu Państwowej Komisji Wyborczej następuje w trybie i na zasadach określonych w przepisach o jej powołaniu, jednak niepóźniej niż w terminie 5 dni od dnia wygaśnięcia członkostwa w Państwowej Komisji Wyborczej. Przepis art. 157 § 7 stosuje się odpowiednio.
 
 § 3. Jeżeli członkostwo osoby powołanej w myśl art. 157 § 2 pkt 3 wygasło przed upływem kadencji Sejmu, pierwszeństwo wskazania innej osoby na jej miejsce przysługuje temu samemu klubowi parlamentarnemu lub poselskiemu.
 
@@ -2571,7 +2575,7 @@ Wybory uzupełniające i przedterminowe
 - **2)** przygotowywanie publikacji o charakterze informacyjnym;
 - **3)** przygotowywanie audycji informacyjnych rozpowszechnianych przez Telewizję Polską oraz Polskie Radio Spółka Akcyjna i spółki radiofonii regionalnej w wymiarze i na zasadach określonych w przepisach o kampanii wyborczej w programach radia i telewizji.
 
-§ 3. Państwowa Komisja Wyborcza w ramach działalności, o której mowa w § 1 pkt 9 i § 2, współdziała z organizacjami pozarządowymi w rozumieniu ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2024 r. poz. 1491, 1761 i 1940), do których celów statutowych należy rozwijanie demokracji, społeczeństwa obywatelskiego, podnoszenie aktywności wyborczej i upowszechnianie praw obywatelskich.
+§ 3. Państwowa Komisja Wyborcza w ramach działalności, o której mowa w § 1 pkt 9 i § 2, współdziała z organizacjami pozarządowymi w rozumieniu ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2025 r. poz. 1338 oraz z 2026 r. poz. 1040), do których celów statutowych należy rozwijanie demokracji, społeczeństwa obywatelskiego, podnoszenie aktywności wyborczej i upowszechnianie praw obywatelskich.
 
 § 3a. Do zadań Państwowej Komisji Wyborczej należy również:
 
@@ -2647,9 +2651,9 @@ Wybory uzupełniające i przedterminowe
 
 - **1)** nadzoruje prawidłowość aktualizowania Centralnego Rejestru Wyborców oraz sporządzania spisów wyborców przez gminy;
 - **2)** występuje z urzędu do właściwych organów o wykreślenie wyborców z obwodu głosowania lub spisu wyborców osób, które zostały ujęte w obwodzie lub w spisie z naruszeniem przepisów prawa;
-- **3)** podaje do publicznej wiadomości, nie rzadziej niż raz na kwartał, informację o liczbie wyborców ujętych w Centralnym Rejestrze Wyborców w podziale na gminy;
+- **3)** podaje do publicznej wiadomości, nierzadziej niż raz na kwartał, informację o liczbie wyborców ujętych w Centralnym Rejestrze Wyborców w podziale na gminy;
 - **4)** podaje do publicznej wiadomości, w podziale na gminy, informację o liczbie wyborców ujętych w spisach wyborców według stanu na dzień ich sporządzenia dla danych wyborów;
-- **5)** podaje do publicznej wiadomości, nie rzadziej niż raz na kwartał, informację o liczbie mieszkańców w podziale na gminy;
+- **5)** podaje do publicznej wiadomości, nierzadziej niż raz na kwartał, informację o liczbie mieszkańców w podziale na gminy;
 - **6)** współpracuje z organami prowadzącymi sprawy ewidencji ludności oraz wojewodami;
 - **7)** wykonuje inne zadania wynikające z przepisów właściwych ustaw.
 
@@ -2915,7 +2919,7 @@ Wybory uzupełniające i przedterminowe
 
 § 2. Obwodową komisję wyborczą powołuje się spośród kandydatów zgłoszonych przez pełnomocników wyborczych lub upoważnione przez nich osoby:
 
-- **1)** w liczbie nie mniejszej niż 2/3 ustawowego składu komisji – po jednej osobie zgłoszonej przez każdego z pełnomocników wyborczych reprezentujących komitety wyborcze utworzone przez partie polityczne bądź koalicje partii politycznych, z których list odpowiednio w ostatnich wyborach: wybrano radnych do sejmiku województwa, z tym że kandydatów można zgłaszać tylko na obszarze województwa, na terenie którego komitet wyborczy wprowadził w ostatnich wyborach radnych do sejmiku województwa, albo wybrano posłów do Sejmu; jeżeli liczba takich komitetów wyborczych jest mniejsza niż 2/3 ustawowego składu komisji, prawo wskazania dodatkowej osoby mają pełnomocnicy komitetów wyborczych, o których mowa w pkt 2,
+- **1)** w liczbie niemniejszej niż 2/3 ustawowego składu komisji – po jednej osobie zgłoszonej przez każdego z pełnomocników wyborczych reprezentujących komitety wyborcze utworzone przez partie polityczne bądź koalicje partii politycznych, z których list odpowiednio w ostatnich wyborach: wybrano radnych do sejmiku województwa, z tym że kandydatów można zgłaszać tylko na obszarze województwa, na terenie którego komitet wyborczy wprowadził w ostatnich wyborach radnych do sejmiku województwa, albo wybrano posłów do Sejmu; jeżeli liczba takich komitetów wyborczych jest mniejsza niż 2/3 ustawowego składu komisji, prawo wskazania dodatkowej osoby mają pełnomocnicy komitetów wyborczych, o których mowa w pkt 2,
 - **2)** po jednej osobie zgłoszonej przez każdego z pełnomocników wyborczych reprezentujących pozostałe komitety wyborcze – z zastrzeżeniem § 7.
 
 § 2a. (uchylony)
@@ -2962,7 +2966,7 @@ Wybory uzupełniające i przedterminowe
 
 **Art. 183.**
 
-§ 1. Obwodowe komisje wyborcze w obwodach głosowania utworzonych za granicą powołują konsulowie spośród wyborców mieszkających lub przebywających na obszarze właściwości terytorialnej konsula. Przepisy art. 182 § 5– 10 stosuje się odpowiednio.
+§ 1. Obwodowe komisje wyborcze w obwodach głosowania utworzonych za granicą powołują konsulowie spośród wyborców mieszkających lub przebywających na obszarze właściwości terytorialnej konsula. Przepisy art. 182 § 5–10 stosuje się odpowiednio.
 
 § 2. W skład obwodowych komisji wyborczych w obwodach głosowania utworzonych za granicą powołuje się:
 
@@ -3024,7 +3028,7 @@ Wybory uzupełniające i przedterminowe
 
 § 1. Pracą Krajowego Biura Wyborczego kieruje Szef Krajowego Biura Wyborczego.
 
-§ 2. Szef Krajowego Biura Wyborczego jest kierownikiem urzędu w rozumieniu przepisów ustawy z dnia 16 września 1982 r. o pracownikach urzędów państwowych (Dz. U. z 2023 r. poz. 1917 oraz z 2025 r. poz. 39).
+§ 2. Szef Krajowego Biura Wyborczego jest kierownikiem urzędu w rozumieniu przepisów ustawy z dnia 16 września 1982 r. o pracownikach urzędów państwowych (Dz. U. z 2025 r. poz. 1459 oraz z 2026 r. poz. 26 i 160).
 
 § 3. Jednostkami organizacyjnymi Krajowego Biura Wyborczego są:
 
@@ -3100,7 +3104,7 @@ Wybory uzupełniające i przedterminowe
 
 § 4. Państwowa Komisja Wyborcza określi w drodze uchwały liczbę, tryb i warunki powoływania urzędników wyborczych biorąc pod uwagę konieczność zapewnienia prawidłowego i sprawnego przygotowania, przebiegu wyborów oraz funkcjonowania obwodowych komisji wyborczych.
 
-**Art. 191ca.** W przypadku zagrożenia wykonania zadań, o których mowa w art. 191e § 1, Szef Krajowego Biura Wyborczego może powierzyć, nie dłużej niż na czas danych wyborów, wykonywanie funkcji urzędnika wyborczego osobie niespełniającej wymogów określonych w art. 191b § 1 zdanie drugie.
+**Art. 191ca.** W przypadku zagrożenia wykonania zadań, o których mowa w art. 191e § 1, Szef Krajowego Biura Wyborczego może powierzyć, niedłużej niż na czas danych wyborów, wykonywanie funkcji urzędnika wyborczego osobie niespełniającej wymogów określonych w art. 191b § 1 zdanie drugie.
 
 **Art. 191d.**
 
@@ -3151,13 +3155,13 @@ Wybory uzupełniające i przedterminowe
 
 **Art. 194.**
 
-§ 1. Wybory do Sejmu zarządza Prezydent Rzeczypospolitej, w drodze postanowienia, nie później niż na 90 dni przed upływem 4 lat od rozpoczęcia kadencji Sejmu, wyznaczając wybory na dzień wolny od pracy, przypadający w ciągu 30 dni przed upływem 4 lat od rozpoczęcia kadencji Sejmu. Postanowienie Prezydenta Rzeczypospolitej podaje się do publicznej wiadomości w Biuletynie Informacji Publicznej i ogłasza w Dzienniku Ustaw Rzeczypospolitej Polskiej najpóźniej w 5 dniu od dnia zarządzenia wyborów.
+§ 1. Wybory do Sejmu zarządza Prezydent Rzeczypospolitej, w drodze postanowienia, niepóźniej niż na 90 dni przed upływem 4 lat od rozpoczęcia kadencji Sejmu, wyznaczając wybory na dzień wolny od pracy, przypadający w ciągu 30 dni przed upływem 4 lat od rozpoczęcia kadencji Sejmu. Postanowienie Prezydenta Rzeczypospolitej podaje się do publicznej wiadomości w Biuletynie Informacji Publicznej i ogłasza w Dzienniku Ustaw Rzeczypospolitej Polskiej najpóźniej w 5 dniu od dnia zarządzenia wyborów.
 
 § 2. W postanowieniu, o którym mowa w § 1, Prezydent Rzeczypospolitej, po zasięgnięciu opinii Państwowej Komisji Wyborczej, określa dni, w których upływają terminy wykonania czynności wyborczych przewidzianych w kodeksie (kalendarz wyborczy).
 
 **Art. 195.**
 
-§ 1. W razie skrócenia kadencji Sejmu na mocy jego uchwały lub na mocy postanowienia Prezydenta Rzeczypospolitej Prezydent zarządza wybory, wyznaczając ich datę na dzień przypadający nie później niż w ciągu 45 dni od dnia wejścia w życie uchwały Sejmu o skróceniu swojej kadencji lub od dnia ogłoszenia postanowienia Prezydenta Rzeczypospolitej o skróceniu kadencji Sejmu. Postanowienie Prezydenta Rzeczypospolitej o zarządzeniu wyborów podaje się do publicznej wiadomości w Biuletynie Informacji Publicznej i ogłasza w Dzienniku Ustaw Rzeczypospolitej Polskiej najpóźniej w 5 dniu od dnia jego podpisania. Przepis art. 194 § 2 stosuje się odpowiednio.
+§ 1. W razie skrócenia kadencji Sejmu na mocy jego uchwały lub na mocy postanowienia Prezydenta Rzeczypospolitej Prezydent zarządza wybory, wyznaczając ich datę na dzień przypadający niepóźniej niż w ciągu 45 dni od dnia wejścia w życie uchwały Sejmu o skróceniu swojej kadencji lub od dnia ogłoszenia postanowienia Prezydenta Rzeczypospolitej o skróceniu kadencji Sejmu. Postanowienie Prezydenta Rzeczypospolitej o zarządzeniu wyborów podaje się do publicznej wiadomości w Biuletynie Informacji Publicznej i ogłasza w Dzienniku Ustaw Rzeczypospolitej Polskiej najpóźniej w 5 dniu od dnia jego podpisania. Przepis art. 194 § 2 stosuje się odpowiednio.
 
 § 2. Wybory, o których mowa w § 1, przeprowadza się w trybie i na zasadach określonych w kodeksie, z tym że:
 
@@ -3228,7 +3232,7 @@ Wybory uzupełniające i przedterminowe
 
 § 2. Dokonywanie zmian granic powiatów pociągających za sobą zmiany granic okręgów wyborczych jest niedopuszczalne w okresie 12 miesięcy poprzedzających upływ kadencji Sejmu, jak i w okresie od zarządzenia wyborów w razie skrócenia kadencji Sejmu aż do dnia stwierdzenia ważności wyborów.
 
-§ 3. Sejm dokonuje, z zastrzeżeniem § 5, zmian w podziale na okręgi wyborcze z przyczyn, o których mowa w § 1, nie później niż na 3 miesiące przed dniem, w którym upływa termin zarządzenia wyborów do Sejmu.
+§ 3. Sejm dokonuje, z zastrzeżeniem § 5, zmian w podziale na okręgi wyborcze z przyczyn, o których mowa w § 1, niepóźniej niż na 3 miesiące przed dniem, w którym upływa termin zarządzenia wyborów do Sejmu.
 
 § 4. Ustalenie liczby mieszkańców, o której mowa w § 1, następuje na podstawie danych według stanu na koniec trzeciego kwartału roku poprzedzającego rok, w którym upływa kadencja Sejmu.
 
@@ -3321,11 +3325,11 @@ Wybory uzupełniające i przedterminowe
 
 § 1. Zgłoszenie listy kandydatów powinno zawierać nazwisko, imię (imiona), zawód i miejsce zamieszkania każdego z kandydatów. Nazwiska kandydatów umieszcza się na liście w kolejności ustalonej przez komitet wyborczy.
 
-§ 2. Kandydata oznacza się nazwą lub skrótem nazwy tej partii politycznej, której jest członkiem (nie więcej niż 45 znaków drukarskich, wliczając spacje).
+§ 2. Kandydata oznacza się nazwą lub skrótem nazwy tej partii politycznej, której jest członkiem (niewięcej niż 45 znaków drukarskich, wliczając spacje).
 
 § 3. Osoba zgłaszająca listę może wnosić o oznaczenie kandydata, który nie należy do żadnej partii politycznej, tylko jedną nazwą lub skrótem nazwy partii popierającej danego kandydata; przepis § 2 stosuje się odpowiednio. Fakt poparcia kandydata powinien być potwierdzony pisemnie przez właściwy statutowy organ partii. Wniosek wraz z potwierdzeniem składa się ze zgłoszeniem listy.
 
-§ 4. W zgłoszeniu osoba zgłaszająca listę wskazuje sposób oznaczenia listy na urzędowych obwieszczeniach oraz na karcie do głosowania. Oznaczeniem może być nazwa lub skrót nazwy komitetu wyborczego, o którym mowa w art. 86 § 3 pkt 1, art. 87 § 6 pkt 1 i art. 89 § 5 pkt 1. Oznaczenie może składać się z nie więcej niż 45 znaków drukarskich, wliczając spacje.
+§ 4. W zgłoszeniu osoba zgłaszająca listę wskazuje sposób oznaczenia listy na urzędowych obwieszczeniach oraz na karcie do głosowania. Oznaczeniem może być nazwa lub skrót nazwy komitetu wyborczego, o którym mowa w art. 86 § 3 pkt 1, art. 87 § 6 pkt 1 i art. 89 § 5 pkt 1. Oznaczenie może składać się z niewięcej niż 45 znaków drukarskich, wliczając spacje.
 
 § 5. Do zgłoszenia każdej listy należy dołączyć:
 
@@ -3540,7 +3544,7 @@ Wybory uzupełniające i przedterminowe
 
 **Art. 239.** Państwowa Komisja Wyborcza wręcza posłom zaświadczenia o wyborze.
 
-**Art. 240.** Państwowa Komisja Wyborcza przesyła Prezydentowi Rzeczypospolitej, Marszałkowi Sejmu oraz Sądowi Najwyższemu sprawozdanie z wyborów nie później niż 14 dnia po ogłoszeniu obwieszczenia, o którym mowa w art. 238.
+**Art. 240.** Państwowa Komisja Wyborcza przesyła Prezydentowi Rzeczypospolitej, Marszałkowi Sejmu oraz Sądowi Najwyższemu sprawozdanie z wyborów niepóźniej niż 14 dnia po ogłoszeniu obwieszczenia, o którym mowa w art. 238.
 
 #### Rozdział 8 Ważność wyborów
 
@@ -3570,11 +3574,11 @@ Wybory uzupełniające i przedterminowe
 
 **Art. 244.**
 
-§ 1. Sąd Najwyższy, na podstawie sprawozdania z wyborów przedstawionego przez Państwową Komisję Wyborczą oraz opinii wydanych w wyniku rozpoznania protestów, rozstrzyga o ważności wyborów oraz o ważności wyboru posła, przeciwko któremu wniesiono protest. W postępowaniu stosuje się odpowiednio przepisy ustawy z dnia 8 grudnia 2017 r. o Sądzie Najwyższym (Dz. U. z 2024 r. poz. 622).
+§ 1. Sąd Najwyższy, na podstawie sprawozdania z wyborów przedstawionego przez Państwową Komisję Wyborczą oraz opinii wydanych w wyniku rozpoznania protestów, rozstrzyga o ważności wyborów oraz o ważności wyboru posła, przeciwko któremu wniesiono protest. W postępowaniu stosuje się odpowiednio przepisy ustawy z dnia 8 grudnia 2017 r. o Sądzie Najwyższym (Dz. U. z 2024 r. poz. 622 oraz z 2026 r. poz. 26 i 1123).
 
 § 1a. W sprawach, o których mowa w § 1, Sąd Najwyższy orzeka w składzie całej właściwej izby.
 
-§ 2. Rozstrzygnięcie, o którym mowa w § 1, Sąd Najwyższy podejmuje, w formie uchwały, nie później niż w 90 dniu po dniu wyborów, na posiedzeniu z udziałem Prokuratora Generalnego i Przewodniczącego Państwowej Komisji Wyborczej.
+§ 2. Rozstrzygnięcie, o którym mowa w § 1, Sąd Najwyższy podejmuje, w formie uchwały, niepóźniej niż w 90 dniu po dniu wyborów, na posiedzeniu z udziałem Prokuratora Generalnego i Przewodniczącego Państwowej Komisji Wyborczej.
 
 § 3. Sąd Najwyższy, podejmując uchwałę o nieważności wyborów lub nieważności wyboru posła, stwierdza wygaśnięcie mandatów w zakresie unieważnienia oraz postanawia o przeprowadzeniu wyborów ponownych lub o podjęciu niektórych czynności wyborczych, wskazując czynność, od której należy ponowić postępowanie wyborcze.
 
@@ -3730,7 +3734,7 @@ Wybory uzupełniające i przedterminowe
 - **1)** jeżeli iloraz wynikający z podzielenia liczby mieszkańców okręgu przez jednolitą normę przedstawicielstwa jest równy lub większy od 2 – należy zmniejszyć obszar (zmienić granice) okręgu wyborczego;
 - **2)** jeżeli iloraz wynikający z podzielenia liczby mieszkańców okręgu przez jednolitą normę przedstawicielstwa jest mniejszy niż 0,5 – należy zwiększyć obszar (zmienić granice) okręgu wyborczego.
 
-§ 2. W województwie wybiera się senatorów w liczbie nie mniejszej niż liczba całkowita (bez uwzględnienia ułamka) będąca ilorazem liczby mieszkańców województwa i jednolitej normy przedstawicielstwa, a nie większej niż wymieniona liczba całkowita powiększona o jeden.
+§ 2. W województwie wybiera się senatorów w liczbie niemniejszej niż liczba całkowita (bez uwzględnienia ułamka) będąca ilorazem liczby mieszkańców województwa i jednolitej normy przedstawicielstwa, a niewiększej niż wymieniona liczba całkowita powiększona o jeden.
 
 § 3. Granice i numery poszczególnych okręgów wyborczych a także siedziby okręgowych komisji wyborczych określa załącznik nr 2 do kodeksu.
 
@@ -3865,7 +3869,7 @@ Wybory uzupełniające i przedterminowe
 
 **Art. 277.** Państwowa Komisja Wyborcza wręcza senatorom zaświadczenia o wyborze.
 
-**Art. 278.** Państwowa Komisja Wyborcza przesyła Prezydentowi Rzeczypospolitej, Marszałkowi Senatu oraz Sądowi Najwyższemu sprawozdanie z wyborów nie później niż 14 dnia po ogłoszeniu obwieszczenia, o którym mowa w art. 276.
+**Art. 278.** Państwowa Komisja Wyborcza przesyła Prezydentowi Rzeczypospolitej, Marszałkowi Senatu oraz Sądowi Najwyższemu sprawozdanie z wyborów niepóźniej niż 14 dnia po ogłoszeniu obwieszczenia, o którym mowa w art. 276.
 
 #### Rozdział 9 Wygaśnięcie mandatu senatora i uzupełnienie składu Senatu
 
@@ -3979,9 +3983,9 @@ Wybory uzupełniające i przedterminowe
 
 **Art. 289.**
 
-§ 1. Wybory zarządza Marszałek Sejmu nie wcześniej niż na 7 miesięcy i nie później niż na 6 miesięcy przed upływem kadencji urzędującego Prezydenta Rzeczypospolitej i wyznacza ich datę na dzień wolny od pracy przypadający nie wcześniej niż na 100 dni i nie później niż na 75 dni przed upływem kadencji urzędującego Prezydenta Rzeczypospolitej.
+§ 1. Wybory zarządza Marszałek Sejmu niewcześniej niż na 7 miesięcy i niepóźniej niż na 6 miesięcy przed upływem kadencji urzędującego Prezydenta Rzeczypospolitej i wyznacza ich datę na dzień wolny od pracy przypadający niewcześniej niż na 100 dni i niepóźniej niż na 75 dni przed upływem kadencji urzędującego Prezydenta Rzeczypospolitej.
 
-§ 2. W razie opróżnienia urzędu Prezydenta Rzeczypospolitej Marszałek Sejmu zarządza wybory nie później niż w czternastym dniu po opróżnieniu urzędu i wyznacza datę wyborów na dzień wolny od pracy przypadający w ciągu 60 dni od dnia zarządzenia wyborów.
+§ 2. W razie opróżnienia urzędu Prezydenta Rzeczypospolitej Marszałek Sejmu zarządza wybory niepóźniej niż w czternastym dniu po opróżnieniu urzędu i wyznacza datę wyborów na dzień wolny od pracy przypadający w ciągu 60 dni od dnia zarządzenia wyborów.
 
 **Art. 290.**
 
@@ -4015,7 +4019,7 @@ Wybory uzupełniające i przedterminowe
 
 § 1. Jeżeli w wyborach, o których mowa w art. 289 i art. 292, głosowanie miałoby być przeprowadzone tylko na jednego kandydata, Państwowa Komisja Wyborcza stwierdza ten fakt w drodze uchwały, którą przekazuje Marszałkowi Sejmu, podaje do publicznej wiadomości i ogłasza w Dzienniku Ustaw Rzeczypospolitej Polskiej.
 
-§ 2. Marszałek Sejmu ponownie zarządza wybory nie później niż w 14 dniu od dnia ogłoszenia uchwały Państwowej Komisji Wyborczej w Dzienniku Ustaw. Przepisy art. 289 § 2 i art. 290 stosuje się odpowiednio.
+§ 2. Marszałek Sejmu ponownie zarządza wybory niepóźniej niż w 14 dniu od dnia ogłoszenia uchwały Państwowej Komisji Wyborczej w Dzienniku Ustaw. Przepisy art. 289 § 2 i art. 290 stosuje się odpowiednio.
 
 § 3. Przepis § 1 stosuje się odpowiednio w przypadku braku kandydatów.
 
@@ -4116,7 +4120,7 @@ Wybory uzupełniające i przedterminowe
 
 § 3. Państwowa Komisja Wyborcza postanawia o odmowie rejestracji kandydata, jeżeli kandydat nie posiada prawa wybieralności.
 
-§ 4. Jeżeli zgłoszenie wykazuje wady, Państwowa Komisja Wyborcza niezwłocznie wzywa pełnomocnika wyborczego do usunięcia wskazanych wad zgłoszenia w terminie 2 dni od daty podania do publicznej wiadomości informacji o wadach zgłoszenia. W przypadku nieusunięcia wad w terminie Państwowa Komisja Wyborcza postanawia o odmowie rejestracji kandydata. [§ 4a. Jeżeli liczba prawidłowo złożonych podpisów wyborców popierających zgłoszenie kandydata jest mniejsza niż wymagana, Państwowa Komisja Wyborcza wzywa pełnomocnika wyborczego do uzupełnienia wykazu podpisów, o ile nie upłynął termin, o którym mowa w art. 303 § 1. Uzupełnienie wykazu podpisów jest możliwe do upływu terminu, o którym mowa w art. 303 § 1.] <§ 4a. Jeżeli liczba wyborców prawidłowo udzielających poparcia zgłoszeniu kandydata jest mniejsza niż wymagana, Państwowa Komisja Wyborcza wzywa pełnomocnika wyborczego do uzupełnienia wykazu podpisów lub uzyskania poparcia za pośrednictwem portalu poparcia, o ile nie upłynął termin, o którym mowa w art. 303 § 1. Uzupełnienie wykazu podpisów lub uzyskanie poparcia za pośrednictwem portalu poparcia jest możliwe do upływu terminu, o którym mowa w art. 303 § 1.> [§ 4b. Jeżeli uzupełnienia wykazu podpisów nie dokonano przed upływem terminu, o którym mowa w art. 303 § 1, Państwowa Komisja Wyborcza postanawia o odmowie rejestracji kandydata.] <§ 4b. Jeżeli uzupełnienia, o którym mowa w § 4a, nie dokonano przed upływem terminu, o którym mowa w art. 303 § 1, Państwowa Komisja Wyborcza postanawia o odmowie rejestracji kandydata.>
+§ 4. Jeżeli zgłoszenie wykazuje wady, Państwowa Komisja Wyborcza niezwłocznie wzywa pełnomocnika wyborczego do usunięcia wskazanych wad zgłoszenia w terminie 2 dni od daty podania do publicznej wiadomości informacji o wadach zgłoszenia. W przypadku nieusunięcia wad w terminie Państwowa Komisja Wyborcza postanawia o odmowie rejestracji kandydata. [§ 4a. Jeżeli liczba prawidłowo złożonych podpisów wyborców popierających zgłoszenie kandydata jest mniejsza niż wymagana, Państwowa Komisja Wyborcza wzywa pełnomocnika wyborczego do uzupełnienia wykazu podpisów, o ile nie upłynął termin, o którym mowa w art. 303 § 1. Uzupełnienie wykazu podpisów jest możliwe do upływu terminu, o którym mowa w art. 303 § 1.] <§ 4a. Jeżeli liczba wyborców prawidłowo udzielających poparcia zgłoszeniu kandydata jest mniejsza niż wymagana, Państwowa Komisja Wyborcza wzywa pełnomocnika wyborczego do uzupełnienia wykazu podpisów lub uzyskania poparcia za pośrednictwem portalu poparcia, o ile nie upłynął termin, o którym mowa w art. 303 § 1. Uzupełnienie wykazu podpisów lub uzyskanie poparcia za pośrednictwem portalu poparcia jest możliwe do upływu terminu, o którym mowa w art. 303 § 1.> [4b. Jeżeli uzupełnienia wykazu podpisów nie dokonano przed upływem terminu, o którym mowa w art. 303 § 1, Państwowa Komisja Wyborcza postanawia o odmowie rejestracji kandydata.] <§ 4b. Jeżeli uzupełnienia, o którym mowa w § 4a, nie dokonano przed upływem terminu, o którym mowa w art. 303 § 1, Państwowa Komisja Wyborcza postanawia o odmowie rejestracji kandydata.>
 
 § 5. Postanowienie Państwowej Komisji Wyborczej, o którym mowa w § 3, 4 i 4b, wraz z uzasadnieniem, podaje się niezwłocznie do publicznej wiadomości oraz doręcza się pełnomocnikowi wyborczemu.
 
@@ -4155,7 +4159,7 @@ Wybory uzupełniające i przedterminowe
 - **1)** oddany na karcie do głosowania, na której wyborca umieścił znak „x” przy więcej niż jednym nazwisku kandydata;
 - **2)** oddany na karcie do głosowania, na której wyborca nie umieścił znaku „x” przy żadnym z nazwisk kandydatów.
 
-#### Rozdział 5 Ustalanie wyników głosowania i wyboru Prezydenta Rzeczypospolitej. Ważność wyborów
+#### Rozdział 5 Ustalanie wyników głosowania i wyboru Prezydenta Rzeczypospolitej.
 
 **Art. 313.** Obwodowa komisja wyborcza po ustaleniu wyników wyborów sporządza protokół głosowania w obwodzie w wyborach na Prezydenta Rzeczypospolitej i przekazuje go okręgowej komisji wyborczej.
 
@@ -4199,11 +4203,11 @@ Wybory uzupełniające i przedterminowe
 
 § 3. Państwowa Komisja Wyborcza podaje do publicznej wiadomości w formie obwieszczenia wyniki ponownego głosowania i wynik wyborów. Obwieszczenie Państwowej Komisji Wyborczej podlega ogłoszeniu w Dzienniku Ustaw Rzeczypospolitej Polskiej.
 
-**Art. 320.** Nie później niż 14 dnia po podaniu do publicznej wiadomości wyników wyborów, Państwowa Komisja Wyborcza przesyła Marszałkowi Sejmu i Sądowi Najwyższemu sprawozdanie z wyborów.
+**Art. 320.** Niepóźniej niż 14 dnia po podaniu do publicznej wiadomości wyników wyborów, Państwowa Komisja Wyborcza przesyła Marszałkowi Sejmu i Sądowi Najwyższemu sprawozdanie z wyborów.
 
 **Art. 321.**
 
-§ 1. Protest przeciwko wyborowi Prezydenta Rzeczypospolitej wnosi się na piśmie do Sądu Najwyższego nie później niż w ciągu 14 dni od dnia podania wyników wyborów do publicznej wiadomości przez Państwową Komisję Wyborczą. Nadanie w tym terminie protestu w polskiej placówce pocztowej operatora wyznaczonego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe jest równoznaczne z wniesieniem go do Sądu Najwyższego.
+§ 1. Protest przeciwko wyborowi Prezydenta Rzeczypospolitej wnosi się na piśmie do Sądu Najwyższego niepóźniej niż w ciągu 14 dni od dnia podania wyników wyborów do publicznej wiadomości przez Państwową Komisję Wyborczą. Nadanie w tym terminie protestu w polskiej placówce pocztowej operatora wyznaczonego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe jest równoznaczne z wniesieniem go do Sądu Najwyższego.
 
 § 2. W odniesieniu do wyborcy przebywającego za granicą lub na polskim statku morskim wymogi wymienione w § 1 uważa się za spełnione, jeżeli protest został złożony odpowiednio właściwemu terytorialnie konsulowi lub kapitanowi statku. Wyborca obowiązany jest dołączyć do protestu zawiadomienie o ustanowieniu swojego pełnomocnika zamieszkałego w kraju lub pełnomocnika do doręczeń zamieszkałego w kraju, pod rygorem pozostawienia protestu bez biegu.
 
@@ -4285,7 +4289,7 @@ Wybory uzupełniające i przedterminowe
 
 § 1. Wybory posłów do Parlamentu Europejskiego odbywają się w okresie wyborczym ustalonym w przepisach prawa Unii Europejskiej.
 
-§ 2. Wybory zarządza Prezydent Rzeczypospolitej, w drodze postanowienia, nie później niż na 90 dni przed dniem wyborów, wyznaczając ich datę na dzień wolny od pracy przypadający w okresie wyborczym, o którym mowa w § 1.
+§ 2. Wybory zarządza Prezydent Rzeczypospolitej, w drodze postanowienia, niepóźniej niż na 90 dni przed dniem wyborów, wyznaczając ich datę na dzień wolny od pracy przypadający w okresie wyborczym, o którym mowa w § 1.
 
 **Art. 332.**
 
@@ -4379,7 +4383,7 @@ Wybory uzupełniające i przedterminowe
 
 § 4. Jeżeli z informacji, o której mowa w § 3, wynika, że kandydat złożył nieprawdziwe oświadczenie, o którym mowa w art. 344 § 1 pkt 2, informację tę w odniesieniu do kandydatów, którzy zostali wybrani na posłów do Parlamentu Europejskiego, minister właściwy do spraw informatyzacji przekazuje Marszałkowi Sejmu.
 
-**Art. 344c.** W przypadku otrzymania od państwa członkowskiego Unii Europejskiej zapytania w sprawie ustalenia prawa wybieralności kandydata będącego obywatelem polskim, minister właściwy do spraw informatyzacji niezwłocznie, nie później jednak niż w terminie 5 dni roboczych od dnia otrzymania zapytania, przekazuje temu państwu informację w tym zakresie.
+**Art. 344c.** W przypadku otrzymania od państwa członkowskiego Unii Europejskiej zapytania w sprawie ustalenia prawa wybieralności kandydata będącego obywatelem polskim, minister właściwy do spraw informatyzacji niezwłocznie, niepóźniej jednak niż w terminie 5 dni roboczych od dnia otrzymania zapytania, przekazuje temu państwu informację w tym zakresie.
 
 **Art. 345.**
 
@@ -4543,7 +4547,7 @@ Wybory uzupełniające i przedterminowe
 
 **Art. 362.**
 
-§ 1. Państwowa Komisja Wyborcza przesyła Prezydentowi Rzeczypospolitej, Marszałkowi Sejmu i Sądowi Najwyższemu sprawozdanie z wyborów oraz wręcza posłom do Parlamentu Europejskiego zaświadczenia o wyborze nie później niż 14. dnia po ogłoszeniu obwieszczenia, o którym mowa w art. 361.
+§ 1. Państwowa Komisja Wyborcza przesyła Prezydentowi Rzeczypospolitej, Marszałkowi Sejmu i Sądowi Najwyższemu sprawozdanie z wyborów oraz wręcza posłom do Parlamentu Europejskiego zaświadczenia o wyborze niepóźniej niż 14. dnia po ogłoszeniu obwieszczenia, o którym mowa w art. 361.
 
 § 2. Marszałek Sejmu niezwłocznie po ogłoszeniu obwieszczenia, o którym mowa w art. 361, przesyła Przewodniczącemu Parlamentu Europejskiego zawiadomienie o wyborze posłów do Parlamentu Europejskiego i inne wymagane przez Parlament Europejski dokumenty.
 
@@ -4611,7 +4615,7 @@ Wybory uzupełniające i przedterminowe
 
 § 6. Jeżeli obsadzenie mandatu posła do Parlamentu Europejskiego w trybie określonym w § 1–3 byłoby niemożliwe z powodu braku kandydatów, którym mandat można przydzielić, Marszałek Sejmu o przysługującym pierwszeństwie do mandatu zawiadamia, na podstawie obwieszczenia, o którym mowa w art. 361, kandydata z innej listy kandydatów tego samego komitetu wyborczego, który w wyborach otrzymał największą liczbę głosów, o ile nie uzyskał mandatu.
 
-§ 7. O obsadzeniu mandatu postanawia Marszałek Sejmu. Przepisy art. 366 § 2– 4 stosuje się odpowiednio.
+§ 7. O obsadzeniu mandatu postanawia Marszałek Sejmu. Przepisy art. 366 § 2–4 stosuje się odpowiednio.
 
 ### DZIAŁ VII Wybory do organów stanowiących jednostek samorządu terytorialnego
 
@@ -4629,11 +4633,11 @@ Wybory uzupełniające i przedterminowe
 
 **Art. 371.**
 
-§ 1. Wybory do rad zarządza się nie wcześniej niż na 4 miesiące i nie później niż na 3 miesiące przed upływem kadencji rad. Datę wyborów wyznacza się na dzień wolny od pracy przypadający nie wcześniej niż na 30 dni i nie później niż na 7 dni przed upływem kadencji rad.
+§ 1. Wybory do rad zarządza się niewcześniej niż na 4 miesiące i niepóźniej niż na 3 miesiące przed upływem kadencji rad. Datę wyborów wyznacza się na dzień wolny od pracy przypadający niewcześniej niż na 30 dni i niepóźniej niż na 7 dni przed upływem kadencji rad.
 
 § 2. Prezes Rady Ministrów, po zasięgnięciu opinii Państwowej Komisji Wyborczej, wyznacza, w drodze rozporządzenia, datę wyborów zgodnie z § 1 oraz określa dni, w których upływają terminy wykonania czynności wyborczych przewidzianych w kodeksie (kalendarz wyborczy).
 
-§ 3. Rozporządzenie, o którym mowa w § 2, podaje się niezwłocznie do publicznej wiadomości i ogłasza w Dzienniku Ustaw Rzeczypospolitej Polskiej nie później niż w terminie 2 dni od dnia zarządzenia wyborów.
+§ 3. Rozporządzenie, o którym mowa w § 2, podaje się niezwłocznie do publicznej wiadomości i ogłasza w Dzienniku Ustaw Rzeczypospolitej Polskiej niepóźniej niż w terminie 2 dni od dnia zarządzenia wyborów.
 
 **Art. 372.**
 
@@ -4647,7 +4651,7 @@ Wybory uzupełniające i przedterminowe
 
 § 2. Ustalenie liczby radnych dla każdej rady następuje na podstawie ustalonej w Centralnym Rejestrze Wyborców liczby mieszkańców tej gminy na koniec kwartału poprzedzającego rozpoczęcie okresu, o którym mowa w art. 374.
 
-**Art. 374.** Zarządzenie wojewody ustalające liczbę radnych wybieranych do rad ogłasza się w wojewódzkim dzienniku urzędowym i podaje do publicznej wiadomości, w formie obwieszczenia, w każdej gminie nie wcześniej niż na 6 miesięcy i nie później niż na 4 miesiące przed upływem kadencji. Po jednym egzemplarzu zarządzenia przekazuje się niezwłocznie każdej właściwej radzie i komisarzowi wyborczemu oraz przesyła do Państwowej Komisji Wyborczej.
+**Art. 374.** Zarządzenie wojewody ustalające liczbę radnych wybieranych do rad ogłasza się w wojewódzkim dzienniku urzędowym i podaje do publicznej wiadomości, w formie obwieszczenia, w każdej gminie niewcześniej niż na 6 miesięcy i niepóźniej niż na 4 miesiące przed upływem kadencji. Po jednym egzemplarzu zarządzenia przekazuje się niezwłocznie każdej właściwej radzie i komisarzowi wyborczemu oraz przesyła do Państwowej Komisji Wyborczej.
 
 **Art. 375.**
 
@@ -4796,9 +4800,7 @@ Wybory uzupełniające i przedterminowe
 
 § 3. Przepisy § 1 pkt 1 i 2 stosuje się odpowiednio w przypadku radnego stale zamieszkałego na obszarze okręgu wyborczego lub jego części włączanego do sąsiedniej jednostki, a wybranego w innym okręgu wyborczym włączanym także w całości lub w części do tej jednostki.
 
-§ 4. W przypadku zmiany składu rady z przyczyn, o których mowa w § 1 pkt 1 i 2 oraz w § 3, rada działa w zmienionym składzie do końca kadencji, z zastrzeżeniem
-
-§ 5. Zmiany w składach rad ogłasza, w formie obwieszczenia, komisarz wyborczy w wojewódzkim dzienniku urzędowym.
+§ 4. W przypadku zmiany składu rady z przyczyn, o których mowa w § 1 pkt 1 i 2 oraz w § 3, rada działa w zmienionym składzie do końca kadencji, z zastrzeżeniem § 5. Zmiany w składach rad ogłasza, w formie obwieszczenia, komisarz wyborczy w wojewódzkim dzienniku urzędowym.
 
 § 5. Jeżeli w wyniku zmian, o których mowa w § 4, skład rady zmniejszył się poniżej 3/5 ustawowej liczby radnych, rada jednostki zostaje z mocy prawa rozwiązana.
 
@@ -4918,7 +4920,7 @@ Wybory uzupełniające i przedterminowe
 § 3. Do zawiadomień, o których mowa w § 1 i 2, załącza się:
 
 - **1)** oświadczenia pełnomocnika wyborczego i pełnomocnika finansowego komitetu wyborczego o przyjęciu pełnomocnictwa, a w wypadku pełnomocnika finansowego – również o spełnieniu przez niego wymogów, o których mowa w art. 127 § 2 i 3;
-- **2)** uwierzytelniony odpis z Krajowego Rejestru Sądowego albo zaświadczenie o wpisie stowarzyszenia zwykłego do ewidencji, o której mowa w ustawie z dnia 7 kwietnia 1989 r. – Prawo o stowarzyszeniach (Dz. U. z 2020 r. poz. 2261);
+- **2)** uwierzytelniony odpis z Krajowego Rejestru Sądowego albo zaświadczenie o wpisie stowarzyszenia zwykłego do ewidencji, o której mowa w ustawie z dnia 7 kwietnia 1989 r. – Prawo o stowarzyszeniach (Dz. U. z 2020 r. poz. 2261 oraz z 2026 r. poz. 316 i 346);
 - **3)** wyciąg ze statutu albo regulaminu działalności organizacji wskazujący organ upoważniony do jej reprezentowania na zewnątrz;
 - **4)** fakultatywnie symbol graficzny komitetu wyborczego w formie papierowej oraz elektronicznej.
 
@@ -5087,11 +5089,11 @@ Wybory uzupełniające i przedterminowe
 
 **Art. 420.**
 
-§ 1. Na postanowienie komisarza wyborczego w sprawach okręgów wyborczych zainteresowanej radzie gminy, a także wyborcom w liczbie co najmniej 15, przysługuje prawo wniesienia skargi do Naczelnego Sądu Administracyjnego w terminie 3 dni od daty podania do publicznej wiadomości postanowienia, o którym mowa w art. 419 § 4. Skargę wnosi się za pośrednictwem komisarza wyborczego. Komisarz wyborczy w terminie 2 dni przekazuje skargę Naczelnemu Sądowi Administracyjnemu wraz z kompletnymi i uporządkowanymi aktami sprawy i odpowiedzią na skargę oraz informacją o posiadaniu praw wyborczych przez wnoszących skargę, w postaci papierowej lub elektronicznej. Naczelny Sąd Administracyjny rozpoznaje sprawę na posiedzeniu niejawnym w składzie trzech sędziów nie później niż w ciągu 5 dni od dnia jej wpływu i wydaje orzeczenie, doręczając je niezwłocznie wnoszącym skargę oraz komisarzowi wyborczemu. Od orzeczenia Naczelnego Sądu Administracyjnego nie przysługuje środek prawny.
+§ 1. Na postanowienie komisarza wyborczego w sprawach okręgów wyborczych zainteresowanej radzie gminy, a także wyborcom w liczbie co najmniej 15, przysługuje prawo wniesienia skargi do Naczelnego Sądu Administracyjnego w terminie 3 dni od daty podania do publicznej wiadomości postanowienia, o którym mowa w art. 419 § 4. Skargę wnosi się za pośrednictwem komisarza wyborczego. Komisarz wyborczy w terminie 2 dni przekazuje skargę Naczelnemu Sądowi Administracyjnemu wraz z kompletnymi i uporządkowanymi aktami sprawy i odpowiedzią na skargę oraz informacją o posiadaniu praw wyborczych przez wnoszących skargę, w postaci papierowej lub elektronicznej. Naczelny Sąd Administracyjny rozpoznaje sprawę na posiedzeniu niejawnym w składzie trzech sędziów niepóźniej niż w ciągu 5 dni od dnia jej wpływu i wydaje orzeczenie, doręczając je niezwłocznie wnoszącym skargę oraz komisarzowi wyborczemu. Od orzeczenia Naczelnego Sądu Administracyjnego nie przysługuje środek prawny.
 
 § 2. (uchylony)
 
-§ 3. W zakresie nieuregulowanym w kodeksie do postępowania przed Naczelnym Sądem Administracyjnym stosuje się odpowiednio przepisy ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2024 r. poz. 935 i 1685) dotyczące spraw ze skarg, o których mowa w art. 3 § 2 pkt 1 tej ustawy, z wyłączeniem art. 52–55, art. 61 § 2–6, art. 90, art. 91 § 2, art. 93, art. 96–122, art. 145 § 1 pkt 1 lit. b, pkt 2 i 3 oraz art. 243–262, z tym, że termin, o którym mowa w art. 193 tej ustawy wynosi 5 dni.
+§ 3. W zakresie nieuregulowanym w kodeksie do postępowania przed Naczelnym Sądem Administracyjnym stosuje się odpowiednio przepisy ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2026 r. poz. 143 i 846) dotyczące spraw ze skarg, o których mowa w art. 3 § 2 pkt 1 tej ustawy, z wyłączeniem art. 52–55, art. 61 § 2–6, art. 90, art. 91 § 2, art. 93, art. 96–122, art. 145 § 1 pkt 1 lit. b, pkt 2 i 3 oraz art. 243–262, z tym, że termin, o którym mowa w art. 193 tej ustawy wynosi 5 dni.
 
 **Art. 421.**
 
@@ -5141,7 +5143,7 @@ Wybory uzupełniające i przedterminowe
 
 § 5. W przypadku zgłoszenia kandydatury obywatela polskiego urodzonego przed dniem 1 sierpnia 1972 r. do pisemnej zgody kandydata na kandydowanie dołącza się również oświadczenie, o którym mowa w art. 7 ust. 1 ustawy z dnia 18 października 2006 r. o ujawnianiu informacji o dokumentach organów bezpieczeństwa państwa z lat 1944–1990 oraz treści tych dokumentów, albo informację, o której mowa w art. 7 ust. 3a tej ustawy.
 
-§ 6. W zgłoszeniu można wnosić o oznaczenie kandydatury nazwą lub skrótem nazwy partii politycznej lub organizacji popierającej kandydata (nie więcej jednak niż jedną nazwą lub jednym skrótem nazwy składającymi się z nie więcej niż 45 znaków drukarskich, wliczając spacje). Fakt poparcia kandydatury powinien być potwierdzony pisemnie przez właściwy statutowo organ partii lub organizacji; potwierdzenie składa się łącznie ze zgłoszeniem.
+§ 6. W zgłoszeniu można wnosić o oznaczenie kandydatury nazwą lub skrótem nazwy partii politycznej lub organizacji popierającej kandydata (niewięcej jednak niż jedną nazwą lub jednym skrótem nazwy składającymi się z niewięcej niż 45 znaków drukarskich, wliczając spacje). Fakt poparcia kandydatury powinien być potwierdzony pisemnie przez właściwy statutowo organ partii lub organizacji; potwierdzenie składa się łącznie ze zgłoszeniem.
 
 § 7. Do zgłoszenia listy kandydatów należy dołączyć dokument potwierdzający przyjęcie przez właściwy organ wyborczy zawiadomienia o utworzeniu komitetu wyborczego.
 
@@ -5362,7 +5364,7 @@ Wybory uzupełniające i przedterminowe
 
 **Art. 456.**
 
-§ 1. Na postanowienie komisarza wyborczego w sprawach okręgów wyborczych zainteresowanej radzie powiatu, radzie gminy, a także wyborcom w liczbie co najmniej 15, przysługuje prawo wniesienia skargi do Naczelnego Sądu Administracyjnego w terminie 3 dni od daty podania do publicznej wiadomości postanowienia, o którym mowa w art. 455. Skargę wnosi się za pośrednictwem komisarza wyborczego. Komisarz wyborczy w terminie 2 dni przekazuje skargę Naczelnemu Sądowi Administracyjnemu wraz z kompletnymi i uporządkowanymi aktami sprawy i odpowiedzią na skargę oraz informacją o posiadaniu praw wyborczych przez wnoszących skargę, w postaci papierowej lub elektronicznej. Naczelny Sąd Administracyjny rozpoznaje sprawę na posiedzeniu niejawnym w składzie trzech sędziów nie później niż w ciągu 5 dni od dnia jej wpływu i wydaje orzeczenie, doręczając je niezwłocznie wnoszącym skargę oraz komisarzowi wyborczemu. Od orzeczenia Naczelnego Sądu Administracyjnego nie przysługuje środek prawny. Przepis art. 420 § 3 stosuje się.
+§ 1. Na postanowienie komisarza wyborczego w sprawach okręgów wyborczych zainteresowanej radzie powiatu, radzie gminy, a także wyborcom w liczbie co najmniej 15, przysługuje prawo wniesienia skargi do Naczelnego Sądu Administracyjnego w terminie 3 dni od daty podania do publicznej wiadomości postanowienia, o którym mowa w art. 455. Skargę wnosi się za pośrednictwem komisarza wyborczego. Komisarz wyborczy w terminie 2 dni przekazuje skargę Naczelnemu Sądowi Administracyjnemu wraz z kompletnymi i uporządkowanymi aktami sprawy i odpowiedzią na skargę oraz informacją o posiadaniu praw wyborczych przez wnoszących skargę, w postaci papierowej lub elektronicznej. Naczelny Sąd Administracyjny rozpoznaje sprawę na posiedzeniu niejawnym w składzie trzech sędziów niepóźniej niż w ciągu 5 dni od dnia jej wpływu i wydaje orzeczenie, doręczając je niezwłocznie wnoszącym skargę oraz komisarzowi wyborczemu. Od orzeczenia Naczelnego Sądu Administracyjnego nie przysługuje środek prawny. Przepis art. 420 § 3 stosuje się.
 
 § 2. (uchylony)
 
@@ -5777,7 +5779,7 @@ Wybory uzupełniające i przedterminowe
 
 **Art. 501.** Kto, w związku z wyborami, prowadząc agitację wyborczą na rzecz komitetów wyborczych lub kandydata albo kandydatów organizuje loterie fantowe lub innego rodzaju gry losowe albo konkursy, w których wygranymi są nagrody pieniężne lub przedmioty o wartości wyższej niż wartość przedmiotów zwyczajowo używanych w celach reklamowych lub promocyjnych – podlega grzywnie od 5000 do 50 000 złotych.
 
-**Art. 502.** Kto, w związku z wyborami, podaje lub dostarcza, w ramach prowadzonej agitacji wyborczej, napoje alkoholowe nieodpłatnie lub po cenach sprzedaży netto możliwych do uzyskania, nie wyższych od cen nabycia lub kosztów wytworzenia – podlega grzywnie od 5000 do 50 000 złotych.
+**Art. 502.** Kto, w związku z wyborami, podaje lub dostarcza, w ramach prowadzonej agitacji wyborczej, napoje alkoholowe nieodpłatnie lub po cenach sprzedaży netto możliwych do uzyskania, niewyższych od cen nabycia lub kosztów wytworzenia – podlega grzywnie od 5000 do 50 000 złotych.
 
 **Art. 503.** Kto, w związku z wyborami, udziela korzyści majątkowej jednego komitetu innemu komitetowi wyborczemu – podlega karze grzywny od 1000 do 10 000 zł.
 
@@ -5865,8 +5867,4 @@ Wybory uzupełniające i przedterminowe
 ### DZIAŁ X Przepis końcowy
 
 **Art. 517.** Ustawa wchodzi w życie w terminie określonym w ustawie – Przepisy wprowadzające ustawę – Kodeks wyborczy.
-
-## Załączniki do ustawy z dnia 5 2011 r. (Dz. U. z 2025 r. poz.
-
-Załącznik Załącznik Załącznik
 

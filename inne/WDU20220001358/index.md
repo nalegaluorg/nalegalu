@@ -22,9 +22,9 @@ source: pdf
 | Typ aktu | Ustawa |
 | Status | obowiązujący |
 | W mocy | tak |
-| Data ogłoszenia | 2022-06-26 |
+| Data ogłoszenia | 2022-05-26 |
 | Data wydania | 2022-06-29 |
-| Ostatnia zmiana | 2024-03-14 |
+| Ostatnia zmiana | 2026-10-30 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20220001358) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2022/1358/text.pdf) |
 
 **Art. 1.** Ustawa określa warunki nabywania prawa do kolejnego w 2022 r. dodatkowego rocznego świadczenia pieniężnego, zwanego dalej „dodatkowym świadczeniem”, oraz zasady jego wypłaty.

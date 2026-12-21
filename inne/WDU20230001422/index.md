@@ -22,7 +22,6 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2023-07-05 |
 | Data wydania | 2023-07-25 |
-| Wejście w życie | 2023-08-01 |
 | Ostatnia zmiana | 2026-06-19 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230001422) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/1422/text.pdf) |
 

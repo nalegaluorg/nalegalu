@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1999-05-21 |
 | Data wydania | 1999-06-15 |
-| Ostatnia zmiana | 2026-06-03 |
+| Ostatnia zmiana | 2026-12-08 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19990530549) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1999/549/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne

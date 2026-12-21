@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2003-04-24 |
 | Data wydania | 2003-05-29 |
-| Ostatnia zmiana | 2026-01-30 |
+| Ostatnia zmiana | 2026-12-14 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20030960873) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2003/873/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne
@@ -108,7 +108,7 @@ source: pdf
 - **12)** działalności wspomagającej rozwój techniki, wynalazczości i innowacyjności oraz rozpowszechnianie i wdrażanie nowych rozwiązań technicznych w praktyce gospodarczej;
 - **13)** działalności wspomagającej rozwój wspólnot i społeczności lokalnych;
 - **14)** nauki, szkolnictwa wyższego, edukacji, oświaty i wychowania;
-- **15)** działalności na rzecz dzieci i młodzieży, w tym wypoczynku dzieci i młodzieży;
+- **15)** działalności na rzecz dzieci i młodzieży, w tym pracy z młodzieżą oraz wypoczynku dzieci i młodzieży;
 - **16)** kultury, sztuki, ochrony dóbr kultury i dziedzictwa narodowego;
 - **17)** wspierania i upowszechniania kultury fizycznej;
 - **18)** ekologii i ochrony zwierząt oraz ochrony dziedzictwa przyrodniczego;
@@ -117,7 +117,7 @@ source: pdf
 - **21)** obronności państwa i działalności Sił Zbrojnych Rzeczypospolitej Polskiej;
 - **22)** upowszechniania i ochrony wolności i praw człowieka oraz swobód obywatelskich, a także działań wspomagających rozwój demokracji;
 - **22a)** udzielania nieodpłatnego poradnictwa obywatelskiego;
-- **23)** ratownictwa i ochrony ludności;
+- **23)** ratownictwa, ochrony ludności i obrony cywilnej;
 - **24)** pomocy ofiarom katastrof, klęsk żywiołowych, konfliktów zbrojnych i wojen w kraju i za granicą;
 - **25)** upowszechniania i ochrony praw konsumentów;
 - **26)** działalności na rzecz integracji europejskiej oraz rozwijania kontaktów i współpracy między społeczeństwami;
@@ -179,6 +179,10 @@ source: pdf
 - **1)** powierzania wykonywania zadań publicznych, wraz z udzieleniem dotacji na finansowanie ich realizacji, lub
 - **2)** wspierania wykonywania zadań publicznych, wraz z udzieleniem dotacji na dofinansowanie ich realizacji.
 
+4a. W przypadku zlecania realizacji zadania publicznego w formie, o której mowa w ust. 4 pkt 2, organizacje pozarządowe i podmioty wymienione w art. 3 ust. 3 zapewniają wkłady rzeczowe lub osobowe służące realizacji tego zadania. Jeżeli organ administracji publicznej zlecający realizację zadania publicznego dopuszcza taką możliwość, organizacje pozarządowe i podmioty wymienione w art. 3 ust. 3 mogą dokonać zastąpienia całości lub części wkładów rzeczowych lub osobowych środkami finansowymi własnymi lub środkami finansowymi pochodzącymi z innych źródeł. Informację o dokonaniu zastąpienia wkładów rzeczowych lub osobowych środkami finansowymi zawiera się w ofercie realizacji zadania publicznego.
+
+4b. W przypadku dofinansowania przez jednostki samorządu terytorialnego inwestycji związanych z realizacją zadania publicznego, o których mowa w art. 221 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych, organizacje pozarządowe i podmioty wymienione w art. 3 ust. 3 zapewniają środki finansowe własne lub środki finansowe pochodzące z innych źródeł, służące realizacji tych inwestycji.
+
 5. Organ stanowiący jednostki samorządu terytorialnego określa, w drodze uchwały, szczegółowy sposób konsultowania z radami działalności pożytku publicznego lub organizacjami pozarządowymi i podmiotami wymienionymi w art. 3 ust. 3 projektów aktów prawa miejscowego w dziedzinach dotyczących działalności statutowej tych organizacji.
 
 6. Organ administracji publicznej może po konsultacjach z organizacjami pozarządowymi i podmiotami wymienionymi w art. 3 ust. 3 tworzyć i prowadzić jednostki organizacyjne, których celem jest działalność, o której mowa w art. 4 ust. 1 pkt 33 i 34.
@@ -228,6 +232,77 @@ source: pdf
 3. Organ administracji rządowej nie później niż do dnia 30 kwietnia każdego roku ogłasza w Biuletynie Informacji Publicznej sprawozdanie z realizacji programu współpracy za rok poprzedni.
 
 **Art. 5c.** Minister, po zasięgnięciu opinii Rady Działalności Pożytku Publicznego, zwanej dalej „Radą”, może w zakresie swojej właściwości opracować resortowe programy wspierania rozwoju organizacji pozarządowych oraz podmiotów wymienionych w art. 3 ust. 3 oraz finansowo wspierać te programy, w szczególności w trybie, o którym mowa w art. 11.
+
+### DZIAŁ IA Dzień Społeczeństwa Obywatelskiego i odznaka „Za Zasługi dla Społeczeństwa Obywatelskiego”
+
+**Art. 5d.** Dzień 24 kwietnia ustanawia się Dniem Społeczeństwa Obywatelskiego.
+
+**Art. 5e.**
+
+1. Ustanawia się odznakę „Za Zasługi dla Społeczeństwa Obywatelskiego”, zwaną dalej „odznaką”.
+
+2. Odznaka jest zaszczytnym, honorowym wyróżnieniem, które może być nadawane za szczególne zasługi na rzecz społeczeństwa obywatelskiego.
+
+3. Odznakę nadaje Przewodniczący Komitetu z własnej inicjatywy albo na wniosek:
+
+- **1)** Rady;
+- **2)** co najmniej 10 organizacji pozarządowych lub podmiotów wymienionych w art. 3 ust. 3.
+
+4. Odznaka może być nadana tej samej osobie tylko raz.
+
+5. W sprawach o nadanie odznaki nie stosuje się przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).
+
+**Art. 5f.**
+
+1. Wniosek o nadanie odznaki zawiera:
+
+- **1)** dane osoby przedstawionej do wyróżnienia:
+    - **a)** imię (imiona) i nazwisko,
+    - **b)** numer PESEL, jeżeli posiada;
+
+- **2)** uzasadnienie nadania odznaki, ze szczególnym uwzględnieniem zasług osoby przedstawionej do wyróżnienia;
+- **3)** wskazanie wnioskodawcy i jego danych kontaktowych;
+- **4)** imię, nazwisko i podpis osoby działającej w imieniu wnioskodawcy;
+- **5)** datę wniosku.
+
+2. Odznaka jest wręczana wraz z dyplomem potwierdzającym jej nadanie.
+
+**Art. 5g.**
+
+1. Przewodniczący Komitetu prowadzi ewidencję osób wyróżnionych odznaką, zwaną dalej „ewidencją”.
+
+2. Ewidencja jest prowadzona w celu:
+
+- **1)** realizacji wymagania określonego w art. 5e ust. 4;
+- **2)** możliwości realizacji zadań określonych w art. 5h ust. 1 i 3.
+
+3. Ewidencja obejmuje następujące dane:
+
+- **1)** imię (imiona) i nazwisko osoby wyróżnionej odznaką;
+- **2)** numer PESEL osoby wyróżnionej odznaką, jeżeli posiada;
+- **3)** datę nadania odznaki.
+
+4. Przewodniczący Komitetu dokonuje wpisu danych, o których mowa w ust. 3, do ewidencji po nadaniu odznaki osobie wyróżnionej.
+
+5. Administratorem danych, o których mowa w ust. 3, jest Przewodniczący Komitetu.
+
+6. Okres przechowywania danych w ewidencji wynosi 80 lat.
+
+**Art. 5h.**
+
+1. W przypadku zniszczenia lub utraty odznaki Przewodniczący Komitetu wydaje za opłatą, na wniosek osoby wyróżnionej odznaką, wtórny egzemplarz odznaki.
+
+2. Opłata, o której mowa w ust. 1, jest ustalana w wysokości kosztów wydania wtórnego egzemplarza odznaki, z tym że jej wysokość nie może przekraczać 5 % minimalnego wynagrodzenia za pracę ustalonego na podstawie przepisów ustawy z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę (Dz. U. z 2024 r. poz. 1773), obowiązującego w danym roku kalendarzowym. Opłata stanowi dochód budżetu państwa.
+
+3. W przypadku zniszczenia lub utraty dyplomu potwierdzającego nadanie odznaki Przewodniczący Komitetu wydaje nieodpłatnie, na wniosek osoby wyróżnionej odznaką, wtórny egzemplarz dyplomu potwierdzającego jej nadanie.
+
+**Art. 5i.** Przewodniczący Komitetu określi, w drodze rozporządzenia:
+
+- **1)** wzór wniosku o nadanie odznaki i sposób jego składania,
+- **2)** sposób postępowania w sprawach o nadanie odznaki oraz wydanie wtórnego egzemplarza odznaki lub dyplomu potwierdzającego nadanie odznaki,
+- **3)** wzór odznaki i wzór dyplomu potwierdzającego nadanie odznaki,
+- **4)** sposób noszenia odznaki,
+- **5)** wysokość opłaty za wydanie wtórnego egzemplarza odznaki i sposób wnoszenia tej opłaty – mając na uwadze konieczność ujednolicenia wzorów składanych wniosków, wydawanych odznak i dyplomów potwierdzających nadanie odznaki, potrzebę zapewnienia sprawności postępowania w sprawach o nadanie odznaki i wydanie wtórnego egzemplarza odznaki lub dyplomu potwierdzającego jej nadanie oraz potrzebę zapewnienia jednolitego sposobu noszenia odznaki, a także biorąc pod uwagę rzeczywiste koszty wytworzenia odznaki.
 
 ### DZIAŁ II Działalność pożytku publicznego
 
@@ -384,6 +459,8 @@ source: pdf
 
 2a. W przypadku gdy organ administracji publicznej zleca realizację zadania publicznego w sposób określony w art. 16a, ogłoszenie otwartego konkursu ofert, o którym mowa w ust. 2, zawiera dodatkowo informacje o zasadach i warunkach zlecenia realizacji zadania.
 
+2b. W przypadku, o którym mowa w art. 5 ust. 4a zdanie drugie, ogłoszenie otwartego konkursu ofert, o którym mowa w ust. 2, zawiera dodatkowo informację o możliwości zastąpienia przez organizację pozarządową lub podmiot wymieniony w art. 3 ust. 3 całości lub części wkładów rzeczowych lub osobowych środkami finansowymi własnymi lub środkami finansowymi pochodzącymi z innych źródeł.
+
 3. Otwarty konkurs ofert ogłasza się:
 
 - **1)** w Biuletynie Informacji Publicznej;
@@ -402,7 +479,8 @@ source: pdf
 - **2)** termin i miejsce realizacji zadania publicznego;
 - **3)** kalkulację przewidywanych kosztów realizacji zadania publicznego;
 - **4)** informację o wcześniejszej działalności organizacji pozarządowej lub podmiotów wymienionych w art. 3 ust. 3 składających ofertę w zakresie, którego dotyczy zadanie publiczne;
-- **5)** informację o posiadanych zasobach rzeczowych i kadrowych zapewniających wykonanie zadania publicznego oraz o planowanej wysokości środków finansowych na realizację danego zadania pochodzących z innych źródeł;
+- **5)** informację o zapewnianych wkładach rzeczowych lub osobowych służących realizacji zadania publicznego;
+- **5a)** w przypadkach, o których mowa w art. 5 ust. 4a zdanie drugie oraz ust. 4b – informację o wysokości środków finansowych własnych lub środków finansowych pochodzących z innych źródeł, służących realizacji zadania publicznego;
 - **6)** deklarację o zamiarze odpłatnego lub nieodpłatnego wykonania zadania publicznego.
 
 1a. Oferta realizacji zadania publicznego w sposób określony w art. 16a oprócz informacji, o których mowa w ust. 1, zawiera także zasady i tryb przeprowadzenia konkursu na realizatorów projektów, w tym warunki i kryteria ich wyboru, oraz zasady i sposób monitorowania i oceny realizowanych przez nich projektów.
@@ -425,8 +503,8 @@ source: pdf
 - **1)** ocenia możliwość realizacji zadania publicznego przez organizację pozarządową lub podmioty wymienione w art. 3 ust. 3;
 - **2)** ocenia przedstawioną kalkulację kosztów realizacji zadania publicznego, w tym w odniesieniu do zakresu rzeczowego zadania;
 - **3)** ocenia proponowaną jakość wykonania zadania i kwalifikacje osób, przy udziale których organizacja pozarządowa lub podmioty określone w art. 3 ust. 3 będą realizować zadanie publiczne;
-- **4)** w przypadku, o którym mowa w art. 5 ust. 4 pkt 2, uwzględnia planowany przez organizację pozarządową lub podmioty wymienione w art. 3 ust. 3 udział środków finansowych własnych lub środków pochodzących z innych źródeł na realizację zadania publicznego;
-- **5)** uwzględnia planowany przez organizację pozarządową lub podmioty wymienione w art. 3 ust. 3, wkład rzeczowy, osobowy, w tym świadczenia wolontariuszy i pracę społeczną członków;
+- **4)** w przypadkach, o których mowa w art. 5 ust. 4a zdanie drugie oraz ust. 4b – uwzględnia zapewniany przez organizację pozarządową lub podmioty wymienione w art. 3 ust. 3 udział środków finansowych własnych lub środków pochodzących z innych źródeł, służących realizacji zadania publicznego;
+- **5)** uwzględnia zapewniane przez organizację pozarządową lub podmioty wymienione w art. 3 ust. 3 wkłady rzeczowe lub osobowe służące realizacji zadania publicznego;
 - **6)** uwzględnia analizę i ocenę realizacji zleconych zadań publicznych w przypadku organizacji pozarządowej lub podmiotów wymienionych w art. 3 ust. 3, które w latach poprzednich realizowały zlecone zadania publiczne, biorąc pod uwagę rzetelność i terminowość oraz sposób rozliczenia otrzymanych na ten cel środków.
 
 2. Przepis ust. 1 ma zastosowanie także, gdy w wyniku ogłoszenia otwartego konkursu ofert została zgłoszona jedna oferta.
@@ -513,7 +591,7 @@ source: pdf
 
 - **1)** szczegółowy opis wykonania zadania publicznego, z uwzględnieniem osiągniętych celów oraz zrealizowanych działań;
 - **2)** zestawienie wydatków poniesionych na wykonanie zadania publicznego wraz ze wskazaniem źródeł ich finansowania;
-- **3)** informację o poniesionych nakładach na wykonanie zadania publicznego z podziałem na wkład osobowy i rzeczowy.
+- **3)** informację o zapewnionych wkładach rzeczowych lub osobowych lub informację o wysokości zapewnionych środków finansowych własnych lub środków finansowych pochodzących z innych źródeł, służących realizacji zadania publicznego.
 
 5. Sprawozdanie sporządzane przez operatora projektu zawiera dodatkowe informacje o realizatorach projektów oraz projektach realizowanych w ramach zleconych zadań, dotyczące:
 
@@ -540,10 +618,7 @@ source: pdf
 
 **Art. 19a.**
 
-1. Na podstawie oferty realizacji zadania publicznego, o której mowa w art. 14, złożonej przez organizacje pozarządowe lub podmioty wymienione w art. 3 ust. 3, organ wykonawczy jednostki samorządu terytorialnego uznając celowość realizacji tego zadania, może zlecić organizacji pozarządowej lub podmiotom wymienionym w art. 3 ust. 3, z pominięciem otwartego konkursu ofert, realizację zadania publicznego o charakterze lokalnym lub regionalnym, spełniającego łącznie następujące warunki:
-
-- **1)** wysokość dofinansowania lub finansowania zadania publicznego nie przekracza kwoty 10 000 zł;
-- **2)** zadanie publiczne ma być realizowane w okresie nie dłuższym niż 90 dni.
+1. Na podstawie oferty realizacji zadania publicznego, o której mowa w art. 14, złożonej przez organizacje pozarządowe lub podmioty wymienione w art. 3 ust. 3, organ wykonawczy jednostki samorządu terytorialnego uznając celowość realizacji tego zadania, może zlecić organizacji pozarządowej lub podmiotom wymienionym w art. 3 ust. 3, z pominięciem otwartego konkursu ofert, realizację zadania publicznego o charakterze lokalnym lub regionalnym, dla którego wysokość dofinansowania lub finansowania zadania publicznego nie przekracza kwoty 20 000 zł.
 
 2. (uchylony)
 
@@ -557,9 +632,9 @@ source: pdf
 
 5. Po upływie terminu, o którym mowa w ust. 4, oraz po rozpatrzeniu uwag, organ wykonawczy jednostki samorządu terytorialnego niezwłocznie zawiera umowę o wsparcie realizacji zadania publicznego lub o powierzenie realizacji zadania publicznego. Oferta, o której mowa w ust. 2, stanowi załącznik do umowy.
 
-6. Łączna kwota środków finansowych przekazanych przez organ wykonawczy jednostki samorządu terytorialnego tej samej organizacji pozarządowej lub temu samemu podmiotowi wymienionemu w art. 3 ust. 3, w trybie określonym w ust. 1, w danym roku kalendarzowym, nie może przekroczyć kwoty 20 000 zł.
+6. Łączna kwota środków finansowych przekazanych przez organ wykonawczy jednostki samorządu terytorialnego tej samej organizacji pozarządowej lub temu samemu podmiotowi wymienionemu w art. 3 ust. 3, w trybie określonym w ust. 1, w danym roku kalendarzowym, nie może przekroczyć kwoty 40 000 zł.
 
-7. Wysokość środków finansowych przyznanych przez organ wykonawczy jednostki samorządu terytorialnego w trybie, o którym mowa w ust. 1, nie może przekroczyć 20 % dotacji planowanych w roku budżetowym na realizację zadań publicznych przez organizacje pozarządowe oraz podmioty wymienione w art. 3 ust. 3.
+7. Wysokość środków finansowych przyznanych przez organ wykonawczy jednostki samorządu terytorialnego w trybie, o którym mowa w ust. 1, nie może przekroczyć 30 % dotacji planowanych w roku budżetowym na realizację zadań publicznych przez organizacje pozarządowe oraz podmioty wymienione w art. 3 ust. 3.
 
 7a. Ofertę i sprawozdanie z realizacji zadania, o którym mowa w ust. 1, składa się według uproszczonych wzorów.
 
@@ -653,16 +728,16 @@ source: pdf
 
 5. W przypadku otwarcia likwidacji, ogłoszenia upadłości albo prawomocnego oddalenia wniosku o ogłoszenie upadłości organizacji pożytku publicznego z uwagi na fakt, że majątek organizacji pożytku publicznego nie wystarcza na zaspokojenie kosztów postępowania, sąd rejestrowy z urzędu wykreśla informację, o której mowa w ust. 2, lub organizację, o której mowa w ust. 3, z Krajowego Rejestru Sądowego.
 
-6. Właściwy sąd rejestrowy, po uprawomocnieniu się postanowienia w przedmiocie wykreślenia informacji, o której mowa w ust. 2, lub organizacji, o której mowa w ust. 3, z Krajowego Rejestru Sądowego, informuje o tym Dyrektora Narodowego Instytutu, podając datę doręczenia i uprawomocnienia się tego postanowienia.
+6. Właściwy sąd rejestrowy, po uprawomocnieniu się postanowienia w przedmiocie wykreślenia informacji, o której mowa w ust. 2, lub organizacji, o której mowa w ust. 3, z Krajowego Rejestru Sądowego, informuje o tym <Przewodniczącego Komitetu oraz> Dyrektora Narodowego Instytutu, podając datę doręczenia i uprawomocnienia się tego postanowienia.
 
 7. Organizacja pożytku publicznego, w stosunku do której właściwy sąd rejestrowy wydał postanowienie, o którym mowa w ust. 6:
 
-- **1)** informuje Dyrektora Narodowego Instytutu o wysokości niewydatkowanych na dzień wydania tego postanowienia środków finansowych pochodzących z 1,5 % podatku dochodowego od osób fizycznych, w terminie 14 dni od dnia doręczenia tego postanowienia;
-- **2)** przekazuje niewydatkowane na dzień wydania tego postanowienia środki finansowe pochodzące z 1,5 % podatku dochodowego od osób fizycznych na rzecz Funduszu Wspierania Organizacji Pożytku Publicznego, w terminie 14 dni od dnia uprawomocnienia się tego postanowienia.
+- **1)** informuje <Przewodniczącego Komitetu oraz> Dyrektora Narodowego Instytutu o wysokości niewydatkowanych na dzień wydania tego postanowienia środków finansowych pochodzących z 1,5 % podatku dochodowego od osób fizycznych, w terminie 14 dni od dnia doręczenia tego postanowienia;
+- **2)** przekazuje niewydatkowane na dzień wydania tego postanowienia środki finansowe pochodzące z 1,5 % podatku dochodowego od osób fizycznych na rzecz Funduszu Wspierania Rozwoju Społeczeństwa Obywatelskiego, o którym mowa w art. 88a ustawy z dnia 19 listopada 2009 r. o grach hazardowych (Dz. U. z 2025 r. poz. 595 oraz z 2026 r. poz. 176 i 1040), zwanego dalej „Funduszem”, w terminie 14 dni od dnia uprawomocnienia się tego postanowienia.
 
-8. W przypadku niepoinformowania lub nieprzekazania środków, o których mowa w ust. 7, Dyrektor Narodowego Instytutu wzywa organizację pożytku publicznego do zwrotu niewydatkowanych środków finansowych pochodzących z 1,5 % podatku dochodowego od osób fizycznych lub przedstawienia niezbędnych wyjaśnień.
+8. W przypadku niepoinformowania lub nieprzekazania środków, o których mowa w ust. 7, [Dyrektor Narodowego Instytutu] <Przewodniczący Komitetu> wzywa organizację pożytku publicznego do zwrotu niewydatkowanych środków finansowych pochodzących z 1,5 % podatku dochodowego od osób fizycznych lub przedstawienia niezbędnych wyjaśnień.
 
-9. W przypadku niezastosowania się organizacji pożytku publicznego do wezwania w terminie 14 dni od dnia jego otrzymania Dyrektor Narodowego Instytutu wydaje decyzję określającą kwotę niewydatkowanych środków finansowych pochodzących z 1,5 % podatku dochodowego od osób fizycznych i określa termin, od którego nalicza się odsetki. W zakresie nieuregulowanym stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111, z późn. zm. ).
+9. W przypadku niezastosowania się organizacji pożytku publicznego do wezwania w terminie 14 dni od dnia jego otrzymania [Dyrektor Narodowego Instytutu] <Przewodniczący Komitetu> wydaje decyzję określającą kwotę niewydatkowanych środków finansowych pochodzących z 1,5 % podatku dochodowego od osób fizycznych i określa termin, od którego nalicza się odsetki. W zakresie nieuregulowanym stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111, z późn. zm. ).
 
 **Art. 22a.**
 
@@ -710,7 +785,7 @@ source: pdf
 
 6b. Organizacja pożytku publicznego, której rok obrotowy nie jest rokiem kalendarzowym, zamieszcza na stronie podmiotowej Narodowego Instytutu w Biuletynie Informacji Publicznej zatwierdzone sprawozdanie finansowe i sprawozdanie merytoryczne ze swojej działalności, o których mowa w ust. 1–2 i 2b, w terminie do dnia 30 listopada roku następującego po roku obrotowym, za który jest składane sprawozdanie finansowe i sprawozdanie merytoryczne.
 
-6c. Organizacja pożytku publicznego, która w roku obrotowym, za który sporządza sprawozdanie finansowe i merytoryczne ze swojej działalności, osiągnęła przychód nieprzekraczający 100 000 zł, zamieszcza na stronie podmiotowej Narodowego Instytutu w Biuletynie Informacji Publicznej, w terminie, o którym mowa w ust. 6 lub w ust. 6b, sprawozdanie, o którym mowa w ust. 1 i 1a, w formie uproszczonego sprawozdania merytorycznego.
+6c. Organizacja pożytku publicznego, która w roku obrotowym, za który sporządza sprawozdanie finansowe i merytoryczne ze swojej działalności, osiągnęła przychód nieprzekraczający 200 000 zł, zamieszcza na stronie podmiotowej Narodowego Instytutu w Biuletynie Informacji Publicznej, w terminie, o którym mowa w ust. 6 lub w ust. 6b, sprawozdanie, o którym mowa w ust. 1 i 1a, w formie uproszczonego sprawozdania merytorycznego.
 
 6d. Uproszczone sprawozdanie merytoryczne, o którym mowa w ust. 6c, zawiera:
 
@@ -784,13 +859,11 @@ source: pdf
 
 2a. W przypadku wydatkowania przez organizację pożytku publicznego środków finansowych pochodzących z 1,5 % podatku dochodowego od osób fizycznych w sposób niezgodny z ust. 2, stwierdzonego w wyniku kontroli, o której mowa w art. 29, lub kontroli przeprowadzonej przez inny organ kontroli państwowej, naczelnika urzędu skarbowego lub naczelnika urzędu celnoskarbowego, Dyrektor Narodowego Instytutu wydaje decyzję zobowiązującą organizację pożytku publicznego do zwrotu nieprawidłowo wydatkowanych środków, określając kwotę podlegającą zwrotowi i termin, od którego nalicza się odsetki. W zakresie nieuregulowanym stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa.
 
-2b. Środki, o których mowa w ust. 2a, są przekazywane na rzecz Funduszu Wspierania Organizacji Pożytku Publicznego.
+2b. Środki, o których mowa w ust. 2a, są przekazywane na rzecz Funduszu [Wspierania Organizacji Pożytku Publicznego].
 
 2c. Organizacja pożytku publicznego wyodrębnia w ewidencji księgowej środki, o których mowa w ust. 2, w tym wysokość środków wydatkowanych na promocję 1,5 % podatku dochodowego od osób fizycznych, o której mowa w art. 27c ust. 1.
 
-3. Minister właściwy do spraw finansów publicznych zamieszcza w terminie do dnia 30 września każdego roku, na stronie internetowej urzędu obsługującego ministra wykaz organizacji pożytku publicznego, zawierający: nazwę i numer wpisu organizacji pożytku publicznego do Krajowego Rejestru Sądowego, oraz wysokość środków otrzymanych przez tę organizację, pochodzących z 1,5 % podatku dochodowego od osób fizycznych za rok poprzedzający.
-
-4. Dyrektor Narodowego Instytutu zamieszcza w terminie do dnia 31 grudnia każdego roku na stronie podmiotowej Narodowego Instytutu w Biuletynie Informacji Publicznej sporządzoną na podstawie sprawozdań, o których mowa w art. 23 ust. 1–2 i 2b, informację dotyczącą w szczególności wydatkowania przez organizacje pożytku publicznego środków finansowych pochodzących z 1,5 % podatku dochodowego od osób fizycznych za rok poprzedni.
+3. Minister właściwy do spraw finansów publicznych zamieszcza w terminie do dnia 30 września każdego roku, na stronie internetowej urzędu obsługującego ministra wykaz organizacji pożytku publicznego, zawierający: nazwę i numer wpisu organizacji pożytku publicznego do Krajowego Rejestru Sądowego, oraz wysokość środków otrzymanych przez tę organizację, pochodzących z 1,5 % podatku dochodowego od osób fizycznych za rok poprzedzający. [4. Dyrektor Narodowego Instytutu zamieszcza w terminie do dnia 31 grudnia każdego roku na stronie podmiotowej Narodowego Instytutu w Biuletynie Informacji Publicznej sporządzoną na podstawie sprawozdań, o których mowa w art. 23 ust. 1–2 i 2b, informację dotyczącą w szczególności wydatkowania przez organizacje pożytku publicznego środków finansowych pochodzących z 1,5 % podatku dochodowego od osób fizycznych za rok poprzedni.] <4. Dyrektor Narodowego Instytutu zamieszcza w terminie do 31 stycznia każdego roku na stronie podmiotowej Narodowego Instytutu w Biuletynie Informacji Publicznej sporządzoną na podstawie sprawozdań, o których mowa w art. 23 ust. 1–2 i 2b, złożonych w roku poprzednim, informację dotyczącą w szczególności wydatkowania przez organizacje pożytku publicznego środków finansowych pochodzących z 1,5 % podatku dochodowego od osób fizycznych.>
 
 **Art. 27a.**
 
@@ -830,30 +903,18 @@ source: pdf
 
 2. Organizacja pożytku publicznego, która nie została uwzględniona w wykazie, o którym mowa w art. 27a, nie może wzywać do przekazania środków finansowych pochodzących z 1,5 % podatku dochodowego od osób fizycznych za pośrednictwem organizacji pożytku publicznego, która została uwzględniona w tym wykazie.
 
-3. Środki finansowe pochodzące z 1,5 % podatku dochodowego od osób fizycznych przekazane na rzecz organizacji pożytku publicznego, która nie została uwzględniona w wykazie, o którym mowa w art. 27a, są przekazywane na rzecz Funduszu Wspierania Organizacji Pożytku Publicznego.
+3. Środki finansowe pochodzące z 1,5 % podatku dochodowego od osób fizycznych przekazane na rzecz organizacji pożytku publicznego, która nie została uwzględniona w wykazie, o którym mowa w art. 27a, są przekazywane na rzecz Funduszu [Wspierania Organizacji Pożytku Publicznego].
 
-4. W przypadku przekazania środków, o którym mowa w ust. 3, Dyrektor Narodowego Instytutu wydaje decyzję, określając kwotę podlegającą zwrotowi i termin, od którego nalicza się odsetki. W zakresie nieuregulowanym stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa.
+4. [W przypadku przekazania środków, o którym mowa w ust. 3, Dyrektor Narodowego Instytutu wydaje decyzję, określając kwotę podlegającą zwrotowi i termin, od którego nalicza się odsetki.] <W przypadku przekazania środków, o którym mowa w ust. 3, Przewodniczący Komitetu wydaje decyzję, w której określa kwotę podlegającą zwrotowi oraz termin, od którego nalicza się odsetki.> W zakresie nieuregulowanym stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa.
 
 5. W przypadkach, o których mowa w ust. 1 i 2, Dyrektor Narodowego Instytutu, po stwierdzeniu nieprawidłowości przez niego lub inny organ, może wystąpić do sądu rejestrowego o wykreślenie informacji, o której mowa w art. 22 ust. 2, lub organizacji, o której mowa w art. 22 ust. 3, z Krajowego Rejestru Sądowego.
 
-**Art. 27ab.**
+**Art. 27ac.** Środki finansowe:
 
-1. Tworzy się Fundusz Wspierania Organizacji Pożytku Publicznego, zwany dalej „Funduszem”, w celu wzmocnienia potencjału organizacji pożytku publicznego poprzez wyrównywanie ich szans.
-
-2. Fundusz jest państwowym funduszem celowym, którego dysponentem jest Dyrektor Narodowego Instytutu, zwany dalej „dysponentem Funduszu”.
-
-3. Dysponent Funduszu prowadzi szczegółową ewidencję środków finansowych przekazanych na rzecz Funduszu i wzywa organizacje, o których mowa w ust. 4, do przekazania środków na rzecz Funduszu.
-
-4. Przychodami Funduszu są:
-
-- **1)** środki finansowe pochodzące z 1,5 % podatku dochodowego od osób fizycznych niewydatkowane przez organizacje pożytku publicznego, które utraciły status organizacji pożytku publicznego;
-- **2)** środki finansowe pochodzące z 1,5 % podatku dochodowego od osób fizycznych wydatkowane niezgodnie z art. 27 ust. 2 wraz z odsetkami;
-- **3)** środki finansowe pochodzące z 1,5 % podatku dochodowego od osób fizycznych przekazane na rzecz organizacji pożytku publicznego, która nie została uwzględniona w wykazie organizacji mających status organizacji pożytku publicznego, o których mowa w art. 27aa ust. 3, wraz z odsetkami;
-- **4)** odsetki od wolnych środków finansowych przekazanych w zarządzanie na podstawie art. 78d ust. 2 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych.
-
-5. Udzielanie wsparcia organizacjom pożytku publicznego następuje w trybie otwartego konkursu ofert, o którym mowa w art. 13.
-
-6. Przewodniczący Komitetu określi, w drodze rozporządzenia, szczegółowe zadania, na które są przeznaczane środki Funduszu, oraz szczegółowe zasady gospodarki finansowej Funduszu, uwzględniając potrzebę prowadzenia odrębnej gospodarki finansowej w zakresie realizacji zadań dotyczących wsparcia organizacji pożytku publicznego, a także potrzebę skutecznego i racjonalnego wykorzystania środków Funduszu oraz osiągnięcia celów, dla których Fundusz został utworzony.
+- **1)** pochodzące z 1,5 % podatku dochodowego od osób fizycznych niewydatkowane przez organizacje pożytku publicznego, które utraciły status organizacji pożytku publicznego,
+- **2)** pochodzące z 1,5 % podatku dochodowego od osób fizycznych wydatkowane niezgodnie z art. 27 ust. 2 wraz z odsetkami,
+- **3)** pochodzące z 1,5 % podatku dochodowego od osób fizycznych przekazane na rzecz organizacji pożytku publicznego, która nie została uwzględniona w wykazie organizacji mających status organizacji pożytku publicznego, o których mowa w art. 27aa ust. 3, wraz z odsetkami,
+- **4)** stanowiące odsetki od wolnych środków finansowych przekazanych w zarządzanie na podstawie art. 78d ust. 2 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych – stanowią przychody Funduszu.
 
 **Art. 27b.**
 
@@ -915,15 +976,33 @@ source: pdf
 
 **Art. 31.**
 
-1. Z przeprowadzonej kontroli sporządza się protokół, który podpisują osoby przeprowadzające kontrolę i członek organu zarządzającego uprawniony do reprezentowania kontrolowanej organizacji pożytku publicznego lub osoba przez niego upoważniona. Odmowa podpisu protokołu przez członka organu zarządzającego organizacji pożytku publicznego lub osobę przez niego upoważnioną wymaga podania przyczyny. W przypadku odmowy podpisu protokół uznaje się za podpisany w dniu odmowy.
+1. Z przeprowadzonej kontroli sporządza się projekt wystąpienia pokontrolnego, w którym opisuje się ustalenia dotyczące tej kontroli.
 
-2. Członek organu zarządzającego uprawniony do reprezentowania kontrolowanej organizacji pożytku publicznego lub osoba przez niego upoważniona może, w terminie 14 dni od dnia podpisania protokołu, złożyć na piśmie wyjaśnienia albo zgłosić zastrzeżenia do treści protokołu.
+2. Projekt wystąpienia pokontrolnego zawiera w szczególności:
 
-3. Osoby przeprowadzające kontrolę, w przypadku nieuwzględnienia zastrzeżeń, o których mowa w ust. 2, przekazują na piśmie stanowisko członkowi organu zarządzającego kontrolowanej organizacji pożytku publicznego uprawnionemu do reprezentowania tej organizacji lub osobie przez niego upoważnionej w terminie 14 dni.
+- **1)** nazwę i adres kontrolowanej organizacji pożytku publicznego;
+- **2)** wskazanie organu przeprowadzającego kontrolę oraz imion, nazwisk i stanowisk służbowych osób przeprowadzających kontrolę;
+- **3)** datę rozpoczęcia i datę zakończenia kontroli;
+- **4)** określenie zakresu kontroli, w tym przedmiotu kontroli i okresu objętego kontrolą;
+- **5)** ocenę kontrolowanej działalności, ze wskazaniem ustaleń, na których ocena ta została oparta;
+- **6)** pouczenie o prawie i terminie zgłoszenia zastrzeżeń do treści projektu wystąpienia pokontrolnego;
+- **7)** zakres, przyczyny i skutki stwierdzonych nieprawidłowości lub uchybień.
 
-4. Po zakończeniu kontroli, z uwzględnieniem terminu, o którym mowa w ust. 3, osoby przeprowadzające kontrolę sporządzają wystąpienie pokontrolne.
+3. Projekt wystąpienia pokontrolnego podpisują osoby przeprowadzające kontrolę oraz kierownik komórki właściwej do spraw kontroli organizacji pożytku publicznego organu przeprowadzającego kontrolę.
 
-**Art. 32.** Wystąpienie pokontrolne zawiera ocenę stanu faktycznego wynikającą z ustaleń zawartych w protokole kontroli, w tym opis ustalonych uchybień, z uwzględnieniem przyczyn ich powstania, zakresu, skutków oraz osób odpowiedzialnych za ich powstanie, a także termin usunięcia uchybień, nie krótszy niż 30 dni od dnia doręczenia wystąpienia pokontrolnego.
+4. Projekt wystąpienia pokontrolnego kierownik komórki właściwej do spraw kontroli organizacji pożytku publicznego organu przeprowadzającego kontrolę udostępnia członkowi organu zarządzającego uprawnionemu do reprezentowania kontrolowanej organizacji pożytku publicznego lub osobie przez niego upoważnionej wraz z pouczeniem o prawie zgłoszenia umotywowanych zastrzeżeń.
+
+5. Członek organu zarządzającego uprawniony do reprezentowania kontrolowanej organizacji pożytku publicznego lub osoba przez niego upoważniona może zgłosić w terminie 14 dni od dnia otrzymania projektu wystąpienia pokontrolnego pisemne umotywowane zastrzeżenia do tego projektu.
+
+6. W przypadku nieuwzględnienia zastrzeżeń, o których mowa w ust. 5, kierownik komórki właściwej do spraw kontroli organizacji pożytku publicznego organu przeprowadzającego kontrolę przekazuje członkowi organu zarządzającego uprawnionemu do reprezentowania kontrolowanej organizacji pożytku publicznego lub osobie przez niego upoważnionej, w terminie 21 dni od dnia otrzymania zastrzeżeń, pisemne stanowisko wobec zgłoszonych zastrzeżeń wraz z uzasadnieniem.
+
+**Art. 32.**
+
+1. Po zakończeniu kontroli, z uwzględnieniem terminu, o którym mowa w art. 31 ust. 6, osoby przeprowadzające kontrolę sporządzają wystąpienie pokontrolne.
+
+2. Wystąpienie pokontrolne zawiera ocenę stanu faktycznego wynikającą z ustaleń zawartych w projekcie wystąpienia pokontrolnego, w tym opis ustalonych nieprawidłowości lub uchybień, z uwzględnieniem przyczyn ich powstania, zakresu, skutków oraz osób odpowiedzialnych za ich powstanie, a także termin usunięcia nieprawidłowości lub uchybień, niekrótszy niż 30 dni od dnia doręczenia wystąpienia pokontrolnego.
+
+3. Wystąpienie pokontrolne podpisuje Przewodniczący Komitetu albo osoba przez niego upoważniona, a w przypadku powierzenia przeprowadzenia kontroli – organ, o którym mowa w art. 29 ust. 3 pkt 1 albo 2.
 
 **Art. 33.**
 
@@ -1032,7 +1111,7 @@ source: pdf
 
 **Art. 34e.** Szczegółowy sposób i tryb pracy Komitetu określa regulamin uchwalony przez Komitet na pierwszym posiedzeniu.
 
-**Art. 34f.** Komitet przyjmuje plan prac Komitetu i przedstawia go Radzie Ministrów do zatwierdzenia.
+**Art. 34f.** (uchylony)
 
 **Art. 34g.**
 
@@ -1044,7 +1123,7 @@ source: pdf
 
 4. Koszty obsługi, o której mowa w ust. 1, są pokrywane z budżetu państwa z części, której dysponentem jest Kancelaria Prezesa Rady Ministrów.
 
-**Art. 34h.** Przewodniczący Komitetu przedkłada Radzie Ministrów, w terminie do dnia 30 czerwca każdego roku, sprawozdanie za poprzedni rok kalendarzowy, zawierające informacje o prowadzonej działalności w zakresie wspierania rozwoju społeczeństwa obywatelskiego oraz o realizacji planu, o którym mowa w art. 34f.
+**Art. 34h.** Przewodniczący Komitetu przedkłada Radzie Ministrów, w terminie do dnia 30 czerwca każdego roku, sprawozdanie za poprzedni rok kalendarzowy, zawierające informacje o prowadzonej działalności w zakresie wspierania rozwoju społeczeństwa obywatelskiego.
 
 #### Rozdział 5 Rada Działalności Pożytku Publicznego
 
@@ -1062,7 +1141,8 @@ source: pdf
 - **6)** tworzenie, we współpracy z organizacjami pozarządowymi oraz podmiotami wymienionymi w art. 3 ust. 3, mechanizmów informowania o standardach prowadzenia działalności pożytku publicznego oraz o stwierdzonych przypadkach naruszenia tych standardów;
 - **7)** (uchylony)
 - **8)** organizowanie wyborów przedstawicieli organizacji pozarządowych do składu komitetu monitorującego, o którym mowa w art. 14 ustawy z dnia 11 lipca 2014 r. o zasadach realizacji programów w zakresie polityki spójności finansowanych w perspektywie finansowej 2014–2020, i organizowanie postępowania w celu wyłonienia organizacji pozarządowych do składu komitetu monitorującego, o którym mowa w art. 16 ustawy z dnia 28 kwietnia 2022 r. o zasadach realizacji zadań finansowanych ze środków europejskich w perspektywie finansowej 2021–2027;
-- **9)** przeprowadzanie postępowania konkursowego w celu wyłonienia kandydatów na przedstawiciela organizacji pozarządowych do Rady Nadzorczej Narodowego Funduszu Ochrony Środowiska i Gospodarki Wodnej, zgodnie z art. 400d ust. 3–4b ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2025 r. poz. 647 i 1080).
+- **9)** przeprowadzanie postępowania konkursowego w celu wyłonienia kandydatów na przedstawiciela organizacji pozarządowych do Rady Nadzorczej Narodowego Funduszu Ochrony Środowiska i Gospodarki Wodnej, zgodnie z art. 400d ust. 3–4b ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2025 r. poz. 647 i 1080);
+- **10)** występowanie z wnioskiem do Przewodniczącego Komitetu o nadanie odznaki.
 
 3. Kadencja Rady trwa 3 lata.
 

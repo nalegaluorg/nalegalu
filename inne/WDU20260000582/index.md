@@ -22,8 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-04-20 |
 | Data wydania | 2026-04-28 |
-| Wejście w życie | 2026-04-29 |
-| Ostatnia zmiana | 2026-04-29 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000582) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/582/text.pdf) |
 
 01037 Płatności uzupełniające do gruntów rolnych 01038 Rozwój obszarów wiejskich

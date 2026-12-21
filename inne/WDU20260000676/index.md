@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-04-30 |
 | Data wydania | 2026-05-25 |
-| Ostatnia zmiana | 2026-06-03 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000676) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/676/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 7 października 1999 r. o języku polskim (Dz. U. z 2026 r. poz. 81) wprowadza się następujące zmiany:

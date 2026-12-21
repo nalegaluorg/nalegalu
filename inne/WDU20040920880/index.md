@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2004-04-16 |
 | Data wydania | 2004-04-30 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-11-25 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20040920880) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2004/880/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -57,8 +57,7 @@ source: pdf
 
 **Art. 3.** Cele ochrony przyrody są realizowane przez:
 
-- **1)** uwzględnianie wymagań ochrony przyrody w strategiach, programach i dokumentach programowych, o których mowa w art. 14 ust. 1 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2025 r. poz. 647 i
-- **1080)** , programach ochrony środowiska przyjmowanych przez organy jednostek samorządu terytorialnego, strategiach rozwoju województw, planach zagospodarowania przestrzennego województw, strategiach rozwoju gmin, strategiach rozwoju ponadlokalnego, planach ogólnych gmin, miejscowych planach zagospodarowania przestrzennego i planach zagospodarowania przestrzennego morskich wód wewnętrznych, morza terytorialnego i wyłącznej strefy ekonomicznej oraz w działalności gospodarczej i inwestycyjnej;
+- **1)** uwzględnianie wymagań ochrony przyrody w strategiach, programach i dokumentach programowych, o których mowa w art. 14 ust. 1 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2025 r. poz. 647, z późn. zm. ), programach ochrony środowiska przyjmowanych przez organy jednostek samorządu terytorialnego oraz związki metropolitalne, politykach lub planach rozwoju wyznaczających kierunki działań w zakresie adaptacji do zmian klimatu opracowywanych przez związki metropolitalne, strategiach rozwoju województw, planach zagospodarowania przestrzennego województw, strategiach rozwoju gmin, strategiach rozwoju ponadlokalnego, planach ogólnych gmin, miejscowych planach zagospodarowania przestrzennego i planach zagospodarowania przestrzennego morskich wód wewnętrznych, morza terytorialnego i wyłącznej strefy ekonomicznej oraz w działalności gospodarczej i inwestycyjnej;
 - **2)** obejmowanie zasobów, tworów i składników przyrody formami ochrony przyrody;
 - **3)** opracowywanie i realizację ustaleń planów ochrony dla obszarów podlegających ochronie prawnej, programów ochrony gatunków, siedlisk i szlaków migracji gatunków chronionych;
 - **4)** realizację programu ochrony i zrównoważonego użytkowania różnorodności biologicznej wraz z planem działań;
@@ -95,15 +94,15 @@ source: pdf
     - **c)** gatunków niebezpiecznych dla życia i zdrowia ludzi,
     - **d)** gatunków objętych ochroną gatunkową, które są niezdolne do życia w środowisku przyrodniczym;
 
-- **1f)** inwazyjny gatunek obcy, który prawdopodobnie spełnia kryteria uznania go za inwazyjny gatunek obcy stwarzający zagrożenie dla Unii – inwazyjny gatunek obcy stwarzający zagrożenie dla Unii w rozumieniu art. 3 pkt 3 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1143/2014 z dnia 22 października 2014 r. w sprawie działań zapobiegawczych i zaradczych w odniesieniu do wprowadzania i rozprzestrzeniania inwazyjnych gatunków obcych oraz inwazyjny gatunek obcy, który prawdopodobnie spełnia kryteria uznania go za stwarzający zagrożenie dla Unii, umieszczony na liście określonej w przepisach wydanych na podstawie art. 30 ust. 1 ustawy z dnia 11 sierpnia 2021 r. o gatunkach obcych (Dz. U. z 2023 r. poz. 1589);
+- **1f)** inwazyjny gatunek obcy, który prawdopodobnie spełnia kryteria uznania go za inwazyjny gatunek obcy stwarzający zagrożenie dla Unii – inwazyjny gatunek obcy stwarzający zagrożenie dla Unii w rozumieniu art. 3 pkt 3 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1143/2014 z dnia 22 października 2014 r. w sprawie działań zapobiegawczych i zaradczych w odniesieniu do wprowadzania i rozprzestrzeniania inwazyjnych gatunków obcych oraz inwazyjny gatunek obcy, który prawdopodobnie spełnia kryteria uznania go za stwarzający zagrożenie dla Unii, umieszczony na liście określonej w przepisach wydanych na podstawie art. 30 ust. 1 ustawy z dnia 11 sierpnia 2021 r. o gatunkach obcych (Dz. U. z 2023 r. poz. 1589 oraz z 2025 r. poz. 1795);
 - **1g)** inwazyjny gatunek obcy stwarzający zagrożenie dla Polski – inwazyjny gatunek obcy stwarzający zagrożenie dla Polski, umieszczony na liście inwazyjnych gatunków obcych stwarzających zagrożenie dla Polski określonej w przepisach wydanych na podstawie art. 23 ust. 1 ustawy z dnia 11 sierpnia 2021 r. o gatunkach obcych;
 - **2)** korytarz ekologiczny – obszar umożliwiający migrację roślin, zwierząt lub grzybów;
 - **2a)** krzyżowanie zwierząt – kojarzenie osobników genetycznie odmiennych, w tym osobników różnych gatunków;
 - **2b)** obszar Natura 2000 – obszar specjalnej ochrony ptaków, specjalny obszar ochrony siedlisk lub obszar mający znaczenie dla Wspólnoty, utworzony w celu ochrony populacji dziko występujących ptaków lub siedlisk przyrodniczych lub gatunków będących przedmiotem zainteresowania Wspólnoty;
 - **2c)** obszar mający znaczenie dla Wspólnoty – projektowany specjalny obszar ochrony siedlisk, zatwierdzony przez Komisję Europejską w drodze decyzji, który w regionie biogeograficznym, do którego należy, w znaczący sposób przyczynia się do zachowania lub odtworzenia stanu właściwej ochrony siedliska przyrodniczego lub gatunku będącego przedmiotem zainteresowania Wspólnoty, a także może znacząco przyczynić się do spójności sieci obszarów Natura 2000 i zachowania różnorodności biologicznej w obrębie danego regionu biogeograficznego; w przypadku gatunków zwierząt występujących na dużych obszarach obszarem mającym znaczenie dla Wspólnoty jest obszar w obrębie naturalnego zasięgu takich gatunków, charakteryzujący się fizycznymi lub biologicznymi czynnikami istotnymi dla ich życia lub rozmnażania;
-- **2d)** obszar morski – polski obszar morski w rozumieniu ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej (Dz. U. z 2024 r. poz. 1125 oraz z 2025 r. poz. 409, 1535 i 1668);
-- **2e)** krajobraz – krajobraz w rozumieniu art. 2 pkt 16e ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym (Dz. U. z 2024 r. poz. 1130, 1907 i 1940 oraz z 2025 r. poz. 527, 680 i 1668);
-- **2f)** krajobraz kulturowy – krajobraz kulturowy w rozumieniu art. 3 pkt 14 ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami (Dz. U. z 2024 r. poz. 1292 i 1907 oraz z 2025 r. poz. 1168 i 1673);
+- **2d)** obszar morski – polski obszar morski w rozumieniu ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej (Dz. U. z 2024 r. poz. 1125, z 2025 r. poz. 409, 1535 i 1668 oraz z 2026 r. poz. 252);
+- **2e)** krajobraz – krajobraz w rozumieniu art. 2 pkt 16e ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym (Dz. U. z 2026 r. poz. 538, 781, 864 i 912);
+- **2f)** krajobraz kulturowy – krajobraz kulturowy w rozumieniu art. 3 pkt 14 ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami (Dz. U. z 2024 r. poz. 1292 i 1907, z 2025 r. poz. 1168 i 1673 oraz z 2026 r. poz. 483 i 875);
 - **3)** obszar specjalnej ochrony ptaków – obszar wyznaczony, zgodnie z przepisami prawa Unii Europejskiej, do ochrony populacji dziko występujących ptaków jednego lub wielu gatunków, w którego granicach ptaki mają korzystne warunki bytowania w ciągu całego życia, w dowolnym jego okresie albo stadium rozwoju;
 - **4)** ochrona częściowa – ochronę gatunków roślin, zwierząt i grzybów dopuszczającą możliwość redukcji liczebności populacji oraz pozyskiwania osobników tych gatunków lub ich części;
 - **5)** ochrona czynna – stosowanie, w razie potrzeby, zabiegów ochronnych w celu przywrócenia naturalnego stanu ekosystemów i składników przyrody lub zachowania siedlisk przyrodniczych oraz siedlisk roślin, zwierząt lub grzybów;
@@ -115,7 +114,7 @@ source: pdf
 - **11)** ogród zoologiczny – urządzony i zagospodarowany teren wraz z infrastrukturą techniczną i budynkami funkcjonalnie z nim związanymi, gdzie są przetrzymywane oraz eksponowane publicznie przez co najmniej 7 dni w roku, żywe zwierzęta gatunków dziko występujących, z wyjątkiem:
     - **a)** cyrków,
     - **b)** sklepów ze zwierzętami,
-    - **c)** miejsc, w których eksponowanych jest publicznie nie więcej niż 15 gatunków tych zwierząt i łącznie nie więcej niż 50 okazów gadów, ptaków i ssaków,
+    - **c)** miejsc, w których eksponowanych jest publicznie niewięcej niż 15 gatunków tych zwierząt i łącznie niewięcej niż 50 okazów gadów, ptaków i ssaków,
     - **d)** azyli dla zwierząt;
 
 - **11a)** okaz gatunku – roślinę, zwierzę lub grzyb z danego gatunku, żywe lub martwe, każdą ich część, formę rozwojową, jajo lub wydmuszkę, a także produkt pochodny również zawarty w innych towarach oraz towary, które zgodnie z dołączonym dokumentem, opakowaniem, oznakowaniem lub etykietą, lub jeżeli wynika to z jakichkolwiek innych okoliczności, mają zawierać lub zawierają części lub produkty pochodne z roślin, zwierząt, lub grzybów z danego gatunku;
@@ -133,7 +132,7 @@ source: pdf
 - **15b)** przedpole ekspozycji – rozległe poziome płaszczyzny, w szczególności zbiorniki wodne, zbocza lub płaskie dna dolin, umożliwiające ekspozycję panoram;
 - **15c)** punkt widokowy – miejsce lub punkt topograficznie wyniesiony w terenie, z którego układ wizualny obszaru widzenia dla obserwatora jest szeroki i daleki;
 - **16)** różnorodność biologiczna – zróżnicowanie żywych organizmów występujących w ekosystemach, w obrębie gatunku i między gatunkami, oraz zróżnicowanie ekosystemów;
-- **16a)** rzeka – każdy ciek naturalny w rozumieniu art. 16 pkt 5 ustawy z dnia 20 lipca 2017 r. – Prawo wodne (Dz. U. z 2025 r. poz. 960 i 1535);
+- **16a)** rzeka – każdy ciek naturalny w rozumieniu art. 16 pkt 5 ustawy z dnia 20 lipca 2017 r. – Prawo wodne (Dz. U. z 2025 r. poz. 960, z późn. zm. );
 - **17)** siedlisko przyrodnicze – obszar lądowy lub wodny, naturalny, półnaturalny lub antropogeniczny, wyodrębniony w oparciu o cechy geograficzne, abiotyczne i biotyczne;
 - **17a)** siedlisko przyrodnicze będące przedmiotem zainteresowania Wspólnoty – siedlisko przyrodnicze, które na terytorium państw członkowskich Unii Europejskiej:
     - **a)** jest zagrożone zanikiem w swoim naturalnym zasięgu lub
@@ -156,8 +155,7 @@ source: pdf
 - **26c)** wywrot – drzewo lub krzew wywrócone w wyniku działania czynników naturalnych, wypadku lub katastrofy w ruchu lądowym, wodnym lub powietrznym, lub katastrofy budowlanej;
 - **26d)** złom – drzewo, którego pień uległ złamaniu, lub krzew, którego pędy uległy złamaniu w wyniku działania czynników naturalnych, wypadku lub katastrofy w ruchu lądowym, wodnym lub powietrznym, lub katastrofy budowlanej;
 - **26e)** żywotność drzewa lub krzewu – prawidłowy przebieg ogółu procesów życiowych drzewa lub krzewu;
-- **27)** zadrzewienie – pojedyncze drzewa, krzewy albo ich skupiska niebędące lasem w rozumieniu ustawy z dnia 28 września 1991 r. o lasach (Dz. U. z 2025 r. poz.
-- **567)** lub plantacją, wraz z terenem, na którym występują, i pozostałymi składnikami szaty roślinnej tego terenu;
+- **27)** zadrzewienie – pojedyncze drzewa, krzewy albo ich skupiska niebędące lasem w rozumieniu ustawy z dnia 28 września 1991 r. o lasach (Dz. U. z 2026 r. poz. 663) lub plantacją, wraz z terenem, na którym występują, i pozostałymi składnikami szaty roślinnej tego terenu;
 - **27a)** plantacja – uprawę drzew lub krzewów o zwartej powierzchni co najmniej 0,1 ha, założoną w celu produkcyjnym;
 - **28)** zagrożenie wewnętrzne – czynnik mogący wywołać niekorzystne zmiany cech fizycznych, chemicznych lub biologicznych zasobów, tworów i składników chronionej przyrody, walorów krajobrazowych oraz przebiegu procesów przyrodniczych, wynikający z przyczyn naturalnych lub z działalności człowieka w granicach obszarów lub obiektów podlegających ochronie prawnej;
 - **29)** zagrożenie zewnętrzne – czynnik mogący wywołać niekorzystne zmiany cech fizycznych, chemicznych lub biologicznych zasobów, tworów i składników chronionej przyrody, walorów krajobrazowych oraz przebiegu procesów przyrodniczych, wynikający z przyczyn naturalnych lub z działalności człowieka, mający swoje źródło poza granicami obszarów lub obiektów podlegających ochronie prawnej.
@@ -183,13 +181,13 @@ source: pdf
 
 **Art. 7.**
 
-1. Utworzenie lub powiększenie obszaru parku narodowego lub rezerwatu przyrody jest celem publicznym w rozumieniu ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2024 r. poz. 1145, 1222, 1717 i 1881 oraz z 2025 r. poz. 1077 i 1080).
+1. Utworzenie lub powiększenie obszaru parku narodowego lub rezerwatu przyrody jest celem publicznym w rozumieniu ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2026 r. poz. 399, 875 i 912).
 
 2. Utworzenie lub powiększenie obszaru parku narodowego lub rezerwatu przyrody obejmujące obszary, które stanowią nieruchomości niebędące własnością Skarbu Państwa, następuje za zgodą właściciela, a w razie braku jego zgody – w trybie wywłaszczenia określonym w ustawie z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami.
 
 **Art. 8.**
 
-1. Park narodowy obejmuje obszar wyróżniający się szczególnymi wartościami przyrodniczymi, naukowymi, społecznymi, kulturowymi i edukacyjnymi, o powierzchni nie mniejszej niż 1000 ha, na którym ochronie podlega cała przyroda oraz walory krajobrazowe.
+1. Park narodowy obejmuje obszar wyróżniający się szczególnymi wartościami przyrodniczymi, naukowymi, społecznymi, kulturowymi i edukacyjnymi, o powierzchni niemniejszej niż 1000 ha, na którym ochronie podlega cała przyroda oraz walory krajobrazowe.
 
 2. Park narodowy tworzy się w celu zachowania różnorodności biologicznej, zasobów, tworów i składników przyrody nieożywionej i walorów krajobrazowych, przywrócenia właściwego stanu zasobów i składników przyrody oraz odtworzenia zniekształconych siedlisk przyrodniczych, siedlisk roślin, siedlisk zwierząt lub siedlisk grzybów.
 
@@ -199,7 +197,7 @@ source: pdf
 
 **Art. 8a.**
 
-1. Park narodowy jest państwową osobą prawną w rozumieniu art. 9 pkt 14 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483).
+1. Park narodowy jest państwową osobą prawną w rozumieniu art. 9 pkt 14 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, z późn. zm. ).
 
 2. Wykaz parków narodowych stanowi załącznik do ustawy.
 
@@ -211,15 +209,15 @@ source: pdf
 - **2)** udostępnianie obszaru parku narodowego na zasadach określonych w planie ochrony, o którym mowa w art. 18, lub zadaniach ochronnych, o których mowa w art. 22, i w zarządzeniach dyrektora parku narodowego;
 - **3)** prowadzenie działań związanych z edukacją przyrodniczą.
 
-2. Parki narodowe mogą wykonywać działalność gospodarczą na zasadach określonych w przepisach ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480), z ograniczeniami wynikającymi z ustawy.
+2. Parki narodowe mogą wykonywać działalność gospodarczą na zasadach określonych w przepisach ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507), z ograniczeniami wynikającymi z ustawy.
 
 **Art. 8c.**
 
 1. Organem parku narodowego jest dyrektor parku narodowego.
 
-2. Dyrektor parku narodowego jest powoływany przez ministra właściwego do spraw środowiska, spośród osób wyłonionych w drodze otwartego i konkurencyjnego naboru, oraz przez niego odwoływany. W przypadku odwołania dyrektora parku narodowego minister właściwy do spraw środowiska z dniem odwołania może powierzyć pełnienie jego obowiązków zastępcy dyrektora parku narodowego do czasu powołania dyrektora parku narodowego, jednak na okres nie dłuższy niż 6 miesięcy.
+2. Dyrektor parku narodowego jest powoływany przez ministra właściwego do spraw środowiska, spośród osób wyłonionych w drodze otwartego i konkurencyjnego naboru, oraz przez niego odwoływany. W przypadku odwołania dyrektora parku narodowego minister właściwy do spraw środowiska z dniem odwołania może powierzyć pełnienie jego obowiązków zastępcy dyrektora parku narodowego do czasu powołania dyrektora parku narodowego, jednak na okres niedłuższy niż 6 miesięcy.
 
-3. Powołanie, o którym mowa w ust. 2, stanowi nawiązanie stosunku pracy na podstawie powołania w rozumieniu przepisów ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, 807, 1423 i 1661).
+3. Powołanie, o którym mowa w ust. 2, stanowi nawiązanie stosunku pracy na podstawie powołania w rozumieniu przepisów ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, z późn. zm. ).
 
 4. Stanowisko dyrektora parku narodowego może zajmować osoba, która:
 
@@ -440,7 +438,7 @@ source: pdf
 
 **Art. 10e.**
 
-1. Ogłoszenie o przetargu podaje się do publicznej wiadomości niezwłocznie, a w przypadku nieruchomości, o których mowa w art. 104a ust. 1, nie wcześniej niż po upływie terminu, o którym mowa w art. 104a ust. 12. Ogłoszenie o przetargu wywiesza się w siedzibie parku narodowego oraz zamieszcza się na stronie internetowej parku narodowego, a ponadto informację o ogłoszeniu przetargu podaje się do publicznej wiadomości w sposób zwyczajowo przyjęty w danej miejscowości.
+1. Ogłoszenie o przetargu podaje się do publicznej wiadomości niezwłocznie, a w przypadku nieruchomości, o których mowa w art. 104a ust. 1, niewcześniej niż po upływie terminu, o którym mowa w art. 104a ust. 12. Ogłoszenie o przetargu wywiesza się w siedzibie parku narodowego oraz zamieszcza się na stronie internetowej parku narodowego, a ponadto informację o ogłoszeniu przetargu podaje się do publicznej wiadomości w sposób zwyczajowo przyjęty w danej miejscowości.
 
 2. W ogłoszeniu o przetargu podaje się czas, miejsce i warunki przetargu, a w razie ogłoszenia kolejnego przetargu lub rokowań również terminy przeprowadzenia poprzednich przetargów. Ogłoszenie o przetargu zawiera ponadto odpowiednio:
 
@@ -448,7 +446,7 @@ source: pdf
 - **2)** powierzchnię nieruchomości;
 - **3)** przeznaczenie nieruchomości i sposób jej zagospodarowania;
 - **4)** termin zagospodarowania nieruchomości;
-- **5)** cenę nieruchomości w wysokości nie niższej niż wartość nieruchomości określona przez rzeczoznawcę majątkowego;
+- **5)** cenę nieruchomości w wysokości nieniższej niż wartość nieruchomości określona przez rzeczoznawcę majątkowego;
 - **6)** wysokość opłat z tytułu użytkowania, najmu lub dzierżawy;
 - **7)** terminy wnoszenia opłat;
 - **8)** zasady aktualizacji opłat;
@@ -467,7 +465,7 @@ source: pdf
 
 **Art. 10g.**
 
-1. Dyrektor parku narodowego jest obowiązany zawiadomić osobę ustaloną jako nabywca nieruchomości o miejscu i terminie zawarcia umowy dotyczącej rozporządzenia nieruchomością, najpóźniej w ciągu 21 dni od dnia rozstrzygnięcia przetargu. Termin na zawiadomienie ulega zawieszeniu na czas rozpatrywania wniosku, o którym mowa w art. 39 ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym (Dz. U. z 2024 r. poz. 125, 834, 1823, 1897 i 1940). Wyznaczony termin nie może być krótszy niż 7 dni od dnia doręczenia zawiadomienia.
+1. Dyrektor parku narodowego jest obowiązany zawiadomić osobę ustaloną jako nabywca nieruchomości o miejscu i terminie zawarcia umowy dotyczącej rozporządzenia nieruchomością, najpóźniej w ciągu 21 dni od dnia rozstrzygnięcia przetargu. Termin na zawiadomienie ulega zawieszeniu na czas rozpatrywania wniosku, o którym mowa w art. 39 ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym (Dz. U. z 2026 r. poz. 373). Wyznaczony termin nie może być krótszy niż 7 dni od dnia doręczenia zawiadomienia.
 
 2. Jeżeli osoba ustalona jako nabywca nieruchomości nie przystąpi bez usprawiedliwienia do zawarcia umowy w miejscu i terminie podanych w zawiadomieniu, o którym mowa w ust. 1, dyrektor parku narodowego może odstąpić od zawarcia umowy, a wpłacone wadium nie podlega zwrotowi. W zawiadomieniu zamieszcza się informację o tym uprawnieniu.
 
@@ -523,11 +521,11 @@ source: pdf
 8. Opłatę za wstęp do parku narodowego lub na niektóre jego obszary w wysokości 50 % stawki opłaty ustalonej przez dyrektora parku narodowego pobiera się od:
 
 - **1)** uczniów szkół i studentów;
-- **1a)** dzieci i młodzieży, nie dłużej niż do ukończenia 18. roku życia, w okresie pobierania nauki języka polskiego, historii, geografii, kultury polskiej lub innych przedmiotów nauczanych w języku polskim w: (Dz. U. z 2005 r. poz. 10 i 11);
+- **1a)** dzieci i młodzieży, niedłużej niż do ukończenia 18. roku życia, w okresie pobierania nauki języka polskiego, historii, geografii, kultury polskiej lub innych przedmiotów nauczanych w języku polskim w:
     - **a)** szkołach prowadzonych przez organizacje społeczne za granicą zarejestrowanych w bazie prowadzonej przez upoważnioną jednostkę podległą ministrowi właściwemu do spraw oświaty i wychowania,
     - **b)** szkołach funkcjonujących w systemach oświaty innych państw,
     - **c)** sekcjach polskich funkcjonujących w szkołach działających w systemach oświaty innych państw,
-    - **d)** szkołach europejskich działających na podstawie Konwencji o Statucie Szkół Europejskich, sporządzonej w Luksemburgu dnia 21 czerwca 1994 r.
+    - **d)** szkołach europejskich działających na podstawie Konwencji o Statucie Szkół Europejskich, sporządzonej w Luksemburgu dnia 21 czerwca 1994 r. (Dz. U. z 2005 r. poz. 10 i 11);
 
 - **2)** emerytów i rencistów;
 - **3)** osób niepełnosprawnych;
@@ -582,7 +580,7 @@ source: pdf
 - **13)** zbioru dziko występujących roślin i grzybów oraz ich części, z wyjątkiem miejsc wyznaczonych przez dyrektora parku narodowego, a w rezerwacie przyrody – przez regionalnego dyrektora ochrony środowiska;
 - **14)** połowu ryb i innych organizmów wodnych, z wyjątkiem miejsc wyznaczonych w planie ochrony lub zadaniach ochronnych;
 - **15)** ruchu pieszego, rowerowego, narciarskiego i jazdy konnej wierzchem, z wyjątkiem szlaków i tras narciarskich wyznaczonych przez dyrektora parku narodowego, a w rezerwacie przyrody – przez regionalnego dyrektora ochrony środowiska;
-- **16)** wprowadzania psów na obszary objęte ochroną ścisłą i czynną, z wyjątkiem miejsc wyznaczonych w planie ochrony, psów pasterskich wprowadzanych na obszary objęte ochroną czynną, na których plan ochrony albo zadania ochronne dopuszczają wypas oraz psów asystujących w rozumieniu art. 2 pkt 11 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2025 r. poz. 913, 1301 i 1665);
+- **16)** wprowadzania psów na obszary objęte ochroną ścisłą i czynną, z wyjątkiem miejsc wyznaczonych w planie ochrony, psów pasterskich wprowadzanych na obszary objęte ochroną czynną, na których plan ochrony albo zadania ochronne dopuszczają wypas oraz psów asystujących w rozumieniu art. 2 pkt 11 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2026 r. poz. 884 i 1102);
 - **17)** wspinaczki, eksploracji jaskiń lub zbiorników wodnych, z wyjątkiem miejsc wyznaczonych przez dyrektora parku narodowego, a w rezerwacie przyrody – przez regionalnego dyrektora ochrony środowiska;
 - **18)** ruchu pojazdów poza drogami publicznymi oraz poza drogami położonymi na nieruchomościach stanowiących własność parków narodowych lub będących w użytkowaniu wieczystym parków narodowych, wskazanymi przez dyrektora parku narodowego, a w rezerwacie przyrody przez regionalnego dyrektora ochrony środowiska;
 - **19)** umieszczania tablic, napisów, ogłoszeń reklamowych i innych znaków niezwiązanych z ochroną przyrody, udostępnianiem parku albo rezerwatu przyrody, edukacją ekologiczną, z wyjątkiem znaków drogowych i innych znaków związanych z ochroną bezpieczeństwa i porządku powszechnego;
@@ -621,15 +619,17 @@ source: pdf
 
 4a. Przy zasięganiu opinii, o których mowa w ust. 3 i 4, nie stosuje się art. 106 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).
 
-4b. Właściwe organy wydają opinię, o której mowa w ust. 3 i 4, w terminie 30 dni od dnia otrzymania wniosku o jej wydanie. Opinia jest wydawana w formie pisemnego stanowiska organu zawierającego ocenę planowanych czynności w odniesieniu do wpływu przedsięwzięcia na przyrodę parku narodowego. 4ba. Wydając zezwolenie, o którym mowa w ust. 3 pkt 2 lub ust. 4 pkt 2, dla inwestycji strategicznej określonej w przepisach wydanych na podstawie art. 103a ust. 2 ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2024 r. poz. 1112, 1881 i 1940 oraz z 2025 r. poz. 1535), odpowiednio minister właściwy do spraw środowiska albo Generalny Dyrektor Ochrony Środowiska bada wyłącznie przesłankę braku rozwiązań alternatywnych dla tej inwestycji.
+4b. Właściwe organy wydają opinię, o której mowa w ust. 3 i 4, w terminie 30 dni od dnia otrzymania wniosku o jej wydanie. Opinia jest wydawana w formie pisemnego stanowiska organu zawierającego ocenę planowanych czynności w odniesieniu do wpływu przedsięwzięcia na przyrodę parku narodowego. 4ba. Wydając zezwolenie, o którym mowa w ust. 3 pkt 2 lub ust. 4 pkt 2, dla inwestycji strategicznej określonej w przepisach wydanych na podstawie art. 103a ust. 2 ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2026 r. poz. 670, 875, 1097 i
 
-4c. Zezwolenia, o których mowa w ust. 3 i 4, dołącza się do wniosku o pozwolenie na budowę oraz zgłoszenia budowy lub wykonania robót budowlanych, o których mowa w ustawie z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2025 r. poz. 418, 1080, 1535 i 1673).
+- **1157)** , odpowiednio minister właściwy do spraw środowiska albo Generalny Dyrektor Ochrony Środowiska bada wyłącznie przesłankę braku rozwiązań alternatywnych dla tej inwestycji.
+
+4c. Zezwolenia, o których mowa w ust. 3 i 4, dołącza się do wniosku o pozwolenie na budowę oraz zgłoszenia budowy lub wykonania robót budowlanych, o których mowa w ustawie z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2026 r. poz. 524, 605, 646 i 1161).
 
 5. Regionalny dyrektor ochrony środowiska może zezwolić na obszarze rezerwatu przyrody na odstępstwa od zakazów, o których mowa w ust. 1, jeżeli jest to uzasadnione wykonywaniem badań naukowych lub celami edukacyjnymi, kulturowymi, turystycznymi, rekreacyjnymi lub sportowymi lub celami kultu religijnego i nie spowoduje to negatywnego oddziaływania na cele ochrony przyrody rezerwatu przyrody.
 
 6. Organizowanie i prowadzenie szkoleń ratowników górskich i psów ratowniczych, w tym psów lawinowych, na obszarze parku narodowego poza terenami udostępnionymi na podstawie art. 12 ust. 2, przez podmioty uprawnione do wykonywania ratownictwa górskiego na danym obszarze, wymaga uzgodnienia z dyrektorem parku narodowego.
 
-6. Zezwolenie na odstępstwo od zakazów, o których mowa w ust. 1, wydaje się, w drodze decyzji administracyjnej, na czas określony, nie dłuższy niż 5 lat.
+6. Zezwolenie na odstępstwo od zakazów, o których mowa w ust. 1, wydaje się, w drodze decyzji administracyjnej, na czas określony, niedłuższy niż 5 lat.
 
 7. Wniosek o wydanie zezwolenia na odstępstwo od zakazów, o których mowa w ust. 1, zawiera w szczególności:
 
@@ -643,7 +643,9 @@ source: pdf
 
 8. W zezwoleniu na odstępstwo od zakazów, o których mowa w ust. 1, niezależnie od wymagań wynikających z przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego, wskazuje się warunki realizacji tego odstępstwa wynikające z potrzeb ochrony przyrody.
 
-9. W odniesieniu do inwestycji liniowych celu publicznego, inwestycji celu publicznego o nieliniowym charakterze związanych z ochroną ludności przed powodzią i suszą lub inwestycji celu publicznego z zakresu łączności publicznej o nieliniowym charakterze w celu związanym z zapewnieniem telekomunikacji na obszarze parku narodowego lub rezerwatu przyrody, przewidzianych do realizacji w ramach przedsięwzięć mogących znacząco oddziaływać na środowisko, dla których przeprowadzono ocenę oddziaływania przedsięwzięcia na środowisko, zezwolenie, o którym mowa w ust. 3 pkt 2 lub ust. 4 pkt 2, zastępuje się uzgodnieniem warunków realizacji przedsięwzięcia, o którym mowa w art. 77 ust. 1 pkt 1a lub 1b ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko, odpowiednio z ministrem właściwym do spraw środowiska lub Generalnym Dyrektorem Ochrony Środowiska. Do uzgodnienia stosuje się odpowiednio przepisy ust. 3 albo 4.
+9. W odniesieniu do inwestycji liniowych celu publicznego, inwestycji celu publicznego o nieliniowym charakterze związanych z ochroną ludności przed powodzią i suszą lub inwestycji celu publicznego z zakresu łączności publicznej o nieliniowym charakterze w celu związanym z zapewnieniem telekomunikacji na obszarze parku narodowego lub rezerwatu przyrody, przewidzianych do realizacji w ramach przedsięwzięć mogących znacząco oddziaływać na środowisko, dla których przeprowadzono ocenę oddziaływania przedsięwzięcia na środowisko, zezwolenie, o którym mowa w ust. 3 pkt 2 lub ust. 4 pkt 2, zastępuje się uzgodnieniem warunków realizacji przedsięwzięcia, o którym mowa w art. 77 ust. 1 pkt 1a lub 1b ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko, odpowiednio z ministrem właściwym do spraw środowiska lub Generalnym Dyrektorem Ochrony Środowiska. Do uzgodnienia stosuje się odpowiednio przepisy ust. 3 albo
+
+4.
 
 **Art. 16.**
 
@@ -663,9 +665,9 @@ source: pdf
 
 4c. Rada gminy nie może odmówić uzgodnienia projektu uchwały, o której mowa w ust. 3, w przypadku, gdy podjęcie tej uchwały jest konsekwencją rekomendacji dotyczącej utworzenia lub powiększenia obszaru parku krajobrazowego zawartej w audycie krajobrazowym, o którym mowa w art. 38a ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym.
 
-4d. Utworzenie parku krajobrazowego lub powiększenie jego obszaru może nastąpić również na wniosek rady gminy, na obszarze której park krajobrazowy miałby być utworzony lub powiększony.
+4d. Utworzenie parku krajobrazowego lub powiększenie jego obszaru może nastąpić również na wniosek rady gminy, na obszarze której park krajobrazowy miałby być utworzony lub powiększony, lub zgromadzenia związku metropolitalnego, jeżeli park krajobrazowy miałby być utworzony lub powiększony w taki sposób, że przekroczy granice jednej gminy wchodzącej w skład związku metropolitalnego.
 
-4e. Wniosek, o którym mowa w ust. 4d, rozpatrywany jest nie później niż w terminie 3 miesięcy od dnia otrzymania wniosku przez sejmik właściwego województwa.
+4e. Wniosek, o którym mowa w ust. 4d, rozpatrywany jest niepóźniej niż w terminie 3 miesięcy od dnia otrzymania wniosku przez sejmik właściwego województwa.
 
 5. Statut parku krajobrazowego lub zespołu parków krajobrazowych określający strukturę organizacyjną parku lub zespołu parków nadaje sejmik województwa w drodze uchwały.
 
@@ -837,7 +839,7 @@ source: pdf
 - **3)** opis sposobów czynnej ochrony gatunków roślin, zwierząt lub grzybów;
 - **4)** wskazanie obszarów objętych ochroną ścisłą, czynną oraz krajobrazową.
 
-4. Zadania ochronne, o których mowa w ust. 1, mogą być ustanawiane na rok lub równocześnie na kolejne lata, nie dłużej jednak niż na 5 lat.
+4. Zadania ochronne, o których mowa w ust. 1, mogą być ustanawiane na rok lub równocześnie na kolejne lata, niedłużej jednak niż na 5 lat.
 
 **Art. 23.**
 
@@ -853,9 +855,9 @@ source: pdf
 
 3c. Rada gminy nie może odmówić uzgodnienia projektu uchwały, o której mowa w ust. 2, w przypadku, gdy podjęcie tej uchwały jest konsekwencją rekomendacji dotyczącej utworzenia lub powiększenia obszaru chronionego krajobrazu zawartej w audycie krajobrazowym, o którym mowa w ustawie z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym.
 
-3d. Utworzenie obszaru chronionego krajobrazu lub jego powiększenie może nastąpić również na wniosek rady gminy, na obszarze której obszar chronionego krajobrazu miałby być utworzony lub powiększony.
+3d. Utworzenie obszaru chronionego krajobrazu lub jego powiększenie może nastąpić również na wniosek rady gminy, na obszarze której obszar chronionego krajobrazu miałby być utworzony lub powiększony, lub zgromadzenia związku metropolitalnego, jeżeli obszar chronionego krajobrazu miałby być utworzony lub powiększony w taki sposób, że przekroczy granice jednej gminy wchodzącej w skład związku metropolitalnego.
 
-3e. Wniosek, o którym mowa w ust. 3d, rozpatrywany jest nie później niż w terminie 3 miesięcy od dnia otrzymania wniosku przez sejmik właściwego województwa.
+3e. Wniosek, o którym mowa w ust. 3d, rozpatrywany jest niepóźniej niż w terminie 3 miesięcy od dnia otrzymania wniosku przez sejmik właściwego województwa.
 
 4. (uchylony)
 
@@ -1100,7 +1102,7 @@ source: pdf
 
 3. Projekty planów ogólnych gmin, miejscowych planów zagospodarowania przestrzennego, planów zagospodarowania przestrzennego województw oraz planów zagospodarowania przestrzennego morskich wód wewnętrznych, morza terytorialnego i wyłącznej strefy ekonomicznej, w części dotyczącej istniejącego lub projektowanego obszaru Natura 2000, wymagają uzgodnienia z właściwym miejscowo regionalnym dyrektorem ochrony środowiska w zakresie ustaleń tych planów, mogących znacząco negatywnie oddziaływać na obszar Natura 2000.
 
-**Art. 31.** Regionalny dyrektor ochrony środowiska sporządza i przekazuje Generalnemu Dyrektorowi Ochrony Środowiska, nie rzadziej niż co 6 lat, ocenę realizacji celów ochrony obszarów Natura 2000 zawierającą w szczególności informacje dotyczące stanu ochrony przedmiotów ochrony obszarów Natura 2000, podejmowanych działań ochronnych oraz wpływu tych działań na stan ochrony przedmiotów ochrony obszarów Natura 2000, a także ocenę aktualności planu zadań ochronnych.
+**Art. 31.** Regionalny dyrektor ochrony środowiska sporządza i przekazuje Generalnemu Dyrektorowi Ochrony Środowiska, nierzadziej niż co 6 lat, ocenę realizacji celów ochrony obszarów Natura 2000 zawierającą w szczególności informacje dotyczące stanu ochrony przedmiotów ochrony obszarów Natura 2000, podejmowanych działań ochronnych oraz wpływu tych działań na stan ochrony przedmiotów ochrony obszarów Natura 2000, a także ocenę aktualności planu zadań ochronnych.
 
 **Art. 32.**
 
@@ -1143,7 +1145,7 @@ source: pdf
 
 **Art. 35.**
 
-1. Wydając zezwolenie, o którym mowa w art. 34 ust. 1, właściwy miejscowo regionalny dyrektor ochrony środowiska, a na obszarach morskich – dyrektor właściwego urzędu morskiego, w porozumieniu z zarządcą terenu, stosownie do skali i rodzaju negatywnego oddziaływania na cele ochrony obszaru Natura 2000, ustala zakres, miejsce, termin i sposób wykonania kompensacji przyrodniczej, zobowiązując do jej wykonania nie później niż w terminie rozpoczęcia działań powodujących negatywne oddziaływanie.
+1. Wydając zezwolenie, o którym mowa w art. 34 ust. 1, właściwy miejscowo regionalny dyrektor ochrony środowiska, a na obszarach morskich – dyrektor właściwego urzędu morskiego, w porozumieniu z zarządcą terenu, stosownie do skali i rodzaju negatywnego oddziaływania na cele ochrony obszaru Natura 2000, ustala zakres, miejsce, termin i sposób wykonania kompensacji przyrodniczej, zobowiązując do jej wykonania niepóźniej niż w terminie rozpoczęcia działań powodujących negatywne oddziaływanie.
 
 2. Koszty kompensacji przyrodniczej ponosi podmiot realizujący plan lub przedsięwzięcie.
 
@@ -1282,9 +1284,7 @@ source: pdf
 
 **Art. 45a.**
 
-1. Generalny Dyrektor Ochrony Środowiska koordynuje funkcjonowanie form ochrony przyrody, o których mowa w art. 6 ust. 1 pkt 2–4 i 6–
-
-9.
+1. Generalny Dyrektor Ochrony Środowiska koordynuje funkcjonowanie form ochrony przyrody, o których mowa w art. 6 ust. 1 pkt 2–4 i 6–9.
 
 2. Koordynacja, o której mowa w ust. 1, polega w szczególności na prawie żądania informacji dotyczących funkcjonowania form ochrony przyrody wskazanych w ust. 1 i publikowaniu rekomendacji w tym zakresie.
 
@@ -1521,6 +1521,12 @@ source: pdf
 
 4d. Zezwolenia na czynności podlegające zakazom określonym w art. 51 ust. 1 pkt 9 i ust. 1a pkt 4 oraz art. 52 ust. 1 pkt 11 i ust. 1a pkt 7, mogą być wydane, jeżeli czynności te nie są szkodliwe dla zachowania we właściwym stanie ochrony dziko występujących populacji chronionych gatunków roślin, zwierząt lub grzybów.
 
+4e. Zezwolenia na czynności podlegające zakazom określonym w art. 52 ust. 1 pkt 12 mogą dopuszczać umyślne płoszenie osobników niedźwiedzia brunatnego, wilka lub żubra przy wykorzystaniu broni gładkolufowej z zastosowaniem amunicji niepenetracyjnej przez osoby posiadające pozwolenie na broń, w tym pozwolenie na broń do celów łowieckich.
+
+4f. Amunicję niepenetracyjną w celu umyślnego płoszenia osobników niedźwiedzia brunatnego, wilka lub żubra sprzedaje się, zgodnie z art. 61 ust. 4 pkt 1 lub 7 ustawy z dnia 13 czerwca 2019 r. o wykonywaniu działalności gospodarczej w zakresie wytwarzania i obrotu materiałami wybuchowymi, bronią, amunicją oraz wyrobami i technologią o przeznaczeniu wojskowym lub policyjnym (Dz. U. z 2023 r. poz. 1743 oraz z 2026 r. poz. 471 i
+
+- **646)** , na podstawie pozwolenia na broń, w tym pozwolenia na broń do celów łowieckich, i zezwolenia, o którym mowa w ust. 4e, uprawniającego do wykorzystania broni gładkolufowej z zastosowaniem amunicji niepenetracyjnej w celu umyślnego płoszenia osobników niedźwiedzia brunatnego, wilka lub żubra.
+
 5. Zezwolenia na pozyskiwanie roślin, zwierząt lub grzybów gatunków, o których mowa w art. 48 pkt 1 lit. c, art. 49 pkt 1 lit. c oraz art. 50 pkt 1 lit. c, mogą być wydane, jeżeli nie są szkodliwe dla zachowania we właściwym stanie ochrony dziko występujących populacji chronionych gatunków roślin, zwierząt lub grzybów.
 
 6. Zezwolenia, o których mowa w ust. 1, 2, 2b i 2c, mogą być wydane na wniosek zawierający odpowiednio:
@@ -1536,7 +1542,7 @@ source: pdf
 6a. Wniosek, o którym mowa w ust. 6, składa się w:
 
 - **1)** postaci papierowej albo
-- **2)** formie dokumentu elektronicznego w rozumieniu ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2024 r. poz. 1557 i 1717 oraz z 2025 r. poz. 1006, 1019, 1158 i 1301).
+- **2)** formie dokumentu elektronicznego w rozumieniu ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703 oraz z 2026 r. poz. 160).
 
 6b. Formularz wniosku, o którym mowa w ust. 6, w formie dokumentu elektronicznego minister właściwy do spraw środowiska udostępnia w Biuletynie Informacji Publicznej na stronie podmiotowej obsługującego go urzędu.
 
@@ -1593,14 +1599,14 @@ source: pdf
 
 **Art. 56a.**
 
-1. Regionalny dyrektor ochrony środowiska może zezwolić na obszarze swojego działania, na czas określony, nie dłuższy niż 5 lat, w drodze aktu prawa miejscowego w formie zarządzenia, w stosunku do bobra europejskiego, kormorana czarnego oraz czapli siwej, na czynności podlegające zakazom określonym w art. 52 ust. 1.
+1. Regionalny dyrektor ochrony środowiska może zezwolić na obszarze swojego działania, na czas określony, niedłuższy niż 5 lat, w drodze aktu prawa miejscowego w formie zarządzenia, w stosunku do bobra europejskiego, kormorana czarnego oraz czapli siwej, na czynności podlegające zakazom określonym w art. 52 ust. 1.
 
 2. Zarządzenie, o którym mowa w ust. 1, może być wydane w przypadku braku rozwiązań alternatywnych, jeżeli czynności, których dotyczy zarządzenie, nie są szkodliwe dla zachowania we właściwym stanie ochrony dziko występujących populacji gatunków objętych zarządzeniem oraz leży to w interesie zdrowia lub bezpieczeństwa powszechnego lub:
 
 - **1)** w przypadku kormorana czarnego oraz czapli siwej – wynika to z konieczności ograniczenia poważnych szkód w odniesieniu do lasów, rybostanu lub wody;
 - **2)** w przypadku bobra europejskiego – wynika to z konieczności ograniczenia poważnych szkód w odniesieniu do upraw rolnych, inwentarza żywego, lasów, rybostanu, wody lub innych rodzajów mienia.
 
-3. Zarządzenie, o którym mowa w ust. 1, w przypadku kormorana czarnego oraz czapli siwej dotyczy wyłącznie terenu stawów rybnych uznanych za obręby hodowlane na podstawie decyzji marszałka województwa, o której mowa w art. 15 ust. 2b ustawy z dnia 18 kwietnia 1985 r. o rybactwie śródlądowym (Dz. U. z 2022 r. poz. 883).
+3. Zarządzenie, o którym mowa w ust. 1, w przypadku kormorana czarnego oraz czapli siwej dotyczy wyłącznie terenu stawów rybnych uznanych za obręby hodowlane na podstawie decyzji marszałka województwa, o której mowa w art. 15 ust. 2b ustawy z dnia 18 kwietnia 1985 r. o rybactwie śródlądowym (Dz. U. z 2022 r. poz. 883 oraz z 2025 r. poz. 1795).
 
 4. Zarządzenie, o którym mowa w ust. 1, określa:
 
@@ -1735,7 +1741,7 @@ source: pdf
 
 1. Koszty transportu oraz utrzymywania żywych okazów gatunków chronionych na podstawie przepisów rozporządzenia Rady 338/97, zatrzymanych przez właściwe organy, ponosi Skarb Państwa, a ich rozliczenia dokonuje regionalny dyrektor ochrony środowiska właściwy ze względu na położenie podmiotu, któremu zostały przekazane zatrzymane okazy.
 
-2. Okazy gatunków, o których mowa w ust. 1, mogą być przekazywane do ogrodów botanicznych, ogrodów zoologicznych, ośrodków rehabilitacji zwierząt, azyli dla zwierząt lub Centralnego Azylu dla Zwierząt, o którym mowa w ustawie z dnia 4 listopada 2022 r. o Centralnym Azylu dla Zwierząt (Dz. U. poz. 2375), zwanego dalej „Centralnym Azylem dla Zwierząt”.
+2. Okazy gatunków, o których mowa w ust. 1, mogą być przekazywane do ogrodów botanicznych, ogrodów zoologicznych, ośrodków rehabilitacji zwierząt, azyli dla zwierząt lub Centralnego Azylu dla Zwierząt, o którym mowa w ustawie z dnia 4 listopada 2022 r. o Centralnym Azylu dla Zwierząt (Dz. U. z 2026 r. poz. 1049), zwanego dalej „Centralnym Azylem dla Zwierząt”.
 
 3. (uchylony)
 
@@ -1881,7 +1887,7 @@ source: pdf
 - **2)** nie przestrzega zakresu działalności ogrodu botanicznego lub zoologicznego;
 - **3)** nie spełnia obowiązków, o których mowa w art. 69 ust. 1;
 - **4)** nie zapewnia warunków określonych w przepisach, o których mowa w art. 70;
-- **5)** nie usunie w wyznaczonym terminie, nie dłuższym niż 2 lata, nieprawidłowości stwierdzonych w wyniku kontroli przeprowadzonej przez regionalnego dyrektora ochrony środowiska i inne organy uprawnione na podstawie odrębnych przepisów.
+- **5)** nie usunie w wyznaczonym terminie, niedłuższym niż 2 lata, nieprawidłowości stwierdzonych w wyniku kontroli przeprowadzonej przez regionalnego dyrektora ochrony środowiska i inne organy uprawnione na podstawie odrębnych przepisów.
 
 2. Jeżeli zezwolenie, o którym mowa w art. 67 ust. 1, zostanie cofnięte, ogród botaniczny lub zoologiczny podlega likwidacji.
 
@@ -1964,7 +1970,7 @@ source: pdf
 - **3)** liczbę osobników poszczególnych gatunków, których dotyczy zezwolenie;
 - **4)** wskazanie miejsca przetrzymywania zwierząt, których dotyczy zezwolenie.
 
-7. Regionalny dyrektor ochrony środowiska właściwy ze względu na miejsce przetrzymywania zwierząt może przeprowadzić kontrolę warunków, o których mowa w przepisach wydanych na podstawie ust. 11 pkt 2; przepisy art. 77 ust. 3–13 stosuje się odpowiednio.
+7. Regionalny dyrektor ochrony środowiska właściwy ze względu na miejsce przetrzymywania zwierząt może przeprowadzić kontrolę warunków, o których mowa w przepisach wydanych na podstawie ust. 11 pkt 2; przepisy art. 77 ust. 3– 13 stosuje się odpowiednio.
 
 8. Jeżeli kontrola, o której mowa w ust. 7, wykaże, że posiadacz zwierzęcia nie spełnia warunków, o których mowa w przepisach wydanych na podstawie ust. 11 pkt 2, regionalny dyrektor ochrony środowiska wzywa do usunięcia nieprawidłowości w terminie 14 dni.
 
@@ -2059,9 +2065,9 @@ source: pdf
 - **6)** procedurę przemieszczenia tego zwierzęcia do i z obiektu izolowanego;
 - **7)** ocenę i opis ryzyka ucieczki i rozprzestrzenienia się tego zwierzęcia oraz ryzyka związanego z usunięciem tego zwierzęcia z obiektu izolowanego;
 - **8)** opis systemu ciągłego nadzoru i plan awaryjny na wypadek ewentualnej ucieczki lub rozprzestrzenienia się tego zwierzęcia, w tym plan eliminacji tego zwierzęcia ze środowiska;
-- **9)** oświadczenie, że wnioskodawca będący osobą fizyczną, a w przypadku wnioskodawcy będącego osobą prawną albo jednostką organizacyjną nieposiadającą osobowości prawnej – urzędujący członek jego organu zarządzającego lub nadzorczego, wspólnik spółki w spółce jawnej lub partnerskiej albo komplementariusz w spółce komandytowej lub komandytowo-akcyjnej lub prokurent nie był: o gatunkach obcych oraz w art. 127a, art. 128 pkt 1 i 2 i art. 128a.
+- **9)** oświadczenie, że wnioskodawca będący osobą fizyczną, a w przypadku wnioskodawcy będącego osobą prawną albo jednostką organizacyjną nieposiadającą osobowości prawnej – urzędujący członek jego organu zarządzającego lub nadzorczego, wspólnik spółki w spółce jawnej lub partnerskiej albo komplementariusz w spółce komandytowej lub komandytowo-akcyjnej lub prokurent nie był: 383, 1818 i 1872 oraz z 2026 r. poz. 902 i 988), art. 35 ust. 1–2 ustawy z dnia 21 sierpnia 1997 r. o ochronie zwierząt (Dz. U. z 2023 r. poz. 1580, z 2025 r. poz. 1696 i 1795 oraz z 2026 r. poz. 737, 755 i 1005), art. 34 ust. 1 i 2 ustawy z dnia 11 sierpnia 2021 r. o gatunkach obcych oraz w art. 127a, art. 128 pkt 1 i 2 i art. 128a.
     - **a)** prawomocnie ukarany, w okresie roku przed dniem złożenia tego wniosku, za wykroczenia, o których mowa w art. 35 ust. 1 ustawy z dnia 11 sierpnia 2021 r. o gatunkach obcych oraz w art. 127 pkt 3 i 5 i art. 131 pkt 1–5, 8, 13 i 14,
-    - **b)** skazany prawomocnym wyrokiem sądu, w okresie 5 lat przed dniem złożenia tego wniosku, za przestępstwa, o których mowa w art. 181 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383), art. 35 ust. 1–2 ustawy z dnia 21 sierpnia 1997 r. o ochronie zwierząt (Dz. U. z 2023 r. poz. 1580), art. 34 ust. 1 i 2 ustawy z dnia 11 sierpnia 2021 r.
+    - **b)** skazany prawomocnym wyrokiem sądu, w okresie 5 lat przed dniem złożenia tego wniosku, za przestępstwa, o których mowa w art. 181 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz.
 
 4. Oświadczenie, o którym mowa w ust. 3 pkt 5 i 9, składa się pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń.
 
@@ -2101,7 +2107,7 @@ source: pdf
 
 12. Decyzję o zawieszeniu zezwolenia wydaje się w przypadku, gdy zdarzenie, o którym mowa w ust. 11, ma charakter czasowy lub odwracalny.
 
-13. Decyzję o zawieszeniu zezwolenia wydaje się na czas określony, nie dłuższy niż 5 lat.
+13. Decyzję o zawieszeniu zezwolenia wydaje się na czas określony, niedłuższy niż 5 lat.
 
 14. W przypadku ustania niepożądanego oddziaływania, które nastąpiło w wyniku zdarzenia, o którym mowa w ust. 11, Generalny Dyrektor Ochrony Środowiska cofa decyzję o zawieszeniu zezwolenia.
 
@@ -2114,7 +2120,7 @@ source: pdf
 
 17. Generalny Dyrektor Ochrony Środowiska, w drodze decyzji, cofa zezwolenie, jeżeli:
 
-- **1)** podmiot, który uzyskał to zezwolenie, nie usunie w wyznaczonym terminie, nie dłuższym niż 2 lata, nieprawidłowości stwierdzonych w wyniku kontroli przeprowadzonej przez regionalnego dyrektora ochrony środowiska lub inne organy uprawnione do przeprowadzenia kontroli na podstawie odrębnych przepisów;
+- **1)** podmiot, który uzyskał to zezwolenie, nie usunie w wyznaczonym terminie, niedłuższym niż 2 lata, nieprawidłowości stwierdzonych w wyniku kontroli przeprowadzonej przez regionalnego dyrektora ochrony środowiska lub inne organy uprawnione do przeprowadzenia kontroli na podstawie odrębnych przepisów;
 - **2)** osoba fizyczna prowadząca azyl dla zwierząt, a w przypadku gdy prowadzący azyl jest osobą prawną albo jednostką organizacyjną nieposiadającą osobowości prawnej – urzędujący członek jego organu zarządzającego lub nadzorczego, wspólnik spółki w spółce jawnej lub partnerskiej albo komplementariusz w spółce komandytowej lub komandytowo-akcyjnej lub prokurent został:
     - **a)** prawomocnie ukarany za wykroczenia, o których mowa w art. 35 ust. 1 ustawy z dnia 11 sierpnia 2021 r. o gatunkach obcych lub w art. 127 pkt 3 lub 5 lub art. 131 pkt 1–5, 8, 13 lub 14,
     - **b)** skazany prawomocnym wyrokiem sądu za przestępstwa, o których mowa w art. 181 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny, art. 35 ust. 1–2 ustawy z dnia 21 sierpnia 1997 r. o ochronie zwierząt, art. 34 ust. 1 lub 2 ustawy z dnia 11 sierpnia 2021 r. o gatunkach obcych lub w art. 127a, art. 128 pkt 1 lub 2 lub art. 128a.
@@ -2179,7 +2185,7 @@ source: pdf
 
 1. Regionalny dyrektor ochrony środowiska właściwy ze względu na miejsce położenia ogrodu botanicznego, ogrodu zoologicznego, ośrodka lub azylu dla zwierząt przeprowadza kontrole ogrodów botanicznych, ogrodów zoologicznych, ośrodków i azyli dla zwierząt w zakresie ich działalności.
 
-2. Kontroli, o której mowa w ust. 1, nie rzadziej niż raz na 3 lata, dokonuje regionalny dyrektor ochrony środowiska z własnej inicjatywy lub na wniosek Generalnego Dyrektora Ochrony Środowiska.
+2. Kontroli, o której mowa w ust. 1, nierzadziej niż raz na 3 lata, dokonuje regionalny dyrektor ochrony środowiska z własnej inicjatywy lub na wniosek Generalnego Dyrektora Ochrony Środowiska.
 
 3. Czynności kontrolne są wykonywane przez osoby posiadające imienne upoważnienie wydane przez regionalnego dyrektora ochrony środowiska.
 
@@ -2236,19 +2242,21 @@ source: pdf
 1. Usunięcie drzewa lub krzewu z terenu nieruchomości lub jej części może nastąpić po uzyskaniu zezwolenia wydanego na wniosek:
 
 - **1)** posiadacza nieruchomości – za zgodą właściciela tej nieruchomości;
-- **2)** właściciela urządzeń, o których mowa w art. 49 § 1 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2025 r. poz. 1071, 1172 i 1508), zwanej dalej „Kodeksem cywilnym” – jeżeli drzewo lub krzew zagrażają funkcjonowaniu tych urządzeń.
+- **2)** właściciela urządzeń, o których mowa w art. 49 § 1 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795), zwanej dalej „Kodeksem cywilnym” – jeżeli drzewo lub krzew zagrażają funkcjonowaniu tych urządzeń.
 
 1a. (uchylony)
 
 2. Zgoda właściciela nieruchomości, o której mowa w ust. 1 pkt 1, nie jest wymagana w przypadku wniosku złożonego przez:
 
 - **1)** spółdzielnię mieszkaniową;
-- **2)** wspólnotę mieszkaniową, w której właściciele lokali powierzyli zarząd nieruchomością wspólną zarządowi, zgodnie z ustawą z dnia 24 czerwca 1994 r. o własności lokali (Dz. U. z 2021 r. poz. 1048 oraz z 2023 r. poz. 1688);
+- **2)** wspólnotę mieszkaniową, w której właściciele lokali powierzyli zarząd nieruchomością wspólną zarządowi, zgodnie z ustawą z dnia 24 czerwca 1994 r. o własności lokali (Dz. U. z 2026 r. poz. 232);
 - **3)** zarządcę nieruchomości będącej własnością Skarbu Państwa.
 
 3. Zgoda właściciela nieruchomości, o której mowa w ust. 1 pkt 1, nie jest wymagana także w przypadku wniosku złożonego przez użytkownika wieczystego lub posiadacza nieruchomości o nieuregulowanym stanie prawnym, niebędących podmiotem, o którym mowa w ust. 2.
 
-4. Spółdzielnia mieszkaniowa informuje, w sposób zwyczajowo przyjęty, członków spółdzielni, właścicieli budynków lub lokali niebędących członkami spółdzielni oraz osoby niebędące członkami spółdzielni, którym przysługują spółdzielcze własnościowe prawa do lokali, a zarząd wspólnoty mieszkaniowej – członków wspólnoty, o zamiarze złożenia wniosku o wydanie zezwolenia na usunięcie drzewa lub krzewu, wyznaczając co najmniej 30-dniowy termin na zgłaszanie uwag. Wniosek może być złożony nie później niż w terminie 12 miesięcy od upływu terminu na zgłaszanie uwag. <5. Jeżeli usunięcie drzewa lub krzewu wymaga pozwolenia, o którym mowa w art. 36 ust. 1 pkt 1 albo 1b ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami, w sprawie usunięcia drzewa lub krzewu wojewódzki konserwator zabytków rozstrzyga w tym pozwoleniu, stosując przepisy tej ustawy.>
+4. Spółdzielnia mieszkaniowa informuje, w sposób zwyczajowo przyjęty, członków spółdzielni, właścicieli budynków lub lokali niebędących członkami spółdzielni oraz osoby niebędące członkami spółdzielni, którym przysługują spółdzielcze własnościowe prawa do lokali, a zarząd wspólnoty mieszkaniowej – członków wspólnoty, o zamiarze złożenia wniosku o wydanie zezwolenia na usunięcie drzewa lub krzewu, wyznaczając co najmniej 30-dniowy termin na zgłaszanie uwag. Wniosek może być złożony niepóźniej niż w terminie 12 miesięcy od upływu terminu na zgłaszanie uwag.
+
+5. Jeżeli usunięcie drzewa lub krzewu wymaga pozwolenia, o którym mowa w art. 36 ust. 1 pkt 1 albo 1b ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami, w sprawie usunięcia drzewa lub krzewu wojewódzki konserwator zabytków rozstrzyga w tym pozwoleniu, stosując przepisy tej ustawy.
 
 **Art. 83a.**
 
@@ -2282,7 +2290,7 @@ source: pdf
 - **7)** miejsce, przyczynę, termin zamierzonego usunięcia drzewa lub krzewu, oraz wskazanie czy usunięcie wynika z celu związanego z prowadzeniem działalności gospodarczej;
 - **8)** rysunek, mapę albo wykonany przez projektanta posiadającego odpowiednie uprawnienia budowlane projekt zagospodarowania działki lub terenu w przypadku realizacji inwestycji, dla której jest on wymagany zgodnie z ustawą z dnia 7 lipca 1994 r. – Prawo budowlane – określające usytuowanie drzewa lub krzewu w odniesieniu do granic nieruchomości i obiektów budowlanych istniejących lub projektowanych na tej nieruchomości;
 - **9)** projekt planu:
-    - **a)** nasadzeń zastępczych, rozumianych jako posadzenie drzew lub krzewów, w liczbie nie mniejszej niż liczba usuwanych drzew lub o powierzchni nie mniejszej niż powierzchnia usuwanych krzewów, stanowiących kompensację przyrodniczą za usuwane drzewa i krzewy w rozumieniu art. 3 pkt 8 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska lub
+    - **a)** nasadzeń zastępczych, rozumianych jako posadzenie drzew lub krzewów, w liczbie niemniejszej niż liczba usuwanych drzew lub o powierzchni niemniejszej niż powierzchnia usuwanych krzewów, stanowiących kompensację przyrodniczą za usuwane drzewa i krzewy w rozumieniu art. 3 pkt 8 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska lub
     - **b)** przesadzenia drzewa lub krzewu – jeżeli są planowane, wykonany w formie rysunku, mapy lub projektu zagospodarowania działki lub terenu, oraz informację o liczbie, gatunku lub odmianie drzew lub krzewów oraz miejscu i planowanym terminie ich wykonania;
 
 - **10)** decyzję o środowiskowych uwarunkowaniach albo postanowienie w sprawie uzgodnienia warunków realizacji przedsięwzięcia w zakresie oddziaływania na obszar Natura 2000, w przypadku realizacji przedsięwzięcia, dla którego wymagane jest ich uzyskanie zgodnie z ustawą z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko, oraz postanowienie uzgadniające wydawane przez właściwego regionalnego dyrektora ochrony środowiska w ramach ponownej oceny oddziaływania na środowisko, jeżeli jest wymagana lub została przeprowadzona na wniosek realizującego przedsięwzięcie;
@@ -2421,7 +2429,7 @@ source: pdf
 
 10. Nałożenie obowiązku, o którym mowa w ust. 9, przerywa bieg terminu, o którym mowa w ust. 6.
 
-11. Za dzień wniesienia sprzeciwu uznaje się dzień nadania decyzji administracyjnej w placówce pocztowej operatora wyznaczonego w rozumieniu art. 3 pkt 13 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2025 r. poz. 366, 820 i 1456) albo w przypadku, o którym mowa w art. 39 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego, dzień wprowadzenia do systemu teleinformatycznego.
+11. Za dzień wniesienia sprzeciwu uznaje się dzień nadania decyzji administracyjnej w placówce pocztowej operatora wyznaczonego w rozumieniu art. 3 pkt 13 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2026 r. poz. 558) albo w przypadku, o którym mowa w art. 39 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego, dzień wprowadzenia do systemu teleinformatycznego.
 
 12. Organ, o którym mowa w art. 83a ust. 1, może przed upływem terminu, o którym mowa w ust. 8, wydać zaświadczenie o braku podstaw do wniesienia sprzeciwu. Wydanie zaświadczenia wyłącza możliwość wniesienia sprzeciwu, o którym mowa w ust. 8, oraz uprawnia do usunięcia drzewa.
 
@@ -2539,7 +2547,7 @@ source: pdf
 
 5. Opłaty nieuiszczone w terminie, o którym mowa w ust. 3, podlegają wraz z odsetkami za zwłokę przymusowemu ściągnięciu w trybie określonym w przepisach o postępowaniu egzekucyjnym w administracji.
 
-6. Na wniosek, złożony w terminie 14 dni od dnia, w którym zezwolenie na usunięcie drzewa lub krzewu albo decyzja, o której mowa w art. 84 ust. 5 i 7, stały się ostateczne, opłatę można rozłożyć na raty lub przesunąć termin jej płatności, na okres nie dłuższy niż 3 lata, jeżeli przemawia za tym sytuacja materialna wnioskodawcy.
+6. Na wniosek, złożony w terminie 14 dni od dnia, w którym zezwolenie na usunięcie drzewa lub krzewu albo decyzja, o której mowa w art. 84 ust. 5 i 7, stały się ostateczne, opłatę można rozłożyć na raty lub przesunąć termin jej płatności, na okres niedłuższy niż 3 lata, jeżeli przemawia za tym sytuacja materialna wnioskodawcy.
 
 7. Decyzję w sprawach rozłożenia opłaty na raty lub przesunięcia terminu jej płatności wydaje organ właściwy do wydania zezwolenia na usunięcie drzewa lub krzewu.
 
@@ -2595,7 +2603,7 @@ source: pdf
 
 7. W przypadku stwierdzenia, że drzewo lub krzew obumarły przed upływem 5 lat od dnia, w którym decyzja o odroczeniu terminu płatności kary stała się ostateczna, karę uiszcza się niezwłocznie, chyba że drzewo lub krzew nie zachowały żywotności z przyczyn niezależnych od podmiotu ukaranego.
 
-8. Na wniosek, złożony w terminie 14 dni od dnia, w którym decyzja o wymierzeniu kary, o której mowa w ust. 1, stała się ostateczna, lub od dnia, w którym upłynął termin, na który odroczono uiszczenie kary, można rozłożyć karę na raty na okres nie dłuższy niż 5 lat.
+8. Na wniosek, złożony w terminie 14 dni od dnia, w którym decyzja o wymierzeniu kary, o której mowa w ust. 1, stała się ostateczna, lub od dnia, w którym upłynął termin, na który odroczono uiszczenie kary, można rozłożyć karę na raty na okres niedłuższy niż 5 lat.
 
 9. Decyzje w sprawach, o których mowa w ust. 6–8, wydaje wójt, burmistrz albo prezydent miasta.
 
@@ -2603,7 +2611,7 @@ source: pdf
 
 **Art. 89.**
 
-1. Administracyjną karę pieniężną, o której mowa w art. 88 ust. 1 pkt 1– 3, 5 i 6, ustala się w wysokości dwukrotnej opłaty za usunięcie drzewa lub krzewu, o której mowa w art. 84 ust. 1, a w przypadku, w którym usunięcie drzewa lub krzewu jest zwolnione z obowiązku uiszczenia opłaty, administracyjną karę pieniężną ustala się w wysokości takiej opłaty, która byłaby ponoszona, gdyby takiego zwolnienia nie było.
+1. Administracyjną karę pieniężną, o której mowa w art. 88 ust. 1 pkt 1–3, 5 i 6, ustala się w wysokości dwukrotnej opłaty za usunięcie drzewa lub krzewu, o której mowa w art. 84 ust. 1, a w przypadku, w którym usunięcie drzewa lub krzewu jest zwolnione z obowiązku uiszczenia opłaty, administracyjną karę pieniężną ustala się w wysokości takiej opłaty, która byłaby ponoszona, gdyby takiego zwolnienia nie było.
 
 2. Administracyjną karę pieniężną, o której mowa w art. 88 ust. 1 pkt 4, ustala się w wysokości opłaty za usunięcie drzewa, o której mowa w art. 84 ust. 1, pomnożonej przez 0,6.
 
@@ -2681,7 +2689,7 @@ source: pdf
 - **5)** odwołania członka;
 - **6)** śmierci członka.
 
-4. Minister właściwy do spraw środowiska powołuje przewodniczącego Komisji do spraw CITES i nie więcej niż dwóch zastępców przewodniczącego spośród członków tej Komisji.
+4. Minister właściwy do spraw środowiska powołuje przewodniczącego Komisji do spraw CITES i niewięcej niż dwóch zastępców przewodniczącego spośród członków tej Komisji.
 
 5. Przewodniczący kieruje pracą Komisji do spraw CITES, w szczególności ustala harmonogram jej prac oraz porządek posiedzeń.
 
@@ -2865,7 +2873,7 @@ source: pdf
 5. Członkami rodziny pracownika, których uwzględnia się przy przydziale lokalu mieszkalnego, są pozostający z pracownikiem we wspólnym gospodarstwie domowym:
 
 - **1)** małżonek;
-- **2)** dzieci (własne lub małżonka, przysposobione lub przyjęte na wychowanie w ramach rodziny zastępczej) pozostające na jego utrzymaniu, nie dłużej jednak niż do ukończenia przez nie 25 lat;
+- **2)** dzieci (własne lub małżonka, przysposobione lub przyjęte na wychowanie w ramach rodziny zastępczej) pozostające na jego utrzymaniu, niedłużej jednak niż do ukończenia przez nie 25 lat;
 - **3)** rodzice pracownika i jego małżonka będący na jego wyłącznym utrzymaniu lub jeżeli ze względu na wiek albo inwalidztwo, albo inne okoliczności są niezdolni do wykonywania zatrudnienia; za rodziców uważa się również ojczyma i macochę oraz osoby przysposabiające.
 
 6. Bezpłatne mieszkanie przydziela się pracownikowi Służby Parku Narodowego na jego wniosek, który zawiera:
@@ -2886,7 +2894,7 @@ source: pdf
 10. W umowie, o której mowa w ust. 9, ustala się:
 
 - **1)** szczegółowe warunki korzystania z bezpłatnego mieszkania;
-- **2)** termin zwolnienia bezpłatnego mieszkania, nie dłuższy niż 6 miesięcy od dnia ustania zatrudnienia na stanowisku uprawniającym do bezpłatnego mieszkania;
+- **2)** termin zwolnienia bezpłatnego mieszkania, niedłuższy niż 6 miesięcy od dnia ustania zatrudnienia na stanowisku uprawniającym do bezpłatnego mieszkania;
 - **3)** sposób zwalniania bezpłatnego mieszkania przez pracownika Służby Parku Narodowego przechodzącego na emeryturę lub rentę oraz możliwość przydzielenia lokalu zamiennego.
 
 11. Pracownik Służby Parku Narodowego zwalnia bezpłatne mieszkanie wraz ze wszystkimi osobami pozostającymi z nim we wspólnym gospodarstwie domowym.
@@ -2927,7 +2935,7 @@ source: pdf
 
 4. Ustalenie ceny lokalu przy sprzedaży, o której mowa w ust. 1, następuje na zasadach określonych w przepisach o gospodarce nieruchomościami, z zastrzeżeniem ust. 5.
 
-5. Cena sprzedaży lokalu podlega łącznemu obniżeniu o 6 % za każdy rok zatrudnienia w parkach narodowych i o 3 % za każdy rok najmu tego lokalu, jednak nie więcej niż o 95 %. Jeżeli osobą uprawnioną jest emeryt lub rencista, cena sprzedaży lokalu wynosi 5 % jego wartości. W razie zbiegu uprawnień do obniżenia ceny sprzedaży lokalu przysługujących osobom prowadzącym wspólne gospodarstwo domowe okresy zatrudnienia tych osób sumuje się, przy czym bonifikata nie może przekraczać 95 % ceny sprzedaży lokalu. Uprawnienie to przysługuje tylko przy nabyciu jednego lokalu.
+5. Cena sprzedaży lokalu podlega łącznemu obniżeniu o 6 % za każdy rok zatrudnienia w parkach narodowych i o 3 % za każdy rok najmu tego lokalu, jednak niewięcej niż o 95 %. Jeżeli osobą uprawnioną jest emeryt lub rencista, cena sprzedaży lokalu wynosi 5 % jego wartości. W razie zbiegu uprawnień do obniżenia ceny sprzedaży lokalu przysługujących osobom prowadzącym wspólne gospodarstwo domowe okresy zatrudnienia tych osób sumuje się, przy czym bonifikata nie może przekraczać 95 % ceny sprzedaży lokalu. Uprawnienie to przysługuje tylko przy nabyciu jednego lokalu.
 
 6. Przepisy ust. 3–5 stosuje się również do osób bliskich, które w dniu śmierci pracownika parku narodowego zamieszkiwały razem z nim. Przez osoby bliskie rozumie się małżonków oraz wstępnych i zstępnych, a także osoby przysposabiające i przysposobione.
 
@@ -3057,7 +3065,7 @@ source: pdf
 
 **Art. 108a.** Do kontroli działalności gospodarczej przedsiębiorcy stosuje się przepisy rozdziału 5 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców.
 
-**Art. 109.** W przypadkach, o których mowa w art. 11 pkt 1–3, 8 i 10–14 ustawy z dnia 24 maja 2013 r. o środkach przymusu bezpośredniego i broni palnej (Dz. U. z 2025 r. poz. 555 i 820), funkcjonariusz Straży Parku może użyć środków przymusu bezpośredniego, o których mowa w art. 12 ust. 1 pkt 1, pkt 2 lit. a, pkt 7, 9, pkt 12 lit. a i pkt 13 tej ustawy, lub wykorzystać te środki.
+**Art. 109.** W przypadkach, o których mowa w art. 11 pkt 1–3, 8 i 10–14 ustawy z dnia 24 maja 2013 r. o środkach przymusu bezpośredniego i broni palnej (Dz. U. z 2026 r. poz. 244, 737 i 815), funkcjonariusz Straży Parku może użyć środków przymusu bezpośredniego, o których mowa w art. 12 ust. 1 pkt 1, pkt 2 lit. a, pkt 7, 9, pkt 12 lit. a i pkt 13 tej ustawy, lub wykorzystać te środki.
 
 **Art. 110.**
 
@@ -3066,7 +3074,7 @@ source: pdf
 2. Funkcjonariusz Straży Parku może być dopuszczony do pracy z bronią, jeżeli:
 
 - **1)** odbył szkolenie podstawowe dla funkcjonariuszy Straży Parku i zdał egzamin przed komisją egzaminacyjną;
-- **2)** zdał egzamin ze znajomości przepisów dotyczących posiadania, używania i umiejętności posługiwania się bronią przed komisją, o której mowa w art. 16 ustawy z dnia 21 maja 1999 r. o broni i amunicji (Dz. U. z 2024 r. poz. 485);
+- **2)** zdał egzamin ze znajomości przepisów dotyczących posiadania, używania i umiejętności posługiwania się bronią przed komisją, o której mowa w art. 16 ustawy z dnia 21 maja 1999 r. o broni i amunicji (Dz. U. z 2024 r. poz. 485, z 2025 r. poz. 1795 oraz z 2026 r. poz. 187);
 - **3)** posiada orzeczenie lekarskie i psychologiczne stwierdzające brak przeciwwskazań do pracy z bronią.
 
 3. Broń bojową i broń myśliwską dyrektor parku narodowego nabywa na podstawie decyzji administracyjnej wydanej przez właściwego miejscowo komendanta wojewódzkiego Policji, na wniosek dyrektora parku narodowego, zgodnie z ustawą z dnia 21 maja 1999 r. o broni i amunicji.
@@ -3079,9 +3087,10 @@ source: pdf
 
 7. W przypadkach, o których mowa w art. 45 pkt 1 lit. a i pkt 2 oraz w art. 47 pkt 1, 3, 5 i 6 ustawy z dnia 24 maja 2013 r. o środkach przymusu bezpośredniego i broni palnej, funkcjonariusz Straży Parku może użyć broni palnej lub ją wykorzystać.
 
-8. Broń myśliwską, o której mowa w ust. 4, funkcjonariusz Straży Parku ma prawo użyć w następujących przypadkach:
+8. Broń myśliwską, o której mowa w ust. 4, funkcjonariusz Straży Parku ma prawo wykorzystać w następujących przypadkach:
 
-- **1)** w celu eliminacji lub odstraszania w granicach parku narodowego zwierząt stwarzających rzeczywiste i bezpośrednie zagrożenie dla życia i zdrowia ludzi;
+- **1)** w celu eliminacji w granicach parku narodowego zwierząt stwarzających rzeczywiste i bezpośrednie zagrożenie dla życia i zdrowia ludzi;
+- **1a)** w celu umyślnego płoszenia w granicach parku narodowego zwierząt stwarzających zagrożenie dla życia i zdrowia ludzi;
 - **2)** w razie konieczności odstrzału, za zgodą dyrektora parku narodowego, zwierzęcia, które nie ma szans na przeżycie.
 
 9. (uchylony)
@@ -3092,9 +3101,9 @@ source: pdf
 
 12. Minister właściwy do spraw środowiska w porozumieniu z ministrem właściwym do spraw wewnętrznych określi, w drodze rozporządzenia, sposób ewidencjonowania i przechowywania broni bojowej oraz broni myśliwskiej wraz z amunicją, kierując się potrzebą zabezpieczenia broni bojowej oraz broni myśliwskiej wraz z amunicją, będącej w dyspozycji Straży Parku.
 
-13. Przepisy dotyczące dopuszczania, przydzielania i wyposażania w broń myśliwską stosuje się odpowiednio do pracowników Służby Parku, o których mowa w ust. 1.
+13. Przepisy dotyczące dopuszczania do pracy z bronią myśliwską, przydzielania broni myśliwskiej, wyposażania w broń myśliwską oraz wykorzystania tej broni stosuje się odpowiednio do pracowników Służby Parku, o których mowa w ust. 1.
 
-**Art. 110a.** Użycie i wykorzystanie środków przymusu bezpośredniego i broni palnej oraz dokumentowanie tego użycia i wykorzystania odbywa się na zasadach określonych w ustawie z dnia 24 maja 2013 r. o środkach przymusu bezpośredniego i broni palnej.
+**Art. 110a.** Użycie i wykorzystanie środków przymusu bezpośredniego i broni palnej oraz dokumentowanie tego użycia i wykorzystania, z wyjątkiem działań podejmowanych w celu umyślnego płoszenia osobników niedźwiedzia brunatnego, wilka lub żubra na podstawie art. 56 ust. 4e, odbywa się na zasadach określonych w ustawie z dnia 24 maja 2013 r. o środkach przymusu bezpośredniego i broni palnej.
 
 #### Rozdział 8 Wykonywanie ochrony przyrody
 
@@ -3291,7 +3300,7 @@ source: pdf
 
 4. Generalny Dyrektor Ochrony Środowiska:
 
-- **1)** odmawia wydania zezwolenia, o którym mowa w ust. 1, jeżeli wnioskodawca będący osobą fizyczną, a w przypadku wnioskodawcy będącego osobą prawną albo jednostką organizacyjną nieposiadającą osobowości prawnej – urzędujący członek jego organu zarządzającego lub nadzorczego, wspólnik spółki w spółce jawnej lub partnerskiej albo komplementariusz w spółce komandytowej lub komandytowo-akcyjnej lub prokurent był skazany prawomocnym wyrokiem sądu za przestępstwo, o którym mowa w art. 53 ustawy z dnia 13 października 1995 r. – Prawo łowieckie (Dz. U. z 2025 r. poz. 539), art. 34 ust. 1 lub 2 ustawy z dnia 11 sierpnia 2021 r. o gatunkach obcych lub w art. 127a, art. 128 pkt 1 lub 2 lub art. 128a, w okresie 3 lat od dnia uprawomocnienia się tego wyroku;
+- **1)** odmawia wydania zezwolenia, o którym mowa w ust. 1, jeżeli wnioskodawca będący osobą fizyczną, a w przypadku wnioskodawcy będącego osobą prawną albo jednostką organizacyjną nieposiadającą osobowości prawnej – urzędujący członek jego organu zarządzającego lub nadzorczego, wspólnik spółki w spółce jawnej lub partnerskiej albo komplementariusz w spółce komandytowej lub komandytowo-akcyjnej lub prokurent był skazany prawomocnym wyrokiem sądu za przestępstwo, o którym mowa w art. 53 ustawy z dnia 13 października 1995 r. – Prawo łowieckie (Dz. U. z 2025 r. poz. 539 i 1795), art. 34 ust. 1 lub 2 ustawy z dnia 11 sierpnia 2021 r. o gatunkach obcych lub w art. 127a, art. 128 pkt 1 lub 2 lub art. 128a, w okresie 3 lat od dnia uprawomocnienia się tego wyroku;
 - **2)** może odmówić wydania zezwolenia, o którym mowa w ust. 1, jeżeli wnioskowana czynność stwarza zagrożenie dla rodzimych gatunków lub siedlisk przyrodniczych.
 
 5. Generalny Dyrektor Ochrony Środowiska cofa zezwolenie, o którym mowa w ust. 1, jeżeli:
@@ -3501,6 +3510,8 @@ source: pdf
 
 **Art. 131a.** (uchylony)
 
+**Art. 131b.** Nie popełnia wykroczenia, kto dokonując płoszenia na podstawie zezwolenia, o którym mowa w art. 56 ust. 4e, zabija, o ile działa w stanie wyższej konieczności, lub nieumyślnie okalecza osobnika niedźwiedzia brunatnego, wilka lub żubra.
+
 **Art. 132.** Orzekanie w sprawach, o których mowa w art. 127, art. 130a i art. 131, następuje na podstawie przepisów Kodeksu postępowania w sprawach o wykroczenia.
 
 #### Rozdział 12 Zmiany w przepisach obowiązujących
@@ -3519,7 +3530,7 @@ source: pdf
 
 2. Z dniem wejścia w życie ustawy dotychczasowe stosunki pracy z wojewódzkimi konserwatorami przyrody nawiązane na podstawie powołania przekształcają się w stosunki pracy na podstawie umowy o pracę na czas nieokreślony, na warunkach pracy i płacy określonych w powołaniu.
 
-**Art. 146.** Przepis art. 108 ust. 2 pkt 5 nie ma zastosowania do funkcjonariuszy Straży Parku zatrudnionych w parku narodowym przed dniem wejścia w życie ustawy, przez okres nie krótszy niż 10 lat.
+**Art. 146.** Przepis art. 108 ust. 2 pkt 5 nie ma zastosowania do funkcjonariuszy Straży Parku zatrudnionych w parku narodowym przed dniem wejścia w życie ustawy, przez okres niekrótszy niż 10 lat.
 
 **Art. 147.** Umundurowanie oraz przedmioty uzupełniające mundury pracowników Służb Parków Narodowych i Służb Parków Krajobrazowych mogą być używane według dotychczas obowiązujących wzorów do czasu wyczerpania zapasów.
 
@@ -3537,7 +3548,7 @@ source: pdf
 
 2. Powołanie członków Państwowej Rady Ochrony Przyrody, wojewódzkich rad ochrony przyrody, rad naukowych parków narodowych, rad parków krajobrazowych lub rad zespołów parków krajobrazowych nastąpi w terminie 6 miesięcy od dnia wejścia w życie niniejszej ustawy.
 
-**Art. 153.** Formy ochrony przyrody, o których mowa w art. 6 ust. 1 pkt 1–4 i 6– 10, utworzone lub wprowadzone przed dniem wejścia w życie ustawy stają się formami ochrony przyrody w rozumieniu niniejszej ustawy.
+**Art. 153.** Formy ochrony przyrody, o których mowa w art. 6 ust. 1 pkt 1–4 i 6–10, utworzone lub wprowadzone przed dniem wejścia w życie ustawy stają się formami ochrony przyrody w rozumieniu niniejszej ustawy.
 
 **Art. 154.**
 
@@ -3572,7 +3583,7 @@ source: pdf
 1. Stosunki pracy z pracownikami, o których mowa w art. 159 ust. 3, wygasają po upływie 3 miesięcy od dnia wejścia w życie ustawy:
 
 - **1)** jeżeli przed upływem 2 miesięcy od dnia wejścia w życie ustawy nie zostaną im zaproponowane nowe warunki pracy i płacy na dalszy okres zatrudnienia albo
-- **2)** w razie odmowy przyjęcia nowych warunków pracy i płacy, o których mowa w pkt 1, w terminie nie późniejszym niż 2 tygodnie przed upływem 3 miesięcy od dnia wejścia w życie ustawy.
+- **2)** w razie odmowy przyjęcia nowych warunków pracy i płacy, o których mowa w pkt 1, w terminie niepóźniejszym niż 2 tygodnie przed upływem 3 miesięcy od dnia wejścia w życie ustawy.
 
 2. Pracodawca jest obowiązany powiadomić, w formie pisemnej, pracownika o terminie wygaśnięcia stosunku pracy i o skutkach nieprzyjęcia nowych warunków pracy i płacy.
 
@@ -3588,30 +3599,5 @@ source: pdf
 
 **Art. 161.** Traci moc ustawa z dnia 16 października 1991 r. o ochronie przyrody (Dz. U. z 2001 r. poz. 1079, z późn. zm. ).
 
-**Art. 162.** Ustawa wchodzi w życie z dniem 1 maja 2004 r., z wyjątkiem art. 39 i 134 pkt 2, które wchodzą w życie z dniem 1 stycznia 2005 r. Załącznik do ustawy z dnia 16 kwietnia 2004 r. (Dz. U. z 2026 r. poz. 13)
-
-- **1)** Babiogórski Park Narodowy z siedzibą w Zawoi;
-- **2)** Białowieski Park Narodowy z siedzibą w Białowieży;
-- **3)** Biebrzański Park Narodowy z siedzibą w Osowcu Twierdzy;
-- **4)** Bieszczadzki Park Narodowy z siedzibą w Ustrzykach Górnych;
-- **5)** Drawieński Park Narodowy z siedzibą w Drawnie;
-- **6)** Gorczański Park Narodowy z siedzibą w Porębie Wielkiej;
-- **7)** Kampinoski Park Narodowy z siedzibą w Izabelinie;
-- **8)** Karkonoski Park Narodowy z siedzibą w Jeleniej Górze;
-- **9)** Magurski Park Narodowy z siedzibą w Krempnej;
-- **10)** Narwiański Park Narodowy z siedzibą w Kurowie;
-- **11)** Ojcowski Park Narodowy z siedzibą w Ojcowie;
-- **12)** Park Narodowy „Bory Tucholskie” z siedzibą w Charzykowach;
-- **13)** Park Narodowy Gór Stołowych z siedzibą w Kudowie-Zdroju;
-- **14)** Park Narodowy „Ujście Warty” z siedzibą w Chyrzynie;
-- **15)** Pieniński Park Narodowy z siedzibą w Krościenku nad Dunajcem;
-- **16)** Poleski Park Narodowy z siedzibą w Urszulinie;
-- **17)** Roztoczański Park Narodowy z siedzibą w Zwierzyńcu;
-- **18)** Słowiński Park Narodowy z siedzibą w Smołdzinie;
-- **19)** Świętokrzyski Park Narodowy z siedzibą w Bodzentynie;
-- **20)** Tatrzański Park Narodowy z siedzibą w Zakopanem;
-- **21)** Wielkopolski Park Narodowy z siedzibą w Jeziorach;
-- **22)** Wigierski Park Narodowy z siedzibą w Krzywem;
-- **23)** Woliński Park Narodowy z siedzibą w Międzyzdrojach.
-
+**Art. 162.** Ustawa wchodzi w życie z dniem 1 maja 2004 r., z wyjątkiem art. 39 i 134 pkt 2, które wchodzą w życie z dniem 1 stycznia 2005 r.
 

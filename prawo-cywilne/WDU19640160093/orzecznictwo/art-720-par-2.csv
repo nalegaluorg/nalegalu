@@ -8,6 +8,7 @@ saos_id|date|court|case_number|type|score|saos_url
 163945|2006-01-18|SN|V CSK 29/05|Wyrok|78|https://www.saos.org.pl/judgments/163945
 81450|2002-06-13|SN|III RN 108/01|Wyrok|78|https://www.saos.org.pl/judgments/81450
 80566|2001-05-08|SN|IV CKN 290/00|Wyrok|78|https://www.saos.org.pl/judgments/80566
+556890|2026-03-20|SO|I ACa 3531/25|Wyrok|56|https://www.saos.org.pl/judgments/556890
 533187|2024-11-22|SO|V AGa 399/22|Wyrok|56|https://www.saos.org.pl/judgments/533187
 494968|2024-04-17|SO|I AGa 236/22|Wyrok|56|https://www.saos.org.pl/judgments/494968
 519645|2024-03-08|SO|I ACa 1241/22|Wyrok|56|https://www.saos.org.pl/judgments/519645
@@ -187,6 +188,7 @@ saos_id|date|court|case_number|type|score|saos_url
 475639|2022-10-10|SO|II AKa 262/21|Uzasadnienie|42|https://www.saos.org.pl/judgments/475639
 494467|2022-06-30|SO|I ACa 683/21|Uzasadnienie|42|https://www.saos.org.pl/judgments/494467
 474455|2020-07-31|SO|I ACa 791/19|Uzasadnienie|42|https://www.saos.org.pl/judgments/474455
+551537|2024-10-29|SO|V C 1961/23|Wyrok|40|https://www.saos.org.pl/judgments/551537
 527217|2024-05-21|SO|I C 540/23|Wyrok|40|https://www.saos.org.pl/judgments/527217
 495778|2024-04-10|SO|I C 1318/23|Wyrok|40|https://www.saos.org.pl/judgments/495778
 521872|2024-03-12|SO|I C 996/23|Wyrok|40|https://www.saos.org.pl/judgments/521872
@@ -311,6 +313,8 @@ saos_id|date|court|case_number|type|score|saos_url
 7701|2013-02-21|SO|II Ca 730/12|Wyrok|40|https://www.saos.org.pl/judgments/7701
 7388|2012-11-29|SO|II Ca 529/12|Wyrok|40|https://www.saos.org.pl/judgments/7388
 38331|2013-10-25|SO|II Ca 817/13|Postanowienie|31|https://www.saos.org.pl/judgments/38331
+553345|2026-09-25|SO|III Ca 2154/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/553345
+553587|2026-07-02|SO|III Ca 1973/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/553587
 543318|2026-02-25|SO|II C 1006/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/543318
 507977|2024-06-18|SO|IV Ka 265/24|Uzasadnienie|27|https://www.saos.org.pl/judgments/507977
 536488|2024-06-10|SO|III Ca 2672/22|Uzasadnienie|27|https://www.saos.org.pl/judgments/536488

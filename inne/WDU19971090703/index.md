@@ -1,0 +1,83 @@
+---
+title: Rozporządzenie Rady Ministrów z dnia 2 września 1997 r. w sprawie przekazania wojewodom realizacji niektórych zadań związanych z prowadzeniem publicznych szkół medycznych oraz sprawowaniem nad nimi nadzoru pedagogicznego.
+address: WDU19971090703
+eli: DU/1997/703
+publisher: DU
+year: 1997
+pos: 703
+act_type: Rozporządzenie
+status: "nieobowiązujący - uchylona podstawa prawna"
+domain: null
+source: pdf
+---
+
+# Dziennik Ustaw Nr 109 - 3387f) do poz. III - Szacunek robót wykonanych, L p. '" . ..............................................................................................................................................
+
+| Pole | Wartość |
+|---|---|
+| Adres publikacyjny | Dz.U. 1997 nr 109 poz. 703 |
+| ISAP | WDU19971090703 |
+| Typ aktu | Rozporządzenie |
+| Status | nieobowiązujący - uchylona podstawa prawna |
+| W mocy | tak |
+| Data ogłoszenia | 1997-09-02 |
+| Ostatnia zmiana | 2014-12-31 |
+| Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19971090703) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1997/703/text.pdf) |
+
+Lp.··) ...............................................................................................................................................
+g) do "Danych .
+• ) B infonnacji: - w pkt a, b, d, e i f - w zakres rzeczowy inwestycji, mieszczone w opisywanych pozycjach informacji.
+- w pkt c - stan wykazany w poz. 1.4 infonnacji jest w poz. II. b) infonnacji, przyczyny - w pkt g - wszystkie decyzje kwoty westycje centralne ustalone w wykazie inwestycji centralnych przy decyzji i jej pochodzenia .
+..) Liczba wykazu inwestycji centralnych do ustawy UWAGA: o przebiegu finansowania inwestycji centralnych w oparciu bankowych, na których ujmowane jak i o zapisy na kontach inwestycje, i kredytów bankowych.
+tel .................................. .
+tel. ................................ ..
+Data Niepotrzebne 703 RADY MINISTRÓW z dnia 2 1997 r.
+w sprawie przekazania wojewodom realizacji niektórych medycznych oraz sprawowaniem nad nimi nadzoru Na podstawie art. 25 ust. 4 ustawy z dnia 7 nich 1991 r. o systemie (Dz. U. z 1996 r. Nr 67, montów i inwestycji, poz. 329 i Nr 106, poz. 496 oraz z 1997 r. Nr 28, poz. 153) 3) zatwierdzanie arkusza co
+4) prowadzenie spraw
+1. 1. Przekazuje wojewodom uczniów do z prowadzeniem przez Mi 5) rozpatrywanie nistra Zdrowia i Opieki publicznych w sprawach medycznych, zwanych dalej oraz sprawo waniem nad nimi nadzoru pedagogicznego: 6) powierzanie stanowiska wanie z tego stanowiska,
+1) projektowanie rozmiarów w poszcze nych z powierzaniem gólnych zawodach, ska wicedyrektora
+2) dokonywanie analizy potrzeb przez niczych, w trybie dyrektorów w wyniku dokonywanych przez 7 1991 Dziennik Ustaw Nr 109 - 3388 7) wnioskowanie w sprawie zebrania plenarnego rady 17) udzielanie pomocy pedagogicznej, problemów
+8) uchylanie rad pedagogicznych niezgod nych z przepisami prawa, 18) inspirowanie i wspomaganie
+9) badanie z prawem statutów oraz nizacjami, których celem
+10) diagnozowanie i ocena efektów pracy wzbogacanie w w zakresie wart. 33 wawczej i ust. 2 ustawy z dnia 7 1991 r. o systemie
+19) przekazywanie dyrektorom nikach sprawowanego
+11) analizowanie przestrzegania przez dyrektorów przepisów prawa pracy, w do 2. Wojewoda, i higieny pracy, w ust. 1 pkt 1 i 2,
+12) przeprowadzanie wizytacji wydawanie zale ki w sprawach powizytacyjnych oraz rozpatrywanie zastrze i likwidacji wprowadzania dyrektorów wobec tych oraz opiniuje wnioski w zakresie potrzeb
+13) prowadzenie hospitacji dyrektorów analizo tami i inwestycjami.
+wanie i ocenianie nadzoru pedagogicznego spra wowanego przez dyrektorów, gromadzenie infor 2. Wykaz publicznych macji o pracy dyrektorów i dokonywanie oceny ich niesieniu do których wojewoda pracy, rozpatrywanie nauczycieli od oce nia z ich prowadzeniem ny ich pracy oraz wniosków dyrektorów o ponow nad nimi nadzoru pedagogicznego, ne ustalenie oceny ich pracy, zasad okre do w przepisach,
+14) prowadzenie wybranych obsza 3. Traci moc rów z dnia 30 maja 1995 r. w sprawie dom realizacji niektórych
+15) rozpatrywanie dyrektorów wobec dzeniem publicznych uwag i wniosków, wydawa poz. 3151.
+nych w wyniku nadzoru pedagogiczne go, 4.
+16) w organizowaniu doradztwa i 1 stycznia 1998 r.
+dla dyrektorów w zakresie kierowania oraz nadzoru pedagogicznego, Prezes Rady WYKAZ PUBLICZNYCH SZKÓŁ MEDYCZNYCH, W ODNIESIENIU DO KTÓRYCH NIEKTÓRE ZADANIA ZWIĄZANE Z ICH PROWADZENIEM ORAZ SPRAWOWANIEM PEDAGOGICZNEGO Lp. Województwo Nazwa i adres 1 2 3 I warszawskie Warszawa 1 Medyczne Studium Zawodowe Nr 1 im.
+00-759 Warszawa, ul. Parkowa 23 2 Medyczne Studium Zawodowe Nr 2 im. prof. I. Roszkowskiego 00-424 Warszawa, ul. Solec 57 3 Medyczne Studium Zawodowe Nr 3 - 00-682 Warszawa, 4 Medyczne Studium Zawodowe Nr 4 im. prof. E. Biernackiego 04-062 Warszawa, ul. Grenadierów 30a 5 Medyczne Studium Zawodowe Nr 6 - 00-424 Warszawa, 6 Policealne Medyczne Studium Zawodowe Nr 11 ul. Nowy Zjazd 1 Dziennik Ustaw Nr 109 - 3389 7 Medyczne Studium Zawodowe Nr 12 im. prof.
+01-445 Warszawa, ul. E. 27 8 Medyczne Studium Zawodowe Nr 14 - 00-236 9 Medyczne Studium Zawodowe Nr 15 w Zespole 00-517 Warszawa, ul. Rakowiecka 23 10 Liceum Medyczne Nr 5 - 02-018 Warszawa, Otwock 11 Medyczne Studium Zawodowe Nr 16 - 05-400 Pruszków 12 Medyczne Studium Zawodowe Nr 8 - 05-800 II bialskopodlaskie Podlaska 13 Medyczne Studium Zawodowe im M. Minczewskiej ul. Okopowa 3 Parczew 14 Medyczne Studium Zawodowe im. Z. Baginskiej ul. Szpitalna 1c Rad zyn Podlaski 15 Medyczne Studium Zawodowe - 21-300 Radzyn III 16 Medyczne Studium Zawodowe - 15-027 Bialystok, 17 Medyczne Studium Zawodowe - 15-268 Bielsk Podlaski 18 Medyczne Studium Zawodowe - 17-100 Bielsk IV bielskie 19 Medyczne Studium Zawodowe - 32-600 Zaborze Wadowice 20 Medyczne Studium Zawodowe w Zespole 34-100Wadowice, ul. Wojska Polskiego 13 Żywiec 21 Medycznych i 34-300 ul. Grunwaldzka 9 V bydgoskie Chojnice 22 Medyczne Studium Zawodowe - 89-600 Chojnice, 23 Medycznych - 88-100 n.
+24 Medyczne Studium Zawodowe - 86-100 ul. Wojska Polskiego 85 VI 25 Medycznych im. Szoc ul. Szpitalna 50 Krasnystaw 26 Medyczne Studium Zawodowe im. Aureliusza 22-300 Krasnystaw, ul. Sobieskiego 4 b VII ciechanowskie Ciechanów 27 Medyczne Studium Zawodowe - 06-400 Ciechanów, Dziennik Ustaw Nr 109 - 3390l 2 3 28 Medyczne Studium Zawodowe - 13-200 Dzialdowo, VIII cz,stochowskie 29 Medyczne Studium Zawodowe im. dr. WI.
+42-200 ul. 75 Lubliniec 30 Szkól Medycznych - 42-700 Lubliniec, ul. Grunwaldzka IX 31 Medyczne Studium Zawodowe - 82-300 ul.
+Sztum 32 Medyczne Studium Zawodowe - 82-400 Sztum, ul.
+X 33 Medycznych Nr 1 im. M. - 80-416 ul. Gen. J. Hallera 122 34 Medycznych Nr 3 im.
+ul. Tuwima 15 35 Medyczne Studium Zawodowe Nr 2 - 80-401 36 Medyczne Studium Zawodowe Nr 4 im. PCK - 80-741 ul. Reduta Gdynia 31 Zespół Szkól Medycznych - 81-346 Gdynia, ul. Żeromskiego Wejherowo 38 Medyczne Studium Zawodowe im. prof. Z. Kieturakisa ul. 3 Maja 4 Tczew 39 Liceum Medyczne im. Hanny Hass - 83-100 Tczew, Starogard 40 Medyczne Studium Zawodowe im. Matki Teresy z 83-200 Starogard ul. Skarszewska 7 41 Medyczne Studium Zawodowe w Zespole Zawodowych 83-400 ul. Sikorskiego' XI gorzowskie Gorzów Wielkopolski 42 Medyczne Studium Zawodowe - 66-400 Gorzów Wielkopolski, ul. Dowgielewiczowej 5 Drezdenko 43 Medyczne Studium Zawodowe - 66-530 Drezdenko, 44 Medyczne Studium Zawodowe w Zespole im.
+66-300 ul. Staszica 22 B XII jeleniogórskie Jelenia Góra 45 Medyczne Studium Zawodowe w Zespole Zawodowych - 58-500 Jelenia Góra, ul. Wynalazców 46 Medycznych im. A. Rydlówny - 58-560 41 Medyczne Studium Zawodowe im. L. Hirszfelda ul. Tyrankiewiczów 11 Dziennik Ustaw Nr 109 - 3391 Zgorzelec 48 Liceum Medyczne Medyczne Studium Zawodowe w Zespole 59-900 Zgorzelec, ul. Partyzantów 4 XIII kaliskie 49 Medyczne Studium Zawodowe w Zespole 63-600 ul. Sienkiewicza 25 Ostrów Wielkopolski 50 Medyczne Studium Zawodowe im. H. Chrzanowskiej 63-400 Ostrów Wielkopolski, ul. Limanowskiego XIV katowickie Katowice 51 I Medyczne Studium Zawodowe im. Z Szlenkierówny ul. Wiertnicza 3 52 Medyczne Studium Zawodowe Nr 1 - 40-862 53 Medyczne Studium Zawodowe - 41-250 Gliwice 54 Medyczne Studium Zawodowe Nr 1 im. J.
+ul. Chudoby 10 55 Medyczne Studium Zawodowe - 44-100 Gliwice, Mikotów 56 Medyczne Studium Zawodowe im. A. Fiderkiewicza ul. Pokoju 4 Racibórz 57 Medyczne Studium Zawodowe - 47-400 Racibórz, Ruda Śląska 58 Medycznych - 41-709 Ruda Rybnik 59 Medycznych - 44-200 Rybnik, Sosnowiec 60 Liceum Medyczne Medyczne Studium Zawodowe - 41-200 Sosnowiec, Tarnowskie Góry 61 Medyczne Studium Zawodowe w Zespole im. M. - 42-600 Tarnowskie Wodzisław Śląski 62 Medyczne Studium Zawodowe - 44-300 Zabrze 63 Medyczne Studium Zawodowe Nr 1 im. prof.
+41-800 Zabrze, ul. 3 Maja 63 Zawiercie 64 Medyczne Studium Zawodowe - 42-400 Zawiercie, XV kieleckie Kielce 65 Medyczne Studium Zawodowe im. J.
+ul. IX Wieków Kielc 19 Busko-Zdrój 66 Medyczne Studium Zawodowe - 28-100 Busko-Zdrój, Miechów 67 Medyczne Studium Zawodowe - 32-200 Miechów, Dziennik Ustaw Nr 109 - 3392Morawica 68 Medyczne Studium Zawodowe im. H. Chrzanowskiej ul. XXX-lecia 4 B Ostrowiec 69 Medyczne Studium Zawodowe - 27-400 Ostrowiec Ska ko-Ka m i e n na 70 Medyczne Studium Zawodowe im. M.
+26-'11 ul. Legionów 124 Starachowice 71 Medyczne Studium Zawodowe im. J. Korczaka ul. Radomska 72 XVI Konin 72 Szkól Medycznych - 62-510 Konin, ul.
+XVII Koszalin 73 Medycznych im. Tytusa ul. 2 74 Medycznych -78-100 ul.
+Szczecinek 75 Medycznych - 78-400 Szczecinek, ul.
+XVIII krakowskie Kraków 76 Medyczne Studium Zawodowe Nr 1- 31-126 Kraków, 77 Medyczne Studium Zawodowe Nr 2 - 30-523 Kraków, 78 Medyczne Studium Zawodowe Nr 3 im. St.
+ul. Anny 5 79 Medyczne Studium Zawodowe Nr 4 - 31-069 Kraków, 80 Medyczne Studium Zawodowe Nr 5 - 31-052 Kraków, 81 Medyczne Studium Zawodowe Nr 6 - 31-863 Kraków, 82 Medyczne Studium leczniczego - 30-079 83 Medycznych im T. ul. Zdrojowa 18 XIX 84 Medycznych im. prof. R. - 38-200 Sanok 85 liceum Medyczne Medyczne Studium Zawodowe w Zespole 38-500 Sanok, ul. Zagrody 1 Korczyna 86 Medyczne Studium Zawodowe - 38-420 Korczyna, XX legnickie Jawor 87 Medycznych - 59-400 Jawor, ul. Rapackiego l ubin 88 Medycznych - 59-300 l ubin, ul. M.
+XXI 89 Medyczne Studium Zawodowe - 64-000 Dziennik Ustaw Nr 109 - 3393 Rawicz 90 Medyczne Studium Zawodowe - 63-900 Rawicz, XXII lubelskie Lublin 91 Medyczne Studium Zawodowe im. St. Liebharta ul. Jaczewskiego 5 92 Liceum Medyczne w Zespole Szkól Chemicznych Al. Raclawickie 7 93 Medyczne Studium Zawodowe w Zespole Szkól ul. Slowicza 5 94 Medyczne Studium Zawodowe Nr 3 w Zespole 20-090 Lublin, ul. Spokojna 10 95 Medyczne Studium Zawodowe w Zespole ul. Armii Krajowej 25 Lubartów 96 Medyczne Studium Zawodowe w Zespole ul. Chopina 6a 97 Medyczne Studium Zawodowe w Zespole ul. 74 XXIII 98 Medyczne Studium Zawodowe - 18-400 Kolno 99 Medyczne Studium Zawodowe im. Z. Szlenkierówny ul. Wojska Polskiego 3 Wysokie Mazowieckie 100 Medyczne Studium Zawodowe im. St.
+18-200 Wysokie Mazowieckie, ul.
+XXIV 101 Medycznych Nr 1 - 90-145 102 Medyczne Studium Zawodowe Nr 1 - 92-230 103 Medyczne Studium Zawodowe Nr 2 im. M.
+91-029 ul. Wielkopolska 72n4 104 Medyczne Studium Zawodowe Nr 3 - 90-136 Zgierz 105 Medycznych - 95-100 Zgierz, XXV Nowy 106 Medycznych im. J. Wolskiej ul. 61 Gorlice 107 Medyczne Studium Zawodowe - 38-300 Gorlice, Limanowa 108 Medyczne Studium Zawodowe im. H. Chrzanowskiej ul. W. Witosa 5 Nowy Targ 109 Medyczne Studium Zawodowe w Zespole 34-700 Nowy Targ, ul. Kokoszków 71 Dziennik Ustaw Nr 109 - 3394Rabka 110 Medyczne Studium Zawodowe im. Zofii Materowej ul. 42 b XXVI Olsztyn 111 Medyczne Studium Zawodowe - 10-052 Olsztyn.
+112 Medyczne Studium Zawodowe - 14-202 ul.
+XXVII opolskie Opole 113 Medyczne Studium Zawodowe im. dr M. Kujawskiej ul. Katowicka 68 Branice 114 Medyczne Studium Zawodowe - 48-140 Branice, Brzeg 115 Medyczne Studium Zawodowe im. H. Chrzanowskiej ul. Ofiar Katynia 25 z i e rzy n - I e 116 Medyczne Studium Zawodowe im. M. Minczewskiej 47-200 ul. Piastowska 12 Nysa 117 Medyczne Studium Zawodowe - 48-300 Nysa. ul.
+Prudnik 118 Medycznych im. J. Korczaka - 48-200 XXVIII 119 Medyczne Studium Zawodowe w Zespole Zawodowych 07-400 ul. R. Traugutta 2 Maków Mazowiecki 120 Medyczne Studium Zawodowe w Zespole Zawodowych 06-200 Maków Mazowiecki, ul. Mickiewicza 39 Wyszków 121 Medyczne Studium Zawodowe - 07-200 Wyszków, ul. Komisji Edukacji Narodowej 2 XXIX pilskie 122 Liceum Medyczne Medyczne Studium Zawodowe w Zespole Zawodowych im. Gen. Z. Berlinga - 64-920 ul. Teatralna 1 Trzcianka 123 Liceum Medyczne w Zespole Szkól Zawodowych 64-980 Trzcianka. ul. Sikorskiego 36 124 Liceum Medyczne w Zespole Szkól Zawodowych ul. 49 Zlotów 125 Liceum Medyczne w Zespole Zawodowych pl. 1/2 XXX piotrkowskie Piotrków Trybunalski 126 Medyczne Studium Zawodowe im. M. Kopernika 97-300 Piotrków Trybunalski, ul. Ks. Piotra Skargi Dziennik Ustaw Nr 109 - 3395 127 Medyczne Studium Zawodowe w Zespole im. J. Kochanowskiego - 97-400 Tomaszów Mazowiecki 128 Medyczne Studium Zawodowe - 97·200 Tomaszów ul. Antoniego 47 XXXI 129 Medyczne Studium Zawodowe - 09-402 Gostynin 130 Medyczne Studium Zawodowe w Liceum 09-500 Gostynin, ul. 3 Maja 15 Kutno 131 Medyczne Studium Zawodowe w Liceum 99-300 Kutno, ul. 1 XXXII 132 Medyczne Studium Zawodowe - 60-568 133 Medyczne Studium Zawodowe Nr 2 - 60-501 134 Medyczne Studium Zawodowe im. PCK Gniezno 135 Medyczne Studium Zawodowe im. dr. K. Marcinkowskiego ul. Mieszka I 27 XXXIII przemyskie 136 Szkól Medycznych im. J. - 37-700 137 Medyczne Studium Zawodowe - 37-700 138 Medyczne Studium Zawodowe - 37-500 XXXIV radomskie Radom 139 Medycznych - 26-600 Aadom, Grójec 140 Medyczne Studium Zawodowe w Zespole 05-600 Grójec, ul. 17 Kozienice 141 Liceum Medyczne w Zespole Zawodowych ul. Warszawska 72 XXXV rzeszowskie Rzeszów 142 Medyczne Studium Zawodowe - 35-310 Rzeszów, 143 liceum Medyczne Medyczne Studium Zawodowe w Zespole im. J. Korczaka - 37-100 ul. Grunwaldzka Mielec 144 Medycznych - 39-300 Mielec, XXXVI siedleckie Siedlce 145 Medycznych - 08-1l a Siedlce, Garwolin 146 Medyczne Studium Zawodowe w Zespole 08-400 Garwolin, ul. 53 Dziennik Ustaw Nr 109 - 3396147 Medyczne Studium Zawodowe im. J. Korczaka - 21-400 ul. 10 Mazowiecki 148 Medyczne Studium Zawodowe w Zespole 05-300 Mazowiecki, ul. I PLM W-wa 1 149 Medyczne Studium Zawodowe w Zespole Zawodowych 08-300 Podlaski, ul. M.
+XXXVII sieradzkie Sieradz 150 Liceum Medyczne Medyczne Studium Zawodowe - 98-200 Sieradz, XXXVIII skierniewickie 151 Medycznych - 99-400 ul.
+Zyrardów 152 Medycznych im. M.
+ul. 1 XXXIX 153 Medycznych im. M.
+ul. 29 XL suwalskie 154 Medyczne Studium Zawodowe - 16-400 155 Medyczne Studium Zawodowe - 19-300 ul. Bahrkego 156 Medyczne Studium Zawodowe w Zespole Nr ul. Sikorskiego 3 Pisz 157 Medyczne Studium Zawodowe w Zespole Nr ul. 26 XLI Szczecin 158 Medyczne Studium Zawodowe Nr 2 im. Bohaterów 70-562 Szczecin, pl. 2 159 Medyczne Studium Zawodowe Nr 1 - 71-460 Szczecin, Stargard 160 Medyczne Studium Zawodowe w Zespole Zawodowych im. Mieszka I - 73-110 Stargard ul. Park 161 Zespól Medycznych - 72-600 ul.
+XLII tarnobrzeskie Janów Lubelski 162 Medycznych im. St. - 23-300 ul. Zamoyskiego 57 Stalowa Wola 163 Medycznych im. H.Chrzanowskiej - 37-450 ul. Staszica 5 XLIII tarnowskie Bochnia 164 Medyczne Studium Zawodowe - 32-700 Bochnia, XLIV 165 Medycznych im. Z. Szlenkier w Liceum 87-100 ul. Batorego 39 b Dziennik Ustaw Nr 109 - 3397 166 Medyczne Studium Zawodowe im. M.Kopernika ul. Jana 1/3 Brodnica 167 Medyczne Studium Zawodowe - 87-300 Brodnica, 168 Medycznych - 86-300 XLV 169 Medyczne Studium Zawodowe - 58-302 170 Medyczne Studium Zawodowe - 57-300 Świdnica 171 Medyczne Studium Zawodowe - 58-100 XLVI 172 Medyczne Studium Zawodowe - 87-800 ul. 1920 Nr 21/25 Ciechocinek 173 Medyczne Studium Zawodowe - 87-720 Ciechocinek, Lipno 174 Medyczne Studium Zawodowe w Zespole 87-600 lipno, ul. Traugutta 1 XLVII wrodawskie 175 Medycznych im. dr H. Hirszfeldowej 51-618 ul. 8artla 5 176 Medyczne Studium Zawodowe Nr 1 im. L. Hirszfelda ul. Grunwaldzka 2 177 Medyczne Studium Zawodowe Nr 2 im. H. Jordana ul. W<lrcella 25/27 178 Medyczne Studium Zawodowe Nr 4 im. M.
+50-018 ul. Stawowa 24 179 Medyczne Studium Zawodowe Nr 5 - 50-126 180 Medyczne Studium Zawodowe - 56-400 Strzeli n 181 liceum Medyczne im. E. Plater Medyczne Studium Zawodowe -57-100 Strzelin, XLVIII zamojskie 182 Medyczne Studium Zawodowe - 22-400 183 Medyczne Studium Zawodowe - 23-400 Tomaszów Lubelski 184 Medyczne Studium Zawodowe - 22-600 Tomaszów ul. laszczowiecka 9 XLIX zielonogórskie Zielona Góra 185 Medyczne Studium Zawodowe im. M.
+65-044 Zielona Góra, ul. Wazów 44 Wolsztyn 186 Medyczne Studium Zawodowe - 64-200 Wolsztyn, Żary 187 liceum Medyczne w Zespole Zawodowych ul. Zielonogórska 23
+

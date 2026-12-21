@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 18 grudnia 1998 r. o Instytucie Pamięci Narodowej - Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu.*
 
-Łącznie: **108** orzeczeń
-(pominięto 23 orzeczeń sądów rejonowych)
+Łącznie: **109** orzeczeń
+(pominięto 27 orzeczeń sądów rejonowych)
 
 ## art. 1 (11)
 
@@ -65,11 +65,12 @@ Orzeczenia powołujące: *Ustawa z dnia 18 grudnia 1998 r. o Instytucie Pamięci
 - 2015-05-08 | SO | [IV Ka 374/15](https://www.saos.org.pl/judgments/154594) | Wyrok
 - 2014-01-23 | SO | [IV Ka 1293/12](https://www.saos.org.pl/judgments/35559) | Wyrok
 
-## art. 3 (17)
+## art. 3 (18)
 
 - 2015-10-14 | SN | [I KZP 7/15](https://www.saos.org.pl/judgments/243570) | Uchwała ★
 - 2016-02-02 | SN | [V KK 402/14](https://www.saos.org.pl/judgments/244522) | Wyrok ★
 - 2013-09-19 | SN | [II KK 26/13](https://www.saos.org.pl/judgments/102893) | Postanowienie
+- 2023-11-23 | SO | [II AKa 305/23](https://www.saos.org.pl/judgments/557121) | Wyrok
 - 2021-10-27 | SO | [II AKa 156/21](https://www.saos.org.pl/judgments/455528) | Wyrok
 - 2021-09-24 | SO | [II AKa 167/21](https://www.saos.org.pl/judgments/455627) | Wyrok
 - 2020-06-19 | SO | [II AKa 147/20](https://www.saos.org.pl/judgments/428810) | Wyrok

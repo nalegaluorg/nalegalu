@@ -25,6 +25,7 @@ saos_id|date|court|case_number|type|score|saos_url
 87970|2008-04-28|SN|I KZP 6/08|Postanowienie|69|https://www.saos.org.pl/judgments/87970
 87513|2008-03-06|SN|III KK 345/07|Postanowienie|69|https://www.saos.org.pl/judgments/87513
 162915|2005-01-19|SN|I CK 641/04|Postanowienie|69|https://www.saos.org.pl/judgments/162915
+552290|2026-03-03|SO|I ACa 2973/23|Wyrok|56|https://www.saos.org.pl/judgments/552290
 545373|2026-02-11|SO|II AKa 145/25|Wyrok|56|https://www.saos.org.pl/judgments/545373
 523718|2024-12-05|SO|II AKa 393/24|Wyrok|56|https://www.saos.org.pl/judgments/523718
 494214|2024-07-31|SO|I ACa 465/23|Wyrok|56|https://www.saos.org.pl/judgments/494214
@@ -137,9 +138,11 @@ saos_id|date|court|case_number|type|score|saos_url
 287473|2017-01-18|SO|I ACa 870/16|Wyrok|56|https://www.saos.org.pl/judgments/287473
 282682|2017-01-18|SO|I ACa 700/16|Wyrok|56|https://www.saos.org.pl/judgments/282682
 275818|2016-12-06|SO|I ACa 2022/15|Wyrok|56|https://www.saos.org.pl/judgments/275818
+547868|2016-10-19|SO|I ACa 413/16|Wyrok|56|https://www.saos.org.pl/judgments/547868
 258656|2016-10-19|SO|I ACa 370/16|Wyrok|56|https://www.saos.org.pl/judgments/258656
 265650|2016-10-13|SO|V ACa 79/16|Wyrok|56|https://www.saos.org.pl/judgments/265650
 255290|2016-09-29|SO|VI ACa 1038/15|Wyrok|56|https://www.saos.org.pl/judgments/255290
+548802|2016-09-15|SO|I ACa 220/16|Wyrok|56|https://www.saos.org.pl/judgments/548802
 248074|2016-08-10|SO|I ACa 168/16|Wyrok|56|https://www.saos.org.pl/judgments/248074
 250696|2016-07-28|SO|I ACa 404/16|Wyrok|56|https://www.saos.org.pl/judgments/250696
 238468|2016-07-21|SO|I ACa 14/16|Wyrok|56|https://www.saos.org.pl/judgments/238468
@@ -246,6 +249,7 @@ saos_id|date|court|case_number|type|score|saos_url
 26642|2012-04-12|SO|I ACa 1138/11|Wyrok|56|https://www.saos.org.pl/judgments/26642
 136901|2012-03-27|SO|II AKa 37/12|Wyrok|56|https://www.saos.org.pl/judgments/136901
 137295|2000-01-20|SO|II AKa 3/00|Wyrok|56|https://www.saos.org.pl/judgments/137295
+556939|2026-06-02|SO|II AKz 416/26|Postanowienie|47|https://www.saos.org.pl/judgments/556939
 376497|2018-12-21|SO|I ACa 57/18|Postanowienie|47|https://www.saos.org.pl/judgments/376497
 260131|2016-11-29|SO|II AKz 413/16|Postanowienie|47|https://www.saos.org.pl/judgments/260131
 10017|2012-11-30|SO|I ACz 2173/12|Postanowienie|47|https://www.saos.org.pl/judgments/10017

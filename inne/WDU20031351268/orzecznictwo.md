@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 27 czerwca 2003 r. o rencie socjalnej*
 
-Łącznie: **779** orzeczeń
-(pominięto 562 orzeczeń sądów rejonowych)
+Łącznie: **795** orzeczeń
+(pominięto 565 orzeczeń sądów rejonowych)
 
 ## art. 1 (5)
 
@@ -32,7 +32,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 czerwca 2003 r. o rencie socjalnej*
 - 2023-09-08 | SO | [VIII U 2486/22](https://www.saos.org.pl/judgments/513770) | Uzasadnienie
 - 2016-04-11 | SO | [VIII U 3441/14](https://www.saos.org.pl/judgments/216445) | Zarządzenie
 
-## art. 4 (586)
+## art. 4 (598)
 
 - 2013-06-25 | TK | [P 11/12](https://www.saos.org.pl/judgments/111612) | Wyrok ★
 - 2010-06-08 | TK | [SK 37/09](https://www.saos.org.pl/judgments/109759) | Wyrok ★
@@ -68,6 +68,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 czerwca 2003 r. o rencie socjalnej*
 - 2012-03-09 | SN | [I UK 370/11](https://www.saos.org.pl/judgments/97437) | Postanowienie
 - 2006-05-29 | SN | [I UK 314/05](https://www.saos.org.pl/judgments/84349) | Postanowienie
 - 2025-11-10 | SO | [III AUa 1476/25](https://www.saos.org.pl/judgments/543341) | Wyrok
+- 2025-09-16 | SO | [III AUa 672/24](https://www.saos.org.pl/judgments/552782) | Wyrok
 - 2025-05-07 | SO | [III AUa 474/24](https://www.saos.org.pl/judgments/527776) | Wyrok
 - 2025-04-24 | SO | [III AUa 738/24](https://www.saos.org.pl/judgments/537938) | Wyrok
 - 2025-01-22 | SO | [III AUa 262/24](https://www.saos.org.pl/judgments/537912) | Wyrok
@@ -379,8 +380,16 @@ Orzeczenia powołujące: *Ustawa z dnia 27 czerwca 2003 r. o rencie socjalnej*
 - 2013-06-20 | SO | [III AUa 116/13](https://www.saos.org.pl/judgments/33342) | Postanowienie
 - 2025-08-18 | SO | [III AUa 1057/25](https://www.saos.org.pl/judgments/543339) | Uzasadnienie
 - 2025-07-07 | SO | [III AUa 701/25](https://www.saos.org.pl/judgments/543346) | Uzasadnienie
+- 2024-07-05 | SO | [III AUa 21/24](https://www.saos.org.pl/judgments/553670) | Uzasadnienie
+- 2024-07-05 | SO | [III AUa 111/24](https://www.saos.org.pl/judgments/553665) | Uzasadnienie
+- 2024-06-04 | SO | [III AUa 41/24](https://www.saos.org.pl/judgments/550093) | Uzasadnienie
 - 2022-09-20 | SO | [III AUa 103/22](https://www.saos.org.pl/judgments/520548) | Uzasadnienie
 - 2021-11-29 | SO | [III AUa 1624/21](https://www.saos.org.pl/judgments/488757) | Uzasadnienie
+- 2026-10-16 | SO | [VII U 389/26](https://www.saos.org.pl/judgments/556125) | Wyrok
+- 2026-09-01 | SO | [VII U 1338/23](https://www.saos.org.pl/judgments/553756) | Wyrok
+- 2026-08-31 | SO | [VII U 2259/25](https://www.saos.org.pl/judgments/554540) | Wyrok
+- 2026-06-24 | SO | [VII U 716/24](https://www.saos.org.pl/judgments/549094) | Wyrok
+- 2026-05-22 | SO | [VII U 985/22](https://www.saos.org.pl/judgments/548500) | Wyrok
 - 2026-04-09 | SO | [VII U 1602/23](https://www.saos.org.pl/judgments/545237) | Wyrok
 - 2026-03-11 | SO | [VII U 1624/23](https://www.saos.org.pl/judgments/544723) | Wyrok
 - 2025-10-01 | SO | [VII U 364/23](https://www.saos.org.pl/judgments/536141) | Wyrok
@@ -509,6 +518,9 @@ Orzeczenia powołujące: *Ustawa z dnia 27 czerwca 2003 r. o rencie socjalnej*
 - 2014-04-02 | SO | [VII U 1058/13](https://www.saos.org.pl/judgments/213029) | Wyrok
 - 2013-09-26 | SO | [VII U 1292/12](https://www.saos.org.pl/judgments/188300) | Wyrok
 - 2014-01-24 | SO | [V Ca 163/14](https://www.saos.org.pl/judgments/33747) | Postanowienie
+- 2026-08-31 | SO | [VIII U 3012/25](https://www.saos.org.pl/judgments/551179) | Uzasadnienie
+- 2026-02-02 | SO | [VIII U 2306/23](https://www.saos.org.pl/judgments/548602) | Uzasadnienie
+- 2026-01-28 | SO | [VIII U 2638/25](https://www.saos.org.pl/judgments/548616) | Uzasadnienie
 - 2025-04-28 | SO | [VIII U 581/24](https://www.saos.org.pl/judgments/534594) | Uzasadnienie
 - 2025-02-04 | SO | [VIII U 2114/22](https://www.saos.org.pl/judgments/530674) | Uzasadnienie
 - 2025-01-17 | SO | [VIII U 1950/23](https://www.saos.org.pl/judgments/527617) | Uzasadnienie
@@ -621,7 +633,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 czerwca 2003 r. o rencie socjalnej*
 - 2016-02-11 | SO | [VIII U 812/14](https://www.saos.org.pl/judgments/205091) | Zarządzenie
 - 2014-03-28 | SO | [VIII U 4466/12](https://www.saos.org.pl/judgments/40627) | Uzasadnienie
 
-## art. 5 (175)
+## art. 5 (180)
 
 - 2013-05-20 | SN | [I UK 650/12](https://www.saos.org.pl/judgments/101801) | Wyrok ★
 - 2012-02-28 | SN | [I UK 308/11](https://www.saos.org.pl/judgments/97364) | Wyrok ★
@@ -630,7 +642,9 @@ Orzeczenia powołujące: *Ustawa z dnia 27 czerwca 2003 r. o rencie socjalnej*
 - 2008-03-11 | SN | [I UK 286/07](https://www.saos.org.pl/judgments/87563) | Wyrok ★
 - 2012-03-09 | SN | [I UK 370/11](https://www.saos.org.pl/judgments/97437) | Postanowienie
 - 2006-05-29 | SN | [I UK 314/05](https://www.saos.org.pl/judgments/84349) | Postanowienie
+- 2026-08-21 | SO | [III AUa 259/26](https://www.saos.org.pl/judgments/551486) | Wyrok
 - 2025-11-10 | SO | [III AUa 1476/25](https://www.saos.org.pl/judgments/543341) | Wyrok
+- 2025-09-16 | SO | [III AUa 672/24](https://www.saos.org.pl/judgments/552782) | Wyrok
 - 2025-04-24 | SO | [III AUa 738/24](https://www.saos.org.pl/judgments/537938) | Wyrok
 - 2024-02-14 | SO | [III AUa 354/23](https://www.saos.org.pl/judgments/504933) | Wyrok
 - 2023-04-26 | SO | [III AUa 1573/22](https://www.saos.org.pl/judgments/492946) | Wyrok
@@ -739,6 +753,8 @@ Orzeczenia powołujące: *Ustawa z dnia 27 czerwca 2003 r. o rencie socjalnej*
 - 2012-10-05 | SO | [III AUa 467/12](https://www.saos.org.pl/judgments/2364) | Wyrok
 - 2025-07-07 | SO | [III AUa 701/25](https://www.saos.org.pl/judgments/543346) | Uzasadnienie
 - 2022-09-20 | SO | [III AUa 103/22](https://www.saos.org.pl/judgments/520548) | Uzasadnienie
+- 2026-09-01 | SO | [VII U 1338/23](https://www.saos.org.pl/judgments/553756) | Wyrok
+- 2026-05-22 | SO | [VII U 985/22](https://www.saos.org.pl/judgments/548500) | Wyrok
 - 2025-10-01 | SO | [VII U 364/23](https://www.saos.org.pl/judgments/536141) | Wyrok
 - 2025-09-19 | SO | [VII U 1154/24](https://www.saos.org.pl/judgments/535971) | Wyrok
 - 2025-05-05 | SO | [VII U 1018/24](https://www.saos.org.pl/judgments/527255) | Wyrok
@@ -773,6 +789,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 czerwca 2003 r. o rencie socjalnej*
 - 2015-01-23 | SO | [VII U 1590/14](https://www.saos.org.pl/judgments/295275) | Wyrok
 - 2015-01-20 | SO | [VII U 1311/14](https://www.saos.org.pl/judgments/217612) | Wyrok
 - 2013-09-26 | SO | [VII U 1292/12](https://www.saos.org.pl/judgments/188300) | Wyrok
+- 2026-02-02 | SO | [VIII U 2306/23](https://www.saos.org.pl/judgments/548602) | Uzasadnienie
 - 2025-04-28 | SO | [VIII U 581/24](https://www.saos.org.pl/judgments/534594) | Uzasadnienie
 - 2024-12-02 | SO | [VIII U 1538/23](https://www.saos.org.pl/judgments/528259) | Uzasadnienie
 - 2024-10-02 | SO | [VIII U 1843/23](https://www.saos.org.pl/judgments/513486) | Uzasadnienie
@@ -799,8 +816,9 @@ Orzeczenia powołujące: *Ustawa z dnia 27 czerwca 2003 r. o rencie socjalnej*
 - 2016-02-15 | SO | [VIII U 1249/15](https://www.saos.org.pl/judgments/204993) | Zarządzenie
 - 2016-02-11 | SO | [VIII U 812/14](https://www.saos.org.pl/judgments/205091) | Zarządzenie
 
-## art. 6 (6)
+## art. 6 (7)
 
+- 2026-08-21 | SO | [III AUa 259/26](https://www.saos.org.pl/judgments/551486) | Wyrok
 - 2018-05-24 | SO | [III AUa 356/17](https://www.saos.org.pl/judgments/355718) | Wyrok
 - 2016-08-18 | SO | [III AUa 1338/15](https://www.saos.org.pl/judgments/247397) | Wyrok
 - 2015-01-29 | SO | [III AUa 613/14](https://www.saos.org.pl/judgments/128815) | Wyrok
@@ -808,7 +826,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 czerwca 2003 r. o rencie socjalnej*
 - 2021-01-27 | SO | [VIII U 3996/19](https://www.saos.org.pl/judgments/431902) | Uzasadnienie
 - 2020-07-13 | SO | [VIII U 3796/19](https://www.saos.org.pl/judgments/418259) | Zarządzenie
 
-## art. 7 (26)
+## art. 7 (28)
 
 - 2007-11-06 | TK | [U 8/05](https://www.saos.org.pl/judgments/108510) | Wyrok ★
 - 2007-12-05 | SN | [II UZP 4/07](https://www.saos.org.pl/judgments/86906) | Uchwała ★
@@ -831,13 +849,15 @@ Orzeczenia powołujące: *Ustawa z dnia 27 czerwca 2003 r. o rencie socjalnej*
 - 2015-01-09 | SO | [III AUa 372/14](https://www.saos.org.pl/judgments/134281) | Wyrok
 - 2014-12-04 | SO | [III AUa 266/14](https://www.saos.org.pl/judgments/129758) | Wyrok
 - 2014-09-09 | SO | [III AUa 1223/13](https://www.saos.org.pl/judgments/63449) | Wyrok
+- 2026-05-22 | SO | [VII U 985/22](https://www.saos.org.pl/judgments/548500) | Wyrok
 - 2022-02-07 | SO | [VII U 234/21](https://www.saos.org.pl/judgments/465438) | Wyrok
 - 2019-02-28 | SO | [VII U 157/19](https://www.saos.org.pl/judgments/390016) | Wyrok
 - 2018-05-30 | SO | [VII U 380/18](https://www.saos.org.pl/judgments/349569) | Wyrok
+- 2026-10-22 | SO | [VIII U 2330/26](https://www.saos.org.pl/judgments/554677) | Uzasadnienie
 - 2024-03-12 | SO | [VIII U 1472/23](https://www.saos.org.pl/judgments/513333) | Uzasadnienie
 - 2019-02-11 | SO | [VIII U 989/18](https://www.saos.org.pl/judgments/380793) | Zarządzenie
 
-## art. 8 (22)
+## art. 8 (23)
 
 - 2011-04-19 | SN | [I UK 343/10](https://www.saos.org.pl/judgments/94798) | Wyrok ★
 - 2025-03-26 | SO | [III AUa 658/24](https://www.saos.org.pl/judgments/526218) | Wyrok
@@ -858,11 +878,12 @@ Orzeczenia powołujące: *Ustawa z dnia 27 czerwca 2003 r. o rencie socjalnej*
 - 2022-03-04 | SO | [VII U 1278/20](https://www.saos.org.pl/judgments/468847) | Wyrok
 - 2016-08-18 | SO | [IV U 726/16](https://www.saos.org.pl/judgments/290505) | Wyrok
 - 2015-01-23 | SO | [VII U 1590/14](https://www.saos.org.pl/judgments/295275) | Wyrok
+- 2026-01-28 | SO | [VIII U 2638/25](https://www.saos.org.pl/judgments/548616) | Uzasadnienie
 - 2024-03-12 | SO | [VIII U 1472/23](https://www.saos.org.pl/judgments/513333) | Uzasadnienie
 - 2019-03-11 | SO | [VIII U 1201/18](https://www.saos.org.pl/judgments/380472) | Uzasadnienie
 - 2016-01-18 | SO | [IV K 952/12](https://www.saos.org.pl/judgments/196918) | Uzasadnienie
 
-## art. 9 (21)
+## art. 9 (22)
 
 - 2011-04-19 | SN | [I UK 343/10](https://www.saos.org.pl/judgments/94798) | Wyrok ★
 - 2024-01-04 | SO | [III AUa 1172/23](https://www.saos.org.pl/judgments/504690) | Wyrok
@@ -878,6 +899,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 czerwca 2003 r. o rencie socjalnej*
 - 2014-12-04 | SO | [III AUa 266/14](https://www.saos.org.pl/judgments/129758) | Wyrok
 - 2014-09-09 | SO | [III AUa 1223/13](https://www.saos.org.pl/judgments/63449) | Wyrok
 - 2013-06-06 | SO | [III AUa 1986/12](https://www.saos.org.pl/judgments/16238) | Wyrok
+- 2026-06-24 | SO | [VII U 716/24](https://www.saos.org.pl/judgments/549094) | Wyrok
 - 2019-02-28 | SO | [VII U 157/19](https://www.saos.org.pl/judgments/390016) | Wyrok
 - 2018-05-30 | SO | [VII U 380/18](https://www.saos.org.pl/judgments/349569) | Wyrok
 - 2017-01-30 | SO | [VII U 1840/15](https://www.saos.org.pl/judgments/272031) | Wyrok
@@ -886,11 +908,12 @@ Orzeczenia powołujące: *Ustawa z dnia 27 czerwca 2003 r. o rencie socjalnej*
 - 2024-02-27 | SO | [VIII U 1350/23](https://www.saos.org.pl/judgments/513259) | Uzasadnienie
 - 2023-11-20 | SO | [VIII U 2363/22](https://www.saos.org.pl/judgments/513740) | Zarządzenie
 
-## art. 10 (86)
+## art. 10 (88)
 
 - 2013-06-25 | TK | [P 11/12](https://www.saos.org.pl/judgments/111612) | Wyrok ★
 - 2009-12-14 | TK | [Ts 153/09](https://www.saos.org.pl/judgments/109309) | Postanowienie ★
 - 2010-08-11 | SN | [II UK 79/10](https://www.saos.org.pl/judgments/92762) | Wyrok ★
+- 2026-08-21 | SO | [III AUa 259/26](https://www.saos.org.pl/judgments/551486) | Wyrok
 - 2024-06-26 | SO | [III AUa 295/23](https://www.saos.org.pl/judgments/504893) | Wyrok
 - 2023-03-09 | SO | [III AUa 709/21](https://www.saos.org.pl/judgments/484810) | Wyrok
 - 2023-01-19 | SO | [III AUa 233/22](https://www.saos.org.pl/judgments/504866) | Wyrok
@@ -926,6 +949,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 czerwca 2003 r. o rencie socjalnej*
 - 2012-10-09 | SO | [III AUa 593/12](https://www.saos.org.pl/judgments/2382) | Wyrok
 - 2012-08-01 | SO | [III AUa 609/12](https://www.saos.org.pl/judgments/569) | Wyrok
 - 2012-06-21 | SO | [III AUa 497/12](https://www.saos.org.pl/judgments/1583) | Wyrok
+- 2024-04-16 | SO | [III AUa 4/24](https://www.saos.org.pl/judgments/556997) | Uzasadnienie
 - 2025-06-06 | SO | [VII U 1045/24](https://www.saos.org.pl/judgments/533197) | Wyrok
 - 2023-09-22 | SO | [VII U 599/23](https://www.saos.org.pl/judgments/512174) | Wyrok
 - 2023-03-18 | SO | [VII U 269/22](https://www.saos.org.pl/judgments/487479) | Wyrok
@@ -1018,9 +1042,10 @@ Orzeczenia powołujące: *Ustawa z dnia 27 czerwca 2003 r. o rencie socjalnej*
 - 2023-11-20 | SO | [VIII U 2363/22](https://www.saos.org.pl/judgments/513740) | Zarządzenie
 - 2015-06-18 | SO | [VII Ua 35/15](https://www.saos.org.pl/judgments/157604) | Uzasadnienie
 
-## art. 13 (7)
+## art. 13 (8)
 
 - 2013-06-11 | SO | [III AUa 508/12](https://www.saos.org.pl/judgments/34656) | Wyrok
+- 2026-02-02 | SO | [VIII U 2306/23](https://www.saos.org.pl/judgments/548602) | Uzasadnienie
 - 2025-04-28 | SO | [VIII U 581/24](https://www.saos.org.pl/judgments/534594) | Uzasadnienie
 - 2024-12-02 | SO | [VIII U 1538/23](https://www.saos.org.pl/judgments/528259) | Uzasadnienie
 - 2024-10-02 | SO | [VIII U 1843/23](https://www.saos.org.pl/judgments/513486) | Uzasadnienie
@@ -1028,7 +1053,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 czerwca 2003 r. o rencie socjalnej*
 - 2021-12-29 | SO | [VIII U 230/21](https://www.saos.org.pl/judgments/461216) | Zarządzenie
 - 2021-10-26 | SO | [VIII U 4011/19](https://www.saos.org.pl/judgments/455286) | Zarządzenie
 
-## art. 14 (8)
+## art. 14 (9)
 
 - 2005-11-29 | SN | [II UZP 12/05](https://www.saos.org.pl/judgments/83893) | Uchwała ★
 - 2022-01-19 | SO | [III AUa 858/21](https://www.saos.org.pl/judgments/457173) | Wyrok
@@ -1037,9 +1062,10 @@ Orzeczenia powołujące: *Ustawa z dnia 27 czerwca 2003 r. o rencie socjalnej*
 - 2018-01-18 | SO | [III AUa 411/17](https://www.saos.org.pl/judgments/326237) | Wyrok
 - 2016-02-25 | SO | [III AUa 1453/15](https://www.saos.org.pl/judgments/218501) | Wyrok
 - 2013-10-03 | SO | [III AUa 54/13](https://www.saos.org.pl/judgments/40851) | Wyrok
+- 2026-01-28 | SO | [VIII U 2638/25](https://www.saos.org.pl/judgments/548616) | Uzasadnienie
 - 2018-11-05 | SO | [VIII U 1121/18](https://www.saos.org.pl/judgments/367800) | Zarządzenie
 
-## art. 15 (341)
+## art. 15 (350)
 
 - 2013-06-25 | TK | [P 11/12](https://www.saos.org.pl/judgments/111612) | Wyrok ★
 - 2011-07-06 | SN | [II UZP 5/11](https://www.saos.org.pl/judgments/95384) | Uchwała ★
@@ -1054,7 +1080,9 @@ Orzeczenia powołujące: *Ustawa z dnia 27 czerwca 2003 r. o rencie socjalnej*
 - 2008-03-05 | SN | [III UK 91/07](https://www.saos.org.pl/judgments/87517) | Wyrok ★
 - 2006-03-28 | SN | [I UK 198/05](https://www.saos.org.pl/judgments/84203) | Wyrok ★
 - 2006-03-09 | SN | [II UK 98/05](https://www.saos.org.pl/judgments/84151) | Wyrok ★
+- 2026-08-21 | SO | [III AUa 259/26](https://www.saos.org.pl/judgments/551486) | Wyrok
 - 2025-11-10 | SO | [III AUa 1476/25](https://www.saos.org.pl/judgments/543341) | Wyrok
+- 2025-09-16 | SO | [III AUa 672/24](https://www.saos.org.pl/judgments/552782) | Wyrok
 - 2025-05-07 | SO | [III AUa 474/24](https://www.saos.org.pl/judgments/527776) | Wyrok
 - 2025-04-24 | SO | [III AUa 738/24](https://www.saos.org.pl/judgments/537938) | Wyrok
 - 2025-04-09 | SO | [III AUa 19/25](https://www.saos.org.pl/judgments/541210) | Wyrok
@@ -1242,7 +1270,11 @@ Orzeczenia powołujące: *Ustawa z dnia 27 czerwca 2003 r. o rencie socjalnej*
 - 2012-06-21 | SO | [III AUa 497/12](https://www.saos.org.pl/judgments/1583) | Wyrok
 - 2015-04-02 | SO | [III AUz 12/15](https://www.saos.org.pl/judgments/199114) | Postanowienie
 - 2025-07-07 | SO | [III AUa 701/25](https://www.saos.org.pl/judgments/543346) | Uzasadnienie
+- 2024-07-05 | SO | [III AUa 21/24](https://www.saos.org.pl/judgments/553670) | Uzasadnienie
 - 2022-09-20 | SO | [III AUa 103/22](https://www.saos.org.pl/judgments/520548) | Uzasadnienie
+- 2026-09-03 | SO | [VII U 1498/23](https://www.saos.org.pl/judgments/554538) | Wyrok
+- 2026-08-31 | SO | [VII U 2259/25](https://www.saos.org.pl/judgments/554540) | Wyrok
+- 2026-05-22 | SO | [VII U 985/22](https://www.saos.org.pl/judgments/548500) | Wyrok
 - 2026-04-09 | SO | [VII U 1602/23](https://www.saos.org.pl/judgments/545237) | Wyrok
 - 2026-03-11 | SO | [VII U 1624/23](https://www.saos.org.pl/judgments/544723) | Wyrok
 - 2025-12-29 | SO | [VII U 1302/24](https://www.saos.org.pl/judgments/541368) | Wyrok
@@ -1332,6 +1364,9 @@ Orzeczenia powołujące: *Ustawa z dnia 27 czerwca 2003 r. o rencie socjalnej*
 - 2014-11-27 | SO | [VII U 3157/13](https://www.saos.org.pl/judgments/259243) | Wyrok
 - 2014-11-03 | SO | [IV U 594/14](https://www.saos.org.pl/judgments/75295) | Wyrok
 - 2013-09-26 | SO | [VII U 1292/12](https://www.saos.org.pl/judgments/188300) | Wyrok
+- 2026-08-31 | SO | [VIII U 3012/25](https://www.saos.org.pl/judgments/551179) | Uzasadnienie
+- 2026-02-02 | SO | [VIII U 2306/23](https://www.saos.org.pl/judgments/548602) | Uzasadnienie
+- 2026-01-28 | SO | [VIII U 2638/25](https://www.saos.org.pl/judgments/548616) | Uzasadnienie
 - 2025-04-28 | SO | [VIII U 581/24](https://www.saos.org.pl/judgments/534594) | Uzasadnienie
 - 2025-02-04 | SO | [VIII U 2114/22](https://www.saos.org.pl/judgments/530674) | Uzasadnienie
 - 2025-01-17 | SO | [VIII U 1950/23](https://www.saos.org.pl/judgments/527617) | Uzasadnienie
@@ -1383,8 +1418,9 @@ Orzeczenia powołujące: *Ustawa z dnia 27 czerwca 2003 r. o rencie socjalnej*
 - 2016-11-03 | SO | [VIII U 1638/15](https://www.saos.org.pl/judgments/253163) | Uzasadnienie
 - 2016-09-12 | SO | [VIII U 3749/13](https://www.saos.org.pl/judgments/245902) | Uzasadnienie
 
-## art. 16 (2)
+## art. 16 (3)
 
+- 2026-08-21 | SO | [III AUa 259/26](https://www.saos.org.pl/judgments/551486) | Wyrok
 - 2019-10-30 | SO | [III AUa 516/19](https://www.saos.org.pl/judgments/396786) | Wyrok
 - 2018-04-03 | SO | [VIII U 1890/17](https://www.saos.org.pl/judgments/335291) | Zarządzenie
 
@@ -1498,6 +1534,14 @@ Orzeczenia powołujące: *Ustawa z dnia 27 czerwca 2003 r. o rencie socjalnej*
 ## art. 477(14) § 2 (1)
 
 - 2016-03-04 | SO | [III AUa 1685/15](https://www.saos.org.pl/judgments/218516) | Wyrok
+
+## § 40 (1)
+
+- 2024-07-05 | SO | [III AUa 21/24](https://www.saos.org.pl/judgments/553670) | Uzasadnienie
+
+## § 40 ust. 2 (1)
+
+- 2024-07-05 | SO | [III AUa 21/24](https://www.saos.org.pl/judgments/553670) | Uzasadnienie
 
 ## (ogólnie) (36)
 

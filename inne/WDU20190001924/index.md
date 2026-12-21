@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2019-08-09 |
 | Data wydania | 2019-10-10 |
-| Ostatnia zmiana | 2025-04-09 |
+| Ostatnia zmiana | 2026-08-21 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20190001924) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2019/1924/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -35,7 +35,7 @@ source: pdf
 
 2. Planowanie, przygotowanie i realizacja inwestycji w zakresie budowy portów zewnętrznych, w tym postępowania z nimi związane, nie mogą naruszać potrzeb obronności i bezpieczeństwa państwa.
 
-3. Ilekroć w ustawie jest mowa o ustawie o portach, rozumie się przez to ustawę z dnia 20 grudnia 1996 r. o portach i przystaniach morskich (Dz. U. z 2023 r. poz. 1796).
+3. Ilekroć w ustawie jest mowa o ustawie o portach, rozumie się przez to ustawę z dnia 20 grudnia 1996 r. o portach i przystaniach morskich (Dz. U. z 2023 r. poz. 1796 oraz z 2026 r. poz. 176).
 
 4. Użyte w ustawie określenia oznaczają:
 
@@ -44,14 +44,14 @@ source: pdf
     - **a)** infrastrukturę portową, o której mowa w art. 2 pkt 4 ustawy o portach, związaną z portem zewnętrznym, w tym budowle zapewniające dostęp do portu zewnętrznego od strony lądu, takie jak drogi wraz ze zjazdami oraz linie kolejowe, a także związane z tą infrastrukturą portową obiekty budowlane,
     - **b)** infrastrukturę zapewniającą dostęp do portów, o której mowa w art. 2 pkt 5 ustawy o portach;
 
-- **3)** kataster nieruchomości – kataster w rozumieniu ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151);
+- **3)** kataster nieruchomości – kataster w rozumieniu ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151 i 1824 oraz z 2025 r. poz. 1019, 1542 i 1792);
 - **4)** inwestor – podmiot realizujący inwestycję w zakresie budowy portu zewnętrznego:
     - **a)** podmiot zarządzający portem o podstawowym znaczeniu dla gospodarki narodowej w rozumieniu art. 2 pkt 3 ustawy o portach,
     - **b)** dyrektor urzędu morskiego, w zakresie infrastruktury zapewniającej dostęp do portu, o której mowa w art. 2 pkt 5 ustawy o portach,
     - **c)** inny podmiot, na podstawie umowy zawartej z podmiotem zarządzającym portem, o którym mowa w lit. a;
 
 - **5)** roboty budowlane, dostawy, usługi – roboty budowlane, dostawy, usługi w rozumieniu ustawy z dnia 29 stycznia 2004 r. – Prawo zamówień publicznych (Dz. U. z 2019 r. poz. 1843 oraz z 2020 r. poz. 1086) ;
-- **6)** uzbrojenie terenu – urządzenia infrastruktury technicznej, o których mowa w art. 143 ust. 2 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2024 r. poz. 1145 i 1222), oraz ropociągi.
+- **6)** uzbrojenie terenu – urządzenia infrastruktury technicznej, o których mowa w art. 143 ust. 2 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2026 r. poz. 399, 875 i 912), oraz ropociągi.
 
 **Art. 2.** Właściwy podmiot zarządzający portem o podstawowym znaczeniu dla gospodarki narodowej, o którym mowa w art. 2 pkt 3 ustawy o portach, koordynuje przebieg realizacji inwestycji w zakresie budowy portu zewnętrznego, w szczególności:
 
@@ -84,7 +84,7 @@ source: pdf
     - **b)** planowanego sposobu zagospodarowania terenu oraz charakterystyki zabudowy i zagospodarowania terenu, w tym przeznaczenia i gabarytów projektowanych obiektów budowlanych, przedstawione w formie opisowej i graficznej,
     - **c)** charakterystycznych parametrów technicznych inwestycji oraz danych charakteryzujących jej wpływ na środowisko;
 
-- **6)** decyzję o środowiskowych uwarunkowaniach wydaną zgodnie z ustawą z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2024 r. poz. 1112), z uwzględnieniem art. 21 – jeżeli decyzja ta jest wymagana;
+- **6)** decyzję o środowiskowych uwarunkowaniach wydaną zgodnie z ustawą z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2026 r. poz. 670 i 875), z uwzględnieniem art. 21 – jeżeli decyzja ta jest wymagana;
 - **7)** mapy z projektami podziału nieruchomości, w przypadku konieczności dokonania podziału nieruchomości, sporządzone zgodnie z przepisami ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami oraz ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne;
 - **8)** wskazanie nieruchomości, w stosunku do których decyzja o ustaleniu lokalizacji inwestycji w zakresie budowy portu zewnętrznego ma wywołać skutek, o którym mowa w art. 25 ust. 3, 6 i 7;
 - **9)** wskazanie ujawnionych ograniczonych praw rzeczowych obciążających nieruchomości wskazane zgodnie z pkt 8;
@@ -98,28 +98,29 @@ source: pdf
 
 3. Przed złożeniem wniosku o wydanie decyzji o ustaleniu lokalizacji inwestycji w zakresie budowy portu zewnętrznego inwestor występuje o opinie:
 
-- **1)** ministra właściwego do spraw zdrowia – w odniesieniu do inwestycji lokalizowanych na obszarach, którym został nadany status uzdrowiska albo status obszaru ochrony uzdrowiskowej, zgodnie z przepisami ustawy z dnia 28 lipca 2005 r. o lecznictwie uzdrowiskowym, uzdrowiskach i obszarach ochrony uzdrowiskowej oraz o gminach uzdrowiskowych (Dz. U. z 2024 r. poz. 1420 i 1572);
-- **2)** ministrów właściwych do spraw gospodarki morskiej, energii, gospodarki surowcami energetycznymi, gospodarki, klimatu, kultury i ochrony dziedzictwa narodowego, rybołówstwa, środowiska, spraw wewnętrznych, Ministra Obrony Narodowej oraz właściwego dyrektora urzędu morskiego, o ile nie jest on inwestorem – w odniesieniu do wznoszenia lub wykorzystywania sztucznych wysp, konstrukcji i urządzeń w polskich obszarach morskich, zgodnie z przepisami ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej (Dz. U. z 2024 r. poz. 1125);
+- **1)** ministra właściwego do spraw zdrowia – w odniesieniu do inwestycji lokalizowanych na obszarach, którym został nadany status uzdrowiska albo status obszaru ochrony uzdrowiskowej, zgodnie z przepisami ustawy z dnia 28 lipca 2005 r. o lecznictwie uzdrowiskowym, uzdrowiskach i obszarach ochrony uzdrowiskowej oraz o gminach uzdrowiskowych (Dz. U. z 2025 r. poz. 1135);
+- **2)** ministrów właściwych do spraw gospodarki morskiej, energii, gospodarki surowcami energetycznymi, gospodarki, klimatu, kultury i ochrony dziedzictwa narodowego, rybołówstwa, środowiska, spraw wewnętrznych, Ministra Obrony Narodowej oraz właściwego dyrektora urzędu morskiego, o ile nie jest on inwestorem – w odniesieniu do wznoszenia lub wykorzystywania sztucznych wysp, konstrukcji i urządzeń w polskich obszarach morskich, zgodnie z przepisami ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej (Dz. U. z 2024 r. poz. 1125, z 2025 r. poz. 409, 1535 i 1668 oraz z 2026 r. poz. 252);
 - **3)** ministrów właściwych do spraw energii, gospodarki surowcami energetycznymi, gospodarki, klimatu, kultury i ochrony dziedzictwa narodowego, rybołówstwa, środowiska, gospodarki wodnej, spraw wewnętrznych, Ministra Obrony Narodowej oraz właściwego dyrektora urzędu morskiego, o ile nie jest on inwestorem – w odniesieniu do układania i utrzymywania kabli lub rurociągów na obszarach morskich wód wewnętrznych i morza terytorialnego, zgodnie z przepisami ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej; w przypadku gdy kable lub rurociągi będą przebiegały również na odcinku lądowym, inwestor występuje także o opinię właściwego wójta, burmistrza albo prezydenta miasta;
 - **4)** ministrów właściwych do spraw gospodarki morskiej, energii, gospodarki surowcami energetycznymi, gospodarki, klimatu, kultury i ochrony dziedzictwa narodowego, rybołówstwa, środowiska, gospodarki wodnej, spraw wewnętrznych oraz Ministra Obrony Narodowej – w odniesieniu do lokalizacji oraz sposobów utrzymywania kabli lub rurociągów w wyłącznej strefie ekonomicznej, zgodnie z przepisami ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej;
 - **5)** właściwego dyrektora urzędu morskiego, o ile nie jest on inwestorem – w odniesieniu do obszarów pasa technicznego, pasa ochronnego, morskich portów i przystani, zgodnie z przepisami ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej;
 - **6)** organu właściwego w sprawach terenów zagrożonych osuwaniem się mas ziemnych – w odniesieniu do terenów zagrożonych osuwaniem się mas ziemnych;
-- **7)** organów właściwych w sprawach ochrony gruntów rolnych i leśnych oraz melioracji wodnych – w odniesieniu do gruntów wykorzystywanych na cele rolne i leśne, zgodnie z przepisami ustawy z dnia 3 lutego 1995 r. o ochronie gruntów rolnych i leśnych (Dz. U. z 2024 r. poz. 82) oraz zgodnie z przepisami ustawy z dnia 20 lipca 2017 r. – Prawo wodne (Dz. U. z 2024 r. poz. 1087, 1089 i 1473);
+- **7)** organów właściwych w sprawach ochrony gruntów rolnych i leśnych oraz melioracji wodnych – w odniesieniu do gruntów wykorzystywanych na cele rolne i leśne, zgodnie z przepisami ustawy z dnia 3 lutego 1995 r. o ochronie gruntów rolnych i leśnych (Dz. U. z 2024 r. poz. 82 oraz z 2026 r. poz. 781 i 875) oraz zgodnie z przepisami ustawy z dnia 20 lipca 2017 r. – Prawo wodne (Dz. U. z 2025 r. poz. 960 i 1535 oraz z 2026 r. poz. 445, 605 i 815);
 - **8)** właściwego komendanta wojewódzkiego Państwowej Straży Pożarnej – w odniesieniu do wymagań dotyczących ochrony przeciwpożarowej, w szczególności zapewnienia wody do celów przeciwpożarowych i dojazdu dla pojazdów jednostek ochrony przeciwpożarowej oraz wymagań dotyczących lokalizacji inwestycji w bezpiecznej odległości od zakładów stwarzających zagrożenie wystąpienia poważnej awarii przemysłowej;
 - **9)** dyrektora właściwej regionalnej dyrekcji Państwowego Gospodarstwa Leśnego Lasy Państwowe – w odniesieniu do gruntów leśnych stanowiących własność Skarbu Państwa;
 - **10)** właściwego organu nadzoru nad gospodarką leśną – w odniesieniu do gruntów leśnych innych niż określone w pkt 9;
-- **11)** właściwego wojewódzkiego konserwatora zabytków – w odniesieniu do zabytków chronionych na podstawie przepisów ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami (Dz. U. z 2024 r. poz. 1292);
-- **12)** właściwego zarządcy drogi – w odniesieniu do obszarów pasa drogowego, w tym w zakresie parametrów technicznych zjazdów oraz sposobu, miejsca i warunków umieszczenia w pasie drogowym obiektów lub urządzeń niezwiązanych z potrzebami zarządzania drogami lub potrzebami ruchu drogowego, a jeżeli wniosek dotyczy budowy zjazdów również w zakresie ich lokalizacji, zgodnie z przepisami ustawy z dnia 21 marca 1985 r. o drogach publicznych (Dz. U. z 2024 r. poz. 320 i 1222);
-- **13)** właściwego zarządcy infrastruktury lub innego podmiotu zarządzającego obszarem kolejowym – w odniesieniu do obszarów kolejowych, zgodnie z przepisami ustawy z dnia 28 marca 2003 r. o transporcie kolejowym (Dz. U. z 2024 r. poz. 697 i 731);
+- **11)** właściwego wojewódzkiego konserwatora zabytków – w odniesieniu do zabytków chronionych na podstawie przepisów ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami (Dz. U. z 2024 r. poz. 1292 i 1907, z 2025 r. poz. 1168 i 1673 oraz z 2026 r. poz. 483 i 875);
+- **12)** właściwego zarządcy drogi – w odniesieniu do obszarów pasa drogowego, w tym w zakresie parametrów technicznych zjazdów oraz sposobu, miejsca i warunków umieszczenia w pasie drogowym obiektów lub urządzeń niezwiązanych z potrzebami zarządzania drogami lub potrzebami ruchu drogowego, a jeżeli wniosek dotyczy budowy zjazdów również w zakresie ich lokalizacji, zgodnie z przepisami ustawy z dnia 21 marca 1985 r. o drogach publicznych (Dz. U. z 2025 r. poz. 889 oraz z 2026 r. poz. 815 i 982);
+- **13)** właściwego zarządcy infrastruktury lub innego podmiotu zarządzającego obszarem kolejowym – w odniesieniu do obszarów kolejowych, zgodnie z przepisami ustawy z dnia 28 marca 2003 r. o transporcie kolejowym (Dz. U. z 2025 r. poz. 1234 oraz z 2026 r. poz. 41, 815 i 912);
 - **14)** właściwego miejscowo zarządu województwa, zarządu powiatu oraz wójta, burmistrza albo prezydenta miasta;
-- **15)** Prezesa Urzędu Lotnictwa Cywilnego – w odniesieniu do obiektów budowanych na terenach pozostających w zasięgu ograniczeń wysokości zabudowy na lotnisku i w jego otoczeniu zgodnie z przepisami ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze (Dz. U. z 2023 r. poz. 2110 oraz z 2024 r. poz. 731 i 1222);
+- **15)** Prezesa Urzędu Lotnictwa Cywilnego – w odniesieniu do obiektów budowanych na terenach pozostających w zasięgu ograniczeń wysokości zabudowy na lotnisku i w jego otoczeniu zgodnie z przepisami ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze (Dz. U. z 2025 r. poz. 1431 i 1668 oraz z 2026 r. poz. 176, 607 i
+- **864)** ;
 - **16)** ministra właściwego do spraw gospodarki morskiej – w odniesieniu do nieruchomości, o których mowa w art. 3 ust. 1 ustawy o portach;
-- **17)** dyrektora parku narodowego – w odniesieniu do obszarów położonych w granicach parku i jego otuliny, zgodnie z ustawą z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz. U. z 2024 r. poz. 1478);
-- **18)** Ministra Obrony Narodowej – w odniesieniu do inwestycji mogących oddziaływać na: o planowaniu i zagospodarowaniu przestrzennym (Dz. U. z 2024 r. poz. 1130),
+- **17)** dyrektora parku narodowego – w odniesieniu do obszarów położonych w granicach parku i jego otuliny, zgodnie z ustawą z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz. U. z 2026 r. poz. 13, 426, 737 i 912);
+- **18)** Ministra Obrony Narodowej – w odniesieniu do inwestycji mogących oddziaływać na: o planowaniu i zagospodarowaniu przestrzennym (Dz. U. z 2026 r. poz. 538, 781, 864 i 912),
     - **a)** tereny zamknięte niezbędne dla obronności państwa, ustalone na podstawie ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, oraz na ich strefy ochronne, o których mowa w ustawie z dnia 27 marca 2003 r.
     - **b)** strefy zamknięte dla żeglugi i rybołówstwa niezbędne dla obronności państwa, ustalone na podstawie ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej;
 
-- **19)** Głównego Inspektora Ochrony Środowiska – w odniesieniu do prowadzenia państwowego monitoringu środowiska, zgodnie z ustawą z dnia 20 lipca 1991 r. o Inspekcji Ochrony Środowiska (Dz. U. z 2024 r. poz. 425);
+- **19)** Głównego Inspektora Ochrony Środowiska – w odniesieniu do prowadzenia państwowego monitoringu środowiska, zgodnie z ustawą z dnia 20 lipca 1991 r. o Inspekcji Ochrony Środowiska (Dz. U. z 2024 r. poz. 425 oraz z 2025 r. poz. 1863);
 - **20)** właściwego miejscowo regionalnego dyrektora ochrony środowiska – w odniesieniu do obszarów położonych na terenie rezerwatów przyrody lub obszarów Natura 2000, zgodnie z ustawą z dnia 16 kwietnia 2004 r. o ochronie przyrody.
 
 4. Właściwy organ wydaje opinię, o której mowa w ust. 3, w terminie 21 dni od dnia otrzymania wniosku o wydanie opinii. Kopię opinii właściwy organ przekazuje wojewodzie. Niewydanie opinii w terminie traktuje się jako brak zastrzeżeń do wniosku o wydanie decyzji o ustaleniu lokalizacji inwestycji w zakresie budowy portu zewnętrznego.
@@ -172,7 +173,7 @@ source: pdf
 
 **Art. 8.** W postępowaniu o ustalenie lokalizacji inwestycji w zakresie budowy portu zewnętrznego:
 
-- **1)** przepisu art. 31 § 4 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572), zwanej dalej „Kodeksem postępowania administracyjnego”, nie stosuje się;
+- **1)** przepisu art. 31 § 4 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691), zwanej dalej „Kodeksem postępowania administracyjnego”, nie stosuje się;
 - **2)** nie zawiesza się postępowania – w przypadkach określonych w art. 97 § 1 pkt 1– 3a Kodeksu postępowania administracyjnego;
 - **3)** przepisów art. 30 § 5 i art. 34 Kodeksu postępowania administracyjnego nie stosuje się; w przypadkach określonych w tych przepisach organ prowadzący postępowanie wyznacza z urzędu przedstawiciela uprawnionego do działania w postępowaniu, jeżeli jest to konieczne do przeprowadzenia postępowania.
 
@@ -230,7 +231,7 @@ source: pdf
 1. Do spraw określonych w niniejszym rozdziale nie mają zastosowania przepisy:
 
 - **1)** ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym, z wyjątkiem art. 57 ust. 1 i 4 tej ustawy, które stosuje się do decyzji o ustaleniu lokalizacji inwestycji w zakresie budowy portu zewnętrznego;
-- **2)** ustawy z dnia 9 października 2015 r. o rewitalizacji (Dz. U. z 2024 r. poz. 278).
+- **2)** ustawy z dnia 9 października 2015 r. o rewitalizacji (Dz. U. z 2024 r. poz. 278 oraz z 2026 r. poz. 912).
 
 2. Decyzja o ustaleniu lokalizacji inwestycji w zakresie budowy portu zewnętrznego wiąże właściwe organy przy sporządzaniu planu ogólnego gminy oraz miejscowych planów zagospodarowania przestrzennego. Wojewoda przekazuje niezwłocznie wydane decyzje o ustaleniu lokalizacji inwestycji w zakresie budowy portu zewnętrznego właściwemu wójtowi, burmistrzowi albo prezydentowi miasta.
 
@@ -250,7 +251,7 @@ source: pdf
 
 **Art. 16.**
 
-1. Pozwolenie na budowę inwestycji w zakresie budowy portu zewnętrznego wydaje wojewoda na zasadach i w trybie określonych w ustawie z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2024 r. poz. 725, 834 i 1222), zwanej dalej „Prawem budowlanym”, z uwzględnieniem przepisów niniejszej ustawy.
+1. Pozwolenie na budowę inwestycji w zakresie budowy portu zewnętrznego wydaje wojewoda na zasadach i w trybie określonych w ustawie z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2026 r. poz. 524, 605 i 646), zwanej dalej „Prawem budowlanym”, z uwzględnieniem przepisów niniejszej ustawy.
 
 2. Decyzja o ustaleniu lokalizacji inwestycji w zakresie budowy portu zewnętrznego wiąże wojewodę wydającego pozwolenie na budowę.
 
@@ -281,7 +282,7 @@ source: pdf
 - **1)** inwentaryzację znajdujących się na terenie objętym wnioskiem drzew i krzewów, na usunięcie których wymagane jest zezwolenie, z wyszczególnieniem gatunku, obwodu pnia drzewa mierzonego na wysokości 5 cm oraz przeznaczenia i dotychczasowego sposobu wykorzystania terenu, na którym rosną drzewa i krzewy;
 - **2)** plan gospodarki zielenią, jako część projektu zagospodarowania działki lub terenu, w którym określa się przyczynę i termin zamierzonego usunięcia poszczególnych drzew lub krzewów, wielkość powierzchni, z której zostaną usunięte krzewy, oraz planowane nasadzenia zastępcze w rozumieniu art. 83b ust. 1 pkt 9 lit. a ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody.
 
-3. Wojewoda może w pozwoleniu na budowę inwestycji w zakresie budowy portu zewnętrznego nałożyć obowiązek przesadzenia we wskazane miejsce drzew lub krzewów objętych zezwoleniem na usunięcie lub wykonania nasadzeń zastępczych w liczbie nie mniejszej niż liczba usuwanych drzew lub krzewów.
+3. Wojewoda może w pozwoleniu na budowę inwestycji w zakresie budowy portu zewnętrznego nałożyć obowiązek przesadzenia we wskazane miejsce drzew lub krzewów objętych zezwoleniem na usunięcie lub wykonania nasadzeń zastępczych w liczbie niemniejszej niż liczba usuwanych drzew lub krzewów.
 
 4. Do usuwania drzew i krzewów znajdujących się na nieruchomościach objętych decyzją o ustaleniu lokalizacji inwestycji w zakresie budowy portu zewnętrznego, w przypadku infrastruktury, o której mowa w art. 1 ust. 4 pkt 2 lit. b, nie stosuje się przepisów ust. 1–3 oraz przepisów ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody w zakresie obowiązku uzyskiwania zezwoleń na ich usunięcie oraz opłat z tym związanych, z wyjątkiem drzew i krzewów usuwanych z nieruchomości wpisanej do rejestru zabytków.
 
@@ -363,7 +364,7 @@ source: pdf
 
 1. Do postępowania w sprawie wydania decyzji o zezwoleniu, o której mowa w art. 21 ust. 1, przepisy art. 4 ust. 3 i 4, art. 6, art. 7 ust. 1 i 2, art. 10 oraz art. 11 stosuje się odpowiednio.
 
-2. Decyzję o zezwoleniu, o której mowa w art. 21 ust. 1, wydaje się na czas określony, nie dłuższy niż 5 lat.
+2. Decyzję o zezwoleniu, o której mowa w art. 21 ust. 1, wydaje się na czas określony, niedłuższy niż 5 lat.
 
 **Art. 23.**
 
@@ -375,7 +376,7 @@ source: pdf
 
 4. Do ustalenia wysokości i wypłacenia odszkodowania stosuje się odpowiednio przepisy ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami.
 
-**Art. 24.** Do wydania warunków przyłączenia do sieci, o których mowa w art. 7 ust. 3a ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2024 r. poz. 266, 834 i 859), nie jest wymagane posiadanie przez inwestora tytułu prawnego do korzystania z nieruchomości, do których paliwa gazowe lub energia mają być dostarczane. Przepisu art. 7 ust. 8d pkt 4 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne nie stosuje się.
+**Art. 24.** Do wydania warunków przyłączenia do sieci, o których mowa w art. 7 ust. 3a ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2026 r. poz. 43, 516, 607 i 900), nie jest wymagane posiadanie przez inwestora tytułu prawnego do korzystania z nieruchomości, do których paliwa gazowe lub energia mają być dostarczane. Przepisu art. 7 ust. 8d pkt 4 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne nie stosuje się.
 
 #### Rozdział 3 Nabywanie tytułu prawnego do nieruchomości i realizacja inwestycji w zakresie budowy portów zewnętrznych
 
@@ -403,7 +404,7 @@ source: pdf
 
 11. W decyzji, o której mowa w ust. 9, ustala się odpowiednio warunki:
 
-- **1)** użytkowania wieczystego, z zachowaniem zasad określonych w art. 62 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami i w art. 236 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2024 r. poz. 1061 i 1237), oraz kwotę należną za nabycie prawa własności;
+- **1)** użytkowania wieczystego, z zachowaniem zasad określonych w art. 62 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami i w art. 236 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795), oraz kwotę należną za nabycie prawa własności;
 - **2)** trwałego zarządu, z zachowaniem zasad określonych w art. 45 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami.
 
 12. W stosunku do nieruchomości objętych decyzją o ustaleniu lokalizacji inwestycji w zakresie budowy portu zewnętrznego nie stosuje się art. 109 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami.
@@ -436,13 +437,13 @@ source: pdf
 
 7. Odszkodowania z tytułu wygaśnięcia ograniczonych praw rzeczowych w wysokości ustalonej zgodnie z ust. 3, wypłaca się osobom, którym te prawa przysługiwały.
 
-8. Jeżeli dotychczasowy właściciel lub użytkownik wieczysty nieruchomości objętej decyzją o ustaleniu lokalizacji inwestycji w zakresie budowy portu zewnętrznego wyda tę nieruchomość lub wyda nieruchomość i opróżni lokal oraz inne pomieszczenia niezwłocznie, lecz nie później niż w terminie 28 dni od dnia otrzymania od inwestora wezwania do wydania nieruchomości, to wysokość odszkodowania powiększa się o kwotę równą 5 % wartości nieruchomości lub wartości prawa użytkowania wieczystego, określonej w operacie szacunkowym, o którym mowa w ust. 3.
+8. Jeżeli dotychczasowy właściciel lub użytkownik wieczysty nieruchomości objętej decyzją o ustaleniu lokalizacji inwestycji w zakresie budowy portu zewnętrznego wyda tę nieruchomość lub wyda nieruchomość i opróżni lokal oraz inne pomieszczenia niezwłocznie, lecz niepóźniej niż w terminie 28 dni od dnia otrzymania od inwestora wezwania do wydania nieruchomości, to wysokość odszkodowania powiększa się o kwotę równą 5 % wartości nieruchomości lub wartości prawa użytkowania wieczystego, określonej w operacie szacunkowym, o którym mowa w ust. 3.
 
 9. W przypadku gdy decyzja o ustaleniu lokalizacji inwestycji w zakresie budowy portu zewnętrznego dotyczy nieruchomości zabudowanej budynkiem mieszkalnym albo budynkiem, w którym został wyodrębniony lokal mieszkalny, wysokość odszkodowania przysługującego dotychczasowemu właścicielowi lub użytkownikowi wieczystemu tej nieruchomości, zamieszkałemu w tym budynku albo lokalu powiększa się o kwotę 10 000 zł w odniesieniu do tej nieruchomości.
 
 10. Odszkodowania za nieruchomości o nieuregulowanym stanie prawnym podlegają przekazaniu do depozytu sądowego na okres 10 lat.
 
-11. Jeżeli na nieruchomościach, o których mowa w art. 25 ust. 3, są zlokalizowane obiekty infrastruktury służące wykonywaniu przez jednostki samorządu terytorialnego zadań własnych, zrealizowane lub realizowane przy wykorzystaniu środków pochodzących z budżetu Unii Europejskiej lub innych źródeł zagranicznych, odszkodowanie powiększa się o kwotę podlegających zwrotowi przyznanych środków, w tym środków pochodzących z Unii Europejskiej, wraz z odsetkami należnymi zgodnie z przepisami ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2024 r. poz. 1530 i 1572). Odszkodowanie w części przenoszącej odszkodowanie należne na zasadach wynikających z ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami przyznaje się pod warunkiem rozwiązującym dokonania przez jednostkę samorządu terytorialnego, w trybie i terminie wynikającym z właściwych przepisów, zwrotu dofinansowania wraz z należnymi odsetkami.
+11. Jeżeli na nieruchomościach, o których mowa w art. 25 ust. 3, są zlokalizowane obiekty infrastruktury służące wykonywaniu przez jednostki samorządu terytorialnego zadań własnych, zrealizowane lub realizowane przy wykorzystaniu środków pochodzących z budżetu Unii Europejskiej lub innych źródeł zagranicznych, odszkodowanie powiększa się o kwotę podlegających zwrotowi przyznanych środków, w tym środków pochodzących z Unii Europejskiej, wraz z odsetkami należnymi zgodnie z przepisami ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, z późn. zm. ). Odszkodowanie w części przenoszącej odszkodowanie należne na zasadach wynikających z ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami przyznaje się pod warunkiem rozwiązującym dokonania przez jednostkę samorządu terytorialnego, w trybie i terminie wynikającym z właściwych przepisów, zwrotu dofinansowania wraz z należnymi odsetkami.
 
 12. Organem właściwym do wypłaty odszkodowań jest wojewoda. Inwestor, na podstawie odrębnego porozumienia zawartego z wojewodą, może pokryć koszty ustalenia wysokości odszkodowań. Przepisu art. 132 ust. 8 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami nie stosuje się.
 
@@ -481,9 +482,7 @@ source: pdf
 
 **Art. 30.**
 
-1. Państwowe Gospodarstwo Leśne Lasy Państwowe zarządzające, na podstawie ustawy z dnia 28 września 1991 r. o lasach (Dz. U. z 2024 r. poz. 530 i
-
-- **1473)** , nieruchomościami objętymi pozwoleniem na budowę inwestycji w zakresie budowy portu zewnętrznego jest obowiązane do dokonania wycinki drzew i krzewów oraz ich uprzątnięcia w terminie oraz na warunkach ustalonych w odrębnym porozumieniu między Państwowym Gospodarstwem Leśnym Lasy Państwowe a inwestorem.
+1. Państwowe Gospodarstwo Leśne Lasy Państwowe zarządzające, na podstawie ustawy z dnia 28 września 1991 r. o lasach (Dz. U. z 2026 r. poz. 663), nieruchomościami objętymi pozwoleniem na budowę inwestycji w zakresie budowy portu zewnętrznego jest obowiązane do dokonania wycinki drzew i krzewów oraz ich uprzątnięcia w terminie oraz na warunkach ustalonych w odrębnym porozumieniu między Państwowym Gospodarstwem Leśnym Lasy Państwowe a inwestorem.
 
 2. Jeżeli w terminie 30 dni od dnia otrzymania przez Państwowe Gospodarstwo Leśne Lasy Państwowe wystąpienia o zawarcie porozumienia, o którym mowa w ust. 1, nie dojdzie do jego zawarcia, termin oraz warunki wycinki drzew i krzewów oraz ich uprzątnięcia ustala wojewoda w drodze decyzji. Organem wyższego stopnia w sprawie, o której mowa w zdaniu pierwszym, jest minister właściwy do spraw środowiska.
 
@@ -525,7 +524,7 @@ source: pdf
 
 **Art. 35.**
 
-1. Do skarg na decyzje, o których mowa w niniejszej ustawie, nie stosuje się art. 61 § 3 ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2024 r. poz. 935).
+1. Do skarg na decyzje, o których mowa w niniejszej ustawie, nie stosuje się art. 61 § 3 ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2026 r. poz. 143 i 846).
 
 1a. Do skarg na decyzje o pozwoleniu na budowę inwestycji w zakresie budowy portu zewnętrznego, wniesionych na podstawie art. 86g ust. 5 ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko, stosuje się przepis art. 86g ust. 8 tej ustawy.
 
@@ -572,7 +571,7 @@ source: pdf
 
 4. Akcje w podwyższonym kapitale zakładowym spółek, o których mowa w art. 13 ust. 1–3 ustawy o portach, obejmuje Skarb Państwa.
 
-**Art. 39b.** Do podwyższenia kapitału zakładowego spółek, o których mowa w art. 13 ust. 1–3 ustawy o portach, stosuje się przepisy ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96).
+**Art. 39b.** Do podwyższenia kapitału zakładowego spółek, o których mowa w art. 13 ust. 1–3 ustawy o portach, stosuje się przepisy ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96 oraz z 2026 r. poz. 176, 187 i 644).
 
 **Art. 39c.**
 

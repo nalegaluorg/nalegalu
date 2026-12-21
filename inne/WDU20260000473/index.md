@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-03-11 |
 | Data wydania | 2026-04-07 |
-| Ostatnia zmiana | 2026-04-10 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000473) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/473/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy (Dz. U. z 2024 r. poz. 1712, z 2025 r. poz. 321, 368, 620 i 769 oraz z 2026 r. poz. 160) wprowadza się następujące zmiany:

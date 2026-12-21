@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2017-11-24 |
 | Data wydania | 2017-12-18 |
-| Ostatnia zmiana | 2026-05-29 |
+| Ostatnia zmiana | 2026-07-31 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20170002361) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2017/2361/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -36,14 +36,14 @@ source: pdf
 
 **Art. 2.**
 
-1. Zadania marszałka województwa, o których mowa w art. 7 ust. 1 pkt 2, art. 9 ust. 2, art. 13 ust. 2 i 3, art. 14 ust. 1, art. 15, art. 20 ust. 2–4, art. 23, art. 24 ust. 1, 6–9 i 11, art. 25 ust. 2, art. 26 ust. 3, art. 27 ust. 6–8, art. 29 ust. 2, art. 30, art. 32 ust. 1, art. 37 ust. 3, art. 55–57, art. 71 ust. 1–4 i art. 72, są zadaniami z zakresu administracji rządowej.
+1. Zadania marszałka województwa, o których mowa w art. 7 ust. 1 pkt 2, art. 9 ust. 2, art. 13 ust. 2 i 3, art. 14 ust. 1, art. 15, art. 20 ust. 2– 4, art. 23, art. 24 ust. 1, 6–9 i 11, art. 25 ust. 2, art. 26 ust. 3, art. 27 ust. 6–8, art. 29 ust. 2, art. 30, art. 32 ust. 1, art. 37 ust. 3, art. 55–57, art. 71 ust. 1–4 i art. 72, są zadaniami z zakresu administracji rządowej.
 
 2. Minister właściwy do spraw turystyki jest organem wyższego stopnia w stosunku do marszałka województwa w sprawach, o których mowa w art. 26 ust. 3, art. 30 ust. 7, art. 32 ust. 1, oraz od decyzji administracyjnej marszałka województwa o odmowie wpisu do rejestru, o którym mowa w art. 22 ust. 2.
 
 **Art. 3.** Ustawy nie stosuje się do:
 
 - **1)** imprez turystycznych oraz powiązanych usług turystycznych, które są oferowane oraz których zamawianie i realizowanie jest ułatwiane okazjonalnie, na zasadach niezarobkowych i wyłącznie ograniczonej grupie podróżnych;
-- **2)** imprez turystycznych i powiązanych usług turystycznych nabywanych na podstawie umowy generalnej o organizowanie podróży służbowych zawieranej między przedsiębiorcą turystycznym a przedsiębiorcą w rozumieniu art. 43 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2023 r. poz. 1610, 1615, 1890 i 1933) albo podmiotem prowadzącym działalność odpłatną;
+- **2)** imprez turystycznych i powiązanych usług turystycznych nabywanych na podstawie umowy generalnej o organizowanie podróży służbowych zawieranej między przedsiębiorcą turystycznym a przedsiębiorcą w rozumieniu art. 43 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795) albo podmiotem prowadzącym działalność odpłatną;
 - **3)** imprez turystycznych oraz powiązanych usług turystycznych trwających krócej niż 24 godziny, chyba że obejmują nocleg.
 
 **Art. 4.** Ilekroć w ustawie jest mowa o:
@@ -65,7 +65,7 @@ source: pdf
 - **10)** trwałym nośniku – należy przez to rozumieć materiał lub narzędzie umożliwiające podróżnemu lub przedsiębiorcy turystycznemu przechowywanie informacji kierowanych osobiście do niego, w sposób umożliwiający dostęp do informacji w przyszłości przez czas odpowiedni do celów, jakim te informacje służą, i które pozwalają na odtworzenie przechowywanych informacji w niezmienionej postaci;
 - **11)** punkcie sprzedaży – należy przez to rozumieć ruchome lub stałe miejsce prowadzenia sprzedaży imprez turystycznych lub powiązanych usług turystycznych, jak również strony internetowe sprzedaży lub podobne punkty sprzedaży online, z uwzględnieniem przypadków, gdy internetowe strony sprzedaży lub punkty sprzedaży online przedstawiane są podróżnym jako jeden punkt obsługi, w tym usługa dostępna telefonicznie;
 - **12)** powrocie do kraju – należy przez to rozumieć powrót podróżnego do miejsca rozpoczęcia podróży lub do innego miejsca uzgodnionego przez strony umowy;
-- **13)** turystycznym rachunku powierniczym – należy przez to rozumieć rachunek powierniczy w rozumieniu przepisów ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2022 r. poz. 2324, z późn. zm. ) należący do organizatora turystyki lub przedsiębiorcy ułatwiającego nabywanie powiązanych usług turystycznych, służący gromadzeniu środków pieniężnych wpłacanych przez podróżnych;
+- **13)** turystycznym rachunku powierniczym – należy przez to rozumieć rachunek powierniczy w rozumieniu przepisów ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, 176, 331, 340, 644 i 846) należący do organizatora turystyki lub przedsiębiorcy ułatwiającego nabywanie powiązanych usług turystycznych, służący gromadzeniu środków pieniężnych wpłacanych przez podróżnych;
 - **14)** zabezpieczeniu finansowym – należy przez to rozumieć gwarancję bankową, gwarancję ubezpieczeniową, umowę ubezpieczenia na rzecz podróżnych lub umowę o turystyczny rachunek powierniczy, o których mowa w art. 7 ust. 2 pkt 1–3;
 - **15)** nieuniknionych i nadzwyczajnych okolicznościach – należy przez to rozumieć sytuację pozostającą poza kontrolą strony powołującej się na taką sytuację, której skutków nie można było uniknąć, nawet gdyby podjęto wszelkie rozsądne działania;
 - **16)** niezgodności – należy przez to rozumieć niewykonanie lub nienależyte wykonanie usług turystycznych objętych imprezą turystyczną.
@@ -82,9 +82,9 @@ source: pdf
     - **d)** łączone po zawarciu umowy, na podstawie której podróżny został uprawniony do dokonania wyboru spośród różnych rodzajów usług turystycznych, lub
     - **e)** nabywane od odrębnych przedsiębiorców turystycznych za pośrednictwem powiązanych procesów rezerwacji online, podczas których przedsiębiorca turystyczny, z którym zawarta została pierwsza umowa, przekazuje innemu przedsiębiorcy turystycznemu lub przedsiębiorcom turystycznym: imię i nazwisko podróżnego, adres poczty elektronicznej oraz szczegóły płatności, a umowa z tym innym przedsiębiorcą turystycznym lub przedsiębiorcami turystycznymi zostanie zawarta najpóźniej 24 godziny po potwierdzeniu rezerwacji pierwszej usługi turystycznej.
 
-2. Do utworzenia imprezy turystycznej nie dochodzi, mimo spełnienia przesłanek, o których mowa w ust. 1, w przypadku połączenia nie więcej niż jednego rodzaju usługi turystycznej, o której mowa w art. 4 pkt 1 lit. a, b albo c, z jedną lub kilkoma usługami turystycznymi, o których mowa w art. 4 pkt 1 lit. d, które:
+2. Do utworzenia imprezy turystycznej nie dochodzi, mimo spełnienia przesłanek, o których mowa w ust. 1, w przypadku połączenia niewięcej niż jednego rodzaju usługi turystycznej, o której mowa w art. 4 pkt 1 lit. a, b albo c, z jedną lub kilkoma usługami turystycznymi, o których mowa w art. 4 pkt 1 lit. d, które:
 
-- **1)** stanowią mniej niż 25% łącznej wartości połączonych usług turystycznych i nie są reklamowane jako istotny element tego połączenia, ani nie stanowią istotnego elementu z innych przyczyn lub
+- **1)** stanowią mniej niż 25 % łącznej wartości połączonych usług turystycznych i nie są reklamowane jako istotny element tego połączenia, ani nie stanowią istotnego elementu z innych przyczyn lub
 - **2)** zostały wybrane i nabyte po rozpoczęciu realizacji usługi turystycznej, o której mowa w art. 4 pkt 1 lit. a, b albo c.
 
 **Art. 6.**
@@ -94,7 +94,7 @@ source: pdf
 - **1)** przy okazji jednej wizyty lub kontaktu z jego punktem sprzedaży z możliwością dokonania wyboru i zapłaty odrębnie za każdą usługę turystyczną lub
 - **2)** w sposób ukierunkowany od innego przedsiębiorcy turystycznego w zakresie co najmniej jednej dodatkowej usługi turystycznej, jeżeli umowa z tym przedsiębiorcą turystycznym zostanie zawarta najpóźniej 24 godziny po potwierdzeniu rezerwacji pierwszej usługi turystycznej.
 
-2. Do utworzenia powiązanych usług turystycznych nie dochodzi, mimo spełnienia przesłanek, o których mowa w ust. 1, w przypadku połączenia nie więcej niż jednego rodzaju usługi turystycznej, o której mowa w art. 4 pkt 1 lit. a, b albo c, z jedną lub kilkoma usługami turystycznymi, o których mowa w art. 4 pkt 1 lit. d, jeżeli wartość tych usług stanowi mniej niż 25% łącznej wartości połączonych usług turystycznych i nie są one reklamowane jako istotny element tego połączenia, ani nie stanowią istotnego elementu tego połączenia z innych przyczyn.
+2. Do utworzenia powiązanych usług turystycznych nie dochodzi, mimo spełnienia przesłanek, o których mowa w ust. 1, w przypadku połączenia niewięcej niż jednego rodzaju usługi turystycznej, o której mowa w art. 4 pkt 1 lit. a, b albo c, z jedną lub kilkoma usługami turystycznymi, o których mowa w art. 4 pkt 1 lit. d, jeżeli wartość tych usług stanowi mniej niż 25 % łącznej wartości połączonych usług turystycznych i nie są one reklamowane jako istotny element tego połączenia, ani nie stanowią istotnego elementu tego połączenia z innych przyczyn.
 
 #### Rozdział 2 Organizatorzy turystyki, agenci turystyczni oraz przedsiębiorcy ułatwiający nabywanie powiązanych usług turystycznych
 
@@ -107,8 +107,11 @@ source: pdf
     - **b)** zwrot wpłat wniesionych tytułem zapłaty za imprezę turystyczną lub każdą opłaconą usługę przedsiębiorcy ułatwiającemu nabywanie powiązanych usług turystycznych, w przypadku gdy z przyczyn dotyczących organizatora turystyki lub przedsiębiorcy ułatwiającego nabywanie powiązanych usług turystycznych lub osób, które działają w ich imieniu, impreza turystyczna lub którakolwiek opłacona usługa przedsiębiorcy ułatwiającemu nabywanie powiązanych usług turystycznych nie została lub nie zostanie zrealizowana,
     - **c)** zwrot części wpłat wniesionych tytułem zapłaty za imprezę turystyczną odpowiadającą części imprezy turystycznej lub za każdą usługę opłaconą przedsiębiorcy ułatwiającemu nabywanie powiązanych usług turystycznych odpowiadającą części usługi, która nie została lub nie zostanie zrealizowana z przyczyn dotyczących organizatora turystyki lub przedsiębiorcy ułatwiającego nabywanie powiązanych usług turystycznych, lub osób, które działają w ich imieniu;
 
-- **2)** składać marszałkowi województwa oryginały lub poświadczone za zgodność z oryginałem przez adwokata, radcę prawnego lub notariusza kopie posiadanego zabezpieczenia finansowego, nie później niż 14 dni przed upływem terminu obowiązywania umowy lub gwarancji poprzedniej; przedsiębiorcy turystyczni zaprzestający działalności albo zawieszający działalność są zwolnieni z tego obowiązku, jeżeli zawiadomią marszałka województwa o zaprzestaniu albo zawieszeniu działalności organizatora turystyki lub przedsiębiorcy ułatwiającego nabywanie powiązanych usług turystycznych;
-- **3)** prowadzić i aktualizować wykaz umów o udział w imprezie turystycznej oraz umów zawartych przez podróżnego z przedsiębiorcą ułatwiającym nabywanie powiązanych usług turystycznych, zwany dalej „wykazem umów”: a) w systemie teleinformatycznym Ubezpieczeniowego Funduszu Gwarancyjnego, o którym mowa w art. 15ka ust. 2 ustawy z dnia 2 marca 2020 r. o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych (Dz. U. z 2025 r. poz. 764), albo b) poza systemem, o którym mowa w lit. a, pod warunkiem terminowego przekazywania wykazu umów do Ubezpieczeniowego Funduszu Gwarancyjnego;
+- **2)** składać marszałkowi województwa oryginały lub poświadczone za zgodność z oryginałem przez adwokata, radcę prawnego lub notariusza kopie posiadanego zabezpieczenia finansowego, niepóźniej niż 14 dni przed upływem terminu obowiązywania umowy lub gwarancji poprzedniej; przedsiębiorcy turystyczni zaprzestający działalności albo zawieszający działalność są zwolnieni z tego obowiązku, jeżeli zawiadomią marszałka województwa o zaprzestaniu albo zawieszeniu działalności organizatora turystyki lub przedsiębiorcy ułatwiającego nabywanie powiązanych usług turystycznych;
+- **3)** prowadzić i aktualizować wykaz umów o udział w imprezie turystycznej oraz umów zawartych przez podróżnego z przedsiębiorcą ułatwiającym nabywanie powiązanych usług turystycznych, zwany dalej „wykazem umów”:
+    - **a)** w systemie teleinformatycznym Ubezpieczeniowego Funduszu Gwarancyjnego, o którym mowa w art. 15ka ust. 2 ustawy z dnia 2 marca 2020 r. o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych (Dz. U. z 2025 r. poz. 764 i 1806 oraz z 2026 r. poz. 39 i 635), albo
+    - **b)** poza systemem, o którym mowa w lit. a, pod warunkiem terminowego przekazywania wykazu umów do Ubezpieczeniowego Funduszu Gwarancyjnego;
+
 - **4)** składać terminowo do Ubezpieczeniowego Funduszu Gwarancyjnego deklaracje zawierające:
     - **a)** wyliczenie wysokości należnych składek na Turystyczny Fundusz Gwarancyjny,
     - **b)** określenie liczby i rodzaju umów, o których mowa w pkt 3, zawartych w danym miesiącu oraz liczby podróżnych objętych tymi umowami,
@@ -124,7 +127,7 @@ source: pdf
 - **3)** zawarcie umowy o turystyczny rachunek powierniczy zgodnie ze wzorem tej umowy i przyjmowanie wpłat podróżnych wyłącznie na ten rachunek, jeżeli świadczą imprezy turystyczne lub ułatwiają nabywanie powiązanych usług turystycznych świadczonych wyłącznie na terytorium Rzeczypospolitej Polskiej;
 - **4)** dokonywanie terminowych wpłat składek w należnej wysokości na Turystyczny Fundusz Gwarancyjny.
 
-2a. Zabezpieczenie finansowe, o którym mowa w ust. 2 pkt 1, może być zapewnione przez zawarcie więcej niż jednej gwarancji bankowej lub gwarancji ubezpieczeniowej, których jednostkowe sumy gwarancji mogą być niższe niż suma gwarancji ustalona przepisami określającymi minimalną wysokość sumy gwarancji, przy czym łączna suma gwarancji z nich wynikająca musi być nie niższa niż ustalona przepisami określającymi minimalną wysokość sumy gwarancji. Jeden z podmiotów udzielających gwarancji musi być wskazany w treści gwarancji jako podmiot, o którym mowa w art. 16 ust. 2, a udzielone zabezpieczenia finansowe muszą obejmować ten sam okres.
+2a. Zabezpieczenie finansowe, o którym mowa w ust. 2 pkt 1, może być zapewnione przez zawarcie więcej niż jednej gwarancji bankowej lub gwarancji ubezpieczeniowej, których jednostkowe sumy gwarancji mogą być niższe niż suma gwarancji ustalona przepisami określającymi minimalną wysokość sumy gwarancji, przy czym łączna suma gwarancji z nich wynikająca musi być nieniższa niż ustalona przepisami określającymi minimalną wysokość sumy gwarancji. Jeden z podmiotów udzielających gwarancji musi być wskazany w treści gwarancji jako podmiot, o którym mowa w art. 16 ust. 2, a udzielone zabezpieczenia finansowe muszą obejmować ten sam okres.
 
 2b. Organizator turystyki lub przedsiębiorca ułatwiający nabywanie powiązanych usług turystycznych, wykonując obowiązek, o którym mowa w ust. 2 pkt 1, w tym w sposób, o którym mowa w ust. 2a, jest obowiązany udzielać podróżnym informacji o wszystkich obowiązujących w chwili zawierania umowy gwarancjach, uwzględniając w szczególności informacje o sposobie dochodzenia roszczeń z tych gwarancji w przypadkach, o których mowa w ust. 1 pkt 1, oraz o podmiocie, do którego należy kierować roszczenia.
 
@@ -158,18 +161,27 @@ source: pdf
 - **2)** termin zawarcia umowy;
 - **3)** termin imprezy turystycznej lub wykonania usługi w ramach powiązanych usług turystycznych;
 - **4)** liczbę podróżnych objętych umową;
+- **5)** łączną cenę usług objętych umową albo poszczególne kwoty, które składają się na łączną cenę, w przypadku gdy te kwoty są podane w różnych walutach;
 - **6)** kraj i miejscowość albo kraj i trasę wykonania umowy oraz zakres terytorialny wykonywanej działalności objętej wpisem do rejestru;
-- **7)** rodzaj środka transportu, <w szczególności wskazanie transportu lotniczego w ramach przewozu czarterowego,> jeśli przewóz jest objęty umową;
+- **7)** rodzaj środka transportu, w szczególności wskazanie transportu lotniczego w ramach przewozu czarterowego, jeśli przewóz jest objęty umową;
 - **7a)** kody lotnisk Organizacji Międzynarodowego Lotnictwa Cywilnego (ICAO), jeżeli impreza turystyczna lub wykonywana usługa w ramach powiązanych usług turystycznych zawiera przelot;
 - **8)** terminy i wysokość faktycznie dokonanych przedpłat;
 - **9)** termin i wysokość zwrotu wpłat podróżnemu, jeśli zwrot został dokonany;
-- **10)** wskazanie, czy przed realizacją imprezy turystycznej lub powiązanej usługi turystycznej są przyjmowane przedpłaty. [2. Marszałek województwa i minister właściwy do spraw turystyki, w trybie kontroli, mają prawo dostępu do danych zawartych w wykazie umów.] <2. Marszałek województwa i minister właściwy do spraw turystyki, w trybie kontroli organizatora turystyki lub przedsiębiorcy ułatwiającego nabywanie powiązanych usług turystycznych, mają prawo dostępu do danych zawartych w wykazie umów.> <2a. Organizatorzy turystyki oraz przedsiębiorcy ułatwiający nabywanie powiązanych usług turystycznych prowadzący wykaz umów poza systemem, o którym mowa w art. 7 ust. 1 pkt 3 lit. a, przekazują za pośrednictwem tego systemu wykaz umów w terminie do 14. dnia każdego miesiąca za poprzedni miesiąc kalendarzowy, według stanu aktualnego na dzień przekazania.
+- **10)** wskazanie, czy przed realizacją imprezy turystycznej lub powiązanej usługi turystycznej są przyjmowane przedpłaty.
 
-2b. Organizatorzy turystyki oraz przedsiębiorcy ułatwiający nabywanie powiązanych usług turystycznych niezwłocznie aktualizują dane, o których mowa w ust. 1, wprowadzone do systemu, o którym mowa w art. 7 ust. 1 pkt 3 lit. a, nie później niż w terminie 14 dni od dnia dokonania ich zmiany.
+2. Marszałek województwa i minister właściwy do spraw turystyki, w trybie kontroli organizatora turystyki lub przedsiębiorcy ułatwiającego nabywanie powiązanych usług turystycznych, mają prawo dostępu do danych zawartych w wykazie umów.
 
-2c. W przypadku niewykonania lub nienależytego wykonywania obowiązków, o których mowa w art. 7 ust. 1 pkt 3 oraz art. 9 ust. 2a i 2b, Ubezpieczeniowy Fundusz Gwarancyjny wzywa organizatora turystyki lub przedsiębiorcę ułatwiającego nabywanie powiązanych usług turystycznych za pośrednictwem systemu, o którym mowa w art. 7 ust. 1 pkt 3 lit. a, do wykonania tych obowiązków, w terminie nie dłuższym niż 14 dni od dnia wprowadzenia wezwania do tego systemu. Wezwanie jest wysyłane do wiadomości właściwego marszałka województwa.
+2a. Organizatorzy turystyki oraz przedsiębiorcy ułatwiający nabywanie powiązanych usług turystycznych prowadzący wykaz umów poza systemem, o którym mowa w art. 7 ust. 1 pkt 3 lit. a, przekazują za pośrednictwem tego systemu wykaz umów w terminie do 14. dnia każdego miesiąca za poprzedni miesiąc kalendarzowy, według stanu aktualnego na dzień przekazania.
 
-2d. W przypadku niedochowania terminu określonego w wezwaniu, o którym mowa w ust. 2c, Ubezpieczeniowy Fundusz Gwarancyjny występuje do właściwego marszałka województwa z wnioskiem o wydanie decyzji administracyjnej, o której mowa w art. 30 ust. 7 pkt 2. Ubezpieczeniowy Fundusz Gwarancyjny jest uprawniony do przetwarzania danych zawartych w wykazie umów, w zakresie niezbędnym do zapewnienia prawidłowego funkcjonowania Turystycznego Funduszu Gwarancyjnego oraz Turystycznego Funduszu Pomocowego, o którym mowa w art. 15kc ust. 1 ustawy z dnia 2 marca 2020 r. o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych (Dz. U. z 2023 r. poz. 1327, 1429, 1723, 1860 i 2029).] <3. Ubezpieczeniowy Fundusz Gwarancyjny jest uprawniony do przetwarzania danych zawartych w wykazie umów, w zakresie niezbędnym do zapewnienia prawidłowego funkcjonowania Turystycznego Funduszu Gwarancyjnego oraz Turystycznego Funduszu Pomocowego, o którym mowa w art. 15kc ust. 1 ustawy z dnia 2 marca 2020 r. o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych.> <4. Ubezpieczeniowy Fundusz Gwarancyjny udostępnia dane, o których mowa w ust. 1 pkt 1–4 i 6–7a, zawarte w wykazie umów, marszałkowi województwa i ministrowi właściwemu do spraw turystyki w celu realizacji zadań przez te podmioty.
+2b. Organizatorzy turystyki oraz przedsiębiorcy ułatwiający nabywanie powiązanych usług turystycznych niezwłocznie aktualizują dane, o których mowa w ust. 1, wprowadzone do systemu, o którym mowa w art. 7 ust. 1 pkt 3 lit. a, niepóźniej niż w terminie 14 dni od dnia dokonania ich zmiany.
+
+2c. W przypadku niewykonania lub nienależytego wykonywania obowiązków, o których mowa w art. 7 ust. 1 pkt 3 oraz art. 9 ust. 2a i 2b, Ubezpieczeniowy Fundusz Gwarancyjny wzywa organizatora turystyki lub przedsiębiorcę ułatwiającego nabywanie powiązanych usług turystycznych za pośrednictwem systemu, o którym mowa w art. 7 ust. 1 pkt 3 lit. a, do wykonania tych obowiązków, w terminie niedłuższym niż 14 dni od dnia wprowadzenia wezwania do tego systemu. Wezwanie jest wysyłane do wiadomości właściwego marszałka województwa.
+
+2d. W przypadku niedochowania terminu określonego w wezwaniu, o którym mowa w ust. 2c, Ubezpieczeniowy Fundusz Gwarancyjny występuje do właściwego marszałka województwa z wnioskiem o wydanie decyzji administracyjnej, o której mowa w art. 30 ust. 7 pkt 2.
+
+3. Ubezpieczeniowy Fundusz Gwarancyjny jest uprawniony do przetwarzania danych zawartych w wykazie umów, w zakresie niezbędnym do zapewnienia prawidłowego funkcjonowania Turystycznego Funduszu Gwarancyjnego oraz Turystycznego Funduszu Pomocowego, o którym mowa w art. 15kc ust. 1 ustawy z dnia 2 marca 2020 r. o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych.
+
+4. Ubezpieczeniowy Fundusz Gwarancyjny udostępnia dane, o których mowa w ust. 1 pkt 1–4 i 6–7a, zawarte w wykazie umów, marszałkowi województwa i ministrowi właściwemu do spraw turystyki w celu realizacji zadań przez te podmioty.
 
 5. Ubezpieczeniowy Fundusz Gwarancyjny podaje do powszechnej wiadomości zbiorcze dane, o których mowa w ust. 1 pkt 1–4 i 6–7a, zawarte w wykazie umów, bez wskazywania danych identyfikujących przedsiębiorców turystycznych.
 
@@ -229,11 +241,11 @@ source: pdf
 
 **Art. 15.**
 
-1. Podmiot udzielający zabezpieczeń finansowych, o których mowa w art. 7 ust. 2 pkt 1 i 2, po otrzymaniu każdorazowej dyspozycji marszałka województwa lub wskazanej przez niego jednostki, o której mowa w art. 14 ust. 1, bezwarunkowo, niezwłocznie, nie później jednak niż w terminie 3 dni roboczych od dnia otrzymania dyspozycji, przekazuje wnioskowaną zaliczkę na pokrycie kosztów kontynuacji imprezy turystycznej lub kosztów powrotu podróżnych do kraju.
+1. Podmiot udzielający zabezpieczeń finansowych, o których mowa w art. 7 ust. 2 pkt 1 i 2, po otrzymaniu każdorazowej dyspozycji marszałka województwa lub wskazanej przez niego jednostki, o której mowa w art. 14 ust. 1, bezwarunkowo, niezwłocznie, niepóźniej jednak niż w terminie 3 dni roboczych od dnia otrzymania dyspozycji, przekazuje wnioskowaną zaliczkę na pokrycie kosztów kontynuacji imprezy turystycznej lub kosztów powrotu podróżnych do kraju.
 
 2. Marszałek województwa przedstawia podmiotowi udzielającemu zabezpieczeń finansowych, o których mowa w art. 7 ust. 2 pkt 1 i 2, pisemne rozliczenie otrzymanej zaliczki na pokrycie kosztów kontynuacji imprezy turystycznej lub kosztów powrotu podróżnych do kraju, w terminie 60 dni od dnia otrzymania wypłaty, pod rygorem obowiązku zwrotu tej zaliczki.
 
-3. W przypadku, o którym mowa w art. 7 ust. 2a, marszałek województwa lub upoważniona przez niego jednostka, o której mowa w art. 14 ust. 1, kieruje wydawaną dyspozycję do podmiotu, o którym mowa w art. 16 ust. 2, informując o tym podmioty, które udzieliły pozostałych gwarancji ubezpieczeniowych albo gwarancji bankowych. Przepis art. 19 ust. 3 stosuje się odpowiednio, z tym że przekazanie środków przez podmioty, które udzieliły pozostałych gwarancji ubezpieczeniowych albo gwarancji bankowych następuje w terminie nie dłuższym niż 2 dni robocze od dnia doręczenia wezwania.
+3. W przypadku, o którym mowa w art. 7 ust. 2a, marszałek województwa lub upoważniona przez niego jednostka, o której mowa w art. 14 ust. 1, kieruje wydawaną dyspozycję do podmiotu, o którym mowa w art. 16 ust. 2, informując o tym podmioty, które udzieliły pozostałych gwarancji ubezpieczeniowych albo gwarancji bankowych. Przepis art. 19 ust. 3 stosuje się odpowiednio, z tym że przekazanie środków przez podmioty, które udzieliły pozostałych gwarancji ubezpieczeniowych albo gwarancji bankowych następuje w terminie niedłuższym niż 2 dni robocze od dnia doręczenia wezwania.
 
 **Art. 16.**
 
@@ -259,7 +271,7 @@ source: pdf
 
 **Art. 18.**
 
-1. Podmiot udzielający zabezpieczeń finansowych, o których mowa w art. 7 ust. 2 pkt 1 i 2, niezwłocznie, nie później niż w terminie 30 dni od dnia otrzymania zgłoszenia podróżnego, dokonuje jego weryfikacji pod względem zgodności z wymaganiami określonymi w art. 17 oraz ze stanem faktycznym i przekazuje podróżnemu informację o szczegółowych wyliczeniach kwoty należnej podróżnemu albo informację o nieuwzględnieniu danego zgłoszenia w całości lub w części wraz ze wskazaniem przyczyny. W przypadku konieczności przeprowadzenia dodatkowego postępowania wyjaśniającego termin udzielenia odpowiedzi ulega przedłużeniu, nie dłużej jednak niż do 90 dni od dnia otrzymania zgłoszenia.
+1. Podmiot udzielający zabezpieczeń finansowych, o których mowa w art. 7 ust. 2 pkt 1 i 2, niezwłocznie, niepóźniej niż w terminie 30 dni od dnia otrzymania zgłoszenia podróżnego, dokonuje jego weryfikacji pod względem zgodności z wymaganiami określonymi w art. 17 oraz ze stanem faktycznym i przekazuje podróżnemu informację o szczegółowych wyliczeniach kwoty należnej podróżnemu albo informację o nieuwzględnieniu danego zgłoszenia w całości lub w części wraz ze wskazaniem przyczyny. W przypadku konieczności przeprowadzenia dodatkowego postępowania wyjaśniającego termin udzielenia odpowiedzi ulega przedłużeniu, niedłużej jednak niż do 90 dni od dnia otrzymania zgłoszenia.
 
 2. W przypadku, o którym mowa w art. 7 ust. 2a, właściwy do dokonywania weryfikacji zgłoszenia podróżnego oraz przekazania mu informacji, o której mowa w ust. 1, jest podmiot, o którym mowa w art. 16 ust. 2.
 
@@ -267,11 +279,11 @@ source: pdf
 
 **Art. 19.**
 
-1. W terminie nie dłuższym niż 30 dni od dnia doręczenia informacji o szczegółowym wyliczeniu kwot należnych podróżnym podmiot udzielający zabezpieczeń finansowych, o których mowa w art. 7 ust. 2 pkt 1 i 2, dokonuje wypłat tych kwot bezpośrednio podróżnym.
+1. W terminie niedłuższym niż 30 dni od dnia doręczenia informacji o szczegółowym wyliczeniu kwot należnych podróżnym podmiot udzielający zabezpieczeń finansowych, o których mowa w art. 7 ust. 2 pkt 1 i 2, dokonuje wypłat tych kwot bezpośrednio podróżnym.
 
-2. W przypadku, o którym mowa w art. 7 ust. 2a, podmiot, o którym mowa w art. 16 ust. 2, w terminie nie dłuższym niż 30 dni od dnia doręczenia informacji o szczegółowym wyliczeniu kwot należnych podróżnym, dokonuje wypłat tych kwot bezpośrednio podróżnym, zgodnie z wyliczeniem, o którym mowa w art. 18 ust. 3.
+2. W przypadku, o którym mowa w art. 7 ust. 2a, podmiot, o którym mowa w art. 16 ust. 2, w terminie niedłuższym niż 30 dni od dnia doręczenia informacji o szczegółowym wyliczeniu kwot należnych podróżnym, dokonuje wypłat tych kwot bezpośrednio podróżnym, zgodnie z wyliczeniem, o którym mowa w art. 18 ust. 3.
 
-3. Podmiot, o którym mowa w art. 16 ust. 2, występuje do pozostałych podmiotów udzielających zabezpieczenia finansowego na ten sam okres o przekazanie środków na poczet realizacji wypłat, o których mowa w ust. 2, proporcjonalnie, zgodnie z wyliczeniem, o którym mowa w art. 18 ust. 3. Pozostałe podmioty udzielające zabezpieczenia finansowego dokonują przekazania środków w terminie nie dłuższym niż 7 dni od dnia doręczenia wezwania.
+3. Podmiot, o którym mowa w art. 16 ust. 2, występuje do pozostałych podmiotów udzielających zabezpieczenia finansowego na ten sam okres o przekazanie środków na poczet realizacji wypłat, o których mowa w ust. 2, proporcjonalnie, zgodnie z wyliczeniem, o którym mowa w art. 18 ust. 3. Pozostałe podmioty udzielające zabezpieczenia finansowego dokonują przekazania środków w terminie niedłuższym niż 7 dni od dnia doręczenia wezwania.
 
 **Art. 20.**
 
@@ -300,7 +312,7 @@ source: pdf
 
 **Art. 22.**
 
-1. Do działalności w zakresie organizowania imprez turystycznych oraz ułatwiania nabywania powiązanych usług turystycznych stosuje się odpowiednio przepisy ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2023 r. poz. 221, 641, 803, 1414 i 2029) dotyczące regulowanej działalności gospodarczej oraz kontroli działalności gospodarczej przedsiębiorcy.
+1. Do działalności w zakresie organizowania imprez turystycznych oraz ułatwiania nabywania powiązanych usług turystycznych stosuje się odpowiednio przepisy ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507) dotyczące regulowanej działalności gospodarczej oraz kontroli działalności gospodarczej przedsiębiorcy.
 
 2. Działalność w zakresie organizowania imprez turystycznych oraz ułatwiania nabywania powiązanych usług turystycznych wymaga uzyskania wpisu do rejestru organizatorów turystyki i przedsiębiorców ułatwiających nabywanie powiązanych usług turystycznych, zwanego dalej „rejestrem”.
 
@@ -310,7 +322,7 @@ source: pdf
 
 **Art. 23.**
 
-1. Organem właściwym do prowadzenia rejestru jest marszałek województwa właściwy ze względu na siedzibę przedsiębiorcy turystycznego lub adres zamieszkania przedsiębiorcy turystycznego będącego osobą fizyczną, a w przypadku przedsiębiorcy zagranicznego, który utworzył na terytorium Rzeczypospolitej Polskiej oddział, zgodnie z przepisami ustawy z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2022 r. poz. 470), organem właściwym do prowadzenia rejestru jest marszałek województwa właściwy ze względu na siedzibę oddziału.
+1. Organem właściwym do prowadzenia rejestru jest marszałek województwa właściwy ze względu na siedzibę przedsiębiorcy turystycznego lub adres zamieszkania przedsiębiorcy turystycznego będącego osobą fizyczną, a w przypadku przedsiębiorcy zagranicznego, który utworzył na terytorium Rzeczypospolitej Polskiej oddział, zgodnie z przepisami ustawy z dnia 6 marca 2018 r. o zasadach uczestnictwa przedsiębiorców zagranicznych i innych osób zagranicznych w obrocie gospodarczym na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2025 r. poz. 89, 619, 621 i 1794 oraz z 2026 r. poz. 507), organem właściwym do prowadzenia rejestru jest marszałek województwa właściwy ze względu na siedzibę oddziału.
 
 2. W przypadku przedsiębiorcy turystycznego nieposiadającego siedziby ani oddziału na terytorium Rzeczypospolitej Polskiej organem właściwym do prowadzenia rejestru jest wybrany przez niego marszałek województwa.
 
@@ -341,7 +353,7 @@ source: pdf
 
 4a. Marszałek województwa jest obowiązany dokonać wpisu przedsiębiorcy turystycznego do rejestru w terminie 7 dni od dnia wpływu do niego wniosku o wpis wraz z dokumentami, o których mowa w ust. 2 lub 4.
 
-4b. Jeżeli marszałek województwa nie dokona wpisu w terminie, o którym mowa w ust. 4a, a od dnia wpływu do niego wniosku upłynęło 14 dni, przedsiębiorca turystyczny może rozpocząć działalność. Nie dotyczy to przypadku, gdy marszałek województwa wezwał przedsiębiorcę turystycznego do uzupełnienia wniosku o wpis nie później niż przed upływem 7 dni od dnia jego otrzymania. W takiej sytuacji termin, o którym mowa w zdaniu pierwszym, biegnie odpowiednio od dnia wpływu uzupełnienia wniosku o wpis.
+4b. Jeżeli marszałek województwa nie dokona wpisu w terminie, o którym mowa w ust. 4a, a od dnia wpływu do niego wniosku upłynęło 14 dni, przedsiębiorca turystyczny może rozpocząć działalność. Nie dotyczy to przypadku, gdy marszałek województwa wezwał przedsiębiorcę turystycznego do uzupełnienia wniosku o wpis niepóźniej niż przed upływem 7 dni od dnia jego otrzymania. W takiej sytuacji termin, o którym mowa w zdaniu pierwszym, biegnie odpowiednio od dnia wpływu uzupełnienia wniosku o wpis.
 
 4c. Marszałek województwa prostuje z urzędu wpis do rejestru zawierający niedokładności, błędy pisarskie lub inne oczywiste omyłki.
 
@@ -365,7 +377,7 @@ source: pdf
 - **1)** adres strony internetowej, na której zamieszczane są aktualne informacje o przedsiębiorcach turystycznych wpisanych do Ewidencji;
 - **2)** identyfikator pozwalający na potwierdzenie faktu sporządzenia tego wydruku przy użyciu funkcjonalności udostępnionej w systemie teleinformatycznym obsługującym Ewidencję oraz prawdziwości danych zawartych w tym wydruku w czasie jego sporządzenia.
 
-11. Do zadań wykonywanych przez marszałka województwa związanych z prowadzeniem rejestru stosuje się odpowiednio przepisy ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców oraz ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy (Dz. U. z 2022 r. poz. 541), dotyczące prowadzenia rejestru działalności regulowanej.
+11. Do zadań wykonywanych przez marszałka województwa związanych z prowadzeniem rejestru stosuje się odpowiednio przepisy ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców oraz ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy (Dz. U. z 2026 r. poz. 30, 507 i 734), dotyczące prowadzenia rejestru działalności regulowanej.
 
 **Art. 25.**
 
@@ -373,7 +385,7 @@ source: pdf
 
 2. W przypadku wątpliwości co do zabezpieczenia na wypadek niewypłacalności danego przedsiębiorcy turystycznego minister właściwy do spraw turystyki samodzielnie lub na prośbę marszałka województwa, przez centralny punkt kontaktowy, o którym mowa w ust. 1, zwraca się o wyjaśnienie do państwa, w którym dany przedsiębiorca turystyczny posiada siedzibę.
 
-3. Minister właściwy do spraw turystyki niezwłocznie udziela odpowiedzi na zapytania państw, o których mowa w ust. 1, o zabezpieczenia na wypadek niewypłacalności danego przedsiębiorcy turystycznego przez centralny punkt kontaktowy. Pierwszej odpowiedzi należy udzielić nie później niż w terminie 15 dni roboczych od dnia otrzymania zapytania.
+3. Minister właściwy do spraw turystyki niezwłocznie udziela odpowiedzi na zapytania państw, o których mowa w ust. 1, o zabezpieczenia na wypadek niewypłacalności danego przedsiębiorcy turystycznego przez centralny punkt kontaktowy. Pierwszej odpowiedzi należy udzielić niepóźniej niż w terminie 15 dni roboczych od dnia otrzymania zapytania.
 
 4. Minister właściwy do spraw turystyki przez centralny punkt kontaktowy, o którym mowa w ust. 1, udostępnia wszelkie niezbędne informacje na temat wymogów dotyczących ochrony na wypadek niewypłacalności organizatorów turystyki i przedsiębiorców ułatwiających nabywanie powiązanych usług turystycznych oraz podmiotów zapewniających ochronę na wypadek ich niewypłacalności, a także udziela dostępu do Ewidencji.
 
@@ -400,7 +412,7 @@ source: pdf
 
 4. Rozwiązania, o których mowa w ust. 3 pkt 1, nie mogą wykraczać poza zakres minimalnych wymagań dla systemów teleinformatycznych.
 
-5. Ubezpieczeniowy Fundusz Gwarancyjny może nie udostępniać testów akceptacyjnych, jeżeli w oprogramowaniu interfejsowym mają być stosowane wyłącznie formaty danych oraz protokoły komunikacyjne i szyfrujące, o których mowa w przepisach wykonawczych wydanych na podstawie art. 18 pkt 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2023 r. poz. 57, 1123, 1234 i 1703).
+5. Ubezpieczeniowy Fundusz Gwarancyjny może nie udostępniać testów akceptacyjnych, jeżeli w oprogramowaniu interfejsowym mają być stosowane wyłącznie formaty danych oraz protokoły komunikacyjne i szyfrujące, o których mowa w przepisach wykonawczych wydanych na podstawie art. 18 pkt 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703 oraz z 2026 r. poz. 160).
 
 6. Na podstawie informacji o dokonanych wpisach do rejestru przekazywanych w postaci elektronicznej przez marszałków województw minister właściwy do spraw turystyki na stronie internetowej obsługującego go urzędu udostępnia Ewidencję, którą prowadzi Ubezpieczeniowy Fundusz Gwarancyjny.
 
@@ -489,8 +501,8 @@ source: pdf
 
 7. Marszałek województwa wydaje decyzje administracyjne o:
 
-- **1)** wykreśleniu przedsiębiorcy turystycznego z rejestru i o zakazie wykonywania działalności objętej wpisem do rejestru przez okres 3 lat – w przypadku gdy: 24 ust. 2, niezgodne ze stanem faktycznym, lub
-    - **a)** przedsiębiorca turystyczny złożył oświadczenie, o którym mowa w art.
+- **1)** wykreśleniu przedsiębiorcy turystycznego z rejestru i o zakazie wykonywania działalności objętej wpisem do rejestru przez okres 3 lat – w przypadku gdy:
+    - **a)** przedsiębiorca turystyczny złożył oświadczenie, o którym mowa w art. 24 ust. 2, niezgodne ze stanem faktycznym, lub
     - **b)** przedsiębiorca turystyczny nie usunął naruszeń warunków wymaganych do wykonywania działalności organizatora turystyki lub przedsiębiorcy ułatwiającego nabywanie powiązanych usług turystycznych w wyznaczonym przez marszałka województwa terminie, lub
     - **c)** stwierdzi rażące naruszenie przez przedsiębiorcę turystycznego warunków wykonywania działalności organizatora turystyki lub przedsiębiorcy ułatwiającego nabywanie powiązanych usług turystycznych, o których mowa w art. 31;
 
@@ -500,7 +512,7 @@ source: pdf
 - **5)** wykreśleniu przedsiębiorcy turystycznego z rejestru w przypadku, o którym mowa w art. 26 ust. 3, z urzędu;
 - **6)** wykreśleniu przedsiębiorcy turystycznego z rejestru po uzyskaniu informacji z Centralnej Ewidencji i Informacji o Działalności Gospodarczej albo Krajowego Rejestru Sądowego o wykreśleniu przedsiębiorcy turystycznego z urzędu;
 - **7)** wykreśleniu z rejestru przedsiębiorcy turystycznego posiadającego siedzibę w państwie, o którym mowa w art. 8 ust. 2;
-- **8)** umorzeniu postępowania w sprawie wykreślenia przedsiębiorcy turystycznego z rejestru na podstawie art. 105 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2023 r. poz. 775 i 803).
+- **8)** umorzeniu postępowania w sprawie wykreślenia przedsiębiorcy turystycznego z rejestru na podstawie art. 105 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).
 
 8. Decyzje administracyjne, o których mowa w ust. 7 pkt 1, 2 i 4, podlegają natychmiastowemu wykonaniu.
 
@@ -538,7 +550,7 @@ source: pdf
 
 **Art. 33.**
 
-1. Turystyczny Fundusz Gwarancyjny, zwany dalej „Funduszem”, stanowi wyodrębniony rachunek w Ubezpieczeniowym Funduszu Gwarancyjnym, o którym mowa w rozdziale 7 ustawy z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (Dz. U. z 2022 r. poz. 2277 i 2640 oraz z 2023 r. poz. 1123, 1394 i 1723).
+1. Turystyczny Fundusz Gwarancyjny, zwany dalej „Funduszem”, stanowi wyodrębniony rachunek w Ubezpieczeniowym Funduszu Gwarancyjnym, o którym mowa w rozdziale 7 ustawy z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (Dz. U. z 2026 r. poz. 783).
 
 2. Ubezpieczeniowy Fundusz Gwarancyjny zapewnia obsługę Funduszu.
 
@@ -556,11 +568,11 @@ source: pdf
 
 3. Lokaty środków Funduszu są dokonywane z zachowaniem jak najwyższego stopnia bezpieczeństwa, jakości i rentowności środków Funduszu, przy jednoczesnym zachowaniu ich płynności.
 
-4. W przypadku niedoboru środków w Funduszu niezbędnych do jego właściwego funkcjonowania, w tym realizacji zadań, o których mowa w art. 20 ust. 3 i art. 21, Ubezpieczeniowy Fundusz Gwarancyjny może udzielić Funduszowi zwrotnego finansowania na warunkach odpowiadających stopie oprocentowania lokat uzyskiwanych przez Ubezpieczeniowy Fundusz Gwarancyjny w danym okresie, przy uwzględnieniu bezpieczeństwa i płynności środków Ubezpieczeniowego Funduszu Gwarancyjnego. Wysokość zwrotnego finansowania udzielonego przez Ubezpieczeniowy Fundusz Gwarancyjny na rzecz Funduszu nie może przekroczyć wysokości 5% wartości lokat funduszu statutowego Ubezpieczeniowego Funduszu Gwarancyjnego w okresie finansowania do jednego roku.
+4. W przypadku niedoboru środków w Funduszu niezbędnych do jego właściwego funkcjonowania, w tym realizacji zadań, o których mowa w art. 20 ust. 3 i art. 21, Ubezpieczeniowy Fundusz Gwarancyjny może udzielić Funduszowi zwrotnego finansowania na warunkach odpowiadających stopie oprocentowania lokat uzyskiwanych przez Ubezpieczeniowy Fundusz Gwarancyjny w danym okresie, przy uwzględnieniu bezpieczeństwa i płynności środków Ubezpieczeniowego Funduszu Gwarancyjnego. Wysokość zwrotnego finansowania udzielonego przez Ubezpieczeniowy Fundusz Gwarancyjny na rzecz Funduszu nie może przekroczyć wysokości 5 % wartości lokat funduszu statutowego Ubezpieczeniowego Funduszu Gwarancyjnego w okresie finansowania do jednego roku.
 
 4a. Jeżeli wysokość zwrotnego finansowania udzielonego przez Ubezpieczeniowy Fundusz Gwarancyjny na rzecz Funduszu, nie wystarcza w całości na pokrycie kosztów niezbędnych do właściwego funkcjonowania Funduszu, w tym realizacji zadań, o których mowa w art. 20 ust. 3 i art. 21, Bank Gospodarstwa Krajowego może udzielić Ubezpieczeniowemu Funduszowi Gwarancyjnemu kredytu na indywidualnie ustalonych warunkach, maksymalnie do wysokości środków zgromadzonych na wyodrębnionym rachunku, o którym mowa w ust. 1, na dzień wejścia w życie ustawy z dnia 2 marca 2020 r. o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych.
 
-4b. Udzielenie kredytu, o którym mowa w ust. 4a, możliwe jest jedynie w okresie obowiązywania ustawy z dnia 2 marca 2020 r. o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych, przy czym okres spłaty zobowiązania Ubezpieczeniowego Funduszu Gwarancyjnego będzie nie dłuższy niż 10 lat.
+4b. Udzielenie kredytu, o którym mowa w ust. 4a, możliwe jest jedynie w okresie obowiązywania ustawy z dnia 2 marca 2020 r. o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych, przy czym okres spłaty zobowiązania Ubezpieczeniowego Funduszu Gwarancyjnego będzie niedłuższy niż 10 lat.
 
 5. Ubezpieczeniowemu Funduszowi Gwarancyjnemu przysługuje prawo dochodzenia od przedsiębiorcy turystycznego zwrotu wypłaconych kwot, o których mowa w art. 20 ust. 3 i art. 21, w przypadku gdy po:
 
@@ -581,7 +593,7 @@ source: pdf
 
 **Art. 36.**
 
-1. Składka na Fundusz jest naliczana w wysokości nie wyższej niż 30 zł od każdego podróżnego z tytułu zawartej umowy o udział w imprezie turystycznej lub z tytułu każdej usługi wykonywanej przez przedsiębiorcę ułatwiającego nabywanie powiązanych usług turystycznych i opłaconej przez podróżnego.
+1. Składka na Fundusz jest naliczana w wysokości niewyższej niż 30 zł od każdego podróżnego z tytułu zawartej umowy o udział w imprezie turystycznej lub z tytułu każdej usługi wykonywanej przez przedsiębiorcę ułatwiającego nabywanie powiązanych usług turystycznych i opłaconej przez podróżnego.
 
 2. Składka jest należna z dniem zawarcia umowy lub z dniem dokonania płatności przez podróżnego na rzecz organizatora turystyki lub przedsiębiorcy ułatwiającego nabywanie powiązanych usług turystycznych, jeżeli jest on wcześniejszy niż dzień zawarcia umowy.
 
@@ -600,8 +612,8 @@ source: pdf
 
 6. Przedsiębiorca turystyczny w przypadku, o którym mowa:
 
-- **1)** w ust. 5 pkt 1, może wystąpić do Ubezpieczeniowego Funduszu Gwarancyjnego o zwrot składek niepodlegających dalszemu zarachowaniu, nie później niż w terminie 14 dni od dnia, w którym decyzja administracyjna właściwego marszałka województwa o wykreśleniu z rejestru w związku z zaprzestaniem wykonywania działalności objętej wpisem do rejestru stała się ostateczna;
-- **2)** w ust. 5 pkt 2 lub 3, może wystąpić do Ubezpieczeniowego Funduszu Gwarancyjnego o zwrot wpłaty, nie później niż w terminie 30 dni od dnia, w którym dokonał wpłaty.
+- **1)** w ust. 5 pkt 1, może wystąpić do Ubezpieczeniowego Funduszu Gwarancyjnego o zwrot składek niepodlegających dalszemu zarachowaniu, niepóźniej niż w terminie 14 dni od dnia, w którym decyzja administracyjna właściwego marszałka województwa o wykreśleniu z rejestru w związku z zaprzestaniem wykonywania działalności objętej wpisem do rejestru stała się ostateczna;
+- **2)** w ust. 5 pkt 2 lub 3, może wystąpić do Ubezpieczeniowego Funduszu Gwarancyjnego o zwrot wpłaty, niepóźniej niż w terminie 30 dni od dnia, w którym dokonał wpłaty.
 
 7. Roszczenia o zwrot wpłat, o których mowa w ust. 5, przedawniają się z upływem 3 lat.
 
@@ -624,7 +636,7 @@ source: pdf
 
 1b. Przedsiębiorca, który złożył marszałkowi województwa oświadczenie o niewypłacalności, o którym mowa w art. 13 ust. 1 pkt 1, nie jest obowiązany do składania deklaracji, o których mowa w art. 7 ust. 1 pkt 4. W takim przypadku obowiązek ten wygasa z początkiem miesiąca następującego po miesiącu, w którym złożono takie oświadczenie.
 
-2. W przypadku niewykonania albo nienależytego wykonania obowiązku terminowego złożenia deklaracji lub opłacania należnych składek Ubezpieczeniowy Fundusz Gwarancyjny wzywa za pośrednictwem systemu teleinformatycznego prowadzonego przez Ubezpieczeniowy Fundusz Gwarancyjny, o którym mowa w art. 15ka ust. 2 ustawy z dnia 2 marca 2020 r. o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych, organizatora turystyki lub przedsiębiorcę ułatwiającego nabywanie powiązanych usług turystycznych do wykonania obowiązków określonych w ust. 1 w terminie nie dłuższym niż 14 dni od dnia wprowadzenia wezwania do systemu teleinformatycznego. Po bezskutecznym upływie wyznaczonego terminu Ubezpieczeniowy Fundusz Gwarancyjny jest uprawniony do dochodzenia należnych składek wraz z odsetkami. Wezwanie jest przekazywane do wiadomości właściwego marszałka województwa.
+2. W przypadku niewykonania albo nienależytego wykonania obowiązku terminowego złożenia deklaracji lub opłacania należnych składek Ubezpieczeniowy Fundusz Gwarancyjny wzywa za pośrednictwem systemu teleinformatycznego prowadzonego przez Ubezpieczeniowy Fundusz Gwarancyjny, o którym mowa w art. 15ka ust. 2 ustawy z dnia 2 marca 2020 r. o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych, organizatora turystyki lub przedsiębiorcę ułatwiającego nabywanie powiązanych usług turystycznych do wykonania obowiązków określonych w ust. 1 w terminie niedłuższym niż 14 dni od dnia wprowadzenia wezwania do systemu teleinformatycznego. Po bezskutecznym upływie wyznaczonego terminu Ubezpieczeniowy Fundusz Gwarancyjny jest uprawniony do dochodzenia należnych składek wraz z odsetkami. Wezwanie jest przekazywane do wiadomości właściwego marszałka województwa.
 
 3. W przypadku niedochowania terminu określonego w wezwaniu, o którym mowa w ust. 2, Ubezpieczeniowy Fundusz Gwarancyjny występuje do właściwego marszałka województwa z wnioskiem o wydanie decyzji administracyjnej, o której mowa w art. 30 ust. 7 pkt 2.
 
@@ -735,13 +747,13 @@ source: pdf
 
 11. Przed rozpoczęciem imprezy turystycznej organizator turystyki dostarcza podróżnemu niezbędne pokwitowania, vouchery i bilety oraz informacje o planowanym czasie wyjazdu i – w stosownych przypadkach – terminie odprawy, a także o planowanych godzinach przystanków pośrednich, połączeń transportowych i przyjazdu.
 
-12. Podróżny, który zawarł umowę poza lokalem przedsiębiorstwa w rozumieniu art. 2 pkt 2 ustawy z dnia 30 maja 2014 r. o prawach konsumenta (Dz. U. z 2020 r. poz. 287, z 2021 r. poz. 2105, z 2022 r. poz. 2337 i 2581 oraz z 2023 r. poz. 1285), otrzymuje kopię lub potwierdzenie zawarcia umowy o udział w imprezie turystycznej w postaci papierowej lub, jeżeli wyrazi na to zgodę, na innym trwałym nośniku.
+12. Podróżny, który zawarł umowę poza lokalem przedsiębiorstwa w rozumieniu art. 2 pkt 2 ustawy z dnia 30 maja 2014 r. o prawach konsumenta (Dz. U. z 2024 r. poz. 1796 oraz z 2025 r. poz. 1172), otrzymuje kopię lub potwierdzenie zawarcia umowy o udział w imprezie turystycznej w postaci papierowej lub, jeżeli wyrazi na to zgodę, na innym trwałym nośniku.
 
 **Art. 43.**
 
 1. Podróżny może bez zgody organizatora turystyki przenieść na osobę spełniającą warunki udziału w imprezie turystycznej wszystkie przysługujące mu z tytułu umowy o udział w imprezie turystycznej uprawnienia, jeżeli jednocześnie osoba ta przejmuje wszystkie wynikające z tej umowy obowiązki.
 
-2. Przeniesienie uprawnień i przejęcie obowiązków, o których mowa w ust. 1, jest skuteczne wobec organizatora turystyki, jeżeli podróżny zawiadomi go o tym na trwałym nośniku w rozsądnym terminie. Zawiadomienie złożone nie później niż 7 dni przed rozpoczęciem imprezy turystycznej uważa się w każdym przypadku za złożone w rozsądnym terminie.
+2. Przeniesienie uprawnień i przejęcie obowiązków, o których mowa w ust. 1, jest skuteczne wobec organizatora turystyki, jeżeli podróżny zawiadomi go o tym na trwałym nośniku w rozsądnym terminie. Zawiadomienie złożone niepóźniej niż 7 dni przed rozpoczęciem imprezy turystycznej uważa się w każdym przypadku za złożone w rozsądnym terminie.
 
 3. Jeżeli przeniesienie uprawnień i przejęcie obowiązków, o których mowa w ust. 1, będzie wiązać się dla organizatora turystyki z dodatkowymi kosztami, żądając ich zapłaty ma on obowiązek wykazać je podróżnemu. Koszty te muszą być zasadne i nie mogą przekraczać rzeczywistych kosztów poniesionych przez organizatora turystyki na skutek przeniesienia umowy o udział w imprezie turystycznej.
 
@@ -779,7 +791,7 @@ source: pdf
 
 - **1)** jest zmuszony zmienić główne właściwości usług turystycznych, o których mowa w art. 40 ust. 1 pkt 1, lub
 - **2)** nie może spełnić specjalnych wymagań, o których mowa w art. 42 ust. 4 pkt 4, lub
-- **3)** proponuje podwyższenie ceny przekraczające 8% całkowitej ceny imprezy turystycznej zgodnie z art. 45 ust. 2 – niezwłocznie powiadamia o tym podróżnego na trwałym nośniku. Organizator turystyki może jednocześnie zaoferować podróżnemu zastępczą imprezę turystyczną, w miarę możliwości o tej samej lub wyższej jakości.
+- **3)** proponuje podwyższenie ceny przekraczające 8 % całkowitej ceny imprezy turystycznej zgodnie z art. 45 ust. 2 – niezwłocznie powiadamia o tym podróżnego na trwałym nośniku. Organizator turystyki może jednocześnie zaoferować podróżnemu zastępczą imprezę turystyczną, w miarę możliwości o tej samej lub wyższej jakości.
 
 3. W powiadomieniu, o którym mowa w ust. 2, organizator turystyki w sposób jasny, zrozumiały i widoczny informuje podróżnego o:
 
@@ -796,7 +808,7 @@ source: pdf
 
 5. Jeżeli zmiany umowy o udział w imprezie turystycznej lub zastępcza impreza turystyczna, o których mowa w ust. 3, prowadzą do obniżenia jakości lub kosztów imprezy turystycznej, podróżny jest uprawniony do odpowiedniego obniżenia ceny.
 
-6. W przypadku gdy umowa o udział w imprezie turystycznej zostanie rozwiązana zgodnie z ust. 3 pkt 3 albo ust. 4 pkt 2, organizator turystyki nie później niż w terminie 14 dni od dnia rozwiązania umowy o udział w imprezie turystycznej zwraca wpłaty dokonane przez podróżnego lub w jego imieniu. Podróżny jest zwolniony od wniesienia opłaty za odstąpienie od umowy o udział w imprezie turystycznej. Przepisy art. 50 ust. 2–8 stosuje się odpowiednio.
+6. W przypadku gdy umowa o udział w imprezie turystycznej zostanie rozwiązana zgodnie z ust. 3 pkt 3 albo ust. 4 pkt 2, organizator turystyki niepóźniej niż w terminie 14 dni od dnia rozwiązania umowy o udział w imprezie turystycznej zwraca wpłaty dokonane przez podróżnego lub w jego imieniu. Podróżny jest zwolniony od wniesienia opłaty za odstąpienie od umowy o udział w imprezie turystycznej. Przepisy art. 50 ust. 2–8 stosuje się odpowiednio.
 
 **Art. 47.**
 
@@ -810,7 +822,7 @@ source: pdf
 
 5. Organizator turystyki może rozwiązać umowę o udział w imprezie turystycznej i dokonać pełnego zwrotu podróżnemu wpłat dokonanych z tytułu imprezy turystycznej, bez dodatkowego odszkodowania lub zadośćuczynienia, jeżeli:
 
-- **1)** liczba osób, które zgłosiły się do udziału w imprezie turystycznej, jest mniejsza niż minimalna liczba osób podana w umowie o udział w imprezie turystycznej, a organizator turystyki powiadomił podróżnego o rozwiązaniu umowy o udział w imprezie turystycznej w terminie określonym w umowie o udział w imprezie turystycznej, lecz nie później niż na:
+- **1)** liczba osób, które zgłosiły się do udziału w imprezie turystycznej, jest mniejsza niż minimalna liczba osób podana w umowie o udział w imprezie turystycznej, a organizator turystyki powiadomił podróżnego o rozwiązaniu umowy o udział w imprezie turystycznej w terminie określonym w umowie o udział w imprezie turystycznej, lecz niepóźniej niż na:
     - **a)** 20 dni przed rozpoczęciem imprezy turystycznej trwającej ponad 6 dni,
     - **b)** 7 dni przed rozpoczęciem imprezy turystycznej trwającej 2–6 dni,
     - **c)** 48 godzin przed rozpoczęciem imprezy turystycznej trwającej krócej niż 2 dni, lub
@@ -820,6 +832,24 @@ source: pdf
 6. Organizator turystyki dokonuje zwrotu poniesionych opłat i wpłat, o których mowa w ust. 4 i 5, w terminie 14 dni od dnia rozwiązania umowy o udział w imprezie turystycznej. Przepis ust. 2 stosuje się odpowiednio.
 
 7. Konsument, który zawarł umowę o udział w imprezie turystycznej poza lokalem przedsiębiorstwa w rozumieniu art. 2 pkt 2 ustawy z dnia 30 maja 2014 r. o prawach konsumenta, może w terminie 14 dni od dnia jej zawarcia odstąpić od niej bez podawania przyczyny i ponoszenia kosztów, chyba że negocjacje ustne, na podstawie których została zawarta umowa, były prowadzone w oparciu o wcześniejsze zamówienie złożone przez konsumenta. Przepisy art. 30, art. 31, art. 32 ust. 1 i 2, art. 35, art. 37 i art. 38 pkt 1 ustawy z dnia 30 maja 2014 r. o prawach konsumenta stosuje się odpowiednio.
+
+**Art. 47a.**
+
+1. W przypadku wydania przez ministra właściwego do spraw turystyki komunikatu, o którym mowa w art. 15kc ust. 14 ustawy z dnia 2 marca 2020 r. o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych (Dz. U. z 2025 r. poz. 764 i 1806 oraz z 2026 r. poz. 39, 635 i 989), jeżeli impreza turystyczna nie zostanie zrealizowana z powodu ogłoszenia albo wystąpienia na terytorium Rzeczypospolitej Polskiej lub w miejscu realizacji imprezy turystycznej nieuniknionych i nadzwyczajnych okoliczności, organizator turystyki może w zamian przyznać podróżnemu, za jego zgodą, voucher turystyczny na poczet przyszłej imprezy turystycznej.
+
+2. W przypadku przyjęcia przez podróżnego vouchera turystycznego, o którym mowa w ust. 1, oświadczenie o odstąpieniu od umowy o udział w imprezie turystycznej, o którym mowa w art. 47 ust. 4, oraz oświadczenie o rozwiązaniu umowy o udział w imprezie turystycznej, o którym mowa w art. 47 ust. 5 pkt 2, są bezskuteczne.
+
+3. Voucher turystyczny, o którym mowa w ust. 1, uprawnia podróżnego do udziału w imprezie turystycznej w terminie roku od dnia, w którym wyraził on zgodę na przyjęcie vouchera turystycznego.
+
+4. Strony umowy o udział w imprezie turystycznej mogą postanowić o przedłużeniu terminu wykorzystania vouchera turystycznego, o którym mowa w ust. 1, na kolejny rok.
+
+5. Wartość vouchera turystycznego, o którym mowa w ust. 1, nie może być niższa niż kwota wpłacona na poczet realizacji umowy o udział w imprezie turystycznej.
+
+6. Przed wykorzystaniem vouchera turystycznego, o którym mowa w ust. 1, strony umowy o udział w imprezie turystycznej zmienią w tej umowie treść uzgodnień, informacje, o których mowa w art. 40 ust. 1, oraz informacje i dane, o których mowa w art. 42 ust. 4, w zakresie imprezy turystycznej, która będzie realizowana z wykorzystaniem tego vouchera turystycznego.
+
+7. Środki odpowiadające wpłatom na poczet realizacji umów o udział w imprezach turystycznych, w stosunku do których zastosowanie znajdzie ust. 1, są objęte zabezpieczeniem finansowym organizatora turystyki, o którym mowa w art. 7 ust. 2, obowiązującym w dniu zawarcia umowy o udział w imprezie turystycznej.
+
+**Art. 47b.** W przypadku niewykorzystania vouchera turystycznego, o którym mowa w art. 47a ust. 1, w terminie, o którym mowa w art. 47a ust. 3 albo ust. 4, kwota wpłacona przez podróżnego na poczet realizacji umowy o udział w imprezie turystycznej podlega zwrotowi w terminie 14 dni.
 
 #### Rozdział 7 Realizacja umowy o udział w imprezie turystycznej
 
@@ -869,7 +899,7 @@ source: pdf
 
 5. Jeżeli przepisy szczególne ograniczają zakres albo warunki, na jakich odszkodowanie lub zadośćuczynienie jest wypłacane przez dostawcę usług turystycznych, które są częścią imprezy turystycznej, takie same ograniczenia stosuje się do organizatora turystyki.
 
-6. W przypadkach innych, niż określone w ust. 5, w umowie o udział w imprezie turystycznej organizator turystyki może ograniczyć odszkodowanie, jakie ma zostać wypłacone przez organizatora, o ile ograniczenie to nie dotyczy szkody na osobie lub szkody spowodowanej umyślnie lub w wyniku niedbalstwa i wynosi nie mniej niż trzykrotność całkowitej ceny imprezy turystycznej.
+6. W przypadkach innych, niż określone w ust. 5, w umowie o udział w imprezie turystycznej organizator turystyki może ograniczyć odszkodowanie, jakie ma zostać wypłacone przez organizatora, o ile ograniczenie to nie dotyczy szkody na osobie lub szkody spowodowanej umyślnie lub w wyniku niedbalstwa i wynosi niemniej niż trzykrotność całkowitej ceny imprezy turystycznej.
 
 7. Obniżka ceny, o której mowa w ust. 1, odszkodowanie lub zadośćuczynienie, o których mowa w ust. 2, podlegają odpowiedniemu obniżeniu w przypadku skorzystania przez podróżnego z obniżenia ceny lub odszkodowania, o których mowa w rozporządzeniu (WE) nr 261/2004 Parlamentu Europejskiego i Rady z dnia 11 lutego 2004 r. ustanawiającym wspólne zasady odszkodowania i pomocy dla pasażerów w przypadku odmowy przyjęcia na pokład albo odwołania lub dużego opóźnienia lotów, uchylającym rozporządzenie (EWG) nr 295/91 (Dz. Urz. UE L 46 z 17.02.2004, str. 1), rozporządzeniu Parlamentu Europejskiego i Rady (UE) 2021/782 z dnia 29 kwietnia 2021 r. dotyczącym praw i obowiązków pasażerów w ruchu kolejowym (Dz. Urz. UE L 172 z 17.05.2021, str. 1), rozporządzeniu Parlamentu Europejskiego i Rady (WE) nr 392/2009 z dnia 23 kwietnia 2009 r. w sprawie odpowiedzialności przewoźników pasażerskich na morskich drogach wodnych z tytułu wypadków (Dz. Urz. UE L 131 z 28.05.2009, str. 24), rozporządzeniu (UE) nr 1177/2010 i rozporządzeniu (UE) nr 181/2011 albo w innych przepisach.
 
@@ -930,9 +960,7 @@ source: pdf
 
 - **1)** zarządu, rady nadzorczej lub komisji rewizyjnej spółki prawa handlowego,
 - **2)** zarządu, rady nadzorczej lub komisji rewizyjnej spółdzielni,
-- **3)** zarządu fundacji lub stowarzyszenia – podlega grzywnie, karze ograniczenia wolności albo pozbawienia wolności do lat
-
-3.
+- **3)** zarządu fundacji lub stowarzyszenia – podlega grzywnie, karze ograniczenia wolności albo pozbawienia wolności do lat 3.
 
 2. Tej samej karze podlega osoba, która prowadzi działalność gospodarczą w zakresie organizowania imprez turystycznych lub ułatwiania nabywania powiązanych usług turystycznych bez wymaganego wpisu albo w przypadku działalności objętej zakazem na własny rachunek lub wspólnie z innymi osobami lub jest przedstawicielem lub pełnomocnikiem w prowadzeniu takiej działalności.
 
@@ -981,114 +1009,9 @@ source: pdf
 
 2. Koszt realizacji zadań, o których mowa w art. 2 ust. 1, w sprawach dotyczących przedsiębiorców ułatwiających nabywanie powiązanych usług turystycznych wynosi 40 zł miesięcznie w przeliczeniu na jednego przedsiębiorcę ułatwiającego nabywanie powiązanych usług turystycznych.
 
-3. W przypadku przekroczenia w pierwszym półroczu danego roku 65% limitu określonego w ust. 1 lub w przypadku zagrożenia przekroczenia przyjętego na dany rok budżetowy limitu wydatków, wysokość tych wydatków w drugim półroczu obniża się do poziomu gwarantującego, że limit ten nie zostanie przekroczony.
+3. W przypadku przekroczenia w pierwszym półroczu danego roku 65 % limitu określonego w ust. 1 lub w przypadku zagrożenia przekroczenia przyjętego na dany rok budżetowy limitu wydatków, wysokość tych wydatków w drugim półroczu obniża się do poziomu gwarantującego, że limit ten nie zostanie przekroczony.
 
 4. Minister właściwy do spraw turystyki monitoruje wykorzystanie limitu wydatków, o którym mowa w ust. 1, oraz wdraża mechanizm korygujący, o którym mowa w ust. 3.
 
 **Art. 76.** Ustawa wchodzi w życie z dniem 1 lipca 2018 r.
-
-## Załączniki do ustawy z dnia 24 listopada 2017 r.
-
-(Dz. U. z 2023 r. poz. 2211) Załącznik nr 1 Zaoferowane Państwu połączenie usług turystycznych stanowi imprezę turystyczną w rozumieniu dyrektywy (UE) 2015/2302.
-W związku z powyższym będą Państwu przysługiwały wszystkie prawa UE mające zastosowanie do imprez turystycznych. Przedsiębiorstwo XY/przedsiębiorstwa XY będzie/będą ponosiło(-ły) pełną odpowiedzialność za należytą realizację całości imprezy turystycznej.
-Ponadto, zgodnie z wymogami prawa, przedsiębiorstwo XY/przedsiębiorstwa XY posiada(-ją) zabezpieczenie w celu zapewnienia zwrotu Państwa wpłat i, jeżeli transport jest elementem imprezy turystycznej, zapewnienia Państwa powrotu do kraju w przypadku, gdyby przedsiębiorstwo XY/przedsiębiorstwa XY stało(-y) się niewypłacalne.
-Więcej informacji dotyczących najważniejszych praw zgodnie z dyrektywą (UE) 2015/2302 [do udostępnienia w postaci hiperłącza].
-Korzystając z hiperłącza, podróżny otrzyma następujące informacje: Najważniejsze prawa zgodnie z dyrektywą (UE) 2015/2302 – Przed zawarciem umowy o udział w imprezie turystycznej podróżni otrzymają wszystkie niezbędne informacje na temat imprezy turystycznej.
-– Zawsze co najmniej jeden przedsiębiorca ponosi odpowiedzialność za należyte wykonanie wszystkich usług turystycznych objętych umową.
-– Podróżni otrzymują awaryjny numer telefonu lub dane punktu kontaktowego, dzięki którym mogą skontaktować się z organizatorem turystyki lub agentem turystycznym.
-– Podróżni mogą przenieść imprezę turystyczną na inną osobę, powiadamiając o tym w rozsądnym terminie, z zastrzeżeniem ewentualnych dodatkowych kosztów.
-– Cena imprezy turystycznej może zostać podwyższona jedynie wtedy, gdy wzrosną określone koszty (na przykład koszty paliwa) i zostało to wyraźnie przewidziane w umowie; w żadnym przypadku podwyżka ceny nie może nastąpić później niż 20 dni przed rozpoczęciem imprezy turystycznej. Jeżeli podwyżka ceny przekracza 8% ceny imprezy turystycznej, podróżny może rozwiązać umowę. Jeśli organizator turystyki zastrzega sobie prawo do podwyższenia ceny, podróżny ma prawo do obniżki ceny, jeżeli obniżyły się odpowiednie koszty.
-– Podróżni mogą rozwiązać umowę bez ponoszenia jakiejkolwiek opłaty za rozwiązanie i uzyskać pełen zwrot wszelkich wpłat, jeżeli jeden z istotnych elementów imprezy turystycznej, inny niż cena, zmieni się w znaczący sposób.
-Jeżeli przedsiębiorca odpowiedzialny za imprezę turystyczną odwoła ją przed rozpoczęciem, podróżni mają prawo do zwrotu wpłat oraz, w stosownych przypadkach, do rekompensaty.
-– W wyjątkowych okolicznościach – na przykład jeżeli w docelowym miejscu podróży występują poważne problemy związane z bezpieczeństwem, które mogą wpłynąć na imprezę turystyczną – podróżni mogą, przed rozpoczęciem imprezy turystycznej, rozwiązać umowę bez ponoszenia jakiejkolwiek opłaty za rozwiązanie.
-– Ponadto podróżni mogą w każdym momencie przed rozpoczęciem imprezy turystycznej rozwiązać umowę za odpowiednią i możliwą do uzasadnienia opłatą.
-– Jeżeli po rozpoczęciu imprezy turystycznej jej znaczące elementy nie mogą zostać zrealizowane zgodnie z umową, będą musiały zostać zaproponowane podróżnemu, bez dodatkowych kosztów, odpowiednie alternatywne usługi.
-W przypadku gdy usługi nie są świadczone zgodnie z umową, co istotnie wpływa na realizację imprezy turystycznej, a organizator turystyki nie zdoła usunąć problemu, podróżni mogą rozwiązać umowę bez opłaty za rozwiązanie.
-– Podróżni są również uprawnieni do otrzymania obniżki ceny lub rekompensaty za szkodę w przypadku niewykonania lub nienależytego wykonania usług turystycznych.
-– Organizator turystyki musi zapewnić pomoc podróżnemu, który znajdzie się w trudnej sytuacji.
-– W przypadku gdy organizator turystyki stanie się niewypłacalny, wpłaty zostaną zwrócone. Jeżeli organizator turystyki stanie się niewypłacalny po rozpoczęciu imprezy turystycznej i jeżeli impreza turystyczna obejmuje transport, zapewniony jest powrót podróżnych do kraju. XY wykupił w YZ [podmiot zapewniający ochronę na wypadek niewypłacalności, np. fundusz gwarancyjny lub zakład ubezpieczeń] zabezpieczenie na wypadek niewypłacalności. Podróżni mogą kontaktować się z tym podmiotem lub, w odpowiednich przypadkach, z właściwym organem (dane kontaktowe, wraz z nazwą, adresem geograficznym, adresem poczty elektronicznej i numerem telefonu), jeżeli z powodu niewypłacalności XY dojdzie do odmowy świadczenia usług.
-Dyrektywa (UE) 2015/2302 [HIPERŁĄCZE] przetransponowana do prawa krajowego [HIPERŁĄCZE].
-
-## Załącznik nr 2 — Zaoferowane Państwu połączenie usług turystycznych stanowi imprezę turystyczną w rozumieniu dyrektywy (UE) 2015/2302.
-
-W związku z powyższym będą Państwu przysługiwały wszystkie prawa UE mające zastosowanie do imprez turystycznych. Przedsiębiorstwo XY/przedsiębiorstwa XY będzie/będą ponosiło(-ły) pełną odpowiedzialność za należytą realizację całości imprezy turystycznej.
-Ponadto, zgodnie z wymogami prawa, przedsiębiorstwo XY/przedsiębiorstwa XY posiada(-ją) zabezpieczenie w celu zapewnienia zwrotu Państwu wpłat i, jeżeli transport jest elementem imprezy turystycznej, zapewnienia Państwa powrotu do kraju w przypadku, gdyby przedsiębiorstwo XY/przedsiębiorstwa XY stało(-y) się niewypłacalne.
-Najważniejsze prawa zgodnie z dyrektywą (UE) 2015/2302 – Przed zawarciem umowy o udział w imprezie turystycznej podróżni otrzymają wszystkie niezbędne informacje na temat imprezy turystycznej.
-– Zawsze co najmniej jeden przedsiębiorca ponosi odpowiedzialność za należyte wykonanie wszystkich usług turystycznych objętych umową.
-– Podróżni otrzymują awaryjny numer telefonu lub dane punktu kontaktowego, dzięki którym mogą skontaktować się z organizatorem turystyki lub agentem turystycznym.
-– Podróżni mogą przenieść imprezę turystyczną na inną osobę, powiadamiając o tym w rozsądnym terminie, z zastrzeżeniem ewentualnych dodatkowych kosztów.
-– Cena imprezy turystycznej może zostać podwyższona jedynie wtedy, gdy wzrosną określone koszty (na przykład koszty paliwa) i zostało to wyraźnie przewidziane w umowie; w żadnym przypadku podwyżka ceny nie może nastąpić później niż 20 dni przed rozpoczęciem imprezy turystycznej. Jeżeli podwyżka ceny przekracza 8% ceny imprezy turystycznej, podróżny może rozwiązać umowę.
-Jeżeli organizator turystyki zastrzega sobie prawo do podwyższenia ceny, podróżny ma prawo do obniżki ceny, jeżeli obniżyły się odpowiednie koszty.
-– Podróżni mogą rozwiązać umowę bez ponoszenia jakiejkolwiek opłaty za rozwiązanie i uzyskać pełen zwrot wszelkich wpłat, jeżeli jeden z istotnych elementów imprezy turystycznej, inny niż cena, zmieni się w znaczący sposób.
-Jeżeli przedsiębiorca odpowiedzialny za imprezę turystyczną odwoła ją przed jej rozpoczęciem, podróżni mają prawo do zwrotu wpłat oraz w stosownych przypadkach do rekompensaty.
-– W wyjątkowych okolicznościach – na przykład jeżeli w docelowym miejscu podróży występują poważne problemy związane z bezpieczeństwem, które mogą wpłynąć na imprezę turystyczną – podróżni mogą, przed rozpoczęciem imprezy turystycznej, rozwiązać umowę bez ponoszenia jakiejkolwiek opłaty za rozwiązanie.
-– Ponadto podróżni mogą w każdym momencie przed rozpoczęciem imprezy turystycznej rozwiązać umowę za odpowiednią i możliwą do uzasadnienia opłatą.
-– Jeżeli po rozpoczęciu imprezy turystycznej jej znaczące elementy nie mogą zostać zrealizowane zgodnie z umową, będą musiały zostać zaproponowane, bez dodatkowych kosztów, odpowiednie alternatywne usługi. W przypadku gdy usługi nie są świadczone zgodnie z umową, co istotnie wpływa na realizację imprezy turystycznej, a organizator turystyki nie zdoła usunąć problemu, podróżni mogą rozwiązać umowę bez opłaty za rozwiązanie.
-– Podróżni są również uprawnieni do otrzymania obniżki ceny lub rekompensaty za szkodę w przypadku niewykonania lub nienależytego wykonania usług turystycznych.
-– Organizator turystyki musi zapewnić pomoc podróżnemu, który znajdzie się w trudnej sytuacji.
-– W przypadku gdy organizator turystyki stanie się niewypłacalny, wpłaty zostaną zwrócone. Jeżeli organizator turystyki stanie się niewypłacalny po rozpoczęciu imprezy turystycznej i jeżeli impreza turystyczna obejmuje transport, zapewniony jest powrót podróżnych do kraju. XY wykupił w YZ [podmiot zapewniający ochronę na wypadek niewypłacalności, np. fundusz gwarancyjny lub zakład ubezpieczeń] zabezpieczenie na wypadek niewypłacalności. Podróżni mogą kontaktować się z tym podmiotem lub, w odpowiednich przypadkach, z właściwym organem (dane kontaktowe, wraz z nazwą, adresem geograficznym, adresem poczty elektronicznej i numerem telefonu), jeżeli z powodu niewypłacalności XY dojdzie do odmowy świadczenia usług.
-[Strona internetowa, na której można znaleźć dyrektywę (UE) 2015/2302 przetransponowaną do prawa krajowego.] Załącznik nr 3 Jeżeli zawieracie Państwo umowę z przedsiębiorstwem AB nie później niż 24 godziny od otrzymania potwierdzenia rezerwacji przez przedsiębiorstwo XY, usługi turystyczne świadczone przez przedsiębiorstwa XY i AB stanowią imprezę turystyczną w rozumieniu dyrektywy (UE) 2015/2302.
-W związku z powyższym będą Państwu przysługiwały wszystkie prawa UE mające zastosowanie do imprez turystycznych.
-Przedsiębiorstwo XY będzie ponosiło pełną odpowiedzialność za należytą realizację całości imprezy turystycznej. Ponadto, zgodnie z wymogami prawa, przedsiębiorstwo XY posiada zabezpieczenie w celu zapewnienia zwrotu Państwa wpłat i, jeżeli transport jest elementem imprezy turystycznej, zapewnienia Państwa powrotu do kraju w przypadku, gdyby przedsiębiorstwo XY stało się niewypłacalne.
-Więcej informacji dotyczących najważniejszych praw zgodnie z dyrektywą (UE) 2015/2302 [do udostępnienia w postaci hiperłącza].
-Korzystając z hiperłącza, podróżny otrzyma następujące informacje: Najważniejsze prawa zgodnie z dyrektywą (UE) 2015/2302 – Przed zawarciem umowy o udział w imprezie turystycznej podróżni otrzymają wszystkie niezbędne informacje na temat usług turystycznych.
-– Zawsze co najmniej jeden przedsiębiorca ponosi odpowiedzialność za należyte wykonanie wszystkich usług turystycznych objętych umową.
-– Podróżni otrzymują awaryjny numer telefonu lub dane punktu kontaktowego, dzięki którym mogą skontaktować się z organizatorem turystyki lub agentem turystycznym.
-– Podróżni mogą przenieść imprezę turystyczną na inną osobę, powiadamiając o tym w rozsądnym terminie, z zastrzeżeniem ewentualnych dodatkowych kosztów.
-– Cena imprezy turystycznej może zostać podwyższona jedynie wtedy, gdy wzrosną określone koszty (na przykład koszty paliwa) i zostało to wyraźnie przewidziane w umowie; w żadnym przypadku podwyżka ceny nie może nastąpić później niż 20 dni przed rozpoczęciem imprezy turystycznej. Jeżeli podwyżka ceny przekracza 8% ceny imprezy turystycznej, podróżny może rozwiązać umowę. Jeśli organizator turystyki zastrzega sobie prawo do podwyższenia ceny, podróżny ma prawo do obniżki ceny, jeżeli obniżyły się odpowiednie koszty.
-– Podróżni mogą rozwiązać umowę bez ponoszenia jakiejkolwiek opłaty za rozwiązanie i uzyskać pełen zwrot wszelkich wpłat, jeżeli jeden z istotnych elementów imprezy turystycznej, inny niż cena, zmieni się w znaczący sposób.
-Jeżeli przedsiębiorca odpowiedzialny za imprezę turystyczną odwoła ją przed jej rozpoczęciem, podróżni mają prawo do zwrotu wpłat oraz w stosownych przypadkach do rekompensaty.
-– W wyjątkowych okolicznościach – na przykład jeżeli w docelowym miejscu podróży występują poważne problemy związane z bezpieczeństwem, które mogą wpłynąć na imprezę turystyczną – podróżni mogą, przed rozpoczęciem imprezy turystycznej, rozwiązać umowę bez ponoszenia jakiejkolwiek opłaty za rozwiązanie.
-– Ponadto podróżni mogą w każdym momencie przed rozpoczęciem imprezy turystycznej rozwiązać umowę za odpowiednią i możliwą do uzasadnienia opłatą.
-– Jeżeli po rozpoczęciu imprezy turystycznej jej znaczące elementy nie mogą zostać zrealizowane zgodnie z umową, będą musiały zostać zaproponowane, bez dodatkowych kosztów, odpowiednie alternatywne usługi. W przypadku gdy usługi nie są świadczone zgodnie z umową, co istotnie wpływa na realizację imprezy turystycznej, a organizator turystyki nie zdoła usunąć problemu, podróżni mogą rozwiązać umowę bez opłaty za rozwiązanie.
-– Podróżni są również uprawnieni do otrzymania obniżki ceny lub rekompensaty za szkodę w przypadku niewykonania lub nienależytego wykonania usług turystycznych.
-– Organizator turystyki musi zapewnić pomoc podróżnemu, który znajdzie się w trudnej sytuacji.
-– W przypadku gdy organizator turystyki stanie się niewypłacalny, wpłaty zostaną zwrócone. Jeżeli organizator turystyki stanie się niewypłacalny po rozpoczęciu imprezy turystycznej i jeżeli impreza turystyczna obejmuje transport, zapewniony jest powrót podróżnych do kraju. XY wykupił w YZ [podmiot zapewniający ochronę na wypadek niewypłacalności, np. fundusz gwarancyjny lub zakład ubezpieczeń] zabezpieczenie na wypadek niewypłacalności. Podróżni mogą kontaktować się z tym podmiotem lub, w odpowiednich przypadkach, z właściwym organem (dane kontaktowe, wraz z nazwą, adresem geograficznym, adresem poczty elektronicznej i numerem telefonu), jeżeli z powodu niewypłacalności XY dojdzie do odmowy świadczenia usług.
-Dyrektywa (UE) 2015/2302 [HIPERŁĄCZE] przetransponowana do prawa krajowego [HIPERŁĄCZE].
-
-## Załącznik nr 4 — Jeżeli, po dokonaniu wyboru i opłaceniu jednej usługi turystycznej, dokonacie Państwo rezerwacji dodatkowych usług turystycznych na potrzeby swojej podróży lub wakacji za pośrednictwem naszego przedsiębiorstwa/XY, NIE będą Państwu przysługiwały prawa mające zastosowanie do imprez turystycznych zgodnie z dyrektywą (UE) 2015/2302.
-
-W związku z powyższym nasze przedsiębiorstwo/XY nie będzie odpowiedzialne za należyte wykonanie tych dodatkowych usług turystycznych. W przypadku problemów prosimy kontaktować się z odpowiednim usługodawcą.
-Jednakże w przypadku dokonania rezerwacji jakichkolwiek dodatkowych usług turystycznych podczas tej samej wizyty na stronach internetowych z rezerwacją naszego przedsiębiorstwa/XY, usługi te staną się częścią powiązanych usług turystycznych. W takim przypadku XY posiada – zgodnie z wymogami prawa UE – zabezpieczenie w celu dokonania zwrotu Państwa wpłat na rzecz XY za usługi niewykonane ze względu na niewypłacalność XY, a w razie potrzeby w celu zapewnienia Państwa powrotu do kraju. Należy zauważyć, że nie zapewnia się zwrotu w przypadku niewypłacalności danego usługodawcy.
-Więcej informacji na temat ochrony na wypadek niewypłacalności [do udostępnienia w postaci hiperłącza].
-Korzystając z hiperłącza, podróżny otrzyma następujące informacje: XY wykupił w YZ [podmiot zapewniający ochronę na wypadek niewypłacalności, np. fundusz gwarancyjny lub zakład ubezpieczeń] zabezpieczenie na wypadek niewypłacalności.
-Podróżni mogą kontaktować się z tym podmiotem lub, w odpowiednich przypadkach, z właściwym organem (dane kontaktowe zawierające nazwę, adres geograficzny, adres poczty elektronicznej i numer telefonu), jeżeli z powodu niewypłacalności XY dojdzie do odmowy świadczenia usług.
-Uwaga: To zabezpieczenie na wypadek niewypłacalności nie obejmuje umów ze stronami innymi niż XY, które pomimo niewypłacalności XY mogą być wykonane.
-Dyrektywa (UE) 2015/2302 [HIPERŁĄCZE] przetransponowana do prawa krajowego [HIPERŁĄCZE].
-
-## Załącznik nr 5 — Jeżeli, po dokonaniu wyboru i opłaceniu jednej usługi turystycznej, dokonacie Państwo rezerwacji dodatkowych usług turystycznych na potrzeby swojej podróży lub wakacji za pośrednictwem naszego przedsiębiorstwa/XY, NIE będą Państwu przysługiwały prawa mające zastosowanie do imprez turystycznych zgodnie z dyrektywą (UE) 2015/2302.
-
-W związku z powyższym nasze przedsiębiorstwo/XY nie będzie odpowiedzialne za należyte wykonanie poszczególnych usług turystycznych. W przypadku problemów prosimy kontaktować się z odpowiednim usługodawcą.
-Jednakże w przypadku dokonania rezerwacji jakichkolwiek dodatkowych usług turystycznych podczas tej samej wizyty na stronach internetowych z rezerwacją naszego przedsiębiorstwa/XY, usługi te staną się częścią powiązanych usług turystycznych. W takim przypadku XY posiada – zgodnie z wymogami prawa UE – zabezpieczenie w celu dokonania zwrotu Państwa wpłat na rzecz XY za usługi niewykonane ze względu na niewypłacalność XY. Należy zauważyć, że nie zapewnia się zwrotu w przypadku niewypłacalności danego usługodawcy.
-Więcej informacji na temat ochrony na wypadek niewypłacalności [do udostępnienia w postaci hiperłącza].
-Korzystając z hiperłącza, podróżny otrzyma następujące informacje: XY wykupił w YZ [podmiot zapewniający ochronę na wypadek niewypłacalności, np. fundusz gwarancyjny lub zakład ubezpieczeń] zabezpieczenie na wypadek niewypłacalności.
-Podróżni mogą kontaktować się z tym podmiotem lub, w odpowiednich przypadkach, z właściwym organem (dane kontaktowe zawierające nazwę, adres geograficzny, e-mail i numer telefonu), jeżeli z powodu niewypłacalności XY dojdzie do odmowy świadczenia usług.
-Uwaga: To zabezpieczenie na wypadek niewypłacalności nie obejmuje umów ze stronami innymi niż XY, które pomimo niewypłacalności XY mogą być wykonane.
-Dyrektywa (UE) 2015/2302 [HIPERŁĄCZE] przetransponowana do prawa krajowego [HIPERŁĄCZE].
-
-## Załącznik nr 6 — Jeżeli po dokonaniu wyboru i opłaceniu jednej usługi turystycznej, dokonacie Państwo rezerwacji dodatkowych usług turystycznych na potrzeby swojej podróży lub wakacji za pośrednictwem naszego przedsiębiorstwa/XY, NIE będą Państwu przysługiwały prawa mające zastosowanie do imprez turystycznych zgodnie z dyrektywą (UE) 2015/2302.
-
-W związku z powyższym nasze przedsiębiorstwo/XY nie będzie odpowiedzialne za należyte wykonanie poszczególnych usług turystycznych. W przypadku problemów prosimy kontaktować się z odpowiednim usługodawcą.
-Jednakże w przypadku dokonania rezerwacji jakichkolwiek dodatkowych usług turystycznych podczas tej samej wizyty w naszym przedsiębiorstwie/XY lub podczas tego samego kontaktu z naszym przedsiębiorstwem/XY, usługi te staną się częścią powiązanych usług turystycznych. W takim przypadku XY posiada – zgodnie z wymogami prawa UE – zabezpieczenie w celu dokonania zwrotu Państwa wpłat na rzecz XY za usługi niewykonane ze względu na niewypłacalność XY. Należy zauważyć, że nie zapewnia się refundacji w przypadku niewypłacalności danego usługodawcy.
-XY wykupił w YZ [podmiot zapewniający ochronę na wypadek niewypłacalności, np. fundusz gwarancyjny lub zakład ubezpieczeń] zabezpieczenie na wypadek niewypłacalności.
-Podróżni mogą kontaktować się z tym podmiotem lub, w odpowiednich przypadkach, z właściwym organem (dane kontaktowe zawierające nazwę, adres geograficzny, adres poczty elektronicznej i numer telefonu), jeżeli z powodu niewypłacalności XY dojdzie do odmowy świadczenia usług.
-Uwaga: To zabezpieczenie na wypadek niewypłacalności nie obejmuje umów ze stronami innymi niż XY, które pomimo niewypłacalności XY mogą być wykonane.
-[Strona internetowa, na której można znaleźć dyrektywę (UE) 2015/2302 przetransponowaną do prawa krajowego.] Załącznik nr 7 Jeżeli zarezerwowaliście Państwo dodatkowe usługi turystyczne do swojej podróży lub wakacji przez ten link/te linki, NIE będą Państwu przysługiwały prawa mające zastosowanie do imprez turystycznych zgodnie z dyrektywą (UE) 2015/2302.
-W związku z powyższym nasze przedsiębiorstwo/XY nie będzie odpowiedzialne za należyte wykonanie tych dodatkowych usług turystycznych. W przypadku problemów prosimy kontaktować się z odpowiednim usługodawcą.
-Jednakże w przypadku dokonania rezerwacji dodatkowych usług turystycznych przez ten link/te linki nie później niż 24 godziny po otrzymaniu potwierdzenia rezerwacji przez nasze przedsiębiorstwo/XY, usługi te staną się częścią powiązanych usług turystycznych. W takim przypadku XY posiada – zgodnie z wymogami prawa UE – zabezpieczenie w celu dokonania zwrotu Państwa wpłat na rzecz XY za usługi niewykonane ze względu na niewypłacalność XY, a w razie potrzeby w celu zapewnienia Państwa powrotu do kraju. Należy zauważyć, że nie zapewnia się zwrotu w przypadku niewypłacalności danego usługodawcy.
-Więcej informacji na temat ochrony na wypadek niewypłacalności [do udostępnienia w postaci hiperłącza].
-Korzystając z hiperłącza, podróżny otrzyma następujące informacje: XY wykupił w YZ [podmiot zapewniający ochronę na wypadek niewypłacalności, np. fundusz gwarancyjny lub zakład ubezpieczeń] zabezpieczenie na wypadek niewypłacalności.
-Podróżni mogą kontaktować się z tym podmiotem lub, w odpowiednich przypadkach, z właściwym organem (dane kontaktowe zawierające nazwę, adres geograficzny, adres poczty elektronicznej i numer telefonu), jeżeli z powodu niewypłacalności XY dojdzie do odmowy świadczenia usług turystycznych.
-Uwaga: To zabezpieczenie na wypadek niewypłacalności nie obejmuje umów ze stronami innymi niż XY, które pomimo niewypłacalności XY mogą być wykonane.
-Dyrektywa (UE) 2015/2302 [HIPERŁĄCZE] przetransponowana do prawa krajowego [HIPERŁĄCZE].
-
-## Załącznik nr 8 — Jeżeli zarezerwowaliście Państwo dodatkowe usługi turystyczne do swojej podróży lub wakacji przez ten link/te linki, NIE będą Państwu przysługiwały prawa mające zastosowanie do imprez turystycznych zgodnie z dyrektywą (UE) 2015/2302.
-
-W związku z powyższym nasze przedsiębiorstwo/XY nie będzie odpowiedzialne za należyte wykonanie tych dodatkowych usług turystycznych. W przypadku problemów prosimy kontaktować się z odpowiednim usługodawcą.
-Jednakże w przypadku dokonania rezerwacji dodatkowych usług turystycznych przez ten link/te linki nie później niż 24 godziny po otrzymaniu potwierdzenia rezerwacji przez nasze przedsiębiorstwo/XY, usługi te będą stanowić część powiązanych usług turystycznych. W takim przypadku XY posiada – zgodnie z wymogami prawa UE – zabezpieczenie w celu dokonania zwrotu Państwa wpłat na rzecz XY za usługi niewykonane ze względu na niewypłacalność XY. Należy zauważyć, że nie zapewnia się zwrotu w przypadku niewypłacalności danego usługodawcy.
-Więcej informacji na temat ochrony na wypadek niewypłacalności [do udostępnienia w postaci hiperłącza].
-Korzystając z hiperłącza, podróżny otrzyma następujące informacje: XY wykupił w YZ [podmiot zapewniający ochronę na wypadek niewypłacalności, np. fundusz gwarancyjny lub zakład ubezpieczeń] zabezpieczenie na wypadek niewypłacalności.
-Podróżni mogą kontaktować się z tym podmiotem lub, w odpowiednich przypadkach, z właściwym organem (dane kontaktowe zawierające nazwę, adres geograficzny, adres poczty elektronicznej i numer telefonu), jeżeli z powodu niewypłacalności XY dojdzie do odmowy świadczenia usług turystycznych.
-Uwaga: To zabezpieczenie na wypadek niewypłacalności nie obejmuje umów ze stronami innymi niż XY, które pomimo niewypłacalności XY mogą być wykonane.
-Dyrektywa (UE) 2015/2302 [HIPERŁĄCZE] przetransponowana do prawa krajowego [HIPERŁĄCZE].
 

@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2024-06-21 |
 | Data wydania | 2024-08-19 |
-| Ostatnia zmiana | 2026-03-03 |
+| Ostatnia zmiana | 2026-11-23 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001251) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2024/1251/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne
@@ -99,7 +99,7 @@ source: pdf
 - **35b)** ładunek niepodzielny – ładunek, który bez niewspółmiernie wysokich kosztów lub ryzyka powstania szkody nie może być podzielony na dwa lub więcej mniejszych ładunków;
 - **35c)** pilot – osobę odpowiedzialną za zapewnienie bezpieczeństwa ruchu drogowego oraz minimalizację utrudnień w ruchu drogowym w czasie przejazdu pojazdu;
 - **36)** pojazd specjalny – pojazd samochodowy lub przyczepę przeznaczone do wykonywania specjalnej funkcji, która powoduje konieczność dostosowania nadwozia lub posiadania specjalnego wyposażenia; w pojeździe tym mogą być przewożone osoby i rzeczy związane z wykonywaniem tej funkcji;
-- **37)** pojazd używany do celów specjalnych – pojazd samochodowy <lub ciągnik rolniczy> przystosowany w sposób szczególny do przewozu osób lub ładunków, używany przez Siły Zbrojne Rzeczypospolitej Polskiej, Policję, Agencję Bezpieczeństwa Wewnętrznego, Agencję Wywiadu, Służbę Kontrwywiadu Wojskowego, Służbę Wywiadu Wojskowego, Centralne Biuro Antykorupcyjne, Służbę Ochrony Państwa, Straż Graniczną, Służbę Celno-Skarbową, jednostki ochrony przeciwpożarowej <, podmioty uprawnione do wykonywania ratownictwa wodnego, podmioty uprawnione do wykonywania ratownictwa górskiego, Morską Służbę Poszukiwania i Ratownictwa>, Inspekcję Transportu Drogowego i Służbę Więzienną;
+- **37)** pojazd używany do celów specjalnych – pojazd samochodowy lub ciągnik rolniczy przystosowany w sposób szczególny do przewozu osób lub ładunków, używany przez Siły Zbrojne Rzeczypospolitej Polskiej, Policję, Agencję Bezpieczeństwa Wewnętrznego, Agencję Wywiadu, Służbę Kontrwywiadu Wojskowego, Służbę Wywiadu Wojskowego, Centralne Biuro Antykorupcyjne, Służbę Ochrony Państwa, Straż Graniczną, Służbę Celno-Skarbową, jednostki ochrony przeciwpożarowej, podmioty uprawnione do wykonywania ratownictwa wodnego, podmioty uprawnione do wykonywania ratownictwa górskiego, Morską Służbę Poszukiwania i Ratownictwa, Inspekcję Transportu Drogowego i Służbę Więzienną;
 - **38)** pojazd uprzywilejowany – pojazd wysyłający sygnały świetlne w postaci niebieskich świateł błyskowych i jednocześnie sygnały dźwiękowe o zmiennym tonie, jadący z włączonymi światłami mijania lub drogowymi; określenie to obejmuje również pojazdy jadące w kolumnie, na której początku i na końcu znajdują się pojazdy uprzywilejowane wysyłające dodatkowo sygnały świetlne w postaci czerwonego światła błyskowego;
 - **39)** pojazd zabytkowy – pojazd, który na podstawie odrębnych przepisów został wpisany do rejestru zabytków lub znajduje się w wojewódzkiej ewidencji zabytków, a także pojazd wpisany do inwentarza muzealiów, zgodnie z odrębnymi przepisami;
 - **40)** samochód osobowy – pojazd samochodowy przeznaczony konstrukcyjnie do przewozu nie więcej niż 9 osób łącznie z kierowcą oraz ich bagażu;
@@ -164,7 +164,9 @@ source: pdf
 - **85)** kalibracja blokady alkoholowej – ogół czynności służących wzorcowaniu blokady alkoholowej oraz regulacji tego urządzenia w sposób umożliwiający spełnienie wymagania, o którym mowa w pkt 84;
 - **86)** niezgodność – rozbieżność między danymi zgromadzonymi w centralnej ewidencji pojazdów, centralnej ewidencji kierowców albo centralnej ewidencji posiadaczy kart parkingowych a stanem prawnym ustalonym na podstawie dostępnych danych lub stanem faktycznym;
 - **87)** salon sprzedaży pojazdów samochodowych, przyczep lub motorowerów – osobę fizyczną, osobę prawną albo jednostkę organizacyjną nieposiadającą osobowości prawnej, prowadzące sprzedaż pojazdów samochodowych, przyczep lub motorowerów w lokalu na terytorium Rzeczypospolitej Polskiej i autoryzowane przez producenta pojazdów samochodowych, przyczep lub motorowerów lub jego upoważnionego przedstawiciela. Dotyczy to także sprzedaży w lokalu na terytorium Rzeczypospolitej Polskiej bezpośrednio prowadzonej przez producenta pojazdów samochodowych, przyczep lub motorowerów;
-- **88)** pojazd zautomatyzowany – pojazd zautomatyzowany w rozumieniu art. 3 pkt 21 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/2144 z dnia 27 listopada 2019 r. w sprawie wymogów dotyczących homologacji typu pojazdów silnikowych i ich przyczep oraz układów, komponentów i oddzielnych zespołów technicznych przeznaczonych do tych pojazdów, w odniesieniu do ich ogólnego bezpieczeństwa oraz ochrony osób znajdujących się w pojeździe i niechronionych uczestników ruchu drogowego, zmieniającego rozporządzenie Parlamentu Europejskiego i Rady (UE) 2018/858 oraz uchylającego rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 78/2009, (WE) nr 79/2009 i (WE) nr 661/2009 oraz rozporządzenia Komisji (WE) nr 631/2009, (UE) nr 406/2010, (UE) nr 672/2010, (UE) nr 1003/2010, (UE) nr 1005/2010, (UE) nr 1008/2010, (UE) nr 1009/2010, (UE) nr 19/2011, (UE) nr 109/2011, (UE) nr 458/2011, (UE) nr 65/2012, (UE) nr 130/2012, (UE) nr 347/2012, (UE) nr 351/2012, (UE) nr 1230/2012 i (UE) 2015/166 (Dz. Urz. UE L 325 z 16.12.2019, str. 1, z późn. zm. ), zwanego dalej „rozporządzeniem (UE) 2019/2144”; 89) pojazd w pełni zautomatyzowany – pojazd w pełni zautomatyzowany w rozumieniu art. 3 pkt 22 rozporządzenia (UE) 2019/2144; 90) organizator prac badawczych – podmiot prowadzący działalność badawczo-rozwojową, w tym obejmującą prowadzenie prac badawczych nad pojazdami zautomatyzowanymi lub pojazdami w pełni zautomatyzowanymi, w celu badania i oceny funkcji automatycznych, które nie wchodzą w zakres homologacji typu albo dopuszczenia indywidualnego pojazdu, lub podmiot uprawniony, o którym mowa w art. 80s ust. 2.
+- **88)** pojazd zautomatyzowany – pojazd zautomatyzowany w rozumieniu art. 3 pkt 21 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2019/2144 z dnia 27 listopada 2019 r. w sprawie wymogów dotyczących homologacji typu pojazdów silnikowych i ich przyczep oraz układów, komponentów i oddzielnych zespołów technicznych przeznaczonych do tych pojazdów, w odniesieniu do ich ogólnego bezpieczeństwa oraz ochrony osób znajdujących się w pojeździe i niechronionych uczestników ruchu drogowego, zmieniającego rozporządzenie Parlamentu Europejskiego i Rady (UE) 2018/858 oraz uchylającego rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 78/2009, (WE) nr 79/2009 i (WE) nr 661/2009 oraz rozporządzenia Komisji (WE) nr 631/2009, (UE) nr 406/2010, (UE) nr 672/2010, (UE) nr 1003/2010, (UE) nr 1005/2010, (UE) nr 1008/2010, (UE) nr 1009/2010, (UE) nr 19/2011, (UE) nr 109/2011, (UE) nr 458/2011, (UE) nr 65/2012, (UE) nr 130/2012, (UE) nr 347/2012, (UE) nr 351/2012, (UE) nr 1230/2012 i (UE) 2015/166 (Dz. Urz. UE L 325 z 16.12.2019, str. 1, z późn. zm. ), zwanego dalej „rozporządzeniem (UE) 2019/2144”;
+- **89)** pojazd w pełni zautomatyzowany – pojazd w pełni zautomatyzowany w rozumieniu art. 3 pkt 22 rozporządzenia (UE) 2019/2144;
+- **90)** organizator prac badawczych – podmiot prowadzący działalność badawczo-rozwojową, w tym obejmującą prowadzenie prac badawczych nad pojazdami zautomatyzowanymi lub pojazdami w pełni zautomatyzowanymi, w celu badania i oceny funkcji automatycznych, które nie wchodzą w zakres homologacji typu albo dopuszczenia indywidualnego pojazdu, lub podmiot uprawniony, o którym mowa w art. 80s ust. 2.
 
 ### DZIAŁ II Ruch drogowy
 
@@ -205,6 +207,8 @@ source: pdf
 - **7a)** ratownik górski podczas wykonywania czynności związanych z prowadzeniem akcji ratowniczej;
 - **7b)** ratownik wodny podczas wykonywania czynności związanych z prowadzeniem akcji ratowniczej;
 - **8)** strażnik leśny lub funkcjonariusz Straży Parku – na terenie odpowiednio lasu lub parku narodowego;
+- **9)** strażak Państwowej Straży Pożarnej, jeżeli wykonuje zadania określone w art. 1 ust. 2 ustawy z dnia 24 sierpnia 1991 r. o Państwowej Straży Pożarnej (Dz. U. z 2025 r. poz. 1312 i 1366);
+- **9a)** strażak ratownik ochotniczej straży pożarnej, jeżeli wykonuje zadania ochotniczych straży pożarnych określone w art. 3 ustawy z dnia 17 grudnia 2021 r. o ochotniczych strażach pożarnych (Dz. U. z 2025 r. poz. 244 i 900);
 - **10)** strażak ochotniczej straży pożarnej, jeżeli wykonuje zadania ochotniczych straży pożarnych określone w art. 3 ustawy z dnia 17 grudnia 2021 r. o ochotniczych strażach pożarnych;
 - **11)** funkcjonariusz Służby Ochrony Państwa podczas wykonywania czynności związanych z zapewnieniem bezpieczeństwa ochranianych osób, obiektów i urządzeń;
 - **12)** pilot podczas wykonywania czynności związanych z pilotowaniem przejazdu pojazdu nienormatywnego.
@@ -213,10 +217,10 @@ source: pdf
 
 3. Przepis ust. 2 w zakresie łatwej rozpoznawalności:
 
-- **1)** dotyczy osoby wymienionej [w ust. 1 pkt 1] <w ust. 1 pkt 1 i 3> tylko poza obszarem zabudowanym;
+- **1)** dotyczy osoby wymienionej w ust. 1 pkt 1 i 3 tylko poza obszarem zabudowanym;
 - **2)** nie dotyczy kierującego autobusem szkolnym, jeżeli sygnał do zatrzymania innych pojazdów dawany jest przez tę osobę bez wychodzenia z odpowiednio oznaczonego pojazdu.
 
-3a. [Osoby, o których mowa w ust. 1 pkt 4–8 i 12 oraz ust. 4 pkt 2, mogą dawać polecenia lub sygnały uczestnikowi ruchu lub innej osobie znajdującej się na drodze pod warunkiem ukończenia szkolenia organizowanego przez wojewódzki ośrodek ruchu drogowego.]<Osoby, o których mowa w ust. 1 pkt 4–8, 10 i 12 oraz ust. 4 pkt 2, mogą dawać polecenia lub sygnały uczestnikowi ruchu lub innej osobie znajdującej się na drodze pod warunkiem ukończenia szkolenia organizowanego przez wojewódzki ośrodek ruchu drogowego lub szkolenia, o którym mowa w art. 8 pkt 5 ustawy z dnia 17 grudnia 2021 r. o ochotniczych strażach pożarnych.> Pilot zabezpieczający przejazd pojazdu nienormatywnego będący osobą, o której mowa w ust. 1 pkt 1–3c i 9, nie podlega szkoleniu.
+3a. Osoby, o których mowa w ust. 1 pkt 4–8, 10 i 12 oraz ust. 4 pkt 2, mogą dawać polecenia lub sygnały uczestnikowi ruchu lub innej osobie znajdującej się na drodze pod warunkiem ukończenia szkolenia organizowanego przez wojewódzki ośrodek ruchu drogowego lub szkolenia, o którym mowa w art. 8 pkt 5 ustawy z dnia 17 grudnia 2021 r. o ochotniczych strażach pożarnych. Pilot zabezpieczający przejazd pojazdu nienormatywnego będący osobą, o której mowa w ust. 1 pkt 1–3c i 9, nie podlega szkoleniu.
 
 3b. Szkolenie, o którym mowa w ust. 3a, może być przeprowadzone odpłatnie. Opłatę ponosi podmiot kierujący na szkolenie, a w pozostałych przypadkach – osoba odbywająca szkolenie. Wysokość maksymalnej opłaty za szkolenie jednej osoby nie może przekraczać 30 % minimalnego wynagrodzenia za pracę ustalonego na podstawie przepisów o minimalnym wynagrodzeniu za pracę.
 
@@ -578,7 +582,7 @@ source: pdf
 
 6. Prędkość dopuszczalna niektórych pojazdów, z zastrzeżeniem ust. 2, wynosi:
 
-- **1)** ciągnika rolniczego (również z przyczepą) – [30 km/h] <40 km/h>;
+- **1)** ciągnika rolniczego (również z przyczepą) – 40 km/h;
 - **2)** pojazdu z urządzeniem wystającym do przodu więcej niż 1,5 m od siedzenia dla kierującego – 30 km/h na obszarze zabudowanym i 60 km/h poza obszarem zabudowanym;
 - **3)** motocykla (również z przyczepą), czterokołowca i motoroweru, którymi przewozi się dziecko w wieku do 7 lat – 40 km/h;
 - **4)** hulajnogi elektrycznej i urządzenia transportu osobistego – 20 km/h.
@@ -836,7 +840,13 @@ source: pdf
 
 1. Kierujący rowerem lub hulajnogą elektryczną jest obowiązany korzystać z drogi dla rowerów, drogi dla pieszych i rowerów lub pasa ruchu dla rowerów, jeżeli są one wyznaczone dla kierunku, w którym się porusza lub zamierza skręcić. Kierujący rowerem lub hulajnogą elektryczną, korzystając z drogi dla pieszych i rowerów, jest obowiązany zachować szczególną ostrożność i ustępować pierwszeństwa pieszemu.
 
-1a. Kierujący rowerem lub hulajnogą elektryczną może zatrzymać się w śluzie dla rowerów obok innych kierujących tymi pojazdami. Jest obowiązany opuścić ją, kiedy zaistnieje możliwość kontynuowania jazdy w zamierzonym kierunku i zająć miejsce na jezdni zgodnie z odpowiednio art. 33 ust. 1 lub art. 16 ust. 4 i 5. <1b. Kierujący rowerem, rowerem z napędem, o którym mowa w art. 4 ust. 2 lit. a pkt (i) rozporządzenia 168/2013, hulajnogą elektryczną lub urządzeniem transportu osobistego, który nie ukończył 16 roku życia, jest obowiązany używać w czasie jazdy kasku ochronnego odpowiadającego właściwym warunkom technicznym.> [2. Dziecko w wieku do 7 lat może być przewożone na rowerze, pod warunkiem że jest ono umieszczone na dodatkowym siodełku zapewniającym bezpieczną jazdę.] <2. Dziecko w wieku do 7 lat może być przewożone na rowerze albo na rowerze z napędem, o którym mowa w art. 4 ust. 2 lit. a pkt (i) rozporządzenia 168/2013, pod warunkiem, że używa w czasie jazdy kasku ochronnego odpowiadającego właściwym warunkom technicznym oraz jest ono umieszczone na dodatkowym siodełku zapewniającym bezpieczną jazdę lub w foteliku rowerowym odpowiadającym właściwym warunkom technicznym albo jest przewożone w sposób, o którym mowa w art. 63 ust. 3 pkt 4.> <2a. Obowiązek używania kasku ochronnego, o którym mowa w ust. 2, nie dotyczy przypadku, w którym dziecko jest przewożone:
+1a. Kierujący rowerem lub hulajnogą elektryczną może zatrzymać się w śluzie dla rowerów obok innych kierujących tymi pojazdami. Jest obowiązany opuścić ją, kiedy zaistnieje możliwość kontynuowania jazdy w zamierzonym kierunku i zająć miejsce na jezdni zgodnie z odpowiednio art. 33 ust. 1 lub art. 16 ust. 4 i 5.
+
+1b. Kierujący rowerem, rowerem z napędem, o którym mowa w art. 4 ust. 2 lit. a pkt (i) rozporządzenia 168/2013, hulajnogą elektryczną lub urządzeniem transportu osobistego, który nie ukończył 16 roku życia, jest obowiązany używać w czasie jazdy kasku ochronnego odpowiadającego właściwym warunkom technicznym.
+
+2. Dziecko w wieku do 7 lat może być przewożone na rowerze albo na rowerze z napędem, o którym mowa w art. 4 ust. 2 lit. a pkt (i) rozporządzenia 168/2013, pod warunkiem, że używa w czasie jazdy kasku ochronnego odpowiadającego właściwym warunkom technicznym oraz jest ono umieszczone na dodatkowym siodełku zapewniającym bezpieczną jazdę lub w foteliku rowerowym odpowiadającym właściwym warunkom technicznym albo jest przewożone w sposób, o którym mowa w art. 63 ust. 3 pkt 4.
+
+2a. Obowiązek używania kasku ochronnego, o którym mowa w ust. 2, nie dotyczy przypadku, w którym dziecko jest przewożone:
 
 - **1)** rowerem w foteliku bezpieczeństwa, o którym mowa w art. 39 ust. 3, lub rowerem przeznaczonym do przewozu osób wyposażonym fabrycznie w pasy bezpieczeństwa, którego konstrukcja uniemożliwia użycie kasku;
 - **2)** w sposób, o którym mowa w art. 63 ust. 3 pkt 4, i korzysta z pasów bezpieczeństwa, w które fabrycznie jest wyposażona przyczepa konstrukcyjnie przystosowana do przewozu osób, ciągnięta przez rower.
@@ -1248,7 +1258,7 @@ source: pdf
 
 **Art. 53.**
 
-1. Pojazdem uprzywilejowanym w ruchu drogowym może być pojazd samochodowy <, lub ciągnik rolniczy>:
+1. Pojazdem uprzywilejowanym w ruchu drogowym może być pojazd samochodowy, lub ciągnik rolniczy:
 
 - **1)** jednostek ochrony przeciwpożarowej;
 - **2)** zespołu ratownictwa medycznego;
@@ -1265,14 +1275,50 @@ source: pdf
 - **9)** Służby Więziennej;
 - **10)** Służby Ochrony Państwa;
 - **10a)** (uchylony) 10b) (uchylony) 10c) straży gminnych (miejskich);
-- **10d)** podmiotów uprawnionych do wykonywania [zadań z zakresu] ratownictwa górskiego;
+- **10d)** podmiotów uprawnionych do wykonywania ratownictwa górskiego;
 - **10e)** Służby Parku Narodowego;
-- **10f)** podmiotów uprawnionych do wykonywania [zadań z zakresu] ratownictwa wodnego;
+- **10f)** podmiotów uprawnionych do wykonywania ratownictwa wodnego;
 - **10g)** Krajowej Administracji Skarbowej wykorzystywany przez Służbę Celno-Skarbową;
 - **11)** Inspekcji Transportu Drogowego;
-- **12)** jednostki niewymienionej w pkt 1–11, jeżeli jest używany w związku z ratowaniem życia lub zdrowia ludzkiego – na podstawie zezwolenia ministra właściwego do spraw wewnętrznych.
+- **12)** jednostki niewymienionej w pkt 1–11, jeżeli jest używany w związku z ratowaniem życia lub zdrowia ludzkiego – na podstawie zezwolenia na używanie pojazdu jako uprzywilejowanego wydanego przez ministra właściwego do spraw wewnętrznych. [1a. Minister właściwy do spraw wewnętrznych stwierdza wygaśnięcie zezwolenia, o którym mowa w ust. 1 pkt 12, gdy ustaną okoliczności uzasadniające wykorzystanie pojazdu jako uprzywilejowanego.] <1b. Wniosek podmiotu ubiegającego się o wydanie zezwolenia, o którym mowa w ust. 1 pkt 12, zawiera:
+- **1)** firmę (nazwę) albo imię i nazwisko wnioskodawcy;
+- **2)** siedzibę i adres albo miejsce zamieszkania wnioskodawcy;
+- **3)** numer wpisu do Krajowego Rejestru Sądowego lub oświadczenie o wpisie do Centralnej Ewidencji i Informacji o Działalności Gospodarczej;
+- **4)** numer wpisu do rejestru podmiotów wykonujących działalność leczniczą – w przypadku podmiotów leczniczych;
+- **5)** dane pojazdu, który ma być używany jako uprzywilejowany:
+    - **a)** rodzaj, markę, typ i model,
+    - **b)** numer rejestracyjny, numer VIN albo numer nadwozia, podwozia lub ramy;
 
-1a. Minister właściwy do spraw wewnętrznych stwierdza wygaśnięcie zezwolenia, o którym mowa w ust. 1 pkt 12, gdy ustaną okoliczności uzasadniające wykorzystanie pojazdu jako uprzywilejowanego.
+- **6)** uzasadnienie wniosku, w szczególności:
+    - **a)** opis sytuacji związanych z ratowaniem życia lub zdrowia ludzkiego, w których jest używany pojazd, który ma być używany jako uprzywilejowany,
+    - **b)** wskazanie okoliczności potwierdzających konieczność zwiększenia liczby pojazdów używanych jako uprzywilejowane – w przypadku podmiotów posiadających już zezwolenie, o którym mowa w ust. 1 pkt 12;
+
+- **7)** firmę (nazwę) oraz adres podmiotu, na rzecz którego są świadczone usługi związane z ratowaniem życia lub zdrowia ludzkiego, oraz zakres świadczonych na jego rzecz usług;
+- **8)** podpis wnioskodawcy albo osoby upoważnionej do składania oświadczeń woli w imieniu wnioskodawcy.
+
+1c. Do wniosku, o którym mowa w ust. 1b, dołącza się:
+
+- **1)** dokumenty dotyczące wnioskodawcy:
+    - **a)** decyzję właściwego wojewody o wpisie wnioskodawcy do rejestru jednostek współpracujących z systemem Państwowe Ratownictwo Medyczne – w przypadku podmiotów wpisanych do tego rejestru,
+    - **b)** potwierdzające konieczność zwiększenia liczby pojazdów używanych jako uprzywilejowane – w przypadku podmiotów posiadających już zezwolenie, o którym mowa w ust. 1 pkt 12;
+
+- **2)** dokumenty dotyczące pojazdu, który ma być używany jako uprzywilejowany:
+    - **a)** potwierdzające prawo do użytkowania pojazdu – w przypadku gdy wnioskodawca nie jest właścicielem pojazdu,
+    - **b)** kopię dowodu rejestracyjnego,
+    - **c)** potwierdzające spełnienie przez pojazd co najmniej wymagań technicznych i jakościowych określonych w Polskich Normach przenoszących europejskie normy zharmonizowane, a odnoszących się do specjalistycznych środków transportu, w tym określających typ ambulansu drogowego – w przypadku pojazdu, który jest używany do przewozu ratowanych osób;
+
+- **3)** dokumenty potwierdzające, że pojazd był używany w związku z ratowaniem życia lub zdrowia ludzkiego w okresie 3 miesięcy poprzedzających dzień złożenia wniosku, w szczególności:
+    - **a)** zlecenia transportu sanitarnego – w przypadku podmiotów świadczących usługi transportu sanitarnego,
+    - **b)** dokumenty zawierające datę oraz zakres zrealizowanej czynności lub zadania – w przypadku podmiotów innych niż świadczące usługi transportu sanitarnego,
+    - **c)** potwierdzenia realizacji zleceń, czynności lub zadań, o których mowa w lit. a lub b, przez podmioty, na rzecz których są świadczone usługi związane z ratowaniem życia lub zdrowia ludzkiego.
+
+1d. Minister właściwy do spraw wewnętrznych wydaje zezwolenie, o którym mowa w ust. 1 pkt 12, w drodze decyzji, w terminie 60 dni od dnia otrzymania wniosku, o którym mowa w ust. 1b.
+
+1e. Jeżeli minister właściwy do spraw wewnętrznych nie wyda decyzji lub postanowienia kończącego postępowanie w sprawie w terminie, o którym mowa w ust. 1d, uznaje się, że w dniu następującym po dniu, w którym upłynął termin wydania zezwolenia, zostało wydane zezwolenie na używanie pojazdu jako uprzywilejowanego dla pojazdu określonego we wniosku, o którym mowa w ust. 1b. W zakresie nieuregulowanym przepisy działu II rozdziału 8a ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691) stosuje się.
+
+1f. W przypadku ustania okoliczności uzasadniających używanie pojazdu jako uprzywilejowanego wnioskodawca zaprzestaje używania pojazdu jako uprzywilejowanego i niezwłocznie informuje o tym ministra właściwego do spraw wewnętrznych.
+
+1g. W przypadku ustania okoliczności uzasadniających używanie pojazdu jako uprzywilejowanego minister właściwy do spraw wewnętrznych niezwłocznie stwierdza wygaśnięcie zezwolenia, o którym mowa w ust. 1 pkt 12.
 
 2. Kierujący pojazdem uprzywilejowanym może, pod warunkiem zachowania szczególnej ostrożności, nie stosować się do przepisów o ruchu pojazdów, zatrzymaniu i postoju oraz do znaków i sygnałów drogowych tylko w razie, gdy:
 
@@ -1371,7 +1417,10 @@ source: pdf
 4. Zakazu, o którym mowa w ust. 2 pkt 5, nie stosuje się do:
 
 - **1)** pojazdów samochodowych biorących udział w rajdach zimowych i wyścigach zimowych za zgodą zarządcy drogi, wyrażoną w trybie określonym w art. 65a ust. 3 pkt 7a;
-- **2)** rowerów. <5. Zabrania się kierowania pojazdem silnikowym lub motorowerem w sposób:
+- **2)** rowerów.
+
+5. Zabrania się kierowania pojazdem silnikowym lub motorowerem w sposób:
+
 - **1)** powodujący celowy poślizg kół (drift);
 - **2)** powodujący celową utratę styczności z nawierzchnią chociażby jednego z kół pojazdu; nie dotyczy to kół na osiach podnoszonych w pojazdach kategorii N2, N3 i M3.
 
@@ -1826,9 +1875,9 @@ source: pdf
 
 **Art. 65ja.** Spotkanie właścicieli, posiadaczy lub użytkowników pojazdów samochodowych na otwartej lub ogólnodostępnej przestrzeni, którego celem jest prezentacja pojazdów samochodowych w liczbie większej niż 10, w szczególności wprowadzonych w nich modyfikacji, wymaga wcześniejszego zawiadomienia organu gminy. Do zawiadomienia stosuje się odpowiednio przepisy rozdziału 2 ustawy z dnia 24 lipca 2015 r. – Prawo o zgromadzeniach (Dz. U. z 2022 r. poz. 1389).
 
-##### Oddział 6 [Wykorzystanie dróg na potrzeby prac badawczych nad pojazdami autonomicznymi] <Wykorzystanie dróg na potrzeby prac badawczych nad pojazdami zautomatyzowanymi lub pojazdami w pełni zautomatyzowanymi>
+##### Oddział 6 Wykorzystanie dróg na potrzeby prac badawczych nad pojazdami zautomatyzowanymi lub pojazdami w pełni zautomatyzowanymi
 
-**Art. 65k.** Ilekroć w niniejszym oddziale jest mowa o pojeździe autonomicznym, należy przez to rozumieć pojazd samochodowy, wyposażony w systemy sprawujące kontrolę nad ruchem tego pojazdu i umożliwiające jego ruch bez ingerencji kierującego, który w każdej chwili może przejąć kontrolę nad tym pojazdem.]
+**Art. 65k.** (uchylony)
 
 **Art. 65l.**
 
@@ -1929,7 +1978,7 @@ source: pdf
 - **9)** kopię decyzji o udzieleniu zezwolenia na odstępstwo od warunków technicznych, o której mowa w art. 67 ust. 1, o ile pojazd zautomatyzowany lub pojazd w pełni zautomatyzowany, nad którym będą prowadzone prace badawcze, został uprzednio dopuszczony do ruchu na jego podstawie;
 - **10)** dowód wniesienia opłaty, o której mowa w ust. 8.
 
-15. Składający oświadczenie, o którym mowa w ust. 13 pkt 6 lub ust. 14 pkt 6, jest obowiązany do zawarcia w nim klauzuli następującej treści: „Świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia, wynikającej z art. 233 § 6 Kodeksu karnego, oświadczam, że każdy z pojazdów zautomatyzowanych lub pojazdów w pełni zautomatyzowanych, nad którymi będą prowadzone prace badawcze, spełnia warunki określone w art. 66 ust. 1 i ust. 4 pkt 1–4 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym oraz że posiadam udokumentowane prawo do dysponowania tymi pojazdami.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń.
+15. Składający oświadczenie, o którym mowa w ust. 13 pkt 6 lub ust. 14 pkt 6, jest obowiązany do zawarcia w nim klauzuli następującej treści: „Świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia, wynikającej z art. 233 § 6 Kodeksu karnego, oświadczam, że każdy z pojazdów zautomatyzowanych lub pojazdów w pełni zautomatyzowanych, nad którymi będą prowadzone prace badawcze, spełnia warunki określone w art. 66 ust. 1 i ust. 4 pkt 1– 4 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym oraz że posiadam udokumentowane prawo do dysponowania tymi pojazdami.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń.
 
 16. Składający oświadczenie, o którym mowa w ust. 13 pkt 7 lub ust. 14 pkt 7, jest obowiązany do zawarcia w nim klauzuli następującej treści: „Świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia, wynikającej z art. 233 § 6 Kodeksu karnego, oświadczam, że zostały przeprowadzone wewnętrzne testy symulacyjne i próby fizyczne na zamkniętych drogach lub torach testowych każdego z pojazdów zautomatyzowanych lub pojazdów w pełni zautomatyzowanych, nad którymi będą prowadzone prace badawcze.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń.
 
@@ -1971,7 +2020,8 @@ source: pdf
 
 26. Minister właściwy do spraw transportu określi, w drodze rozporządzenia, wysokość opłat za:
 
-- **1)** wydanie zezwolenia, o którym mowa w ust. 1, dla poszczególnych obszarów, o których mowa w ust. 23 pkt 1, z uwzględnieniem wielkości obszaru oraz okresu, na jaki zezwolenie będzie wydane, i liczby pojazdów zautomatyzowanych lub pojazdów w pełni zautomatyzowanych, nad którymi będą prowadzone prace badawcze i wskazanych w zezwoleniu, mając na uwadze poziom automatyzacji tych pojazdów oraz nakład pracy i koszty wydania zezwolenia; 2) zmianę zezwolenia, o którym mowa w ust. 1, mając na uwadze nakład pracy w ramach rozpatrywania wniosku o tę zmianę i koszty zmiany tego zezwolenia.
+- **1)** wydanie zezwolenia, o którym mowa w ust. 1, dla poszczególnych obszarów, o których mowa w ust. 23 pkt 1, z uwzględnieniem wielkości obszaru oraz okresu, na jaki zezwolenie będzie wydane, i liczby pojazdów zautomatyzowanych lub pojazdów w pełni zautomatyzowanych, nad którymi będą prowadzone prace badawcze i wskazanych w zezwoleniu, mając na uwadze poziom automatyzacji tych pojazdów oraz nakład pracy i koszty wydania zezwolenia;
+- **2)** zmianę zezwolenia, o którym mowa w ust. 1, mając na uwadze nakład pracy w ramach rozpatrywania wniosku o tę zmianę i koszty zmiany tego zezwolenia.
 
 **Art. 65m.**
 
@@ -2037,7 +2087,13 @@ source: pdf
 
 14. Oświadczenia o zachowaniu poufności i braku konfliktu interesów podlegają ocenie właściwego organu, o którym mowa w ust. 11 pkt 1 lub 2, pod względem możliwości wystąpienia w trakcie prowadzonego postępowania administracyjnego lub planowanej kontroli lub monitorowania prac badawczych. W przypadku stwierdzenia konfliktu interesów lub naruszenia obowiązku zachowania poufności osoba, o której mowa w ust. 8, podlega wyłączeniu z postępowania administracyjnego, nie uczestniczy w przeprowadzaniu kontroli lub monitorowaniu prac badawczych.
 
-15. Dyrektor Instytut Transportu Samochodowego w ramach prowadzonych działań zapewnia zachowanie w poufności danych i informacji pozyskanych w ramach realizacji zadań i obowiązków, o których mowa w ust. 3 pkt 1 i 2 oraz art. 65l ust. 10, jak również pozyskanych w związku z tymi działaniami oraz po ich zakończeniu, a także niewykorzystywanie tych danych i informacji przez Instytut Transportu Samochodowego w zakresie prowadzonych działań oraz w celach, innych niż określone w ustawie. 16. W przypadku gdy Instytut Transportu Samochodowego poniósł szkodę wskutek naruszenia obowiązków, o których mowa w ust. 8, może dochodzić od osób, które naruszyły te obowiązki, wyrównania tej szkody na zasadach określonych w przepisach działu piątego rozdziału I ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, 807, 1423 i 1661). < Art. 65n. 1. Organizator prac badawczych jest obowiązany:
+15. Dyrektor Instytut Transportu Samochodowego w ramach prowadzonych działań zapewnia zachowanie w poufności danych i informacji pozyskanych w ramach realizacji zadań i obowiązków, o których mowa w ust. 3 pkt 1 i 2 oraz art. 65l ust. 10, jak również pozyskanych w związku z tymi działaniami oraz po ich zakończeniu, a także niewykorzystywanie tych danych i informacji przez Instytut Transportu Samochodowego w zakresie prowadzonych działań oraz w celach, innych niż określone w ustawie.
+
+16. W przypadku gdy Instytut Transportu Samochodowego poniósł szkodę wskutek naruszenia obowiązków, o których mowa w ust. 8, może dochodzić od osób, które naruszyły te obowiązki, wyrównania tej szkody na zasadach określonych w przepisach działu piątego rozdziału I ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, 807, 1423 i 1661).
+
+**Art. 65n.**
+
+1. Organizator prac badawczych jest obowiązany:
 
 - **1)** wyposażyć pojazd zautomatyzowany albo pojazd w pełni zautomatyzowany, nad którym są prowadzone prace badawcze, w elektroniczny rejestrator, który rejestruje i przechowuje obraz z przodu, z tyłu i z wnętrza pojazdu oraz dźwięk z wnętrza pojazdu;
 - **2)** prowadzić wewnętrzne testy symulacyjne i próby fizyczne na zamkniętych drogach lub torach testowych;
@@ -2151,7 +2207,7 @@ source: pdf
 
 6. Ministrowie Obrony Narodowej oraz właściwy do spraw wewnętrznych w porozumieniu z ministrem właściwym do spraw transportu określą, w drodze rozporządzenia, warunki techniczne pojazdów specjalnych i używanych do celów specjalnych Sił Zbrojnych Rzeczypospolitej Polskiej.
 
-7. Minister właściwy do spraw wewnętrznych, Minister Obrony Narodowej, minister właściwy do spraw finansów publicznych oraz Minister Sprawiedliwości, w porozumieniu z ministrem właściwym do spraw transportu, określą, w drodze rozporządzenia, warunki techniczne pojazdów specjalnych i używanych do celów specjalnych Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Służby Ochrony Państwa, Krajowej Administracji Skarbowej, Służby Więziennej [i straży pożarnej]< , jednostek ochrony przeciwpożarowej, podmiotów uprawnionych do wykonywania ratownictwa wodnego, podmiotów uprawnionych do wykonywania ratownictwa górskiego i Morskiej Służby Poszukiwania i Ratownictwa>.
+7. Minister właściwy do spraw wewnętrznych, Minister Obrony Narodowej, minister właściwy do spraw finansów publicznych oraz Minister Sprawiedliwości, w porozumieniu z ministrem właściwym do spraw transportu, określą, w drodze rozporządzenia, warunki techniczne pojazdów specjalnych i używanych do celów specjalnych Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Służby Ochrony Państwa, Krajowej Administracji Skarbowej, Służby Więziennej, jednostek ochrony przeciwpożarowej, podmiotów uprawnionych do wykonywania ratownictwa wodnego, podmiotów uprawnionych do wykonywania ratownictwa górskiego i Morskiej Służby Poszukiwania i Ratownictwa.
 
 8. W rozporządzeniach, o których mowa w ust. 5–7, należy uwzględnić w szczególności:
 
@@ -2272,7 +2328,7 @@ source: pdf
 
 3. Pojazd niewymieniony w ust. 1, przyczepa motocyklowa oraz przyczepa specjalna przeznaczona do ciągnięcia przez ciągnik rolniczy lub pojazd wolnobieżny jest dopuszczony do ruchu, jeżeli odpowiada warunkom określonym w art. 66.
 
-4. [Zespół pojazdów składający się z pojazdu samochodowego o dopuszczalnej masie całkowitej nieprzekraczającej 3,5 t i przyczepy albo autobusu i przyczepy może być dopuszczony do ruchu po uzyskaniu odpowiedniej adnotacji w dowodzie rejestracyjnym pojazdu silnikowego, dokonanej na podstawie przeprowadzonego badania technicznego.] <Zespół pojazdów składający się z pojazdu samochodowego o dopuszczalnej masie całkowitej nieprzekraczającej 3,5 t i przyczepy albo autobusu i przyczepy może być dopuszczony do ruchu po uzyskaniu odpowiedniej adnotacji w dowodzie rejestracyjnym pojazdu silnikowego, dokonanej na podstawie informacji zawartej w jednym z dokumentów, o którym mowa w art. 72 ust. 1 pkt 3, albo na podstawie przeprowadzonego badania technicznego.> Przepis ten nie dotyczy motocykla.
+4. Zespół pojazdów składający się z pojazdu samochodowego o dopuszczalnej masie całkowitej nieprzekraczającej 3,5 t i przyczepy albo autobusu i przyczepy może być dopuszczony do ruchu po uzyskaniu odpowiedniej adnotacji w dowodzie rejestracyjnym pojazdu silnikowego, dokonanej na podstawie informacji zawartej w jednym z dokumentów, o którym mowa w art. 72 ust. 1 pkt 3, albo na podstawie przeprowadzonego badania technicznego. Przepis ten nie dotyczy motocykla.
 
 4a. Przepis ust. 4 dotyczy także ciągnika rolniczego i pojazdu wolnobieżnego wchodzącego w skład kolejki turystycznej. W przypadku ciągnika rolniczego może być on dopuszczony do ruchu po uzyskaniu odpowiedniej adnotacji w dowodzie rejestracyjnym o ograniczeniu prędkości konstrukcyjnej do 25 km/h.
 
@@ -2314,7 +2370,8 @@ source: pdf
 - **1)** pojazdu, który był już zarejestrowany na terytorium Rzeczypospolitej Polskiej – w zakresie ust. 1 pkt 3;
 - **1a)** pojazdu, który był już zarejestrowany na terytorium Rzeczypospolitej Polskiej i od ostatniej rejestracji nie nastąpiła zmiana właściciela tego pojazdu, w przypadku gdy przerejestrowanie pojazdu jest dokonywane na wniosek właściciela tego pojazdu w związku ze zmianą jego miejsca zamieszkania (siedziby) – w zakresie dowodu własności pojazdu, o którym mowa w ust. 1 pkt 1;
 - **2)** pojazdu zakupionego po przepadku na rzecz Skarbu Państwa lub na rzecz jednostki samorządu terytorialnego – w zakresie ust. 1 pkt 5;
-- **2a)** pojazdu, którego własność przeszła na gminę na podstawie art. 50a ust. 2 zdanie drugie – w zakresie ust. 1 pkt 5; 2b) pojazdu, wobec którego sąd orzekł przepadek na rzecz powiatu w związku z wnioskiem, o którym mowa w art. 130a ust. 10 zdanie pierwsze – w zakresie ust. 1 pkt 5;
+- **2a)** pojazdu, którego własność przeszła na gminę na podstawie art. 50a ust. 2 zdanie drugie – w zakresie ust. 1 pkt 5;
+- **2b)** pojazdu, wobec którego sąd orzekł przepadek na rzecz powiatu w związku z wnioskiem, o którym mowa w art. 130a ust. 10 zdanie pierwsze – w zakresie ust. 1 pkt 5;
 - **3)** pojazdu zakupionego od Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Służby Wywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Krajowej Administracji Skarbowej lub Sił Zbrojnych Rzeczypospolitej Polskiej – w zakresie ust. 1 pkt 5;
 - **4)** (uchylony)
 - **5)** pojazdu wycofanego czasowo z ruchu – w zakresie ust. 1 pkt 5; w tym przypadku zamiast dowodu rejestracyjnego wymaga się przedstawienia decyzji o czasowym wycofaniu pojazdu z ruchu;
@@ -2347,7 +2404,9 @@ source: pdf
 
 **Art. 73.**
 
-1. Rejestracji pojazdu dokonuje, na wniosek właściciela pojazdu, starosta właściwy ze względu na miejsce jego stałego zamieszkania (siedzibę) lub czasowego zamieszkania, wydając decyzję o rejestracji pojazdu, dowód rejestracyjny i zalegalizowane tablice (tablicę) rejestracyjne. [1a. Składający wniosek o rejestrację pojazdu może wnioskować o zachowanie dotychczasowego numeru rejestracyjnego, w tym tablic (tablicy) rejestracyjnych, jeżeli pojazd był już zarejestrowany na terytorium Rzeczypospolitej Polskiej i posiada tablice (tablicę) rejestracyjne zgodne z przepisami wydanymi na podstawie art. 76 ust. 1 pkt 1 lit. a oraz utrzymane w należytym stanie i czytelne. W takim przypadku starosta, dokonując rejestracji pojazdu, wydaje decyzję o rejestracji pojazdu i dowód rejestracyjny oraz dokonuje legalizacji dotychczasowych tablic (tablicy) rejestracyjnych. Jeżeli tablice (tablica) rejestracyjne nie są zgodne z przepisami wydanymi na podstawie art. 76 ust. 1 pkt 1 lit. a albo nie są utrzymane w należytym stanie, albo nie są czytelne, stosuje się przepis ust. 1.] <1a. Składający wniosek o rejestrację pojazdu może wnioskować o zachowanie dotychczasowego numeru rejestracyjnego, w tym tablic (tablicy) rejestracyjnych, jeżeli pojazd był już zarejestrowany na terytorium Rzeczypospolitej Polskiej i posiada tablice (tablicę) rejestracyjne zgodne z przepisami wydanymi na podstawie art. 76 ust. 1 pkt 1 lit. a. Do wniosku o rejestrację pojazdu właściciel pojazdu załącza oświadczenie, że posiada tablice (tablicę) rejestracyjne utrzymane w należytym stanie i czytelne, a umieszczony na nich znak legalizacyjny nie jest uszkodzony. Starosta, dokonując rejestracji pojazdu, wydaje decyzję o rejestracji pojazdu i dowód rejestracyjny. Jeżeli do wniosku o rejestrację pojazdu nie dołączono oświadczenia albo posiadane tablice (tablica) rejestracyjne nie są zgodne z przepisami wydanymi na podstawie art. 76 ust. 1 pkt 1 lit. a, stosuje się przepis ust. 1.> <1aa. Oświadczenie, o którym mowa w ust. 1a zdanie drugie, składa się pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń.> <1ab. Wniosek, o którym mowa w ust. 1, składa się:
+1. Rejestracji pojazdu dokonuje, na wniosek właściciela pojazdu, starosta właściwy ze względu na miejsce jego stałego zamieszkania (siedzibę) lub czasowego zamieszkania, wydając decyzję o rejestracji pojazdu, dowód rejestracyjny i zalegalizowane tablice (tablicę) rejestracyjne.
+
+1a. Składający wniosek o rejestrację pojazdu może wnioskować o zachowanie dotychczasowego numeru rejestracyjnego, w tym tablic (tablicy) rejestracyjnych, jeżeli pojazd był już zarejestrowany na terytorium Rzeczypospolitej Polskiej i posiada tablice (tablicę) rejestracyjne zgodne z przepisami wydanymi na podstawie art. 76 ust. 1 pkt 1 lit. a. Do wniosku o rejestrację pojazdu właściciel pojazdu załącza oświadczenie, że posiada tablice (tablicę) rejestracyjne utrzymane w należytym stanie i czytelne, a umieszczony na nich znak legalizacyjny nie jest uszkodzony. Starosta, dokonując rejestracji pojazdu, wydaje decyzję o rejestracji pojazdu i dowód rejestracyjny. Jeżeli do wniosku o rejestrację pojazdu nie dołączono oświadczenia albo posiadane tablice (tablica) rejestracyjne nie są zgodne z przepisami wydanymi na podstawie art. 76 ust. 1 pkt 1 lit. a, stosuje się przepis ust. 1. 1aa. Oświadczenie, o którym mowa w ust. 1a zdanie drugie, składa się pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń. <1ab. Wniosek, o którym mowa w ust. 1, składa się:
 
 - **1)** za pomocą usługi udostępnionej przez ministra właściwego do spraw informatyzacji umożliwiającej złożenie wniosku o rejestrację pojazdu, za pośrednictwem tego ministra, za pomocą środków komunikacji elektronicznej, po uwierzytelnieniu na zasadach określonych w art. 20a ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703) lub
 - **2)** w formie dokumentu utrwalonego w postaci elektronicznej, przy użyciu formularza utrwalonego w postaci elektronicznej wypełnianego przez starostę na podstawie danych podanych przez wnioskodawcę, dokumentów, o których mowa w art. 72 ust. 1 i 1b–3, lub danych udostępnionych w systemie teleinformatycznym obsługującym centralną ewidencję pojazdów, podpisanego przez wnioskodawcę. 1ac. Podpisanie wniosku, o którym mowa w ust. 1ab pkt 2, odbywa się za pomocą urządzenia umożliwiającego złożenie podpisu odwzorowującego elektronicznie podpis własnoręczny. 1ad. Złożenie podpisu pod wnioskiem o rejestrację pojazdu za pomocą urządzenia, o którym mowa w ust. 1ac, jest równoznaczne ze złożeniem podpisu własnoręcznego. 1ae. Urządzenie, o którym mowa w ust. 1ac, zapewnia integralność danych stanowiących odwzorowanie podpisu własnoręcznego wnioskodawcy z dokumentem utrwalonym w postaci elektronicznej stanowiącym wniosek o rejestrację pojazdu. 1af. W przypadku braku możliwości złożenia podpisu w sposób, o którym mowa w ust. 1ac, na wydruku dokumentu utrwalonego w postaci elektronicznej, o którym mowa w ust. 1ab pkt 2, składa się podpis własnoręczny. 1ag. Minister właściwy do spraw informatyzacji może udostępnić usługę, o której mowa w ust. 1ab pkt 1, umożliwiającą złożenie wniosku o rejestrację pojazdu przy użyciu:
@@ -2543,7 +2602,9 @@ source: pdf
 
 1. Czasowej rejestracji pojazdu dokonuje, w przypadkach określonych w ust. 2, organ rejestrujący właściwy ze względu na miejsce stałego zamieszkania (siedzibę) lub czasowego zamieszkania właściciela pojazdu, wydając decyzję o czasowej rejestracji pojazdu, pozwolenie czasowe i zalegalizowane tablice (tablicę) rejestracyjne.
 
-1a. W przypadku, o którym mowa w ust. 2 pkt 2 lit. b, czasowej rejestracji może dokonać również organ rejestrujący właściwy ze względu na miejsce zakupu pojazdu lub jego odbioru na terytorium Rzeczypospolitej Polskiej. <1b. W przypadku, o którym mowa w ust. 2 pkt 2 lit. a albo c, gdy właściciel pojazdu nie ma miejsca stałego zamieszkania (siedziby) lub czasowego zamieszkania na terytorium Rzeczypospolitej Polskiej, czasowej rejestracji dokonuje organ rejestrujący właściwy ze względu na miejsce zakupu pojazdu lub jego odbioru na terytorium Rzeczypospolitej Polskiej.>
+1a. W przypadku, o którym mowa w ust. 2 pkt 2 lit. b, czasowej rejestracji może dokonać również organ rejestrujący właściwy ze względu na miejsce zakupu pojazdu lub jego odbioru na terytorium Rzeczypospolitej Polskiej.
+
+1b. W przypadku, o którym mowa w ust. 2 pkt 2 lit. a albo c, gdy właściciel pojazdu nie ma miejsca stałego zamieszkania (siedziby) lub czasowego zamieszkania na terytorium Rzeczypospolitej Polskiej, czasowej rejestracji dokonuje organ rejestrujący właściwy ze względu na miejsce zakupu pojazdu lub jego odbioru na terytorium Rzeczypospolitej Polskiej.
 
 2. Czasowej rejestracji dokonuje się:
 
@@ -2559,14 +2620,17 @@ source: pdf
 
 2c. Przepisów ust. 2a i 2b nie stosuje się w przypadku wniosku o rejestrację pojazdu złożonego przez salon sprzedaży pojazdów samochodowych, przyczep lub motorowerów lub uprawnionego przedstawiciela tego salonu, o którym mowa w art. 73c ust. 1 pkt 1. 2ca. Czasowej rejestracji samochodu osobowego przeznaczonego do zawodów sportowych dokonuje się na wniosek właściciela pojazdu, w celu dopuszczenia do ruchu drogowego na czas trwania imprez organizowanych przez polski związek sportowy w rozumieniu przepisów ustawy z dnia 25 czerwca 2010 r. o sporcie, na wyznaczonych drogach umożliwiających dojazd, o których mowa w art. 65a ust. 3 pkt 3 lit. j.
 
-2d. [Organ rejestrujący nie dokonuje czasowej rejestracji, o której mowa w ust. 2 pkt 1, w przypadku gdy są spełnione jednocześnie następujące warunki:] <Organ rejestrujący, z uwzględnieniem ust. 2g, nie dokonuje czasowej rejestracji, o której mowa w ust. 2 pkt 1, w przypadku gdy są spełnione jednocześnie następujące warunki:>
+2d. Organ rejestrujący, z uwzględnieniem ust. 2g, nie dokonuje czasowej rejestracji, o której mowa w ust. 2 pkt 1, w przypadku gdy są spełnione jednocześnie następujące warunki:
 
 - **1)** pojazd był ostatnio zarejestrowany na terytorium Rzeczypospolitej Polskiej, a właściciel pojazdu albo podmiot, o którym mowa w art. 73 ust. 2 i 5, składając wniosek o rejestrację pojazdu, wnioskują o zachowanie dotychczasowego numeru rejestracyjnego;
 - **2)** organ rejestrujący pozytywnie zweryfikował w dniu złożenia wniosku o rejestrację pojazdu dane zawarte w dotychczasowym dowodzie rejestracyjnym w centralnej ewidencji pojazdów;
-- **3)** w dotychczasowym dowodzie rejestracyjnym jest miejsce na dokonanie przez organ rejestrujący adnotacji o treści: „W dniu ... złożono wniosek o rejestrację pojazdu w ...” oraz wpisanie daty i nazwy urzędu obsługującego organ dokonujący adnotacji. <2da. Przepisu ust. 2d pkt 3 nie stosuje się w przypadku, gdy właściciel pojazdu albo podmiot, o którym mowa w art. 73 ust. 2 i 5, złożył wniosek o rejestrację pojazdu za pomocą usługi udostępnionej przez ministra właściwego do spraw informatyzacji, o której mowa w art. 73 ust. 1ab pkt 1, wnioskując o zachowanie dotychczasowego numeru rejestracyjnego.> 2e. W przypadku, o którym mowa w ust. 2d, organ rejestrujący: [1) dokonuje legalizacji dotychczasowych tablic (tablicy) rejestracyjnych;]
+- **3)** w dotychczasowym dowodzie rejestracyjnym jest miejsce na dokonanie przez organ rejestrujący adnotacji o treści: „W dniu ... złożono wniosek o rejestrację pojazdu w ...” oraz wpisanie daty i nazwy urzędu obsługującego organ dokonujący adnotacji. <2da. Przepisu ust. 2d pkt 3 nie stosuje się w przypadku, gdy właściciel pojazdu albo podmiot, o którym mowa w art. 73 ust. 2 i 5, złożył wniosek o rejestrację pojazdu za pomocą usługi udostępnionej przez ministra właściwego do spraw informatyzacji, o której mowa w art. 73 ust. 1ab pkt 1, wnioskując o zachowanie dotychczasowego numeru rejestracyjnego.> 2e. W przypadku, o którym mowa w ust. 2d, organ rejestrujący:
+- **1)** (uchylony)
 - **2)** wydaje decyzję o rejestracji pojazdu i dowód rejestracyjny.
 
-2f. Właściciel pojazdu albo podmiot, o którym mowa w art. 73 ust. 2 i 5, są obowiązani odebrać decyzję o rejestracji pojazdu i dowód rejestracyjny w terminie 30 dni od dnia złożenia wniosku o rejestrację pojazdu. <2g. Organ rejestrujący w przypadku spełnienia warunków, o których mowa w ust. 2d, na wniosek właściciela pojazdu albo podmiotu, o którym mowa w art. 73 ust. 2 i 5, wydaje decyzję o czasowej rejestracji pojazdu i pozwolenie czasowe.>
+2f. Właściciel pojazdu albo podmiot, o którym mowa w art. 73 ust. 2 i 5, są obowiązani odebrać decyzję o rejestracji pojazdu i dowód rejestracyjny w terminie 30 dni od dnia złożenia wniosku o rejestrację pojazdu.
+
+2g. Organ rejestrujący w przypadku spełnienia warunków, o których mowa w ust. 2d, na wniosek właściciela pojazdu albo podmiotu, o którym mowa w art. 73 ust. 2 i 5, wydaje decyzję o czasowej rejestracji pojazdu i pozwolenie czasowe.
 
 3. Czasowej rejestracji dokonuje się na okres nieprzekraczający 30 dni. Termin ten może być jednorazowo przedłużony o 14 dni w celu wyjaśnienia spraw związanych z rejestracją pojazdu.
 
@@ -2574,7 +2638,7 @@ source: pdf
 
 4. (uchylony)
 
-5. Po upływie terminu czasowej rejestracji tablice rejestracyjne zwraca się do organu, który je wydał <, albo organu, który dokonuje rejestracji pojazdu> , z wyjątkiem przypadku, o którym mowa w ust. 2 pkt 2 lit. a.
+5. Po upływie terminu czasowej rejestracji tablice rejestracyjne zwraca się do organu, który je wydał, albo organu, który dokonuje rejestracji pojazdu, z wyjątkiem przypadku, o którym mowa w ust. 2 pkt 2 lit. a.
 
 6. W przypadku gdy właściciel pojazdu zamierza skorzystać z wyrejestrowania pojazdu z urzędu, o którym mowa w art. 79 ust. 3b, składając wniosek o czasową rejestrację pojazdu, o którym mowa w ust. 2 pkt 2 lit. a, składa oświadczenie, że pojazd zostanie wywieziony za granicę. Oświadczenie to składa się pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń.
 
@@ -3021,14 +3085,14 @@ source: pdf
     - **e)** dane zakładu ubezpieczeń, który zawarł umowę,
     - **f)** dane o umowie;
 
-- **7)** o zastawach rejestrowych ustanowionych na pojeździe:
+- **7)** o zastawach rejestrowych ustanowionych na pojeździe: poz. 1073),
     - **a)** dane o pojeździe, na którym ustanowiono zastaw rejestrowy,
     - **c)** numer pozycji w rejestrze zastawów,
     - **d)** datę dokonania wpisu w rejestrze zastawów,
     - **e)** imię i nazwisko (nazwę lub firmę) zastawnika,
     - **f)** numer PESEL zastawnika,
     - **g)** numer identyfikacyjny REGON zastawnika,
-    - **h)** datę wykreślenia zastawu z rejestru zastawów,
+    - **h)** datę wykreślenia zastawu z rejestru zastawów, <ha) datę zamieszczenia adnotacji, o której mowa w art. 41 ust. 2aa ustawy z dnia 6 grudnia 1996 r. o zastawie rejestrowym i rejestrze zastawów (Dz. U. z 2018 r. poz. 2017, z 2025 r. poz. 1792 oraz z 2026 r.
     - **i)** nazwę (oznaczenie) sądu, który dokonał wpisu;
 
 - **8)** o dokumentach pojazdu:
@@ -3070,12 +3134,12 @@ source: pdf
 
 **Art. 80ba.** 1. Dane, o których mowa w art. 80b ust. 1, są przekazywane do ewidencji: [1) przez organ właściwy w sprawach rejestracji pojazdów – w zakresie danych, o których mowa w art. 80b ust. 1 pkt 1, pkt 2–5 z wyłączeniem daty zgonu, pkt 8, 8a, 9 i 9a, pkt 10 w zakresie terminu okresowego badania technicznego pojazdu w przypadku rejestracji pojazdu wcześniej niezarejestrowanego na terytorium Rzeczypospolitej Polskiej, pkt 12, 13, 17, 18 i 20;]
 
-- **1)** przez organ właściwy w sprawach rejestracji pojazdów – w zakresie danych, o których mowa w art. 80b ust. 1 pkt 1, pkt 2–5 z wyłączeniem daty zgonu, pkt 8, [8a, 9 i 9a] <8a i 8c–9a , pkt 10 w zakresie terminu okresowego badania technicznego pojazdu w przypadku rejestracji pojazdu wcześniej niezarejestrowanego na terytorium Rzeczypospolitej Polskiej, pkt 12, 13, 17, 18, 20 i 23;
+- **1)** przez organ właściwy w sprawach rejestracji pojazdów – w zakresie danych, o których mowa w art. 80b ust. 1 pkt 1, pkt 2–5 z wyłączeniem daty zgonu, pkt 8, 8a, 9 i 9a, pkt 10 w zakresie terminu okresowego badania technicznego pojazdu w przypadku rejestracji pojazdu wcześniej niezarejestrowanego na terytorium Rzeczypospolitej Polskiej, pkt 12, 13, 17, 18, 20 i 23;
 - **2)** przez zakłady ubezpieczeń – w zakresie danych, o których mowa w art. 80b ust. 1 pkt 6 i 11, oraz w przypadku zawierania umowy obowiązkowego ubezpieczenia odpowiedzialności cywilnej posiadaczy pojazdów dla pojazdu niezarejestrowanego także pkt 1 i 13;
 - **2a)** przez podmiot uprawniony, o którym mowa w art. 80s ust. 2, któremu wydano decyzję o profesjonalnej rejestracji pojazdów – w zakresie danych, o których mowa w art. 80b ust. 1 pkt 8b;
 - **3)** przez właściwą jednostkę organizacyjną Policji – w zakresie danych, o których mowa w art. 80b ust. 1 pkt 14;
 - **4)** przez właściwą jednostkę organizacyjną Policji, Straży Granicznej, Krajowej Administracji Skarbowej, Inspekcji Transportu Drogowego lub Żandarmerii Wojskowej – w zakresie danych, o których mowa w art. 80b ust. 1 pkt 15 i 15a;
-- **5)** przez centralną informację o zastawach rejestrowych, za pośrednictwem systemu teleinformatycznego Ministra Sprawiedliwości, niezwłocznie po dokonaniu przez sąd wpisu zastawu rejestrowego do rejestru zastawów – w zakresie danych, o których mowa w art. 80b ust. 1 pkt 7;
+- **5)** przez centralną informację o zastawach rejestrowych, za pośrednictwem systemu teleinformatycznego Ministra Sprawiedliwości, niezwłocznie po dokonaniu przez sąd wpisu zastawu rejestrowego do rejestru zastawów albo zamieszczeniu w systemie teleinformatycznym adnotacji, o której mowa w art. 41 ust. 2aa ustawy z dnia 6 grudnia 1996 r. o zastawie rejestrowym i rejestrze zastawów – w zakresie danych, o których mowa w art. 80b ust. 1 pkt 7;
 - **6)** przez stacje kontroli pojazdów – z wyłączeniem pojazdów, o których mowa w art. 73 ust. 3 – w zakresie danych, o których mowa w art. 80b ust. 1 pkt 10, 15 i 21, oraz w przypadku przeprowadzania badania technicznego lub dokonania odczytu drogomierza pojazdu niezarejestrowanego – także pkt 1 i 13;
 - **6a)** przez właściwą jednostkę organizacyjną Policji, Straży Granicznej, Inspekcji Transportu Drogowego, Żandarmerii Wojskowej lub Służby Celno-Skarbowej – w zakresie danych, o których mowa w art. 80b ust. 1 pkt 22, a w przypadku odczytu drogomierza pojazdu niezarejestrowanego – także pkt 1 i 13;
 - **7)** przez Ubezpieczeniowy Fundusz Gwarancyjny – w zakresie danych, o których mowa w art. 80b ust. 1 pkt 11.
@@ -3263,7 +3327,8 @@ source: pdf
 - **24)** Prezesowi Głównego Urzędu Statystycznego;
 - **25)** zakładom ubezpieczeń;
 - **26)** stacjom kontroli pojazdów;
-- **27)** Dyrektorowi Transportowego Dozoru Technicznego; < 27a) Krajowemu Koordynatorowi Prac Badawczych;>
+- **27)** Dyrektorowi Transportowego Dozoru Technicznego;
+- **27a)** Krajowemu Koordynatorowi Prac Badawczych;
 - **28)** organom właściwym w sprawach realizacji zadań związanych z funkcjonowaniem stref płatnego parkowania;
 - **29)** ministrowi właściwemu do spraw zabezpieczenia społecznego, kierownikowi ośrodka pomocy społecznej, a w przypadku przekształcenia ośrodka pomocy społecznej w centrum usług społecznych na podstawie przepisów ustawy z dnia 19 lipca 2019 r. o realizowaniu usług społecznych przez centrum usług społecznych (Dz. U. poz. 1818) – dyrektorowi centrum usług społecznych lub pracownikowi socjalnemu;
 - **30)** organowi prowadzącemu Rejestr Zastawów Skarbowych;
@@ -3553,18 +3618,19 @@ source: pdf
 
 #### Rozdział 2d Profesjonalna rejestracja pojazdów
 
-**Art. 80s.** [1. Dokumentem stwierdzającym dopuszczenie do ruchu niezarejestrowanego wcześniej na terytorium Rzeczypospolitej Polskiej lub za granicą pojazdu samochodowego, motoroweru, ciągnika rolniczego lub przyczepy w celu wykonywania jazd testowych tymi pojazdami w ramach działalności prowadzonej przez podmiot uprawniony jest profesjonalny dowód rejestracyjny wraz z profesjonalnymi tablicami (tablicą) rejestracyjnymi.] <1. Dokumentem stwierdzającym dopuszczenie do ruchu pojazdu samochodowego, motoroweru, ciągnika rolniczego lub przyczepy w celu wykonywania jazd testowych tymi pojazdami w ramach działalności prowadzonej przez podmiot uprawniony jest profesjonalny dowód rejestracyjny wraz z profesjonalnymi tablicami (tablicą) rejestracyjnymi.> [2. Podmiotami uprawnionymi w ramach prowadzonej działalności do posługiwania się profesjonalnym dowodem rejestracyjnym i profesjonalnymi tablicami (tablicą) rejestracyjnymi są:
+**Art. 80s.**
 
-- **1)** przedsiębiorca posiadający na terytorium Rzeczypospolitej Polskiej siedzibę, a w przypadku przedsiębiorcy posiadającego siedzibę za granicą – oddział, zajmujący się produkcją, dystrybucją (sprzedażą prowadzoną w ramach handlu) lub badaniem pojazdów niezarejestrowanych wcześniej na terytorium Rzeczypospolitej Polskiej lub za granicą,
-- **2)** służba techniczna, o której mowa w art. 4 ustawy z dnia 14 kwietnia 2023 r. o systemach homologacji pojazdów oraz ich wyposażenia, albo jednostka badawcza producenta pojazdu, przedmiotu wyposażenia lub części przeprowadzająca badania pojazdu, przedmiotu wyposażenia lub części – zwani dalej „podmiotami uprawnionymi”.] <2. Podmiotami uprawnionymi w ramach prowadzonej działalności do posługiwania się profesjonalnym dowodem rejestracyjnym i profesjonalnymi tablicami (tablicą) rejestracyjnymi są:
+1. Dokumentem stwierdzającym dopuszczenie do ruchu pojazdu samochodowego, motoroweru, ciągnika rolniczego lub przyczepy w celu wykonywania jazd testowych tymi pojazdami w ramach działalności prowadzonej przez podmiot uprawniony jest profesjonalny dowód rejestracyjny wraz z profesjonalnymi tablicami (tablicą) rejestracyjnymi.
+
+2. Podmiotami uprawnionymi w ramach prowadzonej działalności do posługiwania się profesjonalnym dowodem rejestracyjnym i profesjonalnymi tablicami (tablicą) rejestracyjnymi są:
+
 - **1)** przedsiębiorca posiadający na terytorium Rzeczypospolitej Polskiej siedzibę, a w przypadku przedsiębiorcy posiadającego siedzibę za granicą – oddział, zajmujący się produkcją, dystrybucją (sprzedażą prowadzoną w ramach handlu) lub badaniem pojazdów w ramach prowadzonej działalności badawczo-rozwojowej w rozumieniu art. 4a pkt 26 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych,
 - **2)** służba techniczna, o której mowa w art. 4 ustawy z dnia 14 kwietnia 2023 r. o systemach homologacji pojazdów oraz ich wyposażenia, albo jednostka badawcza producenta pojazdu, przedmiotu wyposażenia lub części przeprowadzająca badania pojazdu, przedmiotu wyposażenia lub części – zwani dalej „podmiotami uprawnionymi”.
 
-3. Za przedsiębiorcę zajmującego się produkcją pojazdów, o którym mowa w ust. 2 pkt 1, uznaje się producenta pojazdu kompletnego, skompletowanego lub niekompletnego. [4. Przez jazdę testową rozumie się jazdę w ruchu drogowym pojazdem niezarejestrowanym wcześniej na terytorium Rzeczypospolitej Polskiej lub za granicą wykonywaną:
+3. Za przedsiębiorcę zajmującego się produkcją pojazdów, o którym mowa w ust. 2 pkt 1, uznaje się producenta pojazdu kompletnego, skompletowanego lub niekompletnego.
 
-- **1)** z wykorzystaniem profesjonalnego dowodu rejestracyjnego i profesjonalnych tablic (tablicy) rejestracyjnych,
-- **2)** w ramach działalności prowadzonej przez podmiot uprawniony w zakresie, o którym mowa w ust. 2,
-- **3)** przez podmiot uprawniony albo osoby, o których mowa w art. 80w ust. 2–4 – w celu przeprowadzenia testu produkowanego lub badanego pojazdu, w tym przedmiotu jego wyposażenia lub części, lub testu pojazdu będącego przedmiotem dystrybucji.] <4. Przez jazdę testową rozumie się jazdę w ruchu drogowym pojazdem wykonywaną:
+4. Przez jazdę testową rozumie się jazdę w ruchu drogowym pojazdem wykonywaną:
+
 - **1)** z wykorzystaniem profesjonalnego dowodu rejestracyjnego i profesjonalnych tablic (tablicy) rejestracyjnych,
 - **2)** w ramach działalności prowadzonej przez podmiot uprawniony w zakresie, o którym mowa w ust. 2,
 - **3)** przez podmiot uprawniony albo osoby, o których mowa w art. 80w ust. 2–4 – w celu przeprowadzenia testu produkowanego pojazdu, w tym przedmiotu jego wyposażenia lub części, lub testu pojazdu będącego przedmiotem dystrybucji lub badania pojazdu w ramach prowadzenia działalności badawczo-rozwojowej w rozumieniu art. 4a pkt 26 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych.
@@ -3574,15 +3640,13 @@ source: pdf
 6. Profesjonalny dowód rejestracyjny potwierdza prawo do wykonywania jazd testowych przez okres:
 
 - **1)** 30 dni od dnia wypełnienia blankietu profesjonalnego dowodu rejestracyjnego przez podmiot uprawniony, o którym mowa w ust. 2 pkt 1,
-- **2)** 6 miesięcy od dnia wypełnienia blankietu profesjonalnego dowodu rejestracyjnego przez podmiot uprawniony, o którym mowa w ust. 2 pkt 2 – jednak nie dłużej niż do dnia wygaśnięcia albo uchylenia decyzji o profesjonalnej rejestracji pojazdów, do której zostały wydane blankiety profesjonalnych dowodów rejestracyjnych. <7. Pojazdy wykorzystywane wyłącznie do prowadzenia działalności badawczo-rozwojowej w rozumieniu art. 4a pkt 26 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych podlegają wyłącznie rejestracji profesjonalnej.>
+- **2)** 6 miesięcy od dnia wypełnienia blankietu profesjonalnego dowodu rejestracyjnego przez podmiot uprawniony, o którym mowa w ust. 2 pkt 2 – jednak nie dłużej niż do dnia wygaśnięcia albo uchylenia decyzji o profesjonalnej rejestracji pojazdów, do której zostały wydane blankiety profesjonalnych dowodów rejestracyjnych.
 
-**Art. 80t.** [1. O decyzję o profesjonalnej rejestracji pojazdów może ubiegać się podmiot uprawniony, który:
+7. Pojazdy wykorzystywane wyłącznie do prowadzenia działalności badawczo-rozwojowej w rozumieniu art. 4a pkt 26 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych podlegają wyłącznie rejestracji profesjonalnej.
 
-- **1)** nie został prawomocnie skazany za przestępstwo przeciwko mieniu, przestępstwo przeciwko obrotowi gospodarczemu lub przestępstwo przeciwko wiarygodności dokumentów – dotyczy przedsiębiorcy, jeżeli jest on osobą fizyczną, albo członków władz organów osoby prawnej lub nieposiadającej osobowości prawnej jednostki organizacyjnej;
-- **2)** złożył oświadczenia, że:
-    - **a)** każdy z pojazdów, którymi będą wykonywane jazdy testowe, będzie spełniał warunki określone w art. 66, odpowiednie dla pojazdu, którym będą wykonywane te jazdy,
-    - **b)** będzie używał w ruchu drogowym z wykorzystaniem profesjonalnego dowodu rejestracyjnego tylko pojazdy niezarejestrowane wcześniej na terytorium Rzeczypospolitej Polskiej lub za granicą, dla których posiada udokumentowane prawo do dysponowania nimi, oraz wyłącznie w celu wykonywania jazd testowych,
-    - **c)** blankiety profesjonalnych dowodów rejestracyjnych będą wypełniane wyłącznie przez podmiot uprawniony albo osoby zatrudnione przez ten podmiot.] <1. O decyzję o profesjonalnej rejestracji pojazdów może ubiegać się podmiot uprawniony, który:
+**Art. 80t.**
+
+1. O decyzję o profesjonalnej rejestracji pojazdów może ubiegać się podmiot uprawniony, który:
 
 - **1)** nie został prawomocnie skazany za przestępstwo przeciwko mieniu, przestępstwo przeciwko obrotowi gospodarczemu lub przestępstwo przeciwko wiarygodności dokumentów – dotyczy przedsiębiorcy, jeżeli jest on osobą fizyczną, albo członków władz organów osoby prawnej lub nieposiadającej osobowości prawnej jednostki organizacyjnej;
 - **2)** złożył oświadczenia, że:
@@ -3648,7 +3712,9 @@ source: pdf
 
 1. W celu wykonania jazdy testowej danym pojazdem wypełnia się blankiet profesjonalnego dowodu rejestracyjnego.
 
-2. Jazda testowa może być wykonywana przez podmiot uprawniony albo przez jego pracownika. [3. W przypadku podmiotu uprawnionego zajmującego się produkcją pojazdów jazda testowa może być wykonywana także na podstawie umowy cywilnoprawnej.] <3. W przypadku podmiotu uprawnionego zajmującego się produkcją pojazdów lub badaniem pojazdów w ramach prowadzonej działalności badawczo-rozwojowej w rozumieniu art. 4a pkt 26 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych, jazda testowa może być wykonywana także na podstawie umowy cywilnoprawnej.>
+2. Jazda testowa może być wykonywana przez podmiot uprawniony albo przez jego pracownika.
+
+3. W przypadku podmiotu uprawnionego zajmującego się produkcją pojazdów lub badaniem pojazdów w ramach prowadzonej działalności badawczo-rozwojowej w rozumieniu art. 4a pkt 26 ustawy z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych, jazda testowa może być wykonywana także na podstawie umowy cywilnoprawnej.
 
 4. Dopuszcza się wykonywanie jazdy testowej przez osobę zainteresowaną zakupem pojazdu, pod warunkiem jej wykonywania w obecności podmiotu uprawnionego zajmującego się dystrybucją pojazdów albo jego pracownika.
 
@@ -4175,7 +4241,8 @@ source: pdf
 - **12)** pracowniach psychologicznych wykonujących badania psychologiczne w zakresie psychologii transportu;
 - **13)** ośrodkach doskonalenia techniki jazdy;
 - **14)** ośrodkach egzaminacyjnych i ich oddziałach terenowych;
-- **15)** ośrodkach szkolenia w zakresie świadectw kwalifikacji zawodowej.
+- **15)** ośrodkach szkolenia w zakresie świadectw kwalifikacji zawodowej;
+- **16)** branżowych centrach umiejętności w rozumieniu art. 4 pkt 30a ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe ‒ w zakresie świadectw kwalifikacji zawodowej.
 
 2. W ewidencji gromadzi się również identyfikator osoby lub podmiotu dokonujących w ewidencji zamieszczenia lub zmiany danych.
 
@@ -4385,7 +4452,13 @@ source: pdf
 - **4)** numer identyfikacyjny (REGON) ‒ o ile posiada;
 - **5)** wskazanie miejsca prowadzenia ośrodka szkolenia;
 - **6)** numer ewidencyjny;
-- **7)** o wpisach i skreśleniach.
+- **7)** o wpisach i skreśleniach.> <7c. W odniesieniu do podmiotów, o których mowa w ust. 1 pkt 16, gromadzi się następujące dane:
+- **1)** nazwę branżowego centrum umiejętności oraz oznaczenie jego adresu i siedziby;
+- **2)** numer identyfikujący branżowe centrum umiejętności, o którym mowa w przepisach wydanych na podstawie art. 39i ust. 1 ustawy z dnia 6 września 2001 r. o transporcie drogowym, umożliwiający dostęp do obsługi profilu kierowcy zawodowego;
+- **3)** numer identyfikacji podatkowej (NIP) ‒ o ile posiada;
+- **4)** numer identyfikacyjny (REGON) ‒ o ile posiada;
+- **5)** o zakazie prowadzenia szkolenia przez branżowe centrum umiejętności;
+- **6)** o wpisach i skreśleniach.
 
 8. Minister właściwy do spraw informatyzacji określi, w drodze rozporządzenia, szczegółowy katalog gromadzonych w ewidencji danych, o których mowa w:
 
@@ -4448,7 +4521,7 @@ source: pdf
     - **a)** art. 100aa ust. 4 pkt 17 w zakresie danych o instruktorze techniki jazdy i ośrodku doskonalenia techniki jazdy oraz w ust. 6 w stosunku do osób, o których mowa w art. 100aa ust. 1 pkt 9,
     - **b)** art. 100aa ust. 7 w stosunku do podmiotów, o których mowa w art. 100aa ust. 1 pkt 13,
 
-- **9)** wojewoda – w zakresie danych, o których mowa w: a) art. 100aa ust. 4 pkt 17 w zakresie danych o instruktorze techniki jazdy i ośrodku doskonalenia techniki jazdy oraz w ust. 6d, b) art. 100aa ust. 7 i ust. 7b; [10) marszałek województwa – w zakresie danych, o których mowa w: c) art. 100aa ust. 7a w stosunku do podmiotów, o których mowa w art. 100aa ust. 1 pkt 14;]
+- **9)** wojewoda – w zakresie danych, o których mowa w: a) art. 100aa ust. 4 pkt 17 w zakresie danych o instruktorze techniki jazdy i ośrodku doskonalenia techniki jazdy oraz w ust. 6d, b) art. 100aa ust. 7 i ust. 7b, c) art. 100aa ust. 7c w stosunku do podmiotów, o których mowa w art. 100aa ust. 1 pkt 16; [10) marszałek województwa – w zakresie danych, o których mowa w: c) art. 100aa ust. 7a w stosunku do podmiotów, o których mowa w art. 100aa ust. 1 pkt 14;]
     - **a)** art. 100aa ust. 6 w stosunku do osób, o których mowa w art. 100aa ust. 1 pkt 6–8,
     - **b)** art. 100aa ust. 7 w stosunku do podmiotów, o których mowa w art. 100aa ust. 1 pkt 12,
 
@@ -4465,7 +4538,9 @@ source: pdf
 
 - **15)** psycholog uprawniony, o którym mowa w art. 100aa ust. 1 pkt 8 – w zakresie danych, o których mowa w: 100aa ust. 1 pkt 1–3,
     - **a)** art. 100aa ust. 4 pkt 21 i 22 – w stosunku do osób, o których mowa w art.
-    - **b)** art. 100aa ust. 5 pkt 16 i 16a w zakresie orzeczeń psychologicznych – w stosunku do osób, o których mowa w art. 100aa ust. 1 pkt 4 i 4a.
+    - **b)** art. 100aa ust. 5 pkt 16 i 16a w zakresie orzeczeń psychologicznych – w stosunku do osób, o których mowa w art. 100aa ust. 1 pkt 4 i 4a;
+
+- **16)** branżowe centrum umiejętności w rozumieniu art. 4 pkt 30a ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe ‒ w zakresie danych, o których mowa w art. 100aa ust. 4 pkt 15 ‒ w stosunku do osób, o których mowa w art. 100aa ust. 1 pkt 4 i 4a.
 
 2. Dane, o których mowa w art. 100aa ust. 2 oraz ust. 7a pkt 4, są uzupełniane automatycznie przez system teleinformatyczny obsługujący ewidencję. [2a. Dane, o których mowa w art. 100aa ust. 4 pkt 7–12 i 14–22, ust. 5 pkt 13, 14, 16 i 18–24, ust. 6 pkt 5, ust. 7 pkt 4 i 5 oraz ust. 7a pkt 5, mogą zawierać dodatkowo dane uzupełniane automatycznie przez system teleinformatyczny obsługujący ewidencję.] <2a. Dane, o których mowa w art. 100aa ust. 4 pkt 7–12a i 14–22, ust. 5 pkt 13, 14, 16 i 18–24, ust. 6 pkt 5, ust. 7 pkt 4 i 5 oraz ust. 7a pkt 5, mogą zawierać dodatkowo dane uzupełniane automatycznie przez system teleinformatyczny obsługujący ewidencję.> <2a. Dane, o których mowa w art. 100aa ust. 4 pkt 7–12a i 14–22, ust. 5 pkt 13, 14, 16 i 18–24, ust. 6 pkt 9, ust. 6a pkt 6 i 8, ust. 6b pkt 9 i 10, ust. 6c pkt 8 i 9, ust. 6d pkt 7 i 10, ust. 6e pkt 6 i 8, ust. 7 pkt 8, ust. 7 pkt 9, ust. 7 pkt 9, ust. 7a pkt 5 oraz ust. 7b pkt 7, mogą zawierać dodatkowo dane uzupełniane automatycznie przez system teleinformatyczny obsługujący ewidencję.
 
@@ -5447,13 +5522,21 @@ source: pdf
 
 1. Policjant:
 
-- **1)** zatrzyma wydane w kraju prawo jazdy za pokwitowaniem w przypadku: o kierujących pojazdami, zgodnie z art. 98a ust. 5 lub 7 tej ustawy,> [d) przekroczenia przez kierującego pojazdem w okresie 1 roku od dnia wydania po raz pierwszy prawa jazdy liczby 20 punktów za naruszenie przepisów ruchu drogowego lub stwierdzenia, na podstawie prawomocnych rozstrzygnięć, że w okresie 2 lat od dnia wydania po raz pierwszy prawa jazdy popełnił on przestępstwo przeciwko bezpieczeństwu w komunikacji lub trzy wykroczenia określone w art. 86 § 1, 1a lub 2, art. 86b § 1, art. 87 § 1, art. 92a § 2, art. 92b, art. 97a lub art. 98 ustawy z dnia 20 maja 1971 r. – Kodeks wykroczeń (Dz. U. z 2023 r. poz. 2119),] <d) przekroczenia przez kierującego pojazdem w okresie 1 roku od dnia wydania po raz pierwszy prawa jazdy liczby 20 punktów za naruszenie przepisów ruchu drogowego lub stwierdzenia, na podstawie prawomocnych rozstrzygnięć, że w okresie próbnym, o którym mowa w art. 91 ust. 1 albo art. 92 ust. 1 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami, popełnił on: – przestępstwo przeciwko bezpieczeństwu w komunikacji lub – trzy wykroczenia określone w: – – art. 86 § 1, 1a lub 2, art. 86b § 1, art. 87 § 1, art. 92a § 2, art. 92b, art. 97a lub art. 98 ustawy z dnia 20 maja 1971 r. – Kodeks wykroczeń (Dz. U. z 2025 r. poz. 734), – – art. 90, art. 92 § 1 lub 2 lub art. 97 ustawy z dnia 20 maja 1971 r. – Kodeks wykroczeń, w związku z niestosowaniem się odpowiednio do art. 25 ust. 1–3 lub znaków drogowych regulujących pierwszeństwo przejazdu, sygnałów świetlnych zakazujących wjazdu za sygnalizator lub poleceń i sygnałów dawanych przez osoby kierujące ruchem lub uprawnione do jego kontroli,
+- **1)** zatrzyma wydane w kraju prawo jazdy za pokwitowaniem w przypadku:
     - **a)** uzasadnionego podejrzenia, że kierujący pojazdem znajduje się w stanie nietrzeźwości lub w stanie po użyciu alkoholu albo środka działającego podobnie do alkoholu,
-    - **b)** gdy upłynął termin ważności prawa jazdy, [c) przekroczenia przez kierującego pojazdem liczby 24 punktów za naruszenie przepisów ruchu drogowego w okresie 5 lat od wydania skierowania na kurs reedukacyjny, o którym mowa w art. 99 ust. 1 pkt 4 lit. a ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami,] <c) przekroczenia przez kierującego pojazdem liczby 24 punktów za naruszenie przepisów ruchu drogowego w okresie 5 lat od dnia wysłania informacji o obowiązku ukończenia kursu reedukacyjnego, o którym mowa w art. 98a ust. 3 ustawy z dnia 5 stycznia 2011 r.
-    - **e)** stwierdzenia braku dokumentu, o którym mowa w art. 38 ust. 1 pkt 3a lub 4a, lub prowadzenia pojazdu niewyposażonego w blokadę alkoholową w przypadku, o którym mowa w art. 13 ust. 5 pkt 7 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami, [f) popełnienia w okresie próbnym, o którym mowa w art. 91 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami, trzech wykroczeń przeciwko bezpieczeństwu w komunikacji lub jednego przestępstwa przeciwko bezpieczeństwu w komunikacji;] <f) uzasadnionego podejrzenia, że kierujący pojazdem znajdujący się w okresie próbnym, o którym mowa w art. 91 ust. 1 albo art. 92 ust. 1 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami, narusza zakaz, o którym mowa w art. 91 ust. 3 pkt 1 tej ustawy;>
+    - **b)** gdy upłynął termin ważności prawa jazdy,
+    - **c)** przekroczenia przez kierującego pojazdem liczby 24 punktów za naruszenie przepisów ruchu drogowego w okresie 5 lat od dnia wysłania informacji o obowiązku ukończenia kursu reedukacyjnego, o którym mowa w art. 98a ust. 3 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami, zgodnie z art. 98a ust. 5 lub 7 tej ustawy,
+    - **d)** przekroczenia przez kierującego pojazdem w okresie 1 roku od dnia wydania po raz pierwszy prawa jazdy liczby 20 punktów za naruszenie przepisów ruchu drogowego lub stwierdzenia, na podstawie prawomocnych rozstrzygnięć, że w okresie próbnym, o którym mowa w art. 91 ust. 1 albo art. 92 ust. 1 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami, popełnił on: – przestępstwo przeciwko bezpieczeństwu w komunikacji lub – trzy wykroczenia określone w: – – art. 86 § 1, 1a lub 2, art. 86b § 1, art. 87 § 1, art. 92a § 2, art. 92b, art. 97a lub art. 98 ustawy z dnia 20 maja 1971 r. – Kodeks wykroczeń (Dz. U. z 2025 r. poz. 734), – – art. 90, art. 92 § 1 lub 2 lub art. 97 ustawy z dnia 20 maja 1971 r. – Kodeks wykroczeń, w związku z niestosowaniem się odpowiednio do art. 25 ust. 1–3 lub znaków drogowych regulujących pierwszeństwo przejazdu, sygnałów świetlnych zakazujących wjazdu za sygnalizator lub poleceń i sygnałów dawanych przez osoby kierujące ruchem lub uprawnione do jego kontroli,
+    - **e)** stwierdzenia braku dokumentu, o którym mowa w art. 38 ust. 1 pkt 3a lub 4a, lub prowadzenia pojazdu niewyposażonego w blokadę alkoholową w przypadku, o którym mowa w art. 13 ust. 5 pkt 7 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami, [f) popełnienia w okresie próbnym, o którym mowa w art. 91 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami, trzech wykroczeń przeciwko bezpieczeństwu w komunikacji lub jednego przestępstwa przeciwko bezpieczeństwu w komunikacji;] <f) uzasadnionego podejrzenia, że kierujący pojazdem znajdujący się w okresie próbnym, o którym mowa w art. 91 ust. 1 albo art. 92 ust. 1 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami, narusza zakaz, o którym mowa w art. 91 ust. 4 lub 5 tej ustawy;>
 
-- **2)** zatrzyma wydane w kraju prawo jazdy za pokwitowaniem w przypadku ujawnienia czynu polegającego na: [a) kierowaniu pojazdem z prędkością przekraczającą dopuszczalną o więcej niż 50 km/h na obszarze zabudowanym lub] <a) kierowaniu pojazdem z prędkością przekraczającą dopuszczalną o więcej niż 50 km/h na obszarze zabudowanym lub na drodze jednojezdniowej dwukierunkowej poza obszarem zabudowanym lub > przepis nie dotyczy przewozu osób autobusem w publicznym transporcie zbiorowym w gminnych, powiatowych i wojewódzkich przewozach pasażerskich w rozumieniu ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym (Dz. U. z 2023 r. poz. 2778), o ile w pojeździe przewidziane są miejsca stojące, <c) kierowaniu pojazdem w sposób określony w art. 60 ust. 5;> 2a) zatrzyma wydane w kraju prawo jazdy za pokwitowaniem w przypadku ujawnienia podczas kontroli drogowej, że kierowca wykonujący przewóz drogowy, do którego mają zastosowanie przepisy rozporządzenia (WE) nr 561/2006 Parlamentu Europejskiego i Rady z dnia 15 marca 2006 r. w sprawie harmonizacji niektórych przepisów socjalnych odnoszących się do transportu drogowego oraz zmieniającego rozporządzenia Rady (EWG) nr 3821/85 i (WE) 2135/98, jak również uchylającego rozporządzenie Rady (EWG) nr 3820/85 (Dz. Urz. UE L 102 z 11.04.2006, str. 1, z późn. zm. ) lub umowy europejskiej dotyczącej pracy załóg pojazdów wykonujących międzynarodowe przewozy drogowe (AETR), sporządzonej w Genewie dnia 1 lipca 1970 r., podczas bieżącego dziennego czasu prowadzenia pojazdu wykonywał ten przewóz pojazdem wyposażonym w tachograf:
+- **2)** zatrzyma wydane w kraju prawo jazdy za pokwitowaniem w przypadku ujawnienia czynu polegającego na: przepis nie dotyczy przewozu osób autobusem w publicznym transporcie zbiorowym w gminnych, powiatowych i wojewódzkich przewozach pasażerskich w rozumieniu ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym (Dz. U. z 2023 r. poz. 2778), o ile w pojeździe przewidziane są miejsca stojące, lub
+    - **a)** kierowaniu pojazdem z prędkością przekraczającą dopuszczalną o więcej niż 50 km/h na obszarze zabudowanym, na drodze jednojezdniowej dwukierunkowej poza obszarem zabudowanym
     - **b)** przewożeniu osób w liczbie przekraczającej liczbę miejsc określoną w dowodzie rejestracyjnym (pozwoleniu czasowym) lub wynikającą z konstrukcyjnego przeznaczenia pojazdu niepodlegającego rejestracji;
+    - **c)** kierowaniu pojazdem w sposób określony w art. 60 ust. 5,
+    - **d)** objeżdżaniu opuszczonych zapór lub półzapór na przejeździe kolejowym, wjeżdżaniu na przejazd kolejowy, jeżeli opuszczanie zapór lub półzapór zostało rozpoczęte lub podnoszenie ich nie zostało zakończone, oraz wjeździe na przejazd kolejowy za sygnalizator lub za inne urządzenie nadające sygnały, przy sygnale czerwonym, czerwonym migającym lub dwóch na przemian migających sygnałach czerwonych lub
+    - **e)** wjeżdżaniu na przejazd kolejowy, jeżeli po jego drugiej stronie nie ma miejsca do kontynuowania jazdy;
+
+- **2a)** zatrzyma wydane w kraju prawo jazdy za pokwitowaniem w przypadku ujawnienia podczas kontroli drogowej, że kierowca wykonujący przewóz drogowy, do którego mają zastosowanie przepisy rozporządzenia (WE) nr 561/2006 Parlamentu Europejskiego i Rady z dnia 15 marca 2006 r. w sprawie harmonizacji niektórych przepisów socjalnych odnoszących się do transportu drogowego oraz zmieniającego rozporządzenia Rady (EWG) nr 3821/85 i (WE) 2135/98, jak również uchylającego rozporządzenie Rady (EWG) nr 3820/85 (Dz. Urz. UE L 102 z 11.04.2006, str. 1, z późn. zm. ) lub umowy europejskiej dotyczącej pracy załóg pojazdów wykonujących międzynarodowe przewozy drogowe (AETR), sporządzonej w Genewie dnia 1 lipca 1970 r., podczas bieżącego dziennego czasu prowadzenia pojazdu wykonywał ten przewóz pojazdem wyposażonym w tachograf:
     - **a)** wbrew obowiązkowi nie rejestrując za pomocą tachografu na wykresówce lub karcie kierowcy wskazań w zakresie prędkości pojazdu, aktywności kierowcy lub przebytej drogi,
     - **b)** używając cudzej karty kierowcy, używając co najmniej dwóch własnych kart kierowcy, używając cudzej wykresówki, używając jednocześnie kilku wykresówek,
     - **c)** korzystając z niedozwolonego urządzenia, przedmiotu lub zmienionego oprogramowania umożliwiającego lub powodującego podrabianie lub przerabianie danych rejestrowanych przez tachograf,
@@ -5466,7 +5549,7 @@ source: pdf
 - **1)** 5 – w przypadku przewożenia ich autobusem;
 - **2)** 2 – w przypadku przewożenia ich samochodem osobowym, samochodem ciężarowym lub w przyczepie ciągniętej przez ciągnik rolniczy lub pojazd wolnobieżny.
 
-3. Przepisu ust. 1 pkt 2 nie stosuje się, jeżeli kierujący pojazdem dopuścił się naruszenia, o którym mowa w tym przepisie, działając w celu uchylenia bezpośredniego niebezpieczeństwa grożącego dobru chronionemu prawem, jeżeli niebezpieczeństwa tego nie można było uniknąć inaczej, a poświęcone dobro w postaci bezpieczeństwa na drodze przedstawiało wartość niższą od dobra ratowanego.
+3. Przepisu ust. 1 pkt 2 lit. a–c nie stosuje się, jeżeli kierujący pojazdem dopuścił się naruszenia, o którym mowa w tym przepisie, działając w celu uchylenia bezpośredniego niebezpieczeństwa grożącego dobru chronionemu prawem, jeżeli niebezpieczeństwa tego nie można było uniknąć inaczej, a poświęcone dobro w postaci bezpieczeństwa na drodze przedstawiało wartość niższą od dobra ratowanego.
 
 4. Pokwitowanie zatrzymania prawa jazdy z przyczyn, o których mowa w ust. 1 pkt 1 lit. b oraz pkt 3, uprawnia do kierowania pojazdem w ciągu 7 dni.
 
@@ -5478,17 +5561,25 @@ source: pdf
 
 1. Policjant:
 
-- **1)** zatrzyma prawo jazdy wydane przez państwo inne niż Rzeczpospolita Polska za pokwitowaniem w przypadku: o kierujących pojazdami, zgodnie z art. 98a ust. 5 lub 7 tej ustawy,> [h) przekroczenia przez kierującego pojazdem w okresie 1 roku od dnia wydania po raz pierwszy prawa jazdy liczby 20 punktów za naruszenie przepisów ruchu drogowego lub stwierdzenia, na podstawie prawomocnych rozstrzygnięć, że w okresie 2 lat od dnia wydania po raz pierwszy prawa jazdy popełnił on przestępstwo przeciwko bezpieczeństwu w komunikacji lub trzy wykroczenia określone w art. 86 § 1, 1a lub 2, art. 86b § 1, art. 87 § 1, art. 92a § 2, art. 92b, art. 97a lub art. 98 ustawy z dnia 20 maja 1971 r. – Kodeks wykroczeń,] <h) przekroczenia przez kierującego pojazdem w okresie 1 roku od dnia wydania po raz pierwszy prawa jazdy liczby 20 punktów za naruszenie przepisów ruchu drogowego lub stwierdzenia, na podstawie prawomocnych rozstrzygnięć, że w okresie 2 lat od dnia wydania po raz pierwszy prawa jazdy popełnił on: – przestępstwo przeciwko bezpieczeństwu w komunikacji lub – trzy wykroczenia określone w: – – art. 86 § 1, 1a lub 2, art. 86b § 1, art. 87 § 1, art. 92a § 2, art. 92b, art. 97a lub art. 98 ustawy z dnia 20 maja 1971 r. – Kodeks wykroczeń, – – art. 90, art. 92 § 1 lub 2 lub art. 97 ustawy z dnia 20 maja 1971 r. – Kodeks wykroczeń, w związku z niestosowaniem się odpowiednio do art. 25 ust. 1–3 lub znaków drogowych regulujących pierwszeństwo przejazdu, sygnałów świetlnych zakazujących wjazdu za sygnalizator lub poleceń i sygnałów dawanych przez osoby kierujące ruchem lub uprawnione do jego kontroli,>
+- **1)** zatrzyma prawo jazdy wydane przez państwo inne niż Rzeczpospolita Polska za pokwitowaniem w przypadku:
     - **a)** uzasadnionego podejrzenia, że kierujący pojazdem znajduje się w stanie nietrzeźwości lub w stanie po użyciu alkoholu albo środka działającego podobnie do alkoholu,
     - **b)** stwierdzenia zniszczenia prawa jazdy w stopniu powodującym jego nieczytelność,
     - **c)** podejrzenia podrobienia lub przerobienia prawa jazdy,
     - **d)** gdy upłynął termin ważności prawa jazdy,
     - **e)** gdy wobec kierującego pojazdem wydane zostało postanowienie lub decyzja o zatrzymaniu prawa jazdy,
-    - **f)** gdy wobec kierującego pojazdem orzeczono zakaz prowadzenia pojazdów lub wydano decyzję o cofnięciu uprawnienia do kierowania pojazdami, [g) przekroczenia przez kierującego pojazdem liczby 24 punktów za naruszenie przepisów ruchu drogowego w okresie 5 lat od wydania skierowania na kurs reedukacyjny, o którym mowa w art. 99 ust. 1 pkt 4 lit. a ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami,] <g) przekroczenia przez kierującego pojazdem liczby 24 punktów za naruszenie przepisów ruchu drogowego w okresie 5 lat od dnia wysłania informacji o obowiązku ukończenia kursu reedukacyjnego, o którym mowa w art. 98a ust. 3 ustawy z dnia 5 stycznia 2011 r.
+    - **f)** gdy wobec kierującego pojazdem orzeczono zakaz prowadzenia pojazdów lub wydano decyzję o cofnięciu uprawnienia do kierowania pojazdami,
+    - **g)** przekroczenia przez kierującego pojazdem liczby 24 punktów za naruszenie przepisów ruchu drogowego w okresie 5 lat od dnia wysłania informacji o obowiązku ukończenia kursu reedukacyjnego, o którym mowa w art. 98a ust. 3 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami, zgodnie z art. 98a ust. 5 lub 7 tej ustawy,
+    - **h)** przekroczenia przez kierującego pojazdem w okresie 1 roku od dnia wydania po raz pierwszy prawa jazdy liczby 20 punktów za naruszenie przepisów ruchu drogowego lub stwierdzenia, na podstawie prawomocnych rozstrzygnięć, że w okresie 2 lat od dnia wydania po raz pierwszy prawa jazdy popełnił on: – przestępstwo przeciwko bezpieczeństwu w komunikacji lub – trzy wykroczenia określone w: – – art. 86 § 1, 1a lub 2, art. 86b § 1, art. 87 § 1, art. 92a § 2, art. 92b, art. 97a lub art. 98 ustawy z dnia 20 maja 1971 r. – Kodeks wykroczeń, – – art. 90, art. 92 § 1 lub 2 lub art. 97 ustawy z dnia 20 maja 1971 r. – Kodeks wykroczeń, w związku z niestosowaniem się odpowiednio do art. 25 ust. 1–3 lub znaków drogowych regulujących pierwszeństwo przejazdu, sygnałów świetlnych zakazujących wjazdu za sygnalizator lub poleceń i sygnałów dawanych przez osoby kierujące ruchem lub uprawnione do jego kontroli,
     - **i)** stwierdzenia braku dokumentu, o którym mowa w art. 38 ust. 1 pkt 3a lub 4a, lub prowadzenia pojazdu niewyposażonego w blokadę alkoholową w przypadku, o którym mowa w art. 13 ust. 5 pkt 7 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami, [j) popełnienia w okresie próbnym, o którym mowa w art. 91 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami, trzech wykroczeń przeciwko bezpieczeństwu w komunikacji lub jednego przestępstwa przeciwko bezpieczeństwu w komunikacji;]
 
-- **2)** zatrzyma prawo jazdy wydane przez państwo inne niż Rzeczpospolita Polska za pokwitowaniem w przypadku ujawnienia czynu polegającego na: [a) kierowaniu pojazdem z prędkością przekraczającą dopuszczalną o więcej niż 50 km/h na obszarze zabudowanym lub] <a) kierowaniu pojazdem z prędkością przekraczającą dopuszczalną o więcej niż 50 km/h na obszarze zabudowanym lub na drodze jednojezdniowej dwukierunkowej poza obszarem zabudowanym lub> przepis nie dotyczy przewozu osób autobusem w publicznym transporcie zbiorowym w gminnych, powiatowych i wojewódzkich przewozach pasażerskich w rozumieniu ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym, o ile w pojeździe przewidziane są miejsca stojące, <c) kierowaniu pojazdem w sposób określony w art. 60 ust. 5;> 2a) zatrzyma prawo jazdy wydane przez państwo inne niż Rzeczpospolita Polska za pokwitowaniem w przypadku ujawnienia podczas kontroli drogowej, że kierowca wykonujący przewóz drogowy, do którego mają zastosowanie przepisy rozporządzenia (WE) nr 561/2006 Parlamentu Europejskiego i Rady z dnia 15 marca 2006 r. w sprawie harmonizacji niektórych przepisów socjalnych odnoszących się do transportu drogowego oraz zmieniającego rozporządzenia Rady (EWG) nr 3821/85 i (WE) 2135/98, jak również uchylającego rozporządzenie Rady (EWG) nr 3820/85 lub umowy europejskiej dotyczącej pracy załóg pojazdów wykonujących międzynarodowe przewozy drogowe (AETR), sporządzonej w Genewie dnia 1 lipca 1970 r., podczas bieżącego dziennego czasu prowadzenia pojazdu wykonywał ten przewóz pojazdem wyposażonym w tachograf:
+- **2)** zatrzyma prawo jazdy wydane przez państwo inne niż Rzeczpospolita Polska za pokwitowaniem w przypadku ujawnienia czynu polegającego na: przepis nie dotyczy przewozu osób autobusem w publicznym transporcie zbiorowym w gminnych, powiatowych i wojewódzkich przewozach pasażerskich w rozumieniu ustawy z dnia 16 grudnia 2010 r. o publicznym transporcie zbiorowym, o ile w pojeździe przewidziane są miejsca stojące, lub
+    - **a)** kierowaniu pojazdem z prędkością przekraczającą dopuszczalną o więcej niż 50 km/h na obszarze zabudowanym lub na drodze jednojezdniowej dwukierunkowej poza obszarem zabudowanym lub
     - **b)** przewożeniu osób w liczbie przekraczającej liczbę miejsc określoną w dowodzie rejestracyjnym (pozwoleniu czasowym) lub wynikającą z konstrukcyjnego przeznaczenia pojazdu niepodlegającego rejestracji;
+    - **c)** kierowaniu pojazdem w sposób określony w art. 60 ust. 5,
+    - **d)** objeżdżaniu opuszczonych zapór lub półzapór na przejeździe kolejowym, wjeżdżaniu na przejazd kolejowy, jeżeli opuszczanie zapór lub półzapór zostało rozpoczęte lub podnoszenie ich nie zostało zakończone, oraz wjeździe na przejazd kolejowy za sygnalizator lub za inne urządzenie nadające sygnały, przy sygnale czerwonym, czerwonym migającym lub dwóch na przemian migających sygnałach czerwonych lub
+    - **e)** wjeżdżaniu na przejazd kolejowy, jeżeli po jego drugiej stronie nie ma miejsca do kontynuowania jazdy;
+
+- **2a)** zatrzyma prawo jazdy wydane przez państwo inne niż Rzeczpospolita Polska za pokwitowaniem w przypadku ujawnienia podczas kontroli drogowej, że kierowca wykonujący przewóz drogowy, do którego mają zastosowanie przepisy rozporządzenia (WE) nr 561/2006 Parlamentu Europejskiego i Rady z dnia 15 marca 2006 r. w sprawie harmonizacji niektórych przepisów socjalnych odnoszących się do transportu drogowego oraz zmieniającego rozporządzenia Rady (EWG) nr 3821/85 i (WE) 2135/98, jak również uchylającego rozporządzenie Rady (EWG) nr 3820/85 lub umowy europejskiej dotyczącej pracy załóg pojazdów wykonujących międzynarodowe przewozy drogowe (AETR), sporządzonej w Genewie dnia 1 lipca 1970 r., podczas bieżącego dziennego czasu prowadzenia pojazdu wykonywał ten przewóz pojazdem wyposażonym w tachograf:
     - **a)** wbrew obowiązkowi nie rejestrując za pomocą tachografu na wykresówce lub karcie kierowcy wskazań w zakresie prędkości pojazdu, aktywności kierowcy lub przebytej drogi,
     - **b)** używając cudzej karty kierowcy, używając co najmniej dwóch własnych kart kierowcy, używając cudzej wykresówki, używając jednocześnie kilku wykresówek,
     - **c)** korzystając z niedozwolonego urządzenia, przedmiotu lub zmienionego oprogramowania umożliwiającego lub powodującego podrabianie lub przerabianie danych rejestrowanych przez tachograf,
@@ -5501,13 +5592,13 @@ source: pdf
 - **1)** 5 – w przypadku przewożenia ich autobusem;
 - **2)** 2 – w przypadku przewożenia ich samochodem osobowym, samochodem ciężarowym lub w przyczepie ciągniętej przez ciągnik rolniczy lub pojazd wolnobieżny.
 
-3. Przepisu ust. 1 pkt 2 nie stosuje się, jeżeli kierujący pojazdem dopuścił się naruszenia, o którym mowa w tym przepisie, działając w celu uchylenia bezpośredniego niebezpieczeństwa grożącego dobru chronionemu prawem, jeżeli niebezpieczeństwa tego nie można było uniknąć inaczej, a poświęcone dobro w postaci bezpieczeństwa na drodze przedstawiało wartość niższą od dobra ratowanego.
+3. Przepisu ust. 1 pkt 2 lit. a–c nie stosuje się, jeżeli kierujący pojazdem dopuścił się naruszenia, o którym mowa w tym przepisie, działając w celu uchylenia bezpośredniego niebezpieczeństwa grożącego dobru chronionemu prawem, jeżeli niebezpieczeństwa tego nie można było uniknąć inaczej, a poświęcone dobro w postaci bezpieczeństwa na drodze przedstawiało wartość niższą od dobra ratowanego.
 
 4. Kierujący, o którym mowa w art. 136 ust. 3, jest obowiązany podać organowi kontroli ruchu drogowego adres do doręczeń. W przypadku niewskazania adresu do doręczeń stosuje się przepisy art. 40 § 4 i 5 Kodeksu postępowania administracyjnego, o czym poucza się kierującego.
 
 5. Pokwitowanie zatrzymania prawa jazdy z przyczyn, o których mowa w ust. 1 pkt 1 lit. b–d oraz pkt 3, uprawnia do kierowania pojazdem w ciągu 7 dni.
 
-6. Pokwitowanie zatrzymania prawa jazdy z przyczyn, o których mowa w ust. 1 pkt 1 lit. g [oraz j] , a także pkt 2 i 2a, uprawnia do kierowania pojazdem w okresie 24 godzin od chwili zatrzymania, a w przypadku, o którym mowa w art. 136 ust. 3 – w okresie 72 godzin.
+6. Pokwitowanie zatrzymania prawa jazdy z przyczyn, o których mowa w ust. 1 pkt 1 lit. g, a także pkt 2 i 2a, uprawnia do kierowania pojazdem w okresie 24 godzin od chwili zatrzymania, a w przypadku, o którym mowa w art. 136 ust. 3 – w okresie 72 godzin.
 
 7. W przypadku, o którym mowa w ust. 1 pkt 1 lit. i, w zakresie braku dokumentu, o którym mowa w art. 38 ust. 1 pkt 3a lub 4a, starosta wydaje zatrzymane prawo jazdy po przedstawieniu dokumentu.
 
@@ -5930,7 +6021,13 @@ source: pdf
 
 **Art. 144.** (uchylony)
 
-**Art. 145–148.** (pominięte) < Art. 148a. 1. Do dnia 1 stycznia 2028 r. dopuszcza się poruszanie się pojazdów elektrycznych, o których mowa w art. 2 pkt 12 ustawy z dnia 11 stycznia 2018 r. o elektromobilności i paliwach alternatywnych, oraz pojazdów napędzanych wodorem, o których mowa w art. 2 pkt 15 tej ustawy, oraz motocykli, o których mowa w art. 2 pkt 45, po wyznaczonych przez zarządcę drogi pasach ruchu dla autobusów. 2. Zarządca drogi może uzależnić poruszanie się pojazdów elektrycznych oraz motocykli po wyznaczonych pasach ruchu dla autobusów od liczby osób poruszających się tymi pojazdami.
+**Art. 145–148.** (pominięte)
+
+**Art. 148a.**
+
+1. Do dnia 1 stycznia 2028 r. dopuszcza się poruszanie się pojazdów elektrycznych, o których mowa w art. 2 pkt 12 ustawy z dnia 11 stycznia 2018 r. o elektromobilności i paliwach alternatywnych, oraz pojazdów napędzanych wodorem, o których mowa w art. 2 pkt 15 tej ustawy, oraz motocykli, o których mowa w art. 2 pkt 45, po wyznaczonych przez zarządcę drogi pasach ruchu dla autobusów.
+
+2. Zarządca drogi może uzależnić poruszanie się pojazdów elektrycznych oraz motocykli po wyznaczonych pasach ruchu dla autobusów od liczby osób poruszających się tymi pojazdami.
 
 **Art. 148b.**
 
@@ -5959,7 +6056,6 @@ source: pdf
 
 - **1)** art. 49 ust. 2 pkt 5, art. 80, 99 i 109 ust. 4, które wchodzą w życie z dniem 1 lipca 1998 r.;
 - **2)** art. 39 ust. 3 i art. 85, które wchodzą w życie z dniem 1 stycznia 1999 r.;
-- **3)** art. 74 ust. 2 pkt 2 lit. a, art. 77, 87, 88, 90–98 i 100–108, które wchodzą w życie z dniem 1 lipca 1999 r.
+- **3)** art. 74 ust. 2 pkt 2 lit. a, art. 77, 87, 88, 90–98 i 100–108, które wchodzą w życie z dniem 1 lipca 1999 r. Załączniki do ustawy z dnia 20 czerwca (Dz. U. z 2024 r. poz. 1251)
 
-## Załączniki do ustawy z dnia 20 czerwca (Dz. U. z 2024 r. poz. 1251)
 

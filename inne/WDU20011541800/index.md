@@ -445,8 +445,7 @@ source: pdf
 **Art. 31.** W ustawie z dnia 18 grudnia 1998 r. o służbie cywilnej (Dz.U. z 1999 r. Nr 49, poz. 483, Nr 70, poz. 778 i Nr 110, poz. 1255 oraz z 2001 r. Nr 102, poz. 1116, Nr 111, poz. 1194 i Nr 128, poz. 1403) wprowadza się następujące zmiany:
 
 - **1)** w art. 13 w ust. 2 wyrazy „w drodze rozporządzenia” zastępuje się wyrazami „w drodze zarządzenia”;
-- **2)** w art. 21 dodaje się ust. 3 w brzmieniu: „3. Nabór kandydatów do korpusu służby cywilnej na stanowiska pracy związane z obronnością kraju odbywa się z uwzględnieniem pierwszeństwa w zatrudnieniu przysługującego osobom zwolnionym z zawodowej służby wojskowej, o których mowa w art. 88 ust. 1 ustawy z dnia 30 czerwca 1970 r. o służbie wojskowej żołnierzy zawodowych (Dz.U. z 1997 r. Nr 10, poz. 55, Nr 28, poz. 153, Nr 106, poz. 678, Nr 107, poz. 688, Nr 117, poz. 753, Nr 121, poz. 770 i Nr 141, poz. 944, z 1998 r. Nr 162, poz. 1117, z 1999 r. Nr 1, poz. 7 oraz z 2001 r. Nr 85, poz. 925, Nr 88, poz. 961 i Nr 154, poz.
-- **1800)** .”;
+- **2)** w art. 21 dodaje się ust. 3 w brzmieniu: „3. Nabór kandydatów do korpusu służby cywilnej na stanowiska pracy związane z obronnością kraju odbywa się z uwzględnieniem pierwszeństwa w zatrudnieniu przysługującego osobom zwolnionym z zawodowej służby wojskowej, o których mowa w art. 88 ust. 1 ustawy z dnia 30 czerwca 1970 r. o służbie wojskowej żołnierzy zawodowych (Dz.U. z 1997 r. Nr 10, poz. 55, Nr 28, poz. 153, Nr 106, poz. 678, Nr 107, poz. 688, Nr 117, poz. 753, Nr 121, poz. 770 i Nr 141, poz. 944, z 1998 r. Nr 162, poz. 1117, z 1999 r. Nr 1, poz. 7 oraz z 2001 r. Nr 85, poz. 925, Nr 88, poz. 961 i Nr 154, poz. 1800).”;
 - **3)** w art. 41 w ust. 1 w pkt 1 i w art. 105 skreśla się wyrazy „Sekretarza Rady Ministów,”;
 - **4)** w art. 59 w ust. 5 i w art. 114 w ust. 2 skreśla się wyrazy „Sekretarza Rady Ministrów,”;
 - **5)** w art. 64 w ust. 2 i w art. 117 w ust. 1 skreśla się wyrazy „Sekretarza Rady Ministrów,”;

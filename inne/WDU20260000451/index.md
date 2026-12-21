@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-02-27 |
 | Data wydania | 2026-04-02 |
-| Ostatnia zmiana | 2026-04-08 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000451) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/451/text.pdf) |
 
 **Art. 1.** Ustawa określa zadania i organizację wojewódzkich zespołów koordynacji do spraw polityki umiejętności.

@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 28 sierpnia 1997 r. o organizacji i funkcjonowaniu funduszy emerytalnych.*
 
-Łącznie: **53** orzeczeń
-(pominięto 64 orzeczeń sądów rejonowych)
+Łącznie: **56** orzeczeń
+(pominięto 65 orzeczeń sądów rejonowych)
 
 ## art. 2 (1)
 
@@ -100,8 +100,9 @@ Orzeczenia powołujące: *Ustawa z dnia 28 sierpnia 1997 r. o organizacji i funk
 - 2021-03-17 | SO | [III AUa 638/19](https://www.saos.org.pl/judgments/463031) | Wyrok
 - 2016-10-13 | SO | [VII U 1808/12](https://www.saos.org.pl/judgments/259234) | Wyrok
 
-## art. 107 (3)
+## art. 107 (4)
 
+- 2026-09-29 | SO | [III AUa 943/25](https://www.saos.org.pl/judgments/557004) | Wyrok
 - 2024-05-22 | SO | [III AUa 78/24](https://www.saos.org.pl/judgments/519212) | Wyrok
 - 2017-06-06 | SO | [I ACa 395/16](https://www.saos.org.pl/judgments/288894) | Wyrok
 - 2013-02-19 | SO | [III AUa 754/12](https://www.saos.org.pl/judgments/19417) | Wyrok
@@ -120,7 +121,7 @@ Orzeczenia powołujące: *Ustawa z dnia 28 sierpnia 1997 r. o organizacji i funk
 - 2021-03-17 | SO | [III AUa 638/19](https://www.saos.org.pl/judgments/463031) | Wyrok
 - 2016-10-13 | SO | [VII U 1808/12](https://www.saos.org.pl/judgments/259234) | Wyrok
 
-## art. 126 (15)
+## art. 126 (16)
 
 - 2021-03-17 | SO | [III AUa 638/19](https://www.saos.org.pl/judgments/463031) | Wyrok
 - 2016-10-13 | SO | [VII U 1808/12](https://www.saos.org.pl/judgments/259234) | Wyrok
@@ -130,6 +131,7 @@ Orzeczenia powołujące: *Ustawa z dnia 28 sierpnia 1997 r. o organizacji i funk
 - 2018-07-06 | SO | [VI Ca 306/18](https://www.saos.org.pl/judgments/348962) | Postanowienie
 - 2015-01-21 | SO | [I Ca 227/14](https://www.saos.org.pl/judgments/128991) | Postanowienie
 - 2013-05-29 | SO | [I Ns 1804/12](https://www.saos.org.pl/judgments/139271) | Postanowienie
+- 2026-07-13 | SO | [III Ca 2441/24](https://www.saos.org.pl/judgments/553354) | Uzasadnienie
 - 2024-02-29 | SO | [III Ca 1880/22](https://www.saos.org.pl/judgments/531680) | Uzasadnienie
 - 2020-01-10 | SO | [III Ca 1758/18](https://www.saos.org.pl/judgments/413539) | Uzasadnienie
 - 2018-10-24 | SO | [III Ca 1065/18](https://www.saos.org.pl/judgments/365080) | Uzasadnienie
@@ -209,11 +211,12 @@ Orzeczenia powołujące: *Ustawa z dnia 28 sierpnia 1997 r. o organizacji i funk
 
 - 2004-08-11 | SN | [II UZP 7/04](https://www.saos.org.pl/judgments/82784) | Uchwała ★
 
-## (ogólnie) (9)
+## (ogólnie) (10)
 
 - 2017-11-08 | SO | [III AUa 317/17](https://www.saos.org.pl/judgments/319117) | Wyrok
 - 2015-06-10 | SO | [III AUa 831/14](https://www.saos.org.pl/judgments/169448) | Wyrok
 - 2014-04-28 | SO | [III AUa 112/14](https://www.saos.org.pl/judgments/55035) | Wyrok
+- 2026-09-25 | SO | [VII U 165/26](https://www.saos.org.pl/judgments/555570) | Wyrok
 - 2017-11-28 | SO | [XV Ca 575/17](https://www.saos.org.pl/judgments/345332) | Postanowienie
 - 2017-02-07 | SO | [II Ns 2432/14](https://www.saos.org.pl/judgments/272161) | Postanowienie
 - 2016-03-03 | SO | [II Ca 671/14](https://www.saos.org.pl/judgments/232893) | Postanowienie

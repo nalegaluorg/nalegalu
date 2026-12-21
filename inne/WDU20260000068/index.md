@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-12-04 |
 | Data wydania | 2026-01-22 |
-| Ostatnia zmiana | 2026-05-07 |
+| Ostatnia zmiana | 2026-12-01 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000068) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/68/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -67,9 +67,15 @@ source: pdf
     - **c)** produktów spożywczych przeterminowanych lub nieprzydatnych do spożycia,
     - **d)** tłuszczów i mieszanin olejów z separacji olej/woda zawierających wyłącznie oleje jadalne i tłuszcze,
     - **e)** biomasy roślinnej pochodzącej z utrzymania terenów zielonych, wyłącznie pozyskanej bezpośrednio przez wytwórcę biogazu od producenta tej biomasy,
-    - **f)** odchodów zwierzęcych pozyskanych z działalności innej niż rolnicza – z wyłączeniem biogazu pozyskanego z odpadów komunalnych, ze składowisk odpadów, a także z substratów pochodzących z oczyszczalni ścieków innych niż wymienione w lit. b oraz produktów lub substancji powstałych w wyniku poddania recyklingowi lub innemu odzyskowi: odpadów komunalnych, odpadów ze składowisk odpadów lub substratów pochodzących z oczyszczalni ścieków innych niż wymienione w lit. b;
+    - **f)** odchodów zwierzęcych pozyskanych z działalności innej niż rolnicza – z wyłączeniem biogazu pozyskanego z odpadów komunalnych, ze składowisk odpadów, a także z substratów pochodzących z oczyszczalni ścieków innych niż wymienione w lit. b oraz produktów lub substancji powstałych w wyniku odzysku: odpadów komunalnych, odpadów ze składowisk odpadów lub substratów pochodzących z oczyszczalni ścieków innych niż wymienione w lit. b;
 
-- **3)** biomasa – ulegającą biodegradacji część produktów, odpadów lub pozostałości pochodzenia biologicznego z rolnictwa, w tym substancje roślinne i zwierzęce, leśnictwa i związanych działów przemysłu, w tym rybołówstwa i akwakultury, przetworzoną biomasę, w szczególności w postaci brykietu, peletu, toryfikatu i biowęgla, a także ulegającą biodegradacji część odpadów przemysłowych lub komunalnych pochodzenia roślinnego lub zwierzęcego, w tym odpadów z instalacji do przetwarzania odpadów oraz odpadów z uzdatniania wody i oczyszczania ścieków, w szczególności osadów ściekowych, zgodnie z przepisami o odpadach w zakresie kwalifikowania części energii odzyskanej z termicznego przekształcania odpadów;
+- **3)** biomasa – ulegającą biodegradacji i pochodzenia biologicznego część:
+    - **a)** produktów, odpadów lub pozostałości – pochodzącą z działów przemysłu powiązanych z rolnictwem, rybołówstwem, akwakulturą lub leśnictwem,
+    - **b)** produktów lub odpadów – pochodzącą z rolnictwa, rybołówstwa, akwakultury lub leśnictwa,
+    - **c)** pozostałości z rolnictwa, rybołówstwa, akwakultury lub leśnictwa w rozumieniu art. 2 ust. 1 pkt 11b ustawy o biokomponentach i biopaliwach ciekłych,
+    - **d)** odpadów lub pozostałości, w tym odpadów komunalnych, odpadów lub pozostałości przemysłowych oraz odpadów z uzdatniania wody i oczyszczania ścieków,
+    - **e)** produktów lub substancji powstałych w wyniku odzysku odpadów – w tym substancje roślinne lub zwierzęce;
+
 - **3a)** (uchylony) 3b) biomasa pochodzenia rolniczego – biomasę pochodzącą z upraw energetycznych, a także odpady lub pozostałości z produkcji rolnej oraz przemysłu przetwarzającego jej produkty;
 - **3c)** biometan – gaz uzyskany z biogazu, biogazu rolniczego lub wodoru odnawialnego, poddanych procesowi oczyszczenia, wprowadzany do sieci gazowej lub transportowany w postaci sprężonej albo skroplonej środkami transportu innymi niż sieci gazowe, lub wykorzystany do tankowania pojazdów silnikowych bez konieczności jego transportu;
 - **4)** biopłyny – ciekłe paliwa dla celów energetycznych innych niż w transporcie, w tym do wytwarzania energii elektrycznej lub ciepła, wytworzone z biomasy, wykorzystywane w instalacjach spełniających wymagania w zakresie standardów emisyjnych, o ile takie standardy zostały określone na podstawie przepisów o ochronie środowiska;
@@ -81,9 +87,9 @@ source: pdf
 - **4c)** ciepło – ciepło w rozumieniu art. 3 pkt 2 ustawy – Prawo energetyczne;
 - **4d)** chłód – energia cieplna zawarta w wodzie lodowej lub w innych jej nośnikach powodujących obniżanie temperatury danego obiektu;
 - **5)** dedykowana instalacja spalania biomasy – instalację odnawialnego źródła energii, w której spalana jest wyłącznie biomasa albo biomasa łącznie z biogazem, biogazem rolniczym, biometanem lub biopłynami, przy czym w instalacji tej może być stosowane paliwo pomocnicze;
-- **6)** dedykowana instalacja spalania wielopaliwowego – instalację spalania wielopaliwowego, w której udział liczony według wartości energetycznej biomasy, biopłynów, biogazu lub biogazu rolniczego jest większy niż 15 % w łącznej wartości energetycznej wszystkich spalonych paliw zużytych do wytworzenia energii elektrycznej lub ciepła w tej instalacji w okresie rozliczeniowym określonym we wniosku, o którym mowa w art. 45 ust. 1, albo w okresie rozliczeniowym, o którym mowa w art. 83 ust. 2, o ile instalacja ta:
-    - **a)** jest wyposażona w odrębne linie technologiczne służące do transportu do komory paleniskowej biomasy, biopłynu, biogazu lub biogazu rolniczego lub
-    - **b)** wykorzystuje technologię fluidalną przeznaczoną do spalania odpadów przemysłowych wspólnie z paliwami kopalnymi lub paliwami powstałymi z ich przetworzenia oraz z biomasą, biopłynem, biogazem lub z biogazem rolniczym;
+- **6)** dedykowana instalacja spalania wielopaliwowego – instalację spalania wielopaliwowego, w której udział liczony według wartości energetycznej biomasy, biopłynów, biogazu, biogazu rolniczego lub biometanu jest większy niż 15 % w łącznej wartości energetycznej wszystkich spalonych paliw zużytych w tej instalacji do wytworzenia energii elektrycznej, ciepła lub chłodu w okresie rozliczeniowym określonym we wniosku, o którym mowa w art. 45 ust. 1, albo w okresie rozliczeniowym, o którym mowa w art. 83 ust. 2, o ile instalacja ta:
+    - **a)** jest wyposażona w odrębne linie technologiczne służące do transportu do komory paleniskowej biomasy, biopłynu, biogazu, biogazu rolniczego lub biometanu lub
+    - **b)** wykorzystuje technologię fluidalną przeznaczoną do spalania odpadów przemysłowych wspólnie z paliwami kopalnymi lub paliwami powstałymi z ich przetworzenia oraz z biomasą, biopłynem, biogazem, biogazem rolniczym lub biometanem;
 
 - **7)** (uchylony) 7a) drewno energetyczne – surowiec drzewny, który ze względu na cechy jakościowo-wymiarowe posiada obniżoną wartość techniczną i użytkową uniemożliwiającą jego przemysłowe wykorzystanie, a także surowiec drzewny stanowiący biomasę pochodzenia rolniczego;
 - **8)** dystrybucja – dystrybucję w rozumieniu ustawy – Prawo energetyczne;
@@ -98,12 +104,12 @@ source: pdf
 - **12)** hydroenergia – energię mechaniczną wód, z wyłączeniem energii uzyskiwanej z pracy pompowej w elektrowniach szczytowo-pompowych lub elektrowniach wodnych z członem pompowym;
 - **13)** instalacja odnawialnego źródła energii – instalację stanowiącą wyodrębniony zespół:
     - **a)** urządzeń służących do wytwarzania energii elektrycznej lub ciepła lub chłodu opisanych przez dane techniczne i handlowe, w których energia elektryczna lub ciepło lub chłód są wytwarzane z odnawialnych źródeł energii, lub
-    - **b)** obiektów budowlanych i urządzeń, stanowiących całość techniczno-użytkową służącą do wytwarzania biogazu, biogazu rolniczego, biometanu lub wodoru odnawialnego – a także połączony z tym zespołem magazyn energii elektrycznej, magazyn biogazu lub instalacja magazynowa w rozumieniu art. 3 pkt 10a ustawy – Prawo energetyczne wykorzystywana do magazynowania biogazu rolniczego, biometanu lub wodoru odnawialnego;
+    - **b)** obiektów budowlanych i urządzeń, stanowiących całość techniczno-użytkową służącą do wytwarzania biogazu, biogazu rolniczego, biometanu lub wodoru odnawialnego – a także połączone z tym zespołem magazyn energii w rozumieniu art. 3 pkt 10ka ustawy – Prawo energetyczne lub instalacja magazynowa w rozumieniu art. 3 pkt 10a ustawy – Prawo energetyczne wykorzystywana do magazynowania biogazu, biogazu rolniczego, biometanu lub instalacja magazynowa wodoru w rozumieniu art. 3 pkt 87 ustawy – Prawo energetyczne;
 
-- **14)** instalacja termicznego przekształcania odpadów – instalację odnawialnego źródła energii będącą spalarnią odpadów lub współspalarnią odpadów w rozumieniu ustawy z dnia 14 grudnia 2012 r. o odpadach (Dz. U. z 2023 r. poz. 1587, z późn. zm. ), w której część wytwarzanej energii elektrycznej i ciepła pochodzi z ulegającej biodegradacji części odpadów przemysłowych lub komunalnych, pochodzenia roślinnego lub zwierzęcego, w tym odpadów z instalacji do przetwarzania odpadów oraz odpadów z uzdatniania wody i oczyszczania ścieków, w szczególności osadów ściekowych, zgodnie z przepisami o odpadach w zakresie kwalifikowania części energii odzyskanej z termicznego przekształcania odpadów;
-- **15)** instalacja spalania wielopaliwowego – instalację odnawialnego źródła energii, w której energia elektryczna lub ciepło są wytwarzane z biomasy, biopłynów, biogazu lub biogazu rolniczego spalanych wspólnie z innymi paliwami;
+- **14)** instalacja termicznego przekształcania odpadów – instalację odnawialnego źródła energii będącą spalarnią odpadów lub współspalarnią odpadów w rozumieniu ustawy z dnia 14 grudnia 2012 r. o odpadach (Dz. U. z 2026 r. poz. 1328), w której część wytwarzanej energii elektrycznej, ciepła lub chłodu pochodzi z ulegającej biodegradacji i pochodzenia biologicznego części odpadów, w tym odpadów komunalnych lub odpadów przemysłowych oraz odpadów z uzdatniania wody i oczyszczania ścieków;
+- **15)** instalacja spalania wielopaliwowego – instalację odnawialnego źródła energii, w której energia elektryczna, ciepło lub chłód są wytwarzane z biomasy, biopłynów, biogazu, biogazu rolniczego lub biometanu, spalanych wspólnie z innymi paliwami;
 - **15a)** klaster energii – porozumienie, którego przedmiotem jest współpraca w zakresie wytwarzania, magazynowania, równoważenia zapotrzebowania, dystrybucji energii elektrycznej lub paliw w rozumieniu art. 3 pkt 3 ustawy – Prawo energetyczne lub obrotu nimi, lub w zakresie wytwarzania, magazynowania, równoważenia zapotrzebowania, przesyłania lub dystrybucji ciepła, lub obrotu ciepłem, w celu zapewnienia jego stronom korzyści gospodarczych, społecznych lub środowiskowych lub zwiększenia elastyczności systemu elektroenergetycznego, którego stroną jest co najmniej:
-    - **a)** jednostka samorządu terytorialnego lub
+    - **a)** jednostka samorządu terytorialnego lub związek metropolitalny, lub
     - **b)** spółka kapitałowa utworzona na podstawie art. 9 ust. 1 ustawy z dnia 20 grudnia 1996 r. o gospodarce komunalnej (Dz. U. z 2021 r. poz. 679) przez jednostkę samorządu terytorialnego z siedzibą na obszarze działania klastra energii, lub
     - **c)** spółka kapitałowa, w której kapitale zakładowym udział podmiotów, o których mowa w lit. a lub b, jest większy niż 50 % lub przekracza 50 % liczby udziałów lub akcji;
 
@@ -175,7 +181,8 @@ source: pdf
 
 - **1)** cenie zakupu energii elektrycznej, stałej cenie zakupu, stałej cenie zakupu biometanu, cenie skorygowanej, cenie wynikającej z oferty, cenie referencyjnej lub referencyjnej cenie operacyjnej, należy przez to rozumieć taką cenę niezawierającą kwoty podatku od towarów i usług;
 - **2)** rozpoczęciu modernizacji, należy przez to rozumieć dzień rozpoczęcia robót budowlanych związanych z modernizacją albo dzień podjęcia wiążącego zobowiązania do zamówienia urządzeń lub innego zobowiązania, które sprawia, że modernizacja staje się nieodwracalna, z wyłączeniem zakupu gruntów oraz prac przygotowawczych polegających na uzyskiwaniu zezwoleń i wykonywaniu studiów wykonalności, w zależności od tego, które zdarzenie nastąpi wcześniej;
-- **3)** zakończeniu modernizacji, należy przez to rozumieć dzień wskazany w oświadczeniu wytwórcy o dacie zakończenia modernizacji, potwierdzającym dzień upływu terminu do zgłoszenia przez organ nadzoru budowlanego sprzeciwu do zawiadomienia o zakończeniu budowy, albo dzień wydania zaświadczenia o braku podstaw do wniesienia takiego sprzeciwu, albo dzień uzyskania pozwolenia na użytkowanie zmodernizowanej instalacji, jeżeli jego uzyskanie jest wymagane przepisami ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2025 r. poz. 418, 1080 i 1535), albo dzień wydania decyzji zezwalającej na eksploatację urządzenia technicznego, jeżeli jej uzyskanie jest wymagane przepisami ustawy z dnia 21 grudnia 2000 r. o dozorze technicznym (Dz. U. z 2024 r. poz. 1194), w zależności od tego, które z tych zdarzeń nastąpi później.
+- **3)** zakończeniu modernizacji, należy przez to rozumieć dzień wskazany w oświadczeniu wytwórcy o dacie zakończenia modernizacji, potwierdzającym dzień upływu terminu do zgłoszenia przez organ nadzoru budowlanego sprzeciwu do zawiadomienia o zakończeniu budowy, albo dzień wydania zaświadczenia o braku podstaw do wniesienia takiego sprzeciwu, albo dzień uzyskania pozwolenia na użytkowanie zmodernizowanej instalacji, jeżeli jego uzyskanie jest wymagane przepisami ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2025 r. poz. 418, 1080 i 1535), albo dzień wydania decyzji zezwalającej na eksploatację urządzenia technicznego, jeżeli jej uzyskanie jest wymagane przepisami ustawy z dnia 21 grudnia 2000 r. o dozorze technicznym (Dz. U. z 2024 r. poz. 1194), w zależności od tego, które z tych zdarzeń nastąpi później;
+- **4)** biomasie, należy przez to rozumieć również przetworzoną biomasę, w szczególności w postaci brykietu, peletu, toryfikatu i biowęgla.
 
 **Art. 3.** Podjęcie i wykonywanie działalności gospodarczej w zakresie wytwarzania energii elektrycznej z odnawialnych źródeł energii wymaga uzyskania koncesji na zasadach i warunkach określonych w ustawie – Prawo energetyczne, z wyłączeniem wytwarzania energii elektrycznej:
 
@@ -230,16 +237,17 @@ source: pdf
     - **a)** wytworzonej w mikroinstalacji lub małej instalacji, przy czym ilość energii elektrycznej wytworzonej ustala się odpowiednio do udziału prosumenta zbiorowego energii odnawialnej w wytwarzaniu energii odnawialnej w tej instalacji, określonego w umowie, o której mowa w art. 4a ust. 1,
     - **b)** pobranej przez prosumenta zbiorowego energii odnawialnej;
 
-- **3)** prosumenta wirtualnego energii odnawialnej – dokonuje się z uwzględnieniem zasad, o których mowa w ust. 2b–2d, na podstawie: [2a. Operator systemu dystrybucyjnego elektroenergetycznego udostępnia sprzedawcy, o którym mowa w art. 40 ust. 1a, dane obejmujące godzinowe ilości energii elektrycznej wprowadzonej i pobranej z sieci dystrybucyjnej elektroenergetycznej przez:
+- **3)** prosumenta wirtualnego energii odnawialnej – dokonuje się z uwzględnieniem zasad, o których mowa w ust. 2b–2d, na podstawie:
     - **a)** wskazań układu pomiarowo-rozliczeniowego dokonującego pomiaru ilości energii elektrycznej pobranej przez prosumenta wirtualnego energii odnawialnej,
     - **b)** ilości energii elektrycznej wytworzonej przez prosumenta wirtualnego energii elektrycznej w instalacji odnawialnego źródła energii, przy czym ilość energii elektrycznej wytworzonej ustala się jako iloczyn ilości energii elektrycznej wprowadzonej do sieci dystrybucyjnej z tej instalacji odnawialnego źródła energii oraz udziału, wyrażonego w procentach z dokładnością do czterech miejsc po przecinku, prosumenta wirtualnego energii odnawialnej w wytwarzaniu energii odnawialnej w tej instalacji, określonego w umowie, o której mowa w art. 4a ust. 1.
 
-- **1)** prosumenta energii odnawialnej przed sumarycznym bilansowaniem i po sumarycznym bilansowaniu ilości energii elektrycznej wprowadzonej do i pobranej z sieci dystrybucyjnej elektroenergetycznej, zarejestrowanej uprzednio przez liczniki zdalnego odczytu, w rozumieniu art. 3 pkt 64 ustawy – Prawo energetyczne, na wszystkich fazach instalacji elektrycznej, dokonywanym w systemie informatycznym operatora systemu dystrybucyjnego elektroenergetycznego;
-- **2)** prosumenta zbiorowego energii odnawialnej przed sumarycznym bilansowaniem i po sumarycznym bilansowaniu ilości energii elektrycznej wprowadzonej do i pobranej z sieci dystrybucyjnej elektroenergetycznej, zarejestrowanej uprzednio przez liczniki zdalnego odczytu w rozumieniu przepisów art. 3 pkt 64 ustawy – Prawo energetyczne, na wszystkich fazach instalacji elektrycznej dokonywanym w systemie informatycznym operatora systemu dystrybucyjnego elektroenergetycznego;
-- **3)** prosumenta wirtualnego energii odnawialnej, którego miejsce przyłączenia instalacji odnawialnego źródła energii oraz miejsce dostarczania energii elektrycznej znajdują się na obszarze działania tego samego operatora systemu dystrybucyjnego elektroenergetycznego, przed sumarycznym bilansowaniem i po sumarycznym bilansowaniu ilości energii elektrycznej wprowadzonej, zarejestrowanej uprzednio przez liczniki zdalnego odczytu w rozumieniu art. 3 pkt 64 ustawy – Prawo energetyczne, po uprzednim ustaleniu tej ilości energii, w systemie operatora systemu dystrybucyjnego elektroenergetycznego, odpowiednio do udziału prosumenta wirtualnego energii odnawialnej w wytwarzaniu energii odnawialnej w tej instalacji, określonego w umowie, o której mowa w art. 4a ust. 1, i pobranej z sieci dystrybucyjnej elektroenergetycznej na wszystkich fazach instalacji elektrycznej.] <2a. Operator informacji rynku energii udostępnia sprzedawcy, o którym mowa w art. 40 ust. 1a, dane pomiarowe obejmujące godzinowe ilości energii elektrycznej:
+2a. Operator informacji rynku energii udostępnia sprzedawcy, o którym mowa w art. 40 ust. 1a, dane pomiarowe obejmujące godzinowe ilości energii elektrycznej:
+
 - **1)** wprowadzonej do sieci i pobranej z sieci dystrybucyjnej elektroenergetycznej przez prosumenta energii odnawialnej, rejestrowane przez liczniki zdalnego odczytu w rozumieniu art. 3 pkt 64 ustawy – Prawo energetyczne, przed sumarycznym bilansowaniem i po sumarycznym bilansowaniu ilości energii elektrycznej wprowadzonej i pobranej z sieci dystrybucyjnej elektroenergetycznej na wszystkich fazach instalacji elektrycznej;
 - **2)** wprowadzonej do sieci i pobranej z sieci dystrybucyjnej elektroenergetycznej przez prosumenta zbiorowego energii odnawialnej przed sumarycznym bilansowaniem i po sumarycznym bilansowaniu ilości energii elektrycznej wytworzonej, rejestrowanej przez liczniki zdalnego odczytu w rozumieniu przepisów art. 3 pkt 64 ustawy – Prawo energetyczne, i pobranej z sieci dystrybucyjnej elektroenergetycznej na wszystkich fazach instalacji elektrycznej;
-- **3)** wprowadzonej do sieci i pobranej z sieci dystrybucyjnej elektroenergetycznej przez prosumenta wirtualnego energii odnawialnej przed sumarycznym bilansowaniem i po sumarycznym bilansowaniu ilości energii elektrycznej wprowadzonej, zarejestrowanej uprzednio przez liczniki zdalnego odczytu w rozumieniu art. 3 pkt 64 ustawy – Prawo energetyczne, i pobranej z sieci dystrybucyjnej elektroenergetycznej na wszystkich fazach instalacji elektrycznej. wartość dodatnia oznacza ilość energii elektrycznej pobranej w danej godzinie (t) z sieci dystrybucyjnej elektroenergetycznej, a wartość ujemna oznacza ilość energii elektrycznej wprowadzonej w danej godzinie (t) do tej sieci, Ep(t) – sumę ze wszystkich faz ilości energii elektrycznej pobranej w godzinie (t) z sieci dystrybucyjnej elektroenergetycznej, wyrażoną w kWh, Ew(t) – sumę ze wszystkich faz ilości energii elektrycznej wprowadzonej w godzinie (t) do sieci dystrybucyjnej elektroenergetycznej, wyrażoną w kWh, przy czym dla prosumenta wirtualnego energii odnawialnej jako ilość energii elektrycznej wprowadzonej do sieci dystrybucyjnej elektroenergetycznej przyjmuje się ilość energii elektrycznej wytworzonej w instalacji odnawialnego źródła energii wyznaczoną zgodnie z ust. 2 pkt 3 lit. b.
+- **3)** wprowadzonej do sieci i pobranej z sieci dystrybucyjnej elektroenergetycznej przez prosumenta wirtualnego energii odnawialnej przed sumarycznym bilansowaniem i po sumarycznym bilansowaniu ilości energii elektrycznej wprowadzonej, zarejestrowanej uprzednio przez liczniki zdalnego odczytu w rozumieniu art. 3 pkt 64 ustawy – Prawo energetyczne, i pobranej z sieci dystrybucyjnej elektroenergetycznej na wszystkich fazach instalacji elektrycznej.
+
+2b. Rozliczenia pomiędzy sprzedawcą, o którym mowa w art. 40 ust. 1a, a prosumentem energii odnawialnej, prosumentem zbiorowym energii odnawialnej lub prosumentem wirtualnym energii odnawialnej są prowadzone na podstawie ilości energii sumarycznie zbilansowanej w każdej godzinie. Sumarycznie zbilansowana ilość energii elektrycznej, wprowadzona do i pobrana z sieci dystrybucyjnej elektroenergetycznej, przez prosumenta energii odnawialnej, prosumenta zbiorowego energii odnawialnej lub prosumenta wirtualnego energii odnawialnej, jest wyznaczana dla danej godziny metodą wektorową według następującego wzoru: 𝐸𝑏 = 𝐸𝑝 − 𝐸𝑤 , gdzie poszczególne symbole oznaczają: Eb(t) – ilość energii sumarycznie zbilansowanej w godzinie (t), wyrażoną w kWh, podlegającą rozliczeniu w danym okresie rozliczeniowym; wartość dodatnia oznacza ilość energii elektrycznej pobranej w danej godzinie (t) z sieci dystrybucyjnej elektroenergetycznej, a wartość ujemna oznacza ilość energii elektrycznej wprowadzonej w danej godzinie (t) do tej sieci, Ep(t) – sumę ze wszystkich faz ilości energii elektrycznej pobranej w godzinie (t) z sieci dystrybucyjnej elektroenergetycznej, wyrażoną w kWh, Ew(t) – sumę ze wszystkich faz ilości energii elektrycznej wprowadzonej w godzinie (t) do sieci dystrybucyjnej elektroenergetycznej, wyrażoną w kWh, przy czym dla prosumenta wirtualnego energii odnawialnej jako ilość energii elektrycznej wprowadzonej do sieci dystrybucyjnej elektroenergetycznej przyjmuje się ilość energii elektrycznej wytworzonej w instalacji odnawialnego źródła energii wyznaczoną zgodnie z ust. 2 pkt 3 lit. b.
 
 2c. W zakresie rozliczania, o którym mowa w ust. 2b, w przypadku gdy:
 
@@ -283,11 +291,16 @@ source: pdf
 
 5d. W przypadku gdy prosument energii odnawialnej lub prosument zbiorowy energii odnawialnej rozliczany jest według grupy taryfowej wielostrefowej, która obejmuje więcej niż dwie strefy czasowe, występujące nadwyżki uwzględnia się począwszy od strefy czasowej z najwyższym poziomem składnika zmiennego stawki sieciowej.
 
-5e. Jeżeli po rozliczeniu, o którym mowa w ust. 3, dokonanym w kolejności określonej w ust. 5a–5d, w danym okresie rozliczeniowym powstaną nadwyżki, uwzględnia się je w rozliczeniu dokonywanym w kolejnych okresach rozliczeniowych, w kolejności od strefy czasowej z najwyższym poziomem składnika zmiennego stawki sieciowej zawartej w danej grupie taryfowej taryfy operatora systemu dystrybucyjnego elektroenergetycznego, do którego jest przyłączony prosument energii odnawialnej lub prosument zbiorowy energii odnawialnej, do strefy z najniższym poziomem tego składnika.
+5e. Jeżeli po rozliczeniu, o którym mowa w ust. 3, dokonanym w kolejności określonej w ust. 5a–5d, w danym okresie rozliczeniowym powstaną nadwyżki, uwzględnia się je w rozliczeniu dokonywanym w kolejnych okresach rozliczeniowych, w kolejności od strefy czasowej z najwyższym poziomem składnika zmiennego stawki sieciowej zawartej w danej grupie taryfowej taryfy operatora systemu dystrybucyjnego elektroenergetycznego, do którego jest przyłączony prosument energii odnawialnej lub prosument zbiorowy energii odnawialnej, do strefy z najniższym poziomem tego składnika. [6. Sprzedawca, o którym mowa w art. 40 ust. 1a, udostępnia prosumentowi energii odnawialnej, prosumentowi zbiorowemu energii odnawialnej lub prosumentowi wirtualnemu energii odnawialnej, w przejrzystej i zrozumiałej formie, szczegółowe informacje dotyczące rozliczenia, o którym mowa w ust. 3 i 3a, w tym dane pomiarowe obejmujące ilości odnawialnej energii elektrycznej wprowadzonej do i pobranej z sieci dystrybucyjnej elektroenergetycznej przez prosumenta energii odnawialnej, prosumenta zbiorowego energii odnawialnej lub prosumenta wirtualnego energii odnawialnej, ustalone na zasadach określonych w ust. 2a–2d, a w przypadku rozliczenia, o którym mowa w ust. 3a, również dane obejmujące wartości energii elektrycznej wprowadzonej do sieci oraz pobranej z sieci przez prosumenta energii odnawialnej, prosumenta zbiorowego energii odnawialnej lub prosumenta wirtualnego energii odnawialnej.] <6. Sprzedawca, o którym mowa w art. 40 ust. 1a, udostępnia prosumentowi energii odnawialnej, prosumentowi zbiorowemu energii odnawialnej lub prosumentowi wirtualnemu energii odnawialnej, w przejrzystej i zrozumiałej formie, szczegółowe informacje dotyczące:
 
-6. Sprzedawca, o którym mowa w art. 40 ust. 1a, udostępnia prosumentowi energii odnawialnej, prosumentowi zbiorowemu energii odnawialnej lub prosumentowi wirtualnemu energii odnawialnej, w przejrzystej i zrozumiałej formie, szczegółowe informacje dotyczące rozliczenia, o którym mowa w ust. 3 i 3a, w tym dane pomiarowe obejmujące ilości odnawialnej energii elektrycznej wprowadzonej do i pobranej z sieci dystrybucyjnej elektroenergetycznej przez prosumenta energii odnawialnej, prosumenta zbiorowego energii odnawialnej lub prosumenta wirtualnego energii odnawialnej, ustalone na zasadach określonych w ust. 2a–2d, a w przypadku rozliczenia, o którym mowa w ust. 3a, również dane obejmujące wartości energii elektrycznej wprowadzonej do sieci oraz pobranej z sieci przez prosumenta energii odnawialnej, prosumenta zbiorowego energii odnawialnej lub prosumenta wirtualnego energii odnawialnej.
-
-6a. Sprzedawca, o którym mowa w art. 40 ust. 1a, zapewnia od 1 lipca 2022 r. funkcjonowanie systemu teleinformatycznego, za pomocą którego udostępnia prosumentowi energii odnawialnej, prosumentowi zbiorowemu energii odnawialnej lub prosumentowi wirtualnemu energii odnawialnej dane, o których mowa w ust. 2a, oraz informacje i dane, o których mowa w ust. 6.
+- **1)** rozliczenia, o którym mowa w ust. 3, w tym dane pomiarowe obejmujące zestawienie ilości energii elektrycznej, wyrażonej w kWh, wprowadzonej do sieci dystrybucyjnej elektroenergetycznej i pobranej z tej sieci, po sumarycznym zbilansowaniu, z podziałem na miesiące bieżącego okresu rozliczeniowego;
+- **2)** rozliczenia, o którym mowa w ust. 1a pkt 2, w tym: funkcjonowanie systemu teleinformatycznego, za pomocą którego udostępnia prosumentowi energii odnawialnej, prosumentowi zbiorowemu energii odnawialnej lub prosumentowi wirtualnemu energii odnawialnej dane, o których mowa w ust. 2a, oraz informacje i dane, o których mowa w ust. 6.
+    - **a)** dane pomiarowe obejmujące zestawienie ilości energii elektrycznej, wyrażonej w kWh, wprowadzonej do sieci dystrybucyjnej elektroenergetycznej i pobranej z tej sieci, po sumarycznym zbilansowaniu, z podziałem na miesiące bieżącego okresu rozliczeniowego,
+    - **b)** zestawienie miesięczne sumy ilości energii elektrycznej, wyrażonej w kWh, wprowadzonej do sieci dystrybucyjnej elektroenergetycznej, z uwzględnieniem rynkowej miesięcznej ceny energii elektrycznej oraz wartości energii elektrycznej wprowadzonej do sieci dystrybucyjnej elektroenergetycznej, lub zestawienie miesięczne sumy ilości energii elektrycznej, wyrażonej w kWh, wprowadzonej do sieci dystrybucyjnej elektroenergetycznej wraz z obliczoną wartością tej energii bez wskazania rynkowej ceny energii elektrycznej, przy czym, w przypadku gdy szczegółowe informacje są udostępniane wyłącznie w formie elektronicznej, sprzedawca jest obowiązany do wskazania w tym zestawieniu rynkowej ceny energii elektrycznej z każdej godziny,
+    - **c)** rozliczenie wartości energii elektrycznej wprowadzonej do sieci dystrybucyjnej elektroenergetycznej i pobranej z tej sieci, z podziałem na miesiące bieżącego okresu rozliczeniowego, ustalonej w sposób określony w ust. 3a,
+    - **d)** wskazanie kwoty rozliczonego depozytu prosumenckiego, o którym mowa w art. 4c ust. 1, na koniec każdego miesiąca w przyjętym okresie rozliczeniowym,
+    - **e)** wyszczególnienie kwoty środków w depozycie prosumenckim, o którym mowa w art. 4c ust. 1, z wcześniejszych okresów rozliczeniowych, z terminami ich odbioru, pozostałych do rozliczenia,
+    - **f)** adres strony internetowej operatora systemu przesyłowego z informacją o rynkowej miesięcznej cenie energii elektrycznej lub rynkowej cenie energii elektrycznej.
 
 7. W zakresie nieuregulowanym ustawą do rozliczenia, o którym mowa w ust. 1–3a, w przypadku prosumenta energii odnawialnej, prosumenta zbiorowego energii odnawialnej lub prosumenta wirtualnego energii odnawialnej będącego konsumentem w rozumieniu przepisów ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2025 r. poz. 1071, 1172 i 1508) stosuje się przepisy o ochronie praw odbiorcy końcowego oraz przepisy dotyczące ochrony konsumenta.
 
@@ -319,7 +332,7 @@ source: pdf
 
 13. Operatorzy systemów dystrybucyjnych elektroenergetycznych są obowiązani do zawarcia ze sprzedawcą, o którym mowa w art. 40 ust. 1a, dokonującym sprzedaży energii elektrycznej prosumentowi energii odnawialnej, prosumentowi zbiorowemu energii odnawialnej lub prosumentowi wirtualnemu energii odnawialnej umowy o świadczenie usług dystrybucji lub do dokonania zmiany zawartej umowy, w terminie 21 dni od dnia złożenia wniosku o zawarcie lub zmianę takiej umowy przez tego sprzedawcę, w celu umożliwienia dokonywania przez tego sprzedawcę rozliczeń zgodnie z ust. 1 i 1a.
 
-13a. W przypadku gdy prosument energii odnawialnej, prosument zbiorowy energii odnawialnej lub prosument wirtualny energii odnawialnej zawrze umowę sprzedaży ze sprzedawcą, o którym mowa w art. 40 ust. 1a, operatorzy systemów dystrybucyjnych elektroenergetycznych są obowiązani do zawarcia z tym prosumentem umowy o świadczenie usług dystrybucji lub dokonania zmiany zawartej umowy w terminie 21 dni od dnia złożenia przez niego wniosku o zawarcie lub zmianę takiej umowy, w celu umożliwienia dokonywania przez tego sprzedawcę rozliczeń zgodnie z ust. 1 i 1a.
+13a. W przypadku gdy prosument energii odnawialnej, prosument zbiorowy energii odnawialnej lub prosument wirtualny energii odnawialnej zawrze umowę sprzedaży ze sprzedawcą, o którym mowa w art. 40 ust. 1a, operatorzy systemów dystrybucyjnych elektroenergetycznych są obowiązani do zawarcia z tym prosumentem umowy o świadczenie usług dystrybucji lub dokonania zmiany zawartej umowy w terminie 21 dni od dnia złożenia przez niego wniosku o zawarcie lub zmianę takiej umowy, w celu umożliwienia dokonywania przez tego sprzedawcę rozliczeń zgodnie z ust. 1 i 1a. <13b. W przypadku zmiany przez prosumenta energii odnawialnej, prosumenta zbiorowego energii odnawialnej lub prosumenta wirtualnego energii odnawialnej sprzedawcy dla punktu poboru energii objętego rozliczeniem, o którym mowa w ust. 1a pkt 2, dotychczasowy sprzedawca, o którym mowa w art. 40 ust. 1a, prowadzący z tym prosumentem rozliczenia, o których mowa w tym przepisie, zwraca prosumentowi energii odnawialnej, prosumentowi zbiorowemu energii odnawialnej lub prosumentowi wirtualnemu energii odnawialnej niewykorzystane środki stanowiące nadpłatę, o której mowa w ust. 11 pkt 2, w wysokości, o której mowa w ust. 11a, na dzień zmiany sprzedawcy, niepóźniej niż do końca kolejnego miesiąca następującego po miesiącu, w którym doszło do zmiany sprzedawcy.>
 
 14. (uchylony)
 
@@ -513,11 +526,17 @@ source: pdf
 - **4)** danych kontaktowych reprezentanta prosumentów;
 - **5)** w przypadku prosumenta wirtualnego energii odnawialnej o podmiocie odpowiedzialnym za bilansowanie handlowe instalacji odnawialnego źródła energii.
 
-4. Reprezentant prosumentów przekazuje operatorowi systemu dystrybucyjnego elektroenergetycznego zgłoszenie o każdej zmianie informacji, o których mowa w ust. 3, w terminie 14 dni od dnia zmiany informacji. Operator systemu elektroenergetycznego uwzględnia zgłoszoną zmianę w terminie 14 dni od doręczenia kompletnego zgłoszenia, o którym mowa w zdaniu pierwszym. [5. Operator systemu dystrybucyjnego elektroenergetycznego przekazuje informacje, o których mowa w ust. 3 pkt 1 i 2, oraz ich aktualizacje dokonywane na podstawie ust. 4 do operatora informacji rynku energii, nie później niż w terminie 7 dni po dniu otrzymania ich od reprezentanta prosumentów.] <5. Operator systemu dystrybucyjnego elektroenergetycznego przekazuje informacje, o których mowa w ust. 3 pkt 1 i 2, oraz ich aktualizacje dokonywane na podstawie ust. 4 do centralnego systemu informacji rynku energii, nie później niż w terminie 7 dni po dniu otrzymania ich od reprezentanta prosumentów.> <5a. Operator informacji rynku energii za pośrednictwem centralnego systemu informacji rynku energii i na podstawie danych zarejestrowanych w tym systemie określa ilość energii elektrycznej wytworzonej przez prosumenta zbiorowego energii odnawialnej, o której mowa w art. 4 ust. 2 pkt 2 lit. a, i prosumenta wirtualnego energii odnawialnej, o której mowa w art. 4 ust. 2 pkt 3 lit. b, jako iloczyn ilości energii elektrycznej wprowadzonej do sieci dystrybucyjnej przez instalację odnawialnego źródła energii w danym okresie rozliczania niezbilansowania i udziału, o którym mowa w ust. 3 pkt 1, wyrażonego w procentach z dokładnością do czterech miejsc po przecinku, a następnie przekazuje określone w ten sposób dane dotyczące ilości energii do centralnego systemu informacji rynku energii, przypisując je do odpowiednich punktów poboru energii, o których mowa w ust. 3 pkt 2.
+4. Reprezentant prosumentów przekazuje operatorowi systemu dystrybucyjnego elektroenergetycznego zgłoszenie o każdej zmianie informacji, o których mowa w ust. 3, w terminie 14 dni od dnia zmiany informacji. Operator systemu elektroenergetycznego uwzględnia zgłoszoną zmianę w terminie 14 dni od doręczenia kompletnego zgłoszenia, o którym mowa w zdaniu pierwszym.
+
+5. Operator systemu dystrybucyjnego elektroenergetycznego przekazuje informacje, o których mowa w ust. 3 pkt 1 i 2, oraz ich aktualizacje dokonywane na podstawie ust. 4 do centralnego systemu informacji rynku energii, nie później niż w terminie 7 dni po dniu otrzymania ich od reprezentanta prosumentów.
+
+5a. Operator informacji rynku energii za pośrednictwem centralnego systemu informacji rynku energii i na podstawie danych zarejestrowanych w tym systemie określa ilość energii elektrycznej wytworzonej przez prosumenta zbiorowego energii odnawialnej, o której mowa w art. 4 ust. 2 pkt 2 lit. a, i prosumenta wirtualnego energii odnawialnej, o której mowa w art. 4 ust. 2 pkt 3 lit. b, jako iloczyn ilości energii elektrycznej wprowadzonej do sieci dystrybucyjnej przez instalację odnawialnego źródła energii w danym okresie rozliczania niezbilansowania i udziału, o którym mowa w ust. 3 pkt 1, wyrażonego w procentach z dokładnością do czterech miejsc po przecinku, a następnie przekazuje określone w ten sposób dane dotyczące ilości energii do centralnego systemu informacji rynku energii, przypisując je do odpowiednich punktów poboru energii, o których mowa w ust. 3 pkt 2.
 
 5b. Operator informacji rynku energii za pośrednictwem centralnego systemu informacji rynku energii udostępnia operatorom systemów dystrybucyjnych elektroenergetycznych, na obszarze których znajdują się miejsca dostarczania energii elektrycznej prosumentów zbiorowych energii odnawialnej i prosumentów wirtualnych energii odnawialnej, dane przypisane do ich punktów poboru energii w sposób określony w ust. 5a.
 
-5c. W przypadku gdy prosument wirtualny energii odnawialnej jest jednocześnie prosumentem energii odnawialnej lub prosumentem zbiorowym energii odnawialnej, ilość energii wprowadzonej do sieci dystrybucyjnej przez niego jako prosumenta zbiorowego energii odnawialnej lub prosumenta wirtualnego energii odnawialnej jest sumarycznie bilansowana z sumarycznie zbilansowaną ilością energii pobranej przez niego jako prosumenta energii odnawialnej lub prosumenta zbiorowego energii odnawialnej, o których mowa odpowiednio w art. 4 ust. 2a pkt 1 lub 2.> [6. Sprzedawca, o którym mowa w art. 40 ust. 1a, ma prawo uzyskać od operatora informacji rynku energii informacje, o których mowa w ust. 5, w zakresie dotyczącym prosumentów zbiorowych energii odnawialnej lub prosumentów wirtualnych energii odnawialnej, którzy zawarli z tym sprzedawcą umowy kompleksowe lub umowy sprzedaży, przekazane do centralnego systemu informacji rynku energii przez operatorów systemów dystrybucyjnych elektroenergetycznych.] <6. Operator informacji rynku energii za pośrednictwem centralnego systemu informacji rynku energii udostępnia sprzedawcy, o którym mowa w art. 40 ust. 1a, dane o ilości energii wprowadzonej do sieci dystrybucyjnej, przed sumarycznym bilansowaniem, obliczone zgodnie z ust. 5a, dotyczące ilości energii przypisanej odpowiednio do udziałów, o których mowa w art. 4 ust. 2 pkt 2 lit. a i pkt 3 lit. b, oraz o ilości energii pobranej z sieci dystrybucyjnej prosumentów zbiorowych energii odnawialnej lub prosumentów wirtualnych energii odnawialnej, którzy zawarli z tym sprzedawcą umowy kompleksowe lub umowy sprzedaży.>
+5c. W przypadku gdy prosument wirtualny energii odnawialnej jest jednocześnie prosumentem energii odnawialnej lub prosumentem zbiorowym energii odnawialnej, ilość energii wprowadzonej do sieci dystrybucyjnej przez niego jako prosumenta zbiorowego energii odnawialnej lub prosumenta wirtualnego energii odnawialnej jest sumarycznie bilansowana z sumarycznie zbilansowaną ilością energii pobranej przez niego jako prosumenta energii odnawialnej lub prosumenta zbiorowego energii odnawialnej, o których mowa odpowiednio w art. 4 ust. 2a pkt 1 lub 2.
+
+6. Operator informacji rynku energii za pośrednictwem centralnego systemu informacji rynku energii udostępnia sprzedawcy, o którym mowa w art. 40 ust. 1a, dane o ilości energii wprowadzonej do sieci dystrybucyjnej, przed sumarycznym bilansowaniem, obliczone zgodnie z ust. 5a, dotyczące ilości energii przypisanej odpowiednio do udziałów, o których mowa w art. 4 ust. 2 pkt 2 lit. a i pkt 3 lit. b, oraz o ilości energii pobranej z sieci dystrybucyjnej prosumentów zbiorowych energii odnawialnej lub prosumentów wirtualnych energii odnawialnej, którzy zawarli z tym sprzedawcą umowy kompleksowe lub umowy sprzedaży.
 
 **Art. 6.** (uchylony)
 
@@ -587,7 +606,11 @@ source: pdf
     - **b)** instalacji odnawialnego źródła energii służącej do wytwarzania biogazu na potrzeby wytwarzania biometanu lub wytwarzania biometanu z biogazu;
 
 - **2)** dysponować odpowiednimi obiektami i instalacjami, w tym urządzeniami technicznymi, spełniającymi wymagania określone w szczególności w przepisach o ochronie przeciwpożarowej, w przepisach sanitarnych i w przepisach o ochronie środowiska, umożliwiającymi prawidłowe wykonywanie działalności gospodarczej w zakresie biogazu lub biometanu;
-- **3)** nie wykorzystywać jako surowców do wytwarzania biogazu na potrzeby wytwarzania biometanu lub do wytwarzania biometanu z biogazu paliw kopalnych lub paliw powstałych z ich przetworzenia lub biomasy, biogazu lub biopłynów, zanieczyszczonych substancjami niebędącymi biomasą, biogazem lub biopłynami zwiększającymi ich wartość opałową;
+- **3)** wykorzystywać do wytwarzania:
+    - **a)** biogazu na potrzeby wytwarzania biometanu wyłącznie biomasę,
+    - **b)** biogazu rolniczego wykorzystywanego do wytwarzania biometanu w mieszaninie z biogazem wyłącznie substraty wymienione w art. 2 pkt 2,
+    - **c)** biometanu wyłącznie biogaz lub mieszaninę biogazu i biogazu rolniczego;
+
 - **4)** prowadzić dokumentację dotyczącą:
     - **a)** ilości biogazu wytworzonego na potrzeby wytwarzania biometanu, z wyszczególnieniem ilości: – biometanu wytworzonego z biogazu, – biogazu sprzedanego na potrzeby wytwarzania biometanu, – biogazu wykorzystanego w inny sposób,
     - **b)** ilości biometanu wytworzonego z biogazu, z wyszczególnieniem ilości biometanu: – wprowadzonego do sieci gazowej, – transportowanego w postaci sprężonej lub skroplonej środkami transportu innymi niż sieci gazowe, – wykorzystanego do tankowania pojazdów silnikowych bez konieczności jego transportu, – sprzedanego w celu wykorzystania go do realizacji obowiązku, o którym mowa w art. 23 ust. 1 ustawy o biokomponentach i biopaliwach ciekłych, wraz ze wskazaniem udziału surowców wymienionych w załączniku nr 1 w części A do tej ustawy zużytych do jego wytworzenia,
@@ -685,7 +708,7 @@ source: pdf
 - **1)** zmianie danych zawartych w danym rejestrze,
 - **2)** zakończeniu lub zawieszeniu wykonywania działalności gospodarczej objętej wpisem – w terminie 14 dni od dnia zmiany tych danych albo od dnia zakończenia lub zawieszenia wykonywania tej działalności.
 
-2. Na podstawie informacji, o której mowa w ust. 1, Prezes URE dokonuje zmiany wpisu w rejestrze wytwórców energii w małej instalacji lub w rejestrze wytwórców biogazu i informuje o tym operatora rozliczeń energii odnawialnej, o którym mowa w art. 106.
+2. Na podstawie informacji, o której mowa w ust. 1, Prezes URE dokonuje zmiany wpisu w rejestrze wytwórców energii w małej instalacji lub w rejestrze wytwórców biogazu i informuje o tym operatora rozliczeń energii odnawialnej, o którym mowa w art. 106, w przypadku uczestnictwa danego wytwórcy energii w systemach wsparcia, o których mowa w rozdziałach 4 i 4a.
 
 **Art. 13.** Prezes URE, w drodze decyzji, odmawia wpisu do rejestru wytwórców energii w małej instalacji lub rejestru wytwórców biogazu, w przypadku gdy:
 
@@ -782,6 +805,16 @@ source: pdf
 
 2. Wytwarzanie i sprzedaż energii elektrycznej, ciepła lub biogazu rolniczego w mikroinstalacjach, o których mowa w ust. 1, stanowi działalność wytwórczą w rolnictwie w rozumieniu ustawy – Prawo przedsiębiorców.
 
+3. Sprzedawca zobowiązany, o którym mowa w art. 40 ust. 1, na wniosek operatora rozliczeń energii odnawialnej, o którym mowa w art. 106, w terminie 7 dni od dnia otrzymania tego wniosku udziela temu operatorowi informacji o numerze identyfikacyjnym, o którym mowa w art. 12 ust. 1 ustawy z dnia 18 grudnia 2003 r. o krajowym systemie ewidencji producentów, ewidencji gospodarstw rolnych oraz ewidencji wniosków o przyznanie płatności (Dz. U. z 2026 r. poz. 610), wytwórcy energii elektrycznej z biogazu rolniczego, o którym mowa w ust. 1, w celu weryfikacji, czy wytwórca ten jest wpisany do ewidencji producentów, o której mowa w ust. 1.
+
+4. Operator rozliczeń energii odnawialnej, o którym mowa w art. 106, może złożyć do Prezesa Agencji Restrukturyzacji i Modernizacji Rolnictwa wniosek o udzielenie informacji, czy wytwórca energii elektrycznej z biogazu rolniczego w mikroinstalacji będący osobą fizyczną jest wpisany do ewidencji producentów, o której mowa w ust. 1.
+
+5. Wniosek, o którym mowa w ust. 4, zawiera imię i nazwisko wytwórcy energii elektrycznej z biogazu rolniczego, o którym mowa w ust. 1, oraz jego numer identyfikacyjny, o którym mowa w art. 12 ust. 1 ustawy z dnia 18 grudnia 2003 r. o krajowym systemie ewidencji producentów, ewidencji gospodarstw rolnych oraz ewidencji wniosków o przyznanie płatności.
+
+6. Prezes Agencji Restrukturyzacji i Modernizacji Rolnictwa udziela informacji, o której mowa w ust. 4, w terminie 7 dni od dnia otrzymania wniosku, o którym mowa w ust. 4.
+
+7. Za udzielenie informacji, o której mowa w ust. 4, Prezes Agencji Restrukturyzacji i Modernizacji Rolnictwa nie pobiera opłat.
+
 **Art. 19a.** Wytwórca energii elektrycznej z biogazu rolniczego w mikroinstalacji, który uzyskał zaświadczenie, o którym mowa w art. 70b ust. 8 lub art. 70h ust. 5, jest obowiązany spełnić warunki, o których mowa w art. 25 pkt 2, 3, pkt 4 lit. a–c i e oraz pkt 5. Przepisy art. 33 stosuje się odpowiednio.
 
 **Art. 20.**
@@ -839,6 +872,7 @@ source: pdf
 - **2)** dysponować odpowiednimi obiektami i instalacjami, w tym urządzeniami technicznymi, spełniającymi wymagania określone w szczególności w przepisach o ochronie przeciwpożarowej, w przepisach sanitarnych i w przepisach o ochronie środowiska, umożliwiającymi wykonywanie tej działalności gospodarczej, a także dokumentami potwierdzającymi spełnienie tego obowiązku;
 - **3)** wykorzystywać do wytwarzania biogazu rolniczego wyłącznie substraty wymienione w art. 2 pkt 2;
 - **3a)** wykorzystywać do wytwarzania biometanu z biogazu rolniczego wyłącznie biogaz rolniczy;
+- **3b)** wykorzystywać do wytwarzania energii elektrycznej z biogazu rolniczego wyłącznie biogaz rolniczy;
 - **4)** prowadzić dokumentację dotyczącą odpowiednio:
     - **a)** ilości oraz rodzaju wszystkich substratów wykorzystanych do wytworzenia biogazu rolniczego, z tym że w przypadku wykorzystywania odpadów pochodzących z zakładowych oczyszczalni ścieków z przetwórstwa rolno-spożywczego, w których prowadzony jest rozdział ścieków przemysłowych od pozostałych rodzajów osadów i ścieków, w dokumentacji tej wskazuje się kod odpadów wraz z dodatkowym oznaczeniem, które potwierdzają, zgodnie z przepisami wydanymi na podstawie art. 4 ust. 3 ustawy z dnia 14 grudnia 2012 r. o odpadach, że te odpady pochodzą wyłącznie z przetwarzania produktów pochodzących z rolnictwa, ogrodnictwa, upraw hydroponicznych, rybołówstwa, leśnictwa lub łowiectwa,
     - **b)** ilości wytworzonego biogazu rolniczego, z wyszczególnieniem ilości biogazu rolniczego: – wykorzystanego do wytworzenia energii elektrycznej, – wykorzystanego do wytworzenia biometanu, – sprzedanego, – wykorzystanego w inny sposób,
@@ -910,10 +944,10 @@ source: pdf
 
 2. Na podstawie informacji, o której mowa w ust. 1, Dyrektor Generalny KOWR dokonuje zmiany wpisu w rejestrze wytwórców biogazu rolniczego.
 
-3. Dyrektor Generalny KOWR przekazuje Prezesowi URE informacje o:
+3. Dyrektor Generalny KOWR przekazuje Prezesowi URE oraz operatorowi rozliczeń energii odnawialnej, o którym mowa w art. 106:
 
-- **1)** zmianie dokonanej w rejestrze wytwórców biogazu rolniczego – w terminie 7 dni od dnia dokonania tej zmiany;
-- **2)** wykorzystywaniu substratów innych niż wymienione w art. 2 pkt 2 – niezwłocznie po uzyskaniu takich informacji.
+- **1)** informację o wpisie, zmianie wpisu oraz o wykreśleniu wytwórcy biogazu rolniczego z rejestru wytwórców biogazu rolniczego, w terminie 7 dni od dnia dokonania wpisu, zmiany lub wykreślenia;
+- **2)** kopię decyzji, o której mowa w art. 30 ust. 1, art. 31a, oraz kopię decyzji w sprawie nałożenia kary, o której mowa w art. 168 pkt 23a, a także informację o dacie, w której dana decyzja stała się ostateczna, w terminie 7 dni od dnia pozyskania informacji o tym, że decyzja stała się ostateczna.
 
 **Art. 29.** Dyrektor Generalny KOWR, w drodze decyzji, odmawia wpisu do rejestru wytwórców biogazu rolniczego, w przypadku gdy:
 
@@ -928,24 +962,38 @@ source: pdf
 - **1)** złożenia przez wytwórcę oświadczenia, o którym mowa w art. 26 ust. 2 pkt 1 lub 2, niezgodnego ze stanem faktycznym;
 - **2)** posługiwania się przez wytwórcę nieprawdziwymi dokumentami, o których mowa w art. 25 pkt 1, 4 lub 5;
 - **3)** nieusunięcia przez wytwórcę naruszeń warunków, o których mowa w art. 25 pkt 1, 2 i 6, w terminie wyznaczonym przez Dyrektora Generalnego KOWR;
-- **4)** naruszenia obowiązków, o których mowa w art. 25 pkt 3–5;
+- **4)** rażącego naruszenia obowiązków, o których mowa w art. 25 pkt 3–5;
 - **5)** naruszenia warunku określonego w art. 4 ust. 1 pkt 3 ustawy z dnia 13 lipca 2023 r. o ułatwieniach w przygotowaniu i realizacji inwestycji w zakresie biogazowni rolniczych, a także ich funkcjonowaniu lub obowiązku, o którym mowa w art. 7 ust. 3 pkt 1 tej ustawy.
 
-2. Decyzja, o której mowa w ust. 1, podlega natychmiastowemu wykonaniu.
+2. (uchylony)
 
 3. Przed wydaniem decyzji na podstawie ust. 1 pkt 3 Dyrektor Generalny KOWR wyznacza termin usunięcia stwierdzonych naruszeń.
 
+4. Dyrektor Generalny KOWR, w decyzji wydanej z powodu rażącego naruszenia obowiązku, o którym mowa w art. 25 pkt 3, 3a lub 3b, lub naruszenia warunku określonego w art. 4 ust. 1 pkt 3 ustawy z dnia 13 lipca 2023 r. o ułatwieniach w przygotowaniu i realizacji inwestycji w zakresie biogazowni rolniczych, a także ich funkcjonowaniu, wskazuje okres występowania tego naruszenia, przy czym w przypadku braku możliwości ustalenia konkretnego okresu występowania naruszenia, przyjmuje się, że naruszenie miało miejsce w całym okresie objętym kontrolą.
+
+5. Przez rażące naruszenie, o którym mowa w ust. 1 pkt 4, rozumie się kolejne naruszenie tego samego rodzaju.
+
 **Art. 31.**
 
-1. W przypadku wydania decyzji, o której mowa w art. 30 ust. 1, Dyrektor Generalny KOWR z urzędu wykreśla wytwórcę wykonującego działalność gospodarczą w zakresie biogazu rolniczego z rejestru wytwórców biogazu rolniczego.
+1. Dyrektor Generalny KOWR wykreśla wytwórcę wykonującego działalność gospodarczą w zakresie biogazu rolniczego z rejestru wytwórców biogazu rolniczego w przypadku, gdy decyzja, o której mowa w art. 30 ust. 1, stała się ostateczna.
 
 2. Wytwórca wykonujący działalność gospodarczą w zakresie biogazu rolniczego, wobec którego wydano decyzję, o której mowa w art. 30 ust. 1, może uzyskać wpis do rejestru wytwórców biogazu rolniczego nie wcześniej niż po upływie 3 lat od dnia wydania decyzji.
 
 3. W przypadku wydania decyzji, o której mowa w art. 30 ust. 1, Dyrektor Generalny KOWR informuje sprzedawcę zobowiązanego, o którym mowa w art. 40 ust. 1, o wykreśleniu wytwórcy wykonującego działalność gospodarczą w zakresie biogazu rolniczego z rejestru wytwórców biogazu rolniczego, w terminie 14 dni od dnia wykreślenia wpisu.
 
-4. W przypadku wydania decyzji, o której mowa w art. 30 ust. 1, z powodu naruszenia obowiązku, o którym mowa w art. 25 pkt 3, lub warunku określonego w art. 4 ust. 1 pkt 3 ustawy z dnia 13 lipca 2023 r. o ułatwieniach w przygotowaniu i realizacji inwestycji w zakresie biogazowni rolniczych, a także ich funkcjonowaniu, lub w art. 25 pkt 3a, instalacja odnawialnego źródła energii służąca do wykonywania działalności gospodarczej objętej decyzją może ponownie służyć wykonywaniu działalności gospodarczej w zakresie biogazu rolniczego nie wcześniej niż po upływie 3 lat od dnia wydania tej decyzji.
+4. W przypadku wydania decyzji, o której mowa w art. 30 ust. 1, z powodu rażącego naruszenia obowiązku, o którym mowa w art. 25 pkt 3, 3a lub 3b, lub naruszenia warunku określonego w art. 4 ust. 1 pkt 3 ustawy z dnia 13 lipca 2023 r. o ułatwieniach w przygotowaniu i realizacji inwestycji w zakresie biogazowni rolniczych, a także ich funkcjonowaniu, instalacja odnawialnego źródła energii służąca do wykonywania działalności gospodarczej objętej decyzją może ponownie służyć wykonywaniu działalności gospodarczej w zakresie biogazu rolniczego niewcześniej niż po upływie 3 lat od dnia wykreślenia wytwórcy z rejestru na podstawie wydania tej decyzji.
 
-**Art. 31a.** Dyrektor Generalny KOWR wykreśla wytwórcę z rejestru wytwórców biogazu rolniczego na jego wniosek, a także po uzyskaniu informacji z Centralnej Ewidencji i Informacji o Działalności Gospodarczej albo Krajowego Rejestru Sądowego o wykreśleniu przedsiębiorcy.
+**Art. 31a.** Dyrektor Generalny KOWR, w drodze decyzji, wykreśla wytwórcę z rejestru wytwórców biogazu rolniczego na jego wniosek, a także po uzyskaniu informacji z Centralnej Ewidencji i Informacji o Działalności Gospodarczej albo Krajowego Rejestru Sądowego o wykreśleniu przedsiębiorcy.
+
+**Art. 31b.**
+
+1. W przypadku wydania decyzji, o której mowa w:
+
+- **1)** art. 30 ust. 1, z powodu rażącego naruszenia obowiązku, o którym mowa w art. 25 pkt 3, 3a, 3b, lub naruszenia warunku określonego w art. 4 ust. 1 pkt 3 ustawy z dnia 13 lipca 2023 r. o ułatwieniach w przygotowaniu i realizacji inwestycji w zakresie biogazowni rolniczych, a także ich funkcjonowaniu,
+- **2)** art. 31a,
+- **3)** art. 169, w sprawie nałożenia kary, o której mowa w art. 168 pkt 23a – ujemne saldo, o którym mowa w art. 93 ust. 1 pkt 4 i ust. 2 pkt 3, otrzymane przez wytwórcę odpowiednio w okresie naruszenia, o którym mowa w tej decyzji, albo od dnia wydania decyzji, o której mowa w art. 31a, uznaje się za nienależne i podlegające zwrotowi do operatora rozliczeń energii odnawialnej, o którym mowa w art. 106, wraz z odsetkami ustawowymi za opóźnienie od momentu jego otrzymania.
+
+2. Jeżeli w decyzji, o której mowa w art. 30 ust. 1, lub w decyzji w sprawie nałożenia kary, o której mowa w art. 168 pkt 23a, nie określono dziennej daty trwania naruszenia, to ujemne saldo uznaje się za otrzymane nienależnie w całym okresie objętym kontrolą będącą podstawą wydania tej decyzji.
 
 **Art. 32.**
 
@@ -976,7 +1024,9 @@ source: pdf
 
 5. Przeprowadzający kontrolę zamieszcza w protokole adnotację o odmowie podpisania protokołu przez kontrolowanego.
 
-6. Dyrektor Generalny KOWR może upoważnić do przeprowadzenia kontroli inny organ administracji wyspecjalizowany w kontroli danego rodzaju działalności gospodarczej. Do kontroli przeprowadzanej przez ten organ przepisy ust. 2–5 stosuje się odpowiednio.
+5a. W przypadku stwierdzenia możliwości występowania naruszeń wykraczających poza wcześniej wskazany zakres i okres objęty kontrolą, zmiana zakresu i okresu kontroli wymaga każdorazowo wydania odrębnego upoważnienia oraz wskazania nowego przewidywanego terminu zakończenia kontroli.
+
+6. Dyrektor Generalny KOWR może upoważnić do przeprowadzenia kontroli inny organ administracji wyspecjalizowany w kontroli danego rodzaju działalności gospodarczej. Do kontroli przeprowadzanej przez ten organ przepisy ust. 2–5a stosuje się odpowiednio.
 
 **Art. 34.**
 
@@ -1215,7 +1265,11 @@ source: pdf
 
 3. Sprzedawca, o którym mowa w art. 40 ust. 1a, dokonuje ze spółdzielnią energetyczną, w tym również z poszczególnymi jej członkami, rozliczenia ilości energii elektrycznej wprowadzonej do sieci dystrybucyjnej elektroenergetycznej wobec ilości energii elektrycznej pobranej z tej sieci w celu jej zużycia na potrzeby własne przez spółdzielnię energetyczną i jej członków w stosunku ilościowym 1 do 0,6.
 
-4. Rozliczenia ilości energii, o którym mowa w ust. 3, dokonuje się na podstawie wskazań urządzeń pomiarowo-rozliczeniowych przyłączonych do sieci dystrybucyjnej elektroenergetycznej wszystkich wytwórców i odbiorców energii elektrycznej spółdzielni energetycznej. [5. Operator systemu dystrybucyjnego elektroenergetycznego przekazuje sprzedawcy, o którym mowa w art. 40 ust. 1a, dane pomiarowe obejmujące godzinowe ilości energii elektrycznej wprowadzonej do jego sieci dystrybucyjnej i z tej sieci pobranej, przez wszystkich wytwórców i odbiorców energii elektrycznej spółdzielni energetycznej przed i po sumarycznym jej bilansowaniu z wszystkich faz.] <5. Sprzedawca, o którym mowa w art. 40 ust. 1a, uzyskuje od operatora informacji rynku energii w rozumieniu art. 3 pkt 72 ustawy – Prawo energetyczne dane pomiarowe przekazane uprzednio do centralnego systemu informacji rynku energii w rozumieniu art. 3 pkt 69 ustawy – Prawo energetyczne przez właściwego operatora systemu dystrybucyjnego elektroenergetycznego, obejmujące godzinowe ilości energii elektrycznej wprowadzonej do jego sieci i pobranej z jego sieci dystrybucyjnej przez wszystkich wytwórców i odbiorców energii elektrycznej spółdzielni energetycznej po wcześniejszym sumarycznym bilansowaniu ilości energii wprowadzonej i pobranej z sieci dystrybucyjnej z wszystkich faz dla trójfazowych instalacji.> 5a. Na wniosek spółdzielni energetycznej zamierzającej wystąpić z wnioskiem o umieszczenie jej danych w odpowiednim wykazie, o którym mowa w art. 38f ust. 3 albo 4, operator systemu dystrybucyjnego elektroenergetycznego udostępnia historyczne dobowo-godzinowe dane pomiarowe za okres ostatnich pełnych 12 miesięcy poprzedzających dzień złożenia wniosku o udostępnienie tych danych w sposób określony w przepisach wydanych na podstawie ust. 14, pod warunkiem że operator systemu dystrybucyjnego elektroenergetycznego posiada takie dane.
+4. Rozliczenia ilości energii, o którym mowa w ust. 3, dokonuje się na podstawie wskazań urządzeń pomiarowo-rozliczeniowych przyłączonych do sieci dystrybucyjnej elektroenergetycznej wszystkich wytwórców i odbiorców energii elektrycznej spółdzielni energetycznej.
+
+5. Sprzedawca, o którym mowa w art. 40 ust. 1a, uzyskuje od operatora informacji rynku energii w rozumieniu art. 3 pkt 72 ustawy – Prawo energetyczne dane pomiarowe przekazane uprzednio do centralnego systemu informacji rynku energii w rozumieniu art. 3 pkt 69 ustawy – Prawo energetyczne przez właściwego operatora systemu dystrybucyjnego elektroenergetycznego, obejmujące godzinowe ilości energii elektrycznej wprowadzonej do jego sieci i pobranej z jego sieci dystrybucyjnej przez wszystkich wytwórców i odbiorców energii elektrycznej spółdzielni energetycznej po wcześniejszym sumarycznym bilansowaniu ilości energii wprowadzonej i pobranej z sieci dystrybucyjnej z wszystkich faz dla trójfazowych instalacji.
+
+5a. Na wniosek spółdzielni w rozumieniu art. 1 § 1 ustawy z dnia 16 września 1982 r. – Prawo spółdzielcze albo spółdzielni rolników w rozumieniu art. 4 ust. 1 ustawy z dnia 4 października 2018 r. o spółdzielniach rolników zamierzającej wystąpić z wnioskiem o umieszczenie jej danych w odpowiednim wykazie, o którym mowa w art. 38f ust. 3 albo 4, operator systemu dystrybucyjnego elektroenergetycznego udostępnia historyczne dobowo-godzinowe dane pomiarowe za okres ostatnich pełnych 12 miesięcy poprzedzających dzień złożenia wniosku o udostępnienie tych danych w sposób określony w przepisach wydanych na podstawie ust. 14, pod warunkiem że operator systemu dystrybucyjnego elektroenergetycznego posiada takie dane.
 
 6. Sprzedawca, o którym mowa w art. 40 ust. 1a, dokonuje ze spółdzielnią energetyczną rozliczenia ilości energii elektrycznej wprowadzonej i pobranej z sieci dystrybucyjnej elektroenergetycznej przez wszystkich wytwórców i odbiorców energii elektrycznej spółdzielni energetycznej po sumarycznym jej bilansowaniu z wszystkich faz na podstawie danych pomiarowych, o których mowa w ust. 5.
 
@@ -1275,13 +1329,13 @@ source: pdf
 - **1)** zawarcia ze sprzedawcą, o którym mowa w art. 40 ust. 1a, umowy o świadczenie usług dystrybucji albo do dokonania zmiany zawartej umowy o świadczenie usług dystrybucji w celu umożliwienia dokonywania przez tego sprzedawcę rozliczenia, o którym mowa w art. 38c ust. 3, w terminie 21 dni od dnia złożenia przez spółdzielnię energetyczną wniosku o zawarcie albo zmianę takiej umowy przez tego sprzedawcę;
 - **2)** zainstalowania każdemu z członków spółdzielni energetycznej licznika zdalnego odczytu w rozumieniu art. 3 pkt 64 ustawy – Prawo energetyczne, w terminie 4 miesięcy od dnia wystąpienia przez spółdzielnię energetyczną z wnioskiem o zainstalowanie takiego licznika.
 
-2. Sprzedawca, o którym mowa w art. 40 ust. 1a, na wniosek spółdzielni energetycznej, nie później niż w terminie 90 dni od dnia złożenia tego wniosku:
+2. Sprzedawca, o którym mowa w art. 40 ust. 1a, na wniosek spółdzielni energetycznej lub spółdzielni, o której mowa w art. 38c ust. 5a, zamierzającej wystąpić z wnioskiem o umieszczenie jej danych w wykazie, o którym mowa odpowiednio w art. 38f ust. 3 albo 4, niepóźniej niż w terminie 90 dni od dnia złożenia tego wniosku:
 
 - **1)** przedstawia ofertę zawarcia nowej albo zmiany dotychczasowej umowy:
-    - **a)** kompleksowej, o której mowa w art. 5 ust. 3 ustawy – Prawo energetyczne, ze wskazanym przez spółdzielnię energetyczną odbiorcą będącym członkiem tej spółdzielni, w celu umożliwienia rozliczenia, o którym mowa w art. 38c ust. 3,
-    - **b)** o świadczenie usług bilansowania handlowego ze wskazanym przez spółdzielnię energetyczną wytwórcą będącym członkiem tej spółdzielni, w celu umożliwienia rozliczenia, o którym mowa w art. 38c ust. 3;
+    - **a)** kompleksowej, o której mowa w art. 5 ust. 3 ustawy – Prawo energetyczne, ze wskazanym przez spółdzielnię energetyczną lub spółdzielnię, o której mowa w art. 38c ust. 5a, odbiorcą będącym członkiem tej spółdzielni, w celu umożliwienia rozliczenia, o którym mowa w art. 38c ust. 3,
+    - **b)** o świadczenie usług bilansowania handlowego ze wskazanym przez spółdzielnię energetyczną lub spółdzielnię, o której mowa w art. 38c ust. 5a, wytwórcą będącym członkiem tej spółdzielni, w celu umożliwienia rozliczenia, o którym mowa w art. 38c ust. 3;
 
-- **2)** zawiera ze spółdzielnią energetyczną umowę, w której określa:
+- **2)** zawiera umowę, w której określa:
     - **a)** zasady i terminy informowania przez spółdzielnię energetyczną o zmianach w liczbie członków spółdzielni lub zmianach w zakresie punktów poboru energii należących do poszczególnych członków danej spółdzielni energetycznej,
     - **b)** zasady rozliczeń z poszczególnymi członkami spółdzielni energetycznej, w zakresie nieuregulowanym w przepisach wydanych na podstawie art. 38c ust. 14,
     - **c)** sposób i warunki udostępniania spółdzielni energetycznej i poszczególnym członkom tej spółdzielni danych pomiarowych, w tym zakres i format tych danych,
@@ -1305,7 +1359,7 @@ source: pdf
     - **c)** biogazu lub biogazu rolniczego, roczna wydajność wszystkich instalacji nie przekracza 40 mln m ,
     - **d)** biometanu, roczna wydajność wszystkich instalacji nie przekracza 20 mln m .
 
-2. Koszty bilansowania handlowego energii elektrycznej wytworzonej w instalacji odnawialnego źródła energii o łącznej mocy zainstalowanej elektrycznej mniejszej niż 400 kW pokrywa w całości sprzedawca, o którym mowa w art. 40 ust. 1a.
+2. Koszty bilansowania handlowego energii elektrycznej wytworzonej w instalacji odnawialnego źródła energii o łącznej mocy zainstalowanej elektrycznej mniejszej niż 200 kW pokrywa w całości sprzedawca, o którym mowa w art. 40 ust. 1a.
 
 3. Wystąpienie ze spółdzielni energetycznej na skutek wypowiedzenia może nastąpić nie wcześniej niż z końcem danego okresu rozliczeniowego, o którym mowa w art. 38c ust. 8.
 
@@ -1327,6 +1381,8 @@ source: pdf
 
 1. Dyrektor Generalny KOWR oraz Prezes URE zamieszczają dane spółdzielni energetycznej, każdy w prowadzonym przez siebie wykazie spółdzielni energetycznych, na wniosek tej spółdzielni.
 
+1a. Wniosek o zamieszczenie w odpowiednim wykazie spółdzielni energetycznych składa się po otrzymaniu od sprzedawcy, o którym mowa w art. 40 ust. 1a, oferty zawarcia nowej albo zmiany dotychczasowej umowy, o której mowa w art. 38da ust. 2 pkt 1, albo po upływie 90 dni od dnia złożenia wniosku, o którym mowa w art. 38da ust. 2.
+
 2. Wniosek o zamieszczenie w wykazie spółdzielni energetycznych zawiera:
 
 - **1)** nazwę i adres siedziby spółdzielni;
@@ -1346,7 +1402,8 @@ source: pdf
 - **1)** oświadczenie następującej treści: „Zarząd spółdzielni oświadcza, że:
 - **1)** dane zawarte we wniosku o zamieszczenie w wykazie spółdzielni energetycznych są kompletne i zgodne z prawdą;
 - **2)** znane są Zarządowi spółdzielni i spółdzielnia spełnia warunki, o których mowa w art. 38e ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii;
-- **3)** zobowiązuje się do wytwarzania energii elektrycznej lub biogazu, lub biogazu rolniczego, lub biometanu, lub ciepła, w instalacjach odnawialnego źródła energii, obrotu nimi lub ich magazynowania, dokonywanych w ramach działalności wykonywanej wyłącznie na rzecz spółdzielni energetycznej oraz jej członków.”;
+- **3)** zobowiązuje się do wytwarzania energii elektrycznej lub biogazu, lub biogazu rolniczego, lub biometanu, lub ciepła, w instalacjach odnawialnego źródła energii, obrotu nimi lub ich magazynowania, dokonywanych w ramach działalności wykonywanej wyłącznie na rzecz spółdzielni energetycznej oraz jej członków;
+- **4)** spółdzielnia otrzymała ofertę zawarcia nowej albo zmiany dotychczasowej umowy, o której mowa w art. 38da ust. 2 pkt 1 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii, albo od dnia złożenia wniosku, o którym mowa w art. 38da ust. 2 tej ustawy, upłynęło 90 dni.”;
 - **2)** statut spółdzielni, o którym mowa w przepisach ustawy z dnia 16 września 1982 r. – Prawo spółdzielcze lub ustawy z dnia 4 października 2018 r. o spółdzielniach rolników.
 
 4. Oświadczenie, o którym mowa w ust. 3 pkt 1, zawiera również:
@@ -1385,6 +1442,13 @@ source: pdf
 1a. Prezes URE niezwłocznie wydaje zaświadczenie o zamieszczeniu danych spółdzielni energetycznej w Wykazie spółdzielni energetycznych Prezesa URE.
 
 2. Zaświadczenie o zamieszczeniu danych spółdzielni energetycznej w Wykazie spółdzielni energetycznych Dyrektora KOWR oraz Wykazie spółdzielni energetycznych Prezesa URE zawiera dane, o których mowa w art. 38g ust. 2.
+
+3. Informację o wydaniu zaświadczenia, o którym mowa w:
+
+- **1)** ust. 1 – Dyrektor Generalny KOWR,
+- **2)** ust. 1a – Prezes URE – przekazuje właściwemu dla danej spółdzielni energetycznej sprzedawcy energii, o którym mowa w art. 40 ust. 1a, w terminie 7 dni od dnia jego wydania.
+
+4. Informacja, o której mowa w ust. 3, zawiera dane, o których mowa w art. 38g ust. 2.
 
 **Art. 38k.**
 
@@ -1428,8 +1492,8 @@ source: pdf
 
 **Art. 38m.** Spółdzielnia energetyczna od dnia zamieszczenia jej danych w wykazie spółdzielni energetycznych Dyrektora KOWR albo w Wykazie spółdzielni energetycznych Prezesa URE jest obowiązana do:
 
-- **1)** prowadzenia dokumentacji dotyczącej ilości energii elektrycznej lub biogazu, lub biogazu rolniczego, lub biometanu, lub ciepła wytworzonych oraz zużytych przez spółdzielnię energetyczną i jej członków;
-- **2)** przekazywania odpowiednio Dyrektorowi Generalnemu KOWR albo Prezesowi URE sprawozdań rocznych, zawierających informacje, o których mowa w pkt 1, w ujęciu miesięcznym, w terminie 60 dni od zakończenia roku kalendarzowego.
+- **1)** prowadzenia dokumentacji dotyczącej ilości energii elektrycznej lub biogazu, lub biogazu rolniczego, lub biometanu, lub ciepła wytworzonych oraz zużytych przez spółdzielnię energetyczną i jej członków.
+- **2)** (uchylony)
 
 **Art. 38ma.** Operator informacji rynku energii udostępnia za pośrednictwem centralnego systemu informacji rynku energii zagregowane dane pomiarowe:
 
@@ -1442,11 +1506,27 @@ source: pdf
 
 2. Do czynności związanych z kontrolą, o której mowa w ust. 1, przepis art. 33 stosuje się odpowiednio.
 
-**Art. 38o.** W zakresie nieuregulowanym w ustawie do spółdzielni energetycznych stosuje się przepisy ustawy z dnia 16 września 1982 r. – Prawo spółdzielcze lub ustawy z dnia 4 października 2018 r. o spółdzielniach rolników, lub ustawy – Prawo energetyczne.
+**Art. 38o.**
+
+1. W zakresie nieuregulowanym w ustawie do spółdzielni energetycznych stosuje się przepisy ustawy z dnia 16 września 1982 r. – Prawo spółdzielcze lub ustawy z dnia 4 października 2018 r. o spółdzielniach rolników, lub ustawy – Prawo energetyczne.
+
+2. W zakresie nieuregulowanym w ustawie do:
+
+- **1)** zakładania i rejestracji spółdzielni energetycznej, przystępowania do niej członków i włączania do niej punktów poboru energii,
+- **2)** sumarycznego bilansowania energii elektrycznej wprowadzonej i pobranej przez spółdzielnię energetyczną lub jej wszystkich członków,
+- **3)** rozliczania energii elektrycznej między sprzedawcą, spółdzielnią energetyczną lub jej poszczególnymi członkami,
+- **4)** zakupu energii elektrycznej dla punktów poboru energii, włączonych do spółdzielni energetycznej:
+    - **a)** od sprzedawcy, o którym mowa w art. 40 ust. 1a, jej dystrybucji i dostarczania w celu pokrycia niedoborów tej energii, pozostałych po przeprowadzeniu bilansowania i rozliczenia,
+    - **b)** od spółdzielni energetycznej oraz jej poszczególnych członków,
+
+- **5)** bilansowania lub rozliczania biogazu, biogazu rolniczego, biometanu lub ciepła, między spółdzielnią energetyczną lub jej poszczególnymi członkami,
+- **6)** zakupu lub dostarczania biogazu, biogazu rolniczego, biometanu lub ciepła, od spółdzielni energetycznej lub jej poszczególnych członków – stosuje się wyłącznie przepisy ustawy z dnia 16 września 1982 r. – Prawo spółdzielcze, ustawy z dnia 4 października 2018 r. o spółdzielniach rolników, ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny lub ustawy – Prawo energetyczne.
 
 **Art. 39.**
 
 1. Pomoc inwestycyjna przeznaczona na realizację inwestycji w zakresie danej instalacji odnawialnego źródła energii, o której mowa w art. 72, pomniejsza cenę wynikającą z oferty, o której mowa w art. 79 ust. 3, złożonej przez wytwórcę, którego oferta wygrała aukcję.
+
+1a. Do pomocy inwestycyjnej, o której mowa w ust. 1, zalicza się również pomoc inwestycyjną przeznaczoną na realizację inwestycji w zakresie obiektów budowlanych i urządzeń, stanowiących całość techniczno-użytkową służącą do wytwarzania biogazu albo biogazu rolniczego na potrzeby wytwarzania energii elektrycznej w instalacji odnawialnego źródła energii, o której mowa w ust. 1, niezależnie od tego, kto otrzymał tę pomoc.
 
 2. Do pomocy inwestycyjnej, o której mowa w ust. 1, nie zalicza się:
 
@@ -1464,13 +1544,19 @@ source: pdf
 
 6. Do oświadczenia, o którym mowa w art. 79 ust. 3 pkt 9, wytwórca, o którym mowa w art. 72 ust. 1, dołącza informacje o wielkości udzielonej pomocy publicznej obliczonej zgodnie z ust. 3 i 4, oraz cenie skorygowanej, obliczonej zgodnie z ust. 5.
 
-7. W przypadku gdy po dniu złożenia oświadczenia, o którym mowa w art. 79 ust. 3 pkt 9, wytwórcy, o którym mowa w art. 72 ust. 1, którego oferta wygrała aukcję, zostanie udzielona pomoc inwestycyjna, o której mowa w ust. 1, lub wzrośnie wartość tej pomocy, wytwórca ten jest zobowiązany do przekazania Prezesowi URE, najpóźniej w dziesiątym dniu miesiąca następującego po miesiącu, w którym nastąpiło udzielenie takiej pomocy, oświadczenia zawierającego jej wartość obliczoną zgodnie z ust. 3, datę jej udzielenia, wskazanie podmiotu udzielającego pomocy oraz cenę skorygowaną. Cenę skorygowaną oblicza się według następującego wzoru: PI C = C − , I gdzie poszczególne symbole oznaczają: C – nową cenę skorygowaną, wyrażoną w zł/MWh, która staje się ceną skorygowaną (C ) obowiązującą od miesiąca następującego po miesiącu złożenia oświadczenia, o którym mowa w zdaniu pierwszym, stanowiącą cenę zakupu energii elektrycznej, o której mowa w art. 92 ust. 1, lub podstawę wypłaty ujemnego salda zgodnie z art. 93 ust. 1 pkt 4 albo ust. 2 pkt 3, C – cenę skorygowaną, wyrażoną w zł/MWh, z uwzględnieniem art. 92 ust. 10, obowiązującą do końca miesiąca, w którym złożono oświadczenie, o którym mowa w zdaniu pierwszym, lub w którym wytwórca był obowiązany do złożenia tego oświadczenia, stanowiącą cenę zakupu energii elektrycznej, o której mowa w art. 92 ust. 1, lub podstawę wypłaty ujemnego salda zgodnie z art. 93 ust. 1 pkt 4 albo ust. 2 pkt 3, PI – wysokość udzielonej pomocy inwestycyjnej, o której mowa w ust. 1, lub wzrost jej wartości, wyrażone w złotych, udzielonej po dniu złożenia oświadczenia, o którym mowa w art. 79 ust. 3 pkt 9, obliczone zgodnie z ust. 3, I – ilość energii elektrycznej, wyrażonej w MWh, o której mowa w art. 79 ust. 3 pkt 3, pomniejszoną o ilość energii elektrycznej sprzedanej w ramach systemu aukcyjnego do końca miesiąca poprzedzającego miesiąc, w którym udzielono pomocy PI, stanowiącą podstawę obowiązku zakupu energii, o którym mowa w art. 92 ust. 1, lub podstawę wypłaty ujemnego salda zgodnie z art. 93 ust. 1 pkt 4 albo ust. 2 pkt 3.
+7. W przypadku gdy po dniu złożenia oświadczenia, o którym mowa w art. 79 ust. 3 pkt 9, zostanie udzielona pomoc inwestycyjna, o której mowa w ust. 1, lub wzrośnie wartość tej pomocy, wytwórca, o którym mowa w art. 72 ust. 1, jest obowiązany do przekazania Prezesowi URE, najpóźniej w dziesiątym dniu miesiąca następującego po miesiącu, w którym nastąpiło udzielenie takiej pomocy, oświadczenia zawierającego jej wartość przeliczoną zgodnie z ust. 3, datę jej udzielenia, wskazanie podmiotu udzielającego pomocy oraz cenę skorygowaną obliczoną zgodnie z ust. 7a.
+
+7a. Cenę skorygowaną, o której mowa w ust. 7, oblicza się według następującego wzoru: PI C = C − I gdzie poszczególne symbole oznaczają: C – nową cenę skorygowaną energii elektrycznej, wyrażoną w zł/MWh, która staje się ceną skorygowaną (C ) obowiązującą od miesiąca następującego po miesiącu złożenia oświadczenia, o którym mowa w ust. 7, lub od miesiąca następującego po miesiącu, w którym wytwórca był obowiązany do złożenia tego oświadczenia, stanowiącą cenę zakupu energii elektrycznej, o której mowa w art. 92 ust. 1, lub podstawę wypłaty ujemnego salda zgodnie z art. 93 ust. 1 pkt 4 albo ust. 2 pkt 3, C – cenę skorygowaną energii elektrycznej, wyrażoną w zł/MWh, z uwzględnieniem art. 92 ust. 10, obowiązującą do końca miesiąca, w którym złożono oświadczenie, o którym mowa w ust. 7, lub do końca miesiąca, w którym wytwórca był obowiązany do złożenia tego oświadczenia, stanowiącą cenę zakupu energii elektrycznej, o której mowa w art. 92 ust. 1, lub podstawę wypłaty ujemnego salda zgodnie z art. 93 ust. 1 pkt 4 albo ust. 2 pkt 3, PI – wartość udzielonej pomocy inwestycyjnej, o której mowa w ust. 1, lub wzrost jej wartości, wyrażone w złotych, udzielonej po dniu złożenia oświadczenia, o którym mowa w art. 79 ust. 3 pkt 9, przeliczone zgodnie z ust. 3, I – ilość energii elektrycznej, wyrażonej w MWh, o której mowa w art. 79 ust. 3 pkt 3, pomniejszoną o ilość energii elektrycznej sprzedanej w ramach systemu aukcyjnego do końca miesiąca poprzedzającego miesiąc, w którym udzielono pomocy PI, stanowiącą cenę zakupu energii elektrycznej, o której mowa w art. 92 ust. 1, lub podstawę wypłaty ujemnego salda zgodnie z art. 93 ust. 1 pkt 4 albo ust. 2 pkt 3.
 
 8. O wysokości ceny skorygowanej, o której mowa w ust. 7, wytwórca powiadamia operatora rozliczeń energii odnawialnej, o którym mowa w art. 106, a w przypadku instalacji odnawialnego źródła energii o łącznej mocy zainstalowanej elektrycznej mniejszej niż 200 kW – także sprzedawcę zobowiązanego, o którym mowa w art. 40 ust. 1, w terminie, o którym mowa w ust. 7.
 
 9. Wytwórca, o którym mowa w art. 72 ust. 1, którego oferta wygrała aukcję, jest obowiązany do przekazywania Prezesowi URE, w całym okresie wsparcia, w terminie 30 dni od zakończenia roku kalendarzowego, oświadczenia o nieudzieleniu pomocy inwestycyjnej, o której mowa w ust. 1, w poprzednim roku kalendarzowym, albo oświadczenia o wartości tej pomocy obliczonej zgodnie z ust. 3, zawierającego datę jej udzielenia oraz wskazanie podmiotu udzielającego pomocy.
 
-10. Zmiana wartości udzielonej pomocy inwestycyjnej, o której mowa w ust. 1, która uwzględniona została przy obliczaniu ceny skorygowanej, o której mowa w ust. 5 i 7, polegająca na obniżeniu wartości tej pomocy, nie powoduje zmiany wartości tej ceny.
+10. Zmiana wartości udzielonej pomocy inwestycyjnej, o której mowa w ust. 1, która uwzględniona została przy obliczaniu ceny skorygowanej, o której mowa w ust. 5, 7, 7a i 11, polegająca na obniżeniu wartości tej pomocy, nie powoduje zmiany wartości tej ceny.
+
+11. W przypadku gdy po dniu złożenia oferty, która wygrała aukcję, informacje lub oświadczenie, o których mowa w art. 83 ust. 1 pkt 5, stały się nieaktualne albo zostały złożone zgodnie z art. 83 ust. 1b, wytwórca, o którym mowa w art. 72 ust. 1, najpóźniej w dziesiątym dniu miesiąca następującego po upływie miesiąca, w którym nastąpiła zmiana powodująca konieczność zaktualizowania tych informacji lub tego oświadczenia, albo złożenia tych informacji lub oświadczenia zgodnie z art. 83 ust. 1b, przekazuje nowe informacje zgodnie z art. 83 ust. 1b, albo zaktualizowane informacje lub oświadczenie, o których mowa w art. 83 ust. 1 pkt 5, oraz oświadczenie wytwórcy zawierające wartość pomocy, o której mowa w ust. 1, przeliczoną zgodnie z ust. 3, datę jej udzielenia, wskazanie podmiotu udzielającego pomocy inwestycyjnej oraz cenę skorygowaną obliczoną według następującego wzoru: PI C = C − I gdzie poszczególne symbole oznaczają: C – cenę skorygowaną energii elektrycznej, wyrażoną w zł/MWh, z uwzględnieniem art. 92 ust. 10, obowiązującą od miesiąca następującego po miesiącu złożenia nowych informacji lub nowego oświadczenia, o których mowa w art. 83 ust. 1b, albo zaktualizowanych informacji lub zaktualizowanego oświadczenia, o których mowa w art. 83 ust. 1 pkt 5, lub od miesiąca następującego po miesiącu, w którym wytwórca był obowiązany do złożenia tego oświadczenia, stanowiącą podstawę obowiązku zakupu energii elektrycznej, o którym mowa w art. 92 ust. 1, lub podstawę wypłaty ujemnego salda zgodnie z art. 93 ust. 1 pkt 4 albo ust. 2 pkt 3, C – cenę, o której mowa w art. 79 ust. 3 pkt 3, wynikającą z oferty, wyrażoną w zł/MWh, I – ilość energii elektrycznej, o której mowa w art. 79 ust. 3 pkt 3, wyrażoną w MWh, wynikającą z oferty, PI – sumę wartości pomocy inwestycyjnej, o której mowa w ust. 1, wyrażoną w złotych, obliczoną na dzień złożenia oferty, według następującego wzoru: PI = ∑[PI ∗∏( 1+r )]+∑[PI ∗∏ ] (1+r ) gdzie poszczególne symbole oznaczają: j – rok kalendarzowy, w którym wytwórca złożył ofertę, i – kolejne lata kalendarzowe liczone od roku kalendarzowego „u” do roku kalendarzowego „j”, u – rok kalendarzowy, w którym po raz pierwszy udzielono pomocy inwestycyjnej, o której mowa w ust. 1, oznaczonej symbolem PI , PI – wartość w roku „i” pomocy inwestycyjnej, o której mowa w ust. 1, udzielonej od dnia 1 października 2005 r. do dnia złożenia oferty, wyrażoną w złotych, udzieloną w danym roku „i”, m – kolejne lata między rokiem otrzymania danej pomocy „i” a rokiem „j”, r – stopę referencyjną wyrażoną w ułamku dziesiętnym, będącą spadkiem lub wzrostem średniorocznego wskaźnika cen towarów i usług konsumpcyjnych ogółem w roku „m” określonego w komunikacie Prezesa GUS, ogłoszonym w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, przy czym wartość r dla roku kalendarzowego „j” wynosi 0, s – rok kalendarzowy, w którym została udzielona ostatnia uwzględniona pomoc, o której mowa w ust. 1, k – kolejne lata kalendarzowe liczone od roku kalendarzowego „j” do roku kalendarzowego „s”, PI – wartość w roku „k” pomocy inwestycyjnej, o której mowa w ust. 1, udzielonej po dniu złożenia oferty, wyrażoną w złotych, udzieloną w danym roku „k”, n – kolejne lata między rokiem „j” a rokiem otrzymania danej pomocy „k”, r – stopę referencyjną wyrażoną w ułamku dziesiętnym, będącą spadkiem lub wzrostem średniorocznego wskaźnika cen towarów i usług konsumpcyjnych ogółem w roku „n” określonego w komunikacie Prezesa GUS, ogłoszonym w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, przy czym wartość r dla roku kalendarzowego „j” wynosi 0, a w przypadku gdy w dniu złożenia lub upływu terminu złożenia, zgodnie z niniejszym przepisem, oświadczenia wytwórcy, w zakresie pomocy inwestycyjnej, o której mowa w ust. 1, stopa referencyjna w roku „n” nie została opublikowana, należy przyjąć spadek lub wzrost wskaźnika cen towarów i usług konsumpcyjnych z listopada roku „n−1”, w ujęciu rok do roku.
+
+12. W przypadku gdy po dniu złożenia, zgodnie z ust. 11, oświadczenia wytwórcy, w zakresie pomocy inwestycyjnej, o której mowa w ust. 1, zostanie udzielona nowa pomoc inwestycyjna, o której mowa w ust. 1, lub wzrośnie wartość pomocy wskazanej w oświadczeniu, stosuje się przepis ust. 7.
 
 **Art. 39a.**
 
@@ -1493,7 +1579,7 @@ source: pdf
 
 6. W ramach składanego przez wytwórcę oświadczenia, o którym mowa w art. 70b ust. 3 pkt 6, wytwórca ten przekazuje informacje o wielkości udzielonej pomocy publicznej przeliczonej i obliczonej zgodnie z ust. 3 i 4, oraz cenie skorygowanej, obliczonej zgodnie z ust. 5.
 
-7. W przypadku, w którym po dniu złożenia oświadczenia, o którym mowa w art. 70b ust. 3 pkt 6, zostanie udzielona pomoc inwestycyjna, o której mowa w ust. 1, lub wzrośnie wartość tej pomocy, wytwórca, o którym mowa w art. 70b ust. 1, jest zobowiązany do przekazania Prezesowi URE, najpóźniej w dziesiątym dniu miesiąca następującego po upływie miesiąca, w którym nastąpiło udzielenie pomocy, oświadczenia zawierającego jej wartość przeliczoną zgodnie z ust. 3, datę jej udzielenia, wskazanie podmiotu udzielającego pomocy inwestycyjnej oraz cenę skorygowaną. Cenę skorygowaną oblicza się według następującego wzoru: PI C = C − , I gdzie poszczególne symbole oznaczają: C – nową cenę skorygowaną, wyrażoną w zł/MWh, która staje się ceną skorygowaną (C ) obowiązującą od miesiąca następującego po miesiącu złożenia oświadczenia, o którym mowa w zdaniu pierwszym, stanowiącą cenę zakupu energii elektrycznej, o której mowa w art. 70e ust. 1, C – cenę skorygowaną, wyrażoną w zł/MWh, obowiązującą do końca miesiąca, w którym złożono oświadczenie, o którym mowa w zdaniu pierwszym, lub w którym wytwórca był obowiązany do złożenia tego oświadczenia, stanowiącą cenę zakupu energii elektrycznej, o której mowa w art. 70e ust. 1, PI – wysokość udzielonej pomocy inwestycyjnej, o której mowa w ust. 1, lub wzrost jej wartości, wyrażone w złotych, udzielonej po dniu złożenia oświadczenia, o którym mowa w art. 70b ust. 3 pkt 6, obliczone zgodnie z ust. 3, I – ilość energii elektrycznej, wyrażonej w MWh, o której mowa w art. 70b ust. 3 pkt 2, pomniejszoną o ilość energii elektrycznej wytworzonej oraz wprowadzonej do sieci i sprzedanej zgodnie z art. 70a–70f do końca miesiąca poprzedzającego miesiąc, w którym udzielono pomocy inwestycyjnej, o której mowa w objaśnieniu symbolu PI.
+7. W przypadku, w którym po dniu złożenia oświadczenia, o którym mowa w art. 70b ust. 3 pkt 6, zostanie udzielona pomoc inwestycyjna, o której mowa w ust. 1, lub wzrośnie wartość tej pomocy, wytwórca, o którym mowa w art. 70b ust. 1, jest zobowiązany do przekazania Prezesowi URE, najpóźniej w dziesiątym dniu miesiąca następującego po upływie miesiąca, w którym nastąpiło udzielenie pomocy, oświadczenia zawierającego jej wartość przeliczoną zgodnie z ust. 3, datę jej udzielenia, wskazanie podmiotu udzielającego pomocy inwestycyjnej oraz cenę skorygowaną. Cenę skorygowaną oblicza się według następującego wzoru: PI C = C − , I gdzie poszczególne symbole oznaczają: C – nową cenę skorygowaną, wyrażoną w zł/MWh, która staje się ceną skorygowaną (C ) obowiązującą od miesiąca następującego po miesiącu złożenia oświadczenia, o którym mowa w zdaniu pierwszym, lub w którym wytwórca był obowiązany do złożenia tego oświadczenia, stanowiącą cenę zakupu energii elektrycznej, o której mowa w art. 70e ust. 1, C – cenę skorygowaną, wyrażoną w zł/MWh, obowiązującą do końca miesiąca, w którym złożono oświadczenie, o którym mowa w zdaniu pierwszym, lub w którym wytwórca był obowiązany do złożenia tego oświadczenia, stanowiącą cenę zakupu energii elektrycznej, o której mowa w art. 70e ust. 1, PI – wysokość udzielonej pomocy inwestycyjnej, o której mowa w ust. 1, lub wzrost jej wartości, wyrażone w złotych, udzielonej po dniu złożenia oświadczenia, o którym mowa w art. 70b ust. 3 pkt 6, obliczone zgodnie z ust. 3, I – ilość energii elektrycznej, wyrażonej w MWh, o której mowa w art. 70b ust. 3 pkt 2, pomniejszoną o ilość energii elektrycznej wytworzonej oraz wprowadzonej do sieci i sprzedanej zgodnie z art. 70a–70f do końca miesiąca poprzedzającego miesiąc, w którym udzielono pomocy inwestycyjnej, o której mowa w objaśnieniu symbolu PI.
 
 8. O wysokości ceny skorygowanej, o której mowa w ust. 7, wytwórca powiadamia:
 
@@ -1511,6 +1597,8 @@ source: pdf
 **Art. 40.**
 
 1. Obowiązek zakupu energii elektrycznej, o którym mowa w art. 41 ust. 1, art. 42 ust. 1, art. 70c ust. 2 oraz art. 92 ust. 1, wykonuje wyznaczony przez Prezesa URE sprzedawca energii elektrycznej, zwany dalej „sprzedawcą zobowiązanym”, na podstawie umowy, o której mowa w art. 5 ustawy – Prawo energetyczne.
+
+1. W przypadku gdy umowa, o której mowa w art. 5 ustawy – Prawo energetyczne, stanowi podstawę realizacji obowiązku zakupu energii elektrycznej, o którym mowa w art. 41 ust. 1, art. 42 ust. 1, art. 70c ust. 2 lub art. 92 ust. 1, od wytwórcy energii elektrycznej z biogazu rolniczego, o którym mowa w art. 19 ust. 1, umowa ta zawiera jego numer identyfikacyjny, o którym mowa w art. 12 ust. 1 ustawy z dnia 18 grudnia 2003 r. o krajowym systemie ewidencji producentów, ewidencji gospodarstw rolnych oraz ewidencji wniosków o przyznanie płatności.
 
 1a. Sprzedawca zobowiązany, o którym mowa w ust. 1, ma obowiązek dokonać rozliczenia, o którym mowa w art. 4 ust. 1–3 oraz w art. 38c ust. 3, chyba że rozliczenia dokonuje sprzedawca wybrany przez prosumenta energii odnawialnej, prosumenta zbiorowego energii odnawialnej lub prosumenta wirtualnego energii odnawialnej lub spółdzielnię energetyczną, na podstawie umowy kompleksowej lub umowy sprzedaży. 1aa. Sprzedawcą wybranym, o którym mowa w ust. 1a, może być także sprzedawca zobowiązany. 1ab. Sprzedawca zobowiązany, o którym mowa w ust. 1, zawiera umowę sprzedaży lub umowę kompleksową z prosumentem wirtualnym energii odnawialnej, o ile wskaże on instalację odnawialnego źródła energii, w której będzie wytwarzał energię elektryczną na własne potrzeby, wykaże się tytułem prawnym do tej instalacji, albo, w przypadku, gdy podmiot trzeci jest właścicielem instalacji odnawialnego źródła energii, wykaże się posiadaniem praw do wydawania poleceń i instrukcji temu podmiotowi, o których mowa w art. 4a ust. 4, a instalacja ta będzie spełniała wymogi wymagane przepisami prawa. 1ac. W przypadku spółdzielni energetycznej obowiązek rozliczenia, o którym mowa w ust. 1a, jest realizowany przez jednego sprzedawcę na podstawie zawartej z każdym członkiem danej spółdzielni energetycznej oraz spółdzielnią energetyczną umowy kompleksowej, z uwzględnieniem odpowiednich ilości energii elektrycznej wytworzonej przez spółdzielnię energetyczną lub jej członków.
 
@@ -2054,7 +2142,7 @@ source: pdf
 
 **Art. 60a.**
 
-1. Wytwórcy energii elektrycznej lub ciepła, wytwarzanych w instalacjach odnawialnego źródła energii wykorzystujących w procesie wytwarzania energii nośniki energii, o których mowa w art. 2 pkt 22, oraz inne paliwa, stosują urządzenia pomiarowo-rozliczeniowe umożliwiające pomiar i rejestrację wytwarzanej ilości energii elektrycznej lub ciepła.
+1. Wytwórcy energii elektrycznej, ciepła lub chłodu, wytwarzanych w instalacjach odnawialnego źródła energii wykorzystujących w procesie wytwarzania energii nośniki energii, o których mowa w art. 2 pkt 22, oraz inne paliwa, stosują urządzenia pomiarowo-rozliczeniowe umożliwiające pomiar i rejestrację wytwarzanej ilości energii elektrycznej, ciepła lub chłodu.
 
 2. Minimalny udział wagowy biomasy pochodzenia rolniczego, w łącznym udziale wagowym biomasy wynosi:
 
@@ -2067,6 +2155,8 @@ source: pdf
 - **2)** dedykowanych instalacji spalania biomasy oraz układów hybrydowych o mocy zainstalowanej elektrycznej wyższej niż 20 MW – wynosi 0 %.
 
 3. Minister właściwy do spraw klimatu może określić, w drodze rozporządzenia, w terminie do dnia 31 maja danego roku, wielkość udziału, o którym mowa w ust. 2, na kolejny rok kalendarzowy, niższą niż określona w tym przepisie, biorąc pod uwagę rodzaj podmiotu zobowiązanego, ilość wytwarzanej energii elektrycznej w instalacjach, zobowiązania wynikające z umów międzynarodowych oraz dotychczasową wielkość udziału energii elektrycznej i paliw pozyskiwanych z odnawialnych źródeł energii w ogólnej ilości energii i paliw zużywanych w energetyce oraz transporcie.
+
+**Art. 60aa.** Energia wytworzona w instalacji termicznego przekształcania odpadów w wyniku termicznego przekształcenia ulegającej biodegradacji i pochodzenia biologicznego części odpadów, w tym odpadów komunalnych lub odpadów przemysłowych oraz odpadów z uzdatniania wody i oczyszczania ścieków, może zostać zakwalifikowana jako energia z odnawialnego źródła energii zgodnie z przepisami o odpadach w zakresie kwalifikowania części energii odzyskanej z termicznego przekształcania odpadów.
 
 **Art. 60b.** Wytwórca wykonujący działalność gospodarczą w zakresie wytwarzania biogazu, biogazu rolniczego, biometanu lub wodoru odnawialnego dokonuje pomiarów ilości biogazu, biogazu rolniczego i biometanu wytworzonych w instalacjach odnawialnego źródła energii z odnawialnych źródeł energii i transportowanych środkami transportu innymi niż sieci gazowe albo sieci wodorowe oraz pomiarów ilości wodoru odnawialnego transportowanego środkami transportu innymi niż sieci gazowe albo sieci wodorowe, na podstawie wskazań urządzeń pomiarowo-rozliczeniowych, rejestracji tej ilości i jej przeliczenia na ilość energii wyrażoną w MWh.
 
@@ -2147,17 +2237,24 @@ source: pdf
 - **3)** kwoty wpłat;
 - **4)** daty wpływu poszczególnych wpłat na rachunek bankowy Narodowego Funduszu.
 
-**Art. 69a.** Energia elektryczna wytworzona w danej instalacji odnawialnego źródła energii może korzystać z:
+**Art. 69a.**
+
+1. Energia elektryczna wytworzona w danej instalacji odnawialnego źródła energii może korzystać z:
 
 - **1)** systemu wsparcia świadectw pochodzenia albo
-- **2)** (uchylony) 3) systemu wsparcia, o którym mowa w art. 70a–70f, albo
-- **3a)** systemu wsparcia, o którym mowa w art. 70g–70j, albo 4) aukcyjnego systemu wsparcia, albo
-- **4a)** aukcji na wsparcie operacyjne, o której mowa w art. 83b ust. 1, albo
-- **4b)** systemu wsparcia, o którym mowa w art. 83l–83s, albo
-- **5)** rozliczeń, o których mowa w art. 4 ust. 1 albo ust. 1a pkt 2, albo
-- **6)** rozliczenia, o którym mowa w art. 38c ust. 3.
+- **2)** systemu wsparcia, o którym mowa w art. 70a–70f, albo
+- **3)** systemu wsparcia, o którym mowa w art. 70g–70j, albo
+- **4)** aukcyjnego systemu wsparcia, albo
+- **5)** systemu wsparcia w postaci aukcji na wsparcie operacyjne, o której mowa w art. 83b ust. 1, albo
+- **6)** rozliczeń, o których mowa w art. 4 ust. 1 albo ust. 1a pkt 2, albo
+- **7)** rozliczenia, o którym mowa w art. 38c ust. 3.
 
-**Art. 69b.** Energia elektryczna wytworzona w instalacji przez obywatelską społeczność energetyczną w rozumieniu art. 3 pkt 13f ustawy – Prawo energetyczne może korzystać z systemów wsparcia, o których mowa w art. 69a pkt 3 i 4.
+2. Biometan wytworzony w danej instalacji odnawialnego źródła energii może korzystać z:
+
+- **1)** systemu wsparcia, o którym mowa w art. 83l–83s, albo
+- **2)** systemu wsparcia w postaci aukcji biometanu.
+
+**Art. 69b.** Energia elektryczna wytworzona w instalacji przez obywatelską społeczność energetyczną w rozumieniu art. 3 pkt 13f ustawy – Prawo energetyczne może korzystać z systemów wsparcia, o których mowa w art. 69a ust. 1 pkt 2 i 4.
 
 **Art. 69c.** Energia elektryczna wytworzona w instalacji odnawialnego źródła energii w okresach, o których mowa w art. 33b ustawy – Prawo energetyczne, nie jest objęta prawem do skorzystania z systemów wsparcia, aukcji oraz rozliczeń, o których mowa w art. 69a.
 
@@ -2223,7 +2320,8 @@ source: pdf
     - **f)** do wytworzenia energii elektrycznej wykorzystywane będą paliwa z biomasy w instalacjach, o których mowa w art. 135a ust. 8 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii, które spełniają kryteria zrównoważonego rozwoju określone w art. 28ba–28bcb i art. 28bcc ust. 1 ustawy z dnia 25 sierpnia 2006 r. o biokomponentach i biopaliwach ciekłych oraz kryteria ograniczenia emisji gazów cieplarnianych określone w art. 135a ust. 3 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii.”; klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń.
 
 - **7)** w przypadku wytwórcy, o którym mowa w art. 70a ust. 1 – informację, czy niewykorzystana energia elektryczna zostanie sprzedana sprzedawcy zobowiązanemu, albo wybranemu podmiotowi;
-- **8)** wskazanie sprzedawcy zobowiązanego, na którego obszarze działania zlokalizowana jest lub będzie ta instalacja – w przypadku wytwórców, którzy zadeklarowali sprzedaż energii sprzedawcy zobowiązanemu.
+- **8)** wskazanie sprzedawcy zobowiązanego, na którego obszarze działania zlokalizowana jest lub będzie ta instalacja – w przypadku wytwórców, którzy zadeklarowali sprzedaż energii sprzedawcy zobowiązanemu;
+- **9)** w przypadku wytwórcy energii elektrycznej z biogazu rolniczego, o którym mowa w art. 19 ust. 1 – numer identyfikacyjny, o którym mowa w art. 12 ust. 1 ustawy z dnia 18 grudnia 2003 r. o krajowym systemie ewidencji producentów, ewidencji gospodarstw rolnych oraz ewidencji wniosków o przyznanie płatności.
 
 4. Do deklaracji, o której mowa w ust. 1, wytwórca dołącza:
 
@@ -2234,6 +2332,15 @@ source: pdf
     - **d)** zobowiązanie do wytworzenia po raz pierwszy energii elektrycznej z odnawialnych źródeł energii w instalacji odnawialnego źródła energii po zakończeniu jej budowy lub modernizacji, w terminie 36 miesięcy od dnia wydania zaświadczenia, o którym mowa w ust. 8,
     - **e)** harmonogram rzeczowo-finansowy realizacji tej instalacji,
     - **f)** oryginał lub poświadczoną kopię schematu instalacji odnawialnego źródła energii ze wskazaniem urządzeń służących do wytwarzania energii elektrycznej oraz urządzeń służących do wyprowadzenia mocy, wchodzących w skład tej instalacji, z oznaczeniem lokalizacji urządzeń pomiarowo-rozliczeniowych oraz miejsca przyłączenia tej instalacji do sieci elektroenergetycznej, naniesionych na mapę poglądową uwzględniającą numery ewidencyjne działek i obrębów;
+
+- **1a)** w przypadku instalacji wykorzystującej wyłącznie hydroenergię do wytwarzania energii elektrycznej o łącznej mocy zainstalowanej elektrycznej niewiększej niż 1 MW, planowanej do uruchomienia, która powstanie w miejsce instalacji wykorzystującej wyłącznie hydroenergię do wytwarzania energii elektrycznej o łącznej mocy zainstalowanej elektrycznej niewiększej niż 1 MW, w której przeprowadzono roboty rozbiórkowe lub w której zostały zdemontowane wszystkie elementy i urządzenia niezbędne do wytwarzania energii elektrycznej:
+    - **a)** dokumenty, o których mowa w pkt 1 lit. a, b, e i f,
+    - **b)** oświadczenie, że urządzenia służące do wytwarzania energii elektrycznej, wchodzące w skład instalacji, o której mowa w art. 70a ust. 1 albo 2, zamontowane w tej instalacji, zostały wyprodukowane w okresie 36 miesięcy bezpośrednio poprzedzających dzień wytworzenia po raz pierwszy energii elektrycznej w tej instalacji odnawialnego źródła energii po zakończeniu jej budowy lub montażu nowych elementów lub urządzeń niezbędnych do wytwarzania energii elektrycznej, a same urządzenia nie były wcześniej amortyzowane w rozumieniu przepisów o rachunkowości przez jakikolwiek podmiot,
+    - **c)** zobowiązanie do wytworzenia po raz pierwszy energii elektrycznej z odnawialnych źródeł energii w instalacji odnawialnego źródła energii po zakończeniu jej budowy lub montażu nowych elementów lub urządzeń niezbędnych do wytwarzania energii elektrycznej, w terminie 36 miesięcy od dnia wydania zaświadczenia, o którym mowa w ust. 8,
+    - **d)** protokół demontażu lub rozbiórki istniejącej uprzednio instalacji odnawialnego źródła energii,
+    - **e)** dokument potwierdzający demontaż układu pomiarowo-rozliczeniowego, wystawiony przez operatora systemu dystrybucyjnego elektroenergetycznego albo operatora systemu przesyłowego,
+    - **f)** informację o wykreśleniu istniejącej uprzednio instalacji odnawialnego źródła energii z rejestru wytwórców energii w małej instalacji, o którym mowa w art. 8 ust. 1, lub kopię informacji o zakończeniu wytwarzania energii elektrycznej w mikroinstalacji przekazanej operatorowi systemu dystrybucyjnego elektroenergetycznego zgodnie z art. 5 ust. 2 pkt 2,
+    - **g)** oświadczenie wytwórcy o likwidacji środka trwałego w postaci istniejącej uprzednio instalacji odnawialnego źródła energii potwierdzonej wykreśleniem tej instalacji z ewidencji środków trwałych przedsiębiorstwa tego wytwórcy, złożone pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń, o następującej treści: „Świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny oświadczam, że instalacja odnawialnego źródła energii, na miejsce której powstała instalacja planowana do uruchomienia i w której była wytwarzana energia elektryczna z odnawialnych źródeł energii, została zlikwidowana i wykreślona z ewidencji środków trwałych zgodnie z przepisami o rachunkowości.”; klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń;
 
 - **2)** w przypadku instalacji uruchomionej i wytwarzającej energię z odnawialnego źródła energii:
     - **a)** oświadczenie o dniu wytworzenia po raz pierwszy energii elektrycznej z odnawialnych źródeł energii, potwierdzonego wydanym świadectwem pochodzenia, ale nie wcześniej jednak niż od dnia 1 października 2005 r., oraz zobowiązanie do rozpoczęcia sprzedaży energii elektrycznej nie później niż pierwszego dnia miesiąca następującego po upływie 3 miesięcy od dnia wydania zaświadczenia, o którym mowa w ust. 8,
@@ -2253,7 +2360,7 @@ source: pdf
 
 7. W przypadku wytwórców wytwarzających energię elektryczną w instalacji odnawialnego źródła energii, o których mowa w ust. 1 i 2, opłata rezerwacyjna, o której mowa w ust. 6, podlega zwrotowi w terminie:
 
-- **1)** 60 dni od dnia sprzedaży po raz pierwszy niewykorzystanej energii elektrycznej zgodnie z przepisami ust. 1 i 8, art. 70a oraz art. 70c–70f, albo
+- **1)** 90 dni od dnia sprzedaży po raz pierwszy niewykorzystanej energii elektrycznej zgodnie z przepisami ust. 1 i 8, art. 70a oraz art. 70c–70f, albo
 - **2)** 30 dni od dnia wydania postanowienia, o którym mowa w ust. 13.
 
 8. Prezes URE wydaje wytwórcy, o którym mowa w art. 70a ust. 1 i 2, zaświadczenie o możliwości sprzedaży niewykorzystanej energii elektrycznej zgodnie z przepisami ust. 1, art. 70a oraz art. 70c–70e oraz w okresie, o którym mowa w art. 70f, w terminie 45 dni od dnia złożenia kompletnej deklaracji, o której mowa w ust. 1.
@@ -2287,7 +2394,18 @@ source: pdf
 
 10e. W przypadku gdy w miejscu przyłączania instalacji odnawialnego źródła energii do sieci została przyłączona kolejna instalacja odnawialnego źródła energii zgodnie z art. 7 ust. 1f ustawy – Prawo energetyczne, wytwórca, który uzyskał zaświadczenie, o którym mowa w ust. 8, w terminie 14 dni od dnia przyłączenia tej instalacji odnawialnego źródła energii przekazuje Prezesowi URE oryginał albo poświadczoną kopię nowej umowy przyłączeniowej, oraz aktualny schemat wszystkich instalacji odnawialnego źródła energii przyłączonych w tym miejscu przyłączenia, ze wskazaniem urządzeń służących do wytwarzania energii elektrycznej oraz urządzeń służących do wyprowadzenia mocy wchodzących w skład tych instalacji przyłączonych w miejscu przyłączenia, z oznaczeniem lokalizacji urządzeń pomiarowo-rozliczeniowych oraz miejsca przyłączenia tych instalacji do sieci elektroenergetycznej, naniesionych na mapę poglądową uwzględniającą numery ewidencyjne działek i obrębów. Przyłączenie kolejnej instalacji odnawialnego źródła energii zgodnie z art. 7 ust. 1f ustawy – Prawo energetyczne, jest możliwe po uprzednim przyłączeniu instalacji odnawialnego źródła energii do sieci, dla której wytwórca uzyskał zaświadczenie, o którym mowa w ust. 8.
 
-11. (uchylony) 11a. Wytwórca energii elektrycznej z odnawialnych źródeł energii, który uzyskał zaświadczenie, o którym mowa w ust. 8, przekazuje Prezesowi URE oraz operatorowi rozliczeń energii odnawialnej, o którym mowa w art. 106, informację o dniu wytworzenia oraz wprowadzenia energii elektrycznej z odnawialnych źródeł energii do sieci, potwierdzoną przez operatora sieci przesyłowej elektroenergetycznej lub operatora sieci dystrybucyjnej elektroenergetycznej, i o dniu jej sprzedaży, zgodnie z przepisami ust. 1, art. 70a oraz art. 70c–70f – w terminie 30 dni od dnia tej sprzedaży po raz pierwszy.
+11. (uchylony) 11 . Wytwórca energii elektrycznej w instalacji odnawialnego źródła energii, o której mowa w ust. 4 pkt 1a, który uzyskał zaświadczenie, o którym mowa w ust. 8, przekazuje Prezesowi URE w terminie 60 dni od dnia zakończenia montażu lub budowy nowej instalacji odnawialnego źródła energii:
+
+- **1)** protokół montażu lub budowy nowej instalacji odnawialnego źródła energii potwierdzony przez osobę z uprawnieniami do kierowania robotami budowlanymi;
+- **2)** oświadczenie o zakończeniu montażu lub budowy nowej instalacji odnawialnego źródła energii złożone pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń, o następującej treści: „Świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny oświadczam, że montaż lub budowa nowej instalacji odnawialnego źródła energii, w której będzie wytwarzana energia elektryczna z odnawialnych źródeł energii, zostały zakończone oraz że spełniają wymagania, o których mowa w art. 70b ust. 4 pkt 1a lit. b ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii.”; klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń;
+- **3)** oświadczenie o upływie terminu do zgłoszenia przez organ nadzoru budowlanego sprzeciwu do zawiadomienia o zakończeniu budowy albo zaświadczenie organu nadzoru budowlanego o braku podstaw do wniesienia takiego sprzeciwu, albo kopię pozwolenia na użytkowanie nowej instalacji odnawialnego źródła energii, jeżeli jego uzyskanie jest wymagane przepisami ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, albo kopię decyzji zezwalającej na eksploatację urządzenia technicznego, jeżeli jej uzyskanie jest wymagane przepisami ustawy z dnia 21 grudnia 2000 r. o dozorze technicznym, albo potwierdzenie uzyskane od organu nadzoru budowlanego, że zgłoszony zakres prac budowlanych nie wymaga zawiadomienia o zakończeniu budowy, w zależności od tego, który z tych przypadków wyznaczył datę zakończenia montażu lub budowy nowej instalacji odnawialnego źródła energii.
+
+11. Wytwórca energii elektrycznej w instalacji odnawialnego źródła energii, o której mowa w ust. 4 pkt 1a, który uzyskał zaświadczenie, o którym mowa w ust. 8, przekazuje operatorowi rozliczeń energii odnawialnej, o którym mowa w art. 106, oraz sprzedawcy zobowiązanemu, w terminie 60 dni od dnia zakończenia montażu lub budowy nowej instalacji odnawialnego źródła energii, informację o:
+
+- **1)** zakończeniu montażu lub budowy nowej instalacji odnawialnego źródła energii oraz o spełnianiu przez tę instalację wymagań, o których mowa w ust. 4 pkt 1a lit. b;
+- **2)** upływie terminu do zgłoszenia przez organ nadzoru budowlanego sprzeciwu do zawiadomienia o zakończeniu budowy albo zaświadczenie organu nadzoru budowlanego o braku podstaw do wniesienia takiego sprzeciwu, albo kopię pozwolenia na użytkowanie nowej instalacji odnawialnego źródła energii, jeżeli jego uzyskanie jest wymagane przepisami ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, albo kopię decyzji zezwalającej na eksploatację urządzenia technicznego, jeżeli jej uzyskanie jest wymagane przepisami ustawy z dnia 21 grudnia 2000 r. o dozorze technicznym, albo potwierdzenie uzyskane od organu nadzoru budowlanego, że zgłoszony zakres prac budowlanych nie wymaga zawiadomienia o zakończeniu budowy, w zależności od tego, który z tych przypadków wyznaczył datę zakończenia montażu lub budowy nowej instalacji odnawialnego źródła energii.
+
+11a. Wytwórca energii elektrycznej z odnawialnych źródeł energii, który uzyskał zaświadczenie, o którym mowa w ust. 8, przekazuje Prezesowi URE oraz operatorowi rozliczeń energii odnawialnej, o którym mowa w art. 106, informację o dniu wytworzenia oraz wprowadzenia energii elektrycznej z odnawialnych źródeł energii do sieci, potwierdzoną przez operatora sieci przesyłowej elektroenergetycznej lub operatora sieci dystrybucyjnej elektroenergetycznej, i o dniu jej sprzedaży, zgodnie z przepisami ust. 1, art. 70a oraz art. 70c–70f – w terminie 30 dni od dnia tej sprzedaży po raz pierwszy.
 
 11b. Wytwórca energii elektrycznej wytworzonej w zmodernizowanej instalacji odnawialnego źródła energii, który uzyskał zaświadczenie, o którym mowa w ust. 8, przekazuje Prezesowi URE, operatorowi rozliczeń energii odnawialnej, o którym mowa w art. 106, oraz sprzedawcy zobowiązanemu w terminie 60 dni od zakończenia modernizacji:
 
@@ -2295,7 +2413,12 @@ source: pdf
 - **2)** oświadczenie o upływie terminu do zgłoszenia przez organ nadzoru budowlanego sprzeciwu do zawiadomienia o zakończeniu budowy albo zaświadczenie organu nadzoru budowlanego o braku podstaw do wniesienia takiego sprzeciwu, albo kopię pozwolenia na użytkowanie zmodernizowanej instalacji odnawialnego źródła energii, jeżeli jego uzyskanie jest wymagane przepisami ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, albo kopię decyzji zezwalającej na eksploatację urządzenia technicznego, jeżeli jej uzyskanie jest wymagane przepisami ustawy z dnia 21 grudnia 2000 r. o dozorze technicznym, w zależności od tego, który z tych przypadków wyznaczył datę zakończenia modernizacji;
 - **3)** opinię jednostki posiadającej akredytację Polskiego Centrum Akredytacji stwierdzającą udział poniesionych i udokumentowanych nakładów inwestycyjnych modernizacji w kosztach kwalifikowanych wybudowania nowej referencyjnej instalacji odnawialnego źródła energii, o którym mowa w art. 74 ust. 2d, wraz z oświadczeniem, o którym mowa w ust. 4 pkt 3, zaktualizowanym w oparciu o tę opinię.
 
-11c. W przypadku gdy z opinii, o której mowa w ust. 11b pkt 3, wynika, że udział poniesionych i udokumentowanych nakładów inwestycyjnych modernizacji w kosztach kwalifikowanych wybudowania nowej referencyjnej instalacji odnawialnego źródła energii, o którym mowa w art. 74 ust. 2d, jest inny niż wskazany w oświadczeniu, o którym mowa w ust. 4 pkt 3, i jego uwzględnienie powodowałoby zmianę okresu wsparcia, o którym mowa w art. 70f ust. 4, prawo do pokrycia ujemnego salda, o którym mowa w art. 93 ust. 1 pkt 4 i ust. 2 pkt 3, nie przysługuje.
+11c. W przypadku gdy z opinii, o której mowa w ust. 11b pkt 3, wynika, że udział poniesionych i udokumentowanych nakładów inwestycyjnych modernizacji w kosztach kwalifikowanych wybudowania nowej referencyjnej instalacji odnawialnego źródła energii, o którym mowa w art. 74 ust. 2d, jest:
+
+- **1)** niższy niż wskazany w oświadczeniu, o którym mowa w ust. 4 pkt 3, i jego uwzględnienie powodowałoby zmianę okresu wsparcia, o którym mowa w art. 70f ust. 4, prawo do pokrycia ujemnego salda, o którym mowa w art. 93 ust. 1 pkt 4 i ust. 2 pkt 3, nie przysługuje;
+- **2)** wyższy niż wskazany w oświadczeniu, o którym mowa w ust. 4 pkt 3, i jego uwzględnienie powodowałoby zmianę okresu wsparcia, o którym mowa w art. 70f ust. 4 pkt 1, na:
+    - **a)** inny okres wsparcia, o którym mowa w art. 70f ust. 4 pkt 1 – prawo do pokrycia ujemnego salda, o którym mowa w art. 93 ust. 1 pkt 4 i ust. 2 pkt 3, przysługuje w okresie, jaki wynika z uwzględnienia udziału poniesionych i udokumentowanych nakładów inwestycyjnych modernizacji w kosztach kwalifikowanych wybudowania nowej referencyjnej instalacji odnawialnego źródła energii wskazanego w opinii, o której mowa w ust. 11b pkt 3,
+    - **b)** okres wsparcia, o którym mowa w art. 70f ust. 4 pkt 2 – prawo do pokrycia ujemnego salda, o którym mowa w art. 93 ust. 1 pkt 4 i ust. 2 pkt 3, nie przysługuje.
 
 12. (uchylony) 12a. W przypadku niewypełnienia przez wytwórcę zobowiązania, o którym mowa w ust. 4 pkt 1 lit. d lub pkt 2 lit. a, albo w przypadku niewypełnienia zobowiązania, o którym mowa w ust. 4 pkt 1 lit. d, z uwzględnieniem przedłużenia terminu, o którym mowa w art. 70ba ust. 1, zabezpieczenie ustanowione zgodnie z ust. 6, podlega przepadkowi na rzecz Prezesa URE, przy zachowaniu praw i obowiązków, o których mowa w art. 70f ust. 1.
 
@@ -2397,7 +2520,7 @@ source: pdf
 2a. W przypadku zmodernizowanych instalacji odnawialnego źródła energii, o których mowa w art. 74 ust. 2 pkt 2:
 
 - **1)** lit. a – stała cena zakupu jest obliczana zgodnie z ust. 1;
-- **2)** lit. b – stała cena zakupu jest obliczana zgodnie z ust. 1, z uwzględnieniem udziału, o którym mowa w art. 74 ust. 2d.
+- **2)** lit. b – stała cena zakupu jest obliczana jako iloczyn odpowiedniej ceny referencyjnej określonej zgodnie z art. 77 ust. 5, obowiązującej na dzień złożenia deklaracji, o której mowa w art. 70b ust. 1, oraz udziału, o którym mowa w art. 74 ust. 2d, i jest wyrażana w złotych za 1 MWh.
 
 3. Stała cena zakupu podlega corocznej waloryzacji średniorocznym wskaźnikiem cen towarów i usług konsumpcyjnych ogółem z poprzedniego roku kalendarzowego, określonym w komunikacie Prezesa GUS, ogłoszonym w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”.
 
@@ -2467,13 +2590,13 @@ source: pdf
 - **4)** lokalizację i moc zainstalowaną elektryczną instalacji odnawialnego źródła energii oraz miejsce jej przyłączenia do sieci dystrybucyjnej lub sieci przesyłowej, określone w warunkach przyłączenia albo w umowie o przyłączenie;
 - **5)** podpis wytwórcy lub osoby upoważnionej do jego reprezentowania, z załączeniem oryginału lub uwierzytelnionej kopii dokumentu poświadczającego umocowanie takiej osoby do działania w imieniu wytwórcy;
 - **6)** oświadczenie wytwórcy złożone pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń, o następującej treści: „Świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny oświadczam, że:
-- **1)** do wytworzenia energii elektrycznej w instalacji odnawialnego źródła energii nie będą wykorzystywane: o odnawialnych źródłach energii,
-    - **a)** drewno inne niż drewno energetyczne oraz zboże pełnowartościowe – w przypadku dedykowanej instalacji spalania wielopaliwowego oraz układu hybrydowego wykorzystujących do wytwarzania energii elektrycznej biomasę, biogaz rolniczy lub biogaz, o którym mowa w art. 70g ust. 1 pkt 2–4 ustawy z dnia 20 lutego 2015 r.
+- **1)** do wytworzenia energii elektrycznej w instalacji odnawialnego źródła energii nie będą wykorzystywane: o odnawialnych źródłach energii – w przypadku wytwarzania energii elektrycznej z biogazu rolniczego;
+    - **a)** drewno inne niż drewno energetyczne oraz zboże pełnowartościowe – w przypadku dedykowanej instalacji spalania wielopaliwowego oraz układu hybrydowego wykorzystujących do wytwarzania energii elektrycznej biomasę, biogaz rolniczy lub biogaz, o którym mowa w art. 70g ust. 1 pkt 2–4 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii,
     - **b)** paliwa kopalne lub paliwa powstałe z ich przetworzenia – w przypadku instalacji odnawialnego źródła energii wykorzystującej do wytwarzania energii elektrycznej biomasę spalaną w dedykowanej instalacji spalania biomasy,
     - **c)** biomasa zanieczyszczona w celu zwiększenia jej wartości opałowej – w przypadku dedykowanej instalacji spalania biomasy, a także hybrydowej instalacji odnawialnego źródła energii, dedykowanej instalacji spalania wielopaliwowego oraz układu hybrydowego wykorzystujących do wytwarzania energii elektrycznej biomasę, biogaz lub biogaz rolniczy,
-    - **d)** substraty inne niż wymienione w art. 2 pkt 2 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii – w przypadku wytwarzania energii elektrycznej z biogazu rolniczego;
+    - **d)** substraty inne niż wymienione w art. 2 pkt 2 ustawy z dnia 20 lutego 2015 r.
 
-- **1a)** do wytworzenia energii elektrycznej będą wykorzystywane paliwa z biomasy w instalacjach, o których mowa w art. 135a ust. 8 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii, które spełniają kryteria zrównoważonego rozwoju określone w art. 28ba– 28bcb i art. 28bcc ust. 1 ustawy z dnia 25 sierpnia 2006 r. o biokomponentach i biopaliwach ciekłych oraz kryteria ograniczenia emisji gazów cieplarnianych określone w art. 135a ust. 3 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii;
+- **1a)** do wytworzenia energii elektrycznej będą wykorzystywane paliwa z biomasy w instalacjach, o których mowa w art. 135a ust. 8 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii, które spełniają kryteria zrównoważonego rozwoju określone w art. 28ba–28bcb i art. 28bcc ust. 1 ustawy z dnia 25 sierpnia 2006 r. o biokomponentach i biopaliwach ciekłych oraz kryteria ograniczenia emisji gazów cieplarnianych określone w art. 135a ust. 3 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii;
 - **2)** przedsiębiorstwo nie znajduje się w trudnej sytuacji w rozumieniu art. 2 pkt 18 lit. a–c lub e rozporządzenia Komisji (UE) nr 651/2014 z dnia 17 czerwca 2014 r. uznającego niektóre rodzaje pomocy za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu;
 - **3)** na przedsiębiorstwie nie ciąży obowiązek zwrotu pomocy publicznej, wynikający z decyzji Komisji Europejskiej uznającej taką pomoc za niezgodną z prawem oraz z rynkiem wewnętrznym.”; klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń.
 
@@ -2524,7 +2647,7 @@ source: pdf
 
 **Art. 70j.**
 
-1. Stała cena zakupu wynosi 90 % referencyjnej ceny operacyjnej określonej w przepisach wydanych na podstawie art. 83g ust. 1, dla poszczególnych rodzajów instalacji odnawialnych źródeł energii, o których mowa w art. 70g ust. 1.
+1. Stała cena zakupu wynosi 100 % referencyjnej ceny operacyjnej określonej w przepisach wydanych na podstawie art. 83g ust. 1, dla poszczególnych rodzajów instalacji odnawialnych źródeł energii, o których mowa w art. 70g ust. 1.
 
 2. Prawo do pokrycia ujemnego salda, o którym mowa w art. 93 ust. 2 pkt 3, przysługuje wytwórcom, którzy uzyskali zaświadczenie, o którym mowa w art. 70h ust. 5, w terminie do dnia 31 grudnia 2033 r., w okresie wskazanym w tym zaświadczeniu.
 
@@ -2554,7 +2677,7 @@ source: pdf
 
 2b. Do deklaracji o przystąpieniu do aukcji wytwórca energii elektrycznej z odnawialnych źródeł energii dołącza oryginał lub poświadczoną kopię schematu instalacji odnawialnego źródła energii ze wskazaniem urządzeń służących do wytwarzania energii elektrycznej oraz urządzeń służących do wyprowadzenia mocy, wchodzących w skład tej instalacji, z oznaczeniem lokalizacji urządzeń pomiarowo-rozliczeniowych oraz miejsca przyłączenia tej instalacji do sieci elektroenergetycznej, naniesionych na mapę poglądową uwzględniającą numery ewidencyjne działek i obrębów.
 
-3. Do deklaracji o przystąpieniu do aukcji wytwórca energii elektrycznej w instalacji odnawialnego źródła energii wykorzystującej do wytwarzania energii elektrycznej biomasę, biogaz, biogaz rolniczy lub biopłyny dołącza oświadczenie następującej treści: „Świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny oświadczam, że:
+3. Do deklaracji o przystąpieniu do aukcji wytwórca energii elektrycznej w instalacji odnawialnego źródła energii wykorzystującej do wytwarzania energii elektrycznej biomasę, biogaz, biogaz rolniczy lub biopłyny dołącza oświadczenie następującej treści: „Oświadczam, że:
 
 - **1)** do wytworzenia energii elektrycznej w instalacji odnawialnego źródła energii nie będą wykorzystywane: o odnawialnych źródłach energii – w przypadku wytwarzania energii elektrycznej z biogazu rolniczego,
     - **a)** drewno inne niż drewno energetyczne oraz zboże pełnowartościowe w przypadku: – instalacji odnawialnego źródła energii innej niż mikroinstalacja i mała instalacja, wykorzystującej do wytwarzania energii elektrycznej biogaz inny niż biogaz rolniczy, – instalacji odnawialnego źródła energii innej niż mikroinstalacja i mała instalacja wykorzystującej do wytwarzania energii elektrycznej biomasę spalaną w dedykowanej instalacji spalania biomasy, – instalacji spalania wielopaliwowego, dedykowanej instalacji spalania wielopaliwowego oraz układu hybrydowego, wykorzystujących do wytwarzania energii elektrycznej biomasę, biogaz lub biogaz rolniczy, – (uchylone)
@@ -2565,7 +2688,7 @@ source: pdf
     - **f)** substraty inne niż wymienione w art. 2 pkt 4 ustawy wymienionej w lit. e – w przypadku wytwarzania energii elektrycznej z biopłynów,
     - **g)** paliwa z biomasy w instalacjach, o których mowa w art. 135a ust. 8 ustawy wymienionej w lit. e, lub biopłyny, które nie spełniają kryteriów zrównoważonego rozwoju określonych w art. 28ba–28bcb i art. 28bcc ust. 1 ustawy z dnia 25 sierpnia 2006 r. o biokomponentach i biopaliwach ciekłych oraz kryteriów ograniczenia emisji gazów cieplarnianych określonych w art. 135a ust. 2 lub 3 ustawy wymienionej w lit. e odpowiednio dla biopłynów lub paliw z biomasy;
 
-- **2)** dochowany zostanie wymóg udziału biomasy pochodzenia rolniczego w łącznej masie biomasy określony w art. 60a ust. 2 lub przepisach wydanych na podstawie art. 60a ust. 3 ustawy wymienionej w pkt 1 lit. e – w przypadku instalacji odnawialnego źródła energii, o której mowa w art. 60a ust. 2.”; klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń.
+- **2)** dochowany zostanie wymóg udziału biomasy pochodzenia rolniczego w łącznej masie biomasy określony w art. 60a ust. 2 lub przepisach wydanych na podstawie art. 60a ust. 3 ustawy wymienionej w pkt 1 lit. e – w przypadku instalacji odnawialnego źródła energii, o której mowa w art. 60a ust. 2.”;.
 
 3a. Do deklaracji o przystąpieniu do aukcji wytwórca energii elektrycznej w hybrydowej instalacji odnawialnego źródła energii dołącza oświadczenie, że hybrydowa instalacja odnawialnego źródła energii będzie spełniała wymóg udziału energii pochodzącej z urządzeń wchodzących w jej skład i wprowadzonej do sieci elektroenergetycznej za pośrednictwem magazynu energii elektrycznej w łącznym wolumenie energii wprowadzonej do sieci elektroenergetycznej, o którym mowa w art. 2 pkt 11a lit. c, oraz że stopień wykorzystania mocy zainstalowanej elektrycznej tej instalacji będzie nie mniejszy niż 5256 MWh/MW/rok.
 
@@ -2648,7 +2771,7 @@ source: pdf
 
 5. W przypadku gdy ilość i wartość energii elektrycznej z odnawialnych źródeł energii określona w przepisach wydanych na podstawie art. 184h ust. 1 nie zostanie sprzedana, po ostatniej przeprowadzonej w danym roku aukcji, zgodnie z kolejnością określoną przez Prezesa URE, w celu jej sprzedaży Prezes URE może, po uwzględnieniu przepisów wydanych na podstawie art. 80 ust. 5, ogłosić, zorganizować i przeprowadzić w danym roku kolejne aukcje na tę ilość i wartość energii elektrycznej.
 
-5a. Prezes URE przeprowadza aukcje uwzględniając podział określony w ust. 3a i 4 oraz w art. 72 ust. 1, dla ilości i wartości energii, o których mowa w ust. 5, biorąc pod uwagę cel w zakresie odnawialnych źródeł energii i istniejący potencjał w zakresie krajowych zasobów energii zgłoszony w deklaracjach, o których mowa w art. 71 ust. 1, oraz objęty wydanymi zaświadczeniami dla wytwórców.
+5a. Prezes URE przeprowadza aukcje uwzględniając podział określony w ust. 3a i 4 oraz w art. 72 ust. 1, dla ilości i wartości energii, o których mowa w ust. 5, biorąc pod uwagę krajowy cel OZE, o którym mowa w art. 127a, i istniejący potencjał w zakresie krajowych zasobów energii zgłoszony w deklaracjach, o których mowa w art. 71 ust. 1, oraz objęty wydanymi zaświadczeniami dla wytwórców.
 
 6. (uchylony)
 
@@ -2701,7 +2824,7 @@ source: pdf
     - **f)** biomasę i instalacja ta jest dedykowaną instalacją spalania biomasy albo dedykowaną instalacją spalania wielopaliwowego, albo układem hybrydowym, albo
     - **g)** odpady, o których mowa w art. 2 pkt 14, i instalacja ta jest instalacją termicznego przekształcania odpadów w wysokosprawnej kogeneracji;
 
-- **4)** w wyniku modernizacji, o której mowa w art. 2 pkt 19a lit. a i b, nastąpił przyrost łącznej mocy zainstalowanej elektrycznej lub wzrost ilości wytwarzanej energii elektrycznej z odnawialnych źródeł energii.
+- **4)** w wyniku modernizacji, o której mowa w art. 2 pkt 19a lit. a i b, nastąpił przyrost łącznej mocy zainstalowanej elektrycznej lub wzrost ilości wytwarzanej energii elektrycznej z odnawialnych źródeł energii, z wyłączeniem instalacji, o której mowa w pkt 3 lit. e.
 
 2a. Do kosztów kwalifikowanych wybudowania nowej referencyjnej instalacji odnawialnego źródła energii zalicza się koszty:
 
@@ -2716,7 +2839,7 @@ source: pdf
 
 2c. Wartość poniesionych i udokumentowanych nakładów inwestycyjnych modernizacji nie może być większa niż maksymalna wartość kosztów kwalifikowanych określona w przepisach wydanych na podstawie ust. 9.
 
-2d. Udział poniesionych i udokumentowanych nakładów inwestycyjnych modernizacji w kosztach kwalifikowanych wybudowania nowej referencyjnej instalacji odnawialnego źródła energii oblicza się według wzoru: Wkps = Wnm / (Wkr * Mze) *100 %, gdzie poszczególne symbole oznaczają: Wkps – wyrażony w procentach udział poniesionych i udokumentowanych nakładów inwestycyjnych modernizacji w kosztach kwalifikowanych wybudowania nowej referencyjnej instalacji odnawialnego źródła energii, Wnm – wartość poniesionych i udokumentowanych nakładów inwestycyjnych modernizacji instalacji odnawialnego źródła energii, w kwocie netto, wyrażoną w złotych, Wkr – wartość kosztów kwalifikowanych wybudowania nowej referencyjnej instalacji odnawialnego źródła energii, wyrażoną w złotych na 1 MW mocy zainstalowanej elektrycznej, Mze – moc zainstalowaną elektryczną zmodernizowanej instalacji odnawialnego źródła energii.
+2d. Udział poniesionych i udokumentowanych nakładów inwestycyjnych modernizacji w kosztach kwalifikowanych wybudowania nowej referencyjnej instalacji odnawialnego źródła energii oblicza się według wzoru: Wkps = Wnm / (Wkr * Mze) *115 %, gdzie poszczególne symbole oznaczają: Wkps – wyrażony w procentach udział poniesionych i udokumentowanych nakładów inwestycyjnych modernizacji w kosztach kwalifikowanych wybudowania nowej referencyjnej instalacji odnawialnego źródła energii, Wnm – wartość poniesionych i udokumentowanych nakładów inwestycyjnych modernizacji instalacji odnawialnego źródła energii, w kwocie netto, wyrażoną w złotych, Wkr – wartość kosztów kwalifikowanych wybudowania nowej referencyjnej instalacji odnawialnego źródła energii, wyrażoną w złotych na 1 MW mocy zainstalowanej elektrycznej, Mze – moc zainstalowaną elektryczną zmodernizowanej instalacji odnawialnego źródła energii.
 
 2e. Dla instalacji, o których mowa w ust. 2 pkt 2 lit. a, cena sprzedaży energii elektrycznej z odnawialnych źródeł energii jest równa cenie, o której mowa w art. 79 ust. 3 pkt 3, za jaką uczestnik aukcji zobowiązuje się sprzedać tę energię w ramach systemu aukcyjnego.
 
@@ -2780,7 +2903,7 @@ source: pdf
 - **1)** imię i nazwisko oraz adres zamieszkania albo nazwę i adres siedziby wytwórcy;
 - **2)** lokalizację i moc zainstalowaną elektryczną instalacji odnawialnego źródła energii;
 - **3)** podpis wytwórcy lub osoby upoważnionej do jego reprezentowania, z załączeniem oryginału lub uwierzytelnionej kopii dokumentu poświadczającego umocowanie takiej osoby do działania w imieniu wytwórcy;
-- **4)** w przypadku instalacji wykorzystującej do wytwarzania energii elektrycznej biomasę, biogaz, biogaz rolniczy lub biopłyny – oświadczenie wytwórcy lub osoby upoważnionej do jego reprezentowania, o następującej treści: „Świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny oświadczam, że:
+- **4)** w przypadku instalacji wykorzystującej do wytwarzania energii elektrycznej biomasę, biogaz, biogaz rolniczy lub biopłyny – oświadczenie wytwórcy lub osoby upoważnionej do jego reprezentowania, o następującej treści: „Oświadczam, że:
 - **1)** do wytworzenia energii elektrycznej w instalacji odnawialnego źródła energii nie będą wykorzystywane: o odnawialnych źródłach energii – w przypadku wytwarzania energii elektrycznej z biogazu rolniczego,
     - **a)** drewno inne niż drewno energetyczne oraz zboże pełnowartościowe w przypadku: – instalacji odnawialnego źródła energii innej niż mikroinstalacja i mała instalacja, wykorzystującej do wytwarzania energii elektrycznej biogaz inny niż biogaz rolniczy, – instalacji odnawialnego źródła energii innej niż mikroinstalacja i mała instalacja wykorzystującej do wytwarzania energii elektrycznej biomasę spalaną w dedykowanej instalacji spalania biomasy, – instalacji spalania wielopaliwowego, dedykowanej instalacji spalania wielopaliwowego oraz układu hybrydowego, wykorzystujących do wytwarzania energii elektrycznej biomasę, biogaz lub biogaz rolniczy, – instalacji termicznego przekształcania odpadów,
     - **b)** drewno inne niż drewno energetyczne w przypadku instalacji spalania wielopaliwowego, dedykowanej instalacji spalania wielopaliwowego oraz układu hybrydowego, wykorzystujących do wytwarzania energii elektrycznej biopłyny,
@@ -2790,7 +2913,7 @@ source: pdf
     - **f)** substraty inne niż wymienione w art. 2 pkt 4 ustawy wymienionej w lit. e – w przypadku wytwarzania energii elektrycznej z biopłynów,
     - **g)** paliwa z biomasy w instalacjach, o których mowa w art. 135a ust. 8 ustawy wymienionej w lit. e, lub biopłyny, które nie spełniają kryteriów zrównoważonego rozwoju określonych w art. 28ba–28bcb i art. 28bcc ust. 1 ustawy z dnia 25 sierpnia 2006 r. o biokomponentach i biopaliwach ciekłych oraz kryteriów ograniczenia emisji gazów cieplarnianych określonych w art. 135a ust. 2 lub 3 ustawy wymienionej w lit. e odpowiednio dla biopłynów lub paliw z biomasy;
 
-- **2)** dochowany zostanie wymóg udziału biomasy pochodzenia rolniczego w łącznej masie biomasy określony w art. 60a ust. 2 lub w przepisach wydanych na podstawie art. 60a ust. 3 ustawy wymienionej w pkt 1 lit. e – w przypadku instalacji odnawialnego źródła energii, o której mowa w art. 60a ust. 2.”; klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń;
+- **2)** dochowany zostanie wymóg udziału biomasy pochodzenia rolniczego w łącznej masie biomasy określony w art. 60a ust. 2 lub w przepisach wydanych na podstawie art. 60a ust. 3 ustawy wymienionej w pkt 1 lit. e – w przypadku instalacji odnawialnego źródła energii, o której mowa w art. 60a ust. 2.”;
 - **5)** w przypadku hybrydowej instalacji odnawialnego źródła energii – oświadczenie wytwórcy lub osoby upoważnionej do jego reprezentowania, że hybrydowa instalacja odnawialnego źródła energii będzie spełniała wymóg udziału energii pochodzącej z urządzeń wchodzących w jej skład i wprowadzonej do sieci elektroenergetycznej za pośrednictwem magazynu energii elektrycznej w łącznym wolumenie energii wprowadzonej do sieci elektroenergetycznej, o którym mowa w art. 2 pkt 11a lit. c, oraz że stopień wykorzystania mocy zainstalowanej elektrycznej tej instalacji będzie nie mniejszy niż 5256 MWh/MW/rok.
 
 5. Do wniosku o wydanie zaświadczenia o dopuszczeniu do aukcji wytwórca dołącza oryginały lub poświadczone kopie:
@@ -2823,9 +2946,9 @@ source: pdf
 
 3a. Wniosek o wydanie zaświadczenia o dopuszczeniu do aukcji, do którego nie dołączono dokumentów, o których mowa w art. 75 ust. 5 pkt 1 lub 2, lub złożony w terminie krótszym niż określony w art. 75 ust. 5a, pozostawia się bez rozpoznania.
 
-4. Termin ważności zaświadczenia o dopuszczeniu do aukcji wynosi 12 miesięcy i liczy się od dnia wydania zaświadczenia. Termin nie może być dłuższy niż termin ważności dokumentów, o których mowa w art. 75 ust. 5 pkt 1, 2 i 5.
+4. Termin ważności zaświadczenia o dopuszczeniu do aukcji wynosi 12 miesięcy i liczy się od dnia wydania zaświadczenia. Termin nie może być dłuższy niż termin ważności dokumentów, o których mowa w art. 75 ust. 5 pkt 1 i 2.
 
-5. Termin ważności zaświadczenia o dopuszczeniu do aukcji dla wytwórcy, o którym mowa w art. 73 ust. 8, nie może być dłuższy niż termin wynikający ze szczegółowych postanowień umowy, o której mowa w art. 73 ust. 10 pkt 1, lub termin ważności dokumentów, o których mowa w art. 75 ust. 5 pkt 1, 2 i 5.
+5. Termin ważności zaświadczenia o dopuszczeniu do aukcji dla wytwórcy, o którym mowa w art. 73 ust. 8, nie może być dłuższy niż termin wynikający ze szczegółowych postanowień umowy, o której mowa w art. 73 ust. 10 pkt 1, lub termin ważności dokumentów, o których mowa w art. 75 ust. 5 pkt 1 i 2.
 
 **Art. 77.**
 
@@ -2955,6 +3078,10 @@ source: pdf
 
 11. Regulamin aukcji ogłasza się w Biuletynie Informacji Publicznej URE.
 
+12. Dane zgromadzone w internetowej platformie aukcyjnej, o której mowa w ust. 6, są przetwarzane wyłącznie na potrzeby ustawowych zadań realizowanych przez Prezesa URE, w szczególności organizowania i rozstrzygania aukcji, aukcji na wsparcie operacyjne, aukcji, o których mowa w art. 83t ust. 1, realizowania zadań w ramach pozostałych systemów wsparcia, o których mowa w art. 69a, oraz w celach statystycznych.
+
+13. Administratorem danych osobowych gromadzonych w internetowej platformie aukcyjnej, o której mowa w ust. 6, jest Prezes URE.
+
 **Art. 79.**
 
 1. Wytwórca będący uczestnikiem aukcji, od godziny otwarcia do godziny zamknięcia sesji aukcji, przekazuje ofertę za pomocą formularza zamieszczonego na internetowej platformie aukcyjnej, o której mowa w art. 78 ust. 6.
@@ -2972,6 +3099,7 @@ source: pdf
 - **5a)** w przypadku wytwórców, o których mowa w art. 72 ust. 1 pkt 3, oświadczenie o następującej treści: „Świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny oświadczam, że instalacja odnawialnego źródła energii, w której będzie wytwarzana energia elektryczna z odnawialnych źródeł energii, spełnia wymagania, o których mowa w art. 74 ust. 2 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii.”; klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń;
 - **5b)** w przypadku wytwórców energii elektrycznej z odnawialnych źródeł energii w zmodernizowanej instalacji odnawialnego źródła energii, oświadczenie o udziale planowanych do poniesienia nakładów inwestycyjnych modernizacji w kosztach kwalifikowanych wybudowania nowej referencyjnej instalacji odnawialnego źródła energii, o którym mowa w art. 74 ust. 2d;
 - **5c)** oświadczenie, że w okresie korzystania z aukcyjnego systemu wsparcia dla instalacji objętej tym systemem wytwórca nie będzie otrzymywać wynagrodzenia z tytułu uczestnictwa w rynku mocy, o którym mowa w ustawie z dnia 8 grudnia 2017 r. o rynku mocy, lub korzystać ze wsparcia udzielanego na podstawie ustawy z dnia 14 grudnia 2018 r. o promowaniu energii elektrycznej z wysokosprawnej kogeneracji, lub korzystać z rozliczeń, o których mowa w art. 4 ust. 1 lub art. 38c ust. 3;
+- **5d)** w przypadku instalacji odnawialnego źródła energii, w której energia elektryczna jest wytwarzana z biogazu albo biogazu rolniczego, informację wytwórcy, czy biogaz albo biogaz rolniczy, wykorzystywane do wytwarzania energii elektrycznej, będą wytwarzane w tej instalacji;
 - **6)** ilość energii elektrycznej z odnawialnych źródeł energii wyrażoną w MWh, jaką uczestnik aukcji planuje sprzedać w ramach systemu aukcyjnego w kolejnych następujących po sobie latach kalendarzowych, począwszy od roku, w którym po raz pierwszy nastąpi sprzedaż energii elektrycznej wytworzonej w danej instalacji w ramach systemu aukcyjnego, z uwzględnieniem terminów określonych w pkt 8;
 - **7)** miejsce przyłączenia instalacji odnawialnego źródła energii do sieci dystrybucyjnej lub sieci przesyłowej, określone w warunkach przyłączenia albo w umowie o przyłączenie;
 - **8)** zobowiązanie się uczestnika aukcji do:
@@ -2988,7 +3116,8 @@ source: pdf
     - **f)** substraty inne niż wymienione w art. 2 pkt 4 ustawy wymienionej w lit. e – w przypadku wytwarzania energii elektrycznej z biopłynów,
     - **g)** paliwa z biomasy w instalacjach, o których mowa w art. 135a ust. 8 ustawy wymienionej w lit. e, lub biopłyny, które nie spełniają kryteriów zrównoważonego rozwoju określonych w art. 28ba–28bcb i art. 28bcc ust. 1 ustawy z dnia 25 sierpnia 2006 r. o biokomponentach i biopaliwach ciekłych oraz kryteriów ograniczenia emisji gazów cieplarnianych określonych w art. 135a ust. 2 lub 3 ustawy wymienionej w lit. e odpowiednio dla biopłynów lub paliw z biomasy;
 
-- **2)** wartość pomocy inwestycyjnej, o której mowa w art. 39 ust. 1 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii, obliczona zgodnie z art. 39 ust. 3 i 4 tej ustawy, wynosi … złotych. Cena skorygowana obliczona zgodnie z art. 39 ust. 5 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii wynosi … złotych za 1 MWh;
+- **1a)** dochowany zostanie wymóg udziału biomasy pochodzenia rolniczego w łącznej masie biomasy określony w art. 60a ust. 2 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii albo przepisach wydanych na podstawie art. 60a ust. 3 tej ustawy obowiązujących na dzień składania oświadczenia – w przypadku instalacji odnawialnego źródła energii, o której mowa w art. 60a ust. 2 tej ustawy;
+- **2)** wartość pomocy inwestycyjnej, o której mowa w art. 39 ust. 1 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii, obliczona zgodnie z art. 39 ust. 3 i 4 tej ustawy, wynosi … złotych, w tym wartość pomocy, o której mowa w art. 39 ust. 1a, wynosi … złotych, a cena skorygowana obliczona zgodnie z art. 39 ust. 5 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii wynosi … złotych za 1 MWh;
 - **3)** przedsiębiorstwo nie znajduje się w trudnej sytuacji w rozumieniu art. 2 pkt 18 lit. a–c lub e rozporządzenia Komisji (UE) nr 651/2014 z dnia 17 czerwca 2014 r. uznającego niektóre rodzaje pomocy za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu (Dz. Urz. UE L 187 z 26.06.2014, str. 1, z późn. zm.);
 - **4)** na przedsiębiorstwie nie ciąży obowiązek zwrotu pomocy publicznej, wynikający z decyzji Komisji Europejskiej uznającej taką pomoc za niezgodną z prawem oraz z rynkiem wewnętrznym.”; klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń;
 - **10)** w przypadku wytwórców, o których mowa w art. 72 ust. 1, wytwarzających energię elektryczną w hybrydowej instalacji odnawialnego źródła energii – oświadczenie, że hybrydowa instalacja odnawialnego źródła energii będzie spełniała wymóg udziału energii pochodzącej z urządzeń wchodzących w jej skład i wprowadzonej do sieci elektroenergetycznej za pośrednictwem magazynu energii elektrycznej w łącznym wolumenie energii wprowadzonej do sieci elektroenergetycznej, o którym mowa w art. 2 pkt 11a lit. c, oraz że stopień wykorzystania mocy zainstalowanej elektrycznej tej instalacji będzie nie mniejszy niż 5256 MWh/MW/rok.
@@ -3161,12 +3290,18 @@ source: pdf
 - **1)** (uchylony)
 - **2)** informację o dniu wytworzenia oraz wprowadzenia energii elektrycznej z odnawialnych źródeł energii do sieci, potwierdzoną przez operatora sieci przesyłowej elektroenergetycznej lub operatora sieci dystrybucyjnej elektroenergetycznej i jej sprzedaży w ramach systemu aukcyjnego – w terminie 30 dni od dnia tej sprzedaży po raz pierwszy w ramach wygranej oferty aukcyjnej;
 - **3)** (uchylony)
-- **4)** w przypadku instalacji zmodernizowanych, w terminie 60 dni od dnia zakończenia tej modernizacji: klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń, o dozorze technicznym, w zależności od tego, który z tych przypadków wyznaczył datę zakończenia modernizacji,
-    - **a)** oświadczenie o zakończeniu modernizacji oraz o spełnianiu przez nią wymagań, o których mowa w art. 74 ust. 2 i ust. 7 pkt 4 i 5, złożone pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń, o następującej treści: „Świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny oświadczam, że modernizacja instalacji odnawialnego źródła energii, w której będzie wytwarzana energia elektryczna z odnawialnych źródeł energii, została zakończona oraz spełnia wymagania, o których mowa w art. 74 ust. 2 i ust. 7 pkt 4 i 5 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii.”;
+- **4)** w przypadku instalacji zmodernizowanych, w terminie 60 dni od dnia zakończenia tej modernizacji: o odnawialnych źródłach energii.”; klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń, o dozorze technicznym, w zależności od tego, który z tych przypadków wyznaczył datę zakończenia modernizacji,
+    - **a)** oświadczenie o zakończeniu modernizacji oraz o spełnianiu przez nią wymagań, o których mowa w art. 74 ust. 2 i ust. 7 pkt 4 i 5, złożone pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń, o następującej treści: „Świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny oświadczam, że modernizacja instalacji odnawialnego źródła energii, w której będzie wytwarzana energia elektryczna z odnawialnych źródeł energii, została zakończona oraz spełnia wymagania, o których mowa w art. 74 ust. 2 i ust. 7 pkt 4 i 5 ustawy z dnia 20 lutego 2015 r.
     - **b)** oświadczenie o upływie terminu do zgłoszenia przez organ nadzoru budowlanego sprzeciwu do zawiadomienia o zakończeniu budowy albo zaświadczenie organu nadzoru budowlanego o braku podstaw do wniesienia takiego sprzeciwu, albo kopię pozwolenia na użytkowanie zmodernizowanej instalacji, jeżeli jego uzyskanie jest wymagane przepisami ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, albo kopię decyzji zezwalającej na eksploatację urządzenia technicznego, jeżeli jej uzyskanie jest wymagane przepisami ustawy z dnia 21 grudnia 2000 r.
-    - **c)** opinię jednostki posiadającej akredytację Polskiego Centrum Akredytacji stwierdzającą udział poniesionych i udokumentowanych nakładów inwestycyjnych modernizacji w kosztach kwalifikowanych wybudowania nowej referencyjnej instalacji odnawialnego źródła energii, o którym mowa w art. 74 ust. 2d, wraz z oświadczeniem, o którym mowa w art. 79 ust. 3 pkt 5b, zaktualizowanym w oparciu o tę opinię.
+    - **c)** opinię jednostki posiadającej akredytację Polskiego Centrum Akredytacji stwierdzającą udział poniesionych i udokumentowanych nakładów inwestycyjnych modernizacji w kosztach kwalifikowanych wybudowania nowej referencyjnej instalacji odnawialnego źródła energii, o którym mowa w art. 74 ust. 2d, wraz z oświadczeniem, o którym mowa w art. 79 ust. 3 pkt 5b, zaktualizowanym w oparciu o tę opinię;
+
+- **5)** w przypadku gdy wytwarza energię elektryczną z biogazu albo biogazu rolniczego, wytwarzanych w instalacji odnawialnego źródła energii innej niż objęta ofertą, o której mowa w art. 79 ust. 1, w terminie 30 dni od dnia otrzymania informacji o wygraniu aukcji, o której mowa w art. 81 ust. 5:
+    - **a)** następujące informacje o instalacji odnawialnego źródła energii służącej do wytworzenia biogazu albo biogazu rolniczego, wykorzystywanych przez wytwórcę do wytworzenia energii elektrycznej: – imię, nazwisko oraz adres zamieszkania albo nazwę i adres siedziby wytwórcy biogazu albo biogazu rolniczego w tej instalacji odnawialnego źródła energii, – lokalizację tej instalacji odnawialnego źródła energii oraz jej unikalny numer identyfikacyjny generowany przez internetową platformę aukcyjną, o której mowa w art. 78 ust. 6, lub numer koncesji albo numer wpisu do rejestru wytwórców energii w małej instalacji, albo rejestru wytwórców biogazu, albo rejestru wytwórców biogazu rolniczego, o ile zostały nadane, – w przypadku gdy na realizację inwestycji w zakresie tej instalacji odnawialnego źródła energii została udzielona pomoc publiczna – wartość udzielonej pomocy, datę jej udzielenia oraz nazwę podmiotu udzielającego,
+    - **b)** oświadczenie wytwórcy wykorzystywanego biogazu albo biogazu rolniczego, złożone pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń, sporządzone niewcześniej niż 30 dni przed datą złożenia oferty, o następującej treści: „Świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny oświadczam, że wartość pomocy inwestycyjnej, o której mowa w art. 39 ust. 1a ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii, wynosi … złotych.”; klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń.
 
 1a. Wytwórca przekazuje operatorowi rozliczeń energii odnawialnej, o którym mowa w art. 106, a w przypadku wytwórcy energii elektrycznej w instalacji odnawialnego źródła energii o łącznej mocy zainstalowanej elektrycznej mniejszej niż 200 kW, który zadeklarował sprzedaż energii elektrycznej sprzedawcy zobowiązanemu – także temu sprzedawcy, informację, o której mowa w ust. 1 pkt 2, oraz dokumenty, o których mowa w ust. 1 pkt 4 lit. b i c, w terminach określonych w tych przepisach.
+
+1b. W przypadku gdy zmiana danych zawartych w informacji, o której mowa w art. 79 ust. 3 pkt 5d, polega na wskazaniu, że biogaz albo biogaz rolniczy, wykorzystywane do wytwarzania energii elektrycznej, nie będą wytwarzane w instalacji, która wygrała aukcję, wytwórca przekazuje Prezesowi URE, w terminie 30 dni od dnia tej zmiany, informacje i oświadczenie, o których mowa w ust. 1 pkt 5.
 
 2. Rozliczenie obowiązku sprzedaży w ramach systemu aukcyjnego przez wytwórcę, który wygrał aukcję, energii elektrycznej z odnawialnych źródeł energii, o której mowa w art. 72 ust. 1, w ilości określonej przez niego w ofercie, następuje po zakończeniu okresu każdych pełnych trzech lat kalendarzowych, w którym przysługiwało wsparcie, oraz po zakończeniu okresu wsparcia w oparciu o ilość energii elektrycznej sprzedanej w ramach systemu aukcyjnego określonej w sprawozdaniach miesięcznych składanych zgodnie z art. 93 ust. 1 pkt 4 oraz ust. 2 pkt 3.
 
@@ -3228,12 +3363,20 @@ source: pdf
 
 7. W przypadku gdy w miejscu przyłączania do sieci instalacji odnawialnego źródła energii, która wygrała aukcję, została przyłączona kolejna instalacja odnawialnego źródła energii zgodnie z art. 7 ust. 1f ustawy – Prawo energetyczne, wytwórca, który wygrał aukcję, o której mowa w art. 72 ust. 1, w terminie 14 dni od dnia przyłączenia nowej instalacji odnawialnego źródła energii, przekazuje Prezesowi URE oryginał albo poświadczoną kopię nowej umowy przyłączeniowej, oraz aktualny schemat wszystkich instalacji odnawialnego źródła energii przyłączonych w miejscu przyłączenia ze wskazaniem urządzeń służących do wytwarzania energii elektrycznej oraz urządzeń służących do wyprowadzania mocy, wchodzących w skład tych instalacji, z oznaczeniem lokalizacji urządzeń pomiarowo-rozliczeniowych oraz miejsca przyłączenia tej instalacji do sieci elektroenergetycznej, naniesionych na mapę poglądową uwzględniającą numery ewidencyjne działek i obrębów.
 
-**Art. 83a.** [1. Przed zawarciem umowy przenoszącej własność instalacji odnawialnego źródła energii, wytwórca przenoszący własność oraz nabywca tej instalacji występują do Prezesa URE z wnioskiem o wyrażenie zgody na przejście zobowiązania sprzedawcy zobowiązanego i prawa, określonych odpowiednio w art. 92 ust. 1 i 5, oraz obowiązków wynikających z wygranej aukcji na jej nabywcę, przedkładając dokumentację określoną w art. 75 ust. 5 pkt 7.] <1. Przed zawarciem umowy przenoszącej własność instalacji odnawialnego źródła energii, wytwórca przenoszący własność oraz nabywca tej instalacji występują do Prezesa URE z wnioskiem o wyrażenie zgody na przejście zobowiązania sprzedawcy zobowiązanego i prawa, określonych odpowiednio w art. 92 ust. 1 i 5 lub art. 83e ust. 1, oraz obowiązków wynikających z wygranej aukcji na jej nabywcę, przedkładając dokumentację określoną w art. 75 ust. 5 pkt 7.> 2. Do wniosku, o którym mowa w ust. 1, nabywca dołącza:
+**Art. 83a.**
+
+1. Przed zawarciem umowy przenoszącej własność instalacji odnawialnego źródła energii, wytwórca przenoszący własność oraz nabywca tej instalacji występują do Prezesa URE z wnioskiem o wyrażenie zgody na przejście zobowiązania sprzedawcy zobowiązanego i prawa, określonych odpowiednio w art. 92 ust. 1 i 5 lub art. 83e ust. 1, oraz obowiązków wynikających z wygranej aukcji na jej nabywcę, przedkładając dokumentację określoną w art. 75 ust. 5 pkt 7.
+
+2. Do wniosku, o którym mowa w ust. 1, nabywca dołącza:
 
 - **1)** oświadczenie następującej treści: „Świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny oświadczam, że w nabywanej instalacji będzie wytwarzana energia elektryczna z odnawialnych źródeł energii, oraz oświadczam, że z dniem jej nabycia przyjmuję prawa i obowiązki wytwórcy, o którym mowa w art. 83a ust. 1 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii.”; klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń;
-- **2)** zaktualizowaną gwarancję bankową, o której mowa w art. 78 ust. 3 i 4, o ile została ustanowiona dla danej instalacji. [3. Prezes URE odmawia wydania zgody na przejście zobowiązania sprzedawcy zobowiązanego i prawa, określonych odpowiednio w art. 92 ust. 1 i 5, oraz obowiązków wynikających z wygranej aukcji, jeżeli podmiot zamierzający nabyć instalację nie złoży oświadczenia, o którym mowa w ust. 2. Wyrażenie zgody lub odmowa wyrażenia zgody następuje w drodze postanowienia, w terminie 14 dni od dnia złożenia wniosku.] <3. Prezes URE odmawia wydania zgody na przejście zobowiązania sprzedawcy zobowiązanego i prawa, określonych odpowiednio w art. 92 ust. 1 i 5 lub art. 83e ust. 1, oraz obowiązków wynikających z wygranej aukcji, jeżeli podmiot zamierzający nabyć instalację nie złoży oświadczenia, o którym mowa w ust. 2. Wyrażenie zgody lub odmowa wyrażenia zgody następuje w drodze postanowienia, w terminie 14 dni od dnia złożenia wniosku.>
+- **2)** zaktualizowaną gwarancję bankową, o której mowa w art. 78 ust. 3 i 4, o ile została ustanowiona dla danej instalacji.
 
-4. Na postanowienie, o którym mowa w ust. 3, służy zażalenie do Sądu Okręgowego w Warszawie – sądu ochrony konkurencji i konsumentów, w terminie 7 dni od dnia doręczenia postanowienia. Postępowanie w sprawie zażalenia od postanowienia Prezesa URE toczy się według przepisów ustawy – Kodeks postępowania cywilnego o postępowaniu w sprawach z zakresu regulacji energetyki. [5. W przypadku wyrażenia zgody na przejście zobowiązania sprzedawcy zobowiązanego i prawa, określonych odpowiednio w art. 92 ust. 1 i 5, oraz obowiązków wynikających z wygranej aukcji, przechodzą one na nabywcę instalacji z dniem jej nabycia.] <5. W przypadku wyrażenia zgody na przejście zobowiązania sprzedawcy zobowiązanego i prawa, określonych odpowiednio w art. 92 ust. 1 i 5 lub art. 83e ust. 1, oraz obowiązków wynikających z wygranej aukcji, przechodzą one na nabywcę instalacji z dniem jej nabycia.>
+3. Prezes URE odmawia wydania zgody na przejście zobowiązania sprzedawcy zobowiązanego i prawa, określonych odpowiednio w art. 92 ust. 1 i 5 lub art. 83e ust. 1, oraz obowiązków wynikających z wygranej aukcji, jeżeli podmiot zamierzający nabyć instalację nie złoży oświadczenia, o którym mowa w ust. 2. Wyrażenie zgody lub odmowa wyrażenia zgody następuje w drodze postanowienia, w terminie 14 dni od dnia złożenia wniosku.
+
+4. Na postanowienie, o którym mowa w ust. 3, służy zażalenie do Sądu Okręgowego w Warszawie – sądu ochrony konkurencji i konsumentów, w terminie 7 dni od dnia doręczenia postanowienia. Postępowanie w sprawie zażalenia od postanowienia Prezesa URE toczy się według przepisów ustawy – Kodeks postępowania cywilnego o postępowaniu w sprawach z zakresu regulacji energetyki.
+
+5. W przypadku wyrażenia zgody na przejście zobowiązania sprzedawcy zobowiązanego i prawa, określonych odpowiednio w art. 92 ust. 1 i 5 lub art. 83e ust. 1, oraz obowiązków wynikających z wygranej aukcji, przechodzą one na nabywcę instalacji z dniem jej nabycia.
 
 **Art. 83b.**
 
@@ -3408,7 +3551,7 @@ source: pdf
 
 **Art. 83j.** Dokonując weryfikacji rzeczywistego udziału wartości energetycznej biomasy, biopłynów, biogazu lub biogazu rolniczego w łącznej wartości energetycznej wszystkich spalonych paliw zużytych do wytworzenia energii elektrycznej lub ciepła w dedykowanej instalacji spalania wielopaliwowego przez wytwórcę energii elektrycznej, o której mowa w art. 83c, uwzględnia się wyłącznie miesiące kalendarzowe, za które wykazano sprzedaż energii elektrycznej wytworzonej z odnawialnych źródeł energii w sprawozdaniu, o którym mowa w art. 93 ust. 2 pkt 3.
 
-**Art. 83k.** W zakresie nieuregulowanym w art. 83b–83j do przeprowadzenia aukcji na wsparcie operacyjne przepisy art. 77a, art. 78 ust. 1, 2 i 5–11, art. 80 ust. 1– 3 i 10, art. 81 ust. 1–3, 5, 7 i 8, art. 83 ust. 1 pkt 2, ust. 1a, 3b i 4 stosuje się odpowiednio.
+**Art. 83k.** W zakresie nieuregulowanym w art. 83b–83j do przeprowadzenia aukcji na wsparcie operacyjne przepisy art. 77a, art. 78 ust. 1, 2 i 5–13, art. 80 ust. 1– 3 i 10, art. 81 ust. 1–3, 5, 7 i 8, art. 83 ust. 1 pkt 2, ust. 1a, 3b i 4 stosuje się odpowiednio.
 
 #### Rozdział 4a Mechanizmy i instrumenty wspierające wytwarzanie biometanu w instalacjach odnawialnego źródła energii
 
@@ -3429,7 +3572,7 @@ source: pdf
 3. Deklaracja, o której mowa w ust. 1, zawiera:
 
 - **1)** imię i nazwisko oraz adres zamieszkania albo nazwę i adres siedziby wytwórcy biometanu;
-- **2)** łączną ilość biometanu wprowadzonego do sieci gazowej, określoną w MWh, jaką wytwórca biometanu planuje sprzedać w okresie wskazanym w deklaracji;
+- **2)** łączną ilość biometanu wprowadzonego do sieci gazowej, określoną w MWh energii zawartej w biometanie, jaką wytwórca biometanu planuje sprzedać w okresie wskazanym w deklaracji;
 - **3)** okres sprzedaży biometanu wprowadzanego do sieci gazowej, obejmujący planowaną datę rozpoczęcia i zakończenia sprzedaży biometanu;
 - **4)** miejsce przyłączenia do sieci gazowej instalacji odnawialnego źródła energii służącej do wytwarzania biometanu, określone w warunkach przyłączenia albo w umowie o przyłączenie, oraz lokalizację i moc zainstalowaną tej instalacji przeliczoną na moc zainstalowaną elektryczną instalacji odnawialnego źródła energii, przyjmując sprawność elektryczną agregatu kogeneracyjnego na poziomie 41 %;
 - **5)** podpis wytwórcy biometanu lub osoby upoważnionej do jego reprezentowania, z załączeniem oryginału lub uwierzytelnionej kopii dokumentu poświadczającego umocowanie takiej osoby do działania w imieniu wytwórcy biometanu;
@@ -3459,7 +3602,7 @@ source: pdf
 
 7. Opłata rezerwacyjna, o której mowa w ust. 6, podlega zwrotowi w terminie:
 
-- **1)** 60 dni od dnia realizacji obowiązku, o którym mowa w ust. 11, albo
+- **1)** 90 dni od dnia realizacji obowiązku, o którym mowa w ust. 11, albo
 - **2)** 30 dni od dnia wydania postanowienia, o którym mowa w ust. 13.
 
 8. Prezes URE wydaje wytwórcy biometanu, o którym mowa w art. 83l ust. 1, zaświadczenie o możliwości sprzedaży wytworzonego biometanu wprowadzonego do sieci gazowej zgodnie z przepisami ust. 1, art. 83l oraz art. 83n–83s oraz w okresie, o którym mowa w art. 83p, w terminie 45 dni od dnia złożenia kompletnej deklaracji, o której mowa w ust. 1.
@@ -3492,7 +3635,7 @@ source: pdf
 
 3. Stała cena zakupu biometanu podlega corocznej waloryzacji średniorocznym wskaźnikiem cen towarów i usług konsumpcyjnych ogółem z poprzedniego roku kalendarzowego określonym w komunikacie Prezesa GUS, ogłoszonym w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”.
 
-**Art. 83o.** Minister właściwy do spraw klimatu określi, w drodze rozporządzenia, cenę referencyjną biometanu w złotych za 1 MWh, oddzielnie dla instalacji odnawialnego źródła energii służącej do wytwarzania biometanu z biogazu oraz biometanu z biogazu rolniczego, biorąc pod uwagę:
+**Art. 83o.** Minister właściwy do spraw klimatu określi, w drodze rozporządzenia, cenę referencyjną biometanu w złotych za 1 MWh, oddzielnie dla instalacji odnawialnego źródła energii służącej do wytwarzania biometanu z biogazu lub z mieszaniny biogazu i biogazu rolniczego oraz biometanu z biogazu rolniczego, biorąc pod uwagę:
 
 - **1)** istotne parametry techniczne i ekonomiczne funkcjonowania instalacji odnawialnego źródła energii służącej do wytwarzania biometanu;
 - **2)** nakłady inwestycyjne ponoszone w okresie przygotowania projektu tej instalacji i jej budowy wraz z niezbędną infrastrukturą techniczną;
@@ -3543,7 +3686,7 @@ source: pdf
 
 3. Prezes URE, na podstawie wydanych zaświadczeń, o których mowa w art. 83m ust. 8, z uwzględnieniem art. 83q, monitoruje wysokość przyznanego wsparcia wytwórcom, o których mowa w art. 83l ust. 1, uwzględniając limit środków przeznaczonych na dany system wsparcia zgłoszony Komisji Europejskiej przez Rzeczpospolitą Polską na podstawie art. 42 oraz art. 43 rozporządzenia Komisji (UE) nr 651/2014 z dnia 17 czerwca 2014 r. uznającego niektóre rodzaje pomocy za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu, z uwzględnieniem progów pomocy, o których mowa w art. 4 ust. 1 lit. v tego rozporządzenia.
 
-4. Monitorując wysokość przyznanego wsparcia, o którym mowa w ust. 3, Prezes URE określa szacowaną wartość przyznanego wsparcia zgodnie z następującym wzorem: W = ∑[B∗(C−B )∗ (1+CPI) ∗ ] (1+r ) gdzie poszczególne symbole oznaczają: 𝑊 – szacowaną wartość przyznanego wsparcia, określoną na dzień jego udzielenia, B – łączną ilość biometanu, o której mowa w art. 83m ust. 3 pkt 2, przypadającą proporcjonalnie na poszczególne lata w całym okresie, o którym mowa w art. 83m ust. 3 pkt 3, 𝐶 – cenę, o której mowa w art. 83n ust. 1, z uwzględnieniem ceny skorygowanej, o której mowa w oświadczeniu, o którym mowa w art. 83m ust. 3 pkt 6, albo w oświadczeniu, o którym mowa w art. 83q ust. 6, oraz waloryzacji, o której mowa w art. 83n ust. 3, dokonywanej na dzień wydania zaświadczenia, o którym mowa w art. 83m ust. 8, 𝐶𝑃𝐼 – wskaźnik inflacji stanowiący średnią wartość inflacji dla całego okresu od dnia wydania zaświadczenia, o którym mowa w art. 83m ust. 8, do planowanej daty zakończenia sprzedaży niewykorzystanej ilości biometanu, o której mowa w art. 83m ust. 3 pkt 3, obliczoną z wykorzystaniem krótkoterminowej projekcji inflacji oraz celu inflacyjnego publikowanych przez Narodowy Bank Polski na dzień złożenia deklaracji, o której mowa w art. 83m ust. 1, 𝐵 – średnią cenę gazu ziemnego w okresie 60 miesięcy poprzedzających miesiąc złożenia deklaracji, o której mowa w art. 83m ust. 1, z wyłączeniem lat 2021–2023, stanowiącą średnią arytmetyczną z 60 wartości miesięcznych średnich ważonych wolumenem obrotu cen gazu ziemnego wysokometanowego, obliczanych na podstawie transakcji zawartych na Rynku Dnia Następnego gazu dla dostawy w danym miesiącu rozumianym jako okres od godziny 6.00 pierwszego dnia danego miesiąca do godziny 6.00 pierwszego dnia miesiąca następnego, 𝑛 – kolejne lata kalendarzowe w okresie sprzedaży od dnia wydania zaświadczenia, o którym mowa w art. 83m ust. 8, do planowanej daty zakończenia sprzedaży niewykorzystanej ilości biometanu, o której mowa w art. 83m ust. 3 pkt 3, 𝑁 – liczbę lat liczoną od dnia wydania zaświadczenia, o którym mowa w art. 83m ust. 8, do planowanej daty zakończenia sprzedaży niewykorzystanej ilości biometanu, o której mowa w art. 83m ust. 3 pkt 3, 𝑟 – stopę dyskontową wyrażoną w ułamku dziesiętnym obowiązującą w dniu udzielenia wsparcia, publikowaną przez Komisję Europejską na podstawie art. 10 rozporządzenia Komisji (WE) nr 794/2004 z dnia 21 kwietnia 2004 r. w sprawie wykonania rozporządzenia Rady (UE) 2015/1589 ustanawiającego szczegółowe zasady stosowania art. 108 Traktatu o funkcjonowaniu Unii Europejskiej.
+4. Monitorując wysokość przyznanego wsparcia, o którym mowa w ust. 3, Prezes URE określa szacowaną wartość przyznanego wsparcia zgodnie z następującym wzorem: 1 W = ∑[B∗(C−B )∗ (1+CPI) ∗ ] (1+r ) gdzie poszczególne symbole oznaczają: 𝑊 – szacowaną wartość przyznanego wsparcia, określoną na dzień jego udzielenia, B – łączną ilość biometanu, o której mowa w art. 83m ust. 3 pkt 2, przypadającą proporcjonalnie na poszczególne lata w całym okresie, o którym mowa w art. 83m ust. 3 pkt 3, 𝐶 – cenę, o której mowa w art. 83n ust. 1, z uwzględnieniem ceny skorygowanej, o której mowa w oświadczeniu, o którym mowa w art. 83m ust. 3 pkt 6, albo w oświadczeniu, o którym mowa w art. 83q ust. 6, oraz waloryzacji, o której mowa w art. 83n ust. 3, dokonywanej na dzień wydania zaświadczenia, o którym mowa w art. 83m ust. 8, 𝐶𝑃𝐼 – wskaźnik inflacji stanowiący średnią wartość inflacji dla całego okresu od dnia wydania zaświadczenia, o którym mowa w art. 83m ust. 8, do planowanej daty zakończenia sprzedaży niewykorzystanej ilości biometanu, o której mowa w art. 83m ust. 3 pkt 3, obliczoną z wykorzystaniem krótkoterminowej projekcji inflacji oraz celu inflacyjnego publikowanych przez Narodowy Bank Polski na dzień złożenia deklaracji, o której mowa w art. 83m ust. 1, 𝐵 – średnią cenę gazu ziemnego w okresie 60 miesięcy poprzedzających miesiąc złożenia deklaracji, o której mowa w art. 83m ust. 1, z wyłączeniem lat 2021–2023, stanowiącą średnią arytmetyczną z 60 wartości miesięcznych średnich ważonych wolumenem obrotu cen gazu ziemnego wysokometanowego, obliczanych na podstawie transakcji zawartych na Rynku Dnia Następnego gazu dla dostawy w danym miesiącu rozumianym jako okres od godziny 6.00 pierwszego dnia danego miesiąca do godziny 6.00 pierwszego dnia miesiąca następnego, 𝑛 – kolejne lata kalendarzowe w okresie sprzedaży od dnia wydania zaświadczenia, o którym mowa w art. 83m ust. 8, do planowanej daty zakończenia sprzedaży niewykorzystanej ilości biometanu, o której mowa w art. 83m ust. 3 pkt 3, 𝑁 – liczbę lat liczoną od dnia wydania zaświadczenia, o którym mowa w art. 83m ust. 8, do planowanej daty zakończenia sprzedaży niewykorzystanej ilości biometanu, o której mowa w art. 83m ust. 3 pkt 3, 𝑟 – stopę dyskontową wyrażoną w ułamku dziesiętnym obowiązującą w dniu udzielenia wsparcia, publikowaną przez Komisję Europejską na podstawie art. 10 rozporządzenia Komisji (WE) nr 794/2004 z dnia 21 kwietnia 2004 r. w sprawie wykonania rozporządzenia Rady (UE) 2015/1589 ustanawiającego szczegółowe zasady stosowania art. 108 Traktatu o funkcjonowaniu Unii Europejskiej.
 
 5. W przypadku gdy Prezes URE stwierdzi, że wysokość przyznanego w danym roku wsparcia osiągnęła limit środków, o którym mowa w ust. 3, w drodze postanowienia odmawia wydania zaświadczenia, o którym mowa w art. 83m ust. 8, chyba że Komisja Europejska wyda pozytywną decyzję o zgodności pomocy publicznej z rynkiem wewnętrznym.
 
@@ -3551,13 +3694,408 @@ source: pdf
 
 7. Wysokość wsparcia, o której mowa w ust. 3, wyrażoną w złotych, przelicza się na euro według kursu średniego euro ogłaszanego przez Narodowy Bank Polski z ostatniego dnia roboczego poprzedzającego dzień wydania albo odmowy wydania zaświadczenia, o którym mowa w art. 83m ust. 8.
 
-**Art. 83s.** Biometanu, który uzyskał wsparcie, o którym mowa w art. 83l ust. 1, nie uwzględnia się do realizacji obowiązku, o którym mowa w art. 23 ust. 1 ustawy o biokomponentach i biopaliwach ciekłych.
+**Art. 83s.** Biometanu, który uzyskał wsparcie, o którym mowa w art. 83l ust. 1 <lub art. 83t ust. 1>, nie uwzględnia się do realizacji obowiązku, o którym mowa w art. 23 ust. 1 ustawy o biokomponentach i biopaliwach ciekłych.
+
+**Art. 83t.**
+
+1. Biometan wytworzony z biogazu lub z biogazu rolniczego, lub z mieszaniny biogazu i biogazu rolniczego w instalacji odnawialnego źródła energii, do którego wytworzenia wykorzystano:
+
+- **1)** biogaz rolniczy wytworzony wyłącznie z substratów, o których mowa w art. 2 pkt 2 – w przypadku wytwarzania biometanu z biogazu rolniczego lub z mieszaniny biogazu i biogazu rolniczego,
+- **2)** biogaz wytworzony wyłącznie z biomasy – w przypadku wytwarzania biometanu z biogazu lub z mieszaniny biogazu i biogazu rolniczego – spełniający kryteria zrównoważonego rozwoju, o których mowa w art. 28ba– 28bcb i art. 28bcc ust. 1 ustawy o biokomponentach i biopaliwach ciekłych, i wprowadzony do sieci gazowej może zostać sprzedany w drodze aukcji, zwanej dalej „aukcją biometanu”.
+
+2. Biometan, o którym mowa w ust. 1, może zostać sprzedany w drodze aukcji biometanu przez wytwórców, którzy:
+
+- **1)** uzyskali zaświadczenie o dopuszczeniu do udziału w aukcji biometanu, o którym mowa w art. 83y ust. 1, oraz
+- **2)** wytworzą biometan i wprowadzą go do sieci gazowej po raz pierwszy po dniu zamknięcia sesji aukcji biometanu, oraz
+- **3)** wytworzą biometan w instalacji odnawialnego źródła energii posiadającej wyodrębniony zespół urządzeń służących wyłącznie do wprowadzania biometanu z tej instalacji do sieci gazowej dystrybucyjnej lub przesyłowej.
+
+3. Biometan, o którym mowa w ust. 1, może zostać sprzedany w drodze aukcji biometanu wyłącznie w przypadku, gdy wchodzące w skład instalacji odnawialnego źródła energii służącej do wytwarzania biometanu urządzenia służące do wytwarzania biometanu, zamontowane w czasie budowy, zostały wyprodukowane w okresie 48 miesięcy bezpośrednio poprzedzających dzień wytworzenia po raz pierwszy biometanu w tej instalacji odnawialnego źródła energii i nie były wcześniej amortyzowane w rozumieniu przepisów o rachunkowości przez jakikolwiek podmiot.
+
+**Art. 83u.**
+
+1. Prezes URE ogłasza, organizuje i przeprowadza aukcje biometanu nierzadziej niż raz w roku.
+
+2. Przedmiotem aukcji biometanu jest sprzedaż biometanu spełniającego wymagania określone w art. 83t w maksymalnych ilościach i o maksymalnych wartościach określonych w przepisach wydanych na podstawie ust. 5.
+
+3. Aukcje biometanu przeprowadza się dla biometanu wytworzonego w instalacji odnawialnego źródła energii o łącznej mocy zainstalowanej elektrycznej:
+
+- **1)** mniejszej niż 2 MW,
+- **2)** niemniejszej niż 2 MW – obliczonej z przeliczenia mocy zainstalowanej instalacji odnawialnego źródła energii służącej do wytwarzania biometanu na moc zainstalowaną elektryczną instalacji odnawialnego źródła energii, przyjmując sprawność elektryczną agregatu kogeneracyjnego na poziomie 41 %.
+
+4. Prezes URE przeprowadza aukcje biometanu, uwzględniając podział określony w ust. 3, dla ilości i wartości biometanu, określonych w przepisach wydanych na podstawie ust. 5, oraz biorąc pod uwagę krajowy cel OZE, o którym mowa w art. 127a, i istniejący potencjał w zakresie krajowych zasobów biometanu objęty wydanymi zaświadczeniami, o których mowa w art. 83y ust. 1.
+
+5. Rada Ministrów określi, w drodze rozporządzenia, do dnia 15 grudnia danego roku, maksymalne ilości i wartości biometanu, które mogą zostać sprzedane w drodze aukcji biometanu w kolejnych trzech latach, biorąc pod uwagę:
+
+- **1)** politykę energetyczną państwa oraz dotychczasowy udział biometanu wytworzonego w instalacjach odnawialnego źródła energii zużywanych w elektroenergetyce, w ciepłownictwie oraz w transporcie;
+- **2)** bezpieczeństwo funkcjonowania systemu gazowego i elektroenergetycznego, jak również zobowiązania wynikające z umów międzynarodowych;
+- **3)** potrzebę ochrony środowiska naturalnego, w tym zmniejszenia zanieczyszczenia azotem pochodzenia rolniczego, a także redukcji emisji zanieczyszczeń atmosferycznych, w szczególności metanu;
+- **4)** potrzebę zapewnienia zrównoważonego gospodarowania zasobami wodnymi;
+- **5)** cele gospodarcze i społeczne, w tym udział wykorzystywanych technologii do wytwarzania biometanu z odnawialnych źródeł energii w tworzeniu nowych miejsc pracy.
+
+6. Rada Ministrów może zmienić, do dnia 15 grudnia roku poprzedzającego rok, którego zmiana dotyczy, maksymalną:
+
+- **1)** ilość biometanu określoną zgodnie z ust. 5 wyłącznie przez zwiększenie tej ilości,
+- **2)** wartość biometanu określoną zgodnie z ust. 5 – biorąc pod uwagę wartość cen referencyjnych dla biometanu określonych w przepisach wydanych na podstawie art. 83v ust. 3, na dany rok, lub w związku ze zwiększeniem zgodnie z pkt 1 maksymalnych ilości biometanu określonych na poszczególne lata kalendarzowe.
+
+7. Maksymalna wartość biometanu określona w przepisach wydanych na podstawie ust. 5 nie uwzględnia corocznej waloryzacji cen sprzedaży biometanu, o której mowa w art. 92 ust. 10, średniorocznym wskaźnikiem cen towarów i usług konsumpcyjnych ogółem z poprzedniego roku kalendarzowego.
+
+8. W przypadku gdy ilość i wartość biometanu określona w przepisach wydanych na podstawie ust. 5 nie zostanie sprzedana po ostatniej przeprowadzonej w danym roku aukcji biometanu, zgodnie z kolejnością określoną przez Prezesa URE, w celu jej sprzedaży, Prezes URE może ogłosić, zorganizować i przeprowadzić w danym roku kolejne aukcje biometanu na tę ilość i wartość biometanu.
+
+9. Prezes URE przeprowadza aukcje, o których mowa w ust. 8, uwzględniając podział określony w ust. 3 oraz biorąc pod uwagę krajowy cel OZE, o którym mowa w art. 127a, i istniejący potencjał w zakresie krajowych zasobów biometanu objęty wydanymi zaświadczeniami, o których mowa w art. 83y ust. 1.
+
+**Art. 83v.**
+
+1. Biometan może zostać sprzedany w drodze aukcji biometanu po cenie maksymalnej niewyższej niż określona w przepisach wydanych na podstawie ust. 3, zwanej dalej „ceną referencyjną w aukcji biometanu”.
+
+2. Cenę referencyjną w aukcji biometanu określa się dla biometanu wytworzonego w instalacjach odnawialnego źródła energii, o których mowa w art. 83u ust. 3.
+
+3. Minister właściwy do spraw klimatu określi, w drodze rozporządzenia, cenę referencyjną w aukcji biometanu w złotych za 1 MWh, biorąc pod uwagę:
+
+- **1)** istotne parametry techniczne i ekonomiczne funkcjonowania instalacji odnawialnego źródła energii służącej do wytwarzania biometanu;
+- **2)** nakłady inwestycyjne ponoszone w okresie przygotowania projektu instalacji odnawialnego źródła energii służącej do wytwarzania biometanu i jej budowy wraz z niezbędną infrastrukturą techniczną;
+- **3)** założenia dotyczące technicznych warunków pracy instalacji odnawialnego źródła energii służącej do wytwarzania biometanu, w tym sprawności wytwarzania biometanu, współczynniki zużycia biogazu, biogazu rolniczego, mieszaniny biogazu i biogazu rolniczego lub biometanu na pokrycie potrzeb własnych oraz na pokrycie strat powstających przed wprowadzeniem biometanu do sieci gazowej;
+- **4)** koszty operacyjne oraz dodatkowe nakłady inwestycyjne ponoszone w okresie eksploatacji instalacji odnawialnego źródła energii służącej do wytwarzania biometanu, w którym ta instalacja podlega wsparciu;
+- **5)** przewidywane kształtowanie się cen biomasy, energii elektrycznej lub innych paliw;
+- **6)** koszty kapitału własnego wytwórcy biometanu oraz koszty pozyskania kapitału przez wytwórcę;
+- **7)** wpływ instalacji odnawialnego źródła energii służącej do wytwarzania biometanu na środowisko naturalne, w tym na redukcję emisji zanieczyszczeń atmosferycznych, w szczególności metanu;
+- **8)** cele gospodarcze i społeczne, w tym udział wykorzystywanych technologii do wytwarzania biometanu w tworzeniu nowych miejsc pracy.
+
+**Art. 83w.**
+
+1. W aukcji biometanu mogą wziąć udział również wytwórcy biometanu w instalacjach odnawialnego źródła energii zlokalizowanych poza terytorium Rzeczypospolitej Polskiej i poza obszarem wyłącznej strefy ekonomicznej.
+
+2. Ilość i wartość biometanu wytworzonego w instalacjach odnawialnego źródła energii zlokalizowanych poza terytorium Rzeczypospolitej Polskiej i poza obszarem wyłącznej strefy ekonomicznej, jaka może zostać sprzedana w drodze aukcji biometanu w następnym roku kalendarzowym, wynosi 5 % ilości i wartości biometanu, przeznaczonej do sprzedaży w drodze aukcji biometanu w roku poprzednim, w instalacjach, o których mowa w art. 83t ust. 1.
+
+3. Warunkiem przystąpienia do aukcji biometanu przez wytwórcę biometanu w instalacji odnawialnego źródła energii zlokalizowanej poza terytorium Rzeczypospolitej Polskiej i poza obszarem wyłącznej strefy ekonomicznej jest:
+
+- **1)** zawarcie umowy międzyrządowej między Rzecząpospolitą Polską a państwem, na terytorium którego będzie zlokalizowana ta instalacja, gwarantującej wzajemność korzystania z systemu wsparcia wytwarzania biometanu z odnawialnych źródeł energii;
+- **2)** zapewnienie możliwości fizycznego przesyłu biometanu do sieci przesyłowej gazowej na terytorium Rzeczypospolitej Polskiej z państwa, w którym jest zlokalizowana ta instalacja, w wyniku rezerwacji odpowiednich przepustowości na połączeniach międzysystemowych.
+
+4. Z możliwości, o której mowa w ust. 1, mogą skorzystać wytwórcy, o których mowa w art. 83t ust. 2, spełniający następujące wymagania:
+
+- **1)** biometan wytwarzany w instalacjach odnawialnego źródła energii zlokalizowanych poza terytorium Rzeczypospolitej Polskiej i poza obszarem wyłącznej strefy ekonomicznej będzie spełniać warunki uznania go za biometan wytworzony ze źródeł odnawialnych w rozumieniu dyrektywy Parlamentu Europejskiego i Rady (UE) 2018/2001 z dnia 11 grudnia 2018 r. w sprawie promowania stosowania energii ze źródeł odnawialnych (Dz. Urz. UE L 328 z 21.12.2018, str. 82, z późn. zm. );
+- **2)** wytworzenie biometanu w instalacji odnawialnego źródła energii zlokalizowanej poza terytorium Rzeczypospolitej Polskiej i poza obszarem wyłącznej strefy ekonomicznej zostanie potwierdzone przez uprawniony do tego podmiot, w rozumieniu przepisów państwa – miejsca wytworzenia biometanu, z możliwością weryfikacji danych zawartych w potwierdzeniu przez Prezesa URE;
+- **3)** wytwórca biometanu w instalacji odnawialnego źródła energii zlokalizowanej poza terytorium Rzeczypospolitej Polskiej i poza obszarem wyłącznej strefy ekonomicznej, składający ofertę w aukcji biometanu zgodnie z przepisami ustawy, w przypadku, w którym instalacji odnawialnego źródła energii została udzielona pomoc inwestycyjna w państwie, na terenie którego instalacja ta została zlokalizowana, rozlicza ją na zasadach określonych w art. 83zf;
+- **4)** wytwórca biometanu w instalacji odnawialnego źródła energii zlokalizowanej poza terytorium Rzeczypospolitej Polskiej i poza obszarem wyłącznej strefy ekonomicznej spełnia wymogi oceny formalnej przygotowania do wytwarzania biometanu w danej instalacji, o których mowa w art. 83x ust. 1, i uzyskał od Prezesa URE zaświadczenie o dopuszczeniu do udziału w aukcji biometanu oraz spełnia wymogi stawiane uczestnikowi aukcji, o których mowa w art. 83t ust. 2, art. 83zb i art. 83zf.
+
+5. Umowa, o której mowa w ust. 3 pkt 1, zawiera w szczególności postanowienia dotyczące:
+
+- **1)** zasad uczestnictwa wytwórców biometanu w instalacjach odnawialnego źródła energii zlokalizowanych na terytorium Rzeczypospolitej Polskiej i obszarze wyłącznej strefy ekonomicznej w systemie wsparcia odnawialnych źródeł energii obowiązującym w państwie będącym stroną tej umowy, w tym szczegółowy wykaz dokumentów, jakie wytwórca, którego instalacje są zlokalizowane na terytorium Rzeczypospolitej Polskiej i obszarze wyłącznej strefy ekonomicznej, jest zobowiązany przedłożyć w celu uczestnictwa w systemie wsparcia odnawialnych źródeł energii obowiązującym w państwie będącym stroną tej umowy;
+- **2)** zasad uczestnictwa wytwórców biometanu w instalacjach odnawialnego źródła energii zlokalizowanych poza terytorium Rzeczypospolitej Polskiej i obszarem wyłącznej strefy ekonomicznej w systemie wsparcia określonym w ustawie, w tym szczegółowy wykaz dokumentów, jaki wytwórca biometanu w instalacji odnawialnego źródła energii zlokalizowanej poza terytorium Rzeczypospolitej Polskiej i obszarem wyłącznej strefy ekonomicznej jest zobowiązany przedłożyć Prezesowi URE w celu przeprowadzenia oceny formalnej, o której mowa w art. 83x, przygotowania do wytwarzania biometanu z odnawialnych źródeł energii;
+- **3)** sposobu realizacji obowiązków określonych w art. 83zg oraz zasad przeprowadzania kontroli, o której mowa w art. 84 ust. 1;
+- **4)** zasad zastosowania art. 93.
+
+**Art. 83x.**
+
+1. W celu dopuszczenia do aukcji biometanu wytwórca podlega procedurze oceny formalnej przygotowania do wytwarzania biometanu w danej instalacji odnawialnego źródła energii.
+
+2. Procedurę oceny formalnej przeprowadza Prezes URE na wniosek wytwórcy o wydanie zaświadczenia o dopuszczeniu do udziału w aukcji biometanu.
+
+3. Wniosek o wydanie zaświadczenia o dopuszczeniu do udziału w aukcji biometanu zawiera:
+
+- **1)** imię i nazwisko oraz adres zamieszkania albo nazwę i adres siedziby wytwórcy;
+- **2)** lokalizację i moc zainstalowaną instalacji odnawialnego źródła energii służącej do wytwarzania biometanu przeliczoną na moc zainstalowaną elektryczną instalacji odnawialnego źródła energii, przyjmując sprawność elektryczną agregatu kogeneracyjnego na poziomie 41 %;
+- **3)** podpis wytwórcy lub osoby upoważnionej do jego reprezentowania, z załączeniem oryginału lub uwierzytelnionej kopii dokumentu poświadczającego umocowanie takiej osoby do działania w imieniu wytwórcy;
+- **4)** oświadczenie wytwórcy lub osoby upoważnionej do jego reprezentowania, o następującej treści: „Oświadczam, że:
+- **1)** wytwarzając biometan w instalacji odnawialnego źródła energii, będę stosować się do obowiązków, o których mowa w art. 9 ust. 1a pkt 3 albo art. 25 pkt 3a ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii;
+- **2)** biometan wytworzony w instalacji odnawialnych źródeł energii będzie spełniać kryteria zrównoważonego rozwoju, o których mowa w art. 28ba–28bcb i art. 28bcc ust. 1 ustawy z dnia 25 sierpnia 2006 r. o biokomponentach i biopaliwach ciekłych;
+- **3)** biometan zostanie wytworzony w instalacji odnawialnego źródła energii posiadającej wyodrębniony zespół urządzeń służących wyłącznie do wprowadzania biometanu z tej instalacji do sieci gazowej dystrybucyjnej lub przesyłowej.”.
+
+4. Do wniosku o wydanie zaświadczenia o dopuszczeniu do udziału w aukcji biometanu wytwórca dołącza oryginały lub poświadczone kopie:
+
+- **1)** warunków przyłączenia lub umowy o przyłączenie do sieci gazowej instalacji odnawialnego źródła energii, o której mowa w art. 83t;
+- **2)** prawomocnego pozwolenia na budowę wydanego dla projektowanej instalacji odnawialnego źródła energii służącej do wytwarzania biometanu, jeżeli jest ono wymagane na podstawie przepisów prawa budowlanego;
+- **3)** harmonogramu rzeczowo-finansowego realizacji budowy instalacji odnawialnego źródła energii służącej do wytwarzania biometanu albo oświadczenia o zrealizowaniu inwestycji;
+- **4)** schematu instalacji odnawialnego źródła energii służącej do wytwarzania biometanu ze wskazaniem urządzeń służących do wytwarzania biometanu oraz urządzeń służących do wprowadzania biometanu do sieci gazowej, wchodzących w skład tej instalacji, z oznaczeniem lokalizacji urządzeń pomiarowo-rozliczeniowych oraz miejsca przyłączenia tej instalacji do sieci gazowej, naniesionych na mapę poglądową uwzględniającą numery ewidencyjne działek i obrębów;
+- **5)** dokumentu potwierdzającego moc zainstalowaną instalacji odnawialnego źródła energii służącej do wytwarzania biometanu.
+
+5. Wniosek o wydanie zaświadczenia o dopuszczeniu do udziału w aukcji biometanu składa się niepóźniej niż 14 dni przed dniem rozpoczęcia sesji aukcji biometanu, której dotyczy.
+
+6. Okres ważności dokumentów, o których mowa w ust. 4 pkt 1 i 2, w dniu ich złożenia nie może być krótszy niż 6 miesięcy.
+
+7. Do wytwórcy, którego instalacja odnawialnego źródła energii służąca do wytwarzania biometanu będzie zlokalizowana poza terytorium Rzeczypospolitej Polskiej i poza obszarem wyłącznej strefy ekonomicznej, przepisów ust. 4 i 6 nie stosuje się.
+
+8. Wytwórca biometanu w instalacji odnawialnego źródła energii zlokalizowanej poza terytorium Rzeczypospolitej Polskiej i poza obszarem wyłącznej strefy ekonomicznej, do wniosku o wydanie zaświadczenia o dopuszczeniu do udziału w aukcji biometanu dołącza oryginały lub poświadczone kopie dokumentów wynikających z umowy, o której mowa w art. 83w ust. 3 pkt 1. Dokumenty sporządzone w języku obcym są składane wraz z tłumaczeniem przysięgłym na język polski.
+
+**Art. 83y.**
+
+1. Prezes URE wydaje zaświadczenie o dopuszczeniu do udziału w aukcji biometanu lub odmawia jego wydania, w terminie 30 dni od dnia złożenia kompletnego wniosku o wydanie tego zaświadczenia.
+
+2. Prezes URE odmawia, w drodze postanowienia, wydania zaświadczenia o dopuszczeniu do udziału w aukcji biometanu.
+
+3. Na postanowienie, o którym mowa w ust. 2, przysługuje zażalenie. Zażalenie wnosi się do Sądu Okręgowego w Warszawie – sądu ochrony konkurencji i konsumentów, w terminie 7 dni od dnia doręczenia postanowienia. Postępowanie w sprawie zażalenia na postanowienie Prezesa URE toczy się według przepisów ustawy – Kodeks postępowania cywilnego o postępowaniu w sprawach z zakresu regulacji energetyki.
+
+4. Wniosek o wydanie zaświadczenia o dopuszczeniu do udziału w aukcji biometanu, do którego nie dołączono dokumentów, o których mowa w art. 83x ust. 4 pkt 1 lub 2, lub złożony w terminie krótszym niż określony w art. 83x ust. 5, pozostawia się bez rozpoznania.
+
+5. Termin ważności zaświadczenia o dopuszczeniu do udziału w aukcji biometanu wynosi 12 miesięcy i liczy się od dnia wydania zaświadczenia. Termin nie może być dłuższy niż termin ważności dokumentów, o których mowa w art. 83x ust. 4 pkt 1 i 2.
+
+6. Termin ważności zaświadczenia o dopuszczeniu do udziału w aukcji biometanu dla wytwórcy, o którym mowa w art. 83w ust. 1, nie może być dłuższy niż termin wynikający ze szczegółowych postanowień umowy, o której mowa w art. 83w ust. 3 pkt 1.
+
+**Art. 83z.**
+
+1. Przed ogłoszeniem aukcji biometanu Prezes URE przekazuje ministrowi właściwemu do spraw klimatu projekt harmonogramu przeprowadzenia aukcji biometanu w danym roku kalendarzowym obejmujący planowane terminy przeprowadzenia aukcji biometanu oraz ilości i wartości oferowanego biometanu w poszczególnych aukcjach biometanu.
+
+2. Prezes URE uzgadnia z ministrem właściwym do spraw klimatu harmonogram, o którym mowa w ust. 1, w terminie 14 dni od dnia jego przekazania.
+
+3. W przypadku nieprzedstawienia przez ministra właściwego do spraw klimatu uwag do projektu harmonogramu w terminie, o którym mowa w ust. 2, uznaje się projekt harmonogramu za uzgodniony.
+
+**Art. 83za.**
+
+1. Prezes URE zamieszcza ogłoszenie o aukcji biometanu w Biuletynie Informacji Publicznej URE niepóźniej niż 30 dni przed dniem jej rozpoczęcia.
+
+2. Ogłoszenie o aukcji biometanu zawiera:
+
+- **1)** oznaczenie aukcji biometanu;
+- **2)** termin przeprowadzenia sesji aukcji biometanu;
+- **3)** godziny otwarcia i zamknięcia sesji aukcji biometanu;
+- **4)** wskazanie maksymalnej ilości i wartości biometanu, jaka może zostać sprzedana w danej aukcji biometanu, w tym maksymalnej ilości i wartości biometanu, jaka może zostać sprzedana w danej aukcji biometanu przez wytwórców biometanu w instalacji odnawialnego źródła energii zlokalizowanej poza terytorium Rzeczypospolitej Polskiej i poza obszarem wyłącznej strefy ekonomicznej.
+
+3. W przypadku gdy 14 dni przed terminem, o którym mowa w ust. 2 pkt 2, liczba:
+
+- **1)** wydanych ważnych zaświadczeń o dopuszczeniu do udziału w aukcji biometanu, których termin ważności upływa niewcześniej niż termin, o którym mowa w ust. 2 pkt 2, oraz
+- **2)** wniosków o wydanie zaświadczeń o dopuszczeniu do udziału w aukcji biometanu, których termin rozpatrzenia upływa przed terminem, o którym mowa w ust. 2 pkt 2 – jest mniejsza niż trzy, aukcji biometanu nie przeprowadza się.
+
+4. W aukcji biometanu mogą wziąć udział wytwórcy biometanu, którzy posiadają zaświadczenie o dopuszczeniu do udziału w aukcji biometanu, o którym mowa w art. 83y ust. 1, oraz posiadają ustanowioną gwarancję bankową lub kaucję wniesioną na rachunek bankowy wskazany przez Prezesa URE, przy czym wartość zabezpieczenia wynosi 25 złotych za każdy 1 kW mocy zainstalowanej danej instalacji odnawialnego źródła energii do wytwarzania biometanu.
+
+5. Aukcję biometanu rozstrzyga się, jeżeli zostały złożone niemniej niż trzy ważne oferty spełniające wymagania określone w ustawie.
+
+6. Aukcję biometanu prowadzi się w postaci elektronicznej za pośrednictwem internetowej platformy aukcyjnej, o której mowa w art. 78 ust. 6.
+
+7. Prezes URE ustala regulamin aukcji biometanu.
+
+8. Regulamin aukcji biometanu określa:
+
+- **1)** szczegółowe zasady organizacji aukcji biometanu, w tym składania ofert;
+- **2)** przebieg i sposób rozstrzygnięcia aukcji biometanu;
+- **3)** warunki przetwarzania danych dotyczących uczestników aukcji biometanu;
+- **4)** wymagania techniczne dotyczące dostępu do internetowej platformy aukcyjnej, o której mowa w art. 78 ust. 6;
+- **5)** sposób zapewnienia bezpieczeństwa i prawidłowości przebiegu aukcji biometanu;
+- **6)** warunki zawieszenia dostępu do internetowej platformy aukcyjnej, o której mowa w art. 78 ust. 6.
+
+9. Regulamin aukcji biometanu zatwierdza minister właściwy do spraw klimatu.
+
+10. Regulamin aukcji biometanu ogłasza się w Biuletynie Informacji Publicznej URE.
+
+**Art. 83zb.**
+
+1. Wytwórca będący uczestnikiem aukcji biometanu, od godziny otwarcia do godziny zamknięcia sesji aukcji biometanu, przekazuje ofertę za pomocą formularza zamieszczonego na internetowej platformie aukcyjnej, o której mowa w art. 78 ust. 6.
+
+2. Uczestnik aukcji biometanu w trakcie sesji aukcji składa jedną ofertę dla biometanu, który będzie wytwarzany w danej instalacji.
+
+3. Oferta złożona przez uczestnika aukcji biometanu zawiera w szczególności:
+
+- **1)** nazwę i adres siedziby uczestnika aukcji biometanu;
+- **2)** lokalizację, rodzaj i moc zainstalowaną instalacji odnawialnego źródła energii służącej do wytwarzania biometanu, w której będzie wytwarzany biometan, przeliczoną na moc zainstalowaną elektryczną instalacji odnawialnego źródła energii, przyjmując sprawność elektryczną agregatu kogeneracyjnego na poziomie 41 %;
+- **3)** łączną ilość biometanu planowanego do wprowadzenia do sieci gazowej, określoną w MWh energii zawartej w biometanie, i cenę wyrażoną w złotych z dokładnością do jednego grosza za 1 MWh, za jaką uczestnik aukcji biometanu zobowiązuje się sprzedać tę energię w ramach aukcji biometanu, w okresie wskazanym w ofercie;
+- **4)** wskazanie planowanej daty rozpoczęcia okresu, w którym wytwórca biometanu w przypadku wygrania aukcji biometanu będzie korzystać z aukcyjnego systemu wsparcia, oraz okresu tego wsparcia;
+- **5)** oświadczenie o następującej treści: „Oświadczam, że:
+- **1)** instalacja odnawialnego źródła energii, która będzie służyć do wytwarzania biometanu, będzie spełniać wymagania, o których mowa w art. 83t ust. 3 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii;
+- **2)** wytwarzając biometan w instalacji odnawialnego źródła energii, będę stosować się do obowiązków, o których mowa w art. 9 ust. 1a pkt 3 albo art. 25 pkt 3a ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii;
+- **3)** biometan zostanie wytworzony w instalacji odnawialnego źródła energii posiadającej wyodrębniony zespół urządzeń służących wyłącznie do wprowadzania biometanu z tej instalacji do sieci gazowej dystrybucyjnej lub przesyłowej;
+- **4)** do wytworzenia biometanu w instalacji odnawialnego źródła energii będą wykorzystane biogaz lub biogaz rolniczy, które spełniają kryteria zrównoważonego rozwoju, o których mowa w art. 28ba– 28bcb i art. 28bcc ust. 1 ustawy z dnia 25 sierpnia 2006 r. o biokomponentach i biopaliwach ciekłych.”;
+- **6)** informację wytwórcy biometanu, czy biogaz albo biogaz rolniczy, wykorzystywane do wytworzenia biometanu w instalacji odnawialnego źródła energii, której dotyczy oferta, o której mowa w ust. 1, będą wytwarzane w tej instalacji;
+- **7)** ilość biometanu z odnawialnych źródeł energii wyrażoną w MWh energii zawartej w biometanie, jaką uczestnik aukcji biometanu planuje sprzedać w ramach systemu aukcyjnego w kolejnych następujących po sobie latach kalendarzowych, począwszy od roku, w którym po raz pierwszy nastąpi sprzedaż biometanu wytworzonego w danej instalacji w ramach systemu aukcyjnego, z uwzględnieniem terminu określonego w pkt 9;
+- **8)** miejsce przyłączenia instalacji odnawialnego źródła energii służącej do wytwarzania biometanu do sieci dystrybucyjnej lub sieci przesyłowej gazowej, określone w warunkach przyłączenia albo w umowie o przyłączenie;
+- **9)** zobowiązanie się uczestnika aukcji biometanu do sprzedaży po raz pierwszy w ramach systemu aukcyjnego, w terminie 48 miesięcy od dnia zamknięcia sesji aukcji biometanu, biometanu wytworzonego w instalacji odnawialnego źródła energii służącej do wytwarzania biometanu, która powstanie po dniu zamknięcia sesji aukcji biometanu;
+- **10)** oświadczenie o następującej treści: „Świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny oświadczam, że:
+- **1)** wartość pomocy inwestycyjnej, o której mowa w art. 83zf ust. 1 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii, obliczona zgodnie z art. 83zf ust. 3 i 4 tej ustawy, wynosi … złotych, w tym wartość pomocy, o której mowa w art. 83zf ust. 2, wynosi … złotych, a cena skorygowana obliczona zgodnie z art. 83zf ust. 5 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii wynosi … złotych za 1 MWh;
+- **2)** przedsiębiorstwo nie znajduje się w trudnej sytuacji w rozumieniu art. 2 pkt 18 lit. a–c lub e rozporządzenia Komisji (UE) nr 651/2014 z dnia 17 czerwca 2014 r. uznającego niektóre rodzaje pomocy za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu;
+- **3)** na przedsiębiorstwie nie ciąży obowiązek zwrotu pomocy publicznej wynikający z decyzji Komisji Europejskiej uznającej taką pomoc za niezgodną z prawem oraz z rynkiem wewnętrznym.”; klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń.
+
+4. Oferty opatruje się, pod rygorem nieważności, kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym.
+
+5. Aukcja biometanu odbywa się w jednej sesji aukcji.
+
+6. Oferta każdego uczestnika aukcji biometanu jest niedostępna dla pozostałych uczestników aukcji.
+
+7. Na godzinę przed zamknięciem sesji aukcji biometanu oferty nie podlegają modyfikacji ani wycofaniu.
+
+8. Oferta podlega odrzuceniu, jeżeli cena sprzedaży biometanu, o której mowa w ust. 3 pkt 3, wytworzonego w instalacji odnawialnego źródła energii służącej do wytwarzania biometanu, o której mowa w art. 83t ust. 1, przekracza:
+
+- **1)** cenę referencyjną w aukcji biometanu,
+- **2)** maksymalną cenę, o której mowa w art. 83zc ust. 5 pkt 3 – obowiązujące w dniu ogłoszenia danej aukcji biometanu.
+
+9. Dopuszczalne jest dokonanie jednokrotnej aktualizacji oferty, która wygrała aukcję biometanu, w zakresie:
+
+- **1)** planowanej daty rozpoczęcia okresu korzystania z aukcyjnego systemu wsparcia, o której mowa w ust. 3 pkt 4, z uwzględnieniem ust. 3 pkt 9 i art. 83ze, lub ilości biometanu, o której mowa w ust. 3 pkt 7, z zastrzeżeniem że łączna ilość biometanu, o którym mowa w ust. 3 pkt 3, oraz okres, o którym mowa w ust. 3 pkt 4, określone w ofercie nie mogą ulec zmianie;
+- **2)** mocy zainstalowanej instalacji odnawialnego źródła energii, wskazanej w ofercie zgodnie z ust. 3 pkt 2, z zastrzeżeniem że łączna zaktualizowana moc takiej instalacji nie zmieni pierwotnej kwalifikacji określonej zgodnie z art. 83u ust. 3, właściwej dla tej instalacji w dniu złożenia oferty.
+
+10. Jednokrotna aktualizacja oferty, o której mowa w ust. 9, następuje przez złożenie Prezesowi URE oświadczenia wytwórcy zawierającego informacje, o których mowa w tym przepisie, niepóźniej niż w terminie 30 dni przed dniem złożenia pierwszego wniosku o pokrycie ujemnego salda, o którym mowa w art. 93 ust. 2 pkt 3.
+
+11. W przypadku gdy aktualizacja oferty, o której mowa w ust. 9, nie spełnia warunków określonych w tym przepisie lub została złożona po terminie, o którym mowa w ust. 10, oferta nie podlega aktualizacji.
+
+12. O dokonaniu aktualizacji oferty zgodnie z ust. 9 i 10 Prezes URE informuje wytwórcę oraz operatora rozliczeń energii odnawialnej, o którym mowa w art. 106, w terminie 30 dni od dnia otrzymania oświadczenia wytwórcy.
+
+**Art. 83zc.**
+
+1. Aukcję biometanu wygrywają uczestnicy aukcji:
+
+- **1)** którzy zaoferowali najniższą cenę sprzedaży biometanu oraz
+- **2)** których oferty łącznie nie przekroczyły 100 % wartości lub ilości biometanu określonej w ogłoszeniu o aukcji biometanu i 80 % ilości biometanu objętej wszystkimi ofertami.
+
+2. W przypadku gdy kilku uczestników aukcji biometanu zaoferuje taką samą najniższą cenę sprzedaży biometanu, o sprzedaży biometanu rozstrzyga kolejność złożonych ofert.
+
+3. W przypadku gdy pozostała do sprzedaży ilość lub wartość biometanu jest mniejsza od ilości lub wartości zawartej w ofercie następnego, według kolejności, uczestnika aukcji biometanu, przypadająca na tego uczestnika ilość biometanu nie podlega sprzedaży w tej aukcji.
+
+4. Prezes URE przeprowadza aukcję interwencyjną biometanu, zwaną dalej „aukcją interwencyjną biometanu”.
+
+5. W przypadku konieczności dokonania dodatkowej interwencji na rynku odnawialnych źródeł energii służących do wytwarzania biometanu, minister właściwy do spraw klimatu określi, w drodze rozporządzenia:
+
+- **1)** termin ogłoszenia przez Prezesa URE aukcji interwencyjnej biometanu oraz termin otwarcia i zamknięcia tej aukcji;
+- **2)** łączną ilość i wartość biometanu z odnawialnych źródeł energii, która może zostać sprzedana przez wytwórców w drodze aukcji interwencyjnej biometanu, z uwzględnieniem przepisów wydanych na podstawie art. 83u ust. 5;
+- **3)** maksymalną cenę, za jaką biometan może zostać sprzedany w drodze aukcji interwencyjnej biometanu, z uwzględnieniem art. 83u ust. 3;
+- **4)** okres prawa do pokrycia ujemnego salda, o którym mowa w art. 92 ust. 5a, biometanu wytworzonego w instalacji odnawialnego źródła energii, o której mowa w art. 83t ust. 1, przy czym okres ten nie może być dłuższy niż 20 lat od dnia sprzedaży po raz pierwszy biometanu po dniu zamknięcia sesji aukcji interwencyjnej biometanu.
+
+6. Wydając rozporządzenie, o którym mowa w ust. 5, minister właściwy do spraw klimatu bierze pod uwagę:
+
+- **1)** istotne parametry techniczne i ekonomiczne funkcjonowania instalacji odnawialnego źródła energii służącej do wytwarzania biometanu;
+- **2)** nakłady inwestycyjne ponoszone w okresie przygotowania projektu tej instalacji i jej budowy wraz z niezbędną infrastrukturą techniczną;
+- **3)** założenia dotyczące technicznych warunków pracy instalacji odnawialnego źródła energii służącej do wytwarzania biometanu, w tym sprawności wytwarzania biometanu, współczynniki zużycia biogazu, biogazu rolniczego, mieszaniny biogazu i biogazu rolniczego lub biometanu na pokrycie potrzeb własnych oraz na pokrycie strat powstających przed wprowadzeniem biometanu do sieci gazowej;
+- **4)** koszty operacyjne oraz dodatkowe nakłady inwestycyjne ponoszone w okresie eksploatacji instalacji odnawialnego źródła energii służącej do wytwarzania biometanu, w którym ta instalacja podlega wsparciu;
+- **5)** przewidywane kształtowanie się cen biomasy, energii elektrycznej lub innych paliw;
+- **6)** koszty kapitału własnego wytwórcy biometanu oraz koszty pozyskania kapitału przez wytwórcę;
+- **7)** wpływ instalacji odnawialnego źródła energii służącej do wytwarzania biometanu na środowisko naturalne, w tym na redukcję emisji zanieczyszczeń atmosferycznych, w szczególności metanu;
+- **8)** cele gospodarcze i społeczne, w tym udział wykorzystywanych technologii do wytwarzania biometanu w tworzeniu nowych miejsc pracy;
+- **9)** politykę energetyczną państwa;
+- **10)** dotychczasowy udział paliw gazowych wytworzonych w instalacjach odnawialnego źródła energii zużywanych w elektroenergetyce, w ciepłownictwie oraz w transporcie;
+- **11)** bezpieczeństwo funkcjonowania systemu gazowego i elektroenergetycznego;
+- **12)** zobowiązania wynikające z umów międzynarodowych;
+- **13)** potrzebę zapewnienia zrównoważonego gospodarowania zasobami wodnymi.
+
+7. Aukcję interwencyjną biometanu przeprowadza się z gwarancją pokrycia ujemnego salda, o którym mowa w art. 92 ust. 5a.
+
+8. W aukcji interwencyjnej biometanu mogą wziąć udział wytwórcy, którzy uzyskali zaświadczenie o dopuszczeniu do udziału w aukcji biometanu, o którym mowa w art. 83y ust. 1.
+
+9. Do aukcji interwencyjnej biometanu stosuje się odpowiednio przepisy ust. 1–3, art. 83u ust. 1–3, art. 83za ust. 2–9, art. 83zb, art. 83zd, art. 83zf oraz art. 84–88.
+
+**Art. 83zd.**
+
+1. Prezes URE zamyka sesję aukcji biometanu w terminie określonym w ogłoszeniu o tej aukcji.
+
+2. Prezes URE w terminie 21 dni od dnia zamknięcia aukcji biometanu podaje do publicznej wiadomości na swojej stronie internetowej informacje o:
+
+- **1)** wynikach aukcji biometanu, w tym o:
+    - **a)** uczestnikach aukcji biometanu, których oferty wygrały aukcję,
+    - **b)** minimalnej i maksymalnej cenie w złotych, z dokładnością do jednego grosza za 1 MWh, po jakiej biometan został sprzedany w drodze aukcji biometanu,
+    - **c)** łącznej ilości w MWh i wartości w złotych, z dokładnością do jednego grosza, biometanu sprzedanego w drodze aukcji biometanu, z uwzględnieniem podziału na kolejne następujące po sobie lata kalendarzowe, albo
+
+- **2)** unieważnieniu aukcji biometanu.
+
+3. W przypadku gdy aukcję biometanu wygrają mniej niż trzy oferty, Prezes URE nie podaje do publicznej wiadomości danych, o których mowa w ust. 2 pkt 1 lit. b i c.
+
+4. Prezes URE unieważnia aukcję biometanu, w przypadku gdy:
+
+- **1)** wszystkie oferty zostały odrzucone;
+- **2)** z przyczyn technicznych aukcja biometanu nie może zostać przeprowadzona.
+
+5. Gwarancja bankowa lub kaucja, o których mowa w art. 83za ust. 4, podlegają zwrotowi w terminie:
+
+- **1)** 90 dni od dnia wypełnienia przez wytwórcę zobowiązania, o którym mowa w art. 83zb ust. 3 pkt 9;
+- **2)** 30 dni od dnia rozstrzygnięcia aukcji biometanu – w przypadku wytwórcy, którego oferta nie wygrała aukcji.
+
+6. W przypadku niewypełnienia przez wytwórcę zobowiązania, o którym mowa w art. 83zb ust. 3 pkt 9, kaucja, o której mowa w art. 83za ust. 4, podlega przepadkowi na rzecz Prezesa URE lub Prezes URE realizuje gwarancję bankową, o której mowa w art. 83za ust. 4.
+
+7. Prezes URE niezwłocznie po rozstrzygnięciu aukcji biometanu:
+
+- **1)** informuje o jej wynikach wytwórców, których oferty wygrały aukcję;
+- **2)** przekazuje operatorowi rozliczeń energii odnawialnej, o którym mowa w art. 106, w postaci elektronicznej, informacje zawierające dane wytwórców biometanu z odnawialnych źródeł energii, których oferty wygrały aukcję biometanu, oraz dane dotyczące ilości i ceny skorygowanej biometanu, podanej w oświadczeniu, o którym mowa w art. 83zb ust. 3 pkt 10, z uwzględnieniem podziału na kolejne następujące po sobie lata kalendarzowe, w celu prowadzenia przez tego operatora rozliczeń wynikających z wygrania aukcji.
+
+8. Prezes URE przekazuje ministrowi właściwemu do spraw klimatu informację, w postaci elektronicznej, o wyniku aukcji biometanu albo o jej unieważnieniu, w terminie 5 dni roboczych od dnia rozstrzygnięcia sesji aukcji.
+
+9. Informacja, o której mowa w ust. 8, zawiera:
+
+- **1)** wykaz ofert, które wygrały aukcję biometanu, w tym:
+    - **a)** wykaz wytwórców, których oferty wygrały aukcję biometanu, zawierający dane, o których mowa w art. 83zb ust. 3 pkt 1–4 i 7,
+    - **b)** informację o: – cenie w złotych z dokładnością do jednego grosza za 1 MWh, po której biometan został sprzedany w drodze aukcji biometanu przez poszczególnych wytwórców, oraz cenie skorygowanej podanej w oświadczeniu, o którym mowa w art. 83zb ust. 3 pkt 10, w złotych z dokładnością do jednego grosza za 1 MWh, – ilości w MWh i wartości w złotych, z dokładnością do jednego grosza, biometanu sprzedanego w drodze aukcji biometanu wytworzonego przez poszczególnych wytwórców biometanu, z uwzględnieniem podziału na kolejne następujące po sobie lata kalendarzowe, albo
+
+- **2)** wskazanie przyczyn unieważnienia aukcji biometanu.
+
+10. W przypadku gdy biogaz albo biogaz rolniczy, wykorzystywane do wytwarzania biometanu w instalacji odnawialnego źródła energii objętej ofertą, o której mowa w art. 83zb ust. 1, nie będą wytwarzane w tej instalacji, wytwórca, o którym mowa w art. 83t ust. 2, którego oferta wygrała aukcję biometanu, w terminie 30 dni od dnia otrzymania informacji o wygraniu aukcji, o której mowa w ust. 7 pkt 1, przekazuje Prezesowi URE:
+
+- **1)** następujące informacje o instalacji odnawialnego źródła energii służącej do wytworzenia biogazu albo biogazu rolniczego, wykorzystywanych przez wytwórcę do wytworzenia biometanu:
+    - **a)** imię, nazwisko oraz adres zamieszkania albo nazwę i adres siedziby wytwórcy biogazu albo biogazu rolniczego w tej instalacji odnawialnego źródła energii,
+    - **b)** lokalizację tej instalacji odnawialnego źródła energii oraz jej unikalny numer identyfikacyjny generowany przez internetową platformę aukcyjną, o której mowa w art. 78 ust. 6, lub numer koncesji albo numer wpisu do rejestru wytwórców energii w małej instalacji, albo rejestru wytwórców biogazu, albo rejestru wytwórców biogazu rolniczego, o ile zostały nadane,
+    - **c)** w przypadku gdy na realizację inwestycji w zakresie tej instalacji odnawialnego źródła energii została udzielona pomoc publiczna – wartość udzielonej pomocy, datę jej udzielenia oraz nazwę podmiotu udzielającego;
+
+- **2)** oświadczenie wytwórcy wykorzystywanego biogazu albo biogazu rolniczego, złożone pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń, o następującej treści: „Świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny oświadczam, że wartość pomocy inwestycyjnej udzielonej na realizację inwestycji w zakresie instalacji odnawialnego źródła energii służącej do wytworzenia biogazu albo biogazu rolniczego wynosi … złotych.”; klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń.
+
+11. W przypadku gdy zmiana danych zawartych w informacji, o której mowa w art. 83zb ust. 3 pkt 6, polega na wskazaniu, że biogaz albo biogaz rolniczy, wykorzystywane do wytwarzania biometanu nie będą wytwarzane w instalacji, która wygrała aukcję, wytwórca przekazuje Prezesowi URE, w terminie 30 dni od dnia tej zmiany, informacje i oświadczenie, o których mowa w ust. 10.
+
+12. W przypadku wytwórców, których oferty wygrały aukcje biometanu, koniec terminu na dostarczenie po raz pierwszy do sieci gazowej biometanu, o którym mowa w art. 7 ust. 2a pkt 3 ustawy – Prawo energetyczne, w odniesieniu do mocy instalacji objętej wygraną ofertą aukcyjną nie może przypadać przed upływem terminu na sprzedaż po raz pierwszy biometanu określonego w art. 83zb ust. 3 pkt 9.
+
+13. Umowy o przyłączenie do sieci instalacji odnawialnego źródła energii, na podstawie których termin określony w art. 7 ust. 2a pkt 3 ustawy – Prawo energetyczne upływa przed końcem odpowiedniego terminu określonego w art. 83zb ust. 3 pkt 9, wymagają dostosowania w terminie 30 dni od dnia poinformowania właściwego przedsiębiorstwa energetycznego przez wytwórcę o wygraniu aukcji biometanu.
+
+14. W przypadku gdy umowa o przyłączenie do sieci instalacji odnawialnego źródła energii służącej do wytwarzania biometanu wymaga dostosowania, o którym mowa w ust. 13, przedsiębiorstwo energetyczne na wniosek wytwórcy aktualizuje harmonogram przyłączenia, o którym mowa w art. 7 ust. 2 ustawy – Prawo energetyczne, przez jego wydłużenie o okres nieprzekraczający 24 miesięcy od terminu przyłączenia określonego w umowie o przyłączenie.
+
+15. W przypadku odmowy przez przedsiębiorstwo energetyczne dostosowania umowy o przyłączenie do sieci instalacji odnawialnego źródła energii, o którym mowa w ust. 13, lub aktualizacji harmonogramu przyłączenia zgodnie z ust. 14, stosuje się przepisy art. 8 ustawy – Prawo energetyczne, z zastrzeżeniem że Prezes URE wydaje rozstrzygnięcie w terminie 90 dni od dnia wpływu wniosku o rozstrzygnięcie sporu.
+
+**Art. 83ze.** Okres, w którym przysługuje wytwórcom, którzy wygrali aukcję biometanu, prawo do pokrycia ujemnego salda, zgodnie z art. 92 ust. 5a pkt 2, w odniesieniu do biometanu wytworzonego w instalacjach odnawialnego źródła energii, liczy się od dnia sprzedaży po raz pierwszy po dniu zamknięcia sesji aukcji biometanu objętego wsparciem biometanu i trwa przez okres kolejnych 20 lat, niedłużej niż do dnia 31 grudnia 2054 r.
+
+**Art. 83zf.**
+
+1. Pomoc inwestycyjna przeznaczona na realizację inwestycji w zakresie instalacji odnawialnego źródła energii, o której mowa w art. 83t ust. 1, pomniejsza cenę wynikającą z oferty, o której mowa w art. 83zb ust. 3 pkt 3, złożonej przez wytwórcę, którego oferta wygrała aukcję biometanu.
+
+2. Do pomocy inwestycyjnej, o której mowa w ust. 1, zalicza się również pomoc inwestycyjną przeznaczoną na realizację inwestycji w zakresie obiektów budowlanych i urządzeń, stanowiących całość techniczno-użytkową służącą do wytwarzania biogazu albo biogazu rolniczego, na potrzeby wytwarzania biometanu w instalacji odnawialnego źródła energii, o której mowa w art. 83t ust. 1, niezależnie od tego, kto otrzymał tę pomoc.
+
+3. Wartość pomocy inwestycyjnej, o której mowa w ust. 1, jest wyrażana w kwocie pieniężnej, po przeliczeniu jej w sposób pozwalający na ustalenie kwoty, jaką otrzymałby beneficjent pomocy, gdyby została ona udzielona w formie dotacji, zgodnie z przepisami wydanymi na podstawie art. 11 ust. 2 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej.
+
+4. Wartość pomocy inwestycyjnej, o której mowa w ust. 1, oblicza się na dzień złożenia oświadczenia, o którym mowa w art. 83zb ust. 3 pkt 10, według następującego wzoru: PI = ∑(PI ∗∏(1+r ) ) gdzie poszczególne symbole oznaczają: PI – sumę zwaloryzowanej wartości pomocy inwestycyjnej, o której mowa w ust. 1, wyrażoną w złotych, PI – wartość pomocy inwestycyjnej, o której mowa w ust. 1, udzielonej w roku „i”, wyrażoną w złotych, j – rok kalendarzowy, w którym wytwórca złożył oświadczenie, o którym mowa w art. 83zb ust. 3 pkt 10, i – kolejne lata kalendarzowe liczone od roku kalendarzowego „u” do roku kalendarzowego „j”, u – rok kalendarzowy, w którym po raz pierwszy udzielono pomocy inwestycyjnej przeznaczonej na realizację inwestycji w zakresie danej instalacji odnawialnego źródła energii, o której mowa w art. 83t ust. 1, oznaczonej symbolem PI , r – stopę referencyjną wyrażoną w ułamku dziesiętnym, będącą spadkiem lub wzrostem średniorocznego wskaźnika cen towarów i usług konsumpcyjnych ogółem w roku „i” określonego w komunikacie Prezesa GUS, ogłoszonym w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, przy czym wartość r dla roku kalendarzowego „j” wynosi 0, a w przypadku gdy do dnia złożenia oświadczenia, o którym mowa w art. 83zb ust. 3 pkt 10, stopa referencyjna w roku „i” nie została opublikowana, należy przyjąć spadek lub wzrost wskaźnika cen towarów i usług konsumpcyjnych z listopada roku „i”, w ujęciu rok do roku.
+
+5. Wytwórcy, o których mowa w art. 83t ust. 2, dokonują obliczenia ceny skorygowanej stanowiącej podstawę wypłaty ujemnego salda, o którym mowa w art. 93 ust. 2 pkt 3, według następującego wzoru: PI C = C − I gdzie poszczególne symbole oznaczają: C – cenę skorygowaną biometanu, wyrażoną w zł/MWh; w przypadku nieudzielenia pomocy inwestycyjnej, o której mowa w ust. 1, wartość C jest równa wartości C , C – cenę, o której mowa w art. 83zb ust. 3 pkt 3, wynikającą z oferty, wyrażoną w zł/MWh, PI – sumę zwaloryzowanej wartości pomocy inwestycyjnej, o której mowa w ust. 1, wyrażoną w złotych, obliczoną zgodnie z ust. 4, I – ilość biometanu, o której mowa w art. 83zb ust. 3 pkt 3, wyrażoną w MWh, wynikającą z oferty.
+
+6. Do oświadczenia, o którym mowa w art. 83zb ust. 3 pkt 10, wytwórca, o którym mowa w art. 83t ust. 2, dołącza informacje o wielkości udzielonej pomocy publicznej obliczonej zgodnie z ust. 3 i 4 oraz cenie skorygowanej obliczonej zgodnie z ust. 5.
+
+7. W przypadku gdy po dniu złożenia oświadczenia, o którym mowa w art. 83zb ust. 3 pkt 10, zostanie udzielona pomoc inwestycyjna, o której mowa w ust. 1, lub wzrośnie wartość tej pomocy, wytwórca, o którym mowa w art. 83t ust. 2, jest obowiązany do przekazania Prezesowi URE, najpóźniej w dziesiątym dniu miesiąca następującego po miesiącu, w którym nastąpiło udzielenie takiej pomocy, oświadczenia zawierającego jej wartość przeliczoną zgodnie z ust. 3, datę jej udzielenia, wskazanie podmiotu udzielającego pomocy oraz cenę skorygowaną obliczoną zgodnie z ust. 8.
+
+8. Cenę skorygowaną, o której mowa w ust. 7, oblicza się według następującego wzoru: PI C = C − I gdzie poszczególne symbole oznaczają: C – nową cenę skorygowaną biometanu, wyrażoną w zł/MWh, która staje się ceną skorygowaną (C ) obowiązującą od miesiąca następującego po miesiącu złożenia oświadczenia, o którym mowa w ust. 7, lub od miesiąca następującego po miesiącu, w którym wytwórca był obowiązany do złożenia tego oświadczenia, stanowiącą podstawę wypłaty ujemnego salda zgodnie z art. 93 ust. 2 pkt 3, C – cenę skorygowaną biometanu, wyrażoną w zł/MWh, z uwzględnieniem art. 92 ust. 10, obowiązującą do końca miesiąca, w którym złożono oświadczenie, o którym mowa w ust. 7, lub do końca miesiąca, w którym wytwórca był obowiązany do złożenia tego oświadczenia, stanowiącą podstawę wypłaty ujemnego salda zgodnie z art. 93 ust. 2 pkt 3, PI – wartość udzielonej pomocy inwestycyjnej, o której mowa w ust. 1, lub wzrost jej wartości, wyrażone w złotych, udzielonej po dniu złożenia oświadczenia, o którym mowa w art. 83zb ust. 3 pkt 10, przeliczone zgodnie z ust. 3, I – ilość biometanu, wyrażoną w MWh, o której mowa w art. 83zb ust. 3 pkt 3, pomniejszoną o ilość biometanu sprzedanego w ramach aukcji biometanu do końca miesiąca poprzedzającego miesiąc, w którym udzielono pomocy PI, stanowiącą podstawę wypłaty ujemnego salda zgodnie z art. 93 ust. 2 pkt 3.
+
+9. O wysokości ceny skorygowanej, o której mowa w ust. 7, wytwórca, o którym mowa w art. 83t ust. 2, powiadamia operatora rozliczeń energii odnawialnej, o którym mowa w art. 106, w terminie, o którym mowa w ust. 7.
+
+10. Wytwórca, o którym mowa w art. 83t ust. 2, którego oferta wygrała aukcję biometanu, jest obowiązany do przekazywania Prezesowi URE, w całym okresie wsparcia, w terminie 30 dni od zakończenia roku kalendarzowego, oświadczenia o nieudzieleniu pomocy inwestycyjnej, o której mowa w ust. 1, w poprzednim roku kalendarzowym, albo oświadczenia o wartości tej pomocy przeliczonej zgodnie z ust. 3, zawierającego datę jej udzielenia oraz wskazanie podmiotu udzielającego pomocy.
+
+11. Zmiana wartości udzielonej pomocy inwestycyjnej, o której mowa w ust. 1, która została uwzględniona przy obliczaniu ceny skorygowanej, o której mowa w ust. 5, 7 i 12, polegająca na obniżeniu wartości tej pomocy, nie powoduje zmiany wartości tej ceny.
+
+12. W przypadku gdy po dniu złożenia oferty, która wygrała aukcję biometanu, informacje lub oświadczenie, o których mowa w art. 83zd ust. 10, stały się nieaktualne, albo zostały złożone zgodnie z art. 83zd ust. 11, wytwórca, o którym mowa w art. 83t ust. 2, najpóźniej w dziesiątym dniu miesiąca następującego po upływie miesiąca, w którym nastąpiła zmiana powodująca konieczność zaktualizowania tych informacji lub tego oświadczenia, albo złożenia tych informacji lub tego oświadczenia zgodnie z art. 83zd ust. 11, przekazuje nowe informacje lub nowe oświadczenie, o których mowa w art. 83zd ust. 11, albo zaktualizowane informacje lub oświadczenie, o których mowa w art. 83zd ust. 10, oraz oświadczenie wytwórcy zawierające wartość pomocy inwestycyjnej, o której mowa w ust. 1, przeliczoną zgodnie z ust. 3, datę jej udzielenia, wskazanie podmiotu udzielającego pomocy inwestycyjnej oraz cenę skorygowaną obliczoną według następującego wzoru: PI C = C − I gdzie poszczególne symbole oznaczają: C – cenę skorygowaną biometanu, wyrażoną w zł/MWh, z uwzględnieniem art. 92 ust. 10, obowiązującą od miesiąca następującego po miesiącu złożenia nowych informacji lub nowego oświadczenia, o których mowa w art. 83zd ust. 11, albo zaktualizowanych informacji lub zaktualizowanego oświadczenia, o których mowa w art. 83zd ust. 10, lub od miesiąca następującego po miesiącu, w którym wytwórca był obowiązany do złożenia tego oświadczenia, stanowiącą podstawę wypłaty ujemnego salda zgodnie z art. 93 ust. 2 pkt 3, C – cenę, o której mowa w art. 83zb ust. 3 pkt 3, wynikającą z oferty, wyrażoną w zł/MWh, I – ilość biometanu, o której mowa w art. 83zb ust. 3 pkt 3, wyrażoną w MWh, wynikającą z oferty, PI – sumę wartości pomocy inwestycyjnej, o której mowa w ust. 1, wyrażoną w złotych, obliczoną na dzień złożenia oferty według następującego wzoru: PI = ∑[PI ∗∏( 1+r )]+∑[PI ∗∏ ] (1+r ) gdzie poszczególne symbole oznaczają: j – rok kalendarzowy, w którym wytwórca złożył ofertę, i – kolejne lata kalendarzowe liczone od roku kalendarzowego „u” do roku kalendarzowego „j”, u – rok kalendarzowy, w którym po raz pierwszy udzielono pomocy inwestycyjnej, o której mowa w ust. 1, oznaczonej symbolem PI , PI – wartość w roku „i” pomocy inwestycyjnej, o której mowa w ust. 1, udzielonej do dnia złożenia oferty, wyrażoną w złotych, udzieloną w danym roku „i”, m – kolejne lata między rokiem otrzymania danej pomocy „i” a rokiem „j”, r – stopę referencyjną wyrażoną w ułamku dziesiętnym, będącą spadkiem lub wzrostem średniorocznego wskaźnika cen towarów i usług konsumpcyjnych ogółem w roku „m” określonego w komunikacie Prezesa GUS, ogłoszonym w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, przy czym wartość r dla roku kalendarzowego „j” wynosi 0, s – rok kalendarzowy, w którym została udzielona ostatnia uwzględniona pomoc inwestycyjna, o której mowa w ust. 1, k – kolejne lata kalendarzowe liczone od roku kalendarzowego „j” do roku kalendarzowego „s”, PI – wartość w roku „k” pomocy inwestycyjnej, o której mowa w ust. 1, udzielonej po dniu złożenia oferty, wyrażoną w złotych, udzieloną w danym roku „k”, n – kolejne lata między rokiem „j” a rokiem otrzymania danej pomocy „k”, r – stopę referencyjną wyrażoną w ułamku dziesiętnym, będącą spadkiem lub wzrostem średniorocznego wskaźnika cen towarów i usług konsumpcyjnych ogółem w roku „n” określonego w komunikacie Prezesa GUS, ogłoszonym w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, przy czym wartość r dla roku kalendarzowego „j” wynosi 0, a w przypadku gdy w dniu złożenia lub upływu terminu złożenia, zgodnie z ust. 10, oświadczenia wytwórcy, w zakresie pomocy inwestycyjnej, o której mowa w ust. 1, stopa referencyjna w roku „n” nie została opublikowana, należy przyjąć spadek lub wzrost wskaźnika cen towarów i usług konsumpcyjnych z listopada roku „n−1”, w ujęciu rok do roku.
+
+13. W przypadku gdy po dniu złożenia, zgodnie z ust. 12, oświadczenia wytwórcy, w zakresie pomocy inwestycyjnej, o której mowa w ust. 1, zostanie udzielona nowa pomoc inwestycyjna, o której mowa w ust. 1, lub wzrośnie wartość pomocy wskazanej w oświadczeniu, stosuje się przepis ust. 7.
+
+**Art. 83zg.**
+
+1. Wytwórca, o którym mowa w art. 83t ust. 2, którego oferta wygrała aukcję biometanu, przekazuje Prezesowi URE oraz operatorowi rozliczeń energii odnawialnej, o którym mowa w art. 106, informację o dniu wytworzenia oraz wprowadzenia biometanu z odnawialnych źródeł energii do sieci gazowej, potwierdzoną przez operatora sieci przesyłowej gazowej lub operatora sieci dystrybucyjnej gazowej i jego sprzedaży w ramach aukcji biometanu – w terminie 30 dni od dnia tej sprzedaży po raz pierwszy w ramach wygranej oferty aukcyjnej.
+
+2. Rozliczenie obowiązku sprzedaży biometanu w ramach aukcji biometanu przez wytwórcę, który wygrał aukcję biometanu, w ilości określonej przez niego w ofercie, następuje po zakończeniu okresu każdych pełnych trzech lat kalendarzowych, w którym przysługiwało wsparcie, oraz po zakończeniu okresu wsparcia w oparciu o ilość biometanu sprzedanego w ramach systemu aukcyjnego określoną w sprawozdaniach miesięcznych składanych zgodnie z art. 93 ust. 2 pkt 3.
+
+3. Dokonując weryfikacji obowiązku sprzedaży biometanu, o którym mowa w ust. 2, uwzględnia się na korzyść wytwórcy sytuacje, w których instalacja odnawialnego źródła energii pozostawała w gotowości do wytwarzania biometanu, jednak nastąpiło ograniczenie wytworzenia biometanu albo nie doszło do jego wytworzenia lub nie doszło do jego sprzedaży w ramach aukcji biometanu w następstwie:
+
+- **1)** okoliczności, o których mowa w ust. 6;
+- **2)** remontu lub naprawy urządzeń wchodzących w skład instalacji odnawialnego źródła energii, niezwiązanych z pracami konserwacyjnymi wynikającymi z dokumentów technicznych tych urządzeń, których wytwórca, zachowując należytą staranność, nie był w stanie przewidzieć;
+- **3)** zmiany ilości i jakości wytwarzanego biogazu lub biogazu rolniczego, wykorzystywanych do wytwarzania biometanu, która została spowodowana zaburzeniem procesów biologicznych spowodowanych czynnikami niezależnymi od wytwórcy, których wytwórca, zachowując należytą staranność, nie był w stanie przewidzieć;
+- **4)** sprzedaży biometanu na potrzeby realizacji obowiązku, o którym mowa w art. 23 ust. 1 ustawy o biokomponentach i biopaliwach ciekłych;
+- **5)** braku chłonności sieci gazowej potwierdzonej przez operatora systemu dystrybucyjnego gazowego lub operatora systemu przesyłowego gazowego.
+
+4. Instalacja odnawialnego źródła energii, o której mowa w art. 83t ust. 1, dla której nie zostało spełnione zobowiązanie, o którym mowa w art. 83zb ust. 3 pkt 9, może ponownie zostać objęta ofertą w aukcji biometanu po upływie 3 lat od dnia, w którym zobowiązanie stało się wymagalne.
+
+5. Na potrzeby ustalenia rzeczywistego rozliczenia obowiązku wytworzenia biometanu przez wytwórcę, który wygrał aukcję biometanu, przyjmuje się:
+
+- **1)** parametry jakościowe,
+- **2)** wymagania dotyczące pomiarów, w tym miejsca dokonywania pomiaru i rejestracji ilości – biometanu wprowadzonego do sieci gazowej, określone w przepisach wydanych na podstawie art. 9 ust. 1 i 2 ustawy – Prawo energetyczne.
+
+6. Zobowiązanie, o którym mowa w art. 83zb ust. 3 pkt 9, uznaje się za spełnione, w przypadku gdy wytwórca, w terminie realizacji tego zobowiązania, został wpisany do rejestru wytwórców biogazu albo rejestru wytwórców biogazu rolniczego i przekazał odpowiednio Prezesowi URE albo Dyrektorowi Generalnemu KOWR oraz operatorowi rozliczeń energii odnawialnej, o którym mowa w art. 106, informację o dniu wytworzenia i wprowadzenia biometanu do sieci gazowej, potwierdzoną przez operatora sieci przesyłowej gazowej lub operatora sieci dystrybucyjnej gazowej, a instalacja odnawialnego źródła energii tego wytwórcy pozostawała w gotowości do wytwarzania biometanu, jednak w wymaganym terminie nie doszło do sprzedaży po raz pierwszy biometanu w następstwie:
+
+- **1)** obowiązywania regulacji prawa powszechnie obowiązującego;
+- **2)** konieczności zapewnienia bezpieczeństwa pracy sieci gazowej;
+- **3)** wystąpienia awarii w systemie gazowym, w tym awarii przyłącza lub sieci gazowej;
+- **4)** działania siły wyższej, rozumianej jako zdarzenie lub seria zdarzeń, niezależnych od wytwórcy, których nie mógł on uniknąć lub przezwyciężyć, do których zalicza się:
+    - **a)** klęski żywiołowe, w tym katastrofę naturalną w rozumieniu ustawy z dnia 18 kwietnia 2002 r. o stanie klęski żywiołowej,
+    - **b)** wojnę, działania wojenne, akty terroryzmu, zamieszki;
+
+- **5)** wystąpienia awarii technicznej instalacji odnawialnego źródła energii, rozumianej jako gwałtowne, nieprzewidziane i niezależne od wytwórcy uszkodzenie lub zniszczenie tej instalacji lub zniszczenie obiektów budowlanych lub urządzeń warunkujących pracę tej instalacji.
 
 #### Rozdział 4b Kontrole, bilansowanie handlowe i opłata OZE
 
 **Art. 84.**
 
-1. Prezes URE ma prawo do przeprowadzenia kontroli zgodności ze stanem faktycznym przekazanych informacji i złożonych oświadczeń, o których mowa w art. 39 ust. 7 i 9, art. 39a ust. 7 i 9, art. 70b ust. 3 pkt 6, ust. 4 pkt 3, ust. 10e i ust. 11b z wyłączeniem opinii Polskiego Centrum Akredytacji, art. 70h ust. 3 pkt 6, art. 71 ust. 3, art. 72a ust. 2, art. 75 ust. 1e i ust. 4 pkt 4, art. 79 ust. 3 pkt 2, 3, 5–7 i 9, art. 83 ust. 1 pkt 4 z wyłączeniem opinii Polskiego Centrum Akredytacji i ust. 7, art. 83h ust. 3 pkt 6 i 7, art. 83m ust. 3 pkt 6 i art. 83q ust. 6 i 8, a także prawidłowości ceny skorygowanej, o której mowa w art. 39 ust. 5 i 7, art. 39a ust. 5 i 7 oraz art. 83q ust. 4 i 6.
+1. Prezes URE ma prawo do przeprowadzenia kontroli zgodności ze stanem faktycznym przekazanych informacji i złożonych oświadczeń, o których mowa w art. 39 ust. 7 i 9, art. 39a ust. 7 i 9, art. 70b ust. 3 pkt 6, ust. 4 pkt 3, ust. 10e i ust. 11b z wyłączeniem opinii Polskiego Centrum Akredytacji, art. 70h ust. 3 pkt 6, art. 71 ust. 3, art. 72a ust. 2, art. 75 ust. 1e i ust. 4 pkt 4, art. 79 ust. 3 pkt 2, 3, 5–7 i 9, art. 83 ust. 1 pkt 4 z wyłączeniem opinii Polskiego Centrum Akredytacji, ust. 1 pkt 5 i ust. 7, art. 83h ust. 3 pkt 6 i 7, art. 83m ust. 3 pkt 6, art. 83q ust. 6 i 8, art. 83zb ust. 3 pkt 2, 3, 5, 7, 8 i 10, art. 83zd ust. 10 i art. 83zf ust. 7, 10 i 12, a także prawidłowości ceny skorygowanej, o której mowa w art. 39 ust. 5 i 7, art. 39a ust. 5 i 7, art. 83q ust. 4 i 6 oraz art. 83zf ust. 5, 7 i 12.
 
 2. Kontrola oświadczeń składanych na podstawie art. 72a ust. 2 może zostać przeprowadzona nie później niż 30 dni przed dniem rozpoczęcia sesji aukcji.
 
@@ -3570,20 +4108,17 @@ source: pdf
 **Art. 86.** Osoby upoważnione do przeprowadzenia kontroli są uprawnione do:
 
 - **1)** wstępu na teren nieruchomości, obiektów, lokali lub ich części, należących do wytwórcy:
-    - **a)** energii elektrycznej wytwarzanej w instalacji odnawialnego źródła energii, który uzyskał zaświadczenie, o którym mowa w art. 70b ust. 8 albo art. 70h ust. 5, albo wygrał aukcję, o której mowa w art. 72 ust. 1, albo aukcję na wsparcie operacyjne,
-    - **b)** biometanu, o którym mowa w art. 83l ust. 1;
+    - **a)** energii elektrycznej wytwarzanej w instalacji odnawialnego źródła energii, który uzyskał zaświadczenie, o którym mowa w art. 70b ust. 8 albo art. 70h ust. 5, albo wygrał aukcję, o której mowa w art. 72 ust. 1, albo aukcję na wsparcie operacyjne, [b) biometanu, o którym mowa w art. 83l ust. 1;] <b) biometanu, który uzyskał zaświadczenie, o którym mowa w art. 83m ust. 8, albo wygrał aukcję biometanu;>
 
 - **2)** żądania ustnych lub pisemnych wyjaśnień, okazania dokumentów lub danych zawartych na innych nośnikach informacji, mających związek z przedmiotem kontroli, oraz udostępnienia ich.
 
-**Art. 87.**
-
-- **16)** Z przeprowadzonej kontroli sporządza się protokół zawierający ocenę zgodności ze stanem faktycznym przekazanych informacji i złożonych oświadczeń, o których mowa w art. 39 ust. 7 i 9, art. 39a ust. 7 i 9, art. 70b ust. 3 pkt 6, ust. 4 pkt 3, ust. 10e i ust. 11b, art. 70h ust. 3 pkt 6, art. 71 ust. 3, art. 72a ust. 2, art. 75 ust. 1e i ust. 4 pkt 4, art. 79 ust. 3 pkt 2, 3, 5–7 i 9, art. 83 ust. 1 pkt 4 i ust. 7, art. 83h ust. 3 pkt 6 i 7, art. 83m ust. 3 pkt 6 i art. 83q ust. 6 i 8, a także prawidłowości ceny skorygowanej, o której mowa w art. 39 ust. 5 i 7, art. 39a ust. 5 i 7 oraz art. 83q ust. 4 i 6. Termin do złożenia zastrzeżeń nie może być krótszy niż 7 dni od dnia doręczenia protokołu.
+**Art. 87.** Z przeprowadzonej kontroli sporządza się protokół zawierający ocenę zgodności ze stanem faktycznym przekazanych informacji i złożonych oświadczeń, o których mowa w art. 39 ust. 7 i 9, art. 39a ust. 7 i 9, art. 70b ust. 3 pkt 6, ust. 4 pkt 3, ust. 10e i ust. 11b, art. 70h ust. 3 pkt 6, art. 71 ust. 3, art. 72a ust. 2, art. 75 ust. 1e i ust. 4 pkt 4, art. 79 ust. 3 pkt 2, 3, 5–7 i 9, art. 83 ust. 1 pkt 4 i 5 i ust. 7, art. 83h ust. 3 pkt 6 i 7, art. 83m ust. 3 pkt 6, art. 83q ust. 6 i 8, art. 83zb ust. 3 pkt 2, 3, 5, 7, 8 i 10, art. 83zd ust. 10 i art. 83zf ust. 7, 10 i 12, a także prawidłowości ceny skorygowanej, o której mowa w art. 39 ust. 5 i 7, art. 39a ust. 5 i 7, art. 83q ust. 4 i 6 oraz art. 83zf ust. 5, 7 i 12. Termin do złożenia zastrzeżeń nie może być krótszy niż 7 dni od dnia doręczenia protokołu.
 
 **Art. 88.**
 
-1. W przypadku stwierdzenia w wyniku kontroli niezgodności ze stanem faktycznym przekazanych informacji i złożonych oświadczeń, o których mowa w art. 39 ust. 7 i 9, art. 39a ust. 7 i 9, art. 70b ust. 3 pkt 6, ust. 4 pkt 3, ust. 10e i ust. 11b, art. 70h ust. 3 pkt 6, art. 71 ust. 3, art. 72a ust. 2, art. 75 ust. 1e i ust. 4 pkt 4, art. 79 ust. 3 pkt 2, 3, 5–7 i 9, art. 83 ust. 1 pkt 4 i ust. 7, art. 83h ust. 3 pkt 6 i 7, art. 83m ust. 3 pkt 6 i art. 83q ust. 6 i 8, Prezes URE, w terminie 30 dni od dnia zakończenia kontroli, wydaje odpowiednio postanowienie o braku możliwości zakwalifikowania kwestionowanej ilości energii elektrycznej lub biometanu jako wytworzonych z odnawialnych źródeł energii w instalacji odnawialnego źródła energii lub decyzję o obowiązku zwrotu operatorowi rozliczeń energii odnawialnej, o którym mowa w art. 106, uzyskanej pomocy, określając kwotę wsparcia wraz z odsetkami, która podlega zwrotowi do tego operatora w terminie miesiąca od dnia otrzymania decyzji.
+1. W przypadku stwierdzenia w wyniku kontroli niezgodności ze stanem faktycznym przekazanych informacji i złożonych oświadczeń, o których mowa w art. 39 ust. 7 i 9, art. 39a ust. 7 i 9, art. 70b ust. 3 pkt 6, ust. 4 pkt 3, ust. 10e i ust. 11b, art. 70h ust. 3 pkt 6, art. 71 ust. 3, art. 72a ust. 2, art. 75 ust. 1e i ust. 4 pkt 4, art. 79 ust. 3 pkt 2, 3, 5–7 i 9, art. 83 ust. 1 pkt 4 i 5 i ust. 7, art. 83h ust. 3 pkt 6 i 7, art. 83m ust. 3 pkt 6, art. 83q ust. 6 i 8, art. 83zb ust. 3 pkt 2, 3, 5, 7, 8 i 10, art. 83zd ust. 10 i art. 83zf ust. 7, 10 i 12, Prezes URE, w terminie 30 dni od dnia zakończenia kontroli, wydaje odpowiednio postanowienie o braku możliwości zakwalifikowania kwestionowanej ilości energii elektrycznej lub biometanu jako wytworzonych z odnawialnych źródeł energii w instalacji odnawialnego źródła energii lub decyzję o obowiązku zwrotu operatorowi rozliczeń energii odnawialnej, o którym mowa w art. 106, uzyskanej pomocy, określając kwotę wsparcia wraz z odsetkami, która podlega zwrotowi do tego operatora w terminie miesiąca od dnia otrzymania decyzji.
 
-2. W przypadku gdy z przeprowadzonej kontroli wynika, że cena skorygowana jest nieprawidłowa, Prezes URE wydaje decyzję, ustalającą prawidłową cenę skorygowaną, niższą niż cena, o której mowa w oświadczeniu złożonym odpowiednio na podstawie art. 39 ust. 7 i 9, art. 39a ust. 7 i 9, art. 70b ust. 3 pkt 6, art. 79 ust. 3 pkt 9, art. 83m ust. 3 pkt 6 oraz art. 83q ust. 6 i 8, określając jednocześnie kwotę wsparcia wraz z odsetkami, która podlega zwrotowi do operatora rozliczeń energii odnawialnej, o którym mowa w art. 106, w terminie miesiąca od dnia otrzymania decyzji.
+2. W przypadku gdy z przeprowadzonej kontroli wynika, że cena skorygowana jest nieprawidłowa, Prezes URE wydaje decyzję, ustalającą prawidłową cenę skorygowaną, niższą niż cena, o której mowa w oświadczeniu złożonym odpowiednio na podstawie art. 39 ust. 7 i 9, art. 39a ust. 7 i 9, art. 70b ust. 3 pkt 6, art. 79 ust. 3 pkt 9, art. 83m ust. 3 pkt 6, art. 83q ust. 6 i 8, art. 83zb ust. 3 pkt 10 oraz art. 83zf ust. 7, 10 i 12, określając jednocześnie kwotę wsparcia wraz z odsetkami, która podlega zwrotowi do operatora rozliczeń energii odnawialnej, o którym mowa w art. 106, w terminie miesiąca od dnia otrzymania decyzji.
 
 3. Od decyzji, o której mowa w ust. 2, służy odwołanie do Sądu Okręgowego w Warszawie – sądu ochrony konkurencji i konsumentów, w terminie 14 dni od dnia doręczenia decyzji.
 
@@ -3625,7 +4160,10 @@ source: pdf
 - **1)** wygrał aukcję rozstrzygniętą nie później niż w terminie do dnia 31 grudnia 2021 r., a po wydaniu pozytywnej decyzji Komisji Europejskiej o zgodności pomocy publicznej z rynkiem wewnętrznym – wygrał aukcję rozstrzygniętą nie później niż w terminie do dnia 31 grudnia 2027 r., albo
 - **2)** uzyskał zaświadczenie Prezesa URE o możliwości sprzedaży niewykorzystanej energii elektrycznej, o którym mowa w art. 70b ust. 8, nie później niż w terminie do dnia 30 czerwca 2027 r., a po wydaniu pozytywnej decyzji Komisji Europejskiej o zgodności pomocy publicznej z rynkiem wewnętrznym, nie później niż w terminie do dnia 31 grudnia 2027 r. – przysługuje prawo do pokrycia ujemnego salda, o którym mowa w art. 93 ust. 2 pkt 3.
 
-5a. Prawo do pokrycia ujemnego salda, o którym mowa w art. 93 ust. 2 pkt 3, przysługuje również wytwórcy biometanu, o którym mowa w art. 83l ust. 1, który uzyskał zaświadczenie Prezesa URE, o którym mowa w art. 83m ust. 8, nie później niż w terminie do dnia 30 czerwca 2027 r.
+5a. Prawo do pokrycia ujemnego salda, o którym mowa w art. 93 ust. 2 pkt 3, przysługuje również wytwórcy biometanu, o którym mowa w:
+
+- **1)** art. 83l ust. 1, który uzyskał zaświadczenie, o którym mowa w art. 83m ust. 8, niepóźniej niż do dnia 30 czerwca 2027 r.;
+- **2)** art. 83t ust. 2, który wygrał aukcję biometanu, niepóźniej niż do dnia 31 grudnia 2030 r.
 
 6. Obowiązek zakupu energii elektrycznej przez sprzedawcę zobowiązanego, o którym mowa w ust. 1, oraz prawo do pokrycia ujemnego salda, o którym mowa w art. 93 ust. 2 pkt 3, przysługują w okresie wskazanym przez wytwórcę w ofercie, ale nie dłużej niż w okresie określonym na podstawie art. 77 ust. 3 pkt 2, obowiązującym w dniu złożenia oferty, o której mowa w art. 79 ust. 1, z zastrzeżeniem, iż okres ten nie może trwać dłużej niż do dnia:
 
@@ -3641,12 +4179,37 @@ source: pdf
 
 9. W przypadku wydania postanowienia, o którym mowa w art. 88 ust. 1, sprzedawca zobowiązany dokonuje zakupu energii elektrycznej z odnawialnych źródeł energii wytworzonej w instalacji odnawialnego źródła energii o łącznej mocy zainstalowanej mniejszej niż 200 kW, po średniej cenie sprzedaży energii elektrycznej na rynku konkurencyjnym, obliczonej przez Prezesa URE zgodnie z art. 23 ust. 2 pkt 18a ustawy – Prawo energetyczne, obowiązującej w poprzednim kwartale.
 
-10. Cena sprzedaży energii elektrycznej wytworzonej z odnawialnych źródeł energii, podana w ofertach uczestników aukcji, których oferty wygrały aukcję, a także cena skorygowana, o której mowa w art. 39 ust. 5 i 7, art. 39a ust. 5 i 7 oraz art. 83q ust. 4 i 6, cena zakupu obliczona zgodnie z art. 39a ust. 5 z uwzględnieniem art. 39a ust. 7, cena stanowiąca podstawę do obliczenia ujemnego salda dla wytwórcy, o którym mowa w art. 70c ust. 6, i wytwórcy, o którym mowa w art. 83n ust. 2, oraz cena zakupu obliczona zgodnie z art. 83q ust. 4 z uwzględnieniem art. 83q ust. 6 podlegają corocznej waloryzacji średniorocznym wskaźnikiem cen towarów i usług konsumpcyjnych ogółem z poprzedniego roku kalendarzowego, określonym w komunikacie Prezesa GUS, ogłoszonym w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”.
+10. Cena:
+
+- **1)** sprzedaży energii elektrycznej wytworzonej z odnawialnych źródeł energii, podana w ofertach uczestników aukcji, których oferty wygrały aukcję,
+- **2)** sprzedaży biometanu, podana w ofertach uczestników aukcji biometanu, których oferty wygrały aukcję,
+- **3)** skorygowana, o której mowa w art. 39 ust. 5, 7 i 11, art. 39a ust. 5, 7 i 11, art. 83q ust. 4, 6 i 10 oraz art. 83zf ust. 5, 7 i 12,
+- **4)** zakupu obliczona zgodnie z:
+    - **a)** art. 39a ust. 5 z uwzględnieniem art. 39a ust. 7 i 11,
+    - **b)** art. 83q ust. 4 z uwzględnieniem art. 83q ust. 6 i 10,
+
+- **5)** stanowiąca podstawę do obliczenia ujemnego salda dla wytwórcy, o którym mowa w:
+    - **a)** art. 70c ust. 6 pkt 1,
+    - **b)** art. 83n ust. 2 – podlega corocznej waloryzacji średniorocznym wskaźnikiem cen towarów i usług konsumpcyjnych ogółem z poprzedniego roku kalendarzowego, określonym w komunikacie Prezesa GUS, ogłoszonym w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”.
 
 11. Ilość energii elektrycznej wytworzonej z odnawialnych źródeł energii wytworzonej w instalacji odnawialnego źródła energii wprowadzonej do sieci, którą jest obowiązany:
 
 - **1)** zakupić sprzedawca zobowiązany, w przypadku wytwórcy energii elektrycznej z odnawialnych źródeł energii w instalacji odnawialnego źródła energii o łącznej mocy zainstalowanej elektrycznej mniejszej niż 200 kW, z wyjątkiem wytwórcy wymienionego w ust. 1a oraz w art. 70b ust. 9 pkt 2,
-- **2)** rozliczyć z operatorem rozliczeń energii odnawialnej, o którym mowa w art. 106, w przypadku wytwórcy energii elektrycznej z odnawialnych źródeł energii w instalacji odnawialnego źródła energii o łącznej mocy zainstalowanej elektrycznej nie mniejszej niż 200 kW lub w przypadku wytwórcy energii elektrycznej z odnawialnych źródeł energii w instalacji odnawialnego źródła energii, o którym mowa w art. 70b ust. 9 pkt 2 lub art. 70g, lub art. 83b ust. 1 oraz wytwórcy energii elektrycznej z odnawialnych źródeł energii w instalacji odnawialnego źródła energii o łącznej mocy zainstalowanej elektrycznej mniejszej niż 200 kW, który korzysta z możliwości sprzedaży wytwarzanej energii elektrycznej do wybranego podmiotu, o którym mowa w ust. 1a [– ustala się na podstawie udostępnianych przez operatora systemu elektroenergetycznego, na którego obszarze działania została przyłączona instalacja odnawialnego źródła energii, rzeczywistych wskazań urządzeń pomiaroworozliczeniowych w ujęciu dobowym w danym miesiącu; prawo dostępu do tych danych otrzymuje także operator rozliczeń energii odnawialnej w celu weryfikacji wniosków, o których mowa w art. 93 ust. 1 pkt 4 oraz ust. 2 pkt 3.] <– ustala się na podstawie udostępnianych w formie elektronicznej przez operatora informacji rynku energii w rozumieniu art. 3 pkt 72 ustawy – Prawo energetyczne rzeczywistych wskazań urządzeń pomiarowo-rozliczeniowych w ujęciu dobowym w danym miesiącu; prawo dostępu do tych danych otrzymuje także operator rozliczeń energii odnawialnej, o którym mowa w art. 106, w celu weryfikacji wniosków, o których mowa w art. 93 ust. 1 pkt 4 i ust. 2 pkt 3.> 11 . Ilość biometanu wytworzonego w instalacji odnawialnego źródła energii i wprowadzonego do sieci, wyrażona w kWh, do rozliczenia której z operatorem rozliczeń energii odnawialnej, o którym mowa w art. 106, jest obowiązany wytwórca biometanu, o którym mowa w art. 83l ust. 1, ustala się na podstawie udostępnianych przez operatora systemu gazowego, na którego obszarze działania została przyłączona instalacja odnawialnego źródła energii, rzeczywistych wskazań urządzeń pomiarowo-rozliczeniowych w ujęciu dobowym w danym miesiącu. Prawo dostępu do tych danych otrzymuje także operator rozliczeń energii odnawialnej, o którym mowa w art. 106, w celu weryfikacji wniosków, o których mowa w art. 93 ust. 2 pkt 3. [11a. Operator systemu elektroenergetycznego lub operator systemu gazowego, na których obszarze działania została przyłączona instalacja odnawialnego źródła energii, przekazują operatorowi rozliczeń energii odnawialnej, o którym mowa w art. 106, w terminie 10 dni po zakończeniu miesiąca, dane w ujęciu dobowym dotyczące odpowiednio ilości energii elektrycznej wytworzonej w instalacji odnawialnego źródła energii lub ilości biometanu wytworzonego w instalacji odnawialnego źródła energii służącej do wytwarzania biometanu, określone na podstawie wskazań urządzeń pomiarowo-rozliczeniowych. Dane dotyczące energii elektrycznej są przekazywane także sprzedawcy zobowiązanemu.] <11a. Operator systemu elektroenergetycznego, na którego obszarze działania została przyłączona instalacja odnawialnego źródła energii, przekazuje w formie elektronicznej za pośrednictwem centralnego systemu informacji rynku energii w rozumieniu art. 3 pkt 69 ustawy – Prawo energetyczne operatorowi rozliczeń energii odnawialnej, o którym mowa w art. 106, w terminie 10 dni po zakończeniu miesiąca, dane w ujęciu dobowym dotyczące ilości energii elektrycznej wytworzonej w instalacji odnawialnego źródła energii, określone na podstawie wskazań urządzeń pomiarowo-rozliczeniowych.>
+- **2)** rozliczyć z operatorem rozliczeń energii odnawialnej, o którym mowa w art. 106, w przypadku wytwórcy energii elektrycznej z odnawialnych źródeł energii w instalacji odnawialnego źródła energii o łącznej mocy zainstalowanej elektrycznej nie mniejszej niż 200 kW lub w przypadku wytwórcy energii elektrycznej z odnawialnych źródeł energii w instalacji odnawialnego źródła energii, o którym mowa w art. 70b ust. 9 pkt 2 lub art. 70g, lub art. 83b ust. 1 oraz wytwórcy energii elektrycznej z odnawialnych źródeł energii w instalacji odnawialnego źródła energii o łącznej mocy zainstalowanej elektrycznej mniejszej niż 200 kW, który korzysta z możliwości sprzedaży wytwarzanej energii elektrycznej do wybranego podmiotu, o którym mowa w ust. 1a – ustala się na podstawie udostępnianych w formie elektronicznej przez operatora informacji rynku energii w rozumieniu art. 3 pkt 72 ustawy – Prawo energetyczne rzeczywistych wskazań urządzeń pomiarowo-rozliczeniowych w ujęciu dobowym w danym miesiącu; prawo dostępu do tych danych otrzymuje także operator rozliczeń energii odnawialnej, o którym mowa w art. 106, w celu weryfikacji wniosków, o których mowa w art. 93 ust. 1 pkt 4 i ust. 2 pkt 3.
+
+11. Ilość biometanu wytworzonego w instalacji odnawialnego źródła energii i wprowadzonego do sieci gazowej, wyrażona w kWh, do rozliczenia której z operatorem rozliczeń energii odnawialnej, o którym mowa w art. 106, jest obowiązany wytwórca biometanu, o którym mowa w art. 83l ust. 1 albo art. 83t ust. 2, ustala się na podstawie udostępnianych przez operatora systemu gazowego, na którego obszarze działania została przyłączona instalacja odnawialnego źródła energii, rzeczywistych wskazań urządzeń pomiarowo-rozliczeniowych w ujęciu dobowym w danym miesiącu.
+
+11. W przypadku gdy przed punktem wejścia biometanu do sieci gazowej zainstalowano urządzenia służące do przystosowania parametrów jakościowych biometanu do parametrów jakościowych paliw gazowych przesyłanych tą siecią przez dodanie do niego gazów, które nie zostały wytworzone z biomasy, ilość biometanu wytworzonego w instalacji odnawialnego źródła energii i wprowadzonego do sieci gazowej, wyrażoną w kWh, do rozliczenia której z operatorem rozliczeń energii odnawialnej, o którym mowa w art. 106, jest obowiązany wytwórca biometanu, o którym mowa w art. 83l ust. 1 albo art. 83t ust. 2, ustala się na podstawie udostępnianych przez operatora systemu gazowego, na którego obszarze działania została przyłączona instalacja odnawialnego źródła energii, rzeczywistych wskazań urządzeń pomiarowo-rozliczeniowych w ujęciu dobowym w danym miesiącu mierzących wyłącznie strumień wytworzonego biometanu przed dodaniem do niego gazów, które nie zostały wytworzone z biomasy.
+
+11. Dostęp do danych pochodzących ze wskazań urządzeń pomiarowo-rozliczeniowych, o których mowa w ust. 11 i 11 , otrzymuje także operator rozliczeń energii odnawialnej, o którym mowa w art. 106, w celu weryfikacji wniosków, o których mowa w art. 93 ust. 2 pkt 3.
+
+11a. Operator systemu elektroenergetycznego lub operator systemu gazowego, na których obszarze działania została przyłączona instalacja odnawialnego źródła energii, przekazują operatorowi rozliczeń energii odnawialnej, o którym mowa w art. 106, w terminie 10 dni po zakończeniu miesiąca, dane w ujęciu dobowym dotyczące odpowiednio ilości:
+
+- **1)** energii elektrycznej wytworzonej w instalacji odnawialnego źródła energii określonej na podstawie wskazań urządzeń pomiarowo-rozliczeniowych w punkcie wejścia do sieci, przy czym dane dotyczące energii elektrycznej:
+    - **a)** są przekazywane także sprzedawcy zobowiązanemu,
+    - **b)** operator systemu dystrybucyjnego elektroenergetycznego przekazuje w formie elektronicznej za pośrednictwem centralnego systemu informacji rynku energii w rozumieniu art. 3 pkt 69 ustawy – Prawo energetyczne;
+
+- **2)** biometanu wytworzonego w instalacji odnawialnego źródła energii służącej do wytwarzania biometanu i wprowadzonego do sieci gazowej określonej zgodnie z ust. 11 albo 11 .
 
 12. Dopuszcza się określenie ilości energii elektrycznej wprowadzonej do sieci, o której mowa w ust. 11, metodą proporcjonalną w stosunku do ilości energii elektrycznej wytworzonej z odnawialnych źródeł energii w instalacjach odnawialnego źródła energii określonej na podstawie wskazań urządzeń pomiarowo-rozliczeniowych na zaciskach:
 
@@ -3676,45 +4239,54 @@ source: pdf
 - **4a)** przekazania, w przypadku instalacji odnawialnego źródła energii, o której mowa w art. 74 ust. 2 pkt 2 lit. b, operatorowi rozliczeń energii odnawialnej, o którym mowa w art. 106, pierwszego sprawozdania oraz pierwszego wniosku, o których mowa w pkt 4, za okres od pierwszego dnia wytworzenia i sprzedaży energii elektrycznej po zakończeniu modernizacji tej instalacji do ostatniego dnia miesiąca objętego sprawozdaniem i wnioskiem, w terminie 15 dni od zakończenia miesiąca, w którym ten sprzedawca otrzymał od wytwórcy opinię, o której mowa w art. 70b ust. 11b pkt 3 albo art. 83 ust. 1 pkt 4 lit. c;
 - **5)** odjęcia zakwestionowanej ilości energii elektrycznej wytworzonej z odnawialnych źródeł i energii w instalacji odnawialnego źródła energii zawartej w sprawozdaniu, o którym mowa w pkt 4, w kolejnym okresie sprawozdawczym – w przypadku wydania postanowienia, o którym mowa w art. 88 ust. 1; zakwestionowana ilość energii elektrycznej nie stanowi podstawy do wyliczenia ujemnego salda, o którym mowa w pkt 4.
 
-2. Wytwórca energii elektrycznej wytworzonej z odnawialnych źródeł energii w instalacji odnawialnego źródła energii o łącznej mocy zainstalowanej elektrycznej mniejszej niż 200 kW, który korzysta z możliwości sprzedaży wytwarzanej energii wybranemu podmiotowi, o którym mowa w art. 92 ust. 1a, wytwórca energii elektrycznej wytworzonej z odnawialnych źródeł energii w instalacji odnawialnego źródła energii o łącznej mocy zainstalowanej elektrycznej nie mniejszej niż 200 kW, w celu sprzedaży energii elektrycznej z odnawialnych źródeł energii w okresie określonym w przepisach wydanych na podstawie art. 77 ust. 3, wytwórca energii elektrycznej wytworzonej z odnawialnych źródeł energii w instalacji odnawialnego źródła energii, o którym mowa w art. 70a ust. 2, art. 70b ust. 9 pkt 2, art. 70g i art. 83b ust. 1, w celu sprzedaży energii elektrycznej z odnawialnych źródeł energii w okresie określonym odpowiednio w art. 70f, art. 70j ust. 3 i art. 83e ust. 2, oraz wytwórca biometanu, o którym mowa w art. 83l ust. 1, w celu sprzedaży biometanu wybranemu podmiotowi w okresie określonym w art. 83p, są obowiązani do:
+2. Wytwórca energii elektrycznej wytworzonej z odnawialnych źródeł energii w instalacji odnawialnego źródła energii o łącznej mocy zainstalowanej elektrycznej mniejszej niż 200 kW, który korzysta z możliwości sprzedaży wytwarzanej energii wybranemu podmiotowi, o którym mowa w art. 92 ust. 1a, wytwórca energii elektrycznej wytworzonej z odnawialnych źródeł energii w instalacji odnawialnego źródła energii o łącznej mocy zainstalowanej elektrycznej nie mniejszej niż 200 kW, w celu sprzedaży energii elektrycznej z odnawialnych źródeł energii w okresie określonym w przepisach wydanych na podstawie art. 77 ust. 3, wytwórca energii elektrycznej wytworzonej z odnawialnych źródeł energii w instalacji odnawialnego źródła energii, o którym mowa w art. 70a ust. 2, art. 70b ust. 9 pkt 2, art. 70g i art. 83b ust. 1, w celu sprzedaży energii elektrycznej z odnawialnych źródeł energii w okresie określonym odpowiednio w art. 70f, art. 70j ust. 3 i art. 83e ust. 2, wytwórca biometanu, o którym mowa w art. 83l ust. 1, w celu sprzedaży biometanu wybranemu podmiotowi w okresie określonym w art. 83p oraz wytwórca, o którym mowa w art. 83t ust. 2, którego oferta wygrała aukcję biometanu, są obowiązani do:
 
 - **1)** prowadzenia dokumentacji, obejmującej wszystkie następujące po sobie doby, dotyczącej ilości, wyrażonej w kWh, odpowiednio:
     - **a)** energii elektrycznej objętej ofertą, o której mowa w art. 79 i art. 83h, oraz podlegającej sprzedaży, o której mowa w art. 70a ust. 2, art. 70b ust. 9 pkt 2 i art. 70g, albo
-    - **b)** biometanu podlegającego sprzedaży, o której mowa w art. 83l ust. 1 – wytworzonych z odnawialnych źródeł energii w instalacji odnawialnego źródła energii, sprzedanych w danym miesiącu, oraz ich cen, wyrażonych w złotych z dokładnością do jednego grosza za 1 MWh, z uwzględnieniem wskazania daty pierwszego wprowadzenia tej energii elektrycznej albo tego biometanu do sieci dystrybucyjnej lub sieci przesyłowej;
+    - **b)** biometanu objętego ofertą, o której mowa w art. 83zb, oraz podlegającego sprzedaży, o której mowa w art. 83l ust. 1 – wytworzonych z odnawialnych źródeł energii w instalacji odnawialnego źródła energii, sprzedanych w danym miesiącu, oraz ich cen, wyrażonych w złotych z dokładnością do jednego grosza za 1 MWh, z uwzględnieniem wskazania daty pierwszego wprowadzenia tej energii elektrycznej albo tego biometanu do sieci dystrybucyjnej lub sieci przesyłowej;
 
 - **2)** obliczenia wartości:
     - **a)** energii elektrycznej wytworzonej z odnawialnych źródeł energii w instalacji odnawialnego źródła energii sprzedanej w danym miesiącu, jako iloczyn ilości energii elektrycznej, o której mowa w pkt 1 lit. a, i średniej dziennej ceny energii elektrycznej, stanowiącej średnią arytmetyczną obliczoną ze średnich ważonych wolumenem transakcji sesyjnych giełdowych cen energii elektrycznej we wszystkich godzinach dnia dostawy tej energii, zawartych na rynku, na którym są zawierane transakcje sesyjne giełdowe z dostawą energii elektrycznej w dniu następnym i dwa dni po dniu zawarcia transakcji sesyjnych giełdowych,
-    - **b)** biometanu wytworzonego z odnawialnych źródeł energii w instalacji odnawialnego źródła energii służących do wytwarzania biometanu sprzedanego w danym miesiącu, jako iloczyn ilości biometanu, o której mowa w pkt 1 lit. b, i średniej dziennej ceny gazu ziemnego, stanowiącej średnią arytmetyczną obliczoną ze średnich ważonych wolumenem transakcji sesyjnych giełdowych cen gazu ziemnego we wszystkich godzinach dnia dostawy tego gazu, zawartych na rynku, na którym są zawierane transakcje sesyjne giełdowe z dostawą tego gazu w dniu następnym i dwa dni po dniu zawarcia transakcji sesyjnych giełdowych – niezawierającej kwot podatku od towarów i usług, wyrażonej w złotych z dokładnością do jednego grosza za 1 MWh, obliczanej i publikowanej przez podmiot, o którym mowa w art. 64 ust. 1 pkt 1, zgodnie z przyjętymi przez ten podmiot zasadami;
+    - **b)** biometanu wytworzonego z odnawialnych źródeł energii w instalacji odnawialnego źródła energii służącej do wytwarzania biometanu sprzedanego w danym miesiącu, jako iloczyn ilości biometanu, o której mowa w pkt 1 lit. b, i średniej dziennej ceny stanowiącej średnią ważoną wolumenem transakcji sesyjnych giełdowych cenę gazu ziemnego wysokometanowego dostarczanego do Krajowego Systemu Przesyłowego, zawartych na instrumencie z dostawą w najbliższym okresie 24 godzin liczonych od godziny 6.00 dnia następnego po czasie zawarcia transakcji giełdowej, przy czym do obliczenia przyjmuje się cenę obowiązującą dla doby rozpoczęcia tego okresu – niezawierającej kwot podatku od towarów i usług, wyrażonej w złotych z dokładnością do jednego grosza za 1 MWh, obliczanej i publikowanej przez podmiot, o którym mowa w art. 64 ust. 1 pkt 1, zgodnie z przyjętymi przez ten podmiot zasadami;
 
-- **3)** przekazywania operatorowi rozliczeń energii odnawialnej, o którym mowa w art. 106, w terminie 15 dni po zakończeniu miesiąca, sprawozdania miesięcznego zawierającego informacje, o których mowa w pkt 1 i 2, oraz wniosku o pokrycie ujemnego salda, obliczonego na podstawie różnicy między wartością sprzedaży energii elektrycznej, o której mowa w pkt 1 lit. a, obliczoną zgodnie z pkt 2, a wartością tej energii elektrycznej albo wartością sprzedaży biometanu, o której mowa w pkt 1 lit. b, obliczoną zgodnie z pkt 2, a wartością tego biometanu, ustalonymi na podstawie:
-    - **a)** ceny zawartej w ofercie, o której mowa w art. 79, która wygrała aukcję, skorygowanej zgodnie z art. 39 ust. 5 albo 7, z uwzględnieniem waloryzacji, o której mowa w art. 92 ust. 10, oraz z uwzględnieniem ust. 4 i 6 albo
-    - **b)** ceny zawartej w ofercie, o której mowa w art. 79, która wygrała aukcję, z uwzględnieniem art. 74 ust. 2d, skorygowanej zgodnie z art. 39 ust. 5 albo 7, z uwzględnieniem waloryzacji, o której mowa w art. 92 ust. 10, oraz z uwzględnieniem ust. 4 i 6, albo
+- **3)** przekazywania operatorowi rozliczeń energii odnawialnej, o którym mowa w art. 106, w terminie 15 dni po zakończeniu miesiąca, sprawozdania miesięcznego za poprzedni miesiąc zawierającego informacje o ilości energii elektrycznej lub biometanu, o których mowa w pkt 1, oraz informacje, o których mowa w pkt 2, oraz wniosku o pokrycie ujemnego salda, obliczonego na podstawie różnicy między wartością sprzedaży energii elektrycznej, o której mowa w pkt 1 lit. a, obliczoną zgodnie z pkt 2, a wartością tej energii elektrycznej albo wartością sprzedaży biometanu, o której mowa w pkt 1 lit. b, obliczoną zgodnie z pkt 2, a wartością tego biometanu, ustalonymi na podstawie:
+    - **a)** ceny zawartej w ofercie, o której mowa w art. 79, która wygrała aukcję, skorygowanej zgodnie z art. 39 ust. 5, 7 albo 11, z uwzględnieniem waloryzacji, o której mowa w art. 92 ust. 10, oraz z uwzględnieniem ust. 4 i 6 albo
+    - **b)** ceny zawartej w ofercie, o której mowa w art. 79, która wygrała aukcję, z uwzględnieniem art. 74 ust. 2d, skorygowanej zgodnie z art. 39 ust. 5, 7 albo 11, z uwzględnieniem waloryzacji, o której mowa w art. 92 ust. 10, oraz z uwzględnieniem ust. 4 i 6, albo
     - **c)** ceny zawartej w ofercie, o której mowa w art. 83h, która wygrała aukcję na wsparcie operacyjne, z uwzględnieniem ust. 4 i 6, albo
-    - **d)** ceny zakupu obliczonej zgodnie z art. 39a ust. 5, z uwzględnieniem art. 39a ust. 7, albo
-    - **e)** ceny zakupu obliczonej zgodnie z art. 39a ust. 5, z uwzględnieniem art. 39a ust. 7 i art. 74 ust. 2d, albo
+    - **d)** ceny zakupu obliczonej zgodnie z art. 39a ust. 5, z uwzględnieniem art. 39a ust. 7 albo 11, albo
+    - **e)** ceny zakupu obliczonej zgodnie z art. 39a ust. 5, z uwzględnieniem art. 39a ust. 7 albo 11 i art. 74 ust. 2d, albo
     - **f)** stałej ceny zakupu, o której mowa w art. 70j, albo
-    - **g)** stałej ceny zakupu biometanu obliczonej zgodnie z art. 83q ust. 4, z uwzględnieniem art. 83q ust. 6;
+    - **g)** stałej ceny zakupu biometanu obliczonej zgodnie z art. 83q ust. 4, z uwzględnieniem art. 83q ust. 6 albo 10, albo
+    - **h)** ceny zawartej w ofercie, o której mowa w art. 83zb, która wygrała aukcję biometanu, skorygowanej zgodnie z art. 83zf ust. 5, 7 albo 12, z uwzględnieniem waloryzacji, o której mowa w art. 92 ust. 10, oraz z uwzględnieniem ust. 4a i 6a;
 
 - **4)** odjęcia zakwestionowanej ilości odpowiednio energii elektrycznej albo biometanu zawartych w sprawozdaniu, o którym mowa w pkt 3, w kolejnym okresie sprawozdawczym – w przypadku wydania postanowienia, o którym mowa w art. 88 ust. 1; zakwestionowana ilość energii elektrycznej albo ilość biometanu nie stanowi podstawy do wyliczenia ujemnego salda, o którym mowa w pkt 3;
 - **5)** przekazania, w przypadku instalacji odnawialnego źródła energii, o których mowa w art. 74 ust. 2 pkt 2 lit. b, operatorowi rozliczeń energii odnawialnej, o którym mowa w art. 106, pierwszego sprawozdania oraz pierwszego wniosku, o których mowa w pkt 3, obejmujących okres od pierwszego dnia wytworzenia i sprzedaży energii elektrycznej po zakończeniu modernizacji tej instalacji do ostatniego dnia miesiąca objętego sprawozdaniem i wnioskiem, w terminie 15 dni od zakończenia miesiąca, w którym wytwórca przekazał Prezesowi URE opinię, o której mowa w art. 70b ust. 11b pkt 3 albo art. 83 ust. 1 pkt 4 lit. c.
 
-3. Podmiot, o którym mowa w art. 64 ust. 1 pkt 1, publikuje średnie ważone wolumenem transakcji sesyjnych giełdowych ceny energii elektrycznej oraz gazu ziemnego z prowadzonego przez siebie rynku, na którym są zawierane transakcje sesyjne giełdowe z dostawą energii elektrycznej lub gazu ziemnego w dniu następnym i dwa dni po dniu zawarcia transakcji giełdowych sesyjnych – dla każdej godziny dostawy energii elektrycznej i dla każdej godziny dostawy gazu ziemnego. Średnie ważone, o których mowa w zdaniu pierwszym, są publikowane na stronie internetowej podmiotu, o którym mowa w art. 64 ust. 1 pkt 1.
+2a. Na żądanie operatora rozliczeń energii odnawialnej, o którym mowa w art. 106, wytwórca przedstawia w ciągu 7 dni kopię dokumentacji, o której mowa w ust. 2 pkt 1 oraz art. 25 pkt 4.
 
-3a. Do obliczenia wartości energii elektrycznej, o której mowa w ust. 2 pkt 2 lit. a, w przypadku jej wytworzenia z paliw z biomasy lub z biopłynów, wytwórca wykazuje jedynie tę część energii elektrycznej z odnawialnych źródeł energii, która została wytworzona z paliw z biomasy w instalacjach, o których mowa w art. 135a ust. 8, lub z biopłynów w instalacji odnawialnego źródła energii, które spełniają kryteria zrównoważonego rozwoju określone w art. 28ba–28bcb i art. 28bcc ust. 1 ustawy o biokomponentach i biopaliwach ciekłych oraz kryteria ograniczenia emisji gazów cieplarnianych określone w art. 135a ust. 2 lub 3 odpowiednio dla biopłynów lub paliw z biomasy.
+3. Podmiot, o którym mowa w art. 64 ust. 1 pkt 1, publikuje na swojej stronie internetowej średnie ważone wolumenem transakcji sesyjnych giełdowych ceny:
 
-3b. Do obliczenia wartości biometanu, o której mowa w ust. 2 pkt 2 lit. b, wytwórca wykazuje jedynie tę część biometanu z odnawialnych źródeł energii, która została wytworzona z surowców, biogazu lub biogazu rolniczego umożliwiających spełnienie kryteriów zrównoważonego rozwoju określone w art. 28ba–28bcb i art. 28bcc ust. 1 ustawy o biokomponentach i biopaliwach ciekłych.
+- **1)** energii elektrycznej z prowadzonego przez siebie rynku, na którym są zawierane transakcje sesyjne giełdowe z dostawą energii elektrycznej w dniu następnym i dwa dni po dniu zawarcia transakcji giełdowych sesyjnych – dla każdej godziny dostawy energii elektrycznej;
+- **2)** gazu ziemnego wysokometanowego dostarczanego do Krajowego Systemu Przesyłowego, zawartych na instrumencie z dostawą w najbliższym okresie 24 godzin liczonych od godziny 6.00 dnia następnego względem dnia zawarcia transakcji – dla każdego okresu tych 24 godzin.
 
-3c. W przypadku energii elektrycznej wytworzonej w instalacji odnawialnego źródła energii wykorzystującej do wytworzenia energii elektrycznej paliwa z biomasy w instalacjach, o których mowa w art. 135a ust. 8, lub biopłyny w instalacji odnawialnego źródła energii, lub biometan w instalacji odnawialnego źródła energii do wniosku o pokrycie ujemnego salda, o którym mowa w ust. 1 pkt 4, wytwórca dołącza informację określającą nazwę administratora systemu certyfikacji oraz jednostki certyfikującej w rozumieniu art. 2 ust. 1 pkt 34 i 35 ustawy o biokomponentach i biopaliwach ciekłych, która wystawiła certyfikat, oraz numeru tego certyfikatu wraz z datą wystawienia i terminem jego ważności.
+3a. Do obliczenia wartości energii elektrycznej, o której mowa w ust. 2 pkt 2 lit. a, w przypadku jej wytworzenia z paliw z biomasy w instalacjach, o których mowa w art. 135a ust. 8, lub z biopłynów w instalacji odnawialnego źródła energii, wytwórca wykazuje jedynie tę część energii elektrycznej wytworzonej z paliw z biomasy lub z biopłynów, które spełniają kryteria zrównoważonego rozwoju określone w art. 28ba–28bcb i art. 28bcc ust. 1 ustawy o biokomponentach i biopaliwach ciekłych oraz kryteria ograniczenia emisji gazów cieplarnianych określone w art. 135a ust. 2 lub 3 odpowiednio dla biopłynów lub paliw z biomasy.
 
-4. Od ilości energii elektrycznej, o której mowa w ust. 2 pkt 1, odejmuje się ilość energii elektrycznej wytworzonej w instalacji odnawialnego źródła energii w godzinach dostawy, o których mowa w ust. 3, dla których średnie ważone wolumenem transakcji sesyjnych giełdowych ceny energii elektrycznej z rynku, o którym mowa w ust. 3, były niższe niż 0 złotych za 1 MWh.
+3b. Do obliczenia wartości biometanu, o której mowa w ust. 2 pkt 2 lit. b:
 
-4a. Od ilości biometanu, o której mowa w ust. 2 pkt 1 lit. b, odejmuje się ilość biometanu wytworzonego w instalacji odnawialnego źródła energii w godzinach dostawy, o których mowa w ust. 3, dla których średnie ważone wolumenem transakcji sesyjnych giełdowych ceny gazu ziemnego z rynku, o którym mowa w ust. 3, były niższe niż 0 złotych za 1 MWh.
+- **1)** wytwórca wykazuje jedynie tę ilość biometanu z odnawialnych źródeł energii, która została wytworzona z surowców, biogazu lub biogazu rolniczego umożliwiających spełnienie kryteriów zrównoważonego rozwoju określonych w art. 28ba–28bcb i art. 28bcc ust. 1 ustawy o biokomponentach i biopaliwach ciekłych;
+- **2)** w przypadku gdy przed punktem wejścia biometanu do sieci gazowej zainstalowano urządzenia służące do przystosowania parametrów jakościowych biometanu do parametrów jakościowych paliw gazowych przesyłanych tą siecią przez dodanie do niego gazów, które nie zostały wytworzone z biomasy, wytwórca nie wykazuje ilości tych gazów.
+
+3c. W przypadku energii elektrycznej wytworzonej w instalacji odnawialnego źródła energii wykorzystującej do wytworzenia energii elektrycznej paliwa z biomasy w instalacjach, o których mowa w art. 135a ust. 8, lub biopłyny w instalacji odnawialnego źródła energii, lub biometan w instalacji odnawialnego źródła energii do wniosku o pokrycie ujemnego salda, o którym mowa w ust. 2 pkt 3, wytwórca dołącza informację określającą nazwę administratora systemu certyfikacji oraz jednostki certyfikującej w rozumieniu art. 2 ust. 1 pkt 34 i 35 ustawy o biokomponentach i biopaliwach ciekłych, która wystawiła certyfikat, oraz numer tego certyfikatu wraz z datą wystawienia i terminem jego ważności.
+
+4. Od ilości energii elektrycznej, o której mowa w ust. 2 pkt 1, odejmuje się ilość energii elektrycznej wytworzonej w instalacji odnawialnego źródła energii w godzinach dostawy, o których mowa w ust. 3 pkt 1, dla których średnie ważone wolumenem transakcji sesyjnych giełdowych ceny energii elektrycznej z rynku, o którym mowa w ust. 3 pkt 1, były niższe niż 0 złotych za 1 MWh.
+
+4a. Od ilości biometanu, o której mowa w ust. 2 pkt 1 lit. b, odejmuje się ilość biometanu wytworzonego w instalacji odnawialnego źródła energii w okresach, o których mowa w ust. 3 pkt 2, dla których średnie ważone wolumenem transakcji sesyjnych giełdowych ceny gazu ziemnego, o których mowa w ust. 3 pkt 2, były niższe niż 0 złotych za 1 MWh.
 
 5. (uchylony)
 
-6. W celu określenia ilości wytworzonej energii elektrycznej wytworzonej w godzinach dostawy, o których mowa w ust. 3, dla których średnie ważone wolumenem transakcji sesyjnych giełdowych ceny energii elektrycznej z rynku, o którym mowa w ust. 3, były niższe niż 0 złotych za 1 MWh w godzinach dostawy energii elektrycznej, o której mowa w ust. 4, w instalacji odnawialnego źródła energii, która jest opomiarowana w sposób uniemożliwiający ustalenie ilości wytworzonej energii elektrycznej w przedziałach godzinowych, dla określenia ilości wytworzonej energii elektrycznej przyjmuje się ilość energii elektrycznej, jaka mogłaby zostać wytworzona w tej instalacji w godzinach, o których mowa w ust. 4, przy założeniu, że instalacja ta pracowała w tym czasie z mocą zainstalowaną elektryczną.
+6. W celu określenia ilości wytworzonej energii elektrycznej wytworzonej w godzinach dostawy, o których mowa w ust. 3 pkt 1, dla których średnie ważone wolumenem transakcji sesyjnych giełdowych ceny energii elektrycznej z rynku, o którym mowa w ust. 3 pkt 1, były niższe niż 0 złotych za 1 MWh w godzinach dostawy energii elektrycznej, o której mowa w ust. 4, w instalacji odnawialnego źródła energii, która jest opomiarowana w sposób uniemożliwiający ustalenie ilości wytworzonej energii elektrycznej w przedziałach godzinowych, dla określenia ilości wytworzonej energii elektrycznej przyjmuje się ilość energii elektrycznej, jaka mogłaby zostać wytworzona w tej instalacji w godzinach, o których mowa w ust. 4, przy założeniu, że instalacja ta pracowała w tym czasie z mocą zainstalowaną elektryczną.
 
-6a. W celu określenia ilości biometanu wytworzonego w godzinach dostawy, o których mowa w ust. 3, dla których średnie ważone wolumenem transakcji sesyjnych giełdowych ceny gazu ziemnego z rynku, o którym mowa w ust. 3, były niższe niż 0 złotych za 1 MWh w godzinach dostawy biometanu, o której mowa w ust. 4a, w instalacji odnawialnego źródła energii, która jest opomiarowana w sposób uniemożliwiający ustalenie ilości wytworzonego biometanu w przedziałach godzinowych, dla określenia ilości wytworzonego biometanu przyjmuje się ilość biometanu, jaka mogłaby zostać wytworzona w tej instalacji w godzinach, o których mowa w ust. 4a, przy założeniu, że instalacja ta pracowała w tym czasie z pełną wydajnością.
+6a. W celu określenia ilości biometanu wytworzonego w okresach, o których mowa w ust. 3 pkt 2, dla których średnie ważone wolumenem transakcji sesyjnych giełdowych ceny gazu ziemnego, o których mowa w ust. 3 pkt 2, były niższe niż 0 złotych za 1 MWh, w instalacji odnawialnego źródła energii, która jest opomiarowana w sposób uniemożliwiający ustalenie ilości wytworzonego biometanu w przedziałach godzinowych, dla określenia ilości wytworzonego biometanu przyjmuje się ilość biometanu, jaka mogłaby zostać wytworzona w tej instalacji w okresie, o którym mowa w ust. 4a, przy założeniu, że instalacja ta pracowała w tym czasie z pełną wydajnością.
 
 7. (uchylony)
 
@@ -3726,19 +4298,19 @@ source: pdf
 - **2)** wytwórcę energii elektrycznej wytworzonej z odnawialnych źródeł energii w instalacji odnawialnego źródła energii o łącznej mocy zainstalowanej elektrycznej mniejszej niż 200 kW, który korzysta z możliwości sprzedaży wytwarzanej energii do wybranego podmiotu, o którym mowa w art. 92 ust. 1a, lub
 - **3)** wytwórcę energii elektrycznej wytworzonej z odnawialnych źródeł energii w instalacji odnawialnego źródła energii o łącznej mocy zainstalowanej elektrycznej nie mniejszej niż 200 kW, lub
 - **4)** wytwórcę energii elektrycznej wytworzonej z odnawialnych źródeł energii w instalacji odnawialnego źródła energii, o którym mowa w art. 70a ust. 2, art. 70b ust. 9 pkt 2, art. 70g lub art. 83b ust. 1, lub
-- **5)** wytwórcę biometanu, o którym mowa w art. 83l ust. 1 – w terminie 30 dni od dnia otrzymania wniosku wypłaca temu sprzedawcy zobowiązanemu lub wytwórcy, na wskazany przez niego we wniosku rachunek bankowy lub rachunek w spółdzielczej kasie oszczędnościowo-kredytowej, kwotę przeznaczoną na pokrycie ujemnego salda zgodnie z ust. 1 pkt 4 lub ust. 2 pkt 3.
+- **5)** wytwórcę biometanu, o którym mowa w art. 83l ust. 1 <lub art. 83t ust. 2> – w terminie 30 dni od dnia otrzymania wniosku wypłaca temu sprzedawcy zobowiązanemu lub wytwórcy, na wskazany przez niego we wniosku rachunek bankowy lub rachunek w spółdzielczej kasie oszczędnościowo-kredytowej, kwotę przeznaczoną na pokrycie ujemnego salda zgodnie z ust. 1 pkt 4 lub ust. 2 pkt 3.
 
 10. W przypadku gdy w danym miesiącu ilość energii elektrycznej, o której mowa w ust. 1 pkt 2, jest mniejsza niż ilość energii elektrycznej, o której mowa w ust. 1 pkt 1, wypłata jest równa iloczynowi kwoty określonej we wniosku, o którym mowa w ust. 1 pkt 4, i ilorazu ilości sprzedanej energii elektrycznej, o której mowa w ust. 1 pkt 3, i ilości zakupionej energii elektrycznej, o której mowa w ust. 1 pkt 1.
 
 11. W przypadku gdy w danym miesiącu saldo, o którym mowa w ust. 1 pkt 4 albo ust. 2 pkt 3, jest dodatnie, jest ono rozliczane z przyszłym ujemnym saldem, o którym mowa w ust. 1 pkt 4 albo ust. 2 pkt 3.
 
-12. Dodatnie saldo obliczone zgodnie z ust. 1 pkt 4 albo ust. 2 pkt 3, które z uwzględnieniem ust. 11 nie zostało całkowicie rozliczone do końca danego okresu każdych pełnych trzech lat kalendarzowych, o których mowa w art. 83 ust. 2, oraz dodatnie saldo pozostałe na koniec okresu określonego zgodnie z art. 77 ust. 1–3 lub w okresie określonym w art. 70f ust. 1, 3 lub 4, art. 70j ust. 3, art. 77 ust. 2a, art. 83e ust. 2 lub art. 83p, jest zwracane w terminie 6 miesięcy od dnia zakończenia danego okresu, operatorowi rozliczeń energii odnawialnej, o którym mowa w art. 106, przez:
+12. Dodatnie saldo obliczone zgodnie z ust. 1 pkt 4 albo ust. 2 pkt 3, które z uwzględnieniem ust. 11 nie zostało całkowicie rozliczone do końca danego okresu każdych pełnych trzech lat kalendarzowych, o których mowa w art. 83 ust. 2 albo art. 83zg ust. 2, oraz dodatnie saldo pozostałe na koniec okresu określonego zgodnie z art. 77 ust. 1–3 lub w okresie określonym w art. 70f ust. 1, 3 lub 4, art. 70j ust. 3, art. 77 ust. 2a, art. 83e ust. 2, art. 83p lub art. 83ze, jest zwracane w terminie 6 miesięcy od dnia zakończenia danego okresu operatorowi rozliczeń energii odnawialnej, o którym mowa w art. 106, przez:
 
 - **1)** sprzedawcę zobowiązanego albo
 - **2)** wytwórcę energii elektrycznej wytworzonej z odnawialnych źródeł energii w instalacji odnawialnego źródła energii o łącznej mocy zainstalowanej elektrycznej mniejszej niż 200 kW, który korzysta z możliwości sprzedaży wytwarzanej energii do wybranego podmiotu, o którym mowa w art. 92 ust. 1a, albo
 - **3)** wytwórcę energii elektrycznej w instalacji odnawialnego źródła energii o łącznej mocy zainstalowanej elektrycznej nie mniejszej niż 200 kW, albo
 - **4)** wytwórcę energii elektrycznej wytworzonej z odnawialnych źródeł energii w instalacji odnawialnego źródła energii, o którym mowa w art. 70a ust. 2, art. 70b ust. 9 pkt 2, art. 70g lub art. 83b ust. 1, albo
-- **5)** wytwórcę biometanu, o którym mowa w art. 83l ust. 1.
+- **5)** wytwórcę biometanu, o którym mowa w art. 83l ust. 1 lub art. 83t ust. 2.
 
 13. Ilość energii elektrycznej wytworzonej w ciągu doby, przewyższająca ilość energii elektrycznej, jaka mogłaby zostać wytworzona w tej instalacji przy założeniu, że instalacja ta pracowała w tym czasie z mocą przewyższającą maksymalną moc zainstalowaną czynną przy współczynniku mocy cosφ = 1, nie stanowi podstawy do wyliczenia ujemnego salda zgodnie z ust. 1 pkt 4 lub ust. 2 pkt 3.
 
@@ -3777,17 +4349,21 @@ source: pdf
 
 18. W przypadku wydania przez operatora systemu przesyłowego elektroenergetycznego albo operatora systemu dystrybucyjnego elektroenergetycznego polecenia, o którym mowa w art. 9c ust. 7a lub 7b ustawy – Prawo energetyczne, wytwórca informuje operatora, do którego sieci jest przyłączony, czy i jaka część zredukowanej energii powinna zostać rozliczona w danym systemie wsparcia, w terminie 14 dni od daty wydania polecenia. W przypadku nieprzekazania przez wytwórcę informacji, o której mowa w zdaniu pierwszym, w terminie 14 dni od daty wydania polecenia, zredukowana energia nie zostanie zaliczona do realizacji zobowiązania wynikającego z danego systemu wsparcia.
 
+18a. Operator systemu elektroenergetycznego informuje operatora rozliczeń energii odnawialnej, o którym mowa w art. 106, oraz Prezesa URE o ilości energii zaliczonej do realizacji zobowiązania wynikającego z danego systemu wsparcia w terminie do końca miesiąca następującego po miesiącu, w którym nastąpiło wykonanie polecenia, o którym mowa w art. 9c ust. 7a lub 7b ustawy – Prawo energetyczne.
+
 19. W przypadku zgłoszenia przez wytwórcę zaliczenia ilości energii elektrycznej, niewyprodukowanej w instalacji odnawialnego źródła energii w wyniku polecenia, o którym mowa w art. 9c ust. 7a lub 7b ustawy – Prawo energetyczne, wydanego przez właściwego operatora systemu przesyłowego elektroenergetycznego albo operatora systemu dystrybucyjnego elektroenergetycznego, do realizacji zobowiązania, o którym mowa w art. 79 ust. 3 pkt 8, operator ten informuje operatora rozliczeń energii odnawialnej oraz Prezesa URE, o ilości energii zaliczonej do realizacji zobowiązania w terminie do końca miesiąca następującego po miesiącu, w którym nastąpiło wykonanie polecenia, o którym mowa w art. 9c ust. 7a lub 7b ustawy – Prawo energetyczne. Jeżeli właściwy operator systemu przesyłowego elektroenergetycznego albo operator systemu dystrybucyjnego elektroenergetycznego otrzymał informacje później niż 14 dni przed upływem terminu wskazanego w zdaniu pierwszym, operator ten informuje operatora rozliczeń energii odnawialnej oraz Prezesa URE o ilości energii zaliczonej do realizacji zobowiązania, o którym mowa w art. 79 ust. 3 pkt 8, nie później niż w terminie 14 dni od daty otrzymania informacji.
 
 **Art. 93a.**
 
-1. Wytwórca energii elektrycznej w instalacji, o której mowa w art. 77 ust. 5 pkt 1a, 2a, 3a, 4a, 6a, 7a, 8a, 9a lub 10a albo art. 83g ust. 3 pkt 2, 4, 6, 8, 11, 13, 15, 17 lub 19, przedkłada Prezesowi URE do dnia 15 marca każdego roku następującego po roku, w którym wytworzono energię elektryczną w tej instalacji, opinię akredytowanej jednostki, o której mowa w art. 77 ust. 3 ustawy z dnia 14 grudnia 2018 r. o promowaniu energii elektrycznej z wysokosprawnej kogeneracji, potwierdzającą zasadność uznania tej instalacji za instalację, o której mowa w art. 77 ust. 5 pkt 1a, 2a, 3a, 4a, 6a, 7a, 8a, 9a lub 10a albo art. 83g ust. 3 pkt 2, 4, 6, 8, 11, 13, 15, 17 lub 19, oraz zawierającą informację na temat ilości energii elektrycznej wytworzonej w danym roku w tej instalacji w procesach wysokosprawnej kogeneracji oraz poza procesami wysokosprawnej kogeneracji.
+1. Wytwórca energii elektrycznej w instalacji, o której mowa w art. 77 ust. 5 pkt 1a, 2a, 3a, 4a, 6a, 7a, 8a, 9a lub 10a albo art. 83g ust. 3 pkt 2, 4, 6, 8, 11, 13, 15, 17 lub 19, przedkłada Prezesowi URE do dnia 15 marca każdego roku następującego po roku, w którym wytworzono energię elektryczną w tej instalacji, opinię akredytowanej jednostki, o której mowa w art. 77 ust. 3 ustawy z dnia 14 grudnia 2018 r. o promowaniu energii elektrycznej z wysokosprawnej kogeneracji, potwierdzającą zasadność uznania tej instalacji za instalację, o której mowa w art. 77 ust. 5 pkt 1a, 2a, 3a, 4a, 6a, 7a, 8a, 9a lub 10a albo art. 83g ust. 3 pkt 2, 4, 6, 8, 11, 13, 15, 17 lub 19, oraz zawierającą informację na temat ilości energii elektrycznej wytworzonej w danym roku w tej instalacji w procesach wysokosprawnej kogeneracji, poza procesami wysokosprawnej kogeneracji, a także ilości energii wytworzonej, wprowadzonej do sieci i sprzedanej z wysokosprawnej kogeneracji.
 
-2. W przypadku gdy z opinii, o której mowa w ust. 1, wynika, że instalacja wytwórcy, o której mowa w art. 77 ust. 5 pkt 1a, 2a, 3a, 4a, 6a, 7a, 8a, 9a lub 10a albo art. 83g ust. 3 pkt 2, 4, 6, 8, 11, 13, 15, 17 lub 19, wytwarzała energię elektryczną poza procesami wysokosprawnej kogeneracji, Prezes URE informuje o tym fakcie wytwórcę, właściwego sprzedawcę zobowiązanego oraz operatora rozliczeń energii odnawialnej, wskazując, w oparciu o opinię, ilość energii elektrycznej wytworzonej poza procesem wysokosprawnej kogeneracji.
+2. W przypadku gdy z opinii, o której mowa w ust. 1, wynika, że instalacja wytwórcy, o której mowa w art. 77 ust. 5 pkt 1a, 2a, 3a, 4a, 6a, 7a, 8a, 9a lub 10a albo art. 83g ust. 3 pkt 2, 4, 6, 8, 11, 13, 15, 17 lub 19, wytwarzała energię elektryczną poza procesami wysokosprawnej kogeneracji, Prezes URE informuje o tym fakcie wytwórcę, właściwego sprzedawcę zobowiązanego oraz operatora rozliczeń energii odnawialnej, wskazując, w oparciu o opinię, ilość energii elektrycznej wytworzonej poza procesem wysokosprawnej kogeneracji oraz ilość energii wytworzonej, wprowadzonej do sieci i sprzedanej z wysokosprawnej kogeneracji.
 
-3. W przypadku, o którym mowa w ust. 2, albo w przypadku nieprzedłożenia Prezesowi URE opinii, o której mowa w ust. 1, w terminie wskazanym w tym przepisie, operator rozliczeń energii odnawialnej, o którym mowa w art. 106, lub właściwy sprzedawca zobowiązany, rozlicza nienależnie wypłaconą pomoc publiczną z przyszłym ujemnym saldem, w kolejnych okresach rozliczeniowych, w wysokości stanowiącej różnicę pomiędzy uzyskaną przez danego wytwórcę pomocą, a pomocą, którą wytwórca ten uzyskałby w przypadku gdyby jego instalacja stanowiła instalację, o której mowa w art. 77 ust. 5 pkt 1, 2, 3, 4, 6, 7, 8, 9 lub 10 albo art. 83g ust. 3 pkt 1, 3, 5, 7, 10, 12, 14, 16 lub 18. Przepis art. 93 ust. 12 stosuje się odpowiednio.
+2a. Wytwórca energii elektrycznej, o którym mowa w ust. 1, może zwrócić nienależnie wypłaconą pomoc publiczną, obliczoną zgodnie z ust. 4, na rachunek bankowy operatora rozliczeń energii odnawialnej, o którym mowa w art. 106, w terminie 3 miesięcy od dnia 16 marca danego roku.
 
-4. Kwotę wynikającą z nienależnie wypłaconej pomocy publicznej, o której mowa w ust. 3, oblicza się według następującego wzoru: Nkoge = Abk * (Csko – Csbk), gdzie poszczególne symbole oznaczają: Nkoge – nienależnie wypłaconą pomoc publiczną wynikającą z braku możliwości zakwalifikowania energii elektrycznej jako energii elektrycznej wytworzonej z odnawialnych źródeł energii w wysokosprawnej kogeneracji, Abk – ilość energii elektrycznej wytworzonej w jednostce kogeneracji poza procesami wysokosprawnej kogeneracji wyrażoną w MWh, Csko – skorygowaną cenę zakupu energii elektrycznej dla instalacji wykorzystującej wyłącznie biogaz lub biogaz rolniczy do wytwarzania energii elektrycznej w wysokosprawnej kogeneracji, o której mowa w art. 77 ust. 5 pkt 1a, 2a, 3a, 4a, 6a, 7a, 8a, 9a lub 10a albo art. 83g ust. 3 pkt 2, 4, 6, 8, 11, 13, 15, 17 lub 19, Csbk – skorygowaną cenę zakupu energii elektrycznej, obliczoną na potrzeby ustalenia nienależnie wypłaconej pomocy publicznej, w przypadku gdy dana instalacja stanowiłaby instalację wykorzystującą wyłącznie biogaz lub biogaz rolniczy do wytwarzania energii elektrycznej, o której mowa odpowiednio w art. 77 ust. 5 pkt 1, 2, 3, 4, 6, 7, 8, 9 lub 10 albo art. 83g ust. 3 pkt 1, 3, 5, 7, 10, 12, 14, 16 lub 18; w przypadku instalacji wytwórcy korzystającego z aukcyjnego systemu wsparcia Csbk jest równa Csko pomniejszonej o różnicę właściwych cen referencyjnych, odpowiednio na dzień aukcji albo aukcji na wsparcie operacyjne, albo na dzień złożenia wniosku na podstawie art. 184c ust. 1.
+3. W przypadku, o którym mowa w ust. 2, albo w przypadku nieprzedłożenia Prezesowi URE opinii, o której mowa w ust. 1, w terminie wskazanym w tym przepisie, operator rozliczeń energii odnawialnej, o którym mowa w art. 106, lub właściwy sprzedawca zobowiązany, rozlicza nienależnie wypłaconą pomoc publiczną, która nie została zwrócona zgodnie z ust. 2a, wraz z odsetkami ustawowymi za opóźnienie naliczonymi od dnia następującego po upływie terminu, o którym mowa w ust. 2a, z przyszłym ujemnym saldem, w kolejnych okresach rozliczeniowych, w wysokości stanowiącej różnicę pomiędzy uzyskaną przez danego wytwórcę pomocą, a pomocą, którą wytwórca ten uzyskałby w przypadku gdyby jego instalacja stanowiła instalację, o której mowa w art. 77 ust. 5 pkt 1, 2, 3, 4, 6, 7, 8, 9 lub 10 albo art. 83g ust. 3 pkt 1, 3, 5, 7, 10, 12, 14, 16 lub 18. Przepis art. 93 ust. 12 stosuje się odpowiednio.
+
+4. Kwotę wynikającą z nienależnie wypłaconej pomocy publicznej, o której mowa w ust. 3, oblicza się według następującego wzoru: Nkoge = (Aws − Awsk) ∗ (Csko − Csbk), gdzie poszczególne symbole oznaczają: Nkoge – nienależnie wypłaconą pomoc publiczną wynikającą z braku możliwości zakwalifikowania energii elektrycznej jako energii elektrycznej wytworzonej z odnawialnych źródeł energii w wysokosprawnej kogeneracji, Aws – ilość energii elektrycznej wytworzonej, wprowadzonej do sieci i sprzedanej, o której mowa w art. 93 ust. 1 pkt 4 albo ust. 2 pkt 3, Awsk – ilość energii elektrycznej wytworzonej, wprowadzonej do sieci i sprzedanej z wysokosprawnej kogeneracji, przy czym jeżeli Awsk jest większe od Aws, należy przyjąć, że różnica między Aws a Awsk wynosi 0, Csko – skorygowaną cenę energii elektrycznej dla instalacji wykorzystującej wyłącznie biogaz lub biogaz rolniczy do wytwarzania energii elektrycznej w wysokosprawnej kogeneracji, o której mowa w art. 77 ust. 5 pkt 1a, 2a, 3a, 4a, 6a, 7a, 8a, 9a lub 10a albo art. 83g ust. 3 pkt 2, 4, 6, 8, 11, 13, 15, 17 lub 19, Csbk – skorygowaną cenę energii elektrycznej, obliczoną na potrzeby ustalenia nienależnie wypłaconej pomocy publicznej, w przypadku gdy dana instalacja stanowiłaby instalację wykorzystującą wyłącznie biogaz lub biogaz rolniczy do wytwarzania energii elektrycznej, o której mowa odpowiednio w art. 77 ust. 5 pkt 1, 2, 3, 4, 6, 7, 8, 9 lub 10 albo art. 83g ust. 3 pkt 1, 3, 5, 7, 10, 12, 14, 16 lub 18; w przypadku instalacji wytwórcy korzystającego z aukcyjnego systemu wsparcia Csbk jest równa Csko pomniejszonej o różnicę właściwych cen referencyjnych, odpowiednio na dzień aukcji albo aukcji na wsparcie operacyjne, albo na dzień złożenia wniosku na podstawie art. 184c ust. 1.
 
 5. Ceny oznaczone symbolami Csko i Csbk, o których mowa w ust. 4, ustala się na dzień:
 
@@ -3807,11 +4383,16 @@ source: pdf
     - **b)** wytwórców energii elektrycznej wytworzonej z odnawialnych źródeł energii w instalacji odnawialnego źródła energii o łącznej mocy zainstalowanej elektrycznej mniejszej niż 200 kW, którzy korzystają z możliwości sprzedaży wytwarzanej energii do wybranego podmiotu, o którym mowa w art. 92 ust. 1a,
     - **c)** wytwórców energii elektrycznej wytworzonej z odnawialnych źródeł energii w instalacji odnawialnego źródła energii o łącznej mocy zainstalowanej elektrycznej nie mniejszej niż 200 kW,
     - **d)** wytwórców energii elektrycznej wytworzonej z odnawialnych źródeł energii w instalacji odnawialnego źródła energii, o którym mowa w art. 70b ust. 9 pkt 2, art. 70g oraz art. 83b ust. 1,
-    - **e)** wytwórców biometanu, o którym mowa w art. 83l ust. 1;
+    - **e)** wytwórców biometanu, o którym mowa w art. 83l ust. 1 <oraz art. 83t ust. 2>;
 
 - **2)** art. 40 ust. 1 pkt 3 ustawy z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych (Dz. U. z 2025 r. poz. 498 i 1535).
 
-1a. Operator rozliczeń energii odnawialnej, o którym mowa w art. 106, przekazuje Prezesowi URE informację o ilości energii elektrycznej sprzedanej w ramach systemu aukcyjnego przez poszczególnych wytwórców oraz w ramach aukcji na wsparcie operacyjne, w ramach systemu wsparcia, o którym mowa w art. 70a–70f, oraz systemu wsparcia, o którym mowa w art. 70g–70j, oraz o ilości biometanu sprzedanego w ramach systemu wsparcia, o którym mowa w art. 83l ust. 1, w terminie do dnia 30 kwietnia danego roku kalendarzowego, za rok poprzedni.
+1a. Operator rozliczeń energii odnawialnej, o którym mowa w art. 106, przekazuje Prezesowi URE informację o ilości:
+
+- **1)** energii elektrycznej sprzedanej przez poszczególnych wytwórców z podziałem na instalacje w ramach systemu aukcyjnego oraz w ramach aukcji na wsparcie operacyjne, w ramach systemu wsparcia, o którym mowa w art. 70a–70f, oraz systemu wsparcia, o którym mowa w art. 70g–70j, o ilości energii wytworzonej i wprowadzonej do sieci w godzinach dostawy, dla której średnie ważone wolumenem transakcji sesyjnych giełdowych ceny energii elektrycznej z rynku były niższe niż 0 złotych za 1 MWh, oraz o ilości energii, o której mowa w art. 93 ust. 18,
+- **2)** biometanu sprzedanego w ramach systemu wsparcia, o którym mowa w art. 83l ust. 1, oraz w ramach aukcji biometanu oraz o ilości biometanu wytworzonego w godzinach dostawy, gdy ceny gazu ziemnego, o których mowa w art. 93 ust. 3 pkt 2, w okresie kolejnych 24 godzin liczonych od godziny
+
+6. 00 dnia następnego względem dnia zawarcia transakcji, o których mowa w art. 93 ust. 3 pkt 2, dla których średnie ważone wolumenem transakcji sesyjnych giełdowych ceny gazu ziemnego, były niższe niż 0 złotych za 1 MWh – do dnia 30 kwietnia danego roku kalendarzowego, za rok poprzedni.
 
 2. Prezes URE planuje wypłaty na pokrycie ujemnego salda, o którym mowa w art. 93 ust. 1 pkt 4 i ust. 2 pkt 3, oraz ujemnego salda, o którym mowa w art. 40 ust. 1 pkt 3 ustawy z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych, w roku następnym, biorąc pod uwagę:
 
@@ -3822,6 +4403,7 @@ source: pdf
 - **4)** maksymalną moc zainstalowaną elektryczną instalacji odnawialnego źródła energii, o których mowa w art. 70a ust. 1 i 2, dla których w następnym roku kalendarzowym Prezes URE może wydać zaświadczenia, o których mowa w art. 70b ust. 8, o ile została ona określona w przepisach wydanych na podstawie art. 70d ust. 2;
 - **4a)** maksymalną moc zainstalowaną elektryczną instalacji odnawialnego źródła energii, o których mowa w art. 70g, dla których w następnym roku kalendarzowym Prezes URE może wydać zaświadczenia, o których mowa w art. 70h ust. 5, o ile została ona określona w przepisach wydanych na podstawie art. 70i ust. 2;
 - **4b)** maksymalną ilość biometanu wytworzonego w instalacjach odnawialnego źródła energii służących do wytwarzania biometanu, o których mowa w art. 83l ust. 1, dla których w następnym roku kalendarzowym Prezes URE może wydać zaświadczenia, o których mowa w art. 83m ust. 8, o ile została ona określona w przepisach wydanych na podstawie art. 83r ust. 2;
+- **4c)** maksymalną ilość biometanu, która może zostać sprzedana w drodze aukcji biometanu w następnym roku kalendarzowym, określoną w przepisach wydanych na podstawie art. 83u ust. 5;
 - **5)** średnią cenę sprzedaży energii elektrycznej na rynku konkurencyjnym w poprzednim kwartale ogłoszoną przez Prezesa URE na podstawie art. 23 ust. 2 pkt 18a ustawy – Prawo energetyczne, wyliczoną jako średnia z trzech ostatnich kwartałów poprzedzających datę publikacji stawki opłaty, o której mowa w art. 95 ust. 1;
 - **6)** łączną ilość energii elektrycznej wytworzonej w morskich farmach wiatrowych i wprowadzonej do sieci przez wytwórców, którzy otrzymali decyzję, o której mowa w art. 18 ust. 1 ustawy z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych, lub których oferty wygrały aukcje, o których mowa w art. 26 ust. 1 tej ustawy.
 
@@ -4015,11 +4597,22 @@ source: pdf
 1. Przedsiębiorstwo energetyczne zajmujące się w obszarze danej sieci ciepłowniczej obrotem ciepłem lub chłodem lub wytwarzaniem ciepła lub chłodu i jego sprzedażą odbiorcom końcowym dokonuje zakupu oferowanego mu:
 
 - **1)** ciepła lub chłodu, wytworzonych w przyłączonych do tej sieci instalacjach odnawialnego źródła energii, w tym w instalacjach termicznego przekształcania odpadów, z wyłączeniem instalacji spalania wielopaliwowego stosujących paliwa kopalne,
-- **2)** ciepła odpadowego w rozumieniu art. 3 pkt 20i ustawy – Prawo energetyczne – w ilości nie większej niż zapotrzebowanie odbiorców końcowych tego przedsiębiorstwa przyłączonych do tej sieci.
+- **2)** ciepła odpadowego w rozumieniu art. 3 pkt 20i ustawy – Prawo energetyczne,
+- **3)** ciepła wytworzonego w kotłach elektrycznych konwertujących energię elektryczną z odnawialnych źródeł energii na ciepło – w ilości nie większej niż zapotrzebowanie odbiorców końcowych tego przedsiębiorstwa przyłączonych do tej sieci.
 
 1a. W przypadku gdy ciepło zostanie wytworzone w instalacji odnawialnego źródła energii wykorzystującej pompę ciepła, obowiązek zakupu dotyczy jedynie ciepła stanowiącego energię ze źródeł odnawialnych, za którą uznaje się energię aerotermalną, geotermalną, hydrotermalną lub otoczenia, wychwycone przez pompy ciepła, w ilości obliczonej według wzoru: E = Qusable * (1 – 1/SPF), gdzie poszczególne symbole oznaczają: E – ilość energii aerotermalnej, geotermalnej, hydrotermalnej lub otoczenia, wychwyconych przez pompy ciepła, która stanowi energię ze źródeł odnawialnych, Qusable – szacunkowe całkowite ciepło użytkowe wytworzone z pomp ciepła, dla których ustala się ilość energii aerotermalnej, geotermalnej, hydrotermalnej lub otoczenia, która stanowi energię ze źródeł odnawialnych, SPF – szacunkowy przeciętny współczynnik wydajności sezonowej dla pomp ciepła, dla których ustala się ilość energii aerotermalnej, geotermalnej, hydrotermalnej lub otoczenia, która stanowi energię ze źródeł odnawialnych.
 
 1b. Do obliczenia ilości energii ze źródeł odnawialnych w przypadku, o którym mowa w ust. 1a, bierze się pod uwagę wyłącznie energię aerotermalną, geotermalną, hydrotermalną lub otoczenia, wychwycone przez pompy ciepła spełniające kryterium szacunkowego przeciętnego współczynnika wydajności sezonowej, obliczonego według wzoru: SPF
+
+1c. W przypadku gdy ciepło zostanie wytworzone w kotle elektrycznym, obowiązek zakupu ciepła obejmuje całość ciepła wytworzonego w tym kotle elektrycznym z energii elektrycznej pochodzącej z odnawialnych źródeł energii dostarczonej do tego kotła:
+
+- **1)** na podstawie umowy sprzedaży energii elektrycznej wytworzonej z odnawialnego źródła energii, o której mowa w art. 5 ust. 2d ustawy – Prawo energetyczne, w której wytwórca zobowiązał się dostarczać energię elektryczną wytworzoną z odnawialnych źródeł energii w indywidualnie wskazanej instalacji, lub
+- **2)** przez krajowy system elektroenergetyczny z uwzględnieniem procentowego udziału energii elektrycznej z instalacji odnawialnych źródeł energii w roku poprzednim określonego zgodnie z ust. 1d,
+- **3)** bezpośrednio z instalacji odnawialnego źródła energii – przy czym warunkiem objęcia wytworzonego ciepła obowiązkiem zakupu jest opomiarowanie energii elektrycznej dostarczanej do kotła elektrycznego w sposób umożliwiający określenie ilości energii elektrycznej dostarczonej zgodnie z pkt 1–3.
+
+1d. Operator systemu przesyłowego elektroenergetycznego do dnia 28 lutego każdego roku udostępnia na swojej stronie internetowej informację o procentowym udziale energii elektrycznej z odnawialnych źródeł energii w krajowym systemie elektroenergetycznym w roku poprzednim, wyznaczonym jako stosunek sumarycznej ilości energii elektrycznej wytworzonej i wprowadzonej do sieci z odnawialnych źródeł energii w roku poprzednim do ilości sumarycznej energii elektrycznej wytworzonej i wprowadzonej do sieci przez wszystkie źródła energii elektrycznej w roku poprzednim.
+
+1e. Operatorzy systemu dystrybucyjnego elektroenergetycznego, na potrzeby wyznaczenia udziału energii elektrycznej z odnawialnych źródeł energii, o którym mowa w ust. 1d, przekazują operatorowi systemu przesyłowego elektroenergetycznego, w terminie do dnia 15 lutego każdego roku, informacje o ilości energii elektrycznej wytworzonej i wprowadzonej do sieci przez odnawialne źródła energii przyłączone do sieci dystrybucyjnej w roku poprzednim oraz informacje o ilości energii elektrycznej wytworzonej i wprowadzonej do sieci przez wszystkie źródła energii przyłączone do sieci dystrybucyjnej w roku poprzednim. W zakresie realizacji obowiązku, o którym mowa w zdaniu pierwszym, stosuje się odpowiednio przepis art. 9c ust. 3a ustawy – Prawo energetyczne, a operatorzy systemu dystrybucyjnego elektroenergetycznego, których sieć dystrybucyjna nie posiada bezpośrednich połączeń z siecią przesyłową, przekazują informacje, o których mowa w zdaniu pierwszym, do operatorów systemu dystrybucyjnego elektroenergetycznego, których sieć dystrybucyjna posiada bezpośrednie połączenia z siecią przesyłową, w terminie do dnia 31 stycznia każdego roku.
 
 2. Przedsiębiorstwo energetyczne zajmujące się przesyłaniem i dystrybucją ciepła na obszarze danego systemu ciepłowniczego jest obowiązane do wyrażenia zgody na przyłączenie instalacji, o której mowa w ust. 1, do sieci ciepłowniczej lub na zmianę warunków przyłączenia w celu przyłączenia takiej instalacji. Przyłączenie jest realizowane zgodnie z przepisami ustawy – Prawo energetyczne.
 
@@ -4029,7 +4622,7 @@ source: pdf
 
 2c. Prezes URE przeprowadza kontrolę warunków technicznych zakupu ciepła określonych w przepisach wydanych na podstawie ust. 3.
 
-3. Minister właściwy do spraw klimatu określi, w drodze rozporządzenia:
+3. Minister właściwy do spraw energii określi, w drodze rozporządzenia:
 
 - **1)** warunki techniczne i szczegółowy zakres realizacji obowiązku, o którym mowa w ust. 1,
 - **2)** sposób ustalania rzeczywistej ilości ciepła i chłodu oraz ciepła odpadowego w rozumieniu art. 3 pkt 20i ustawy – Prawo energetyczne objętych obowiązkiem, o którym mowa w ust. 1,
@@ -4102,7 +4695,7 @@ source: pdf
 
 **Art. 121.**
 
-1. Gwarancje pochodzenia wydaje się na pisemny wniosek wytwórcy energii elektrycznej, biometanu, ciepła albo chłodu, wodoru odnawialnego, biogazu lub biogazu rolniczego, wytworzonych z odnawialnych źródeł energii w instalacji odnawialnego źródła energii, z wyłączeniem mikroinstalacji, zwany dalej „wnioskiem o wydanie gwarancji pochodzenia”.
+1. Gwarancje pochodzenia wydaje się na pisemny lub elektroniczny wniosek wytwórcy energii elektrycznej, biometanu, ciepła albo chłodu, wodoru odnawialnego, biogazu lub biogazu rolniczego, wytworzonych z odnawialnych źródeł energii w instalacji odnawialnego źródła energii, z wyłączeniem mikroinstalacji, zwany dalej „wnioskiem o wydanie gwarancji pochodzenia”.
 
 2. Wniosek o wydanie gwarancji pochodzenia w przypadku:
 
@@ -4123,7 +4716,7 @@ source: pdf
     - **b)** rocznej wydajności instalacji odnawialnego źródła energii, w której został wytworzony biometan, wodór odnawialny, biogaz albo biogaz rolniczy – a także wskazanie wykorzystywanego w tych instalacjach rodzaju lub nośnika pierwotnego energii;
 
 - **3)** dane dotyczące ilości wprowadzonych do sieci lub wprowadzonych w innym miejscu odpowiednio energii elektrycznej, biometanu, ciepła albo chłodu, wodoru odnawialnego, biogazu albo biogazu rolniczego wytworzonych z odnawialnych źródeł energii w instalacjach odnawialnego źródła energii, a w przypadku energii wytworzonej w procesie konwersji energetycznej, o którym mowa w art. 120 ust. 7, również potwierdzenie przez podmiot, o którym mowa w art. 124 ust. 1 pkt 1, umorzenia gwarancji pochodzenia wydanej dla rodzaju lub nośnika pierwotnego energii wykorzystanego w tym procesie;
-- **4)** określenie okresu, obejmującego jeden lub więcej następujących po sobie miesięcy kalendarzowych danego roku, w którym odpowiednio energia elektryczna, biometan, ciepło albo chłód, wodór odnawialny, biogaz albo biogaz rolniczy zostały wytworzone z odnawialnych źródeł energii w instalacji odnawialnego źródła energii, ze wskazaniem daty rozpoczęcia i zakończenia ich wytwarzania, przy czym okres ten nie może być dłuższy niż 6 miesięcy;
+- **4)** określenie okresu, obejmującego jeden lub więcej następujących po sobie miesięcy kalendarzowych danego roku, w którym odpowiednio energia elektryczna, biometan, ciepło albo chłód, wodór odnawialny, biogaz albo biogaz rolniczy zostały wytworzone z odnawialnych źródeł energii w instalacji odnawialnego źródła energii, ze wskazaniem daty rozpoczęcia i zakończenia ich wytwarzania, przy czym okres ten nie może być dłuższy niż 12 miesięcy;
 - **5)** wskazanie, czy instalacja odnawialnego źródła energii określona w tym wniosku korzystała z mechanizmów i instrumentów wspierających wytwarzanie energii w instalacjach odnawialnego źródła energii;
 - **6)** wskazanie daty wytworzenia po raz pierwszy odpowiednio energii elektrycznej, biometanu, ciepła albo chłodu, wodoru odnawialnego, biogazu albo biogazu rolniczego z odnawialnych źródeł energii;
 - **7)** wskazanie rodzaju lub nośnika energii objętego tym wnioskiem oraz odnawialnego źródła energii, z których ta energia została wytworzona;
@@ -4136,8 +4729,8 @@ source: pdf
 5. Weryfikacji danych, o których mowa w ust. 3 pkt 1–4, 6 i 7, zawartych we wniosku o wydanie gwarancji pochodzenia w przypadku:
 
 - **1)** energii elektrycznej – dokonuje operator systemu dystrybucyjnego elektroenergetycznego lub operator systemu przesyłowego elektroenergetycznego, a w przypadku korzystania z linii bezpośredniej w rozumieniu art. 3 pkt 11f ustawy – Prawo energetyczne lub gdy energia elektryczna jest dostarczana bezpośrednio do instalacji odnawialnego źródła energii wytwarzającej wodór odnawialny lub biometan – jednostka akredytowana,
-- **2)** biometanu – dokonuje operator systemu dystrybucyjnego gazowego lub operator systemu przesyłowego gazowego, a w przypadku transportu środkami transportu innymi niż sieci gazowe lub w przypadku wykorzystania do tankowania pojazdów silnikowych bez konieczności jego transportu – jednostka akredytowana,
-- **3)** wodoru odnawialnego – dokonuje operator systemu przesyłowego gazowego, operator systemu dystrybucyjnego gazowego albo operator systemu wodorowego, a w przypadku transportu wodoru odnawialnego środkami transportu innymi niż sieci gazowe albo sieci wodorowe – jednostka akredytowana,
+- **2)** biometanu – dokonuje operator systemu dystrybucyjnego gazowego lub operator systemu przesyłowego gazowego – w zakresie danych, o których mowa w ust. 3 pkt 1 i 3, a w przypadku transportu środkami transportu innymi niż sieci gazowe lub w przypadku wykorzystania do tankowania pojazdów silnikowych bez konieczności jego transportu – jednostka akredytowana,
+- **3)** wodoru odnawialnego – dokonuje operator systemu przesyłowego gazowego – w zakresie danych, o których mowa w ust. 3 pkt 1 i 3, operator systemu dystrybucyjnego gazowego albo operator systemu wodorowego, a w przypadku transportu wodoru odnawialnego środkami transportu innymi niż sieci gazowe albo sieci wodorowe – jednostka akredytowana,
 - **4)** biogazu albo biogazu rolniczego transportowanych środkami transportu innymi niż sieci gazowe – dokonuje jednostka akredytowana,
 - **5)** ciepła albo chłodu – dokonuje przedsiębiorstwo energetyczne zajmujące się przesyłaniem lub dystrybucją ciepła albo chłodu, a w przypadku gdy ciepło albo chłód zostały wytworzone przez to przedsiębiorstwo – jednostka akredytowana – i w terminie 30 dni od dnia jego otrzymania przekazuje ten wniosek Prezesowi URE, wraz z potwierdzeniem, ustalonej na podstawie wskazań urządzeń pomiarowo-rozliczeniowych, ilości odpowiednio energii elektrycznej, biometanu, ciepła albo chłodu, wodoru odnawialnego, biogazu albo biogazu rolniczego wprowadzonych do sieci lub wprowadzonych w inne miejsce.
 
@@ -4149,7 +4742,7 @@ source: pdf
 
 7. Na potrzeby ustalenia rzeczywistej ilości biometanu, w celu wydania gwarancji pochodzenia, przyjmuje się w przypadku biometanu:
 
-- **1)** wprowadzanego do sieci gazowej – ilość potwierdzoną przez operatora systemu dystrybucyjnego gazowego lub operatora systemu przesyłowego gazowego, do którego sieci został wprowadzony biometan;
+- **1)** wprowadzanego do sieci gazowej – ilość biometanu potwierdzoną przez operatora systemu dystrybucyjnego gazowego lub operatora systemu przesyłowego gazowego, do którego sieci został wprowadzony biometan, określoną zgodnie z art. 92 ust. 11 albo 11 ;
 - **2)** wytworzonego w instalacji odnawialnego źródła energii z odnawialnych źródeł energii i transportowanego środkami transportu innymi niż sieci gazowe lub wykorzystywanego do tankowania pojazdów silnikowych bez konieczności jego transportu – wymagania dotyczące pomiarów, rejestracji i sposobu obliczania ilości wytworzonego biometanu, miejsce dokonywania pomiarów ilości oraz sposób przeliczania ilości wytworzonego biometanu na ilość energii wyrażoną w MWh, określone w przepisach wydanych na podstawie art. 62.
 
 8. Na potrzeby ustalenia rzeczywistej ilości ciepła albo chłodu wytworzonych i wprowadzonych do sieci ciepłowniczej albo chłodniczej, w celu wydania gwarancji pochodzenia, przyjmuje się wymagania dotyczące pomiarów, rejestracji i sposobu obliczania ilości wytworzonego ciepła albo chłodu w instalacjach odnawialnego źródła energii, w tym sposób przeliczania ilości wytworzonego ciepła lub chłodu na ilość energii wyrażoną w MWh, określone w przepisach wydanych na podstawie art. 61.
@@ -4261,7 +4854,7 @@ source: pdf
 
 9. Podmiot, o którym mowa w ust. 1, może organizować obrót gwarancjami pochodzenia.
 
-10. Posiadacz gwarancji pochodzenia, o której mowa w art. 123 ust. 1, wraz z wnioskiem o uznanie tej gwarancji pochodzenia przekazuje do Prezesa URE informacje dotyczące gwarancji objętej tym wnioskiem, odpowiadające danym zawartym we wniosku o wydanie gwarancji pochodzenia, o których mowa w art. 121 ust. 3.
+10. Wytwórca albo inny podmiot, na rzecz którego wytwórca zbył gwarancję pochodzenia, zwany dalej „posiadaczem gwarancji pochodzenia”, wraz z pisemnym lub elektronicznym wnioskiem o uznanie tej gwarancji pochodzenia przekazuje do Prezesa URE informacje dotyczące gwarancji objętej tym wnioskiem, odpowiadające danym zawartym we wniosku o wydanie gwarancji pochodzenia, o których mowa w art. 121 ust. 3.
 
 11. Posiadacz gwarancji pochodzenia, składając do podmiotu, o którym mowa w ust. 1, dyspozycję jej przeniesienia, podaje dane identyfikujące podmiot, na rzecz którego jest dokonywane przeniesienie.
 
@@ -4273,7 +4866,7 @@ source: pdf
 
 1. Poinformowanie odbiorcy końcowego o pochodzeniu energii elektrycznej, biometanu, ciepła, chłodu, biogazu, biogazu rolniczego albo wodoru odnawialnego, dla których wydano gwarancję pochodzenia, jest możliwe jedynie po jej uprzednim umorzeniu i uzyskaniu potwierdzenia wydanego na podstawie ust. 4.
 
-2. Posiadacz gwarancji pochodzenia, rozumiany jako wytwórca albo inny podmiot na rzecz którego wytwórca zbył gwarancję pochodzenia, dokonuje jej umorzenia przez złożenie w rejestrze gwarancji pochodzenia dyspozycji umorzenia.
+2. Posiadacz gwarancji pochodzenia dokonuje jej umorzenia przez złożenie w rejestrze gwarancji pochodzenia dyspozycji umorzenia.
 
 3. Umorzenie gwarancji pochodzenia następuje z chwilą zarejestrowania dyspozycji umorzenia w rejestrze gwarancji pochodzenia.
 
@@ -4426,11 +5019,15 @@ source: pdf
 
 2. Informacje, o których mowa w ust. 1, udostępnia się w formie ustnej, pisemnej lub elektronicznej.
 
-**Art. 133.** Minister właściwy do spraw energii przy udziale jednostek samorządu terytorialnego opracowuje programy informacyjne, doradcze lub szkoleniowe informujące społeczeństwo o korzyściach i rozwiązaniach praktycznych związanych z rozwojem i wykorzystaniem energii z odnawialnych źródeł energii.
+**Art. 133.** Minister właściwy do spraw energii przy udziale jednostek samorządu terytorialnego, ich związków, zrzeszeń gmin oraz związków metropolitalnych opracowuje programy informacyjne, doradcze lub szkoleniowe informujące społeczeństwo o korzyściach i rozwiązaniach praktycznych związanych z rozwojem i wykorzystaniem energii z odnawialnych źródeł energii.
 
 **Art. 134.** Minister właściwy do spraw klimatu zapewnia dostęp do informacji i wytycznych o sposobach optymalnego połączenia instalacji odnawialnych źródeł energii, wysoko efektywnych technologii oraz systemów grzewczych i chłodniczych.
 
-**Art. 135.** Dla celów statystycznych przez energię ze źródeł odnawialnych rozumie się energię wytworzoną ze źródeł, o których mowa w art. 2 pkt 22.
+**Art. 135.**
+
+1. Dla celów statystycznych przez energię ze źródeł odnawialnych rozumie się energię wytworzoną ze źródeł, o których mowa w art. 2 pkt 22.
+
+2. Ciepła wytworzonego w urządzeniach, o których mowa w art. 116 ust. 1c, nie uwzględnia się do krajowego celu OZE.
 
 #### Rozdział 6a Potwierdzanie spełnienia kryteriów zrównoważonego rozwoju oraz kryteriów ograniczenia emisji gazów cieplarnianych dla biopłynów i paliw z biomasy
 
@@ -4500,19 +5097,19 @@ source: pdf
 
 - **1)** posiada:
     - **a)** pełną zdolność do czynności prawnych oraz korzysta z pełni praw publicznych,
-    - **b)** dokument potwierdzający kwalifikacje związane z instalowaniem urządzeń lub instalacji sanitarnych, energetycznych, grzewczych, chłodniczych lub elektrycznych lub
-    - **c)** udokumentowane trzyletnie doświadczenie zawodowe w zakresie instalowania lub modernizacji urządzeń i instalacji sanitarnych, energetycznych, grzewczych, chłodniczych lub elektrycznych, lub
-    - **d)** świadectwo ukończenia co najmniej dwusemestralnych studiów podyplomowych lub równorzędnych, których program dotyczył zagadnień zawartych w zakresie programowym szkoleń określonym w przepisach wydanych na podstawie art. 152 pkt 2, lub
-    - **e)** zaświadczenie o ukończeniu szkolenia u producenta danego rodzaju instalacji odnawialnego źródła energii, które w części teoretycznej i praktycznej zawierało zagadnienia w zakresie projektowania, instalowania, konserwacji, modernizacji i utrzymania w należytym stanie technicznym instalacji odnawialnego źródła energii;
+    - **b)** (uchylona)
+    - **c)** (uchylona)
+    - **d)** (uchylona)
+    - **e)** (uchylona)
 
 - **2)** nie był skazany prawomocnym wyrokiem sądu za przestępstwo umyślne przeciwko wiarygodności dokumentów i obrotowi gospodarczemu;
-- **3)** ukończył szkolenie podstawowe dla osób ubiegających się o wydanie certyfikatu instalatora mikroinstalacji, małej instalacji, której łączna moc zainstalowana elektryczna jest mniejsza niż 500 kW, albo o mocy osiągalnej cieplnej w skojarzeniu nie większej niż 900 kW, w której łączna moc zainstalowana elektryczna jest mniejsza niż 500 kW lub instalacji odnawialnego źródła energii o łącznej mocy zainstalowanej cieplnej nie większej niż 600 kW, poświadczone zaświadczeniem, przeprowadzone przez akredytowanego organizatora szkoleń, o którym mowa w art. 146 ust. 1 lub w art. 153 ust. 1, w zakresie dotyczącym instalowania danego rodzaju instalacji odnawialnego źródła energii;
+- **3)** ukończył szkolenie podstawowe dla osób ubiegających się o wydanie certyfikatu instalatora mikroinstalacji, małej instalacji, której łączna moc zainstalowana elektryczna jest mniejsza niż 500 kW, albo o mocy osiągalnej cieplnej w skojarzeniu nie większej niż 900 kW, w której łączna moc zainstalowana elektryczna jest mniejsza niż 500 kW lub instalacji odnawialnego źródła energii o łącznej mocy zainstalowanej cieplnej nie większej niż 600 kW, poświadczone zaświadczeniem, przeprowadzone przez akredytowanego organizatora szkoleń, o którym mowa w art. 146 ust. 1 lub w art. 153 ust. 1, w zakresie dotyczącym instalowania danego rodzaju instalacji odnawialnego źródła energii albo posiada dyplom ukończenia studiów w zakresie instalacji odnawialnego źródła energii albo urządzeń i instalacji sanitarnych, energetycznych, elektroenergetycznych, grzewczych, chłodniczych, cieplnych i klimatyzacyjnych lub elektrycznych;
 - **4)** złożył z wynikiem pozytywnym egzamin przeprowadzony przez komisję egzaminacyjną, o której mowa w art. 137 ust. 2, odpowiednio dla danego rodzaju instalacji odnawialnego źródła energii, nie później niż w terminie 12 miesięcy od dnia ukończenia szkolenia podstawowego.
 
 4. Instalatorowi, który posiada:
 
-- **1)** dyplom zawodowy albo dyplom potwierdzający kwalifikacje zawodowe, w zawodzie technik urządzeń i systemów energetyki odnawialnej wydany na podstawie przepisów ustawy z dnia 7 września 1991 r. o systemie oświaty (Dz. U. z 2025 r. poz. 881 i 1019) lub
-- **2)** dyplom ukończenia studiów na kierunku związanym z kształceniem w zakresie instalacji odnawialnego źródła energii albo urządzeń i instalacji sanitarnych, energetycznych, elektroenergetycznych, grzewczych, chłodniczych, cieplnych i klimatyzacyjnych lub elektrycznych – w okresie 5 lat od dnia otrzymania tych dyplomów może być wydany certyfikat, jeżeli spełnia on warunki określone w ust. 3 pkt 1 lit. a oraz w pkt 2.
+- **1)** dyplom zawodowy albo dyplom potwierdzający kwalifikacje zawodowe, w zawodzie technik urządzeń i systemów energetyki odnawialnej wydany na podstawie przepisów ustawy z dnia 7 września 1991 r. o systemie oświaty (Dz. U. z 2025 r. poz. 881 i 1019)
+- **2)** (uchylony) – w okresie 5 lat od dnia otrzymania tych dyplomów może być wydany certyfikat, jeżeli spełnia on warunki określone w ust. 3 pkt 1 lit. a oraz w pkt 2.
 
 5. W przypadku gdy instalator ubiega się o wydanie certyfikatu po 5 latach od dnia otrzymania dyplomów, o których mowa w ust. 4, certyfikat może być mu wydany, jeżeli ukończy szkolenie przypominające w terminie 12 miesięcy poprzedzających dzień złożenia wniosku o wydanie certyfikatu.
 
@@ -4549,7 +5146,7 @@ source: pdf
 
 2. Do wniosku o wydanie certyfikatu wnioskodawca dołącza:
 
-- **1)** kopię dokumentów potwierdzających spełnienie wymagań, o których mowa w art. 136 ust. 3 pkt 1 lit. b, c, d lub e albo w ust. 4;
+- **1)** kopię dokumentów potwierdzających spełnienie wymagań, o których mowa w art. 136 ust. 4;
 - **2)** oświadczenie o wyrażeniu zgody albo o odmowie ujawnienia w rejestrze, o którym mowa w art. 158 ust. 1 pkt 1, informacji dotyczących miejsca pracy albo wykonywania działalności gospodarczej przez instalatora.
 
 3. Do wniosku o wydanie certyfikatu wnioskodawca dołącza oświadczenie następującej treści: „Świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny oświadczam, że posiadam pełną zdolność do czynności prawnych, korzystam z pełni praw publicznych i nie byłem skazany prawomocnym wyrokiem za przestępstwo przeciwko wiarygodności dokumentów i obrotowi gospodarczemu.”; klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń.
@@ -4700,7 +5297,7 @@ source: pdf
 
 2. Prezes UDT cofa udzieloną akredytację, w przypadku negatywnego wyniku okresowej weryfikacji, o której mowa w art. 149 ust. 2.
 
-**Art. 152.** Minister właściwy do spraw energii określi, w drodze rozporządzenia:
+**Art. 152.** Minister właściwy do spraw klimatu określi, w drodze rozporządzenia:
 
 - **1)** szczegółowe warunki udzielania akredytacji organizatorowi szkoleń oraz sposób jej okresowej weryfikacji, wzór wniosku o udzielenie akredytacji, wzór zgłoszenia, o którym mowa w art. 153 ust. 1 pkt 1, oraz wzór zaświadczenia potwierdzającego ukończenie szkolenia,
 - **2)** zakres programowy szkoleń podstawowych i przypominających, części teoretycznej i praktycznej, obejmujący minimalny zakres wiedzy i umiejętności odpowiednio dla danego rodzaju instalacji, o których mowa w art. 136 ust. 2, dla osób ubiegających się o wydanie lub przedłużenie ważności certyfikatu,
@@ -5200,19 +5797,21 @@ source: pdf
 - **13)** nie przekazuje towarowemu domowi maklerskiemu lub domowi maklerskiemu deklaracji, o której mowa w art. 57 ust. 1, lub przekazuje deklarację niezgodną ze stanem faktycznym;
 - **14)** wytwarza energię elektryczną lub ciepło z odnawialnych źródeł energii w małej instalacji bez wpisu do rejestru wytwórców energii w małej instalacji lub niezgodnie z treścią tego wpisu;
 - **14a)** wytwarza biogaz na potrzeby biometanu lub wytwarza biometan z biogazu bez wpisu do rejestru wytwórców biogazu, lub niezgodnie z treścią tego wpisu;
-- **15)** po wypełnieniu zobowiązania, o którym mowa w:
-    - **a)** art. 79 ust. 3 pkt 8, albo po wypełnieniu tego zobowiązania z uwzględnieniem przedłużenia terminu, o którym mowa w art. 79a ust. 1, dokonał sprzedaży energii elektrycznej w ramach systemu aukcyjnego poniżej 85 % ilości tej energii określonej w ofercie, w okresach rozliczeniowych wskazanych w art. 83 ust. 2, lub
-    - **b)** art. 83h ust. 3 pkt 5, dokonał sprzedaży energii elektrycznej w ramach aukcji na wsparcie operacyjne poniżej 85 % ilości tej energii określonej w ofercie, w okresie rozliczeniowym wskazanym w art. 83f – z wyłączeniem przypadków, w których do wytworzenia energii nie doszło w następstwie okoliczności, o których mowa w art. 83 ust. 3b;
+- **15)** po wypełnieniu zobowiązania, o którym mowa w: <15a) po wypełnieniu zobowiązania, o którym mowa w art. 83zb ust. 3 pkt 9, dokonał sprzedaży biometanu w aukcji biometanu poniżej 60 % ilości tego biometanu określonej w ofercie, w okresach rozliczeniowych wskazanych w art. 83zg ust. 2, z wyłączeniem przypadków, w których do sprzedaży biometanu w ramach aukcji biometanu nie doszło w następstwie okoliczności, wymienionych w art. 83zg ust. 3, przy czym na potrzeby rozliczenia obowiązku sprzedaży zalicza się również ilość biometanu wytworzonego w instalacji odnawialnego źródła energii w okresach, o których mowa w art. 93 ust. 3 pkt 2, dla którego średnie ważone wolumenem transakcji sesyjnych giełdowych ceny gazu ziemnego, o których mowa w art. 93 ust. 3 pkt 2, były niższe niż 0 złotych za 1 MWh;> [16) nie przekazuje w terminie Prezesowi URE informacji, o której mowa w art. 39 ust. 7 i 9, art. 39a ust. 7, 9 i 11, art. 70b ust. 11a, art. 83 ust. 1 pkt 2, art. 83m ust. 11 i art. 83q ust. 6, 8 i 10, lub przekazuje nieprawdziwą informację;]
+    - **a)** art. 79 ust. 3 pkt 8, albo po wypełnieniu tego zobowiązania z uwzględnieniem przedłużenia terminu, o którym mowa w art. 79a ust. 1, dokonał sprzedaży energii elektrycznej w ramach systemu aukcyjnego poniżej 85 % ilości tej energii określonej w ofercie, a w przypadku instalacji odnawialnego źródła energii wykorzystujących do wytwarzania energii elektrycznej biomasę albo biogaz, albo biogaz rolniczy – poniżej 65 % ilości tej energii określonej w ofercie, w okresach rozliczeniowych wskazanych w art. 83 ust. 2, lub
+    - **b)** art. 83h ust. 3 pkt 5, dokonał sprzedaży energii elektrycznej w ramach aukcji na wsparcie operacyjne poniżej 85 % ilości tej energii określonej w ofercie, a w przypadku instalacji odnawialnego źródła energii wykorzystujących do wytwarzania energii elektrycznej biomasę albo biogaz, albo biogaz rolniczy – poniżej 65 % ilości tej energii określonej w ofercie, w okresie rozliczeniowym wskazanym w art. 83f – z wyłączeniem przypadków, w których do wytworzenia energii nie doszło w następstwie okoliczności, o których mowa w art. 83 ust. 3b, przy czym na potrzeby rozliczenia obowiązku sprzedaży zalicza się również ilość energii elektrycznej wytworzonej w instalacji odnawialnego źródła energii w godzinach dostawy, o których mowa w art. 93 ust. 3, dla których średnie ważone wolumenem transakcji sesyjnych giełdowych ceny energii elektrycznej z rynku, o którym mowa w art. 93 ust. 3, były niższe niż 0 złotych za 1 MWh;
 
-- **16)** nie przekazuje w terminie Prezesowi URE informacji, o której mowa w art. 39 ust. 7 i 9, art. 39a ust. 7, 9 i 11, art. 70b ust. 11a, art. 83 ust. 1 pkt 2, art. 83m ust. 11 i art. 83q ust. 6, 8 i 10, lub przekazuje nieprawdziwą informację;
+- **16)** nie przekazuje w terminie Prezesowi URE informacji, o której mowa w art. 39 ust. 7, 9 i 11, art. 39a ust. 7, 9 i 11, art. 70b ust. 11a, art. 83 ust. 1 pkt 2 i 5, art. 83m ust. 11, art. 83q ust. 6, 8 i 10, art. 83zd ust. 10, art. 83zf ust. 7 i 10 i art. 83zg ust. 1, lub przekazuje nieprawdziwą informację;
 - **16a)** nie przekazuje w terminie Prezesowi URE oświadczeń, o których mowa w art. 70b ust. 11b pkt 1 i 2 i art. 83 ust. 1 pkt 4 lit. a i b, lub opinii, o których mowa w art. 70b ust. 11b pkt 3 i art. 83 ust. 1 pkt 4 lit. c;
+- **16b)** nie przekazuje w terminie Prezesowi URE dokumentów, o których mowa w art. 70b ust. 11 ;
 - **17)** utrudnia przeprowadzenie kontroli wykonywanej przez Prezesa URE;
 - **18)** nie przekazuje w terminie Prezesowi URE informacji, o której mowa w art. 44 ust. 15, lub podaje nieprawdziwą informację;
 - **19)** (uchylony)
 - **20)** wytwarza biogaz rolniczy lub biometan z biogazu rolniczego w instalacji odnawialnego źródła energii lub wytwarza energię elektryczną z biogazu rolniczego w instalacji odnawialnego źródła energii innej niż mikroinstalacja bez wpisu do rejestru wytwórców biogazu rolniczego, o którym mowa w art. 23, lub niezgodnie z treścią tego wpisu;
 - **21)** wytwarza biopłyny lub wytwarza energię elektryczną wyłącznie z biopłynów bez wpisu do rejestru wytwórców biopłynów, o którym mowa w art. 34 ust. 1, lub niezgodnie z treścią tego wpisu;
-- **22)** nie przekazuje w terminie Dyrektorowi Generalnemu KOWR sprawozdania, o którym mowa w art. 22 ust. 1, art. 25 pkt 6, art. 35 ust. 1 pkt 6 lub art. 38m pkt 2, lub podaje w tym sprawozdaniu nieprawdziwe informacje;
+- **22)** nie przekazuje w terminie Dyrektorowi Generalnemu KOWR sprawozdania, o którym mowa w art. 22 ust. 1, art. 25 pkt 6, lub art. 35 ust. 1 pkt 6, lub podaje w tym sprawozdaniu nieprawdziwe informacje;
 - **23)** nie przekazuje w terminie informacji, o których mowa w art. 20 ust. 1–3, w art. 28 ust. 1, lub podaje nieprawdziwe informacje;
+- **23a)** nie przestrzega obowiązków, o których mowa w art. 25 pkt 3, 3a lub 3b;
 - **24)** utrudnia przeprowadzenie kontroli, o której mowa w art. 33, art. 34 ust. 1 lub art. 38n;
 - **25)** nie przekazuje Prezesowi URE informacji lub oświadczenia, o których mowa w art. 54;
 - **26)** (uchylony)
@@ -5241,6 +5840,8 @@ source: pdf
 
 7. Do postępowania w sprawie kar pieniężnych, o których mowa w art. 168 pkt 30, stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111, z późn. zm. ), z tym że uprawnienia organów podatkowych przysługują wojewódzkiemu inspektorowi ochrony środowiska.
 
+8. W przypadku wydania decyzji, o której mowa w ust. 1 pkt 2, w sprawie nałożenia kary, o której mowa w art. 168 pkt 23a, po raz pierwszy, wytwórca objęty tą decyzją nie podlega karze za złożenie fałszywego oświadczenia, o którym mowa w art. 45 ust. 2 pkt 7, art. 70b ust. 3 pkt 6, art. 70h ust. 3 pkt 6, art. 79 ust. 3 pkt 9 lub art. 83h ust. 3 pkt 7.
+
 **Art. 170.**
 
 1. Wysokość kary pieniężnej wymierzonej w przypadkach określonych w art. 168 pkt 1–5, 7, 9a, 10, 11a oraz 25 nie może być wyższa niż 15 % przychodu ukaranego podmiotu, osiągniętego w poprzednim roku podatkowym, a jeżeli kara pieniężna jest związana z działalnością gospodarczą wykonywaną na podstawie koncesji albo wpisu do rejestru działalności regulowanej, wysokość kary nie może być wyższa niż 15 % przychodu ukaranego przedsiębiorcy, wynikającego z prowadzonej działalności koncesjonowanej albo działalności wykonywanej na podstawie wpisu do rejestru działalności regulowanej, osiągniętego w poprzednim roku podatkowym.
@@ -5251,22 +5852,24 @@ source: pdf
 - **2)** w zakresie nieprzestrzegania obowiązku, o którym mowa w art. 42 ust. 1, obliczona według wzoru: K = C  (E − E ), gdzie poszczególne symbole oznaczają: K – minimalną wysokość kary pieniężnej, wyrażoną w złotych, C – średnią cenę sprzedaży energii elektrycznej w poprzednim roku kalendarzowym ogłoszoną przez Prezesa URE, na podstawie art. 23 ust. 2 pkt 18 lit. b ustawy – Prawo energetyczne, wyrażoną w złotych za 1 MWh, E – ilość oferowanej do zakupu energii elektrycznej wytworzonej w instalacji odnawialnego źródła energii, wyrażoną w MWh, E – ilość zakupionej energii elektrycznej wytworzonej w instalacji odnawialnego źródła energii w danym roku, wyrażoną w MWh;
 - **3)** w zakresie nieprzestrzegania obowiązku, o którym mowa w art. 53a ust. 1, obliczona według następującego wzoru: K = 10 000 zł + (OpW – OpWU) gdzie poszczególne symbole oznaczają: K – wysokość kary pieniężnej, wyrażoną w złotych, OpW – opłatę wyrównawczą, obliczoną zgodnie z art. 53a ust. 4, wyrażoną w złotych, OpWU – uiszczoną opłatę wyrównawczą, wyrażoną w złotych.
 
-2a. W przypadku gdy przed wydaniem decyzji o nałożeniu kary pieniężnej w zakresie nieprzestrzegania obowiązku, w przypadku określonym w art. 168 pkt 1, z jakichkolwiek przyczyn nie można ustalić przychodu za rok kalendarzowy poprzedzający rok nałożenia kary pieniężnej lub dokonanie tych ustaleń jest znacząco utrudnione, Prezes URE, nakładając karę pieniężną, uwzględnia ostatni ustalony przychód wynikający z prowadzonej działalności koncesjonowanej albo działalności wykonywanej na podstawie wpisu do rejestru działalności regulowanej osiągnięty przez ukarany podmiot.
+2a. W przypadku gdy przed wydaniem decyzji o nałożeniu kary pieniężnej w zakresie nieprzestrzegania obowiązku, w przypadkach określonych w art. 168 pkt 1–5, 7, 9a, 10, 11a i 25, z jakichkolwiek przyczyn nie można ustalić przychodu za rok kalendarzowy poprzedzający rok nałożenia kary pieniężnej lub dokonanie tych ustaleń jest znacząco utrudnione, Prezes URE, nakładając karę pieniężną, uwzględnia ostatni ustalony przychód wynikający z prowadzonej działalności koncesjonowanej albo działalności wykonywanej na podstawie wpisu do rejestru działalności regulowanej osiągnięty przez ukarany podmiot.
 
 3. Wysokość kary pieniężnej wymierzonej w przypadkach określonych w art. 168 pkt 6 i 8 nie może być wyższa niż 15 % przychodu ukaranego podmiotu, osiągniętego w poprzednim roku podatkowym, a jeżeli kara pieniężna związana jest z działalnością gospodarczą wykonywaną na podstawie koncesji albo wpisu do rejestru działalności regulowanej, wysokość kary nie może być niższa niż 1 % i nie wyższa niż 15 % przychodu ukaranego przedsiębiorcy, wynikającego z wykonywanej działalności koncesjonowanej albo działalności prowadzonej na podstawie wpisu do rejestru działalności regulowanej, osiągniętego w poprzednim roku podatkowym.
 
 4. Wysokość kary pieniężnej wymierzonej w przypadkach określonych w art. 168:
 
 - **1)** pkt 9 i 17, wynosi nie więcej niż 10 000 zł;
-- **2)** pkt 11, 11b, 12, 14, 14a, 16, 16a i 18, wynosi nie więcej niż 1000 zł;
+- **2)** pkt 11, 11b, 12, 14, 14a, 16–16b i 18, wynosi nie więcej niż 1000 zł;
 - **3)** (uchylony)
 
 5. Wysokość kary pieniężnej wymierzonej w przypadku, o którym mowa w art. 168 pkt 13, nie może być niższa niż wysokość opłaty zastępczej nieuiszczonej przez towarowy dom maklerski lub dom maklerski, obliczonej według wzoru, o którym mowa w art. 56, w stosunku do energii elektrycznej zużytej przez przedsiębiorstwo energetyczne na własny użytek, a niewskazanej w deklaracji, o której mowa w art. 57 ust. 1.
 
 6. Wysokość kary pieniężnej wymierzanej w przypadku, o którym mowa w:
 
-- **1)** art. 168 pkt 15 lit. a, oblicza się według wzoru: 𝐾 = 0,5 ×[Csz ×(𝐸 −𝐸 )] , gdzie poszczególne symbole oznaczają: K – wysokość kary pieniężnej wyrażoną w złotych, Csz – cenę skorygowaną, wyrażoną w zł za MWh, zwaloryzowaną zgodnie z art. 92 ust. 10, stanowiącą cenę zakupu energii elektrycznej, o której mowa w art. 92 ust. 1, lub podstawę wypłaty ujemnego salda obliczonego zgodnie z art. 93 ust. 1 pkt 4 albo ust. 2 pkt 3, w wysokości obowiązującej wytwórcę w ostatnim dniu okresu rozliczeniowego, o którym mowa w art. 83 ust. 2, E – ilość energii elektrycznej z odnawialnych źródeł energii, jaką wytwórca zobowiązał się wytworzyć, wprowadzić do sieci i sprzedać po zamknięciu sesji aukcji, w okresie rozliczeniowym określonym w art. 83 ust. 2, wyrażoną w MWh, E – ilość sprzedanej w ramach systemu aukcyjnego energii elektrycznej z odnawialnych źródeł energii w okresie rozliczeniowym określonym w art. 83 ust. 2, wyrażoną w MWh;
+- **1)** art. 168 pkt 15 lit. a, oblicza się według wzoru: 𝐾 = 0,5 ×[Csz ×(𝐸 −𝐸 )], gdzie poszczególne symbole oznaczają: K – wysokość kary pieniężnej wyrażoną w złotych, Csz – cenę skorygowaną, wyrażoną w zł za MWh, zwaloryzowaną zgodnie z art. 92 ust. 10, stanowiącą cenę zakupu energii elektrycznej, o której mowa w art. 92 ust. 1, lub podstawę wypłaty ujemnego salda obliczonego zgodnie z art. 93 ust. 1 pkt 4 albo ust. 2 pkt 3, w wysokości obowiązującej wytwórcę w ostatnim dniu okresu rozliczeniowego, o którym mowa w art. 83 ust. 2, E – ilość energii elektrycznej z odnawialnych źródeł energii, jaką wytwórca zobowiązał się wytworzyć, wprowadzić do sieci i sprzedać po zamknięciu sesji aukcji, w okresie rozliczeniowym określonym w art. 83 ust. 2, wyrażoną w MWh, E – ilość sprzedanej w ramach systemu aukcyjnego energii elektrycznej z odnawialnych źródeł energii w okresie rozliczeniowym określonym w art. 83 ust. 2, wyrażoną w MWh;
 - **2)** art. 168 pkt 15 lit. b, oblicza się według wzoru: 𝐾 = 0,5 [𝐶 × (𝐸 − 𝐸 )], gdzie poszczególne symbole oznaczają: K – wysokość kary pieniężnej wyrażoną w złotych, C – cenę, wyrażoną w zł za MWh, o której mowa w art. 83h ust. 3 pkt 3, obowiązującą na dzień złożenia oferty, o której mowa w art. 83h ust. 2, E – ilość energii elektrycznej z odnawialnych źródeł energii, jaką wytwórca zobowiązał się wytworzyć, wprowadzić do sieci i sprzedać po zamknięciu sesji aukcji na wsparcie operacyjne, w okresie rozliczeniowym określonym w art. 83e ust. 2, wyrażoną w MWh, E – ilość sprzedanej w ramach aukcji na wsparcie operacyjne energii elektrycznej z odnawialnych źródeł energii w okresie rozliczeniowym określonym w art. 83e ust. 2, wyrażoną w MWh.
+
+6a. Wysokość kary pieniężnej wymierzonej w przypadku, o którym mowa w art. 168 pkt 15a, oblicza się według wzoru: K = 0,5 x [Csz x (E − E )], gdzie poszczególne symbole oznaczają: K – wysokość kary pieniężnej wyrażoną w złotych, Csz – cenę skorygowaną, wyrażoną w złotych za MWh energii zawartej w biometanie, zwaloryzowaną zgodnie z art. 92 ust. 10, stanowiącą podstawę wypłaty ujemnego salda obliczonego zgodnie z art. 93 ust. 2 pkt 3, w wysokości obowiązującej wytwórcę w ostatnim dniu okresu rozliczeniowego określonego w art. 83zg ust. 2, E – ilość biometanu, jaką wytwórca zobowiązał się wytworzyć, wprowadzić do sieci i sprzedać po zamknięciu sesji aukcji biometanu, w okresie rozliczeniowym określonym w art. 83zg ust. 2, wyrażoną w MWh energii zawartej w biometanie, EWA – ilość biometanu sprzedanego w ramach aukcji biometanu w okresie rozliczeniowym określonym w art. 83zg ust. 2, wyrażoną w MWh energii zawartej w biometanie.
 
 7. Wysokość kary pieniężnej wymierzonej w przypadkach określonych w art. 168:
 
@@ -5274,6 +5877,12 @@ source: pdf
 - **2)** pkt 22 i 23 – wynosi nie więcej niż 1000 złotych;
 - **3)** pkt 27 – wynosi nie więcej niż 1000 złotych za każdy 1 MW łącznej mocy zainstalowanej elektrycznej instalacji odnawialnego źródła energii i jednostek wytwórczych w rozumieniu art. 3 pkt 43 ustawy – Prawo energetyczne należących do członków tego klastra energii;
 - **4)** pkt 30 – wynosi od 5000 zł do 1 000 000 zł.
+
+8. Wysokość kary pieniężnej wymierzonej w przypadku określonym w art. 168 pkt 23a, w przypadku:
+
+- **1)** instalacji odnawialnego źródła energii wpisanej do rejestru wytwórców biogazu rolniczego wynosi 0,025 złotego za każdy m rocznej wydajności tej instalacji na dzień stwierdzenia naruszenia, w której jest wytwarzany biogaz rolniczy, w odniesieniu do każdego kwartału roku w którym doszło do naruszenia, a w przypadku gdy wytwórca nie posiada instalacji w której wytwarzany jest biogaz rolniczy, 100 złotych za każdy 1 kW łącznej mocy instalacji odnawialnego źródła energii wpisanej do rejestru wytwórców biogazu rolniczego na dzień stwierdzenia naruszenia, w której jest wytwarzana energia elektryczna z biogazu rolniczego lub biometan z biogazu rolniczego, w odniesieniu do każdego kwartału roku w którym doszło do naruszenia;
+- **2)** mikroinstalacji biogazu rolniczego wynosi 0,025 złotego za każdy m rocznej wydajności tej mikroinstalacji biogazu rolniczego na dzień stwierdzenia naruszenia, w której jest wytwarzany biogaz rolniczy, w odniesieniu do każdego kwartału roku w którym doszło do naruszenia;
+- **3)** mikroinstalacji, w której jest wytwarzana energia elektryczna z biogazu rolniczego wynosi 100 złotych za każdy 1 kW łącznej mocy zainstalowanej elektrycznej tej mikroinstalacji na dzień stwierdzenia naruszenia w odniesieniu do każdego kwartału roku, w którym doszło do naruszenia.
 
 **Art. 171.** Organy, o których mowa w art. 169 ust. 1, w terminie do dnia 31 marca każdego roku, przekazują ministrowi właściwemu do spraw klimatu sprawozdanie zawierające informacje o liczbie i wysokości wymierzonych kar pieniężnych za rok poprzedni.
 
@@ -5498,6 +6107,14 @@ source: pdf
 
 - **1)** biomasy roślinnej z terenów innych niż zaewidencjonowane jako rolne bez względu na sposób jej zakwalifikowania zgodnie z przepisami wydanymi na podstawie art. 4 ust. 3 ustawy z dnia 14 grudnia 2012 r. o odpadach;
 - **2)** produktów lub substancji powstałych w wyniku poddania recyklingowi lub innemu odzyskowi: odpadów komunalnych, odpadów ze składowisk odpadów lub ścieków z oczyszczalni ścieków.
+
+**Art. 184q.** Rada Ministrów określi, w drodze rozporządzenia, do dnia 31 maja 2027 r., maksymalne ilości i wartości biometanu, które mogą zostać sprzedane w drodze aukcji biometanu w 2027 r., biorąc pod uwagę:
+
+- **1)** politykę energetyczną państwa oraz dotychczasowy udział biometanu wytworzonego w instalacjach odnawialnego źródła energii zużywanych w elektroenergetyce, w ciepłownictwie oraz w transporcie;
+- **2)** bezpieczeństwo funkcjonowania systemu gazowego i elektroenergetycznego, jak również zobowiązania wynikające z umów międzynarodowych;
+- **3)** potrzebę ochrony środowiska naturalnego, w tym zmniejszenia zanieczyszczenia azotem pochodzenia rolniczego, a także redukcji emisji zanieczyszczeń atmosferycznych, w szczególności metanu;
+- **4)** potrzebę zapewnienia zrównoważonego gospodarowania zasobami wodnymi;
+- **5)** cele gospodarcze i społeczne, w tym udział wykorzystywanych technologii do wytwarzania biometanu z odnawialnych źródeł energii w tworzeniu nowych miejsc pracy.
 
 #### Rozdział 11 Przepisy przejściowe
 
@@ -5907,6 +6524,6 @@ source: pdf
     - **b)** art. 106–115, które wchodzą w życie z dniem 1 października 2015 r.,
     - **c)** art. 41 ust. 14 i 19, art. 53 ust. 4, art. 72, art. 73 ust. 7 oraz art. 77 ust. 1, które wchodzą w życie z dniem 1 stycznia 2016 r.;
 
-- **2)** art. 179 pkt 5 i 7–10, art. 188, art. 189 oraz art. 206, które wchodzą w życie dniem następującym po dniu ogłoszenia. Załącznik do ustawy z dnia 20 r. (Dz. U. z 2026 r. poz. 68) , Do chłodzenia (powietrza lub wody) za pomocą agregatów absorpcyjnych jest wykorzystywane ciepło lub ciepło odpadowe. Dlatego należy obliczać wyłącznie emisje związane z energią wytwarzaną na MJ ciepła, bez względu na to, czy rzeczywistym końcowym zastosowaniem energii jest ogrzewanie czy chłodzenie za pomocą agregatów absorpcyjnych. Wzór służący do obliczenia emisji gazów cieplarnianych spowodowanych wydobyciem surowców e opisuje przypadki, w których dany surowiec jest przekształcany w biopaliwa jednym etapie. W przypadku bardziej złożonych łańcuchów dostaw do obliczania emisji cieplarnianych spowodowanych wydobyciem lub uprawą surowców e są potrzebne dostosowania dla produktów pośrednich. Grunty uprawne zgodnie z definicją Międzyrządowego Zespołu do spraw Zmian Klimatu Uprawy wieloletnie definiuje się jako uprawy wieloletnie z łodygami zwykle niepodlegającymi corocznym zbiorom, takie jak zagajnik o krótkiej rotacji i uprawy palmy olejowej. Ustawa z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze wdraża dyrektywę Parlamentu Europejskiego i Rady 2009/31/WE z dnia 23 kwietnia 2009 r. w sprawie geologicznego składowania dwutlenku węgla oraz zmieniającą dyrektywę Rady 85/337/EWG, dyrektywy Parlamentu Europejskiego i Rady 2000/60/WE, 2001/80/WE, 2004/35/WE, 2006/12/WE, 2008/1/WE i rozporządzenie (WE) nr 1013/2006 (Dz. Urz. UE L 140 z 05.06.2009, str. późn. zm.). [Słowa kluczowe]
+- **2)** art. 179 pkt 5 i 7–10, art. 188, art. 189 oraz art. 206, które wchodzą w życie dniem następującym po dniu ogłoszenia. Załącznik do ustawy z dnia 20 r. (Dz. U. z 2026 r. poz. 68) , [Słowa kluczowe]
 
 

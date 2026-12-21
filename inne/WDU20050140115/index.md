@@ -82,8 +82,7 @@ source: pdf
     - **a)** u osoby fizycznej, osoby prawnej lub w jednostce organizacyjnej nieposiadającej osobowości prawnej,
     - **b)** u producenta rolnego w rozumieniu ustawy z dnia 18 grudnia 2003 r. o krajowym systemie ewidencji producentów, ewidencji gospodarstw rolnych oraz ewidencji wniosków o przyznanie płatności (Dz.U. z 2004 r. Nr 10, poz. 76) - uczestniczących w mechanizmach Wspólnej Polityki Rolnej.”;
 
-- **11)** w art. 21 po ust. 2 dodaje się ust. 2a w brzmieniu: „2a. Prezes Agencji może powierzyć, w drodze umowy, wykonywanie zadań w zakresie wydawania i poświadczenia formularza T5 jednostkom organizacyjnym, o których mowa w ustawie z dnia 24 lipca 1999 r. o Służbie Celnej (Dz. U. z 2004 r. Nr 156, poz. 1641 i Nr 273, poz.
-- **2703)** . Przepis ust. 2 stosuje się odpowiednio.”;
+- **11)** w art. 21 po ust. 2 dodaje się ust. 2a w brzmieniu: „2a. Prezes Agencji może powierzyć, w drodze umowy, wykonywanie zadań w zakresie wydawania i poświadczenia formularza T5 jednostkom organizacyjnym, o których mowa w ustawie z dnia 24 lipca 1999 r. o Służbie Celnej (Dz. U. z 2004 r. Nr 156, poz. 1641 i Nr 273, poz. 2703). Przepis ust. 2 stosuje się odpowiednio.”;
 - **12)** w art. 22:
     - **a)** ust. 1 otrzymuje brzmienie: „1. W mechanizmach administrowanych przez Agencję, w tym dotyczących Wspólnej Polityki Rolnej, w ramach których Agencja realizuje swoje zadania, mogą uczestniczyć:
 

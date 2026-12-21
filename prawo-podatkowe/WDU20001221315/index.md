@@ -713,9 +713,7 @@ source: pdf
     - **d)** podmiotów działających na podstawie ustawy z dnia 28 lipca 1990 r. o działalności ubezpieczeniowej (Dz.U. z 1996 r. Nr 11, poz. 62, z 1997 r. Nr 43, poz.
     - **e)** osób posiadających 5% lub więcej kapitału zakładowego domu maklerskiego, a także osób, które w stosunku do domu maklerskiego są podmiotami dominującymi lub zależnymi,
     - **f)** członków zarządu, rady nadzorczej domu maklerskiego oraz osób pełniących w domu maklerskim funkcje dyrektorów i zastępców dyrektorów departamentów, jak również dyrektorów i zastępców dyrektorów oddziałów domu maklerskiego oraz oddziałów, o których mowa w art. 52, w przypadku gdy osoby te pełniły swoje funkcje w dniu ogłoszenia upadłości lub oddalenia wniosku o upadłość ze względu na to, że majątek domu maklerskiego nie wystarcza nawet na opłacenie kosztów postępowania, bądź w okresie bieżącego lub poprzedniego roku obrotowego,
-    - **g)** podmiotów działających na podstawie ustawy z dnia 28 sierpnia 1997 r. o funduszach inwestycyjnych (Dz.U. Nr 139, poz. 933 oraz z 1999 r. Nr 72, poz.
-
-- **801)** ,
+    - **g)** podmiotów działających na podstawie ustawy z dnia 28 sierpnia 1997 r. o funduszach inwestycyjnych (Dz.U. Nr 139, poz. 933 oraz z 1999 r. Nr 72, poz. 801),
     - **h)** podmiotów działających na podstawie ustawy z dnia 28 sierpnia 1997 r. o organizacji i funkcjonowaniu funduszy emerytalnych (Dz.U. Nr 139, poz. 934, z 1998 r. Nr 98, poz. 610, Nr 106, poz. 668 i Nr 162, poz. 1118 oraz z 1999 r. Nr 110, poz. 1256),
     - **i)** gmin, związków gmin, powiatów, związków powiatów i województw,
     - **j)** państw i ich jednostek terytorialnych posiadających osobowość prawną,

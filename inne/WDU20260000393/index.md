@@ -22,7 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-03-12 |
 | Data wydania | 2026-03-24 |
-| Ostatnia zmiana | 2026-03-25 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000393) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/393/text.pdf) |
 
 1. Na podstawie art. 16 ust. 1 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461 ) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 28 listopada 2014 r. – Prawo o aktach stanu cywilnego (Dz. U. z 2025 r. poz. 594), z uwzględnieniem stanu prawnego na dzień 9 marca 2026 r. oraz zmiany wprowadzonej ustawą z dnia 25 czerwca 2025 r. o zmianie ustawy o informatyzacji działalności podmiotów realizujących zadania publiczne oraz niektórych innych ustaw (Dz. U. poz. 1006).

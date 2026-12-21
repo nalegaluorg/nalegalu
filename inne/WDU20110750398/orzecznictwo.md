@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 25 marca 2011 r. o zmianie niektórych ustaw związanych z funkcjonowaniem systemu ubezpieczeń społecznych*
 
-Łącznie: **6** orzeczeń
+Łącznie: **7** orzeczeń
 (pominięto 5 orzeczeń sądów rejonowych)
 
 ## art. 4 (3)
@@ -63,8 +63,9 @@ Orzeczenia powołujące: *Ustawa z dnia 25 marca 2011 r. o zmianie niektórych u
 
 - 2013-11-06 | SO | [III AUa 934/13](https://www.saos.org.pl/judgments/31944) | Wyrok
 
-## (ogólnie) (2)
+## (ogólnie) (3)
 
 - 2024-06-19 | SO | [III AUa 206/24](https://www.saos.org.pl/judgments/525836) | Wyrok
 - 2022-04-26 | SO | [III AUa 399/21](https://www.saos.org.pl/judgments/471112) | Wyrok
+- 2026-09-25 | SO | [VII U 165/26](https://www.saos.org.pl/judgments/555570) | Wyrok
 

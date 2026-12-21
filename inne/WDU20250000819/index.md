@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-06-11 |
 | Data wydania | 2025-06-24 |
-| Ostatnia zmiana | 2026-06-03 |
+| Ostatnia zmiana | 2026-10-08 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000819) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/819/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -528,9 +528,11 @@ source: pdf
 
 3. Do opinii, o której mowa w ust. 2, stosuje się przepis art. 106 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego, z tym że na postanowienie nie służy zażalenie.
 
+4. Komisja Nadzoru Finansowego, niepóźniej niż przed upływem terminu przeglądu, o którym mowa w ust. 1, dokonuje przeglądu adekwatności wskaźnika bufora innej instytucji o znaczeniu systemowym, w przypadku gdy dana inna instytucja o znaczeniu systemowym została obowiązana do stosowania minimalnego progu kapitałowego, o którym mowa w art. 92 ust. 3 rozporządzenia 575/2013.
+
 #### Rozdział 8 Bufor ryzyka systemowego
 
-**Art. 47.** Instytucja utrzymuje dodatkową kwotę kapitału podstawowego Tier I w stosunku do kapitału podstawowego Tier I utrzymywanego na potrzeby spełniania wymogu w zakresie funduszy własnych, o którym mowa w art. 92 ust. 1 lit. a–c rozporządzenia 575/2013, w celu zapobiegania ryzyku systemowemu nieobjętemu tym rozporządzeniem, buforem antycyklicznym specyficznym dla instytucji, buforem globalnej instytucji o znaczeniu systemowym i buforem innej instytucji o znaczeniu systemowym oraz ograniczania tego ryzyka, w wysokości określonej w przepisach wydanych na podstawie art. 50 ust. 8 (bufor ryzyka systemowego).
+**Art. 47.** Instytucja utrzymuje dodatkową kwotę kapitału podstawowego Tier I w stosunku do kapitału podstawowego Tier I utrzymywanego na potrzeby spełniania wymogu w zakresie funduszy własnych, o którym mowa w art. 92 ust. 1 lit. a–c rozporządzenia 575/2013, w celu zapobiegania ryzyku systemowemu, w tym ryzyku systemowemu wynikającemu ze zmiany klimatu, nieobjętemu tym rozporządzeniem, buforem antycyklicznym specyficznym dla instytucji, buforem globalnej instytucji o znaczeniu systemowym i buforem innej instytucji o znaczeniu systemowym oraz ograniczania tego ryzyka, w wysokości określonej w przepisach wydanych na podstawie art. 50 ust. 8 (bufor ryzyka systemowego).
 
 **Art. 48.** Dodatkowa kwota kapitału podstawowego Tier I, którą instytucja utrzymuje w celu spełnienia wymogów, o których mowa w art. 47, nie jest jednocześnie zaliczana na poczet spełniania przez tę instytucję:
 
@@ -538,7 +540,8 @@ source: pdf
 - **2)** dodatkowego wymogu w zakresie funduszy własnych, o którym mowa w art. 138 ust. 2 pkt 2 ustawy – Prawo bankowe, uwzględniającego inne rodzaje ryzyka niż ryzyko nadmiernej dźwigni, o którym mowa w art. 92 ust. 1 lit. d oraz ust. 1a rozporządzenia 575/2013, oraz
 - **3)** opartych na ryzyku składników wymogów, o których mowa w art. 92a i art. 92b rozporządzenia 575/2013 oraz art. 97 i art. 98 ustawy z dnia 10 czerwca 2016 r. o Bankowym Funduszu Gwarancyjnym, systemie gwarantowania depozytów oraz przymusowej restrukturyzacji, oraz
 - **4)** wymogów nałożonych na podstawie art. 19 ust. 1, art. 21 ust. 1, art. 34 ust. 1 i art. 38 ust. 1, oraz
-- **5)** zaleceń, o których mowa w art. 133a ust. 5a ustawy – Prawo bankowe, uwzględniających inne rodzaje ryzyka niż ryzyko nadmiernej dźwigni, o którym mowa w art. 92 ust. 1 lit. d oraz ust. 1a rozporządzenia 575/2013.
+- **5)** zaleceń, o których mowa w art. 133a ust. 5a ustawy – Prawo bankowe, uwzględniających inne rodzaje ryzyka niż ryzyko nadmiernej dźwigni, o którym mowa w art. 92 ust. 1 lit. d oraz ust. 1a rozporządzenia 575/2013, oraz
+- **6)** wymogu minimalnego progu kapitałowego, o którym mowa w art. 92 ust. 3 rozporządzenia 575/2013.
 
 **Art. 49.**
 
@@ -580,6 +583,8 @@ source: pdf
 6. Wskaźnik bufora ryzyka systemowego nałożony na ekspozycje znajdujące się w państwach członkowskich innych niż Rzeczpospolita Polska jest określany w tej samej wysokości.
 
 7. Minister właściwy do spraw instytucji finansowych, co najmniej raz na 2 lata, ocenia adekwatność wysokości wskaźnika bufora ryzyka systemowego, w tym kategorie instytucji, rodzaje i podzbiory ekspozycji, do których ma on zastosowanie, nałożonego na podstawie przepisów wydanych na podstawie ust. 8, biorąc pod uwagę rekomendację Komitetu w zakresie, o którym mowa w ust. 9 pkt 1.
+
+7a. Komisja Nadzoru Finansowego, niepóźniej niż przed upływem terminu oceny, o której mowa w ust. 7, dokonuje oceny adekwatności wysokości wskaźnika bufora ryzyka systemowego, w przypadku gdy dana instytucja została obowiązana do stosowania minimalnego progu kapitałowego, o którym mowa w art. 92 ust. 3 rozporządzenia 575/2013.
 
 8. Minister właściwy do spraw instytucji finansowych może określić, w drodze rozporządzenia:
 

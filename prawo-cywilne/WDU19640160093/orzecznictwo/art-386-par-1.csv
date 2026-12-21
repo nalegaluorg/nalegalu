@@ -2,6 +2,7 @@ saos_id|date|court|case_number|type|score|saos_url
 245448|2015-04-29|SN|V CSK 437/14|Wyrok|78|https://www.saos.org.pl/judgments/245448
 91362|2009-12-02|SN|I CSK 129/09|Wyrok|78|https://www.saos.org.pl/judgments/91362
 85991|2007-05-30|SN|IV CSK 68/07|Postanowienie|69|https://www.saos.org.pl/judgments/85991
+552817|2026-04-13|SO|I ACa 1885/23|Wyrok|56|https://www.saos.org.pl/judgments/552817
 543146|2026-02-10|SO|I ACa 342/24|Wyrok|56|https://www.saos.org.pl/judgments/543146
 541497|2025-12-09|SO|I ACa 739/23|Wyrok|56|https://www.saos.org.pl/judgments/541497
 538678|2025-10-28|SO|I ACa 2043/25|Wyrok|56|https://www.saos.org.pl/judgments/538678
@@ -179,6 +180,7 @@ saos_id|date|court|case_number|type|score|saos_url
 16187|2010-11-30|SO|VI ACa 571/10|Wyrok|56|https://www.saos.org.pl/judgments/16187
 51539|2014-04-11|SO|I ACz 192/14|Postanowienie|47|https://www.saos.org.pl/judgments/51539
 529259|2019-01-02|SO|I ACa 238/18|Uzasadnienie|42|https://www.saos.org.pl/judgments/529259
+549563|2023-12-06|SO|II Ca 3126/22|Wyrok|40|https://www.saos.org.pl/judgments/549563
 501910|2022-08-31|SO|II Ca 322/22|Wyrok|40|https://www.saos.org.pl/judgments/501910
 441864|2020-05-20|SO|II Ca 73/20|Wyrok|40|https://www.saos.org.pl/judgments/441864
 346554|2018-07-05|SO|V Ca 823/17|Wyrok|40|https://www.saos.org.pl/judgments/346554
@@ -192,6 +194,7 @@ saos_id|date|court|case_number|type|score|saos_url
 144434|2014-01-15|SO|II Ca 1158/13|Wyrok|40|https://www.saos.org.pl/judgments/144434
 7382|2012-12-06|SO|II Ca 515/12|Wyrok|40|https://www.saos.org.pl/judgments/7382
 248226|2014-11-04|SO|II Ca 712/14|Postanowienie|31|https://www.saos.org.pl/judgments/248226
+552093|2026-08-28|SO|III Ca 1693/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/552093
 518531|2024-12-16|SO|XIII Ga 769/24|Zarządzenie|27|https://www.saos.org.pl/judgments/518531
 518308|2023-10-30|SO|III Ca 1042/23|Uzasadnienie|27|https://www.saos.org.pl/judgments/518308
 506578|2023-07-25|SO|III Ca 442/22|Uzasadnienie|27|https://www.saos.org.pl/judgments/506578

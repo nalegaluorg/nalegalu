@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 15 lipca 2011 r. o zawodach pielęgniarki i położnej*
 
-Łącznie: **56** orzeczeń
-(pominięto 50 orzeczeń sądów rejonowych)
+Łącznie: **59** orzeczeń
+(pominięto 56 orzeczeń sądów rejonowych)
 
 ## art. 2 (2)
 
@@ -31,9 +31,10 @@ Orzeczenia powołujące: *Ustawa z dnia 15 lipca 2011 r. o zawodach pielęgniark
 - 2013-04-19 | TK | [Tw 13/12](https://www.saos.org.pl/judgments/160314) | Postanowienie ★
 - 2025-12-18 | SO | [IV P 271/23](https://www.saos.org.pl/judgments/542392) | Wyrok
 
-## art. 7 (5)
+## art. 7 (6)
 
 - 2016-02-25 | SO | [III AUa 478/15](https://www.saos.org.pl/judgments/246725) | Wyrok
+- 2025-07-30 | SO | [III Pa 4/25](https://www.saos.org.pl/judgments/554610) | Wyrok
 - 2025-06-26 | SO | [IV P 193/24](https://www.saos.org.pl/judgments/529385) | Wyrok
 - 2025-02-21 | SO | [IV P 343/24](https://www.saos.org.pl/judgments/522660) | Wyrok
 - 2025-04-18 | SO | [VIII Pa 50/25](https://www.saos.org.pl/judgments/529457) | Uzasadnienie
@@ -53,9 +54,10 @@ Orzeczenia powołujące: *Ustawa z dnia 15 lipca 2011 r. o zawodach pielęgniark
 - 2014-01-15 | SO | [I ACa 1363/13](https://www.saos.org.pl/judgments/68385) | Wyrok
 - 2025-12-18 | SO | [IV P 271/23](https://www.saos.org.pl/judgments/542392) | Wyrok
 
-## art. 15 (5)
+## art. 15 (6)
 
 - 2022-12-01 | SO | [I ACa 166/21](https://www.saos.org.pl/judgments/493745) | Wyrok
+- 2025-07-30 | SO | [III Pa 4/25](https://www.saos.org.pl/judgments/554610) | Wyrok
 - 2025-06-26 | SO | [IV P 193/24](https://www.saos.org.pl/judgments/529385) | Wyrok
 - 2025-02-21 | SO | [IV P 343/24](https://www.saos.org.pl/judgments/522660) | Wyrok
 - 2025-08-21 | SO | [VIII Pa 133/25](https://www.saos.org.pl/judgments/532617) | Uzasadnienie
@@ -120,7 +122,7 @@ Orzeczenia powołujące: *Ustawa z dnia 15 lipca 2011 r. o zawodach pielęgniark
 - 2026-02-24 | SO | [III APa 9/25](https://www.saos.org.pl/judgments/543784) | Wyrok
 - 2025-06-26 | SO | [IV P 193/24](https://www.saos.org.pl/judgments/529385) | Wyrok
 
-## (ogólnie) (21)
+## (ogólnie) (23)
 
 - 2025-06-03 | SO | [I ACa 1048/21](https://www.saos.org.pl/judgments/542238) | Wyrok
 - 2023-02-16 | SO | [III AUa 388/22](https://www.saos.org.pl/judgments/504957) | Wyrok
@@ -128,6 +130,8 @@ Orzeczenia powołujące: *Ustawa z dnia 15 lipca 2011 r. o zawodach pielęgniark
 - 2017-09-14 | SO | [III AUa 739/16](https://www.saos.org.pl/judgments/313234) | Wyrok
 - 2017-04-05 | SO | [III AUa 364/16](https://www.saos.org.pl/judgments/285364) | Wyrok
 - 2017-04-05 | SO | [III AUa 360/16](https://www.saos.org.pl/judgments/285363) | Wyrok
+- 2026-05-22 | SO | [VII P 42/23](https://www.saos.org.pl/judgments/552799) | Wyrok
+- 2025-09-09 | SO | [III P 78/24](https://www.saos.org.pl/judgments/555351) | Wyrok
 - 2023-01-26 | SO | [VII U 1371/18](https://www.saos.org.pl/judgments/484003) | Wyrok
 - 2022-04-22 | SO | [III Pa 5/22](https://www.saos.org.pl/judgments/463872) | Wyrok
 - 2015-08-31 | SO | [IV P 238/15](https://www.saos.org.pl/judgments/186517) | Wyrok

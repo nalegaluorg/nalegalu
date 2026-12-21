@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 28 listopada 2003 r. o świadczeniach rodzinnych*
 
-Łącznie: **375** orzeczeń
-(pominięto 317 orzeczeń sądów rejonowych)
+Łącznie: **383** orzeczeń
+(pominięto 327 orzeczeń sądów rejonowych)
 
 ## art. 2 (6)
 
@@ -108,10 +108,12 @@ Orzeczenia powołujące: *Ustawa z dnia 28 listopada 2003 r. o świadczeniach ro
 - 2009-04-20 | TK | [Ts 164/08](https://www.saos.org.pl/judgments/206236) | Postanowienie ★
 - 2013-12-11 | SO | [III AUa 655/13](https://www.saos.org.pl/judgments/30507) | Wyrok
 
-## art. 16 (49)
+## art. 16 (51)
 
 - 2008-07-18 | TK | [P 27/07](https://www.saos.org.pl/judgments/108582) | Wyrok ★
 - 2004-07-21 | TK | [K 16/03](https://www.saos.org.pl/judgments/106705) | Wyrok ★
+- 2026-07-28 | SO | [III AUa 830/25](https://www.saos.org.pl/judgments/551413) | Wyrok
+- 2026-07-15 | SO | [III AUa 1035/25](https://www.saos.org.pl/judgments/551412) | Wyrok
 - 2024-05-28 | SO | [I ACa 2656/23](https://www.saos.org.pl/judgments/519159) | Wyrok
 - 2019-11-26 | SO | [I ACa 12/19](https://www.saos.org.pl/judgments/411901) | Wyrok
 - 2018-10-09 | SO | [III AUa 145/18](https://www.saos.org.pl/judgments/378473) | Wyrok
@@ -394,7 +396,7 @@ Orzeczenia powołujące: *Ustawa z dnia 28 listopada 2003 r. o świadczeniach ro
 - 2019-02-27 | SO | [VIII U 541/18](https://www.saos.org.pl/judgments/380746) | Uzasadnienie
 - 2017-09-04 | SO | [VIII U 749/17](https://www.saos.org.pl/judgments/300606) | Uzasadnienie
 
-## art. 68 (161)
+## art. 68 (162)
 
 - 2006-04-11 | SN | [I UZP 1/06](https://www.saos.org.pl/judgments/84250) | Uchwała ★
 - 2005-07-12 | SN | [II UZP 6/05](https://www.saos.org.pl/judgments/83610) | Uchwała ★
@@ -402,6 +404,7 @@ Orzeczenia powołujące: *Ustawa z dnia 28 listopada 2003 r. o świadczeniach ro
 - 2007-03-06 | SN | [I UK 289/06](https://www.saos.org.pl/judgments/85359) | Wyrok ★
 - 2009-03-04 | SN | [II UK 365/08](https://www.saos.org.pl/judgments/89802) | Postanowienie
 - 2007-05-08 | SN | [II UZP 1/07](https://www.saos.org.pl/judgments/85819) | Postanowienie
+- 2025-05-29 | SO | [III AUa 93/24](https://www.saos.org.pl/judgments/551521) | Wyrok
 - 2024-10-04 | SO | [III AUa 254/24](https://www.saos.org.pl/judgments/530920) | Wyrok
 - 2023-03-16 | SO | [III AUa 657/22](https://www.saos.org.pl/judgments/532405) | Wyrok
 - 2022-05-25 | SO | [III AUa 110/22](https://www.saos.org.pl/judgments/472008) | Wyrok
@@ -583,8 +586,9 @@ Orzeczenia powołujące: *Ustawa z dnia 28 listopada 2003 r. o świadczeniach ro
 
 - 2018-09-26 | SO | [V U 349/18](https://www.saos.org.pl/judgments/365647) | Wyrok
 
-## (ogólnie) (90)
+## (ogólnie) (95)
 
+- 2026-08-21 | SO | [III AUa 259/26](https://www.saos.org.pl/judgments/551486) | Wyrok
 - 2024-03-19 | SO | [III AUa 197/23](https://www.saos.org.pl/judgments/504841) | Wyrok
 - 2022-12-22 | SO | [I ACa 580/21](https://www.saos.org.pl/judgments/494343) | Wyrok
 - 2022-10-05 | SO | [III AUa 161/22](https://www.saos.org.pl/judgments/478389) | Wyrok
@@ -636,6 +640,10 @@ Orzeczenia powołujące: *Ustawa z dnia 28 listopada 2003 r. o świadczeniach ro
 - 2016-01-28 | SO | [IV P 148/15](https://www.saos.org.pl/judgments/204038) | Wyrok
 - 2015-12-28 | SO | [IV P 421/15](https://www.saos.org.pl/judgments/274527) | Wyrok
 - 2016-05-20 | SO | [VII U 2679/13](https://www.saos.org.pl/judgments/225426) | Postanowienie
+- 2026-07-09 | SO | [III RC 39/26](https://www.saos.org.pl/judgments/552656) | Uzasadnienie
+- 2026-05-14 | SO | [VIII U 3460/25](https://www.saos.org.pl/judgments/550504) | Uzasadnienie
+- 2026-03-12 | SO | [VIII U 3312/25](https://www.saos.org.pl/judgments/549446) | Uzasadnienie
+- 2026-02-16 | SO | [VIII U 2295/25](https://www.saos.org.pl/judgments/548600) | Uzasadnienie
 - 2025-12-11 | SO | [VIII U 1872/25](https://www.saos.org.pl/judgments/542829) | Uzasadnienie
 - 2025-09-11 | SO | [III RC 29/25](https://www.saos.org.pl/judgments/538052) | Zarządzenie
 - 2025-07-09 | SO | [VIII U 2309/24](https://www.saos.org.pl/judgments/535204) | Uzasadnienie

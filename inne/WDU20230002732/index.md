@@ -8,7 +8,7 @@ pos: 2732
 act_type: Rozporządzenie
 status: obowiązujący
 domain: null
-source: "isap-pdf"
+source: pdf
 ---
 
 # DZIENNIK USTAW RZECZYPOSPOLITEJ  POLSKIEJ Warszawa, dnia 20 grudnia 2023 r.
@@ -26,7 +26,8 @@ source: "isap-pdf"
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230002732) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/2732/text.pdf) |
 
 Poz. 2732 2732 ROZPORZĄDZENIE MINISTRA RODZINY I POLITYKI SPOŁECZNEJ1) z dnia 11 grudnia 2023 r.
-w sprawie wzoru wniosku o wydanie decyzji ustalającej poziom potrzeby wsparcia oraz wzoru kwestionariusza samooceny trudności w zakresie wykonywania czynności związanych z funkcjonowaniem Na podstawie art. 6b4 ust. 6 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2023 r. poz. 100, 173, 240, 852, 1234 i 1429) zarządza się, co następuje: § 1. Określa się:
+w sprawie wzoru wniosku o wydanie decyzji ustalającej poziom potrzeby wsparcia oraz wzoru kwestionariusza samooceny trudności w zakresie wykonywania czynności związanych z funkcjonowaniem Na podstawie art. 6b4 ust. 6 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2023 r. poz. 100, 173, 240, 852, 1234 i 1429) zarządza się, co następuje:
+§ 1. Określa się:
 1) wzór wniosku o wydanie decyzji ustalającej poziom potrzeby wsparcia, o symbolu PPW, stanowiący załącznik nr 1 do rozporządzenia;
 2) wzór kwestionariusza samooceny trudności w zakresie wykonywania czynności związanych z funkcjonowaniem, o symbolu PPW-K, stanowiący załącznik nr 2 do rozporządzenia.
 § 2. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2024 r.

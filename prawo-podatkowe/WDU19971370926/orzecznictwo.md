@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkowa.*
 
-Łącznie: **1846** orzeczeń
-(pominięto 1160 orzeczeń sądów rejonowych)
+Łącznie: **1872** orzeczeń
+(pominięto 1172 orzeczeń sądów rejonowych)
 
 ## art. 0 (2)
 
@@ -369,7 +369,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2018-06-05 | SO | [III AUa 134/18](https://www.saos.org.pl/judgments/433009) | Wyrok
 - 2020-02-25 | SO | [VII U 4026/19](https://www.saos.org.pl/judgments/433043) | Wyrok
 
-## art. 21 (63)
+## art. 21 (65)
 
 - 1998-04-29 | TK | [K 17/97](https://www.saos.org.pl/judgments/205795) | Wyrok ★
 - 2011-06-01 | SN | [II CSK 513/10](https://www.saos.org.pl/judgments/95110) | Wyrok ★
@@ -380,6 +380,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2023-01-11 | SO | [I ACa 337/21](https://www.saos.org.pl/judgments/494077) | Wyrok
 - 2022-05-13 | SO | [VII AGa 641/21](https://www.saos.org.pl/judgments/475872) | Wyrok
 - 2022-03-31 | SO | [VII AGa 1011/21](https://www.saos.org.pl/judgments/469674) | Wyrok
+- 2022-02-17 | SO | [I ACa 869/21](https://www.saos.org.pl/judgments/549344) | Wyrok
 - 2021-12-21 | SO | [VI ACa 925/20](https://www.saos.org.pl/judgments/458792) | Wyrok
 - 2021-11-25 | SO | [II AKa 65/20](https://www.saos.org.pl/judgments/465832) | Wyrok
 - 2021-02-24 | SO | [VII AGa 714/19](https://www.saos.org.pl/judgments/446033) | Wyrok
@@ -432,10 +433,11 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2014-11-14 | SO | [XVII Ka 1067/14](https://www.saos.org.pl/judgments/72256) | Wyrok
 - 2014-03-18 | SO | [I C 153/11](https://www.saos.org.pl/judgments/248940) | Wyrok
 - 2014-02-25 | SO | [II Ca 1/14](https://www.saos.org.pl/judgments/145993) | Postanowienie
+- 2026-10-22 | SO | [II K 156/24](https://www.saos.org.pl/judgments/556948) | Uzasadnienie
 - 2019-11-21 | SO | [II C 1239/18](https://www.saos.org.pl/judgments/397798) | Zarządzenie
 - 2019-11-07 | SO | [III Ca 892/19](https://www.saos.org.pl/judgments/415054) | Uzasadnienie
 
-## art. 21 § 1 (46)
+## art. 21 § 1 (47)
 
 - 2013-07-18 | TK | [SK 18/09](https://www.saos.org.pl/judgments/111671) | Wyrok ★
 - 2012-07-17 | TK | [P 30/11](https://www.saos.org.pl/judgments/110961) | Wyrok ★
@@ -481,6 +483,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2016-02-25 | SO | [I C 431/12](https://www.saos.org.pl/judgments/304703) | Wyrok
 - 2014-03-18 | SO | [I C 153/11](https://www.saos.org.pl/judgments/248940) | Wyrok
 - 2014-02-25 | SO | [II Ca 1/14](https://www.saos.org.pl/judgments/145993) | Postanowienie
+- 2026-10-22 | SO | [II K 156/24](https://www.saos.org.pl/judgments/556948) | Uzasadnienie
 - 2019-11-21 | SO | [II C 1239/18](https://www.saos.org.pl/judgments/397798) | Zarządzenie
 - 2019-11-07 | SO | [III Ca 892/19](https://www.saos.org.pl/judgments/415054) | Uzasadnienie
 
@@ -501,7 +504,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2016-03-29 | SO | [II K 740/15](https://www.saos.org.pl/judgments/219655) | Wyrok
 - 2014-11-14 | SO | [XVII Ka 1067/14](https://www.saos.org.pl/judgments/72256) | Wyrok
 
-## art. 21 § 3 (22)
+## art. 21 § 3 (23)
 
 - 2013-07-18 | TK | [SK 18/09](https://www.saos.org.pl/judgments/111671) | Wyrok ★
 - 2006-01-17 | TK | [Ts 27/05](https://www.saos.org.pl/judgments/107755) | Postanowienie ★
@@ -525,6 +528,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2014-12-30 | SO | [II AKa 352/14](https://www.saos.org.pl/judgments/133406) | Wyrok
 - 2013-10-29 | SO | [I ACa 186/12](https://www.saos.org.pl/judgments/25766) | Wyrok
 - 2014-06-04 | SO | [I ACz 944/14](https://www.saos.org.pl/judgments/146776) | Postanowienie
+- 2026-10-22 | SO | [II K 156/24](https://www.saos.org.pl/judgments/556948) | Uzasadnienie
 
 ## art. 21 § 4 (3)
 
@@ -645,7 +649,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 1999-11-09 | TK | [K 28/98](https://www.saos.org.pl/judgments/205944) | Wyrok ★
 - 2020-02-25 | SO | [VII U 4026/19](https://www.saos.org.pl/judgments/433043) | Wyrok
 
-## art. 26 (75)
+## art. 26 (77)
 
 - 2004-10-28 | SN | [III CZP 33/04](https://www.saos.org.pl/judgments/82950) | Uchwała ★
 - 2002-09-18 | SN | [III CZP 49/02](https://www.saos.org.pl/judgments/81566) | Uchwała ★
@@ -697,6 +701,8 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2014-05-14 | SO | [V U 1435/13](https://www.saos.org.pl/judgments/49395) | Wyrok
 - 2013-11-26 | SO | [V U 1753/12](https://www.saos.org.pl/judgments/32763) | Wyrok
 - 2014-04-28 | SO | [IV Ca 120/14](https://www.saos.org.pl/judgments/46307) | Postanowienie
+- 2026-02-17 | SO | [VIII U 2153/25](https://www.saos.org.pl/judgments/548765) | Uzasadnienie
+- 2026-01-22 | SO | [VIII U 1155/25](https://www.saos.org.pl/judgments/548557) | Uzasadnienie
 - 2023-10-12 | SO | [VIII U 803/23](https://www.saos.org.pl/judgments/514113) | Uzasadnienie
 - 2023-07-10 | SO | [VIII U 2993/19](https://www.saos.org.pl/judgments/492071) | Uzasadnienie
 - 2023-04-03 | SO | [VIII P 15/22](https://www.saos.org.pl/judgments/486070) | Uzasadnienie
@@ -736,7 +742,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 
 - 2020-02-25 | SO | [VII U 4026/19](https://www.saos.org.pl/judgments/433043) | Wyrok
 
-## art. 29 (98)
+## art. 29 (100)
 
 - 2004-10-28 | SN | [III CZP 33/04](https://www.saos.org.pl/judgments/82950) | Uchwała ★
 - 2001-05-30 | SN | [III CZP 24/01](https://www.saos.org.pl/judgments/80620) | Uchwała ★
@@ -805,6 +811,8 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2014-05-14 | SO | [V U 1435/13](https://www.saos.org.pl/judgments/49395) | Wyrok
 - 2020-12-04 | SO | [II Ca 359/20](https://www.saos.org.pl/judgments/429235) | Postanowienie
 - 2014-04-28 | SO | [IV Ca 120/14](https://www.saos.org.pl/judgments/46307) | Postanowienie
+- 2026-02-17 | SO | [VIII U 2153/25](https://www.saos.org.pl/judgments/548765) | Uzasadnienie
+- 2026-01-22 | SO | [VIII U 1155/25](https://www.saos.org.pl/judgments/548557) | Uzasadnienie
 - 2024-04-12 | SO | [VIII U 2129/22](https://www.saos.org.pl/judgments/513628) | Uzasadnienie
 - 2024-01-29 | SO | [VIII U 1289/23](https://www.saos.org.pl/judgments/513204) | Uzasadnienie
 - 2023-10-12 | SO | [VIII U 803/23](https://www.saos.org.pl/judgments/514113) | Uzasadnienie
@@ -837,7 +845,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2016-12-12 | SO | [VIII U 291/16](https://www.saos.org.pl/judgments/260630) | Zarządzenie
 - 2016-10-28 | SO | [VIII U 1600/16](https://www.saos.org.pl/judgments/252790) | Uzasadnienie
 
-## art. 29 § 1 (78)
+## art. 29 § 1 (80)
 
 - 2002-09-18 | SN | [III CZP 49/02](https://www.saos.org.pl/judgments/81566) | Uchwała ★
 - 2001-05-30 | SN | [III CZP 24/01](https://www.saos.org.pl/judgments/80620) | Uchwała ★
@@ -887,6 +895,8 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2014-05-14 | SO | [V U 1435/13](https://www.saos.org.pl/judgments/49395) | Wyrok
 - 2020-12-04 | SO | [II Ca 359/20](https://www.saos.org.pl/judgments/429235) | Postanowienie
 - 2014-04-28 | SO | [IV Ca 120/14](https://www.saos.org.pl/judgments/46307) | Postanowienie
+- 2026-02-17 | SO | [VIII U 2153/25](https://www.saos.org.pl/judgments/548765) | Uzasadnienie
+- 2026-01-22 | SO | [VIII U 1155/25](https://www.saos.org.pl/judgments/548557) | Uzasadnienie
 - 2024-04-12 | SO | [VIII U 2129/22](https://www.saos.org.pl/judgments/513628) | Uzasadnienie
 - 2024-01-29 | SO | [VIII U 1289/23](https://www.saos.org.pl/judgments/513204) | Uzasadnienie
 - 2023-10-12 | SO | [VIII U 803/23](https://www.saos.org.pl/judgments/514113) | Uzasadnienie
@@ -918,7 +928,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2016-12-12 | SO | [VIII U 291/16](https://www.saos.org.pl/judgments/260630) | Zarządzenie
 - 2016-10-28 | SO | [VIII U 1600/16](https://www.saos.org.pl/judgments/252790) | Uzasadnienie
 
-## art. 29 § 2 (55)
+## art. 29 § 2 (57)
 
 - 2006-07-27 | SN | [III CSK 57/06](https://www.saos.org.pl/judgments/164434) | Wyrok ★
 - 2013-09-12 | SN | [IV CSK 3/13](https://www.saos.org.pl/judgments/102844) | Postanowienie
@@ -950,6 +960,8 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2016-06-03 | SO | [V U 2046/12](https://www.saos.org.pl/judgments/237012) | Wyrok
 - 2015-02-09 | SO | [V U 2160/14](https://www.saos.org.pl/judgments/153977) | Wyrok
 - 2014-05-14 | SO | [V U 1435/13](https://www.saos.org.pl/judgments/49395) | Wyrok
+- 2026-02-17 | SO | [VIII U 2153/25](https://www.saos.org.pl/judgments/548765) | Uzasadnienie
+- 2026-01-22 | SO | [VIII U 1155/25](https://www.saos.org.pl/judgments/548557) | Uzasadnienie
 - 2023-10-12 | SO | [VIII U 803/23](https://www.saos.org.pl/judgments/514113) | Uzasadnienie
 - 2023-07-10 | SO | [VIII U 2993/19](https://www.saos.org.pl/judgments/492071) | Uzasadnienie
 - 2023-02-17 | SO | [VIII U 961/20](https://www.saos.org.pl/judgments/483290) | Uzasadnienie
@@ -1523,7 +1535,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 
 - 2013-10-29 | SO | [III AUa 293/13](https://www.saos.org.pl/judgments/40649) | Wyrok
 
-## art. 53 (38)
+## art. 53 (39)
 
 - 2003-11-06 | SN | [III RN 133/02](https://www.saos.org.pl/judgments/82305) | Wyrok ★
 - 2002-05-21 | SN | [III RN 76/01](https://www.saos.org.pl/judgments/81415) | Wyrok ★
@@ -1562,9 +1574,10 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2017-04-07 | SO | [VII U 3092/16](https://www.saos.org.pl/judgments/290758) | Wyrok
 - 2016-10-18 | SO | [V U 781/16](https://www.saos.org.pl/judgments/257688) | Wyrok
 - 2016-08-04 | SO | [VII U 243/16](https://www.saos.org.pl/judgments/256692) | Wyrok
+- 2026-10-22 | SO | [II K 156/24](https://www.saos.org.pl/judgments/556948) | Uzasadnienie
 - 2016-02-10 | SO | [II C 930/15](https://www.saos.org.pl/judgments/215239) | Uzasadnienie
 
-## art. 53 § 1 (22)
+## art. 53 § 1 (23)
 
 - 2003-04-01 | TK | [Ts 149/02](https://www.saos.org.pl/judgments/106591) | Postanowienie ★
 - 2005-12-13 | SN | [IV CK 284/05](https://www.saos.org.pl/judgments/163870) | Wyrok ★
@@ -1587,6 +1600,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2019-10-03 | SO | [IV U 499/19](https://www.saos.org.pl/judgments/394208) | Wyrok
 - 2017-04-07 | SO | [VII U 3092/16](https://www.saos.org.pl/judgments/290758) | Wyrok
 - 2016-10-18 | SO | [V U 781/16](https://www.saos.org.pl/judgments/257688) | Wyrok
+- 2026-10-22 | SO | [II K 156/24](https://www.saos.org.pl/judgments/556948) | Uzasadnienie
 - 2016-02-10 | SO | [II C 930/15](https://www.saos.org.pl/judgments/215239) | Uzasadnienie
 
 ## art. 53 § 2 (2)
@@ -1594,7 +1608,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2002-11-07 | SN | [III RN 124/02](https://www.saos.org.pl/judgments/81684) | Wyrok ★
 - 2002-05-07 | SN | [III RN 58/01](https://www.saos.org.pl/judgments/81387) | Wyrok ★
 
-## art. 53 § 3 (7)
+## art. 53 § 3 (8)
 
 - 2025-05-07 | SO | [III AUa 606/24](https://www.saos.org.pl/judgments/531040) | Wyrok
 - 2025-01-08 | SO | [III AUa 1239/23](https://www.saos.org.pl/judgments/539085) | Wyrok
@@ -1603,8 +1617,9 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2014-06-25 | SO | [III AUa 163/14](https://www.saos.org.pl/judgments/52201) | Wyrok
 - 2012-12-19 | SO | [III AUa 788/12](https://www.saos.org.pl/judgments/7599) | Wyrok
 - 2017-04-07 | SO | [VII U 3092/16](https://www.saos.org.pl/judgments/290758) | Wyrok
+- 2026-10-22 | SO | [II K 156/24](https://www.saos.org.pl/judgments/556948) | Uzasadnienie
 
-## art. 53 § 4 (19)
+## art. 53 § 4 (20)
 
 - 2013-07-18 | TK | [SK 18/09](https://www.saos.org.pl/judgments/111671) | Wyrok ★
 - 2003-11-06 | SN | [III RN 133/02](https://www.saos.org.pl/judgments/82305) | Wyrok ★
@@ -1625,6 +1640,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2012-12-19 | SO | [III AUa 788/12](https://www.saos.org.pl/judgments/7599) | Wyrok
 - 2017-04-07 | SO | [VII U 3092/16](https://www.saos.org.pl/judgments/290758) | Wyrok
 - 2016-08-04 | SO | [VII U 243/16](https://www.saos.org.pl/judgments/256692) | Wyrok
+- 2026-10-22 | SO | [II K 156/24](https://www.saos.org.pl/judgments/556948) | Uzasadnienie
 
 ## art. 53 § 5 (1)
 
@@ -1719,12 +1735,13 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2014-09-17 | SO | [III AUa 2735/13](https://www.saos.org.pl/judgments/65354) | Wyrok
 - 2014-06-25 | SO | [III AUa 163/14](https://www.saos.org.pl/judgments/52201) | Wyrok
 
-## art. 56 (147)
+## art. 56 (150)
 
 - 2004-04-27 | TK | [Ts 210/03](https://www.saos.org.pl/judgments/107077) | Postanowienie ★
 - 2004-03-18 | TK | [Ts 210/03](https://www.saos.org.pl/judgments/107076) | Postanowienie ★
 - 2003-11-06 | SN | [III RN 133/02](https://www.saos.org.pl/judgments/82305) | Wyrok ★
 - 2026-12-16 | SO | [I ACa 1027/23](https://www.saos.org.pl/judgments/547790) | Wyrok
+- 2026-03-18 | SO | [III AUa 387/25](https://www.saos.org.pl/judgments/555409) | Wyrok
 - 2025-12-16 | SO | [I ACa 1372/23](https://www.saos.org.pl/judgments/546646) | Wyrok
 - 2025-05-07 | SO | [III AUa 606/24](https://www.saos.org.pl/judgments/531040) | Wyrok
 - 2025-01-08 | SO | [III AUa 1239/23](https://www.saos.org.pl/judgments/539085) | Wyrok
@@ -1770,6 +1787,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2012-11-09 | SO | [III AUa 696/12](https://www.saos.org.pl/judgments/2820) | Wyrok
 - 2025-11-12 | SO | [III AUa 1456/25](https://www.saos.org.pl/judgments/543461) | Uzasadnienie
 - 2025-07-10 | SO | [III AUa 707/24](https://www.saos.org.pl/judgments/539359) | Uzasadnienie
+- 2026-07-01 | SO | [VII U 406/24](https://www.saos.org.pl/judgments/549500) | Wyrok
 - 2026-04-13 | SO | [VII U 2040/25](https://www.saos.org.pl/judgments/547246) | Wyrok
 - 2026-02-03 | SO | [VII U 328/23](https://www.saos.org.pl/judgments/542774) | Wyrok
 - 2025-12-30 | SO | [VII U 1698/24](https://www.saos.org.pl/judgments/541369) | Wyrok
@@ -1831,6 +1849,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2014-05-21 | SO | [XII C 1390/13](https://www.saos.org.pl/judgments/49836) | Wyrok
 - 2014-02-05 | SO | [II C 1468/13](https://www.saos.org.pl/judgments/143900) | Wyrok
 - 2015-03-27 | SO | [VI Gz 77/15](https://www.saos.org.pl/judgments/135057) | Postanowienie
+- 2026-08-18 | SO | [VIII U 1283/25](https://www.saos.org.pl/judgments/550479) | Uzasadnienie
 - 2025-12-18 | SO | [VIII U 1442/25](https://www.saos.org.pl/judgments/542658) | Uzasadnienie
 - 2025-09-04 | SO | [VIII U 513/25](https://www.saos.org.pl/judgments/535310) | Uzasadnienie
 - 2024-07-15 | SO | [VIII U 694/23](https://www.saos.org.pl/judgments/516335) | Uzasadnienie
@@ -1947,11 +1966,12 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2014-03-28 | SO | [VI ACa 1225/13](https://www.saos.org.pl/judgments/43987) | Wyrok
 - 2013-12-04 | SO | [III AUa 1099/13](https://www.saos.org.pl/judgments/30421) | Wyrok
 
-## art. 59 (95)
+## art. 59 (97)
 
 - 2004-05-11 | TK | [K 4/03](https://www.saos.org.pl/judgments/106695) | Wyrok ★
 - 2006-03-28 | SN | [I UK 206/05](https://www.saos.org.pl/judgments/84204) | Wyrok ★
 - 2002-02-06 | SN | [III RN 198/00](https://www.saos.org.pl/judgments/81193) | Wyrok ★
+- 2025-10-23 | SO | [III AUa 512/24](https://www.saos.org.pl/judgments/551510) | Wyrok
 - 2022-12-20 | SO | [III AUa 361/22](https://www.saos.org.pl/judgments/519201) | Wyrok
 - 2022-08-04 | SO | [III AUa 29/21](https://www.saos.org.pl/judgments/475997) | Wyrok
 - 2022-05-24 | SO | [I ACa 820/21](https://www.saos.org.pl/judgments/486190) | Wyrok
@@ -2030,6 +2050,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2017-04-18 | SO | [VII U 6361/16](https://www.saos.org.pl/judgments/290759) | Wyrok
 - 2015-02-11 | SO | [VI Ga 120/14](https://www.saos.org.pl/judgments/129761) | Wyrok
 - 2013-12-13 | SO | [II Ca 2272/13](https://www.saos.org.pl/judgments/37203) | Postanowienie
+- 2026-07-28 | SO | [VIII U 1655/25](https://www.saos.org.pl/judgments/550482) | Uzasadnienie
 - 2024-04-12 | SO | [VIII U 2129/22](https://www.saos.org.pl/judgments/513628) | Uzasadnienie
 - 2022-09-29 | SO | [VIII U 674/20](https://www.saos.org.pl/judgments/476721) | Uzasadnienie
 - 2021-12-31 | SO | [VIII U 881/21](https://www.saos.org.pl/judgments/458721) | Zarządzenie
@@ -2045,7 +2066,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2016-03-31 | SO | [VIII U 4572/14](https://www.saos.org.pl/judgments/214579) | Uzasadnienie
 - 2015-12-28 | SO | [X GC 902/14](https://www.saos.org.pl/judgments/203731) | Zarządzenie
 
-## art. 59 § 1 (100)
+## art. 59 § 1 (102)
 
 - 2013-07-18 | TK | [SK 18/09](https://www.saos.org.pl/judgments/111671) | Wyrok ★
 - 2012-07-17 | TK | [P 30/11](https://www.saos.org.pl/judgments/110961) | Wyrok ★
@@ -2060,6 +2081,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2002-10-02 | SN | [III RN 149/01](https://www.saos.org.pl/judgments/81614) | Wyrok ★
 - 2002-05-21 | SN | [III RN 76/01](https://www.saos.org.pl/judgments/81415) | Wyrok ★
 - 2002-02-06 | SN | [III RN 198/00](https://www.saos.org.pl/judgments/81193) | Wyrok ★
+- 2025-10-23 | SO | [III AUa 512/24](https://www.saos.org.pl/judgments/551510) | Wyrok
 - 2022-12-20 | SO | [III AUa 361/22](https://www.saos.org.pl/judgments/519201) | Wyrok
 - 2022-08-04 | SO | [III AUa 29/21](https://www.saos.org.pl/judgments/475997) | Wyrok
 - 2022-05-24 | SO | [I ACa 820/21](https://www.saos.org.pl/judgments/486190) | Wyrok
@@ -2133,6 +2155,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2017-10-24 | SO | [VII U 1223/17](https://www.saos.org.pl/judgments/320368) | Wyrok
 - 2017-10-05 | SO | [IV U 1467/16](https://www.saos.org.pl/judgments/368596) | Wyrok
 - 2017-04-18 | SO | [VII U 6361/16](https://www.saos.org.pl/judgments/290759) | Wyrok
+- 2026-07-28 | SO | [VIII U 1655/25](https://www.saos.org.pl/judgments/550482) | Uzasadnienie
 - 2024-04-12 | SO | [VIII U 2129/22](https://www.saos.org.pl/judgments/513628) | Uzasadnienie
 - 2022-09-29 | SO | [VIII U 674/20](https://www.saos.org.pl/judgments/476721) | Uzasadnienie
 - 2021-12-31 | SO | [VIII U 881/21](https://www.saos.org.pl/judgments/458721) | Zarządzenie
@@ -2922,11 +2945,12 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2023-09-22 | SO | [III Ca 2260/21](https://www.saos.org.pl/judgments/506182) | Uzasadnienie
 - 2014-06-30 | SO | [III Ca 565/14](https://www.saos.org.pl/judgments/58673) | Uzasadnienie
 
-## art. 72 (66)
+## art. 72 (67)
 
 - 2012-01-12 | TK | [Ts 245/09](https://www.saos.org.pl/judgments/111377) | Postanowienie ★
 - 2015-10-16 | SN | [I CSK 940/14](https://www.saos.org.pl/judgments/243533) | Wyrok ★
 - 2002-04-18 | SN | [III RN 29/01](https://www.saos.org.pl/judgments/81347) | Wyrok ★
+- 2026-09-29 | SO | [III AUa 943/25](https://www.saos.org.pl/judgments/557004) | Wyrok
 - 2022-12-20 | SO | [III AUa 361/22](https://www.saos.org.pl/judgments/519201) | Wyrok
 - 2022-08-04 | SO | [III AUa 29/21](https://www.saos.org.pl/judgments/475997) | Wyrok
 - 2022-03-08 | SO | [III AUa 1591/17](https://www.saos.org.pl/judgments/463475) | Wyrok
@@ -2991,7 +3015,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2017-02-09 | SO | [II C 1788/14](https://www.saos.org.pl/judgments/273982) | Uzasadnienie
 - 2016-12-12 | SO | [VIII U 291/16](https://www.saos.org.pl/judgments/260630) | Zarządzenie
 
-## art. 72 § 1 (67)
+## art. 72 § 1 (68)
 
 - 2012-07-17 | TK | [P 30/11](https://www.saos.org.pl/judgments/110961) | Wyrok ★
 - 2003-11-26 | SN | [III CZP 84/03](https://www.saos.org.pl/judgments/82353) | Uchwała ★
@@ -3002,6 +3026,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2002-06-06 | SN | [III RN 90/01](https://www.saos.org.pl/judgments/81436) | Wyrok ★
 - 2002-05-24 | SN | [II CKN 892/00](https://www.saos.org.pl/judgments/81405) | Wyrok ★
 - 2002-04-18 | SN | [III RN 29/01](https://www.saos.org.pl/judgments/81347) | Wyrok ★
+- 2026-09-29 | SO | [III AUa 943/25](https://www.saos.org.pl/judgments/557004) | Wyrok
 - 2022-12-20 | SO | [III AUa 361/22](https://www.saos.org.pl/judgments/519201) | Wyrok
 - 2022-08-04 | SO | [III AUa 29/21](https://www.saos.org.pl/judgments/475997) | Wyrok
 - 2022-03-08 | SO | [III AUa 1591/17](https://www.saos.org.pl/judgments/463475) | Wyrok
@@ -3061,9 +3086,10 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2017-04-20 | SO | [VIII U 209/17](https://www.saos.org.pl/judgments/281939) | Zarządzenie
 - 2016-12-12 | SO | [VIII U 291/16](https://www.saos.org.pl/judgments/260630) | Zarządzenie
 
-## art. 72 § 2 (37)
+## art. 72 § 2 (38)
 
 - 2003-05-08 | SN | [III RN 70/02](https://www.saos.org.pl/judgments/81991) | Wyrok ★
+- 2026-09-29 | SO | [III AUa 943/25](https://www.saos.org.pl/judgments/557004) | Wyrok
 - 2022-12-20 | SO | [III AUa 361/22](https://www.saos.org.pl/judgments/519201) | Wyrok
 - 2022-08-04 | SO | [III AUa 29/21](https://www.saos.org.pl/judgments/475997) | Wyrok
 - 2022-03-08 | SO | [III AUa 1591/17](https://www.saos.org.pl/judgments/463475) | Wyrok
@@ -3113,9 +3139,10 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 
 - 2014-10-02 | SO | [I ACa 380/14](https://www.saos.org.pl/judgments/67052) | Wyrok
 
-## art. 73 (49)
+## art. 73 (50)
 
 - 2015-10-16 | SN | [I CSK 940/14](https://www.saos.org.pl/judgments/243533) | Wyrok ★
+- 2026-09-29 | SO | [III AUa 943/25](https://www.saos.org.pl/judgments/557004) | Wyrok
 - 2022-12-20 | SO | [III AUa 361/22](https://www.saos.org.pl/judgments/519201) | Wyrok
 - 2022-08-04 | SO | [III AUa 29/21](https://www.saos.org.pl/judgments/475997) | Wyrok
 - 2022-03-08 | SO | [III AUa 1591/17](https://www.saos.org.pl/judgments/463475) | Wyrok
@@ -3165,10 +3192,11 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2017-04-20 | SO | [VIII U 209/17](https://www.saos.org.pl/judgments/281939) | Zarządzenie
 - 2016-12-12 | SO | [VIII U 291/16](https://www.saos.org.pl/judgments/260630) | Zarządzenie
 
-## art. 73 § 1 (49)
+## art. 73 § 1 (50)
 
 - 2003-11-26 | SN | [III CZP 84/03](https://www.saos.org.pl/judgments/82353) | Uchwała ★
 - 2005-12-13 | SN | [IV CK 284/05](https://www.saos.org.pl/judgments/163870) | Wyrok ★
+- 2026-09-29 | SO | [III AUa 943/25](https://www.saos.org.pl/judgments/557004) | Wyrok
 - 2022-12-20 | SO | [III AUa 361/22](https://www.saos.org.pl/judgments/519201) | Wyrok
 - 2022-08-04 | SO | [III AUa 29/21](https://www.saos.org.pl/judgments/475997) | Wyrok
 - 2022-03-08 | SO | [III AUa 1591/17](https://www.saos.org.pl/judgments/463475) | Wyrok
@@ -3737,9 +3765,10 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2016-01-27 | SO | [III AUa 38/15](https://www.saos.org.pl/judgments/220835) | Wyrok
 - 2013-10-29 | SO | [III AUa 293/13](https://www.saos.org.pl/judgments/40649) | Wyrok
 
-## art. 97 (131)
+## art. 97 (133)
 
 - 2007-05-29 | TK | [P 20/06](https://www.saos.org.pl/judgments/108106) | Wyrok ★
+- 2026-06-17 | SO | [III AUa 1054/25](https://www.saos.org.pl/judgments/549401) | Wyrok
 - 2025-07-03 | SO | [III AUa 23/25](https://www.saos.org.pl/judgments/537908) | Wyrok
 - 2024-12-06 | SO | [III AUa 545/24](https://www.saos.org.pl/judgments/521000) | Wyrok
 - 2023-01-26 | SO | [III AUa 371/22](https://www.saos.org.pl/judgments/504943) | Wyrok
@@ -3797,6 +3826,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2012-11-07 | SO | [III AUa 312/12](https://www.saos.org.pl/judgments/2946) | Wyrok
 - 2012-06-21 | SO | [III AUa 489/12](https://www.saos.org.pl/judgments/1401) | Wyrok
 - 2012-06-19 | SO | [III AUa 435/12](https://www.saos.org.pl/judgments/1396) | Wyrok
+- 2025-05-30 | SO | [III AUz 33/25](https://www.saos.org.pl/judgments/551527) | Postanowienie
 - 2025-11-21 | SO | [VII U 1817/24](https://www.saos.org.pl/judgments/540817) | Wyrok
 - 2024-01-10 | SO | [VII U 81/22](https://www.saos.org.pl/judgments/512216) | Wyrok
 - 2023-07-28 | SO | [VII U 1360/20](https://www.saos.org.pl/judgments/511971) | Wyrok
@@ -3871,9 +3901,10 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2016-09-09 | SO | [VIII U 3444/14](https://www.saos.org.pl/judgments/246336) | Uzasadnienie
 - 2016-06-20 | SO | [VIII U 3241/15](https://www.saos.org.pl/judgments/231726) | Uzasadnienie
 
-## art. 97 § 1 (129)
+## art. 97 § 1 (131)
 
 - 2007-05-29 | TK | [P 20/06](https://www.saos.org.pl/judgments/108106) | Wyrok ★
+- 2026-06-17 | SO | [III AUa 1054/25](https://www.saos.org.pl/judgments/549401) | Wyrok
 - 2025-07-03 | SO | [III AUa 23/25](https://www.saos.org.pl/judgments/537908) | Wyrok
 - 2023-01-26 | SO | [III AUa 371/22](https://www.saos.org.pl/judgments/504943) | Wyrok
 - 2023-01-24 | SO | [III AUa 402/22](https://www.saos.org.pl/judgments/482471) | Wyrok
@@ -3929,6 +3960,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2012-11-07 | SO | [III AUa 312/12](https://www.saos.org.pl/judgments/2946) | Wyrok
 - 2012-06-21 | SO | [III AUa 489/12](https://www.saos.org.pl/judgments/1401) | Wyrok
 - 2012-06-19 | SO | [III AUa 435/12](https://www.saos.org.pl/judgments/1396) | Wyrok
+- 2025-05-30 | SO | [III AUz 33/25](https://www.saos.org.pl/judgments/551527) | Postanowienie
 - 2025-11-21 | SO | [VII U 1817/24](https://www.saos.org.pl/judgments/540817) | Wyrok
 - 2024-01-10 | SO | [VII U 81/22](https://www.saos.org.pl/judgments/512216) | Wyrok
 - 2023-07-28 | SO | [VII U 1360/20](https://www.saos.org.pl/judgments/511971) | Wyrok
@@ -4030,9 +4062,10 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2013-01-23 | SO | [III AUa 984/12](https://www.saos.org.pl/judgments/4905) | Wyrok
 - 2013-01-15 | SO | [III AUa 534/12](https://www.saos.org.pl/judgments/5157) | Wyrok
 
-## art. 98 (125)
+## art. 98 (127)
 
 - 2007-05-29 | TK | [P 20/06](https://www.saos.org.pl/judgments/108106) | Wyrok ★
+- 2026-06-17 | SO | [III AUa 1054/25](https://www.saos.org.pl/judgments/549401) | Wyrok
 - 2025-07-03 | SO | [III AUa 23/25](https://www.saos.org.pl/judgments/537908) | Wyrok
 - 2024-12-06 | SO | [III AUa 545/24](https://www.saos.org.pl/judgments/521000) | Wyrok
 - 2023-01-26 | SO | [III AUa 371/22](https://www.saos.org.pl/judgments/504943) | Wyrok
@@ -4089,6 +4122,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2012-11-07 | SO | [III AUa 312/12](https://www.saos.org.pl/judgments/2946) | Wyrok
 - 2012-06-21 | SO | [III AUa 489/12](https://www.saos.org.pl/judgments/1401) | Wyrok
 - 2012-06-19 | SO | [III AUa 435/12](https://www.saos.org.pl/judgments/1396) | Wyrok
+- 2025-05-30 | SO | [III AUz 33/25](https://www.saos.org.pl/judgments/551527) | Postanowienie
 - 2025-11-21 | SO | [VII U 1817/24](https://www.saos.org.pl/judgments/540817) | Wyrok
 - 2024-01-10 | SO | [VII U 81/22](https://www.saos.org.pl/judgments/512216) | Wyrok
 - 2023-07-28 | SO | [VII U 1360/20](https://www.saos.org.pl/judgments/511971) | Wyrok
@@ -4158,9 +4192,10 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2016-10-24 | SO | [III Ca 903/16](https://www.saos.org.pl/judgments/255488) | Uzasadnienie
 - 2016-06-20 | SO | [VIII U 3241/15](https://www.saos.org.pl/judgments/231726) | Uzasadnienie
 
-## art. 98 § 1 (115)
+## art. 98 § 1 (117)
 
 - 2007-05-29 | TK | [P 20/06](https://www.saos.org.pl/judgments/108106) | Wyrok ★
+- 2026-06-17 | SO | [III AUa 1054/25](https://www.saos.org.pl/judgments/549401) | Wyrok
 - 2025-07-03 | SO | [III AUa 23/25](https://www.saos.org.pl/judgments/537908) | Wyrok
 - 2023-01-26 | SO | [III AUa 371/22](https://www.saos.org.pl/judgments/504943) | Wyrok
 - 2023-01-24 | SO | [III AUa 402/22](https://www.saos.org.pl/judgments/482471) | Wyrok
@@ -4211,6 +4246,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2012-11-07 | SO | [III AUa 312/12](https://www.saos.org.pl/judgments/2946) | Wyrok
 - 2012-06-21 | SO | [III AUa 489/12](https://www.saos.org.pl/judgments/1401) | Wyrok
 - 2012-06-19 | SO | [III AUa 435/12](https://www.saos.org.pl/judgments/1396) | Wyrok
+- 2025-05-30 | SO | [III AUz 33/25](https://www.saos.org.pl/judgments/551527) | Postanowienie
 - 2025-11-21 | SO | [VII U 1817/24](https://www.saos.org.pl/judgments/540817) | Wyrok
 - 2024-01-10 | SO | [VII U 81/22](https://www.saos.org.pl/judgments/512216) | Wyrok
 - 2023-07-28 | SO | [VII U 1360/20](https://www.saos.org.pl/judgments/511971) | Wyrok
@@ -4276,8 +4312,9 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2016-10-24 | SO | [III Ca 903/16](https://www.saos.org.pl/judgments/255488) | Uzasadnienie
 - 2016-06-20 | SO | [VIII U 3241/15](https://www.saos.org.pl/judgments/231726) | Uzasadnienie
 
-## art. 98 § 2 (108)
+## art. 98 § 2 (110)
 
+- 2026-06-17 | SO | [III AUa 1054/25](https://www.saos.org.pl/judgments/549401) | Wyrok
 - 2025-07-03 | SO | [III AUa 23/25](https://www.saos.org.pl/judgments/537908) | Wyrok
 - 2023-01-26 | SO | [III AUa 371/22](https://www.saos.org.pl/judgments/504943) | Wyrok
 - 2023-01-24 | SO | [III AUa 402/22](https://www.saos.org.pl/judgments/482471) | Wyrok
@@ -4324,6 +4361,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2012-11-07 | SO | [III AUa 312/12](https://www.saos.org.pl/judgments/2946) | Wyrok
 - 2012-06-21 | SO | [III AUa 489/12](https://www.saos.org.pl/judgments/1401) | Wyrok
 - 2012-06-19 | SO | [III AUa 435/12](https://www.saos.org.pl/judgments/1396) | Wyrok
+- 2025-05-30 | SO | [III AUz 33/25](https://www.saos.org.pl/judgments/551527) | Postanowienie
 - 2025-11-21 | SO | [VII U 1817/24](https://www.saos.org.pl/judgments/540817) | Wyrok
 - 2024-01-10 | SO | [VII U 81/22](https://www.saos.org.pl/judgments/512216) | Wyrok
 - 2023-07-28 | SO | [VII U 1360/20](https://www.saos.org.pl/judgments/511971) | Wyrok
@@ -4391,10 +4429,11 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 
 - 2013-10-29 | SO | [III AUa 293/13](https://www.saos.org.pl/judgments/40649) | Wyrok
 
-## art. 100 (112)
+## art. 100 (113)
 
 - 2007-05-29 | TK | [P 20/06](https://www.saos.org.pl/judgments/108106) | Wyrok ★
 - 2008-05-07 | SN | [II UZP 1/08](https://www.saos.org.pl/judgments/88018) | Uchwała ★
+- 2026-06-17 | SO | [III AUa 1054/25](https://www.saos.org.pl/judgments/549401) | Wyrok
 - 2025-07-03 | SO | [III AUa 23/25](https://www.saos.org.pl/judgments/537908) | Wyrok
 - 2024-12-06 | SO | [III AUa 545/24](https://www.saos.org.pl/judgments/521000) | Wyrok
 - 2023-01-26 | SO | [III AUa 371/22](https://www.saos.org.pl/judgments/504943) | Wyrok
@@ -4506,9 +4545,10 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2016-06-20 | SO | [VIII U 3241/15](https://www.saos.org.pl/judgments/231726) | Uzasadnienie
 - 2016-06-13 | SO | [VIII U 1946/15](https://www.saos.org.pl/judgments/229265) | Zarządzenie
 
-## art. 100 § 1 (41)
+## art. 100 § 1 (42)
 
 - 2007-05-29 | TK | [P 20/06](https://www.saos.org.pl/judgments/108106) | Wyrok ★
+- 2026-06-17 | SO | [III AUa 1054/25](https://www.saos.org.pl/judgments/549401) | Wyrok
 - 2023-01-26 | SO | [III AUa 371/22](https://www.saos.org.pl/judgments/504943) | Wyrok
 - 2021-08-10 | SO | [III AUa 972/20](https://www.saos.org.pl/judgments/452707) | Wyrok
 - 2020-12-15 | SO | [III AUa 392/20](https://www.saos.org.pl/judgments/439005) | Wyrok
@@ -4569,9 +4609,10 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 
 - 2014-04-28 | SO | [III AUa 112/14](https://www.saos.org.pl/judgments/55035) | Wyrok
 
-## art. 101 (82)
+## art. 101 (83)
 
 - 2008-05-07 | SN | [II UZP 1/08](https://www.saos.org.pl/judgments/88018) | Uchwała ★
+- 2026-06-17 | SO | [III AUa 1054/25](https://www.saos.org.pl/judgments/549401) | Wyrok
 - 2025-07-03 | SO | [III AUa 23/25](https://www.saos.org.pl/judgments/537908) | Wyrok
 - 2024-12-06 | SO | [III AUa 545/24](https://www.saos.org.pl/judgments/521000) | Wyrok
 - 2023-01-26 | SO | [III AUa 371/22](https://www.saos.org.pl/judgments/504943) | Wyrok
@@ -4654,8 +4695,9 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2016-12-12 | SO | [VIII U 291/16](https://www.saos.org.pl/judgments/260630) | Zarządzenie
 - 2016-06-20 | SO | [VIII U 3241/15](https://www.saos.org.pl/judgments/231726) | Uzasadnienie
 
-## art. 101 § 1 (9)
+## art. 101 § 1 (10)
 
+- 2026-06-17 | SO | [III AUa 1054/25](https://www.saos.org.pl/judgments/549401) | Wyrok
 - 2020-03-03 | SO | [III AUa 270/18](https://www.saos.org.pl/judgments/429827) | Wyrok
 - 2015-10-06 | SO | [III AUa 1233/15](https://www.saos.org.pl/judgments/184115) | Wyrok
 - 2016-07-13 | SO | [VII U 1190/11](https://www.saos.org.pl/judgments/240191) | Wyrok
@@ -4990,7 +5032,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2024-04-12 | SO | [VIII U 2129/22](https://www.saos.org.pl/judgments/513628) | Uzasadnienie
 - 2021-05-17 | SO | [VIII U 2302/20](https://www.saos.org.pl/judgments/441071) | Uzasadnienie
 
-## art. 107 (265)
+## art. 107 (269)
 
 - 2008-05-07 | SN | [II UZP 1/08](https://www.saos.org.pl/judgments/88018) | Uchwała ★
 - 2007-04-24 | TK | [Ts 17/07](https://www.saos.org.pl/judgments/108220) | Postanowienie ★
@@ -5002,6 +5044,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2025-01-08 | SO | [III AUa 1239/23](https://www.saos.org.pl/judgments/539085) | Wyrok
 - 2024-11-21 | SO | [III AUa 440/23](https://www.saos.org.pl/judgments/531300) | Wyrok
 - 2024-05-22 | SO | [III AUa 618/22](https://www.saos.org.pl/judgments/520849) | Wyrok
+- 2023-12-06 | SO | [III AUa 434/23](https://www.saos.org.pl/judgments/557262) | Wyrok
 - 2023-11-02 | SO | [III AUa 866/21](https://www.saos.org.pl/judgments/505194) | Wyrok
 - 2022-12-20 | SO | [III AUa 361/22](https://www.saos.org.pl/judgments/519201) | Wyrok
 - 2022-11-16 | SO | [III AUa 33/20](https://www.saos.org.pl/judgments/481639) | Wyrok
@@ -5131,6 +5174,8 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2022-11-09 | SO | [III AUz 139/22](https://www.saos.org.pl/judgments/481653) | Postanowienie
 - 2025-09-22 | SO | [III AUa 987/25](https://www.saos.org.pl/judgments/543078) | Uzasadnienie
 - 2022-07-04 | SO | [III AUa 2494/20](https://www.saos.org.pl/judgments/477683) | Uzasadnienie
+- 2026-07-31 | SO | [VII U 370/20](https://www.saos.org.pl/judgments/554541) | Wyrok
+- 2026-06-26 | SO | [VII U 876/26](https://www.saos.org.pl/judgments/550665) | Wyrok
 - 2025-09-25 | SO | [VII U 1873/24](https://www.saos.org.pl/judgments/537136) | Wyrok
 - 2025-04-24 | SO | [VII U 145/23](https://www.saos.org.pl/judgments/528747) | Wyrok
 - 2025-04-24 | SO | [VII U 548/24](https://www.saos.org.pl/judgments/527256) | Wyrok
@@ -5195,6 +5240,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2013-04-24 | SO | [V U 100/12](https://www.saos.org.pl/judgments/12465) | Wyrok
 - 2013-06-27 | SO | [I Ca 251/11](https://www.saos.org.pl/judgments/139985) | Postanowienie
 - 2025-12-12 | SO | [VIII U 1561/23](https://www.saos.org.pl/judgments/542660) | Uzasadnienie
+- 2025-11-12 | SO | [VIII U 459/25](https://www.saos.org.pl/judgments/548647) | Uzasadnienie
 - 2025-10-24 | SO | [VIII U 2046/24](https://www.saos.org.pl/judgments/543130) | Uzasadnienie
 - 2025-05-07 | SO | [VIII U 1090/24](https://www.saos.org.pl/judgments/534461) | Uzasadnienie
 - 2024-10-09 | SO | [VIII U 429/23](https://www.saos.org.pl/judgments/524132) | Uzasadnienie
@@ -5258,7 +5304,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2017-01-03 | SO | [VIII U 134/16](https://www.saos.org.pl/judgments/261871) | Uzasadnienie
 - 2016-12-12 | SO | [VIII U 291/16](https://www.saos.org.pl/judgments/260630) | Zarządzenie
 
-## art. 107 § 1 (231)
+## art. 107 § 1 (235)
 
 - 2003-03-12 | SN | [III CZP 85/02](https://www.saos.org.pl/judgments/81905) | Uchwała ★
 - 2008-05-07 | SN | [II UZP 1/08](https://www.saos.org.pl/judgments/88018) | Uchwała ★
@@ -5275,6 +5321,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2025-01-08 | SO | [III AUa 1239/23](https://www.saos.org.pl/judgments/539085) | Wyrok
 - 2024-11-21 | SO | [III AUa 440/23](https://www.saos.org.pl/judgments/531300) | Wyrok
 - 2024-05-22 | SO | [III AUa 618/22](https://www.saos.org.pl/judgments/520849) | Wyrok
+- 2023-12-06 | SO | [III AUa 434/23](https://www.saos.org.pl/judgments/557262) | Wyrok
 - 2023-11-02 | SO | [III AUa 866/21](https://www.saos.org.pl/judgments/505194) | Wyrok
 - 2022-12-20 | SO | [III AUa 361/22](https://www.saos.org.pl/judgments/519201) | Wyrok
 - 2022-11-16 | SO | [III AUa 33/20](https://www.saos.org.pl/judgments/481639) | Wyrok
@@ -5381,6 +5428,8 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2022-11-09 | SO | [III AUz 139/22](https://www.saos.org.pl/judgments/481653) | Postanowienie
 - 2025-09-22 | SO | [III AUa 987/25](https://www.saos.org.pl/judgments/543078) | Uzasadnienie
 - 2022-07-04 | SO | [III AUa 2494/20](https://www.saos.org.pl/judgments/477683) | Uzasadnienie
+- 2026-07-31 | SO | [VII U 370/20](https://www.saos.org.pl/judgments/554541) | Wyrok
+- 2026-06-26 | SO | [VII U 876/26](https://www.saos.org.pl/judgments/550665) | Wyrok
 - 2025-09-25 | SO | [VII U 1873/24](https://www.saos.org.pl/judgments/537136) | Wyrok
 - 2025-04-24 | SO | [VII U 145/23](https://www.saos.org.pl/judgments/528747) | Wyrok
 - 2025-04-24 | SO | [VII U 548/24](https://www.saos.org.pl/judgments/527256) | Wyrok
@@ -5440,6 +5489,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2013-04-24 | SO | [V U 100/12](https://www.saos.org.pl/judgments/12465) | Wyrok
 - 2013-06-27 | SO | [I Ca 251/11](https://www.saos.org.pl/judgments/139985) | Postanowienie
 - 2025-12-12 | SO | [VIII U 1561/23](https://www.saos.org.pl/judgments/542660) | Uzasadnienie
+- 2025-11-12 | SO | [VIII U 459/25](https://www.saos.org.pl/judgments/548647) | Uzasadnienie
 - 2025-05-07 | SO | [VIII U 1090/24](https://www.saos.org.pl/judgments/534461) | Uzasadnienie
 - 2024-10-09 | SO | [VIII U 429/23](https://www.saos.org.pl/judgments/524132) | Uzasadnienie
 - 2024-04-16 | SO | [VIII U 502/23](https://www.saos.org.pl/judgments/513908) | Uzasadnienie
@@ -5492,7 +5542,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2017-01-03 | SO | [VIII U 134/16](https://www.saos.org.pl/judgments/261871) | Uzasadnienie
 - 2016-12-12 | SO | [VIII U 291/16](https://www.saos.org.pl/judgments/260630) | Zarządzenie
 
-## art. 107 § 2 (176)
+## art. 107 § 2 (180)
 
 - 2007-04-24 | TK | [Ts 17/07](https://www.saos.org.pl/judgments/108220) | Postanowienie ★
 - 2016-04-06 | SN | [II UK 132/15](https://www.saos.org.pl/judgments/245067) | Wyrok ★
@@ -5504,6 +5554,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2025-01-08 | SO | [III AUa 1239/23](https://www.saos.org.pl/judgments/539085) | Wyrok
 - 2024-11-21 | SO | [III AUa 440/23](https://www.saos.org.pl/judgments/531300) | Wyrok
 - 2024-05-22 | SO | [III AUa 618/22](https://www.saos.org.pl/judgments/520849) | Wyrok
+- 2023-12-06 | SO | [III AUa 434/23](https://www.saos.org.pl/judgments/557262) | Wyrok
 - 2023-11-02 | SO | [III AUa 866/21](https://www.saos.org.pl/judgments/505194) | Wyrok
 - 2022-12-20 | SO | [III AUa 361/22](https://www.saos.org.pl/judgments/519201) | Wyrok
 - 2022-11-16 | SO | [III AUa 33/20](https://www.saos.org.pl/judgments/481639) | Wyrok
@@ -5582,6 +5633,8 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2012-09-06 | SO | [III AUa 821/12](https://www.saos.org.pl/judgments/1432) | Wyrok
 - 2012-02-14 | SO | [III AUa 512/11](https://www.saos.org.pl/judgments/1701) | Wyrok
 - 2025-09-22 | SO | [III AUa 987/25](https://www.saos.org.pl/judgments/543078) | Uzasadnienie
+- 2026-07-31 | SO | [VII U 370/20](https://www.saos.org.pl/judgments/554541) | Wyrok
+- 2026-06-26 | SO | [VII U 876/26](https://www.saos.org.pl/judgments/550665) | Wyrok
 - 2025-04-24 | SO | [VII U 145/23](https://www.saos.org.pl/judgments/528747) | Wyrok
 - 2025-04-24 | SO | [VII U 548/24](https://www.saos.org.pl/judgments/527256) | Wyrok
 - 2024-01-10 | SO | [VII U 81/22](https://www.saos.org.pl/judgments/512216) | Wyrok
@@ -5627,6 +5680,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2015-08-20 | SO | [VII U 569/15](https://www.saos.org.pl/judgments/310887) | Wyrok
 - 2014-04-17 | SO | [VIII U 253/12](https://www.saos.org.pl/judgments/47646) | Wyrok
 - 2025-12-12 | SO | [VIII U 1561/23](https://www.saos.org.pl/judgments/542660) | Uzasadnienie
+- 2025-11-12 | SO | [VIII U 459/25](https://www.saos.org.pl/judgments/548647) | Uzasadnienie
 - 2025-05-07 | SO | [VIII U 1090/24](https://www.saos.org.pl/judgments/534461) | Uzasadnienie
 - 2024-10-09 | SO | [VIII U 429/23](https://www.saos.org.pl/judgments/524132) | Uzasadnienie
 - 2024-04-16 | SO | [VIII U 502/23](https://www.saos.org.pl/judgments/513908) | Uzasadnienie
@@ -5736,7 +5790,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2021-01-20 | SO | [III AUa 329/19](https://www.saos.org.pl/judgments/453766) | Wyrok
 - 2020-09-30 | SO | [III AUa 1011/17](https://www.saos.org.pl/judgments/429823) | Wyrok
 
-## art. 108 (233)
+## art. 108 (240)
 
 - 2007-04-24 | TK | [Ts 17/07](https://www.saos.org.pl/judgments/108220) | Postanowienie ★
 - 2006-12-11 | SN | [I UK 153/06](https://www.saos.org.pl/judgments/84844) | Wyrok ★
@@ -5750,6 +5804,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2024-11-22 | SO | [III AUa 164/23](https://www.saos.org.pl/judgments/521543) | Wyrok
 - 2024-11-21 | SO | [III AUa 440/23](https://www.saos.org.pl/judgments/531300) | Wyrok
 - 2024-05-22 | SO | [III AUa 618/22](https://www.saos.org.pl/judgments/520849) | Wyrok
+- 2023-12-06 | SO | [III AUa 434/23](https://www.saos.org.pl/judgments/557262) | Wyrok
 - 2023-11-02 | SO | [III AUa 866/21](https://www.saos.org.pl/judgments/505194) | Wyrok
 - 2022-12-20 | SO | [III AUa 361/22](https://www.saos.org.pl/judgments/519201) | Wyrok
 - 2022-11-16 | SO | [III AUa 33/20](https://www.saos.org.pl/judgments/481639) | Wyrok
@@ -5868,8 +5923,11 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2012-09-27 | SO | [III AUa 419/12](https://www.saos.org.pl/judgments/826) | Wyrok
 - 2012-09-11 | SO | [III AUa 39/12](https://www.saos.org.pl/judgments/1073) | Wyrok
 - 2022-11-09 | SO | [III AUz 139/22](https://www.saos.org.pl/judgments/481653) | Postanowienie
+- 2025-02-13 | SO | [III AUa 183/23](https://www.saos.org.pl/judgments/555754) | Uzasadnienie
 - 2022-07-04 | SO | [III AUa 2494/20](https://www.saos.org.pl/judgments/477683) | Uzasadnienie
 - 2020-02-20 | SO | [III AUa 148/19](https://www.saos.org.pl/judgments/486646) | Uzasadnienie
+- 2026-07-31 | SO | [VII U 370/20](https://www.saos.org.pl/judgments/554541) | Wyrok
+- 2026-06-26 | SO | [VII U 876/26](https://www.saos.org.pl/judgments/550665) | Wyrok
 - 2025-04-24 | SO | [VII U 145/23](https://www.saos.org.pl/judgments/528747) | Wyrok
 - 2025-04-24 | SO | [VII U 548/24](https://www.saos.org.pl/judgments/527256) | Wyrok
 - 2024-01-10 | SO | [VII U 81/22](https://www.saos.org.pl/judgments/512216) | Wyrok
@@ -5919,7 +5977,10 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2015-08-20 | SO | [VII U 569/15](https://www.saos.org.pl/judgments/310887) | Wyrok
 - 2014-12-01 | SO | [VIII U 2230/13](https://www.saos.org.pl/judgments/127224) | Wyrok
 - 2014-04-17 | SO | [VIII U 253/12](https://www.saos.org.pl/judgments/47646) | Wyrok
+- 2026-06-02 | SO | [VIII U 419/25](https://www.saos.org.pl/judgments/550835) | Uzasadnienie
+- 2026-05-06 | SO | [VIII U 799/25](https://www.saos.org.pl/judgments/550699) | Uzasadnienie
 - 2025-12-12 | SO | [VIII U 1561/23](https://www.saos.org.pl/judgments/542660) | Uzasadnienie
+- 2025-11-12 | SO | [VIII U 459/25](https://www.saos.org.pl/judgments/548647) | Uzasadnienie
 - 2025-07-14 | SO | [VIII U 965/22](https://www.saos.org.pl/judgments/535240) | Uzasadnienie
 - 2025-07-08 | SO | [VIII U 316/25](https://www.saos.org.pl/judgments/535225) | Uzasadnienie
 - 2025-05-07 | SO | [VIII U 1090/24](https://www.saos.org.pl/judgments/534461) | Uzasadnienie
@@ -5972,7 +6033,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2017-01-03 | SO | [VIII U 134/16](https://www.saos.org.pl/judgments/261871) | Uzasadnienie
 - 2016-12-12 | SO | [VIII U 291/16](https://www.saos.org.pl/judgments/260630) | Zarządzenie
 
-## art. 108 § 1 (215)
+## art. 108 § 1 (222)
 
 - 2003-03-12 | SN | [III CZP 85/02](https://www.saos.org.pl/judgments/81905) | Uchwała ★
 - 2008-05-07 | SN | [II UZP 1/08](https://www.saos.org.pl/judgments/88018) | Uchwała ★
@@ -5990,6 +6051,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2024-11-22 | SO | [III AUa 164/23](https://www.saos.org.pl/judgments/521543) | Wyrok
 - 2024-11-21 | SO | [III AUa 440/23](https://www.saos.org.pl/judgments/531300) | Wyrok
 - 2024-05-22 | SO | [III AUa 618/22](https://www.saos.org.pl/judgments/520849) | Wyrok
+- 2023-12-06 | SO | [III AUa 434/23](https://www.saos.org.pl/judgments/557262) | Wyrok
 - 2023-11-02 | SO | [III AUa 866/21](https://www.saos.org.pl/judgments/505194) | Wyrok
 - 2022-12-20 | SO | [III AUa 361/22](https://www.saos.org.pl/judgments/519201) | Wyrok
 - 2022-11-16 | SO | [III AUa 33/20](https://www.saos.org.pl/judgments/481639) | Wyrok
@@ -6101,6 +6163,9 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2012-09-27 | SO | [III AUa 419/12](https://www.saos.org.pl/judgments/826) | Wyrok
 - 2012-09-11 | SO | [III AUa 39/12](https://www.saos.org.pl/judgments/1073) | Wyrok
 - 2022-11-09 | SO | [III AUz 139/22](https://www.saos.org.pl/judgments/481653) | Postanowienie
+- 2025-02-13 | SO | [III AUa 183/23](https://www.saos.org.pl/judgments/555754) | Uzasadnienie
+- 2026-07-31 | SO | [VII U 370/20](https://www.saos.org.pl/judgments/554541) | Wyrok
+- 2026-06-26 | SO | [VII U 876/26](https://www.saos.org.pl/judgments/550665) | Wyrok
 - 2025-04-24 | SO | [VII U 145/23](https://www.saos.org.pl/judgments/528747) | Wyrok
 - 2025-04-24 | SO | [VII U 548/24](https://www.saos.org.pl/judgments/527256) | Wyrok
 - 2023-11-15 | SO | [VII U 1589/21](https://www.saos.org.pl/judgments/512004) | Wyrok
@@ -6142,7 +6207,10 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2016-06-23 | SO | [VII U 317/15](https://www.saos.org.pl/judgments/234629) | Wyrok
 - 2015-08-20 | SO | [VII U 569/15](https://www.saos.org.pl/judgments/310887) | Wyrok
 - 2014-04-17 | SO | [VIII U 253/12](https://www.saos.org.pl/judgments/47646) | Wyrok
+- 2026-06-02 | SO | [VIII U 419/25](https://www.saos.org.pl/judgments/550835) | Uzasadnienie
+- 2026-05-06 | SO | [VIII U 799/25](https://www.saos.org.pl/judgments/550699) | Uzasadnienie
 - 2025-12-12 | SO | [VIII U 1561/23](https://www.saos.org.pl/judgments/542660) | Uzasadnienie
+- 2025-11-12 | SO | [VIII U 459/25](https://www.saos.org.pl/judgments/548647) | Uzasadnienie
 - 2025-07-14 | SO | [VIII U 965/22](https://www.saos.org.pl/judgments/535240) | Uzasadnienie
 - 2025-07-08 | SO | [VIII U 316/25](https://www.saos.org.pl/judgments/535225) | Uzasadnienie
 - 2025-05-07 | SO | [VIII U 1090/24](https://www.saos.org.pl/judgments/534461) | Uzasadnienie
@@ -6222,7 +6290,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2017-10-05 | SO | [IV U 1467/16](https://www.saos.org.pl/judgments/368596) | Wyrok
 - 2017-04-18 | SO | [VII U 6361/16](https://www.saos.org.pl/judgments/290759) | Wyrok
 
-## art. 108 § 4 (70)
+## art. 108 § 4 (71)
 
 - 2003-03-12 | SN | [III CZP 85/02](https://www.saos.org.pl/judgments/81905) | Uchwała ★
 - 2008-05-07 | SN | [II UZP 1/08](https://www.saos.org.pl/judgments/88018) | Uchwała ★
@@ -6275,6 +6343,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2012-11-20 | SO | [III AUa 2697/11](https://www.saos.org.pl/judgments/4430) | Wyrok
 - 2012-09-11 | SO | [III AUa 39/12](https://www.saos.org.pl/judgments/1073) | Wyrok
 - 2022-11-09 | SO | [III AUz 139/22](https://www.saos.org.pl/judgments/481653) | Postanowienie
+- 2025-02-13 | SO | [III AUa 183/23](https://www.saos.org.pl/judgments/555754) | Uzasadnienie
 - 2020-02-20 | SO | [III AUa 148/19](https://www.saos.org.pl/judgments/486646) | Uzasadnienie
 - 2022-09-23 | SO | [VII U 454/16](https://www.saos.org.pl/judgments/477176) | Wyrok
 - 2020-01-29 | SO | [VII U 1581/17](https://www.saos.org.pl/judgments/409894) | Wyrok
@@ -6311,13 +6380,14 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 
 - 2016-10-11 | SO | [I ACa 108/16](https://www.saos.org.pl/judgments/254592) | Wyrok
 
-## art. 109 (62)
+## art. 109 (65)
 
 - 2025-08-22 | SO | [III AUa 406/21](https://www.saos.org.pl/judgments/535937) | Wyrok
 - 2025-05-07 | SO | [III AUa 606/24](https://www.saos.org.pl/judgments/531040) | Wyrok
 - 2025-03-19 | SO | [III AUa 325/24](https://www.saos.org.pl/judgments/537917) | Wyrok
 - 2025-01-08 | SO | [III AUa 1239/23](https://www.saos.org.pl/judgments/539085) | Wyrok
 - 2024-05-22 | SO | [III AUa 618/22](https://www.saos.org.pl/judgments/520849) | Wyrok
+- 2023-12-06 | SO | [III AUa 434/23](https://www.saos.org.pl/judgments/557262) | Wyrok
 - 2023-11-02 | SO | [III AUa 866/21](https://www.saos.org.pl/judgments/505194) | Wyrok
 - 2022-12-20 | SO | [III AUa 361/22](https://www.saos.org.pl/judgments/519201) | Wyrok
 - 2022-11-16 | SO | [III AUa 33/20](https://www.saos.org.pl/judgments/481639) | Wyrok
@@ -6345,6 +6415,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2022-11-09 | SO | [III AUz 139/22](https://www.saos.org.pl/judgments/481653) | Postanowienie
 - 2025-09-22 | SO | [III AUa 987/25](https://www.saos.org.pl/judgments/543078) | Uzasadnienie
 - 2022-07-04 | SO | [III AUa 2494/20](https://www.saos.org.pl/judgments/477683) | Uzasadnienie
+- 2026-06-26 | SO | [VII U 876/26](https://www.saos.org.pl/judgments/550665) | Wyrok
 - 2024-01-10 | SO | [VII U 81/22](https://www.saos.org.pl/judgments/512216) | Wyrok
 - 2023-07-28 | SO | [VII U 1360/20](https://www.saos.org.pl/judgments/511971) | Wyrok
 - 2022-12-30 | SO | [VII U 4237/19](https://www.saos.org.pl/judgments/483751) | Wyrok
@@ -6363,6 +6434,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2017-10-05 | SO | [IV U 1467/16](https://www.saos.org.pl/judgments/368596) | Wyrok
 - 2017-04-18 | SO | [VII U 6361/16](https://www.saos.org.pl/judgments/290759) | Wyrok
 - 2025-12-12 | SO | [VIII U 1561/23](https://www.saos.org.pl/judgments/542660) | Uzasadnienie
+- 2025-11-12 | SO | [VIII U 459/25](https://www.saos.org.pl/judgments/548647) | Uzasadnienie
 - 2024-04-12 | SO | [VIII U 2129/22](https://www.saos.org.pl/judgments/513628) | Uzasadnienie
 - 2023-11-14 | SO | [VIII U 2412/20](https://www.saos.org.pl/judgments/513752) | Uzasadnienie
 - 2023-02-16 | SO | [VIII U 403/19](https://www.saos.org.pl/judgments/483262) | Uzasadnienie
@@ -6376,9 +6448,10 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2017-12-01 | SO | [VIII U 2765/16](https://www.saos.org.pl/judgments/324394) | Uzasadnienie
 - 2016-12-12 | SO | [VIII U 291/16](https://www.saos.org.pl/judgments/260630) | Zarządzenie
 
-## art. 109 § 1 (29)
+## art. 109 § 1 (30)
 
 - 2003-05-21 | TK | [Tw 6/03](https://www.saos.org.pl/judgments/206169) | Postanowienie ★
+- 2023-12-06 | SO | [III AUa 434/23](https://www.saos.org.pl/judgments/557262) | Wyrok
 - 2022-12-20 | SO | [III AUa 361/22](https://www.saos.org.pl/judgments/519201) | Wyrok
 - 2022-11-16 | SO | [III AUa 33/20](https://www.saos.org.pl/judgments/481639) | Wyrok
 - 2022-08-04 | SO | [III AUa 29/21](https://www.saos.org.pl/judgments/475997) | Wyrok
@@ -6408,13 +6481,14 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2017-12-01 | SO | [VIII U 2765/16](https://www.saos.org.pl/judgments/324394) | Uzasadnienie
 - 2016-12-12 | SO | [VIII U 291/16](https://www.saos.org.pl/judgments/260630) | Zarządzenie
 
-## art. 109 § 2 (47)
+## art. 109 § 2 (50)
 
 - 2025-08-22 | SO | [III AUa 406/21](https://www.saos.org.pl/judgments/535937) | Wyrok
 - 2025-05-07 | SO | [III AUa 606/24](https://www.saos.org.pl/judgments/531040) | Wyrok
 - 2025-03-19 | SO | [III AUa 325/24](https://www.saos.org.pl/judgments/537917) | Wyrok
 - 2025-01-08 | SO | [III AUa 1239/23](https://www.saos.org.pl/judgments/539085) | Wyrok
 - 2024-05-22 | SO | [III AUa 618/22](https://www.saos.org.pl/judgments/520849) | Wyrok
+- 2023-12-06 | SO | [III AUa 434/23](https://www.saos.org.pl/judgments/557262) | Wyrok
 - 2023-11-02 | SO | [III AUa 866/21](https://www.saos.org.pl/judgments/505194) | Wyrok
 - 2022-12-20 | SO | [III AUa 361/22](https://www.saos.org.pl/judgments/519201) | Wyrok
 - 2022-11-16 | SO | [III AUa 33/20](https://www.saos.org.pl/judgments/481639) | Wyrok
@@ -6435,6 +6509,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2012-11-27 | SO | [III AUa 232/12](https://www.saos.org.pl/judgments/5154) | Wyrok
 - 2022-11-09 | SO | [III AUz 139/22](https://www.saos.org.pl/judgments/481653) | Postanowienie
 - 2025-09-22 | SO | [III AUa 987/25](https://www.saos.org.pl/judgments/543078) | Uzasadnienie
+- 2026-06-26 | SO | [VII U 876/26](https://www.saos.org.pl/judgments/550665) | Wyrok
 - 2022-12-30 | SO | [VII U 4237/19](https://www.saos.org.pl/judgments/483751) | Wyrok
 - 2021-11-26 | SO | [VII U 4245/19](https://www.saos.org.pl/judgments/454981) | Wyrok
 - 2020-11-12 | SO | [VII U 772/19](https://www.saos.org.pl/judgments/434792) | Wyrok
@@ -6448,6 +6523,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2017-10-05 | SO | [IV U 1467/16](https://www.saos.org.pl/judgments/368596) | Wyrok
 - 2017-04-18 | SO | [VII U 6361/16](https://www.saos.org.pl/judgments/290759) | Wyrok
 - 2025-12-12 | SO | [VIII U 1561/23](https://www.saos.org.pl/judgments/542660) | Uzasadnienie
+- 2025-11-12 | SO | [VIII U 459/25](https://www.saos.org.pl/judgments/548647) | Uzasadnienie
 - 2023-11-14 | SO | [VIII U 2412/20](https://www.saos.org.pl/judgments/513752) | Uzasadnienie
 - 2023-02-16 | SO | [VIII U 403/19](https://www.saos.org.pl/judgments/483262) | Uzasadnienie
 - 2023-01-27 | SO | [VIII U 2146/21](https://www.saos.org.pl/judgments/483229) | Uzasadnienie
@@ -6630,7 +6706,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2017-05-23 | SO | [VIII U 2550/16](https://www.saos.org.pl/judgments/285991) | Zarządzenie
 - 2016-12-12 | SO | [VIII U 291/16](https://www.saos.org.pl/judgments/260630) | Zarządzenie
 
-## art. 111 (41)
+## art. 111 (42)
 
 - 2012-12-27 | TK | [Ts 73/10](https://www.saos.org.pl/judgments/111137) | Postanowienie ★
 - 2003-05-21 | TK | [Tw 6/03](https://www.saos.org.pl/judgments/206169) | Postanowienie ★
@@ -6665,6 +6741,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2017-04-18 | SO | [VII U 6361/16](https://www.saos.org.pl/judgments/290759) | Wyrok
 - 2016-10-18 | SO | [V U 781/16](https://www.saos.org.pl/judgments/257688) | Wyrok
 - 2016-07-13 | SO | [VII U 1190/11](https://www.saos.org.pl/judgments/240191) | Wyrok
+- 2026-01-22 | SO | [VIII U 1155/25](https://www.saos.org.pl/judgments/548557) | Uzasadnienie
 - 2022-09-29 | SO | [VIII U 674/20](https://www.saos.org.pl/judgments/476721) | Uzasadnienie
 - 2022-06-02 | SO | [VIII U 121/22](https://www.saos.org.pl/judgments/471446) | Uzasadnienie
 - 2021-05-04 | SO | [VIII U 2397/20](https://www.saos.org.pl/judgments/440786) | Uzasadnienie
@@ -6789,7 +6866,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2017-05-23 | SO | [VIII U 2550/16](https://www.saos.org.pl/judgments/285991) | Zarządzenie
 - 2016-12-12 | SO | [VIII U 291/16](https://www.saos.org.pl/judgments/260630) | Zarządzenie
 
-## art. 111 § 4 (35)
+## art. 111 § 4 (36)
 
 - 2022-03-08 | SO | [III AUa 1591/17](https://www.saos.org.pl/judgments/463475) | Wyrok
 - 2020-08-21 | SO | [III AUa 701/19](https://www.saos.org.pl/judgments/424307) | Wyrok
@@ -6818,6 +6895,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2017-10-05 | SO | [IV U 1467/16](https://www.saos.org.pl/judgments/368596) | Wyrok
 - 2017-04-18 | SO | [VII U 6361/16](https://www.saos.org.pl/judgments/290759) | Wyrok
 - 2016-07-13 | SO | [VII U 1190/11](https://www.saos.org.pl/judgments/240191) | Wyrok
+- 2026-01-22 | SO | [VIII U 1155/25](https://www.saos.org.pl/judgments/548557) | Uzasadnienie
 - 2022-09-29 | SO | [VIII U 674/20](https://www.saos.org.pl/judgments/476721) | Uzasadnienie
 - 2022-06-02 | SO | [VIII U 121/22](https://www.saos.org.pl/judgments/471446) | Uzasadnienie
 - 2021-05-04 | SO | [VIII U 2397/20](https://www.saos.org.pl/judgments/440786) | Uzasadnienie
@@ -7189,7 +7267,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 
 - 2018-06-21 | SO | [III AUa 623/17](https://www.saos.org.pl/judgments/349987) | Wyrok
 
-## art. 115 (103)
+## art. 115 (104)
 
 - 2003-03-12 | SN | [III CZP 85/02](https://www.saos.org.pl/judgments/81905) | Uchwała ★
 - 2008-05-07 | SN | [II UZP 1/08](https://www.saos.org.pl/judgments/88018) | Uchwała ★
@@ -7278,6 +7356,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2017-02-14 | SO | [IV Ca 2250/16](https://www.saos.org.pl/judgments/274466) | Postanowienie
 - 2013-06-27 | SO | [I Ca 251/11](https://www.saos.org.pl/judgments/139985) | Postanowienie
 - 2025-12-12 | SO | [VIII U 1561/23](https://www.saos.org.pl/judgments/542660) | Uzasadnienie
+- 2025-11-12 | SO | [VIII U 459/25](https://www.saos.org.pl/judgments/548647) | Uzasadnienie
 - 2024-04-12 | SO | [VIII U 2129/22](https://www.saos.org.pl/judgments/513628) | Uzasadnienie
 - 2022-09-29 | SO | [VIII U 674/20](https://www.saos.org.pl/judgments/476721) | Uzasadnienie
 - 2022-01-17 | SO | [VIII U 705/21](https://www.saos.org.pl/judgments/457747) | Uzasadnienie
@@ -7356,7 +7435,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 
 - 2015-01-19 | SO | [III AUa 358/14](https://www.saos.org.pl/judgments/133356) | Wyrok
 
-## art. 116 (505)
+## art. 116 (514)
 
 - 2003-03-12 | SN | [III CZP 85/02](https://www.saos.org.pl/judgments/81905) | Uchwała ★
 - 2008-05-07 | SN | [II UZP 1/08](https://www.saos.org.pl/judgments/88018) | Uchwała ★
@@ -7377,6 +7456,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2002-02-21 | SN | [IV CKN 793/00](https://www.saos.org.pl/judgments/81230) | Wyrok ★
 - 2026-04-23 | SO | [III AUa 753/25](https://www.saos.org.pl/judgments/547775) | Wyrok
 - 2026-04-22 | SO | [III AUa 289/23](https://www.saos.org.pl/judgments/546987) | Wyrok
+- 2026-01-21 | SO | [III AUa 802/25](https://www.saos.org.pl/judgments/552981) | Wyrok
 - 2025-10-15 | SO | [III AUa 263/25](https://www.saos.org.pl/judgments/542802) | Wyrok
 - 2025-08-22 | SO | [III AUa 406/21](https://www.saos.org.pl/judgments/535937) | Wyrok
 - 2025-05-07 | SO | [III AUa 606/24](https://www.saos.org.pl/judgments/531040) | Wyrok
@@ -7386,6 +7466,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2024-11-21 | SO | [III AUa 440/23](https://www.saos.org.pl/judgments/531300) | Wyrok
 - 2024-05-22 | SO | [III AUa 618/22](https://www.saos.org.pl/judgments/520849) | Wyrok
 - 2024-04-04 | SO | [III AUa 377/22](https://www.saos.org.pl/judgments/524077) | Wyrok
+- 2023-12-06 | SO | [III AUa 434/23](https://www.saos.org.pl/judgments/557262) | Wyrok
 - 2023-11-02 | SO | [III AUa 866/21](https://www.saos.org.pl/judgments/505194) | Wyrok
 - 2022-12-20 | SO | [III AUa 361/22](https://www.saos.org.pl/judgments/519201) | Wyrok
 - 2022-11-16 | SO | [III AUa 33/20](https://www.saos.org.pl/judgments/481639) | Wyrok
@@ -7666,12 +7747,15 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2013-09-11 | SO | [III AUa 58/13](https://www.saos.org.pl/judgments/36552) | Postanowienie
 - 2013-03-04 | SO | [III AUa 751/12](https://www.saos.org.pl/judgments/6675) | Postanowienie
 - 2025-09-22 | SO | [III AUa 987/25](https://www.saos.org.pl/judgments/543078) | Uzasadnienie
+- 2025-02-13 | SO | [III AUa 183/23](https://www.saos.org.pl/judgments/555754) | Uzasadnienie
 - 2020-06-18 | SO | [III AUa 746/19](https://www.saos.org.pl/judgments/486683) | Uzasadnienie
 - 2020-03-11 | SO | [III AUa 2010/18](https://www.saos.org.pl/judgments/461817) | Uzasadnienie
 - 2020-02-20 | SO | [III AUa 148/19](https://www.saos.org.pl/judgments/486646) | Uzasadnienie
 - 2020-01-28 | SO | [III AUa 162/19](https://www.saos.org.pl/judgments/461464) | Uzasadnienie
 - 2019-12-03 | SO | [III AUa 2026/18](https://www.saos.org.pl/judgments/523219) | Uzasadnienie
 - 2019-11-21 | SO | [III AUa 2222/18](https://www.saos.org.pl/judgments/402850) | Uzasadnienie
+- 2026-07-31 | SO | [VII U 370/20](https://www.saos.org.pl/judgments/554541) | Wyrok
+- 2026-06-26 | SO | [VII U 876/26](https://www.saos.org.pl/judgments/550665) | Wyrok
 - 2025-09-25 | SO | [VII U 1873/24](https://www.saos.org.pl/judgments/537136) | Wyrok
 - 2025-04-24 | SO | [VII U 145/23](https://www.saos.org.pl/judgments/528747) | Wyrok
 - 2025-04-24 | SO | [VII U 548/24](https://www.saos.org.pl/judgments/527256) | Wyrok
@@ -7756,7 +7840,11 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2014-12-01 | SO | [VIII U 2230/13](https://www.saos.org.pl/judgments/127224) | Wyrok
 - 2014-04-17 | SO | [VIII U 253/12](https://www.saos.org.pl/judgments/47646) | Wyrok
 - 2012-10-16 | SO | [VII U 1865/08](https://www.saos.org.pl/judgments/259235) | Wyrok
+- 2026-06-02 | SO | [VIII U 419/25](https://www.saos.org.pl/judgments/550835) | Uzasadnienie
+- 2026-05-06 | SO | [VIII U 799/25](https://www.saos.org.pl/judgments/550699) | Uzasadnienie
+- 2026-01-27 | SO | [VIII U 76/24](https://www.saos.org.pl/judgments/548659) | Uzasadnienie
 - 2025-12-12 | SO | [VIII U 1561/23](https://www.saos.org.pl/judgments/542660) | Uzasadnienie
+- 2025-11-12 | SO | [VIII U 459/25](https://www.saos.org.pl/judgments/548647) | Uzasadnienie
 - 2025-09-22 | SO | [VIII U 2325/23](https://www.saos.org.pl/judgments/535101) | Uzasadnienie
 - 2025-07-14 | SO | [VIII U 965/22](https://www.saos.org.pl/judgments/535240) | Uzasadnienie
 - 2025-07-08 | SO | [VIII U 316/25](https://www.saos.org.pl/judgments/535225) | Uzasadnienie
@@ -7864,7 +7952,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2016-05-09 | SO | [VIII U 1057/15](https://www.saos.org.pl/judgments/223403) | Uzasadnienie
 - 2014-11-18 | SO | [III Ca 274/14](https://www.saos.org.pl/judgments/124942) | Uzasadnienie
 
-## art. 116 § 1 (329)
+## art. 116 § 1 (336)
 
 - 2010-05-10 | TK | [Ts 235/08](https://www.saos.org.pl/judgments/110059) | Postanowienie ★
 - 2009-01-12 | TK | [Ts 235/08](https://www.saos.org.pl/judgments/109422) | Postanowienie ★
@@ -7883,6 +7971,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2006-06-22 | SN | [I UK 369/05](https://www.saos.org.pl/judgments/84399) | Wyrok ★
 - 2005-07-13 | SN | [I UK 292/04](https://www.saos.org.pl/judgments/83589) | Wyrok ★
 - 2012-03-27 | SN | [III UK 97/11](https://www.saos.org.pl/judgments/97681) | Postanowienie
+- 2026-01-21 | SO | [III AUa 802/25](https://www.saos.org.pl/judgments/552981) | Wyrok
 - 2025-10-15 | SO | [III AUa 263/25](https://www.saos.org.pl/judgments/542802) | Wyrok
 - 2025-05-07 | SO | [III AUa 606/24](https://www.saos.org.pl/judgments/531040) | Wyrok
 - 2025-03-19 | SO | [III AUa 325/24](https://www.saos.org.pl/judgments/537917) | Wyrok
@@ -8085,9 +8174,12 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2012-01-19 | SO | [III AUa 1542/11](https://www.saos.org.pl/judgments/8485) | Wyrok
 - 2013-03-04 | SO | [III AUa 751/12](https://www.saos.org.pl/judgments/6675) | Postanowienie
 - 2025-09-22 | SO | [III AUa 987/25](https://www.saos.org.pl/judgments/543078) | Uzasadnienie
+- 2025-02-13 | SO | [III AUa 183/23](https://www.saos.org.pl/judgments/555754) | Uzasadnienie
 - 2020-06-18 | SO | [III AUa 746/19](https://www.saos.org.pl/judgments/486683) | Uzasadnienie
 - 2020-02-20 | SO | [III AUa 148/19](https://www.saos.org.pl/judgments/486646) | Uzasadnienie
 - 2019-11-21 | SO | [III AUa 2222/18](https://www.saos.org.pl/judgments/402850) | Uzasadnienie
+- 2026-07-31 | SO | [VII U 370/20](https://www.saos.org.pl/judgments/554541) | Wyrok
+- 2026-06-26 | SO | [VII U 876/26](https://www.saos.org.pl/judgments/550665) | Wyrok
 - 2025-09-25 | SO | [VII U 1873/24](https://www.saos.org.pl/judgments/537136) | Wyrok
 - 2025-04-24 | SO | [VII U 145/23](https://www.saos.org.pl/judgments/528747) | Wyrok
 - 2025-04-24 | SO | [VII U 548/24](https://www.saos.org.pl/judgments/527256) | Wyrok
@@ -8135,6 +8227,9 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2015-08-20 | SO | [VII U 569/15](https://www.saos.org.pl/judgments/310887) | Wyrok
 - 2014-12-01 | SO | [VIII U 2230/13](https://www.saos.org.pl/judgments/127224) | Wyrok
 - 2012-10-16 | SO | [VII U 1865/08](https://www.saos.org.pl/judgments/259235) | Wyrok
+- 2026-06-02 | SO | [VIII U 419/25](https://www.saos.org.pl/judgments/550835) | Uzasadnienie
+- 2026-05-06 | SO | [VIII U 799/25](https://www.saos.org.pl/judgments/550699) | Uzasadnienie
+- 2026-01-27 | SO | [VIII U 76/24](https://www.saos.org.pl/judgments/548659) | Uzasadnienie
 - 2025-09-22 | SO | [VIII U 2325/23](https://www.saos.org.pl/judgments/535101) | Uzasadnienie
 - 2025-07-14 | SO | [VIII U 965/22](https://www.saos.org.pl/judgments/535240) | Uzasadnienie
 - 2025-07-08 | SO | [VIII U 316/25](https://www.saos.org.pl/judgments/535225) | Uzasadnienie
@@ -8200,7 +8295,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 
 - 2021-01-20 | SO | [III AUa 329/19](https://www.saos.org.pl/judgments/453766) | Wyrok
 
-## art. 116 § 2 (126)
+## art. 116 § 2 (128)
 
 - 2011-06-15 | TK | [Ts 271/09](https://www.saos.org.pl/judgments/110757) | Postanowienie ★
 - 2010-05-10 | TK | [Ts 235/08](https://www.saos.org.pl/judgments/110059) | Postanowienie ★
@@ -8210,6 +8305,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2006-12-11 | SN | [I UK 153/06](https://www.saos.org.pl/judgments/84844) | Wyrok ★
 - 2006-06-22 | SN | [I UK 369/05](https://www.saos.org.pl/judgments/84399) | Wyrok ★
 - 2005-07-13 | SN | [I UK 292/04](https://www.saos.org.pl/judgments/83589) | Wyrok ★
+- 2026-01-21 | SO | [III AUa 802/25](https://www.saos.org.pl/judgments/552981) | Wyrok
 - 2025-05-07 | SO | [III AUa 606/24](https://www.saos.org.pl/judgments/531040) | Wyrok
 - 2025-03-19 | SO | [III AUa 325/24](https://www.saos.org.pl/judgments/537917) | Wyrok
 - 2024-05-22 | SO | [III AUa 618/22](https://www.saos.org.pl/judgments/520849) | Wyrok
@@ -8318,6 +8414,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2016-07-12 | SO | [VII U 1886/14](https://www.saos.org.pl/judgments/248561) | Wyrok
 - 2016-06-23 | SO | [VII U 317/15](https://www.saos.org.pl/judgments/234629) | Wyrok
 - 2015-08-20 | SO | [VII U 569/15](https://www.saos.org.pl/judgments/310887) | Wyrok
+- 2026-01-27 | SO | [VIII U 76/24](https://www.saos.org.pl/judgments/548659) | Uzasadnienie
 - 2025-09-22 | SO | [VIII U 2325/23](https://www.saos.org.pl/judgments/535101) | Uzasadnienie
 - 2024-11-21 | SO | [VIII U 256/21](https://www.saos.org.pl/judgments/528269) | Uzasadnienie
 - 2024-02-20 | SO | [VIII U 869/20](https://www.saos.org.pl/judgments/514171) | Uzasadnienie
@@ -8371,7 +8468,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 
 - 2011-08-02 | SN | [II UK 5/11](https://www.saos.org.pl/judgments/95560) | Wyrok ★
 
-## art. 117 (70)
+## art. 117 (71)
 
 - 2003-03-12 | SN | [III CZP 85/02](https://www.saos.org.pl/judgments/81905) | Uchwała ★
 - 2008-05-07 | SN | [II UZP 1/08](https://www.saos.org.pl/judgments/88018) | Uchwała ★
@@ -8413,6 +8510,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2016-10-18 | SO | [V U 781/16](https://www.saos.org.pl/judgments/257688) | Wyrok
 - 2016-07-13 | SO | [VII U 1190/11](https://www.saos.org.pl/judgments/240191) | Wyrok
 - 2025-12-12 | SO | [VIII U 1561/23](https://www.saos.org.pl/judgments/542660) | Uzasadnienie
+- 2025-11-12 | SO | [VIII U 459/25](https://www.saos.org.pl/judgments/548647) | Uzasadnienie
 - 2024-10-09 | SO | [VIII U 429/23](https://www.saos.org.pl/judgments/524132) | Uzasadnienie
 - 2024-04-12 | SO | [VIII U 2129/22](https://www.saos.org.pl/judgments/513628) | Uzasadnienie
 - 2023-12-07 | SO | [VIII U 1880/21](https://www.saos.org.pl/judgments/513508) | Uzasadnienie
@@ -8444,7 +8542,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2016-12-20 | SO | [VIII U 255/16](https://www.saos.org.pl/judgments/260983) | Zarządzenie
 - 2016-09-13 | SO | [VIII U 447/14](https://www.saos.org.pl/judgments/245904) | Zarządzenie
 
-## art. 118 (139)
+## art. 118 (140)
 
 - 2025-05-07 | SO | [III AUa 606/24](https://www.saos.org.pl/judgments/531040) | Wyrok
 - 2025-01-08 | SO | [III AUa 1239/23](https://www.saos.org.pl/judgments/539085) | Wyrok
@@ -8536,6 +8634,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2016-06-23 | SO | [VII U 317/15](https://www.saos.org.pl/judgments/234629) | Wyrok
 - 2016-06-08 | SO | [V U 335/15](https://www.saos.org.pl/judgments/237017) | Wyrok
 - 2015-08-20 | SO | [VII U 569/15](https://www.saos.org.pl/judgments/310887) | Wyrok
+- 2026-06-02 | SO | [VIII U 419/25](https://www.saos.org.pl/judgments/550835) | Uzasadnienie
 - 2025-12-12 | SO | [VIII U 1561/23](https://www.saos.org.pl/judgments/542660) | Uzasadnienie
 - 2025-03-14 | SO | [VIII U 712/24](https://www.saos.org.pl/judgments/533343) | Uzasadnienie
 - 2024-10-09 | SO | [VIII U 429/23](https://www.saos.org.pl/judgments/524132) | Uzasadnienie
@@ -8586,7 +8685,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2016-12-12 | SO | [VIII U 291/16](https://www.saos.org.pl/judgments/260630) | Zarządzenie
 - 2016-09-13 | SO | [VIII U 447/14](https://www.saos.org.pl/judgments/245904) | Zarządzenie
 
-## art. 118 § 1 (127)
+## art. 118 § 1 (128)
 
 - 2003-03-12 | SN | [III CZP 85/02](https://www.saos.org.pl/judgments/81905) | Uchwała ★
 - 2008-05-07 | SN | [II UZP 1/08](https://www.saos.org.pl/judgments/88018) | Uchwała ★
@@ -8667,6 +8766,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2016-06-23 | SO | [VII U 317/15](https://www.saos.org.pl/judgments/234629) | Wyrok
 - 2016-06-08 | SO | [V U 335/15](https://www.saos.org.pl/judgments/237017) | Wyrok
 - 2015-08-20 | SO | [VII U 569/15](https://www.saos.org.pl/judgments/310887) | Wyrok
+- 2026-06-02 | SO | [VIII U 419/25](https://www.saos.org.pl/judgments/550835) | Uzasadnienie
 - 2025-12-12 | SO | [VIII U 1561/23](https://www.saos.org.pl/judgments/542660) | Uzasadnienie
 - 2025-03-14 | SO | [VIII U 712/24](https://www.saos.org.pl/judgments/533343) | Uzasadnienie
 - 2024-10-09 | SO | [VIII U 429/23](https://www.saos.org.pl/judgments/524132) | Uzasadnienie
@@ -8845,7 +8945,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2016-12-20 | SO | [VIII U 255/16](https://www.saos.org.pl/judgments/260983) | Zarządzenie
 - 2016-09-13 | SO | [VIII U 447/14](https://www.saos.org.pl/judgments/245904) | Zarządzenie
 
-## art. 120 (9)
+## art. 120 (10)
 
 - 2004-05-11 | TK | [K 4/03](https://www.saos.org.pl/judgments/106695) | Wyrok ★
 - 2003-07-02 | TK | [P 27/02](https://www.saos.org.pl/judgments/106370) | Wyrok ★
@@ -8854,6 +8954,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2003-02-13 | SN | [III RN 22/02](https://www.saos.org.pl/judgments/81850) | Wyrok ★
 - 2002-07-10 | SN | [III RN 136/01](https://www.saos.org.pl/judgments/81511) | Wyrok ★
 - 2002-03-07 | SN | [III RN 31/01](https://www.saos.org.pl/judgments/81262) | Wyrok ★
+- 2026-01-21 | SO | [III AUa 802/25](https://www.saos.org.pl/judgments/552981) | Wyrok
 - 2021-02-23 | SO | [III AUa 597/19](https://www.saos.org.pl/judgments/438570) | Wyrok
 - 2020-02-13 | SO | [III AUa 343/19](https://www.saos.org.pl/judgments/414822) | Wyrok
 
@@ -9419,7 +9520,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 
 - 2003-03-07 | SN | [III RN 40/02](https://www.saos.org.pl/judgments/81898) | Wyrok ★
 
-## art. 207 (21)
+## art. 207 (22)
 
 - 2011-12-30 | TK | [Ts 130/10](https://www.saos.org.pl/judgments/110561) | Postanowienie ★
 - 2007-02-28 | TK | [SK 78/06](https://www.saos.org.pl/judgments/108197) | Postanowienie ★
@@ -9442,6 +9543,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2016-05-12 | SO | [XIV C 123/15](https://www.saos.org.pl/judgments/234777) | Wyrok
 - 2014-03-31 | SO | [V Ca 559/14](https://www.saos.org.pl/judgments/46918) | Postanowienie
 - 2014-02-25 | SO | [II Ca 1/14](https://www.saos.org.pl/judgments/145993) | Postanowienie
+- 2026-10-22 | SO | [II K 156/24](https://www.saos.org.pl/judgments/556948) | Uzasadnienie
 
 ## art. 207 § 1 (2)
 
@@ -10364,8 +10466,11 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2018-06-28 | SO | [III AUa 1760/17](https://www.saos.org.pl/judgments/457582) | Wyrok
 - 2017-10-19 | SO | [I ACa 538/17](https://www.saos.org.pl/judgments/330890) | Wyrok
 
-## (ogólnie) (254)
+## (ogólnie) (259)
 
+- 2026-05-27 | SO | [III AUa 971/25](https://www.saos.org.pl/judgments/549053) | Wyrok
+- 2025-10-03 | SO | [III AUa 301/25](https://www.saos.org.pl/judgments/548215) | Wyrok
+- 2025-06-12 | SO | [III AUa 493/24](https://www.saos.org.pl/judgments/551505) | Wyrok
 - 2025-02-05 | SO | [III AUa 179/24](https://www.saos.org.pl/judgments/537905) | Wyrok
 - 2023-06-28 | SO | [III AUa 3/22](https://www.saos.org.pl/judgments/504896) | Wyrok
 - 2023-04-12 | SO | [II AKa 172/22](https://www.saos.org.pl/judgments/500562) | Wyrok
@@ -10549,7 +10654,9 @@ Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. - Ordynacja podatkow
 - 2014-09-10 | SO | [VII U 643/14](https://www.saos.org.pl/judgments/214095) | Wyrok
 - 2014-07-09 | SO | [I C 130/14](https://www.saos.org.pl/judgments/147915) | Wyrok
 - 2014-01-29 | SO | [II Cz 1531/13](https://www.saos.org.pl/judgments/34460) | Postanowienie
+- 2026-07-07 | SO | [III Ca 2415/24](https://www.saos.org.pl/judgments/553352) | Uzasadnienie
 - 2026-01-07 | SO | [VIII Pa 184/25](https://www.saos.org.pl/judgments/541733) | Uzasadnienie
+- 2025-10-20 | SO | [VIII U 353/25](https://www.saos.org.pl/judgments/548642) | Uzasadnienie
 - 2025-07-11 | SO | [VIII U 1789/24](https://www.saos.org.pl/judgments/535199) | Uzasadnienie
 - 2025-05-26 | SO | [VIII U 1389/23](https://www.saos.org.pl/judgments/534315) | Uzasadnienie
 - 2025-03-03 | SO | [VIII U 1953/24](https://www.saos.org.pl/judgments/530447) | Uzasadnienie

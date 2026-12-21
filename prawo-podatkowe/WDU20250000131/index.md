@@ -22,27 +22,19 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-01-27 |
 | Data wydania | 2025-01-31 |
-| Wejście w życie | 2025-04-01 |
-| Ostatnia zmiana | 2025-02-03 |
+| Ostatnia zmiana | 2026-12-08 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000131) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/131/text.pdf) |
 
 w sprawie wzorów deklaracji o podatku od towarów i usług od podmiotów innych niż zarejestrowane jako podatnicy VAT czynni Na podstawie art. 99 ust. 14 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2024 r. poz. 361, 852, 1473, 1721 i 1911) zarządza się, co następuje:
-
-**§ 1.** Określa się wzór:
-
-- **1)** deklaracji o podatku od towarów i usług (VAT-8), o której mowa w art. 99 ust. 8 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług, wraz z objaśnieniami, stanowiący załącznik nr 1 do rozporządzenia;
-- **2)** deklaracji o podatku od towarów i usług (VAT-9M), o której mowa w art. 99 ust. 9 ustawy z dnia 11 marca 2004 o podatku od towarów i usług, wraz z objaśnieniami, stanowiący załącznik nr 2 do rozporządzenia.
-
-**§ 2.** Wzory, o których mowa w § 1, stosuje się począwszy od rozliczenia za marzec 2025 r.
-
-**§ 3.** Traci moc rozporządzenie Ministra Finansów z dnia 14 września 2020 r. w sprawie wzorów deklaracji o podatku towarów i usług od podmiotów innych niż zarejestrowane jako podatnicy VAT czynni (Dz. U. poz. 1626).
-
-**§ 4.** Rozporządzenie wchodzi w życie z dniem 1 kwietnia 2025 r. Minister Finansów: wz. J. Drop
-
-- **1)** Minister Finansów kieruje działem administracji rządowej – finanse publiczne, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 18 grudnia 2023 r. w sprawie szczegółowego zakresu działania Ministra Finansów (Dz. U. poz. 2710).
-
-## Załącznik nr 1
-
+§ 1. Określa się wzór:
+1) deklaracji o podatku od towarów i usług (VAT-8), o której mowa w art. 99 ust. 8 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług, wraz z objaśnieniami, stanowiący załącznik nr 1 do rozporządzenia;
+2) deklaracji o podatku od towarów i usług (VAT-9M), o której mowa w art. 99 ust. 9 ustawy z dnia 11 marca 2004 o podatku od towarów i usług, wraz z objaśnieniami, stanowiący załącznik nr 2 do rozporządzenia.
+§ 2. Wzory, o których mowa w § 1, stosuje się począwszy od rozliczenia za marzec 2025 r.
+§ 3. Traci moc rozporządzenie Ministra Finansów z dnia 14 września 2020 r. w sprawie wzorów deklaracji o podatku towarów i usług od podmiotów innych niż zarejestrowane jako podatnicy VAT czynni (Dz. U. poz. 1626).
+§ 4. Rozporządzenie wchodzi w życie z dniem 1 kwietnia 2025 r.
+Minister Finansów: wz. J. Drop
+1) Minister Finansów kieruje działem administracji rządowej – finanse publiczne, na podstawie § 1 ust. 2 pkt 2 rozporządzenia Prezesa Rady Ministrów z dnia 18 grudnia 2023 r. w sprawie szczegółowego zakresu działania Ministra Finansów (Dz. U. poz. 2710).
+Załączniki do rozporządzenia Ministra Finansów z dnia 27 stycznia 2025 r. (poz. 131) Załącznik nr Załączniki do rozporządzenia Ministra Finansów z dnia …. (poz.……) Załącznik nr 1
 1.Identyfikator podatkowy NIP podatnika 2.Nr dokumentu 3.Status VAT-8 DEKLARACJA OPODATKU OD TOWARÓW I USŁUG
 4. Miesiąc 5. Rok za Podstawa prawna: Art. 99 ust. 8 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z2024r. poz. 361, z późn. zm.), zwanej dalej ustawą”.
 ” Składający: Podatnicy, o których mowa w art. 15 ustawy, inni niż zarejestrowani jako podatnicy VAT czynni, oraz osoby prawne niebędącepodatnikami w rozumieniu art. 15 ustawy - zarejestrowani jako podatnicy VAT UE, którzy zadeklarowali wzgłoszeniu rejestracyjnym VAT-R, że będą dokonywać wewnątrzwspólnotowych nabyć towarów.

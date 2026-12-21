@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-10-17 |
 | Data wydania | 2025-12-02 |
-| Ostatnia zmiana | 2026-03-09 |
+| Ostatnia zmiana | 2026-10-01 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001676) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/1676/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2024 r. poz. 1251 oraz z 2025 r. poz. 820 i 1006) wprowadza się następujące zmiany:
@@ -95,7 +95,7 @@ source: pdf
 - **11)** art. 129ja otrzymuje brzmienie: „Art. 129ja. W toku kontroli ruchu drogowego uprawniony organ kontroli może poddać badaniu w celu ustalenia w organizmie zawartości alkoholu lub obecności środka działającego podobnie do alkoholu:
 - **1)** kierującego pojazdem lub inną osobę, w stosunku do której zachodzi uzasadnione podejrzenie, że mogła kierować pojazdem;
 - **2)** pasażera, o którym mowa w art. 8a ust. 1 pkt 2 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami.”;
-- **12)** w art. 135 w ust. 1: – Kodeks wykroczeń (Dz. U. z 2025 r. poz. 734), – – art. 90, art. 92 § 1 lub 2 lub art. 97 ustawy z dnia 20 maja 1971 r. – Kodeks wykroczeń, w związku z niestosowaniem się odpowiednio do art. 25 ust. 1–3 lub znaków drogowych regulujących pierwszeństwo przejazdu, sygnałów świetlnych zakazujących wjazdu za sygnalizator lub poleceń i sygnałów dawanych przez osoby kierujące ruchem lub uprawnione do jego kontroli,”, – lit. f otrzymuje brzmienie: „f) uzasadnionego podejrzenia, że kierujący pojazdem znajdujący się w okresie próbnym, o którym mowa w art. 91 ust. 1 albo art. 92 ust. 1 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami, narusza zakaz, o którym mowa w art. 91 ust. 3 pkt 1 tej ustawy;”,
+- **12)** w art. 135 w ust. 1: – Kodeks wykroczeń (Dz. U. z 2025 r. poz. 734), – – art. 90, art. 92 § 1 lub 2 lub art. 97 ustawy z dnia 20 maja 1971 r. – Kodeks wykroczeń, w związku z niestosowaniem się odpowiednio do art. 25 ust. 1–3 lub znaków drogowych regulujących pierwszeństwo przejazdu, sygnałów świetlnych zakazujących wjazdu za sygnalizator lub poleceń i sygnałów dawanych przez osoby kierujące ruchem lub uprawnione do jego kontroli,”, – lit. f otrzymuje brzmienie: „f) uzasadnionego podejrzenia, że kierujący pojazdem znajdujący się w okresie próbnym, o którym mowa w art. 91 ust. 1 albo art. 92 ust. 1 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami, narusza zakaz, o którym mowa w art. 91 ust. 4 lub 5 tej ustawy;”,
     - **a)** w pkt 1: – lit. c i d otrzymują brzmienie: „c) przekroczenia przez kierującego pojazdem liczby 24 punktów za naruszenie przepisów ruchu drogowego w okresie 5 lat od dnia wysłania informacji o obowiązku ukończenia kursu reedukacyjnego, o którym mowa w art. 98a ust. 3 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami, zgodnie z art. 98a ust. 5 lub 7 tej ustawy,
     - **d)** przekroczenia przez kierującego pojazdem w okresie 1 roku od dnia wydania po raz pierwszy prawa jazdy liczby 20 punktów za naruszenie przepisów ruchu drogowego lub stwierdzenia, na podstawie prawomocnych rozstrzygnięć, że w okresie próbnym, o którym mowa w art. 91 ust. 1 albo art. 92 ust. 1 ustawy z dnia 5 stycznia 2011 r. o kierujących pojazdami, popełnił on: – przestępstwo przeciwko bezpieczeństwu w komunikacji lub – trzy wykroczenia określone w: – – art. 86 § 1, 1a lub 2, art. 86b § 1, art. 87 § 1, art. 92a § 2, art. 92b, art. 97a lub art. 98 ustawy z dnia 20 maja 1971 r.
     - **b)** w pkt 2 lit. a otrzymuje brzmienie: „a) kierowaniu pojazdem z prędkością przekraczającą dopuszczalną o więcej niż 50 km/h na obszarze zabudowanym lub na drodze jednojezdniowej dwukierunkowej poza obszarem zabudowanym lub”;
@@ -214,7 +214,7 @@ source: pdf
     - **a)** w ust. 1 w pkt 5 wyrazy „pkt 3–5” zastępuje się wyrazami „pkt 3 i 4”,
     - **b)** w ust. 6 wyrazy „pkt 3–5” zastępuje się wyrazami „pkt 3 i 4”;
 
-- **11)** w art. 51 po ust. 4a dodaje się ust. 4b w brzmieniu: „4b. Egzamin państwowy w zakresie prawa jazdy kategorii C, C+E, T, w części, o której mowa w ust. 3, może być także przeprowadzany poza granicami administracyjnymi miasta, o którym mowa w ust. 4.”;
+- **11)** w art. 51 po ust. 4a dodaje się ust. 4b w brzmieniu: „4b. Egzamin państwowy w zakresie prawa jazdy kategorii C, C+E, T, w części, o której mowa w ust. 3 pkt 1b, może być także przeprowadzany poza granicami administracyjnymi miasta, o którym mowa w ust. 4.”;
 - **12)** w art. 52 ust. 2 otrzymuje brzmienie: „2. Część praktyczna egzaminu może zostać zakończona przed wykonaniem wszystkich określonych zakresem egzaminu zadań w przypadku, gdy zachowanie osoby zdającej może zagrażać życiu lub zdrowiu egzaminatora lub innego uczestnika ruchu drogowego lub bezpośrednio wpływa na bezpieczeństwo ruchu drogowego.”;
 - **13)** w art. 56 ust. 6 otrzymuje brzmienie: „6. Minister właściwy do spraw gospodarki wyznacza podmiot właściwy do prowadzenia i aktualizowania internetowej bazy, o której mowa w ust. 5, oraz zapewnia z części budżetu państwa, której jest dysponentem, środki na jej prowadzenie, biorąc pod uwagę doświadczenie tego podmiotu w zakresie prowadzenia badań naukowych lub prac rozwojowych z zakresu motoryzacji lub działalności na rzecz poprawy bezpieczeństwa ruchu drogowego oraz uwzględniając zaplecze techniczne niezbędne do prowadzenia i aktualizowania tej bazy.”;
 - **14)** w art. 63:
@@ -425,6 +425,8 @@ source: pdf
 **Art. 15.** Do osób, które uzyskały uprawnienia do kierowania pojazdami przed dniem wejścia w życie niniejszej ustawy, oraz do osób, które w okresie 6 lat od dnia wejścia w życie niniejszej ustawy ukończyły z wynikiem pozytywnym kurs dla kandydatów na instruktorów, o którym mowa w art. 33 ust. 1 pkt 6 ustawy zmienianej w art. 4, albo ukończyły z wynikiem pozytywnym kurs kwalifikacyjny, o którym mowa w art. 58 ust. 1 pkt 6 tej ustawy, stosuje się przepisy dotychczasowe dotyczące obliczania okresu posiadania uprawnienia do kierowania pojazdami, o którym mowa w art. 33 ust. 1 pkt 2 lit. b i pkt 3 oraz art. 58 ust. 1 pkt 2 tej ustawy.
 
 **Art. 16.** Do osób, które uzyskały uprawnienia do kierowania pojazdami przed dniem wejścia w życie niniejszej ustawy, nie stosuje się przepisów rozdziału 14 ustawy zmienianej w art. 4 w brzmieniu nadanym niniejszą ustawą.
+
+**Art. 16a.** Do osób, które uzyskały uprawnienia do kierowania pojazdami w zakresie prawa jazdy kategorii B przed dniem stosowania przepisów rozdziału 14 ustawy zmienianej w art. 4 w brzmieniu nadanym niniejszą ustawą stosuje się przepisy tego rozdziału w brzmieniu dotychczasowym.
 
 **Art. 17.** Do osób, które przed dniem wejścia w życie niniejszej ustawy rozpoczęły szkolenie, o którym mowa w art. 17 ust. 6a ustawy zmienianej w art. 8, stosuje się przepisy dotychczasowe.
 

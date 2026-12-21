@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 8 stycznia 2010 r. o zmianie ustawy - Prawo energetyczne oraz o zmianie niektórych innych ustaw*
 
 Łącznie: **26** orzeczeń
-(pominięto 27 orzeczeń sądów rejonowych)
+(pominięto 28 orzeczeń sądów rejonowych)
 
 ## art. 1 (9)
 

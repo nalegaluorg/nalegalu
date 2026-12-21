@@ -68,7 +68,7 @@ Wysokość emerytury była określona w art. 18 ustawy z 1968 r., a wysokość r
 System ten został zasadniczo utrzymany również po wejściu w życie ustawy z dnia 14 grudnia 1982 r. o zaopatrzeniu emerytalnym pracowników i ich rodzin (Dz. U. Nr 40, poz. 267 ze zm.; dalej: ustawa z 1982 r.), która w art. 44 ust. 1 stanowiła, że: „Renta rodzinna dla 1 osoby wynosi miesięcznie 85% podstawy jej wymiaru do kwoty 3000 zł oraz 50% nadwyżki ponad tę kwotę”.
 Ustawa z dnia 24 maja 1990 r. o zmianie niektórych przepisów o zaopatrzeniu emerytalnym (Dz. U. Nr 36, poz. 206 ze zm.) dokonała nowelizacji ustawy z 1982 r., stanowiąc m.in.: „Art. 16
 1. Podstawę wymiaru emerytury i renty stanowi przeciętne wynagrodzenie wypłacone pracownikowi za okres, o którym mowa w ust. 2, zwaloryzowane w sposób określony w ust. 3 i 4.
-2. Do ustalenia podstawy wymiaru emerytury i renty przyjmuje się, z zastrzeżeniem art. 16 1 , wynagrodzenie wypłacone pracownikowi za okres:
+2. Do ustalenia podstawy wymiaru emerytury i renty przyjmuje się, z zastrzeżeniem art. 16 , wynagrodzenie wypłacone pracownikowi za okres:
 1) ostatnich czterech kwartałów kalendarzowych albo
 2) kolejnych 3 lat kalendarzowych wybranych przez zainteresowanego z ostatnich 12 lat kalendarzowych, licząc wstecz od roku (kwartału), w którym zgłoszono wniosek o emeryturę lub rentę.
 3. Ustala się kwotę wynagrodzenia wypłaconego pracownikowi za okres każdego roku kalendarzowego (każdego kwartału kalendarzowego) oraz stosunek tej kwoty do kwoty rocznej (kwartalnej) przeciętnego wynagrodzenia, ogłoszonej za dany rok kalendarzowy (kwartał kalendarzowy), wyrażając go w procentach z zaokrągleniem do setnych części procentu. Średnia arytmetyczna tych procentów stanowi wskaźnik wysokości wynagrodzenia pracownika.

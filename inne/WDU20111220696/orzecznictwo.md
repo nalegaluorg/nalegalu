@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 12 maja 2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych*
 
 Łącznie: **43** orzeczeń
-(pominięto 42 orzeczeń sądów rejonowych)
+(pominięto 44 orzeczeń sądów rejonowych)
 
 ## art. 1 (1)
 

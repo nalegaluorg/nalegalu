@@ -22,7 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2024-12-13 |
 | Data wydania | 2024-12-19 |
-| Ostatnia zmiana | 2024-12-30 |
+| Ostatnia zmiana | 2026-09-02 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001882) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2024/1882/text.pdf) |
 
 1) celów opiekuńczo-wychowawczo-edukacyjnych;

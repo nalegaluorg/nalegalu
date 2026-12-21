@@ -11,7 +11,9 @@ domain: null
 source: pdf
 ---
 
-# Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 19 sierpnia 2024 r. w sprawie ogłoszenia jednolitego tekstu ustawy - Prawo przewozowe
+# Prawo przewozowe
+
+*USTAWA z dnia 15 listopada 1984 r.*
 
 | Pole | Wartość |
 |---|---|
@@ -22,13 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2024-08-19 |
 | Data wydania | 2024-08-21 |
-| Ostatnia zmiana | 2024-09-04 |
+| Ostatnia zmiana | 2026-08-03 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001262) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2024/1262/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 15 listopada 1984 r. – Prawo przewozowe (Dz. U. z 2020 r. poz. 8), z uwzględnieniem zmian wprowadzonych ustawą z dnia 16 czerwca 2023 r. o zmianie ustawy o publicznym transporcie zbiorowym oraz niektórych innych ustaw (Dz. U. poz. 1720) oraz zmian wynikających z przepisów ogłoszonych przed dniem 14 sierpnia 2024 r.
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje art. 28 ustawy z dnia 16 czerwca 2023 r. o zmianie ustawy o publicznym transporcie zbiorowym oraz niektórych innych ustaw (Dz. U. poz. 1720), który stanowi: „ Art. 28. Ustawa wchodzi w życie po upływie 30 dni od dnia ogłoszenia, z wyjątkiem: 1) art. 1 pkt 1 i 21–28 oraz art. 3, które wchodzą w życie z dniem 1 stycznia 2026 r.; 2) art. 1 pkt 2 lit. a tiret pierwsze, art. 7, art. 10, art. 11, art. 14 oraz art. 20, które wchodzą w życie z dniem następującym po dniu ogłoszenia; 3) art. 4 i art. 19, które wchodzą w życie z dniem 1 czerwca 2024 r.; 4) art. 5 pkt 1, 2, 4, 5 i 6 lit. b, art. 8 pkt 9 i 10 oraz art. 9, które wchodzą w życie po upływie 14 dni od dnia ogłoszenia; 5) art. 12 pkt 1–3, 4 lit. a i pkt 5–11, które wchodzą w życie z dniem 1 stycznia 2025 r.”. Marszałek Sejmu: S. Hołownia
-USTAWA z dnia 15 listopada 1984 r.
-Prawo przewozowe
 
 #### Rozdział 1 Przepisy ogólne
 
@@ -146,7 +143,7 @@ Prawo przewozowe
 
 5. W odniesieniu do gminnego regularnego przewozu osób oraz przewozów osób i bagażu taksówkami przepisy porządkowe określa rada gminy, a na terenie miasta stołecznego Warszawy – Rada miasta stołecznego Warszawy.
 
-6. W odniesieniu do powiatowego regularnego przewozu osób przepisy porządkowe określa rada powiatu, a w odniesieniu do wojewódzkiego regularnego przewozu osób – sejmik województwa.
+6. W odniesieniu do powiatowego regularnego przewozu osób przepisy porządkowe określa rada powiatu, a w odniesieniu do wojewódzkiego regularnego przewozu osób – sejmik województwa, a w odniesieniu do metropolitalnego regularnego przewozu osób – zgromadzenie związku metropolitalnego.
 
 7. Rada gminy (Rada miasta stołecznego Warszawy) może wprowadzić obowiązek stosowania dodatkowych oznaczeń i dodatkowego wyposażenia technicznego w odniesieniu do taksówek.
 
@@ -163,7 +160,9 @@ Prawo przewozowe
 
 3. Na bilecie mogą być umieszczane inne informacje, w tym dane osobowe pasażera, jeżeli jest to niezbędne dla przewoźnika lub organizatora w regularnym przewozie osób.
 
-4. Dane i informacje, o których mowa w ust. 2 i 3, zapisywane są w pamięci elektronicznej biletu, jeżeli bilet ma formę elektroniczną.
+4. Dane i informacje, o których mowa w ust. 2 i 3, są zapisywane w pamięci elektronicznej biletu lub w systemie informatycznym realizującym sprzedaż on-line, jeżeli bilet ma formę elektroniczną.
+
+5. Jeżeli przewoźnik wprowadził rozwiązania taryfowo-techniczne, które umożliwiają ustalenie za pomocą środków technicznych danych, o których mowa w ust. 2, w trakcie podróży lub po jej zakończeniu, dopuszcza się zmianę tych danych, w tym wielokrotną, w toku realizacji umowy przewozowej, a także wystawienie biletu po zakończeniu podróży.
 
 **Art. 17.**
 
@@ -331,7 +330,7 @@ Prawo przewozowe
 
 - **2)** sposób ustalania wysokości przysługującej przewoźnikowi opłaty manipulacyjnej, mając na uwadze ponoszone koszty czynności związanych ze zwrotem lub umorzeniem opłaty dodatkowej.
 
-2. W odniesieniu do gminnego, powiatowego i wojewódzkiego regularnego przewozu osób, przepisy, o których mowa w ust. 1, określają odpowiednio rada gminy, rada powiatu albo sejmik województwa, a w mieście stołecznym Warszawie – Rada miasta stołecznego Warszawy.
+2. W odniesieniu do gminnego, powiatowego, wojewódzkiego lub metropolitalnego regularnego przewozu osób przepisy, o których mowa w ust. 1, określają odpowiednio rada gminy, rada powiatu, sejmik województwa albo zgromadzenie związku metropolitalnego, a w mieście stołecznym Warszawie – Rada miasta stołecznego Warszawy.
 
 #### Rozdział 3 Przewóz przesyłek towarowych
 
@@ -579,7 +578,7 @@ Prawo przewozowe
 
 7. Do likwidacji przesyłek mają odpowiednie zastosowanie przepisy o rzeczach znalezionych.
 
-#### Rozdział 5 (uchylony)
+#### Rozdział 5
 
 #### Rozdział 6 Odpowiedzialność przewoźnika z tytułu niewykonania lub nienależytego wykonania umowy przewozu osób
 
@@ -789,15 +788,13 @@ Prawo przewozowe
 
 **Art. 87aa.**
 
-- **5)** 1. Osoba, o której mowa w art. 15 ust. 2, która nie opuszcza środka transportowego na żądanie osoby upoważnionej przez przewoźnika, o której mowa w art. 15 ust. 2a, podlega karze grzywny nie niższej niż 500 zł.
+1. Osoba, o której mowa w art. 15 ust. 2, która nie opuszcza środka transportowego na żądanie osoby upoważnionej przez przewoźnika, o której mowa w art. 15 ust. 2a, podlega karze grzywny nie niższej niż 500 zł.
 
 2. Jeżeli czyn, o którym mowa w ust. 1, ma charakter chuligański, sprawca podlega karze grzywny nie niższej niż 2000 zł.
 
 **Art. 87b.** (utracił moc)
 
-**Art. 87c.**
-
-- **7)** Orzekanie w sprawach określonych w art. 87a i art. 87aa następuje w trybie Kodeksu postępowania w sprawach o wykroczenia.
+**Art. 87c.** Orzekanie w sprawach określonych w art. 87a i art. 87aa następuje w trybie Kodeksu postępowania w sprawach o wykroczenia.
 
 #### Rozdział 11 Zmiany w przepisach obowiązujących oraz przepisy szczególne, przejściowe i końcowe
 

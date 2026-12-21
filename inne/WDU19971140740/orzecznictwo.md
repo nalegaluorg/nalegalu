@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 22 sierpnia 1997 r. o ochronie osób i mienia.*
 
-Łącznie: **69** orzeczeń
+Łącznie: **70** orzeczeń
 (pominięto 72 orzeczeń sądów rejonowych)
 
 ## art. 2 (5)
@@ -54,8 +54,9 @@ Orzeczenia powołujące: *Ustawa z dnia 22 sierpnia 1997 r. o ochronie osób i m
 
 - 2015-06-26 | SO | [III Ca 430/15](https://www.saos.org.pl/judgments/185110) | Uzasadnienie
 
-## art. 19 (5)
+## art. 19 (6)
 
+- 2026-01-23 | SO | [V U 623/24](https://www.saos.org.pl/judgments/549839) | Zarządzenie
 - 2014-10-29 | SO | [VII Pa 290/14](https://www.saos.org.pl/judgments/67544) | Uzasadnienie
 - 2014-07-01 | SO | [VII Pa 149/14](https://www.saos.org.pl/judgments/52864) | Uzasadnienie
 - 2014-07-01 | SO | [VII Pa 139/14](https://www.saos.org.pl/judgments/52862) | Uzasadnienie

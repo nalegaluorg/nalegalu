@@ -2,21 +2,22 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 21 sierpnia 1997 r. o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne.*
 
-Łącznie: **32** orzeczeń
-(pominięto 25 orzeczeń sądów rejonowych)
+Łącznie: **33** orzeczeń
+(pominięto 26 orzeczeń sądów rejonowych)
 
 ## art. 1 (2)
 
 - 2006-12-07 | SN | [I PK 155/06](https://www.saos.org.pl/judgments/84793) | Wyrok ★
 - 2015-07-17 | SO | [II K 306/15](https://www.saos.org.pl/judgments/191294) | Wyrok
 
-## art. 2 (6)
+## art. 2 (7)
 
 - 1999-06-23 | TK | [K 30/98](https://www.saos.org.pl/judgments/205945) | Wyrok ★
 - 2005-02-23 | SN | [III PK 85/04](https://www.saos.org.pl/judgments/83246) | Wyrok ★
 - 2003-01-10 | SN | [I PK 107/02](https://www.saos.org.pl/judgments/81782) | Wyrok ★
 - 2010-09-30 | SN | [I KZP 16/10](https://www.saos.org.pl/judgments/93009) | Postanowienie
 - 2022-07-22 | SO | [III AUa 541/21](https://www.saos.org.pl/judgments/478524) | Wyrok
+- 2026-06-23 | SO | [VIII Pa 6/26](https://www.saos.org.pl/judgments/548549) | Uzasadnienie
 - 2018-06-05 | SO | [VIII Pa 84/18](https://www.saos.org.pl/judgments/342086) | Uzasadnienie
 
 ## art. 4 (13)
@@ -80,6 +81,10 @@ Orzeczenia powołujące: *Ustawa z dnia 21 sierpnia 1997 r. o ograniczeniu prowa
 ## art. 30 (1)
 
 - 2005-06-28 | TK | [K 41/04](https://www.saos.org.pl/judgments/107194) | Wyrok ★
+
+## art. 31 (1)
+
+- 2026-06-23 | SO | [VIII Pa 6/26](https://www.saos.org.pl/judgments/548549) | Uzasadnienie
 
 ## art. 32 (1)
 

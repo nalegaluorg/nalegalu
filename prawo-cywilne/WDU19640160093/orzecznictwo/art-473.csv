@@ -14,6 +14,8 @@ saos_id|date|court|case_number|type|score|saos_url
 546681|2025-12-12|SO|I AGa 350/23|Wyrok|56|https://www.saos.org.pl/judgments/546681
 543876|2025-06-26|SO|I AGa 99/23|Wyrok|56|https://www.saos.org.pl/judgments/543876
 543139|2025-06-25|SO|I ACa 1807/23|Wyrok|56|https://www.saos.org.pl/judgments/543139
+555840|2025-01-30|SO|I ACa 2578/23|Wyrok|56|https://www.saos.org.pl/judgments/555840
+556801|2024-09-16|SO|I ACa 1133/22|Wyrok|56|https://www.saos.org.pl/judgments/556801
 528454|2024-08-06|SO|I AGa 265/22|Wyrok|56|https://www.saos.org.pl/judgments/528454
 509931|2024-07-26|SO|V AGa 443/22|Wyrok|56|https://www.saos.org.pl/judgments/509931
 522681|2024-03-22|SO|I AGa 232/22|Wyrok|56|https://www.saos.org.pl/judgments/522681
@@ -354,6 +356,7 @@ saos_id|date|court|case_number|type|score|saos_url
 114904|2009-12-16|KIO|KIO/UZP 1550/09|Wyrok|44|https://www.saos.org.pl/judgments/114904
 112635|2008-04-28|KIO|KIO/UZP 350/08|Wyrok|44|https://www.saos.org.pl/judgments/112635
 112244|2008-01-11|KIO|KIO/UZP 33/07|Wyrok|44|https://www.saos.org.pl/judgments/112244
+553749|2026-04-09|SO|V GC 343/25|Wyrok|40|https://www.saos.org.pl/judgments/553749
 517730|2024-05-15|SO|I C 165/24|Wyrok|40|https://www.saos.org.pl/judgments/517730
 497004|2024-02-15|SO|I C 2408/22|Wyrok|40|https://www.saos.org.pl/judgments/497004
 509954|2023-08-14|SO|V C 1291/21|Wyrok|40|https://www.saos.org.pl/judgments/509954
@@ -411,6 +414,8 @@ saos_id|date|court|case_number|type|score|saos_url
 122773|2013-06-07|KIO|KIO 1236/13|Postanowienie|36|https://www.saos.org.pl/judgments/122773
 119224|2011-11-18|KIO|KIO 2409/11|Postanowienie|36|https://www.saos.org.pl/judgments/119224
 115933|2010-05-18|KIO|KIO 872/10|Postanowienie|36|https://www.saos.org.pl/judgments/115933
+549242|2025-05-19|SO|I C 1336/24|Zarządzenie|27|https://www.saos.org.pl/judgments/549242
+550588|2025-02-14|SO|I C 417/24|Zarządzenie|27|https://www.saos.org.pl/judgments/550588
 541049|2024-06-26|SO|III Ca 421/23|Uzasadnienie|27|https://www.saos.org.pl/judgments/541049
 514654|2024-04-26|SO|XIII Ga 1107/23|Zarządzenie|27|https://www.saos.org.pl/judgments/514654
 505870|2022-12-12|SO|III Ca 1793/21|Uzasadnienie|27|https://www.saos.org.pl/judgments/505870

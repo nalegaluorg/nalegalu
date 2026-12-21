@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2003-12-19 |
 | Data wydania | 2003-12-29 |
-| Ostatnia zmiana | 2024-03-15 |
+| Ostatnia zmiana | 2026-09-09 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20032232221) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2003/2221/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -65,10 +65,12 @@ source: pdf
 
 - **5)** innych niż wymienione w pkt 1–4, dotyczących rynków owoców i warzyw.
 
-2. Oprócz przypadków, o których mowa w art. 114 i art. 115 rozporządzenia wykonawczego Komisji (UE) nr 543/2011 z dnia 7 czerwca 2011 r. ustanawiającego szczegółowe zasady stosowania rozporządzenia Rady (WE) nr 1234/2007 w odniesieniu do sektora owoców i warzyw oraz sektora przetworzonych owoców i warzyw (Dz. Urz. UE L 157 z 15.06.2011, str. 1, z późn. zm.), zwanego dalej „rozporządzeniem nr 543/2011”, dyrektor oddziału regionalnego Agencji wydaje decyzję o zawieszeniu uznania albo wstępnego uznania także w przypadku, gdy:
+2. Oprócz przypadków, o których mowa w art. 59 ust. 1 zdanie pierwsze, ust. 2 akapit pierwszy zdanie pierwsze i ust. 5 zdanie pierwsze rozporządzenia delegowanego Komisji (UE) 2017/891 z dnia 13 marca 2017 r. uzupełniającego rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1308/2013 w odniesieniu do sektora owoców i warzyw oraz sektora przetworzonych owoców i warzyw, uzupełniającego rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1306/2013 w odniesieniu do kar, które mają być stosowane w tych sektorach, a także zmieniającego rozporządzenie wykonawcze Komisji (UE) nr 543/2011 (Dz. Urz. UE L 138 z 25.05.2017, str. 4, z późn. zm. ), zwanego dalej „rozporządzeniem 2017/891”, dyrektor oddziału regionalnego Agencji wydaje decyzję o zawieszeniu uznania albo wstępnego uznania także w przypadku, gdy:
 
 - **1)** organizacja producentów albo ich zrzeszenie nie przekazuje informacji, o których mowa w art. 13 ust. 1 pkt 2–5;
 - **2)** grupa producentów nie przekazuje informacji, o których mowa w art. 13 ust. 1a, albo informacji określonych w przepisach wydanych na podstawie art. 19 ust. 2 pkt 19.
+
+2a. Oprócz przypadków, o których mowa w art. 59 ust. 3 zdanie pierwsze i ust. 6 akapit pierwszy zdanie pierwsze rozporządzenia 2017/891, dyrektor oddziału regionalnego Agencji wydaje decyzję o cofnięciu uznania organizacji producentów albo zrzeszeniu organizacji producentów w przypadku, gdy organizacja producentów albo zrzeszenie organizacji producentów nie przekazuje informacji, o których mowa w art. 13 ust. 1 pkt 2–5, w okresie zawieszenia wskazanym w decyzji o zawieszeniu uznania.
 
 3. W zakresie określonym przepisami Unii Europejskiej dyrektor oddziału regionalnego Agencji przeprowadza kontrole w zakresie spełniania warunków:
 
@@ -81,7 +83,7 @@ source: pdf
 
 1. Realizacja planu dochodzenia do uznania może odbywać się w okresach rocznych lub półrocznych.
 
-2. Okres, o którym mowa w art. 49 ust. 4 rozporządzenia nr 543/2011, wynosi 4 miesiące.
+2. (uchylony)
 
 **Art. 2b.**
 
@@ -106,13 +108,7 @@ source: pdf
 
 **Art. 3a.** (uchylony)
 
-**Art. 3b.**
-
-1. Dyrektor oddziału regionalnego Agencji wydaje decyzję w sprawie zmiany do zatwierdzonego planu dochodzenia do uznania w zakresie zwiększenia wydatków zgodnie z art. 39 ust. 2 akapit trzeci rozporządzenia nr 543/2011.
-
-2. (uchylony)
-
-3. (uchylony)
+**Art. 3b.** (uchylony)
 
 **Art. 3c.**
 
@@ -206,7 +202,7 @@ source: pdf
 
 2. (uchylony)
 
-3. Prezes Agencji, w zakresie określonym przepisami Unii Europejskiej, jest organem właściwym do przekazywania Komisji Europejskiej informacji dotyczących grup producentów, organizacji producentów i zrzeszeń organizacji producentów, w tym rocznych sprawozdań, o których mowa w art. 97 rozporządzenia nr 543/2011.
+3. Prezes Agencji jest organem właściwym w sprawach, o których mowa w art. 5 ust. 1 i ust. 2 lit. a oraz c rozporządzenia delegowanego Komisji (UE) 2016/232 z dnia 15 grudnia 2015 r. uzupełniającego rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1308/2013 w odniesieniu do niektórych aspektów współpracy producentów (Dz. Urz. UE L 44 z 19.02.2016, str. 1, z późn. zm. ).
 
 3a. Minister właściwy do spraw rynków rolnych, w zakresie określonym przepisami Unii Europejskiej, opracowuje projekt ram krajowych i strategii krajowej na rzecz programów operacyjnych.
 
@@ -289,7 +285,7 @@ source: pdf
 - **2)** zatwierdzenia częściowego programu operacyjnego zrzeszeniu organizacji producentów;
 - **3)** przyznania organizacji producentów albo zrzeszeniu organizacji producentów pomocy finansowej na dofinansowanie funduszu operacyjnego;
 - **4)** corocznego rozliczania środków finansowych, o których mowa w pkt 3;
-- **5)** wymierzania kar administracyjnych, o których mowa w tytule II rozdziału V sekcji 3 rozporządzenia delegowanego Komisji (UE) 2017/891 z dnia 13 marca 2017 r. uzupełniającego rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1308/2013 w odniesieniu do sektora owoców i warzyw oraz sektora przetworzonych owoców i warzyw, uzupełniającego rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1306/2013 w odniesieniu do kar, które mają być stosowane w tych sektorach, a także zmieniającego rozporządzenie wykonawcze Komisji (UE) nr 543/2011 (Dz. Urz. UE L 138 z 25.05.2017, str. 4, z późn. zm. ), zwanego dalej „rozporządzeniem nr 2017/891”;
+- **5)** wymierzania kar administracyjnych, o których mowa w tytule II rozdziału V sekcji 3 rozporządzenia 2017/891;
 - **6)** (uchylony)
 - **7)** (uchylony)
 - **8)** wyłączenia organizacji producentów lub zrzeszenia organizacji producentów ze wsparcia w ramach programu operacyjnego w kolejnym roku.
@@ -300,16 +296,16 @@ source: pdf
 
 - **1)** zmniejszenia pomocy finansowej – w przypadkach określonych w:
     - **a)** ust. 16 lub
-    - **b)** art. 61 ust. 3 i 6 rozporządzenia nr 2017/891;
+    - **b)** art. 61 ust. 3 i 6 rozporządzenia 2017/891;
 
-- **2)** zwiększenia pomocy finansowej – w przypadku określonym w art. 34 ust. 3 rozporządzenia nr 1308/2013.
+- **2)** zwiększenia pomocy finansowej – w przypadku określonym w art. 34 ust. 3 rozporządzenia 1308/2013.
 
 2a. Wsparcie, o którym mowa w art. 45 ust. 1 rozporządzenia nr 2017/891, objęte pomocą finansową, o której mowa w ust. 1 pkt 3, ustala się jako kwotę równą cenie zakupu produktu objętego tym wsparciem od producenta, przy czym nie przekracza ono w przypadku produktów:
 
 - **1)** wymienionych w załączniku IV do rozporządzenia nr 2017/891 maksymalnych kwot wsparcia określonych w tym załączniku;
 - **2)** niewymienionych w załączniku IV do rozporządzenia nr 2017/891 maksymalnej wysokości rekompensat określonych w przepisach wydanych na podstawie art. 19 ust. 2 pkt 16.
 
-3. Dyrektor oddziału regionalnego Agencji właściwy ze względu na siedzibę organizacji producentów albo zrzeszenia organizacji producentów oblicza, na wniosek tej organizacji albo tego zrzeszenia, roczny pułap pomocy finansowej, o której mowa w ust. 1 pkt 3, w sposób określony w art. 23 ust. 3 zdanie pierwsze rozporządzenia nr 2017/891, z uwzględnieniem okresu referencyjnego stosowanego przy określeniu wartości owoców i warzyw sprzedanych, określonego w przepisach wydanych na podstawie art. 19 ust. 2 pkt 4.
+3. Dyrektor oddziału regionalnego Agencji właściwy ze względu na siedzibę organizacji producentów albo zrzeszenia organizacji producentów oblicza, na wniosek tej organizacji albo tego zrzeszenia, roczny pułap pomocy finansowej, o której mowa w ust. 1 pkt 3, w sposób określony w art. 23 ust. 3 zdanie pierwsze rozporządzenia 2017/891, z uwzględnieniem okresu referencyjnego stosowanego przy określeniu wartości owoców i warzyw sprzedanych, określonego w przepisach wydanych na podstawie art. 19 ust. 2 pkt 4.
 
 4. Pomoc, o której mowa w ust. 1 pkt 3, może być wypłacana w częściach.
 
@@ -367,17 +363,17 @@ source: pdf
 - **1)** zatwierdzania funduszy operacyjnych oraz programów operacyjnych organizacji producentów i zrzeszeniu organizacji producentów,
 - **2)** obliczania wartości pomocy finansowej w odniesieniu do funduszu operacyjnego zatwierdzonego – na rok następujący po roku udostępnienia na stronie internetowej Agencji informacji o odsetku produkcji owoców i warzyw.
 
-3. W obliczeniu, o którym mowa w ust. 1, wykorzystuje się dane dostępne w terminie sporządzania tego obliczenia zawarte w rocznym sprawozdaniu, o którym mowa w art. 54 lit. b rozporządzenia nr 2017/891, oraz dane dostępne w terminie sporządzania tego obliczenia dotyczące towarowej produkcji owoców, warzyw, grzybów oraz ziół na terytorium Rzeczypospolitej Polskiej udostępniane na podstawie przepisów ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2023 r. poz. 773).
+3. W obliczeniu, o którym mowa w ust. 1, wykorzystuje się dane dostępne w terminie sporządzania tego obliczenia zawarte w rocznym sprawozdaniu, o którym mowa w art. 54 lit. b rozporządzenia 2017/891, oraz dane dostępne w terminie sporządzania tego obliczenia dotyczące towarowej produkcji owoców, warzyw, grzybów oraz ziół na terytorium Rzeczypospolitej Polskiej udostępniane na podstawie przepisów ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2023 r. poz. 773).
 
-**Art. 9c.** Jeżeli inwestycja nabyta w ramach realizacji programu operacyjnego jest wykorzystywana niezgodnie z przeznaczeniem określonym w art. 31 ust. 5 akapit pierwszy lit. a rozporządzenia nr 2017/891:
+**Art. 9c.** Jeżeli inwestycja nabyta w ramach realizacji programu operacyjnego jest wykorzystywana niezgodnie z przeznaczeniem określonym w art. 31 ust. 5 akapit pierwszy lit. a rozporządzenia 2017/891:
 
-- **1)** w okresie, o którym mowa w art. 31 ust. 5 akapit pierwszy lit. b rozporządzenia nr 2017/891,
-- **2)** w innym okresie – w przypadku gdy w strategii krajowej został określony taki okres na podstawie art. 31 ust. 5 akapit drugi rozporządzenia nr 2017/891 – organizacja producentów albo zrzeszenie organizacji producentów zwraca kwotę pomocy finansowej przyznanej na inwestycję wraz z odsetkami naliczanymi zgodnie z art. 67 ust. 1 akapit drugi rozporządzenia nr 2017/891 w wysokości proporcjonalnej do okresu, w którym inwestycja nabyta w ramach realizacji programu operacyjnego była wykorzystywana niezgodnie z przeznaczeniem określonym w art. 31 ust. 5 akapit pierwszy lit. a rozporządzenia nr 2017/891.
+- **1)** w okresie, o którym mowa w art. 31 ust. 5 akapit pierwszy lit. b rozporządzenia 2017/891,
+- **2)** w innym okresie – w przypadku gdy w strategii krajowej został określony taki okres na podstawie art. 31 ust. 5 akapit drugi rozporządzenia 2017/891 – organizacja producentów albo zrzeszenie organizacji producentów zwraca kwotę pomocy finansowej przyznanej na inwestycję wraz z odsetkami naliczanymi zgodnie z art. 67 ust. 1 akapit drugi rozporządzenia 2017/891 w wysokości proporcjonalnej do okresu, w którym inwestycja nabyta w ramach realizacji programu operacyjnego była wykorzystywana niezgodnie z przeznaczeniem określonym w art. 31 ust. 5 akapit pierwszy lit. a rozporządzenia 2017/891.
 
 **Art. 9d.** Jeżeli, w przypadku inwestycji, dla których okres realizacji zobowiązań nie upłynął, organizacja producentów lub jej członek albo zrzeszenie organizacji producentów uniemożliwia dyrektorowi oddziału regionalnego Agencji przeprowadzenie kontroli wykorzystywania inwestycji zgodnie z przeznaczeniem opisanym w zatwierdzonym programie operacyjnym:
 
-- **1)** w okresie, o którym mowa w art. 31 ust. 5 akapit pierwszy lit. b rozporządzenia nr 2017/891,
-- **2)** w innym okresie – w przypadku gdy w strategii krajowej został określony taki okres na podstawie art. 31 ust. 5 akapit drugi rozporządzenia nr 2017/891 – organizacja producentów albo zrzeszenie organizacji producentów zwraca 100% otrzymanej pomocy finansowej na te inwestycje wraz z odsetkami naliczanymi zgodnie z art. 67 ust. 1 akapit drugi rozporządzenia nr 2017/891.
+- **1)** w okresie, o którym mowa w art. 31 ust. 5 akapit pierwszy lit. b rozporządzenia 2017/891,
+- **2)** w innym okresie – w przypadku gdy w strategii krajowej został określony taki okres na podstawie art. 31 ust. 5 akapit drugi rozporządzenia 2017/891 – organizacja producentów albo zrzeszenie organizacji producentów zwraca 100% otrzymanej pomocy finansowej na te inwestycje wraz z odsetkami naliczanymi zgodnie z art. 67 ust. 1 akapit drugi rozporządzenia 2017/891.
 
 **Art. 9e.** Kwotę pomocy podlegającą zwrotowi, o której mowa w art. 9c i art. 9d, ustala w drodze decyzji dyrektor oddziału regionalnego Agencji.
 
@@ -385,7 +381,7 @@ source: pdf
 
 - **1)** dokonuje wypłaty środków finansowych przyznanych w decyzjach, o których mowa w art. 9 ust. 1 pkt 3, art. 9a ust. 1 pkt 3 i 4 – w terminie 30 dni od dnia wydania każdej z tych decyzji;
 - **2)** monitoruje wdrażanie strategii krajowej i ocenia sposób jej wdrożenia;
-- **3)** monitoruje poziom wykorzystania kwoty wkładu przydzielonego zgodnie z art. 47 ust. 4 akapit drugi rozporządzenia nr 543/2011.
+- **3)** (uchylony)
 
 **Art. 11.**
 
@@ -442,7 +438,7 @@ source: pdf
 - **6)** przeprowadza kontrole w zakresie:
     - **a)** spełnienia przez jednostki organizacyjne lub osoby fizyczne, o których mowa w pkt 1 lit. a i b, warunków uznania,
     - **b)** sposobu zagospodarowania przez jednostki organizacyjne lub osoby fizyczne, o których mowa w pkt 1 lit. a oraz b, owoców i warzyw nieprzeznaczonych do sprzedaży,
-    - **c)** realizacji przez organizacje producentów i ich zrzeszenia wycofywania z rynku produktów zgodnie z tytułem II rozdziału III sekcją 5 rozporządzenia nr 2017/891.
+    - **c)** realizacji przez organizacje producentów i ich zrzeszenia wycofywania z rynku produktów zgodnie z tytułem II rozdziału III sekcją 5 rozporządzenia 2017/891.
 
 2. Wniosek o wydanie decyzji, o których mowa w ust. 1 pkt 1 lit. a i b, zawiera:
 
@@ -482,11 +478,11 @@ source: pdf
 
 **Art. 13.**
 
-1. Organizacja producentów albo zrzeszenie organizacji producentów przekazuje dyrektorowi oddziału regionalnego Agencji:
+1. Organizacja producentów albo zrzeszenie organizacji producentów przekazuje na piśmie dyrektorowi oddziału regionalnego Agencji:
 
 - **1)** informacje o ilości nieprzeznaczonych do sprzedaży owoców i warzyw w poprzednich miesiącach roku handlowego, z podziałem na ich gatunki – w terminie 5 dni roboczych od końca miesiąca, w którym nie przeznaczono owoców i warzyw do sprzedaży;
 - **2)** informacje o zakresie swojej działalności, na formularzu opracowanym przez Agencję, udostępnionym na stronie internetowej Agencji;
-- **3)** informacje o każdej zmianie składu członkowskiego organizacji producentów albo zrzeszenia organizacji producentów – w terminie 14 dni od dnia dokonania zmiany;
+- **3)** informacje o każdej zmianie danych zawartych w rejestrze, o których mowa w art. 2b ust. 2 pkt 1, 4 i 5, w terminie 30 dni od dnia dokonania zmiany;
 - **4)** informacje o zmianach programu operacyjnego wprowadzonych w danym roku jego realizacji, które nie wymagają zatwierdzenia;
 - **5)** corocznie informacje o wartości produktów sprzedanych, jeżeli organizacja producentów nie złożyła wniosku o zatwierdzenie programu operacyjnego;
 - **6)** informacje o szacunkowych kwotach wkładu Unii Europejskiej oraz wkładów członków organizacji lub samej organizacji do funduszu operacyjnego – do dnia 15 września danego roku.
@@ -537,19 +533,17 @@ source: pdf
 
 1. W zakresie określonym przepisami Unii Europejskiej wojewódzki inspektor jakości handlowej artykułów rolno-spożywczych, zwany dalej „wojewódzkim inspektorem”:
 
-- **1)** pełni funkcję organu kontrolnego w zakresie kontroli na wszystkich etapach wprowadzania do obrotu owoców i warzyw;
-- **2)** wydaje i cofa, w drodze decyzji, zezwolenie na korzystanie ze specjalnego wzoru oznakowania opakowań określonego w załączniku II do rozporządzenia nr 543/2011;
+- **1)** (uchylony)
+- **2)** (uchylony)
 - **3)** kontroluje, czy owoce i warzywa nieprzeznaczone do sprzedaży spełniają wymagania w zakresie jakości handlowej;
 - **4)** przeprowadza kontrole wykonania czynności mających na celu uniemożliwienie wprowadzenia do obrotu lub bezpośredniej konsumpcji owoców i warzyw nieprzeznaczonych do sprzedaży oraz sporządza protokół z wykonania tych czynności;
-- **5)** przeprowadza kontrole w zakresie spełniania przez handlowców w rozumieniu art. 10 rozporządzenia nr 543/2011 obowiązku przekazywania informacji, o których mowa w art. 17 ust. 1, 2 i 4, oraz zgodności tych informacji ze stanem faktycznym.
+- **5)** (uchylony) 1a. Kontrole, o których mowa w ust. 1 pkt 3 i 4, są przeprowadzane na wniosek Prezesa Agencji.
 
-1a. Kontrole, o których mowa w ust. 1 pkt 3 i 4, są przeprowadzane na wniosek Prezesa Agencji.
+1b. (uchylony) 1c. (uchylony)
 
-1b. (uchylony) 1c. Kontrolę zgodności w punkcie detalicznej sprzedaży konsumentowi końcowemu przeprowadza się w sposób określony w załączniku V do rozporządzenia nr 543/2011.
+2. (uchylony)
 
-2. Zezwolenie, o którym mowa w ust. 1 pkt 2, wydaje się, jeżeli wnioskodawca spełnia wymagania określone przepisami Unii Europejskiej oraz zatrudnia rzeczoznawców, o których mowa w przepisach o jakości handlowej artykułów rolno-spożywczych, kontrolujących jakość handlową owoców i warzyw przed ich wprowadzeniem do obrotu.
-
-3. Do kontroli, o których mowa w ust. 1 pkt 3–5, stosuje się odpowiednio przepisy rozdziału 4 ustawy z dnia 21 grudnia 2000 r. o jakości handlowej artykułów rolno-spożywczych (Dz. U. z 2022 r. poz. 1688, 2185 i 2254 oraz z 2023 r. poz. 177, 412 i 588).
+3. Do kontroli, o których mowa w ust. 1 pkt 3 i 4, stosuje się odpowiednio przepisy rozdziału 4 ustawy z dnia 21 grudnia 2000 r. o jakości handlowej artykułów rolno-spożywczych (Dz. U. z 2022 r. poz. 1688, 2185 i 2254 oraz z 2023 r. poz. 177, 412 i 588).
 
 3a. Pracownik Inspekcji Jakości Handlowej Artykułów Rolno-Spożywczych może także przeprowadzić kontrole, o których mowa w ust. 1 pkt 3 i 4, po okazaniu legitymacji służbowej oraz imiennego okresowego upoważnienia do przeprowadzenia kontroli, o których mowa w art. 25 ust. 2 ustawy z dnia 21 grudnia 2000 r. o jakości handlowej artykułów rolno-spożywczych.
 
@@ -566,10 +560,7 @@ source: pdf
 
 6. (uchylony)
 
-7. W zakresie określonym przepisami Unii Europejskiej Główny Inspektor:
-
-- **1)** pełni rolę organu koordynującego;
-- **2)** tworzy i prowadzi bazę danych o handlowcach.
+7. (uchylony)
 
 8. (uchylony)
 
@@ -577,43 +568,13 @@ source: pdf
 
 **Art. 15a.** (uchylony)
 
-**Art. 16.** W zakresie określonym przepisami Unii Europejskiej minister właściwy do spraw rynków rolnych przekazuje Komisji Europejskiej informacje o:
+**Art. 16.** (uchylony)
 
-- **1)** nazwie, adresie i adresie poczty elektronicznej organu koordynującego;
-- **2)** nazwie, adresie i adresie poczty elektronicznej organu kontrolnego;
-- **3)** zakresie działania organu kontrolnego.
-- **4)** (uchylony)
+**Art. 17.** (uchylony)
 
-**Art. 17.**
+**Art. 18.** (uchylony)
 
-1. Handlowiec przekazuje wojewódzkiemu inspektorowi właściwemu ze względu na miejsce zamieszkania lub siedzibę tego handlowca, na formularzu opracowanym przez Głównego Inspektora i udostępnionym na stronie internetowej administrowanej przez urząd obsługujący Głównego Inspektora, informacje o:
-
-- **1)** rozpoczęciu prowadzenia działalności w zakresie obrotu owocami lub warzywami objętymi normami jakości handlowej, nie później niż w dniu rozpoczęcia prowadzenia tej działalności;
-- **2)** wyrażonej w kilogramach ilości owoców lub warzyw objętych normami handlowymi, wprowadzonych do obrotu w poprzednim roku kalendarzowym, w terminie do końca pierwszego kwartału roku następnego.
-
-2. Informacja, o której mowa w ust. 1 pkt 1, zawiera w szczególności imię, nazwisko, miejsce zamieszkania i adres albo nazwę, siedzibę i adres handlowca oraz rodzaj i zakres działalności.
-
-3. Handlowiec, który prowadzi działalność gospodarczą, do informacji, o której mowa w ust. 1 pkt 1, dołącza informację o numerze w Krajowym Rejestrze Sądowym, a w przypadku osób fizycznych prowadzących działalność gospodarczą – informację o numerze identyfikacji podatkowej NIP.
-
-4. Handlowiec informuje wojewódzkiego inspektora o każdej zmianie danych określonych w ust. 2, w terminie 7 dni od dnia jej dokonania.
-
-5. Handlowiec przekazuje wojewódzkiemu inspektorowi zgłoszenie o zaprzestaniu prowadzenia działalności, o której mowa w ust. 1 pkt 1, w terminie 7 dni od dnia jej zaprzestania.
-
-6. Wojewódzki inspektor przekazuje informacje, o których mowa w ust. 1, 2, 4 i 5, Głównemu Inspektorowi w postaci elektronicznej.
-
-**Art. 18.**
-
-1. Główny Inspektor, po zasięgnięciu opinii wojewódzkich inspektorów, opracowuje plany selektywnych kontroli zgodności, o których mowa w art. 11 rozporządzenia nr 543/2011.
-
-2. (uchylony)
-
-3. Do kontroli, o których mowa w ust. 1, stosuje się przepisy rozdziału 4 ustawy z dnia 21 grudnia 2000 r. o jakości handlowej artykułów rolno-spożywczych.
-
-4. Pracownik Inspekcji Jakości Handlowej Artykułów Rolno-Spożywczych może także przeprowadzić kontrolę jakości handlowej owoców i warzyw po okazaniu legitymacji służbowej oraz imiennego okresowego upoważnienia do przeprowadzenia kontroli, o których mowa w art. 25 ust. 2 ustawy z dnia 21 grudnia 2000 r. o jakości handlowej artykułów rolno-spożywczych.
-
-5. Do kontroli handlowców, którzy nie prowadzą działalności gospodarczej w zakresie obrotu owocami lub warzywami objętymi normami jakości handlowej owoców i warzyw, stosuje się przepisy rozdziału 5 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2023 r. poz. 221, 641 i 803).
-
-**Art. 18a.** W oznakowaniu świeżych owoców i warzyw objętych ogólną normą handlową, o której mowa w art. 3 ust. 1 rozporządzenia nr 543/2011, nazwę produktu podaje się w przypadku, gdy produkt nie jest widoczny lub nazwa jest niezbędna do ustalenia rodzaju produktu.
+**Art. 18a.** (uchylony)
 
 **Art. 19.**
 
@@ -641,7 +602,7 @@ source: pdf
 - **17)** sposób zagospodarowania owoców i warzyw nieprzeznaczonych do sprzedaży, mając na względzie prawidłowe funkcjonowanie rynku owoców i warzyw;
 - **18)** sposób, wysokość oraz terminy spłaty przez odbiorców produktów nieprzeznaczonych do sprzedaży wartości tych produktów oraz związanych z tym kosztów sortowania, pakowania oraz transportu, mając na względzie zapewnienie prawidłowego wdrożenia przepisów Unii Europejskiej w zakresie nieprzeznaczania owoców i warzyw do sprzedaży;
 - **19)** zmiany do zatwierdzonych planów dochodzenia do uznania wprowadzane w trakcie okresu rocznego lub półrocznego, które nie wymagają wydania przez dyrektora oddziału regionalnego Agencji właściwego ze względu na siedzibę grupy producentów decyzji w sprawie zmian do zatwierdzonych planów, oraz tryb przekazywania informacji o tych zmianach, mając na względzie uproszczenie trybu dokonywania takich zmian;
-- **20)** maksymalny odsetek, o którym mowa w art. 39 ust. 2 akapit trzeci rozporządzenia nr 543/2011, mając na względzie zapewnienie prawidłowego wdrożenia przepisów Unii Europejskiej w zakresie wsparcia finansowego grup producentów.
+- **20)** (uchylony)
 
 3. Minister właściwy do spraw rynków rolnych:
 
@@ -655,11 +616,7 @@ source: pdf
 - **1)** przypadki, w których wprowadzane do obrotu owoce lub warzywa mogą nie spełniać wymagań dotyczących jakości handlowej, mając na względzie obowiązujące w tym zakresie przepisy Unii Europejskiej;
 - **2)** warunki, sposób i tryb realizowania działań zapobiegających sytuacjom kryzysowym oraz zarządzania kryzysowego, mając na względzie zapewnienie prawidłowego wdrożenia przepisów Unii Europejskiej w zakresie takich działań.
 
-6. Minister właściwy do spraw rynków rolnych określi, w drodze rozporządzenia:
-
-- **1)** przypadki, w których handlowcy są zwolnieni z obowiązku, o którym mowa w art. 17 ust. 1, mając na względzie zapewnienie sprawnego funkcjonowania systemu kontroli jakości handlowej owoców i warzyw wprowadzanych do obrotu;
-- **2)** kryteria wpisu do bazy danych, o której mowa w art. 15 ust. 7 pkt 2, mając na względzie obowiązujące w tym zakresie przepisy Unii Europejskiej.
-- **3)** (uchylony)
+6. (uchylony)
 
 **Art. 19a.** (uchylony)
 
@@ -759,53 +716,13 @@ source: pdf
 - **5)** będąc producentem chmielu, przekazuje wojewódzkiemu inspektorowi właściwemu ze względu na miejsce położenia uprawy chmielu nieprawdziwe dane w deklaracji, o której mowa w art. 3 ust. 1 rozporządzenia nr 1850/2006, dołączanej do chmielu zgłoszonego do certyfikacji,
 - **6)** będąc podmiotem gospodarczym prowadzącym zakład przetwórstwa chmielu, wbrew obowiązkowi określonemu w art. 23 ust. 2, nie przekazuje informacji, o których mowa w art. 5 ust. 1 lit. f rozporządzenia nr 1557/2006 – podlega karze grzywny.
 
-4a. (uchylony) 4b. Kto:
+4a. (uchylony) 4b. (uchylony)
 
-- **1)** (uchylony)
-- **2)** nie przekazuje wojewódzkiemu inspektorowi informacji określonych w art. 17 ust. 1, 4 lub 5 lub przekazuje je niezgodnie z tymi przepisami
-- **3)** (uchylony)
-- **4)** (uchylony) 4a) (uchylony)
-- **5)** (uchylony)
-- **6)** (uchylony) – podlega karze grzywny.
+5. Orzekanie w sprawach, o których mowa w ust. 1 i 4, następuje w trybie przepisów Kodeksu postępowania w sprawach o wykroczenia.
 
-5. Orzekanie w sprawach, o których mowa w ust. 1, 4 i 4b, następuje w trybie przepisów Kodeksu postępowania w sprawach o wykroczenia.
+**Art. 40a.** (uchylony)
 
-**Art. 40a.**
-
-1. Kto:
-
-- **1)** uniemożliwia wojewódzkiemu inspektorowi przeprowadzenie kontroli jakości handlowej owoców i warzyw wprowadzanych do obrotu lub kontroli składowania lub transportowania tych artykułów, podlega karze pieniężnej w wysokości do dwudziestokrotnego przeciętnego wynagrodzenia w gospodarce narodowej ogłaszanego przez Prezesa Głównego Urzędu Statystycznego w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” na podstawie art. 20 pkt 1 lit. a ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2022 r. poz. 504, 1504 i 2461), zwanego dalej „przeciętnym wynagrodzeniem”, za rok poprzedzający rok nałożenia kary;
-- **2)** utrudnia wojewódzkiemu inspektorowi przeprowadzenie kontroli jakości handlowej owoców i warzyw wprowadzanych do obrotu lub kontroli składowania lub transportowania tych artykułów, podlega karze pieniężnej w wysokości do piętnastokrotnego przeciętnego wynagrodzenia za rok poprzedzający rok nałożenia kary;
-- **3)** wprowadza do obrotu owoce i warzywa nieodpowiadające wymaganiom jakości handlowej, podlega karze pieniężnej w wysokości do pięciokrotnej wartości korzyści majątkowej uzyskanej lub która mogłaby zostać uzyskana przez wprowadzenie tych artykułów do obrotu, nie niższej jednak niż 500 zł;
-- **4)** odmawia okazania wojewódzkiemu inspektorowi dokumentów towarzyszących danej partii owoców i warzyw lub nie zamieszcza w tych dokumentach odpowiednich informacji wymaganych zgodnie z art. 5 rozporządzenia nr 543/2011 lub zamieszcza w tych dokumentach informacje nieprawdziwe lub niekompletne, podlega karze pieniężnej w wysokości do dwudziestokrotnego przeciętnego wynagrodzenia za rok poprzedzający rok nałożenia kary.
-
-2. Kto nie usunął nieprawidłowości stwierdzonych podczas kontroli w zakresie jakości handlowej owoców i warzyw w określonym terminie, podlega karze pieniężnej w wysokości do trzykrotnego przeciętnego wynagrodzenia za rok poprzedzający rok nałożenia kary.
-
-3. Kto wprowadza ponownie do obrotu owoce i warzywa, wobec których zostało wydane orzeczenie o niezgodności, o którym mowa w art. 17 rozporządzenia nr 543/2011, lub odnośnie do których nie podjęto środków wynikających z tego orzeczenia, podlega karze pieniężnej w wysokości do pięciokrotnej wartości korzyści majątkowej uzyskanej lub która mogłaby zostać uzyskana przez wprowadzenie tych artykułów do obrotu, nie niższej jednak niż 500 zł.
-
-4. Kto bez zgody wojewódzkiego inspektora zmienia sposób zabezpieczeń, o których mowa w art. 27 ust. 1 pkt 1 i 2 oraz ust. 2 i 3 ustawy z dnia 21 grudnia 2000 r. o jakości handlowej artykułów rolno-spożywczych, dokonanych podczas kontroli prowadzonej w odniesieniu do owoców i warzyw albo je zdejmuje, podlega karze pieniężnej w wysokości do trzykrotnego przeciętnego wynagrodzenia za rok poprzedzający rok nałożenia kary.
-
-5. (uchylony)
-
-6. Kary pieniężne, o których mowa w ust. 1–4, wymierza, w drodze decyzji, wojewódzki inspektor, który przeprowadził kontrolę, w wyniku której zostały stwierdzone przesłanki wymierzenia kary, a w przypadku, o którym mowa w ust. 1 pkt 1 i 2 – któremu uniemożliwiono lub utrudniono przeprowadzenie kontroli.
-
-7. (uchylony)
-
-8. Kary pieniężne, o których mowa w ust. 1–4, wymierza się przy uwzględnieniu stopnia szkodliwości czynu, zakresu naruszenia, dotychczasowej działalności dokonującego naruszenia i wielkości jego obrotów oraz przychodu w roku poprzedzającym rok nałożenia kary, a także wartości owoców i warzyw poddanych kontroli.
-
-9. Przed ustaleniem wysokości kary pieniężnej wojewódzki inspektor może żądać okazania dokumentów związanych z ustaleniem okoliczności, o których mowa w ust. 8, w szczególności dotyczących obrotów oraz przychodu w roku poprzedzającym rok nałożenia kary i wartości kontrolowanych owoców i warzyw.
-
-10. W przypadku niskiego stopnia szkodliwości czynu, niewielkiego zakresu naruszenia lub braku stwierdzenia istotnych uchybień w dotychczasowej działalności dokonującego naruszenia, można odstąpić od wymierzenia kar pieniężnych, o których mowa w ust. 1–4.
-
-11. O odstąpieniu, o którym mowa w ust. 10, rozstrzyga w drodze decyzji wojewódzki inspektor właściwy do wymierzenia kary pieniężnej.
-
-12. Termin zapłaty kary pieniężnej wynosi 30 dni od dnia, w którym decyzja o wymierzeniu kary stała się ostateczna.
-
-13. Kary pieniężne są wpłacane na rachunek bankowy wojewódzkiego inspektoratu jakości handlowej artykułów rolno-spożywczych.
-
-14. W zakresie nieuregulowanym w niniejszej ustawie oraz w Kodeksie postępowania administracyjnego do kar pieniężnych stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2022 r. poz. 2651, z późn. zm. ), z tym że uprawnienia organów podatkowych przysługują Głównemu Inspektorowi albo wojewódzkiemu inspektorowi właściwemu ze względu na miejsce przeprowadzenia kontroli.
-
-**Art. 40b.** Jeżeli naruszenie, o którym mowa w art. 40a ust. 1 pkt 3 lub ust. 3, wyczerpuje jednocześnie znamiona naruszenia, o którym mowa w art. 56 ustawy z dnia 9 marca 2023 r. o rejestracji i ochronie nazw pochodzenia, oznaczeń geograficznych oraz gwarantowanych tradycyjnych specjalności produktów rolnych i środków spożywczych, win lub napojów spirytusowych oraz o produktach tradycyjnych (Dz. U. poz. 588), lub art. 24 ust. 1 pkt 4, 5 lub 6 lub ust. 2 ustawy z dnia 23 czerwca 2022 r. o rolnictwie ekologicznym i produkcji ekologicznej (Dz. U. poz. 1370 oraz z 2023 r. poz. 412 i 588), karę pieniężną nakłada się na podstawie przepisów niniejszej ustawy.
+**Art. 40b.** (uchylony)
 
 #### Rozdział 7 Zmiany w przepisach obowiązujących
 

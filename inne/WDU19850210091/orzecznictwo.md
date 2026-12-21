@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 18 kwietnia 1985 r. o rybactwie śródlądowym.*
 
-Łącznie: **25** orzeczeń
-(pominięto 81 orzeczeń sądów rejonowych)
+Łącznie: **27** orzeczeń
+(pominięto 87 orzeczeń sądów rejonowych)
 
 ## art. 4 (1)
 
@@ -39,11 +39,17 @@ Orzeczenia powołujące: *Ustawa z dnia 18 kwietnia 1985 r. o rybactwie śródl�
 
 - 2016-04-27 | SO | [I ACa 1099/15](https://www.saos.org.pl/judgments/235181) | Wyrok
 
-## art. 14 (3)
+## art. 14 (5)
 
+- 2026-05-25 | SO | [II K 1090/24](https://www.saos.org.pl/judgments/550262) | Wyrok
 - 2017-05-30 | SO | [II K 320/17](https://www.saos.org.pl/judgments/288751) | Wyrok
 - 2015-12-18 | SO | [II K 776/15](https://www.saos.org.pl/judgments/195255) | Wyrok
 - 2014-09-19 | SO | [II K 448/14](https://www.saos.org.pl/judgments/66963) | Wyrok
+- 2026-05-25 | SO | [II K 1090/24](https://www.saos.org.pl/judgments/550261) | Uzasadnienie
+
+## art. 15 (1)
+
+- 2026-05-25 | SO | [II K 1090/24](https://www.saos.org.pl/judgments/550261) | Uzasadnienie
 
 ## art. 17 (2)
 
@@ -76,9 +82,10 @@ Orzeczenia powołujące: *Ustawa z dnia 18 kwietnia 1985 r. o rybactwie śródl�
 - 2024-02-27 | SO | [VI Ka 25/24](https://www.saos.org.pl/judgments/511065) | Wyrok
 - 2013-12-18 | SO | [V Ka 766/13](https://www.saos.org.pl/judgments/29588) | Wyrok
 
-## art. 27 (16)
+## art. 27 (18)
 
 - 2002-07-18 | SN | [III DS 10/02](https://www.saos.org.pl/judgments/81519) | Postanowienie
+- 2026-05-25 | SO | [II K 1090/24](https://www.saos.org.pl/judgments/550262) | Wyrok
 - 2024-02-27 | SO | [VI Ka 25/24](https://www.saos.org.pl/judgments/511065) | Wyrok
 - 2019-09-20 | SO | [VI Ka 1492/18](https://www.saos.org.pl/judgments/407479) | Wyrok
 - 2018-10-02 | SO | [II K 254/18](https://www.saos.org.pl/judgments/400342) | Wyrok
@@ -91,6 +98,7 @@ Orzeczenia powołujące: *Ustawa z dnia 18 kwietnia 1985 r. o rybactwie śródl�
 - 2014-09-19 | SO | [II K 448/14](https://www.saos.org.pl/judgments/66963) | Wyrok
 - 2013-12-18 | SO | [V Ka 766/13](https://www.saos.org.pl/judgments/29588) | Wyrok
 - 2013-04-16 | SO | [II K 31/13](https://www.saos.org.pl/judgments/9952) | Postanowienie
+- 2026-05-25 | SO | [II K 1090/24](https://www.saos.org.pl/judgments/550261) | Uzasadnienie
 - 2019-08-05 | SO | [II K 993/18](https://www.saos.org.pl/judgments/390518) | Uzasadnienie
 - 2018-01-09 | SO | [VII K 220/17](https://www.saos.org.pl/judgments/340787) | Uzasadnienie
 - 2015-03-25 | SO | [IV Ka 200/15](https://www.saos.org.pl/judgments/150193) | Uzasadnienie

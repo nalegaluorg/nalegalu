@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 6 maja 1981 r. o pracowniczych ogrodach działkowych.*
 
-Łącznie: **33** orzeczeń
+Łącznie: **34** orzeczeń
 (pominięto 6 orzeczeń sądów rejonowych)
 
 ## art. 4 (1)
@@ -124,13 +124,14 @@ Orzeczenia powołujące: *Ustawa z dnia 6 maja 1981 r. o pracowniczych ogrodach 
 - 1996-11-20 | TK | [K 27/95](https://www.saos.org.pl/judgments/205708) | Wyrok ★
 - 2016-02-18 | SO | [I ACa 1607/15](https://www.saos.org.pl/judgments/215646) | Wyrok
 
-## (ogólnie) (7)
+## (ogólnie) (8)
 
 - 2019-11-06 | SO | [I ACa 92/19](https://www.saos.org.pl/judgments/473586) | Wyrok
 - 2014-11-26 | SO | [VI ACa 219/14](https://www.saos.org.pl/judgments/128650) | Wyrok
 - 2013-02-05 | SO | [I ACa 1070/12](https://www.saos.org.pl/judgments/8166) | Wyrok
 - 2018-05-14 | SO | [I C 795/17](https://www.saos.org.pl/judgments/341733) | Wyrok
 - 2014-04-04 | SO | [II Ca 1448/13](https://www.saos.org.pl/judgments/54550) | Wyrok
+- 2025-02-11 | SO | [VII Ns 851/21](https://www.saos.org.pl/judgments/555000) | Uzasadnienie
 - 2022-02-17 | SO | [I C 301/18](https://www.saos.org.pl/judgments/457949) | Uzasadnienie
 - 2016-09-19 | SO | [III Ca 1144/15](https://www.saos.org.pl/judgments/251326) | Uzasadnienie
 

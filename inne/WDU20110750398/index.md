@@ -70,9 +70,7 @@ source: pdf
 **Art. 4.** W ustawie z dnia 28 sierpnia 1997 r. o organizacji i funkcjonowaniu funduszy emerytalnych (Dz. U. z 2010 r. Nr 34, poz. 189, Nr 127, poz. 858 i Nr 182, poz. 1228) wprowadza się następujące zmiany:
 
 - **1)** w art. 2:
-    - **a)** ust. 2 otrzymuje brzmienie: „2. Przedmiotem działalności funduszu jest gromadzenie środków pieniężnych, ich lokowanie, z przeznaczeniem na wypłatę członkom funduszu po osiągnięciu przez nich wieku emerytalnego, i wypłata okresowych emerytur kapitałowych, o których mowa w ustawie z dnia 21 listopada 2008 r. o emeryturach kapitałowych (Dz. U. Nr 228, poz. 1507, z 2010 r. Nr 254, poz. 1700 i Nr 257, poz. 1726 oraz z 2011 r. Nr 75, poz.
-
-- **398)** , z zastrzeżeniem ust. 3.”,
+    - **a)** ust. 2 otrzymuje brzmienie: „2. Przedmiotem działalności funduszu jest gromadzenie środków pieniężnych, ich lokowanie, z przeznaczeniem na wypłatę członkom funduszu po osiągnięciu przez nich wieku emerytalnego, i wypłata okresowych emerytur kapitałowych, o których mowa w ustawie z dnia 21 listopada 2008 r. o emeryturach kapitałowych (Dz. U. Nr 228, poz. 1507, z 2010 r. Nr 254, poz. 1700 i Nr 257, poz. 1726 oraz z 2011 r. Nr 75, poz. 398), z zastrzeżeniem ust. 3.”,
     - **b)** dodaje się ust. 3 w brzmieniu: „3. Przedmiotem działalności dobrowolnego funduszu jest prowadzenie indywidualnego konta emerytalnego, zwanego dalej „IKE”, lub indywidualnego konta zabezpieczenia emerytalnego, zwanego dalej „IKZE”, o których mowa w ustawie z dnia 20 kwietnia 2004 r. o indywidualnych kontach emerytalnych oraz indywidualnych kontach zabezpieczenia emerytalnego (Dz. U. Nr 116, poz. 1205, z późn. zm. ).”;
 
 - **2)** w art. 8:
@@ -405,10 +403,8 @@ source: pdf
 
 - **3)** oszczędzający – osobę fizyczną, która gromadzi środki na IKE lub IKZE;
 - **4)** wpłata – wpłatę środków pieniężnych dokonywaną przez oszczędzającego na IKE lub IKZE lub przekazanie pożytków z papierów wartościowych zgromadzonych na IKE lub IKZE oszczędzającego;
-- **5)** środki – środki pieniężne, jednostki ubezpieczeniowego funduszu kapitałowego, jednostki uczestnictwa funduszy inwestycyjnych, jednostki rozrachunkowe dobrowolnego funduszu emerytalnego, papiery wartościowe oraz niebędące papierami wartościowymi instrumenty finansowe, o których mowa w art. 2 ust. 1 pkt 2 lit. c i d ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi (Dz. U. z 2010 r. Nr 211, poz. 1384), zapisane na IKE lub IKZE;”, 189, Nr 127, poz. 858 i Nr 182, poz. 1228 oraz z 2011 r. Nr 75, poz.
+- **5)** środki – środki pieniężne, jednostki ubezpieczeniowego funduszu kapitałowego, jednostki uczestnictwa funduszy inwestycyjnych, jednostki rozrachunkowe dobrowolnego funduszu emerytalnego, papiery wartościowe oraz niebędące papierami wartościowymi instrumenty finansowe, o których mowa w art. 2 ust. 1 pkt 2 lit. c i d ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi (Dz. U. z 2010 r. Nr 211, poz. 1384), zapisane na IKE lub IKZE;”, 189, Nr 127, poz. 858 i Nr 182, poz. 1228 oraz z 2011 r. Nr 75, poz. 398);”,
     - **d)** po pkt 9 dodaje się pkt 9a w brzmieniu: „9a) dobrowolny fundusz emerytalny – dobrowolny fundusz emerytalny utworzony przez powszechne towarzystwo emerytalne, zgodnie z przepisami ustawy z dnia 28 sierpnia 1997 r. o organizacji i funkcjonowaniu funduszy emerytalnych (Dz. U. z 2010 r. Nr 34, poz.
-
-- **398)** ;”,
     - **e)** pkt 10 otrzymuje brzmienie: „10) instytucja finansowa – fundusz inwestycyjny, podmiot prowadzący działalność maklerską, zakład ubezpieczeń, bank, dobrowolny fundusz emerytalny, prowadzące IKE lub IKZE;”,
     - **f)** pkt 12–15 otrzymują brzmienie: „12) osoby uprawnione – osoby wskazane przez oszczędzającego w umowie o IKE lub IKZE, które otrzymają środki z IKE lub IKZE w przypadku jego śmierci, osoby, o których mowa w art. 832 § 2 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. Nr 16, poz. 93, z późn. zm. ), oraz spadkobierców oszczędzającego;
 

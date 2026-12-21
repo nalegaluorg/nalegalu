@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 9 kwietnia 2010 r. o udostępnianiu informacji gospodarczych i wymianie danych gospodarczych*
 
 Łącznie: **56** orzeczeń
-(pominięto 94 orzeczeń sądów rejonowych)
+(pominięto 97 orzeczeń sądów rejonowych)
 
 ## art. 1 (3)
 

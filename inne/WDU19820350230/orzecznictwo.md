@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 26 października 1982 r. o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi.*
 
-Łącznie: **179** orzeczeń
-(pominięto 461 orzeczeń sądów rejonowych)
+Łącznie: **181** orzeczeń
+(pominięto 474 orzeczeń sądów rejonowych)
 
 ## art. 1 (1)
 
@@ -108,9 +108,10 @@ Orzeczenia powołujące: *Ustawa z dnia 26 października 1982 r. o wychowaniu w 
 - 2015-02-05 | SO | [VII Pa 398/14](https://www.saos.org.pl/judgments/127712) | Uzasadnienie
 - 2014-12-05 | SO | [VII Pa 292/14](https://www.saos.org.pl/judgments/73071) | Uzasadnienie
 
-## art. 18 (26)
+## art. 18 (27)
 
 - 1998-04-08 | TK | [K 10/97](https://www.saos.org.pl/judgments/205790) | Wyrok ★
+- 2024-11-29 | SO | [I ACa 2688/23](https://www.saos.org.pl/judgments/550232) | Wyrok
 - 2023-03-29 | SO | [V ACa 331/22](https://www.saos.org.pl/judgments/489904) | Wyrok
 - 2021-12-30 | SO | [I ACa 454/21](https://www.saos.org.pl/judgments/454095) | Wyrok
 - 2021-01-25 | SO | [I AGa 192/19](https://www.saos.org.pl/judgments/494938) | Wyrok
@@ -463,8 +464,9 @@ Orzeczenia powołujące: *Ustawa z dnia 26 października 1982 r. o wychowaniu w 
 
 - 2025-09-15 | SO | [II AKa 206/24](https://www.saos.org.pl/judgments/536744) | Uzasadnienie
 
-## (ogólnie) (12)
+## (ogólnie) (13)
 
+- 2026-05-08 | SO | [I ACa 977/23](https://www.saos.org.pl/judgments/556403) | Wyrok
 - 2020-06-09 | SO | [III APa 15/19](https://www.saos.org.pl/judgments/427931) | Wyrok
 - 2017-02-06 | SO | [VI ACa 938/15](https://www.saos.org.pl/judgments/288219) | Wyrok
 - 2016-07-21 | SO | [II AKa 113/16](https://www.saos.org.pl/judgments/261313) | Wyrok

@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 29 maja 1974 r. o zaopatrzeniu inwalidów wojennych i wojskowych oraz ich rodzin.*
 
-Łącznie: **149** orzeczeń
+Łącznie: **150** orzeczeń
 (pominięto 47 orzeczeń sądów rejonowych)
 
 ## art. 1 (3)
@@ -127,7 +127,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 maja 1974 r. o zaopatrzeniu inwalidó
 
 - 2015-09-17 | SO | [III AUa 948/15](https://www.saos.org.pl/judgments/184742) | Wyrok
 
-## art. 30 (38)
+## art. 30 (39)
 
 - 2025-05-16 | SO | [III AUa 1031/24](https://www.saos.org.pl/judgments/531034) | Wyrok
 - 2022-04-07 | SO | [III AUa 1247/20](https://www.saos.org.pl/judgments/465533) | Wyrok
@@ -159,6 +159,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 maja 1974 r. o zaopatrzeniu inwalidó
 - 2020-05-18 | SO | [VII U 43/20](https://www.saos.org.pl/judgments/432940) | Wyrok
 - 2018-03-21 | SO | [IV U 592/17](https://www.saos.org.pl/judgments/336813) | Wyrok
 - 2014-10-14 | SO | [VII U 500/13](https://www.saos.org.pl/judgments/228483) | Wyrok
+- 2026-02-23 | SO | [VIII U 2485/25](https://www.saos.org.pl/judgments/548889) | Uzasadnienie
 - 2021-03-30 | SO | [VIII U 1582/20](https://www.saos.org.pl/judgments/441180) | Zarządzenie
 - 2021-03-09 | SO | [VIII U 2388/19](https://www.saos.org.pl/judgments/436831) | Zarządzenie
 - 2021-01-19 | SO | [VIII U 4984/19](https://www.saos.org.pl/judgments/431911) | Uzasadnienie

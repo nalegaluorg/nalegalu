@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 23 maja 1991 r. o rozwiązywaniu sporów zbiorowych.*
 
-Łącznie: **65** orzeczeń
+Łącznie: **67** orzeczeń
 (pominięto 41 orzeczeń sądów rejonowych)
 
 ## art. 1 (10)
@@ -60,7 +60,7 @@ Orzeczenia powołujące: *Ustawa z dnia 23 maja 1991 r. o rozwiązywaniu sporów
 - 2021-03-23 | SO | [VIII Pa 209/19](https://www.saos.org.pl/judgments/440679) | Zarządzenie
 - 2020-09-14 | SO | [VIII Pa 228/19](https://www.saos.org.pl/judgments/422032) | Uzasadnienie
 
-## art. 9 (16)
+## art. 9 (18)
 
 - 2001-05-23 | SN | [III ZP 25/00](https://www.saos.org.pl/judgments/80599) | Uchwała ★
 - 2014-08-12 | SN | [I PK 14/14](https://www.saos.org.pl/judgments/166542) | Wyrok ★
@@ -71,9 +71,11 @@ Orzeczenia powołujące: *Ustawa z dnia 23 maja 1991 r. o rozwiązywaniu sporów
 - 2015-12-21 | SO | [III APa 54/15](https://www.saos.org.pl/judgments/204605) | Wyrok
 - 2026-02-25 | SO | [VII Pa 122/24](https://www.saos.org.pl/judgments/545126) | Wyrok
 - 2026-01-16 | SO | [VII Pa 61/23](https://www.saos.org.pl/judgments/541365) | Wyrok
+- 2024-09-03 | SO | [VI P 85/21](https://www.saos.org.pl/judgments/554643) | Wyrok
 - 2024-03-01 | SO | [VII P 32/21](https://www.saos.org.pl/judgments/511787) | Wyrok
 - 2024-02-14 | SO | [VII P 23/22](https://www.saos.org.pl/judgments/511784) | Wyrok
 - 2022-08-29 | SO | [VII Pa 27/22](https://www.saos.org.pl/judgments/474323) | Wyrok
+- 2022-02-07 | SO | [VI P 84/21](https://www.saos.org.pl/judgments/551674) | Wyrok
 - 2013-07-03 | SO | [VI P 748/12](https://www.saos.org.pl/judgments/55242) | Wyrok
 - 2021-03-23 | SO | [VIII Pa 209/19](https://www.saos.org.pl/judgments/440679) | Zarządzenie
 - 2020-09-14 | SO | [VIII Pa 228/19](https://www.saos.org.pl/judgments/422032) | Uzasadnienie

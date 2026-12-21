@@ -22,7 +22,6 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-05-13 |
 | Data wydania | 2025-05-21 |
-| Wejście w życie | 2025-06-05 |
 | Ostatnia zmiana | 2025-05-22 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000663) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/663/text.pdf) |
 

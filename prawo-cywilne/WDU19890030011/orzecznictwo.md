@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 31 stycznia 1989 r. o zmianie ustawy - Kodeks cywilny.*
 
-Łącznie: **95** orzeczeń
+Łącznie: **96** orzeczeń
 (pominięto 165 orzeczeń sądów rejonowych)
 
 ## art. 1 (7)
@@ -56,7 +56,7 @@ Orzeczenia powołujące: *Ustawa z dnia 31 stycznia 1989 r. o zmianie ustawy - K
 
 - 2013-05-10 | SN | [I CSK 495/12](https://www.saos.org.pl/judgments/101626) | Wyrok ★
 
-## (ogólnie) (69)
+## (ogólnie) (70)
 
 - 2019-02-25 | SO | [V ACa 220/18](https://www.saos.org.pl/judgments/379706) | Wyrok
 - 2019-02-08 | SO | [V ACa 96/18](https://www.saos.org.pl/judgments/379751) | Wyrok
@@ -112,6 +112,7 @@ Orzeczenia powołujące: *Ustawa z dnia 31 stycznia 1989 r. o zmianie ustawy - K
 - 2014-05-13 | SO | [XV Ca 60/14](https://www.saos.org.pl/judgments/171527) | Postanowienie
 - 2014-04-11 | SO | [II Ca 830/13](https://www.saos.org.pl/judgments/51408) | Postanowienie
 - 2012-01-30 | SO | [V Ns 53/14](https://www.saos.org.pl/judgments/370947) | Postanowienie
+- 2025-02-11 | SO | [VII Ns 851/21](https://www.saos.org.pl/judgments/555000) | Uzasadnienie
 - 2022-09-19 | SO | [III Ca 1279/21](https://www.saos.org.pl/judgments/488986) | Uzasadnienie
 - 2021-11-16 | SO | [III Ca 1033/20](https://www.saos.org.pl/judgments/460080) | Uzasadnienie
 - 2021-11-15 | SO | [III Ca 675/20](https://www.saos.org.pl/judgments/460146) | Uzasadnienie

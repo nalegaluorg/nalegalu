@@ -524,6 +524,7 @@ saos_id|date|court|case_number|type|score|saos_url
 2133|2012-02-09|SO|I ACz 196/12|Postanowienie|47|https://www.saos.org.pl/judgments/2133
 2112|2012-01-26|SO|I ACz 122/12|Postanowienie|47|https://www.saos.org.pl/judgments/2112
 195876|2015-10-19|SO|I ACz 1787/15|Uzasadnienie|42|https://www.saos.org.pl/judgments/195876
+551780|2026-08-12|SO|VII Pa 193/25|Wyrok|40|https://www.saos.org.pl/judgments/551780
 538119|2025-10-21|SO|VII U 1626/24|Wyrok|40|https://www.saos.org.pl/judgments/538119
 525937|2025-04-07|SO|VII Ua 11/24|Wyrok|40|https://www.saos.org.pl/judgments/525937
 525544|2025-03-12|SO|VII Pa 53/23|Wyrok|40|https://www.saos.org.pl/judgments/525544
@@ -535,6 +536,7 @@ saos_id|date|court|case_number|type|score|saos_url
 470780|2018-02-26|SO|III C 778/14|Wyrok|40|https://www.saos.org.pl/judgments/470780
 344809|2017-11-15|SO|VI Ga 523/17|Wyrok|40|https://www.saos.org.pl/judgments/344809
 222875|2016-03-31|SO|VI Ga 95/16|Wyrok|40|https://www.saos.org.pl/judgments/222875
+554920|2026-09-24|SO|II Ca 2061/26|Postanowienie|31|https://www.saos.org.pl/judgments/554920
 532626|2023-05-19|SO|XV Ca 1733/22|Postanowienie|31|https://www.saos.org.pl/judgments/532626
 533005|2023-01-11|SO|II Ca 2037/22|Postanowienie|31|https://www.saos.org.pl/judgments/533005
 414309|2020-01-20|SO|II Cz 2666/19|Postanowienie|31|https://www.saos.org.pl/judgments/414309
@@ -573,6 +575,8 @@ saos_id|date|court|case_number|type|score|saos_url
 137640|2013-02-28|SO|I Cz 104/13|Postanowienie|31|https://www.saos.org.pl/judgments/137640
 137686|2013-02-14|SO|I Cz 66/13|Postanowienie|31|https://www.saos.org.pl/judgments/137686
 137652|2013-02-14|SO|I Cz 52/13|Postanowienie|31|https://www.saos.org.pl/judgments/137652
+551157|2026-08-31|SO|VIII Pa 61/26|Uzasadnienie|27|https://www.saos.org.pl/judgments/551157
+550412|2026-07-24|SO|VIII Pa 35/26|Uzasadnienie|27|https://www.saos.org.pl/judgments/550412
 536860|2025-10-08|SO|VIII Pa 162/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/536860
 422252|2020-09-21|SO|VIII Pa 132/18|Uzasadnienie|27|https://www.saos.org.pl/judgments/422252
 406189|2020-02-04|SO|VIII Pa 187/19|Uzasadnienie|27|https://www.saos.org.pl/judgments/406189

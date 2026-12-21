@@ -1,0 +1,127 @@
+---
+title: "Konwencja Nr 108 Rady Europy o ochronie osób w związku z automatycznym przetwarzaniem danych osobowych, sporządzona w Strasburgu dnia 28 stycznia 1981 r."
+address: WDU20030030025
+eli: DU/2003/25
+publisher: DU
+year: 2003
+pos: 25
+act_type: Konwencja
+status: obowiązujący
+domain: null
+source: pdf
+---
+
+# Dziennik Ustaw Nr 3 — 142 — Poz. 24 i 25
+
+| Pole | Wartość |
+|---|---|
+| Adres publikacyjny | Dz.U. 2003 nr 3 poz. 25 |
+| ISAP | WDU20030030025 |
+| Typ aktu | Konwencja |
+| Status | obowiązujący |
+| W mocy | tak |
+| Data ogłoszenia | 2002-04-24 |
+| Data wydania | 2003-01-14 |
+| Ostatnia zmiana | 2026-09-11 |
+| Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20030030025) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2003/25/text.pdf) |
+
+USTAWA zdnia 19 grudnia 2002 r.
+ozmianie ustawy onabywaniu przez użytkowników wieczystych prawa własności nieruchomości
+b) że będzie stosować niniejszą konwencję również Celem niniejszej konwencji jest zapewnienie każdej do informacji dotyczących grup osób, stowarzyosobie fizycznej, bez względu na narodowość lub miej- szeń, fundacji, spółek handlowych, korporacji sce zamieszkania, poszanowania jej praw i podstawo- i wszelkich innych podmiotów, w których skład wych wolności na terytorium każdej ze stron konwen- wchodzą bezpośrednio lub pośrednio osoby fizyczcji, a w szczególności jej prawa do prywatności ne, niezależnie od posiadania przez te podmioty w związku z automatycznym przetwarzaniem dotyczą- osobowości prawnej;
+cych jej danych osobowych (Ńochrona danych”).
+c) że będzie stosować niniejszą konwencję również do Artykuł 2 zbiorów danych osobowych, które nie są przetwarzane automatycznie.
+Definicje
+3. Państwo, które rozszerzyło zakres stosowania niDla celów niniejszej konwencji termin: niejszej konwencji poprzez złożenie deklaracji określoa) Ńdane osobowe” oznacza każdą informację dotyczą- nej wustępie 2 punkt blub c, może zaznaczyć wtej decą osoby fizycznej ookreślonej tożsamości lub dają- klaracji, że rozszerzenie to będzie stosowane tylko do cej się zidentyfikować (Ńosoba, której dane dotyczą”); niektórych kategorii zbiorów danych osobowych, których wykaz jest obowiązane przedłożyć.
+b) Ńzbiór zautomatyzowany” oznacza każdy zbiór danych będących przedmiotem automatycznego 4. Strona, która wyłączyła pewne kategorie automaprzetwarzania; tycznie przetwarzanych danych osobowych poprzez
+c) Ńautomatyczne przetwarzanie” oznacza następują- złożenie deklaracji określonej w ustępie 2 punkt a, nie ce operacje wykonane w całości lub częściowo za może domagać się stosowania niniejszej konwencji do pomocą procedur zautomatyzowanych: groma- takich kategorii przez stronę, która ich nie wyłączyła.
+dzenie danych, stosowanie do nich operacji logicznych i/lub arytmetycznych, ich modyfikowanie, 5. Analogicznie strona, która sama nie zadeklarowausuwanie, wybieranie lub rozpowszechnianie; ła żadnego z rozszerzeń przewidzianych w ustępie 2 punkty b i c, nie może domagać się stosowania niniejd) Ńadministrator zbioru danych” oznacza osobę fi- szej konwencji, wzakresie określonym wtych punktach, zyczną lub prawną, władzę publiczną, agencję lub przez Stronę, która zadeklarowała takie rozszerzenie.
+każdy inny organ właściwy na podstawie prawa wewnętrznego do określenia celu, któremu ma słu- 6. Deklaracje określone w ustępie 2, złożone przy żyć zautomatyzowany zbiór danych, kategorii gro- podpisywaniu konwencji lub składaniu dokumentów madzonych danych osobowych oraz sposobu ratyfikacyjnych, przyjęcia, potwierdzenia lub przystąprzetwarzania, jakiemu dane będą poddawane. pienia, zaczynają obowiązywać zchwilą wejścia wżycie niniejszej konwencji wodniesieniu do państwa, które je Artykuł 3 złożyło; deklaracje złożone w póêniejszym terminie wchodzą wżycie po upływie trzech miesięcy od daty ich Zakres stosowania otrzymania przez Sekretarza Generalnego Rady Europy. Deklaracje te mogą być wycofane wcałości lub czę1. Strony zobowiązują się stosować niniejszą kon- ści poprzez notyfikację skierowaną do Sekretarza Genewencję zarówno do zautomatyzowanych zbiorów da- ralnego Rady Europy. Wycofanie to staje się skuteczne nych osobowych, jak i automatycznego przetwarzania po upływie trzech miesięcy od daty otrzymania tej nodanych osobowych wsektorze publicznym iprywatnym. tyfikacji przez Sekretarza Generalnego Rady Europy.
+Dziennik Ustaw Nr 3 — 144 — Poz. 25
+Artykuł 4 b) otrzymania, w rozsądnych odstępach czasu i bez zbędnej zwłoki oraz nadmiernych kosztów, poObowiązki stron twierdzenia obecności danych jej dotyczących
+1. Każda ze stron podejmie niezbędne kroki wcelu w zautomatyzowanym zbiorze oraz do uzyskania, osiągnięcia zgodności przepisów prawa wewnętrzne- wczytelnej formie, wglądu do tych danych;
+go zpodstawowymi zasadami ochrony danych ustano- c) uzyskania możliwości sprostowania lub usunięcia wionymi wtym rozdziale. danych jej dotyczących, jeżeli zostały one przetwo2. Osiągnięcie zgodności, o której mowa w ustę- rzone z naruszeniem przepisów prawa wewnętrzpie 1, powinno nastąpić nie póêniej niż wdniu wejścia nego zapewniających przestrzeganie zasad ustawżycie niniejszej konwencji wodniesieniu do strony. nowionych wartykułach 5 i6 niniejszej konwencji;
+d) złożenia skargi w przypadku odmowy odpowiedzi Artykuł 5 na żądanie potwierdzenia obecności wzbiorze lub odmowy wglądu do danych jej dotyczących, sproJakość danych stowania lub usunięcia tych danych, wmyśl zasad Dane osobowe będące przedmiotem automatycz- określonych wpunktach bic.
+nego przetwarzania powinny być:
+a) pozyskiwane oraz przetwarzane rzetelnie izgodnie Artykuł 9 zprawem;
+Wyjątki iograniczenia
+b) gromadzone dla określonych iusprawiedliwionych celów i nie mogą być wykorzystywane w sposób 1. Wyjątki od postanowień artykułów 5, 6 i8 niniejniezgodny ztymi celami; szej konwencji dopuszcza się jedynie w zakresie okrec) odpowiednie, rzeczowe, niewykraczające poza potrze- ślonym wtym artykule.
+by wynikające zcelów, dla których są gromadzone; 2. Odstąpienie od postanowień artykułów 5, 6 i8 nid) dokładne iwrazie potrzeby uaktualniane; niejszej konwencji jest dopuszczalne, jeżeli przewiduje
+e) przechowywane w formie umożliwiającej identyfi- to prawo wewnętrzne strony, jako środek konieczny kację osób, których dane dotyczą, przez okres nie wspołeczeństwie demokratycznym, dla: dłuższy niż jest to wymagane ze względu na cel, dla a) ochrony państwa, interesów finansowych państwa którego dane te zgromadzono. lub dla utrzymania porządku i bezpieczeństwa publicznego oraz zwalczania przestępczości;
+Artykuł 6
+b) ochrony osoby, której dane dotyczą, albo praw lub Szczególne kategorie danych wolności innych osób.
+Dane osobowe ujawniające pochodzenie rasowe, 3. Ograniczenie praw określonych w artykule 8 poglądy polityczne, przekonania religijne lub inne, jak punkty b, cidmoże być przewidziane przez prawo werównież dane osobowe dotyczące stanu zdrowia lub wnętrzne strony jedynie w odniesieniu do zautomatyżycia seksualnego nie mogą być przetwarzane automa- zowanych zbiorów danych osobowych, przetwarzatycznie, chyba że prawo wewnętrzne zawiera odpo- nych dla celów statystycznych lub badań naukowych, wiednie gwarancje ochrony. To samo stosuje się do da- jeżeli w oczywisty sposób brak jest ryzyka naruszenia nych dotyczących skazujących wyroków karnych. prywatności osób, których dane dotyczą.
+Artykuł 7 Artykuł 10 Bezpieczeństwo danych Sankcje karne iodszkodowania Należy podjąć odpowiednie środki bezpieczeństwa Każda strona wprowadzi odpowiednie sankcje karw odniesieniu do danych osobowych zgromadzonych ne i odszkodowania za naruszenie przepisów prawa w zbiorach zautomatyzowanych, aby zapobiec przy- wewnętrznego, wprowadzających wżycie podstawowe padkowemu zniszczeniu lub zniszczeniu bez zezwolenia zasady ochrony danych, ustanowione wtym rozdziale.
+albo przypadkowemu zagubieniu, jak również aby zapobiec niepowołanemu dostępowi do danych oraz ich zmienianiu lub rozpowszechnianiu bez upoważnienia. Artykuł 11 Artykuł 8 Rozszerzona ochrona Dodatkowe prawa osób, których dane dotyczą ˚aden z przepisów niniejszego rozdziału nie może być interpretowany jako ograniczający albo w inny Każda osoba powinna mieć zapewnione prawo do: sposób wpływający na uprawnienia strony do przyznaa) ustalenia, czy istnieje zautomatyzowany zbiór da- nia osobom, których dane dotyczą, szerszego zakresu nych osobowych, zawierający dane jej dotyczące, ochrony niż przewidziany wniniejszej konwencji.
+Dziennik Ustaw Nr 3 — 145 — Poz. 25
+Przepływ danych osobowych przez granice Artykuł 14 aprawo wewnętrzne
+1. Poniższe postanowienia stosuje się do przepływu Pomoc osobom, których dane dotyczą, przez granice państwowe danych osobowych au- zamieszkałym za granicą tomatycznie przetwarzanych lub zebranych wcelu takiego przetwarzania, niezależnie od środków, za 1. Każda strona udzieli pomocy każdej osobie pomocą których przepływ ten ma miejsce. mieszkającej za granicą w korzystaniu z praw przewidzianych wjej prawie wewnętrznym, wzakresie zgod2. Strona nie może, uzasadniając to wyłącznie ochro- nym zzasadami ustanowionymi wartykule 8 niniejszej ną prywatności, zabronić przepływu danych oso- konwencji.
+bowych przez granice na terytorium innej strony lub uzależniać tego przepływu od wydania specjal- 2. Jeżeli osoba mieszka na terytorium innej strony, nego zezwolenia. zapewni się jej możliwość przedłożenia swojego żąda3. Każda strona ma jednak prawo odstąpić od posta- nia za pośrednictwem organu administracji publicznej nowień ustępu 2: powołanego przez tę stronę.
+a) jeżeli jej ustawodawstwo przewiduje odrębne 3. Wniosek o udzielenie pomocy powinien zawieregulacje dla określonych kategorii danych oso- rać wszystkie niezbędne dane, awszczególności: bowych lub zautomatyzowanych zbiorów, ze a) imię i nazwisko, adres i inne stosowne dane okrewzględu na istotę tych danych lub tych zbiorów, ślające tożsamość wnioskodawcy;
+pod warunkiem że przepisy drugiej strony nie zapewniają równorzędnej ochrony; b)wskazanie zautomatyzowanego zbioru danych osobowych, którego dotyczy wniosek, lub określeb) w celu niedopuszczenia do obejścia własnych nie administratora tego zbioru;
+przepisów prawnych, jeżeli przepływ następuje zjej terytorium, przez terytorium innej strony, na c) cel złożenia wniosku.
+terytorium państwa niebędącego stroną konwencji. Artykuł 15
+1. Organ administracji publicznej powołany przez Artykuł 13 stronę, który otrzymał informację osobową od organów administracji publicznej powołanych przez inną Współpraca między stronami stronę, wtrybie realizacji wniosku oudzielenie pomocy lub wodpowiedzi na jego własny wniosek, nie mo1. Strony zobowiązują się do udzielania sobie wza- że wykorzystać tej informacji dla celów innych niż okrejemnej pomocy w celu wprowadzenia w życie niniej- ślone we wniosku.
+szej konwencji.
+2. Każda ze stron zapewni, aby osoby zatrudnione
+2. Wtym celu: wpowołanym organie administracji publicznej lub wya) każda ze stron wyznacza jeden lub więcej organów stępujące wjego imieniu były związane odpowiednim administracji publicznej oraz poinformuje Sekreta- zobowiązaniem do traktowania otrzymanej informacji rza Generalnego Rady Europy o nazwie i adresie osobowej jako poufnej lub jako tajemnicy.
+każdego ztych organów;
+b) każda ze stron, która wyznaczyła więcej niż jeden 3. Powołany organ administracji publicznej nie ma organ administracji publicznej, określi w informa- prawa, na podstawie artykułu 14 ustęp 2, występować cji, o której mowa w poprzednim punkcie, zakres zwłasnej inicjatywy opomoc wimieniu osoby mieszuprawnień każdego znich. kającej za granicą bez wyraênej zgody tej osoby.
+3. Organ administracji publicznej wyznaczony Artykuł 16 przez stronę, na żądanie organu administracji publicznej innej strony: Odmowa spełnienia prośby opomoc
+a) udzieli informacji owłasnych przepisach prawnych Powołany organ administracji publicznej, do którei praktyce administracyjnej w dziedzinie ochrony go skierowano wniosek o udzielenie pomocy na poddanych; stawie artykułu 13 lub 14 niniejszej konwencji, może
+b) podejmie, wyłącznie z powodu związanego oddalić ten wniosek jedynie wnastępujących przypadzochroną prywatności oraz zgodnie ze swoją wła- kach: Dziennik Ustaw Nr 3 — 146 — Poz. 25
+a) wniosek wykracza poza uprawnienia w zakresie b) może przedstawiać projekty nowelizacji niniejszej ochrony danych, które posiadają organy administra- konwencji zgodnie zartykułem 21;
+cji publicznej zobowiązane do udzielenia odpowiedzi; c) opiniuje każdy przedstawiony mu, zgodnie z artyb) wniosek nie jest zgodny zpostanowieniami niniej- kułem 21 ustęp 3, projekt nowelizacji konwencji;
+szej konwencji; d) może wydawać opinie, na wniosek strony, wzwiązc) uwzględnienie wniosku byłoby sprzeczne zwymo- ku z pytaniem dotyczącym stosowania niniejszej gami suwerenności, porządku i bezpieczeństwa konwencji.
+publicznego strony, która wyznaczyła organ, albo zprawami oraz podstawowymi wolnościami osób Artykuł 20 podlegających jurysdykcji tej strony.
+Procedura Artykuł 17
+1. Komitet Doradczy jest zwoływany przez SekretaKoszty iprocedury pomocy rza Generalnego Rady Europy. Pierwsze posiedzenie Komitetu Doradczego powinno się odbyć w ciągu
+1. Wzajemna pomoc, której udzielają sobie strony 12 miesięcy od daty wejścia wżycie niniejszej konwenna podstawie artykułu 13, oraz pomoc, jakiej udzielają cji. Następne posiedzenia odbywają się co najmniej raz osobom za granicą na podstawie artykułu 14, nie mo- na 2 lata albo w każdym innym terminie na wniosek że pociągać za sobą żadnych innych kosztów lub opłat przynajmniej 1/3 przedstawicieli stron.
+niż za usługi rzeczoznawców lub tłumaczy. Te koszty lub opłaty pokrywa strona, która powołała organ admi- 2. Większość przedstawicieli stron stanowi kworum nistracji publicznej występujący opomoc. na posiedzeniu Komitetu Doradczego.
+2. Wzwiązku zdziałaniami podjętymi na terytorium 3. Po każdym posiedzeniu Komitet Doradczy przedinnej strony wimieniu osoby, której dane dotyczą, nie stawia Komitetowi Ministrów Rady Europy sprawozmożna jej obciążać innymi kosztami lub opłatami niż danie ze swojej pracy i ze stanu przestrzegania konte, jakie są wymagane od osób zamieszkujących na te- wencji.
+rytorium tej strony.
+4. Stosownie do postanowień niniejszej konwencji
+3. Warunki dotyczące udzielania pomocy, w szcze- Komitet Doradczy uchwala swój regulamin wewnętrzgólności formularze i procedury oraz używane języki, ny.
+powinny być uzgodnione bezpośrednio między zainteresowanymi stronami. Rozdział VI
+2. Każda strona wyznacza swojego przedstawiciela 2. Sekretarz Generalny Rady Europy informuje do tego Komitetu oraz jego zastępcę. Państwo będące o każdym wniosku o nowelizację konwencji państwa członkiem Rady Europy, które nie jest stroną niniejszej członkowskie Rady Europy oraz każde państwo niebękonwencji, ma prawo być reprezentowane w Komite- dące członkiem Rady Europy, które przystąpiło lub zocie przez obserwatora. stało zaproszone do przystąpienia do niniejszej konwencji, zgodnie zpostanowieniami artykułu 23.
+3. Komitet Doradczy może jednogłośną uchwałą zaprosić państwo niebędące członkiem Rady Europy 3. Ponadto wniosek o nowelizację proponowany ani stroną niniejszej konwencji do wyznaczenia obser- przez stronę lub Komitet Ministrów należy przekazać watora na określone posiedzenie Komitetu. Komitetowi Doradczemu, który przedstawia Komitetowi Ministrów swoją opinię wsprawie tego wniosku.
+Artykuł 19
+4. Komitet Ministrów może przyjąć nowelizację po Funkcje Komitetu rozpatrzeniu wniosku wraz z opinią Komitetu Doradczego.
+Komitet Doradczy:
+a) może zgłaszać propozycje mające na celu uprzy- 5. Tekst nowelizacji zatwierdzony przez Komitet Mistępnienie lub usprawnienie stosowania niniejszej nistrów, wtrybie określonym wustępie 4, przedstawia konwencji; się stronom do akceptacji.
+Dziennik Ustaw Nr 3 — 147 — Poz. 25
+6. Nowelizacja zatwierdzona w trybie określonym ralnego Rady Europy, rozszerzyć stosowanie niniejszej wustępie 4 wchodzi wżycie trzydziestego dnia od mo- konwencji na inne terytorium określone w deklaracji.
+mentu, gdy wszystkie strony poinformują Sekretarza Wodniesieniu do tego terytorium konwencja wchodzi Generalnego ojej akceptacji. w życie pierwszego dnia miesiąca następującego po upływie okresu trzech miesięcy od daty otrzymania deRozdział VII klaracji przez Sekretarza Generalnego.
+Postanowienia końcowe 3. Deklaracja, złożona zgodnie z postanowieniami określonymi wustępie 1 i2, wstosunku do terytorium Artykuł 22 określonego wtej deklaracji, może być wycofana wformie notyfikacji skierowanej do Sekretarza GeneralneWejście wżycie go. Wycofanie staje się skuteczne w pierwszym dniu miesiąca następującego po upływie okresu sześciu
+1. Niniejszą konwencję może podpisać każde pań- miesięcy od daty otrzymania notyfikacji przez Sekretastwo członkowskie Rady Europy. Konwencja podlega rza Generalnego.
+ratyfikacji, przyjęciu lub zatwierdzeniu. Dokumenty ratyfikacyjne, przyjęcia lub zatwierdzenia składa się Se- Artykuł 25 kretarzowi Generalnemu Rady Europy.
+Zastrzeżenia
+2. Niniejsza konwencja wejdzie w życie pierwszego dnia miesiąca następującego po upływie trzech miesię- Nie można wnosić żadnych zastrzeżeń odnośnie do cy od momentu, kiedy przynajmniej pięć państw człon- postanowień niniejszej konwencji.
+kowskich Rady Europy wyrazi zgodę na związanie się konwencją, wtrybie określonym wpoprzednim ustępie. Artykuł 26 Wypowiedzenie
+3. Każde państwo członkowskie Rady Europy, które wyrazi swoją zgodę na związanie się niniejszą konwen- 1. Każda strona może, wdowolnym momencie, wycją wdalszej kolejności, zaczyna podlegać jej postano- powiedzieć niniejszą konwencję w formie notyfikacji wieniom pierwszego dnia miesiąca następującego po skierowanej do Sekretarza Generalnego Rady Europy.
+upływie okresu trzech miesięcy od daty złożenia dokumentów ratyfikacyjnych, przyjęcia lub zatwierdzenia. 2. Wypowiedzenie takie staje się skuteczne wpierwszym dniu miesiąca następującego po upływie Artykuł 23 okresu sześciu miesięcy od daty otrzymania notyfikacji przez Sekretarza Generalnego.
+Przystąpienie do konwencji państw niebędących członkami Rady Europy Artykuł 27
+1. Po wejściu w życie niniejszej konwencji, Komitet Notyfikacje Ministrów Rady Europy może zaprosić państwo niebędące członkiem Rady Europy do przystąpienia do niniej- Sekretarz Generalny Rady Europy każdorazowo szej konwencji na podstawie decyzji przyjętej większo- notyfikuje państwom członkowskim Rady Europy oraz ścią głosów wtrybie przewidzianym wartykule 20.dSta- każdemu państwu, które przystąpiło do niniejszej kontutu Rady Europy oraz jednomyślnie przyjętej przez wencji: przedstawicieli Państw-Stron konwencji uprawnionych do zasiadania wKomitecie. a) podpisanie niniejszej konwencji;
+b) złożenie dokumentów ratyfikacyjnych, przyjęcia,
+2. W odniesieniu do państwa przystępującego ni- zatwierdzenia lub przystąpienia do niniejszej konniejsza konwencja wchodzi w życie pierwszego dnia wencji;
+miesiąca następującego po upływie okresu trzech mie- c) datę wejścia w życie niniejszej konwencji w trybie sięcy od daty złożenia dokumentów przystąpienia Se- określonym wartykułach 22, 23 i24;
+kretarzowi Generalnemu Rady Europy.
+d) inny akt, notyfikację lub deklarację dotyczącą niArtykuł 24 niejszej konwencji.
+Klauzula terytorialna Na dowód czego niżej podpisani, będąc do tego należycie upoważnieni, podpisali tę konwencję.
+1. Każde państwo może przy podpisywaniu lub Sporządzono wStrasburgu dnia 28 stycznia 1981 r.
+składaniu dokumentów ratyfikacyjnych, atakże zchwi- wjęzykach angielskim ifrancuskim, przy czym oba teklą przyjęcia, zatwierdzenia lub przystąpienia do kon- sty są jednakowo autentyczne, wjednym egzemplarzu, wencji, określić terytorium lub terytoria, na których którego oryginał zostanie złożony w archiwach Rady konwencja będzie obowiązywać. Europy. Sekretarz Generalny Rady Europy przekaże uwierzytelnione odpisy każdemu państwu członkow2. Każde państwo może w póêniejszym terminie, skiemu Rady Europy i każdemu państwu zaproszonew formie deklaracji skierowanej do Sekretarza Gene- mu do przystąpienia do niniejszej konwencji.
+Dziennik Ustaw Nr 3 — 148 — Poz. 25 Dziennik Ustaw Nr 3 — 149 — Poz. 25 Dziennik Ustaw Nr 3 — 150 — Poz. 25 Dziennik Ustaw Nr 3 — 151 — Poz. 25 Dziennik Ustaw Nr 3 — 152 — Poz. 25 Dziennik Ustaw Nr 3 — 153 — Poz. 25 Dziennik Ustaw Nr 3 — 154 — Poz. 25 Dziennik Ustaw Nr 3 — 155 — Poz. 25 Dziennik Ustaw Nr 3 — 156 — Poz. 25 Dziennik Ustaw Nr 3 — 157 — Poz. 25 Dziennik Ustaw Nr 3 — 158 — Poz. 25 Dziennik Ustaw Nr 3 — 159 — Poz. 25 Dziennik Ustaw Nr 3 — 160 — Poz. 25 Dziennik Ustaw Nr 3 — 161 — Poz. 25 Dziennik Ustaw Nr 3 — 162 — Poz. 25 Dziennik Ustaw Nr 3 — 163 — Poz. 25 Dziennik Ustaw Nr 3 — 164 — Poz. 25 Dziennik Ustaw Nr 3 — 165 — Poz. 25 Dziennik Ustaw Nr 3 — 166 — Poz. 25 Dziennik Ustaw Nr 3 — 167 — Poz. 25 Po zapoznaniu się zpowyższą konwencją, wimieniu Rzeczypospolitej Polskiej oświadczam, że: — została ona uznana za słuszną zarówno wcałości, jak ikażde zpostanowień wniej zawartych, — jest przyjęta, ratyfikowana ipotwierdzona, — będzie niezmiennie zachowywana.
+Na dowód czego wydany został akt niniejszy, opatrzony pieczęcią Rzeczypospolitej Polskiej.
+Dano wWarszawie dnia 24 kwietnia 2002 r.
+
+**Art. 1.** Wustawie zdnia 26 lipca 2001 r. onabywa- Art. 2. Wsprawach zakończonych decyzją ostateczniu przez użytkowników wieczystych prawa własności ną o odmowie nabycia prawa własności nieruchomonieruchomości (Dz. U. Nr 113, poz. 1209 oraz ści z powodu niespełnienia warunku dotyczącego terz 2002 r. Nr 113, poz. 984) w art. 1 ust. 2 otrzymuje minu złożenia wniosku onabycie prawa własności niebrzmienie: ruchomości, określonego wart. 1 ust. 2 ustawy, októŃ2. Na wniosek osoby, o której mowa w ust. 1, rej mowa w art. 1, w brzmieniu obowiązującym przed a także osoby fizycznej będącej jej następcą zmianą dokonaną niniejszą ustawą, właściwy organ prawnym, złożony nie póêniej niż wciągu czte- wydaje decyzję w trybie art. 154 Kodeksu postępowarech lat od dnia wejścia w życie ustawy, staro- nia administracyjnego. sta — wodniesieniu do nieruchomości Skarbu Państwa albo wójt (burmistrz, prezydent mia- Art. 3. Ustawa wchodzi wżycie zdniem ogłoszenia, sta), starosta lub marszałek województwa — zmocą od dnia 24 paêdziernika 2002 r. w odniesieniu do nieruchomości będącej własnością jednostki samorządu terytorialnego, wydaje decyzję onabyciu prawa własności nieruchomości.”. Prezydent Rzeczypospolitej Polskiej: A. Kwaśniewski 25 KONWENCJA NR 108 RADY EUROPY oochronie osób wzwiązku zautomatycznym przetwarzaniem danych osobowych, sporządzona wStrasburgu dnia 28 stycznia 1981 r. Wimieniu Rzeczypospolitej Polskiej PREZYDENT RZECZYPOSPOLITEJ POLSKIEJ podaje do powszechnej wiadomości: Wdniu 28 stycznia 1981 r. została sporządzona wStrasburgu Konwencja nr 108 Rady Europy oochronie osób wzwiązku zautomatycznym przetwarzaniem danych osobowych, wnastępującym brzmieniu: Przekład KONWENCJA wprzekonaniu, iż celem Rady Europy jest osiągnięcie większej jedności jej członków opartej w szczególoochronie osób wzwiązku zautomatycznym ności na poszanowaniu prawa, jak również praw ipodprzetwarzaniem danych osobowych stawowych wolności człowieka, PREAMBUĘA w przekonaniu, że pożądane jest rozszerzenie zaPaństwa, członkowie Rady Europy, sygnatariusze kresu ochrony praw i podstawowych wolności każdej niniejszej konwencji, osoby, awszczególności prawa do poszanowania pryDziennik Ustaw Nr 3 — 143 — Poz. 25 watności, biorąc pod uwagę stale rosnący przepływ 2. Każde państwo przy podpisywaniu konwencji przez granice danych osobowych, podlegających auto- lub składaniu dokumentów ratyfikacyjnych, przyjęcia, matycznemu przetwarzaniu, potwierdzenia lub przystąpienia albo w każdym póêniejszym terminie może złożyć na ręce Sekretarza Gepotwierdzając równocześnie swoje zaangażowanie neralnego Rady Europy deklarację: na rzecz wolności przepływu informacji, bez względu na granice, a) że nie będzie stosować niniejszej konwencji do niektórych kategorii zautomatyzowanych zbiorów dauznając konieczność pogodzenia podstawowych nych osobowych, których lista zostanie przedłożowartości, takich jak poszanowanie prywatności i swo- na. Jednakże nie wolno umieszczać na tej liście tabody przepływu informacji między ludêmi, kich kategorii zautomatyzowanych zbiorów dauzgodniły, co następuje: nych, które w świetle prawa wewnętrznego państwa podlegają przepisom o ochronie danych.
+
+#### Rozdział I Wkonsekwencji, wprzypadku kiedy dodatkowe kategorie zautomatyzowanych zbiorów danych osoPostanowienia ogólne bowych zostaną objęte ochroną na podstawie nowelizacji przepisów prawa wewnętrznego państwa Artykuł 1 — jest ono obowiązane każdorazowo do wprowadzenia odpowiedniego uzupełnienia na tej liście Przedmiot icel poprzez złożenie nowej deklaracji;
+
+#### Rozdział II poznania podstawowych celów jego utworzenia, a także tożsamości, miejsca zamieszkania lub siePodstawowe zasady ochrony danych dziby administratora tego zbioru;
+
+#### Rozdział III ściwością, odpowiednie środki, aby udzielić informacji o konkretnym automatycznym przetwarzaPrzepływ danych przez granice niu danych dokonanym na jego terytorium, jednakże zwyjątkiem treści danych osobowych, które Artykuł 12 były przedmiotem tego przetwarzania.
+
+#### Rozdział IV Gwarancje dotyczące pomocy ze strony powołanych organów administracji publicznej Wzajemna pomoc
+
+#### Rozdział V Nowelizacje Komitet Doradczy Artykuł 21 Artykuł 18 Nowelizacje Skład Komitetu 1. Wnioski o nowelizację niniejszej konwencji mo1. Po wejściu wżycie niniejszej konwencji zostanie gą wnosić strony, Komitet Ministrów Rady Europy oraz powołany Komitet Doradczy. Komitet Doradczy.
+

@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 21 listopada 1996 r. o muzeach.*
 
-Łącznie: **14** orzeczeń
+Łącznie: **15** orzeczeń
 (pominięto 10 orzeczeń sądów rejonowych)
 
 ## art. 1 (1)
@@ -52,8 +52,9 @@ Orzeczenia powołujące: *Ustawa z dnia 21 listopada 1996 r. o muzeach.*
 
 - 2017-03-09 | SO | [II Ca 1059/16](https://www.saos.org.pl/judgments/285265) | Wyrok
 
-## (ogólnie) (5)
+## (ogólnie) (6)
 
+- 2025-12-03 | SO | [III AUa 666/25](https://www.saos.org.pl/judgments/552978) | Wyrok
 - 2025-12-02 | SO | [III AUa 1404/25](https://www.saos.org.pl/judgments/543458) | Wyrok
 - 2025-03-05 | SO | [III AUa 665/24](https://www.saos.org.pl/judgments/525919) | Wyrok
 - 2021-11-29 | SO | [VII U 628/21](https://www.saos.org.pl/judgments/454991) | Wyrok

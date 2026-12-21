@@ -642,9 +642,7 @@ source: pdf
 - **4)** braku postępów w szkoleniu rokujących osiągnięcie odpowiedniego poziomu wyszkolenia zwierzęcia;
 - **5)** upływu 6 miesięcy od dnia jego utraty albo zaginięcia.
 
-2. Pies służbowy będący po raz pierwszy w trakcie szkolenia w przypadkach, o których mowa w ust. 1 pkt 2 lub 4, podlega wymianie albo zwrotowi sprzedawcy na zasadach określonych w ustawie z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2020 r. poz. 1740 i 2320 oraz z 2021 r. poz.
-
-- **1509)** . W przypadkach, o których mowa w zdaniu pierwszym, nie mają zastosowania przepisy określone w art. 124o ust. 5, art. 124q–124u i art. 124w– 124y.
+2. Pies służbowy będący po raz pierwszy w trakcie szkolenia w przypadkach, o których mowa w ust. 1 pkt 2 lub 4, podlega wymianie albo zwrotowi sprzedawcy na zasadach określonych w ustawie z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2020 r. poz. 1740 i 2320 oraz z 2021 r. poz. 1509). W przypadkach, o których mowa w zdaniu pierwszym, nie mają zastosowania przepisy określone w art. 124o ust. 5, art. 124q–124u i art. 124w– 124y.
 
 3. Psa służbowego można wycofać z użycia po ukończeniu 9. roku życia.
 
@@ -818,9 +816,7 @@ source: pdf
 - **4)** padnięcia albo konieczności jego bezzwłocznego uśmiercenia na zasadach określonych w ustawie z dnia 21 sierpnia 1997 r. o ochronie zwierząt;
 - **5)** upływu 6 miesięcy od dnia jego utraty albo zaginięcia.
 
-2. Pies służbowy będący po raz pierwszy w trakcie szkolenia w przypadkach, o których mowa w ust. 1 pkt 2 lub 3, podlega wymianie albo zwrotowi sprzedawcy na zasadach określonych w ustawie z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2020 r. poz. 1740 i 2320 oraz z 2021 r. poz.
-
-- **1509)** . W przypadkach, o których mowa w zdaniu pierwszym, nie mają zastosowania przepisy art. 264a ust. 4, 264c–264g i art. 264i–264k.
+2. Pies służbowy będący po raz pierwszy w trakcie szkolenia w przypadkach, o których mowa w ust. 1 pkt 2 lub 3, podlega wymianie albo zwrotowi sprzedawcy na zasadach określonych w ustawie z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2020 r. poz. 1740 i 2320 oraz z 2021 r. poz. 1509). W przypadkach, o których mowa w zdaniu pierwszym, nie mają zastosowania przepisy art. 264a ust. 4, 264c–264g i art. 264i–264k.
 
 3. Psa służbowego można wycofać z użycia po ukończeniu 9. roku życia.
 
@@ -966,9 +962,7 @@ source: pdf
 - **4)** braku postępów w szkoleniu rokujących osiągnięcie odpowiedniego poziomu wyszkolenia zwierzęcia;
 - **5)** upływu 6 miesięcy od dnia jego utraty albo zaginięcia.
 
-2. Pies służbowy będący po raz pierwszy w trakcie szkolenia w przypadkach, o których mowa w ust. 1 pkt 2 lub 4, podlega wymianie albo zwrotowi sprzedawcy na zasadach określonych w ustawie z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2020 r. poz. 1740 i 2320 oraz z 2021 r. poz.
-
-- **1509)** . W przypadkach, o których mowa w zdaniu pierwszym, nie mają zastosowania przepisy art. 245a ust. 3, art. 245c–245g i art. 245i–245k.
+2. Pies służbowy będący po raz pierwszy w trakcie szkolenia w przypadkach, o których mowa w ust. 1 pkt 2 lub 4, podlega wymianie albo zwrotowi sprzedawcy na zasadach określonych w ustawie z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2020 r. poz. 1740 i 2320 oraz z 2021 r. poz. 1509). W przypadkach, o których mowa w zdaniu pierwszym, nie mają zastosowania przepisy art. 245a ust. 3, art. 245c–245g i art. 245i–245k.
 
 3. Psa służbowego można wycofać z użycia po ukończeniu 9. roku życia.
 
@@ -1113,9 +1107,7 @@ source: pdf
 - **4)** braku postępów w szkoleniu rokujących osiągnięcie odpowiedniego poziomu wyszkolenia zwierzęcia;
 - **5)** upływu 6 miesięcy od dnia jego utraty albo zaginięcia.
 
-2. Pies służbowy będący po raz pierwszy w trakcie szkolenia, w przypadkach, o których mowa w ust. 1 pkt 2 lub 4, podlega wymianie albo zwrotowi sprzedawcy na zasadach określonych w ustawie z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2020 r. poz. 1740 i 2320 oraz z 2021 r. poz.
-
-- **1509)** . W przypadkach, o których mowa w zdaniu pierwszym, nie mają zastosowania przepisy art. 140a ust. 3, art. 140c–140g i art. 140i–140k.
+2. Pies służbowy będący po raz pierwszy w trakcie szkolenia, w przypadkach, o których mowa w ust. 1 pkt 2 lub 4, podlega wymianie albo zwrotowi sprzedawcy na zasadach określonych w ustawie z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2020 r. poz. 1740 i 2320 oraz z 2021 r. poz. 1509). W przypadkach, o których mowa w zdaniu pierwszym, nie mają zastosowania przepisy art. 140a ust. 3, art. 140c–140g i art. 140i–140k.
 
 3. Psa służbowego można wycofać z użycia po ukończeniu 9. roku życia.
 

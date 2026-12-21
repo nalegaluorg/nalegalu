@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 15 kwietnia 2011 r. o systemie informacji oświatowej*
 
 Łącznie: **4** orzeczeń
-(pominięto 4 orzeczeń sądów rejonowych)
+(pominięto 5 orzeczeń sądów rejonowych)
 
 ## art. 1 (1)
 

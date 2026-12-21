@@ -90,8 +90,8 @@ poz. 1822, ze zm.; dalej: kodeks postępowania cywilnego albo k.p.c.), a podstaw
 a) art. 1 k.p.c.
 „Kodeks postępowania cywilnego normuje postępowanie sądowe w sprawach ze stosunków z zakresu prawa cywilnego, rodzinnego i opiekuńczego oraz prawa pracy, jak również w sprawach z zakresu ubezpieczeń społecznych oraz w innych sprawach, do których przepisy tego Kodeksu stosuje się z mocy ustaw szczególnych (sprawy cywilne)”.
 b) art. 68 § 1 w związku z art. 67 k.p.c.
-„Art. 67. § 1. Osoby prawne oraz jednostki organizacyjne, o których mowa w art. 64 § 1 1 , dokonują czynności procesowych przez swoje organy albo przez osoby uprawnione do działania w ich imieniu.
-§ 1 1 . W zakresie określonym odrębną ustawą za inne niż Skarb Państwa państwowe osoby prawne, osoby z udziałem Skarbu Państwa i osoby prawne z udziałem państwowych osób prawnych czynności procesowe może podejmować Prokuratoria Generalna Rzeczypospolitej Polskiej.
+„Art. 67. § 1. Osoby prawne oraz jednostki organizacyjne, o których mowa w art. 64 § 1 , dokonują czynności procesowych przez swoje organy albo przez osoby uprawnione do działania w ich imieniu.
+§ 1 . W zakresie określonym odrębną ustawą za inne niż Skarb Państwa państwowe osoby prawne, osoby z udziałem Skarbu Państwa i osoby prawne z udziałem państwowych osób prawnych czynności procesowe może podejmować Prokuratoria Generalna Rzeczypospolitej Polskiej.
 § 2. Za Skarb Państwa podejmuje czynności procesowe organ państwowej jednostki organizacyjnej, z której działalnością wiąże się dochodzone roszczenie, lub organ jednostki nadrzędnej. W zakresie określonym odrębną ustawą za Skarb Państwa czynności procesowe podejmuje Prokuratoria Generalna Rzeczypospolitej Polskiej.
 § 3. (uchylony)”.
 „Art. 68. § 1. Przedstawiciel ustawowy, organy oraz osoby wymienione w art. 67 mają obowiązek wykazać swoje umocowanie dokumentem przy pierwszej czynności procesowej”.

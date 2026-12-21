@@ -22,27 +22,23 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-03-04 |
 | Data wydania | 2026-03-10 |
-| Ostatnia zmiana | 2026-03-11 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000300) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/300/text.pdf) |
 
 w sprawie ogłoszenia jednolitego tekstu rozporządzenia Prezesa Rady Ministrów w sprawie „Zasad techniki prawodawczej”
 1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Prezesa Rady Ministrów z dnia 20 czerwca 2002 r. w sprawie „Zasad techniki prawodawczej” (Dz. U. z 2016 r.
 poz. 283), z uwzględnieniem zmian wprowadzonych rozporządzeniem Prezesa Rady Ministrów z dnia 26 stycznia 2026 r.
 zmieniającym rozporządzenie w sprawie „Zasad techniki prawodawczej” (Dz. U. poz. 100).
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 i § 3 rozporządzenia Prezesa Rady Ministrów z dnia 26 stycznia 2026 r. zmieniającego rozporządzenie w sprawie „Zasad techniki prawodawczej” (Dz. U. poz. 100), które stanowią: „ § 2. Do projektów: 1) aktów normatywnych podlegających rozpatrzeniu przez Stały Komitet Rady Ministrów, których proces legislacyjny przed dniem wejścia w życie niniejszego rozporządzenia objął co najmniej wniesienie do rozpatrzenia przez Stały Komitet Rady Ministrów, 2) aktów prawnych innych niż wymienione w pkt 1, podlegających uzgodnieniom, które przed dniem wejścia w życie niniejszego rozporządzenia zostały skierowane do uzgodnień, 3) aktów prawnych innych niż wymienione w pkt 1 i 2, które przed dniem wejścia w życie niniejszego rozporządzenia zostały skierowane do podpisu – stosuje się przepisy dotychczasowe. § 3. Rozporządzenie wchodzi w życie z dniem 1 marca 2026 r.”. Prezes Rady Ministrów: D. Tusk
-ROZPORZĄDZENIE PREZESA RADY MINISTRÓW z dnia 20 czerwca 2002 r.
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 i § 3 rozporządzenia Prezesa Rady Ministrów z dnia 26 stycznia 2026 r. zmieniającego rozporządzenie w sprawie „Zasad techniki prawodawczej” (Dz. U. poz. 100), które stanowią: „§ 2. Do projektów:
+1) aktów normatywnych podlegających rozpatrzeniu przez Stały Komitet Rady Ministrów, których proces legislacyjny przed dniem wejścia w życie niniejszego rozporządzenia objął co najmniej wniesienie do rozpatrzenia przez Stały Komitet Rady Ministrów,
+2) aktów prawnych innych niż wymienione w pkt 1, podlegających uzgodnieniom, które przed dniem wejścia w życie niniejszego rozporządzenia zostały skierowane do uzgodnień,
+3) aktów prawnych innych niż wymienione w pkt 1 i 2, które przed dniem wejścia w życie niniejszego rozporządzenia zostały skierowane do podpisu – stosuje się przepisy dotychczasowe.
+§ 3. Rozporządzenie wchodzi w życie z dniem 1 marca 2026 r.”.
+Prezes Rady Ministrów: D. Tusk ROZPORZĄDZENIE PREZESA RADY MINISTRÓW z dnia 20 czerwca 2002 r.
 w sprawie „Zasad techniki prawodawczej” Na podstawie art. 14 ust. 4 pkt 1 ustawy z dnia 8 sierpnia 1996 r. o Radzie Ministrów (Dz. U. z 2025 r. poz. 780 oraz z 2026 r. poz. 160) zarządza się, co następuje:
-
-**§ 1.** Ustala się „Zasady techniki prawodawczej”, stanowiące załącznik do rozporządzenia.
-
-**§ 2.** Rozporządzenie wchodzi w życie z dniem 1 sierpnia 2002 r. ZASADY TECHNIKI PRAWODAWCZEJ
-
-### DZIAŁ I Projekt ustawy
-
-#### Rozdział 1 Przepisy ogólne
-
-## Załącznik
-
+§ 1. Ustala się „Zasady techniki prawodawczej”, stanowiące załącznik do rozporządzenia.
+§ 2. Rozporządzenie wchodzi w życie z dniem 1 sierpnia 2002 r.
+ZASADY TECHNIKI PRAWODAWCZEJ
 § 1. 1. Podjęcie decyzji o przygotowaniu projektu ustawy poprzedza się w szczególności:
 1) wyznaczeniem i opisaniem stanu stosunków społecznych w dziedzinie wymagającej interwencji organów władzy publicznej oraz wskazaniem pożądanych kierunków ich zmiany;
 2) analizą aktualnego stanu prawnego, z uwzględnieniem prawa Unii Europejskiej, umów międzynarodowych, którymi Rzeczpospolita Polska jest związana, w tym umów z zakresu ochrony praw człowieka, oraz prawodawstwa organizacji i organów międzynarodowych, których Rzeczpospolita Polska jest członkiem;
@@ -90,7 +86,6 @@ nie odsyła się do przepisów innych aktów normatywnych.
 1) przedstawienie możliwości podjęcia alternatywnych w stosunku do uchwalenia projektowanej ustawy środków umożliwiających osiągnięcie zamierzonego celu, ze wskazaniem, czy środki te zostały podjęte, a w przypadku ich podjęcia – przedstawienie osiągniętych wyników;
 2) szczegółowe wyjaśnienie potrzeby wejścia w życie projektowanej ustawy albo jej poszczególnych przepisów w terminie krótszym niż 14 dni od dnia ogłoszenia, jeżeli projekt ustawy przewiduje takie postanowienia.
 § 13. Jednocześnie z projektem ustawy przygotowuje się projekty rozporządzeń o znaczeniu podstawowym dla jej funkcjonowania.
-Rozdział 2 Budowa ustawy
 § 14. 1. Ustawa zawiera:
 1) tytuł;
 2) przepisy merytoryczne;
@@ -106,7 +101,6 @@ Rozdział 2 Budowa ustawy
 5) przepisy uchylające, przepisy o utracie mocy obowiązującej ustawy oraz przepisy o wejściu ustawy w życie (przepisy końcowe).
 § 15a. 1. Ustawa może zawierać załączniki. W załącznikach do ustawy zamieszcza się w szczególności tabele, wzory, mapy, ilustracje lub inne elementy nietekstowe, a także wykazy i opisy o charakterze specjalistycznym.
 2. Załączniki wprowadza się w przepisach części artykułowej ustawy. W przepisie, który wprowadza załącznik, określa się zakres treści załącznika.
-Rozdział 3 Tytuł ustawy
 § 16. W tytule ustawy w oddzielnych wierszach zamieszcza się:
 1) oznaczenie rodzaju aktu;
 2) datę ustawy;
@@ -121,7 +115,6 @@ Rozdział 3 Tytuł ustawy
 2. (uchylony).
 § 19b. W przypadku ustawy, w której zostały zamieszczone przepisy zmieniające lub przepisy uchylające inne ustawy, po określeniu przedmiotu ustawy zamieszcza się odnośnik do tytułu ustawy, w którym podaje się odrębnie tytuły ustaw zmienianych i tytuły ustaw uchylanych. Jeżeli zamieszcza się odnośnik, o którym mowa w § 19a, odnośnik podający tytuły zmienianych lub uchylanych ustaw oznacza się jako drugi.
 § 19c. W przypadku ustawy zawierającej przepisy techniczne, podlegającej notyfikacji w ramach krajowego systemu notyfikacji norm i aktów prawnych, po określeniu przedmiotu ustawy zamieszcza się odnośnik do tytułu ustawy informujący o dokonanej notyfikacji. Jeżeli zamieszcza się odnośnik, o którym mowa w § 19a lub § 19b, odnośnik informujący o dokonanej notyfikacji oznacza się jako pierwszy.
-Rozdział 4 Układ i postanowienia przepisów merytorycznych
 § 20. 1. W przepisach merytorycznych można wydzielić przepisy ogólne i przepisy szczegółowe.
 2. Wydzielone przepisy ogólne oznacza się nazwą „Przepisy ogólne”; można je systematyzować w grupy tematyczne i oznaczać nazwami charakteryzującymi treść każdej z grup.
 § 21. 1. W przepisach ogólnych zamieszcza się:
@@ -157,7 +150,6 @@ Rozdział 4 Układ i postanowienia przepisów merytorycznych
 1) nie jest objęte sankcją określoną w przepisach Kodeksu karnego, Kodeksu karnego skarbowego lub Kodeksu wykroczeń albo
 2) ma stanowić typ kwalifikowany albo uprzywilejowany czynu zabronionego, którego typ podstawowy jest określony w innej ustawie – a czyn wymagający zagrożenia karą jest związany tylko z treścią tej ustawy.
 § 29. (uchylony).
-Rozdział 4a Przepisy epizodyczne
 § 29a. W przepisach epizodycznych zamieszcza się regulacje, które wprowadzają odstępstwa od określonych przepisów, a których okres obowiązywania jest wyraźnie określony.
 § 29b. 1. W przepisach epizodycznych okres obowiązywania regulacji określa się w szczególności przez:
 1) wymienienie roku kalendarzowego albo lat kalendarzowych;
@@ -166,7 +158,6 @@ Rozdział 4a Przepisy epizodyczne
 2. W przepisach epizodycznych początku i końca obowiązywania regulacji nie uzależnia się od wystąpienia zdarzenia przyszłego, chyba że jest to konieczne ze względu na zakres regulacji ustawy albo jej poszczególnych przepisów, a termin wystąpienia zdarzenia przyszłego można ustalić w sposób niebudzący wątpliwości i zostanie on urzędowo podany do wiadomości publicznej.
 3. W przypadku, o którym mowa w ust. 2, ustawa powinna określać formę urzędowego podania do wiadomości publicznej terminu wystąpienia zdarzenia przyszłego oraz organ właściwy do dokonania tej czynności.
 § 29c. Regulacje określone w § 29a mogą być także zamieszczone w odrębnej ustawie (ustawie epizodycznej). W takim przypadku regulacje te zamieszcza się jako przepisy merytoryczne.
-Rozdział 5 Układ i postanowienia przepisów przejściowych i dostosowujących
 § 30. 1. W przepisach przejściowych reguluje się wpływ nowej albo znowelizowanej ustawy na stosunki powstałe pod działaniem ustawy albo ustaw dotychczasowych; w przepisach przejściowych reguluje się przede wszystkim, że do tych stosunków stosuje się przepisy dotychczasowe albo przepisy regulujące ten wpływ w sposób odmienny od przepisów dotychczasowych lub przepisów nowych.
 2. W przepisach przejściowych rozstrzyga się w szczególności:
 1) sposób zakończenia postępowań będących w toku (wszczętych w czasie obowiązywania dotychczasowych przepisów i niezakończonych ostatecznie do dnia ich uchylenia albo zmiany), skuteczność czynności dokonanych w postępowaniu oraz organy lub instytucje właściwe do zakończenia postępowania i terminy przekazania im spraw;
@@ -201,7 +192,6 @@ sprawy te reguluje się tylko w przypadku, gdy nie chce się zachować powstały
 3. W przepisach dostosowujących można wyznaczyć adresatom termin na dostosowanie się do nowej albo znowelizowanej ustawy.
 § 36. Rozwiązania przewidziane w przepisach przejściowych i dostosowujących powinny być ukształtowane w sposób nieuciążliwy dla ich adresatów i pozostawiać im możliwość przystosowania się do przepisów nowej albo znowelizowanej ustawy.
 § 37. W przepisach przejściowych i dostosowujących nie zamieszcza się przepisów regulujących sprawy inne, niż określone w niniejszym rozdziale.
-Rozdział 6 Układ i postanowienia przepisów końcowych
 § 38. 1. Przepisy końcowe zamieszcza się w następującej kolejności:
 1) przepisy uchylające;
 2) w razie potrzeby – przepisy o utracie mocy obowiązującej ustawy;
@@ -252,7 +242,6 @@ w szczególności tracą moc …”.
 2. W przypadku, o którym mowa w ust. 1, ustawa powinna określać formę urzędowego podania do wiadomości publicznej terminu wystąpienia zdarzenia przyszłego oraz organ właściwy do dokonania tej czynności.
 3. Przepisowi, o którym mowa w ust. 1, można nadać brzmienie: „Ustawa obowiązuje do dnia …” albo „Przepisy art. … tracą moc …”.
 § 53. Jeżeli przepisy epizodyczne, przejściowe, dostosowujące i końcowe ustawy, w której artykuły pogrupowano w jednostki systematyzacyjne, nie są liczne, można je zamieścić w jednej jednostce systematyzacyjnej pod wspólnym tytułem, wymieniając rodzaje zamieszczonych w niej przepisów.
-Rozdział 7 Oznaczanie przepisów ustawy i ich systematyzacja
 § 54. Podstawową jednostką redakcyjną ustawy jest artykuł.
 § 55. 1. Każdą samodzielną myśl ujmuje się w odrębny artykuł.
 2. Artykuł powinien być w miarę możliwości jednozdaniowy.
@@ -283,7 +272,6 @@ Rozdział 7 Oznaczanie przepisów ustawy i ich systematyzacja
 1) jej oznaczenia, które stanowi wyraz „część”, „księga”, „tytuł”, „dział”, „rozdział”, „oddział” z odpowiednią liczbą porządkową;
 2) jej tytułu, który stanowi zwięzłe określenie treści lub zakresu regulowanych spraw, rozpoczęte wielką literą, zapisane od nowego wiersza.
 § 62a. W załączniku do ustawy w miarę możliwości wyodrębnia się jednostki systematyzacyjne lub inne niż artykuł jednostki redakcyjne lub wprowadza się inne oznaczenia umożliwiające wyodrębnienie poszczególnych części zamieszczonej w nim treści. Każdą część treści załącznika obejmuje się przyjętym systemem podziału jego treści.
-Rozdział 8 Przepisy upoważniające
 § 63. W przepisach upoważniających do wydania rozporządzenia wskazuje się:
 1) organ właściwy do wydania rozporządzenia;
 2) rodzaj aktu;
@@ -328,7 +316,6 @@ Rozdział 8 Przepisy upoważniające
 3) jeżeli współuczestniczenie ma polegać jedynie na samym wyrażeniu opinii o projekcie aktu normatywnego, a następstwem niezasięgnięcia opinii ma być to, że akt nie dochodzi do skutku: „Minister (inny podmiot) … , po zasięgnięciu opinii (nazwa podmiotu) … , określi (może określić) …”;
 4) jeżeli współuczestniczenie ma polegać na zainicjowaniu aktu normatywnego przez inny podmiot, a następstwem braku inicjatywy jest niemożność wydania aktu przez podmiot upoważniony do jego wydania: „Minister (inny podmiot) … , na wniosek ministra (innego podmiotu) … , określi (może określić) …”.
 2. W przepisie upoważniającym do wydania rozporządzenia rozwiązania, o których mowa w ust. 1 pkt 1, 2 i 4, stosuje się wówczas, gdy współuczestniczącym w wydaniu rozporządzenia jest wyłącznie organ uprawniony do wydawania rozporządzeń.
-Rozdział 9 Przepisy karne oraz przepisy o administracyjnych karach pieniężnych
 § 75. 1. W przepisie karnym znamiona czynu zabronionego określa się w sposób wyczerpujący, bez odsyłania do nakazów lub zakazów zawartych w pozostałych przepisach tej samej ustawy, w przepisach innych ustaw, w tym ustaw określanych jako „kodeks”, w postanowieniach umów międzynarodowych ratyfikowanych za uprzednią zgodą wyrażoną w ustawie lub w dających się bezpośrednio stosować postanowieniach aktów normatywnych ustanowionych przez organizacje międzynarodowe lub organy międzynarodowe.
 2. Odesłanie, o którym mowa w ust. 1, stosuje się tylko w przypadku, gdy bezprawność czynu polega na naruszeniu nakazów lub zakazów wyraźnie sformułowanych w innych przepisach tej samej ustawy lub w postanowieniach umów lub aktów, o których mowa w ust. 1. W takim przypadku w przepisie karnym, stosując odesłanie, używa się zwrotu: „Kto wbrew przepisom art. … (postanowieniom art. … )”.
 3. Odesłanie, o którym mowa w ust. 1, stosuje się także w przypadku, gdy przepis karny przewiduje inną niż sprawstwo formę popełnienia czynu zabronionego albo przewiduje okoliczności wyłączające, łagodzące lub zaostrzające odpowiedzialność karną, co wyraża się zwrotem: „Kto czyni przygotowania do przestępstwa określonego w art. …” albo „Nie popełnia przestępstwa określonego w art. … , kto …” albo „Nie podlega karze za przestępstwo określone w art. … , kto …”.
@@ -356,7 +343,6 @@ w przypadku obowiązku naprawienia szkody określa się nadto sposób jej napraw
 3. Przepis o administracyjnej karze pieniężnej formułuje się w sposób pozwalający na jednoznaczne ustalenie wysokości kary albo określenie granic, w których ustala się jej wysokość.
 4. W przepisie określającym okoliczności wyłączające nałożenie administracyjnej kary pieniężnej używa się w szczególności zwrotów: „administracyjnej kary pieniężnej nie nakłada się” albo „nie podlega administracyjnej karze pieniężnej”.
 5. Do przepisów o administracyjnych karach pieniężnych stosuje się odpowiednio § 76, § 78, § 79 ust. 4 i § 80.
-DZIAŁ II Zmiana (nowelizacja) ustawy
 § 82. Zmiana (nowelizacja) ustawy polega na uchyleniu niektórych jej przepisów, zastąpieniu niektórych jej przepisów przepisami o innej treści lub brzmieniu lub na dodaniu do niej nowych przepisów.
 § 83. Przepisy ustawy zmienia się:
 1) odrębną ustawą zmieniającą;
@@ -406,7 +392,6 @@ DZIAŁ II Zmiana (nowelizacja) ustawy
 4. W przypadku, o którym mowa w ust. 2, po określeniu przedmiotu ustawy, zamieszcza się odnośnik do tytułu ustawy, w którym podaje się tytuły wszystkich zmienianych ustaw niewymienionych w tytule ustawy oraz odrębnie – tytuły uchylanych ustaw. Jeżeli zamieszcza się odnośnik, o którym mowa w § 19a, odnośnik podający tytuły zmienianych lub uchylanych ustaw oznacza się jako drugi, a jeżeli zamieszcza się również odnośnik, o którym mowa w § 19c – jako trzeci.
 § 97. 1. Jeżeli ustawa, w której artykuły pogrupowano w jednostki systematyzacyjne, zawiera liczne przepisy zmieniające, wydziela się je we wspólną jednostkę systematyzacyjną zatytułowaną „Zmiany w przepisach” i zamieszcza bezpośrednio przed przepisami epizodycznymi, przejściowymi, dostosowującymi i końcowymi.
 2. Jeżeli ustawa, w której artykuły pogrupowano w jednostki systematyzacyjne, zawiera nieliczne przepisy zmieniające, przepis zmieniający albo przepisy zmieniające zamieszcza się bezpośrednio przed przepisami epizodycznymi, przejściowymi, dostosowującymi i końcowymi w jednej jednostce systematyzacyjnej, wymieniając w tytule tej jednostki rodzaje zamieszczonych w niej przepisów.
-DZIAŁ III Tekst jednolity
 § 98. 1. Jeżeli ustawa ma wyznaczyć termin ogłoszenia tekstu jednolitego, przepis wyznaczający ten termin zamieszcza się:
 1) w ustawie zmieniającej;
 2) w ustawie wprowadzającej, jeżeli ogłoszenie tekstu jednolitego ma dotyczyć ustawy zmienianej ustawą wprowadzającą.
@@ -500,7 +485,6 @@ wszedł w życie z dniem … .”;
 3) omawiające zmiany w systemie prawa, o których mowa w § 108, o ile przepis zawierający taki odnośnik nie został znowelizowany;
 4) zamieszczone przy przepisie o wejściu w życie ustawy.
 § 110. Zasady wyrażone w niniejszym dziale stosuje się odpowiednio do tekstów jednolitych aktów normatywnych innych niż ustawa, o ile przepisy niniejszego działu nie stanowią inaczej.
-DZIAŁ IV Sprostowanie błędu
 § 111. (uchylony).
 § 112. 1. Obwieszczenie o sprostowaniu błędu zawiera:
 1) tytuł obwieszczenia, a w nim nazwę organu prostującego błąd oraz datę wydania obwieszczenia i jego przedmiot;
@@ -515,7 +499,6 @@ DZIAŁ IV Sprostowanie błędu
 4. Jednym obwieszczeniem o sprostowaniu błędów można sprostować więcej niż jeden błąd w tym samym akcie normatywnym, a także błędy w różnych aktach normatywnych.
 § 113. Rozwiązania, o których mowa w § 112, stosuje się odpowiednio do sprostowania błędu w tekście jednolitym aktu normatywnego.
 § 114. Jeżeli po dniu ogłoszenia aktu normatywnego, w którym prostuje się błąd, został ogłoszony tekst jednolity tego aktu, zawierający ten sam błąd, sprostowanie musi odrębnie obejmować również ogłoszony tekst jednolity.
-DZIAŁ V Projekt aktu wykonawczego (rozporządzenia)
 § 115. W rozporządzeniu zamieszcza się tylko przepisy regulujące sprawy przekazane do unormowania w przepisie upoważniającym (upoważnieniu ustawowym).
 § 116. (uchylony).
 § 117. W rozporządzeniu nie zamieszcza się przepisów karnych i przepisów o administracyjnych karach pieniężnych, a także przepisów odsyłających do przepisów karnych i przepisów o administracyjnych karach pieniężnych.
@@ -562,7 +545,6 @@ DZIAŁ V Projekt aktu wykonawczego (rozporządzenia)
 § 131. 1. Do projektu rozporządzenia dołącza się uzasadnienie.
 2. (uchylony).
 § 132. Do projektów rozporządzeń stosuje się odpowiednio zasady wyrażone w dziale I w rozdziałach 1–7 i w dziale II, o ile zasady zawarte w niniejszym dziale nie stanowią inaczej.
-DZIAŁ VI Projekty aktów normatywnych o charakterze wewnętrznym (uchwał i zarządzeń)
 § 133. Uchwały Rady Ministrów są wydawane na podstawie Konstytucji Rzeczypospolitej Polskiej lub ustawy, a uchwały innych podmiotów oraz zarządzenia – na podstawie ustawy.
 § 134. Podstawą wydania uchwały i zarządzenia jest przepis prawny, który:
 1) upoważnia dany podmiot do uregulowania określonego zakresu spraw;
@@ -582,10 +564,8 @@ DZIAŁ VI Projekty aktów normatywnych o charakterze wewnętrznym (uchwał i zar
 § 139. Tekst uchwały i zarządzenia rozpoczyna się od wskazania przepisu prawnego, na podstawie którego uchwała albo zarządzenie są wydawane.
 § 140. Akty normatywne o charakterze wewnętrznym określa się wyłącznie nazwą „uchwała” albo „zarządzenie”.
 § 141. Do projektów uchwał i zarządzeń stosuje się odpowiednio zasady wyrażone w dziale V, z wyjątkiem § 132, w dziale I w rozdziałach 1–7 i w dziale II, o ile zasady zawarte w niniejszym dziale nie stanowią inaczej.
-DZIAŁ VII Projekty aktów prawa miejscowego
 § 142. (uchylony).
 § 143. Do projektów aktów prawa miejscowego stosuje się odpowiednio zasady wyrażone w dziale VI, z wyjątkiem § 141, w dziale V, z wyjątkiem § 132, w dziale I w rozdziałach 1–7 i w dziale II, a do przepisów porządkowych – również w dziale I w rozdziale 9, chyba że odrębne przepisy stanowią inaczej.
-DZIAŁ VIII Typowe środki techniki prawodawczej
 § 144. 1. Jeżeli norma ma być adresowana do każdej osoby fizycznej, adresata tej normy wskazuje się wyrazem „kto”.
 2. Jeżeli zakres adresatów normy ma być węższy niż wskazany w ust. 1, wyznacza się go przez użycie odpowiedniego określenia rodzajowego.
 2a. W przypadku, o którym mowa w ust. 2, określenia rodzajowego używa się w liczbie pojedynczej, chyba że użycie tego określenia w liczbie mnogiej jest konieczne do dokładnego wyrażenia intencji prawodawcy.
@@ -675,4 +655,40 @@ w oznaczeniu dziennika urzędowego podaje się także oznaczenie strony dziennik
 10) wojewódzki dziennik urzędowy – skrótem „Dz. Urz. Woj. … (urzędowa nazwa województwa w pełnym brzmieniu lub według reguły, o której mowa w pkt 5) …”.
 § 163. 1. Odnośnik oznacza się cyframi arabskimi z nawiasem z prawej strony i umieszcza się z prawej strony, powyżej wyrażenia, do którego się odnosi. W przypadku gdy zachodzi konieczność umieszczenia po danym wyrażeniu dwóch albo więcej odnośników, oddziela się je przecinkami.
 2. W razie potrzeby odnośnik do tytułu albo przepisu można znowelizować, stosując odpowiednio zasady wyrażone w dziale II.
+
+### DZIAŁ I Projekt ustawy
+
+#### Rozdział 1 Przepisy ogólne
+
+#### Rozdział 2 Budowa ustawy
+
+#### Rozdział 3 Tytuł ustawy
+
+#### Rozdział 4 Układ i postanowienia przepisów merytorycznych
+
+#### Rozdział 4a Przepisy epizodyczne
+
+#### Rozdział 5 Układ i postanowienia przepisów przejściowych i dostosowujących
+
+#### Rozdział 6 Układ i postanowienia przepisów końcowych
+
+#### Rozdział 7 Oznaczanie przepisów ustawy i ich systematyzacja
+
+#### Rozdział 8 Przepisy upoważniające
+
+#### Rozdział 9 Przepisy karne oraz przepisy o administracyjnych karach pieniężnych
+
+### DZIAŁ II Zmiana (nowelizacja) ustawy
+
+### DZIAŁ III Tekst jednolity
+
+### DZIAŁ IV Sprostowanie błędu
+
+### DZIAŁ V Projekt aktu wykonawczego (rozporządzenia)
+
+### DZIAŁ VI Projekty aktów normatywnych o charakterze wewnętrznym (uchwał i zarządzeń)
+
+### DZIAŁ VII Projekty aktów prawa miejscowego
+
+### DZIAŁ VIII Typowe środki techniki prawodawczej
 

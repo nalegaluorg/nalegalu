@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2002-10-30 |
 | Data wydania | 2002-11-30 |
-| Ostatnia zmiana | 2025-12-16 |
+| Ostatnia zmiana | 2026-10-19 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20022001682) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2002/1682/text.pdf) |
 
 **Art. 1.**

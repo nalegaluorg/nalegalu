@@ -22,7 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2019-05-17 |
 | Data wydania | 2021-10-21 |
-| Ostatnia zmiana | 2024-03-14 |
+| Ostatnia zmiana | 2026-09-03 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20210001905) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2021/1905/text.pdf) |
 
 oraz uzupełnionej Protokołem przyjętym w Londynie dnia 26 września 1997 r., przyjęte w Londynie dnia 17 maja 2019 r.

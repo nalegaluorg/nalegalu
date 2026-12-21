@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 4 lutego 2011 r. o opiece nad dziećmi w wieku do lat 3*
 
-Łącznie: **76** orzeczeń
+Łącznie: **79** orzeczeń
 (pominięto 59 orzeczeń sądów rejonowych)
 
 ## art. 2 (2)
@@ -14,12 +14,17 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 2011 r. o opiece nad dziećmi w
 
 - 2016-05-20 | SO | [IV Ca 1613/15](https://www.saos.org.pl/judgments/228591) | Wyrok
 
-## art. 50 (19)
+## art. 32 (1)
+
+- 2026-06-25 | SO | [VI U 347/25](https://www.saos.org.pl/judgments/552274) | Wyrok
+
+## art. 50 (20)
 
 - 2015-03-25 | SN | [III UK 156/14](https://www.saos.org.pl/judgments/168704) | Wyrok ★
 - 2025-10-16 | SO | [III AUa 586/25](https://www.saos.org.pl/judgments/543716) | Wyrok
 - 2016-04-21 | SO | [III AUa 1454/15](https://www.saos.org.pl/judgments/228823) | Wyrok
 - 2014-04-23 | SO | [III AUa 1407/13](https://www.saos.org.pl/judgments/47679) | Wyrok
+- 2026-06-25 | SO | [VI U 347/25](https://www.saos.org.pl/judgments/552274) | Wyrok
 - 2022-05-30 | SO | [VI U 292/21](https://www.saos.org.pl/judgments/511569) | Wyrok
 - 2022-05-20 | SO | [VI U 112/17](https://www.saos.org.pl/judgments/473430) | Wyrok
 - 2021-11-24 | SO | [VI U 282/19](https://www.saos.org.pl/judgments/459361) | Wyrok
@@ -55,8 +60,9 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 2011 r. o opiece nad dziećmi w
 
 - 2015-06-15 | SO | [I ACa 1802/14](https://www.saos.org.pl/judgments/173380) | Wyrok
 
-## art. 64 (1)
+## art. 64 (2)
 
+- 2025-10-16 | SO | [III AUa 384/24](https://www.saos.org.pl/judgments/551492) | Wyrok
 - 2024-07-18 | SO | [III AUa 922/23](https://www.saos.org.pl/judgments/505211) | Wyrok
 
 ## art. 66 (1)
@@ -67,7 +73,7 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 2011 r. o opiece nad dziećmi w
 
 - 2015-03-25 | SN | [III UK 156/14](https://www.saos.org.pl/judgments/168704) | Wyrok ★
 
-## (ogólnie) (50)
+## (ogólnie) (51)
 
 - 2025-09-23 | SO | [III AUa 1032/23](https://www.saos.org.pl/judgments/535936) | Wyrok
 - 2024-11-28 | SO | [I ACa 1674/23](https://www.saos.org.pl/judgments/531482) | Wyrok
@@ -82,6 +88,7 @@ Orzeczenia powołujące: *Ustawa z dnia 4 lutego 2011 r. o opiece nad dziećmi w
 - 2016-03-17 | SO | [VII U 2211/14](https://www.saos.org.pl/judgments/217626) | Wyrok
 - 2015-09-23 | SO | [IV U 851/15](https://www.saos.org.pl/judgments/304034) | Wyrok
 - 2015-02-09 | SO | [VI P 624/13](https://www.saos.org.pl/judgments/135332) | Wyrok
+- 2026-08-18 | SO | [VIII U 1283/25](https://www.saos.org.pl/judgments/550479) | Uzasadnienie
 - 2025-09-05 | SO | [VIII U 1257/25](https://www.saos.org.pl/judgments/535193) | Uzasadnienie
 - 2025-05-26 | SO | [VIII U 2264/24](https://www.saos.org.pl/judgments/534323) | Uzasadnienie
 - 2024-12-19 | SO | [VIII U 1110/24](https://www.saos.org.pl/judgments/526884) | Uzasadnienie

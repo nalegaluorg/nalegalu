@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-12-18 |
 | Data wydania | 2026-01-13 |
-| Ostatnia zmiana | 2026-01-19 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000032) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/32/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 27 października 2022 r. o środkach nadzwyczajnych mających na celu ograniczenie wysokości cen energii elektrycznej oraz wsparciu niektórych odbiorców w latach 2023–2025 (Dz. U. z 2024 r. poz. 1622 i 1831 oraz z 2025 r. poz. 290 i 1302) wprowadza się następujące zmiany:

@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 16 września 2011 r. o zmianie ustawy o gospodarowaniu nieruchomościami rolnymi Skarbu Państwa oraz o zmianie niektórych innych ustaw*
 
 Łącznie: **27** orzeczeń
-(pominięto 39 orzeczeń sądów rejonowych)
+(pominięto 40 orzeczeń sądów rejonowych)
 
 ## art. 1 (1)
 

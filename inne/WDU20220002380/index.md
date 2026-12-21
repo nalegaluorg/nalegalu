@@ -20,9 +20,9 @@ source: pdf
 | Typ aktu | Obwieszczenie |
 | Status | obowiązujący |
 | W mocy | tak |
-| Data ogłoszenia | 2022-11-19 |
+| Data ogłoszenia | 2022-10-19 |
 | Data wydania | 2022-11-21 |
-| Ostatnia zmiana | 2024-03-14 |
+| Ostatnia zmiana | 2026-10-30 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20220002380) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2022/2380/text.pdf) |
 
 ## Załącznik nr 1 — GATUNKI ZWIERZĄT OBJĘTYCH OCHRONĄ ŚCISŁĄ, Z WYSZCZEGÓLNIENIEM GATUNKÓW WYMAGAJĄCYCH OCHRONY CZYNNEJ Lp. Nazwa polska* Nazwa naukowa* Ochrona czynna SSAKI MAMMALIA PARZYSTOKOPYTNE ARTIODACTYLA

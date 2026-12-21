@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2015-08-05 |
 | Data wydania | 2015-08-28 |
-| Ostatnia zmiana | 2026-01-27 |
+| Ostatnia zmiana | 2026-09-29 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20150001255) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2015/1255/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -585,9 +585,5 @@ source: pdf
 
 **Art. 28a.** (uchylony)
 
-**Art. 29.** Ustawa wchodzi w życie z dniem 1 stycznia 2016 r., z wyjątkiem art. 6, art. 8–11, art. 17, art. 18 i art. 20–28, które wchodzą w życie z dniem 31 sierpnia 2015 r.
-
-## Załączniki do ustawy z dnia 5 sierpnia 2015 r.
-
-(Dz. U. z 2026 r. poz. 44) Załącznik nr 1 Załącznik nr 2 Załącznik nr 3 (uchylony) Załącznik nr 4 (uchylony)
+**Art. 29.** Ustawa wchodzi w życie z dniem 1 stycznia 2016 r., z wyjątkiem art. 6, art. 8–11, art. 17, art. 18 i art. 20–28, które wchodzą w życie z dniem 31 sierpnia 2015 r. Załączniki do ustawy z dnia 5 sierpnia 2015 r. (Dz. U. z 2026 r. poz. 44) Załącznik nr 1 Załącznik nr 2 Załącznik nr 3 (uchylony) Załącznik nr 4 (uchylony)
 

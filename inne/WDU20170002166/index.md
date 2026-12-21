@@ -22,7 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2017-10-26 |
 | Data wydania | 2017-11-24 |
-| Ostatnia zmiana | 2024-03-14 |
+| Ostatnia zmiana | 2026-08-31 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20170002166) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2017/2166/text.pdf) |
 
 ## Załącznik nr 1 — WYMAGANIA CO DO WYPOSAŻENIA ORAZ ZAKRESU ŚWIADCZONYCH USŁUG, w TYM USŁUG GASTRONOMICZNYCH, DLA HOTELI i MOTELI Kategorie Lp. Wymagania ***** **** *** ** * H M H M H M H M H M 1 2 3 4 5 6 7 8 9 10 11 12 1 Obiekt stanowi odrębny budynek lub o o o o o o o o o o wydzieloną część budynku stanowiącą funkcjonalnie całość, lub zespół budynków wraz z infrastrukturą towarzyszącą I. Zewnętrzne elementy zagospodarowania i urządzenia 2 Bezpośrednie wejście do hallu o o o o o o o o o o recepcyjnego, chronione przed nadmiernym napływem powietrza z zewnątrz 3 Górna osłona nad głównym wejściem, o o o o o o usytuowanie wejścia we wnęce lub zapewnienie drzwi automatycznie otwieranych lub obrotowych 4 Górna osłona nad podjazdem do obiektu o o o o 5 Oddzielne wejście i wydzielona droga o o bagażu gości 6 Wydzielona droga dostaw o o o o o o Nie dotyczy hoteli *** w zwartej zabudowie miejskiej 1 2 3 4 5 6 7 8 9 10 11 12 7 Zagospodarowanie otoczenia obiektu o o o o o o o o o o obejmujące utwardzoną nawierzchnię dojazdów i dojść, należyte utrzymanie zieleni ozdobnej i izolacyjnej, oświetlenie terenu i oddzielenie części gospodarczej od części dostępnej dla gości 8 1) Zapewnienie miejsca postojowego na o o o o o o o o o o czas przyjazdu i odjazdu gości

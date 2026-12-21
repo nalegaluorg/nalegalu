@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2005-07-07 |
 | Data wydania | 2005-08-09 |
-| Ostatnia zmiana | 2025-11-25 |
+| Ostatnia zmiana | 2026-11-27 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20051501249) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2005/1249/text.pdf) |
 
 **Art. 1.**
@@ -46,7 +46,7 @@ source: pdf
 
 1. Ze środków budżetu państwa są udzielane dopłaty do składek z tytułu zawarcia umów ubezpieczenia:
 
-- **1)** upraw zbóż, w tym gryki i kukurydzy, upraw rzepaku, rzepiku, słonecznika, facelii, gorczycy, lnu, konopi włóknistych, chmielu, tytoniu, warzyw gruntowych, drzew i krzewów owocowych, truskawek, ziemniaków, buraków cukrowych, bobowatych grubonasiennych (roślin strączkowych), w tym soi, upraw bobowatych drobnonasiennych lub roślin zielarskich, od zasiewu lub wysadzenia do ich zbioru, od ryzyka wystąpienia szkód spowodowanych przez huragan, powódź, deszcz nawalny, grad, piorun, obsunięcie się ziemi, lawinę, suszę, ujemne skutki przezimowania oraz przymrozki wiosenne lub
+- **1)** upraw zbóż, w tym gryki i kukurydzy, upraw rzepaku, rzepiku, słonecznika, facelii, gorczycy, lnu, konopi włóknistych, chmielu, tytoniu, warzyw gruntowych, drzew i krzewów owocowych, truskawek, ziemniaków, buraków cukrowych, bobowatych grubonasiennych (roślin strączkowych), w tym soi, upraw bobowatych drobnonasiennych, wierzby do wyplatania, traw nasiennych lub roślin zielarskich, od zasiewu lub wysadzenia do ich zbioru, od ryzyka wystąpienia szkód spowodowanych przez huragan, powódź, deszcz nawalny, grad, piorun, obsunięcie się ziemi, lawinę, ujemne skutki przezimowania oraz przymrozki wiosenne, przy czym upraw zbóż, w tym gryki i kukurydzy, upraw rzepaku, rzepiku, chmielu, tytoniu, warzyw gruntowych, drzew i krzewów owocowych, truskawek, ziemniaków, buraków cukrowych lub bobowatych grubonasiennych (roślin strączkowych), w tym soi, od zasiewu lub wysadzenia do ich zbioru – także od ryzyka wystąpienia szkód spowodowanych przez suszę, lub
 - **2)** bydła, koni, owiec, kóz, drobiu lub świń od ryzyka wystąpienia szkód spowodowanych przez huragan, powódź, deszcz nawalny, grad, piorun, obsunięcie się ziemi, lawinę oraz w wyniku uboju z konieczności – zwanych dalej „umowami ubezpieczenia”.
 
 1a. (uchylony)
@@ -84,8 +84,8 @@ source: pdf
 - **6)** drzew i krzewów owocowych oraz truskawek – owoce lub całe nasadzenia;
 - **7)** chmielu – szyszki;
 - **8)** tytoniu – liście;
-- **9)** bobowatych grubonasiennych (roślin strączkowych), w tym soi, oraz bobowatych drobnonasiennych – nasiona;
-- **10)** roślin zielarskich – części użytkowane gospodarczo.
+- **9)** bobowatych grubonasiennych (roślin strączkowych), w tym soi, bobowatych drobnonasiennych oraz traw nasiennych – nasiona;
+- **10)** roślin zielarskich, wierzby do wyplatania, lnu oraz konopi włóknistych – części użytkowane gospodarczo.
 
 4. Minister właściwy do spraw rolnictwa określi, w drodze rozporządzenia, wartości klimatycznego bilansu wodnego dla poszczególnych gatunków roślin uprawnych i gleb, z podziałem na województwa, mając na uwadze warunki agrometeorologiczne i glebowe w poszczególnych województwach.
 
@@ -97,6 +97,8 @@ source: pdf
 
 2. Zakłady ubezpieczeń zawierają umowy ubezpieczenia z producentami rolnymi do wyczerpania w danym roku limitu dopłat, których wysokość dla danego zakładu ubezpieczeń określa się w umowach w sprawie dopłat, o których mowa w art. 9 ust. 1.
 
+2a. Umowy ubezpieczenia są zawierane z producentami rolnymi, którzy nie są przedsiębiorstwem znajdującym się w trudnej sytuacji w rozumieniu art. 2 pkt 18 rozporządzenia Komisji (UE) nr 651/2014 z dnia 17 czerwca 2014 r. uznającego niektóre rodzaje pomocy za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu (Dz. Urz. UE L 187 z 26.06.2014, str. 1, z późn. zm. ) oraz na których nie ciąży obowiązek zwrotu pomocy zgodnie z art. 25 ust. 1 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500).
+
 3. Umowy ubezpieczenia są zawierane na okres do 12 miesięcy.
 
 4. Jeżeli po zawarciu przez producenta rolnego umowy ubezpieczenia posiadanie gospodarstwa rolnego przeszło na innego producenta rolnego, prawa i obowiązki producenta wynikające z umowy ubezpieczenia przechodzą na tego producenta. Umowa ubezpieczenia ulega rozwiązaniu z upływem okresu, na który została zawarta, chyba że producent rolny obejmujący gospodarstwo rolne w posiadanie wypowie ją przed upływem 30 dni od dnia objęcia gospodarstwa rolnego w posiadanie. W przypadku wypowiedzenia umowy ubezpieczenia rozwiązuje się ona z upływem 30 dni następujących po dniu objęcia gospodarstwa rolnego w posiadanie.
@@ -105,45 +107,30 @@ source: pdf
 
 1. Dopłaty są wypłacane przez ministra właściwego do spraw rolnictwa.
 
-2. Dopłaty wynoszą, w przypadku ubezpieczenia upraw albo zwierząt od wszystkich rodzajów ryzyka, o których mowa odpowiednio w art. 3 ust. 1 pkt 1 albo 2:
+2. W przypadku ubezpieczenia upraw albo zwierząt od jednego rodzaju ryzyka albo łącznie od kilku rodzajów ryzyka, o których mowa odpowiednio w art. 3 ust. 1 pkt 1 albo 2, dopłaty wynoszą:
 
-- **1)** do 65 % składki z tytułu ubezpieczenia upraw zbóż, w tym gryki i kukurydzy, upraw rzepaku, rzepiku, słonecznika, facelii, gorczycy, lnu, konopi włóknistych, chmielu, tytoniu, warzyw gruntowych, ziemniaków, buraków cukrowych, bobowatych grubonasiennych (roślin strączkowych), w tym soi, upraw bobowatych drobnonasiennych lub roślin zielarskich, jeżeli określone przez zakłady ubezpieczeń stawki taryfowe ubezpieczenia od ubezpieczenia upraw od wszystkich rodzajów ryzyka, o których mowa w art. 3 ust. 1 pkt 1, nie przekraczają 9 % sumy ubezpieczenia, a w przypadku:
-    - **a)** upraw prowadzonych na użytkach rolnych klasy V – nie przekraczają 12 % sumy ubezpieczenia tych upraw,
-    - **b)** upraw prowadzonych na użytkach rolnych klasy VI – nie przekraczają 15 % sumy ubezpieczenia tych upraw;
+- **1)** do 65 % składki z tytułu ubezpieczenia:
+    - **a)** upraw zbóż, w tym gryki i kukurydzy, upraw rzepaku, rzepiku, słonecznika, facelii, gorczycy, lnu, konopi włóknistych, chmielu, ziemniaków, buraków cukrowych, bobowatych grubonasiennych (roślin strączkowych), w tym soi, upraw bobowatych drobnonasiennych, wierzby do wyplatania, traw nasiennych lub roślin zielarskich, jeżeli określone przez zakłady ubezpieczeń stawki taryfowe ubezpieczenia z tytułu ubezpieczenia upraw od jednego rodzaju ryzyka albo łącznie od kilku rodzajów ryzyka, o których mowa w art. 3 ust. 1 pkt 1, nie przekraczają 15 % sumy ubezpieczenia,
+    - **b)** upraw tytoniu, warzyw gruntowych, drzew i krzewów owocowych oraz truskawek, jeżeli określone przez zakłady ubezpieczeń stawki taryfowe ubezpieczenia z tytułu ubezpieczenia upraw od jednego rodzaju ryzyka albo łącznie od kilku rodzajów ryzyka, o których mowa w art. 3 ust. 1 pkt 1, nie przekraczają 25 % sumy ubezpieczenia;
 
-- **1a)** do 65 % składki z tytułu ubezpieczenia upraw drzew i krzewów owocowych oraz truskawek, jeżeli określone przez zakłady ubezpieczeń stawki taryfowe ubezpieczenia od ubezpieczenia upraw od wszystkich rodzajów ryzyka, o których mowa w art. 3 ust. 1 pkt 1, nie przekraczają 20 % sumy ubezpieczenia, a w przypadku:
-    - **a)** upraw prowadzonych na użytkach rolnych klasy V – nie przekraczają 22 % sumy ubezpieczenia tych upraw,
-    - **b)** upraw prowadzonych na użytkach rolnych klasy VI – nie przekraczają 25 % sumy ubezpieczenia tych upraw;
-
-- **2)** do 65 % składki z tytułu ubezpieczenia zwierząt, o których mowa w art. 3 ust. 1 pkt 2, jeżeli określone przez zakłady ubezpieczeń stawki taryfowe ubezpieczenia od ubezpieczenia zwierząt od wszystkich rodzajów ryzyka, o których mowa w tym przepisie, nie przekraczają 0,5 % sumy ubezpieczenia.
+- **2)** do 65 % składki z tytułu ubezpieczenia zwierząt, o których mowa w art. 3 ust. 1 pkt 2, jeżeli określone przez zakłady ubezpieczeń stawki taryfowe ubezpieczenia z tytułu ubezpieczenia zwierząt od jednego rodzaju ryzyka albo łącznie od kilku rodzajów ryzyka, o których mowa w tym przepisie, nie przekraczają 0,5 % sumy ubezpieczenia.
 
 3. Sumy ubezpieczenia, odrębnie dla każdej uprawy rolnej i każdego zwierzęcia gospodarskiego, ustala producent rolny z zakładem ubezpieczeń w umowie ubezpieczenia, z tym że nie mogą one przekroczyć maksymalnych sum ubezpieczenia określonych w przepisach wydanych na podstawie ust. 9.
 
-4. W przypadku ubezpieczenia upraw albo zwierząt od wszystkich rodzajów ryzyka, o których mowa odpowiednio w art. 3 ust. 1 pkt 1 albo 2, zakłady ubezpieczeń mogą określić stawki taryfowe ubezpieczenia wyższe niż określone w ust. 2.
+4. (uchylony)
 
-5. Jeżeli określone przez zakłady ubezpieczeń stawki taryfowe ubezpieczenia przekroczą:
+5. Jeżeli określone przez zakłady ubezpieczeń stawki taryfowe ubezpieczenia z tytułu ubezpieczenia upraw od jednego rodzaju ryzyka albo łącznie od kilku rodzajów ryzyka przekroczą stawki taryfowe ubezpieczenia określone w ust. 2 pkt 1, dopłaty przysługują w wysokości:
 
-- **1)** odpowiednio 9 %, 12 % i 15 % sumy ubezpieczenia upraw, o których mowa w art. 3 ust. 1 pkt 1, z wyłączeniem upraw drzew i krzewów owocowych oraz truskawek, od ubezpieczenia upraw od wszystkich rodzajów ryzyka, o których mowa w tym przepisie, dopłaty przysługują w wysokości stanowiącej iloraz:
-    - **a)** iloczynu wysokości dopłat określonej w przepisach wydanych na podstawie ust. 10 i odpowiednio liczby 9, 12 lub 15 oraz
-    - **b)** sumy ustalonych przez zakład ubezpieczeń stawek taryfowych ubezpieczenia od rodzajów ryzyka objętych ubezpieczeniem, o których mowa w art. 3 ust. 1 pkt 1, z wyłączeniem ryzyka suszy i ujemnych skutków przezimowania – nie większej jednak niż określona w ust. 2 pkt 1;
+- **1)** do 65 % składki – w przypadku gdy suma stawek taryfowych ubezpieczenia od rodzajów ryzyka objętych ubezpieczeniem, z wyłączeniem stawek taryfowych ubezpieczenia od ryzyka ujemnych skutków przezimowania i suszy, nie przekroczy odpowiednio 15 % i 25 % sumy ubezpieczenia;
+- **2)** do 65 % tej części składki, która została ustalona z uwzględnieniem stawek taryfowych ubezpieczenia nieprzekraczających odpowiednio 15 % i 25 % sumy ubezpieczenia – w przypadku gdy suma stawek taryfowych ubezpieczenia od rodzajów ryzyka objętych ubezpieczeniem, z wyłączeniem stawek taryfowych ubezpieczenia od ryzyka ujemnych skutków przezimowania i suszy, przekroczy odpowiednio 15 % i 25 % sumy ubezpieczenia.
 
-- **1a)** odpowiednio 20 %, 22 % i 25 % sumy ubezpieczenia upraw drzew i krzewów owocowych oraz truskawek, od ubezpieczenia tych upraw od wszystkich rodzajów ryzyka, o których mowa w art. 3 ust. 1 pkt 1, dopłaty przysługują w wysokości określonej w ust. 2 pkt 1a;
-- **2)** 0,5 % sumy ubezpieczenia zwierząt, o których mowa w art. 3 ust. 1 pkt 2, od ubezpieczenia zwierząt od wszystkich rodzajów ryzyka, o których mowa w tym przepisie, dopłaty nie przysługują.
+5a. Jeżeli określone przez zakłady ubezpieczeń stawki taryfowe ubezpieczenia z tytułu ubezpieczenia zwierząt od jednego rodzaju ryzyka albo łącznie od kilku rodzajów ryzyka przekroczą stawki taryfowe ubezpieczenia określone w ust. 2 pkt 2, dopłaty przysługują w wysokości do 65 % składki wynoszącej 0,5 % sumy ubezpieczenia.
 
-6. Producent rolny może zawrzeć umowę ubezpieczenia obejmującą jeden rodzaj ryzyka albo kilka wybranych rodzajów ryzyka z tych, o których mowa odpowiednio w art. 3 ust. 1 pkt 1 albo 2.
+6. (uchylony)
 
-7. W przypadku zawarcia umowy ubezpieczenia, o której mowa w ust. 6, dopłaty przysługują w wysokości do 65 % składki z tytułu ubezpieczenia upraw, o których mowa w art. 3 ust. 1 pkt 1, lub zwierząt, o których mowa w art. 3 ust. 1 pkt 2, jeżeli określone przez zakłady ubezpieczeń stawki taryfowe ubezpieczenia od jednego rodzaju ryzyka lub łącznie od kilku wybranych rodzajów ryzyka nie przekroczą stawek taryfowych ubezpieczenia określonych w ust. 2, z uwzględnieniem ust. 7a i 7b.
+7. (uchylony) 7a. (uchylony) 7b. (uchylony) 7c. W przypadku umów ubezpieczenia upraw drzew i krzewów owocowych oraz truskawek zawieranych za pośrednictwem dystrybutora ubezpieczeń w rozumieniu art. 3 ust. 1 pkt 8 ustawy z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (Dz. U. z 2026 r. poz. 12 i 644) innego niż zakład ubezpieczeń dopłaty przysługują w wysokości określonej w ust. 2 pkt 1 lit. b, jeżeli wynagrodzenie tego dystrybutora ubezpieczeń wynosi niewięcej niż 3 % składki z tytułu ubezpieczenia tych upraw, a jeżeli to wynagrodzenie wynosi więcej niż 3 % składki z tytułu ubezpieczenia tych upraw – wysokość dopłaty jest pomniejszana o różnicę między wysokością tego wynagrodzenia a równowartością 3 % tej składki.
 
-7a. Jeżeli określone przez zakłady ubezpieczeń stawki taryfowe ubezpieczenia z tytułu ubezpieczenia upraw, o których mowa w art. 3 ust. 1 pkt 1, z wyłączeniem upraw drzew i krzewów owocowych oraz truskawek, przekroczą stawki taryfowe ubezpieczenia określone w ust. 2 pkt 1, dopłaty przysługują w wysokości stanowiącej iloraz:
-
-- **1)** iloczynu wysokości dopłat określonej w przepisach wydanych na podstawie ust. 10 i odpowiednio liczby 9, 12 lub 15 oraz
-- **2)** sumy ustalonych przez zakład ubezpieczeń stawek taryfowych ubezpieczenia od rodzajów ryzyka objętych ubezpieczeniem, o których mowa w art. 3 ust. 1 pkt 1, z wyłączeniem ryzyka suszy i ujemnych skutków przezimowania – nie większej jednak niż określona w ust. 2 pkt 1.
-
-7b. Jeżeli określone przez zakłady ubezpieczeń stawki taryfowe ubezpieczenia upraw drzew i krzewów owocowych oraz truskawek przekroczą stawki taryfowe ubezpieczenia określone w ust. 2 pkt 1a, dopłaty przysługują w wysokości określonej w ust. 2 pkt 1a.
-
-7c. W przypadku umów ubezpieczenia upraw drzew i krzewów owocowych oraz truskawek zawieranych za pośrednictwem dystrybutora ubezpieczeń w rozumieniu art. 3 ust. 1 pkt 8 ustawy z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (Dz. U. z 2024 r. poz. 1214) innego niż zakład ubezpieczeń dopłaty przysługują w wysokości określonej w ust. 2 pkt 1a, jeżeli wynagrodzenie tego dystrybutora ubezpieczeń wynosi nie więcej niż 3 % składki z tytułu ubezpieczenia tych upraw, a jeżeli to wynagrodzenie wynosi więcej niż 3 % składki z tytułu ubezpieczenia tych upraw – wysokość dopłaty jest pomniejszana o różnicę między wysokością tego wynagrodzenia a równowartością 3 % tej składki.
-
-8. W przypadku gdy uprawa rolna, o której mowa w art. 3 ust. 1 pkt 1, jest prowadzona na działce ewidencyjnej, na której występują użytki rolne różnych klas, przy ustalaniu stawek taryfowych ubezpieczenia zakłady ubezpieczeń uwzględniają klasę tych użytków rolnych, których powierzchnia jest największa, zgodnie z oświadczeniem złożonym przez producenta rolnego w tym zakresie.
+8. (uchylony)
 
 9. Minister właściwy do spraw rolnictwa określa corocznie, w terminie do dnia 30 listopada, w drodze rozporządzenia, maksymalne sumy ubezpieczenia dla poszczególnych upraw rolnych i zwierząt gospodarskich na rok następny, mając na uwadze zapewnienie odpowiedniego poziomu ochrony ubezpieczeniowej producentów rolnych, a także uwzględniając możliwości budżetu państwa.
 
@@ -153,18 +140,9 @@ source: pdf
 
 1. Ubezpieczenie obejmuje szkody powstałe w następstwie zdarzeń wchodzących w zakres ochrony ubezpieczeniowej, zaistniałe w gospodarstwach rolnych na terytorium Rzeczypospolitej Polskiej, w miejscu wskazanym w umowie ubezpieczenia.
 
-2. W ubezpieczeniu upraw, o których mowa w art. 3 ust. 1 pkt 1, zakład ubezpieczeń odpowiada za szkody spowodowane przez:
+2. (uchylony)
 
-- **1)** huragan, powódź, deszcz nawalny, grad, piorun, obsunięcie się ziemi, lawinę, ujemne skutki przezimowania oraz przymrozki wiosenne, jeżeli szkody w plonie głównym wyniosą co najmniej 10 %;
-- **2)** suszę, jeżeli szkody w plonie głównym wyniosą co najmniej 25 %.
-
-3. Odszkodowanie za szkody, o których mowa w ust. 2:
-
-- **1)** pkt 1 – może być pomniejszone nie więcej niż o:
-    - **a)** 35 % sumy ubezpieczenia – w odniesieniu do upraw drzew i krzewów owocowych oraz truskawek,
-    - **b)** 10 % wartości tych szkód – w odniesieniu do upraw zbóż, w tym gryki i kukurydzy, upraw rzepaku, rzepiku, słonecznika, facelii, gorczycy, lnu, konopi włóknistych, chmielu, tytoniu, warzyw gruntowych, ziemniaków, buraków cukrowych, bobowatych grubonasiennych (roślin strączkowych), w tym soi, upraw bobowatych drobnonasiennych lub roślin zielarskich;
-
-- **2)** pkt 2 – może być pomniejszone o 20 %, 25 % albo 30 % sumy ubezpieczenia, w zależności od wysokości pomniejszenia wskazanej w umowie ubezpieczenia.
+3. Odszkodowanie za szkody jest pomniejszone niemniej niż o 10 % i niewięcej niż o 35 % sumy ubezpieczenia, w zależności od wysokości pomniejszenia wskazanej w umowie ubezpieczenia.
 
 **Art. 7.**
 
@@ -245,6 +223,8 @@ source: pdf
 
 5. Komisja sprawdza, czy oferta spełnia warunki, o których mowa w ust. 4, a w szczególności, czy opinia, o której mowa w ust. 4 pkt 3, potwierdza, że sytuacja finansowa zakładu ubezpieczeń gwarantuje wywiązanie się z oferty.
 
+5a. Zakłady ubezpieczeń, które zawarły z ministrem właściwym do spraw rolnictwa umowy w sprawie dopłat, przechowują umowy ubezpieczenia zawarte z producentami rolnymi oraz dokumenty związane z tymi umowami przez 10 lat od dnia zawarcia przez dany zakład ubezpieczeń ostatniej umowy ubezpieczenia z danym producentem rolnym.
+
 6. W umowach w sprawie dopłat określa się:
 
 - **1)** warunki ubezpieczenia upraw i zwierząt;
@@ -254,7 +234,10 @@ source: pdf
 - **5)** warunki likwidacji szkód, w tym zasady i tryb ustalania wysokości szkód;
 - **6)** sposób i terminy przekazywania i rozliczania środków na dopłaty;
 - **7)** sposób przeprowadzania kontroli w zakresie realizacji umów w sprawie dopłat i umów ubezpieczenia;
-- **8)** warunki zwrotu dopłat w przypadku ich wykorzystania niezgodnie z przeznaczeniem, pobrania nienależnie lub w nadmiernej wysokości.
+- **8)** warunki zwrotu dopłat w przypadku ich wykorzystania niezgodnie z przeznaczeniem, pobrania nienależnie lub w nadmiernej wysokości;
+- **9)** wymóg przechowywania przez zakład ubezpieczeń umów ubezpieczenia oraz dokumentów związanych z tymi umowami przez 10 lat od dnia zawarcia przez ten zakład ubezpieczeń ostatniej umowy ubezpieczenia z danym producentem rolnym.
+
+**Art. 9a.** Zakłady ubezpieczeń, które zawarły z ministrem właściwym do spraw rolnictwa umowy w sprawie dopłat, realizują obowiązki podmiotu udzielającego pomocy w rozumieniu art. 2 pkt 12 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej w zakresie sporządzania i przedstawiania sprawozdań zgodnie z art. 32a ust. 1–3 tej ustawy oraz przekazywania informacji na żądanie zgodnie z art. 33 ust. 1 tej ustawy.
 
 **Art. 10.**
 

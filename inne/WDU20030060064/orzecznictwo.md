@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 20 grudnia 2002 r. o zmianie ustawy o gospodarowaniu nieruchomościami rolnymi Skarbu Państwa*
 
 Łącznie: **8** orzeczeń
-(pominięto 2 orzeczeń sądów rejonowych)
+(pominięto 3 orzeczeń sądów rejonowych)
 
 ## art. 1 (3)
 

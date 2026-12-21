@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1991-01-12 |
 | Data wydania | 1991-01-30 |
-| Ostatnia zmiana | 2025-10-22 |
+| Ostatnia zmiana | 2026-12-15 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19910090031) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1991/31/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -65,7 +65,8 @@ source: pdf
 - **4)** działalność gospodarcza – działalność, o której mowa w ustawie z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236, 1222 i 1871 oraz z 2025 r. poz. 222, 621 i 622);
 - **5)** powierzchnia użytkowa budynku lub jego części – powierzchnię mierzoną po wewnętrznej długości ścian na wszystkich kondygnacjach, z wyjątkiem powierzchni klatek schodowych oraz szybów dźwigowych; za kondygnację uważa się również garaże podziemne, piwnice, sutereny i poddasza użytkowe;
 - **6)** działalność rolnicza – produkcję roślinną i zwierzęcą, w tym również produkcję materiału siewnego, szkółkarskiego, hodowlanego oraz reprodukcyjnego, produkcję warzywniczą, roślin ozdobnych, grzybów uprawnych, sadownictwo, hodowlę i produkcję materiału zarodowego zwierząt, ptactwa i owadów użytkowych, produkcję zwierzęcą typu przemysłowego fermowego oraz chów i hodowlę ryb;
-- **7)** działalność leśna – działalność właścicieli, posiadaczy lub zarządców lasów w zakresie urządzania, ochrony i zagospodarowania lasu, utrzymywania i powiększania zasobów i upraw leśnych, gospodarowania zwierzyną, pozyskiwania – z wyjątkiem skupu – drewna, żywicy, choinek, karpiny, kory, igliwia, zwierzyny oraz płodów runa leśnego, a także sprzedaż tych produktów w stanie nieprzerobionym.
+- **7)** działalność leśna – działalność właścicieli, posiadaczy lub zarządców lasów w zakresie urządzania, ochrony i zagospodarowania lasu, utrzymywania i powiększania zasobów i upraw leśnych, gospodarowania zwierzyną, pozyskiwania – z wyjątkiem skupu – drewna, żywicy, choinek, karpiny, kory, igliwia, zwierzyny oraz płodów runa leśnego, a także sprzedaż tych produktów w stanie nieprzerobionym;
+- **8)** świadczenie usług zakwaterowania: a) świadczenie usług hotelarskich w rozumieniu art. 3 ust. 1 pkt 8 ustawy z dnia 29 sierpnia 1997 r. o usługach hotelarskich oraz usługach pilotów wycieczek i przewodników turystycznych (Dz. U. z 2023 r. poz. 1944), w obiektach hotelarskich spełniających wymagania określone w art. 35 ust. 1 tej ustawy lub w innych obiektach, o których mowa w art. 35 ust. 2 i 3 tej ustawy, b) udzielanie noclegów w sanatoriach uzdrowiskowych, sanatoriach uzdrowiskowych dla dzieci i w sanatoriach w urządzonych podziemnych wyrobiskach górniczych, o których mowa w art. 6 pkt 2, 3 i 6 ustawy z dnia 28 lipca 2005 r. o lecznictwie uzdrowiskowym, uzdrowiskach i obszarach ochrony uzdrowiskowej oraz o gminach uzdrowiskowych (Dz. U. z 2025 r. poz. 1135).
 
 2. Za działalność gospodarczą w rozumieniu ustawy nie uważa się:
 
@@ -102,9 +103,7 @@ source: pdf
 
 **Art. 1b.**
 
-1. Ulgi i zwolnienia podatkowe w zakresie podatków i opłat lokalnych przyznane kościołom i związkom wyznaniowym regulują odrębne ustawy.
-
-2. Zwolnienia z podatku od nieruchomości przyznane z tytułu prowadzenia działalności gospodarczej na terenie specjalnych stref ekonomicznych regulują przepisy ustawy z dnia 2 października 2003 r. o zmianie ustawy o specjalnych strefach ekonomicznych i niektórych ustaw (Dz. U. poz. 1840, z późn. zm. ).
+1. Ulgi i zwolnienia podatkowe w zakresie podatków i opłat lokalnych przyznane kościołom i związkom wyznaniowym regulują odrębne ustawy. [2. Zwolnienia z podatku od nieruchomości przyznane z tytułu prowadzenia działalności gospodarczej na terenie specjalnych stref ekonomicznych regulują przepisy ustawy z dnia 2 października 2003 r. o zmianie ustawy o specjalnych strefach ekonomicznych i niektórych ustaw (Dz. U. poz. 1840, z późn. zm. ).]
 
 3. Zwolnienie z podatku od nieruchomości gruntów i budynków wchodzących w skład nieruchomości przeznaczonych na budowę dróg publicznych, nabytych odpowiednio na własność lub w trwały zarząd:
 
@@ -318,7 +317,7 @@ source: pdf
 - **5c)** Centrum Dialogu im. Juliusza Mieroszewskiego, z wyjątkiem przedmiotów opodatkowania zajętych na działalność gospodarczą.
 - **6)** (uchylony)
 
-3. Rada gminy, w drodze uchwały, może wprowadzić inne zwolnienia przedmiotowe niż określone w ust. 1 oraz w art. 10 ust. 1 ustawy z dnia 2 października 2003 r. o zmianie ustawy o specjalnych strefach ekonomicznych i niektórych ustaw.
+3. Rada gminy, w drodze uchwały, może wprowadzić inne zwolnienia przedmiotowe niż określone w ust. 1 [oraz w art. 10 ust. 1 ustawy z dnia 2 października 2003 r. o zmianie ustawy o specjalnych strefach ekonomicznych i niektórych ustaw].
 
 4. Z tytułu zwolnienia, o którym mowa w ust. 2 pkt 5a, jednostkom samorządu terytorialnego przysługuje z budżetu państwa zwrot utraconych dochodów za przedmioty opodatkowania, które podlegają opodatkowaniu i nie są z niego zwolnione na podstawie innych przepisów niniejszej ustawy.
 
@@ -532,33 +531,109 @@ source: pdf
 
 **Art. 17.**
 
-1. Rada gminy może wprowadzić opłatę miejscową. Opłatę miejscową pobiera się od osób fizycznych przebywających dłużej niż dobę w celach turystycznych, wypoczynkowych lub szkoleniowych:
+1. Rada gminy może wprowadzić:
 
-- **1)** w miejscowościach posiadających korzystne właściwości klimatyczne, walory krajobrazowe oraz warunki umożliwiające pobyt osób w tych celach,
-- **2)** w miejscowościach znajdujących się na obszarach, którym nadano status obszaru ochrony uzdrowiskowej na zasadach określonych w ustawie z dnia 28 lipca 2005 r. o lecznictwie uzdrowiskowym, uzdrowiskach i obszarach ochrony uzdrowiskowej oraz o gminach uzdrowiskowych (Dz. U. z 2024 r. poz. 1420 i
-- **1572)** – za każdą rozpoczętą dobę pobytu.
+- **1)** opłatę miejscową: o lecznictwie uzdrowiskowym, uzdrowiskach i obszarach ochrony uzdrowiskowej oraz o gminach uzdrowiskowych,
+    - **a)** w miejscowościach posiadających walory krajobrazowe,
+    - **b)** w miejscowościach lub częściach miejscowości, znajdujących się na obszarach, którym nadano status obszaru ochrony uzdrowiskowej na zasadach określonych w przepisach ustawy z dnia 28 lipca 2005 r.
 
-1a. Rada gminy może wprowadzić opłatę uzdrowiskową. Opłatę uzdrowiskową pobiera się od osób fizycznych przebywających dłużej niż dobę w celach zdrowotnych, turystycznych, wypoczynkowych lub szkoleniowych w miejscowościach znajdujących się na obszarach, którym nadano status uzdrowiska na zasadach określonych w ustawie z dnia 28 lipca 2005 r. o lecznictwie uzdrowiskowym, uzdrowiskach i obszarach ochrony uzdrowiskowej oraz o gminach uzdrowiskowych – za każdą rozpoczętą dobę pobytu.
+- **2)** opłatę uzdrowiskową w miejscowościach lub częściach miejscowości, znajdujących się na obszarach, którym nadano status uzdrowiska na zasadach określonych w przepisach ustawy z dnia 28 lipca 2005 r. o lecznictwie uzdrowiskowym, uzdrowiskach i obszarach ochrony uzdrowiskowej oraz o gminach uzdrowiskowych – w których są świadczone usługi zakwaterowania.
 
-2. Opłaty miejscowej oraz opłaty uzdrowiskowej nie pobiera się:
+2. Stawka opłaty:
 
-- **1)** pod warunkiem wzajemności – od członków personelu przedstawicielstw dyplomatycznych i urzędów konsularnych oraz innych osób zrównanych z nimi na podstawie ustaw, umów lub zwyczajów międzynarodowych, jeżeli nie są obywatelami polskimi i nie mają miejsca pobytu stałego na terytorium Rzeczypospolitej Polskiej;
-- **2)** od osób przebywających w szpitalach;
-- **3)** od osób niewidomych i ich przewodników;
-- **4)** od podatników podatku od nieruchomości z tytułu posiadania domów letniskowych położonych w miejscowości, w której pobiera się opłatę miejscową albo uzdrowiskową;
-- **5)** od zorganizowanych grup dzieci i młodzieży szkolnej.
+- **1)** miejscowej, o której mowa w ust. 1 pkt 1:
+    - **a)** lit. a, nie może przekroczyć 5,00 zł za noc,
+    - **b)** lit. b, nie może przekroczyć 5,50 zł za noc;
 
-2a. Od osób, od których pobierana jest opłata uzdrowiskowa, nie pobiera się opłaty miejscowej.
+- **2)** uzdrowiskowej nie może przekroczyć 6,86 zł za noc.
 
-3. Rada Ministrów, w drodze rozporządzenia, określa minimalne warunki, jakie powinna spełniać miejscowość, w której można pobierać opłatę miejscową, uwzględniając zróżnicowanie warunków regionalnych i lokalnych.
+3. W miejscowości lub części miejscowości, która jednocześnie spełnia warunki, o których mowa w ust. 1 pkt 1 i 2, rada gminy może wprowadzić tylko jedną z opłat określonych w ust. 1.
 
-4. Rada Ministrów w rozporządzeniu, o którym mowa w ust. 3, określa warunki:
+4. Osobą zobowiązaną do zapłaty opłaty miejscowej albo opłaty uzdrowiskowej jest osoba fizyczna, której przez okres obejmujący co najmniej noc jest świadczona usługa zakwaterowania w miejscowości lub części miejscowości, w której wprowadzono daną opłatę.
 
-- **1)** klimatyczne;
-- **2)** krajobrazowe;
-- **3)** umożliwiające pobyt osób w celach turystycznych, wypoczynkowych lub szkoleniowych.
+5. Przez noc, o której mowa w ust. 2 i 4, rozumie się okres, w którym świadczenie usługi zakwaterowania osobie fizycznej rozpoczyna się w danym dniu kalendarzowym i kończy się następnego dnia.
 
-5. Rada gminy ustala miejscowości odpowiadające warunkom określonym w przepisach wydanych na podstawie ust. 3 i 4, w których pobiera się opłatę miejscową.
+6. Zwalnia się z opłaty miejscowej i opłaty uzdrowiskowej:
+
+- **1)** pod warunkiem wzajemności – członków personelu przedstawicielstw dyplomatycznych i urzędów konsularnych oraz inne osoby zrównane z nimi na podstawie ustaw, umów lub zwyczajów międzynarodowych, jeżeli nie są obywatelami polskimi i nie mają miejsca pobytu stałego na terytorium Rzeczypospolitej Polskiej;
+- **2)** osoby, których niepełnosprawność została potwierdzona orzeczeniem o znacznym stopniu niepełnosprawności, a w przypadku:
+    - **a)** osób niewidomych również osoby, których niepełnosprawność została potwierdzona orzeczeniem o umiarkowanym stopniu niepełnosprawności z symbolem 04-O, zgodnie z przepisami ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2026 r. poz. 884 i 1102),
+    - **b)** osób głuchych również osoby, których niepełnosprawność została potwierdzona orzeczeniem o umiarkowanym stopniu niepełnosprawności z symbolem 03-L, zgodnie z przepisami ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych;
+
+- **3)** osoby w wieku do 16 lat, których niepełnosprawność została orzeczona zgodnie z przepisami ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych;
+- **4)** jedną osobę towarzyszącą osobie, o której mowa w pkt 2 lub 3;
+- **5)** dzieci i młodzież szkolną w zorganizowanych grupach oraz ich opiekunów;
+- **6)** osoby, którym przez okres powyżej 29 następujących po sobie nocy są świadczone usługi zakwaterowania w obiektach znajdujących się w miejscowościach lub częściach miejscowości na terenie danej gminy, w których wprowadzono opłatę miejscową albo opłatę uzdrowiskową, zwanych dalej „obiektami” – przez cały okres zakwaterowania.
+
+7. Obowiązek zapłaty opłaty miejscowej i opłaty uzdrowiskowej powstaje w dniu stanowiącym początek okresu, w którym osobie, o której mowa w ust. 4, rozpoczęto świadczenie usługi zakwaterowania w danym obiekcie.
+
+8. Opłatę miejscową i opłatę uzdrowiskową uiszcza się ostatniego dnia okresu, w którym osobie, o której mowa w ust. 4, jest świadczona usługa zakwaterowania w danym obiekcie.
+
+9. Pobór opłaty miejscowej i opłaty uzdrowiskowej następuje przez płatnika, którym jest podmiot świadczący usługi zakwaterowania.
+
+10. Płatnik może uzależnić rozpoczęcie świadczenia usługi zakwaterowania od dokonania, najpóźniej w dniu rozpoczęcia świadczenia usługi zakwaterowania, wpłaty na poczet należnej opłaty miejscowej albo opłaty uzdrowiskowej w wysokości należnej opłaty miejscowej albo opłaty uzdrowiskowej od deklarowanej liczby nocy, przez które będzie świadczona usługa zakwaterowania w danym obiekcie osobie, o której mowa w ust. 4.
+
+11. W przypadku gdy po rozpoczęciu świadczenia usługi zakwaterowania w danym obiekcie deklarowana liczba nocy, przez które będzie świadczona usługa zakwaterowania, przekroczy liczbę nocy, za które dokonano wpłaty na poczet należnej opłaty miejscowej albo opłaty uzdrowiskowej, przepis ust. 10 stosuje się odpowiednio.
+
+12. Jeżeli dokonana wpłata na poczet należnej opłaty miejscowej albo opłaty uzdrowiskowej jest wyższa od należnej opłaty miejscowej albo opłaty uzdrowiskowej, w dniu określonym w ust. 8 płatnik zwraca różnicę między dokonaną wpłatą na poczet należnej opłaty miejscowej albo opłaty uzdrowiskowej a należną opłatą miejscową albo opłatą uzdrowiskową osobie, która dokonała tej wpłaty.
+
+13. Płatnik wydaje potwierdzenie dokonania wpłaty na poczet należnej opłaty miejscowej albo opłaty uzdrowiskowej lub uiszczenia opłaty miejscowej albo opłaty uzdrowiskowej.
+
+14. Płatnikowi przysługuje wynagrodzenie z tytułu terminowego wpłacania prawidłowo pobranej opłaty miejscowej albo opłaty uzdrowiskowej w wysokości 10 % pobranych tych opłat, chyba że rada gminy określiła wyższe wynagrodzenie.
+
+15. Płatnik jest obowiązany prowadzić, odrębnie dla każdego obiektu, w którym są świadczone usługi zakwaterowania, rejestr opłaty miejscowej albo rejestr opłaty uzdrowiskowej, zawierający następujące dane:
+
+- **1)** imię i nazwisko oraz adres zamieszkania osoby, której jest świadczona usługa zakwaterowania, a w przypadku zorganizowanych grup dzieci lub młodzieży szkolnej – liczbę dzieci i młodzieży w tej grupie oraz nazwę i adres organizatora tej grupy;
+- **2)** stawkę opłaty miejscowej albo opłaty uzdrowiskowej albo tytuł niepobrania tej opłaty;
+- **3)** liczbę nocy, za które została pobrana opłata miejscowa albo opłata uzdrowiskowa;
+- **4)** wysokość pobranej opłaty miejscowej albo opłaty uzdrowiskowej.
+
+16. Płatnik, w terminie do 15. dnia miesiąca następującego po miesiącu, w którym pobrano opłatę miejscową albo opłatę uzdrowiskową:
+
+- **1)** składa właściwemu organowi podatkowemu informację o wysokości opłaty miejscowej albo opłaty uzdrowiskowej pobranej w danym miesiącu oraz
+- **2)** wpłaca pobraną opłatę miejscową albo opłatę uzdrowiskową na rachunek właściwego organu podatkowego, pomniejszoną o przysługujące wynagrodzenie z tytułu terminowego wpłacania prawidłowo pobranej opłaty miejscowej albo opłaty uzdrowiskowej.
+
+17. Informacja, o której mowa w ust. 16 pkt 1, zawiera następujące dane:
+
+- **1)** okres, za który jest składana informacja;
+- **2)** nazwę i adres siedziby organu podatkowego, do którego jest składana informacja;
+- **3)** cel składania informacji:
+    - **a)** złożenie informacji,
+    - **b)** korekta informacji;
+
+- **4)** dane płatnika:
+    - **a)** imię i nazwisko albo nazwę (firmę),
+    - **b)** identyfikator podatkowy,
+    - **c)** imię i nazwisko, numer telefonu lub adres poczty elektronicznej osoby wskazanej do kontaktu;
+
+- **5)** adres i nazwę obiektu, w którym są świadczone usługi zakwaterowania;
+- **6)** wysokość opłaty miejscowej albo opłaty uzdrowiskowej pobranej w danym miesiącu;
+- **7)** wysokość wynagrodzenia z tytułu terminowego wpłacenia prawidłowo pobranej opłaty miejscowej albo opłaty uzdrowiskowej;
+- **8)** podpis płatnika lub osoby wyznaczonej do obliczenia i pobrania opłaty miejscowej albo opłaty uzdrowiskowej, lub podpis pełnomocnika płatnika;
+- **9)** pouczenie, że informacja stanowi podstawę do wystawienia tytułu wykonawczego zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2026 r. poz. 1311).
+
+18. Informację, o której mowa w ust. 16 pkt 1, składa się za pomocą środków komunikacji elektronicznej i opatruje się podpisem elektronicznym.
+
+19. Rada gminy, w drodze uchwały:
+
+- **1)** określa miejscowości lub ich części, w których jest wprowadzona opłata miejscowa albo opłata uzdrowiskowa;
+- **2)** określa wysokość stawek opłaty miejscowej i opłaty uzdrowiskowej;
+- **3)** może różnicować wysokość stawek opłaty miejscowej i opłaty uzdrowiskowej oraz wprowadzać zwolnienia z tych opłat ze względu na:
+    - **a)** lokalizację lub rodzaj obiektu, w którym są świadczone usługi zakwaterowania,
+    - **b)** część roku, w której są pobierane te opłaty,
+    - **c)** długość pobytu osoby zobowiązanej do zapłaty tych opłat,
+    - **d)** miejsce zamieszkania osoby zobowiązanej do zapłaty tych opłat w gminie, w której je ustanowiono,
+    - **e)** wiek osoby zobowiązanej do zapłaty tych opłat,
+    - **f)** posiadanie przez osobę zobowiązaną do zapłaty tych opłat Karty Dużej Rodziny, o której mowa w ustawie z dnia 5 grudnia 2014 r. o Karcie Dużej Rodziny (Dz. U. z 2024 r. poz. 1512),
+    - **g)** stopień niepełnosprawności osoby niepełnosprawnej zobowiązanej do zapłaty tych opłat;
+
+- **4)** może określić wyższe, niż określone w ust. 14, wynagrodzenie dla płatników z tytułu terminowego wpłacania prawidłowo pobranej opłaty miejscowej i opłaty uzdrowiskowej;
+- **5)** określa sposób przesyłania informacji, o której mowa w ust. 16 pkt 1, za pomocą środków komunikacji elektronicznej;
+- **6)** określa rodzaje podpisu elektronicznego, którym powinna być opatrzona informacja, o której mowa w ust. 16 pkt 1.
+
+20. Minister właściwy do spraw finansów publicznych udostępnia, w formie dokumentu elektronicznego, wzór informacji, o której mowa w ust. 16 pkt 1.
+
+21. Rada Ministrów określi, w drodze rozporządzenia, minimalne walory krajobrazowe, jakie powinna spełniać miejscowość, w której można pobierać opłatę miejscową, uwzględniając zróżnicowanie warunków regionalnych i lokalnych.
 
 **Art. 17a.**
 
@@ -614,18 +689,17 @@ source: pdf
 
 **Art. 19.** Rada gminy, w drodze uchwały:
 
-- **1)** określa zasady ustalania i poboru oraz terminy płatności i wysokość stawek opłat określonych w ustawie, z tym że:
-    - **a)** stawka opłaty targowej nie może przekroczyć 597,86 zł dziennie,
-    - **b)** stawka opłaty miejscowej w miejscowościach, o których mowa w art. 17 ust. 1 pkt 1, nie może przekroczyć 1,67 zł dziennie,
+- **1)** [określa zasady ustalania i poboru oraz terminy płatności i wysokość stawek opłat określonych w ustawie, z tym że:] <określa zasady ustalania i poboru oraz terminy płatności i wysokość stawek opłaty targowej, opłaty od posiadania psów oraz opłaty reklamowej, z tym że:>
+    - **a)** stawka opłaty targowej nie może przekroczyć 597,86 zł dziennie, [b) stawka opłaty miejscowej w miejscowościach, o których mowa w art. 17 ust. 1 pkt 1, nie może przekroczyć 1,67 zł dziennie,
     - **c)** stawka opłaty miejscowej w miejscowościach posiadających status obszaru ochrony uzdrowiskowej nie może przekroczyć 2,40 zł dziennie,
-    - **d)** stawka opłaty uzdrowiskowej nie może przekroczyć 3,33 zł dziennie,
+    - **d)** stawka opłaty uzdrowiskowej nie może przekroczyć 3,33 zł dziennie,]
     - **e)** (uchylona)
     - **f)** stawka opłaty od posiadania psów nie może przekroczyć 100 zł rocznie od jednego psa,
     - **g)** stawka części stałej opłaty reklamowej nie może przekroczyć 2,50 zł dziennie,
     - **h)** stawka części zmiennej opłaty reklamowej nie może przekroczyć 0,20 zł od 1 m pola powierzchni tablicy reklamowej lub urządzenia reklamowego służących ekspozycji reklamy dziennie;
 
-- **2)** może zarządzić pobór tych opłat w drodze inkasa oraz określić inkasentów i wysokość wynagrodzenia za inkaso, a także może wprowadzić obowiązek prowadzenia przez inkasentów ewidencji osób zobowiązanych do uiszczania opłaty miejscowej lub opłaty uzdrowiskowej oraz określić szczegółowy zakres danych zawartych w tych ewidencjach, uwzględniając konieczność zapewnienia prawidłowego poboru tych opłat;
-- **3)** może wprowadzać inne niż wymienione w ustawie zwolnienia przedmiotowe od opłat lokalnych;
+- **2)** może zarządzić pobór opłat, o których mowa w pkt 1, w drodze inkasa oraz określić inkasentów i wysokość wynagrodzenia za inkaso;
+- **3)** może wprowadzać inne niż wymienione w ustawie zwolnienia przedmiotowe od [opłat lokalnych] <opłat, o których mowa w pkt 1>;
 - **4)** może różnicować wysokość stawek opłaty reklamowej uwzględniając lokalizację oraz wielkość lub rodzaj tablicy reklamowej lub urządzenia reklamowego;
 - **5)** może wprowadzić obowiązek składania organowi podatkowemu właściwemu ze względu na miejsce położenia tablic reklamowych lub urządzeń reklamowych, deklaracji na opłatę reklamową, a także określić termin, warunki i tryb składania tych deklaracji; w tym przypadku rada gminy określa wzór formularza deklaracji na opłatę reklamową, w którym zawarte będą dane dotyczące podmiotu i przedmiotu opodatkowania niezbędne do wymiaru i poboru opłaty reklamowej.
 - **6)** (uchylony)
@@ -645,7 +719,7 @@ source: pdf
 
 **Art. 20.**
 
-1. Górne granice stawek kwotowych określone w art. 5 ust. 1, art. 10 ust. 1 i art. 19 pkt 1, obowiązujące w danym roku podatkowym ulegają corocznie zmianie na następny rok podatkowy w stopniu odpowiadającym wskaźnikowi cen towarów i usług konsumpcyjnych w okresie pierwszego półrocza roku, w którym stawki ulegają zmianie, w stosunku do analogicznego okresu roku poprzedniego.
+1. Górne granice stawek kwotowych określone w art. 5 ust. 1, art. 10 ust. 1 <, art. 17 ust. 2> i art. 19 pkt 1, obowiązujące w danym roku podatkowym ulegają corocznie zmianie na następny rok podatkowy w stopniu odpowiadającym wskaźnikowi cen towarów i usług konsumpcyjnych w okresie pierwszego półrocza roku, w którym stawki ulegają zmianie, w stosunku do analogicznego okresu roku poprzedniego.
 
 2. Minister właściwy do spraw finansów publicznych ogłasza, w drodze obwieszczenia, w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, górne granice stawek kwotowych na każdy rok podatkowy z uwzględnieniem zasady określonej w ust. 1, zaokrąglając je w górę do pełnych groszy.
 
@@ -653,7 +727,7 @@ source: pdf
 
 **Art. 20a.**
 
-1. W przypadku nieuchwalenia stawek podatków lub opłat lokalnych, o których mowa w art. 5 ust. 1, art. 10 ust. 1 oraz art. 19 pkt 1 lit. a–d, stosuje się stawki obowiązujące w roku poprzedzającym rok podatkowy, z zastrzeżeniem ust. 2.
+1. W przypadku nieuchwalenia stawek podatków lub opłat lokalnych, o których mowa [w art. 5 ust. 1, art. 10 ust. 1 oraz art. 19 pkt 1 lit. a–d] <w art. 5 ust. 1, art. 10 ust. 1, art. 17 ust. 2 oraz art. 19 pkt 1 lit. a>, stosuje się stawki obowiązujące w roku poprzedzającym rok podatkowy, z zastrzeżeniem ust. 2.
 
 2. W przypadku nieuchwalenia stawek podatku od środków transportowych, o których mowa w art. 10 ust. 1 pkt 2, 4 lub 6, jeśli stawki minimalne dla poszczególnych rodzajów pojazdów są wyższe od stawek uchwalonych na rok poprzedzający rok podatkowy – stosuje się odpowiednie stawki wynikające z załączników nr 1–3 do ustawy.
 
@@ -679,9 +753,5 @@ source: pdf
 
 **Art. 23.** Traci moc ustawa z dnia 14 marca 1985 r. o podatkach i opłatach lokalnych (Dz. U. poz. 50, z 1988 r. poz. 132, z 1989 r. poz. 192 i 443 oraz z 1990 r. poz. 198).
 
-**Art. 24.** Ustawa wchodzi w życie z dniem ogłoszenia i ma zastosowanie do opłat należnych po tym dniu oraz poczynając od roku podatkowego 1991 do należnych podatków.
-
-## Załączniki do ustawy z dnia 12 stycznia 1991 r.
-
-(Dz. U. z 2025 r. poz. 707) Załącznik nr 1 Załącznik nr 2 Załącznik nr 3 Załącznik nr 4
+**Art. 24.** Ustawa wchodzi w życie z dniem ogłoszenia i ma zastosowanie do opłat należnych po tym dniu oraz poczynając od roku podatkowego 1991 do należnych podatków. Załączniki do ustawy z dnia 12 stycznia 1991 r. (Dz. U. z 2025 r. poz. 707) Załącznik nr 1 Załącznik nr 2 Załącznik nr 3 Załącznik nr 4
 

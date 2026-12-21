@@ -8,7 +8,7 @@ pos: 2574
 act_type: Rozporządzenie
 status: obowiązujący
 domain: null
-source: "isap-pdf"
+source: pdf
 ---
 
 # DZIENNIK USTAW RZECZYPOSPOLITEJ  POLSKIEJ Warszawa, dnia 28 listopada 2023 r.
@@ -26,7 +26,8 @@ source: "isap-pdf"
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230002574) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/2574/text.pdf) |
 
 Poz. 2574 2574 ROZPORZĄDZENIE MINISTRA KLIMATU I ŚRODOWISKA1) z dnia 23 listopada 2023 r.
-w sprawie sposobu i formy sporządzania wojewódzkiego planu gospodarki odpadami oraz wzoru planu inwestycyjnego Na podstawie art. 40 ust. 1 ustawy z dnia 14 grudnia 2012 r. o odpadach (Dz. U. z 2023 r. poz. 1587, 1597, 1688, 1852 i 2029) zarządza się, co następuje: § 1. 1. Wojewódzki plan gospodarki odpadami, zwany dalej „planem”, jest sporządzany w postaci papierowej lub w postaci elektronicznej.
+w sprawie sposobu i formy sporządzania wojewódzkiego planu gospodarki odpadami oraz wzoru planu inwestycyjnego Na podstawie art. 40 ust. 1 ustawy z dnia 14 grudnia 2012 r. o odpadach (Dz. U. z 2023 r. poz. 1587, 1597, 1688, 1852 i 2029) zarządza się, co następuje:
+§ 1. 1. Wojewódzki plan gospodarki odpadami, zwany dalej „planem”, jest sporządzany w postaci papierowej lub w postaci elektronicznej.
 2. Informacje zawarte w planie przedstawia się w formie opisowej i w formie tabel, wskazując źródła danych.
 3. Rozmieszczenie instalacji do przetwarzania odpadów przedstawia się w planie również w formie graficznej na obszarze objętym planem w skali umożliwiającej naniesienie lokalizacji tych instalacji.
 4. W formie, o której mowa w ust. 3, przedstawia się rozmieszczenie co najmniej istniejących i planowanych:

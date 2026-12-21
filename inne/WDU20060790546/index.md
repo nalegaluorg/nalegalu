@@ -1,5 +1,5 @@
 ---
-title: Ustawa z dnia 10 maja 2006 r. o administrowaniu obrotem usługowym z zagranicą
+title: Ustawa z dnia 10 marca 2006 r. o administrowaniu obrotem usługowym z zagranicą
 address: WDU20060790546
 eli: DU/2006/546
 publisher: DU
@@ -11,7 +11,7 @@ domain: null
 source: pdf
 ---
 
-# Ustawa z dnia 10 maja 2006 r. o administrowaniu obrotem usługowym z zagranicą
+# Ustawa z dnia 10 marca 2006 r. o administrowaniu obrotem usługowym z zagranicą
 
 *USTAWA z dnia 10 marca 2006 r.*
 
@@ -23,8 +23,8 @@ source: pdf
 | Status | akt posiada tekst jednolity |
 | W mocy | tak |
 | Data ogłoszenia | 2006-03-10 |
-| Data wydania | 2006-05-10 |
-| Ostatnia zmiana | 2024-04-25 |
+| Data wydania | 2006-03-10 |
+| Ostatnia zmiana | 2026-11-02 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20060790546) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2006/546/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne

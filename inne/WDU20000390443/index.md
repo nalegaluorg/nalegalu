@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2000-04-14 |
 | Data wydania | 2000-05-17 |
-| Ostatnia zmiana | 2026-06-02 |
+| Ostatnia zmiana | 2026-10-28 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20000390443) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2000/443/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne

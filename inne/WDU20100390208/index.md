@@ -1,0 +1,45 @@
+---
+title: Rozporządzenie Rady Ministrów z dnia 2 marca 2010 r. zmieniające rozporządzenie w sprawie mieleckiej specjalnej strefy ekonomicznej
+address: WDU20100390208
+eli: DU/2010/208
+publisher: DU
+year: 2010
+pos: 208
+act_type: Rozporządzenie
+status: akt objęty tekstem jednolitym
+domain: null
+source: pdf
+---
+
+# Rozporządzenie Rady Ministrów z dnia 2 marca 2010 r. zmieniające rozporządzenie w sprawie mieleckiej specjalnej strefy ekonomicznej
+
+*ROZPORZĄDZENIE RADY MINISTRÓW z dnia 2 marca 2010 r.*
+
+| Pole | Wartość |
+|---|---|
+| Adres publikacyjny | Dz.U. 2010 nr 39 poz. 208 |
+| ISAP | WDU20100390208 |
+| Typ aktu | Rozporządzenie |
+| Status | akt objęty tekstem jednolitym |
+| W mocy | tak |
+| Data ogłoszenia | 2010-03-02 |
+| Data wydania | 2010-03-13 |
+| Ostatnia zmiana | 2026-11-24 |
+| Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20100390208) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2010/208/text.pdf) |
+
+Obszar 2
+§ 1. W rozporządzeniu Rady Ministrów z dnia 15 grudnia 2008 r. w sprawie mieleckiej specjalnej Teren stanowi działkę 120, a jego granica opistrefy ekonomicznej (Dz. U. Nr 232, poz. 1555 oraz sana została według punktów oznaczonych dla z 2009 r. Nr 112, poz. 919) wprowadza się następujące tej działki. Granica biegnie od pkt nr 114, zlokazmiany: lizowanego u zbiegu granic działek: 105, 120 i 129, w kierunku północno-wschodnim wzdłuż
+1) w § 1 ust. 2 otrzymuje brzmienie: granicy działki 105 z działką 120 do pkt nr 115.
+Tu skręca w kierunku południowo-wschodnim „2. Strefa obejmuje grunty o powierzchni i biegnie wzdłuż granicy działki 120 z działką 119 1062,0047 ha położone na terenach miast: Dę- do pkt nr 116, zlokalizowanego w północnobica, Gorlice, Jarosław, Leżajsk, Lubaczów, -wschodnim narożniku działki 120. Tu skręca Lublin, Mielec, Radzyń Podlaski, Rzeszów, Sa- w kierunku południowym i biegnie wzdłuż nok, Zamość oraz gmin: Dębica, Głogów Mało- wschodniej granicy działki 120 do pkt nr 117, polski, Jarosław, Kolbuszowa, Laszki, Leżajsk, zlokalizowanego w południowo-wschodnim Ostrów, Ropczyce, Trzebownisko i Zagórz.”; narożniku działki 120. Stąd biegnie w kierunku zachodnim wzdłuż południowej granicy dział2) w załączniku do rozporządzenia SZCZEGÓŁOWY ki 120 do pkt nr 118. Tu skręca w kierunku półOPIS GRANIC I TERENU SPECJALNEJ STREFY nocno-zachodnim i biegnie wzdłuż granicy EKONOMICZNEJ EURO-PARK MIELEC: działki 120 z działką 129 przez pkt nr: 119, 120
+a) w Podstrefie Lublin dodaje się opis granic i tere- do pkt nr 114, od którego rozpoczęto opis.
+nu Kompleksu 4 w brzmieniu: Obszar 3 „Kompleks 4 Teren stanowi działkę 132, a jego granica opisaObręb ewidencyjny Zadębie I na została według punktów oznaczonych dla tej działki. Granica biegnie od pkt nr 121, zlokalizoObszar 1 wanego u zbiegu granic działek: 131, 106 i 132, Granica biegnie od pkt nr 98, zlokalizowanego wzdłuż północnej granicy działki 132, w kierunw południowo-zachodnim narożniku działki 128, ku wschodnim do pkt nr 122. Tu skręca na połuw kierunku północno-wschodnim wzdłuż grani- dnie i dochodzi do pkt nr 123, w którym załamucy między działkami: 128 i 105, przez pkt nr 99 je się w kierunku wschodnim, i dochodzi do do pkt nr 100. Tu skręca w kierunku południowo- pkt nr 124, zlokalizowanego w południowo-wschodnim i dochodzi do pkt nr 101, w którym -wschodnim narożniku działki 133. Stąd biegnie skręca w kierunku północno-wschodnim, i bieg- na południe wzdłuż wschodniej granicy działnie wzdłuż granicy działki 128 z działkami: 127, ki 132 przez pkt nr 125 do pkt nr 126. Tu skręca 123, 126, 125 i 121 przez pkt nr 102 do pkt nr 103. w kierunku północno-zachodnim i dochodzi do W pkt nr 103, zlokalizowanym u zbiegu granic pkt nr 127, w którym załamuje się na południodziałek: 128, 121 i 120, skręca w kierunku połu- wy zachód, i biegnie wzdłuż granicy działki 132 dniowo-wschodnim i biegnie wzdłuż granicy z działką 28/1 do pkt nr 128, zlokalizowanego działki 128 z działką 120 do pkt nr 104. Tu skręca w zachodnim narożniku działki 28/1. W pkt nr 128 w kierunku północno-wschodnim i dochodzi do skręca w kierunku północno-zachodnim i przez pkt nr 105, zlokalizowanego w północno-za- pkt nr 129 dochodzi do pkt nr 130. Stąd biegnie chodnim narożniku działki 118. Stąd biegnie w kierunku północno-wschodnim wzdłuż graniw kierunku południowo-wschodnim wzdłuż gra- cy między działkami: 132 i 131 przez pkt nr 131 nicy działki 118 z działkami: 7/6, 109, 110, 111, do pkt nr 121, od którego rozpoczęto opis.”, 112, 113, 114, 23/2 i 115 i przez pkt nr 106 do- b) na końcu SZCZEGÓŁOWEGO OPISU GRANIC chodzi do pkt nr 107. W pkt nr 107, zlokalizowa- I TERENU SPECJALNEJ STREFY EKONOMICZnym u zbiegu granic działek: 115, 105 i 118, NEJ EURO-PARK MIELEC dodaje się opis granic skręca w kierunku południowo-zachodnim i terenu Podstrefy Rzeszów w brzmieniu: i biegnie wzdłuż granicy działki 118 z działką 105 do pkt nr 108. Tu skręca w kierunku zachodnim „Podstrefa Rzeszów i biegnie przez pkt nr: 109 i 110 do pkt nr 111. Kompleks 1 W pkt nr 111, zlokalizowanym u zbiegu granic działek: 118, 117 i 106, skręca w kierunku pół- Obręb ewidencyjny Przybyszówka II Obszar 1 5937/6, 5937/5 i 5937/11, w kierunku północGranica biegnie od pkt nr 1, zlokalizowanego no-zachodnim do pkt nr 22. Tu skręca na północ w południowo-zachodnim narożniku działki i dochodzi do pkt nr 23, z którego biegnie na 5931/3, w kierunku północno-wschodnim przez północny wschód i przez pkt nr 24 dochodzi do pkt nr: 2, 3, 4, 5, 6 do pkt nr 7. Tu skręca w kie- pkt nr 25, zlokalizowanego w północno-wschodrunku południowo-wschodnim i dochodzi do nim narożniku działki 5937/5. Stąd biegnie na pkt nr 8, zlokalizowanego w północno-wschod- południe wzdłuż granicy działki 5937/5 z działką nim narożniku działki 10/1. W pkt nr 8 skręca na 5937/11 do pkt nr 21, od którego rozpoczęto północny wschód i biegnie wzdłuż północnych opis.
+granic działek: 5932/3 i 22/1 do pkt nr 9, zlokali- Kompleks 2 zowanego w północno-wschodnim narożniku Obręb ewidencyjny Zwięczyca działki 22/1. Stąd biegnie na południe i dochodzi do pkt nr 10, zlokalizowanego w południo- Granica biegnie od pkt nr 26, zlokalizowanego wo-wschodnim narożniku działki 22/1. Tu skrę- u zbiegu granic działek: 531/1, 347/10 i 347/12, ca w kierunku południowo-zachodnim i bieg- w kierunku północno-zachodnim do pkt nr 27.
+nie wzdłuż granicy działek: 22/1 i 5932/3 do Tu skręca w kierunku południowo-zachodnim pkt nr 11, zlokalizowanego u zbiegu granic dzia- i biegnie do pkt nr 28, w którym skręca na półłek: 5932/3, 5932/4, 5932/5 i 5932/6. W pkt nr 11 nocny zachód, i dochodzi do pkt nr 29. Na odskręca na południe i biegnie wzdłuż granicy cinku od pkt nr 26 do pkt nr 29 biegnie wzdłuż działki 5932/5 z działką 5932/6 do pkt nr 12. granicy działki 347/12 z działką 347/10.
+Tu skręca w kierunku południowo-zachodnim Z pkt nr 29, zlokalizowanego u zbiegu granic i dochodzi do pkt nr 13, w którym skręca w kie- działek: 347/10, 347/11 i 347/12, biegnie w kierunku północno-zachodnim, i biegnie wzdłuż runku północno-zachodnim do pkt nr 30.
+południowych granic działek: 5932/5, 10/1 Tu skręca na południowy zachód i biegnie do i 5931/3 przez pkt nr 14 do pkt nr 1, od którego pkt nr 31, w którym skręca w kierunku północrozpoczęto opis. no-zachodnim, i dochodzi do pkt nr 32. Stąd biegnie w kierunku północno-wschodnim i doObszar 2 chodzi do pkt nr 33, w którym skręca na półGranica biegnie od pkt nr 15, zlokalizowanego nocny zachód, i dochodzi do pkt nr 34. Tu skręu zbiegu granic działek: 5934/41, 5934/40, ca w kierunku północno-wschodnim i biegnie 5939/39 i 5939/38, w kierunku północno-wschod- do pkt nr 35, zlokalizowanego w północnym nim wzdłuż granic działek 5934/40 i 5934/39 narożniku działki 347/11. Stąd biegnie w kierunz działką 5934/38, a następnie wzdłuż granicy ku południowo-wschodnim i dochodzi do działki 5937/7 z działką 5937/4 do pkt nr 16, zlo- pkt nr 36, w którym załamuje się w kierunku kalizowanego u zbiegu granic działek: 5937/4, południowo-zachodnim, i dochodzi do pkt nr 37.
+5937/7 i 5937/6. W pkt nr 16 skręca w kierunku Na odcinku od pkt nr 29 do pkt nr 37 biegnie południowo-wschodnim i biegnie wzdłuż grani- wzdłuż granicy działki 347/11 z działką 347/10.
+cy działki 5937/7 z działką 5937/6 przez pkt nr 17 W pkt nr 37, zlokalizowanym w północnym nado pkt nr 18. Tu skręca w kierunku południowym rożniku działki 347/12, skręca w kierunku połui biegnie do pkt nr 19, zlokalizowanego w połu- dniowo-wschodnim i dochodzi do pkt nr 38.
+dniowo-wschodnim narożniku działki 5937/8. Tu skręca w kierunku południowo-zachodnim Stąd biegnie na zachód wzdłuż południowych i biegnie wzdłuż granicy działki 347/12 z działką granic działek: 5937/8 i 5934/40 przez pkt nr 20 531/1 do pkt nr 26, od którego rozpoczęto do pkt nr 15, od którego rozpoczęto opis. opis.”.
+Obszar 3 § 2. Rozporządzenie wchodzi w życie z dniem Teren stanowi działkę 5937/5, a jego granica 15 marca 2010 r.
+opisana została według punktów oznaczonych dla tej działki. Granica biegnie od pkt nr 21, zlokalizowanego u zbiegu granic działek: 5937/12, Prezes Rady Ministrów: D. Tusk
+

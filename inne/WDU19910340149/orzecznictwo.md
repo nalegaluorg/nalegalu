@@ -2,10 +2,10 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 23 lutego 1991 r. o uznaniu za nieważne orzeczeń wydanych wobec osób represjonowanych za działalność na rzecz niepodległego bytu Państwa Polskiego.*
 
-Łącznie: **890** orzeczeń
-(pominięto 234 orzeczeń sądów rejonowych)
+Łącznie: **912** orzeczeń
+(pominięto 239 orzeczeń sądów rejonowych)
 
-## art. 1 (112)
+## art. 1 (115)
 
 - 2012-07-26 | TK | [P 8/11](https://www.saos.org.pl/judgments/110936) | Wyrok ★
 - 2011-03-16 | TK | [K 35/08](https://www.saos.org.pl/judgments/110287) | Wyrok ★
@@ -42,6 +42,8 @@ Orzeczenia powołujące: *Ustawa z dnia 23 lutego 1991 r. o uznaniu za nieważne
 - 2003-12-11 | SN | [IV KK 46/03](https://www.saos.org.pl/judgments/82398) | Postanowienie
 - 2002-09-05 | SN | [IV KK 235/02](https://www.saos.org.pl/judgments/81548) | Postanowienie
 - 2026-04-30 | SO | [II AKa 10/26](https://www.saos.org.pl/judgments/546818) | Wyrok
+- 2026-04-29 | SO | [II AKa 236/25](https://www.saos.org.pl/judgments/549214) | Wyrok
+- 2025-07-10 | SO | [II AKa 205/25](https://www.saos.org.pl/judgments/550967) | Wyrok
 - 2025-05-30 | SO | [II AKa 83/25](https://www.saos.org.pl/judgments/532932) | Wyrok
 - 2025-03-12 | SO | [II AKa 16/25](https://www.saos.org.pl/judgments/532727) | Wyrok
 - 2022-10-06 | SO | [II AKa 178/22](https://www.saos.org.pl/judgments/500574) | Wyrok
@@ -108,6 +110,7 @@ Orzeczenia powołujące: *Ustawa z dnia 23 lutego 1991 r. o uznaniu za nieważne
 - 2020-08-25 | SO | [III Ko 964/19](https://www.saos.org.pl/judgments/420376) | Wyrok
 - 2015-07-21 | SO | [I C 429/13](https://www.saos.org.pl/judgments/285151) | Wyrok
 - 2014-07-07 | SO | [III Ko 1008/13](https://www.saos.org.pl/judgments/69708) | Wyrok
+- 2026-03-03 | SO | [II Ca 173/25](https://www.saos.org.pl/judgments/555305) | Postanowienie
 - 2018-04-26 | SO | [II Ko 10/18](https://www.saos.org.pl/judgments/346404) | Postanowienie
 - 2013-10-30 | SO | [III Ko 618/13](https://www.saos.org.pl/judgments/29991) | Postanowienie
 - 2013-10-30 | SO | [III Ko 568/13](https://www.saos.org.pl/judgments/29990) | Postanowienie
@@ -143,7 +146,7 @@ Orzeczenia powołujące: *Ustawa z dnia 23 lutego 1991 r. o uznaniu za nieważne
 - 2018-04-26 | SO | [II Ko 10/18](https://www.saos.org.pl/judgments/346404) | Postanowienie
 - 2013-09-13 | SO | [III Ko 516/13](https://www.saos.org.pl/judgments/29984) | Postanowienie
 
-## art. 3 (25)
+## art. 3 (26)
 
 - 2011-03-01 | TK | [P 21/09](https://www.saos.org.pl/judgments/110310) | Wyrok ★
 - 2009-06-16 | TK | [SK 42/08](https://www.saos.org.pl/judgments/109105) | Wyrok ★
@@ -157,6 +160,7 @@ Orzeczenia powołujące: *Ustawa z dnia 23 lutego 1991 r. o uznaniu za nieważne
 - 2013-01-09 | SN | [III KK 412/12](https://www.saos.org.pl/judgments/100282) | Postanowienie
 - 2012-09-26 | SN | [II KK 220/12](https://www.saos.org.pl/judgments/99097) | Postanowienie
 - 2003-11-20 | SN | [WZ 48/03](https://www.saos.org.pl/judgments/82339) | Postanowienie
+- 2026-07-02 | SO | [II AKa 8/26](https://www.saos.org.pl/judgments/557126) | Wyrok
 - 2022-01-27 | SO | [II AKa 25/21](https://www.saos.org.pl/judgments/459830) | Wyrok
 - 2017-04-13 | SO | [II AKa 80/17](https://www.saos.org.pl/judgments/289927) | Wyrok
 - 2012-12-06 | SO | [II AKa 413/12](https://www.saos.org.pl/judgments/136403) | Wyrok
@@ -200,7 +204,7 @@ Orzeczenia powołujące: *Ustawa z dnia 23 lutego 1991 r. o uznaniu za nieważne
 
 - 2016-02-03 | SO | [II AKa 439/15](https://www.saos.org.pl/judgments/221887) | Wyrok
 
-## art. 8 (650)
+## art. 8 (664)
 
 - 1996-04-30 | TK | [W 18/95](https://www.saos.org.pl/judgments/205733) | Uchwała ★
 - 2012-10-23 | TK | [SK 11/12](https://www.saos.org.pl/judgments/110986) | Wyrok ★
@@ -261,17 +265,23 @@ Orzeczenia powołujące: *Ustawa z dnia 23 lutego 1991 r. o uznaniu za nieważne
 - 2009-01-29 | SN | [WZ 75/08](https://www.saos.org.pl/judgments/89590) | Postanowienie
 - 2008-09-16 | SN | [WZ 55/08](https://www.saos.org.pl/judgments/88730) | Postanowienie
 - 2003-12-11 | SN | [IV KK 46/03](https://www.saos.org.pl/judgments/82398) | Postanowienie
+- 2026-09-15 | SO | [II AKa 129/26](https://www.saos.org.pl/judgments/554308) | Wyrok
+- 2026-06-25 | SO | [II AKa 84/26](https://www.saos.org.pl/judgments/554368) | Wyrok
 - 2026-04-30 | SO | [II AKa 10/26](https://www.saos.org.pl/judgments/546818) | Wyrok
 - 2026-04-28 | SO | [II AKa 56/26](https://www.saos.org.pl/judgments/546843) | Wyrok
+- 2026-02-26 | SO | [II AKa 300/25](https://www.saos.org.pl/judgments/552830) | Wyrok
 - 2026-02-11 | SO | [II AKa 145/25](https://www.saos.org.pl/judgments/545373) | Wyrok
 - 2025-09-22 | SO | [II AKa 93/25](https://www.saos.org.pl/judgments/544375) | Wyrok
 - 2025-09-11 | SO | [II AKa 163/25](https://www.saos.org.pl/judgments/538343) | Wyrok
+- 2025-07-10 | SO | [II AKa 205/25](https://www.saos.org.pl/judgments/550967) | Wyrok
+- 2025-07-10 | SO | [II AKa 194/25](https://www.saos.org.pl/judgments/550966) | Wyrok
 - 2025-06-26 | SO | [II AKa 187/25](https://www.saos.org.pl/judgments/544064) | Wyrok
 - 2025-06-18 | SO | [II AKa 142/25](https://www.saos.org.pl/judgments/545748) | Wyrok
 - 2025-06-12 | SO | [II AKa 150/25](https://www.saos.org.pl/judgments/544063) | Wyrok
 - 2025-06-12 | SO | [II AKa 131/25](https://www.saos.org.pl/judgments/531978) | Wyrok
 - 2025-06-11 | SO | [II AKa 109/25](https://www.saos.org.pl/judgments/545746) | Wyrok
 - 2025-06-04 | SO | [II AKa 145/25](https://www.saos.org.pl/judgments/543168) | Wyrok
+- 2025-05-30 | SO | [II AKa 450/24](https://www.saos.org.pl/judgments/548726) | Wyrok
 - 2025-05-30 | SO | [II AKa 83/25](https://www.saos.org.pl/judgments/532932) | Wyrok
 - 2025-05-29 | SO | [II AKa 268/24](https://www.saos.org.pl/judgments/531102) | Wyrok
 - 2025-04-10 | SO | [II AKa 57/25](https://www.saos.org.pl/judgments/538626) | Wyrok
@@ -378,6 +388,7 @@ Orzeczenia powołujące: *Ustawa z dnia 23 lutego 1991 r. o uznaniu za nieważne
 - 2020-12-01 | SO | [II AKa 195/20](https://www.saos.org.pl/judgments/440305) | Wyrok
 - 2020-11-19 | SO | [II AKa 279/19](https://www.saos.org.pl/judgments/432307) | Wyrok
 - 2020-11-18 | SO | [II AKa 144/20](https://www.saos.org.pl/judgments/430269) | Wyrok
+- 2020-10-16 | SO | [II AKa 205/20](https://www.saos.org.pl/judgments/550542) | Wyrok
 - 2020-09-29 | SO | [II AKa 147/20](https://www.saos.org.pl/judgments/430378) | Wyrok
 - 2020-09-24 | SO | [II AKa 258/19](https://www.saos.org.pl/judgments/431510) | Wyrok
 - 2020-06-25 | SO | [II AKa 17/20](https://www.saos.org.pl/judgments/418156) | Wyrok
@@ -683,6 +694,11 @@ Orzeczenia powołujące: *Ustawa z dnia 23 lutego 1991 r. o uznaniu za nieważne
 - 2013-10-17 | SO | [II AKo 116/13](https://www.saos.org.pl/judgments/141086) | Postanowienie
 - 2012-09-20 | SO | [II S 38/12](https://www.saos.org.pl/judgments/1152) | Postanowienie
 - 2012-09-19 | SO | [II AKz 366/12](https://www.saos.org.pl/judgments/136431) | Postanowienie
+- 2026-10-05 | SO | [II AKa 129/26](https://www.saos.org.pl/judgments/554309) | Uzasadnienie
+- 2026-09-11 | SO | [II AKa 6/26](https://www.saos.org.pl/judgments/554315) | Uzasadnienie
+- 2026-06-23 | SO | [II AKa 2/26](https://www.saos.org.pl/judgments/554212) | Uzasadnienie
+- 2026-04-30 | SO | [II AKa 440/25](https://www.saos.org.pl/judgments/548725) | Uzasadnienie
+- 2026-03-16 | SO | [II AKa 300/25](https://www.saos.org.pl/judgments/552831) | Uzasadnienie
 - 2026-02-19 | SO | [II AKa 279/25](https://www.saos.org.pl/judgments/544235) | Uzasadnienie
 - 2025-11-14 | SO | [II AKa 246/25](https://www.saos.org.pl/judgments/538357) | Uzasadnienie
 - 2025-07-09 | SO | [II AKa 209/25](https://www.saos.org.pl/judgments/545756) | Uzasadnienie
@@ -794,6 +810,7 @@ Orzeczenia powołujące: *Ustawa z dnia 23 lutego 1991 r. o uznaniu za nieważne
 - 2016-10-28 | SO | [II AKa 54/16](https://www.saos.org.pl/judgments/256208) | Uzasadnienie
 - 2015-10-21 | SO | [II AKa 147/15](https://www.saos.org.pl/judgments/357753) | Uzasadnienie
 - 2015-07-15 | SO | [II AKa 90/15](https://www.saos.org.pl/judgments/357759) | Uzasadnienie
+- 2026-03-30 | SO | [III Ko 976/25](https://www.saos.org.pl/judgments/551415) | Wyrok
 - 2026-03-09 | SO | [IV Ko 73/25](https://www.saos.org.pl/judgments/543971) | Wyrok
 - 2025-12-12 | SO | [IV Ko 5/25](https://www.saos.org.pl/judgments/542701) | Wyrok
 - 2025-09-18 | SO | [III Ko 160/25](https://www.saos.org.pl/judgments/537955) | Wyrok
@@ -845,6 +862,7 @@ Orzeczenia powołujące: *Ustawa z dnia 23 lutego 1991 r. o uznaniu za nieważne
 - 2025-10-06 | SO | [III Ko 160/25](https://www.saos.org.pl/judgments/537954) | Uzasadnienie
 - 2025-08-11 | SO | [IV Ko 14/25](https://www.saos.org.pl/judgments/532185) | Uzasadnienie
 - 2024-07-15 | SO | [II Ca 2724/21](https://www.saos.org.pl/judgments/501878) | Uzasadnienie
+- 2023-11-10 | SO | [VI Ko 66/23](https://www.saos.org.pl/judgments/549926) | Uzasadnienie
 - 2023-07-17 | SO | [IV Ko 52/22](https://www.saos.org.pl/judgments/491729) | Uzasadnienie
 - 2023-06-05 | SO | [IV Ko 6/23](https://www.saos.org.pl/judgments/489326) | Uzasadnienie
 - 2022-10-24 | SO | [IV Ko 11/22](https://www.saos.org.pl/judgments/476446) | Uzasadnienie
@@ -900,7 +918,7 @@ Orzeczenia powołujące: *Ustawa z dnia 23 lutego 1991 r. o uznaniu za nieważne
 - 2018-02-15 | SO | [II Ca 1968/15](https://www.saos.org.pl/judgments/393159) | Wyrok
 - 2024-07-15 | SO | [II Ca 2724/21](https://www.saos.org.pl/judgments/501878) | Uzasadnienie
 
-## art. 11 (142)
+## art. 11 (148)
 
 - 2011-03-01 | TK | [P 21/09](https://www.saos.org.pl/judgments/110310) | Wyrok ★
 - 2006-03-29 | SN | [I KZP 1/06](https://www.saos.org.pl/judgments/84200) | Uchwała ★
@@ -919,6 +937,7 @@ Orzeczenia powołujące: *Ustawa z dnia 23 lutego 1991 r. o uznaniu za nieważne
 - 2014-08-20 | SN | [II KK 221/14](https://www.saos.org.pl/judgments/166581) | Postanowienie
 - 2014-04-24 | SN | [V KK 52/14](https://www.saos.org.pl/judgments/105015) | Postanowienie
 - 2013-04-18 | SN | [V KK 131/12](https://www.saos.org.pl/judgments/101533) | Postanowienie
+- 2026-06-25 | SO | [II AKa 84/26](https://www.saos.org.pl/judgments/554368) | Wyrok
 - 2025-09-22 | SO | [II AKa 93/25](https://www.saos.org.pl/judgments/544375) | Wyrok
 - 2025-06-12 | SO | [II AKa 150/25](https://www.saos.org.pl/judgments/544063) | Wyrok
 - 2025-05-30 | SO | [II AKa 83/25](https://www.saos.org.pl/judgments/532932) | Wyrok
@@ -938,6 +957,7 @@ Orzeczenia powołujące: *Ustawa z dnia 23 lutego 1991 r. o uznaniu za nieważne
 - 2021-10-27 | SO | [II AKa 156/21](https://www.saos.org.pl/judgments/455528) | Wyrok
 - 2020-12-01 | SO | [II AKa 195/20](https://www.saos.org.pl/judgments/440305) | Wyrok
 - 2020-11-18 | SO | [II AKa 144/20](https://www.saos.org.pl/judgments/430269) | Wyrok
+- 2020-10-16 | SO | [II AKa 205/20](https://www.saos.org.pl/judgments/550542) | Wyrok
 - 2020-05-28 | SO | [II AKa 16/20](https://www.saos.org.pl/judgments/415410) | Wyrok
 - 2019-11-28 | SO | [II AKa 240/19](https://www.saos.org.pl/judgments/406712) | Wyrok
 - 2019-11-14 | SO | [II AKa 185/19](https://www.saos.org.pl/judgments/406708) | Wyrok
@@ -1009,6 +1029,9 @@ Orzeczenia powołujące: *Ustawa z dnia 23 lutego 1991 r. o uznaniu za nieważne
 - 2004-03-25 | SO | [II AKa 16/04](https://www.saos.org.pl/judgments/137028) | Wyrok
 - 2002-02-28 | SO | [II AKa 528/01](https://www.saos.org.pl/judgments/137177) | Wyrok
 - 2000-05-11 | SO | [II AKa 100/00](https://www.saos.org.pl/judgments/137294) | Wyrok
+- 2026-10-05 | SO | [II AKa 129/26](https://www.saos.org.pl/judgments/554309) | Uzasadnienie
+- 2026-06-23 | SO | [II AKa 2/26](https://www.saos.org.pl/judgments/554212) | Uzasadnienie
+- 2026-04-30 | SO | [II AKa 440/25](https://www.saos.org.pl/judgments/548725) | Uzasadnienie
 - 2025-11-14 | SO | [II AKa 246/25](https://www.saos.org.pl/judgments/538357) | Uzasadnienie
 - 2025-01-28 | SO | [II AKa 248/24](https://www.saos.org.pl/judgments/539182) | Uzasadnienie
 - 2024-03-06 | SO | [II AKa 210/23](https://www.saos.org.pl/judgments/500662) | Uzasadnienie
@@ -1029,6 +1052,7 @@ Orzeczenia powołujące: *Ustawa z dnia 23 lutego 1991 r. o uznaniu za nieważne
 - 2020-11-05 | SO | [II AKa 239/20](https://www.saos.org.pl/judgments/426773) | Uzasadnienie
 - 2019-01-28 | SO | [II AKa 214/18](https://www.saos.org.pl/judgments/411703) | Uzasadnienie
 - 2018-02-06 | SO | [II AKa 258/17](https://www.saos.org.pl/judgments/357757) | Uzasadnienie
+- 2026-03-30 | SO | [III Ko 976/25](https://www.saos.org.pl/judgments/551415) | Wyrok
 - 2025-02-13 | SO | [III Ko 100/24](https://www.saos.org.pl/judgments/542133) | Wyrok
 - 2024-10-23 | SO | [III Ko 658/23](https://www.saos.org.pl/judgments/542136) | Wyrok
 - 2024-07-10 | SO | [III Ko 738/23](https://www.saos.org.pl/judgments/516240) | Wyrok
@@ -1055,7 +1079,7 @@ Orzeczenia powołujące: *Ustawa z dnia 23 lutego 1991 r. o uznaniu za nieważne
 - 2014-10-07 | SN | [V KK 220/14](https://www.saos.org.pl/judgments/167000) | Postanowienie
 - 2015-05-07 | SO | [II AKa 69/15](https://www.saos.org.pl/judgments/170451) | Wyrok
 
-## art. 13 (329)
+## art. 13 (341)
 
 - 2012-07-03 | TK | [Ts 231/11](https://www.saos.org.pl/judgments/111367) | Postanowienie ★
 - 2016-02-18 | SN | [IV KK 333/15](https://www.saos.org.pl/judgments/244621) | Wyrok ★
@@ -1066,10 +1090,15 @@ Orzeczenia powołujące: *Ustawa z dnia 23 lutego 1991 r. o uznaniu za nieważne
 - 2012-12-13 | SN | [IV KK 305/12](https://www.saos.org.pl/judgments/100124) | Postanowienie
 - 2011-08-03 | SN | [III KZ 52/11](https://www.saos.org.pl/judgments/95572) | Postanowienie
 - 2011-02-18 | SN | [II KK 289/10](https://www.saos.org.pl/judgments/94237) | Postanowienie
+- 2026-06-25 | SO | [II AKa 84/26](https://www.saos.org.pl/judgments/554368) | Wyrok
+- 2026-04-29 | SO | [II AKa 236/25](https://www.saos.org.pl/judgments/549214) | Wyrok
 - 2026-04-28 | SO | [II AKa 56/26](https://www.saos.org.pl/judgments/546843) | Wyrok
 - 2025-09-22 | SO | [II AKa 93/25](https://www.saos.org.pl/judgments/544375) | Wyrok
 - 2025-09-11 | SO | [II AKa 183/25](https://www.saos.org.pl/judgments/546709) | Wyrok
+- 2025-07-10 | SO | [II AKa 205/25](https://www.saos.org.pl/judgments/550967) | Wyrok
+- 2025-07-10 | SO | [II AKa 194/25](https://www.saos.org.pl/judgments/550966) | Wyrok
 - 2025-06-04 | SO | [II AKa 145/25](https://www.saos.org.pl/judgments/543168) | Wyrok
+- 2025-05-30 | SO | [II AKa 450/24](https://www.saos.org.pl/judgments/548726) | Wyrok
 - 2025-04-10 | SO | [II AKa 57/25](https://www.saos.org.pl/judgments/538626) | Wyrok
 - 2025-02-26 | SO | [II AKa 453/24](https://www.saos.org.pl/judgments/532931) | Wyrok
 - 2024-12-05 | SO | [II AKa 341/24](https://www.saos.org.pl/judgments/523717) | Wyrok
@@ -1132,6 +1161,7 @@ Orzeczenia powołujące: *Ustawa z dnia 23 lutego 1991 r. o uznaniu za nieważne
 - 2021-03-24 | SO | [II AKa 271/20](https://www.saos.org.pl/judgments/439542) | Wyrok
 - 2020-11-19 | SO | [II AKa 279/19](https://www.saos.org.pl/judgments/432307) | Wyrok
 - 2020-11-18 | SO | [II AKa 144/20](https://www.saos.org.pl/judgments/430269) | Wyrok
+- 2020-10-16 | SO | [II AKa 205/20](https://www.saos.org.pl/judgments/550542) | Wyrok
 - 2020-09-24 | SO | [II AKa 258/19](https://www.saos.org.pl/judgments/431510) | Wyrok
 - 2020-06-25 | SO | [II AKa 17/20](https://www.saos.org.pl/judgments/418156) | Wyrok
 - 2020-05-28 | SO | [II AKa 16/20](https://www.saos.org.pl/judgments/415410) | Wyrok
@@ -1261,6 +1291,10 @@ Orzeczenia powołujące: *Ustawa z dnia 23 lutego 1991 r. o uznaniu za nieważne
 - 2021-04-20 | SO | [II AKz 1301/20](https://www.saos.org.pl/judgments/525311) | Postanowienie
 - 2019-07-02 | SO | [II AKz 538/19](https://www.saos.org.pl/judgments/407832) | Postanowienie
 - 2012-12-18 | SO | [II AKz 509/12](https://www.saos.org.pl/judgments/136265) | Postanowienie
+- 2026-09-11 | SO | [II AKa 6/26](https://www.saos.org.pl/judgments/554315) | Uzasadnienie
+- 2026-06-03 | SO | [II AKa 49/26](https://www.saos.org.pl/judgments/552548) | Uzasadnienie
+- 2026-04-30 | SO | [II AKa 440/25](https://www.saos.org.pl/judgments/548725) | Uzasadnienie
+- 2026-04-08 | SO | [II AKa 126/25](https://www.saos.org.pl/judgments/552532) | Uzasadnienie
 - 2026-02-02 | SO | [II AKa 122/25](https://www.saos.org.pl/judgments/543920) | Uzasadnienie
 - 2025-06-26 | SO | [II AKa 102/25](https://www.saos.org.pl/judgments/537542) | Uzasadnienie
 - 2025-06-25 | SO | [II AKa 80/25](https://www.saos.org.pl/judgments/530373) | Uzasadnienie
@@ -1335,6 +1369,7 @@ Orzeczenia powołujące: *Ustawa z dnia 23 lutego 1991 r. o uznaniu za nieważne
 - 2016-10-28 | SO | [II AKa 54/16](https://www.saos.org.pl/judgments/256208) | Uzasadnienie
 - 2015-10-21 | SO | [II AKa 147/15](https://www.saos.org.pl/judgments/357753) | Uzasadnienie
 - 2015-07-15 | SO | [II AKa 90/15](https://www.saos.org.pl/judgments/357759) | Uzasadnienie
+- 2026-03-30 | SO | [III Ko 976/25](https://www.saos.org.pl/judgments/551415) | Wyrok
 - 2026-03-09 | SO | [IV Ko 73/25](https://www.saos.org.pl/judgments/543971) | Wyrok
 - 2025-12-12 | SO | [IV Ko 5/25](https://www.saos.org.pl/judgments/542701) | Wyrok
 - 2025-09-18 | SO | [III Ko 160/25](https://www.saos.org.pl/judgments/537955) | Wyrok
@@ -1382,6 +1417,7 @@ Orzeczenia powołujące: *Ustawa z dnia 23 lutego 1991 r. o uznaniu za nieważne
 - 2025-10-06 | SO | [III Ko 160/25](https://www.saos.org.pl/judgments/537954) | Uzasadnienie
 - 2024-07-15 | SO | [II Ca 2724/21](https://www.saos.org.pl/judgments/501878) | Uzasadnienie
 - 2024-05-13 | SO | [IV Ko 77/23](https://www.saos.org.pl/judgments/508654) | Uzasadnienie
+- 2023-11-10 | SO | [VI Ko 66/23](https://www.saos.org.pl/judgments/549926) | Uzasadnienie
 - 2023-07-17 | SO | [IV Ko 52/22](https://www.saos.org.pl/judgments/491729) | Uzasadnienie
 - 2023-06-05 | SO | [IV Ko 6/23](https://www.saos.org.pl/judgments/489326) | Uzasadnienie
 - 2022-05-31 | SO | [III Ca 334/22](https://www.saos.org.pl/judgments/476292) | Uzasadnienie
@@ -1512,8 +1548,10 @@ Orzeczenia powołujące: *Ustawa z dnia 23 lutego 1991 r. o uznaniu za nieważne
 
 - 2014-03-07 | SN | [IV CSK 437/13](https://www.saos.org.pl/judgments/104626) | Postanowienie
 
-## (ogólnie) (102)
+## (ogólnie) (105)
 
+- 2026-11-02 | SO | [I ACa 3985/23](https://www.saos.org.pl/judgments/556138) | Wyrok
+- 2026-04-10 | SO | [II AKa 49/26](https://www.saos.org.pl/judgments/552549) | Wyrok
 - 2025-06-18 | SO | [II AKa 102/25](https://www.saos.org.pl/judgments/537541) | Wyrok
 - 2025-01-16 | SO | [II AKa 248/24](https://www.saos.org.pl/judgments/539183) | Wyrok
 - 2025-01-16 | SO | [II AKa 223/24](https://www.saos.org.pl/judgments/539179) | Wyrok
@@ -1608,6 +1646,7 @@ Orzeczenia powołujące: *Ustawa z dnia 23 lutego 1991 r. o uznaniu za nieważne
 - 2002-10-03 | SO | [II AKa 261/02](https://www.saos.org.pl/judgments/137116) | Wyrok
 - 2002-07-18 | SO | [II AKa 211/02](https://www.saos.org.pl/judgments/137114) | Wyrok
 - 1999-06-24 | SO | [II AKa 106/99](https://www.saos.org.pl/judgments/137397) | Wyrok
+- 2026-06-02 | SO | [II AKz 416/26](https://www.saos.org.pl/judgments/556939) | Postanowienie
 - 2015-05-26 | SO | [I ACz 442/15](https://www.saos.org.pl/judgments/156907) | Postanowienie
 - 2026-02-12 | SO | [II AKa 273/25](https://www.saos.org.pl/judgments/544500) | Uzasadnienie
 - 2023-02-21 | SO | [II AKa 287/22](https://www.saos.org.pl/judgments/485218) | Uzasadnienie

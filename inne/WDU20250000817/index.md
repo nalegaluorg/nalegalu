@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 13 czerwca 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o Agencji Mienia Wojskowego
 
+*USTAWA z dnia 10 lipca 2015 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2025 poz. 817 |
@@ -22,17 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-06-13 |
 | Data wydania | 2025-06-23 |
-| Ostatnia zmiana | 2025-06-25 |
+| Ostatnia zmiana | 2026-12-15 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000817) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/817/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 10 lipca 2015 r. o Agencji Mienia Wojskowego (Dz. U. z 2024 r. poz. 98), z uwzględnieniem zmian wprowadzonych:
-1) ustawą z dnia 5 grudnia 2024 r. o ochronie ludności i obronie cywilnej (Dz. U. poz. 1907),
-2) ustawą z dnia 4 kwietnia 2025 r. o zmianie ustawy o Agencji Mienia Wojskowego (Dz. U. poz. 603) oraz zmian wynikających z przepisów ogłoszonych przed dniem 11 czerwca 2025 r.
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje:
-1) art. 203 i art. 212 ustawy z dnia 5 grudnia 2024 r. o ochronie ludności i obronie cywilnej (Dz. U. poz. 1907), które stanowią: „ Art. 203. Fundusz Modernizacji Bezpieczeństwa Publicznego, o którym mowa w ustawie zmienianej w art. 194, staje się Funduszem Modernizacji Bezpieczeństwa Publicznego i Ochrony Ludności.” „Art. 212. Ustawa wchodzi w życie z dniem 1 stycznia 2025 r., z wyjątkiem: 1) art. 16, art. 156, art. 198 i art. 199, które wchodzą w życie z dniem następującym po dniu ogłoszenia; 2) art. 76 ust. 5 i art. 78 ust. 2, które wchodzą w życie po upływie roku od dnia ogłoszenia; 3) art. 11 ust. 3 pkt 3, art. 45–48, art. 189 oraz art. 211, które wchodzą w życie z dniem 1 stycznia 2026 r.; 4) art. 187, który wchodzi w życie z dniem 1 stycznia 2027 r.”;
-2) art. 2 ustawy z dnia 4 kwietnia 2025 r. o zmianie ustawy o Agencji Mienia Wojskowego (Dz. U. poz. 603), który stanowi: „ Art. 2. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”. Marszałek Sejmu: S. Hołownia
-USTAWA z dnia 10 lipca 2015 r.
-o Agencji Mienia Wojskowego
 
 #### Rozdział 1 Przepisy ogólne
 
@@ -131,7 +124,7 @@ o Agencji Mienia Wojskowego
 
 **Art. 7b.**
 
-- **5)** 1. Do zadań własnych Agencji należy organizowanie wspólnie z jednostkami organizacyjnymi podległymi Ministrowi Obrony Narodowej lub przez niego nadzorowanymi jako podmiotami współdziałającymi przedsięwzięć związanych z promocją Sił Zbrojnych Rzeczypospolitej Polskiej, w tym pokazów lotniczych.
+1. Do zadań własnych Agencji należy organizowanie wspólnie z jednostkami organizacyjnymi podległymi Ministrowi Obrony Narodowej lub przez niego nadzorowanymi jako podmiotami współdziałającymi przedsięwzięć związanych z promocją Sił Zbrojnych Rzeczypospolitej Polskiej, w tym pokazów lotniczych.
 
 2. W celu realizacji przedsięwzięć, o których mowa w ust. 1, Agencja może zawierać stosowne porozumienia, w szczególności z jednostkami samorządu terytorialnego, administracją rządową, organizacjami pozarządowymi w rozumieniu art. 3 ust. 2 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2024 r. poz. 1491, 1761 i 1940) i podmiotami, o których mowa w art. 3 ust. 3 tej ustawy, podmiotami określonymi w art. 7 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, z późn. zm. ) oraz z podmiotami określonymi w art. 4 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236, 1222 i 1871 oraz z 2025 r. poz. 222, 621 i 622). Realizacja tych porozumień będzie odbywała się ze środków własnych podmiotów uczestniczących w przedsięwzięciach, o których mowa w ust. 1.
 
@@ -384,16 +377,16 @@ o Agencji Mienia Wojskowego
 
 - **1)** sfinansowanie lub dofinansowanie kosztów inwestycji wynikających z potrzeb Sił Zbrojnych Rzeczypospolitej Polskiej z części budżetu państwa, której dysponentem jest Minister Obrony Narodowej;
 - **2)** przejęcie kompleksów magazynowych w wysokości równej środkom finansowym na pokrycie kosztów, o których mowa w art. 45 ust. 2 zdanie drugie, zamieszczonym w części budżetu państwa, której dysponentem jest Minister Obrony Narodowej;
-- **3)** sfinansowanie realizacji zadań dotyczących:
+- **3)** sfinansowanie realizacji zadań dotyczących: poz. 1203, 1596 i 2533, z 2005 r. poz. 290, z 2008 r. poz. 299 oraz z 2010 r. poz. 143),
     - **a)** planowania i realizowania inwestycji i remontów, w tym zakupów i ulepszeń budynków, lokali mieszkalnych i internatów oraz związanej z nimi infrastruktury, a także zakupów środków trwałych i wartości niematerialnych i prawnych, w tym spłaty zobowiązań wraz z kosztami ich obsługi zaciągniętych na te cele,
-    - **b)** wypłacania osobom uprawnionym świadczeń pieniężnych w postaci: – odprawy mieszkaniowej, – świadczenia mieszkaniowego, – świadczenia finansowego umożliwiającego pokrycie kosztów najmu lokalu mieszkalnego, wypłacanego na podstawie art. 49 ustawy z dnia 22 czerwca 1995 r. o zakwaterowaniu Sił Zbrojnych Rzeczypospolitej Polskiej, w brzmieniu obowiązującym do dnia 30 czerwca 2004 r., – zryczałtowanego ekwiwalentu wypłacanego na podstawie przepisów art. 24 ust. 6 ustawy z dnia 22 czerwca 1995 r. o zakwaterowaniu Sił Zbrojnych Rzeczypospolitej Polskiej w brzmieniu obowiązującym do dnia 30 czerwca 2010 r., – ekwiwalentu pieniężnego w zamian za rezygnację z osobnej kwatery stałej, o którym mowa w art. 22 ust. 2 ustawy z dnia 16 kwietnia 2004 r. o zmianie ustawy o zakwaterowaniu Sił Zbrojnych Rzeczypospolitej Polskiej oraz niektórych innych ustaw (Dz. U. poz. 1203, 1596 i 2533, z 2005 r. poz. 290, z 2008 r. poz. 299 oraz z 2010 r. poz. 143),
+    - **b)** wypłacania osobom uprawnionym świadczeń pieniężnych w postaci: – odprawy mieszkaniowej, – świadczenia mieszkaniowego, – świadczenia finansowego umożliwiającego pokrycie kosztów najmu lokalu mieszkalnego, wypłacanego na podstawie art. 49 ustawy z dnia 22 czerwca 1995 r. o zakwaterowaniu Sił Zbrojnych Rzeczypospolitej Polskiej, w brzmieniu obowiązującym do dnia 30 czerwca 2004 r., – zryczałtowanego ekwiwalentu wypłacanego na podstawie przepisów art. 24 ust. 6 ustawy z dnia 22 czerwca 1995 r. o zakwaterowaniu Sił Zbrojnych Rzeczypospolitej Polskiej w brzmieniu obowiązującym do dnia 30 czerwca 2010 r., – ekwiwalentu pieniężnego w zamian za rezygnację z osobnej kwatery stałej, o którym mowa w art. 22 ust. 2 ustawy z dnia 16 kwietnia 2004 r. o zmianie ustawy o zakwaterowaniu Sił Zbrojnych Rzeczypospolitej Polskiej oraz niektórych innych ustaw (Dz. U.
     - **c)** pokrycia kosztów zakupu lokalu mieszkalnego pozyskanego przez Agencję w przypadku braku w zasobie mieszkaniowym i internatowym Agencji, w miejscowości wybranej przez osoby, o których mowa w art. 23 ust. 3 ustawy z dnia 22 czerwca 1995 r. o zakwaterowaniu Sił Zbrojnych Rzeczypospolitej Polskiej, lokalu mieszkalnego odpowiadającego uprawnieniom żołnierza w dniu jego śmierci,
     - **d)** pokrycia kosztów leasingu lub najmu lokali mieszkalnych przydzielanych żołnierzom zawodowym na podstawie decyzji o przydziale lokali mieszkalnych, pomniejszonych o przychody należne z tytułu opłat za używanie kwater,
     - **e)** pokrycia kosztów remontu kwatery wraz z pomieszczeniami przynależnymi oraz instalacji i urządzeń technicznych należących do ich wyposażenia,
     - **f)** pokrycia kosztów wymiany lub remontu wyposażenia i urządzeń technicznych zużytych w procesie eksploatacji kwater,
     - **g)** pokrycia kosztów opróżnienia i przeniesienia żołnierza zawodowego z lokalu mieszkalnego do wskazanego mu lokalu zamiennego na czas trwania remontu, oznaczony i podany do wiadomości, nie dłużej jednak niż na rok, jeżeli rodzaj naprawy tego wymaga, a konieczność naprawy nie powstała z winy osób zajmujących lokal mieszkalny,
     - **h)** pokrycia kosztów zajmowania internatów i kwater internatowych przez żołnierzy, o których mowa w art. 51 ust. 1 pkt 1 i 2 ustawy z dnia 22 czerwca 1995 r. o zakwaterowaniu Sił Zbrojnych Rzeczypospolitej Polskiej,
-    - **i)** pokrycia kosztów związanych z obsługą zadań, o których mowa w lit. a–h,
+    - **i)** pokrycia kosztów związanych z obsługą zadań, o których mowa w lit. a– h,
     - **j)** pokrycia kosztów wynikających z realizacji zadań, o których mowa w art. 9 ust. 1 pkt 11;
 
 - **4)** partycypacja w kosztach budowy budynków, lokali mieszkalnych i internatów oraz związanej z nimi infrastruktury;
@@ -446,7 +439,7 @@ o Agencji Mienia Wojskowego
 
 **Art. 31.**
 
-- **9)** 1. Fundusz Modernizacji Bezpieczeństwa Publicznego i Ochrony Ludności jest państwowym funduszem celowym, którego dysponentem jest minister właściwy do spraw wewnętrznych.
+1. Fundusz Modernizacji Bezpieczeństwa Publicznego i Ochrony Ludności jest państwowym funduszem celowym, którego dysponentem jest minister właściwy do spraw wewnętrznych.
 
 2. Przychodami Funduszu Modernizacji Bezpieczeństwa Publicznego i Ochrony Ludności są:
 
@@ -471,9 +464,7 @@ o Agencji Mienia Wojskowego
 
 8. Koszty obsługi Funduszu Modernizacji Bezpieczeństwa Publicznego i Ochrony Ludności są pokrywane ze środków Funduszu Modernizacji Bezpieczeństwa Publicznego i Ochrony Ludności.
 
-**Art. 32.**
-
-- **9)** Środki pieniężne należne Funduszowi Wsparcia Sił Zbrojnych oraz Funduszowi Modernizacji Bezpieczeństwa Publicznego i Ochrony Ludności Agencja przekazuje w terminie do 30. dnia miesiąca następującego po danym kwartale, w wysokości nie mniejszej niż 80 % kwoty odpisu za dany kwartał. Agencja dokonuje rozliczenia rocznego w terminie do dnia 30 kwietnia roku następnego.
+**Art. 32.** Środki pieniężne należne Funduszowi Wsparcia Sił Zbrojnych oraz Funduszowi Modernizacji Bezpieczeństwa Publicznego i Ochrony Ludności Agencja przekazuje w terminie do 30. dnia miesiąca następującego po danym kwartale, w wysokości nie mniejszej niż 80 % kwoty odpisu za dany kwartał. Agencja dokonuje rozliczenia rocznego w terminie do dnia 30 kwietnia roku następnego.
 
 **Art. 33.** Agencja tworzy następujące fundusze:
 
@@ -554,7 +545,8 @@ o Agencji Mienia Wojskowego
 
 1. Należności pieniężne przysługujące Agencji mogą być umarzane w całości lub w części w razie wystąpienia co najmniej jednego z następujących przypadków:
 
-- **1)** dłużnik, będący osobą fizyczną, zmarł i do dnia śmierci nie ustalono składników majątkowych lub ustalono składniki majątkowe, do których prawo ustało wraz ze śmiercią dłużnika lub posiadał wyłącznie składniki majątkowe niepodlegające egzekucji sądowej lub administracyjnej, na podstawie odpowiednio art. 829–833 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2024 r. poz. 1568 i 1841 oraz z 2025 r. poz. 620) lub art. 8–10 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2025 r. poz. 132 i 620), oraz przedmioty codziennego użytku domowego;
+- **1)** dłużnik, będący osobą fizyczną, zmarł i do dnia śmierci nie ustalono składników majątkowych lub ustalono składniki majątkowe, do których prawo ustało wraz ze śmiercią dłużnika lub posiadał wyłącznie składniki majątkowe niepodlegające egzekucji sądowej lub administracyjnej, na podstawie odpowiednio art. 829–833 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2024 r. poz. 1568 i 1841 oraz z 2025 r. poz. 620) lub art. 8–10 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2025 r. poz. 132 i
+- **620)** , oraz przedmioty codziennego użytku domowego;
 - **2)** dłużnik, będący osobą fizyczną, posiada wyłącznie składniki majątkowe niepodlegające egzekucji sądowej lub administracyjnej, na podstawie odpowiednio art. 829–833 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego lub art. 8–10 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji, oraz przedmioty codziennego użytku domowego albo egzekucja należności spowodowałaby istotne zagrożenie dla dalszej egzystencji osoby dłużnika lub członków jego rodziny;
 - **3)** dłużnik został wykreślony z właściwego rejestru, a odpowiedzialność za zobowiązania podmiotu wykreślonego ponosi Skarb Państwa;
 - **4)** w stosunku do dłużnika zapadło prawomocne orzeczenie w postępowaniu upadłościowym świadczące o braku majątku dłużnika, a do zapłaty należności nie są zobowiązane osoby trzecie;
@@ -760,7 +752,7 @@ o Agencji Mienia Wojskowego
 - **7)** sprzedaży jednostkom samorządu terytorialnego, a także samorządowym jednostkom organizacyjnym, na ich wniosek, nieruchomości lub ich części stanowiących przedmiot najmu przez te podmioty;
 - **8)** sprzedaży, likwidacji lub utylizacji mienia ruchomego.
 
-2. Prezes Agencji, na wniosek Ministra Obrony Narodowej złożony w porozumieniu z ministrem właściwym do spraw gospodarki, może nieodpłatnie, w drodze umowy, przekazać na własność zarządzającemu specjalną strefą ekonomiczną w rozumieniu ustawy z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych (Dz. U. z 2023 r. poz. 1604) nieruchomości przeznaczone w miejscowym planie zagospodarowania przestrzennego na cele inwestycyjne. Koszty związane z przygotowaniem geodezyjnym i prawnym nieruchomości ponosi zarządzający.
+2. [Prezes Agencji, na wniosek Ministra Obrony Narodowej złożony w porozumieniu z ministrem właściwym do spraw gospodarki, może nieodpłatnie, w drodze umowy, przekazać na własność zarządzającemu specjalną strefą ekonomiczną w rozumieniu ustawy z dnia 20 października 1994 r. o specjalnych strefach ekonomicznych (Dz. U. z 2023 r. poz. 1604) nieruchomości przeznaczone w miejscowym planie zagospodarowania przestrzennego na cele inwestycyjne.] <Prezes Agencji, na wniosek Ministra Obrony Narodowej złożony w porozumieniu z ministrem właściwym do spraw gospodarki, może nieodpłatnie, w drodze umowy, przekazać na własność zarządzającemu obszarem w rozumieniu art. 2 pkt 4 ustawy z dnia 10 maja 2018 r. o wspieraniu nowych inwestycji (Dz. U. z 2025 r. poz. 469 oraz z 2026 r. poz. 1542) nieruchomości przeznaczone w miejscowym planie zagospodarowania przestrzennego na cele inwestycyjne.
 
 3. Mienie ruchome przydatne do celów ochrony przeciwpożarowej, likwidacji skutków klęsk żywiołowych i zagrożeń środowiska oraz do innych celów związanych z bezpieczeństwem państwa Agencja może sprzedawać, w drodze przetargu ograniczonego, jednostkom samorządu terytorialnego oraz prowadzącym działalność statutową w tym zakresie stowarzyszeniom i fundacjom, a także przedsiębiorcom wykonującym zadania w dziedzinie obronności i bezpieczeństwa państwa.
 
@@ -778,9 +770,7 @@ o Agencji Mienia Wojskowego
 
 3. Ogłoszenie o przetargu podlega publikacji na stronie internetowej Agencji i w Biuletynie Informacji Publicznej Agencji.
 
-**Art. 56a.**
-
-- **14)** Minister Obrony Narodowej, na podstawie uchwały Rady Ministrów, może, za pośrednictwem Agencji, zbyć lub nieodpłatnie przekazać siłom zbrojnym państw obcych wskazane w tej uchwale mienie ruchome Skarbu Państwa lub produkty podwójnego zastosowania w rozumieniu art. 2 pkt 1 rozporządzenia 2021/821, i uzbrojenie, o którym mowa w art. 3 pkt 2 ustawy z dnia 29 listopada 2000 r. o obrocie z zagranicą towarami, technologiami i usługami o znaczeniu strategicznym dla bezpieczeństwa państwa, a także dla utrzymania międzynarodowego pokoju i bezpieczeństwa.
+**Art. 56a.** Minister Obrony Narodowej, na podstawie uchwały Rady Ministrów, może, za pośrednictwem Agencji, zbyć lub nieodpłatnie przekazać siłom zbrojnym państw obcych wskazane w tej uchwale mienie ruchome Skarbu Państwa lub produkty podwójnego zastosowania w rozumieniu art. 2 pkt 1 rozporządzenia 2021/821, i uzbrojenie, o którym mowa w art. 3 pkt 2 ustawy z dnia 29 listopada 2000 r. o obrocie z zagranicą towarami, technologiami i usługami o znaczeniu strategicznym dla bezpieczeństwa państwa, a także dla utrzymania międzynarodowego pokoju i bezpieczeństwa.
 
 **Art. 57.**
 
@@ -792,7 +782,7 @@ o Agencji Mienia Wojskowego
 
 **Art. 57a.**
 
-- **17)** 1. Określenie wartości przekazywanego mienia, o której mowa w art. 47 ust. 5 pkt 3, a także wartości nieodpłatnie przekazywanego mienia, wskazanego w art. 56a lub art. 57, odbywa się według wartości rynkowej z uwzględnieniem zużycia fizycznego lub ekonomicznego wynikającego z postępu techniczno-ekonomicznego.
+1. Określenie wartości przekazywanego mienia, o której mowa w art. 47 ust. 5 pkt 3, a także wartości nieodpłatnie przekazywanego mienia, wskazanego w art. 56a lub art. 57, odbywa się według wartości rynkowej z uwzględnieniem zużycia fizycznego lub ekonomicznego wynikającego z postępu techniczno-ekonomicznego.
 
 2. W przypadku zbycia mienia na podstawie art. 56a lub art. 57, cena zbycia może obejmować w szczególności wartość zbywanego mienia, wysokość kosztów poniesionych przez Agencję, wysokość podatków oraz wysokość nakładów poniesionych na badania i rozwój zbywanego mienia.
 

@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2008-05-09 |
 | Data wydania | 2008-06-09 |
-| Ostatnia zmiana | 2026-06-01 |
+| Ostatnia zmiana | 2026-12-03 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20080980634) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2008/634/text.pdf) |
 
 **Art. 1.** Ustawa określa:
@@ -91,16 +91,16 @@ source: pdf
 
 **Art. 5a.**
 
-1. Zadaniem Agencji jest również udzielanie pomocy finansowej podmiotom określonym w art. 3 ust. 2 i ust. 3 pkt 1 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2024 r. poz. 1491, 1761 i 1940) na sfinansowanie kosztów podatku od towarów i usług:
+1. Zadaniem Agencji jest również udzielanie pomocy finansowej podmiotom określonym w art. 3 ust. 2 i ust. 3 pkt 1 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2025 r. poz. 1338) na sfinansowanie kosztów podatku od towarów i usług:
 
 - **1)** z tytułu zakupu towarów i usług będących kosztami kwalifikowalnymi ponoszonych w związku z realizacją przedsięwzięcia związanego z nieodpłatnym przechowywaniem, przetwarzaniem, redystrybucją żywności na cele społeczne i bezpłatnych posiłków;
-- **2)** niekwalifikujących się do finansowania ze środków planu rozwojowego w rozumieniu art. 5 pkt 7aa ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju (Dz. U. z 2025 r. poz. 198) w związku z realizacją przedsięwzięcia, o którym mowa w pkt 1.
+- **2)** niekwalifikujących się do finansowania ze środków planu rozwojowego w rozumieniu art. 5 pkt 7aa ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju (Dz. U. z 2025 r. poz. 198 i 1846) w związku z realizacją przedsięwzięcia, o którym mowa w pkt 1.
 
 2. Pomoc, o której mowa w ust. 1, jest udzielana, jeżeli podmiot ubiegający się o tę pomoc zawarł umowę o objęciu przedsięwzięcia określonego w ust. 1 wsparciem na podstawie art. 14lzh ust. 1 ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju.
 
 3. Pomoc, o której mowa w ust. 1, jest udzielana na wniosek podmiotu określonego w art. 3 ust. 2 i ust. 3 pkt 1 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie na podstawie umowy, która określa co najmniej warunki wypłaty tej pomocy oraz jej rozliczenia.
 
-4. Wypłata pomocy, o której mowa w ust. 1, następuje na wniosek podmiotu określonego w art. 3 ust. 2 i ust. 3 pkt 1 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie w kwocie wynikającej z faktur w rozumieniu art. 2 pkt 31 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2025 r. poz. 775, 894, 896 i 1203), uwzględnionych przez ten podmiot we wniosku o płatność ze środków planu rozwojowego w rozumieniu art. 5 pkt 7aa ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju w terminach określonych w umowie, o której mowa w ust. 2.
+4. Wypłata pomocy, o której mowa w ust. 1, następuje na wniosek podmiotu określonego w art. 3 ust. 2 i ust. 3 pkt 1 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie w kwocie wynikającej z faktur w rozumieniu art. 2 pkt 31 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2025 r. poz. 775, z późn. zm. ), uwzględnionych przez ten podmiot we wniosku o płatność ze środków planu rozwojowego w rozumieniu art. 5 pkt 7aa ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju w terminach określonych w umowie, o której mowa w ust. 2.
 
 **Art. 6.**
 
@@ -184,10 +184,10 @@ source: pdf
 
 5. Można odstąpić od ustalenia kwot należności, o których mowa w ust. 1 pkt 3 lit. b–d, oraz odsetek i kwot, o których mowa w art. 49 ust. 3 rozporządzenia Komisji (WE) nr 612/2009 z dnia 7 lipca 2009 r. ustanawiającego wspólne szczegółowe zasady stosowania systemu refundacji wywozowych do produktów rolnych (Dz. Urz. UE L 186 z 17.07.2009, str. 1, z późn. zm. ), w przypadku gdy kwota każdej z tych należności nie jest wyższa od kwoty stanowiącej równowartość 100 euro przeliczonej na złote według kursu euro ustalonego zgodnie z art. 40 rozporządzenia delegowanego Komisji (UE) nr 907/2014 z dnia 11 marca 2014 r. uzupełniającego rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1306/2013 w odniesieniu do agencji płatniczych i innych organów, zarządzania finansami, rozliczania rachunków, zabezpieczeń oraz stosowania euro.
 
-6. Do należności, o których mowa w ust. 1 pkt 3 lit. b–d, stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111, z późn. zm. ):
+6. Do należności, o których mowa w ust. 1 pkt 3 lit. b–d, stosuje się odpowiednio przepisy działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622, 825, 846 i 875):
 
 - **1)** z wyjątkiem przepisów dotyczących umarzania należności, odraczania płatności, rozkładania płatności na raty oraz zaokrąglania należności, z tym że, o ile przepisy odrębne dotyczące odzyskiwania poszczególnych płatności nie stanowią inaczej, termin, o którym mowa w art. 47 § 1 ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa, wynosi 60 dni;
-- **2)** przy czym bieg terminu przedawnienia tych należności ulega przerwaniu także w dniu doręczenia dłużnikowi upomnienia, o którym mowa w art. 15 § 1 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2025 r. poz. 132 i 620); w takim przypadku bieg terminu przedawnienia biegnie na nowo od dnia następującego po dniu, w którym doręczono upomnienie.
+- **2)** przy czym bieg terminu przedawnienia tych należności ulega przerwaniu także w dniu doręczenia dłużnikowi upomnienia, o którym mowa w art. 15 § 1 ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2026 r. poz. 268, 516 i 739); w takim przypadku bieg terminu przedawnienia biegnie na nowo od dnia następującego po dniu, w którym doręczono upomnienie.
 
 7. Uprawnienia organu podatkowego określone w ustawie, o której mowa w ust. 6 pkt 1, przysługują organowi, o którym mowa w ust. 4.
 
@@ -287,7 +287,7 @@ source: pdf
 1. Powołanie na stanowiska:
 
 - **1)** o których mowa w art. 8 ust. 4 i art. 9 ust. 4,
-- **2)** kierowników biur w oddziałach regionalnych i ich zastępców – jest równoznaczne z nawiązaniem stosunku pracy na podstawie powołania w rozumieniu przepisów ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277 i 807).
+- **2)** kierowników biur w oddziałach regionalnych i ich zastępców – jest równoznaczne z nawiązaniem stosunku pracy na podstawie powołania w rozumieniu przepisów ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, 807, 1423 i 1661 oraz z 2026 r. poz. 25 i 473).
 
 2. Jeżeli przepisy ustawy nie stanowią inaczej, czynności z zakresu prawa pracy w odniesieniu do Prezesa Agencji wykonuje minister właściwy do spraw rozwoju wsi.
 
@@ -354,7 +354,7 @@ source: pdf
 
 2. Uwierzytelnienie w systemie teleinformatycznym Agencji następuje:
 
-- **1)** w sposób określony w art. 20a ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2024 r. poz. 1557 i 1717 oraz z 2025 r. poz. 1006, 1019 i 1158) lub
+- **1)** w sposób określony w art. 20a ust. 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703 oraz z 2026 r. poz. 160) lub
 - **2)** za pomocą loginu i kodu dostępu do systemu teleinformatycznego Agencji.
 
 3. Jeżeli postępowanie administracyjne lub inne postępowanie zostało wszczęte na wniosek złożony za pomocą systemu teleinformatycznego Agencji, wymiany korespondencji dotyczącej postępowania, w tym składania pism przez stronę postępowania i doręczania pism stronie postępowania, oraz wykonywania przez stronę postępowania innych czynności dotyczących postępowania, w tym podpisywania dokumentów, dokonuje się za pomocą systemu teleinformatycznego Agencji zgodnie z ust. 7, pod warunkiem że strona tego postępowania wyraziła na to zgodę za pomocą tego systemu.
@@ -364,7 +364,7 @@ source: pdf
 - **1)** równoznaczna z żądaniem doręczania pism stronie postępowania za pomocą systemu teleinformatycznego Agencji;
 - **2)** skuteczna, jeżeli strona postępowania została pouczona o skutkach jej wyrażenia, w szczególności o tym, że wymiana korespondencji dotyczącej postępowania oraz wykonywanie przez stronę postępowania innych czynności dotyczących postępowania będą dokonywane zgodnie z ust. 7.
 
-5. Warunek, o którym mowa w ust. 3, nie ma zastosowania do postępowań w sprawach dotyczących pomocy, do której mają zastosowanie przepisy rozdziałów 5 i 8 ustawy z dnia 8 lutego 2023 r. o Planie Strategicznym dla Wspólnej Polityki Rolnej na lata 2023–2027 (Dz. U. z 2024 r. poz. 1741 oraz z 2025 r. poz. 321).
+5. Warunek, o którym mowa w ust. 3, nie ma zastosowania do postępowań w sprawach dotyczących pomocy, do której mają zastosowanie przepisy rozdziałów 5 i 8 ustawy z dnia 8 lutego 2023 r. o Planie Strategicznym dla Wspólnej Polityki Rolnej na lata 2023–2027 (Dz. U. z 2024 r. poz. 1741, z 2025 r. poz. 321 oraz z 2026 r. poz. 305).
 
 6. W postępowaniach dotyczących pomocy, do której mają zastosowanie przepisy rozdziałów 5 i 8 ustawy z dnia 8 lutego 2023 r. o Planie Strategicznym dla Wspólnej Polityki Rolnej na lata 2023–2027, oraz w postępowaniach, w których strona postępowania wyraziła zgodę, o której mowa w ust. 3, strona postępowania, jej pełnomocnik lub jej przedstawiciel podają za pomocą systemu teleinformatycznego Agencji numer telefonu lub adres poczty elektronicznej.
 
@@ -387,12 +387,12 @@ source: pdf
 - **9)** decyzje administracyjne, postanowienia oraz inne pisma doręczane stronie, sporządzone z wykorzystaniem systemu teleinformatycznego Agencji, mogą zamiast podpisu zawierać imię i nazwisko wraz ze stanowiskiem służbowym osoby upoważnionej do ich wydania;
 - **10)** w przypadku ustanowienia pełnomocnika, a także w przypadku gdy strona postępowania działa przez przedstawiciela, wystawiane przez system teleinformatyczny Agencji potwierdzenie złożenia pisma oraz wykonania innej czynności dotyczącej postępowania, a także wystawiane przez ten system zawiadomienie o otrzymaniu pisma w tym systemie oraz potwierdzenie otrzymania tego pisma, otrzymuje odpowiednio pełnomocnik lub przedstawiciel strony postępowania za pomocą tego systemu.
 
-8. W przypadku gdy kopie dokumentów, o których mowa w ust. 7 pkt 2 lit. b, nie zostały dołączone do wniosku złożonego za pomocą systemu teleinformatycznego Agencji, dokumenty te można złożyć bezpośrednio w jednostce organizacyjnej Agencji albo podmiotu wdrażającego w rozumieniu art. 2 pkt 22 ustawy z dnia 8 lutego 2023 r. o Planie Strategicznym dla Wspólnej Polityki Rolnej na lata 2023– 2027 lub nadać w placówce pocztowej operatora pocztowego w rozumieniu art. 3 pkt 12 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2025 r. poz. 366 i 820) lub w placówce podmiotu zajmującego się doręczaniem korespondencji na terenie Unii Europejskiej, albo wysłać na adres do doręczeń elektronicznych, o którym mowa w art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2024 r. poz. 1045 i 1841).
+8. W przypadku gdy kopie dokumentów, o których mowa w ust. 7 pkt 2 lit. b, nie zostały dołączone do wniosku złożonego za pomocą systemu teleinformatycznego Agencji, dokumenty te można złożyć bezpośrednio w jednostce organizacyjnej Agencji albo podmiotu wdrażającego w rozumieniu art. 2 pkt 22 ustawy z dnia 8 lutego 2023 r. o Planie Strategicznym dla Wspólnej Polityki Rolnej na lata 2023– 2027 lub nadać w placówce pocztowej operatora pocztowego w rozumieniu art. 3 pkt 12 ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe (Dz. U. z 2026 r. poz. 558) lub w placówce podmiotu zajmującego się doręczaniem korespondencji na terenie Unii Europejskiej, albo wysłać na adres do doręczeń elektronicznych, o którym mowa w art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2026 r. poz. 3 i 507).
 
 9. Zawarcie umowy za pomocą systemu teleinformatycznego Agencji jest dokonywane zgodnie z następującymi regułami:
 
 - **1)** Agencja albo podmiot wdrażający w rozumieniu art. 2 pkt 22 ustawy z dnia 8 lutego 2023 r. o Planie Strategicznym dla Wspólnej Polityki Rolnej na lata 2023–2027 przekazuje stronie postępowania za pomocą tego systemu pismo zawierające oświadczenie woli zawarcia umowy przez Agencję albo ten podmiot wraz z umową oraz wezwaniem strony postępowania do zawarcia tej umowy;
-- **2)** jeżeli strona postępowania zgadza się na zawarcie umowy, składa oświadczenie woli zawarcia umowy przez ponowne uwierzytelnienie w tym systemie zgodnie z ust. 1 i 2 nie później niż przed upływem 14 dni od dnia otrzymania pisma, o którym mowa w pkt 1;
+- **2)** jeżeli strona postępowania zgadza się na zawarcie umowy, składa oświadczenie woli zawarcia umowy przez ponowne uwierzytelnienie w tym systemie zgodnie z ust. 1 i 2 niepóźniej niż przed upływem 14 dni od dnia otrzymania pisma, o którym mowa w pkt 1;
 - **3)** dniem zawarcia umowy jest data złożenia oświadczenia woli zawarcia umowy przez stronę postępowania.
 
 10. Przepisu ust. 9 nie stosuje się do sposobu zawierania umowy o objęcie przedsięwzięcia wsparciem z planu rozwojowego w rozumieniu art. 5 pkt 7aa ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju.
@@ -416,11 +416,11 @@ source: pdf
 1a. Nie wymaga przeprowadzenia naboru:
 
 - **1)** zatrudnienie osoby na zastępstwo w związku z usprawiedliwioną nieobecnością pracownika Agencji;
-- **2)** nawiązanie stosunku pracy na okres nie dłuższy niż 6 miesięcy z osobą, która ukończyła w Agencji staż w rozumieniu art. 2 pkt 44 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia (Dz. U. poz. 620).
+- **2)** nawiązanie stosunku pracy na okres niedłuższy niż 6 miesięcy z osobą, która ukończyła w Agencji staż w rozumieniu art. 2 pkt 44 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia (Dz. U. poz. 620, 1746 i 1794 oraz z 2026 r. poz. 451, 507 i 734).
 
 1b. Po zakończeniu stosunku pracy z osobami, o których mowa w ust. 1a, dalsze zatrudnienie tych osób na wolnych stanowiskach pracy w Agencji wymaga przeprowadzenia naboru.
 
-1c. Na wolne stanowisko pracy w Agencji może zostać przeniesiony pracownik urzędu obsługującego ministra właściwego do spraw rozwoju wsi, w tym będący członkiem korpusu służby cywilnej w rozumieniu art. 3 pkt 3 ustawy z dnia 21 listopada 2008 r. o służbie cywilnej (Dz. U. z 2024 r. poz. 409 oraz z 2025 r. poz. 620), w drodze porozumienia pracodawców, za zgodą tego pracownika.
+1c. Na wolne stanowisko pracy w Agencji może zostać przeniesiony pracownik urzędu obsługującego ministra właściwego do spraw rozwoju wsi, w tym będący członkiem korpusu służby cywilnej w rozumieniu art. 3 pkt 3 ustawy z dnia 21 listopada 2008 r. o służbie cywilnej (Dz. U. z 2026 r. poz. 590), w drodze porozumienia pracodawców, za zgodą tego pracownika.
 
 1d. W przypadku przeniesienia, o którym mowa w ust. 1c, z pracownikiem nawiązuje się stosunek pracy na podstawie umowy o pracę na czas nieokreślony lub na czas określony.
 
@@ -444,7 +444,7 @@ source: pdf
 
 **Art. 16.** Z przeprowadzonego naboru sporządza się protokół, który zawiera w szczególności:
 
-- **1)** wskazanie stanowiska pracy, na które był prowadzony nabór, liczbę kandydatów oraz imiona, nazwiska i adresy nie więcej niż 5 najlepszych kandydatów;
+- **1)** wskazanie stanowiska pracy, na które był prowadzony nabór, liczbę kandydatów oraz imiona, nazwiska i adresy niewięcej niż 5 najlepszych kandydatów;
 - **2)** informację o zastosowanych metodach i technikach naboru;
 - **3)** uzasadnienie dokonanego wyboru.
 
@@ -542,7 +542,7 @@ source: pdf
 - **2)** rozbudowę lub unowocześnienie istniejących systemów lub rozwiązań teleinformatycznych,
 - **3)** utrzymanie systemów lub rozwiązań teleinformatycznych – na rzecz podmiotów lub jednostek organizacyjnych nieposiadających osobowości prawnej innych niż Agencja, które realizują te zadania publiczne, na podstawie umów zawartych z tymi podmiotami lub jednostkami.
 
-3. Agencja może posiadać i obejmować udziały w spółce. Przepisu art. 49 ust. 2 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2024 r. poz. 1530, z późn. zm. ) nie stosuje się.
+3. Agencja może posiadać i obejmować udziały w spółce. Przepisu art. 49 ust. 2 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, 1844 i 1846 oraz z 2026 r. poz. 426, 635 i 680) nie stosuje się.
 
 4. Do realizacji zadań spółki określonych w ust. 1 i 2, zwanych dalej „zadaniami spółki”, stosuje się przepisy o informatyzacji działalności podmiotów realizujących zadania publiczne.
 
@@ -601,7 +601,7 @@ source: pdf
 - **1)** zobowiązanie instytucji finansowej do:
     - **a)** przekazywania Agencji uwierzytelnionego odpisu z Krajowego Rejestru Sądowego,
     - **b)** przekazywania Agencji listy osób upoważnionych do podpisywania dokumentów gwarancyjnych oraz innych dokumentów związanych z gwarancjami, zawierającej imię i nazwisko, numer dowodu osobistego, stanowisko, zakres uprawnień oraz wzór podpisu osoby upoważnionej,
-    - **c)** niezwłocznego informowania Agencji o zmianach mogących mieć wpływ na ważność dokumentów, o których mowa w lit. a i b, z tym że o zmianach informacji dotyczących osób, o których mowa w lit. b – nie później niż w terminie 3 dni od dnia wystąpienia takich zmian;
+    - **c)** niezwłocznego informowania Agencji o zmianach mogących mieć wpływ na ważność dokumentów, o których mowa w lit. a i b, z tym że o zmianach informacji dotyczących osób, o których mowa w lit. b – niepóźniej niż w terminie 3 dni od dnia wystąpienia takich zmian;
 
 - **2)** zobowiązanie Agencji do:
     - **a)** przekazywania instytucji finansowej wykazu osób uprawnionych do podpisywania wezwań do zapłaty, wraz z kartami wzorów podpisów tych osób,
@@ -657,9 +657,8 @@ source: pdf
 
 5. W przypadku, o którym mowa w art. 25 ust. 1 pkt 4 lit. b, dłużnik do wniosku o umorzenie wierzytelności Agencji dołącza, potwierdzające niezdolność do pracy w gospodarstwie rolnym:
 
-- **1)** prawomocne orzeczenie lekarza rzeczoznawcy Kasy Rolniczego Ubezpieczenia Społecznego lub orzeczenie komisji lekarskiej tej Kasy o trwałej lub okresowej całkowitej niezdolności do pracy w gospodarstwie rolnym, wydane na podstawie przepisów ustawy z dnia 20 grudnia 1990 r. o ubezpieczeniu społecznym rolników (Dz. U. z 2025 r. poz. 197, 620, 621 i 1160), albo
-- **2)** orzeczenie lekarza orzecznika, od którego nie wniesiono sprzeciwu lub co do którego nie zgłoszono zarzutu wadliwości, albo orzeczenie komisji lekarskiej o całkowitej niezdolności do pracy, wydane na podstawie przepisów ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2024 r. poz. 1631 i 1674 oraz z 2025 r. poz. 718, 769 i
-- **1159)** .
+- **1)** prawomocne orzeczenie lekarza rzeczoznawcy Kasy Rolniczego Ubezpieczenia Społecznego lub orzeczenie komisji lekarskiej tej Kasy o trwałej lub okresowej całkowitej niezdolności do pracy w gospodarstwie rolnym, wydane na podstawie przepisów ustawy z dnia 20 grudnia 1990 r. o ubezpieczeniu społecznym rolników (Dz. U. z 2025 r. poz. 1770), albo
+- **2)** orzeczenie lekarza orzecznika, od którego nie wniesiono sprzeciwu lub co do którego nie zgłoszono zarzutu wadliwości, albo orzeczenie komisji lekarskiej o całkowitej niezdolności do pracy, wydane na podstawie przepisów ustawy z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2025 r. poz. 1749 oraz z 2026 r. poz. 26 i 425).
 
 6. Jeżeli do złożonego wniosku o umorzenie wierzytelności Agencji nie dołączono wszystkich wymaganych dokumentów, Prezes Agencji zwraca się do wnioskodawcy o ich uzupełnienie w terminie 14 dni.
 
@@ -667,7 +666,7 @@ source: pdf
 
 **Art. 26a.**
 
-1. W przypadku ogłoszenia stanu zagrożenia epidemicznego albo stanu epidemii odsetki od wierzytelności Agencji naliczone na dzień dokonania wpłaty należności z tytułu tej wierzytelności, nie później jednak niż na dzień odwołania tego stanu, mogą być umorzone, nawet po odwołaniu tego stanu, w wysokości proporcjonalnej do stosunku kwoty wpłaconej należności do kwoty należności głównej pozostałej do spłaty na dzień dokonania wpłaty tej należności, pod warunkiem że kwota wpłaconej należności wynosi co najmniej 10 % kwoty należności głównej pozostałej do spłaty na dzień dokonania wpłaty wpłaconej należności.
+1. W przypadku ogłoszenia stanu zagrożenia epidemicznego albo stanu epidemii odsetki od wierzytelności Agencji naliczone na dzień dokonania wpłaty należności z tytułu tej wierzytelności, niepóźniej jednak niż na dzień odwołania tego stanu, mogą być umorzone, nawet po odwołaniu tego stanu, w wysokości proporcjonalnej do stosunku kwoty wpłaconej należności do kwoty należności głównej pozostałej do spłaty na dzień dokonania wpłaty tej należności, pod warunkiem że kwota wpłaconej należności wynosi co najmniej 10 % kwoty należności głównej pozostałej do spłaty na dzień dokonania wpłaty wpłaconej należności.
 
 2. Jeżeli wyłączną wierzytelnością Agencji jest wierzytelność z tytułu odsetek, nie stosuje się warunku określonego w ust. 1.
 
@@ -707,7 +706,7 @@ source: pdf
 
 1. Jeżeli wnioskodawcą jest dłużnik prowadzący działalność w zakresie podstawowej produkcji produktów rolnych, pomoc, o której mowa w art. 24 i art. 27 ust. 1a, stanowi pomoc de minimis w rolnictwie i może być udzielona zgodnie z przepisami rozporządzenia Komisji (UE) nr 1408/2013 z dnia 18 grudnia 2013 r. w sprawie stosowania art. 107 i 108 Traktatu o funkcjonowaniu Unii Europejskiej do pomocy de minimis w sektorze rolnym (Dz. Urz. UE L 352 z 24.12.2013, str. 9, z późn. zm. ), zwanego dalej „rozporządzeniem nr 1408/2013”, oraz przepisami o postępowaniu w sprawach dotyczących pomocy publicznej.
 
-2. W przypadku pomocy udzielanej zgodnie z przepisami rozporządzenia nr 1408/2013 do wniosku o pomoc dołącza się oświadczenie albo zaświadczenia dotyczące pomocy de minimis oraz informacje niezbędne do udzielenia tej pomocy, o których mowa w art. 37 ust. 2 pkt 1 i 3 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2025 r. poz. 468).
+2. W przypadku pomocy udzielanej zgodnie z przepisami rozporządzenia nr 1408/2013 do wniosku o pomoc dołącza się oświadczenie albo zaświadczenia dotyczące pomocy de minimis oraz informacje niezbędne do udzielenia tej pomocy, o których mowa w art. 37 ust. 2 pkt 1 i 3 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500).
 
 **Art. 28.**
 
@@ -771,7 +770,7 @@ source: pdf
 
 4a. Jeżeli kwota nienależnie lub nadmiernie pobranych środków publicznych, o których mowa w ust. 1, ustalona w decyzji, o której mowa w ust. 3 pkt 1, przekracza wysokość płatności lub pomocy finansowej ze środków publicznych, o których mowa w ust. 1, przyznanej w tej decyzji, ta kwota podlega potrąceniu z bezspornej i wymagalnej wierzytelności lub należności dłużnika z tytułu płatności lub pomocy finansowej ze środków publicznych, o których mowa w ust. 1, przez 3 lata kalendarzowe od wypłaty tej kwoty.
 
-5. Przepisów ust. 1–3 nie stosuje się w przypadkach, o których mowa w art. 28a ustawy z dnia 7 marca 2007 r. o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich w ramach Programu Rozwoju Obszarów Wiejskich na lata 2007–2013 (Dz. U. z 2023 r. poz. 1105) i art. 44 ust. 3 ustawy z dnia 20 lutego 2015 r. o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich w ramach Programu Rozwoju Obszarów Wiejskich na lata 2014–2020 (Dz. U. z 2023 r. poz. 2298).
+5. Przepisów ust. 1–3 nie stosuje się w przypadkach, o których mowa w art. 28a ustawy z dnia 7 marca 2007 r. o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich w ramach Programu Rozwoju Obszarów Wiejskich na lata 2007–2013 (Dz. U. z 2023 r. poz. 1105) i art. 44 ust. 3 ustawy z dnia 20 lutego 2015 r. o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich w ramach Programu Rozwoju Obszarów Wiejskich na lata 2014–2020 (Dz. U. z 2023 r. poz. 2298 oraz z 2026 r. poz. 680).
 
 6. W przypadku, o którym mowa w ust. 4, odwołanie od decyzji nie wstrzymuje jej wykonania.
 
@@ -825,9 +824,11 @@ source: pdf
 3. Przy sprzedaży wierzytelności Agencji stosuje się przepisy Kodeksu cywilnego o zmianie wierzyciela z następującymi wyjątkami:
 
 - **1)** nie jest wymagana zgoda dłużnika;
-- **2)** sprzedaż nie może być dokonana na rzecz dłużnika, jego zstępnych i wstępnych, podmiotu będącego w stosunku do dłużnika podmiotem dominującym lub zależnym w rozumieniu ustawy z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych (Dz. U. z 2025 r. poz. 592).
+- **2)** sprzedaż nie może być dokonana na rzecz dłużnika, jego zstępnych i wstępnych, podmiotu będącego w stosunku do dłużnika podmiotem dominującym lub zależnym w rozumieniu ustawy z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych (Dz. U. z 2025 r. poz. 592 oraz z 2026 r. poz. 176 i 644).
 
-4. Przy sprzedaży wierzytelności Agencji nie stosuje się przepisów ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2024 r. poz. 1646, z późn. zm. ) o przestrzeganiu tajemnicy bankowej w zakresie wierzytelności oferowanych do sprzedaży.
+4. Przy sprzedaży wierzytelności Agencji nie stosuje się przepisów ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, 176, 331, 340, 644 i
+
+- **846)** o przestrzeganiu tajemnicy bankowej w zakresie wierzytelności oferowanych do sprzedaży.
 
 5. Rada Ministrów określi, w drodze rozporządzenia, szczegółowy tryb sprzedaży wierzytelności Agencji, mając na względzie prawidłowe gospodarowanie środkami finansowymi.
 
@@ -897,7 +898,7 @@ source: pdf
 
 **Art. 44.** Stosunki pracy zastępców Prezesa Agencji, zastępców dyrektorów oddziałów regionalnych i zastępców kierowników biur powiatowych, nawiązane na mocy dotychczasowych przepisów, stają się stosunkami pracy na podstawie powołania z dniem wejścia w życie ustawy.
 
-**Art. 45.** Przepisy wykonawcze wydane na podstawie art. 3 ust. 5, art. 3a ust. 5 pkt 2, art. 4 ust. 2, art. 7 ust. 7 i art. 10b ust. 6 ustawy wymienionej w art. 47 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 3 ust. 2, art. 4 ust. 6, art. 7 ust. 2, art. 21 ust. 9 i art. 33 ust. 5 ustawy, nie dłużej jednak niż przez 12 miesięcy od dnia jej wejścia w życie.
+**Art. 45.** Przepisy wykonawcze wydane na podstawie art. 3 ust. 5, art. 3a ust. 5 pkt 2, art. 4 ust. 2, art. 7 ust. 7 i art. 10b ust. 6 ustawy wymienionej w art. 47 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 3 ust. 2, art. 4 ust. 6, art. 7 ust. 2, art. 21 ust. 9 i art. 33 ust. 5 ustawy, niedłużej jednak niż przez 12 miesięcy od dnia jej wejścia w życie.
 
 **Art. 46.** Ilekroć w przepisach jest przywołana ustawa, o której mowa w art. 47, należy przez to rozumieć niniejszą ustawę.
 

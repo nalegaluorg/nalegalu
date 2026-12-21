@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2002-10-10 |
 | Data wydania | 2002-11-30 |
-| Ostatnia zmiana | 2025-09-15 |
+| Ostatnia zmiana | 2026-09-15 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20022001679) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2002/1679/text.pdf) |
 
 **Art. 1.** Użyte w ustawie określenia oznaczają:

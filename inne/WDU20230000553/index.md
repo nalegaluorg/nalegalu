@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2023-03-09 |
 | Data wydania | 2023-03-23 |
-| Ostatnia zmiana | 2025-07-10 |
+| Ostatnia zmiana | 2026-12-01 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230000553) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/553/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 20 maja 2016 r. o inwestycjach w zakresie elektrowni wiatrowych (Dz. U. z 2021 r. poz. 724) wprowadza się następujące zmiany:
@@ -542,7 +542,7 @@ source: pdf
 
 **Art. 21.** Prezes Urzędu Dozoru Technicznego nadaje Komitetowi Odwoławczemu, o którym mowa w art. 8l ust. 1 ustawy zmienianej w art. 1, regulamin, o którym mowa w art. 8l ust. 9 ustawy zmienianej w art. 1, w terminie 45 dni od dnia wejścia w życie niniejszej ustawy.
 
-**Art. 22.** Do inwestycji polegających na budowie elektrowni wiatrowej, które uzyskały decyzję o pozwoleniu na budowę przed dniem 20 października 2026 r., przepisów art. 6g ustawy zmienianej w art. 1 nie stosuje się.
+**Art. 22.** Do inwestycji polegających na budowie elektrowni wiatrowej, które uzyskały decyzję o pozwoleniu na budowę przed dniem 1 lipca 2027 r., przepisów art. 6g ustawy zmienianej w art. 1 nie stosuje się.
 
 **Art. 23.**
 
@@ -569,5 +569,5 @@ source: pdf
 
 4. W przypadku gdy wielkość wydatków w poszczególnych miesiącach jest zgodna z planem finansowym, przepisu ust. 3 nie stosuje się.
 
-**Art. 24.** Ustawa wchodzi w życie po upływie 30 dni od dnia ogłoszenia, z wyjątkiem art. 1 pkt 10 w zakresie art. 6g, który wchodzi w życie z dniem 20 października 2026 r.
+**Art. 24.** Ustawa wchodzi w życie po upływie 30 dni od dnia ogłoszenia, z wyjątkiem art. 1 pkt 10 w zakresie art. 6g, który wchodzi w życie z dniem 1 lipca 2027 r.
 

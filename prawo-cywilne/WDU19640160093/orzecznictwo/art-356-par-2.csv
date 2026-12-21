@@ -21,6 +21,8 @@ saos_id|date|court|case_number|type|score|saos_url
 97256|2012-02-21|SN|I PK 133/11|Postanowienie|69|https://www.saos.org.pl/judgments/97256
 97190|2012-02-16|SN|II CNP 72/11|Postanowienie|69|https://www.saos.org.pl/judgments/97190
 88601|2008-08-21|SN|IV CSK 135/08|Postanowienie|69|https://www.saos.org.pl/judgments/88601
+552286|2026-04-07|SO|I ACa 1071/23|Wyrok|56|https://www.saos.org.pl/judgments/552286
+551903|2026-03-30|SO|I ACa 1201/23|Wyrok|56|https://www.saos.org.pl/judgments/551903
 547795|2026-01-22|SO|I ACa 789/23|Wyrok|56|https://www.saos.org.pl/judgments/547795
 541497|2025-12-09|SO|I ACa 739/23|Wyrok|56|https://www.saos.org.pl/judgments/541497
 544737|2025-11-26|SO|I ACa 479/23|Wyrok|56|https://www.saos.org.pl/judgments/544737
@@ -149,6 +151,7 @@ saos_id|date|court|case_number|type|score|saos_url
 295235|2016-12-07|SO|VI ACa 1215/15|Wyrok|56|https://www.saos.org.pl/judgments/295235
 258028|2016-11-10|SO|I ACa 512/16|Wyrok|56|https://www.saos.org.pl/judgments/258028
 263438|2016-11-04|SO|VI ACa 905/15|Wyrok|56|https://www.saos.org.pl/judgments/263438
+547869|2016-10-24|SO|I ACa 420/16|Wyrok|56|https://www.saos.org.pl/judgments/547869
 259174|2016-09-14|SO|VI ACa 786/15|Wyrok|56|https://www.saos.org.pl/judgments/259174
 250665|2016-09-08|SO|I ACa 1151/16|Wyrok|56|https://www.saos.org.pl/judgments/250665
 482405|2015-12-29|SO|V ACa 411/15|Wyrok|56|https://www.saos.org.pl/judgments/482405
@@ -193,6 +196,7 @@ saos_id|date|court|case_number|type|score|saos_url
 66028|2014-10-03|SO|II Ca 1136/14|Wyrok|40|https://www.saos.org.pl/judgments/66028
 147265|2014-03-31|SO|I C 1119/12|Wyrok|40|https://www.saos.org.pl/judgments/147265
 32451|2013-10-24|SO|VI Ga 196/13|Wyrok|40|https://www.saos.org.pl/judgments/32451
+548547|2026-06-17|SO|VIII Pa 239/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/548547
 505634|2023-03-20|SO|III Ca 1400/22|Uzasadnienie|27|https://www.saos.org.pl/judgments/505634
 452906|2021-08-30|SO|VIII Pa 99/20|Uzasadnienie|27|https://www.saos.org.pl/judgments/452906
 441723|2021-07-01|SO|VIII Pa 47/21|Uzasadnienie|27|https://www.saos.org.pl/judgments/441723

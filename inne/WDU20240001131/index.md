@@ -11,7 +11,9 @@ domain: null
 source: pdf
 ---
 
-# Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 23 lipca 2024 r. w sprawie ogłoszenia jednolitego tekstu ustawy - Prawo dewizowe
+# Prawo dewizowe
+
+*USTAWA z dnia 27 lipca 2002 r.*
 
 | Pole | Wartość |
 |---|---|
@@ -22,14 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2024-07-23 |
 | Data wydania | 2024-07-29 |
-| Ostatnia zmiana | 2024-07-30 |
+| Ostatnia zmiana | 2026-10-08 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001131) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2024/1131/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 27 lipca 2002 r. – Prawo dewizowe (Dz. U. z 2022 r. poz. 309), z uwzględnieniem zmian wprowadzonych ustawą z dnia 9 maja 2024 r. o zmianie ustawy o Krajowej Administracji Skarbowej oraz niektórych innych ustaw (Dz. U. poz. 850) oraz zmian wynikających z przepisów ogłoszonych przed dniem 18 lipca 2024 r.
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje art. 5 ustawy z dnia 9 maja 2024 r.
-o zmianie ustawy o Krajowej Administracji Skarbowej oraz niektórych innych ustaw (Dz. U. poz. 850), który stanowi: „ Art. 5. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia, z wyjątkiem art. 3 pkt 2, który wchodzi w życie po upływie 3 miesięcy od dnia ogłoszenia.”. Marszałek Sejmu: S. Hołownia
-USTAWA z dnia 27 lipca 2002 r.
-Prawo dewizowe
 
 #### Rozdział 1 Przepisy ogólne
 
@@ -72,9 +68,8 @@ Prawo dewizowe
     - **a)** w kraju – jest działalność gospodarcza w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236),
     - **b)** za granicą – jest działalność gospodarcza w rozumieniu przepisów państwa, w którym jest ona wykonywana;
 
-- **20)** uprawnionym bankiem jest:
-    - **a)** bank mający siedzibę w kraju, który zgodnie z określonym w statucie przedmiotem działalności jest uprawniony do wykonywania czynności bankowej, o której mowa w art. 5 ust. 2 pkt 10 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2023 r. poz. 2488 oraz z 2024 r. poz. 879),
-    - **b)** utworzony w kraju oddział banku zagranicznego, który zgodnie z określonym w zezwoleniu na jego utworzenie przedmiotem działalności, jest uprawniony do wykonywania czynności bankowej, o której mowa w art. 5 ust. 2 pkt 10 ustawy wymienionej w lit. a,
+- **20)** uprawnionym bankiem jest: 5 ust. 2 pkt 10 ustawy wymienionej w lit. a,] <b) utworzony w kraju oddział z państwa trzeciego, który zgodnie z określonym w zezwoleniu na jego utworzenie przedmiotem działalności jest uprawniony do wykonywania czynności bankowej, o której mowa w art. 5 ust. 2 pkt 10 ustawy wymienionej w lit. a,>
+    - **a)** bank mający siedzibę w kraju, który zgodnie z określonym w statucie przedmiotem działalności jest uprawniony do wykonywania czynności bankowej, o której mowa w art. 5 ust. 2 pkt 10 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2023 r. poz. 2488 oraz z 2024 r. poz. 879), [b) utworzony w kraju oddział banku zagranicznego, który zgodnie z określonym w zezwoleniu na jego utworzenie przedmiotem działalności, jest uprawniony do wykonywania czynności bankowej, o której mowa w art.
     - **c)** utworzony w kraju oddział instytucji kredytowej, która jest uprawniona do wykonywania w państwie macierzystym czynności objętych czynnością bankową, o której mowa w art. 5 ust. 2 pkt 10 ustawy wymienionej w lit. a.
 
 1a. Rezydenta będącego osobą fizyczną, wykonującego za granicą działalność gospodarczą, traktuje się w zakresie czynności związanych z tą działalnością jak nierezydenta. Nierezydenta będącego osobą fizyczną, wykonującego w kraju działalność gospodarczą, traktuje się w zakresie czynności związanych z tą działalnością jak rezydenta.
@@ -108,9 +103,7 @@ Prawo dewizowe
 
 #### Rozdział 2 Odstępowanie od ograniczeń i obowiązków określonych w ustawie
 
-**Art. 5.**
-
-- **1)** Dozwolone jest odstępowanie od ograniczeń określonych w art. 9 oraz obowiązków określonych w art. 25 ust. 1, na podstawie ogólnego albo indywidualnego zezwolenia dewizowego, w zakresie i na warunkach określonych w takim zezwoleniu.
+**Art. 5.** Dozwolone jest odstępowanie od ograniczeń określonych w art. 9 oraz obowiązków określonych w art. 25 ust. 1, na podstawie ogólnego albo indywidualnego zezwolenia dewizowego, w zakresie i na warunkach określonych w takim zezwoleniu.
 
 **Art. 6.**
 
@@ -188,14 +181,13 @@ Prawo dewizowe
 
 1. Działalność kantorowa jest działalnością regulowaną w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców i wymaga wpisu do rejestru działalności kantorowej, zwanego dalej „rejestrem”.
 
-2. Przepisów o działalności kantorowej nie stosuje się do banków, oddziałów banków zagranicznych oraz do instytucji kredytowych i oddziałów instytucji kredytowych.
+2. Przepisów o działalności kantorowej nie stosuje się do banków, [oddziałów banków zagranicznych] <oddziałów z państw trzecich> oraz do instytucji kredytowych i oddziałów instytucji kredytowych.
 
 **Art. 12.**
 
 1. Działalność kantorowa może być wykonywana przez:
 
 - **1)** osobę fizyczną, która nie została prawomocnie skazana za przestępstwo skarbowe albo za przestępstwo popełnione w celu osiągnięcia korzyści majątkowej lub osobistej;
-- **2)** osobę prawną lub jednostkę organizacyjną nieposiadającą osobowości prawnej, w której wspólnicy, którym powierzono prowadzenie spraw spółki, lub uprawnieni do reprezentacji spółki, lub członkowie organów zarządzających nie zostali prawomocnie skazani za przestępstwo, o którym mowa w pkt 1, lub umyślne przestępstwo skarbowe.
 - **2)** osobę prawną lub jednostkę organizacyjną nieposiadającą osobowości prawnej, w której wspólnicy, którym powierzono prowadzenie spraw spółki, lub uprawnieni do reprezentacji spółki, lub członkowie organów zarządzających nie zostali prawomocnie skazani za przestępstwo, o którym mowa w pkt 1, lub przestępstwo skarbowe.
 
 2. Wymóg niekaralności, o którym mowa w ust. 1, stosuje się również do osób kierujących wykonywaniem czynności związanych z prowadzeniem działalności kantorowej oraz do beneficjenta rzeczywistego w rozumieniu art. 2 ust. 2 pkt 1 ustawy z dnia 1 marca 2018 r. o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu (Dz. U. z 2023 r. poz. 1124, 1285, 1723 i 1843 oraz z 2024 r. poz. 850) podmiotu prowadzącego taką działalność.
@@ -218,9 +210,13 @@ Prawo dewizowe
 - **3)** wydawanie, w sposób zgodny z przepisami, dowodów kupna i sprzedaży, imiennych lub na okaziciela, przy każdej umowie kupna lub sprzedaży wartości dewizowych, będących przedmiotem obrotu;
 - **4)** lokal i jego wyposażenie spełniające warunki techniczne i organizacyjne niezbędne do bezpiecznego i prawidłowego wykonywania czynności bezpośrednio związanych z działalnością kantorową.
 
-2. Przedsiębiorca jest obowiązany uzyskiwać, z upływem każdego roku działalności, zaświadczenie o niekaralności za przestępstwa, o których mowa w art. 12.
+2. Przedsiębiorca jest obowiązany uzyskiwać, z upływem każdego roku działalności, zaświadczenie o niekaralności za przestępstwa, o których mowa w art.
 
-3. Przepis ust. 2 stosuje się odpowiednio do osób, o których mowa w art. 13 ust. 1.
+12.
+
+3. Przepis ust. 2 stosuje się odpowiednio do osób, o których mowa w art. 13 ust.
+
+1.
 
 **Art. 15.** Sprzedaż wartości dewizowych, kupionych w ramach działalności kantorowej, może być dokonywana po wprowadzeniu tych wartości do ewidencji, o której mowa w art. 14 ust. 1 pkt 1, na podstawie wpisu określającego datę realizacji transakcji.
 
@@ -258,7 +254,7 @@ Prawo dewizowe
 
 **Art. 17a.**
 
-1. Wpisowi do rejestru podlegają dane określone w art. 17 ust. 1 pkt 1–5, z wyjątkiem adresu zamieszkania, jeżeli jest inny niż adres siedziby.
+1. Wpisowi do rejestru podlegają dane określone w art. 17 ust. 1 pkt 1– 5, z wyjątkiem adresu zamieszkania, jeżeli jest inny niż adres siedziby.
 
 2. Wpisem do rejestru jest również wykreślenie albo zmiana wpisu.
 
@@ -321,9 +317,9 @@ Prawo dewizowe
 
 **Art. 17f.** W zakresie nieuregulowanym w ustawie do działalności kantorowej stosuje się odpowiednio przepisy ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców.
 
-#### Rozdział 5 (uchylony)
+#### Rozdział 5
 
-#### Rozdział 6 (uchylony)
+#### Rozdział 6
 
 #### Rozdział 7 Obowiązek związany z przekazami pieniężnymi za granicę oraz rozliczeniami w kraju w obrocie dewizowym
 
@@ -356,11 +352,11 @@ Prawo dewizowe
 
 1c. Przekazanie danych w sposób niezgodny z wymogami wskazanymi w ust. 1a lub 1b jest równoznaczne z nieprzekazaniem tych danych.
 
-2. Przepisu ust. 1 nie stosuje się do banków, oddziałów banków zagranicznych oraz oddziałów instytucji kredytowych.
+2. Przepisu ust. 1 nie stosuje się do banków, [oddziałów banków zagranicznych] <oddziałów z państw trzecich> oraz oddziałów instytucji kredytowych.
 
 3. Minister właściwy do spraw finansów publicznych określi, w drodze rozporządzenia, sposób, zakres i terminy wykonywania obowiązku, o którym mowa w ust. 1, oraz wysokość kwot, których przekroczenie powoduje powstanie tego obowiązku, mając na uwadze zapewnienie danych niezbędnych do sporządzania bilansu płatniczego oraz międzynarodowej pozycji inwestycyjnej.
 
-**Art. 31.** Narodowy Bank Polski jest obowiązany do przestrzegania tajemnicy w zakresie danych jednostkowych uzyskanych od banków i rezydentów, w wykonaniu obowiązków określonych w art. 30 ust. 1, na zasadach określonych w art. 23 ust. 5–7 ustawy z dnia 29 sierpnia 1997 r. o Narodowym Banku Polskim (Dz. U. z 2022 r. poz. 2025).
+**Art. 31.** Narodowy Bank Polski jest obowiązany do przestrzegania tajemnicy w zakresie danych jednostkowych uzyskanych od banków i rezydentów, w wykonaniu obowiązków określonych w art. 30 ust. 1, na zasadach określonych w art. 23 ust. 5– 7 ustawy z dnia 29 sierpnia 1997 r. o Narodowym Banku Polskim (Dz. U. z 2022 r. poz. 2025).
 
 **Art. 32.** Rezydenci, na żądanie uprawnionego banku, obowiązanego do przekazywania, na podstawie odrębnych przepisów, danych w zakresie niezbędnym do sporządzenia przez Narodowy Bank Polski bilansu płatniczego oraz międzynarodowej pozycji inwestycyjnej, są obowiązani udzielać temu bankowi informacji o dokonywanym za jego pośrednictwem obrocie dewizowym, w szczególności dotyczących przeznaczenia środków pieniężnych będących przedmiotem takiego obrotu.
 

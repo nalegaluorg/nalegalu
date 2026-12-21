@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 12 sierpnia 2010 r. o zmianie ustawy o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi z maja i czerwca 2010 r. oraz ustawy o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich*
 
 Łącznie: **6** orzeczeń
-(pominięto 3 orzeczeń sądów rejonowych)
+(pominięto 4 orzeczeń sądów rejonowych)
 
 ## (ogólnie) (6)
 

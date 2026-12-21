@@ -2,11 +2,14 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2011 r. o zmianie ustawy - Prawo bankowe oraz niektórych innych ustaw*
 
-Łącznie: **883** orzeczeń
-(pominięto 886 orzeczeń sądów rejonowych)
+Łącznie: **931** orzeczeń
+(pominięto 949 orzeczeń sądów rejonowych)
 
-## art. 1 (65)
+## art. 1 (70)
 
+- 2026-08-31 | SO | [I ACa 2754/24](https://www.saos.org.pl/judgments/554274) | Wyrok
+- 2026-06-16 | SO | [I ACa 2711/25](https://www.saos.org.pl/judgments/557231) | Wyrok
+- 2026-05-05 | SO | [I ACa 2653/25](https://www.saos.org.pl/judgments/556348) | Wyrok
 - 2026-01-07 | SO | [I ACa 861/24](https://www.saos.org.pl/judgments/542514) | Wyrok
 - 2025-12-18 | SO | [I ACa 1990/23](https://www.saos.org.pl/judgments/543142) | Wyrok
 - 2025-11-18 | SO | [I ACa 263/23](https://www.saos.org.pl/judgments/543522) | Wyrok
@@ -17,6 +20,8 @@ Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2011 r. o zmianie ustawy - Praw
 - 2024-11-18 | SO | [I ACa 1184/23](https://www.saos.org.pl/judgments/533422) | Wyrok
 - 2024-08-08 | SO | [I ACa 1593/23](https://www.saos.org.pl/judgments/528153) | Wyrok
 - 2024-08-06 | SO | [I ACa 980/22](https://www.saos.org.pl/judgments/528532) | Wyrok
+- 2024-06-13 | SO | [I ACa 580/23](https://www.saos.org.pl/judgments/555131) | Wyrok
+- 2024-04-25 | SO | [I ACa 75/23](https://www.saos.org.pl/judgments/552048) | Wyrok
 - 2024-02-15 | SO | [V ACa 437/22](https://www.saos.org.pl/judgments/544169) | Wyrok
 - 2024-01-17 | SO | [I ACa 753/22](https://www.saos.org.pl/judgments/515757) | Wyrok
 - 2023-12-18 | SO | [I ACa 2230/22](https://www.saos.org.pl/judgments/522482) | Wyrok
@@ -73,8 +78,9 @@ Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2011 r. o zmianie ustawy - Praw
 - 2024-05-29 | SO | [III Ca 2336/22](https://www.saos.org.pl/judgments/534381) | Uzasadnienie
 - 2019-01-16 | SO | [III Ca 1969/17](https://www.saos.org.pl/judgments/378870) | Uzasadnienie
 
-## art. 2 (7)
+## art. 2 (8)
 
+- 2024-04-25 | SO | [I ACa 75/23](https://www.saos.org.pl/judgments/552048) | Wyrok
 - 2023-08-08 | SO | [I ACa 1503/22](https://www.saos.org.pl/judgments/493668) | Wyrok
 - 2023-01-05 | SO | [I ACa 701/22](https://www.saos.org.pl/judgments/489855) | Wyrok
 - 2022-05-17 | SO | [V ACa 691/21](https://www.saos.org.pl/judgments/469661) | Wyrok
@@ -83,8 +89,9 @@ Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2011 r. o zmianie ustawy - Praw
 - 2021-01-21 | SO | [I ACa 165/20](https://www.saos.org.pl/judgments/437860) | Wyrok
 - 2023-03-14 | SO | [II Ca 1831/22](https://www.saos.org.pl/judgments/485255) | Wyrok
 
-## art. 3 (10)
+## art. 3 (11)
 
+- 2024-04-25 | SO | [I ACa 75/23](https://www.saos.org.pl/judgments/552048) | Wyrok
 - 2023-08-08 | SO | [I ACa 1503/22](https://www.saos.org.pl/judgments/493668) | Wyrok
 - 2023-01-05 | SO | [I ACa 701/22](https://www.saos.org.pl/judgments/489855) | Wyrok
 - 2022-05-17 | SO | [V ACa 691/21](https://www.saos.org.pl/judgments/469661) | Wyrok
@@ -96,11 +103,14 @@ Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2011 r. o zmianie ustawy - Praw
 - 2025-02-12 | SO | [II C 968/24](https://www.saos.org.pl/judgments/522728) | Uzasadnienie
 - 2025-01-09 | SO | [II C 600/24](https://www.saos.org.pl/judgments/520715) | Uzasadnienie
 
-## art. 4 (473)
+## art. 4 (498)
 
 - 2016-01-22 | SN | [I CSK 1049/14](https://www.saos.org.pl/judgments/244282) | Wyrok ★
 - 2013-10-23 | SN | [IV CSK 142/13](https://www.saos.org.pl/judgments/103231) | Wyrok ★
 - 2013-02-15 | SN | [I CSK 314/12](https://www.saos.org.pl/judgments/100688) | Wyrok ★
+- 2026-08-31 | SO | [I ACa 2754/24](https://www.saos.org.pl/judgments/554274) | Wyrok
+- 2026-05-27 | SO | [I ACa 2187/24](https://www.saos.org.pl/judgments/555969) | Wyrok
+- 2026-03-02 | SO | [I ACa 1430/23](https://www.saos.org.pl/judgments/549930) | Wyrok
 - 2026-02-23 | SO | [I ACa 2569/25](https://www.saos.org.pl/judgments/546499) | Wyrok
 - 2026-02-09 | SO | [I ACa 431/23](https://www.saos.org.pl/judgments/546801) | Wyrok
 - 2025-12-29 | SO | [I ACa 3160/24](https://www.saos.org.pl/judgments/542114) | Wyrok
@@ -121,6 +131,9 @@ Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2011 r. o zmianie ustawy - Praw
 - 2024-11-25 | SO | [I ACa 1219/23](https://www.saos.org.pl/judgments/523890) | Wyrok
 - 2024-11-18 | SO | [I ACa 1184/23](https://www.saos.org.pl/judgments/533422) | Wyrok
 - 2024-11-14 | SO | [V ACa 1383/24](https://www.saos.org.pl/judgments/520810) | Wyrok
+- 2024-10-28 | SO | [V ACa 2156/23](https://www.saos.org.pl/judgments/552132) | Wyrok
+- 2024-10-28 | SO | [V ACa 2186/23](https://www.saos.org.pl/judgments/552002) | Wyrok
+- 2024-10-01 | SO | [V ACa 2024/23](https://www.saos.org.pl/judgments/553625) | Wyrok
 - 2024-10-01 | SO | [V ACa 2221/23](https://www.saos.org.pl/judgments/545286) | Wyrok
 - 2024-10-01 | SO | [V ACa 2299/23](https://www.saos.org.pl/judgments/545234) | Wyrok
 - 2024-09-30 | SO | [I ACa 351/23](https://www.saos.org.pl/judgments/545669) | Wyrok
@@ -130,11 +143,18 @@ Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2011 r. o zmianie ustawy - Praw
 - 2024-09-09 | SO | [V ACa 873/23](https://www.saos.org.pl/judgments/547621) | Wyrok
 - 2024-09-09 | SO | [V ACa 1721/23](https://www.saos.org.pl/judgments/545118) | Wyrok
 - 2024-08-30 | SO | [I ACa 2267/23](https://www.saos.org.pl/judgments/541805) | Wyrok
+- 2024-08-21 | SO | [V ACa 1687/23](https://www.saos.org.pl/judgments/555100) | Wyrok
+- 2024-08-21 | SO | [V ACa 1828/23](https://www.saos.org.pl/judgments/554886) | Wyrok
+- 2024-08-21 | SO | [V ACa 1067/23](https://www.saos.org.pl/judgments/554242) | Wyrok
 - 2024-08-08 | SO | [I ACa 1593/23](https://www.saos.org.pl/judgments/528153) | Wyrok
 - 2024-08-06 | SO | [I ACa 980/22](https://www.saos.org.pl/judgments/528532) | Wyrok
+- 2024-07-05 | SO | [V ACa 1593/23](https://www.saos.org.pl/judgments/555685) | Wyrok
+- 2024-07-01 | SO | [V ACa 1633/22](https://www.saos.org.pl/judgments/554048) | Wyrok
 - 2024-06-28 | SO | [I ACa 1619/23](https://www.saos.org.pl/judgments/521090) | Wyrok
+- 2024-06-10 | SO | [I ACa 87/23](https://www.saos.org.pl/judgments/549345) | Wyrok
 - 2024-05-22 | SO | [I ACa 2188/22](https://www.saos.org.pl/judgments/544340) | Wyrok
 - 2024-04-29 | SO | [I ACa 1113/22](https://www.saos.org.pl/judgments/543510) | Wyrok
+- 2024-04-25 | SO | [I ACa 75/23](https://www.saos.org.pl/judgments/552048) | Wyrok
 - 2024-04-25 | SO | [I ACa 847/22](https://www.saos.org.pl/judgments/522784) | Wyrok
 - 2024-04-22 | SO | [I ACa 2136/22](https://www.saos.org.pl/judgments/544818) | Wyrok
 - 2024-04-16 | SO | [I ACa 2457/22](https://www.saos.org.pl/judgments/533364) | Wyrok
@@ -186,6 +206,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2011 r. o zmianie ustawy - Praw
 - 2023-06-05 | SO | [V ACa 108/23](https://www.saos.org.pl/judgments/509699) | Wyrok
 - 2023-06-05 | SO | [I ACa 464/22](https://www.saos.org.pl/judgments/490437) | Wyrok
 - 2023-05-31 | SO | [I ACa 695/22](https://www.saos.org.pl/judgments/494482) | Wyrok
+- 2023-05-29 | SO | [I ACa 454/22](https://www.saos.org.pl/judgments/552043) | Wyrok
 - 2023-05-26 | SO | [V ACa 95/23](https://www.saos.org.pl/judgments/509872) | Wyrok
 - 2023-05-19 | SO | [I ACa 898/22](https://www.saos.org.pl/judgments/516467) | Wyrok
 - 2023-04-26 | SO | [V ACa 1561/22](https://www.saos.org.pl/judgments/509729) | Wyrok
@@ -207,6 +228,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2011 r. o zmianie ustawy - Praw
 - 2023-03-13 | SO | [I ACa 681/22](https://www.saos.org.pl/judgments/539273) | Wyrok
 - 2023-03-08 | SO | [I ACa 341/22](https://www.saos.org.pl/judgments/540912) | Wyrok
 - 2023-03-08 | SO | [I ACa 405/22](https://www.saos.org.pl/judgments/522032) | Wyrok
+- 2023-03-07 | SO | [V ACa 1602/22](https://www.saos.org.pl/judgments/553435) | Wyrok
 - 2023-03-07 | SO | [V ACa 1352/22](https://www.saos.org.pl/judgments/509719) | Wyrok
 - 2023-03-06 | SO | [V ACa 1203/22](https://www.saos.org.pl/judgments/509707) | Wyrok
 - 2023-03-06 | SO | [I ACa 558/22](https://www.saos.org.pl/judgments/494321) | Wyrok
@@ -220,15 +242,19 @@ Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2011 r. o zmianie ustawy - Praw
 - 2023-02-17 | SO | [I ACa 740/22](https://www.saos.org.pl/judgments/483716) | Wyrok
 - 2023-02-16 | SO | [I ACa 85/22](https://www.saos.org.pl/judgments/486974) | Wyrok
 - 2023-02-14 | SO | [V ACa 947/22](https://www.saos.org.pl/judgments/509871) | Wyrok
+- 2023-02-13 | SO | [I ACa 45/22](https://www.saos.org.pl/judgments/555047) | Wyrok
+- 2023-02-13 | SO | [V ACa 1123/22](https://www.saos.org.pl/judgments/548735) | Wyrok
 - 2023-02-10 | SO | [V ACa 1168/22](https://www.saos.org.pl/judgments/520114) | Wyrok
 - 2023-02-10 | SO | [V ACa 1173/22](https://www.saos.org.pl/judgments/509706) | Wyrok
 - 2023-02-06 | SO | [VI ACa 172/22](https://www.saos.org.pl/judgments/510563) | Wyrok
 - 2023-02-06 | SO | [I ACa 1300/22](https://www.saos.org.pl/judgments/485062) | Wyrok
+- 2023-02-03 | SO | [V ACa 711/22](https://www.saos.org.pl/judgments/551536) | Wyrok
 - 2023-02-03 | SO | [V ACa 1076/22](https://www.saos.org.pl/judgments/509698) | Wyrok
 - 2023-02-01 | SO | [V ACa 435/22](https://www.saos.org.pl/judgments/484769) | Wyrok
 - 2023-01-31 | SO | [I ACa 907/22](https://www.saos.org.pl/judgments/516469) | Wyrok
 - 2023-01-31 | SO | [I ACa 226/22](https://www.saos.org.pl/judgments/516403) | Wyrok
 - 2023-01-31 | SO | [I ACa 328/22](https://www.saos.org.pl/judgments/488015) | Wyrok
+- 2023-01-30 | SO | [V ACa 732/22](https://www.saos.org.pl/judgments/551659) | Wyrok
 - 2023-01-30 | SO | [I ACa 626/22](https://www.saos.org.pl/judgments/489799) | Wyrok
 - 2023-01-24 | SO | [V ACa 926/22](https://www.saos.org.pl/judgments/509870) | Wyrok
 - 2023-01-23 | SO | [V ACa 1048/22](https://www.saos.org.pl/judgments/509697) | Wyrok
@@ -238,11 +264,13 @@ Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2011 r. o zmianie ustawy - Praw
 - 2023-01-13 | SO | [I ACa 721/22](https://www.saos.org.pl/judgments/489800) | Wyrok
 - 2023-01-10 | SO | [VI ACa 130/22](https://www.saos.org.pl/judgments/489342) | Wyrok
 - 2023-01-05 | SO | [I ACa 701/22](https://www.saos.org.pl/judgments/489855) | Wyrok
+- 2023-01-03 | SO | [V ACa 772/22](https://www.saos.org.pl/judgments/551011) | Wyrok
 - 2023-01-03 | SO | [V ACa 993/22](https://www.saos.org.pl/judgments/509876) | Wyrok
 - 2023-01-03 | SO | [V ACa 706/22](https://www.saos.org.pl/judgments/509850) | Wyrok
 - 2022-12-29 | SO | [V ACa 849/21](https://www.saos.org.pl/judgments/481807) | Wyrok
 - 2022-12-28 | SO | [V ACa 727/22](https://www.saos.org.pl/judgments/509854) | Wyrok
 - 2022-12-27 | SO | [VI ACa 23/22](https://www.saos.org.pl/judgments/489345) | Wyrok
+- 2022-12-21 | SO | [V ACa 779/22](https://www.saos.org.pl/judgments/552361) | Wyrok
 - 2022-12-21 | SO | [I ACa 685/22](https://www.saos.org.pl/judgments/494469) | Wyrok
 - 2022-12-15 | SO | [I ACa 772/21](https://www.saos.org.pl/judgments/482594) | Wyrok
 - 2022-12-14 | SO | [I ACa 1390/21](https://www.saos.org.pl/judgments/484659) | Wyrok
@@ -272,6 +300,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2011 r. o zmianie ustawy - Praw
 - 2022-10-24 | SO | [I ACa 436/22](https://www.saos.org.pl/judgments/494184) | Wyrok
 - 2022-10-21 | SO | [V ACa 356/22](https://www.saos.org.pl/judgments/509775) | Wyrok
 - 2022-10-20 | SO | [I ACa 1048/22](https://www.saos.org.pl/judgments/493296) | Wyrok
+- 2022-10-17 | SO | [V ACa 503/22](https://www.saos.org.pl/judgments/548406) | Wyrok
 - 2022-10-17 | SO | [V ACa 671/22](https://www.saos.org.pl/judgments/509842) | Wyrok
 - 2022-10-13 | SO | [I ACa 535/22](https://www.saos.org.pl/judgments/494287) | Wyrok
 - 2022-10-13 | SO | [I ACa 924/21](https://www.saos.org.pl/judgments/477074) | Wyrok
@@ -300,6 +329,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2011 r. o zmianie ustawy - Praw
 - 2022-08-17 | SO | [I ACa 1517/21](https://www.saos.org.pl/judgments/471978) | Wyrok
 - 2022-08-10 | SO | [I ACa 85/22](https://www.saos.org.pl/judgments/494654) | Wyrok
 - 2022-08-08 | SO | [V ACa 547/22](https://www.saos.org.pl/judgments/509820) | Wyrok
+- 2022-08-03 | SO | [V ACa 259/22](https://www.saos.org.pl/judgments/552003) | Wyrok
 - 2022-08-03 | SO | [V ACa 83/22](https://www.saos.org.pl/judgments/509861) | Wyrok
 - 2022-08-02 | SO | [I ACa 224/21](https://www.saos.org.pl/judgments/477846) | Wyrok
 - 2022-07-28 | SO | [I ACa 1244/21](https://www.saos.org.pl/judgments/471458) | Wyrok
@@ -489,6 +519,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2011 r. o zmianie ustawy - Praw
 - 2014-02-05 | SO | [I ACa 801/13](https://www.saos.org.pl/judgments/36501) | Wyrok
 - 2013-05-07 | SO | [VI ACa 441/13](https://www.saos.org.pl/judgments/19206) | Wyrok
 - 2012-11-20 | SO | [I ACa 499/12](https://www.saos.org.pl/judgments/11354) | Wyrok
+- 2024-04-26 | SO | [V ACa 152/23](https://www.saos.org.pl/judgments/556208) | Uzasadnienie
 - 2023-05-05 | SO | [I ACa 45/22](https://www.saos.org.pl/judgments/491208) | Uzasadnienie
 - 2023-02-07 | SO | [I ACa 872/21](https://www.saos.org.pl/judgments/485443) | Uzasadnienie
 - 2022-05-20 | SO | [I ACa 76/22](https://www.saos.org.pl/judgments/477071) | Uzasadnienie
@@ -496,6 +527,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2011 r. o zmianie ustawy - Praw
 - 2025-08-29 | SO | [I C 737/24](https://www.saos.org.pl/judgments/535018) | Wyrok
 - 2024-12-13 | SO | [I C 551/24](https://www.saos.org.pl/judgments/519440) | Wyrok
 - 2024-12-11 | SO | [I C 467/24](https://www.saos.org.pl/judgments/519438) | Wyrok
+- 2024-06-06 | SO | [XV Ca 1587/23](https://www.saos.org.pl/judgments/550217) | Wyrok
 - 2024-02-28 | SO | [II Ca 925/23](https://www.saos.org.pl/judgments/531835) | Wyrok
 - 2024-02-16 | SO | [II Ca 413/23](https://www.saos.org.pl/judgments/501976) | Wyrok
 - 2023-03-14 | SO | [II Ca 1831/22](https://www.saos.org.pl/judgments/485255) | Wyrok
@@ -614,8 +646,10 @@ Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2011 r. o zmianie ustawy - Praw
 - 2016-05-25 | SO | [I C 2366/15](https://www.saos.org.pl/judgments/229080) | Wyrok
 - 2022-08-11 | SO | [III Ca 1280/21](https://www.saos.org.pl/judgments/480108) | Uzasadnienie
 
-## art. 6 (6)
+## art. 6 (8)
 
+- 2026-03-02 | SO | [I ACa 1430/23](https://www.saos.org.pl/judgments/549930) | Wyrok
+- 2023-05-29 | SO | [I ACa 454/22](https://www.saos.org.pl/judgments/552043) | Wyrok
 - 2023-03-28 | SO | [I ACa 132/22](https://www.saos.org.pl/judgments/518772) | Wyrok
 - 2023-01-31 | SO | [I ACa 328/22](https://www.saos.org.pl/judgments/488015) | Wyrok
 - 2023-01-30 | SO | [I ACa 626/22](https://www.saos.org.pl/judgments/489799) | Wyrok
@@ -699,16 +733,31 @@ Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2011 r. o zmianie ustawy - Praw
 - 2022-02-24 | SO | [I ACa 813/21](https://www.saos.org.pl/judgments/470124) | Wyrok
 - 2021-12-20 | SO | [I ACa 705/21](https://www.saos.org.pl/judgments/464384) | Wyrok
 
-## (ogólnie) (349)
+## (ogólnie) (369)
 
+- 2026-06-12 | SO | [I ACa 2863/24](https://www.saos.org.pl/judgments/552040) | Wyrok
+- 2026-05-06 | SO | [I ACa 282/25](https://www.saos.org.pl/judgments/551815) | Wyrok
+- 2026-04-07 | SO | [I ACa 517/23](https://www.saos.org.pl/judgments/552818) | Wyrok
+- 2026-03-17 | SO | [I ACa 1503/25](https://www.saos.org.pl/judgments/552481) | Wyrok
+- 2025-12-04 | SO | [I ACa 550/23](https://www.saos.org.pl/judgments/547873) | Wyrok
+- 2025-11-27 | SO | [I ACa 692/23](https://www.saos.org.pl/judgments/547879) | Wyrok
+- 2025-11-27 | SO | [I ACa 581/23](https://www.saos.org.pl/judgments/547875) | Wyrok
 - 2025-10-08 | SO | [I ACa 2048/22](https://www.saos.org.pl/judgments/537064) | Wyrok
+- 2025-09-10 | SO | [I ACa 191/24](https://www.saos.org.pl/judgments/551792) | Wyrok
 - 2025-09-08 | SO | [I ACa 2412/22](https://www.saos.org.pl/judgments/537072) | Wyrok
 - 2025-08-06 | SO | [I ACa 1976/22](https://www.saos.org.pl/judgments/542420) | Wyrok
 - 2025-07-18 | SO | [I ACa 707/23](https://www.saos.org.pl/judgments/537991) | Wyrok
 - 2025-05-26 | SO | [I ACa 76/23](https://www.saos.org.pl/judgments/533652) | Wyrok
 - 2025-05-26 | SO | [I ACa 2257/24](https://www.saos.org.pl/judgments/533647) | Wyrok
+- 2025-05-08 | SO | [I ACa 2929/23](https://www.saos.org.pl/judgments/549752) | Wyrok
+- 2025-04-11 | SO | [I ACa 43/25](https://www.saos.org.pl/judgments/555869) | Wyrok
+- 2025-04-03 | SO | [I ACa 3238/23](https://www.saos.org.pl/judgments/555861) | Wyrok
+- 2025-03-26 | SO | [I ACa 2068/23](https://www.saos.org.pl/judgments/552487) | Wyrok
+- 2025-03-19 | SO | [I ACa 2241/23](https://www.saos.org.pl/judgments/555829) | Wyrok
 - 2025-03-05 | SO | [I ACa 1807/22](https://www.saos.org.pl/judgments/534655) | Wyrok
 - 2025-02-14 | SO | [I ACa 1971/22](https://www.saos.org.pl/judgments/536875) | Wyrok
+- 2025-02-13 | SO | [I ACa 2463/23](https://www.saos.org.pl/judgments/552157) | Wyrok
+- 2025-01-30 | SO | [I ACa 902/23](https://www.saos.org.pl/judgments/552170) | Wyrok
 - 2025-01-29 | SO | [I ACa 2097/22](https://www.saos.org.pl/judgments/543519) | Wyrok
 - 2024-11-26 | SO | [I ACa 1146/23](https://www.saos.org.pl/judgments/536594) | Wyrok
 - 2024-11-06 | SO | [I ACa 2080/24](https://www.saos.org.pl/judgments/534112) | Wyrok
@@ -804,6 +853,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2011 r. o zmianie ustawy - Praw
 - 2022-12-07 | SO | [I ACa 751/22](https://www.saos.org.pl/judgments/494537) | Wyrok
 - 2022-12-06 | SO | [VI ACa 990/21](https://www.saos.org.pl/judgments/489350) | Wyrok
 - 2022-11-30 | SO | [I ACa 304/22](https://www.saos.org.pl/judgments/481865) | Wyrok
+- 2022-11-22 | SO | [I ACa 868/21](https://www.saos.org.pl/judgments/555050) | Wyrok
 - 2022-11-18 | SO | [I ACa 1063/21](https://www.saos.org.pl/judgments/493312) | Wyrok
 - 2022-11-16 | SO | [V ACa 746/22](https://www.saos.org.pl/judgments/509855) | Wyrok
 - 2022-11-16 | SO | [V ACa 307/22](https://www.saos.org.pl/judgments/480479) | Wyrok
@@ -959,6 +1009,7 @@ Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2011 r. o zmianie ustawy - Praw
 - 2021-07-23 | SO | [I ACa 55/21](https://www.saos.org.pl/judgments/468235) | Uzasadnienie
 - 2025-12-05 | SO | [I C 184/25](https://www.saos.org.pl/judgments/540142) | Wyrok
 - 2025-02-18 | SO | [II Ca 2260/23](https://www.saos.org.pl/judgments/540716) | Wyrok
+- 2024-07-04 | SO | [XV Ca 855/23](https://www.saos.org.pl/judgments/550221) | Wyrok
 - 2024-07-02 | SO | [I C 626/20](https://www.saos.org.pl/judgments/517636) | Wyrok
 - 2024-01-31 | SO | [XV Ca 788/23](https://www.saos.org.pl/judgments/514950) | Wyrok
 - 2023-06-01 | SO | [I C 461/21](https://www.saos.org.pl/judgments/491243) | Wyrok
@@ -1012,6 +1063,9 @@ Orzeczenia powołujące: *Ustawa z dnia 29 lipca 2011 r. o zmianie ustawy - Praw
 - 2017-06-01 | SO | [XVIII C 133/17](https://www.saos.org.pl/judgments/308291) | Wyrok
 - 2017-04-13 | SO | [I C 990/16](https://www.saos.org.pl/judgments/299756) | Wyrok
 - 2016-01-21 | SO | [I C 555/14](https://www.saos.org.pl/judgments/543160) | Wyrok
+- 2026-10-05 | SO | [III Ca 1386/26](https://www.saos.org.pl/judgments/553292) | Uzasadnienie
+- 2026-09-07 | SO | [III Ca 883/26](https://www.saos.org.pl/judgments/552258) | Uzasadnienie
+- 2026-08-28 | SO | [III Ca 431/25](https://www.saos.org.pl/judgments/552110) | Uzasadnienie
 - 2025-09-02 | SO | [II C 2644/24](https://www.saos.org.pl/judgments/533871) | Uzasadnienie
 - 2025-06-26 | SO | [I C 6605/23](https://www.saos.org.pl/judgments/533237) | Uzasadnienie
 - 2025-05-12 | SO | [II C 390/24](https://www.saos.org.pl/judgments/536386) | Uzasadnienie

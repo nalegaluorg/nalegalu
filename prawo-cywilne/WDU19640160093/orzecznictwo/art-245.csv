@@ -22,9 +22,11 @@ saos_id|date|court|case_number|type|score|saos_url
 88898|2008-10-17|SN|I CSK 120/08|Postanowienie|69|https://www.saos.org.pl/judgments/88898
 162929|2005-01-27|SN|V CK 304/04|Postanowienie|69|https://www.saos.org.pl/judgments/162929
 81924|2003-03-18|SN|IV CKN 1928/00|Postanowienie|69|https://www.saos.org.pl/judgments/81924
+550963|2026-03-25|SO|I AGa 96/25|Wyrok|56|https://www.saos.org.pl/judgments/550963
 531519|2024-11-12|SO|I AGa 80/24|Wyrok|56|https://www.saos.org.pl/judgments/531519
 494765|2024-03-05|SO|I ACa 941/22|Wyrok|56|https://www.saos.org.pl/judgments/494765
 494054|2023-09-29|SO|I ACa 316/23|Wyrok|56|https://www.saos.org.pl/judgments/494054
+550798|2023-08-25|SO|V AGa 342/22|Wyrok|56|https://www.saos.org.pl/judgments/550798
 517181|2023-07-07|SO|I ACa 1466/21|Wyrok|56|https://www.saos.org.pl/judgments/517181
 490996|2023-05-22|SO|V ACa 1763/22|Wyrok|56|https://www.saos.org.pl/judgments/490996
 483714|2023-02-23|SO|I ACa 139/22|Wyrok|56|https://www.saos.org.pl/judgments/483714
@@ -258,6 +260,8 @@ saos_id|date|court|case_number|type|score|saos_url
 30498|2013-12-13|SO|XII Ga 428/13|Wyrok|40|https://www.saos.org.pl/judgments/30498
 140933|2013-09-30|SO|I Ca 221/13|Wyrok|40|https://www.saos.org.pl/judgments/140933
 136759|2012-12-21|SO|I C 624/11|Wyrok|40|https://www.saos.org.pl/judgments/136759
+548407|2026-03-17|SO|V Ca 34/26|Postanowienie|31|https://www.saos.org.pl/judgments/548407
+551127|2025-01-30|SO|II Ca 451/24|Postanowienie|31|https://www.saos.org.pl/judgments/551127
 535716|2024-02-08|SO|II Ca 162/23|Postanowienie|31|https://www.saos.org.pl/judgments/535716
 522916|2023-11-15|SO|II Ca 2136/22|Postanowienie|31|https://www.saos.org.pl/judgments/522916
 532999|2023-05-08|SO|II Ca 1693/22|Postanowienie|31|https://www.saos.org.pl/judgments/532999
@@ -308,6 +312,7 @@ saos_id|date|court|case_number|type|score|saos_url
 34466|2014-02-04|SO|II Cz 1880/13|Postanowienie|31|https://www.saos.org.pl/judgments/34466
 293852|2013-10-30|SO|I Ns 657/12|Postanowienie|31|https://www.saos.org.pl/judgments/293852
 137690|2013-02-28|SO|I Cz 81/13|Postanowienie|31|https://www.saos.org.pl/judgments/137690
+556485|2026-10-16|SO|IV Ca 714/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/556485
 520300|2025-01-07|SO|II C 341/22|Zarządzenie|27|https://www.saos.org.pl/judgments/520300
 507597|2024-09-02|SO|IV Ca 85/24|Uzasadnienie|27|https://www.saos.org.pl/judgments/507597
 544394|2024-08-23|SO|III Ca 353/24|Uzasadnienie|27|https://www.saos.org.pl/judgments/544394

@@ -24,8 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2011-03-18 |
 | Data wydania | 2011-04-19 |
-| Wejście w życie | 2011-05-01 |
-| Ostatnia zmiana | 2024-06-17 |
+| Ostatnia zmiana | 2026-11-09 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20110820451) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2011/451/text.pdf) |
 
 **Art. 1.** Ustawa określa zadania i zasady działania Prezesa Urzędu Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych oraz Urzędu Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych.
@@ -41,7 +40,9 @@ source: pdf
 - **4)** badaniami klinicznymi, w tym badaniami klinicznymi weterynaryjnymi – w zakresie określonym ustawą z dnia 6 września 2001 r. – Prawo farmaceutyczne, przepisami o wyrobach medycznych oraz rozporządzeniem Parlamentu Europejskiego i Rady (UE) nr 536/2014 z dnia 16 kwietnia 2014 r. w sprawie badań klinicznych produktów leczniczych stosowanych u ludzi oraz uchylenia dyrektywy 2001/20/WE (Dz. Urz. UE L 158 z 27.05.2014, str. 1, z późn. zm. );
 - **5)** wyrobami medycznymi, wyposażeniem wyrobów medycznych, systemami i zestawami zabiegowymi, produktami niemającymi przewidzianego zastosowania medycznego, w tym ich badaniami klinicznymi, bezpieczeństwem i wprowadzaniem do obrotu i do używania oraz nadzorem nad nimi w zakresie rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/745 z dnia 5 kwietnia 2017 r. w sprawie wyrobów medycznych, zmiany dyrektywy 2001/83/WE, rozporządzenia (WE) nr 178/2002 i rozporządzenia (WE) nr 1223/2009 oraz uchylenia dyrektyw Rady 90/385/EWG i 93/42/EWG (Dz. Urz. UE L 117 z 05.05.2017, str. 1, z późn. zm. ), zwanego dalej „rozporządzeniem 2017/745”;
 - **6)** wyrobami medycznymi do diagnostyki in vitro i wyposażeniem wyrobów medycznych do diagnostyki in vitro, w tym ich badaniami działania, bezpieczeństwem i wprowadzaniem do obrotu i do używania oraz nadzorem nad nimi, w zakresie rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/746 z dnia 5 kwietnia 2017 r. w sprawie wyrobów medycznych do diagnostyki in vitro oraz uchylenia dyrektywy 98/79/WE i decyzji Komisji 2010/227/UE (Dz. Urz. UE L 117 z 05.05.2017, str. 176, z późn. zm. ), zwanego dalej „rozporządzeniem 2017/746”;
-- **7)** notyfikacją, zgodnie z art. 42 ust. 2, 5 i 8 rozporządzenia 2017/745 oraz zgodnie z art. 38 ust. 2, 5 i 8 rozporządzenia 2017/746.
+- **7)** notyfikacją, zgodnie z:
+    - **a)** art. 42 ust. 2, 5 i 8 rozporządzenia 2017/745, art. 38 ust. 2, 5 i 8 rozporządzenia 2017/746,
+    - **b)** przepisami rozdziału III sekcji 4 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2024/1689 z dnia 13 czerwca 2024 r. w sprawie ustanowienia zharmonizowanych przepisów dotyczących sztucznej inteligencji oraz zmiany rozporządzeń (WE) nr 300/2008, (UE) nr 167/2013, (UE) nr 168/2013, (UE) 2018/858, (UE) 2018/1139 i (UE) 2019/2144 oraz dyrektyw 2014/90/UE, (UE) 2016/797 i (UE) 2020/1828 (akt w sprawie sztucznej inteligencji) (Dz. Urz. UE L 2024/1689 z 12.07.2024) w zakresie wyrobów, o których mowa w art. 1 ust. 4 rozporządzenia 2017/745, oraz wyrobów, o których mowa w art. 1 ust. 2 rozporządzenia 2017/746, których elementem związanym z bezpieczeństwem jest system sztucznej inteligencji lub które same są takim systemem.
 
 1a. Prezes Urzędu jest centralnym organem administracji rządowej, który jest wyznaczony jako:
 
@@ -150,7 +151,7 @@ source: pdf
     - **k)** udzielanie informacji dotyczących wymaganej dokumentacji i czynności w procesie dopuszczania do obrotu produktów biobójczych,
     - **l)** przekazywanie sprawozdania, o którym mowa w art. 65 ust. 3 rozporządzenia 528/2012;
 
-- **3)** prowadzenie postępowań i wykonywanie czynności w zakresie nadzoru nad wyrobami, bezpieczeństwa wyrobów oraz wprowadzania do obrotu i używania wyrobów, w szczególności: poz. 974), gromadzenie informacji o wyrobach, systemach i zestawach zabiegowych, o których mowa w art. 22 ust. 1 tej ustawy, oraz rejestracja producentów wyrobów na zamówienie, ich upoważnionych przedstawicieli oraz importerów, o których mowa w art. 23 ust. 1 tej ustawy,
+- **3)** prowadzenie postępowań i wykonywanie czynności w zakresie nadzoru nad wyrobami, bezpieczeństwa wyrobów oraz wprowadzania do obrotu i używania wyrobów, w szczególności: poz. 974), gromadzenie informacji o wyrobach, systemach i zestawach zabiegowych, o których mowa w art. 22 ust. 1 tej ustawy, oraz rejestracja producentów wyrobów na zamówienie, ich upoważnionych przedstawicieli oraz importerów, o których mowa w art. 23 ust. 1 tej ustawy, poz. 1003), w tym przekazywanie informacji o notyfikacji, o której mowa w art. 2 ust. 1 pkt 7 lit. b;
     - **a)** wydawanie decyzji w zakresie wyrobów,
     - **b)** gromadzenie danych pochodzących ze zgłoszeń i powiadomień dotyczących wyrobów,
     - **c)** weryfikacja wniosków zgodnie z art. 31 ust. 2 rozporządzenia 2017/745 oraz art. 28 ust. 2 rozporządzenia 2017/746 oraz wydawanie niepowtarzalnych numerów rejestracyjnych,
@@ -168,7 +169,8 @@ source: pdf
     - **o)** wydawanie na wniosek jednostek notyfikowanych opinii na temat jakości i bezpieczeństwa substancji stanowiącej integralną część wyrobu, która stosowana oddzielnie byłaby produktem leczniczym,
     - **p)** wydawanie na wniosek jednostek notyfikowanych opinii, o których mowa w sekcji 5.4 załącznika IX do rozporządzenia 2017/745,
     - **q)** wydawanie na wniosek jednostek notyfikowanych opinii w sprawie odpowiedniości wyrobu do diagnostyki w terapii celowanej w odniesieniu do danego produktu leczniczego,
-    - **r)** wykonywanie czynności z zakresu nadzoru, wyznaczenia, notyfikacji oraz kontroli jednostek notyfikowanych;
+    - **r)** wykonywanie czynności z zakresu nadzoru, wyznaczenia, notyfikacji oraz kontroli jednostek notyfikowanych,
+    - **s)** współpraca z organem notyfikującym, o którym mowa w rozdziale 6 ustawy z dnia 3 lipca 2026 r. o systemach sztucznej inteligencji (Dz. U.
 
 - **3a)** powoływanie ekspertów, o których mowa w art. 40 rozporządzenia 2017/745 i w art. 36 rozporządzenia 2017/746;
 - **4)** wydawanie opinii w przedmiocie niespełniania przez środek spożywczy wymagań produktu leczniczego, o której mowa w art. 31 ust. 2 ustawy z dnia 25 sierpnia 2006 r. o bezpieczeństwie żywności i żywienia (Dz. U. z 2022 r. poz. 2132 oraz z 2023 r. poz. 588);

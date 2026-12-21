@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 29 sierpnia 1997 r. o strażach gminnych.*
 
 Łącznie: **51** orzeczeń
-(pominięto 127 orzeczeń sądów rejonowych)
+(pominięto 128 orzeczeń sądów rejonowych)
 
 ## art. 1 (4)
 

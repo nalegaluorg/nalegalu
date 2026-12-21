@@ -17,6 +17,8 @@ saos_id|date|court|case_number|type|score|saos_url
 83338|2005-04-20|SN|I KZP 10/05|Postanowienie|69|https://www.saos.org.pl/judgments/83338
 81390|2002-05-07|SN|III SZ 11/01|Postanowienie|69|https://www.saos.org.pl/judgments/81390
 80932|2001-10-24|SN|IV KZ 59/01|Postanowienie|69|https://www.saos.org.pl/judgments/80932
+557110|2026-04-30|SO|II AKa 20/26|Wyrok|56|https://www.saos.org.pl/judgments/557110
+557109|2026-04-30|SO|II AKa 18/26|Wyrok|56|https://www.saos.org.pl/judgments/557109
 484731|2022-05-05|SO|II AKa 453/21|Wyrok|56|https://www.saos.org.pl/judgments/484731
 462179|2022-02-25|SO|II AKa 184/21|Wyrok|56|https://www.saos.org.pl/judgments/462179
 374494|2019-01-15|SO|II AKa 61/18|Wyrok|56|https://www.saos.org.pl/judgments/374494
@@ -38,6 +40,7 @@ saos_id|date|court|case_number|type|score|saos_url
 137794|2013-03-01|SO|II AKa 39/13|Wyrok|56|https://www.saos.org.pl/judgments/137794
 137149|2012-11-20|SO|II AKa 162/12|Wyrok|56|https://www.saos.org.pl/judgments/137149
 135752|2012-10-03|SO|II AKa 249/12|Wyrok|56|https://www.saos.org.pl/judgments/135752
+553847|2026-07-20|SO|II S 42/26|Postanowienie|47|https://www.saos.org.pl/judgments/553847
 515881|2024-11-08|SO|II AKz 634/24|Postanowienie|47|https://www.saos.org.pl/judgments/515881
 525503|2023-09-06|SO|II AKz 1062/23|Postanowienie|47|https://www.saos.org.pl/judgments/525503
 427602|2020-10-16|SO|II S 47/20|Postanowienie|47|https://www.saos.org.pl/judgments/427602
@@ -54,6 +57,9 @@ saos_id|date|court|case_number|type|score|saos_url
 500952|2024-03-21|SO|II AKa 321/23|Uzasadnienie|42|https://www.saos.org.pl/judgments/500952
 385330|2019-06-18|SO|II S 23/19|Zarządzenie|42|https://www.saos.org.pl/judgments/385330
 547750|2026-06-10|SO|VI Ka 335/26|Wyrok|40|https://www.saos.org.pl/judgments/547750
+551006|2025-10-31|SO|II W 560/25|Wyrok|40|https://www.saos.org.pl/judgments/551006
+551005|2025-10-21|SO|II W 499/25|Wyrok|40|https://www.saos.org.pl/judgments/551005
+551004|2024-09-06|SO|II W 362/24|Wyrok|40|https://www.saos.org.pl/judgments/551004
 489642|2023-04-05|SO|IV Ka 1132/22|Wyrok|40|https://www.saos.org.pl/judgments/489642
 490961|2023-03-15|SO|VI Ka 414/22|Wyrok|40|https://www.saos.org.pl/judgments/490961
 475360|2022-07-04|SO|IV Ka 1412/21|Wyrok|40|https://www.saos.org.pl/judgments/475360

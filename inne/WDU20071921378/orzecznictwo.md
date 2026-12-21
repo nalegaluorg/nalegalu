@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 7 września 2007 r. o pomocy osobom uprawnionym do alimentów*
 
-Łącznie: **47** orzeczeń
-(pominięto 171 orzeczeń sądów rejonowych)
+Łącznie: **50** orzeczeń
+(pominięto 178 orzeczeń sądów rejonowych)
 
 ## art. 2 (1)
 
@@ -52,8 +52,10 @@ Orzeczenia powołujące: *Ustawa z dnia 7 września 2007 r. o pomocy osobom upra
 - 2018-02-26 | SO | [I C 926/16](https://www.saos.org.pl/judgments/330257) | Wyrok
 - 2017-07-28 | SO | [VII U 1751/16](https://www.saos.org.pl/judgments/313696) | Wyrok
 
-## (ogólnie) (34)
+## (ogólnie) (37)
 
+- 2026-08-21 | SO | [III AUa 259/26](https://www.saos.org.pl/judgments/551486) | Wyrok
+- 2025-10-16 | SO | [III AUa 384/24](https://www.saos.org.pl/judgments/551492) | Wyrok
 - 2024-07-18 | SO | [III AUa 922/23](https://www.saos.org.pl/judgments/505211) | Wyrok
 - 2022-12-28 | SO | [I ACa 1261/22](https://www.saos.org.pl/judgments/493493) | Wyrok
 - 2019-06-19 | SO | [I ACa 816/18](https://www.saos.org.pl/judgments/402022) | Wyrok
@@ -85,6 +87,7 @@ Orzeczenia powołujące: *Ustawa z dnia 7 września 2007 r. o pomocy osobom upra
 - 2017-08-18 | SO | [II K 1074/16](https://www.saos.org.pl/judgments/305419) | Wyrok
 - 2017-05-10 | SO | [III RC 148/15](https://www.saos.org.pl/judgments/291202) | Wyrok
 - 2017-10-06 | SO | [IV Kz 523/17](https://www.saos.org.pl/judgments/311276) | Postanowienie
+- 2026-01-28 | SO | [VIII U 2638/25](https://www.saos.org.pl/judgments/548616) | Uzasadnienie
 - 2021-12-16 | SO | [VIII Pa 133/21](https://www.saos.org.pl/judgments/455392) | Uzasadnienie
 - 2019-07-01 | SO | [II K 980/18](https://www.saos.org.pl/judgments/390517) | Uzasadnienie
 - 2017-06-23 | SO | [II K 907/16](https://www.saos.org.pl/judgments/289124) | Uzasadnienie

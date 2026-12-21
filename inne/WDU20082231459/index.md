@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2008-11-21 |
 | Data wydania | 2008-12-18 |
-| Ostatnia zmiana | 2026-05-22 |
+| Ostatnia zmiana | 2026-12-14 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20082231459) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2008/1459/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -43,12 +43,12 @@ source: pdf
     - **b)** likwidacja urządzeń lub systemów grzewczych ogrzewających budynki mieszkalne jednorodzinne lub urządzeń lub systemów podgrzewających wodę użytkową w tych budynkach, które nie spełniają standardów niskoemisyjnych, z wyłączeniem kotłów na paliwo stałe spełniających wymagania klasy 5 zgodnie z normą przenoszącą europejską normę EN 303-5:2012, a w przypadku wydania nowszej wersji tej normy zgodnie z normą ją przenoszącą, oraz przyłączenie budynku mieszkalnego jednorodzinnego odpowiednio do sieci ciepłowniczej, elektroenergetycznej lub gazowej albo modernizacja tego przyłączenia, wraz z zainstalowaniem w tych budynkach niezbędnych urządzeń lub systemów grzewczych ogrzewających budynki mieszkalne jednorodzinne lub urządzeń lub systemów podgrzewających wodę użytkową, ba) likwidacja urządzeń lub systemów grzewczych ogrzewających budynki mieszkalne jednorodzinne lub urządzeń lub systemów podgrzewających wodę użytkową w tych budynkach, które nie spełniają standardów niskoemisyjnych, oraz zapewnienie budynkowi mieszkalnemu jednorodzinnemu dostępu do energii z zewnętrznej instalacji odnawialnego źródła energii oraz dostępu do pompy ciepła, wraz z zainstalowaniem urządzeń służących doprowadzaniu energii elektrycznej z tej instalacji oraz zainstalowaniem w tych budynkach niezbędnych urządzeń lub systemów grzewczych ogrzewających budynki mieszkalne jednorodzinne lub urządzeń lub systemów podgrzewających wodę użytkową,
     - **c)** zmniejszenie zapotrzebowania budynków mieszkalnych jednorodzinnych na energię dostarczaną na potrzeby ich ogrzewania i podgrzewania wody użytkowej, jeżeli równocześnie: – następuje wymiana urządzeń lub systemów grzewczych ogrzewających budynki mieszkalne jednorodzinne lub urządzeń lub systemów podgrzewających wodę użytkową w tych budynkach, które nie spełniają standardów niskoemisyjnych, na spełniające standardy niskoemisyjne albo – następuje wymiana urządzeń lub systemów grzewczych ogrzewających budynki mieszkalne jednorodzinne lub urządzeń lub systemów podgrzewających wodę użytkową w tych budynkach, które nie spełniają standardów niskoemisyjnych, oraz budowa albo modernizacja przyłącza gazowego albo elektroenergetycznego do budynku mieszkalnego jednorodzinnego, albo – następuje likwidacja urządzeń lub systemów grzewczych ogrzewających budynki mieszkalne jednorodzinne lub urządzeń lub systemów podgrzewających wodę użytkową w tych budynkach, które nie spełniają standardów niskoemisyjnych, oraz budowa przyłącza ciepłowniczego do budynku mieszkalnego jednorodzinnego, albo – istniejące urządzenia lub systemy grzewcze spełniają standardy niskoemisyjne, albo – budynek mieszkalny jednorodzinny jest przyłączony do sieci ciepłowniczej, albo – budynek mieszkalny jednorodzinny jest przyłączony, na potrzeby ogrzewania budynku, do sieci gazowej lub elektroenergetycznej, albo – w budynku mieszkalnym jednorodzinnym jest wykorzystywany kocioł na paliwo stałe spełniający wymagania klasy 5 zgodnie z normą przenoszącą europejską normę EN 303-5:2012, a w przypadku wydania nowszej wersji tej normy zgodnie z normą ją przenoszącą;
 
-- **1c)** standardy niskoemisyjne – wymagania, jakie spełniają urządzenia lub systemy grzewcze ogrzewające budynki mieszkalne jednorodzinne lub urządzenia lub systemy podgrzewające wodę użytkową w tych budynkach, w tym: w sprawie wykonania dyrektywy Parlamentu Europejskiego i Rady 2009/125/WE w odniesieniu do wymogów dotyczących ekoprojektu dla miejscowych ogrzewaczy pomieszczeń na paliwo stałe (Dz. Urz. UE L 193 z 21.07.2015, str. 1, z późn. zm. ), – rozporządzenia delegowanego Komisji (UE) 2015/1187 z dnia 27 kwietnia 2015 r. uzupełniającego dyrektywę Parlamentu Europejskiego i Rady 2010/30/UE w odniesieniu do etykiet efektywności energetycznej dla kotłów na paliwo stałe i zestawów zawierających kocioł na paliwo stałe, ogrzewacze dodatkowe, regulatory temperatury i urządzenia słoneczne (Dz. Urz. UE L 193 z 21.07.2015, str. 43, z późn. zm. ), – rozporządzenia Komisji (UE) 2015/1188 z dnia 28 kwietnia 2015 r. w sprawie wykonania dyrektywy Parlamentu Europejskiego i Rady 2009/125/WE w odniesieniu do wymogów dotyczących ekoprojektu dla miejscowych ogrzewaczy pomieszczeń (Dz. Urz. UE L 193 z 21.07.2015, str. 76, z późn. zm. ), – rozporządzenia Komisji (UE) 2015/1189 z dnia 28 kwietnia 2015 r. w sprawie wykonania dyrektywy Parlamentu Europejskiego i Rady 2009/125/WE w odniesieniu do wymogów dotyczących ekoprojektu dla kotłów na paliwo stałe (Dz. Urz. UE L 193 z 21.07.2015, str. 100, z późn. zm. ), – rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/1369 z dnia 4 lipca 2017 r. ustanawiającego ramy etykietowania energetycznego i uchylającego dyrektywę 2010/30/UE (Dz. Urz. UE L 198 z 28.07.2017, str. 1, z późn. zm. ), – wydanych na podstawie art. 169 ust. 1 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2025 r. poz. 647 i
+- **1c)** standardy niskoemisyjne – wymagania, jakie spełniają urządzenia lub systemy grzewcze ogrzewające budynki mieszkalne jednorodzinne lub urządzenia lub systemy podgrzewające wodę użytkową w tych budynkach, w tym: w sprawie wykonania dyrektywy Parlamentu Europejskiego i Rady 2009/125/WE w odniesieniu do wymogów dotyczących ekoprojektu dla miejscowych ogrzewaczy pomieszczeń na paliwo stałe (Dz. Urz. UE L 193 z 21.07.2015, str. 1, z późn. zm. ), – rozporządzenia delegowanego Komisji (UE) 2015/1187 z dnia 27 kwietnia 2015 r. uzupełniającego dyrektywę Parlamentu Europejskiego i Rady 2010/30/UE w odniesieniu do etykiet efektywności energetycznej dla kotłów na paliwo stałe i zestawów zawierających kocioł na paliwo stałe, ogrzewacze dodatkowe, regulatory temperatury i urządzenia słoneczne (Dz. Urz. UE L 193 z 21.07.2015, str. 43, z późn. zm. ), – rozporządzenia Komisji (UE) 2015/1188 z dnia 28 kwietnia 2015 r. w sprawie wykonania dyrektywy Parlamentu Europejskiego i Rady 2009/125/WE w odniesieniu do wymogów dotyczących ekoprojektu dla miejscowych ogrzewaczy pomieszczeń (Dz. Urz. UE L 193 z 21.07.2015, str. 76, z późn. zm. ), – rozporządzenia Komisji (UE) 2015/1189 z dnia 28 kwietnia 2015 r. w sprawie wykonania dyrektywy Parlamentu Europejskiego i Rady 2009/125/WE w odniesieniu do wymogów dotyczących ekoprojektu dla kotłów na paliwo stałe (Dz. Urz. UE L 193 z 21.07.2015, str. 100, z późn. zm. ), – rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/1369 z dnia 4 lipca 2017 r. ustanawiającego ramy etykietowania energetycznego i uchylającego dyrektywę 2010/30/UE (Dz. Urz. UE L 198 z 28.07.2017, str. 1, z późn. zm. ), – wydanych na podstawie art. 169 ust. 1 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2025 r. poz. 647, z późn. zm. ), – odrębnych, w tym aktów prawa miejscowego, – rozporządzenia delegowanego Komisji (UE) 2015/1186 z dnia 24 kwietnia 2015 r. uzupełniającego dyrektywę Parlamentu Europejskiego i Rady 2010/30/UE w odniesieniu do etykietowania energetycznego miejscowych ogrzewaczy pomieszczeń (Dz. Urz. UE L 193 z
     - **a)** w przypadku kotłów na paliwo stałe lub miejscowych ogrzewaczy pomieszczeń, wynikające z przepisów: – rozporządzenia Komisji (UE) 2015/1185 z dnia 24 kwietnia 2015 r.
 
-- **1080)** , – odrębnych, w tym aktów prawa miejscowego, – rozporządzenia delegowanego Komisji (UE) 2015/1186 z dnia 24 kwietnia 2015 r. uzupełniającego dyrektywę Parlamentu Europejskiego i Rady 2010/30/UE w odniesieniu do etykietowania energetycznego miejscowych ogrzewaczy pomieszczeń (Dz. Urz. UE L 193 z 21.07.2015, str. 20, z późn. zm. ), o odnawialnych źródłach energii, ciepło z sieci ciepłowniczej, energię elektryczną, wynikające z przepisów dotyczących efektywności energetycznej, w tym przepisów: – rozporządzenia delegowanego Komisji (UE) nr 626/2011 z dnia 4 maja 2011 r. uzupełniającego dyrektywę 2010/30/UE Parlamentu Europejskiego i Rady w odniesieniu do etykiet efektywności energetycznej dla klimatyzatorów (Dz. Urz. UE L 178 z 06.07.2011, str. 1, z późn. zm. ), – rozporządzenia delegowanego Komisji (UE) nr 811/2013 z dnia 18 lutego 2013 r. uzupełniającego dyrektywę Parlamentu Europejskiego i Rady 2010/30/UE w odniesieniu do etykiet efektywności energetycznej dla ogrzewaczy pomieszczeń, ogrzewaczy wielofunkcyjnych, zestawów zawierających ogrzewacz pomieszczeń, regulator temperatury i urządzenie słoneczne oraz zestawów zawierających ogrzewacz wielofunkcyjny, regulator temperatury i urządzenie słoneczne (Dz. Urz. UE L 239 z 06.09.2013, str. 1, z późn. zm. ), – rozporządzenia delegowanego Komisji (UE) nr 812/2013 z dnia 18 lutego 2013 r. uzupełniającego dyrektywę Parlamentu Europejskiego i Rady 2010/30/UE w odniesieniu do etykiet efektywności energetycznej dla podgrzewaczy wody, zasobników ciepłej wody użytkowej i zestawów zawierających podgrzewacz wody i urządzenie słoneczne (Dz. Urz. UE L 239 z 06.09.2013, str. 83, z późn. zm. ), – rozporządzenia delegowanego Komisji (UE) nr 1254/2014 z dnia 11 lipca 2014 r. uzupełniającego dyrektywę Parlamentu Europejskiego i Rady 2010/30/UE w odniesieniu do etykiet efektywności energetycznej systemów wentylacyjnych przeznaczonych do budynków mieszkalnych (Dz. Urz. UE L 337 z 25.11.2014, str. 27, z późn. zm. ), – rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/1369 z dnia 4 lipca 2017 r. ustanawiającego ramy etykietowania energetycznego i uchylającego dyrektywę 2010/30/UE;
-    - **b)** w przypadku pomp ciepła, systemów wentylacji mechanicznej z odzyskiem ciepła oraz urządzeń wykorzystujących: paliwo gazowe lub olejowe, w tym kotłów gazowych i olejowych kondensacyjnych, odnawialne źródła energii w rozumieniu ustawy z dnia 20 lutego 2015 r.
+21. 07.2015, str. 20, z późn. zm. ), zm. ), – rozporządzenia delegowanego Komisji (UE) nr 812/2013 z dnia 18 lutego 2013 r. uzupełniającego dyrektywę Parlamentu Europejskiego i Rady 2010/30/UE w odniesieniu do etykiet efektywności energetycznej dla podgrzewaczy wody, zasobników ciepłej wody użytkowej i zestawów zawierających podgrzewacz wody i urządzenie słoneczne (Dz. Urz. UE L 239 z 06.09.2013, str. 83, z późn. zm. ), – rozporządzenia delegowanego Komisji (UE) nr 1254/2014 z dnia 11 lipca 2014 r. uzupełniającego dyrektywę Parlamentu Europejskiego i Rady 2010/30/UE w odniesieniu do etykiet efektywności energetycznej systemów wentylacyjnych przeznaczonych do budynków mieszkalnych (Dz. Urz. UE L 337 z 25.11.2014, str. 27, z późn. zm. ), – rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/1369 z dnia 4 lipca 2017 r. ustanawiającego ramy etykietowania energetycznego i uchylającego dyrektywę 2010/30/UE;
 
+- **b)** w przypadku pomp ciepła, systemów wentylacji mechanicznej z odzyskiem ciepła oraz urządzeń wykorzystujących: paliwo gazowe lub olejowe, w tym kotłów gazowych i olejowych kondensacyjnych, odnawialne źródła energii w rozumieniu ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii, ciepło z sieci ciepłowniczej, energię elektryczną, wynikające z przepisów dotyczących efektywności energetycznej, w tym przepisów: – rozporządzenia delegowanego Komisji (UE) nr 626/2011 z dnia 4 maja 2011 r. uzupełniającego dyrektywę 2010/30/UE Parlamentu Europejskiego i Rady w odniesieniu do etykiet efektywności energetycznej dla klimatyzatorów (Dz. Urz. UE L 178 z 06.07.2011, str. 1, z późn. zm. ), – rozporządzenia delegowanego Komisji (UE) nr 811/2013 z dnia 18 lutego 2013 r. uzupełniającego dyrektywę Parlamentu Europejskiego i Rady 2010/30/UE w odniesieniu do etykiet efektywności energetycznej dla ogrzewaczy pomieszczeń, ogrzewaczy wielofunkcyjnych, zestawów zawierających ogrzewacz pomieszczeń, regulator temperatury i urządzenie słoneczne oraz zestawów zawierających ogrzewacz wielofunkcyjny, regulator temperatury i urządzenie słoneczne (Dz. Urz. UE L 239 z 06.09.2013, str. 1, z późn.
 - **1d)** gospodarstwo domowe – osobę samotnie zamieszkującą i gospodarującą, która spełnia warunki, o których mowa w art. 11d ust. 1 (gospodarstwo domowe jednoosobowe), albo osobę spełniającą warunki, o których mowa w art. 11d ust. 1, oraz osoby z nią spokrewnione lub niespokrewnione pozostające w faktycznym związku, wspólnie z nią zamieszkujące i gospodarujące (gospodarstwo domowe wieloosobowe);
 - **2)** przedsięwzięcia termomodernizacyjne – przedsięwzięcia, których przedmiotem jest:
     - **a)** ulepszenie, w wyniku którego następuje zmniejszenie zapotrzebowania na energię dostarczaną na potrzeby ogrzewania i podgrzewania wody użytkowej oraz ogrzewania do budynków mieszkalnych, budynków zbiorowego zamieszkania oraz budynków stanowiących własność jednostek samorządu terytorialnego służących do wykonywania przez nie zadań publicznych,
@@ -80,7 +80,7 @@ source: pdf
     - **c)** ustawowo ograniczony w zakresie możliwości jego podwyższania do 10 % dotychczasowego czynszu w skali roku – w jakimkolwiek okresie między 12 listopada 1994 r. a 25 kwietnia 2005 r.;
 
 - **14)** wskaźnik przeliczeniowy – wskaźnik przeliczeniowy kosztu odtworzenia 1 m powierzchni użytkowej budynków mieszkalnych w rozumieniu ustawy z dnia 21 czerwca 2001 r. o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego, obowiązujący w dniu złożenia wniosku o premię dla miejsca, w którym znajduje się budynek, którego dotyczy ten wniosek;
-- **15)** instalacja odnawialnego źródła energii – instalację odnawialnego źródła energii w rozumieniu art. 2 pkt 13 lit. a ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii (Dz. U. z 2024 r. poz. 1361, 1847 i 1881 oraz z 2025 r. poz. 303, 759 i 1218) z wyłączeniem magazynu biogazu rolniczego;
+- **15)** instalacja odnawialnego źródła energii – instalację odnawialnego źródła energii w rozumieniu art. 2 pkt 13 lit. a ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii (Dz. U. z 2026 r. poz. 68 i 516) z wyłączeniem magazynu biogazu rolniczego;
 - **16)** wartość wskaźnika EP – wartość wskaźnika rocznego zapotrzebowania na nieodnawialną energię pierwotną w budynku wyrażoną w kWh/(m rok), obliczoną zgodnie z przepisami wydanymi na podstawie art. 15 ustawy z dnia 29 sierpnia 2014 r. o charakterystyce energetycznej budynków (Dz. U. z 2024 r. poz. 101);
 - **17)** modernizacja instalacji odnawialnego źródła energii – modernizację w rozumieniu art. 2 pkt 19a ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii;
 - **18)** poważne szkody dla celów środowiskowych – poważne szkody dla celów środowiskowych określone w art. 17 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2020/852 z dnia 18 czerwca 2020 r. w sprawie ustanowienia ram ułatwiających zrównoważone inwestycje, zmieniającego rozporządzenie (UE) 2019/2088 (Dz. Urz. UE L 198 z 22.06.2020, str. 13, z późn. zm.);
@@ -88,7 +88,7 @@ source: pdf
 - **20)** grant termomodernizacyjny – grant na poprawę efektywności energetycznej budynku;
 - **21)** grant MZG – grant na poprawę stanu technicznego mieszkaniowego zasobu gminy;
 - **22)** premia MZG – premię na poprawę stanu technicznego mieszkaniowego zasobu gminy;
-- **23)** premia powodziowa – premia na przedsięwzięcie remontowe realizowane w odniesieniu do budynków wielorodzinnych uszkodzonych na skutek powodzi w rozumieniu art. 16 pkt 43 ustawy z dnia 20 lipca 2017 r. – Prawo wodne (Dz. U. z 2025 r. poz. 960).
+- **23)** premia powodziowa – premia na przedsięwzięcie remontowe realizowane w odniesieniu do budynków wielorodzinnych uszkodzonych na skutek powodzi w rozumieniu art. 16 pkt 43 ustawy z dnia 20 lipca 2017 r. – Prawo wodne (Dz. U. z 2025 r. poz. 960 i 1535 oraz z 2026 r. poz. 445, 605 i 815).
 
 #### Rozdział 2 Premia termomodernizacyjna i grant termomodernizacyjny
 
@@ -105,11 +105,11 @@ source: pdf
 - **3)** zmniejszenie rocznych kosztów pozyskania ciepła, o którym mowa w art. 2 pkt 2 lit. c – co najmniej o 20 %, lub
 - **4)** zamiana źródła energii na źródło odnawialne lub zastosowanie wysokosprawnej kogeneracji.
 
-2. Premia termomodernizacyjna przysługuje, jeżeli kwota kredytu, o którym mowa w ust. 1, stanowi co najmniej 50 % kosztów przedsięwzięcia termomodernizacyjnego i wynosi nie mniej niż wysokość tej premii.
+2. Premia termomodernizacyjna przysługuje, jeżeli kwota kredytu, o którym mowa w ust. 1, stanowi co najmniej 50 % kosztów przedsięwzięcia termomodernizacyjnego i wynosi niemniej niż wysokość tej premii.
 
 3. Inwestorowi będącemu właścicielem lub zarządcą budynku wielorodzinnego, któremu przyznano grant OZE, w związku z całkowitą lub częściową zamianą źródeł energii na źródła odnawialne, premia termomodernizacyjna przysługuje w związku z realizacją przedsięwzięcia termomodernizacyjnego, o którym mowa w art. 2 pkt 2 lit. d, wyłącznie na zastosowanie wysokosprawnej kogeneracji.
 
-**Art. 4.** Premia termomodernizacyjna nie może być przeznaczona na realizację prac, na które uzyskano inne wsparcie ze środków publicznych, o których mowa w art. 5 ust. 1 pkt 2–3 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2024 r. poz. 1530, z późn. zm. ), zwanych dalej „środkami publicznymi”.
+**Art. 4.** Premia termomodernizacyjna nie może być przeznaczona na realizację prac, na które uzyskano inne wsparcie ze środków publicznych, o których mowa w art. 5 ust. 1 pkt 2–3 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, 1844 i 1846 oraz z 2026 r. poz. 426, 635 i 680), zwanych dalej „środkami publicznymi”.
 
 **Art. 5.**
 
@@ -131,7 +131,7 @@ source: pdf
 - **2)** zakupu kotew metalowych do stosowania w betonie przeznaczonych do wzmacniania połączeń warstw płyt wielowarstwowych;
 - **3)** przygotowania otworów i montażu kotew metalowych.
 
-2. Dodatkowe wsparcie, o którym mowa w ust. 1, przysługuje, jeżeli z audytu energetycznego wynika, że po zrealizowaniu przedsięwzięcia termomodernizacyjnego elementy budynku poddane temu przedsięwzięciu termomodernizacyjnemu będą spełniać stosowane od dnia 31 grudnia 2020 r. wymagania minimalne dla budynków w zakresie oszczędności energii i izolacyjności cieplnej, określone w przepisach wydanych na podstawie art. 7 ust. 2 pkt 1 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2025 r. poz. 418 i 1080).
+2. Dodatkowe wsparcie, o którym mowa w ust. 1, przysługuje, jeżeli z audytu energetycznego wynika, że po zrealizowaniu przedsięwzięcia termomodernizacyjnego elementy budynku poddane temu przedsięwzięciu termomodernizacyjnemu będą spełniać stosowane od dnia 31 grudnia 2020 r. wymagania minimalne dla budynków w zakresie oszczędności energii i izolacyjności cieplnej, określone w przepisach wydanych na podstawie art. 7 ust. 2 pkt 1 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2026 r. poz. 524, 605 i 646).
 
 3. Dodatkowe wsparcie, o którym mowa w ust. 1, zwiększa premię termomodernizacyjną.
 
@@ -156,7 +156,7 @@ source: pdf
 1. Przedmiotem przedsięwzięcia remontowego, uprawniającego do ubiegania się o premię remontową, może być wyłącznie budynek wielorodzinny:
 
 - **1)** którego użytkowanie rozpoczęto co najmniej 40 lat przed dniem złożenia wniosku o przyznanie premii remontowej lub
-- **2)** należący do społecznej inicjatywy mieszkaniowej lub towarzystwa budownictwa społecznego, którego użytkowanie rozpoczęto co najmniej 20 lat przed dniem złożenia wniosku o przyznanie premii remontowej, jeżeli budynek ten został wybudowany przy wykorzystaniu kredytu udzielonego przez Bank Gospodarstwa Krajowego, zwanego dalej „BGK”, na podstawie wniosków o kredyt złożonych do dnia 30 września 2009 r. lub przy wykorzystaniu finansowania zwrotnego w rozumieniu ustawy z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa (Dz. U. z 2025 r. poz. 1273).
+- **2)** należący do społecznej inicjatywy mieszkaniowej lub towarzystwa budownictwa społecznego, którego użytkowanie rozpoczęto co najmniej 20 lat przed dniem złożenia wniosku o przyznanie premii remontowej, jeżeli budynek ten został wybudowany przy wykorzystaniu kredytu udzielonego przez Bank Gospodarstwa Krajowego, zwanego dalej „BGK”, na podstawie wniosków o kredyt złożonych do dnia 30 września 2009 r. lub przy wykorzystaniu finansowania zwrotnego w rozumieniu ustawy z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa (Dz. U. z 2025 r. poz. 1273 oraz z 2026 r. poz. 39).
 
 2. Spełnienie warunku, o którym mowa w ust. 1, inwestor potwierdza przez złożenie pisemnego oświadczenia.
 
@@ -165,7 +165,7 @@ source: pdf
 1. Inwestorowi przysługuje premia na spłatę części kredytu zaciągniętego na realizację przedsięwzięcia remontowego, zwana dalej „premią remontową”, jeżeli:
 
 - **1)** w wyniku realizacji tego przedsięwzięcia nastąpi zmniejszenie rocznego zapotrzebowania na energię dostarczaną do budynku wielorodzinnego na potrzeby ogrzewania i podgrzewania wody użytkowej co najmniej o 10 %, z zastrzeżeniem ust. 2 i ust. 3 pkt 1 i 2, i
-- **2)** wskaźnik kosztu tego przedsięwzięcia jest nie niższy niż 0,05 i nie wyższy niż 0,70, z zastrzeżeniem ust. 3 pkt 3.
+- **2)** wskaźnik kosztu tego przedsięwzięcia jest nieniższy niż 0,05 i niewyższy niż 0,70, z zastrzeżeniem ust. 3 pkt 3.
 
 1a. Premia remontowa przysługuje, jeżeli kwota kredytu, o którym mowa w ust. 1, stanowi co najmniej 50 % kosztów przedsięwzięcia remontowego.
 
@@ -212,9 +212,9 @@ source: pdf
 
 2. Wysokość premii powodziowej stanowi:
 
-- **1)** 70 % kosztów przedsięwzięcia remontowego, jeżeli przedmiotem przedsięwzięcia jest budynek wielorodzinny, w którym wszystkie lokale mieszkalne: poz. 304 oraz z 2025 r. poz. 680 i 1077), finansowania zwrotnego, o którym mowa w rozdziale 2a ustawy z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa, lub ze środków zlikwidowanego Krajowego Funduszu Mieszkaniowego, zgodnie z art. 18 pkt 1 ustawy z dnia 26 października 1995 r. o niektórych formach popierania budownictwa mieszkaniowego;
+- **1)** 70 % kosztów przedsięwzięcia remontowego, jeżeli przedmiotem przedsięwzięcia jest budynek wielorodzinny, w którym wszystkie lokale mieszkalne: poz. 511), finansowania zwrotnego, o którym mowa w rozdziale 2a ustawy z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa, lub ze środków zlikwidowanego Krajowego Funduszu Mieszkaniowego, zgodnie z art. 18 pkt 1 ustawy z dnia 26 października 1995 r. o niektórych formach popierania budownictwa mieszkaniowego;
     - **a)** wchodzą w skład mieszkaniowego zasobu gminy lub
-    - **b)** zostały utworzone z wykorzystaniem finansowego wsparcia, o którym mowa w art. 5 ust. 1 ustawy z dnia 8 grudnia 2006 r. o finansowym wsparciu niektórych przedsięwzięć mieszkaniowych (Dz. U. z 2024 r.
+    - **b)** zostały utworzone z wykorzystaniem finansowego wsparcia, o którym mowa w art. 5 ust. 1 ustawy z dnia 8 grudnia 2006 r. o finansowym wsparciu niektórych przedsięwzięć mieszkaniowych (Dz. U. z 2026 r.
 
 - **2)** 50 % kosztów przedsięwzięcia remontowego, w przypadku pozostałych budynków wielorodzinnych.
 
@@ -232,9 +232,9 @@ source: pdf
 
 **Art. 9d.**
 
-1. Wniosek o przyznanie premii powodziowej inwestor składa do BGK, w terminie nie dłuższym niż rok, licząc od dnia uszkodzenia budynku wielorodzinnego, o którym mowa w art. 9c ust. 1.
+1. Wniosek o przyznanie premii powodziowej inwestor składa do BGK, w terminie niedłuższym niż rok, licząc od dnia uszkodzenia budynku wielorodzinnego, o którym mowa w art. 9c ust. 1.
 
-2. Do wniosku o przyznanie premii powodziowej, oprócz składanych w przypadku premii powodziowej udzielanej jako pomoc de minimis zaświadczeń, oświadczeń oraz informacji, o których mowa w art. 37 ust. 1 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2025 r. poz. 468), dołącza się:
+2. Do wniosku o przyznanie premii powodziowej, oprócz składanych w przypadku premii powodziowej udzielanej jako pomoc de minimis zaświadczeń, oświadczeń oraz informacji, o których mowa w art. 37 ust. 1 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500), dołącza się:
 
 - **1)** audyt remontowy;
 - **2)** oświadczenie inwestora, że:
@@ -248,12 +248,12 @@ source: pdf
 
 2. BGK wypłaca inwestorowi premię powodziową po otrzymaniu oświadczenia inwestora o terminie:
 
-- **1)** rozpoczęcia realizacji przedsięwzięcia remontowego nie dłuższym niż 210 dni, licząc od dnia przyznania przez BGK premii powodziowej;
-- **2)** zakończenia realizacji przedsięwzięcia remontowego nie dłuższym niż 2 lata, licząc od dnia rozpoczęcia jego realizacji.
+- **1)** rozpoczęcia realizacji przedsięwzięcia remontowego niedłuższym niż 210 dni, licząc od dnia przyznania przez BGK premii powodziowej;
+- **2)** zakończenia realizacji przedsięwzięcia remontowego niedłuższym niż 2 lata, licząc od dnia rozpoczęcia jego realizacji.
 
 3. Inwestor, któremu wypłacono premię powodziową, po zrealizowaniu przedsięwzięcia remontowego przedkłada do BGK:
 
-- **1)** oświadczenie o wysokości poniesionych przez niego wydatków na realizację przedsięwzięcia remontowego, które zostały ustalone na podstawie faktur w rozumieniu art. 2 pkt 31 lub 32 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2025 r. poz. 775, 894, 896 i 1203) wskazujących jako nabywcę lub usługobiorcę inwestora, o którym mowa w art. 9c ust. 1;
+- **1)** oświadczenie o wysokości poniesionych przez niego wydatków na realizację przedsięwzięcia remontowego, które zostały ustalone na podstawie faktur w rozumieniu art. 2 pkt 31 lub 32 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2025 r. poz. 775, z późn. zm. ) wskazujących jako nabywcę lub usługobiorcę inwestora, o którym mowa w art. 9c ust. 1;
 - **2)** dokumenty potwierdzające zrealizowanie przedsięwzięcia zgodnie z projektem budowlanym i w terminie, o którym mowa w ust. 2 pkt 2.
 
 4. Inwestor zwraca wypłaconą premię powodziową w przypadku niespełnienia warunków, o których mowa w ust. 3, wraz z odsetkami ustawowymi za opóźnienie, w wysokości i na zasadach określonych przepisami prawa cywilnego, liczonymi od dnia jej wypłacenia, na rachunek bankowy wskazany przez BGK.
@@ -285,7 +285,7 @@ source: pdf
 
 **Art. 11a.**
 
-1. W przypadku inwestora, o którym mowa w art. 10 ust. 2, jeżeli co najmniej jeden współwłaściciel nabył tytuł prawny po dniu 12 listopada 1994 r. w sposób inny niż w drodze spadkobrania, wysokość premii kompensacyjnej przysługującej inwestorowi ustala się przyjmując okres od dnia nabycia tytułu prawnego przez współwłaściciela, który tytuł ten nabył najwcześniej, jednak nie wcześniej niż od dnia 12 listopada 1994 r.
+1. W przypadku inwestora, o którym mowa w art. 10 ust. 2, jeżeli co najmniej jeden współwłaściciel nabył tytuł prawny po dniu 12 listopada 1994 r. w sposób inny niż w drodze spadkobrania, wysokość premii kompensacyjnej przysługującej inwestorowi ustala się przyjmując okres od dnia nabycia tytułu prawnego przez współwłaściciela, który tytuł ten nabył najwcześniej, jednak niewcześniej niż od dnia 12 listopada 1994 r.
 
 2. W przypadku inwestora, o którym mowa w art. 10 ust. 2, jeżeli suma udziałów we współwłasności jest mniejsza od jedności, wysokość premii kompensacyjnej przysługującej inwestorowi stanowi iloczyn sumy udziałów we współwłasności i kwoty ustalonej zgodnie z art. 11.
 
@@ -293,7 +293,7 @@ source: pdf
 
 **Art. 11b.**
 
-1. W celu ograniczenia emisji zanieczyszczeń i poprawy jakości powietrza oraz poprawy efektywności energetycznej budynków w gminie, gmina może realizować przedsięwzięcia niskoemisyjne na rzecz najmniej zamożnych gospodarstw domowych w budynkach mieszkalnych jednorodzinnych, w tym w szczególności tych, których członkami są osoby mające prawo do korzystania ze świadczeń pieniężnych na podstawie ustawy z dnia 12 marca 2004 r. o pomocy społecznej (Dz. U. z 2025 r. poz. 1214).
+1. W celu ograniczenia emisji zanieczyszczeń i poprawy jakości powietrza oraz poprawy efektywności energetycznej budynków w gminie, gmina może realizować przedsięwzięcia niskoemisyjne na rzecz najmniej zamożnych gospodarstw domowych w budynkach mieszkalnych jednorodzinnych, w tym w szczególności tych, których członkami są osoby mające prawo do korzystania ze świadczeń pieniężnych na podstawie ustawy z dnia 12 marca 2004 r. o pomocy społecznej (Dz. U. z 2026 r. poz. 639).
 
 1a. Przedsięwzięcia niskoemisyjne, o których mowa w ust. 1, są finansowane na zasadach określonych w ustawie, w części ze środków Funduszu Termomodernizacji i Remontów, zwanego dalej „Funduszem”.
 
@@ -315,18 +315,18 @@ source: pdf
 
 10. Gmina prowadzi działania informacyjne i promocyjne dotyczące przedsięwzięć niskoemisyjnych.
 
-11. Współfinansowanie ze środków Funduszu wynosi nie więcej niż 90 % kosztów realizacji porozumienia, o którym mowa w art. 11c ust. 1.
+11. Współfinansowanie ze środków Funduszu wynosi niewięcej niż 90 % kosztów realizacji porozumienia, o którym mowa w art. 11c ust. 1.
 
 **Art. 11c.**
 
 1. Przedsięwzięcia niskoemisyjne są współfinansowane ze środków Funduszu na podstawie porozumienia zawieranego w imieniu i na rzecz ministra właściwego do spraw klimatu przez Narodowy Fundusz Ochrony Środowiska i Gospodarki Wodnej, zwany dalej „Narodowym Funduszem”, z gminą, jeżeli na jej obszarze obowiązuje uchwała, o której mowa w art. 96 ust. 1 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska, oraz gmina zobowiąże się do:
 
-- **1)** realizacji przedsięwzięć niskoemisyjnych w nie mniej niż 1 % łącznej liczby budynków mieszkalnych jednorodzinnych na obszarze gminy lub nie mniej niż 10 takich budynków oraz nie więcej niż 12 % łącznej liczby takich budynków, z wyłączeniem miast, których liczba mieszkańców przekracza 100 000;
-- **2)** wymiany lub likwidacji urządzeń lub systemów grzewczych lub systemów podgrzewających wodę użytkową, o których mowa w art. 2 pkt 1b lit. a–ba, w nie mniej niż 80 % budynków mieszkalnych jednorodzinnych, o których mowa w pkt 1;
-- **3)** zmniejszenia zapotrzebowania na energię dostarczaną na potrzeby ogrzewania budynku mieszkalnego jednorodzinnego i podgrzewania wody użytkowej, liczonego łącznie dla wszystkich przedsięwzięć niskoemisyjnych, o których mowa w pkt 1, na poziomie nie mniejszym niż 30 % energii finalnej w rozumieniu art. 2 pkt 7 ustawy z dnia 20 maja 2016 r. o efektywności energetycznej (Dz. U. z 2025 r. poz. 711), z wyłączeniem przedsięwzięć niskoemisyjnych, o których mowa w ust. 3a;
+- **1)** realizacji przedsięwzięć niskoemisyjnych w niemniej niż 1 % łącznej liczby budynków mieszkalnych jednorodzinnych na obszarze gminy lub niemniej niż 10 takich budynków oraz niewięcej niż 12 % łącznej liczby takich budynków, z wyłączeniem miast, których liczba mieszkańców przekracza 100 000;
+- **2)** wymiany lub likwidacji urządzeń lub systemów grzewczych lub systemów podgrzewających wodę użytkową, o których mowa w art. 2 pkt 1b lit. a–ba, w niemniej niż 80 % budynków mieszkalnych jednorodzinnych, o których mowa w pkt 1;
+- **3)** zmniejszenia zapotrzebowania na energię dostarczaną na potrzeby ogrzewania budynku mieszkalnego jednorodzinnego i podgrzewania wody użytkowej, liczonego łącznie dla wszystkich przedsięwzięć niskoemisyjnych, o których mowa w pkt 1, na poziomie niemniejszym niż 30 % energii finalnej w rozumieniu art. 2 pkt 7 ustawy z dnia 20 maja 2016 r. o efektywności energetycznej (Dz. U. z 2025 r. poz. 711), z wyłączeniem przedsięwzięć niskoemisyjnych, o których mowa w ust. 3a;
 - **4)** zabezpieczenia w swoim budżecie środków finansowych pochodzących z dochodów własnych lub ze środków, o których mowa w art. 5 ust. 1 pkt 2 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych, których suma stanowi 10 % kosztów realizacji porozumienia, a w przypadku miast, których liczba mieszkańców przekracza 100 000 – więcej niż 10 % kosztów realizacji porozumienia.
 
-1a. Stroną porozumienia, o którym mowa w ust. 1, reprezentującą gminy i wykonującą ich prawa i obowiązki wynikające z realizacji i zapewnienia utrzymania efektów przedsięwzięć niskoemisyjnych, może być związek międzygminny w rozumieniu art. 64 ust. 1 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. z 2025 r. poz. 1153), powiat lub związek metropolitalny utworzony na podstawie art. 4 ust. 1 pkt 1 ustawy z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim (Dz. U. z 2025 r. poz. 186), przy czym warunki wskazane w ust. 1 muszą być spełnione indywidualnie przez każdą gminę, na obszarze której będą realizowane przedsięwzięcia niskoemisyjne.
+1a. Stroną porozumienia, o którym mowa w ust. 1, reprezentującą gminy i wykonującą ich prawa i obowiązki wynikające z realizacji i zapewnienia utrzymania efektów przedsięwzięć niskoemisyjnych, może być związek międzygminny w rozumieniu art. 64 ust. 1 ustawy z dnia 8 marca 1990 r. o samorządzie gminnym (Dz. U. z 2026 r. poz. 662), powiat lub związek metropolitalny utworzony na podstawie art. 4 ust. 1 pkt 1 ustawy z dnia 9 marca 2017 r. o związku metropolitalnym w województwie śląskim (Dz. U. z 2025 r. poz. 186), przy czym warunki wskazane w ust. 1 muszą być spełnione indywidualnie przez każdą gminę, na obszarze której będą realizowane przedsięwzięcia niskoemisyjne.
 
 1b. Przed zawarciem porozumienia, o którym mowa w ust. 1a, gminy uczestniczące w związku międzygminnym, związku metropolitalnym lub położone na terytorium powiatu, o których mowa w ust. 1a, zawierają z tymi związkami lub z tym powiatem umowę regulującą prawa i obowiązki poszczególnych stron, wynikające z realizacji i zapewnienia utrzymania efektów przedsięwzięć niskoemisyjnych.
 
@@ -356,13 +356,13 @@ source: pdf
 
 - **12)** naprawy, przebudowy i modernizacji przewodów kominowych;
 - **13)** instalacji lub wymiany urządzeń pomiarowo-kontrolnych, teletransmisyjnych oraz automatyki w ramach wdrażania systemów zarządzania energią, innych niż będące własnością operatorów systemów przesyłowych i dystrybucyjnych;
-- **14)** robót budowlanych niezbędnych do realizacji działań, o których mowa w pkt 1–13, w wysokości nie większej niż 20 % łącznych kosztów przedsięwzięcia niskoemisyjnego;
+- **14)** robót budowlanych niezbędnych do realizacji działań, o których mowa w pkt 1– 13, w wysokości niewiększej niż 20 % łącznych kosztów przedsięwzięcia niskoemisyjnego;
 - **15)** serwisu, konserwacji i ubezpieczenia urządzeń, systemów, instalacji, stanowiących część przedsięwzięć niskoemisyjnych w okresie utrzymania efektów przedsięwzięć niskoemisyjnych, o którym mowa w art. 11e;
 - **16)** projektów budowlanych oraz innej dokumentacji niezbędnej do zrealizowania przedsięwzięć niskoemisyjnych;
 - **17)** dokumentacji potwierdzającej zmniejszenie zapotrzebowania na energię dostarczaną na potrzeby ogrzewania budynku mieszkalnego jednorodzinnego i podgrzewania wody użytkowej oraz określającej niezbędny zakres przedsięwzięcia niskoemisyjnego, w szczególności audytów energetycznych oraz świadectw charakterystyki energetycznej budynku;
 - **18)** nadzoru inwestorskiego;
 - **19)** opracowania wniosku, o którym mowa w ust. 4, w tym przeprowadzenia inwentaryzacji budynków mieszkalnych jednorodzinnych oraz szacowania zakresu, ilości i kosztów przedsięwzięć niskoemisyjnych, o ile zostały poniesione w okresie do 9 miesięcy przed datą zawarcia porozumienia, o którym mowa w ust. 1;
-- **20)** innych działań gminy związanych z przygotowaniem i realizacją przedsięwzięć niskoemisyjnych oraz obsługi porozumienia, w tym w przygotowaniu wniosku i oświadczeń, o których mowa w art. 11d ust. 1, koszty obsługi prawnej, finansowej i technicznej, a także koszty związane z zapewnieniem dostępu beneficjentów do usług doradztwa energetycznego, w łącznej wysokości nie wyższej niż 5 % kwoty, o której mowa w ust. 5 pkt 5.
+- **20)** innych działań gminy związanych z przygotowaniem i realizacją przedsięwzięć niskoemisyjnych oraz obsługi porozumienia, w tym w przygotowaniu wniosku i oświadczeń, o których mowa w art. 11d ust. 1, koszty obsługi prawnej, finansowej i technicznej, a także koszty związane z zapewnieniem dostępu beneficjentów do usług doradztwa energetycznego, w łącznej wysokości niewyższej niż 5 % kwoty, o której mowa w ust. 5 pkt 5.
 
 3a. W uzasadnionych przypadkach, wynikających w szczególności ze stanu technicznego budynku mieszkalnego jednorodzinnego, w ramach przedsięwzięcia niskoemisyjnego podlegającego współfinansowaniu ze środków Funduszu, gmina może nabywać urządzenia i instalacje, o których mowa w ust. 3 pkt 2, 3, 6 i 13, jako własny środek trwały i w ramach realizacji przedsięwzięcia niskoemisyjnego udostępniać je beneficjentowi, o którym mowa w art. 11d ust. 1, w ramach umowy, o której mowa w art. 11d ust. 2.
 
@@ -370,9 +370,9 @@ source: pdf
 
 3c. Rada gminy określi w regulaminie, o którym mowa w art. 11d ust. 8, szczegółowe warunki zawierania i realizacji umów mających na celu realizację przedsięwzięć niskoemisyjnych w sposób, o którym mowa w ust. 3a.
 
-4. Porozumienie, o którym mowa w ust. 1, jest zawierane na wniosek gminy lub innych podmiotów, o których mowa w ust. 1a, na okres nie dłuższy niż:
+4. Porozumienie, o którym mowa w ust. 1, jest zawierane na wniosek gminy lub innych podmiotów, o których mowa w ust. 1a, na okres niedłuższy niż:
 
-- **1)** 3 lata – w przypadku realizacji przedsięwzięć niskoemisyjnych w liczbie nie większej niż 2 % łącznej liczby budynków mieszkalnych jednorodzinnych na obszarze gminy;
+- **1)** 3 lata – w przypadku realizacji przedsięwzięć niskoemisyjnych w liczbie niewiększej niż 2 % łącznej liczby budynków mieszkalnych jednorodzinnych na obszarze gminy;
 - **2)** 4 lata – w przypadku realizacji przedsięwzięć niskoemisyjnych w liczbie większej niż 2 % łącznej liczby budynków mieszkalnych jednorodzinnych na obszarze gminy.
 
 5. Wniosek, o którym mowa w ust. 4, zawiera:
@@ -404,7 +404,7 @@ source: pdf
 1. Gmina może zawrzeć umowę o realizację przedsięwzięcia niskoemisyjnego wyłącznie z osobą, która złożyła wniosek o zawarcie umowy o realizację przedsięwzięcia niskoemisyjnego oraz łącznie spełnia następujące warunki:
 
 - **1)** jest właścicielem lub współwłaścicielem albo posiadaczem samoistnym lub współposiadaczem samoistnym całości lub części budynku mieszkalnego jednorodzinnego lub lokalu, o którym mowa w ust. 6, w którym jest realizowane przedsięwzięcie niskoemisyjne, przy czym udział tej osoby lub zakres jej współposiadania nie może być mniejszy niż połowa; w przypadku gdy umowa jest zawierana z więcej niż jednym współwłaścicielem lub współposiadaczem samoistnym, suma ich udziałów we współwłasności lub zakres ich współposiadania samoistnego nie może być mniejsza niż połowa,
-- **2)** jest członkiem gospodarstwa domowego, w którym przeciętny miesięczny dochód, w rozumieniu ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych (Dz. U. z 2025 r. poz. 1208), na jednego członka gospodarstwa domowego nie przekracza 175 % kwoty najniższej emerytury w gospodarstwie jednoosobowym i 125 % tej kwoty w gospodarstwie wieloosobowym, oraz złożyła oświadczenie, w którym określiła liczbę osób w gospodarstwie domowym,
+- **2)** jest członkiem gospodarstwa domowego, w którym przeciętny miesięczny dochód, w rozumieniu ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych (Dz. U. z 2025 r. poz. 1208 oraz z 2026 r. poz. 203), na jednego członka gospodarstwa domowego nie przekracza 175 % kwoty najniższej emerytury w gospodarstwie jednoosobowym i 125 % tej kwoty w gospodarstwie wieloosobowym, oraz złożyła oświadczenie, w którym określiła liczbę osób w gospodarstwie domowym,
 - **3)** (uchylony)
 - **4)** (uchylony)
 - **5)** faktycznie zamieszkuje w budynku, o którym mowa w pkt 1, lub lokalu, o którym mowa w ust. 6,
@@ -412,7 +412,7 @@ source: pdf
 - **7)** wyrazi zgodę na udostępnienie budynku, o którym mowa w pkt 1, lub lokalu, o którym mowa w ust. 6, lub nieruchomości, na której znajduje się ten budynek lub lokal, lub ich części, na potrzeby instalacji mikroinstalacji w rozumieniu ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii lub urządzeń służących doprowadzaniu lub odprowadzaniu energii elektrycznej z tej mikroinstalacji, w tym na potrzeby energetyczne gminy lub spółdzielni energetycznych i klastrów energii, o których mowa w ustawie z dnia 20 lutego 2015 r. o odnawialnych źródłach energii, w których uczestniczy gmina, innych niż będących przedmiotem przedsięwzięcia niskoemisyjnego,
 - **8)** wyrazi zgodę na udostępnienie budynku, o którym mowa w pkt 1, lub lokalu, o którym mowa w ust. 6, lub nieruchomości, na której znajduje się ten budynek lub lokal, w celu przeprowadzenia weryfikacji, o której mowa w art. 11e ust. 2,
 - **9)** złoży oświadczenie w formie aktu notarialnego o poddaniu się egzekucji wprost z tego aktu lub podpisze weksel własny in blanco z zastrzeżeniem „bez protestu” wraz z deklaracją wekslową, w przypadku powstania obowiązku zwrotu kosztów przedsięwzięcia niskoemisyjnego,
-- **10)** wyrazi zgodę na wniesienie wkładu własnego w wysokości oraz w sposób określony w uchwale, o której mowa w ust. 9, o ile została wydana, jednak nie większej niż 10 % kosztu realizacji przedsięwzięcia niskoemisyjnego,
+- **10)** wyrazi zgodę na wniesienie wkładu własnego w wysokości oraz w sposób określony w uchwale, o której mowa w ust. 9, o ile została wydana, jednak niewiększej niż 10 % kosztu realizacji przedsięwzięcia niskoemisyjnego,
 - **11)** spełnia dodatkowe warunki określone przez radę gminy w uchwale, o której mowa w ust. 8, oraz w uchwale, o której mowa w ust. 9, o ile została wydana – zwaną dalej „beneficjentem”.
 
 1a. Wniosek, o którym mowa w ust. 1, zawiera następujące dane osoby składającej ten wniosek oraz członków jej gospodarstwa domowego:
@@ -443,7 +443,7 @@ source: pdf
 - **8)** zgody, o których mowa w ust. 1 pkt 6–8 i 10, w tym wskazanie części budynku, lokalu lub nieruchomości, na której znajduje się ten budynek lub lokal, lub ich części, na której będzie mogła zostać zainstalowana mikroinstalacja lub urządzenia, o których mowa w ust. 1 pkt 7;
 - **9)** datę zakończenia realizacji porozumienia, o którym mowa w art. 11c ust. 1.
 
-4. Do zawarcia umowy, o której mowa w ust. 2, oraz wyrażenia zgód, o których mowa w ust. 1 pkt 6–8, nie stosuje się przepisu art. 199 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2025 r. poz. 1071 i 1172).
+4. Do zawarcia umowy, o której mowa w ust. 2, oraz wyrażenia zgód, o których mowa w ust. 1 pkt 6–8, nie stosuje się przepisu art. 199 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795).
 
 5. Współwłaściciele albo współposiadacze samoistni całości lub części budynku, o którym mowa w ust. 1 pkt 1, lub lokalu, o którym mowa w ust. 6, którzy nie wyrazili zgód, o których mowa w ust. 1 pkt 6–8, są obowiązani udostępnić budynek, o którym mowa w ust. 1 pkt 1, lub lokal, o którym mowa w ust. 6, lub nieruchomość, na której znajduje się ten budynek lub lokal, lub ich część, zgodnie z treścią tych zgód.
 
@@ -465,8 +465,8 @@ source: pdf
 7e. W celu weryfikacji informacji i danych zawartych w oświadczeniu, o którym mowa w ust. 1 pkt 2, oraz spełnienia warunku, o którym mowa w ust. 1 pkt 5, wójt, burmistrz lub prezydent miasta może:
 
 - **1)** przeprowadzić wywiad środowiskowy, o którym mowa w ustawie z dnia 21 czerwca 2001 r. o dodatkach mieszkaniowych (Dz. U. z 2023 r. poz. 1335);
-- **2)** wykorzystać informacje dotyczące liczby osób wchodzących w skład gospodarstwa domowego osoby fizycznej, o której mowa w ust. 1 pkt 2, jeżeli informacje te są ustalone w wywiadzie środowiskowym, o którym mowa w ustawie z 21 czerwca 2001 r. o dodatkach mieszkaniowych, przeprowadzonym nie wcześniej niż 3 miesiące przed dniem otrzymania wniosku, o którym mowa w ust. 1;
-- **3)** wystąpić do kierownika ośrodka pomocy społecznej, a w przypadku przekształcenia ośrodka pomocy społecznej w centrum usług społecznych na podstawie przepisów ustawy z dnia 19 lipca 2019 r. o realizowaniu usług społecznych przez centrum usług społecznych (Dz. U. poz. 1818 oraz z 2025 r. poz. 620) – do dyrektora centrum usług społecznych, z wnioskiem o udzielenie informacji dotyczących liczby osób wchodzących w skład gospodarstwa domowego osoby fizycznej, o której mowa w ust. 1 pkt 2, jeżeli informacje te były ustalone w rodzinnym wywiadzie środowiskowym przeprowadzonym nie wcześniej niż 3 miesiące przed dniem otrzymania wniosku, o którym mowa w ust. 1.
+- **2)** wykorzystać informacje dotyczące liczby osób wchodzących w skład gospodarstwa domowego osoby fizycznej, o której mowa w ust. 1 pkt 2, jeżeli informacje te są ustalone w wywiadzie środowiskowym, o którym mowa w ustawie z 21 czerwca 2001 r. o dodatkach mieszkaniowych, przeprowadzonym niewcześniej niż 3 miesiące przed dniem otrzymania wniosku, o którym mowa w ust. 1;
+- **3)** wystąpić do kierownika ośrodka pomocy społecznej, a w przypadku przekształcenia ośrodka pomocy społecznej w centrum usług społecznych na podstawie przepisów ustawy z dnia 19 lipca 2019 r. o realizowaniu usług społecznych przez centrum usług społecznych (Dz. U. z 2026 r. poz. 165) – do dyrektora centrum usług społecznych, z wnioskiem o udzielenie informacji dotyczących liczby osób wchodzących w skład gospodarstwa domowego osoby fizycznej, o której mowa w ust. 1 pkt 2, jeżeli informacje te były ustalone w rodzinnym wywiadzie środowiskowym przeprowadzonym niewcześniej niż 3 miesiące przed dniem otrzymania wniosku, o którym mowa w ust. 1.
 
 7f. Wójt, burmistrz lub prezydent miasta może, w formie pisemnej, upoważnić swojego zastępcę, pracownika urzędu gminy albo kierownika ośrodka pomocy społecznej, a w przypadku przekształcenia ośrodka pomocy społecznej w centrum usług społecznych na podstawie przepisów ustawy z dnia 19 lipca 2019 r. o realizowaniu usług społecznych przez centrum usług społecznych – dyrektora centrum usług społecznych, lub kierownika innej jednostki organizacyjnej gminy, a także inną osobę na wniosek kierownika ośrodka pomocy społecznej, dyrektora centrum usług społecznych lub innej jednostki organizacyjnej gminy do prowadzenia postępowań w sprawach, o których mowa w ust. 7, w tym przeprowadzania wywiadów środowiskowych, o których mowa w ustawie z dnia 21 czerwca 2001 r. o dodatkach mieszkaniowych.
 
@@ -483,11 +483,11 @@ source: pdf
 - **3)** szczegółowy tryb weryfikacji spełnienia warunku, o którym mowa w ust. 1 pkt 5;
 - **4)** tryb realizacji przedsięwzięć niskoemisyjnych, polegający na udzielaniu dotacji celowej na finansowanie lub dofinansowanie kosztów realizacji tych przedsięwzięć zgodnie z art. 403 ust. 4–6 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska.
 
-9. Rada gminy może określić, w drodze uchwały, sposób i warunki wnoszenia wkładu własnego przez beneficjenta, u którego będzie realizowane przedsięwzięcie niskoemisyjne, oraz wysokość tego wkładu, nie większą jednak niż 10 % kosztu realizacji przedsięwzięcia niskoemisyjnego.
+9. Rada gminy może określić, w drodze uchwały, sposób i warunki wnoszenia wkładu własnego przez beneficjenta, u którego będzie realizowane przedsięwzięcie niskoemisyjne, oraz wysokość tego wkładu, niewiększą jednak niż 10 % kosztu realizacji przedsięwzięcia niskoemisyjnego.
 
 10. Uchwały, o których mowa w ust. 8 i 9, są aktami prawa miejscowego.
 
-11. Wynagrodzenie notariusza za sporządzenie oświadczenia, o którym mowa w ust. 1 pkt 9, wynosi nie więcej niż 1/10 minimalnego wynagrodzenia za pracę, o którym mowa w ustawie z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę (Dz. U. z 2024 r. poz. 1773).
+11. Wynagrodzenie notariusza za sporządzenie oświadczenia, o którym mowa w ust. 1 pkt 9, wynosi niewięcej niż 1/10 minimalnego wynagrodzenia za pracę, o którym mowa w ustawie z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę (Dz. U. z 2024 r. poz. 1773).
 
 12. (uchylony)
 
@@ -535,7 +535,7 @@ source: pdf
 
 9. Ulga w zwrocie kosztów realizacji przedsięwzięcia niskoemisyjnego udzielana przez gminę obejmuje także koszty przedsięwzięcia niskoemisyjnego w części, w jakiej koszty te sfinansowane zostały ze środków Funduszu.
 
-10. Obowiązek zwrotu kosztów realizacji przedsięwzięcia niskoemisyjnego, o którym mowa w ust. 1, nie powstaje, jeżeli beneficjent przeniesie w całości lub w części własność albo udział we współwłasności lub przysługujący mu zakres posiadania samoistnego budynku na rzecz osoby bliskiej w rozumieniu art. 2 pkt 6 ustawy z dnia 11 kwietnia 2003 r. o kształtowaniu ustroju rolnego (Dz. U. z 2024 r. poz. 423 oraz z 2025 r. poz. 620) i jeżeli ta osoba zobowiąże się w umowie zawieranej z gminą do utrzymania efektów zrealizowanego przedsięwzięcia niskoemisyjnego. Do tej osoby przepisy ust. 3 stosuje się odpowiednio.
+10. Obowiązek zwrotu kosztów realizacji przedsięwzięcia niskoemisyjnego, o którym mowa w ust. 1, nie powstaje, jeżeli beneficjent przeniesie w całości lub w części własność albo udział we współwłasności lub przysługujący mu zakres posiadania samoistnego budynku na rzecz osoby bliskiej w rozumieniu art. 2 pkt 6 ustawy z dnia 11 kwietnia 2003 r. o kształtowaniu ustroju rolnego (Dz. U. z 2025 r. poz. 1653 oraz z 2026 r. poz. 317) i jeżeli ta osoba zobowiąże się w umowie zawieranej z gminą do utrzymania efektów zrealizowanego przedsięwzięcia niskoemisyjnego. Do tej osoby przepisy ust. 3 stosuje się odpowiednio.
 
 #### Rozdział 4b Premia MZG i grant MZG
 
@@ -598,8 +598,8 @@ source: pdf
 
 3. BGK wypłaca inwestorowi premię MZG po otrzymaniu oświadczenia inwestora o terminie:
 
-- **1)** rozpoczęcia realizacji przedsięwzięcia nie dłuższym niż 210 dni, licząc od dnia przyznania przez BGK premii MZG;
-- **2)** zakończenia realizacji przedsięwzięcia nie dłuższym niż 2 lata, licząc od dnia rozpoczęcia realizacji przedsięwzięcia.
+- **1)** rozpoczęcia realizacji przedsięwzięcia niedłuższym niż 210 dni, licząc od dnia przyznania przez BGK premii MZG;
+- **2)** zakończenia realizacji przedsięwzięcia niedłuższym niż 2 lata, licząc od dnia rozpoczęcia realizacji przedsięwzięcia.
 
 4. Inwestor, któremu wypłacono premię MZG, po zrealizowaniu przedsięwzięcia przedkłada do BGK:
 
@@ -673,7 +673,7 @@ source: pdf
 
 1. Premie, premię MZG oraz premię powodziową przyznaje BGK ze środków Funduszu.
 
-1a. Grant termomodernizacyjny, grant MZG i grant OZE wypłaca się ze środków określonych w planie rozwojowym, o którym mowa w art. 5 pkt 7aa ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju (Dz. U. z 2025 r. poz. 198).
+1a. Grant termomodernizacyjny, grant MZG i grant OZE wypłaca się ze środków określonych w planie rozwojowym, o którym mowa w art. 5 pkt 7aa ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju (Dz. U. z 2025 r. poz. 198 i 1846).
 
 2. Inwestor składa wniosek o przyznanie premii do BGK za pośrednictwem banku kredytującego.
 
@@ -763,7 +763,7 @@ source: pdf
 
 1a. Wnioski o premie powodziowe są rozpatrywane poza kolejnością, o której mowa w ust. 1. W przypadku gdy wśród złożonych do BGK i nierozpatrzonych wniosków o premie powodziowe znajdują się wnioski dotyczące budynków, w których zostały uszkodzone przegrody zewnętrzne lub elementy konstrukcyjne, wnioski te rozpatruje się jako pierwsze.
 
-2. BGK dokonuje weryfikacji audytu energetycznego lub audytu remontowego w części określonej w art. 14 ust. 2 pkt 2 i 3, albo zleca jej dokonanie innym podmiotom wyłonionym zgodnie z przepisami ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2024 r. poz. 1320, z późn. zm. ).
+2. BGK dokonuje weryfikacji audytu energetycznego lub audytu remontowego w części określonej w art. 14 ust. 2 pkt 2 i 3, albo zleca jej dokonanie innym podmiotom wyłonionym zgodnie z przepisami ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2026 r. poz. 793).
 
 2a. W przypadku wniosku o premię termomodernizacyjną wraz z grantem termomodernizacyjnym, wniosku o premię MZG wraz z grantem MZG, albo wniosku o grant OZE, BGK weryfikuje, czy objęte wnioskiem przedsięwzięcie nie wyrządza poważnych szkód dla celów środowiskowych. BGK dokonuje weryfikacji z uwzględnieniem art. 19 ust. 3 lit. d rozporządzenia Parlamentu Europejskiego i Rady (UE) 2021/241 z dnia 12 lutego 2021 r. ustanawiającego Instrument na rzecz Odbudowy i Zwiększania Odporności (Dz. Urz. UE L 57 z 18.02.2021, str. 17, z późn. zm. ).
 
@@ -797,9 +797,9 @@ source: pdf
 
 2. Bank kredytujący zalicza przekazaną premię na spłatę wykorzystanego przez inwestora kredytu.
 
-3. BGK przekazuje premię kompensacyjną po wykorzystaniu kwoty kredytu w wysokości nie niższej niż wysokość przyznanej premii kompensacyjnej.
+3. BGK przekazuje premię kompensacyjną po wykorzystaniu kwoty kredytu w wysokości nieniższej niż wysokość przyznanej premii kompensacyjnej.
 
-4. W przypadku, o którym mowa w art. 12 ust. 4, BGK przekazuje premię kompensacyjną inwestorowi w nie więcej niż 4 transzach, z tym że wysokość ostatniej transzy nie może być niższa niż 25 % kwoty przyznanej premii kompensacyjnej, po poniesieniu wydatków zgodnie z zakresem rzeczowym podanym we wniosku, o którym mowa w art. 15 ust. 4.
+4. W przypadku, o którym mowa w art. 12 ust. 4, BGK przekazuje premię kompensacyjną inwestorowi w niewięcej niż 4 transzach, z tym że wysokość ostatniej transzy nie może być niższa niż 25 % kwoty przyznanej premii kompensacyjnej, po poniesieniu wydatków zgodnie z zakresem rzeczowym podanym we wniosku, o którym mowa w art. 15 ust. 4.
 
 5. Wysokość wydatków, o których mowa w ust. 4, ustala się na podstawie faktur w rozumieniu art. 2 pkt 31 lub 32 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług wskazujących jako nabywcę lub usługobiorcę inwestora, o którym mowa w art. 10 ust. 1 lub 2.
 
@@ -837,7 +837,7 @@ source: pdf
 
 4. Narodowy Fundusz informuje gminę, w formie pisemnej, o sposobie rozpatrzenia wniosku, o którym mowa w art. 11c ust. 4. W przypadku negatywnego rozpatrzenia wniosku do tej informacji dołącza się uzasadnienie.
 
-5. Do postępowania w sprawie zawarcia porozumienia, o którym mowa w art. 11c ust. 1, nie stosuje się przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572 oraz z 2025 r. poz. 769).
+5. Do postępowania w sprawie zawarcia porozumienia, o którym mowa w art. 11c ust. 1, nie stosuje się przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).
 
 **Art. 22b.**
 
@@ -859,9 +859,9 @@ source: pdf
 - **11)** tryb kontroli realizacji porozumienia przez Narodowy Fundusz;
 - **12)** zakres, formę i terminy przedkładania Narodowemu Funduszowi informacji o realizacji porozumienia oraz terminy i sposób rozliczania środków Funduszu przeznaczonych na realizację porozumienia;
 - **13)** zobowiązanie gminy do wprowadzenia do rejestru danych, pozyskanych w związku z realizacją przedsięwzięć niskoemisyjnych, o wykorzystywanych wyrobach zawierających azbest;
-- **14)** datę zakończenia realizacji porozumienia, nie późniejszą jednak niż terminy, o których mowa w art. 11c ust. 4.
+- **14)** datę zakończenia realizacji porozumienia, niepóźniejszą jednak niż terminy, o których mowa w art. 11c ust. 4.
 
-2. Porozumienie, o którym mowa w art. 11c ust. 1, Narodowy Fundusz, minister właściwy do spraw klimatu oraz gmina przechowują przez okres nie krótszy niż 5 lat od daty zakończenia realizacji porozumienia.
+2. Porozumienie, o którym mowa w art. 11c ust. 1, Narodowy Fundusz, minister właściwy do spraw klimatu oraz gmina przechowują przez okres niekrótszy niż 5 lat od daty zakończenia realizacji porozumienia.
 
 **Art. 22c.**
 
@@ -890,7 +890,7 @@ source: pdf
 
 6. Warunki i tryb współpracy ministra właściwego do spraw klimatu, BGK i Narodowego Funduszu w zakresie współfinansowania przedsięwzięć niskoemisyjnych ze środków Funduszu, w tym sposób pokrycia kosztów, o których mowa w art. 25 ust. 1 pkt 2a, określa odrębne porozumienie.
 
-7. Środki przekazane gminie na realizację przedsięwzięć niskoemisyjnych na podstawie porozumienia, o którym mowa w art. 11c ust. 1, stanowią dochody gminy, w rozumieniu art. 3 ust. 3 pkt 3 ustawy z dnia 1 października 2024 r. o dochodach jednostek samorządu terytorialnego (Dz. U. poz. 1572 i 1717).
+7. Środki przekazane gminie na realizację przedsięwzięć niskoemisyjnych na podstawie porozumienia, o którym mowa w art. 11c ust. 1, stanowią dochody gminy, w rozumieniu art. 3 ust. 3 pkt 3 ustawy z dnia 1 października 2024 r. o dochodach jednostek samorządu terytorialnego (Dz. U. poz. 1572 i 1717 oraz z 2025 r. poz. 1659).
 
 8. Minister właściwy do spraw klimatu zapewnia przekazywanie środków budżetu państwa na realizację przedsięwzięć niskoemisyjnych do Funduszu.
 
@@ -907,8 +907,8 @@ source: pdf
 1. Na Fundusz składają się:
 
 - **1)** środki przekazywane z budżetu państwa – w wysokości określonej w ustawie budżetowej;
-- **1a)** środki przekazane przez Krajowy Zasób Nieruchomości, o którym mowa w ustawie z dnia 20 lipca 2017 r. o Krajowym Zasobie Nieruchomości (Dz. U. z 2025 r. poz. 834);
-- **1b)** (uchylony) 1c) środki rezerwy celowej, o której mowa w art. 3 ust. 2 ustawy z dnia 16 września 2011 r. o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi (Dz. U. z 2024 r. poz. 654, 1473, 1635 i 1717 oraz z 2025 r. poz. 620 i 680);
+- **1a)** środki przekazane przez Krajowy Zasób Nieruchomości, o którym mowa w ustawie z dnia 20 lipca 2017 r. o Krajowym Zasobie Nieruchomości (Dz. U. z 2025 r. poz. 834 oraz z 2026 r. poz. 39 i 426);
+- **1b)** (uchylony) 1c) środki rezerwy celowej, o której mowa w art. 3 ust. 2 ustawy z dnia 16 września 2011 r. o szczególnych rozwiązaniach związanych z usuwaniem skutków powodzi (Dz. U. z 2025 r. poz. 1402 i 1847);
 - **2)** odsetki od wolnych środków Funduszu przekazanych w depozyt, o którym mowa w art. 48 ust. 4a ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych;
 - **3)** (uchylony)
 - **4)** darowizny i zapisy;
@@ -955,7 +955,7 @@ source: pdf
 
 2. Na podstawie informacji uzyskanych z audytów energetycznych i audytów remontowych oraz danych niezbędnych do obliczenia przewidywanej ilości dwutlenku węgla, o których mowa w art. 11n ust. 2 pkt 3 lit. d, BGK składa ministrowi właściwemu do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa oraz ministrowi właściwemu do spraw klimatu, w okresach rocznych, informację na temat planowanych zmian zapotrzebowania na paliwa, planowanego zmniejszenia zapotrzebowania na energię oraz planowanej rocznej ilości dwutlenku węgla, który nie zostanie wyemitowany, przewidywanych w wyniku zrealizowanych przedsięwzięć termomodernizacyjnych i remontowych oraz inwestycji dotyczących instalacji odnawialnych źródeł energii.
 
-3. BGK przekazuje ministrowi właściwemu do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa oraz ministrowi właściwemu do spraw finansów publicznych, w terminach określonych w przepisach dotyczących sprawozdawczości budżetowej państwowych funduszy celowych, sprawozdanie miesięczne z realizacji planu finansowego Funduszu, narastająco za kolejne miesiące roku budżetowego, w szczegółowości nie mniejszej niż wynikająca z tego planu.
+3. BGK przekazuje ministrowi właściwemu do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa oraz ministrowi właściwemu do spraw finansów publicznych, w terminach określonych w przepisach dotyczących sprawozdawczości budżetowej państwowych funduszy celowych, sprawozdanie miesięczne z realizacji planu finansowego Funduszu, narastająco za kolejne miesiące roku budżetowego, w szczegółowości niemniejszej niż wynikająca z tego planu.
 
 4. (uchylony)
 
@@ -967,15 +967,17 @@ source: pdf
 
 2. W ewidencji gromadzi się:
 
-- **1)** dane i informacje o budynkach i lokalach w zakresie: z 2024 r. poz. 236, z późn. zm. ), – art. 3 ust. 1 i 2 ustawy z dnia 29 sierpnia 2014 r. o charakterystyce energetycznej budynków, w zakresie objętym świadectwem charakterystyki energetycznej budynków, – art. 23 ust. 1 pkt 1 ustawy z dnia 29 sierpnia 2014 r. o charakterystyce energetycznej budynków, w zakresie kontroli stanu technicznego systemu ogrzewania, – art. 62 ust. 1 pkt 1 lit. c ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, w zakresie kontroli przewodów kominowych (dymowych, spalinowych i wentylacyjnych), – przepisach wydanych na podstawie art. 13 ust. 1 ustawy z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej (Dz. U. z 2025 r. poz. 188), w zakresie usuwania zanieczyszczenia z przewodów dymowych i spalinowych, o podatku dochodowym od osób fizycznych (Dz. U. z 2025 r. poz. 163, z późn. zm. ), poz. 266, z późn. zm. ), – zasiłku celowego z przeznaczeniem na ogrzewanie, o którym mowa w art. 39 ust. 1 ustawy z dnia 12 marca 2004 r. o pomocy społecznej;
+- **1)** dane i informacje o budynkach i lokalach w zakresie: poz. 188 oraz z 2026 r. poz. 815), w zakresie usuwania zanieczyszczenia z przewodów dymowych i spalinowych, o podatku dochodowym od osób fizycznych (Dz. U. z 2026 r. poz. 592 i
     - **a)** źródła ciepła, w tym zasilania z sieci ciepłowniczej, wykorzystywanego na potrzeby budynku lub lokalu,
     - **b)** źródła energii elektrycznej, wykorzystywanego na potrzeby budynku lub lokalu w celu ogrzewania lub podgrzania wody użytkowej,
     - **c)** źródła spalania paliw, w rozumieniu art. 157a ust. 1 pkt 7 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska, o nominalnej mocy cieplnej mniejszej niż 1 MW, niewymagającego pozwolenia, o którym mowa w art. 181 ust. 1 pkt 1 i 2 tej ustawy, albo zgłoszenia, o którym mowa w art. 152 ust. 1 tej ustawy,
-    - **d)** przeprowadzonej kontroli lub czynności, o której mowa w: – art. 379 ust. 1 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska, w zakresie kontroli źródła spalania paliw o nominalnej mocy cieplnej mniejszej niż 1 MW, niewymagającego pozwolenia, o którym mowa w art. 181 ust. 1 pkt 1 i 2 tej ustawy, albo zgłoszenia, o którym mowa w art. 152 ust. 1 tej ustawy, lub spełnienia wymagań określonych w uchwale, o której mowa w art. 96 ust. 1 tej ustawy, lub ustalenia wysokości należnej opłaty za korzystanie ze środowiska, o której mowa w art. 284 ust. 1 tej ustawy, – art. 9u ust. 1 ustawy z dnia 13 września 1996 r. o utrzymaniu czystości i porządku w gminach (Dz. U. z 2025 r. poz. 733), w zakresie kontroli gospodarowania odpadami komunalnymi lub odprowadzania nieczystości ciekłych, – art. 9 ust. 1 ustawy z dnia 20 lipca 1991 r. o Inspekcji Ochrony Środowiska (Dz. U. z 2024 r. poz. 425), w zakresie wprowadzania gazów lub pyłów do powietrza przez przedsiębiorcę w rozumieniu ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U.
+    - **d)** przeprowadzonej kontroli lub czynności, o której mowa w: – art. 379 ust. 1 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska, w zakresie kontroli źródła spalania paliw o nominalnej mocy cieplnej mniejszej niż 1 MW, niewymagającego pozwolenia, o którym mowa w art. 181 ust. 1 pkt 1 i 2 tej ustawy, albo zgłoszenia, o którym mowa w art. 152 ust. 1 tej ustawy, lub spełnienia wymagań określonych w uchwale, o której mowa w art. 96 ust. 1 tej ustawy, lub ustalenia wysokości należnej opłaty za korzystanie ze środowiska, o której mowa w art. 284 ust. 1 tej ustawy, – art. 9u ust. 1 ustawy z dnia 13 września 1996 r. o utrzymaniu czystości i porządku w gminach (Dz. U. z 2025 r. poz. 733), w zakresie kontroli gospodarowania odpadami komunalnymi lub odprowadzania nieczystości ciekłych, – art. 9 ust. 1 ustawy z dnia 20 lipca 1991 r. o Inspekcji Ochrony Środowiska (Dz. U. z 2024 r. poz. 425 oraz z 2025 r. poz. 1863), w zakresie wprowadzania gazów lub pyłów do powietrza przez przedsiębiorcę w rozumieniu ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2025 r. poz. 1480, 1795 i 1826 oraz z 2026 r. poz. 507), – art. 3 ust. 1 i 2 ustawy z dnia 29 sierpnia 2014 r. o charakterystyce energetycznej budynków, w zakresie objętym świadectwem charakterystyki energetycznej budynków, – art. 23 ust. 1 pkt 1 ustawy z dnia 29 sierpnia 2014 r. o charakterystyce energetycznej budynków, w zakresie kontroli stanu technicznego systemu ogrzewania, – art. 62 ust. 1 pkt 1 lit. c ustawy z dnia 7 lipca 1994 r. – Prawo budowlane, w zakresie kontroli przewodów kominowych (dymowych, spalinowych i wentylacyjnych), – przepisach wydanych na podstawie art. 13 ust. 1 ustawy z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej (Dz. U. z 2025 r.
     - **e)** przekazanej premii termomodernizacyjnej, przekazanej premii remontowej, przekazanej premii MZG, przekazanej premii powodziowej, przekazanego grantu termomodernizacyjnego, przekazanego grantu MZG i przekazanego grantu OZE oraz zwrotu tych środków,
     - **f)** ulgi podatkowej, o której mowa w art. 26h ustawy z dnia 26 lipca 1991 r.
+
+- **779)** ,
     - **g)** udzielonego ze środków publicznych finansowania albo dofinansowania: – przedsięwzięć termomodernizacyjnych, przedsięwzięć niskoemisyjnych lub przedsięwzięć remontowych, – odnawialnych źródeł energii, o których mowa w art. 2 pkt 22 ustawy z dnia 20 lutego 2015 r. o odnawialnych źródłach energii, – innych przedsięwzięć związanych z ochroną powietrza,
-    - **h)** przyznanych świadczeń z pomocy społecznej lub innych form wsparcia finansowego ze środków publicznych w zakresie: – dodatku mieszkaniowego, o którym mowa w ustawie z dnia 21 czerwca 2001 r. o dodatkach mieszkaniowych, – dodatku energetycznego, o którym mowa w art. 5c ust. 1 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2024 r.
+    - **h)** przyznanych świadczeń z pomocy społecznej lub innych form wsparcia finansowego ze środków publicznych w zakresie: – dodatku mieszkaniowego, o którym mowa w ustawie z dnia 21 czerwca 2001 r. o dodatkach mieszkaniowych, – dodatku energetycznego, o którym mowa w art. 5c ust. 1 ustawy z dnia 10 kwietnia 1997 r. – Prawo energetyczne (Dz. U. z 2026 r. poz. 43, 516 i 607), – zasiłku celowego z przeznaczeniem na ogrzewanie, o którym mowa w art. 39 ust. 1 ustawy z dnia 12 marca 2004 r. o pomocy społecznej;
 
 - **2)** dane osób uprawnionych, o których mowa w art. 27b ust. 1, do wprowadzania danych i informacji do ewidencji, o których mowa w art. 27b ust. 4;
 - **3)** dane właścicieli lub zarządców budynków lub lokali:
@@ -1067,13 +1069,13 @@ source: pdf
 
 12. Wnioski, o których mowa w ust. 5, składa się przy użyciu formularza elektronicznego udostępnionego pod adresem elektronicznym wskazanym w Biuletynie Informacji Publicznej na stronie podmiotowej Głównego Inspektora Nadzoru Budowlanego.
 
-13. Główny Inspektor Nadzoru Budowlanego określi wzory wniosków, o których mowa w ust. 5, w formie dokumentu elektronicznego w rozumieniu ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2024 r. poz. 1557 i 1717 oraz z 2025 r. poz. 1006, 1019 i 1158).
+13. Główny Inspektor Nadzoru Budowlanego określi wzory wniosków, o których mowa w ust. 5, w formie dokumentu elektronicznego w rozumieniu ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703 oraz z 2026 r. poz. 160).
 
 **Art. 27c.**
 
 1. Osoby uprawnione w trakcie kontroli lub czynności, o których mowa w art. 27b ust. 1, wprowadzają do ewidencji, za pomocą elektronicznego formularza inwentaryzacyjnego, dane i informacje zgodnie z przepisami wydanymi na podstawie art. 27a ust. 5, za pomocą systemu teleinformatycznego obsługującego ewidencję. W przypadku, o którym mowa w art. 27b ust. 1 pkt 9, dane i informacje wprowadza się bezpośrednio po przeprowadzeniu czynności.
 
-2. W przypadku braku możliwości wprowadzenia danych do ewidencji, spowodowanego przyczynami niezależnymi od osoby uprawnionej, wprowadzenia danych dokonuje się niezwłocznie, nie później niż̇ w terminie 7 dni roboczych od dnia, w którym powstał obowiązek ich wprowadzenia.
+2. W przypadku braku możliwości wprowadzenia danych do ewidencji, spowodowanego przyczynami niezależnymi od osoby uprawnionej, wprowadzenia danych dokonuje się niezwłocznie, niepóźniej niż̇ w terminie 7 dni roboczych od dnia, w którym powstał obowiązek ich wprowadzenia.
 
 3. W celu umożliwienia wprowadzenia danych do ewidencji, osobom uprawnionym zapewnia się dostęp do danych zgromadzonych w tej ewidencji.
 
@@ -1129,7 +1131,7 @@ source: pdf
 
 5. Minister właściwy do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa określi, w drodze rozporządzenia, rodzaj i zakres danych i informacji udostępnianych na podstawie ust. 1 oraz sposób udostępniania danych z systemu teleinformatycznego obsługującego ewidencję, uwzględniając konieczność zapewnienia bezpieczeństwa i ochrony danych i informacji, w tym danych osobowych przetwarzanych w ewidencji i ich ochrony przed nieuprawnionym ujawnieniem i dostępem.
 
-6. Udostępnianie danych i informacji Głównemu Urzędowi Statystycznemu odbywa się na zasadach określonych w art. 13 ust. 1 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2024 r. poz. 1799).
+6. Udostępnianie danych i informacji Głównemu Urzędowi Statystycznemu odbywa się na zasadach określonych w art. 13 ust. 1 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2024 r. poz. 1799, z 2025 r. poz. 1792 oraz z 2026 r. poz. 507 i 548).
 
 **Art. 27e.**
 
@@ -1145,9 +1147,9 @@ source: pdf
     - **a)** źródła spalania paliw o nominalnej mocy cieplnej mniejszej niż 1 MW, niewymagającego pozwolenia, o którym mowa w art. 181 ust. 1 pkt 1 i 2 tej ustawy, albo zgłoszenia, o którym mowa w art. 152 ust. 1 tej ustawy,
     - **b)** spełnienia wymagań określonych w uchwale, o której mowa w art. 96 ust. 1 tej ustawy,
 
-- **2)** art. 9u ust. 1 ustawy z dnia 13 września 1996 r. o utrzymaniu czystości i porządku w gminach w zakresie: – Prawo ochrony środowiska, z wykorzystaniem systemu teleinformatycznego obsługującego ewidencję.
+- **2)** art. 9u ust. 1 ustawy z dnia 13 września 1996 r. o utrzymaniu czystości i porządku w gminach w zakresie:
     - **a)** gospodarowania odpadami komunalnymi,
-    - **b)** pozbywania się nieczystości ciekłych – sporządza protokół, o którym mowa w art. 380 ustawy z dnia 27 kwietnia 2001 r.
+    - **b)** pozbywania się nieczystości ciekłych – sporządza protokół, o którym mowa w art. 380 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska, z wykorzystaniem systemu teleinformatycznego obsługującego ewidencję.
 
 2. Protokół kontroli zawiera:
 
@@ -1194,7 +1196,7 @@ source: pdf
 
 2. Nie podlega karze, o której mowa w ust. 1, sprawca, który złożył deklarację po terminie, jeżeli złożenie deklaracji nastąpiło przed dniem, w którym wójt, burmistrz lub prezydent miasta powziął wiadomość o popełnieniu wykroczenia.
 
-3. Orzekanie w sprawach o czyn określony w ust. 1 następuje na podstawie przepisów ustawy z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2025 r. poz. 860 i 1178).
+3. Orzekanie w sprawach o czyn określony w ust. 1 następuje na podstawie przepisów ustawy z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2025 r. poz. 860, z późn. zm. ).
 
 #### Rozdział 6 Przepisy zmieniające i końcowe
 
@@ -1204,20 +1206,14 @@ source: pdf
 
 **Art. 29a.** Równowartość pobranej opłaty recyklingowej, o której mowa w ustawie z dnia 13 czerwca 2013 r. o gospodarce opakowaniami i odpadami opakowaniowymi (Dz. U. z 2024 r. poz. 927), jest wnoszona, na rachunek bankowy Funduszu, zgodnie z zapotrzebowaniem wynikającym z realizacji porozumień, o których mowa w art. 11c ust. 1, w roku:
 
-- **1)** 2021 – w wysokości nie wyższej niż 185 000 000 zł;
-- **2)** 2022 – w wysokości nie wyższej niż 177 700 000 zł;
-- **3)** 2023 – w wysokości nie wyższej niż 173 000 000 zł;
-- **4)** 2024 – w wysokości nie wyższej niż 167 500 000 zł.
+- **1)** 2021 – w wysokości niewyższej niż 185 000 000 zł;
+- **2)** 2022 – w wysokości niewyższej niż 177 700 000 zł;
+- **3)** 2023 – w wysokości niewyższej niż 173 000 000 zł;
+- **4)** 2024 – w wysokości niewyższej niż 167 500 000 zł.
 
 **Art. 30.** Do wniosków o premię termomodernizacyjną złożonych przez inwestora przed dniem wejścia w życie ustawy stosuje się przepisy dotychczasowe.
 
 **Art. 31.** Traci moc ustawa z dnia 18 grudnia 1998 r. o wspieraniu przedsięwzięć termomodernizacyjnych (Dz. U. poz. 1121, z późn. zm. ).
 
-**Art. 32.** Ustawa wchodzi w życie po upływie 3 miesięcy od dnia ogłoszenia . Załącznik do ustawy z dnia 21 listopada 2008 r. (Dz. U. z 2025 r. poz. 1419) m P = k *0,02* w *  ( pu * ) 12 Objaśnienia: P – wysokość premii kompensacyjnej; Zgodnie z art. 11 ust. 2 i 3: k = a) 0,5, jeśli wskaźnik kosztu przedsięwzięcia jest mniejszy od 0,5,
-
-w – wartość wskaźnika przeliczeniowego; n – liczba lokali kwaterunkowych w budynku mieszkalnym albo w części budynku mieszkalnego; pu – powierzchnia użytkowa i-tego lokalu kwaterunkowego; m – wyrażony liczbą miesięcy okres, w którym obowiązywały w stosunku do i-tego lokalu kwaterunkowego ograniczenia określone w art. 2 pkt 13, w okresie od dnia 12 listopada 1994 r. do dnia 25 kwietnia 2005 r., a w przypadku nabycia budynku mieszkalnego albo części budynku mieszkalnego z tym lokalem kwaterunkowym po dniu 12 listopada 1994 r. w sposób inny niż w drodze spadkobrania – od dnia nabycia do dnia 25 kwietnia 2005 r. Liczbę miesięcy zaokrągla się do pełnych miesięcy w górę. Wynik obliczeń wysokości premii kompensacyjnej zaokrągla się do pełnych złotych w górę.
-
-- **b)** wskaźnik kosztu przedsięwzięcia, jeśli wskaźnik ten jest nie mniejszy od 0,5 i nie większy od 0,7,
-- **c)** 0,7, jeśli wskaźnik kosztu przedsięwzięcia jest większy od 0,7;
-
+**Art. 32.** Ustawa wchodzi w życie po upływie 3 miesięcy od dnia ogłoszenia . Załącznik do ustawy z dnia 21 2008 r. (Dz. U. z 2026 r. poz. m P = k *0,02* w *  ( pu * ) 12
 

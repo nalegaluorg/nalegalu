@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2020-12-08 |
 | Data wydania | 2021-01-27 |
-| Ostatnia zmiana | 2026-05-05 |
+| Ostatnia zmiana | 2026-10-16 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20210000170) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2021/170/text.pdf) |
 
 #### Rozdział 1 Zakres spraw regulowanych ustawą
@@ -41,7 +41,9 @@ source: pdf
 
 1. Przedsiębiorstwo w spadku obejmuje składniki niematerialne i materialne, przeznaczone do wykonywania działalności gospodarczej przez przedsiębiorcę, stanowiące mienie przedsiębiorcy w chwili jego śmierci.
 
-2. Jeżeli w chwili śmierci przedsiębiorcy przedsiębiorstwo w rozumieniu art. 55 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2020 r. poz. 1740) stanowiło w całości mienie przedsiębiorcy i jego małżonka, przedsiębiorstwo w spadku obejmuje całe to przedsiębiorstwo.
+2. Jeżeli w chwili śmierci przedsiębiorcy przedsiębiorstwo w rozumieniu art. 55 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2020 r. poz.
+
+- **1740)** stanowiło w całości mienie przedsiębiorcy i jego małżonka, przedsiębiorstwo w spadku obejmuje całe to przedsiębiorstwo.
 
 3. Przedsiębiorstwo w spadku obejmuje także składniki niematerialne i materialne, przeznaczone do wykonywania działalności gospodarczej, nabyte przez zarządcę sukcesyjnego albo na podstawie czynności, o których mowa w art. 13, w okresie od chwili śmierci przedsiębiorcy do dnia wygaśnięcia zarządu sukcesyjnego albo wygaśnięcia uprawnienia do powołania zarządcy sukcesyjnego.
 
@@ -98,7 +100,7 @@ source: pdf
 1. Przedsiębiorca może powołać zarządcę sukcesyjnego w ten sposób, że:
 
 - **1)** wskaże określoną osobę do pełnienia funkcji zarządcy sukcesyjnego albo
-- **2)** zastrzeże, że z chwilą jego śmierci wskazany prokurent stanie się zarządcą sukcesyjnym. [2. Powołanie zarządcy sukcesyjnego przez przedsiębiorcę oraz wyrażenie zgody osoby powołanej na zarządcę sukcesyjnego na pełnienie tej funkcji w przypadkach, o których mowa w ust. 1, wymagają zachowania formy pisemnej pod rygorem nieważności.] <2. Powołanie zarządcy sukcesyjnego przez przedsiębiorcę oraz wyrażenie zgody osoby powołanej na zarządcę sukcesyjnego na pełnienie tej funkcji w przypadkach, o których mowa w ust. 1, a także złożenie przez osobę powołaną na zarządcę sukcesyjnego oświadczenia o braku prawomocnie orzeczonych wobec niej zakazów, o których mowa w art. 8 ust. 2, wymagają zachowania formy pisemnej pod rygorem nieważności.
+- **2)** zastrzeże, że z chwilą jego śmierci wskazany prokurent stanie się zarządcą sukcesyjnym. [2. Powołanie zarządcy sukcesyjnego przez przedsiębiorcę oraz wyrażenie zgody osoby powołanej na zarządcę sukcesyjnego na pełnienie tej funkcji w przypadkach, o których mowa w ust. 1, wymagają zachowania formy pisemnej pod rygorem nieważności.] <2. Powołanie zarządcy sukcesyjnego przez przedsiębiorcę oraz wyrażenie zgody osoby powołanej na zarządcę sukcesyjnego na pełnienie tej funkcji w przypadkach, o których mowa w ust. 1, a także złożenie przez osobę powołaną na zarządcę sukcesyjnego oświadczenia o braku prawomocnie orzeczonych wobec niej zakazów, o których mowa w art. 8 ust. 2, wymagają zachowania formy pisemnej pod rygorem nieważności.>
 
 **Art. 10.** Jeżeli przedsiębiorca nie złożył wniosku o wpis do CEIDG zarządcy sukcesyjnego, po śmierci przedsiębiorcy zarząd sukcesyjny może zostać ustanowiony wyłącznie w wyniku powołania zarządcy sukcesyjnego na podstawie art. 12.
 
@@ -340,7 +342,7 @@ source: pdf
 
 4. Zarządca sukcesyjny jest stroną postępowania wszczętego na wniosek, o którym mowa w ust. 1.
 
-5. W przypadku śmierci przedsiębiorcy będącego wspólnikiem spółki cywilnej także inny wspólnik spółki cywilnej może złożyć wniosek o przeniesienie na niego decyzji związanej z przedsiębiorstwem. Przepisy ust. 1– 4 stosuje się odpowiednio.
+5. W przypadku śmierci przedsiębiorcy będącego wspólnikiem spółki cywilnej także inny wspólnik spółki cywilnej może złożyć wniosek o przeniesienie na niego decyzji związanej z przedsiębiorstwem. Przepisy ust. 1–4 stosuje się odpowiednio.
 
 **Art. 43.**
 
@@ -348,7 +350,9 @@ source: pdf
 
 2. Jeżeli przed dniem wygaśnięcia zarządu sukcesyjnego została wydana decyzja potwierdzająca możliwość wykonywania decyzji związanej z przedsiębiorstwem przez zarządcę sukcesyjnego oraz spełnione są wymogi określone w art. 42 ust. 2 pkt 2–4, wnioskodawca może wykonywać uprawnienia wynikające z decyzji związanej z przedsiębiorstwem od dnia złożenia wniosku, o którym mowa w art. 42 ust. 1 albo 5, a w przypadku wskazanym w art. 37 ust. 2 – od dnia wygaśnięcia zarządu sukcesyjnego. Od dnia złożenia wniosku, z wyłączeniem okresu zawieszenia postępowania, o którym mowa w art. 37 ust. 2, wnioskodawca jest obowiązany wykonywać obowiązki związane z tą decyzją.
 
-3. Jeżeli wykonywanie decyzji związanej z przedsiębiorstwem przez wnioskodawcę groziłoby naruszeniem przepisów prawa albo interesu publicznego, organ administracji publicznej, który wydał decyzję związaną z przedsiębiorstwem, może zakazać, w drodze postanowienia, jej wykonywania przez wnioskodawcę do czasu ostatecznego rozstrzygnięcia wniosku, o którym mowa w art. 42 ust. 1 albo 5. Na postanowienie wnioskodawcy przysługuje zażalenie.
+3. Jeżeli wykonywanie decyzji związanej z przedsiębiorstwem przez wnioskodawcę groziłoby naruszeniem przepisów prawa albo interesu publicznego, organ administracji publicznej, który wydał decyzję związaną z przedsiębiorstwem, może zakazać, w drodze postanowienia, jej wykonywania przez wnioskodawcę do czasu ostatecznego rozstrzygnięcia wniosku, o którym mowa w art. 42 ust. 1 albo
+
+5. Na postanowienie wnioskodawcy przysługuje zażalenie.
 
 4. Wnioskodawca jest obowiązany wykonać związane z decyzją związaną z przedsiębiorstwem obowiązki, których termin wykonania upłynął w okresie od dnia wygaśnięcia zarządu sukcesyjnego do dnia złożenia wniosku o przeniesienie na niego decyzji związanej z przedsiębiorstwem, niezwłocznie po dniu, w którym decyzja o przeniesieniu na niego decyzji związanej z przedsiębiorstwem stała się ostateczna.
 
@@ -455,8 +459,7 @@ source: pdf
 - **4)** art. 3 ust. 4 ustawy z dnia 24 sierpnia 2006 r. o podatku tonażowym (Dz. U. z 2020 r. poz. 1443 i 2123);
 - **5)** art. 13 ust. 1 ustawy z dnia 6 grudnia 2008 r. o podatku akcyzowym (Dz. U. z 2020 r. poz. 722 i 1747);
 - **6)** art. 71 ust. 1a ustawy z dnia 19 listopada 2009 r. o grach hazardowych (Dz. U. z 2020 r. poz. 2094);
-- **7)** art. 8 ust. 4 ustawy z dnia 6 lipca 2016 r. o aktywizacji przemysłu okrętowego i przemysłów komplementarnych (Dz. U. z 2020 r. poz. 1084 i
-- **2123)** .
+- **7)** art. 8 ust. 4 ustawy z dnia 6 lipca 2016 r. o aktywizacji przemysłu okrętowego i przemysłów komplementarnych (Dz. U. z 2020 r. poz. 1084 i 2123).
 
 **Art. 50.** Przedsiębiorstwo w spadku uznaje się także za jednostkę organizacyjną niemającą osobowości prawnej, o której mowa w art. 5 ust. 1 ustawy z dnia 16 listopada 2006 r. o opłacie skarbowej (Dz. U. z 2020 r. poz. 1546, 1565 i 2023).
 

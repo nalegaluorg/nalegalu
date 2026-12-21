@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 12 marca 1958 r. o sprzedaży państwowych nieruchomości rolnych oraz uporządkowaniu niektórych spraw, związanych z przeprowadzeniem reformy rolnej i osadnictwa rolnego.*
 
 Łącznie: **32** orzeczeń
-(pominięto 20 orzeczeń sądów rejonowych)
+(pominięto 21 orzeczeń sądów rejonowych)
 
 ## art. 1 (1)
 

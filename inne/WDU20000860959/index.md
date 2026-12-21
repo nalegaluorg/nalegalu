@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2000-09-09 |
 | Data wydania | 2000-10-17 |
-| Ostatnia zmiana | 2026-02-26 |
+| Ostatnia zmiana | 2026-11-02 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20000860959) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2000/959/text.pdf) |
 
 #### Rozdział 1 Przedmiot opodatkowania
@@ -290,7 +290,7 @@ source: pdf
     - **b)** w celu uzyskania w zamian spółdzielczego lokatorskiego prawa do lokalu albo budynku mieszkalnego lub jego części, zajmowanego przez nabywcę na podstawie umowy najmu, określonej w przepisach o najmie lokali mieszkalnych i dodatkach mieszkaniowych ;
 
 - **5)** zamianę budynku mieszkalnego lub jego części, lokali mieszkalnych stanowiących odrębną nieruchomość, spółdzielczych własnościowych praw do lokalu mieszkalnego oraz wynikających z przepisów prawa spółdzielczego: praw do domu jednorodzinnego lub praw do lokalu w małym domu mieszkalnym, jeżeli stronami umowy są osoby zaliczone do I grupy podatkowej zgodnie z przepisami o podatku od spadków i darowizn;
-- **6)** sprzedaż rzeczy ruchomych, jeżeli podstawa opodatkowania nie przekracza 1000 zł;
+- **6)** sprzedaż rzeczy ruchomych, jeżeli podstawa opodatkowania nie przekracza 3000 zł;
 - **7)** sprzedaż bonów i obligacji skarbowych;
 - **8)** sprzedaż bonów pieniężnych Narodowego Banku Polskiego;
 - **9)** sprzedaż praw majątkowych, będących instrumentami finansowymi:

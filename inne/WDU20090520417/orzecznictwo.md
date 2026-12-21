@@ -2,16 +2,17 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta*
 
-Łącznie: **511** orzeczeń
-(pominięto 361 orzeczeń sądów rejonowych)
+Łącznie: **517** orzeczeń
+(pominięto 374 orzeczeń sądów rejonowych)
 
 ## art. 1 (2)
 
 - 2013-03-05 | TK | [U 2/11](https://www.saos.org.pl/judgments/112168) | Wyrok ★
 - 2020-02-10 | SO | [I C 1008/17](https://www.saos.org.pl/judgments/413076) | Zarządzenie
 
-## art. 2 (10)
+## art. 2 (11)
 
+- 2026-03-03 | SO | [I ACa 2973/23](https://www.saos.org.pl/judgments/552290) | Wyrok
 - 2020-09-01 | SO | [I ACa 410/20](https://www.saos.org.pl/judgments/434706) | Wyrok
 - 2019-05-16 | SO | [I ACa 253/18](https://www.saos.org.pl/judgments/384816) | Wyrok
 - 2022-12-22 | SO | [XIV C 1434/13](https://www.saos.org.pl/judgments/486006) | Wyrok
@@ -33,11 +34,13 @@ Orzeczenia powołujące: *Ustawa z dnia 6 listopada 2008 r. o prawach pacjenta i
 - 2021-12-22 | SO | [I C 478/18](https://www.saos.org.pl/judgments/474612) | Wyrok
 - 2017-02-21 | SO | [II C 67/15](https://www.saos.org.pl/judgments/274013) | Wyrok
 
-## art. 4 (262)
+## art. 4 (265)
 
 - 2013-03-08 | SN | [III CSK 183/12](https://www.saos.org.pl/judgments/100972) | Wyrok ★
 - 2011-09-22 | SN | [V CSK 401/10](https://www.saos.org.pl/judgments/95799) | Wyrok ★
+- 2026-03-03 | SO | [I ACa 2973/23](https://www.saos.org.pl/judgments/552290) | Wyrok
 - 2025-11-18 | SO | [I ACa 203/23](https://www.saos.org.pl/judgments/544875) | Wyrok
+- 2025-04-16 | SO | [I ACa 3299/23](https://www.saos.org.pl/judgments/555864) | Wyrok
 - 2025-03-31 | SO | [I ACa 148/24](https://www.saos.org.pl/judgments/525478) | Wyrok
 - 2025-03-17 | SO | [I ACa 1378/22](https://www.saos.org.pl/judgments/537591) | Wyrok
 - 2024-11-15 | SO | [I ACa 1071/23](https://www.saos.org.pl/judgments/533840) | Wyrok
@@ -210,6 +213,7 @@ Orzeczenia powołujące: *Ustawa z dnia 6 listopada 2008 r. o prawach pacjenta i
 - 2012-09-06 | SO | [I ACa 482/12](https://www.saos.org.pl/judgments/336) | Wyrok
 - 2012-09-06 | SO | [I ACa 723/12](https://www.saos.org.pl/judgments/22) | Wyrok
 - 2012-08-02 | SO | [I ACa 443/12](https://www.saos.org.pl/judgments/994) | Wyrok
+- 2025-07-17 | SO | [I C 3427/22](https://www.saos.org.pl/judgments/557182) | Wyrok
 - 2025-05-29 | SO | [XIV C 7/21](https://www.saos.org.pl/judgments/529474) | Wyrok
 - 2024-02-06 | SO | [II Ca 1194/23](https://www.saos.org.pl/judgments/501617) | Wyrok
 - 2023-11-24 | SO | [VIII C 134/22](https://www.saos.org.pl/judgments/512391) | Wyrok
@@ -316,9 +320,11 @@ Orzeczenia powołujące: *Ustawa z dnia 6 listopada 2008 r. o prawach pacjenta i
 - 2021-04-16 | SO | [V ACa 66/21](https://www.saos.org.pl/judgments/448893) | Wyrok
 - 2014-12-18 | SO | [I ACa 732/13](https://www.saos.org.pl/judgments/153068) | Wyrok
 
-## art. 6 (95)
+## art. 6 (97)
 
 - 2011-09-22 | SN | [V CSK 401/10](https://www.saos.org.pl/judgments/95799) | Wyrok ★
+- 2026-03-03 | SO | [I ACa 2973/23](https://www.saos.org.pl/judgments/552290) | Wyrok
+- 2025-01-08 | SO | [I ACa 1764/24](https://www.saos.org.pl/judgments/550229) | Wyrok
 - 2024-04-24 | SO | [I ACa 3044/23](https://www.saos.org.pl/judgments/522373) | Wyrok
 - 2024-03-05 | SO | [I ACa 900/22](https://www.saos.org.pl/judgments/519399) | Wyrok
 - 2023-09-29 | SO | [I ACa 270/22](https://www.saos.org.pl/judgments/493985) | Wyrok
@@ -446,9 +452,10 @@ Orzeczenia powołujące: *Ustawa z dnia 6 listopada 2008 r. o prawach pacjenta i
 - 2015-10-22 | SO | [I C 780/11](https://www.saos.org.pl/judgments/182574) | Uzasadnienie
 - 2015-07-06 | SO | [II C 136/14](https://www.saos.org.pl/judgments/225584) | Zarządzenie
 
-## art. 8 (62)
+## art. 8 (63)
 
 - 2011-09-22 | SN | [V CSK 401/10](https://www.saos.org.pl/judgments/95799) | Wyrok ★
+- 2025-01-08 | SO | [I ACa 1764/24](https://www.saos.org.pl/judgments/550229) | Wyrok
 - 2024-11-15 | SO | [I ACa 1071/23](https://www.saos.org.pl/judgments/533840) | Wyrok
 - 2024-08-22 | SO | [I ACa 835/24](https://www.saos.org.pl/judgments/528611) | Wyrok
 - 2024-04-24 | SO | [I ACa 3044/23](https://www.saos.org.pl/judgments/522373) | Wyrok
@@ -1047,9 +1054,10 @@ Orzeczenia powołujące: *Ustawa z dnia 6 listopada 2008 r. o prawach pacjenta i
 
 - 2012-02-14 | TK | [Ts 211/10](https://www.saos.org.pl/judgments/111335) | Postanowienie ★
 
-## (ogólnie) (70)
+## (ogólnie) (72)
 
 - 2026-01-12 | SO | [I ACa 1666/25](https://www.saos.org.pl/judgments/543135) | Wyrok
+- 2025-01-10 | SO | [I ACa 695/23](https://www.saos.org.pl/judgments/552168) | Wyrok
 - 2024-01-31 | SO | [I ACa 424/21](https://www.saos.org.pl/judgments/494174) | Wyrok
 - 2023-08-31 | SO | [I ACa 1095/22](https://www.saos.org.pl/judgments/493335) | Wyrok
 - 2023-03-31 | SO | [V AGa 119/22](https://www.saos.org.pl/judgments/509882) | Wyrok
@@ -1107,6 +1115,7 @@ Orzeczenia powołujące: *Ustawa z dnia 6 listopada 2008 r. o prawach pacjenta i
 - 2015-10-21 | SO | [VI Ga 224/15](https://www.saos.org.pl/judgments/187573) | Wyrok
 - 2015-06-25 | SO | [II C 537/14](https://www.saos.org.pl/judgments/177040) | Wyrok
 - 2015-04-28 | SO | [XII C 1344/13](https://www.saos.org.pl/judgments/153881) | Wyrok
+- 2026-09-11 | SO | [III Ca 1444/25](https://www.saos.org.pl/judgments/552304) | Uzasadnienie
 - 2025-10-15 | SO | [II C 766/23](https://www.saos.org.pl/judgments/536301) | Uzasadnienie
 - 2024-02-20 | SO | [VI Ka 631/23](https://www.saos.org.pl/judgments/511224) | Uzasadnienie
 - 2022-04-06 | SO | [II C 408/19](https://www.saos.org.pl/judgments/470368) | Uzasadnienie

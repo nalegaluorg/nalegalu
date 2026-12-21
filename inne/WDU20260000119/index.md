@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-01-09 |
 | Data wydania | 2026-02-02 |
-| Ostatnia zmiana | 2026-03-30 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000119) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/119/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece (Dz. U. z 2025 r. poz. 341, 1669, 1792 i 1793) wprowadza się następujące zmiany:

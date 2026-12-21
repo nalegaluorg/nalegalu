@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-03-06 |
 | Data wydania | 2025-03-12 |
-| Ostatnia zmiana | 2026-05-18 |
+| Ostatnia zmiana | 2026-12-18 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250000308) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/308/text.pdf) |
 
 **Art. 1.** Ustawa reguluje zasady finansowania i funkcjonowania Funduszu Ochrony Rolnictwa, zwanego dalej „Funduszem”.
@@ -69,7 +69,7 @@ source: pdf
 - **3)** określenie rodzaju, ilości i wartości nabytych produktów rolnych stanowiących podstawę naliczenia wpłaty na Fundusz,
 - **4)** kwotę naliczoną z tytułu wpłaty na Fundusz za dany okres,
 - **5)** numer rachunku bankowego tego podmiotu albo numer rachunku tego podmiotu prowadzonego w spółdzielczej kasie oszczędnościowo-kredytowej,
-- **6)** pouczenie, że w przypadku niewpłacenia w terminie kwoty naliczonej z tytułu wpłaty na Fundusz lub wpłacenia tej kwoty w niepełnej wysokości ta deklaracja stanowi podstawę do wystawienia tytułu wykonawczego, zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji «COMMONPART_OF_POINTS» w terminie do dnia 14 lutego roku następującego po roku, za który dokonuje naliczenia tych wpłat.
+- **6)** pouczenie, że w przypadku niewpłacenia w terminie kwoty naliczonej z tytułu wpłaty na Fundusz lub wpłacenia tej kwoty w niepełnej wysokości ta deklaracja stanowi podstawę do wystawienia tytułu wykonawczego, zgodnie z przepisami ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji – w terminie do dnia 14 lutego roku następującego po roku, za który dokonuje naliczenia tych wpłat.
 
 1a. Jeżeli wysokość kwoty naliczonej z tytułu wpłaty na Fundusz za dany rok nie przekracza pięciokrotności kosztów upomnienia w postępowaniu egzekucyjnym w administracji, deklaracji o wysokości naliczonej wpłaty na Fundusz za dany rok nie składa się.
 
@@ -129,7 +129,7 @@ source: pdf
 - **2)** organizacji producentów rolnych utworzonej zgodnie z przepisami ustawy z dnia 20 kwietnia 2004 r. o organizacji rynku mleka i przetworów mlecznych (Dz. U. z 2023 r. poz. 1228) lub ustawy z dnia 11 marca 2004 r. o organizacji niektórych rynków rolnych (Dz. U. z 2023 r. poz. 1502) lub zrzeszeniu organizacji producentów rolnych,
 - **3)** organizacji producentów owoców i warzyw utworzonej zgodnie z przepisami ustawy z dnia 19 grudnia 2003 r. o organizacji rynków owoców i warzyw oraz rynku chmielu (Dz. U. z 2023 r. poz. 1318) lub zrzeszeniu organizacji producentów owoców i warzyw,
 - **4)** spółdzielni rolników utworzonej zgodnie z przepisami ustawy z dnia 4 października 2018 r. o spółdzielniach rolników (Dz. U. z 2024 r. poz. 372 i 1635) lub związkowi spółdzielni rolników,
-- **5)** rolniczej spółdzielni produkcyjnej utworzonej zgodnie z przepisami ustawy z dnia 16 września 1982 r. «COMMONPART_OF_POINTS» Prawo spółdzielcze (Dz. U. z 2024 r. poz. 593),
+- **5)** rolniczej spółdzielni produkcyjnej utworzonej zgodnie z przepisami ustawy z dnia 16 września 1982 r. – Prawo spółdzielcze (Dz. U. z 2024 r. poz. 593),
 - **6)** rolniczemu zrzeszeniu branżowemu utworzonemu zgodnie z przepisami ustawy z dnia 8 października 1982 r. o społeczno-zawodowych organizacjach rolników (Dz. U. z 2024 r. poz. 263 i 1560) – zwanym dalej „grupami”, za produkty rolne wyprodukowane przez członków grupy będących producentami rolnymi, nabyte od nich przez grupę oraz zbyte przez grupę podmiotowi skupującemu, który stał się niewypłacalny, za które grupa nie otrzymała zapłaty.
 
 2. Wysokość rekompensaty, o której mowa w ust. 1, zwanej dalej „rekompensatą”, ustala się jako iloczyn procentowej stawki ustalonej odpowiednio zgodnie z przepisami wydanymi na podstawie ust. 5 albo 6 i kwoty wierzytelności netto za:
@@ -158,7 +158,7 @@ source: pdf
 - **5)** sąd upadłościowy wyda, zgodnie z art. 3 ust. 2 i 4 rozporządzenia wymienionego w pkt 4, orzeczenie o ogłoszeniu upadłości podmiotu zagranicznego mające skutki ograniczone do majątku tego podmiotu znajdującego się na terytorium Rzeczypospolitej Polskiej;
 - **6)** w postępowaniu krajowym:
     - **a)** (uchylona)
-    - **b)** organ ewidencyjny wykreśli zgodnie z przepisami ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy (Dz. U. z 2022 r. poz. 541 oraz z 2024 r. poz. 1841) ten podmiot będący osobą fizyczną z Centralnej Ewidencji i Informacji o Działalności Gospodarczej w wyniku zgłoszenia o zaprzestaniu wykonywania działalności gospodarczej lub w wyniku stwierdzenia trwałego zaprzestania wykonywania przez przedsiębiorcę działalności gospodarczej, i po zaprzestaniu prowadzenia przez ten podmiot działalności gospodarczej sąd upadłościowy wyda na podstawie przepisów ustawy z dnia 28 lutego 2003 r. «COMMONPART_OF_POINTS» Prawo upadłościowe w ramach postępowania prowadzonego wobec osób nieprowadzących działalności gospodarczej, w tym według przepisów tytułu V części trzeciej tej ustawy, postanowienie o: «COMMONPART_OF_POINTS» ogłoszeniu upadłości tego podmiotu, «COMMONPART_OF_POINTS» oddaleniu wniosku o ogłoszenie upadłości tego podmiotu, jeżeli jego majątek nie wystarcza na zaspokojenie kosztów postępowania lub wystarcza jedynie na zaspokojenie tych kosztów, «COMMONPART_OF_POINTS» oddaleniu wniosku o ogłoszenie upadłości w razie stwierdzenia, że majątek tego podmiotu jest obciążony hipoteką, zastawem, zastawem rejestrowym, zastawem skarbowym lub hipoteką morską w takim stopniu, że pozostały jego majątek nie wystarcza na zaspokojenie kosztów postępowania, «COMMONPART_OF_POINTS» umorzeniu postępowania upadłościowego, jeżeli majątek pozostały po wyłączeniu z niego przedmiotów majątkowych tego podmiotu obciążonych hipoteką, zastawem, zastawem rejestrowym, zastawem skarbowym lub hipoteką morską nie wystarcza na zaspokojenie kosztów postępowania.
+    - **b)** organ ewidencyjny wykreśli zgodnie z przepisami ustawy z dnia 6 marca 2018 r. o Centralnej Ewidencji i Informacji o Działalności Gospodarczej i Punkcie Informacji dla Przedsiębiorcy (Dz. U. z 2022 r. poz. 541 oraz z 2024 r. poz. 1841) ten podmiot będący osobą fizyczną z Centralnej Ewidencji i Informacji o Działalności Gospodarczej w wyniku zgłoszenia o zaprzestaniu wykonywania działalności gospodarczej lub w wyniku stwierdzenia trwałego zaprzestania wykonywania przez przedsiębiorcę działalności gospodarczej, i po zaprzestaniu prowadzenia przez ten podmiot działalności gospodarczej sąd upadłościowy wyda na podstawie przepisów ustawy z dnia 28 lutego 2003 r. – Prawo upadłościowe w ramach postępowania prowadzonego wobec osób nieprowadzących działalności gospodarczej, w tym według przepisów tytułu V części trzeciej tej ustawy, postanowienie o: – ogłoszeniu upadłości tego podmiotu, – oddaleniu wniosku o ogłoszenie upadłości tego podmiotu, jeżeli jego majątek nie wystarcza na zaspokojenie kosztów postępowania lub wystarcza jedynie na zaspokojenie tych kosztów, – oddaleniu wniosku o ogłoszenie upadłości w razie stwierdzenia, że majątek tego podmiotu jest obciążony hipoteką, zastawem, zastawem rejestrowym, zastawem skarbowym lub hipoteką morską w takim stopniu, że pozostały jego majątek nie wystarcza na zaspokojenie kosztów postępowania, – umorzeniu postępowania upadłościowego, jeżeli majątek pozostały po wyłączeniu z niego przedmiotów majątkowych tego podmiotu obciążonych hipoteką, zastawem, zastawem rejestrowym, zastawem skarbowym lub hipoteką morską nie wystarcza na zaspokojenie kosztów postępowania.
     - **c)** (uchylona)
 
 4. Datą niewypłacalności podmiotu skupującego jest data:
@@ -223,12 +223,11 @@ source: pdf
 - **6)** numer rachunku bankowego producenta rolnego albo grupy albo numer rachunku producenta rolnego albo grupy prowadzonego w spółdzielczej kasie oszczędnościowo-kredytowej, na który ma zostać dokonana wypłata rekompensaty;
 - **7)** oświadczenie o prawdziwości danych i oświadczeń zawartych we wniosku i w załącznikach dołączonych do tego wniosku.
 
-3a. Do wniosku o przyznanie rekompensaty dołącza się:
+3a. Do wniosku o przyznanie rekompensaty dołącza się: [1) oświadczenie albo zaświadczenia dotyczące: z 2026 r. poz. 500) – w przypadku producenta rolnego, o postępowaniu w sprawach dotyczących pomocy publicznej – w przypadku grupy;]
 
-- **1)** oświadczenie albo zaświadczenia dotyczące: o postępowaniu w sprawach dotyczących pomocy publicznej – w przypadku grupy;
-    - **a)** pomocy de minimis w rolnictwie oraz informacje niezbędne do udzielenia pomocy, o których mowa w art. 37 ust. 2 pkt 1 i 3 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500) – w przypadku producenta rolnego,
-    - **b)** pomocy de minimis oraz informacje niezbędne do udzielenia pomocy, o których mowa w art. 37 ust. 1 ustawy z dnia 30 kwietnia 2004 r.
-
+- **a)** pomocy de minimis w rolnictwie oraz informacje niezbędne do udzielenia pomocy, o których mowa w art. 37 ust. 2 pkt 1 i 3 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U.
+- **b)** pomocy de minimis oraz informacje niezbędne do udzielenia pomocy, o których mowa w art. 37 ust. 1 ustawy z dnia 30 kwietnia 2004 r.
+- **1)** informacje niezbędne do udzielenia pomocy, o których mowa w art. 37 ust. 2 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2026 r. poz. 500 i 1605) – w przypadku producenta rolnego albo w art. 37 ust. 1 tej ustawy – w przypadku grupy;
 - **2)** oświadczenie wnioskodawcy, że:
     - **a)** wierzytelności objęte wnioskiem są wierzytelnościami istniejącymi na dzień złożenia wniosku o przyznanie rekompensaty,
     - **b)** w przypadku wierzytelności objętych wnioskiem nie minął termin ich przedawnienia,
@@ -281,8 +280,8 @@ source: pdf
 1. Kto:
 
 - **1)** (uchylony)
-- **2)** nie przekazuje wykazu, o którym mowa w art. 11 ust. 1, albo nie przekazuje tego wykazu w terminie określonym w tym przepisie «COMMONPART_OF_POINTS» podlega karze pieniężnej w wysokości 60 zł za każdy dzień opóźnienia, ale nie wyższej niż 10 000 zł;
-- **3)** nie informuje producentów rolnych lub grup ujętych w wykazie, o którym mowa w art. 11 ust. 1, o przekazaniu tego wykazu w terminie określonym w art. 11 ust. 3 «COMMONPART_OF_POINTS» podlega karze pieniężnej w wysokości 60 zł za każdy dzień opóźnienia, ale nie wyższej niż 10 000 zł.
+- **2)** nie przekazuje wykazu, o którym mowa w art. 11 ust. 1, albo nie przekazuje tego wykazu w terminie określonym w tym przepisie – podlega karze pieniężnej w wysokości 60 zł za każdy dzień opóźnienia, ale nie wyższej niż 10 000 zł;
+- **3)** nie informuje producentów rolnych lub grup ujętych w wykazie, o którym mowa w art. 11 ust. 1, o przekazaniu tego wykazu w terminie określonym w art. 11 ust. 3 – podlega karze pieniężnej w wysokości 60 zł za każdy dzień opóźnienia, ale nie wyższej niż 10 000 zł.
 
 2. Kary pieniężne nakłada, w drodze decyzji administracyjnej, Dyrektor Generalny Krajowego Ośrodka. Od kwoty nałożonej kary pieniężnej nie nalicza się odsetek.
 

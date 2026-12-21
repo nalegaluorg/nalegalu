@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2024-02-20 |
 | Data wydania | 2024-02-29 |
-| Ostatnia zmiana | 2026-06-22 |
+| Ostatnia zmiana | 2026-07-28 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240000276) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2024/276/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -145,9 +145,15 @@ source: pdf
 
 1b. Informacje w odpowiedzi na zapytanie organów, o których mowa w ust. 1 pkt 12, przekazuje się w terminie nieprzekraczającym 10 dni roboczych od dnia otrzymania zapytania. W przypadku gdy biuro informacyjne wystąpi do organu centralnego państwa członkowskiego Unii Europejskiej o dodatkowe dane niezbędne do identyfikacji osoby, informacje przekazuje się w terminie 10 dni roboczych od dnia otrzymania dodatkowych danych.
 
-1c. W przypadku gdy zapytanie organu, o którym mowa w ust. 1 pkt 12, zostało złożone w celu udzielenia przez organy centralne państw członkowskich Unii Europejskiej informacji osobie fizycznej na jej temat, biuro informacyjne udziela odpowiedzi w terminie nieprzekraczającym 20 dni roboczych od dnia otrzymania zapytania. [2. Przepisy ust. 1 pkt 1, 4–9, 11 i 13 stosuje się odpowiednio do uzyskiwania zgromadzonych w Rejestrze informacji o podmiotach zbiorowych.] <2. Przepisy ust. 1 pkt 1, 4–9, 10b, 11 i 13 stosuje się odpowiednio do uzyskiwania zgromadzonych w Rejestrze informacji o podmiotach zbiorowych.>
+1c. W przypadku gdy zapytanie organu, o którym mowa w ust. 1 pkt 12, zostało złożone w celu udzielenia przez organy centralne państw członkowskich Unii Europejskiej informacji osobie fizycznej na jej temat, biuro informacyjne udziela odpowiedzi w terminie nieprzekraczającym 20 dni roboczych od dnia otrzymania zapytania.
 
-**Art. 6a.** [1. Informacje uzyskane na podstawie art. 4 ust. 1 pkt 5 przez organy, o których mowa w art. 6 ust. 1 pkt 1–10a, mogą być wykorzystywane wyłącznie dla celów postępowania, w związku z którym się o nie zwrócono.] <1. Informacje uzyskane na podstawie art. 4 ust. 1 pkt 5 przez organy, o których mowa w art. 6 ust. 1 pkt 1–10b, mogą być wykorzystywane wyłącznie dla celów postępowania, w związku z którym się o nie zwrócono.> 2. W celu uniknięcia natychmiastowego i poważnego zagrożenia bezpieczeństwa publicznego informacje, o których mowa w ust. 1, mogą być wykorzystane przez organy, o których mowa w art. 6 ust. 1 pkt 1–9, niezależnie od postępowania, w związku z którym się o nie zwrócono.
+2. Przepisy ust. 1 pkt 1, 4–9, 10b, 11 i 13 stosuje się odpowiednio do uzyskiwania zgromadzonych w Rejestrze informacji o podmiotach zbiorowych.
+
+**Art. 6a.**
+
+1. Informacje uzyskane na podstawie art. 4 ust. 1 pkt 5 przez organy, o których mowa w art. 6 ust. 1 pkt 1–10b, mogą być wykorzystywane wyłącznie dla celów postępowania, w związku z którym się o nie zwrócono.
+
+2. W celu uniknięcia natychmiastowego i poważnego zagrożenia bezpieczeństwa publicznego informacje, o których mowa w ust. 1, mogą być wykorzystane przez organy, o których mowa w art. 6 ust. 1 pkt 1–9, niezależnie od postępowania, w związku z którym się o nie zwrócono.
 
 **Art. 7.**
 
@@ -395,7 +401,9 @@ source: pdf
 
 **Art. 19.**
 
-1. Informacji o osobie na podstawie zgromadzonych w Rejestrze danych osobowych udziela się na zapytanie podmiotów wymienionych w art. 6 ust. 1 lub na wniosek osoby, o której mowa w art. 7 ust. 1. [1a. Informacji o podmiocie zbiorowym na podstawie danych o tym podmiocie zgromadzonych w Rejestrze udziela się na zapytanie podmiotów wymienionych w art. 6 ust. 1 pkt 1, 4–9, 11 i 13 lub na wniosek podmiotu, o którym mowa w art. 7 ust. 2.] <1a. Informacji o podmiocie zbiorowym na podstawie danych o tym podmiocie zgromadzonych w Rejestrze udziela się na zapytanie podmiotów wymienionych w art. 6 ust. 1 pkt 1, 4–9, 10b, 11 i 13 lub na wniosek podmiotu, o którym mowa w art. 7 ust. 2.> [1aa. Podmioty wymienione w art. 6 ust. 1 pkt 4–7 i 8 mogą uzyskiwać informacje o osobie i informacje o podmiocie zbiorowym na podstawie danych zgromadzonych w Rejestrze także na żądanie.] <1aa. Jeżeli przepisy szczególne nie ograniczają zakresu udzielonej informacji, podmioty wymienione w art. 6 ust. 1 pkt 4–7 i 8 mogą uzyskiwać informacje o osobie lub informacje o podmiocie zbiorowym na podstawie danych zgromadzonych w Rejestrze także na żądanie, z wyjątkiem przypadku gdy występują o informację o osobie będącej obywatelem państwa trzeciego lub obywatelem państwa członkowskiego Unii Europejskiej, która posiada co najmniej jedno obywatelstwo państwa trzeciego, w celach, o których mowa w art. 7 ust. 1 rozporządzenia 2019/816, chyba że wystąpienie o informację następuje po uzyskaniu trafienia, o którym mowa w art. 7 ust. 7 i art. 14 ust. 4 tego rozporządzenia.> 1b. Zapytania i wnioski, o których mowa w ust. 1 i 1a, mogą być składane pisemnie albo za pośrednictwem systemu teleinformatycznego, a żądania, o których mowa w ust. 1aa, są składane za pośrednictwem systemu teleinformatycznego.
+1. Informacji o osobie na podstawie zgromadzonych w Rejestrze danych osobowych udziela się na zapytanie podmiotów wymienionych w art. 6 ust. 1 lub na wniosek osoby, o której mowa w art. 7 ust. 1.
+
+1a. Informacji o podmiocie zbiorowym na podstawie danych o tym podmiocie zgromadzonych w Rejestrze udziela się na zapytanie podmiotów wymienionych w art. 6 ust. 1 pkt 1, 4–9, 10b, 11 i 13 lub na wniosek podmiotu, o którym mowa w art. 7 ust. 2. [1aa. Podmioty wymienione w art. 6 ust. 1 pkt 4–7 i 8 mogą uzyskiwać informacje o osobie i informacje o podmiocie zbiorowym na podstawie danych zgromadzonych w Rejestrze także na żądanie.] <1aa. Jeżeli przepisy szczególne nie ograniczają zakresu udzielonej informacji, podmioty wymienione w art. 6 ust. 1 pkt 4–7 i 8 mogą uzyskiwać informacje o osobie lub informacje o podmiocie zbiorowym na podstawie danych zgromadzonych w Rejestrze także na żądanie, z wyjątkiem przypadku gdy występują o informację o osobie będącej obywatelem państwa trzeciego lub obywatelem państwa członkowskiego Unii Europejskiej, która posiada co najmniej jedno obywatelstwo państwa trzeciego, w celach, o których mowa w art. 7 ust. 1 rozporządzenia 2019/816, chyba że wystąpienie o informację następuje po uzyskaniu trafienia, o którym mowa w art. 7 ust. 7 i art. 14 ust. 4 tego rozporządzenia.> 1b. Zapytania i wnioski, o których mowa w ust. 1 i 1a, mogą być składane pisemnie albo za pośrednictwem systemu teleinformatycznego, a żądania, o których mowa w ust. 1aa, są składane za pośrednictwem systemu teleinformatycznego.
 
 1c. Przepisu ust. 1b nie stosuje się do zapytań przekazywanych do Rejestru za pośrednictwem systemu ECRIS.
 

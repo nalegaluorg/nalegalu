@@ -2,10 +2,10 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 21 listopada 2008 r. o pracownikach samorządowych*
 
-Łącznie: **160** orzeczeń
-(pominięto 232 orzeczeń sądów rejonowych)
+Łącznie: **163** orzeczeń
+(pominięto 235 orzeczeń sądów rejonowych)
 
-## art. 2 (19)
+## art. 2 (20)
 
 - 2014-01-21 | TK | [P 26/12](https://www.saos.org.pl/judgments/160153) | Wyrok ★
 - 2013-10-02 | SN | [II PK 14/13](https://www.saos.org.pl/judgments/103026) | Wyrok ★
@@ -22,6 +22,7 @@ Orzeczenia powołujące: *Ustawa z dnia 21 listopada 2008 r. o pracownikach samo
 - 2019-03-06 | SO | [V U 705/18](https://www.saos.org.pl/judgments/382606) | Wyrok
 - 2018-03-21 | SO | [IV P 11/17](https://www.saos.org.pl/judgments/424728) | Wyrok
 - 2014-04-25 | SO | [IV Pa 10/14](https://www.saos.org.pl/judgments/50501) | Wyrok
+- 2026-07-22 | SO | [IV P 260/25](https://www.saos.org.pl/judgments/550723) | Zarządzenie
 - 2017-08-31 | SO | [VIII Pa 139/17](https://www.saos.org.pl/judgments/306862) | Uzasadnienie
 - 2016-12-21 | SO | [III Ca 1839/16](https://www.saos.org.pl/judgments/272244) | Uzasadnienie
 - 2016-04-21 | SO | [VII Pa 70/16](https://www.saos.org.pl/judgments/222906) | Uzasadnienie
@@ -128,10 +129,11 @@ Orzeczenia powołujące: *Ustawa z dnia 21 listopada 2008 r. o pracownikach samo
 - 2022-08-29 | SO | [VIII Pa 26/22](https://www.saos.org.pl/judgments/474538) | Uzasadnienie
 - 2021-07-27 | SO | [IV Ka 616/21](https://www.saos.org.pl/judgments/455954) | Uzasadnienie
 
-## art. 22 (4)
+## art. 22 (5)
 
 - 2014-05-20 | SN | [I PK 271/13](https://www.saos.org.pl/judgments/165867) | Wyrok ★
 - 2013-06-12 | SN | [I PK 2/13](https://www.saos.org.pl/judgments/102031) | Wyrok ★
+- 2026-07-22 | SO | [IV P 260/25](https://www.saos.org.pl/judgments/550723) | Zarządzenie
 - 2017-08-22 | SO | [VIII Pa 66/17](https://www.saos.org.pl/judgments/300584) | Zarządzenie
 - 2017-05-15 | SO | [VIII Pa 38/17](https://www.saos.org.pl/judgments/289414) | Uzasadnienie
 
@@ -147,8 +149,9 @@ Orzeczenia powołujące: *Ustawa z dnia 21 listopada 2008 r. o pracownikach samo
 - 2014-05-22 | SO | [VII Pa 34/14](https://www.saos.org.pl/judgments/47645) | Uzasadnienie
 - 2013-04-03 | SO | [VII Pa 39/13](https://www.saos.org.pl/judgments/52010) | Uzasadnienie
 
-## art. 24 (12)
+## art. 24 (13)
 
+- 2026-05-08 | SO | [I ACa 977/23](https://www.saos.org.pl/judgments/556403) | Wyrok
 - 2023-01-25 | SO | [I ACa 586/21](https://www.saos.org.pl/judgments/494351) | Wyrok
 - 2016-10-28 | SO | [I ACa 270/16](https://www.saos.org.pl/judgments/258018) | Wyrok
 - 2020-02-28 | SO | [IV Pa 48/19](https://www.saos.org.pl/judgments/419272) | Wyrok
@@ -251,11 +254,12 @@ Orzeczenia powołujące: *Ustawa z dnia 21 listopada 2008 r. o pracownikach samo
 - 2018-05-24 | SO | [V ACa 256/17](https://www.saos.org.pl/judgments/346126) | Wyrok
 - 2026-05-08 | SO | [IV P 31/26](https://www.saos.org.pl/judgments/546905) | Wyrok
 
-## art. 38 (14)
+## art. 38 (15)
 
 - 2013-10-02 | SN | [II PK 14/13](https://www.saos.org.pl/judgments/103026) | Wyrok ★
 - 2018-02-28 | SO | [III APa 27/17](https://www.saos.org.pl/judgments/343320) | Wyrok
 - 2025-08-29 | SO | [VII Pa 91/24](https://www.saos.org.pl/judgments/535969) | Wyrok
+- 2025-05-22 | SO | [VI P 847/24](https://www.saos.org.pl/judgments/556604) | Wyrok
 - 2024-07-11 | SO | [IV Pa 2/23](https://www.saos.org.pl/judgments/519632) | Wyrok
 - 2017-07-11 | SO | [VII Pa 74/17](https://www.saos.org.pl/judgments/329645) | Wyrok
 - 2017-02-06 | SO | [VI P 528/15](https://www.saos.org.pl/judgments/279183) | Wyrok

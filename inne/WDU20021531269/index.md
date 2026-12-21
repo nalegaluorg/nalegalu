@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2002-07-25 |
 | Data wydania | 2002-09-20 |
-| Ostatnia zmiana | 2026-05-06 |
+| Ostatnia zmiana | 2026-09-09 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20021531269) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2002/1269/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne

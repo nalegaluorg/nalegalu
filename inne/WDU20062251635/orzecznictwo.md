@@ -2,14 +2,15 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 16 listopada 2006 r. o opłacie skarbowej*
 
-Łącznie: **290** orzeczeń
-(pominięto 1426 orzeczeń sądów rejonowych)
+Łącznie: **306** orzeczeń
+(pominięto 1465 orzeczeń sądów rejonowych)
 
-## art. 1 (128)
+## art. 1 (130)
 
 - 2013-06-18 | TK | [SK 1/12](https://www.saos.org.pl/judgments/111648) | Postanowienie ★
 - 2009-02-09 | TK | [Ts 156/08](https://www.saos.org.pl/judgments/109313) | Postanowienie ★
 - 2010-03-04 | SN | [I CSK 404/09](https://www.saos.org.pl/judgments/91967) | Wyrok ★
+- 2025-12-11 | SO | [I AGa 54/24](https://www.saos.org.pl/judgments/547914) | Wyrok
 - 2025-12-02 | SO | [I AGa 342/23](https://www.saos.org.pl/judgments/541675) | Wyrok
 - 2025-12-01 | SO | [I AGa 173/23](https://www.saos.org.pl/judgments/546679) | Wyrok
 - 2025-03-25 | SO | [I AGa 88/23](https://www.saos.org.pl/judgments/528787) | Wyrok
@@ -106,6 +107,7 @@ Orzeczenia powołujące: *Ustawa z dnia 16 listopada 2006 r. o opłacie skarbowe
 - 2013-10-08 | SO | [IV Ca 358/13](https://www.saos.org.pl/judgments/24294) | Wyrok
 - 2016-05-24 | SO | [II 1 Co 1038/14](https://www.saos.org.pl/judgments/237672) | Postanowienie
 - 2016-02-09 | SO | [II Ca 2350/15](https://www.saos.org.pl/judgments/266264) | Postanowienie
+- 2025-02-14 | SO | [I C 417/24](https://www.saos.org.pl/judgments/550588) | Zarządzenie
 - 2025-01-16 | SO | [I C 509/24](https://www.saos.org.pl/judgments/519733) | Zarządzenie
 - 2024-08-23 | SO | [I C 224/24](https://www.saos.org.pl/judgments/496857) | Zarządzenie
 - 2024-04-04 | SO | [III Ca 1657/22](https://www.saos.org.pl/judgments/531999) | Uzasadnienie
@@ -245,8 +247,9 @@ Orzeczenia powołujące: *Ustawa z dnia 16 listopada 2006 r. o opłacie skarbowe
 
 - 2013-06-18 | TK | [SK 1/12](https://www.saos.org.pl/judgments/111648) | Postanowienie ★
 
-## art. 83 (1)
+## art. 83 (2)
 
+- 2024-12-18 | SO | [I C 1400/24](https://www.saos.org.pl/judgments/549875) | Wyrok
 - 2014-07-25 | SO | [XV Ca 541/14](https://www.saos.org.pl/judgments/68505) | Wyrok
 
 ## art. 98 (2)
@@ -268,7 +271,7 @@ Orzeczenia powołujące: *Ustawa z dnia 16 listopada 2006 r. o opłacie skarbowe
 - 2014-07-09 | SO | [I ACa 598/14](https://www.saos.org.pl/judgments/74403) | Wyrok
 - 2014-04-25 | SO | [I ACa 242/14](https://www.saos.org.pl/judgments/76032) | Wyrok
 
-## (ogólnie) (91)
+## (ogólnie) (104)
 
 - 2025-12-11 | SO | [I AGa 148/23](https://www.saos.org.pl/judgments/542925) | Wyrok
 - 2025-09-22 | SO | [I AGa 136/23](https://www.saos.org.pl/judgments/542793) | Wyrok
@@ -306,6 +309,7 @@ Orzeczenia powołujące: *Ustawa z dnia 16 listopada 2006 r. o opłacie skarbowe
 - 2013-05-23 | SO | [I ACa 162/13](https://www.saos.org.pl/judgments/13482) | Wyrok
 - 2019-04-04 | SO | [I ACo 92/18](https://www.saos.org.pl/judgments/454150) | Postanowienie
 - 2025-10-27 | SO | [I Ca 214/25](https://www.saos.org.pl/judgments/547289) | Wyrok
+- 2025-03-17 | SO | [I C 1319/24](https://www.saos.org.pl/judgments/555726) | Wyrok
 - 2023-05-15 | SO | [I C 1433/22](https://www.saos.org.pl/judgments/522590) | Wyrok
 - 2022-11-15 | SO | [I C 619/19](https://www.saos.org.pl/judgments/522274) | Wyrok
 - 2021-12-28 | SO | [XIV C 613/16](https://www.saos.org.pl/judgments/455403) | Wyrok
@@ -339,9 +343,21 @@ Orzeczenia powołujące: *Ustawa z dnia 16 listopada 2006 r. o opłacie skarbowe
 - 2014-01-14 | SO | [XV Ca 1530/13](https://www.saos.org.pl/judgments/47668) | Wyrok
 - 2013-09-25 | SO | [VI Ga 162/13](https://www.saos.org.pl/judgments/30907) | Wyrok
 - 2013-04-25 | SO | [I Cz 199/13](https://www.saos.org.pl/judgments/138473) | Postanowienie
+- 2026-11-09 | SO | [I C 311/26](https://www.saos.org.pl/judgments/556904) | Zarządzenie
+- 2026-09-10 | SO | [III Ca 905/26](https://www.saos.org.pl/judgments/552343) | Uzasadnienie
+- 2026-08-14 | SO | [I C 661/23](https://www.saos.org.pl/judgments/554443) | Uzasadnienie
+- 2026-08-03 | SO | [I C 1378/24](https://www.saos.org.pl/judgments/553218) | Zarządzenie
+- 2026-07-30 | SO | [I C 1460/23](https://www.saos.org.pl/judgments/554518) | Zarządzenie
+- 2026-07-26 | SO | [I C 1596/24](https://www.saos.org.pl/judgments/553222) | Zarządzenie
+- 2026-07-03 | SO | [I C 2557/25](https://www.saos.org.pl/judgments/549207) | Uzasadnienie
+- 2026-06-21 | SO | [I C 977/25](https://www.saos.org.pl/judgments/548834) | Zarządzenie
+- 2026-04-03 | SO | [I Ns 67/22](https://www.saos.org.pl/judgments/549512) | Zarządzenie
 - 2025-09-08 | SO | [I C 55/25](https://www.saos.org.pl/judgments/538042) | Uzasadnienie
+- 2025-05-19 | SO | [I C 1336/24](https://www.saos.org.pl/judgments/549242) | Zarządzenie
+- 2025-03-21 | SO | [I C 602/24](https://www.saos.org.pl/judgments/550457) | Zarządzenie
 - 2024-11-27 | SO | [XII C 1130/24](https://www.saos.org.pl/judgments/519722) | Uzasadnienie
 - 2024-11-06 | SO | [I C 1267/23](https://www.saos.org.pl/judgments/495685) | Zarządzenie
+- 2024-08-12 | SO | [I C 698/23](https://www.saos.org.pl/judgments/548035) | Zarządzenie
 - 2024-07-04 | SO | [II Ca 2503/22](https://www.saos.org.pl/judgments/533590) | Uzasadnienie
 - 2024-03-19 | SO | [I C 1679/23](https://www.saos.org.pl/judgments/496278) | Uzasadnienie
 - 2023-10-04 | SO | [I C 597/21](https://www.saos.org.pl/judgments/498796) | Uzasadnienie

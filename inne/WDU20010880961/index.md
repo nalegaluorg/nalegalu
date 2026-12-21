@@ -232,10 +232,8 @@ source: pdf
 - **25)** w art. 30:
     - **a)** ust. 1 otrzymuje brzmienie: „1. Składka na powszechne ubezpieczenie zdrowotne podlega odliczeniu:
 
-- **1)** od podatku dochodowego od osób fizycznych – na zasadach określonych w ustawie z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz.U. z 2000 r. Nr 14, poz. 176, Nr 22, poz. 270, Nr 60, poz. 703, Nr 70, poz. 816, Nr 104, poz. 1104, Nr 117, poz. 1228 i Nr 122, poz. 1324 oraz z 2001 r. Nr 4, poz. 27, Nr 8, poz. 64, Nr 52, poz. 539, Nr 73, poz. 764 i Nr 74, poz.
-- **784)** ,
-- **2)** od zryczałtowanego podatku dochodowego z tytułu dochodów osiąganych przez osoby fizyczne prowadzące pozarolniczą działalność gospodarczą oraz przez osoby duchowne - na zasadach określonych w ustawie z dnia 20 listopada 1998 r. o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne (Dz.U. Nr 144, poz. 930, z 2000 r. Nr 104, poz. 1104 i Nr 122, poz. 1324 oraz z 2001 r. Nr 74, poz.
-- **784)** .”,
+- **1)** od podatku dochodowego od osób fizycznych – na zasadach określonych w ustawie z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz.U. z 2000 r. Nr 14, poz. 176, Nr 22, poz. 270, Nr 60, poz. 703, Nr 70, poz. 816, Nr 104, poz. 1104, Nr 117, poz. 1228 i Nr 122, poz. 1324 oraz z 2001 r. Nr 4, poz. 27, Nr 8, poz. 64, Nr 52, poz. 539, Nr 73, poz. 764 i Nr 74, poz. 784),
+- **2)** od zryczałtowanego podatku dochodowego z tytułu dochodów osiąganych przez osoby fizyczne prowadzące pozarolniczą działalność gospodarczą oraz przez osoby duchowne - na zasadach określonych w ustawie z dnia 20 listopada 1998 r. o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne (Dz.U. Nr 144, poz. 930, z 2000 r. Nr 104, poz. 1104 i Nr 122, poz. 1324 oraz z 2001 r. Nr 74, poz. 784).”,
     - **b)** w ust. 3 skreśla się wyrazy „i 2”, a wyraz „gmin” zastępuje się wyrazami „jednostek samorządu terytorialnego”;
 
 - **26)** w art. 31 w ust. 2:

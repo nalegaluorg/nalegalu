@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1995-10-13 |
 | Data wydania | 1995-12-12 |
-| Ostatnia zmiana | 2026-05-06 |
+| Ostatnia zmiana | 2026-10-16 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19951420702) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1995/702/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -200,7 +200,7 @@ source: pdf
 
 1. Podmioty, o których mowa w art. 6 ust. 1, 1a i 10, oraz zarządca sukcesyjny mają obowiązek aktualizowania danych objętych zgłoszeniem identyfikacyjnym przez dokonanie zgłoszenia aktualizacyjnego do naczelnika urzędu skarbowego, niepóźniej niż w terminie 7 dni od dnia, w którym nastąpiła zmiana danych. W okresie od dnia śmierci przedsiębiorcy do dnia ustanowienia zarządu sukcesyjnego albo wygaśnięcia uprawnienia do powołania zarządcy sukcesyjnego, a także w okresie od dnia, w którym zarządca sukcesyjny przestał pełnić tę funkcję, do dnia powołania kolejnego zarządcy sukcesyjnego albo wygaśnięcia zarządu sukcesyjnego obowiązek aktualizowania danych za przedsiębiorstwo w spadku wykonują osoby, o których mowa w art. 14 ustawy z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw (Dz. U. z 2021 r. poz. 170), dokonujące czynności, o których mowa w art. 13 tej ustawy. Podmioty wpisane do Krajowego Rejestru Sądowego dokonują zgłoszenia aktualizacyjnego wyłącznie w zakresie danych uzupełniających wskazanych w art. 5 ust. 2b pkt 2.
 
-1a. (uchylony) 1b. (uchylony) 1c. (uchylony) 1d. W przypadku zmiany adresu miejsca zamieszkania przez podatnika będącego osobą fizyczną mającą identyfikator podatkowy, o którym mowa w art. 3 ust. 1, nieprowadzącą działalności gospodarczej lub niebędącą zarejestrowanym podatnikiem podatku od towarów i usług albo wykonującą działalność, o której mowa w art. 5 ust. 1 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców, za dokonanie aktualizacji uznaje się podanie przez tego podatnika aktualnego adresu miejsca zamieszkania w składanej deklaracji lub innym dokumencie związanym z obowiązkiem podatkowym. Podatnicy mogą również dokonać aktualizacji adresu miejsca zamieszkania według wzoru określonego na podstawie art. 5 ust. 5.
+1a. (uchylony) 1b. (uchylony) 1c. (uchylony) 1d. W przypadku zmiany adresu miejsca zamieszkania przez podatnika będącego osobą fizyczną mającą identyfikator podatkowy, o którym mowa w art. 3 ust. 1, nieprowadzącą działalności gospodarczej lub niebędącą zarejestrowanym podatnikiem podatku od towarów i usług albo wykonującą działalność, o której mowa w art. 5 ust. 1 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców, za dokonanie aktualizacji uznaje się podanie przez tego podatnika aktualnego adresu miejsca zamieszkania w składanej deklaracji [lub innym dokumencie związanym z obowiązkiem podatkowym]. Podatnicy mogą również dokonać aktualizacji adresu miejsca zamieszkania według wzoru określonego na podstawie art. 5 ust. 5.
 
 2. (uchylony)
 
@@ -259,9 +259,10 @@ source: pdf
 - **3)** przedstawicieli Najwyższej Izby Kontroli;
 - **4)** banków i spółdzielczych kas oszczędnościowo-kredytowych;
 - **5)** stron czynności cywilnoprawnych;
-- **6)** płatników oraz inkasentów podatków i niepodatkowych należności budżetowych.
+- **6)** płatników oraz inkasentów podatków i niepodatkowych należności budżetowych;
+- **7)** instytucji finansowych OKI w rozumieniu art. 2 ust. 1 pkt 8 ustawy z dnia 3 lipca 2026 r. o osobistych kontach inwestycyjnych (Dz. U. poz. 1098) i koordynatora OKI w rozumieniu art. 2 ust. 1 pkt 10 tej ustawy.
 
-3. Płatnicy i inkasenci, o których mowa w ust. 2 pkt 6, są obowiązani żądać od podatników podania identyfikatora podatkowego i podawać go organom podatkowym na dokumentach związanych z wykonywaniem zobowiązań podatkowych oraz niepodatkowych należności budżetowych, do których poboru są obowiązane organy podatkowe lub celne.
+3. Płatnicy i inkasenci, o których mowa w ust. 2 pkt 6, są obowiązani żądać od podatników podania identyfikatora podatkowego i podawać go organom podatkowym na dokumentach związanych z wykonywaniem zobowiązań podatkowych oraz niepodatkowych należności budżetowych, do których poboru są obowiązane organy podatkowe lub celne. <3a. Na potrzeby przesyłania informacji, o których mowa w art. 27 ust. 1 ustawy z dnia 3 lipca 2026 r. o osobistych kontach inwestycyjnych, instytucje finansowe OKI w rozumieniu art. 2 ust. 1 pkt 8 tej ustawy są obowiązane żądać od podatników podania identyfikatora podatkowego i podawać go organom podatkowym w tej informacji, przy czym w przypadku umowy parasolowej w rozumieniu art. 2 ust. 1 pkt 24 tej ustawy z żądaniem tym występuje koordynator OKI w rozumieniu art. 2 ust. 1 pkt 10 tej ustawy.>
 
 4. Osoby fizyczne, osoby prawne, jednostki organizacyjne niemające osobowości prawnej oraz inne podmioty będące podatnikami na podstawie przepisów prawa polskiego oraz ratyfikowanych umów międzynarodowych, których Rzeczpospolita Polska jest stroną, w tym także mające miejsce zamieszkania, siedzibę lub zarząd za granicą, w przypadku uzyskania numeru służącego identyfikacji dla celów podatkowych lub ubezpieczeń społecznych w innym państwie, są obowiązane podawać ten numer na żądanie:
 
@@ -333,7 +334,7 @@ source: pdf
 
 3b. CRP KEP przekazuje automatycznie za pośrednictwem systemu teleinformatycznego dane objęte treścią wpisu w Krajowym Rejestrze Sądowym oraz dane uzupełniające podmiotu, o których mowa w art. 43 ust. 5b pkt 2 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych, do Centralnego Rejestru Płatników Składek bezpośrednio po ich zamieszczeniu w CRP KEP. Przepis stosuje się odpowiednio do zmiany danych.
 
-4. Minister właściwy do spraw informatyzacji po zarejestrowaniu osoby fizycznej w rejestrze PESEL jest obowiązany przekazywać niezwłocznie z tego rejestru do CRP KEP następujące dane: nazwisko, imię, numer PESEL, informacje o dacie zgonu i dacie znalezienia zwłok, numery PESEL rodziców, jeżeli zostały im nadane, a w przypadku braku numerów PESEL – imiona i nazwiska rodowe rodziców.
+4. Minister właściwy do spraw informatyzacji po zarejestrowaniu osoby fizycznej w rejestrze PESEL jest obowiązany przekazywać niezwłocznie z tego rejestru do CRP KEP następujące dane: nazwisko, imię, numer PESEL, informacje o dacie zgonu i dacie znalezienia zwłok, <rodzaj, serię i numer dokumentu tożsamości,> numery PESEL rodziców, jeżeli zostały im nadane, a w przypadku braku numerów PESEL – imiona i nazwiska rodowe rodziców.
 
 5. Minister właściwy do spraw informatyzacji po otrzymaniu od Szefa Krajowej Administracji Skarbowej informacji o zaewidencjonowaniu osoby fizycznej objętej rejestrem PESEL w CRP KEP niezwłocznie przekazuje posiadane dane z rejestru PESEL w zakresie określonym w art. 5 ust. 2, dane, o których mowa w art. 8 pkt 12 i 13 ustawy z dnia 24 września 2010 r. o ewidencji ludności (Dz. U. z 2025 r. poz. 274, z późn. zm. ), oraz adres zameldowania na pobyt stały lub czasowy.
 
@@ -438,9 +439,9 @@ source: pdf
 
 1. (pominięty)
 
-2. Minister Finansów może, w drodze rozporządzenia, zwolnić na czas określony niektóre grupy podatników z obowiązku identyfikacyjnego.
+2. [Minister Finansów ] <Minister właściwy do spraw finansów publicznych> może, w drodze rozporządzenia, zwolnić na czas określony niektóre grupy podatników z obowiązku identyfikacyjnego.
 
-3. Minister Finansów może, w drodze rozporządzenia, ze względu na ochronę informacji niejawnych, uregulować odrębnie tryb nadawania numerów identyfikacji podatkowej oraz warunki posługiwania się tymi numerami.
+3. [Minister Finansów ] <Minister właściwy do spraw finansów publicznych> może, w drodze rozporządzenia, ze względu na ochronę informacji niejawnych, uregulować odrębnie tryb nadawania numerów identyfikacji podatkowej oraz warunki posługiwania się tymi numerami.
 
 **Art. 23.** Ustawa wchodzi w życie z dniem 1 stycznia 1996 r.
 

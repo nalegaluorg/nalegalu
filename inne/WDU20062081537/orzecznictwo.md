@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 18 października 2006 r. o likwidacji niepodjętych depozytów*
 
 Łącznie: **19** orzeczeń
-(pominięto 48 orzeczeń sądów rejonowych)
+(pominięto 49 orzeczeń sądów rejonowych)
 
 ## art. 1 (1)
 

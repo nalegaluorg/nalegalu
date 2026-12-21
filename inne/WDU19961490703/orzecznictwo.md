@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 6 grudnia 1996 r. o zastawie rejestrowym i rejestrze zastawów.*
 
-Łącznie: **107** orzeczeń
-(pominięto 42 orzeczeń sądów rejonowych)
+Łącznie: **108** orzeczeń
+(pominięto 43 orzeczeń sądów rejonowych)
 
 ## art. 1 (7)
 
@@ -172,13 +172,14 @@ Orzeczenia powołujące: *Ustawa z dnia 6 grudnia 1996 r. o zastawie rejestrowym
 - 2026-01-27 | SO | [IV K 204/21](https://www.saos.org.pl/judgments/542697) | Uzasadnienie
 - 2016-06-22 | SO | [X GC 105/13](https://www.saos.org.pl/judgments/240582) | Zarządzenie
 
-## art. 23 (9)
+## art. 23 (10)
 
 - 2009-10-09 | SN | [IV CSK 216/09](https://www.saos.org.pl/judgments/91010) | Postanowienie
 - 2022-05-25 | SO | [VII AGa 703/20](https://www.saos.org.pl/judgments/482198) | Wyrok
 - 2017-12-19 | SO | [I ACa 629/17](https://www.saos.org.pl/judgments/339198) | Wyrok
 - 2016-11-24 | SO | [I ACa 1836/15](https://www.saos.org.pl/judgments/273481) | Wyrok
 - 2016-11-03 | SO | [I ACa 288/15](https://www.saos.org.pl/judgments/260668) | Wyrok
+- 2016-10-24 | SO | [I ACa 420/16](https://www.saos.org.pl/judgments/547869) | Wyrok
 - 2015-08-26 | SO | [I ACa 1998/14](https://www.saos.org.pl/judgments/217188) | Wyrok
 - 2015-07-17 | SO | [I ACa 279/15](https://www.saos.org.pl/judgments/178436) | Wyrok
 - 2014-04-10 | SO | [I ACa 906/13](https://www.saos.org.pl/judgments/44745) | Wyrok

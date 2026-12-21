@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 26 października 2000 r. o giełdach towarowych.*
 
 Łącznie: **13** orzeczeń
-(pominięto 22 orzeczeń sądów rejonowych)
+(pominięto 23 orzeczeń sądów rejonowych)
 
 ## art. 2 (5)
 

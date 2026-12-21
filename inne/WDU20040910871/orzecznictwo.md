@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 2 kwietnia 2004 r. o niektórych zabezpieczeniach finansowych*
 
 Łącznie: **6** orzeczeń
-(pominięto 4 orzeczeń sądów rejonowych)
+(pominięto 5 orzeczeń sądów rejonowych)
 
 ## art. 5 (3)
 

@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 5 listopada 2009 r. o zmianie ustawy - Kodeks karny, ustawy - Kodeks postępowania karnego, ustawy - Kodeks karny wykonawczy, ustawy - Kodeks karny skarbowy oraz niektórych innych ustaw*
 
 Łącznie: **70** orzeczeń
-(pominięto 64 orzeczeń sądów rejonowych)
+(pominięto 65 orzeczeń sądów rejonowych)
 
 ## art. 1 (10)
 

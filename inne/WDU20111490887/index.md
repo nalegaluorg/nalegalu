@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2011-06-09 |
 | Data wydania | 2011-07-21 |
-| Ostatnia zmiana | 2026-06-30 |
+| Ostatnia zmiana | 2026-11-27 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20111490887) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2011/887/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne
@@ -77,13 +77,13 @@ source: pdf
     - **a)** mających miejsce zamieszkania na terytorium Rzeczypospolitej Polskiej,
     - **b)** niemających miejsca zamieszkania na terytorium Rzeczypospolitej Polskiej, ale przebywających na terytorium Rzeczypospolitej Polskiej;
 
-- **2)** mających miejsce zamieszkania na terytorium Rzeczypospolitej Polskiej obywateli państw członkowskich Unii Europejskiej, państw członkowskich Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stron umowy o Europejskim Obszarze Gospodarczym lub Konfederacji Szwajcarskiej oraz członków ich rodzin w rozumieniu art. 2 pkt 4 ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin (Dz. U. z 2024 r. poz. 633 i 1688), posiadających prawo pobytu lub prawo stałego pobytu na terytorium Rzeczypospolitej Polskiej;
+- **2)** mających miejsce zamieszkania na terytorium Rzeczypospolitej Polskiej obywateli państw członkowskich Unii Europejskiej, państw członkowskich Europejskiego Porozumienia o Wolnym Handlu (EFTA) – stron umowy o Europejskim Obszarze Gospodarczym lub Konfederacji Szwajcarskiej oraz członków ich rodzin w rozumieniu art. 2 pkt 4 ustawy z dnia 14 lipca 2006 r. o wjeździe na terytorium Rzeczypospolitej Polskiej, pobycie oraz wyjeździe z tego terytorium obywateli państw członkowskich Unii Europejskiej i członków ich rodzin (Dz. U. z 2025 r. poz. 1164 i 1794), posiadających prawo pobytu lub prawo stałego pobytu na terytorium Rzeczypospolitej Polskiej;
 - **2a)** osób umieszczonych w pieczy zastępczej na podstawie orzeczenia sądu lub innego organu państwa obcego za zgodą sądu polskiego;
 - **3)** cudzoziemców mających miejsce zamieszkania w Rzeczypospolitej Polskiej na podstawie:
     - **a)** zezwolenia na pobyt rezydenta długoterminowego Unii Europejskiej,
     - **b)** uzyskania w Rzeczypospolitej Polskiej statusu uchodźcy lub ochrony uzupełniającej;
 
-- **4)** cudzoziemców mających miejsce zamieszkania i przebywających na terytorium Rzeczypospolitej Polskiej na podstawie: o cudzoziemcach (Dz. U. z 2024 r. poz. 769, 1222 i 1688);
+- **4)** cudzoziemców mających miejsce zamieszkania i przebywających na terytorium Rzeczypospolitej Polskiej na podstawie: o cudzoziemcach (Dz. U. z 2025 r. poz. 1079 i 1794 oraz z 2026 r. poz. 203);
     - **a)** zezwolenia na pobyt stały,
     - **b)** zezwolenia na pobyt czasowy udzielonego w związku z okolicznością, o której mowa w art. 186 ust. 1 pkt 3 ustawy z dnia 12 grudnia 2013 r.
 
@@ -153,7 +153,7 @@ source: pdf
 - **2)** placówek wsparcia dziennego;
 - **3)** rodzin wspierających.
 
-**Art. 9a.** Jeżeli obowiązujące przepisy uzależniają prawo do świadczeń i dodatków od dochodu dziecka, do dochodu dziecka nie wlicza się renty, o której mowa w art. 446 § 2 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2024 r. poz. 1061 i 1237), oraz miesięcznego świadczenia na zapewnienie środków utrzymania, o którym mowa w art. 753 § 1 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2024 r. poz. 1568).
+**Art. 9a.** Jeżeli obowiązujące przepisy uzależniają prawo do świadczeń i dodatków od dochodu dziecka, do dochodu dziecka nie wlicza się renty, o której mowa w art. 446 § 2 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795), oraz miesięcznego świadczenia na zapewnienie środków utrzymania, o którym mowa w art. 753 § 1 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2026 r. poz. 468, 473 i 830).
 
 #### Rozdział 2 Praca z rodziną
 
@@ -175,7 +175,7 @@ source: pdf
 
 **Art. 11.**
 
-1. W przypadku gdy ośrodek pomocy społecznej albo centrum usług społecznych poweźmie informację o rodzinie przeżywającej trudności w wypełnianiu funkcji opiekuńczo-wychowawczych, pracownik socjalny ośrodka pomocy społecznej albo centrum usług społecznych przeprowadza w tej rodzinie wywiad środowiskowy, na zasadach określonych w ustawie z dnia 12 marca 2004 r. o pomocy społecznej (Dz. U. z 2024 r. poz. 1283 i 1572).
+1. W przypadku gdy ośrodek pomocy społecznej albo centrum usług społecznych poweźmie informację o rodzinie przeżywającej trudności w wypełnianiu funkcji opiekuńczo-wychowawczych, pracownik socjalny ośrodka pomocy społecznej albo centrum usług społecznych przeprowadza w tej rodzinie wywiad środowiskowy, na zasadach określonych w ustawie z dnia 12 marca 2004 r. o pomocy społecznej (Dz. U. z 2026 r. poz. 639).
 
 1a. W przypadku gdy rodzicem wychowującym dziecko jest małoletni opuszczający młodzieżowy ośrodek wychowawczy, młodzieżowy ośrodek socjoterapii, okręgowy ośrodek wychowawczy, schronisko dla nieletnich lub zakład poprawczy, pracownik socjalny ośrodka pomocy społecznej albo centrum usług społecznych przeprowadza u tego rodzica wywiad, o którym mowa w ust. 1, a następnie kierownik ośrodka pomocy społecznej albo dyrektor centrum usług społecznych przydziela temu rodzicowi asystenta rodziny.
 
@@ -240,16 +240,16 @@ source: pdf
 - **9)** udzielanie pomocy w poszukiwaniu, podejmowaniu i utrzymywaniu pracy zarobkowej;
 - **10)** motywowanie do udziału w zajęciach grupowych dla rodziców, mających na celu kształtowanie prawidłowych wzorców rodzicielskich i umiejętności psychospołecznych;
 - **11)** udzielanie wsparcia dzieciom, w szczególności poprzez udział w zajęciach psychoedukacyjnych;
-- **11a)** udzielanie wsparcia dziecku przez towarzyszenie mu podczas posiedzenia albo rozprawy z jego udziałem, o których mowa w art. 76a § 1 ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2024 r. poz. 37, 1222 i 1248);
+- **11a)** udzielanie wsparcia dziecku przez towarzyszenie mu podczas posiedzenia albo rozprawy z jego udziałem, o których mowa w art. 76a § 1 ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2026 r. poz. 490, 421, 638, 760, 882 i 901);
 - **12)** podejmowanie działań interwencyjnych i zaradczych w sytuacji zagrożenia bezpieczeństwa dzieci i rodzin;
 - **13)** prowadzenie indywidualnych konsultacji wychowawczych dla rodziców i dzieci;
-- **13a)** realizacja zadań określonych w ustawie z dnia 4 listopada 2016 r. o wsparciu kobiet w ciąży i rodzin „Za życiem” (Dz. U. z 2023 r. poz. 1923 oraz z 2024 r. poz. 1572);
+- **13a)** realizacja zadań określonych w ustawie z dnia 4 listopada 2016 r. o wsparciu kobiet w ciąży i rodzin „Za życiem” (Dz. U. z 2024 r. poz. 1829);
 - **14)** prowadzenie dokumentacji dotyczącej pracy z rodziną;
-- **15)** dokonywanie okresowej oceny sytuacji rodziny, nie rzadziej niż co pół roku, i przekazywanie tej oceny podmiotowi, o którym mowa w art. 17 ust. 1;
+- **15)** dokonywanie okresowej oceny sytuacji rodziny, nierzadziej niż co pół roku, i przekazywanie tej oceny podmiotowi, o którym mowa w art. 17 ust. 1;
 - **16)** monitorowanie funkcjonowania rodziny po zakończeniu pracy z rodziną;
 - **17)** sporządzanie, na wniosek sądu, opinii o rodzinie i jej członkach;
 - **18)** współpraca z jednostkami administracji rządowej i samorządowej, właściwymi organizacjami pozarządowymi oraz innymi podmiotami i osobami specjalizującymi się w działaniach na rzecz dziecka i rodziny;
-- **19)** współpraca z zespołem interdyscyplinarnym lub grupą diagnostyczno-pomocową, o których mowa w art. 9a ustawy z dnia 29 lipca 2005 r. o przeciwdziałaniu przemocy domowej (Dz. U. z 2024 r. poz. 1673), lub innymi podmiotami, których pomoc przy wykonywaniu zadań uzna za niezbędną.
+- **19)** współpraca z zespołem interdyscyplinarnym lub grupą diagnostyczno-pomocową, o których mowa w art. 9a ustawy z dnia 29 lipca 2005 r. o przeciwdziałaniu przemocy domowej (Dz. U. z 2024 r. poz. 1673 oraz z 2026 r. poz. 160), lub innymi podmiotami, których pomoc przy wykonywaniu zadań uzna za niezbędną.
 
 2. Podmioty, o których mowa w ust. 1 pkt 18 i 19, udzielają asystentowi rodziny odpowiedniej pomocy w wykonywaniu czynności zawodowych.
 
@@ -306,7 +306,7 @@ source: pdf
 
 **Art. 18a.**
 
-1. Gmina lub powiat mogą zlecić realizację obsługi ekonomiczno-administracyjnej i organizacyjnej prowadzonych przez siebie placówek wsparcia dziennego na podstawie ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2024 r. poz. 1491 i 1761) organizacjom pozarządowym lub podmiotom wymienionym w art. 3 ust. 3 tej ustawy.
+1. Gmina lub powiat mogą zlecić realizację obsługi ekonomiczno-administracyjnej i organizacyjnej prowadzonych przez siebie placówek wsparcia dziennego na podstawie ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2025 r. poz. 1338) organizacjom pozarządowym lub podmiotom wymienionym w art. 3 ust. 3 tej ustawy.
 
 2. (uchylony)
 
@@ -450,7 +450,7 @@ source: pdf
 
 1. (uchylony)
 
-2. Pod opieką jednego wychowawcy w placówce wsparcia dziennego, w tym samym czasie, może przebywać nie więcej niż 15 dzieci.
+2. Pod opieką jednego wychowawcy w placówce wsparcia dziennego, w tym samym czasie, może przebywać niewięcej niż 15 dzieci.
 
 3. Przy zapewnianiu opieki nad dziećmi przebywającymi w placówce wsparcia dziennego oraz wykonywaniu innych czynności związanych z realizacją zadań tej placówki można korzystać z pomocy wolontariuszy. Przepis art. 27 ust. 1 stosuje się odpowiednio.
 
@@ -553,9 +553,9 @@ source: pdf
 
 **Art. 37.**
 
-1. Objęcie dziecka jedną z form pieczy zastępczej następuje na okres nie dłuższy niż do osiągnięcia pełnoletności.
+1. Objęcie dziecka jedną z form pieczy zastępczej następuje na okres niedłuższy niż do osiągnięcia pełnoletności.
 
-2. Osoba, która osiągnęła pełnoletność przebywając w pieczy zastępczej, może przebywać w dotychczasowej rodzinie zastępczej, rodzinnym domu dziecka, placówce opiekuńczo-wychowawczej albo regionalnej placówce opiekuńczo-terapeutycznej za zgodą odpowiednio rodziny zastępczej, prowadzącego rodzinny dom dziecka, dyrektora placówki opiekuńczo-wychowawczej albo dyrektora regionalnej placówki opiekuńczo-terapeutycznej, nie dłużej jednak niż do ukończenia
+2. Osoba, która osiągnęła pełnoletność przebywając w pieczy zastępczej, może przebywać w dotychczasowej rodzinie zastępczej, rodzinnym domu dziecka, placówce opiekuńczo-wychowawczej albo regionalnej placówce opiekuńczo-terapeutycznej za zgodą odpowiednio rodziny zastępczej, prowadzącego rodzinny dom dziecka, dyrektora placówki opiekuńczo-wychowawczej albo dyrektora regionalnej placówki opiekuńczo-terapeutycznej, niedłużej jednak niż do ukończenia
 
 25. roku życia, jeżeli:
 
@@ -575,7 +575,7 @@ source: pdf
 
 7. Starosta oraz marszałek województwa, wydając zgodę, o której mowa w ust. 3–6, uwzględniają w szczególności liczbę wolnych miejsc w pieczy zastępczej oraz brak negatywnego wpływu pobytu osoby, która osiągnęła pełnoletność przebywając w pieczy zastępczej, oraz osoby, o której mowa w ust. 5 lub 6, na dzieci umieszczone w danej formie pieczy zastępczej lub na osoby przebywające w danej formie pieczy zastępczej.
 
-8. Informacja w przedmiocie zgody rodziny zastępczej, prowadzącego rodzinny dom dziecka, dyrektora placówki opiekuńczo-wychowawczej albo dyrektora regionalnej placówki opiekuńczo-terapeutycznej, o której mowa odpowiednio w ust. 2–6, oraz informacja w przedmiocie zgody starosty albo marszałka województwa, o której mowa odpowiednio w ust. 3–6, jest wydawana pisemnie w postaci papierowej lub elektronicznej. W przypadku braku zgody dyrektora placówki opiekuńczowychowawczej albo dyrektora regionalnej placówki opiekuńczo-terapeutycznej oraz braku zgody starosty albo marszałka województwa, o której mowa odpowiednio w ust. 3–6, informacja zawiera pouczenie strony o przysługującym prawie wniesienia do sądu administracyjnego skargi na zasadach i w trybie określonych dla aktów lub czynności, o których mowa w art. 3 § 2 pkt 4 ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2024 r. poz. 935 i 1685).
+8. Informacja w przedmiocie zgody rodziny zastępczej, prowadzącego rodzinny dom dziecka, dyrektora placówki opiekuńczo-wychowawczej albo dyrektora regionalnej placówki opiekuńczo-terapeutycznej, o której mowa odpowiednio w ust. 2–6, oraz informacja w przedmiocie zgody starosty albo marszałka województwa, o której mowa odpowiednio w ust. 3–6, jest wydawana pisemnie w postaci papierowej lub elektronicznej. W przypadku braku zgody dyrektora placówki opiekuńczowychowawczej albo dyrektora regionalnej placówki opiekuńczo-terapeutycznej oraz braku zgody starosty albo marszałka województwa, o której mowa odpowiednio w ust. 3–6, informacja zawiera pouczenie strony o przysługującym prawie wniesienia do sądu administracyjnego skargi na zasadach i w trybie określonych dla aktów lub czynności, o których mowa w art. 3 § 2 pkt 4 ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2026 r. poz. 143 i 846).
 
 **Art. 38.**
 
@@ -761,7 +761,7 @@ source: pdf
 - **17)** informacje o formie rodziny zastępczej, ze wskazaniem, w przypadku rodziny zastępczej zawodowej, czy jest to rodzina zastępcza zawodowa:
     - **a)** specjalistyczna,
     - **b)** specjalistyczna sprawująca pieczę zastępczą nad małoletnią matką z dzieckiem,
-    - **c)** specjalistyczna sprawująca pieczę zastępczą nad dzieckiem umieszczonym na podstawie ustawy z dnia 9 czerwca 2022 r. o wspieraniu i resocjalizacji nieletnich (Dz. U. z 2024 r. poz. 978 i 1228),
+    - **c)** specjalistyczna sprawująca pieczę zastępczą nad dzieckiem umieszczonym na podstawie ustawy z dnia 9 czerwca 2022 r. o wspieraniu i resocjalizacji nieletnich (Dz. U. z 2026 r. poz. 163),
     - **d)** specjalistyczna sprawująca pieczę zastępczą nad dzieckiem legitymującym się orzeczeniem o niepełnosprawności albo orzeczeniem o umiarkowanym lub znacznym stopniu niepełnosprawności,
     - **e)** pełniąca funkcję pogotowia rodzinnego;
 
@@ -880,14 +880,14 @@ source: pdf
 - **9)** ośrodkowi adopcyjnemu, do którego została zgłoszona informacja uzasadniająca zakwalifikowanie dziecka do przysposobienia – dane, o których mowa w art. 38d ust. 3, w celu prowadzenia procedur przysposobienia;
 - **10)** sądowi – dane, o których mowa w art. 38d ust. 3, w celu zapewnienia dziecku pieczy zastępczej, uregulowania sytuacji prawnej dziecka umieszczonego w pieczy zastępczej i oceny zasadności dalszego pobytu dziecka w pieczy zastępczej oraz w celu udzielenia albo nieudzielenia zgody na umieszczenie dziecka w pieczy zastępczej na podstawie orzeczenia sądu lub innego organu państwa obcego;
 - **11)** ministrowi właściwemu do spraw rodziny – dane, o których mowa w art. 38d ust. 3, w celu monitorowania realizacji niniejszej ustawy;
-- **12)** organowi właściwemu, o którym mowa w art. 3 pkt 11 ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych (Dz. U. z 2024 r. poz. 323, 858 i 1615), i wojewodzie – dane, o których mowa w art. 38d ust. 3 pkt 1 w zakresie danych dotyczących dziecka, pkt 4 w zakresie daty urodzenia dziecka, pkt 5, pkt 6 w zakresie danych dotyczących dziecka, pkt 7 lit. b i e, pkt 8 lit. a w zakresie danych dotyczących dziecka, pkt 9 w zakresie dat pobytu dziecka w pieczy zastępczej, w celu weryfikacji danych dotyczących osób ubiegających się o świadczenia rodzinne, osób pobierających świadczenia rodzinne oraz członków ich rodzin;
+- **12)** organowi właściwemu, o którym mowa w art. 3 pkt 11 ustawy z dnia 28 listopada 2003 r. o świadczeniach rodzinnych (Dz. U. z 2025 r. poz. 1208 oraz z 2026 r. poz. 203), i wojewodzie – dane, o których mowa w art. 38d ust. 3 pkt 1 w zakresie danych dotyczących dziecka, pkt 4 w zakresie daty urodzenia dziecka, pkt 5, pkt 6 w zakresie danych dotyczących dziecka, pkt 7 lit. b i e, pkt 8 lit. a w zakresie danych dotyczących dziecka, pkt 9 w zakresie dat pobytu dziecka w pieczy zastępczej, w celu weryfikacji danych dotyczących osób ubiegających się o świadczenia rodzinne, osób pobierających świadczenia rodzinne oraz członków ich rodzin;
 - **13)** jednostkom organizacyjnym pomocy społecznej prowadzonym przez jednostki samorządu terytorialnego – dane, o których mowa w art. 38d ust. 3 pkt 1, 3–5, 8, 10–12, w celu weryfikacji danych dotyczących osób ubiegających się o świadczenia z pomocy społecznej, osób pobierających świadczenia z pomocy społecznej oraz członków ich rodzin, a także osób obowiązanych do ponoszenia odpłatności za świadczenia z pomocy społecznej;
-- **14)** organowi właściwemu wierzyciela, o którym mowa w art. 2 pkt 10 ustawy z dnia 7 września 2007 r. o pomocy osobom uprawnionym do alimentów (Dz. U. z 2023 r. poz. 1993 oraz z 2024 r. poz. 1615) – dane, o których mowa w art. 38d ust. 3 pkt 1 w zakresie danych dotyczących dziecka, pkt 4 w zakresie daty urodzenia dziecka, pkt 5, pkt 6 w zakresie danych dotyczących dziecka, pkt 7 lit. b i e, pkt 9 w zakresie dat pobytu dziecka w pieczy zastępczej, w celu weryfikacji danych dotyczących osób ubiegających się o świadczenia z funduszu alimentacyjnego, osób pobierających świadczenia z funduszu alimentacyjnego oraz członków ich rodzin;
+- **14)** organowi właściwemu wierzyciela, o którym mowa w art. 2 pkt 10 ustawy z dnia 7 września 2007 r. o pomocy osobom uprawnionym do alimentów (Dz. U. z 2026 r. poz. 79) – dane, o których mowa w art. 38d ust. 3 pkt 1 w zakresie danych dotyczących dziecka, pkt 4 w zakresie daty urodzenia dziecka, pkt 5, pkt 6 w zakresie danych dotyczących dziecka, pkt 7 lit. b i e, pkt 9 w zakresie dat pobytu dziecka w pieczy zastępczej, w celu weryfikacji danych dotyczących osób ubiegających się o świadczenia z funduszu alimentacyjnego, osób pobierających świadczenia z funduszu alimentacyjnego oraz członków ich rodzin;
 - **15)** Zakładowi Ubezpieczeń Społecznych i wojewodzie – dane, o których mowa w art. 38d ust. 3 pkt 1 w zakresie danych dotyczących dziecka, pkt 4 w zakresie daty urodzenia dziecka, pkt 5, pkt 6 w zakresie danych dotyczących dziecka, pkt 7 lit. b i e, pkt 8 lit. a i b – w zakresie danych dotyczących dziecka, pkt 9 w zakresie dat pobytu dziecka w pieczy zastępczej, w celu weryfikacji danych dotyczących osób ubiegających się o świadczenie wychowawcze, osób pobierających świadczenie wychowawcze oraz członków ich rodzin;
 - **16)** organowi realizującemu świadczenie dobry start – dane, o których mowa w art. 38d ust. 3 pkt 1, 3, pkt 4 w zakresie daty urodzenia, pkt 5, pkt 6, pkt 7 lit. b i e, pkt 8 lit. a i b – w zakresie danych dotyczących dziecka, pkt 9 w zakresie dat pobytu w pieczy zastępczej, w celu weryfikacji danych dotyczących osób ubiegających się o świadczenie dobry start, osób pobierających świadczenie dobry start oraz członków ich rodzin;
 - **17)** (uchylony)
 - **18)** (uchylony)
-- **19)** Zakładowi Ubezpieczeń Społecznych i wojewodzie – dane, o których mowa w art. 38d ust. 3 pkt 1 – w zakresie danych dotyczących dziecka, pkt 4 – w zakresie daty urodzenia dziecka, pkt 5, pkt 6 – w zakresie danych dotyczących dziecka, pkt 7 lit. b i e, pkt 8 lit. a i b – w zakresie danych dotyczących dziecka, pkt 9 – w zakresie dat pobytu dziecka w pieczy zastępczej, w celu weryfikacji danych dotyczących osób ubiegających się o świadczenie „aktywni rodzice w pracy”, o którym mowa w ustawie z dnia 15 maja 2024 r. o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka – „Aktywny rodzic” (Dz. U. poz. 858), osób pobierających to świadczenie oraz członków ich rodzin;
+- **19)** Zakładowi Ubezpieczeń Społecznych i wojewodzie – dane, o których mowa w art. 38d ust. 3 pkt 1 – w zakresie danych dotyczących dziecka, pkt 4 – w zakresie daty urodzenia dziecka, pkt 5, pkt 6 – w zakresie danych dotyczących dziecka, pkt 7 lit. b i e, pkt 8 lit. a i b – w zakresie danych dotyczących dziecka, pkt 9 – w zakresie dat pobytu dziecka w pieczy zastępczej, w celu weryfikacji danych dotyczących osób ubiegających się o świadczenie „aktywni rodzice w pracy”, o którym mowa w ustawie z dnia 15 maja 2024 r. o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka – „Aktywny rodzic” (Dz. U. z 2026 r. poz. 532), osób pobierających to świadczenie oraz członków ich rodzin;
 - **20)** Zakładowi Ubezpieczeń Społecznych – dane, o których mowa w art. 38d ust. 3 pkt 1 – w zakresie danych dotyczących dziecka, pkt 4 – w zakresie daty urodzenia dziecka, pkt 5, pkt 6 – w zakresie danych dotyczących dziecka, pkt 7 lit. b i e, pkt 8 lit. a i b – w zakresie danych dotyczących dziecka, pkt 9 – w zakresie dat pobytu dziecka w pieczy zastępczej, w celu weryfikacji danych dotyczących osób ubiegających się o świadczenie „aktywnie w żłobku”, o którym mowa w ustawie z dnia 15 maja 2024 r. o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka – „Aktywny rodzic”, osób pobierających to świadczenie oraz członków ich rodzin;
 - **21)** Zakładowi Ubezpieczeń Społecznych i wojewodzie – dane, o których mowa w art. 38d ust. 3 pkt 1 – w zakresie danych dotyczących dziecka, pkt 4 – w zakresie daty urodzenia dziecka, pkt 5, pkt 6 – w zakresie danych dotyczących dziecka, pkt 7 lit. b i e, pkt 9 – w zakresie dat pobytu dziecka w pieczy zastępczej, w celu weryfikacji danych dotyczących osób ubiegających się o świadczenie „aktywnie w domu”, o którym mowa w ustawie z dnia 15 maja 2024 r. o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka – „Aktywny rodzic”, osób pobierających to świadczenie oraz członków ich rodzin.
 
@@ -988,15 +988,11 @@ source: pdf
 
 10. Podmiot, o którym mowa w art. 38d ust. 10 pkt 3, dokonuje w rejestrze, o którym mowa w art. 38d ust. 1, pseudonimizacji danych, o których mowa w art. 38d ust. 5, niezwłocznie po utracie ważności zaświadczenia kwalifikacyjnego wydanego kandydatowi do pełnienia funkcji rodziny zastępczej zawodowej, rodziny zastępczej niezawodowej lub prowadzenia rodzinnego domu dziecka lub wykreśleniu, na podstawie art. 45 ust. 3, kandydata do pełnienia funkcji rodziny zastępczej zawodowej, rodziny zastępczej niezawodowej lub prowadzenia rodzinnego domu dziecka z rejestru, o którym mowa w art. 38d ust. 1 pkt 3. Podmiot ten przechowuje dane, o których mowa w art. 38d ust. 5, do dnia upływu roku od dnia poddania ich pseudonimizacji. Dane, o których mowa w art. 38d ust. 5, usuwa się niezwłocznie po upływie okresów przechowywania.
 
-11. Podmioty wymienione w art. 38e ust. 4 pkt 2–10 przechowują dane, o których mowa w art. 38d ust. 6, do dnia poddania ich pseudonimizacji, z zastrzeżeniem ust.
-
-20. Dane, o których mowa w art. 38d ust. 6, usuwa się niezwłocznie po upływie okresów przechowywania.
+11. Podmioty wymienione w art. 38e ust. 4 pkt 2–10 przechowują dane, o których mowa w art. 38d ust. 6, do dnia poddania ich pseudonimizacji, z zastrzeżeniem ust. 20. Dane, o których mowa w art. 38d ust. 6, usuwa się niezwłocznie po upływie okresów przechowywania.
 
 12. Podmiot, o którym mowa w art. 38d ust. 10 pkt 4, dokonuje w rejestrze, o którym mowa w art. 38d ust. 1, pseudonimizacji danych, o których mowa w art. 38d ust. 6, niezwłocznie po opuszczeniu przez ostatnie powierzone dziecko danej rodziny zastępczej, a w przypadku gdy w rodzinie zastępczej przebywa osoba, która osiągnęła pełnoletność, przebywając w pieczy zastępczej, o której mowa w art. 37 ust. 2–4 i 6, lub osoba opuszczająca rodzinną pieczę zastępczą jako niepełnoletnia, o której mowa w art. 37 ust. 5 i 6 – niezwłocznie po ukończeniu 25. roku życia przez tę osobę. Podmiot ten przechowuje dane, o których mowa w art. 38d ust. 6, do dnia upływu roku od dnia poddania ich pseudonimizacji. Dane, o których mowa w art. 38d ust. 6, usuwa się niezwłocznie po upływie okresów przechowywania.
 
-13. Podmioty wymienione w art. 38e ust. 5 pkt 2–10 przechowują dane, o których mowa w art. 38d ust. 7, do dnia poddania ich pseudonimizacji, z zastrzeżeniem ust.
-
-20. Dane, o których mowa w art. 38d ust. 7, usuwa się niezwłocznie po upływie okresów przechowywania.
+13. Podmioty wymienione w art. 38e ust. 5 pkt 2–10 przechowują dane, o których mowa w art. 38d ust. 7, do dnia poddania ich pseudonimizacji, z zastrzeżeniem ust. 20. Dane, o których mowa w art. 38d ust. 7, usuwa się niezwłocznie po upływie okresów przechowywania.
 
 14. Podmiot, o którym mowa w art. 38d ust. 10 pkt 5, dokonuje w rejestrze, o którym mowa w art. 38d ust. 1, pseudonimizacji danych, o których mowa w art. 38d ust. 7, niezwłocznie po rozwiązaniu umowy z prowadzącym rodzinny dom dziecka. Podmiot ten przechowuje dane, o których mowa w art. 38d ust. 7, do dnia upływu roku od dnia poddania ich pseudonimizacji. Dane, o których mowa w art. 38d ust. 7, usuwa się niezwłocznie po upływie okresów przechowywania.
 
@@ -1004,7 +1000,7 @@ source: pdf
 
 16. Podmioty wymienione w art. 38e ust. 6 pkt 1–6 przechowują dane, o których mowa w art. 38d ust. 8 pkt 3, przez okres kierowania przez osobę, o której mowa w art. 38d ust. 8 pkt 3, odpowiednio placówką opiekuńczo-wychowawczą, regionalną placówką opiekuńczo-terapeutyczną lub interwencyjnym ośrodkiem preadopcyjnym. Dane, o których mowa w art. 38d ust. 8 pkt 3, usuwa się niezwłocznie po upływie okresów przechowywania.
 
-17. Podmioty wymienione w art. 38e ust. 6 pkt 7–9 przechowują dane, o których mowa w art. 38d ust. 8 pkt 1–3 i 9, przez okres 10 lat od dnia zaprzestania udzielania świadczenia, o którym mowa odpowiednio w art. 38e ust. 6 pkt 7–9, z wyjątkiem informacji dotyczących osób, którym świadczenie nie zostało przyznane, które przechowuje się przez okres roku od dnia, w którym decyzja w sprawie świadczenia stała się ostateczna, lub od dnia pozostawienia wniosku o ustalenie prawa do świadczenia bez rozpatrzenia. Dane, o których mowa w art. 38d ust. 8 pkt 1–3 i 9, usuwa się niezwłocznie po upływie okresów przechowywania.
+17. Podmioty wymienione w art. 38e ust. 6 pkt 7–9 przechowują dane, o których mowa w art. 38d ust. 8 pkt 1–3 i 9, przez okres 10 lat od dnia zaprzestania udzielania świadczenia, o którym mowa odpowiednio w art. 38e ust. 6 pkt 7–9 , z wyjątkiem informacji dotyczących osób, którym świadczenie nie zostało przyznane, które przechowuje się przez okres roku od dnia, w którym decyzja w sprawie świadczenia stała się ostateczna, lub od dnia pozostawienia wniosku o ustalenie prawa do świadczenia bez rozpatrzenia. Dane, o których mowa w art. 38d ust. 8 pkt 1–3 i 9, usuwa się niezwłocznie po upływie okresów przechowywania.
 
 18. Podmioty wymienione w art. 38e ust. 7 pkt 3–6 przechowują dane, o których mowa w art. 38d ust. 9, do dnia poddania ich pseudonimizacji, z zastrzeżeniem ust.
 
@@ -1064,8 +1060,8 @@ source: pdf
 - **2)** nie są i nie były pozbawione władzy rodzicielskiej, oraz władza rodzicielska nie jest im ograniczona ani zawieszona;
 - **3)** wypełniają obowiązek alimentacyjny – w przypadku gdy taki obowiązek w stosunku do nich wynika z tytułu egzekucyjnego;
 - **4)** nie są ograniczone w zdolności do czynności prawnych;
-- **5)** są zdolne do sprawowania właściwej opieki nad dzieckiem, co zostało potwierdzone: poz. 2527), oraz
-    - **a)** zaświadczeniem lekarskim o stanie zdrowia wystawionym przez lekarza podstawowej opieki zdrowotnej, w rozumieniu przepisów ustawy z dnia 27 października 2017 r. o podstawowej opiece zdrowotnej (Dz. U. z 2022 r.
+- **5)** są zdolne do sprawowania właściwej opieki nad dzieckiem, co zostało potwierdzone: poz. 515 oraz z 2026 r. poz. 791), oraz
+    - **a)** zaświadczeniem lekarskim o stanie zdrowia wystawionym przez lekarza podstawowej opieki zdrowotnej, w rozumieniu przepisów ustawy z dnia 27 października 2017 r. o podstawowej opiece zdrowotnej (Dz. U. z 2025 r.
     - **b)** opinią o posiadaniu predyspozycji i motywacji do pełnienia funkcji rodziny zastępczej lub prowadzenia rodzinnego domu dziecka wystawioną przez psychologa, który posiada co najmniej wykształcenie wyższe magisterskie na kierunku psychologia oraz 2-letnie doświadczenie w poradnictwie rodzinnym;
 
 - **6)** przebywają na terytorium Rzeczypospolitej Polskiej, z tym że w przypadku cudzoziemców ich pobyt jest legalny;
@@ -1144,8 +1140,8 @@ source: pdf
 
 1. Organizator rodzinnej pieczy zastępczej przygotowuje rodziny zastępcze oraz prowadzących rodzinne domy dziecka na przyjęcie dziecka przez:
 
-- **1)** udzielenie szczegółowych informacji, o których mowa w art. 38a ust. 1 pkt 1 i 2, oraz zapewnienie, w miarę potrzeby, kontaktu z dzieckiem przed umieszczeniem go w tej rodzinie lub rodzinnym domu dziecka w terminie nie późniejszym niż 7 dni przed przyjęciem dziecka;
-- **2)** przekazanie, nie później niż w dniu poprzedzającym dzień przyjęcia dziecka, dokumentacji, o której mowa w art. 38a ust. 1 pkt 3–8.
+- **1)** udzielenie szczegółowych informacji, o których mowa w art. 38a ust. 1 pkt 1 i 2, oraz zapewnienie, w miarę potrzeby, kontaktu z dzieckiem przed umieszczeniem go w tej rodzinie lub rodzinnym domu dziecka w terminie niepóźniejszym niż 7 dni przed przyjęciem dziecka;
+- **2)** przekazanie, niepóźniej niż w dniu poprzedzającym dzień przyjęcia dziecka, dokumentacji, o której mowa w art. 38a ust. 1 pkt 3–8.
 
 2. W przypadku umieszczenia w rodzinnej pieczy zastępczej dziecka wymagającego natychmiastowej pomocy lub umieszczenia dziecka w trybie art. 12a ustawy z dnia 29 lipca 2005 r. o przeciwdziałaniu przemocy domowej organizator rodzinnej pieczy zastępczej przekazuje rodzinie zastępczej lub prowadzącemu rodzinny dom dziecka informacje, o których mowa w art. 38a ust. 1 pkt 1 i 2, oraz dokumentację, o której mowa w art. 38a ust. 1 pkt 3–8, niezwłocznie po przyjęciu dziecka.
 
@@ -1178,7 +1174,7 @@ source: pdf
 
 **Art. 53.**
 
-1. W rodzinie zastępczej zawodowej lub rodzinie zastępczej niezawodowej, w tym samym czasie, może przebywać łącznie nie więcej niż 3 dzieci, osób, które osiągnęły pełnoletność przebywając w pieczy zastępczej, o których mowa w art. 37 ust. 2–4 i 6, oraz osób opuszczających rodzinną pieczę zastępczą jako niepełnoletnie, o których mowa w art. 37 ust. 5 i 6.
+1. W rodzinie zastępczej zawodowej lub rodzinie zastępczej niezawodowej, w tym samym czasie, może przebywać łącznie niewięcej niż 3 dzieci, osób, które osiągnęły pełnoletność przebywając w pieczy zastępczej, o których mowa w art. 37 ust. 2–4 i 6, oraz osób opuszczających rodzinną pieczę zastępczą jako niepełnoletnie, o których mowa w art. 37 ust. 5 i 6.
 
 2. W razie konieczności umieszczenia w rodzinie zastępczej rodzeństwa, za zgodą rodziny zastępczej oraz po uzyskaniu pozytywnej opinii koordynatora rodzinnej pieczy zastępczej, jest dopuszczalne umieszczenie w tym samym czasie większej liczby dzieci.
 
@@ -1272,9 +1268,9 @@ source: pdf
 - **1)** jeżeli łączna liczba umieszczonych w tej rodzinie dzieci przekroczy 3;
 - **2)** powyżej 10. roku życia doprowadzonego przez Policję lub Straż Graniczną.
 
-3. W przypadku przyjęcia dziecka w sytuacji, o której mowa w ust. 1 pkt 2 i 3, rodzina zastępcza zawodowa pełniąca funkcję pogotowia rodzinnego informuje o tym niezwłocznie, nie później niż w ciągu 24 godzin, właściwy sąd, starostę oraz ośrodek pomocy społecznej albo centrum usług społecznych.
+3. W przypadku przyjęcia dziecka w sytuacji, o której mowa w ust. 1 pkt 2 i 3, rodzina zastępcza zawodowa pełniąca funkcję pogotowia rodzinnego informuje o tym niezwłocznie, niepóźniej niż w ciągu 24 godzin, właściwy sąd, starostę oraz ośrodek pomocy społecznej albo centrum usług społecznych.
 
-4. W rodzinie zastępczej zawodowej pełniącej funkcję pogotowia rodzinnego umieszcza się dziecko do czasu unormowania sytuacji dziecka, nie dłużej jednak niż na okres 4 miesięcy. W szczególnie uzasadnionych przypadkach okres ten może być przedłużony, za zgodą organizatora rodzinnej pieczy zastępczej do 8 miesięcy lub do zakończenia postępowania sądowego o:
+4. W rodzinie zastępczej zawodowej pełniącej funkcję pogotowia rodzinnego umieszcza się dziecko do czasu unormowania sytuacji dziecka, niedłużej jednak niż na okres 4 miesięcy. W szczególnie uzasadnionych przypadkach okres ten może być przedłużony, za zgodą organizatora rodzinnej pieczy zastępczej do 8 miesięcy lub do zakończenia postępowania sądowego o:
 
 - **1)** powrót dziecka do rodziny;
 - **2)** przysposobienie;
@@ -1304,7 +1300,7 @@ source: pdf
 
 **Art. 61.**
 
-1. W rodzinnym domu dziecka, w tym samym czasie, może przebywać łącznie nie więcej niż 8 dzieci, osób, które osiągnęły pełnoletność przebywając w pieczy zastępczej, o których mowa w art. 37 ust. 2–4 i 6, oraz osób opuszczających rodzinną pieczę zastępczą jako niepełnoletnie, o których mowa w art. 37 ust. 5 i 6.
+1. W rodzinnym domu dziecka, w tym samym czasie, może przebywać łącznie niewięcej niż 8 dzieci, osób, które osiągnęły pełnoletność przebywając w pieczy zastępczej, o których mowa w art. 37 ust. 2–4 i 6, oraz osób opuszczających rodzinną pieczę zastępczą jako niepełnoletnie, o których mowa w art. 37 ust. 5 i 6.
 
 2. W razie konieczności umieszczenia w rodzinnym domu dziecka rodzeństwa, za zgodą prowadzącego rodzinny dom dziecka oraz po uzyskaniu pozytywnej opinii koordynatora rodzinnej pieczy zastępczej, jest dopuszczalne umieszczenie w tym samym czasie większej liczby dzieci.
 
@@ -1394,7 +1390,7 @@ source: pdf
 
 2. W przypadku połączenia funkcji rodziny zastępczej spokrewnionej z funkcją rodziny zastępczej zawodowej albo rodziny zastępczej niezawodowej w rodzinie tej nie może przebywać więcej niż 3 dzieci, osób, które osiągnęły pełnoletność przebywając w pieczy zastępczej, o których mowa w art. 37 ust. 2–4 i 6, oraz osób opuszczających rodzinną pieczę zastępczą jako niepełnoletnie, o których mowa w art. 37 ust. 5 i 6. W razie konieczności umieszczenia w takiej rodzinie rodzeństwa, za zgodą tej rodziny oraz po uzyskaniu pozytywnej opinii koordynatora rodzinnej pieczy zastępczej, jest dopuszczalne umieszczenie w tym samym czasie większej liczby dzieci.
 
-3. W przypadku połączenia funkcji rodziny zastępczej spokrewnionej z prowadzeniem rodzinnego domu dziecka piecza zastępcza może być sprawowana nad nie więcej niż 8 dzieci, osób, które osiągnęły pełnoletność przebywając w pieczy zastępczej, o których mowa w art. 37 ust. 2–4 i 6, oraz osób opuszczających rodzinną pieczę zastępczą jako niepełnoletnie, o których mowa w art. 37 ust. 5 i 6. W przypadku konieczności umieszczenia w tej formie pieczy zastępczej rodzeństwa, za zgodą sprawującego pieczę zastępczą oraz po uzyskaniu pozytywnej opinii koordynatora rodzinnej pieczy zastępczej, jest dopuszczalne umieszczenie w tym samym czasie większej liczby dzieci.
+3. W przypadku połączenia funkcji rodziny zastępczej spokrewnionej z prowadzeniem rodzinnego domu dziecka piecza zastępcza może być sprawowana nad niewięcej niż 8 dzieci, osób, które osiągnęły pełnoletność przebywając w pieczy zastępczej, o których mowa w art. 37 ust. 2–4 i 6, oraz osób opuszczających rodzinną pieczę zastępczą jako niepełnoletnie, o których mowa w art. 37 ust. 5 i 6. W przypadku konieczności umieszczenia w tej formie pieczy zastępczej rodzeństwa, za zgodą sprawującego pieczę zastępczą oraz po uzyskaniu pozytywnej opinii koordynatora rodzinnej pieczy zastępczej, jest dopuszczalne umieszczenie w tym samym czasie większej liczby dzieci.
 
 **Art. 68.** Okres pełnienia funkcji rodziny zastępczej zawodowej oraz okres prowadzenia rodzinnego domu dziecka wlicza się do okresu pracy wymaganego do nabycia lub zachowania uprawnień pracowniczych.
 
@@ -1404,7 +1400,7 @@ source: pdf
 
 2. W okresie czasowego niesprawowania opieki nad dzieckiem w związku z wypoczynkiem rodzinom zastępczym zawodowym oraz prowadzącym rodzinne domy dziecka przysługuje wynagrodzenie.
 
-3. Rodzina zastępcza zawodowa lub prowadzący rodzinny dom dziecka informuje organizatora rodzinnej pieczy zastępczej o terminie czasowego niesprawowania opieki nad dzieckiem w związku z wypoczynkiem, nie później niż 30 dni przed jego planowanym rozpoczęciem.
+3. Rodzina zastępcza zawodowa lub prowadzący rodzinny dom dziecka informuje organizatora rodzinnej pieczy zastępczej o terminie czasowego niesprawowania opieki nad dzieckiem w związku z wypoczynkiem, niepóźniej niż 30 dni przed jego planowanym rozpoczęciem.
 
 **Art. 70.**
 
@@ -1424,7 +1420,7 @@ source: pdf
 
 4. Do czasu ponownego umieszczenia w pieczy zastępczej, starosta, właściwy ze względu na miejsce zamieszkania dziecka, ma obowiązek zapewnienia dziecku opieki i wychowania.
 
-**Art. 72.** W przypadku przeniesienia dziecka do innej rodziny zastępczej lub rodzinnego domu dziecka dotychczasowa rodzina zastępcza lub osoba prowadząca rodzinny dom dziecka, za pośrednictwem organizatora rodzinnej pieczy zastępczej, przekazuje, nie później niż w dniu przeniesienia dziecka, osobie sprawującej pieczę zastępczą dokumentację, o której mowa w art. 38a ust. 1 pkt 3–8. Przepisy art. 47 ust. 2 i 3 stosuje się odpowiednio.
+**Art. 72.** W przypadku przeniesienia dziecka do innej rodziny zastępczej lub rodzinnego domu dziecka dotychczasowa rodzina zastępcza lub osoba prowadząca rodzinny dom dziecka, za pośrednictwem organizatora rodzinnej pieczy zastępczej, przekazuje, niepóźniej niż w dniu przeniesienia dziecka, osobie sprawującej pieczę zastępczą dokumentację, o której mowa w art. 38a ust. 1 pkt 3–8. Przepisy art. 47 ust. 2 i 3 stosuje się odpowiednio.
 
 **Art. 73.**
 
@@ -1558,7 +1554,7 @@ source: pdf
 
 **Art. 80.**
 
-1. Rodzinie zastępczej oraz prowadzącemu rodzinny dom dziecka, na każde umieszczone dziecko, przysługuje świadczenie na pokrycie kosztów jego utrzymania, nie niższe niż kwota:
+1. Rodzinie zastępczej oraz prowadzącemu rodzinny dom dziecka, na każde umieszczone dziecko, przysługuje świadczenie na pokrycie kosztów jego utrzymania, nieniższe niż kwota:
 
 - **1)** 660 zł miesięcznie – w przypadku dziecka umieszczonego w rodzinie zastępczej spokrewnionej;
 - **2)** 1000 zł miesięcznie – w przypadku dziecka umieszczonego w rodzinie zastępczej zawodowej, rodzinie zastępczej niezawodowej lub rodzinnym domu dziecka.
@@ -1575,9 +1571,9 @@ source: pdf
 
 **Art. 81.**
 
-1. Rodzinie zastępczej oraz prowadzącemu rodzinny dom dziecka na dziecko legitymujące się orzeczeniem o niepełnosprawności lub orzeczeniem o znacznym lub umiarkowanym stopniu niepełnosprawności przysługuje dodatek nie niższy niż kwota 200 zł miesięcznie na pokrycie zwiększonych kosztów utrzymania tego dziecka.
+1. Rodzinie zastępczej oraz prowadzącemu rodzinny dom dziecka na dziecko legitymujące się orzeczeniem o niepełnosprawności lub orzeczeniem o znacznym lub umiarkowanym stopniu niepełnosprawności przysługuje dodatek nieniższy niż kwota 200 zł miesięcznie na pokrycie zwiększonych kosztów utrzymania tego dziecka.
 
-2. Rodzinie zastępczej zawodowej na dziecko umieszczone na podstawie ustawy z dnia 9 czerwca 2022 r. o wspieraniu i resocjalizacji nieletnich przysługuje dodatek nie niższy niż kwota 200 zł miesięcznie na pokrycie zwiększonych kosztów utrzymania tego dziecka.
+2. Rodzinie zastępczej zawodowej na dziecko umieszczone na podstawie ustawy z dnia 9 czerwca 2022 r. o wspieraniu i resocjalizacji nieletnich przysługuje dodatek nieniższy niż kwota 200 zł miesięcznie na pokrycie zwiększonych kosztów utrzymania tego dziecka.
 
 **Art. 82.**
 
@@ -1615,9 +1611,9 @@ source: pdf
 
 **Art. 85.**
 
-1. Rodzinie zastępczej zawodowej oraz prowadzącemu rodzinny dom dziecka przysługuje miesięczne wynagrodzenie nie niższe niż kwota 4100 zł.
+1. Rodzinie zastępczej zawodowej oraz prowadzącemu rodzinny dom dziecka przysługuje miesięczne wynagrodzenie nieniższe niż kwota 4100 zł.
 
-2. Rodzinie zastępczej zawodowej pełniącej funkcję pogotowia rodzinnego przysługuje miesięczne wynagrodzenie nie niższe niż 124 % kwoty, o której mowa w ust. 1.
+2. Rodzinie zastępczej zawodowej pełniącej funkcję pogotowia rodzinnego przysługuje miesięczne wynagrodzenie nieniższe niż 124 % kwoty, o której mowa w ust. 1.
 
 3. Ustalając wysokość wynagrodzenia, o którym mowa w ust. 1 i 2, bierze się pod uwagę w szczególności kwalifikacje, szkolenia i oceny rodziny zastępczej zawodowej oraz prowadzącego rodzinny dom dziecka.
 
@@ -1625,9 +1621,9 @@ source: pdf
 
 5. Rodzina zastępcza zawodowa pełniąca funkcję pogotowia rodzinnego, w której przebywa przez okres dłuższy niż 10 dni w miesiącu kalendarzowym więcej niż 3 dzieci lub co najmniej jedno dziecko, o którym mowa w art. 81, otrzymuje dodatek w wysokości 20 % otrzymywanego wynagrodzenia.
 
-6. Rodzina zastępcza zawodowa oraz prowadzący rodzinny dom dziecka za czas sprawowania funkcji rodziny pomocowej otrzymują miesięczne wynagrodzenie w wysokości nie niższej niż 20 % otrzymywanego miesięcznie wynagrodzenia z tytułu pełnienia funkcji rodziny zastępczej lub prowadzenia rodzinnego domu dziecka.
+6. Rodzina zastępcza zawodowa oraz prowadzący rodzinny dom dziecka za czas sprawowania funkcji rodziny pomocowej otrzymują miesięczne wynagrodzenie w wysokości nieniższej niż 20 % otrzymywanego miesięcznie wynagrodzenia z tytułu pełnienia funkcji rodziny zastępczej lub prowadzenia rodzinnego domu dziecka.
 
-7. Rodzina zastępcza niezawodowa oraz małżonkowie lub osoba, o których mowa w art. 74 ust. 1 pkt 2, za czas sprawowania funkcji rodziny pomocowej otrzymują miesięczne wynagrodzenie w wysokości nie niższej niż 20 % kwoty, o której mowa w ust. 1.
+7. Rodzina zastępcza niezawodowa oraz małżonkowie lub osoba, o których mowa w art. 74 ust. 1 pkt 2, za czas sprawowania funkcji rodziny pomocowej otrzymują miesięczne wynagrodzenie w wysokości nieniższej niż 20 % kwoty, o której mowa w ust. 1.
 
 8. Wynagrodzenia za czas sprawowania funkcji rodziny pomocowej, o których mowa w ust. 6 i 7, przysługują w wysokości proporcjonalnej do liczby dni pobytu dziecka w rodzinie zastępczej lub rodzinnym domu dziecka w danym miesiącu kalendarzowym.
 
@@ -1644,7 +1640,7 @@ source: pdf
 1. Świadczenia i dodatki, o których mowa w art. 80 ust. 1 i art. 81, przyznaje się od dnia:
 
 - **1)** faktycznego umieszczenia dziecka odpowiednio w rodzinie zastępczej lub rodzinnym domu dziecka do dnia faktycznego opuszczenia przez dziecko lub osobę, o której mowa w art. 37 ust. 2 i 3, rodziny zastępczej lub rodzinnego domu dziecka;
-- **2)** od którego osoba, o której mowa w art. 37 ust. 4–6, przebywa odpowiednio w rodzinie zastępczej lub rodzinnym domu dziecka, nie wcześniej jednak niż od dnia wyrażenia przez starostę oraz odpowiednio rodzinę zastępczą lub prowadzącego rodzinny dom dziecka zgód, o których mowa odpowiednio w art. 37 ust. 4–6.
+- **2)** od którego osoba, o której mowa w art. 37 ust. 4–6, przebywa odpowiednio w rodzinie zastępczej lub rodzinnym domu dziecka, niewcześniej jednak niż od dnia wyrażenia przez starostę oraz odpowiednio rodzinę zastępczą lub prowadzącego rodzinny dom dziecka zgód, o których mowa odpowiednio w art. 37 ust. 4–6.
 
 1a. (uchylony) 1b. (uchylony)
 
@@ -1664,7 +1660,7 @@ source: pdf
 - **12)** schronisku dla nieletnich,
 - **13)** zakładzie karnym,
 - **14)** zakładzie poprawczym,
-- **15)** okręgowym ośrodku wychowawczym – otrzymuje świadczenia, o których mowa w art. 80 ust. 1, w wysokości nie niższej niż 20 % przyznanych świadczeń.
+- **15)** okręgowym ośrodku wychowawczym – otrzymuje świadczenia, o których mowa w art. 80 ust. 1, w wysokości nieniższej niż 20 % przyznanych świadczeń.
 
 3. W przypadku, o którym mowa w ust. 2, rodzinie zastępczej lub prowadzącemu rodzinny dom dziecka dodatki, o których mowa w art. 81, nie przysługują.
 
@@ -1688,7 +1684,7 @@ source: pdf
 
 **Art. 89.** Osoby otrzymujące świadczenia, dodatki, wynagrodzenia oraz dofinansowania do wypoczynku, o których mowa w niniejszym rozdziale, zwane dalej „świadczeniami pieniężnymi”, są obowiązane niezwłocznie poinformować organ, który przyznał świadczenie pieniężne, o każdej zmianie sytuacji osobistej, dochodowej i majątkowej ich oraz dziecka, która ma wpływ na prawo do tych świadczeń.
 
-**Art. 90.** W przypadku osób lub małżonków, niespełniających warunków dotyczących rodzin zastępczych w zakresie niezbędnych szkoleń, którym sąd powierzył tymczasowo pełnienie funkcji rodziny zastępczej na podstawie art. 109 § 2 pkt 5 ustawy z dnia 25 lutego 1964 r. – Kodeks rodzinny i opiekuńczy (Dz. U. z 2023 r. poz. 2809), przepisy art. 80–82, 86 i 87 stosuje się odpowiednio.
+**Art. 90.** W przypadku osób lub małżonków, niespełniających warunków dotyczących rodzin zastępczych w zakresie niezbędnych szkoleń, którym sąd powierzył tymczasowo pełnienie funkcji rodziny zastępczej na podstawie art. 109 § 2 pkt 5 ustawy z dnia 25 lutego 1964 r. – Kodeks rodzinny i opiekuńczy (Dz. U. z 2026 r. poz. 236), przepisy art. 80–82, 86 i 87 stosuje się odpowiednio.
 
 **Art. 91.** Rada powiatu może, w drodze uchwały, podnieść wysokość świadczeń pieniężnych, o których mowa w art. 80 ust. 1, art. 81, 83 i 85.
 
@@ -1776,7 +1772,7 @@ source: pdf
 
 2. Umieszczenie dziecka poniżej 10. roku życia w placówce opiekuńczo-wychowawczej typu socjalizacyjnego, interwencyjnego lub specjalistyczno-terapeutycznego jest możliwe w przypadku, gdy w danej placówce opiekuńczo-wychowawczej umieszczona jest matka lub ojciec tego dziecka oraz w innych wyjątkowych przypadkach, szczególnie gdy przemawia za tym stan zdrowia dziecka lub dotyczy to rodzeństwa.
 
-3. W placówce opiekuńczo-wychowawczej typu socjalizacyjnego, interwencyjnego lub specjalistyczno-terapeutycznego można umieścić, w tym samym czasie, łącznie nie więcej niż 14 dzieci, osób, które osiągnęły pełnoletność przebywając w pieczy zastępczej, o których mowa w art. 37 ust. 2–4 i 6, oraz osób opuszczających rodzinną pieczę zastępczą jako niepełnoletnie, o których mowa w art. 37 ust. 5 i 6, z zastrzeżeniem ust. 3a.
+3. W placówce opiekuńczo-wychowawczej typu socjalizacyjnego, interwencyjnego lub specjalistyczno-terapeutycznego można umieścić, w tym samym czasie, łącznie niewięcej niż 14 dzieci, osób, które osiągnęły pełnoletność przebywając w pieczy zastępczej, o których mowa w art. 37 ust. 2–4 i 6, oraz osób opuszczających rodzinną pieczę zastępczą jako niepełnoletnie, o których mowa w art. 37 ust. 5 i 6, z zastrzeżeniem ust. 3a.
 
 3a. W przypadku gdy umieszczone w placówce opiekuńczo-wychowawczej typu socjalizacyjnego, interwencyjnego lub specjalistyczno-terapeutycznego dziecko lub osoba, która osiągnęła pełnoletność przebywając w pieczy zastępczej, o której mowa w art. 37 ust. 2–4 i 6, lub osoba opuszczająca rodzinną pieczę zastępczą jako niepełnoletnia, o której mowa w art. 37 ust. 5 i 6, zostały umieszczone w:
 
@@ -1793,9 +1789,9 @@ source: pdf
 - **11)** zakładzie poprawczym,
 - **12)** okręgowym ośrodku wychowawczym – dyrektor tej placówki może, pomimo przekroczenia dopuszczalnej liczby dzieci w placówce, za zezwoleniem wojewody, przyjąć kolejne dziecko.
 
-4. W placówce opiekuńczo-wychowawczej typu rodzinnego można umieścić, w tym samym czasie, łącznie nie więcej niż 8 dzieci, osób, które osiągnęły pełnoletność przebywając w pieczy zastępczej, o których mowa w art. 37 ust. 2–4 i 6, oraz osób opuszczających rodzinną pieczę zastępczą jako niepełnoletnie, o których mowa w art. 37 ust. 5 i 6.
+4. W placówce opiekuńczo-wychowawczej typu rodzinnego można umieścić, w tym samym czasie, łącznie niewięcej niż 8 dzieci, osób, które osiągnęły pełnoletność przebywając w pieczy zastępczej, o których mowa w art. 37 ust. 2–4 i 6, oraz osób opuszczających rodzinną pieczę zastępczą jako niepełnoletnie, o których mowa w art. 37 ust. 5 i 6.
 
-4a. W razie konieczności umieszczenia w placówce opiekuńczo-wychowawczej typu rodzinnego rodzeństwa, za zgodą dyrektora tej placówki oraz po uzyskaniu zezwolenia wojewody, jest dopuszczalne umieszczenie w tym samym czasie większej liczby dzieci, nie więcej jednak niż 10.
+4a. W razie konieczności umieszczenia w placówce opiekuńczo-wychowawczej typu rodzinnego rodzeństwa, za zgodą dyrektora tej placówki oraz po uzyskaniu zezwolenia wojewody, jest dopuszczalne umieszczenie w tym samym czasie większej liczby dzieci, niewięcej jednak niż 10.
 
 5. Placówka opiekuńczo-wychowawcza zapewnia możliwość przyjmowania dzieci przez całą dobę.
 
@@ -1869,7 +1865,7 @@ source: pdf
 
 **Art. 99.**
 
-1. Dyrektor placówki opiekuńczo-wychowawczej, z wyłączeniem sytuacji, o której mowa w art. 97 ust. 2, może pełnić równocześnie funkcję wychowawcy.
+1. Dyrektor placówki opiekuńczo-wychowawczej, z wyłączeniem sytuacji, o której mowa w art. 97 ust. 2 , może pełnić równocześnie funkcję wychowawcy.
 
 2. Powiat lub podmiot prowadzący placówkę opiekuńczo-wychowawczą typu rodzinnego, na wniosek dyrektora tej placówki, zatrudnia w placówce:
 
@@ -1944,7 +1940,7 @@ source: pdf
 - **2)** przysposobienie;
 - **3)** umieszczenie w pieczy zastępczej.
 
-8. O przyjęciu dziecka dyrektor placówki, o której mowa w ust. 1, informuje niezwłocznie, nie później niż w ciągu 24 godzin, sąd, powiatowe centrum pomocy rodzinie oraz ośrodek pomocy społecznej albo centrum usług społecznych.
+8. O przyjęciu dziecka dyrektor placówki, o której mowa w ust. 1, informuje niezwłocznie, niepóźniej niż w ciągu 24 godzin, sąd, powiatowe centrum pomocy rodzinie oraz ośrodek pomocy społecznej albo centrum usług społecznych.
 
 9. Dziecko poniżej 10. roku życia, przyjęte do placówki, o której mowa w ust. 1, zostaje niezwłocznie przeniesione do jednej z rodzinnych form pieczy zastępczej.
 
@@ -2049,9 +2045,9 @@ source: pdf
 
 1. W regionalnej placówce opiekuńczo-terapeutycznej są umieszczane dzieci wymagające szczególnej opieki, które ze względu na stan zdrowia wymagający stosowania specjalistycznej opieki i rehabilitacji nie mogą zostać umieszczone w rodzinnej pieczy zastępczej lub w placówce opiekuńczo-wychowawczej.
 
-2. W regionalnej placówce opiekuńczo-terapeutycznej można umieścić, w tym samym czasie, łącznie nie więcej niż 30 dzieci, osób, które osiągnęły pełnoletność przebywając w pieczy zastępczej, o których mowa w art. 37 ust. 2–4 i 6, oraz osób opuszczających rodzinną pieczę zastępczą jako niepełnoletnie, o których mowa w art. 37 ust. 5 i 6.
+2. W regionalnej placówce opiekuńczo-terapeutycznej można umieścić, w tym samym czasie, łącznie niewięcej niż 30 dzieci, osób, które osiągnęły pełnoletność przebywając w pieczy zastępczej, o których mowa w art. 37 ust. 2–4 i 6, oraz osób opuszczających rodzinną pieczę zastępczą jako niepełnoletnie, o których mowa w art. 37 ust. 5 i 6.
 
-3. Wojewoda, uwzględniając specyfikę i zadania regionalnej placówki opiekuńczo-terapeutycznej, może zezwolić na umieszczenie większej liczby dzieci, osób, które osiągnęły pełnoletność przebywając w pieczy zastępczej, o których mowa w art. 37 ust. 2–4 i 6, oraz osób opuszczających rodzinną pieczę zastępczą jako niepełnoletnie, o których mowa w art. 37 ust. 5 i 6, nie więcej jednak niż 45.
+3. Wojewoda, uwzględniając specyfikę i zadania regionalnej placówki opiekuńczo-terapeutycznej, może zezwolić na umieszczenie większej liczby dzieci, osób, które osiągnęły pełnoletność przebywając w pieczy zastępczej, o których mowa w art. 37 ust. 2–4 i 6, oraz osób opuszczających rodzinną pieczę zastępczą jako niepełnoletnie, o których mowa w art. 37 ust. 5 i 6, niewięcej jednak niż 45.
 
 **Art. 110.** Regionalna placówka opiekuńczo-terapeutyczna, za zgodą marszałka województwa, może przyjąć dziecko z powiatu leżącego w granicach innego województwa, jeżeli dysponuje wolnym miejscem.
 
@@ -2059,7 +2055,7 @@ source: pdf
 
 1. W interwencyjnym ośrodku preadopcyjnym umieszcza się dzieci, które wymagają specjalistycznej opieki i w okresie oczekiwania na przysposobienie nie mogą zostać umieszczone w rodzinnej pieczy zastępczej.
 
-2. W interwencyjnym ośrodku preadopcyjnym, w tym samym czasie, można umieścić nie więcej niż 20 dzieci.
+2. W interwencyjnym ośrodku preadopcyjnym, w tym samym czasie, można umieścić niewięcej niż 20 dzieci.
 
 3. Pobyt dziecka w interwencyjnym ośrodku preadopcyjnym nie może trwać dłużej niż do ukończenia przez dziecko pierwszego roku życia.
 
@@ -2081,9 +2077,9 @@ source: pdf
 
 **Art. 115.**
 
-1. Środki finansowe na utrzymanie dziecka w placówce opiekuńczo-wychowawczej typu rodzinnego przysługują w zryczałtowanej kwocie nie niższej niż 660 zł miesięcznie.
+1. Środki finansowe na utrzymanie dziecka w placówce opiekuńczo-wychowawczej typu rodzinnego przysługują w zryczałtowanej kwocie nieniższej niż 660 zł miesięcznie.
 
-2. Środki finansowe na utrzymanie dziecka legitymującego się orzeczeniem o niepełnosprawności lub orzeczeniem o znacznym lub umiarkowanym stopniu niepełnosprawności w placówce opiekuńczo-wychowawczej typu rodzinnego przysługują w zryczałtowanej kwocie nie niższej niż 860 zł miesięcznie.
+2. Środki finansowe na utrzymanie dziecka legitymującego się orzeczeniem o niepełnosprawności lub orzeczeniem o znacznym lub umiarkowanym stopniu niepełnosprawności w placówce opiekuńczo-wychowawczej typu rodzinnego przysługują w zryczałtowanej kwocie nieniższej niż 860 zł miesięcznie.
 
 2a. (uchylony)
 
@@ -2136,15 +2132,15 @@ source: pdf
 
 1. Środki finansowe na usługi telekomunikacyjne przysługują w miesięcznej stawce odpowiadającej wysokości kosztów ponoszonych na abonament i połączenia telefoniczne w ruchu automatycznym.
 
-2. Wysokość środków finansowych na połączenia telefoniczne w ruchu automatycznym, w kwocie nie wyższej niż 346 zł, ustala starosta w porozumieniu z dyrektorem placówki opiekuńczo-wychowawczej typu rodzinnego.
+2. Wysokość środków finansowych na połączenia telefoniczne w ruchu automatycznym, w kwocie niewyższej niż 346 zł , ustala starosta w porozumieniu z dyrektorem placówki opiekuńczo-wychowawczej typu rodzinnego.
 
 **Art. 119.**
 
-1. Środki finansowe na bieżące naprawy i remonty przysługują w rocznej stawce odpowiadającej wysokości ponoszonych kosztów podzielonych przez liczbę osób zamieszkujących w lokalu mieszkalnym lub domu jednorodzinnym i pomnożonej przez liczbę dzieci umieszczonych w placówce opiekuńczo-wychowawczej typu rodzinnego, w kwocie nie wyższej niż 1581 zł na dziecko.
+1. Środki finansowe na bieżące naprawy i remonty przysługują w rocznej stawce odpowiadającej wysokości ponoszonych kosztów podzielonych przez liczbę osób zamieszkujących w lokalu mieszkalnym lub domu jednorodzinnym i pomnożonej przez liczbę dzieci umieszczonych w placówce opiekuńczo-wychowawczej typu rodzinnego, w kwocie niewyższej niż 1581 zł na dziecko.
 
-2. Środki finansowe na wyposażenie placówki opiekuńczo-wychowawczej typu rodzinnego w sprzęt niezbędny dla umieszczonych w niej dzieci, z uwzględnieniem standardu usług świadczonych w placówkach opiekuńczo-wychowawczych, przysługują w rocznej stawce odpowiadającej wysokości poniesionych kosztów, w kwocie nie wyższej niż 2915 zł na dziecko.
+2. Środki finansowe na wyposażenie placówki opiekuńczo-wychowawczej typu rodzinnego w sprzęt niezbędny dla umieszczonych w niej dzieci, z uwzględnieniem standardu usług świadczonych w placówkach opiekuńczo-wychowawczych, przysługują w rocznej stawce odpowiadającej wysokości poniesionych kosztów, w kwocie niewyższej niż 2915 zł na dziecko.
 
-**Art. 120.** Środki finansowe na świadczenia opieki zdrowotnej, które w całości lub w części nie są finansowane ze środków publicznych na zasadach określonych w przepisach o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych, lub na wyrównywanie opóźnień w nauce przysługują w rocznej stawce ustalonej ze starostą w miarę wystąpienia potrzeb, w wysokości poniesionych wydatków, w kwocie nie wyższej niż 2685 zł na dziecko.
+**Art. 120.** Środki finansowe na świadczenia opieki zdrowotnej, które w całości lub w części nie są finansowane ze środków publicznych na zasadach określonych w przepisach o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych, lub na wyrównywanie opóźnień w nauce przysługują w rocznej stawce ustalonej ze starostą w miarę wystąpienia potrzeb, w wysokości poniesionych wydatków, w kwocie niewyższej niż 2685 zł na dziecko.
 
 **Art. 121.** Do kwot, o których mowa w art. 115 ust. 1 i 2 i art. 118–120, przepisy art. 86 ust. 2 stosuje się odpowiednio.
 
@@ -2164,17 +2160,17 @@ source: pdf
 
 4. Monitoring nie obejmuje pokoi mieszkalnych dzieci, pomieszczeń, w których odbywają się zajęcia dydaktyczne, wychowawcze i opiekuńcze, pomieszczeń, w których dzieciom jest udzielana pomoc psychologiczno-pedagogiczna, pomieszczeń przeznaczonych do odpoczynku i rekreacji dzieci lub osób zatrudnionych, pomieszczeń sanitarnohigienicznych, gabinetu profilaktyki zdrowotnej, szatni i przebieralni.
 
-5. Nagrania obrazu zawierające dane osobowe dzieci, osób zatrudnionych i innych osób, które w wyniku tych nagrań można zidentyfikować, placówka opiekuńczo-wychowawcza, regionalna placówka opiekuńczo-terapeutyczna lub interwencyjny ośrodek preadopcyjny przetwarzają wyłącznie w celu zapewnienia bezpieczeństwa dzieciom lub osobom zatrudnionym lub ochrony mienia w tych jednostkach i przechowują przez okres nie dłuższy niż 3 miesiące od dnia nagrania.
+5. Nagrania obrazu zawierające dane osobowe dzieci, osób zatrudnionych i innych osób, które w wyniku tych nagrań można zidentyfikować, placówka opiekuńczo-wychowawcza, regionalna placówka opiekuńczo-terapeutyczna lub interwencyjny ośrodek preadopcyjny przetwarzają wyłącznie w celu zapewnienia bezpieczeństwa dzieciom lub osobom zatrudnionym lub ochrony mienia w tych jednostkach i przechowują przez okres niedłuższy niż 3 miesiące od dnia nagrania.
 
 6. W przypadku gdy dyrektor placówki opiekuńczo-wychowawczej, dyrektor regionalnej placówki opiekuńczo-terapeutycznej albo dyrektor interwencyjnego ośrodka preadopcyjnego powziął wiadomość, że nagrania obrazu mogą stanowić dowód w postępowaniu prowadzonym na podstawie przepisów prawa, termin określony w ust. 5 ulega przedłużeniu do czasu prawomocnego zakończenia postępowania. Nagrania te są przekazywane właściwemu organowi prowadzącemu postępowanie.
 
 7. Po upływie okresów, o których mowa w ust. 5 lub 6, uzyskane w wyniku monitoringu nagrania obrazu zawierające dane osobowe dzieci, osób zatrudnionych i innych osób, które w wyniku tych nagrań można zidentyfikować, podlegają zniszczeniu, o ile przepisy odrębne nie stanowią inaczej.
 
-8. Dyrektor placówki opiekuńczo-wychowawczej, dyrektor regionalnej placówki opiekuńczo-terapeutycznej albo dyrektor interwencyjnego ośrodka preadopcyjnego informuje dzieci i osoby zatrudnione w placówce albo ośrodku o wprowadzeniu monitoringu, w sposób przyjęty w danej placówce albo ośrodku, nie później niż 14 dni przed uruchomieniem monitoringu.
+8. Dyrektor placówki opiekuńczo-wychowawczej, dyrektor regionalnej placówki opiekuńczo-terapeutycznej albo dyrektor interwencyjnego ośrodka preadopcyjnego informuje dzieci i osoby zatrudnione w placówce albo ośrodku o wprowadzeniu monitoringu, w sposób przyjęty w danej placówce albo ośrodku, niepóźniej niż 14 dni przed uruchomieniem monitoringu.
 
 9. Dyrektor placówki opiekuńczo-wychowawczej, dyrektor regionalnej placówki opiekuńczo-terapeutycznej albo dyrektor interwencyjnego ośrodka preadopcyjnego przed dopuszczeniem osoby do wykonywania obowiązków służbowych informuje ją na piśmie o prowadzeniu monitoringu.
 
-10. W przypadku wprowadzenia monitoringu dyrektor placówki opiekuńczowychowawczej, dyrektor regionalnej placówki opiekuńczo-terapeutycznej albo dyrektor interwencyjnego ośrodka preadopcyjnego oznacza pomieszczenia i teren monitorowany w sposób widoczny i czytelny, za pomocą odpowiednich znaków lub ogłoszeń dźwiękowych, nie później niż dzień przed jego uruchomieniem.
+10. W przypadku wprowadzenia monitoringu dyrektor placówki opiekuńczowychowawczej, dyrektor regionalnej placówki opiekuńczo-terapeutycznej albo dyrektor interwencyjnego ośrodka preadopcyjnego oznacza pomieszczenia i teren monitorowany w sposób widoczny i czytelny, za pomocą odpowiednich znaków lub ogłoszeń dźwiękowych, niepóźniej niż dzień przed jego uruchomieniem.
 
 11. Dyrektor placówki opiekuńczo-wychowawczej, dyrektor regionalnej placówki opiekuńczo-terapeutycznej albo dyrektor interwencyjnego ośrodka preadopcyjnego uzgadnia odpowiednio ze starostą albo z marszałkiem województwa, albo z odpowiednim podmiotem, o którym mowa w ust. 2, środki techniczne i organizacyjne w celu ochrony przechowywanych nagrań obrazu oraz danych osobowych dzieci, osób zatrudnionych i innych osób, które w wyniku tych nagrań można zidentyfikować, uzyskanych w wyniku monitoringu, a następnie wprowadza te środki techniczne.
 
@@ -2222,7 +2218,7 @@ source: pdf
 - **4)** monitorowania procedur adopcyjnych dzieci z uregulowaną sytuacją prawną umożliwiającą przysposobienie;
 - **5)** oceny stanu zdrowia dziecka i jego aktualnych potrzeb;
 - **6)** oceny zasadności dalszego pobytu dziecka w pieczy zastępczej;
-- **7)** informowania sądu o potrzebie umieszczenia dziecka w placówce działającej na podstawie przepisów ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2024 r. poz. 737, 854, 1562 i 1635), przepisów o działalności leczniczej lub o pomocy społecznej.
+- **7)** informowania sądu o potrzebie umieszczenia dziecka w placówce działającej na podstawie przepisów ustawy z dnia 14 grudnia 2016 r. – Prawo oświatowe (Dz. U. z 2026 r. poz. 820 i 904), przepisów o działalności leczniczej lub o pomocy społecznej.
 
 **Art. 130.**
 
@@ -2240,7 +2236,7 @@ source: pdf
 
 **Art. 131.**
 
-1. Ocena sytuacji dziecka powinna być przeprowadzana w miarę potrzeb, jednak w przypadku dzieci w wieku poniżej 3 lat nie rzadziej niż co 3 miesiące, a w przypadku dzieci starszych nie rzadziej niż co 6 miesięcy.
+1. Ocena sytuacji dziecka powinna być przeprowadzana w miarę potrzeb, jednak w przypadku dzieci w wieku poniżej 3 lat nierzadziej niż co 3 miesiące, a w przypadku dzieci starszych nierzadziej niż co 6 miesięcy.
 
 2. Po dokonaniu oceny sytuacji dziecka organizator rodzinnej pieczy zastępczej formułuje na piśmie opinię dotyczącą zasadności dalszego pobytu dziecka w pieczy zastępczej, a następnie przekazuje ją do właściwego sądu oraz ośrodka adopcyjnego odpowiedzialnego za kwalifikację dziecka do przysposobienia krajowego.
 
@@ -2250,9 +2246,9 @@ source: pdf
 
 **Art. 134.**
 
-1. Organizator rodzinnej pieczy zastępczej dokonuje pierwszej oceny rodziny zastępczej albo prowadzącego rodzinny dom dziecka nie później niż przed upływem roku od umieszczenia pierwszego dziecka w rodzinie zastępczej albo rodzinnym domu dziecka.
+1. Organizator rodzinnej pieczy zastępczej dokonuje pierwszej oceny rodziny zastępczej albo prowadzącego rodzinny dom dziecka niepóźniej niż przed upływem roku od umieszczenia pierwszego dziecka w rodzinie zastępczej albo rodzinnym domu dziecka.
 
-2. Kolejna ocena jest dokonywana po upływie roku od dokonania pierwszej oceny, a następne nie rzadziej niż co 3 lata.
+2. Kolejna ocena jest dokonywana po upływie roku od dokonania pierwszej oceny, a następne nierzadziej niż co 3 lata.
 
 2a. Do ocen, o których mowa w ust. 1 i 2, rodzina zastępcza i prowadzący rodzinny dom dziecka mogą złożyć, w terminie 14 dni od dnia otrzymania oceny, zastrzeżenia do starosty.
 
@@ -2262,7 +2258,7 @@ source: pdf
 
 2d. W razie uwzględnienia zastrzeżeń przez starostę ocenę rodziny zastępczej albo prowadzącego rodzinny dom dziecka sporządza się po raz drugi. Do oceny sporządzonej po raz drugi przysługują zastrzeżenia na zasadach określonych w ust. 2a–2c.
 
-3. W przypadku negatywnej ostatecznej oceny rodziny zastępczej albo prowadzącego rodzinny dom dziecka, kolejna ocena jest dokonywana nie później niż w terminie 6 miesięcy od dnia dokonania tej oceny. W przypadku kolejnej negatywnej ostatecznej oceny organizator rodzinnej pieczy zastępczej kieruje do sądu wniosek o uchylenie postanowienia o umieszczeniu dziecka w rodzinie zastępczej albo rodzinnym domu dziecka.
+3. W przypadku negatywnej ostatecznej oceny rodziny zastępczej albo prowadzącego rodzinny dom dziecka, kolejna ocena jest dokonywana niepóźniej niż w terminie 6 miesięcy od dnia dokonania tej oceny. W przypadku kolejnej negatywnej ostatecznej oceny organizator rodzinnej pieczy zastępczej kieruje do sądu wniosek o uchylenie postanowienia o umieszczeniu dziecka w rodzinie zastępczej albo rodzinnym domu dziecka.
 
 4. W przypadku rodzin zastępczych zawodowych oraz rodzinnych domów dziecka w celu ustalenia zasadności przedłużenia okresu obowiązywania umowy, o której mowa odpowiednio w art. 54 lub art. 62, oceny dokonuje się także na trzy miesiące przed wygaśnięciem tej umowy.
 
@@ -2296,7 +2292,7 @@ source: pdf
 
 **Art. 138.**
 
-1. Zespół dokonuje okresowej oceny sytuacji dziecka w miarę potrzeb nie rzadziej niż co pół roku, a w przypadku dziecka w wieku poniżej 3 lat nie rzadziej niż co trzy miesiące.
+1. Zespół dokonuje okresowej oceny sytuacji dziecka w miarę potrzeb nierzadziej niż co pół roku, a w przypadku dziecka w wieku poniżej 3 lat nierzadziej niż co trzy miesiące.
 
 2. Po dokonaniu okresowej oceny sytuacji dziecka zespół formułuje na piśmie wniosek dotyczący zasadności dalszego pobytu dziecka w placówce i przesyła go do sądu oraz ośrodka adopcyjnego odpowiedzialnego za kwalifikację dziecka do przysposobienia krajowego.
 
@@ -2327,7 +2323,7 @@ source: pdf
 
 5. Opinie, o których mowa w ust. 1 pkt 1–5, organizator rodzinnej pieczy zastępczej, zespół do spraw okresowej oceny sytuacji dziecka umieszczonego w instytucjonalnej pieczy zastępczej oraz dyrektor placówki opiekuńczo-wychowawczej typu rodzinnego przekazuje właściwemu ośrodkowi adopcyjnemu.
 
-**Art. 139b.** Do ocen oraz zastrzeżeń, o których mowa w niniejszym rozdziale, przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572) nie stosuje się.
+**Art. 139b.** Do ocen oraz zastrzeżeń, o których mowa w niniejszym rozdziale, przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691) nie stosuje się.
 
 ### DZIAŁ IV Pomoc dla osób usamodzielnianych
 
@@ -2365,7 +2361,7 @@ source: pdf
 - **1)** okresy pobytu w domu pomocy społecznej dla dzieci i młodzieży niepełnosprawnych intelektualnie, domu dla matek z małoletnimi dziećmi i kobiet w ciąży oraz w okręgowym ośrodku wychowawczym, zakładzie poprawczym, schronisku dla nieletnich, specjalnym ośrodku szkolnowychowawczym, specjalnym ośrodku wychowawczym, młodzieżowym ośrodku socjoterapii, zapewniającym całodobową opiekę, i młodzieżowym ośrodku wychowawczym, jeżeli orzeczenie sądu o umieszczeniu w pieczy zastępczej nie zostało uchylone;
 - **2)** okres pobytu osoby pełnoletniej w rodzinie zastępczej, rodzinnym domu dziecka, placówce opiekuńczo-wychowawczej, na zasadach określonych w art. 37 ust. 2– 6;
 - **3)** okres pobytu na terytorium Rzeczypospolitej Polskiej w zagranicznej instytucjonalnej pieczy zastępczej;
-- **4)** okres pobytu na terytorium Rzeczypospolitej Polskiej pod opieką opiekuna tymczasowego, o którym mowa w art. 113 ustawy z dnia 13 czerwca 2003 r. o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2025 r. poz. 223, 389, 619, 621 i 1794 oraz z 2026 r. poz. 203), lub opiekuna wskazanego przez władze kraju pochodzenia, o którym mowa w art. 113a tej ustawy, jeżeli przed przybyciem na terytorium Rzeczypospolitej Polskiej małoletni był umieszczony w rodzinnej formie pieczy zastępczej na terytorium kraju pochodzenia i przybył do Rzeczypospolitej Polskiej z osobą sprawującą nad nim tę pieczę.
+- **4)** okres pobytu na terytorium Rzeczypospolitej Polskiej pod opieką opiekuna tymczasowego, o którym mowa w art. 113 ustawy z dnia 13 czerwca 2003 r. o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2026 r. poz. 862), lub opiekuna wskazanego przez władze kraju pochodzenia, o którym mowa w art. 113a tej ustawy, jeżeli przed przybyciem na terytorium Rzeczypospolitej Polskiej małoletni był umieszczony w rodzinnej formie pieczy zastępczej na terytorium kraju pochodzenia i przybył do Rzeczypospolitej Polskiej z osobą sprawującą nad nim tę pieczę.
 
 **Art. 141a.** Pomoc, o której mowa w art. 141, przysługuje osobom, o których mowa w art. 2 pkt 14 lit. a i pkt 15 lit. a ustawy z dnia 13 czerwca 2003 r. o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej.
 
@@ -2421,9 +2417,9 @@ source: pdf
 - **4)** na kursach, jeśli ich ukończenie jest zgodne z indywidualnym programem usamodzielnienia;
 - **5)** u pracodawcy w celu przygotowania zawodowego.
 
-2. Wysokość pomocy, o której mowa w ust. 1, wynosi nie mniej niż 500 zł miesięcznie.
+2. Wysokość pomocy, o której mowa w ust. 1, wynosi niemniej niż 500 zł miesięcznie.
 
-3. Pomoc, o której mowa w ust. 1, przyznaje się na czas nauki, nie dłużej jednak niż do ukończenia przez osobę usamodzielnianą 25. roku życia.
+3. Pomoc, o której mowa w ust. 1, przyznaje się na czas nauki, niedłużej jednak niż do ukończenia przez osobę usamodzielnianą 25. roku życia.
 
 4. Pomoc, o której mowa w ust. 1, przysługuje w czasie trwania odpowiednio roku szkolnego, roku akademickiego, kursu albo przygotowania zawodowego.
 
@@ -2457,19 +2453,19 @@ source: pdf
 
 1. Wysokość pomocy na usamodzielnienie wynosi:
 
-- **1)** w przypadku osoby usamodzielnianej opuszczającej rodzinę zastępczą spokrewnioną – nie mniej niż 3300 zł , jeżeli przebywała w pieczy zastępczej przez okres co najmniej 3 lat;
+- **1)** w przypadku osoby usamodzielnianej opuszczającej rodzinę zastępczą spokrewnioną – niemniej niż 3300 zł , jeżeli przebywała w pieczy zastępczej przez okres co najmniej 3 lat;
 - **2)** w przypadku osoby usamodzielnianej opuszczającej rodzinę zastępczą niezawodową, rodzinę zastępczą zawodową, rodzinny dom dziecka, placówkę opiekuńczo-wychowawczą lub regionalną placówkę opiekuńczo-terapeutyczną:
-    - **a)** nie mniej niż 6600 zł – jeżeli przebywała w pieczy zastępczej przez okres powyżej 3 lat,
-    - **b)** nie mniej niż 3300 zł – jeżeli przebywała w pieczy zastępczej przez okres od 2 do 3 lat,
-    - **c)** nie mniej niż 1650 zł – jeżeli przebywała w pieczy zastępczej przez okres poniżej 2 lat, nie krócej jednak niż przez okres roku.
+    - **a)** niemniej niż 6600 zł – jeżeli przebywała w pieczy zastępczej przez okres powyżej 3 lat,
+    - **b)** niemniej niż 3300 zł – jeżeli przebywała w pieczy zastępczej przez okres od 2 do 3 lat,
+    - **c)** niemniej niż 1650 zł – jeżeli przebywała w pieczy zastępczej przez okres poniżej 2 lat, niekrócej jednak niż przez okres roku.
 
-2. Pomoc na usamodzielnienie może zostać wypłacona, w zależności od ustaleń indywidualnego programu usamodzielniania, jednorazowo lub w ratach, nie później jednak niż do ukończenia przez osobę usamodzielnianą 26. roku życia.
+2. Pomoc na usamodzielnienie może zostać wypłacona, w zależności od ustaleń indywidualnego programu usamodzielniania, jednorazowo lub w ratach, niepóźniej jednak niż do ukończenia przez osobę usamodzielnianą 26. roku życia.
 
 3. W przypadku gdy osoba usamodzielniana otrzymuje pomoc na kontynuowanie nauki, pomoc na usamodzielnienie jest wypłacana po zakończeniu pobierania pomocy na kontynuowanie nauki. W uzasadnionych przypadkach pomoc na usamodzielnienie może zostać wypłacona w trakcie wypłacania pomocy na kontynuowanie nauki.
 
 **Art. 150.**
 
-1. Pomoc na zagospodarowanie jest wypłacana jednorazowo, nie później niż do ukończenia przez osobę usamodzielnianą 26. roku życia, w wysokości nie niższej niż 1500 zł , a w przypadku osoby legitymującej się orzeczeniem o umiarkowanym albo znacznym stopniu niepełnosprawności w wysokości nie niższej niż 3000 zł .
+1. Pomoc na zagospodarowanie jest wypłacana jednorazowo, niepóźniej niż do ukończenia przez osobę usamodzielnianą 26. roku życia, w wysokości nieniższej niż 1500 zł , a w przypadku osoby legitymującej się orzeczeniem o umiarkowanym albo znacznym stopniu niepełnosprawności w wysokości nieniższej niż 3000 zł .
 
 2. Pomoc na zagospodarowanie może być przyznana w formie rzeczowej.
 
@@ -2723,7 +2719,7 @@ source: pdf
 
 10. W przypadku nieznalezienia kandydata do przysposobienia dziecka w terminie 55 dni od dnia wysłania przez ośrodek adopcyjny prowadzący wojewódzki bank danych, o którym mowa w ust. 6, dokumentacji kwalifikacyjnej do ośrodków adopcyjnych na terenie województwa oraz do ośrodków adopcyjnych prowadzących wojewódzkie banki danych w pozostałych województwach, ośrodek adopcyjny prowadzący wojewódzki bank danych, o którym mowa w ust. 6, w terminie 3 dni roboczych, przekazuje dokumentację kwalifikacyjną dziecka ośrodkowi adopcyjnemu prowadzącemu centralny bank danych.
 
-10a. Ośrodek adopcyjny odpowiedzialny za kwalifikację dziecka do przysposobienia krajowego jest obowiązany do analizy sytuacji dziecka nie rzadziej niż co 3 miesiące – w przypadku dzieci w wieku poniżej 3. roku życia, a w przypadku dzieci w wieku powyżej 3. roku życia – nie rzadziej niż co 6 miesięcy. W przypadku zmian w sytuacji dziecka ośrodek adopcyjny odpowiedzialny za kwalifikację dziecka do przysposobienia krajowego aktualizuje dokumentację kwalifikacyjną i przesyła ją do właściwego miejscowo ośrodka adopcyjnego prowadzącego wojewódzki bank danych oraz do centralnego banku danych. Właściwe miejscowo ośrodki adopcyjne są obowiązane do uzupełnienia dotychczasowej dokumentacji o zaktualizowaną dokumentację kwalifikacyjną. Przepis ust. 7 stosuje się odpowiednio.
+10a. Ośrodek adopcyjny odpowiedzialny za kwalifikację dziecka do przysposobienia krajowego jest obowiązany do analizy sytuacji dziecka nierzadziej niż co 3 miesiące – w przypadku dzieci w wieku poniżej 3. roku życia, a w przypadku dzieci w wieku powyżej 3. roku życia – nierzadziej niż co 6 miesięcy. W przypadku zmian w sytuacji dziecka ośrodek adopcyjny odpowiedzialny za kwalifikację dziecka do przysposobienia krajowego aktualizuje dokumentację kwalifikacyjną i przesyła ją do właściwego miejscowo ośrodka adopcyjnego prowadzącego wojewódzki bank danych oraz do centralnego banku danych. Właściwe miejscowo ośrodki adopcyjne są obowiązane do uzupełnienia dotychczasowej dokumentacji o zaktualizowaną dokumentację kwalifikacyjną. Przepis ust. 7 stosuje się odpowiednio.
 
 11. Ośrodek adopcyjny prowadzący centralny bank danych, na podstawie opinii, o której mowa w art. 139a ust. 1 pkt 3, w terminie 7 dni roboczych od dnia otrzymania dokumentacji kwalifikacyjnej, dokonuje kwalifikacji dziecka do przysposobienia międzynarodowego oraz sporządza dokument potwierdzający zakwalifikowanie dziecka do przysposobienia międzynarodowego. Dokonując kwalifikacji dziecka do przysposobienia międzynarodowego, ośrodek adopcyjny prowadzący centralny bank danych może zasięgać opinii ministra właściwego do spraw rodziny.
 
@@ -2739,7 +2735,7 @@ source: pdf
 
 17. Ośrodek adopcyjny upoważniony do współpracy z organami centralnymi innych państw lub z licencjonowanymi przez rządy innych państw organizacjami lub ośrodkami adopcyjnymi, po znalezieniu kandydata mającego miejsce zamieszkania poza granicami Rzeczypospolitej Polskiej, sporządza dokument potwierdzający dobór kandydata do przysposobienia dziecka.
 
-18. W przypadku gdy miejscem zamieszkania kandydata do przysposobienia dziecka jest państwo strona Konwencji z dnia 29 maja 1993 r. o ochronie dzieci i współpracy w dziedzinie przysposobienia międzynarodowego (Dz. U. z 2000 r. poz. 448 oraz z 2002 r. poz. 17), ośrodek adopcyjny upoważniony do współpracy z organami centralnymi innych państw lub z licencjonowanymi przez rządy innych państw organizacjami lub ośrodkami adopcyjnymi przekazuje dokumentację kwalifikacyjną, dokument potwierdzający zakwalifikowanie dziecka do przysposobienia międzynarodowego oraz dokumentację dotyczącą kandydatów do przysposobienia dziecka organowi centralnemu, o którym mowa w art. 187 ust. 1 pkt 9, w celu wydania przez ten organ rozstrzygnięcia w przedmiocie zgody, o której mowa w art. 17 Konwencji z dnia 29 maja 1993 r. o ochronie dzieci i współpracy w dziedzinie przysposobienia międzynarodowego.
+18. W przypadku gdy miejscem zamieszkania kandydata do przysposobienia dziecka jest państwo strona Konwencji z dnia 29 maja 1993 r. o ochronie dzieci i współpracy w dziedzinie przysposobienia międzynarodowego (Dz. U. z 2000 r. poz. 448 i 449 oraz z 2002 r. poz. 17), ośrodek adopcyjny upoważniony do współpracy z organami centralnymi innych państw lub z licencjonowanymi przez rządy innych państw organizacjami lub ośrodkami adopcyjnymi przekazuje dokumentację kwalifikacyjną, dokument potwierdzający zakwalifikowanie dziecka do przysposobienia międzynarodowego oraz dokumentację dotyczącą kandydatów do przysposobienia dziecka organowi centralnemu, o którym mowa w art. 187 ust. 1 pkt 9, w celu wydania przez ten organ rozstrzygnięcia w przedmiocie zgody, o której mowa w art. 17 Konwencji z dnia 29 maja 1993 r. o ochronie dzieci i współpracy w dziedzinie przysposobienia międzynarodowego.
 
 19. Rozstrzygając w przedmiocie zgody, o której mowa w art. 17 Konwencji z dnia 29 maja 1993 r. o ochronie dzieci i współpracy w dziedzinie przysposobienia międzynarodowego organ centralny, o którym mowa w art. 187 ust. 1 pkt 9, przed wydaniem tej zgody, może żądać uzupełnienia lub aktualizacji dokumentacji kwalifikacyjnej oraz dokumentacji dotyczącej kandydatów do przysposobienia dziecka.
 
@@ -2886,7 +2882,7 @@ source: pdf
 
 8. Informacje składane przez kandydata do przysposobienia dziecka są składane pod rygorem odpowiedzialności karnej za składanie fałszywych zeznań. Przedstawiający informacje jest obowiązany do zawarcia w nich klauzuli następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych zeznań.
 
-9. Ośrodek adopcyjny przeprowadza wstępną ocenę kandydata do przysposobienia dziecka oraz umożliwia mu rozpoczęcie szkolenia w terminie nie dłuższym niż 4 miesiące od dnia złożenia wniosku, o którym mowa w ust. 6, wraz z dokumentami, o których mowa w ust. 7.
+9. Ośrodek adopcyjny przeprowadza wstępną ocenę kandydata do przysposobienia dziecka oraz umożliwia mu rozpoczęcie szkolenia w terminie niedłuższym niż 4 miesiące od dnia złożenia wniosku, o którym mowa w ust. 6, wraz z dokumentami, o których mowa w ust. 7.
 
 10. Po przeprowadzeniu wstępnej oceny kandydata do przysposobienia dziecka ośrodek adopcyjny sporządza dokument potwierdzający przeprowadzenie wstępnej oceny, który zawiera w szczególności wskazanie, czy wstępna ocena jest pozytywna czy negatywna. Dokument potwierdzający przeprowadzenie wstępnej oceny jest wydawany pisemnie w postaci papierowej lub elektronicznej.
 
@@ -2919,7 +2915,7 @@ source: pdf
 
 **Art. 174.**
 
-1. Ośrodki adopcyjne, o których mowa w art. 162, art. 163 i art. 168 ust. 2, przekazują ministrowi właściwemu do spraw rodziny, za pośrednictwem marszałka województwa, zgodnie ze wzorami udostępnionymi drogą elektroniczną przez tego ministra, nie rzadziej niż co 6 miesięcy, informacje o realizacji powierzonych zadań.
+1. Ośrodki adopcyjne, o których mowa w art. 162, art. 163 i art. 168 ust. 2, przekazują ministrowi właściwemu do spraw rodziny, za pośrednictwem marszałka województwa, zgodnie ze wzorami udostępnionymi drogą elektroniczną przez tego ministra, nierzadziej niż co 6 miesięcy, informacje o realizacji powierzonych zadań.
 
 2. Marszałek województwa przekazuje informacje, o których mowa w ust. 1, w wersji elektronicznej, z zastosowaniem systemu teleinformatycznego, o którym mowa w art. 187 ust. 3.
 
@@ -3141,8 +3137,8 @@ source: pdf
     - **b)** doręczanie decyzji, informacji, postanowień, zawiadomień, wezwań, zaświadczeń i innych pism w sprawie świadczeń – odbywają się wyłącznie w drodze elektronicznej, za pomocą systemów teleinformatycznych określonych w przepisach wydanych na podstawie ust. 2;
 
 - **2)** decyzje, informacje, postanowienia, zawiadomienia, wezwania, zaświadczenia i inne pisma w sprawie świadczeń przyznanych na podstawie programu, o którym mowa w ust. 1, opatruje się kwalifikowanym podpisem elektronicznym, podpisem zaufanym, podpisem osobistym, kwalifikowaną pieczęcią elektroniczną organu realizującego świadczenia albo zamieszcza się w nich imię, nazwisko i stanowisko służbowe osoby upoważnionej do ich wydania;
-- **3)** prawo do świadczeń przyznanych na podstawie programu, o którym mowa w ust. 1, przysługuje tylko tym cudzoziemcom, o których mowa w art. 5 ust. 1 pkt 3–5, którzy spełniają warunki dotyczące aktywności zawodowej lub podlegania ubezpieczeniu zdrowotnemu, wymagane zgodnie z ustawą z dnia 11 lutego 2016 r. o pomocy państwa w wychowywaniu dzieci (Dz. U. z 2024 r. poz. 1576 oraz z 2025 r. poz. 619 i 1301);
-- **4)** prawo do świadczeń przyznanych na podstawie programu, o którym mowa w ust. 1, przysługuje tylko tym cudzoziemcom przebywającym na terytorium Rzeczypospolitej Polskiej na podstawie art. 106 ustawy z dnia 13 czerwca 2003 r. o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej lub przepisów wydanych na podstawie art. 107 ust. 1 tej ustawy, o ile posiadają numer PESEL ze statusem UKR, o którym mowa w art. 8 pkt 24a lit. d ustawy z dnia 24 września 2010 r. o ewidencji ludności (Dz. U. z 2025 r. poz. 274, z późn. zm. ), którzy spełniają warunki dotyczące aktywności zawodowej lub podlegania ubezpieczeniu zdrowotnemu, wymagane zgodnie z ustawą z dnia 11 lutego 2016 r. o pomocy państwa w wychowywaniu dzieci.
+- **3)** prawo do świadczeń przyznanych na podstawie programu, o którym mowa w ust. 1, przysługuje tylko tym cudzoziemcom, o których mowa w art. 5 ust. 1 pkt 3–5, którzy spełniają warunki dotyczące aktywności zawodowej lub podlegania ubezpieczeniu zdrowotnemu, wymagane zgodnie z ustawą z dnia 11 lutego 2016 r. o pomocy państwa w wychowywaniu dzieci (Dz. U. z 2026 r. poz. 508);
+- **4)** prawo do świadczeń przyznanych na podstawie programu, o którym mowa w ust. 1, przysługuje tylko tym cudzoziemcom przebywającym na terytorium Rzeczypospolitej Polskiej na podstawie art. 106 ustawy z dnia 13 czerwca 2003 r. o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej lub przepisów wydanych na podstawie art. 107 ust. 1 tej ustawy, o ile posiadają numer PESEL ze statusem UKR, o którym mowa w art. 8 pkt 24a lit. d ustawy z dnia 24 września 2010 r. o ewidencji ludności (Dz. U. z 2026 r. poz. 384), którzy spełniają warunki dotyczące aktywności zawodowej lub podlegania ubezpieczeniu zdrowotnemu, wymagane zgodnie z ustawą z dnia 11 lutego 2016 r. o pomocy państwa w wychowywaniu dzieci.
 
 2b. Składanie wniosku i załączników do wniosku o przyznanie świadczeń na podstawie programu, o którym mowa w ust. 1, a także wnoszenie innych pism w sprawie tych świadczeń, doręczanie decyzji, informacji, postanowień, zawiadomień, wezwań, zaświadczeń i innych pism w sprawie świadczeń na podstawie programu, o którym mowa w ust. 1, odbywają się wyłącznie w drodze elektronicznej, jeżeli Rada Ministrów tak postanowi w przepisach wydanych na podstawie ust. 2.
 
@@ -3175,7 +3171,7 @@ source: pdf
 
 3. Program, o którym mowa w ust. 1, jest finansowany z dotacji celowej z budżetu państwa.
 
-4. Do udzielania dotacji celowej z budżetu państwa na realizację programu, o którym mowa w ust. 1, nie stosuje się przepisu art. 128 ust. 2 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2024 r. poz. 1530, 1572, 1717 i 1756).
+4. Do udzielania dotacji celowej z budżetu państwa na realizację programu, o którym mowa w ust. 1, nie stosuje się przepisu art. 128 ust. 2 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, z późn. zm. ).
 
 5. Środki z programu, o którym mowa w ust. 1, przeznacza się w całości na zwiększenie wynagrodzeń pracowników oraz pokrycie kosztów składek od tych wynagrodzeń.
 
@@ -3194,7 +3190,7 @@ source: pdf
 
 2. Do zlecania realizacji zadań, o których mowa w ust. 1, stosuje się ustawę z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie.
 
-**Art. 190a.** Sądy, organy i jednostki organizacyjne są obowiązane niezwłocznie, nie później jednak niż w terminie 7 dni, udostępnić lub udzielić na wniosek podmiotu realizującego zadania w zakresie wspierania rodziny i systemu pieczy zastępczej niezbędnych informacji, które mają znaczenie w realizacji zadań wynikających z niniejszej ustawy.
+**Art. 190a.** Sądy, organy i jednostki organizacyjne są obowiązane niezwłocznie, niepóźniej jednak niż w terminie 7 dni, udostępnić lub udzielić na wniosek podmiotu realizującego zadania w zakresie wspierania rodziny i systemu pieczy zastępczej niezbędnych informacji, które mają znaczenie w realizacji zadań wynikających z niniejszej ustawy.
 
 ### DZIAŁ VII Zasady finansowania wspierania rodziny i systemu pieczy zastępczej
 
@@ -3327,9 +3323,9 @@ source: pdf
 
 1. Średnie miesięczne wydatki przeznaczone na utrzymanie dziecka w placówce opiekuńczo-wychowawczej, regionalnej placówce opiekuńczo-terapeutycznej oraz interwencyjnym ośrodku preadopcyjnym stanowi kwota rocznych wydatków przeznaczonych na działalność tej placówki lub ośrodka wynikająca z utrzymania dzieci z poprzedniego roku kalendarzowego, bez wydatków inwestycyjnych, powiększona o prognozowany średnioroczny wskaźnik cen towarów i usług konsumpcyjnych ogółem, przyjęty w ustawie budżetowej na dany rok kalendarzowy, podzielona przez liczbę miejsc w placówce lub ośrodku, ustaloną jako sumę rzeczywistej liczby dzieci w poszczególnych miesiącach poprzedniego roku kalendarzowego.
 
-2. Ustalając średnie miesięczne wydatki przeznaczone na utrzymanie dziecka, o których mowa w ust. 1, uwzględnia się odpowiednio wydatki przeznaczone na działalność jednostki obsługującej, o której mowa w ustawie z dnia 5 czerwca 1998 r. o samorządzie powiatowym (Dz. U. z 2024 r. poz. 107), i jednostki, której zlecono realizację obsługi placówek opiekuńczo-wychowawczych na podstawie art. 94.
+2. Ustalając średnie miesięczne wydatki przeznaczone na utrzymanie dziecka, o których mowa w ust. 1, uwzględnia się odpowiednio wydatki przeznaczone na działalność jednostki obsługującej, o której mowa w ustawie z dnia 5 czerwca 1998 r. o samorządzie powiatowym (Dz. U. z 2025 r. poz. 1684 oraz z 2026 r. poz. 252 i 912), i jednostki, której zlecono realizację obsługi placówek opiekuńczo-wychowawczych na podstawie art. 94.
 
-3. Średnie miesięczne wydatki przeznaczone na utrzymanie dziecka w placówce opiekuńczo-wychowawczej są ustalane przez starostę, a w przypadku regionalnych placówek opiekuńczo-terapeutycznych oraz interwencyjnych ośrodków preadopcyjnych przez marszałka województwa, i ogłaszane odpowiednio przez starostę lub marszałka województwa w wojewódzkim dzienniku urzędowym, nie później niż do dnia 31 marca danego roku.
+3. Średnie miesięczne wydatki przeznaczone na utrzymanie dziecka w placówce opiekuńczo-wychowawczej są ustalane przez starostę, a w przypadku regionalnych placówek opiekuńczo-terapeutycznych oraz interwencyjnych ośrodków preadopcyjnych przez marszałka województwa, i ogłaszane odpowiednio przez starostę lub marszałka województwa w wojewódzkim dzienniku urzędowym, niepóźniej niż do dnia 31 marca danego roku.
 
 4. Ogłoszenie, o którym mowa w ust. 3, stanowi podstawę do ustalenia odpłatności za pobyt dziecka w placówce opiekuńczo-wychowawczej, regionalnej placówce opiekuńczo-terapeutycznej oraz interwencyjnym ośrodku preadopcyjnym od następnego miesiąca przypadającego po miesiącu, w którym zostało opublikowane. Do tego czasu odpłatność za pobyt w placówce opiekuńczo-wychowawczej, regionalnej placówce opiekuńczo-terapeutycznej oraz interwencyjnym ośrodku preadopcyjnym ustala się na podstawie ogłoszenia z roku poprzedniego.
 
@@ -3354,7 +3350,7 @@ source: pdf
 - **5)** termin zwrotu niewykorzystanej części dotacji, przy czym termin ten nie może być dłuższy niż 15 dni od określonego w umowie dnia wykonania zadania;
 - **6)** tryb kontroli wykonania zadania.
 
-4. W ustawie budżetowej corocznie przeznacza się na dofinansowanie, o którym mowa w ust. 1, środki Funduszu Pracy w kwocie nie większej niż 85 mln zł.
+4. W ustawie budżetowej corocznie przeznacza się na dofinansowanie, o którym mowa w ust. 1, środki Funduszu Pracy w kwocie niewiększej niż 85 mln zł.
 
 4a. Dofinansowanie, o którym mowa w ust. 1, może być, w całości lub w części, przeznaczone na dodatki do wynagrodzeń dla rodzin zastępczych zawodowych i prowadzących rodzinne domy dziecka oraz pokrycie kosztów składek od tych dodatków.
 
@@ -3364,7 +3360,7 @@ source: pdf
 
 6. Wojewoda przekazuje środki Funduszu Pracy, o których mowa w ust. 5, powiatom na podstawie zawartej umowy. Przepisy ust. 3 stosuje się odpowiednio.
 
-7. Środki Funduszu Pracy przekazane powiatom na realizację dofinansowania, o którym mowa w ust. 1, stanowią dochód powiatu, o którym mowa w art. 10 ust. 3 ustawy z dnia 1 października 2024 r. o dochodach jednostek samorządu terytorialnego (Dz. U. poz. 1572 i 1717).
+7. Środki Funduszu Pracy przekazane powiatom na realizację dofinansowania, o którym mowa w ust. 1, stanowią dochód powiatu, o którym mowa w art. 10 ust. 3 ustawy z dnia 1 października 2024 r. o dochodach jednostek samorządu terytorialnego (Dz. U. poz. 1572 i 1717, z 2025 r. poz. 1659 oraz z 2026 r. poz. 875).
 
 8. Do środków Funduszu Pracy, przeznaczonych na realizację dofinansowania, o którym mowa w ust. 1, stosuje się odpowiednio art. 57, art. 168 i art. 169 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych, z tym że organem właściwym do umarzania, odraczania terminów lub rozkładania na raty spłat należności Funduszu Pracy, a także wydania decyzji o zwrocie w związku z niewykorzystaniem środków, wykorzystaniem środków niezgodnie z przeznaczeniem albo pobrania ich nienależnie lub w nadmiernej wysokości, jest wojewoda.
 
@@ -3406,7 +3402,7 @@ source: pdf
 - **1)** tytuł zawodowy magistra na kierunku prawo, administracja, pedagogika, pedagogika specjalna, psychologia, nauki o rodzinie lub na innym kierunku, którego program obejmuje resocjalizację, pracę socjalną, pedagogikę opiekuńczo-wychowawczą;
 - **2)** co najmniej trzyletni staż pracy w zawodzie pedagoga lub psychologa albo w zakresie resocjalizacji lub co najmniej trzyletni staż pracy z dziećmi lub rodziną w jednostkach organizacyjnych wspierania rodziny i systemu pieczy zastępczej lub innych instytucjach zajmujących się problematyką dziecka i rodziny.
 
-4. Do kontroli spraw, w przypadku których zachodzi konieczność zapoznania się z informacjami niejawnymi, kontrolujący inspektor powinien posiadać poświadczenie bezpieczeństwa upoważniające do dostępu do informacji niejawnych, uzyskane na podstawie przepisów ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych (Dz. U. z 2024 r. poz. 632 i 1222).
+4. Do kontroli spraw, w przypadku których zachodzi konieczność zapoznania się z informacjami niejawnymi, kontrolujący inspektor powinien posiadać poświadczenie bezpieczeństwa upoważniające do dostępu do informacji niejawnych, uzyskane na podstawie przepisów ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych (Dz. U. z 2025 r. poz. 1209).
 
 **Art. 197c.**
 
@@ -3434,7 +3430,7 @@ source: pdf
 
 1. W przypadku niepodjęcia lub niewykonania czynności wynikających z zaleceń pokontrolnych, mających na celu ograniczenie lub likwidację stwierdzonych istotnych uchybień lub nieprawidłowości w funkcjonowaniu placówki opiekuńczo-wychowawczej, regionalnej placówki opiekuńczo-terapeutycznej lub interwencyjnego ośrodka preadopcyjnego, wojewoda może orzec o czasowym lub stałym cofnięciu zezwolenia na prowadzenie tej placówki lub ośrodka.
 
-2. Jeżeli w wyniku przeprowadzonych czynności, o których mowa w art. 197a ust. 1, zostały ujawnione rażące zaniedbania lub zaniechania realizacji obowiązków ustawowych, wojewoda może wezwać jednostkę samorządu terytorialnego do wyznaczenia wykonawcy zastępczego, w terminie nie dłuższym niż 2 miesiące od dnia otrzymania wezwania.
+2. Jeżeli w wyniku przeprowadzonych czynności, o których mowa w art. 197a ust. 1, zostały ujawnione rażące zaniedbania lub zaniechania realizacji obowiązków ustawowych, wojewoda może wezwać jednostkę samorządu terytorialnego do wyznaczenia wykonawcy zastępczego, w terminie niedłuższym niż 2 miesiące od dnia otrzymania wezwania.
 
 3. W przypadku niewyznaczenia przez jednostkę samorządu terytorialnego wykonawcy zastępczego w terminie, o którym mowa w ust. 2, wojewoda może wystąpić do sądu administracyjnego ze skargą na bezczynność organu jednostki samorządu terytorialnego.
 
@@ -3487,7 +3483,7 @@ source: pdf
 - **3)** zawodowe niespokrewnione z dzieckiem specjalistyczne rodziny zastępcze stają się rodzinami zastępczymi zawodowymi specjalistycznymi, w rozumieniu niniejszej ustawy;
 - **4)** zawodowe niespokrewnione z dzieckiem rodziny zastępcze o charakterze pogotowia rodzinnego stają się rodzinami zastępczymi zawodowymi pełniącymi funkcję pogotowia rodzinnego, w rozumieniu niniejszej ustawy.
 
-2. Umowy o pełnienie funkcji zawodowej niespokrewnionej z dzieckiem rodziny zastępczej lub zawodowej niespokrewnionej z dzieckiem rodziny zastępczej o charakterze pogotowia rodzinnego, zawarte na podstawie przepisów dotychczasowych, zachowują ważność do czasu ich wygaśnięcia lub rozwiązania lub do czasu zawarcia umowy na podstawie przepisów niniejszej ustawy, nie dłużej jednak niż przez okres 3 miesięcy od dnia wejścia w życie niniejszej ustawy.
+2. Umowy o pełnienie funkcji zawodowej niespokrewnionej z dzieckiem rodziny zastępczej lub zawodowej niespokrewnionej z dzieckiem rodziny zastępczej o charakterze pogotowia rodzinnego, zawarte na podstawie przepisów dotychczasowych, zachowują ważność do czasu ich wygaśnięcia lub rozwiązania lub do czasu zawarcia umowy na podstawie przepisów niniejszej ustawy, niedłużej jednak niż przez okres 3 miesięcy od dnia wejścia w życie niniejszej ustawy.
 
 3. Przed upływem terminu, o którym mowa w ust. 2, starosta na wniosek rodziny zastępczej zawiera umowę, o której mowa w art. 54.
 
@@ -3495,7 +3491,7 @@ source: pdf
 
 - **1)** pomocy pieniężnej na częściowe pokrycie kosztów utrzymania dziecka umieszczonego w rodzinie zastępczej,
 - **2)** opłaty za pobyt w rodzinie zastępczej dziecka lub osoby pełnoletniej, przebywającej w rodzinie zastępczej do czasu ukończenia szkoły, w której rozpoczęła naukę przed osiągnięciem pełnoletności, ponoszonej przez rodziców,
-- **3)** opłaty za pobyt w całodobowej placówce opiekuńczo-wychowawczej dziecka lub osoby pełnoletniej, przebywającej w całodobowej placówce opiekuńczo-wychowawczej do czasu ukończenia szkoły, w której rozpoczęła naukę przed osiągnięciem pełnoletności, ponoszonej przez rodziców – zachowują moc do dnia wygaśnięcia, nie dłużej jednak niż przez okres 3 miesięcy od dnia wejścia w życie niniejszej ustawy.
+- **3)** opłaty za pobyt w całodobowej placówce opiekuńczo-wychowawczej dziecka lub osoby pełnoletniej, przebywającej w całodobowej placówce opiekuńczo-wychowawczej do czasu ukończenia szkoły, w której rozpoczęła naukę przed osiągnięciem pełnoletności, ponoszonej przez rodziców – zachowują moc do dnia wygaśnięcia, niedłużej jednak niż przez okres 3 miesięcy od dnia wejścia w życie niniejszej ustawy.
 
 5. Sprawy o wynagrodzenia, dodatki oraz świadczenia na pokrycie kosztów utrzymania dziecka lub osoby przebywającej w rodzinie zastępczej lub placówce opiekuńczo-wychowawczej typu rodzinnego, do których prawo powstało przed dniem wejścia w życie niniejszej ustawy, podlegają, z zastrzeżeniem ust. 9, rozpatrzeniu na zasadach i w trybie określonych w przepisach dotychczasowych, na wniosek osoby otrzymującej te świadczenia, dodatki i wynagrodzenia. Przepisy art. 193 i art. 194 stosuje się odpowiednio.
 
@@ -3511,7 +3507,7 @@ source: pdf
 
 **Art. 227.**
 
-1. Programy szkoleń dla kandydatów do pełnienia funkcji rodziny zastępczej lub prowadzenia placówek rodzinnych zatwierdzone na podstawie przepisów dotychczasowych, obowiązują do dnia zatwierdzenia odpowiedniego programu na podstawie niniejszej ustawy, nie dłużej jednak niż przez okres 2 lat od dnia wejścia w życie niniejszej ustawy.
+1. Programy szkoleń dla kandydatów do pełnienia funkcji rodziny zastępczej lub prowadzenia placówek rodzinnych zatwierdzone na podstawie przepisów dotychczasowych, obowiązują do dnia zatwierdzenia odpowiedniego programu na podstawie niniejszej ustawy, niedłużej jednak niż przez okres 2 lat od dnia wejścia w życie niniejszej ustawy.
 
 2. Do osób, które uzyskały świadectwo ukończenia szkolenia dla kandydatów do pełnienia funkcji rodziny zastępczej lub prowadzenia placówek rodzinnych, prowadzonych na podstawie przepisów dotychczasowych nie stosuje się przepisu art. 44 ust. 1.
 
@@ -3521,13 +3517,13 @@ source: pdf
 
 2. Jednostki samorządu terytorialnego prowadzące placówki, o których mowa w ust. 1, są obowiązane dostosować organizację, zasady i warunki funkcjonowania tych placówek do wymagań określonych na podstawie przepisów niniejszej ustawy w terminie 36 miesięcy od dnia wejścia w życie niniejszej ustawy.
 
-3. Niepubliczne placówki opiekuńczo-wychowawcze wsparcia dziennego, działające na podstawie przepisów dotychczasowych, funkcjonują nie dłużej niż przez okres 42 miesięcy od dnia wejścia w życie niniejszej ustawy.
+3. Niepubliczne placówki opiekuńczo-wychowawcze wsparcia dziennego, działające na podstawie przepisów dotychczasowych, funkcjonują niedłużej niż przez okres 42 miesięcy od dnia wejścia w życie niniejszej ustawy.
 
 4. Do placówek, o których mowa w ust. 3, stosuje się przepisy dotychczasowe.
 
 5. Po upływie terminu, o którym mowa w ust. 3, placówki opiekuńczo-wychowawcze wsparcia dziennego mogą prowadzić działalność, jeżeli zapewnią dzieciom bezpieczne i higieniczne warunki pobytu, co zostanie stwierdzone przez wójta w terminie, o którym mowa w ust. 3.
 
-6. Podmiot prowadzący placówkę, o której mowa w ust. 3, przekazuje wójtowi dokumentację dotyczącą sprawowanej opieki nad dziećmi niezwłocznie po zaprzestaniu działalności, nie później jednak niż w terminie 14 dni.
+6. Podmiot prowadzący placówkę, o której mowa w ust. 3, przekazuje wójtowi dokumentację dotyczącą sprawowanej opieki nad dziećmi niezwłocznie po zaprzestaniu działalności, niepóźniej jednak niż w terminie 14 dni.
 
 **Art. 229.**
 
@@ -3547,15 +3543,15 @@ source: pdf
 
 8. Do placówek, o których mowa w ust. 1–4 i 7, w okresie 12 miesięcy od dnia wejścia w życie niniejszej ustawy, stosuje się przepisy dotychczasowe.
 
-9. Umowy o realizację zadania, którego przedmiotem jest prowadzenie niepublicznych placówek, o których mowa w ust. 1–4 i 7, zachowują moc do czasu wygaśnięcia lub rozwiązania, nie dłużej jednak niż przez okres 5 lat od dnia wejścia w życie niniejszej ustawy.
+9. Umowy o realizację zadania, którego przedmiotem jest prowadzenie niepublicznych placówek, o których mowa w ust. 1–4 i 7, zachowują moc do czasu wygaśnięcia lub rozwiązania, niedłużej jednak niż przez okres 5 lat od dnia wejścia w życie niniejszej ustawy.
 
-10. W przypadku zakończenia działalności placówki, o której mowa w ust. 1–7, podmiot prowadzący tę placówkę przekazuje powiatowemu centrum pomocy rodzinie, nie później niż w dniu oddania dziecka, dokumentację dotyczącą sprawowanej opieki nad dzieckiem.
+10. W przypadku zakończenia działalności placówki, o której mowa w ust. 1–7, podmiot prowadzący tę placówkę przekazuje powiatowemu centrum pomocy rodzinie, niepóźniej niż w dniu oddania dziecka, dokumentację dotyczącą sprawowanej opieki nad dzieckiem.
 
 11. Powiatowe centrum pomocy rodzinie niezwłocznie przekazuje dokumentację, o której mowa w ust. 10, odpowiednio rodzinie zastępczej, prowadzącemu rodzinny dom dziecka, dyrektorowi placówki opiekuńczo-wychowawczej lub dyrektorowi regionalnej placówki opiekuńczo-terapeutycznej, które przyjęły dziecko.
 
 **Art. 230.**
 
-1. Liczba dzieci umieszczonych w placówkach opiekuńczo-wychowawczych, o których mowa w art. 229 ust. 1–3, po upływie okresu, o którym mowa w art. 229 ust. 8, nie dłużej jednak niż do dnia 1 stycznia 2021 r., nie może być wyższa niż 30. Przepisy art. 103 ust. 3 stosuje się odpowiednio.
+1. Liczba dzieci umieszczonych w placówkach opiekuńczo-wychowawczych, o których mowa w art. 229 ust. 1–3, po upływie okresu, o którym mowa w art. 229 ust. 8, niedłużej jednak niż do dnia 1 stycznia 2021 r., nie może być wyższa niż 30. Przepisy art. 103 ust. 3 stosuje się odpowiednio.
 
 2. W przypadku gdy umieszczone w placówkach, o których mowa w art. 229 ust. 1–3, dziecko lub osoba, która osiągnęła pełnoletność przebywając w pieczy zastępczej, o której mowa w art. 37 ust. 2, zostały umieszczone w:
 
@@ -3607,7 +3603,7 @@ source: pdf
 
 **Art. 234.**
 
-1. Zawodowe niespokrewnione z dzieckiem wielodzietne rodziny zastępcze działające na podstawie przepisów dotychczasowych funkcjonują do czasu wygaśnięcia lub rozwiązania umowy zawartej na podstawie przepisów dotychczasowych, nie dłużej jednak niż przez okres 3 lat od dnia wejścia w życie niniejszej ustawy.
+1. Zawodowe niespokrewnione z dzieckiem wielodzietne rodziny zastępcze działające na podstawie przepisów dotychczasowych funkcjonują do czasu wygaśnięcia lub rozwiązania umowy zawartej na podstawie przepisów dotychczasowych, niedłużej jednak niż przez okres 3 lat od dnia wejścia w życie niniejszej ustawy.
 
 2. Przed upływem terminu, o którym mowa w ust. 1, starosta zawiera z zawodową niespokrewnioną z dzieckiem wielodzietną rodziną zastępczą, na jej wniosek, umowę o pełnienie funkcji rodziny zastępczej zawodowej lub prowadzenie rodzinnego domu dziecka, uwzględniając warunki określone niniejszą ustawą.
 
@@ -3615,7 +3611,7 @@ source: pdf
 
 4. Wysokość otrzymywanego przez rodzinę zastępczą, o której mowa w ust. 1, wynagrodzenia, dodatków oraz świadczeń na pokrycie kosztów utrzymania nie może być niższa od kwot wynagrodzenia, dodatków i świadczeń, określonych w niniejszej ustawie dla rodziny zastępczej zawodowej.
 
-5. Rodzinie zastępczej, o której mowa w ust. 1, w której przed dniem wejścia w życie niniejszej ustawy zostało umieszczone dziecko na podstawie ustawy z dnia 26 października 1982 r. o postępowaniu w sprawach nieletnich, przysługuje dodatek nie niższy niż 200 zł miesięcznie na dziecko.
+5. Rodzinie zastępczej, o której mowa w ust. 1, w której przed dniem wejścia w życie niniejszej ustawy zostało umieszczone dziecko na podstawie ustawy z dnia 26 października 1982 r. o postępowaniu w sprawach nieletnich, przysługuje dodatek nieniższy niż 200 zł miesięcznie na dziecko.
 
 **Art. 235.** Okres prowadzenia placówki opiekuńczo-wychowawczej typu rodzinnego wlicza się do okresu doświadczenia, o którym mowa w art. 54 ust. 1.
 
@@ -3630,7 +3626,7 @@ source: pdf
 - **5)** całodobowych placówkach opiekuńczo-wychowawczych typu rodzinnego stają się pracownikami placówek opiekuńczo-wychowawczych typu rodzinnego, w rozumieniu niniejszej ustawy;
 - **6)** regionalnych placówkach opiekuńczo-wychowawczych stają się pracownikami regionalnych placówek opiekuńczo-terapeutycznych, w rozumieniu niniejszej ustawy.
 
-2. Pracownicy zatrudnieni na podstawie przepisów dotychczasowych w placówkach, o których mowa w ust. 1, którzy nie spełniają wymagań kwalifikacyjnych przewidzianych dla stanowiska zajmowanego przez nich w dniu wejścia w życie niniejszej ustawy, mogą być nadal zatrudniani na tych stanowiskach, nie dłużej jednak niż przez okres 6 lat od dnia wejścia w życie niniejszej ustawy.
+2. Pracownicy zatrudnieni na podstawie przepisów dotychczasowych w placówkach, o których mowa w ust. 1, którzy nie spełniają wymagań kwalifikacyjnych przewidzianych dla stanowiska zajmowanego przez nich w dniu wejścia w życie niniejszej ustawy, mogą być nadal zatrudniani na tych stanowiskach, niedłużej jednak niż przez okres 6 lat od dnia wejścia w życie niniejszej ustawy.
 
 **Art. 237.**
 
@@ -3697,7 +3693,7 @@ source: pdf
 
 2. Ośrodki adopcyjne, o których mowa w ust. 1, mogą zostać wyznaczone do prowadzenia wojewódzkiego banku danych.
 
-**Art. 246.** Pracownicy zatrudnieni na podstawie przepisów dotychczasowych w ośrodkach adopcyjno-opiekuńczych, którzy nie spełniają wymagań kwalifikacyjnych przewidzianych w niniejszej ustawie dla pracowników ośrodków adopcyjnych, mogą być zatrudniani w tych ośrodkach, nie dłużej jednak niż przez okres 6 lat od dnia wejścia w życie niniejszej ustawy.
+**Art. 246.** Pracownicy zatrudnieni na podstawie przepisów dotychczasowych w ośrodkach adopcyjno-opiekuńczych, którzy nie spełniają wymagań kwalifikacyjnych przewidzianych w niniejszej ustawie dla pracowników ośrodków adopcyjnych, mogą być zatrudniani w tych ośrodkach, niedłużej jednak niż przez okres 6 lat od dnia wejścia w życie niniejszej ustawy.
 
 **Art. 247.**
 
@@ -3717,7 +3713,7 @@ source: pdf
 
 **Art. 249.** Waloryzacja, o której mowa w art. 86 ust. 2, kwot, o których mowa w art. 80 ust. 1, art. 81, art. 121, art. 146 ust. 2, art. 149 ust. 1 i art. 150 ust. 1, jest dokonywana po raz pierwszy w roku kalendarzowym następującym po roku kalendarzowym, w którym wskaźnik cen towarów i usług konsumpcyjnych w okresie od dnia wejścia w życie niniejszej ustawy przekroczył 105 %.
 
-**Art. 250.** Dotychczasowe przepisy wykonawcze wydane na podstawie art. 6a ust. 12 oraz art. 9g ust. 10 i 12 ustawy, o której mowa w art. 204 , zachowują moc do dnia wejścia w życie aktów wykonawczych wydanych na podstawie art. 6a ust. 12 oraz art. 9g ust. 10 i 12 ustawy, o której mowa w art. 204 w brzmieniu nadanym niniejszą ustawą, nie dłużej jednak niż przez okres 12 miesięcy od dnia wejścia w życie niniejszej ustawy.
+**Art. 250.** Dotychczasowe przepisy wykonawcze wydane na podstawie art. 6a ust. 12 oraz art. 9g ust. 10 i 12 ustawy, o której mowa w art. 204 , zachowują moc do dnia wejścia w życie aktów wykonawczych wydanych na podstawie art. 6a ust. 12 oraz art. 9g ust. 10 i 12 ustawy, o której mowa w art. 204 w brzmieniu nadanym niniejszą ustawą, niedłużej jednak niż przez okres 12 miesięcy od dnia wejścia w życie niniejszej ustawy.
 
 **Art. 251.** Ustawa wchodzi w życie z dniem 1 stycznia 2012 r., z wyjątkiem art. 77 ust. 1, który wchodzi w życie z dniem 1 stycznia 2015 r., i art. 241, który wchodzi w życie po upływie 14 dni od dnia ogłoszenia .
 

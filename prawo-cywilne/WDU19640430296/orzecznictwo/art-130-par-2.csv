@@ -304,6 +304,7 @@ saos_id|date|court|case_number|type|score|saos_url
 560|2012-08-22|SO|III AUa 531/12|Wyrok|56|https://www.saos.org.pl/judgments/560
 992|2012-08-14|SO|I ACa 438/12|Wyrok|56|https://www.saos.org.pl/judgments/992
 512|2009-12-16|SO|V ACa 543/09|Wyrok|56|https://www.saos.org.pl/judgments/512
+551142|2024-07-22|SO|III AUz 226/24|Postanowienie|47|https://www.saos.org.pl/judgments/551142
 505236|2024-05-07|SO|III AUz 19/24|Postanowienie|47|https://www.saos.org.pl/judgments/505236
 505237|2024-03-14|SO|III AUz 227/23|Postanowienie|47|https://www.saos.org.pl/judgments/505237
 505229|2023-12-28|SO|III AUz 131/23|Postanowienie|47|https://www.saos.org.pl/judgments/505229
@@ -761,6 +762,7 @@ saos_id|date|court|case_number|type|score|saos_url
 23210|2013-10-03|SO|IV Ca 1565/12|Wyrok|40|https://www.saos.org.pl/judgments/23210
 14951|2013-06-26|SO|VI Ga 50/13|Wyrok|40|https://www.saos.org.pl/judgments/14951
 30100|2013-06-19|SO|VI GC 79/13|Wyrok|40|https://www.saos.org.pl/judgments/30100
+551392|2026-02-05|SO|II Ca 2668/24|Postanowienie|31|https://www.saos.org.pl/judgments/551392
 504587|2024-05-29|SO|II1 Co 245/24|Postanowienie|31|https://www.saos.org.pl/judgments/504587
 507604|2024-05-27|SO|IV Cz 180/24|Postanowienie|31|https://www.saos.org.pl/judgments/507604
 483811|2023-01-27|SO|II Ca 1644/22|Postanowienie|31|https://www.saos.org.pl/judgments/483811
@@ -813,6 +815,8 @@ saos_id|date|court|case_number|type|score|saos_url
 7470|2013-02-28|SO|IV Pz 3/13|Postanowienie|31|https://www.saos.org.pl/judgments/7470
 137686|2013-02-14|SO|I Cz 66/13|Postanowienie|31|https://www.saos.org.pl/judgments/137686
 137652|2013-02-14|SO|I Cz 52/13|Postanowienie|31|https://www.saos.org.pl/judgments/137652
+555762|2026-06-16|SO|III Ca 1268/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/555762
+549512|2026-04-03|SO|I Ns 67/22|Zarządzenie|27|https://www.saos.org.pl/judgments/549512
 539513|2025-11-25|SO|XIV C 938/25|Zarządzenie|27|https://www.saos.org.pl/judgments/539513
 538451|2025-10-23|SO|XIV C 476/25|Zarządzenie|27|https://www.saos.org.pl/judgments/538451
 534971|2025-09-01|SO|XIV C 645/25|Zarządzenie|27|https://www.saos.org.pl/judgments/534971

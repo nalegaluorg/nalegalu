@@ -68,7 +68,7 @@ Rozważając zasadność zarzutów sformułowanych przez sąd, należy przypomni
 1) przeszkadza w utworzeniu zgodnie z prawem organizacji związkowej,
 2) utrudnia wykonywanie działalności związkowej prowadzonej zgodnie z przepisami ustawy,
 3) dyskryminuje pracownika z powodu przynależności do związku zawodowego, pozostawania poza związkiem zawodowym lub wykonywania funkcji związkowej,
-4) nie dopełnia obowiązków określonych w art. 26 1 , art. 33 i art. 34 1 .
+4) nie dopełnia obowiązków określonych w art. 26 , art. 33 i art. 34 .
 – podlega grzywnie albo karze ograniczenia wolności.
 2. Tej samej karze podlega ten, kto w związku z pełnioną funkcją związkową kieruje działalnością sprzeczną z ustawą.
 3. Odpowiedzialność za kierowanie nielegalnym strajkiem określa ustawa o rozwiązywaniu sporów zbiorowych”.

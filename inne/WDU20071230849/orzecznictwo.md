@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 15 czerwca 2007 r. o lekarzu sądowym*
 
-Łącznie: **46** orzeczeń
+Łącznie: **47** orzeczeń
 (pominięto 26 orzeczeń sądów rejonowych)
 
 ## art. 2 (12)
@@ -74,7 +74,7 @@ Orzeczenia powołujące: *Ustawa z dnia 15 czerwca 2007 r. o lekarzu sądowym*
 - 2014-07-18 | SO | [VI ACa 1693/13](https://www.saos.org.pl/judgments/69931) | Wyrok
 - 2016-06-30 | SO | [XIII Ga 268/16](https://www.saos.org.pl/judgments/233085) | Uzasadnienie
 
-## (ogólnie) (10)
+## (ogólnie) (11)
 
 - 2024-12-19 | SO | [II AKa 310/21](https://www.saos.org.pl/judgments/538188) | Wyrok
 - 2021-03-02 | SO | [III APa 22/20](https://www.saos.org.pl/judgments/434635) | Wyrok
@@ -84,6 +84,7 @@ Orzeczenia powołujące: *Ustawa z dnia 15 czerwca 2007 r. o lekarzu sądowym*
 - 2013-11-27 | SO | [I ACa 1145/13](https://www.saos.org.pl/judgments/65533) | Wyrok
 - 2012-10-15 | SO | [II AKa 220/12](https://www.saos.org.pl/judgments/137406) | Wyrok
 - 2012-01-27 | SO | [II AKa 519/11](https://www.saos.org.pl/judgments/143801) | Wyrok
+- 2026-05-04 | SO | [II S 17/26](https://www.saos.org.pl/judgments/552067) | Postanowienie
 - 2017-12-11 | SO | [II AKa 35/17](https://www.saos.org.pl/judgments/411714) | Uzasadnienie
 - 2019-08-02 | SO | [VII U 379/19](https://www.saos.org.pl/judgments/405412) | Wyrok
 

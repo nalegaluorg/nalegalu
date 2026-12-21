@@ -1,0 +1,33 @@
+---
+title: "Konwencja o ochronie interesów finansowych Wspólnot Europejskich, sporządzona w Brukseli dnia 26 lipca 1995 r., Protokół do Konwencji o ochronie interesów finansowych Wspólnot Europejskich z dnia 26 lipca 1995 r., sporządzony w Dublinie dnia 27 września 1996 r., Protokół w sprawie interpretacji w trybie orzeczenia wstępnego przez Trybunał Sprawiedliwości Wspólnot Europejskich Konwencji o ochronie interesów finansowych Wspólnot Europejskich z dnia 26 lipca 1995 r., sporządzony w Brukseli dnia 29 listopada 1996 r., oraz Drugi Protokół do Konwencji o ochronie interesów finansowych Wspólnot Europejskich sporządzony w Brukseli dnia 19 czerwca 1997 r."
+address: WDU20092081603
+eli: DU/2009/1603
+publisher: DU
+year: 2009
+pos: 1603
+act_type: Konwencja
+status: obowiązujący
+domain: null
+source: pdf
+---
+
+# Dziennik Ustaw Nr 208 — 16226 — Poz. 1603 KONWENCJA oochronie interesów finansowych Wspólnot Europejskich, sporządzona wBrukseli dnia 26 lipca 1995 r., Protokół do Konwencji oochronie interesów finansowych Wspólnot Europejskich zdnia 26 lipca 1995 r., sporządzony wDublinie dnia 27 września 1996 r., Protokół wsprawie interpretacji wtrybie orzeczenia wstępnego przez Trybunał Sprawiedliwości Wspólnot Europejskich Konwencji oochronie interesów finansowych Wspólnot Europejskich zdnia 26 lipca 1995 r., sporządzony wBrukseli dnia 29 listopada 1996r., orazDrugi Protokół do Konwencji oochronie interesów finansowych Wspólnot Europejskich zdnia 26 lipca 1995 r., sporządzony wBrukseli dnia 19 czerwca 1997 r.
+
+| Pole | Wartość |
+|---|---|
+| Adres publikacyjny | Dz.U. 2009 nr 208 poz. 1603 |
+| ISAP | WDU20092081603 |
+| Typ aktu | Konwencja |
+| Status | obowiązujący |
+| W mocy | tak |
+| Data ogłoszenia | 1995-07-26 |
+| Data wydania | 2009-12-09 |
+| Ostatnia zmiana | 2014-12-31 |
+| Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20092081603) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2009/1603/text.pdf) |
+
+Wimieniu Rzeczypospolitej Polskiej PREZYDENT RZECZYPOSPOLITEJ POLSKIEJ podaje do powszechnej wiadomości: W dniu 26 lipca 1995 r. w Brukseli została sporządzona Konwencja o ochronie interesów finansowych Wspólnot Europejskich, w dniu 27 września 1996 r. w Dublinie został sporządzony Protokół do Konwencji o ochronie interesów finansowych Wspólnot Europejskich z dnia 26 lipca 1995 r., w dniu 29 listopada 1996 r. w Brukseli został sporządzony Protokół w sprawie interpretacji w trybie orzeczenia wstępnego przez Trybunał Sprawiedliwości Wspólnot Europejskich Konwencji o ochronie interesów finansowych Wspólnot Europejskich zdnia 26 lipca 1995 r., awdniu 19 czerwca 1997 r. wBrukseli został sporządzony Drugi Protokół do Konwencji o ochronie interesów finansowych Wspólnot Europejskich z dnia 26 lipca 1995 r., w następującym brzmieniu: Dziennik Ustaw Nr 208 — 16227 — Poz. 1603 Dziennik Ustaw Nr 208 — 16228 — Poz. 1603 Dziennik Ustaw Nr 208 — 16229 — Poz. 1603 Dziennik Ustaw Nr 208 — 16230 — Poz. 1603 Dziennik Ustaw Nr 208 — 16231 — Poz. 1603 Dziennik Ustaw Nr 208 — 16232 — Poz. 1603 Dziennik Ustaw Nr 208 — 16233 — Poz. 1603 Dziennik Ustaw Nr 208 — 16234 — Poz. 1603 Dziennik Ustaw Nr 208 — 16235 — Poz. 1603 Dziennik Ustaw Nr 208 — 16236 — Poz. 1603 Dziennik Ustaw Nr 208 — 16237 — Poz. 1603 Dziennik Ustaw Nr 208 — 16238 — Poz. 1603 Dziennik Ustaw Nr 208 — 16239 — Poz. 1603 Dziennik Ustaw Nr 208 — 16240 — Poz. 1603 Dziennik Ustaw Nr 208 — 16241 — Poz. 1603 Dziennik Ustaw Nr 208 — 16242 — Poz. 1603 Dziennik Ustaw Nr 208 — 16243 — Poz. 1603 Dziennik Ustaw Nr 208 — 16244 — Poz. 1603 Dziennik Ustaw Nr 208 — 16245 — Poz. 1603 Dziennik Ustaw Nr 208 — 16246 — Poz. 1603 Dziennik Ustaw Nr 208 — 16247 — Poz. 1603 Dziennik Ustaw Nr 208 — 16248 — Poz. 1603 Dziennik Ustaw Nr 208 — 16249 — Poz. 1603 Dziennik Ustaw Nr 208 — 16250 — Poz. 1603 Dziennik Ustaw Nr 208 — 16251 — Poz. 1603 Dziennik Ustaw Nr 208 — 16252 — Poz. 1603 Dziennik Ustaw Nr 208 — 16253 — Poz. 1603 Dziennik Ustaw Nr 208 — 16254 — Poz. 1603 Dziennik Ustaw Nr 208 — 16255 — Poz. 1603 Dziennik Ustaw Nr 208 — 16256 — Poz. 1603 Dziennik Ustaw Nr 208 — 16257 — Poz. 1603 Dziennik Ustaw Nr 208 — 16258 — Poz. 1603 Dziennik Ustaw Nr 208 — 16259 — Poz. 1603 Dziennik Ustaw Nr 208 — 16260 — Poz. 1603 Dziennik Ustaw Nr 208 — 16261 — Poz. 1603 Dziennik Ustaw Nr 208 — 16262 — Poz. 1603 Dziennik Ustaw Nr 208 — 16263 — Poz. 1603 Dziennik Ustaw Nr 208 — 16264 — Poz. 1603 Dziennik Ustaw Nr 208 — 16265 — Poz. 1603 Dziennik Ustaw Nr 208 — 16266 — Poz. 1603 Dziennik Ustaw Nr 208 — 16267 — Poz. 1603 Dziennik Ustaw Nr 208 — 16268 — Poz. 1603 Dziennik Ustaw Nr 208 — 16269 — Poz. 1603 Dziennik Ustaw Nr 208 — 16270 — Poz. 1603 Dziennik Ustaw Nr 208 — 16271 — Poz. 1603 Dziennik Ustaw Nr 208 — 16272 — Poz. 1603 Dziennik Ustaw Nr 208 — 16273 — Poz. 1603 Dziennik Ustaw Nr 208 — 16274 — Poz. 1603 Dziennik Ustaw Nr 208 — 16275 — Poz. 1603 Dziennik Ustaw Nr 208 — 16276 — Poz. 1603 Dziennik Ustaw Nr 208 — 16277 — Poz. 1603 Dziennik Ustaw Nr 208 — 16278 — Poz. 1603 Dziennik Ustaw Nr 208 — 16279 — Poz. 1603 Dziennik Ustaw Nr 208 — 16280 — Poz. 1603 Dziennik Ustaw Nr 208 — 16281 — Poz. 1603 Dziennik Ustaw Nr 208 — 16282 — Poz. 1603 Dziennik Ustaw Nr 208 — 16283 — Poz. 1603 Dziennik Ustaw Nr 208 — 16284 — Poz. 1603 Dziennik Ustaw Nr 208 — 16285 — Poz. 1603 Dziennik Ustaw Nr 208 — 16286 — Poz. 1603 Dziennik Ustaw Nr 208 — 16287 — Poz. 1603 Dziennik Ustaw Nr 208 — 16288 — Poz. 1603 Dziennik Ustaw Nr 208 — 16289 — Poz. 1603 Po zapoznaniu się z powyższą konwencją oraz powyższymi protokołami w imieniu Rzeczypospolitej Polskiej oświadczam, że: — zostały one uznane za słuszne zarówno wcałości, jak ikażde zpostanowień wnich zawartych, — Rzeczpospolita Polska postanawia przystąpić do tej konwencji itych protokołów, — postanowienia konwencji i protokołów są ratyfikowane, przyjęte, potwierdzone i będą niezmiennie zachowywane, z uwzględnieniem oświadczenia złożonego stosownie do artykułu 6 ustęp 2 Protokołu do Konwencji o ochronie interesów finansowych Wspólnot Europejskich z dnia 26 lipca 1995 r., sporządzonego wDublinie dnia 27 września 1996r., zgodnie zktórym Rzeczpospolita Polska oświadcza, iż wprzypadku popełnienia przez funkcjonariusza wspólnotowego, będącego cudzoziemcem, przestępstwa poza terytorium Polski, będzie stosować regułę jurysdykcyjną, októrej mowa wartykule 6 ustęp 1 litera dwyłącznie wprzypadku, kiedy funkcjonariusz przebywa na jej terytorium, ipod warunkiem, że nie postanowiono ojego wydaniu.
+Na dowód czego wydany został akt niniejszy, opatrzony pieczęcią Rzeczypospolitej Polskiej.
+Dano wWarszawie dnia 1 sierpnia 2008 r.
+Prezydent Rzeczypospolitej Polskiej: L. Kaczyński L.S.
+Prezes Rady Ministrów:D. Tusk
+

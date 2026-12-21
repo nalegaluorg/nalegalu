@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 27 maja 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o służbie zagranicznej
 
+*USTAWA z dnia 21 stycznia 2021 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2026 poz. 788 |
@@ -22,13 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-05-27 |
 | Data wydania | 2026-06-16 |
-| Ostatnia zmiana | 2026-06-17 |
+| Ostatnia zmiana | 2026-12-11 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000788) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/788/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 21 stycznia 2021 r. o służbie zagranicznej (Dz. U. z 2024 r. poz. 1691), z uwzględnieniem stanu prawnego na dzień 18 maja 2026 r. oraz zmian wprowadzonych ustawą z dnia 8 listopada 2024 r. o zmianie ustawy o służbie zagranicznej oraz ustawy o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne (Dz. U. poz. 1840).
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje art. 3–11 ustawy z dnia 8 listopada 2024 r. o zmianie ustawy o służbie zagranicznej oraz ustawy o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne (Dz. U. poz. 1840), które stanowią: „ Art. 3. Wnioski, o których mowa w art. 4 ust. 2 ustawy zmienianej w art. 1 w brzmieniu dotychczasowym, złożone i nierozpoznane przed dniem wejścia w życie niniejszej ustawy pozostawia się bez rozpoznania. Osoby, których wnioski pozostawiono bez rozpoznania, w terminie 2 miesięcy od dnia wejścia w życie niniejszej ustawy mogą złożyć dokumenty, o których mowa w art. 4 ust. 2 ustawy zmienianej w art. 1 w brzmieniu nadanym niniejszą ustawą. Art. 4. 1. Dyplomaci zawodowi, pracownicy zagraniczni i dyplomaci delegowani zachowują stopień dyplomatyczny nadany im przed dniem wejścia w życie niniejszej ustawy, z tym że pracownicy zagraniczni i dyplomaci delegowani zachowują stopień dyplomatyczny na czas wykonywania przez nich obowiązków w placówce zagranicznej. 2. Pełnomocnym przedstawicielom Rzeczypospolitej Polskiej w innym państwie lub przy organizacji międzynarodowej, którzy przed rozpoczęciem pełnienia funkcji posiadali status dyplomaty zawodowego, od dnia wejścia w życie niniejszej ustawy przysługuje stopień dyplomatyczny posiadany przez nich przed rozpoczęciem pełnienia funkcji. Art. 5. Dyplomaci zawodowi posiadający w dniu wejścia w życie niniejszej ustawy wyższy stopień dyplomatyczny, o którym mowa w art. 28 ust. 1 pkt 2 ustawy zmienianej w art. 1 w brzmieniu nadanym niniejszą ustawą, zachowują posiadany stopień dyplomatyczny. Nadanie im kolejnego stopnia dyplomatycznego, z wyłączeniem stopnia dyplomatycznego ambasadora tytularnego, jest możliwe po spełnieniu przez nich warunków określonych w art. 30 ust. 6 ustawy zmienianej w art. 1 i uzyskaniu pozytywnego wyniku wyższej kwalifikacji dyplomatycznej, o której mowa w art. 30a ustawy zmienianej w art. 1. Art. 6. Dyplomaci zawodowi będący urzędnikami służby cywilnej, których mnożnik kwoty bazowej służący do ustalenia wysokości dodatku służby zagranicznej, określony w przepisach wydanych na podstawie art. 50 ust. 4 ustawy zmienianej w art. 1, jest niższy od mnożnika kwoty bazowej dodatku służby cywilnej przysługującego im w dniu wejścia w życie niniejszej ustawy, otrzymują dodatek służby zagranicznej w wysokości otrzymywanego dotychczas dodatku służby cywilnej. Art. 7. 1. Od dnia 1 stycznia 2025 r. bazowy dodatek zagraniczny dla Stanów Zjednoczonych Ameryki, o którym mowa w art. 51 ust. 3 ustawy zmienianej w art. 1 w brzmieniu nadanym niniejszą ustawą, wynosi 738 dolarów amerykańskich i nie jest waloryzowany w 2025 r. 2. Przeliczenia bazowego dodatku zagranicznego dla Stanów Zjednoczonych Ameryki na kwoty bazowe dla poszczególnych państw przyjmujących obowiązujące od dnia 1 stycznia 2025 r. dokonuje się, stosując wskaźniki kosztów utrzymania, z wyłączeniem kosztów zakwaterowania, określone przez Organizację Narodów Zjednoczonych dla poszczególnych państw w odniesieniu do kosztów utrzymania w Nowym Jorku. Przeliczenia kwoty bazowej dodatku zagranicznego na walutę, w której jest wypłacany dodatek zagraniczny, dokonuje się, stosując wskaźniki przeliczenia waluty określone przez Organizację Narodów Zjednoczonych. Jako kwotę bazową dodatku zagranicznego w państwach przyjmujących, dla których w Biuletynie Statystycznym Narodów Zjednoczonych nie publikuje się wskaźnika kosztów utrzymania, przyjmuje się kwotę bazową dodatku zagranicznego w państwie o zbliżonych kosztach utrzymania. 3. Jako wskaźniki kosztów utrzymania oraz wskaźniki przeliczenia waluty, o których mowa w ust. 2, dla poszczególnych państw przyjmuje się średnie arytmetyczne odpowiednio trzech ostatnich wskaźników kosztów utrzymania oraz trzech ostatnich wskaźników przeliczenia waluty, opublikowanych w Biuletynie Statystycznym Narodów Zjednoczonych przed dniem 1 stycznia 2025 r. 4. Minister właściwy do spraw zagranicznych ogłasza kwoty bazowe dodatku zagranicznego dla poszczególnych państw przyjmujących obowiązujące od dnia 1 stycznia 2025 r., w drodze obwieszczenia, które podlega ogłoszeniu w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”. Art. 8. Do aplikacji dyplomatyczno-konsularnej rozpoczętej i niezakończonej przed dniem wejścia w życie niniejszej ustawy oraz egzaminu dyplomatyczno-konsularnego przeprowadzanego po zakończeniu tej aplikacji stosuje się przepisy dotychczasowe, w tym przepisy wydane na podstawie ustawy uchylanej w art. 91 ustawy zmienianej w art. 1. Art. 9. Osoby, o których mowa w art. 10 ust. 2a ustawy zmienianej w art. 2, które pełnią funkcje w dniu wejścia życie niniejszej ustawy, składają po raz pierwszy oświadczenie o stanie majątkowym do dnia 31 marca 2025 r., według stanu na dzień 31 grudnia 2024 r. Art. 10. 1. W latach 2025–2034 maksymalny limit wydatków z budżetu państwa dla części budżetowej 45 – sprawy zagraniczne, będących skutkiem finansowym niniejszej ustawy, wynosi 1382 mln zł, z tym że w roku: 1) 2025 – 70,7 mln zł; 2) 2026 – 85,7 mln zł; 3) 2027 – 100,7 mln zł; 4) 2028 – 115,7 mln zł; 5) 2029 – 130,7 mln zł; 6) 2030 – 145,7 mln zł; 7) 2031 – 160,7 mln zł; 8) 2032 – 175,7 mln zł; 9) 2033 – 190,7 mln zł; 10) 2034 – 205,7 mln zł. 2. W latach 2025–2034 maksymalny limit wydatków z budżetu państwa dla części budżetowej 20 – gospodarka, będących skutkiem finansowym niniejszej ustawy, wynosi 14,2 mln zł, z tym że w roku: 1) 2025 – 1,2 mln zł; 2) 2026 – 1,3 mln zł; 3) 2027 – 1,3 mln zł; 4) 2028 – 1,4 mln zł; 5) 2029 – 1,4 mln zł; 6) 2030 – 1,4 mln zł; 7) 2031 – 1,5 mln zł; 8) 2032 – 1,5 mln zł; 9) 2033 – 1,6 mln zł; 10) 2034 – 1,6 mln zł. 3. W przypadku zagrożenia przekroczeniem lub przekroczenia przyjętego na dany rok budżetowy maksymalnego limitu wydatków, o którym mowa w ust. 1 lub 2, stosuje się mechanizm korygujący polegający na ograniczeniu wydatków osobowych do poziomu zgodnego z limitem wydatków przyjętym dla danego roku budżetowego oraz kolejnych lat. 4. Minister właściwy do spraw zagranicznych monitoruje wykorzystanie limitu wydatków, o którym mowa w ust. 1, oraz odpowiada za wdrożenie mechanizmu korygującego, o którym mowa w ust. 3, w odniesieniu do tego limitu. 5. Minister właściwy do spraw gospodarki monitoruje wykorzystanie limitu wydatków, o którym mowa w ust. 2, oraz odpowiada za wdrożenie mechanizmu korygującego, o którym mowa w ust. 3, w odniesieniu do tego limitu. Art. 11. Ustawa wchodzi w życie z dniem 1 stycznia 2025 r., z wyjątkiem art. 7, który wchodzi w życie z dniem następującym po dniu ogłoszenia.”. Marszałek Sejmu: W. Czarzasty
-USTAWA z dnia 21 stycznia 2021 r.
-o służbie zagranicznej
 
 #### Rozdział 1 Przepisy ogólne
 
@@ -59,7 +56,7 @@ o służbie zagranicznej
 
 **Art. 4.**
 
-- **1)** 1. Stosunek pracy w służbie zagranicznej wygasa w dniu ukończenia 65 lat przez osobę, o której mowa w art. 3 ust. 1 pkt 1, 3 i 4.
+1. Stosunek pracy w służbie zagranicznej wygasa w dniu ukończenia 65 lat przez osobę, o której mowa w art. 3 ust. 1 pkt 1, 3 i 4.
 
 2. Jeżeli osoba, o której mowa w art. 3 ust. 1 pkt 1, 3 i 4, niepóźniej niż na 6 miesięcy i niewcześniej niż na 12 miesięcy przed ukończeniem 65 lat złoży dyrektorowi generalnemu służby zagranicznej oświadczenie na piśmie o woli kontynuowania zatrudnienia wraz z aktualnym orzeczeniem lekarskim stwierdzającym brak przeciwwskazań do pracy na zajmowanym stanowisku, jej stosunek pracy nie wygasa, chyba że dyrektor generalny służby zagranicznej, uwzględniając potrzeby służby zagranicznej, odmówi zgody na jej dalsze zatrudnienie.
 
@@ -105,10 +102,10 @@ o służbie zagranicznej
 
 - **1)** ambasadorze – oznacza to, mianowanego w trybie określonym w Konstytucji Rzeczypospolitej Polskiej, pełnomocnego przedstawiciela Rzeczypospolitej Polskiej w innym państwie lub przy organizacji międzynarodowej;
 - **1a)** ambasadorze tytularnym – oznacza to najwyższy stopień dyplomatyczny nadawany dyplomacie zawodowemu;
-- **2)** członkach rodziny – oznacza to:
+- **2)** członkach rodziny – oznacza to: z 2024 r. poz. 1649, z 2025 r. poz. 1302 oraz z 2026 r. poz. 26), wymagające stałej opieki członka służby zagranicznej;
     - **a)** małżonka,
     - **b)** dzieci: własne, małżonka, przysposobione oraz wzięte na utrzymanie i wychowanie w ramach rodzin zastępczych, rodzinnych domów dziecka – w wieku do 18 lat bądź będące w wieku określonym odrębnymi przepisami, dotyczącymi zasiłków rodzinnych i pielęgnacyjnych,
-    - **c)** osoby niepełnosprawne niezdolne do samodzielnej egzystencji w rozumieniu przepisów ustawy z dnia 31 lipca 2019 r. o świadczeniu uzupełniającym dla osób niezdolnych do samodzielnej egzystencji (Dz. U. z 2024 r. poz. 1649, z 2025 r. poz. 1302 oraz z 2026 r. poz. 26), wymagające stałej opieki członka służby zagranicznej;
+    - **c)** osoby niepełnosprawne niezdolne do samodzielnej egzystencji w rozumieniu przepisów ustawy z dnia 31 lipca 2019 r. o świadczeniu uzupełniającym dla osób niezdolnych do samodzielnej egzystencji (Dz. U.
 
 - **3)** dyplomacie delegowanym – oznacza to osobę wyznaczoną przez innego niż minister właściwy do spraw zagranicznych ministra lub kierownika jednostki sektora finansów publicznych, która wykonuje zadania w placówce zagranicznej określone przez organ wyznaczający;
 - **4)** dyplomacie zawodowym – oznacza to osobę zatrudnioną w urzędzie obsługującym ministra właściwego do spraw zagranicznych na podstawie mianowania, której nadano stopień dyplomatyczny;
@@ -190,8 +187,8 @@ o służbie zagranicznej
     - **b)** pracownicy zagraniczni, którym Szef Służby Zagranicznej nadał stopień dyplomatyczny na czas pełnienia obowiązków w placówce zagranicznej,
     - **c)** dyplomaci delegowani;
 
-- **3)** personel pomocniczy;
-- **4)** personel obsługi.
+- **2a)** personel pomocniczy i personel obsługi, który stanowią: a) pracownicy krajowi, b) pracownicy delegowani. [3) personel pomocniczy;
+- **4)** personel obsługi.]
 
 **Art. 14.** Dyplomatą zawodowym może być osoba, która:
 
@@ -316,17 +313,7 @@ o służbie zagranicznej
 
 7. (uchylony)
 
-**Art. 23.**
-
-1. Stopień dyplomatyczny, na czas wykonywania zadań w placówce zagranicznej, nadaje dyplomacie delegowanemu, który spełnia warunki, o których mowa w art. 31 ust. 1 pkt 1 i 5–7, Szef Służby Zagranicznej, w terminie miesiąca od dnia złożenia wniosku. Pracodawca będący jednostką sektora finansów publicznych, występując do Szefa Służby Zagranicznej o nadanie stopnia dyplomatycznego, bierze pod uwagę kwalifikacje, umiejętności oraz przebieg kariery zawodowej dyplomaty delegowanego.
-
-2. Czynności z zakresu prawa pracy wobec dyplomatów delegowanych i pracowników delegowanych wykonuje dyrektor generalny urzędu delegującego albo osoba wyznaczona do wykonywania czynności z zakresu prawa pracy w delegującej jednostce sektora finansów publicznych.
-
-3. Dyplomaci delegowani otrzymują wynagrodzenie i inne świadczenia określone w ustawie na zasadach przewidzianych dla dyplomatów zawodowych.
-
-4. Pracownicy delegowani otrzymują wynagrodzenie i inne świadczenia określone w ustawie na zasadach przewidzianych odpowiednio dla personelu pomocniczego lub personelu obsługi.
-
-5. Pracodawca, o którym mowa w ust. 1, może wystąpić do Szefa Służby Zagranicznej o nadanie dyplomacie delegowanemu wyższego stopnia dyplomatycznego, jeżeli uzasadnia to przebieg jego pracy zawodowej, z tym że takie wystąpienie może nastąpić niewcześniej niż po upływie 2 lat od nadania ostatniego stopnia. Szef Służby Zagranicznej nadaje wyższy stopień dyplomatyczny w terminie miesiąca od dnia złożenia wniosku.
+**Art. 23.** [1. Stopień dyplomatyczny, na czas wykonywania zadań w placówce zagranicznej, nadaje dyplomacie delegowanemu, który spełnia warunki, o których mowa w art. 31 ust. 1 pkt 1 i 5–7, Szef Służby Zagranicznej, w terminie miesiąca od dnia złożenia wniosku. Pracodawca będący jednostką sektora finansów publicznych, występując do Szefa Służby Zagranicznej o nadanie stopnia dyplomatycznego, bierze pod uwagę kwalifikacje, umiejętności oraz przebieg kariery zawodowej dyplomaty delegowanego.] <1. Szef Służby Zagranicznej nadaje dyplomacie delegowanemu, który spełnia warunki, o których mowa w art. 31 ust. 1 pkt 1 i 5–7, stopień dyplomatyczny na czas wykonywania zadań w placówce zagranicznej, w terminie miesiąca od dnia złożenia wniosku przez osobę wykonującą czynności z zakresu prawa pracy w jednostce delegującej. Występując do Szefa Służby Zagranicznej o nadanie stopnia dyplomatycznego, osoba wykonująca czynności z zakresu prawa pracy w jednostce delegującej bierze pod uwagę kwalifikacje, umiejętności oraz przebieg kariery zawodowej dyplomaty delegowanego.> [2. Czynności z zakresu prawa pracy wobec dyplomatów delegowanych i pracowników delegowanych wykonuje dyrektor generalny urzędu delegującego albo osoba wyznaczona do wykonywania czynności z zakresu prawa pracy w delegującej jednostce sektora finansów publicznych.] <2. Czynności z zakresu prawa pracy wobec dyplomatów delegowanych i pracowników delegowanych wykonuje dyrektor generalny służby zagranicznej w ramach środków finansowych na ten cel, będących w dyspozycji ministra właściwego do spraw zagranicznych.> <2a. Przepisu ust. 2 nie stosuje się do dyplomatów delegowanych i pracowników delegowanych zatrudnionych w wydziałach lub w zespołach zadaniowych podległych ministrowi innemu niż minister właściwy do spraw zagranicznych, będących odrębnymi jednostkami budżetowymi działającymi w strukturze placówek zagranicznych. 2b. Czynności z zakresu prawa pracy wobec osób, o których mowa w ust. 2a, wykonuje dyrektor generalny jednostki delegującej w ramach posiadanych środków finansowych.> [3. Dyplomaci delegowani otrzymują wynagrodzenie i inne świadczenia określone w ustawie na zasadach przewidzianych dla dyplomatów zawodowych.] <3. Dyplomaci delegowani otrzymują wynagrodzenie, urlopy dodatkowe, o których mowa w art. 53i ust. 1 pkt 1 oraz w art. 58 ust. 3 i 5, i inne świadczenia określone w ustawie na zasadach przewidzianych dla dyplomatów zawodowych.> [4. Pracownicy delegowani otrzymują wynagrodzenie i inne świadczenia określone w ustawie na zasadach przewidzianych odpowiednio dla personelu pomocniczego lub personelu obsługi.] <4. Pracownicy delegowani otrzymują wynagrodzenie, urlopy dodatkowe, o których mowa w art. 53i ust. 1 pkt 1 oraz w art. 58 ust. 3 i 5, i inne świadczenia określone w ustawie na zasadach przewidzianych odpowiednio dla personelu pomocniczego i personelu obsługi.> 5. [Pracodawca, o którym mowa w ust. 1,] <Osoba wykonująca czynności z zakresu prawa pracy w jednostce delegującej> może wystąpić do Szefa Służby Zagranicznej o nadanie dyplomacie delegowanemu wyższego stopnia dyplomatycznego, jeżeli uzasadnia to przebieg jego pracy zawodowej, z tym że takie wystąpienie może nastąpić niewcześniej niż po upływie 2 lat od nadania ostatniego stopnia. Szef Służby Zagranicznej nadaje wyższy stopień dyplomatyczny w terminie miesiąca od dnia złożenia wniosku.
 
 **Art. 24.** Członka służby zagranicznej, gdy jest to uzasadnione interesem służby zagranicznej, za jego zgodą, można oddelegować do wykonywania obowiązków w organizacjach i instytucjach międzynarodowych.
 
@@ -355,7 +342,8 @@ o służbie zagranicznej
 
 **Art. 28.**
 
-- **6)** 1. Ustanawia się, z zastrzeżeniem art. 27 ust. 2, następujące stopnie dyplomatyczne w służbie zagranicznej:
+1. Ustanawia się, z zastrzeżeniem art. 27 ust. 2, następujące stopnie dyplomatyczne w służbie zagranicznej:
+
 - **1)** ambasador tytularny;
 - **2)** wyższe stopnie dyplomatyczne:
     - **a)** minister pełnomocny,
@@ -375,7 +363,7 @@ o służbie zagranicznej
 
 **Art. 30.**
 
-- **8)** 1. Stopień dyplomatyczny ambasadora tytularnego nadaje minister właściwy do spraw zagranicznych na wniosek Szefa Służby Zagranicznej.
+1. Stopień dyplomatyczny ambasadora tytularnego nadaje minister właściwy do spraw zagranicznych na wniosek Szefa Służby Zagranicznej.
 
 2. Stopnie dyplomatyczne, o których mowa w art. 28 ust. 1 pkt 2 i 3, nadaje Szef Służby Zagranicznej.
 
@@ -395,7 +383,7 @@ o służbie zagranicznej
 
 **Art. 30a.**
 
-- **9)** 1. Wyższa kwalifikacja dyplomatyczna jest przeprowadzana raz w roku.
+1. Wyższa kwalifikacja dyplomatyczna jest przeprowadzana raz w roku.
 
 2. Dyplomata zawodowy przystępuje do wyższej kwalifikacji dyplomatycznej przed nadaniem mu po raz pierwszy wyższego stopnia dyplomatycznego.
 
@@ -423,7 +411,8 @@ o służbie zagranicznej
 
 **Art. 30b.**
 
-- **9)** 1. Członek komisji, o której mowa w art. 30a ust. 5, podlega wyłączeniu z jej prac, jeżeli dyplomata zawodowy przystępujący do wyższej kwalifikacji dyplomatycznej jest:
+1. Członek komisji, o której mowa w art. 30a ust. 5, podlega wyłączeniu z jej prac, jeżeli dyplomata zawodowy przystępujący do wyższej kwalifikacji dyplomatycznej jest:
+
 - **1)** jego małżonkiem;
 - **2)** osobą pozostającą z nim w stosunku:
     - **a)** pokrewieństwa albo powinowactwa do drugiego stopnia,
@@ -462,9 +451,7 @@ o służbie zagranicznej
 - **1)** rodzaje badań lekarskich, jakim podlega członek korpusu służby cywilnej ubiegający się o stopień dyplomatyczny,
 - **2)** rodzaje dokumentów potwierdzających spełnienie warunków, o których mowa w ust. 1 pkt 4–6 – mając na względzie charakter zadań wykonywanych przez członków personelu dyplomatyczno-konsularnego.
 
-**Art. 32.**
-
-- **13)** Stopień dyplomatyczny nadaje się pracownikowi zagranicznemu na czas powołania w celu wykonywania obowiązków członka personelu dyplomatyczno-konsularnego w placówce zagranicznej. Przepisy art. 30 ust. 4 i 6 stosuje się odpowiednio, z tym że Szef Służby Zagranicznej, nadając stopień dyplomatyczny, bierze dodatkowo pod uwagę stanowisko obejmowane w placówce zagranicznej.
+**Art. 32.** Stopień dyplomatyczny nadaje się pracownikowi zagranicznemu na czas powołania w celu wykonywania obowiązków członka personelu dyplomatyczno-konsularnego w placówce zagranicznej. Przepisy art. 30 ust. 4 i 6 stosuje się odpowiednio, z tym że Szef Służby Zagranicznej, nadając stopień dyplomatyczny, bierze dodatkowo pod uwagę stanowisko obejmowane w placówce zagranicznej.
 
 **Art. 33.**
 
@@ -566,6 +553,28 @@ o służbie zagranicznej
 
 **Art. 42a.** Placówki zagraniczne podlegają inspekcjom wykonywanym na polecenie dyrektora generalnego służby zagranicznej.
 
+**Art. 42b.**
+
+1. Minister właściwy do spraw zagranicznych może zapewnić wspólną obsługę finansową placówek zagranicznych i powierzyć ją, w drodze zarządzenia, jednostkom mu podległym lub urzędowi, który zapewnia jego obsługę, zwanym dalej „jednostkami obsługującymi”.
+
+2. Minister właściwy do spraw zagranicznych w zarządzeniu określa w szczególności:
+
+- **1)** placówki zagraniczne objęte wspólną obsługą finansową, zwane dalej „jednostkami obsługiwanymi”;
+- **2)** jednostki obsługujące;
+- **3)** zakres obowiązków powierzonych jednostkom obsługującym.
+
+**Art. 42c.**
+
+1. Zakres wspólnej obsługi finansowej nie może obejmować kompetencji kierowników jednostek obsługiwanych do dysponowania środkami publicznymi oraz zaciągania zobowiązań, a także sporządzania i zatwierdzania planu finansowego oraz dokonywania przeniesień wydatków w tym planie.
+
+2. W przypadku powierzenia jednostce obsługującej obowiązków z zakresu rachunkowości i sprawozdawczości jednostek obsługiwanych obowiązki te są powierzane w całości.
+
+3. Jednostka obsługująca ma prawo żądania od jednostki obsługiwanej informacji oraz wglądu w dokumentację w zakresie niezbędnym do wykonywania zadań w ramach wspólnej obsługi finansowej tej jednostki.
+
+4. Jednostka obsługiwana ma prawo żądania od jednostki obsługującej informacji oraz wglądu w dokumentację w zakresie zadań wykonywanych przez jednostkę obsługującą w ramach wspólnej obsługi finansowej.
+
+5. Jednostka obsługująca jest uprawniona do przetwarzania danych osobowych przetwarzanych przez jednostkę obsługiwaną w zakresie i w celu niezbędnych do wykonywania zadań w ramach wspólnej obsługi finansowej tej jednostki.
+
 #### Rozdział 4 Nabór do służby zagranicznej
 
 **Art. 43.**
@@ -608,7 +617,7 @@ o służbie zagranicznej
 
 **Art. 45.**
 
-- **21)** 1. Szef Służby Zagranicznej organizuje seminarium dyplomatyczno-konsularne i określa jego program w celu przygotowania członków służby zagranicznej nieposiadających stopnia dyplomatycznego, zatrudnionych w urzędzie obsługującym ministra właściwego do spraw zagranicznych na podstawie umowy o pracę albo mianowania w służbie cywilnej, do wykonywania obowiązków dyplomaty zawodowego.
+1. Szef Służby Zagranicznej organizuje seminarium dyplomatyczno-konsularne i określa jego program w celu przygotowania członków służby zagranicznej nieposiadających stopnia dyplomatycznego, zatrudnionych w urzędzie obsługującym ministra właściwego do spraw zagranicznych na podstawie umowy o pracę albo mianowania w służbie cywilnej, do wykonywania obowiązków dyplomaty zawodowego.
 
 2. Uczestnikiem seminarium dyplomatyczno-konsularnego może być członek służby zagranicznej, o którym mowa w ust. 1, jeżeli spełnia wymagania określone w art. 31 ust. 1 pkt 1 i 4–8 oraz posługuje się biegle językiem angielskim.
 
@@ -616,9 +625,7 @@ o służbie zagranicznej
 
 4. Szef Służby Zagranicznej określa, w drodze decyzji, limit przyjęć na seminarium dyplomatyczno-konsularne w danym roku kalendarzowym. Decyzja jest podawana do wiadomości w sposób zwyczajowo przyjęty w urzędzie obsługującym ministra właściwego do spraw zagranicznych.
 
-**Art. 45a.**
-
-- **22)** Na wniosek uczestnika seminarium dyplomatyczno-konsularnego Szef Służby Zagranicznej może go zwolnić z konieczności realizacji całości albo części programu seminarium dyplomatyczno-konsularnego, jeżeli jest to uzasadnione posiadanymi przez uczestnika wykształceniem, kompetencjami lub doświadczeniem zawodowym, w szczególności ukończeniem Krajowej Szkoły Administracji Publicznej im. Prezydenta Rzeczypospolitej Polskiej Lecha Kaczyńskiego.
+**Art. 45a.** Na wniosek uczestnika seminarium dyplomatyczno-konsularnego Szef Służby Zagranicznej może go zwolnić z konieczności realizacji całości albo części programu seminarium dyplomatyczno-konsularnego, jeżeli jest to uzasadnione posiadanymi przez uczestnika wykształceniem, kompetencjami lub doświadczeniem zawodowym, w szczególności ukończeniem Krajowej Szkoły Administracji Publicznej im. Prezydenta Rzeczypospolitej Polskiej Lecha Kaczyńskiego.
 
 **Art. 46.**
 
@@ -645,7 +652,8 @@ o służbie zagranicznej
 
 **Art. 46a.**
 
-- **27)** 1. Członek komisji egzaminacyjnej, o której mowa w art. 46 ust. 2b, podlega wyłączeniu z jej prac, jeżeli osoba przystępująca do egzaminu dyplomatyczno-konsularnego jest:
+1. Członek komisji egzaminacyjnej, o której mowa w art. 46 ust. 2b, podlega wyłączeniu z jej prac, jeżeli osoba przystępująca do egzaminu dyplomatyczno-konsularnego jest:
+
 - **1)** jego małżonkiem;
 - **2)** osobą pozostającą z nim w stosunku:
     - **a)** pokrewieństwa albo powinowactwa do drugiego stopnia,
@@ -703,7 +711,7 @@ o służbie zagranicznej
 
 **Art. 50.**
 
-- **30)** 1. Wynagrodzenia członków służby zagranicznej składają się ze składników wynagrodzenia określonych dla członków korpusu służby cywilnej. Wynagrodzenia dyplomatów zawodowych składają się ze składników wynagrodzenia określonych dla członków korpusu służby cywilnej oraz z dodatku służby zagranicznej.
+1. Wynagrodzenia członków służby zagranicznej składają się ze składników wynagrodzenia określonych dla członków korpusu służby cywilnej. Wynagrodzenia dyplomatów zawodowych składają się ze składników wynagrodzenia określonych dla członków korpusu służby cywilnej oraz z dodatku służby zagranicznej.
 
 2. Do stopni dyplomatycznych, o których mowa w art. 28 ust. 1, przyporządkowane są określone dla danego stopnia dyplomatycznego mnożniki kwoty bazowej dla członków korpusu służby cywilnej, służące do ustalenia wysokości dodatku służby zagranicznej.
 
@@ -713,7 +721,7 @@ o służbie zagranicznej
 
 **Art. 51.**
 
-- **30)** 1. Członkowi służby zagranicznej wykonującemu obowiązki w placówce zagranicznej przysługuje dodatek zagraniczny.
+1. Członkowi służby zagranicznej wykonującemu obowiązki w placówce zagranicznej przysługuje dodatek zagraniczny.
 
 2. Wysokość dodatku zagranicznego oblicza się jako iloczyn kwoty bazowej dodatku zagranicznego, określanej dla każdego państwa przyjmującego, i mnożnika dodatku zagranicznego ustalonego na podstawie przepisów wydanych na podstawie ust. 7.
 
@@ -729,7 +737,7 @@ o służbie zagranicznej
 
 **Art. 51a.**
 
-- **31)** 1. Dodatek zagraniczny przysługuje za wykonywanie obowiązków w placówce zagranicznej i ulega zmniejszeniu proporcjonalnie do liczby dni nieobecności w pracy w przypadku czasowej niemożności wykonywania obowiązków w placówce zagranicznej.
+1. Dodatek zagraniczny przysługuje za wykonywanie obowiązków w placówce zagranicznej i ulega zmniejszeniu proporcjonalnie do liczby dni nieobecności w pracy w przypadku czasowej niemożności wykonywania obowiązków w placówce zagranicznej.
 
 2. Czasową niemożnością wykonywania obowiązków w placówce zagranicznej nie jest:
 
@@ -745,7 +753,7 @@ o służbie zagranicznej
 
 **Art. 51b.**
 
-- **31)** 1. Wypłata dodatku zagranicznego następuje z góry w pierwszym dniu roboczym miesiąca.
+1. Wypłata dodatku zagranicznego następuje z góry w pierwszym dniu roboczym miesiąca.
 
 2. Wypłata pierwszego dodatku zagranicznego następuje w dniu rozpoczęcia wykonywania obowiązków w placówce zagranicznej, w wysokości proporcjonalnej do liczby dni kalendarzowych pozostałych w danym miesiącu, a jeżeli dzień ten przypada w dniu wolnym od pracy – w pierwszym dniu roboczym.
 
@@ -765,7 +773,8 @@ o służbie zagranicznej
 
 **Art. 53a.**
 
-- **34)** 1. Członkowi służby zagranicznej z tytułu zmiany miejsca zamieszkania w związku z wyznaczeniem stanowiska w placówce zagranicznej pracodawca zapewnia:
+1. Członkowi służby zagranicznej z tytułu zmiany miejsca zamieszkania w związku z wyznaczeniem stanowiska w placówce zagranicznej pracodawca zapewnia:
+
 - **1)** pokrycie kosztów podróży przesiedleniowej członka służby zagranicznej i członków jego rodziny, na zasadach określonych w przepisach wydanych na podstawie art. 77 § 2 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy dla podróży służbowej poza granicami kraju;
 - **2)** ryczałt na przewóz mienia osobistego członka służby zagranicznej i członków jego rodziny;
 - **3)** zasiłek adaptacyjny na pokrycie kosztów zagospodarowania się w państwie przyjmującym w wysokości 150 % kwoty bazowej dodatku zagranicznego oraz 100 % kwoty bazowej dodatku zagranicznego na członka rodziny.
@@ -784,7 +793,8 @@ o służbie zagranicznej
 
 **Art. 53b.**
 
-- **34)** 1. W okresie wykonywania obowiązków w placówce zagranicznej i przebywania w państwie przyjmującym pracodawca zapewnia członkowi służby zagranicznej:
+1. W okresie wykonywania obowiązków w placówce zagranicznej i przebywania w państwie przyjmującym pracodawca zapewnia członkowi służby zagranicznej:
+
 - **1)** nieodpłatne korzystanie z wyposażonego lokalu mieszkalnego odpowiedniego dla liczby przesiedlających się z nim członków rodziny oraz w standardzie gwarantującym właściwe wykonywanie obowiązków służbowych; lokal jest przydzielany z uwzględnieniem obowiązku wykorzystania nieruchomości należących do Skarbu Państwa lub będących w zasobie nieruchomości placówki zagranicznej na podstawie innych tytułów prawnych;
 - **2)** pokrycie części kosztów eksploatacji lokalu mieszkalnego;
 - **3)** zwrot uzasadnionych i udokumentowanych kosztów leczenia członka służby zagranicznej i członków jego rodziny przebywających z nim na stałe w państwie przyjmującym.
@@ -797,7 +807,7 @@ o służbie zagranicznej
 
 **Art. 53c.**
 
-- **34)** 1. Kierownik placówki zagranicznej zawiera z członkiem służby zagranicznej umowę użyczenia lokalu mieszkalnego, o którym mowa w art. 53b ust. 1 pkt 1. W przypadku braku takiego lokalu mieszkalnego przydziela wyposażony lokal mieszkalny najęty przez placówkę zagraniczną przy zachowaniu zasad celowości i oszczędności wydatków publicznych.
+1. Kierownik placówki zagranicznej zawiera z członkiem służby zagranicznej umowę użyczenia lokalu mieszkalnego, o którym mowa w art. 53b ust. 1 pkt 1. W przypadku braku takiego lokalu mieszkalnego przydziela wyposażony lokal mieszkalny najęty przez placówkę zagraniczną przy zachowaniu zasad celowości i oszczędności wydatków publicznych.
 
 2. Od chwili przejęcia lokalu mieszkalnego na podstawie protokołu zdawczo-odbiorczego członek służby zagranicznej ponosi odpowiedzialność za szkody wynikłe z niewłaściwego używania lokalu.
 
@@ -812,7 +822,7 @@ o służbie zagranicznej
 
 **Art. 53d.**
 
-- **34)** 1. Członek służby zagranicznej, któremu przydzielono lokal mieszkalny, o którym mowa w art. 53b ust. 1 pkt 1, pokrywa koszty energii elektrycznej i gazu, wykorzystywanych na potrzeby gospodarstwa domowego, w tym koszty klimatyzacji lokalu. Koszty utrzymania oraz eksploatacji ogrodu, obiektów budowlanych oraz małej architektury przekazanych do indywidualnego używania wraz z lokalem mieszkalnym pokrywa członek służby zagranicznej, z wyjątkiem ambasadora i stałego przedstawiciela Rzeczypospolitej Polskiej przy organizacji międzynarodowej, którzy kierują przedstawicielstwami dyplomatycznymi, oraz kierownika konsulatu generalnego, konsulatu, wicekonsulatu albo agencji konsularnej.
+1. Członek służby zagranicznej, któremu przydzielono lokal mieszkalny, o którym mowa w art. 53b ust. 1 pkt 1, pokrywa koszty energii elektrycznej i gazu, wykorzystywanych na potrzeby gospodarstwa domowego, w tym koszty klimatyzacji lokalu. Koszty utrzymania oraz eksploatacji ogrodu, obiektów budowlanych oraz małej architektury przekazanych do indywidualnego używania wraz z lokalem mieszkalnym pokrywa członek służby zagranicznej, z wyjątkiem ambasadora i stałego przedstawiciela Rzeczypospolitej Polskiej przy organizacji międzynarodowej, którzy kierują przedstawicielstwami dyplomatycznymi, oraz kierownika konsulatu generalnego, konsulatu, wicekonsulatu albo agencji konsularnej.
 
 2. Pracodawca pokrywa koszty:
 
@@ -830,7 +840,8 @@ o służbie zagranicznej
 
 **Art. 53e.**
 
-- **34)** 1. Członkowi służby zagranicznej przysługuje zwrot kosztów leczenia, obejmujących w szczególności:
+1. Członkowi służby zagranicznej przysługuje zwrot kosztów leczenia, obejmujących w szczególności:
+
 - **1)** koszty pobytu i leczenia w szpitalu lub w innym zakładzie leczniczym, wizyt lekarskich, porodów i opieki nad ciężarną oraz noworodkiem, porad i badań lekarskich oraz zabiegów leczniczych, z wyjątkiem kosztów pobytu i leczenia w sanatorium lub uzdrowisku, porad i zabiegów z zakresu kosmetyki oraz osobistych wydatków chorego – w wysokości 100 %;
 - **2)** koszty badań dodatkowych zleconych przez lekarza – w wysokości 100 %;
 - **3)** koszty obowiązkowych szczepień ochronnych zleconych przez Światową Organizację Zdrowia (WHO), miejscową lub krajową służbę zdrowia – w wysokości 100 %;
@@ -851,7 +862,8 @@ o służbie zagranicznej
 
 **Art. 53f.**
 
-- **34)** 1. Członkowi służby zagranicznej wykonującemu obowiązki w placówce zagranicznej, z którym w państwie przyjmującym przebywają na stałe członkowie rodziny, przysługuje:
+1. Członkowi służby zagranicznej wykonującemu obowiązki w placówce zagranicznej, z którym w państwie przyjmującym przebywają na stałe członkowie rodziny, przysługuje:
+
 - **1)** pokrycie opłat z tytułu obowiązkowego przygotowania przedszkolnego wymaganego przepisami obowiązującymi w państwie przyjmującym oraz pokrycie opłat za naukę dzieci w szkole typu podstawowego lub średniego w wysokości 100 % czesnego obowiązującego w przedszkolu bazowym lub w szkole bazowej w państwie przyjmującym, których listę ustali dyrektor generalny służby zagranicznej w trybie określonym w art. 53g;
 - **2)** świadczenie w wysokości 10 % dodatku zagranicznego miesięcznie, jeżeli jego małżonek nie jest zatrudniony i nie prowadzi działalności zarobkowej;
 - **3)** świadczenie w wysokości 25 % kwoty bazowej dodatku zagranicznego miesięcznie za każdego małoletniego członka rodziny.
@@ -864,13 +876,14 @@ o służbie zagranicznej
 
 **Art. 53g.**
 
-- **34)** 1. Dyrektor generalny służby zagranicznej ustala, w drodze decyzji, listę przedszkoli bazowych oraz szkół bazowych typu podstawowego lub średniego dla dzieci członków służby zagranicznej, które przebywają z nimi na stałe w państwie przyjmującym, kierując się potrzebą zapewnienia warunków kształcenia dzieci członków służby zagranicznej porównywalnych do warunków zapewnianych dzieciom członków korpusu dyplomatyczno-konsularnego innych państw Unii Europejskiej w państwie przyjmującym.
+1. Dyrektor generalny służby zagranicznej ustala, w drodze decyzji, listę przedszkoli bazowych oraz szkół bazowych typu podstawowego lub średniego dla dzieci członków służby zagranicznej, które przebywają z nimi na stałe w państwie przyjmującym, kierując się potrzebą zapewnienia warunków kształcenia dzieci członków służby zagranicznej porównywalnych do warunków zapewnianych dzieciom członków korpusu dyplomatyczno-konsularnego innych państw Unii Europejskiej w państwie przyjmującym.
 
 2. Dyrektor generalny służby zagranicznej, na wniosek członka służby zagranicznej, może wyznaczyć dla niego inną szkołę lub inne przedszkole i określić dla niego indywidualne zasady pokrywania opłat z tytułu obowiązkowego przygotowania przedszkolnego lub opłat za naukę jego dzieci – w uzasadnionych indywidualnych przypadkach, a w szczególności w przypadku niepełnosprawności dziecka lub konieczności realizacji innych szczególnych potrzeb członka służby zagranicznej lub jego dzieci, których nie zapewniają przedszkole bazowe lub szkoła bazowa wyznaczone przez dyrektora generalnego służby zagranicznej.
 
 **Art. 53h.**
 
-- **34)** 1. Członkowi służby zagranicznej wykonującemu obowiązki w placówce zagranicznej przysługuje:
+1. Członkowi służby zagranicznej wykonującemu obowiązki w placówce zagranicznej przysługuje:
+
 - **1)** pokrycie kosztów przejazdu, wraz z członkami rodziny przebywającymi z nim na stałe w państwie przyjmującym, do kraju i z powrotem – w ramach podróży urlopowej raz na 2 lata, z tym że niewcześniej niż po upływie 18 miesięcy od dnia podjęcia obowiązków w placówce zagranicznej; koszty przejazdu pokrywa się ponownie po każdych następnych 2 latach pracy w placówce zagranicznej; kosztów przejazdu nie pokrywa się w roku kalendarzowym planowanego odwołania członka służby zagranicznej ze stanowiska w placówce zagranicznej;
 - **2)** zwrot kosztów podróży do Rzeczypospolitej Polskiej i z powrotem w związku ze zgonem małżonka członka służby zagranicznej lub zgonu jego rodziców, rodzeństwa lub dziecka;
 - **3)** zwrot kosztów przewozu do Rzeczypospolitej Polskiej zwłok lub szczątków ludzkich w przypadku zgonu członka rodziny członka służby zagranicznej przebywającego z nim na stałe w państwie przyjmującym.
@@ -886,7 +899,8 @@ o służbie zagranicznej
 
 **Art. 53i.**
 
-- **34)** 1. Członkowi służby zagranicznej wykonującemu obowiązki w placówce zagranicznej o podwyższonym stopniu zagrożenia bezpieczeństwa w rozumieniu przepisów wydanych na podstawie ust. 3, przebywającemu w państwie, w którym ta placówka zagraniczna ma siedzibę, przysługują dodatkowe uprawnienia w postaci:
+1. Członkowi służby zagranicznej wykonującemu obowiązki w placówce zagranicznej o podwyższonym stopniu zagrożenia bezpieczeństwa w rozumieniu przepisów wydanych na podstawie ust. 3, przebywającemu w państwie, w którym ta placówka zagraniczna ma siedzibę, przysługują dodatkowe uprawnienia w postaci:
+
 - **1)** od 5 do 10 dni obowiązkowego dodatkowego urlopu wypoczynkowego każdorazowo w okresie 6 miesięcy wykonywania obowiązków w placówce zagranicznej – w zależności od stopnia zagrożenia bezpieczeństwa, do którego placówka zagraniczna jest zakwalifikowana; urlop dodatkowy może być łączony z przysługującym urlopem wypoczynkowym;
 - **2)** pokrycia kosztów podróży urlopowej w ramach urlopu, o którym mowa w pkt 1, do kraju albo, za zgodą dyrektora generalnego służby zagranicznej, do najbliższego bezpiecznego państwa – każdorazowo w okresie 6 miesięcy wykonywania obowiązków w placówce zagranicznej; przepisu art. 53h ust. 1 pkt 1 nie stosuje się;
 - **3)** dodatek specjalny wynoszący od 50 % do 200 % kwoty bazowej dla członków korpusu służby cywilnej miesięcznie w zależności od stopnia zagrożenia bezpieczeństwa, do którego placówka zagraniczna jest zakwalifikowana.
@@ -934,12 +948,12 @@ o służbie zagranicznej
 
 4. Minister właściwy do spraw zagranicznych, w porozumieniu z ministrem właściwym do spraw zdrowia, określi, w drodze rozporządzenia, wykaz miejsc o klimacie szczególnie szkodliwym dla zdrowia przebywających w nich na placówkach zagranicznych członków służby zagranicznej.
 
-5. Członkowi służby zagranicznej, dyplomacie delegowanemu oraz pracownikowi delegowanemu przysługuje jednorazowy urlop dodatkowy w wymiarze 5 dni:
+5. Członkowi służby zagranicznej [, dyplomacie delegowanemu oraz pracownikowi delegowanemu] przysługuje jednorazowy urlop dodatkowy w wymiarze 5 dni:
 
 - **1)** bezpośrednio przed podjęciem pracy w placówce zagranicznej oraz
 - **2)** bezpośrednio po zakończeniu pracy w placówce zagranicznej, o ile przebywał w placówce zagranicznej co najmniej 3 lata.
 
-6. Do urlopu wypoczynkowego członka służby zagranicznej wykonującego obowiązki służbowe w placówce zagranicznej, dyplomaty delegowanego oraz pracownika delegowanego nie wlicza się przypadających w tym okresie dni niebędących dniami pracy w państwie przyjmującym.
+6. Do urlopu wypoczynkowego członka służby zagranicznej wykonującego obowiązki służbowe w placówce zagranicznej [, dyplomaty delegowanego oraz pracownika delegowanego] nie wlicza się przypadających w tym okresie dni niebędących dniami pracy w państwie przyjmującym.
 
 **Art. 59.**
 
@@ -972,7 +986,7 @@ o służbie zagranicznej
 
 2. Z dniem wejścia w życie ustawy członkowie personelu dyplomatyczno-konsularnego wykonujący w placówce zagranicznej zadania innego niż minister właściwy do spraw zagranicznych ministra lub kierownika jednostki sektora finansów publicznych stają się dyplomatami delegowanymi.
 
-3. Pracodawcą osób, o których mowa w ust. 2, staje się delegujące ministerstwo lub jednostka sektora finansów publicznych. Osoby te zachowują posiadany stopień dyplomatyczny.
+3. [Pracodawcą osób, o których mowa w ust. 2, staje się delegujące ministerstwo lub jednostka sektora finansów publicznych.] Osoby [te] <, o których mowa w ust. 2,> zachowują posiadany stopień dyplomatyczny.
 
 4. Z dniem wejścia w życie ustawy pracownicy personelu pomocniczego i personelu obsługi wykonujący w placówce zagranicznej zadania innego niż minister właściwy do spraw zagranicznych ministra lub kierownika jednostki sektora finansów publicznych stają się pracownikami delegowanymi.
 

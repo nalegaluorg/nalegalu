@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2010-08-06 |
 | Data wydania | 2010-09-10 |
-| Ostatnia zmiana | 2025-12-22 |
+| Ostatnia zmiana | 2026-10-08 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20101671131) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2010/1131/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -331,7 +331,7 @@ source: pdf
 
 3c. Urządzenie, o którym mowa w ust. 3, zapewnia integralność danych stanowiących odwzorowanie podpisu własnoręcznego wnioskodawcy z wnioskiem o wydanie dowodu osobistego utrwalonym w postaci elektronicznej.
 
-3d. W przypadku braku możliwości złożenia podpisu w s posób, o którym mowa w ust. 3, podpis własnoręczny składa się na wydruku wniosku o wydanie dowodu osobistego.
+3d. W przypadku braku możliwości złożenia podpisu w sposób, o którym mowa w ust. 3, podpis własnoręczny składa się na wydruku wniosku o wydanie dowodu osobistego.
 
 3e. W przypadku braku możliwości złożenia podpisu przez wnioskodawcę wniosek o wydanie dowodu osobistego opatruje się adnotacją o przyczynie braku tego podpisu.
 
@@ -960,7 +960,9 @@ source: pdf
 
 **Art. 68.**
 
-1. Udostępniając dane w trybie ograniczonej teletransmisji danych, porównuje się przekazywane przez uprawniony podmiot dane z danymi zawartymi w Rejestrze Dowodów Osobistych. [Udostępnienie danych w tym trybie potwierdza istnienie albo nieistnienie ważnego dowodu osobistego zawierającego określony zakres danych.] <1a. W przypadku pozytywnego wyniku porównania danych z dowodu osobistego z danymi zawartymi w Rejestrze Dowodów Osobistych uprawniony podmiot otrzymuje raport o zgodności danych. Raport potwierdza istnienie ważnego dowodu osobistego zawierającego określony zestaw danych.
+1. Udostępniając dane w trybie ograniczonej teletransmisji danych, porównuje się przekazywane przez uprawniony podmiot dane z danymi zawartymi w Rejestrze Dowodów Osobistych.
+
+1a. W przypadku pozytywnego wyniku porównania danych z dowodu osobistego z danymi zawartymi w Rejestrze Dowodów Osobistych uprawniony podmiot otrzymuje raport o zgodności danych. Raport potwierdza istnienie ważnego dowodu osobistego zawierającego określony zestaw danych.
 
 1b. W przypadku negatywnego wyniku porównania danych z dowodu osobistego z danymi zawartymi w Rejestrze Dowodów Osobistych uprawniony podmiot otrzymuje raport o niezgodności danych. Raport potwierdza, która z porównywanych danych została zweryfikowana negatywnie, a w przypadku gdy dokument jest unieważniony – informację o jego unieważnieniu.
 
@@ -995,7 +997,7 @@ source: pdf
 
 - **1)** dostawcy usług komunikacji elektronicznej, o którym mowa w art. 2 pkt 6 ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej (Dz. U. poz. 1221 oraz z 2025 r. poz. 637 i 820);
 - **2)** dostawcom usług płatniczych, o których mowa w art. 4 ust. 2 pkt 4, 6 i 11 ustawy z dnia 19 sierpnia 2011 r. o usługach płatniczych (Dz. U. z 2025 r. poz. 611 i 1069);
-- **3)** podmiotom, o których mowa w art. 4 ust. 1 pkt 1, 17, 18 i 20 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2024 r. poz. 1646, z późn. zm. ), oraz instytucji utworzonej na podstawie art. 105 ust. 4 tej ustawy;
+- **3)** podmiotom, o których mowa w art. 4 ust. 1 pkt 1, 17, 18 i 20a ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, z późn. zm. ), oraz instytucji utworzonej na podstawie art. 105 ust. 4 tej ustawy;
 - **4)** spółdzielczej kasie oszczędnościowo-kredytowej lub Krajowej Spółdzielczej Kasie Oszczędnościowo-Kredytowej w rozumieniu przepisów ustawy z dnia 5 listopada 2009 r. o spółdzielczych kasach oszczędnościowo-kredytowych (Dz. U. z 2025 r. poz. 379, 820, 1069, 1170 i 1191);
 - **5)** kwalifikowanemu dostawcy usług zaufania wpisanemu do rejestru dostawców usług zaufania, o którym mowa w art. 2 pkt 1 ustawy z dnia 5 września 2016 r. o usługach zaufania oraz identyfikacji elektronicznej (Dz. U. z 2024 r. poz. 1725);
 - **6)** kredytodawcy, o którym mowa w art. 5 pkt 2 ustawy z dnia 12 maja 2011 r. o kredycie konsumenckim (Dz. U. z 2025 r. poz. 1362);

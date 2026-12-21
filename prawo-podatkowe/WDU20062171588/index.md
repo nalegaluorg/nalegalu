@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2006-11-16 |
 | Data wydania | 2006-11-29 |
-| Ostatnia zmiana | 2025-12-17 |
+| Ostatnia zmiana | 2026-12-04 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20062171588) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2006/1588/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2000 r. Nr 14, poz. 176, z późn. zm. ) wprowadza się następujące zmiany:

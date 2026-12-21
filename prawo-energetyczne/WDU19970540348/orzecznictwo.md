@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 10 kwietnia 1997 r. - Prawo energetyczne.*
 
-Łącznie: **912** orzeczeń
-(pominięto 3156 orzeczeń sądów rejonowych)
+Łącznie: **918** orzeczeń
+(pominięto 3257 orzeczeń sądów rejonowych)
 
 ## art. 1 (35)
 
@@ -53,7 +53,7 @@ Orzeczenia powołujące: *Ustawa z dnia 10 kwietnia 1997 r. - Prawo energetyczne
 - 2013-06-28 | SO | [VI ACa 1544/12](https://www.saos.org.pl/judgments/24980) | Wyrok
 - 2013-04-25 | SO | [VI ACa 1364/12](https://www.saos.org.pl/judgments/16889) | Wyrok
 
-## art. 3 (191)
+## art. 3 (192)
 
 - 2004-06-15 | SN | [III SZP 2/04](https://www.saos.org.pl/judgments/82729) | Uchwała ★
 - 2003-10-22 | TK | [Ts 84/03](https://www.saos.org.pl/judgments/106493) | Postanowienie ★
@@ -201,6 +201,7 @@ Orzeczenia powołujące: *Ustawa z dnia 10 kwietnia 1997 r. - Prawo energetyczne
 - 2023-03-10 | SO | [I Ns 43/17](https://www.saos.org.pl/judgments/500200) | Postanowienie
 - 2021-09-15 | SO | [VIII Ns 482/15](https://www.saos.org.pl/judgments/450794) | Postanowienie
 - 2021-04-21 | SO | [VIII Ns 483/15](https://www.saos.org.pl/judgments/450572) | Postanowienie
+- 2026-09-02 | SO | [II C 979/25](https://www.saos.org.pl/judgments/552194) | Uzasadnienie
 - 2023-07-26 | SO | [III Ca 2727/21](https://www.saos.org.pl/judgments/506480) | Uzasadnienie
 - 2023-02-09 | SO | [II K 19/21](https://www.saos.org.pl/judgments/493077) | Uzasadnienie
 - 2021-11-19 | SO | [III Ca 1567/20](https://www.saos.org.pl/judgments/460784) | Uzasadnienie
@@ -318,7 +319,7 @@ Orzeczenia powołujące: *Ustawa z dnia 10 kwietnia 1997 r. - Prawo energetyczne
 
 - 2014-04-29 | SO | [VI ACa 1259/13](https://www.saos.org.pl/judgments/59664) | Wyrok
 
-## art. 5 (122)
+## art. 5 (125)
 
 - 2011-11-29 | SN | [I CSK 99/11](https://www.saos.org.pl/judgments/96414) | Wyrok ★
 - 2010-04-21 | SN | [V CSK 345/09](https://www.saos.org.pl/judgments/92101) | Wyrok ★
@@ -329,6 +330,7 @@ Orzeczenia powołujące: *Ustawa z dnia 10 kwietnia 1997 r. - Prawo energetyczne
 - 2004-05-13 | SN | [III SK 47/04](https://www.saos.org.pl/judgments/82669) | Wyrok ★
 - 2004-02-26 | SN | [III SK 3/04](https://www.saos.org.pl/judgments/82526) | Wyrok ★
 - 2003-10-02 | SN | [V CK 228/02](https://www.saos.org.pl/judgments/82234) | Wyrok ★
+- 2025-07-18 | SO | [III AUa 23/25](https://www.saos.org.pl/judgments/551483) | Wyrok
 - 2025-03-20 | SO | [III AUa 175/24](https://www.saos.org.pl/judgments/531369) | Wyrok
 - 2022-10-19 | SO | [III AUa 1300/20](https://www.saos.org.pl/judgments/482937) | Wyrok
 - 2022-10-11 | SO | [V AGa 63/22](https://www.saos.org.pl/judgments/509940) | Wyrok
@@ -398,6 +400,8 @@ Orzeczenia powołujące: *Ustawa z dnia 10 kwietnia 1997 r. - Prawo energetyczne
 - 2015-01-21 | SO | [VI Ga 376/14](https://www.saos.org.pl/judgments/130768) | Wyrok
 - 2014-03-17 | SO | [II C 1746/13](https://www.saos.org.pl/judgments/145478) | Wyrok
 - 2019-12-06 | SO | [XV Ca 1116/19](https://www.saos.org.pl/judgments/417031) | Postanowienie
+- 2026-10-05 | SO | [VIII U 1230/25](https://www.saos.org.pl/judgments/554655) | Uzasadnienie
+- 2026-06-24 | SO | [VIII U 3211/25](https://www.saos.org.pl/judgments/550831) | Uzasadnienie
 - 2025-09-04 | SO | [VIII U 2718/24](https://www.saos.org.pl/judgments/535366) | Uzasadnienie
 - 2025-05-26 | SO | [VIII U 2292/24](https://www.saos.org.pl/judgments/533953) | Uzasadnienie
 - 2025-03-14 | SO | [VIII U 1449/23](https://www.saos.org.pl/judgments/533938) | Uzasadnienie
@@ -1280,7 +1284,7 @@ Orzeczenia powołujące: *Ustawa z dnia 10 kwietnia 1997 r. - Prawo energetyczne
 - 2014-11-24 | SO | [I ACa 972/14](https://www.saos.org.pl/judgments/127155) | Uzasadnienie
 - 2014-09-25 | SO | [X Ga 418/14](https://www.saos.org.pl/judgments/64793) | Wyrok
 
-## art. 45 (154)
+## art. 45 (155)
 
 - 2000-09-26 | TK | [P 11/99](https://www.saos.org.pl/judgments/206035) | Wyrok ★
 - 2004-06-15 | SN | [III SZP 2/04](https://www.saos.org.pl/judgments/82729) | Uchwała ★
@@ -1294,6 +1298,7 @@ Orzeczenia powołujące: *Ustawa z dnia 10 kwietnia 1997 r. - Prawo energetyczne
 - 2022-08-18 | SO | [I ACa 882/21](https://www.saos.org.pl/judgments/479341) | Wyrok
 - 2021-12-30 | SO | [VII AGa 726/20](https://www.saos.org.pl/judgments/469383) | Wyrok
 - 2021-11-18 | SO | [I ACa 465/21](https://www.saos.org.pl/judgments/464541) | Wyrok
+- 2021-01-14 | SO | [I ACa 925/19](https://www.saos.org.pl/judgments/550959) | Wyrok
 - 2020-07-23 | SO | [V ACa 732/18](https://www.saos.org.pl/judgments/425622) | Wyrok
 - 2020-07-20 | SO | [VII AGa 455/20](https://www.saos.org.pl/judgments/434901) | Wyrok
 - 2020-01-15 | SO | [I ACa 114/19](https://www.saos.org.pl/judgments/418959) | Wyrok
@@ -1508,8 +1513,9 @@ Orzeczenia powołujące: *Ustawa z dnia 10 kwietnia 1997 r. - Prawo energetyczne
 - 2018-01-16 | SO | [II Ca 1220/17](https://www.saos.org.pl/judgments/377856) | Wyrok
 - 2017-07-06 | SO | [III Ca 159/17](https://www.saos.org.pl/judgments/300387) | Uzasadnienie
 
-## art. 48 (3)
+## art. 48 (4)
 
+- 2021-01-14 | SO | [I ACa 925/19](https://www.saos.org.pl/judgments/550959) | Wyrok
 - 2018-12-03 | SO | [I ACa 1045/17](https://www.saos.org.pl/judgments/366001) | Wyrok
 - 2016-05-05 | SO | [I ACa 1119/15](https://www.saos.org.pl/judgments/230743) | Wyrok
 - 2017-07-06 | SO | [III Ca 159/17](https://www.saos.org.pl/judgments/300387) | Uzasadnienie
@@ -1734,7 +1740,7 @@ Orzeczenia powołujące: *Ustawa z dnia 10 kwietnia 1997 r. - Prawo energetyczne
 
 - 2014-10-21 | SO | [VI ACa 1922/13](https://www.saos.org.pl/judgments/73102) | Wyrok
 
-## art. 57 (118)
+## art. 57 (119)
 
 - 2009-12-10 | SN | [III CZP 107/09](https://www.saos.org.pl/judgments/91456) | Uchwała ★
 - 2010-09-30 | SN | [I KZP 16/10](https://www.saos.org.pl/judgments/93009) | Postanowienie
@@ -1798,6 +1804,7 @@ Orzeczenia powołujące: *Ustawa z dnia 10 kwietnia 1997 r. - Prawo energetyczne
 - 2013-07-10 | SO | [I Ca 171/13](https://www.saos.org.pl/judgments/142339) | Wyrok
 - 2013-06-27 | SO | [II Ca 233/13](https://www.saos.org.pl/judgments/15906) | Wyrok
 - 2012-12-03 | SO | [I C 219/11](https://www.saos.org.pl/judgments/136616) | Wyrok
+- 2026-09-02 | SO | [II C 979/25](https://www.saos.org.pl/judgments/552194) | Uzasadnienie
 - 2024-05-08 | SO | [III Ca 52/23](https://www.saos.org.pl/judgments/533781) | Uzasadnienie
 - 2023-07-26 | SO | [III Ca 2727/21](https://www.saos.org.pl/judgments/506480) | Uzasadnienie
 - 2023-05-29 | SO | [III Ca 1948/21](https://www.saos.org.pl/judgments/505986) | Uzasadnienie
@@ -2012,8 +2019,9 @@ Orzeczenia powołujące: *Ustawa z dnia 10 kwietnia 1997 r. - Prawo energetyczne
 
 - 2016-02-16 | SO | [VI ACa 21/15](https://www.saos.org.pl/judgments/217556) | Wyrok
 
-## (ogólnie) (132)
+## (ogólnie) (133)
 
+- 2025-12-09 | SO | [III AUa 993/25](https://www.saos.org.pl/judgments/548264) | Wyrok
 - 2025-09-26 | SO | [III AUa 255/25](https://www.saos.org.pl/judgments/543667) | Wyrok
 - 2025-01-29 | SO | [I AGa 241/21](https://www.saos.org.pl/judgments/535671) | Wyrok
 - 2024-04-08 | SO | [I ACa 2061/23](https://www.saos.org.pl/judgments/493882) | Wyrok

@@ -2,10 +2,10 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 15 kwietnia 2011 r. o działalności leczniczej*
 
-Łącznie: **691** orzeczeń
-(pominięto 484 orzeczeń sądów rejonowych)
+Łącznie: **699** orzeczeń
+(pominięto 499 orzeczeń sądów rejonowych)
 
-## art. 2 (53)
+## art. 2 (54)
 
 - 2013-06-13 | TK | [K 17/11](https://www.saos.org.pl/judgments/111585) | Wyrok ★
 - 2013-03-05 | TK | [U 2/11](https://www.saos.org.pl/judgments/112168) | Wyrok ★
@@ -42,6 +42,7 @@ Orzeczenia powołujące: *Ustawa z dnia 15 kwietnia 2011 r. o działalności lec
 - 2016-10-05 | SO | [VIII C 1462/16](https://www.saos.org.pl/judgments/252000) | Wyrok
 - 2015-09-30 | SO | [XII C 646/13](https://www.saos.org.pl/judgments/189222) | Wyrok
 - 2015-08-31 | SO | [IV P 238/15](https://www.saos.org.pl/judgments/186517) | Wyrok
+- 2026-12-08 | SO | [VIII Pa 93/26](https://www.saos.org.pl/judgments/557216) | Uzasadnienie
 - 2025-12-16 | SO | [II C 1484/18](https://www.saos.org.pl/judgments/539927) | Uzasadnienie
 - 2025-11-19 | SO | [VIII Pa 181/25](https://www.saos.org.pl/judgments/539375) | Uzasadnienie
 - 2024-08-06 | SO | [VIII Pa 100/23](https://www.saos.org.pl/judgments/517452) | Uzasadnienie
@@ -74,7 +75,7 @@ Orzeczenia powołujące: *Ustawa z dnia 15 kwietnia 2011 r. o działalności lec
 - 2019-01-22 | SO | [VII U 813/18](https://www.saos.org.pl/judgments/428876) | Wyrok
 - 2014-06-16 | SO | [III Ca 1771/13](https://www.saos.org.pl/judgments/58149) | Uzasadnienie
 
-## art. 4 (78)
+## art. 4 (80)
 
 - 2013-04-24 | TK | [Tw 14/12](https://www.saos.org.pl/judgments/160315) | Postanowienie ★
 - 2013-04-19 | TK | [Tw 13/12](https://www.saos.org.pl/judgments/160314) | Postanowienie ★
@@ -91,6 +92,8 @@ Orzeczenia powołujące: *Ustawa z dnia 15 kwietnia 2011 r. o działalności lec
 - 2012-12-11 | SO | [I ACa 1059/12](https://www.saos.org.pl/judgments/7671) | Wyrok
 - 2016-11-02 | KIO | [KIO 2020/16](https://www.saos.org.pl/judgments/265021) | Wyrok
 - 2012-10-29 | KIO | [KIO 2244/12](https://www.saos.org.pl/judgments/121266) | Wyrok
+- 2026-07-02 | SO | [VII P 56/23](https://www.saos.org.pl/judgments/552802) | Wyrok
+- 2026-05-22 | SO | [VII P 42/23](https://www.saos.org.pl/judgments/552799) | Wyrok
 - 2025-12-18 | SO | [IV P 271/23](https://www.saos.org.pl/judgments/542392) | Wyrok
 - 2025-03-07 | SO | [VII Pa 180/24](https://www.saos.org.pl/judgments/525337) | Wyrok
 - 2025-03-06 | SO | [VII Pa 256/24](https://www.saos.org.pl/judgments/525340) | Wyrok
@@ -225,7 +228,7 @@ Orzeczenia powołujące: *Ustawa z dnia 15 kwietnia 2011 r. o działalności lec
 - 2023-11-23 | SO | [I AGa 336/22](https://www.saos.org.pl/judgments/495060) | Wyrok
 - 2013-03-07 | SO | [I ACa 70/13](https://www.saos.org.pl/judgments/38788) | Wyrok
 
-## art. 15 (89)
+## art. 15 (90)
 
 - 2015-08-27 | SN | [III CSK 455/14](https://www.saos.org.pl/judgments/243183) | Wyrok ★
 - 2014-01-10 | SN | [I CSK 161/13](https://www.saos.org.pl/judgments/104005) | Wyrok ★
@@ -307,6 +310,7 @@ Orzeczenia powołujące: *Ustawa z dnia 15 kwietnia 2011 r. o działalności lec
 - 2012-06-28 | SO | [I ACa 204/12](https://www.saos.org.pl/judgments/15315) | Wyrok
 - 2012-01-19 | SO | [I ACa 1337/11](https://www.saos.org.pl/judgments/2026) | Wyrok
 - 2025-09-01 | SO | [II AKa 104/24](https://www.saos.org.pl/judgments/536628) | Uzasadnienie
+- 2022-11-23 | SO | [I C 1892/18](https://www.saos.org.pl/judgments/547954) | Wyrok
 - 2018-10-12 | SO | [I C 111/18](https://www.saos.org.pl/judgments/362354) | Wyrok
 - 2017-10-26 | SO | [XVIII C 1335/16](https://www.saos.org.pl/judgments/315224) | Wyrok
 - 2017-04-05 | SO | [XII C 359/15](https://www.saos.org.pl/judgments/281374) | Wyrok
@@ -357,8 +361,9 @@ Orzeczenia powołujące: *Ustawa z dnia 15 kwietnia 2011 r. o działalności lec
 
 - 2022-02-21 | SO | [I ACa 453/21](https://www.saos.org.pl/judgments/477620) | Wyrok
 
-## art. 25 (11)
+## art. 25 (12)
 
+- 2025-01-08 | SO | [I ACa 1764/24](https://www.saos.org.pl/judgments/550229) | Wyrok
 - 2023-05-26 | SO | [I ACa 741/21](https://www.saos.org.pl/judgments/494527) | Wyrok
 - 2020-01-30 | SO | [I ACa 178/19](https://www.saos.org.pl/judgments/411000) | Wyrok
 - 2020-01-29 | SO | [I ACa 224/19](https://www.saos.org.pl/judgments/407791) | Wyrok
@@ -1013,7 +1018,7 @@ Orzeczenia powołujące: *Ustawa z dnia 15 kwietnia 2011 r. o działalności lec
 - 2019-01-22 | SO | [VII U 813/18](https://www.saos.org.pl/judgments/428876) | Wyrok
 - 2015-04-02 | SO | [VII Pa 40/15](https://www.saos.org.pl/judgments/135201) | Uzasadnienie
 
-## art. 93 (32)
+## art. 93 (33)
 
 - 2012-11-07 | TK | [Tw 34/11](https://www.saos.org.pl/judgments/111557) | Postanowienie ★
 - 2012-10-25 | TK | [Tw 21/11](https://www.saos.org.pl/judgments/111536) | Postanowienie ★
@@ -1026,6 +1031,7 @@ Orzeczenia powołujące: *Ustawa z dnia 15 kwietnia 2011 r. o działalności lec
 - 2018-02-27 | SO | [VI P 239/14](https://www.saos.org.pl/judgments/339026) | Wyrok
 - 2016-05-24 | SO | [VI P 747/13](https://www.saos.org.pl/judgments/238177) | Wyrok
 - 2013-06-24 | SO | [VI P 375/12](https://www.saos.org.pl/judgments/48222) | Wyrok
+- 2026-10-12 | SO | [VIII U 1275/25](https://www.saos.org.pl/judgments/554657) | Uzasadnienie
 - 2018-01-12 | SO | [VIII P 3/16](https://www.saos.org.pl/judgments/324901) | Zarządzenie
 - 2017-07-10 | SO | [VIII P 41/13](https://www.saos.org.pl/judgments/298750) | Zarządzenie
 - 2016-06-23 | SO | [VII Pa 320/15](https://www.saos.org.pl/judgments/234928) | Uzasadnienie
@@ -1266,7 +1272,7 @@ Orzeczenia powołujące: *Ustawa z dnia 15 kwietnia 2011 r. o działalności lec
 - 2014-05-21 | SO | [I ACa 1503/13](https://www.saos.org.pl/judgments/51400) | Wyrok
 - 2013-10-10 | SO | [V ACa 353/13](https://www.saos.org.pl/judgments/42126) | Wyrok
 
-## (ogólnie) (59)
+## (ogólnie) (61)
 
 - 2023-04-28 | SO | [V AGa 16/22](https://www.saos.org.pl/judgments/528516) | Wyrok
 - 2020-09-23 | SO | [I ACa 166/20](https://www.saos.org.pl/judgments/430208) | Wyrok
@@ -1315,6 +1321,8 @@ Orzeczenia powołujące: *Ustawa z dnia 15 kwietnia 2011 r. o działalności lec
 - 2016-08-10 | SO | [XVIII C 820/16](https://www.saos.org.pl/judgments/250540) | Wyrok
 - 2016-02-10 | SO | [II Ca 2299/15](https://www.saos.org.pl/judgments/232878) | Wyrok
 - 2014-07-03 | SO | [VI Ga 220/14](https://www.saos.org.pl/judgments/416576) | Postanowienie
+- 2026-08-20 | SO | [VIII U 2140/26](https://www.saos.org.pl/judgments/550491) | Uzasadnienie
+- 2026-05-27 | SO | [II C 274/26](https://www.saos.org.pl/judgments/550606) | Uzasadnienie
 - 2025-10-20 | SO | [II C 454/24](https://www.saos.org.pl/judgments/537084) | Uzasadnienie
 - 2025-10-20 | SO | [VIII Pa 172/25](https://www.saos.org.pl/judgments/536774) | Uzasadnienie
 - 2025-10-15 | SO | [II C 766/23](https://www.saos.org.pl/judgments/536301) | Uzasadnienie

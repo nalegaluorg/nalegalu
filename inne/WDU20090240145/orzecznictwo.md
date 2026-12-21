@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 23 stycznia 2009 r. o zmianie ustawy o zaopatrzeniu emerytalnym żołnierzy zawodowych oraz ich rodzin oraz ustawy o zaopatrzeniu emerytalnym funkcjonariuszy Policji, Agencji Bezpieczeństwa Wewnętrznego, Agencji Wywiadu, Służby Kontrwywiadu Wojskowego, Centralnego Biura Antykorupcyjnego, Straży Granicznej, Biura Ochrony Rządu, Państwowej Straży Pożarnej i Służby Więziennej oraz ich rodzin*
 
-Łącznie: **763** orzeczeń
-(pominięto 45 orzeczeń sądów rejonowych)
+Łącznie: **765** orzeczeń
+(pominięto 46 orzeczeń sądów rejonowych)
 
 ## art. 1 (11)
 
@@ -141,7 +141,7 @@ Orzeczenia powołujące: *Ustawa z dnia 23 stycznia 2009 r. o zmianie ustawy o z
 - 2013-09-03 | SO | [III AUa 203/13](https://www.saos.org.pl/judgments/19883) | Wyrok
 - 2012-04-13 | SO | [III AUa 1648/11](https://www.saos.org.pl/judgments/1157) | Wyrok
 
-## (ogólnie) (705)
+## (ogólnie) (707)
 
 - 2025-06-11 | SO | [III AUa 1019/24](https://www.saos.org.pl/judgments/540480) | Wyrok
 - 2024-05-21 | SO | [III AUa 534/23](https://www.saos.org.pl/judgments/505049) | Wyrok
@@ -149,6 +149,7 @@ Orzeczenia powołujące: *Ustawa z dnia 23 stycznia 2009 r. o zmianie ustawy o z
 - 2024-03-20 | SO | [III AUa 41/23](https://www.saos.org.pl/judgments/504973) | Wyrok
 - 2024-03-15 | SO | [III AUa 159/23](https://www.saos.org.pl/judgments/518606) | Wyrok
 - 2024-03-07 | SO | [III AUa 19/23](https://www.saos.org.pl/judgments/504834) | Wyrok
+- 2024-02-21 | SO | [III AUa 567/23](https://www.saos.org.pl/judgments/557265) | Wyrok
 - 2023-12-07 | SO | [III AUa 695/22](https://www.saos.org.pl/judgments/505126) | Wyrok
 - 2023-10-04 | SO | [III AUa 452/23](https://www.saos.org.pl/judgments/505001) | Wyrok
 - 2023-05-31 | SO | [III AUa 552/22](https://www.saos.org.pl/judgments/505057) | Wyrok
@@ -179,6 +180,7 @@ Orzeczenia powołujące: *Ustawa z dnia 23 stycznia 2009 r. o zmianie ustawy o z
 - 2022-08-24 | SO | [III AUa 75/22](https://www.saos.org.pl/judgments/528931) | Wyrok
 - 2022-08-23 | SO | [III AUa 131/22](https://www.saos.org.pl/judgments/491612) | Wyrok
 - 2022-07-27 | SO | [III AUa 1605/21](https://www.saos.org.pl/judgments/527276) | Wyrok
+- 2022-06-15 | SO | [III AUa 1492/21](https://www.saos.org.pl/judgments/555223) | Wyrok
 - 2022-05-25 | SO | [III AUa 838/21](https://www.saos.org.pl/judgments/474104) | Wyrok
 - 2022-05-19 | SO | [III AUa 5/22](https://www.saos.org.pl/judgments/480086) | Wyrok
 - 2022-05-17 | SO | [III AUa 352/21](https://www.saos.org.pl/judgments/474081) | Wyrok

@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 3 lipca 2002 r. Prawo lotnicze.*
 
 Łącznie: **66** orzeczeń
-(pominięto 302 orzeczeń sądów rejonowych)
+(pominięto 307 orzeczeń sądów rejonowych)
 
 ## art. 1 (1)
 

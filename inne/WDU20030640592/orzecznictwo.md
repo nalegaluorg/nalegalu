@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 11 kwietnia 2003 r. o kształtowaniu ustroju rolnego*
 
-Łącznie: **206** orzeczeń
-(pominięto 235 orzeczeń sądów rejonowych)
+Łącznie: **207** orzeczeń
+(pominięto 236 orzeczeń sądów rejonowych)
 
 ## art. 1 (6)
 
@@ -49,7 +49,7 @@ Orzeczenia powołujące: *Ustawa z dnia 11 kwietnia 2003 r. o kształtowaniu ust
 - 2018-02-26 | SO | [VIII U 1422/17](https://www.saos.org.pl/judgments/329100) | Zarządzenie
 - 2017-09-13 | SO | [III Ca 963/17](https://www.saos.org.pl/judgments/313333) | Uzasadnienie
 
-## art. 3 (66)
+## art. 3 (67)
 
 - 2010-03-18 | TK | [K 8/08](https://www.saos.org.pl/judgments/109666) | Wyrok ★
 - 2015-12-03 | SN | [III CSK 13/15](https://www.saos.org.pl/judgments/243983) | Wyrok ★
@@ -81,6 +81,7 @@ Orzeczenia powołujące: *Ustawa z dnia 11 kwietnia 2003 r. o kształtowaniu ust
 - 2017-10-12 | SO | [I ACa 339/17](https://www.saos.org.pl/judgments/311911) | Wyrok
 - 2017-05-09 | SO | [I ACa 919/16](https://www.saos.org.pl/judgments/295539) | Wyrok
 - 2017-03-22 | SO | [I ACa 915/16](https://www.saos.org.pl/judgments/288309) | Wyrok
+- 2017-02-23 | SO | [I ACa 982/16](https://www.saos.org.pl/judgments/547897) | Wyrok
 - 2017-02-02 | SO | [I ACa 988/16](https://www.saos.org.pl/judgments/273611) | Wyrok
 - 2016-08-04 | SO | [II AKa 254/16](https://www.saos.org.pl/judgments/246675) | Wyrok
 - 2016-07-29 | SO | [II AKa 479/15](https://www.saos.org.pl/judgments/252119) | Wyrok

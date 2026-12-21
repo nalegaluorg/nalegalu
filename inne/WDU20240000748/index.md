@@ -8,7 +8,7 @@ pos: 748
 act_type: Rozporządzenie
 status: obowiązujący
 domain: null
-source: "isap-pdf"
+source: pdf
 ---
 
 # DZIENNIK USTAW RZECZYPOSPOLITEJ  POLSKIEJ Warszawa, dnia 17 maja 2024 r.
@@ -26,7 +26,8 @@ source: "isap-pdf"
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240000748) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2024/748/text.pdf) |
 
 Poz. 748 748 ROZPORZĄDZENIE MINISTRA ZDROWIA1) z dnia 2 maja 2024 r.
-w sprawie współpracy podmiotów leczniczych prowadzących leczenie lub rehabilitację osób używających środków odurzających, substancji psychotropowych, nowych substancji psychoaktywnych lub środków zastępczych z Krajowym Centrum Przeciwdziałania Uzależnieniom Na podstawie art. 24b ust. 3 ustawy z dnia 29 lipca 2005 r. o przeciwdziałaniu narkomanii (Dz. U. z 2023 r. poz. 1939) zarządza się, co następuje: § 1. Rozporządzenie określa:
+w sprawie współpracy podmiotów leczniczych prowadzących leczenie lub rehabilitację osób używających środków odurzających, substancji psychotropowych, nowych substancji psychoaktywnych lub środków zastępczych z Krajowym Centrum Przeciwdziałania Uzależnieniom Na podstawie art. 24b ust. 3 ustawy z dnia 29 lipca 2005 r. o przeciwdziałaniu narkomanii (Dz. U. z 2023 r. poz. 1939) zarządza się, co następuje:
+§ 1. Rozporządzenie określa:
 1) zakres i tryb współpracy podmiotów leczniczych prowadzących leczenie lub rehabilitację osób używających środków odurzających, substancji psychotropowych, nowych substancji psychoaktywnych lub środków zastępczych, zwanych dalej „podmiotami leczniczymi”, z Krajowym Centrum Przeciwdziałania Uzależnieniom, zwanym dalej „Centrum”;
 2) sposób gromadzenia, przechowywania, przetwarzania i tryb przekazywania informacji na temat osób zgłaszających się do leczenia z powodu używania środków odurzających, substancji psychotropowych, nowych substancji psychoaktywnych lub środków zastępczych;
 3) wzór indywidualnego kwestionariusza sprawozdawczego osoby zgłaszającej się do leczenia z powodu używania środków odurzających, substancji psychotropowych, nowych substancji psychoaktywnych lub środków zastępczych, zwanego dalej ,,kwestionariuszemˮ.
@@ -57,7 +58,8 @@ poz. 1640 oraz z 2024 r. poz. 467), albo
 4) adresu do doręczeń elektronicznych, o którym mowa w art. 2 pkt 1 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2020 r. poz. 344).
 § 6. 1. Podmioty lecznicze oraz Centrum przechowują kwestionariusze, zestawienia, o których mowa w § 4 ust. 1, oraz informacje, o których mowa w § 4 ust. 3, w miejscu udzielania świadczeń zdrowotnych albo w swojej siedzibie.
 2. Informacje na temat osób zgłaszających się do leczenia z powodu używania środków odurzających, substancji psychotropowych, nowych substancji psychoaktywnych lub środków zastępczych przetwarza się w sposób zapewniający ich bezpieczeństwo, w tym ochronę przed przypadkowym lub niezgodnym z prawem zniszczeniem, utratą, modyfikacją lub nieuprawnionym ujawnieniem albo dostępem.
-Dziennik Ustaw – 3 – Poz. 748 ﻿ § 7. Kwestionariusze wypełnione zgodnie z wzorem określonym w rozporządzeniu Ministra Zdrowia z dnia 26 marca 2019 r. w sprawie współpracy podmiotów leczniczych prowadzących leczenie lub rehabilitację osób używających środków odurzających, substancji psychotropowych, nowych substancji psychoaktywnych lub środków zastępczych z Krajowym Biurem do Spraw Przeciwdziałania Narkomanii (Dz. U. poz. 689) i nieprzekazane do Centrum przed dniem wejścia w życie niniejszego rozporządzenia oraz zestawienia identyfikatorów, o których mowa w art. 24b ust. 2 pkt 1 ustawy z dnia 29 lipca 2005 r. o przeciwdziałaniu narkomanii, pacjentów, którzy byli w trakcie leczenia w dniu 31 grudnia 2023 r., podmioty lecznicze przekażą do Centrum w terminie 3 miesięcy od dnia wejścia w życie niniejszego rozporządzenia.
+Dziennik Ustaw – 3 – Poz. 748 ﻿
+§ 7. Kwestionariusze wypełnione zgodnie z wzorem określonym w rozporządzeniu Ministra Zdrowia z dnia 26 marca 2019 r. w sprawie współpracy podmiotów leczniczych prowadzących leczenie lub rehabilitację osób używających środków odurzających, substancji psychotropowych, nowych substancji psychoaktywnych lub środków zastępczych z Krajowym Biurem do Spraw Przeciwdziałania Narkomanii (Dz. U. poz. 689) i nieprzekazane do Centrum przed dniem wejścia w życie niniejszego rozporządzenia oraz zestawienia identyfikatorów, o których mowa w art. 24b ust. 2 pkt 1 ustawy z dnia 29 lipca 2005 r. o przeciwdziałaniu narkomanii, pacjentów, którzy byli w trakcie leczenia w dniu 31 grudnia 2023 r., podmioty lecznicze przekażą do Centrum w terminie 3 miesięcy od dnia wejścia w życie niniejszego rozporządzenia.
 § 8. Rozporządzenie wchodzi w życie z dniem następującym po dniu ogłoszenia.2) Minister Zdrowia: wz. W. Konieczny
 2) Niniejsze rozporządzenie było poprzedzone rozporządzeniem Ministra Zdrowia z dnia 26 marca 2019 r. w sprawie współpracy podmiotów leczniczych prowadzących leczenie lub rehabilitację osób używających środków odurzających, substancji psychotropowych, nowych substancji psychoaktywnych lub środków zastępczych z Krajowym Biurem do Spraw Przeciwdziałania Narkomanii (Dz. U.
 poz. 689), które utraciło moc z dniem 2 stycznia 2024 r. zgodnie z art. 23 ust. 2 ustawy z dnia 17 grudnia 2021 r. o zmianie ustawy o zdrowiu publicznym oraz niektórych innych ustaw (Dz. U. poz. 2469 oraz z 2023 r. poz. 1972).

@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1991-03-21 |
 | Data wydania | 1991-04-18 |
-| Ostatnia zmiana | 2026-06-12 |
+| Ostatnia zmiana | 2026-12-02 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19910320131) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1991/131/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne
@@ -62,7 +62,7 @@ source: pdf
 - **1)** ustanawia strefy, o których mowa w ust. 1 pkt 1, określając granicę każdej ze stref, zgodnie z państwowym systemem odniesień przestrzennych,
 - **2)** określa sposób rozpowszechniania informacji o terminach zamykania stref oraz warunki i tryb czasowego umożliwienia przejścia przez strefę zamkniętą dla żeglugi i rybołówstwa – mając na względzie konieczność zapewnienia obronności i bezpieczeństwa państwa oraz bezpieczeństwa żeglugi, ochrony życia i mienia na morzu.
 
-**Art. 3a.** Działania prowadzone na obszarach morskich, w tym których wyłącznym celem jest obrona lub bezpieczeństwo państwa, przeprowadza się, w stopniu racjonalnym, przy podjęciu niezbędnych środków na rzecz osiągnięcia lub utrzymania dobrego stanu środowiska morskiego, w szczególności zapewniając pobór próbek w punktach pomiarowych zlokalizowanych na polskich obszarach morskich dla celów monitoringu wód, o którym mowa w art. 349 ust. 1 pkt 2 ustawy z dnia 20 lipca 2017 r. – Prawo wodne (Dz. U. z 2023 r. poz. 1478, 1688, 1890, 1963 i 2029).
+**Art. 3a.** Działania prowadzone na obszarach morskich, w tym których wyłącznym celem jest obrona lub bezpieczeństwo państwa, przeprowadza się, w stopniu racjonalnym, przy podjęciu niezbędnych środków na rzecz osiągnięcia lub utrzymania dobrego stanu środowiska morskiego, w szczególności zapewniając pobór próbek w punktach pomiarowych zlokalizowanych na polskich obszarach morskich dla celów monitoringu wód, o którym mowa w art. 349 ust. 1 pkt 2 ustawy z dnia 20 lipca 2017 r. – Prawo wodne (Dz. U. z 2025 r. poz. 960, z późn. zm. ).
 
 **Art. 3b.**
 
@@ -168,7 +168,7 @@ source: pdf
 
 **Art. 13a.**
 
-1. Ustanawia się strefę przyległą do morza terytorialnego Rzeczypospolitej Polskiej, której zewnętrzna granica jest oddalona nie więcej niż 24 mile morskie od linii podstawowej.
+1. Ustanawia się strefę przyległą do morza terytorialnego Rzeczypospolitej Polskiej, której zewnętrzna granica jest oddalona niewięcej niż 24 mile morskie od linii podstawowej.
 
 2. Rada Ministrów określi, w drodze rozporządzenia, szczegółowy przebieg zewnętrznej granicy strefy przyległej w formie tekstowej i graficznej zgodnie z państwowym systemem odniesień przestrzennych, z uwzględnieniem zasad określonych w Konwencji, o której mowa w art. 5 ust. 2.
 
@@ -221,7 +221,7 @@ source: pdf
 
 1. Wznoszenie lub wykorzystywanie sztucznych wysp, konstrukcji i urządzeń w polskich obszarach morskich wymaga uzyskania pozwolenia ustalającego ich lokalizację oraz określającego warunki ich wykorzystania na tych obszarach.
 
-1a. Zakazuje się wznoszenia i wykorzystywania morskich farm wiatrowych, o których mowa w ustawie z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych (Dz. U. z 2024 r. poz. 182), na morskich wodach wewnętrznych i morzu terytorialnym.
+1a. Zakazuje się wznoszenia i wykorzystywania morskich farm wiatrowych, o których mowa w ustawie z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych (Dz. U. z 2025 r. poz. 498 i 1535 oraz z 2026 r. poz. 516), na morskich wodach wewnętrznych i morzu terytorialnym.
 
 1b. Pozwolenie, o którym mowa w ust. 1, wydaje, w drodze decyzji:
 
@@ -237,7 +237,7 @@ source: pdf
 
 2. Pozwolenie, o którym mowa w ust. 1, jest wydawane po zaopiniowaniu wniosku o wydanie tego pozwolenia przez ministrów właściwych do spraw: aktywów państwowych, energii, gospodarki, gospodarki surowcami energetycznymi, klimatu, kultury i ochrony dziedzictwa narodowego, rybołówstwa, środowiska, wewnętrznych oraz Ministra Obrony Narodowej, a w przypadku wznoszenia lub wykorzystywania morskich farm wiatrowych i zespołu urządzeń służących do wyprowadzenia mocy w rozumieniu ustawy z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych – również Szefa Agencji Bezpieczeństwa Wewnętrznego.
 
-2a. Organy, o których mowa w ust. 2, wydają opinię w terminie nie dłuższym niż 90 dni od dnia otrzymania wniosku; niewydanie opinii w tym terminie traktuje się jako brak zastrzeżeń.
+2a. Organy, o których mowa w ust. 2, wydają opinię w terminie niedłuższym niż 90 dni od dnia otrzymania wniosku; niewydanie opinii w tym terminie traktuje się jako brak zastrzeżeń.
 
 2b. Opiniowanie, o którym mowa w ust. 2, nie jest wymagane w przypadku przedsięwzięć niewymagających pozwolenia na budowę, dla których pozwolenie, o którym mowa w ust. 1, wydaje właściwy terytorialnie dyrektor urzędu morskiego.
 
@@ -275,11 +275,11 @@ source: pdf
 
 5b. Pozwolenie, o którym mowa w ust. 1, dotyczące zespołu urządzeń służących do wyprowadzenia mocy w rozumieniu ustawy z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych lub jego elementów jest wydawane wyłącznie w przypadku uzyskania przez wnioskodawcę wstępnych warunków przyłączenia albo warunków przyłączenia albo umowy lub umów o przyłączenie do sieci przesyłowej lub dystrybucyjnej dla morskiej farmy wiatrowej, z której wyprowadzana będzie moc za pomocą zespołu urządzeń służących do wyprowadzenia mocy lub jego elementów.
 
-6. Pozwolenie, o którym mowa w ust. 1, jest wydawane na okres niezbędny do wznoszenia lub wykorzystywania sztucznych wysp, konstrukcji i urządzeń, jednak nie dłuższy niż 35 lat, liczony od dnia, w którym decyzja stała się ostateczna. W przypadku morskiej farmy wiatrowej, o której mowa w ustawie z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych, pozwolenie, o którym mowa w ust. 1, jest wydawane na okres od dnia, w którym decyzja stała się ostateczna, do upływu 30 lat od dnia, w którym decyzja o udzieleniu koncesji na wytwarzanie energii elektrycznej w tej morskiej farmie wiatrowej lub jej części stała się ostateczna.
+6. Pozwolenie, o którym mowa w ust. 1, jest wydawane na okres niezbędny do wznoszenia lub wykorzystywania sztucznych wysp, konstrukcji i urządzeń, jednak niedłuższy niż 35 lat, liczony od dnia, w którym decyzja stała się ostateczna. W przypadku morskiej farmy wiatrowej, o której mowa w ustawie z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych, pozwolenie, o którym mowa w ust. 1, jest wydawane na okres od dnia, w którym decyzja stała się ostateczna, do upływu 30 lat od dnia, w którym decyzja o udzieleniu koncesji na wytwarzanie energii elektrycznej w tej morskiej farmie wiatrowej lub jej części stała się ostateczna.
 
 6a. Jeżeli w okresie 8 lat od dnia wydania pozwolenia, o którym mowa w ust. 1, podmiot, któremu udzielono pozwolenia, nie uzyska pozwolenia na budowę dla całości albo części przedsięwzięcia realizowanego etapowo objętego tym pozwoleniem organ, który wydał pozwolenie stwierdza, w drodze decyzji, wygaśnięcie tego pozwolenia.
 
-6b. Jeżeli podmiot, któremu udzielono pozwolenia, nie później niż 60 dni przed upływem 8 lat od dnia wydania pozwolenia, o którym mowa w ust. 1, złoży organowi, który wydał pozwolenie, wyjaśnienia na piśmie i dokumenty potwierdzające podjęcie wszystkich czynności wymaganych przez prawo, zmierzających do uzyskania pozwolenia na budowę, termin, o którym mowa w ust. 6a, zostaje przedłużony na czas niezbędny do uzyskania pozwolenia na budowę, jednak nie dłuższy niż 2 lata od dnia, w którym upłynął 8-letni termin od dnia wydania pozwolenia, o którym mowa w ust. 1. Przedłużenie terminu stwierdza, w drodze decyzji, organ, który wydał pozwolenie.
+6b. Jeżeli podmiot, któremu udzielono pozwolenia, niepóźniej niż 60 dni przed upływem 8 lat od dnia wydania pozwolenia, o którym mowa w ust. 1, złoży organowi, który wydał pozwolenie, wyjaśnienia na piśmie i dokumenty potwierdzające podjęcie wszystkich czynności wymaganych przez prawo, zmierzających do uzyskania pozwolenia na budowę, termin, o którym mowa w ust. 6a, zostaje przedłużony na czas niezbędny do uzyskania pozwolenia na budowę, jednak niedłuższy niż 2 lata od dnia, w którym upłynął 8-letni termin od dnia wydania pozwolenia, o którym mowa w ust. 1. Przedłużenie terminu stwierdza, w drodze decyzji, organ, który wydał pozwolenie.
 
 6c. Jeżeli w ciągu:
 
@@ -292,17 +292,17 @@ source: pdf
 
 6f. Jeżeli konstrukcje, urządzenia i elementy infrastruktury oraz szkody w środowisku nie zostaną usunięte zgodnie z warunkami i terminami określonymi w decyzji, o której mowa w ust. 6e lub 6ea, prace te mogą być wykonane przez właściwego terytorialnie dyrektora urzędu morskiego na koszt podmiotu zobowiązanego decyzją do wykonania tych prac.
 
-6g. Jeżeli sztuczne wyspy, konstrukcje i urządzenia zostały wzniesione oraz były wykorzystywane zgodnie z wymaganiami określonymi w pozwoleniu, o którym mowa w ust. 1, organ, który wydał pozwolenie, może przedłużyć jego ważność na okres do 20 lat. Przedłużenie ważności następuje w drodze decyzji, na wniosek podmiotu, któremu udzielono pozwolenia, złożony nie później niż 120 dni przed upływem terminów określonych w ust. 6. Przepisy ust. 2–5, art. 27a i art. 27b ust. 1 stosuje się odpowiednio. Przepisów art. 27c–27p nie stosuje się.
+6g. Jeżeli sztuczne wyspy, konstrukcje i urządzenia zostały wzniesione oraz były wykorzystywane zgodnie z wymaganiami określonymi w pozwoleniu, o którym mowa w ust. 1, organ, który wydał pozwolenie, może przedłużyć jego ważność na okres do 20 lat. Przedłużenie ważności następuje w drodze decyzji, na wniosek podmiotu, któremu udzielono pozwolenia, złożony niepóźniej niż 120 dni przed upływem terminów określonych w ust. 6. Przepisy ust. 2–5, art. 27a i art. 27b ust. 1 stosuje się odpowiednio. Przepisów art. 27c–27p nie stosuje się.
 
 7. (uchylony)
 
-8. W przypadku nieprzyjęcia planu, o którym mowa w art. 37a, gdy znajduje się on na etapie opracowywania, postępowanie o wydanie pozwolenia może zostać zawieszone do czasu przyjęcia planu. Postępowanie o wydanie pozwolenia może także zostać zawieszone w przypadku podjęcia przez ministra właściwego do spraw gospodarki morskiej decyzji o przystąpieniu do zmiany planu, o której mowa w art. 37i ust. 4, do dnia przyjęcia tej zmiany, nie dłużej jednak niż na okres 3 lat.
+8. W przypadku nieprzyjęcia planu, o którym mowa w art. 37a, gdy znajduje się on na etapie opracowywania, postępowanie o wydanie pozwolenia może zostać zawieszone do czasu przyjęcia planu. Postępowanie o wydanie pozwolenia może także zostać zawieszone w przypadku podjęcia przez ministra właściwego do spraw gospodarki morskiej decyzji o przystąpieniu do zmiany planu, o której mowa w art. 37i ust. 4, do dnia przyjęcia tej zmiany, niedłużej jednak niż na okres 3 lat.
 
 **Art. 23a.** (uchylony)
 
 **Art. 24.**
 
-1. Wokół sztucznych wysp, konstrukcji i urządzeń lub ich zespołów rozumianych jako grupa sztucznych wysp, konstrukcji lub urządzeń znajdujących się od siebie nie dalej niż 1000 m, a także kabli lub rurociągów lub ich grup, właściwy dyrektor urzędu morskiego może, w drodze zarządzenia, ustanowić strefy bezpieczeństwa dostosowane do rodzaju i przeznaczenia sztucznych wysp, konstrukcji i urządzeń lub ich zespołów, kabli lub rurociągów, sięgające nie dalej niż 500 m od każdego punktu ich zewnętrznej krawędzi, chyba że inny zasięg strefy jest dozwolony przez powszechnie przyjęte standardy międzynarodowe lub zalecony przez właściwą organizację międzynarodową.
+1. Wokół sztucznych wysp, konstrukcji i urządzeń lub ich zespołów rozumianych jako grupa sztucznych wysp, konstrukcji lub urządzeń znajdujących się od siebie niedalej niż 1000 m, a także kabli lub rurociągów lub ich grup, właściwy dyrektor urzędu morskiego może, w drodze zarządzenia, ustanowić strefy bezpieczeństwa dostosowane do rodzaju i przeznaczenia sztucznych wysp, konstrukcji i urządzeń lub ich zespołów, kabli lub rurociągów, sięgające niedalej niż 500 m od każdego punktu ich zewnętrznej krawędzi, chyba że inny zasięg strefy jest dozwolony przez powszechnie przyjęte standardy międzynarodowe lub zalecony przez właściwą organizację międzynarodową.
 
 2. W zarządzeniu, o którym mowa w ust. 1, dyrektor urzędu morskiego określa warunki poruszania się w obszarze strefy bezpieczeństwa, w szczególności może wprowadzić ograniczenia żeglugi, rybołówstwa, uprawiania sportów wodnych lub nurkowych lub prac podwodnych.
 
@@ -312,7 +312,7 @@ source: pdf
 
 **Art. 24a.**
 
-1. W przypadku działalności polegającej na poszukiwaniu, rozpoznawaniu lub wydobywaniu węglowodorów ze złóż w granicach obszarów morskich Rzeczypospolitej Polskiej dyrektor właściwego urzędu morskiego, w drodze zarządzenia, ustanawia strefę bezpieczeństwa, o której mowa w art. 24, wokół zakładu i zakładu górniczego w rozumieniu ustawy z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze (Dz. U. z 2023 r. poz. 633, 1688 i 2029 oraz z 2024 r. poz. 834).
+1. W przypadku działalności polegającej na poszukiwaniu, rozpoznawaniu lub wydobywaniu węglowodorów ze złóż w granicach obszarów morskich Rzeczypospolitej Polskiej dyrektor właściwego urzędu morskiego, w drodze zarządzenia, ustanawia strefę bezpieczeństwa, o której mowa w art. 24, wokół zakładu i zakładu górniczego w rozumieniu ustawy z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze (Dz. U. z 2026 r. poz. 69).
 
 2. Zabrania się wchodzenia statków do strefy bezpieczeństwa ustanowionej wokół zakładów i zakładów górniczych oraz przebywania statków w tej strefie.
 
@@ -330,7 +330,7 @@ source: pdf
 
 1. Dyrektor właściwego urzędu morskiego, w drodze zarządzenia, ustanawia strefę bezpieczeństwa, o której mowa w art. 24, wokół każdej morskiej turbiny wiatrowej oraz stacji elektroenergetycznej zlokalizowanej na morzu, o których mowa w ustawie z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych.
 
-2. W przypadku, o którym mowa w ust. 1, strefy bezpieczeństwa sięgają nie mniej niż 150 m i nie dalej niż 500 m od każdego punktu ich zewnętrznej krawędzi, chyba że inny zasięg strefy jest dozwolony przez powszechnie przyjęte standardy międzynarodowe lub zalecony przez właściwą organizację międzynarodową.
+2. W przypadku, o którym mowa w ust. 1, strefy bezpieczeństwa sięgają niemniej niż 150 m i niedalej niż 500 m od każdego punktu ich zewnętrznej krawędzi, chyba że inny zasięg strefy jest dozwolony przez powszechnie przyjęte standardy międzynarodowe lub zalecony przez właściwą organizację międzynarodową.
 
 3. Zabrania się wchodzenia statków do strefy bezpieczeństwa ustanowionej na podstawie ust. 1 oraz przebywania statków w tej strefie.
 
@@ -355,7 +355,7 @@ source: pdf
 
 4. Do pozwolenia, o którym mowa w ust. 1, przepisy art. 23 ust. 1c, 2a, 3–5 oraz 5b stosuje się odpowiednio.
 
-5. Pozwolenie, o którym mowa w ust. 1, jest wydawane na okres niezbędny do układania i utrzymywania kabli lub rurociągów, jednak nie dłuższy niż 35 lat, liczony od dnia, w którym decyzja stała się ostateczna. W przypadku zespołu urządzeń służących do wyprowadzenia mocy w rozumieniu ustawy z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych lub jego elementów, pozwolenie, o którym mowa w ust. 1, jest wydawane na okres od dnia, w którym decyzja stała się ostateczna, do upływu 30 lat od dnia, w którym decyzja o udzieleniu koncesji na wytwarzanie energii elektrycznej w tej morskiej farmie wiatrowej lub jej części, z której jest wyprowadzana moc za pomocą tego zespołu urządzeń lub jego elementów, stała się ostateczna. W przypadku gdy zespół urządzeń służących do wyprowadzenia mocy jest wykorzystywany przez więcej niż jedną morską farmę wiatrową, 30-letni termin, o którym mowa w zdaniu drugim, rozpoczyna bieg od dnia, w którym stała się ostateczna pierwsza decyzja o udzieleniu koncesji na wytwarzanie energii elektrycznej dla którejkolwiek z tych morskich farm wiatrowych lub ich części, z której jest wyprowadzana moc za pomocą tego zespołu urządzeń lub jego elementów.
+5. Pozwolenie, o którym mowa w ust. 1, jest wydawane na okres niezbędny do układania i utrzymywania kabli lub rurociągów, jednak niedłuższy niż 35 lat, liczony od dnia, w którym decyzja stała się ostateczna. W przypadku zespołu urządzeń służących do wyprowadzenia mocy w rozumieniu ustawy z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych lub jego elementów, pozwolenie, o którym mowa w ust. 1, jest wydawane na okres od dnia, w którym decyzja stała się ostateczna, do upływu 30 lat od dnia, w którym decyzja o udzieleniu koncesji na wytwarzanie energii elektrycznej w tej morskiej farmie wiatrowej lub jej części, z której jest wyprowadzana moc za pomocą tego zespołu urządzeń lub jego elementów, stała się ostateczna. W przypadku gdy zespół urządzeń służących do wyprowadzenia mocy jest wykorzystywany przez więcej niż jedną morską farmę wiatrową, 30-letni termin, o którym mowa w zdaniu drugim, rozpoczyna bieg od dnia, w którym stała się ostateczna pierwsza decyzja o udzieleniu koncesji na wytwarzanie energii elektrycznej dla którejkolwiek z tych morskich farm wiatrowych lub ich części, z której jest wyprowadzana moc za pomocą tego zespołu urządzeń lub jego elementów.
 
 6. Jeżeli w okresie:
 
@@ -366,7 +366,7 @@ source: pdf
 
 7a. Właściwy terytorialnie dyrektor urzędu morskiego może nakazać, w drodze decyzji, podmiotowi, który układał lub utrzymywał kable lub rurociągi bez uzyskania pozwolenia, całkowite lub częściowe usunięcie na koszt tego podmiotu kabli, rurociągów i elementów infrastruktury oraz spowodowanych szkód w środowisku, jeżeli ich usunięcie nie spowoduje wystąpienia zagrożenia, o którym mowa w art. 23 ust. 3, określając warunki i termin wykonania tych czynności. Przepis art. 23 ust. 6f stosuje się odpowiednio.
 
-8. Jeżeli kable lub rurociągi zostały ułożone i były utrzymywane zgodnie z wymaganiami określonymi w pozwoleniu, o którym mowa w ust. 1, organ, który wydał pozwolenie, może przedłużyć jego ważność na okres do 20 lat. Przedłużenie ważności pozwolenia następuje w drodze decyzji, na wniosek podmiotu, któremu udzielono pozwolenia, złożony nie później niż 120 dni przed upływem terminów określonych w ust. 5. Przepisy art. 23 ust. 2a, 3–5 i 5b, art. 27a i art. 27b ust. 1 stosuje się odpowiednio.
+8. Jeżeli kable lub rurociągi zostały ułożone i były utrzymywane zgodnie z wymaganiami określonymi w pozwoleniu, o którym mowa w ust. 1, organ, który wydał pozwolenie, może przedłużyć jego ważność na okres do 20 lat. Przedłużenie ważności pozwolenia następuje w drodze decyzji, na wniosek podmiotu, któremu udzielono pozwolenia, złożony niepóźniej niż 120 dni przed upływem terminów określonych w ust. 5. Przepisy art. 23 ust. 2a, 3–5 i 5b, art. 27a i art. 27b ust. 1 stosuje się odpowiednio.
 
 **Art. 27.**
 
@@ -396,13 +396,13 @@ source: pdf
 - **5)** opis środków zmniejszających szkodliwe oddziaływanie planowanego przedsięwzięcia na środowisko morskie;
 - **6)** opis przyjętych założeń i zastosowanych metod prognozy oraz wykorzystanych danych o środowisku morskim, ze wskazaniem trudności powstałych przy gromadzeniu niezbędnych informacji;
 - **7)** projekt programu monitoringu, w tym monitoringu środowiska i zarządzania procesem inwestycyjnym i eksploatacyjnym;
-- **8)** opis elementów środowiska objętych ochroną na podstawie ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz. U. z 2023 r. poz. 1336, 1688 i
-- **1890)** , znajdujących się w zasięgu przewidywanego oddziaływania planowanego przedsięwzięcia;
+- **8)** opis elementów środowiska objętych ochroną na podstawie ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz. U. z 2026 r. poz. 13, 426, 737 i
+- **912)** , znajdujących się w zasięgu przewidywanego oddziaływania planowanego przedsięwzięcia;
 - **9)** w przypadku wniosku dotyczącego zespołu urządzeń służących do wyprowadzenia mocy w rozumieniu ustawy z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych lub jego elementów – wnioskodawca dołącza także oryginały lub poświadczone kopie warunków przyłączenia albo umowy lub umów o przyłączenie do sieci przesyłowej lub dystrybucyjnej dla morskiej farmy wiatrowej, z której wyprowadzana będzie moc za pomocą zespołu urządzeń służących do wyprowadzenia mocy lub jego elementów, objętych wnioskiem.
 
 2a. Oświadczenie, o którym mowa w ust. 2 pkt 1, składa się pod rygorem odpowiedzialności karnej za składanie fałszywych zeznań. Składający oświadczenie jest obowiązany do zawarcia w nim klauzuli następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych zeznań.
 
-2b. Jeżeli wniosek wraz z załącznikami, o których mowa w ust. 2, zawiera tajemnicę przedsiębiorstwa, o której mowa w art. 11 ust. 2 ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji (Dz. U. z 2022 r. poz. 1233), wnioskodawca składa dodatkowy egzemplarz wniosku wraz z tymi załącznikami, który nie zawiera tajemnicy przedsiębiorstwa. Charakterystyczne parametry techniczne przedsięwzięcia, o których mowa w art. 23 ust. 5 i 5a, oraz proponowana lokalizacja przedsięwzięcia, o której mowa w ust. 1 pkt 1, nie stanowią tajemnicy przedsiębiorstwa.
+2b. Jeżeli wniosek wraz z załącznikami, o których mowa w ust. 2, zawiera tajemnicę przedsiębiorstwa, o której mowa w art. 11 ust. 2 ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji (Dz. U. z 2026 r. poz. 85), wnioskodawca składa dodatkowy egzemplarz wniosku wraz z tymi załącznikami, który nie zawiera tajemnicy przedsiębiorstwa. Charakterystyczne parametry techniczne przedsięwzięcia, o których mowa w art. 23 ust. 5 i 5a, oraz proponowana lokalizacja przedsięwzięcia, o której mowa w ust. 1 pkt 1, nie stanowią tajemnicy przedsiębiorstwa.
 
 2c. Dokumentów, o których mowa w ust. 2 pkt 2 i 4–7, nie dołącza się do wniosku, o którym mowa w ust. 1, jeżeli wniosek dotyczy przedsięwzięcia niewymagającego pozwolenia na budowę.
 
@@ -410,7 +410,7 @@ source: pdf
 
 3. Przepisy ust. 1–2d stosuje się odpowiednio do wniosków o wydanie pozwolenia, o którym mowa w art. 26 ust. 1, a także wniosku o wydanie uzgodnienia, o którym mowa w art. 27 ust. 1, oraz kolejnego wniosku, o którym mowa w art. 27c ust. 1.
 
-4. W postępowaniu, o którym mowa w art. 23 ust. 1, art. 26 ust. 1 lub art. 27 ust. 1, dotyczącym przedsięwzięć wymagających pozwolenia na budowę, a także w postępowaniu rozstrzygającym, o którym mowa w art. 27d ust. 1, wnioski i pisma składa się i doręcza za pomocą środków komunikacji elektronicznej w rozumieniu art. 2 pkt 5 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2020 r. poz. 344) przez elektroniczną skrzynkę podawczą organu administracji publicznej utworzoną na podstawie ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2024 r. poz. 307) albo na adres do doręczeń elektronicznych w rozumieniu art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2023 r. poz. 285, 1860 i 2699).
+4. W postępowaniu, o którym mowa w art. 23 ust. 1, art. 26 ust. 1 lub art. 27 ust. 1, dotyczącym przedsięwzięć wymagających pozwolenia na budowę, a także w postępowaniu rozstrzygającym, o którym mowa w art. 27d ust. 1, wnioski i pisma składa się i doręcza za pomocą środków komunikacji elektronicznej w rozumieniu art. 2 pkt 5 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2024 r. poz. 1513) przez elektroniczną skrzynkę podawczą organu administracji publicznej utworzoną na podstawie ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025 r. poz. 1703 oraz z 2026 r. poz. 160) albo na adres do doręczeń elektronicznych w rozumieniu art. 2 pkt 1 ustawy z dnia 18 listopada 2020 r. o doręczeniach elektronicznych (Dz. U. z 2026 r. poz. 3 i 507).
 
 5. Wniosek złożony w inny sposób niż określony w ust. 4 pozostawia się bez rozpoznania.
 
@@ -441,16 +441,16 @@ source: pdf
 
 4. Prawa wynikające z pozwoleń, o których mowa w art. 23 ust. 1 i art. 26 ust. 1, lub uzgodnienia, o którym mowa w art. 27 ust. 1, mogą być przenoszone na inne podmioty za zgodą podmiotu, któremu udzielono pozwolenia albo uzgodnienia, jeżeli podmiot, na rzecz którego ma zostać przeniesione pozwolenie lub uzgodnienie, przyjmuje wszystkie warunki zawarte w tym pozwoleniu lub uzgodnieniu oraz jeżeli nie wystąpią zagrożenia, o których mowa w art. 23 ust. 3.
 
-5. Prawa wynikające z pozwoleń wydanych w trybie, o którym mowa w art. 27k ust. 1 pkt 1, mogą być przenoszone na inne podmioty, jeżeli podmiot, na rzecz którego ma zostać przeniesione pozwolenie, spełnia kryteria, o których mowa w art. 27g, w stopniu nie mniejszym niż podmiot, który został wyłoniony w postępowaniu rozstrzygającym i uzyskał pozwolenie.
+5. Prawa wynikające z pozwoleń wydanych w trybie, o którym mowa w art. 27k ust. 1 pkt 1, mogą być przenoszone na inne podmioty, jeżeli podmiot, na rzecz którego ma zostać przeniesione pozwolenie, spełnia kryteria, o których mowa w art. 27g, w stopniu niemniejszym niż podmiot, który został wyłoniony w postępowaniu rozstrzygającym i uzyskał pozwolenie.
 
 6. Organ, który wydał pozwolenia, o których mowa w art. 23 ust. 1 albo art. 26 ust. 1, albo wydał uzgodnienie, o którym mowa w art. 27 ust. 1, po zasięgnięciu opinii, o których mowa w art. 23 ust. 2, art. 26 ust. 2 i 3 lub art. 27 ust. 1, wydaje decyzję przenoszącą to pozwolenie albo uzgodnienie, kierując się zasadami niedyskryminacji i równego traktowania wszystkich podmiotów. Termin na wydanie opinii, o których mowa w zdaniu pierwszym, wynosi 21 dni; niewydanie opinii w tym terminie traktuje się jako brak zastrzeżeń.
 
 7. Prawa wynikające z pozwoleń, o których mowa w art. 23 ust. 1 i art. 26 ust. 1, lub uzgodnienia, o którym mowa w art. 27 ust. 1, nie przechodzą na podstawie przepisów:
 
-- **1)** tytułu IV ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96), w przypadku łączenia się, podziału lub przekształcenia spółek prawa handlowego;
-- **2)** ustawy z dnia 15 maja 2015 r. – Prawo restrukturyzacyjne (Dz. U. z 2022 r. poz. 2309 oraz z 2023 r. poz. 1723 i 1860);
-- **3)** ustawy z dnia 28 lutego 2003 r. – Prawo upadłościowe (Dz. U. z 2024 r. poz. 794);
-- **4)** ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2023 r. poz. 1610, 1615, 1890 i 1933 oraz z 2024 r. poz. 653), w przypadku czynności prawnej mającej za przedmiot przedsiębiorstwo w rozumieniu art. 55 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny.
+- **1)** tytułu IV ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96 oraz z 2026 r. poz. 176, 187 i 644), w przypadku łączenia się, podziału lub przekształcenia spółek prawa handlowego;
+- **2)** ustawy z dnia 15 maja 2015 r. – Prawo restrukturyzacyjne (Dz. U. z 2026 r. poz. 533);
+- **3)** ustawy z dnia 28 lutego 2003 r. – Prawo upadłościowe (Dz. U. z 2026 r. poz. 913);
+- **4)** ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795), w przypadku czynności prawnej mającej za przedmiot przedsiębiorstwo w rozumieniu art. 55 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny.
 
 **Art. 27c.**
 
@@ -481,7 +481,7 @@ source: pdf
 
 2c. W piśmie, o którym mowa w ust. 2b, wnioskodawca podaje nazwy informacji i dokumentów, które zostały złożone za pomocą usługi przetwarzania w chmurze.
 
-2d. Informacje i dokumenty składane w sposób, o którym mowa w ust. 2a, wnioskodawca pakuje w jednym pliku i podpisuje podpisem zaufanym, podpisem osobistym albo kwalifikowanym podpisem elektronicznym z chwilą nie późniejszą niż chwila wysłania pisma, o którym mowa w ust. 2b.
+2d. Informacje i dokumenty składane w sposób, o którym mowa w ust. 2a, wnioskodawca pakuje w jednym pliku i podpisuje podpisem zaufanym, podpisem osobistym albo kwalifikowanym podpisem elektronicznym z chwilą niepóźniejszą niż chwila wysłania pisma, o którym mowa w ust. 2b.
 
 2e. Wnioskodawca zapewnia, aby informacje i dokumenty złożone w sposób, o którym mowa w ust. 2a, były dostępne do pobrania przez ministra właściwego do spraw gospodarki morskiej przez co najmniej 30 dni od dnia przesłania pisma, o którym mowa w ust. 2b.
 
@@ -493,7 +493,7 @@ source: pdf
 
 2. W przypadku gdy opinia, o której mowa w art. 23 ust. 2, do wniosku jest negatywna, minister właściwy do spraw gospodarki morskiej może wydać decyzję o odmowie wydania pozwolenia przed zakończeniem postępowania rozstrzygającego.
 
-**Art. 27f.** Postępowanie rozstrzygające jest postępowaniem odrębnym od postępowania w sprawie o wydanie pozwolenia, o którym mowa w art. 23 ust. 1. Do postępowania rozstrzygającego nie stosuje się przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572).
+**Art. 27f.** Postępowanie rozstrzygające jest postępowaniem odrębnym od postępowania w sprawie o wydanie pozwolenia, o którym mowa w art. 23 ust. 1. Do postępowania rozstrzygającego nie stosuje się przepisów ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691).
 
 **Art. 27g.**
 
@@ -538,7 +538,7 @@ source: pdf
 
 1. Minister właściwy do spraw gospodarki morskiej, po przeprowadzeniu postępowania rozstrzygającego:
 
-- **1)** wydaje pozwolenie, o którym mowa w art. 23 ust. 1, podmiotowi wyłonionemu, nie wcześniej niż 14 dni od dnia ogłoszenia wyników tego postępowania albo
+- **1)** wydaje pozwolenie, o którym mowa w art. 23 ust. 1, podmiotowi wyłonionemu, niewcześniej niż 14 dni od dnia ogłoszenia wyników tego postępowania albo
 - **2)** uznaje to postępowanie za nierozstrzygnięte w przypadku, gdy żaden z wnioskodawców nie osiągnął minimum kwalifikacyjnego albo
 - **3)** unieważnia postępowanie rozstrzygające, jeśli zachodzą przesłanki określone w art. 27m ust. 1.
 
@@ -584,7 +584,7 @@ source: pdf
 
 **Art. 27t.** Podmiot, któremu udzielono pozwolenia, o którym mowa w art. 23 ust. 1 lub art. 26 ust. 1, lub uzgodnienia, o którym mowa w art. 27 ust. 1, przed rozpoczęciem użytkowania przedsięwzięcia lub jego części, w przypadku przedsięwzięcia realizowanego etapowo, przekazuje dyrektorowi urzędu morskiego właściwemu dla miejsca położenia przedsięwzięcia:
 
-- **1)** dokumentację geodezyjną, zawierającą wyniki geodezyjnej inwentaryzacji powykonawczej, w tym mapę, o której mowa w art. 2 pkt 7b ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2023 r. poz. 1752, 1615, 1688 i 1762), oraz informację o zgodności usytuowania obiektu budowlanego z projektem zagospodarowania działki lub terenu lub odstępstwach od tego projektu sporządzone przez osobę posiadającą odpowiednie uprawnienia zawodowe w dziedzinie geodezji i kartografii;
+- **1)** dokumentację geodezyjną, zawierającą wyniki geodezyjnej inwentaryzacji powykonawczej, w tym mapę, o której mowa w art. 2 pkt 7b ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151 i 1824 oraz z 2025 r. poz. 1019, 1542 i 1792), oraz informację o zgodności usytuowania obiektu budowlanego z projektem zagospodarowania działki lub terenu lub odstępstwach od tego projektu sporządzone przez osobę posiadającą odpowiednie uprawnienia zawodowe w dziedzinie geodezji i kartografii;
 - **2)** w przypadku braku obowiązku sporządzania dokumentacji geodezyjnej dla przedsięwzięcia – geodezyjną dokumentację powykonawczą zawierającą dane dotyczące osnowy geodezyjnej, szkice określające położenie obiektów podlegających inwentaryzacji oraz wyniki pomiarów umożliwiające lokalizację każdego elementu przedsięwzięcia za pomocą współrzędnych geocentrycznych geodezyjnych.
 
 #### Rozdział 5 Badania na polskich obszarach morskich
@@ -597,9 +597,9 @@ source: pdf
 
 1b. Przez obce osoby fizyczne rozumie się osoby fizyczne nieposiadające obywatelstwa polskiego.
 
-1c. Wniosek o wydanie pozwolenia na prowadzenie badań, o których mowa w ust. 1, składa się nie później niż na 3 miesiące przed przewidywaną datą rozpoczęcia badań, o których mowa w ust. 1, pod rygorem pozostawienia wniosku bez rozpoznania.
+1c. Wniosek o wydanie pozwolenia na prowadzenie badań, o których mowa w ust. 1, składa się niepóźniej niż na 3 miesiące przed przewidywaną datą rozpoczęcia badań, o których mowa w ust. 1, pod rygorem pozostawienia wniosku bez rozpoznania.
 
-1d. Wniosek o wydanie pozwolenia na prowadzenie badań, o których mowa w ust. 1, dotyczących posadowienia morskiej farmy wiatrowej lub związanego z nią zespołu urządzeń służących do wyprowadzenia mocy w rozumieniu ustawy z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych składa się nie później niż na miesiąc przed przewidywaną datą rozpoczęcia badań, pod rygorem pozostawienia wniosku bez rozpoznania.
+1d. Wniosek o wydanie pozwolenia na prowadzenie badań, o których mowa w ust. 1, dotyczących posadowienia morskiej farmy wiatrowej lub związanego z nią zespołu urządzeń służących do wyprowadzenia mocy w rozumieniu ustawy z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych składa się niepóźniej niż na miesiąc przed przewidywaną datą rozpoczęcia badań, pod rygorem pozostawienia wniosku bez rozpoznania.
 
 1e. We wniosku o wydanie pozwolenia na prowadzenie badań, o których mowa w ust. 1, wskazuje się:
 
@@ -622,9 +622,9 @@ source: pdf
 - **2)** wymagają drążenia dna, użycia środków wybuchowych lub wprowadzenia do środowiska morskiego substancji szkodliwych;
 - **3)** wymagają budowy lub użytkowania sztucznych wysp, konstrukcji i urządzeń.
 
-3. Organy, o których mowa w ust. 1, uzgadniają pozwolenie w terminie nie dłuższym niż 30 dni od dnia otrzymania projektu tego pozwolenia; niezajęcie stanowiska w tym terminie traktuje się jako uzgodnienie pozwolenia.
+3. Organy, o których mowa w ust. 1, uzgadniają pozwolenie w terminie niedłuższym niż 30 dni od dnia otrzymania projektu tego pozwolenia; niezajęcie stanowiska w tym terminie traktuje się jako uzgodnienie pozwolenia.
 
-3a. W przypadku wniosku o wydanie pozwolenia na prowadzenie badań, o których mowa w ust. 1, dotyczących posadowienia morskiej farmy wiatrowej lub związanego z nią zespołu urządzeń służących do wyprowadzenia mocy w rozumieniu ustawy z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych, organy, o których mowa w ust. 1, uzgadniają pozwolenie w terminie nie dłuższym niż 14 dni od dnia otrzymania projektu tego pozwolenia; niezajęcie stanowiska w tym terminie traktuje się jako uzgodnienie pozwolenia.
+3a. W przypadku wniosku o wydanie pozwolenia na prowadzenie badań, o których mowa w ust. 1, dotyczących posadowienia morskiej farmy wiatrowej lub związanego z nią zespołu urządzeń służących do wyprowadzenia mocy w rozumieniu ustawy z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych, organy, o których mowa w ust. 1, uzgadniają pozwolenie w terminie niedłuższym niż 14 dni od dnia otrzymania projektu tego pozwolenia; niezajęcie stanowiska w tym terminie traktuje się jako uzgodnienie pozwolenia.
 
 4. Minister właściwy do spraw gospodarki morskiej, wydając pozwolenie, o którym mowa w ust. 1, albo odmawiając jego wydania, może odstąpić od uzasadnienia faktycznego, jeżeli wymaga tego obronność, bezpieczeństwo państwa, bezpieczeństwo publiczne lub porządek publiczny.
 
@@ -672,7 +672,7 @@ source: pdf
 
 2. Do połowów prowadzonych w ramach badań stosuje się przepisy o rybołówstwie morskim.
 
-3. Do badań archeologicznych stosuje się przepisy ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami (Dz. U. z 2022 r. poz. 840 oraz z 2023 r. poz. 951, 1688 i 1904).
+3. Do badań archeologicznych stosuje się przepisy ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami (Dz. U. z 2024 r. poz. 1292 i 1907, z 2025 r. poz. 1168 i 1673 oraz z 2026 r. poz. 483 i 875).
 
 4. Do badań związanych z bronią chemiczną, toksycznymi związkami chemicznymi i ich prekursorami stosuje się przepisy ustawy z dnia 22 czerwca 2001 r. o wykonywaniu Konwencji o zakazie prowadzenia badań, produkcji, składowania i użycia broni chemicznej oraz o zniszczeniu jej zapasów (Dz. U. z 2018 r. poz. 359).
 
@@ -686,7 +686,7 @@ source: pdf
 
 1. Jeżeli badania, o których mowa w art. 28 ust. 1, dotyczą żywych zasobów morza, pozwolenie wydaje minister właściwy do spraw rybołówstwa po uzgodnieniu z ministrami właściwymi do spraw: klimatu, środowiska, gospodarki, gospodarki morskiej, kultury i ochrony dziedzictwa narodowego, wewnętrznych, szkolnictwa wyższego i nauki, z Ministrem Obrony Narodowej, Szefem Agencji Bezpieczeństwa Wewnętrznego oraz Szefem Agencji Wywiadu.
 
-1a. Organy, o których mowa w ust. 1, uzgadniają pozwolenie w terminie nie dłuższym niż 30 dni od dnia otrzymania projektu tego pozwolenia; niezajęcie stanowiska w tym terminie traktuje się jako uzgodnienie pozwolenia.
+1a. Organy, o których mowa w ust. 1, uzgadniają pozwolenie w terminie niedłuższym niż 30 dni od dnia otrzymania projektu tego pozwolenia; niezajęcie stanowiska w tym terminie traktuje się jako uzgodnienie pozwolenia.
 
 1b. Minister właściwy do spraw rybołówstwa, wydając pozwolenie, o którym mowa w ust. 1, może odstąpić od uzasadnienia faktycznego, jeżeli wymaga tego obronność, bezpieczeństwo państwa, bezpieczeństwo publiczne lub porządek publiczny.
 
@@ -696,7 +696,7 @@ source: pdf
 
 **Art. 32b.** Zatopione materiały niebezpieczne oznaczają następujące kategorie substancji i obiektów zalegających na polskich obszarach morskich:
 
-- **1)** amunicję, o której mowa w art. 3 ust. 1 pkt 1 ustawy z dnia 13 czerwca 2019 r. o wykonywaniu działalności gospodarczej w zakresie wytwarzania i obrotu materiałami wybuchowymi, bronią, amunicją oraz wyrobami i technologią o przeznaczeniu wojskowym lub policyjnym (Dz. U. z 2023 r. poz. 1743), broń, o której mowa w art. 3 ust. 1 pkt 2 tej ustawy, lub materiały wybuchowe, o których mowa w art. 3 ust. 1 pkt 9 tej ustawy;
+- **1)** amunicję, o której mowa w art. 3 ust. 1 pkt 1 ustawy z dnia 13 czerwca 2019 r. o wykonywaniu działalności gospodarczej w zakresie wytwarzania i obrotu materiałami wybuchowymi, bronią, amunicją oraz wyrobami i technologią o przeznaczeniu wojskowym lub policyjnym (Dz. U. z 2023 r. poz. 1743 oraz z 2026 r. poz. 471 i 646), broń, o której mowa w art. 3 ust. 1 pkt 2 tej ustawy, lub materiały wybuchowe, o których mowa w art. 3 ust. 1 pkt 9 tej ustawy;
 - **2)** broń chemiczną w rozumieniu ustawy z dnia 22 czerwca 2001 r. o wykonywaniu Konwencji o zakazie prowadzenia badań, produkcji, składowania i użycia broni chemicznej oraz o zniszczeniu jej zapasów (Dz. U. z 2018 r. poz. 359);
 - **3)** wraki, o których mowa w art. 35a ust. 1a, na których lub w bezpośredniej bliskości których znajdują się pozostałości paliwa, różnego rodzaju substancje ropopochodne lub obiekty i substancje wymienione w pkt 1 i 2.
 
@@ -774,7 +774,7 @@ source: pdf
 
 - **1)** istnieje zagrożenie bezpieczeństwa żeglugi morskiej lub zanieczyszczenia środowiska morskiego, a także obronności i bezpieczeństwa państwa;
 - **2)** na wraku lub w jego bezpośredniej bliskości znajdują się zatopione materiały niebezpieczne;
-- **3)** wrak podlega szczególnej ochronie na podstawie przepisów ustawy z dnia 28 marca 1933 r. o grobach i cmentarzach wojennych (Dz. U. z 2018 r. poz. 2337) lub ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami (Dz. U. z 2024 r. poz. 1292 i 1907).
+- **3)** wrak podlega szczególnej ochronie na podstawie przepisów ustawy z dnia 28 marca 1933 r. o grobach i cmentarzach wojennych (Dz. U. z 2018 r. poz. 2337) lub ustawy z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami (Dz. U. z 2024 r. poz. 1292 i 1907, z 2025 r. poz. 1168 i 1673 oraz z 2026 r. poz. 483 i 875).
 
 7. Właściwy terytorialnie dyrektor urzędu morskiego określa, w drodze zarządzenia, listę wraków udostępnionych do nurkowania, na które nie jest wymagane uzyskanie pozwolenia na nurkowanie na wraku, biorąc pod uwagę lokalizację i stan zachowania wraku oraz kierując się potrzebą zapewnienia bezpieczeństwa ludzi, żeglugi oraz ochroną podwodnego dziedzictwa kulturowego i środowiska morskiego.
 
@@ -918,12 +918,12 @@ source: pdf
 
 - **1)** podaje do publicznej wiadomości, poprzez ogłoszenie w prasie ogólnopolskiej, wywieszenie na tablicy ogłoszeń i zamieszczenie w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego tego dyrektora, informacje o:
     - **a)** przystąpieniu do sporządzania projektu planu,
-    - **b)** możliwości składania uwag i wniosków dotyczących projektu planu określając formę, miejsce i termin składania tych uwag i wniosków, nie krótszy niż 60 dni od dnia podania informacji do publicznej wiadomości;
+    - **b)** możliwości składania uwag i wniosków dotyczących projektu planu określając formę, miejsce i termin składania tych uwag i wniosków, niekrótszy niż 60 dni od dnia podania informacji do publicznej wiadomości;
 
 - **2)** zawiadamia na piśmie o przystąpieniu do sporządzania projektu planu instytucje i organy właściwe do uzgadniania i opiniowania projektu planu;
 - **3)** rozpatruje uwagi i wnioski, o których mowa w pkt 1 lit. b, rozstrzyga o sposobie ich uwzględnienia w projekcie planu i sporządza wykaz uwag i wniosków złożonych do projektu planu, w którym umieszcza uwagi i wnioski, wraz ze złożonym opisem przedsięwzięcia, o którym mowa w art. 37f ust. 3, a także ogólne uzasadnienie dotyczące sposobu uwzględnienia wniosków do projektu planu;
 - **4)** wykłada wykaz, o którym mowa w pkt 3, do publicznego wglądu i udostępnia w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego tego dyrektora, do dnia zakończenia wyłożenia projektu planu, o którym mowa w pkt 10, oraz podaje informacje o tym do publicznej wiadomości, wskazując miejsce jego wyłożenia;
-- **5)** występuje do właściwych organów o uzgodnienie zakresu i stopnia szczegółowości informacji wymaganych w prognozie oddziaływania na środowisko, o którym mowa w art. 53 ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2023 r. poz. 1094, z późn. zm. );
+- **5)** występuje do właściwych organów o uzgodnienie zakresu i stopnia szczegółowości informacji wymaganych w prognozie oddziaływania na środowisko, o którym mowa w art. 53 ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2026 r. poz. 670, 875, 1097 i 1157);
 - **6)** sporządza projekt planu, uwzględniający w szczególności alternatywne rozmieszczenie wybranych przedsięwzięć wraz z uzasadnieniem ich rozmieszczenia, i prognozę oddziaływania na środowisko dla tego projektu;
 - **7)** występuje o opinie o projekcie planu do: o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko, załączając prognozę oddziaływania na środowisko,
     - **a)** wojewódzkiego konserwatora zabytków – właściwego w zakresie obszarów objętych ochroną konserwatorską oraz obszarów proponowanych do objęcia taką ochroną,
@@ -941,8 +941,8 @@ source: pdf
     - **e)** dyrektorem parku narodowego w zakresie ustaleń projektu planów, mogących mieć wpływ na ochronę przyrody parku narodowego zgodnie z ustawą z dnia 16 kwietnia 2004 r. o ochronie przyrody,
     - **f)** podmiotami zarządzającymi portami morskimi o podstawowym znaczeniu dla gospodarki narodowej – w zakresie ustaleń projektu planu mogących mieć wpływ na rozwój portów;
 
-- **9)** podaje do publicznej wiadomości, w sposób określony w pkt 1, w terminie nie krótszym niż 14 dni przed dniem wyłożenia projektu planu wraz z prognozą oddziaływania na środowisko do publicznego wglądu, informacje o terminie i miejscu wyłożenia tych dokumentów oraz o możliwości składania w tym terminie uwag i wniosków do projektu planu i prognozy oddziaływania na środowisko dla tego projektu oraz gromadzi te uwagi i wnioski;
-- **10)** wykłada projekt planu wraz z prognozą oddziaływania na środowisko na okres nie krótszy niż 6 tygodni, a także udostępnia go wraz z prognozą w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego tego dyrektora oraz organizuje w trzecim tygodniu wyłożenia tego projektu dyskusję publiczną nad przyjętymi w nim rozwiązaniami;
+- **9)** podaje do publicznej wiadomości, w sposób określony w pkt 1, w terminie niekrótszym niż 14 dni przed dniem wyłożenia projektu planu wraz z prognozą oddziaływania na środowisko do publicznego wglądu, informacje o terminie i miejscu wyłożenia tych dokumentów oraz o możliwości składania w tym terminie uwag i wniosków do projektu planu i prognozy oddziaływania na środowisko dla tego projektu oraz gromadzi te uwagi i wnioski;
+- **10)** wykłada projekt planu wraz z prognozą oddziaływania na środowisko na okres niekrótszy niż 6 tygodni, a także udostępnia go wraz z prognozą w Biuletynie Informacji Publicznej na stronie podmiotowej urzędu obsługującego tego dyrektora oraz organizuje w trzecim tygodniu wyłożenia tego projektu dyskusję publiczną nad przyjętymi w nim rozwiązaniami;
 - **11)** rozpatruje złożone uwagi i wnioski, o których mowa w pkt 9, oraz opinie, o których mowa w pkt 7, wprowadza zmiany do projektu planu wynikające z prognozy oddziaływania na środowisko oraz uwzględnionych opinii i dokonanych uzgodnień, o których mowa w pkt 7 i 8;
 - **12)** ponawia uzgodnienia, o których mowa w pkt 8, w niezbędnym zakresie oraz sporządza wykaz nieuwzględnionych uwag i wniosków wraz z uzasadnieniem ich nieuwzględnienia;
 - **13)** przedstawia projekt planu ministrowi właściwemu do spraw rozwoju regionalnego w celu stwierdzenia jego zgodności ze średniookresową strategią rozwoju kraju;
@@ -968,11 +968,11 @@ source: pdf
 
 2. Koszty związane ze współpracą, o której mowa w ust. 1, obciążają organy współpracujące.
 
-3. Organy, o których mowa w art. 37e ust. 1 pkt 7, 8, 13, dokonują uzgodnień albo przedstawiają opinie w terminie nie dłuższym niż 45 dni od dnia udostępnienia projektu planu.
+3. Organy, o których mowa w art. 37e ust. 1 pkt 7, 8, 13, dokonują uzgodnień albo przedstawiają opinie w terminie niedłuższym niż 45 dni od dnia udostępnienia projektu planu.
 
 4. Dyrektor urzędu morskiego może uznać za uzgodniony projekt planu w przypadku, w którym organy, o których mowa w art. 37e ust. 1 pkt 7, 8, 13, nie określą warunków, na jakich uzgodnienie może nastąpić.
 
-4a. W przypadku sprzecznych warunków, na jakich uzgodnienie projektu planu może nastąpić, wskazanych przez organy gmin, o których mowa w art. 37e ust. 1 pkt 8 lit. a, dyrektor urzędu morskiego powiadamia organy gmin o zakresie sprzeczności tych warunków. Organy gmin, w terminie nie dłuższym niż 21 dni od dnia doręczenia powiadomienia o zakresie sprzeczności warunków, wspólnie przekazują dyrektorowi urzędu morskiego, uzyskane w drodze porozumienia, spójne warunki, na jakich uzgodnienie projektu planu może nastąpić. Nieprzekazanie przez organy gmin spójnych warunków w terminie może być uznane przez dyrektora urzędu morskiego jako nieprzedstawienie warunków, na jakich uzgodnienie projektu planu może nastąpić, w zakresie, w którym są one ze sobą sprzeczne.
+4a. W przypadku sprzecznych warunków, na jakich uzgodnienie projektu planu może nastąpić, wskazanych przez organy gmin, o których mowa w art. 37e ust. 1 pkt 8 lit. a, dyrektor urzędu morskiego powiadamia organy gmin o zakresie sprzeczności tych warunków. Organy gmin, w terminie niedłuższym niż 21 dni od dnia doręczenia powiadomienia o zakresie sprzeczności warunków, wspólnie przekazują dyrektorowi urzędu morskiego, uzyskane w drodze porozumienia, spójne warunki, na jakich uzgodnienie projektu planu może nastąpić. Nieprzekazanie przez organy gmin spójnych warunków w terminie może być uznane przez dyrektora urzędu morskiego jako nieprzedstawienie warunków, na jakich uzgodnienie projektu planu może nastąpić, w zakresie, w którym są one ze sobą sprzeczne.
 
 5. Nieprzedstawienie stanowiska lub warunków, o których mowa w ust. 4 i 4a, w terminie, o którym mowa w ust. 3 i 4a, uważa się za równoznaczne odpowiednio z uzgodnieniem lub zaopiniowaniem projektu planu.
 
@@ -992,7 +992,7 @@ source: pdf
 
 4. Na podstawie raportu, o którym mowa w ust. 3, minister właściwy do spraw gospodarki morskiej podejmuje decyzję o przystąpieniu do zmiany planu oraz zakresie niezbędnych zmian.
 
-5. Jeżeli w wyniku zmiany przepisów prawa zachodzi konieczność dokonania zmiany planu, czynności, o których mowa w art. 37e, wykonuje się odpowiednio w zakresie niezbędnym do dokonania tych zmian. Przystąpienie do zmiany planu powinno nastąpić nie później niż w terminie 6 miesięcy od dnia wejścia w życie zmienionego przepisu prawa.
+5. Jeżeli w wyniku zmiany przepisów prawa zachodzi konieczność dokonania zmiany planu, czynności, o których mowa w art. 37e, wykonuje się odpowiednio w zakresie niezbędnym do dokonania tych zmian. Przystąpienie do zmiany planu powinno nastąpić niepóźniej niż w terminie 6 miesięcy od dnia wejścia w życie zmienionego przepisu prawa.
 
 6. Zmiana planu następuje w trybie, w jakim plan został przyjęty.
 
@@ -1068,7 +1068,7 @@ source: pdf
 - **6)** reprezentowanie Rzeczypospolitej Polskiej w Międzynarodowej Organizacji Hydrograficznej;
 - **7)** przekazywanie nieodpłatnie organom administracji morskiej danych batymetrycznych i oceanograficznych oraz map i publikacji nautycznych;
 - **8)** przekazywanie nieodpłatnie Głównemu Inspektorowi Ochrony Środowiska danych batymetrycznych i hydrologicznych niezbędnych do właściwego i bezpiecznego wykonywania monitoringu wód morskich;
-- **9)** przekazywanie nieodpłatnie Głównemu Geodecie Kraju danych batymetrycznych oraz danych dotyczących linii brzegowej w celu wykonywania zadań przewidzianych w ustawie z dnia 4 marca 2010 r. o infrastrukturze informacji przestrzennej (Dz. U. z 2021 r. poz. 214);
+- **9)** przekazywanie nieodpłatnie Głównemu Geodecie Kraju danych batymetrycznych oraz danych dotyczących linii brzegowej w celu wykonywania zadań przewidzianych w ustawie z dnia 4 marca 2010 r. o infrastrukturze informacji przestrzennej (Dz. U. z 2025 r. poz. 242);
 - **10)** prowadzenie zasobu danych hydrograficznych;
 - **11)** wydawanie dokumentów potwierdzających kwalifikacje hydrografa morskiego;
 - **12)** weryfikowanie oraz uznawanie instytucji, organizacji i ośrodków szkolenia prowadzących szkolenia hydrografów kategorii A lub B.
@@ -1099,7 +1099,7 @@ source: pdf
 
 2. Dane i informacje zawarte w rejestrze zatopionych materiałów niebezpiecznych są gromadzone i aktualizowane na podstawie danych przekazywanych Biuru Hydrograficznemu Marynarki Wojennej zgodnie z art. 41c ust. 1.
 
-3. Dane i informacje gromadzone w rejestrze zatopionych materiałów niebezpiecznych nie stanowią informacji niejawnych w rozumieniu ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych (Dz. U. z 2024 r. poz. 632 i 1222).
+3. Dane i informacje gromadzone w rejestrze zatopionych materiałów niebezpiecznych nie stanowią informacji niejawnych w rozumieniu ustawy z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych (Dz. U. z 2025 r. poz. 1209).
 
 4. W rejestrze zatopionych materiałów niebezpiecznych nie przetwarza się danych osobowych.
 
@@ -1192,15 +1192,15 @@ source: pdf
 - **14)** nakładania grzywien w postępowaniu mandatowym za wykroczenia w trybie przewidzianym w przepisach o postępowaniu w sprawach o wykroczenia;
 - **15)** wydawania oraz uzgadniania decyzji wynikających z przepisów ustawy z dnia 12 maja 2022 r. o portowych urządzeniach do odbioru odpadów ze statków (Dz. U. poz. 1250);
 - **16)** sporządzania planów zagospodarowania przestrzennego morskich wód wewnętrznych, morza terytorialnego i wyłącznej strefy ekonomicznej;
-- **17)** wykonywania kontroli w zakresie zgodności z wymaganiami, stwarzania przez wyrób zagrożenia oraz niezgodności formalnych w odniesieniu do wprowadzonych do obrotu lub oddanych do użytku wyrobów wyposażenia morskiego, rekreacyjnych jednostek pływających i skuterów wodnych – zgodnie z właściwością terytorialną, o której mowa w art. 17 ust. 1a ustawy z dnia 18 sierpnia 2011 r. o bezpieczeństwie morskim (Dz. U. z 2023 r. poz. 1666 i 2005);
+- **17)** wykonywania kontroli w zakresie zgodności z wymaganiami, stwarzania przez wyrób zagrożenia oraz niezgodności formalnych w odniesieniu do wprowadzonych do obrotu lub oddanych do użytku wyrobów wyposażenia morskiego, rekreacyjnych jednostek pływających i skuterów wodnych – zgodnie z właściwością terytorialną, o której mowa w art. 17 ust. 1a ustawy z dnia 18 sierpnia 2011 r. o bezpieczeństwie morskim (Dz. U. z 2026 r. poz. 529);
 - **18)** nadawania nazw statkom morskim;
 - **19)** organizacji pilotażu morskiego;
 - **20)** budowy i utrzymania obiektów infrastruktury zapewniającej dostęp do portów i przystani morskich, z wyłączeniem infrastruktury dostępu służącej wyłącznie na użytek morskich portów wojennych, o których mowa w art. 45 ust. 2a;
-- **21)** zarządzania portami niemającymi podstawowego znaczenia dla gospodarki narodowej i przystaniami morskimi w przypadku, o którym mowa w art. 25 ust. 2 ustawy z dnia 20 grudnia 1996 r. o portach i przystaniach morskich (Dz. U. z 2023 r. poz. 1796), w tym ochrona brzegów morskich w przystaniach plażowych w rozumieniu art. 2 pkt 2a tej ustawy, w przypadku których dyrektor urzędu morskiego wykonuje zadania i uprawnienia podmiotu zarządzającego;
+- **21)** zarządzania portami niemającymi podstawowego znaczenia dla gospodarki narodowej i przystaniami morskimi w przypadku, o którym mowa w art. 25 ust. 2 ustawy z dnia 20 grudnia 1996 r. o portach i przystaniach morskich (Dz. U. z 2023 r. poz. 1796 oraz z 2026 r. poz. 176), w tym ochrona brzegów morskich w przystaniach plażowych w rozumieniu art. 2 pkt 2a tej ustawy, w przypadku których dyrektor urzędu morskiego wykonuje zadania i uprawnienia podmiotu zarządzającego;
 - **22)** planowania rozwoju portów i przystani morskich, o których mowa w pkt 21;
 - **23)** monitorowania i informowania o ruchu statków;
 - **24)** ewidencji ładunków i pasażerów;
-- **25)** nadzoru nad wprowadzonym do obrotu lub oddanym do użytku wyposażeniem morskim oraz rekreacyjnymi jednostkami pływającymi i skuterami wodnymi, o którym mowa w przepisach ustawy z dnia 13 kwietnia 2016 r. o systemach oceny zgodności i nadzoru rynku (Dz. U. z 2022 r. poz. 1854);
+- **25)** nadzoru nad wprowadzonym do obrotu lub oddanym do użytku wyposażeniem morskim oraz rekreacyjnymi jednostkami pływającymi i skuterami wodnymi, o którym mowa w przepisach ustawy z dnia 13 kwietnia 2016 r. o systemach oceny zgodności i nadzoru rynku (Dz. U. z 2025 r. poz. 568);
 - **25a)** (uchylony)
 - **26)** zarządu nad morzem terytorialnym i morskimi wodami wewnętrznymi oraz nad gruntami pokrytymi tymi wodami, o którym mowa w przepisach ustawy z dnia 20 lipca 2017 r. – Prawo wodne;
 - **26a)** wykonywania zadań w dziedzinie ochrony środowiska morskiego i ochrony przed powodzią zgodnie z przepisami ustawy z dnia 20 lipca 2017 r. – Prawo wodne;
@@ -1212,10 +1212,10 @@ source: pdf
     - **a)** dokumentów dotyczących obszarów morskich w ramach postępowania w sprawie strategicznej oceny oddziaływania na środowisko,
     - **b)** realizacji przedsięwzięć dotyczących obszarów morskich w ramach postępowania w sprawie oceny oddziaływania przedsięwzięcia na środowisko oraz na obszar Natura 2000 – o których mowa w ustawie z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko;
 
-- **31a)** związane z zapobieganiem rozprzestrzenianiu się w środowisku inwazyjnych gatunków obcych stwarzających zagrożenie dla Unii lub inwazyjnych gatunków obcych stwarzających zagrożenie dla Polski, lub inwazyjnych gatunków obcych, które prawdopodobnie spełniają kryteria uznania ich za stwarzające zagrożenie dla Unii, w zakresie określonym w ustawie z dnia 11 sierpnia 2021 r. o gatunkach obcych (Dz. U. z 2023 r. poz. 1589);
+- **31a)** związane z zapobieganiem rozprzestrzenianiu się w środowisku inwazyjnych gatunków obcych stwarzających zagrożenie dla Unii lub inwazyjnych gatunków obcych stwarzających zagrożenie dla Polski, lub inwazyjnych gatunków obcych, które prawdopodobnie spełniają kryteria uznania ich za stwarzające zagrożenie dla Unii, w zakresie określonym w ustawie z dnia 11 sierpnia 2021 r. o gatunkach obcych (Dz. U. z 2023 r. poz. 1589 oraz z 2025 r. poz. 1795);
 - **32)** ochrony i opieki nad zabytkami znajdującymi się w polskich obszarach morskich w zakresie przewidzianym w ustawie z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami;
 - **33)** uzgadniania decyzji wydawanych na podstawie przepisów ustawy z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze, w przypadkach przewidzianych w tej ustawie;
-- **34)** kontroli podmiotów zarządzających portami morskimi w zakresie zapewnienia przez nie dostępności w porcie punktu bunkrowania skroplonego gazu ziemnego (LNG) określonej w przepisach ustawy z dnia 11 stycznia 2018 r. o elektromobilności i paliwach alternatywnych (Dz. U. z 2023 r. poz. 875, 1394, 1506 i 1681 oraz z 2024 r. poz. 834);
+- **34)** kontroli podmiotów zarządzających portami morskimi w zakresie zapewnienia przez nie dostępności w porcie punktu bunkrowania skroplonego gazu ziemnego (LNG) określonej w przepisach ustawy z dnia 11 stycznia 2018 r. o elektromobilności i paliwach alternatywnych (Dz. U. z 2024 r. poz. 1289, 1853 i 1881);
 - **35)** związane z wykonywaniem zadań odpowiedniego organu, o którym mowa w art. 11 ust. 5, art. 12 ust. 3, art. 13 ust. 6 oraz art. 17 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2017/352 z dnia 15 lutego 2017 r. ustanawiającego ramy w zakresie świadczenia usług portowych oraz wspólne zasady dotyczące przejrzystości finansowej portów (Dz. Urz. UE L 57 z 03.03.2017, str. 1), zwanego dalej „rozporządzeniem nr 2017/352”.
 
 3. Do organów administracji morskiej należy także wykonywanie zadań w dziedzinie współpracy międzynarodowej w zakresie spraw określonych w ust. 1 i 2.
@@ -1265,9 +1265,9 @@ source: pdf
 
 2. Do skargi, o której mowa w ust. 1, dołącza się informacje i dokumenty potwierdzające naruszenie przepisów rozporządzenia nr 2017/352.
 
-3. Dyrektor urzędu morskiego, o którym mowa w ust. 1, zwraca się odpowiednio do podmiotu zarządzającego w rozumieniu ustawy z dnia 20 grudnia 1996 r. o portach i przystaniach morskich, dostawcy usług portowych lub użytkownika portu w rozumieniu rozporządzenia nr 2017/352, których dotyczy skarga, o której mowa w ust. 1, o przedstawienie, w terminie uzależnionym od stopnia skomplikowania sprawy, jednak nie dłuższym niż 3 miesiące, stanowiska wraz z uzasadnieniem.
+3. Dyrektor urzędu morskiego, o którym mowa w ust. 1, zwraca się odpowiednio do podmiotu zarządzającego w rozumieniu ustawy z dnia 20 grudnia 1996 r. o portach i przystaniach morskich, dostawcy usług portowych lub użytkownika portu w rozumieniu rozporządzenia nr 2017/352, których dotyczy skarga, o której mowa w ust. 1, o przedstawienie, w terminie uzależnionym od stopnia skomplikowania sprawy, jednak niedłuższym niż 3 miesiące, stanowiska wraz z uzasadnieniem.
 
-4. Dyrektor urzędu morskiego, o którym mowa w ust. 1, rozpatruje skargę, o której mowa w ust. 1, bez zbędnej zwłoki, nie później jednak niż w terminie dwóch miesięcy od dnia otrzymania ostatniego ze stanowisk, o których mowa w ust. 3.
+4. Dyrektor urzędu morskiego, o którym mowa w ust. 1, rozpatruje skargę, o której mowa w ust. 1, bez zbędnej zwłoki, niepóźniej jednak niż w terminie dwóch miesięcy od dnia otrzymania ostatniego ze stanowisk, o których mowa w ust. 3.
 
 5. W zakresie nieuregulowanym w ustawie, do rozpatrywania skarg, o których mowa w ust. 1, stosuje się odpowiednio przepisy działu VIII ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego.
 
@@ -1316,13 +1316,15 @@ source: pdf
 
 1. W zakresie nieuregulowanym w przepisach, jeżeli jest to niezbędne do ochrony życia, zdrowia lub mienia, obronności i bezpieczeństwa państwa, ochrony środowiska morskiego na morzu, w porcie morskim, przystani oraz w pasie technicznym, a także ochrony żeglugi i portów morskich – dyrektor urzędu morskiego może ustanawiać w zakresie określonym w art. 42 ust. 2 przepisy porządkowe zawierające zakazy lub nakazy określonego zachowania oraz tworzyć i ogłaszać strefy czasowo zamknięte dla żeglugi i rybołówstwa, uprawiania sportów wodnych i nurkowych, znajdujące się w strefie odpowiedzialności terytorialnej danego urzędu i będące w granicach morskich wód wewnętrznych i morza terytorialnego.
 
-1a. W przypadku gdy przepisy porządkowe, o których mowa w ust. 1, mają wpływ na wykonywanie rybołówstwa morskiego w rozumieniu art. 2 ust. 1 pkt 21 ustawy z dnia 19 grudnia 2014 r. o rybołówstwie morskim (Dz. U. z 2024 r. poz. 243), dyrektor urzędu morskiego wydaje te przepisy po zasięgnięciu opinii Głównego Inspektora Rybołówstwa Morskiego, z wyjątkiem okoliczności określonej w ust. 6. Brak wydania opinii w terminie 14 dni od dnia otrzymania projektu przepisów porządkowych uważa się za opinię pozytywną.
+1a. W przypadku gdy przepisy porządkowe, o których mowa w ust. 1, mają wpływ na wykonywanie rybołówstwa morskiego w rozumieniu art. 2 ust. 1 pkt 21 ustawy z dnia 19 grudnia 2014 r. o rybołówstwie morskim (Dz. U. z 2025 r. poz. 590), dyrektor urzędu morskiego wydaje te przepisy po zasięgnięciu opinii Głównego Inspektora Rybołówstwa Morskiego, z wyjątkiem okoliczności określonej w ust. 6. Brak wydania opinii w terminie 14 dni od dnia otrzymania projektu przepisów porządkowych uważa się za opinię pozytywną.
 
 2. Przepisy porządkowe, o których mowa w ust. 1, ustanawia się w formie zarządzenia porządkowego.
 
 3. (uchylony)
 
-4. Zarządzenie porządkowe wchodzi w życie z dniem w nim określonym, nie wcześniej jednak niż z dniem jego ogłoszenia, w sposób określony w ust. 5 lub 6.
+4. Zarządzenie porządkowe wchodzi w życie z dniem w nim określonym, niewcześniej jednak niż z dniem jego ogłoszenia, w sposób określony w ust. 5 lub
+
+6.
 
 5. Zarządzenie porządkowe podlega ogłoszeniu w wojewódzkim dzienniku urzędowym właściwym ze względu na terytorialny zakres obowiązywania tego zarządzenia.
 
@@ -1517,8 +1519,8 @@ source: pdf
 - **16)** wykracza przeciwko obowiązkowi przedstawiania statku do pomiaru,
 - **17)** wykracza przeciwko obowiązkowi zgłoszenia statku lub okoliczności podlegającej wpisowi do rejestru okrętowego albo do rejestracji w urzędzie morskim, 17a) utrudnia lub uniemożliwia przeprowadzenie inspekcji, o której mowa w art. 50 ust. 1,
 - **18)** wykracza przeciwko obowiązkowi umieszczania na statku oznaczenia nazwy, portu macierzystego i numeru identyfikacyjnego statku,
-- **19)** nurkuje na wraku bez wymaganego pozwolenia na nurkowanie na wraku lub nie stosuje się do warunków określonych w tym pozwoleniu, 19a) uprawia żeglugę z naruszeniem obowiązku posiadania dokumentu ubezpieczenia odpowiedzialności za roszczenia morskie, o którym mowa w art. 102c Kodeksu morskiego, 19b) nie stosuje się do zakazu określonego w art. 35a ust. 10, 20) podejmuje się przewozu pasażerów z naruszeniem obowiązku posiadania dokumentu ubezpieczenia odpowiedzialności cywilnej, o którym mowa w art. 182 § 3 lub art. 182a § 2 Kodeksu morskiego,
-- **20a)** przekazuje lub upublicznia udostępnione dane lub informacje z rejestru zatopionych materiałów niebezpiecznych bez uzyskania uprzedniej pisemnej zgody Szefa Biura Hydrograficznego Marynarki Wojennej, o której mowa w art. 41ca ust. 10 – podlega karze pieniężnej do wysokości nieprzekraczającej dwudziestokrotnego przeciętnego miesięcznego wynagrodzenia w gospodarce narodowej za rok poprzedzający, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego.
+- **19)** nurkuje na wraku bez wymaganego pozwolenia na nurkowanie na wraku lub nie stosuje się do warunków określonych w tym pozwoleniu, 19a) uprawia żeglugę z naruszeniem obowiązku posiadania dokumentu ubezpieczenia odpowiedzialności za roszczenia morskie, o którym mowa w art. 102c Kodeksu morskiego, 19b) nie stosuje się do zakazu określonego w art. 35a ust. 10,
+- **20)** podejmuje się przewozu pasażerów z naruszeniem obowiązku posiadania dokumentu ubezpieczenia odpowiedzialności cywilnej, o którym mowa w art. 182 § 3 lub art. 182a § 2 Kodeksu morskiego, 20a) przekazuje lub upublicznia udostępnione dane lub informacje z rejestru zatopionych materiałów niebezpiecznych bez uzyskania uprzedniej pisemnej zgody Szefa Biura Hydrograficznego Marynarki Wojennej, o której mowa w art. 41ca ust. 10 – podlega karze pieniężnej do wysokości nieprzekraczającej dwudziestokrotnego przeciętnego miesięcznego wynagrodzenia w gospodarce narodowej za rok poprzedzający, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego.
 
 **Art. 56a.**
 
@@ -1559,7 +1561,7 @@ source: pdf
 
 1. W celu zabezpieczenia ściągalności kary pieniężnej dyrektor urzędu morskiego może zażądać od sprawcy zabezpieczenia należności, a w razie odmowy występuje do organu egzekucyjnego o zajęcie statku lub innych przedmiotów, za pomocą których dokonano naruszenia przepisów.
 
-2. Do czasu wydania postanowienia o zajęciu statku dyrektor urzędu morskiego zarządza zatrzymanie statku, nie dłużej jednak niż na 48 godzin.
+2. Do czasu wydania postanowienia o zajęciu statku dyrektor urzędu morskiego zarządza zatrzymanie statku, niedłużej jednak niż na 48 godzin.
 
 3. Zabezpieczenie ściągalności kary pieniężnej polega na wpłaceniu określonej, przez organ prowadzący postępowanie, kwoty pieniężnej do jego depozytu lub złożeniu gwarancji bankowej przez bank albo zakład ubezpieczeń mający siedzibę w Polsce.
 
@@ -1602,13 +1604,13 @@ source: pdf
 
 **Art. 60ca.** Kto na obszarach określonych w art. 60a lub art. 60b:
 
-- **1)** wbrew przepisom art. 51 § 1 ustawy z dnia 18 września 2001 r. – Kodeks morski (Dz. U. z 2023 r. poz. 1309) uprawia żeglugę jachtem, nie posiadając na nim karty bezpieczeństwa wydanej na podstawie art. 23 ust. 1 ustawy z dnia 18 sierpnia 2011 r. o bezpieczeństwie morskim,
-- **2)** uprawia żeglugę jachtem nieoznaczonym zgodnie z przepisami art. 12 § 1 i § 2a ustawy z dnia 18 września 2001 r. – Kodeks morski albo art. 21 ust. 1 ustawy z dnia 21 grudnia 2000 r. o żegludze śródlądowej (Dz. U. z 2024 r. poz. 395 i 731) oraz przepisami wydanymi na podstawie art. 21 ust. 3 tej ustawy,
+- **1)** wbrew przepisom art. 51 § 1 ustawy z dnia 18 września 2001 r. – Kodeks morski (Dz. U. z 2023 r. poz. 1309 oraz z 2026 r. poz. 1004) uprawia żeglugę jachtem, nie posiadając na nim karty bezpieczeństwa wydanej na podstawie art. 23 ust. 1 ustawy z dnia 18 sierpnia 2011 r. o bezpieczeństwie morskim,
+- **2)** uprawia żeglugę jachtem nieoznaczonym zgodnie z przepisami art. 12 § 1 i § 2a ustawy z dnia 18 września 2001 r. – Kodeks morski albo art. 21 ust. 1 ustawy z dnia 21 grudnia 2000 r. o żegludze śródlądowej (Dz. U. z 2025 r. poz. 18) oraz przepisami wydanymi na podstawie art. 21 ust. 3 tej ustawy,
 - **3)** narusza przepisy wydane na podstawie art. 3 ust. 2, art. 3b ust. 1 oraz art. 48 ust. 1 w ten sposób, że uprawia żeglugę na akwenach zamkniętych dla ruchu jednostek sportowo-rekreacyjnych albo bez wymaganej zgody – podlega karze grzywny.
 
 **Art. 60d.**
 
-1. Orzekanie w sprawach o czyny określone w art. 60a–60ca następuje w trybie przewidzianym w przepisach ustawy z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2024 r. poz. 977).
+1. Orzekanie w sprawach o czyny określone w art. 60a–60ca następuje w trybie przewidzianym w przepisach ustawy z dnia 24 sierpnia 2001 r. – Kodeks postępowania w sprawach o wykroczenia (Dz. U. z 2025 r. poz. 860, z późn. zm. ).
 
 2. Pracownicy terenowego organu administracji morskiej mają prawo do nakładania grzywien w drodze mandatu karnego.
 
@@ -1628,7 +1630,7 @@ source: pdf
 
 2a. W przypadku podmiotu, o którym mowa w ust. 1, który ubiegał się o prawo do pokrycia ujemnego salda na zasadach określonych w rozdziale 4 ustawy z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych, okres, o którym mowa w ust. 2, wynosi 3 lata od dnia udziału w aukcjach, o których mowa w art. 29 ust. 2 ustawy z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych.
 
-3. Jeżeli podmiot, o którym mowa w ust. 1, nie później niż 60 dni przed upływem okresu, o którym mowa w ust. 2 albo 2a, złoży organowi, który wydał pozwolenie, wyjaśnienia na piśmie i dokumenty potwierdzające podjęcie wszystkich czynności wymaganych przez prawo, zmierzających do uzyskania pozwolenia na budowę dla całości albo części przedsięwzięcia objętego pozwoleniem, o którym mowa w ust. 1, terminy, o których mowa w ust. 2 albo 2a, zostają przedłużone na czas niezbędny do uzyskania pozwolenia na budowę, jednak nie dłuższy niż 2 lata od dnia, w którym upłynął termin, o którym mowa w ust. 2 albo 2a. Przedłużenie terminu stwierdza, w drodze decyzji, organ, który wydał pozwolenie.
+3. Jeżeli podmiot, o którym mowa w ust. 1, niepóźniej niż 60 dni przed upływem okresu, o którym mowa w ust. 2 albo 2a, złoży organowi, który wydał pozwolenie, wyjaśnienia na piśmie i dokumenty potwierdzające podjęcie wszystkich czynności wymaganych przez prawo, zmierzających do uzyskania pozwolenia na budowę dla całości albo części przedsięwzięcia objętego pozwoleniem, o którym mowa w ust. 1, terminy, o których mowa w ust. 2 albo 2a, zostają przedłużone na czas niezbędny do uzyskania pozwolenia na budowę, jednak niedłuższy niż 2 lata od dnia, w którym upłynął termin, o którym mowa w ust. 2 albo 2a. Przedłużenie terminu stwierdza, w drodze decyzji, organ, który wydał pozwolenie.
 
 4. Dla pozwoleń, o których mowa w art. 26 ust. 1, i uzgodnień, o których mowa w art. 27 ust. 1, dotyczących zespołu urządzeń służących do wyprowadzenia mocy w rozumieniu ustawy z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych lub jego elementów, wydanych przed dniem 1 czerwca 2019 r. dla przedsięwzięć, dla których przed dniem 1 czerwca 2019 r. wydano pozwolenie, o którym mowa w art. 23 ust. 1, dotyczące morskiej farmy wiatrowej, o której mowa w ustawie z dnia 17 grudnia 2020 r. o promowaniu wytwarzania energii elektrycznej w morskich farmach wiatrowych, za które podmiot, któremu udzielono tego pozwolenia, uiścił przed dniem 1 czerwca 2019 r. opłatę, o której mowa w art. 27b ust. 1 pkt 1, nie stosuje się art. 26 ust. 6.
 

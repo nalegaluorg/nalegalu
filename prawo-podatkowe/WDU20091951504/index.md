@@ -123,14 +123,12 @@ source: pdf
 - **1)** sprzedaży praw lub udzielania licencji i sublicencji, przeniesienia lub cesji praw autorskich, patentów, praw do znaków fabrycznych, handlowych, oddania do używania wspólnego znaku towarowego albo wspólnego znaku towarowego gwarancyjnego, albo innych pokrewnych praw,
 - **2)** reklamy,
 - **3)** doradczych, inżynierskich, prawniczych, księgowych oraz podobnych usług, w tym w szczególności usług:
-    - **a)** doradztwa w zakresie sprzętu komputerowego (PKWiU
+    - **a)** doradztwa w zakresie sprzętu komputerowego (PKWiU 72.1),
+    - **b)** doradztwa w zakresie programowania (PKWiU 72.2),
+    - **c)** prawniczych, rachunkowo-księgowych, badania rynków i opinii publicznej, doradztwa w zakresie prowadzenia działalności gospodarczej i zarządzania (PKWiU 74.1),
+    - **d)** architektonicznych i inżynierskich (PKWiU 74.2) – z zastrzeżeniem art. 28e,
+    - **e)** w zakresie badań i analiz technicznych (PKWiU 74.3),
 
-72. 1),
-
-- **b)** doradztwa w zakresie programowania (PKWiU 72.2),
-- **c)** prawniczych, rachunkowo-księgowych, badania rynków i opinii publicznej, doradztwa w zakresie prowadzenia działalności gospodarczej i zarządzania (PKWiU 74.1),
-- **d)** architektonicznych i inżynierskich (PKWiU 74.2) – z zastrzeżeniem art. 28e,
-- **e)** w zakresie badań i analiz technicznych (PKWiU 74.3),
 - **4)** przetwarzania danych, dostarczania informacji oraz usług tłumaczeń,
 - **5)** bankowych, finansowych, ubezpieczeniowych i reasekuracyjnych, z wyjątkiem wynajmu sejfów przez banki,
 - **6)** dostarczania (oddelegowania) personelu,

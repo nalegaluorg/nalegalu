@@ -50,6 +50,7 @@ saos_id|date|court|case_number|type|score|saos_url
 101278|2013-04-04|SN|II BP 12/12|Postanowienie|69|https://www.saos.org.pl/judgments/101278
 86497|2007-08-30|SN|II CSK 322/07|Postanowienie|69|https://www.saos.org.pl/judgments/86497
 546627|2025-06-24|SO|I AGa 108/22|Wyrok|56|https://www.saos.org.pl/judgments/546627
+555877|2025-03-24|SO|I AGa 43/24|Wyrok|56|https://www.saos.org.pl/judgments/555877
 528455|2024-07-01|SO|I AGa 39/23|Wyrok|56|https://www.saos.org.pl/judgments/528455
 544201|2024-06-24|SO|I AGa 200/23|Wyrok|56|https://www.saos.org.pl/judgments/544201
 504635|2023-12-14|SO|III APa 8/23|Wyrok|56|https://www.saos.org.pl/judgments/504635
@@ -284,6 +285,7 @@ saos_id|date|court|case_number|type|score|saos_url
 120106|2012-06-06|KIO|KIO 707/12|Wyrok|44|https://www.saos.org.pl/judgments/120106
 119496|2012-01-05|KIO|KIO 2765/11|Wyrok|44|https://www.saos.org.pl/judgments/119496
 114507|2009-09-01|KIO|KIO/UZP 1070/09|Wyrok|44|https://www.saos.org.pl/judgments/114507
+556940|2026-11-30|SO|II Ca 395/26|Wyrok|40|https://www.saos.org.pl/judgments/556940
 501512|2021-12-21|SO|II C 404/20|Wyrok|40|https://www.saos.org.pl/judgments/501512
 430763|2020-08-31|SO|XIII GC 4488/19|Wyrok|40|https://www.saos.org.pl/judgments/430763
 419466|2020-07-17|SO|IV P 34/20|Wyrok|40|https://www.saos.org.pl/judgments/419466
@@ -317,6 +319,7 @@ saos_id|date|court|case_number|type|score|saos_url
 45995|2014-03-20|SO|VI P 681/11|Wyrok|40|https://www.saos.org.pl/judgments/45995
 146771|2014-01-10|SO|II Ca 1134/13|Wyrok|40|https://www.saos.org.pl/judgments/146771
 302411|2017-07-03|KIO|KIO 1235/17|Postanowienie|36|https://www.saos.org.pl/judgments/302411
+553588|2026-06-24|SO|III Ca 2045/24|Uzasadnienie|27|https://www.saos.org.pl/judgments/553588
 518403|2023-11-03|SO|III Ca 2328/22|Uzasadnienie|27|https://www.saos.org.pl/judgments/518403
 506456|2023-04-17|SO|III Ca 2665/21|Uzasadnienie|27|https://www.saos.org.pl/judgments/506456
 488533|2022-11-21|SO|X GC 667/22|Zarządzenie|27|https://www.saos.org.pl/judgments/488533

@@ -1,4 +1,8 @@
 saos_id|date|court|case_number|type|score|saos_url
+557122|2026-09-21|SO|II AKa 318/24|Wyrok|56|https://www.saos.org.pl/judgments/557122
+557128|2026-08-27|SO|II AKa 97/26|Wyrok|56|https://www.saos.org.pl/judgments/557128
+556931|2026-03-26|SO|II AKa 314/25|Wyrok|56|https://www.saos.org.pl/judgments/556931
+550117|2026-02-19|SO|II AKa 300/25|Wyrok|56|https://www.saos.org.pl/judgments/550117
 525443|2025-03-18|SO|II AKa 17/25|Wyrok|56|https://www.saos.org.pl/judgments/525443
 501287|2023-05-05|SO|II AKa 79/21|Wyrok|56|https://www.saos.org.pl/judgments/501287
 487197|2023-04-05|SO|II AKa 175/22|Wyrok|56|https://www.saos.org.pl/judgments/487197
@@ -32,6 +36,7 @@ saos_id|date|court|case_number|type|score|saos_url
 427395|2018-05-10|SO|II AKa 107/18|Wyrok|56|https://www.saos.org.pl/judgments/427395
 348927|2018-03-07|SO|II AKa 12/18|Wyrok|56|https://www.saos.org.pl/judgments/348927
 338163|2018-02-27|SO|II AKa 24/18|Wyrok|56|https://www.saos.org.pl/judgments/338163
+548084|2017-11-16|SO|II AKa 454/17|Wyrok|56|https://www.saos.org.pl/judgments/548084
 314386|2017-10-12|SO|II AKa 266/17|Wyrok|56|https://www.saos.org.pl/judgments/314386
 318357|2017-09-21|SO|II AKa 311/17|Wyrok|56|https://www.saos.org.pl/judgments/318357
 304916|2017-07-07|SO|II AKa 113/17|Wyrok|56|https://www.saos.org.pl/judgments/304916
@@ -243,6 +248,8 @@ saos_id|date|court|case_number|type|score|saos_url
 32150|2013-09-20|SO|IV Ka 693/13|Wyrok|40|https://www.saos.org.pl/judgments/32150
 227782|2016-06-09|SO|VII Ka 200/16|Postanowienie|31|https://www.saos.org.pl/judgments/227782
 131496|2015-01-15|SO|IV Ka 297/14|Postanowienie|31|https://www.saos.org.pl/judgments/131496
+554535|2026-10-02|SO|VI Ka 1580/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/554535
+553752|2026-09-15|SO|VI Ka 1720/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/553752
 543609|2026-02-13|SO|VI Ka 714/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/543609
 543726|2026-02-12|SO|VI Ka 604/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/543726
 541876|2026-01-26|SO|VI Ka 618/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/541876

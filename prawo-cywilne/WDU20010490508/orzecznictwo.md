@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 30 czerwca 2000 r. Prawo własności przemysłowej.*
 
-Łącznie: **592** orzeczeń
-(pominięto 522 orzeczeń sądów rejonowych)
+Łącznie: **602** orzeczeń
+(pominięto 535 orzeczeń sądów rejonowych)
 
 ## art. 1 (12)
 
@@ -574,8 +574,9 @@ Orzeczenia powołujące: *Ustawa z dnia 30 czerwca 2000 r. Prawo własności prz
 - 2014-05-13 | SO | [VI ACa 1478/13](https://www.saos.org.pl/judgments/67064) | Wyrok
 - 2023-04-13 | SO | [I AGz 193/22](https://www.saos.org.pl/judgments/495155) | Postanowienie
 
-## art. 90 (1)
+## art. 90 (2)
 
+- 2026-03-04 | SO | [I ACa 2116/22](https://www.saos.org.pl/judgments/551799) | Wyrok
 - 2019-04-10 | SO | [V AGa 6/18](https://www.saos.org.pl/judgments/509939) | Wyrok
 
 ## art. 94 (5)
@@ -586,8 +587,9 @@ Orzeczenia powołujące: *Ustawa z dnia 30 czerwca 2000 r. Prawo własności prz
 - 2012-09-25 | SO | [I ACa 72/12](https://www.saos.org.pl/judgments/1265) | Wyrok
 - 2016-05-31 | SO | [VI GC 450/13](https://www.saos.org.pl/judgments/231645) | Wyrok
 
-## art. 95 (7)
+## art. 95 (8)
 
+- 2025-12-11 | SO | [I AGa 54/24](https://www.saos.org.pl/judgments/547914) | Wyrok
 - 2014-06-18 | SO | [I ACa 372/13](https://www.saos.org.pl/judgments/70149) | Wyrok
 - 2014-01-27 | SO | [I ACa 1350/13](https://www.saos.org.pl/judgments/68384) | Wyrok
 - 2012-10-19 | SO | [I ACa 743/12](https://www.saos.org.pl/judgments/2741) | Wyrok
@@ -634,8 +636,9 @@ Orzeczenia powołujące: *Ustawa z dnia 30 czerwca 2000 r. Prawo własności prz
 
 - 2024-03-27 | SO | [III APa 79/21](https://www.saos.org.pl/judgments/504634) | Wyrok
 
-## art. 102 (22)
+## art. 102 (23)
 
+- 2026-03-04 | SO | [I ACa 2116/22](https://www.saos.org.pl/judgments/551799) | Wyrok
 - 2022-08-10 | SO | [I AGa 274/21](https://www.saos.org.pl/judgments/471649) | Wyrok
 - 2022-04-22 | SO | [VII AGa 851/21](https://www.saos.org.pl/judgments/482199) | Wyrok
 - 2021-08-12 | SO | [I AGa 124/21](https://www.saos.org.pl/judgments/455422) | Wyrok
@@ -659,8 +662,9 @@ Orzeczenia powołujące: *Ustawa z dnia 30 czerwca 2000 r. Prawo własności prz
 - 2017-06-27 | SO | [X GC 1058/15](https://www.saos.org.pl/judgments/317827) | Zarządzenie
 - 2015-04-01 | SO | [X GC 722/11](https://www.saos.org.pl/judgments/135095) | Uzasadnienie
 
-## art. 103 (3)
+## art. 103 (4)
 
+- 2026-03-04 | SO | [I ACa 2116/22](https://www.saos.org.pl/judgments/551799) | Wyrok
 - 2021-08-12 | SO | [I AGa 124/21](https://www.saos.org.pl/judgments/455422) | Wyrok
 - 2018-04-30 | SO | [I AGa 122/18](https://www.saos.org.pl/judgments/376626) | Wyrok
 - 2014-10-28 | SO | [I ACa 449/14](https://www.saos.org.pl/judgments/70944) | Wyrok
@@ -731,9 +735,10 @@ Orzeczenia powołujące: *Ustawa z dnia 30 czerwca 2000 r. Prawo własności prz
 
 - 2021-08-12 | SO | [I AGa 124/21](https://www.saos.org.pl/judgments/455422) | Wyrok
 
-## art. 118 (3)
+## art. 118 (4)
 
 - 2008-10-10 | SN | [II CSK 235/08](https://www.saos.org.pl/judgments/88850) | Wyrok ★
+- 2026-03-04 | SO | [I ACa 2116/22](https://www.saos.org.pl/judgments/551799) | Wyrok
 - 2018-04-30 | SO | [I AGa 122/18](https://www.saos.org.pl/judgments/376626) | Wyrok
 - 2014-12-30 | SO | [I ACa 655/14](https://www.saos.org.pl/judgments/125420) | Wyrok
 
@@ -786,9 +791,10 @@ Orzeczenia powołujące: *Ustawa z dnia 30 czerwca 2000 r. Prawo własności prz
 
 - 2015-06-26 | SO | [I ACa 1028/14](https://www.saos.org.pl/judgments/171010) | Wyrok
 
-## art. 129 (16)
+## art. 129 (17)
 
 - 2002-12-04 | SN | [III RN 218/01](https://www.saos.org.pl/judgments/81750) | Wyrok ★
+- 2024-06-06 | SO | [I AGa 221/22](https://www.saos.org.pl/judgments/555136) | Wyrok
 - 2020-03-03 | SO | [I AGa 127/19](https://www.saos.org.pl/judgments/429753) | Wyrok
 - 2019-02-26 | SO | [V AGa 238/18](https://www.saos.org.pl/judgments/396376) | Wyrok
 - 2019-01-24 | SO | [V AGa 264/18](https://www.saos.org.pl/judgments/379758) | Wyrok
@@ -821,8 +827,9 @@ Orzeczenia powołujące: *Ustawa z dnia 30 czerwca 2000 r. Prawo własności prz
 - 2019-01-18 | SO | [VII AGa 484/18](https://www.saos.org.pl/judgments/380193) | Wyrok
 - 2013-04-30 | SO | [I ACa 826/12](https://www.saos.org.pl/judgments/39851) | Wyrok
 
-## art. 131 (6)
+## art. 131 (7)
 
+- 2024-06-06 | SO | [I AGa 221/22](https://www.saos.org.pl/judgments/555136) | Wyrok
 - 2020-03-03 | SO | [I AGa 127/19](https://www.saos.org.pl/judgments/429753) | Wyrok
 - 2017-04-26 | SO | [I ACa 110/16](https://www.saos.org.pl/judgments/346841) | Wyrok
 - 2015-10-15 | SO | [I ACa 504/15](https://www.saos.org.pl/judgments/181381) | Wyrok
@@ -1753,10 +1760,15 @@ Orzeczenia powołujące: *Ustawa z dnia 30 czerwca 2000 r. Prawo własności prz
 - 2020-11-25 | SO | [II K 485/19](https://www.saos.org.pl/judgments/430147) | Uzasadnienie
 - 2015-03-17 | SO | [VII Ka 53/15](https://www.saos.org.pl/judgments/132085) | Uzasadnienie
 
-## art. 304 (2)
+## art. 304 (3)
 
+- 2026-03-04 | SO | [I ACa 2116/22](https://www.saos.org.pl/judgments/551799) | Wyrok
 - 2016-12-20 | SO | [II K 651/16](https://www.saos.org.pl/judgments/270337) | Wyrok
 - 2020-11-25 | SO | [II K 485/19](https://www.saos.org.pl/judgments/430147) | Uzasadnienie
+
+## art. 304 § 1 (1)
+
+- 2026-03-04 | SO | [I ACa 2116/22](https://www.saos.org.pl/judgments/551799) | Wyrok
 
 ## art. 305 (134)
 
@@ -2049,7 +2061,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 czerwca 2000 r. Prawo własności prz
 
 - 2016-07-05 | SO | [I ACa 199/16](https://www.saos.org.pl/judgments/484406) | Wyrok
 
-## (ogólnie) (142)
+## (ogólnie) (149)
 
 - 2024-08-20 | SO | [III AUa 486/23](https://www.saos.org.pl/judgments/530924) | Wyrok
 - 2024-01-23 | SO | [III AUa 121/23](https://www.saos.org.pl/judgments/504700) | Wyrok
@@ -2125,6 +2137,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 czerwca 2000 r. Prawo własności prz
 - 2012-02-07 | SO | [I ACa 1558/11](https://www.saos.org.pl/judgments/6628) | Wyrok
 - 2011-05-19 | SO | [I ACa 208/11](https://www.saos.org.pl/judgments/6726) | Wyrok
 - 2010-12-29 | SO | [I ACa 1140/10](https://www.saos.org.pl/judgments/2889) | Wyrok
+- 2024-03-18 | SO | [I AGz 240/23](https://www.saos.org.pl/judgments/551912) | Postanowienie
 - 2021-05-25 | SO | [VI ACa 661/20](https://www.saos.org.pl/judgments/447950) | Postanowienie
 - 2019-01-09 | SO | [I AGz 516/18](https://www.saos.org.pl/judgments/395950) | Postanowienie
 - 2015-10-12 | SO | [I ACz 1703/15](https://www.saos.org.pl/judgments/190437) | Postanowienie
@@ -2162,6 +2175,12 @@ Orzeczenia powołujące: *Ustawa z dnia 30 czerwca 2000 r. Prawo własności prz
 - 2016-06-17 | SO | [XV Ca 809/15](https://www.saos.org.pl/judgments/293057) | Postanowienie
 - 2015-10-19 | SO | [I Ns 94/12](https://www.saos.org.pl/judgments/191541) | Postanowienie
 - 2015-06-09 | SO | [XV Ca 107/15](https://www.saos.org.pl/judgments/213670) | Postanowienie
+- 2026-10-05 | SO | [III Ca 1127/26](https://www.saos.org.pl/judgments/553284) | Uzasadnienie
+- 2026-09-28 | SO | [III Ca 1094/26](https://www.saos.org.pl/judgments/553283) | Uzasadnienie
+- 2026-08-17 | SO | [III Ca 937/26](https://www.saos.org.pl/judgments/552351) | Uzasadnienie
+- 2026-08-17 | SO | [III Ca 920/26](https://www.saos.org.pl/judgments/552346) | Uzasadnienie
+- 2026-08-13 | SO | [III Ca 855/25](https://www.saos.org.pl/judgments/552340) | Uzasadnienie
+- 2025-06-10 | SO | [VII C 174/25](https://www.saos.org.pl/judgments/552365) | Zarządzenie
 - 2024-09-02 | SO | [IV Ca 85/24](https://www.saos.org.pl/judgments/507597) | Uzasadnienie
 - 2024-01-11 | SO | [III Ca 1551/22](https://www.saos.org.pl/judgments/529754) | Uzasadnienie
 - 2023-12-01 | SO | [XIII Ga 96/23](https://www.saos.org.pl/judgments/514699) | Uzasadnienie

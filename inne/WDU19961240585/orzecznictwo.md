@@ -2,10 +2,10 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 12 września 1996 r. o zmianie ustawy o ubezpieczeniu społecznym rolników.*
 
-Łącznie: **48** orzeczeń
+Łącznie: **49** orzeczeń
 (pominięto 6 orzeczeń sądów rejonowych)
 
-## art. 1 (8)
+## art. 1 (9)
 
 - 2014-07-31 | TK | [SK 28/13](https://www.saos.org.pl/judgments/206506) | Wyrok ★
 - 2006-07-18 | TK | [P 6/05](https://www.saos.org.pl/judgments/107624) | Wyrok ★
@@ -14,6 +14,7 @@ Orzeczenia powołujące: *Ustawa z dnia 12 września 1996 r. o zmianie ustawy o 
 - 2011-03-09 | SN | [III UK 86/10](https://www.saos.org.pl/judgments/94421) | Wyrok ★
 - 2006-02-20 | SN | [I UK 172/05](https://www.saos.org.pl/judgments/84109) | Wyrok ★
 - 2005-10-20 | SN | [I UK 72/05](https://www.saos.org.pl/judgments/83802) | Wyrok ★
+- 2025-11-26 | SO | [III AUa 498/24](https://www.saos.org.pl/judgments/551507) | Wyrok
 - 2018-11-29 | SO | [III AUa 766/18](https://www.saos.org.pl/judgments/364254) | Wyrok
 
 ## art. 2 (25)

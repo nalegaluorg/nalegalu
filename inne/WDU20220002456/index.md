@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2022-09-29 |
 | Data wydania | 2022-11-30 |
-| Ostatnia zmiana | 2025-06-13 |
+| Ostatnia zmiana | 2026-12-14 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20220002456) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2022/2456/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 26 października 1995 r. o społecznych formach rozwoju mieszkalnictwa (Dz. U. z 2021 r. poz. 2224 oraz z 2022 r. poz. 807 i 1561) wprowadza się następujące zmiany:

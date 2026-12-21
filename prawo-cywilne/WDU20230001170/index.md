@@ -11,7 +11,9 @@ domain: null
 source: pdf
 ---
 
-# Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 11 maja 2023 r. w sprawie ogłoszenia jednolitego tekstu ustawy - Prawo własności przemysłowej
+# Prawo własności przemysłowej
+
+*USTAWA z dnia 30 czerwca 2000 r.*
 
 | Pole | Wartość |
 |---|---|
@@ -22,17 +24,9 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2023-05-11 |
 | Data wydania | 2023-06-22 |
-| Ostatnia zmiana | 2024-03-14 |
+| Ostatnia zmiana | 2026-12-16 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230001170) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/1170/text.pdf) |
 
-1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 30 czerwca 2000 r. – Prawo własności przemysłowej (Dz. U. z 2021 r. poz. 324), z uwzględnieniem zmian wprowadzonych:
-1) ustawą z dnia 7 października 2022 r. o zmianie niektórych ustaw w celu uproszczenia procedur administracyjnych dla obywateli i przedsiębiorców (Dz. U. poz. 2185),
-2) ustawą z dnia 9 marca 2023 r. o rejestracji i ochronie nazw pochodzenia, oznaczeń geograficznych oraz gwarantowanych tradycyjnych specjalności produktów rolnych i środków spożywczych, win lub napojów spirytusowych oraz o produktach tradycyjnych (Dz. U. poz. 588) oraz zmian wynikających z przepisów ogłoszonych przed dniem 2 maja 2023 r.
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje:
-1) art. 58 i art. 81 ustawy z dnia 7 października 2022 r. o zmianie niektórych ustaw w celu uproszczenia procedur administracyjnych dla obywateli i przedsiębiorców (Dz. U. poz. 2185), które stanowią: „ Art. 58. 1. W sprawach, o których mowa w ustawie zmienianej w art. 14, wszczętych i niezakończonych przed dniem wejścia w życie niniejszej ustawy, w których korespondencja jest doręczana przez system teleinformatyczny Urzędu Patentowego Rzeczypospolitej Polskiej, doręczenia dokonuje się wyłącznie za pomocą systemu teleinformatycznego Urzędu Patentowego Rzeczypospolitej Polskiej. Do tych postępowań przepisy art. 241 ustawy zmienianej w art. 14 w brzmieniu nadanym niniejszą ustawą stosuje się odpowiednio. 2. Do spraw rozpatrywanych w trybie postępowania spornego prowadzonych na podstawie ustawy zmienianej w art. 14, wszczętych i niezakończonych przed dniem wejścia w życie niniejszej ustawy, stosuje się przepisy ustawy zmienianej w art. 14 w brzmieniu nadanym niniejszą ustawą.” „Art. 81. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia, z wyjątkiem: 1) art. 45 pkt 1, który wchodzi w życie z dniem ogłoszenia, z mocą od dnia 31 grudnia 2021 r.; 2) art. 46, który wchodzi w życie z dniem następującym po dniu ogłoszenia, z mocą od dnia 24 lutego 2022 r.; 3) art. 47 i art. 79 ust. 2, które wchodzą w życie z dniem następującym po dniu ogłoszenia; 4) art. 8 pkt 2, art. 21, art. 22 pkt 1−9, art. 28 i art. 38 pkt 6, pkt 9 lit. b i pkt 10, które wchodzą w życie po upływie 3 miesięcy od dnia ogłoszenia; 5) art. 5, który wchodzi w życie z dniem 1 stycznia 2023 r.; 6) art. 22 pkt 10–12 oraz art. 62 ust. 2, które wchodzą w życie z dniem 1 stycznia 2024 r.”;
-2) art. 82 ustawy z dnia 9 marca 2023 r. o rejestracji i ochronie nazw pochodzenia, oznaczeń geograficznych oraz gwarantowanych tradycyjnych specjalności produktów rolnych i środków spożywczych, win lub napojów spirytusowych oraz o produktach tradycyjnych (Dz. U. poz. 588), który stanowi: „ Art. 82. Ustawa wchodzi w życie po upływie 30 dni od dnia ogłoszenia.”. Marszałek Sejmu: E. Witek
-USTAWA z dnia 30 czerwca 2000 r.
-Prawo własności przemysłowej
 Zawieszenie oraz rozwiązanie stosunku pracy z ekspertem
 Przepisy przejściowe i końcowe
 
@@ -140,7 +134,7 @@ Przepisy przejściowe i końcowe
 
 **Art. 13.**
 
-1. Pierwszeństwo do uzyskania patentu, prawa ochronnego albo prawa z rejestracji oznacza się, z uwzględnieniem art. 14 i art. 15 1 , według daty zgłoszenia wynalazku, wzoru użytkowego albo wzoru przemysłowego w Urzędzie Patentowym.
+1. Pierwszeństwo do uzyskania patentu, prawa ochronnego albo prawa z rejestracji oznacza się, z uwzględnieniem art. 14 i art. 15 , według daty zgłoszenia wynalazku, wzoru użytkowego albo wzoru przemysłowego w Urzędzie Patentowym.
 
 2. Zgłoszenie uważa się za dokonane, z zastrzeżeniem art. 31 ust. 4, w dniu, w którym wpłynęło ono do Urzędu Patentowego z zachowaniem formy pisemnej również za pomocą telefaksu lub w postaci elektronicznej.
 
@@ -154,7 +148,7 @@ Przepisy przejściowe i końcowe
 
 7. Przez postać elektroniczną zgłoszenia należy rozumieć postać ustaloną przy przesyłaniu zgłoszenia przy zastosowaniu sieci telekomunikacyjnej lub na informatycznym nośniku danych w rozumieniu art. 3 pkt 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2023 r. poz. 57).
 
-8. W przypadkach, o których mowa w ust. 6, o ile nieczytelne są niektóre z części zgłoszenia, uważa się, że nie zostały one złożone. Przepisy art. 31 ust. 3–5 stosuje się odpowiednio.
+8. W przypadkach, o których mowa w ust. 6, o ile nieczytelne są niektóre z części zgłoszenia, uważa się, że nie zostały one złożone. Przepisy art. 31 ust. 3– 5 stosuje się odpowiednio.
 
 9. Urząd Patentowy powiadamia niezwłocznie zgłaszającego, przy użyciu takiego samego środka przekazu, że zgłoszenie przesłane telefaksem jest w całości lub części nieczytelne albo też zaszedł jeden z przypadków, o których mowa w ust. 6 lub 8, w przypadku gdy możliwe jest ustalenie adresu poczty elektronicznej lub tożsamości zgłaszającego i jego adresu oraz nie zagraża to bezpieczeństwu systemu teleinformatycznego Urzędu Patentowego, w rozumieniu art. 2 pkt 3 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną (Dz. U. z 2020 r. poz. 344), i pozwalają na to względy techniczne użytego przez zgłaszającego środka przekazu.
 
@@ -404,7 +398,9 @@ Przepisy przejściowe i końcowe
 
 1. Urząd Patentowy sporządza, w terminie dziewięciu miesięcy od daty pierwszeństwa, dla każdego zgłoszenia wynalazku podlegającego ogłoszeniu, sprawozdanie o stanie techniki, obejmujące wykaz publikacji, które będą brane pod uwagę przy ocenie zgłoszonego wynalazku.
 
-1. Przepisu ust. 1 nie stosuje się w zakresie, w jakim dokumentacja zgłoszenia, o którym mowa w ust. 1, nie pozwala na przeprowadzenie poszukiwań w stanie techniki. W takim przypadku Urząd Patentowy powiadamia zgłaszającego o przyczynach niesporządzenia w tym zakresie sprawozdania, o którym mowa w ust. 1.
+1. Przepisu ust. 1 nie stosuje się w zakresie, w jakim dokumentacja zgłoszenia, o którym mowa w ust. 1, nie pozwala na przeprowadzenie poszukiwań w stanie techniki. W takim przypadku Urząd Patentowy powiadamia zgłaszającego o przyczynach niesporządzenia w tym zakresie sprawozdania, o którym mowa w ust.
+
+1.
 
 2. Niezwłocznie po sporządzeniu sprawozdania, o którym mowa w ust. 1, Urząd Patentowy przekazuje je zgłaszającemu.
 
@@ -422,7 +418,7 @@ Przepisy przejściowe i końcowe
 
 - **1)** zgłaszający nie jest uprawniony do korzystania z uprzedniego pierwszeństwa;
 - **2)** zgłoszenie dokonane za granicą, na którym zgłaszający opiera swoje zastrzeżenie uprzedniego pierwszeństwa, nie jest pierwszym zgłoszeniem w rozumieniu przepisu art. 14;
-- **3)** wystawa, na której wystawienie jest podstawą zastrzeżenia uprzedniego pierwszeństwa przez zgłaszającego, nie spełnia wymagań określonych w art. 15 1 ;
+- **3)** wystawa, na której wystawienie jest podstawą zastrzeżenia uprzedniego pierwszeństwa przez zgłaszającego, nie spełnia wymagań określonych w art. 15 ;
 - **4)** wynalazek zgłoszony w Urzędzie Patentowym lub odpowiednia część tego wynalazku różni się od wynalazku, do którego zgłaszającemu przysługuje uprzednie pierwszeństwo;
 - **5)** zgłaszający uchybił przewidzianym w art. 14 i art. 15 terminom dla dokonania zgłoszenia albo terminowi dla złożenia dowodu pierwszeństwa lub innego dokumentu bądź oświadczenia wymaganego do uzyskania pierwszeństwa lub
 - **6)** zgłaszający złożył, z naruszeniem przepisu art. 35, oświadczenie o korzystaniu z uprzedniego pierwszeństwa.
@@ -662,7 +658,9 @@ Przepisy przejściowe i końcowe
 - **1)** udzielone zostało wbrew przepisom dotyczącym warunków wymaganych do jego uzyskania albo
 - **2)** patent podstawowy został unieważniony w części stanowiącej podstawę istnienia dodatkowego prawa ochronnego.
 
-2. Do przypadków, o których mowa w ust. 1, stosuje się odpowiednio art. 89 ust. 2.
+2. Do przypadków, o których mowa w ust. 1, stosuje się odpowiednio art. 89 ust.
+
+2.
 
 3. Jeżeli patent podstawowy został unieważniony w całości, udzielone dodatkowe prawo ochronne staje się nieważne z mocy prawa.
 
@@ -795,7 +793,7 @@ Przepisy przejściowe i końcowe
 - **1)** upływu okresu, na który został udzielony;
 - **2)** zrzeczenia się patentu przez uprawnionego przed Urzędem Patentowym, za zgodą osób, którym służą prawa na patencie;
 - **3)** nieuiszczenia w przewidzianym terminie opłaty okresowej albo
-- **4)** trwałej utraty możliwości korzystania z wynalazku, z zastrzeżeniem art. 93 7 , z powodu braku potrzebnego do tego materiału biologicznego, który stał się niedostępny i nie może być odtworzony na podstawie opisu.
+- **4)** trwałej utraty możliwości korzystania z wynalazku, z zastrzeżeniem art. 93 , z powodu braku potrzebnego do tego materiału biologicznego, który stał się niedostępny i nie może być odtworzony na podstawie opisu.
 
 2. W sprawach, o których mowa w ust. 1 pkt 2–4, Urząd Patentowy wydaje decyzje stwierdzające wygaśnięcie patentu.
 
@@ -1108,7 +1106,7 @@ Przepisy przejściowe i końcowe
 
 **Art. 118.**
 
-1. Do wzorów przemysłowych i praw z rejestracji wzorów przemysłowych przepisy art. 32, art. 35–37, art. 39, art. 39 1 , art. 41, art. 42 ust. 1, art. 46, art. 50, art. 55, art. 66 ust. 2, art. 67, art. 68, art. 70–75, art. 76–79, art. 81–88, art. 90 i art. 92 stosuje się odpowiednio.
+1. Do wzorów przemysłowych i praw z rejestracji wzorów przemysłowych przepisy art. 32, art. 35–37, art. 39, art. 39 , art. 41, art. 42 ust. 1, art. 46, art. 50, art. 55, art. 66 ust. 2, art. 67, art. 68, art. 70–75, art. 76–79, art. 81–88, art. 90 i art. 92 stosuje się odpowiednio.
 
 2. Zmiany dokonywane w zgłoszeniu w toku jego rozpatrywania nie mogą dotyczyć samego wzoru i jego odmian przedstawionych w opisie i na rysunku oraz na fotografiach. Zakaz ten nie obejmuje przypadków dokonania korekty zastrzeganej postaci wytworu, jeżeli nie spowoduje to zmiany tożsamości wzoru i bez której uzyskanie prawa z rejestracji wzoru przemysłowego byłoby niemożliwe.
 
@@ -1303,7 +1301,7 @@ Przepisy przejściowe i końcowe
 
 1. Do czasu wydania decyzji zgłaszający może dokonywać w zgłoszeniu uzupełnień i poprawek, które nie mogą prowadzić do zmiany istoty znaku towarowego ani rozszerzać wykazu towarów, dla których znak ten został zgłoszony.
 
-1. Do czasu wydania decyzji zgłaszający może złożyć wniosek o usunięcie ze znaku towarowego oznaczeń, o których mowa w art. 129 1 . Przepis ust. 1 stosuje się odpowiednio. Wraz z wnioskiem, zgłaszający przesyła zmienione fotografie lub odbitki znaku towarowego, o ile są one w zgłoszeniu wymagane.
+1. Do czasu wydania decyzji zgłaszający może złożyć wniosek o usunięcie ze znaku towarowego oznaczeń, o których mowa w art. 129 . Przepis ust. 1 stosuje się odpowiednio. Wraz z wnioskiem, zgłaszający przesyła zmienione fotografie lub odbitki znaku towarowego, o ile są one w zgłoszeniu wymagane.
 
 2. Zgłaszający może, z zastrzeżeniem ust.1, podzielić zgłoszenie w stosunku do wskazanych towarów, z zachowaniem daty pierwszeństwa.
 
@@ -1327,9 +1325,9 @@ Przepisy przejściowe i końcowe
 
 **Art. 145.**
 
-1. Jeżeli Urząd Patentowy stwierdzi brak warunków wymaganych do uzyskania prawa ochronnego na znak towarowy z przyczyn, o których mowa w art. 129 1 , art. 136 i art. 136 3 , wydaje decyzję o odmowie udzielenia prawa ochronnego na znak towarowy.
+1. Jeżeli Urząd Patentowy stwierdzi brak warunków wymaganych do uzyskania prawa ochronnego na znak towarowy z przyczyn, o których mowa w art. 129 , art. 136 i art. 136 , wydaje decyzję o odmowie udzielenia prawa ochronnego na znak towarowy.
 
-2. W przypadku gdy brak warunków wymaganych do uzyskania prawa ochronnego na znak towarowy z przyczyn, o których mowa w art. 129 1 , art. 136 i art. 136 3 , dotyczy tylko niektórych towarów, Urząd Patentowy wydaje decyzję o odmowie udzielenia prawa ochronnego na znak towarowy dla tych towarów.
+2. W przypadku gdy brak warunków wymaganych do uzyskania prawa ochronnego na znak towarowy z przyczyn, o których mowa w art. 129 , art. 136 i art. 136 , dotyczy tylko niektórych towarów, Urząd Patentowy wydaje decyzję o odmowie udzielenia prawa ochronnego na znak towarowy dla tych towarów.
 
 3. Przed wydaniem decyzji, o których mowa w ust. 1 i 2, Urząd Patentowy informuje zgłaszającego o zebranych dowodach i okolicznościach mogących świadczyć o istnieniu przeszkód do uzyskania prawa ochronnego na znak towarowy i wyznacza mu termin do zajęcia stanowiska.
 
@@ -1337,21 +1335,21 @@ Przepisy przejściowe i końcowe
 
 **Art. 146¹.**
 
-1. Urząd Patentowy niezwłocznie dokonuje ogłoszenia w „Biuletynie Urzędu Patentowego” o zgłoszeniu znaku towarowego, co do którego nie stwierdzono braku warunków wymaganych do uzyskania prawa ochronnego na znak towarowy z przyczyn, o których mowa w art. 129 1 , art. 136 i art. 136 3 .
+1. Urząd Patentowy niezwłocznie dokonuje ogłoszenia w „Biuletynie Urzędu Patentowego” o zgłoszeniu znaku towarowego, co do którego nie stwierdzono braku warunków wymaganych do uzyskania prawa ochronnego na znak towarowy z przyczyn, o których mowa w art. 129 , art. 136 i art. 136 .
 
 2. Przed ogłoszeniem, o którym mowa w ust. 1, jednak nie później niż w terminie 2 miesięcy od daty zgłoszenia, Urząd Patentowy ujawnia informacje o znaku towarowym, dacie pierwszeństwa, dacie i numerze zgłoszenia, wykazie towarów i usług, imieniu i nazwisku lub nazwie zgłaszającego, jego miejscu zamieszkania lub siedzibie oraz kodzie kraju.
 
 3. Po uprawomocnieniu się decyzji o odmowie udzielenia prawa ochronnego na znak towarowy, o której mowa w art. 145 ust. 2, Urząd Patentowy dokonuje ogłoszenia w „Biuletynie Urzędu Patentowego” o zgłoszeniu znaku towarowego dla pozostałych towarów.
 
-4. Osoby trzecie mogą zgłaszać uwagi co do istnienia okoliczności, o których mowa w art. 129 1 , art. 136 i art. 136 3 .
+4. Osoby trzecie mogą zgłaszać uwagi co do istnienia okoliczności, o których mowa w art. 129 , art. 136 i art. 136 .
 
-5. Urząd Patentowy może wydać decyzję o odmowie udzielenia prawa ochronnego na znak towarowy, w przypadku powzięcia informacji o okolicznościach, o których mowa w art. 129 1 , art. 136 i art. 136 3 , także po ogłoszeniu o zgłoszeniu znaku towarowego. Przepis art. 145 ust. 3 stosuje się odpowiednio.
+5. Urząd Patentowy może wydać decyzję o odmowie udzielenia prawa ochronnego na znak towarowy, w przypadku powzięcia informacji o okolicznościach, o których mowa w art. 129 , art. 136 i art. 136 , także po ogłoszeniu o zgłoszeniu znaku towarowego. Przepis art. 145 ust. 3 stosuje się odpowiednio.
 
 6. Dla zgłoszenia znaku towarowego podlegającego ogłoszeniu, Urząd Patentowy sporządza zawiadomienie o istnieniu identycznych lub podobnych znaków towarowych z wcześniejszym pierwszeństwem, przeznaczonych do oznaczania takich samych lub podobnych towarów i przekazuje je zgłaszającemu. Zawiadomienie to ma charakter wyłącznie informacyjny i nie jest wiążące.
 
 **Art. 147.**
 
-1. Po bezskutecznym upływie terminu na złożenie sprzeciwu, o którym mowa w art. 152 ust. 1, Urząd Patentowy wydaje decyzję o udzieleniu prawa ochronnego na znak towarowy, chyba że powziął, po ogłoszeniu o zgłoszeniu znaku towarowego, informację o okolicznościach, o których mowa w art. 129 1 , art. 136 i art. 136 3 .
+1. Po bezskutecznym upływie terminu na złożenie sprzeciwu, o którym mowa w art. 152 ust. 1, Urząd Patentowy wydaje decyzję o udzieleniu prawa ochronnego na znak towarowy, chyba że powziął, po ogłoszeniu o zgłoszeniu znaku towarowego, informację o okolicznościach, o których mowa w art. 129 , art. 136 i art. 136 .
 
 1. Po prawomocnym zakończeniu wszystkich postępowań w sprawie sprzeciwu, Urząd Patentowy odmawia udzielenia prawa ochronnego na znak towarowy w zakresie, w którym sprzeciwy zostały uznane za zasadne, a w pozostałym zakresie udziela prawa ochronnego na znak towarowy.
 
@@ -1377,15 +1375,15 @@ Przepisy przejściowe i końcowe
 
 1. Urząd Patentowy po otrzymaniu z Biura Międzynarodowego informacji o wyznaczeniu na terytorium Rzeczypospolitej Polskiej międzynarodowego znaku towarowego, niezwłocznie dokonuje ogłoszenia o tym wyznaczeniu w „Biuletynie Urzędu Patentowego”.
 
-2. Osoby trzecie mogą zgłaszać uwagi co do istnienia okoliczności, o których mowa w art. 129 1 , art. 136 i art. 136 3 .
+2. Osoby trzecie mogą zgłaszać uwagi co do istnienia okoliczności, o których mowa w art. 129 , art. 136 i art. 136 .
 
 **Art. 152².**
 
-1. W przypadku stwierdzenia braku warunków wymaganych do uznania na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego z przyczyn, o których mowa w art. 129 1 , art. 136 1 , art. 138 ust. 3 i 4 oraz art. 141, Urząd Patentowy przekazuje do Biura Międzynarodowego, w trybie, formie i języku przewidzianych w Porozumieniu lub Protokole, notę, w której zawiadamia o powodach uniemożliwiających uznanie na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego (wstępna odmowa uznania ochrony), a także wyznacza uprawnionemu z rejestracji międzynarodowego znaku towarowego termin do zajęcia stanowiska w sprawie.
+1. W przypadku stwierdzenia braku warunków wymaganych do uznania na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego z przyczyn, o których mowa w art. 129 , art. 136 , art. 138 ust. 3 i 4 oraz art. 141, Urząd Patentowy przekazuje do Biura Międzynarodowego, w trybie, formie i języku przewidzianych w Porozumieniu lub Protokole, notę, w której zawiadamia o powodach uniemożliwiających uznanie na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego (wstępna odmowa uznania ochrony), a także wyznacza uprawnionemu z rejestracji międzynarodowego znaku towarowego termin do zajęcia stanowiska w sprawie.
 
 2. Po upływie terminu wskazanego w ust. 1 Urząd Patentowy wydaje decyzję w sprawie uznania na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego (decyzja w sprawie uznania ochrony), chyba że wniesiono sprzeciw, o którym mowa w art. 152 ust. 1.
 
-**Art. 152³.** W przypadku gdy brak warunków wymaganych do uznania na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego z przyczyn, o których mowa w art. 129 1 , art. 136 1 , art. 138 ust. 3 i 4 oraz art. 141, dotyczy tylko niektórych towarów, Urząd Patentowy wydaje decyzję o odmowie uznania ochrony dla tych towarów. Przepis art. 152 ust. 1 stosuje się odpowiednio.
+**Art. 152³.** W przypadku gdy brak warunków wymaganych do uznania na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego z przyczyn, o których mowa w art. 129 , art. 136 , art. 138 ust. 3 i 4 oraz art. 141, dotyczy tylko niektórych towarów, Urząd Patentowy wydaje decyzję o odmowie uznania ochrony dla tych towarów. Przepis art. 152 ust. 1 stosuje się odpowiednio.
 
 **Art. 152⁴.** (uchylony)
 
@@ -1399,17 +1397,17 @@ Przepisy przejściowe i końcowe
 
 2. W przypadku wniesienia sprzeciwu wobec wyznaczenia na terytorium Rzeczypospolitej Polskiej międzynarodowego znaku towarowego, Urząd Patentowy przekazuje do Biura Międzynarodowego, w trybie, formie i języku przewidzianych w Porozumieniu lub Protokole, notę o powodach mogących uniemożliwić uznanie ochrony w całości lub części (wstępna odmowa uznania ochrony oparta na sprzeciwie).
 
-3. Do postępowania w sprawie sprzeciwu wobec wyznaczenia na terytorium Rzeczypospolitej Polskiej międzynarodowego znaku towarowego przepisy art. 152 ust. 2–7 oraz art. 152 18 –152 stosuje się odpowiednio.
+3. Do postępowania w sprawie sprzeciwu wobec wyznaczenia na terytorium Rzeczypospolitej Polskiej międzynarodowego znaku towarowego przepisy art. 152 ust. 2–7 oraz art. 152 –152 stosuje się odpowiednio.
 
 **Art. 152⁶b.**
 
-1. Po bezskutecznym upływie terminu na wniesienie sprzeciwu, o którym mowa w art. 152 ust. 1, Urząd Patentowy wydaje decyzję o uznaniu na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego (decyzja o uznaniu ochrony), chyba że stwierdził brak warunków wymaganych do uznania na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego, z przyczyn, o których mowa w art. 129 1 , art. 136 1 , art. 138 ust. 3 i 4 oraz art. 141. Decyzję tę Urząd Patentowy przekazuje do Biura Międzynarodowego wraz z notą, w terminach wskazanych w Porozumieniu lub Protokole. Tryb przekazania, formę i język noty reguluje Porozumienie lub Protokół.
+1. Po bezskutecznym upływie terminu na wniesienie sprzeciwu, o którym mowa w art. 152 ust. 1, Urząd Patentowy wydaje decyzję o uznaniu na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego (decyzja o uznaniu ochrony), chyba że stwierdził brak warunków wymaganych do uznania na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego, z przyczyn, o których mowa w art. 129 , art. 136 , art. 138 ust. 3 i 4 oraz art. 141. Decyzję tę Urząd Patentowy przekazuje do Biura Międzynarodowego wraz z notą, w terminach wskazanych w Porozumieniu lub Protokole. Tryb przekazania, formę i język noty reguluje Porozumienie lub Protokół.
 
 2. Po prawomocnym zakończeniu wszystkich postępowań w sprawie sprzeciwu, Urząd Patentowy odmawia uznania na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego w zakresie, w którym sprzeciwy uznane zostały za zasadne, a w pozostałym zakresie uznaje na terytorium Rzeczypospolitej Polskiej ochronę międzynarodowego znaku towarowego.
 
 **Art. 152⁶c.**
 
-1. Jeżeli Urząd Patentowy nie stwierdził przeszkód do udzielenia prawa ochronnego, o których mowa w art. 129 i art. 136 1 , oraz spełnione zostały warunki, o których mowa w art. 138 ust. 3 i 4 oraz art. 141, a także nie wniesiono sprzeciwu, o którym mowa w art. 152 ust. 1, wydaje, w terminach wskazanych w Porozumieniu lub Protokole, decyzję o uznaniu ochrony, którą przekazuje do Biura Międzynarodowego wraz z notą, której tryb przekazania, formę i język przewiduje Porozumienie lub Protokół.
+1. Jeżeli Urząd Patentowy nie stwierdził przeszkód do udzielenia prawa ochronnego, o których mowa w art. 129 i art. 136 , oraz spełnione zostały warunki, o których mowa w art. 138 ust. 3 i 4 oraz art. 141, a także nie wniesiono sprzeciwu, o którym mowa w art. 152 ust. 1, wydaje, w terminach wskazanych w Porozumieniu lub Protokole, decyzję o uznaniu ochrony, którą przekazuje do Biura Międzynarodowego wraz z notą, której tryb przekazania, formę i język przewiduje Porozumienie lub Protokół.
 
 2. W przypadku, o którym mowa w ust. 1, decyzji o uznaniu ochrony nie doręcza się uprawnionemu.
 
@@ -1441,7 +1439,7 @@ Przepisy przejściowe i końcowe
 
 **Art. 152¹⁵.**
 
-1. Do stwierdzenia wygaśnięcia na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego przepisy art. 169–172 stosuje się odpowiednio.
+1. Do stwierdzenia wygaśnięcia na terytorium Rzeczypospolitej Polskiej ochrony międzynarodowego znaku towarowego przepisy art. 169– 172 stosuje się odpowiednio.
 
 2. Okres, o którym mowa w art. 169 ust. 1 pkt 1, rozpoczyna swój bieg od dnia:
 
@@ -1505,7 +1503,7 @@ Przepisy przejściowe i końcowe
 
 **Art. 152²².**
 
-1. Od decyzji Urzędu Patentowego wydanej po rozpatrzeniu sprzeciwu stronom służy wniosek o ponowne rozpatrzenie sprawy. Przepisy art. 244–245, art. 248 i art. 249 stosuje się odpowiednio.
+1. Od decyzji Urzędu Patentowego wydanej po rozpatrzeniu sprzeciwu stronom służy wniosek o ponowne rozpatrzenie sprawy. Przepisy art. 244– 245, art. 248 i art. 249 stosuje się odpowiednio.
 
 2. Nowe fakty i dowody mogą być powołane tylko jeżeli ich powołanie nie było wcześniej możliwe albo potrzeba ich powołania wynikła później.
 
@@ -1632,7 +1630,7 @@ Przepisy przejściowe i końcowe
 
 **Art. 164.**
 
-1. Prawo ochronne na znak towarowy może być unieważnione na wniosek, w całości lub części, jeżeli nie zostały spełnione warunki wymagane do uzyskania tego prawa z przyczyn, o których mowa w art. 129 1 , art. 136 oraz art. 136 3 , i w przypadku istnienia wcześniejszego prawa, o którym mowa w art. 132 ust. 1–3.
+1. Prawo ochronne na znak towarowy może być unieważnione na wniosek, w całości lub części, jeżeli nie zostały spełnione warunki wymagane do uzyskania tego prawa z przyczyn, o których mowa w art. 129 , art. 136 oraz art. 136 , i w przypadku istnienia wcześniejszego prawa, o którym mowa w art. 132 ust. 1–3.
 
 2. W przypadku gdy podstawą wniosku jest wcześniejsze prawo, o którym mowa w art. 129 ust. 4 lub art. 132 ust. 1–3, na prawo to może powoływać się jedynie uprawniony z tego prawa oraz osoba uprawniona do wykonywania praw wynikających z tego prawa. Przepis art. 133 stosuje się odpowiednio.
 
@@ -1653,7 +1651,7 @@ Przepisy przejściowe i końcowe
 - **2)** wcześniejszy znak towarowy nie nabrał jeszcze wystarczająco odróżniającego charakteru, aby możliwe było stwierdzenie ryzyka wprowadzenia odbiorców w błąd, o którym mowa w art. 132 ust. 1 pkt 3, o ile przepis ten stanowi podstawę wniosku o unieważnienie;
 - **3)** wcześniejszy znak towarowy nie uzyskał jeszcze renomy, o której mowa w art. 132 ust. 1 pkt 4, o ile przepis ten stanowi podstawę wniosku o unieważnienie.
 
-4. W przypadku gdy podstawą wniosku o unieważnienie prawa ochronnego na wspólny znak towarowy lub znak towarowy gwarancyjny jest art. 136 lub art. 136 3 , Urząd Patentowy odmawia unieważnienia prawa ochronnego na wspólny znak towarowy lub znak towarowy gwarancyjny, jeżeli po zmianie przez uprawnionego regulaminu używania znaku są spełnione warunki, o których mowa w tych przepisach.
+4. W przypadku gdy podstawą wniosku o unieważnienie prawa ochronnego na wspólny znak towarowy lub znak towarowy gwarancyjny jest art. 136 lub art. 136 , Urząd Patentowy odmawia unieważnienia prawa ochronnego na wspólny znak towarowy lub znak towarowy gwarancyjny, jeżeli po zmianie przez uprawnionego regulaminu używania znaku są spełnione warunki, o których mowa w tych przepisach.
 
 **Art. 166.**
 
@@ -2385,7 +2383,7 @@ Przepisy przejściowe i końcowe
 
 2. Przepisów Kodeksu postępowania administracyjnego o wznowieniu postępowania i stwierdzeniu nieważności decyzji nie stosuje się, jeżeli okoliczności uzasadniające wznowienie postępowania bądź stwierdzenie nieważności decyzji mogą być podniesione w sporze o unieważnienie udzielonego patentu, dodatkowego prawa ochronnego, prawa ochronnego lub prawa z rejestracji.
 
-**Art. 253¹.** Przy ocenie spełniania warunków wymaganych do uzyskania patentu, prawa ochronnego, dodatkowego prawa ochronnego i prawa z rejestracji nie stosuje się dowodu z opinii biegłego, chyba że Urząd Patentowy uzna taki dowód za niezbędny.
+**Art. 2531.** Przy ocenie spełniania warunków wymaganych do uzyskania patentu, prawa ochronnego, dodatkowego prawa ochronnego i prawa z rejestracji nie stosuje się dowodu z opinii biegłego, chyba że Urząd Patentowy uzna taki dowód za niezbędny.
 
 **Art. 254.** Na prawomocne orzeczenie Urzędu Patentowego, kończące postępowanie w sprawie, a rażąco naruszające prawo, Prezes Urzędu Patentowego, Prokurator Generalny Rzeczypospolitej Polskiej oraz Rzecznik Praw Obywatelskich mogą wnieść skargę do sądu administracyjnego w terminie 6 miesięcy od dnia doręczenia stronie orzeczenia.
 
@@ -2448,7 +2446,7 @@ Przepisy przejściowe i końcowe
 
 1. Po upływie terminu wyznaczonego stronie do udzielenia odpowiedzi na wniosek Urząd Patentowy wyznacza termin rozprawy, o czym zawiadamia strony lub ich pełnomocników, doręczając im jednocześnie odpis odpowiedzi na wniosek, jeżeli została udzielona.
 
-2. W sprawach wymienionych w art. 255 ust. 6, w art. 255 4 , w art. 255 ust. 2, w art. 255 ust. 3, a także w przypadku przywrócenia terminu określonego w art. 255 ust. 6, Urząd Patentowy może orzekać na posiedzeniach niejawnych.
+2. W sprawach wymienionych w art. 255 ust. 6, w art. 255 , w art. 255 ust. 2, w art. 255 ust. 3, a także w przypadku przywrócenia terminu określonego w art. 255 ust. 6, Urząd Patentowy może orzekać na posiedzeniach niejawnych.
 
 3. W zawiadomieniu o rozprawie określa się termin, miejsce i przedmiot rozprawy.
 
@@ -2549,7 +2547,7 @@ Przepisy przejściowe i końcowe
 
 ## TYTUŁ VIII Urząd Patentowy
 
-### DZIAŁ I Zadania i organizacja Urzędu Patentowego (oznaczenie rozdziału 1 i tytuł – uchylone)
+### DZIAŁ I Zadania i organizacja Urzędu Patentowego
 
 **Art. 259.** Centralnym organem administracji rządowej w sprawach z zakresu własności przemysłowej jest Urząd Patentowy Rzeczypospolitej Polskiej.
 
@@ -2883,7 +2881,7 @@ Przepisy przejściowe i końcowe
 
 12. Ograniczenie w zakresie rozwiązywania stosunku pracy z ekspertem nie dotyczy odwołania z dodatkowej funkcji, o której mowa w art. 264 ust. 3.
 
-#### Rozdział 4 (uchylony)
+#### Rozdział 4
 
 ### DZIAŁ IV Kolegia orzekające do spraw spornych
 
@@ -3064,7 +3062,7 @@ Przepisy przejściowe i końcowe
 - **1)** jako nazwy handlowej lub nazwy przedsiębiorstwa albo jako części tych nazw, chyba że pozostaje ono bez wpływu na możliwość odróżnienia towarów w obrocie;
 - **2)** w reklamie stanowiącej czyn nieuczciwej konkurencji zgodnie z art. 16 ust. 3 i 4 ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji (Dz. U. z 2022 r. poz. 1233).
 
-3. Z roszczeniami, o których mowa w ust. 1, można wystąpić również przeciwko osobie, która tylko wprowadza do obrotu oznaczone już znakiem towarowym towary, jeżeli nie pochodzą one od uprawnionego albo osoby, która miała jego zezwolenie na używanie znaku towarowego, jak również przeciwko osobie, z usług której korzystano przy naruszeniu prawa ochronnego na znak towarowy. Przepisu nie stosuje się do osoby, której odpowiedzialność jest wyłączona na podstawie art. 12–15 ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną.
+3. Z roszczeniami, o których mowa w ust. 1, można wystąpić również przeciwko osobie, która tylko wprowadza do obrotu oznaczone już znakiem towarowym towary, jeżeli nie pochodzą one od uprawnionego albo osoby, która miała jego zezwolenie na używanie znaku towarowego, jak również przeciwko osobie, z usług której korzystano przy naruszeniu prawa ochronnego na znak towarowy. Przepisu nie stosuje się do osoby, której odpowiedzialność jest wyłączona na podstawie art. 4–6 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2022/2065 z dnia 19 października 2022 r. w sprawie jednolitego rynku usług cyfrowych oraz zmiany dyrektywy 2000/31/WE (akt o usługach cyfrowych) (Dz. Urz. UE L 277 z 27.10.2022, str. 1, z późn. zm.).
 
 3. W postępowaniu w sprawie naruszenia prawa ochronnego na znak towarowy uprawnionemu nie przysługuje prawo zakazania używania później zarejestrowanego znaku towarowego, jeżeli ten późniejszy znak towarowy nie mógłby zostać unieważniony na podstawie art. 165 ust. 1 i 3 lub art. 166 ust. 3.
 
@@ -3158,7 +3156,9 @@ Przepisy przejściowe i końcowe
 
 2. Do stosunków prawnych powstałych przed dniem wejścia w życie ustawy stosuje się przepisy dotychczasowe.
 
-3. Ustawowe warunki wymagane do uzyskania patentu, prawa ochronnego albo prawa z rejestracji ocenia się według przepisów obowiązujących w dniu zgłoszenia wynalazku, wzoru użytkowego, znaku towarowego albo topografii układów scalonych w Urzędzie Patentowym. Jednakże do zgłoszeń wynalazków i wzorów użytkowych, nierozpatrzonych przed dniem wejścia w życie ustawy, stosuje się przepis art. 37 ust. 2.
+3. Ustawowe warunki wymagane do uzyskania patentu, prawa ochronnego albo prawa z rejestracji ocenia się według przepisów obowiązujących w dniu zgłoszenia wynalazku, wzoru użytkowego, znaku towarowego albo topografii układów scalonych w Urzędzie Patentowym. Jednakże do zgłoszeń wynalazków i wzorów użytkowych, nierozpatrzonych przed dniem wejścia w życie ustawy, stosuje się przepis art. 37 ust.
+
+2.
 
 **Art. 316.**
 
@@ -3218,5 +3218,5 @@ Przepisy przejściowe i końcowe
 - **4)** ustawa z dnia 31 maja 1962 r. o Urzędzie Patentowym Rzeczypospolitej Polskiej (Dz. U. z 1993 r. poz. 118);
 - **5)** przepisy art. 5–7 ustawy z dnia 30 października 1992 r. o zmianie ustawy o wynalazczości i ustawy o Urzędzie Patentowym Rzeczypospolitej Polskiej (Dz. U. z 1993 r. poz. 14).
 
-**Art. 327.** Ustawa wchodzi w życie po upływie 3 miesięcy od dnia ogłoszenia .
+**Art. 327.** Ustawa wchodzi w życie po upływie 3 miesięcy od dnia ogłoszenia
 

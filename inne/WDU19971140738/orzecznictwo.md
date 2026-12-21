@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 25 czerwca 1997 r. o świadku koronnym.*
 
-Łącznie: **90** orzeczeń
+Łącznie: **91** orzeczeń
 (pominięto 23 orzeczeń sądów rejonowych)
 
 ## art. 1 (12)
@@ -28,7 +28,7 @@ Orzeczenia powołujące: *Ustawa z dnia 25 czerwca 1997 r. o świadku koronnym.*
 - 2014-05-28 | SO | [II AKa 368/13](https://www.saos.org.pl/judgments/147843) | Wyrok
 - 2013-07-04 | SO | [II AKa 161/13](https://www.saos.org.pl/judgments/139928) | Wyrok
 
-## art. 3 (18)
+## art. 3 (19)
 
 - 2015-06-09 | TK | [Ts 24/14](https://www.saos.org.pl/judgments/206835) | Postanowienie ★
 - 2014-10-10 | TK | [Ts 24/14](https://www.saos.org.pl/judgments/206526) | Postanowienie ★
@@ -47,6 +47,7 @@ Orzeczenia powołujące: *Ustawa z dnia 25 czerwca 1997 r. o świadku koronnym.*
 - 2013-07-04 | SO | [II AKa 161/13](https://www.saos.org.pl/judgments/139928) | Wyrok
 - 2012-09-19 | SO | [II AKa 218/12](https://www.saos.org.pl/judgments/409351) | Wyrok
 - 2012-09-19 | SO | [II AKa 218/12](https://www.saos.org.pl/judgments/135740) | Wyrok
+- 2010-02-18 | SO | [II AKa 205/09](https://www.saos.org.pl/judgments/550541) | Wyrok
 - 2016-05-05 | SO | [II K 54/11](https://www.saos.org.pl/judgments/331602) | Wyrok
 
 ## art. 4 (11)

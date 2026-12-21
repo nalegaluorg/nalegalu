@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2023-03-09 |
 | Data wydania | 2023-04-05 |
-| Ostatnia zmiana | 2025-08-27 |
+| Ostatnia zmiana | 2026-08-03 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230000650) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/650/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -41,9 +41,10 @@ source: pdf
 **Art. 2.** Użyte w ustawie określenia oznaczają:
 
 - **1)** diagnostyka onkologiczna – świadczenia opieki zdrowotnej mające na celu rozpoznanie nowotworu i określenie stopnia jego zaawansowania, wraz z oceną stanu ogólnego mającą na celu zapewnienie informacji niezbędnych do planowania leczenia onkologicznego, w przypadku gdy lekarz stwierdził podejrzenie nowotworu;
+- **1a)** ciągłość opieki onkologicznej – koordynowany proces udzielania świadczeń opieki zdrowotnej w ramach opieki onkologicznej oraz dalsze leczenie w ramach podstawowej opieki zdrowotnej w rozumieniu art. 2 ustawy z dnia 27 października 2017 r. o podstawowej opiece zdrowotnej (Dz. U. z 2025 r. poz. 515 oraz z 2026 r. poz. 791);
 - **2)** jednostkowe dane medyczne – jednostkowe dane medyczne w rozumieniu art. 2 pkt 7 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia (Dz. U. z 2023 r. poz. 2465);
-- **3)** kluczowe wskaźniki jakości opieki onkologicznej – wskaźniki, których osiągnięcie będzie warunkowało możliwość udzielania świadczeń opieki zdrowotnej w danym obszarze w danym rozpoznaniu, wybrane spośród wskaźników jakości opieki onkologicznej określonych w przepisach wydanych na podstawie art. 17 ust. 2 i 3;
-- **4)** koordynator – osobę zatrudnioną na podstawie stosunku pracy lub innego niż stosunek pracy stosunku prawnego w Specjalistycznym Ośrodku Leczenia Onkologicznego, o którym mowa w art. 3 ust. 2 pkt 1, do której zadań należy udzielanie świadczeniobiorcy informacji o organizacji diagnostyki onkologicznej i leczenia onkologicznego oraz ich koordynacja na poszczególnych etapach opieki onkologicznej;
+- **3)** kluczowe wskaźniki jakości opieki onkologicznej – wskaźniki, których osiągnięcie będzie warunkowało możliwość udzielania świadczeń opieki zdrowotnej w danym obszarze w danym rozpoznaniu, wybrane spośród wskaźników jakości opieki onkologicznej, określone w przepisach wydanych na podstawie art. 17 ust. 2;
+- **4)** koordynator opieki onkologicznej – osobę odpowiedzialną za udzielanie świadczeniobiorcy objętemu opieką onkologiczną informacji o organizacji diagnostyki onkologicznej i leczenia onkologicznego oraz za ich koordynację na poszczególnych etapach opieki onkologicznej, zatrudnioną na podstawie stosunku pracy lub innego stosunku prawnego w Specjalistycznym Ośrodku Leczenia Onkologicznego;
 - **5)** leczenie onkologiczne – świadczenia opieki zdrowotnej mające na celu wyleczenie choroby nowotworowej lub leczenie paliatywne;
 - **6)** lekarz podstawowej opieki zdrowotnej – lekarza, o którym mowa w art. 6 ust. 1 i 2 ustawy z dnia 27 października 2017 r. o podstawowej opiece zdrowotnej (Dz. U. z 2022 r. poz. 2527);
 - **7)** miernik – cechę podlegającą pomiarowi, która będzie używana do obliczania wskaźnika jakości opieki onkologicznej; informacje dotyczące miernika mogą zawierać określenie technik pomiarowych, używanych narzędzi lub sposobu i miejsca gromadzenia danych pomiarowych, w określonym miejscu i czasie;
@@ -53,9 +54,9 @@ source: pdf
     - **b)** świadczeń opieki zdrowotnej udzielanych osobom poniżej 18. roku życia,
     - **c)** świadczeń opieki zdrowotnej udzielanych w ramach przyjęcia w trybie nagłym;
 
-- **10)** Ośrodek Kooperacyjny – podmiot wykonujący działalność leczniczą inny niż Specjalistyczny Ośrodek Leczenia Onkologicznego realizujący opiekę onkologiczną w zakresie świadczeń opieki zdrowotnej, o którym mowa w art. 15 ust. 2 pkt 2 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych;
-- **11)** plan leczenia onkologicznego – element dokumentacji medycznej prowadzonej w postaci elektronicznej ustalany w oparciu o kluczowe zalecenia, o których mowa w art. 24 ust. 1, na potrzeby określenia indywidualnego postępowania leczniczego dla świadczeniobiorcy objętego opieką onkologiczną, zawierający dane, o których mowa w art. 40 ust. 4 pkt 1, oraz jednostkowe dane medyczne, sporządzany przez lekarza prowadzącego opiekę onkologiczną nad pacjentem na podstawie ustaleń wielodyscyplinarnego zespołu terapeutycznego;
-- **12)** podmiot wykonujący działalność leczniczą – podmiot wykonujący działalność leczniczą w rozumieniu art. 2 ust. 1 pkt 5 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2024 r. poz. 799);
+- **10)** Ośrodek Kooperacyjny – podmiot leczniczy inny niż Specjalistyczny Ośrodek Leczenia Onkologicznego realizujący opiekę onkologiczną w zakresie świadczeń opieki zdrowotnej, o którym mowa w art. 15 ust. 2 pkt 2 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych;
+- **11)** plan leczenia onkologicznego – elektroniczną dokumentację medyczną, ustaloną zgodnie z kluczowymi zaleceniami, o których mowa w art. 24 ust. 1, na potrzeby określenia indywidualnego postępowania leczniczego dla świadczeniobiorcy objętego opieką onkologiczną, zawierającą dane, o których mowa w art. 40 ust. 4 pkt 1, oraz jednostkowe dane medyczne, sporządzaną przez lekarza prowadzącego opiekę onkologiczną nad świadczeniobiorcą na podstawie ustaleń wielodyscyplinarnego zespołu terapeutycznego, opatrzoną podpisem lekarza, o którym mowa w art. 40 ust. 4 pkt 6 lit. a, w momencie jej wystawienia oraz każdorazowo w przypadku zmiany planu leczenia;
+- **12)** podmiot leczniczy – podmiot leczniczy w rozumieniu art. 4 ust. 1 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej (Dz. U. z 2026 r. poz. 156 i 972);
 - **13)** podstawowa opieka zdrowotna – podstawową opiekę zdrowotną w rozumieniu art. 2 ustawy z dnia 27 października 2017 r. o podstawowej opiece zdrowotnej;
 - **14)** program zdrowotny – program zdrowotny w rozumieniu art. 5 pkt 30 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych;
 - **15)** system KSO – system Krajowej Sieci Onkologicznej w rozumieniu art. 11a ust. 1 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia;
@@ -69,7 +70,7 @@ source: pdf
 
 **Art. 3.**
 
-1. Krajową Sieć Onkologiczną tworzą podmioty wykonujące działalność leczniczą zakwalifikowane do danego poziomu zabezpieczenia opieki onkologicznej tej sieci zgodnie z przepisami ustawy.
+1. Krajową Sieć Onkologiczną tworzą podmioty lecznicze zakwalifikowane do danego poziomu zabezpieczenia opieki onkologicznej tej sieci zgodnie z przepisami ustawy.
 
 2. Krajowa Sieć Onkologiczna obejmuje następujące poziomy zabezpieczenia opieki onkologicznej:
 
@@ -82,37 +83,36 @@ source: pdf
 
 **Art. 4.**
 
-1. SOLO jest podmiotem wykonującym działalność leczniczą w rodzaju stacjonarne i całodobowe świadczenia zdrowotne szpitalne, o którym mowa w art. 8 pkt 1 lit. a ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej, realizującym opiekę onkologiczną.
+1. SOLO jest podmiotem leczniczym w rodzaju stacjonarne i całodobowe świadczenia zdrowotne szpitalne, o którym mowa w art. 8 pkt 1 lit. a ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej, zakwalifikowanym do Krajowej Sieci Onkologicznej w zakresie zakładu leczniczego realizującego opiekę onkologiczną.
 
 2. SOLO udziela świadczeń opieki zdrowotnej zgodnie z kluczowymi zaleceniami, o których mowa w art. 24 ust. 1, oraz planami leczenia onkologicznego.
 
 3. W strukturze organizacyjnej SOLO II poziomu albo SOLO III poziomu może funkcjonować Ośrodek Satelitarny:
 
 - **1)** zlokalizowany poza siedzibą główną tego podmiotu albo
-- **2)** zorganizowany w ramach innego podmiotu wykonującego działalność leczniczą na podstawie umowy z SOLO II poziomu albo SOLO III poziomu, zlokalizowany na obszarze tego samego województwa – będący jednostką organizacyjną udzielającą świadczeń diagnostyki onkologicznej lub leczenia onkologicznego z obszaru leczenia zabiegowego chirurgicznego lub chemioterapii i innych metod leczenia systemowego lub radioterapii onkologicznej.
+- **2)** zorganizowany w ramach innego podmiotu leczniczego na podstawie umowy z SOLO II poziomu albo SOLO III poziomu, zlokalizowany na obszarze tego samego województwa – będący jednostką organizacyjną udzielającą świadczeń diagnostyki onkologicznej lub leczenia onkologicznego z obszaru leczenia zabiegowego chirurgicznego lub chemioterapii i innych metod leczenia systemowego lub radioterapii onkologicznej.
 
 4. W strukturze SOLO II poziomu i SOLO III poziomu może funkcjonować Centrum Kompetencji wyspecjalizowane w diagnostyce onkologicznej i leczeniu onkologicznym określonego rodzaju nowotworu lub grupy nowotworów, zapewniające kompleksową realizację procesu diagnostyki onkologicznej, leczenia onkologicznego i monitorowania, w ramach którego jest realizowana wielospecjalistyczna opieka nad świadczeniobiorcą, w zakresie, o którym mowa w art. 15 ust. 2 pkt 2, 3, 15, 16 i 17a ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych.
 
-**Art. 5.** Podmioty wykonujące działalność leczniczą niewchodzące w skład Krajowej Sieci Onkologicznej nie są uprawnione do realizacji opieki onkologicznej w ramach zawartej z Funduszem umowy o udzielanie świadczeń opieki zdrowotnej.
+**Art. 5.** Podmioty lecznicze niewchodzące w skład Krajowej Sieci Onkologicznej nie są uprawnione do realizacji opieki onkologicznej w ramach zawartej z Funduszem umowy o udzielanie świadczeń opieki zdrowotnej.
 
 **Art. 6.**
 
-1. SOLO I poziomu jest podmiotem wykonującym działalność leczniczą zapewniającym udzielanie świadczeń opieki zdrowotnej w jednym z trzech obszarów:
+1. SOLO I poziomu spełnia kryteria, o których mowa w art. 13 ust. 1, oraz kryteria określone w przepisach wydanych na podstawie art. 13 ust. 3, w jednym z trzech obszarów:
 
 - **1)** leczenie zabiegowe chirurgiczne,
 - **2)** chemioterapia i inne metody leczenia systemowego,
-- **3)** radioterapia onkologiczna – oraz współpracującym z SOLO III poziomu.
+- **3)** radioterapia onkologiczna – oraz współpracuje z SOLO III poziomu.
 
 2. SOLO I poziomu:
 
-- **1)** realizuje plan leczenia onkologicznego świadczeniobiorcy objętego opieką onkologiczną, ustalony przez wielodyscyplinarny zespół terapeutyczny, o którym mowa w art. 8 ust. 2 pkt 1, i przekazuje informacje o jego realizacji do SOLO III poziomu;
-- **2)** wyznacza koordynatora;
-- **3)** zapewnia świadczeniobiorcom możliwość umawiania oraz zmiany terminu udzielania świadczeń opieki onkologicznej za pośrednictwem systemów teleinformatycznych lub systemów łączności;
-- **4)** prowadzi systematyczną ocenę satysfakcji świadczeniobiorców w sposób ustrukturyzowany, na podstawie anonimowych ankiet oceny satysfakcji świadczeniobiorców, o których mowa w art. 22 ust. 2 pkt 7.
+- **1)** organizuje wielodyscyplinarny zespół terapeutyczny dla świadczeniobiorcy objętego opieką onkologiczną SOLO I poziomu we współpracy z SOLO III poziomu;
+- **2)** realizuje plan leczenia onkologicznego świadczeniobiorcy objętego opieką onkologiczną SOLO I poziomu, ustalony przez wielodyscyplinarny zespół terapeutyczny, o którym mowa w pkt 1, i zaopiniowany przez SOLO III poziomu, oraz przekazuje niezwłocznie po każdym zakończonym etapie leczenia informacje o jego realizacji do SOLO III poziomu;
+- **3)** wyznacza koordynatora opieki onkologicznej.
 
 **Art. 7.**
 
-1. SOLO II poziomu jest podmiotem wykonującym działalność leczniczą zapewniającym udzielanie świadczeń opieki zdrowotnej w dwóch z trzech obszarów:
+1. SOLO II poziomu spełnia kryteria, o których mowa w art. 13 ust. 1, oraz kryteria określone w przepisach wydanych na podstawie art. 13 ust. 3, w dwóch z trzech obszarów:
 
 - **1)** leczenie zabiegowe chirurgiczne;
 - **2)** chemioterapia i inne metody leczenia systemowego;
@@ -120,15 +120,13 @@ source: pdf
 
 2. SOLO II poziomu:
 
-- **1)** organizuje wielodyscyplinarne zespoły terapeutyczne dla świadczeniobiorców objętych opieką onkologiczną SOLO II poziomu;
+- **1)** organizuje wielodyscyplinarny zespół terapeutyczny dla świadczeniobiorcy objętego opieką onkologiczną SOLO II poziomu;
 - **2)** realizuje plan leczenia onkologicznego świadczeniobiorcy objętego opieką onkologiczną SOLO II poziomu;
-- **3)** wyznacza koordynatora;
-- **4)** zapewnia świadczeniobiorcom możliwość umawiania oraz zmiany terminu udzielania świadczeń opieki onkologicznej za pośrednictwem systemów teleinformatycznych lub systemów łączności;
-- **5)** prowadzi systematyczną ocenę satysfakcji świadczeniobiorców w sposób ustrukturyzowany, na podstawie anonimowych ankiet oceny satysfakcji świadczeniobiorców, o których mowa w art. 22 ust. 2 pkt 7.
+- **3)** wyznacza koordynatora opieki onkologicznej.
 
 **Art. 8.**
 
-1. SOLO III poziomu jest podmiotem wykonującym działalność leczniczą zapewniającym udzielanie świadczeń opieki zdrowotnej w obszarach:
+1. SOLO III poziomu spełnia kryteria, o których mowa w art. 13 ust. 1, oraz kryteria określone w przepisach wydanych na podstawie art. 13 ust. 3, w obszarach:
 
 - **1)** leczenie zabiegowe chirurgiczne;
 - **2)** chemioterapia i inne metody leczenia systemowego;
@@ -136,34 +134,34 @@ source: pdf
 
 2. SOLO III poziomu:
 
-- **1)** organizuje wielodyscyplinarne zespoły terapeutyczne dla świadczeniobiorców objętych opieką onkologiczną:
-    - **a)** SOLO III poziomu oraz
-    - **b)** SOLO I poziomu, w miejscu udzielania świadczeń opieki zdrowotnej przez SOLO I poziomu lub za pośrednictwem systemów teleinformatycznych;
-
+- **1)** organizuje wielodyscyplinarny zespół terapeutyczny dla świadczeniobiorcy objętego opieką onkologiczną SOLO III poziomu;
 - **2)** realizuje plan leczenia onkologicznego świadczeniobiorcy objętego opieką onkologiczną SOLO III poziomu;
-- **3)** wyznacza koordynatora oraz udziela merytorycznego wsparcia koordynatorowi wyznaczonemu przez SOLO I poziomu;
-- **4)** zapewnia SOLO I poziomu i SOLO II poziomu możliwość skorzystania z porad i konsultacji, w tym za pośrednictwem systemów teleinformatycznych lub systemów łączności;
-- **5)** zapewnia świadczeniobiorcom możliwość umawiania oraz zmiany terminu udzielania świadczeń opieki onkologicznej za pośrednictwem systemów teleinformatycznych lub systemów łączności;
-- **6)** sprawuje nadzór nad realizacją planów leczenia onkologicznego przez SOLO I poziomu, w tym jest uprawniony do rekomendowania ich modyfikacji;
-- **7)** prowadzi systematyczną ocenę satysfakcji świadczeniobiorców w sposób ustrukturyzowany, na podstawie anonimowych ankiet oceny satysfakcji świadczeniobiorców, o których mowa w art. 22 ust. 2 pkt 7.
+- **3)** wyznacza koordynatora opieki onkologicznej;
+- **4)** udziela merytorycznego wsparcia koordynatorowi opieki onkologicznej wyznaczonemu przez SOLO I poziomu;
+- **5)** zapewnia SOLO I poziomu i SOLO II poziomu możliwość skorzystania z porad i konsultacji, w tym za pośrednictwem systemów teleinformatycznych lub systemów łączności;
+- **6)** opiniuje plan leczenia onkologicznego SOLO I poziomu i sprawuje nadzór nad realizacją tego planu, w tym jest uprawniony do rekomendowania jego modyfikacji;
+- **7)** współpracuje z SOLO I poziomu w zakresie organizacji wielodyscyplinarnego zespołu terapeutycznego dla świadczeniobiorcy objętego opieką onkologiczną przez SOLO I poziomu.
 
 **Art. 9.**
 
 1. Prezes Funduszu dokonuje:
 
-- **1)** kwalifikacji podmiotów wykonujących działalność leczniczą na dany poziom zabezpieczenia opieki onkologicznej Krajowej Sieci Onkologicznej określony w art. 3 ust. 2 na podstawie danych przetwarzanych w systemie KSO i kryteriów, o których mowa w art. 13 ust. 1 i 2, oraz kryteriów określonych w przepisach wydanych na podstawie art. 13 ust. 3;
-- **2)** weryfikacji spełniania przez podmioty wykonujące działalność leczniczą zakwalifikowane do Krajowej Sieci Onkologicznej kryteriów, o których mowa w art. 13 ust. 1 i 2, oraz kryteriów określonych w przepisach wydanych na podstawie art. 13 ust. 3, na podstawie danych przetwarzanych w systemie KSO.
+- **1)** kwalifikacji podmiotów leczniczych na dany poziom zabezpieczenia opieki onkologicznej Krajowej Sieci Onkologicznej określony w art. 3 ust. 2 na podstawie: o systemie informacji w ochronie zdrowia, oraz dedykowanych serwisach internetowych lub usługach informatycznych, o których mowa w przepisach wydanych na podstawie art. 137 ust. 2 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych,
+    - **a)** danych przetwarzanych w systemie KSO, Systemie RUM – NFZ, o którym mowa w art. 22 ust. 1 ustawy z dnia 28 kwietnia 2011 r.
+    - **b)** kryteriów, o których mowa w art. 13 ust. 1 i 2, oraz kryteriów określonych w przepisach wydanych na podstawie art. 13 ust. 3;
 
-2. W przypadku uzasadnionych wątpliwości co do spełniania przez podmiot wykonujący działalność leczniczą kryteriów, o których mowa w art. 13 ust. 1 i 2, oraz kryteriów określonych w przepisach wydanych na podstawie art. 13 ust. 3, Prezes Funduszu może wystąpić o opinię do Rady.
+- **2)** weryfikacji spełniania przez podmioty lecznicze zakwalifikowane do Krajowej Sieci Onkologicznej kryteriów, o których mowa w art. 13 ust. 1 i 2, oraz kryteriów określonych w przepisach wydanych na podstawie art. 13 ust. 3, na podstawie danych przetwarzanych w systemie KSO, Systemie RUM – NFZ, o którym mowa w art. 22 ust. 1 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia, oraz dedykowanych serwisach internetowych lub usługach informatycznych, o których mowa w przepisach wydanych na podstawie art. 137 ust. 2 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych.
 
-3. Kwalifikacja, o której mowa w ust. 1 pkt 1, i weryfikacja, o której mowa w ust. 1 pkt 2, dotyczy podmiotów wykonujących działalność leczniczą, które mają zawartą z Funduszem umowę o udzielanie świadczeń opieki zdrowotnej z zakresu opieki onkologicznej.
+2. W przypadku uzasadnionych wątpliwości co do spełniania przez podmiot leczniczy kryteriów, o których mowa w art. 13 ust. 1 i 2, oraz kryteriów określonych w przepisach wydanych na podstawie art. 13 ust. 3, Prezes Funduszu może wystąpić o opinię do Rady.
+
+3. Kwalifikacja, o której mowa w ust. 1 pkt 1, i weryfikacja, o której mowa w ust. 1 pkt 2, dotyczy podmiotów leczniczych, które mają zawartą z Funduszem umowę o udzielanie świadczeń opieki zdrowotnej z zakresu opieki onkologicznej.
 
 4. Prezes Funduszu, w dniu następującym po dniu zakończenia kwalifikacji, o której mowa w ust. 1 pkt 1, ogłasza w Biuletynie Informacji Publicznej na stronie podmiotowej Funduszu wykaz świadczeniodawców zakwalifikowanych do Krajowej Sieci Onkologicznej obejmujący, w podziale na województwa:
 
 - **1)** świadczeniodawców zakwalifikowanych jako SOLO I poziomu, SOLO II poziomu albo SOLO III poziomu wraz z Ośrodkami Satelitarnymi albo jako Ośrodki Kooperacyjne, z uwzględnieniem obszaru świadczeń realizowanych w ramach Krajowej Sieci Onkologicznej;
 - **2)** informację o tym, który SOLO III poziomu nadzoruje dane SOLO I poziomu, w przypadku gdy w danym województwie jest więcej ośrodków SOLO III poziomu niż jeden.
 
-5. Wykaz, o którym mowa w ust. 4, obowiązuje przez 2 lata od dnia następującego po dniu jego ogłoszenia.
+5. Wykaz, o którym mowa w ust. 4, obowiązuje przez 4 lata od dnia następującego po dniu jego ogłoszenia.
 
 **Art. 10.**
 
@@ -208,9 +206,9 @@ source: pdf
 
 1. Prezes Funduszu w przypadkach:
 
-- **1)** stwierdzenia niespełniania przez podmiot wykonujący działalność leczniczą kryteriów, o których mowa w art. 13 ust. 1 i 2, oraz kryteriów określonych w przepisach wydanych na podstawie art. 13 ust. 3, po ogłoszeniu wykazu, o którym mowa w art. 9 ust. 4 – usuwa podmiot wykonujący działalność leczniczą z tego wykazu albo kwalifikuje go na inny poziom zabezpieczenia opieki onkologicznej Krajowej Sieci Onkologicznej;
+- **1)** stwierdzenia niespełniania przez podmiot leczniczy kryteriów, o których mowa w art. 13 ust. 1 i 2, oraz kryteriów określonych w przepisach wydanych na podstawie art. 13 ust. 3, po ogłoszeniu wykazu, o którym mowa w art. 9 ust. 4 – usuwa podmiot leczniczy z tego wykazu albo kwalifikuje go na inny poziom zabezpieczenia opieki onkologicznej Krajowej Sieci Onkologicznej;
 - **2)** włączenia do Krajowej Sieci Onkologicznej nowych Ośrodków Satelitarnych lub wyłączenia Ośrodka Satelitarnego objętego wykazem – dokonuje odpowiedniej zmiany wykazu, o którym mowa w art. 9 ust. 4;
-- **3)** stwierdzenia nieosiągnięcia przez podmiot wykonujący działalność leczniczą wartości kluczowych wskaźników jakości opieki onkologicznej wskazanych w planie naprawczym Krajowej Sieci Onkologicznej, o którym mowa w art. 18 ust. 3 – usuwa podmiot wykonujący działalność leczniczą z wykazu, o którym mowa w art. 9 ust. 4.
+- **3)** stwierdzenia nieosiągnięcia przez podmiot leczniczy wartości minimalnej wszystkich kluczowych wskaźników jakości opieki onkologicznej wskazanych w planie naprawczym Krajowej Sieci Onkologicznej, o którym mowa w art. 18 ust. 3, albo nieopracowania tego planu w terminie określonym w tym przepisie, albo w przypadku negatywnej opinii Rady, o której mowa w art. 18 ust. 5 – usuwa podmiot leczniczy z wykazu, o którym mowa w art. 9 ust. 4.
 
 2. Do postępowania, o którym mowa w ust. 1, przepisy art. 10 stosuje się odpowiednio.
 
@@ -221,19 +219,19 @@ source: pdf
 
 **Art. 13.**
 
-1. Kryteriami warunkującymi przynależność podmiotu wykonującego działalność leczniczą do danego poziomu zabezpieczenia opieki onkologicznej Krajowej Sieci Onkologicznej, o którym mowa w art. 3 ust. 2 pkt 1, są:
+1. Kryteriami warunkującymi przynależność podmiotu leczniczego do danego poziomu zabezpieczenia opieki onkologicznej Krajowej Sieci Onkologicznej, o którym mowa w art. 3 ust. 2 pkt 1, są:
 
 - **1)** liczba i kwalifikacje personelu medycznego,
 - **2)** potencjał diagnostyczno-terapeutyczny zapewniający odpowiednią jakość i bezpieczeństwo udzielanych świadczeń gwarantowanych w rozumieniu art. 5 pkt 35 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych,
 - **3)** liczba i rodzaj wykonywanych procedur medycznych lub liczba świadczeniobiorców, którym są udzielane świadczenia opieki zdrowotnej – w obszarach, o których mowa w art. 6 ust. 1, art. 7 ust. 1 oraz art. 8 ust. 1.
 
-2. Na poziom zabezpieczenia opieki onkologicznej Krajowej Sieci Onkologicznej, o którym mowa w art. 3 ust. 2 pkt 2, kwalifikuje się podmioty wykonujące działalność leczniczą, które zawarły z Funduszem umowę, o której mowa w art. 9 ust. 3, w zakresie świadczeń opieki zdrowotnej, o którym mowa w art. 15 ust. 2 pkt 2 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych, udzielające porad specjalistycznych lub wykonujące diagnostykę onkologiczną obejmującą specjalistyczne badania obrazowe lub badania endoskopowe lub diagnostykę cytologiczną, lub diagnostykę genetyczną, lub oznaczenie poziomu hormonu, lub oznaczenie markera nowotworowego, lub świadczenia zabiegowe, lub inne badania diagnostyczne niezbędne do postawienia diagnozy onkologicznej lub kontynuacji procesu leczenia.
+2. Na poziom zabezpieczenia opieki onkologicznej Krajowej Sieci Onkologicznej, o którym mowa w art. 3 ust. 2 pkt 2, kwalifikuje się podmioty lecznicze, które zawarły z Funduszem umowę, o której mowa w art. 9 ust. 3, w zakresie świadczeń opieki zdrowotnej, o którym mowa w art. 15 ust. 2 pkt 2 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych, udzielające porad specjalistycznych lub wykonujące diagnostykę onkologiczną obejmującą specjalistyczne badania obrazowe lub badania endoskopowe lub diagnostykę cytologiczną, lub diagnostykę genetyczną, lub oznaczenie poziomu hormonu, lub oznaczenie markera nowotworowego, lub świadczenia zabiegowe, lub inne badania diagnostyczne niezbędne do postawienia diagnozy onkologicznej lub kontynuacji procesu leczenia.
 
-3. Minister właściwy do spraw zdrowia określi, w drodze rozporządzenia, szczegółowe kryteria warunkujące przynależność danego podmiotu wykonującego działalność leczniczą do danego poziomu zabezpieczenia opieki onkologicznej Krajowej Sieci Onkologicznej, o którym mowa w art. 3 ust. 2 pkt 1, na podstawie kryteriów, o których mowa w ust. 1, mając na uwadze konieczność zapewnienia ciągłości i kompleksowości udzielanych świadczeń opieki zdrowotnej w ramach danego poziomu zabezpieczenia opieki onkologicznej.
+3. Minister właściwy do spraw zdrowia określi, w drodze rozporządzenia, szczegółowe kryteria warunkujące przynależność danego podmiotu leczniczego do danego poziomu zabezpieczenia opieki onkologicznej Krajowej Sieci Onkologicznej, o którym mowa w art. 3 ust. 2 pkt 1, na podstawie kryteriów, o których mowa w ust. 1, mając na uwadze konieczność zapewnienia ciągłości i kompleksowości udzielanych świadczeń opieki zdrowotnej w ramach danego poziomu zabezpieczenia opieki onkologicznej.
 
 **Art. 14.**
 
-1. Weryfikacja, o której mowa w art. 9 ust. 1 pkt 2, jest dokonywana co 2 lata od dnia ogłoszenia wykazu, o którym mowa w art. 9 ust. 4.
+1. Weryfikacja, o której mowa w art. 9 ust. 1 pkt 2, jest dokonywana co 4 lata od dnia ogłoszenia wykazu, o którym mowa w art. 9 ust. 4.
 
 2. Wyniki weryfikacji, o której mowa w art. 9 ust. 1 pkt 2, decydują o:
 
@@ -246,94 +244,54 @@ source: pdf
 
 **Art. 15.**
 
-1. Podmiot wykonujący działalność leczniczą, który nie znajduje się w wykazie, o którym mowa w art. 9 ust. 4, może wystąpić do Prezesa Funduszu z wnioskiem o warunkową kwalifikację do Krajowej Sieci Onkologicznej, jeżeli spełnia odpowiednio kryteria, o których mowa w art. 13 ust. 1 pkt 1 i 2 – w przypadku SOLO poziomu I, SOLO poziomu II albo SOLO poziomu III, oraz art. 13 ust. 2 – w przypadku Ośrodka Kooperacyjnego.
+1. Podmiot leczniczy, który nie znajduje się w wykazie, o którym mowa w art. 9 ust. 4, może wystąpić do Prezesa Funduszu z wnioskiem o warunkową kwalifikację do Krajowej Sieci Onkologicznej, jeżeli spełnia odpowiednio kryteria, o których mowa w art. 13 ust. 1 pkt 1 i 2 – w przypadku SOLO poziomu I, SOLO poziomu II albo SOLO poziomu III, oraz art. 13 ust. 2 – w przypadku Ośrodka Kooperacyjnego.
 
 2. Do warunkowej kwalifikacji, o której mowa w ust. 1, stosuje się odpowiednio art. 9 ust. 1–4, art. 10 oraz art. 12.
 
 3. Po dokonaniu warunkowej kwalifikacji, o której mowa w ust. 1, Prezes Funduszu dokonuje odpowiedniej zmiany wykazu, o którym mowa w art. 9 ust. 4.
 
-4. Podmiot zakwalifikowany do Krajowej Sieci Onkologicznej warunkowo, u którego w trakcie weryfikacji, o której mowa w art. 9 ust. 1 pkt 2, nie zostanie potwierdzone spełnienie kryteriów, o których mowa w art. 13 ust. 1 i 2, oraz kryteriów określonych w przepisach wydanych na podstawie art. 13 ust. 3, podlega wyłączeniu z Krajowej Sieci Onkologicznej i ma prawo złożyć wniosek o kolejną warunkową kwalifikację nie wcześniej niż po upływie 2 lat od dnia ogłoszenia wykazu, o którym mowa w art. 14 ust. 3.
+4. Podmiot zakwalifikowany do Krajowej Sieci Onkologicznej warunkowo, u którego w trakcie weryfikacji, o której mowa w art. 9 ust. 1 pkt 2, nie zostanie potwierdzone spełnienie kryteriów, o których mowa w art. 13 ust. 1 i 2, oraz kryteriów określonych w przepisach wydanych na podstawie art. 13 ust. 3, podlega wyłączeniu z Krajowej Sieci Onkologicznej i ma prawo złożyć wniosek o kolejną warunkową kwalifikację nie wcześniej niż po upływie 4 lat od dnia ogłoszenia wykazu, o którym mowa w art. 14 ust. 3.
 
-**Art. 16.** Wielodyscyplinarne zespoły terapeutyczne, o których mowa w art. 7 ust. 2 pkt 1 oraz art. 8 ust. 2 pkt 1, mogą ustalać plan leczenia onkologicznego za pośrednictwem systemów teleinformatycznych, przy użyciu urządzeń technicznych umożliwiających przeprowadzenie tej czynności na odległość, pod warunkiem jej przeprowadzenia w czasie rzeczywistym, za pośrednictwem transmisji audiowizualnej.
+**Art. 16.** Wielodyscyplinarne zespoły terapeutyczne, o których mowa w art. 6 ust. 2 pkt 1, art. 7 ust. 2 pkt 1 oraz art. 8 ust. 2 pkt 1, mogą ustalać plan leczenia onkologicznego za pośrednictwem systemów teleinformatycznych, przy użyciu urządzeń technicznych umożliwiających przeprowadzenie tej czynności na odległość, pod warunkiem jej przeprowadzenia w czasie rzeczywistym, za pośrednictwem transmisji audiowizualnej.
 
 **Art. 17.**
 
-1. Ocena poziomu jakości opieki onkologicznej nad świadczeniobiorcą objętym opieką onkologiczną w ramach Krajowej Sieci Onkologicznej jest prowadzona w podziale na poszczególne rozpoznania, z uwzględnieniem wskaźników jakości opieki onkologicznej oraz kluczowych wskaźników jakości opieki onkologicznej.
+1. Ocena poziomu jakości opieki onkologicznej nad świadczeniobiorcą objętym opieką onkologiczną w ramach Krajowej Sieci Onkologicznej jest prowadzona w podziale na poszczególne rozpoznania, z uwzględnieniem wskaźników jakości opieki onkologicznej, w tym wybranych spośród nich kluczowych wskaźników jakości opieki onkologicznej.
 
-2. Minister właściwy do spraw zdrowia określi, w drodze rozporządzenia, wskaźniki jakości opieki onkologicznej wraz z ich wartością docelową oraz miernikami i formułą obliczenia wskaźnika jakości opieki onkologicznej dla poszczególnych poziomów zabezpieczenia opieki onkologicznej, o których mowa w art. 3 ust. 2 pkt 1, w tym Centrów Kompetencji, mając na uwadze konieczność zapewnienia oczekiwanego poziomu informacji niezbędnych do oceny poziomu jakości opieki onkologicznej, służących podejmowaniu racjonalnych decyzji dotyczących wyboru działań ukierunkowanych na jej poprawę.
-
-3. Minister właściwy do spraw zdrowia określi, w drodze rozporządzenia, wskaźniki jakości opieki onkologicznej wraz z ich wartością docelową oraz miernikami i formułą obliczenia wskaźnika jakości opieki onkologicznej dla poziomu zabezpieczenia opieki onkologicznej, o którym mowa w art. 3 ust. 2 pkt 2, mając na uwadze konieczność zapewnienia oczekiwanego poziomu informacji niezbędnych do oceny poziomu jakości opieki onkologicznej, służących podejmowaniu racjonalnych decyzji dotyczących wyboru działań ukierunkowanych na jej poprawę.
-
-4. Minister właściwy do spraw zdrowia określi, w drodze rozporządzenia, kluczowe wskaźniki jakości opieki onkologicznej wybrane spośród wskaźników jakości opieki onkologicznej określonych w przepisach wydanych na podstawie ust. 2 i 3, mając na uwadze konieczność zapewnienia oczekiwanego poziomu jakości świadczeń opieki zdrowotnej.
+2. Minister właściwy do spraw zdrowia określi, w drodze rozporządzenia, wskaźniki jakości opieki onkologicznej dla poszczególnych poziomów zabezpieczenia opieki onkologicznej, o których mowa w art. 3 ust. 2, w tym kluczowe wskaźniki jakości opieki onkologicznej, oraz ich wartości minimalne i docelowe, a także ich mierniki oraz sposób ich obliczania, mając na uwadze potrzebę zapewnienia, aby wskaźniki te były jednoznaczne i mierzalne, umożliwiały obiektywną ocenę poziomu jakości opieki onkologicznej oraz służyły monitorowaniu jakości i podejmowaniu racjonalnych decyzji związanych z tą opieką.
 
 **Art. 18.**
 
-1. Weryfikacji osiągnięcia przez podmiot wykonujący działalność leczniczą zakwalifikowany do Krajowej Sieci Onkologicznej odpowiedniego poziomu wskaźników jakości opieki onkologicznej, w tym kluczowych wskaźników jakości opieki onkologicznej, określonych w przepisach wydanych na podstawie art. 17 ust. 2 albo 3 oraz 4, dokonuje co 2 lata Rada, począwszy od pierwszego dnia obliczenia wskaźników jakości opieki onkologicznej, na podstawie analizy, o której mowa w art. 25.
+1. Fundusz weryfikuje osiągnięcie przez podmiot leczniczy zakwalifikowany do Krajowej Sieci Onkologicznej na dany poziom zabezpieczenia opieki onkologicznej, o którym mowa w art. 3 ust. 2, wartości minimalnej i docelowej wskaźników jakości opieki onkologicznej, w tym kluczowych wskaźników jakości opieki onkologicznej, określonych w przepisach wydanych na podstawie art. 17 ust. 2, co 2 lata, począwszy od pierwszego dnia obliczenia wskaźników jakości opieki onkologicznej, na podstawie analizy, o której mowa w art. 25.
 
-2. Po weryfikacji, o której mowa w ust. 1, Rada przekazuje w terminie 30 dni od dnia tej weryfikacji do Funduszu w formie pisemnej informację o osiągnięciu albo nieosiągnięciu odpowiedniego poziomu wskaźników jakości opieki onkologicznej, a Fundusz w formie pisemnej informuje, w terminie 14 dni od dnia otrzymania tej informacji, podmiot wykonujący działalność leczniczą, którego dotyczyła weryfikacja, o osiągnięciu albo nieosiągnięciu odpowiedniego poziomu wskaźników jakości opieki onkologicznej.
+2. Po weryfikacji, o której mowa w ust. 1:
 
-3. W przypadku nieosiągnięcia poziomu kluczowych wskaźników jakości opieki onkologicznej, określonych w przepisach wydanych na podstawie art. 17 ust. 4, podmiot wykonujący działalność leczniczą zakwalifikowany do Krajowej Sieci Onkologicznej ma obowiązek opracować, w terminie 30 dni od dnia otrzymania przez podmiot informacji, o której mowa w ust. 2, plan naprawczy Krajowej Sieci Onkologicznej i przekazać go do Funduszu.
+- **1)** Prezes Funduszu ogłasza wyniki weryfikacji w Biuletynie Informacji Publicznej na stronie podmiotowej Funduszu;
+- **2)** Fundusz informuje w formie pisemnej, w terminie 14 dni od dnia zakończenia weryfikacji, podmiot leczniczy, którego dotyczyła weryfikacja, o nieosiągnięciu odpowiedniego poziomu wskaźników jakości opieki onkologicznej.
 
-4. Plan naprawczy Krajowej Sieci Onkologicznej zawiera analizę przyczyn nieosiągnięcia poziomu kluczowych wskaźników jakości opieki onkologicznej, opis i przegląd planowanych środków naprawczych oraz harmonogram wdrożenia planu naprawczego.
+3. W przypadku nieosiągnięcia wartości minimalnej poszczególnych kluczowych wskaźników jakości opieki onkologicznej określonych w przepisach wydanych na podstawie art. 17 ust. 2 podmiot leczniczy zakwalifikowany do Krajowej Sieci Onkologicznej ma obowiązek opracować w terminie 30 dni od dnia otrzymania informacji, o której mowa w ust. 2 pkt 2, plan naprawczy Krajowej Sieci Onkologicznej dotyczący poprawy tych wskaźników i przekazać go do Funduszu.
 
-5. Plan naprawczy Krajowej Sieci Onkologicznej podlega zaopiniowaniu przez Radę, w terminie 30 dni od dnia jego otrzymania od Funduszu i zatwierdzeniu przez Fundusz, w terminie 30 dni od dnia otrzymania opinii od Rady.
+4. Plan naprawczy Krajowej Sieci Onkologicznej zawiera analizę przyczyn nieosiągnięcia wartości minimalnej poszczególnych kluczowych wskaźników jakości opieki onkologicznej, opis planowanych środków naprawczych oraz harmonogram wdrożenia planu naprawczego Krajowej Sieci Onkologicznej.
 
-6. Po upływie 12 miesięcy od dnia zatwierdzenia planu naprawczego Krajowej Sieci Onkologicznej podmiot wykonujący działalność leczniczą, którego on dotyczy, jest poddawany ponownej ocenie kluczowych wskaźników jakości opieki onkologicznej, określonych w przepisach wydanych na podstawie art. 17 ust. 4.
+5. Plan naprawczy Krajowej Sieci Onkologicznej podlega zaopiniowaniu przez Radę w terminie 30 dni od dnia otrzymania tego planu od Funduszu.
 
-7. W przypadku gdy nieosiągnięcie wartości kluczowych wskaźników jakości opieki onkologicznej wskazanych w planie naprawczym Krajowej Sieci Onkologicznej jest następstwem siły wyższej albo nie nastąpiło z winy podmiotu wykonującego działalność leczniczą, Rada przedłuża termin wdrożenia planu naprawczego do 24 miesięcy od dnia zatwierdzenia planu naprawczego Krajowej Sieci Onkologicznej.
+6. Prezes Funduszu zatwierdza plan naprawczy Krajowej Sieci Onkologicznej w terminie 30 dni od dnia otrzymania pozytywnej opinii Rady.
 
-8. W przypadku nieosiągnięcia w terminie określonym w ust. 6 lub 7 wartości kluczowych wskaźników jakości opieki onkologicznej wskazanych w planie naprawczym Krajowej Sieci Onkologicznej podmiot wykonujący działalność leczniczą nie jest uprawniony do udzielania świadczeń w danym obszarze, o którym mowa w art. 6 ust. 1, art. 7 ust. 1 i art. 8 ust. 1, w danym rozpoznaniu, do którego odnosił się jeden lub kilka kluczowych wskaźników jakości opieki onkologicznej. Jeżeli podmiot wykonujący działalność leczniczą nie osiągnął wartości wszystkich kluczowych wskaźników jakości opieki onkologicznej wskazanych w planie naprawczym Krajowej Sieci Onkologicznej, zostaje wyłączony z Krajowej Sieci Onkologicznej.
+7. Po upływie 12 miesięcy od dnia zatwierdzenia planu naprawczego Krajowej Sieci Onkologicznej podmiot leczniczy, którego plan dotyczy, jest poddawany ponownej weryfikacji w zakresie osiągnięcia wartości minimalnej poszczególnych kluczowych wskaźników jakości opieki onkologicznej wskazanych w planie naprawczym, na podstawie analizy, o której mowa w art. 25.
 
-**Art. 19.** Fundusz, po zasięgnięciu opinii Wojewódzkiego Ośrodka Monitorującego, zwanego dalej „WOM”, wskazuje podmiot, który obejmie opieką onkologiczną świadczeniobiorców objętych tą opieką w podmiocie, który zgodnie z art. 18 ust. 8 nie jest uprawniony do udzielania świadczeń w danym obszarze, o którym mowa w art. 6 ust. 1, art. 7 ust. 1 i art. 8 ust. 1, w danym rozpoznaniu albo został wyłączony z Krajowej Sieci Onkologicznej, i publikuje tę informację w Biuletynie Informacji Publicznej na stronie podmiotowej Funduszu.
+8. W przypadku gdy nieosiągnięcie wartości minimalnej poszczególnych kluczowych wskaźników jakości opieki onkologicznej wskazanych w planie naprawczym Krajowej Sieci Onkologicznej jest następstwem siły wyższej, Rada może przedłużyć termin wdrożenia planu naprawczego Krajowej Sieci Onkologicznej do 24 miesięcy od dnia zatwierdzenia tego planu.
 
-**Art. 20.**
+9. W przypadku nieosiągnięcia w terminie określonym w ust. 7 lub 8 wartości minimalnej poszczególnych kluczowych wskaźników jakości opieki onkologicznej wskazanych w planie naprawczym Krajowej Sieci Onkologicznej podmiot leczniczy nie jest uprawniony do udzielania świadczeń w danym obszarze, o którym mowa w art. 6 ust. 1, art. 7 ust. 1 i art. 8 ust. 1, w danym rozpoznaniu, do którego odnosił się jeden kluczowy wskaźnik lub kilka kluczowych wskaźników jakości opieki onkologicznej.
 
-1. W ramach Krajowej Sieci Onkologicznej Fundusz prowadzi infolinię onkologiczną, za pośrednictwem systemów teleinformatycznych lub systemów łączności, w ramach której jest udzielana informacja o organizacji opieki onkologicznej w ramach Krajowej Sieci Onkologicznej, w tym o możliwości uzyskania świadczeń opieki zdrowotnej.
+10. Jeżeli podmiot leczniczy nie osiągnął wartości minimalnej wszystkich kluczowych wskaźników jakości opieki onkologicznej wskazanych w planie naprawczym Krajowej Sieci Onkologicznej albo nie opracował planu naprawczego Krajowej Sieci Onkologicznej w terminie, o którym mowa w ust. 3, albo w przypadku negatywnej opinii Rady, o której mowa w ust. 5, zostaje usunięty z wykazu, o którym mowa w art. 9 ust. 4, w terminie 30 dni od dnia przekazania przez Radę do Funduszu informacji o ponownej weryfikacji, o której mowa w ust. 7 i 8.
 
-2. Infolinia onkologiczna umożliwia dokonanie zapisu na pierwszorazowe świadczenie opieki zdrowotnej w podmiocie działającym w ramach Krajowej Sieci Onkologicznej oraz zmiany lub anulowania terminu pierwszorazowego świadczenia opieki zdrowotnej, w przypadku gdy zapis dokonany był za pośrednictwem infolinii onkologicznej, przy wykorzystaniu funkcjonalności systemu teleinformatycznego, o którym mowa w art. 7 ust. 1 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia, na zasadach określonych w tej ustawie oraz w ustawie z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych.
+**Art. 19.** Fundusz, po zasięgnięciu opinii Wojewódzkiego Ośrodka Monitorującego, zwanego dalej „WOM”, wskazuje podmiot, który obejmie opieką onkologiczną świadczeniobiorców objętych tą opieką w podmiocie, który zgodnie z art. 18 ust. 9 i 10 nie jest uprawniony do udzielania świadczeń w danym obszarze, o którym mowa w art. 6 ust. 1, art. 7 ust. 1 i art. 8 ust. 1, w danym rozpoznaniu albo został wyłączony z Krajowej Sieci Onkologicznej, i publikuje tę informację w Biuletynie Informacji Publicznej na stronie podmiotowej Funduszu.
 
-3. Infolinia onkologiczna jest prowadzona na poziomie krajowym.
-
-4. W zakresie niezbędnym do realizacji zadań, o których mowa w ust. 2, w infolinii onkologicznej przetwarza się dane obejmujące:
-
-- **1)** oznaczenie świadczeniobiorcy: poz. 581) oraz adres jego miejsca zamieszkania,
-    - **a)** imię (imiona) i nazwisko,
-    - **b)** adres miejsca zamieszkania (ulica, numer domu i lokalu, kod pocztowy, miejscowość),
-    - **c)** numer PESEL, jeżeli został nadany, a w przypadku osób, które nie mają nadanego numeru PESEL – rodzaj i numer dokumentu potwierdzającego tożsamość, a w przypadku noworodka – numer PESEL jednego z rodziców lub opiekuna prawnego, numer kolejny noworodka oraz datę jego urodzenia i oznaczenie płci,
-    - **d)** w przypadku gdy świadczeniobiorcą jest osoba małoletnia, całkowicie ubezwłasnowolniona lub niezdolna do świadomego wyrażenia zgody – imię (imiona) i nazwisko przedstawiciela ustawowego albo opiekuna faktycznego w rozumieniu art. 3 ust. 1 pkt 1 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta (Dz. U. z 2024 r.
-    - **e)** numer telefonu, jeżeli świadczeniobiorca go posiada,
-    - **f)** adres poczty elektronicznej, jeżeli świadczeniobiorca go posiada;
-
-- **2)** dane świadczeniodawcy, który będzie udzielał świadczeń opieki zdrowotnej danemu świadczeniobiorcy w ramach Krajowej Sieci Onkologicznej:
-    - **a)** nazwa i adres świadczeniodawcy,
-    - **b)** miejsce udzielania świadczeń opieki zdrowotnej,
-    - **c)** numer telefonu,
-    - **d)** adres poczty elektronicznej,
-    - **e)** imię (imiona) i nazwisko lekarza, który ma udzielić świadczeń opieki zdrowotnej;
-
-- **3)** oznaczenie terminu, w którym danemu świadczeniobiorcy mają zostać udzielone świadczenia opieki zdrowotnej, wynikającego z harmonogramu przyjęć, o którym mowa w art. 19a ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych;
-- **4)** nazwę i adres miejsca udzielania świadczeń opieki zdrowotnej;
-- **5)** dane koordynatora:
-    - **a)** imię (imiona) i nazwisko,
-    - **b)** numer telefonu służbowego,
-    - **c)** adres służbowej poczty elektronicznej;
-
-- **6)** dane świadczeniodawców innych niż wskazanych w pkt 2, którzy udzielają świadczeń opieki zdrowotnej w ramach Krajowej Sieci Onkologicznej:
-    - **a)** nazwa i adres świadczeniodawcy,
-    - **b)** miejsce udzielania świadczeń opieki zdrowotnej,
-    - **c)** numer telefonu,
-    - **d)** adres poczty elektronicznej – wraz z oznaczeniem dostępnych terminów;
-
-- **7)** dane zawarte w informacji o skierowaniu do lekarza specjalisty lub szpitala, o których mowa w art. 59b ust. 1 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych.
-
-5. Podmioty, o których mowa w art. 3 ust. 2, udostępniają w systemie teleinformatycznym, o którym mowa w art. 7 ust. 1 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia, prowadzone przez nie harmonogramy przyjęć, o których mowa w art. 19a ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych, w celu realizacji zadań, o których mowa w ust. 2. Dostęp do harmonogramów przyjęć, o których mowa w zdaniu pierwszym, przysługuje osobom dokonującym zapisu na świadczenie opieki zdrowotnej oraz jego zmiany lub anulowania za pośrednictwem infolinii onkologicznej.
+**Art. 20.** W ramach realizacji zadania, o którym mowa w art. 97 ust. 3 pkt 9 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych, Fundusz za pośrednictwem systemów teleinformatycznych lub systemów łączności udziela informacji dotyczących organizacji opieki onkologicznej w ramach Krajowej Sieci Onkologicznej, w szczególności o dostępności i możliwości uzyskania świadczeń opieki zdrowotnej.
 
 #### Rozdział 3 Zasady i sposób monitorowania jakości opieki onkologicznej
 
-**Art. 21.** Monitorowanie jakości opieki onkologicznej w ramach Krajowej Sieci Onkologicznej prowadzą:
-
-- **1)** Krajowy Ośrodek Monitorujący, zwany dalej „KOM”;
-- **2)** WOM.
+**Art. 21.** Fundusz we współpracy z Krajowym Ośrodkiem Monitorującym, zwanym dalej „KOM”, monitoruje jakość opieki onkologicznej w ramach Krajowej Sieci Onkologicznej.
 
 **Art. 22.**
 
@@ -344,12 +302,14 @@ source: pdf
 - **1)** zapewnia opracowywanie i aktualizowanie przez odpowiednie towarzystwa naukowe lub zespoły naukowe wytycznych postępowania diagnostyczno-leczniczego w onkologii, w tym przez adaptację krajowych i zagranicznych opracowań, oraz standardów organizacyjnych w onkologii i przekazuje je do Rady;
 - **2)** analizuje na poziomie krajowym dane dotyczące stosowania kluczowych zaleceń dotyczących organizacji i postępowania klinicznego, właściwych dla nich wskaźników jakości opieki onkologicznej oraz ścieżek pacjenta dla poszczególnych jednostek chorobowych lub dziedzin medycyny dotyczących świadczeń opieki zdrowotnej finansowanych ze środków publicznych w zakresie opieki onkologicznej i przekazuje wyniki i wnioski z dokonanych analiz za dany rok kalendarzowy do Rady w terminie do dnia 31 maja następnego roku kalendarzowego za rok poprzedni;
 - **3)** opracowuje propozycje zmian wskaźników jakości opieki onkologicznej i przekazuje do zaopiniowania Radzie;
-- **4)** monitoruje przebieg, jakość i efekty programów zdrowotnych dotyczących profilaktyki onkologicznej oraz przedstawia ministrowi właściwemu do spraw zdrowia propozycje modyfikacji realizacji tych programów, opierając się na wnioskach opracowanych na podstawie nieprzetworzonych danych źródłowych dotyczących indywidualnych osób objętych opieką onkologiczną z systemów, dla których administratorem danych jest Fundusz na podstawie art. 22 ust. 4 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia;
-- **5)** prowadzi szkolenia dotyczące profilaktyki, diagnostyki onkologicznej i leczenia onkologicznego dla osób udzielających świadczeń opieki onkologicznej;
+- **4)** monitoruje i kontroluje przebieg, jakość i efekty programów zdrowotnych dotyczących profilaktyki onkologicznej na podstawie udostępnianych przez Fundusz nieprzetworzonych jednostkowych danych medycznych, dla których administratorem danych jest Fundusz na podstawie art. 22 ust. 4 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia, oraz przedstawia ministrowi właściwemu do spraw zdrowia propozycje modyfikacji realizacji tych programów;
+- **5)** prowadzi szkolenia dotyczące profilaktyki, diagnostyki onkologicznej i leczenia onkologicznego dla osób realizujących opiekę onkologiczną lub udzielających świadczeń opieki zdrowotnej z zakresu programów zdrowotnych;
 - **6)** realizuje zadania zlecone przez Radę;
-- **7)** opracowuje wzór anonimowej ankiety oceny satysfakcji świadczeniobiorców i udostępnia tę ankietę na swojej stronie internetowej;
+- **7)** (uchylony)
 - **8)** przygotowuje rekomendacje dla ministra właściwego do spraw zdrowia, w zakresie promocji zdrowia oraz edukacji społecznej, w porozumieniu z Radą;
-- **9)** inicjuje działania dotyczące zapobiegania chorobom nowotworowym i ich zwalczania, w porozumieniu z Radą.
+- **9)** inicjuje działania dotyczące zapobiegania chorobom nowotworowym i ich zwalczania, w porozumieniu z Radą;
+- **10)** we współpracy z WOM ustala plany szkoleń, o których mowa w art. 23 ust. 2 pkt 2 i 3, oraz monitoruje ich realizację;
+- **11)** współpracuje z Funduszem w zakresie monitorowania jakości opieki onkologicznej.
 
 **Art. 23.**
 
@@ -358,11 +318,10 @@ source: pdf
 2. WOM:
 
 - **1)** współpracuje ze świadczeniodawcami udzielającymi świadczeń opieki zdrowotnej w zakresie podstawowej opieki zdrowotnej w ramach opieki onkologicznej w procesie organizacji profilaktyki, diagnostyki i opieki po zakończonym leczeniu onkologicznym;
-- **2)** przygotowuje roczne raporty za dany rok kalendarzowy na temat dostępności świadczeń opieki onkologicznej na terenie danego województwa, uwzględniając mapy potrzeb zdrowotnych, o których mowa w art. 95a ust. 1 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych, oraz przekazuje te raporty do KOM w terminie do dnia 30 kwietnia następnego roku kalendarzowego za rok poprzedni;
-- **3)** przygotowuje nie później niż przed upływem 6 miesięcy przed weryfikacją, o której mowa w art. 18 ust. 1, analizę danych pozyskanych z systemu KSO umożliwiającą weryfikację wskaźników jakości opieki onkologicznej na poziomie danego województwa, na potrzeby analizy prowadzonej przez Fundusz, zgodnie z art. 25;
-- **4)** prowadzi szkolenia dotyczące profilaktyki, diagnostyki onkologicznej i leczenia onkologicznego dla osób udzielających świadczeń opieki onkologicznej na obszarze danego województwa;
-- **5)** monitoruje przebieg, jakość i efekty programów zdrowotnych dotyczących profilaktyki onkologicznej w odniesieniu do pacjentów objętych opieką onkologiczną na terenie województwa oraz przedstawia KOM propozycje modyfikacji realizacji tych programów, opierając się na wnioskach opracowanych na podstawie nieprzetworzonych danych źródłowych dotyczących indywidualnych osób objętych opieką onkologiczną, z systemów, dla których administratorem jest Fundusz na podstawie art. 22 ust. 4 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia;
-- **6)** realizuje zadania zlecone przez Radę.
+- **2)** prowadzi szkolenia dotyczące funkcjonowania Krajowej Sieci Onkologicznej dla podmiotów leczniczych w danym województwie zgodnie z planem ustalonym we współpracy z KOM;
+- **3)** prowadzi szkolenia dotyczące profilaktyki, diagnostyki onkologicznej i leczenia onkologicznego dla osób realizujących opiekę onkologiczną lub udzielających świadczeń opieki zdrowotnej z zakresu programów zdrowotnych na obszarze danego województwa zgodnie z planem ustalonym we współpracy z KOM;
+- **4)** monitoruje przebieg programów zdrowotnych dotyczących profilaktyki onkologicznej na terenie województwa oraz przedstawia KOM propozycje modyfikacji realizacji tych programów, na podstawie udostępnianych przez Fundusz nieprzetworzonych jednostkowych danych medycznych z systemów, dla których administratorem jest Fundusz na podstawie art. 22 ust. 4 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia;
+- **5)** realizuje zadania zlecone przez Radę.
 
 3. Minister właściwy do spraw zdrowia określi, w drodze rozporządzenia, wykaz WOM, uwzględniając kryteria, o których mowa w ust. 1, mając na uwadze zapewnienie odpowiedniego poziomu realizacji zadań WOM.
 
@@ -380,11 +339,15 @@ source: pdf
 
 5. Obwieszczenie, o którym mowa w ust. 1, jest ogłaszane w dzienniku urzędowym ministra właściwego do spraw zdrowia.
 
-**Art. 25.** Fundusz, na podstawie danych, o których mowa w art. 23 ust. 2 pkt 3, opracowuje analizę osiąganych przez SOLO i Ośrodki Kooperacyjne wskaźników jakości opieki onkologicznej i przekazuje tę analizę do Rady w terminie nie później niż 3 miesiące przed przeprowadzeniem weryfikacji, o której mowa w art. 18 ust. 1.
+**Art. 25.** Fundusz na podstawie:
+
+- **1)** danych, o których mowa w przepisach wydanych na podstawie art. 190 ust. 1 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych,
+- **2)** informacji przekazywanych do systemu KSO za pośrednictwem karty diagnostyki i leczenia onkologicznego przez podmioty lecznicze zakwalifikowane na dany poziom zabezpieczenia opieki onkologicznej w ramach Krajowej Sieci Onkologicznej,
+- **3)** danych, o których mowa w art. 2 pkt 6 lit. b tiret szóste ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia – opracowuje w terminie do dnia 30 kwietnia następnego roku, za rok poprzedni, analizę osiągniętych przez SOLO i Ośrodki Kooperacyjne wskaźników jakości opieki onkologicznej na potrzeby weryfikacji, o której mowa w art. 18 ust. 1, oraz ponownej weryfikacji, o której mowa w art. 18 ust. 7.
 
 **Art. 26.**
 
-1. Podmioty wykonujące działalność leczniczą wchodzące w skład Krajowej Sieci Onkologicznej:
+1. Podmioty lecznicze wchodzące w skład Krajowej Sieci Onkologicznej:
 
 - **1)** współpracują ze sobą w zakresie sprawowania opieki onkologicznej;
 - **2)** przekazują do systemu KSO dane, o których mowa w ust. 3;
@@ -394,7 +357,7 @@ source: pdf
 
 2. SOLO przekazuje do systemu KSO dane dotyczące działającego w jego strukturach Centrum Kompetencji i Ośrodka Satelitarnego, o których mowa w ust. 3.
 
-3. Podmioty wykonujące działalność leczniczą wchodzące w skład Krajowej Sieci Onkologicznej przetwarzają i przekazują do systemu KSO dane o sprawowanej opiece onkologicznej obejmujące:
+3. Podmioty lecznicze wchodzące w skład Krajowej Sieci Onkologicznej przetwarzają i przekazują do systemu KSO dane o sprawowanej opiece onkologicznej obejmujące:
 
 - **1)** dane świadczeniobiorcy:
     - **a)** identyfikator usługobiorcy, o którym mowa w art. 17c ust. 2 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia,
@@ -403,7 +366,7 @@ source: pdf
     - **d)** datę urodzenia i płeć, jeżeli usługobiorcy nie nadano numeru PESEL lub świadczenie zdrowotne jest udzielane na podstawie przepisów o koordynacji w rozumieniu art. 5 pkt 32 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych,
     - **e)** numer telefonu oraz adres poczty elektronicznej, jeżeli posiada;
 
-- **2)** dane podmiotu wykonującego działalność leczniczą wchodzącego w skład Krajowej Sieci Onkologicznej, a w przypadku, o którym mowa w art. 4 ust. 3 pkt 2, także dane podmiotu leczniczego, w ramach którego zorganizowany jest Ośrodek Satelitarny:
+- **2)** dane podmiotu leczniczego wchodzącego w skład Krajowej Sieci Onkologicznej, a w przypadku, o którym mowa w art. 4 ust. 3 pkt 2, także dane podmiotu leczniczego, w ramach którego zorganizowany jest Ośrodek Satelitarny:
     - **a)** numer księgi rejestrowej w rejestrze podmiotów wykonujących działalność leczniczą stanowiący część I systemu resortowych kodów identyfikacyjnych, o którym mowa w przepisach wydanych na podstawie art. 105 ust. 5 ustawy z dnia 15 kwietnia 2011 r. o działalności leczniczej,
     - **b)** numer REGON zakładu leczniczego, w którym udzielono świadczenia opieki zdrowotnej,
     - **c)** oznaczenie Centrum Kompetencji – jeżeli dotyczy,
@@ -420,7 +383,7 @@ source: pdf
     - **c)** imię (imiona) i nazwisko,
     - **d)** kod przynależności do danej grupy zawodowej określony zgodnie z przepisami wydanymi na podstawie art. 190 ust. 1 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych;
 
-- **5)** dane koordynatora: w sprawie ram interoperacyjności na podstawie art. 12 ust. 8 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 910/2014 w sprawie identyfikacji elektronicznej i usług zaufania w odniesieniu do transakcji elektronicznych na rynku wewnętrznym,
+- **5)** dane koordynatora opieki onkologicznej: w sprawie ram interoperacyjności na podstawie art. 12 ust. 8 rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 910/2014 w sprawie identyfikacji elektronicznej i usług zaufania w odniesieniu do transakcji elektronicznych na rynku wewnętrznym,
     - **a)** numer PESEL, jeżeli został nadany, a w przypadku osób, które nie mają nadanego numeru PESEL – serię i numer paszportu albo innego dokumentu stwierdzającego tożsamość albo niepowtarzalny identyfikator nadany przez państwo członkowskie Unii Europejskiej dla celów transgranicznej identyfikacji, o którym mowa w rozporządzeniu wykonawczym Komisji (UE) 2015/1501 z dnia 8 września 2015 r.
     - **b)** identyfikator pracownika medycznego, o którym mowa w art. 17c ust. 5 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia, jeżeli dotyczy,
     - **c)** numer telefonu służbowego oraz adres służbowej poczty elektronicznej;
@@ -440,11 +403,11 @@ source: pdf
 - **1)** jakości realizowanych świadczeń opieki zdrowotnej w ramach opieki onkologicznej, w tym obliczania wskaźników jakości opieki onkologicznej w oparciu o te dane;
 - **2)** stanu zdrowia świadczeniobiorców i zapewnienia ciągłości opieki onkologicznej;
 - **3)** efektów leczenia w ramach opieki onkologicznej;
-- **4)** spełniania przez podmiot wykonujący działalność leczniczą zakwalifikowany na dany poziom zabezpieczenia opieki onkologicznej Krajowej Sieci Onkologicznej kryteriów, o których mowa w art. 13 ust. 1 i 2, oraz kryteriów określonych w przepisach wydanych na podstawie art. 13 ust. 3.
+- **4)** spełniania przez podmiot leczniczy zakwalifikowany na dany poziom zabezpieczenia opieki onkologicznej Krajowej Sieci Onkologicznej kryteriów, o których mowa w art. 13 ust. 1 i 2, oraz kryteriów określonych w przepisach wydanych na podstawie art. 13 ust. 3.
 
 5. Przekazywanie danych, o których mowa w ust. 3, w terminie określonym w przepisach wydanych na podstawie ust. 8, jest warunkiem otrzymania środków finansowych za zrealizowane świadczenia opieki onkologicznej, na podstawie umów o udzielanie świadczeń opieki zdrowotnej na podstawie ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych.
 
-6. W przypadku gdy niewykonanie obowiązku, o którym mowa w ust. 5, jest następstwem siły wyższej albo nie nastąpiło z winy podmiotu wykonującego działalność leczniczą, podmiot ten jest obowiązany przekazać dane w terminie ustalonym z Funduszem.
+6. W przypadku gdy niewykonanie obowiązku, o którym mowa w ust. 5, jest następstwem siły wyższej albo nie nastąpiło z winy podmiotu leczniczego, podmiot ten jest obowiązany przekazać dane w terminie ustalonym z Funduszem.
 
 7. Roczny raport, o którym mowa w ust. 1 pkt 3, jest publikowany w podziale na województwa w Biuletynie Informacji Publicznej na stronie podmiotowej Funduszu w terminie do dnia 31 marca następnego roku, za rok poprzedni, oraz na poziomie krajowym – przez ministra właściwego do spraw zdrowia w Biuletynie Informacji Publicznej na jego stronie podmiotowej, do dnia 30 czerwca następnego roku, za rok poprzedni.
 
@@ -499,8 +462,8 @@ source: pdf
 - **2)** opiniowanie propozycji kluczowych zaleceń, o których mowa w art. 24 ust. 1;
 - **3)** opiniowanie wyników i wniosków, o których mowa w art. 22 ust. 2 pkt 2, i przekazywanie ich wraz z rekomendacjami do ministra właściwego do spraw zdrowia;
 - **4)** opiniowanie propozycji zmian wskaźników jakości opieki onkologicznej, o których mowa w art. 22 ust. 2 pkt 3, i przekazywanie ich wraz z rekomendacjami do ministra właściwego do spraw zdrowia;
-- **5)** przygotowywanie propozycji kluczowych wskaźników jakości opieki onkologicznej, o których mowa w przepisach wydanych na podstawie art. 17 ust. 4, i przekazywanie ich wraz z rekomendacjami do ministra właściwego do spraw zdrowia;
-- **6)** opiniowanie, na wniosek Prezesa Funduszu, o którym mowa w art. 9 ust. 2, spełniania przez podmiot wykonujący działalność leczniczą kryteriów, o których mowa w art. 13 ust. 1 i 2, oraz kryteriów określonych w przepisach wydanych na podstawie art. 13 ust. 3;
+- **5)** przygotowywanie propozycji kluczowych wskaźników jakości opieki onkologicznej, o których mowa w przepisach wydanych na podstawie art. 17 ust. 2, i przekazywanie ich wraz z rekomendacjami do ministra właściwego do spraw zdrowia;
+- **6)** opiniowanie, na wniosek Prezesa Funduszu, o którym mowa w art. 9 ust. 2, spełniania przez podmiot leczniczy kryteriów, o których mowa w art. 13 ust. 1 i 2, oraz kryteriów określonych w przepisach wydanych na podstawie art. 13 ust. 3;
 - **7)** prowadzenie analiz dotyczących funkcjonowania systemu opieki onkologicznej w celu identyfikacji problemów oraz podejmowanie inicjatyw zmierzających do jego poprawy;
 - **8)** przygotowywanie rekomendacji dla ministra właściwego do spraw zdrowia w zakresie:
     - **a)** priorytetów dotyczących opracowywania i aktualizowania kluczowych zaleceń dotyczących organizacji i postępowania klinicznego, dla wszystkich nowotworów,
@@ -508,7 +471,7 @@ source: pdf
 
 - **9)** inicjowanie działań dotyczących zapobiegania chorobom nowotworowym i ich zwalczania, w porozumieniu z KOM;
 - **10)** prowadzenie oceny jakości działania Krajowej Sieci Onkologicznej oraz wskaźników jakości opieki onkologicznej, w tym kluczowych wskaźników jakości opieki onkologicznej we współpracy z WOM i Funduszem;
-- **11)** weryfikacja osiągnięcia przez podmiot wykonujący działalność leczniczą zakwalifikowany do Krajowej Sieci Onkologicznej odpowiedniego poziomu jakości opieki onkologicznej ocenianego na podstawie wskaźników jakości opieki onkologicznej, w tym kluczowych wskaźników jakości opieki onkologicznej;
+- **11)** weryfikacja osiągnięcia przez podmiot leczniczy zakwalifikowany do Krajowej Sieci Onkologicznej odpowiedniego poziomu jakości opieki onkologicznej ocenianego na podstawie wskaźników jakości opieki onkologicznej, w tym kluczowych wskaźników jakości opieki onkologicznej;
 - **12)** opiniowanie planu naprawczego, o którym mowa w art. 18 ust. 3;
 - **13)** prowadzenie analiz dotyczących dostępności poszczególnych świadczeń opieki onkologicznej w poszczególnych województwach na podstawie danych z WOM;
 - **14)** wykonywanie innych zadań opiniodawczo-doradczych powierzonych przez ministra właściwego do spraw zdrowia.
@@ -553,13 +516,13 @@ source: pdf
 
 **Art. 35.**
 
-1. Rozliczanie świadczeń opieki zdrowotnej zrealizowanych w ramach Krajowej Sieci Onkologicznej odbywa się zgodnie z umowami o udzielanie świadczeń opieki zdrowotnej dotyczącymi:
+1. [Rozliczanie świadczeń opieki zdrowotnej zrealizowanych w ramach Krajowej Sieci Onkologicznej odbywa się zgodnie z umowami o udzielanie świadczeń opieki zdrowotnej dotyczącymi:] < Rozliczanie świadczeń opieki zdrowotnej zrealizowanych w ramach Krajowej Sieci Onkologicznej odbywa się na podstawie karty diagnostyki i leczenia onkologicznego oraz zgodnie z umowami o udzielanie świadczeń opieki zdrowotnej dotyczącymi:>
 
 - **1)** systemu podstawowego szpitalnego zabezpieczenia świadczeń opieki zdrowotnej zawartymi w ramach leczenia onkologicznego ze świadczeniodawcami w zakresie leczenia szpitalnego oraz w zakresie ambulatoryjnej opieki specjalistycznej;
 - **2)** świadczeń opieki zdrowotnej realizowanych w ramach leczenia onkologicznego w zakresie leczenia szpitalnego, objętych finansowaniem poza umowami zawartymi w ramach systemu podstawowego szpitalnego zabezpieczenia świadczeń;
 - **3)** świadczeń opieki zdrowotnej realizowanych w ramach diagnostyki onkologicznej w zakresie ambulatoryjnej opieki specjalistycznej, objętych finansowaniem poza umowami zawartymi w ramach systemu podstawowego szpitalnego zabezpieczenia świadczeń.
 
-2. Rozliczanie świadczeń opieki zdrowotnej, o których mowa w ust. 1, odbywa się z wykorzystaniem współczynników korygujących, określających wartość mnożnika dla świadczeń opieki zdrowotnej realizowanych w ramach Krajowej Sieci Onkologicznej, za pomocą którego jest obliczana wysokość zobowiązania Funduszu wobec świadczeniodawcy należącego do Krajowej Sieci Onkologicznej, uzależnionych od osiągnięcia docelowej wartości kluczowych wskaźników jakości opieki onkologicznej, określonych w przepisach wydanych na podstawie art. 17 ust. 4.
+2. Rozliczanie świadczeń opieki zdrowotnej, o których mowa w ust. 1, odbywa się z wykorzystaniem współczynników korygujących, określających wartość mnożnika dla świadczeń opieki zdrowotnej realizowanych w ramach Krajowej Sieci Onkologicznej, za pomocą którego jest obliczana wysokość zobowiązania Funduszu wobec świadczeniodawcy należącego do Krajowej Sieci Onkologicznej, uzależnionych od osiągnięcia docelowej wartości kluczowych wskaźników jakości opieki onkologicznej, określonych w przepisach wydanych na podstawie art. 17 ust. 2.
 
 3. Współczynniki korygujące, o których mowa w ust. 2, wynoszą nie więcej niż 1,25.
 
@@ -577,72 +540,91 @@ source: pdf
 
 **Art. 39.**
 
-1. Karta diagnostyki i leczenia onkologicznego uprawnia świadczeniobiorcę do:
+1. Karta diagnostyki i leczenia onkologicznego, stanowiąca elektroniczną dokumentację medyczną, uprawnia świadczeniobiorcę do:
 
 - **1)** diagnostyki onkologicznej;
 - **2)** leczenia onkologicznego.
 
-2. Kartę diagnostyki i leczenia onkologicznego wydaje świadczeniobiorcy odpowiednio lekarz podstawowej opieki zdrowotnej albo lekarz udzielający ambulatoryjnych świadczeń specjalistycznych, albo lekarz udzielający świadczeń szpitalnych albo świadczeń w ramach programów zdrowotnych.
+2. Kartę diagnostyki i leczenia onkologicznego wystawia świadczeniobiorcy lekarz podstawowej opieki zdrowotnej albo lekarz udzielający ambulatoryjnych świadczeń specjalistycznych, albo lekarz udzielający świadczeń szpitalnych albo świadczeń w ramach programów zdrowotnych.
 
-3. Świadczeniobiorca zamierzający skorzystać z diagnostyki onkologicznej lub leczenia onkologicznego pozostawia kartę diagnostyki i leczenia onkologicznego u świadczeniodawcy, u którego świadczenia te będą udzielane.
+2a. Karta diagnostyki i leczenia onkologicznego jest wystawiana w postaci elektronicznej w systemie teleinformatycznym, o którym mowa w art. 7 ust. 1 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia.
 
-4. W przypadku konieczności zmiany świadczeniodawcy, o którym mowa w ust. 3, karta diagnostyki i leczenia onkologicznego jest wydawana świadczeniobiorcy.
+3. (uchylony)
 
-5. Fundusz, na wniosek odpowiednio świadczeniodawcy podstawowej opieki zdrowotnej albo lekarza podstawowej opieki zdrowotnej, który zawarł umowę o udzielanie świadczeń opieki zdrowotnej, lub świadczeniodawcy udzielającego świadczeń z zakresu ambulatoryjnej opieki specjalistycznej lub świadczeń szpitalnych, lub świadczeń w ramach programów zdrowotnych, przydziela zakresy liczb będących unikalnymi numerami identyfikującymi karty diagnostyki i leczenia onkologicznego. Świadczeniodawcy przydzielają lekarzom udzielającym u nich świadczeń opieki zdrowotnej zakresy liczb będących unikalnymi numerami identyfikującymi karty diagnostyki i leczenia onkologicznego.
+4. (uchylony)
 
-6. Zakresy liczb będące unikalnymi numerami identyfikującymi karty diagnostyki i leczenia onkologicznego mogą być wykorzystane tylko raz.
+5. (uchylony)
+
+6. (uchylony)
 
 **Art. 40.**
 
-1. Świadczeniodawca sporządzający dokumentację medyczną dotyczącą diagnostyki onkologicznej lub leczenia onkologicznego ma obowiązek sporządzić i przekazać nieodpłatnie świadczeniobiorcy posiadającemu kartę diagnostyki i leczenia onkologicznego kopię tej dokumentacji, za której wykonanie świadczeniodawca nie pobiera opłaty, o której mowa w art. 28 ust. 1 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta. Kopia dokumentacji medycznej dotyczącej diagnostyki onkologicznej i leczenia onkologicznego stanowi załącznik do karty diagnostyki i leczenia onkologicznego.
-
-2. W przypadku:
+1. Świadczeniodawca sporządzający dokumentację medyczną dotyczącą diagnostyki onkologicznej lub leczenia onkologicznego ma obowiązek sporządzić i przekazać nieodpłatnie świadczeniobiorcy posiadającemu kartę diagnostyki i leczenia onkologicznego kopię tej dokumentacji, za której wykonanie świadczeniodawca nie pobiera opłaty, o której mowa w art. 28 ust. 1 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta. Kopia dokumentacji medycznej dotyczącej diagnostyki onkologicznej i leczenia onkologicznego stanowi załącznik do karty diagnostyki i leczenia onkologicznego. [2. W przypadku:
 
 - **1)** gdy w wyniku diagnostyki onkologicznej nie stwierdzono nowotworu, świadczeniobiorca pozostawia kartę diagnostyki i leczenia onkologicznego u świadczeniodawcy, który wykonywał tę diagnostykę;
 - **2)** zakończenia leczenia onkologicznego świadczeniobiorca pozostawia kartę diagnostyki i leczenia onkologicznego u świadczeniodawcy, który zakończył to leczenie.
 
-3. W przypadkach, o których mowa w ust. 2, świadczeniodawca przekazuje kartę diagnostyki i leczenia onkologicznego wraz z kopią dokumentacji medycznej dotyczącej diagnostyki onkologicznej lub leczenia onkologicznego lekarzowi podstawowej opieki zdrowotnej wskazanemu przez świadczeniobiorcę w deklaracji wyboru, o której mowa w art. 10 ust. 1 ustawy z dnia 27 października 2017 r. o podstawowej opiece zdrowotnej. Kartę diagnostyki i leczenia onkologicznego dołącza się do dokumentacji medycznej.
+3. W przypadkach, o których mowa w ust. 2, świadczeniodawca przekazuje kartę diagnostyki i leczenia onkologicznego wraz z kopią dokumentacji medycznej dotyczącej diagnostyki onkologicznej lub leczenia onkologicznego lekarzowi podstawowej opieki zdrowotnej wskazanemu przez świadczeniobiorcę w deklaracji wyboru, o której mowa w art. 10 ust. 1 ustawy z dnia 27 października 2017 r. o podstawowej opiece zdrowotnej. Kartę diagnostyki i leczenia onkologicznego dołącza się do dokumentacji medycznej.]
 
 4. Karta diagnostyki i leczenia onkologicznego zawiera:
 
-- **1)** oznaczenie świadczeniobiorcy pozwalające na ustalenie jego tożsamości:
+- **1)** oznaczenie świadczeniobiorcy pozwalające na ustalenie jego tożsamości i nawiązanie z nim kontaktu:
     - **a)** imię (imiona) i nazwisko,
     - **b)** adres miejsca zamieszkania (ulica, numer domu i lokalu, kod pocztowy, miejscowość),
     - **c)** numer PESEL, jeżeli został nadany, a w przypadku osób, które nie mają nadanego numeru PESEL – rodzaj i numer dokumentu potwierdzającego tożsamość, a w przypadku noworodka – numer PESEL jednego z rodziców lub opiekuna prawnego, numer kolejny noworodka oraz datę urodzenia i oznaczenie płci,
     - **d)** w przypadku gdy świadczeniobiorcą jest osoba małoletnia, całkowicie ubezwłasnowolniona lub niezdolna do świadomego wyrażenia zgody – imię (imiona) i nazwisko przedstawiciela ustawowego albo opiekuna faktycznego w rozumieniu art. 3 ust. 1 pkt 1 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta oraz adres jego miejsca zamieszkania,
-    - **e)** podpis świadczeniobiorcy lub przedstawiciela ustawowego albo opiekuna faktycznego w rozumieniu art. 3 ust. 1 pkt 1 ustawy z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta,
-    - **f)** numer telefonu, jeżeli posiada,
-    - **g)** adres poczty elektronicznej, jeżeli posiada;
+    - **e)** numer telefonu, jeżeli posiada,
+    - **f)** adres poczty elektronicznej, jeżeli posiada;
 
-- **2)** oznaczenie świadczeniodawcy, w tym imię i nazwisko lekarza, który udzielił świadczeń opieki zdrowotnej;
-- **3)** nazwę podmiotu udzielającego świadczeń i adres miejsca udzielania świadczeń;
-- **4)** dane lekarza biorącego udział w ustaleniu planu leczenia onkologicznego:
-    - **a)** imię i nazwisko,
-    - **b)** numer prawa wykonywania zawodu;
+- **2)** oznaczenie świadczeniodawcy, w tym nazwę (firmę) i identyfikator świadczeniodawcy oraz adres miejsca udzielania świadczeń;
+- **3)** imię (imiona) i nazwisko oraz numer prawa wykonywania zawodu lekarza, który udzielił świadczeń opieki zdrowotnej;
+- **4)** informacje dotyczące diagnostyki onkologicznej i leczenia onkologicznego:
+    - **a)** informację o wystawieniu karty diagnostyki i leczenia onkologicznego w podstawowej opiece zdrowotnej albo ambulatoryjnej opiece specjalistycznej, albo leczeniu szpitalnym, albo programie zdrowotnym,
+    - **b)** informację o skierowaniu świadczeniobiorcy do podmiotów leczniczych wchodzących w skład Krajowej Sieci Onkologicznej,
+    - **c)** w przypadku wystawienia karty diagnostyki i leczenia onkologicznego w podstawowej opiece zdrowotnej albo ambulatoryjnej opiece specjalistycznej albo programie zdrowotnym: – podejrzenie albo rozpoznanie choroby nowotworowej, – datę wystawienia karty diagnostyki i leczenia onkologicznego, – opis dalszego postępowania,
+    - **d)** dane dotyczące diagnostyki wstępnej: – datę pierwszej porady specjalistycznej, – opis przeprowadzonej diagnostyki wstępnej, – opis dalszego postępowania,
+    - **e)** dane dotyczące diagnostyki pogłębionej: – datę pierwszej porady specjalistycznej, – opis przeprowadzonej diagnostyki pogłębionej, – opis dalszego postępowania,
+    - **f)** informację o konieczności rozpoczęcia leczenia przed zakończeniem diagnostyki lub braku możliwości prowadzenia diagnostyki z uwagi na stan kliniczny pacjenta,
+    - **g)** w przypadku wystawienia karty diagnostyki i leczenia onkologicznego w leczeniu szpitalnym: – podejrzenie albo rozpoznanie choroby nowotworowej, – datę wystawienia karty diagnostyki i leczenia onkologicznego, – opis dalszego postępowania,
+    - **h)** ocenę stanu zdrowia świadczeniobiorcy obejmującą w szczególności stan psychiczny, stan odżywienia, ocenę czynników ryzyka lub choroby współistniejące;
 
-- **5)** dane koordynatora:
-    - **a)** imię i nazwisko, numer PESEL, jeżeli został nadany, a w przypadku osób, które nie mają nadanego numeru PESEL – rodzaj i numer dokumentu potwierdzającego tożsamość,
-    - **b)** numer telefonu służbowego,
-    - **c)** adres służbowej poczty elektronicznej;
+- **5)** dane dotyczące wielodyscyplinarnego zespołu terapeutycznego i jego ustaleń:
+    - **a)** imię (imiona) i nazwisko, numer prawa wykonywania zawodu oraz posiadana specjalizacja w danej dziedzinie medycyny osoby wchodzącej w skład wielodyscyplinarnego zespołu terapeutycznego,
+    - **b)** imię (imiona) i nazwisko oraz numer prawa wykonywania zawodu lekarza odpowiedzialnego za realizację ustaleń wielodyscyplinarnego zespołu terapeutycznego, wskazanego przez świadczeniodawcę,
+    - **c)** dane dotyczące rozpoznania: – kod jednostki chorobowej, – datę pierwszego rozpoznania histopatologicznego z rozpoznaniem nowotworu,
+    - **d)** datę ustalenia planu leczenia onkologicznego przez wielodyscyplinarny zespół terapeutyczny,
+    - **e)** informację o nawrocie choroby nowotworowej, jeżeli dotyczy,
+    - **f)** stopień zaawansowania choroby nowotworowej i ocenę stanu zdrowia świadczeniobiorcy;
 
-- **6)** dane inne niż określone w pkt 1–5:
-    - **a)** datę sporządzenia karty diagnostyki i leczenia onkologicznego,
-    - **b)** datę decyzji o założeniu karty diagnostyki i leczenia onkologicznego,
-    - **c)** tryb wydania karty diagnostyki i leczenia onkologicznego,
-    - **d)** datę otrzymania karty diagnostyki i leczenia onkologicznego przez świadczeniobiorcę,
-    - **e)** dane o skierowaniu do podmiotów wykonujących działalność leczniczą wchodzących w skład Krajowej Sieci Onkologicznej,
-    - **f)** dane dotyczące diagnostyki onkologicznej,
-    - **g)** rozpoznanie,
-    - **h)** dane dotyczące oceny jakości diagnostyki onkologicznej,
-    - **i)** dane dotyczące planu leczenia onkologicznego,
-    - **j)** dane dotyczące leczenia onkologicznego,
-    - **k)** unikalny numer identyfikujący karty diagnostyki i leczenia onkologicznego.
+- **6)** dane dotyczące planu leczenia onkologicznego:
+    - **a)** imię (imiona) i nazwisko oraz numer prawa wykonywania zawodu lekarza podpisującego plan leczenia onkologicznego, wskazanego przez świadczeniodawcę,
+    - **b)** opis planu leczenia onkologicznego,
+    - **c)** wskazanie celu leczenia onkologicznego (wyleczenie choroby nowotworowej albo leczenie paliatywne),
+    - **d)** opis dalszego postępowania;
 
-5. Minister właściwy do spraw zdrowia określi, w drodze rozporządzenia, wzór karty diagnostyki i leczenia onkologicznego, mając na celu zapewnienie właściwego przepływu informacji dotyczących realizacji diagnostyki onkologicznej lub leczenia onkologicznego.
+- **7)** dane dotyczące opieki po zakończonym leczeniu w zakresie podstawowej opieki zdrowotnej lub ambulatoryjnej opieki specjalistycznej, lub rehabilitacji leczniczej;
+- **8)** dane koordynatora opieki onkologicznej:
+    - **a)** imię (imiona) i nazwisko,
+    - **b)** numer certyfikatu koordynatora opieki onkologicznej, jeżeli dotyczy,
+    - **c)** nazwę (firmę) świadczeniodawcy, który zatrudnia koordynatora opieki onkologicznej,
+    - **d)** numer telefonu służbowego,
+    - **e)** adres służbowej poczty elektronicznej;
 
-6. Przepisy ust. 1–5 stosuje się również do podmiotów realizujących diagnostykę onkologiczną i leczenie onkologiczne w zakresie nieobjętym Krajową Siecią Onkologiczną.
+- **9)** unikalny numer identyfikujący kartę diagnostyki i leczenia onkologicznego;
+- **10)** podpis lekarza, o którym mowa w art. 39 ust. 2, potwierdzający wystawienie karty diagnostyki i leczenia onkologicznego oraz potwierdzający jej zamknięcie;
+- **11)** datę zamknięcia karty.
 
-7. Dane, o których mowa w przepisach wydanych na podstawie art. 190 ust. 1 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych, dotyczące diagnostyki onkologicznej lub leczenia onkologicznego przekazywane przez świadczeniodawców Funduszowi na podstawie karty diagnostyki i leczenia onkologicznego w przypadku świadczenia zakończonego wydaniem karty diagnostyki i leczenia onkologicznego oraz w przypadku świadczeń z zakresu diagnostyki onkologicznej lub leczenia onkologicznego udzielanych zgodnie z art. 39 są na bieżąco przekazywane do systemu teleinformatycznego, o którym mowa w art. 7 ust. 1 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia, w celu weryfikacji uprawnień świadczeniobiorców, którym wydano kartę diagnostyki i leczenia onkologicznego.
+4a. Dane zawarte w karcie diagnostyki i leczenia onkologicznego mogą być przetwarzane przez świadczeniodawcę udzielającego świadczeń z zakresu diagnostyki onkologicznej lub leczenia onkologicznego w celu monitorowania stanu zdrowia świadczeniobiorcy lub zapewnienia ciągłości opieki onkologicznej.
+
+5. (uchylony)
+
+6. Przepisy ust. 1–4a stosuje się również do podmiotów realizujących diagnostykę onkologiczną i leczenie onkologiczne w zakresie nieobjętym Krajową Siecią Onkologiczną.
+
+7. Dane, o których mowa w przepisach wydanych na podstawie art. 190 ust. 1 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych, dotyczące diagnostyki onkologicznej lub leczenia onkologicznego, przekazywane przez świadczeniodawców Funduszowi na podstawie karty diagnostyki i leczenia onkologicznego w przypadku świadczenia zakończonego wystawieniem karty diagnostyki i leczenia onkologicznego oraz w przypadku świadczeń z zakresu diagnostyki onkologicznej lub leczenia onkologicznego udzielanych zgodnie z art. 39, są niezwłocznie przekazywane do systemu teleinformatycznego, o którym mowa w art. 7 ust. 1 ustawy z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia, w celu:
+
+- **1)** weryfikacji uprawnień świadczeniobiorcy do świadczeń opieki zdrowotnej finansowanych ze środków publicznych, któremu wystawiono kartę diagnostyki i leczenia onkologicznego;
+- **2)** umożliwienia monitorowania jakości diagnostyki onkologicznej i leczenia onkologicznego, stanu zdrowia świadczeniobiorcy lub zapewnienia ciągłości opieki onkologicznej w ramach realizacji planu leczenia onkologicznego;
+- **3)** sprawowania nadzoru nad realizacją planu leczenia onkologicznego.
 
 #### Rozdział 7 Zmiany w przepisach
 
@@ -658,10 +640,7 @@ source: pdf
 
 **Art. 49.** Krajowa Rada Onkologiczna zgłosi po raz pierwszy propozycje kluczowych wskaźników jakości opieki onkologicznej, o których mowa w przepisach wydanych na podstawie art. 17 ust. 4, i przekaże je wraz z rekomendacjami do ministra właściwego do spraw zdrowia w terminie 2 miesięcy od dnia ustalenia składu Krajowej Rady Onkologicznej pierwszej kadencji.
 
-**Art. 50.** Wskaźniki jakości opieki onkologicznej, o których mowa w art. 17, zostaną obliczone po raz pierwszy dla:
-
-- **1)** SOLO – po upływie 12 miesięcy od dnia ogłoszenia wykazu, o którym mowa w art. 9 ust. 4;
-- **2)** Ośrodków Kooperacyjnych – po upływie 24 miesięcy od dnia ogłoszenia wykazu, o którym mowa w art. 9 ust. 4.
+**Art. 50.** Wskaźniki jakości opieki onkologicznej, o których mowa w art. 17, zostaną obliczone dla SOLO i Ośrodków Kooperacyjnych po raz pierwszy za 2027 r., w terminie do dnia 30 kwietnia 2028 r.
 
 **Art. 51.** Wyniki i wnioski z analizy, o której mowa w art. 22 ust. 2 pkt 2, oraz raporty, o których mowa w art. 23 ust. 2 pkt 2, są sporządzane po raz pierwszy za 2025 r.
 

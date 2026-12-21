@@ -22,7 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-01-21 |
 | Data wydania | 2026-01-29 |
-| Ostatnia zmiana | 2026-01-30 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000101) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/101/text.pdf) |
 
 1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 30 kwietnia 2010 r. o Narodowym Centrum Nauki (Dz. U. z 2023 r. poz. 153), z uwzględnieniem zmian wprowadzonych ustawą z dnia 4 kwietnia 2025 r. o zmianie ustawy o Narodowym Centrum Nauki (Dz. U. poz. 631) oraz zmian wynikających z przepisów ogłoszonych przed dniem 12 stycznia 2026 r.

@@ -214,9 +214,8 @@ source: pdf
 
 1. W 2004 r. Krajowa Rada ustala sposób podziału wpływów między jednostki publicznej radiofonii i telewizji, w tym minimalny udział terenowych oddziałów spółek, na dotychczasowych zasadach.
 
-2. Spółki, o których mowa w art. 26 ust. 2 i 3 ustawy wymienionej w art. 1, są obowiązane do prowadzenia dokumentacji, o której mowa w art. 10 ustawy z dnia 29 września 1994 r. o rachunkowości (Dz.U. z 2002 r. Nr 76, poz. 694 oraz z 2003 r. Nr 60, poz. 535, Nr 124, poz. 1152, Nr 139, poz. 1324 i Nr 229, poz.
+2. Spółki, o których mowa w art. 26 ust. 2 i 3 ustawy wymienionej w art. 1, są obowiązane do prowadzenia dokumentacji, o której mowa w art. 10 ustawy z dnia 29 września 1994 r. o rachunkowości (Dz.U. z 2002 r. Nr 76, poz. 694 oraz z 2003 r. Nr 60, poz. 535, Nr 124, poz. 1152, Nr 139, poz. 1324 i Nr 229, poz. 2276), za 2004 r.:
 
-- **2276)** , za 2004 r.:
 - **1)** za okres do 30 czerwca - na dotychczasowych zasadach;
 - **2)** za okres od 1 lipca - na zasadach określonych w ustawie wymienionej w art. 1 w brzmieniu nadanym niniejszą ustawą.
 

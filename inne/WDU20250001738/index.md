@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 27 listopada 2025 r. w sprawie ogłoszenia jednolitego tekstu ustawy o dopłatach do oprocentowania kredytów bankowych udzielanych przedsiębiorcom dotkniętym skutkami COVID-19 oraz o uproszczonym postępowaniu o zatwierdzenie układu w związku z wystąpieniem COVID-19
 
+*USTAWA z dnia 19 czerwca 2020 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2025 poz. 1738 |
@@ -22,14 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-11-27 |
 | Data wydania | 2025-12-09 |
-| Ostatnia zmiana | 2025-12-10 |
+| Ostatnia zmiana | 2026-10-08 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001738) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/1738/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 zdanie pierwsze ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 19 czerwca 2020 r. o dopłatach do oprocentowania kredytów bankowych udzielanych przedsiębiorcom dotkniętym skutkami COVID-19 oraz o uproszczonym postępowaniu o zatwierdzenie układu w związku z wystąpieniem COVID-19 (Dz. U. z 2022 r. poz. 2141), z uwzględnieniem zmian wprowadzonych ustawą z dnia 9 lipca 2025 r.
-o zmianie ustawy o kontroli niektórych inwestycji oraz ustawy o dopłatach do oprocentowania kredytów bankowych udzielanych przedsiębiorcom dotkniętym skutkami COVID-19 oraz o uproszczonym postępowaniu o zatwierdzenie układu w związku z wystąpieniem COVID-19 (Dz. U. poz. 973) oraz zmian wynikających z przepisów ogłoszonych przed dniem 25 listopada 2025 r.
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje art. 4 ustawy z dnia 9 lipca 2025 r. o zmianie ustawy o kontroli niektórych inwestycji oraz ustawy o dopłatach do oprocentowania kredytów bankowych udzielanych przedsiębiorcom dotkniętym skutkami COVID-19 oraz o uproszczonym postępowaniu o zatwierdzenie układu w związku z wystąpieniem COVID-19 (Dz. U. poz. 973), który stanowi: „ Art. 4. Ustawa wchodzi w życie z dniem 24 lipca 2025 r.”. Marszałek Sejmu: W. Czarzasty
-USTAWA z dnia 19 czerwca 2020 r.
-o dopłatach do oprocentowania kredytów bankowych udzielanych przedsiębiorcom dotkniętym skutkami COVID-19 oraz o uproszczonym postępowaniu o zatwierdzenie układu w związku z wystąpieniem COVID-19
 
 #### Rozdział 1 Przepisy ogólne
 
@@ -49,9 +45,7 @@ o dopłatach do oprocentowania kredytów bankowych udzielanych przedsiębiorcom 
 - **1)** od dnia wejścia w życie ustawy;
 - **2)** przed dniem wejścia w życie ustawy, jeżeli umowy te zostaną dostosowane do warunków określonych w ustawie.
 
-4. W przypadku, o którym mowa w ust. 3 pkt 2, przez umowę kredytu należy rozumieć umowę zmieniającą – dostosowującą umowę kredytu, zawartą przed dniem wejścia w życie ustawy, do warunków określonych w ustawie.
-
-5. Bankiem w rozumieniu ustawy jest bank krajowy, oddział instytucji kredytowej oraz oddział banku zagranicznego, o których mowa w art. 4 ust. 1 pkt 1, 18 i 20 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2024 r. poz. 1646, z późn. zm. ).
+4. W przypadku, o którym mowa w ust. 3 pkt 2, przez umowę kredytu należy rozumieć umowę zmieniającą – dostosowującą umowę kredytu, zawartą przed dniem wejścia w życie ustawy, do warunków określonych w ustawie. [5. Bankiem w rozumieniu ustawy jest bank krajowy, oddział instytucji kredytowej oraz oddział banku zagranicznego, o których mowa w art. 4 ust. 1 pkt 1, 18 i 20 ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2024 r. poz. 1646, z późn. zm. ).] <5. Bankiem w rozumieniu ustawy jest bank krajowy, oddział instytucji kredytowej oraz oddział z państwa trzeciego w rozumieniu odpowiednio art. 4 ust. 1 pkt 1, 18 i 20a ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, z późn. zm. ).>
 
 **Art. 3.** Dopłaty nie stanowią przychodu w rozumieniu przepisów o podatku dochodowym od osób fizycznych oraz przepisów o podatku dochodowym od osób prawnych.
 
@@ -73,7 +67,9 @@ o dopłatach do oprocentowania kredytów bankowych udzielanych przedsiębiorcom 
 2. Do wniosku przedsiębiorca dołącza:
 
 - **1)** dokumenty potwierdzające spełnienie warunku, o którym mowa w art. 4 pkt 4, a także inne dokumenty i oświadczenia wymagane przez bank, wynikające z jego wewnętrznych procedur;
-- **2)** oświadczenie, złożone pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń, o spełnianiu warunków, o których mowa w art. 4 pkt 1–3.
+- **2)** oświadczenie, złożone pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń, o spełnianiu warunków, o których mowa w art. 4 pkt 1–
+
+3.
 
 3. Składający oświadczenie, o którym mowa w ust. 2 pkt 2, jest obowiązany do zawarcia w nim klauzuli następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za składanie fałszywych oświadczeń.
 
@@ -365,7 +361,9 @@ o dopłatach do oprocentowania kredytów bankowych udzielanych przedsiębiorcom 
 
 **Art. 90.** Do decyzji o ustaleniu lokalizacji strategicznej inwestycji w zakresie sieci przesyłowej wydanych przed dniem wejścia w życie niniejszej ustawy stosuje się przepis art. 19 ust. 6 ustawy zmienianej w art. 59 , w brzmieniu nadanym niniejszą ustawą.
 
-**Art. 91.** Wniosek o wyrażenie zgody, o którym mowa w art. 423 ust. 2 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, z późn. zm. ) i w art. 39 ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym (Dz. U. z 2024 r. poz. 125, 834, 1823, 1897 i 1940), na dokonanie czynności prawnych przez uczelnię publiczną albo międzynarodowy instytut naukowy w zakresie rozporządzania skarbowymi papierami wartościowymi przekazanymi w latach 2019 lub 2020 zgodnie z art. 310 ustawy z dnia 3 lipca 2018 r. – Przepisy wprowadzające ustawę – Prawo o szkolnictwie wyższym i nauce (Dz. U. poz. 1669, z późn. zm. ), złożony i nierozpatrzony przed dniem wejścia w życie niniejszej ustawy pozostawia się bez rozpatrzenia.
+**Art. 91.** Wniosek o wyrażenie zgody, o którym mowa w art. 423 ust. 2 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, z późn. zm. ) i w art. 39 ustawy z dnia 16 grudnia 2016 r. o zasadach zarządzania mieniem państwowym (Dz. U. z 2024 r. poz. 125, 834, 1823, 1897 i
+
+- **1940)** , na dokonanie czynności prawnych przez uczelnię publiczną albo międzynarodowy instytut naukowy w zakresie rozporządzania skarbowymi papierami wartościowymi przekazanymi w latach 2019 lub 2020 zgodnie z art. 310 ustawy z dnia 3 lipca 2018 r. – Przepisy wprowadzające ustawę – Prawo o szkolnictwie wyższym i nauce (Dz. U. poz. 1669, z późn. zm. ), złożony i nierozpatrzony przed dniem wejścia w życie niniejszej ustawy pozostawia się bez rozpatrzenia.
 
 **Art. 92.**
 
@@ -446,6 +444,6 @@ o dopłatach do oprocentowania kredytów bankowych udzielanych przedsiębiorcom 
     - **c)** pkt 58 w zakresie art. 31q ust. 8, który wchodzi w życie z dniem następującym po dniu ogłoszenia, z mocą od dnia 1 kwietnia 2020 r.,
     - **d)** pkt 27 i 60, które wchodzą w życie z dniem następującym po dniu ogłoszenia, z mocą od dnia 31 marca 2020 r.;
 
-- **5)** art. 77 pkt 24 i art. 93, które wchodzą w życie po upływie 7 dni od dnia ogłoszenia. (pominięty)
+- **5)** art. 77 pkt 24 i art. 93, które wchodzą w życie po upływie 7 dni od dnia ogłoszenia. Załącznik do ustawy z dnia 19 czerwca 2020 r.
 
 

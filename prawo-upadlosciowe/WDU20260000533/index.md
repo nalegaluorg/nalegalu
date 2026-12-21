@@ -11,7 +11,9 @@ domain: null
 source: pdf
 ---
 
-# Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 27 marca 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy - Prawo restrukturyzacyjne
+# Prawo restrukturyzacyjne
+
+*USTAWA z dnia 15 maja 2015 r.*
 
 | Pole | Wartość |
 |---|---|
@@ -22,28 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-03-27 |
 | Data wydania | 2026-04-17 |
-| Ostatnia zmiana | 2026-04-21 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000533) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/533/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 15 maja 2015 r. – Prawo restrukturyzacyjne (Dz. U. z 2024 r. poz. 1428), z uwzględnieniem stanu prawnego na dzień 25 marca 2026 r. oraz zmian wprowadzonych:
-1) ustawą z dnia 25 lipca 2025 r. o zmianie ustawy – Prawo restrukturyzacyjne, ustawy – Prawo upadłościowe oraz ustawy o Krajowym Rejestrze Zadłużonych (Dz. U. poz. 1085);
-2) ustawą z dnia 5 sierpnia 2025 r. o zmianie ustawy – Prawo bankowe oraz niektórych innych ustaw (Dz. U. poz. 1170);
-3) ustawą z dnia 5 sierpnia 2025 r. o zmianie ustawy – Kodeks postępowania cywilnego, ustawy – Kodeks cywilny oraz niektórych innych ustaw (Dz. U. poz. 1172);
-4) ustawą z dnia 23 stycznia 2026 r. o zmianie ustawy – Kodeks spółek handlowych oraz niektórych innych ustaw (Dz. U.
-poz. 176).
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje:
-1) art. 4 i art. 6 ustawy z dnia 25 lipca 2025 r. o zmianie ustawy – Prawo restrukturyzacyjne, ustawy – Prawo upadłościowe oraz ustawy o Krajowym Rejestrze Zadłużonych (Dz. U. poz. 1085), które stanowią: „Art. 4. W sprawach, w których przed dniem wejścia w życie niniejszej ustawy wpłynął wniosek o ogłoszenie upadłości, wniosek o uznanie orzeczenia o wszczęciu zagranicznego postępowania upadłościowego, wniosek restrukturyzacyjny lub wniosek o stwierdzenie wykonania, zmianę albo uchylenie układu lub doszło do ustalenia dnia układowego, o którym mowa w art. 211 ust. 1 ustawy zmienianej w art. 1, stosuje się przepisy dotychczasowe.” „Art. 6. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”;
-2) art. 5 i art. 6 ustawy z dnia 5 sierpnia 2025 r. o zmianie ustawy – Prawo bankowe oraz niektórych innych ustaw (Dz. U.
-poz. 1170), które stanowią: „Art. 5. Do postępowań upadłościowych oraz postępowań restrukturyzacyjnych, wszczętych i niezakończonych przed dniem wejścia w życie niniejszej ustawy, stosuje się przepisy dotychczasowe.
-
-**Art. 6.** Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”;
-
-- **3)** art. 16 ustawy z dnia 5 sierpnia 2025 r. o zmianie ustawy – Kodeks postępowania cywilnego, ustawy – Kodeks cywilny oraz niektórych innych ustaw (Dz. U. poz. 1172), który stanowi: „Art. 16. Ustawa wchodzi w życie z dniem 1 marca 2026 r., z wyjątkiem:
-- **1)** art. 1 pkt 5 w zakresie art. 125 § 2, który wchodzi w życie z dniem 1 marca 2027 r.;
-- **2)** art. 1 pkt 9, 10, pkt 11 lit. c, pkt 14, 16–18, 21–23 i 35, art. 7, art. 10 oraz art. 14 ust. 3 i 4, które wchodzą w życie po upływie 14 dni od dnia ogłoszenia;
-- **3)** art. 1 pkt 11 lit. a i b, które wchodzą w życie z dniem 1 czerwca 2026 r.;
-- **4)** art. 2, art. 9 i art. 13, które wchodzą w życie po upływie 3 miesięcy od dnia ogłoszenia.”;
-- **4)** art. 35 ustawy z dnia 23 stycznia 2026 r. o zmianie ustawy – Kodeks spółek handlowych oraz niektórych innych ustaw (Dz. U. poz. 176), który stanowi: „Art. 35. Ustawa wchodzi w życie po upływie 12 miesięcy od dnia ogłoszenia, z wyjątkiem art. 28 i art. 33, które wchodzą w życie z dniem 28 lutego 2026 r.”. Marszałek Sejmu: W. Czarzasty USTAWA z dnia 15 maja 2015 r. Prawo restrukturyzacyjne
 
 ## TYTUŁ I Przepisy ogólne o postępowaniach restrukturyzacyjnych i ich skutkach
 
@@ -100,7 +82,7 @@ poz. 1170), które stanowią: „Art. 5. Do postępowań upadłościowych oraz p
 - **1)** Skarbu Państwa i jednostek samorządu terytorialnego;
 - **2)** banków krajowych;
 - **3)** Banku Gospodarstwa Krajowego;
-- **4)** oddziałów banków zagranicznych;
+- **4)** oddziałów z państw trzecich w rozumieniu art. 4 ust. 1 pkt 20a ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, z późn. zm. );
 - **5)** spółdzielczych kas oszczędnościowo-kredytowych;
 - **6)** domów maklerskich, o których mowa w art. 95 ustawy z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi (Dz. U. z 2024 r. poz. 722, z późn. zm. );
 - **7)** zakładów ubezpieczeń i zakładów reasekuracji;
@@ -189,7 +171,8 @@ poz. 1170), które stanowią: „Art. 5. Do postępowań upadłościowych oraz p
 
 **Art. 10a.**
 
-- **9)** 1. Nadzorca albo zarządca sporządza test zaspokojenia, który zawiera:
+1. Nadzorca albo zarządca sporządza test zaspokojenia, który zawiera:
+
 - **1)** wycenę wskazującą metody i założenia przyjęte w trakcie jej sporządzania, obejmującą:
     - **a)** wartość przedsiębiorstwa dłużnika przy założeniu realizacji planu restrukturyzacyjnego i kontynuacji działalności gospodarczej,
     - **b)** wartość majątku dłużnika przy założeniu ogłoszenia jego upadłości i sprzedaży przedsiębiorstwa jako całości oraz odstąpienia od sprzedaży przedsiębiorstwa jako całości i sprzedaży poszczególnych składników majątku; jeżeli składniki majątku dłużnika są obciążone hipoteką, zastawem, zastawem rejestrowym, zastawem skarbowym, hipoteką morską lub innymi prawami i skutkami ujawnienia praw i roszczeń osobistych, w wycenie należy oddzielnie podać, które z tych praw pozostają w mocy po sprzedaży w postępowaniu upadłościowym, a także wartość tych praw oraz wartość składników majątku nimi obciążonych;
@@ -330,7 +313,7 @@ poz. 1170), które stanowią: „Art. 5. Do postępowań upadłościowych oraz p
 
 **Art. 25a.**
 
-- **10)** 1. Nadzorca i zarządca udzielają pomocy dłużnikowi i wierzycielom w prowadzonych przez nich negocjacjach w przedmiocie zawarcia układu.
+1. Nadzorca i zarządca udzielają pomocy dłużnikowi i wierzycielom w prowadzonych przez nich negocjacjach w przedmiocie zawarcia układu.
 
 2. Nadzorca i zarządca, za zgodą dłużnika, mogą przybrać mediatora do pomocy w negocjacjach, o których mowa w ust. 1. Umowę z mediatorem zawiera nadzorca albo zarządca.
 
@@ -340,9 +323,7 @@ poz. 1170), które stanowią: „Art. 5. Do postępowań upadłościowych oraz p
 
 2. Jeżeli istnieje taka potrzeba i możliwość, zarządca podejmuje działania w celu uzyskania dodatkowego źródła finansowania działalności dłużnika, w tym uzyskania pomocy publicznej.
 
-**Art. 26a.**
-
-- **11)** Po obwieszczeniu postanowienia o otwarciu postępowania restrukturyzacyjnego banki, w których dłużnik ma rachunki bankowe, sejfy lub skrytki, oraz spółdzielcze kasy oszczędnościowo-kredytowe, które prowadzą rachunki dłużnika, są obowiązane zawiadomić o tym nadzorcę sądowego albo zarządcę.
+**Art. 26a.** Po obwieszczeniu postanowienia o otwarciu postępowania restrukturyzacyjnego banki, w których dłużnik ma rachunki bankowe, sejfy lub skrytki, oraz spółdzielcze kasy oszczędnościowo-kredytowe, które prowadzą rachunki dłużnika, są obowiązane zawiadomić o tym nadzorcę sądowego albo zarządcę.
 
 **Art. 27.**
 
@@ -452,7 +433,7 @@ poz. 1170), które stanowią: „Art. 5. Do postępowań upadłościowych oraz p
 
 **Art. 34b.**
 
-- **14)** 1. W sprawach dotyczących zlecenia sporządzenia planu restrukturyzacyjnego osobom trzecim, o którym mowa w art. 10 ust. 4, zlecenia sporządzenia wyceny osobom trzecim, o którym mowa w art. 10a ust. 3, zawarcia umowy z mediatorem, o której mowa w art. 25a ust. 2, oraz zlecenia sporządzenia opinii, o którym mowa w art. 164 ust. 3a, nadzorca dokonuje czynności w imieniu własnym na rachunek dłużnika.
+1. W sprawach dotyczących zlecenia sporządzenia planu restrukturyzacyjnego osobom trzecim, o którym mowa w art. 10 ust. 4, zlecenia sporządzenia wyceny osobom trzecim, o którym mowa w art. 10a ust. 3, zawarcia umowy z mediatorem, o której mowa w art. 25a ust. 2, oraz zlecenia sporządzenia opinii, o którym mowa w art. 164 ust. 3a, nadzorca dokonuje czynności w imieniu własnym na rachunek dłużnika.
 
 2. Nadzorca nie odpowiada za zobowiązania zaciągnięte w sprawach, o których mowa w ust. 1.
 
@@ -995,7 +976,7 @@ poz. 1170), które stanowią: „Art. 5. Do postępowań upadłościowych oraz p
 
 **Art. 86a.**
 
-- **21)** 1. Suma wierzytelności, która odpowiada wartości przedmiotu zabezpieczenia, oznacza sumę wierzytelności, która zostałaby zaspokojona z przedmiotu zabezpieczenia w postępowaniu upadłościowym prowadzonym wobec dłużnika.
+1. Suma wierzytelności, która odpowiada wartości przedmiotu zabezpieczenia, oznacza sumę wierzytelności, która zostałaby zaspokojona z przedmiotu zabezpieczenia w postępowaniu upadłościowym prowadzonym wobec dłużnika.
 
 2. W przypadku dłużnika, którego upadłości nie można ogłosić zgodnie z przepisami Prawa upadłościowego, suma wierzytelności, która odpowiada wartości przedmiotu zabezpieczenia, oznacza sumę wierzytelności, która zostałaby zaspokojona z przedmiotu zabezpieczenia w postępowaniu egzekucyjnym prowadzonym wobec dłużnika.
 
@@ -1516,8 +1497,8 @@ poz. 1170), które stanowią: „Art. 5. Do postępowań upadłościowych oraz p
     - **b)** ryzykiem opuszczenia rynku przez przedsiębiorcę o silnych powiązaniach z innymi lokalnymi lub regionalnymi przedsiębiorcami, szczególnie z sektora małych i średnich przedsiębiorców,
     - **c)** występowaniem ograniczeń na rynkach finansowych, skutkujących zwiększeniem liczby upadłości przedsiębiorstw;
 
-- **2)** innych przedsiębiorców niż określeni w pkt 1: poz. 1799 oraz z 2025 r. poz. 1792), która ma charakter stały i której towarzyszą trudności związane z tworzeniem nowych miejsc pracy w tym regionie,
-    - **a)** wyższą niż średnia unijna lub średnia krajowa stopą bezrobocia w regionie określonym na poziomie 2, zgodnie z przepisami w sprawie wprowadzenia Nomenklatury Jednostek Terytorialnych do celów statystycznych (NTS) wydanymi na podstawie art. 40 ust. 2 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2024 r.
+- **2)** innych przedsiębiorców niż określeni w pkt 1: 1799 oraz z 2025 r. poz. 1792), która ma charakter stały i której towarzyszą trudności związane z tworzeniem nowych miejsc pracy w tym regionie,
+    - **a)** wyższą niż średnia unijna lub średnia krajowa stopą bezrobocia w regionie określonym na poziomie 2, zgodnie z przepisami w sprawie wprowadzenia Nomenklatury Jednostek Terytorialnych do celów statystycznych (NTS) wydanymi na podstawie art. 40 ust. 2 ustawy z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz. U. z 2024 r. poz.
     - **b)** ryzykiem przerwania świadczenia usługi w ogólnym interesie gospodarczym lub innej ważnej usługi, którą trudno jest zastąpić i w przypadku której konkurentom trudno byłoby zacząć ją świadczyć,
     - **c)** ryzykiem opuszczenia rynku przez przedsiębiorcę o istotnym znaczeniu dla danego regionu lub sektora,
     - **d)** występowaniem ograniczeń na rynkach finansowych, skutkujących zwiększeniem liczby upadłości przedsiębiorstw,
@@ -1727,9 +1708,7 @@ poz. 1170), które stanowią: „Art. 5. Do postępowań upadłościowych oraz p
 
 - **1)** sumę, o jaką kapitał zakładowy ma zostać podwyższony, a w przypadku prostej spółki akcyjnej – liczbę akcji, które mają zostać wyemitowane;
 - **2)** liczbę oraz wartość nominalną nowo ustanowionych udziałów lub akcji lub też wartość, o którą następuje podwyższenie wartości nominalnej udziałów lub akcji już istniejących, a w przypadku akcji niemających wartości nominalnej – ich liczbę i cenę emisyjną;
-- **3)** określenie, że objęcie udziałów lub akcji następuje z wyłączeniem prawa pierwszeństwa lub poboru, przy czym wyłączenie prawa pierwszeństwa lub poboru następuje nawet wówczas, jeżeli takiej możliwości nie przewiduje umowa spółki lub statut;
-- **4)** oznaczenie, czy akcje nowej emisji są na okaziciela, czy imienne;
-- **4)** (uchylony)
+- **3)** określenie, że objęcie udziałów lub akcji następuje z wyłączeniem prawa pierwszeństwa lub poboru, przy czym wyłączenie prawa pierwszeństwa lub poboru następuje nawet wówczas, jeżeli takiej możliwości nie przewiduje umowa spółki lub statut; [4) oznaczenie, czy akcje nowej emisji są na okaziciela, czy imienne;]
 - **5)** cenę emisyjną nowych akcji;
 - **6)** datę, od której nowe akcje mają uczestniczyć w dywidendzie.
 
@@ -1781,7 +1760,7 @@ poz. 1170), które stanowią: „Art. 5. Do postępowań upadłościowych oraz p
 
 **Art. 161a.**
 
-- **35)** 1. Propozycje układowe dla wierzycieli wymienionych w art. 161 ust. 1a pkt 3 przewidują stopień zaspokojenia niemniej korzystny niż w postępowaniu upadłościowym, które byłoby prowadzone wobec dłużnika, chyba że wierzyciel wyrazi zgodę na warunki mniej korzystne.
+1. Propozycje układowe dla wierzycieli wymienionych w art. 161 ust. 1a pkt 3 przewidują stopień zaspokojenia niemniej korzystny niż w postępowaniu upadłościowym, które byłoby prowadzone wobec dłużnika, chyba że wierzyciel wyrazi zgodę na warunki mniej korzystne.
 
 2. Propozycje, o których mowa w ust. 1, nie mogą przewidywać innego sposobu zaspokojenia niż przewidziany w umowie ustanawiającej zabezpieczenie, chyba że wierzyciel wyraził na to zgodę.
 
@@ -1845,9 +1824,7 @@ poz. 1170), które stanowią: „Art. 5. Do postępowań upadłościowych oraz p
 
 8. Postanowienie sądu drugiej instancji w przedmiocie rozpoznania zażalenia na postanowienie w przedmiocie zatwierdzenia układu oraz informację o prawomocności postanowienia w przedmiocie zatwierdzenia układu obwieszcza się.
 
-**Art. 165a.**
-
-- **44)** Sąd może dokonać zmian w układzie, jeżeli zmiany te nie naruszają istotnych postanowień układu i na skutek ich wprowadzenia sąd zatwierdzi układ.
+**Art. 165a.** Sąd może dokonać zmian w układzie, jeżeli zmiany te nie naruszają istotnych postanowień układu i na skutek ich wprowadzenia sąd zatwierdzi układ.
 
 #### Rozdział 4 Skutki układu
 
@@ -2287,7 +2264,8 @@ poz. 1170), które stanowią: „Art. 5. Do postępowań upadłościowych oraz p
 
 **Art. 211b.**
 
-- **56)** 1. W terminie co najmniej trzydziestu dni przed dniem rozpoczęcia zbierania głosów wierzycieli albo przed dniem zwołania zgromadzenia wierzycieli w celu głosowania nad układem nadzorca układu sporządza:
+1. W terminie co najmniej trzydziestu dni przed dniem rozpoczęcia zbierania głosów wierzycieli albo przed dniem zwołania zgromadzenia wierzycieli w celu głosowania nad układem nadzorca układu sporządza:
+
 - **1)** spis wierzytelności;
 - **2)** spis wierzytelności spornych;
 - **3)** plan restrukturyzacyjny;
@@ -2337,13 +2315,9 @@ poz. 1170), które stanowią: „Art. 5. Do postępowań upadłościowych oraz p
 
 5. Przez inne dane umożliwiające jednoznaczną identyfikację, o których mowa w ust. 1 pkt 1 i 2, rozumie się dane, o których mowa w art. 86 ust. 6.
 
-**Art. 214.**
+**Art. 214.** Jeżeli propozycje układowe przewidują, że dłużnikowi ma zostać udzielone wsparcie, o którym mowa w art. 140, wierzycielowi, który ma udzielić wsparcia, doręcza się plan restrukturyzacyjny oraz test prywatnego wierzyciela lub test prywatnego inwestora, o których mowa w art. 140, wraz z dokumentami, o których mowa w art. 37 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2025 r. poz. 468 i 1652).
 
-- **58)** Jeżeli propozycje układowe przewidują, że dłużnikowi ma zostać udzielone wsparcie, o którym mowa w art. 140, wierzycielowi, który ma udzielić wsparcia, doręcza się plan restrukturyzacyjny oraz test prywatnego wierzyciela lub test prywatnego inwestora, o których mowa w art. 140, wraz z dokumentami, o których mowa w art. 37 ustawy z dnia 30 kwietnia 2004 r. o postępowaniu w sprawach dotyczących pomocy publicznej (Dz. U. z 2025 r. poz. 468 i 1652).
-
-**Art. 215.**
-
-- **59)** Głos wierzyciela zachowuje ważność, o ile wniosek dłużnika o zatwierdzenie układu wpłynął do sądu przed upływem czterech miesięcy od dnia oddania głosu.
+**Art. 215.** Głos wierzyciela zachowuje ważność, o ile wniosek dłużnika o zatwierdzenie układu wpłynął do sądu przed upływem czterech miesięcy od dnia oddania głosu.
 
 **Art. 216.**
 
@@ -2369,7 +2343,7 @@ poz. 1170), które stanowią: „Art. 5. Do postępowań upadłościowych oraz p
 
 **Art. 218a.**
 
-- **60)** 1. Postępowanie o zatwierdzenie układu umarza się z mocy prawa z dniem złożenia przez dłużnika do akt oświadczenia o rezygnacji z dalszego prowadzenia postępowania. Oświadczenie to może być złożone do momentu złożenia do sądu wniosku o zatwierdzenie układu.
+1. Postępowanie o zatwierdzenie układu umarza się z mocy prawa z dniem złożenia przez dłużnika do akt oświadczenia o rezygnacji z dalszego prowadzenia postępowania. Oświadczenie to może być złożone do momentu złożenia do sądu wniosku o zatwierdzenie układu.
 
 2. Postępowanie o zatwierdzenie układu umarza się z mocy prawa, jeżeli w terminie czterech miesięcy od dnia dokonania obwieszczenia o ustaleniu dnia układowego nie wpłynie do sądu wniosek o zatwierdzenie układu.
 
@@ -2502,9 +2476,7 @@ poz. 1170), które stanowią: „Art. 5. Do postępowań upadłościowych oraz p
 
 **Art. 226h.** Dłużnik w terminie do wniesienia zażalenia na postanowienie o odmowie zatwierdzenia układu albo w terminie siedmiu dni od umorzenia postępowania w przedmiocie rozpoznania wniosku o zatwierdzenie układu może złożyć uproszczony wniosek o otwarcie postępowania sanacyjnego, o którym mowa w art. 328, albo uproszczony wniosek o ogłoszenie upadłości, o którym mowa w art. 334.
 
-**Art. 226i.**
-
-- **61)** Przez dzień złożenia wniosku o ogłoszenie upadłości i przez dzień zakończenia postępowania restrukturyzacyjnego, o których mowa w art. 131a Prawa upadłościowego, rozumie się także odpowiednio dzień dokonania obwieszczenia oraz dzień umorzenia postępowania, o których mowa w art. 218a.
+**Art. 226i.** Przez dzień złożenia wniosku o ogłoszenie upadłości i przez dzień zakończenia postępowania restrukturyzacyjnego, o których mowa w art. 131a Prawa upadłościowego, rozumie się także odpowiednio dzień dokonania obwieszczenia oraz dzień umorzenia postępowania, o których mowa w art. 218a.
 
 ### DZIAŁ II Przyspieszone postępowanie układowe
 
@@ -2763,7 +2735,8 @@ poz. 1170), które stanowią: „Art. 5. Do postępowań upadłościowych oraz p
 
 **Art. 261.**
 
-- **64)** 1. W terminie trzydziestu dni od dnia otwarcia przyspieszonego postępowania układowego nadzorca sądowy sporządza i składa sędziemu-komisarzowi:
+1. W terminie trzydziestu dni od dnia otwarcia przyspieszonego postępowania układowego nadzorca sądowy sporządza i składa sędziemu-komisarzowi:
+
 - **1)** plan restrukturyzacyjny uwzględniający propozycje restrukturyzacji przedstawione przez dłużnika;
 - **2)** spis wierzytelności;
 - **3)** spis wierzytelności spornych.
@@ -2776,9 +2749,7 @@ poz. 1170), które stanowią: „Art. 5. Do postępowań upadłościowych oraz p
 
 3. Uczestnicy postępowania mogą złożyć zastrzeżenia do dokumentów, o których mowa w ust. 2, w terminie dwóch tygodni od dnia ich sporządzenia. Nadzorca sądowy w terminie dwóch tygodni uwzględnia zastrzeżenia i dokonuje zmian w dokumentach, do których złożono zastrzeżenia, albo składa do akt oświadczenie o nieuwzględnieniu zastrzeżeń wraz z uzasadnieniem. Wniesienie zastrzeżeń nie wpływa na termin rozpoczęcia procedury głosowania oraz na termin zwołania zgromadzenia wierzycieli.
 
-**Art. 262.**
-
-- **65)** Jeżeli od dnia sporządzenia spisów, o których mowa w art. 261 ust. 1 pkt 2 i 3, zaszły zmiany lub jeżeli dłużnik zgłosił zastrzeżenia, o których mowa w art. 90 ust. 1, nadzorca sądowy składa na zgromadzeniu wierzycieli aktualny spis wierzytelności i spis wierzytelności spornych.
+**Art. 262.** Jeżeli od dnia sporządzenia spisów, o których mowa w art. 261 ust. 1 pkt 2 i 3, zaszły zmiany lub jeżeli dłużnik zgłosił zastrzeżenia, o których mowa w art. 90 ust. 1, nadzorca sądowy składa na zgromadzeniu wierzycieli aktualny spis wierzytelności i spis wierzytelności spornych.
 
 **Art. 263.**
 
@@ -2798,9 +2769,7 @@ poz. 1170), które stanowią: „Art. 5. Do postępowań upadłościowych oraz p
 
 ##### Oddział 1 Wniosek o otwarcie postępowania układowego
 
-**Art. 265.**
-
-- **67)** O ile przepisy niniejszego rozdziału nie stanowią inaczej, wniosek o otwarcie postępowania układowego powinien odpowiadać wymogom formalnym określonym w art. 227 ust. 1 pkt 1–3 i 6–10.
+**Art. 265.** O ile przepisy niniejszego rozdziału nie stanowią inaczej, wniosek o otwarcie postępowania układowego powinien odpowiadać wymogom formalnym określonym w art. 227 ust. 1 pkt 1–3 i 6–10.
 
 **Art. 266.**
 
@@ -2862,7 +2831,7 @@ poz. 1170), które stanowią: „Art. 5. Do postępowań upadłościowych oraz p
 
 ##### Oddział 1 Skutki otwarcia postępowania układowego co do osoby, majątku i zobowiązań dłużnika
 
-**Art. 273.** Po otwarciu postępowania układowego przepisy art. 238–256 stosuje się odpowiednio.
+**Art. 273.** Po otwarciu postępowania układowego przepisy art. 238– 256 stosuje się odpowiednio.
 
 **Art. 274.**
 
@@ -3104,7 +3073,7 @@ poz. 1170), które stanowią: „Art. 5. Do postępowań upadłościowych oraz p
 
 5. Do poręczeń, gwarancji i innych podobnych czynności dokonywanych w celu zabezpieczenia świadczenia przepisy ust. 1–4 stosuje się odpowiednio.
 
-6. Do zabezpieczeń ustanowionych przed dniem otwarcia postępowania sanacyjnego w związku z terminowymi operacjami finansowymi, pożyczkami instrumentów finansowych lub sprzedażą instrumentów finansowych ze zobowiązaniem do ich odkupu, o których mowa w art. 250 ust. 1, przepisów ust. 1–4 nie stosuje się.
+6. Do zabezpieczeń ustanowionych przed dniem otwarcia postępowania sanacyjnego w związku z terminowymi operacjami finansowymi, pożyczkami instrumentów finansowych lub sprzedażą instrumentów finansowych ze zobowiązaniem do ich odkupu, o których mowa w art. 250 ust. 1, przepisów ust. 1– 4 nie stosuje się.
 
 **Art. 305.**
 
@@ -3122,7 +3091,7 @@ poz. 1170), które stanowią: „Art. 5. Do postępowań upadłościowych oraz p
 
 5. Na postanowienie zażalenie przysługuje również reprezentantowi dłużnika, pracownikowi dłużnika wykonującemu zadania w zakresie zarządu przedsiębiorstwem lub osobie świadczącej usługi związane z zarządem lub nadzorem nad przedsiębiorstwem dłużnika.
 
-6. Do świadczeń przysługujących w związku z rozwiązaniem stosunku pracy albo umowy o usługi związane z zarządem przedsiębiorstwem przepisy ust. 1–4 stosuje się odpowiednio, z tym że ograniczenie wysokości tych świadczeń następuje do wysokości określonych według zasad powszechnie obowiązujących.
+6. Do świadczeń przysługujących w związku z rozwiązaniem stosunku pracy albo umowy o usługi związane z zarządem przedsiębiorstwem przepisy ust. 1– 4 stosuje się odpowiednio, z tym że ograniczenie wysokości tych świadczeń następuje do wysokości określonych według zasad powszechnie obowiązujących.
 
 **Art. 306.**
 
@@ -3237,7 +3206,7 @@ poz. 1170), które stanowią: „Art. 5. Do postępowań upadłościowych oraz p
 
 2. Skarbowi Państwa reprezentowanemu przez Ministra Obrony Narodowej przysługuje prawo wykupu składników majątku służących do prowadzenia działalności w dziedzinie obronności i bezpieczeństwa państwa.
 
-2a. O zamiarze sprzedaży składników majątku służących do prowadzenia działalności w dziedzinie obronności i bezpieczeństwa państwa zarządca zawiadamia Ministra Obrony Narodowej, który może przedstawić sędziemu-komisarzowi w terminie:
+2a. O zamiarze sprzedaży składników majątku służących do prowadzenia działalności w dziedzinie obronności i bezpieczeństwa państwa zarządca zawiadamia Ministra Obrony Narodowej, który może przedstawić sędziemukomisarzowi w terminie:
 
 - **1)** tygodnia od dnia zawiadomienia – opinię albo
 - **2)** trzydziestu dni od dnia zawiadomienia – oświadczenie o skorzystaniu z prawa wykupu, o którym mowa w ust. 2.

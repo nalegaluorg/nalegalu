@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 6 września 2001 r. o transporcie drogowym.*
 
-Łącznie: **137** orzeczeń
+Łącznie: **139** orzeczeń
 (pominięto 207 orzeczeń sądów rejonowych)
 
 ## art. 3 (2)
@@ -64,8 +64,9 @@ Orzeczenia powołujące: *Ustawa z dnia 6 września 2001 r. o transporcie drogow
 - 2015-06-17 | SO | [VI ACa 1475/14](https://www.saos.org.pl/judgments/171747) | Wyrok
 - 2012-12-13 | SO | [VI ACa 967/12](https://www.saos.org.pl/judgments/7782) | Wyrok
 
-## art. 34 (63)
+## art. 34 (64)
 
+- 2024-08-20 | SO | [V AGa 189/23](https://www.saos.org.pl/judgments/555178) | Wyrok
 - 2021-03-18 | SO | [II AKa 454/20](https://www.saos.org.pl/judgments/472106) | Wyrok
 - 2019-06-27 | SO | [III AUa 67/19](https://www.saos.org.pl/judgments/408786) | Wyrok
 - 2019-04-26 | SO | [I ACa 558/18](https://www.saos.org.pl/judgments/388199) | Wyrok
@@ -242,7 +243,7 @@ Orzeczenia powołujące: *Ustawa z dnia 6 września 2001 r. o transporcie drogow
 - 2015-12-16 | SO | [I ACz 2708/15](https://www.saos.org.pl/judgments/203799) | Postanowienie
 - 2016-04-11 | SO | [I C 138/13](https://www.saos.org.pl/judgments/466965) | Postanowienie
 
-## (ogólnie) (18)
+## (ogólnie) (19)
 
 - 2022-07-19 | SO | [III AUa 668/21](https://www.saos.org.pl/judgments/481649) | Wyrok
 - 2021-03-31 | SO | [III AUa 801/20](https://www.saos.org.pl/judgments/463035) | Wyrok
@@ -255,6 +256,7 @@ Orzeczenia powołujące: *Ustawa z dnia 6 września 2001 r. o transporcie drogow
 - 2015-12-07 | SO | [III AUa 1096/15](https://www.saos.org.pl/judgments/193050) | Wyrok
 - 2014-10-14 | SO | [VI ACa 1905/13](https://www.saos.org.pl/judgments/73653) | Wyrok
 - 2017-07-03 | SO | [VII Pa 70/17](https://www.saos.org.pl/judgments/329385) | Wyrok
+- 2025-02-18 | SO | [VII W 439/24](https://www.saos.org.pl/judgments/550667) | Uzasadnienie
 - 2024-12-20 | SO | [VIII U 1157/24](https://www.saos.org.pl/judgments/526888) | Uzasadnienie
 - 2023-08-03 | SO | [VIII U 548/23](https://www.saos.org.pl/judgments/513937) | Uzasadnienie
 - 2022-08-11 | SO | [III Ca 1152/22](https://www.saos.org.pl/judgments/485355) | Uzasadnienie

@@ -2455,24 +2455,13 @@ source: pdf
     - **a)** w ust. 1: – w pkt 2: – – uchyla się lit. g, – – lit. h otrzymuje brzmienie: „h) związanych z nadawaniem programów ogólnodostępnych i abonamentowych (PKWiU dział 60),”, – – uchyla się lit. n, – – uchyla się lit. p, – – uchyla się lit. w, – – w lit. x skreśla się wyrazy „innych niż świadczone w ramach wolnych zawodów,”, – po pkt 2 dodaje się pkt 2a i 2b w brzmieniu: „2a) 14% przychodów ze świadczenia usług:
     - **a)** w zakresie opieki zdrowotnej (PKWiU dział 86),
     - **b)** architektonicznych i inżynierskich; usług badań i analiz technicznych (PKWiU dział 71),
-    - **c)** w zakresie specjalistycznego projektowania (PKWiU
-
-74. 1);
+    - **c)** w zakresie specjalistycznego projektowania (PKWiU 74.1);
 
 - **2b)** 12% przychodów ze świadczenia usług:
-    - **a)** związanych z wydawaniem: – pakietów gier komputerowych (PKWiU ex
+    - **a)** związanych z wydawaniem: – pakietów gier komputerowych (PKWiU ex 58.21.10.0), z wyłączeniem publikowania gier komputerowych w trybie on-line, – pakietów oprogramowania systemowego (PKWiU 58.29.1), – pakietów oprogramowania użytkowego (PKWiU 58.29.2), – oprogramowania komputerowego pobieranego z Internetu (PKWiU ex 58.29.3), z wyłączeniem pobierania oprogramowania w trybie on-line,
+    - **b)** związanych z doradztwem w zakresie sprzętu komputerowego (PKWiU 62.02.10.0), związanych z oprogramowaniem (PKWiU ex 62.01.1), objętych grupowaniem „Oryginały oprogramowania komputerowego” (PKWiU 62.01.2), związanych z doradztwem w zakresie oprogramowania (PKWiU ex 62.02), w zakresie instalowania oprogramowania (PKWiU ex 62.09.20.0), związanych z zarządzaniem siecią i systemami informatycznymi (PKWiU 62.03.1);”, – w pkt 4 w lit. g skreśla się wyrazy „ , innych niż świadczone w ramach wolnych zawodów”, – w pkt 5 w lit. c skreśla się wyrazy „innych niż świadczone w ramach wolnych zawodów,”, – w pkt 7 lit. e otrzymuje brzmienie: „e) o których mowa w art. 14 ust. 2 pkt 2, 5–10 i 19–22 ustawy o podatku dochodowym,”,
+    - **b)** w ust. 3 po pkt 2 dodaje się pkt 2a i 2b w brzmieniu: „2a) ust. 1 pkt 2a, ryczałt wynosi 14%;
 
-58. 21.10.0), z wyłączeniem publikowania gier komputerowych w trybie on-line, – pakietów oprogramowania systemowego (PKWiU
-
-58. 29.1), – pakietów oprogramowania użytkowego (PKWiU
-
-58. 29.2), – oprogramowania komputerowego pobieranego z Internetu (PKWiU ex 58.29.3), z wyłączeniem pobierania oprogramowania w trybie on-line,
-
-- **b)** związanych z doradztwem w zakresie sprzętu komputerowego (PKWiU 62.02.10.0), związanych z oprogramowaniem (PKWiU ex 62.01.1), objętych grupowaniem „Oryginały oprogramowania komputerowego” (PKWiU 62.01.2), związanych z doradztwem w zakresie oprogramowania (PKWiU ex
-
-62. 02), w zakresie instalowania oprogramowania (PKWiU ex 62.09.20.0), związanych z zarządzaniem siecią i systemami informatycznymi (PKWiU 62.03.1);”, – w pkt 4 w lit. g skreśla się wyrazy „ , innych niż świadczone w ramach wolnych zawodów”, – w pkt 5 w lit. c skreśla się wyrazy „innych niż świadczone w ramach wolnych zawodów,”, – w pkt 7 lit. e otrzymuje brzmienie: „e) o których mowa w art. 14 ust. 2 pkt 2, 5–10 i 19–22 ustawy o podatku dochodowym,”,
-
-- **b)** w ust. 3 po pkt 2 dodaje się pkt 2a i 2b w brzmieniu: „2a) ust. 1 pkt 2a, ryczałt wynosi 14%;
 - **2b)** ust. 1 pkt 2b, ryczałt wynosi 12%;”,
     - **c)** dodaje się ust. 14 w brzmieniu: „14. W przypadku osiągania przez podatnika przychodów z pozarolniczej działalności gospodarczej, również gdy działalność ta jest prowadzona w formie spółki, oraz przychodów, o których mowa w art. 6 ust. 1a, kwota przychodów określona w ust. 1 pkt 4 dotyczy odrębnie przychodów osiąganych z tych źródeł przychodów.”;
 

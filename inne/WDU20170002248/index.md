@@ -25,17 +25,15 @@ source: pdf
 | Ostatnia zmiana | 2024-03-14 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20170002248) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2017/2248/text.pdf) |
 
-**§ 1.** W rozporządzeniu Rady Ministrów z dnia 15 grudnia 1998 sowania i udostępniania krajowego rejestru urzędowego podziału terytorialnego organów administracji rządowej i jednostek samorządu terytorialnego „Identyfikatory i nazwy jednostek podziału terytorialnego kraju” wprowadza
-
-- **1)** w części dotyczącej województwa lubelskiego powiatu opolskiego zastępuje się wyrazami: „Józefów nad Wisłą 061202 3 Józefów nad Wisłą – miasto 061202 4 Józefów nad Wisłą – obszar wiejski 061202 5”;
-- **2)** w części dotyczącej województwa lubuskiego powiatu nowosolskiego stępuje się wyrazami: „Otyń 080407 3 Otyń – miasto 080407 4 Otyń – obszar wiejski 080407 5”;
-- **3)** w części dotyczącej województwa małopolskiego powiatu nowosądeckiego zastępuje się wyrazami: „Chełmiec 121002 3 Chełmiec – miasto 121002 4 Chełmiec – obszar wiejski 121002 5”;
-- **4)** w części dotyczącej województwa mazowieckiego powiatu gostynińskiego zastępuje się wyrazami: „Sanniki 140404 3 Sanniki – miasto 140404 4 Sanniki – obszar wiejski 140404 5”;
-- **5)** w części dotyczącej województwa opolskiego powiatu opolskiego zastępuje się wyrazami: „Tułowice 160912 3 Tułowice – miasto 160912 4 Tułowice – obszar wiejski 160912 5”;
-- **6)** w części dotyczącej województwa świętokrzyskiego:
-    - **a)** powiatu buskiego w części Gminy wyrazy „Wiślica 260108 „Wiślica 260108 3 Wiślica – miasto 260108 4 Wiślica – obszar wiejski 260108 5”,
-    - **b)** powiatu kieleckiego w części Gminy wyrazy „Łagów 260407 „Łagów 260407 3 Łagów – miasto 260407 4 Łagów – obszar wiejski 260407 5”,
-    - **c)** powiatu koneckiego w części Gminy: – wyrazy „Radoszyce 260504 2” zastępuje się wyrazami: „Radoszyce 260504 3 Radoszyce – miasto 260504 4 Radoszyce – obszar wiejski 260504 5”, – wyrazy „Słupia (Konecka) 260506 2” zastępuje się wyrazami
-
-**§ 2.** Rozporządzenie wchodzi w życie z dniem 1 stycznia 2018 r.
+§ 1. W rozporządzeniu Rady Ministrów z dnia 15 grudnia 1998 sowania i udostępniania krajowego rejestru urzędowego podziału terytorialnego organów administracji rządowej i jednostek samorządu terytorialnego „Identyfikatory i nazwy jednostek podziału terytorialnego kraju” wprowadza
+1) w części dotyczącej województwa lubelskiego powiatu opolskiego zastępuje się wyrazami: „Józefów nad Wisłą 061202 3 Józefów nad Wisłą – miasto 061202 4 Józefów nad Wisłą – obszar wiejski 061202 5”;
+2) w części dotyczącej województwa lubuskiego powiatu nowosolskiego stępuje się wyrazami: „Otyń 080407 3 Otyń – miasto 080407 4 Otyń – obszar wiejski 080407 5”;
+3) w części dotyczącej województwa małopolskiego powiatu nowosądeckiego zastępuje się wyrazami: „Chełmiec 121002 3 Chełmiec – miasto 121002 4 Chełmiec – obszar wiejski 121002 5”;
+4) w części dotyczącej województwa mazowieckiego powiatu gostynińskiego zastępuje się wyrazami: „Sanniki 140404 3 Sanniki – miasto 140404 4 Sanniki – obszar wiejski 140404 5”;
+5) w części dotyczącej województwa opolskiego powiatu opolskiego zastępuje się wyrazami: „Tułowice 160912 3 Tułowice – miasto 160912 4 Tułowice – obszar wiejski 160912 5”;
+6) w części dotyczącej województwa świętokrzyskiego:
+a) powiatu buskiego w części Gminy wyrazy „Wiślica 260108 „Wiślica 260108 3 Wiślica – miasto 260108 4 Wiślica – obszar wiejski 260108 5”,
+b) powiatu kieleckiego w części Gminy wyrazy „Łagów 260407 „Łagów 260407 3 Łagów – miasto 260407 4 Łagów – obszar wiejski 260407 5”,
+c) powiatu koneckiego w części Gminy: – wyrazy „Radoszyce 260504 2” zastępuje się wyrazami: „Radoszyce 260504 3 Radoszyce – miasto 260504 4 Radoszyce – obszar wiejski 260504 5”, – wyrazy „Słupia (Konecka) 260506 2” zastępuje się wyrazami
+§ 2. Rozporządzenie wchodzi w życie z dniem 1 stycznia 2018 r.
 

@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2023-07-13 |
 | Data wydania | 2023-09-15 |
-| Ostatnia zmiana | 2025-07-16 |
+| Ostatnia zmiana | 2026-07-16 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230001890) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/1890/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2023 r. poz. 1094, 1113, 1501, 1506, 1688 i 1719) wprowadza się następujące zmiany:
@@ -81,11 +81,9 @@ source: pdf
 - **12)** Inwestycji lub Inwestycji Towarzyszącej realizowanych na podstawie ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym (Dz. U. z 2023 r. poz. 892, 1113 i 1688),
 - **13)** inwestycji mieszkaniowej oraz inwestycji towarzyszących realizowanych na podstawie ustawy z dnia 5 lipca 2018 r. o ułatwieniach w przygotowaniu i realizacji inwestycji mieszkaniowych oraz inwestycji towarzyszących (Dz. U. z 2021 r. poz. 1538 oraz z 2023 r. poz. 553, 803 i 1688),
 - **14)** strategicznej inwestycji w sektorze naftowym,
-- **15)** inwestycji w zakresie budowy Muzeum Westerplatte i Wojny 1939 – Oddziału Muzeum II Wojny Światowej w Gdańsku realizowanych na podstawie ustawy z dnia 19 lipca 2019 r. o inwestycjach w zakresie budowy Muzeum Westerplatte i Wojny 1939 – Oddziału Muzeum II Wojny Światowej w Gdańsku (Dz. U. z 2021 r. poz. 1280 oraz z 2023 r. poz.
-- **1688)** ,
+- **15)** inwestycji w zakresie budowy Muzeum Westerplatte i Wojny 1939 – Oddziału Muzeum II Wojny Światowej w Gdańsku realizowanych na podstawie ustawy z dnia 19 lipca 2019 r. o inwestycjach w zakresie budowy Muzeum Westerplatte i Wojny 1939 – Oddziału Muzeum II Wojny Światowej w Gdańsku (Dz. U. z 2021 r. poz. 1280 oraz z 2023 r. poz. 1688),
 - **16)** inwestycji w zakresie budowy portu zewnętrznego realizowanej na podstawie ustawy z dnia 9 sierpnia 2019 r. o inwestycjach w zakresie budowy portów zewnętrznych (Dz. U. z 2022 r. poz. 1635 oraz z 2023 r. poz. 1688),
-- **17)** inwestycji w zakresie odbudowy Pałacu Saskiego, Pałacu Brühla oraz kamienic przy ulicy Królewskiej w Warszawie realizowanych na podstawie ustawy z dnia 11 sierpnia 2021 r. o przygotowaniu i realizacji inwestycji w zakresie odbudowy Pałacu Saskiego, Pałacu Brühla oraz kamienic przy ulicy Królewskiej w Warszawie (Dz. U. poz. 1551 oraz z 2023 r. poz.
-- **1688)** ,
+- **17)** inwestycji w zakresie odbudowy Pałacu Saskiego, Pałacu Brühla oraz kamienic przy ulicy Królewskiej w Warszawie realizowanych na podstawie ustawy z dnia 11 sierpnia 2021 r. o przygotowaniu i realizacji inwestycji w zakresie odbudowy Pałacu Saskiego, Pałacu Brühla oraz kamienic przy ulicy Królewskiej w Warszawie (Dz. U. poz. 1551 oraz z 2023 r. poz. 1688),
 - **18)** przedsięwzięć realizowanych na podstawie ustawy z dnia 2 grudnia 2021 r. o wsparciu przygotowania III Igrzysk Europejskich w 2023 roku (Dz. U. z 2023 r. poz. 851 i 1053),
 - **19)** inwestycji w zakresie lotniska użytku publicznego realizowanej na podstawie ustawy z dnia 12 lutego 2009 r. o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie lotnisk użytku publicznego (Dz. U. z 2023 r. poz. 979),
 - **20)** inwestycji realizowanych w interesie bezpieczeństwa i obronności w rozumieniu art. 2 pkt 9 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. poz. 2305 oraz z 2023 r. poz. 347, 641, 1615, 1834 i
@@ -682,7 +680,7 @@ source: pdf
 
 5. W przypadku zagrożenia przekroczeniem przyjętego na dany rok budżetowy maksymalnego limitu wydatków, o którym mowa w ust. 1, oraz w przypadku, gdy w okresie od początku roku kalendarzowego do dnia ostatniej oceny, o której mowa w ust. 2, część limitu rocznego przypadająca proporcjonalnie na ten okres zostanie przekroczona co najmniej o 10%, wydatki budżetu państwa będące skutkiem finansowym niniejszej ustawy zmniejsza się do poziomu zgodnego z limitem.
 
-**Art. 25.** Przepisy art. 59a ust. 4 pkt 13 oraz art. 103c ust. 11 pkt 2 lit. i ustawy zmienianej w art. 1 tracą moc z dniem 1 lipca 2026 r.
+**Art. 25.** Przepisy art. 59a ust. 4 pkt 13 oraz art. 103c ust. 11 pkt 2 lit. i ustawy zmienianej w art. 1 tracą moc z dniem 1 września 2026 r.
 
 **Art. 26.** Ustawa wchodzi w życie po upływie 30 dni od dnia ogłoszenia, z wyjątkiem:
 

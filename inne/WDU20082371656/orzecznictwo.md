@@ -2,10 +2,10 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomostowych*
 
-Łącznie: **2128** orzeczeń
-(pominięto 1335 orzeczeń sądów rejonowych)
+Łącznie: **2194** orzeczeń
+(pominięto 1400 orzeczeń sądów rejonowych)
 
-## art. 1 (177)
+## art. 1 (185)
 
 - 2012-12-19 | TK | [K 9/12](https://www.saos.org.pl/judgments/110908) | Wyrok ★
 - 2011-03-03 | TK | [K 23/09](https://www.saos.org.pl/judgments/110276) | Wyrok ★
@@ -13,6 +13,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2009-04-07 | TK | [Tw 7/09](https://www.saos.org.pl/judgments/109612) | Postanowienie ★
 - 2009-02-23 | TK | [Tw 4/09](https://www.saos.org.pl/judgments/109609) | Postanowienie ★
 - 2012-12-06 | SN | [I PK 145/12](https://www.saos.org.pl/judgments/99907) | Wyrok ★
+- 2026-06-03 | SO | [III AUa 968/25](https://www.saos.org.pl/judgments/548943) | Wyrok
 - 2024-07-19 | SO | [III AUa 322/23](https://www.saos.org.pl/judgments/530697) | Wyrok
 - 2023-11-29 | SO | [III AUa 14/23](https://www.saos.org.pl/judgments/504743) | Wyrok
 - 2022-11-17 | SO | [III AUa 282/22](https://www.saos.org.pl/judgments/478748) | Wyrok
@@ -33,6 +34,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2014-05-22 | SO | [III AUa 53/14](https://www.saos.org.pl/judgments/48110) | Wyrok
 - 2014-01-09 | SO | [III AUa 705/13](https://www.saos.org.pl/judgments/32245) | Wyrok
 - 2013-08-06 | SO | [III AUa 1757/12](https://www.saos.org.pl/judgments/20126) | Wyrok
+- 2025-01-23 | SO | [III AUa 1447/24](https://www.saos.org.pl/judgments/555646) | Uzasadnienie
 - 2021-05-20 | SO | [III AUa 109/21](https://www.saos.org.pl/judgments/459006) | Uzasadnienie
 - 2021-06-10 | SO | [VII U 2525/20](https://www.saos.org.pl/judgments/448100) | Wyrok
 - 2020-10-28 | SO | [VII U 607/20](https://www.saos.org.pl/judgments/448814) | Wyrok
@@ -41,6 +43,12 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2017-11-09 | SO | [VII U 2793/17](https://www.saos.org.pl/judgments/321740) | Wyrok
 - 2015-11-06 | SO | [IV U 1004/15](https://www.saos.org.pl/judgments/212948) | Wyrok
 - 2015-05-27 | SO | [IV U 1104/14](https://www.saos.org.pl/judgments/172095) | Wyrok
+- 2026-11-09 | SO | [VIII U 963/26](https://www.saos.org.pl/judgments/555438) | Uzasadnienie
+- 2026-04-23 | SO | [VIII U 432/26](https://www.saos.org.pl/judgments/550693) | Uzasadnienie
+- 2026-04-20 | SO | [VIII U 3127/25](https://www.saos.org.pl/judgments/550503) | Uzasadnienie
+- 2026-04-14 | SO | [VIII U 2647/25](https://www.saos.org.pl/judgments/549437) | Uzasadnienie
+- 2026-04-10 | SO | [VIII U 1495/25](https://www.saos.org.pl/judgments/548869) | Uzasadnienie
+- 2026-02-12 | SO | [VIII U 947/25](https://www.saos.org.pl/judgments/551311) | Uzasadnienie
 - 2025-11-07 | SO | [VIII U 2931/24](https://www.saos.org.pl/judgments/537143) | Uzasadnienie
 - 2025-10-31 | SO | [VIII U 1414/25](https://www.saos.org.pl/judgments/537018) | Uzasadnienie
 - 2025-08-21 | SO | [VIII U 1071/25](https://www.saos.org.pl/judgments/535081) | Uzasadnienie
@@ -185,7 +193,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2016-06-20 | SO | [VIII U 2710/15](https://www.saos.org.pl/judgments/232675) | Zarządzenie
 - 2016-04-11 | SO | [VIII U 1141/15](https://www.saos.org.pl/judgments/216385) | Zarządzenie
 
-## art. 2 (804)
+## art. 2 (832)
 
 - 2010-11-25 | TK | [K 27/09](https://www.saos.org.pl/judgments/109678) | Wyrok ★
 - 2010-03-16 | TK | [K 17/09](https://www.saos.org.pl/judgments/206254) | Wyrok ★
@@ -198,17 +206,24 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2014-05-14 | SN | [II UK 465/13](https://www.saos.org.pl/judgments/105090) | Wyrok ★
 - 2014-05-14 | SN | [II UK 460/13](https://www.saos.org.pl/judgments/105089) | Wyrok ★
 - 2013-10-10 | SN | [II UK 106/13](https://www.saos.org.pl/judgments/103083) | Wyrok ★
+- 2026-06-11 | SO | [III AUa 500/24](https://www.saos.org.pl/judgments/549403) | Wyrok
 - 2026-04-22 | SO | [III AUa 920/24](https://www.saos.org.pl/judgments/547617) | Wyrok
 - 2026-03-31 | SO | [III AUa 720/25](https://www.saos.org.pl/judgments/545956) | Wyrok
 - 2026-01-14 | SO | [III AUa 548/25](https://www.saos.org.pl/judgments/545044) | Wyrok
 - 2025-12-02 | SO | [III AUa 59/24](https://www.saos.org.pl/judgments/542537) | Wyrok
+- 2025-10-23 | SO | [III AUa 475/25](https://www.saos.org.pl/judgments/549585) | Wyrok
+- 2025-08-27 | SO | [III AUa 88/25](https://www.saos.org.pl/judgments/551519) | Wyrok
+- 2025-07-23 | SO | [III AUa 592/23](https://www.saos.org.pl/judgments/549588) | Wyrok
 - 2025-07-10 | SO | [III AUa 1003/24](https://www.saos.org.pl/judgments/537890) | Wyrok
+- 2025-07-08 | SO | [III AUa 1324/24](https://www.saos.org.pl/judgments/552778) | Wyrok
 - 2025-07-03 | SO | [III AUa 337/25](https://www.saos.org.pl/judgments/537918) | Wyrok
 - 2025-05-21 | SO | [III AUa 776/24](https://www.saos.org.pl/judgments/531047) | Wyrok
 - 2025-05-07 | SO | [III AUa 2745/20](https://www.saos.org.pl/judgments/528069) | Wyrok
 - 2025-04-17 | SO | [III AUa 230/24](https://www.saos.org.pl/judgments/532064) | Wyrok
 - 2025-03-27 | SO | [III AUa 52/24](https://www.saos.org.pl/judgments/531781) | Wyrok
+- 2025-02-06 | SO | [III AUa 218/24](https://www.saos.org.pl/judgments/553674) | Wyrok
 - 2024-12-18 | SO | [III AUa 1139/23](https://www.saos.org.pl/judgments/537897) | Wyrok
+- 2024-12-04 | SO | [III AUa 79/24](https://www.saos.org.pl/judgments/557266) | Wyrok
 - 2024-11-26 | SO | [III AUa 148/24](https://www.saos.org.pl/judgments/526762) | Wyrok
 - 2024-07-03 | SO | [III AUa 387/23](https://www.saos.org.pl/judgments/504956) | Wyrok
 - 2024-06-20 | SO | [III AUa 854/23](https://www.saos.org.pl/judgments/505191) | Wyrok
@@ -421,6 +436,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2021-07-09 | SO | [III AUa 1027/21](https://www.saos.org.pl/judgments/488749) | Uzasadnienie
 - 2021-05-20 | SO | [III AUa 109/21](https://www.saos.org.pl/judgments/459006) | Uzasadnienie
 - 2020-01-24 | SO | [III AUa 1920/18](https://www.saos.org.pl/judgments/407252) | Uzasadnienie
+- 2026-09-16 | SO | [VII U 1107/24](https://www.saos.org.pl/judgments/554537) | Wyrok
 - 2026-04-10 | SO | [VII U 1559/24](https://www.saos.org.pl/judgments/546604) | Wyrok
 - 2026-02-25 | SO | [VII U 1754/25](https://www.saos.org.pl/judgments/543211) | Wyrok
 - 2026-02-23 | SO | [VII U 1690/24](https://www.saos.org.pl/judgments/543125) | Wyrok
@@ -642,6 +658,26 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2016-09-27 | SO | [V U 658/16](https://www.saos.org.pl/judgments/252721) | Wyrok
 - 2016-06-28 | SO | [VII U 1836/15](https://www.saos.org.pl/judgments/234746) | Wyrok
 - 2016-05-17 | SO | [IV U 249/16](https://www.saos.org.pl/judgments/234033) | Wyrok
+- 2026-11-09 | SO | [VIII U 963/26](https://www.saos.org.pl/judgments/555438) | Uzasadnienie
+- 2026-10-12 | SO | [VIII U 1275/25](https://www.saos.org.pl/judgments/554657) | Uzasadnienie
+- 2026-10-12 | SO | [VIII U 1045/26](https://www.saos.org.pl/judgments/554651) | Uzasadnienie
+- 2026-09-21 | SO | [VIII U 2314/26](https://www.saos.org.pl/judgments/553998) | Uzasadnienie
+- 2026-08-31 | SO | [VIII U 3423/25](https://www.saos.org.pl/judgments/551184) | Uzasadnienie
+- 2026-07-06 | SO | [VIII U 620/26](https://www.saos.org.pl/judgments/551300) | Uzasadnienie
+- 2026-06-29 | SO | [VIII U 2940/25](https://www.saos.org.pl/judgments/548633) | Uzasadnienie
+- 2026-06-05 | SO | [VIII U 2817/25](https://www.saos.org.pl/judgments/551178) | Uzasadnienie
+- 2026-04-20 | SO | [VIII U 3127/25](https://www.saos.org.pl/judgments/550503) | Uzasadnienie
+- 2026-04-14 | SO | [VIII U 2647/25](https://www.saos.org.pl/judgments/549437) | Uzasadnienie
+- 2026-04-10 | SO | [VIII U 1495/25](https://www.saos.org.pl/judgments/548869) | Uzasadnienie
+- 2026-04-09 | SO | [VIII U 3923/25](https://www.saos.org.pl/judgments/548904) | Uzasadnienie
+- 2026-03-09 | SO | [VIII U 2842/24](https://www.saos.org.pl/judgments/548628) | Uzasadnienie
+- 2026-03-02 | SO | [VIII U 2178/25](https://www.saos.org.pl/judgments/548878) | Uzasadnienie
+- 2026-02-23 | SO | [VIII U 2267/25](https://www.saos.org.pl/judgments/548598) | Uzasadnienie
+- 2026-02-19 | SO | [VIII U 1269/25](https://www.saos.org.pl/judgments/548565) | Uzasadnienie
+- 2026-02-12 | SO | [VIII U 947/25](https://www.saos.org.pl/judgments/551311) | Uzasadnienie
+- 2026-01-27 | SO | [VIII U 908/25](https://www.saos.org.pl/judgments/548663) | Uzasadnienie
+- 2026-01-15 | SO | [VIII U 980/25](https://www.saos.org.pl/judgments/548666) | Uzasadnienie
+- 2026-01-12 | SO | [VIII U 1467/25](https://www.saos.org.pl/judgments/548574) | Uzasadnienie
 - 2025-11-07 | SO | [VIII U 2931/24](https://www.saos.org.pl/judgments/537143) | Uzasadnienie
 - 2025-10-20 | SO | [VIII U 1903/24](https://www.saos.org.pl/judgments/537023) | Uzasadnienie
 - 2025-10-07 | SO | [VIII U 1078/25](https://www.saos.org.pl/judgments/535567) | Uzasadnienie
@@ -996,7 +1032,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 
 - 2017-09-21 | SO | [III AUa 589/16](https://www.saos.org.pl/judgments/327540) | Wyrok
 
-## art. 3 (1171)
+## art. 3 (1207)
 
 - 2015-03-03 | TK | [K 39/13](https://www.saos.org.pl/judgments/206686) | Wyrok ★
 - 2011-03-03 | TK | [K 23/09](https://www.saos.org.pl/judgments/110276) | Wyrok ★
@@ -1032,13 +1068,19 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2012-02-22 | SN | [II UK 130/11](https://www.saos.org.pl/judgments/97274) | Wyrok ★
 - 2012-02-07 | SN | [I UK 276/11](https://www.saos.org.pl/judgments/97094) | Wyrok ★
 - 2011-06-14 | SN | [I UK 415/10](https://www.saos.org.pl/judgments/95200) | Wyrok ★
+- 2026-06-03 | SO | [III AUa 968/25](https://www.saos.org.pl/judgments/548943) | Wyrok
+- 2026-01-15 | SO | [III AUa 513/25](https://www.saos.org.pl/judgments/555410) | Wyrok
+- 2025-12-03 | SO | [III AUa 964/25](https://www.saos.org.pl/judgments/551523) | Wyrok
+- 2025-10-23 | SO | [III AUa 940/25](https://www.saos.org.pl/judgments/549592) | Wyrok
 - 2025-09-26 | SO | [III AUa 255/25](https://www.saos.org.pl/judgments/543667) | Wyrok
+- 2025-09-17 | SO | [III AUa 861/25](https://www.saos.org.pl/judgments/548252) | Wyrok
 - 2025-07-23 | SO | [III AUa 455/25](https://www.saos.org.pl/judgments/537924) | Wyrok
 - 2025-07-16 | SO | [III AUa 292/25](https://www.saos.org.pl/judgments/537914) | Wyrok
 - 2025-07-10 | SO | [III AUa 1003/24](https://www.saos.org.pl/judgments/537890) | Wyrok
 - 2025-05-15 | SO | [III AUa 329/24](https://www.saos.org.pl/judgments/538156) | Wyrok
 - 2025-05-07 | SO | [III AUa 2745/20](https://www.saos.org.pl/judgments/528069) | Wyrok
 - 2025-02-19 | SO | [III AUa 1105/21](https://www.saos.org.pl/judgments/523435) | Wyrok
+- 2025-01-29 | SO | [III AUa 1112/23](https://www.saos.org.pl/judgments/550082) | Wyrok
 - 2025-01-24 | SO | [III AUa 1/24](https://www.saos.org.pl/judgments/537887) | Wyrok
 - 2025-01-22 | SO | [III AUa 127/24](https://www.saos.org.pl/judgments/531289) | Wyrok
 - 2024-12-18 | SO | [III AUa 347/23](https://www.saos.org.pl/judgments/531126) | Wyrok
@@ -1053,6 +1095,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2024-01-04 | SO | [III AUa 1057/23](https://www.saos.org.pl/judgments/504667) | Wyrok
 - 2023-12-20 | SO | [III AUa 747/22](https://www.saos.org.pl/judgments/505153) | Wyrok
 - 2023-12-12 | SO | [III AUa 943/22](https://www.saos.org.pl/judgments/505214) | Wyrok
+- 2023-11-29 | SO | [III AUa 278/23](https://www.saos.org.pl/judgments/557260) | Wyrok
 - 2023-11-29 | SO | [III AUa 14/23](https://www.saos.org.pl/judgments/504743) | Wyrok
 - 2023-11-15 | SO | [III AUa 384/22](https://www.saos.org.pl/judgments/504952) | Wyrok
 - 2023-06-28 | SO | [III AUa 703/22](https://www.saos.org.pl/judgments/505131) | Wyrok
@@ -1465,6 +1508,8 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2025-07-14 | SO | [III AUa 834/25](https://www.saos.org.pl/judgments/543349) | Uzasadnienie
 - 2025-07-03 | SO | [III AUa 1072/25](https://www.saos.org.pl/judgments/539337) | Uzasadnienie
 - 2025-05-22 | SO | [III AUa 533/25](https://www.saos.org.pl/judgments/541211) | Uzasadnienie
+- 2025-01-23 | SO | [III AUa 1447/24](https://www.saos.org.pl/judgments/555646) | Uzasadnienie
+- 2024-07-05 | SO | [III AUa 576/24](https://www.saos.org.pl/judgments/554935) | Uzasadnienie
 - 2024-05-28 | SO | [III AUa 510/24](https://www.saos.org.pl/judgments/523220) | Uzasadnienie
 - 2023-11-30 | SO | [III AUa 672/23](https://www.saos.org.pl/judgments/526993) | Uzasadnienie
 - 2022-12-29 | SO | [III AUa 2155/21](https://www.saos.org.pl/judgments/527124) | Uzasadnienie
@@ -1484,6 +1529,9 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2020-01-20 | SO | [III AUa 1968/19](https://www.saos.org.pl/judgments/407060) | Uzasadnienie
 - 2019-12-13 | SO | [III AUa 1783/19](https://www.saos.org.pl/judgments/406505) | Uzasadnienie
 - 2015-09-17 | SO | [III AUa 449/15](https://www.saos.org.pl/judgments/184440) | Uzasadnienie
+- 2026-06-30 | SO | [VII U 1622/25](https://www.saos.org.pl/judgments/551683) | Wyrok
+- 2026-06-24 | SO | [VII U 553/24](https://www.saos.org.pl/judgments/549093) | Wyrok
+- 2026-06-16 | SO | [VII U 484/25](https://www.saos.org.pl/judgments/549501) | Wyrok
 - 2026-01-14 | SO | [VII U 1072/24](https://www.saos.org.pl/judgments/542769) | Wyrok
 - 2025-12-03 | SO | [VII U 773/24](https://www.saos.org.pl/judgments/542030) | Wyrok
 - 2025-11-25 | SO | [VII U 1063/23](https://www.saos.org.pl/judgments/539754) | Wyrok
@@ -1704,6 +1752,30 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2014-04-09 | SO | [IV U 2216/13](https://www.saos.org.pl/judgments/50234) | Wyrok
 - 2014-02-19 | SO | [V U 1115/13](https://www.saos.org.pl/judgments/43569) | Wyrok
 - 2013-09-17 | SO | [V U 968/13](https://www.saos.org.pl/judgments/24209) | Wyrok
+- 2026-11-09 | SO | [VIII U 963/26](https://www.saos.org.pl/judgments/555438) | Uzasadnienie
+- 2026-11-09 | SO | [VIII U 2589/26](https://www.saos.org.pl/judgments/555434) | Uzasadnienie
+- 2026-10-12 | SO | [VIII U 1275/25](https://www.saos.org.pl/judgments/554657) | Uzasadnienie
+- 2026-10-07 | SO | [VIII U 1630/26](https://www.saos.org.pl/judgments/554660) | Uzasadnienie
+- 2026-10-05 | SO | [VIII U 2879/25](https://www.saos.org.pl/judgments/554000) | Uzasadnienie
+- 2026-08-31 | SO | [VIII U 3423/25](https://www.saos.org.pl/judgments/551184) | Uzasadnienie
+- 2026-08-27 | SO | [VIII U 3042/25](https://www.saos.org.pl/judgments/551291) | Uzasadnienie
+- 2026-07-06 | SO | [VIII U 620/26](https://www.saos.org.pl/judgments/551300) | Uzasadnienie
+- 2026-06-29 | SO | [VIII U 2940/25](https://www.saos.org.pl/judgments/548633) | Uzasadnienie
+- 2026-06-15 | SO | [VIII U 3191/25](https://www.saos.org.pl/judgments/550830) | Uzasadnienie
+- 2026-06-08 | SO | [VIII U 2383/25](https://www.saos.org.pl/judgments/551172) | Uzasadnienie
+- 2026-06-05 | SO | [VIII U 2817/25](https://www.saos.org.pl/judgments/551178) | Uzasadnienie
+- 2026-05-18 | SO | [VIII U 641/26](https://www.saos.org.pl/judgments/550695) | Uzasadnienie
+- 2026-04-22 | SO | [VIII U 2576/25](https://www.saos.org.pl/judgments/550675) | Uzasadnienie
+- 2026-04-09 | SO | [VIII U 3923/25](https://www.saos.org.pl/judgments/548904) | Uzasadnienie
+- 2026-04-09 | SO | [VIII U 124/26](https://www.saos.org.pl/judgments/548563) | Uzasadnienie
+- 2026-03-09 | SO | [VIII U 2842/24](https://www.saos.org.pl/judgments/548628) | Uzasadnienie
+- 2026-03-04 | SO | [VIII U 2479/25](https://www.saos.org.pl/judgments/548767) | Uzasadnienie
+- 2026-03-02 | SO | [VIII U 2178/25](https://www.saos.org.pl/judgments/548878) | Uzasadnienie
+- 2026-02-23 | SO | [VIII U 2267/25](https://www.saos.org.pl/judgments/548598) | Uzasadnienie
+- 2026-02-19 | SO | [VIII U 1269/25](https://www.saos.org.pl/judgments/548565) | Uzasadnienie
+- 2026-01-27 | SO | [VIII U 908/25](https://www.saos.org.pl/judgments/548663) | Uzasadnienie
+- 2026-01-15 | SO | [VIII U 980/25](https://www.saos.org.pl/judgments/548666) | Uzasadnienie
+- 2026-01-12 | SO | [VIII U 1467/25](https://www.saos.org.pl/judgments/548574) | Uzasadnienie
 - 2025-11-07 | SO | [VIII U 2931/24](https://www.saos.org.pl/judgments/537143) | Uzasadnienie
 - 2025-10-13 | SO | [VIII U 1568/24](https://www.saos.org.pl/judgments/535625) | Uzasadnienie
 - 2025-10-07 | SO | [VIII U 1078/25](https://www.saos.org.pl/judgments/535567) | Uzasadnienie
@@ -2170,7 +2242,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2015-07-14 | SO | [VII Pa 120/15](https://www.saos.org.pl/judgments/172025) | Uzasadnienie
 - 2015-06-29 | SO | [VII Pa 108/15](https://www.saos.org.pl/judgments/158849) | Uzasadnienie
 
-## art. 4 (978)
+## art. 4 (998)
 
 - 2014-05-07 | TK | [K 43/12](https://www.saos.org.pl/judgments/160144) | Wyrok ★
 - 2011-03-03 | TK | [K 23/09](https://www.saos.org.pl/judgments/110276) | Wyrok ★
@@ -2211,15 +2283,21 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2012-02-07 | SN | [I UK 276/11](https://www.saos.org.pl/judgments/97094) | Wyrok ★
 - 2011-06-14 | SN | [I UK 415/10](https://www.saos.org.pl/judgments/95200) | Wyrok ★
 - 2011-01-26 | SN | [II UZ 40/10](https://www.saos.org.pl/judgments/94038) | Postanowienie
+- 2026-06-03 | SO | [III AUa 968/25](https://www.saos.org.pl/judgments/548943) | Wyrok
+- 2025-12-03 | SO | [III AUa 964/25](https://www.saos.org.pl/judgments/551523) | Wyrok
+- 2025-10-23 | SO | [III AUa 940/25](https://www.saos.org.pl/judgments/549592) | Wyrok
 - 2025-09-26 | SO | [III AUa 255/25](https://www.saos.org.pl/judgments/543667) | Wyrok
+- 2025-09-17 | SO | [III AUa 861/25](https://www.saos.org.pl/judgments/548252) | Wyrok
 - 2025-07-23 | SO | [III AUa 455/25](https://www.saos.org.pl/judgments/537924) | Wyrok
 - 2025-07-16 | SO | [III AUa 292/25](https://www.saos.org.pl/judgments/537914) | Wyrok
 - 2025-05-15 | SO | [III AUa 329/24](https://www.saos.org.pl/judgments/538156) | Wyrok
 - 2025-04-17 | SO | [III AUa 230/24](https://www.saos.org.pl/judgments/532064) | Wyrok
+- 2025-01-29 | SO | [III AUa 1112/23](https://www.saos.org.pl/judgments/550082) | Wyrok
 - 2025-01-24 | SO | [III AUa 1/24](https://www.saos.org.pl/judgments/537887) | Wyrok
 - 2025-01-22 | SO | [III AUa 127/24](https://www.saos.org.pl/judgments/531289) | Wyrok
 - 2024-12-18 | SO | [III AUa 1139/23](https://www.saos.org.pl/judgments/537897) | Wyrok
 - 2024-12-18 | SO | [III AUa 347/23](https://www.saos.org.pl/judgments/531126) | Wyrok
+- 2024-12-04 | SO | [III AUa 79/24](https://www.saos.org.pl/judgments/557266) | Wyrok
 - 2024-11-21 | SO | [III AUa 384/23](https://www.saos.org.pl/judgments/531129) | Wyrok
 - 2024-07-19 | SO | [III AUa 322/23](https://www.saos.org.pl/judgments/530697) | Wyrok
 - 2024-04-23 | SO | [III AUa 1170/23](https://www.saos.org.pl/judgments/504689) | Wyrok
@@ -2227,6 +2305,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2024-01-04 | SO | [III AUa 1176/23](https://www.saos.org.pl/judgments/504693) | Wyrok
 - 2024-01-04 | SO | [III AUa 1057/23](https://www.saos.org.pl/judgments/504667) | Wyrok
 - 2023-12-12 | SO | [III AUa 943/22](https://www.saos.org.pl/judgments/505214) | Wyrok
+- 2023-11-29 | SO | [III AUa 278/23](https://www.saos.org.pl/judgments/557260) | Wyrok
 - 2023-11-29 | SO | [III AUa 14/23](https://www.saos.org.pl/judgments/504743) | Wyrok
 - 2023-11-15 | SO | [III AUa 384/22](https://www.saos.org.pl/judgments/504952) | Wyrok
 - 2023-09-20 | SO | [III AUa 594/22](https://www.saos.org.pl/judgments/505079) | Wyrok
@@ -2681,6 +2760,8 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2025-07-14 | SO | [III AUa 834/25](https://www.saos.org.pl/judgments/543349) | Uzasadnienie
 - 2025-07-03 | SO | [III AUa 1072/25](https://www.saos.org.pl/judgments/539337) | Uzasadnienie
 - 2025-05-22 | SO | [III AUa 533/25](https://www.saos.org.pl/judgments/541211) | Uzasadnienie
+- 2025-01-23 | SO | [III AUa 1447/24](https://www.saos.org.pl/judgments/555646) | Uzasadnienie
+- 2024-07-05 | SO | [III AUa 576/24](https://www.saos.org.pl/judgments/554935) | Uzasadnienie
 - 2024-05-28 | SO | [III AUa 510/24](https://www.saos.org.pl/judgments/523220) | Uzasadnienie
 - 2023-11-30 | SO | [III AUa 672/23](https://www.saos.org.pl/judgments/526993) | Uzasadnienie
 - 2022-12-29 | SO | [III AUa 2155/21](https://www.saos.org.pl/judgments/527124) | Uzasadnienie
@@ -2701,6 +2782,9 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2020-01-20 | SO | [III AUa 1968/19](https://www.saos.org.pl/judgments/407060) | Uzasadnienie
 - 2019-12-13 | SO | [III AUa 1783/19](https://www.saos.org.pl/judgments/406505) | Uzasadnienie
 - 2015-09-17 | SO | [III AUa 449/15](https://www.saos.org.pl/judgments/184440) | Uzasadnienie
+- 2026-06-30 | SO | [VII U 1622/25](https://www.saos.org.pl/judgments/551683) | Wyrok
+- 2026-06-24 | SO | [VII U 553/24](https://www.saos.org.pl/judgments/549093) | Wyrok
+- 2026-06-16 | SO | [VII U 484/25](https://www.saos.org.pl/judgments/549501) | Wyrok
 - 2026-01-14 | SO | [VII U 1072/24](https://www.saos.org.pl/judgments/542769) | Wyrok
 - 2025-12-03 | SO | [VII U 773/24](https://www.saos.org.pl/judgments/542030) | Wyrok
 - 2025-11-25 | SO | [VII U 1063/23](https://www.saos.org.pl/judgments/539754) | Wyrok
@@ -2940,6 +3024,14 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2014-01-15 | SO | [V U 1610/13](https://www.saos.org.pl/judgments/34779) | Wyrok
 - 2013-12-06 | SO | [VII U 2261/13](https://www.saos.org.pl/judgments/232323) | Wyrok
 - 2013-09-17 | SO | [V U 968/13](https://www.saos.org.pl/judgments/24209) | Wyrok
+- 2026-11-09 | SO | [VIII U 2589/26](https://www.saos.org.pl/judgments/555434) | Uzasadnienie
+- 2026-10-07 | SO | [VIII U 1630/26](https://www.saos.org.pl/judgments/554660) | Uzasadnienie
+- 2026-10-05 | SO | [VIII U 2879/25](https://www.saos.org.pl/judgments/554000) | Uzasadnienie
+- 2026-06-08 | SO | [VIII U 2383/25](https://www.saos.org.pl/judgments/551172) | Uzasadnienie
+- 2026-05-18 | SO | [VIII U 641/26](https://www.saos.org.pl/judgments/550695) | Uzasadnienie
+- 2026-04-22 | SO | [VIII U 2576/25](https://www.saos.org.pl/judgments/550675) | Uzasadnienie
+- 2026-04-09 | SO | [VIII U 124/26](https://www.saos.org.pl/judgments/548563) | Uzasadnienie
+- 2026-03-04 | SO | [VIII U 2479/25](https://www.saos.org.pl/judgments/548767) | Uzasadnienie
 - 2025-10-13 | SO | [VIII U 1568/24](https://www.saos.org.pl/judgments/535625) | Uzasadnienie
 - 2025-10-06 | SO | [VIII U 953/24](https://www.saos.org.pl/judgments/534995) | Uzasadnienie
 - 2025-09-15 | SO | [VIII U 1277/25](https://www.saos.org.pl/judgments/535289) | Uzasadnienie
@@ -3155,11 +3247,13 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 
 - 2020-12-03 | SO | [III AUa 1206/19](https://www.saos.org.pl/judgments/428229) | Wyrok
 
-## art. 5 (461)
+## art. 5 (469)
 
 - 2010-03-16 | TK | [K 17/09](https://www.saos.org.pl/judgments/206254) | Wyrok ★
 - 2012-12-06 | SN | [I PK 145/12](https://www.saos.org.pl/judgments/99907) | Wyrok ★
 - 2011-02-11 | SN | [II UK 272/10](https://www.saos.org.pl/judgments/94157) | Wyrok ★
+- 2026-06-03 | SO | [III AUa 968/25](https://www.saos.org.pl/judgments/548943) | Wyrok
+- 2025-09-17 | SO | [III AUa 861/25](https://www.saos.org.pl/judgments/548252) | Wyrok
 - 2025-07-23 | SO | [III AUa 455/25](https://www.saos.org.pl/judgments/537924) | Wyrok
 - 2025-07-16 | SO | [III AUa 292/25](https://www.saos.org.pl/judgments/537914) | Wyrok
 - 2025-01-24 | SO | [III AUa 1/24](https://www.saos.org.pl/judgments/537887) | Wyrok
@@ -3336,12 +3430,15 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2025-09-03 | SO | [III AUa 953/25](https://www.saos.org.pl/judgments/543354) | Uzasadnienie
 - 2025-07-03 | SO | [III AUa 1072/25](https://www.saos.org.pl/judgments/539337) | Uzasadnienie
 - 2025-05-22 | SO | [III AUa 533/25](https://www.saos.org.pl/judgments/541211) | Uzasadnienie
+- 2024-07-05 | SO | [III AUa 576/24](https://www.saos.org.pl/judgments/554935) | Uzasadnienie
 - 2024-05-28 | SO | [III AUa 510/24](https://www.saos.org.pl/judgments/523220) | Uzasadnienie
 - 2022-08-11 | SO | [III AUa 1224/22](https://www.saos.org.pl/judgments/487287) | Uzasadnienie
 - 2022-06-09 | SO | [III AUa 598/22](https://www.saos.org.pl/judgments/477976) | Uzasadnienie
 - 2022-01-17 | SO | [III AUa 1987/21](https://www.saos.org.pl/judgments/482762) | Uzasadnienie
 - 2021-12-06 | SO | [III AUa 1530/20](https://www.saos.org.pl/judgments/517151) | Uzasadnienie
 - 2021-07-09 | SO | [III AUa 1027/21](https://www.saos.org.pl/judgments/488749) | Uzasadnienie
+- 2026-06-30 | SO | [VII U 1622/25](https://www.saos.org.pl/judgments/551683) | Wyrok
+- 2026-06-24 | SO | [VII U 553/24](https://www.saos.org.pl/judgments/549093) | Wyrok
 - 2026-01-14 | SO | [VII U 1072/24](https://www.saos.org.pl/judgments/542769) | Wyrok
 - 2025-12-03 | SO | [VII U 773/24](https://www.saos.org.pl/judgments/542030) | Wyrok
 - 2025-11-25 | SO | [VII U 1063/23](https://www.saos.org.pl/judgments/539754) | Wyrok
@@ -3486,6 +3583,9 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2014-01-15 | SO | [V U 1610/13](https://www.saos.org.pl/judgments/34779) | Wyrok
 - 2013-12-06 | SO | [VII U 2261/13](https://www.saos.org.pl/judgments/232323) | Wyrok
 - 2013-09-17 | SO | [V U 968/13](https://www.saos.org.pl/judgments/24209) | Wyrok
+- 2026-10-07 | SO | [VIII U 1630/26](https://www.saos.org.pl/judgments/554660) | Uzasadnienie
+- 2026-04-22 | SO | [VIII U 2576/25](https://www.saos.org.pl/judgments/550675) | Uzasadnienie
+- 2026-03-04 | SO | [VIII U 2479/25](https://www.saos.org.pl/judgments/548767) | Uzasadnienie
 - 2025-09-15 | SO | [VIII U 1277/25](https://www.saos.org.pl/judgments/535289) | Uzasadnienie
 - 2025-06-10 | SO | [VIII U 181/25](https://www.saos.org.pl/judgments/534064) | Uzasadnienie
 - 2025-05-14 | SO | [VIII U 2508/24](https://www.saos.org.pl/judgments/535423) | Uzasadnienie
@@ -3619,8 +3719,10 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2016-03-17 | SO | [VIII U 1203/15](https://www.saos.org.pl/judgments/212395) | Uzasadnienie
 - 2016-01-25 | SO | [VIII U 995/15](https://www.saos.org.pl/judgments/198918) | Zarządzenie
 
-## art. 6 (459)
+## art. 6 (466)
 
+- 2026-06-03 | SO | [III AUa 968/25](https://www.saos.org.pl/judgments/548943) | Wyrok
+- 2025-09-17 | SO | [III AUa 861/25](https://www.saos.org.pl/judgments/548252) | Wyrok
 - 2025-07-23 | SO | [III AUa 455/25](https://www.saos.org.pl/judgments/537924) | Wyrok
 - 2025-07-16 | SO | [III AUa 292/25](https://www.saos.org.pl/judgments/537914) | Wyrok
 - 2025-01-24 | SO | [III AUa 1/24](https://www.saos.org.pl/judgments/537887) | Wyrok
@@ -3805,6 +3907,8 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2021-12-06 | SO | [III AUa 1530/20](https://www.saos.org.pl/judgments/517151) | Uzasadnienie
 - 2021-07-09 | SO | [III AUa 1027/21](https://www.saos.org.pl/judgments/488749) | Uzasadnienie
 - 2021-05-20 | SO | [III AUa 109/21](https://www.saos.org.pl/judgments/459006) | Uzasadnienie
+- 2026-06-30 | SO | [VII U 1622/25](https://www.saos.org.pl/judgments/551683) | Wyrok
+- 2026-06-24 | SO | [VII U 553/24](https://www.saos.org.pl/judgments/549093) | Wyrok
 - 2026-01-14 | SO | [VII U 1072/24](https://www.saos.org.pl/judgments/542769) | Wyrok
 - 2025-12-03 | SO | [VII U 773/24](https://www.saos.org.pl/judgments/542030) | Wyrok
 - 2025-11-25 | SO | [VII U 1063/23](https://www.saos.org.pl/judgments/539754) | Wyrok
@@ -3948,6 +4052,9 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2014-01-15 | SO | [V U 1610/13](https://www.saos.org.pl/judgments/34779) | Wyrok
 - 2013-12-06 | SO | [VII U 2261/13](https://www.saos.org.pl/judgments/232323) | Wyrok
 - 2013-09-17 | SO | [V U 968/13](https://www.saos.org.pl/judgments/24209) | Wyrok
+- 2026-10-07 | SO | [VIII U 1630/26](https://www.saos.org.pl/judgments/554660) | Uzasadnienie
+- 2026-04-22 | SO | [VIII U 2576/25](https://www.saos.org.pl/judgments/550675) | Uzasadnienie
+- 2026-03-04 | SO | [VIII U 2479/25](https://www.saos.org.pl/judgments/548767) | Uzasadnienie
 - 2025-09-15 | SO | [VIII U 1277/25](https://www.saos.org.pl/judgments/535289) | Uzasadnienie
 - 2025-06-10 | SO | [VIII U 181/25](https://www.saos.org.pl/judgments/534064) | Uzasadnienie
 - 2025-05-14 | SO | [VIII U 2508/24](https://www.saos.org.pl/judgments/535423) | Uzasadnienie
@@ -4081,12 +4188,14 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2016-03-17 | SO | [VIII U 1203/15](https://www.saos.org.pl/judgments/212395) | Uzasadnienie
 - 2016-01-25 | SO | [VIII U 995/15](https://www.saos.org.pl/judgments/198918) | Zarządzenie
 
-## art. 7 (475)
+## art. 7 (482)
 
 - 2010-02-24 | TK | [K 6/09](https://www.saos.org.pl/judgments/109664) | Wyrok ★
 - 2013-06-13 | SN | [I UK 13/13](https://www.saos.org.pl/judgments/102033) | Wyrok ★
 - 2012-05-17 | SN | [I UK 375/11](https://www.saos.org.pl/judgments/98090) | Wyrok ★
 - 2012-05-14 | SN | [I UK 400/11](https://www.saos.org.pl/judgments/98094) | Wyrok ★
+- 2026-06-03 | SO | [III AUa 968/25](https://www.saos.org.pl/judgments/548943) | Wyrok
+- 2025-09-17 | SO | [III AUa 861/25](https://www.saos.org.pl/judgments/548252) | Wyrok
 - 2025-07-23 | SO | [III AUa 455/25](https://www.saos.org.pl/judgments/537924) | Wyrok
 - 2025-07-16 | SO | [III AUa 292/25](https://www.saos.org.pl/judgments/537914) | Wyrok
 - 2025-01-24 | SO | [III AUa 1/24](https://www.saos.org.pl/judgments/537887) | Wyrok
@@ -4279,6 +4388,8 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2022-01-17 | SO | [III AUa 1987/21](https://www.saos.org.pl/judgments/482762) | Uzasadnienie
 - 2021-12-06 | SO | [III AUa 1530/20](https://www.saos.org.pl/judgments/517151) | Uzasadnienie
 - 2021-07-09 | SO | [III AUa 1027/21](https://www.saos.org.pl/judgments/488749) | Uzasadnienie
+- 2026-06-30 | SO | [VII U 1622/25](https://www.saos.org.pl/judgments/551683) | Wyrok
+- 2026-06-24 | SO | [VII U 553/24](https://www.saos.org.pl/judgments/549093) | Wyrok
 - 2026-01-14 | SO | [VII U 1072/24](https://www.saos.org.pl/judgments/542769) | Wyrok
 - 2025-12-03 | SO | [VII U 773/24](https://www.saos.org.pl/judgments/542030) | Wyrok
 - 2025-11-25 | SO | [VII U 1063/23](https://www.saos.org.pl/judgments/539754) | Wyrok
@@ -4426,6 +4537,9 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2014-01-15 | SO | [V U 1610/13](https://www.saos.org.pl/judgments/34779) | Wyrok
 - 2013-12-06 | SO | [VII U 2261/13](https://www.saos.org.pl/judgments/232323) | Wyrok
 - 2013-09-17 | SO | [V U 968/13](https://www.saos.org.pl/judgments/24209) | Wyrok
+- 2026-10-07 | SO | [VIII U 1630/26](https://www.saos.org.pl/judgments/554660) | Uzasadnienie
+- 2026-04-22 | SO | [VIII U 2576/25](https://www.saos.org.pl/judgments/550675) | Uzasadnienie
+- 2026-03-04 | SO | [VIII U 2479/25](https://www.saos.org.pl/judgments/548767) | Uzasadnienie
 - 2025-09-15 | SO | [VIII U 1277/25](https://www.saos.org.pl/judgments/535289) | Uzasadnienie
 - 2025-06-10 | SO | [VIII U 181/25](https://www.saos.org.pl/judgments/534064) | Uzasadnienie
 - 2025-05-14 | SO | [VIII U 2508/24](https://www.saos.org.pl/judgments/535423) | Uzasadnienie
@@ -4559,12 +4673,14 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2016-03-17 | SO | [VIII U 1203/15](https://www.saos.org.pl/judgments/212395) | Uzasadnienie
 - 2016-01-25 | SO | [VIII U 995/15](https://www.saos.org.pl/judgments/198918) | Zarządzenie
 
-## art. 8 (502)
+## art. 8 (509)
 
 - 2015-02-04 | SN | [III UK 73/14](https://www.saos.org.pl/judgments/168191) | Wyrok ★
 - 2014-05-14 | SN | [II UK 460/13](https://www.saos.org.pl/judgments/105089) | Wyrok ★
 - 2014-01-24 | SN | [III UK 33/13](https://www.saos.org.pl/judgments/104174) | Wyrok ★
 - 2013-06-11 | SN | [II UK 377/12](https://www.saos.org.pl/judgments/102070) | Wyrok ★
+- 2026-06-03 | SO | [III AUa 968/25](https://www.saos.org.pl/judgments/548943) | Wyrok
+- 2025-09-17 | SO | [III AUa 861/25](https://www.saos.org.pl/judgments/548252) | Wyrok
 - 2025-07-23 | SO | [III AUa 455/25](https://www.saos.org.pl/judgments/537924) | Wyrok
 - 2025-07-16 | SO | [III AUa 292/25](https://www.saos.org.pl/judgments/537914) | Wyrok
 - 2025-01-24 | SO | [III AUa 1/24](https://www.saos.org.pl/judgments/537887) | Wyrok
@@ -4780,6 +4896,8 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2022-01-17 | SO | [III AUa 1987/21](https://www.saos.org.pl/judgments/482762) | Uzasadnienie
 - 2021-12-06 | SO | [III AUa 1530/20](https://www.saos.org.pl/judgments/517151) | Uzasadnienie
 - 2021-07-09 | SO | [III AUa 1027/21](https://www.saos.org.pl/judgments/488749) | Uzasadnienie
+- 2026-06-30 | SO | [VII U 1622/25](https://www.saos.org.pl/judgments/551683) | Wyrok
+- 2026-06-24 | SO | [VII U 553/24](https://www.saos.org.pl/judgments/549093) | Wyrok
 - 2026-01-14 | SO | [VII U 1072/24](https://www.saos.org.pl/judgments/542769) | Wyrok
 - 2025-12-03 | SO | [VII U 773/24](https://www.saos.org.pl/judgments/542030) | Wyrok
 - 2025-11-25 | SO | [VII U 1063/23](https://www.saos.org.pl/judgments/539754) | Wyrok
@@ -4930,6 +5048,9 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2014-01-15 | SO | [V U 1610/13](https://www.saos.org.pl/judgments/34779) | Wyrok
 - 2013-12-06 | SO | [VII U 2261/13](https://www.saos.org.pl/judgments/232323) | Wyrok
 - 2013-09-17 | SO | [V U 968/13](https://www.saos.org.pl/judgments/24209) | Wyrok
+- 2026-10-07 | SO | [VIII U 1630/26](https://www.saos.org.pl/judgments/554660) | Uzasadnienie
+- 2026-04-22 | SO | [VIII U 2576/25](https://www.saos.org.pl/judgments/550675) | Uzasadnienie
+- 2026-03-04 | SO | [VIII U 2479/25](https://www.saos.org.pl/judgments/548767) | Uzasadnienie
 - 2025-09-15 | SO | [VIII U 1277/25](https://www.saos.org.pl/judgments/535289) | Uzasadnienie
 - 2025-06-10 | SO | [VIII U 181/25](https://www.saos.org.pl/judgments/534064) | Uzasadnienie
 - 2025-05-14 | SO | [VIII U 2508/24](https://www.saos.org.pl/judgments/535423) | Uzasadnienie
@@ -5064,12 +5185,14 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2016-03-17 | SO | [VIII U 1203/15](https://www.saos.org.pl/judgments/212395) | Uzasadnienie
 - 2016-01-25 | SO | [VIII U 995/15](https://www.saos.org.pl/judgments/198918) | Zarządzenie
 
-## art. 9 (479)
+## art. 9 (486)
 
 - 2015-08-05 | SN | [I UK 398/14](https://www.saos.org.pl/judgments/243106) | Wyrok ★
 - 2012-12-07 | SN | [II PK 123/12](https://www.saos.org.pl/judgments/99926) | Wyrok ★
 - 2012-06-13 | SN | [II UK 292/11](https://www.saos.org.pl/judgments/98376) | Wyrok ★
 - 2012-02-07 | SN | [I UK 276/11](https://www.saos.org.pl/judgments/97094) | Wyrok ★
+- 2026-06-03 | SO | [III AUa 968/25](https://www.saos.org.pl/judgments/548943) | Wyrok
+- 2025-09-17 | SO | [III AUa 861/25](https://www.saos.org.pl/judgments/548252) | Wyrok
 - 2025-07-23 | SO | [III AUa 455/25](https://www.saos.org.pl/judgments/537924) | Wyrok
 - 2025-07-16 | SO | [III AUa 292/25](https://www.saos.org.pl/judgments/537914) | Wyrok
 - 2025-01-24 | SO | [III AUa 1/24](https://www.saos.org.pl/judgments/537887) | Wyrok
@@ -5265,6 +5388,8 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2021-12-06 | SO | [III AUa 1530/20](https://www.saos.org.pl/judgments/517151) | Uzasadnienie
 - 2021-07-09 | SO | [III AUa 1027/21](https://www.saos.org.pl/judgments/488749) | Uzasadnienie
 - 2020-01-27 | SO | [III AUa 2077/19](https://www.saos.org.pl/judgments/417295) | Uzasadnienie
+- 2026-06-30 | SO | [VII U 1622/25](https://www.saos.org.pl/judgments/551683) | Wyrok
+- 2026-06-24 | SO | [VII U 553/24](https://www.saos.org.pl/judgments/549093) | Wyrok
 - 2026-01-14 | SO | [VII U 1072/24](https://www.saos.org.pl/judgments/542769) | Wyrok
 - 2025-12-03 | SO | [VII U 773/24](https://www.saos.org.pl/judgments/542030) | Wyrok
 - 2025-11-25 | SO | [VII U 1063/23](https://www.saos.org.pl/judgments/539754) | Wyrok
@@ -5410,6 +5535,9 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2014-01-15 | SO | [V U 1610/13](https://www.saos.org.pl/judgments/34779) | Wyrok
 - 2013-12-06 | SO | [VII U 2261/13](https://www.saos.org.pl/judgments/232323) | Wyrok
 - 2013-09-17 | SO | [V U 968/13](https://www.saos.org.pl/judgments/24209) | Wyrok
+- 2026-10-07 | SO | [VIII U 1630/26](https://www.saos.org.pl/judgments/554660) | Uzasadnienie
+- 2026-04-22 | SO | [VIII U 2576/25](https://www.saos.org.pl/judgments/550675) | Uzasadnienie
+- 2026-03-04 | SO | [VIII U 2479/25](https://www.saos.org.pl/judgments/548767) | Uzasadnienie
 - 2025-09-15 | SO | [VIII U 1277/25](https://www.saos.org.pl/judgments/535289) | Uzasadnienie
 - 2025-06-10 | SO | [VIII U 181/25](https://www.saos.org.pl/judgments/534064) | Uzasadnienie
 - 2025-05-14 | SO | [VIII U 2508/24](https://www.saos.org.pl/judgments/535423) | Uzasadnienie
@@ -5546,8 +5674,10 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2016-03-17 | SO | [VIII U 1203/15](https://www.saos.org.pl/judgments/212395) | Uzasadnienie
 - 2016-01-25 | SO | [VIII U 995/15](https://www.saos.org.pl/judgments/198918) | Zarządzenie
 
-## art. 10 (456)
+## art. 10 (463)
 
+- 2026-06-03 | SO | [III AUa 968/25](https://www.saos.org.pl/judgments/548943) | Wyrok
+- 2025-09-17 | SO | [III AUa 861/25](https://www.saos.org.pl/judgments/548252) | Wyrok
 - 2025-07-23 | SO | [III AUa 455/25](https://www.saos.org.pl/judgments/537924) | Wyrok
 - 2025-07-16 | SO | [III AUa 292/25](https://www.saos.org.pl/judgments/537914) | Wyrok
 - 2025-01-24 | SO | [III AUa 1/24](https://www.saos.org.pl/judgments/537887) | Wyrok
@@ -5729,6 +5859,8 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2022-01-17 | SO | [III AUa 1987/21](https://www.saos.org.pl/judgments/482762) | Uzasadnienie
 - 2021-12-06 | SO | [III AUa 1530/20](https://www.saos.org.pl/judgments/517151) | Uzasadnienie
 - 2021-07-09 | SO | [III AUa 1027/21](https://www.saos.org.pl/judgments/488749) | Uzasadnienie
+- 2026-06-30 | SO | [VII U 1622/25](https://www.saos.org.pl/judgments/551683) | Wyrok
+- 2026-06-24 | SO | [VII U 553/24](https://www.saos.org.pl/judgments/549093) | Wyrok
 - 2026-01-14 | SO | [VII U 1072/24](https://www.saos.org.pl/judgments/542769) | Wyrok
 - 2025-12-03 | SO | [VII U 773/24](https://www.saos.org.pl/judgments/542030) | Wyrok
 - 2025-11-25 | SO | [VII U 1063/23](https://www.saos.org.pl/judgments/539754) | Wyrok
@@ -5872,6 +6004,9 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2014-01-15 | SO | [V U 1610/13](https://www.saos.org.pl/judgments/34779) | Wyrok
 - 2013-12-06 | SO | [VII U 2261/13](https://www.saos.org.pl/judgments/232323) | Wyrok
 - 2013-09-17 | SO | [V U 968/13](https://www.saos.org.pl/judgments/24209) | Wyrok
+- 2026-10-07 | SO | [VIII U 1630/26](https://www.saos.org.pl/judgments/554660) | Uzasadnienie
+- 2026-04-22 | SO | [VIII U 2576/25](https://www.saos.org.pl/judgments/550675) | Uzasadnienie
+- 2026-03-04 | SO | [VIII U 2479/25](https://www.saos.org.pl/judgments/548767) | Uzasadnienie
 - 2025-09-15 | SO | [VIII U 1277/25](https://www.saos.org.pl/judgments/535289) | Uzasadnienie
 - 2025-06-10 | SO | [VIII U 181/25](https://www.saos.org.pl/judgments/534064) | Uzasadnienie
 - 2025-05-14 | SO | [VIII U 2508/24](https://www.saos.org.pl/judgments/535423) | Uzasadnienie
@@ -6005,8 +6140,10 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2016-03-17 | SO | [VIII U 1203/15](https://www.saos.org.pl/judgments/212395) | Uzasadnienie
 - 2016-01-25 | SO | [VIII U 995/15](https://www.saos.org.pl/judgments/198918) | Zarządzenie
 
-## art. 11 (469)
+## art. 11 (476)
 
+- 2026-06-03 | SO | [III AUa 968/25](https://www.saos.org.pl/judgments/548943) | Wyrok
+- 2025-09-17 | SO | [III AUa 861/25](https://www.saos.org.pl/judgments/548252) | Wyrok
 - 2025-07-23 | SO | [III AUa 455/25](https://www.saos.org.pl/judgments/537924) | Wyrok
 - 2025-07-16 | SO | [III AUa 292/25](https://www.saos.org.pl/judgments/537914) | Wyrok
 - 2025-01-24 | SO | [III AUa 1/24](https://www.saos.org.pl/judgments/537887) | Wyrok
@@ -6195,6 +6332,8 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2021-09-23 | SO | [III AUa 324/21](https://www.saos.org.pl/judgments/464685) | Uzasadnienie
 - 2021-07-09 | SO | [III AUa 1027/21](https://www.saos.org.pl/judgments/488749) | Uzasadnienie
 - 2020-12-11 | SO | [III AUa 2421/20](https://www.saos.org.pl/judgments/464681) | Uzasadnienie
+- 2026-06-30 | SO | [VII U 1622/25](https://www.saos.org.pl/judgments/551683) | Wyrok
+- 2026-06-24 | SO | [VII U 553/24](https://www.saos.org.pl/judgments/549093) | Wyrok
 - 2026-01-14 | SO | [VII U 1072/24](https://www.saos.org.pl/judgments/542769) | Wyrok
 - 2025-12-03 | SO | [VII U 773/24](https://www.saos.org.pl/judgments/542030) | Wyrok
 - 2025-11-25 | SO | [VII U 1063/23](https://www.saos.org.pl/judgments/539754) | Wyrok
@@ -6344,6 +6483,9 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2014-01-15 | SO | [V U 1610/13](https://www.saos.org.pl/judgments/34779) | Wyrok
 - 2013-12-06 | SO | [VII U 2261/13](https://www.saos.org.pl/judgments/232323) | Wyrok
 - 2013-09-17 | SO | [V U 968/13](https://www.saos.org.pl/judgments/24209) | Wyrok
+- 2026-10-07 | SO | [VIII U 1630/26](https://www.saos.org.pl/judgments/554660) | Uzasadnienie
+- 2026-04-22 | SO | [VIII U 2576/25](https://www.saos.org.pl/judgments/550675) | Uzasadnienie
+- 2026-03-04 | SO | [VIII U 2479/25](https://www.saos.org.pl/judgments/548767) | Uzasadnienie
 - 2025-09-15 | SO | [VIII U 1277/25](https://www.saos.org.pl/judgments/535289) | Uzasadnienie
 - 2025-06-10 | SO | [VIII U 181/25](https://www.saos.org.pl/judgments/534064) | Uzasadnienie
 - 2025-05-14 | SO | [VIII U 2508/24](https://www.saos.org.pl/judgments/535423) | Uzasadnienie
@@ -6477,8 +6619,10 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2016-03-17 | SO | [VIII U 1203/15](https://www.saos.org.pl/judgments/212395) | Uzasadnienie
 - 2016-01-25 | SO | [VIII U 995/15](https://www.saos.org.pl/judgments/198918) | Zarządzenie
 
-## art. 12 (475)
+## art. 12 (483)
 
+- 2026-06-03 | SO | [III AUa 968/25](https://www.saos.org.pl/judgments/548943) | Wyrok
+- 2025-09-17 | SO | [III AUa 861/25](https://www.saos.org.pl/judgments/548252) | Wyrok
 - 2025-07-23 | SO | [III AUa 455/25](https://www.saos.org.pl/judgments/537924) | Wyrok
 - 2025-07-16 | SO | [III AUa 292/25](https://www.saos.org.pl/judgments/537914) | Wyrok
 - 2025-01-24 | SO | [III AUa 1/24](https://www.saos.org.pl/judgments/537887) | Wyrok
@@ -6664,6 +6808,8 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2022-01-17 | SO | [III AUa 1987/21](https://www.saos.org.pl/judgments/482762) | Uzasadnienie
 - 2021-12-06 | SO | [III AUa 1530/20](https://www.saos.org.pl/judgments/517151) | Uzasadnienie
 - 2021-07-09 | SO | [III AUa 1027/21](https://www.saos.org.pl/judgments/488749) | Uzasadnienie
+- 2026-06-30 | SO | [VII U 1622/25](https://www.saos.org.pl/judgments/551683) | Wyrok
+- 2026-06-24 | SO | [VII U 553/24](https://www.saos.org.pl/judgments/549093) | Wyrok
 - 2026-01-14 | SO | [VII U 1072/24](https://www.saos.org.pl/judgments/542769) | Wyrok
 - 2025-12-03 | SO | [VII U 773/24](https://www.saos.org.pl/judgments/542030) | Wyrok
 - 2025-11-25 | SO | [VII U 1063/23](https://www.saos.org.pl/judgments/539754) | Wyrok
@@ -6809,6 +6955,10 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2014-01-15 | SO | [V U 1610/13](https://www.saos.org.pl/judgments/34779) | Wyrok
 - 2013-12-06 | SO | [VII U 2261/13](https://www.saos.org.pl/judgments/232323) | Wyrok
 - 2013-09-17 | SO | [V U 968/13](https://www.saos.org.pl/judgments/24209) | Wyrok
+- 2026-10-07 | SO | [VIII U 1630/26](https://www.saos.org.pl/judgments/554660) | Uzasadnienie
+- 2026-04-22 | SO | [VIII U 2576/25](https://www.saos.org.pl/judgments/550675) | Uzasadnienie
+- 2026-04-10 | SO | [VIII U 1495/25](https://www.saos.org.pl/judgments/548869) | Uzasadnienie
+- 2026-03-04 | SO | [VIII U 2479/25](https://www.saos.org.pl/judgments/548767) | Uzasadnienie
 - 2025-11-07 | SO | [VIII U 2931/24](https://www.saos.org.pl/judgments/537143) | Uzasadnienie
 - 2025-09-15 | SO | [VIII U 1277/25](https://www.saos.org.pl/judgments/535289) | Uzasadnienie
 - 2025-06-10 | SO | [VIII U 181/25](https://www.saos.org.pl/judgments/534064) | Uzasadnienie
@@ -6975,7 +7125,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2024-01-04 | SO | [VIII U 1661/23](https://www.saos.org.pl/judgments/513408) | Uzasadnienie
 - 2018-11-16 | SO | [VIII U 1034/18](https://www.saos.org.pl/judgments/364974) | Uzasadnienie
 
-## art. 14 (8)
+## art. 14 (9)
 
 - 2012-12-06 | SN | [I PK 145/12](https://www.saos.org.pl/judgments/99907) | Wyrok ★
 - 2020-07-24 | SO | [III AUa 235/20](https://www.saos.org.pl/judgments/421082) | Wyrok
@@ -6985,8 +7135,9 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2025-02-07 | SO | [VII U 1413/23](https://www.saos.org.pl/judgments/522857) | Wyrok
 - 2017-09-19 | SO | [IV U 692/17](https://www.saos.org.pl/judgments/310674) | Wyrok
 - 2016-05-10 | SO | [V U 1262/15](https://www.saos.org.pl/judgments/236309) | Wyrok
+- 2026-09-28 | SO | [VIII U 964/26](https://www.saos.org.pl/judgments/554708) | Uzasadnienie
 
-## art. 15 (95)
+## art. 15 (98)
 
 - 2014-05-14 | SN | [II UK 460/13](https://www.saos.org.pl/judgments/105089) | Wyrok ★
 - 2012-05-17 | SN | [I UK 375/11](https://www.saos.org.pl/judgments/98090) | Wyrok ★
@@ -7050,6 +7201,9 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2017-07-04 | SO | [VII U 1636/14](https://www.saos.org.pl/judgments/315005) | Wyrok
 - 2017-01-17 | SO | [VII U 924/15](https://www.saos.org.pl/judgments/269558) | Wyrok
 - 2015-10-14 | SO | [VII U 950/15](https://www.saos.org.pl/judgments/188398) | Wyrok
+- 2026-08-27 | SO | [VIII U 3042/25](https://www.saos.org.pl/judgments/551291) | Uzasadnienie
+- 2026-06-15 | SO | [VIII U 3191/25](https://www.saos.org.pl/judgments/550830) | Uzasadnienie
+- 2026-03-04 | SO | [VIII U 2479/25](https://www.saos.org.pl/judgments/548767) | Uzasadnienie
 - 2025-10-06 | SO | [VIII U 953/24](https://www.saos.org.pl/judgments/534995) | Uzasadnienie
 - 2025-05-14 | SO | [VIII U 2508/24](https://www.saos.org.pl/judgments/535423) | Uzasadnienie
 - 2025-05-12 | SO | [VIII U 28/24](https://www.saos.org.pl/judgments/537026) | Uzasadnienie
@@ -7084,7 +7238,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2016-05-23 | SO | [VIII U 2049/15](https://www.saos.org.pl/judgments/224742) | Zarządzenie
 - 2016-05-11 | SO | [VIII U 2175/15](https://www.saos.org.pl/judgments/223408) | Zarządzenie
 
-## art. 16 (18)
+## art. 16 (19)
 
 - 2010-03-16 | TK | [K 17/09](https://www.saos.org.pl/judgments/206254) | Wyrok ★
 - 2012-12-07 | SN | [II PK 123/12](https://www.saos.org.pl/judgments/99926) | Wyrok ★
@@ -7101,12 +7255,14 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2022-08-11 | SO | [III AUa 1224/22](https://www.saos.org.pl/judgments/487287) | Uzasadnienie
 - 2021-05-20 | SO | [III AUa 109/21](https://www.saos.org.pl/judgments/459006) | Uzasadnienie
 - 2014-09-10 | SO | [V U 2115/14](https://www.saos.org.pl/judgments/67337) | Wyrok
+- 2026-09-21 | SO | [VIII U 2314/26](https://www.saos.org.pl/judgments/553998) | Uzasadnienie
 - 2024-08-28 | SO | [VIII U 662/24](https://www.saos.org.pl/judgments/518746) | Uzasadnienie
 - 2017-05-22 | SO | [VIII U 2806/16](https://www.saos.org.pl/judgments/284908) | Zarządzenie
 - 2017-03-27 | SO | [VIII U 1295/16](https://www.saos.org.pl/judgments/278121) | Uzasadnienie
 
-## art. 17 (8)
+## art. 17 (10)
 
+- 2026-01-15 | SO | [III AUa 513/25](https://www.saos.org.pl/judgments/555410) | Wyrok
 - 2024-07-03 | SO | [III AUa 416/24](https://www.saos.org.pl/judgments/504978) | Wyrok
 - 2024-02-07 | SO | [III AUa 157/23](https://www.saos.org.pl/judgments/504786) | Wyrok
 - 2023-12-20 | SO | [III AUa 747/22](https://www.saos.org.pl/judgments/505153) | Wyrok
@@ -7114,6 +7270,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2012-12-05 | SO | [III AUa 910/12](https://www.saos.org.pl/judgments/3825) | Wyrok
 - 2021-05-20 | SO | [III AUa 109/21](https://www.saos.org.pl/judgments/459006) | Uzasadnienie
 - 2023-10-25 | SO | [VII U 1042/22](https://www.saos.org.pl/judgments/511876) | Wyrok
+- 2026-09-28 | SO | [VIII U 964/26](https://www.saos.org.pl/judgments/554708) | Uzasadnienie
 - 2022-12-22 | SO | [VIII U 1442/22](https://www.saos.org.pl/judgments/483545) | Uzasadnienie
 
 ## art. 18 (2)
@@ -7129,7 +7286,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 
 - 2016-12-30 | SO | [III AUz 98/16](https://www.saos.org.pl/judgments/266792) | Postanowienie
 
-## art. 21 (928)
+## art. 21 (966)
 
 - 2011-03-03 | TK | [K 23/09](https://www.saos.org.pl/judgments/110276) | Wyrok ★
 - 2010-11-25 | TK | [K 27/09](https://www.saos.org.pl/judgments/109678) | Wyrok ★
@@ -7138,22 +7295,34 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2012-09-13 | TK | [Tw 9/12](https://www.saos.org.pl/judgments/111523) | Postanowienie ★
 - 2009-10-08 | TK | [Tw 12/09](https://www.saos.org.pl/judgments/109620) | Postanowienie ★
 - 2009-07-15 | TK | [Tw 12/09](https://www.saos.org.pl/judgments/109618) | Postanowienie ★
+- 2026-06-11 | SO | [III AUa 500/24](https://www.saos.org.pl/judgments/549403) | Wyrok
 - 2026-04-22 | SO | [III AUa 920/24](https://www.saos.org.pl/judgments/547617) | Wyrok
 - 2026-03-31 | SO | [III AUa 720/25](https://www.saos.org.pl/judgments/545956) | Wyrok
+- 2026-03-11 | SO | [III AUa 619/25](https://www.saos.org.pl/judgments/554497) | Wyrok
 - 2026-01-14 | SO | [III AUa 548/25](https://www.saos.org.pl/judgments/545044) | Wyrok
 - 2025-12-02 | SO | [III AUa 59/24](https://www.saos.org.pl/judgments/542537) | Wyrok
+- 2025-10-23 | SO | [III AUa 475/25](https://www.saos.org.pl/judgments/549585) | Wyrok
+- 2025-10-21 | SO | [III AUa 52/25](https://www.saos.org.pl/judgments/551511) | Wyrok
 - 2025-10-16 | SO | [III AUa 351/25](https://www.saos.org.pl/judgments/540178) | Wyrok
+- 2025-08-28 | SO | [III AUa 46/25](https://www.saos.org.pl/judgments/551498) | Wyrok
+- 2025-08-27 | SO | [III AUa 88/25](https://www.saos.org.pl/judgments/551519) | Wyrok
 - 2025-08-13 | SO | [III AUa 258/25](https://www.saos.org.pl/judgments/537911) | Wyrok
+- 2025-07-23 | SO | [III AUa 592/23](https://www.saos.org.pl/judgments/549588) | Wyrok
 - 2025-07-10 | SO | [III AUa 1003/24](https://www.saos.org.pl/judgments/537890) | Wyrok
+- 2025-07-08 | SO | [III AUa 1324/24](https://www.saos.org.pl/judgments/552778) | Wyrok
+- 2025-07-03 | SO | [III AUa 115/25](https://www.saos.org.pl/judgments/548202) | Wyrok
 - 2025-07-03 | SO | [III AUa 337/25](https://www.saos.org.pl/judgments/537918) | Wyrok
+- 2025-05-22 | SO | [III AUa 422/24](https://www.saos.org.pl/judgments/551496) | Wyrok
 - 2025-05-22 | SO | [III AUa 394/24](https://www.saos.org.pl/judgments/538423) | Wyrok
 - 2025-05-21 | SO | [III AUa 776/24](https://www.saos.org.pl/judgments/531047) | Wyrok
 - 2025-05-15 | SO | [III AUa 329/24](https://www.saos.org.pl/judgments/538156) | Wyrok
 - 2025-05-07 | SO | [III AUa 2745/20](https://www.saos.org.pl/judgments/528069) | Wyrok
 - 2025-04-17 | SO | [III AUa 230/24](https://www.saos.org.pl/judgments/532064) | Wyrok
 - 2025-03-27 | SO | [III AUa 52/24](https://www.saos.org.pl/judgments/531781) | Wyrok
+- 2025-02-06 | SO | [III AUa 218/24](https://www.saos.org.pl/judgments/553674) | Wyrok
 - 2024-12-18 | SO | [III AUa 1139/23](https://www.saos.org.pl/judgments/537897) | Wyrok
 - 2024-12-18 | SO | [III AUa 347/23](https://www.saos.org.pl/judgments/531126) | Wyrok
+- 2024-12-04 | SO | [III AUa 79/24](https://www.saos.org.pl/judgments/557266) | Wyrok
 - 2024-11-26 | SO | [III AUa 148/24](https://www.saos.org.pl/judgments/526762) | Wyrok
 - 2024-10-09 | SO | [III AUa 345/23](https://www.saos.org.pl/judgments/531296) | Wyrok
 - 2024-07-19 | SO | [III AUa 322/23](https://www.saos.org.pl/judgments/530697) | Wyrok
@@ -7380,10 +7549,14 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2014-06-26 | SO | [III AUa 1083/13](https://www.saos.org.pl/judgments/53093) | Wyrok
 - 2019-05-09 | SO | [III AUa 493/18](https://www.saos.org.pl/judgments/378567) | Postanowienie
 - 2025-10-09 | SO | [III AUa 2239/24](https://www.saos.org.pl/judgments/539349) | Uzasadnienie
+- 2024-08-19 | SO | [III AUa 227/24](https://www.saos.org.pl/judgments/550087) | Uzasadnienie
 - 2022-11-30 | SO | [III AUa 1053/21](https://www.saos.org.pl/judgments/504666) | Uzasadnienie
 - 2022-06-29 | SO | [III AUa 902/19](https://www.saos.org.pl/judgments/478199) | Uzasadnienie
 - 2021-10-12 | SO | [III AUa 109/21](https://www.saos.org.pl/judgments/472122) | Uzasadnienie
 - 2020-01-24 | SO | [III AUa 1920/18](https://www.saos.org.pl/judgments/407252) | Uzasadnienie
+- 2026-10-12 | SO | [VII U 1001/24](https://www.saos.org.pl/judgments/556879) | Wyrok
+- 2026-09-16 | SO | [VII U 1107/24](https://www.saos.org.pl/judgments/554537) | Wyrok
+- 2026-06-16 | SO | [VII U 484/25](https://www.saos.org.pl/judgments/549501) | Wyrok
 - 2026-04-10 | SO | [VII U 1559/24](https://www.saos.org.pl/judgments/546604) | Wyrok
 - 2026-02-25 | SO | [VII U 1754/25](https://www.saos.org.pl/judgments/543211) | Wyrok
 - 2026-02-23 | SO | [VII U 1690/24](https://www.saos.org.pl/judgments/543125) | Wyrok
@@ -7666,6 +7839,28 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2016-03-22 | SO | [V U 1302/15](https://www.saos.org.pl/judgments/228139) | Wyrok
 - 2014-09-23 | SO | [V U 2402/14](https://www.saos.org.pl/judgments/67339) | Wyrok
 - 2013-12-18 | SO | [V U 1367/13](https://www.saos.org.pl/judgments/31853) | Wyrok
+- 2026-11-09 | SO | [VIII U 963/26](https://www.saos.org.pl/judgments/555438) | Uzasadnienie
+- 2026-10-12 | SO | [VIII U 1275/25](https://www.saos.org.pl/judgments/554657) | Uzasadnienie
+- 2026-10-12 | SO | [VIII U 1045/26](https://www.saos.org.pl/judgments/554651) | Uzasadnienie
+- 2026-09-21 | SO | [VIII U 2314/26](https://www.saos.org.pl/judgments/553998) | Uzasadnienie
+- 2026-08-31 | SO | [VIII U 3423/25](https://www.saos.org.pl/judgments/551184) | Uzasadnienie
+- 2026-07-08 | SO | [VIII U 4074/25](https://www.saos.org.pl/judgments/551297) | Uzasadnienie
+- 2026-07-06 | SO | [VIII U 620/26](https://www.saos.org.pl/judgments/551300) | Uzasadnienie
+- 2026-06-29 | SO | [VIII U 2940/25](https://www.saos.org.pl/judgments/548633) | Uzasadnienie
+- 2026-06-05 | SO | [VIII U 2817/25](https://www.saos.org.pl/judgments/551178) | Uzasadnienie
+- 2026-05-18 | SO | [VIII U 3435/25](https://www.saos.org.pl/judgments/551186) | Uzasadnienie
+- 2026-04-20 | SO | [VIII U 3127/25](https://www.saos.org.pl/judgments/550503) | Uzasadnienie
+- 2026-04-14 | SO | [VIII U 2647/25](https://www.saos.org.pl/judgments/549437) | Uzasadnienie
+- 2026-04-10 | SO | [VIII U 1495/25](https://www.saos.org.pl/judgments/548869) | Uzasadnienie
+- 2026-04-09 | SO | [VIII U 3923/25](https://www.saos.org.pl/judgments/548904) | Uzasadnienie
+- 2026-03-09 | SO | [VIII U 2842/24](https://www.saos.org.pl/judgments/548628) | Uzasadnienie
+- 2026-03-02 | SO | [VIII U 2178/25](https://www.saos.org.pl/judgments/548878) | Uzasadnienie
+- 2026-02-23 | SO | [VIII U 2267/25](https://www.saos.org.pl/judgments/548598) | Uzasadnienie
+- 2026-02-19 | SO | [VIII U 1269/25](https://www.saos.org.pl/judgments/548565) | Uzasadnienie
+- 2026-02-12 | SO | [VIII U 947/25](https://www.saos.org.pl/judgments/551311) | Uzasadnienie
+- 2026-01-27 | SO | [VIII U 908/25](https://www.saos.org.pl/judgments/548663) | Uzasadnienie
+- 2026-01-15 | SO | [VIII U 980/25](https://www.saos.org.pl/judgments/548666) | Uzasadnienie
+- 2026-01-12 | SO | [VIII U 1467/25](https://www.saos.org.pl/judgments/548574) | Uzasadnienie
 - 2025-12-19 | SO | [VIII U 1443/25](https://www.saos.org.pl/judgments/542824) | Uzasadnienie
 - 2025-11-07 | SO | [VIII U 2931/24](https://www.saos.org.pl/judgments/537143) | Uzasadnienie
 - 2025-10-20 | SO | [VIII U 1903/24](https://www.saos.org.pl/judgments/537023) | Uzasadnienie
@@ -8068,11 +8263,15 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 
 - 2025-05-15 | SO | [VIII U 2478/24](https://www.saos.org.pl/judgments/534952) | Uzasadnienie
 
-## art. 22 (75)
+## art. 22 (79)
 
 - 2012-09-13 | TK | [Tw 9/12](https://www.saos.org.pl/judgments/111523) | Postanowienie ★
 - 2009-07-15 | TK | [Tw 12/09](https://www.saos.org.pl/judgments/109618) | Postanowienie ★
 - 2026-01-14 | SO | [III AUa 548/25](https://www.saos.org.pl/judgments/545044) | Wyrok
+- 2025-10-23 | SO | [III AUa 475/25](https://www.saos.org.pl/judgments/549585) | Wyrok
+- 2025-08-27 | SO | [III AUa 88/25](https://www.saos.org.pl/judgments/551519) | Wyrok
+- 2025-07-08 | SO | [III AUa 1324/24](https://www.saos.org.pl/judgments/552778) | Wyrok
+- 2025-02-06 | SO | [III AUa 218/24](https://www.saos.org.pl/judgments/553674) | Wyrok
 - 2024-11-26 | SO | [III AUa 148/24](https://www.saos.org.pl/judgments/526762) | Wyrok
 - 2024-06-20 | SO | [III AUa 854/23](https://www.saos.org.pl/judgments/505191) | Wyrok
 - 2023-06-28 | SO | [III AUa 393/22](https://www.saos.org.pl/judgments/504962) | Wyrok
@@ -8146,15 +8345,21 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2018-03-29 | SO | [VIII U 1372/17](https://www.saos.org.pl/judgments/335503) | Uzasadnienie
 - 2017-04-03 | SO | [VIII U 662/16](https://www.saos.org.pl/judgments/281998) | Zarządzenie
 
-## art. 23 (564)
+## art. 23 (585)
 
 - 2011-03-03 | TK | [K 23/09](https://www.saos.org.pl/judgments/110276) | Wyrok ★
 - 2010-11-25 | TK | [K 27/09](https://www.saos.org.pl/judgments/109678) | Wyrok ★
 - 2010-03-16 | TK | [K 17/09](https://www.saos.org.pl/judgments/206254) | Wyrok ★
+- 2026-06-11 | SO | [III AUa 500/24](https://www.saos.org.pl/judgments/549403) | Wyrok
 - 2026-01-14 | SO | [III AUa 548/25](https://www.saos.org.pl/judgments/545044) | Wyrok
+- 2025-10-23 | SO | [III AUa 475/25](https://www.saos.org.pl/judgments/549585) | Wyrok
+- 2025-08-27 | SO | [III AUa 88/25](https://www.saos.org.pl/judgments/551519) | Wyrok
+- 2025-07-23 | SO | [III AUa 592/23](https://www.saos.org.pl/judgments/549588) | Wyrok
+- 2025-07-08 | SO | [III AUa 1324/24](https://www.saos.org.pl/judgments/552778) | Wyrok
 - 2025-05-21 | SO | [III AUa 776/24](https://www.saos.org.pl/judgments/531047) | Wyrok
 - 2025-05-07 | SO | [III AUa 2745/20](https://www.saos.org.pl/judgments/528069) | Wyrok
 - 2024-12-18 | SO | [III AUa 1139/23](https://www.saos.org.pl/judgments/537897) | Wyrok
+- 2024-12-04 | SO | [III AUa 79/24](https://www.saos.org.pl/judgments/557266) | Wyrok
 - 2024-11-26 | SO | [III AUa 148/24](https://www.saos.org.pl/judgments/526762) | Wyrok
 - 2024-07-03 | SO | [III AUa 387/23](https://www.saos.org.pl/judgments/504956) | Wyrok
 - 2024-06-20 | SO | [III AUa 854/23](https://www.saos.org.pl/judgments/505191) | Wyrok
@@ -8267,6 +8472,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2022-06-29 | SO | [III AUa 902/19](https://www.saos.org.pl/judgments/478199) | Uzasadnienie
 - 2021-10-12 | SO | [III AUa 109/21](https://www.saos.org.pl/judgments/472122) | Uzasadnienie
 - 2020-01-24 | SO | [III AUa 1920/18](https://www.saos.org.pl/judgments/407252) | Uzasadnienie
+- 2026-09-16 | SO | [VII U 1107/24](https://www.saos.org.pl/judgments/554537) | Wyrok
 - 2026-02-25 | SO | [VII U 1754/25](https://www.saos.org.pl/judgments/543211) | Wyrok
 - 2026-02-04 | SO | [VII U 990/24](https://www.saos.org.pl/judgments/542776) | Wyrok
 - 2026-01-14 | SO | [VII U 788/24](https://www.saos.org.pl/judgments/541371) | Wyrok
@@ -8404,6 +8610,20 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2016-12-06 | SO | [VIII U 430/16](https://www.saos.org.pl/judgments/260641) | Wyrok
 - 2016-05-17 | SO | [IV U 249/16](https://www.saos.org.pl/judgments/234033) | Wyrok
 - 2013-12-18 | SO | [V U 1367/13](https://www.saos.org.pl/judgments/31853) | Wyrok
+- 2026-11-09 | SO | [VIII U 963/26](https://www.saos.org.pl/judgments/555438) | Uzasadnienie
+- 2026-10-12 | SO | [VIII U 1275/25](https://www.saos.org.pl/judgments/554657) | Uzasadnienie
+- 2026-08-31 | SO | [VIII U 3423/25](https://www.saos.org.pl/judgments/551184) | Uzasadnienie
+- 2026-07-06 | SO | [VIII U 620/26](https://www.saos.org.pl/judgments/551300) | Uzasadnienie
+- 2026-06-29 | SO | [VIII U 2940/25](https://www.saos.org.pl/judgments/548633) | Uzasadnienie
+- 2026-06-05 | SO | [VIII U 2817/25](https://www.saos.org.pl/judgments/551178) | Uzasadnienie
+- 2026-04-09 | SO | [VIII U 3923/25](https://www.saos.org.pl/judgments/548904) | Uzasadnienie
+- 2026-03-09 | SO | [VIII U 2842/24](https://www.saos.org.pl/judgments/548628) | Uzasadnienie
+- 2026-03-02 | SO | [VIII U 2178/25](https://www.saos.org.pl/judgments/548878) | Uzasadnienie
+- 2026-02-23 | SO | [VIII U 2267/25](https://www.saos.org.pl/judgments/548598) | Uzasadnienie
+- 2026-02-19 | SO | [VIII U 1269/25](https://www.saos.org.pl/judgments/548565) | Uzasadnienie
+- 2026-01-27 | SO | [VIII U 908/25](https://www.saos.org.pl/judgments/548663) | Uzasadnienie
+- 2026-01-15 | SO | [VIII U 980/25](https://www.saos.org.pl/judgments/548666) | Uzasadnienie
+- 2026-01-12 | SO | [VIII U 1467/25](https://www.saos.org.pl/judgments/548574) | Uzasadnienie
 - 2025-12-19 | SO | [VIII U 1443/25](https://www.saos.org.pl/judgments/542824) | Uzasadnienie
 - 2025-11-07 | SO | [VIII U 2931/24](https://www.saos.org.pl/judgments/537143) | Uzasadnienie
 - 2025-10-20 | SO | [VIII U 1903/24](https://www.saos.org.pl/judgments/537023) | Uzasadnienie
@@ -8713,7 +8933,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2016-07-11 | SO | [VIII U 3251/15](https://www.saos.org.pl/judgments/235516) | Zarządzenie
 - 2016-05-23 | SO | [VIII U 1976/15](https://www.saos.org.pl/judgments/224738) | Zarządzenie
 
-## art. 24 (13)
+## art. 24 (14)
 
 - 2010-11-25 | TK | [K 27/09](https://www.saos.org.pl/judgments/109678) | Wyrok ★
 - 2012-05-17 | SN | [I UK 375/11](https://www.saos.org.pl/judgments/98090) | Wyrok ★
@@ -8723,6 +8943,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2016-09-27 | SO | [III AUa 763/16](https://www.saos.org.pl/judgments/257426) | Wyrok
 - 2013-12-11 | SO | [III AUa 518/13](https://www.saos.org.pl/judgments/43102) | Wyrok
 - 2016-09-06 | SO | [III AUa 1006/15](https://www.saos.org.pl/judgments/249893) | Postanowienie
+- 2026-06-30 | SO | [VII U 1622/25](https://www.saos.org.pl/judgments/551683) | Wyrok
 - 2023-12-11 | SO | [VII U 1310/23](https://www.saos.org.pl/judgments/511949) | Wyrok
 - 2019-03-14 | SO | [IV Pa 4/19](https://www.saos.org.pl/judgments/379345) | Wyrok
 - 2023-03-07 | SO | [VIII U 337/22](https://www.saos.org.pl/judgments/484293) | Uzasadnienie
@@ -8915,7 +9136,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2017-11-16 | SO | [III AUa 695/17](https://www.saos.org.pl/judgments/318419) | Wyrok
 - 2025-06-10 | SO | [VIII U 181/25](https://www.saos.org.pl/judgments/534064) | Uzasadnienie
 
-## art. 35 (54)
+## art. 35 (55)
 
 - 2014-07-09 | SN | [I UZP 1/14](https://www.saos.org.pl/judgments/166285) | Uchwała ★
 - 2015-07-14 | SN | [II UK 210/14](https://www.saos.org.pl/judgments/243015) | Wyrok ★
@@ -8964,6 +9185,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2021-07-06 | SO | [VII U 582/21](https://www.saos.org.pl/judgments/456203) | Wyrok
 - 2021-05-28 | SO | [VII U 1423/20](https://www.saos.org.pl/judgments/448196) | Wyrok
 - 2019-07-03 | SO | [VII U 1586/18](https://www.saos.org.pl/judgments/401988) | Wyrok
+- 2026-10-05 | SO | [VIII U 2879/25](https://www.saos.org.pl/judgments/554000) | Uzasadnienie
 - 2025-06-10 | SO | [VIII U 181/25](https://www.saos.org.pl/judgments/534064) | Uzasadnienie
 - 2023-03-07 | SO | [VIII U 337/22](https://www.saos.org.pl/judgments/484293) | Uzasadnienie
 - 2020-11-12 | SO | [VIII U 267/20](https://www.saos.org.pl/judgments/424237) | Uzasadnienie
@@ -9060,7 +9282,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2016-05-23 | SO | [VIII U 2049/15](https://www.saos.org.pl/judgments/224742) | Zarządzenie
 - 2016-05-11 | SO | [VIII U 2175/15](https://www.saos.org.pl/judgments/223408) | Zarządzenie
 
-## art. 38 (61)
+## art. 38 (63)
 
 - 2024-01-04 | SO | [III AUa 1176/23](https://www.saos.org.pl/judgments/504693) | Wyrok
 - 2022-07-19 | SO | [III AUa 668/21](https://www.saos.org.pl/judgments/481649) | Wyrok
@@ -9107,6 +9329,8 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2018-12-12 | SO | [V U 421/18](https://www.saos.org.pl/judgments/368225) | Wyrok
 - 2017-11-20 | SO | [VII U 906/17](https://www.saos.org.pl/judgments/324221) | Wyrok
 - 2017-01-27 | SO | [VII U 1980/16](https://www.saos.org.pl/judgments/269363) | Wyrok
+- 2026-05-18 | SO | [VIII U 641/26](https://www.saos.org.pl/judgments/550695) | Uzasadnienie
+- 2026-04-09 | SO | [VIII U 124/26](https://www.saos.org.pl/judgments/548563) | Uzasadnienie
 - 2025-09-04 | SO | [VIII U 466/25](https://www.saos.org.pl/judgments/535308) | Uzasadnienie
 - 2025-02-17 | SO | [VIII U 1194/24](https://www.saos.org.pl/judgments/528088) | Uzasadnienie
 - 2024-10-23 | SO | [VIII U 1979/23](https://www.saos.org.pl/judgments/524421) | Uzasadnienie
@@ -9228,8 +9452,10 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2017-06-12 | SO | [VIII U 3006/15](https://www.saos.org.pl/judgments/289477) | Zarządzenie
 - 2017-05-23 | SO | [VIII U 2550/16](https://www.saos.org.pl/judgments/285991) | Zarządzenie
 
-## art. 46 (20)
+## art. 46 (22)
 
+- 2025-08-27 | SO | [III AUa 88/25](https://www.saos.org.pl/judgments/551519) | Wyrok
+- 2025-02-06 | SO | [III AUa 218/24](https://www.saos.org.pl/judgments/553674) | Wyrok
 - 2024-01-18 | SO | [III AUa 217/23](https://www.saos.org.pl/judgments/504854) | Wyrok
 - 2022-06-30 | SO | [III AUa 86/21](https://www.saos.org.pl/judgments/471571) | Wyrok
 - 2016-11-16 | SO | [III AUa 2183/15](https://www.saos.org.pl/judgments/259842) | Wyrok
@@ -9258,7 +9484,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2017-12-12 | SO | [III AUa 971/17](https://www.saos.org.pl/judgments/409220) | Wyrok
 - 2017-04-19 | SO | [V U 212/17](https://www.saos.org.pl/judgments/294024) | Wyrok
 
-## art. 49 (685)
+## art. 49 (699)
 
 - 2010-03-16 | TK | [K 17/09](https://www.saos.org.pl/judgments/206254) | Wyrok ★
 - 2009-04-07 | TK | [Tw 7/09](https://www.saos.org.pl/judgments/109612) | Postanowienie ★
@@ -9277,9 +9503,14 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2012-05-14 | SN | [I UK 400/11](https://www.saos.org.pl/judgments/98094) | Wyrok ★
 - 2012-03-13 | SN | [II UK 164/11](https://www.saos.org.pl/judgments/97537) | Wyrok ★
 - 2012-02-07 | SN | [I UK 276/11](https://www.saos.org.pl/judgments/97094) | Wyrok ★
+- 2026-06-03 | SO | [III AUa 968/25](https://www.saos.org.pl/judgments/548943) | Wyrok
+- 2025-12-03 | SO | [III AUa 964/25](https://www.saos.org.pl/judgments/551523) | Wyrok
+- 2025-10-23 | SO | [III AUa 940/25](https://www.saos.org.pl/judgments/549592) | Wyrok
 - 2025-09-26 | SO | [III AUa 255/25](https://www.saos.org.pl/judgments/543667) | Wyrok
+- 2025-09-17 | SO | [III AUa 861/25](https://www.saos.org.pl/judgments/548252) | Wyrok
 - 2025-07-23 | SO | [III AUa 455/25](https://www.saos.org.pl/judgments/537924) | Wyrok
 - 2025-07-16 | SO | [III AUa 292/25](https://www.saos.org.pl/judgments/537914) | Wyrok
+- 2025-05-22 | SO | [III AUa 422/24](https://www.saos.org.pl/judgments/551496) | Wyrok
 - 2025-05-15 | SO | [III AUa 329/24](https://www.saos.org.pl/judgments/538156) | Wyrok
 - 2025-04-17 | SO | [III AUa 230/24](https://www.saos.org.pl/judgments/532064) | Wyrok
 - 2025-01-24 | SO | [III AUa 1/24](https://www.saos.org.pl/judgments/537887) | Wyrok
@@ -9290,6 +9521,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2024-01-04 | SO | [III AUa 1176/23](https://www.saos.org.pl/judgments/504693) | Wyrok
 - 2024-01-04 | SO | [III AUa 1057/23](https://www.saos.org.pl/judgments/504667) | Wyrok
 - 2023-12-12 | SO | [III AUa 943/22](https://www.saos.org.pl/judgments/505214) | Wyrok
+- 2023-11-29 | SO | [III AUa 278/23](https://www.saos.org.pl/judgments/557260) | Wyrok
 - 2023-06-28 | SO | [III AUa 703/22](https://www.saos.org.pl/judgments/505131) | Wyrok
 - 2023-06-06 | SO | [III AUa 400/21](https://www.saos.org.pl/judgments/492951) | Wyrok
 - 2023-02-21 | SO | [III AUa 253/21](https://www.saos.org.pl/judgments/486668) | Wyrok
@@ -9620,6 +9852,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2025-07-14 | SO | [III AUa 834/25](https://www.saos.org.pl/judgments/543349) | Uzasadnienie
 - 2025-07-03 | SO | [III AUa 1072/25](https://www.saos.org.pl/judgments/539337) | Uzasadnienie
 - 2025-05-22 | SO | [III AUa 533/25](https://www.saos.org.pl/judgments/541211) | Uzasadnienie
+- 2024-07-05 | SO | [III AUa 576/24](https://www.saos.org.pl/judgments/554935) | Uzasadnienie
 - 2024-05-28 | SO | [III AUa 510/24](https://www.saos.org.pl/judgments/523220) | Uzasadnienie
 - 2022-12-29 | SO | [III AUa 2155/21](https://www.saos.org.pl/judgments/527124) | Uzasadnienie
 - 2022-06-09 | SO | [III AUa 598/22](https://www.saos.org.pl/judgments/477976) | Uzasadnienie
@@ -9634,6 +9867,8 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2020-01-20 | SO | [III AUa 1968/19](https://www.saos.org.pl/judgments/407060) | Uzasadnienie
 - 2019-12-13 | SO | [III AUa 1783/19](https://www.saos.org.pl/judgments/406505) | Uzasadnienie
 - 2015-09-17 | SO | [III AUa 449/15](https://www.saos.org.pl/judgments/184440) | Uzasadnienie
+- 2026-06-24 | SO | [VII U 553/24](https://www.saos.org.pl/judgments/549093) | Wyrok
+- 2026-06-16 | SO | [VII U 484/25](https://www.saos.org.pl/judgments/549501) | Wyrok
 - 2026-01-14 | SO | [VII U 1072/24](https://www.saos.org.pl/judgments/542769) | Wyrok
 - 2025-12-03 | SO | [VII U 773/24](https://www.saos.org.pl/judgments/542030) | Wyrok
 - 2025-11-25 | SO | [VII U 1063/23](https://www.saos.org.pl/judgments/539754) | Wyrok
@@ -9796,6 +10031,11 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2014-04-09 | SO | [IV U 2216/13](https://www.saos.org.pl/judgments/50234) | Wyrok
 - 2014-02-19 | SO | [V U 1115/13](https://www.saos.org.pl/judgments/43569) | Wyrok
 - 2013-09-17 | SO | [V U 968/13](https://www.saos.org.pl/judgments/24209) | Wyrok
+- 2026-10-07 | SO | [VIII U 1630/26](https://www.saos.org.pl/judgments/554660) | Uzasadnienie
+- 2026-06-08 | SO | [VIII U 2383/25](https://www.saos.org.pl/judgments/551172) | Uzasadnienie
+- 2026-05-18 | SO | [VIII U 641/26](https://www.saos.org.pl/judgments/550695) | Uzasadnienie
+- 2026-04-22 | SO | [VIII U 2576/25](https://www.saos.org.pl/judgments/550675) | Uzasadnienie
+- 2026-04-09 | SO | [VIII U 124/26](https://www.saos.org.pl/judgments/548563) | Uzasadnienie
 - 2025-10-13 | SO | [VIII U 1568/24](https://www.saos.org.pl/judgments/535625) | Uzasadnienie
 - 2025-10-06 | SO | [VIII U 953/24](https://www.saos.org.pl/judgments/534995) | Uzasadnienie
 - 2025-09-15 | SO | [VIII U 1277/25](https://www.saos.org.pl/judgments/535289) | Uzasadnienie
@@ -9964,12 +10204,13 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2019-07-03 | SO | [VII U 1586/18](https://www.saos.org.pl/judgments/401988) | Wyrok
 - 2022-12-05 | SO | [VIII U 1286/21](https://www.saos.org.pl/judgments/478822) | Uzasadnienie
 
-## art. 51 (197)
+## art. 51 (199)
 
 - 2016-04-19 | SN | [II UK 196/15](https://www.saos.org.pl/judgments/245184) | Wyrok ★
 - 2014-05-14 | SN | [II UK 465/13](https://www.saos.org.pl/judgments/105090) | Wyrok ★
 - 2014-05-14 | SN | [II UK 460/13](https://www.saos.org.pl/judgments/105089) | Wyrok ★
 - 2013-10-10 | SN | [II UK 106/13](https://www.saos.org.pl/judgments/103083) | Wyrok ★
+- 2025-10-23 | SO | [III AUa 940/25](https://www.saos.org.pl/judgments/549592) | Wyrok
 - 2025-01-24 | SO | [III AUa 1/24](https://www.saos.org.pl/judgments/537887) | Wyrok
 - 2024-04-23 | SO | [III AUa 1170/23](https://www.saos.org.pl/judgments/504689) | Wyrok
 - 2024-01-04 | SO | [III AUa 1176/23](https://www.saos.org.pl/judgments/504693) | Wyrok
@@ -10053,6 +10294,7 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2012-09-26 | SO | [III AUa 470/12](https://www.saos.org.pl/judgments/5245) | Wyrok
 - 2012-09-11 | SO | [III AUa 424/12](https://www.saos.org.pl/judgments/11119) | Wyrok
 - 2012-09-04 | SO | [III AUa 106/12](https://www.saos.org.pl/judgments/158) | Wyrok
+- 2026-06-24 | SO | [VII U 553/24](https://www.saos.org.pl/judgments/549093) | Wyrok
 - 2025-02-28 | SO | [VII U 1105/24](https://www.saos.org.pl/judgments/524886) | Wyrok
 - 2025-01-23 | SO | [VII U 503/24](https://www.saos.org.pl/judgments/522860) | Wyrok
 - 2025-01-08 | SO | [VII U 102/17](https://www.saos.org.pl/judgments/520233) | Wyrok
@@ -10168,12 +10410,14 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 
 - 2018-04-23 | SO | [III AUa 921/16](https://www.saos.org.pl/judgments/351814) | Wyrok
 
-## art. 56 (18)
+## art. 56 (20)
 
+- 2025-08-12 | SO | [III AUa 1345/24](https://www.saos.org.pl/judgments/552779) | Wyrok
 - 2023-05-10 | SO | [III AUa 356/21](https://www.saos.org.pl/judgments/504934) | Wyrok
 - 2021-09-15 | SO | [III AUa 762/21](https://www.saos.org.pl/judgments/457590) | Wyrok
 - 2021-02-10 | SO | [III AUa 963/20](https://www.saos.org.pl/judgments/434443) | Wyrok
 - 2012-09-27 | SO | [III AUa 515/12](https://www.saos.org.pl/judgments/2373) | Wyrok
+- 2024-08-19 | SO | [III AUa 486/24](https://www.saos.org.pl/judgments/553681) | Uzasadnienie
 - 2021-05-20 | SO | [III AUa 109/21](https://www.saos.org.pl/judgments/459006) | Uzasadnienie
 - 2019-06-05 | SO | [IV U 17/19](https://www.saos.org.pl/judgments/390879) | Wyrok
 - 2025-04-25 | SO | [VIII U 2517/24](https://www.saos.org.pl/judgments/534466) | Uzasadnienie
@@ -10286,8 +10530,9 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 
 - 2017-12-14 | SO | [VIII U 1839/17](https://www.saos.org.pl/judgments/322222) | Zarządzenie
 
-## (ogólnie) (76)
+## (ogólnie) (79)
 
+- 2025-09-15 | SO | [III AUa 1058/25](https://www.saos.org.pl/judgments/548199) | Wyrok
 - 2023-02-02 | SO | [III AUa 91/22](https://www.saos.org.pl/judgments/505203) | Wyrok
 - 2022-03-31 | SO | [III APa 4/21](https://www.saos.org.pl/judgments/477337) | Wyrok
 - 2020-06-18 | SO | [III AUa 186/20](https://www.saos.org.pl/judgments/427936) | Wyrok
@@ -10355,6 +10600,8 @@ Orzeczenia powołujące: *Ustawa z dnia 19 grudnia 2008 r. o emeryturach pomosto
 - 2015-05-28 | SO | [VIII U 3961/14](https://www.saos.org.pl/judgments/156173) | Wyrok
 - 2013-04-04 | SO | [IV U 19/13](https://www.saos.org.pl/judgments/12074) | Wyrok
 - 2018-12-12 | SO | [VII U 784/18](https://www.saos.org.pl/judgments/386706) | Postanowienie
+- 2026-07-07 | SO | [VIII U 2167/26](https://www.saos.org.pl/judgments/551283) | Uzasadnienie
+- 2026-04-29 | SO | [VIII U 2465/25](https://www.saos.org.pl/judgments/550672) | Uzasadnienie
 - 2025-12-15 | SO | [VIII U 2443/25](https://www.saos.org.pl/judgments/542595) | Uzasadnienie
 - 2024-01-11 | SO | [VIII Pa 91/23](https://www.saos.org.pl/judgments/513049) | Uzasadnienie
 - 2023-09-07 | SO | [VIII U 618/23](https://www.saos.org.pl/judgments/513991) | Uzasadnienie

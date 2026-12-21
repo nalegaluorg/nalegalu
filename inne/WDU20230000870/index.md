@@ -22,7 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2023-03-13 |
 | Data wydania | 2023-05-09 |
-| Ostatnia zmiana | 2026-04-01 |
+| Ostatnia zmiana | 2026-06-25 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230000870) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/870/text.pdf) |
 
 WYKAZ ŚWIADCZEŃ GWARANTOWANYCH I. Świadczenia scharakteryzowane procedurami medycznymi Kod ICD-9 Nazwa

@@ -2,17 +2,18 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie*
 
-Łącznie: **37** orzeczeń
-(pominięto 41 orzeczeń sądów rejonowych)
+Łącznie: **39** orzeczeń
+(pominięto 43 orzeczeń sądów rejonowych)
 
 ## art. 2 (1)
 
 - 2021-03-25 | SO | [VIII U 2268/20](https://www.saos.org.pl/judgments/440699) | Uzasadnienie
 
-## art. 3 (11)
+## art. 3 (12)
 
 - 2006-06-13 | TK | [K 11/05](https://www.saos.org.pl/judgments/107585) | Wyrok ★
 - 2010-05-05 | SN | [I PK 8/10](https://www.saos.org.pl/judgments/165312) | Wyrok ★
+- 2026-03-13 | SO | [I ACa 2816/24](https://www.saos.org.pl/judgments/552946) | Wyrok
 - 2025-11-19 | SO | [V AGa 530/24](https://www.saos.org.pl/judgments/540046) | Wyrok
 - 2016-04-22 | SO | [I ACa 37/16](https://www.saos.org.pl/judgments/232815) | Wyrok
 - 2013-12-30 | SO | [III APz 55/13](https://www.saos.org.pl/judgments/36114) | Postanowienie
@@ -66,6 +67,10 @@ Orzeczenia powołujące: *Ustawa z dnia 24 kwietnia 2003 r. o działalności po�
 - 2010-05-05 | SN | [I PK 8/10](https://www.saos.org.pl/judgments/165312) | Wyrok ★
 - 2010-03-30 | KIO | [KIO/UZP 194/10](https://www.saos.org.pl/judgments/115422) | Wyrok
 - 2016-02-19 | SO | [VIII C 1734/15](https://www.saos.org.pl/judgments/214924) | Wyrok
+
+## art. 43 (1)
+
+- 2026-09-04 | SO | [III Ca 240/26](https://www.saos.org.pl/judgments/552238) | Uzasadnienie
 
 ## art. 44 (1)
 

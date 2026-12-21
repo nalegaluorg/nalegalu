@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 24 maja 2000 r. o Krajowym Rejestrze Karnym.*
 
-Łącznie: **59** orzeczeń
-(pominięto 72 orzeczeń sądów rejonowych)
+Łącznie: **60** orzeczeń
+(pominięto 76 orzeczeń sądów rejonowych)
 
 ## art. 1 (8)
 
@@ -58,9 +58,10 @@ Orzeczenia powołujące: *Ustawa z dnia 24 maja 2000 r. o Krajowym Rejestrze Kar
 
 - 2012-03-13 | KIO | [KIO 413/12](https://www.saos.org.pl/judgments/119866) | Wyrok
 
-## art. 24 (30)
+## art. 24 (31)
 
 - 2026-02-20 | SO | [II AKa 10/26](https://www.saos.org.pl/judgments/544228) | Uzasadnienie
+- 2024-12-04 | SO | [II AKa 55/23](https://www.saos.org.pl/judgments/555166) | Uzasadnienie
 - 2024-11-11 | SO | [II AKa 143/23](https://www.saos.org.pl/judgments/517286) | Uzasadnienie
 - 2024-05-18 | SO | [II AKa 227/22](https://www.saos.org.pl/judgments/500694) | Uzasadnienie
 - 2024-04-29 | SO | [II AKa 147/22](https://www.saos.org.pl/judgments/500500) | Uzasadnienie

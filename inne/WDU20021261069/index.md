@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2002-07-05 |
 | Data wydania | 2002-08-09 |
-| Ostatnia zmiana | 2024-03-15 |
+| Ostatnia zmiana | 2026-10-19 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20021261069) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2002/1069/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne
@@ -90,7 +90,7 @@ source: pdf
 
 2. Do postępowania i uchwał podejmowanych przez okręgową radę adwokacką w przedmiocie wpisu na listę lub skreślenia z niej stosuje się odpowiednio art. 12, art. 46, art. 68, art. 69 i art. 69a oraz przepisy działu VI ustawy z dnia 26 maja 1982 r. – Prawo o adwokaturze (Dz. U. z 2019 r. poz. 1513, 1673 i
 
-- **2020)** . Do postępowań i uchwał podejmowanych przez radę okręgową izby radców prawnych w przedmiocie wpisu na listę lub skreślenia z niej stosuje się odpowiednio przepisy art. 29, art. 29 1 , art. 31, art. 31 i art. 31 ustawy z dnia 6 lipca 1982 r. o radcach prawnych (Dz. U. z 2020 r. poz. 75).
+- **2020)** . Do postępowań i uchwał podejmowanych przez radę okręgową izby radców prawnych w przedmiocie wpisu na listę lub skreślenia z niej stosuje się odpowiednio przepisy art. 29, art. 29 , art. 31, art. 31 i art. 31 ustawy z dnia 6 lipca 1982 r. o radcach prawnych (Dz. U. z 2020 r. poz. 75).
 
 3. Skreślenie z listy, niezależnie od przyczyn określonych w przepisach wymienionych w ust. 2, następuje także wtedy, gdy prawnik zagraniczny utracił na stałe lub czasowo w państwie macierzystym uprawnienie do wykonywania zawodu, o którym mowa w art. 2 pkt 2 lub 3, albo gdy został wpisany na listę adwokatów lub na listę radców prawnych.
 
@@ -120,7 +120,7 @@ source: pdf
 
 4. Organ, o którym mowa w ust. 3, na każdym etapie postępowania dyscyplinarnego może przedstawiać sądowi dyscyplinarnemu swoje stanowisko w sprawie, a jego przedstawiciel może brać udział w rozprawie także wówczas, gdy prowadzona jest z wyłączeniem jawności.
 
-5. W przypadkach, o których mowa w art. 85 ust. 1 ustawy z dnia 26 maja 1982 r. – Prawo o adwokaturze i w art. 66 ust. 1 ustawy z dnia 6 lipca 1982 r. o radcach prawnych, dziekan rady adwokackiej, który wymierzył prawnikowi zagranicznemu karę upomnienia lub dziekan rady okręgowej izby radców prawnych, który udzielił ostrzeżenia, doręcza organowi, o którym mowa w ust. 3, odpis zawiadomienia o wymierzeniu kary upomnienia lub udzieleniu ostrzeżenia oraz odpis odwołania, jeżeli zostało wniesione.
+5. W przypadkach, o których mowa w art. 66 ust. 1 ustawy z dnia 6 lipca 1982 r. o radcach prawnych, dziekan rady okręgowej izby radców prawnych, który udzielił ostrzeżenia, doręcza organowi, o którym mowa w ust. 3, odpis zawiadomienia o udzieleniu ostrzeżenia oraz odpis odwołania, jeżeli zostało wniesione.
 
 **Art. 11.**
 
@@ -389,5 +389,5 @@ source: pdf
 
 **Art. 50.** W przypadku prowadzenia przez spółkę, utworzoną w celu świadczenia pomocy prawnej na podstawie ustawy o spółkach z udziałem zagranicznym, działalności z naruszeniem art. 49, sąd na żądanie okręgowej rady adwokackiej lub rady okręgowej izby radców prawnych orzeka wyrokiem o rozwiązaniu spółki.
 
-**Art. 51.** Ustawa wchodzi w życie po upływie sześciu miesięcy od dnia ogłoszenia , z wyjątkiem art. 13–17, art. 21–41, art. 43, art. 45 pkt 5 i 6 i art. 46 pkt 4 i 6, które wchodzą w życie z dniem uzyskania przez Rzeczpospolitą Polską członkostwa w Unii Europejskiej .
+**Art. 51.** Ustawa wchodzi w życie po upływie sześciu miesięcy od dnia ogłoszenia , z wyjątkiem art. 13–17, art. 21–41, art. 43, art. 45 pkt 5 i 6 i art. 46 pkt 4 i 6, które wchodzą w życie z dniem uzyskania przez Rzeczpospolitą Polską członkostwa w Unii Europejskiej . Załączniki do ustawy z dnia 5 lipca 2002 r. Załącznik nr Załącznik nr
 

@@ -88,10 +88,12 @@ saos_id|date|court|case_number|type|score|saos_url
 76937|1995-09-26|SN|III ARN 33/95|Postanowienie|69|https://www.saos.org.pl/judgments/76937
 76579|1994-06-23|SN|III ARN 39/94|Postanowienie|69|https://www.saos.org.pl/judgments/76579
 76534|1994-05-12|SN|III ARN 23/94|Postanowienie|69|https://www.saos.org.pl/judgments/76534
+552944|2026-03-31|SO|I ACa 2227/24|Wyrok|56|https://www.saos.org.pl/judgments/552944
 540046|2025-11-19|SO|V AGa 530/24|Wyrok|56|https://www.saos.org.pl/judgments/540046
 540128|2025-03-28|SO|I ACa 1588/22|Wyrok|56|https://www.saos.org.pl/judgments/540128
 532069|2025-01-29|SO|III AUa 424/23|Wyrok|56|https://www.saos.org.pl/judgments/532069
 543862|2024-06-26|SO|I ACa 2527/22|Wyrok|56|https://www.saos.org.pl/judgments/543862
+555136|2024-06-06|SO|I AGa 221/22|Wyrok|56|https://www.saos.org.pl/judgments/555136
 504896|2023-06-28|SO|III AUa 3/22|Wyrok|56|https://www.saos.org.pl/judgments/504896
 505087|2023-05-09|SO|III AUa 602/22|Wyrok|56|https://www.saos.org.pl/judgments/505087
 492024|2022-11-17|SO|III AUa 159/22|Wyrok|56|https://www.saos.org.pl/judgments/492024
@@ -384,6 +386,7 @@ saos_id|date|court|case_number|type|score|saos_url
 486659|2021-03-17|SO|III AUa 1846/19|Uzasadnienie|42|https://www.saos.org.pl/judgments/486659
 314894|2017-08-24|SO|VI ACa 1655/15|Uzasadnienie|42|https://www.saos.org.pl/judgments/314894
 271733|2016-12-20|SO|VI ACa 1473/15|Uzasadnienie|42|https://www.saos.org.pl/judgments/271733
+550251|2026-04-20|SO|I C 1923/24|Wyrok|40|https://www.saos.org.pl/judgments/550251
 543728|2026-02-25|SO|VII U 1472/25|Wyrok|40|https://www.saos.org.pl/judgments/543728
 518715|2024-10-09|SO|VII U 1676/23|Wyrok|40|https://www.saos.org.pl/judgments/518715
 519145|2024-09-25|SO|XIV C 1174/18|Wyrok|40|https://www.saos.org.pl/judgments/519145
@@ -426,6 +429,7 @@ saos_id|date|court|case_number|type|score|saos_url
 142703|2013-12-12|SO|II C 466/13|Wyrok|40|https://www.saos.org.pl/judgments/142703
 310776|2017-10-13|SO|II Ns 862/16|Postanowienie|31|https://www.saos.org.pl/judgments/310776
 260106|2016-11-18|SO|I Ns 338/10|Postanowienie|31|https://www.saos.org.pl/judgments/260106
+555576|2026-10-26|SO|VIII U 2711/26|Uzasadnienie|27|https://www.saos.org.pl/judgments/555576
 542783|2025-12-04|SO|VIII U 2429/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/542783
 542598|2025-11-28|SO|VIII U 258/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/542598
 535310|2025-09-04|SO|VIII U 513/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/535310

@@ -62,6 +62,7 @@ saos_id|date|court|case_number|type|score|saos_url
 473068|2021-09-13|SO|I AGa 34/21|Wyrok|56|https://www.saos.org.pl/judgments/473068
 443500|2021-06-14|SO|I ACa 540/20|Wyrok|56|https://www.saos.org.pl/judgments/443500
 428908|2020-11-26|SO|I ACa 702/19|Wyrok|56|https://www.saos.org.pl/judgments/428908
+550957|2020-10-01|SO|I ACa 73/20|Wyrok|56|https://www.saos.org.pl/judgments/550957
 428466|2020-08-31|SO|I ACa 986/19|Wyrok|56|https://www.saos.org.pl/judgments/428466
 458547|2020-08-24|SO|I ACa 283/19|Wyrok|56|https://www.saos.org.pl/judgments/458547
 422790|2020-05-29|SO|III APa 13/19|Wyrok|56|https://www.saos.org.pl/judgments/422790
@@ -143,6 +144,8 @@ saos_id|date|court|case_number|type|score|saos_url
 181603|2015-09-25|SO|I ACz 890/15|Postanowienie|47|https://www.saos.org.pl/judgments/181603
 181553|2015-09-25|SO|I ACz 1067/15|Postanowienie|47|https://www.saos.org.pl/judgments/181553
 493945|2022-06-15|SO|I ACa 249/21|Uzasadnienie|42|https://www.saos.org.pl/judgments/493945
+555209|2026-10-13|SO|I C 1495/25|Wyrok|40|https://www.saos.org.pl/judgments/555209
+556244|2024-06-18|SO|I C 5/24|Wyrok|40|https://www.saos.org.pl/judgments/556244
 495295|2023-11-06|SO|I C 1062/22|Wyrok|40|https://www.saos.org.pl/judgments/495295
 483888|2022-12-20|SO|II Ca 897/22|Wyrok|40|https://www.saos.org.pl/judgments/483888
 473182|2022-06-09|SO|VII U 100/22|Wyrok|40|https://www.saos.org.pl/judgments/473182
@@ -192,6 +195,7 @@ saos_id|date|court|case_number|type|score|saos_url
 129739|2014-09-05|SO|XV Ca 519/14|Postanowienie|31|https://www.saos.org.pl/judgments/129739
 57381|2014-05-13|SO|XV Ca 204/14|Postanowienie|31|https://www.saos.org.pl/judgments/57381
 50159|2014-03-20|SO|II Ca 2374/13|Postanowienie|31|https://www.saos.org.pl/judgments/50159
+552226|2026-08-31|SO|III Ca 1870/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/552226
 490612|2022-09-26|SO|III Ca 1972/20|Uzasadnienie|27|https://www.saos.org.pl/judgments/490612
 462360|2022-01-10|SO|III Ca 1224/20|Uzasadnienie|27|https://www.saos.org.pl/judgments/462360
 461489|2021-08-23|SO|III Ca 1869/20|Uzasadnienie|27|https://www.saos.org.pl/judgments/461489

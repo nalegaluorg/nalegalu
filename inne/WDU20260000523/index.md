@@ -22,8 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-04-08 |
 | Data wydania | 2026-04-16 |
-| Wejście w życie | 2026-05-01 |
-| Ostatnia zmiana | 2026-04-17 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000523) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/523/text.pdf) |
 
 Wraz z formularzem przedstawia się sprawozdania finansowe zgodnie z § 2 ust. 2 rozporządzenia Rady Ministrów z dnia 29 marca 2010 r. w sprawie zakresu informacji przedstawianych przez podmiot ubiegający się o pomoc inną niż pomoc de minimis lub pomoc de minimis w rolnictwie lub rybołówstwie (Dz. U. poz. 312, z późn. zm.).

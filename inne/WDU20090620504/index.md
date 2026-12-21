@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2009-03-20 |
 | Data wydania | 2009-04-21 |
-| Ostatnia zmiana | 2026-06-30 |
+| Ostatnia zmiana | 2026-07-23 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20090620504) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2009/504/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -482,6 +482,18 @@ source: pdf
 
 4. Opinie, o których mowa w ust. 1 pkt 2, zachowują ważność przez 6 miesięcy od dnia ich wydania.
 
+**Art. 25a.** W przypadku imprezy masowej artystyczno-rozrywkowej wniosek, o którym mowa w art. 25 ust. 1 pkt 1, zawiera:
+
+- **1)** nazwę organizatora;
+- **2)** określenie rodzaju imprezy masowej;
+- **3)** nazwę imprezy masowej;
+- **4)** warunki przeprowadzenia imprezy masowej, w tym:
+    - **a)** miejsce jej przeprowadzenia,
+    - **b)** czas jej rozpoczęcia i zakończenia,
+    - **c)** maksymalną liczbę osób, które mogą w niej uczestniczyć,
+    - **d)** liczbę członków służby porządkowej oraz służby informacyjnej, ustaloną zgodnie z art. 6 ust. 2,
+    - **e)** informację o zainstalowaniu urządzeń rejestrujących obraz i dźwięk, o których mowa w art. 11.
+
 **Art. 26.**
 
 1. Organizator do wniosku, o którym mowa w art. 25 ust. 1 pkt 1, dołącza:
@@ -502,7 +514,7 @@ source: pdf
 
 - **5)** informację o osobie wyznaczonej na kierownika do spraw bezpieczeństwa, w tym jej dane obejmujące: imię, nazwisko, numer PESEL – o ile został nadany, numer i datę wydania zaświadczenia o ukończeniu szkolenia dla kierowników do spraw bezpieczeństwa imprez masowych, a w przypadku imprezy masowej podwyższonego ryzyka dodatkowo numer wpisu na listę kwalifikowanych pracowników ochrony fizycznej;
 - **6)** informację o sposobie zapewnienia identyfikacji osób biorących udział w imprezie masowej – w przypadku meczu piłki nożnej lub imprezy masowej podwyższonego ryzyka;
-- **7)** informację o zainstalowanych urządzeniach rejestrujących obraz i dźwięk, o których mowa w art. 11;
+- **7)** informację o zainstalowanych urządzeniach rejestrujących obraz i dźwięk, o których mowa w art. 11<, z wyjątkiem wniosku, o którym mowa w art. 25 ust. 1 pkt 1, w przypadku imprezy masowej artystyczno-rozrywkowej>;
 - **8)** informację o powiadomieniu podmiotów, o których mowa w art. 25 ust. 1 pkt 3 – w przypadku przeprowadzania imprezy masowej w strefie nadgranicznej lub na terenach będących w zarządzie jednostek organizacyjnych podległych, podporządkowanych lub nadzorowanych przez Ministra Obrony Narodowej;
 - **9)** harmonogram udostępnienia obiektu lub terenu uczestnikom imprezy masowej oraz harmonogram opuszczenia przez nich tego obiektu lub terenu, jeżeli regulamin imprezy masowej przewiduje zmienną liczbę osób w czasie jej trwania.
 
@@ -559,6 +571,8 @@ source: pdf
 
 6. Odwołanie organizatora od decyzji, o której mowa w ust. 5, nie wstrzymuje jej wykonania.
 
+**Art. 29a.** Jeżeli w przypadku imprezy masowej artystyczno-rozrywkowej organ nie wyda decyzji lub postanowienia kończącego postępowanie w sprawie w terminie, o którym mowa w art. 29 ust. 1, uznaje się, że w dniu następującym po dniu, w którym upłynął termin wydania zezwolenia na przeprowadzenie imprezy masowej albo odmowy jego wydania, zostało wydane zezwolenie na przeprowadzenie imprezy masowej na warunkach określonych we wniosku, o którym mowa w art. 25a, i załączonych do niego dokumentach. Przepisy działu II rozdziału 8a ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego stosuje się, z tym że organ niezwłocznie wydaje z urzędu zaświadczenie o milczącym załatwieniu sprawy.
+
 **Art. 30.**
 
 1. Jeżeli imprezy masowe są przeprowadzane przez tego samego organizatora w tych samych obiektach (terenach) umożliwiających przeprowadzenie imprezy masowej, co najmniej 2 razy w roku lub są to imprezy masowe, dla których opracowano terminarz imprez masowych organizowanych cyklicznie, organ wydaje zezwolenie na przeprowadzenie wskazanej przez organizatora liczby imprez masowych lub ich przeprowadzenie w okresie jednego roku.
@@ -573,26 +587,26 @@ source: pdf
 
 **Art. 31.**
 
-1. Organ kontroluje zgodność przebiegu imprezy masowej podwyższonego ryzyka z warunkami określonymi w zezwoleniu.
+1. Organ kontroluje zgodność przebiegu imprezy masowej podwyższonego ryzyka z warunkami określonymi w zezwoleniu. <1a. W przypadku gdy impreza masowa artystyczno-rozrywkowa jest przeprowadzana na podstawie art. 29a, zgodność przebiegu tej imprezy kontroluje się z warunkami określonymi we wniosku, o którym mowa w art. 25a, i załączonych do niego dokumentach.>
 
 2. Organ może kontrolować zgodność przebiegu imprezy masowej niebędącej imprezą masową podwyższonego ryzyka z warunkami określonymi w zezwoleniu.
 
-2a. Wykonując czynności, o których mowa w ust. 1 i 2, organ może korzystać z sił i środków właściwego miejscowo: komendanta powiatowego (rejonowego, miejskiego) Policji, komendanta powiatowego (miejskiego) Państwowej Straży Pożarnej, dysponenta zespołów ratownictwa medycznego i państwowego inspektora sanitarnego.
+2a. Wykonując czynności, o których mowa w [ust. 1 i 2]<ust. 1–2>, organ może korzystać z sił i środków właściwego miejscowo: komendanta powiatowego (rejonowego, miejskiego) Policji, komendanta powiatowego (miejskiego) Państwowej Straży Pożarnej, dysponenta zespołów ratownictwa medycznego i państwowego inspektora sanitarnego.
 
-3. Organ w związku z przeprowadzaną kontrolą, o której mowa w ust. 1 i 2, ma prawo do:
+3. Organ w związku z przeprowadzaną kontrolą, o której mowa w [ust. 1 i 2] <ust. 1–2>, ma prawo do:
 
 - **1)** żądania od organizatora informacji, dokumentów i danych, niezbędnych do sprawowania kontroli;
 - **2)** swobodnego wstępu do miejsca przeprowadzania imprezy masowej i innych pomieszczeń związanych bezpośrednio z przeprowadzaniem imprezy masowej;
 - **3)** przeprowadzania lustracji miejsc, o których mowa w pkt 2;
 - **4)** żądania od osób działających w imieniu i na rzecz organizatora udzielenia informacji w formie ustnej i pisemnej w zakresie przeprowadzanej kontroli.
 
-4. W przypadku stwierdzenia niespełnienia przez organizatora warunków określonych w zezwoleniu organ może wydać decyzję o przerwaniu imprezy masowej, nadając jej rygor natychmiastowej wykonalności, o czym niezwłocznie powiadamia właściwego wojewodę. Decyzję doręcza się organizatorowi w terminie 7 dni od dnia przerwania imprezy.
+4. W przypadku stwierdzenia niespełnienia przez organizatora warunków określonych w zezwoleniu <albo w przypadku określonym w art. 29a we wniosku, o którym mowa w art. 25a, i załączonych do niego dokumentach> organ może wydać decyzję o przerwaniu imprezy masowej, nadając jej rygor natychmiastowej wykonalności, o czym niezwłocznie powiadamia właściwego wojewodę. Decyzję doręcza się organizatorowi w terminie 7 dni od dnia przerwania imprezy.
 
 4a. Wydając decyzję, o której mowa w ust. 4, organ bierze również pod uwagę zagrożenie bezpieczeństwa, które może spowodować przerwanie imprezy masowej.
 
 5. W przypadku stwierdzenia naruszenia warunków bezpieczeństwa imprezy masowej przez jej organizatora, podmioty, o których mowa w art. 25 ust. 1 pkt 2, mogą wnioskować do organu o jej przerwanie.
 
-**Art. 32.** Organ wydaje decyzję o zakazie przeprowadzenia imprezy masowej, jeżeli po wydaniu zezwolenia stwierdzi, że zostały naruszone warunki bezpieczeństwa dające podstawę do jego wydania.
+**Art. 32.** Organ wydaje decyzję o zakazie przeprowadzenia imprezy masowej, jeżeli po wydaniu zezwolenia <albo w przypadku określonym w art. 29a po upływie terminu do wydania zezwolenia albo odmowy jego wydania,> stwierdzi, że zostały naruszone warunki bezpieczeństwa dające podstawę do jego wydania.
 
 **Art. 33.**
 
@@ -861,13 +875,7 @@ source: pdf
 
 **Art. 57a.** Kto w miejscu i w czasie trwania masowej imprezy sportowej używa elementu odzieży lub przedmiotu w celu uniemożliwienia lub istotnego utrudnienia rozpoznania osoby, podlega karze ograniczenia wolności albo grzywny nie niższej niż 2000 zł.
 
-**Art. 58.**
-
-1. Kto organizuje imprezę masową bez wymaganego zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu albo przeprowadza ją wbrew wydanemu zakazowi, podlega grzywnie nie mniejszej niż 240 stawek dziennych, karze ograniczenia wolności albo pozbawienia wolności od 6 miesięcy do lat 8.
-
-2. Kto, organizując imprezę masową, nie zachowuje wymogów i warunków bezpieczeństwa określonych w art. 5 ust. 2 lub w art. 6 ust. 1, podlega grzywnie nie mniejszej niż 180 stawek dziennych.
-
-3. Tej samej karze podlega, kto będąc członkiem służby porządkowej lub służby informacyjnej, przekraczając swoje uprawnienia lub niedopełniając obowiązków powoduje zagrożenie bezpieczeństwa imprezy masowej.
+**Art. 58.** [1. Kto organizuje imprezę masową bez wymaganego zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu albo przeprowadza ją wbrew wydanemu zakazowi, podlega grzywnie nie mniejszej niż 240 stawek dziennych, karze ograniczenia wolności albo pozbawienia wolności od 6 miesięcy do lat 8.] <1. Kto organizuje imprezę masową bez wymaganego zezwolenia lub niezgodnie z warunkami określonymi w zezwoleniu albo – w przypadku określonym w art. 29a – we wniosku, o którym mowa w art. 25a, i załączonych do niego dokumentach albo przeprowadza ją wbrew wydanemu zakazowi, podlega grzywnie niemniejszej niż 240 stawek dziennych, karze ograniczenia wolności albo pozbawienia wolności od 6 miesięcy do lat 8.> 2. Kto, organizując imprezę masową, nie zachowuje wymogów i warunków bezpieczeństwa określonych w art. 5 ust. 2 lub w art. 6 ust. 1, podlega grzywnie nie mniejszej niż 180 stawek dziennych. 3. Tej samej karze podlega, kto będąc członkiem służby porządkowej lub służby informacyjnej, przekraczając swoje uprawnienia lub niedopełniając obowiązków powoduje zagrożenie bezpieczeństwa imprezy masowej.
 
 **Art. 59.**
 

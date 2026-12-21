@@ -225,8 +225,7 @@ source: pdf
 
 3. Prezesowi izby, jego zastępcy i pozostałym członkom kolegium oraz pracownikom regionalnej izby obrachunkowej nie można powierzyć wykonywania pracy na rzecz jednostek, o których mowa w art. 1 ust. 2, na podstawie umowy cywilnoprawnej.”;
 
-- **22)** w art. 25 dotychczasową treść oznacza się jako ust. 1 i dodaje się ust. 2 w brzmieniu: „2. Pozaetatowym członkom kolegium izby, którzy ulegli wypadkowi w czasie lub w związku z wykonywaniem obowiązków wynikających z niniejszej ustawy, przysługują świadczenia określone w ustawie z dnia 30 października 2002 r. o zaopatrzeniu z tytułu wypadków lub chorób zawodowych powstałych w szczególnych okolicznościach (Dz.U. Nr 199, poz. 1674 oraz z 2003 r. Nr 83, poz. 760, Nr 96, poz. 874 i Nr 122, poz.
-- **1143)** .”;
+- **22)** w art. 25 dotychczasową treść oznacza się jako ust. 1 i dodaje się ust. 2 w brzmieniu: „2. Pozaetatowym członkom kolegium izby, którzy ulegli wypadkowi w czasie lub w związku z wykonywaniem obowiązków wynikających z niniejszej ustawy, przysługują świadczenia określone w ustawie z dnia 30 października 2002 r. o zaopatrzeniu z tytułu wypadków lub chorób zawodowych powstałych w szczególnych okolicznościach (Dz.U. Nr 199, poz. 1674 oraz z 2003 r. Nr 83, poz. 760, Nr 96, poz. 874 i Nr 122, poz. 1143).”;
 - **23)** art. 26 otrzymuje brzmienie: „Art. 26. 1. Obsługę administracyjną izby zapewnia biuro izby.
 
 2. Do pracowników regionalnych izb obrachunkowych w sprawach nienormowanych ustawą stosuje się przepisy ustawy z dnia 16 września 1982 r. o pracownikach urzędów państwowych (Dz.U. z 2001 r. Nr 86, poz. 953, Nr 98, poz. 1071, Nr 123, poz. 1353 i Nr 128, poz. 1403 oraz z 2002 r. Nr 1, poz. 18, Nr 153, poz. 1271 i Nr 240, poz. 2052).”;

@@ -22,24 +22,19 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-05-14 |
 | Data wydania | 2026-05-21 |
-| Ostatnia zmiana | 2026-05-22 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000666) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/666/text.pdf) |
 
 w sprawie ogłoszenia jednolitego tekstu rozporządzenia Prezesa Rady Ministrów w sprawie nadania statutu Urzędowi Patentowemu Rzeczypospolitej Polskiej
 1. Na podstawie art. 16 ust. 3 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst rozporządzenia Prezesa Rady Ministrów z dnia 3 lutego 2021 r. w sprawie nadania statutu Urzędowi Patentowemu Rzeczypospolitej Polskiej (Dz. U. poz. 248), z uwzględnieniem zmian wprowadzonych rozporządzeniem Prezesa Rady Ministrów z dnia 10 grudnia 2025 r. zmieniającym rozporządzenie w sprawie nadania statutu Urzędowi Patentowemu Rzeczypospolitej Polskiej (Dz. U. poz. 1765).
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 rozporządzenia Prezesa Rady Ministrów z dnia 10 grudnia 2025 r. zmieniającego rozporządzenie w sprawie nadania statutu Urzędowi Patentowemu Rzeczypospolitej Polskiej (Dz. U. poz. 1765), który stanowi: „ § 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”. Prezes Rady Ministrów: D. Tusk
-ROZPORZĄDZENIE PREZESA RADY MINISTRÓW z dnia 3 lutego 2021 r.
+2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity rozporządzenia nie obejmuje § 2 rozporządzenia Prezesa Rady Ministrów z dnia 10 grudnia 2025 r. zmieniającego rozporządzenie w sprawie nadania statutu Urzędowi Patentowemu Rzeczypospolitej Polskiej (Dz. U. poz. 1765), który stanowi: „§ 2. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.”.
+Prezes Rady Ministrów: D. Tusk ROZPORZĄDZENIE PREZESA RADY MINISTRÓW z dnia 3 lutego 2021 r.
 w sprawie nadania statutu Urzędowi Patentowemu Rzeczypospolitej Polskiej Na podstawie art. 260 ust. 2 ustawy z dnia 30 czerwca 2000 r. – Prawo własności przemysłowej (Dz. U. z 2023 r.
 poz. 1170) zarządza się, co następuje:
-
-**§ 1.** Urzędowi Patentowemu Rzeczypospolitej Polskiej nadaje się statut stanowiący załącznik do rozporządzenia.
-
-**§ 2.** Traci moc rozporządzenie Prezesa Rady Ministrów z dnia 7 czerwca 2004 r. w sprawie nadania statutu Urzędowi Patentowemu Rzeczypospolitej Polskiej (Dz. U. poz. 1484, z 2010 r. poz. 237 oraz z 2016 r. poz. 1450).
-
-**§ 3.** Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia . STATUT URZĘDU PATENTOWEGO RZECZYPOSPOLITEJ POLSKIEJ
-
-## Załącznik
-
+§ 1. Urzędowi Patentowemu Rzeczypospolitej Polskiej nadaje się statut stanowiący załącznik do rozporządzenia.
+§ 2. Traci moc rozporządzenie Prezesa Rady Ministrów z dnia 7 czerwca 2004 r. w sprawie nadania statutu Urzędowi Patentowemu Rzeczypospolitej Polskiej (Dz. U. poz. 1484, z 2010 r. poz. 237 oraz z 2016 r. poz. 1450).
+§ 3. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia .
+STATUT URZĘDU PATENTOWEGO RZECZYPOSPOLITEJ POLSKIEJ
 § 1. Urząd Patentowy Rzeczypospolitej Polskiej, zwany dalej „Urzędem Patentowym”, działa na podstawie ustawy z dnia 30 czerwca 2000 r. – Prawo własności przemysłowej, zwanej dalej „ustawą”, oraz niniejszego statutu.
 § 2. 1. W skład Urzędu Patentowego wchodzą następujące komórki organizacyjne:
 1) Departament Biotechnologii i Chemii;

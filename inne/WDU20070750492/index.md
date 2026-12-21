@@ -923,8 +923,7 @@ source: pdf
 
 3. O cofnięciu lub wygaśnięciu zezwolenia na prowadzenie hurtowni farmaceutycznej produktów leczniczych weterynaryjnych Główny Lekarz Weterynarii zawiadamia właściwe organy celne.”;
 
-- **77)** w art. 84 ust. 2 otrzymuje brzmienie: „2. Osobą wykwalifikowaną w hurtowni produktów leczniczych weterynaryjnych może być także lekarz weterynarii posiadający prawo wykonywania zawodu i dwuletni staż pracy w zawodzie lekarza weterynarii, pod warunkiem że jest to jego jedyne miejsce zatrudnienia w zawodzie lekarza weterynarii oraz nie jest właścicielem lub współwłaścicielem zakładu leczniczego dla zwierząt lub nie prowadzi ośrodka rehabilitacji zwierząt w rozumieniu przepisów ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz.U. Nr 92, poz. 880 oraz z 2005 r. Nr 113, poz. 954 i Nr 130, poz.
-- **1087)** .”;
+- **77)** w art. 84 ust. 2 otrzymuje brzmienie: „2. Osobą wykwalifikowaną w hurtowni produktów leczniczych weterynaryjnych może być także lekarz weterynarii posiadający prawo wykonywania zawodu i dwuletni staż pracy w zawodzie lekarza weterynarii, pod warunkiem że jest to jego jedyne miejsce zatrudnienia w zawodzie lekarza weterynarii oraz nie jest właścicielem lub współwłaścicielem zakładu leczniczego dla zwierząt lub nie prowadzi ośrodka rehabilitacji zwierząt w rozumieniu przepisów ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz.U. Nr 92, poz. 880 oraz z 2005 r. Nr 113, poz. 954 i Nr 130, poz. 1087).”;
 - **78)** w art. 85 pkt 1 otrzymuje brzmienie: „1) przekazywanie organom Inspekcji Farmaceutycznej, a w przypadku produktu leczniczego weterynaryjnego również właściwemu wojewódzkiemu lekarzowi weterynarii, informacji o podejrzeniu lub stwierdzeniu, że dany produkt leczniczy nie odpowiada ustalonym dla niego wymaganiom jakościowym;”;
 - **79)** po art. 94 dodaje się art. 94a w brzmieniu: „Art. 94a. 1. Zabroniona jest reklama działalności aptek lub punktów aptecznych skierowana do publicznej wiadomości, która w sposób bezpośredni odnosi się do produktów leczniczych lub wyrobów medycznych umieszczonych na wykazach leków refundowanych, lub produktów leczniczych lub wyrobów medycznych o nazwie identycznej z nazwą produktów leczniczych lub wyrobów medycznych umieszczonych na tych wykazach.
 
@@ -1066,9 +1065,7 @@ source: pdf
 - **b)** po ust. 4 dodaje się ust. 4a w brzmieniu: „4a. Ważność pozwolenia, o którym mowa w ust. 1, przedłuża się na okres 5 lat.”;
 - **2)** w art. 16:
     - **a)** po ust. 2 dodaje się ust. 2a w brzmieniu: „2a. Przedsiębiorcy, o których mowa w ust. 2, którzy nie dostosowali swojej działalności do wymagań określonych w art. 97 Prawa farmaceutycznego, mogą prowadzić apteki do czasu wygaśnięcia zezwolenia lub cofnięcia go z innych przyczyn niż określone w art. 97 Prawa farmaceutycznego.”,
-    - **b)** po ust. 5 dodaje się ust. 5a w brzmieniu: „5a. Apteki szpitalne, o których mowa w ust. 5, które nie dostosowały swojej działalności do wymagań określonych w art. 98 ust. 1 i 4 Prawa farmaceutycznego w terminie określonym w ust. 5, są obowiązane dostosować swoją działalność, w zakresie i terminach określonych w przepisach wydanych na podstawie art. 9 ust. 2 ustawy z dnia 30 sierpnia 1991 r. o zakładach opieki zdrowotnej (Dz. U. z 2007 r. Nr 14, poz.
-
-- **89)** .”.
+    - **b)** po ust. 5 dodaje się ust. 5a w brzmieniu: „5a. Apteki szpitalne, o których mowa w ust. 5, które nie dostosowały swojej działalności do wymagań określonych w art. 98 ust. 1 i 4 Prawa farmaceutycznego w terminie określonym w ust. 5, są obowiązane dostosować swoją działalność, w zakresie i terminach określonych w przepisach wydanych na podstawie art. 9 ust. 2 ustawy z dnia 30 sierpnia 1991 r. o zakładach opieki zdrowotnej (Dz. U. z 2007 r. Nr 14, poz. 89).”.
 
 **Art. 4.** W ustawie z dnia 28 października 2002 r. o odpowiedzialności podmiotów zbiorowych za czyny zabronione pod groźbą kary (Dz. U. Nr 197, poz. 1661, z późn. zm. ) w art. 16 w ust. 1 w pkt 13 kropkę zastępuje się średnikiem i dodaje się pkt 14 w brzmieniu: „14) określone w art. 124, 124a, 126, 130 i 132d ustawy z dnia 6 września 2001 r. – Prawo farmaceutyczne (Dz. U. z 2004 r. Nr 53, poz. 533, z późn. zm. ).”.
 

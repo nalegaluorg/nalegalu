@@ -2,14 +2,14 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 13 marca 2003 r. o szczególnych zasadach rozwiązywania z pracownikami stosunków pracy z przyczyn niedotyczących pracowników.*
 
-Łącznie: **717** orzeczeń
-(pominięto 1196 orzeczeń sądów rejonowych)
+Łącznie: **726** orzeczeń
+(pominięto 1216 orzeczeń sądów rejonowych)
 
 ## art. 0 (1)
 
 - 2014-12-22 | SO | [VII Pa 364/14](https://www.saos.org.pl/judgments/74081) | Uzasadnienie
 
-## art. 1 (176)
+## art. 1 (177)
 
 - 2006-02-15 | SN | [II PZP 13/05](https://www.saos.org.pl/judgments/84098) | Uchwała ★
 - 2015-03-04 | SN | [I PK 184/14](https://www.saos.org.pl/judgments/168485) | Wyrok ★
@@ -123,6 +123,7 @@ Orzeczenia powołujące: *Ustawa z dnia 13 marca 2003 r. o szczególnych zasadac
 - 2013-05-09 | SO | [V Pa 66/13](https://www.saos.org.pl/judgments/11899) | Wyrok
 - 2013-02-28 | SO | [V Pa 22/13](https://www.saos.org.pl/judgments/8414) | Wyrok
 - 2013-01-11 | SO | [IV Pa 57/12](https://www.saos.org.pl/judgments/5255) | Wyrok
+- 2026-05-14 | SO | [VIII U 3460/25](https://www.saos.org.pl/judgments/550504) | Uzasadnienie
 - 2025-06-03 | SO | [VIII Pa 39/25](https://www.saos.org.pl/judgments/530340) | Uzasadnienie
 - 2024-08-21 | SO | [VIII Pa 119/24](https://www.saos.org.pl/judgments/517453) | Uzasadnienie
 - 2024-07-30 | SO | [VIII Pa 59/24](https://www.saos.org.pl/judgments/522447) | Uzasadnienie
@@ -203,7 +204,7 @@ Orzeczenia powołujące: *Ustawa z dnia 13 marca 2003 r. o szczególnych zasadac
 
 - 2014-10-30 | SO | [III AUa 136/14](https://www.saos.org.pl/judgments/128339) | Wyrok
 
-## art. 2 (17)
+## art. 2 (18)
 
 - 2015-11-05 | SN | [III PK 26/15](https://www.saos.org.pl/judgments/243740) | Wyrok ★
 - 2012-02-14 | SN | [II PK 137/11](https://www.saos.org.pl/judgments/97198) | Wyrok ★
@@ -218,6 +219,7 @@ Orzeczenia powołujące: *Ustawa z dnia 13 marca 2003 r. o szczególnych zasadac
 - 2014-04-02 | SO | [III AUa 202/14](https://www.saos.org.pl/judgments/46469) | Wyrok
 - 2014-06-26 | SO | [V Pa 71/14](https://www.saos.org.pl/judgments/61598) | Wyrok
 - 2014-05-15 | SO | [VII Pa 242/13](https://www.saos.org.pl/judgments/511830) | Wyrok
+- 2026-08-27 | SO | [VIII Pa 38/26](https://www.saos.org.pl/judgments/551155) | Uzasadnienie
 - 2018-06-29 | SO | [VIII U 446/17](https://www.saos.org.pl/judgments/345989) | Zarządzenie
 - 2018-01-18 | SO | [VIII Pa 2/16](https://www.saos.org.pl/judgments/328850) | Uzasadnienie
 - 2018-01-12 | SO | [VIII Pa 3/16](https://www.saos.org.pl/judgments/324281) | Zarządzenie
@@ -262,7 +264,7 @@ Orzeczenia powołujące: *Ustawa z dnia 13 marca 2003 r. o szczególnych zasadac
 - 2018-01-18 | SO | [VIII Pa 2/16](https://www.saos.org.pl/judgments/328850) | Uzasadnienie
 - 2018-01-12 | SO | [VIII Pa 3/16](https://www.saos.org.pl/judgments/324281) | Zarządzenie
 
-## art. 5 (74)
+## art. 5 (76)
 
 - 2008-12-02 | TK | [P 48/07](https://www.saos.org.pl/judgments/108596) | Wyrok ★
 - 2008-01-04 | SN | [I PZP 9/07](https://www.saos.org.pl/judgments/86960) | Uchwała ★
@@ -301,6 +303,7 @@ Orzeczenia powołujące: *Ustawa z dnia 13 marca 2003 r. o szczególnych zasadac
 - 2015-03-17 | SO | [III AUa 831/14](https://www.saos.org.pl/judgments/151760) | Wyrok
 - 2012-12-13 | SO | [III APa 15/12](https://www.saos.org.pl/judgments/6022) | Wyrok
 - 2012-12-06 | SO | [III APa 28/12](https://www.saos.org.pl/judgments/7649) | Wyrok
+- 2022-07-06 | SO | [VII Pa 145/21](https://www.saos.org.pl/judgments/549802) | Wyrok
 - 2021-06-22 | SO | [IV P 112/20](https://www.saos.org.pl/judgments/441765) | Wyrok
 - 2020-06-03 | SO | [VI P 224/17](https://www.saos.org.pl/judgments/420093) | Wyrok
 - 2019-05-23 | SO | [V Pa 40/19](https://www.saos.org.pl/judgments/388482) | Wyrok
@@ -320,6 +323,7 @@ Orzeczenia powołujące: *Ustawa z dnia 13 marca 2003 r. o szczególnych zasadac
 - 2013-07-15 | SO | [VI P 214/11](https://www.saos.org.pl/judgments/57112) | Wyrok
 - 2013-05-24 | SO | [VI P 423/12](https://www.saos.org.pl/judgments/57113) | Wyrok
 - 2013-01-17 | SO | [V Pa 210/12](https://www.saos.org.pl/judgments/3954) | Wyrok
+- 2026-05-14 | SO | [VIII U 3460/25](https://www.saos.org.pl/judgments/550504) | Uzasadnienie
 - 2025-06-03 | SO | [VIII Pa 39/25](https://www.saos.org.pl/judgments/530340) | Uzasadnienie
 - 2023-11-20 | SO | [VIII Pa 54/23](https://www.saos.org.pl/judgments/512994) | Uzasadnienie
 - 2021-01-26 | SO | [VIII Pa 88/20](https://www.saos.org.pl/judgments/431841) | Uzasadnienie
@@ -358,7 +362,7 @@ Orzeczenia powołujące: *Ustawa z dnia 13 marca 2003 r. o szczególnych zasadac
 - 2013-10-16 | SO | [III AUa 115/13](https://www.saos.org.pl/judgments/35027) | Wyrok
 - 2024-05-06 | SO | [VIII U 2287/23](https://www.saos.org.pl/judgments/513706) | Uzasadnienie
 
-## art. 8 (206)
+## art. 8 (209)
 
 - 2011-07-05 | TK | [P 14/10](https://www.saos.org.pl/judgments/110304) | Wyrok ★
 - 2015-07-21 | SN | [III PK 148/14](https://www.saos.org.pl/judgments/243057) | Wyrok ★
@@ -420,7 +424,9 @@ Orzeczenia powołujące: *Ustawa z dnia 13 marca 2003 r. o szczególnych zasadac
 - 2015-10-14 | SO | [III APa 21/15](https://www.saos.org.pl/judgments/490350) | Wyrok
 - 2013-09-24 | SO | [III AUa 336/13](https://www.saos.org.pl/judgments/22906) | Wyrok
 - 2012-10-24 | SO | [III AUa 559/12](https://www.saos.org.pl/judgments/2707) | Wyrok
+- 2026-06-24 | SO | [VII Pa 259/25](https://www.saos.org.pl/judgments/548489) | Wyrok
 - 2026-04-30 | SO | [VII Pa 224/25](https://www.saos.org.pl/judgments/547245) | Wyrok
+- 2025-11-04 | SO | [VII Pa 155/25](https://www.saos.org.pl/judgments/555364) | Wyrok
 - 2025-10-03 | SO | [VI P 241/20](https://www.saos.org.pl/judgments/544927) | Wyrok
 - 2025-06-30 | SO | [VI P 824/24](https://www.saos.org.pl/judgments/535402) | Wyrok
 - 2025-06-18 | SO | [VII Pa 74/24](https://www.saos.org.pl/judgments/530865) | Wyrok
@@ -498,6 +504,7 @@ Orzeczenia powołujące: *Ustawa z dnia 13 marca 2003 r. o szczególnych zasadac
 - 2013-02-27 | SO | [IV P 298/12](https://www.saos.org.pl/judgments/7362) | Wyrok
 - 2013-02-14 | SO | [IV Pa 63/12](https://www.saos.org.pl/judgments/6762) | Wyrok
 - 2012-12-05 | SO | [IV P 279/11](https://www.saos.org.pl/judgments/3387) | Wyrok
+- 2026-05-14 | SO | [VIII U 3460/25](https://www.saos.org.pl/judgments/550504) | Uzasadnienie
 - 2025-06-03 | SO | [VIII Pa 39/25](https://www.saos.org.pl/judgments/530340) | Uzasadnienie
 - 2025-05-21 | SO | [VIII Pa 75/25](https://www.saos.org.pl/judgments/530346) | Uzasadnienie
 - 2025-03-20 | SO | [VIII P 29/21](https://www.saos.org.pl/judgments/532810) | Uzasadnienie
@@ -579,7 +586,7 @@ Orzeczenia powołujące: *Ustawa z dnia 13 marca 2003 r. o szczególnych zasadac
 - 2020-01-07 | SO | [VIII Pa 140/19](https://www.saos.org.pl/judgments/402591) | Uzasadnienie
 - 2018-01-09 | SO | [VIII Pa 9/16](https://www.saos.org.pl/judgments/324285) | Uzasadnienie
 
-## art. 10 (350)
+## art. 10 (356)
 
 - 2015-07-02 | SN | [III PZP 4/15](https://www.saos.org.pl/judgments/242928) | Uchwała ★
 - 2008-01-04 | SN | [I PZP 9/07](https://www.saos.org.pl/judgments/86960) | Uchwała ★
@@ -713,10 +720,13 @@ Orzeczenia powołujące: *Ustawa z dnia 13 marca 2003 r. o szczególnych zasadac
 - 2012-10-01 | SO | [III AUa 407/12](https://www.saos.org.pl/judgments/824) | Wyrok
 - 2012-08-14 | SO | [III AUa 620/12](https://www.saos.org.pl/judgments/572) | Wyrok
 - 2024-12-02 | SO | [III APa 16/22](https://www.saos.org.pl/judgments/523017) | Uzasadnienie
+- 2026-06-24 | SO | [VII Pa 259/25](https://www.saos.org.pl/judgments/548489) | Wyrok
 - 2026-04-30 | SO | [VII Pa 224/25](https://www.saos.org.pl/judgments/547245) | Wyrok
+- 2025-11-04 | SO | [VII Pa 155/25](https://www.saos.org.pl/judgments/555364) | Wyrok
 - 2025-10-03 | SO | [VI P 241/20](https://www.saos.org.pl/judgments/544927) | Wyrok
 - 2025-06-30 | SO | [VI P 824/24](https://www.saos.org.pl/judgments/535402) | Wyrok
 - 2025-06-18 | SO | [VII Pa 74/24](https://www.saos.org.pl/judgments/530865) | Wyrok
+- 2024-09-03 | SO | [VI P 85/21](https://www.saos.org.pl/judgments/554643) | Wyrok
 - 2024-04-05 | SO | [VII Pa 66/23](https://www.saos.org.pl/judgments/511861) | Wyrok
 - 2023-10-19 | SO | [VI P 331/20](https://www.saos.org.pl/judgments/511390) | Wyrok
 - 2023-08-17 | SO | [VI P 450/19](https://www.saos.org.pl/judgments/538111) | Wyrok
@@ -725,6 +735,7 @@ Orzeczenia powołujące: *Ustawa z dnia 13 marca 2003 r. o szczególnych zasadac
 - 2022-08-12 | SO | [VII Pa 40/22](https://www.saos.org.pl/judgments/475919) | Wyrok
 - 2022-03-15 | SO | [VII Pa 44/21](https://www.saos.org.pl/judgments/474324) | Wyrok
 - 2022-01-27 | SO | [VI P 284/20](https://www.saos.org.pl/judgments/469944) | Wyrok
+- 2022-01-26 | SO | [VII Pa 115/21](https://www.saos.org.pl/judgments/549801) | Wyrok
 - 2021-08-13 | SO | [XIV C 757/17](https://www.saos.org.pl/judgments/449926) | Wyrok
 - 2021-06-22 | SO | [IV P 112/20](https://www.saos.org.pl/judgments/441765) | Wyrok
 - 2021-05-26 | SO | [VII Pa 3/21](https://www.saos.org.pl/judgments/448245) | Wyrok
@@ -809,6 +820,8 @@ Orzeczenia powołujące: *Ustawa z dnia 13 marca 2003 r. o szczególnych zasadac
 - 2013-02-28 | SO | [V Pa 22/13](https://www.saos.org.pl/judgments/8414) | Wyrok
 - 2013-02-14 | SO | [IV Pa 63/12](https://www.saos.org.pl/judgments/6762) | Wyrok
 - 2013-01-11 | SO | [IV Pa 57/12](https://www.saos.org.pl/judgments/5255) | Wyrok
+- 2026-09-28 | SO | [VIII Ua 37/26](https://www.saos.org.pl/judgments/553636) | Uzasadnienie
+- 2026-05-14 | SO | [VIII U 3460/25](https://www.saos.org.pl/judgments/550504) | Uzasadnienie
 - 2025-06-03 | SO | [VIII Pa 39/25](https://www.saos.org.pl/judgments/530340) | Uzasadnienie
 - 2025-05-21 | SO | [VIII Pa 75/25](https://www.saos.org.pl/judgments/530346) | Uzasadnienie
 - 2025-04-24 | SO | [VIII Pa 519/24](https://www.saos.org.pl/judgments/530342) | Uzasadnienie
@@ -937,10 +950,11 @@ Orzeczenia powołujące: *Ustawa z dnia 13 marca 2003 r. o szczególnych zasadac
 - 2007-04-06 | SN | [II PK 265/06](https://www.saos.org.pl/judgments/85606) | Wyrok ★
 - 2013-01-11 | SO | [IV Pa 57/12](https://www.saos.org.pl/judgments/5255) | Wyrok
 
-## art. 11 (2)
+## art. 11 (3)
 
 - 2011-04-26 | SN | [II PK 273/10](https://www.saos.org.pl/judgments/94842) | Wyrok ★
 - 2019-05-16 | SO | [III AUa 246/18](https://www.saos.org.pl/judgments/385340) | Wyrok
+- 2025-11-04 | SO | [VII Pa 155/25](https://www.saos.org.pl/judgments/555364) | Wyrok
 
 ## art. 12 (3)
 
@@ -1039,6 +1053,10 @@ Orzeczenia powołujące: *Ustawa z dnia 13 marca 2003 r. o szczególnych zasadac
 ## art. 103 (1)
 
 - 2011-01-12 | SN | [II PK 89/10](https://www.saos.org.pl/judgments/93884) | Wyrok ★
+
+## art. 170 (1)
+
+- 2026-05-07 | SO | [VIII Pa 17/26](https://www.saos.org.pl/judgments/548540) | Uzasadnienie
 
 ## art. 231 (1)
 

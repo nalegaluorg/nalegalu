@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 20 listopada 1998 r. o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne.*
 
-Łącznie: **63** orzeczeń
-(pominięto 48 orzeczeń sądów rejonowych)
+Łącznie: **74** orzeczeń
+(pominięto 49 orzeczeń sądów rejonowych)
 
 ## art. 1 (3)
 
@@ -17,20 +17,22 @@ Orzeczenia powołujące: *Ustawa z dnia 20 listopada 1998 r. o zryczałtowanym p
 - 2017-01-11 | SO | [III AUa 1424/16](https://www.saos.org.pl/judgments/277644) | Wyrok
 - 2014-06-27 | SO | [III AUa 100/14](https://www.saos.org.pl/judgments/54980) | Wyrok
 
-## art. 4 (7)
+## art. 4 (8)
 
 - 2011-06-16 | SN | [I UK 18/11](https://www.saos.org.pl/judgments/95197) | Wyrok ★
 - 2011-06-16 | SN | [I UK 18/11](https://www.saos.org.pl/judgments/95196) | Wyrok ★
+- 2025-02-04 | SO | [III AUa 984/24](https://www.saos.org.pl/judgments/554606) | Wyrok
 - 2014-03-06 | SO | [III AUa 1275/13](https://www.saos.org.pl/judgments/42896) | Wyrok
 - 2014-02-13 | SO | [III AUa 897/13](https://www.saos.org.pl/judgments/39475) | Wyrok
 - 2014-01-09 | SO | [III AUa 947/13](https://www.saos.org.pl/judgments/32839) | Wyrok
 - 2013-01-30 | SO | [III AUa 1052/12](https://www.saos.org.pl/judgments/5148) | Wyrok
 - 2012-10-31 | SO | [III AUa 291/12](https://www.saos.org.pl/judgments/7928) | Wyrok
 
-## art. 6 (4)
+## art. 6 (5)
 
 - 2005-11-15 | TK | [P 3/05](https://www.saos.org.pl/judgments/107209) | Wyrok ★
 - 2011-12-14 | TK | [Ts 321/09](https://www.saos.org.pl/judgments/110834) | Postanowienie ★
+- 2026-02-26 | SO | [I AGa 273/23](https://www.saos.org.pl/judgments/552499) | Wyrok
 - 2022-02-07 | SO | [V AGa 62/19](https://www.saos.org.pl/judgments/532783) | Wyrok
 - 2019-05-06 | SO | [X GC 543/18](https://www.saos.org.pl/judgments/488512) | Zarządzenie
 
@@ -42,10 +44,11 @@ Orzeczenia powołujące: *Ustawa z dnia 20 listopada 1998 r. o zryczałtowanym p
 
 - 2004-04-27 | SN | [II UZP 2/04](https://www.saos.org.pl/judgments/82631) | Uchwała ★
 
-## art. 9 (3)
+## art. 9 (4)
 
 - 2013-01-24 | TK | [Ts 177/11](https://www.saos.org.pl/judgments/111908) | Postanowienie ★
 - 2012-02-17 | TK | [Ts 177/11](https://www.saos.org.pl/judgments/111282) | Postanowienie ★
+- 2026-02-26 | SO | [I AGa 273/23](https://www.saos.org.pl/judgments/552499) | Wyrok
 - 2023-02-15 | SO | [I AGa 182/22](https://www.saos.org.pl/judgments/483674) | Wyrok
 
 ## art. 11 (1)
@@ -73,12 +76,14 @@ Orzeczenia powołujące: *Ustawa z dnia 20 listopada 1998 r. o zryczałtowanym p
 
 - 2015-08-12 | SO | [I ACa 390/15](https://www.saos.org.pl/judgments/176892) | Wyrok
 
-## art. 21 (7)
+## art. 21 (9)
 
 - 2015-08-12 | SO | [I ACa 390/15](https://www.saos.org.pl/judgments/176892) | Wyrok
+- 2026-01-21 | SO | [II W 461/25](https://www.saos.org.pl/judgments/549400) | Wyrok
 - 2018-03-22 | SO | [VI W 1293/17](https://www.saos.org.pl/judgments/336856) | Wyrok
 - 2017-05-26 | SO | [II W 570/16](https://www.saos.org.pl/judgments/293901) | Wyrok
 - 2016-11-29 | SO | [VI Ka 640/16](https://www.saos.org.pl/judgments/262949) | Wyrok
+- 2026-01-21 | SO | [II W 461/25](https://www.saos.org.pl/judgments/549399) | Uzasadnienie
 - 2017-06-13 | SO | [II W 570/16](https://www.saos.org.pl/judgments/293902) | Uzasadnienie
 - 2016-12-20 | SO | [XIII Ga 402/16](https://www.saos.org.pl/judgments/261644) | Uzasadnienie
 - 2016-05-11 | SO | [V Ka 309/16](https://www.saos.org.pl/judgments/224634) | Uzasadnienie
@@ -122,25 +127,34 @@ Orzeczenia powołujące: *Ustawa z dnia 20 listopada 1998 r. o zryczałtowanym p
 
 - 2013-11-25 | SO | [I ACa 432/13](https://www.saos.org.pl/judgments/33805) | Wyrok
 
-## art. 81 (7)
+## art. 81 (10)
 
+- 2026-02-04 | SO | [III AUa 968/25](https://www.saos.org.pl/judgments/548263) | Wyrok
+- 2025-08-27 | SO | [III AUa 480/25](https://www.saos.org.pl/judgments/551503) | Wyrok
 - 2025-08-06 | SO | [III AUa 99/25](https://www.saos.org.pl/judgments/537948) | Wyrok
 - 2025-06-12 | SO | [III AUa 631/24](https://www.saos.org.pl/judgments/537929) | Wyrok
 - 2025-04-30 | SO | [III AUa 709/24](https://www.saos.org.pl/judgments/537936) | Wyrok
 - 2025-04-30 | SO | [III AUa 692/24](https://www.saos.org.pl/judgments/537932) | Wyrok
+- 2025-02-04 | SO | [III AUa 984/24](https://www.saos.org.pl/judgments/554606) | Wyrok
 - 2024-05-15 | SO | [III AUa 17/24](https://www.saos.org.pl/judgments/504811) | Wyrok
 - 2025-10-23 | SO | [III AUa 535/24](https://www.saos.org.pl/judgments/539357) | Uzasadnienie
 - 2025-03-17 | SO | [VIII U 2731/24](https://www.saos.org.pl/judgments/533966) | Uzasadnienie
 
-## art. 82 (4)
+## art. 82 (9)
 
+- 2026-07-09 | SO | [III AUa 602/25](https://www.saos.org.pl/judgments/549528) | Wyrok
+- 2025-08-20 | SO | [III AUa 21/25](https://www.saos.org.pl/judgments/555227) | Wyrok
+- 2025-04-17 | SO | [III AUa 940/24](https://www.saos.org.pl/judgments/553686) | Wyrok
 - 2025-02-12 | SO | [III AUa 1013/24](https://www.saos.org.pl/judgments/544595) | Wyrok
+- 2025-02-04 | SO | [III AUa 984/24](https://www.saos.org.pl/judgments/554606) | Wyrok
 - 2025-01-08 | SO | [III AUa 554/24](https://www.saos.org.pl/judgments/532774) | Wyrok
+- 2025-07-24 | SO | [III AUa 103/24](https://www.saos.org.pl/judgments/553939) | Uzasadnienie
 - 2025-02-04 | SO | [III AUa 989/24](https://www.saos.org.pl/judgments/544612) | Uzasadnienie
 - 2025-02-04 | SO | [III AUa 1029/24](https://www.saos.org.pl/judgments/544597) | Uzasadnienie
 
-## (ogólnie) (18)
+## (ogólnie) (19)
 
+- 2025-08-27 | SO | [III AUa 26/25](https://www.saos.org.pl/judgments/551487) | Wyrok
 - 2025-02-26 | SO | [III AUa 618/24](https://www.saos.org.pl/judgments/526991) | Wyrok
 - 2024-09-11 | SO | [III AUa 131/24](https://www.saos.org.pl/judgments/532593) | Wyrok
 - 2016-04-18 | SO | [III AUa 1197/15](https://www.saos.org.pl/judgments/224503) | Wyrok

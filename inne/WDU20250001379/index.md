@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-09-26 |
 | Data wydania | 2025-10-14 |
-| Ostatnia zmiana | 2026-03-26 |
+| Ostatnia zmiana | 2026-10-08 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001379) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/1379/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne
@@ -401,9 +401,9 @@ source: pdf
 - **5)** grupowej pieniężnej umowie ubezpieczenia – rozumie się przez to pieniężną umowę ubezpieczenia, zapewniającą ochronę ubezpieczeniową osób fizycznych, które przystąpiły do umowy za pośrednictwem pracodawcy, izby gospodarczej, związku zawodowego, innego stowarzyszenia lub grupy, oraz przewidującą zapłatę składki od każdego członka grupy lub członka kategorii w ramach grupy, która jest określona bez względu na indywidualne cechy zdrowotne danego członka lub kategorii członków danej grupy, jednakże z uwzględnieniem wieku, płci i nałogu palenia;
 - **6)** grupowej umowie renty – rozumie się przez to umowę renty, na podstawie której uprawnionymi są osoby fizyczne, które przystąpiły do umowy za pośrednictwem pracodawcy, stowarzyszenia, związku zawodowego lub innej grupy;
 - **7)** instytucji depozytowej – rozumie się przez to podmiot, który:
-    - **a)** przyjmuje depozyty w ramach prowadzonej działalności bankowej lub podobnej, w tym: – bank krajowy, bank zagraniczny, oddział banku krajowego za granicą oraz oddział banku zagranicznego, w rozumieniu ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, 176 i
+    - **a)** przyjmuje depozyty w ramach prowadzonej działalności bankowej lub podobnej, w tym: [– bank krajowy, bank zagraniczny, oddział banku krajowego za granicą oraz oddział banku zagranicznego, w rozumieniu ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, 176 i
 
-- **331)** , – instytucję kredytową oraz oddział instytucji kredytowej, w rozumieniu ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe, – spółdzielczą kasę oszczędnościowo-kredytową oraz Krajową Spółdzielczą Kasę Oszczędnościowo-Kredytową, lub
+- **331)** ,] <– bank krajowy, bank zagraniczny, oddział banku krajowego za granicą oraz oddział z państwa trzeciego, w rozumieniu ustawy z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, z późn. zm. ),
     - **b)** przechowuje pieniądz elektroniczny lub cyfrową walutę fiat emitowaną przez bank centralny lub inną władzę monetarną na rzecz klientów;
 
 - **8)** instytucji finansowej – rozumie się przez to instytucję powierniczą, instytucję depozytową, podmiot inwestujący lub zakład ubezpieczeń;
@@ -1837,49 +1837,48 @@ source: pdf
 
 2. Informacje, o których mowa w ust. 1, są przekazywane za pomocą środków komunikacji elektronicznej w terminie 15 miesięcy od ostatniego dnia sprawozdawczego roku obrotowego grupy podmiotów, której dotyczy informacja.
 
-### Dział VA Automatyczna wymiana informacji o schematach podatkowych transgranicznych
+### Dział VA Automatyczna wymiana informacji o schematach podatkowych
 
 **Art. 88a.** Ilekroć w niniejszym dziale jest mowa o:
 
-- **1)** korzystającym – rozumie się przez to korzystającego w rozumieniu art. 86a § 1 pkt 3 ustawy – Ordynacja podatkowa;
-- **2)** NSP – rozumie się przez to NSP, o którym mowa w art. 86a § 1 pkt 5 ustawy – Ordynacja podatkowa;
-- **3)** NZSPT – rozumie się przez to NZSPT, o którym mowa w art. 86a § 1 pkt 5a ustawy – Ordynacja podatkowa;
-- **4)** ogólnej cesze rozpoznawczej – rozumie się przez to ogólną cechę rozpoznawczą, o której mowa w art. 86a § 1 pkt 6 lit. a–h ustawy – Ordynacja podatkowa;
-- **5)** podmiocie powiązanym – rozumie się przez to podmiot powiązany, o którym mowa w art. 86a § 1 pkt 7 ustawy – Ordynacja podatkowa, przy czym przy ustalaniu podmiotu powiązanego uwzględnia się przepis art. 86a § 7 tej ustawy;
-- **6)** promotorze – rozumie się przez to promotora w rozumieniu art. 86a § 1 pkt 8 ustawy – Ordynacja podatkowa;
-- **7)** schemacie podatkowym transgranicznym – rozumie się przez to schemat podatkowy transgraniczny w rozumieniu art. 86a § 1 pkt 12 ustawy – Ordynacja podatkowa;
-- **8)** szczególnej cesze rozpoznawczej – rozumie się przez to szczególną cechę rozpoznawczą w rozumieniu art. 86a § 1 pkt 13 ustawy – Ordynacja podatkowa;
-- **9)** wdrażaniu – rozumie się przez to wdrażanie w rozumieniu art. 86a § 1 pkt 17 ustawy – Ordynacja podatkowa;
-- **10)** wspomagającym – rozumie się przez to wspomagającego w rozumieniu art. 86a § 1 pkt 18 ustawy – Ordynacja podatkowa.
+- **1)** korzystającym – rozumie się przez to korzystającego w rozumieniu art. 86a § 2 pkt 4 ustawy – Ordynacja podatkowa;
+- **2)** NSP – rozumie się przez to NSP, o którym mowa w art. 86a § 2 pkt 6 ustawy – Ordynacja podatkowa;
+- **3)** NZSPT – rozumie się przez to NZSPT, o którym mowa w art. 86a § 2 pkt 7 ustawy – Ordynacja podatkowa;
+- **4)** ogólnej cesze rozpoznawczej – rozumie się przez to ogólną cechę rozpoznawczą w rozumieniu art. 86a § 2 pkt 8 ustawy – Ordynacja podatkowa;
+- **5)** podmiocie powiązanym – rozumie się przez to podmiot powiązany w rozumieniu art. 86a § 2 pkt 10 ustawy – Ordynacja podatkowa, przy czym przy ustalaniu podmiotu powiązanego uwzględnia się przepis art. 86a § 5 tej ustawy;
+- **6)** promotorze – rozumie się przez to promotora w rozumieniu art. 86a § 2 pkt 11 ustawy – Ordynacja podatkowa;
+- **7)** schemacie podatkowym – rozumie się przez to schemat podatkowy w rozumieniu art. 86a § 2 pkt 13 ustawy – Ordynacja podatkowa;
+- **8)** szczególnej cesze rozpoznawczej – rozumie się przez to szczególną cechę rozpoznawczą w rozumieniu art. 86a § 2 pkt 15 ustawy – Ordynacja podatkowa;
+- **9)** wdrażaniu – rozumie się przez to wdrażanie w rozumieniu art. 86a § 2 pkt 20 ustawy – Ordynacja podatkowa.
 
 **Art. 88b.**
 
-1. Szef Krajowej Administracji Skarbowej przekazuje właściwym organom państw członkowskich, w drodze automatycznej wymiany, informacje o schematach podatkowych transgranicznych.
+1. Szef Krajowej Administracji Skarbowej przekazuje właściwym organom państw członkowskich, w drodze automatycznej wymiany, informacje o schematach podatkowych.
 
-2. Informacje o schematach podatkowych transgranicznych zawierają NSP i NZSPT oraz następujące dane przekazane Szefowi Krajowej Administracji Skarbowej przez promotorów, korzystających i wspomagających:
+2. Informacje o schematach podatkowych zawierają NSP i NZSPT oraz następujące dane przekazane Szefowi Krajowej Administracji Skarbowej przez promotorów i korzystających:
 
-- **1)** dane identyfikujące promotora, wspomagającego, korzystającego oraz osoby i jednostki organizacyjnej będących podmiotami powiązanymi z korzystającym, w tym nazwę (firmę) albo imię i nazwisko oraz datę i miejsce urodzenia, adres siedziby lub zarządu albo miejsca zamieszkania, państwo lub państwa rezydencji oraz identyfikator podatkowy lub inny numer identyfikacyjny, jeżeli identyfikator podatkowy nie został nadany;
+- **1)** dane identyfikujące promotora, korzystającego oraz osoby i jednostki organizacyjne będące podmiotami powiązanymi z korzystającym, w tym nazwę (firmę) albo imię i nazwisko oraz datę i miejsce urodzenia, adres siedziby lub zarządu albo miejsca zamieszkania, państwo rezydencji oraz TIN w rozumieniu art. 24 ust. 1 pkt 45;
 - **2)** informacje o ogólnej cesze rozpoznawczej i o szczególnej cesze rozpoznawczej;
-- **3)** streszczenie opisu schematu podatkowego transgranicznego, nazwę schematu podatkowego transgranicznego, jeżeli ją nadano, oraz opis działalności gospodarczej, do której ma zastosowanie schemat podatkowy transgraniczny;
-- **4)** wskazanie dnia, w którym została dokonana lub zostanie dokonana pierwsza czynność służąca wdrożeniu schematu podatkowego transgranicznego;
-- **5)** wskazanie przepisów prawa podatkowego znajdujących zastosowanie w schemacie podatkowym transgranicznym;
-- **6)** wartość, o której mowa w art. 86f § 1 pkt 5 ustawy – Ordynacja podatkowa;
-- **7)** wskazanie państwa członkowskiego, w którym korzystający ma miejsce zamieszkania albo siedzibę lub zarząd, oraz pozostałych państw członkowskich, których może dotyczyć schemat podatkowy transgraniczny;
-- **8)** dane identyfikujące inne osoby lub podmioty, na które może mieć wpływ schemat podatkowy transgraniczny, w tym nazwę (firmę) albo imię i nazwisko oraz datę i miejsce urodzenia, adres siedziby lub zarządu albo miejsca zamieszkania, państwo lub państwa rezydencji oraz identyfikator podatkowy lub inny numer identyfikacyjny, jeżeli identyfikator podatkowy nie został nadany.
+- **3)** streszczenie schematu podatkowego, jego nazwę, jeżeli ją nadano, bez danych objętych tajemnicą handlową, przemysłową lub procesu produkcyjnego;
+- **4)** wskazanie dnia, w którym została dokonana lub zostanie dokonana pierwsza czynność służąca wdrożeniu schematu podatkowego;
+- **5)** wskazanie przepisów prawa podatkowego znajdujących zastosowanie w schemacie podatkowym;
+- **6)** wartość, o której mowa w art. 86f § 1 pkt 13 ustawy – Ordynacja podatkowa;
+- **7)** wskazanie państwa członkowskiego, w którym korzystający ma miejsce zamieszkania albo siedzibę lub zarząd, oraz pozostałych państw członkowskich, których może dotyczyć schemat podatkowy;
+- **8)** dane identyfikujące inne osoby lub podmioty, na które może mieć wpływ schemat podatkowy, w tym nazwę (firmę) albo imię i nazwisko oraz datę i miejsce urodzenia, adres siedziby lub zarządu albo miejsca zamieszkania, państwo rezydencji oraz TIN w rozumieniu art. 24 ust. 1 pkt 45.
 
-3. W streszczeniu opisu schematu podatkowego, o którym mowa w ust. 2 pkt 3, nie zawiera się danych, których ujawnienie byłoby sprzeczne z porządkiem publicznym.
+3. W streszczeniu schematu podatkowego, o którym mowa w ust. 2 pkt 3, nie zawiera się danych, których ujawnienie byłoby sprzeczne z porządkiem publicznym.
 
 4. Informacje, o których mowa w ust. 1, przekazuje się w terminie miesiąca, licząc od końca kwartału, w którym Szef Krajowej Administracji Skarbowej otrzymał te informacje.
 
-5. Do automatycznej wymiany informacji o schematach podatkowych transgranicznych przepis art. 8 stosuje się odpowiednio.
+5. Do automatycznej wymiany informacji o schematach podatkowych przepis art. 8 stosuje się odpowiednio.
 
-**Art. 88c.** Automatyczna wymiana informacji o schematach podatkowych transgranicznych odbywa się za pomocą standardowego formularza, o którym mowa w art. 20 ust. 5 lit. b dyrektywy 2011/16/UE, zgodnie z mającymi zastosowanie ustaleniami praktycznymi przyjętymi na podstawie art. 21 tej dyrektywy.
+**Art. 88c.** Automatyczna wymiana informacji o schematach podatkowych odbywa się za pomocą standardowego formularza, o którym mowa w art. 20 ust. 5 lit. b dyrektywy 2011/16/UE, zgodnie z mającymi zastosowanie ustaleniami praktycznymi przyjętymi na podstawie art. 21 tej dyrektywy.
 
 **Art. 88d.**
 
-1. Szef Krajowej Administracji Skarbowej przekazuje Komisji Europejskiej roczną ocenę skuteczności automatycznej wymiany informacji o schematach podatkowych transgranicznych oraz jej praktyczne wyniki.
+1. Szef Krajowej Administracji Skarbowej przekazuje Komisji Europejskiej roczną ocenę skuteczności automatycznej wymiany informacji o schematach podatkowych oraz jej praktyczne wyniki.
 
-2. Roczna ocena skuteczności automatycznej wymiany informacji o schematach podatkowych transgranicznych jest przekazywana w formie i na zasadach określonych przez Komisję Europejską w drodze aktów wykonawczych, przyjętych zgodnie z procedurą, o której mowa w art. 26 ust. 2 dyrektywy 2011/16/UE.
+2. Roczna ocena skuteczności automatycznej wymiany informacji o schematach podatkowych jest przekazywana w formie i na zasadach określonych przez Komisję Europejską w drodze aktów wykonawczych, przyjętych zgodnie z procedurą, o której mowa w art. 26 ust. 2 dyrektywy 2011/16/UE.
 
 ### DZIAŁ VB Automatyczna wymiana informacji o użytkownikach kryptoaktywów
 

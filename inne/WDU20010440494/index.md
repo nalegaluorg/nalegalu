@@ -1,0 +1,54 @@
+---
+title: "Poprawki do Protokołu Montrealskiego w sprawie substancji zubożających warstwę ozonową, sporządzone w Montrealu dnia 17 września 1997 r."
+address: WDU20010440494
+eli: DU/2001/494
+publisher: DU
+year: 2001
+pos: 494
+act_type: Umowa międzynarodowa
+status: obowiązujący
+domain: null
+source: pdf
+---
+
+# Dziennik Ustaw Nr 44 — 3087 — Poz. 493 i 494 podpisaną dnia 19 grudnia 1984 r.,Rząd Zjednoczonego Królestwa odda Hongkong Chińskiej Republice Ludowej dnia 1 lipca 1997 r. Do tego czasu Rząd Zjednoczonego Królestwa w dalszym ciągu ponosić będzie odpowiedzialność międzynarodową za Hongkong. Począwszy od tego dnia Rząd Zjednoczonego Królestwa przestanie być odpowiedzialny za wykonywanie międzynarodowych praw i obowiązków wynikających ze stosowania poprawek,októrychmowa,wodniesieniu do Hongkongu.
+
+| Pole | Wartość |
+|---|---|
+| Adres publikacyjny | Dz.U. 2001 nr 44 poz. 494 |
+| ISAP | WDU20010440494 |
+| Typ aktu | Umowa międzynarodowa |
+| Status | obowiązujący |
+| W mocy | tak |
+| Data ogłoszenia | 1999-10-08 |
+| Data wydania | 2001-05-14 |
+| Ostatnia zmiana | 2014-12-31 |
+| Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20010440494) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2001/494/text.pdf) |
+
+Minister Spraw Zagranicznych: W. Bartoszewski 494 POPRAWKI DO PROTOKOĘU MONTREALSKIEGO wsprawie substancji zubożających warstwę ozonową, sporządzone wMontrealu dnia 17 września 1997 r.
+Wimieniu Rzeczypospolitej Polskiej PREZYDENT RZECZYPOSPOLITEJ POLSKIEJ podaje do powszechnej wiadomości: Wdniu 17 września 1997 r. zostały sporządzone wMontrealu Poprawki do Protokołu montrealskiego wsprawie substancji zubożających warstwę ozonową, w następującym brzmieniu: Przekład POPRAWKI AMENDMENT do Protokołu montrealskiego przyjęte przez dziewią- to the Montreal Protocol Adopted by the ninth mete spotkanie stron eting of the Parties ARTYKUĘ 1: POPRAWKI ARTICLE 1: AMENDMENT A. Artykuł 4 ustęp 1qua A. Article 4, paragraph 1qua Następujący ustęp należy dodać po ustępie 1ter ar- The following paragraph shall be inserted after patykułu 4 protokołu: ragraph 1 ter of Article 4 of the Protocol: 1qua. Wciągu jednego roku od daty wejścia wży- 1qua. Within one year of the date of entry into forcie niniejszego ustępu każda ze stron zakaże importu ce of this paragraph, each Party shall ban the import of kontrolowanej substancji z załącznika E z jakiegokol- the controlled substance in Annex E from any State wiek państwa nie będącego stroną niniejszego proto- not party to this Protocol.
+kołu.
+B. Artykuł 4 ustęp 2qua B. Article 4, paragraph 2qua Następujący ustęp należy dodać po ustępie 2ter ar- The following paragraph shall be inserted after patykułu 4 protokołu: ragraph 2 ter of Article 4 of the Protocol: 2qua. Poczynając po pierwszym roku od wejścia 2qua. Commencing one year after the date of enwżycie niniejszego ustępu, każda ze stron zakaże eks- try into force of this paragraph, each Party shall ban portu substancji kontrolowanej zzałącznika Edojakie- the export of the controlled substance in Annex E to gokolwiek państwa nie będącego stroną protokołu. any State not party to this Protocol.
+C. Artykuł 4 ustępy 5, 6 i7 C. Article 4, paragraphs 5, 6 and 7 Wustępach 5, 6 i7 artykułu 4 protokołu wyrazy: In paragraphs5, 6 and 7 of Article 4 of the Protocol, for the words: Dziennik Ustaw Nr 44 — 3088 — Poz. 494 ŃorazgrupieII załącznika C” and Group II of Annex C należy zastąpić wyrazami: there shall be substituted: ŃgrupieII załącznika Coraz załącznikuE” , Group II of Annex Cand Annex E D. Artykuł 4 ustęp 8 D. Article 4, paragraph 8 Wustępie 8 artykułu 4 wyrazy: In paragraph 8 of Article 4 of the Protocol, for the words: Ńartykułem 2G” Article 2G należy zastąpić wyrazami: there shall be substituted: Ńartykułami 2Gi2H” Articles 2Gand 2H E. Artykuł 4A: Kontrola handlu ze stronami E. Article 4A: Control of trade with Parties Następujący artykuł dodaje się do protokołu jako The following Article shall be added to the Protoartykuł 4A: col as Article 4A:
+1. Jeśli po terminie wycofania właściwym dla tej stro- 1. Where, after the phase-out date applicable to it for ny i dla tej substancji, pomimo podjęcia wszyst- a controlled substance, a Party is unable, despite kich możliwych kroków wcelu wywiązania się z zo- having taken all practicable steps to comply with bowiązań wynikających zprotokołu, strona nie jest its obligation under the Protocol, to cease producw stanie zaprzestać produkcji substancji kontrolo- tion of that substance for domestic consumption, wanej w celu użytkowania w kraju, dla innych za- other than for uses agreed by the Parties to be esstosowań niż uznane przez strony za istotne, po- sential, it shall ban the export of used, recycled winna ona zakazać eksportu tej substancji używa- and reclaimed quantities of that substance, other nej, oczyszczonej i uzdatnionej, w celach innych than for the purpose of destruction.
+niż dla jej zniszczenia.
+2. Ustęp 1 niniejszego artykułu będzie stosowany bez 2. Paragraph 1 of this Article shall apply without preuszczerbku dla funkcjonowania artykułu 11 Kon- judice to the operation of Article 11 of the Convenwencji i procedury niezgodności opracowanej tion and the non-compliance procedure developed zgodnie zartykułem 8 protokołu. under Article 8 of the Protocol.
+F. Artykuł 4B: Licencje F. Article 4B: Licensing Następujący artykuł zostaje dodany do protokołu The following Article shall be added to the Protojako artykuł 4B: col as Article 4B:
+1. Każda strona ustanowi i wdroży system licencjo- 1. Each Party shall, by 1 January 2000 or within three nowania importu i eksportu nowych, używa- months of the date of entry into force of this Articnych, zrecyklingu iodzyskanych substancji kon- le for it, whichever is the later, establish and impletrolowanych z załączników A, B, C i E w póêniej- ment asystem for licensing the import and export szym z dwóch terminów: 1 stycznia 2000 r. lub of new, used, recycled and reclaimed controlled trzy miesiące od wejścia dla niej wżycie tego ar- substances in Annexes A, B, Cand E.
+tykułu.
+2. Pomimo ustępu 1 niniejszego artykułu, każda stro- 2. Notwithstanding paragraph 1 of this Article, any na działająca zmocy artykułu 5 ustęp 1, która zde- Party operating under paragraph 1 of Article 5 cyduje, że nie jest w stanie ustanowić i wdrożyć which decides it is not in a position to establish systemu licencjonowania importu i eksportu sub- and implement a system for licensing the import stancji kontrolowanych z załączników C i E, może and export of controlled substances in Annexes opóênić podjęcie takich działań, odpowiednio do Cand E, may delay taking those actions until 1 Jadnia 1 stycznia 2005 r.ido dnia 1 stycznia 2002r. nuary 2005 and 1 January 2002, respectively.
+3. Każda strona, wciągu trzech miesięcy od wprowa- 3. Each Party shall, within three months of the date of dzenia systemu licencji, poinformuje sekretariat introducing its licensing system, report to the seoustanowieniu idziałaniu takiego systemu. cretariat on the establishment and operation of that system.
+4. Sekretariat będzie okresowo przygotowywał i roz- 4. The secretariat shall periodically prepare and circusyłał do wszystkich stron listę stron, które poinfor- late to all Parties a list of the Parties that have remowały o swoich systemach licencji, oraz przed- ported to it on their licensing systems and shall Dziennik Ustaw Nr 44 — 3089 — Poz. 494 stawi te informacje Komitetowi Wdrożeniowemu forward this information to the Implementation do rozważenia i przedstawienia odpowiednich za- Committee for consideration and appropriate releceń stronom. commendations to the Parties.
+ARTYKUĘ 2: ZWIÑZEK NINIEJSZYCH POPRAWEK ARTICLE 2: RELATIONSHIP TO THE 1992 AMENDMENT ZPOPRAWKAMI Z1992 R.
+˚adne państwo ani regionalna organizacja integra- No State or regional economic integration organicji gospodarczej nie może złożyć dokumentu ratyfika- zation may deposit an instrument of ratification, accyjnego, przyjęcia, zatwierdzenia lub przystąpienia do ceptance, approval or accession to this Amendment niniejszych poprawek bez uprzedniego lub równocze- unless it has previously, or simultaneously, deposited snego złożenia takiego dokumentu w odniesieniu do such an instrument to the Amendment adopted at the poprawek przyjętych na czwartym spotkaniu stron Fourth Meeting of the Parties in Copenhagen, 25 NowKopenhadze wdniu 25 listopada 1992 r. vember 1992.
+ARTYKUĘ 3: WEJÂCIE W˚YCIE ARTICLE 3: ENTRY INTO FORCE
+1. Poprawki niniejsze wejdą w życie dnia 1 stycznia 1.This Amendment shall enter into force on 1 Janu1999r., pod warunkiem że przynajmniej dwadzieścia ary 1999, provided that at least twenty instruments dokumentów ratyfikacyjnych, przyjęcia lub zatwier- of ratification, acceptance or approval of the Amendzenia poprawek zostanie złożonych przez państwa dment have been deposited by States or regional lub regionalne organizacje integracji gospodarczej, economic integration organizations that are Parties które są stronami Protokołumontrealskiego wspra- to the Montreal Protocol on Substances that Deplewie substancji zubożających warstwę ozonową. te the Ozone Layer. In the event that this condition W przypadku gdy warunek ten nie zostanie w tym has not been fulfilled by that date, the Amendment terminie spełniony, poprawki wejdą w życie dzie- shall enter into force on the ninetieth day following więćdziesiątego dnia po dniu spełnienia tego warun- the date on which it has been fulfilled.
+ku.
+2. Dla celów ustępu 1 żaden dokument złożony przez 2. For the purposes of paragraph 1, any such instrument regionalną organizację integracji gospodarczej nie deposited by aregional economic integration organibędzie liczony jako dodatkowy do dokumentów zło- zation shall not be counted as additional to those deżonych przez państwa członkowskie tej organizacji. posited by member States of such organization.
+3. Po wejściu w życie niniejszych poprawek, zgodnie 3. After the entry into force of this Amendment, as z ustępem 1, wejdą ona w życie dla innych stron provided under paragraph 1, it shall enter into forprotokołu dziewięćdziesiątego dnia po dniu złoże- ce for any other Party to the Protocol on the ninenia dokumentu ratyfikacyjnego, przyjęcia lub za- tieth day following the date of deposit of its instrutwierdzenia przez tę stronę. ment of ratification, acceptance or approval.
+Po zaznajomieniu się zpowyższymi poprawkami,wimieniu Rzeczypospolitej Polskiej oświadczam, że: — zostały one uznane za słuszne zarówno wcałości, jak ikażde zpostanowień wnich zawartych, — są przyjęte, ratyfikowane ipotwierdzone, — będą niezmiennie zachowywane.
+Na dowód czego wydany został akt niniejszy, opatrzony pieczęcią Rzeczypospolitej Polskiej.
+Dano wWarszawie dnia 8 paêdziernika 1999 r.
+Prezydent Rzeczypospolitej Polskiej: A. Kwaśniewski L.S.
+Prezes Rady Ministrów: J. Buzek
+

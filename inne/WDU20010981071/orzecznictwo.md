@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. o kuratorach sądowych.*
 
-Łącznie: **21** orzeczeń
+Łącznie: **22** orzeczeń
 (pominięto 70 orzeczeń sądów rejonowych)
 
 ## art. 1 (1)
@@ -120,7 +120,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. o kuratorach sądowych.
 
 - 2016-04-22 | SO | [II K 477/15](https://www.saos.org.pl/judgments/223323) | Wyrok
 
-## art. 91 (6)
+## art. 91 (7)
 
 - 2010-12-21 | SN | [III CZP 107/10](https://www.saos.org.pl/judgments/93792) | Uchwała ★
 - 2003-12-16 | SN | [I KZP 34/03](https://www.saos.org.pl/judgments/82405) | Uchwała ★
@@ -128,6 +128,7 @@ Orzeczenia powołujące: *Ustawa z dnia 27 lipca 2001 r. o kuratorach sądowych.
 - 2018-07-10 | SO | [II AKa 211/17](https://www.saos.org.pl/judgments/387788) | Uzasadnienie
 - 2018-01-15 | SO | [II K 544/16](https://www.saos.org.pl/judgments/325165) | Wyrok
 - 2016-04-22 | SO | [II K 477/15](https://www.saos.org.pl/judgments/223323) | Wyrok
+- 2026-10-21 | SO | [II K 186/25](https://www.saos.org.pl/judgments/556954) | Uzasadnienie
 
 ## art. 95 (1)
 

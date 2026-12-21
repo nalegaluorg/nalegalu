@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-02-13 |
 | Data wydania | 2026-03-17 |
-| Ostatnia zmiana | 2026-04-01 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000347) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/347/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 9 marca 2017 r. o wymianie informacji podatkowych z innymi państwami (Dz. U. z 2025 r. poz. 1379) wprowadza się następujące zmiany:

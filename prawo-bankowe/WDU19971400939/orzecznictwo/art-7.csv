@@ -1,6 +1,8 @@
 saos_id|date|court|case_number|type|score|saos_url
 81613|2002-10-02|SN|III PZP 17/02|Uchwała|89|https://www.saos.org.pl/judgments/81613
 543148|2026-03-10|SO|I ACa 752/25|Wyrok|56|https://www.saos.org.pl/judgments/543148
+556809|2026-01-19|SO|I ACa 2348/24|Wyrok|56|https://www.saos.org.pl/judgments/556809
+555855|2025-04-15|SO|I ACa 3075/23|Wyrok|56|https://www.saos.org.pl/judgments/555855
 545991|2025-04-09|SO|I ACa 2779/23|Wyrok|56|https://www.saos.org.pl/judgments/545991
 534743|2024-12-20|SO|I ACa 1346/22|Wyrok|56|https://www.saos.org.pl/judgments/534743
 534739|2024-12-13|SO|I ACa 1124/22|Wyrok|56|https://www.saos.org.pl/judgments/534739
@@ -34,6 +36,7 @@ saos_id|date|court|case_number|type|score|saos_url
 493502|2023-10-11|SO|I ACa 1275/22|Wyrok|56|https://www.saos.org.pl/judgments/493502
 494117|2023-08-23|SO|I ACa 371/23|Wyrok|56|https://www.saos.org.pl/judgments/494117
 516394|2023-07-28|SO|I ACa 1728/22|Wyrok|56|https://www.saos.org.pl/judgments/516394
+553002|2023-07-21|SO|V AGa 338/22|Wyrok|56|https://www.saos.org.pl/judgments/553002
 493704|2023-07-14|SO|I ACa 1560/22|Wyrok|56|https://www.saos.org.pl/judgments/493704
 494660|2023-06-06|SO|I ACa 856/23|Wyrok|56|https://www.saos.org.pl/judgments/494660
 516374|2023-05-30|SO|I ACa 1433/22|Wyrok|56|https://www.saos.org.pl/judgments/516374
@@ -217,6 +220,9 @@ saos_id|date|court|case_number|type|score|saos_url
 415791|2020-01-21|SO|II Co 4164/19|Postanowienie|31|https://www.saos.org.pl/judgments/415791
 347159|2018-01-09|SO|XV Ca 981/17|Postanowienie|31|https://www.saos.org.pl/judgments/347159
 310020|2017-09-26|SO|II Co 3888/17|Postanowienie|31|https://www.saos.org.pl/judgments/310020
+553705|2026-09-07|SO|III Ca 178/26|Uzasadnienie|27|https://www.saos.org.pl/judgments/553705
+553742|2026-06-26|SO|III Ca 554/26|Uzasadnienie|27|https://www.saos.org.pl/judgments/553742
+553736|2026-06-25|SO|III Ca 409/24|Uzasadnienie|27|https://www.saos.org.pl/judgments/553736
 537311|2025-10-21|SO|II C 33/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/537311
 536368|2025-04-17|SO|II C 1191/20|Uzasadnienie|27|https://www.saos.org.pl/judgments/536368
 526189|2025-04-09|SO|II C 1663/24|Uzasadnienie|27|https://www.saos.org.pl/judgments/526189

@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2003-03-27 |
 | Data wydania | 2003-05-10 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-10-16 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20030800717) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2003/717/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -78,7 +78,10 @@ source: pdf
 - **3)** „środowisku” – należy przez to rozumieć środowisko, o którym mowa w art. 3 pkt 39 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska;
 - **4)** „interesie publicznym” – należy przez to rozumieć uogólniony cel dążeń i działań, uwzględniających zobiektywizowane potrzeby ogółu społeczeństwa lub lokalnych społeczności, związanych z zagospodarowaniem przestrzennym;
 - **5)** „inwestycji celu publicznego” – należy przez to rozumieć działania o znaczeniu lokalnym (gminnym) i ponadlokalnym (powiatowym, wojewódzkim i krajowym), a także krajowym (obejmującym również inwestycje międzynarodowe i ponadregionalne), oraz metropolitalnym (obejmującym obszar metropolitalny) bez względu na status podmiotu podejmującego te działania oraz źródła ich finansowania, stanowiące realizację celów, o których mowa w art. 6 ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2024 r. poz. 1145, 1222, 1717 i 1881 oraz z 2025 r. poz. 1077 i 1080);
-- **5a)** „inwestycji uzupełniającej” – należy przez to rozumieć inwestycję w zakresie budowy, zmiany sposobu użytkowania lub przebudowy sieci uzbrojenia terenu w rozumieniu art. 2 pkt 11 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151 i 1824 oraz z 2025 r. poz. 1019, 1542 i 1792), dróg publicznych, linii kolejowych, obiektów infrastruktury publicznego transportu zbiorowego, obiektów działalności kulturalnej, obiektów opieki nad dziećmi do lat 3, przedszkoli, szkół, placówek wsparcia dziennego, placówek opieki zdrowotnej, obiektów, w których prowadzona jest działalność z zakresu pomocy społecznej, obiektów służących działalności pożytku publicznego, obiektów sportu i rekreacji, obszarów zieleni publicznej, obiektów budowlanych przeznaczonych na działalność handlową lub usługową – o ile służą obsłudze inwestycji głównej;
+- **5a)** „inwestycji uzupełniającej” – należy przez to rozumieć inwestycję:
+    - **a)** służącą wykonywaniu zadań własnych gminy, w szczególności w zakresie budowy, zmiany sposobu użytkowania lub przebudowy sieci uzbrojenia terenu w rozumieniu art. 2 pkt 11 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151 i 1824 oraz z 2025 r. poz. 1019, 1542 i 1792), dróg publicznych, linii kolejowych, obiektów infrastruktury publicznego transportu zbiorowego, obiektów działalności kulturalnej, obiektów opieki nad dziećmi do lat 3, przedszkoli, szkół, placówek wsparcia dziennego, placówek opieki zdrowotnej, obiektów, w których prowadzona jest działalność z zakresu pomocy społecznej, obiektów służących działalności pożytku publicznego, obiektów sportu i rekreacji, obszarów zieleni publicznej, lokali mieszkalnych lub budynków mieszkalnych jednorodzinnych,
+    - **b)** w zakresie budowy, zmiany sposobu użytkowania lub przebudowy obiektów budowlanych przeznaczonych na działalność handlową lub usługową – o ile służą obsłudze inwestycji głównej;
+
 - **6)** (uchylony) 6a) (uchylony) 6b) (uchylony)
 - **7)** (uchylony)
 - **8)** (uchylony)
@@ -227,7 +230,7 @@ source: pdf
 - **1)** osoby fizyczne;
 - **2)** osoby prawne;
 - **3)** jednostki organizacyjne niebędące osobami prawnymi, którym ustawa przyznaje zdolność prawną;
-- **4)** jednostki samorządu terytorialnego i ich jednostki organizacyjne;
+- **4)** jednostki samorządu terytorialnego i ich jednostki organizacyjne oraz związki metropolitalne i ich jednostki organizacyjne;
 - **5)** organy władzy publicznej;
 - **6)** jednostki pomocnicze gminy oraz organy doradcze i konsultacyjne gminy.
 
@@ -239,13 +242,17 @@ source: pdf
 - **2)** z poszanowaniem jawności i sprawności postępowania w sprawie sporządzania aktów planowania przestrzennego;
 - **3)** z użyciem opracowanych w niespecjalistycznym języku informacji o sporządzanych aktach planowania przestrzennego, w szczególności wyjaśniających konsekwencje sporządzanych aktów planowania przestrzennego.
 
-**Art. 8f.** Minister właściwy do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa na wniosek interesariusza, w zakresie określonym we wniosku, od dnia następującego po dniu otrzymania wniosku do dnia następującego po dniu otrzymania rezygnacji przekazuje interesariuszowi za pomocą poczty elektronicznej informacje o każdorazowym udostępnieniu w Rejestrze Urbanistycznym, zwanym dalej „Rejestrem”, danych lub informacji, o których mowa w art. 67h.
+**Art. 8f.** Minister właściwy do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa na wniosek interesariusza, w zakresie określonym we wniosku, od dnia następującego po dniu otrzymania wniosku do dnia następującego po dniu otrzymania rezygnacji, ale niedłużej niż przez rok, przekazuje interesariuszowi za pomocą poczty elektronicznej informacje o udostępnieniu w Rejestrze Urbanistycznym, zwanym dalej „Rejestrem”, danych lub informacji, o których mowa w art. 67h.
 
 **Art. 8g.**
 
-1. Wniosek do projektu aktu planowania przestrzennego, uwagę, o której mowa w art. 8i ust. 1 pkt 1, wniosek o sporządzenie lub zmianę aktu planowania przestrzennego oraz wniosek i rezygnację, o których mowa w art. 8f, składa się na piśmie utrwalonym w postaci papierowej lub elektronicznej, w tym za pomocą środków komunikacji elektronicznej, w szczególności poczty elektronicznej, na formularzu w postaci papierowej lub w formie dokumentu elektronicznego.
+1. Wniosek do projektu aktu planowania przestrzennego, uwagę, o której mowa w art. 8i ust. 1 pkt 1, oraz wniosek o sporządzenie lub zmianę aktu planowania przestrzennego składa się na piśmie utrwalonym w postaci papierowej lub elektronicznej, w tym za pomocą środków komunikacji elektronicznej, w szczególności poczty elektronicznej, na formularzu w postaci papierowej lub w formie dokumentu elektronicznego.
 
-2. Składający wniosek do projektu aktu planowania przestrzennego, uwagę, o której mowa w art. 8i ust. 1 pkt 1, oraz wniosek o sporządzenie lub zmianę aktu planowania przestrzennego podaje swoje imię i nazwisko albo nazwę oraz adres zamieszkania albo siedziby oraz adres poczty elektronicznej, o ile taki posiada, a także wskazuje, czy jest właścicielem lub użytkownikiem wieczystym nieruchomości objętej wnioskiem lub uwagą, oraz może podać dodatkowe dane do kontaktu takie jak adres do korespondencji lub numer telefonu. <3. Składający wniosek, o którym mowa w art. 8f, podaje adres poczty elektronicznej, na który mają być przekazywane informacje.
+1a. Wniosek i rezygnację, o których mowa w art. 8f, składa się w systemie teleinformatycznym, o którym mowa w art. 67e ust. 1.
+
+2. Składający wniosek do projektu aktu planowania przestrzennego, uwagę, o której mowa w art. 8i ust. 1 pkt 1, oraz wniosek o sporządzenie lub zmianę aktu planowania przestrzennego podaje swoje imię i nazwisko albo nazwę oraz adres zamieszkania albo siedziby oraz adres poczty elektronicznej, o ile taki posiada, a także wskazuje, czy jest właścicielem lub użytkownikiem wieczystym nieruchomości objętej wnioskiem lub uwagą, oraz może podać dodatkowe dane do kontaktu takie jak adres do korespondencji lub numer telefonu.
+
+3. Składający wniosek, o którym mowa w art. 8f, podaje adres poczty elektronicznej, na który mają być przekazywane informacje.
 
 4. Administratorem danych osobowych, o których mowa w ust. 2 i 3, jest minister właściwy do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa. Dane te usuwa się w terminie 30 dni od dnia otrzymania rezygnacji, o której mowa w art. 8f.
 
@@ -260,7 +267,8 @@ source: pdf
 - **1)** przez publikację w prasie w rozumieniu art. 7 ust. 2 pkt 1 ustawy z dnia 26 stycznia 1984 r. – Prawo prasowe (Dz. U. z 2018 r. poz. 1914);
 - **2)** przez wywieszenie w widocznym miejscu na terenie objętym sporządzanym aktem planowania przestrzennego lub w siedzibie obsługującego go urzędu;
 - **3)** przez udostępnienie informacji na stronie internetowej obsługującego go urzędu, o ile taką posiada, oraz w Biuletynie Informacji Publicznej na stronie podmiotowej obsługującego go urzędu;
-- **4)** w sposób zwyczajowo przyjęty w danej gminie.
+- **4)** w sposób zwyczajowo przyjęty w danej gminie;
+- **5)** przez udostępnienie w Rejestrze.
 
 2. W ogłoszeniu, o którym mowa w ust. 1 pkt 2 i 3, wójt, burmistrz albo prezydent miasta wykonuje obowiązek, o którym mowa w art. 13 ust. 1 i 2 rozporządzenia 2016/679, oraz informuje o ograniczeniu, o którym mowa w art. 8a ust. 1.
 
@@ -606,6 +614,8 @@ source: pdf
 - **1)** nazwę złoża kopaliny albo nazwę ujęcia wód leczniczych, wód termalnych lub solanek;
 - **2)** granicę występowania złoża kopaliny albo położenie ujęcia wód leczniczych, wód termalnych lub solanek.
 
+2d. W planie miejscowym określa się obszar zabudowy śródmiejskiej na obszarze zabudowy śródmiejskiej określonym w planie ogólnym.
+
 3. W planie miejscowym określa się w zależności od potrzeb:
 
 - **1)** granice obszarów wymagających przeprowadzenia scaleń i podziałów nieruchomości;
@@ -643,20 +653,20 @@ source: pdf
 - **1)** ogłasza w sposób określony w art. 8h ust. 1 o podjęciu uchwały o przystąpieniu do sporządzania planu miejscowego, określając sposoby i miejsce składania wniosków do projektu planu miejscowego oraz termin ich składania, niekrótszy jednak niż 21 dni od dnia ogłoszenia;
 - **2)** zawiadamia o podjęciu uchwały o przystąpieniu do sporządzania planu miejscowego instytucje i organy właściwe do uzgadniania i opiniowania projektu planu miejscowego, określając termin składania wniosków do projektu planu miejscowego, niekrótszy jednak niż 21 dni od dnia zawiadomienia;
 - **3)** (uchylony)
-- **4)** sporządza projekt planu miejscowego wraz z uzasadnieniem oraz prognozą oddziaływania na środowisko, o ile jest wymagana; 5) (uchylony)
-- **5a)** udostępnia w Rejestrze projekt planu miejscowego wraz z uzasadnieniem i prognozą oddziaływania na środowisko, o ile jest wymagana;
+- **4)** sporządza projekt planu miejscowego wraz z uzasadnieniem oraz prognozą oddziaływania na środowisko, o ile jest wymagana;
+- **5)** (uchylony) 5a) udostępnia w Rejestrze projekt planu miejscowego wraz z uzasadnieniem i prognozą oddziaływania na środowisko, o ile jest wymagana;
 - **6)** występuje o:
-    - **a)** opinie o projekcie planu miejscowego do: – gminnej lub innej właściwej, w rozumieniu art. 8, komisji urbanistyczno-architektonicznej, – wójtów, burmistrzów gmin albo prezydentów miast, graniczących z obszarem objętym planem miejscowym, w zakresie rozmieszczenia inwestycji celu publicznego o znaczeniu lokalnym, – regionalnego dyrektora ochrony środowiska, jeżeli odstąpiono od przeprowadzenia strategicznej oceny oddziaływania na środowisko, – marszałka województwa w zakresie: – – udokumentowanych złóż kopalin, o których mowa w art. 10 ust. 3 ustawy z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze, innych niż złoża strategiczne, – – udokumentowanych wód podziemnych, – (uchylone) – właściwego organu Państwowej Straży Pożarnej i wojewódzkiego inspektora ochrony środowiska w zakresie lokalizacji nowych zakładów o zwiększonym lub dużym ryzyku wystąpienia poważnej awarii przemysłowej, nowych inwestycji i zagospodarowania terenów w sąsiedztwie zakładów o zwiększonym lub dużym ryzyku wystąpienia poważnej awarii przemysłowej, w przypadku gdy te inwestycje lub sposób zagospodarowania terenów zwiększają ryzyko lub skutki poważnych awarii przemysłowych, oraz zmian, o których mowa w art. 250 ust. 5 i 7 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska, w istniejących zakładach o zwiększonym lub dużym ryzyku wystąpienia poważnej awarii przemysłowej oraz właściwego organu Państwowej Straży Pożarnej w zakresie potrzeb dotyczących zapewnienia wody do celów przeciwpożarowych oraz dojazdu dla pojazdów jednostek ochrony przeciwpożarowej, – właściwego państwowego wojewódzkiego inspektora sanitarnego, – starosty, jako właściwego organu ochrony środowiska w zakresie terenów zagrożonych ruchami masowymi ziemi oraz terenów, na których występują te ruchy, – operatora systemu przesyłowego elektroenergetycznego w zakresie sposobu zagospodarowania gruntów leżących w odległości niewiększej niż: – – 25 m od osi napowietrznej linii elektroenergetycznej najwyższych napięć, w przypadku gdy napięcie znamionowe tej linii elektroenergetycznej wynosi 220 kV, – – 40 m od osi napowietrznej linii elektroenergetycznej najwyższych napięć, w przypadku gdy napięcie znamionowe tej linii elektroenergetycznej przekracza 220 kV, lecz jest niewiększe niż 400 kV, – – 70 m od osi napowietrznej linii elektroenergetycznej najwyższych napięć, w przypadku gdy napięcie znamionowe tej linii elektroenergetycznej przekracza 400 kV, – – 25 m od osi linii kablowej HVDC 450 kV oraz żyły powrotnej, – operatora systemu przesyłowego gazowego w zakresie sposobu zagospodarowania gruntów leżących w odległości niewiększej niż: – – 65 metrów od osi gazociągu wysokiego ciśnienia o średnicy mniejszej niż 500 mm lub równej 500 mm, – – 100 metrów od osi gazociągu wysokiego ciśnienia o średnicy większej niż 500 mm, – operatora systemu dystrybucyjnego gazowego w zakresie terenów leżących w odległości niewiększej niż: – – 65 m od osi gazociągu wysokiego ciśnienia o średnicy mniejszej niż 500 mm lub równej 500 mm, – – 100 m od osi gazociągu wysokiego ciśnienia o średnicy większej niż 500 mm, – – 35 m od osi gazociągu podwyższonego średniego ciśnienia o średnicy mniejszej niż 500 mm lub równej 500 mm, – – 50 m od osi gazociągu podwyższonego średniego ciśnienia o średnicy większej niż 500 mm, – podmiotu zajmującego się transportem ropy naftowej lub produktów naftowych rurociągami przesyłowymi dalekosiężnymi w zakresie terenów leżących w odległości niewiększej niż 20 m od osi istniejącego rurociągu przesyłowego dalekosiężnego służącego do transportu ropy naftowej lub produktów naftowych, – właściwego zarządcy infrastruktury kolejowej w zakresie dotyczącym sposobu zagospodarowania obszarów kolejowych i terenów przyległych do obszarów kolejowych, – dyrektora zarządu zlewni Państwowego Gospodarstwa Wodnego Wody Polskie w zakresie wpływu ustaleń planu na funkcjonowanie melioracji wodnych oraz
-    - **b)** uzgodnienie projektu planu miejscowego z: – wojewodą, zarządem województwa, zarządem powiatu w zakresie odpowiednich zadań rządowych i samorządowych, – organami właściwymi do uzgadniania projektu planu miejscowego na podstawie przepisów odrębnych, – właściwym zarządcą drogi, jeżeli sposób zagospodarowania gruntów przyległych do pasa drogowego lub zmiana tego sposobu mogą mieć wpływ na ruch drogowy lub samą drogę, – właściwymi organami wojskowymi, ochrony granic oraz bezpieczeństwa państwa, – dyrektorem właściwego urzędu morskiego w zakresie zagospodarowania pasa technicznego, pasa ochronnego oraz morskich portów i przystani, – właściwym organem nadzoru górniczego w zakresie zagospodarowania terenów górniczych, – ministrem właściwym do spraw zdrowia w zakresie zagospodarowania obszarów ochrony uzdrowiskowej, – właściwym wojewódzkim konserwatorem zabytków w zakresie ochrony zabytków i opieki nad zabytkami, – wojewodą, w zakresie planu miejscowego zmieniającego plan miejscowy, o którym mowa w art. 37na ust. 1, – zarządem województwa w zakresie uwzględnienia rekomendacji i wniosków zawartych w audycie krajobrazowym, – dyrektorem regionalnego zarządu gospodarki wodnej Państwowego Gospodarstwa Wodnego Wody Polskie w zakresie dotyczącym zabudowy i zagospodarowania terenu położonego na obszarach szczególnego zagrożenia powodzią, – Prezesem Urzędu Transportu Kolejowego, jeżeli sposób zagospodarowania linii kolejowej o znaczeniu państwowym oraz gruntów w jej sąsiedztwie lub zmiana tego sposobu mogą mieć wpływ na bezpieczeństwo ruchu kolejowego lub rozwój sieci kolejowych, – podmiotem zarządzającym w zakresie zagospodarowania właściwego portu lub przystani morskiej oraz – ministrem właściwym do spraw środowiska w zakresie udokumentowanych złóż kopalin, o których mowa w art. 10 ust. 1 ustawy z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze, i uznanych za strategiczne złóż kopalin, o których mowa w art. 10 ust. 3 tej ustawy, a także w zakresie kompleksów podziemnego składowania dwutlenku węgla i podziemnych bezzbiornikowych magazynów substancji, oraz – (uchylone) – Spółką Celową w rozumieniu art. 2 pkt 10 ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym w zakresie dotyczącym lokalizacji Inwestycji i Inwestycji Towarzyszących w rozumieniu art. 2 pkt 3 i 4 tej ustawy oraz obszaru otoczenia Centralnego Portu Komunikacyjnego, o którym mowa w tej ustawie, oraz
+    - **a)** opinie o projekcie planu miejscowego do: – gminnej lub innej właściwej, w rozumieniu art. 8, komisji urbanistyczno-architektonicznej, – wójtów, burmistrzów gmin albo prezydentów miast, graniczących z obszarem objętym planem miejscowym, w zakresie rozmieszczenia inwestycji celu publicznego o znaczeniu lokalnym, – zarządu związku metropolitalnego, jeżeli gmina wchodzi w skład tego związku, – regionalnego dyrektora ochrony środowiska, jeżeli odstąpiono od przeprowadzenia strategicznej oceny oddziaływania na środowisko, – marszałka województwa w zakresie: – – udokumentowanych złóż kopalin, o których mowa w art. 10 ust. 3 ustawy z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze, innych niż złoża strategiczne, – – udokumentowanych wód podziemnych, – (uchylone) – właściwego organu Państwowej Straży Pożarnej i wojewódzkiego inspektora ochrony środowiska w zakresie lokalizacji nowych zakładów o zwiększonym lub dużym ryzyku wystąpienia poważnej awarii przemysłowej, nowych inwestycji i zagospodarowania terenów w sąsiedztwie zakładów o zwiększonym lub dużym ryzyku wystąpienia poważnej awarii przemysłowej, w przypadku gdy te inwestycje lub sposób zagospodarowania terenów zwiększają ryzyko lub skutki poważnych awarii przemysłowych, oraz zmian, o których mowa w art. 250 ust. 5 i 7 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska, w istniejących zakładach o zwiększonym lub dużym ryzyku wystąpienia poważnej awarii przemysłowej oraz właściwego organu Państwowej Straży Pożarnej w zakresie potrzeb dotyczących zapewnienia wody do celów przeciwpożarowych oraz dojazdu dla pojazdów jednostek ochrony przeciwpożarowej, – właściwego państwowego wojewódzkiego inspektora sanitarnego, – starosty, jako właściwego organu ochrony środowiska w zakresie terenów zagrożonych ruchami masowymi ziemi oraz terenów, na których występują te ruchy, – operatora systemu przesyłowego elektroenergetycznego w zakresie sposobu zagospodarowania gruntów leżących w odległości niewiększej niż: – – 25 m od osi napowietrznej linii elektroenergetycznej najwyższych napięć, w przypadku gdy napięcie znamionowe tej linii elektroenergetycznej wynosi 220 kV, – – 40 m od osi napowietrznej linii elektroenergetycznej najwyższych napięć, w przypadku gdy napięcie znamionowe tej linii elektroenergetycznej przekracza 220 kV, lecz jest niewiększe niż 400 kV, – – 70 m od osi napowietrznej linii elektroenergetycznej najwyższych napięć, w przypadku gdy napięcie znamionowe tej linii elektroenergetycznej przekracza 400 kV, – – 25 m od osi linii kablowej HVDC 450 kV oraz żyły powrotnej, – operatora systemu przesyłowego gazowego w zakresie sposobu zagospodarowania gruntów leżących w odległości niewiększej niż: – – 65 metrów od osi gazociągu wysokiego ciśnienia o średnicy mniejszej niż 500 mm lub równej 500 mm, – – 100 metrów od osi gazociągu wysokiego ciśnienia o średnicy większej niż 500 mm, – operatora systemu dystrybucyjnego gazowego w zakresie terenów leżących w odległości niewiększej niż: – – 65 m od osi gazociągu wysokiego ciśnienia o średnicy mniejszej niż 500 mm lub równej 500 mm, – – 100 m od osi gazociągu wysokiego ciśnienia o średnicy większej niż 500 mm, – – 35 m od osi gazociągu podwyższonego średniego ciśnienia o średnicy mniejszej niż 500 mm lub równej 500 mm, – – 50 m od osi gazociągu podwyższonego średniego ciśnienia o średnicy większej niż 500 mm, – podmiotu zajmującego się transportem ropy naftowej lub produktów naftowych rurociągami przesyłowymi dalekosiężnymi w zakresie terenów leżących w odległości niewiększej niż 20 m od osi istniejącego rurociągu przesyłowego dalekosiężnego służącego do transportu ropy naftowej lub produktów naftowych, – właściwego zarządcy infrastruktury kolejowej w zakresie dotyczącym sposobu zagospodarowania obszarów kolejowych i terenów przyległych do obszarów kolejowych, – dyrektora zarządu zlewni Państwowego Gospodarstwa Wodnego Wody Polskie w zakresie wpływu ustaleń planu na funkcjonowanie melioracji wodnych oraz
+    - **b)** uzgodnienie projektu planu miejscowego z: – wojewodą, zarządem województwa, zarządem powiatu w zakresie odpowiednich zadań rządowych i samorządowych, – organami właściwymi do uzgadniania projektu planu miejscowego na podstawie przepisów odrębnych, – właściwym zarządcą drogi, jeżeli sposób zagospodarowania gruntów przyległych do pasa drogowego lub zmiana tego sposobu mogą mieć wpływ na ruch drogowy lub samą drogę, – właściwymi organami wojskowymi, ochrony granic oraz bezpieczeństwa państwa, – dyrektorem właściwego urzędu morskiego w zakresie zagospodarowania pasa technicznego, pasa ochronnego oraz morskich portów i przystani, – właściwym organem nadzoru górniczego w zakresie zagospodarowania terenów górniczych, – ministrem właściwym do spraw zdrowia w zakresie zagospodarowania obszarów ochrony uzdrowiskowej, – właściwym wojewódzkim konserwatorem zabytków w zakresie ochrony zabytków i opieki nad zabytkami, – wojewodą, w zakresie planu miejscowego zmieniającego plan miejscowy, o którym mowa w art. 37na ust. 1, – zarządem województwa w zakresie uwzględnienia rekomendacji i wniosków zawartych w audycie krajobrazowym, – dyrektorem regionalnego zarządu gospodarki wodnej Państwowego Gospodarstwa Wodnego Wody Polskie w zakresie dotyczącym zabudowy i zagospodarowania terenu położonego na obszarach szczególnego zagrożenia powodzią, – Prezesem Urzędu Transportu Kolejowego, jeżeli sposób zagospodarowania linii kolejowej o znaczeniu państwowym oraz gruntów w jej sąsiedztwie lub zmiana tego sposobu mogą mieć wpływ na bezpieczeństwo ruchu kolejowego lub rozwój sieci kolejowych, – podmiotem zarządzającym w zakresie zagospodarowania właściwego portu lub przystani morskiej oraz – ministrem właściwym do spraw środowiska w zakresie udokumentowanych złóż kopalin, o których mowa w art. 10 ust. 1 ustawy z dnia 9 czerwca 2011 r. – Prawo geologiczne i górnicze, i uznanych za strategiczne złóż kopalin, o których mowa w art. 10 ust. 3 tej ustawy, a także w zakresie kompleksów podziemnego składowania dwutlenku węgla i podziemnych bezzbiornikowych magazynów substancji, oraz – (uchylone) – Spółką Celową w rozumieniu art. 2 pkt 10 ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym w zakresie dotyczącym lokalizacji Inwestycji i Inwestycji Towarzyszącej w rozumieniu art. 2 pkt 3 i 4 tej ustawy oraz obszaru otoczenia Centralnego Portu Komunikacyjnego, o którym mowa w tej ustawie, oraz
     - **c)** zgody na zmianę przeznaczenia gruntów rolnych i leśnych na cele nierolnicze i nieleśne, jeżeli wymagają tego przepisy odrębne;
 
 - **7)** (uchylony)
 - **8)** (uchylony)
-- **9)** wprowadza zmiany do projektu planu miejscowego wynikające z: 10) (uchylony)
+- **9)** wprowadza zmiany do projektu planu miejscowego wynikające z:
     - **a)** uzyskanych opinii,
     - **b)** dokonanych uzgodnień;
 
-- **10a)** udostępnia w Rejestrze projekt planu miejscowego wraz z uzasadnieniem, prognozą oddziaływania na środowisko, o ile jest wymagana, i wykazem wniosków, o którym mowa w art. 8k ust. 1;
+- **10)** (uchylony) 10a) udostępnia w Rejestrze projekt planu miejscowego wraz z uzasadnieniem, prognozą oddziaływania na środowisko, o ile jest wymagana, i wykazem wniosków, o którym mowa w art. 8k ust. 1;
 - **11)** ogłasza, w sposób określony w art. 8h ust. 1, o rozpoczęciu konsultacji społecznych;
 - **12)** (uchylony)
 - **13)** przeprowadza konsultacje społeczne, a następnie wprowadza zmiany do projektu planu miejscowego wynikające z tych konsultacji;
@@ -683,9 +693,10 @@ source: pdf
 
 3. Przez zgodność planu miejscowego z planem ogólnym rozumie się:
 
-- **1)** ustalenie w planie miejscowym: – (uchylone)
+- **1)** ustalenie w planie miejscowym:
     - **a)** przeznaczenia terenu mieszczącego się w profilu funkcjonalnym strefy planistycznej obejmującej teren,
-    - **b)** sposobu zagospodarowania i zabudowy terenów w zakresie: – minimalnego udziału powierzchni biologicznie czynnej niemniejszego niż minimalny udział powierzchni biologicznie czynnej określony dla strefy planistycznej obejmującej teren, – maksymalnej nadziemnej intensywności zabudowy niewiększej niż maksymalna nadziemna intensywność zabudowy określona dla strefy planistycznej obejmującej teren;
+    - **b)** sposobu zagospodarowania i zabudowy terenów w zakresie: – minimalnego udziału powierzchni biologicznie czynnej niemniejszego niż minimalny udział powierzchni biologicznie czynnej określony dla strefy planistycznej obejmującej teren, – maksymalnej nadziemnej intensywności zabudowy niewiększej niż maksymalna nadziemna intensywność zabudowy określona dla strefy planistycznej obejmującej teren, – (uchylone)
+    - **c)** obszaru zabudowy śródmiejskiej na obszarze zabudowy śródmiejskiej określonym w planie ogólnym;
 
 - **2)** spełnienie wymogu, o którym mowa w art. 13f ust. 4.
 
@@ -833,7 +844,9 @@ source: pdf
 
 **Art. 31.**
 
-1. Wójt, burmistrz albo prezydent miasta prowadzi rejestr uchwał w sprawie uchwalenia lub zmiany planu ogólnego i planów miejscowych oraz wniosków o ich sporządzenie lub zmianę, gromadzi materiały z nimi związane oraz odpowiada za przechowywanie ich oryginałów, w tym również uchylonych i nieobowiązujących. [2. Wójt, burmistrz albo prezydent miasta jest obowiązany przekazać staroście kopię uchwalonego studium lub planu miejscowego, niepóźniej niż w dniu ich wejścia w życie.]
+1. Wójt, burmistrz albo prezydent miasta prowadzi rejestr uchwał w sprawie uchwalenia lub zmiany planu ogólnego i planów miejscowych oraz wniosków o ich sporządzenie lub zmianę, gromadzi materiały z nimi związane oraz odpowiada za przechowywanie ich oryginałów, w tym również uchylonych i nieobowiązujących.
+
+2. (uchylony)
 
 **Art. 32.**
 
@@ -1027,7 +1040,9 @@ source: pdf
 
 1. Na wniosek inwestora złożony za pośrednictwem wójta, burmistrza albo prezydenta miasta rada gminy może uchwalić zintegrowany plan inwestycyjny.
 
-2. Zintegrowany plan inwestycyjny obejmuje obszar inwestycji głównej oraz inwestycji uzupełniającej.
+2. Zintegrowany plan inwestycyjny obejmuje co najmniej obszar inwestycji głównej oraz inwestycji uzupełniającej.
+
+2a. W przypadku gdy realizacja inwestycji uzupełniającej jest możliwa na podstawie obowiązującego planu miejscowego, obowiązku objęcia zintegrowanym planem inwestycyjnym obszaru inwestycji uzupełniającej, o którym mowa w ust. 2, nie stosuje się.
 
 3. Zintegrowany plan inwestycyjny jest szczególną formą planu miejscowego.
 
@@ -1037,22 +1052,53 @@ source: pdf
 
 1. Do wniosku, o którym mowa w art. 37ea ust. 1, inwestor dołącza projekt zintegrowanego planu inwestycyjnego.
 
-2. W przypadku gdy do wniosku, o którym mowa w art. 37ea ust. 1, nie dołączono projektu zintegrowanego planu inwestycyjnego albo nie spełnia on wymagań określonych w art. 15 ust. 1–3, art. 16 ust. 1 oraz przepisach wydanych na podstawie art. 16 ust. 2 lub nie zawiera załącznika, o którym mowa w art. 67a ust. 5, wójt, burmistrz albo prezydent miasta wzywa do dołączenia projektu zintegrowanego planu inwestycyjnego spełniającego te wymagania, wskazując termin niedłuższy niż 14 dni, pouczając jednocześnie, że niedołączenie tego projektu spełniającego te wymagania spowoduje pozostawienie wniosku bez rozpoznania.
+2. W przypadku gdy do wniosku, o którym mowa w art. 37ea ust. 1, nie dołączono projektu zintegrowanego planu inwestycyjnego albo nie spełnia on wymagań określonych w art. 15 ust. 1–3, art. 16 ust. 1 oraz przepisach wydanych na podstawie art. 16 ust. 2 lub nie zawiera danych przestrzennych, o których mowa w art. 67a ust. 3 pkt 1 i 3, wójt, burmistrz albo prezydent miasta wzywa do dołączenia projektu zintegrowanego planu inwestycyjnego spełniającego te wymagania, wskazując termin niedłuższy niż 14 dni, pouczając jednocześnie, że niedołączenie tego projektu spełniającego te wymagania spowoduje pozostawienie wniosku bez rozpoznania.
 
-3. Jeżeli inwestor nie usunie braków, o których mowa w ust. 2, w terminie, wójt, burmistrz albo prezydent miasta wydaje postanowienie o pozostawieniu wniosku, o którym mowa w art. 37ea ust. 1, bez rozpoznania, na które służy zażalenie do wojewody. Do postanowienia stosuje się przepisy Kodeksu postępowania administracyjnego. 4. Wniosek, o którym mowa w art. 37ea ust. 1, wójt, burmistrz albo prezydent miasta, w terminie 3 dni roboczych od dnia jego otrzymania, a w przypadku, o którym mowa w ust. 2, od dnia usunięcia braków, o których mowa w ust. 2:
+2a. Jeżeli dla obszaru inwestycji głównej i inwestycji uzupełniającej obowiązuje plan miejscowy, zmiana tego planu miejscowego może nastąpić w formie zintegrowanego planu inwestycyjnego.
+
+3. Jeżeli inwestor nie usunie braków, o których mowa w ust. 2, w terminie, wójt, burmistrz albo prezydent miasta wydaje postanowienie o pozostawieniu wniosku, o którym mowa w art. 37ea ust. 1, bez rozpoznania, na które służy zażalenie do wojewody. Do postanowienia stosuje się przepisy Kodeksu postępowania administracyjnego.
+
+4. Wniosek, o którym mowa w art. 37ea ust. 1, wójt, burmistrz albo prezydent miasta, w terminie 14 dni od dnia jego otrzymania, a w przypadku, o którym mowa w ust. 2, od dnia usunięcia braków, o których mowa w ust. 2:
 
 - **1)** udostępnia w Rejestrze,
 - **2)** przekazuje radzie gminy – ogłaszając o tych czynnościach, w sposób określony w art. 8h ust. 1 pkt 2–4.
+
+**Art. 37eba.**
+
+1. Rada gminy może w formie uchwały, stanowiącej akt prawa miejscowego, nałożyć na inwestorów obowiązek dołączenia do wniosku, o którym mowa w art. 37ea ust. 1, koncepcji urbanistyczno-architektonicznej, określając rodzaj lub parametry inwestycji głównej, której ten obowiązek dotyczy.
+
+2. W uchwale, o której mowa w ust. 1, rada gminy może zwolnić inwestorów z obowiązku dołączenia do wniosku, o którym mowa w art. 37ea ust. 1, projektu zintegrowanego planu inwestycyjnego.
+
+3. Koncepcja urbanistyczno-architektoniczna, o której mowa w ust. 1, uzasadnia rozwiązania funkcjonalno-przestrzenne inwestycji głównej oraz inwestycji uzupełniającej.
+
+4. Koncepcja urbanistyczno-architektoniczna, o której mowa w ust. 1, zawiera w szczególności:
+
+- **1)** układ funkcjonalny zabudowy oraz układ urbanistyczny zespołów zabudowy;
+- **2)** określenie maksymalnej nadziemnej intensywności zabudowy i minimalnego udziału powierzchni biologicznie czynnej;
+- **3)** architekturę obiektów, w tym określenie ich gabarytów i kolorystyki oraz geometrii i pokrycia dachów;
+- **4)** układ komunikacyjny i główne rozwiązania infrastruktury technicznej wraz z zasadami ich powiązania z układem zewnętrznym;
+- **5)** sposób uwzględnienia uwarunkowań wynikających z ochrony środowiska, przyrody i zabytków;
+- **6)** analizę krajobrazową zawierającą w szczególności powiązania przestrzenne inwestycji głównej oraz inwestycji uzupełniającej z terenami otaczającymi.
+
+5. Do koncepcji urbanistyczno-architektonicznej, o której mowa w ust. 1, dołącza się wizualizację zabudowy i zagospodarowania terenu sporządzoną w sposób umożliwiający zapoznanie się z nią osobom niemającym wiedzy specjalistycznej.
+
+6. Koncepcję urbanistyczno-architektoniczną, o której mowa w ust. 1, sporządza osoba, o której mowa w art. 5.
+
+7. W przypadku gdy do wniosku, o którym mowa w art. 37ea ust. 1, nie dołączono koncepcji urbanistyczno-architektonicznej mimo obowiązku wynikającego z uchwały, o której mowa w ust. 1, albo dołączona koncepcja urbanistyczno-architektoniczna nie spełnia wymagań określonych w ust. 3–6, wójt, burmistrz albo prezydent miasta wzywa do dołączenia koncepcji urbanistyczno-architektonicznej spełniającej te wymagania, wskazując termin niedłuższy niż 14 dni, pouczając jednocześnie, że niedołączenie koncepcji urbanistyczno-architektonicznej spełniającej te wymagania spowoduje pozostawienie wniosku bez rozpoznania. Przepisy art. 37eb ust. 3 i 4 stosuje się odpowiednio.
+
+**Art. 37ebb.** Do czasu zawarcia umowy urbanistycznej inwestor może zobowiązać się na rzecz gminy do pokrycia całości lub części kosztów postępowania w sprawie uchwalenia zintegrowanego planu inwestycyjnego przez umowę z tą gminą, która to umowa może w szczególności określać termin i sposób wpłacania i rozliczania zaliczek na poczet czynności podejmowanych w tym postępowaniu.
 
 **Art. 37ec.**
 
 1. Rada gminy może wyrazić zgodę na przystąpienie do sporządzenia zintegrowanego planu inwestycyjnego.
 
+1a. Zgoda na przystąpienie do sporządzenia zintegrowanego planu inwestycyjnego może zostać wycofana do czasu zawarcia umowy urbanistycznej. Wycofanie zgody przez radę gminy skutkuje zakończeniem postępowania wszczętego na wniosek, o którym mowa w art. 37ea ust. 1.
+
 2. Jeżeli rada gminy wyraziła zgodę na przystąpienie do sporządzenia zintegrowanego planu inwestycyjnego, wójt, burmistrz albo prezydent miasta, kolejno:
 
-- **1)** prowadzi z inwestorem, a w przypadku, o którym mowa w art. 37ed ust. 5, również z osobą trzecią będącą właścicielem lub użytkownikiem wieczystym nieruchomości, na której ma być realizowana inwestycja uzupełniająca, negocjacje w zakresie treści projektu umowy urbanistycznej oraz projektu zintegrowanego planu inwestycyjnego;
-- **2)** wprowadza zmiany do projektu zintegrowanego planu inwestycyjnego, wraz z uzasadnieniem, sporządza prognozę oddziaływania na środowisko, o ile jest wymagana, oraz projekt umowy urbanistycznej, uwzględniając wynik negocjacji, o których mowa w pkt 1;
-- **3)** udostępnia w Rejestrze projekt zintegrowanego planu inwestycyjnego wraz z uzasadnieniem, projektem umowy urbanistycznej i prognozą oddziaływania na środowisko, o ile jest wymagana;
+- **1)** prowadzi z inwestorem, a w przypadku, o którym mowa w art. 37ed ust. 5, również z osobą trzecią będącą właścicielem lub użytkownikiem wieczystym nieruchomości, na której ma być realizowana inwestycja uzupełniająca, negocjacje w zakresie umowy urbanistycznej oraz projektu zintegrowanego planu inwestycyjnego;
+- **2)** wprowadza zmiany do projektu zintegrowanego planu inwestycyjnego, a w przypadku zwolnienia inwestorów z obowiązku dołączenia do wniosku, o którym mowa w art. 37ea ust. 1, projektu zintegrowanego planu inwestycyjnego sporządza projekt zintegrowanego planu inwestycyjnego wraz z uzasadnieniem, a także sporządza prognozę oddziaływania na środowisko, o ile jest wymagana, oraz projekt umowy urbanistycznej albo założenia umowy urbanistycznej określające w szczególności zobowiązania stron, terminy ich wykonania oraz zabezpieczenia roszczeń, uwzględniając wynik negocjacji, o których mowa w pkt 1;
+- **3)** udostępnia w Rejestrze projekt zintegrowanego planu inwestycyjnego wraz z uzasadnieniem, projektem umowy urbanistycznej albo założeniami umowy urbanistycznej, o których mowa w pkt 2, i prognozą oddziaływania na środowisko, o ile jest wymagana;
 - **4)** jednocześnie:
     - **a)** występuje o opinie, o których mowa w art. 17 pkt 6 lit. a,
     - **b)** występuje o uzgodnienia, o których mowa w art. 17 pkt 6 lit. b,
@@ -1065,9 +1111,12 @@ source: pdf
     - **c)** przeprowadzonych konsultacji społecznych;
 
 - **6)** w niezbędnym zakresie ponawia czynności, o których mowa w pkt 1, pkt 4 lit. b, i pkt 5 lit. b, a jeżeli wprowadzone zgodnie z pkt 5 zmiany dotyczą lokalizacji przedsięwzięcia mogącego znacząco oddziaływać na środowisko, ponawia także czynności, o których mowa w pkt 4 lit. d i pkt 5 lit. c;
+- **6a)** sporządza projekt umowy urbanistycznej, jeżeli nie został sporządzony, uwzględniając założenia umowy urbanistycznej, o których mowa w pkt 2;
 - **7)** zawiera w imieniu gminy umowę urbanistyczną;
 - **8)** udostępnia w Rejestrze projekt zintegrowanego planu inwestycyjnego wraz z uzasadnieniem, umową urbanistyczną, prognozą oddziaływania na środowisko, o ile jest wymagana, i raportem, o którym mowa w art. 8k ust. 2;
 - **9)** przedstawia radzie gminy projekt zintegrowanego planu inwestycyjnego stanowiący załącznik do umowy, o której mowa w pkt 7, wraz z raportem o którym mowa w art. 8k ust. 2.
+
+2a. Zgoda na przystąpienie do sporządzenia zintegrowanego planu inwestycyjnego zachowuje ważność bez względu na zakres zmian w projekcie zintegrowanego planu inwestycyjnego dokonanych w wyniku czynności, o których mowa w ust. 2 pkt 1, 2 i 5.
 
 3. Do czasu zawarcia umowy urbanistycznej wójt, burmistrz albo prezydent miasta może odstąpić od negocjacji, informując o tym radę gminy.
 
@@ -1075,7 +1124,7 @@ source: pdf
 
 5. Dopuszcza się ograniczenie form konsultacji społecznych do zbierania uwag oraz prowadzenie konsultacji społecznych przez okres co najmniej 21 dni.
 
-6. W przypadku gdy zintegrowany plan inwestycyjny dotyczy wyłącznie lokalizacji instalacji odnawialnych źródeł energii innych niż elektrownie wiatrowe w rozumieniu ustawy z dnia 20 maja 2016 r. o inwestycjach w zakresie elektrowni wiatrowych oraz nie dotyczy warunków określonych w art. 27b ust. 2:
+6. W przypadku gdy inwestycja główna dotyczy wyłącznie lokalizacji instalacji odnawialnych źródeł energii innych niż elektrownie wiatrowe w rozumieniu ustawy z dnia 20 maja 2016 r. o inwestycjach w zakresie elektrowni wiatrowych oraz zintegrowany plan inwestycyjny nie dotyczy warunków określonych w art. 27b ust. 2:
 
 - **1)** wójt, burmistrz albo prezydent miasta wykonuje czynności określone w ust. 1 bez wyrażenia przez radę gminy zgody na przystąpienie do sporządzenia zintegrowanego planu inwestycyjnego;
 - **2)** konsultacje społeczne, o których mowa w art. 8i ust. 1:
@@ -1091,6 +1140,8 @@ source: pdf
 - **1)** przekazania nieruchomości stanowiących część przedmiotu inwestycji głównej;
 - **2)** pokrycia całości lub części kosztów realizacji inwestycji uzupełniającej, w tym do zapłaty ceny za nieruchomość, o której mowa w ust. 5;
 - **3)** pokrycia całości lub części poniesionych przez gminę kosztów uchwalenia zintegrowanego planu inwestycyjnego, w tym kosztów realizacji roszczeń, o których mowa w art. 36 ust. 1 i 3.
+
+2a. Przez umowę urbanistyczną inwestor może zobowiązać się do świadczenia na rzecz podmiotu publicznego w rozumieniu art. 2 pkt 1 ustawy z dnia 19 grudnia 2008 r. o partnerstwie publiczno-prywatnym (Dz. U. z 2023 r. poz. 1637 oraz z 2026 r. poz. 426). Przepisy art. 393 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2025 r. poz. 1071, 1172 i 1508 oraz z 2026 r. poz. 184 i 507) stosuje się.
 
 3. Przez umowę urbanistyczną gmina może:
 
@@ -1111,7 +1162,7 @@ source: pdf
 
 10. Do umowy urbanistycznej nie stosuje się przepisu art. 18 ust. 2 pkt 9 lit. a ustawy z dnia 8 marca 1990 r. o samorządzie gminnym oraz uchwał dotyczących zasad wydanych na podstawie tego przepisu.
 
-11. Jeżeli zintegrowany plan inwestycyjny zostanie uchylony, zmieniony lub zostanie stwierdzona jego nieważność przed upływem 5 lat od dnia jego wejścia w życie, strony umowy urbanistycznej mogą w terminie 6 miesięcy od dnia uchylenia, zmiany lub stwierdzenia nieważności zintegrowanego planu inwestycyjnego odstąpić od umowy urbanistycznej.
+11. Jeżeli zintegrowany plan inwestycyjny zostanie uchylony, zmieniony lub zostanie stwierdzona jego nieważność przed upływem 5 lat od dnia jego wejścia w życie, strony umowy urbanistycznej mogą w terminie 6 miesięcy od dnia uchylenia, zmiany lub stwierdzenia nieważności zintegrowanego planu inwestycyjnego odstąpić od umowy urbanistycznej, chyba że uchylenie lub zmiana zintegrowanego planu inwestycyjnego nastąpiły na wniosek lub za zgodą inwestora.
 
 12. Rada gminy może ustalić w formie uchwały, stanowiącej akt prawa miejscowego, zasady określania postanowień umów urbanistycznych.
 
@@ -1121,6 +1172,8 @@ source: pdf
 
 **Art. 37ee.** W negocjacjach poprzedzających zawarcie umowy urbanistycznej bierze udział osoba wyznaczona przez radę gminy, a w przypadku gdy rada gminy nie wyznaczy takiej osoby – przewodniczący rady gminy.
 
+**Art. 37eea.** Rada gminy podejmuje uchwałę w przedmiocie zintegrowanego planu inwestycyjnego w terminie 2 miesięcy od dnia dokonania czynności, o której mowa w art. 37ec ust. 2 pkt 9.
+
 **Art. 37ef.**
 
 1. Rada gminy nie może wnieść poprawek do projektu zintegrowanego planu inwestycyjnego.
@@ -1128,6 +1181,12 @@ source: pdf
 2. W przypadku odrzucenia zintegrowanego planu inwestycyjnego rada gminy może podjąć uchwałę o zwróceniu zintegrowanego planu inwestycyjnego do wójta, burmistrza albo prezydenta miasta wraz z propozycjami poprawek do umowy urbanistycznej, w tym do załącznika określającego projekt zintegrowanego planu inwestycyjnego.
 
 3. Po otrzymaniu uchwały, o której mowa w ust. 2, wójt, burmistrz albo prezydent miasta ponawia czynności, o których mowa w art. 37ec ust. 2 pkt 1–3, pkt 4 lit. b, pkt 5 lit. b i pkt 7–9.
+
+**Art. 37efa.**
+
+1. Do skargi na zintegrowany plan inwestycyjny, o której mowa w art. 101 ust. 2a ustawy z dnia 8 marca 1990 r. o samorządzie gminnym, stosuje się przepisy ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2026 r. poz. 143), z tym że skargę na zintegrowany plan inwestycyjny rozpatruje się w terminie 2 miesięcy od dnia otrzymania akt wraz z odpowiedzią na skargę.
+
+2. Skargę kasacyjną rozpatruje się w terminie 2 miesięcy od dnia jej wniesienia.
 
 **Art. 37eg.**
 
@@ -1147,14 +1206,14 @@ source: pdf
 
 1. Rada gminy może uchwalić miejscowy plan rewitalizacji dla całości albo części obszaru rewitalizacji. W przypadku gdy stan zagospodarowania nieruchomości położonych w zwartym obszarze projektowanego planu nie wskazuje na konieczność dokonania w tym zakresie zmian, gmina może wyłączyć te nieruchomości z obszaru objętego planem.
 
-2. W miejscowym planie rewitalizacji, poza elementami wymienionymi w art. 15 ust. 2 i 3, określa się w zależności od potrzeb:
+2. W miejscowym planie rewitalizacji, poza elementami wymienionymi w art. 15 ust. 2 i 2c–3, określa się w zależności od potrzeb:
 
 - **1)** zasady kompozycji przestrzennej nowej zabudowy i harmonizowania planowanej zabudowy z zabudową istniejącą;
 - **2)** ustalenia dotyczące charakterystycznych cech elewacji budynków;
 - **3)** szczegółowe ustalenia dotyczące zagospodarowania i wyposażenia terenów przestrzeni publicznych, w tym urządzania i sytuowania zieleni, koncepcji organizacji ruchu na drogach publicznych oraz przekrojów ulic;
 - **4)** zakazy i ograniczenia dotyczące działalności handlowej lub usługowej;
 - **5)** maksymalną powierzchnię sprzedaży obiektów handlowych, w tym obszary rozmieszczenia obiektów handlowych o wskazanej w planie maksymalnej powierzchni sprzedaży i ich dopuszczalną liczbę;
-- **6)** zakres niezbędnych do wybudowania inwestycji uzupełniających lub lokali mieszkalnych – w przypadkach, o których mowa w art. 37i.
+- **6)** zakres niezbędnych do wybudowania inwestycji uzupełniających – w przypadkach, o których mowa w art. 37i.
 
 3. Część graficzną miejscowego planu rewitalizacji sporządza się, w zależności od potrzeb, w skali od 1:100 do 1:1000.
 
@@ -1176,9 +1235,7 @@ source: pdf
 
 **Art. 37i.**
 
-1. W miejscowym planie rewitalizacji można określić, w odniesieniu do nieruchomości niezabudowanej, że warunkiem realizacji na niej inwestycji głównej jest zobowiązanie się inwestora do budowy na swój koszt i do nieodpłatnego przekazania na rzecz gminy inwestycji uzupełniających lub lokali mieszkalnych – w zakresie wskazanym w tym planie. Przepisu art. 49 § 2 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2025 r. poz. 1071, 1172 i 1508 oraz z 2026 r. poz.
-
-- **184)** w przypadku realizacji infrastruktury technicznej nie stosuje się.
+1. W miejscowym planie rewitalizacji można określić, w odniesieniu do nieruchomości niezabudowanej, że warunkiem realizacji na niej inwestycji głównej jest zobowiązanie się inwestora do budowy na swój koszt i do nieodpłatnego przekazania na rzecz gminy inwestycji uzupełniających – w zakresie wskazanym w tym planie. Przepisu art. 49 § 2 ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny w przypadku realizacji infrastruktury technicznej nie stosuje się.
 
 2. Inwestycją główną nie może być inwestycja celu publicznego.
 
@@ -1212,7 +1269,7 @@ source: pdf
 
 5. Rada gminy uchwala miejscowy plan rewitalizacji po stwierdzeniu, w odrębnej uchwale, że nie narusza on ustaleń planu ogólnego oraz gminnego programu rewitalizacji.
 
-**Art. 37k.** W przypadku uwzględnienia przez wojewódzki sąd administracyjny skargi na miejscowy plan rewitalizacji przepisu art. 152 ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2026 r. poz. 143) nie stosuje się.
+**Art. 37k.** W przypadku uwzględnienia przez wojewódzki sąd administracyjny skargi na miejscowy plan rewitalizacji przepisu art. 152 ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi nie stosuje się.
 
 **Art. 37l.**
 
@@ -1324,12 +1381,14 @@ source: pdf
     - **a)** regionalnego dyrektora ochrony środowiska,
     - **b)** dyrektorów parków narodowych i krajobrazowych położonych w granicach województwa,
     - **c)** wojewódzkiego konserwatora zabytków,
-    - **d)** rad gmin położonych na terenie województwa – z zastrzeżeniem, że brak zajęcia stanowiska w terminie 30 dni od dnia otrzymania projektu audytu krajobrazowego uznaje się za wyrażenie pozytywnej opinii o projekcie w przedłożonym brzmieniu;
+    - **d)** rad gmin położonych na terenie województwa,
+    - **e)** zgromadzenia związku metropolitalnego, w którego skład wchodzą gminy lub powiaty położone na terenie województwa – z zastrzeżeniem, że brak zajęcia stanowiska w terminie 30 dni od dnia otrzymania projektu audytu krajobrazowego uznaje się za wyrażenie pozytywnej opinii o projekcie w przedłożonym brzmieniu;
 
 - **3)** może wprowadzić zmiany wynikające z uzyskanych opinii;
 - **3a)** udostępnia w Rejestrze projekt audytu krajobrazowego;
 - **4)** ogłasza, w sposób określony w art. 8h ust. 1, o rozpoczęciu konsultacji społecznych;
-- **5)** przeprowadza konsultacje społeczne, a następnie wprowadza do projektu audytu krajobrazowego zmiany wynikające z konsultacji społecznych; 6) (uchylony)
+- **5)** przeprowadza konsultacje społeczne, a następnie wprowadza do projektu audytu krajobrazowego zmiany wynikające z konsultacji społecznych;
+- **6)** (uchylony)
 - **7)** udostępnia w Rejestrze projekt audytu krajobrazowego wraz z raportem, o którym mowa w art. 8k ust. 2;
 - **8)** przedstawia sejmikowi województwa projekt audytu krajobrazowego.
 
@@ -1529,7 +1588,7 @@ source: pdf
 
 **Art. 52.**
 
-1. Ustalenie lokalizacji inwestycji celu publicznego następuje na wniosek inwestora.
+1. Ustalenie lokalizacji inwestycji celu publicznego następuje na wniosek inwestora. <1a. Składający wniosek o ustalenie lokalizacji inwestycji celu publicznego podaje swoje imię i nazwisko albo nazwę oraz adres zamieszkania albo siedziby oraz może podać dodatkowe dane do kontaktu takie jak adres do korespondencji, adres poczty elektronicznej lub numer telefonu.>
 
 2. Wniosek o ustalenie lokalizacji inwestycji celu publicznego powinien zawierać:
 
@@ -1601,10 +1660,10 @@ source: pdf
 - **10)** (uchylony) 10a) wojewodą, marszałkiem województwa oraz starostą w zakresie zadań rządowych albo samorządowych, służących realizacji inwestycji celu publicznego, o których mowa w art. 39 ust. 3 pkt 3 – w odniesieniu do terenów, przeznaczonych na ten cel w planach miejscowych, które utraciły moc na podstawie art. 67 ustawy, o której mowa w art. 88 ust. 1;
 - **11)** dyrektorem regionalnego zarządu gospodarki wodnej Państwowego Gospodarstwa Wodnego Wody Polskie – w odniesieniu do obszarów, o których mowa w art. 169 ust. 2 pkt 2 ustawy z dnia 20 lipca 2017 r. – Prawo wodne, w zakresie warunków zabudowy i zagospodarowania terenu;
 - **12)** właściwym organem Państwowej Straży Pożarnej i wojewódzkim inspektorem ochrony środowiska – w zakresie lokalizacji nowych zakładów o zwiększonym lub dużym ryzyku wystąpienia poważnej awarii przemysłowej, nowych inwestycji i zagospodarowania terenów w sąsiedztwie zakładów o zwiększonym lub dużym ryzyku wystąpienia poważnej awarii przemysłowej, w przypadku gdy te inwestycje lub sposób zagospodarowania terenów zwiększają ryzyko lub skutki poważnych awarii przemysłowych, oraz zmian, o których mowa w art. 250 ust. 5 i 7 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska, w istniejących zakładach o zwiększonym lub dużym ryzyku wystąpienia poważnej awarii przemysłowej;
-- **13)** Prezesem Urzędu Lotnictwa Cywilnego w zakresie ustalonym w art. 86 ust. 7 ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze, a w zakresie ustalonym w art. 87 pkt 1 tej ustawy z Prezesem Urzędu Lotnictwa Cywilnego, właściwymi organami wojskowymi oraz ministrem właściwym do spraw wewnętrznych;
+- **13)** Prezesem Urzędu Lotnictwa Cywilnego w zakresie ustalonym w art. 86 ust. 7 ustawy z dnia 3 lipca 2002 r. – Prawo lotnicze, a w zakresie ustalonym w art. 87 pkt 1 tej ustawy z Prezesem Urzędu Lotnictwa Cywilnego, właściwymi organami wojskowymi oraz Komendantem Głównym Policji albo Komendantem Głównym Straży Granicznej, w zakresie ich właściwości;
 - **14)** podmiotem zarządzającym – w odniesieniu do obszaru właściwego portu lub przystani, z wyłączeniem morskich portów wojennych i terenów zamkniętych zlokalizowanych w granicach portu lub przystani morskiej;
 - **15)** właściwym organem wojskowym – w odniesieniu do stref ochronnych terenów zamkniętych ustalonych przez Ministra Obrony Narodowej;
-- **16)** Spółką Celową, o której mowa w art. 2 pkt 10 ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym, w zakresie dotyczącym lokalizacji Inwestycji i Inwestycji Towarzyszących oraz obszaru otoczenia Centralnego Portu Komunikacyjnego, o których mowa w tej ustawie.
+- **16)** Spółką Celową w rozumieniu art. 2 pkt 10 ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym w zakresie dotyczącym lokalizacji Inwestycji i Inwestycji Towarzyszącej w rozumieniu art. 2 pkt 3 i 4 tej ustawy oraz obszaru otoczenia Centralnego Portu Komunikacyjnego, o którym mowa w tej ustawie.
 
 5. Uzgodnień, o których mowa w ust. 4, dokonuje się w trybie art. 106 Kodeksu postępowania administracyjnego, z tym że zażalenie przysługuje wyłącznie inwestorowi. W przypadku niezajęcia stanowiska przez organ uzgadniający w terminie 2 tygodni od dnia doręczenia wystąpienia o uzgodnienie – uzgodnienie uważa się za dokonane.
 
@@ -1656,13 +1715,15 @@ source: pdf
     - **d)** wymagań dotyczących ochrony interesów osób trzecich,
     - **e)** ochrony obiektów budowlanych na terenach górniczych;
 
-- **3)** linie rozgraniczające teren inwestycji, wyznaczone na mapie w odpowiedniej skali, z zastrzeżeniem art. 52 ust. 2 pkt 1.
+- **3)** linie rozgraniczające teren inwestycji, wyznaczone na mapie w odpowiedniej skali, z zastrzeżeniem art. 52 ust. 2 pkt 1;
+- **4)** obszar zabudowy śródmiejskiej na obszarze zabudowy śródmiejskiej określonym w planie ogólnym.
 
 2. Zgodność warunków i szczegółowych zasad zagospodarowania terenu oraz jego zabudowy określanych w decyzji o ustaleniu lokalizacji inwestycji celu publicznego z planem ogólnym zapewnia się przez:
 
 - **1)** ustalenie:
     - **a)** funkcji zabudowy i zagospodarowania terenu mieszczącej się w profilu funkcjonalnym strefy planistycznej obejmującej teren,
-    - **b)** sposobu zagospodarowania i zabudowy terenu w zakresie: – minimalnego udziału powierzchni biologicznie czynnej niemniejszego niż minimalny udział powierzchni biologicznie czynnej określony dla strefy planistycznej obejmującej teren, – maksymalnej nadziemnej intensywności zabudowy niewiększej niż maksymalna nadziemna intensywność zabudowy określona dla strefy planistycznej obejmującej ten teren, – wysokości zabudowy niewiększej niż maksymalna wysokość zabudowy określona dla strefy planistycznej obejmującej teren, – udziału powierzchni zabudowy niewiększego niż maksymalny udział powierzchni zabudowy określony dla strefy planistycznej obejmującej teren;
+    - **b)** sposobu zagospodarowania i zabudowy terenu w zakresie: – minimalnego udziału powierzchni biologicznie czynnej niemniejszego niż minimalny udział powierzchni biologicznie czynnej określony dla strefy planistycznej obejmującej teren, – maksymalnej nadziemnej intensywności zabudowy niewiększej niż maksymalna nadziemna intensywność zabudowy określona dla strefy planistycznej obejmującej ten teren, – wysokości zabudowy niewiększej niż maksymalna wysokość zabudowy określona dla strefy planistycznej obejmującej teren, – udziału powierzchni zabudowy niewiększego niż maksymalny udział powierzchni zabudowy określony dla strefy planistycznej obejmującej teren,
+    - **c)** obszaru zabudowy śródmiejskiej na obszarze zabudowy śródmiejskiej określonym w planie ogólnym;
 
 - **2)** spełnienie wymogu, o którym mowa w art. 13f ust. 5.
 
@@ -1804,19 +1865,9 @@ source: pdf
 
 2. Jeżeli wniosek o ustalenie warunków zabudowy dotyczy obszaru, w odniesieniu do którego istnieje obowiązek sporządzenia planu miejscowego, postępowanie administracyjne w sprawie ustalenia warunków zabudowy zawiesza się do czasu uchwalenia planu.
 
-3. W przypadku, o którym mowa w ust. 1 pkt 2, wójt, burmistrz albo prezydent miasta może przedłużyć zawieszenie postępowania na dodatkowy czas, niedłuższy niż 6 miesięcy, jeżeli w okresie zawieszenia postępowania dokonano wyłożenia projektu planu miejscowego.
+3. W przypadku, o którym mowa w ust. 1 pkt 2, wójt, burmistrz albo prezydent miasta może przedłużyć zawieszenie postępowania na dodatkowy czas, niedłuższy niż 6 miesięcy, jeżeli w okresie zawieszenia postępowania rozpoczęto konsultacje społeczne projektu planu miejscowego.
 
-**Art. 63.**
-
-1. W odniesieniu do tego samego terenu decyzję o warunkach zabudowy można wydać więcej niż jednemu wnioskodawcy, doręczając odpis decyzji do wiadomości pozostałym wnioskodawcom i właścicielowi lub użytkownikowi wieczystemu nieruchomości.
-
-2. Decyzja o warunkach zabudowy nie rodzi praw do terenu oraz nie narusza prawa własności i uprawnień osób trzecich. Informację tej treści zamieszcza się w decyzji.
-
-3. Jeżeli decyzja o warunkach zabudowy wywołuje skutki, o których mowa w art. 36, przepisy art. 36 oraz art. 37 stosuje się odpowiednio. Koszty realizacji roszczeń, o których mowa w art. 36 ust. 1 i 3, ponosi inwestor, po uzyskaniu ostatecznej decyzji o pozwoleniu na budowę.
-
-4. Wnioskodawcy, który nie uzyskał prawa do terenu, nie przysługuje roszczenie o zwrot nakładów poniesionych w związku z otrzymaną decyzją o warunkach zabudowy.
-
-5. Organ, który wydał decyzję, o której mowa w art. 59 ust. 1, jest obowiązany, za zgodą strony, na rzecz której decyzja została wydana, do przeniesienia tej decyzji na rzecz innej osoby, jeżeli przyjmuje ona wszystkie warunki zawarte w tej decyzji. Stronami w postępowaniu o przeniesienie decyzji są jedynie podmioty, między którymi ma być dokonane jej przeniesienie. W przypadku decyzji wydanej dla zabudowy, o której mowa w art. 61 ust. 4, może ona zostać przeniesiona na rzecz innej osoby z zastrzeżeniem, że zabudowa ta będzie wchodziła w skład gospodarstwa rolnego tej osoby oraz powierzchnia tego gospodarstwa rolnego przekracza średnią powierzchnię gospodarstwa rolnego w danej gminie.
+**Art. 63.** [1. W odniesieniu do tego samego terenu decyzję o warunkach zabudowy można wydać więcej niż jednemu wnioskodawcy, doręczając odpis decyzji do wiadomości pozostałym wnioskodawcom i właścicielowi lub użytkownikowi wieczystemu nieruchomości.] <1a. Decyzję o warunkach zabudowy wydaje się wnioskodawcy, który ma prawo do dysponowania nieruchomością na cele budowlane w rozumieniu art. 3 pkt 11 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane na terenie objętym wnioskiem o ustalenie warunków zabudowy. 1b. Wraz z wnioskiem o ustalenie warunków zabudowy wnioskodawca składa oświadczenie o posiadanym prawie do dysponowania nieruchomością na cele budowlane w rozumieniu art. 3 pkt 11 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane pod rygorem odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383, 1818 i 1872). Wnioskodawca jest obowiązany do zawarcia w oświadczeniu klauzuli o następującej treści: „Jestem świadomy odpowiedzialności karnej za złożenie fałszywego oświadczenia wynikającej z art. 233 § 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny.”. Klauzula ta zastępuje pouczenie organu o odpowiedzialności karnej za złożenie fałszywego oświadczenia. 1c. Oświadczenie, o którym mowa w ust. 1b zdanie pierwsze, zawiera dane dotyczące nieruchomości, imię i nazwisko albo nazwę oraz adres zamieszkania albo siedziby wnioskodawcy, a w przypadku gdy w imieniu wnioskodawcy oświadczenie składa osoba uprawniona do złożenia oświadczenia, dodatkowo zawiera imię i nazwisko oraz adres zamieszkania tej osoby. 1d. W odniesieniu do tego samego terenu można wydać więcej niż jedną decyzję o warunkach zabudowy. 2. Decyzja o warunkach zabudowy nie rodzi praw do terenu oraz nie narusza prawa własności i uprawnień osób trzecich. Informację tej treści zamieszcza się w decyzji. 3. Jeżeli decyzja o warunkach zabudowy wywołuje skutki, o których mowa w art. 36, przepisy art. 36 oraz art. 37 stosuje się odpowiednio. Koszty realizacji roszczeń, o których mowa w art. 36 ust. 1 i 3, ponosi inwestor, po uzyskaniu ostatecznej decyzji o pozwoleniu na budowę. [4. Wnioskodawcy, który nie uzyskał prawa do terenu, nie przysługuje roszczenie o zwrot nakładów poniesionych w związku z otrzymaną decyzją o warunkach zabudowy.] 5. Organ, który wydał decyzję, o której mowa w art. 59 ust. 1, jest obowiązany, za zgodą strony, na rzecz której decyzja została wydana, do przeniesienia tej decyzji na rzecz innej osoby, jeżeli przyjmuje ona wszystkie warunki zawarte w tej decyzji. Stronami w postępowaniu o przeniesienie decyzji są jedynie podmioty, między którymi ma być dokonane jej przeniesienie. W przypadku decyzji wydanej dla zabudowy, o której mowa w art. 61 ust. 4, może ona zostać przeniesiona na rzecz innej osoby z zastrzeżeniem, że zabudowa ta będzie wchodziła w skład gospodarstwa rolnego tej osoby oraz powierzchnia tego gospodarstwa rolnego przekracza średnią powierzchnię gospodarstwa rolnego w danej gminie.
 
 **Art. 64.**
 
@@ -1871,14 +1922,14 @@ source: pdf
 
 **Art. 64b.**
 
-1. Wniosek o ustalenie lokalizacji inwestycji celu publicznego oraz wniosek o ustalenie warunków zabudowy składa się na formularzu wniosku o ustalenie lokalizacji inwestycji celu publicznego albo warunków zabudowy w:
+1. Wniosek o ustalenie lokalizacji inwestycji celu publicznego albo warunków zabudowy oraz oświadczenie o posiadanym prawie do dysponowania nieruchomością na cele budowlane w rozumieniu art. 3 pkt 11 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane składa się na formularzach w:
 
 - **1)** postaci papierowej albo
 - **2)** formie dokumentu elektronicznego.
 
-2. Minister właściwy do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa określi, w drodze rozporządzenia, wzór formularza wniosku o ustalenie lokalizacji inwestycji celu publicznego albo warunków zabudowy, w tym w formie dokumentu elektronicznego w rozumieniu ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne, mając na względzie łatwość stosowania formularza oraz zapewnienie przejrzystości danych zamieszczanych w formularzu.
+2. Minister właściwy do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa określi, w drodze rozporządzenia, wzory formularzy, o których mowa w ust. 1, w tym w formie dokumentu elektronicznego w rozumieniu przepisów ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne, mając na względzie łatwość stosowania formularzy oraz zapewnienie przejrzystości danych zamieszczanych w formularzach.
 
-3. Minister właściwy do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa udostępnia formularz wniosku o ustalenie lokalizacji inwestycji celu publicznego albo warunków zabudowy w Biuletynie Informacji Publicznej na stronie podmiotowej obsługującego go urzędu.
+3. Minister właściwy do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa udostępnia formularze, o których mowa w ust. 1, w Biuletynie Informacji Publicznej na stronie podmiotowej obsługującego go urzędu.
 
 **Art. 64c.** Decyzja o warunkach zabudowy wygasa po upływie 5 lat od dnia, w którym stała się prawomocna.
 
@@ -1917,7 +1968,9 @@ source: pdf
 
 **Art. 67a.**
 
-1. Organy właściwe do sporządzania projektów aktów planowania przestrzennego tworzą oraz prowadzą, w tym aktualizują i udostępniają, zbiory danych przestrzennych w rozumieniu art. 3 pkt 11 ustawy z dnia 4 marca 2010 r. o infrastrukturze informacji przestrzennej, zwane dalej „zbiorami”. <1a. Czynności, o których mowa w ust. 1, wykonuje się w Rejestrze.>
+1. Organy właściwe do sporządzania projektów aktów planowania przestrzennego tworzą oraz prowadzą, w tym aktualizują i udostępniają, zbiory danych przestrzennych w rozumieniu art. 3 pkt 11 ustawy z dnia 4 marca 2010 r. o infrastrukturze informacji przestrzennej, zwane dalej „zbiorami”.
+
+1a. Czynności, o których mowa w ust. 1, wykonuje się w Rejestrze.
 
 2. Zbiory obejmują dane przestrzenne tworzone dla aktów planowania przestrzennego.
 
@@ -1935,11 +1988,17 @@ source: pdf
 - **2)** lokalizację przestrzenną linii zabudowy w postaci wektorowej w obowiązującym państwowym systemie odniesień przestrzennych;
 - **3)** atrybuty zawierające informacje o obiektach przestrzennych określonych w pkt 1 i 2.
 
-4. Zbiór opisuje się metadanymi infrastruktury informacji przestrzennej w zakresie zagospodarowania przestrzennego. <4a. Metadane, o których mowa w ust. 4, są tworzone, aktualizowane i udostępniane w Rejestrze.>
+4. Zbiór opisuje się metadanymi infrastruktury informacji przestrzennej w zakresie zagospodarowania przestrzennego.
+
+4a. Metadane, o których mowa w ust. 4, są tworzone, aktualizowane i udostępniane w Rejestrze.
 
 5. Dane przestrzenne tworzone dla aktów planowania przestrzennego stanowią załącznik do uchwały przyjmującej akt planowania przestrzennego lub wydanego zarządzenia zastępczego wojewody w sprawie uchwalenia aktu planowania przestrzennego.
 
-**Art. 67b.** Minister właściwy do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa określi, w drodze rozporządzenia, sposób tworzenia oraz prowadzenia, w tym aktualizacji i udostępniania, zbiorów uwzględniający zakres informacyjny, strukturę, format i rozdzielczość przestrzenną danych gromadzonych w zbiorach oraz zakres informacyjny i strukturę metadanych infrastruktury informacji przestrzennej w zakresie zagospodarowania przestrzennego, mając na uwadze zapewnienie spójności i aktualności danych dotyczących aktów, o których mowa w art. 67a ust. 2, oraz zasadę interoperacyjności, o której mowa w przepisach o infrastrukturze informacji przestrzennej. <Rozdział 5b Rejestr Urbanistyczny
+**Art. 67b.** Minister właściwy do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa określi, w drodze rozporządzenia, sposób tworzenia oraz prowadzenia, w tym aktualizacji i udostępniania, zbiorów uwzględniający zakres informacyjny, strukturę, format i rozdzielczość przestrzenną danych gromadzonych w zbiorach oraz zakres informacyjny i strukturę metadanych infrastruktury informacji przestrzennej w zakresie zagospodarowania przestrzennego, mając na uwadze zapewnienie spójności i aktualności danych dotyczących aktów, o których mowa w art. 67a ust. 2, oraz zasadę interoperacyjności, o której mowa w przepisach o infrastrukturze informacji przestrzennej.
+
+**Art. 67c.** (uchylony)
+
+#### Rozdział 5b Rejestr Urbanistyczny
 
 **Art. 67d.**
 
@@ -1972,19 +2031,17 @@ source: pdf
 1. W Rejestrze udostępnia się informacje i dane, o których mowa w art. 67d ust. 1, pochodzące z:
 
 - **1)** uchwał o przystąpieniu do sporządzania aktów planowania przestrzennego oraz gminnego programu rewitalizacji,
-- **2)** wniosków o sporządzenie lub zmianę planów ogólnych lub planów miejscowych oraz wniosków o uchwalenie zintegrowanych planów inwestycyjnych,
+- **2)** wniosków o sporządzenie lub zmianę planów ogólnych lub planów miejscowych, wniosków o uchwalenie zintegrowanych planów inwestycyjnych, zgód na przystąpienie do sporządzenia zintegrowanego planu inwestycyjnego oraz wycofań tych zgód,
 - **3)** diagnoz, o których mowa w art. 4 ust. 1 ustawy z dnia 9 października 2015 r. o rewitalizacji,
 - **4)** uchwał o szczegółowym trybie i harmonogramie opracowania projektu strategii rozwoju gminy lub strategii rozwoju ponadlokalnego,
 - **5)** diagnoz, o których mowa w art. 10a ust. 1 ustawy z dnia 6 grudnia 2006 r. o zasadach prowadzenia polityki rozwoju, przygotowywanych w ramach opracowania projektu strategii rozwoju gminy lub strategii rozwoju ponadlokalnego,
 - **6)** aktów planowania przestrzennego wraz z uzasadnieniem, o ile jego sporządzenie jest wymagane,
-- **7)** uchwał w sprawie wyznaczenia obszarów zdegradowanych i obszarów rewitalizacji, uchwał o przyjęciu gminnych programów rewitalizacji oraz uchwał w sprawie ustanowienia na obszarze rewitalizacji Specjalnej Strefy Rewitalizacji,
-- **8)** uchwał o przyjęciu strategii rozwoju gminy lub strategii rozwoju ponadlokalnego,
-- **9)** wniosków o wydanie decyzji o warunkach zabudowy i zagospodarowania terenu, z wyłączeniem dotyczących inwestycji lokalizowanych na terenach zamkniętych ustalonych przez Ministra Obrony Narodowej decyzją, o której mowa w art. 4 ust. 2a ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne,
-- **10)** decyzji o warunkach zabudowy i zagospodarowania terenu, z wyłączeniem decyzji dotyczących inwestycji lokalizowanych na terenach zamkniętych ustalonych przez Ministra Obrony Narodowej decyzją, o której mowa w art. 4 ust. 2a ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne,
-- **11)** uchwał w sprawie aktualności planu ogólnego oraz planów miejscowych i oceny, o których mowa w art. 22 ustawy z dnia 9 października 2015 r. o rewitalizacji,
-- **12)** zarządzeń zastępczych wojewody w sprawie uchwalenia aktu planowania przestrzennego,
-- **13)** rozstrzygnięć nadzorczych wojewody stwierdzających nieważność aktów planowania przestrzennego,
-- **14)** wyroków sądów administracyjnych dotyczących decyzji o warunkach zabudowy i zagospodarowania terenu oraz aktów planowania przestrzennego – niezwłocznie po sporządzeniu tych dokumentów.
+- **7)** uchwał w sprawie wyznaczenia obszarów zdegradowanych i obszarów rewitalizacji, uchwał o przyjęciu gminnych programów rewitalizacji oraz uchwał w sprawie ustanowienia na obszarze rewitalizacji Specjalnej Strefy Rewitalizacji, 8) uchwał o przyjęciu strategii rozwoju gminy lub strategii rozwoju ponadlokalnego,
+- **9)** wniosków o wydanie decyzji o warunkach zabudowy i zagospodarowania terenu, z wyłączeniem dotyczących inwestycji lokalizowanych na terenach zamkniętych ustalonych przez Ministra Obrony Narodowej decyzją, o której mowa w art. 4 ust. 2a ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne, 10) decyzji o warunkach zabudowy i zagospodarowania terenu, z wyłączeniem decyzji dotyczących inwestycji lokalizowanych na terenach zamkniętych ustalonych przez Ministra Obrony Narodowej decyzją, o której mowa w art. 4 ust. 2a ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne,
+- **11)** uchwał w sprawie aktualności planu ogólnego i planów miejscowych oraz ocen, o których mowa w art. 22 ustawy z dnia 9 października 2015 r. o rewitalizacji,
+- **12)** zarządzeń zastępczych wojewody w sprawie uchwalenia aktu planowania przestrzennego, 13) rozstrzygnięć nadzorczych wojewody stwierdzających nieważność aktów planowania przestrzennego,
+- **14)** wyroków sądów administracyjnych dotyczących decyzji o warunkach zabudowy i zagospodarowania terenu,
+- **15)** wyroków sądów administracyjnych dotyczących aktów planowania przestrzennego – niezwłocznie po sporządzeniu lub otrzymaniu tych dokumentów.
 
 2. W Rejestrze udostępnia się także, na zasadach określonych w ust. 3–5, projekty aktów planowania przestrzennego, gminnych programów rewitalizacji, uchwał w sprawie wyznaczenia obszarów zdegradowanych i obszarów rewitalizacji, uchwał w sprawie ustanowienia na obszarze rewitalizacji Specjalnej Strefy Rewitalizacji oraz strategii rozwoju gminy lub strategii rozwoju ponadlokalnego.
 
@@ -2006,7 +2063,7 @@ source: pdf
 
 1. Organy wytwarzające informacje lub dane podlegające udostępnieniu w Rejestrze wprowadzają te informacje lub te dane do Rejestru.
 
-2. Przepisu ust. 1 nie stosuje się do sądów administracyjnych. W tym przypadku obowiązek, o którym mowa w ust. 1, wykonuje organ, który sporządził zaskarżony akt, a w przypadku decyzji administracyjnych organ właściwy do rozpoznania sprawy w pierwszej instancji.
+2. Przepisu ust. 1 nie stosuje się do sądów administracyjnych i samorządowych kolegiów odwoławczych. W tym przypadku obowiązek, o którym mowa w ust. 1, wykonuje organ, który sporządził zaskarżony akt, a w przypadku decyzji administracyjnych organ właściwy do rozpoznania sprawy w pierwszej instancji.
 
 3. Organy, o których mowa w ust. 1 i 2, mogą upoważnić do wprowadzania do Rejestru informacji lub danych podmioty, które wytworzyły te informacje lub dane.
 

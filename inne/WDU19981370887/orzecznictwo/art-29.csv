@@ -6,6 +6,12 @@ saos_id|date|court|case_number|type|score|saos_url
 108831|2008-12-10|TK|Ts 214/07|Postanowienie|80|https://www.saos.org.pl/judgments/108831
 108830|2008-01-23|TK|Ts 214/07|Postanowienie|80|https://www.saos.org.pl/judgments/108830
 95560|2011-08-02|SN|II UK 5/11|Wyrok|78|https://www.saos.org.pl/judgments/95560
+550550|2026-07-23|SO|III AUa 105/26|Wyrok|56|https://www.saos.org.pl/judgments/550550
+551501|2025-11-26|SO|III AUa 473/25|Wyrok|56|https://www.saos.org.pl/judgments/551501
+548215|2025-10-03|SO|III AUa 301/25|Wyrok|56|https://www.saos.org.pl/judgments/548215
+548207|2025-09-24|SO|III AUa 136/25|Wyrok|56|https://www.saos.org.pl/judgments/548207
+555238|2025-08-13|SO|III AUa 74/25|Wyrok|56|https://www.saos.org.pl/judgments/555238
+550084|2025-03-26|SO|III AUa 1291/21|Wyrok|56|https://www.saos.org.pl/judgments/550084
 504943|2023-01-26|SO|III AUa 371/22|Wyrok|56|https://www.saos.org.pl/judgments/504943
 493181|2023-01-12|SO|III AUa 144/22|Wyrok|56|https://www.saos.org.pl/judgments/493181
 519201|2022-12-20|SO|III AUa 361/22|Wyrok|56|https://www.saos.org.pl/judgments/519201
@@ -89,6 +95,8 @@ saos_id|date|court|case_number|type|score|saos_url
 49395|2014-05-14|SO|V U 1435/13|Wyrok|40|https://www.saos.org.pl/judgments/49395
 9161|2013-03-14|SO|V Ua 7/13|Wyrok|40|https://www.saos.org.pl/judgments/9161
 381708|2018-10-30|SO|VII U 606/18|Postanowienie|31|https://www.saos.org.pl/judgments/381708
+555576|2026-10-26|SO|VIII U 2711/26|Uzasadnienie|27|https://www.saos.org.pl/judgments/555576
+548680|2026-03-30|SO|VIII Ua 79/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/548680
 535199|2025-07-11|SO|VIII U 1789/24|Uzasadnienie|27|https://www.saos.org.pl/judgments/535199
 513908|2024-04-16|SO|VIII U 502/23|Uzasadnienie|27|https://www.saos.org.pl/judgments/513908
 513802|2023-11-27|SO|VIII U 2760/21|Uzasadnienie|27|https://www.saos.org.pl/judgments/513802

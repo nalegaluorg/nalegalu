@@ -2,11 +2,12 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 23 stycznia 2009 r. o wojewodzie i administracji rządowej w województwie*
 
-Łącznie: **33** orzeczeń
-(pominięto 53 orzeczeń sądów rejonowych)
+Łącznie: **34** orzeczeń
+(pominięto 54 orzeczeń sądów rejonowych)
 
-## art. 2 (8)
+## art. 2 (9)
 
+- 2026-03-31 | SO | [I ACa 2227/24](https://www.saos.org.pl/judgments/552944) | Wyrok
 - 2019-06-13 | SO | [I ACa 830/18](https://www.saos.org.pl/judgments/407224) | Wyrok
 - 2018-01-31 | SO | [I ACa 972/17](https://www.saos.org.pl/judgments/356147) | Wyrok
 - 2016-06-14 | SO | [VI ACa 198/16](https://www.saos.org.pl/judgments/252311) | Wyrok

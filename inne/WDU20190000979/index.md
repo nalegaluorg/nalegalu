@@ -22,7 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2019-05-15 |
 | Data wydania | 2019-05-24 |
-| Ostatnia zmiana | 2024-03-14 |
+| Ostatnia zmiana | 2026-08-20 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20190000979) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2019/979/text.pdf) |
 
 sygn. akt SK 26/17 Trybunał Konstytucyjny w składzie: Andrzej Zielonacki – przewodniczący, Grzegorz Jędrejek, Justyn Piskorski, Julia Przyłębska, Stanisław Rymar – sprawozdawca, po rozpoznaniu w trybie art. 92 ust. 1 pkt 1 ustawy z dnia 30 listopada 2016 r. o organizacji i trybie postępowania przed Trybunałem Konstytucyjnym (Dz. U. poz. 2072, ze zm.), na posiedzeniu niejawnym w dniu 15 maja 2019 r., skargi konstytucyjnej spółki Towarzystwo Zakładów Chemicznych „Strem” spółka akcyjna z siedzibą w Konstancinie-Jeziornie o zbadanie zgodności art. 173 § 1 ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2012 r. poz. 270, ze zm.) w zakresie, w jakim nie przewiduje możliwości zaskarżenia skargą kasacyjną postanowienia Naczelnego Sądu Administracyjnego odrzucającego skargę o wznowienie postępowania przed Naczelnym Sądem Administracyjnym, orzekającego po raz pierwszy w tym przedmiocie, z art. 45 ust. 1, z art. 45 ust. 1 w związku z art. 77 ust. 2, z art. 45 ust. 1 w związku z art. 32 ust. 1, z art. 78 w związku z art. 45 ust. 1 oraz z art. 78 w związku z art. 176 ust. 1 i w związku z art. 45 ust. 1 Konstytucji Rzeczypospolitej Polskiej, orzeka:

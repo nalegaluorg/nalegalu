@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 28 kwietnia 1936 r. - Prawo czekowe.*
 
 Łącznie: **30** orzeczeń
-(pominięto 23 orzeczeń sądów rejonowych)
+(pominięto 24 orzeczeń sądów rejonowych)
 
 ## art. 1 (3)
 

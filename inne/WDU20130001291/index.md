@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2013-10-11 |
 | Data wydania | 2013-11-06 |
-| Ostatnia zmiana | 2025-12-12 |
+| Ostatnia zmiana | 2026-12-03 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20130001291) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2013/1291/text.pdf) |
 
 **Art. 1.** Ustawa określa zasady:
@@ -212,7 +212,7 @@ source: pdf
 
 6. Szkolenia inicjuje, organizuje i finansuje ze środków własnych i uzyskanego dofinansowania kosztów szkolenia przedsiębiorca.
 
-7. Przedsiębiorca, kierując pracownika na szkolenie, o którym mowa w ust. 1, zawiera z nim umowę określającą prawa i obowiązki stron. Do zawartej umowy nie stosuje się art. 103 1 –103 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
+7. Przedsiębiorca, kierując pracownika na szkolenie, o którym mowa w ust. 1, zawiera z nim umowę określającą prawa i obowiązki stron. Do zawartej umowy nie stosuje się art. 103 –103 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy.
 
 8. Pracownik, który nie ukończył szkolenia ze swojej winy lub z którym został rozwiązany stosunek pracy w trybie art. 52 ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy, jest obowiązany do zwrotu przedsiębiorcy kosztów szkolenia na zasadach określonych w umowie z przedsiębiorcą, o której mowa w ust. 7.
 

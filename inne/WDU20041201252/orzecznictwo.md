@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 30 kwietnia 2004 r. o świadczeniach przedemerytalnych*
 
-Łącznie: **839** orzeczeń
-(pominięto 553 orzeczeń sądów rejonowych)
+Łącznie: **845** orzeczeń
+(pominięto 557 orzeczeń sądów rejonowych)
 
 ## art. 1 (5)
 
@@ -13,7 +13,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 kwietnia 2004 r. o świadczeniach prz
 - 2015-04-15 | SO | [III AUa 518/14](https://www.saos.org.pl/judgments/158954) | Wyrok
 - 2017-02-27 | SO | [VIII U 710/16](https://www.saos.org.pl/judgments/275145) | Uzasadnienie
 
-## art. 2 (762)
+## art. 2 (766)
 
 - 2006-11-20 | TK | [SK 66/06](https://www.saos.org.pl/judgments/107729) | Wyrok ★
 - 2015-07-02 | SN | [III PZP 4/15](https://www.saos.org.pl/judgments/242928) | Uchwała ★
@@ -40,6 +40,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 kwietnia 2004 r. o świadczeniach prz
 - 2011-09-20 | SN | [I BU 4/11](https://www.saos.org.pl/judgments/95761) | Postanowienie
 - 2009-05-07 | SN | [III BU 5/08](https://www.saos.org.pl/judgments/90172) | Postanowienie
 - 2026-02-05 | SO | [III AUa 311/25](https://www.saos.org.pl/judgments/541993) | Wyrok
+- 2025-08-20 | SO | [III AUa 835/25](https://www.saos.org.pl/judgments/548249) | Wyrok
 - 2025-02-20 | SO | [III AUa 368/24](https://www.saos.org.pl/judgments/538422) | Wyrok
 - 2024-04-18 | SO | [III AUa 291/23](https://www.saos.org.pl/judgments/524076) | Wyrok
 - 2024-04-10 | SO | [III AUa 191/23](https://www.saos.org.pl/judgments/520661) | Wyrok
@@ -498,6 +499,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 kwietnia 2004 r. o świadczeniach prz
 - 2012-04-26 | SO | [III AUa 106/12](https://www.saos.org.pl/judgments/1532) | Wyrok
 - 2012-04-03 | SO | [III AUa 37/12](https://www.saos.org.pl/judgments/1392) | Wyrok
 - 2012-03-22 | SO | [III AUa 41/12](https://www.saos.org.pl/judgments/1483) | Wyrok
+- 2024-08-19 | SO | [III AUa 486/24](https://www.saos.org.pl/judgments/553681) | Uzasadnienie
 - 2021-11-10 | SO | [III AUa 1649/21](https://www.saos.org.pl/judgments/459132) | Uzasadnienie
 - 2021-10-07 | SO | [III AUa 2001/20](https://www.saos.org.pl/judgments/472275) | Uzasadnienie
 - 2021-09-17 | SO | [III AUa 1431/21](https://www.saos.org.pl/judgments/468382) | Uzasadnienie
@@ -625,6 +627,8 @@ Orzeczenia powołujące: *Ustawa z dnia 30 kwietnia 2004 r. o świadczeniach prz
 - 2013-02-12 | SO | [V U 1908/12](https://www.saos.org.pl/judgments/5444) | Wyrok
 - 2013-01-24 | SO | [IV U 2504/12](https://www.saos.org.pl/judgments/7011) | Wyrok
 - 2013-01-23 | SO | [IV U 1559/12](https://www.saos.org.pl/judgments/241033) | Wyrok
+- 2026-05-14 | SO | [VIII U 3460/25](https://www.saos.org.pl/judgments/550504) | Uzasadnienie
+- 2026-02-16 | SO | [VIII U 2295/25](https://www.saos.org.pl/judgments/548600) | Uzasadnienie
 - 2025-12-11 | SO | [VIII U 1872/25](https://www.saos.org.pl/judgments/542829) | Uzasadnienie
 - 2025-07-01 | SO | [VIII U 1017/25](https://www.saos.org.pl/judgments/533798) | Uzasadnienie
 - 2025-05-20 | SO | [VIII U 140/25](https://www.saos.org.pl/judgments/534059) | Uzasadnienie
@@ -853,7 +857,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 kwietnia 2004 r. o świadczeniach prz
 - 2018-11-28 | SO | [VII U 1160/18](https://www.saos.org.pl/judgments/385707) | Wyrok
 - 2016-06-30 | SO | [VII U 1549/15](https://www.saos.org.pl/judgments/240801) | Wyrok
 
-## art. 7 (264)
+## art. 7 (266)
 
 - 2011-04-15 | SN | [I UK 375/10](https://www.saos.org.pl/judgments/94701) | Wyrok ★
 - 2011-09-20 | SN | [I BU 4/11](https://www.saos.org.pl/judgments/95761) | Postanowienie
@@ -1043,6 +1047,8 @@ Orzeczenia powołujące: *Ustawa z dnia 30 kwietnia 2004 r. o świadczeniach prz
 - 2013-10-17 | SO | [IV U 287/13](https://www.saos.org.pl/judgments/26854) | Wyrok
 - 2013-08-22 | SO | [IV U 1492/13](https://www.saos.org.pl/judgments/21590) | Wyrok
 - 2013-04-17 | SO | [IV U 129/13](https://www.saos.org.pl/judgments/12905) | Wyrok
+- 2026-05-14 | SO | [VIII U 3460/25](https://www.saos.org.pl/judgments/550504) | Uzasadnienie
+- 2026-03-12 | SO | [VIII U 3312/25](https://www.saos.org.pl/judgments/549446) | Uzasadnienie
 - 2025-07-01 | SO | [VIII U 1017/25](https://www.saos.org.pl/judgments/533798) | Uzasadnienie
 - 2025-05-20 | SO | [VIII U 140/25](https://www.saos.org.pl/judgments/534059) | Uzasadnienie
 - 2024-06-06 | SO | [VIII U 1654/23](https://www.saos.org.pl/judgments/517696) | Uzasadnienie
@@ -1334,8 +1340,9 @@ Orzeczenia powołujące: *Ustawa z dnia 30 kwietnia 2004 r. o świadczeniach prz
 
 - 2024-04-18 | SO | [III AUa 291/23](https://www.saos.org.pl/judgments/524076) | Wyrok
 
-## (ogólnie) (26)
+## (ogólnie) (27)
 
+- 2025-09-15 | SO | [III AUa 1058/25](https://www.saos.org.pl/judgments/548199) | Wyrok
 - 2022-11-17 | SO | [III AUa 282/22](https://www.saos.org.pl/judgments/478748) | Wyrok
 - 2022-03-02 | SO | [III AUa 845/21](https://www.saos.org.pl/judgments/464013) | Wyrok
 - 2020-05-27 | SO | [III AUa 627/19](https://www.saos.org.pl/judgments/422807) | Wyrok

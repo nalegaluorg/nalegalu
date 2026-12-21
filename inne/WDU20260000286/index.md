@@ -22,8 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-01-16 |
 | Data wydania | 2026-03-09 |
-| Wejście w życie | 2025-12-05 |
-| Ostatnia zmiana | 2026-03-10 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000286) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/286/text.pdf) |
 
 W imieniu Rzeczypospolitej Polskiej PREZYDENT RZECZYPOSPOLITEJ POLSKIEJ podaje do powszechnej wiadomości: Dnia 16 stycznia 2025 roku w Warszawie została podpisana Umowa między Rządem Rzeczypospolitej Polskiej a Rządem Kanady o ochronie informacji niejawnych, w następującym brzmieniu: Po zaznajomieniu się z powyższą Umową, w imieniu Rzeczypospolitej Polskiej oświadczam, że: – została ona uznana za słuszną zarówno w całości, jak i każde z postanowień w niej zawartych, – jest przyjęta, ratyfikowana i potwierdzona, – będzie niezmiennie zachowywana.

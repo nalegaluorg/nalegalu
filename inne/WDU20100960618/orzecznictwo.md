@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 30 kwietnia 2010 r. o instytutach badawczych*
 
-Łącznie: **41** orzeczeń
+Łącznie: **43** orzeczeń
 (pominięto 20 orzeczeń sądów rejonowych)
 
 ## art. 1 (3)
@@ -131,11 +131,13 @@ Orzeczenia powołujące: *Ustawa z dnia 30 kwietnia 2010 r. o instytutach badawc
 
 - 2016-03-02 | SO | [III AUa 972/15](https://www.saos.org.pl/judgments/218543) | Wyrok
 
-## (ogólnie) (5)
+## (ogólnie) (7)
 
 - 2018-07-09 | SO | [I ACa 30/18](https://www.saos.org.pl/judgments/357092) | Wyrok
 - 2018-05-10 | SO | [II AKa 120/18](https://www.saos.org.pl/judgments/345214) | Wyrok
 - 2018-04-05 | SO | [III APa 62/17](https://www.saos.org.pl/judgments/338176) | Wyrok
 - 2014-03-17 | SO | [I ACa 1325/13](https://www.saos.org.pl/judgments/51066) | Wyrok
 - 2013-10-18 | SO | [I ACz 1537/13](https://www.saos.org.pl/judgments/23268) | Postanowienie
+- 2026-06-16 | SO | [VIII Pa 2/26](https://www.saos.org.pl/judgments/548542) | Uzasadnienie
+- 2026-05-14 | SO | [VIII P 32/25](https://www.saos.org.pl/judgments/549426) | Uzasadnienie
 

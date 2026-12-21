@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2023-05-26 |
 | Data wydania | 2023-07-24 |
-| Ostatnia zmiana | 2025-07-31 |
+| Ostatnia zmiana | 2026-08-13 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230001407) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/1407/text.pdf) |
 
 **Art. 1.** Ustawa określa warunki nabywania prawa do kolejnego dodatkowego rocznego świadczenia pieniężnego, zwanego dalej „dodatkowym świadczeniem”, oraz zasady jego wypłaty.

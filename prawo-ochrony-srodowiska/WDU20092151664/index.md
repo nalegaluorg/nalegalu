@@ -52,8 +52,7 @@ source: pdf
 - **7)** koszty gospodarowania odpadami z wypadków, o których mowa w art. 17b ust. 5 ustawy z dnia 27 kwietnia 2001 r. o odpadach;
 - **8)** przedsięwzięcia związane z gospodarką odpadami;
 - **9)** przedsięwzięcia związane z ochroną powierzchni ziemi;
-- **10)** wydatki na prace, o których mowa w art. 7 ust. 2 ustawy z dnia 14 lipca 2000 r. o restrukturyzacji finansowej górnictwa siarki (Dz. U. Nr 74, poz. 856 oraz z 2003 r. Nr 175, poz.
-- **1693)** ;
+- **10)** wydatki na prace, o których mowa w art. 7 ust. 2 ustawy z dnia 14 lipca 2000 r. o restrukturyzacji finansowej górnictwa siarki (Dz. U. Nr 74, poz. 856 oraz z 2003 r. Nr 175, poz. 1693);
 - **11)** badania i upowszechnianie ich wyników oraz postęp techniczny w zakresie ochrony środowiska i gospodarki wodnej;
 - **12)** rozwój przemysłu produkcji środków technicznych i aparatury kontrolno-pomiarowej, służących ochronie środowiska i gospodarce wodnej;
 - **13)** rozwój sieci stacji pomiarowych, laboratoriów i ośrodków przetwarzania informacji, służących badaniu stanu środowiska;
@@ -318,8 +317,7 @@ source: pdf
     - **f)** stacjach demontażu, które uzyskały dofinansowanie,
     - **g)** gminach, które uzyskały dofinansowanie w zakresie zbierania porzuconych pojazdów wycofanych z eksploatacji – w terminie do dnia 30 czerwca następnego roku za poprzedni rok kalendarzowy;
 
-- **5)** sporządzanie i przekazywanie ministrowi właściwemu do spraw środowiska zbiorczej informacji o zgromadzonych wpływach z tytułu opłat, o których mowa w art. 64 ust. 2 i 3 oraz art. 69 ust. 2 ustawy z dnia 29 lipca 2005 r. o zużytym sprzęcie elektrycznym i elektronicznym (Dz. U. Nr 180, poz. 1495, z 2008 r. Nr 223, poz. 1464 oraz z 2009 r. Nr 79, poz.
-- **666)** , oraz kar pieniężnych, o których mowa w art. 80 ust. 1-9 tej ustawy, w terminie do dnia 30 czerwca następnego roku za poprzedni rok kalendarzowy.
+- **5)** sporządzanie i przekazywanie ministrowi właściwemu do spraw środowiska zbiorczej informacji o zgromadzonych wpływach z tytułu opłat, o których mowa w art. 64 ust. 2 i 3 oraz art. 69 ust. 2 ustawy z dnia 29 lipca 2005 r. o zużytym sprzęcie elektrycznym i elektronicznym (Dz. U. Nr 180, poz. 1495, z 2008 r. Nr 223, poz. 1464 oraz z 2009 r. Nr 79, poz. 666), oraz kar pieniężnych, o których mowa w art. 80 ust. 1-9 tej ustawy, w terminie do dnia 30 czerwca następnego roku za poprzedni rok kalendarzowy.
 
 3. Do zadań zarządów wojewódzkich funduszy należy także:
 
@@ -761,8 +759,7 @@ source: pdf
 
 1. Z dniem wejścia w życie niniejszej ustawy:
 
-- **1)** Narodowy Fundusz Ochrony Środowiska i Gospodarki Wodnej, o którym mowa w ustawie zmienianej w art. 1, zwany dalej „Narodowym Funduszem”, staje się państwową osobą prawną w rozumieniu art. 9 pkt 14 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. Nr 157, poz.
-- **1240)** , zwaną dalej „państwową osobą prawną”;
+- **1)** Narodowy Fundusz Ochrony Środowiska i Gospodarki Wodnej, o którym mowa w ustawie zmienianej w art. 1, zwany dalej „Narodowym Funduszem”, staje się państwową osobą prawną w rozumieniu art. 9 pkt 14 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. Nr 157, poz. 1240), zwaną dalej „państwową osobą prawną”;
 - **2)** wojewódzkie fundusze ochrony środowiska i gospodarki wodnej, o których mowa w ustawie zmienianej w art. 1, zwane dalej „wojewódzkimi funduszami”, stają się samorządowymi osobami prawnymi w rozumieniu art. 9 pkt 14 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych, zwanymi dalej „samorządowymi osobami prawnymi”;
 - **3)** mienie, w tym nieruchomości, należności i zobowiązania, w tym nieściągnięte należności i nieuregulowane zobowiązania, Narodowego Funduszu stają się mieniem, należnościami i zobowiązaniami państwowej osoby prawnej;
 - **4)** mienie, w tym nieruchomości, należności i zobowiązania, w tym nieściągnięte należności i nieuregulowane zobowiązania, wojewódzkich funduszy stają się mieniem, należnościami i zobowiązaniami samorządowych osób prawnych;

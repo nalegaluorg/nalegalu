@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-09-01 |
 | Data wydania | 2025-09-04 |
-| Ostatnia zmiana | 2026-05-22 |
+| Ostatnia zmiana | 2026-12-14 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001224) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/1224/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne

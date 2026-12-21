@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2001-04-11 |
 | Data wydania | 2001-05-21 |
-| Ostatnia zmiana | 2026-07-03 |
+| Ostatnia zmiana | 2026-10-08 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20010490509) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2001/509/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -185,10 +185,7 @@ source: pdf
 
 1. Rzecznik patentowy jest obowiązany zachować w tajemnicy wszelkie informacje, które uzyskał w związku z wykonywaniem czynności zawodowych. Rzecznika patentowego nie można zwolnić z obowiązku zachowania tajemnicy zawodowej co do faktów, o których dowiedział się, udzielając pomocy w sprawach własności przemysłowej.
 
-2. Obowiązek zachowania tajemnicy zawodowej nie dotyczy informacji:
-
-- **1)** udostępnianych na podstawie przepisów o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu,
-- **2)** przekazywanych na podstawie przepisów rozdziału 11a działu III ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622) – w zakresie określonym tymi przepisami.
+2. Obowiązek zachowania tajemnicy zawodowej nie dotyczy informacji udostępnianych na podstawie przepisów o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu w zakresie określonym tymi przepisami.
 
 **Art. 14a.**
 

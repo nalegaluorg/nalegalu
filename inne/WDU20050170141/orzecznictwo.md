@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 6 stycznia 2005 r. o mniejszościach narodowych i etnicznych oraz o języku regionalnym*
 
 Łącznie: **3** orzeczeń
-(pominięto 3 orzeczeń sądów rejonowych)
+(pominięto 4 orzeczeń sądów rejonowych)
 
 ## art. 2 (2)
 

@@ -13,6 +13,8 @@ source: pdf
 
 # Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 17 kwietnia 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o związkach zawodowych
 
+*USTAWA z dnia 23 maja 1991 r.*
+
 | Pole | Wartość |
 |---|---|
 | Adres publikacyjny | Dz.U. 2026 poz. 549 |
@@ -22,13 +24,8 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-04-17 |
 | Data wydania | 2026-04-22 |
-| Ostatnia zmiana | 2026-04-23 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000549) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/549/text.pdf) |
-
-1. Na podstawie art. 16 ust. 1 ustawy z dnia 20 lipca 2000 r. o ogłaszaniu aktów normatywnych i niektórych innych aktów prawnych (Dz. U. z 2019 r. poz. 1461) ogłasza się w załączniku do niniejszego obwieszczenia jednolity tekst ustawy z dnia 23 maja 1991 r. o związkach zawodowych (Dz. U. z 2025 r. poz. 440), z uwzględnieniem stanu prawnego na dzień 9 kwietnia 2026 r. oraz zmian wprowadzonych ustawą z dnia 5 listopada 2025 r. o układach zbiorowych pracy i porozumieniach zbiorowych (Dz. U. poz. 1661).
-2. Podany w załączniku do niniejszego obwieszczenia tekst jednolity ustawy nie obejmuje art. 58 ustawy z dnia 5 listopada 2025 r. o układach zbiorowych pracy i porozumieniach zbiorowych (Dz. U. poz. 1661), który stanowi: „ Art. 58. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia, z wyjątkiem art. 41 pkt 2, który wchodzi w życie z dniem 29 listopada 2025 r.”. Marszałek Sejmu: W. Czarzasty
-USTAWA z dnia 23 maja 1991 r.
-o związkach zawodowych
 
 #### Rozdział 1 Przepisy ogólne
 
@@ -248,7 +245,7 @@ o związkach zawodowych
 
 2. Organizacja, o której mowa w ust. 1, przedstawia pracodawcy, co 6 miesięcy – według stanu na dzień 30 czerwca i 31 grudnia – w terminie do 10. dnia miesiąca następującego po tym okresie, informację o liczbie członków, o których mowa w ust. 1, z zastrzeżeniem ust. 3.
 
-3. Organizacja wskazana w ust. 1, która została utworzona w ciągu 6-miesięcznego okresu sprawozdawczego, przedstawia pracodawcy pierwszą informację o liczbie członków – według stanu na dzień złożenia informacji – w terminie 2 miesięcy od dnia utworzenia organizacji związkowej. Przedstawienie informacji w terminie określonym w zdaniu poprzednim nie wyłącza obowiązku złożenia przez tę organizację informacji w terminie, o którym mowa w ust. 2.
+3. Organizacja wskazana w ust. 1, która została utworzona w ciągu 6miesięcznego okresu sprawozdawczego, przedstawia pracodawcy pierwszą informację o liczbie członków – według stanu na dzień złożenia informacji – w terminie 2 miesięcy od dnia utworzenia organizacji związkowej. Przedstawienie informacji w terminie określonym w zdaniu poprzednim nie wyłącza obowiązku złożenia przez tę organizację informacji w terminie, o którym mowa w ust. 2.
 
 4. Informacja, o której mowa w ust. 2 lub 3, jest udostępniana przez pracodawcę do wglądu innej działającej u niego organizacji związkowej na pisemny wniosek tej organizacji.
 
@@ -365,7 +362,7 @@ o związkach zawodowych
 
 **Art. 29.**
 
-1. W razie uzasadnionego podejrzenia, że w zakładzie pracy lub w miejscu wyznaczonym przez pracodawcę do wykonywania pracy zarobkowej występuje zagrożenie dla życia lub zdrowia osób, o których mowa w art. 2 ust. 1 i 4 –6, zakładowa organizacja związkowa może wystąpić do pracodawcy z wnioskiem o przeprowadzenie odpowiednich badań, zawiadamiając o tym równocześnie właściwego okręgowego inspektora pracy. Pracodawca jest obowiązany w terminie 14 dni od dnia otrzymania wniosku zawiadomić zakładową organizację związkową o swoim stanowisku. W razie przeprowadzenia badań, pracodawca niezwłocznie, niepóźniej niż w terminie 7 dni od dnia otrzymania wyników badań, udostępnia te wyniki każdej działającej u niego zakładowej organizacji związkowej wraz z informacją o sposobie i terminie usunięcia stwierdzonego zagrożenia.
+1. W razie uzasadnionego podejrzenia, że w zakładzie pracy lub w miejscu wyznaczonym przez pracodawcę do wykonywania pracy zarobkowej występuje zagrożenie dla życia lub zdrowia osób, o których mowa w art. 2 ust. 1 i 4 – 6, zakładowa organizacja związkowa może wystąpić do pracodawcy z wnioskiem o przeprowadzenie odpowiednich badań, zawiadamiając o tym równocześnie właściwego okręgowego inspektora pracy. Pracodawca jest obowiązany w terminie 14 dni od dnia otrzymania wniosku zawiadomić zakładową organizację związkową o swoim stanowisku. W razie przeprowadzenia badań, pracodawca niezwłocznie, niepóźniej niż w terminie 7 dni od dnia otrzymania wyników badań, udostępnia te wyniki każdej działającej u niego zakładowej organizacji związkowej wraz z informacją o sposobie i terminie usunięcia stwierdzonego zagrożenia.
 
 2. Zawiadomienie zakładowej organizacji związkowej o odrzuceniu wniosku, o którym mowa w ust. 1, lub niezajęcie przez pracodawcę stanowiska wobec tego wniosku w terminie 14 dni od dnia jego złożenia upoważnia zakładową organizację związkową do przeprowadzenia niezbędnych badań na koszt pracodawcy. O zamiarze podjęcia badań, ich zakresie oraz przewidywanych kosztach zakładowa organizacja związkowa zawiadamia pracodawcę na piśmie z co najmniej 14-dniowym wyprzedzeniem.
 
@@ -404,7 +401,9 @@ o związkach zawodowych
 - **3)** dwóm osobom wykonującym pracę zarobkową, jeżeli związek liczy od 501 do 1000 członków zatrudnionych przez pracodawcę;
 - **4)** trzem osobom wykonującym pracę zarobkową, jeżeli związek liczy od 1001 do 2000 członków zatrudnionych przez pracodawcę;
 - **5)** kolejnej osobie wykonującej pracę zarobkową za każdy rozpoczęty nowy tysiąc, jeżeli zakładowa organizacja związkowa liczy ponad 2000 członków zatrudnionych przez pracodawcę;
-- **6)** w niepełnym wymiarze godzin i wtedy może ono być udzielane większej liczbie osób wykonujących pracę zarobkową, zgodnie z zasadami określonymi w pkt 1–5.
+- **6)** w niepełnym wymiarze godzin i wtedy może ono być udzielane większej liczbie osób wykonujących pracę zarobkową, zgodnie z zasadami określonymi w pkt 1–
+
+5.
 
 2. Osobie wykonującej pracę zarobkową w okresie zwolnienia od pracy, o którym mowa w ust. 1, przysługują:
 
@@ -433,7 +432,7 @@ o związkach zawodowych
 
 1. Bezskuteczny upływ terminów, o których mowa w ust. 1 , jest równoznaczny z wyrażeniem zgody przez zarząd zakładowej organizacji związkowej.
 
-1. W przypadku naruszenia przez pracodawcę warunków, o których mowa w ust. 1, innej niż pracownik osobie wykonującej pracę zarobkową przysługuje, niezależnie od wielkości poniesionej szkody, rekompensata w wysokości równej 6-miesięcznemu wynagrodzeniu przysługującemu tej osobie w ostatnim okresie zatrudnienia, a jeżeli wynagrodzenie tej osoby nie jest wypłacane w okresach miesięcznych – w wysokości równej 6-krotności przeciętnego wynagrodzenia miesięcznego w gospodarce narodowej w roku poprzednim, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, na podstawie art. 5 ust. 7 ustawy z dnia 4 marca 1994 r. o zakładowym funduszu świadczeń socjalnych (Dz. U. z 2024 r. poz. 288 oraz z 2026 r. poz. 25). Osoba ta może dochodzić odszkodowania lub zadośćuczynienia przenoszącego wysokość rekompensaty.
+1. W przypadku naruszenia przez pracodawcę warunków, o których mowa w ust. 1, innej niż pracownik osobie wykonującej pracę zarobkową przysługuje, niezależnie od wielkości poniesionej szkody, rekompensata w wysokości równej 6miesięcznemu wynagrodzeniu przysługującemu tej osobie w ostatnim okresie zatrudnienia, a jeżeli wynagrodzenie tej osoby nie jest wypłacane w okresach miesięcznych – w wysokości równej 6-krotności przeciętnego wynagrodzenia miesięcznego w gospodarce narodowej w roku poprzednim, ogłaszanego przez Prezesa Głównego Urzędu Statystycznego w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, na podstawie art. 5 ust. 7 ustawy z dnia 4 marca 1994 r. o zakładowym funduszu świadczeń socjalnych (Dz. U. z 2024 r. poz. 288 oraz z 2026 r. poz. 25). Osoba ta może dochodzić odszkodowania lub zadośćuczynienia przenoszącego wysokość rekompensaty.
 
 1. Przy ustalaniu wysokości wynagrodzenia, o którym mowa w ust. 1 , bierze się pod uwagę przeciętne miesięczne wynagrodzenie z okresu 6 miesięcy poprzedzających dzień rozwiązania, wypowiedzenia lub jednostronnej zmiany stosunku prawnego, a jeżeli inna niż pracownik osoba wykonująca pracę zarobkową świadczyła pracę przez okres krótszy niż 6 miesięcy – przeciętne miesięczne wynagrodzenie z całego okresu jej zatrudnienia.
 
@@ -459,11 +458,13 @@ o związkach zawodowych
 
 9. Ochrona przewidziana w ust. 1 przysługuje osobie wykonującej pracę zarobkową pełniącej z wyboru funkcję związkową poza zakładową organizacją związkową, korzystającej u pracodawcy z urlopu bezpłatnego lub ze zwolnienia z obowiązku świadczenia pracy. Ochrona przysługuje w okresie tego urlopu lub zwolnienia oraz przez rok po upływie tego okresu. Zgodę, o której mowa w ust. 1, wyraża właściwy statutowo organ organizacji związkowej, w której dana osoba pełni albo pełniła tę funkcję.
 
-9. Pracodawca powiadamia na piśmie zarząd zakładowej organizacji związkowej o liczbie osób stanowiących kadrę kierowniczą, o których mowa w ust. 5. Powiadomienie następuje w terminie 7 dni od dnia otrzymania pisemnego wniosku zarządu zakładowej organizacji związkowej.
+9. Pracodawca powiadamia na piśmie zarząd zakładowej organizacji związkowej o liczbie osób stanowiących kadrę kierowniczą, o których mowa w ust. 5. Powiadomienie następuje w terminie 7 dni od dnia otrzymania wniosku zarządu zakładowej organizacji związkowej złożonego na piśmie lub w formie dokumentowej lub elektronicznej.
 
 9. Zarząd zakładowej organizacji związkowej lub komitet założycielski zakładowej organizacji związkowej wskazują pracodawcy na piśmie osoby, których stosunek prawny podlega ochronie, o której mowa w ust. 1, poprzez podanie imienia i nazwiska tych osób, a także czasu trwania ochrony. Zmiany we wskazaniu są dokonywane przez zarząd lub komitet założycielski zakładowej organizacji związkowej na piśmie w terminie 7 dni od dnia zaistnienia zmiany.
 
 10. (uchylony)
+
+**Art. 32¹.** Pracodawca i zakładowa organizacja związkowa w układzie zbiorowym pracy lub porozumieniu mogą przewidzieć przekazywanie informacji, o których mowa w art. 26 ust. 1 i art. 32 ust. 9 zdanie pierwsze, również w formie dokumentowej lub elektronicznej.
 
 **Art. 33.**
 
@@ -496,9 +497,7 @@ o związkach zawodowych
 
 2. Zarząd międzyzakładowej organizacji związkowej przedstawia pracodawcy, który zwolni osobę lub osoby wykonujące pracę zarobkową z obowiązku świadczenia pracy, od pracy zawodowej z zachowaniem prawa do wynagrodzenia lub od pracy z zachowaniem prawa do wynagrodzenia, informacje o liczbie członków tej organizacji zatrudnionych u wszystkich pracodawców objętych działaniem tej organizacji oraz u każdego z tych pracodawców – w przeliczeniu na pełny wymiar czasu pracy, według stanu na ostatni dzień miesiąca.
 
-3. Zarząd międzyzakładowej organizacji związkowej przedstawia informacje, o których mowa w ust. 2, w terminie do
-
-10. dnia miesiąca następującego po miesiącu, w którym nastąpiło zwolnienie osoby lub osób wykonujących pracę zarobkową z obowiązku świadczenia pracy, od pracy zawodowej z zachowaniem prawa do wynagrodzenia lub od pracy z zachowaniem prawa do wynagrodzenia.
+3. Zarząd międzyzakładowej organizacji związkowej przedstawia informacje, o których mowa w ust. 2, w terminie do 10. dnia miesiąca następującego po miesiącu, w którym nastąpiło zwolnienie osoby lub osób wykonujących pracę zarobkową z obowiązku świadczenia pracy, od pracy zawodowej z zachowaniem prawa do wynagrodzenia lub od pracy z zachowaniem prawa do wynagrodzenia.
 
 4. Na potrzeby przeliczenia, o którym mowa w ust. 1 i 2, w przypadku innych niż pracownicy osób wykonujących pracę zarobkową będących członkami międzyzakładowej organizacji związkowej przyjmuje się, że osoby te są zatrudnione w pełnym wymiarze czasu pracy.
 

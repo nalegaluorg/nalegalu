@@ -2,11 +2,12 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 10 lipca 2007 r. o nawozach i nawożeniu*
 
-Łącznie: **14** orzeczeń
+Łącznie: **15** orzeczeń
 (pominięto 3 orzeczeń sądów rejonowych)
 
-## art. 2 (2)
+## art. 2 (3)
 
+- 2024-06-06 | SO | [I AGa 221/22](https://www.saos.org.pl/judgments/555136) | Wyrok
 - 2020-03-03 | SO | [I AGa 127/19](https://www.saos.org.pl/judgments/429753) | Wyrok
 - 2014-02-06 | SO | [I ACa 922/13](https://www.saos.org.pl/judgments/37662) | Wyrok
 
@@ -15,8 +16,9 @@ Orzeczenia powołujące: *Ustawa z dnia 10 lipca 2007 r. o nawozach i nawożeniu
 - 2014-02-06 | SO | [I ACa 922/13](https://www.saos.org.pl/judgments/37662) | Wyrok
 - 2015-05-21 | KIO | [KIO 950/15](https://www.saos.org.pl/judgments/201152) | Wyrok
 
-## art. 4 (2)
+## art. 4 (3)
 
+- 2024-06-06 | SO | [I AGa 221/22](https://www.saos.org.pl/judgments/555136) | Wyrok
 - 2012-04-24 | KIO | [KIO 721/12](https://www.saos.org.pl/judgments/120117) | Wyrok
 - 2010-09-30 | KIO | [KIO 2020/10](https://www.saos.org.pl/judgments/116771) | Wyrok
 

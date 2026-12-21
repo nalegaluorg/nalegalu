@@ -4,6 +4,7 @@ saos_id|date|court|case_number|type|score|saos_url
 80102|2000-11-30|SN|I CKN 970/98|Wyrok|78|https://www.saos.org.pl/judgments/80102
 80011|2000-10-10|SN|V CKN 97/00|Wyrok|78|https://www.saos.org.pl/judgments/80011
 528898|2024-09-09|SO|I AGa 113/23|Wyrok|56|https://www.saos.org.pl/judgments/528898
+555279|2024-06-26|SO|I AGa 81/23|Wyrok|56|https://www.saos.org.pl/judgments/555279
 509896|2023-04-24|SO|V AGa 185/22|Wyrok|56|https://www.saos.org.pl/judgments/509896
 475616|2022-05-20|SO|I AGa 346/21|Wyrok|56|https://www.saos.org.pl/judgments/475616
 454501|2021-12-02|SO|I AGa 4/21|Wyrok|56|https://www.saos.org.pl/judgments/454501
@@ -143,6 +144,7 @@ saos_id|date|court|case_number|type|score|saos_url
 43985|2014-03-12|SO|II Ca 43/14|Wyrok|40|https://www.saos.org.pl/judgments/43985
 144238|2014-02-26|SO|II C 1437/12|Wyrok|40|https://www.saos.org.pl/judgments/144238
 32470|2013-12-06|SO|III C 476/12|Wyrok|40|https://www.saos.org.pl/judgments/32470
+553358|2026-07-14|SO|III Ca 2463/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/553358
 547699|2026-06-15|SO|XIII Ga 960/25|Zarządzenie|27|https://www.saos.org.pl/judgments/547699
 540205|2025-11-14|SO|XIII Ga 353/25|Zarządzenie|27|https://www.saos.org.pl/judgments/540205
 517121|2024-10-23|SO|XIII Ga 500/24|Uzasadnienie|27|https://www.saos.org.pl/judgments/517121

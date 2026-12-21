@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 13 lipca 2006 r. o ochronie roszczeń pracowniczych w razie niewypłacalności pracodawcy*
 
-Łącznie: **579** orzeczeń
-(pominięto 160 orzeczeń sądów rejonowych)
+Łącznie: **589** orzeczeń
+(pominięto 165 orzeczeń sądów rejonowych)
 
 ## art. 1 (2)
 
@@ -131,7 +131,7 @@ Orzeczenia powołujące: *Ustawa z dnia 13 lipca 2006 r. o ochronie roszczeń pr
 - 2016-10-12 | SO | [VIII Pa 62/16](https://www.saos.org.pl/judgments/252768) | Uzasadnienie
 - 2015-06-18 | SO | [VII Pa 93/15](https://www.saos.org.pl/judgments/169903) | Uzasadnienie
 
-## art. 9 (288)
+## art. 9 (292)
 
 - 2012-05-09 | SN | [III UK 94/11](https://www.saos.org.pl/judgments/98013) | Wyrok ★
 - 2015-04-16 | SN | [I UK 470/14](https://www.saos.org.pl/judgments/245415) | Postanowienie
@@ -323,6 +323,10 @@ Orzeczenia powołujące: *Ustawa z dnia 13 lipca 2006 r. o ochronie roszczeń pr
 - 2017-03-23 | SO | [VII U 1133/14](https://www.saos.org.pl/judgments/306675) | Wyrok
 - 2016-06-29 | SO | [IV U 304/16](https://www.saos.org.pl/judgments/317613) | Wyrok
 - 2016-06-07 | SO | [VII U 2676/15](https://www.saos.org.pl/judgments/289378) | Wyrok
+- 2026-02-03 | SO | [VIII U 1742/25](https://www.saos.org.pl/judgments/548581) | Uzasadnienie
+- 2026-02-03 | SO | [VIII U 1580/25](https://www.saos.org.pl/judgments/548576) | Uzasadnienie
+- 2026-02-03 | SO | [VIII U 1314/25](https://www.saos.org.pl/judgments/548567) | Uzasadnienie
+- 2025-11-13 | SO | [VIII U 1136/25](https://www.saos.org.pl/judgments/548555) | Uzasadnienie
 - 2025-10-07 | SO | [VIII U 2479/24](https://www.saos.org.pl/judgments/542666) | Uzasadnienie
 - 2025-10-07 | SO | [VIII U 2743/24](https://www.saos.org.pl/judgments/542496) | Uzasadnienie
 - 2025-07-14 | SO | [VIII U 2445/24](https://www.saos.org.pl/judgments/535210) | Uzasadnienie
@@ -485,7 +489,7 @@ Orzeczenia powołujące: *Ustawa z dnia 13 lipca 2006 r. o ochronie roszczeń pr
 - 2011-03-24 | SN | [I PK 229/10](https://www.saos.org.pl/judgments/94506) | Wyrok ★
 - 2014-07-04 | SO | [VII Pa 170/14](https://www.saos.org.pl/judgments/52866) | Uzasadnienie
 
-## art. 12 (21)
+## art. 12 (22)
 
 - 2009-08-12 | SN | [II PZP 9/09](https://www.saos.org.pl/judgments/90699) | Uchwała ★
 - 2013-10-21 | SN | [II PK 19/13](https://www.saos.org.pl/judgments/103188) | Wyrok ★
@@ -499,6 +503,7 @@ Orzeczenia powołujące: *Ustawa z dnia 13 lipca 2006 r. o ochronie roszczeń pr
 - 2015-11-13 | SO | [I ACa 565/15](https://www.saos.org.pl/judgments/192066) | Wyrok
 - 2019-08-28 | SO | [III APa 73/18](https://www.saos.org.pl/judgments/395989) | Postanowienie
 - 2014-10-28 | SO | [I ACz 1799/14](https://www.saos.org.pl/judgments/68638) | Postanowienie
+- 2025-01-16 | SO | [III AUa 936/22](https://www.saos.org.pl/judgments/553685) | Uzasadnienie
 - 2022-05-12 | SO | [III AUa 1633/21](https://www.saos.org.pl/judgments/469491) | Uzasadnienie
 - 2017-05-10 | SO | [I C 1972/16](https://www.saos.org.pl/judgments/286286) | Wyrok
 - 2016-06-08 | SO | [I C 31/16](https://www.saos.org.pl/judgments/232149) | Wyrok
@@ -648,12 +653,13 @@ Orzeczenia powołujące: *Ustawa z dnia 13 lipca 2006 r. o ochronie roszczeń pr
 - 2016-10-31 | SO | [VIII U 610/16](https://www.saos.org.pl/judgments/252845) | Zarządzenie
 - 2016-03-15 | SO | [VIII U 324/15](https://www.saos.org.pl/judgments/211794) | Zarządzenie
 
-## art. 29 (220)
+## art. 29 (229)
 
 - 2012-06-20 | SN | [I UK 140/12](https://www.saos.org.pl/judgments/98411) | Wyrok ★
 - 2012-05-09 | SN | [III UK 94/11](https://www.saos.org.pl/judgments/98013) | Wyrok ★
 - 2011-03-24 | SN | [I PK 229/10](https://www.saos.org.pl/judgments/94506) | Wyrok ★
 - 2009-11-16 | SN | [II UK 114/09](https://www.saos.org.pl/judgments/165128) | Wyrok ★
+- 2025-06-16 | SO | [III AUa 335/24](https://www.saos.org.pl/judgments/548218) | Wyrok
 - 2025-03-19 | SO | [III AUa 514/24](https://www.saos.org.pl/judgments/532657) | Wyrok
 - 2025-01-15 | SO | [III AUa 58/24](https://www.saos.org.pl/judgments/539092) | Wyrok
 - 2024-08-06 | SO | [III AUa 930/23](https://www.saos.org.pl/judgments/505212) | Wyrok
@@ -815,6 +821,14 @@ Orzeczenia powołujące: *Ustawa z dnia 13 lipca 2006 r. o ochronie roszczeń pr
 - 2013-12-11 | SO | [V U 1666/12](https://www.saos.org.pl/judgments/34140) | Wyrok
 - 2014-11-12 | SO | [IV U 515/14](https://www.saos.org.pl/judgments/312677) | Postanowienie
 - 2014-11-12 | SO | [IV U 515/14](https://www.saos.org.pl/judgments/69817) | Postanowienie
+- 2026-10-12 | SO | [VIII U 3861/25](https://www.saos.org.pl/judgments/554704) | Uzasadnienie
+- 2026-08-24 | SO | [VIII U 3890/25](https://www.saos.org.pl/judgments/550687) | Uzasadnienie
+- 2026-08-12 | SO | [VIII U 3975/25](https://www.saos.org.pl/judgments/550508) | Uzasadnienie
+- 2026-04-07 | SO | [VIII U 3542/25](https://www.saos.org.pl/judgments/549447) | Uzasadnienie
+- 2026-02-03 | SO | [VIII U 1742/25](https://www.saos.org.pl/judgments/548581) | Uzasadnienie
+- 2026-02-03 | SO | [VIII U 1580/25](https://www.saos.org.pl/judgments/548576) | Uzasadnienie
+- 2026-02-03 | SO | [VIII U 1314/25](https://www.saos.org.pl/judgments/548567) | Uzasadnienie
+- 2025-11-13 | SO | [VIII U 1136/25](https://www.saos.org.pl/judgments/548555) | Uzasadnienie
 - 2025-10-07 | SO | [VIII U 2479/24](https://www.saos.org.pl/judgments/542666) | Uzasadnienie
 - 2025-10-07 | SO | [VIII U 2743/24](https://www.saos.org.pl/judgments/542496) | Uzasadnienie
 - 2025-05-12 | SO | [VIII U 4/24](https://www.saos.org.pl/judgments/534481) | Uzasadnienie

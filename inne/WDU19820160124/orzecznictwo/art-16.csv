@@ -74,6 +74,7 @@ saos_id|date|court|case_number|type|score|saos_url
 342994|2017-05-22|SO|I ACa 1196/16|Postanowienie|47|https://www.saos.org.pl/judgments/342994
 65911|2014-10-02|SO|II S 30/14|Postanowienie|47|https://www.saos.org.pl/judgments/65911
 11827|2012-12-13|SO|I ACz 1922/12|Postanowienie|47|https://www.saos.org.pl/judgments/11827
+551250|2026-02-26|SO|II AKa 280/25|Uzasadnienie|42|https://www.saos.org.pl/judgments/551250
 500724|2024-02-26|SO|II AKa 237/23|Uzasadnienie|42|https://www.saos.org.pl/judgments/500724
 518581|2024-02-12|SO|II AKa 494/21|Uzasadnienie|42|https://www.saos.org.pl/judgments/518581
 500666|2024-02-10|SO|II AKa 212/22|Uzasadnienie|42|https://www.saos.org.pl/judgments/500666
@@ -111,6 +112,7 @@ saos_id|date|court|case_number|type|score|saos_url
 450774|2021-07-23|SO|VIII C 629/20|Wyrok|40|https://www.saos.org.pl/judgments/450774
 447873|2021-07-12|SO|IV Ca 893/21|Wyrok|40|https://www.saos.org.pl/judgments/447873
 448859|2021-06-30|SO|II Ca 404/21|Wyrok|40|https://www.saos.org.pl/judgments/448859
+555953|2019-06-28|SO|VI K 58/18|Wyrok|40|https://www.saos.org.pl/judgments/555953
 381753|2019-03-25|SO|IV RC 290/18|Wyrok|40|https://www.saos.org.pl/judgments/381753
 372553|2019-02-07|SO|I C 342/18|Wyrok|40|https://www.saos.org.pl/judgments/372553
 377283|2018-12-28|SO|I C 687/17|Wyrok|40|https://www.saos.org.pl/judgments/377283
@@ -139,6 +141,7 @@ saos_id|date|court|case_number|type|score|saos_url
 455694|2021-06-30|SO|XV Ca 130/19|Postanowienie|31|https://www.saos.org.pl/judgments/455694
 377866|2019-02-01|SO|II Ca 1283/18|Postanowienie|31|https://www.saos.org.pl/judgments/377866
 371442|2019-01-16|SO|IV Kz 15/19|Postanowienie|31|https://www.saos.org.pl/judgments/371442
+554239|2026-07-31|SO|IV Ka 522/26|Uzasadnienie|27|https://www.saos.org.pl/judgments/554239
 540648|2025-12-17|SO|II K 319/25|Uzasadnienie|27|https://www.saos.org.pl/judgments/540648
 529876|2025-02-18|SO|I C 721/24|Zarządzenie|27|https://www.saos.org.pl/judgments/529876
 521120|2025-01-03|SO|I C 1344/24|Zarządzenie|27|https://www.saos.org.pl/judgments/521120

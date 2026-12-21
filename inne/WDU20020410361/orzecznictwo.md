@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 15 marca 2002 r. o ustroju miasta stołecznego Warszawy.*
 
 Łącznie: **30** orzeczeń
-(pominięto 33 orzeczeń sądów rejonowych)
+(pominięto 34 orzeczeń sądów rejonowych)
 
 ## art. 1 (5)
 

@@ -2,12 +2,12 @@
 
 Akty prawne z dziedziny: **Prawo cywilne**.
 
-Łącznie: **138** aktów
+Łącznie: **142** aktów
 
 | Akt | Tytuł | Typ | Status | Orzecznictwo |
 |-----|-------|-----|--------|:---:|
-| [WDU20260000795](WDU20260000795/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 27 maja 2026 | Obwieszczenie | obowiązujący |  |
-| [WDU20260000468](WDU20260000468/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 27 marca 202 | Obwieszczenie | obowiązujący |  |
+| [WDU20260001608](WDU20260001608/index.md) | Ustawa z dnia 8 października 2026 r. o zmianie ustawy - Kodeks postępowania | Ustawa | obowiązujący |  |
+| [WDU20260001046](WDU20260001046/index.md) | Ustawa z dnia 19 czerwca 2026 r. o zmianie ustawy - Kodeks pracy oraz ustaw | Ustawa | obowiązujący |  |
 | [WDU20260000236](WDU20260000236/index.md) | Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 20 lutego 20 | Obwieszczenie | obowiązujący |  |
 | [WDU20260000184](WDU20260000184/index.md) | Ustawa z dnia 23 stycznia 2026 r. o zmianie ustawy o rzeczach znalezionych  | Ustawa | obowiązujący |  |
 | [WDU20250001518](WDU20250001518/index.md) | Ustawa z dnia 9 października 2025 r. o zmianie ustawy - Kodeks postępowania | Ustawa | akt objęty tekstem jednolitym |  |
@@ -35,7 +35,6 @@ Akty prawne z dziedziny: **Prawo cywilne**.
 | [WDU20190002309](WDU20190002309/index.md) | Ustawa z dnia 16 października 2019 r. o zmianie ustawy - Prawo własności pr | Ustawa | obowiązujący |  |
 | [WDU20190002128](WDU20190002128/index.md) | Ustawa z dnia 16 października 2019 r. o zmianie ustawy - Kodeks karny oraz  | Ustawa | obowiązujący |  |
 | [WDU20190002089](WDU20190002089/index.md) | Ustawa z dnia 16 października 2019 r. o zmianie ustawy - Kodeks rodzinny i  | Ustawa | obowiązujący |  |
-| [WDU20190001469](WDU20190001469/index.md) | Ustawa z dnia 4 lipca 2019 r. o zmianie ustawy - Kodeks postępowania cywiln | Ustawa | obowiązujący |  |
 | [WDU20190001146](WDU20190001146/index.md) | Ustawa z dnia 16 maja 2019 r. o zmianie ustawy - Kodeks rodzinny i opiekuńc | Ustawa | obowiązujący |  |
 | [WDU20190000501](WDU20190000501/index.md) | Ustawa z dnia 20 lutego 2019 r. o zmianie ustawy - Prawo własności przemysł | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20190000080](WDU20190000080/index.md) | Ustawa z dnia 6 grudnia 2018 r. o zmianie ustawy - Kodeks cywilny | Ustawa | akt objęty tekstem jednolitym |  |
@@ -53,7 +52,6 @@ Akty prawne z dziedziny: **Prawo cywilne**.
 | [WDU20160001177](WDU20160001177/index.md) | Ustawa z dnia 10 czerwca 2016 r. o zmianie ustawy - Kodeks rodzinny i opiek | Ustawa | obowiązujący |  |
 | [WDU20160000406](WDU20160000406/index.md) | Ustawa z dnia 18 marca 2016 r. o zmianie ustawy - Kodeks rodzinny i opiekuń | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20160000394](WDU20160000394/index.md) | Ustawa z dnia 17 marca 2016 r. o zmianie ustawy o pracownikach sądów i prok | Ustawa | obowiązujący |  |
-| [WDU20150001830](WDU20150001830/index.md) | Ustawa z dnia 9 października 2015 r. o zmianie ustawy o terminach zapłaty w | Ustawa | obowiązujący |  |
 | [WDU20150001615](WDU20150001615/index.md) | Ustawa z dnia 11 września 2015 r. o zmianie ustawy - Prawo własności przemy | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20150001587](WDU20150001587/index.md) | Ustawa z dnia 5 sierpnia 2015 r. o zmianie ustawy o państwowej kompensacie  | Ustawa | obowiązujący |  |
 | [WDU20150001311](WDU20150001311/index.md) | Ustawa z dnia 10 lipca 2015 r. o zmianie ustawy - Kodeks cywilny, ustawy -  | Ustawa | obowiązujący |  |
@@ -70,7 +68,6 @@ Akty prawne z dziedziny: **Prawo cywilne**.
 | [WDU20140000435](WDU20140000435/index.md) | Ustawa z dnia 7 lutego 2014 r. o zmianie ustawy - Kodeks postępowania cywil | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20140000293](WDU20140000293/index.md) | Ustawa z dnia 7 lutego 2014 r. o zmianie ustawy - Kodeks postępowania cywil | Ustawa | akt objęty tekstem jednolitym |  |
 | [WDU20130000880](WDU20130000880/index.md) | Ustawa z dnia 13 czerwca 2013 r. o zmianie ustawy - Kodeks postępowania cyw | Ustawa | akt objęty tekstem jednolitym |  |
-| [WDU20130000654](WDU20130000654/index.md) | Ustawa z dnia 10 maja 2013 r. o zmianie ustawy - Kodeks postępowania cywiln | Ustawa | akt objęty tekstem jednolitym | [tak](WDU20130000654/orzecznictwo.md) |
 | [WDU20112331381](WDU20112331381/index.md) | Ustawa z dnia 16 września 2011 r. o zmianie ustawy - Kodeks postępowania cy | Ustawa | obowiązujący | [tak](WDU20112331381/orzecznictwo.md) |
 | [WDU20112241342](WDU20112241342/index.md) | Ustawa z dnia 31 sierpnia 2011 r. o zmianie ustawy o ochronie praw lokatoró | Ustawa | obowiązujący | [tak](WDU20112241342/orzecznictwo.md) |
 | [WDU20111440854](WDU20111440854/index.md) | Ustawa z dnia 26 maja 2011 r. o zmianie ustawy - Kodeks postępowania cywiln | Ustawa | akt objęty tekstem jednolitym | [tak](WDU20111440854/orzecznictwo.md) |
@@ -138,11 +135,18 @@ Akty prawne z dziedziny: **Prawo cywilne**.
 | [WDU19900550318](WDU19900550318/index.md) | Ustawa z dnia 13 lipca 1990 r. o zmianie ustawy - Kodeks postępowania cywil | Ustawa | obowiązujący | [tak](WDU19900550318/orzecznictwo.md) |
 | [WDU19900530306](WDU19900530306/index.md) | Ustawa z dnia 13 lipca 1990 r. o powołaniu sądów apelacyjnych oraz o zmiani | Ustawa | obowiązujący | [tak](WDU19900530306/orzecznictwo.md) |
 | [WDU19890030011](WDU19890030011/index.md) | Ustawa z dnia 31 stycznia 1989 r. o zmianie ustawy - Kodeks cywilny. | Ustawa | akt objęty tekstem jednolitym | [tak](WDU19890030011/orzecznictwo.md) |
+| [WDU19750450234](WDU19750450234/index.md) | Ustawa z dnia 19 grudnia 1975 r. o zmianie ustawy Kodeks rodzinny i opiekuń | Ustawa | obowiązujący |  |
 | [WDU19640430297](WDU19640430297/index.md) | Ustawa z dnia 17 listopada 1964 r. - Przepisy wprowadzające Kodeks postępow | Ustawa | obowiązujący | [tak](WDU19640430297/orzecznictwo.md) |
 | [WDU19640430296](WDU19640430296/index.md) | Ustawa z dnia 17 listopada 1964 r. - Kodeks postępowania cywilnego. | Ustawa | akt posiada tekst jednolity | [tak](WDU19640430296/orzecznictwo.md) |
 | [WDU19640160094](WDU19640160094/index.md) | Ustawa z dnia 23 kwietnia 1964 r. - Przepisy wprowadzające kodeks cywilny. | Ustawa | obowiązujący | [tak](WDU19640160094/orzecznictwo.md) |
 | [WDU19640160093](WDU19640160093/index.md) | Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny. | Ustawa | akt posiada tekst jednolity | [tak](WDU19640160093/orzecznictwo.md) |
 | [WDU19640090060](WDU19640090060/index.md) | Ustawa z dnia 25 lutego 1964 r. - Przepisy wprowadzające kodeks rodzinny i  | Ustawa | obowiązujący | [tak](WDU19640090060/orzecznictwo.md) |
 | [WDU19640090059](WDU19640090059/index.md) | Ustawa z dnia 25 lutego 1964 r. - Kodeks rodzinny i opiekuńczy. | Ustawa | akt posiada tekst jednolity | [tak](WDU19640090059/orzecznictwo.md) |
+| [WDU19450070028](WDU19450070028/index.md) | Dekret z dnia 16 lutego 1945 r. o zmianie przepisów wprowadzających kodeks  | Dekret | nieobowiązujący - uchylona podstawa prawna |  |
+| [WDU20130000654](WDU20130000654/index.md) | WDU20130000654 |  |  | [tak](WDU20130000654/orzecznictwo.md) |
+| [WDU20150001830](WDU20150001830/index.md) | WDU20150001830 |  |  |  |
+| [WDU20190001469](WDU20190001469/index.md) | WDU20190001469 |  |  |  |
+| [WDU20260000468](WDU20260000468/index.md) | WDU20260000468 |  |  |  |
+| [WDU20260000795](WDU20260000795/index.md) | WDU20260000795 |  |  |  |
 
-*138 aktów • [← Powrót do spisu głównego](../README.md)*
+*142 aktów • [← Powrót do spisu głównego](../README.md)*

@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 15 września 2000 r. Kodeks spółek handlowych.*
 
-Łącznie: **7340** orzeczeń w **1979** artykułach
-(pominięto 5023 orzeczeń sądów rejonowych)
+Łącznie: **7437** orzeczeń w **1983** artykułach
+(pominięto 5111 orzeczeń sądów rejonowych)
 
 Każdy artykuł ma osobny plik CSV z pełną listą orzeczeń.
 Orzeczenia posortowane wg ważności (score 0–100).
@@ -16,12 +16,12 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 1 | 82 | 1 | 57 | 24 | 0 | 1 | [art-1.csv](orzecznictwo/art-1.csv) |
 | art. 1 § 1 | 50 | 8 | 28 | 14 | 9 | 0 | [art-1-par-1.csv](orzecznictwo/art-1-par-1.csv) |
 | art. 1 § 2 | 10 | 5 | 3 | 2 | 6 | 0 | [art-1-par-2.csv](orzecznictwo/art-1-par-2.csv) |
-| art. 2 | 460 | 112 | 255 | 93 | 117 | 0 | [art-2.csv](orzecznictwo/art-2.csv) |
+| art. 2 | 463 | 112 | 257 | 94 | 117 | 0 | [art-2.csv](orzecznictwo/art-2.csv) |
 | art. 2 § 1 | 2 | 1 | 1 | 0 | 1 | 0 | [art-2-par-1.csv](orzecznictwo/art-2-par-1.csv) |
 | art. 2 § 2 | 3 | 0 | 0 | 3 | 0 | 0 | [art-2-par-2.csv](orzecznictwo/art-2-par-2.csv) |
-| art. 3 | 116 | 12 | 77 | 27 | 15 | 0 | [art-3.csv](orzecznictwo/art-3.csv) |
-| art. 4 | 191 | 3 | 93 | 95 | 4 | 1 | [art-4.csv](orzecznictwo/art-4.csv) |
-| art. 4 § 1 | 145 | 16 | 76 | 53 | 19 | 0 | [art-4-par-1.csv](orzecznictwo/art-4-par-1.csv) |
+| art. 3 | 117 | 12 | 78 | 27 | 15 | 0 | [art-3.csv](orzecznictwo/art-3.csv) |
+| art. 4 | 207 | 3 | 103 | 101 | 4 | 1 | [art-4.csv](orzecznictwo/art-4.csv) |
+| art. 4 § 1 | 154 | 16 | 83 | 55 | 19 | 0 | [art-4-par-1.csv](orzecznictwo/art-4-par-1.csv) |
 | art. 4 § 2 | 2 | 0 | 0 | 2 | 0 | 0 | [art-4-par-2.csv](orzecznictwo/art-4-par-2.csv) |
 | art. 4 § 3 | 2 | 1 | 0 | 1 | 1 | 0 | [art-4-par-3.csv](orzecznictwo/art-4-par-3.csv) |
 | art. 4 § 4 | 2 | 1 | 0 | 1 | 1 | 0 | [art-4-par-4.csv](orzecznictwo/art-4-par-4.csv) |
@@ -31,7 +31,7 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 5 § 1 | 1 | 0 | 1 | 0 | 0 | 0 | [art-5-par-1.csv](orzecznictwo/art-5-par-1.csv) |
 | art. 5 § 2 | 3 | 0 | 3 | 0 | 0 | 0 | [art-5-par-2.csv](orzecznictwo/art-5-par-2.csv) |
 | art. 5 § 3 | 6 | 2 | 3 | 1 | 2 | 1 | [art-5-par-3.csv](orzecznictwo/art-5-par-3.csv) |
-| art. 6 | 31 | 2 | 17 | 12 | 3 | 0 | [art-6.csv](orzecznictwo/art-6.csv) |
+| art. 6 | 32 | 2 | 18 | 12 | 3 | 0 | [art-6.csv](orzecznictwo/art-6.csv) |
 | art. 6 § 1 | 6 | 2 | 3 | 1 | 2 | 0 | [art-6-par-1.csv](orzecznictwo/art-6-par-1.csv) |
 | art. 6 § 3 | 4 | 1 | 2 | 1 | 2 | 0 | [art-6-par-3.csv](orzecznictwo/art-6-par-3.csv) |
 | art. 6 § 4 | 2 | 1 | 0 | 1 | 1 | 0 | [art-6-par-4.csv](orzecznictwo/art-6-par-4.csv) |
@@ -40,8 +40,8 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 7 | 20 | 1 | 11 | 8 | 1 | 0 | [art-7.csv](orzecznictwo/art-7.csv) |
 | art. 7 § 1 | 2 | 1 | 0 | 1 | 1 | 0 | [art-7-par-1.csv](orzecznictwo/art-7-par-1.csv) |
 | art. 7 § 3 | 1 | 0 | 1 | 0 | 0 | 0 | [art-7-par-3.csv](orzecznictwo/art-7-par-3.csv) |
-| art. 8 | 100 | 15 | 62 | 23 | 20 | 1 | [art-8.csv](orzecznictwo/art-8.csv) |
-| art. 8 § 1 | 54 | 16 | 28 | 10 | 24 | 0 | [art-8-par-1.csv](orzecznictwo/art-8-par-1.csv) |
+| art. 8 | 102 | 15 | 63 | 24 | 20 | 1 | [art-8.csv](orzecznictwo/art-8.csv) |
+| art. 8 § 1 | 55 | 16 | 29 | 10 | 24 | 0 | [art-8-par-1.csv](orzecznictwo/art-8-par-1.csv) |
 | art. 8 § 2 | 13 | 3 | 8 | 2 | 5 | 0 | [art-8-par-2.csv](orzecznictwo/art-8-par-2.csv) |
 | art. 8 § 112 | 1 | 1 | 0 | 0 | 1 | 0 | [art-8-par-112.csv](orzecznictwo/art-8-par-112.csv) |
 | art. 9 | 36 | 3 | 14 | 19 | 4 | 0 | [art-9.csv](orzecznictwo/art-9.csv) |
@@ -50,23 +50,23 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 10 § 1 | 11 | 0 | 5 | 6 | 0 | 0 | [art-10-par-1.csv](orzecznictwo/art-10-par-1.csv) |
 | art. 10 § 2 | 6 | 0 | 0 | 6 | 0 | 0 | [art-10-par-2.csv](orzecznictwo/art-10-par-2.csv) |
 | art. 10 § 3 | 14 | 1 | 4 | 9 | 1 | 0 | [art-10-par-3.csv](orzecznictwo/art-10-par-3.csv) |
-| art. 11 | 58 | 4 | 34 | 20 | 7 | 0 | [art-11.csv](orzecznictwo/art-11.csv) |
+| art. 11 | 59 | 4 | 35 | 20 | 7 | 0 | [art-11.csv](orzecznictwo/art-11.csv) |
 | art. 11 § 1 | 22 | 10 | 6 | 6 | 11 | 0 | [art-11-par-1.csv](orzecznictwo/art-11-par-1.csv) |
 | art. 11 § 2 | 7 | 2 | 5 | 0 | 4 | 0 | [art-11-par-2.csv](orzecznictwo/art-11-par-2.csv) |
 | art. 11 § 3 | 1 | 0 | 1 | 0 | 0 | 0 | [art-11-par-3.csv](orzecznictwo/art-11-par-3.csv) |
-| art. 12 | 84 | 10 | 46 | 28 | 15 | 1 | [art-12.csv](orzecznictwo/art-12.csv) |
+| art. 12 | 85 | 10 | 46 | 29 | 15 | 1 | [art-12.csv](orzecznictwo/art-12.csv) |
 | art. 12 § 4 | 1 | 0 | 1 | 0 | 0 | 0 | [art-12-par-4.csv](orzecznictwo/art-12-par-4.csv) |
 | art. 13 | 35 | 1 | 17 | 17 | 2 | 0 | [art-13.csv](orzecznictwo/art-13.csv) |
 | art. 13 § 1 | 8 | 0 | 4 | 4 | 0 | 0 | [art-13-par-1.csv](orzecznictwo/art-13-par-1.csv) |
 | art. 13 § 2 | 2 | 0 | 1 | 1 | 0 | 0 | [art-13-par-2.csv](orzecznictwo/art-13-par-2.csv) |
-| art. 14 | 38 | 3 | 22 | 13 | 3 | 0 | [art-14.csv](orzecznictwo/art-14.csv) |
+| art. 14 | 39 | 3 | 23 | 13 | 3 | 0 | [art-14.csv](orzecznictwo/art-14.csv) |
 | art. 14 § 1 | 10 | 3 | 6 | 1 | 4 | 0 | [art-14-par-1.csv](orzecznictwo/art-14-par-1.csv) |
-| art. 14 § 2 | 3 | 1 | 2 | 0 | 1 | 0 | [art-14-par-2.csv](orzecznictwo/art-14-par-2.csv) |
+| art. 14 § 2 | 4 | 1 | 3 | 0 | 1 | 0 | [art-14-par-2.csv](orzecznictwo/art-14-par-2.csv) |
 | art. 14 § 3 | 5 | 1 | 2 | 2 | 1 | 0 | [art-14-par-3.csv](orzecznictwo/art-14-par-3.csv) |
 | art. 14 § 4 | 5 | 1 | 4 | 0 | 1 | 0 | [art-14-par-4.csv](orzecznictwo/art-14-par-4.csv) |
 | art. 14 § 310 | 1 | 0 | 1 | 0 | 0 | 0 | [art-14-par-310.csv](orzecznictwo/art-14-par-310.csv) |
-| art. 15 | 69 | 3 | 43 | 23 | 5 | 0 | [art-15.csv](orzecznictwo/art-15.csv) |
-| art. 15 § 1 | 49 | 9 | 27 | 13 | 10 | 0 | [art-15-par-1.csv](orzecznictwo/art-15-par-1.csv) |
+| art. 15 | 71 | 3 | 44 | 24 | 5 | 0 | [art-15.csv](orzecznictwo/art-15.csv) |
+| art. 15 § 1 | 50 | 9 | 27 | 14 | 10 | 0 | [art-15-par-1.csv](orzecznictwo/art-15-par-1.csv) |
 | art. 15 § 2 | 7 | 0 | 7 | 0 | 0 | 0 | [art-15-par-2.csv](orzecznictwo/art-15-par-2.csv) |
 | art. 15 § 3 | 1 | 1 | 0 | 0 | 1 | 0 | [art-15-par-3.csv](orzecznictwo/art-15-par-3.csv) |
 | art. 15 § 17 | 1 | 0 | 0 | 1 | 0 | 0 | [art-15-par-17.csv](orzecznictwo/art-15-par-17.csv) |
@@ -76,20 +76,20 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 15 § 248 | 1 | 0 | 1 | 0 | 0 | 0 | [art-15-par-248.csv](orzecznictwo/art-15-par-248.csv) |
 | art. 16 | 25 | 2 | 14 | 9 | 2 | 0 | [art-16.csv](orzecznictwo/art-16.csv) |
 | art. 16 § 1 | 1 | 0 | 1 | 0 | 0 | 0 | [art-16-par-1.csv](orzecznictwo/art-16-par-1.csv) |
-| art. 17 | 224 | 31 | 138 | 55 | 37 | 0 | [art-17.csv](orzecznictwo/art-17.csv) |
-| art. 17 § 1 | 191 | 53 | 103 | 35 | 61 | 0 | [art-17-par-1.csv](orzecznictwo/art-17-par-1.csv) |
+| art. 17 | 228 | 31 | 140 | 57 | 37 | 0 | [art-17.csv](orzecznictwo/art-17.csv) |
+| art. 17 § 1 | 193 | 53 | 104 | 36 | 61 | 0 | [art-17-par-1.csv](orzecznictwo/art-17-par-1.csv) |
 | art. 17(1) | 1 | 0 | 1 | 0 | 0 | 0 | [art-171.csv](orzecznictwo/art-171.csv) |
-| art. 17 § 2 | 86 | 25 | 51 | 10 | 29 | 0 | [art-17-par-2.csv](orzecznictwo/art-17-par-2.csv) |
+| art. 17 § 2 | 88 | 25 | 53 | 10 | 29 | 0 | [art-17-par-2.csv](orzecznictwo/art-17-par-2.csv) |
 | art. 17 § 3 | 33 | 10 | 17 | 6 | 11 | 0 | [art-17-par-3.csv](orzecznictwo/art-17-par-3.csv) |
 | art. 17 § 230 | 1 | 0 | 1 | 0 | 0 | 0 | [art-17-par-230.csv](orzecznictwo/art-17-par-230.csv) |
-| art. 18 | 115 | 6 | 57 | 52 | 4 | 3 | [art-18.csv](orzecznictwo/art-18.csv) |
-| art. 18 § 1 | 20 | 4 | 12 | 4 | 3 | 1 | [art-18-par-1.csv](orzecznictwo/art-18-par-1.csv) |
-| art. 18 § 2 | 93 | 6 | 44 | 43 | 5 | 2 | [art-18-par-2.csv](orzecznictwo/art-18-par-2.csv) |
+| art. 18 | 119 | 6 | 60 | 53 | 4 | 3 | [art-18.csv](orzecznictwo/art-18.csv) |
+| art. 18 § 1 | 21 | 4 | 13 | 4 | 3 | 1 | [art-18-par-1.csv](orzecznictwo/art-18-par-1.csv) |
+| art. 18 § 2 | 95 | 6 | 45 | 44 | 5 | 2 | [art-18-par-2.csv](orzecznictwo/art-18-par-2.csv) |
 | art. 18 § 3 | 19 | 2 | 11 | 6 | 2 | 1 | [art-18-par-3.csv](orzecznictwo/art-18-par-3.csv) |
 | art. 18 § 4 | 9 | 2 | 7 | 0 | 2 | 1 | [art-18-par-4.csv](orzecznictwo/art-18-par-4.csv) |
 | art. 19 | 31 | 3 | 17 | 11 | 3 | 0 | [art-19.csv](orzecznictwo/art-19.csv) |
 | art. 19 § 3 | 1 | 0 | 1 | 0 | 0 | 0 | [art-19-par-3.csv](orzecznictwo/art-19-par-3.csv) |
-| art. 20 | 136 | 17 | 86 | 33 | 16 | 1 | [art-20.csv](orzecznictwo/art-20.csv) |
+| art. 20 | 137 | 17 | 87 | 33 | 16 | 1 | [art-20.csv](orzecznictwo/art-20.csv) |
 | art. 21 | 64 | 3 | 39 | 22 | 4 | 0 | [art-21.csv](orzecznictwo/art-21.csv) |
 | art. 21(1) | 1 | 0 | 1 | 0 | 0 | 0 | [art-211.csv](orzecznictwo/art-211.csv) |
 | art. 21 § 1 | 11 | 3 | 4 | 4 | 3 | 0 | [art-21-par-1.csv](orzecznictwo/art-21-par-1.csv) |
@@ -101,9 +101,9 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 21(9) | 1 | 0 | 1 | 0 | 0 | 0 | [art-219.csv](orzecznictwo/art-219.csv) |
 | art. 21(10) | 1 | 0 | 1 | 0 | 0 | 0 | [art-2110.csv](orzecznictwo/art-2110.csv) |
 | art. 21(11) | 1 | 0 | 1 | 0 | 0 | 0 | [art-2111.csv](orzecznictwo/art-2111.csv) |
-| art. 22 | 224 | 11 | 129 | 84 | 11 | 0 | [art-22.csv](orzecznictwo/art-22.csv) |
+| art. 22 | 225 | 11 | 129 | 85 | 11 | 0 | [art-22.csv](orzecznictwo/art-22.csv) |
 | art. 22 § 1 | 26 | 3 | 13 | 10 | 4 | 0 | [art-22-par-1.csv](orzecznictwo/art-22-par-1.csv) |
-| art. 22 § 2 | 201 | 26 | 111 | 64 | 30 | 0 | [art-22-par-2.csv](orzecznictwo/art-22-par-2.csv) |
+| art. 22 § 2 | 202 | 26 | 111 | 65 | 30 | 0 | [art-22-par-2.csv](orzecznictwo/art-22-par-2.csv) |
 | art. 22 § 31 | 6 | 2 | 2 | 2 | 2 | 0 | [art-22-par-31.csv](orzecznictwo/art-22-par-31.csv) |
 | art. 23 | 35 | 0 | 19 | 16 | 2 | 0 | [art-23.csv](orzecznictwo/art-23.csv) |
 | art. 24 | 21 | 2 | 10 | 9 | 2 | 0 | [art-24.csv](orzecznictwo/art-24.csv) |
@@ -138,10 +138,10 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 30 | 43 | 3 | 25 | 15 | 3 | 0 | [art-30.csv](orzecznictwo/art-30.csv) |
 | art. 30 § 1 | 12 | 2 | 6 | 4 | 2 | 0 | [art-30-par-1.csv](orzecznictwo/art-30-par-1.csv) |
 | art. 30 § 2 | 7 | 0 | 4 | 3 | 1 | 0 | [art-30-par-2.csv](orzecznictwo/art-30-par-2.csv) |
-| art. 31 | 219 | 18 | 119 | 82 | 19 | 0 | [art-31.csv](orzecznictwo/art-31.csv) |
+| art. 31 | 220 | 18 | 119 | 83 | 19 | 0 | [art-31.csv](orzecznictwo/art-31.csv) |
 | art. 31 § 1 | 127 | 16 | 62 | 49 | 17 | 0 | [art-31-par-1.csv](orzecznictwo/art-31-par-1.csv) |
 | art. 31 § 2 | 98 | 13 | 57 | 28 | 15 | 0 | [art-31-par-2.csv](orzecznictwo/art-31-par-2.csv) |
-| art. 31 § 3 | 13 | 1 | 7 | 5 | 1 | 0 | [art-31-par-3.csv](orzecznictwo/art-31-par-3.csv) |
+| art. 31 § 3 | 14 | 1 | 7 | 6 | 1 | 0 | [art-31-par-3.csv](orzecznictwo/art-31-par-3.csv) |
 | art. 31 § 22 | 1 | 0 | 0 | 1 | 0 | 0 | [art-31-par-22.csv](orzecznictwo/art-31-par-22.csv) |
 | art. 32 | 37 | 3 | 20 | 14 | 3 | 0 | [art-32.csv](orzecznictwo/art-32.csv) |
 | art. 33 | 24 | 0 | 14 | 10 | 0 | 0 | [art-33.csv](orzecznictwo/art-33.csv) |
@@ -209,36 +209,36 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 57 § 3 | 2 | 0 | 2 | 0 | 0 | 0 | [art-57-par-3.csv](orzecznictwo/art-57-par-3.csv) |
 | art. 57 § 58 | 1 | 0 | 1 | 0 | 0 | 0 | [art-57-par-58.csv](orzecznictwo/art-57-par-58.csv) |
 | art. 57 § 337 | 1 | 0 | 1 | 0 | 0 | 0 | [art-57-par-337.csv](orzecznictwo/art-57-par-337.csv) |
-| art. 58 | 67 | 4 | 39 | 24 | 3 | 1 | [art-58.csv](orzecznictwo/art-58.csv) |
-| art. 58 § 1 | 25 | 1 | 14 | 10 | 1 | 0 | [art-58-par-1.csv](orzecznictwo/art-58-par-1.csv) |
+| art. 58 | 70 | 4 | 40 | 26 | 3 | 1 | [art-58.csv](orzecznictwo/art-58.csv) |
+| art. 58 § 1 | 27 | 1 | 15 | 11 | 1 | 0 | [art-58-par-1.csv](orzecznictwo/art-58-par-1.csv) |
 | art. 58 § 2 | 3 | 2 | 1 | 0 | 2 | 0 | [art-58-par-2.csv](orzecznictwo/art-58-par-2.csv) |
 | art. 58 § 3 | 1 | 0 | 1 | 0 | 0 | 0 | [art-58-par-3.csv](orzecznictwo/art-58-par-3.csv) |
 | art. 59 | 17 | 0 | 8 | 9 | 0 | 0 | [art-59.csv](orzecznictwo/art-59.csv) |
 | art. 60 | 20 | 0 | 9 | 11 | 0 | 0 | [art-60.csv](orzecznictwo/art-60.csv) |
 | art. 60 § 1 | 1 | 0 | 0 | 1 | 0 | 0 | [art-60-par-1.csv](orzecznictwo/art-60-par-1.csv) |
-| art. 61 | 36 | 0 | 20 | 16 | 1 | 0 | [art-61.csv](orzecznictwo/art-61.csv) |
+| art. 61 | 37 | 0 | 21 | 16 | 1 | 0 | [art-61.csv](orzecznictwo/art-61.csv) |
 | art. 61 § 1 | 19 | 1 | 10 | 8 | 1 | 0 | [art-61-par-1.csv](orzecznictwo/art-61-par-1.csv) |
 | art. 61 § 2 | 2 | 0 | 0 | 2 | 0 | 0 | [art-61-par-2.csv](orzecznictwo/art-61-par-2.csv) |
 | art. 61 § 3 | 7 | 0 | 0 | 7 | 0 | 0 | [art-61-par-3.csv](orzecznictwo/art-61-par-3.csv) |
 | art. 62 | 18 | 0 | 9 | 9 | 0 | 0 | [art-62.csv](orzecznictwo/art-62.csv) |
 | art. 62 § 2 | 8 | 1 | 2 | 5 | 1 | 0 | [art-62-par-2.csv](orzecznictwo/art-62-par-2.csv) |
 | art. 62 § 3 | 2 | 0 | 0 | 2 | 0 | 0 | [art-62-par-3.csv](orzecznictwo/art-62-par-3.csv) |
-| art. 63 | 43 | 1 | 22 | 20 | 1 | 0 | [art-63.csv](orzecznictwo/art-63.csv) |
-| art. 63 § 1 | 13 | 0 | 10 | 3 | 0 | 0 | [art-63-par-1.csv](orzecznictwo/art-63-par-1.csv) |
-| art. 63 § 2 | 20 | 3 | 8 | 9 | 2 | 1 | [art-63-par-2.csv](orzecznictwo/art-63-par-2.csv) |
+| art. 63 | 44 | 1 | 22 | 21 | 1 | 0 | [art-63.csv](orzecznictwo/art-63.csv) |
+| art. 63 § 1 | 14 | 0 | 10 | 4 | 0 | 0 | [art-63-par-1.csv](orzecznictwo/art-63-par-1.csv) |
+| art. 63 § 2 | 21 | 3 | 8 | 10 | 2 | 1 | [art-63-par-2.csv](orzecznictwo/art-63-par-2.csv) |
 | art. 63 § 3 | 2 | 0 | 0 | 2 | 0 | 0 | [art-63-par-3.csv](orzecznictwo/art-63-par-3.csv) |
-| art. 64 | 28 | 0 | 12 | 16 | 0 | 0 | [art-64.csv](orzecznictwo/art-64.csv) |
+| art. 64 | 29 | 0 | 12 | 17 | 0 | 0 | [art-64.csv](orzecznictwo/art-64.csv) |
 | art. 64 § 1 | 17 | 0 | 6 | 11 | 0 | 0 | [art-64-par-1.csv](orzecznictwo/art-64-par-1.csv) |
 | art. 64 § 2 | 1 | 0 | 0 | 1 | 0 | 0 | [art-64-par-2.csv](orzecznictwo/art-64-par-2.csv) |
-| art. 65 | 78 | 7 | 50 | 21 | 8 | 0 | [art-65.csv](orzecznictwo/art-65.csv) |
+| art. 65 | 79 | 7 | 50 | 22 | 8 | 0 | [art-65.csv](orzecznictwo/art-65.csv) |
 | art. 65 § 1 | 33 | 3 | 19 | 11 | 3 | 0 | [art-65-par-1.csv](orzecznictwo/art-65-par-1.csv) |
 | art. 65 § 2 | 20 | 1 | 10 | 9 | 1 | 0 | [art-65-par-2.csv](orzecznictwo/art-65-par-2.csv) |
 | art. 65 § 3 | 14 | 1 | 9 | 4 | 1 | 0 | [art-65-par-3.csv](orzecznictwo/art-65-par-3.csv) |
 | art. 65 § 4 | 5 | 1 | 1 | 3 | 1 | 0 | [art-65-par-4.csv](orzecznictwo/art-65-par-4.csv) |
 | art. 65 § 5 | 9 | 3 | 6 | 0 | 3 | 0 | [art-65-par-5.csv](orzecznictwo/art-65-par-5.csv) |
-| art. 66 | 37 | 2 | 22 | 13 | 2 | 0 | [art-66.csv](orzecznictwo/art-66.csv) |
-| art. 67 | 60 | 5 | 34 | 21 | 6 | 0 | [art-67.csv](orzecznictwo/art-67.csv) |
-| art. 67 § 1 | 39 | 5 | 24 | 10 | 7 | 0 | [art-67-par-1.csv](orzecznictwo/art-67-par-1.csv) |
+| art. 66 | 38 | 2 | 22 | 14 | 2 | 0 | [art-66.csv](orzecznictwo/art-66.csv) |
+| art. 67 | 61 | 5 | 35 | 21 | 6 | 0 | [art-67.csv](orzecznictwo/art-67.csv) |
+| art. 67 § 1 | 40 | 5 | 25 | 10 | 7 | 0 | [art-67-par-1.csv](orzecznictwo/art-67-par-1.csv) |
 | art. 67 § 2 | 6 | 0 | 4 | 2 | 0 | 0 | [art-67-par-2.csv](orzecznictwo/art-67-par-2.csv) |
 | art. 67 § 68 | 1 | 0 | 1 | 0 | 0 | 0 | [art-67-par-68.csv](orzecznictwo/art-67-par-68.csv) |
 | art. 67 § 77 | 1 | 0 | 1 | 0 | 0 | 0 | [art-67-par-77.csv](orzecznictwo/art-67-par-77.csv) |
@@ -249,7 +249,7 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 70 § 1 | 3 | 0 | 2 | 1 | 0 | 0 | [art-70-par-1.csv](orzecznictwo/art-70-par-1.csv) |
 | art. 70 § 2 | 1 | 0 | 1 | 0 | 0 | 0 | [art-70-par-2.csv](orzecznictwo/art-70-par-2.csv) |
 | art. 70 § 6 | 1 | 0 | 0 | 1 | 0 | 0 | [art-70-par-6.csv](orzecznictwo/art-70-par-6.csv) |
-| art. 71 | 20 | 1 | 7 | 12 | 1 | 0 | [art-71.csv](orzecznictwo/art-71.csv) |
+| art. 71 | 21 | 1 | 8 | 12 | 1 | 0 | [art-71.csv](orzecznictwo/art-71.csv) |
 | art. 71 § 1 | 2 | 1 | 1 | 0 | 1 | 0 | [art-71-par-1.csv](orzecznictwo/art-71-par-1.csv) |
 | art. 72 | 15 | 0 | 6 | 9 | 0 | 0 | [art-72.csv](orzecznictwo/art-72.csv) |
 | art. 72 § 1 | 1 | 0 | 0 | 1 | 0 | 0 | [art-72-par-1.csv](orzecznictwo/art-72-par-1.csv) |
@@ -258,7 +258,7 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 73 § 2 | 1 | 0 | 1 | 0 | 0 | 0 | [art-73-par-2.csv](orzecznictwo/art-73-par-2.csv) |
 | art. 74 | 17 | 0 | 6 | 11 | 0 | 0 | [art-74.csv](orzecznictwo/art-74.csv) |
 | art. 74 § 1 | 2 | 0 | 0 | 2 | 0 | 0 | [art-74-par-1.csv](orzecznictwo/art-74-par-1.csv) |
-| art. 75 | 18 | 0 | 8 | 10 | 1 | 0 | [art-75.csv](orzecznictwo/art-75.csv) |
+| art. 75 | 19 | 0 | 9 | 10 | 1 | 0 | [art-75.csv](orzecznictwo/art-75.csv) |
 | art. 76 | 14 | 0 | 6 | 8 | 0 | 0 | [art-76.csv](orzecznictwo/art-76.csv) |
 | art. 77 | 32 | 0 | 19 | 13 | 0 | 0 | [art-77.csv](orzecznictwo/art-77.csv) |
 | art. 77 § 1 | 15 | 3 | 7 | 5 | 3 | 0 | [art-77-par-1.csv](orzecznictwo/art-77-par-1.csv) |
@@ -275,9 +275,9 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 82 § 2 | 16 | 1 | 9 | 6 | 1 | 0 | [art-82-par-2.csv](orzecznictwo/art-82-par-2.csv) |
 | art. 82 § 3 | 1 | 0 | 0 | 1 | 0 | 0 | [art-82-par-3.csv](orzecznictwo/art-82-par-3.csv) |
 | art. 83 | 22 | 1 | 13 | 8 | 1 | 0 | [art-83.csv](orzecznictwo/art-83.csv) |
-| art. 84 | 30 | 1 | 13 | 16 | 1 | 0 | [art-84.csv](orzecznictwo/art-84.csv) |
+| art. 84 | 32 | 1 | 15 | 16 | 1 | 0 | [art-84.csv](orzecznictwo/art-84.csv) |
 | art. 84 § 1 | 4 | 0 | 4 | 0 | 0 | 0 | [art-84-par-1.csv](orzecznictwo/art-84-par-1.csv) |
-| art. 84 § 2 | 17 | 3 | 8 | 6 | 4 | 1 | [art-84-par-2.csv](orzecznictwo/art-84-par-2.csv) |
+| art. 84 § 2 | 19 | 3 | 10 | 6 | 4 | 1 | [art-84-par-2.csv](orzecznictwo/art-84-par-2.csv) |
 | art. 85 | 23 | 0 | 14 | 9 | 1 | 0 | [art-85.csv](orzecznictwo/art-85.csv) |
 | art. 85 § 1 | 2 | 0 | 1 | 1 | 0 | 0 | [art-85-par-1.csv](orzecznictwo/art-85-par-1.csv) |
 | art. 85 § 3 | 1 | 0 | 1 | 0 | 0 | 0 | [art-85-par-3.csv](orzecznictwo/art-85-par-3.csv) |
@@ -309,7 +309,7 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 100 | 15 | 0 | 8 | 7 | 0 | 0 | [art-100.csv](orzecznictwo/art-100.csv) |
 | art. 100 § 1 | 1 | 0 | 1 | 0 | 0 | 0 | [art-100-par-1.csv](orzecznictwo/art-100-par-1.csv) |
 | art. 101 | 14 | 0 | 7 | 7 | 0 | 0 | [art-101.csv](orzecznictwo/art-101.csv) |
-| art. 102 | 54 | 8 | 26 | 20 | 10 | 0 | [art-102.csv](orzecznictwo/art-102.csv) |
+| art. 102 | 59 | 8 | 28 | 23 | 10 | 0 | [art-102.csv](orzecznictwo/art-102.csv) |
 | art. 103 | 73 | 4 | 46 | 23 | 5 | 0 | [art-103.csv](orzecznictwo/art-103.csv) |
 | art. 103 § 1 | 31 | 1 | 19 | 11 | 1 | 0 | [art-103-par-1.csv](orzecznictwo/art-103-par-1.csv) |
 | art. 103 § 2 | 2 | 0 | 2 | 0 | 0 | 0 | [art-103-par-2.csv](orzecznictwo/art-103-par-2.csv) |
@@ -317,7 +317,7 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 104 | 6 | 0 | 3 | 3 | 0 | 0 | [art-104.csv](orzecznictwo/art-104.csv) |
 | art. 104 § 1 | 2 | 0 | 1 | 1 | 0 | 0 | [art-104-par-1.csv](orzecznictwo/art-104-par-1.csv) |
 | art. 104 § 3 | 4 | 0 | 2 | 2 | 1 | 0 | [art-104-par-3.csv](orzecznictwo/art-104-par-3.csv) |
-| art. 105 | 17 | 3 | 8 | 6 | 3 | 0 | [art-105.csv](orzecznictwo/art-105.csv) |
+| art. 105 | 18 | 3 | 8 | 7 | 3 | 0 | [art-105.csv](orzecznictwo/art-105.csv) |
 | art. 105 § 2 | 1 | 0 | 1 | 0 | 0 | 0 | [art-105-par-2.csv](orzecznictwo/art-105-par-2.csv) |
 | art. 106 | 8 | 1 | 3 | 4 | 4 | 0 | [art-106.csv](orzecznictwo/art-106.csv) |
 | art. 107 | 7 | 0 | 3 | 4 | 0 | 0 | [art-107.csv](orzecznictwo/art-107.csv) |
@@ -328,38 +328,38 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 108 § 2 | 3 | 0 | 3 | 0 | 0 | 0 | [art-108-par-2.csv](orzecznictwo/art-108-par-2.csv) |
 | art. 108 § 3 | 1 | 0 | 1 | 0 | 0 | 0 | [art-108-par-3.csv](orzecznictwo/art-108-par-3.csv) |
 | art. 108 § 4 | 1 | 0 | 1 | 0 | 0 | 0 | [art-108-par-4.csv](orzecznictwo/art-108-par-4.csv) |
-| art. 109 | 12 | 2 | 7 | 3 | 4 | 0 | [art-109.csv](orzecznictwo/art-109.csv) |
+| art. 109 | 13 | 2 | 8 | 3 | 4 | 0 | [art-109.csv](orzecznictwo/art-109.csv) |
+| art. 109 § 1 | 8 | 2 | 5 | 1 | 2 | 0 | [art-109-par-1.csv](orzecznictwo/art-109-par-1.csv) |
 | art. 109(1) | 2 | 0 | 0 | 2 | 0 | 0 | [art-1091.csv](orzecznictwo/art-1091.csv) |
-| art. 109 § 1 | 7 | 2 | 4 | 1 | 2 | 0 | [art-109-par-1.csv](orzecznictwo/art-109-par-1.csv) |
 | art. 109(1) § 1 | 2 | 0 | 0 | 2 | 0 | 0 | [art-1091-par-1.csv](orzecznictwo/art-1091-par-1.csv) |
 | art. 109 § 2 | 3 | 1 | 2 | 0 | 1 | 0 | [art-109-par-2.csv](orzecznictwo/art-109-par-2.csv) |
 | art. 110 | 8 | 1 | 6 | 1 | 1 | 0 | [art-110.csv](orzecznictwo/art-110.csv) |
 | art. 110 § 1 | 8 | 2 | 5 | 1 | 2 | 0 | [art-110-par-1.csv](orzecznictwo/art-110-par-1.csv) |
-| art. 111 | 15 | 3 | 7 | 5 | 3 | 0 | [art-111.csv](orzecznictwo/art-111.csv) |
+| art. 111 | 16 | 3 | 7 | 6 | 3 | 0 | [art-111.csv](orzecznictwo/art-111.csv) |
 | art. 111 § 2 | 1 | 1 | 0 | 0 | 1 | 0 | [art-111-par-2.csv](orzecznictwo/art-111-par-2.csv) |
-| art. 112 | 14 | 0 | 6 | 8 | 0 | 0 | [art-112.csv](orzecznictwo/art-112.csv) |
-| art. 112 § 1 | 11 | 3 | 1 | 7 | 3 | 0 | [art-112-par-1.csv](orzecznictwo/art-112-par-1.csv) |
-| art. 112 § 2 | 6 | 1 | 1 | 4 | 1 | 0 | [art-112-par-2.csv](orzecznictwo/art-112-par-2.csv) |
+| art. 112 | 15 | 0 | 6 | 9 | 0 | 0 | [art-112.csv](orzecznictwo/art-112.csv) |
+| art. 112 § 1 | 12 | 3 | 1 | 8 | 3 | 0 | [art-112-par-1.csv](orzecznictwo/art-112-par-1.csv) |
+| art. 112 § 2 | 7 | 1 | 1 | 5 | 1 | 0 | [art-112-par-2.csv](orzecznictwo/art-112-par-2.csv) |
 | art. 112 § 3 | 1 | 1 | 0 | 0 | 1 | 0 | [art-112-par-3.csv](orzecznictwo/art-112-par-3.csv) |
-| art. 114 | 11 | 3 | 6 | 2 | 3 | 0 | [art-114.csv](orzecznictwo/art-114.csv) |
+| art. 114 | 12 | 3 | 6 | 3 | 3 | 0 | [art-114.csv](orzecznictwo/art-114.csv) |
 | art. 115 | 5 | 0 | 2 | 3 | 0 | 0 | [art-115.csv](orzecznictwo/art-115.csv) |
 | art. 115 § 1 | 4 | 0 | 1 | 3 | 0 | 0 | [art-115-par-1.csv](orzecznictwo/art-115-par-1.csv) |
-| art. 116 | 26 | 1 | 10 | 15 | 0 | 1 | [art-116.csv](orzecznictwo/art-116.csv) |
-| art. 116 § 1 | 15 | 1 | 4 | 10 | 0 | 1 | [art-116-par-1.csv](orzecznictwo/art-116-par-1.csv) |
-| art. 116 § 2 | 12 | 1 | 2 | 9 | 0 | 1 | [art-116-par-2.csv](orzecznictwo/art-116-par-2.csv) |
-| art. 116 § 3 | 7 | 0 | 1 | 6 | 0 | 0 | [art-116-par-3.csv](orzecznictwo/art-116-par-3.csv) |
-| art. 116 § 4 | 7 | 0 | 1 | 6 | 0 | 0 | [art-116-par-4.csv](orzecznictwo/art-116-par-4.csv) |
-| art. 117 | 28 | 2 | 11 | 15 | 3 | 0 | [art-117.csv](orzecznictwo/art-117.csv) |
-| art. 118 | 5 | 0 | 3 | 2 | 0 | 0 | [art-118.csv](orzecznictwo/art-118.csv) |
+| art. 116 | 27 | 1 | 10 | 16 | 0 | 1 | [art-116.csv](orzecznictwo/art-116.csv) |
+| art. 116 § 1 | 16 | 1 | 4 | 11 | 0 | 1 | [art-116-par-1.csv](orzecznictwo/art-116-par-1.csv) |
+| art. 116 § 2 | 13 | 1 | 2 | 10 | 0 | 1 | [art-116-par-2.csv](orzecznictwo/art-116-par-2.csv) |
+| art. 116 § 3 | 8 | 0 | 1 | 7 | 0 | 0 | [art-116-par-3.csv](orzecznictwo/art-116-par-3.csv) |
+| art. 116 § 4 | 8 | 0 | 1 | 7 | 0 | 0 | [art-116-par-4.csv](orzecznictwo/art-116-par-4.csv) |
+| art. 117 | 29 | 2 | 11 | 16 | 3 | 0 | [art-117.csv](orzecznictwo/art-117.csv) |
+| art. 118 | 6 | 0 | 3 | 3 | 0 | 0 | [art-118.csv](orzecznictwo/art-118.csv) |
 | art. 118 § 1 | 1 | 0 | 1 | 0 | 0 | 0 | [art-118-par-1.csv](orzecznictwo/art-118-par-1.csv) |
-| art. 120 | 18 | 0 | 7 | 11 | 0 | 0 | [art-120.csv](orzecznictwo/art-120.csv) |
+| art. 120 | 20 | 0 | 8 | 12 | 0 | 0 | [art-120.csv](orzecznictwo/art-120.csv) |
 | art. 120 § 1 | 1 | 0 | 0 | 1 | 0 | 0 | [art-120-par-1.csv](orzecznictwo/art-120-par-1.csv) |
 | art. 120 § 2 | 2 | 1 | 0 | 1 | 1 | 0 | [art-120-par-2.csv](orzecznictwo/art-120-par-2.csv) |
 | art. 121 | 9 | 0 | 7 | 2 | 0 | 0 | [art-121.csv](orzecznictwo/art-121.csv) |
 | art. 121 § 1 | 3 | 1 | 2 | 0 | 1 | 0 | [art-121-par-1.csv](orzecznictwo/art-121-par-1.csv) |
 | art. 121 § 2 | 5 | 1 | 3 | 1 | 1 | 0 | [art-121-par-2.csv](orzecznictwo/art-121-par-2.csv) |
-| art. 123 | 12 | 0 | 9 | 3 | 0 | 0 | [art-123.csv](orzecznictwo/art-123.csv) |
-| art. 123 § 1 | 12 | 3 | 7 | 2 | 3 | 0 | [art-123-par-1.csv](orzecznictwo/art-123-par-1.csv) |
+| art. 123 | 13 | 0 | 9 | 4 | 0 | 0 | [art-123.csv](orzecznictwo/art-123.csv) |
+| art. 123 § 1 | 13 | 3 | 7 | 3 | 3 | 0 | [art-123-par-1.csv](orzecznictwo/art-123-par-1.csv) |
 | art. 123 § 3 | 3 | 1 | 2 | 0 | 1 | 0 | [art-123-par-3.csv](orzecznictwo/art-123-par-3.csv) |
 | art. 125 | 4 | 2 | 1 | 1 | 2 | 0 | [art-125.csv](orzecznictwo/art-125.csv) |
 | art. 126 | 22 | 1 | 15 | 6 | 1 | 0 | [art-126.csv](orzecznictwo/art-126.csv) |
@@ -392,7 +392,7 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 142 | 3 | 0 | 3 | 0 | 0 | 0 | [art-142.csv](orzecznictwo/art-142.csv) |
 | art. 142 § 1 | 2 | 0 | 2 | 0 | 0 | 0 | [art-142-par-1.csv](orzecznictwo/art-142-par-1.csv) |
 | art. 143 | 1 | 0 | 1 | 0 | 0 | 0 | [art-143.csv](orzecznictwo/art-143.csv) |
-| art. 144 | 2 | 0 | 2 | 0 | 0 | 0 | [art-144.csv](orzecznictwo/art-144.csv) |
+| art. 144 | 3 | 0 | 3 | 0 | 0 | 0 | [art-144.csv](orzecznictwo/art-144.csv) |
 | art. 145 | 2 | 0 | 1 | 1 | 0 | 0 | [art-145.csv](orzecznictwo/art-145.csv) |
 | art. 145 § 3 | 1 | 0 | 0 | 1 | 0 | 0 | [art-145-par-3.csv](orzecznictwo/art-145-par-3.csv) |
 | art. 146 | 6 | 1 | 3 | 2 | 1 | 0 | [art-146.csv](orzecznictwo/art-146.csv) |
@@ -407,9 +407,9 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 149 | 1 | 0 | 1 | 0 | 0 | 0 | [art-149.csv](orzecznictwo/art-149.csv) |
 | art. 149 § 1 | 1 | 0 | 1 | 0 | 0 | 0 | [art-149-par-1.csv](orzecznictwo/art-149-par-1.csv) |
 | art. 150 | 1 | 0 | 1 | 0 | 0 | 0 | [art-150.csv](orzecznictwo/art-150.csv) |
-| art. 151 | 67 | 2 | 47 | 18 | 2 | 0 | [art-151.csv](orzecznictwo/art-151.csv) |
-| art. 151 § 1 | 29 | 4 | 16 | 9 | 4 | 1 | [art-151-par-1.csv](orzecznictwo/art-151-par-1.csv) |
-| art. 151 § 2 | 2 | 0 | 2 | 0 | 0 | 0 | [art-151-par-2.csv](orzecznictwo/art-151-par-2.csv) |
+| art. 151 | 69 | 2 | 49 | 18 | 2 | 0 | [art-151.csv](orzecznictwo/art-151.csv) |
+| art. 151 § 1 | 30 | 4 | 17 | 9 | 4 | 1 | [art-151-par-1.csv](orzecznictwo/art-151-par-1.csv) |
+| art. 151 § 2 | 3 | 0 | 3 | 0 | 0 | 0 | [art-151-par-2.csv](orzecznictwo/art-151-par-2.csv) |
 | art. 151 § 3 | 18 | 1 | 14 | 3 | 1 | 0 | [art-151-par-3.csv](orzecznictwo/art-151-par-3.csv) |
 | art. 151 § 4 | 27 | 7 | 15 | 5 | 7 | 0 | [art-151-par-4.csv](orzecznictwo/art-151-par-4.csv) |
 | art. 151 § 159 | 2 | 0 | 2 | 0 | 0 | 0 | [art-151-par-159.csv](orzecznictwo/art-151-par-159.csv) |
@@ -422,16 +422,16 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 154 § 2 | 2 | 0 | 1 | 1 | 0 | 0 | [art-154-par-2.csv](orzecznictwo/art-154-par-2.csv) |
 | art. 154 § 3 | 9 | 3 | 5 | 1 | 3 | 0 | [art-154-par-3.csv](orzecznictwo/art-154-par-3.csv) |
 | art. 154 § 4 | 1 | 0 | 1 | 0 | 0 | 0 | [art-154-par-4.csv](orzecznictwo/art-154-par-4.csv) |
-| art. 156 | 30 | 7 | 16 | 7 | 4 | 3 | [art-156.csv](orzecznictwo/art-156.csv) |
+| art. 156 | 32 | 7 | 18 | 7 | 4 | 3 | [art-156.csv](orzecznictwo/art-156.csv) |
 | art. 157 | 18 | 0 | 10 | 8 | 0 | 0 | [art-157.csv](orzecznictwo/art-157.csv) |
 | art. 157 § 1 | 16 | 3 | 8 | 5 | 5 | 0 | [art-157-par-1.csv](orzecznictwo/art-157-par-1.csv) |
 | art. 157 § 2 | 3 | 0 | 1 | 2 | 1 | 0 | [art-157-par-2.csv](orzecznictwo/art-157-par-2.csv) |
 | art. 157 § 3 | 2 | 0 | 2 | 0 | 1 | 0 | [art-157-par-3.csv](orzecznictwo/art-157-par-3.csv) |
-| art. 158 | 18 | 2 | 11 | 5 | 2 | 0 | [art-158.csv](orzecznictwo/art-158.csv) |
-| art. 158 § 1 | 13 | 2 | 6 | 5 | 3 | 0 | [art-158-par-1.csv](orzecznictwo/art-158-par-1.csv) |
+| art. 158 | 20 | 2 | 11 | 7 | 2 | 0 | [art-158.csv](orzecznictwo/art-158.csv) |
+| art. 158 § 1 | 15 | 2 | 6 | 7 | 3 | 0 | [art-158-par-1.csv](orzecznictwo/art-158-par-1.csv) |
 | art. 158 § 2 | 1 | 0 | 1 | 0 | 0 | 0 | [art-158-par-2.csv](orzecznictwo/art-158-par-2.csv) |
 | art. 158 § 12 | 2 | 0 | 1 | 1 | 1 | 0 | [art-158-par-12.csv](orzecznictwo/art-158-par-12.csv) |
-| art. 159 | 31 | 5 | 18 | 8 | 5 | 0 | [art-159.csv](orzecznictwo/art-159.csv) |
+| art. 159 | 32 | 5 | 19 | 8 | 5 | 0 | [art-159.csv](orzecznictwo/art-159.csv) |
 | art. 160 | 14 | 3 | 3 | 8 | 3 | 0 | [art-160.csv](orzecznictwo/art-160.csv) |
 | art. 160 § 1 | 4 | 1 | 0 | 3 | 1 | 0 | [art-160-par-1.csv](orzecznictwo/art-160-par-1.csv) |
 | art. 160 § 2 | 6 | 1 | 1 | 4 | 1 | 0 | [art-160-par-2.csv](orzecznictwo/art-160-par-2.csv) |
@@ -472,8 +472,8 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 173 § 3 | 3 | 1 | 2 | 0 | 1 | 0 | [art-173-par-3.csv](orzecznictwo/art-173-par-3.csv) |
 | art. 173 § 4 | 1 | 1 | 0 | 0 | 1 | 0 | [art-173-par-4.csv](orzecznictwo/art-173-par-4.csv) |
 | art. 173 § 210 | 1 | 0 | 0 | 1 | 0 | 0 | [art-173-par-210.csv](orzecznictwo/art-173-par-210.csv) |
-| art. 174 | 59 | 2 | 40 | 17 | 2 | 0 | [art-174.csv](orzecznictwo/art-174.csv) |
-| art. 174 § 1 | 32 | 5 | 18 | 9 | 5 | 0 | [art-174-par-1.csv](orzecznictwo/art-174-par-1.csv) |
+| art. 174 | 60 | 2 | 41 | 17 | 2 | 0 | [art-174.csv](orzecznictwo/art-174.csv) |
+| art. 174 § 1 | 33 | 5 | 19 | 9 | 5 | 0 | [art-174-par-1.csv](orzecznictwo/art-174-par-1.csv) |
 | art. 174 § 2 | 8 | 1 | 4 | 3 | 1 | 0 | [art-174-par-2.csv](orzecznictwo/art-174-par-2.csv) |
 | art. 174 § 3 | 8 | 3 | 5 | 0 | 3 | 0 | [art-174-par-3.csv](orzecznictwo/art-174-par-3.csv) |
 | art. 174 § 4 | 3 | 0 | 3 | 0 | 0 | 0 | [art-174-par-4.csv](orzecznictwo/art-174-par-4.csv) |
@@ -484,11 +484,11 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 175 | 13 | 1 | 10 | 2 | 1 | 0 | [art-175.csv](orzecznictwo/art-175.csv) |
 | art. 175 § 1 | 6 | 0 | 6 | 0 | 0 | 0 | [art-175-par-1.csv](orzecznictwo/art-175-par-1.csv) |
 | art. 175 § 2 | 1 | 0 | 1 | 0 | 0 | 0 | [art-175-par-2.csv](orzecznictwo/art-175-par-2.csv) |
-| art. 176 | 10 | 0 | 8 | 2 | 0 | 0 | [art-176.csv](orzecznictwo/art-176.csv) |
-| art. 176 § 1 | 5 | 0 | 3 | 2 | 0 | 0 | [art-176-par-1.csv](orzecznictwo/art-176-par-1.csv) |
+| art. 176 | 12 | 0 | 10 | 2 | 0 | 0 | [art-176.csv](orzecznictwo/art-176.csv) |
+| art. 176 § 1 | 6 | 0 | 4 | 2 | 0 | 0 | [art-176-par-1.csv](orzecznictwo/art-176-par-1.csv) |
 | art. 176 § 2 | 2 | 1 | 0 | 1 | 1 | 0 | [art-176-par-2.csv](orzecznictwo/art-176-par-2.csv) |
 | art. 176 § 3 | 1 | 0 | 0 | 1 | 0 | 0 | [art-176-par-3.csv](orzecznictwo/art-176-par-3.csv) |
-| art. 177 | 39 | 4 | 25 | 10 | 4 | 0 | [art-177.csv](orzecznictwo/art-177.csv) |
+| art. 177 | 40 | 4 | 26 | 10 | 4 | 0 | [art-177.csv](orzecznictwo/art-177.csv) |
 | art. 177 § 1 | 18 | 3 | 13 | 2 | 3 | 0 | [art-177-par-1.csv](orzecznictwo/art-177-par-1.csv) |
 | art. 177 § 2 | 6 | 0 | 6 | 0 | 0 | 0 | [art-177-par-2.csv](orzecznictwo/art-177-par-2.csv) |
 | art. 177 § 3 | 1 | 1 | 0 | 0 | 1 | 0 | [art-177-par-3.csv](orzecznictwo/art-177-par-3.csv) |
@@ -502,22 +502,22 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 179 § 2 | 2 | 1 | 0 | 1 | 1 | 0 | [art-179-par-2.csv](orzecznictwo/art-179-par-2.csv) |
 | art. 179 § 3 | 1 | 0 | 0 | 1 | 0 | 0 | [art-179-par-3.csv](orzecznictwo/art-179-par-3.csv) |
 | art. 179 § 4 | 1 | 0 | 1 | 0 | 0 | 0 | [art-179-par-4.csv](orzecznictwo/art-179-par-4.csv) |
-| art. 180 | 102 | 20 | 61 | 21 | 22 | 0 | [art-180.csv](orzecznictwo/art-180.csv) |
+| art. 180 | 104 | 20 | 63 | 21 | 22 | 0 | [art-180.csv](orzecznictwo/art-180.csv) |
 | art. 180 § 1 | 11 | 0 | 6 | 5 | 0 | 0 | [art-180-par-1.csv](orzecznictwo/art-180-par-1.csv) |
-| art. 180 § 2 | 4 | 0 | 3 | 1 | 0 | 0 | [art-180-par-2.csv](orzecznictwo/art-180-par-2.csv) |
+| art. 180 § 2 | 5 | 0 | 4 | 1 | 0 | 0 | [art-180-par-2.csv](orzecznictwo/art-180-par-2.csv) |
 | art. 181 | 3 | 1 | 1 | 1 | 1 | 0 | [art-181.csv](orzecznictwo/art-181.csv) |
 | art. 181 § 1 | 1 | 0 | 0 | 1 | 0 | 0 | [art-181-par-1.csv](orzecznictwo/art-181-par-1.csv) |
-| art. 182 | 75 | 7 | 49 | 19 | 8 | 0 | [art-182.csv](orzecznictwo/art-182.csv) |
-| art. 182 § 1 | 45 | 7 | 27 | 11 | 8 | 0 | [art-182-par-1.csv](orzecznictwo/art-182-par-1.csv) |
+| art. 182 | 76 | 7 | 50 | 19 | 8 | 0 | [art-182.csv](orzecznictwo/art-182.csv) |
+| art. 182 § 1 | 46 | 7 | 28 | 11 | 8 | 0 | [art-182-par-1.csv](orzecznictwo/art-182-par-1.csv) |
 | art. 182 § 2 | 14 | 2 | 10 | 2 | 2 | 0 | [art-182-par-2.csv](orzecznictwo/art-182-par-2.csv) |
-| art. 182 § 3 | 19 | 1 | 10 | 8 | 2 | 0 | [art-182-par-3.csv](orzecznictwo/art-182-par-3.csv) |
+| art. 182 § 3 | 20 | 1 | 11 | 8 | 2 | 0 | [art-182-par-3.csv](orzecznictwo/art-182-par-3.csv) |
 | art. 182 § 4 | 10 | 0 | 9 | 1 | 2 | 0 | [art-182-par-4.csv](orzecznictwo/art-182-par-4.csv) |
 | art. 182 § 5 | 8 | 0 | 6 | 2 | 0 | 0 | [art-182-par-5.csv](orzecznictwo/art-182-par-5.csv) |
 | art. 183 | 18 | 1 | 13 | 4 | 1 | 0 | [art-183.csv](orzecznictwo/art-183.csv) |
 | art. 183 § 1 | 10 | 1 | 7 | 2 | 2 | 0 | [art-183-par-1.csv](orzecznictwo/art-183-par-1.csv) |
-| art. 183(1) | 9 | 2 | 7 | 0 | 4 | 0 | [art-1831.csv](orzecznictwo/art-1831.csv) |
+| art. 183(1) | 10 | 2 | 8 | 0 | 4 | 0 | [art-1831.csv](orzecznictwo/art-1831.csv) |
 | art. 183 § 2 | 2 | 0 | 1 | 1 | 0 | 0 | [art-183-par-2.csv](orzecznictwo/art-183-par-2.csv) |
-| art. 184 | 27 | 5 | 20 | 2 | 5 | 2 | [art-184.csv](orzecznictwo/art-184.csv) |
+| art. 184 | 28 | 5 | 21 | 2 | 5 | 2 | [art-184.csv](orzecznictwo/art-184.csv) |
 | art. 184 § 1 | 15 | 3 | 11 | 1 | 3 | 1 | [art-184-par-1.csv](orzecznictwo/art-184-par-1.csv) |
 | art. 184 § 2 | 3 | 1 | 2 | 0 | 0 | 1 | [art-184-par-2.csv](orzecznictwo/art-184-par-2.csv) |
 | art. 184 § 4 | 1 | 0 | 1 | 0 | 0 | 0 | [art-184-par-4.csv](orzecznictwo/art-184-par-4.csv) |
@@ -530,8 +530,8 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 187 | 42 | 5 | 27 | 10 | 5 | 0 | [art-187.csv](orzecznictwo/art-187.csv) |
 | art. 187 § 1 | 26 | 5 | 15 | 6 | 5 | 0 | [art-187-par-1.csv](orzecznictwo/art-187-par-1.csv) |
 | art. 187 § 2 | 9 | 5 | 2 | 2 | 5 | 0 | [art-187-par-2.csv](orzecznictwo/art-187-par-2.csv) |
-| art. 188 | 37 | 3 | 23 | 11 | 3 | 0 | [art-188.csv](orzecznictwo/art-188.csv) |
-| art. 188 § 1 | 20 | 1 | 12 | 7 | 2 | 0 | [art-188-par-1.csv](orzecznictwo/art-188-par-1.csv) |
+| art. 188 | 38 | 3 | 24 | 11 | 3 | 0 | [art-188.csv](orzecznictwo/art-188.csv) |
+| art. 188 § 1 | 21 | 1 | 13 | 7 | 2 | 0 | [art-188-par-1.csv](orzecznictwo/art-188-par-1.csv) |
 | art. 188 § 2 | 3 | 1 | 2 | 0 | 1 | 0 | [art-188-par-2.csv](orzecznictwo/art-188-par-2.csv) |
 | art. 188 § 3 | 15 | 2 | 7 | 6 | 2 | 0 | [art-188-par-3.csv](orzecznictwo/art-188-par-3.csv) |
 | art. 188 § 4 | 1 | 0 | 1 | 0 | 0 | 0 | [art-188-par-4.csv](orzecznictwo/art-188-par-4.csv) |
@@ -541,7 +541,7 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 189 § 190 | 2 | 0 | 2 | 0 | 0 | 0 | [art-189-par-190.csv](orzecznictwo/art-189-par-190.csv) |
 | art. 189 § 198 | 3 | 0 | 3 | 0 | 0 | 0 | [art-189-par-198.csv](orzecznictwo/art-189-par-198.csv) |
 | art. 190 | 2 | 0 | 2 | 0 | 0 | 0 | [art-190.csv](orzecznictwo/art-190.csv) |
-| art. 191 | 71 | 4 | 55 | 12 | 4 | 0 | [art-191.csv](orzecznictwo/art-191.csv) |
+| art. 191 | 72 | 4 | 56 | 12 | 4 | 0 | [art-191.csv](orzecznictwo/art-191.csv) |
 | art. 191 § 1 | 52 | 8 | 34 | 10 | 8 | 1 | [art-191-par-1.csv](orzecznictwo/art-191-par-1.csv) |
 | art. 191 § 2 | 17 | 4 | 8 | 5 | 3 | 1 | [art-191-par-2.csv](orzecznictwo/art-191-par-2.csv) |
 | art. 191 § 3 | 7 | 2 | 4 | 1 | 2 | 0 | [art-191-par-3.csv](orzecznictwo/art-191-par-3.csv) |
@@ -581,23 +581,23 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 200 § 2 | 1 | 1 | 0 | 0 | 1 | 0 | [art-200-par-2.csv](orzecznictwo/art-200-par-2.csv) |
 | art. 200 § 3 | 1 | 1 | 0 | 0 | 1 | 0 | [art-200-par-3.csv](orzecznictwo/art-200-par-3.csv) |
 | art. 200 § 7 | 1 | 0 | 1 | 0 | 0 | 0 | [art-200-par-7.csv](orzecznictwo/art-200-par-7.csv) |
-| art. 201 | 479 | 23 | 280 | 176 | 29 | 0 | [art-201.csv](orzecznictwo/art-201.csv) |
+| art. 201 | 482 | 23 | 283 | 176 | 29 | 0 | [art-201.csv](orzecznictwo/art-201.csv) |
 | art. 201(0) § 1 | 1 | 1 | 0 | 0 | 1 | 0 | [art-2010-par-1.csv](orzecznictwo/art-2010-par-1.csv) |
-| art. 201 § 1 | 363 | 55 | 193 | 115 | 64 | 0 | [art-201-par-1.csv](orzecznictwo/art-201-par-1.csv) |
-| art. 201 § 2 | 28 | 5 | 16 | 7 | 5 | 0 | [art-201-par-2.csv](orzecznictwo/art-201-par-2.csv) |
+| art. 201 § 1 | 365 | 55 | 195 | 115 | 64 | 0 | [art-201-par-1.csv](orzecznictwo/art-201-par-1.csv) |
+| art. 201 § 2 | 29 | 5 | 17 | 7 | 5 | 0 | [art-201-par-2.csv](orzecznictwo/art-201-par-2.csv) |
 | art. 201 § 3 | 15 | 2 | 6 | 7 | 2 | 0 | [art-201-par-3.csv](orzecznictwo/art-201-par-3.csv) |
 | art. 201 § 4 | 112 | 17 | 45 | 50 | 16 | 1 | [art-201-par-4.csv](orzecznictwo/art-201-par-4.csv) |
-| art. 201 § 5 | 1 | 0 | 0 | 1 | 0 | 0 | [art-201-par-5.csv](orzecznictwo/art-201-par-5.csv) |
+| art. 201 § 5 | 2 | 0 | 1 | 1 | 0 | 0 | [art-201-par-5.csv](orzecznictwo/art-201-par-5.csv) |
 | art. 201 § 204 | 6 | 0 | 3 | 3 | 1 | 0 | [art-201-par-204.csv](orzecznictwo/art-201-par-204.csv) |
 | art. 201 § 207 | 1 | 0 | 1 | 0 | 0 | 0 | [art-201-par-207.csv](orzecznictwo/art-201-par-207.csv) |
 | art. 201 § 208 | 1 | 0 | 1 | 0 | 0 | 0 | [art-201-par-208.csv](orzecznictwo/art-201-par-208.csv) |
 | art. 201 § 212 | 1 | 0 | 1 | 0 | 0 | 0 | [art-201-par-212.csv](orzecznictwo/art-201-par-212.csv) |
-| art. 202 | 220 | 6 | 124 | 90 | 10 | 0 | [art-202.csv](orzecznictwo/art-202.csv) |
-| art. 202 § 1 | 103 | 11 | 48 | 44 | 14 | 0 | [art-202-par-1.csv](orzecznictwo/art-202-par-1.csv) |
-| art. 202 § 2 | 72 | 8 | 35 | 29 | 10 | 0 | [art-202-par-2.csv](orzecznictwo/art-202-par-2.csv) |
+| art. 202 | 224 | 6 | 125 | 93 | 10 | 0 | [art-202.csv](orzecznictwo/art-202.csv) |
+| art. 202 § 1 | 106 | 11 | 49 | 46 | 14 | 0 | [art-202-par-1.csv](orzecznictwo/art-202-par-1.csv) |
+| art. 202 § 2 | 74 | 8 | 36 | 30 | 10 | 0 | [art-202-par-2.csv](orzecznictwo/art-202-par-2.csv) |
 | art. 202 § 3 | 9 | 3 | 3 | 3 | 3 | 0 | [art-202-par-3.csv](orzecznictwo/art-202-par-3.csv) |
 | art. 202 § 4 | 110 | 20 | 51 | 39 | 24 | 0 | [art-202-par-4.csv](orzecznictwo/art-202-par-4.csv) |
-| art. 202 § 5 | 73 | 14 | 37 | 22 | 16 | 0 | [art-202-par-5.csv](orzecznictwo/art-202-par-5.csv) |
+| art. 202 § 5 | 75 | 14 | 37 | 24 | 16 | 0 | [art-202-par-5.csv](orzecznictwo/art-202-par-5.csv) |
 | art. 202 § 6 | 6 | 0 | 2 | 4 | 0 | 0 | [art-202-par-6.csv](orzecznictwo/art-202-par-6.csv) |
 | art. 202 § 7 | 1 | 0 | 1 | 0 | 0 | 0 | [art-202-par-7.csv](orzecznictwo/art-202-par-7.csv) |
 | art. 202 § 10 | 1 | 0 | 1 | 0 | 0 | 0 | [art-202-par-10.csv](orzecznictwo/art-202-par-10.csv) |
@@ -605,21 +605,21 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 202 § 62 | 1 | 0 | 0 | 1 | 0 | 0 | [art-202-par-62.csv](orzecznictwo/art-202-par-62.csv) |
 | art. 202 § 208 | 1 | 0 | 1 | 0 | 0 | 0 | [art-202-par-208.csv](orzecznictwo/art-202-par-208.csv) |
 | art. 202 § 293 | 1 | 0 | 1 | 0 | 0 | 0 | [art-202-par-293.csv](orzecznictwo/art-202-par-293.csv) |
-| art. 203 | 124 | 13 | 68 | 43 | 13 | 1 | [art-203.csv](orzecznictwo/art-203.csv) |
-| art. 203 § 1 | 103 | 27 | 46 | 30 | 29 | 0 | [art-203-par-1.csv](orzecznictwo/art-203-par-1.csv) |
-| art. 203(1) | 7 | 0 | 7 | 0 | 0 | 0 | [art-2031.csv](orzecznictwo/art-2031.csv) |
+| art. 203 | 125 | 13 | 68 | 44 | 13 | 1 | [art-203.csv](orzecznictwo/art-203.csv) |
+| art. 203(1) | 8 | 0 | 8 | 0 | 0 | 0 | [art-2031.csv](orzecznictwo/art-2031.csv) |
+| art. 203 § 1 | 104 | 27 | 46 | 31 | 29 | 0 | [art-203-par-1.csv](orzecznictwo/art-203-par-1.csv) |
 | art. 203 § 2 | 7 | 2 | 3 | 2 | 2 | 0 | [art-203-par-2.csv](orzecznictwo/art-203-par-2.csv) |
 | art. 203 § 3 | 6 | 4 | 2 | 0 | 3 | 1 | [art-203-par-3.csv](orzecznictwo/art-203-par-3.csv) |
 | art. 203 § 4 | 1 | 0 | 1 | 0 | 0 | 0 | [art-203-par-4.csv](orzecznictwo/art-203-par-4.csv) |
 | art. 203 § 16 | 1 | 0 | 1 | 0 | 0 | 0 | [art-203-par-16.csv](orzecznictwo/art-203-par-16.csv) |
 | art. 203 § 203 | 1 | 0 | 1 | 0 | 0 | 0 | [art-203-par-203.csv](orzecznictwo/art-203-par-203.csv) |
-| art. 204 | 150 | 13 | 93 | 44 | 18 | 0 | [art-204.csv](orzecznictwo/art-204.csv) |
+| art. 204 | 152 | 13 | 95 | 44 | 18 | 0 | [art-204.csv](orzecznictwo/art-204.csv) |
 | art. 204 § 1 | 89 | 9 | 47 | 33 | 13 | 0 | [art-204-par-1.csv](orzecznictwo/art-204-par-1.csv) |
-| art. 204 § 2 | 30 | 4 | 12 | 14 | 6 | 0 | [art-204-par-2.csv](orzecznictwo/art-204-par-2.csv) |
+| art. 204 § 2 | 31 | 4 | 13 | 14 | 6 | 0 | [art-204-par-2.csv](orzecznictwo/art-204-par-2.csv) |
 | art. 204 § 4 | 1 | 1 | 0 | 0 | 1 | 0 | [art-204-par-4.csv](orzecznictwo/art-204-par-4.csv) |
-| art. 205 | 175 | 14 | 104 | 57 | 17 | 0 | [art-205.csv](orzecznictwo/art-205.csv) |
+| art. 205 | 176 | 14 | 105 | 57 | 17 | 0 | [art-205.csv](orzecznictwo/art-205.csv) |
 | art. 205 § 1 | 112 | 25 | 57 | 30 | 34 | 0 | [art-205-par-1.csv](orzecznictwo/art-205-par-1.csv) |
-| art. 205 § 2 | 42 | 7 | 23 | 12 | 7 | 0 | [art-205-par-2.csv](orzecznictwo/art-205-par-2.csv) |
+| art. 205 § 2 | 43 | 7 | 24 | 12 | 7 | 0 | [art-205-par-2.csv](orzecznictwo/art-205-par-2.csv) |
 | art. 205 § 3 | 11 | 2 | 5 | 4 | 3 | 0 | [art-205-par-3.csv](orzecznictwo/art-205-par-3.csv) |
 | art. 205 § 4 | 1 | 0 | 0 | 1 | 0 | 0 | [art-205-par-4.csv](orzecznictwo/art-205-par-4.csv) |
 | art. 205 § 5 | 1 | 0 | 0 | 1 | 0 | 0 | [art-205-par-5.csv](orzecznictwo/art-205-par-5.csv) |
@@ -639,9 +639,11 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 208 § 7 | 8 | 2 | 5 | 1 | 2 | 0 | [art-208-par-7.csv](orzecznictwo/art-208-par-7.csv) |
 | art. 208 § 8 | 4 | 0 | 4 | 0 | 0 | 0 | [art-208-par-8.csv](orzecznictwo/art-208-par-8.csv) |
 | art. 209 | 77 | 7 | 48 | 22 | 11 | 0 | [art-209.csv](orzecznictwo/art-209.csv) |
+| art. 209(1) | 1 | 0 | 1 | 0 | 0 | 0 | [art-2091.csv](orzecznictwo/art-2091.csv) |
 | art. 209 § 1 | 1 | 0 | 1 | 0 | 0 | 0 | [art-209-par-1.csv](orzecznictwo/art-209-par-1.csv) |
-| art. 210 | 596 | 67 | 308 | 221 | 76 | 2 | [art-210.csv](orzecznictwo/art-210.csv) |
-| art. 210 § 1 | 432 | 66 | 205 | 161 | 70 | 1 | [art-210-par-1.csv](orzecznictwo/art-210-par-1.csv) |
+| art. 209(1) § 1 | 1 | 0 | 1 | 0 | 0 | 0 | [art-2091-par-1.csv](orzecznictwo/art-2091-par-1.csv) |
+| art. 210 | 603 | 67 | 311 | 225 | 76 | 2 | [art-210.csv](orzecznictwo/art-210.csv) |
+| art. 210 § 1 | 438 | 66 | 207 | 165 | 70 | 1 | [art-210-par-1.csv](orzecznictwo/art-210-par-1.csv) |
 | art. 210 § 2 | 65 | 7 | 29 | 29 | 7 | 0 | [art-210-par-2.csv](orzecznictwo/art-210-par-2.csv) |
 | art. 210 § 4 | 1 | 0 | 0 | 1 | 0 | 0 | [art-210-par-4.csv](orzecznictwo/art-210-par-4.csv) |
 | art. 210 § 211 | 1 | 0 | 1 | 0 | 0 | 0 | [art-210-par-211.csv](orzecznictwo/art-210-par-211.csv) |
@@ -650,7 +652,7 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 211 | 73 | 9 | 46 | 18 | 10 | 0 | [art-211.csv](orzecznictwo/art-211.csv) |
 | art. 211 § 1 | 22 | 3 | 15 | 4 | 4 | 0 | [art-211-par-1.csv](orzecznictwo/art-211-par-1.csv) |
 | art. 211 § 2 | 4 | 0 | 4 | 0 | 0 | 0 | [art-211-par-2.csv](orzecznictwo/art-211-par-2.csv) |
-| art. 212 | 114 | 4 | 66 | 44 | 4 | 0 | [art-212.csv](orzecznictwo/art-212.csv) |
+| art. 212 | 115 | 4 | 67 | 44 | 4 | 0 | [art-212.csv](orzecznictwo/art-212.csv) |
 | art. 212 § 1 | 48 | 4 | 29 | 15 | 5 | 0 | [art-212-par-1.csv](orzecznictwo/art-212-par-1.csv) |
 | art. 212 § 2 | 23 | 0 | 13 | 10 | 0 | 0 | [art-212-par-2.csv](orzecznictwo/art-212-par-2.csv) |
 | art. 212 § 3 | 12 | 1 | 7 | 4 | 2 | 0 | [art-212-par-3.csv](orzecznictwo/art-212-par-3.csv) |
@@ -710,13 +712,13 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 226 | 3 | 0 | 1 | 2 | 0 | 0 | [art-226.csv](orzecznictwo/art-226.csv) |
 | art. 226 § 3 | 1 | 0 | 1 | 0 | 0 | 0 | [art-226-par-3.csv](orzecznictwo/art-226-par-3.csv) |
 | art. 226 § 4 | 1 | 0 | 1 | 0 | 1 | 0 | [art-226-par-4.csv](orzecznictwo/art-226-par-4.csv) |
-| art. 227 | 75 | 5 | 46 | 24 | 5 | 0 | [art-227.csv](orzecznictwo/art-227.csv) |
+| art. 227 | 76 | 5 | 46 | 25 | 5 | 0 | [art-227.csv](orzecznictwo/art-227.csv) |
 | art. 227 § 1 | 28 | 5 | 17 | 6 | 6 | 0 | [art-227-par-1.csv](orzecznictwo/art-227-par-1.csv) |
 | art. 227 § 2 | 34 | 7 | 18 | 9 | 7 | 0 | [art-227-par-2.csv](orzecznictwo/art-227-par-2.csv) |
 | art. 227 § 235 | 1 | 0 | 1 | 0 | 0 | 0 | [art-227-par-235.csv](orzecznictwo/art-227-par-235.csv) |
 | art. 227 § 238 | 1 | 1 | 0 | 0 | 1 | 0 | [art-227-par-238.csv](orzecznictwo/art-227-par-238.csv) |
 | art. 227 § 242 | 1 | 1 | 0 | 0 | 1 | 0 | [art-227-par-242.csv](orzecznictwo/art-227-par-242.csv) |
-| art. 228 | 205 | 24 | 142 | 39 | 34 | 0 | [art-228.csv](orzecznictwo/art-228.csv) |
+| art. 228 | 206 | 24 | 143 | 39 | 34 | 0 | [art-228.csv](orzecznictwo/art-228.csv) |
 | art. 228 § 1 | 7 | 0 | 6 | 1 | 1 | 0 | [art-228-par-1.csv](orzecznictwo/art-228-par-1.csv) |
 | art. 228(1) | 1 | 0 | 0 | 1 | 0 | 0 | [art-2281.csv](orzecznictwo/art-2281.csv) |
 | art. 228 § 2 | 9 | 2 | 6 | 1 | 2 | 0 | [art-228-par-2.csv](orzecznictwo/art-228-par-2.csv) |
@@ -737,8 +739,8 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 234 | 16 | 1 | 8 | 7 | 1 | 0 | [art-234.csv](orzecznictwo/art-234.csv) |
 | art. 234 § 1 | 3 | 1 | 1 | 1 | 1 | 0 | [art-234-par-1.csv](orzecznictwo/art-234-par-1.csv) |
 | art. 234 § 2 | 2 | 0 | 1 | 1 | 0 | 0 | [art-234-par-2.csv](orzecznictwo/art-234-par-2.csv) |
-| art. 235 | 76 | 7 | 44 | 25 | 7 | 0 | [art-235.csv](orzecznictwo/art-235.csv) |
-| art. 235 § 1 | 62 | 8 | 35 | 19 | 8 | 0 | [art-235-par-1.csv](orzecznictwo/art-235-par-1.csv) |
+| art. 235 | 77 | 7 | 45 | 25 | 7 | 0 | [art-235.csv](orzecznictwo/art-235.csv) |
+| art. 235 § 1 | 63 | 8 | 36 | 19 | 8 | 0 | [art-235-par-1.csv](orzecznictwo/art-235-par-1.csv) |
 | art. 235 § 2 | 11 | 1 | 7 | 3 | 1 | 0 | [art-235-par-2.csv](orzecznictwo/art-235-par-2.csv) |
 | art. 235 § 3 | 10 | 3 | 5 | 2 | 3 | 0 | [art-235-par-3.csv](orzecznictwo/art-235-par-3.csv) |
 | art. 235 § 238 | 2 | 1 | 1 | 0 | 1 | 0 | [art-235-par-238.csv](orzecznictwo/art-235-par-238.csv) |
@@ -765,27 +767,27 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 240 § 1 | 2 | 0 | 1 | 1 | 0 | 0 | [art-240-par-1.csv](orzecznictwo/art-240-par-1.csv) |
 | art. 241 | 33 | 7 | 19 | 7 | 7 | 0 | [art-241.csv](orzecznictwo/art-241.csv) |
 | art. 241 § 1 | 1 | 0 | 1 | 0 | 0 | 0 | [art-241-par-1.csv](orzecznictwo/art-241-par-1.csv) |
-| art. 242 | 32 | 6 | 20 | 6 | 8 | 0 | [art-242.csv](orzecznictwo/art-242.csv) |
+| art. 242 | 33 | 6 | 21 | 6 | 8 | 0 | [art-242.csv](orzecznictwo/art-242.csv) |
 | art. 242 § 1 | 7 | 0 | 6 | 1 | 0 | 0 | [art-242-par-1.csv](orzecznictwo/art-242-par-1.csv) |
 | art. 242 § 2 | 2 | 0 | 2 | 0 | 0 | 0 | [art-242-par-2.csv](orzecznictwo/art-242-par-2.csv) |
-| art. 243 | 47 | 6 | 28 | 13 | 6 | 0 | [art-243.csv](orzecznictwo/art-243.csv) |
+| art. 243 | 48 | 6 | 29 | 13 | 6 | 0 | [art-243.csv](orzecznictwo/art-243.csv) |
 | art. 243 § 1 | 29 | 5 | 18 | 6 | 5 | 0 | [art-243-par-1.csv](orzecznictwo/art-243-par-1.csv) |
 | art. 243 § 2 | 7 | 1 | 4 | 2 | 1 | 0 | [art-243-par-2.csv](orzecznictwo/art-243-par-2.csv) |
-| art. 243 § 3 | 19 | 5 | 9 | 5 | 6 | 0 | [art-243-par-3.csv](orzecznictwo/art-243-par-3.csv) |
+| art. 243 § 3 | 20 | 5 | 10 | 5 | 6 | 0 | [art-243-par-3.csv](orzecznictwo/art-243-par-3.csv) |
 | art. 244 | 45 | 9 | 24 | 12 | 9 | 0 | [art-244.csv](orzecznictwo/art-244.csv) |
 | art. 244 § 1 | 1 | 0 | 0 | 1 | 0 | 0 | [art-244-par-1.csv](orzecznictwo/art-244-par-1.csv) |
 | art. 245 | 54 | 8 | 28 | 18 | 8 | 0 | [art-245.csv](orzecznictwo/art-245.csv) |
 | art. 245 § 1 | 1 | 1 | 0 | 0 | 1 | 0 | [art-245-par-1.csv](orzecznictwo/art-245-par-1.csv) |
 | art. 245 § 3 | 1 | 1 | 0 | 0 | 1 | 0 | [art-245-par-3.csv](orzecznictwo/art-245-par-3.csv) |
-| art. 246 | 90 | 3 | 68 | 19 | 3 | 0 | [art-246.csv](orzecznictwo/art-246.csv) |
+| art. 246 | 91 | 3 | 69 | 19 | 3 | 0 | [art-246.csv](orzecznictwo/art-246.csv) |
 | art. 246 § 1 | 39 | 10 | 25 | 4 | 11 | 0 | [art-246-par-1.csv](orzecznictwo/art-246-par-1.csv) |
 | art. 246 § 2 | 1 | 0 | 1 | 0 | 0 | 0 | [art-246-par-2.csv](orzecznictwo/art-246-par-2.csv) |
-| art. 246 § 3 | 85 | 17 | 56 | 12 | 18 | 0 | [art-246-par-3.csv](orzecznictwo/art-246-par-3.csv) |
+| art. 246 § 3 | 86 | 17 | 57 | 12 | 18 | 0 | [art-246-par-3.csv](orzecznictwo/art-246-par-3.csv) |
 | art. 246 § 4 | 1 | 1 | 0 | 0 | 1 | 0 | [art-246-par-4.csv](orzecznictwo/art-246-par-4.csv) |
 | art. 246 § 9 | 1 | 0 | 1 | 0 | 0 | 0 | [art-246-par-9.csv](orzecznictwo/art-246-par-9.csv) |
-| art. 247 | 61 | 1 | 44 | 16 | 1 | 0 | [art-247.csv](orzecznictwo/art-247.csv) |
+| art. 247 | 62 | 1 | 45 | 16 | 1 | 0 | [art-247.csv](orzecznictwo/art-247.csv) |
 | art. 247 § 1 | 8 | 0 | 6 | 2 | 0 | 0 | [art-247-par-1.csv](orzecznictwo/art-247-par-1.csv) |
-| art. 247 § 2 | 57 | 6 | 37 | 14 | 6 | 0 | [art-247-par-2.csv](orzecznictwo/art-247-par-2.csv) |
+| art. 247 § 2 | 58 | 6 | 38 | 14 | 6 | 0 | [art-247-par-2.csv](orzecznictwo/art-247-par-2.csv) |
 | art. 247 § 3 | 5 | 0 | 3 | 2 | 0 | 0 | [art-247-par-3.csv](orzecznictwo/art-247-par-3.csv) |
 | art. 247 § 4 | 1 | 0 | 0 | 1 | 0 | 0 | [art-247-par-4.csv](orzecznictwo/art-247-par-4.csv) |
 | art. 247 § 210 | 1 | 0 | 1 | 0 | 0 | 0 | [art-247-par-210.csv](orzecznictwo/art-247-par-210.csv) |
@@ -796,8 +798,8 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 248 § 2 | 20 | 2 | 11 | 7 | 2 | 0 | [art-248-par-2.csv](orzecznictwo/art-248-par-2.csv) |
 | art. 248 § 3 | 10 | 4 | 5 | 1 | 4 | 0 | [art-248-par-3.csv](orzecznictwo/art-248-par-3.csv) |
 | art. 248 § 4 | 1 | 0 | 1 | 0 | 0 | 0 | [art-248-par-4.csv](orzecznictwo/art-248-par-4.csv) |
-| art. 249 | 399 | 34 | 278 | 87 | 36 | 1 | [art-249.csv](orzecznictwo/art-249.csv) |
-| art. 249 § 1 | 316 | 35 | 220 | 61 | 37 | 0 | [art-249-par-1.csv](orzecznictwo/art-249-par-1.csv) |
+| art. 249 | 401 | 34 | 280 | 87 | 36 | 1 | [art-249.csv](orzecznictwo/art-249.csv) |
+| art. 249 § 1 | 318 | 35 | 222 | 61 | 37 | 0 | [art-249-par-1.csv](orzecznictwo/art-249-par-1.csv) |
 | art. 249 § 2 | 17 | 3 | 10 | 4 | 4 | 0 | [art-249-par-2.csv](orzecznictwo/art-249-par-2.csv) |
 | art. 249 § 3 | 1 | 0 | 1 | 0 | 0 | 0 | [art-249-par-3.csv](orzecznictwo/art-249-par-3.csv) |
 | art. 249 § 11 | 1 | 0 | 1 | 0 | 0 | 0 | [art-249-par-11.csv](orzecznictwo/art-249-par-11.csv) |
@@ -805,20 +807,20 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 249 § 13 | 1 | 0 | 1 | 0 | 0 | 0 | [art-249-par-13.csv](orzecznictwo/art-249-par-13.csv) |
 | art. 249 § 112 | 1 | 1 | 0 | 0 | 1 | 0 | [art-249-par-112.csv](orzecznictwo/art-249-par-112.csv) |
 | art. 249 § 250 | 2 | 0 | 2 | 0 | 0 | 0 | [art-249-par-250.csv](orzecznictwo/art-249-par-250.csv) |
-| art. 249 § 252 | 3 | 0 | 1 | 2 | 0 | 0 | [art-249-par-252.csv](orzecznictwo/art-249-par-252.csv) |
+| art. 249 § 252 | 4 | 0 | 2 | 2 | 0 | 0 | [art-249-par-252.csv](orzecznictwo/art-249-par-252.csv) |
 | art. 249 § 422 | 3 | 0 | 3 | 0 | 0 | 0 | [art-249-par-422.csv](orzecznictwo/art-249-par-422.csv) |
-| art. 250 | 383 | 50 | 254 | 79 | 53 | 2 | [art-250.csv](orzecznictwo/art-250.csv) |
+| art. 250 | 384 | 50 | 255 | 79 | 53 | 2 | [art-250.csv](orzecznictwo/art-250.csv) |
 | art. 250 § 1 | 14 | 3 | 10 | 1 | 3 | 0 | [art-250-par-1.csv](orzecznictwo/art-250-par-1.csv) |
 | art. 250 § 2 | 7 | 2 | 3 | 2 | 2 | 0 | [art-250-par-2.csv](orzecznictwo/art-250-par-2.csv) |
 | art. 250 § 3 | 2 | 0 | 2 | 0 | 0 | 0 | [art-250-par-3.csv](orzecznictwo/art-250-par-3.csv) |
 | art. 250 § 4 | 3 | 0 | 3 | 0 | 0 | 0 | [art-250-par-4.csv](orzecznictwo/art-250-par-4.csv) |
 | art. 251 | 148 | 7 | 108 | 33 | 10 | 0 | [art-251.csv](orzecznictwo/art-251.csv) |
 | art. 251 § 1 | 5 | 3 | 2 | 0 | 3 | 0 | [art-251-par-1.csv](orzecznictwo/art-251-par-1.csv) |
-| art. 252 | 452 | 51 | 312 | 89 | 54 | 0 | [art-252.csv](orzecznictwo/art-252.csv) |
-| art. 252 § 1 | 354 | 68 | 229 | 57 | 70 | 3 | [art-252-par-1.csv](orzecznictwo/art-252-par-1.csv) |
+| art. 252 | 455 | 51 | 314 | 90 | 54 | 0 | [art-252.csv](orzecznictwo/art-252.csv) |
+| art. 252 § 1 | 356 | 68 | 231 | 57 | 70 | 3 | [art-252-par-1.csv](orzecznictwo/art-252-par-1.csv) |
 | art. 252 § 2 | 41 | 5 | 27 | 9 | 7 | 0 | [art-252-par-2.csv](orzecznictwo/art-252-par-2.csv) |
 | art. 252 § 3 | 114 | 16 | 73 | 25 | 15 | 2 | [art-252-par-3.csv](orzecznictwo/art-252-par-3.csv) |
-| art. 252 § 4 | 63 | 16 | 40 | 7 | 16 | 1 | [art-252-par-4.csv](orzecznictwo/art-252-par-4.csv) |
+| art. 252 § 4 | 64 | 16 | 40 | 8 | 16 | 1 | [art-252-par-4.csv](orzecznictwo/art-252-par-4.csv) |
 | art. 252 § 103 | 1 | 1 | 0 | 0 | 1 | 0 | [art-252-par-103.csv](orzecznictwo/art-252-par-103.csv) |
 | art. 252 § 251 | 1 | 0 | 1 | 0 | 0 | 0 | [art-252-par-251.csv](orzecznictwo/art-252-par-251.csv) |
 | art. 252 § 422 | 2 | 1 | 1 | 0 | 1 | 0 | [art-252-par-422.csv](orzecznictwo/art-252-par-422.csv) |
@@ -873,16 +875,16 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 265 | 4 | 1 | 2 | 1 | 1 | 0 | [art-265.csv](orzecznictwo/art-265.csv) |
 | art. 265 § 1 | 3 | 1 | 2 | 0 | 1 | 0 | [art-265-par-1.csv](orzecznictwo/art-265-par-1.csv) |
 | art. 265 § 2 | 2 | 0 | 2 | 0 | 0 | 0 | [art-265-par-2.csv](orzecznictwo/art-265-par-2.csv) |
-| art. 266 | 66 | 7 | 43 | 16 | 8 | 1 | [art-266.csv](orzecznictwo/art-266.csv) |
-| art. 266 § 1 | 42 | 7 | 27 | 8 | 8 | 0 | [art-266-par-1.csv](orzecznictwo/art-266-par-1.csv) |
+| art. 266 | 67 | 7 | 44 | 16 | 8 | 1 | [art-266.csv](orzecznictwo/art-266.csv) |
+| art. 266 § 1 | 43 | 7 | 28 | 8 | 8 | 0 | [art-266-par-1.csv](orzecznictwo/art-266-par-1.csv) |
 | art. 266 § 2 | 4 | 0 | 4 | 0 | 0 | 0 | [art-266-par-2.csv](orzecznictwo/art-266-par-2.csv) |
-| art. 266 § 3 | 20 | 3 | 13 | 4 | 4 | 0 | [art-266-par-3.csv](orzecznictwo/art-266-par-3.csv) |
-| art. 267 | 17 | 0 | 10 | 7 | 0 | 0 | [art-267.csv](orzecznictwo/art-267.csv) |
-| art. 267 § 1 | 13 | 1 | 10 | 2 | 1 | 0 | [art-267-par-1.csv](orzecznictwo/art-267-par-1.csv) |
+| art. 266 § 3 | 21 | 3 | 14 | 4 | 4 | 0 | [art-266-par-3.csv](orzecznictwo/art-266-par-3.csv) |
+| art. 267 | 18 | 0 | 11 | 7 | 0 | 0 | [art-267.csv](orzecznictwo/art-267.csv) |
+| art. 267 § 1 | 14 | 1 | 11 | 2 | 1 | 0 | [art-267-par-1.csv](orzecznictwo/art-267-par-1.csv) |
 | art. 267 § 2 | 3 | 0 | 3 | 0 | 0 | 0 | [art-267-par-2.csv](orzecznictwo/art-267-par-2.csv) |
 | art. 267 § 4 | 1 | 0 | 0 | 1 | 0 | 0 | [art-267-par-4.csv](orzecznictwo/art-267-par-4.csv) |
-| art. 268 | 19 | 4 | 8 | 7 | 4 | 0 | [art-268.csv](orzecznictwo/art-268.csv) |
-| art. 269 | 9 | 2 | 3 | 4 | 2 | 0 | [art-269.csv](orzecznictwo/art-269.csv) |
+| art. 268 | 20 | 4 | 9 | 7 | 4 | 0 | [art-268.csv](orzecznictwo/art-268.csv) |
+| art. 269 | 10 | 2 | 4 | 4 | 2 | 0 | [art-269.csv](orzecznictwo/art-269.csv) |
 | art. 270 | 43 | 8 | 22 | 13 | 8 | 2 | [art-270.csv](orzecznictwo/art-270.csv) |
 | art. 271 | 74 | 6 | 49 | 19 | 8 | 0 | [art-271.csv](orzecznictwo/art-271.csv) |
 | art. 271 § 1 | 4 | 0 | 4 | 0 | 0 | 0 | [art-271-par-1.csv](orzecznictwo/art-271-par-1.csv) |
@@ -931,8 +933,8 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 284 § 4 | 1 | 0 | 1 | 0 | 0 | 0 | [art-284-par-4.csv](orzecznictwo/art-284-par-4.csv) |
 | art. 285 | 18 | 2 | 7 | 9 | 4 | 0 | [art-285.csv](orzecznictwo/art-285.csv) |
 | art. 285 § 1 | 1 | 0 | 1 | 0 | 0 | 0 | [art-285-par-1.csv](orzecznictwo/art-285-par-1.csv) |
-| art. 286 | 20 | 1 | 11 | 8 | 2 | 0 | [art-286.csv](orzecznictwo/art-286.csv) |
-| art. 286 § 1 | 9 | 1 | 3 | 5 | 1 | 0 | [art-286-par-1.csv](orzecznictwo/art-286-par-1.csv) |
+| art. 286 | 22 | 1 | 13 | 8 | 2 | 0 | [art-286.csv](orzecznictwo/art-286.csv) |
+| art. 286 § 1 | 10 | 1 | 4 | 5 | 1 | 0 | [art-286-par-1.csv](orzecznictwo/art-286-par-1.csv) |
 | art. 286 § 2 | 3 | 0 | 2 | 1 | 0 | 0 | [art-286-par-2.csv](orzecznictwo/art-286-par-2.csv) |
 | art. 286 § 3 | 1 | 0 | 0 | 1 | 0 | 0 | [art-286-par-3.csv](orzecznictwo/art-286-par-3.csv) |
 | art. 286 § 288 | 1 | 0 | 0 | 1 | 0 | 0 | [art-286-par-288.csv](orzecznictwo/art-286-par-288.csv) |
@@ -942,37 +944,38 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 288 § 1 | 9 | 0 | 3 | 6 | 2 | 0 | [art-288-par-1.csv](orzecznictwo/art-288-par-1.csv) |
 | art. 288 § 2 | 2 | 0 | 1 | 1 | 0 | 0 | [art-288-par-2.csv](orzecznictwo/art-288-par-2.csv) |
 | art. 288 § 3 | 1 | 0 | 0 | 1 | 0 | 0 | [art-288-par-3.csv](orzecznictwo/art-288-par-3.csv) |
-| art. 289 | 24 | 2 | 15 | 7 | 2 | 0 | [art-289.csv](orzecznictwo/art-289.csv) |
-| art. 289 § 1 | 11 | 2 | 6 | 3 | 3 | 0 | [art-289-par-1.csv](orzecznictwo/art-289-par-1.csv) |
+| art. 289 | 25 | 2 | 16 | 7 | 2 | 0 | [art-289.csv](orzecznictwo/art-289.csv) |
+| art. 289 § 1 | 12 | 2 | 7 | 3 | 3 | 0 | [art-289-par-1.csv](orzecznictwo/art-289-par-1.csv) |
 | art. 289 § 2 | 5 | 0 | 4 | 1 | 2 | 0 | [art-289-par-2.csv](orzecznictwo/art-289-par-2.csv) |
 | art. 290 | 4 | 1 | 1 | 2 | 1 | 0 | [art-290.csv](orzecznictwo/art-290.csv) |
-| art. 291 | 34 | 8 | 19 | 7 | 8 | 0 | [art-291.csv](orzecznictwo/art-291.csv) |
+| art. 291 | 35 | 8 | 20 | 7 | 8 | 0 | [art-291.csv](orzecznictwo/art-291.csv) |
 | art. 291 § 1 | 3 | 0 | 3 | 0 | 1 | 0 | [art-291-par-1.csv](orzecznictwo/art-291-par-1.csv) |
-| art. 292 | 31 | 8 | 18 | 5 | 8 | 0 | [art-292.csv](orzecznictwo/art-292.csv) |
+| art. 292 | 33 | 8 | 20 | 5 | 8 | 0 | [art-292.csv](orzecznictwo/art-292.csv) |
 | art. 292 § 2 | 1 | 1 | 0 | 0 | 1 | 0 | [art-292-par-2.csv](orzecznictwo/art-292-par-2.csv) |
-| art. 293 | 256 | 17 | 169 | 70 | 20 | 0 | [art-293.csv](orzecznictwo/art-293.csv) |
-| art. 293 § 1 | 112 | 16 | 75 | 21 | 15 | 1 | [art-293-par-1.csv](orzecznictwo/art-293-par-1.csv) |
-| art. 293 § 2 | 135 | 16 | 91 | 28 | 15 | 1 | [art-293-par-2.csv](orzecznictwo/art-293-par-2.csv) |
-| art. 294 | 26 | 1 | 20 | 5 | 1 | 0 | [art-294.csv](orzecznictwo/art-294.csv) |
+| art. 293 | 260 | 17 | 172 | 71 | 20 | 0 | [art-293.csv](orzecznictwo/art-293.csv) |
+| art. 293 § 1 | 113 | 16 | 76 | 21 | 15 | 1 | [art-293-par-1.csv](orzecznictwo/art-293-par-1.csv) |
+| art. 293 § 2 | 136 | 16 | 91 | 29 | 15 | 1 | [art-293-par-2.csv](orzecznictwo/art-293-par-2.csv) |
+| art. 294 | 27 | 1 | 21 | 5 | 1 | 0 | [art-294.csv](orzecznictwo/art-294.csv) |
 | art. 294 § 1 | 1 | 0 | 0 | 1 | 0 | 0 | [art-294-par-1.csv](orzecznictwo/art-294-par-1.csv) |
-| art. 295 | 66 | 5 | 48 | 13 | 4 | 1 | [art-295.csv](orzecznictwo/art-295.csv) |
-| art. 295 § 1 | 29 | 3 | 24 | 2 | 3 | 0 | [art-295-par-1.csv](orzecznictwo/art-295-par-1.csv) |
-| art. 295 § 2 | 9 | 1 | 0 | 8 | 0 | 1 | [art-295-par-2.csv](orzecznictwo/art-295-par-2.csv) |
-| art. 295 § 3 | 1 | 0 | 1 | 0 | 0 | 0 | [art-295-par-3.csv](orzecznictwo/art-295-par-3.csv) |
-| art. 296 | 28 | 1 | 23 | 4 | 1 | 0 | [art-296.csv](orzecznictwo/art-296.csv) |
+| art. 295 | 68 | 5 | 50 | 13 | 4 | 1 | [art-295.csv](orzecznictwo/art-295.csv) |
+| art. 295 § 1 | 30 | 3 | 25 | 2 | 3 | 0 | [art-295-par-1.csv](orzecznictwo/art-295-par-1.csv) |
+| art. 295 § 2 | 10 | 1 | 1 | 8 | 0 | 1 | [art-295-par-2.csv](orzecznictwo/art-295-par-2.csv) |
+| art. 295 § 3 | 2 | 0 | 2 | 0 | 0 | 0 | [art-295-par-3.csv](orzecznictwo/art-295-par-3.csv) |
+| art. 295 § 4 | 1 | 0 | 1 | 0 | 0 | 0 | [art-295-par-4.csv](orzecznictwo/art-295-par-4.csv) |
+| art. 296 | 29 | 1 | 24 | 4 | 1 | 0 | [art-296.csv](orzecznictwo/art-296.csv) |
 | art. 296 § 1 | 2 | 0 | 2 | 0 | 0 | 0 | [art-296-par-1.csv](orzecznictwo/art-296-par-1.csv) |
 | art. 296 § 2 | 1 | 0 | 1 | 0 | 0 | 0 | [art-296-par-2.csv](orzecznictwo/art-296-par-2.csv) |
 | art. 296 § 3 | 1 | 0 | 1 | 0 | 0 | 0 | [art-296-par-3.csv](orzecznictwo/art-296-par-3.csv) |
-| art. 297 | 39 | 10 | 22 | 7 | 10 | 0 | [art-297.csv](orzecznictwo/art-297.csv) |
+| art. 297 | 40 | 10 | 23 | 7 | 10 | 0 | [art-297.csv](orzecznictwo/art-297.csv) |
 | art. 297 § 1 | 1 | 0 | 1 | 0 | 0 | 0 | [art-297-par-1.csv](orzecznictwo/art-297-par-1.csv) |
-| art. 298 | 36 | 4 | 19 | 13 | 4 | 0 | [art-298.csv](orzecznictwo/art-298.csv) |
+| art. 298 | 37 | 4 | 20 | 13 | 4 | 0 | [art-298.csv](orzecznictwo/art-298.csv) |
 | art. 298 § 1 | 3 | 1 | 1 | 1 | 1 | 0 | [art-298-par-1.csv](orzecznictwo/art-298-par-1.csv) |
 | art. 298 § 2 | 9 | 2 | 2 | 5 | 2 | 0 | [art-298-par-2.csv](orzecznictwo/art-298-par-2.csv) |
-| art. 299 | 1163 | 186 | 624 | 353 | 205 | 9 | [art-299.csv](orzecznictwo/art-299.csv) |
-| art. 299 § 1 | 846 | 139 | 470 | 237 | 149 | 6 | [art-299-par-1.csv](orzecznictwo/art-299-par-1.csv) |
+| art. 299 | 1179 | 186 | 632 | 361 | 205 | 9 | [art-299.csv](orzecznictwo/art-299.csv) |
+| art. 299 § 1 | 857 | 139 | 477 | 241 | 149 | 6 | [art-299-par-1.csv](orzecznictwo/art-299-par-1.csv) |
 | art. 299(1) | 10 | 1 | 4 | 5 | 1 | 0 | [art-2991.csv](orzecznictwo/art-2991.csv) |
 | art. 299(1) § 1 | 1 | 0 | 0 | 1 | 0 | 0 | [art-2991-par-1.csv](orzecznictwo/art-2991-par-1.csv) |
-| art. 299 § 2 | 659 | 106 | 373 | 180 | 108 | 6 | [art-299-par-2.csv](orzecznictwo/art-299-par-2.csv) |
+| art. 299 § 2 | 666 | 106 | 377 | 183 | 108 | 6 | [art-299-par-2.csv](orzecznictwo/art-299-par-2.csv) |
 | art. 299 § 3 | 10 | 1 | 7 | 2 | 1 | 0 | [art-299-par-3.csv](orzecznictwo/art-299-par-3.csv) |
 | art. 299 § 4 | 2 | 0 | 0 | 2 | 0 | 0 | [art-299-par-4.csv](orzecznictwo/art-299-par-4.csv) |
 | art. 299 § 5 | 1 | 0 | 1 | 0 | 0 | 0 | [art-299-par-5.csv](orzecznictwo/art-299-par-5.csv) |
@@ -1182,9 +1185,9 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 362 § 1 | 8 | 1 | 5 | 2 | 1 | 0 | [art-362-par-1.csv](orzecznictwo/art-362-par-1.csv) |
 | art. 362 § 2 | 2 | 0 | 0 | 2 | 0 | 0 | [art-362-par-2.csv](orzecznictwo/art-362-par-2.csv) |
 | art. 362 § 4 | 1 | 0 | 1 | 0 | 0 | 0 | [art-362-par-4.csv](orzecznictwo/art-362-par-4.csv) |
-| art. 363 | 11 | 0 | 7 | 4 | 0 | 0 | [art-363.csv](orzecznictwo/art-363.csv) |
+| art. 363 | 12 | 0 | 8 | 4 | 0 | 0 | [art-363.csv](orzecznictwo/art-363.csv) |
 | art. 363 § 1 | 2 | 0 | 2 | 0 | 0 | 0 | [art-363-par-1.csv](orzecznictwo/art-363-par-1.csv) |
-| art. 363 § 2 | 1 | 0 | 1 | 0 | 0 | 0 | [art-363-par-2.csv](orzecznictwo/art-363-par-2.csv) |
+| art. 363 § 2 | 2 | 0 | 2 | 0 | 0 | 0 | [art-363-par-2.csv](orzecznictwo/art-363-par-2.csv) |
 | art. 363 § 3 | 1 | 0 | 1 | 0 | 0 | 0 | [art-363-par-3.csv](orzecznictwo/art-363-par-3.csv) |
 | art. 363 § 4 | 4 | 0 | 2 | 2 | 0 | 0 | [art-363-par-4.csv](orzecznictwo/art-363-par-4.csv) |
 | art. 363 § 5 | 2 | 0 | 1 | 1 | 0 | 0 | [art-363-par-5.csv](orzecznictwo/art-363-par-5.csv) |
@@ -1200,12 +1203,12 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 368 § 2 | 10 | 3 | 7 | 0 | 4 | 0 | [art-368-par-2.csv](orzecznictwo/art-368-par-2.csv) |
 | art. 368 § 4 | 42 | 16 | 16 | 10 | 20 | 0 | [art-368-par-4.csv](orzecznictwo/art-368-par-4.csv) |
 | art. 368 § 388 | 2 | 1 | 0 | 1 | 1 | 0 | [art-368-par-388.csv](orzecznictwo/art-368-par-388.csv) |
-| art. 369 | 46 | 4 | 28 | 14 | 4 | 0 | [art-369.csv](orzecznictwo/art-369.csv) |
-| art. 369 § 1 | 6 | 3 | 2 | 1 | 3 | 0 | [art-369-par-1.csv](orzecznictwo/art-369-par-1.csv) |
+| art. 369 | 50 | 4 | 29 | 17 | 4 | 0 | [art-369.csv](orzecznictwo/art-369.csv) |
+| art. 369 § 1 | 7 | 3 | 2 | 2 | 3 | 0 | [art-369-par-1.csv](orzecznictwo/art-369-par-1.csv) |
 | art. 369 § 3 | 4 | 1 | 2 | 1 | 1 | 0 | [art-369-par-3.csv](orzecznictwo/art-369-par-3.csv) |
-| art. 369 § 4 | 16 | 5 | 10 | 1 | 5 | 0 | [art-369-par-4.csv](orzecznictwo/art-369-par-4.csv) |
+| art. 369 § 4 | 18 | 5 | 11 | 2 | 5 | 0 | [art-369-par-4.csv](orzecznictwo/art-369-par-4.csv) |
 | art. 369 § 5 | 27 | 9 | 9 | 9 | 9 | 0 | [art-369-par-5.csv](orzecznictwo/art-369-par-5.csv) |
-| art. 369 § 6 | 19 | 6 | 12 | 1 | 6 | 0 | [art-369-par-6.csv](orzecznictwo/art-369-par-6.csv) |
+| art. 369 § 6 | 21 | 6 | 12 | 3 | 6 | 0 | [art-369-par-6.csv](orzecznictwo/art-369-par-6.csv) |
 | art. 369 § 114 | 1 | 0 | 1 | 0 | 0 | 0 | [art-369-par-114.csv](orzecznictwo/art-369-par-114.csv) |
 | art. 370 | 33 | 7 | 16 | 10 | 7 | 0 | [art-370.csv](orzecznictwo/art-370.csv) |
 | art. 370 § 1 | 34 | 20 | 8 | 6 | 19 | 1 | [art-370-par-1.csv](orzecznictwo/art-370-par-1.csv) |
@@ -1240,7 +1243,7 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 378 § 1 | 12 | 5 | 5 | 2 | 5 | 0 | [art-378-par-1.csv](orzecznictwo/art-378-par-1.csv) |
 | art. 378 § 2 | 6 | 2 | 3 | 1 | 2 | 0 | [art-378-par-2.csv](orzecznictwo/art-378-par-2.csv) |
 | art. 378 § 379 | 3 | 2 | 0 | 1 | 2 | 0 | [art-378-par-379.csv](orzecznictwo/art-378-par-379.csv) |
-| art. 379 | 118 | 29 | 57 | 32 | 32 | 0 | [art-379.csv](orzecznictwo/art-379.csv) |
+| art. 379 | 119 | 29 | 58 | 32 | 32 | 0 | [art-379.csv](orzecznictwo/art-379.csv) |
 | art. 379 § 1 | 99 | 35 | 41 | 23 | 37 | 1 | [art-379-par-1.csv](orzecznictwo/art-379-par-1.csv) |
 | art. 379 § 2 | 18 | 3 | 8 | 7 | 3 | 0 | [art-379-par-2.csv](orzecznictwo/art-379-par-2.csv) |
 | art. 379 § 3 | 1 | 0 | 1 | 0 | 0 | 0 | [art-379-par-3.csv](orzecznictwo/art-379-par-3.csv) |
@@ -1272,9 +1275,9 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 385 § 8 | 4 | 0 | 4 | 0 | 0 | 0 | [art-385-par-8.csv](orzecznictwo/art-385-par-8.csv) |
 | art. 385 § 9 | 3 | 0 | 3 | 0 | 0 | 0 | [art-385-par-9.csv](orzecznictwo/art-385-par-9.csv) |
 | art. 385 § 402 | 1 | 0 | 1 | 0 | 0 | 0 | [art-385-par-402.csv](orzecznictwo/art-385-par-402.csv) |
-| art. 386 | 18 | 1 | 12 | 5 | 1 | 0 | [art-386.csv](orzecznictwo/art-386.csv) |
+| art. 386 | 19 | 1 | 13 | 5 | 1 | 0 | [art-386.csv](orzecznictwo/art-386.csv) |
 | art. 386 § 1 | 8 | 3 | 4 | 1 | 2 | 1 | [art-386-par-1.csv](orzecznictwo/art-386-par-1.csv) |
-| art. 386 § 2 | 9 | 2 | 5 | 2 | 2 | 0 | [art-386-par-2.csv](orzecznictwo/art-386-par-2.csv) |
+| art. 386 § 2 | 10 | 2 | 6 | 2 | 2 | 0 | [art-386-par-2.csv](orzecznictwo/art-386-par-2.csv) |
 | art. 386 § 4 | 2 | 0 | 2 | 0 | 0 | 0 | [art-386-par-4.csv](orzecznictwo/art-386-par-4.csv) |
 | art. 386 § 6 | 1 | 1 | 0 | 0 | 1 | 0 | [art-386-par-6.csv](orzecznictwo/art-386-par-6.csv) |
 | art. 387 | 10 | 3 | 4 | 3 | 2 | 1 | [art-387.csv](orzecznictwo/art-387.csv) |
@@ -1318,7 +1321,7 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 396 § 3 | 2 | 0 | 1 | 1 | 0 | 0 | [art-396-par-3.csv](orzecznictwo/art-396-par-3.csv) |
 | art. 396 § 4 | 2 | 0 | 1 | 1 | 0 | 0 | [art-396-par-4.csv](orzecznictwo/art-396-par-4.csv) |
 | art. 396 § 5 | 3 | 0 | 3 | 0 | 0 | 0 | [art-396-par-5.csv](orzecznictwo/art-396-par-5.csv) |
-| art. 397 | 18 | 1 | 9 | 8 | 1 | 0 | [art-397.csv](orzecznictwo/art-397.csv) |
+| art. 397 | 19 | 1 | 9 | 9 | 1 | 0 | [art-397.csv](orzecznictwo/art-397.csv) |
 | art. 398 | 12 | 2 | 6 | 4 | 3 | 0 | [art-398.csv](orzecznictwo/art-398.csv) |
 | art. 398(15) § 1 | 1 | 1 | 0 | 0 | 1 | 0 | [art-39815-par-1.csv](orzecznictwo/art-39815-par-1.csv) |
 | art. 399 | 27 | 3 | 15 | 9 | 3 | 0 | [art-399.csv](orzecznictwo/art-399.csv) |
@@ -1446,8 +1449,8 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 421 | 14 | 1 | 10 | 3 | 1 | 0 | [art-421.csv](orzecznictwo/art-421.csv) |
 | art. 421 § 1 | 7 | 2 | 5 | 0 | 2 | 0 | [art-421-par-1.csv](orzecznictwo/art-421-par-1.csv) |
 | art. 421 § 2 | 13 | 5 | 6 | 2 | 5 | 0 | [art-421-par-2.csv](orzecznictwo/art-421-par-2.csv) |
-| art. 422 | 234 | 34 | 153 | 47 | 33 | 4 | [art-422.csv](orzecznictwo/art-422.csv) |
-| art. 422 § 1 | 165 | 38 | 95 | 32 | 35 | 4 | [art-422-par-1.csv](orzecznictwo/art-422-par-1.csv) |
+| art. 422 | 235 | 34 | 154 | 47 | 33 | 4 | [art-422.csv](orzecznictwo/art-422.csv) |
+| art. 422 § 1 | 166 | 38 | 96 | 32 | 35 | 4 | [art-422-par-1.csv](orzecznictwo/art-422-par-1.csv) |
 | art. 422 § 2 | 114 | 26 | 63 | 25 | 24 | 4 | [art-422-par-2.csv](orzecznictwo/art-422-par-2.csv) |
 | art. 422 § 3 | 1 | 1 | 0 | 0 | 1 | 0 | [art-422-par-3.csv](orzecznictwo/art-422-par-3.csv) |
 | art. 422 § 414 | 1 | 1 | 0 | 0 | 1 | 0 | [art-422-par-414.csv](orzecznictwo/art-422-par-414.csv) |
@@ -1459,19 +1462,19 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 424 | 55 | 5 | 35 | 15 | 4 | 1 | [art-424.csv](orzecznictwo/art-424.csv) |
 | art. 424 § 1 | 29 | 6 | 15 | 8 | 5 | 1 | [art-424-par-1.csv](orzecznictwo/art-424-par-1.csv) |
 | art. 424 § 2 | 5 | 0 | 4 | 1 | 0 | 0 | [art-424-par-2.csv](orzecznictwo/art-424-par-2.csv) |
-| art. 425 | 223 | 49 | 133 | 41 | 47 | 4 | [art-425.csv](orzecznictwo/art-425.csv) |
+| art. 425 | 224 | 49 | 133 | 42 | 47 | 4 | [art-425.csv](orzecznictwo/art-425.csv) |
 | art. 425 § 1 | 168 | 52 | 88 | 28 | 50 | 4 | [art-425-par-1.csv](orzecznictwo/art-425-par-1.csv) |
 | art. 425 § 2 | 30 | 6 | 17 | 7 | 6 | 0 | [art-425-par-2.csv](orzecznictwo/art-425-par-2.csv) |
 | art. 425 § 3 | 18 | 5 | 10 | 3 | 5 | 0 | [art-425-par-3.csv](orzecznictwo/art-425-par-3.csv) |
-| art. 425 § 4 | 17 | 7 | 6 | 4 | 7 | 0 | [art-425-par-4.csv](orzecznictwo/art-425-par-4.csv) |
+| art. 425 § 4 | 18 | 7 | 6 | 5 | 7 | 0 | [art-425-par-4.csv](orzecznictwo/art-425-par-4.csv) |
 | art. 425 § 5 | 4 | 0 | 2 | 2 | 0 | 0 | [art-425-par-5.csv](orzecznictwo/art-425-par-5.csv) |
 | art. 425(252) | 2 | 0 | 2 | 0 | 0 | 0 | [art-425252.csv](orzecznictwo/art-425252.csv) |
 | art. 425 § 427 | 1 | 0 | 1 | 0 | 0 | 0 | [art-425-par-427.csv](orzecznictwo/art-425-par-427.csv) |
 | art. 426 | 22 | 5 | 12 | 5 | 7 | 0 | [art-426.csv](orzecznictwo/art-426.csv) |
 | art. 426 § 1 | 5 | 1 | 4 | 0 | 1 | 0 | [art-426-par-1.csv](orzecznictwo/art-426-par-1.csv) |
 | art. 426 § 2 | 2 | 0 | 1 | 1 | 0 | 0 | [art-426-par-2.csv](orzecznictwo/art-426-par-2.csv) |
-| art. 427 | 41 | 2 | 24 | 15 | 3 | 0 | [art-427.csv](orzecznictwo/art-427.csv) |
-| art. 427 § 1 | 43 | 17 | 18 | 8 | 21 | 1 | [art-427-par-1.csv](orzecznictwo/art-427-par-1.csv) |
+| art. 427 | 42 | 2 | 25 | 15 | 3 | 0 | [art-427.csv](orzecznictwo/art-427.csv) |
+| art. 427 § 1 | 44 | 17 | 19 | 8 | 21 | 1 | [art-427-par-1.csv](orzecznictwo/art-427-par-1.csv) |
 | art. 427 § 2 | 8 | 5 | 3 | 0 | 5 | 0 | [art-427-par-2.csv](orzecznictwo/art-427-par-2.csv) |
 | art. 427 § 3 | 2 | 1 | 1 | 0 | 0 | 1 | [art-427-par-3.csv](orzecznictwo/art-427-par-3.csv) |
 | art. 427 § 4 | 29 | 9 | 12 | 8 | 12 | 1 | [art-427-par-4.csv](orzecznictwo/art-427-par-4.csv) |
@@ -1558,7 +1561,7 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 455 § 1 | 2 | 0 | 1 | 1 | 0 | 0 | [art-455-par-1.csv](orzecznictwo/art-455-par-1.csv) |
 | art. 455 § 2 | 1 | 0 | 1 | 0 | 0 | 0 | [art-455-par-2.csv](orzecznictwo/art-455-par-2.csv) |
 | art. 455 § 3 | 1 | 0 | 0 | 1 | 0 | 0 | [art-455-par-3.csv](orzecznictwo/art-455-par-3.csv) |
-| art. 456 | 3 | 0 | 0 | 3 | 0 | 0 | [art-456.csv](orzecznictwo/art-456.csv) |
+| art. 456 | 4 | 0 | 0 | 4 | 0 | 0 | [art-456.csv](orzecznictwo/art-456.csv) |
 | art. 457 | 1 | 0 | 0 | 1 | 0 | 0 | [art-457.csv](orzecznictwo/art-457.csv) |
 | art. 458 | 1 | 0 | 0 | 1 | 0 | 0 | [art-458.csv](orzecznictwo/art-458.csv) |
 | art. 458 § 2 | 1 | 1 | 0 | 0 | 1 | 0 | [art-458-par-2.csv](orzecznictwo/art-458-par-2.csv) |
@@ -1623,17 +1626,17 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 490 | 12 | 1 | 9 | 2 | 2 | 0 | [art-490.csv](orzecznictwo/art-490.csv) |
 | art. 491 | 17 | 0 | 7 | 10 | 0 | 0 | [art-491.csv](orzecznictwo/art-491.csv) |
 | art. 491 § 1 | 8 | 1 | 5 | 2 | 1 | 0 | [art-491-par-1.csv](orzecznictwo/art-491-par-1.csv) |
-| art. 492 | 698 | 4 | 338 | 356 | 5 | 0 | [art-492.csv](orzecznictwo/art-492.csv) |
-| art. 492 § 1 | 705 | 23 | 331 | 351 | 33 | 1 | [art-492-par-1.csv](orzecznictwo/art-492-par-1.csv) |
+| art. 492 | 715 | 4 | 348 | 363 | 5 | 0 | [art-492.csv](orzecznictwo/art-492.csv) |
+| art. 492 § 1 | 721 | 23 | 341 | 357 | 33 | 1 | [art-492-par-1.csv](orzecznictwo/art-492-par-1.csv) |
 | art. 492(1) | 1 | 0 | 0 | 1 | 0 | 0 | [art-4921.csv](orzecznictwo/art-4921.csv) |
-| art. 492 § 2 | 13 | 1 | 7 | 5 | 2 | 0 | [art-492-par-2.csv](orzecznictwo/art-492-par-2.csv) |
-| art. 493 | 41 | 1 | 18 | 22 | 2 | 0 | [art-493.csv](orzecznictwo/art-493.csv) |
-| art. 493 § 1 | 22 | 2 | 8 | 12 | 4 | 0 | [art-493-par-1.csv](orzecznictwo/art-493-par-1.csv) |
+| art. 492 § 2 | 14 | 1 | 7 | 6 | 2 | 0 | [art-492-par-2.csv](orzecznictwo/art-492-par-2.csv) |
+| art. 493 | 42 | 1 | 18 | 23 | 2 | 0 | [art-493.csv](orzecznictwo/art-493.csv) |
+| art. 493 § 1 | 23 | 2 | 8 | 13 | 4 | 0 | [art-493-par-1.csv](orzecznictwo/art-493-par-1.csv) |
 | art. 493 § 2 | 38 | 7 | 15 | 16 | 13 | 0 | [art-493-par-2.csv](orzecznictwo/art-493-par-2.csv) |
 | art. 493 § 3 | 2 | 0 | 1 | 1 | 1 | 0 | [art-493-par-3.csv](orzecznictwo/art-493-par-3.csv) |
 | art. 493 § 5 | 8 | 0 | 1 | 7 | 1 | 0 | [art-493-par-5.csv](orzecznictwo/art-493-par-5.csv) |
-| art. 494 | 265 | 8 | 136 | 121 | 10 | 0 | [art-494.csv](orzecznictwo/art-494.csv) |
-| art. 494 § 1 | 202 | 19 | 86 | 97 | 20 | 0 | [art-494-par-1.csv](orzecznictwo/art-494-par-1.csv) |
+| art. 494 | 275 | 8 | 144 | 123 | 10 | 0 | [art-494.csv](orzecznictwo/art-494.csv) |
+| art. 494 § 1 | 207 | 19 | 89 | 99 | 20 | 0 | [art-494-par-1.csv](orzecznictwo/art-494-par-1.csv) |
 | art. 494 § 2 | 17 | 1 | 7 | 9 | 1 | 0 | [art-494-par-2.csv](orzecznictwo/art-494-par-2.csv) |
 | art. 494 § 3 | 7 | 0 | 6 | 1 | 0 | 0 | [art-494-par-3.csv](orzecznictwo/art-494-par-3.csv) |
 | art. 494 § 4 | 8 | 3 | 0 | 5 | 3 | 0 | [art-494-par-4.csv](orzecznictwo/art-494-par-4.csv) |
@@ -1663,12 +1666,12 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 505 | 3 | 2 | 1 | 0 | 2 | 0 | [art-505.csv](orzecznictwo/art-505.csv) |
 | art. 505 § 1 | 3 | 2 | 1 | 0 | 2 | 0 | [art-505-par-1.csv](orzecznictwo/art-505-par-1.csv) |
 | art. 505 § 3 | 1 | 1 | 0 | 0 | 1 | 0 | [art-505-par-3.csv](orzecznictwo/art-505-par-3.csv) |
-| art. 506 | 31 | 1 | 24 | 6 | 2 | 0 | [art-506.csv](orzecznictwo/art-506.csv) |
+| art. 506 | 32 | 1 | 24 | 7 | 2 | 0 | [art-506.csv](orzecznictwo/art-506.csv) |
 | art. 506 § 1 | 11 | 1 | 8 | 2 | 1 | 0 | [art-506-par-1.csv](orzecznictwo/art-506-par-1.csv) |
 | art. 506 § 4 | 21 | 1 | 15 | 5 | 1 | 0 | [art-506-par-4.csv](orzecznictwo/art-506-par-4.csv) |
 | art. 506 § 5 | 2 | 1 | 1 | 0 | 1 | 0 | [art-506-par-5.csv](orzecznictwo/art-506-par-5.csv) |
 | art. 506 § 575 | 1 | 1 | 0 | 0 | 1 | 0 | [art-506-par-575.csv](orzecznictwo/art-506-par-575.csv) |
-| art. 507 | 8 | 0 | 2 | 6 | 1 | 0 | [art-507.csv](orzecznictwo/art-507.csv) |
+| art. 507 | 9 | 0 | 2 | 7 | 1 | 0 | [art-507.csv](orzecznictwo/art-507.csv) |
 | art. 507 § 2 | 1 | 0 | 0 | 1 | 0 | 0 | [art-507-par-2.csv](orzecznictwo/art-507-par-2.csv) |
 | art. 509 | 5 | 2 | 2 | 1 | 2 | 0 | [art-509.csv](orzecznictwo/art-509.csv) |
 | art. 509 § 1 | 1 | 1 | 0 | 0 | 1 | 0 | [art-509-par-1.csv](orzecznictwo/art-509-par-1.csv) |
@@ -1685,8 +1688,8 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 514 | 1 | 0 | 1 | 0 | 0 | 0 | [art-514.csv](orzecznictwo/art-514.csv) |
 | art. 515 | 11 | 1 | 7 | 3 | 1 | 0 | [art-515.csv](orzecznictwo/art-515.csv) |
 | art. 515 § 1 | 10 | 2 | 6 | 2 | 2 | 0 | [art-515-par-1.csv](orzecznictwo/art-515-par-1.csv) |
-| art. 516 | 41 | 1 | 25 | 15 | 0 | 1 | [art-516.csv](orzecznictwo/art-516.csv) |
-| art. 516 § 1 | 1 | 0 | 1 | 0 | 0 | 0 | [art-516-par-1.csv](orzecznictwo/art-516-par-1.csv) |
+| art. 516 | 42 | 1 | 25 | 16 | 0 | 1 | [art-516.csv](orzecznictwo/art-516.csv) |
+| art. 516 § 1 | 2 | 0 | 1 | 1 | 0 | 0 | [art-516-par-1.csv](orzecznictwo/art-516-par-1.csv) |
 | art. 516(1) | 4 | 0 | 4 | 0 | 0 | 0 | [art-5161.csv](orzecznictwo/art-5161.csv) |
 | art. 516 § 4 | 1 | 0 | 1 | 0 | 0 | 0 | [art-516-par-4.csv](orzecznictwo/art-516-par-4.csv) |
 | art. 516 § 5 | 1 | 0 | 0 | 1 | 0 | 0 | [art-516-par-5.csv](orzecznictwo/art-516-par-5.csv) |
@@ -1700,9 +1703,10 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 516(17) | 1 | 1 | 0 | 0 | 1 | 0 | [art-51617.csv](orzecznictwo/art-51617.csv) |
 | art. 516(18) | 1 | 1 | 0 | 0 | 1 | 0 | [art-51618.csv](orzecznictwo/art-51618.csv) |
 | art. 518 | 1 | 1 | 0 | 0 | 1 | 0 | [art-518.csv](orzecznictwo/art-518.csv) |
-| art. 521 | 3 | 1 | 0 | 2 | 1 | 0 | [art-521.csv](orzecznictwo/art-521.csv) |
+| art. 521 | 4 | 1 | 0 | 3 | 1 | 0 | [art-521.csv](orzecznictwo/art-521.csv) |
 | art. 521 § 1 | 1 | 0 | 0 | 1 | 0 | 0 | [art-521-par-1.csv](orzecznictwo/art-521-par-1.csv) |
 | art. 521 § 2 | 1 | 0 | 0 | 1 | 0 | 0 | [art-521-par-2.csv](orzecznictwo/art-521-par-2.csv) |
+| art. 521 § 3 | 1 | 0 | 0 | 1 | 0 | 0 | [art-521-par-3.csv](orzecznictwo/art-521-par-3.csv) |
 | art. 522 | 1 | 0 | 1 | 0 | 0 | 0 | [art-522.csv](orzecznictwo/art-522.csv) |
 | art. 522 § 1 | 2 | 1 | 1 | 0 | 1 | 0 | [art-522-par-1.csv](orzecznictwo/art-522-par-1.csv) |
 | art. 522 § 6 | 2 | 1 | 1 | 0 | 1 | 0 | [art-522-par-6.csv](orzecznictwo/art-522-par-6.csv) |
@@ -1711,24 +1715,24 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 527 | 1 | 0 | 1 | 0 | 0 | 0 | [art-527.csv](orzecznictwo/art-527.csv) |
 | art. 527 § 4 | 1 | 0 | 1 | 0 | 0 | 0 | [art-527-par-4.csv](orzecznictwo/art-527-par-4.csv) |
 | art. 528 | 5 | 0 | 5 | 0 | 0 | 0 | [art-528.csv](orzecznictwo/art-528.csv) |
-| art. 529 | 123 | 0 | 67 | 56 | 0 | 0 | [art-529.csv](orzecznictwo/art-529.csv) |
-| art. 529 § 1 | 133 | 8 | 65 | 60 | 10 | 0 | [art-529-par-1.csv](orzecznictwo/art-529-par-1.csv) |
-| art. 529 § 2 | 24 | 7 | 8 | 9 | 8 | 0 | [art-529-par-2.csv](orzecznictwo/art-529-par-2.csv) |
+| art. 529 | 125 | 0 | 67 | 58 | 0 | 0 | [art-529.csv](orzecznictwo/art-529.csv) |
+| art. 529 § 1 | 135 | 8 | 65 | 62 | 10 | 0 | [art-529-par-1.csv](orzecznictwo/art-529-par-1.csv) |
+| art. 529 § 2 | 25 | 7 | 8 | 10 | 8 | 0 | [art-529-par-2.csv](orzecznictwo/art-529-par-2.csv) |
 | art. 530 | 15 | 0 | 7 | 8 | 0 | 0 | [art-530.csv](orzecznictwo/art-530.csv) |
 | art. 530 § 1 | 5 | 0 | 2 | 3 | 0 | 0 | [art-530-par-1.csv](orzecznictwo/art-530-par-1.csv) |
 | art. 530 § 2 | 16 | 2 | 7 | 7 | 3 | 0 | [art-530-par-2.csv](orzecznictwo/art-530-par-2.csv) |
-| art. 531 | 89 | 3 | 47 | 39 | 3 | 0 | [art-531.csv](orzecznictwo/art-531.csv) |
-| art. 531 § 1 | 81 | 9 | 37 | 35 | 10 | 0 | [art-531-par-1.csv](orzecznictwo/art-531-par-1.csv) |
-| art. 531 § 2 | 10 | 0 | 9 | 1 | 1 | 0 | [art-531-par-2.csv](orzecznictwo/art-531-par-2.csv) |
-| art. 531 § 3 | 10 | 2 | 2 | 6 | 2 | 0 | [art-531-par-3.csv](orzecznictwo/art-531-par-3.csv) |
+| art. 531 | 91 | 3 | 47 | 41 | 3 | 0 | [art-531.csv](orzecznictwo/art-531.csv) |
+| art. 531 § 1 | 82 | 9 | 37 | 36 | 10 | 0 | [art-531-par-1.csv](orzecznictwo/art-531-par-1.csv) |
+| art. 531 § 2 | 11 | 0 | 9 | 2 | 1 | 0 | [art-531-par-2.csv](orzecznictwo/art-531-par-2.csv) |
+| art. 531 § 3 | 11 | 2 | 2 | 7 | 2 | 0 | [art-531-par-3.csv](orzecznictwo/art-531-par-3.csv) |
 | art. 531 § 4 | 1 | 0 | 1 | 0 | 0 | 0 | [art-531-par-4.csv](orzecznictwo/art-531-par-4.csv) |
 | art. 531 § 6 | 1 | 1 | 0 | 0 | 1 | 0 | [art-531-par-6.csv](orzecznictwo/art-531-par-6.csv) |
 | art. 532 | 1 | 0 | 1 | 0 | 0 | 0 | [art-532.csv](orzecznictwo/art-532.csv) |
 | art. 532 § 2 | 1 | 1 | 0 | 0 | 1 | 0 | [art-532-par-2.csv](orzecznictwo/art-532-par-2.csv) |
 | art. 533 | 2 | 0 | 2 | 0 | 0 | 0 | [art-533.csv](orzecznictwo/art-533.csv) |
 | art. 533 § 1 | 2 | 1 | 1 | 0 | 1 | 0 | [art-533-par-1.csv](orzecznictwo/art-533-par-1.csv) |
-| art. 534 | 11 | 0 | 2 | 9 | 0 | 0 | [art-534.csv](orzecznictwo/art-534.csv) |
-| art. 534 § 1 | 10 | 2 | 1 | 7 | 1 | 1 | [art-534-par-1.csv](orzecznictwo/art-534-par-1.csv) |
+| art. 534 | 12 | 0 | 2 | 10 | 0 | 0 | [art-534.csv](orzecznictwo/art-534.csv) |
+| art. 534 § 1 | 11 | 2 | 1 | 8 | 1 | 1 | [art-534-par-1.csv](orzecznictwo/art-534-par-1.csv) |
 | art. 535 § 1 | 1 | 0 | 0 | 1 | 0 | 0 | [art-535-par-1.csv](orzecznictwo/art-535-par-1.csv) |
 | art. 535 § 2 | 1 | 0 | 0 | 1 | 0 | 0 | [art-535-par-2.csv](orzecznictwo/art-535-par-2.csv) |
 | art. 535 § 3 | 1 | 0 | 0 | 1 | 0 | 0 | [art-535-par-3.csv](orzecznictwo/art-535-par-3.csv) |
@@ -1738,7 +1742,7 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 539 | 2 | 2 | 0 | 0 | 2 | 0 | [art-539.csv](orzecznictwo/art-539.csv) |
 | art. 539 § 1 | 2 | 2 | 0 | 0 | 2 | 0 | [art-539-par-1.csv](orzecznictwo/art-539-par-1.csv) |
 | art. 539 § 2 | 2 | 2 | 0 | 0 | 2 | 0 | [art-539-par-2.csv](orzecznictwo/art-539-par-2.csv) |
-| art. 541 | 7 | 0 | 2 | 5 | 0 | 0 | [art-541.csv](orzecznictwo/art-541.csv) |
+| art. 541 | 8 | 0 | 2 | 6 | 0 | 0 | [art-541.csv](orzecznictwo/art-541.csv) |
 | art. 541 § 1 | 2 | 0 | 1 | 1 | 0 | 0 | [art-541-par-1.csv](orzecznictwo/art-541-par-1.csv) |
 | art. 541 § 4 | 1 | 0 | 1 | 0 | 0 | 0 | [art-541-par-4.csv](orzecznictwo/art-541-par-4.csv) |
 | art. 541 § 6 | 1 | 0 | 0 | 1 | 0 | 0 | [art-541-par-6.csv](orzecznictwo/art-541-par-6.csv) |
@@ -1748,66 +1752,66 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 544 | 1 | 0 | 0 | 1 | 0 | 0 | [art-544.csv](orzecznictwo/art-544.csv) |
 | art. 545 § 1 | 1 | 1 | 0 | 0 | 1 | 0 | [art-545-par-1.csv](orzecznictwo/art-545-par-1.csv) |
 | art. 545 § 2 | 1 | 1 | 0 | 0 | 1 | 0 | [art-545-par-2.csv](orzecznictwo/art-545-par-2.csv) |
-| art. 546 | 18 | 1 | 9 | 8 | 1 | 0 | [art-546.csv](orzecznictwo/art-546.csv) |
-| art. 546 § 1 | 23 | 6 | 10 | 7 | 7 | 0 | [art-546-par-1.csv](orzecznictwo/art-546-par-1.csv) |
-| art. 546 § 2 | 6 | 3 | 0 | 3 | 3 | 0 | [art-546-par-2.csv](orzecznictwo/art-546-par-2.csv) |
+| art. 546 | 19 | 1 | 9 | 9 | 1 | 0 | [art-546.csv](orzecznictwo/art-546.csv) |
+| art. 546 § 1 | 24 | 6 | 10 | 8 | 7 | 0 | [art-546-par-1.csv](orzecznictwo/art-546-par-1.csv) |
+| art. 546 § 2 | 7 | 3 | 0 | 4 | 3 | 0 | [art-546-par-2.csv](orzecznictwo/art-546-par-2.csv) |
 | art. 547 | 1 | 1 | 0 | 0 | 1 | 0 | [art-547.csv](orzecznictwo/art-547.csv) |
 | art. 549 | 3 | 0 | 1 | 2 | 0 | 0 | [art-549.csv](orzecznictwo/art-549.csv) |
 | art. 549 § 2 | 4 | 1 | 1 | 2 | 1 | 0 | [art-549-par-2.csv](orzecznictwo/art-549-par-2.csv) |
 | art. 550 | 1 | 1 | 0 | 0 | 1 | 0 | [art-550.csv](orzecznictwo/art-550.csv) |
-| art. 551 | 133 | 2 | 81 | 50 | 2 | 0 | [art-551.csv](orzecznictwo/art-551.csv) |
-| art. 551 § 1 | 59 | 3 | 35 | 21 | 4 | 0 | [art-551-par-1.csv](orzecznictwo/art-551-par-1.csv) |
+| art. 551 | 136 | 2 | 83 | 51 | 2 | 0 | [art-551.csv](orzecznictwo/art-551.csv) |
+| art. 551 § 1 | 60 | 3 | 36 | 21 | 4 | 0 | [art-551-par-1.csv](orzecznictwo/art-551-par-1.csv) |
 | art. 551 § 2 | 31 | 6 | 15 | 10 | 8 | 0 | [art-551-par-2.csv](orzecznictwo/art-551-par-2.csv) |
 | art. 551 § 3 | 17 | 5 | 8 | 4 | 8 | 0 | [art-551-par-3.csv](orzecznictwo/art-551-par-3.csv) |
-| art. 551 § 5 | 35 | 1 | 20 | 14 | 2 | 0 | [art-551-par-5.csv](orzecznictwo/art-551-par-5.csv) |
+| art. 551 § 5 | 36 | 1 | 21 | 14 | 2 | 0 | [art-551-par-5.csv](orzecznictwo/art-551-par-5.csv) |
 | art. 551 § 556 | 1 | 0 | 1 | 0 | 0 | 0 | [art-551-par-556.csv](orzecznictwo/art-551-par-556.csv) |
 | art. 551 § 575 | 1 | 0 | 1 | 0 | 0 | 0 | [art-551-par-575.csv](orzecznictwo/art-551-par-575.csv) |
-| art. 552 | 32 | 4 | 11 | 17 | 5 | 0 | [art-552.csv](orzecznictwo/art-552.csv) |
+| art. 552 | 34 | 4 | 12 | 18 | 5 | 0 | [art-552.csv](orzecznictwo/art-552.csv) |
 | art. 552 § 2 | 1 | 0 | 1 | 0 | 0 | 0 | [art-552-par-2.csv](orzecznictwo/art-552-par-2.csv) |
-| art. 553 | 140 | 8 | 81 | 51 | 9 | 0 | [art-553.csv](orzecznictwo/art-553.csv) |
-| art. 553 § 1 | 106 | 13 | 57 | 36 | 17 | 0 | [art-553-par-1.csv](orzecznictwo/art-553-par-1.csv) |
+| art. 553 | 142 | 8 | 82 | 52 | 9 | 0 | [art-553.csv](orzecznictwo/art-553.csv) |
+| art. 553 § 1 | 108 | 13 | 58 | 37 | 17 | 0 | [art-553-par-1.csv](orzecznictwo/art-553-par-1.csv) |
 | art. 553(1) | 1 | 0 | 1 | 0 | 0 | 0 | [art-5531.csv](orzecznictwo/art-5531.csv) |
-| art. 553 § 2 | 18 | 0 | 11 | 7 | 1 | 0 | [art-553-par-2.csv](orzecznictwo/art-553-par-2.csv) |
+| art. 553 § 2 | 19 | 0 | 12 | 7 | 1 | 0 | [art-553-par-2.csv](orzecznictwo/art-553-par-2.csv) |
 | art. 553 § 3 | 19 | 0 | 12 | 7 | 1 | 0 | [art-553-par-3.csv](orzecznictwo/art-553-par-3.csv) |
 | art. 553 § 4 | 1 | 0 | 0 | 1 | 0 | 0 | [art-553-par-4.csv](orzecznictwo/art-553-par-4.csv) |
-| art. 554 | 3 | 0 | 1 | 2 | 0 | 0 | [art-554.csv](orzecznictwo/art-554.csv) |
-| art. 555 | 5 | 0 | 3 | 2 | 1 | 0 | [art-555.csv](orzecznictwo/art-555.csv) |
+| art. 554 | 4 | 0 | 1 | 3 | 0 | 0 | [art-554.csv](orzecznictwo/art-554.csv) |
+| art. 555 | 6 | 0 | 3 | 3 | 1 | 0 | [art-555.csv](orzecznictwo/art-555.csv) |
 | art. 555 § 1 | 2 | 0 | 1 | 1 | 0 | 0 | [art-555-par-1.csv](orzecznictwo/art-555-par-1.csv) |
-| art. 556 | 13 | 1 | 7 | 5 | 2 | 0 | [art-556.csv](orzecznictwo/art-556.csv) |
-| art. 557 | 4 | 0 | 2 | 2 | 0 | 0 | [art-557.csv](orzecznictwo/art-557.csv) |
-| art. 558 | 6 | 1 | 2 | 3 | 0 | 1 | [art-558.csv](orzecznictwo/art-558.csv) |
+| art. 556 | 14 | 1 | 7 | 6 | 2 | 0 | [art-556.csv](orzecznictwo/art-556.csv) |
+| art. 557 | 5 | 0 | 2 | 3 | 0 | 0 | [art-557.csv](orzecznictwo/art-557.csv) |
+| art. 558 | 7 | 1 | 2 | 4 | 0 | 1 | [art-558.csv](orzecznictwo/art-558.csv) |
 | art. 558 § 1 | 3 | 0 | 1 | 2 | 1 | 0 | [art-558-par-1.csv](orzecznictwo/art-558-par-1.csv) |
 | art. 558 § 2 | 1 | 0 | 0 | 1 | 0 | 0 | [art-558-par-2.csv](orzecznictwo/art-558-par-2.csv) |
-| art. 559 | 5 | 0 | 3 | 2 | 1 | 0 | [art-559.csv](orzecznictwo/art-559.csv) |
+| art. 559 | 6 | 0 | 3 | 3 | 1 | 0 | [art-559.csv](orzecznictwo/art-559.csv) |
 | art. 559 § 1 | 1 | 0 | 1 | 0 | 0 | 0 | [art-559-par-1.csv](orzecznictwo/art-559-par-1.csv) |
 | art. 559 § 2 | 2 | 0 | 2 | 0 | 1 | 0 | [art-559-par-2.csv](orzecznictwo/art-559-par-2.csv) |
 | art. 559 § 4 | 1 | 0 | 1 | 0 | 1 | 0 | [art-559-par-4.csv](orzecznictwo/art-559-par-4.csv) |
-| art. 560 | 9 | 2 | 4 | 3 | 2 | 1 | [art-560.csv](orzecznictwo/art-560.csv) |
+| art. 560 | 10 | 2 | 4 | 4 | 2 | 1 | [art-560.csv](orzecznictwo/art-560.csv) |
 | art. 560 § 1 | 4 | 0 | 3 | 1 | 2 | 0 | [art-560-par-1.csv](orzecznictwo/art-560-par-1.csv) |
 | art. 560 § 2 | 2 | 0 | 2 | 0 | 2 | 0 | [art-560-par-2.csv](orzecznictwo/art-560-par-2.csv) |
 | art. 560 § 3 | 1 | 1 | 0 | 0 | 0 | 1 | [art-560-par-3.csv](orzecznictwo/art-560-par-3.csv) |
-| art. 561 | 4 | 0 | 1 | 3 | 0 | 0 | [art-561.csv](orzecznictwo/art-561.csv) |
-| art. 562 | 8 | 0 | 6 | 2 | 0 | 0 | [art-562.csv](orzecznictwo/art-562.csv) |
+| art. 561 | 5 | 0 | 1 | 4 | 0 | 0 | [art-561.csv](orzecznictwo/art-561.csv) |
+| art. 562 | 9 | 0 | 6 | 3 | 0 | 0 | [art-562.csv](orzecznictwo/art-562.csv) |
 | art. 562 § 1 | 4 | 0 | 2 | 2 | 0 | 0 | [art-562-par-1.csv](orzecznictwo/art-562-par-1.csv) |
-| art. 563 | 8 | 1 | 3 | 4 | 0 | 1 | [art-563.csv](orzecznictwo/art-563.csv) |
+| art. 563 | 9 | 1 | 3 | 5 | 0 | 1 | [art-563.csv](orzecznictwo/art-563.csv) |
 | art. 563 § 6 | 1 | 0 | 0 | 1 | 0 | 0 | [art-563-par-6.csv](orzecznictwo/art-563-par-6.csv) |
-| art. 564 | 6 | 0 | 4 | 2 | 1 | 0 | [art-564.csv](orzecznictwo/art-564.csv) |
+| art. 564 | 7 | 0 | 4 | 3 | 1 | 0 | [art-564.csv](orzecznictwo/art-564.csv) |
 | art. 564 § 1 | 2 | 0 | 1 | 1 | 0 | 0 | [art-564-par-1.csv](orzecznictwo/art-564-par-1.csv) |
-| art. 565 | 4 | 0 | 3 | 1 | 0 | 0 | [art-565.csv](orzecznictwo/art-565.csv) |
+| art. 565 | 5 | 0 | 3 | 2 | 0 | 0 | [art-565.csv](orzecznictwo/art-565.csv) |
 | art. 565 § 1 | 2 | 1 | 0 | 1 | 0 | 1 | [art-565-par-1.csv](orzecznictwo/art-565-par-1.csv) |
-| art. 566 | 4 | 1 | 2 | 1 | 0 | 1 | [art-566.csv](orzecznictwo/art-566.csv) |
+| art. 566 | 5 | 1 | 2 | 2 | 0 | 1 | [art-566.csv](orzecznictwo/art-566.csv) |
 | art. 566 § 1 | 1 | 0 | 1 | 0 | 0 | 0 | [art-566-par-1.csv](orzecznictwo/art-566-par-1.csv) |
 | art. 566 § 2 | 1 | 1 | 0 | 0 | 0 | 1 | [art-566-par-2.csv](orzecznictwo/art-566-par-2.csv) |
-| art. 567 | 8 | 0 | 5 | 3 | 0 | 0 | [art-567.csv](orzecznictwo/art-567.csv) |
+| art. 567 | 9 | 0 | 5 | 4 | 0 | 0 | [art-567.csv](orzecznictwo/art-567.csv) |
 | art. 567 § 1 | 3 | 0 | 2 | 1 | 0 | 0 | [art-567-par-1.csv](orzecznictwo/art-567-par-1.csv) |
 | art. 567 § 2 | 3 | 1 | 1 | 1 | 0 | 1 | [art-567-par-2.csv](orzecznictwo/art-567-par-2.csv) |
 | art. 567 § 3 | 1 | 0 | 1 | 0 | 0 | 0 | [art-567-par-3.csv](orzecznictwo/art-567-par-3.csv) |
-| art. 568 | 6 | 0 | 5 | 1 | 0 | 0 | [art-568.csv](orzecznictwo/art-568.csv) |
+| art. 568 | 7 | 0 | 5 | 2 | 0 | 0 | [art-568.csv](orzecznictwo/art-568.csv) |
 | art. 568 § 1 | 2 | 0 | 1 | 1 | 0 | 0 | [art-568-par-1.csv](orzecznictwo/art-568-par-1.csv) |
-| art. 569 | 4 | 1 | 2 | 1 | 1 | 0 | [art-569.csv](orzecznictwo/art-569.csv) |
+| art. 569 | 5 | 1 | 2 | 2 | 1 | 0 | [art-569.csv](orzecznictwo/art-569.csv) |
 | art. 569 § 1 | 1 | 0 | 1 | 0 | 0 | 0 | [art-569-par-1.csv](orzecznictwo/art-569-par-1.csv) |
 | art. 569 § 2 | 1 | 0 | 1 | 0 | 0 | 0 | [art-569-par-2.csv](orzecznictwo/art-569-par-2.csv) |
-| art. 570 | 2 | 0 | 1 | 1 | 0 | 0 | [art-570.csv](orzecznictwo/art-570.csv) |
+| art. 570 | 3 | 0 | 1 | 2 | 0 | 0 | [art-570.csv](orzecznictwo/art-570.csv) |
 | art. 571 | 8 | 0 | 6 | 2 | 0 | 0 | [art-571.csv](orzecznictwo/art-571.csv) |
 | art. 572 | 3 | 0 | 3 | 0 | 0 | 0 | [art-572.csv](orzecznictwo/art-572.csv) |
 | art. 573 | 2 | 0 | 2 | 0 | 0 | 0 | [art-573.csv](orzecznictwo/art-573.csv) |
@@ -1827,12 +1831,12 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 579 § 1 | 2 | 0 | 2 | 0 | 0 | 0 | [art-579-par-1.csv](orzecznictwo/art-579-par-1.csv) |
 | art. 579 § 2 | 1 | 0 | 1 | 0 | 0 | 0 | [art-579-par-2.csv](orzecznictwo/art-579-par-2.csv) |
 | art. 580 | 1 | 0 | 1 | 0 | 0 | 0 | [art-580.csv](orzecznictwo/art-580.csv) |
-| art. 581 | 14 | 1 | 10 | 3 | 1 | 0 | [art-581.csv](orzecznictwo/art-581.csv) |
+| art. 581 | 15 | 1 | 10 | 4 | 1 | 0 | [art-581.csv](orzecznictwo/art-581.csv) |
 | art. 581 § 1 | 2 | 0 | 2 | 0 | 0 | 0 | [art-581-par-1.csv](orzecznictwo/art-581-par-1.csv) |
-| art. 582 | 8 | 0 | 7 | 1 | 1 | 0 | [art-582.csv](orzecznictwo/art-582.csv) |
-| art. 583 | 4 | 0 | 3 | 1 | 0 | 0 | [art-583.csv](orzecznictwo/art-583.csv) |
+| art. 582 | 9 | 0 | 7 | 2 | 1 | 0 | [art-582.csv](orzecznictwo/art-582.csv) |
+| art. 583 | 5 | 0 | 3 | 2 | 0 | 0 | [art-583.csv](orzecznictwo/art-583.csv) |
 | art. 583 § 1 | 1 | 0 | 0 | 1 | 0 | 0 | [art-583-par-1.csv](orzecznictwo/art-583-par-1.csv) |
-| art. 584 | 23 | 3 | 11 | 9 | 1 | 2 | [art-584.csv](orzecznictwo/art-584.csv) |
+| art. 584 | 24 | 3 | 11 | 10 | 1 | 2 | [art-584.csv](orzecznictwo/art-584.csv) |
 | art. 584(1) | 33 | 2 | 18 | 13 | 3 | 0 | [art-5841.csv](orzecznictwo/art-5841.csv) |
 | art. 584 § 1 | 1 | 0 | 1 | 0 | 0 | 0 | [art-584-par-1.csv](orzecznictwo/art-584-par-1.csv) |
 | art. 584(1) § 1 | 9 | 1 | 7 | 1 | 2 | 0 | [art-5841-par-1.csv](orzecznictwo/art-5841-par-1.csv) |
@@ -1852,7 +1856,7 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 584(10) | 1 | 0 | 1 | 0 | 0 | 0 | [art-58410.csv](orzecznictwo/art-58410.csv) |
 | art. 584(10) § 1 | 1 | 0 | 1 | 0 | 0 | 0 | [art-58410-par-1.csv](orzecznictwo/art-58410-par-1.csv) |
 | art. 584(10) § 2 | 1 | 0 | 1 | 0 | 0 | 0 | [art-58410-par-2.csv](orzecznictwo/art-58410-par-2.csv) |
-| art. 584(13) | 23 | 2 | 14 | 7 | 3 | 0 | [art-58413.csv](orzecznictwo/art-58413.csv) |
+| art. 584(13) | 24 | 2 | 15 | 7 | 3 | 0 | [art-58413.csv](orzecznictwo/art-58413.csv) |
 | art. 584(13) § 1 | 1 | 0 | 1 | 0 | 0 | 0 | [art-58413-par-1.csv](orzecznictwo/art-58413-par-1.csv) |
 | art. 585 | 134 | 15 | 101 | 18 | 15 | 5 | [art-585.csv](orzecznictwo/art-585.csv) |
 | art. 585 § 1 | 105 | 11 | 84 | 10 | 14 | 4 | [art-585-par-1.csv](orzecznictwo/art-585-par-1.csv) |
@@ -1963,10 +1967,10 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | art. 242243 | 1 | 1 | 0 | 0 | 1 | 0 | [art-242243.csv](orzecznictwo/art-242243.csv) |
 | art. 252425 | 1 | 0 | 1 | 0 | 1 | 0 | [art-252425.csv](orzecznictwo/art-252425.csv) |
 | art. 584158413 | 1 | 1 | 0 | 0 | 1 | 0 | [art-584158413.csv](orzecznictwo/art-584158413.csv) |
-| § 1 | 216 | 39 | 119 | 58 | 44 | 2 | [par-1.csv](orzecznictwo/par-1.csv) |
-| § 2 | 191 | 21 | 128 | 42 | 22 | 1 | [par-2.csv](orzecznictwo/par-2.csv) |
+| § 1 | 217 | 39 | 119 | 59 | 44 | 2 | [par-1.csv](orzecznictwo/par-1.csv) |
+| § 2 | 194 | 21 | 129 | 44 | 22 | 1 | [par-2.csv](orzecznictwo/par-2.csv) |
 | § 3 | 42 | 8 | 19 | 15 | 9 | 1 | [par-3.csv](orzecznictwo/par-3.csv) |
-| § 4 | 44 | 7 | 20 | 17 | 9 | 0 | [par-4.csv](orzecznictwo/par-4.csv) |
+| § 4 | 45 | 7 | 20 | 18 | 9 | 0 | [par-4.csv](orzecznictwo/par-4.csv) |
 | § 5 | 11 | 3 | 6 | 2 | 3 | 0 | [par-5.csv](orzecznictwo/par-5.csv) |
 | § 6 | 3 | 1 | 2 | 0 | 1 | 0 | [par-6.csv](orzecznictwo/par-6.csv) |
 | § 7 | 2 | 0 | 2 | 0 | 0 | 0 | [par-7.csv](orzecznictwo/par-7.csv) |
@@ -1990,7 +1994,7 @@ Legenda: ★★★ wiodące (≥75) | ★★ istotne (50–74) | ★ pomocnicze 
 | § 248 | 1 | 0 | 1 | 0 | 0 | 0 | [par-248.csv](orzecznictwo/par-248.csv) |
 | § 252 | 1 | 0 | 1 | 0 | 0 | 0 | [par-252.csv](orzecznictwo/par-252.csv) |
 | § 575 | 1 | 1 | 0 | 0 | 1 | 0 | [par-575.csv](orzecznictwo/par-575.csv) |
-| (ogólnie) | 377 | 0 | 227 | 150 | 0 | 0 | [ogolnie.csv](orzecznictwo/ogolnie.csv) |
+| (ogólnie) | 381 | 0 | 230 | 151 | 0 | 0 | [ogolnie.csv](orzecznictwo/ogolnie.csv) |
 
 ## Najważniejsze orzeczenia
 
@@ -2115,21 +2119,21 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2008-06-26 | SN | [II CSK 49/08](https://www.saos.org.pl/judgments/88326) | Wyrok (score: 78)
 - ★★ 2016-02-26 | SN | [IV CZ 93/15](https://www.saos.org.pl/judgments/244672) | Postanowienie (score: 69)
 - ★★ 2007-02-28 | SN | [V CSK 440/06](https://www.saos.org.pl/judgments/85340) | Postanowienie (score: 69)
+- ★★ 2026-06-17 | SO | [III AUa 1166/25](https://www.saos.org.pl/judgments/549402) | Wyrok (score: 56)
+- ★★ 2026-04-21 | SO | [III AUa 931/25](https://www.saos.org.pl/judgments/549052) | Wyrok (score: 56)
+- ★★ 2026-02-02 | SO | [III AUa 745/23](https://www.saos.org.pl/judgments/552979) | Wyrok (score: 56)
+- ★★ 2025-12-10 | SO | [III AUa 518/25](https://www.saos.org.pl/judgments/548231) | Wyrok (score: 56)
+- ★★ 2025-11-27 | SO | [III AUa 160/25](https://www.saos.org.pl/judgments/551478) | Wyrok (score: 56)
+- ★★ 2025-10-29 | SO | [III AUa 123/25](https://www.saos.org.pl/judgments/551475) | Wyrok (score: 56)
+- ★★ 2025-10-15 | SO | [III AUa 419/24](https://www.saos.org.pl/judgments/548224) | Wyrok (score: 56)
+- ★★ 2025-07-18 | SO | [III AUa 840/24](https://www.saos.org.pl/judgments/548251) | Wyrok (score: 56)
+- ★★ 2025-06-26 | SO | [III AUa 17/25](https://www.saos.org.pl/judgments/548210) | Wyrok (score: 56)
 - ★★ 2025-06-11 | SO | [III AUa 1192/24](https://www.saos.org.pl/judgments/537898) | Wyrok (score: 56)
 - ★★ 2025-06-03 | SO | [III AUa 974/24](https://www.saos.org.pl/judgments/537947) | Wyrok (score: 56)
 - ★★ 2025-04-09 | SO | [III AUa 690/24](https://www.saos.org.pl/judgments/537931) | Wyrok (score: 56)
 - ★★ 2025-03-31 | SO | [I AGa 40/24](https://www.saos.org.pl/judgments/546014) | Wyrok (score: 56)
 - ★★ 2025-03-18 | SO | [III AUa 144/24](https://www.saos.org.pl/judgments/534704) | Wyrok (score: 56)
 - ★★ 2025-02-26 | SO | [III AUa 267/23](https://www.saos.org.pl/judgments/531374) | Wyrok (score: 56)
-- ★★ 2025-02-05 | SO | [III AUa 179/24](https://www.saos.org.pl/judgments/537905) | Wyrok (score: 56)
-- ★★ 2025-01-15 | SO | [III AUa 32/24](https://www.saos.org.pl/judgments/539090) | Wyrok (score: 56)
-- ★★ 2024-09-30 | SO | [III AUa 324/23](https://www.saos.org.pl/judgments/530922) | Wyrok (score: 56)
-- ★★ 2024-07-25 | SO | [III AUa 294/23](https://www.saos.org.pl/judgments/520843) | Wyrok (score: 56)
-- ★★ 2024-03-11 | SO | [I AGa 353/22](https://www.saos.org.pl/judgments/495069) | Wyrok (score: 56)
-- ★★ 2023-07-07 | SO | [I AGa 100/23](https://www.saos.org.pl/judgments/494854) | Wyrok (score: 56)
-- ★★ 2023-06-21 | SO | [III AUa 885/22](https://www.saos.org.pl/judgments/492391) | Wyrok (score: 56)
-- ★★ 2023-03-31 | SO | [III AUa 457/22](https://www.saos.org.pl/judgments/505002) | Wyrok (score: 56)
-- ★★ 2023-03-06 | SO | [I AGa 63/22](https://www.saos.org.pl/judgments/490328) | Wyrok (score: 56)
 
 ### art. 4 § 1 (20 wiodących)
 
@@ -2152,7 +2156,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2015-06-19 | SN | [IV CSK 564/14](https://www.saos.org.pl/judgments/245642) | Postanowienie (score: 69)
 - ★★ 2011-07-21 | SN | [I KZP 7/11](https://www.saos.org.pl/judgments/95473) | Postanowienie (score: 69)
 - ★★ 2007-02-28 | SN | [V CSK 440/06](https://www.saos.org.pl/judgments/85340) | Postanowienie (score: 69)
-- ★★ 2025-06-11 | SO | [III AUa 1192/24](https://www.saos.org.pl/judgments/537898) | Wyrok (score: 56)
+- ★★ 2026-02-02 | SO | [III AUa 745/23](https://www.saos.org.pl/judgments/552979) | Wyrok (score: 56)
 
 ### art. 4 § 3 (1 wiodących)
 
@@ -2213,11 +2217,12 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2015-05-29 | SO | [VI ACa 1025/14](https://www.saos.org.pl/judgments/173455) | Wyrok (score: 56)
 - ★★ 2013-11-29 | SO | [I ACa 1260/13](https://www.saos.org.pl/judgments/38165) | Wyrok (score: 56)
 
-### art. 6 (19 wiodących)
+### art. 6 (20 wiodących)
 
 - ★★★ 2011-10-12 | SN | [II CSK 95/11](https://www.saos.org.pl/judgments/95962) | Wyrok (score: 78)
 - ★★★ 2005-06-10 | SN | [II CK 715/04](https://www.saos.org.pl/judgments/163306) | Wyrok (score: 78)
 - ★★ 2011-01-26 | SN | [IV CSK 284/10](https://www.saos.org.pl/judgments/94044) | Postanowienie (score: 69)
+- ★★ 2025-11-27 | SO | [III AUa 160/25](https://www.saos.org.pl/judgments/551478) | Wyrok (score: 56)
 - ★★ 2025-03-31 | SO | [I AGa 40/24](https://www.saos.org.pl/judgments/546014) | Wyrok (score: 56)
 - ★★ 2022-09-23 | SO | [I AGa 215/20](https://www.saos.org.pl/judgments/494959) | Wyrok (score: 56)
 - ★★ 2019-07-05 | SO | [I AGa 439/18](https://www.saos.org.pl/judgments/397679) | Wyrok (score: 56)
@@ -2417,6 +2422,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2012-10-04 | SN | [I CSK 100/12](https://www.saos.org.pl/judgments/99184) | Postanowienie (score: 69)
 - ★★ 2005-04-13 | SN | [V CK 729/04](https://www.saos.org.pl/judgments/163171) | Postanowienie (score: 69)
 - ★★ 2004-12-10 | SN | [III CK 55/04](https://www.saos.org.pl/judgments/83058) | Postanowienie (score: 69)
+- ★★ 2026-05-11 | SO | [I AGa 306/22](https://www.saos.org.pl/judgments/556833) | Wyrok (score: 56)
 - ★★ 2025-04-28 | SO | [I AGa 438/23](https://www.saos.org.pl/judgments/546682) | Wyrok (score: 56)
 - ★★ 2025-03-31 | SO | [I AGa 40/24](https://www.saos.org.pl/judgments/546014) | Wyrok (score: 56)
 - ★★ 2022-05-30 | SO | [I AGa 77/22](https://www.saos.org.pl/judgments/473349) | Wyrok (score: 56)
@@ -2429,7 +2435,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2019-10-29 | SO | [I AGa 322/18](https://www.saos.org.pl/judgments/412958) | Wyrok (score: 56)
 - ★★ 2019-07-05 | SO | [I AGa 439/18](https://www.saos.org.pl/judgments/397679) | Wyrok (score: 56)
 - ★★ 2019-04-17 | SO | [II AKa 407/18](https://www.saos.org.pl/judgments/384531) | Wyrok (score: 56)
-- ★★ 2019-04-10 | SO | [I AGa 506/18](https://www.saos.org.pl/judgments/403891) | Wyrok (score: 56)
 
 ### art. 11 § 1 (16 wiodących)
 
@@ -2529,6 +2534,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2016-02-05 | SN | [IV CSK 445/15](https://www.saos.org.pl/judgments/244477) | Wyrok (score: 78)
 - ★★★ 2015-06-03 | SN | [V CSK 592/14](https://www.saos.org.pl/judgments/245564) | Wyrok (score: 78)
 - ★★ 2025-03-31 | SO | [I AGa 40/24](https://www.saos.org.pl/judgments/546014) | Wyrok (score: 56)
+- ★★ 2023-06-21 | SO | [I AGa 180/22](https://www.saos.org.pl/judgments/555977) | Wyrok (score: 56)
 - ★★ 2023-05-22 | SO | [I AGa 307/21](https://www.saos.org.pl/judgments/529113) | Wyrok (score: 56)
 - ★★ 2023-03-08 | SO | [V AGa 6/21](https://www.saos.org.pl/judgments/492564) | Wyrok (score: 56)
 - ★★ 2019-07-05 | SO | [I AGa 439/18](https://www.saos.org.pl/judgments/397679) | Wyrok (score: 56)
@@ -2544,7 +2550,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2014-11-20 | SO | [I ACa 387/14](https://www.saos.org.pl/judgments/131940) | Wyrok (score: 56)
 - ★★ 2014-05-20 | SO | [I ACa 370/14](https://www.saos.org.pl/judgments/75171) | Wyrok (score: 56)
 - ★★ 2014-04-11 | SO | [I ACa 802/13](https://www.saos.org.pl/judgments/47329) | Wyrok (score: 56)
-- ★★ 2013-08-02 | SO | [I ACa 250/13](https://www.saos.org.pl/judgments/23401) | Wyrok (score: 56)
 
 ### art. 14 § 1 (9 wiodących)
 
@@ -2558,9 +2563,10 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2013-01-24 | SO | [I ACa 1263/12](https://www.saos.org.pl/judgments/19399) | Wyrok (score: 56)
 - ★★ 2012-09-07 | SO | [VI ACa 513/12](https://www.saos.org.pl/judgments/1223) | Wyrok (score: 56)
 
-### art. 14 § 2 (3 wiodących)
+### art. 14 § 2 (4 wiodących)
 
 - ★★★ 2009-10-29 | SN | [III CZP 61/09](https://www.saos.org.pl/judgments/91142) | Uchwała (score: 89)
+- ★★ 2023-06-21 | SO | [I AGa 180/22](https://www.saos.org.pl/judgments/555977) | Wyrok (score: 56)
 - ★★ 2012-11-14 | SO | [I ACa 808/12](https://www.saos.org.pl/judgments/3161) | Wyrok (score: 56)
 - ★★ 2012-06-14 | SO | [I ACa 1382/11](https://www.saos.org.pl/judgments/9295) | Wyrok (score: 56)
 
@@ -2790,9 +2796,12 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2015-05-28 | SN | [III CSK 283/14](https://www.saos.org.pl/judgments/245526) | Wyrok (score: 78)
 - ★★★ 2005-07-13 | SN | [I UK 292/04](https://www.saos.org.pl/judgments/83589) | Wyrok (score: 78)
 - ★★ 2007-10-25 | SN | [I KZP 33/07](https://www.saos.org.pl/judgments/86740) | Postanowienie (score: 69)
+- ★★ 2026-04-29 | SO | [I AGa 223/23](https://www.saos.org.pl/judgments/556144) | Wyrok (score: 56)
+- ★★ 2026-04-17 | SO | [I AGa 201/23](https://www.saos.org.pl/judgments/556143) | Wyrok (score: 56)
 - ★★ 2025-12-23 | SO | [V AGa 390/25](https://www.saos.org.pl/judgments/543981) | Wyrok (score: 56)
 - ★★ 2025-03-31 | SO | [I AGa 40/24](https://www.saos.org.pl/judgments/546014) | Wyrok (score: 56)
 - ★★ 2025-02-24 | SO | [I AGa 76/23](https://www.saos.org.pl/judgments/542151) | Wyrok (score: 56)
+- ★★ 2024-09-09 | SO | [V AGa 139/23](https://www.saos.org.pl/judgments/554395) | Wyrok (score: 56)
 - ★★ 2023-09-21 | SO | [I AGa 276/21](https://www.saos.org.pl/judgments/495001) | Wyrok (score: 56)
 - ★★ 2023-05-25 | SO | [II AKa 98/23](https://www.saos.org.pl/judgments/501332) | Wyrok (score: 56)
 - ★★ 2022-12-30 | SO | [III AUa 2145/21](https://www.saos.org.pl/judgments/486133) | Wyrok (score: 56)
@@ -2800,16 +2809,14 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2021-08-12 | SO | [II AKa 258/20](https://www.saos.org.pl/judgments/449065) | Wyrok (score: 56)
 - ★★ 2021-04-08 | SO | [VII AGa 388/20](https://www.saos.org.pl/judgments/438715) | Wyrok (score: 56)
 - ★★ 2020-07-13 | SO | [I ACa 403/19](https://www.saos.org.pl/judgments/417820) | Wyrok (score: 56)
-- ★★ 2020-06-23 | SO | [V AGa 52/18](https://www.saos.org.pl/judgments/428839) | Wyrok (score: 56)
-- ★★ 2020-03-05 | SO | [I ACa 363/19](https://www.saos.org.pl/judgments/419318) | Wyrok (score: 56)
-- ★★ 2020-02-03 | SO | [VII AGa 1121/18](https://www.saos.org.pl/judgments/425536) | Wyrok (score: 56)
 
-### art. 18 § 1 (16 wiodących)
+### art. 18 § 1 (17 wiodących)
 
 - ★★★ 2009-10-22 | SN | [III CZP 63/09](https://www.saos.org.pl/judgments/91091) | Uchwała (score: 89)
 - ★★★ 2013-05-14 | TK | [SK 19/11](https://www.saos.org.pl/judgments/111673) | Postanowienie (score: 80)
 - ★★★ 2016-02-17 | SN | [III CSK 107/15](https://www.saos.org.pl/judgments/244645) | Wyrok (score: 78)
 - ★★★ 2008-01-10 | SN | [IV CSK 356/07](https://www.saos.org.pl/judgments/87020) | Wyrok (score: 78)
+- ★★ 2026-04-17 | SO | [I AGa 201/23](https://www.saos.org.pl/judgments/556143) | Wyrok (score: 56)
 - ★★ 2021-04-08 | SO | [VII AGa 388/20](https://www.saos.org.pl/judgments/438715) | Wyrok (score: 56)
 - ★★ 2019-05-08 | SO | [I AGa 274/18](https://www.saos.org.pl/judgments/433977) | Wyrok (score: 56)
 - ★★ 2019-02-22 | SO | [VII AGa 1850/18](https://www.saos.org.pl/judgments/380179) | Wyrok (score: 56)
@@ -2834,6 +2841,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2007-10-25 | SN | [I KZP 33/07](https://www.saos.org.pl/judgments/86740) | Postanowienie (score: 69)
 - ★★ 2025-12-23 | SO | [V AGa 390/25](https://www.saos.org.pl/judgments/543981) | Wyrok (score: 56)
 - ★★ 2025-02-24 | SO | [I AGa 76/23](https://www.saos.org.pl/judgments/542151) | Wyrok (score: 56)
+- ★★ 2024-09-09 | SO | [V AGa 139/23](https://www.saos.org.pl/judgments/554395) | Wyrok (score: 56)
 - ★★ 2023-09-21 | SO | [I AGa 276/21](https://www.saos.org.pl/judgments/495001) | Wyrok (score: 56)
 - ★★ 2023-05-25 | SO | [II AKa 98/23](https://www.saos.org.pl/judgments/501332) | Wyrok (score: 56)
 - ★★ 2022-12-30 | SO | [III AUa 2145/21](https://www.saos.org.pl/judgments/486133) | Wyrok (score: 56)
@@ -2844,7 +2852,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2020-03-05 | SO | [I ACa 363/19](https://www.saos.org.pl/judgments/419318) | Wyrok (score: 56)
 - ★★ 2020-02-03 | SO | [VII AGa 1121/18](https://www.saos.org.pl/judgments/425536) | Wyrok (score: 56)
 - ★★ 2019-12-09 | SO | [III AUa 45/19](https://www.saos.org.pl/judgments/418899) | Wyrok (score: 56)
-- ★★ 2019-09-13 | SO | [II AKa 209/18](https://www.saos.org.pl/judgments/399514) | Wyrok (score: 56)
 
 ### art. 18 § 3 (13 wiodących)
 
@@ -4225,6 +4232,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2015-08-20 | SN | [II CSK 505/14](https://www.saos.org.pl/judgments/243148) | Wyrok (score: 78)
 - ★★★ 2009-01-16 | SN | [V CSK 240/08](https://www.saos.org.pl/judgments/89476) | Wyrok (score: 78)
 - ★★★ 2007-10-10 | SN | [I CSK 263/07](https://www.saos.org.pl/judgments/164892) | Wyrok (score: 78)
+- ★★ 2026-02-02 | SO | [III AUa 745/23](https://www.saos.org.pl/judgments/552979) | Wyrok (score: 56)
 - ★★ 2025-10-30 | SO | [V ACa 641/25](https://www.saos.org.pl/judgments/540867) | Wyrok (score: 56)
 - ★★ 2025-03-31 | SO | [I AGa 40/24](https://www.saos.org.pl/judgments/546014) | Wyrok (score: 56)
 - ★★ 2025-03-03 | SO | [I AGa 235/24](https://www.saos.org.pl/judgments/537534) | Wyrok (score: 56)
@@ -4240,11 +4248,11 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2019-06-06 | SO | [I AGa 350/18](https://www.saos.org.pl/judgments/433979) | Wyrok (score: 56)
 - ★★ 2018-06-25 | SO | [V AGa 127/18](https://www.saos.org.pl/judgments/369732) | Wyrok (score: 56)
 - ★★ 2018-03-08 | SO | [I ACa 599/17](https://www.saos.org.pl/judgments/336280) | Wyrok (score: 56)
-- ★★ 2017-11-24 | SO | [I ACa 955/17](https://www.saos.org.pl/judgments/332586) | Wyrok (score: 56)
 
-### art. 58 § 1 (15 wiodących)
+### art. 58 § 1 (16 wiodących)
 
 - ★★★ 2007-10-10 | SN | [I CSK 263/07](https://www.saos.org.pl/judgments/164892) | Wyrok (score: 78)
+- ★★ 2026-02-02 | SO | [III AUa 745/23](https://www.saos.org.pl/judgments/552979) | Wyrok (score: 56)
 - ★★ 2025-03-03 | SO | [I AGa 235/24](https://www.saos.org.pl/judgments/537534) | Wyrok (score: 56)
 - ★★ 2024-11-22 | SO | [V AGa 302/22](https://www.saos.org.pl/judgments/533186) | Wyrok (score: 56)
 - ★★ 2023-11-30 | SO | [I AGa 175/22](https://www.saos.org.pl/judgments/494923) | Wyrok (score: 56)
@@ -4296,6 +4304,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 ### art. 61 (20 wiodących)
 
 - ★★ 2011-04-15 | SN | [III CZ 19/11](https://www.saos.org.pl/judgments/94734) | Postanowienie (score: 69)
+- ★★ 2026-01-12 | SO | [I AGa 266/24](https://www.saos.org.pl/judgments/554006) | Wyrok (score: 56)
 - ★★ 2025-03-31 | SO | [I AGa 40/24](https://www.saos.org.pl/judgments/546014) | Wyrok (score: 56)
 - ★★ 2025-03-03 | SO | [I AGa 235/24](https://www.saos.org.pl/judgments/537534) | Wyrok (score: 56)
 - ★★ 2024-11-22 | SO | [V AGa 302/22](https://www.saos.org.pl/judgments/533186) | Wyrok (score: 56)
@@ -4314,7 +4323,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2013-01-18 | SO | [V ACa 730/12](https://www.saos.org.pl/judgments/9915) | Wyrok (score: 56)
 - ★★ 2012-11-30 | SO | [I ACa 1096/12](https://www.saos.org.pl/judgments/6811) | Wyrok (score: 56)
 - ★★ 2012-11-09 | SO | [I ACa 534/12](https://www.saos.org.pl/judgments/11358) | Wyrok (score: 56)
-- ★★ 2012-08-01 | SO | [II AKa 198/12](https://www.saos.org.pl/judgments/135948) | Wyrok (score: 56)
 
 ### art. 61 § 1 (11 wiodących)
 
@@ -4543,6 +4551,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2005-10-28 | SN | [II CK 275/05](https://www.saos.org.pl/judgments/163666) | Wyrok (score: 78)
 - ★★★ 2005-07-07 | SN | [II PK 353/04](https://www.saos.org.pl/judgments/83566) | Wyrok (score: 78)
 - ★★ 2011-06-29 | SN | [IV CSK 473/10](https://www.saos.org.pl/judgments/95317) | Postanowienie (score: 69)
+- ★★ 2026-02-02 | SO | [III AUa 745/23](https://www.saos.org.pl/judgments/552979) | Wyrok (score: 56)
 - ★★ 2025-03-31 | SO | [I AGa 40/24](https://www.saos.org.pl/judgments/546014) | Wyrok (score: 56)
 - ★★ 2024-11-22 | SO | [V AGa 302/22](https://www.saos.org.pl/judgments/533186) | Wyrok (score: 56)
 - ★★ 2022-07-15 | SO | [I AGa 46/22](https://www.saos.org.pl/judgments/479143) | Wyrok (score: 56)
@@ -4556,7 +4565,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2018-03-08 | SO | [I ACa 599/17](https://www.saos.org.pl/judgments/336280) | Wyrok (score: 56)
 - ★★ 2017-11-24 | SO | [I ACa 955/17](https://www.saos.org.pl/judgments/332586) | Wyrok (score: 56)
 - ★★ 2017-07-07 | SO | [I ACa 120/17](https://www.saos.org.pl/judgments/298829) | Wyrok (score: 56)
-- ★★ 2017-05-15 | SO | [I ACa 442/16](https://www.saos.org.pl/judgments/344387) | Wyrok (score: 56)
 
 ### art. 67 § 1 (20 wiodących)
 
@@ -4567,6 +4575,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2007-10-10 | SN | [I CSK 263/07](https://www.saos.org.pl/judgments/164892) | Wyrok (score: 78)
 - ★★ 2016-02-03 | SN | [V CSK 336/15](https://www.saos.org.pl/judgments/244508) | Postanowienie (score: 69)
 - ★★ 2011-06-29 | SN | [IV CSK 473/10](https://www.saos.org.pl/judgments/95317) | Postanowienie (score: 69)
+- ★★ 2026-02-02 | SO | [III AUa 745/23](https://www.saos.org.pl/judgments/552979) | Wyrok (score: 56)
 - ★★ 2024-11-22 | SO | [V AGa 302/22](https://www.saos.org.pl/judgments/533186) | Wyrok (score: 56)
 - ★★ 2022-07-15 | SO | [I AGa 46/22](https://www.saos.org.pl/judgments/479143) | Wyrok (score: 56)
 - ★★ 2021-12-13 | SO | [I AGa 16/20](https://www.saos.org.pl/judgments/486426) | Wyrok (score: 56)
@@ -4579,7 +4588,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2017-05-15 | SO | [I ACa 442/16](https://www.saos.org.pl/judgments/344387) | Wyrok (score: 56)
 - ★★ 2016-12-09 | SO | [I ACa 2052/15](https://www.saos.org.pl/judgments/323177) | Wyrok (score: 56)
 - ★★ 2016-10-13 | SO | [I ACa 434/16](https://www.saos.org.pl/judgments/256503) | Wyrok (score: 56)
-- ★★ 2016-04-27 | SO | [I ACa 1572/15](https://www.saos.org.pl/judgments/228210) | Wyrok (score: 56)
 
 ### art. 67 § 2 (4 wiodących)
 
@@ -4647,9 +4655,10 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 
 - ★★ 2018-03-08 | SO | [I ACa 599/17](https://www.saos.org.pl/judgments/336280) | Wyrok (score: 56)
 
-### art. 71 (8 wiodących)
+### art. 71 (9 wiodących)
 
 - ★★★ 2008-11-20 | SN | [III CZP 111/08](https://www.saos.org.pl/judgments/89208) | Uchwała (score: 89)
+- ★★ 2026-01-12 | SO | [I AGa 266/24](https://www.saos.org.pl/judgments/554006) | Wyrok (score: 56)
 - ★★ 2025-03-31 | SO | [I AGa 40/24](https://www.saos.org.pl/judgments/546014) | Wyrok (score: 56)
 - ★★ 2019-07-05 | SO | [I AGa 439/18](https://www.saos.org.pl/judgments/397679) | Wyrok (score: 56)
 - ★★ 2017-11-24 | SO | [I ACa 955/17](https://www.saos.org.pl/judgments/332586) | Wyrok (score: 56)
@@ -4695,9 +4704,10 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2017-01-11 | SO | [I ACa 853/16](https://www.saos.org.pl/judgments/273573) | Wyrok (score: 56)
 - ★★ 2012-08-01 | SO | [II AKa 198/12](https://www.saos.org.pl/judgments/135948) | Wyrok (score: 56)
 
-### art. 75 (8 wiodących)
+### art. 75 (9 wiodących)
 
 - ★★ 2012-10-25 | SN | [I CNP 24/12](https://www.saos.org.pl/judgments/99434) | Postanowienie (score: 69)
+- ★★ 2026-01-12 | SO | [I AGa 266/24](https://www.saos.org.pl/judgments/554006) | Wyrok (score: 56)
 - ★★ 2025-03-31 | SO | [I AGa 40/24](https://www.saos.org.pl/judgments/546014) | Wyrok (score: 56)
 - ★★ 2019-07-05 | SO | [I AGa 439/18](https://www.saos.org.pl/judgments/397679) | Wyrok (score: 56)
 - ★★ 2018-03-08 | SO | [I ACa 599/17](https://www.saos.org.pl/judgments/336280) | Wyrok (score: 56)
@@ -4870,10 +4880,12 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2014-11-19 | SO | [V ACa 675/13](https://www.saos.org.pl/judgments/74129) | Wyrok (score: 56)
 - ★★ 2012-08-01 | SO | [II AKa 198/12](https://www.saos.org.pl/judgments/135948) | Wyrok (score: 56)
 
-### art. 84 (14 wiodących)
+### art. 84 (16 wiodących)
 
 - ★★★ 2008-11-20 | SN | [III CZP 111/08](https://www.saos.org.pl/judgments/89208) | Uchwała (score: 89)
+- ★★ 2026-02-02 | SO | [III AUa 745/23](https://www.saos.org.pl/judgments/552979) | Wyrok (score: 56)
 - ★★ 2025-03-31 | SO | [I AGa 40/24](https://www.saos.org.pl/judgments/546014) | Wyrok (score: 56)
+- ★★ 2023-12-19 | SO | [III AUa 540/23](https://www.saos.org.pl/judgments/557263) | Wyrok (score: 56)
 - ★★ 2020-10-21 | SO | [I AGa 141/19](https://www.saos.org.pl/judgments/430495) | Wyrok (score: 56)
 - ★★ 2019-07-05 | SO | [I AGa 439/18](https://www.saos.org.pl/judgments/397679) | Wyrok (score: 56)
 - ★★ 2019-03-12 | SO | [III AUa 2348/18](https://www.saos.org.pl/judgments/399009) | Wyrok (score: 56)
@@ -4894,13 +4906,15 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2014-05-22 | SO | [I ACa 361/14](https://www.saos.org.pl/judgments/64683) | Wyrok (score: 56)
 - ★★ 2013-01-18 | SO | [V ACa 730/12](https://www.saos.org.pl/judgments/9915) | Wyrok (score: 56)
 
-### art. 84 § 2 (11 wiodących)
+### art. 84 § 2 (13 wiodących)
 
 - ★★★ 2009-03-10 | TK | [P 80/08](https://www.saos.org.pl/judgments/109058) | Wyrok (score: 98)
 - ★★★ 2008-10-23 | SN | [V CSK 172/08](https://www.saos.org.pl/judgments/88980) | Wyrok (score: 78)
 - ★★★ 2007-10-10 | SN | [I CSK 263/07](https://www.saos.org.pl/judgments/164892) | Wyrok (score: 78)
 - ★★ 2012-11-28 | SN | [III CZ 80/12](https://www.saos.org.pl/judgments/99829) | Postanowienie (score: 69)
 - ★★ 2006-05-12 | SN | [V CZ 30/06](https://www.saos.org.pl/judgments/164269) | Postanowienie (score: 69)
+- ★★ 2026-02-02 | SO | [III AUa 745/23](https://www.saos.org.pl/judgments/552979) | Wyrok (score: 56)
+- ★★ 2023-12-19 | SO | [III AUa 540/23](https://www.saos.org.pl/judgments/557263) | Wyrok (score: 56)
 - ★★ 2020-10-21 | SO | [I AGa 141/19](https://www.saos.org.pl/judgments/430495) | Wyrok (score: 56)
 - ★★ 2019-03-12 | SO | [III AUa 2348/18](https://www.saos.org.pl/judgments/399009) | Wyrok (score: 56)
 - ★★ 2015-12-09 | SO | [I ACa 893/14](https://www.saos.org.pl/judgments/221786) | Wyrok (score: 56)
@@ -5202,7 +5216,9 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2008-03-12 | SN | [I CSK 447/07](https://www.saos.org.pl/judgments/87558) | Wyrok (score: 78)
 - ★★ 2015-06-19 | SN | [IV CSK 564/14](https://www.saos.org.pl/judgments/245642) | Postanowienie (score: 69)
 - ★★ 2005-03-08 | SN | [IV CZ 5/05](https://www.saos.org.pl/judgments/163094) | Postanowienie (score: 69)
+- ★★ 2026-02-02 | SO | [III AUa 745/23](https://www.saos.org.pl/judgments/552979) | Wyrok (score: 56)
 - ★★ 2024-10-03 | SO | [III AUa 1620/23](https://www.saos.org.pl/judgments/517966) | Wyrok (score: 56)
+- ★★ 2023-12-19 | SO | [III AUa 540/23](https://www.saos.org.pl/judgments/557263) | Wyrok (score: 56)
 - ★★ 2021-10-21 | SO | [I AGa 192/20](https://www.saos.org.pl/judgments/454694) | Wyrok (score: 56)
 - ★★ 2021-05-27 | SO | [I AGa 21/21](https://www.saos.org.pl/judgments/446053) | Wyrok (score: 56)
 - ★★ 2021-05-10 | SO | [V AGa 307/19](https://www.saos.org.pl/judgments/509918) | Wyrok (score: 56)
@@ -5210,8 +5226,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2018-10-25 | SO | [VII AGa 929/18](https://www.saos.org.pl/judgments/364637) | Wyrok (score: 56)
 - ★★ 2017-09-26 | SO | [III AUa 2153/16](https://www.saos.org.pl/judgments/318399) | Wyrok (score: 56)
 - ★★ 2017-03-08 | SO | [I ACa 1300/16](https://www.saos.org.pl/judgments/314077) | Wyrok (score: 56)
-- ★★ 2017-03-02 | SO | [III AUa 1656/16](https://www.saos.org.pl/judgments/283247) | Wyrok (score: 56)
-- ★★ 2016-10-13 | SO | [I ACa 381/16](https://www.saos.org.pl/judgments/254595) | Wyrok (score: 56)
 
 ### art. 103 (20 wiodących)
 
@@ -5351,22 +5365,24 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 
 - ★★ 2014-03-26 | SO | [III AUa 552/13](https://www.saos.org.pl/judgments/43682) | Wyrok (score: 56)
 
-### art. 109 (9 wiodących)
+### art. 109 (10 wiodących)
 
 - ★★★ 2013-01-07 | SN | [II UK 144/12](https://www.saos.org.pl/judgments/100257) | Wyrok (score: 78)
 - ★★★ 2012-03-07 | SN | [II UK 18/12](https://www.saos.org.pl/judgments/97454) | Wyrok (score: 78)
 - ★★ 2015-11-25 | SN | [II CSK 723/14](https://www.saos.org.pl/judgments/243931) | Postanowienie (score: 69)
 - ★★ 2015-01-14 | SN | [II CSK 85/14](https://www.saos.org.pl/judgments/167860) | Postanowienie (score: 69)
+- ★★ 2026-02-02 | SO | [III AUa 745/23](https://www.saos.org.pl/judgments/552979) | Wyrok (score: 56)
 - ★★ 2014-06-30 | SO | [III AUa 1233/13](https://www.saos.org.pl/judgments/60018) | Wyrok (score: 56)
 - ★★ 2014-02-26 | SO | [III AUa 860/13](https://www.saos.org.pl/judgments/49496) | Wyrok (score: 56)
 - ★★ 2013-12-30 | SO | [III AUa 641/13](https://www.saos.org.pl/judgments/33478) | Wyrok (score: 56)
 - ★★ 2013-06-20 | SO | [I ACa 71/13](https://www.saos.org.pl/judgments/36543) | Wyrok (score: 56)
 - ★★ 2012-08-27 | SO | [III AUa 1554/11](https://www.saos.org.pl/judgments/1156) | Wyrok (score: 56)
 
-### art. 109 § 1 (6 wiodących)
+### art. 109 § 1 (7 wiodących)
 
 - ★★★ 2012-12-07 | SN | [II UK 121/12](https://www.saos.org.pl/judgments/99929) | Wyrok (score: 78)
 - ★★★ 2010-09-13 | SN | [II UK 82/10](https://www.saos.org.pl/judgments/92931) | Wyrok (score: 78)
+- ★★ 2026-02-02 | SO | [III AUa 745/23](https://www.saos.org.pl/judgments/552979) | Wyrok (score: 56)
 - ★★ 2014-06-30 | SO | [III AUa 1233/13](https://www.saos.org.pl/judgments/60018) | Wyrok (score: 56)
 - ★★ 2014-02-26 | SO | [III AUa 860/13](https://www.saos.org.pl/judgments/49496) | Wyrok (score: 56)
 - ★★ 2013-12-30 | SO | [III AUa 641/13](https://www.saos.org.pl/judgments/33478) | Wyrok (score: 56)
@@ -5523,8 +5539,9 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 
 - ★★ 2020-06-25 | SO | [V AGa 27/20](https://www.saos.org.pl/judgments/418760) | Wyrok (score: 56)
 
-### art. 120 (7 wiodących)
+### art. 120 (8 wiodących)
 
+- ★★ 2026-02-02 | SO | [III AUa 745/23](https://www.saos.org.pl/judgments/552979) | Wyrok (score: 56)
 - ★★ 2018-03-26 | SO | [V AGa 94/18](https://www.saos.org.pl/judgments/336423) | Wyrok (score: 56)
 - ★★ 2015-07-08 | SO | [I ACa 381/15](https://www.saos.org.pl/judgments/190221) | Wyrok (score: 56)
 - ★★ 2014-06-30 | SO | [III AUa 1233/13](https://www.saos.org.pl/judgments/60018) | Wyrok (score: 56)
@@ -5751,8 +5768,9 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 
 - ★★ 2018-09-21 | SO | [III AUa 939/16](https://www.saos.org.pl/judgments/368206) | Wyrok (score: 56)
 
-### art. 144 (2 wiodących)
+### art. 144 (3 wiodących)
 
+- ★★ 2026-01-12 | SO | [I AGa 266/24](https://www.saos.org.pl/judgments/554006) | Wyrok (score: 56)
 - ★★ 2025-03-12 | SO | [III AUa 648/24](https://www.saos.org.pl/judgments/541106) | Wyrok (score: 56)
 - ★★ 2018-09-21 | SO | [III AUa 939/16](https://www.saos.org.pl/judgments/368206) | Wyrok (score: 56)
 
@@ -5823,7 +5841,9 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 
 - ★★★ 2008-04-10 | SN | [IV CSK 20/08](https://www.saos.org.pl/judgments/87819) | Wyrok (score: 78)
 - ★★★ 2007-11-09 | SN | [III CSK 105/07](https://www.saos.org.pl/judgments/86794) | Wyrok (score: 78)
+- ★★ 2025-12-10 | SO | [III AUa 518/25](https://www.saos.org.pl/judgments/548231) | Wyrok (score: 56)
 - ★★ 2025-02-05 | SO | [III AUa 179/24](https://www.saos.org.pl/judgments/537905) | Wyrok (score: 56)
+- ★★ 2023-09-12 | SO | [III AUa 115/23](https://www.saos.org.pl/judgments/556434) | Wyrok (score: 56)
 - ★★ 2023-08-10 | SO | [I AGa 255/22](https://www.saos.org.pl/judgments/494986) | Wyrok (score: 56)
 - ★★ 2022-04-07 | SO | [III AUa 1313/20](https://www.saos.org.pl/judgments/467883) | Wyrok (score: 56)
 - ★★ 2021-12-30 | SO | [VII AGa 726/20](https://www.saos.org.pl/judgments/469383) | Wyrok (score: 56)
@@ -5839,8 +5859,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2018-03-20 | SO | [III AUa 388/17](https://www.saos.org.pl/judgments/336584) | Wyrok (score: 56)
 - ★★ 2017-09-22 | SO | [I ACa 220/17](https://www.saos.org.pl/judgments/304325) | Wyrok (score: 56)
 - ★★ 2017-09-18 | SO | [I ACa 611/17](https://www.saos.org.pl/judgments/328879) | Wyrok (score: 56)
-- ★★ 2017-07-24 | SO | [V ACa 758/16](https://www.saos.org.pl/judgments/300981) | Wyrok (score: 56)
-- ★★ 2016-12-30 | SO | [II AKa 151/16](https://www.saos.org.pl/judgments/269174) | Wyrok (score: 56)
 
 ### art. 151 § 1 (20 wiodących)
 
@@ -5849,6 +5867,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2014-11-19 | SN | [II CSK 195/14](https://www.saos.org.pl/judgments/167410) | Wyrok (score: 78)
 - ★★★ 2007-11-09 | SN | [III CSK 105/07](https://www.saos.org.pl/judgments/86794) | Wyrok (score: 78)
 - ★★ 2005-07-28 | SN | [V CZ 85/05](https://www.saos.org.pl/judgments/163463) | Postanowienie (score: 69)
+- ★★ 2025-12-10 | SO | [III AUa 518/25](https://www.saos.org.pl/judgments/548231) | Wyrok (score: 56)
 - ★★ 2023-08-10 | SO | [I AGa 255/22](https://www.saos.org.pl/judgments/494986) | Wyrok (score: 56)
 - ★★ 2022-04-07 | SO | [III AUa 1313/20](https://www.saos.org.pl/judgments/467883) | Wyrok (score: 56)
 - ★★ 2021-12-30 | SO | [VII AGa 726/20](https://www.saos.org.pl/judgments/469383) | Wyrok (score: 56)
@@ -5863,10 +5882,10 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2014-03-13 | SO | [I ACa 1468/13](https://www.saos.org.pl/judgments/55398) | Wyrok (score: 56)
 - ★★ 2013-10-17 | SO | [I ACa 538/13](https://www.saos.org.pl/judgments/24987) | Wyrok (score: 56)
 - ★★ 2013-08-23 | SO | [I ACa 348/13](https://www.saos.org.pl/judgments/19960) | Wyrok (score: 56)
-- ★★ 2012-10-18 | SO | [V ACa 750/12](https://www.saos.org.pl/judgments/2408) | Wyrok (score: 56)
 
-### art. 151 § 2 (2 wiodących)
+### art. 151 § 2 (3 wiodących)
 
+- ★★ 2025-12-10 | SO | [III AUa 518/25](https://www.saos.org.pl/judgments/548231) | Wyrok (score: 56)
 - ★★ 2022-04-07 | SO | [III AUa 1313/20](https://www.saos.org.pl/judgments/467883) | Wyrok (score: 56)
 - ★★ 2019-07-25 | SO | [III AUa 876/18](https://www.saos.org.pl/judgments/457174) | Wyrok (score: 56)
 
@@ -5994,8 +6013,10 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2015-03-25 | SN | [II CSK 818/14](https://www.saos.org.pl/judgments/168695) | Wyrok (score: 78)
 - ★★★ 2010-11-03 | SN | [V CSK 129/10](https://www.saos.org.pl/judgments/93360) | Wyrok (score: 78)
 - ★★★ 2005-04-13 | SN | [IV CK 686/04](https://www.saos.org.pl/judgments/83335) | Wyrok (score: 78)
+- ★★ 2025-12-10 | SO | [III AUa 518/25](https://www.saos.org.pl/judgments/548231) | Wyrok (score: 56)
 - ★★ 2025-04-02 | SO | [III AUa 584/24](https://www.saos.org.pl/judgments/527234) | Wyrok (score: 56)
 - ★★ 2024-04-05 | SO | [I AGa 235/23](https://www.saos.org.pl/judgments/521735) | Wyrok (score: 56)
+- ★★ 2023-09-12 | SO | [III AUa 115/23](https://www.saos.org.pl/judgments/556434) | Wyrok (score: 56)
 - ★★ 2023-05-22 | SO | [I AGa 307/21](https://www.saos.org.pl/judgments/529113) | Wyrok (score: 56)
 - ★★ 2022-04-07 | SO | [III AUa 1313/20](https://www.saos.org.pl/judgments/467883) | Wyrok (score: 56)
 - ★★ 2019-07-25 | SO | [III AUa 876/18](https://www.saos.org.pl/judgments/457174) | Wyrok (score: 56)
@@ -6005,8 +6026,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2017-06-29 | SO | [III AUa 1447/16](https://www.saos.org.pl/judgments/444758) | Wyrok (score: 56)
 - ★★ 2015-11-04 | SO | [III AUa 193/15](https://www.saos.org.pl/judgments/192539) | Wyrok (score: 56)
 - ★★ 2014-09-24 | SO | [III AUa 2374/13](https://www.saos.org.pl/judgments/73956) | Wyrok (score: 56)
-- ★★ 2013-12-05 | SO | [I ACa 559/13](https://www.saos.org.pl/judgments/30109) | Wyrok (score: 56)
-- ★★ 2013-10-29 | SO | [I ACa 777/13](https://www.saos.org.pl/judgments/28125) | Wyrok (score: 56)
 
 ### art. 157 (10 wiodących)
 
@@ -6087,6 +6106,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2005-01-21 | SN | [I CK 521/04](https://www.saos.org.pl/judgments/162899) | Wyrok (score: 78)
 - ★★★ 2005-01-21 | SN | [I CK 528/04](https://www.saos.org.pl/judgments/83134) | Wyrok (score: 78)
 - ★★ 2025-02-05 | SO | [III AUa 179/24](https://www.saos.org.pl/judgments/537905) | Wyrok (score: 56)
+- ★★ 2023-09-12 | SO | [III AUa 115/23](https://www.saos.org.pl/judgments/556434) | Wyrok (score: 56)
 - ★★ 2023-03-06 | SO | [I AGa 63/22](https://www.saos.org.pl/judgments/490328) | Wyrok (score: 56)
 - ★★ 2021-04-16 | SO | [V AGa 9/20](https://www.saos.org.pl/judgments/481983) | Wyrok (score: 56)
 - ★★ 2020-03-26 | SO | [III AUa 564/19](https://www.saos.org.pl/judgments/430016) | Wyrok (score: 56)
@@ -6100,7 +6120,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2016-01-13 | SO | [I ACa 154/15](https://www.saos.org.pl/judgments/202368) | Wyrok (score: 56)
 - ★★ 2014-02-27 | SO | [I ACa 949/13](https://www.saos.org.pl/judgments/45177) | Wyrok (score: 56)
 - ★★ 2013-11-21 | SO | [I ACa 377/13](https://www.saos.org.pl/judgments/38505) | Wyrok (score: 56)
-- ★★ 2013-11-20 | SO | [I ACa 776/13](https://www.saos.org.pl/judgments/33806) | Wyrok (score: 56)
 
 ### art. 160 (6 wiodących)
 
@@ -6436,6 +6455,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2008-12-03 | SN | [V CSK 283/08](https://www.saos.org.pl/judgments/89320) | Wyrok (score: 78)
 - ★★ 2025-02-05 | SO | [III AUa 179/24](https://www.saos.org.pl/judgments/537905) | Wyrok (score: 56)
 - ★★ 2024-01-30 | SO | [I AGa 141/23](https://www.saos.org.pl/judgments/518199) | Wyrok (score: 56)
+- ★★ 2023-09-12 | SO | [III AUa 115/23](https://www.saos.org.pl/judgments/556434) | Wyrok (score: 56)
 - ★★ 2023-06-21 | SO | [III AUa 885/22](https://www.saos.org.pl/judgments/492391) | Wyrok (score: 56)
 - ★★ 2022-01-12 | SO | [III AUa 931/20](https://www.saos.org.pl/judgments/457412) | Wyrok (score: 56)
 - ★★ 2021-04-16 | SO | [V AGa 9/20](https://www.saos.org.pl/judgments/481983) | Wyrok (score: 56)
@@ -6451,7 +6471,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2017-12-20 | SO | [III AUa 636/17](https://www.saos.org.pl/judgments/325964) | Wyrok (score: 56)
 - ★★ 2017-11-02 | SO | [III AUa 1924/16](https://www.saos.org.pl/judgments/355708) | Wyrok (score: 56)
 - ★★ 2017-03-17 | SO | [I ACa 1382/16](https://www.saos.org.pl/judgments/314081) | Wyrok (score: 56)
-- ★★ 2017-03-02 | SO | [I ACa 2398/15](https://www.saos.org.pl/judgments/332257) | Wyrok (score: 56)
 
 ### art. 174 § 1 (20 wiodących)
 
@@ -6462,6 +6481,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2011-02-23 | SN | [V CSK 250/10](https://www.saos.org.pl/judgments/94295) | Wyrok (score: 78)
 - ★★ 2025-02-05 | SO | [III AUa 179/24](https://www.saos.org.pl/judgments/537905) | Wyrok (score: 56)
 - ★★ 2024-01-30 | SO | [I AGa 141/23](https://www.saos.org.pl/judgments/518199) | Wyrok (score: 56)
+- ★★ 2023-09-12 | SO | [III AUa 115/23](https://www.saos.org.pl/judgments/556434) | Wyrok (score: 56)
 - ★★ 2021-04-16 | SO | [V AGa 9/20](https://www.saos.org.pl/judgments/481983) | Wyrok (score: 56)
 - ★★ 2019-07-25 | SO | [III AUa 424/19](https://www.saos.org.pl/judgments/404174) | Wyrok (score: 56)
 - ★★ 2018-11-08 | SO | [I AGa 205/18](https://www.saos.org.pl/judgments/387162) | Wyrok (score: 56)
@@ -6474,7 +6494,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2015-03-25 | SO | [I ACa 34/15](https://www.saos.org.pl/judgments/150583) | Wyrok (score: 56)
 - ★★ 2014-04-23 | SO | [I ACa 26/14](https://www.saos.org.pl/judgments/46810) | Wyrok (score: 56)
 - ★★ 2014-04-11 | SO | [VI ACa 1174/13](https://www.saos.org.pl/judgments/47809) | Wyrok (score: 56)
-- ★★ 2013-11-19 | SO | [I ACa 1129/13](https://www.saos.org.pl/judgments/56417) | Wyrok (score: 56)
 
 ### art. 174 § 2 (5 wiodących)
 
@@ -6540,9 +6559,11 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 
 - ★★ 2013-01-18 | SO | [VI ACa 994/12](https://www.saos.org.pl/judgments/18864) | Wyrok (score: 56)
 
-### art. 176 (8 wiodących)
+### art. 176 (10 wiodących)
 
 - ★★ 2025-02-05 | SO | [III AUa 179/24](https://www.saos.org.pl/judgments/537905) | Wyrok (score: 56)
+- ★★ 2023-09-12 | SO | [III AUa 115/23](https://www.saos.org.pl/judgments/556434) | Wyrok (score: 56)
+- ★★ 2023-06-21 | SO | [I AGa 180/22](https://www.saos.org.pl/judgments/555977) | Wyrok (score: 56)
 - ★★ 2020-11-30 | SO | [III AUa 536/19](https://www.saos.org.pl/judgments/439006) | Wyrok (score: 56)
 - ★★ 2019-09-05 | SO | [III AUa 102/19](https://www.saos.org.pl/judgments/394700) | Wyrok (score: 56)
 - ★★ 2017-11-02 | SO | [III AUa 1924/16](https://www.saos.org.pl/judgments/355708) | Wyrok (score: 56)
@@ -6551,8 +6572,9 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2014-02-27 | SO | [I ACa 949/13](https://www.saos.org.pl/judgments/45177) | Wyrok (score: 56)
 - ★★ 2012-12-11 | SO | [I ACa 1174/12](https://www.saos.org.pl/judgments/7557) | Wyrok (score: 56)
 
-### art. 176 § 1 (3 wiodących)
+### art. 176 § 1 (4 wiodących)
 
+- ★★ 2023-06-21 | SO | [I AGa 180/22](https://www.saos.org.pl/judgments/555977) | Wyrok (score: 56)
 - ★★ 2020-11-30 | SO | [III AUa 536/19](https://www.saos.org.pl/judgments/439006) | Wyrok (score: 56)
 - ★★ 2016-06-21 | SO | [I ACa 1555/15](https://www.saos.org.pl/judgments/484032) | Wyrok (score: 56)
 - ★★ 2012-12-11 | SO | [I ACa 1174/12](https://www.saos.org.pl/judgments/7557) | Wyrok (score: 56)
@@ -6568,6 +6590,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2008-12-03 | SN | [V CSK 283/08](https://www.saos.org.pl/judgments/89320) | Wyrok (score: 78)
 - ★★★ 2007-09-13 | SN | [III CNP 23/07](https://www.saos.org.pl/judgments/86539) | Wyrok (score: 78)
 - ★★ 2025-02-05 | SO | [III AUa 179/24](https://www.saos.org.pl/judgments/537905) | Wyrok (score: 56)
+- ★★ 2023-09-12 | SO | [III AUa 115/23](https://www.saos.org.pl/judgments/556434) | Wyrok (score: 56)
 - ★★ 2021-02-25 | SO | [I AGa 229/19](https://www.saos.org.pl/judgments/442863) | Wyrok (score: 56)
 - ★★ 2020-08-10 | SO | [V AGa 39/20](https://www.saos.org.pl/judgments/419777) | Wyrok (score: 56)
 - ★★ 2020-03-12 | SO | [I AGa 121/19](https://www.saos.org.pl/judgments/418352) | Wyrok (score: 56)
@@ -6582,7 +6605,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2013-12-06 | SO | [I ACa 622/13](https://www.saos.org.pl/judgments/176903) | Wyrok (score: 56)
 - ★★ 2013-11-28 | SO | [I ACa 873/13](https://www.saos.org.pl/judgments/29057) | Wyrok (score: 56)
 - ★★ 2013-10-10 | SO | [I ACa 926/13](https://www.saos.org.pl/judgments/54346) | Wyrok (score: 56)
-- ★★ 2013-08-14 | SO | [I ACa 295/13](https://www.saos.org.pl/judgments/35330) | Wyrok (score: 56)
 
 ### art. 177 § 1 (16 wiodących)
 
@@ -6720,8 +6742,9 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2018-10-01 | SO | [I AGa 54/18](https://www.saos.org.pl/judgments/371795) | Wyrok (score: 56)
 - ★★ 2018-02-20 | SO | [I ACa 810/17](https://www.saos.org.pl/judgments/350721) | Wyrok (score: 56)
 
-### art. 180 § 2 (3 wiodących)
+### art. 180 § 2 (4 wiodących)
 
+- ★★ 2025-11-27 | SO | [III AUa 160/25](https://www.saos.org.pl/judgments/551478) | Wyrok (score: 56)
 - ★★ 2023-05-24 | SO | [III AUa 1111/21](https://www.saos.org.pl/judgments/492943) | Wyrok (score: 56)
 - ★★ 2023-03-08 | SO | [V AGa 6/21](https://www.saos.org.pl/judgments/492564) | Wyrok (score: 56)
 - ★★ 2018-02-20 | SO | [I ACa 810/17](https://www.saos.org.pl/judgments/350721) | Wyrok (score: 56)
@@ -6741,6 +6764,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2006-03-16 | SN | [III CSK 32/06](https://www.saos.org.pl/judgments/164129) | Wyrok (score: 78)
 - ★★★ 2005-10-05 | SN | [IV CK 99/05](https://www.saos.org.pl/judgments/83771) | Wyrok (score: 78)
 - ★★ 2009-12-03 | SN | [II CSK 273/09](https://www.saos.org.pl/judgments/91387) | Postanowienie (score: 69)
+- ★★ 2026-06-17 | SO | [I AGa 274/25](https://www.saos.org.pl/judgments/556146) | Wyrok (score: 56)
 - ★★ 2025-04-02 | SO | [III AUa 584/24](https://www.saos.org.pl/judgments/527234) | Wyrok (score: 56)
 - ★★ 2025-01-22 | SO | [III AUa 100/24](https://www.saos.org.pl/judgments/534700) | Wyrok (score: 56)
 - ★★ 2024-07-19 | SO | [III AUa 363/23](https://www.saos.org.pl/judgments/530835) | Wyrok (score: 56)
@@ -6752,7 +6776,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2021-09-03 | SO | [V AGa 266/21](https://www.saos.org.pl/judgments/482108) | Wyrok (score: 56)
 - ★★ 2021-06-30 | SO | [I AGa 31/21](https://www.saos.org.pl/judgments/446054) | Wyrok (score: 56)
 - ★★ 2021-06-15 | SO | [I AGa 340/19](https://www.saos.org.pl/judgments/448140) | Wyrok (score: 56)
-- ★★ 2021-06-10 | SO | [V AGa 35/18](https://www.saos.org.pl/judgments/487813) | Wyrok (score: 56)
 
 ### art. 182 § 1 (20 wiodących)
 
@@ -6764,6 +6787,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2005-01-21 | SN | [I CK 521/04](https://www.saos.org.pl/judgments/162899) | Wyrok (score: 78)
 - ★★★ 2005-01-21 | SN | [I CK 528/04](https://www.saos.org.pl/judgments/83134) | Wyrok (score: 78)
 - ★★ 2009-12-03 | SN | [II CSK 273/09](https://www.saos.org.pl/judgments/91387) | Postanowienie (score: 69)
+- ★★ 2026-06-17 | SO | [I AGa 274/25](https://www.saos.org.pl/judgments/556146) | Wyrok (score: 56)
 - ★★ 2024-03-11 | SO | [I AGa 353/22](https://www.saos.org.pl/judgments/495069) | Wyrok (score: 56)
 - ★★ 2024-01-04 | SO | [I ACa 95/23](https://www.saos.org.pl/judgments/515758) | Wyrok (score: 56)
 - ★★ 2022-04-28 | SO | [I AGa 267/20](https://www.saos.org.pl/judgments/494992) | Wyrok (score: 56)
@@ -6775,7 +6799,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2020-05-18 | SO | [VII AGa 1614/18](https://www.saos.org.pl/judgments/426462) | Wyrok (score: 56)
 - ★★ 2019-12-09 | SO | [V AGa 584/18](https://www.saos.org.pl/judgments/426295) | Wyrok (score: 56)
 - ★★ 2019-10-04 | SO | [I AGa 78/19](https://www.saos.org.pl/judgments/432851) | Wyrok (score: 56)
-- ★★ 2019-01-29 | SO | [V AGa 165/18](https://www.saos.org.pl/judgments/408713) | Wyrok (score: 56)
 
 ### art. 182 § 2 (12 wiodących)
 
@@ -6792,10 +6815,11 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2014-04-02 | SO | [I ACa 115/14](https://www.saos.org.pl/judgments/56945) | Wyrok (score: 56)
 - ★★ 2012-08-23 | SO | [I ACa 241/12](https://www.saos.org.pl/judgments/3360) | Wyrok (score: 56)
 
-### art. 182 § 3 (11 wiodących)
+### art. 182 § 3 (12 wiodących)
 
 - ★★★ 2013-08-29 | SN | [I CSK 713/12](https://www.saos.org.pl/judgments/102716) | Wyrok (score: 78)
 - ★★ 2010-04-15 | SN | [V CSK 409/09](https://www.saos.org.pl/judgments/76409) | Postanowienie (score: 69)
+- ★★ 2026-06-17 | SO | [I AGa 274/25](https://www.saos.org.pl/judgments/556146) | Wyrok (score: 56)
 - ★★ 2024-03-11 | SO | [I AGa 353/22](https://www.saos.org.pl/judgments/495069) | Wyrok (score: 56)
 - ★★ 2021-06-30 | SO | [I AGa 31/21](https://www.saos.org.pl/judgments/446054) | Wyrok (score: 56)
 - ★★ 2021-06-10 | SO | [V AGa 35/18](https://www.saos.org.pl/judgments/487813) | Wyrok (score: 56)
@@ -6855,12 +6879,13 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2014-07-17 | SO | [VI ACa 1604/13](https://www.saos.org.pl/judgments/129121) | Wyrok (score: 56)
 - ★★ 2013-11-19 | SO | [I ACa 1129/13](https://www.saos.org.pl/judgments/56417) | Wyrok (score: 56)
 
-### art. 183(1) (9 wiodących)
+### art. 183(1) (10 wiodących)
 
 - ★★★ 2008-03-13 | SN | [III CZP 9/08](https://www.saos.org.pl/judgments/87594) | Uchwała (score: 89)
 - ★★★ 2009-01-21 | SN | [II CSK 446/08](https://www.saos.org.pl/judgments/89504) | Wyrok (score: 78)
 - ★★ 2013-01-31 | SN | [II CSK 349/12](https://www.saos.org.pl/judgments/100497) | Postanowienie (score: 69)
 - ★★ 2009-12-03 | SN | [II CSK 273/09](https://www.saos.org.pl/judgments/91387) | Postanowienie (score: 69)
+- ★★ 2023-09-12 | SO | [III AUa 115/23](https://www.saos.org.pl/judgments/556434) | Wyrok (score: 56)
 - ★★ 2020-07-29 | SO | [III AUa 402/20](https://www.saos.org.pl/judgments/421267) | Wyrok (score: 56)
 - ★★ 2018-06-27 | SO | [I AGa 259/18](https://www.saos.org.pl/judgments/355046) | Wyrok (score: 56)
 - ★★ 2017-12-21 | SO | [III AUa 63/17](https://www.saos.org.pl/judgments/413188) | Wyrok (score: 56)
@@ -6881,6 +6906,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2009-12-03 | SN | [II CSK 273/09](https://www.saos.org.pl/judgments/91387) | Postanowienie (score: 69)
 - ★★ 2007-05-17 | SN | [III CZP 45/07](https://www.saos.org.pl/judgments/85882) | Postanowienie (score: 69)
 - ★★ 2026-01-13 | SO | [VII AGa 739/25](https://www.saos.org.pl/judgments/546252) | Wyrok (score: 56)
+- ★★ 2023-09-12 | SO | [III AUa 115/23](https://www.saos.org.pl/judgments/556434) | Wyrok (score: 56)
 - ★★ 2021-10-20 | SO | [I ACa 536/20](https://www.saos.org.pl/judgments/455412) | Wyrok (score: 56)
 - ★★ 2019-05-08 | SO | [I AGa 274/18](https://www.saos.org.pl/judgments/433977) | Wyrok (score: 56)
 - ★★ 2018-06-27 | SO | [I AGa 259/18](https://www.saos.org.pl/judgments/355046) | Wyrok (score: 56)
@@ -6892,7 +6918,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2015-11-04 | SO | [III AUa 193/15](https://www.saos.org.pl/judgments/192539) | Wyrok (score: 56)
 - ★★ 2015-07-17 | SO | [I ACa 377/15](https://www.saos.org.pl/judgments/302653) | Wyrok (score: 56)
 - ★★ 2015-03-03 | SO | [I ACa 1557/14](https://www.saos.org.pl/judgments/150072) | Wyrok (score: 56)
-- ★★ 2014-10-21 | SO | [I ACa 535/14](https://www.saos.org.pl/judgments/71433) | Wyrok (score: 56)
 
 ### art. 184 § 1 (14 wiodących)
 
@@ -7022,6 +7047,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2012-06-06 | SN | [III CZP 22/12](https://www.saos.org.pl/judgments/98290) | Uchwała (score: 89)
 - ★★★ 2010-10-27 | SN | [V CSK 110/10](https://www.saos.org.pl/judgments/93287) | Wyrok (score: 78)
 - ★★★ 2007-07-26 | SN | [V CSK 130/07](https://www.saos.org.pl/judgments/86374) | Wyrok (score: 78)
+- ★★ 2025-11-27 | SO | [III AUa 160/25](https://www.saos.org.pl/judgments/551478) | Wyrok (score: 56)
 - ★★ 2025-02-24 | SO | [I AGa 76/23](https://www.saos.org.pl/judgments/542151) | Wyrok (score: 56)
 - ★★ 2024-03-11 | SO | [I AGa 353/22](https://www.saos.org.pl/judgments/495069) | Wyrok (score: 56)
 - ★★ 2023-08-23 | SO | [I ACa 339/23](https://www.saos.org.pl/judgments/494079) | Wyrok (score: 56)
@@ -7038,12 +7064,12 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2014-12-10 | SO | [I ACa 938/14](https://www.saos.org.pl/judgments/148361) | Wyrok (score: 56)
 - ★★ 2014-11-26 | SO | [I ACa 811/14](https://www.saos.org.pl/judgments/131953) | Wyrok (score: 56)
 - ★★ 2014-10-30 | SO | [I ACa 418/14](https://www.saos.org.pl/judgments/128972) | Wyrok (score: 56)
-- ★★ 2014-10-22 | SO | [I ACa 375/14](https://www.saos.org.pl/judgments/73120) | Wyrok (score: 56)
 
-### art. 188 § 1 (13 wiodących)
+### art. 188 § 1 (14 wiodących)
 
 - ★★★ 2012-06-06 | SN | [III CZP 22/12](https://www.saos.org.pl/judgments/98290) | Uchwała (score: 89)
 - ★★ 2009-12-03 | SN | [II CSK 273/09](https://www.saos.org.pl/judgments/91387) | Postanowienie (score: 69)
+- ★★ 2025-11-27 | SO | [III AUa 160/25](https://www.saos.org.pl/judgments/551478) | Wyrok (score: 56)
 - ★★ 2024-03-11 | SO | [I AGa 353/22](https://www.saos.org.pl/judgments/495069) | Wyrok (score: 56)
 - ★★ 2023-05-24 | SO | [III AUa 1111/21](https://www.saos.org.pl/judgments/492943) | Wyrok (score: 56)
 - ★★ 2023-03-08 | SO | [V AGa 6/21](https://www.saos.org.pl/judgments/492564) | Wyrok (score: 56)
@@ -7144,6 +7170,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2004-09-29 | SN | [II CK 539/03](https://www.saos.org.pl/judgments/82869) | Wyrok (score: 78)
 - ★★ 2026-01-13 | SO | [VII AGa 739/25](https://www.saos.org.pl/judgments/546252) | Wyrok (score: 56)
 - ★★ 2025-02-05 | SO | [III AUa 179/24](https://www.saos.org.pl/judgments/537905) | Wyrok (score: 56)
+- ★★ 2023-09-12 | SO | [III AUa 115/23](https://www.saos.org.pl/judgments/556434) | Wyrok (score: 56)
 - ★★ 2021-12-30 | SO | [VII AGa 726/20](https://www.saos.org.pl/judgments/469383) | Wyrok (score: 56)
 - ★★ 2021-12-14 | SO | [V AGa 358/21](https://www.saos.org.pl/judgments/466598) | Wyrok (score: 56)
 - ★★ 2021-07-14 | SO | [V AGa 374/20](https://www.saos.org.pl/judgments/461029) | Wyrok (score: 56)
@@ -7157,7 +7184,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2019-09-20 | SO | [V AGa 163/19](https://www.saos.org.pl/judgments/413991) | Wyrok (score: 56)
 - ★★ 2019-06-18 | SO | [VII AGa 595/18](https://www.saos.org.pl/judgments/390456) | Wyrok (score: 56)
 - ★★ 2018-11-08 | SO | [I AGa 205/18](https://www.saos.org.pl/judgments/387162) | Wyrok (score: 56)
-- ★★ 2018-09-06 | SO | [V AGa 102/18](https://www.saos.org.pl/judgments/372305) | Wyrok (score: 56)
 
 ### art. 191 § 1 (20 wiodących)
 
@@ -7644,6 +7670,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2013-09-11 | SN | [II UK 36/13](https://www.saos.org.pl/judgments/102818) | Wyrok (score: 78)
 - ★★ 2023-09-13 | SO | [II AKa 457/22](https://www.saos.org.pl/judgments/501139) | Wyrok (score: 56)
 - ★★ 2023-05-22 | SO | [I AGa 307/21](https://www.saos.org.pl/judgments/529113) | Wyrok (score: 56)
+- ★★ 2022-01-31 | SO | [I AGa 178/21](https://www.saos.org.pl/judgments/547910) | Wyrok (score: 56)
 - ★★ 2021-03-16 | SO | [I AGa 123/20](https://www.saos.org.pl/judgments/438099) | Wyrok (score: 56)
 - ★★ 2019-06-27 | SO | [V AGa 13/19](https://www.saos.org.pl/judgments/413337) | Wyrok (score: 56)
 - ★★ 2018-04-17 | SO | [III AUa 1458/17](https://www.saos.org.pl/judgments/349263) | Wyrok (score: 56)
@@ -7656,7 +7683,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2015-05-13 | SO | [III AUa 2108/14](https://www.saos.org.pl/judgments/158160) | Wyrok (score: 56)
 - ★★ 2013-03-20 | SO | [VI ACa 1228/12](https://www.saos.org.pl/judgments/13411) | Wyrok (score: 56)
 - ★★ 2013-02-04 | SO | [I ACa 54/13](https://www.saos.org.pl/judgments/11759) | Wyrok (score: 56)
-- ★★ 2012-09-07 | SO | [I ACa 766/12](https://www.saos.org.pl/judgments/39) | Wyrok (score: 56)
 
 ### art. 201 § 3 (8 wiodących)
 
@@ -7692,6 +7718,10 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2023-08-10 | SO | [I AGa 255/22](https://www.saos.org.pl/judgments/494986) | Wyrok (score: 56)
 - ★★ 2022-03-30 | SO | [VII AGa 923/21](https://www.saos.org.pl/judgments/471418) | Wyrok (score: 56)
 
+### art. 201 § 5 (1 wiodących)
+
+- ★★ 2026-04-29 | SO | [I AGa 223/23](https://www.saos.org.pl/judgments/556144) | Wyrok (score: 56)
+
 ### art. 201 § 204 (3 wiodących)
 
 - ★★ 2005-02-18 | SN | [V CK 519/04](https://www.saos.org.pl/judgments/162998) | Postanowienie (score: 69)
@@ -7723,6 +7753,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2011-10-20 | SN | [IV KK 129/11](https://www.saos.org.pl/judgments/96096) | Postanowienie (score: 69)
 - ★★ 2005-07-13 | SN | [I CZ 36/05](https://www.saos.org.pl/judgments/163439) | Postanowienie (score: 69)
 - ★★ 2025-09-12 | SO | [VII AGa 7/25](https://www.saos.org.pl/judgments/535190) | Wyrok (score: 56)
+- ★★ 2025-01-21 | SO | [I AGa 45/24](https://www.saos.org.pl/judgments/552177) | Wyrok (score: 56)
 - ★★ 2024-11-14 | SO | [III APa 11/23](https://www.saos.org.pl/judgments/530918) | Wyrok (score: 56)
 - ★★ 2024-10-23 | SO | [II AKa 78/24](https://www.saos.org.pl/judgments/528639) | Wyrok (score: 56)
 - ★★ 2024-04-04 | SO | [III AUa 377/22](https://www.saos.org.pl/judgments/524077) | Wyrok (score: 56)
@@ -7731,7 +7762,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2022-10-19 | SO | [I AGa 87/21](https://www.saos.org.pl/judgments/495137) | Wyrok (score: 56)
 - ★★ 2022-10-05 | SO | [III AUa 772/18](https://www.saos.org.pl/judgments/478399) | Wyrok (score: 56)
 - ★★ 2021-11-24 | SO | [I AGa 139/20](https://www.saos.org.pl/judgments/460228) | Wyrok (score: 56)
-- ★★ 2021-10-19 | SO | [III AUa 1703/19](https://www.saos.org.pl/judgments/475351) | Wyrok (score: 56)
 
 ### art. 202 § 1 (20 wiodących)
 
@@ -7750,11 +7780,11 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2013-07-05 | SN | [IV CZ 65/13](https://www.saos.org.pl/judgments/102359) | Postanowienie (score: 69)
 - ★★ 2012-06-13 | SN | [II CO 7/12](https://www.saos.org.pl/judgments/98346) | Postanowienie (score: 69)
 - ★★ 2025-09-12 | SO | [VII AGa 7/25](https://www.saos.org.pl/judgments/535190) | Wyrok (score: 56)
+- ★★ 2025-01-21 | SO | [I AGa 45/24](https://www.saos.org.pl/judgments/552177) | Wyrok (score: 56)
 - ★★ 2024-01-10 | SO | [I AGa 4/18](https://www.saos.org.pl/judgments/495079) | Wyrok (score: 56)
 - ★★ 2022-10-19 | SO | [I AGa 87/21](https://www.saos.org.pl/judgments/495137) | Wyrok (score: 56)
 - ★★ 2022-10-05 | SO | [III AUa 772/18](https://www.saos.org.pl/judgments/478399) | Wyrok (score: 56)
 - ★★ 2021-11-24 | SO | [I AGa 139/20](https://www.saos.org.pl/judgments/460228) | Wyrok (score: 56)
-- ★★ 2020-11-17 | SO | [III AUa 192/18](https://www.saos.org.pl/judgments/433346) | Wyrok (score: 56)
 
 ### art. 202 § 2 (20 wiodących)
 
@@ -7768,6 +7798,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2006-03-03 | SN | [II CSK 147/05](https://www.saos.org.pl/judgments/164086) | Wyrok (score: 78)
 - ★★ 2013-07-05 | SN | [IV CZ 65/13](https://www.saos.org.pl/judgments/102359) | Postanowienie (score: 69)
 - ★★ 2012-06-13 | SN | [II CO 7/12](https://www.saos.org.pl/judgments/98346) | Postanowienie (score: 69)
+- ★★ 2025-01-21 | SO | [I AGa 45/24](https://www.saos.org.pl/judgments/552177) | Wyrok (score: 56)
 - ★★ 2024-01-10 | SO | [I AGa 4/18](https://www.saos.org.pl/judgments/495079) | Wyrok (score: 56)
 - ★★ 2021-04-12 | SO | [V AGa 126/19](https://www.saos.org.pl/judgments/452847) | Wyrok (score: 56)
 - ★★ 2021-03-26 | SO | [VII AGa 1482/18](https://www.saos.org.pl/judgments/438708) | Wyrok (score: 56)
@@ -7777,7 +7808,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2019-04-02 | SO | [I AGa 7/18](https://www.saos.org.pl/judgments/402317) | Wyrok (score: 56)
 - ★★ 2019-02-27 | SO | [III AUa 304/18](https://www.saos.org.pl/judgments/408304) | Wyrok (score: 56)
 - ★★ 2018-12-18 | SO | [I AGa 147/18](https://www.saos.org.pl/judgments/376636) | Wyrok (score: 56)
-- ★★ 2018-04-24 | SO | [III AUa 921/17](https://www.saos.org.pl/judgments/340451) | Wyrok (score: 56)
 
 ### art. 202 § 3 (6 wiodących)
 
@@ -7878,6 +7908,17 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2022-03-30 | SO | [VII AGa 923/21](https://www.saos.org.pl/judgments/471418) | Wyrok (score: 56)
 - ★★ 2022-01-24 | SO | [I AGa 108/21](https://www.saos.org.pl/judgments/460226) | Wyrok (score: 56)
 
+### art. 203(1) (8 wiodących)
+
+- ★★ 2026-10-28 | SO | [I AGa 233/25](https://www.saos.org.pl/judgments/556040) | Wyrok (score: 56)
+- ★★ 2024-11-14 | SO | [III APa 11/23](https://www.saos.org.pl/judgments/530918) | Wyrok (score: 56)
+- ★★ 2020-12-15 | SO | [III AUa 735/20](https://www.saos.org.pl/judgments/431665) | Wyrok (score: 56)
+- ★★ 2019-09-05 | SO | [III AUa 102/19](https://www.saos.org.pl/judgments/394700) | Wyrok (score: 56)
+- ★★ 2019-07-17 | SO | [III AUa 508/18](https://www.saos.org.pl/judgments/420347) | Wyrok (score: 56)
+- ★★ 2017-12-20 | SO | [III AUa 512/17](https://www.saos.org.pl/judgments/382571) | Wyrok (score: 56)
+- ★★ 2017-12-20 | SO | [III AUa 636/17](https://www.saos.org.pl/judgments/325964) | Wyrok (score: 56)
+- ★★ 2017-06-20 | SO | [III AUa 783/16](https://www.saos.org.pl/judgments/297477) | Wyrok (score: 56)
+
 ### art. 203 § 1 (20 wiodących)
 
 - ★★★ 2012-12-07 | SN | [II PZP 3/12](https://www.saos.org.pl/judgments/99928) | Uchwała (score: 89)
@@ -7900,16 +7941,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2010-12-02 | SN | [II PK 131/10](https://www.saos.org.pl/judgments/93615) | Wyrok (score: 78)
 - ★★★ 2010-11-03 | SN | [V CSK 129/10](https://www.saos.org.pl/judgments/93360) | Wyrok (score: 78)
 - ★★★ 2010-06-09 | SN | [II UK 33/10](https://www.saos.org.pl/judgments/165372) | Wyrok (score: 78)
-
-### art. 203(1) (7 wiodących)
-
-- ★★ 2024-11-14 | SO | [III APa 11/23](https://www.saos.org.pl/judgments/530918) | Wyrok (score: 56)
-- ★★ 2020-12-15 | SO | [III AUa 735/20](https://www.saos.org.pl/judgments/431665) | Wyrok (score: 56)
-- ★★ 2019-09-05 | SO | [III AUa 102/19](https://www.saos.org.pl/judgments/394700) | Wyrok (score: 56)
-- ★★ 2019-07-17 | SO | [III AUa 508/18](https://www.saos.org.pl/judgments/420347) | Wyrok (score: 56)
-- ★★ 2017-12-20 | SO | [III AUa 512/17](https://www.saos.org.pl/judgments/382571) | Wyrok (score: 56)
-- ★★ 2017-12-20 | SO | [III AUa 636/17](https://www.saos.org.pl/judgments/325964) | Wyrok (score: 56)
-- ★★ 2017-06-20 | SO | [III AUa 783/16](https://www.saos.org.pl/judgments/297477) | Wyrok (score: 56)
 
 ### art. 203 § 2 (5 wiodących)
 
@@ -7960,8 +7991,8 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2010-04-07 | SN | [II UZP 5/10](https://www.saos.org.pl/judgments/76338) | Postanowienie (score: 69)
 - ★★ 2006-04-06 | SN | [II PZ 4/06](https://www.saos.org.pl/judgments/84225) | Postanowienie (score: 69)
 - ★★ 2005-07-13 | SN | [I CZ 36/05](https://www.saos.org.pl/judgments/163439) | Postanowienie (score: 69)
-- ★★ 2025-03-06 | SO | [I AGa 42/24](https://www.saos.org.pl/judgments/546015) | Wyrok (score: 56)
-- ★★ 2024-10-23 | SO | [II AKa 78/24](https://www.saos.org.pl/judgments/528639) | Wyrok (score: 56)
+- ★★ 2026-05-27 | SO | [III AUa 971/25](https://www.saos.org.pl/judgments/549053) | Wyrok (score: 56)
+- ★★ 2025-11-12 | SO | [III APa 6/24](https://www.saos.org.pl/judgments/549570) | Wyrok (score: 56)
 
 ### art. 204 § 1 (20 wiodących)
 
@@ -7986,7 +8017,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2020-06-10 | SO | [III AUa 545/19](https://www.saos.org.pl/judgments/419257) | Wyrok (score: 56)
 - ★★ 2019-12-13 | SO | [I ACa 160/19](https://www.saos.org.pl/judgments/407707) | Wyrok (score: 56)
 
-### art. 204 § 2 (16 wiodących)
+### art. 204 § 2 (17 wiodących)
 
 - ★★★ 2016-03-31 | SN | [III CZP 89/15](https://www.saos.org.pl/judgments/244997) | Uchwała (score: 96)
 - ★★★ 2015-02-11 | SN | [I UK 211/14](https://www.saos.org.pl/judgments/168268) | Wyrok (score: 78)
@@ -7994,6 +8025,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2012-06-14 | SN | [I PK 10/12](https://www.saos.org.pl/judgments/98335) | Wyrok (score: 78)
 - ★★ 2013-07-24 | SN | [III CNP 1/13](https://www.saos.org.pl/judgments/102523) | Postanowienie (score: 69)
 - ★★ 2006-04-06 | SN | [II PZ 4/06](https://www.saos.org.pl/judgments/84225) | Postanowienie (score: 69)
+- ★★ 2025-11-12 | SO | [III APa 6/24](https://www.saos.org.pl/judgments/549570) | Wyrok (score: 56)
 - ★★ 2019-12-13 | SO | [I ACa 160/19](https://www.saos.org.pl/judgments/407707) | Wyrok (score: 56)
 - ★★ 2018-12-18 | SO | [I AGa 147/18](https://www.saos.org.pl/judgments/376636) | Wyrok (score: 56)
 - ★★ 2018-04-17 | SO | [III AUa 1458/17](https://www.saos.org.pl/judgments/349263) | Wyrok (score: 56)
@@ -8065,6 +8097,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2012-05-18 | SN | [IV CSK 486/11](https://www.saos.org.pl/judgments/98126) | Wyrok (score: 78)
 - ★★★ 2011-02-23 | SN | [V CSK 250/10](https://www.saos.org.pl/judgments/94295) | Wyrok (score: 78)
 - ★★ 2024-01-10 | SO | [I AGa 4/18](https://www.saos.org.pl/judgments/495079) | Wyrok (score: 56)
+- ★★ 2023-05-25 | SO | [I ACa 1046/20](https://www.saos.org.pl/judgments/552027) | Wyrok (score: 56)
 - ★★ 2021-10-01 | SO | [I AGa 47/20](https://www.saos.org.pl/judgments/449057) | Wyrok (score: 56)
 - ★★ 2021-06-10 | SO | [I AGa 97/20](https://www.saos.org.pl/judgments/446595) | Wyrok (score: 56)
 - ★★ 2021-04-26 | SO | [I ACa 837/19](https://www.saos.org.pl/judgments/442388) | Wyrok (score: 56)
@@ -8076,7 +8109,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2019-10-11 | SO | [VII AGa 1654/18](https://www.saos.org.pl/judgments/421530) | Wyrok (score: 56)
 - ★★ 2019-02-26 | SO | [I AGa 287/18](https://www.saos.org.pl/judgments/440279) | Wyrok (score: 56)
 - ★★ 2019-02-07 | SO | [I AGa 175/18](https://www.saos.org.pl/judgments/372840) | Wyrok (score: 56)
-- ★★ 2018-06-12 | SO | [I AGa 97/18](https://www.saos.org.pl/judgments/356681) | Wyrok (score: 56)
 
 ### art. 205 § 3 (7 wiodących)
 
@@ -8313,9 +8345,17 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2020-08-10 | SO | [V AGa 39/20](https://www.saos.org.pl/judgments/419777) | Wyrok (score: 56)
 - ★★ 2019-12-04 | SO | [I AGa 112/19](https://www.saos.org.pl/judgments/407369) | Wyrok (score: 56)
 
+### art. 209(1) (1 wiodących)
+
+- ★★ 2026-01-26 | SO | [I AGa 430/23](https://www.saos.org.pl/judgments/547913) | Wyrok (score: 56)
+
 ### art. 209 § 1 (1 wiodących)
 
 - ★★ 2016-06-14 | SO | [I ACa 124/16](https://www.saos.org.pl/judgments/247596) | Wyrok (score: 56)
+
+### art. 209(1) § 1 (1 wiodących)
+
+- ★★ 2026-01-26 | SO | [I AGa 430/23](https://www.saos.org.pl/judgments/547913) | Wyrok (score: 56)
 
 ### art. 210 (20 wiodących)
 
@@ -8456,6 +8496,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2012-05-10 | SN | [IV CSK 567/11](https://www.saos.org.pl/judgments/98022) | Wyrok (score: 78)
 - ★★★ 2010-12-02 | SN | [II PK 126/10](https://www.saos.org.pl/judgments/93614) | Wyrok (score: 78)
 - ★★ 2026-01-13 | SO | [VII AGa 739/25](https://www.saos.org.pl/judgments/546252) | Wyrok (score: 56)
+- ★★ 2025-11-12 | SO | [III APa 6/24](https://www.saos.org.pl/judgments/549570) | Wyrok (score: 56)
 - ★★ 2025-04-28 | SO | [I AGa 438/23](https://www.saos.org.pl/judgments/546682) | Wyrok (score: 56)
 - ★★ 2025-03-31 | SO | [I AGa 40/24](https://www.saos.org.pl/judgments/546014) | Wyrok (score: 56)
 - ★★ 2025-02-24 | SO | [I AGa 76/23](https://www.saos.org.pl/judgments/542151) | Wyrok (score: 56)
@@ -8470,7 +8511,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2021-02-09 | SO | [V AGa 158/20](https://www.saos.org.pl/judgments/439075) | Wyrok (score: 56)
 - ★★ 2020-10-26 | SO | [V AGa 80/20](https://www.saos.org.pl/judgments/438685) | Wyrok (score: 56)
 - ★★ 2020-10-26 | SO | [V AGa 608/18](https://www.saos.org.pl/judgments/438683) | Wyrok (score: 56)
-- ★★ 2020-10-26 | SO | [V AGa 36/19](https://www.saos.org.pl/judgments/438681) | Wyrok (score: 56)
 
 ### art. 212 § 1 (20 wiodących)
 
@@ -9264,6 +9304,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2009-04-16 | SN | [I CSK 362/08](https://www.saos.org.pl/judgments/90046) | Wyrok (score: 78)
 - ★★★ 2006-04-27 | SN | [I CSK 12/06](https://www.saos.org.pl/judgments/164236) | Wyrok (score: 78)
 - ★★★ 2004-10-27 | SN | [IV CK 116/04](https://www.saos.org.pl/judgments/82957) | Wyrok (score: 78)
+- ★★ 2026-06-17 | SO | [I AGa 274/25](https://www.saos.org.pl/judgments/556146) | Wyrok (score: 56)
 - ★★ 2026-01-13 | SO | [VII AGa 739/25](https://www.saos.org.pl/judgments/546252) | Wyrok (score: 56)
 - ★★ 2024-04-05 | SO | [I AGa 235/23](https://www.saos.org.pl/judgments/521735) | Wyrok (score: 56)
 - ★★ 2023-03-09 | SO | [I AGa 4/22](https://www.saos.org.pl/judgments/495080) | Wyrok (score: 56)
@@ -9276,7 +9317,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2019-05-08 | SO | [I AGa 274/18](https://www.saos.org.pl/judgments/433977) | Wyrok (score: 56)
 - ★★ 2019-04-08 | SO | [V AGa 2/19](https://www.saos.org.pl/judgments/386509) | Wyrok (score: 56)
 - ★★ 2019-02-27 | SO | [II AKa 292/18](https://www.saos.org.pl/judgments/377696) | Wyrok (score: 56)
-- ★★ 2018-03-27 | SO | [I AGa 85/18](https://www.saos.org.pl/judgments/360396) | Wyrok (score: 56)
 
 ### art. 235 § 1 (20 wiodących)
 
@@ -9288,6 +9328,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2009-05-14 | SN | [I CSK 406/08](https://www.saos.org.pl/judgments/90206) | Wyrok (score: 78)
 - ★★★ 2009-04-16 | SN | [I CSK 362/08](https://www.saos.org.pl/judgments/90046) | Wyrok (score: 78)
 - ★★★ 2009-04-03 | SN | [II CSK 604/08](https://www.saos.org.pl/judgments/89968) | Wyrok (score: 78)
+- ★★ 2026-06-17 | SO | [I AGa 274/25](https://www.saos.org.pl/judgments/556146) | Wyrok (score: 56)
 - ★★ 2026-01-13 | SO | [VII AGa 739/25](https://www.saos.org.pl/judgments/546252) | Wyrok (score: 56)
 - ★★ 2024-04-05 | SO | [I AGa 235/23](https://www.saos.org.pl/judgments/521735) | Wyrok (score: 56)
 - ★★ 2023-03-09 | SO | [I AGa 4/22](https://www.saos.org.pl/judgments/495080) | Wyrok (score: 56)
@@ -9299,7 +9340,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2020-03-12 | SO | [I AGa 121/19](https://www.saos.org.pl/judgments/418352) | Wyrok (score: 56)
 - ★★ 2019-05-08 | SO | [I AGa 274/18](https://www.saos.org.pl/judgments/433977) | Wyrok (score: 56)
 - ★★ 2019-04-08 | SO | [V AGa 2/19](https://www.saos.org.pl/judgments/386509) | Wyrok (score: 56)
-- ★★ 2019-02-27 | SO | [II AKa 292/18](https://www.saos.org.pl/judgments/377696) | Wyrok (score: 56)
 
 ### art. 235 § 2 (8 wiodących)
 
@@ -9623,6 +9663,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2004-11-10 | SN | [I CK 562/04](https://www.saos.org.pl/judgments/162715) | Postanowienie (score: 69)
 - ★★ 2025-02-05 | SO | [III AUa 179/24](https://www.saos.org.pl/judgments/537905) | Wyrok (score: 56)
 - ★★ 2024-04-05 | SO | [I AGa 235/23](https://www.saos.org.pl/judgments/521735) | Wyrok (score: 56)
+- ★★ 2023-09-12 | SO | [III AUa 115/23](https://www.saos.org.pl/judgments/556434) | Wyrok (score: 56)
 - ★★ 2023-06-21 | SO | [III AUa 885/22](https://www.saos.org.pl/judgments/492391) | Wyrok (score: 56)
 - ★★ 2020-05-18 | SO | [VII AGa 1614/18](https://www.saos.org.pl/judgments/426462) | Wyrok (score: 56)
 - ★★ 2019-02-21 | SO | [V AGa 454/18](https://www.saos.org.pl/judgments/413994) | Wyrok (score: 56)
@@ -9632,7 +9673,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2015-04-01 | SO | [II AKa 7/15](https://www.saos.org.pl/judgments/154177) | Wyrok (score: 56)
 - ★★ 2015-03-25 | SO | [I ACa 34/15](https://www.saos.org.pl/judgments/150583) | Wyrok (score: 56)
 - ★★ 2015-03-13 | SO | [I ACa 714/14](https://www.saos.org.pl/judgments/176908) | Wyrok (score: 56)
-- ★★ 2014-07-10 | SO | [I ACa 348/14](https://www.saos.org.pl/judgments/64817) | Wyrok (score: 56)
 
 ### art. 242 § 1 (6 wiodących)
 
@@ -9657,6 +9697,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2009-04-16 | SN | [I CSK 362/08](https://www.saos.org.pl/judgments/90046) | Wyrok (score: 78)
 - ★★★ 2002-10-15 | SN | [II CKN 1479/00](https://www.saos.org.pl/judgments/81645) | Wyrok (score: 78)
 - ★★ 2025-05-21 | SO | [I AGa 241/24](https://www.saos.org.pl/judgments/540343) | Wyrok (score: 56)
+- ★★ 2025-04-10 | SO | [III AUa 1021/24](https://www.saos.org.pl/judgments/556528) | Wyrok (score: 56)
 - ★★ 2024-03-11 | SO | [I AGa 353/22](https://www.saos.org.pl/judgments/495069) | Wyrok (score: 56)
 - ★★ 2023-03-06 | SO | [I AGa 63/22](https://www.saos.org.pl/judgments/490328) | Wyrok (score: 56)
 - ★★ 2022-12-01 | SO | [V AGa 149/21](https://www.saos.org.pl/judgments/509886) | Wyrok (score: 56)
@@ -9669,7 +9710,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2018-03-15 | SO | [VII AGa 220/18](https://www.saos.org.pl/judgments/364337) | Wyrok (score: 56)
 - ★★ 2017-07-12 | SO | [I ACa 1735/16](https://www.saos.org.pl/judgments/303176) | Wyrok (score: 56)
 - ★★ 2017-04-18 | SO | [I ACa 208/16](https://www.saos.org.pl/judgments/323178) | Wyrok (score: 56)
-- ★★ 2017-02-22 | SO | [I ACa 1009/16](https://www.saos.org.pl/judgments/284173) | Wyrok (score: 56)
 
 ### art. 243 § 1 (20 wiodących)
 
@@ -9702,7 +9742,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2014-07-10 | SO | [I ACa 348/14](https://www.saos.org.pl/judgments/64817) | Wyrok (score: 56)
 - ★★ 2012-12-11 | SO | [I ACa 1174/12](https://www.saos.org.pl/judgments/7557) | Wyrok (score: 56)
 
-### art. 243 § 3 (14 wiodących)
+### art. 243 § 3 (15 wiodących)
 
 - ★★★ 2004-02-17 | SN | [III CZP 116/03](https://www.saos.org.pl/judgments/82508) | Uchwała (score: 89)
 - ★★★ 2014-07-18 | SN | [IV CSK 640/13](https://www.saos.org.pl/judgments/166334) | Wyrok (score: 78)
@@ -9710,6 +9750,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2009-04-16 | SN | [I CSK 362/08](https://www.saos.org.pl/judgments/90046) | Wyrok (score: 78)
 - ★★★ 2008-12-12 | SN | [II CSK 278/08](https://www.saos.org.pl/judgments/165067) | Wyrok (score: 78)
 - ★★ 2010-04-07 | SN | [II UZP 5/10](https://www.saos.org.pl/judgments/76338) | Postanowienie (score: 69)
+- ★★ 2025-04-10 | SO | [III AUa 1021/24](https://www.saos.org.pl/judgments/556528) | Wyrok (score: 56)
 - ★★ 2022-12-01 | SO | [V AGa 149/21](https://www.saos.org.pl/judgments/509886) | Wyrok (score: 56)
 - ★★ 2019-06-06 | SO | [I AGa 350/18](https://www.saos.org.pl/judgments/433979) | Wyrok (score: 56)
 - ★★ 2018-03-15 | SO | [VII AGa 220/18](https://www.saos.org.pl/judgments/364337) | Wyrok (score: 56)
@@ -9780,6 +9821,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2006-04-27 | SN | [I CSK 12/06](https://www.saos.org.pl/judgments/164236) | Wyrok (score: 78)
 - ★★ 2025-06-11 | SO | [I AGa 232/24](https://www.saos.org.pl/judgments/542242) | Wyrok (score: 56)
 - ★★ 2025-03-31 | SO | [I AGa 40/24](https://www.saos.org.pl/judgments/546014) | Wyrok (score: 56)
+- ★★ 2023-09-12 | SO | [III AUa 115/23](https://www.saos.org.pl/judgments/556434) | Wyrok (score: 56)
 - ★★ 2023-07-07 | SO | [I AGa 100/23](https://www.saos.org.pl/judgments/494854) | Wyrok (score: 56)
 - ★★ 2022-11-04 | SO | [I AGa 185/22](https://www.saos.org.pl/judgments/494932) | Wyrok (score: 56)
 - ★★ 2022-04-28 | SO | [I AGa 267/20](https://www.saos.org.pl/judgments/494992) | Wyrok (score: 56)
@@ -9794,7 +9836,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2019-07-17 | SO | [I AGa 38/19](https://www.saos.org.pl/judgments/393046) | Wyrok (score: 56)
 - ★★ 2019-04-08 | SO | [V AGa 2/19](https://www.saos.org.pl/judgments/386509) | Wyrok (score: 56)
 - ★★ 2019-03-29 | SO | [VII AGa 573/18](https://www.saos.org.pl/judgments/405838) | Wyrok (score: 56)
-- ★★ 2019-02-15 | SO | [V AGa 642/18](https://www.saos.org.pl/judgments/413995) | Wyrok (score: 56)
 
 ### art. 246 § 1 (20 wiodących)
 
@@ -9857,6 +9898,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 ### art. 247 (20 wiodących)
 
 - ★★★ 2015-07-02 | SN | [V CSK 651/14](https://www.saos.org.pl/judgments/242940) | Wyrok (score: 78)
+- ★★ 2025-12-10 | SO | [III AUa 518/25](https://www.saos.org.pl/judgments/548231) | Wyrok (score: 56)
 - ★★ 2022-10-05 | SO | [III AUa 772/18](https://www.saos.org.pl/judgments/478399) | Wyrok (score: 56)
 - ★★ 2022-04-14 | SO | [III AUa 1181/21](https://www.saos.org.pl/judgments/491611) | Wyrok (score: 56)
 - ★★ 2022-04-07 | SO | [III AUa 1313/20](https://www.saos.org.pl/judgments/467883) | Wyrok (score: 56)
@@ -9875,7 +9917,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2017-11-24 | SO | [I ACa 955/17](https://www.saos.org.pl/judgments/332586) | Wyrok (score: 56)
 - ★★ 2017-11-09 | SO | [I ACa 416/17](https://www.saos.org.pl/judgments/317130) | Wyrok (score: 56)
 - ★★ 2017-05-11 | SO | [I ACa 1414/16](https://www.saos.org.pl/judgments/288864) | Wyrok (score: 56)
-- ★★ 2017-04-27 | SO | [II AKa 18/17](https://www.saos.org.pl/judgments/283803) | Wyrok (score: 56)
 
 ### art. 247 § 1 (6 wiodących)
 
@@ -9894,6 +9935,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2012-06-15 | SN | [II CSK 217/11](https://www.saos.org.pl/judgments/98347) | Wyrok (score: 78)
 - ★★★ 2010-05-14 | SN | [II CSK 505/09](https://www.saos.org.pl/judgments/92205) | Wyrok (score: 78)
 - ★★★ 2005-12-15 | SN | [II CSK 19/05](https://www.saos.org.pl/judgments/163860) | Wyrok (score: 78)
+- ★★ 2025-12-10 | SO | [III AUa 518/25](https://www.saos.org.pl/judgments/548231) | Wyrok (score: 56)
 - ★★ 2022-10-05 | SO | [III AUa 772/18](https://www.saos.org.pl/judgments/478399) | Wyrok (score: 56)
 - ★★ 2022-04-14 | SO | [III AUa 1181/21](https://www.saos.org.pl/judgments/491611) | Wyrok (score: 56)
 - ★★ 2022-04-07 | SO | [III AUa 1313/20](https://www.saos.org.pl/judgments/467883) | Wyrok (score: 56)
@@ -9907,7 +9949,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2019-02-06 | SO | [I AGa 323/18](https://www.saos.org.pl/judgments/374440) | Wyrok (score: 56)
 - ★★ 2018-09-19 | SO | [I AGa 211/18](https://www.saos.org.pl/judgments/428683) | Wyrok (score: 56)
 - ★★ 2018-02-13 | SO | [VII AGa 81/18](https://www.saos.org.pl/judgments/355433) | Wyrok (score: 56)
-- ★★ 2018-02-06 | SO | [I AGa 137/18](https://www.saos.org.pl/judgments/356680) | Wyrok (score: 56)
 
 ### art. 247 § 3 (3 wiodących)
 
@@ -10088,8 +10129,9 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2017-10-23 | SO | [VI ACa 1133/16](https://www.saos.org.pl/judgments/333074) | Wyrok (score: 56)
 - ★★ 2013-12-05 | SO | [I ACa 661/13](https://www.saos.org.pl/judgments/39244) | Wyrok (score: 56)
 
-### art. 249 § 252 (1 wiodących)
+### art. 249 § 252 (2 wiodących)
 
+- ★★ 2026-06-17 | SO | [I AGa 274/25](https://www.saos.org.pl/judgments/556146) | Wyrok (score: 56)
 - ★★ 2015-04-29 | SO | [I ACa 214/15](https://www.saos.org.pl/judgments/246836) | Wyrok (score: 56)
 
 ### art. 249 § 422 (3 wiodących)
@@ -10899,6 +10941,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2002-01-16 | SN | [IV CKN 610/00](https://www.saos.org.pl/judgments/81142) | Wyrok (score: 78)
 - ★★ 2014-05-13 | SN | [II CSK 617/13](https://www.saos.org.pl/judgments/245652) | Postanowienie (score: 69)
 - ★★ 2013-09-26 | SN | [II CZ 44/13](https://www.saos.org.pl/judgments/102951) | Postanowienie (score: 69)
+- ★★ 2026-01-08 | SO | [I AGa 2/25](https://www.saos.org.pl/judgments/547911) | Wyrok (score: 56)
 - ★★ 2025-10-30 | SO | [V ACa 641/25](https://www.saos.org.pl/judgments/540867) | Wyrok (score: 56)
 - ★★ 2024-01-30 | SO | [I AGa 141/23](https://www.saos.org.pl/judgments/518199) | Wyrok (score: 56)
 - ★★ 2022-04-28 | SO | [I AGa 267/20](https://www.saos.org.pl/judgments/494992) | Wyrok (score: 56)
@@ -10909,7 +10952,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2020-02-13 | SO | [I AGa 340/18](https://www.saos.org.pl/judgments/414427) | Wyrok (score: 56)
 - ★★ 2019-12-17 | SO | [I AGa 60/19](https://www.saos.org.pl/judgments/433095) | Wyrok (score: 56)
 - ★★ 2019-10-09 | SO | [I AGa 51/19](https://www.saos.org.pl/judgments/408172) | Wyrok (score: 56)
-- ★★ 2019-03-12 | SO | [I AGa 289/18](https://www.saos.org.pl/judgments/396843) | Wyrok (score: 56)
 
 ### art. 266 § 1 (20 wiodących)
 
@@ -10921,6 +10963,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2009-06-24 | SN | [I CSK 510/08](https://www.saos.org.pl/judgments/90453) | Wyrok (score: 78)
 - ★★★ 2005-05-12 | SN | [V CK 562/04](https://www.saos.org.pl/judgments/83422) | Wyrok (score: 78)
 - ★★ 2013-09-26 | SN | [II CZ 44/13](https://www.saos.org.pl/judgments/102951) | Postanowienie (score: 69)
+- ★★ 2026-01-08 | SO | [I AGa 2/25](https://www.saos.org.pl/judgments/547911) | Wyrok (score: 56)
 - ★★ 2024-01-30 | SO | [I AGa 141/23](https://www.saos.org.pl/judgments/518199) | Wyrok (score: 56)
 - ★★ 2022-04-28 | SO | [I AGa 267/20](https://www.saos.org.pl/judgments/494992) | Wyrok (score: 56)
 - ★★ 2021-07-22 | SO | [I AGa 12/20](https://www.saos.org.pl/judgments/448010) | Wyrok (score: 56)
@@ -10932,7 +10975,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2018-07-13 | SO | [I AGa 144/18](https://www.saos.org.pl/judgments/389543) | Wyrok (score: 56)
 - ★★ 2018-05-17 | SO | [V AGa 135/18](https://www.saos.org.pl/judgments/381446) | Wyrok (score: 56)
 - ★★ 2018-03-28 | SO | [V AGa 33/18](https://www.saos.org.pl/judgments/357514) | Wyrok (score: 56)
-- ★★ 2017-03-08 | SO | [I ACa 2216/15](https://www.saos.org.pl/judgments/289639) | Wyrok (score: 56)
 
 ### art. 266 § 2 (4 wiodących)
 
@@ -10941,12 +10983,13 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2013-12-05 | SO | [VI ACa 677/13](https://www.saos.org.pl/judgments/59001) | Wyrok (score: 56)
 - ★★ 2012-12-20 | SO | [I ACa 809/12](https://www.saos.org.pl/judgments/476518) | Wyrok (score: 56)
 
-### art. 266 § 3 (16 wiodących)
+### art. 266 § 3 (17 wiodących)
 
 - ★★★ 2014-02-05 | SN | [V CSK 156/13](https://www.saos.org.pl/judgments/104374) | Wyrok (score: 78)
 - ★★★ 2013-12-12 | SN | [II CSK 121/13](https://www.saos.org.pl/judgments/103820) | Wyrok (score: 78)
 - ★★★ 2009-07-24 | SN | [II CSK 41/09](https://www.saos.org.pl/judgments/90650) | Wyrok (score: 78)
 - ★★ 2013-09-26 | SN | [II CZ 44/13](https://www.saos.org.pl/judgments/102951) | Postanowienie (score: 69)
+- ★★ 2026-01-08 | SO | [I AGa 2/25](https://www.saos.org.pl/judgments/547911) | Wyrok (score: 56)
 - ★★ 2020-05-18 | SO | [VII AGa 1614/18](https://www.saos.org.pl/judgments/426462) | Wyrok (score: 56)
 - ★★ 2019-03-07 | SO | [II AKa 216/18](https://www.saos.org.pl/judgments/398895) | Wyrok (score: 56)
 - ★★ 2018-12-19 | SO | [I ACa 245/17](https://www.saos.org.pl/judgments/417667) | Wyrok (score: 56)
@@ -10960,8 +11003,9 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2012-12-20 | SO | [I ACa 809/12](https://www.saos.org.pl/judgments/476518) | Wyrok (score: 56)
 - ★★ 2012-11-08 | SO | [I ACa 1/12](https://www.saos.org.pl/judgments/3559) | Wyrok (score: 56)
 
-### art. 267 (10 wiodących)
+### art. 267 (11 wiodących)
 
+- ★★ 2026-01-08 | SO | [I AGa 2/25](https://www.saos.org.pl/judgments/547911) | Wyrok (score: 56)
 - ★★ 2019-04-09 | SO | [I ACa 489/18](https://www.saos.org.pl/judgments/382079) | Wyrok (score: 56)
 - ★★ 2017-05-24 | SO | [I ACa 1018/16](https://www.saos.org.pl/judgments/313059) | Wyrok (score: 56)
 - ★★ 2015-12-16 | SO | [VI ACa 48/15](https://www.saos.org.pl/judgments/221014) | Wyrok (score: 56)
@@ -10973,9 +11017,10 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2012-11-08 | SO | [I ACa 1/12](https://www.saos.org.pl/judgments/3559) | Wyrok (score: 56)
 - ★★ 2012-10-09 | SO | [VI ACa 492/12](https://www.saos.org.pl/judgments/1219) | Wyrok (score: 56)
 
-### art. 267 § 1 (11 wiodących)
+### art. 267 § 1 (12 wiodących)
 
 - ★★★ 2014-02-05 | SN | [V CSK 156/13](https://www.saos.org.pl/judgments/104374) | Wyrok (score: 78)
+- ★★ 2026-01-08 | SO | [I AGa 2/25](https://www.saos.org.pl/judgments/547911) | Wyrok (score: 56)
 - ★★ 2019-04-09 | SO | [I ACa 489/18](https://www.saos.org.pl/judgments/382079) | Wyrok (score: 56)
 - ★★ 2017-05-24 | SO | [I ACa 1018/16](https://www.saos.org.pl/judgments/313059) | Wyrok (score: 56)
 - ★★ 2015-12-16 | SO | [VI ACa 48/15](https://www.saos.org.pl/judgments/221014) | Wyrok (score: 56)
@@ -10993,12 +11038,13 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2015-12-16 | SO | [VI ACa 48/15](https://www.saos.org.pl/judgments/221014) | Wyrok (score: 56)
 - ★★ 2014-09-02 | SO | [I ACa 384/14](https://www.saos.org.pl/judgments/71678) | Wyrok (score: 56)
 
-### art. 268 (12 wiodących)
+### art. 268 (13 wiodących)
 
 - ★★★ 2015-12-17 | SN | [III CZP 91/15](https://www.saos.org.pl/judgments/244130) | Uchwała (score: 89)
 - ★★★ 2013-12-19 | SN | [II CSK 150/13](https://www.saos.org.pl/judgments/103945) | Wyrok (score: 78)
 - ★★★ 2013-03-13 | SN | [IV CSK 228/12](https://www.saos.org.pl/judgments/101063) | Wyrok (score: 78)
 - ★★★ 2008-01-04 | SN | [III CSK 238/07](https://www.saos.org.pl/judgments/86968) | Wyrok (score: 78)
+- ★★ 2026-01-08 | SO | [I AGa 2/25](https://www.saos.org.pl/judgments/547911) | Wyrok (score: 56)
 - ★★ 2025-11-13 | SO | [I AGa 180/25](https://www.saos.org.pl/judgments/545352) | Wyrok (score: 56)
 - ★★ 2017-09-22 | SO | [I ACa 111/17](https://www.saos.org.pl/judgments/322247) | Wyrok (score: 56)
 - ★★ 2014-11-27 | SO | [V ACa 348/14](https://www.saos.org.pl/judgments/475866) | Wyrok (score: 56)
@@ -11008,10 +11054,11 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2012-10-03 | SO | [I ACa 265/12](https://www.saos.org.pl/judgments/5877) | Wyrok (score: 56)
 - ★★ 2012-09-27 | SO | [I ACa 325/12](https://www.saos.org.pl/judgments/979) | Wyrok (score: 56)
 
-### art. 269 (5 wiodących)
+### art. 269 (6 wiodących)
 
 - ★★★ 2016-02-18 | SN | [II CSK 241/15](https://www.saos.org.pl/judgments/244611) | Wyrok (score: 78)
 - ★★★ 2010-03-17 | SN | [II CSK 511/09](https://www.saos.org.pl/judgments/92062) | Wyrok (score: 78)
+- ★★ 2026-01-08 | SO | [I AGa 2/25](https://www.saos.org.pl/judgments/547911) | Wyrok (score: 56)
 - ★★ 2014-12-09 | SO | [V ACa 379/14](https://www.saos.org.pl/judgments/76076) | Wyrok (score: 56)
 - ★★ 2014-07-03 | SO | [I ACa 138/14](https://www.saos.org.pl/judgments/64440) | Wyrok (score: 56)
 - ★★ 2012-09-27 | SO | [I ACa 325/12](https://www.saos.org.pl/judgments/979) | Wyrok (score: 56)
@@ -11468,12 +11515,14 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 
 - ★★ 2016-10-25 | SO | [I ACa 799/16](https://www.saos.org.pl/judgments/258040) | Wyrok (score: 56)
 
-### art. 286 (12 wiodących)
+### art. 286 (14 wiodących)
 
 - ★★★ 2005-09-14 | SN | [III CZP 57/05](https://www.saos.org.pl/judgments/83714) | Uchwała (score: 89)
 - ★★ 2007-09-20 | SN | [II CSK 240/07](https://www.saos.org.pl/judgments/86584) | Postanowienie (score: 69)
+- ★★ 2026-01-12 | SO | [I AGa 266/24](https://www.saos.org.pl/judgments/554006) | Wyrok (score: 56)
 - ★★ 2025-07-02 | SO | [I ACa 2652/23](https://www.saos.org.pl/judgments/536877) | Wyrok (score: 56)
 - ★★ 2025-02-05 | SO | [III AUa 179/24](https://www.saos.org.pl/judgments/537905) | Wyrok (score: 56)
+- ★★ 2023-09-12 | SO | [III AUa 115/23](https://www.saos.org.pl/judgments/556434) | Wyrok (score: 56)
 - ★★ 2023-08-23 | SO | [I ACa 339/23](https://www.saos.org.pl/judgments/494079) | Wyrok (score: 56)
 - ★★ 2017-02-24 | SO | [I ACa 1072/16](https://www.saos.org.pl/judgments/282063) | Wyrok (score: 56)
 - ★★ 2016-02-23 | SO | [VI ACa 142/15](https://www.saos.org.pl/judgments/221009) | Wyrok (score: 56)
@@ -11483,9 +11532,10 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2015-03-18 | SO | [I ACa 1367/14](https://www.saos.org.pl/judgments/154847) | Wyrok (score: 56)
 - ★★ 2013-12-20 | SO | [V ACa 667/13](https://www.saos.org.pl/judgments/43426) | Wyrok (score: 56)
 
-### art. 286 § 1 (4 wiodących)
+### art. 286 § 1 (5 wiodących)
 
 - ★★★ 2008-11-05 | SN | [I CSK 204/08](https://www.saos.org.pl/judgments/89057) | Wyrok (score: 78)
+- ★★ 2026-01-12 | SO | [I AGa 266/24](https://www.saos.org.pl/judgments/554006) | Wyrok (score: 56)
 - ★★ 2023-08-23 | SO | [I ACa 339/23](https://www.saos.org.pl/judgments/494079) | Wyrok (score: 56)
 - ★★ 2017-02-24 | SO | [I ACa 1072/16](https://www.saos.org.pl/judgments/282063) | Wyrok (score: 56)
 - ★★ 2015-10-13 | SO | [I ACa 878/15](https://www.saos.org.pl/judgments/194207) | Wyrok (score: 56)
@@ -11531,10 +11581,11 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 
 - ★★ 2026-01-13 | SO | [VII AGa 739/25](https://www.saos.org.pl/judgments/546252) | Wyrok (score: 56)
 
-### art. 289 (17 wiodących)
+### art. 289 (18 wiodących)
 
 - ★★★ 2014-09-11 | SN | [III CZP 56/14](https://www.saos.org.pl/judgments/166679) | Uchwała (score: 89)
 - ★★★ 2011-01-19 | SN | [V CSK 204/10](https://www.saos.org.pl/judgments/93974) | Wyrok (score: 78)
+- ★★ 2026-05-11 | SO | [I AGa 306/22](https://www.saos.org.pl/judgments/556833) | Wyrok (score: 56)
 - ★★ 2024-11-18 | SO | [I AGa 273/22](https://www.saos.org.pl/judgments/532714) | Wyrok (score: 56)
 - ★★ 2020-01-28 | SO | [I AGa 222/19](https://www.saos.org.pl/judgments/412955) | Wyrok (score: 56)
 - ★★ 2019-11-28 | SO | [I AGa 53/19](https://www.saos.org.pl/judgments/414782) | Wyrok (score: 56)
@@ -11551,11 +11602,12 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2015-10-06 | SO | [III AUa 1233/15](https://www.saos.org.pl/judgments/184115) | Wyrok (score: 56)
 - ★★ 2015-06-30 | SO | [I ACa 55/15](https://www.saos.org.pl/judgments/173401) | Wyrok (score: 56)
 
-### art. 289 § 1 (8 wiodących)
+### art. 289 § 1 (9 wiodących)
 
 - ★★★ 2014-09-11 | SN | [III CZP 56/14](https://www.saos.org.pl/judgments/166679) | Uchwała (score: 89)
 - ★★★ 2009-05-07 | SN | [III CZP 12/09](https://www.saos.org.pl/judgments/90178) | Uchwała (score: 89)
 - ★★ 2016-05-20 | SN | [II CSK 555/15](https://www.saos.org.pl/judgments/245285) | Postanowienie (score: 69)
+- ★★ 2026-05-11 | SO | [I AGa 306/22](https://www.saos.org.pl/judgments/556833) | Wyrok (score: 56)
 - ★★ 2024-11-18 | SO | [I AGa 273/22](https://www.saos.org.pl/judgments/532714) | Wyrok (score: 56)
 - ★★ 2020-01-28 | SO | [I AGa 222/19](https://www.saos.org.pl/judgments/412955) | Wyrok (score: 56)
 - ★★ 2018-03-07 | SO | [III AUa 883/17](https://www.saos.org.pl/judgments/352760) | Wyrok (score: 56)
@@ -11584,6 +11636,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2005-06-24 | SN | [V CK 736/04](https://www.saos.org.pl/judgments/163348) | Wyrok (score: 78)
 - ★★★ 2005-06-22 | SN | [III CK 678/04](https://www.saos.org.pl/judgments/163367) | Wyrok (score: 78)
 - ★★★ 2004-12-15 | SN | [IV CK 376/04](https://www.saos.org.pl/judgments/162812) | Wyrok (score: 78)
+- ★★ 2022-03-16 | SO | [V ACa 537/21](https://www.saos.org.pl/judgments/551881) | Wyrok (score: 56)
 - ★★ 2020-09-30 | SO | [I AGa 116/19](https://www.saos.org.pl/judgments/443853) | Wyrok (score: 56)
 - ★★ 2019-12-10 | SO | [I ACa 867/18](https://www.saos.org.pl/judgments/415711) | Wyrok (score: 56)
 - ★★ 2018-09-19 | SO | [I AGa 211/18](https://www.saos.org.pl/judgments/428683) | Wyrok (score: 56)
@@ -11595,7 +11648,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2016-08-12 | SO | [I ACa 310/16](https://www.saos.org.pl/judgments/246381) | Wyrok (score: 56)
 - ★★ 2016-08-03 | SO | [III APa 15/16](https://www.saos.org.pl/judgments/247392) | Wyrok (score: 56)
 - ★★ 2015-11-12 | SO | [I ACa 575/15](https://www.saos.org.pl/judgments/216555) | Wyrok (score: 56)
-- ★★ 2015-03-30 | SO | [I ACa 825/14](https://www.saos.org.pl/judgments/173807) | Wyrok (score: 56)
 
 ### art. 291 § 1 (3 wiodących)
 
@@ -11613,7 +11665,9 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2007-07-06 | SN | [III CSK 2/07](https://www.saos.org.pl/judgments/86259) | Wyrok (score: 78)
 - ★★★ 2005-06-24 | SN | [V CK 736/04](https://www.saos.org.pl/judgments/163348) | Wyrok (score: 78)
 - ★★★ 2005-06-22 | SN | [III CK 678/04](https://www.saos.org.pl/judgments/163367) | Wyrok (score: 78)
+- ★★ 2026-01-12 | SO | [I AGa 266/24](https://www.saos.org.pl/judgments/554006) | Wyrok (score: 56)
 - ★★ 2025-03-06 | SO | [I AGa 42/24](https://www.saos.org.pl/judgments/546015) | Wyrok (score: 56)
+- ★★ 2022-03-16 | SO | [V ACa 537/21](https://www.saos.org.pl/judgments/551881) | Wyrok (score: 56)
 - ★★ 2019-12-10 | SO | [I ACa 867/18](https://www.saos.org.pl/judgments/415711) | Wyrok (score: 56)
 - ★★ 2019-09-09 | SO | [V ACa 289/19](https://www.saos.org.pl/judgments/400258) | Wyrok (score: 56)
 - ★★ 2017-05-30 | SO | [I ACa 16/17](https://www.saos.org.pl/judgments/331303) | Wyrok (score: 56)
@@ -11623,8 +11677,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2016-08-03 | SO | [III APa 15/16](https://www.saos.org.pl/judgments/247392) | Wyrok (score: 56)
 - ★★ 2015-11-12 | SO | [I ACa 575/15](https://www.saos.org.pl/judgments/216555) | Wyrok (score: 56)
 - ★★ 2015-03-30 | SO | [I ACa 825/14](https://www.saos.org.pl/judgments/173807) | Wyrok (score: 56)
-- ★★ 2015-02-06 | SO | [I ACa 1326/14](https://www.saos.org.pl/judgments/151618) | Wyrok (score: 56)
-- ★★ 2014-10-24 | SO | [VI ACa 1840/13](https://www.saos.org.pl/judgments/71976) | Wyrok (score: 56)
 
 ### art. 292 § 2 (1 wiodących)
 
@@ -11671,10 +11723,10 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2006-07-24 | SN | [I PK 253/05](https://www.saos.org.pl/judgments/84472) | Wyrok (score: 78)
 - ★★★ 2006-06-09 | SN | [IV CK 415/05](https://www.saos.org.pl/judgments/164337) | Wyrok (score: 78)
 - ★★★ 2006-02-09 | SN | [V CSK 128/05](https://www.saos.org.pl/judgments/164017) | Wyrok (score: 78)
+- ★★ 2026-01-26 | SO | [I AGa 430/23](https://www.saos.org.pl/judgments/547913) | Wyrok (score: 56)
 - ★★ 2025-03-06 | SO | [I AGa 42/24](https://www.saos.org.pl/judgments/546015) | Wyrok (score: 56)
 - ★★ 2024-12-30 | SO | [III AUa 1037/23](https://www.saos.org.pl/judgments/539084) | Wyrok (score: 56)
 - ★★ 2023-04-19 | SO | [I AGa 274/21](https://www.saos.org.pl/judgments/494999) | Wyrok (score: 56)
-- ★★ 2023-01-31 | SO | [I AGa 126/22](https://www.saos.org.pl/judgments/516477) | Wyrok (score: 56)
 
 ### art. 293 § 2 (20 wiodących)
 
@@ -11702,6 +11754,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 ### art. 294 (20 wiodących)
 
 - ★★★ 2008-12-11 | SN | [II CSK 272/08](https://www.saos.org.pl/judgments/165077) | Wyrok (score: 78)
+- ★★ 2022-03-16 | SO | [V ACa 537/21](https://www.saos.org.pl/judgments/551881) | Wyrok (score: 56)
 - ★★ 2020-06-30 | SO | [V AGa 626/18](https://www.saos.org.pl/judgments/438684) | Wyrok (score: 56)
 - ★★ 2019-12-10 | SO | [I ACa 867/18](https://www.saos.org.pl/judgments/415711) | Wyrok (score: 56)
 - ★★ 2018-06-07 | SO | [VII AGa 156/18](https://www.saos.org.pl/judgments/358309) | Wyrok (score: 56)
@@ -11720,7 +11773,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2014-02-13 | SO | [V ACa 801/13](https://www.saos.org.pl/judgments/46130) | Wyrok (score: 56)
 - ★★ 2013-11-29 | SO | [I ACa 721/13](https://www.saos.org.pl/judgments/31344) | Wyrok (score: 56)
 - ★★ 2013-01-18 | SO | [VI ACa 994/12](https://www.saos.org.pl/judgments/18864) | Wyrok (score: 56)
-- ★★ 2012-12-19 | SO | [I ACa 946/12](https://www.saos.org.pl/judgments/3457) | Wyrok (score: 56)
 
 ### art. 295 (20 wiodących)
 
@@ -11729,10 +11781,12 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2015-04-24 | SN | [II CSK 438/14](https://www.saos.org.pl/judgments/168899) | Wyrok (score: 78)
 - ★★★ 2014-07-24 | SN | [II CSK 627/13](https://www.saos.org.pl/judgments/166421) | Wyrok (score: 78)
 - ★★★ 2007-02-09 | SN | [I PK 222/06](https://www.saos.org.pl/judgments/85156) | Wyrok (score: 78)
+- ★★ 2026-01-12 | SO | [I AGa 266/24](https://www.saos.org.pl/judgments/554006) | Wyrok (score: 56)
 - ★★ 2023-04-19 | SO | [I AGa 274/21](https://www.saos.org.pl/judgments/494999) | Wyrok (score: 56)
 - ★★ 2023-01-31 | SO | [I AGa 126/22](https://www.saos.org.pl/judgments/516477) | Wyrok (score: 56)
 - ★★ 2022-09-29 | SO | [I AGa 177/22](https://www.saos.org.pl/judgments/477854) | Wyrok (score: 56)
 - ★★ 2022-09-26 | SO | [V AGa 407/22](https://www.saos.org.pl/judgments/478623) | Wyrok (score: 56)
+- ★★ 2022-03-16 | SO | [V ACa 537/21](https://www.saos.org.pl/judgments/551881) | Wyrok (score: 56)
 - ★★ 2021-10-05 | SO | [I AGa 71/20](https://www.saos.org.pl/judgments/521409) | Wyrok (score: 56)
 - ★★ 2021-03-05 | SO | [I AGa 135/20](https://www.saos.org.pl/judgments/521467) | Wyrok (score: 56)
 - ★★ 2020-10-26 | SO | [V AGa 80/20](https://www.saos.org.pl/judgments/438685) | Wyrok (score: 56)
@@ -11742,14 +11796,13 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2020-06-30 | SO | [V AGa 626/18](https://www.saos.org.pl/judgments/438684) | Wyrok (score: 56)
 - ★★ 2020-02-13 | SO | [I AGa 340/18](https://www.saos.org.pl/judgments/414427) | Wyrok (score: 56)
 - ★★ 2020-02-12 | SO | [V AGa 475/18](https://www.saos.org.pl/judgments/438682) | Wyrok (score: 56)
-- ★★ 2019-12-10 | SO | [I ACa 867/18](https://www.saos.org.pl/judgments/415711) | Wyrok (score: 56)
-- ★★ 2019-10-30 | SO | [I ACa 701/18](https://www.saos.org.pl/judgments/407799) | Wyrok (score: 56)
 
 ### art. 295 § 1 (20 wiodących)
 
 - ★★★ 2012-12-12 | SN | [III CZP 83/12](https://www.saos.org.pl/judgments/100096) | Uchwała (score: 89)
 - ★★★ 2005-02-23 | SN | [III CZP 89/04](https://www.saos.org.pl/judgments/83244) | Uchwała (score: 89)
 - ★★★ 2014-07-24 | SN | [II CSK 627/13](https://www.saos.org.pl/judgments/166421) | Wyrok (score: 78)
+- ★★ 2026-01-12 | SO | [I AGa 266/24](https://www.saos.org.pl/judgments/554006) | Wyrok (score: 56)
 - ★★ 2023-04-19 | SO | [I AGa 274/21](https://www.saos.org.pl/judgments/494999) | Wyrok (score: 56)
 - ★★ 2023-01-31 | SO | [I AGa 126/22](https://www.saos.org.pl/judgments/516477) | Wyrok (score: 56)
 - ★★ 2022-09-26 | SO | [V AGa 407/22](https://www.saos.org.pl/judgments/478623) | Wyrok (score: 56)
@@ -11766,19 +11819,25 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2016-07-28 | SO | [I ACa 120/16](https://www.saos.org.pl/judgments/249095) | Wyrok (score: 56)
 - ★★ 2016-03-10 | SO | [VI ACa 114/15](https://www.saos.org.pl/judgments/225386) | Wyrok (score: 56)
 - ★★ 2015-12-11 | SO | [I ACa 480/15](https://www.saos.org.pl/judgments/205208) | Wyrok (score: 56)
-- ★★ 2015-11-12 | SO | [I ACa 575/15](https://www.saos.org.pl/judgments/216555) | Wyrok (score: 56)
 
-### art. 295 § 2 (1 wiodących)
+### art. 295 § 2 (2 wiodących)
 
 - ★★★ 2013-10-02 | TK | [Ts 181/12](https://www.saos.org.pl/judgments/206414) | Postanowienie (score: 80)
+- ★★ 2026-01-12 | SO | [I AGa 266/24](https://www.saos.org.pl/judgments/554006) | Wyrok (score: 56)
 
-### art. 295 § 3 (1 wiodących)
+### art. 295 § 3 (2 wiodących)
 
+- ★★ 2026-01-12 | SO | [I AGa 266/24](https://www.saos.org.pl/judgments/554006) | Wyrok (score: 56)
 - ★★ 2015-03-27 | SO | [I ACa 84/15](https://www.saos.org.pl/judgments/152694) | Wyrok (score: 56)
+
+### art. 295 § 4 (1 wiodących)
+
+- ★★ 2026-01-12 | SO | [I AGa 266/24](https://www.saos.org.pl/judgments/554006) | Wyrok (score: 56)
 
 ### art. 296 (20 wiodących)
 
 - ★★★ 2014-07-24 | SN | [II CSK 627/13](https://www.saos.org.pl/judgments/166421) | Wyrok (score: 78)
+- ★★ 2022-03-16 | SO | [V ACa 537/21](https://www.saos.org.pl/judgments/551881) | Wyrok (score: 56)
 - ★★ 2021-09-29 | SO | [V AGa 379/20](https://www.saos.org.pl/judgments/458634) | Wyrok (score: 56)
 - ★★ 2020-06-30 | SO | [V AGa 626/18](https://www.saos.org.pl/judgments/438684) | Wyrok (score: 56)
 - ★★ 2019-12-10 | SO | [I ACa 867/18](https://www.saos.org.pl/judgments/415711) | Wyrok (score: 56)
@@ -11797,7 +11856,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2014-10-24 | SO | [VI ACa 1840/13](https://www.saos.org.pl/judgments/71976) | Wyrok (score: 56)
 - ★★ 2014-10-22 | SO | [I ACa 375/14](https://www.saos.org.pl/judgments/73120) | Wyrok (score: 56)
 - ★★ 2014-02-13 | SO | [V ACa 801/13](https://www.saos.org.pl/judgments/46130) | Wyrok (score: 56)
-- ★★ 2013-12-05 | SO | [I ACa 661/13](https://www.saos.org.pl/judgments/39244) | Wyrok (score: 56)
 
 ### art. 296 § 1 (2 wiodących)
 
@@ -11825,6 +11883,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2005-06-22 | SN | [III CK 678/04](https://www.saos.org.pl/judgments/163367) | Wyrok (score: 78)
 - ★★★ 2004-12-15 | SN | [IV CK 376/04](https://www.saos.org.pl/judgments/162812) | Wyrok (score: 78)
 - ★★ 2025-03-06 | SO | [I AGa 42/24](https://www.saos.org.pl/judgments/546015) | Wyrok (score: 56)
+- ★★ 2022-03-16 | SO | [V ACa 537/21](https://www.saos.org.pl/judgments/551881) | Wyrok (score: 56)
 - ★★ 2021-09-29 | SO | [V AGa 379/20](https://www.saos.org.pl/judgments/458634) | Wyrok (score: 56)
 - ★★ 2020-11-27 | SO | [I AGa 72/20](https://www.saos.org.pl/judgments/432683) | Wyrok (score: 56)
 - ★★ 2020-11-19 | SO | [I AGa 67/20](https://www.saos.org.pl/judgments/433384) | Wyrok (score: 56)
@@ -11833,7 +11892,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2018-02-26 | SO | [I ACa 895/17](https://www.saos.org.pl/judgments/331529) | Wyrok (score: 56)
 - ★★ 2017-05-30 | SO | [I ACa 16/17](https://www.saos.org.pl/judgments/331303) | Wyrok (score: 56)
 - ★★ 2017-04-20 | SO | [I ACa 1613/16](https://www.saos.org.pl/judgments/347446) | Wyrok (score: 56)
-- ★★ 2017-03-28 | SO | [I ACa 782/16](https://www.saos.org.pl/judgments/302675) | Wyrok (score: 56)
 
 ### art. 297 § 1 (1 wiodących)
 
@@ -11848,6 +11906,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2025-03-06 | SO | [I AGa 42/24](https://www.saos.org.pl/judgments/546015) | Wyrok (score: 56)
 - ★★ 2024-01-10 | SO | [I AGa 4/18](https://www.saos.org.pl/judgments/495079) | Wyrok (score: 56)
 - ★★ 2022-09-15 | SO | [I AGa 135/20](https://www.saos.org.pl/judgments/474870) | Wyrok (score: 56)
+- ★★ 2022-03-16 | SO | [V ACa 537/21](https://www.saos.org.pl/judgments/551881) | Wyrok (score: 56)
 - ★★ 2019-12-10 | SO | [I ACa 867/18](https://www.saos.org.pl/judgments/415711) | Wyrok (score: 56)
 - ★★ 2019-09-12 | SO | [V AGa 487/18](https://www.saos.org.pl/judgments/441341) | Wyrok (score: 56)
 - ★★ 2018-12-18 | SO | [I AGa 147/18](https://www.saos.org.pl/judgments/376636) | Wyrok (score: 56)
@@ -11860,7 +11919,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2014-11-05 | SO | [V ACa 619/14](https://www.saos.org.pl/judgments/425515) | Wyrok (score: 56)
 - ★★ 2014-10-24 | SO | [VI ACa 1840/13](https://www.saos.org.pl/judgments/71976) | Wyrok (score: 56)
 - ★★ 2014-02-13 | SO | [V ACa 801/13](https://www.saos.org.pl/judgments/46130) | Wyrok (score: 56)
-- ★★ 2014-02-06 | SO | [I ACa 893/13](https://www.saos.org.pl/judgments/44009) | Wyrok (score: 56)
 
 ### art. 298 § 1 (2 wiodących)
 
@@ -13451,8 +13509,9 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 
 - ★★ 2016-03-04 | SO | [I ACa 35/16](https://www.saos.org.pl/judgments/388672) | Wyrok (score: 56)
 
-### art. 363 (7 wiodących)
+### art. 363 (8 wiodących)
 
+- ★★ 2026-01-26 | SO | [I AGa 430/23](https://www.saos.org.pl/judgments/547913) | Wyrok (score: 56)
 - ★★ 2025-04-02 | SO | [III AUa 584/24](https://www.saos.org.pl/judgments/527234) | Wyrok (score: 56)
 - ★★ 2024-06-20 | SO | [I AGa 91/23](https://www.saos.org.pl/judgments/528172) | Wyrok (score: 56)
 - ★★ 2019-04-24 | SO | [I AGa 372/18](https://www.saos.org.pl/judgments/403889) | Wyrok (score: 56)
@@ -13466,8 +13525,9 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2019-02-06 | SO | [I AGa 323/18](https://www.saos.org.pl/judgments/374440) | Wyrok (score: 56)
 - ★★ 2012-11-14 | SO | [I ACa 808/12](https://www.saos.org.pl/judgments/3161) | Wyrok (score: 56)
 
-### art. 363 § 2 (1 wiodących)
+### art. 363 § 2 (2 wiodących)
 
+- ★★ 2026-01-26 | SO | [I AGa 430/23](https://www.saos.org.pl/judgments/547913) | Wyrok (score: 56)
 - ★★ 2012-11-14 | SO | [I ACa 808/12](https://www.saos.org.pl/judgments/3161) | Wyrok (score: 56)
 
 ### art. 363 § 3 (1 wiodących)
@@ -13611,6 +13671,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2013-01-21 | SN | [II PK 155/12](https://www.saos.org.pl/judgments/100450) | Wyrok (score: 78)
 - ★★★ 2009-06-18 | SN | [II CSK 33/09](https://www.saos.org.pl/judgments/90406) | Wyrok (score: 78)
 - ★★★ 2007-10-24 | SN | [IV CSK 260/07](https://www.saos.org.pl/judgments/86763) | Wyrok (score: 78)
+- ★★ 2025-01-21 | SO | [I AGa 45/24](https://www.saos.org.pl/judgments/552177) | Wyrok (score: 56)
 - ★★ 2024-06-20 | SO | [I AGa 91/23](https://www.saos.org.pl/judgments/528172) | Wyrok (score: 56)
 - ★★ 2021-10-20 | SO | [I ACa 698/21](https://www.saos.org.pl/judgments/454686) | Wyrok (score: 56)
 - ★★ 2021-10-19 | SO | [III AUa 1703/19](https://www.saos.org.pl/judgments/475351) | Wyrok (score: 56)
@@ -13626,7 +13687,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2018-07-26 | SO | [V ACa 597/17](https://www.saos.org.pl/judgments/355351) | Wyrok (score: 56)
 - ★★ 2018-04-24 | SO | [III AUa 921/17](https://www.saos.org.pl/judgments/340451) | Wyrok (score: 56)
 - ★★ 2018-02-07 | SO | [VII AGa 114/18](https://www.saos.org.pl/judgments/339117) | Wyrok (score: 56)
-- ★★ 2017-09-06 | SO | [III AUa 458/16](https://www.saos.org.pl/judgments/310222) | Wyrok (score: 56)
 
 ### art. 369 § 1 (5 wiodących)
 
@@ -13642,13 +13702,14 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2021-10-20 | SO | [I ACa 698/21](https://www.saos.org.pl/judgments/454686) | Wyrok (score: 56)
 - ★★ 2018-04-24 | SO | [III AUa 921/17](https://www.saos.org.pl/judgments/340451) | Wyrok (score: 56)
 
-### art. 369 § 4 (15 wiodących)
+### art. 369 § 4 (16 wiodących)
 
 - ★★★ 2013-01-21 | SN | [II PK 155/12](https://www.saos.org.pl/judgments/100450) | Wyrok (score: 78)
 - ★★★ 2010-05-13 | SN | [IV CSK 531/09](https://www.saos.org.pl/judgments/92235) | Wyrok (score: 78)
 - ★★★ 2007-10-24 | SN | [IV CSK 260/07](https://www.saos.org.pl/judgments/86763) | Wyrok (score: 78)
 - ★★★ 2006-11-10 | SN | [I CSK 246/06](https://www.saos.org.pl/judgments/84699) | Wyrok (score: 78)
 - ★★★ 2004-01-27 | SN | [I PK 191/03](https://www.saos.org.pl/judgments/82454) | Wyrok (score: 78)
+- ★★ 2025-01-21 | SO | [I AGa 45/24](https://www.saos.org.pl/judgments/552177) | Wyrok (score: 56)
 - ★★ 2021-10-20 | SO | [I ACa 698/21](https://www.saos.org.pl/judgments/454686) | Wyrok (score: 56)
 - ★★ 2020-03-13 | SO | [I AGa 120/19](https://www.saos.org.pl/judgments/417927) | Wyrok (score: 56)
 - ★★ 2019-01-03 | SO | [V ACa 716/17](https://www.saos.org.pl/judgments/379731) | Wyrok (score: 56)
@@ -14436,9 +14497,10 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 
 - ★★ 2016-01-12 | SO | [I ACa 1383/15](https://www.saos.org.pl/judgments/212731) | Wyrok (score: 56)
 
-### art. 386 (13 wiodących)
+### art. 386 (14 wiodących)
 
 - ★★★ 2007-10-24 | SN | [IV CSK 260/07](https://www.saos.org.pl/judgments/86763) | Wyrok (score: 78)
+- ★★ 2025-01-21 | SO | [I AGa 45/24](https://www.saos.org.pl/judgments/552177) | Wyrok (score: 56)
 - ★★ 2024-06-20 | SO | [I AGa 91/23](https://www.saos.org.pl/judgments/528172) | Wyrok (score: 56)
 - ★★ 2021-04-27 | SO | [I AGa 116/20](https://www.saos.org.pl/judgments/444929) | Wyrok (score: 56)
 - ★★ 2020-03-13 | SO | [I AGa 120/19](https://www.saos.org.pl/judgments/417927) | Wyrok (score: 56)
@@ -14462,10 +14524,11 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2018-07-26 | SO | [V ACa 597/17](https://www.saos.org.pl/judgments/355351) | Wyrok (score: 56)
 - ★★ 2017-09-22 | SO | [I ACa 111/17](https://www.saos.org.pl/judgments/322247) | Wyrok (score: 56)
 
-### art. 386 § 2 (7 wiodących)
+### art. 386 § 2 (8 wiodących)
 
 - ★★★ 2009-11-03 | SN | [II CSK 181/09](https://www.saos.org.pl/judgments/91190) | Wyrok (score: 78)
 - ★★★ 2007-10-24 | SN | [IV CSK 260/07](https://www.saos.org.pl/judgments/86763) | Wyrok (score: 78)
+- ★★ 2025-01-21 | SO | [I AGa 45/24](https://www.saos.org.pl/judgments/552177) | Wyrok (score: 56)
 - ★★ 2020-03-13 | SO | [I AGa 120/19](https://www.saos.org.pl/judgments/417927) | Wyrok (score: 56)
 - ★★ 2019-01-03 | SO | [V ACa 716/17](https://www.saos.org.pl/judgments/379731) | Wyrok (score: 56)
 - ★★ 2018-11-08 | SO | [V ACa 785/17](https://www.saos.org.pl/judgments/364324) | Wyrok (score: 56)
@@ -16276,6 +16339,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2009-10-08 | SN | [II CSK 180/09](https://www.saos.org.pl/judgments/90974) | Wyrok (score: 78)
 - ★★★ 2005-06-10 | SN | [II CK 715/04](https://www.saos.org.pl/judgments/163306) | Wyrok (score: 78)
 - ★★ 2016-02-26 | SN | [IV CZ 93/15](https://www.saos.org.pl/judgments/244672) | Postanowienie (score: 69)
+- ★★ 2026-03-31 | SO | [I AGa 144/23](https://www.saos.org.pl/judgments/555525) | Wyrok (score: 56)
 - ★★ 2023-11-27 | SO | [I AGa 96/22](https://www.saos.org.pl/judgments/495149) | Wyrok (score: 56)
 - ★★ 2023-11-06 | SO | [I AGa 281/22](https://www.saos.org.pl/judgments/495006) | Wyrok (score: 56)
 - ★★ 2023-08-10 | SO | [I AGa 255/22](https://www.saos.org.pl/judgments/494986) | Wyrok (score: 56)
@@ -16292,7 +16356,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2014-10-30 | SO | [I ACa 427/14](https://www.saos.org.pl/judgments/73127) | Wyrok (score: 56)
 - ★★ 2014-10-27 | SO | [I ACa 802/14](https://www.saos.org.pl/judgments/72651) | Wyrok (score: 56)
 - ★★ 2014-06-18 | SO | [VI ACa 1583/13](https://www.saos.org.pl/judgments/66221) | Wyrok (score: 56)
-- ★★ 2013-09-25 | SO | [III AUa 292/13](https://www.saos.org.pl/judgments/25501) | Wyrok (score: 56)
 
 ### art. 427 § 1 (20 wiodących)
 
@@ -17266,6 +17329,12 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2013-01-21 | SN | [II PK 155/12](https://www.saos.org.pl/judgments/100450) | Wyrok (score: 78)
 - ★★★ 2010-11-03 | SN | [II PK 93/10](https://www.saos.org.pl/judgments/93333) | Wyrok (score: 78)
 - ★★ 2015-02-12 | SN | [IV CSK 280/14](https://www.saos.org.pl/judgments/168245) | Postanowienie (score: 69)
+- ★★ 2026-04-24 | SO | [I ACa 2968/25](https://www.saos.org.pl/judgments/556270) | Wyrok (score: 56)
+- ★★ 2026-04-02 | SO | [I ACa 976/23](https://www.saos.org.pl/judgments/552948) | Wyrok (score: 56)
+- ★★ 2026-03-19 | SO | [I ACa 1554/23](https://www.saos.org.pl/judgments/552287) | Wyrok (score: 56)
+- ★★ 2026-03-19 | SO | [I ACa 1761/23](https://www.saos.org.pl/judgments/551791) | Wyrok (score: 56)
+- ★★ 2026-03-19 | SO | [I ACa 1534/23](https://www.saos.org.pl/judgments/551317) | Wyrok (score: 56)
+- ★★ 2026-03-02 | SO | [I ACa 1039/23](https://www.saos.org.pl/judgments/549707) | Wyrok (score: 56)
 - ★★ 2026-02-18 | SO | [I ACa 818/23](https://www.saos.org.pl/judgments/546888) | Wyrok (score: 56)
 - ★★ 2026-02-09 | SO | [I ACa 932/23](https://www.saos.org.pl/judgments/547796) | Wyrok (score: 56)
 - ★★ 2025-12-03 | SO | [I AGa 1/23](https://www.saos.org.pl/judgments/546061) | Wyrok (score: 56)
@@ -17275,12 +17344,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2025-08-06 | SO | [I ACa 1976/22](https://www.saos.org.pl/judgments/542420) | Wyrok (score: 56)
 - ★★ 2025-07-09 | SO | [I ACa 2151/22](https://www.saos.org.pl/judgments/537531) | Wyrok (score: 56)
 - ★★ 2025-06-25 | SO | [III APa 24/24](https://www.saos.org.pl/judgments/540933) | Wyrok (score: 56)
-- ★★ 2025-06-24 | SO | [I ACa 152/23](https://www.saos.org.pl/judgments/532167) | Wyrok (score: 56)
-- ★★ 2025-04-24 | SO | [I ACa 1939/24](https://www.saos.org.pl/judgments/540130) | Wyrok (score: 56)
-- ★★ 2025-04-24 | SO | [I ACa 1681/22](https://www.saos.org.pl/judgments/540129) | Wyrok (score: 56)
-- ★★ 2025-04-08 | SO | [I ACa 720/23](https://www.saos.org.pl/judgments/538064) | Wyrok (score: 56)
-- ★★ 2025-04-03 | SO | [I ACa 1635/22](https://www.saos.org.pl/judgments/539518) | Wyrok (score: 56)
-- ★★ 2025-01-30 | SO | [I ACa 945/22](https://www.saos.org.pl/judgments/536702) | Wyrok (score: 56)
 
 ### art. 492 § 1 (20 wiodących)
 
@@ -17394,16 +17457,16 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2004-12-02 | SN | [V CK 110/04](https://www.saos.org.pl/judgments/162752) | Wyrok (score: 78)
 - ★★ 2015-06-26 | SN | [I CZ 60/15](https://www.saos.org.pl/judgments/242811) | Postanowienie (score: 69)
 - ★★ 2004-06-24 | SN | [III CK 178/03](https://www.saos.org.pl/judgments/82738) | Postanowienie (score: 69)
+- ★★ 2026-05-21 | SO | [I ACa 1165/23](https://www.saos.org.pl/judgments/557222) | Wyrok (score: 56)
+- ★★ 2026-03-25 | SO | [I ACa 915/23](https://www.saos.org.pl/judgments/551910) | Wyrok (score: 56)
+- ★★ 2026-03-19 | SO | [I ACa 1317/23](https://www.saos.org.pl/judgments/552479) | Wyrok (score: 56)
+- ★★ 2026-03-02 | SO | [I ACa 1827/23](https://www.saos.org.pl/judgments/549956) | Wyrok (score: 56)
+- ★★ 2026-03-02 | SO | [I ACa 1328/23](https://www.saos.org.pl/judgments/549955) | Wyrok (score: 56)
+- ★★ 2026-01-30 | SO | [I ACa 778/23](https://www.saos.org.pl/judgments/547887) | Wyrok (score: 56)
 - ★★ 2025-11-28 | SO | [I ACa 757/23](https://www.saos.org.pl/judgments/544738) | Wyrok (score: 56)
 - ★★ 2025-08-20 | SO | [I ACa 1392/23](https://www.saos.org.pl/judgments/542976) | Wyrok (score: 56)
 - ★★ 2025-05-14 | SO | [I ACa 1466/22](https://www.saos.org.pl/judgments/540997) | Wyrok (score: 56)
-- ★★ 2024-10-21 | SO | [I AGa 279/22](https://www.saos.org.pl/judgments/520782) | Wyrok (score: 56)
-- ★★ 2024-03-20 | SO | [I ACa 546/23](https://www.saos.org.pl/judgments/521105) | Wyrok (score: 56)
-- ★★ 2024-02-12 | SO | [I ACa 391/22](https://www.saos.org.pl/judgments/519161) | Wyrok (score: 56)
-- ★★ 2023-11-07 | SO | [III AUa 206/23](https://www.saos.org.pl/judgments/504847) | Wyrok (score: 56)
-- ★★ 2023-09-18 | SO | [I ACa 547/23](https://www.saos.org.pl/judgments/494303) | Wyrok (score: 56)
-- ★★ 2023-05-10 | SO | [I ACa 218/22](https://www.saos.org.pl/judgments/490431) | Wyrok (score: 56)
-- ★★ 2022-11-30 | SO | [I ACa 1278/21](https://www.saos.org.pl/judgments/493505) | Wyrok (score: 56)
+- ★★ 2025-01-31 | SO | [I ACa 2339/23](https://www.saos.org.pl/judgments/552152) | Wyrok (score: 56)
 
 ### art. 494 § 1 (20 wiodących)
 
@@ -18184,7 +18247,9 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2025-09-17 | SO | [I ACa 3456/24](https://www.saos.org.pl/judgments/543529) | Wyrok (score: 56)
 - ★★ 2025-06-25 | SO | [III APa 24/24](https://www.saos.org.pl/judgments/540933) | Wyrok (score: 56)
 - ★★ 2025-04-02 | SO | [III AUa 584/24](https://www.saos.org.pl/judgments/527234) | Wyrok (score: 56)
+- ★★ 2025-03-24 | SO | [I AGa 43/24](https://www.saos.org.pl/judgments/555877) | Wyrok (score: 56)
 - ★★ 2025-02-17 | SO | [I AGa 104/23](https://www.saos.org.pl/judgments/537533) | Wyrok (score: 56)
+- ★★ 2024-05-29 | SO | [I AGa 192/23](https://www.saos.org.pl/judgments/555203) | Wyrok (score: 56)
 - ★★ 2024-03-14 | SO | [V AGa 83/22](https://www.saos.org.pl/judgments/541074) | Wyrok (score: 56)
 - ★★ 2023-07-10 | SO | [I ACa 1392/21](https://www.saos.org.pl/judgments/493587) | Wyrok (score: 56)
 - ★★ 2023-04-12 | SO | [I AGa 158/22](https://www.saos.org.pl/judgments/488048) | Wyrok (score: 56)
@@ -18197,8 +18262,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2021-06-29 | SO | [I ACa 817/20](https://www.saos.org.pl/judgments/445211) | Wyrok (score: 56)
 - ★★ 2021-05-10 | SO | [V AGa 307/19](https://www.saos.org.pl/judgments/509918) | Wyrok (score: 56)
 - ★★ 2021-02-05 | SO | [I AGa 186/19](https://www.saos.org.pl/judgments/438106) | Wyrok (score: 56)
-- ★★ 2021-02-02 | SO | [VII AGa 443/19](https://www.saos.org.pl/judgments/446030) | Wyrok (score: 56)
-- ★★ 2021-01-27 | SO | [III AUa 660/19](https://www.saos.org.pl/judgments/431662) | Wyrok (score: 56)
 
 ### art. 551 § 1 (20 wiodących)
 
@@ -18206,6 +18269,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2010-03-19 | SN | [III CSK 170/09](https://www.saos.org.pl/judgments/92083) | Wyrok (score: 78)
 - ★★★ 2009-10-22 | SN | [III CSK 40/09](https://www.saos.org.pl/judgments/91088) | Wyrok (score: 78)
 - ★★ 2014-11-14 | SN | [I CZ 69/14](https://www.saos.org.pl/judgments/167309) | Postanowienie (score: 69)
+- ★★ 2024-05-29 | SO | [I AGa 192/23](https://www.saos.org.pl/judgments/555203) | Wyrok (score: 56)
 - ★★ 2023-07-10 | SO | [I ACa 1392/21](https://www.saos.org.pl/judgments/493587) | Wyrok (score: 56)
 - ★★ 2022-08-26 | SO | [VI ACa 973/21](https://www.saos.org.pl/judgments/479942) | Wyrok (score: 56)
 - ★★ 2022-05-25 | SO | [VII AGa 1100/21](https://www.saos.org.pl/judgments/480257) | Wyrok (score: 56)
@@ -18221,7 +18285,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2018-12-13 | SO | [III AUa 887/17](https://www.saos.org.pl/judgments/456975) | Wyrok (score: 56)
 - ★★ 2018-07-19 | SO | [VI ACa 255/17](https://www.saos.org.pl/judgments/369746) | Wyrok (score: 56)
 - ★★ 2018-07-17 | SO | [III AUa 1717/17](https://www.saos.org.pl/judgments/372274) | Wyrok (score: 56)
-- ★★ 2018-07-13 | SO | [I AGa 308/18](https://www.saos.org.pl/judgments/357311) | Wyrok (score: 56)
 
 ### art. 551 § 2 (20 wiodących)
 
@@ -18268,6 +18331,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2016-01-29 | SN | [II CZ 94/15](https://www.saos.org.pl/judgments/244378) | Postanowienie (score: 69)
 - ★★ 2025-06-25 | SO | [III APa 24/24](https://www.saos.org.pl/judgments/540933) | Wyrok (score: 56)
 - ★★ 2025-04-02 | SO | [III AUa 584/24](https://www.saos.org.pl/judgments/527234) | Wyrok (score: 56)
+- ★★ 2025-03-24 | SO | [I AGa 43/24](https://www.saos.org.pl/judgments/555877) | Wyrok (score: 56)
 - ★★ 2023-04-12 | SO | [I AGa 158/22](https://www.saos.org.pl/judgments/488048) | Wyrok (score: 56)
 - ★★ 2021-06-29 | SO | [I ACa 817/20](https://www.saos.org.pl/judgments/445211) | Wyrok (score: 56)
 - ★★ 2021-01-27 | SO | [III AUa 660/19](https://www.saos.org.pl/judgments/431662) | Wyrok (score: 56)
@@ -18283,7 +18347,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2016-07-13 | SO | [III AUa 132/16](https://www.saos.org.pl/judgments/247396) | Wyrok (score: 56)
 - ★★ 2016-03-10 | SO | [I ACa 45/16](https://www.saos.org.pl/judgments/224350) | Wyrok (score: 56)
 - ★★ 2015-03-04 | SO | [I ACa 1135/14](https://www.saos.org.pl/judgments/538856) | Wyrok (score: 56)
-- ★★ 2014-10-10 | SO | [V ACa 242/14](https://www.saos.org.pl/judgments/69242) | Wyrok (score: 56)
 
 ### art. 551 § 556 (1 wiodących)
 
@@ -18293,13 +18356,14 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 
 - ★★ 2022-08-26 | SO | [VI ACa 973/21](https://www.saos.org.pl/judgments/479942) | Wyrok (score: 56)
 
-### art. 552 (15 wiodących)
+### art. 552 (16 wiodących)
 
 - ★★★ 2010-03-19 | SN | [III CSK 170/09](https://www.saos.org.pl/judgments/92083) | Wyrok (score: 78)
 - ★★★ 2009-10-22 | SN | [III CSK 40/09](https://www.saos.org.pl/judgments/91088) | Wyrok (score: 78)
 - ★★★ 2006-02-03 | SN | [I CK 361/05](https://www.saos.org.pl/judgments/84060) | Wyrok (score: 78)
 - ★★★ 2005-10-12 | SN | [III CK 90/05](https://www.saos.org.pl/judgments/163624) | Wyrok (score: 78)
 - ★★ 2012-05-23 | SN | [IV CNP 12/12](https://www.saos.org.pl/judgments/98227) | Postanowienie (score: 69)
+- ★★ 2024-05-29 | SO | [I AGa 192/23](https://www.saos.org.pl/judgments/555203) | Wyrok (score: 56)
 - ★★ 2023-10-10 | SO | [V AGa 357/22](https://www.saos.org.pl/judgments/540869) | Wyrok (score: 56)
 - ★★ 2021-05-10 | SO | [V AGa 307/19](https://www.saos.org.pl/judgments/509918) | Wyrok (score: 56)
 - ★★ 2020-07-13 | SO | [I AGa 63/19](https://www.saos.org.pl/judgments/438117) | Wyrok (score: 56)
@@ -18326,6 +18390,7 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★★ 2006-12-05 | SN | [II CSK 303/06](https://www.saos.org.pl/judgments/164759) | Wyrok (score: 78)
 - ★★★ 2006-02-03 | SN | [I CK 361/05](https://www.saos.org.pl/judgments/84060) | Wyrok (score: 78)
 - ★★ 2006-04-26 | SN | [V CSK 159/05](https://www.saos.org.pl/judgments/164254) | Postanowienie (score: 69)
+- ★★ 2024-05-29 | SO | [I AGa 192/23](https://www.saos.org.pl/judgments/555203) | Wyrok (score: 56)
 - ★★ 2023-10-10 | SO | [V AGa 357/22](https://www.saos.org.pl/judgments/540869) | Wyrok (score: 56)
 - ★★ 2023-02-10 | SO | [I ACa 1812/21](https://www.saos.org.pl/judgments/493805) | Wyrok (score: 56)
 - ★★ 2023-01-12 | SO | [I ACa 540/21](https://www.saos.org.pl/judgments/494292) | Wyrok (score: 56)
@@ -18336,7 +18401,6 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2022-03-10 | SO | [V AGa 79/21](https://www.saos.org.pl/judgments/475081) | Wyrok (score: 56)
 - ★★ 2022-01-17 | SO | [I ACa 532/20](https://www.saos.org.pl/judgments/492216) | Wyrok (score: 56)
 - ★★ 2021-12-13 | SO | [I AGa 16/20](https://www.saos.org.pl/judgments/486426) | Wyrok (score: 56)
-- ★★ 2021-12-02 | SO | [III AUa 986/21](https://www.saos.org.pl/judgments/488978) | Wyrok (score: 56)
 
 ### art. 553 § 1 (20 wiodących)
 
@@ -18357,17 +18421,18 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2006-04-26 | SN | [V CSK 159/05](https://www.saos.org.pl/judgments/164254) | Postanowienie (score: 69)
 - ★★ 2005-01-14 | SN | [III CK 178/04](https://www.saos.org.pl/judgments/162865) | Postanowienie (score: 69)
 - ★★ 2005-01-14 | SN | [III CK 177/04](https://www.saos.org.pl/judgments/83121) | Postanowienie (score: 69)
+- ★★ 2024-05-29 | SO | [I AGa 192/23](https://www.saos.org.pl/judgments/555203) | Wyrok (score: 56)
 - ★★ 2023-02-10 | SO | [I ACa 1812/21](https://www.saos.org.pl/judgments/493805) | Wyrok (score: 56)
 - ★★ 2022-08-10 | SO | [I ACa 694/21](https://www.saos.org.pl/judgments/471709) | Wyrok (score: 56)
-- ★★ 2022-06-15 | SO | [I AGa 47/21](https://www.saos.org.pl/judgments/469538) | Wyrok (score: 56)
 
 ### art. 553(1) (1 wiodących)
 
 - ★★ 2018-12-13 | SO | [III AUa 887/17](https://www.saos.org.pl/judgments/456975) | Wyrok (score: 56)
 
-### art. 553 § 2 (11 wiodących)
+### art. 553 § 2 (12 wiodących)
 
 - ★★ 2006-04-26 | SN | [V CSK 159/05](https://www.saos.org.pl/judgments/164254) | Postanowienie (score: 69)
+- ★★ 2024-05-29 | SO | [I AGa 192/23](https://www.saos.org.pl/judgments/555203) | Wyrok (score: 56)
 - ★★ 2023-02-10 | SO | [I ACa 1812/21](https://www.saos.org.pl/judgments/493805) | Wyrok (score: 56)
 - ★★ 2021-05-25 | SO | [I AGa 244/19](https://www.saos.org.pl/judgments/445483) | Wyrok (score: 56)
 - ★★ 2019-10-30 | SO | [I ACa 227/19](https://www.saos.org.pl/judgments/407100) | Wyrok (score: 56)
@@ -18885,11 +18950,12 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 
 - ★★ 2021-06-29 | SO | [I ACa 817/20](https://www.saos.org.pl/judgments/445211) | Wyrok (score: 56)
 
-### art. 584(13) (16 wiodących)
+### art. 584(13) (17 wiodących)
 
 - ★★★ 2015-02-26 | SN | [III CZP 106/14](https://www.saos.org.pl/judgments/168387) | Uchwała (score: 89)
 - ★★★ 2016-04-20 | SN | [V CSK 526/15](https://www.saos.org.pl/judgments/245164) | Wyrok (score: 78)
 - ★★ 2014-06-26 | SN | [III CZP 35/14](https://www.saos.org.pl/judgments/166159) | Postanowienie (score: 69)
+- ★★ 2025-03-24 | SO | [I AGa 43/24](https://www.saos.org.pl/judgments/555877) | Wyrok (score: 56)
 - ★★ 2023-04-12 | SO | [I AGa 158/22](https://www.saos.org.pl/judgments/488048) | Wyrok (score: 56)
 - ★★ 2022-01-17 | SO | [I ACa 532/20](https://www.saos.org.pl/judgments/492216) | Wyrok (score: 56)
 - ★★ 2020-07-03 | SO | [I AGa 79/19](https://www.saos.org.pl/judgments/417775) | Wyrok (score: 56)
@@ -19723,6 +19789,9 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 
 ### (ogólnie) (20 wiodących)
 
+- ★★ 2026-07-20 | SO | [III AUa 1474/24](https://www.saos.org.pl/judgments/551256) | Wyrok (score: 56)
+- ★★ 2026-03-18 | SO | [I ACa 1090/23](https://www.saos.org.pl/judgments/551091) | Wyrok (score: 56)
+- ★★ 2026-01-22 | SO | [III AUa 1144/25](https://www.saos.org.pl/judgments/548201) | Wyrok (score: 56)
 - ★★ 2025-11-28 | SO | [I ACa 2401/23](https://www.saos.org.pl/judgments/539165) | Wyrok (score: 56)
 - ★★ 2025-04-30 | SO | [III AUa 484/24](https://www.saos.org.pl/judgments/538425) | Wyrok (score: 56)
 - ★★ 2024-12-17 | SO | [III AUa 477/23](https://www.saos.org.pl/judgments/531133) | Wyrok (score: 56)
@@ -19740,7 +19809,4 @@ Orzeczenia o najwyższej wadze (score ≥ 50), pogrupowane wg artykułu:
 - ★★ 2023-11-15 | SO | [III AUa 425/22](https://www.saos.org.pl/judgments/504983) | Wyrok (score: 56)
 - ★★ 2023-10-19 | SO | [I ACa 606/22](https://www.saos.org.pl/judgments/494374) | Wyrok (score: 56)
 - ★★ 2023-06-22 | SO | [III AUa 411/22](https://www.saos.org.pl/judgments/504974) | Wyrok (score: 56)
-- ★★ 2023-05-23 | SO | [II AKa 161/22](https://www.saos.org.pl/judgments/500536) | Wyrok (score: 56)
-- ★★ 2023-05-11 | SO | [I ACa 271/23](https://www.saos.org.pl/judgments/493987) | Wyrok (score: 56)
-- ★★ 2023-04-24 | SO | [VI ACa 663/22](https://www.saos.org.pl/judgments/510581) | Wyrok (score: 56)
 

@@ -911,8 +911,7 @@ source: pdf
 
 - **1)** w art. 2 w pkt 2 kropkę zastępuje się przecinkiem i dodaje się pkt 3 w brzmieniu: „3) profilu kandydata na kierowcę – należy przez to rozumieć zestaw danych identyfikujących i opisujących osobę ubiegającą się o wydanie dokumentu stwierdzającego posiadanie uprawnienia do kierowania pojazdami utworzony, udostępniany, aktualizowany i archiwizowany w systemie teleinformatycznym.”;
 - **2)** w art. 92 dodaje się ust. 4 w brzmieniu: „4. Przez wykroczenia, o których mowa w ust. 1 pkt 1, rozumie się czyny popełnione przez kierującego pojazdem silnikowym lub motorowerem określone w:
-- **1)** art. 86 § 1 lub 2, art. 87 § 1, art. 92a w przypadku niestosowania się do ograniczenia prędkości i jej przekroczenia o ponad 30 km/h lub art. 98 ustawy z dnia 20 maja 1971 r. – Kodeks wykroczeń (Dz. U. z 2015 r. poz.
-- **1094)** ;
+- **1)** art. 86 § 1 lub 2, art. 87 § 1, art. 92a w przypadku niestosowania się do ograniczenia prędkości i jej przekroczenia o ponad 30 km/h lub art. 98 ustawy z dnia 20 maja 1971 r. – Kodeks wykroczeń (Dz. U. z 2015 r. poz. 1094);
 - **2)** art. 90, art. 92 § 1 lub 2 lub art. 97 ustawy z dnia 20 maja 1971 r. – Kodeks wykroczeń, w związku z niestosowaniem się odpowiednio do:
     - **a)** art. 24 ust. 5, 7 lub 11 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym lub znaków drogowych zabraniających wyprzedzania,
     - **b)** art. 25 ust. 1–3 ustawy z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym lub znaków drogowych regulujących pierwszeństwo przejazdu, sygnałów świetlnych zakazujących wjazdu za sygnalizator lub poleceń i sygnałów dawanych przez osoby kierujące ruchem lub uprawnione do jego kontroli, lub

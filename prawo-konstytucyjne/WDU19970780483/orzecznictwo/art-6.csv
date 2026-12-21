@@ -45,9 +45,19 @@ saos_id|date|court|case_number|type|score|saos_url
 243568|2015-10-14|SN|I KZP 10/15|Postanowienie|76|https://www.saos.org.pl/judgments/243568
 85234|2007-02-14|SN|III SK 20/06|Postanowienie|69|https://www.saos.org.pl/judgments/85234
 81541|2002-08-23|SN|I PZ 72/02|Postanowienie|69|https://www.saos.org.pl/judgments/81541
+552383|2026-03-13|SO|I ACa 537/23|Wyrok|56|https://www.saos.org.pl/judgments/552383
+547838|2026-01-29|SO|I ACa 1571/25|Wyrok|56|https://www.saos.org.pl/judgments/547838
 536904|2025-10-30|SO|I ACa 1462/24|Wyrok|56|https://www.saos.org.pl/judgments/536904
+551513|2025-10-21|SO|III AUa 60/25|Wyrok|56|https://www.saos.org.pl/judgments/551513
+551489|2025-09-15|SO|III AUa 28/25|Wyrok|56|https://www.saos.org.pl/judgments/551489
+551512|2025-08-20|SO|III AUa 55/25|Wyrok|56|https://www.saos.org.pl/judgments/551512
+552158|2025-02-26|SO|I ACa 2552/23|Wyrok|56|https://www.saos.org.pl/judgments/552158
+552155|2025-02-13|SO|I ACa 2416/23|Wyrok|56|https://www.saos.org.pl/judgments/552155
 526723|2025-01-22|SO|II AKa 353/24|Wyrok|56|https://www.saos.org.pl/judgments/526723
+552149|2025-01-17|SO|I ACa 2319/23|Wyrok|56|https://www.saos.org.pl/judgments/552149
+550227|2024-12-19|SO|I ACa 1694/23|Wyrok|56|https://www.saos.org.pl/judgments/550227
 531484|2024-12-19|SO|I ACa 1714/23|Wyrok|56|https://www.saos.org.pl/judgments/531484
+550346|2024-12-09|SO|III AUa 216/24|Wyrok|56|https://www.saos.org.pl/judgments/550346
 531501|2024-11-26|SO|I ACa 424/24|Wyrok|56|https://www.saos.org.pl/judgments/531501
 521101|2024-07-18|SO|I ACa 1813/23|Wyrok|56|https://www.saos.org.pl/judgments/521101
 521099|2024-07-18|SO|I ACa 1790/23|Wyrok|56|https://www.saos.org.pl/judgments/521099
@@ -170,6 +180,7 @@ saos_id|date|court|case_number|type|score|saos_url
 5574|2012-12-04|SO|III AUa 720/12|Wyrok|56|https://www.saos.org.pl/judgments/5574
 137486|2012-09-28|SO|II AKa 241/12|Wyrok|56|https://www.saos.org.pl/judgments/137486
 540257|2025-10-28|SO|II AKz 554/25|Postanowienie|47|https://www.saos.org.pl/judgments/540257
+551134|2025-09-04|SO|II S 28/25|Postanowienie|47|https://www.saos.org.pl/judgments/551134
 532759|2025-06-11|SO|II S 17/25|Postanowienie|47|https://www.saos.org.pl/judgments/532759
 488136|2023-05-23|SO|II AKo 68/23|Postanowienie|47|https://www.saos.org.pl/judgments/488136
 448946|2021-10-14|SO|II AKa 154/21|Postanowienie|47|https://www.saos.org.pl/judgments/448946

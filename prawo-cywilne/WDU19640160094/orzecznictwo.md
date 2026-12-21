@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 23 kwietnia 1964 r. - Przepisy wprowadzające kodeks cywilny.*
 
-Łącznie: **430** orzeczeń
-(pominięto 213 orzeczeń sądów rejonowych)
+Łącznie: **452** orzeczeń
+(pominięto 214 orzeczeń sądów rejonowych)
 
 ## art. 1 (63)
 
@@ -445,8 +445,9 @@ Orzeczenia powołujące: *Ustawa z dnia 23 kwietnia 1964 r. - Przepisy wprowadza
 - 2015-12-15 | SO | [II Ca 322/15](https://www.saos.org.pl/judgments/196106) | Wyrok
 - 2018-02-16 | SO | [II Ca 2536/15](https://www.saos.org.pl/judgments/501855) | Postanowienie
 
-## art. 26 (26)
+## art. 26 (27)
 
+- 2026-11-02 | SO | [I ACa 3985/23](https://www.saos.org.pl/judgments/556138) | Wyrok
 - 2025-11-14 | SO | [I ACa 1901/23](https://www.saos.org.pl/judgments/544437) | Wyrok
 - 2023-06-21 | SO | [V ACa 600/22](https://www.saos.org.pl/judgments/509832) | Wyrok
 - 2022-06-30 | SO | [I ACa 360/21](https://www.saos.org.pl/judgments/486189) | Wyrok
@@ -525,16 +526,29 @@ Orzeczenia powołujące: *Ustawa z dnia 23 kwietnia 1964 r. - Przepisy wprowadza
 - 2014-10-24 | SO | [II C 1440/13](https://www.saos.org.pl/judgments/67395) | Wyrok
 - 2014-06-17 | SO | [II C 1131/13](https://www.saos.org.pl/judgments/147107) | Uzasadnienie
 
-## art. 50 (305)
+## art. 50 (324)
 
+- 2026-05-29 | SO | [I ACa 2498/24](https://www.saos.org.pl/judgments/554270) | Wyrok
+- 2026-03-11 | SO | [I ACa 3857/23](https://www.saos.org.pl/judgments/548712) | Wyrok
 - 2025-11-17 | SO | [I ACa 2351/24](https://www.saos.org.pl/judgments/546794) | Wyrok
 - 2025-11-03 | SO | [I ACa 1984/23](https://www.saos.org.pl/judgments/538677) | Wyrok
 - 2025-09-10 | SO | [I ACa 1932/22](https://www.saos.org.pl/judgments/537060) | Wyrok
+- 2025-05-07 | SO | [I ACa 3605/23](https://www.saos.org.pl/judgments/549756) | Wyrok
+- 2025-05-06 | SO | [I ACa 3207/23](https://www.saos.org.pl/judgments/549824) | Wyrok
 - 2025-04-24 | SO | [I ACa 3091/23](https://www.saos.org.pl/judgments/532976) | Wyrok
+- 2025-04-17 | SO | [I ACa 906/23](https://www.saos.org.pl/judgments/547894) | Wyrok
 - 2025-04-09 | SO | [I ACa 2779/23](https://www.saos.org.pl/judgments/545991) | Wyrok
 - 2025-03-28 | SO | [I ACa 829/23](https://www.saos.org.pl/judgments/546008) | Wyrok
 - 2025-03-28 | SO | [I ACa 768/23](https://www.saos.org.pl/judgments/546007) | Wyrok
+- 2025-03-26 | SO | [I ACa 723/23](https://www.saos.org.pl/judgments/550245) | Wyrok
+- 2025-03-26 | SO | [I ACa 683/23](https://www.saos.org.pl/judgments/547878) | Wyrok
 - 2025-03-20 | SO | [I ACa 476/23](https://www.saos.org.pl/judgments/545995) | Wyrok
+- 2025-03-12 | SO | [I ACa 1122/23](https://www.saos.org.pl/judgments/547824) | Wyrok
+- 2025-02-27 | SO | [I ACa 1396/24](https://www.saos.org.pl/judgments/552143) | Wyrok
+- 2025-02-27 | SO | [I ACa 1022/23](https://www.saos.org.pl/judgments/547822) | Wyrok
+- 2025-02-13 | SO | [I ACa 2198/23](https://www.saos.org.pl/judgments/555826) | Wyrok
+- 2025-01-15 | SO | [I ACa 1301/24](https://www.saos.org.pl/judgments/550226) | Wyrok
+- 2024-12-19 | SO | [I ACa 493/23](https://www.saos.org.pl/judgments/550238) | Wyrok
 - 2024-12-13 | SO | [I ACa 1717/23](https://www.saos.org.pl/judgments/547449) | Wyrok
 - 2024-12-13 | SO | [I ACa 1631/23](https://www.saos.org.pl/judgments/547447) | Wyrok
 - 2024-12-13 | SO | [I ACa 1618/23](https://www.saos.org.pl/judgments/547129) | Wyrok
@@ -549,6 +563,7 @@ Orzeczenia powołujące: *Ustawa z dnia 23 kwietnia 1964 r. - Przepisy wprowadza
 - 2024-11-15 | SO | [I ACa 297/24](https://www.saos.org.pl/judgments/531494) | Wyrok
 - 2024-11-14 | SO | [I ACa 1356/23](https://www.saos.org.pl/judgments/533844) | Wyrok
 - 2024-11-14 | SO | [I ACa 1328/23](https://www.saos.org.pl/judgments/533843) | Wyrok
+- 2024-11-07 | SO | [I ACa 1301/23](https://www.saos.org.pl/judgments/554261) | Wyrok
 - 2024-10-25 | SO | [I ACa 1212/23](https://www.saos.org.pl/judgments/545659) | Wyrok
 - 2024-10-18 | SO | [I ACa 583/23](https://www.saos.org.pl/judgments/545729) | Wyrok
 - 2024-08-30 | SO | [I ACa 2284/23](https://www.saos.org.pl/judgments/541808) | Wyrok
@@ -559,6 +574,7 @@ Orzeczenia powołujące: *Ustawa z dnia 23 kwietnia 1964 r. - Przepisy wprowadza
 - 2024-07-24 | SO | [I ACa 1724/22](https://www.saos.org.pl/judgments/521096) | Wyrok
 - 2024-07-11 | SO | [I ACa 1626/23](https://www.saos.org.pl/judgments/521091) | Wyrok
 - 2024-06-20 | SO | [I ACa 1647/22](https://www.saos.org.pl/judgments/519156) | Wyrok
+- 2024-06-13 | SO | [I ACa 580/23](https://www.saos.org.pl/judgments/555131) | Wyrok
 - 2024-05-28 | SO | [I ACa 524/23](https://www.saos.org.pl/judgments/522375) | Wyrok
 - 2024-05-28 | SO | [I ACa 1592/22](https://www.saos.org.pl/judgments/519153) | Wyrok
 - 2024-05-21 | SO | [I ACa 259/23](https://www.saos.org.pl/judgments/520530) | Wyrok
@@ -569,8 +585,12 @@ Orzeczenia powołujące: *Ustawa z dnia 23 kwietnia 1964 r. - Przepisy wprowadza
 - 2024-04-25 | SO | [I ACa 1450/22](https://www.saos.org.pl/judgments/518174) | Wyrok
 - 2024-04-24 | SO | [I ACa 449/23](https://www.saos.org.pl/judgments/494195) | Wyrok
 - 2024-04-18 | SO | [I ACa 1436/22](https://www.saos.org.pl/judgments/531479) | Wyrok
+- 2024-04-12 | SO | [I ACa 395/23](https://www.saos.org.pl/judgments/551971) | Wyrok
+- 2024-04-12 | SO | [I ACa 380/23](https://www.saos.org.pl/judgments/551826) | Wyrok
 - 2024-04-10 | SO | [I ACa 1377/22](https://www.saos.org.pl/judgments/531474) | Wyrok
+- 2024-04-05 | SO | [I ACa 377/23](https://www.saos.org.pl/judgments/551825) | Wyrok
 - 2024-03-28 | SO | [I ACa 1356/22](https://www.saos.org.pl/judgments/531469) | Wyrok
+- 2024-03-27 | SO | [I ACa 331/23](https://www.saos.org.pl/judgments/551361) | Wyrok
 - 2024-03-14 | SO | [I ACa 1690/23](https://www.saos.org.pl/judgments/540834) | Wyrok
 - 2024-03-14 | SO | [I ACa 1696/23](https://www.saos.org.pl/judgments/531483) | Wyrok
 - 2024-02-29 | SO | [I ACa 2533/22](https://www.saos.org.pl/judgments/546054) | Wyrok
@@ -837,10 +857,11 @@ Orzeczenia powołujące: *Ustawa z dnia 23 kwietnia 1964 r. - Przepisy wprowadza
 
 - 2019-07-02 | SO | [I Ns 84/18](https://www.saos.org.pl/judgments/397031) | Postanowienie
 
-## art. 51 (25)
+## art. 51 (26)
 
 - 2019-02-26 | SO | [V ACa 403/18](https://www.saos.org.pl/judgments/379716) | Wyrok
 - 2016-09-19 | SO | [I C 266/15](https://www.saos.org.pl/judgments/249651) | Wyrok
+- 2026-08-04 | SO | [II Ca 3341/25](https://www.saos.org.pl/judgments/556746) | Postanowienie
 - 2024-12-27 | SO | [II Ca 767/23](https://www.saos.org.pl/judgments/521541) | Postanowienie
 - 2021-01-22 | SO | [II Ca 1150/20](https://www.saos.org.pl/judgments/442244) | Postanowienie
 - 2019-04-24 | SO | [I Ns 640/17](https://www.saos.org.pl/judgments/444600) | Postanowienie
@@ -993,13 +1014,14 @@ Orzeczenia powołujące: *Ustawa z dnia 23 kwietnia 1964 r. - Przepisy wprowadza
 - 2009-05-19 | SN | [III CZP 139/08](https://www.saos.org.pl/judgments/90278) | Uchwała ★
 - 2012-05-18 | SN | [IV CSK 379/11](https://www.saos.org.pl/judgments/98123) | Wyrok ★
 
-## (ogólnie) (10)
+## (ogólnie) (11)
 
 - 2023-01-31 | SO | [I ACa 1231/22](https://www.saos.org.pl/judgments/516365) | Wyrok
 - 2019-04-17 | SO | [I AGa 236/18](https://www.saos.org.pl/judgments/434730) | Wyrok
 - 2016-02-10 | SO | [I ACa 871/15](https://www.saos.org.pl/judgments/211276) | Wyrok
 - 2015-10-29 | SO | [I ACa 491/15](https://www.saos.org.pl/judgments/213203) | Wyrok
 - 2015-08-20 | SO | [II C 1246/14](https://www.saos.org.pl/judgments/177570) | Wyrok
+- 2026-09-01 | SO | [II Ca 2773/25](https://www.saos.org.pl/judgments/554921) | Postanowienie
 - 2017-10-31 | SO | [II Ca 1421/16](https://www.saos.org.pl/judgments/319659) | Postanowienie
 - 2014-08-07 | SO | [II Ca 818/13](https://www.saos.org.pl/judgments/126514) | Postanowienie
 - 2024-07-12 | SO | [III Ca 12/23](https://www.saos.org.pl/judgments/541108) | Uzasadnienie

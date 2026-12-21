@@ -1,3 +1,2 @@
-saos_id|date|court|case_number|type|saos_url
-457096|2021-07-09|SO|XXVII Ca 664/21|Wyrok|https://www.saos.org.pl/judgments/457096
-445363|2021-04-27|SO|II Ca 702/20|Uzasadnienie|https://www.saos.org.pl/judgments/445363
+saos_id|date|court|case_number|type|score|saos_url
+547856|2025-05-05|SO|I ACa 277/23|Wyrok|56|https://www.saos.org.pl/judgments/547856

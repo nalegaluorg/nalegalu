@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 16 kwietnia 2004 r. o ochronie przyrody*
 
-Łącznie: **91** orzeczeń
-(pominięto 107 orzeczeń sądów rejonowych)
+Łącznie: **93** orzeczeń
+(pominięto 109 orzeczeń sądów rejonowych)
 
 ## art. 2 (1)
 
@@ -190,6 +190,11 @@ Orzeczenia powołujące: *Ustawa z dnia 16 kwietnia 2004 r. o ochronie przyrody*
 - 2017-02-13 | SO | [VI ACa 1511/15](https://www.saos.org.pl/judgments/285807) | Wyrok
 - 2013-11-13 | SO | [I ACa 327/13](https://www.saos.org.pl/judgments/41010) | Wyrok
 
+## art. 61 (2)
+
+- 2024-04-30 | SO | [II K 638/23](https://www.saos.org.pl/judgments/554375) | Wyrok
+- 2024-05-22 | SO | [II K 638/23](https://www.saos.org.pl/judgments/554376) | Uzasadnienie
+
 ## art. 64 (3)
 
 - 2016-10-18 | SO | [I ACa 1366/16](https://www.saos.org.pl/judgments/256003) | Wyrok
@@ -309,15 +314,19 @@ Orzeczenia powołujące: *Ustawa z dnia 16 kwietnia 2004 r. o ochronie przyrody*
 - 2019-11-19 | SO | [II K 261/18](https://www.saos.org.pl/judgments/397195) | Uzasadnienie
 - 2019-09-30 | SO | [II W 1161/18](https://www.saos.org.pl/judgments/415339) | Uzasadnienie
 
-## art. 128 (3)
+## art. 128 (5)
 
 - 2013-11-13 | SO | [I ACa 327/13](https://www.saos.org.pl/judgments/41010) | Wyrok
 - 2025-03-10 | SO | [II K 360/22](https://www.saos.org.pl/judgments/528116) | Wyrok
+- 2024-04-30 | SO | [II K 638/23](https://www.saos.org.pl/judgments/554375) | Wyrok
 - 2025-03-28 | SO | [II K 360/22](https://www.saos.org.pl/judgments/528115) | Uzasadnienie
+- 2024-05-22 | SO | [II K 638/23](https://www.saos.org.pl/judgments/554376) | Uzasadnienie
 
-## art. 129 (1)
+## art. 129 (3)
 
 - 2008-10-30 | SN | [I KZP 20/08](https://www.saos.org.pl/judgments/88991) | Uchwała ★
+- 2024-04-30 | SO | [II K 638/23](https://www.saos.org.pl/judgments/554375) | Wyrok
+- 2024-05-22 | SO | [II K 638/23](https://www.saos.org.pl/judgments/554376) | Uzasadnienie
 
 ## art. 131 (2)
 

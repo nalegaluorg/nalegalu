@@ -22,8 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2025-07-17 |
 | Data wydania | 2025-08-07 |
-| Wejście w życie | 2025-08-22 |
-| Ostatnia zmiana | 2025-08-08 |
+| Ostatnia zmiana | 2026-08-31 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001082) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2025/1082/text.pdf) |
 
 1. W klasach I–III ogólnokształcącej szkoły muzycznej I stopnia (I etap edukacyjny – edukacja wczesnoszkolna) podziału godzin w każdej klasie na poszczególne obowiązkowe zajęcia edukacyjne (edukacja polonistyczna, edukacja matematyczna, edukacja społeczna, edukacja przyrodnicza, edukacja plastyczna, edukacja techniczna, edukacja informatyczna i edukacja językowa – język obcy nowożytny) dokonuje nauczyciel prowadzący te zajęcia.

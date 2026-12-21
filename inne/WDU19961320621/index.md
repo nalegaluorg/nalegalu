@@ -22,9 +22,9 @@ source: pdf
 | Typ aktu | Ustawa |
 | Status | obowiązujący |
 | W mocy | tak |
-| Data ogłoszenia | 1993-09-12 |
+| Data ogłoszenia | 1996-09-12 |
 | Data wydania | 1996-11-20 |
-| Ostatnia zmiana | 2024-03-15 |
+| Ostatnia zmiana | 2026-10-14 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19961320621) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1996/621/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 29 lipca 1992 r. o grach losowych i zakładach wzajemnych (Dz.U. Nr 68, poz. 341, z 1993 r. Nr 28, poz. 127, z 1994 r. Nr 98, poz. 472 i z 1996 r. Nr 106, poz. 496) wprowadza się następujące zmiany:

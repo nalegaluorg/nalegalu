@@ -2,12 +2,13 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 30 lipca 2004 r. o uposażeniu posłów do Parlamentu Europejskiego wybranych w Rzeczypospolitej Polskiej*
 
-Łącznie: **8** orzeczeń
+Łącznie: **9** orzeczeń
 (pominięto 2 orzeczeń sądów rejonowych)
 
-## art. 1 (8)
+## art. 1 (9)
 
 - 2010-02-16 | TK | [P 16/09](https://www.saos.org.pl/judgments/109706) | Wyrok ★
+- 2026-09-29 | SO | [III AUa 943/25](https://www.saos.org.pl/judgments/557004) | Wyrok
 - 2018-08-01 | SO | [III AUa 632/17](https://www.saos.org.pl/judgments/355738) | Wyrok
 - 2016-11-10 | SO | [III AUa 93/16](https://www.saos.org.pl/judgments/266283) | Wyrok
 - 2019-03-11 | SO | [IV U 1302/18](https://www.saos.org.pl/judgments/402561) | Wyrok

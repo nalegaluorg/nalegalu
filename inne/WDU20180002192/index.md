@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2018-10-23 |
 | Data wydania | 2018-11-23 |
-| Ostatnia zmiana | 2025-07-23 |
+| Ostatnia zmiana | 2026-11-25 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180002192) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2018/2192/text.pdf) |
 
 **Art. 1.**
@@ -142,6 +142,8 @@ source: pdf
 5. Minister właściwy do spraw zabezpieczenia społecznego może przyjąć resortowy program wsparcia osób niepełnosprawnych mający na celu wsparcie społeczne lub zawodowe osób niepełnosprawnych oraz realizację zadań, o których mowa w art. 6 pkt 2 i 3.
 
 6. W programach, o których mowa w ust. 1 i 5, określa się wysokość udziału środków Funduszu na realizację zadań określonych w tych programach.
+
+7. Minister właściwy do spraw zabezpieczenia społecznego współpracuje z koordynatorem do spraw opieki długoterminowej, o którym mowa w art. 8 ust. 2 ustawy z dnia 11 czerwca 2026 r. o osobach starszych i koordynacji opieki długoterminowej (Dz. U. poz. 986), w zakresie wymiany informacji o rządowych programach mających na celu wsparcie społeczne, zawodowe lub zdrowotne osób niepełnosprawnych oraz realizację zadań, o których mowa w art. 6 pkt 2 i 3.
 
 **Art. 8.**
 

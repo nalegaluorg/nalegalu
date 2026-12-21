@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2023-02-08 |
 | Data wydania | 2023-03-03 |
-| Ostatnia zmiana | 2026-07-03 |
+| Ostatnia zmiana | 2026-12-07 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230000412) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/412/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -46,7 +46,7 @@ source: pdf
 - **1)** agencja płatnicza – agencję płatniczą w rozumieniu art. 9 ust. 1 rozporządzenia 2021/2116;
 - **2)** beneficjent – beneficjenta w rozumieniu art. 3 pkt 13 rozporządzenia 2021/2115;
 - **3)** drobna niezgodność – niezgodność, o której mowa w art. 85 ust. 3 akapit pierwszy rozporządzenia 2021/2116;
-- **4)** działka rolna – zwarty obszar gruntu będącego użytkiem rolnym obejmujący nie więcej niż jedną grupę upraw, z tym że zagajnik o krótkiej rotacji stanowi odrębną działkę rolną;
+- **4)** działka rolna – zwarty obszar gruntu będącego użytkiem rolnym obejmujący niewięcej niż jedną grupę upraw, z tym że zagajnik o krótkiej rotacji stanowi odrębną działkę rolną;
 - **5)** gospodarstwo – gospodarstwo w rozumieniu art. 3 pkt 2 rozporządzenia 2021/2115;
 - **6)** grunty orne – grunty, na których jest lub może być prowadzona produkcja roślinna, w tym grunty ugorowane, inne niż trwałe użytki zielone i uprawy trwałe;
 - **7)** grupa upraw – obszar dający prawo do ubiegania się o daną pomoc, o której mowa w art. 20 pkt 1–4, której wysokość jest ustalana na podstawie tej samej stawki;
@@ -98,7 +98,7 @@ source: pdf
 
 **Art. 4.** Podstawę systemu realizacji Planu stanowią jego postanowienia, przepisy prawa powszechnie obowiązującego, wytyczne instytucji zarządzającej, o której mowa w art. 123 rozporządzenia 2021/2115, zwanej dalej „instytucją zarządzającą”, oraz regulaminy naborów wniosków o przyznanie pomocy.
 
-**Art. 5.** Z zastrzeżeniem zasad i warunków określonych w przepisach, o których mowa w art. 1 pkt 1, do postępowań w sprawach indywidualnych rozstrzyganych w drodze decyzji stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572), zwanej dalej „Kodeksem postępowania administracyjnego”, chyba że niniejsza ustawa stanowi inaczej.
+**Art. 5.** Z zastrzeżeniem zasad i warunków określonych w przepisach, o których mowa w art. 1 pkt 1, do postępowań w sprawach indywidualnych rozstrzyganych w drodze decyzji stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691), zwanej dalej „Kodeksem postępowania administracyjnego”, chyba że niniejsza ustawa stanowi inaczej.
 
 #### Rozdział 2 System instytucjonalny
 
@@ -135,10 +135,10 @@ source: pdf
     - **a)** podmiotom wdrażającym,
     - **b)** instytucjom pośredniczącym,
     - **c)** ogólnopolskim organizacjom jednostek samorządu terytorialnego tworzącym stronę samorządową Komisji Wspólnej Rządu i Samorządu Terytorialnego, o której mowa w ustawie z dnia 6 maja 2005 r. o Komisji Wspólnej Rządu i Samorządu Terytorialnego oraz o przedstawicielach Rzeczypospolitej Polskiej w Komitecie Regionów Unii Europejskiej (Dz. U. z 2024 r. poz. 949),
-    - **d)** organizacjom pozarządowym, ich związkom i porozumieniom, których przedstawiciele wchodzą w skład Rady Działalności Pożytku Publicznego, o której mowa w art. 35 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2024 r. poz. 1491), które są reprezentowane w składzie komitetu monitorującego, o którym mowa w art. 124 rozporządzenia 2021/2115,
+    - **d)** organizacjom pozarządowym, ich związkom i porozumieniom, których przedstawiciele wchodzą w skład Rady Działalności Pożytku Publicznego, o której mowa w art. 35 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie (Dz. U. z 2025 r. poz. 1338 oraz z 2026 r. poz. 1040), które są reprezentowane w składzie komitetu monitorującego, o którym mowa w art. 124 rozporządzenia 2021/2115,
     - **e)** ogólnopolskim lub regionalnym organizacjom pozarządowym, ich związkom i porozumieniom reprezentującym sektory i branże, których dotyczy realizacja Planu i których przedstawiciele wchodzą w skład komitetu monitorującego, o którym mowa w art. 124 rozporządzenia 2021/2115,
     - **f)** ogólnopolskim lub regionalnym organizacjom pozarządowym, ich związkom i porozumieniom reprezentującym społeczeństwo obywatelskie, których przedstawiciele wchodzą w skład komitetu monitorującego, o którym mowa w art. 124 rozporządzenia 2021/2115,
-    - **g)** Głównemu Lekarzowi Weterynarii – w przypadku wytycznych dotyczących zadań realizowanych przez powiatowych lekarzy weterynarii;
+    - **g)** Głównemu Lekarzowi Weterynarii – w przypadku wytycznych dotyczących zadań realizowanych przez powiatowych lekarzy weterynarii,
     - **h)** Głównemu Inspektorowi Pracy – w przypadku wytycznych dotyczących wymogów warunkowości społecznej.
 
 5. Podmioty, o których mowa w ust. 4, przekazują swoje opinie w terminie wyznaczonym przez instytucję zarządzającą. Wyznaczenie terminu na przedstawienie opinii krótszego niż 14 dni od dnia udostępnienia projektu wytycznych instytucji zarządzającej albo ich zmian wymaga szczegółowego uzasadnienia. Nieprzedstawienie opinii w wyznaczonym terminie oznacza rezygnację z prawa jej wyrażenia.
@@ -216,9 +216,9 @@ source: pdf
 
 1. Instytucja zarządzająca, agencja płatnicza, podmioty wdrażające, podmiot wdrażający instrument finansowy, instytucje pośredniczące oraz LGD informują o Planie i rozpowszechniają informacje o Planie, w tym określone w art. 123 ust. 2 lit. c oraz k rozporządzenia 2021/2115.
 
-2. Podmiot właściwy w sprawie o przyznanie pomocy podaje do publicznej wiadomości na swojej stronie internetowej harmonogram, o którym mowa w pkt 1.4 załącznika III do rozporządzenia Komisji (UE) 2022/129 z dnia 21 grudnia 2021 r. ustanawiającego przepisy dotyczące rodzajów interwencji w odniesieniu do nasion oleistych, bawełny i produktów ubocznych produkcji wina na mocy rozporządzenia Parlamentu Europejskiego i Rady (UE) 2021/2115 oraz dotyczące wymogów w zakresie informowania, upowszechniania i widoczności informacji związanych ze wsparciem unijnym i planami strategicznymi WPR (Dz. Urz. UE L 20 z 31.01.2022, str. 197), na kolejny rok, zwany dalej „harmonogramem”, nie później niż do końca danego roku.
+2. Podmiot właściwy w sprawie o przyznanie pomocy podaje do publicznej wiadomości na swojej stronie internetowej harmonogram, o którym mowa w pkt 1.4 załącznika III do rozporządzenia Komisji (UE) 2022/129 z dnia 21 grudnia 2021 r. ustanawiającego przepisy dotyczące rodzajów interwencji w odniesieniu do nasion oleistych, bawełny i produktów ubocznych produkcji wina na mocy rozporządzenia Parlamentu Europejskiego i Rady (UE) 2021/2115 oraz dotyczące wymogów w zakresie informowania, upowszechniania i widoczności informacji związanych ze wsparciem unijnym i planami strategicznymi WPR (Dz. Urz. UE L 20 z 31.01.2022, str. 197), na kolejny rok, zwany dalej „harmonogramem”, niepóźniej niż do końca danego roku.
 
-3. Podmiot właściwy w sprawie o przyznanie pomocy aktualizuje harmonogram nie rzadziej niż na koniec każdego kwartału.
+3. Podmiot właściwy w sprawie o przyznanie pomocy aktualizuje harmonogram nierzadziej niż na koniec każdego kwartału.
 
 4. Podmiot właściwy w sprawie o przyznanie pomocy zamieszcza niezwłocznie na swojej stronie internetowej zaktualizowany harmonogram.
 
@@ -250,7 +250,7 @@ source: pdf
 - **1)** przepisach wydanych na podstawie art. 55 ust. 1, art. 56 ust. 8, art. 70 i art. 71 – w przypadku pomocy przyznawanej w drodze decyzji;
 - **2)** regulaminie naboru wniosków o przyznanie pomocy lub w ogłoszeniu o zamówieniu publicznym – w przypadku pomocy przyznawanej na podstawie umowy.
 
-2. Pomoc nie przysługuje podmiotowi, który podlega zakazowi dostępu do środków, o których mowa w art. 5 ust. 3 pkt 4 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2024 r. poz. 1530), na podstawie prawomocnego orzeczenia sądu.
+2. Pomoc nie przysługuje podmiotowi, który podlega zakazowi dostępu do środków, o których mowa w art. 5 ust. 3 pkt 4 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych (Dz. U. z 2025 r. poz. 1483, z późn. zm. ), na podstawie prawomocnego orzeczenia sądu.
 
 3. Biuro Informacyjne Krajowego Rejestru Karnego niezwłocznie przekazuje Agencji informacje o zakazie dostępu do środków, o których mowa w art. 5 ust. 3 pkt 4 ustawy z dnia 27 sierpnia 2009 r. o finansach publicznych, orzeczonym wobec osoby fizycznej lub podmiotu zbiorowego, których dane zgromadzono w Krajowym Rejestrze Karnym, oraz o wykonaniu albo darowaniu orzeczonego zakazu, a także o usunięciu z Krajowego Rejestru Karnego danych o orzeczonym zakazie.
 
@@ -268,11 +268,11 @@ source: pdf
 - **6)** informację o wykonaniu albo darowaniu orzeczonego zakazu;
 - **7)** informację o usunięciu z Krajowego Rejestru Karnego danych o orzeczonym zakazie.
 
-**Art. 16.** Pomoc jest przyznawana na wniosek o jej przyznanie, z wyłączeniem operacji, w ramach których beneficjent zostaje wyłoniony zgodnie z przepisami ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2024 r. poz. 1320).
+**Art. 16.** Pomoc jest przyznawana na wniosek o jej przyznanie, z wyłączeniem operacji, w ramach których beneficjent zostaje wyłoniony zgodnie z przepisami ustawy z dnia 11 września 2019 r. – Prawo zamówień publicznych (Dz. U. z 2026 r. poz. 793).
 
 **Art. 17.** Wniosek o przyznanie pomocy, zmianę tego wniosku lub jego wycofanie składa się za pomocą systemu teleinformatycznego Agencji w sposób określony w przepisach o Agencji Restrukturyzacji i Modernizacji Rolnictwa.
 
-**Art. 18.** Rozpatrzenie wniosku o przyznanie pomocy następuje w terminie nie dłuższym niż niezbędny do należytego wyjaśnienia sprawy, w tym do przeprowadzenia kontroli administracyjnych i kontroli na miejscu podmiotu ubiegającego się o przyznanie pomocy przeprowadzanych przez agencję płatniczą lub podmiot wdrażający na podstawie ustawy, chyba że ustawa stanowi inaczej.
+**Art. 18.** Rozpatrzenie wniosku o przyznanie pomocy następuje w terminie niedłuższym niż niezbędny do należytego wyjaśnienia sprawy, w tym do przeprowadzenia kontroli administracyjnych i kontroli na miejscu podmiotu ubiegającego się o przyznanie pomocy przeprowadzanych przez agencję płatniczą lub podmiot wdrażający na podstawie ustawy, chyba że ustawa stanowi inaczej.
 
 **Art. 19.** Pomoc jest przyznawana na podstawie umowy, chyba że z przepisów ustawy wynika, że pomoc jest przyznawana w drodze decyzji.
 
@@ -328,7 +328,7 @@ source: pdf
 
 **Art. 25.**
 
-1. Płatności bezpośrednie są przyznawane rolnikowi, jeżeli prowadzi działalność rolniczą, a łączna powierzchnia gruntów objętych obszarem zatwierdzonym do podstawowego wsparcia dochodów będących w posiadaniu tego rolnika jest nie mniejsza niż 1 ha.
+1. Płatności bezpośrednie są przyznawane rolnikowi, jeżeli prowadzi działalność rolniczą, a łączna powierzchnia gruntów objętych obszarem zatwierdzonym do podstawowego wsparcia dochodów będących w posiadaniu tego rolnika jest niemniejsza niż 1 ha.
 
 2. Pomimo niespełnienia warunku, o którym mowa w ust. 1, płatności bezpośrednie są przyznawane, jeżeli:
 
@@ -340,8 +340,8 @@ source: pdf
 1. Płatności bezpośrednie są przyznawane do powierzchni działki rolnej lub jednostki gruntu nierolniczego:
 
 - **1)** położonych na gruncie stanowiącym kwalifikujący się hektar,
-- **2)** o powierzchni nie mniejszej niż 0,1 ha,
-- **3)** nie większej niż maksymalny kwalifikujący się obszar, o którym mowa w art. 2 ust. 7 lit. a rozporządzenia 2022/1172 – chyba że przepisy ustawy stanowią inaczej.
+- **2)** o powierzchni niemniejszej niż 0,1 ha,
+- **3)** niewiększej niż maksymalny kwalifikujący się obszar, o którym mowa w art. 2 ust. 7 lit. a rozporządzenia 2022/1172 – chyba że przepisy ustawy stanowią inaczej.
 
 2. W przypadku wystąpienia okoliczności, o których mowa w art. 3 ust. 4 rozporządzenia 2022/126, Prezes Agencji niezwłocznie informuje o tym fakcie ministra właściwego do spraw rozwoju wsi, wskazując odmiany konopi włóknistych, dla których okoliczności te wystąpiły.
 
@@ -356,23 +356,23 @@ source: pdf
 2. Płatność redystrybucyjna przysługuje do powierzchni gruntów:
 
 - **1)** posiadanych przez rolnika położonych na obszarze zatwierdzonym do podstawowego wsparcia dochodów;
-- **2)** nie większej niż 30 ha.
+- **2)** niewiększej niż 30 ha.
 
-3. W przypadku gdy o przyznanie płatności redystrybucyjnej ubiega się spółdzielnia produkcji rolnej albo spółdzielnia rolników, przy przyznawaniu tej płatności danej spółdzielni maksymalne limity określone w ust. 1 lub w ust. 2 pkt 2 ustala się, na jej wniosek, jako iloczyn danego limitu oraz liczby członków danej spółdzielni, jeżeli spółdzielnia ta poddała się lustracyjnemu badaniu, o którym mowa w art. 91 § 1 ustawy z dnia 16 września 1982 r. – Prawo spółdzielcze (Dz. U. z 2024 r. poz. 593), w ciągu ostatnich trzech lat poprzedzających rok złożenia wniosku o przyznanie tej płatności.
+3. W przypadku gdy o przyznanie płatności redystrybucyjnej ubiega się spółdzielnia produkcji rolnej albo spółdzielnia rolników, przy przyznawaniu tej płatności danej spółdzielni maksymalne limity określone w ust. 1 lub w ust. 2 pkt 2 ustala się, na jej wniosek, jako iloczyn danego limitu oraz liczby członków danej spółdzielni, jeżeli spółdzielnia ta poddała się lustracyjnemu badaniu, o którym mowa w art. 91 § 1 ustawy z dnia 16 września 1982 r. – Prawo spółdzielcze (Dz. U. z 2026 r. poz. 521), w ciągu ostatnich trzech lat poprzedzających rok złożenia wniosku o przyznanie tej płatności.
 
 **Art. 28.**
 
 1. Płatność dla młodych rolników jest przyznawana rolnikowi, jeżeli spełnia łącznie następujące warunki:
 
-- **1)** w pierwszym roku ubiegania się o płatność dla młodych rolników ma nie więcej niż 40 lat;
+- **1)** w pierwszym roku ubiegania się o płatność dla młodych rolników ma niewięcej niż 40 lat;
 - **2)** kieruje gospodarstwem, co oznacza, że prowadzi działalność rolniczą w gospodarstwie osobiście, na własny rachunek i we własnym imieniu, ponosi koszty i czerpie korzyści w związku z prowadzeniem tej działalności;
 - **3)** ma co najmniej:
     - **a)** wykształcenie zasadnicze branżowe, średnie branżowe, średnie lub zasadnicze zawodowe w rozumieniu przepisów prawa oświatowego lub
     - **b)** 3-letni staż pracy w rolnictwie, przy czym za staż pracy w rolnictwie uznaje się okres liczony do dnia złożenia wniosku o przyznanie pomocy, w którym wnioskodawca: – podlegał ubezpieczeniu społecznemu rolników w pełnym zakresie jako rolnik lub domownik lub ubezpieczeniu społecznemu z tytułu prowadzenia działalności rolniczej w innym państwie członkowskim Unii Europejskiej lub państwie członkowskim Europejskiego Porozumienia o Wolnym Handlu (EFTA) lub – był zatrudniony w gospodarstwie na podstawie umowy o pracę na stanowisku związanym z prowadzeniem produkcji rolnej.
 
-2. Płatność dla młodych rolników jest przyznawana do powierzchni gruntów będących w posiadaniu rolnika położonych na obszarze zatwierdzonym do podstawowego wsparcia dochodów, jeżeli ten rolnik po raz pierwszy rozpoczyna działalność rolniczą w gospodarstwie, jako kierujący tym gospodarstwem, a gdy rozpoczął już taką działalność rolniczą w gospodarstwie – gdy od rozpoczęcia tej działalności do dnia złożenia pierwszego wniosku o płatność dla młodych rolników upłynęło nie więcej niż 5 lat.
+2. Płatność dla młodych rolników jest przyznawana do powierzchni gruntów będących w posiadaniu rolnika położonych na obszarze zatwierdzonym do podstawowego wsparcia dochodów, jeżeli ten rolnik po raz pierwszy rozpoczyna działalność rolniczą w gospodarstwie, jako kierujący tym gospodarstwem, a gdy rozpoczął już taką działalność rolniczą w gospodarstwie – gdy od rozpoczęcia tej działalności do dnia złożenia pierwszego wniosku o płatność dla młodych rolników upłynęło niewięcej niż 5 lat.
 
-3. Płatność dla młodych rolników jest przyznawana danemu rolnikowi nie więcej niż za 5 kolejnych lat, z tym że ostatnia płatność dla młodych rolników może zostać przyznana za 2027 r.
+3. Płatność dla młodych rolników jest przyznawana danemu rolnikowi niewięcej niż za 5 kolejnych lat, z tym że ostatnia płatność dla młodych rolników może zostać przyznana za 2027 r.
 
 **Art. 29.**
 
@@ -391,7 +391,7 @@ source: pdf
 
 - **2)** płatności do krów, jeżeli:
     - **a)** posiada samice tego gatunku, których wiek w dniu 15 maja roku, w którym został złożony wniosek o przyznanie tej płatności, przekracza 24 miesiące,
-    - **b)** liczba zwierząt, o których mowa w lit. a, objętych wnioskiem o przyznanie tej płatności złożonym przez tego rolnika wynosi co najmniej: – 1 sztukę – w przypadku województw: lubelskiego, łódzkiego, małopolskiego, mazowieckiego, podkarpackiego, śląskiego i świętokrzyskiego, – 3 sztuki – w przypadku województw: dolnośląskiego, kujawsko-pomorskiego, lubuskiego, opolskiego, podlaskiego, pomorskiego, warmińsko-mazurskiego, wielkopolskiego i zachodniopomorskiego – co potwierdzają informacje zawarte w komputerowej bazie danych prowadzonej na podstawie ustawy z dnia 4 listopada 2022 r. o systemie identyfikacji i rejestracji zwierząt (Dz. U. z 2023 r. poz. 1815).
+    - **b)** liczba zwierząt, o których mowa w lit. a, objętych wnioskiem o przyznanie tej płatności złożonym przez tego rolnika wynosi co najmniej: – 1 sztukę – w przypadku województw: lubelskiego, łódzkiego, małopolskiego, mazowieckiego, podkarpackiego, śląskiego i świętokrzyskiego, – 3 sztuki – w przypadku województw: dolnośląskiego, kujawsko-pomorskiego, lubuskiego, opolskiego, podlaskiego, pomorskiego, warmińsko-mazurskiego, wielkopolskiego i zachodniopomorskiego – co potwierdzają informacje zawarte w komputerowej bazie danych prowadzonej na podstawie ustawy z dnia 4 listopada 2022 r. o systemie identyfikacji i rejestracji zwierząt (Dz. U. z 2026 r. poz. 591).
 
 4. Płatności do bydła są przyznawane maksymalnie do 20 sztuk zwierząt, o których mowa w ust. 3 pkt 1 lit. a.
 
@@ -411,7 +411,7 @@ source: pdf
 - **1)** spełniające warunek, o którym mowa w ust. 6 pkt 1,
 - **2)** będące w posiadaniu rolnika przez okres, w jakim posiadanie tych zwierząt jest warunkiem przyznania danej płatności – co potwierdzają informacje zawarte w komputerowej bazie danych prowadzonej na podstawie ustawy z dnia 4 listopada 2022 r. o systemie identyfikacji i rejestracji zwierząt.
 
-9. Do obliczania wieku zwierząt stosuje się przepisy ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2024 r. poz. 1061 i 1237) dotyczące obliczania terminów, z tym że termin upływa z początkiem ostatniego dnia.
+9. Do obliczania wieku zwierząt stosuje się przepisy ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2026 r. poz. 795) dotyczące obliczania terminów, z tym że termin upływa z początkiem ostatniego dnia.
 
 **Art. 30.** Płatności w ramach ekoschematów są przyznawane rolnikowi w formie płatności:
 
@@ -437,14 +437,14 @@ source: pdf
 
 **Art. 33.** Płatności do integrowanej produkcji roślin są przyznawane do powierzchni:
 
-- **1)** gruntów określonych w przepisach wydanych na podstawie art. 70 ust. 1, położonych na obszarze zatwierdzonym do podstawowego wsparcia dochodów, posiadanych przez rolnika, na których prowadzi integrowaną produkcję roślin, co jest potwierdzone informacjami zawartymi w wykazie, o którym mowa w art. 60 ust. 1 pkt 2a ustawy z dnia 8 marca 2013 r. o środkach ochrony roślin (Dz. U. z 2024 r. poz. 630), oraz
+- **1)** gruntów określonych w przepisach wydanych na podstawie art. 70 ust. 1, położonych na obszarze zatwierdzonym do podstawowego wsparcia dochodów, posiadanych przez rolnika, na których prowadzi integrowaną produkcję roślin, co jest potwierdzone informacjami zawartymi w wykazie, o którym mowa w art. 60 ust. 1 pkt 2a ustawy z dnia 8 marca 2013 r. o środkach ochrony roślin (Dz. U. z 2026 r. poz. 624), oraz
 - **2)** (uchylony)
 
 **Art. 34.**
 
 1. Płatności do biologicznej uprawy są przyznawane do powierzchni gruntów położonych na obszarze zatwierdzonym do podstawowego wsparcia dochodów, posiadanych przez rolnika, na których ten rolnik przeprowadził, w celu eliminacji danego agrofaga, zabieg ochrony upraw wyłącznie przy użyciu środka ochrony roślin zawierającego mikroorganizmy jako substancje czynne dopuszczonego do obrotu na podstawie wydanego przez ministra właściwego do spraw rolnictwa zezwolenia, o którym mowa w art. 28 ust. 1, art. 30 ust. 1, art. 41, art. 51 lub art. 53 ust. 1 rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 1107/2009 z dnia 21 października 2009 r. dotyczącego wprowadzania do obrotu środków ochrony roślin i uchylającego dyrektywy Rady 79/117/EWG i 91/414/EWG (Dz. Urz. UE L 309 z 24.11.2009, str. 1, z późn. zm. ), lub pozwolenia na handel równoległy, o którym mowa w art. 52 tego rozporządzenia, zgodnie z zawartymi w etykiecie wymaganiami, o których mowa w art. 31 ust. 1–3, ust. 4 lit. a–d lub lit. f–h tego rozporządzenia.
 
-1a. Płatności do biologicznej uprawy są przyznawane również do powierzchni gruntów określonych w przepisach wydanych na podstawie art. 70 ust. 1, położonych na obszarze zatwierdzonym do podstawowego wsparcia dochodów, posiadanych przez rolnika, na których ten rolnik zastosował nawozowy produkt mikrobiologiczny w rozumieniu art. 2 ust. 1 pkt 10a ustawy z dnia 10 lipca 2007 r. o nawozach i nawożeniu (Dz. U. z 2024 r. poz. 105) wpisany do wykazu, o którym mowa w art. 25a ust. 1 tej ustawy.
+1a. Płatności do biologicznej uprawy są przyznawane również do powierzchni gruntów określonych w przepisach wydanych na podstawie art. 70 ust. 1, położonych na obszarze zatwierdzonym do podstawowego wsparcia dochodów, posiadanych przez rolnika, na których ten rolnik zastosował nawozowy produkt mikrobiologiczny w rozumieniu art. 2 ust. 1 pkt 10a ustawy z dnia 10 lipca 2007 r. o nawozach i nawożeniu (Dz. U. z 2024 r. poz. 105 oraz z 2025 r. poz. 1795) wpisany do wykazu, o którym mowa w art. 25a ust. 1 tej ustawy.
 
 2. W przypadku gdy eliminacja danego agrofaga za pomocą środka, o którym mowa w ust. 1, okazała się nieskuteczna, dopuszcza się przeprowadzenie zabiegu chemicznym środkiem ochrony roślin.
 
@@ -455,13 +455,13 @@ source: pdf
 - **1)** położonych na obszarze zatwierdzonym do podstawowego wsparcia dochodów, posiadanych przez rolnika oraz
 - **2)** które w danym roku zostały zalane lub podtopione, co potwierdza wykaz działek wraz z danymi przestrzennymi tych działek oraz zalanego lub podtopionego obszaru na tych działkach sporządzany corocznie przez Instytut Uprawy Nawożenia i Gleboznawstwa – Państwowy Instytut Badawczy.
 
-2. Wykaz, o którym mowa w ust. 1 pkt 2, Instytut Uprawy Nawożenia i Gleboznawstwa – Państwowy Instytut Badawczy udostępnia Agencji nie później niż do dnia 2 października danego roku.
+2. Wykaz, o którym mowa w ust. 1 pkt 2, Instytut Uprawy Nawożenia i Gleboznawstwa – Państwowy Instytut Badawczy udostępnia Agencji niepóźniej niż do dnia 2 października danego roku.
 
 **Art. 35a.**
 
 1. Płatności do gruntów wyłączonych z produkcji są przyznawane do powierzchni gruntów ornych będących w posiadaniu rolnika, na których nie jest prowadzona produkcja rolna, położonych na obszarze zatwierdzonym do podstawowego wsparcia dochodów.
 
-2. Płatności do gruntów wyłączonych z produkcji są przyznawane do nie więcej niż 4 % powierzchni gruntów ornych posiadanych przez rolnika na podstawie tytułu prawnego w dniu 31 maja roku, w którym został złożony wniosek o przyznanie tych płatności.
+2. Płatności do gruntów wyłączonych z produkcji są przyznawane do niewięcej niż 4 % powierzchni gruntów ornych posiadanych przez rolnika na podstawie tytułu prawnego w dniu 31 maja roku, w którym został złożony wniosek o przyznanie tych płatności.
 
 **Art. 35b.** Płatności do materiału siewnego kategorii elitarny lub materiału siewnego kategorii kwalifikowany są przyznawane do powierzchni gruntów ornych określonych w przepisach wydanych na podstawie art. 70 ust. 1, położonych na obszarze zatwierdzonym do podstawowego wsparcia dochodów, posiadanych przez rolnika, na których ten rolnik zastosował materiał siewny kategorii elitarny lub materiał siewny kategorii kwalifikowany zbóż, roślin strączkowych oraz ziemniaków.
 
@@ -483,7 +483,7 @@ source: pdf
 1. Płatność dla małych gospodarstw jest przyznawana rolnikowi, jeżeli łączna powierzchnia:
 
 - **1)** gruntów objętych obszarem zatwierdzonym do podstawowego wsparcia dochodów będących w posiadaniu tego rolnika wynosi co najmniej 1 ha oraz
-- **2)** użytków rolnych będących w posiadaniu tego rolnika w dniu 31 maja roku, w którym został złożony wniosek o przyznanie tej płatności, wynosi nie więcej niż 5 ha.
+- **2)** użytków rolnych będących w posiadaniu tego rolnika w dniu 31 maja roku, w którym został złożony wniosek o przyznanie tej płatności, wynosi niewięcej niż 5 ha.
 
 2. W przypadku stwierdzenia, że rolnik, który złożył wniosek o przyznanie płatności dla małych gospodarstw, nie spełnia warunków przyznania płatności dla małych gospodarstw określonych w ust. 1, kierownik biura powiatowego Agencji odmawia przyznania płatności dla małych gospodarstw oraz rozstrzyga sprawy o przyznanie płatności bezpośrednich, o których mowa w art. 20 pkt 1 lit. a–e, temu rolnikowi.
 
@@ -525,7 +525,7 @@ source: pdf
 
 **Art. 40.**
 
-1. Płatność niezwiązana do tytoniu jest przyznawana do indywidualnej ilości referencyjnej, stanowiącej masę surowca tytoniowego dostarczonego nabywcy w ramach umowy zbycia surowca tytoniowego, która została zawarta w terminie do dnia 15 marca 2018 r. na rok zbiorów 2018 i zarejestrowana w Krajowym Ośrodku Wsparcia Rolnictwa, jednak nie mniej niż 70 % masy surowca tytoniowego objętego tą umową zbycia surowca tytoniowego, a w przypadku gdy rolnik nie zawarł umowy zbycia surowca tytoniowego na rok zbiorów 2018 – stanowiącej 70 % masy surowca tytoniowego objętego umową zbycia surowca tytoniowego, która została zawarta w terminie do dnia 15 marca 2017 r. na rok zbiorów 2017 i zarejestrowana w Krajowym Ośrodku Wsparcia Rolnictwa.
+1. Płatność niezwiązana do tytoniu jest przyznawana do indywidualnej ilości referencyjnej, stanowiącej masę surowca tytoniowego dostarczonego nabywcy w ramach umowy zbycia surowca tytoniowego, która została zawarta w terminie do dnia 15 marca 2018 r. na rok zbiorów 2018 i zarejestrowana w Krajowym Ośrodku Wsparcia Rolnictwa, jednak niemniej niż 70 % masy surowca tytoniowego objętego tą umową zbycia surowca tytoniowego, a w przypadku gdy rolnik nie zawarł umowy zbycia surowca tytoniowego na rok zbiorów 2018 – stanowiącej 70 % masy surowca tytoniowego objętego umową zbycia surowca tytoniowego, która została zawarta w terminie do dnia 15 marca 2017 r. na rok zbiorów 2017 i zarejestrowana w Krajowym Ośrodku Wsparcia Rolnictwa.
 
 2. W przypadku gdy w umowie zbycia surowca tytoniowego, o której mowa w ust. 1, wprowadzono zmiany, które skutkują zmniejszeniem indywidualnej ilości referencyjnej, indywidualną ilość referencyjną stanowi masa surowca tytoniowego określona w umowie zbycia surowca tytoniowego przed wprowadzeniem zmian, o ile rolnik dołączy do wniosku o przyznanie płatności niezwiązanej do tytoniu tę umowę lub kopię tej umowy potwierdzoną za zgodność z oryginałem przez notariusza albo upoważnionego pracownika Agencji.
 
@@ -563,7 +563,7 @@ source: pdf
 
 5. Cenne siedliska poza obszarami Natura 2000.
 
-2. Płatności rolno-środowiskowo-klimatyczne są przyznawane, jeżeli podmiot ubiegający się o przyznanie tych płatności posiada nie mniej niż 1 ha:
+2. Płatności rolno-środowiskowo-klimatyczne są przyznawane, jeżeli podmiot ubiegający się o przyznanie tych płatności posiada niemniej niż 1 ha:
 
 - **1)** obszaru przyrodniczego stanowiącego grunt niebędący użytkiem rolnym, na którym występuje co najmniej jedno siedlisko przyrodnicze lub siedlisko lęgowe ptaków z typów określonych w przepisach wydanych na podstawie art. 70 ust. 1, lub użytków rolnych – w przypadku interwencji, o których mowa w ust. 1 pkt 1, 2, 10 i 11;
 - **2)** użytków rolnych – w przypadku interwencji, o których mowa w ust. 1 pkt 3–9.
@@ -583,7 +583,7 @@ source: pdf
 1. Płatności ekologiczne są przyznawane rolnikowi:
 
 - **1)** za realizację innych zobowiązań w dziedzinie zarządzania, o których mowa w art. 70 ust. 1 rozporządzenia 2021/2115, na użytkach rolnych, na których prowadzi produkcję ekologiczną w rozumieniu art. 2 ust. 1 pkt 10 ustawy z dnia 23 czerwca 2022 r. o rolnictwie ekologicznym i produkcji ekologicznej (Dz. U. z 2023 r. poz. 1235), zwanych dalej „zobowiązaniami ekologicznymi”;
-- **2)** jeżeli posiada nie mniej niż 1 ha użytków rolnych.
+- **2)** jeżeli posiada niemniej niż 1 ha użytków rolnych.
 
 2. Płatności ekologiczne przyznaje się do użytków rolnych będących w posiadaniu rolnika, na których prowadzi produkcję ekologiczną w rozumieniu art. 2 ust. 1 pkt 10 ustawy z dnia 23 czerwca 2022 r. o rolnictwie ekologicznym i produkcji ekologicznej i realizuje zobowiązanie ekologiczne. Do przyznawania płatności ekologicznych przepisy art. 26 ust. 1 pkt 2 i 3 stosuje się odpowiednio.
 
@@ -595,7 +595,7 @@ source: pdf
 
 - **1)** które w ramach interwencji, o których mowa w art. 46 ust. 1 pkt 1–3, zostały zalesione, zadrzewione lub na których założono system rolno-leśny, lub
 - **2)** zalesionych wskutek sukcesji naturalnej, lub
-- **3)** które zostały zadrzewione w ramach poddziałania, o którym mowa w art. 3 ust. 1 pkt 8 lit. a ustawy z dnia 20 lutego 2015 r. o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich w ramach Programu Rozwoju Obszarów Wiejskich na lata 2014–2020 (Dz. U. z 2023 r. poz. 2298).
+- **3)** które zostały zadrzewione w ramach poddziałania, o którym mowa w art. 3 ust. 1 pkt 8 lit. a ustawy z dnia 20 lutego 2015 r. o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich w ramach Programu Rozwoju Obszarów Wiejskich na lata 2014–2020 (Dz. U. z 2023 r. poz. 2298 oraz z 2026 r. poz. 680).
 
 2. Zobowiązanie określone w ust. 1 polega na pielęgnacji i utrzymaniu zalesień, zadrzewień lub systemów rolno-leśnych wykonanych w ramach interwencji, o których mowa w art. 46 ust. 1 pkt 1–3, lub zalesień występujących na gruncie wskutek sukcesji naturalnej, lub zadrzewień wykonanych w ramach poddziałania, o którym mowa w art. 3 ust. 1 pkt 8 lit. a ustawy z dnia 20 lutego 2015 r. o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich w ramach Programu Rozwoju Obszarów Wiejskich na lata 2014–2020.
 
@@ -612,7 +612,7 @@ source: pdf
 1. Płatności ONW są przyznawane rolnikowi do użytków rolnych będących w jego posiadaniu położonych na obszarach, o których mowa w art. 71 ust. 2 rozporządzenia 2021/2115, którymi są obszary określone w przepisach wydanych na podstawie art. 45 ust. 1 pkt 1 ustawy z dnia 20 lutego 2015 r. o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich w ramach Programu Rozwoju Obszarów Wiejskich na lata 2014–2020 dotyczących szczegółowych warunków i trybu przyznawania pomocy finansowej w ramach działania, o którym mowa w art. 3 ust. 1 pkt 12 tej ustawy, jeżeli:
 
 - **1)** prowadzi na tych użytkach rolnych działalność rolniczą;
-- **2)** łączna powierzchnia tych użytków rolnych wynosi nie mniej niż 1 ha.
+- **2)** łączna powierzchnia tych użytków rolnych wynosi niemniej niż 1 ha.
 
 2. Do przyznawania płatności ONW przepisy art. 26 ust. 1 pkt 2 i 3 stosuje się odpowiednio.
 
@@ -654,7 +654,7 @@ source: pdf
 1a. Wysokość płatności dla małych gospodarstw:
 
 - **1)** ustala się jako iloczyn powierzchni obszaru zatwierdzonego do podstawowego wsparcia dochodów i stawki tej płatności na 1 ha wynoszącej równowartość w złotych kwoty 225 euro przeliczonej z zastosowaniem kursu wymiany euro na złote zgodnie z art. 94 ust. 3 rozporządzenia 2021/2116, po uwzględnieniu kar oraz zmniejszeń, których konieczność zastosowania wynika z przepisów, o których mowa w art. 1 pkt 1;
-- **2)** wynosi nie więcej niż równowartość w złotych kwoty 1125 euro przeliczonej z zastosowaniem kursu wymiany euro na złote zgodnie z art. 94 ust. 3 rozporządzenia 2021/2116, po uwzględnieniu kar oraz zmniejszeń, których konieczność zastosowania wynika z przepisów, o których mowa w art. 1 pkt 1.
+- **2)** wynosi niewięcej niż równowartość w złotych kwoty 1125 euro przeliczonej z zastosowaniem kursu wymiany euro na złote zgodnie z art. 94 ust. 3 rozporządzenia 2021/2116, po uwzględnieniu kar oraz zmniejszeń, których konieczność zastosowania wynika z przepisów, o których mowa w art. 1 pkt 1.
 
 2. Wysokość płatności niezwiązanej do tytoniu w danym roku kalendarzowym ustala się jako iloczyn indywidualnej ilości referencyjnej i stawki tej płatności za 1 kg surowca tytoniowego.
 
@@ -701,7 +701,7 @@ source: pdf
 
 6. Do kar nie stosuje się przepisów działu IVa Kodeksu postępowania administracyjnego oraz przepisów o postępowaniu egzekucyjnym w administracji.
 
-7. W przypadku gdy nie jest możliwe nałożenie kary w decyzji w sprawie o przyznanie danej pomocy, kwota wypłaconej pomocy w wysokości odpowiadającej wysokości tej kary podlega zwrotowi zgodnie z przepisami art. 29 ustawy z dnia 9 maja 2008 r. o Agencji Restrukturyzacji i Modernizacji Rolnictwa (Dz. U. z 2023 r. poz. 1199 oraz z 2025 r. poz. 39 i 321).
+7. W przypadku gdy nie jest możliwe nałożenie kary w decyzji w sprawie o przyznanie danej pomocy, kwota wypłaconej pomocy w wysokości odpowiadającej wysokości tej kary podlega zwrotowi zgodnie z przepisami art. 29 ustawy z dnia 9 maja 2008 r. o Agencji Restrukturyzacji i Modernizacji Rolnictwa (Dz. U. z 2026 r. poz. 942).
 
 **Art. 52.** W przypadku nieprzestrzegania norm lub wymogów podstawowych na podmioty ubiegające się o przyznanie pomocy, o której mowa w art. 20 pkt 1, 3 i 4, nakłada się kary administracyjne.
 
@@ -712,7 +712,7 @@ source: pdf
 2. W przypadku, o którym mowa w ust. 1, w decyzjach w sprawach o przyznanie pomocy, o której mowa w art. 20 pkt 1, 3 i 4:
 
 - **1)** podaje się informację o niezastosowaniu kary administracyjnej;
-- **2)** nakazuje się realizację określonych działań naprawczych mających na celu usunięcie stwierdzonych niezgodności oraz ustala się termin realizacji tych działań, nie dłuższy niż do dnia 31 grudnia roku następującego po roku, w którym stwierdzono nieprzestrzeganie norm lub wymogów podstawowych.
+- **2)** nakazuje się realizację określonych działań naprawczych mających na celu usunięcie stwierdzonych niezgodności oraz ustala się termin realizacji tych działań, niedłuższy niż do dnia 31 grudnia roku następującego po roku, w którym stwierdzono nieprzestrzeganie norm lub wymogów podstawowych.
 
 3. W przypadku gdy podmiot ubiegający się o przyznanie pomocy, o której mowa w art. 20 pkt 1, 3 i 4, nie podjął działań naprawczych, o których mowa w ust. 2 pkt 2, w terminie wyznaczonym w decyzji w sprawie o przyznanie pomocy, o której mowa w art. 20 pkt 1, 3 i 4, stosuje się przepisy art. 29 ustawy z dnia 9 maja 2008 r. o Agencji Restrukturyzacji i Modernizacji Rolnictwa.
 
@@ -735,9 +735,9 @@ source: pdf
 
 **Art. 56.**
 
-1. Rolnik, który wbrew zakazowi określonemu w ramach normy GAEC 9, o której mowa w załączniku III do rozporządzenia 2021/2115, przekształcił lub zaorał trwałe użytki zielone położone na obszarach Natura 2000 objęte tą normą, jest obowiązany do ponownego przekształcenia tego obszaru w trwały użytek zielony, nie później niż do dnia 31 maja roku następującego po roku złożenia wniosku o przyznanie pomocy, o której mowa w art. 20 pkt 1, 3 i 4, ale nie później niż do dnia złożenia kolejnego wniosku o przyznanie tej pomocy.
+1. Rolnik, który wbrew zakazowi określonemu w ramach normy GAEC 9, o której mowa w załączniku III do rozporządzenia 2021/2115, przekształcił lub zaorał trwałe użytki zielone położone na obszarach Natura 2000 objęte tą normą, jest obowiązany do ponownego przekształcenia tego obszaru w trwały użytek zielony, niepóźniej niż do dnia 31 maja roku następującego po roku złożenia wniosku o przyznanie pomocy, o której mowa w art. 20 pkt 1, 3 i 4, ale niepóźniej niż do dnia złożenia kolejnego wniosku o przyznanie tej pomocy.
 
-2. W przypadku stwierdzenia zmniejszenia udziału trwałych użytków zielonych w powierzchni użytków rolnych w skali całego kraju o więcej niż wielkość określoną w normie GAEC 1, o której mowa w załączniku III do rozporządzenia 2021/2115, w stosunku do wskaźnika referencyjnego, o którym mowa w art. 48 ust. 1 rozporządzenia 2022/126, przekształcanie trwałych użytków zielonych jest niedopuszczalne, a rolnicy, którzy są w posiadaniu gruntów, które powstały w wyniku takiego przekształcenia trwałych użytków zielonych, są obowiązani do przywrócenia określonego odsetka tych przekształconych trwałych użytków zielonych lub ustanowienia innego obszaru odpowiadającego temu odsetkowi jako trwałych użytków zielonych nie później niż do dnia 31 maja roku następującego po roku złożenia wniosku o przyznanie pomocy, o której mowa w art. 20 pkt 1, 3 i 4, ale nie później niż do dnia złożenia kolejnego wniosku o przyznanie tej pomocy, jeżeli mają do nich zastosowanie przepisy wydane na podstawie ust. 3.
+2. W przypadku stwierdzenia zmniejszenia udziału trwałych użytków zielonych w powierzchni użytków rolnych w skali całego kraju o więcej niż wielkość określoną w normie GAEC 1, o której mowa w załączniku III do rozporządzenia 2021/2115, w stosunku do wskaźnika referencyjnego, o którym mowa w art. 48 ust. 1 rozporządzenia 2022/126, przekształcanie trwałych użytków zielonych jest niedopuszczalne, a rolnicy, którzy są w posiadaniu gruntów, które powstały w wyniku takiego przekształcenia trwałych użytków zielonych, są obowiązani do przywrócenia określonego odsetka tych przekształconych trwałych użytków zielonych lub ustanowienia innego obszaru odpowiadającego temu odsetkowi jako trwałych użytków zielonych niepóźniej niż do dnia 31 maja roku następującego po roku złożenia wniosku o przyznanie pomocy, o której mowa w art. 20 pkt 1, 3 i 4, ale niepóźniej niż do dnia złożenia kolejnego wniosku o przyznanie tej pomocy, jeżeli mają do nich zastosowanie przepisy wydane na podstawie ust. 3.
 
 3. W przypadku, o którym mowa w ust. 2, minister właściwy do spraw rozwoju wsi określi, w drodze rozporządzenia:
 
@@ -768,7 +768,7 @@ source: pdf
 3. W przypadku, o którym mowa w ust. 2, w decyzjach w sprawach o przyznanie pomocy, o której mowa w art. 20 pkt 1, 3 i 4:
 
 - **1)** podaje się informację o niezastosowaniu kary administracyjnej;
-- **2)** nakazuje się realizację działań naprawczych mających na celu usunięcie stwierdzonych niezgodności z wymogami warunkowości społecznej oraz ustala się termin realizacji tych działań, nie dłuższy niż do dnia 31 grudnia roku następującego po roku, w którym stwierdzono nieprzestrzeganie wymogów warunkowości społecznej.
+- **2)** nakazuje się realizację działań naprawczych mających na celu usunięcie stwierdzonych niezgodności z wymogami warunkowości społecznej oraz ustala się termin realizacji tych działań, niedłuższy niż do dnia 31 grudnia roku następującego po roku, w którym stwierdzono nieprzestrzeganie wymogów warunkowości społecznej.
 
 4. W przypadku gdy podmiot ubiegający się o przyznanie pomocy, o której mowa w art. 20 pkt 1, 3 i 4, nie podjął działań naprawczych, o których mowa w ust. 3 pkt 2, w terminie wyznaczonym w decyzji w sprawie o przyznanie pomocy, o której mowa w art. 20 pkt 1, 3 i 4, stosuje się przepisy art. 29 ustawy z dnia 9 maja 2008 r. o Agencji Restrukturyzacji i Modernizacji Rolnictwa.
 
@@ -790,22 +790,22 @@ source: pdf
 
 2. W przypadku niewykonania obowiązku określonego w ust. 1, gdy stosunek powierzchni gruntów, o których mowa w ust. 1, niewskazanych we wniosku o przyznanie pomocy do powierzchni gruntów, o których mowa w ust. 1, wskazanych w tym wniosku wynosi:
 
-- **1)** nie mniej niż 3 % i nie więcej niż 30 % – na podmiot ubiegający się o przyznanie pomocy nakłada się karę w wysokości 1 % danej pomocy;
-- **2)** więcej niż 30 % i nie więcej niż 60 % – na podmiot ubiegający się o przyznanie pomocy nakłada się karę w wysokości 2 % danej pomocy;
+- **1)** niemniej niż 3 % i niewięcej niż 30 % – na podmiot ubiegający się o przyznanie pomocy nakłada się karę w wysokości 1 % danej pomocy;
+- **2)** więcej niż 30 % i niewięcej niż 60 % – na podmiot ubiegający się o przyznanie pomocy nakłada się karę w wysokości 2 % danej pomocy;
 - **3)** więcej niż 60 % – na podmiot ubiegający się o przyznanie pomocy nakłada się karę w wysokości 3 % danej pomocy.
 
 **Art. 60.**
 
-1. Wniosek o przyznanie pomocy, o której mowa w art. 20 pkt 1–4, z wyjątkiem premii, o której mowa w art. 44 ust. 2a pkt 1, składa się w terminie od dnia 15 marca do dnia 15 maja. Wniosek ten można złożyć po upływie tego terminu, ale nie później niż w dniu, w którym upływa 25 dni od dnia upływu tego terminu, z tym że w takim przypadku na podmiot ubiegający się o przyznanie pomocy nakłada się karę w wysokości 1 % danej pomocy za każdy dzień opóźnienia, nie licząc dni ustawowo wolnych od pracy oraz sobót.
+1. Wniosek o przyznanie pomocy, o której mowa w art. 20 pkt 1–4, z wyjątkiem premii, o której mowa w art. 44 ust. 2a pkt 1, składa się w terminie od dnia 15 marca do dnia 15 maja. Wniosek ten można złożyć po upływie tego terminu, ale niepóźniej niż w dniu, w którym upływa 25 dni od dnia upływu tego terminu, z tym że w takim przypadku na podmiot ubiegający się o przyznanie pomocy nakłada się karę w wysokości 1 % danej pomocy za każdy dzień opóźnienia, nie licząc dni ustawowo wolnych od pracy oraz sobót.
 
 1a. Wniosek o przyznanie premii, o której mowa w art. 44 ust. 2a pkt 1, składa się w terminie od dnia 1 czerwca do dnia 15 lipca.
 
 2. Zmiany wniosku o przyznanie pomocy, o której mowa w art. 20 pkt 1–4, z wyjątkiem premii, o której mowa w art. 44 ust. 2a pkt 1, dokonuje się w terminie do dnia:
 
-- **1)** 31 maja roku, w którym dany wniosek został złożony, przy czym zmiany można dokonać po upływie tego terminu, ale nie później niż w ostatnim dniu składania wniosku, z tym że w takim przypadku na podmiot ubiegający się o przyznanie pomocy za każdy dzień opóźnienia, nie licząc dni ustawowo wolnych od pracy oraz sobót, nakłada się karę w wysokości 1 % pomocy przysługującej w związku z tą zmianą;
+- **1)** 31 maja roku, w którym dany wniosek został złożony, przy czym zmiany można dokonać po upływie tego terminu, ale niepóźniej niż w ostatnim dniu składania wniosku, z tym że w takim przypadku na podmiot ubiegający się o przyznanie pomocy za każdy dzień opóźnienia, nie licząc dni ustawowo wolnych od pracy oraz sobót, nakłada się karę w wysokości 1 % pomocy przysługującej w związku z tą zmianą;
 - **2)** 15 września roku, w którym został złożony ten wniosek – w przypadku gdy Agencja poinformowała beneficjenta o nieprawidłowościach wykrytych w ramach kontroli administracyjnych lub systemu monitorowania obszarów zgodnie z art. 7 ust. 2 rozporządzenia 2022/1173.
 
-3. Wnioskodawca może całkowicie lub częściowo wycofać wniosek o przyznanie pomocy, o której mowa w art. 20 pkt 1–4, z wyjątkiem premii, o której mowa w art. 44 ust. 2a pkt 1, nie później niż do dnia wydania decyzji w sprawie o przyznanie pomocy, o której mowa w art. 20 pkt 1–4, z tym że wycofanie nie jest możliwe, jeżeli:
+3. Wnioskodawca może całkowicie lub częściowo wycofać wniosek o przyznanie pomocy, o której mowa w art. 20 pkt 1–4, z wyjątkiem premii, o której mowa w art. 44 ust. 2a pkt 1, niepóźniej niż do dnia wydania decyzji w sprawie o przyznanie pomocy, o której mowa w art. 20 pkt 1–4, z wyjątkiem premii, o której mowa w art. 44 ust. 2a pkt 1, z tym że wycofanie nie jest możliwe, jeżeli:
 
 - **1)** dotyczy części wniosku, w której wykryto nieprawidłowości;
 - **2)** wnioskodawca został poinformowany o zamiarze przeprowadzenia kontroli na miejscu.
@@ -964,7 +964,7 @@ source: pdf
 1. Po zakończeniu postępowania w sprawie o przyznanie pomocy, o której mowa w art. 20 pkt 1–5, decyzją ostateczną, a w przypadku gdy przysługuje na tę decyzję skarga do sądu administracyjnego:
 
 - **1)** po bezskutecznym upływie terminu na wniesienie tej skargi albo
-- **2)** po prawomocnym odrzuceniu albo oddaleniu tej skargi albo po prawomocnym umorzeniu postępowania sądowo--administracyjnego – w aktach sprawy pozostawia się elektroniczną kopię dokumentów powstałych w postaci papierowej, a skopiowane elektronicznie dokumenty poddaje się brakowaniu.
+- **2)** po prawomocnym odrzuceniu albo oddaleniu tej skargi albo po prawomocnym umorzeniu postępowania sądowo-administracyjnego – w aktach sprawy pozostawia się elektroniczną kopię dokumentów powstałych w postaci papierowej, a skopiowane elektronicznie dokumenty poddaje się brakowaniu.
 
 2. Przepis ust. 1 stosuje się również do dokumentów składających się na akta sprawy o:
 
@@ -974,7 +974,7 @@ source: pdf
 
 3. Elektroniczną kopię dokumentów, o których mowa w ust. 1 i 2:
 
-- **1)** sporządza się w formatach danych określonych w przepisach wydanych na podstawie art. 18 pkt 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2024 r. poz. 1557);
+- **1)** sporządza się w formatach danych określonych w przepisach wydanych na podstawie art. 18 pkt 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2026 r. poz. 1241);
 - **2)** zapisuje się na informatycznym nośniku danych w rozumieniu art. 3 pkt 1 ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne.
 
 4. Organ właściwy w sprawach, o których mowa w ust. 1 i 2, albo osoba przez niego upoważniona potwierdzają kwalifikowaną pieczęcią elektroniczną organu lub podpisem elektronicznym zgodność z oryginałem elektronicznej kopii dokumentów, o których mowa w ust. 1 i 2.
@@ -1012,7 +1012,7 @@ source: pdf
 
 **Art. 77.**
 
-1. Należności ustalone w decyzji w sprawie o przyznanie pomocy, o której mowa w art. 20 pkt 1–5, lub należności z tytułu zaliczek na poczet tej pomocy nie mogą być przedmiotem umowy przeniesienia wierzytelności na osobę trzecią (przelewu), o której mowa w przepisach ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny, z wyjątkiem umowy przelewu należności ustalonych w decyzji w sprawie o przyznanie pomocy, o której mowa w art. 20 pkt 1 i 2, lub należności z tytułu zaliczek na poczet tej pomocy, na zakład ubezpieczeń, który zawarł z ministrem właściwym do spraw rolnictwa umowę, o której mowa w art. 9 ust. 1 ustawy z dnia 7 lipca 2005 r. o ubezpieczeniach upraw rolnych i zwierząt gospodarskich (Dz. U. z 2019 r. poz. 477), zwany dalej „zakładem ubezpieczeń”, zawartej w celu uiszczenia należnych składek z tytułu ubezpieczenia, o którym mowa w art. 10c ust. 1 tej ustawy, zwanego dalej „obowiązkowym ubezpieczeniem upraw rolnych”.
+1. Należności ustalone w decyzji w sprawie o przyznanie pomocy, o której mowa w art. 20 pkt 1–5, lub należności z tytułu zaliczek na poczet tej pomocy nie mogą być przedmiotem umowy przeniesienia wierzytelności na osobę trzecią (przelewu), o której mowa w przepisach ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny, z wyjątkiem umowy przelewu należności ustalonych w decyzji w sprawie o przyznanie pomocy, o której mowa w art. 20 pkt 1 i 2, lub należności z tytułu zaliczek na poczet tej pomocy, na zakład ubezpieczeń, który zawarł z ministrem właściwym do spraw rolnictwa umowę, o której mowa w art. 9 ust. 1 ustawy z dnia 7 lipca 2005 r. o ubezpieczeniach upraw rolnych i zwierząt gospodarskich (Dz. U. z 2025 r. poz. 251 oraz z 2026 r. poz. 965), zwany dalej „zakładem ubezpieczeń”, zawartej w celu uiszczenia należnych składek z tytułu ubezpieczenia, o którym mowa w art. 10c ust. 1 tej ustawy, zwanego dalej „obowiązkowym ubezpieczeniem upraw rolnych”.
 
 2. Kwota należności, o których mowa w ust. 1, będących przedmiotem umowy przelewu na zakład ubezpieczeń jest przekazywana na rachunek bankowy tego zakładu ubezpieczeń:
 
@@ -1076,7 +1076,7 @@ source: pdf
 
 **Art. 84.**
 
-1. Dokumenty i informacje przedstawiane przez podmioty ubiegające się o przyznanie pomocy nie podlegają udostępnieniu przez podmiot właściwy w sprawie o przyznanie pomocy w trybie przepisów ustawy z dnia 6 września 2001 r. o dostępie do informacji publicznej (Dz. U. z 2022 r. poz. 902) oraz ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2024 r. poz. 1112).
+1. Dokumenty i informacje przedstawiane przez podmioty ubiegające się o przyznanie pomocy nie podlegają udostępnieniu przez podmiot właściwy w sprawie o przyznanie pomocy w trybie przepisów ustawy z dnia 6 września 2001 r. o dostępie do informacji publicznej (Dz. U. z 2022 r. poz. 902 oraz z 2025 r. poz. 1844) oraz ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2026 r. poz. 670, 875, 1097 i 1157).
 
 2. Dokumenty i informacje wytworzone lub przygotowane przez podmiot właściwy w sprawie o przyznanie pomocy w związku z oceną dokumentów i informacji przedstawianych przez podmioty ubiegające się o przyznanie pomocy nie podlegają, do czasu zakończenia postępowań w sprawie o przyznanie pomocy w ramach danego naboru wniosków o przyznanie pomocy, udostępnieniu w trybie przepisów ustawy z dnia 6 września 2001 r. o dostępie do informacji publicznej oraz ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko.
 
@@ -1131,7 +1131,7 @@ source: pdf
 
 1. Podmiot właściwy w sprawie o przyznanie pomocy po zakończeniu oceny wniosku o przyznanie pomocy informuje podmiot ubiegający się o przyznanie pomocy o wyniku tej oceny, w tym o odmowie przyznania pomocy z podaniem jej przyczyn, za pomocą systemu teleinformatycznego Agencji w sposób określony w przepisach o Agencji Restrukturyzacji i Modernizacji Rolnictwa.
 
-2. W przypadku odmowy przyznania pomocy podmiotowi ubiegającemu się o przyznanie pomocy przysługuje prawo wniesienia do sądu administracyjnego skargi na zasadach i w trybie określonych dla aktów lub czynności, o których mowa w art. 3 § 2 pkt 4 ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2024 r. poz. 935).
+2. W przypadku odmowy przyznania pomocy podmiotowi ubiegającemu się o przyznanie pomocy przysługuje prawo wniesienia do sądu administracyjnego skargi na zasadach i w trybie określonych dla aktów lub czynności, o których mowa w art. 3 § 2 pkt 4 ustawy z dnia 30 sierpnia 2002 r. – Prawo o postępowaniu przed sądami administracyjnymi (Dz. U. z 2026 r. poz. 143 i 846).
 
 **Art. 90.**
 
@@ -1240,7 +1240,7 @@ source: pdf
 1. Beneficjenta wyklucza się z możliwości otrzymania pomocy, jeżeli:
 
 - **1)** otrzymał pomoc na podstawie przedstawionych jako autentyczne dokumentów podrobionych lub przerobionych lub dokumentów potwierdzających nieprawdę lub
-- **2)** nie zwrócił kwoty pomocy podlegającej zwrotowi na podstawie przepisów o Agencji Restrukturyzacji i Modernizacji Rolnictwa wraz z należnymi odsetkami w terminie 60 dni od dnia doręczenia decyzji ustalającej kwotę nienależnie lub nadmiernie pobranych środków publicznych, a w przypadku wniesienia odwołania od tej decyzji – w terminie 14 dni od dnia doręczenia decyzji organu wyższego stopnia, o ile termin ten upływa nie wcześniej niż po upływie 60 dni od dnia doręczenia decyzji, od której wniesiono odwołanie, lub
+- **2)** nie zwrócił kwoty pomocy podlegającej zwrotowi na podstawie przepisów o Agencji Restrukturyzacji i Modernizacji Rolnictwa wraz z należnymi odsetkami w terminie 60 dni od dnia doręczenia decyzji ustalającej kwotę nienależnie lub nadmiernie pobranych środków publicznych, a w przypadku wniesienia odwołania od tej decyzji – w terminie 14 dni od dnia doręczenia decyzji organu wyższego stopnia, o ile termin ten upływa niewcześniej niż po upływie 60 dni od dnia doręczenia decyzji, od której wniesiono odwołanie, lub
 - **3)** obowiązek zwrotu kwoty pomocy podlegającej zwrotowi na podstawie przepisów o Agencji Restrukturyzacji i Modernizacji Rolnictwa wystąpił na skutek popełnienia przestępstwa przez beneficjenta albo podmiot upoważniony do dokonywania wydatków, a w przypadku gdy te podmioty nie są osobami fizycznymi – osobę uprawnioną do wykonywania w ramach operacji czynności w imieniu beneficjenta, przy czym fakt popełnienia przestępstwa przez te podmioty został potwierdzony prawomocnym wyrokiem sądowym.
 
 2. W przypadku potrącenia, o którym mowa w art. 31 ustawy z dnia 9 maja 2008 r. o Agencji Restrukturyzacji i Modernizacji Rolnictwa, w całości kwoty podlegającej zwrotowi, dokonanego przed upływem terminu, o którym mowa w ust. 1 pkt 2, przepisu ust. 1 pkt 2 nie stosuje się.
@@ -1349,7 +1349,7 @@ source: pdf
 
 **Art. 105a.**
 
-1. Kontrolę przestrzegania wymogów warunkowości społecznej przeprowadza Państwowa Inspekcja Pracy zgodnie z przepisami ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy (Dz. U. z 2024 r. poz. 1712 oraz z 2025 r. poz. 321).
+1. Kontrolę przestrzegania wymogów warunkowości społecznej przeprowadza Państwowa Inspekcja Pracy zgodnie z przepisami ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy (Dz. U. z 2024 r. poz. 1712, z późn. zm. ).
 
 2. W celu umożliwienia przeprowadzenia kontroli przestrzegania wymogów warunkowości społecznej Agencja przekazuje Głównemu Inspektorowi Pracy, w terminie do dnia 31 stycznia każdego roku, wykaz rolników, którzy w poprzednim roku złożyli wnioski o przyznanie pomocy, o której mowa w art. 20 pkt 1, 3 i 4, i którzy:
 
@@ -1363,7 +1363,7 @@ source: pdf
 - **1)** imię, nazwisko i adres – w przypadku rolnika będącego osobą fizyczną;
 - **2)** nazwę, numer identyfikacyjny w krajowym rejestrze urzędowym podmiotów gospodarki narodowej (REGON), siedzibę i adres – w przypadku rolnika niebędącego osobą fizyczną.
 
-4. Nie później niż do dnia 31 października każdego roku Państwowa Inspekcja Pracy przekazuje Agencji informacje o rolnikach, którzy zostali poddani kontroli przestrzegania wymogów warunkowości społecznej, zawierające dane, o których mowa w ust. 3, oraz informacje o niezgodnościach z wymogami warunkowości społecznej stwierdzonych u rolnika, który został poddany kontroli przestrzegania wymogów warunkowości społecznej, niezbędne do ustalenia wysokości kary administracyjnej, jeżeli w wyniku przeprowadzonej kontroli przestrzegania wymogów warunkowości społecznej w decyzjach wymienionych w art. 33 ust. 1 pkt 1 ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy wydanych w formie pisemnej orzeczono o nakazach lub zakazach.
+4. Niepóźniej niż do dnia 31 października każdego roku Państwowa Inspekcja Pracy przekazuje Agencji informacje o rolnikach, którzy zostali poddani kontroli przestrzegania wymogów warunkowości społecznej, zawierające dane, o których mowa w ust. 3, oraz informacje o niezgodnościach z wymogami warunkowości społecznej stwierdzonych u rolnika, który został poddany kontroli przestrzegania wymogów warunkowości społecznej, niezbędne do ustalenia wysokości kary administracyjnej, jeżeli w wyniku przeprowadzonej kontroli przestrzegania wymogów warunkowości społecznej w decyzjach wymienionych w art. 33 ust. 1 pkt 1 ustawy z dnia 13 kwietnia 2007 r. o Państwowej Inspekcji Pracy wydanych w formie pisemnej orzeczono o nakazach lub zakazach.
 
 **Art. 106.** Agencja płatnicza może powierzyć przeprowadzenie kontroli na miejscu innym jednostkom organizacyjnym dysponującym odpowiednimi warunkami organizacyjnymi, kadrowymi i technicznymi.
 
@@ -1412,7 +1412,7 @@ source: pdf
 
 3. Środki finansowe, odsetki i inne przychody, a także zyski, o których mowa w ust. 1, nie stanowią dochodu dysponenta ani podmiotów, którym mogą być przekazywane.
 
-4. Środki finansowe, odsetki i inne przychody, a także zyski, o których mowa w ust. 1, przekazuje się w celu ponownego wykorzystania zgodnie z art. 62 rozporządzenia 2021/1060 na pokrycie kosztów i wydatków związanych z udzielaniem poręczeń i gwarancji, o których mowa w art. 34g ust. 2 ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291), na rzecz podmiotów działających w sektorze rolnym, leśnym lub na obszarach wiejskich. Z chwilą przekazania tych środków minister właściwy do spraw rozwoju wsi przestaje być ich dysponentem.
+4. Środki finansowe, odsetki i inne przychody, a także zyski, o których mowa w ust. 1, przekazuje się w celu ponownego wykorzystania zgodnie z art. 62 rozporządzenia 2021/1060 na pokrycie kosztów i wydatków związanych z udzielaniem poręczeń i gwarancji, o których mowa w art. 34g ust. 2 ustawy z dnia 8 maja 1997 r. o poręczeniach i gwarancjach udzielanych przez Skarb Państwa oraz niektóre osoby prawne (Dz. U. z 2024 r. poz. 291 oraz z 2026 r. poz. 635 i 680), na rzecz podmiotów działających w sektorze rolnym, leśnym lub na obszarach wiejskich. Z chwilą przekazania tych środków minister właściwy do spraw rozwoju wsi przestaje być ich dysponentem.
 
 #### Rozdział 8 Przyznawanie i wypłata pomocy technicznej
 
@@ -1493,7 +1493,7 @@ source: pdf
 
 2. Usługi doradcze, o których mowa w art. 15 ust. 4 lit. a i b rozporządzenia 2021/2115, w zakresie sporządzenia dokumentacji przyrodniczej stanowiącej szczegółową charakterystykę danego siedliska przyrodniczego lub siedliska lęgowego ptaków oraz sporządzania planu działalności rolnośrodowiskowej w części dotyczącej interwencji, o których mowa w art. 42 ust. 1 pkt 1 i 2, świadczą osoby fizyczne wpisane na listę ekspertów przyrodniczych.
 
-3. Usługi doradcze, o których mowa w art. 15 ust. 4 lit. c rozporządzenia 2021/2115, świadczą osoby fizyczne będące lekarzami weterynarii posiadającymi prawo wykonywania zawodu lekarza weterynarii na terytorium Rzeczypospolitej Polskiej oraz lekarzami weterynarii, o których mowa w art. 2h ustawy z dnia 21 grudnia 1990 r. o zawodzie lekarza weterynarii i izbach lekarsko-weterynaryjnych (Dz. U. z 2023 r. poz. 154).
+3. Usługi doradcze, o których mowa w art. 15 ust. 4 lit. c rozporządzenia 2021/2115, świadczą osoby fizyczne będące lekarzami weterynarii posiadającymi prawo wykonywania zawodu lekarza weterynarii na terytorium Rzeczypospolitej Polskiej oraz lekarzami weterynarii, o których mowa w art. 2h ustawy z dnia 21 grudnia 1990 r. o zawodzie lekarza weterynarii i izbach lekarsko-weterynaryjnych (Dz. U. z 2026 r. poz. 125).
 
 4. Usługi doradcze, o których mowa w art. 15 ust. 4 lit. e rozporządzenia 2021/2115, świadczą jednostki doradztwa rolniczego w ramach sieci tematycznej dotyczącej innowacji w rolnictwie i na obszarach wiejskich.
 
@@ -1534,7 +1534,7 @@ source: pdf
 
 10. Dyrektor CDR niezwłocznie po otrzymaniu zgłoszenia, o którym mowa w ust. 9, aktualizuje dane wymienione w ust. 8 na listach, o których mowa w ust. 1 i 2.
 
-11. W przypadku powzięcia przez dyrektora CDR informacji, że dane osoby wpisanej na listę, o której mowa w ust. 1 i 2, nie są aktualne, dyrektor CDR wysyła tej osobie na adres jej poczty elektronicznej wezwanie do zgłoszenia zmiany danych wymienionych w ust. 8 w terminie wskazanym w tym wezwaniu, nie krótszym niż 14 dni od dnia otrzymania tego wezwania.
+11. W przypadku powzięcia przez dyrektora CDR informacji, że dane osoby wpisanej na listę, o której mowa w ust. 1 i 2, nie są aktualne, dyrektor CDR wysyła tej osobie na adres jej poczty elektronicznej wezwanie do zgłoszenia zmiany danych wymienionych w ust. 8 w terminie wskazanym w tym wezwaniu, niekrótszym niż 14 dni od dnia otrzymania tego wezwania.
 
 12. Jeżeli osoba wpisana na listę, o której mowa w ust. 1 i 2, mimo wezwania, o którym mowa w ust. 11, nie dokonała zgłoszenia zmiany danych wymienionych w ust. 8 w terminie wskazanym w tym wezwaniu, dyrektor CDR wszczyna postępowanie w sprawie skreślenia tej osoby z listy, o której mowa w ust. 1 i 2.
 
@@ -1550,7 +1550,7 @@ source: pdf
 
 5. Program szkolenia podstawowego obejmuje co najmniej zapoznanie się z metodyką doradzania opracowaną przez CDR i zatwierdzoną przez ministra właściwego do spraw rozwoju wsi.
 
-6. Do egzaminu podstawowego może przystąpić osoba, która ukończyła szkolenie podstawowe w zakresie odpowiadającym zakresowi tego egzaminu nie wcześniej niż 6 miesięcy przed dniem przeprowadzenia tego egzaminu.
+6. Do egzaminu podstawowego może przystąpić osoba, która ukończyła szkolenie podstawowe w zakresie odpowiadającym zakresowi tego egzaminu niewcześniej niż 6 miesięcy przed dniem przeprowadzenia tego egzaminu.
 
 7. W przypadku zmiany stanu wiedzy z danego zakresu doradzania przeprowadza się szkolenie uzupełniające. Osoba wpisana na listę, o której mowa w art. 113 ust. 1 i 2, jest obowiązana ukończyć szkolenie uzupełniające i zdać egzamin uzupełniający z zakresu tego szkolenia.
 
@@ -1632,8 +1632,8 @@ source: pdf
 1. W 2023 r. rolnikowi może zostać przyznana, na jego żądanie, płatność, o której mowa w art. 28 rozporządzenia 2021/2115, zwana dalej „płatnością dla małych gospodarstw”, jeżeli:
 
 - **1)** łączna powierzchnia:
-    - **a)** gruntów objętych obszarem zatwierdzonym do podstawowego wsparcia dochodów będących w posiadaniu tego rolnika jest nie mniejsza niż 1 ha oraz
-    - **b)** użytków rolnych będących w posiadaniu tego rolnika w dniu 31 maja 2023 r. wynosiła nie więcej niż 5 ha;
+    - **a)** gruntów objętych obszarem zatwierdzonym do podstawowego wsparcia dochodów będących w posiadaniu tego rolnika jest niemniejsza niż 1 ha oraz
+    - **b)** użytków rolnych będących w posiadaniu tego rolnika w dniu 31 maja 2023 r. wynosiła niewięcej niż 5 ha;
 
 - **2)** w decyzji w sprawie przyznania płatności bezpośrednich za 2022 r. wydanej na podstawie przepisów ustawy uchylanej w art. 168, której stroną jest ten rolnik lub podmiot, od którego ten rolnik nabył gospodarstwo rolne, powierzchnia gruntów objętych obszarem zatwierdzonym do jednolitej płatności obszarowej w rozumieniu art. 2 pkt 4 ustawy uchylanej w art. 168 jest większa od zera.
 
@@ -1710,9 +1710,9 @@ source: pdf
 
 **Art. 156.**
 
-1. Dotychczasowe przepisy wykonawcze wydane na podstawie art. 6 ustawy zmienianej w art. 122 zachowują moc do dnia wejścia w życie nowych przepisów wykonawczych wydanych na podstawie art. 6 ustawy zmienianej w art. 122 , jednak nie dłużej niż przez 24 miesiące od dnia wejścia w życie niniejszej ustawy.
+1. Dotychczasowe przepisy wykonawcze wydane na podstawie art. 6 ustawy zmienianej w art. 122 zachowują moc do dnia wejścia w życie nowych przepisów wykonawczych wydanych na podstawie art. 6 ustawy zmienianej w art. 122 , jednak niedłużej niż przez 24 miesiące od dnia wejścia w życie niniejszej ustawy.
 
-2. Dotychczasowe przepisy wykonawcze wydane na podstawie art. 8 ust. 9 ustawy zmienianej w art. 122 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 8 ust. 9 ustawy zmienianej w art. 122 w brzmieniu nadanym niniejszą ustawą, jednak nie dłużej niż przez 24 miesiące od dnia wejścia w życie niniejszej ustawy.
+2. Dotychczasowe przepisy wykonawcze wydane na podstawie art. 8 ust. 9 ustawy zmienianej w art. 122 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 8 ust. 9 ustawy zmienianej w art. 122 w brzmieniu nadanym niniejszą ustawą, jednak niedłużej niż przez 24 miesiące od dnia wejścia w życie niniejszej ustawy.
 
 **Art. 157.**
 
@@ -1750,7 +1750,7 @@ source: pdf
 
 **Art. 160.** Zadania agencji płatniczej w zakresie realizacji Krajowego Programu Wsparcia Pszczelarstwa w Polsce na lata 2020–2022 wykonywane przez Krajowy Ośrodek Wsparcia Rolnictwa na podstawie art. 6 ust. 2 pkt 7 ustawy zmienianej w art. 135 są wykonywane na podstawie przepisów dotychczasowych do dnia zakończenia wykonywania tych zadań.
 
-**Art. 161.** Do realizacji rozwoju lokalnego kierowanego przez społeczność, o którym mowa w części drugiej w tytule III w rozdziale II rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1303/2013 z dnia 17 grudnia 2013 r. ustanawiającego wspólne przepisy dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności, Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich oraz Europejskiego Funduszu Morskiego i Rybackiego oraz ustanawiającego przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności i Europejskiego Funduszu Morskiego i Rybackiego oraz uchylającego rozporządzenie Rady (WE) nr 1083/2006 (Dz. Urz. UE L 347 z 20.12.2013, str. 320, z późn. zm. ), z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich, Europejskiego Funduszu Rozwoju Regionalnego i Europejskiego Funduszu Społecznego stosuje się przepisy ustawy zmienianej w art. 138 w brzmieniu dotychczasowym.
+**Art. 161.** Do realizacji rozwoju lokalnego kierowanego przez społeczność, o którym mowa w części drugiej w tytule III w rozdziale II rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 1303/2013 z dnia 17 grudnia 2013 r. ustanawiającego wspólne przepisy dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności, Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich oraz Europejskiego Funduszu Morskiego i Rybackiego oraz ustanawiającego przepisy ogólne dotyczące Europejskiego Funduszu Rozwoju Regionalnego, Europejskiego Funduszu Społecznego, Funduszu Spójności i Europejskiego Funduszu Morskiego i Rybackiego oraz uchylającego rozporządzenie Rady (WE) nr 1083/2006 (Dz. Urz. UE L 347 z 20.12.2013, str. 320, z późn. zm.), z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich, Europejskiego Funduszu Rozwoju Regionalnego i Europejskiego Funduszu Społecznego stosuje się przepisy ustawy zmienianej w art. 138 w brzmieniu dotychczasowym.
 
 **Art. 162.** Decyzje wydane na podstawie art. 15 ust. 2 ustawy zmienianej w art. 139 mogą być zmieniane na podstawie art. 154 albo art. 155 Kodeksu postępowania administracyjnego, chyba że taka zmiana jest sprzeczna z kryteriami określonymi w art. 47 lit. a rozporządzenia 2022/126.
 

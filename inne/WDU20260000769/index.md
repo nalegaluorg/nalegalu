@@ -22,8 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2026-06-10 |
 | Data wydania | 2026-06-12 |
-| Wejście w życie | 2026-06-13 |
-| Ostatnia zmiana | 2026-06-15 |
+| Ostatnia zmiana | 2026-10-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000769) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2026/769/text.pdf) |
 
 Uwaga: istnieją następujące możliwości łączenia elementów tworzących podstawę prawną udzielenia pomocy publicznej, które należy wpisać w poszczególne kolumny tabeli w sposób przedstawiony poniżej.

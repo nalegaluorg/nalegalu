@@ -654,7 +654,7 @@ source: pdf
 
 **Art. 40.** W sprawach nieuregulowanych w ustawie do:
 
-- **1)** organizacji i przebiegu posiedzenia w postępowaniu wyjaśniającym stosuje się odpowiednio przepisy art. 206, art. 206 1 , art. 210, art. 214 § 1, art. 215 i art. 219 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2023 r. poz. 1550, z późn. zm. );
+- **1)** organizacji i przebiegu posiedzenia w postępowaniu wyjaśniającym stosuje się odpowiednio przepisy art. 206, art. 206 , art. 210, art. 214 § 1, art. 215 i art. 219 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2023 r. poz. 1550, z późn. zm. );
 - **2)** osób wysłuchiwanych, biegłych, świadków, pełnomocników, postępowania dowodowego, terminów i doręczeń w postępowaniu wyjaśniającym stosuje się odpowiednio przepisy części pierwszej księgi I tytułu IV działu I i V, tytułu VI działu I, III i IV ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego;
 - **3)** postępowania odwoławczego stosuje się odpowiednio przepisy o ochronie dóbr osobistych i przepisy części pierwszej księgi I tytułu VI działu V rozdziału 1 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego;
 - **4)** zwrotu kosztów podróży, o których mowa w art. 38e ust. 2, oraz wynagrodzenia biegłego i zwrotu poniesionych przez niego wydatków niezbędnych do wydania opinii stosuje się odpowiednio przepisy tytułu III ustawy z dnia 28 lipca 2005 r. o kosztach sądowych w sprawach cywilnych (Dz. U. z 2023 r. poz. 1144, 1532 i

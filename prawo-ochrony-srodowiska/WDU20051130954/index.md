@@ -182,8 +182,7 @@ source: pdf
 - **4)** pozwolenia wodnoprawnego na wykonanie urządzeń wodnych na podstawie ustawy z dnia 18 lipca 2001 r. – Prawo wodne,
 - **5)** decyzji ustalającej warunki prowadzenia robót polegających na regulacji wód oraz budowie wałów przeciwpowodziowych, a także robót melioracyjnych, odwodnień budowlanych oraz innych robót ziemnych zmieniających stosunki wodne na terenach o szczególnych wartościach przyrodniczych, zwłaszcza na terenach, na których znajdują się skupienia roślinności o szczególnej wartości z punktu widzenia przyrodniczego, terenach o walorach krajobrazowych i ekologicznych, terenach masowych lęgów ptactwa, występowania skupień gatunków chronionych oraz tarlisk, zimowisk, przepławek i miejsc masowej migracji ryb i innych organizmów wodnych - na podstawie przepisów ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody,
 - **6)** decyzji o zatwierdzeniu projektu scalenia lub wymiany gruntów na podstawie ustawy z dnia 26 marca 1982 r. o scalaniu i wymianie gruntów (Dz. U. z 2003 r. Nr 178, poz. 1749 oraz z 2004 r. Nr 116, poz. 1206),
-- **7)** decyzji o zmianie lasu na użytek rolny - na podstawie ustawy z dnia 28 września 1991 r. o lasach (Dz. U. z 2005 r. Nr 45, poz.
-- **435)** ,
+- **7)** decyzji o zmianie lasu na użytek rolny - na podstawie ustawy z dnia 28 września 1991 r. o lasach (Dz. U. z 2005 r. Nr 45, poz. 435),
 - **8)** decyzji o ustaleniu lokalizacji autostrady - na podstawie ustawy z dnia 27 października 1994 r. o autostradach płatnych oraz o Krajowym Funduszu Drogowym (Dz. U. z 2004 r. Nr 256, poz. 2571 i Nr 273, poz. 2703),
 - **9)** decyzji o ustaleniu lokalizacji drogi krajowej - na podstawie ustawy z dnia 10 kwietnia 2003 r. o szczególnych zasadach przygotowania i realizacji inwestycji w zakresie dróg krajowych (Dz. U. Nr 80, poz. 721 i Nr 217, poz. 2124)”,
     - **f)** po ust. 4 dodaje się ust. 4a-4c w brzmieniu: „4a. Wydanie decyzji o środowiskowych uwarunkowaniach następuje także przed dokonaniem zgłoszenia budowy lub wykonywania robót budowlanych oraz zgłoszenia zmiany sposobu użytkowania obiektu budowlanego lub jego części - na podstawie ustawy z dnia 7 lipca 1994 r. - Prawo budowlane.
@@ -790,8 +789,7 @@ source: pdf
 3. Wyniki pomiarów prowadzonych przez podmiot korzystający ze środowiska nasuwają zastrzeżenia, jeżeli w szczególności:
 
 - **1)** jest oczywiste, że środki techniczne mające na celu zapobieganie lub ograniczanie emisji ze względu na ich rodzaj nie mogą zapewnić redukcji stężeń substancji dokumentowanej tymi wynikami,
-- **2)** przyrządy użyte do pomiarów nie spełniają wymagań prawnej kontroli metrologicznej w rozumieniu ustawy z dnia 11 maja 2001 r. - Prawo o miarach (Dz.U. z 2004 r. Nr 243, poz.
-- **2441)** ,
+- **2)** przyrządy użyte do pomiarów nie spełniają wymagań prawnej kontroli metrologicznej w rozumieniu ustawy z dnia 11 maja 2001 r. - Prawo o miarach (Dz.U. z 2004 r. Nr 243, poz. 2441),
 - **3)** nie były przestrzegane zasady pobierania próbek, przez co wyniki analiz nie są miarodajne dla ustalenia wielkości emisji,
 - **4)** w pracach laboratoryjnych nie były spełnione wymagania, o których mowa w art. 12.
 

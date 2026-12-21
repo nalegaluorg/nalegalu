@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2003-06-13 |
 | Data wydania | 2003-07-21 |
-| Ostatnia zmiana | 2026-07-07 |
+| Ostatnia zmiana | 2026-11-16 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20031281176) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2003/1176/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne
@@ -2771,7 +2771,5 @@ source: pdf
 
 3. Przepisy art. 108 ust. 1–3 tracą moc z dniem uzyskania przez Rzeczpospolitą Polską członkostwa w Unii Europejskiej .
 
-**Art. 147.** Ustawa wchodzi w życie z dniem 1 września 2003 r.
-
-## Załączniki do ustawy z dnia 13 2003 r. (Dz. U. z 2026 r. poz.
+**Art. 147.** Ustawa wchodzi w życie z dniem 1 września 2003 r. Załączniki do ustawy z dnia 13 2003 r. (Dz. U. z 2026 r. poz.
 

@@ -86,9 +86,8 @@ source: pdf
 
 5. Minister właściwy do spraw gospodarki zasięga opinii zarządzającego strefą przed wydaniem decyzji w sprawie udzielenia, cofnięcia lub zmiany zezwolenia.
 
-6. Do postępowania w sprawie udzielania, cofania i zmiany zezwolenia stosuje się odpowiednio przepisy ustawy z dnia 19 listopada 1999 r. - Prawo działalności gospodarczej (Dz.U. Nr 101, poz. 1178 oraz z 2000 r. Nr 86, poz. 958 i Nr 114, poz.
+6. Do postępowania w sprawie udzielania, cofania i zmiany zezwolenia stosuje się odpowiednio przepisy ustawy z dnia 19 listopada 1999 r. - Prawo działalności gospodarczej (Dz.U. Nr 101, poz. 1178 oraz z 2000 r. Nr 86, poz. 958 i Nr 114, poz. 1193).”;
 
-- **1193)** .”;
 - **14)** w art. 17:
     - **a)** ust. 1 otrzymuje brzmienie: „1. Ustalenie przedsiębiorców, którzy uzyskują zezwolenie, następuje w drodze przetargu lub rokowań podjętych na podstawie publicznego zaproszenia.”,
     - **b)** po ust. 1 dodaje się ust. 1a w brzmieniu: „1a. Minister właściwy do spraw gospodarki określi, w drodze rozporządzenia, sposób przeprowadzenia, zasady i warunki przetargu lub rokowań, a także kryteria oceny zamierzeń co do przedsięwzięć gospodarczych, które mają być podjęte przez przedsiębiorców na terenie strefy, odrębnie w odniesieniu do każdej strefy, uwzględniając w szczególności stopień, w jakim wielkość, przedmiot i charakter ekonomiczny planowanych przez przedsiębiorcę przedsięwzięć gospodarczych na terenie strefy i warunków ich realizacji przyczynią się do osiągnięcia celów ustanowienia strefy określonych w planie rozwoju strefy.”,

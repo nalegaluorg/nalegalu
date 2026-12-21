@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i usług*
 
-Łącznie: **1339** orzeczeń
-(pominięto 1291 orzeczeń sądów rejonowych)
+Łącznie: **1359** orzeczeń
+(pominięto 1304 orzeczeń sądów rejonowych)
 
 ## art. 1 (6)
 
@@ -14,7 +14,7 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 - 2012-11-23 | KIO | [KIO 2468/12](https://www.saos.org.pl/judgments/200684) | Wyrok
 - 2019-01-31 | SO | [V Ka 1500/18](https://www.saos.org.pl/judgments/381836) | Uzasadnienie
 
-## art. 2 (35)
+## art. 2 (36)
 
 - 2010-11-04 | TK | [P 44/07](https://www.saos.org.pl/judgments/109723) | Wyrok ★
 - 2009-07-16 | TK | [K 36/08](https://www.saos.org.pl/judgments/108984) | Wyrok ★
@@ -26,6 +26,7 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 - 2015-02-18 | SN | [I CSK 64/14](https://www.saos.org.pl/judgments/168325) | Wyrok ★
 - 2007-06-06 | SN | [III SK 5/07](https://www.saos.org.pl/judgments/86047) | Wyrok ★
 - 2026-03-16 | SO | [I ACa 336/26](https://www.saos.org.pl/judgments/545919) | Wyrok
+- 2025-01-30 | SO | [I ACa 2578/23](https://www.saos.org.pl/judgments/555840) | Wyrok
 - 2023-03-09 | SO | [II AKa 272/22](https://www.saos.org.pl/judgments/500828) | Wyrok
 - 2019-07-26 | SO | [I AGa 39/19](https://www.saos.org.pl/judgments/393522) | Wyrok
 - 2017-06-13 | SO | [I ACa 496/16](https://www.saos.org.pl/judgments/320918) | Wyrok
@@ -65,7 +66,7 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 - 2014-05-13 | KIO | [KIO 837/14](https://www.saos.org.pl/judgments/161170) | Wyrok
 - 2017-08-18 | SO | [II K 7/16](https://www.saos.org.pl/judgments/334249) | Wyrok
 
-## art. 5 (174)
+## art. 5 (175)
 
 - 2010-11-04 | TK | [P 44/07](https://www.saos.org.pl/judgments/109723) | Wyrok ★
 - 2008-06-12 | TK | [K 50/05](https://www.saos.org.pl/judgments/108550) | Wyrok ★
@@ -78,6 +79,7 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 - 2011-12-14 | SN | [I CSK 149/11](https://www.saos.org.pl/judgments/96538) | Wyrok ★
 - 2012-09-14 | SN | [I UZ 86/12](https://www.saos.org.pl/judgments/98966) | Postanowienie
 - 2012-02-10 | SN | [II CNP 64/11](https://www.saos.org.pl/judgments/97098) | Postanowienie
+- 2026-09-21 | SO | [I AGa 149/25](https://www.saos.org.pl/judgments/554285) | Wyrok
 - 2025-04-09 | SO | [I AGa 364/24](https://www.saos.org.pl/judgments/532977) | Wyrok
 - 2023-11-20 | SO | [I ACa 1193/23](https://www.saos.org.pl/judgments/493442) | Wyrok
 - 2023-10-27 | SO | [I ACa 151/23](https://www.saos.org.pl/judgments/493674) | Wyrok
@@ -309,7 +311,7 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 - 2017-08-23 | SO | [X GC 491/17](https://www.saos.org.pl/judgments/320473) | Zarządzenie
 - 2016-07-06 | SO | [II K 650/14](https://www.saos.org.pl/judgments/233526) | Uzasadnienie
 
-## art. 8 (105)
+## art. 8 (106)
 
 - 2008-06-12 | TK | [K 50/05](https://www.saos.org.pl/judgments/108550) | Wyrok ★
 - 2006-12-21 | SN | [III CZP 127/06](https://www.saos.org.pl/judgments/84876) | Uchwała ★
@@ -318,6 +320,7 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 - 2007-05-29 | SN | [V CSK 44/07](https://www.saos.org.pl/judgments/86002) | Wyrok ★
 - 2012-09-14 | SN | [I UZ 86/12](https://www.saos.org.pl/judgments/98966) | Postanowienie
 - 2006-02-10 | SN | [III CZP 1/06](https://www.saos.org.pl/judgments/84082) | Postanowienie
+- 2026-09-21 | SO | [I AGa 149/25](https://www.saos.org.pl/judgments/554285) | Wyrok
 - 2025-04-09 | SO | [I AGa 364/24](https://www.saos.org.pl/judgments/532977) | Wyrok
 - 2022-10-28 | SO | [I AGa 332/21](https://www.saos.org.pl/judgments/479698) | Wyrok
 - 2022-10-10 | SO | [I AGa 151/20](https://www.saos.org.pl/judgments/494902) | Wyrok
@@ -459,7 +462,7 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 - 2014-06-25 | SO | [XII Ga 64/14](https://www.saos.org.pl/judgments/61790) | Wyrok
 - 2016-12-28 | SO | [V Ka 939/16](https://www.saos.org.pl/judgments/267460) | Uzasadnienie
 
-## art. 15 (114)
+## art. 15 (115)
 
 - 2010-11-04 | TK | [P 44/07](https://www.saos.org.pl/judgments/109723) | Wyrok ★
 - 2009-03-10 | TK | [P 80/08](https://www.saos.org.pl/judgments/109058) | Wyrok ★
@@ -478,6 +481,7 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 - 2015-02-18 | SN | [I CSK 64/14](https://www.saos.org.pl/judgments/168325) | Wyrok ★
 - 2013-02-14 | SN | [II CSK 351/12](https://www.saos.org.pl/judgments/100705) | Wyrok ★
 - 2009-01-29 | SN | [I KZP 28/08](https://www.saos.org.pl/judgments/89539) | Postanowienie
+- 2025-04-17 | SO | [III AUa 940/24](https://www.saos.org.pl/judgments/553686) | Wyrok
 - 2025-02-12 | SO | [III AUa 1013/24](https://www.saos.org.pl/judgments/544595) | Wyrok
 - 2024-06-27 | SO | [II AKa 2/24](https://www.saos.org.pl/judgments/518258) | Wyrok
 - 2024-05-16 | SO | [III AUa 14/24](https://www.saos.org.pl/judgments/504744) | Wyrok
@@ -576,10 +580,11 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 - 2017-12-04 | SO | [III Ca 1000/17](https://www.saos.org.pl/judgments/323678) | Uzasadnienie
 - 2016-03-16 | SO | [IV W 1440/15](https://www.saos.org.pl/judgments/224185) | Uzasadnienie
 
-## art. 16 (2)
+## art. 16 (3)
 
 - 2016-10-13 | SO | [II AKa 97/16](https://www.saos.org.pl/judgments/276131) | Wyrok
 - 2018-03-13 | SO | [XVII Ka 1579/17](https://www.saos.org.pl/judgments/338519) | Wyrok
+- 2026-09-07 | SO | [III Ca 1915/25](https://www.saos.org.pl/judgments/552229) | Uzasadnienie
 
 ## art. 17 (5)
 
@@ -598,7 +603,7 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 - 2012-08-17 | SO | [I ACa 430/12](https://www.saos.org.pl/judgments/990) | Wyrok
 - 2016-11-30 | SO | [I C 1263/14](https://www.saos.org.pl/judgments/268303) | Wyrok
 
-## art. 19 (109)
+## art. 19 (111)
 
 - 2010-11-04 | TK | [P 44/07](https://www.saos.org.pl/judgments/109723) | Wyrok ★
 - 2008-06-12 | TK | [K 50/05](https://www.saos.org.pl/judgments/108550) | Wyrok ★
@@ -673,6 +678,7 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 - 2011-02-01 | KIO | [KIO 106/11](https://www.saos.org.pl/judgments/117463) | Wyrok
 - 2011-01-07 | KIO | [KIO 2765/10](https://www.saos.org.pl/judgments/117349) | Wyrok
 - 2016-04-19 | SO | [II AKa 12/16](https://www.saos.org.pl/judgments/312826) | Uzasadnienie
+- 2026-07-06 | SO | [II K 683/25](https://www.saos.org.pl/judgments/550864) | Wyrok
 - 2024-08-02 | SO | [II Ca 1346/23](https://www.saos.org.pl/judgments/522896) | Wyrok
 - 2020-10-14 | SO | [II K 622/19](https://www.saos.org.pl/judgments/430156) | Wyrok
 - 2018-12-31 | SO | [II K 805/17](https://www.saos.org.pl/judgments/413903) | Wyrok
@@ -698,6 +704,7 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 - 2013-11-15 | SO | [II Ca 2042/12](https://www.saos.org.pl/judgments/33130) | Wyrok
 - 2013-01-15 | SO | [IV Ka 704/12](https://www.saos.org.pl/judgments/4923) | Wyrok
 - 2011-04-27 | KIO | [KIO 792/11](https://www.saos.org.pl/judgments/117971) | Postanowienie
+- 2026-07-06 | SO | [II K 683/25](https://www.saos.org.pl/judgments/550865) | Uzasadnienie
 - 2024-04-11 | SO | [XIII Ga 801/23](https://www.saos.org.pl/judgments/514698) | Zarządzenie
 - 2022-09-22 | SO | [III Ca 1476/21](https://www.saos.org.pl/judgments/489579) | Uzasadnienie
 - 2019-06-26 | SO | [II C 1286/18](https://www.saos.org.pl/judgments/386867) | Uzasadnienie
@@ -759,7 +766,7 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 - 2018-07-05 | SO | [VII Ua 48/18](https://www.saos.org.pl/judgments/375009) | Wyrok
 - 2018-05-14 | SO | [VIII Pa 16/18](https://www.saos.org.pl/judgments/342625) | Zarządzenie
 
-## art. 29 (83)
+## art. 29 (86)
 
 - 2010-11-04 | TK | [P 44/07](https://www.saos.org.pl/judgments/109723) | Wyrok ★
 - 2008-06-12 | TK | [K 50/05](https://www.saos.org.pl/judgments/108550) | Wyrok ★
@@ -798,6 +805,7 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 - 2016-03-31 | SO | [I ACa 859/15](https://www.saos.org.pl/judgments/251189) | Wyrok
 - 2016-02-29 | SO | [VI ACa 596/15](https://www.saos.org.pl/judgments/216999) | Wyrok
 - 2016-02-09 | SO | [I ACa 604/15](https://www.saos.org.pl/judgments/250180) | Wyrok
+- 2015-12-22 | SO | [I ACa 771/15](https://www.saos.org.pl/judgments/548807) | Wyrok
 - 2015-12-15 | SO | [I ACa 478/15](https://www.saos.org.pl/judgments/195813) | Wyrok
 - 2015-11-27 | SO | [I ACa 434/15](https://www.saos.org.pl/judgments/199882) | Wyrok
 - 2015-10-29 | SO | [I ACa 147/15](https://www.saos.org.pl/judgments/181149) | Wyrok
@@ -825,6 +833,7 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 - 2012-11-06 | SO | [VI ACa 678/12](https://www.saos.org.pl/judgments/3199) | Wyrok
 - 2012-10-02 | SO | [I ACa 359/12](https://www.saos.org.pl/judgments/7064) | Wyrok
 - 2008-04-07 | KIO | [KIO/UZP 254/08](https://www.saos.org.pl/judgments/112554) | Wyrok
+- 2026-07-06 | SO | [II K 683/25](https://www.saos.org.pl/judgments/550864) | Wyrok
 - 2023-09-28 | SO | [V GC 296/23](https://www.saos.org.pl/judgments/510159) | Wyrok
 - 2020-02-11 | SO | [I C 1814/19](https://www.saos.org.pl/judgments/413111) | Wyrok
 - 2018-11-05 | SO | [VI Ka 251/19](https://www.saos.org.pl/judgments/434298) | Wyrok
@@ -842,6 +851,7 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 - 2016-08-18 | SO | [VI Cz 1072/16](https://www.saos.org.pl/judgments/241036) | Postanowienie
 - 2016-07-07 | SO | [VI Cz 796/16](https://www.saos.org.pl/judgments/233614) | Postanowienie
 - 2014-12-12 | SO | [II Ca 863/14](https://www.saos.org.pl/judgments/132540) | Postanowienie
+- 2026-07-06 | SO | [II K 683/25](https://www.saos.org.pl/judgments/550865) | Uzasadnienie
 - 2016-07-06 | SO | [II K 650/14](https://www.saos.org.pl/judgments/233526) | Uzasadnienie
 - 2015-09-28 | SO | [X GC 651/13](https://www.saos.org.pl/judgments/189052) | Uzasadnienie
 
@@ -888,7 +898,7 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 
 - 2005-03-09 | TK | [K 36/04](https://www.saos.org.pl/judgments/107191) | Postanowienie ★
 
-## art. 41 (131)
+## art. 41 (134)
 
 - 2007-01-25 | SN | [III CZP 95/06](https://www.saos.org.pl/judgments/85078) | Uchwała ★
 - 2015-02-11 | TK | [Ts 101/14](https://www.saos.org.pl/judgments/206887) | Postanowienie ★
@@ -900,6 +910,9 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 - 2014-02-07 | SN | [SDI 35/13](https://www.saos.org.pl/judgments/104367) | Postanowienie
 - 2013-08-13 | SN | [V KO 23/13](https://www.saos.org.pl/judgments/102629) | Postanowienie
 - 2012-02-10 | SN | [II CNP 64/11](https://www.saos.org.pl/judgments/97098) | Postanowienie
+- 2026-04-13 | SO | [I ACa 1187/25](https://www.saos.org.pl/judgments/552028) | Wyrok
+- 2025-12-17 | SO | [I ACa 2774/22](https://www.saos.org.pl/judgments/556817) | Wyrok
+- 2025-03-14 | SO | [I ACa 2408/22](https://www.saos.org.pl/judgments/556812) | Wyrok
 - 2023-11-20 | SO | [I ACa 1193/23](https://www.saos.org.pl/judgments/493442) | Wyrok
 - 2021-03-10 | SO | [I ACa 1078/19](https://www.saos.org.pl/judgments/438003) | Wyrok
 - 2020-09-21 | SO | [V ACa 668/19](https://www.saos.org.pl/judgments/424676) | Wyrok
@@ -1031,10 +1044,11 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 - 2018-10-11 | SO | [II K 355/18](https://www.saos.org.pl/judgments/360133) | Wyrok
 - 2017-11-20 | SO | [IV Ka 930/17](https://www.saos.org.pl/judgments/318960) | Wyrok
 
-## art. 43 (61)
+## art. 43 (63)
 
 - 2005-03-09 | TK | [K 36/04](https://www.saos.org.pl/judgments/107191) | Postanowienie ★
 - 2025-10-30 | SO | [V ACa 641/25](https://www.saos.org.pl/judgments/540867) | Wyrok
+- 2022-02-24 | SO | [I AGa 107/21](https://www.saos.org.pl/judgments/556614) | Wyrok
 - 2022-01-28 | SO | [V ACa 516/19](https://www.saos.org.pl/judgments/527345) | Wyrok
 - 2020-07-15 | SO | [V AGa 55/20](https://www.saos.org.pl/judgments/428532) | Wyrok
 - 2020-02-14 | SO | [I AGa 556/18](https://www.saos.org.pl/judgments/415462) | Wyrok
@@ -1089,6 +1103,7 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 - 2011-01-10 | KIO | [KIO 2795/10](https://www.saos.org.pl/judgments/117371) | Postanowienie
 - 2010-05-24 | KIO | [KIO 811/10](https://www.saos.org.pl/judgments/115902) | Postanowienie
 - 2015-08-21 | SO | [I Ns 50/15](https://www.saos.org.pl/judgments/213809) | Postanowienie
+- 2026-05-21 | SO | [VI Ka 1157/25](https://www.saos.org.pl/judgments/552673) | Uzasadnienie
 - 2023-05-05 | SO | [III Ca 2306/21](https://www.saos.org.pl/judgments/506200) | Uzasadnienie
 - 2020-12-22 | SO | [II C 573/17](https://www.saos.org.pl/judgments/433725) | Uzasadnienie
 - 2020-11-19 | SO | [III Ca 1604/19](https://www.saos.org.pl/judgments/437733) | Uzasadnienie
@@ -1355,7 +1370,7 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 - 2016-07-22 | SO | [I C 287/16](https://www.saos.org.pl/judgments/372410) | Wyrok
 - 2016-02-15 | SO | [V Ka 661/15](https://www.saos.org.pl/judgments/204767) | Uzasadnienie
 
-## art. 88 (60)
+## art. 88 (61)
 
 - 2008-11-05 | TK | [SK 79/06](https://www.saos.org.pl/judgments/108674) | Wyrok ★
 - 2006-09-19 | TK | [K 7/05](https://www.saos.org.pl/judgments/107581) | Wyrok ★
@@ -1388,6 +1403,7 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 - 2014-05-15 | SO | [I ACa 1632/13](https://www.saos.org.pl/judgments/76029) | Wyrok
 - 2023-06-23 | SO | [II AKa 45/22](https://www.saos.org.pl/judgments/501133) | Uzasadnienie
 - 2022-09-28 | SO | [II AKa 213/21](https://www.saos.org.pl/judgments/477800) | Uzasadnienie
+- 2026-07-06 | SO | [II K 683/25](https://www.saos.org.pl/judgments/550864) | Wyrok
 - 2025-07-29 | SO | [II K 77/24](https://www.saos.org.pl/judgments/547685) | Wyrok
 - 2025-04-25 | SO | [II K 91/23](https://www.saos.org.pl/judgments/540931) | Wyrok
 - 2024-09-30 | SO | [II K 503/23](https://www.saos.org.pl/judgments/537090) | Wyrok
@@ -1471,10 +1487,11 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 
 - 2007-11-26 | TK | [P 24/06](https://www.saos.org.pl/judgments/108110) | Wyrok ★
 
-## art. 96 (7)
+## art. 96 (8)
 
 - 2007-07-02 | TK | [Ts 124/07](https://www.saos.org.pl/judgments/108318) | Postanowienie ★
 - 2020-02-14 | SO | [VII AGa 1764/18](https://www.saos.org.pl/judgments/412396) | Wyrok
+- 2026-04-02 | SO | [II AKa 234/25](https://www.saos.org.pl/judgments/553137) | Uzasadnienie
 - 2021-02-03 | SO | [I C 1451/20](https://www.saos.org.pl/judgments/433395) | Wyrok
 - 2014-09-24 | SO | [IV K 237/13](https://www.saos.org.pl/judgments/127659) | Wyrok
 - 2012-12-20 | SO | [V Pa 195/12](https://www.saos.org.pl/judgments/3731) | Wyrok
@@ -1533,7 +1550,7 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 - 2014-10-13 | SO | [III Ca 1226/14](https://www.saos.org.pl/judgments/73983) | Uzasadnienie
 - 2014-10-13 | SO | [III Ca 1225/14](https://www.saos.org.pl/judgments/73982) | Uzasadnienie
 
-## art. 103 (73)
+## art. 103 (75)
 
 - 2010-11-04 | TK | [P 44/07](https://www.saos.org.pl/judgments/109723) | Wyrok ★
 - 2022-05-25 | SO | [VII AGa 703/20](https://www.saos.org.pl/judgments/482198) | Wyrok
@@ -1569,6 +1586,7 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 - 2009-01-15 | KIO | [KIO/UZP 1514/08](https://www.saos.org.pl/judgments/113609) | Wyrok
 - 2019-04-24 | SO | [II AKa 130/18](https://www.saos.org.pl/judgments/397054) | Uzasadnienie
 - 2015-07-10 | SO | [II AKa 216/14](https://www.saos.org.pl/judgments/313145) | Uzasadnienie
+- 2025-12-10 | SO | [II W 426/25](https://www.saos.org.pl/judgments/549235) | Wyrok
 - 2024-09-09 | SO | [II W 1525/24](https://www.saos.org.pl/judgments/523748) | Wyrok
 - 2021-01-18 | SO | [II K 86/19](https://www.saos.org.pl/judgments/454457) | Wyrok
 - 2020-11-05 | SO | [IV Ka 704/20](https://www.saos.org.pl/judgments/442512) | Wyrok
@@ -1595,6 +1613,7 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 - 2014-09-24 | SO | [IV K 237/13](https://www.saos.org.pl/judgments/127659) | Wyrok
 - 2014-08-19 | SO | [IV Ka 614/14](https://www.saos.org.pl/judgments/62244) | Wyrok
 - 2013-05-28 | SO | [IV Ka 230/13](https://www.saos.org.pl/judgments/13222) | Wyrok
+- 2025-12-10 | SO | [II W 426/25](https://www.saos.org.pl/judgments/549234) | Zarządzenie
 - 2025-09-12 | SO | [II W 813/24](https://www.saos.org.pl/judgments/542376) | Zarządzenie
 - 2024-07-08 | SO | [VIII U 626/23](https://www.saos.org.pl/judgments/524031) | Uzasadnienie
 - 2024-04-16 | SO | [VIII U 502/23](https://www.saos.org.pl/judgments/513908) | Uzasadnienie
@@ -1618,7 +1637,7 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 
 - 2025-05-23 | SO | [II C 1005/20](https://www.saos.org.pl/judgments/531580) | Uzasadnienie
 
-## art. 106 (114)
+## art. 106 (115)
 
 - 2009-07-16 | TK | [K 36/08](https://www.saos.org.pl/judgments/108984) | Wyrok ★
 - 2008-06-12 | TK | [K 50/05](https://www.saos.org.pl/judgments/108550) | Wyrok ★
@@ -1691,6 +1710,7 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 - 2008-09-05 | KIO | [KIO/UZP 878/08](https://www.saos.org.pl/judgments/113074) | Wyrok
 - 2018-02-15 | SO | [II AKa 224/17](https://www.saos.org.pl/judgments/357361) | Uzasadnienie
 - 2012-10-25 | SO | [I ACa 527/12](https://www.saos.org.pl/judgments/3140) | Uzasadnienie
+- 2025-11-05 | SO | [II K 164/24](https://www.saos.org.pl/judgments/551401) | Wyrok
 - 2025-03-19 | SO | [II K 152/23](https://www.saos.org.pl/judgments/540080) | Wyrok
 - 2024-08-02 | SO | [II Ca 1346/23](https://www.saos.org.pl/judgments/522896) | Wyrok
 - 2022-06-27 | SO | [IV Ka 298/22](https://www.saos.org.pl/judgments/475362) | Wyrok
@@ -1739,9 +1759,10 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 
 - 2016-03-07 | SO | [II AKa 366/15](https://www.saos.org.pl/judgments/225001) | Wyrok
 
-## art. 108 (61)
+## art. 108 (63)
 
 - 2011-10-06 | SN | [V CSK 407/10](https://www.saos.org.pl/judgments/95936) | Wyrok ★
+- 2026-06-02 | SO | [II AKa 575/25](https://www.saos.org.pl/judgments/556051) | Wyrok
 - 2025-01-29 | SO | [II AKa 12/23](https://www.saos.org.pl/judgments/533111) | Wyrok
 - 2023-04-17 | SO | [I ACa 483/22](https://www.saos.org.pl/judgments/516263) | Wyrok
 - 2023-03-09 | SO | [II AKa 272/22](https://www.saos.org.pl/judgments/500828) | Wyrok
@@ -1794,6 +1815,7 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 - 2016-06-08 | SO | [IV K 110/16](https://www.saos.org.pl/judgments/233339) | Wyrok
 - 2016-04-19 | SO | [II K 334/15](https://www.saos.org.pl/judgments/221377) | Wyrok
 - 2016-04-15 | SO | [II K 650/14](https://www.saos.org.pl/judgments/233527) | Wyrok
+- 2026-07-06 | SO | [II K 683/25](https://www.saos.org.pl/judgments/550865) | Uzasadnienie
 - 2025-09-12 | SO | [II W 813/24](https://www.saos.org.pl/judgments/542376) | Zarządzenie
 - 2025-05-23 | SO | [II C 1005/20](https://www.saos.org.pl/judgments/531580) | Uzasadnienie
 - 2024-05-27 | SO | [II K 2686/22](https://www.saos.org.pl/judgments/502873) | Uzasadnienie
@@ -1868,12 +1890,13 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 - 2017-08-04 | SO | [II K 8/17](https://www.saos.org.pl/judgments/305568) | Wyrok
 - 2015-03-23 | SO | [III K 59/12](https://www.saos.org.pl/judgments/135427) | Uzasadnienie
 
-## art. 113 (60)
+## art. 113 (62)
 
 - 2007-12-11 | TK | [U 6/06](https://www.saos.org.pl/judgments/108507) | Wyrok ★
 - 2014-09-25 | TK | [Ts 7/13](https://www.saos.org.pl/judgments/160192) | Postanowienie ★
 - 2013-10-02 | TK | [Ts 7/13](https://www.saos.org.pl/judgments/160091) | Postanowienie ★
 - 2025-12-02 | SO | [III AUa 964/25](https://www.saos.org.pl/judgments/543466) | Wyrok
+- 2025-04-09 | SO | [III AUa 570/24](https://www.saos.org.pl/judgments/555653) | Wyrok
 - 2022-06-08 | SO | [III AUa 17/21](https://www.saos.org.pl/judgments/474076) | Wyrok
 - 2021-12-09 | SO | [III AUa 571/21](https://www.saos.org.pl/judgments/455883) | Wyrok
 - 2021-06-23 | SO | [III AUa 503/20](https://www.saos.org.pl/judgments/455947) | Wyrok
@@ -1911,6 +1934,7 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 - 2017-11-08 | SO | [VII Ka 840/17](https://www.saos.org.pl/judgments/324882) | Wyrok
 - 2017-06-19 | SO | [IV K 262/14](https://www.saos.org.pl/judgments/291554) | Wyrok
 - 2014-09-24 | SO | [IV K 237/13](https://www.saos.org.pl/judgments/127659) | Wyrok
+- 2026-07-20 | SO | [VIII U 2562/25](https://www.saos.org.pl/judgments/550498) | Uzasadnienie
 - 2025-11-26 | SO | [VIII U 2069/25](https://www.saos.org.pl/judgments/542494) | Uzasadnienie
 - 2025-10-30 | SO | [VIII U 1676/25](https://www.saos.org.pl/judgments/542826) | Uzasadnienie
 - 2025-08-07 | SO | [VIII U 404/25](https://www.saos.org.pl/judgments/535123) | Uzasadnienie
@@ -1981,9 +2005,10 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 - 2014-08-19 | SO | [IV Ka 614/14](https://www.saos.org.pl/judgments/62244) | Wyrok
 - 2020-10-30 | SO | [I C 259/19](https://www.saos.org.pl/judgments/431416) | Zarządzenie
 
-## art. 121 (1)
+## art. 121 (2)
 
 - 2026-03-16 | SO | [I ACa 336/26](https://www.saos.org.pl/judgments/545919) | Wyrok
+- 2025-01-30 | SO | [I ACa 2578/23](https://www.saos.org.pl/judgments/555840) | Wyrok
 
 ## art. 122 (2)
 
@@ -2169,6 +2194,10 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 
 - 2022-06-15 | SO | [VI W 1003/21](https://www.saos.org.pl/judgments/479756) | Wyrok
 
+## art. 203 (1)
+
+- 2026-06-02 | SO | [II AKa 575/25](https://www.saos.org.pl/judgments/556051) | Wyrok
+
 ## art. 282 (1)
 
 - 2021-06-24 | SO | [V ACa 48/21](https://www.saos.org.pl/judgments/447641) | Wyrok
@@ -2259,7 +2288,7 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 
 - 2012-11-23 | KIO | [KIO 2468/12](https://www.saos.org.pl/judgments/200684) | Wyrok
 
-## (ogólnie) (210)
+## (ogólnie) (211)
 
 - 2024-08-28 | SO | [I AGa 12/24](https://www.saos.org.pl/judgments/531513) | Wyrok
 - 2024-04-26 | SO | [I ACa 859/22](https://www.saos.org.pl/judgments/525488) | Wyrok
@@ -2387,6 +2416,7 @@ Orzeczenia powołujące: *Ustawa z dnia 11 marca 2004 r. o podatku od towarów i
 - 2018-05-14 | SO | [I AGa 64/18](https://www.saos.org.pl/judgments/391895) | Uzasadnienie
 - 2017-01-30 | SO | [II AKa 169/16](https://www.saos.org.pl/judgments/314365) | Uzasadnienie
 - 2016-06-16 | SO | [II AKa 201/15](https://www.saos.org.pl/judgments/364217) | Uzasadnienie
+- 2025-06-12 | SO | [V GC 186/24](https://www.saos.org.pl/judgments/555505) | Wyrok
 - 2024-07-25 | SO | [IV Ka 503/24](https://www.saos.org.pl/judgments/519499) | Wyrok
 - 2023-12-14 | SO | [II Ca 940/23](https://www.saos.org.pl/judgments/502295) | Wyrok
 - 2023-04-28 | SO | [II K 72/21](https://www.saos.org.pl/judgments/523199) | Wyrok

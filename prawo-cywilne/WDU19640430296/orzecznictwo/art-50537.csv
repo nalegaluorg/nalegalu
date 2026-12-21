@@ -5,6 +5,7 @@ saos_id|date|court|case_number|type|score|saos_url
 103096|2013-10-10|SN|III CZP 56/13|Uchwała|89|https://www.saos.org.pl/judgments/103096
 96453|2011-11-30|SN|III CZP 74/11|Uchwała|89|https://www.saos.org.pl/judgments/96453
 547555|2026-02-04|SO|I AGa 18/24|Wyrok|56|https://www.saos.org.pl/judgments/547555
+552177|2025-01-21|SO|I AGa 45/24|Wyrok|56|https://www.saos.org.pl/judgments/552177
 516484|2023-10-30|SO|I AGa 26/23|Wyrok|56|https://www.saos.org.pl/judgments/516484
 475615|2022-01-03|SO|I AGa 265/21|Wyrok|56|https://www.saos.org.pl/judgments/475615
 447511|2021-05-07|SO|VI ACa 729/20|Wyrok|56|https://www.saos.org.pl/judgments/447511
@@ -48,7 +49,9 @@ saos_id|date|court|case_number|type|score|saos_url
 8173|2013-03-26|SO|I ACz 252/13|Postanowienie|47|https://www.saos.org.pl/judgments/8173
 22207|2013-03-25|SO|I ACz 507/13|Postanowienie|47|https://www.saos.org.pl/judgments/22207
 2213|2012-02-29|SO|I ACz 331/12|Postanowienie|47|https://www.saos.org.pl/judgments/2213
+550054|2025-08-14|SO|V GC 131/25|Wyrok|40|https://www.saos.org.pl/judgments/550054
 529473|2025-06-25|SO|XIV C 527/22|Wyrok|40|https://www.saos.org.pl/judgments/529473
+550063|2025-06-16|SO|V GC 621/24|Wyrok|40|https://www.saos.org.pl/judgments/550063
 541257|2025-01-10|SO|V GC 473/24|Wyrok|40|https://www.saos.org.pl/judgments/541257
 546227|2024-11-27|SO|I Ca 268/24|Wyrok|40|https://www.saos.org.pl/judgments/546227
 535818|2024-11-22|SO|V GC 250/24|Wyrok|40|https://www.saos.org.pl/judgments/535818
@@ -181,6 +184,7 @@ saos_id|date|court|case_number|type|score|saos_url
 19140|2013-08-29|SO|VI Gz 221/13|Postanowienie|31|https://www.saos.org.pl/judgments/19140
 426035|2013-07-02|SO|I C 100/13|Postanowienie|31|https://www.saos.org.pl/judgments/426035
 142046|2013-06-17|SO|I Cz 440/13|Postanowienie|31|https://www.saos.org.pl/judgments/142046
+548026|2026-04-24|SO|I C 628/25|Zarządzenie|27|https://www.saos.org.pl/judgments/548026
 520640|2025-01-30|SO|II C 344/24|Uzasadnienie|27|https://www.saos.org.pl/judgments/520640
 522807|2025-01-13|SO|I C 618/24|Uzasadnienie|27|https://www.saos.org.pl/judgments/522807
 496213|2024-07-03|SO|I C 1628/23|Zarządzenie|27|https://www.saos.org.pl/judgments/496213

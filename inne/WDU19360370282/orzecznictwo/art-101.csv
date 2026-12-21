@@ -22,8 +22,10 @@ saos_id|date|court|case_number|type|score|saos_url
 83382|2005-05-05|SN|III CK 520/04|Wyrok|78|https://www.saos.org.pl/judgments/83382
 81911|2003-03-14|SN|V CKN 1785/00|Wyrok|78|https://www.saos.org.pl/judgments/81911
 80858|2001-09-20|SN|II CKN 271/99|Wyrok|78|https://www.saos.org.pl/judgments/80858
+554351|2026-04-14|SO|I AGa 104/25|Wyrok|56|https://www.saos.org.pl/judgments/554351
 546258|2025-12-22|SO|I ACa 2671/22|Wyrok|56|https://www.saos.org.pl/judgments/546258
 546678|2025-12-19|SO|I AGa 158/23|Wyrok|56|https://www.saos.org.pl/judgments/546678
+551226|2025-11-28|SO|I ACa 450/25|Wyrok|56|https://www.saos.org.pl/judgments/551226
 546013|2025-04-01|SO|I AGa 140/24|Wyrok|56|https://www.saos.org.pl/judgments/546013
 531965|2024-11-15|SO|I ACa 641/23|Wyrok|56|https://www.saos.org.pl/judgments/531965
 528106|2024-10-25|SO|I AGa 87/23|Wyrok|56|https://www.saos.org.pl/judgments/528106
@@ -335,6 +337,7 @@ saos_id|date|court|case_number|type|score|saos_url
 500431|2024-09-02|SO|II AKa 109/24|Uzasadnienie|42|https://www.saos.org.pl/judgments/500431
 455651|2021-11-24|SO|II AKa 39/21|Uzasadnienie|42|https://www.saos.org.pl/judgments/455651
 468562|2020-03-09|SO|I ACa 812/19|Uzasadnienie|42|https://www.saos.org.pl/judgments/468562
+549849|2026-02-18|SO|XIV C 1330/22|Wyrok|40|https://www.saos.org.pl/judgments/549849
 547496|2025-10-03|SO|I Ca 301/25|Wyrok|40|https://www.saos.org.pl/judgments/547496
 531801|2025-04-17|SO|II Ca 48/24|Wyrok|40|https://www.saos.org.pl/judgments/531801
 531828|2025-02-25|SO|II Ca 2351/23|Wyrok|40|https://www.saos.org.pl/judgments/531828
@@ -477,6 +480,7 @@ saos_id|date|court|case_number|type|score|saos_url
 33530|2013-11-20|SO|XII Ga 375/13|Wyrok|40|https://www.saos.org.pl/judgments/33530
 178537|2013-06-12|SO|I C 884/12|Wyrok|40|https://www.saos.org.pl/judgments/178537
 139423|2013-04-12|SO|II C 653/10|Wyrok|40|https://www.saos.org.pl/judgments/139423
+553380|2026-09-30|SO|III Ca 323/26|Uzasadnienie|27|https://www.saos.org.pl/judgments/553380
 536379|2025-04-17|SO|II C 2260/22|Uzasadnienie|27|https://www.saos.org.pl/judgments/536379
 522225|2024-11-05|SO|I C 813/24|Uzasadnienie|27|https://www.saos.org.pl/judgments/522225
 541324|2024-08-05|SO|III Ca 1954/23|Uzasadnienie|27|https://www.saos.org.pl/judgments/541324

@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2024-10-01 |
 | Data wydania | 2024-10-21 |
-| Ostatnia zmiana | 2024-10-23 |
+| Ostatnia zmiana | 2026-12-01 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001562) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2024/1562/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 6 kwietnia 1990 r. o Policji (Dz. U. z 2024 r. poz. 145, 1006, 1089, 1222, 1248 i 1473) wprowadza się następujące zmiany:

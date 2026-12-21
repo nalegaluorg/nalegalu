@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1991-07-20 |
 | Data wydania | 1991-08-29 |
-| Ostatnia zmiana | 2026-01-07 |
+| Ostatnia zmiana | 2026-12-07 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19910770335) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1991/335/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -82,7 +82,10 @@ source: pdf
     - **e)** rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 1272/2008 z dnia 16 grudnia 2008 r. w sprawie klasyfikacji, oznakowania i pakowania substancji i mieszanin, zmieniającego i uchylającego dyrektywy 67/548/EWG i 1999/45/WE oraz zmieniającego rozporządzenie (WE) nr 1907/2006 (Dz. Urz. UE L 353 z 31.12.2008, str. 1, z późn. zm.) – w zakresie zagrożeń dla środowiska;
 
 - **12a)** wykonywanie zadań wynikających z rozporządzenia Parlamentu Europejskiego i Rady (UE) nr 995/2010 z dnia 20 października 2010 r. ustanawiającego obowiązki podmiotów wprowadzających do obrotu drewno i produkty z drewna (Dz. Urz. UE L 295 z 12.11.2010, str. 23);
-- **13)** wykonywanie zadań dotyczących przeprowadzania kontroli przestrzegania przepisów ustawy z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych (Dz. U. z 2023 r. poz. 589 i 2029) w zakresie emisji gazów cieplarnianych objętych systemem oraz szacowanie wielkości emisji gazów cieplarnianych z instalacji lub z operacji lotniczej, o którym mowa w art. 87 ust. 4 i art. 88 ust. 1 tej ustawy;
+- **13)** wykonywanie zadań, o których mowa w przepisach ustawy z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych (Dz. U. z 2025 r. poz. 1685 i 1863 oraz z 2026 r. poz. 1157), w zakresie:
+    - **a)** przeprowadzania kontroli w zakresie emisji gazów cieplarnianych objętych systemem i mechanizmem CORSIA oraz
+    - **b)** szacowania wielkości emisji z instalacji, z operacji lotniczej, z operacji CORSIA oraz skutków innych niż emisja dwutlenku węgla (CO );
+
 - **13a)** przeprowadzanie kontroli, o której mowa w art. 168a ust. 1 pkt 1 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska;
 - **14)** wykonywanie pomiarów wielkości emisji oraz poziomu substancji lub energii występujących w środowisku;
 - **15)** (uchylony)
@@ -213,8 +216,8 @@ source: pdf
 1a. Wykonywanie zadań Inspekcji Ochrony Środowiska w zakresie:
 
 - **1)** prowadzenia państwowego monitoringu środowiska oraz prowadzenia działalności laboratoryjnej,
-- **2)** prowadzenia działań edukacyjnych dla innych organów i podmiotów korzystających ze środowiska z zakresu korzystania ze środowiska,
-- **3)** wykonywania zadań, o których mowa w art. 5 ust. 1 pkt 2 ustawy z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych – należy do Głównego Inspektora Ochrony Środowiska.
+- **2)** prowadzenia działań edukacyjnych dla innych organów i podmiotów korzystających ze środowiska z zakresu korzystania ze środowiska
+- **3)** (uchylony) – należy do Głównego Inspektora Ochrony Środowiska.
 
 2. Główny Inspektor Ochrony Środowiska w zakresie zadań określonych w art. 2 ust. 1 współpracuje z:
 
@@ -623,15 +626,15 @@ source: pdf
 
 1. Koszty analiz i wykonywania pomiarów, w tym pobierania próbek, na podstawie których stwierdzono naruszenie wymagań ochrony środowiska, ponoszą jednostki organizacyjne lub osoby fizyczne, których działalność jest źródłem naruszania tych wymagań.
 
-1a. Koszty oszacowania wielkości emisji z instalacji albo z operacji lotniczej, o którym mowa w ustawie z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych, ponosi prowadzący instalację albo operator statku powietrznego.
+1a. Koszty oszacowania wielkości emisji z instalacji, z operacji lotniczej, z operacji CORSIA albo skutków innych niż emisja dwutlenku węgla (CO ), o którym mowa w ustawie z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych, ponosi prowadzący instalację, operator statku powietrznego albo operator CORSIA.
 
-2. Wysokość kosztów, o których mowa w ust. 1 i 1a, ustala, w drodze decyzji, organ Inspekcji Ochrony Środowiska stwierdzający naruszenie wymagań ochrony środowiska albo dokonujący oszacowania wielkości emisji z instalacji albo z operacji lotniczej.
+2. Wysokość kosztów, o których mowa w ust. 1 i 1a, ustala, w drodze decyzji, organ Inspekcji Ochrony Środowiska stwierdzający naruszenie wymagań ochrony środowiska albo dokonujący oszacowania wielkości emisji z instalacji, z operacji lotniczej, z operacji CORSIA albo skutków innych niż emisja dwutlenku węgla (CO ).
 
 3. Minister właściwy do spraw klimatu, w porozumieniu z ministrem właściwym do spraw finansów publicznych, kierując się potrzebą zapewnienia proporcjonalności kosztów, określi, w drodze rozporządzenia, warunki i sposób ustalania kosztów ponoszonych w związku z prowadzeniem:
 
 - **1)** kontroli przestrzegania wymagań ochrony środowiska;
 - **2)** (uchylony)
-- **3)** szacowania wielkości emisji z instalacji albo z operacji lotniczej, o którym mowa w ustawie z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych.
+- **3)** szacowania wielkości emisji z instalacji, z operacji lotniczej, z operacji CORSIA albo skutków innych niż emisja dwutlenku węgla (CO ), o którym mowa w ustawie z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych.
 
 **Art. 18a.** (uchylony)
 

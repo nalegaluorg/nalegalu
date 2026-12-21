@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 9 maja 1996 r. o wykonywaniu mandatu posła i senatora.*
 
 Łącznie: **136** orzeczeń
-(pominięto 16 orzeczeń sądów rejonowych)
+(pominięto 17 orzeczeń sądów rejonowych)
 
 ## art. 1 (1)
 

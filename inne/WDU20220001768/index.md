@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2022-08-05 |
 | Data wydania | 2022-08-23 |
-| Ostatnia zmiana | 2024-03-14 |
+| Ostatnia zmiana | 2026-08-19 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20220001768) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2022/1768/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 23 października 2018 r. o Rządowym Funduszu Rozwoju Dróg (Dz. U. z 2022 r. poz. 505, 655 i 1561) wprowadza się następujące zmiany:
@@ -46,11 +46,11 @@ source: pdf
 - **3)** w art. 4:
     - **a)** w ust. 1 po pkt 2b dodaje się pkt 2c i 2d w brzmieniu: „2c) budowie, przebudowie lub remoncie dojazdów do terminali intermodalnych lub budowie, przebudowie lub remoncie dojazdów do stref, zwane dalej „zadaniami dojazdowymi”;
 
-- **2d)** budowie, przebudowie, remoncie dróg wojewódzkich lub poprawie bezpieczeństwa niechronionych uczestników ruchu, polegające w szczególności na budowie, przebudowie lub remoncie dróg dla pieszych, dróg dla pieszych i rowerów, dróg dla rowerów, przejść dla pieszych, przejazdów dla rowerów, peronów przystankowych wraz z dojściami do tych peronów na drogach wojewódzkich, zwane dalej „zadaniami wojewódzkimi”;”,
+- **2d)** budowie, przebudowie, remoncie dróg wojewódzkich lub poprawie bezpieczeństwa niechronionych uczestników ruchu, polegające w szczególności na budowie, przebudowie lub remoncie dróg dla pieszych, dróg dla pieszych i rowerów, dróg dla rowerów, przejść dla pieszych, przejazdów dla rowerów, peronów przystankowych wraz z dojściami do tych peronów na drogach wojewódzkich, zwane dalej „zadaniami wojewódzkimi”;”, 1 pkt 1–2a i 2c w zakresie zadań dojazdowych do stref, oraz w pkt 2d i 3”;
     - **b)** ust. 1a otrzymuje brzmienie: „1a. W ramach realizacji zadań powiatowych i gminnych mogą być w szczególności dofinansowane zadania mające na celu wyłącznie poprawę bezpieczeństwa niechronionych uczestników ruchu, polegające w szczególności na budowie, przebudowie lub remoncie dróg dla pieszych, dróg dla pieszych i rowerów, dróg dla rowerów, przejść dla pieszych, przejazdów dla rowerów, peronów przystankowych wraz z dojściami do tych peronów.”,
     - **c)** po ust. 1a dodaje się ust. 1b w brzmieniu: „1b. W ramach realizacji zadań powiatowych i gminnych mogą być w szczególności dofinansowane zadania polegające wyłącznie na remoncie dróg powiatowych lub gminnych.”,
-    - **d)** w ust. 4 wyrazy „ust. 1 pkt 1–2b” zastępuje się wyrazami „ust. 1 pkt 1–2b i 2c w zakresie zadań dojazdowych do stref, oraz w pkt 2d”,
-    - **e)** w ust. 7 wyrazy „ust. 1 pkt 1–2a i 3” zastępuje się wyrazami „ust. 1 pkt 1–2a i 2c w zakresie zadań dojazdowych do stref, oraz w pkt 2d i 3”;
+    - **d)** w ust. 4 wyrazy „ust. 1 pkt 1–2b” zastępuje się wyrazami „ust. 1 pkt 1– 2b i 2c w zakresie zadań dojazdowych do stref, oraz w pkt 2d”,
+    - **e)** w ust. 7 wyrazy „ust. 1 pkt 1–2a i 3” zastępuje się wyrazami „ust.
 
 - **4)** w art. 5:
     - **a)** w ust. 1 pkt 6 otrzymuje brzmienie: „6) odsetek z tytułu oprocentowania środków Funduszu oraz odsetek od lokat okresowo wolnych środków Funduszu;”,
@@ -62,7 +62,7 @@ source: pdf
 
 10. Bank nie może zaciągać kredytów i pożyczek oraz emitować obligacji na rzecz Funduszu.”;
 
-- **5)** w art. 6 ust. 1 otrzymuje brzmienie: „1. Minister właściwy do spraw budżetu, na wniosek ministra właściwego do spraw transportu, przekazuje Funduszowi skarbowe papiery wartościowe na dofinansowanie zadań, o których mowa w art. 4 ust. 1 pkt 1–2d.”;
+- **5)** w art. 6 ust. 1 otrzymuje brzmienie: „1. Minister właściwy do spraw budżetu, na wniosek ministra właściwego do spraw transportu, przekazuje Funduszowi skarbowe papiery wartościowe na dofinansowanie zadań, o których mowa w art. 4 ust. 1 pkt 1– 2d.”;
 - **6)** w art. 7 w ust. 1:
     - **a)** po pkt 2b dodaje się pkt 2c i 2d w brzmieniu: „2c) dofinansowanie zadań dojazdowych;
 
@@ -164,8 +164,8 @@ source: pdf
     - **a)** ust. 2 otrzymuje brzmienie: „2. Wysokość dofinansowania ustala się, biorąc pod uwagę wskaźnik dochodów podatkowych jednostki samorządu terytorialnego danego rodzaju, o którym mowa w art. 20 ust. 4 i art. 22 ust. 4 ustawy z dnia 13 listopada 2003 r. o dochodach jednostek samorządu terytorialnego (Dz. U. z 2021 r. poz. 1672, z późn. zm. ), pomnożony przez liczbę mieszkańców tej jednostki, pomniejszony o wpłaty danej jednostki samorządu terytorialnego, o których mowa odpowiednio w art. 29 i art. 30 tej ustawy, i powiększony o przysługujące danej jednostce samorządu terytorialnego część wyrównawczą i część równoważącą subwencji ogólnej, podzielony przez liczbę mieszkańców tej jednostki, w stosunku do sumy wskaźników dochodów podatkowych jednostek samorządu terytorialnego danego rodzaju pomnożonych przez liczbę mieszkańców tych jednostek w skali kraju, pomniejszonych o sumę wpłat jednostek samorządu terytorialnego danego rodzaju, o których mowa w art. 29 i art. 30 tej ustawy, i powiększonych o sumę przysługujących im części wyrównawczych i równoważących subwencji ogólnej, podzielonych przez liczbę mieszkańców jednostek samorządu terytorialnego danego rodzaju.”,
     - **b)** w ust. 3 pkt 1 otrzymuje brzmienie: „1) część wyrównawcza i część równoważąca subwencji ogólnej oraz wpłaty do budżetu państwa ustalone na rok bazowy;”;
 
-- **16)** w art. 16a:
-    - **a)** ust. 5 otrzymuje brzmienie: „5. Kwotę dochodów podatkowych podregionu, o których mowa w ust. 4, oblicza się jako sumę wskaźników dochodów podatkowych gmin, o których mowa w art. 20 ust. 4 ustawy z dnia 13 listopada 2003 r. o dochodach jednostek samorządu terytorialnego, pomnożonych przez liczbę mieszkańców tych gmin oraz wskaźników dochodów podatkowych powiatów, o których mowa w art. 22 ust. 4 tej ustawy, pomnożonych przez liczbę mieszkańców tych powiatów.”,
+- **16)** w art. 16a: o dochodach jednostek samorządu terytorialnego, pomnożonych przez liczbę mieszkańców tych gmin oraz wskaźników dochodów podatkowych powiatów, o których mowa w art. 22 ust. 4 tej ustawy, pomnożonych przez liczbę mieszkańców tych powiatów.”,
+    - **a)** ust. 5 otrzymuje brzmienie: „5. Kwotę dochodów podatkowych podregionu, o których mowa w ust. 4, oblicza się jako sumę wskaźników dochodów podatkowych gmin, o których mowa w art. 20 ust. 4 ustawy z dnia 13 listopada 2003 r.
     - **b)** ust. 7 otrzymuje brzmienie: „7. Średni dochód gmin i powiatów na mieszkańca kraju oblicza się, dzieląc kwotę dochodów podatkowych wszystkich podregionów, o której mowa w ust. 5, przez liczbę ludności wszystkich gmin w kraju.”,
     - **c)** ust. 9 otrzymuje brzmienie: „9. Podstawę wyliczenia średnich dochodów gmin i powiatów, o których mowa w ust. 2, stanowi liczba mieszkańców zamieszkałych na obszarze danej jednostki samorządu terytorialnego, według stanu na dzień 31 grudnia roku poprzedzającego rok bazowy, ustalona przez Prezesa Głównego Urzędu Statystycznego do dnia 31 maja roku bazowego.”;
 
@@ -335,7 +335,7 @@ source: pdf
 
 1. Minister właściwy do spraw transportu zawiera z właściwą jednostką samorządu terytorialnego umowę o udzielenie dofinansowania zadania dojazdowego przeznaczonego do dofinansowania ze środków Funduszu zgodnie z art. 36l ust. 6.
 
-2. Do umowy, o której mowa w ust. 1, przepisy art. 28 ust. 1a–3 i 4–6 stosuje się odpowiednio.
+2. Do umowy, o której mowa w ust. 1, przepisy art. 28 ust. 1a–3 i 4– 6 stosuje się odpowiednio.
 
 3. Do dofinansowania udzielonego na zadanie dojazdowe przepisy art. 29 ust. 1 i 2, art. 30 i art. 31 ust. 1–10, 12 i 13 stosuje się odpowiednio, przy czym ilekroć w tych przepisach jest mowa o wojewodzie, rozumie się przez to ministra właściwego do spraw transportu.
 
@@ -434,7 +434,7 @@ source: pdf
 
 1. Minister właściwy do spraw transportu zawiera z właściwą jednostką samorządu terytorialnego umowę o udzielenie dofinansowania zadania wojewódzkiego przeznaczonego do dofinansowania ze środków Funduszu zgodnie z art. 36r ust. 6.
 
-2. Do umowy, o której mowa w ust. 1, przepisy art. 28 ust. 1a–3 i 4–6 stosuje się odpowiednio.
+2. Do umowy, o której mowa w ust. 1, przepisy art. 28 ust. 1a–3 i 4– 6 stosuje się odpowiednio.
 
 3. Do dofinansowania udzielonego na zadanie wojewódzkie przepisy art. 29 ust. 1 i 2, art. 30 i art. 31 ust. 1–10, 12 i 13 stosuje się odpowiednio, przy czym ilekroć w tych przepisach jest mowa o wojewodzie, rozumie się przez to ministra właściwego do spraw transportu.
 
@@ -453,7 +453,7 @@ source: pdf
 
 - **1)** 1 mln zł w ramach programów ogólnokrajowych;
 - **2)** 50 tys. zł w ramach regionalnych programów radiowych.”;
-- **39)** w art. 39 ust. 5 otrzymuje brzmienie: „5. Do umowy, o której mowa w ust. 4, przepisy art. 28 ust. 2, 3 i 4–6 stosuje się odpowiednio.”;
+- **39)** w art. 39 ust. 5 otrzymuje brzmienie: „5. Do umowy, o której mowa w ust. 4, przepisy art. 28 ust. 2, 3 i 4– 6 stosuje się odpowiednio.”;
 - **40)** w art. 49:
     - **a)** w ust. 1 wyrazy „do dnia 31 grudnia 2028 r.” zastępuje się wyrazami „do dnia 31 grudnia 2030 r.”,
     - **b)** w ust. 2 wyrazy „poza rok 2028” zastępuje się wyrazami „poza rok 2030”;
@@ -587,7 +587,7 @@ source: pdf
     - **a)** ust. 1 otrzymuje brzmienie: „1. Widoczna z jezdni przez kierującego pojazdem reklama emitująca światło, umieszczona w pasie drogowym lub w odległości od zewnętrznej krawędzi jezdni, o której mowa w art. 43 ust. 1, musi spełniać wymagania określone w ust. 2.”,
     - **b)** uchyla się ust. 3 i 4.
 
-**Art. 4.** W ustawie z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2021 r. poz. 2351 oraz z 2022 r. poz. 88 i 1557) w art. 29 po ust. 5 dodaje się ust. 5a w brzmieniu: „5a. Jeżeli wykonywanie robót budowlanych, o których mowa w ust. 1‒4, wymaga uzyskania zgody na odstępstwo od przepisów techniczno-budowlanych, o której mowa w art. 9, inwestor występuje z wnioskiem o wydanie decyzji o pozwoleniu na budowę.”.
+**Art. 4.** W ustawie z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2021 r. poz. 2351 oraz z 2022 r. poz. 88 i 1557) w art. 29 po ust. 5 dodaje się ust. 5a w brzmieniu: „5a. Jeżeli wykonywanie robót budowlanych, o których mowa w ust. 1‒ 4, wymaga uzyskania zgody na odstępstwo od przepisów techniczno-budowlanych, o której mowa w art. 9, inwestor występuje z wnioskiem o wydanie decyzji o pozwoleniu na budowę.”.
 
 **Art. 5.** W ustawie z dnia 27 października 1994 r. o autostradach płatnych oraz o Krajowym Funduszu Drogowym (Dz. U. z 2022 r. poz. 659, 1079 i 1726) wprowadza się następujące zmiany:
 
@@ -613,8 +613,8 @@ source: pdf
 
 **Art. 7.** W ustawie z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (Dz. U. z 2022 r. poz. 988 i 1002) wprowadza się następujące zmiany:
 
-- **1)** w art. 2: z 2022 r. poz. 1693 i 1768);”,
-    - **a)** pkt 1 otrzymuje brzmienie: „1) droga – drogę w rozumieniu art. 4 pkt 2 ustawy z dnia 21 marca 1985 r. o drogach publicznych (Dz. U.
+- **1)** w art. 2:
+    - **a)** pkt 1 otrzymuje brzmienie: „1) droga – drogę w rozumieniu art. 4 pkt 2 ustawy z dnia 21 marca 1985 r. o drogach publicznych (Dz. U. z 2022 r. poz. 1693 i 1768);”,
     - **b)** w pkt 1a skreśla się wyrazy „(Dz. U. z 2021 r. poz. 1376 i 1595 oraz z 2022 r. poz. 32 i 655)”,
     - **c)** pkt 1b otrzymuje brzmienie: „1b) droga wewnętrzna – drogę wewnętrzną w rozumieniu art. 8 ust. 1 i 1 ustawy z dnia 21 marca 1985 r. o drogach publicznych;”,
     - **d)** uchyla się pkt 2,
@@ -811,7 +811,9 @@ source: pdf
 
 4. Minister właściwy do spraw transportu dokonuje zwrotu, o którym mowa w ust. 1, w terminie 7 dni od dnia otrzymania wniosku, o którym mowa w ust. 2.
 
-**Art. 19.** Decyzje ostateczne w sprawie obowiązku dokonywania przez spółki wpłat do Funduszu wydane przez ministra właściwego do spraw transportu przed dniem wejścia w życie niniejszej ustawy, w tym decyzje w sprawie odmowy stwierdzenia nadpłaty oraz decyzje w sprawie udzielenia interpretacji indywidualnej dotyczącej obowiązku dokonywania przez spółki wpłat do Funduszu wydane na podstawie art. 34 ust. 5 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2021 r. poz. 162 i 2105 oraz z 2022 r. poz. 24, 974 i 1570), wygasają z dniem wejścia w życie niniejszej ustawy. Przepisów art. 162 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2021 r. poz. 735, 1491 i 2052 oraz z 2022 r. poz. 1301) nie stosuje się.
+**Art. 19.** Decyzje ostateczne w sprawie obowiązku dokonywania przez spółki wpłat do Funduszu wydane przez ministra właściwego do spraw transportu przed dniem wejścia w życie niniejszej ustawy, w tym decyzje w sprawie odmowy stwierdzenia nadpłaty oraz decyzje w sprawie udzielenia interpretacji indywidualnej dotyczącej obowiązku dokonywania przez spółki wpłat do Funduszu wydane na podstawie art. 34 ust. 5 ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2021 r. poz. 162 i 2105 oraz z 2022 r. poz. 24, 974 i
+
+- **1570)** , wygasają z dniem wejścia w życie niniejszej ustawy. Przepisów art. 162 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2021 r. poz. 735, 1491 i 2052 oraz z 2022 r. poz. 1301) nie stosuje się.
 
 **Art. 20.** Do zmiany listy, o której mowa w art. 26 ust. 3 pkt 1 ustawy zmienianej w art. 1, zatwierdzonej przez Prezesa Rady Ministrów przed dniem wejścia w życie niniejszej ustawy, stosuje się przepis art. 26 ust. 6 ustawy zmienianej w art. 1 w brzmieniu nadanym niniejszą ustawą.
 
@@ -851,7 +853,7 @@ source: pdf
 
 4. W okresie od dnia 21 września 2022 r. do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 7 ust. 3a ustawy zmienianej w art. 7 w brzmieniu nadanym niniejszą ustawą nie jest wymagane oznakowanie drogi dla pieszych, której przeznaczenie dla pieszych jest oczywiste.
 
-**Art. 27.** Dotychczasowe przepisy wykonawcze wydane na podstawie art. 7 ust. 2 i 3 ustawy zmienianej w art. 7 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 7 ust. 3a ustawy zmienianej w art. 7 w brzmieniu nadanym niniejszą ustawą, jednak nie dłużej niż do dnia 20 września 2026 r., i mogą być w tym czasie zmieniane na podstawie tych przepisów w brzmieniu dotychczasowym.
+**Art. 27.** Dotychczasowe przepisy wykonawcze wydane na podstawie art. 7 ust. 2 i 3 ustawy zmienianej w art. 7 zachowują moc do dnia wejścia w życie przepisów wykonawczych wydanych na podstawie art. 7 ust. 3a ustawy zmienianej w art. 7 w brzmieniu nadanym niniejszą ustawą, jednak nie dłużej niż do dnia 31 grudnia 2028 r., i mogą być w tym czasie zmieniane na podstawie tych przepisów w brzmieniu dotychczasowym.
 
 **Art. 28.**
 

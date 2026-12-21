@@ -3,7 +3,7 @@
 Orzeczenia powołujące: *Ustawa z dnia 22 grudnia 2011 r. o zmianie niektórych ustaw związanych z realizacją ustawy budżetowej*
 
 Łącznie: **81** orzeczeń
-(pominięto 184 orzeczeń sądów rejonowych)
+(pominięto 193 orzeczeń sądów rejonowych)
 
 ## art. 22 (3)
 

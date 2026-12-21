@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1997-06-06 |
 | Data wydania | 1997-08-02 |
-| Ostatnia zmiana | 2026-07-06 |
+| Ostatnia zmiana | 2026-11-23 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19970880553) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1997/553/text.pdf) |
 
 ## CZĘŚĆ OGÓLNA
@@ -411,7 +411,11 @@ source: pdf
 
 § 1a. Sąd orzeka zakaz prowadzenia wszelkich pojazdów mechanicznych w razie skazania za przestępstwo określone w art. 177 § 2a, art. 178b, art. 178c § 1 pkt 2, art. 178d lub art. 180a.
 
-§ 2. Sąd orzeka, na okres nie krótszy niż 3 lata, zakaz prowadzenia wszelkich pojazdów albo pojazdów określonego rodzaju, jeżeli sprawca w czasie popełnienia przestępstwa wymienionego w § 1 był w stanie nietrzeźwości, pod wpływem środka odurzającego lub zbiegł z miejsca zdarzenia określonego w art. 173, art. 174 lub art. 177 lub po takim zdarzeniu, a przed poddaniem go przez uprawniony organ badaniu w celu ustalenia zawartości alkoholu lub środka odurzającego w organizmie, spożywał alkohol lub zażywał środek odurzający.
+§ 1b. Sąd orzeka, na okres niekrótszy niż 3 lata, zakaz prowadzenia wszelkich pojazdów albo pojazdów określonego rodzaju w razie skazania za przestępstwo określone w art. 173.
+
+§ 1c. Sąd orzeka zakaz prowadzenia wszelkich pojazdów albo pojazdów określonego rodzaju w razie skazania za przestępstwo określone w art. 174.
+
+§ 2. Sąd orzeka, na okres nie krótszy niż 3 lata, zakaz prowadzenia wszelkich pojazdów albo pojazdów określonego rodzaju, jeżeli sprawca w czasie popełnienia przestępstwa wymienionego w § 1 był w stanie nietrzeźwości, pod wpływem środka odurzającego lub zbiegł z miejsca zdarzenia określonego w art. 174 lub art. 177 lub po takim zdarzeniu, a przed poddaniem go przez uprawniony organ badaniu w celu ustalenia zawartości alkoholu lub środka odurzającego w organizmie, spożywał alkohol lub zażywał środek odurzający.
 
 § 3. Sąd orzeka zakaz prowadzenia wszelkich pojazdów mechanicznych dożywotnio w razie popełnienia przestępstwa określonego w art. 178a § 4 lub art. 244, jeżeli czyn sprawcy polegał na niezastosowaniu się do zakazu prowadzenia pojazdów mechanicznych lub jeżeli sprawca w czasie popełnienia przestępstwa określonego w art. 173, którego następstwem jest śmierć innej osoby lub ciężki uszczerbek na jej zdrowiu, albo w czasie popełnienia przestępstwa określonego w art. 177 § 2 lub 2a lub art. 355 § 2 był w stanie nietrzeźwości lub pod wpływem środka odurzającego lub zbiegł z miejsca zdarzenia, lub po takim zdarzeniu, a przed poddaniem go przez uprawniony organ badaniu w celu ustalenia zawartości alkoholu lub środka odurzającego w organizmie, spożywał alkohol lub zażywał środek odurzający, chyba że zachodzi wyjątkowy wypadek, uzasadniony szczególnymi okolicznościami.
 
@@ -491,7 +495,7 @@ source: pdf
 
 § 1. W razie skazania sprawcy za przestępstwo określone w art. 178a § 1 lub 4, art. 178c § 1 pkt 2, art. 178d lub art. 244, jeżeli czyn sprawcy polegał na niezastosowaniu się do zakazu prowadzenia pojazdów mechanicznych, a także wobec sprawcy określonego w art. 178 § 1 lub 1a sąd może orzec przepadek pojazdu mechanicznego prowadzonego przez sprawcę w ruchu lądowym, wodnym lub powietrznym.
 
-§ 1a. W razie skazania sprawcy za przestępstwo określone w art. 178a § 1 lub 4, art. 178c § 1 pkt 2 lub art. 178d, a także wobec sprawcy określonego w art. 178 § 1 lub 1a, jeśli zawartość alkoholu w organizmie sprawcy przestępstwa wynosiła co najmniej 1,5 promila we krwi lub 0,75 mg/dm3 w wydychanym powietrzu albo prowadziła do takiego stężenia, sąd orzeka przepadek pojazdu mechanicznego prowadzonego przez sprawcę w ruchu lądowym, wodnym lub powietrznym, chyba że zachodzi wyjątkowy wypadek, uzasadniony szczególnymi okolicznościami.
+§ 1a. W razie skazania sprawcy za przestępstwo określone w art. 178a § 1 lub 4, art. 178c § 1 pkt 2 lub art. 178d, a także wobec sprawcy określonego w art. 178 § 1 lub 1a, jeśli zawartość alkoholu w organizmie sprawcy przestępstwa wynosiła co najmniej 1,5 promila we krwi lub 0,75 mg/dm w wydychanym powietrzu albo prowadziła do takiego stężenia, sąd orzeka przepadek pojazdu mechanicznego prowadzonego przez sprawcę w ruchu lądowym, wodnym lub powietrznym, chyba że zachodzi wyjątkowy wypadek, uzasadniony szczególnymi okolicznościami.
 
 § 2. (uchylony)
 
@@ -540,7 +544,7 @@ source: pdf
 
 § 1. W razie skazania sprawcy za umyślne przestępstwo przeciwko życiu lub zdrowiu albo za inne przestępstwo umyślne, którego skutkiem jest śmierć człowieka, ciężki uszczerbek na zdrowiu, naruszenie czynności narządu ciała lub rozstrój zdrowia, sąd może orzec nawiązkę na rzecz Funduszu Pomocy Pokrzywdzonym oraz Pomocy Postpenitencjarnej.
 
-§ 2. W razie skazania sprawcy za umyślne przestępstwo przeciwko środowisku sąd orzeka, a w wypadku skazania sprawcy za nieumyślne przestępstwo przeciwko środowisku sąd może orzec, nawiązkę w wysokości od 10 000 do 10 000 000 złotych na rzecz Narodowego Funduszu Ochrony Środowiska i Gospodarki Wodnej, o którym mowa w art. 400 ust. 1 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2024 r. poz. 54, z późn. zm. ).
+§ 2. W razie skazania sprawcy za umyślne przestępstwo przeciwko środowisku sąd orzeka, a w wypadku skazania sprawcy za nieumyślne przestępstwo przeciwko środowisku sąd może orzec, nawiązkę w wysokości od 10 000 do 10 000 000 złotych na rzecz Narodowego Funduszu Ochrony Środowiska i Gospodarki Wodnej, o którym mowa w art. 400 ust. 1 ustawy z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz. U. z 2025 r. poz. 647, z późn. zm. ).
 
 § 2a. W przypadkach, o których mowa w art. 44a § 4–6, sąd może orzec nawiązkę w wysokości do 1 000 000 złotych na rzecz pokrzywdzonego lub Funduszu Pomocy Pokrzywdzonym oraz Pomocy Postpenitencjarnej.
 
@@ -769,7 +773,7 @@ source: pdf
 
 - **1)** sprawcy występku o charakterze chuligańskim,
 - **2)** sprawcy przestępstwa określonego w art. 178a § 4,
-- **3)** sprawcy przestępstwa określonego w art. 173 § 1 lub 3, art. 177 § 1–2a lub art. 355 § 1 lub 2, jeśli zawartość alkoholu w organizmie sprawcy przestępstwa wynosiła co najmniej 1,5 promila we krwi lub 0,75 mg/dm3 w wydychanym powietrzu albo prowadziła do takiego stężenia lub w czasie popełnienia przestępstwa obowiązywał sprawcę środek karny, o którym mowa w art. 39 pkt 3 – sąd może warunkowo zawiesić wykonanie kary jedynie w szczególnie uzasadnionych wypadkach.
+- **3)** sprawcy przestępstwa określonego w art. 173 § 1 lub 3, art. 177 § 1–2a lub art. 355 § 1 lub 2, jeśli zawartość alkoholu w organizmie sprawcy przestępstwa wynosiła co najmniej 1,5 promila we krwi lub 0,75 mg/dm w wydychanym powietrzu albo prowadziła do takiego stężenia lub w czasie popełnienia przestępstwa obowiązywał sprawcę środek karny, o którym mowa w art. 39 pkt 3 – sąd może warunkowo zawiesić wykonanie kary jedynie w szczególnie uzasadnionych wypadkach.
 
 **Art. 70.**
 
@@ -898,7 +902,7 @@ source: pdf
 
 § 1. Sąd może po upływie połowy okresu, na który orzeczono środki karne wymienione w art. 39 pkt 1–3, uznać je za wykonane, jeżeli skazany przestrzegał porządku prawnego, a środek karny był w stosunku do niego wykonywany przynajmniej przez rok.
 
-§ 2. Przepisu § 1 nie stosuje się, jeżeli środki karne wymienione w art. 39 pkt 2, 2a i 3 orzeczono na podstawie art. 41 § 1a albo art. 42 § 2.
+§ 2. Przepisu § 1 nie stosuje się, jeżeli środki karne wymienione w art. 39 pkt 2, 2a i 3 orzeczono na podstawie art. 41 § 1a, art. 42 § 2 lub gdy sprawca, wobec którego środek karny orzeczono na podstawie art. 42 § 1b, zbiegł z miejsca zdarzenia określonego w art. 173 lub po takim zdarzeniu, a przed poddaniem go przez uprawniony organ badaniu w celu ustalenia zawartości alkoholu lub środka odurzającego w organizmie, spożywał alkohol lub zażywał środek odurzający.
 
 § 2a. Jeżeli środek karny orzeczony został dożywotnio, sąd może uznać go za wykonany, jeżeli skazany przestrzegał porządku prawnego i nie zachodzi obawa ponownego popełnienia przestępstwa podobnego do tego, za które orzeczono środek karny, a środek karny był w stosunku do skazanego wykonywany przynajmniej przez 15 lat.
 
@@ -1254,7 +1258,7 @@ source: pdf
 
 § 14. Dokumentem jest każdy przedmiot lub inny zapisany nośnik informacji, z którym jest związane określone prawo, albo który ze względu na zawartą w nim treść stanowi dowód prawa, stosunku prawnego lub okoliczności mającej znaczenie prawne.
 
-§ 14a. Fakturą jest dokument, o którym mowa w art. 2 pkt 31 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2024 r. poz. 361, 852, 1473, 1721 i 1911 oraz z 2025 r. poz. 222).
+§ 14a. Fakturą jest dokument, o którym mowa w art. 2 pkt 31 ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2025 r. poz. 775, z późn. zm. ).
 
 § 15. W rozumieniu tego kodeksu za statek wodny uważa się także stałą platformę umieszczoną na szelfie kontynentalnym.
 
@@ -1828,7 +1832,7 @@ source: pdf
 
 § 1. Skazując sprawcę, który popełnił przestępstwo określone w art. 173 § 1 lub 2, art. 174, art. 177 § 1 lub 2a, art. 178c § 1 pkt 2 lub art. 178d, znajdując się w stanie nietrzeźwości lub pod wpływem środka odurzającego, lub zbiegł z miejsca zdarzenia, lub spożywał alkohol, lub zażywał środek odurzający po popełnieniu czynu określonego w art. 173 § 1 lub 2, art. 174, art. 177 § 1 lub 2a, art. 178c § 1 pkt 2 lub art. 178d, a przed poddaniem go przez uprawniony organ badaniu w celu ustalenia w organizmie zawartości alkoholu lub obecności środka odurzającego, sąd orzeka karę pozbawienia wolności przewidzianą za przypisane sprawcy przestępstwo w wysokości od dolnej granicy ustawowego zagrożenia zwiększonego o połowę do górnej granicy tego zagrożenia zwiększonego o połowę.
 
-§ 1a. Skazując sprawcę, który popełnił przestępstwo określone w art. 173 § 3 lub 4, art. 177 § 2 lub 2a, art. 178c § 1 pkt 2 lub art. 178d, w warunkach określonych w § 1, lub którego dotyczy wskazana w tym przepisie okoliczność, sąd orzeka karę pozbawienia wolności w wysokości:
+§ 1a. Skazując sprawcę, który popełnił przestępstwo o kreślone w art. 173 § 3 lub 4, art. 177 § 2 lub 2a, art. 178c § 1 pkt 2 lub art. 178d, w warunkach określonych w § 1, lub którego dotyczy wskazana w tym przepisie okoliczność, sąd orzeka karę pozbawienia wolności w wysokości:
 
 - **1)** nie niższej niż 3 lata, jeżeli następstwem wypadku jest ciężki uszczerbek na zdrowiu innej osoby albo następstwem katastrofy jest ciężki uszczerbek na zdrowiu wielu osób, do dwukrotności górnej granicy ustawowego zagrożenia;
 - **2)** nie niższej niż 5 lat, jeżeli następstwem czynu jest śmierć człowieka, do dwukrotności górnej granicy ustawowego zagrożenia w przypadku katastrofy, a 20 lat pozbawienia wolności w przypadku wypadku.
@@ -2578,6 +2582,20 @@ source: pdf
 
 § 2. Tej samej karze podlega, kto w celu popełnienia przestępstwa o charakterze terrorystycznym uczestniczy w szkoleniu mogącym umożliwić popełnienie takiego przestępstwa lub samodzielnie zapoznaje się z treściami, o których mowa w § 1.
 
+**Art. 255b.**
+
+§ 1. Kto, w celu osiągnięcia korzyści majątkowej lub osobistej, za pośrednictwem sieci teleinformatycznej publicznie rozpowszechnia treści przedstawiające:
+
+- **1)** popełnienie czynu zabronionego zagrożonego karą pozbawienia wolności, jeżeli przedmiotem zamachu jest dobro osobiste,
+- **2)** przemoc wobec zwierzęcia z naruszeniem przepisów ustawy,
+- **3)** poniżające traktowanie innej osoby, nawet za jej zgodą, podlega karze pozbawienia wolności do lat 3.
+
+§ 2. Tej samej karze podlega, kto, w celu osiągnięcia korzyści majątkowej lub osobistej, za pośrednictwem sieci teleinformatycznej publicznie rozpowszechnia treści mogące wywołać przekonanie, że przedstawiają zachowania określone w § 1.
+
+§ 3. Jeżeli treści określone w § 1 lub 2 przedstawiają małoletniego, sprawca podlega karze pozbawienia wolności od 3 miesięcy do lat 5.
+
+§ 4. Nie stanowi przestępstwa określonego w § 1–3 czyn podjęty w ramach działalności artystycznej, edukacyjnej, informacyjnej, prasowej lub naukowej albo w celu ochrony interesu publicznego.
+
 **Art. 256.**
 
 § 1. Kto publicznie propaguje nazistowski, komunistyczny, faszystowski lub inny totalitarny ustrój państwa lub nawołuje do nienawiści na tle różnic narodowościowych, etnicznych, rasowych, wyznaniowych albo ze względu na bezwyznaniowość, podlega karze pozbawienia wolności do lat 3.
@@ -2705,7 +2723,7 @@ source: pdf
 
 **Art. 269b.**
 
-§ 1. Kto wytwarza, pozyskuje, zbywa lub udostępnia innym osobom urządzenia lub programy komputerowe przystosowane do popełnienia przestępstwa określonego w art. 165 § 1 pkt 4, art. 267 § 3, art. 268a § 1 albo § 2 w związku z § 1, art. 269 § 1 lub 2, art. 269a, art. 270 § 1 albo art. 270a § 1, a także hasła komputerowe, kody dostępu lub inne dane umożliwiające nieuprawniony dostęp do informacji przechowywanych w systemie informatycznym, systemie teleinformatycznym lub sieci teleinformatycznej, podlega karze pozbawienia wolności od 3 miesięcy do lat 5.
+§ 1. Kto wytwarza, pozyskuje, zbywa lub udostępnia innym osobom urządzenia lub programy komputerowe przystosowane do popełnienia przestępstwa określonego w art. 165 § 1 pkt 4, art. 267 § 1–3, art. 268a § 1 albo § 2 w związku z § 1, art. 269 § 1 lub 2, art. 269a, art. 270 § 1 albo art. 270a § 1, a także hasła komputerowe, kody dostępu lub inne dane umożliwiające nieuprawniony dostęp do informacji przechowywanych w systemie informatycznym, systemie teleinformatycznym lub sieci teleinformatycznej, podlega karze pozbawienia wolności od 3 miesięcy do lat 5.
 
 § 1a. Nie popełnia przestępstwa określonego w § 1, kto działa wyłącznie w celu zabezpieczenia systemu informatycznego, systemu teleinformatycznego lub sieci teleinformatycznej przed popełnieniem przestępstwa wymienionego w tym przepisie albo opracowania metody takiego zabezpieczenia.
 

@@ -1,0 +1,74 @@
+---
+title: Rozporządzenie Ministra Pracy i Polityki Socjalnej z dnia 18 grudnia 1998 r. w sprawie szczegółowych zasad ustalania podstawy wymiaru składek na ubezpieczenia emerytalne i rentowe
+address: WDU19981611106
+eli: DU/1998/1106
+publisher: DU
+year: 1998
+pos: 1106
+act_type: Rozporządzenie
+status: akt posiada tekst jednolity
+domain: null
+source: pdf
+---
+
+# Dziennik Ustaw Nr 161 - 6448- Poz. 1106 MINISTRA PRACY I POLITYKI SOCJALNEJ z dnia 18 grudnia 1998 r.
+
+| Pole | Wartość |
+|---|---|
+| Adres publikacyjny | Dz.U. 1998 nr 161 poz. 1106 |
+| ISAP | WDU19981611106 |
+| Typ aktu | Rozporządzenie |
+| Status | akt posiada tekst jednolity |
+| W mocy | tak |
+| Data ogłoszenia | 1998-12-18 |
+| Ostatnia zmiana | 2025-03-14 |
+| Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19981611106) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1998/1106/text.pdf) |
+
+w sprawie zasad ustalania podstawy wymiaru na ubezpieczenia emerytalne i rentowe.
+Na podstawie art. 21 ustawy z dnia 13 zakresie oraz ekwiwalentów za 1998 r. o systemie (Dz. U. roboczej i za Nr 137, poz. 887) co zamiast roboczej,
+1. wymiaru na ubezpieczenia 9) ekwiwalenty za przy wykonywaniu emerytalne i rentowe, zwanych dalej sta pracy lub nowi przychód w rozumieniu przepisów o podatku do pracownika, chodowym od osób fizycznych, przez pra 10) ubioru (umundurowania), cowników u pracodawcy z zatrudnienia w ra którego do pracow mach stosunku pracy, z art. 18 ust. 2 nika, lub ekwiwalent za ten ubiór, ustawy z dnia 13 1998 r. o systemie (Dz. U. Nr 137, poz. 887), 11) finansowanych przez zwanej dalej oraz 2. ków pracownikom do bez prawa do ekwiwalentu z tego z
+2. Podstawy wymiaru nie niem profilaktycznych, o których mowa przychody: w pkt 6 - do nie mie
+1) nagrody jubileuszowe (gratyfikacje), które jednej czwartej wy zasad warunki ich przyznawania nagrodzenia za pracownikowi nie co 5 lat, 12) przyznawa
+2) odprawy w nych w formie rzeczowej lub w formie bonów to z na lub warowych do zakupu w sklepach
+3) odprawy, odszkodowania i rekompensaty i pod wa ne pracownikom z lub runkiem nie one wymianie na zania stosunku pracy, w tym z dze - do nie rocznie stosunku pracy z przyczyn po stronie pra kwoty, która z tego zwolniona od po codawcy, nieuzasadnionego lub niezgodnego datku dochodowego od osób fizycznych, z prawem wypowiedzenia umowy o lub roz 13) i ekwiwalenty za do celów jej bez wypowiedzenia, skrócenia okresu bowych samochodów lub innych loko jej wypowiedzenia, niewydania w terminie lub wy mocji nie pracodawcy - do dania pracy, nie kwoty, która z tego
+4) odszkodowania pracownikom zwolniona od podatku dochodowe po stosunku pracy, na podstawie go od osób fizycznych, umowy o zakazie konkurencji, o której mowa 14) kwota otrzymywana przez pracownika z wart. 101 Kodeksu pracy, zwrotu kosztów przeniesienia oraz za
+5) odprawy pracownikom do na zagospodarowanie i osiedlenie w zasadniczej wojskowej na podstawie z przeniesieniem - do nie art. 125 ustawy z dnia 21 listopada 1967 r. o po kwoty, która z tego wszechnym obrony Rzeczypospolitej zwolniona od podatku dochodowego od osób fi Polskiej (Dz. U. z 1992 r. Nr 4, poz. 16, Nr 40, zycznych, poz. 174 i Nr 54, poz. 254, z 1994 r. Nr 43, poz. 165, 15) z - do wy z 1996 r. Nr 7, poz. 44, Nr 10, poz. 56, Nr 106, w przepisach, z za poz. 496 i z 1997 r. Nr 6, poz. 31, Nr 28, poz. 153, pkt 17, Nr 80, poz. 495, Nr 88, poz. 554, Nr 121, poz. 770 16) wynagrodzenia pracowników zatrudnionych i Nr 141, poz. 944 oraz z 1998 r. Nr 146, poz. 961), za w polskich pracy, z
+6) rzeczowych oraz ekwiwalenty niem osób wymienionych wart. 18 ust. 12 ustawy, za te z przepisów diety cych i higieny pracy, w tym cej z poza granicami kra ków profilaktycznych wydawanych na podstawie ju, za pobytu, z tym art. 232 Kodeksu pracy, tak ustalony przychód tych osób stano
+7) jednorazowe odszkodowania z lub wymiaru nie uszczerbku na zdrowiu albo od kwoty wynagrodzenia, ci oraz za przedmioty utracone o którym mowa wart. 19 ust. 1 ustawy, wskutek wypadku przy pracy, od 17) dodatków dewizowych pracodawcy, nych pracownikom zatrudnionym na morskich
+8) ekwiwalentów za pranie i odzie statkach handlowych i rybackich - w odpo roboczej wykonywane przez pracownika we 75% dodatków, Dziennik Ustaw Nr 161 - 6449- Poz. 1106
+18) pracownikom z grody za wybitne sportowe, wykonywania pracy poza miejscem pracy ne zawodnikom ze lub miejscem zamieszkania: dodatki, 29) przyznanych zgodnie z ty za oraz strawne - do która nymi przepisami przez na podnosze z tego zwolniona od podatku docho nie kwalifikacji zawodowych i ogól dowego od osób fizycznych, nego pracownika, z
+19) finansowane ze przeznaczo otrzymywanych za czas urlopu szkoleniowego oraz nych na cele socjalne w ramach fun za czas z dnia pracy, duszu socjalnych, cych pracownikom lub pod
+20) z funduszu utworzonego kwalifikacje zawodowe w formach po na cele socjalno-bytowe na podstawie zbio zaszkol nych, rowego pracy u pracodawców, którzy nie 30) w naturze w postaci gruntu, funduszu socjalnych - do nie rocznie kwoty odpi 31) koszty przez z tytu su podstawowego, wart. 5 ust. 2 usta zawartych lub odnowionych przed dniem 9 lipca wy z dnia 4 marca 1994 r. o funduszu 1998 r. umów ubezpieczenia na na rzecz pra socjalnych (Dz. U. z 1996 r. Nr 70, cowników, ryzyk grup 1 oraz 3-5 poz. 335, Nr 118, poz. 561, Nr 139, poz. 647 i Nr 147, I wymienionego w do ustawy poz. 686, z 1997 r. Nr 82, poz. 518 i Nr 121, poz. 770 z dnia 28 lipca 1990 r. o ubezpieczenio oraz z 1998 r. Nr 75, poz. 486 i Nr 113, poz. 717). wej (Dz. U. z 1996 r. Nr 11, poz. 62, z 1997 r. Nr 43, poz. 272, Nr 88, poz. 554, Nr 107, poz. 685, Nr 121,
+21) urlopowe na podstawie poz. 769 i 770 i Nr 139, poz. 934 oraz z 1998 r.
+art. 3 ust. 4 ustawy w pkt 20 - do wy Nr 155, poz. 1015). umowy ubezpieczenia zo nie rocznie kwoty odpisu zawarte przed dniem w ustawy podstawowego w tej ustawie, o pracowniczych programach emerytalnych,
+22) zapomogi losowe w przypadku a uprawnionym do otrzymania nie indywidualnych losowych lub jest pracodawca, jak umowa ubezpiecze choroby, nia, w okresie lat od roku kalen
+23) na darzowego, w którym zawarto, wyklucza: oraz osób finanso a) kwoty wane przez pracy chronionej. na podsta od umowy, wie przepisów, z fundu b) pod zastaw szu rehabilitacji osób praw z umowy,
+24) wynagrodzenia, do których pracownik c) z wieku oznaczonego ma prawo w okresie pobierania wynagrodzenia w umowie, za czas do pracy, chorobo ubezpieczenie to co najmniej wego, w pracowników danego pracodawcy w dniu zawarcia zbiorowych pracy lub prze umowy ubezpieczenia, jednak do nie pisówo wynagradzaniu, one za na 7% okres pobierania tego wynagrodzenia lub podstawy wymiaru
+25) dodatki 80% chorobowy wy na ubezpieczenia na pra przez pracodawców - do kwoty nie prze cownika danego pracodawcy, z chorobowym 100% 32) koszty przez z tytu przychodu pracownika, zawartych lub odnowionych umów ubezpiecze wymiaru nia na na rzecz pracowników,
+26) materialne z zbioro grup ryzyk 1 oraz 3-5 I wymienionego w za wych pracy, regulaminów wynagradzania lub prze do ustawy z dnia 28 lipca 1990 r. o pisów o wynagradzaniu, a na upraw ubezpieczeniowej (Dz. U. z 1996 r. Nr 11, nieniu do zakupu po cenach detaliczne poz. 62 i z 1997 r. Nr 43, poz. 272, Nr 88, poz. 554, niektórych przedmiotów lub oraz Nr 107, poz. 685, Nr 121, poz. 769 i 770 i Nr 139, poz.
+korzystaniu z lub 934 oraz z 1998 r. Nr 115, poz. 1015). umowy nych przejazdów lokomocji, ubezpieczenia zawarte lub odnowione
+27) dodatkowe nie charakteru de przed dniem w ustawy o pracowni putatu przyznawane na podstawie przepisów czych programach emerytalnych, a uprawnionym szczególnych - kart np. ekwiwalent do otrzymania nie jest pracodawca, z zwrotu kosztów przejazdów urlo jak umowa ubezpieczenia w okresie przed powych, na pomoce naukowe dla przez pracownika 60 lat albo wcze dzieci, przyznawane z uroczy uzyskaniem przez niego stych dni, jak tradycyjne "barbórkowe", z emerytalnych lub do rento kiem nagród z wych z ubezpieczenia z niezdol uroczystych dni, do pracy wyklucza:
+28) nagrody za wyniki sportowe, przez klu a) kwoty . by sportowe i polskie sportowe, oraz na- od umowy, Dziennik Ustaw Nr 161 - 6450- Poz. 1106
+b) pod zastaw pracodawcy - cen stosowanych wobec in praw z umowy, nych odbiorców pracownicy,
+c) z wieku oznaczonego 2) przedmiotem rzeczy lub w umowie, zakupione przez - cen ich za warunki umowy ubezpieczenia na tak kupu, co najmniej pracowników da przedmiotem jest nego pracodawcy ma tym lokalu mieszkalnego: ubezpieczeniem, jednak do nie przekra na 7% prze a) dla lokali typu lokatorskiego podstawy wymiaru na i - w czynszu obo ubezpieczenia na pra dla tego lokalu w danej cownika u danego pracodawcy mieszkaniowej, albo b) dla lokali komunalnych - w czynszu wyznaczonego dla tego lokalu przez koszty poniesione przez na nabycie na rzecz pracowników jednostek uczestnictwa fundu c) dla lokali z wy szy powierniczych w rozumieniu ustawy z dnia 22 mienionych w lit. a), oraz domów marca 1991 r. - Prawo o publicznym obrocie pa - w czynszu pierami i funduszach powierni zasad i stawek dla miesz czych (Dz. U. z 1994 r. Nr 58, poz. 239, Nr 71, komunalnych na danym terenie, a w mia poz. 313 i Nr 121, poz. 591, z 1996 r. Nr 45, poz. 199, stach - w danej dzielnicy, Nr 75, poz. 357, Nr 106, poz. 496 i Nr 149, poz. 703 d) dla lokali w hotelach - w kosztu udo oraz z 1997 r. Nr 30, poz. 164, Nr 88, poz. 554 kumentowanego rachunkami wystawionymi i Nr 139, poz. 933) i funduszy inwestycyjnych w ro przez hotel.
+zumieniu ustawy z dnia 28 sierpnia 1997 r. o fundu szach inwestycyjnych (Dz. U. Nr 139, poz. 933), je 4. wymiaru przy umowa w sprawie nabywania tych jednostek chody pracownika w walutach obcych przeli uczestnictwa, zawarta towarzystwem fun cza na w sposób w przepisach o po duszy powierniczych lub funduszem inwestycyj datku dochodowym od osób fizycznych.
+nym, i pracownikiem w okresie przed 5. 1. Przepisy 1-4 stosuje odpowiednio przy przez pracownika wieku 60 lat albo ustalaniu podstawy wymiaru uzyskaniem przez niego emerytalnych lub do rento osób wych z ubezpieczenia z niezdol zawodowych, do pracy, wyklucza:
+a) umorzenie jednostek uczestnictwa funduszy funkcjonariuszy Policji, powierniczych i odkupie funkcjonariuszy Ochrony nia jednostek uczestnictwa funduszy inwesty funkcjonariuszy Granicznej, cyjnych nabytych za przeka zane przez pracy, funkcjonariuszy
+b) pod za funkcjonariuszy staw której przedmiotem jest osób w czasie odby umorzenie przez towarzystwo funduszy po wania kary pozbawienia lub tymczasowe wierniczych lub odkupienie jednostek uczest go aresztowania na podstawie skierowania do pra nictwa przez towarzystwo funduszy inwesty cy.
+cyjnych, a ponadto zawarta lub odnowiona przed 2. Przepisy 2-4 stosuje odpowiednio przy dniem w ustawy o pracowniczych ustalaniu podstawy wymiaru rolni programach emerytalnych i co najmniej czych produkcyjnych i rol pracowników danego pracodawcy ma niczych.
+zawarcia umowy.
+Tak koszty nabycia przez 6. zaprzestaje z powodu jednostek uczestnictwa przez ubezpieczonego w danym roku ka do nie na lendarzowym kwoty ograniczenia rocznej podstawy 7% pod wymiaru zwanej dalej ograniczenia", stawy wymiaru na ubezpieczenia spo w sposób w art. 19 ust. 10 usta na pracownika u danego wy, na podstawie: pracodawcy. 1) informacji uzyskanej z Spo zwanego dalej kwota
+3. w naturze ustala ograniczenia w ekwiwalentu go w przepisach o wynagradzaniu, a w razie ich braku: 2) dokumentacji
+1) przedmiotem rzeczy lub 7. W przypadku gdy z dokumentacji w zakres gospodarczej wynika, w danym przeDziennik Ustaw Nr 161 - 6451 - Poz. 1106 i 1107 kroczenie kwoty ograniczenia, oblicza i przeka cu, w którym przekroczenie kwoty ogranicze zuje na ubezpieczenia emerytalne i rentowe tyl nia. Przepisy 8 stosuje odpowiednio.
+ko od tej podstawy wymiaru która nie spowoduje przekroczenia kwoty ograniczenia. 10. W przypadku gdy ubezpieczony o którym mowa wart. 19 ust. 5 ustawy,
+8. zwraca obliczone i przekazane poda informacje niezgodne ze stanem faktycznym, tak od ponad ograniczenia w terminie 30 powstanie z na ubezpie dni od stwierdzenia przekroczenia. Po otrzymaniu czenia emerytalne i rentowe, jest on do zwrotu jest tego nie ubezpieczonemu przez niego na ubezpieczenie emerytalne i rentowe. 11. wchodzi w z dniem 1 stycznia 1999 r. i ma zastosowanie do na
+9. W przypadku gdy do otrzymania zwrotu ubezpieczenia emerytalne i rentowe, za dek uprawnionych jest kilku dzieli okres od dnia 1 stycznia 1999 r.
+i zwraca w takich w jakich w Minister Pracy i Polityki Socjalnej: L. Komotowski 1107 MINISTRA SPRAW I ADMINISTRACJI z dnia 16 grudnia 1998 r.
+w sprawie i warunków otrzymywania oraz innych cych policjantom skierowanym do lub na przeszkolenie albo studia w kraju.
+Na podstawie art. 122 ust. 1 ustawy z dnia 6 kwiet 2. Policjant, w razie egzaminu nia 1990 r. o Policji (Dz. U. Nr 30, poz. 179, z 1991 r. na studia stacjonarne, o których mowa w ust. 1, przed Nr 94, poz. 422 i Nr 107, poz. 461, z 1992 r. Nr 54, w Policji, otrzymuje za poz. 254, z 1994 r. Nr 53, poz. 214, z 1995 r. Nr 4, poz. 17, sadnicze w przewidzianej na stanowisku: Nr 34, poz. 163 i Nr 104, poz. 515, z 1996 r. Nr 59, 1) aplikanta - do czasu zawodowego poz. 269 i Nr 106, poz. 496, z 1997 r. Nr 28, poz. 153, Nr 80, poz. 499, Nr 88, poz. 554, Nr 106, poz. 680, przeszkolenia podstawowego, Nr 123, poz. 779 i Nr 141, poz. 943 oraz z 1998 r. Nr 106, 2) starszego aplikanta - w czasie przeszkolenia pod poz. 668) co oficerskiego.
+1. Policjantowi skierowanemu do na prze 3. Policjant, o którym mowa w ust. 2, w czasie od szkolenie albo na studia w kraju, zwanemu dalej "poli bywania studiów otrzymuje przewidziane cjantem", za okres zwolnienia od wykony na stanowisku policjanta.
+wania i za okres urlopu szkolenio wego oraz inne w wy 3. 1. Policjantowi, który odbywa poza miej i na warunkach w ustawie z dnia 6 scem zamieszkania lub przy kwietnia 1990 r. o Policji (Dz. U. Nr 30, poz. 179, z 1991 r. jak z na Nr 94, poz. 422 i Nr 107, poz. 461, z 1992 r. Nr 54, obszarze kraju, za czas przejazdu: poz. 254, z 1994 r. Nr 53, poz. 214, z 1995 r. Nr 4, poz. 17, 1) do miejsca odbywania nauki w celu jej Nr 34, poz. 163 i Nr 104, poz. 515, z 1996 r. Nr 59, poz. 269 i Nr 106, poz. 496, z 1997 r. Nr 28, poz. 153, 2) do miejsca po nauki.
+Nr 80, poz. 499, Nr 88, poz. 554, Nr 106, poz. 680, 2. Policjantowi, o którym mowa w 2 ust. 2 i 3, nie Nr 123, poz. 779 i Nr 141, poz. 943 oraz z 1998 r. Nr 106, od w ust. 1, poz. 668), z przepisów je po tygodni nauki zwrot nia.
+kosztów przejazdu w formie do miejsca
+2.1. Policjant otrzymuje w czasie odbywania stu go zamieszkania lub i z powrotem w diów stacjonarnych w resortu ceny biletu II klasy - z spraw i administracji lub w nieniem posiadanej ulgi - na odpo wojskowych na ostatnio wiednio: zajmowanym stanowisku, z powsta 1) 200 km - przejazd wynosi do 200 km, w tym czasie zmian na lub ma prawo do innych pie 2) 400 km - przejazd wynosi od 201 do 400 km, z ust. 2 i 3. 3) 600 km - przejazd wynosi od 401 do 600 km,
+

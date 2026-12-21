@@ -170,8 +170,7 @@ source: pdf
 
 **Art. 4.** W ustawie z dnia 12 września 2002 r. o portowych urządzeniach do odbioru odpadów oraz pozostałości ładunkowych ze statków (Dz. U. Nr 166, poz. 1361 oraz z 2004 r. Nr 96, poz. 959) wprowadza się następujące zmiany:
 
-- **1)** w art. 3 pkt 3 i 4 otrzymują brzmienie: „3) Konwencji MARPOL – oznacza to Międzynarodową konwencję o zapobieganiu zanieczyszczaniu morza przez statki, 1973 r., sporządzoną w Londynie dnia 2 listopada 1973 r., zmienioną Protokołem uzupełniającym sporządzonym w Londynie dnia 17 lutego 1978 r. (Dz. U. z 1987 r. Nr 17, poz. 101) oraz Protokołem uzupełniającym sporządzonym w Londynie dnia 26 września 1997 r. (Dz. U. z 2005 r. Nr 202, poz.
-- **1679)** ;
+- **1)** w art. 3 pkt 3 i 4 otrzymują brzmienie: „3) Konwencji MARPOL – oznacza to Międzynarodową konwencję o zapobieganiu zanieczyszczaniu morza przez statki, 1973 r., sporządzoną w Londynie dnia 2 listopada 1973 r., zmienioną Protokołem uzupełniającym sporządzonym w Londynie dnia 17 lutego 1978 r. (Dz. U. z 1987 r. Nr 17, poz. 101) oraz Protokołem uzupełniającym sporządzonym w Londynie dnia 26 września 1997 r. (Dz. U. z 2005 r. Nr 202, poz. 1679);
 - **4)** odpadach ze statków – oznacza to wszelkie zanieczyszczenia powstałe w czasie eksploatacji statku, wymienione w Załącznikach I, IV, V i VI Konwencji MARPOL, oraz odpady związane z ładunkiem, niebędące pozostałościami ładunkowymi, wymienione w wytycznych do wdrażania Załącznika V Konwencji MARPOL – do momentu przekazania ich do portowych urządzeń odbiorczych;”;
 - **2)** w art. 5 ust. 1 otrzymuje brzmienie: „1. Podmiot zarządzający portem lub przystanią morską jest obowiązany do zapewnienia statkom korzystającym z portu lub przystani morskiej dostępu na jego terenie do portowych urządzeń do odbioru odpadów ze statków oraz pozostałości ładunkowych w sposób i w zakresie określonym przepisami ustawy.”;
 - **3)** w art. 6:

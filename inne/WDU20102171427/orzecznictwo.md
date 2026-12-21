@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 24 września 2010 r. o ewidencji ludności*
 
-Łącznie: **30** orzeczeń
-(pominięto 48 orzeczeń sądów rejonowych)
+Łącznie: **31** orzeczeń
+(pominięto 51 orzeczeń sądów rejonowych)
 
 ## art. 6 (1)
 
@@ -66,13 +66,14 @@ Orzeczenia powołujące: *Ustawa z dnia 24 września 2010 r. o ewidencji ludnoś
 
 - 2022-03-03 | SO | [II K 461/21](https://www.saos.org.pl/judgments/472752) | Uzasadnienie
 
-## (ogólnie) (10)
+## (ogólnie) (11)
 
 - 2023-01-19 | SO | [I ACa 569/21](https://www.saos.org.pl/judgments/494332) | Wyrok
 - 2018-01-23 | SO | [I ACa 664/17](https://www.saos.org.pl/judgments/336286) | Wyrok
 - 2015-04-24 | SO | [VI ACa 1956/13](https://www.saos.org.pl/judgments/157177) | Wyrok
 - 2025-05-20 | SO | [II AKzw 365/25](https://www.saos.org.pl/judgments/527902) | Postanowienie
 - 2022-01-14 | SO | [I C 1854/18](https://www.saos.org.pl/judgments/491575) | Wyrok
+- 2026-07-17 | SO | [III Ca 80/26](https://www.saos.org.pl/judgments/553616) | Uzasadnienie
 - 2023-11-09 | SO | [VIII Pa 77/23](https://www.saos.org.pl/judgments/513031) | Uzasadnienie
 - 2023-05-04 | SO | [III Ca 2653/22](https://www.saos.org.pl/judgments/506442) | Uzasadnienie
 - 2021-07-26 | SO | [VIII Ua 13/21](https://www.saos.org.pl/judgments/451240) | Zarządzenie

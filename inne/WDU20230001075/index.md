@@ -22,9 +22,9 @@ source: pdf
 | Typ aktu | Obwieszczenie |
 | Status | obowiązujący |
 | W mocy | tak |
-| Data ogłoszenia | 2023-04-14 |
+| Data ogłoszenia | 2023-04-17 |
 | Data wydania | 2023-06-07 |
-| Ostatnia zmiana | 2026-03-30 |
+| Ostatnia zmiana | 2026-10-30 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230001075) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/1075/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -712,9 +712,5 @@ source: pdf
 
 **Art. 94.** Traci moc ustawa z dnia 24 kwietnia 1997 r. o zwalczaniu chorób zakaźnych zwierząt, badaniu zwierząt rzeźnych i mięsa oraz o Inspekcji Weterynaryjnej (Dz. U. z 1999 r. poz. 752, z późn. zm. ).
 
-**Art. 95.** Ustawa wchodzi w życie z dniem uzyskania przez Rzeczpospolitą Polską członkostwa w Unii Europejskiej , z wyjątkiem art. 92, który wchodzi w życie z dniem ogłoszenia .
-
-## Załączniki do ustawy z dnia 11 marca 2004 r.
-
-(Dz. U. z 2023 r. poz. 1035) Załącznik nr 1 (uchylony) Załącznik nr 2 (uchylony) Załącznik nr 3 (uchylony) Załącznik nr 4 (uchylony) Załącznik nr 5 (uchylony)
+**Art. 95.** Ustawa wchodzi w życie z dniem uzyskania przez Rzeczpospolitą Polską członkostwa w Unii Europejskiej , z wyjątkiem art. 92, który wchodzi w życie z dniem ogłoszenia . Załączniki do ustawy z dnia 11 marca 2004 r. (Dz. U. z 2023 r. poz. 1035) Załącznik nr 1 (uchylony) Załącznik nr 2 (uchylony) Załącznik nr 3 (uchylony) Załącznik nr 4 (uchylony) Załącznik nr 5 (uchylony)
 

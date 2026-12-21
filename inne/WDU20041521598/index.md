@@ -287,8 +287,7 @@ source: pdf
 - **1)** studenci szkół wyższych, o których mowa w ustawie z dnia 12 września 1990 r. o szkolnictwie wyższym (Dz.U. Nr 65, poz. 385, z późn. zm. ) oraz ustawie z dnia 26 czerwca 1997 r. o wyższych szkołach zawodowych (Dz.U. Nr 96, poz. 590, z późn. zm. ),
 - **2)** słuchacze i studenci Akademii Obrony Narodowej, Wojskowej Akademii Technicznej im. Jarosława Dąbrowskiego, Akademii Marynarki Wojennej im. Bohaterów Westerplatte, będący osobami cywilnymi,
 - **3)** słuchacze Szkoły Głównej Służby Pożarniczej, będący osobami cywilnymi,
-- **4)** uczestnicy studiów doktoranckich, o których mowa w ustawie z dnia 14 marca 2003 r. o stopniach naukowych i tytule naukowym oraz o stopniach i tytule w zakresie sztuki (Dz.U. Nr 65, poz.
-- **595)** - zwani dalej „studentami”.”;
+- **4)** uczestnicy studiów doktoranckich, o których mowa w ustawie z dnia 14 marca 2003 r. o stopniach naukowych i tytule naukowym oraz o stopniach i tytule w zakresie sztuki (Dz.U. Nr 65, poz. 595) - zwani dalej „studentami”.”;
 - **2)** w art. 6 ust. 2 otrzymuje brzmienie: „2. Pierwszeństwo w otrzymaniu pożyczki studenckiej lub kredytu studenckiego mają studenci o niskich dochodach na osobę w rodzinie.”;
 - **3)** w art. 7:
     - **a)** ust. 2 otrzymuje brzmienie: „2. Pożyczki studenckie i kredyty studenckie udzielane są na okres nie dłuższy niż okres studiów, przy czym okres ten nie może przekroczyć łącznie 6 lat, z zastrzeżeniem ust. 2a.”,

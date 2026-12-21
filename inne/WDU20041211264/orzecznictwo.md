@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 20 kwietnia 2004 r. o zmianie ustawy o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych oraz niektórych innych ustaw*
 
-Łącznie: **173** orzeczeń
+Łącznie: **174** orzeczeń
 (pominięto 38 orzeczeń sądów rejonowych)
 
 ## art. 1 (48)
@@ -163,8 +163,9 @@ Orzeczenia powołujące: *Ustawa z dnia 20 kwietnia 2004 r. o zmianie ustawy o e
 
 - 2014-12-18 | SN | [III UK 69/14](https://www.saos.org.pl/judgments/167715) | Wyrok ★
 
-## (ogólnie) (95)
+## (ogólnie) (96)
 
+- 2025-10-23 | SO | [III AUa 478/25](https://www.saos.org.pl/judgments/548227) | Wyrok
 - 2022-05-27 | SO | [III AUa 1100/22](https://www.saos.org.pl/judgments/472266) | Wyrok
 - 2022-03-17 | SO | [III AUa 706/21](https://www.saos.org.pl/judgments/464600) | Wyrok
 - 2019-04-09 | SO | [III AUa 938/17](https://www.saos.org.pl/judgments/388790) | Wyrok

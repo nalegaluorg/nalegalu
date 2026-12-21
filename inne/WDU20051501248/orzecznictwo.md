@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 1 lipca 2005 r. o zmianie ustawy o systemie ubezpieczeń społecznych oraz niektórych innych ustaw*
 
-Łącznie: **33** orzeczeń
+Łącznie: **34** orzeczeń
 (pominięto 7 orzeczeń sądów rejonowych)
 
 ## art. 2 (8)
@@ -38,8 +38,9 @@ Orzeczenia powołujące: *Ustawa z dnia 1 lipca 2005 r. o zmianie ustawy o syste
 - 2018-12-13 | SO | [III AUa 887/17](https://www.saos.org.pl/judgments/456975) | Wyrok
 - 2018-10-02 | SO | [III AUa 812/17](https://www.saos.org.pl/judgments/457593) | Wyrok
 
-## (ogólnie) (17)
+## (ogólnie) (18)
 
+- 2025-11-26 | SO | [III AUa 498/24](https://www.saos.org.pl/judgments/551507) | Wyrok
 - 2021-07-14 | SO | [III AUa 196/21](https://www.saos.org.pl/judgments/443160) | Wyrok
 - 2018-11-29 | SO | [III AUa 766/18](https://www.saos.org.pl/judgments/364254) | Wyrok
 - 2018-02-08 | SO | [III AUa 1468/17](https://www.saos.org.pl/judgments/332769) | Wyrok

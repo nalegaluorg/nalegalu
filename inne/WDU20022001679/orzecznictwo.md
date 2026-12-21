@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 10 października 2002 r. o minimalnym wynagrodzeniu za pracę.*
 
-Łącznie: **529** orzeczeń
-(pominięto 302 orzeczeń sądów rejonowych)
+Łącznie: **532** orzeczeń
+(pominięto 309 orzeczeń sądów rejonowych)
 
 ## art. 1 (5)
 
@@ -13,7 +13,7 @@ Orzeczenia powołujące: *Ustawa z dnia 10 października 2002 r. o minimalnym wy
 - 2017-09-15 | KIO | [KIO 1798/17](https://www.saos.org.pl/judgments/353337) | Wyrok
 - 2022-06-16 | SO | [I C 211/20](https://www.saos.org.pl/judgments/496730) | Uzasadnienie
 
-## art. 2 (245)
+## art. 2 (246)
 
 - 2005-01-10 | TK | [K 31/03](https://www.saos.org.pl/judgments/107183) | Wyrok ★
 - 2011-06-29 | TK | [P 42/09](https://www.saos.org.pl/judgments/110322) | Postanowienie ★
@@ -29,6 +29,7 @@ Orzeczenia powołujące: *Ustawa z dnia 10 października 2002 r. o minimalnym wy
 - 2014-10-01 | SN | [II KK 144/14](https://www.saos.org.pl/judgments/166855) | Postanowienie
 - 2014-07-16 | SN | [III KK 211/14](https://www.saos.org.pl/judgments/166398) | Postanowienie
 - 2014-07-08 | SN | [I PZ 11/14](https://www.saos.org.pl/judgments/166316) | Postanowienie
+- 2025-01-08 | SO | [I ACa 385/23](https://www.saos.org.pl/judgments/550236) | Wyrok
 - 2020-09-14 | SO | [I ACa 343/20](https://www.saos.org.pl/judgments/429303) | Wyrok
 - 2020-08-04 | SO | [VII AGa 768/19](https://www.saos.org.pl/judgments/427330) | Wyrok
 - 2020-05-28 | SO | [I AGa 103/19](https://www.saos.org.pl/judgments/417926) | Wyrok
@@ -560,6 +561,10 @@ Orzeczenia powołujące: *Ustawa z dnia 10 października 2002 r. o minimalnym wy
 
 - 2015-06-25 | SN | [II KK 129/15](https://www.saos.org.pl/judgments/242817) | Wyrok ★
 
+## art. 142 (1)
+
+- 2025-02-05 | SO | [I ACa 1911/23](https://www.saos.org.pl/judgments/555817) | Wyrok
+
 ## art. 183 (1)
 
 - 2009-01-07 | SN | [III PK 43/08](https://www.saos.org.pl/judgments/89426) | Wyrok ★
@@ -580,7 +585,7 @@ Orzeczenia powołujące: *Ustawa z dnia 10 października 2002 r. o minimalnym wy
 
 - 2019-07-19 | SO | [VIII Ua 40/19](https://www.saos.org.pl/judgments/391218) | Uzasadnienie
 
-## (ogólnie) (136)
+## (ogólnie) (137)
 
 - 2026-01-26 | SO | [I AGa 142/24](https://www.saos.org.pl/judgments/547471) | Wyrok
 - 2025-05-21 | SO | [III AUa 817/24](https://www.saos.org.pl/judgments/537941) | Wyrok
@@ -640,6 +645,7 @@ Orzeczenia powołujące: *Ustawa z dnia 10 października 2002 r. o minimalnym wy
 - 2012-05-16 | SO | [II AKa 119/12](https://www.saos.org.pl/judgments/135922) | Wyrok
 - 2012-02-29 | SO | [I ACa 96/12](https://www.saos.org.pl/judgments/5551) | Wyrok
 - 2012-02-02 | SO | [III AUa 1553/11](https://www.saos.org.pl/judgments/1645) | Wyrok
+- 2024-12-09 | SO | [III AUa 1038/24](https://www.saos.org.pl/judgments/550341) | Uzasadnienie
 - 2026-03-18 | SO | [VII U 1538/24](https://www.saos.org.pl/judgments/545342) | Wyrok
 - 2025-01-29 | SO | [VII U 1226/23](https://www.saos.org.pl/judgments/522856) | Wyrok
 - 2024-12-23 | SO | [IV Ka 1102/24](https://www.saos.org.pl/judgments/526439) | Wyrok

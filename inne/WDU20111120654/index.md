@@ -24,8 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2011-04-15 |
 | Data wydania | 2011-06-01 |
-| Wejście w życie | 2011-07-01 |
-| Ostatnia zmiana | 2026-04-10 |
+| Ostatnia zmiana | 2026-12-03 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20111120654) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2011/654/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne
@@ -564,11 +563,25 @@ source: pdf
 
 **Art. 27a.**
 
-1. Podmiot wykonujący działalność leczniczą, na wniosek ministra właściwego do spraw zdrowia, przekazuje, w terminie i w sposób przez niego wskazany, zbiorcze dane dotyczące osób zatrudnionych w tym podmiocie obejmujące liczbę osób zatrudnionych, informację o wysokości ich wynagrodzeń, w tym wynagrodzeń zasadniczych, jeżeli dotyczy, oraz dodatków, wymiarze czasu pracy, tytułach zawodowych, zajmowanych stanowiskach, formie zatrudnienia, posiadanych specjalizacjach, jeżeli dotyczy, oraz posiadanym lub wymaganym wykształceniu.
+1. Podmiot wykonujący działalność leczniczą, na wniosek ministra właściwego do spraw zdrowia, gromadzi oraz przekazuje, w terminie i w sposób przez niego wskazany, dane dotyczące osób zatrudnionych w tym podmiocie obejmujące:
 
-2. Minister właściwy do spraw zdrowia przetwarza dane, o których mowa w ust. 1, w celu zapewnienia równego dostępu do świadczeń zdrowotnych.
+- **1)** liczbę tych osób;
+- **2)** dane osoby zatrudnionej:
+    - **a)** numer PESEL, a w przypadku jego braku – rodzaj, serię i numer dokumentu potwierdzającego tożsamość takiej osoby,
+    - **b)** numer prawa wykonywania zawodu – w przypadku osób, którym nadano ten numer,
+    - **c)** informację o wysokości wynagrodzenia, w tym wynagrodzenia zasadniczego, stawek godzinowych, jeżeli dotyczy, oraz dodatków,
+    - **d)** wymiar czasu pracy,
+    - **e)** tytuły zawodowe, jeżeli posiada,
+    - **f)** zajmowane stanowisko,
+    - **g)** formę zatrudnienia,
+    - **h)** posiadane specjalizacje, jeżeli dotyczy,
+    - **i)** wymagane na zajmowanym stanowisku wykształcenie.
 
-3. Minister właściwy do spraw zdrowia może wskazać Narodowy Fundusz Zdrowia lub jednostkę podległą ministrowi właściwemu do spraw zdrowia właściwą w zakresie systemów informacyjnych w ochronie zdrowia jako podmiot, do którego są przekazywane dane, o których mowa w ust. 1. Narodowy Fundusz Zdrowia i ta jednostka przetwarzają te dane.
+2. Minister właściwy do spraw zdrowia przetwarza dane, o których mowa w ust. 1, w celu zapewnienia równego dostępu do świadczeń zdrowotnych, prowadzenia prac analitycznych i prognostycznych związanych z realizacją świadczeń opieki zdrowotnej oraz kontroli przestrzegania zasad legalności, gospodarności, rzetelności i celowości finansowania udzielanych świadczeń opieki zdrowotnej.
+
+3. Minister właściwy do spraw zdrowia może wskazać we wniosku, o którym mowa w ust. 1, Narodowy Fundusz Zdrowia lub jednostkę podległą ministrowi właściwemu do spraw zdrowia właściwą w zakresie systemów informacyjnych w ochronie zdrowia jako podmiot, do którego są przekazywane dane, o których mowa w ust. 1. Narodowy Fundusz Zdrowia i ta jednostka przetwarzają te dane zgodnie z celami, o których mowa w ust. 2.
+
+4. Minister właściwy do spraw zdrowia może wskazać we wniosku, o którym mowa w ust. 1, Agencję Oceny Technologii Medycznych i Taryfikacji jako podmiot, do którego są przekazywane dane, o których mowa w ust. 1. Agencja Oceny Technologii Medycznych i Taryfikacji przetwarza te dane w związku z realizacją zadań określonych w art. 31n pkt 1, 1a, 2c i 4b–5 ustawy z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych.
 
 ### DZIAŁ II Zasady funkcjonowania podmiotów leczniczych
 

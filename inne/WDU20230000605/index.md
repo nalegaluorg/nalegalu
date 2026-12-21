@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2023-03-09 |
 | Data wydania | 2023-03-30 |
-| Ostatnia zmiana | 2026-01-16 |
+| Ostatnia zmiana | 2026-11-26 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230000605) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/605/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne

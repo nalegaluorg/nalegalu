@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2013-06-13 |
 | Data wydania | 2013-08-06 |
-| Ostatnia zmiana | 2026-05-12 |
+| Ostatnia zmiana | 2026-12-03 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20130000888) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2013/888/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne

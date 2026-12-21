@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 5 czerwca 1998 r. o samorządzie powiatowym.*
 
-Łącznie: **167** orzeczeń
-(pominięto 184 orzeczeń sądów rejonowych)
+Łącznie: **169** orzeczeń
+(pominięto 186 orzeczeń sądów rejonowych)
 
 ## art. 1 (4)
 
@@ -12,11 +12,12 @@ Orzeczenia powołujące: *Ustawa z dnia 5 czerwca 1998 r. o samorządzie powiato
 - 2013-02-08 | SO | [I ACa 823/12](https://www.saos.org.pl/judgments/6738) | Wyrok
 - 2017-06-30 | SO | [I C 759/15](https://www.saos.org.pl/judgments/410769) | Uzasadnienie
 
-## art. 2 (27)
+## art. 2 (28)
 
 - 2002-09-16 | TK | [K 38/01](https://www.saos.org.pl/judgments/106273) | Wyrok ★
 - 2001-02-07 | SN | [V CKN 1490/00](https://www.saos.org.pl/judgments/80322) | Wyrok ★
 - 2001-11-09 | SN | [III RN 189/01](https://www.saos.org.pl/judgments/80966) | Postanowienie
+- 2026-03-31 | SO | [I ACa 2227/24](https://www.saos.org.pl/judgments/552944) | Wyrok
 - 2023-06-15 | SO | [I ACa 1386/22](https://www.saos.org.pl/judgments/516370) | Wyrok
 - 2019-10-16 | SO | [I ACa 398/18](https://www.saos.org.pl/judgments/398240) | Wyrok
 - 2019-07-17 | SO | [I ACa 1662/17](https://www.saos.org.pl/judgments/401843) | Wyrok
@@ -56,13 +57,14 @@ Orzeczenia powołujące: *Ustawa z dnia 5 czerwca 1998 r. o samorządzie powiato
 - 2016-11-02 | SO | [I ACa 1725/15](https://www.saos.org.pl/judgments/261230) | Wyrok
 - 2014-06-06 | SO | [I ACa 117/14](https://www.saos.org.pl/judgments/54139) | Wyrok
 
-## art. 4 (34)
+## art. 4 (35)
 
 - 2001-06-28 | TK | [U 8/00](https://www.saos.org.pl/judgments/206147) | Wyrok ★
 - 2000-06-27 | TK | [K 20/99](https://www.saos.org.pl/judgments/206018) | Wyrok ★
 - 2001-10-17 | SN | [III CZP 51/01](https://www.saos.org.pl/judgments/80918) | Uchwała ★
 - 1999-06-23 | TK | [U 2/99](https://www.saos.org.pl/judgments/105453) | Postanowienie ★
 - 2001-02-07 | SN | [V CKN 1490/00](https://www.saos.org.pl/judgments/80322) | Wyrok ★
+- 2026-03-31 | SO | [I ACa 2227/24](https://www.saos.org.pl/judgments/552944) | Wyrok
 - 2023-06-15 | SO | [I ACa 1386/22](https://www.saos.org.pl/judgments/516370) | Wyrok
 - 2020-11-04 | SO | [V ACa 453/20](https://www.saos.org.pl/judgments/427824) | Wyrok
 - 2020-02-24 | SO | [I ACa 637/19](https://www.saos.org.pl/judgments/415123) | Wyrok
@@ -282,7 +284,7 @@ Orzeczenia powołujące: *Ustawa z dnia 5 czerwca 1998 r. o samorządzie powiato
 - 2016-11-02 | SO | [I ACa 465/16](https://www.saos.org.pl/judgments/270162) | Wyrok
 - 2014-06-06 | SO | [I ACa 117/14](https://www.saos.org.pl/judgments/54139) | Wyrok
 
-## art. 48 (9)
+## art. 48 (10)
 
 - 2019-07-02 | SO | [I ACa 1079/18](https://www.saos.org.pl/judgments/402000) | Wyrok
 - 2016-09-30 | SO | [I ACa 1049/15](https://www.saos.org.pl/judgments/250542) | Wyrok
@@ -292,6 +294,7 @@ Orzeczenia powołujące: *Ustawa z dnia 5 czerwca 1998 r. o samorządzie powiato
 - 2013-07-26 | SO | [I ACa 277/13](https://www.saos.org.pl/judgments/20414) | Wyrok
 - 2012-11-16 | SO | [V ACa 844/12](https://www.saos.org.pl/judgments/6597) | Wyrok
 - 2012-11-15 | SO | [I ACa 901/12](https://www.saos.org.pl/judgments/2677) | Wyrok
+- 2026-07-07 | SO | [II Ca 2643/25](https://www.saos.org.pl/judgments/557132) | Wyrok
 - 2020-12-21 | SO | [II Ca 371/20](https://www.saos.org.pl/judgments/430216) | Wyrok
 
 ## art. 56 (3)
@@ -315,12 +318,13 @@ Orzeczenia powołujące: *Ustawa z dnia 5 czerwca 1998 r. o samorządzie powiato
 - 2001-11-09 | SN | [III RN 189/01](https://www.saos.org.pl/judgments/80966) | Postanowienie
 - 2022-06-21 | SO | [I AGa 121/21](https://www.saos.org.pl/judgments/494875) | Wyrok
 
-## art. 92 (16)
+## art. 92 (17)
 
 - 2000-01-11 | TK | [K 7/99](https://www.saos.org.pl/judgments/206008) | Wyrok ★
 - 2002-09-19 | SN | [II CKN 1090/00](https://www.saos.org.pl/judgments/81563) | Wyrok ★
 - 2001-11-09 | SN | [III RN 189/01](https://www.saos.org.pl/judgments/80966) | Postanowienie
 - 2000-03-29 | SN | [III RN 136/99](https://www.saos.org.pl/judgments/79606) | Postanowienie
+- 2026-03-31 | SO | [I ACa 2227/24](https://www.saos.org.pl/judgments/552944) | Wyrok
 - 2021-01-07 | SO | [I AGa 64/20](https://www.saos.org.pl/judgments/433383) | Wyrok
 - 2020-03-11 | SO | [I ACa 862/19](https://www.saos.org.pl/judgments/419696) | Wyrok
 - 2019-10-16 | SO | [I ACa 398/18](https://www.saos.org.pl/judgments/398240) | Wyrok

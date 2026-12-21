@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 17 października 2008 r. o zmianie imienia i nazwiska*
 
-Łącznie: **15** orzeczeń
-(pominięto 8 orzeczeń sądów rejonowych)
+Łącznie: **16** orzeczeń
+(pominięto 9 orzeczeń sądów rejonowych)
 
 ## art. 1 (1)
 
@@ -36,12 +36,13 @@ Orzeczenia powołujące: *Ustawa z dnia 17 października 2008 r. o zmianie imien
 
 - 2024-12-19 | SO | [I ACa 1527/22](https://www.saos.org.pl/judgments/534352) | Wyrok
 
-## (ogólnie) (9)
+## (ogólnie) (10)
 
 - 2022-05-25 | SO | [II AKa 262/21](https://www.saos.org.pl/judgments/469782) | Wyrok
 - 2022-03-08 | SO | [I ACa 982/20](https://www.saos.org.pl/judgments/483865) | Wyrok
 - 2018-01-23 | SO | [I ACa 664/17](https://www.saos.org.pl/judgments/336286) | Wyrok
 - 2022-01-14 | SO | [I C 1854/18](https://www.saos.org.pl/judgments/491575) | Wyrok
+- 2026-05-12 | SO | [IV Ca 2273/25](https://www.saos.org.pl/judgments/548292) | Postanowienie
 - 2020-11-03 | SO | [III Nsm 136/19](https://www.saos.org.pl/judgments/507150) | Postanowienie
 - 2022-02-15 | SO | [II C 1254/18](https://www.saos.org.pl/judgments/469613) | Uzasadnienie
 - 2021-07-29 | SO | [I C 1373/18](https://www.saos.org.pl/judgments/449682) | Zarządzenie

@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 19 września 2007 r. o zmianie ustawy o uznaniu za nieważne orzeczeń wydanych wobec osób represjonowanych za działalność na rzecz niepodległego bytu Państwa Polskiego*
 
-Łącznie: **25** orzeczeń
+Łącznie: **26** orzeczeń
 (pominięto 4 orzeczeń sądów rejonowych)
 
 ## art. 1 (8)
@@ -28,6 +28,10 @@ Orzeczenia powołujące: *Ustawa z dnia 19 września 2007 r. o zmianie ustawy o 
 
 - 2011-12-07 | SN | [V KO 55/11](https://www.saos.org.pl/judgments/96531) | Postanowienie
 - 2021-03-24 | SO | [II AKa 271/20](https://www.saos.org.pl/judgments/439542) | Wyrok
+
+## art. 11 (1)
+
+- 2026-04-30 | SO | [II AKa 440/25](https://www.saos.org.pl/judgments/548725) | Uzasadnienie
 
 ## art. 32 (1)
 

@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 30 sierpnia 2002 r. Prawo o postępowaniu przed sądami administracyjnymi.*
 
-Łącznie: **797** orzeczeń
-(pominięto 255 orzeczeń sądów rejonowych)
+Łącznie: **799** orzeczeń
+(pominięto 262 orzeczeń sądów rejonowych)
 
 ## art. 1 (18)
 
@@ -1324,7 +1324,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 sierpnia 2002 r. Prawo o postępowani
 
 - 2009-11-06 | SN | [III KRS 21/09](https://www.saos.org.pl/judgments/91203) | Wyrok ★
 
-## art. 145 (52)
+## art. 145 (53)
 
 - 2012-10-16 | TK | [K 4/10](https://www.saos.org.pl/judgments/110900) | Wyrok ★
 - 2010-10-20 | TK | [P 37/09](https://www.saos.org.pl/judgments/109721) | Wyrok ★
@@ -1370,6 +1370,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 sierpnia 2002 r. Prawo o postępowani
 - 2017-08-24 | SO | [VI ACa 1655/15](https://www.saos.org.pl/judgments/314894) | Uzasadnienie
 - 2017-03-31 | SO | [XVIII C 1139/16](https://www.saos.org.pl/judgments/291735) | Wyrok
 - 2015-12-11 | SO | [II Ns 1022/13](https://www.saos.org.pl/judgments/197305) | Postanowienie
+- 2026-08-27 | SO | [III Ca 2655/25](https://www.saos.org.pl/judgments/552105) | Uzasadnienie
 - 2024-08-02 | SO | [VIII U 282/24](https://www.saos.org.pl/judgments/522128) | Uzasadnienie
 - 2024-05-14 | SO | [VIII U 567/24](https://www.saos.org.pl/judgments/517810) | Uzasadnienie
 - 2020-04-16 | SO | [III Ca 2222/19](https://www.saos.org.pl/judgments/426106) | Uzasadnienie
@@ -1379,7 +1380,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 sierpnia 2002 r. Prawo o postępowani
 - 2015-12-28 | SO | [X GC 902/14](https://www.saos.org.pl/judgments/203731) | Zarządzenie
 - 2015-07-31 | SO | [II C 363/15](https://www.saos.org.pl/judgments/175232) | Uzasadnienie
 
-## art. 145 § 1 (60)
+## art. 145 § 1 (61)
 
 - 2011-12-12 | TK | [P 1/11](https://www.saos.org.pl/judgments/110293) | Wyrok ★
 - 2011-11-15 | TK | [P 29/10](https://www.saos.org.pl/judgments/110312) | Wyrok ★
@@ -1434,6 +1435,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 sierpnia 2002 r. Prawo o postępowani
 - 2017-08-24 | SO | [VI ACa 1655/15](https://www.saos.org.pl/judgments/314894) | Uzasadnienie
 - 2017-03-31 | SO | [XVIII C 1139/16](https://www.saos.org.pl/judgments/291735) | Wyrok
 - 2015-12-11 | SO | [II Ns 1022/13](https://www.saos.org.pl/judgments/197305) | Postanowienie
+- 2026-08-27 | SO | [III Ca 2655/25](https://www.saos.org.pl/judgments/552105) | Uzasadnienie
 - 2024-08-02 | SO | [VIII U 282/24](https://www.saos.org.pl/judgments/522128) | Uzasadnienie
 - 2024-05-14 | SO | [VIII U 567/24](https://www.saos.org.pl/judgments/517810) | Uzasadnienie
 - 2020-04-16 | SO | [III Ca 2222/19](https://www.saos.org.pl/judgments/426106) | Uzasadnienie
@@ -1573,7 +1575,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 sierpnia 2002 r. Prawo o postępowani
 
 - 2020-04-16 | SO | [III Ca 2222/19](https://www.saos.org.pl/judgments/426106) | Uzasadnienie
 
-## art. 153 (35)
+## art. 153 (36)
 
 - 2010-10-19 | TK | [P 10/10](https://www.saos.org.pl/judgments/109700) | Wyrok ★
 - 2006-10-30 | TK | [P 36/05](https://www.saos.org.pl/judgments/107650) | Wyrok ★
@@ -1609,6 +1611,7 @@ Orzeczenia powołujące: *Ustawa z dnia 30 sierpnia 2002 r. Prawo o postępowani
 - 2017-03-31 | SO | [XVIII C 1139/16](https://www.saos.org.pl/judgments/291735) | Wyrok
 - 2015-11-23 | SO | [I C 678/11](https://www.saos.org.pl/judgments/191844) | Wyrok
 - 2017-07-25 | SO | [XII Ga 910/16](https://www.saos.org.pl/judgments/326085) | Postanowienie
+- 2026-07-24 | SO | [VIII Pa 35/26](https://www.saos.org.pl/judgments/550412) | Uzasadnienie
 - 2025-10-08 | SO | [VIII Pa 162/25](https://www.saos.org.pl/judgments/536860) | Uzasadnienie
 
 ## art. 154 (33)

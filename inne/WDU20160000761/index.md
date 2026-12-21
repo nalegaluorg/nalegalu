@@ -22,7 +22,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2015-12-21 |
 | Data wydania | 2016-06-02 |
-| Ostatnia zmiana | 2024-03-14 |
+| Ostatnia zmiana | 2026-09-03 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160000761) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2016/761/text.pdf) |
 
 W imieniu Rzeczypospolitej Polskiej PRezydent RzeczyPosPoLitej PoLskiej podaje do powszechnej wiadomości: W okresie od dnia 5 grudnia 1985 r. do dnia 4 kwietnia 2014 r. w Londynie zostały przyjęte zmiany do Protokołu i oraz do załączników do Międzynarodowej konwencji o zapobieganiu zanieczyszczaniu morza przez statki, 1973, sporządzonej w Londynie dnia 2 listopada 1973 r., zmienionej Protokołem sporządzonym w Londynie dnia 17 lutego 1978 r. oraz uzupełnionej Protokołem przyjętym w Londynie dnia 26 września 1997 r.

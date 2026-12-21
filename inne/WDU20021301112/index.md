@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2002-07-03 |
 | Data wydania | 2002-08-16 |
-| Ostatnia zmiana | 2026-06-30 |
+| Ostatnia zmiana | 2026-12-01 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20021301112) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2002/1112/text.pdf) |
 
 ### DZIAŁ I Przepisy ogólne
@@ -41,8 +41,8 @@ source: pdf
 
 4. Przepisów prawa lotniczego nie stosuje się do lotnictwa państwowego, z wyjątkiem przepisów:
 
-- **1)** art. 1 ust. 6, art. 2–9, art. 14, art. 17 ust. 17, ust. 22 pkt 2 i ust. 23, art. 35 ust. 2, art. 43, art. 59a ust. 6, art. 60, art. 66 ust. 1a–1d i 3, art. 66a, art. 66b, art. 68 ust. 2, 2e i 2f, art. 69 ust. 1–3, art. 74–76, art. 82 ust. 1 pkt 6–8, ust. 1a, 1b i 3–8, art. 87, art. 87 ust. 1–8 i 10, art. 87 1a , art. 87 2 , art. 87 ust. 1, 2, 4 i 5, art. 87 ust. 1– 4, art. 87 6 –87a, art. 89, art. 92, art. 93a ust. 1 pkt 5 i 7, art. 104 ust. 4–9, art. 119– 125, art. 128, art. 130, art. 133, art. 134 ust. 1–1f, art. 135 ust. 3 pkt 3, art. 135a ust. 2 pkt 8, art. 136, art. 137 ust. 1–4, art. 140–140e, art. 149a, art. 150, art. 156a, art. 156b ust. 2, art. 156h–156k, art. 156zd, art. 156ze, art. 193 ust. 5 oraz art. 207 ust. 8, z zastrzeżeniem ust. 5 – w odniesieniu do wojskowych statków powietrznych, załóg tych statków oraz lotnisk i lądowisk wojskowych;
-- **2)** art. 1 ust. 6, art. 2–9, art. 14, art. 17 ust. 17, ust. 22 pkt 2 i ust. 23, art. 35 ust. 2, art. 44, art. 59a ust. 6, art. 60, art. 66 ust. 3, art. 68 ust. 2, art. 69 ust. 1–3, art. 74– 76, art. 82 ust. 1 pkt 6–8, ust. 1a, 1b i 3–8, art. 87, art. 87 ust. 1–8 i 10, art. 87 2 , art. 87 ust. 1, 2, 4 i 5, art. 87 ust. 1–4, art. 87 6 – 87a, art. 92, art. 93a ust. 1 pkt 7, art. 94 ust. 2 pkt 2, art. 104 ust. 4–9, art. 119–125, art. 128, art. 130, art. 133, art. 134 ust. 1–1f, art. 136, art. 137 ust. 1–4, art. 140–140e, art. 150, art. 156a– 156ze, art. 193 ust. 5 oraz art. 207 ust. 8, z zastrzeżeniem ust. 5 – w odniesieniu do statków powietrznych lotnictwa służb porządku publicznego, załóg tych statków oraz lotnisk i lądowisk lotnictwa służb porządku publicznego;
+- **1)** art. 1 ust. 6, art. 2–9, art. 14, art. 17 ust. 17, ust. 22 pkt 2 i ust. 23, art. 35 ust. 2, art. 43, art. 59a ust. 6, art. 60, art. 66 ust. 1a–1d i 3, art. 66a, art. 66b, art. 68 ust. 2, 2e i 2f, art. 69 ust. 1–3, art. 74–76, art. 82 ust. 1 pkt 6–8, ust. 1a, 1b i 3–8, art. 87, art. 87 ust. 1–8 i 10, art. 87 , art. 87 , art. 87 ust. 1, 2, 4 i 5, art. 87 ust. 1–4, art. 87 –87a, art. 89, art. 92, art. 93a ust. 1 pkt 5 i 7, art. 104 ust. 4–9, art. 119–125, art. 128, art. 130, art. 133, art. 134 ust. 1–1f, art. 135 ust. 3 pkt 3, art. 135a ust. 2 pkt 8, art. 136, art. 137 ust. 1–4, art. 140–140e, art. 149a, art. 150, art. 156a, art. 156b ust. 2, art. 156h–156k, art. 156zd, art. 156ze, art. 193 ust. 5 oraz art. 207 ust. 8, z zastrzeżeniem ust. 5 – w odniesieniu do wojskowych statków powietrznych, załóg tych statków oraz lotnisk i lądowisk wojskowych;
+- **2)** art. 1 ust. 6–6e, art. 2–9, art. 14, art. 17 ust. 17, ust. 22 pkt 2 i ust. 23, art. 35 ust. 2, art. 44, art. 59a ust. 6, art. 60 ust. 1a i 2a–4, art. 66 ust. 3, art. 68 ust. 2, art. 69 ust. 1–3, art. 74–76, art. 82 ust. 1 pkt 6–8, ust. 1a, 1b i 3–8, art. 87, art. 87 ust. 1–8 i 10, art. 87 , art. 87 ust. 1, 2, 4 i 5, art. 87 ust. 1– 4, art. 87 –87a, art. 92, art. 93a ust. 1 pkt 7, art. 94 ust. 2 pkt 2, art. 104 ust. 4– 9, art. 112 ust. 1, art. 119–125, art. 128, art. 130, art. 133, art. 134 ust. 1–1f, art. 136, art. 137 ust. 1–4, art. 140–140e, art. 150, art. 156a–156ze, art. 193 ust. 5 oraz art. 207 ust. 8, z zastrzeżeniem ust. 5 – w odniesieniu do statków powietrznych lotnictwa służb porządku publicznego, załóg tych statków oraz lotnisk i lądowisk lotnictwa służb porządku publicznego;
 - **3)** art. 1 ust. 6, art. 2–9, art. 14, art. 35 ust. 2, art. 74–76, art. 87a, art. 93a ust. 1 pkt 7, art. 94 ust. 1 i ust. 2 pkt 2, art. 119–125, art. 128, art. 130, art. 133, art. 134 ust. 1–1f, art. 135 ust. 3, art. 136, art. 137 ust. 1–4, art. 140–140e, art. 150, art. 156a– 156ze oraz art. 207 ust. 8, z zastrzeżeniem ust. 5 – w odniesieniu do bezzałogowych statków powietrznych służb specjalnych, operatorów systemów bezzałogowych statków powietrznych oraz pilotów bezzałogowych statków powietrznych.
 
 5. W przypadku wykorzystywania:
@@ -50,7 +50,17 @@ source: pdf
 - **1)** polskich i obcych państwowych statków powietrznych do prowadzenia działalności innej niż służba publiczna,
 - **2)** lotnisk lotnictwa państwowego do startów i lądowań cywilnych statków powietrznych oraz statków, o których mowa w pkt 1, przepisy ustawy stosuje się odpowiednio.
 
-6. Nadzór nad działalnością lotnictwa państwowego, z zastrzeżeniem przepisów ustawy, sprawują odpowiednio ministrowie właściwi ze względu na przynależność jednostki będącej właścicielem lub użytkownikiem danego statku powietrznego lub zarządzającej lotniskiem, a w przypadku bezzałogowych statków powietrznych służb specjalnych oraz bezzałogowych statków powietrznych używanych przez jednostki organizacyjne Policji, Straży Granicznej i Państwowej Straży Pożarnej oraz Służbę Ochrony Państwa – odpowiednio centralne organy administracji rządowej właściwe ze względu na przynależność jednostki będącej właścicielem lub użytkownikiem danego statku powietrznego lub zarządzającej lotniskiem.
+6. Nadzór nad działalnością lotnictwa państwowego, z zastrzeżeniem przepisów ustawy, sprawują w zależności od przynależności jednostki będącej właścicielem lub użytkownikiem państwowego statku powietrznego lub zarządzającej lotniskiem odpowiednio Minister Obrony Narodowej albo organy nadzoru nad lotnictwem służb porządku publicznego.
+
+6a. Organami nadzoru nad lotnictwem służb porządku publicznego są w Policji i Straży Granicznej odpowiednio Komendant Główny Policji oraz Komendant Główny Straży Granicznej, a w przypadku bezzałogowych statków powietrznych używanych przez służby specjalne, o których mowa w art. 11 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (Dz. U. z 2026 r. poz. 937, 1003 i 1123), Państwową Straż Pożarną i Służbę Ochrony Państwa – odpowiednio centralne organy administracji rządowej właściwe ze względu na przynależność jednostki będącej właścicielem lub użytkownikiem danego statku powietrznego lub zarządzającej lotniskiem.
+
+6b. Komendant Główny Policji i Komendant Główny Straży Granicznej, każdy w zakresie swojej właściwości, mogą powierzyć, w drodze porozumienia, określone zadania wynikające z nadzoru nad działalnością lotnictwa służb porządku publicznego innemu podmiotowi realizującemu zadania w zakresie nadzoru lotniczego, z wyłączeniem nadzoru nad działalnością bezzałogowych statków powietrznych, za zgodą tego podmiotu.
+
+6c. Porozumienie, o którym mowa w ust. 6b, określa w szczególności zakres zadań powierzonych do nadzoru, w tym czynności audytowych, nad działalnością lotnictwa służb porządku publicznego w Policji i Straży Granicznej, obowiązki i prawa podmiotu nadzorującego oraz nadzorowanego, warunki, formy i tryb współpracy, wzory dokumentów oraz sposób rozliczenia kosztów realizacji powierzonych zadań.
+
+6d. W przypadku podjęcia decyzji, o której mowa w art. 2 ust. 6 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2018/1139 z dnia 4 lipca 2018 r. w sprawie wspólnych zasad w dziedzinie lotnictwa cywilnego i utworzenia Agencji Unii Europejskiej ds. Bezpieczeństwa Lotniczego oraz zmieniającego rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 2111/2005, (WE) nr 1008/2008, (UE) nr 996/2010, (UE) nr 376/2014 i dyrektywy Parlamentu Europejskiego i Rady 2014/30/UE i 2014/53/UE, a także uchylającego rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 552/2004 i (WE) nr 216/2008 i rozporządzenie Rady (EWG) nr 3922/91 (Dz. Urz. UE L 212 z 22.08.2018, str. 1, z późn. zm. ), Prezes Urzędu Lotnictwa Cywilnego wykonuje uprawnienia państwa członkowskiego Unii Europejskiej oraz właściwego organu państwa członkowskiego w zakresie przepisów tego rozporządzenia w zakresie określonym tą decyzją.
+
+6e. W przypadku podjęcia decyzji, o której mowa w art. 2 ust. 6 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2018/1139 z dnia 4 lipca 2018 r. w sprawie wspólnych zasad w dziedzinie lotnictwa cywilnego i utworzenia Agencji Unii Europejskiej ds. Bezpieczeństwa Lotniczego oraz zmieniającego rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 2111/2005, (WE) nr 1008/2008, (UE) nr 996/2010, (UE) nr 376/2014 i dyrektywy Parlamentu Europejskiego i Rady 2014/30/UE i 2014/53/UE, a także uchylającego rozporządzenia Parlamentu Europejskiego i Rady (WE) nr 552/2004 i (WE) nr 216/2008 i rozporządzenie Rady (EWG) nr 3922/91, do Lotnictwa Straży Granicznej stosuje się również przepisy art. 27, art. 46 i art. 160–163a.
 
 7. (uchylony)
 
@@ -63,8 +73,8 @@ source: pdf
 - **1b)** systemem bezzałogowego statku powietrznego jest system bezzałogowego statku powietrznego w rozumieniu art. 2 pkt 1 rozporządzenia wykonawczego Komisji (UE) 2019/947 z dnia 24 maja 2019 r. w sprawie przepisów i procedur dotyczących eksploatacji bezzałogowych statków powietrznych (Dz. Urz. UE L 152 z 11.06.2019, str. 45, z późn. zm. );
 - **2)** polskim państwowym statkiem powietrznym jest:
     - **a)** statek powietrzny używany przez Siły Zbrojne Rzeczypospolitej Polskiej (wojskowy statek powietrzny),
-    - **b)** statek powietrzny używany przez jednostki organizacyjne Policji, Straży Granicznej i Państwowej Straży Pożarnej oraz Służbę Ochrony Państwa (statek powietrzny lotnictwa służb porządku publicznego),
-    - **c)** bezzałogowy statek powietrzny używany przez służby specjalne, o których mowa w art. 11 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (Dz. U. z 2025 r. poz. 902) (bezzałogowy statek powietrzny służb specjalnych);
+    - **b)** statek powietrzny używany przez jednostki organizacyjne Policji i Straży Granicznej oraz bezzałogowy statek powietrzny używany przez jednostki organizacyjne Państwowej Straży Pożarnej oraz Służbę Ochrony Państwa (statek powietrzny lotnictwa służb porządku publicznego),
+    - **c)** bezzałogowy statek powietrzny używany przez służby specjalne, o których mowa w art. 11 ustawy z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (bezzałogowy statek powietrzny służb specjalnych);
 
 - **3)** użytkownikiem statku powietrznego jest jego właściciel lub inna osoba wpisana jako użytkownik do rejestru statków powietrznych;
 - **4)** lotniskiem jest wydzielony obszar na lądzie, wodzie lub innej powierzchni w całości lub w części przeznaczony do wykonywania startów, lądowań i naziemnego lub nawodnego ruchu statków powietrznych, wraz ze znajdującymi się w jego granicach obiektami i urządzeniami budowlanymi o charakterze trwałym, wpisany do rejestru lotnisk;
@@ -95,7 +105,7 @@ source: pdf
     - **f)** przekazaniu nieprawdziwej informacji, która powoduje zagrożenie osób i mienia w komunikacji lotniczej,
     - **g)** zniszczeniu albo poważnym uszkodzeniu urządzeń na lotnisku, zakłóceniu ich działania lub użyciu przemocy wobec osoby obsługującej te urządzenia, w przypadku gdy powoduje to znaczne zakłócenie ruchu lotniczego lub funkcjonowania lotniska lub zagrożenie bezpieczeństwa lotnictwa cywilnego;
 
-- **21)** służbą ochrony lotniska jest wewnętrzna służba ochrony lub specjalistyczna uzbrojona formacja ochronna działająca na podstawie ustawy z dnia 22 sierpnia 1997 r. o ochronie osób i mienia (Dz. U. z 2025 r. poz. 532), realizująca zadania na rzecz ochrony lotnictwa cywilnego i podlegająca zarządzającemu lotniskiem;
+- **21)** służbą ochrony lotniska jest wewnętrzna służba ochrony lub specjalistyczna uzbrojona formacja ochronna działająca na podstawie ustawy z dnia 22 sierpnia 1997 r. o ochronie osób i mienia (Dz. U. z 2025 r. poz. 532 oraz z 2026 r. poz. 815), realizująca zadania na rzecz ochrony lotnictwa cywilnego i podlegająca zarządzającemu lotniskiem;
 - **22)** państwem trzecim jest państwo inne niż państwo członkowskie Unii Europejskiej, Konfederacja Szwajcarska lub państwo członkowskie Europejskiego Porozumienia o Wolnym Handlu (EFTA) – strona umowy o Europejskim Obszarze Gospodarczym;
 - **23)** scentralizowaną infrastrukturę stanowią służące do wykonywania usług obsługi naziemnej elementy infrastruktury w porcie lotniczym, których złożoność, koszt lub wpływ na środowisko nie pozwala na podział lub powielenie;
 - **24)** operatorem systemu bezzałogowego statku powietrznego jest operator systemu bezzałogowego statku powietrznego w rozumieniu art. 2 pkt 2 rozporządzenia nr 2019/947/UE;
@@ -196,7 +206,7 @@ source: pdf
 
 2. Minister właściwy do spraw transportu sprawuje nadzór nad polskim lotnictwem cywilnym i nad działalnością obcego lotnictwa cywilnego w Rzeczypospolitej Polskiej w zakresie ustalonym w niniejszej ustawie i innych ustawach oraz umowach międzynarodowych.
 
-3. Rada Ministrów, na wniosek ministra właściwego do spraw transportu, przyjmuje program rozwoju sieci lotnisk i lotniczych urządzeń naziemnych jako elementów infrastruktury transportowej, a także związane z tym programy rządowe, na zasadach określonych w przepisach ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym (Dz. U. z 2024 r. poz. 1130, 1907 i 1940 oraz z 2025 r. poz. 527 i 680).
+3. Rada Ministrów, na wniosek ministra właściwego do spraw transportu, przyjmuje program rozwoju sieci lotnisk i lotniczych urządzeń naziemnych jako elementów infrastruktury transportowej, a także związane z tym programy rządowe, na zasadach określonych w przepisach ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym (Dz. U. z 2026 r. poz. 538, 781, 864 i 912).
 
 3a. Minister właściwy do spraw transportu, po zasięgnięciu opinii Prezesa Urzędu Lotnictwa Cywilnego, może opracować, w drodze rozporządzenia, wykaz inwestycji celu publicznego w rozumieniu przepisów ustawy z dnia 27 marca 2003 r. o planowaniu i zagospodarowaniu przestrzennym w zakresie budowy lub przebudowy lotniska lub lądowiska, mając na uwadze istniejące programy, strategie i decyzje w zakresie polityki transportowej oraz potrzeby podmiotów zakładających, rozbudowujących lub przebudowujących lotniska lub lądowiska.
 
@@ -214,7 +224,7 @@ source: pdf
 
 4. W skład Komisji wchodzą: przewodniczący, dwóch zastępców przewodniczącego, sekretarz i pozostali członkowie.
 
-5. W zakresie nawiązywania i rozwiązywania stosunku pracy do członków Komisji stosuje się przepisy ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277 i 807), z zastrzeżeniem przepisów niniejszej ustawy. Z dniem powołania z członkiem Komisji zostaje nawiązany stosunek pracy.
+5. W zakresie nawiązywania i rozwiązywania stosunku pracy do członków Komisji stosuje się przepisy ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U. z 2025 r. poz. 277, z późn. zm. ), z zastrzeżeniem przepisów niniejszej ustawy. Z dniem powołania z członkiem Komisji zostaje nawiązany stosunek pracy.
 
 6. Przewodniczącego Komisji powołuje minister właściwy do spraw transportu na okres 4 lat.
 
@@ -278,9 +288,9 @@ source: pdf
 
 4. W razie zaistnienia zdarzenia lotniczego dobowy wymiar czasu pracy członka Komisji może być wydłużony do 16 godzin.
 
-5. Okres odpoczynku po wydłużeniu czasu pracy, o którym mowa w ust. 4, nie może być krótszy niż 8 godzin. Pozostały czas odpoczynku, stanowiący różnicę między przysługującą członkowi Komisji liczbą godzin odpoczynku, o którym mowa w art. 132 Kodeksu pracy, a liczbą godzin udzielonego odpoczynku, udziela się członkowi Komisji po zakończeniu pracy w przedłużonym dobowym wymiarze czasu pracy, nie później jednak niż w ciągu 7 dni.
+5. Okres odpoczynku po wydłużeniu czasu pracy, o którym mowa w ust. 4, nie może być krótszy niż 8 godzin. Pozostały czas odpoczynku, stanowiący różnicę między przysługującą członkowi Komisji liczbą godzin odpoczynku, o którym mowa w art. 132 Kodeksu pracy, a liczbą godzin udzielonego odpoczynku, udziela się członkowi Komisji po zakończeniu pracy w przedłużonym dobowym wymiarze czasu pracy, niepóźniej jednak niż w ciągu 7 dni.
 
-6. W razie zaistnienia zdarzenia lotniczego, odpoczynku, o którym mowa w art. 133 Kodeksu pracy, udziela się bezpośrednio po ustaniu przyczyn powodujących konieczność wykonywania pracy w dniu wolnym od pracy, nie później jednak niż w ciągu 14 dni od dnia, w którym ten odpoczynek był przewidziany.
+6. W razie zaistnienia zdarzenia lotniczego, odpoczynku, o którym mowa w art. 133 Kodeksu pracy, udziela się bezpośrednio po ustaniu przyczyn powodujących konieczność wykonywania pracy w dniu wolnym od pracy, niepóźniej jednak niż w ciągu 14 dni od dnia, w którym ten odpoczynek był przewidziany.
 
 7. Członek Komisji pozostaje w gotowości do podjęcia czynności badawczych poza normalnymi godzinami pracy (dyżur telefoniczny), w wymiarze nieprzekraczającym 160 godzin na miesiąc. Czasu dyżuru telefonicznego nie wlicza się do czasu pracy, jeżeli podczas dyżuru członek Komisji nie wykonywał pracy. Dyżur telefoniczny może być pełniony w czasie odpoczynku, o którym mowa w art. 132 i art. 133 Kodeksu pracy. Za czas dyżuru telefonicznego przysługuje wynagrodzenie w wysokości wynikającej z ilości godzin pełnienia dyżuru pomnożonej przez 30 % stawki godzinowej, wynikającej z wynagrodzenia zasadniczego członka Komisji.
 
@@ -292,7 +302,7 @@ source: pdf
 
 11. (uchylony)
 
-**Art. 17b.** Do członków Komisji stosuje się odpowiednio przepisy art. 21–24, 26, 28 i 42 ustawy z dnia 16 września 1982 r. o pracownikach urzędów państwowych (Dz. U. z 2023 r. poz. 1917 oraz z 2025 r. poz. 39, 620 i 820).
+**Art. 17b.** Do członków Komisji stosuje się odpowiednio przepisy art. 21–24, 26, 28 i 42 ustawy z dnia 16 września 1982 r. o pracownikach urzędów państwowych (Dz. U. z 2025 r. poz. 1459 oraz z 2026 r. poz. 26 i 160).
 
 **Art. 18.**
 
@@ -308,7 +318,7 @@ source: pdf
 
 2. W skład Rady wchodzą przedstawiciele: ministra właściwego do spraw transportu, ministra właściwego do spraw administracji publicznej, ministra właściwego do spraw finansów publicznych, ministra właściwego do spraw gospodarki, ministra właściwego do spraw klimatu, Ministra Obrony Narodowej, ministra właściwego do spraw rolnictwa, ministra właściwego do spraw środowiska, ministra właściwego do spraw wewnętrznych, ministra właściwego do spraw zdrowia, Szefa Agencji Bezpieczeństwa Wewnętrznego, Szefa Agencji Wywiadu oraz Prezesa Urzędu, powoływani i odwoływani przez ministra właściwego do spraw transportu w porozumieniu z właściwymi ministrami.
 
-3. W skład organu, o którym mowa w ust. 1, wchodzą również, w liczbie nie większej niż 11, przedstawiciele organizacji przedsiębiorstw lotniczych, zarządzających lotniskami, zarządzających ruchem lotniczym oraz wyższych uczelni kształcących w specjalnościach związanych z lotnictwem, powoływani przez ministra właściwego do spraw transportu.
+3. W skład organu, o którym mowa w ust. 1, wchodzą również, w liczbie niewiększej niż 11, przedstawiciele organizacji przedsiębiorstw lotniczych, zarządzających lotniskami, zarządzających ruchem lotniczym oraz wyższych uczelni kształcących w specjalnościach związanych z lotnictwem, powoływani przez ministra właściwego do spraw transportu.
 
 4. Przewodniczącego Rady powołuje Rada spośród członków, zwykłą większością głosów.
 
@@ -333,7 +343,7 @@ source: pdf
 
 2. Prezes Urzędu jest powoływany przez Prezesa Rady Ministrów, spośród osób wyłonionych w drodze otwartego i konkurencyjnego naboru, na wniosek ministra właściwego do spraw transportu. Prezes Rady Ministrów odwołuje Prezesa Urzędu.
 
-3. Minister właściwy do spraw transportu, na wniosek Prezesa Urzędu, powołuje nie więcej niż 3 wiceprezesów Urzędu, spośród osób wyłonionych w drodze otwartego i konkurencyjnego naboru. Minister właściwy do spraw transportu, na wniosek Prezesa Urzędu, odwołuje wiceprezesów Urzędu.
+3. Minister właściwy do spraw transportu, na wniosek Prezesa Urzędu, powołuje niewięcej niż 3 wiceprezesów Urzędu, spośród osób wyłonionych w drodze otwartego i konkurencyjnego naboru. Minister właściwy do spraw transportu, na wniosek Prezesa Urzędu, odwołuje wiceprezesów Urzędu.
 
 4. Stanowisko Prezesa Urzędu może zajmować osoba, która:
 
@@ -363,13 +373,13 @@ source: pdf
 
 9. Członek zespołu oraz osoba, o której mowa w ust. 8, mają obowiązek zachowania w tajemnicy informacji dotyczących osób ubiegających się o stanowisko, uzyskanych w trakcie naboru.
 
-10. W toku naboru zespół wyłania nie więcej niż 3 kandydatów, których przedstawia ministrowi właściwemu do spraw transportu.
+10. W toku naboru zespół wyłania niewięcej niż 3 kandydatów, których przedstawia ministrowi właściwemu do spraw transportu.
 
 11. Z przeprowadzonego naboru zespół sporządza protokół zawierający:
 
 - **1)** nazwę i adres Urzędu;
 - **2)** określenie stanowiska, na które był prowadzony nabór, oraz liczbę kandydatów;
-- **3)** imiona, nazwiska i adresy nie więcej niż 3 najlepszych kandydatów uszeregowanych według poziomu spełniania przez nich wymagań określonych w ogłoszeniu o naborze;
+- **3)** imiona, nazwiska i adresy niewięcej niż 3 najlepszych kandydatów uszeregowanych według poziomu spełniania przez nich wymagań określonych w ogłoszeniu o naborze;
 - **4)** informację o zastosowanych metodach i technikach naboru;
 - **5)** uzasadnienie dokonanego wyboru albo powody niewyłonienia kandydata;
 - **6)** skład zespołu.
@@ -440,13 +450,13 @@ source: pdf
 
 2b. W zakresie objętym rozporządzeniem nr 2018/1139/UE oraz rozporządzeniami delegowanymi lub wykonawczymi do niego, Prezes Urzędu, w drodze decyzji administracyjnej, rozstrzyga o odstępstwach od istotnych wymagań ustanowionych w tych rozporządzeniach, na warunkach określonych w art. 71 rozporządzenia nr 2018/1139/UE.
 
-2c. W sprawach, o których mowa w ust. 2b, Prezes Urzędu może, zgodnie z art. 49 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572 oraz z 2025 r. poz. 769), zawiadomić o decyzjach i innych czynnościach podjętych w toku postępowania w drodze obwieszczenia lub przez udostępnienie pisma w Biuletynie Informacji Publicznej na stronie podmiotowej Prezesa Urzędu.
+2c. W sprawach, o których mowa w ust. 2b, Prezes Urzędu może, zgodnie z art. 49 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691), zawiadomić o decyzjach i innych czynnościach podjętych w toku postępowania w drodze obwieszczenia lub przez udostępnienie pisma w Biuletynie Informacji Publicznej na stronie podmiotowej Prezesa Urzędu.
 
 2d. W zakresie, o którym mowa w art. 4 ust. 1 rozporządzenia wykonawczego Komisji (UE) nr 923/2012 z dnia 26 września 2012 r. ustanawiającego wspólne zasady w odniesieniu do przepisów lotniczych i operacyjnych dotyczących służb i procedur żeglugi powietrznej oraz zmieniającego rozporządzenie wykonawcze (WE) nr 1035/2011 oraz rozporządzenia (WE) nr 1265/2007, (WE) nr 1794/2006, (WE) nr 730/2006, (WE) nr 1033/2006 i (UE) nr 255/2010 (Dz. Urz. UE L 281 z 13.10.2012, str. 1), Prezes Urzędu, z urzędu albo na wniosek zainteresowanego podmiotu, w drodze decyzji administracyjnej, zwalnia z przestrzegania szczegółowych wymogów tego rozporządzenia.
 
 2e. Prezes Urzędu, w drodze decyzji administracyjnej, zatwierdza indywidualne programy określania czasu lotu odbiegające od obowiązujących specyfikacji certyfikacyjnych wydanych przez EASA zgodnie z procedurą, o której mowa w art. 76 ust. 7 rozporządzenia nr 2018/1139/UE.
 
-2f. Prezes Urzędu wykonuje zadania określone w ustawie z dnia 26 kwietnia 2024 r. o zapewnianiu spełniania wymagań dostępności niektórych produktów i usług przez podmioty gospodarcze (Dz. U. poz. 731).
+2f. Prezes Urzędu wykonuje zadania określone w ustawie z dnia 26 kwietnia 2024 r. o zapewnianiu spełniania wymagań dostępności niektórych produktów i usług przez podmioty gospodarcze (Dz. U. poz. 731). 2fa. Prezes Urzędu wykonuje zadania określone w ustawie z dnia 12 czerwca 2015 r. o systemie handlu uprawnieniami do emisji gazów cieplarnianych (Dz. U. z 2025 r. poz. 1685 i 1863 oraz z 2026 r. poz. 1157).
 
 2g. Na potrzeby wykonywania przez Prezesa Urzędu zadań, o których mowa w art. 18 lit. a–e, g–k oraz m rozporządzenia nr 2019/947/UE, oraz wykonywania przez Polską Agencję Żeglugi Powietrznej zadań, o których mowa w art. 18 lit. f oraz l rozporządzenia nr 2019/947/UE, ustanawia się mechanizm koordynacji między Prezesem Urzędu a Polską Agencją Żeglugi Powietrznej polegający na obowiązku współdziałania przy wykonywaniu tych zadań.
 
@@ -663,7 +673,7 @@ source: pdf
 
 1. Opłatę lotniczą, za sprawowanie bieżącego nadzoru, o której mowa w art. 26a ust. 1 pkt 2 i 3, za pierwszy rok posiadania certyfikatu, wnosi się w 12 miesiącu posiadania certyfikatu, najpóźniej do 30. dnia tego miesiąca.
 
-2. Opłatę, o której mowa w ust. 1, za każdy następny rok posiadania certyfikatu, wnosi się po upływie kolejnych 12 miesięcy liczonych od dnia uiszczenia tej opłaty za poprzedni rok sprawowania bieżącego nadzoru, nie później niż do 30. dnia tego miesiąca, w którym przypada płatność.
+2. Opłatę, o której mowa w ust. 1, za każdy następny rok posiadania certyfikatu, wnosi się po upływie kolejnych 12 miesięcy liczonych od dnia uiszczenia tej opłaty za poprzedni rok sprawowania bieżącego nadzoru, niepóźniej niż do 30. dnia tego miesiąca, w którym przypada płatność.
 
 3. W przypadku wydania certyfikatu na okres krótszy niż 12 miesięcy opłatę, o której mowa w ust. 1, wnosi się najpóźniej do 30. dnia ostatniego pełnego miesiąca ważności certyfikatu, w wysokości proporcjonalnej do liczby pełnych miesięcy kalendarzowych, na jakie certyfikat został wydany.
 
@@ -723,11 +733,11 @@ source: pdf
 
 **Art. 26m.**
 
-1. Ściągnięcie należności z tytułu opłat lotniczych oraz wpłaty lotniczej następuje na podstawie przepisów ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2025 r. poz. 132 i 620) w zakresie egzekucji obowiązków o charakterze pieniężnym.
+1. Ściągnięcie należności z tytułu opłat lotniczych oraz wpłaty lotniczej następuje na podstawie przepisów ustawy z dnia 17 czerwca 1966 r. o postępowaniu egzekucyjnym w administracji (Dz. U. z 2026 r. poz. 268, 516, 739 i 1003) w zakresie egzekucji obowiązków o charakterze pieniężnym.
 
 2. Opłaty lotnicze oraz wpłata lotnicza stanowią dochód budżetu państwa.
 
-3. W zakresie nieuregulowanym w ustawie do opłat lotniczych i wpłaty lotniczej, stosuje się odpowiednio przepisy ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2025 r. poz. 111, z późn. zm. ). Uprawnienia organów podatkowych określone w tych przepisach przysługują Prezesowi Urzędu.
+3. W zakresie nieuregulowanym w ustawie do opłat lotniczych i wpłaty lotniczej, stosuje się odpowiednio przepisy ustawy z dnia 29 sierpnia 1997 r. – Ordynacja podatkowa (Dz. U. z 2026 r. poz. 622, z późn. zm. ). Uprawnienia organów podatkowych określone w tych przepisach przysługują Prezesowi Urzędu.
 
 **Art. 26n.** Przepisy art. 26b–26m stosuje się do pobierania opłat lotniczych za czynności urzędowe dokonywane przez podmioty upoważnione przez Prezesa Urzędu na podstawie art. 22 ust. 3 niniejszej ustawy lub art. 1 pkt 2 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego.
 
@@ -827,7 +837,7 @@ source: pdf
 
 1. W protokole kontroli w przypadku stwierdzenia naruszenia przepisów lub decyzji z zakresu ochrony lotnictwa cywilnego określa się zakres tego naruszenia oraz zamieszcza zalecenia pokontrolne.
 
-2. W przypadku określenia w protokole kontroli naruszenia, o którym mowa w ust. 1, podmiot kontrolowany jest obowiązany do przygotowania programu naprawczego oraz przekazania go do zatwierdzenia Prezesowi Urzędu, nie później niż w terminie 21 dni od dnia otrzymania protokołu kontroli.
+2. W przypadku określenia w protokole kontroli naruszenia, o którym mowa w ust. 1, podmiot kontrolowany jest obowiązany do przygotowania programu naprawczego oraz przekazania go do zatwierdzenia Prezesowi Urzędu, niepóźniej niż w terminie 21 dni od dnia otrzymania protokołu kontroli.
 
 3. W programie naprawczym, o którym mowa w ust. 2, podmiot kontrolowany określa termin usunięcia poszczególnych niezgodności oraz sposób wykonania przewidywanych działań naprawczych. Do programu naprawczego podmiot kontrolowany może dołączyć dokumenty potwierdzające realizację działań naprawczych, jeżeli częściowo lub w całości zrealizował te działania.
 
@@ -843,7 +853,7 @@ source: pdf
 
 9. W przypadku stwierdzenia w trakcie kontroli, o której mowa w ust. 7, że podmiot kontrolowany nie usunął w terminie stwierdzonych niezgodności, Prezes Urzędu nakłada na podmiot kontrolowany karę administracyjną, zgodnie z art. 209a ust. 1.
 
-**Art. 29c.** Protokół kontroli nie stanowi informacji publicznej w rozumieniu ustawy z dnia 6 września 2001 r. o dostępie do informacji publicznej (Dz. U. z 2022 r. poz. 902).
+**Art. 29c.** Protokół kontroli nie stanowi informacji publicznej w rozumieniu ustawy z dnia 6 września 2001 r. o dostępie do informacji publicznej (Dz. U. z 2022 r. poz. 902 oraz z 2025 r. poz. 1844).
 
 **Art. 30.** Minister właściwy do spraw transportu określi, w drodze rozporządzenia, szczegółowe warunki i sposób wykonywania kontroli, stosowane przy tym dokumenty i ich wzory oraz sposób planowania kontroli, w tym opracowania planu kontroli, z uwzględnieniem zachowania wymogów bezpieczeństwa działalności lotniczej oraz dążąc do uproszczenia procedur kontrolnych.
 
@@ -975,7 +985,7 @@ source: pdf
 
 5. Jeżeli dane podlegające wpisowi opierają się na dokumentach, dokumenty te powinny być dołączone do zgłoszenia w oryginałach albo uwierzytelnionych notarialnie lub urzędowo odpisach, kopiach.
 
-5a. Prezes Urzędu przed wpisaniem statku powietrznego do rejestru statków, korzystając z uprawnienia, o którym mowa w art. 4 ust. 1 pkt 16 i ust. 4 pkt 2 ustawy z dnia 24 sierpnia 2007 r. o udziale Rzeczypospolitej Polskiej w Systemie Informacyjnym Schengen oraz Wizowym Systemie Informacyjnym (Dz. U. z 2023 r. poz. 1355 oraz z 2024 r. poz. 1688), weryfikuje, czy statek powietrzny lub silnik statku powietrznego nie został skradziony, przywłaszczony, utracony lub nie jest poszukiwany jako dowód w postępowaniu karnym lub postępowaniu karnym skarbowym.
+5a. Prezes Urzędu przed wpisaniem statku powietrznego do rejestru statków, korzystając z uprawnienia, o którym mowa w art. 4 ust. 1 pkt 16 i ust. 4 pkt 2 ustawy z dnia 24 sierpnia 2007 r. o udziale Rzeczypospolitej Polskiej w Systemie Informacyjnym Schengen oraz Wizowym Systemie Informacyjnym (Dz. U. z 2026 r. poz. 1061), weryfikuje, czy statek powietrzny lub silnik statku powietrznego nie został skradziony, przywłaszczony, utracony lub nie jest poszukiwany jako dowód w postępowaniu karnym lub postępowaniu karnym skarbowym.
 
 6. Prezes Urzędu potwierdza wpisanie statku do rejestru statków wydaniem świadectwa rejestracji oraz przydzieleniem znaków rejestracyjnych.
 
@@ -1003,7 +1013,7 @@ source: pdf
 - **2)** statek powietrzny zaginął i w ciągu 3 miesięcy nie został odnaleziony lub został odnaleziony, lecz znajduje się w miejscu niedostępnym;
 - **3)** statek powietrzny uległ zniszczeniu lub utracił trwale zdatność do lotów;
 - **4)** statek podlega wpisowi do obcego rejestru;
-- **4a)** statek powietrzny podlega wpisowi do rejestru, o którym mowa w art. 43 ust. 1, art. 44 ust. 1 i 2 albo art. 44a ust. 1;
+- **4a)** statek powietrzny podlega wpisowi do rejestru, o którym mowa w art. 43 ust. 1, art. 44 ust. 1 albo art. 44a ust. 1;
 - **5)** mimo zaistnienia odpowiednich okoliczności nie obowiązuje porozumienie, o którym mowa w art. 32 ust. 1.
 
 2. Do czasu wykreślenia statku powietrznego z rejestru statków nie uznaje się wpisu tego statku do rejestru innego państwa.
@@ -1038,19 +1048,83 @@ source: pdf
 
 2. Minister Obrony Narodowej określi, w drodze zarządzenia, sposób prowadzenia rejestru wojskowych statków powietrznych, tryb dokonywania wpisu i wykreśleń tych statków z rejestru oraz wzór rejestru.
 
-3. Komendant Główny Żandarmerii Wojskowej prowadzi rejestr bezzałogowych statków powietrznych używanych przez Żandarmerię Wojskową w celu realizacji zadań określonych w art. 4 ustawy z dnia 24 sierpnia 2001 r. o Żandarmerii Wojskowej i wojskowych organach porządkowych (Dz. U. z 2025 r. poz. 12 i 179).
+3. Komendant Główny Żandarmerii Wojskowej prowadzi rejestr bezzałogowych statków powietrznych używanych przez Żandarmerię Wojskową w celu realizacji zadań określonych w art. 4 ustawy z dnia 24 sierpnia 2001 r. o Żandarmerii Wojskowej i wojskowych organach porządkowych (Dz. U. z 2026 r. poz. 159 i 815).
 
 4. Minister Obrony Narodowej określi, w drodze zarządzenia, z uwzględnieniem wymogów dotyczących ochrony informacji niejawnych, sposób prowadzenia rejestru, o którym mowa w ust. 3, tryb dokonywania wpisów i wykreśleń w rejestrze oraz wzór rejestru, a także wzór wniosku o wpisanie do rejestru, zmianę danych w rejestrze lub wykreślenie z rejestru.
 
 **Art. 44.**
 
-1. Minister właściwy do spraw wewnętrznych prowadzi rejestr statków powietrznych lotnictwa służb porządku publicznego, z wyłączeniem rejestru bezzałogowych statków powietrznych.
+1. Komendant Główny Policji, Komendant Główny Straży Granicznej, Komendant Główny Państwowej Straży Pożarnej oraz Komendant Służby Ochrony Państwa prowadzą odrębnie dla każdej ze służb rejestry statków powietrznych lotnictwa służb porządku publicznego, w tym rejestry bezzałogowych statków powietrznych, zwane dalej „rejestrami statków powietrznych lspp”.
 
-2. Komendant Główny Policji, Komendant Główny Straży Granicznej, Komendant Główny Państwowej Straży Pożarnej oraz Komendant Służby Ochrony Państwa prowadzą odrębnie dla każdej ze służb rejestry bezzałogowych statków powietrznych używanych przez te służby.
+2. Rejestry statków powietrznych lspp mogą być prowadzone w formie elektronicznej.
 
-3. Minister właściwy do spraw wewnętrznych określi, w drodze rozporządzenia, sposób prowadzenia rejestru, o którym mowa w ust. 1, tryb dokonywania wpisów i wykreśleń w rejestrze oraz wzór rejestru, wzór wniosku o wpisanie do rejestru, zmianę danych w rejestrze lub wykreślenie z rejestru oraz wzór świadectwa rejestracji, uwzględniając dane podlegające wpisowi, w szczególności znaki rejestracyjne oraz typ i numer fabryczny statku powietrznego.
+3. Wpisowi do rejestru statków powietrznych lspp podlegają statki powietrzne:
 
-4. Komendant Główny Policji, Komendant Główny Straży Granicznej, Komendant Główny Państwowej Straży Pożarnej oraz Komendant Służby Ochrony Państwa, po uprzednim uzgodnieniu z ministrem właściwym do spraw wewnętrznych, określą, w drodze zarządzeń, z uwzględnieniem wymogów dotyczących ochrony informacji niejawnych, odrębnie dla każdej ze służb, sposób prowadzenia rejestru bezzałogowych statków powietrznych używanych przez te służby, tryb dokonywania wpisów i wykreśleń w rejestrze oraz wzór rejestru, a także wzór wniosku o wpisanie do rejestru, zmianę danych w rejestrze lub wykreślenie z rejestru.
+- **1)** samoloty;
+- **2)** śmigłowce;
+- **3)** spadochrony ratownicze;
+- **4)** bezzałogowe statki powietrzne, z wyłączeniem bezzałogowych statków powietrznych pozyskiwanych do niszczenia celów metodą samozniszczenia lub zniszczenia podczas użycia;
+- **5)** inne niż wymienione w pkt 1–3 statki powietrzne przeznaczone do przewożenia osób i ładunku.
+
+4. W rejestrze statków powietrznych lspp wpisuje się w szczególności:
+
+- **1)** dane dotyczące:
+    - **a)** rodzaju i charakterystyki statku powietrznego,
+    - **b)** właściciela lub innego niż właściciel użytkownika statku powietrznego;
+
+- **2)** typ i numer fabryczny statku powietrznego;
+- **3)** znaki rejestracyjne statków powietrznych, które składają się z następujących elementów:
+    - **a)** znaku przynależności,
+    - **b)** znaku rozpoznawczego.
+
+5. Każda zmiana danych zawartych w rejestrze statków powietrznych lspp, w tym danych w zakresie cech eksploatacyjnych oraz technicznych statku powietrznego, podlega wpisowi do tego rejestru przez właściwy organ.
+
+6. Wpisu statku powietrznego do rejestru statków powietrznych lspp dokonuje się na pisemny wniosek komendanta jednostki organizacyjnej lub kierownika komórki organizacyjnej.
+
+7. Wniosek, o którym mowa w ust. 6, zawiera:
+
+- **1)** nazwę i adres jednostki organizacyjnej lub komórki organizacyjnej wnioskodawcy;
+- **2)** nazwę i adres właściciela lub użytkownika statku powietrznego;
+- **3)** rodzaj i typ statku powietrznego;
+- **4)** serię, numer fabryczny, rok budowy i nazwę wytwórcy statku powietrznego;
+- **5)** oświadczenie, że wnioskodawca jest właścicielem tego statku powietrznego;
+- **6)** oświadczenie, że statek powietrzny nie jest zarejestrowany w innym rejestrze.
+
+8. Do wniosku, o którym mowa w ust. 6, wnioskodawca jest obowiązany dołączyć:
+
+- **1)** świadectwo zdatności w zakresie hałasu w odniesieniu do statków powietrznych – jeżeli jest wymagane;
+- **2)** dowód przekazania statku powietrznego przez jego właściciela użytkownikowi wymienionemu we wniosku;
+- **3)** dowód wykreślenia z innego rejestru, w odniesieniu do statków powietrznych uprzednio wpisanych do innego rejestru;
+- **4)** kopię dokumentu stwierdzającego zawarcie umowy ubezpieczenia odpowiedzialności cywilnej lub stwierdzającego opłacenie składki tego ubezpieczenia przez właściciela statku powietrznego – jeżeli są wymagane;
+- **5)** fotografie lub ich zapis cyfrowy przedstawiające oznakowanie statku powietrznego, którego dotyczy wniosek.
+
+9. Wpisu statku powietrznego do rejestru statków powietrznych lspp dokonuje się po stwierdzeniu, że:
+
+- **1)** wniosek o wpisanie statku powietrznego do rejestru statków powietrznych lspp spełnia wymagania zawarte w ust. 7 i 8;
+- **2)** dane zawarte we wniosku oraz w dokumentach dołączonych do tego wniosku wykazują, że są spełnione wymogi warunkujące dopuszczenie statku powietrznego do bezpiecznej eksploatacji w powietrzu.
+
+10. Potwierdzeniem wpisania statku powietrznego do rejestru statków powietrznych lspp jest świadectwo rejestracji wraz z przydzieleniem znaków rejestracyjnych.
+
+11. Świadectwo rejestracji statku powietrznego sporządza się w języku polskim z tłumaczeniem na język angielski dla statków powietrznych przeznaczonych do wykonywania lotów międzynarodowych.
+
+12. Świadectwo rejestracji statku powietrznego jest ważne bezterminowo pod warunkiem spełnienia wymagań technicznych potwierdzonych w aktualnym świadectwie zdatności do lotu.
+
+13. Właściwy organ odmawia wpisania statku powietrznego do rejestru statków powietrznych lspp, jeżeli nie zostały spełnione wymagania, o których mowa w ust. 7 i 8.
+
+14. Wykreślenie statku powietrznego z rejestru statków powietrznych lspp następuje na pisemny wniosek podmiotów, o których mowa w ust. 6, lub z urzędu, jeżeli:
+
+- **1)** utracił aktualność jeden z dokumentów, o których mowa w ust. 8;
+- **2)** statek powietrzny uległ zniszczeniu lub utracił trwale zdatność do lotów;
+- **3)** ważność świadectwa zdatności do lotu nie została przedłużona w ciągu dwóch lat od dnia jej wygaśnięcia;
+- **4)** nie zgłoszono zmiany danych podlegających wpisaniu do rejestru statków powietrznych lspp.
+
+15. Do wniosku o wykreślenie statku powietrznego z rejestru statków powietrznych lspp dołącza się świadectwo rejestracji tego statku powietrznego.
+
+16. Po otrzymaniu zawiadomienia o wykreśleniu statku powietrznego z rejestru statków powietrznych lspp podmioty, o których mowa w ust. 6, są obowiązane usunąć ze statku powietrznego znaki rejestracyjne, chyba że uzyskają zgodę na ich pozostawienie.
+
+17. Komendant Główny Policji, Komendant Główny Straży Granicznej, Komendant Główny Państwowej Straży Pożarnej oraz Komendant Służby Ochrony Państwa określą, w drodze zarządzenia, każdy w zakresie swojej właściwości, sposób prowadzenia rejestru statków powietrznych lspp, szczegółowy tryb dokonywania wpisów i wykreśleń w rejestrze statków powietrznych lspp, a także wzór rejestru statków powietrznych lspp, wzór wniosku o wpisanie i zmianę danych w rejestrze statków powietrznych lspp, wzór wniosku o wykreślenie z rejestru statków powietrznych lspp oraz wzór świadectwa rejestracji, uwzględniając dane podlegające wpisowi, w szczególności znaki rejestracyjne oraz typ i numer fabryczny statku powietrznego.
+
+18. Projekt zarządzenia, o którym mowa w ust. 17, podlega uzgodnieniu z ministrem właściwym do spraw wewnętrznych.
 
 **Art. 44a.**
 
@@ -1104,7 +1178,7 @@ source: pdf
 
 1. Dla statków powietrznych nieobjętych nadzorem EASA Prezes Urzędu stwierdza zgodność stanu technicznego statku powietrznego zarejestrowanego w rejestrze statków z wymaganiami określonymi w certyfikacie typu wydanym lub uznanym przez Prezesa Urzędu oraz ustanowionymi przepisami prawa w zakresie ciągłej zdatności do lotu statku powietrznego przez wydanie świadectwa zdatności do lotu.
 
-2. Świadectwo zdatności do lotu wydaje się, kierując się względami bezpieczeństwa, na czas określony nie dłuższy niż 24 miesiące.
+2. Świadectwo zdatności do lotu wydaje się, kierując się względami bezpieczeństwa, na czas określony niedłuższy niż 24 miesiące.
 
 3. Prezes Urzędu odmawia wydania świadectwa zdatności do lotu, jeżeli statek powietrzny nie spełnia wymagań, o których mowa w ust. 1.
 
@@ -1252,9 +1326,9 @@ source: pdf
 
 2. Lotniskiem użytku publicznego jest lotnisko otwarte dla wszystkich statków powietrznych w terminach i godzinach ustalonych przez zarządzającego tym lotniskiem i podanych do publicznej wiadomości.
 
-2a. W odniesieniu do lotnisk niepodlegających wymogom rozporządzenia nr 2018/1139/UE dopuszcza się tworzenie lotnisk użytku publicznego o ograniczonej certyfikacji. Do lotnisk tych nie stosuje się przepisów art. 55 ust. 5, art. 64a, art. 68 ust. 3 pkt 5 i 7, art. 77b, art. 84 ust. 2 pkt 3, art. 173 ust. 1 i art. 175 ust. 7 pkt 3, a w przypadku gdy lotniska takie obsługują nie więcej niż 5 000 000 pasażerów w ciągu roku, liczonych zgodnie z art. 77g ust. 1, nie stosuje się również przepisów art. 77, art. 77a i art. 77h ust. 1.
+2a. W odniesieniu do lotnisk niepodlegających wymogom rozporządzenia nr 2018/1139/UE dopuszcza się tworzenie lotnisk użytku publicznego o ograniczonej certyfikacji. Do lotnisk tych nie stosuje się przepisów art. 55 ust. 5, art. 64a, art. 68 ust. 3 pkt 5 i 7, art. 77b, art. 84 ust. 2 pkt 3, art. 173 ust. 1 i art. 175 ust. 7 pkt 3, a w przypadku gdy lotniska takie obsługują niewięcej niż 5 000 000 pasażerów w ciągu roku, liczonych zgodnie z art. 77g ust. 1, nie stosuje się również przepisów art. 77, art. 77a i art. 77h ust. 1.
 
-2b. W odniesieniu do lotnisk, którym przyznano odstępstwo, o którym mowa w art. 2 ust. 7 rozporządzenia nr 2018/1139/UE, nie stosuje się przepisów art. 55 ust. 5, art. 64a, art. 68 ust. 3 pkt 5 i 7, art. 77b, art. 84 ust. 2 pkt 3, art. 173 ust. 1 i art. 175 ust. 7 pkt 3, a w przypadku gdy lotniska takie obsługują nie więcej niż 5 000 000 pasażerów w ciągu roku, liczonych zgodnie z art. 77g ust. 1, nie stosuje się również przepisów art. 77, art. 77a i art. 77h ust. 1.
+2b. W odniesieniu do lotnisk, którym przyznano odstępstwo, o którym mowa w art. 2 ust. 7 rozporządzenia nr 2018/1139/UE, nie stosuje się przepisów art. 55 ust. 5, art. 64a, art. 68 ust. 3 pkt 5 i 7, art. 77b, art. 84 ust. 2 pkt 3, art. 173 ust. 1 i art. 175 ust. 7 pkt 3, a w przypadku gdy lotniska takie obsługują niewięcej niż 5 000 000 pasażerów w ciągu roku, liczonych zgodnie z art. 77g ust. 1, nie stosuje się również przepisów art. 77, art. 77a i art. 77h ust. 1.
 
 3. Lotniskiem użytku wyłącznego jest lotnisko wykorzystywane przez zarządzającego tym lotniskiem, użytkowników lotniska wymienionych w dokumentacji rejestracyjnej tego lotniska oraz za zgodą zarządzającego lotniskiem – przez innych użytkowników lotniska.
 
@@ -1273,7 +1347,7 @@ source: pdf
 
 7. Lotnisko użytku wyłącznego może zostać otwarte dla wszystkich statków powietrznych w terminach i godzinach ustalonych przez zarządzającego tym lotniskiem i podanych do publicznej wiadomości. Po dokonaniu wpisu do rejestru lotnisk zmiany w zakresie dostępności dla użytkowników lotnisko staje się lotniskiem użytku publicznego niepodlegającym certyfikacji, o ile nie podlega wymogom rozporządzenia nr 216/2008/WE.
 
-7a. Do lotnisk, o których mowa w ust. 7, nie stosuje się przepisów art. 55 ust. 5, art. 64a, art. 68 ust. 3 pkt 5 i 7, art. 77b, art. 84 ust. 2 pkt 3, art. 173 ust. 1 i art. 175 ust. 7 pkt 3, a w przypadku gdy lotnisko takie obsługuje nie więcej niż 5 000 000 pasażerów w ciągu roku, liczonych zgodnie z art. 77g ust. 1, nie stosuje się również przepisów art. 77, art. 77a i art. 77h ust. 1.
+7a. Do lotnisk, o których mowa w ust. 7, nie stosuje się przepisów art. 55 ust. 5, art. 64a, art. 68 ust. 3 pkt 5 i 7, art. 77b, art. 84 ust. 2 pkt 3, art. 173 ust. 1 i art. 175 ust. 7 pkt 3, a w przypadku gdy lotnisko takie obsługuje niewięcej niż 5 000 000 pasażerów w ciągu roku, liczonych zgodnie z art. 77g ust. 1, nie stosuje się również przepisów art. 77, art. 77a i art. 77h ust. 1.
 
 7b. Z lotnisk, o których mowa w ust. 7, dopuszcza się wykonywanie następujących lotów w ruchu krajowym:
 
@@ -1294,7 +1368,7 @@ source: pdf
 - **1)** organ administracji publicznej Rzeczypospolitej Polskiej;
 - **2)** państwowa lub samorządowa jednostka organizacyjna;
 - **3)** spółka kapitałowa z siedzibą na terytorium Rzeczypospolitej Polskiej albo innego państwa członkowskiego Unii Europejskiej, Konfederacji Szwajcarskiej lub państwa członkowskiego Europejskiego Porozumienia o Wolnym Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym, której członek zarządu – w przypadku zarządu jednoosobowego, lub co najmniej dwóch członków zarządu – w przypadku zarządu wieloosobowego, posiadają znajomość języka polskiego, co wykazuje się złożeniem stosownego oświadczenia pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń;
-- **4)** stowarzyszenie lub podmiot, do którego odpowiednio stosuje się przepisy ustawy z dnia 7 kwietnia 1989 r. – Prawo o stowarzyszeniach (Dz. U. z 2020 r. poz. 2261), których przedmiotem działalności jest działalność lotnicza, utworzone zgodnie z przepisami prawa polskiego;
+- **4)** stowarzyszenie lub podmiot, do którego odpowiednio stosuje się przepisy ustawy z dnia 7 kwietnia 1989 r. – Prawo o stowarzyszeniach (Dz. U. z 2020 r. poz. 2261 oraz z 2026 r. poz. 316 i 346), których przedmiotem działalności jest działalność lotnicza, utworzone zgodnie z przepisami prawa polskiego;
 - **5)** osoba fizyczna posiadająca miejsce stałego pobytu na terytorium Rzeczypospolitej Polskiej albo innego państwa członkowskiego Unii Europejskiej, Konfederacji Szwajcarskiej lub państwa członkowskiego Europejskiego Porozumienia o Wolnym Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym, a w przypadku gdy nie jest ona obywatelem polskim – również posiadająca znajomość języka polskiego lub zatrudniająca co najmniej jedną osobę upoważnioną do jej reprezentowania, posiadającą znajomość języka polskiego, co wykazuje złożeniem stosownego oświadczenia pod rygorem odpowiedzialności karnej za składanie fałszywych oświadczeń.
 
 2a. Lotnisko użytku wyłącznego może założyć podmiot posiadający miejsce stałego pobytu lub siedzibę na terytorium Rzeczypospolitej Polskiej albo innego państwa członkowskiego Unii Europejskiej, Konfederacji Szwajcarskiej lub państwa członkowskiego Europejskiego Porozumienia o Wolnym Handlu (EFTA) – strony umowy o Europejskim Obszarze Gospodarczym.
@@ -1302,7 +1376,7 @@ source: pdf
 3. Do wniosku, o którym mowa w ust. 1, wnioskodawca jest obowiązany dołączyć:
 
 - **1)** dokumenty potwierdzające spełnienie przez wnioskodawcę wymogów, o których mowa w ust. 2 albo 2a;
-- **2)** wypis i wyrys z planu zagospodarowania przestrzennego województwa, o ile został uchwalony, oraz wypis i wyrys z miejscowego planu zagospodarowania przestrzennego dla terenu lotniska oraz obszarów go otaczających, znajdujących się w strefie jego oddziaływania, odpis decyzji o lokalizacji inwestycji celu publicznego, odpis decyzji o warunkach zabudowy, odpis decyzji o zezwoleniu na realizację inwestycji w zakresie lotniska użytku publicznego albo odpis decyzji o ustaleniu lokalizacji inwestycji w zakresie CPK w rozumieniu przepisów ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym (Dz. U. z 2024 r. poz. 1747);
+- **2)** wypis i wyrys z planu zagospodarowania przestrzennego województwa, o ile został uchwalony, oraz wypis i wyrys z miejscowego planu zagospodarowania przestrzennego dla terenu lotniska oraz obszarów go otaczających, znajdujących się w strefie jego oddziaływania, odpis decyzji o lokalizacji inwestycji celu publicznego, odpis decyzji o warunkach zabudowy, odpis decyzji o zezwoleniu na realizację inwestycji w zakresie lotniska użytku publicznego albo odpis decyzji o ustaleniu lokalizacji inwestycji w zakresie CPK w rozumieniu przepisów ustawy z dnia 10 maja 2018 r. o Centralnym Porcie Komunikacyjnym (Dz. U. z 2024 r. poz. 1747 oraz z 2025 r. poz. 1531);
 - **2a)** zatwierdzony przez ministra właściwego do spraw transportu plan generalny lotniska, o którym mowa w ust. 5 – w przypadku lotnisk użytku publicznego;
 - **3)** program wykorzystania lotniska;
 - **4)** prognozę i plan organizacji ruchu lotniczego na lotnisku i w jego rejonie ze wskazaniem sposobów uniknięcia kolizji z ruchem prowadzonym z istniejących już sąsiednich lotnisk;
@@ -1310,14 +1384,14 @@ source: pdf
 - **6)** (uchylony)
 - **7)** dokumenty stwierdzające prawo dysponowania nieruchomością na cele budowy lotniska;
 - **8)** mapę z naniesionymi powierzchniami ograniczającymi przeszkody na lotnisku i w jego otoczeniu, z uwzględnieniem istniejących przeszkód lotniczych;
-- **8a)** w przypadku przedsięwzięć, dla których wydano decyzję o środowiskowych uwarunkowaniach w postępowaniu wymagającym udziału społeczeństwa – załącznik graficzny określający przewidywany teren, na którym będzie realizowane przedsięwzięcie, oraz przewidywany obszar, na który będzie oddziaływać przedsięwzięcie, o ile dołączenie tego załącznika było wymagane przez przepisy obowiązujące w dniu złożenia wniosku o wydanie decyzji o środowiskowych uwarunkowaniach, w szczególności mapę, o której mowa w art. 74 ust. 1 pkt 3a ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2024 r. poz. 1112, 1881 i 1940);
+- **8a)** w przypadku przedsięwzięć, dla których wydano decyzję o środowiskowych uwarunkowaniach w postępowaniu wymagającym udziału społeczeństwa – załącznik graficzny określający przewidywany teren, na którym będzie realizowane przedsięwzięcie, oraz przewidywany obszar, na który będzie oddziaływać przedsięwzięcie, o ile dołączenie tego załącznika było wymagane przez przepisy obowiązujące w dniu złożenia wniosku o wydanie decyzji o środowiskowych uwarunkowaniach, w szczególności mapę, o której mowa w art. 74 ust. 1 pkt 3a ustawy z dnia 3 października 2008 r. o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o ocenach oddziaływania na środowisko (Dz. U. z 2026 r. poz. 670, 875, 1097 i 1157);
 - **9)** profile pól wznoszenia i podejścia.
 - **10)** (uchylony)
 - **11)** (uchylony)
 
 4. (uchylony)
 
-5. Zakładający lotnisko użytku publicznego lub, w przypadku istniejących lotnisk użytku publicznego, zarządzający tym lotniskiem opracowuje plan generalny lotniska użytku publicznego stanowiący plan rozwoju tego lotniska, sporządzony na okres nie krótszy niż 20 lat, zwany dalej „planem generalnym”.
+5. Zakładający lotnisko użytku publicznego lub, w przypadku istniejących lotnisk użytku publicznego, zarządzający tym lotniskiem opracowuje plan generalny lotniska użytku publicznego stanowiący plan rozwoju tego lotniska, sporządzony na okres niekrótszy niż 20 lat, zwany dalej „planem generalnym”.
 
 6. Plan generalny określa:
 
@@ -1334,7 +1408,7 @@ source: pdf
 8. Plan generalny po zaopiniowaniu przez Prezesa Urzędu w zakresie, o którym mowa w ust. 6 pkt 1–6, oraz po uzgodnieniu z:
 
 - **1)** (uchylony)
-- **2)** Ministrem Obrony Narodowej – w zakresie terenów zamkniętych w rozumieniu przepisów ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151 i 1824 oraz z 2025 r. poz. 1019),
+- **2)** Ministrem Obrony Narodowej – w zakresie terenów zamkniętych w rozumieniu przepisów ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne (Dz. U. z 2024 r. poz. 1151 i 1824 oraz z 2025 r. poz. 1019, 1542 i 1792),
 - **3)** ministrem właściwym do spraw rozwoju regionalnego – w zakresie zgodności z programami rządowymi dotyczącymi rozwoju kraju, w tym jego poszczególnych regionów – podlega zatwierdzeniu przez ministra właściwego do spraw transportu w zakresie zgodności z polityką transportową kraju.
 
 9. (uchylony)
@@ -1346,7 +1420,7 @@ source: pdf
 12. Prezes Urzędu uwzględnia zapisy zatwierdzonego planu generalnego w szczególności przy:
 
 - **1)** wydawaniu zezwoleń, o których mowa w art. 61 ust. 1;
-- **2)** uzgadnianiu projektów planów, projektów decyzji oraz wydawaniu opinii, o których mowa w art. 86 ust. 7 i 11 oraz art. 87 7 .
+- **2)** uzgadnianiu projektów planów, projektów decyzji oraz wydawaniu opinii, o których mowa w art. 86 ust. 7 i 11 oraz art. 87 .
 
 **Art. 55a.**
 
@@ -1450,15 +1524,26 @@ source: pdf
 
 **Art. 60.**
 
-1. Minister Obrony Narodowej prowadzi rejestr lotnisk i lądowisk wojskowych, a minister właściwy do spraw wewnętrznych prowadzi rejestr lotnisk i lądowisk lotnictwa służb porządku publicznego.
+1. Minister Obrony Narodowej prowadzi rejestr lotnisk i lądowisk wojskowych.
 
-2. Ministrowie, o których mowa w ust. 1, określą, w drodze zarządzeń, sposób prowadzenia rejestrów, tryb wpisu lotnisk i lądowisk do rejestrów, o których mowa w ust. 1, oraz wzory tych rejestrów.
+1a. Rejestry lotnisk i lądowisk lotnictwa służb porządku publicznego prowadzą:
 
-3. Jeżeli lotnisko, o którym mowa w ust. 1, ma być wykorzystywane także przez lotnictwo cywilne, wówczas lotnisko to wpisuje się również do rejestru lotnisk. Jako zarządzającego tym lotniskiem wpisuje się podmiot uzgodniony przez zainteresowanych ministrów. Obowiązek złożenia wniosku w tej sprawie spoczywa na tym podmiocie.
+- **1)** w odniesieniu do Policji – Komendant Główny Policji;
+- **2)** w odniesieniu do Straży Granicznej – Komendant Główny Straży Granicznej.
+
+2. Minister Obrony Narodowej określi, w drodze zarządzenia, sposób prowadzenia rejestru, tryb wpisu lotnisk i lądowisk do rejestru, o którym mowa w ust. 1, oraz wzór tego rejestru.
+
+2a. W rejestrach, o których mowa w ust. 1a, wpisuje się w szczególności nazwę lotniska (lądowiska), położenie lotniska (lądowiska), rozmiary lotniska (lądowiska), a także dane właściciela lotniska (lądowiska), głównego użytkownika lotniska (lądowiska) oraz zarządzającego lotniskiem (lądowiskiem).
+
+2b. Komendant Główny Policji i Komendant Główny Straży Granicznej określą, w drodze zarządzenia, każdy w zakresie swojej właściwości, sposób prowadzenia rejestrów, tryb wpisu lotnisk i lądowisk do rejestrów, o których mowa w ust. 1a, wzory tych rejestrów, wzory wniosków o wpisanie i zmianę danych w rejestrze lotnisk i lądowisk, wzory wniosków o wykreślenie z rejestru lotnisk i lądowisk oraz wzory świadectw rejestracji, mając na uwadze bezpieczną eksploatację lotnisk i lądowisk Policji i Straży Granicznej.
+
+2c. Projekt zarządzenia, o którym mowa w ust. 2b, podlega uzgodnieniu z ministrem właściwym do spraw wewnętrznych.
+
+3. Jeżeli lotnisko, o którym mowa w ust. 1 lub 1a, ma być wykorzystywane także przez lotnictwo cywilne, wówczas lotnisko to wpisuje się również do rejestru lotnisk. Jako zarządzającego tym lotniskiem wpisuje się podmiot uzgodniony przez zainteresowanych ministrów. Obowiązek złożenia wniosku w tej sprawie spoczywa na tym podmiocie.
 
 3a. Przepisu ust. 3 nie stosuje się do lotnisk wojskowych wykorzystywanych do startów i lądowań cywilnych statków powietrznych wykonujących loty, o których mowa w art. 66a ust. 1.
 
-4. Jeżeli lądowisko, o którym mowa w ust. 1, ma być wykorzystywane także przez lotnictwo cywilne, wówczas lądowisko to wpisuje się do ewidencji lądowisk.
+4. Jeżeli lądowisko, o którym mowa w ust. 1 lub 1a, ma być wykorzystywane także przez lotnictwo cywilne, wówczas lądowisko to wpisuje się do ewidencji lądowisk.
 
 **Art. 61.**
 
@@ -1492,7 +1577,7 @@ source: pdf
 
 **Art. 64.**
 
-1. Kto zamierza nabyć lub objąć akcje lub udziały w spółce zakładającej lotnisko użytku publicznego albo spółce będącej założycielem lub właścicielem istniejącego lotniska użytku publicznego w ilości zapewniającej mu osiągnięcie lub przekroczenie odpowiednio 25 %, 33 % lub 49 % ogólnej liczby głosów na zgromadzeniu wspólników lub walnym zgromadzeniu lub podejmuje inne działania, w wyniku czego stanie się podmiotem dominującym w rozumieniu ustawy z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych (Dz. U. z 2025 r. poz. 592) w podmiocie zakładającym lotnisko albo będącym założycielem lub właścicielem lotniska użytku publicznego, zawiadamia o tym ministra właściwego do spraw transportu – pod rygorem nieważności.
+1. Kto zamierza nabyć lub objąć akcje lub udziały w spółce zakładającej lotnisko użytku publicznego albo spółce będącej założycielem lub właścicielem istniejącego lotniska użytku publicznego w ilości zapewniającej mu osiągnięcie lub przekroczenie odpowiednio 25 %, 33 % lub 49 % ogólnej liczby głosów na zgromadzeniu wspólników lub walnym zgromadzeniu lub podejmuje inne działania, w wyniku czego stanie się podmiotem dominującym w rozumieniu ustawy z dnia 29 lipca 2005 r. o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych (Dz. U. z 2025 r. poz. 592 oraz z 2026 r. poz. 176, 644, 1034, 1074 i 1206) w podmiocie zakładającym lotnisko albo będącym założycielem lub właścicielem lotniska użytku publicznego, zawiadamia o tym ministra właściwego do spraw transportu – pod rygorem nieważności.
 
 2. Nie zawiadamia się ministra właściwego do spraw transportu, gdy działania, o których mowa w ust. 1, stanowią koncentrację o wymiarze wspólnotowym w rozumieniu rozporządzenia Rady (WE) nr 139/2004 z dnia 20 stycznia 2004 r. w sprawie kontroli koncentracji przedsiębiorstw (rozporządzenie WE w sprawie kontroli łączenia przedsiębiorstw) (Dz. Urz. WE L 24 z 29.01.2004, str. 1; Dz. Urz. UE Polskie wydanie specjalne, rozdz. 8, t. 3, str. 40). W takim przypadku do działań tych stosuje się przepisy tego rozporządzenia.
 
@@ -1525,9 +1610,9 @@ source: pdf
 - **3)** zmiany przedmiotu przedsiębiorstwa spółki;
 - **4)** zbycia albo wydzierżawienia przedsiębiorstwa lub jego zorganizowanej części oraz ustanowienia na nich ograniczonego prawa rzeczowego.
 
-3. Zarząd spółki niezwłocznie powiadamia ministra właściwego do spraw transportu o dokonaniu czynności prawnej, o której mowa w ust. 1 lub 2, nie później jednak niż w terminie 3 dni roboczych od dokonania tej czynności.
+3. Zarząd spółki niezwłocznie powiadamia ministra właściwego do spraw transportu o dokonaniu czynności prawnej, o której mowa w ust. 1 lub 2, niepóźniej jednak niż w terminie 3 dni roboczych od dokonania tej czynności.
 
-4. Minister właściwy do spraw transportu wyraża sprzeciw w terminie 14 dni roboczych od dnia otrzymania powiadomienia, o którym mowa w ust. 3, jednak nie później niż w terminie 21 dni roboczych od dokonania czynności prawnej, o której mowa w ust. 1 lub 2, jeżeli czynność ta narusza porządek publiczny lub bezpieczeństwo publiczne, w tym zagraża bezpiecznej i ciągłej komunikacji lotniczej.
+4. Minister właściwy do spraw transportu wyraża sprzeciw w terminie 14 dni roboczych od dnia otrzymania powiadomienia, o którym mowa w ust. 3, jednak niepóźniej niż w terminie 21 dni roboczych od dokonania czynności prawnej, o której mowa w ust. 1 lub 2, jeżeli czynność ta narusza porządek publiczny lub bezpieczeństwo publiczne, w tym zagraża bezpiecznej i ciągłej komunikacji lotniczej.
 
 5. Skutki czynności prawnej, o której mowa w ust. 1 lub 2, ulegają zawieszeniu:
 
@@ -1743,7 +1828,7 @@ source: pdf
 
 2a. Koordynator działa w sposób niezależny, neutralny, niedyskryminacyjny i przejrzysty.
 
-3. Do koordynatora stosuje się przepisy dotyczące osoby prowadzącej pozarolniczą działalność gospodarczą w rozumieniu przepisów ustaw: z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2025 r. poz. 163, z późn. zm. ), z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2025 r. poz. 350, z późn. zm. ), z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2024 r. poz. 1631 i 1674 oraz z 2025 r. poz. 718, 769 i 1159) oraz z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2024 r. poz. 146, z późn. zm. ).
+3. Do koordynatora stosuje się przepisy dotyczące osoby prowadzącej pozarolniczą działalność gospodarczą w rozumieniu przepisów ustaw: z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2026 r. poz. 592, 779, 846, 1079, 1098 i 1123), z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2026 r. poz. 199, 252, 426, 473, 507 i 734), z dnia 17 grudnia 1998 r. o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych (Dz. U. z 2025 r. poz. 1749 oraz z 2026 r. poz. 26 i 425) oraz z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (Dz. U. z 2025 r. poz. 1461, z późn. zm. ).
 
 3a. Koordynator ponosi odpowiedzialność za szkodę spowodowaną wyłącznie z winy umyślnej lub wskutek rażącego niedbalstwa.
 
@@ -1796,7 +1881,7 @@ source: pdf
 
 **Art. 67fa.**
 
-1. Na wniosek koordynatora lub zarządzającego lotniskiem, w którym wprowadzono koordynację rozkładów lotów, podmiot zarządzający przepływem ruchu lotniczego, o którym mowa w art. 2 pkt 5 rozporządzenia Komisji (UE) nr 255/2010 z dnia 25 marca 2010 r. ustanawiającego wspólne zasady zarządzania przepływem ruchu lotniczego (Dz. Urz. UE L 80 z 26.03.2010, str. 10, z późn. zm.), przedstawia wnioskodawcy przyjęty plan lotu, który dotyczy tego lotniska, bez zbędnej zwłoki, jednak nie później niż zostanie wykonany lot.
+1. Na wniosek koordynatora lub zarządzającego lotniskiem, w którym wprowadzono koordynację rozkładów lotów, podmiot zarządzający przepływem ruchu lotniczego, o którym mowa w art. 2 pkt 5 rozporządzenia Komisji (UE) nr 255/2010 z dnia 25 marca 2010 r. ustanawiającego wspólne zasady zarządzania przepływem ruchu lotniczego (Dz. Urz. UE L 80 z 26.03.2010, str. 10, z późn. zm.), przedstawia wnioskodawcy przyjęty plan lotu, który dotyczy tego lotniska, bez zbędnej zwłoki, jednak niepóźniej niż zostanie wykonany lot.
 
 2. Koordynator lub zarządzający lotniskiem, w którym wprowadzono koordynację rozkładów lotów, zapewnia dostęp do posiadanego planu lotu Prezesowi Urzędu, podmiotom, o których mowa w art. 77 ust. 1, właściwym organom kontroli ruchu lotniczego oraz użytkownikom statków powietrznych.
 
@@ -1846,7 +1931,7 @@ source: pdf
 
 2a. Zarządzający lotniskiem, w celu zapewnienia bezpieczeństwa lotów, uniemożliwia wykonywanie czynności mających wpływ na bezpieczeństwo lotów, jeżeli dalsze ich wykonywanie zagrażałoby temu bezpieczeństwu.
 
-2b. Zarządzający lotniskiem jest obowiązany, na uzasadniony wniosek komendanta placówki Straży Granicznej stwierdzający istnienie zagrożenia bezpieczeństwa lotów, potwierdzony na piśmie, nie później niż w ciągu 24 godzin od jego zgłoszenia, do bezzwłocznego uniemożliwienia wykonywania pracy lub innych czynności osobie realizującej zadania związane z kontrolą bezpieczeństwa w portach lotniczych.
+2b. Zarządzający lotniskiem jest obowiązany, na uzasadniony wniosek komendanta placówki Straży Granicznej stwierdzający istnienie zagrożenia bezpieczeństwa lotów, potwierdzony na piśmie, niepóźniej niż w ciągu 24 godzin od jego zgłoszenia, do bezzwłocznego uniemożliwienia wykonywania pracy lub innych czynności osobie realizującej zadania związane z kontrolą bezpieczeństwa w portach lotniczych.
 
 2c. Zarządzający lotniskiem nieposiadającym lotniczego przejścia granicznego może udostępnić lotnisko do wykonywania międzynarodowych lotów niehandlowych, na zasadach określonych w art. 73 ust. 5, po uzyskaniu zgody Komendanta Głównego Straży Granicznej i właściwych organów celnych. Zgoda ta jest udzielana na czas oznaczony.
 
@@ -1869,7 +1954,7 @@ source: pdf
 - **5)** posiadać zaktualizowany plan generalny;
 - **6)** określić granicę części lotniczej lotniska podlegającą zatwierdzeniu przez Prezesa Urzędu;
 - **7)** posiadać zezwolenie, o którym mowa w art. 173 ust. 1 pkt 1;
-- **8)** przeprowadzić analizę przepustowości, o której mowa w art. 3 ust. 3 rozporządzenia nr 95/93/WE, w przypadkach i terminie określonych w tym przepisie albo na pisemne żądanie Prezesa Urzędu w terminie określonym w tym żądaniu, nie krótszym niż 3 miesiące od dnia otrzymania żądania.
+- **8)** przeprowadzić analizę przepustowości, o której mowa w art. 3 ust. 3 rozporządzenia nr 95/93/WE, w przypadkach i terminie określonych w tym przepisie albo na pisemne żądanie Prezesa Urzędu w terminie określonym w tym żądaniu, niekrótszym niż 3 miesiące od dnia otrzymania żądania.
 
 3a. Prezes Urzędu żąda, zgodnie z ust. 3 pkt 8, przeprowadzenia analizy przepustowości w przypadku:
 
@@ -1947,7 +2032,7 @@ source: pdf
 
 **Art. 71c.**
 
-1. Ograniczenia operacyjne wprowadzone decyzją, o której mowa w art. 71a ust. 1, Prezes Urzędu zamieszcza w Biuletynie Informacji Publicznej Urzędu nie później niż w terminie 6 miesięcy przed wprowadzeniem ograniczeń operacyjnych i nie później niż na 2 miesiące przed określeniem parametrów koordynacyjnych przydziałów czasu na start i lądowanie, o których mowa w art. 2 lit. m rozporządzenia nr 95/93/WE, dla danego portu lotniczego w odpowiednim sezonie rozkładowym.
+1. Ograniczenia operacyjne wprowadzone decyzją, o której mowa w art. 71a ust. 1, Prezes Urzędu zamieszcza w Biuletynie Informacji Publicznej Urzędu niepóźniej niż w terminie 6 miesięcy przed wprowadzeniem ograniczeń operacyjnych i niepóźniej niż na 2 miesiące przed określeniem parametrów koordynacyjnych przydziałów czasu na start i lądowanie, o których mowa w art. 2 lit. m rozporządzenia nr 95/93/WE, dla danego portu lotniczego w odpowiednim sezonie rozkładowym.
 
 2. W przypadku wprowadzenia ograniczeń operacyjnych w porcie lotniczym i na czas ich obowiązywania, zarządzający lotniskiem jest obowiązany do zamieszczenia na swojej stronie internetowej:
 
@@ -1987,7 +2072,7 @@ source: pdf
 
 2. W przypadku wyznaczenia lotniska jako lotniska międzynarodowego dokonuje się odpowiedniego wpisu do rejestru lotnisk.
 
-3. Lotnisko, o którym mowa w ust. 4, jest obiektem transportu publicznego w rozumieniu ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2024 r. poz. 1145, 1222, 1717 i 1881 oraz z 2025 r. poz. 1077 i 1080).
+3. Lotnisko, o którym mowa w ust. 4, jest obiektem transportu publicznego w rozumieniu ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (Dz. U. z 2026 r. poz. 399, 875 i 912).
 
 4. Rada Ministrów określi, w drodze rozporządzenia, lotniska międzynarodowe, z uwzględnieniem potrzeb danego regionu oraz przepisów określających lotnicze przejścia graniczne.
 
@@ -2008,7 +2093,7 @@ source: pdf
 
 4. Szczegółowe warunki udostępnienia obiektów i urządzeń, o których mowa w ust. 1–3, określają umowy zawierane między zarządzającym lotniskiem a służbami publicznymi i organami administracji publicznej.
 
-5. Przepisy ust. 1–4 nie naruszają przepisów ustawy z dnia 12 października 1990 r. o ochronie granicy państwowej (Dz. U. z 2025 r. poz. 184) oraz innych ustaw określających zadania służb i organów, o których mowa w ust. 1.
+5. Przepisy ust. 1–4 nie naruszają przepisów ustawy z dnia 12 października 1990 r. o ochronie granicy państwowej (Dz. U. z 2026 r. poz. 919) oraz innych ustaw określających zadania służb i organów, o których mowa w ust. 1.
 
 **Art. 75.**
 
@@ -2045,7 +2130,7 @@ source: pdf
     - **a)** statusem lotu HEAD (lot polskiego statku powietrznego nadany przez Komendanta Służby Ochrony Państwa), lub
     - **b)** odpowiednią uwagą w planie lotu.
 
-2. Podmiot, o którym mowa w ust. 1, przekazuje zarządzającemu lotniskiem użytku publicznego, nie później niż w ciągu 24 godzin od zaistnienia zdarzenia będącego podstawą do pobierania opłat lotniskowych, w sposób określony przez zarządzającego lotniskiem w Zintegrowanym Pakiecie Informacji Lotniczych, o którym mowa w art. 121 ust. 3, kopię planu lotu potwierdzającego prawo do skorzystania ze zwolnienia.
+2. Podmiot, o którym mowa w ust. 1, przekazuje zarządzającemu lotniskiem użytku publicznego, niepóźniej niż w ciągu 24 godzin od zaistnienia zdarzenia będącego podstawą do pobierania opłat lotniskowych, w sposób określony przez zarządzającego lotniskiem w Zintegrowanym Pakiecie Informacji Lotniczych, o którym mowa w art. 121 ust. 3, kopię planu lotu potwierdzającego prawo do skorzystania ze zwolnienia lub podstawowe informacje o wykonanym locie potwierdzające prawo do skorzystania ze zwolnienia, jeżeli plan lotu nie był wymagany.
 
 3. Zarządzający lotniskiem użytku publicznego zawiera w taryfie opłat lotniskowych informację odnośnie do lotów zwolnionych z opłat lotniskowych na podstawie ust. 1.
 
@@ -2066,7 +2151,7 @@ source: pdf
 
 5. Prezes Urzędu może zażądać od zarządzającego lotniskiem użytku publicznego przedstawienia dokumentacji potwierdzającej właściwe przeprowadzenie konsultacji, o których mowa w ust. 1, w tym opinii podmiotów, o których mowa w ust. 1, oraz uzasadnienia ich nieuwzględnienia.
 
-6. Informacje przekazywane podczas konsultacji, o których mowa w ust. 1 i art. 77c ust. 1 i 3, stanowią tajemnicę przedsiębiorstwa w rozumieniu art. 11 ust. 2 ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji (Dz. U. z 2022 r. poz. 1233 oraz z 2025 r. poz. 794).
+6. Informacje przekazywane podczas konsultacji, o których mowa w ust. 1 i art. 77c ust. 1 i 3, stanowią tajemnicę przedsiębiorstwa w rozumieniu art. 11 ust. 2 ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu nieuczciwej konkurencji (Dz. U. z 2026 r. poz. 85).
 
 **Art. 77a.**
 
@@ -2082,7 +2167,7 @@ source: pdf
 4. W przypadku gdy co najmniej jedno z lotnisk planowanych do objęcia wspólnym systemem opłat lotniskowych dla lotnisk obsługujących to samo miasto lub konurbację:
 
 - **1)** obsługuje w ciągu roku więcej niż 5 000 000 pasażerów, albo
-- **2)** obsłużyło największą liczbę pasażerów spośród lotnisk użytku publicznego na terytorium Rzeczypospolitej Polskiej w roku kalendarzowym poprzedzającym złożenie wniosku o wyrażenie zgody na zastosowanie przez zarządzającego lotniskiem użytku publicznego wspólnego systemu opłat lotniskowych, jeżeli żadne lotnisko w Rzeczypospolitej Polskiej nie spełnia kryterium określonego w pkt 1 – minister właściwy do spraw transportu, nie później niż na miesiąc przed dniem wyrażenia zgody na zastosowanie wspólnego systemu opłat lotniskowych, przesyła do Komisji Europejskiej informację o planowanym wyrażeniu tej zgody.
+- **2)** obsłużyło największą liczbę pasażerów spośród lotnisk użytku publicznego na terytorium Rzeczypospolitej Polskiej w roku kalendarzowym poprzedzającym złożenie wniosku o wyrażenie zgody na zastosowanie przez zarządzającego lotniskiem użytku publicznego wspólnego systemu opłat lotniskowych, jeżeli żadne lotnisko w Rzeczypospolitej Polskiej nie spełnia kryterium określonego w pkt 1 – minister właściwy do spraw transportu, niepóźniej niż na miesiąc przed dniem wyrażenia zgody na zastosowanie wspólnego systemu opłat lotniskowych, przesyła do Komisji Europejskiej informację o planowanym wyrażeniu tej zgody.
 
 5. W przypadku, o którym mowa w ust. 4, zarządzający lotniskiem przeprowadza w stosunku do każdego z lotnisk planowanych do objęcia wspólnym systemem opłat konsultacje zgodnie z art. 77c.
 
@@ -2090,7 +2175,7 @@ source: pdf
 
 **Art. 77b.**
 
-1. Zarządzający lotniskiem użytku publicznego obsługującym w ciągu roku nie więcej niż 5 000 000 pasażerów przekazuje Prezesowi Urzędu oraz podmiotom, o których mowa w art. 77 ust. 1, do wiadomości, nie później niż na 40 dni przed planowanym terminem wejścia w życie taryfy opłat lotniskowych, ustaloną przez niego, po przeprowadzeniu konsultacji, o których mowa w art. 77, taryfę opłat lotniskowych.
+1. Zarządzający lotniskiem użytku publicznego obsługującym w ciągu roku niewięcej niż 5 000 000 pasażerów przekazuje Prezesowi Urzędu oraz podmiotom, o których mowa w art. 77 ust. 1, do wiadomości, niepóźniej niż na 40 dni przed planowanym terminem wejścia w życie taryfy opłat lotniskowych, ustaloną przez niego, po przeprowadzeniu konsultacji, o których mowa w art. 77, taryfę opłat lotniskowych.
 
 2. Prezes Urzędu, w terminie 14 dni od dnia otrzymania taryfy opłat lotniskowych, o której mowa w ust. 1, w drodze decyzji administracyjnej, nakazuje zmianę taryfy opłat lotniskowych w przypadku, gdy jest ona niezgodna z zasadami dotyczącymi ustalania opłat lotniskowych ustalonymi w Konwencji, o której mowa w art. 3 ust. 2, prawie lotniczym lub w przepisach międzynarodowych, w tym gdy zarządzający lotniskiem nie dopełnił obowiązku przeprowadzenia konsultacji zgodnie z art. 77. W decyzji Prezes Urzędu określa, czy zarządzający lotniskiem użytku publicznego jest obowiązany do ponownego przeprowadzenia konsultacji, o których mowa w art. 77 ust. 1, biorąc pod uwagę zakres nakazanej zmiany oraz jej wpływ na przewoźników lotniczych.
 
@@ -2110,9 +2195,9 @@ source: pdf
 
 8. Przepisy ust. 1–7 stosuje się odpowiednio do zmiany poszczególnych postanowień taryfy opłat lotniskowych.
 
-9. W przypadku nowo zakładanych lotnisk użytku publicznego przepisy ust. 1– 7 stosuje się, przy czym konsultacje, o których mowa w art. 77 ust. 1, prowadzone są z przewoźnikami lotniczymi, którzy planują wykonywanie operacji do lub z danego lotniska użytku publicznego w sezonie rozkładowym, w którym planowane jest wejście w życie taryfy opłat lotniskowych lub w pierwszym sezonie rozkładowym następującym po sezonie, w którym planowane jest wejście w życie opłat, i poinformowali o takich planach zarządzającego lotniskiem, lub z przedstawicielami tych przewoźników. Konsultacje, o których mowa w zdaniu poprzednim mogą zostać rozpoczęte już po złożeniu przez zarządzającego lotniskiem wniosku o wydanie certyfikatu, o którym mowa w art. 160 ust. 3 pkt 3, z zastrzeżeniem, iż tak konsultowane opłaty lotniskowe wejdą w życie nie wcześniej, niż po uzyskaniu przez tego zarządzającego wymaganych przepisami ustawy certyfikatów i zezwoleń.
+9. W przypadku nowo zakładanych lotnisk użytku publicznego przepisy ust. 1– 7 stosuje się, przy czym konsultacje, o których mowa w art. 77 ust. 1, prowadzone są z przewoźnikami lotniczymi, którzy planują wykonywanie operacji do lub z danego lotniska użytku publicznego w sezonie rozkładowym, w którym planowane jest wejście w życie taryfy opłat lotniskowych lub w pierwszym sezonie rozkładowym następującym po sezonie, w którym planowane jest wejście w życie opłat, i poinformowali o takich planach zarządzającego lotniskiem, lub z przedstawicielami tych przewoźników. Konsultacje, o których mowa w zdaniu poprzednim mogą zostać rozpoczęte już po złożeniu przez zarządzającego lotniskiem wniosku o wydanie certyfikatu, o którym mowa w art. 160 ust. 3 pkt 3, z zastrzeżeniem, iż tak konsultowane opłaty lotniskowe wejdą w życie niewcześniej, niż po uzyskaniu przez tego zarządzającego wymaganych przepisami ustawy certyfikatów i zezwoleń.
 
-10. Przepisów ust. 1–9 nie stosuje się do zarządzającego lotniskiem użytku publicznego obsługującym w ciągu roku nie więcej niż 5 000 000 pasażerów, które jest lotniskiem użytku publicznego obsługującym największą liczbę pasażerów na terytorium Rzeczypospolitej Polskiej.
+10. Przepisów ust. 1–9 nie stosuje się do zarządzającego lotniskiem użytku publicznego obsługującym w ciągu roku niewięcej niż 5 000 000 pasażerów, które jest lotniskiem użytku publicznego obsługującym największą liczbę pasażerów na terytorium Rzeczypospolitej Polskiej.
 
 **Art. 77c.**
 
@@ -2211,7 +2296,7 @@ source: pdf
 
 1. Zarządzający lotniskiem użytku publicznego może odmówić podmiotowi, o którym mowa w art. 75 ust. 1, korzystania z obiektów, urządzeń lub świadczenia usług, jeżeli podmiot ten dopuścił się zwłoki, w rozumieniu przepisów Kodeksu cywilnego, w regulowaniu opłat lotniskowych należnych temu zarządzającemu, pod warunkiem że nie spowoduje to zagrożenia bezpieczeństwa wykonywania operacji lotniczych, pasażerów lub ładunków (towarów i poczty).
 
-2. Przed zastosowaniem odmowy, o której mowa w ust. 1, zarządzający lotniskiem użytku publicznego jest obowiązany do wyznaczenia podmiotowi, który dopuścił się zwłoki, dodatkowego terminu do wykonania zobowiązania, nie krótszego niż 5 dni roboczych oraz wskazania, iż w razie bezskutecznego upływu wyznaczonego terminu zarządzający lotniskiem może zastosować tę odmowę.
+2. Przed zastosowaniem odmowy, o której mowa w ust. 1, zarządzający lotniskiem użytku publicznego jest obowiązany do wyznaczenia podmiotowi, który dopuścił się zwłoki, dodatkowego terminu do wykonania zobowiązania, niekrótszego niż 5 dni roboczych oraz wskazania, iż w razie bezskutecznego upływu wyznaczonego terminu zarządzający lotniskiem może zastosować tę odmowę.
 
 3. Zarządzający lotniskiem użytku publicznego niezwłocznie informuje podmiot, który pomimo upływu wyznaczonego terminu nie uregulował zaległych opłat lotniskowych, o podjęciu decyzji w sprawie odmowy, o której mowa w ust. 1.
 
@@ -2251,10 +2336,10 @@ source: pdf
 - **6)** wnioskuje o dokonanie redukcyjnego odstrzału zwierzyny, stosownie do przepisów prawa łowieckiego, w przypadku zagrożenia bezpieczeństwa operacji lotniczych przez zwierzynę, gdy inne metody ochrony okazały się nieskuteczne;
 - **7)** wnioskuje o wydanie decyzji:
     - **a)** w sprawie usunięcia drzewa lub krzewu stanowiącego przeszkodę lotniczą do starosty właściwego dla nieruchomości, na której znajduje się przeszkoda lotnicza,
-    - **b)** w sprawie usunięcia przeszkody lotniczej, która nie jest obiektem budowlanym, drzewem lub krzewem, a stanowi zagrożenie bezpieczeństwa ruchu lotniczego, do: – Prezesa Urzędu – w przypadku lotniska wpisanego do rejestru lotnisk cywilnych, – Ministra Obrony Narodowej – w przypadku lotniska wpisanego wyłącznie do rejestru lotnisk i lądowisk wojskowych, – ministra właściwego do spraw wewnętrznych – w przypadku lotniska wpisanego wyłącznie do rejestru lotnisk i lądowisk lotnictwa służb porządku publicznego;
+    - **b)** w sprawie usunięcia przeszkody lotniczej, która nie jest obiektem budowlanym, drzewem lub krzewem, a stanowi zagrożenie bezpieczeństwa ruchu lotniczego, do: – Prezesa Urzędu – w przypadku lotniska wpisanego do rejestru lotnisk cywilnych, – Ministra Obrony Narodowej – w przypadku lotniska wpisanego wyłącznie do rejestru lotnisk i lądowisk wojskowych, – Komendanta Głównego Policji albo Komendanta Głównego Straży Granicznej, w zakresie ich właściwości – w przypadku lotniska wpisanego wyłącznie do rejestru lotnisk i lądowisk lotnictwa służb porządku publicznego;
 
 - **8)** zawiadamia niezwłocznie:
-    - **a)** w przypadku stwierdzenia, że na terenie znajdującym się w granicach powierzchni ograniczających przeszkody są wznoszone lub znajdują się obiekty mogące stanowić przeszkody lotnicze albo że istniejące przeszkody lotnicze nie są oznakowane zgodnie z wymogami określonymi w przepisach wydanych na podstawie art. 92 ust. 2: – Prezesa Urzędu – w przypadku lotniska wpisanego do rejestru lotnisk cywilnych, – Ministra Obrony Narodowej – w przypadku lotniska wpisanego wyłącznie do rejestru lotnisk i lądowisk wojskowych, – ministra właściwego do spraw wewnętrznych – w przypadku lotniska wpisanego wyłącznie do rejestru lotnisk i lądowisk lotnictwa służb porządku publicznego,
+    - **a)** w przypadku stwierdzenia, że na terenie znajdującym się w granicach powierzchni ograniczających przeszkody są wznoszone lub znajdują się obiekty mogące stanowić przeszkody lotnicze albo że istniejące przeszkody lotnicze nie są oznakowane zgodnie z wymogami określonymi w przepisach wydanych na podstawie art. 92 ust. 2: – Prezesa Urzędu – w przypadku lotniska wpisanego do rejestru lotnisk cywilnych, – Ministra Obrony Narodowej – w przypadku lotniska wpisanego wyłącznie do rejestru lotnisk i lądowisk wojskowych, – Komendanta Głównego Policji albo Komendanta Głównego Straży Granicznej, w zakresie ich właściwości – w przypadku lotniska wpisanego wyłącznie do rejestru lotnisk i lądowisk lotnictwa służb porządku publicznego,
     - **b)** właściwy organ nadzoru budowlanego – w przypadku, o którym mowa w lit. a, w zakresie obiektów budowlanych oraz urządzeń związanych z prowadzoną budową.
 
 1a. Zadania, o których mowa w ust. 1 pkt 6–8, w odniesieniu do lotnisk wpisanych wyłącznie do rejestru lotnisk i lądowisk wojskowych albo wpisanych wyłącznie do rejestru lotnisk i lądowisk lotnictwa służb porządku publicznego wykonuje jednostka organizacyjna zarządzająca lotniskiem wpisanym wyłącznie do rejestru lotnisk i lądowisk wojskowych albo wpisanym wyłącznie do rejestru lotnisk i lądowisk lotnictwa służb porządku publicznego.
@@ -2263,9 +2348,11 @@ source: pdf
 
 2. Do złożenia wniosku, o którym mowa w ust. 1 pkt 7, jest uprawniony również zakładający lotnisko, o którym mowa w art. 55 ust. 2 pkt 1–3, i Polska Agencja Żeglugi Powietrznej.
 
-3. Do usuwania drzewa lub krzewu znajdującego się na nieruchomościach objętych decyzją, o której mowa w ust. 1 pkt 7 lit. a, z wyjątkiem drzewa lub krzewu usuwanego z nieruchomości wpisanych do rejestru zabytków, nie stosuje się przepisów art. 33 i rozdziału 4 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz. U. z 2024 r. poz. 1478 i 1940 oraz z 2025 r. poz. 884).
+3. Do usuwania drzewa lub krzewu znajdującego się na nieruchomościach objętych decyzją, o której mowa w ust. 1 pkt 7 lit. a, z wyjątkiem drzewa lub krzewu usuwanego z nieruchomości wpisanych do rejestru zabytków, nie stosuje się przepisów art. 33 i rozdziału 4 ustawy z dnia 16 kwietnia 2004 r. o ochronie przyrody (Dz. U. z 2026 r. poz. 13, 426, 737 i 912).
 
-4. Do gruntów rolnych i leśnych objętych decyzją, o której mowa w ust. 1 pkt 7 lit. a, nie stosuje się przepisów ustawy z dnia 3 lutego 1995 r. o ochronie gruntów rolnych i leśnych (Dz. U. z 2024 r. poz. 82) oraz art. 13 ust. 1 ustawy z dnia 28 września 1991 r. o lasach (Dz. U. z 2025 r. poz. 567).
+4. Do gruntów rolnych i leśnych objętych decyzją, o której mowa w ust. 1 pkt 7 lit. a, nie stosuje się przepisów ustawy z dnia 3 lutego 1995 r. o ochronie gruntów rolnych i leśnych (Dz. U. z 2024 r. poz. 82 oraz z 2026 r. poz. 781, 875 i
+
+- **1155)** oraz art. 13 ust. 1 ustawy z dnia 28 września 1991 r. o lasach (Dz. U. z 2026 r. poz. 663).
 
 5. Do wniosku, o którym mowa w ust. 1 pkt 7 lit. a, wnioskodawca jest obowiązany dołączyć:
 
@@ -2284,7 +2371,7 @@ source: pdf
 
 - **1)** Prezes Urzędu – w przypadku lotniska wpisanego do rejestru lotnisk cywilnych;
 - **2)** Minister Obrony Narodowej – w przypadku lotniska wpisanego wyłącznie do rejestru lotnisk i lądowisk wojskowych;
-- **3)** minister właściwy do spraw wewnętrznych – w przypadku lotniska wpisanego wyłącznie do rejestru lotnisk i lądowisk lotnictwa służb porządku publicznego.
+- **3)** Komendant Główny Policji albo Komendant Główny Straży Granicznej, każdy w zakresie swojej właściwości – w przypadku lotniska wpisanego wyłącznie do rejestru lotnisk i lądowisk lotnictwa służb porządku publicznego.
 
 **Art. 83.**
 
@@ -2347,7 +2434,7 @@ source: pdf
 - **3)** zorganizować i zapewnić funkcjonowanie służby ratowniczo-gaśniczej wyposażonej w sprzęt specjalistyczny – w przypadku lotniska użytku publicznego;
 - **4)** utrzymywać niezbędne środki ratownicze i przeciwpożarowe.
 
-3. Lotniskowa służba ratowniczo-gaśnicza jest jednostką ochrony przeciwpożarowej w rozumieniu ustawy z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej (Dz. U. z 2025 r. poz. 188).
+3. Lotniskowa służba ratowniczo-gaśnicza jest jednostką ochrony przeciwpożarowej w rozumieniu ustawy z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej (Dz. U. z 2025 r. poz. 188 oraz z 2026 r. poz. 815).
 
 4. Pracownicy zatrudnieni w lotniskowej służbie ratowniczo-gaśniczej powinni spełniać wymagania w zakresie kwalifikacji zawodowych oraz warunków fizycznych i psychicznych określone w odrębnych przepisach.
 
@@ -2416,7 +2503,7 @@ source: pdf
 
 - **1)** Prezes Urzędu – w przypadku lotniska wpisanego do rejestru lotnisk cywilnych,
 - **2)** Minister Obrony Narodowej – w przypadku lotniska wpisanego wyłącznie do rejestru lotnisk i lądowisk wojskowych,
-- **3)** minister właściwy do spraw wewnętrznych – w przypadku lotniska wpisanego wyłącznie do rejestru lotnisk i lądowisk lotnictwa służb porządku publicznego – jeżeli uzna – po zasięgnięciu opinii odpowiednio zarządzającego lotniskiem albo jednostki organizacyjnej zarządzającej lotniskiem wpisanym wyłącznie do rejestru lotnisk i lądowisk wojskowych albo wpisanym wyłącznie do rejestru lotnisk i lądowisk lotnictwa służb porządku publicznego i instytucji zapewniającej służbę ruchu lotniczego, o ile taka służba funkcjonuje na lotnisku – że obiekt ten nie stanowi niedopuszczalnego zagrożenia dla ruchu statków powietrznych oraz zostaną spełnione warunki określone w przepisach wydanych na podstawie art. 92 ust. 2.
+- **3)** Komendant Główny Policji albo Komendant Główny Straży Granicznej, każdy w zakresie swojej właściwości – w przypadku lotniska wpisanego wyłącznie do rejestru lotnisk i lądowisk lotnictwa służb porządku publicznego – jeżeli uzna – po zasięgnięciu opinii odpowiednio zarządzającego lotniskiem albo jednostki organizacyjnej zarządzającej lotniskiem wpisanym wyłącznie do rejestru lotnisk i lądowisk wojskowych albo wpisanym wyłącznie do rejestru lotnisk i lądowisk lotnictwa służb porządku publicznego i instytucji zapewniającej służbę ruchu lotniczego, o ile taka służba funkcjonuje na lotnisku – że obiekt ten nie stanowi niedopuszczalnego zagrożenia dla ruchu statków powietrznych oraz zostaną spełnione warunki określone w przepisach wydanych na podstawie art. 92 ust. 2.
 
 4. Dopuszcza się powstanie obiektu stałego o charakterze czasowym lub obiektu ruchomego przekraczającego wysokość wyznaczoną przez powierzchnie ograniczające przeszkody, jeżeli zostaną spełnione warunki określone w przepisach wydanych na podstawie art. 92 ust. 2 oraz lokalizacja obiektu zostanie uzgodniona odpowiednio z zarządzającym lotniskiem albo jednostką organizacyjną zarządzającą lotniskiem wpisanym wyłącznie do rejestru lotnisk i lądowisk wojskowych albo wpisanym wyłącznie do rejestru lotnisk i lądowisk lotnictwa służb porządku publicznego oraz z instytucją zapewniającą służbę ruchu lotniczego – o ile taka służba funkcjonuje na lotnisku.
 
@@ -2427,36 +2514,36 @@ source: pdf
 - **1)** wyższe niż wysokości określone przez wyznaczone powierzchnie ograniczające przeszkody;
 - **2)** o wysokości od 100 m powyżej poziomu otaczającego terenu lub wody, zlokalizowane na terytorium Rzeczypospolitej Polskiej oraz na obszarze wyłącznej strefy ekonomicznej Rzeczypospolitej Polskiej;
 - **3)** występujące w pasie drogi startowej bez względu na ich wysokość;
-- **4)** inne niż obiekty, o których mowa w pkt 1–3, które zostały uznane przez Prezesa Urzędu, Ministra Obrony Narodowej albo ministra właściwego do spraw wewnętrznych za przeszkodę lotniczą ze względu na potencjalne zagrożenie dla ruchu statków powietrznych.
+- **4)** inne niż obiekty, o których mowa w pkt 1–3, które zostały uznane przez Prezesa Urzędu, Ministra Obrony Narodowej, Komendanta Głównego Policji albo Komendanta Głównego Straży Granicznej, w zakresie ich właściwości, za przeszkodę lotniczą ze względu na potencjalne zagrożenie dla ruchu statków powietrznych.
 
 2. Uznanie, o którym mowa w ust. 1 pkt 4, następuje w drodze decyzji administracyjnej. Postępowanie może być wszczęte z urzędu albo na wniosek zarządzającego lotniskiem albo jednostki organizacyjnej zarządzającej lotniskiem wpisanym wyłącznie do rejestru lotnisk i lądowisk wojskowych albo wpisanym wyłącznie do rejestru lotnisk i lądowisk lotnictwa służb porządku publicznego lub instytucji zapewniającej służby ruchu lotniczego. Decyzja podlega natychmiastowemu wykonaniu.
 
-3. Prezes Urzędu, Minister Obrony Narodowej oraz minister właściwy do spraw wewnętrznych prowadzą w zakresie swojej właściwości ewidencję przeszkód lotniczych.
+3. Prezes Urzędu, Minister Obrony Narodowej, Komendant Główny Policji oraz Komendant Główny Straży Granicznej prowadzą w zakresie swojej właściwości ewidencję przeszkód lotniczych.
 
 4. Ewidencja przeszkód lotniczych jest jawna w zakresie informacji podlegających udostępnieniu zgodnie z przepisami wydanymi na podstawie art. 92 ust. 2.
 
 5. Wpisu do ewidencji przeszkód lotniczych dokonuje się na podstawie zgłoszenia zawierającego informacje określone w przepisach wydanych na podstawie art. 92 ust. 2.
 
-6. Zgłoszenia przeszkody lotniczej do Prezesa Urzędu, Ministra Obrony Narodowej oraz ministra właściwego do spraw wewnętrznych dokonuje:
+6. Zgłoszenia przeszkody lotniczej do Prezesa Urzędu, Ministra Obrony Narodowej, Komendanta Głównego Policji oraz Komendanta Głównego Straży Granicznej dokonuje:
 
 - **1)** właściciel nieruchomości, użytkownik wieczysty albo osoba, której przysługują ograniczone prawa rzeczowe do nieruchomości, w zależności od tego, kto faktycznie włada nieruchomością, na której znajduje się przeszkoda lotnicza;
 - **2)** zarządzający lotniskiem albo jednostka organizacyjna zarządzająca lotniskiem wpisanym wyłącznie do rejestru lotnisk i lądowisk wojskowych albo wpisanym wyłącznie do rejestru lotnisk i lądowisk lotnictwa służb porządku publicznego, w którego granicach powierzchni ograniczających przeszkody znajduje się przeszkoda lotnicza – w przypadku braku osoby, o której mowa w pkt 1, albo gdy miejsce pobytu tej osoby nie jest znane i nie jest możliwe do ustalenia na podstawie katastru nieruchomości w rozumieniu art. 2 pkt 8 ustawy z dnia 17 maja 1989 r. – Prawo geodezyjne i kartograficzne; zarządzający lotniskiem ma prawo dostępu do nieruchomości, na której znajduje się przeszkoda lotnicza w granicach powierzchni ograniczających przeszkody, celem pomiaru i weryfikacji danych o tej przeszkodzie;
 - **3)** podmiot, który doprowadził do powstania obiektu, o którym mowa w art. 87 ust. 4;
-- **4)** podmiot, który uzyskał pozwolenie na wznoszenie lub wykorzystywanie sztucznych wysp, konstrukcji i urządzeń w polskich obszarach morskich, wydane na podstawie ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej (Dz. U. z 2024 r. poz. 1125 oraz z 2025 r. poz. 409) – w przypadku przedsięwzięć zlokalizowanych na obszarach morskich Rzeczypospolitej Polskiej.
+- **4)** podmiot, który uzyskał pozwolenie na wznoszenie lub wykorzystywanie sztucznych wysp, konstrukcji i urządzeń w polskich obszarach morskich, wydane na podstawie ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej (Dz. U. z 2024 r. poz. 1125, z 2025 r. poz. 409, 1535 i 1668 oraz z 2026 r. poz. 252) – w przypadku przedsięwzięć zlokalizowanych na obszarach morskich Rzeczypospolitej Polskiej.
 
-7. W przypadku zmiany w zakresie informacji podlegających zgłoszeniu podmiot obowiązany do zgłoszenia przeszkody lotniczej przekazuje uaktualnione informacje do Prezesa Urzędu, Ministra Obrony Narodowej oraz ministra właściwego do spraw wewnętrznych.
+7. W przypadku zmiany w zakresie informacji podlegających zgłoszeniu podmiot obowiązany do zgłoszenia przeszkody lotniczej przekazuje uaktualnione informacje do Prezesa Urzędu, Ministra Obrony Narodowej, Komendanta Głównego Policji oraz Komendanta Głównego Straży Granicznej.
 
 8. Nie wymagają zgłoszenia przeszkody lotnicze określone w przepisach wydanych na podstawie art. 92 ust. 2.
 
 9. Prezes Urzędu przekazuje informacje o przeszkodach lotniczych do opublikowania w Zintegrowanym Pakiecie Informacji Lotniczych, o którym mowa w art. 121 ust. 3.
 
-10. Obowiązkowi zgłoszenia do Prezesa Urzędu, Ministra Obrony Narodowej oraz ministra właściwego do spraw wewnętrznych podlegają także urządzenia, które ze względu na emisję silnych powietrznych fal uderzeniowych lub wyrzut dużych ilości gazu ziemnego do atmosfery mogą stanowić potencjalne zagrożenie dla ruchu lotniczego, określone w przepisach wydanych na podstawie art. 92 ust. 2, zwane dalej „urządzeniami o charakterze niebezpiecznym”. Przepisy ust. 4–9 stosuje się odpowiednio.
+10. Obowiązkowi zgłoszenia do Prezesa Urzędu, Ministra Obrony Narodowej, Komendanta Głównego Policji oraz Komendanta Głównego Straży Granicznej podlegają także urządzenia, które ze względu na emisję silnych powietrznych fal uderzeniowych lub wyrzut dużych ilości gazu ziemnego do atmosfery mogą stanowić potencjalne zagrożenie dla ruchu lotniczego, określone w przepisach wydanych na podstawie art. 92 ust. 2, zwane dalej „urządzeniami o charakterze niebezpiecznym”. Przepisy ust. 4–9 stosuje się odpowiednio.
 
 **Art. 87¹a.**
 
 1. Obiekty budowlane, w tym tymczasowe obiekty budowlane, o wysokości równej 50 m albo większej, ale mniejszej niż 100 m powyżej poziomu otaczającego terenu lub wody, zlokalizowane na terytorium Rzeczypospolitej Polskiej oraz na obszarze wyłącznej strefy ekonomicznej Rzeczypospolitej Polskiej, podlegają zgłoszeniu do Ministra Obrony Narodowej, o ile nie zostały wpisane do ewidencji przeszkód lotniczych.
 
-2. Zgłoszenia, o którym mowa w ust. 1, dokonuje się nie później niż 2 miesiące przed dniem osiągnięcia przez obiekt budowlany wysokości 50 m powyżej poziomu otaczającego terenu lub wody.
+2. Zgłoszenia, o którym mowa w ust. 1, dokonuje się niepóźniej niż 2 miesiące przed dniem osiągnięcia przez obiekt budowlany wysokości 50 m powyżej poziomu otaczającego terenu lub wody.
 
 3. Zgłoszenia, o którym mowa w ust. 1, w formie dokumentów elektronicznych opatrzonych kwalifikowanym podpisem elektronicznym, podpisem zaufanym albo podpisem osobistym, a w przypadku braku możliwości złożenia kwalifikowanego podpisu elektronicznego, podpisu zaufanego albo podpisu osobistego – w formie dokumentów elektronicznych oraz wydruku z własnoręcznym czytelnym podpisem, dokonuje podmiot:
 
@@ -2484,7 +2571,7 @@ source: pdf
 
 - **1)** zmiany w zakresie danych, o których mowa w ust. 4 pkt 1,
 - **2)** zmiany wysokości obiektu budowlanego, o którym mowa w ust. 1, skutkującej wygaśnięciem obowiązku jego zgłoszenia,
-- **3)** likwidacji obiektu budowlanego, o którym mowa w ust. 1 – podmiot, o którym mowa w ust. 3, niezwłocznie, jednak nie później niż w terminie 14 dni odpowiednio od dnia zaistnienia zmiany albo od dnia likwidacji obiektu budowlanego, zawiadamia o tym Ministra Obrony Narodowej, w celu aktualizacji ewidencji, o której mowa w ust. 5.
+- **3)** likwidacji obiektu budowlanego, o którym mowa w ust. 1 – podmiot, o którym mowa w ust. 3, niezwłocznie, jednak niepóźniej niż w terminie 14 dni odpowiednio od dnia zaistnienia zmiany albo od dnia likwidacji obiektu budowlanego, zawiadamia o tym Ministra Obrony Narodowej, w celu aktualizacji ewidencji, o której mowa w ust. 5.
 
 7. W przypadku, o którym mowa w ust. 6 pkt 1, zawiadomienie zawiera uaktualnione dane.
 
@@ -2502,11 +2589,11 @@ source: pdf
     - **a)** przeszkód lotniczych, o których mowa w art. 87 ust. 1 pkt 1 i 3 – w zakresie lotnisk wpisanych wyłącznie do rejestru lotnisk i lądowisk wojskowych,
     - **b)** obiektów uznanych za przeszkody lotnicze przez Ministra Obrony Narodowej zgodnie z art. 87 ust. 1 pkt 4;
 
-- **2)** ministra właściwego do spraw wewnętrznych – w przypadku:
+- **2)** Komendanta Głównego Policji albo Komendanta Głównego Straży Granicznej, w zakresie ich właściwości – w przypadku:
     - **a)** przeszkód lotniczych, o których mowa w art. 87 ust. 1 pkt 1 i 3 – w zakresie lotnisk wpisanych wyłącznie do rejestru lotnisk i lądowisk lotnictwa służb porządku publicznego,
-    - **b)** obiektów uznanych za przeszkody lotnicze przez ministra właściwego do spraw wewnętrznych zgodnie z art. 87 ust. 1 pkt 4;
+    - **b)** obiektów uznanych za przeszkody lotnicze przez Komendanta Głównego Policji albo Komendanta Głównego Straży Granicznej zgodnie z art. 87 ust. 1 pkt 4;
 
-- **3)** Prezesa Urzędu – w przypadkach innych niż określone w pkt 1 i 2, z tym że zwolnienie z obowiązku oznakowania przeszkód lotniczych, o których mowa w art. 87 ust. 1 pkt 2, następuje po uzgodnieniu z Ministrem Obrony Narodowej i ministrem właściwym do spraw wewnętrznych.
+- **3)** Prezesa Urzędu – w przypadkach innych niż określone w pkt 1 i 2, z tym że zwolnienie z obowiązku oznakowania przeszkód lotniczych, o których mowa w art. 87 ust. 1 pkt 2, następuje po uzgodnieniu z Ministrem Obrony Narodowej, Komendantem Głównym Policji oraz Komendantem Głównym Straży Granicznej.
 
 2. Do oznakowania przeszkody lotniczej jest obowiązany:
 
@@ -2516,11 +2603,11 @@ source: pdf
 - **4)** wnioskodawca w sprawach, o których mowa w art. 87 ust. 1 pkt 4, a w przypadku gdy postępowanie zostało wszczęte z urzędu – posiadacz nieruchomości, na której znajduje się przeszkoda lotnicza;
 - **5)** podmiot, który uzyskał pozwolenie na wznoszenie lub wykorzystywanie sztucznych wysp, konstrukcji i urządzeń w polskich obszarach morskich, wydane na podstawie ustawy z dnia 21 marca 1991 r. o obszarach morskich Rzeczypospolitej Polskiej i administracji morskiej – w przypadku przedsięwzięć zlokalizowanych na obszarach morskich Rzeczypospolitej Polskiej.
 
-3. Prezes Urzędu, Minister Obrony Narodowej oraz minister właściwy do spraw wewnętrznych, w drodze decyzji administracyjnej, zwalnia z obowiązku oznakowania przeszkody lotniczej albo zezwala na zmianę sposobu lub rodzaju jej oznakowania, w przypadkach określonych w przepisach wydanych na podstawie art. 92 ust. 2, jeżeli nie spowoduje to obniżenia bezpieczeństwa żeglugi powietrznej lub wynika to ze względów technicznych przeszkody lotniczej.
+3. Prezes Urzędu, Minister Obrony Narodowej, Komendant Główny Policji oraz Komendant Główny Straży Granicznej, w drodze decyzji administracyjnej, zwalnia z obowiązku oznakowania przeszkody lotniczej albo zezwala na zmianę sposobu lub rodzaju jej oznakowania, w przypadkach określonych w przepisach wydanych na podstawie art. 92 ust. 2, jeżeli nie spowoduje to obniżenia bezpieczeństwa żeglugi powietrznej lub wynika to ze względów technicznych przeszkody lotniczej.
 
 4. Zarządzającemu lotniskiem, jednostce organizacyjnej zarządzającej lotniskiem wpisanym wyłącznie do rejestru lotnisk i lądowisk wojskowych albo wpisanym wyłącznie do rejestru lotnisk i lądowisk lotnictwa służb porządku publicznego oraz instytucji zapewniającej służby ruchu lotniczego, w przypadku gdy jest ona wnioskodawcą w sprawach, o których mowa w art. 87 ust. 1 pkt 4, przysługuje prawo dostępu do nieruchomości, na której znajduje się przeszkoda lotnicza, w celu jej oznakowania, po poinformowaniu o tym fakcie, z wyjątkiem przypadku, o którym mowa w ust. 2 pkt 2, właściciela nieruchomości, użytkownika wieczystego albo osoby, której przysługują ograniczone prawa rzeczowe do nieruchomości, w zależności od tego, kto faktycznie włada nieruchomością.
 
-5. W przypadku nieudostępnienia nieruchomości Prezes Urzędu, Minister Obrony Narodowej albo minister właściwy do spraw wewnętrznych, w drodze decyzji administracyjnej, zobowiązuje właściciela nieruchomości, użytkownika wieczystego albo osobę, której przysługują ograniczone prawa rzeczowe do nieruchomości, w zależności od tego, kto faktycznie włada nieruchomością, do udostępnienia nieruchomości w celu oznakowania przeszkody lotniczej. Przepisy art. 124b ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami stosuje się odpowiednio.
+5. W przypadku nieudostępnienia nieruchomości Prezes Urzędu, Minister Obrony Narodowej, Komendant Główny Policji albo Komendant Główny Straży Granicznej, w drodze decyzji administracyjnej, zobowiązuje właściciela nieruchomości, użytkownika wieczystego albo osobę, której przysługują ograniczone prawa rzeczowe do nieruchomości, w zależności od tego, kto faktycznie włada nieruchomością, do udostępnienia nieruchomości w celu oznakowania przeszkody lotniczej. Przepisy art. 124b ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami stosuje się odpowiednio.
 
 **Art. 87³.**
 
@@ -2551,7 +2638,7 @@ source: pdf
 1. Jeżeli w wyniku budowy, rozbudowy lub zmiany cech lotniska obiekt naturalny w postaci drzewa lub krzewu stał się przeszkodą lotniczą, jego usunięcia lub odpowiedniego przycięcia po uzyskaniu decyzji starosty, o której mowa w art. 82 ust. 1 pkt 7 lit. a, dokonuje na własny koszt:
 
 - **1)** zakładający lotnisko – w przypadku budowy lotniska;
-- **2)** zarządzający lotniskiem albo jednostka organizacyjna zarządzająca lotniskiem wpisanym wyłącznie do rejestru lotnisk i lądowisk wojskowych albo wpisanym wyłącznie do rejestru lotnisk i lądowisk lotnictwa służb porządku publicznego – w przypadku rozbudowy lub zmiany cech lotniska. Decyzja starosty staje się wykonalna nie wcześniej niż w dniu, w którym można przystąpić do użytkowania obiektu lotniskowego zgodnie z art. 54 albo art. 55 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2025 r. poz. 418 i 1080).
+- **2)** zarządzający lotniskiem albo jednostka organizacyjna zarządzająca lotniskiem wpisanym wyłącznie do rejestru lotnisk i lądowisk wojskowych albo wpisanym wyłącznie do rejestru lotnisk i lądowisk lotnictwa służb porządku publicznego – w przypadku rozbudowy lub zmiany cech lotniska. Decyzja starosty staje się wykonalna niewcześniej niż w dniu, w którym można przystąpić do użytkowania obiektu lotniskowego zgodnie z art. 54 albo art. 55 ustawy z dnia 7 lipca 1994 r. – Prawo budowlane (Dz. U. z 2026 r. poz. 524, 605, 646 i 1161).
 
 2. Posiadacz nieruchomości zapewnia dostęp do nieruchomości w celu wykonania czynności związanych z usunięciem albo odpowiednim przycięciem drzewa lub krzewu. W przypadku nieudostępnienia nieruchomości przepisy art. 124b ustawy z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami stosuje się odpowiednio.
 
@@ -2581,8 +2668,8 @@ source: pdf
     - **c)** wydano zezwolenie, o którym mowa w art. 55 ust. 2,
     - **d)** wyznaczono powierzchnie ograniczające przeszkody zgodnie z art. 87 ust. 1;
 
-- **2)** terenowe organy wykonawcze Ministra Obrony Narodowej w sprawach rekrutacji, operacyjno-obronnych i administracji niezespolonej, o których mowa w art. 31 ust. 1 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. z 2025 r. poz. 825, 1014 i 1080) – w przypadku lotniska wpisanego wyłącznie do rejestru lotnisk i lądowisk wojskowych;
-- **3)** minister właściwy do spraw wewnętrznych – w przypadku lotniska wpisanego wyłącznie do rejestru lotnisk i lądowisk służb porządku publicznego.
+- **2)** terenowe organy wykonawcze Ministra Obrony Narodowej w sprawach rekrutacji, operacyjno-obronnych i administracji niezespolonej, o których mowa w art. 31 ust. 1 ustawy z dnia 11 marca 2022 r. o obronie Ojczyzny (Dz. U. z 2025 r. poz. 825, z późn. zm. ) – w przypadku lotniska wpisanego wyłącznie do rejestru lotnisk i lądowisk wojskowych;
+- **3)** Komendant Główny Policji albo Komendant Główny Straży Granicznej, każdy w zakresie swojej właściwości – w przypadku lotniska wpisanego wyłącznie do rejestru lotnisk i lądowisk służb porządku publicznego.
 
 2. Organy, o których mowa w ust. 1, zgodnie z właściwością określoną w ust. 1, opiniują plany zagospodarowania przestrzennego województwa dla terenów, na których wyznaczono powierzchnie ograniczające przeszkody zgodnie z art. 87 ust. 1.
 
@@ -2724,7 +2811,7 @@ source: pdf
 
 5. Za bezpieczną eksploatację lądowiska odpowiada zgłaszający lądowisko.
 
-6. Przepisy ust. 2–5 nie dotyczą lądowisk wykorzystywanych nie częściej niż 14 dni w ciągu kolejnych 12 miesięcy. Start i lądowanie na takim lądowisku mogą zostać wykonane za zgodą posiadacza nieruchomości, na której znajduje się lądowisko.
+6. Przepisy ust. 2–5 nie dotyczą lądowisk wykorzystywanych nieczęściej niż 14 dni w ciągu kolejnych 12 miesięcy. Start i lądowanie na takim lądowisku mogą zostać wykonane za zgodą posiadacza nieruchomości, na której znajduje się lądowisko.
 
 7. Odpowiedzialność za wybór lądowiska jako miejsca startu i lądowania statku powietrznego ponosi dowódca statku powietrznego.
 
@@ -2877,7 +2964,7 @@ source: pdf
 
 1. Prezes Urzędu jest obowiązany dokonać wpisu przedsiębiorcy do rejestru podmiotów szkolących w terminie 7 dni od dnia wpływu do tego organu wniosku o wpis wraz z oświadczeniem o spełnieniu warunków wymaganych prawem do wykonywania działalności gospodarczej, dla której rejestr jest prowadzony.
 
-2. Jeżeli Prezes Urzędu nie dokona wpisu w terminie, o którym mowa w ust. 1, a od dnia wpływu wniosku do tego organu upłynęło 14 dni, przedsiębiorca może rozpocząć działalność. Nie dotyczy to przypadku, gdy organ wezwał przedsiębiorcę do uzupełnienia wniosku o wpis nie później niż przed upływem 7 dni od dnia jego otrzymania. W takiej sytuacji termin, o którym mowa w zdaniu pierwszym, biegnie odpowiednio od dnia wpływu uzupełnienia wniosku o wpis.
+2. Jeżeli Prezes Urzędu nie dokona wpisu w terminie, o którym mowa w ust. 1, a od dnia wpływu wniosku do tego organu upłynęło 14 dni, przedsiębiorca może rozpocząć działalność. Nie dotyczy to przypadku, gdy organ wezwał przedsiębiorcę do uzupełnienia wniosku o wpis niepóźniej niż przed upływem 7 dni od dnia jego otrzymania. W takiej sytuacji termin, o którym mowa w zdaniu pierwszym, biegnie odpowiednio od dnia wpływu uzupełnienia wniosku o wpis.
 
 **Art. 95b.** Prezes Urzędu odmawia wpisania podmiotu do rejestru podmiotów szkolących, jeżeli nie zostały spełnione wymagania określone w art. 95a ust. 2 i 3 oraz w przepisach wydanych na podstawie art. 95a ust. 4.
 
@@ -2895,7 +2982,7 @@ source: pdf
 
 **Art. 95bb.**
 
-1. Przedsiębiorca, którego wykreślono z rejestru podmiotów szkolących, może uzyskać ponowny wpis do tego rejestru nie wcześniej niż po upływie 3 lat od dnia wydania decyzji, o której mowa w art. 95ba ust. 1.
+1. Przedsiębiorca, którego wykreślono z rejestru podmiotów szkolących, może uzyskać ponowny wpis do tego rejestru niewcześniej niż po upływie 3 lat od dnia wydania decyzji, o której mowa w art. 95ba ust. 1.
 
 2. Przepis ust. 1 stosuje się odpowiednio do przedsiębiorcy, który wykonywał działalność gospodarczą bez wpisu do rejestru podmiotów szkolących. Nie dotyczy to sytuacji określonej w art. 95aa ust. 2.
 
@@ -3000,7 +3087,7 @@ source: pdf
 
 1. Licencję wydaje się po sprawdzeniu, czy kandydat spełnia określone prawem wymagania.
 
-2. Ważność licencji jest uzależniona od wyniku okresowego sprawdzenia sprawności psychicznej i fizycznej członka personelu lotniczego, stwierdzonej w badaniach lotniczo-lekarskich, i utrzymania w okresie ważności licencji wiadomości i umiejętności nie mniejszych niż wymagane do uzyskania licencji lub uprawnień do niej wpisywanych, o ile są wymagane lub o ile przepisy prawa Unii Europejskiej dotyczące kwalifikacji personelu lotniczego nie stanowią inaczej.
+2. Ważność licencji jest uzależniona od wyniku okresowego sprawdzenia sprawności psychicznej i fizycznej członka personelu lotniczego, stwierdzonej w badaniach lotniczo-lekarskich, i utrzymania w okresie ważności licencji wiadomości i umiejętności niemniejszych niż wymagane do uzyskania licencji lub uprawnień do niej wpisywanych, o ile są wymagane lub o ile przepisy prawa Unii Europejskiej dotyczące kwalifikacji personelu lotniczego nie stanowią inaczej.
 
 3. Ważność uprawnień wpisanych do licencji, o których mowa w art. 94 ust. 7, jest uzależniona od wyniku okresowego sprawdzenia posiadanych wiadomości i umiejętności, które nie powinny być mniejsze niż wymagane do uzyskania wpisu uprawnienia do licencji, o ile przepisy prawa Unii Europejskiej dotyczące kwalifikacji personelu lotniczego nie stanowią inaczej.
 
@@ -3317,7 +3404,7 @@ source: pdf
 
 9. Naczelny Lekarz występuje z wnioskiem o:
 
-- **1)** zawieszenie upoważnienia do przeprowadzania badań lotniczo-lekarskich w przypadku nieusunięcia nieprawidłowości stwierdzonych podczas kontroli, o której mowa w przepisach wydanych na podstawie art. 112 ust. 1, potwierdzonej ponowną kontrolą, dokonaną nie wcześniej niż po upływie 6 miesięcy;
+- **1)** zawieszenie upoważnienia do przeprowadzania badań lotniczo-lekarskich w przypadku nieusunięcia nieprawidłowości stwierdzonych podczas kontroli, o której mowa w przepisach wydanych na podstawie art. 112 ust. 1, potwierdzonej ponowną kontrolą, dokonaną niewcześniej niż po upływie 6 miesięcy;
 - **2)** cofnięcie upoważnienia do przeprowadzania badań lotniczo-lekarskich w przypadku:
     - **a)** utraty albo zawieszenia prawa wykonywania zawodu lekarza,
     - **b)** ograniczenia w wykonywaniu przez lekarza orzecznika medycyny lotniczej czynności medycznych związanych z orzekaniem,
@@ -3330,7 +3417,7 @@ source: pdf
 - **1)** przeprowadzanie badań lotniczo-lekarskich i wydawanie orzeczeń lotniczo-lekarskich;
 - **2)** udostępnianie wyników badań uprawnionym organom oraz zainteresowanemu, na ich żądanie;
 - **3)** udostępnianie dokumentacji medycznej na żądanie Naczelnego Lekarza;
-- **4)** przedstawianie Naczelnemu Lekarzowi corocznego sprawozdania z prowadzonej działalności nie później niż do dnia 31 stycznia roku następującego po roku, którego sprawozdanie dotyczy.
+- **4)** przedstawianie Naczelnemu Lekarzowi corocznego sprawozdania z prowadzonej działalności niepóźniej niż do dnia 31 stycznia roku następującego po roku, którego sprawozdanie dotyczy.
 
 12. Lekarz orzecznik medycyny lotniczej ma prawo przetwarzać dane medyczne kandydatów na członków personelu lotniczego oraz członków personelu lotniczego i kandydatów na członków personelu pokładowego oraz członków personelu pokładowego wyłącznie na potrzeby wykonywanych badań oraz prowadzonych postępowań.
 
@@ -3365,7 +3452,7 @@ source: pdf
 - **1)** przeprowadzanie badań lotniczo-lekarskich i wydawanie orzeczeń lotniczo-lekarskich;
 - **2)** udostępnianie wyników badań uprawnionym organom oraz zainteresowanemu, na ich żądanie;
 - **3)** udostępnianie dokumentacji medycznej Naczelnemu Lekarzowi, na jego żądanie;
-- **4)** przedstawianie Naczelnemu Lekarzowi corocznego sprawozdania z prowadzonej działalności nie później niż do dnia 31 stycznia roku następującego po roku, którego sprawozdanie dotyczy.
+- **4)** przedstawianie Naczelnemu Lekarzowi corocznego sprawozdania z prowadzonej działalności niepóźniej niż do dnia 31 stycznia roku następującego po roku, którego sprawozdanie dotyczy.
 
 7. Centrum medycyny lotniczej ma prawo przetwarzać dane medyczne kandydatów na członków personelu lotniczego oraz członków personelu lotniczego i kandydatów na członków personelu pokładowego oraz członków personelu pokładowego wyłącznie na potrzeby wykonywanych badań lotniczo-lekarskich oraz prowadzonych postępowań.
 
@@ -3445,7 +3532,7 @@ source: pdf
 - **2)** funkcjonariuszy Straży Granicznej pełniących wartę ochronną, o której mowa w art. 186a ust. 1;
 - **3)** żołnierzy i funkcjonariuszy służb, o których mowa w pkt 1, którzy podczas wykonywania przez nich obowiązków służbowych odbywają lot i odbyli szkolenie w zakresie zasad bezpieczeństwa na pokładzie statku powietrznego w przypadku użycia broni palnej lub środków przymusu bezpośredniego.
 
-4. Żołnierze i funkcjonariusze służb, o których mowa w ust. 3 pkt 1, którzy podczas wykonywania przez nich obowiązków służbowych odbywają lot, mają prawo do użycia na pokładzie statku powietrznego broni palnej lub środków przymusu bezpośredniego, o których mowa w art. 12 ust. 1 pkt 1–4, 7, 11 i 13 ustawy z dnia 24 maja 2013 r. o środkach przymusu bezpośredniego i broni palnej (Dz. U. z 2025 r. poz. 555 i 820), na zasadach i w sposób określony w tej ustawie.
+4. Żołnierze i funkcjonariusze służb, o których mowa w ust. 3 pkt 1, którzy podczas wykonywania przez nich obowiązków służbowych odbywają lot, mają prawo do użycia na pokładzie statku powietrznego broni palnej lub środków przymusu bezpośredniego, o których mowa w art. 12 ust. 1 pkt 1–4, 7, 11 i 13 ustawy z dnia 24 maja 2013 r. o środkach przymusu bezpośredniego i broni palnej (Dz. U. z 2026 r. poz. 244, 737 i 815), na zasadach i w sposób określony w tej ustawie.
 
 5. Rada Ministrów określi, w drodze rozporządzenia:
 
@@ -3464,7 +3551,7 @@ source: pdf
 
 2. Obowiązek pomocy ustaje, gdy dowódca wie, że kto inny udziela pomocy w podobnych lub lepszych warunkach, niż on sam mógłby jej udzielić.
 
-**Art. 118.** Jeżeli w celu opanowania sytuacji zagrażającej bezpieczeństwu statku powietrznego, osobom lub mieniu znajdującym się na tym statku, członek załogi statku powietrznego podjął czynności naruszające przepisy lotnicze, dowódca statku powietrznego obowiązany jest niezwłocznie zawiadomić o tym zdarzeniu właściwy organ państwa, którego przepisy uległy naruszeniu. Jeżeli przepisy danego państwa tego wymagają, dowódca statku powietrznego powinien również niezwłocznie, nie później jednak niż w ciągu 10 dni od wylądowania statku powietrznego, złożyć organowi, który otrzymał zawiadomienie, pisemne sprawozdanie o zdarzeniu.
+**Art. 118.** Jeżeli w celu opanowania sytuacji zagrażającej bezpieczeństwu statku powietrznego, osobom lub mieniu znajdującym się na tym statku, członek załogi statku powietrznego podjął czynności naruszające przepisy lotnicze, dowódca statku powietrznego obowiązany jest niezwłocznie zawiadomić o tym zdarzeniu właściwy organ państwa, którego przepisy uległy naruszeniu. Jeżeli przepisy danego państwa tego wymagają, dowódca statku powietrznego powinien również niezwłocznie, niepóźniej jednak niż w ciągu 10 dni od wylądowania statku powietrznego, złożyć organowi, który otrzymał zawiadomienie, pisemne sprawozdanie o zdarzeniu.
 
 ### DZIAŁ VI Żegluga powietrzna
 
@@ -3615,7 +3702,7 @@ source: pdf
 
 1d. Nie wymagają zgody Prezesa Urzędu pokazy lotnicze organizowane dla publiczności na terenie, na którym liczba udostępnionych przez organizatora miejsc dla osób wynosi mniej niż 1000. O zamiarze zorganizowania takich pokazów należy jednak powiadomić Prezesa Urzędu na co najmniej 14 dni przed planowanym terminem pokazu wraz z podaniem programu.
 
-1e. Pokazy lotnicze odbywają się z zachowaniem przepisów ustawy z dnia 20 marca 2009 r. o bezpieczeństwie imprez masowych (Dz. U. z 2023 r. poz. 616).
+1e. Pokazy lotnicze odbywają się z zachowaniem przepisów ustawy z dnia 20 marca 2009 r. o bezpieczeństwie imprez masowych (Dz. U. z 2023 r. poz. 616 oraz z 2026 r. poz. 875).
 
 1f. Minister właściwy do spraw transportu w porozumieniu z Ministrem Obrony Narodowej i ministrem właściwym do spraw wewnętrznych określi, w drodze rozporządzenia:
 
@@ -3648,7 +3735,7 @@ source: pdf
 
 1. Zabrania się używania obowiązujących w ruchu lotniczym znaków i sygnałów do celów niezwiązanych z tym ruchem, jak również używania ich w sposób mogący wprowadzić w błąd instytucje zapewniające służby ruchu lotniczego, cywilne i wojskowe lotniskowe organy służby ruchu lotniczego lub załogi statków powietrznych.
 
-2. Zabrania się używania przez osoby nieuprawnione nadawczych urządzeń radiowych działających w pasmach częstotliwości przeznaczonych zgodnie z przepisami wydanymi na podstawie art. 62 ust. 3 ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej (Dz. U. poz. 1221 oraz z 2025 r. poz. 637 i 820) dla łączności lotniczej oraz radiolokacji i radionawigacji lotniczej.
+2. Zabrania się używania przez osoby nieuprawnione nadawczych urządzeń radiowych działających w pasmach częstotliwości przeznaczonych zgodnie z przepisami wydanymi na podstawie art. 62 ust. 3 ustawy z dnia 12 lipca 2024 r. – Prawo komunikacji elektronicznej (Dz. U. poz. 1221, z 2025 r. poz. 637 i 820 oraz z 2026 r. poz. 252 i 815) dla łączności lotniczej oraz radiolokacji i radionawigacji lotniczej.
 
 **Art. 126.** (uchylony)
 
@@ -3688,7 +3775,7 @@ source: pdf
 
 1. Instytucja zapewniająca służby żeglugi powietrznej, certyfikowana zgodnie z art. 127 ust. 4, przekazuje Prezesowi Urzędu zatwierdzone zgodnie z obowiązującymi tę instytucję przepisami lub jej procedurami wewnętrznymi sprawozdanie roczne, o którym mowa w pkt 9 załącznika I do rozporządzenia wykonawczego Komisji (UE) nr 1035/2011 z dnia 17 października 2011 r. ustanawiającego wspólne wymogi dotyczące zapewniania służb żeglugi powietrznej oraz zmieniającego rozporządzenia (WE) nr 482/2008 i (UE) nr 691/2010 (Tekst mający znaczenie dla EOG) (Dz. Urz. UE L 271 z 18.10.2011, str. 23, z późn. zm.).
 
-2. Sprawozdanie, o którym mowa w ust. 1, jest ogłaszane w Dzienniku Urzędowym Urzędu Lotnictwa Cywilnego. Ogłoszeniu nie podlegają wyniki finansowe, jeśli są publikowane osobno zgodnie z przepisami ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2023 r. poz. 120, z późn. zm. ).
+2. Sprawozdanie, o którym mowa w ust. 1, jest ogłaszane w Dzienniku Urzędowym Urzędu Lotnictwa Cywilnego. Ogłoszeniu nie podlegają wyniki finansowe, jeśli są publikowane osobno zgodnie z przepisami ustawy z dnia 29 września 1994 r. o rachunkowości (Dz. U. z 2026 r. poz. 522, 640, 644 i 1206).
 
 3. Instytucja zapewniająca służby żeglugi powietrznej podaje do publicznej wiadomości treść sprawozdania, o którym mowa w ust. 1, poprzez zamieszczenie go na stronie internetowej instytucji.
 
@@ -4009,11 +4096,11 @@ source: pdf
 - **7)** osoba pełniąca funkcję związaną z instalowaniem, modyfikacją, konserwacją, naprawami, naprawami głównymi, kontrolą w locie lub inspekcją lotniczych instalacji nawigacyjnych, za których bezpieczeństwo odpowiada nadzór lotniczy;
 - **8)** jednostka organizacyjna lub związek organizacyjny Sił Zbrojnych Rzeczypospolitej Polskiej, którym przekazano lotnisko wojskowe do użytkowania, przyjmujące polski albo obcy cywilny statek powietrzny, wykonujący lot, o którym mowa w art. 66a ust. 1.
 
-3. Zgłoszenia zdarzenia lotniczego dokonuje się przy użyciu każdego dostępnego środka łączności niezwłocznie po zaistnieniu zdarzenia, jednak nie później niż 72 godziny od jego zaistnienia.
+3. Zgłoszenia zdarzenia lotniczego dokonuje się przy użyciu każdego dostępnego środka łączności niezwłocznie po zaistnieniu zdarzenia, jednak niepóźniej niż 72 godziny od jego zaistnienia.
 
 4. O zaistniałych zdarzeniach lotniczych Komisja powiadamia niezwłocznie Prezesa Urzędu. Powiadomienie obejmuje dane o osobach biorących udział w zdarzeniu umożliwiające zidentyfikowanie tych osób w celu podjęcia działań pozwalających na realizację ustawowych zadań Prezesa Urzędu.
 
-5. Dane osobowe przetwarzane w związku z przyjęciem zgłoszenia w ramach systemu obowiązkowego zgłaszania zdarzeń są przechowywane nie dłużej niż do dnia zakończenia badania zdarzenia. W przypadku odstąpienia od badania wypadku lub incydentu lotniczego, o którym mowa w art. 135 ust. 6, dane osobowe przechowywane są przez 14 dni od dnia powiadomienia właściwego organu o podejrzeniu naruszenia przepisów karnych.
+5. Dane osobowe przetwarzane w związku z przyjęciem zgłoszenia w ramach systemu obowiązkowego zgłaszania zdarzeń są przechowywane niedłużej niż do dnia zakończenia badania zdarzenia. W przypadku odstąpienia od badania wypadku lub incydentu lotniczego, o którym mowa w art. 135 ust. 6, dane osobowe przechowywane są przez 14 dni od dnia powiadomienia właściwego organu o podejrzeniu naruszenia przepisów karnych.
 
 6. Zgłoszeniu, o którym mowa w ust. 1 i 2, podlegają zdarzenia dotyczące statku powietrznego eksploatowanego przez podmioty mające siedzibę na terytorium Rzeczypospolitej Polskiej, choćby zaistniały poza tym terytorium.
 
@@ -4277,7 +4364,7 @@ source: pdf
 
 1. W przypadkach nieobjętych przepisami art. 145 międzynarodowe loty niehandlowe obcych cywilnych statków powietrznych w polskiej przestrzeni powietrznej wymagają uzyskania zezwolenia udzielonego przez Prezesa Urzędu, po uzgodnieniu warunków ich wykonania z właściwymi organami.
 
-2. Wniosek o zezwolenie powinien być złożony nie później niż 48 godzin przed przekroczeniem granicy polskiej przestrzeni powietrznej.
+2. Wniosek o zezwolenie powinien być złożony niepóźniej niż 48 godzin przed przekroczeniem granicy polskiej przestrzeni powietrznej.
 
 3. Zezwolenie, o którym mowa w ust. 1, jest decyzją administracyjną doręczaną przy wykorzystaniu teleksowej lub elektronicznej łączności lotniczej.
 
@@ -4285,7 +4372,7 @@ source: pdf
 
 **Art. 148.**
 
-1. W przypadkach lotów międzynarodowych o znaczeniu państwowym lub innych uzgadnianych drogą dyplomatyczną właściwy organ państwa obcego zgłasza zamiar wykonania lotu cywilnego statku powietrznego ministrowi właściwemu do spraw zagranicznych, nie później niż na 10 dni przed planowanym rozpoczęciem lotu, podając cel lotu oraz informacje wymagane przy zgłaszaniu planów lotów w polskiej przestrzeni powietrznej.
+1. W przypadkach lotów międzynarodowych o znaczeniu państwowym lub innych uzgadnianych drogą dyplomatyczną właściwy organ państwa obcego zgłasza zamiar wykonania lotu cywilnego statku powietrznego ministrowi właściwemu do spraw zagranicznych, niepóźniej niż na 10 dni przed planowanym rozpoczęciem lotu, podając cel lotu oraz informacje wymagane przy zgłaszaniu planów lotów w polskiej przestrzeni powietrznej.
 
 2. Minister właściwy do spraw zagranicznych przekazuje Prezesowi Urzędu zgłoszenie, o którym mowa w ust. 1. O udzieleniu zezwolenia Prezes Urzędu zawiadamia niezwłocznie właściwy organ państwa obcego za pośrednictwem ministra właściwego do spraw zagranicznych.
 
@@ -4479,7 +4566,7 @@ source: pdf
 - **4)** wpływa na zasady i procedury, o których mowa w UAS.SPEC.050 pkt 1 lit. a części B załącznika do rozporządzenia nr 2019/947/UE;
 - **5)** dotyczy instrukcji operacyjnej operatora systemu bezzałogowego statku powietrznego, o której mowa w UAS.SPEC.030 pkt 3 lit. e części B załącznika do rozporządzenia nr 2019/947/UE – jeżeli jest wymagana.
 
-5. Prezes Urzędu przedłuża ważność zezwolenia na operację, o którym mowa w art. 12 ust. 2 rozporządzenia nr 2019/947/UE, w okresie ważności tego zezwolenia, na wniosek operatora systemu bezzałogowego statku powietrznego złożony nie później niż 30 dni przed końcem ważności zezwolenia, jeżeli nie uległy zmianie zakres, warunki i ograniczenia przedłużanego zezwolenia. W przypadku zezwoleń na operację, których termin ważności jest nie dłuższy niż 30 dni, operator systemu bezzałogowego statku powietrznego składa wniosek o przedłużenie nie później niż 12 dni przed końcem ważności tego zezwolenia.
+5. Prezes Urzędu przedłuża ważność zezwolenia na operację, o którym mowa w art. 12 ust. 2 rozporządzenia nr 2019/947/UE, w okresie ważności tego zezwolenia, na wniosek operatora systemu bezzałogowego statku powietrznego złożony niepóźniej niż 30 dni przed końcem ważności zezwolenia, jeżeli nie uległy zmianie zakres, warunki i ograniczenia przedłużanego zezwolenia. W przypadku zezwoleń na operację, których termin ważności jest niedłuższy niż 30 dni, operator systemu bezzałogowego statku powietrznego składa wniosek o przedłużenie niepóźniej niż 12 dni przed końcem ważności tego zezwolenia.
 
 6. Prezes Urzędu zawiesza na czas określony zezwolenie na operację, o którym mowa w art. 12 ust. 2 rozporządzenia nr 2019/947/UE:
 
@@ -4732,7 +4819,7 @@ source: pdf
 
 2. Opłacie, o której mowa w ust. 1, nie podlegają czynności związane z realizacją wniosków składanych przez Dowódcę Generalnego Rodzajów Sił Zbrojnych, Dowódcę Operacyjnego Rodzajów Sił Zbrojnych, Dowódcę Wojsk Obrony Terytorialnej, Komendanta Głównego Żandarmerii Wojskowej, Szefa Agencji Bezpieczeństwa Wewnętrznego, Szefa Agencji Wywiadu, Szefa Służby Kontrwywiadu Wojskowego, Szefa Służby Wywiadu Wojskowego, Komendanta Służby Ochrony Państwa, Szefa Centralnego Biura Antykorupcyjnego, Dyrektora Generalnego Służby Więziennej, Komendanta Głównego Policji, Komendanta Głównego Straży Granicznej, Komendanta Głównego Państwowej Straży Pożarnej, Szefa Krajowej Administracji Skarbowej i dyrektora Rządowego Centrum Bezpieczeństwa.
 
-3. Stawki opłat, o których mowa w ust. 1, określa załącznik nr 7 do ustawy. Stawki opłat, o których mowa w zdaniu pierwszym, nie uwzględniają kwoty podatku od towarów i usług, o którym mowa w ustawie z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2025 r. poz. 775, 894, 896 i 1203).
+3. Stawki opłat, o których mowa w ust. 1, określa załącznik nr 7 do ustawy. Stawki opłat, o których mowa w zdaniu pierwszym, nie uwzględniają kwoty podatku od towarów i usług, o którym mowa w ustawie z dnia 11 marca 2004 r. o podatku od towarów i usług (Dz. U. z 2025 r. poz. 775, z późn. zm. ).
 
 4. Wysokość stawek opłat, o których mowa w ust. 3 w zdaniu pierwszym, podlega waloryzacji w każdym roku o średnioroczny wskaźnik cen towarów i usług konsumpcyjnych ogółem w poprzednim roku kalendarzowym, ogłaszany przez Prezesa Głównego Urzędu Statystycznego. W przypadku gdy wskaźnik ten ma wartość ujemną, stawki opłat nie ulegają zmianie.
 
@@ -4964,7 +5051,7 @@ source: pdf
 
 1. W celu przedłużenia ważności certyfikatu wiedzy teoretycznej, o którym mowa w art. 156p ust. 1 pkt 3, wyznaczony podmiot, na wniosek pilota bezzałogowego statku powietrznego, sprawdza wiedzę pilota bezzałogowego statku powietrznego przez przeprowadzenie szkolenia przypominającego albo egzaminu z wiedzy teoretycznej, o których mowa w UAS.STS-01.020 pkt 3 dodatku 1 do załącznika do rozporządzenia nr 2019/947/UE, na zasadach określonych odpowiednio w scenariuszu standardowym, o którym mowa w art. 5 ust. 5 rozporządzenia nr 2019/947/UE, albo krajowym scenariuszu standardowym.
 
-2. Wniosek, o którym mowa w ust. 1, składa się nie wcześniej niż 6 miesięcy i nie później niż 2 miesiące przed końcem ważności posiadanego certyfikatu wiedzy teoretycznej. Wniosek złożony po terminie pozostawia się bez rozpoznania.
+2. Wniosek, o którym mowa w ust. 1, składa się niewcześniej niż 6 miesięcy i niepóźniej niż 2 miesiące przed końcem ważności posiadanego certyfikatu wiedzy teoretycznej. Wniosek złożony po terminie pozostawia się bez rozpoznania.
 
 3. W przypadku pozytywnego sprawdzenia wiedzy pilota bezzałogowego statku powietrznego wyznaczony podmiot wydaje nowe potwierdzenie zdania egzaminu z wiedzy teoretycznej, o którym mowa w art. 156y ust. 1. Przepisy art. 156y ust. 3 i 4 stosuje się.
 
@@ -5098,7 +5185,7 @@ source: pdf
 - **2)** kopię świadectwa zdatności do lotu statku powietrznego, którego dotyczy wniosek;
 - **3)** oświadczenie, że operacja odbędzie się zgodnie z wszystkimi wymaganiami określonymi dla operacji zarobkowego przewozu lotniczego i na podstawie aktualnej instrukcji operacyjnej przewoźnika lotniczego oraz że operacja i statek powietrzny, którego dotyczy wniosek, zostaną objęte systemem zarządzania i monitorowania zgodności oraz zarządzania bezpieczeństwem.
 
-3d. Wniosek, o którym mowa w ust. 3b, użytkownik statku powietrznego składa nie później niż 10 dni przed dniem planowanej operacji.
+3d. Wniosek, o którym mowa w ust. 3b, użytkownik statku powietrznego składa niepóźniej niż 10 dni przed dniem planowanej operacji.
 
 3e. Prezes Urzędu, mając na uwadze potrzebę, o której mowa w ust. 3a, wskazaną przez użytkownika statku powietrznego we wniosku, o którym mowa w ust. 3b, oraz kierując się względami bezpieczeństwa danej operacji lotniczej, wyraża zgodę, o której mowa w ust. 3a, w drodze decyzji administracyjnej, w której określa warunki wykonania operacji, w szczególności trasę oraz okres ważności zgody.
 
@@ -5156,7 +5243,7 @@ source: pdf
 
 2. W przypadku spełnienia przez podmiot wymagań ustanowionych przepisami prawa, odpowiednich dla danego rodzaju działalności, Prezes Urzędu wydaje certyfikat, w którym określa nazwę podmiotu, zakres prowadzonej działalności, warunki jej prowadzenia oraz termin, na jaki certyfikat jest wydawany.
 
-3. Certyfikat wydaje się na czas oznaczony, nie dłuższy jednak niż 12 miesięcy, jeżeli jest wydawany po raz pierwszy, i nie dłuższy niż 36 miesięcy – przy kolejnym przedłużeniu, jeżeli przepisy Unii Europejskiej nie stanowią inaczej.
+3. Certyfikat wydaje się na czas oznaczony, niedłuższy jednak niż 12 miesięcy, jeżeli jest wydawany po raz pierwszy, i niedłuższy niż 36 miesięcy – przy kolejnym przedłużeniu, jeżeli przepisy Unii Europejskiej nie stanowią inaczej.
 
 4. Prezes Urzędu odmawia wydania certyfikatu, jeżeli stwierdzi, że wnioskodawca nie spełnił wymagań ustanowionych dla wnioskowanej działalności lotniczej.
 
@@ -5228,7 +5315,7 @@ source: pdf
 
 3. W przypadku wystąpienia zmian mających wpływ na spełnianie wymagań zatwierdzenia szczególnego podmiot, który posiada wykaz zatwierdzeń szczególnych, przedstawia Prezesowi Urzędu wniosek o zmianę tego wykazu w zakresie zatwierdzenia szczególnego wraz z dokumentacją potwierdzającą zaistniałe zmiany.
 
-4. Wnioski, o których mowa w ust. 1 i 3, składa się nie później niż 30 dni przed dniem pierwszej planowanej operacji danego rodzaju.
+4. Wnioski, o których mowa w ust. 1 i 3, składa się niepóźniej niż 30 dni przed dniem pierwszej planowanej operacji danego rodzaju.
 
 5. Prezes Urzędu cofa wykaz zatwierdzeń szczególnych w przypadku niespełniania przez podmiot użytkujący statek powietrzny wymagań określonych w rozporządzeniu nr 965/2012/UE.
 
@@ -5244,7 +5331,7 @@ source: pdf
 
 2. W przypadku wystąpienia zmian mających wpływ na warunki wydanego zezwolenia, o którym mowa w ust. 1, podmiot, który uzyskał zezwolenie, przedstawia Prezesowi Urzędu wniosek o zmianę zezwolenia wraz z dokumentacją potwierdzającą zaistniałe zmiany, celem uzyskania zmiany zezwolenia.
 
-3. Wniosek, o którym mowa w ust. 1 i 2, składa się nie później niż 30 dni przed dniem planowanej operacji danego rodzaju.
+3. Wniosek, o którym mowa w ust. 1 i 2, składa się niepóźniej niż 30 dni przed dniem planowanej operacji danego rodzaju.
 
 4. Prezes Urzędu cofa zezwolenie na wykonywanie zarobkowych operacji:
 
@@ -5270,7 +5357,7 @@ source: pdf
 - **1)** pkt 1, przedstawia Prezesowi Urzędu zgłoszenie, o którym mowa w ORO.DEC.100 lit. d załącznika III do rozporządzenia nr 965/2012/UE;
 - **2)** pkt 2, przedstawia Prezesowi Urzędu zgłoszenie, o którym mowa w przepisach wydanych na podstawie art. 159 ust. 1.
 
-3. Zgłoszenia, o których mowa w ust. 1 i 2, składa się nie później niż 10 dni przed dniem planowanej operacji danego rodzaju.
+3. Zgłoszenia, o których mowa w ust. 1 i 2, składa się niepóźniej niż 10 dni przed dniem planowanej operacji danego rodzaju.
 
 4. Prezes Urzędu weryfikuje zgłoszenie zgodnie z wymaganiami określonymi w:
 
@@ -5369,9 +5456,9 @@ source: pdf
 
 2. Kopia dokumentu, o którym mowa w ust. 1, może być przekazana w języku angielskim. Przepis stosuje się także do przedsiębiorców ubiegających się o udzielenie koncesji.
 
-3. Kopia dokumentu, o którym mowa w ust. 1, jest przekazywana nie później niż ostatniego dnia okresu obowiązywania dotychczasowego ubezpieczenia.
+3. Kopia dokumentu, o którym mowa w ust. 1, jest przekazywana niepóźniej niż ostatniego dnia okresu obowiązywania dotychczasowego ubezpieczenia.
 
-4. W przypadku nieprzekazania Prezesowi Urzędu kopii dokumentu, o którym mowa w ust. 1, Prezes Urzędu wzywa przewoźnika do jej przekazania w terminie 7 dni od dnia otrzymania wezwania, a w przypadku nieprzekazania jej w tym terminie zawiesza koncesję przewoźnika lotniczego do czasu przekazania kopii, jednak nie dłużej niż na okres 3 miesięcy. Decyzja o zawieszeniu koncesji podlega natychmiastowemu wykonaniu.
+4. W przypadku nieprzekazania Prezesowi Urzędu kopii dokumentu, o którym mowa w ust. 1, Prezes Urzędu wzywa przewoźnika do jej przekazania w terminie 7 dni od dnia otrzymania wezwania, a w przypadku nieprzekazania jej w tym terminie zawiesza koncesję przewoźnika lotniczego do czasu przekazania kopii, jednak niedłużej niż na okres 3 miesięcy. Decyzja o zawieszeniu koncesji podlega natychmiastowemu wykonaniu.
 
 5. Jeżeli przewoźnik lotniczy nie przekaże kopii dokumentu, o którym mowa w ust. 1, w okresie, na jaki została zawieszona koncesja, Prezes Urzędu bez zbędnej zwłoki cofa koncesję. W czasie postępowania w sprawie cofnięcia koncesji koncesja pozostaje zawieszona do czasu dostarczenia kopii dokumentu, o którym mowa w ust. 1.
 
@@ -5383,7 +5470,7 @@ source: pdf
 
 **Art. 171ba.**
 
-1. W przypadku nieprzedłożenia na żądanie Prezesa Urzędu dokumentów, informacji lub oświadczeń potwierdzających spełnianie warunków wymaganych do uzyskania koncesji, Prezes Urzędu wzywa przewoźnika lotniczego do ich przedłożenia we wskazanym przez siebie terminie, a w przypadku ich nieprzedłożenia – zawiesza koncesję do czasu przedstawienia żądanych dokumentów, informacji lub oświadczeń, jednak nie dłużej niż na okres 3 miesięcy.
+1. W przypadku nieprzedłożenia na żądanie Prezesa Urzędu dokumentów, informacji lub oświadczeń potwierdzających spełnianie warunków wymaganych do uzyskania koncesji, Prezes Urzędu wzywa przewoźnika lotniczego do ich przedłożenia we wskazanym przez siebie terminie, a w przypadku ich nieprzedłożenia – zawiesza koncesję do czasu przedstawienia żądanych dokumentów, informacji lub oświadczeń, jednak niedłużej niż na okres 3 miesięcy.
 
 2. Jeżeli przewoźnik lotniczy nie przedłoży dokumentów lub informacji, o których mowa w ust. 1, w okresie, na jaki została zawieszona koncesja, Prezes Urzędu bez zbędnej zwłoki cofa koncesję. W czasie postępowania w sprawie cofnięcia koncesji koncesja pozostaje zawieszona do czasu przedłożenia dokumentów, informacji lub oświadczeń, o których mowa w ust. 1.
 
@@ -5483,7 +5570,7 @@ source: pdf
 
 4a. Prezes Urzędu może cofnąć zezwolenie, o którym mowa w art. 173 ust. 1 pkt 1, lub zmienić jego zakres ze względu na zagrożenie bezpieczeństwa państwa, porządku publicznego lub zdrowia publicznego.
 
-4b. Przedsiębiorca, któremu cofnięto zezwolenie, o którym mowa w art. 173 ust. 1 pkt 1, z przyczyn określonych w ust. 4, może wystąpić z wnioskiem o ponowne udzielenie zezwolenia nie wcześniej niż po upływie 5 lat od dnia, w którym decyzja o cofnięciu zezwolenia stała się wykonalna.
+4b. Przedsiębiorca, któremu cofnięto zezwolenie, o którym mowa w art. 173 ust. 1 pkt 1, z przyczyn określonych w ust. 4, może wystąpić z wnioskiem o ponowne udzielenie zezwolenia niewcześniej niż po upływie 5 lat od dnia, w którym decyzja o cofnięciu zezwolenia stała się wykonalna.
 
 4c. Prezes Urzędu może cofnąć zezwolenie, o którym mowa w art. 173 ust. 1 pkt 2, lub zmienić jego zakres, jeżeli podmiot wykonujący obsługę naziemną nie spełnia z własnej winy wymagań, o których mowa w art. 177 ust. 3 ustawy.
 
@@ -5491,7 +5578,7 @@ source: pdf
 
 4e. W przypadku ograniczenia liczby zezwoleń w danym porcie lotniczym Prezes Urzędu cofa lub zmienia zakres zezwolenia, o którym mowa w art. 173 ust. 1 pkt 2, wydanego przedsiębiorcy wykonującemu działalność gospodarczą, w zakresie wskazanym w decyzji, o której mowa w art. 179 ust. 1.
 
-5. Zezwolenia, o którym mowa w art. 173 ust. 1, udziela się na czas oznaczony, nie krótszy niż 5 lat i nie dłuższy niż 50 lat, z zastrzeżeniem art. 179 ust. 11.
+5. Zezwolenia, o którym mowa w art. 173 ust. 1, udziela się na czas oznaczony, niekrótszy niż 5 lat i niedłuższy niż 50 lat, z zastrzeżeniem art. 179 ust. 11.
 
 6. W zezwoleniu, o którym mowa w art. 173 ust. 1, określa się:
 
@@ -5547,7 +5634,7 @@ source: pdf
 - **1)** w portach lotniczych, w których w roku poprzedzającym rok wprowadzenia ograniczenia roczna wielkość ruchu jest równa lub większa niż 1 000 000 pasażerów lub 25 000 ton towarów – Prezes Urzędu, na zasadach określonych w art. 179;
 - **2)** w pozostałych portach lotniczych, mając na celu optymalizację zarządzania portem lotniczym – zarządzający lotniskiem.
 
-4. Do usług obsługi naziemnej, o której mowa w ust. 1, stosuje się przepisy ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów (Dz. U. z 2024 r. poz. 1616 oraz z 2025 r. poz. 794), z zastrzeżeniem przepisów niniejszej ustawy oraz przepisów międzynarodowych.
+4. Do usług obsługi naziemnej, o której mowa w ust. 1, stosuje się przepisy ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów (Dz. U. z 2025 r. poz. 1714), z zastrzeżeniem przepisów niniejszej ustawy oraz przepisów międzynarodowych.
 
 5. Przepisów art. 179 i 180 ust. 2–5 nie stosuje się do portów lotniczych, o których mowa w ust. 2 pkt 2 oraz ust. 3 pkt 2.
 
@@ -5587,13 +5674,13 @@ source: pdf
 - **1)** ograniczyć liczbę zezwoleń dla agentów obsługi naziemnej;
 - **2)** ograniczyć liczbę użytkowników wykonujących własną obsługę naziemną.
 
-2. W przypadku, o którym mowa w ust. 1 pkt 1, Prezes Urzędu może ograniczyć liczbę zezwoleń do nie mniej niż dwóch.
+2. W przypadku, o którym mowa w ust. 1 pkt 1, Prezes Urzędu może ograniczyć liczbę zezwoleń do niemniej niż dwóch.
 
 3. Decyzja administracyjna Prezesa Urzędu, o której mowa w ust. 1, określa rodzaje usług w poszczególnych kategoriach usług obsługi naziemnej, dla których wprowadza się ograniczenia ze względu na szczególne przeszkody w zakresie dostępnej powierzchni lub przepustowości danego portu lotniczego, oraz okres obowiązywania ograniczenia.
 
-4. W przypadku ograniczania liczby zezwoleń w porcie lotniczym, w którym roczna wielkość ruchu wynosi co najmniej 2 000 000 pasażerów lub 50 000 ton towarów, Prezes Urzędu nie później niż 3 miesiące przed dniem wydania decyzji, o której mowa w ust. 1 pkt 1, przesyła do Komisji Europejskiej projekt tej decyzji.
+4. W przypadku ograniczania liczby zezwoleń w porcie lotniczym, w którym roczna wielkość ruchu wynosi co najmniej 2 000 000 pasażerów lub 50 000 ton towarów, Prezes Urzędu niepóźniej niż 3 miesiące przed dniem wydania decyzji, o której mowa w ust. 1 pkt 1, przesyła do Komisji Europejskiej projekt tej decyzji.
 
-5. W przypadku ograniczania liczby użytkowników wykonujących własną obsługę naziemną w porcie lotniczym, w którym roczna wielkość ruchu wynosi co najmniej 1 000 000 pasażerów lub 25 000 ton towarów, Prezes Urzędu nie później niż 3 miesiące przed dniem wydania decyzji, o której mowa w ust. 1 pkt 2, przesyła do Komisji Europejskiej projekt tej decyzji.
+5. W przypadku ograniczania liczby użytkowników wykonujących własną obsługę naziemną w porcie lotniczym, w którym roczna wielkość ruchu wynosi co najmniej 1 000 000 pasażerów lub 25 000 ton towarów, Prezes Urzędu niepóźniej niż 3 miesiące przed dniem wydania decyzji, o której mowa w ust. 1 pkt 2, przesyła do Komisji Europejskiej projekt tej decyzji.
 
 6. W przypadkach, o których mowa w ust. 4 i 5, Prezes Urzędu wydaje decyzję, o której mowa w ust. 1, z uwzględnieniem stanowiska Komisji Europejskiej.
 
@@ -5608,7 +5695,7 @@ source: pdf
 
 10. W przypadku gdy zarządzający portem lotniczym w terminie 6 miesięcy od dnia wydania decyzji, o której mowa w ust. 1, nie dokona wyboru podmiotu, Prezes Urzędu uchyla tę decyzję.
 
-11. Zezwolenia, o którym mowa w art. 173 ust. 1 pkt 2, dla przedsiębiorcy wybranego w drodze konkursu udziela się na okres nie dłuższy niż 7 lat.
+11. Zezwolenia, o którym mowa w art. 173 ust. 1 pkt 2, dla przedsiębiorcy wybranego w drodze konkursu udziela się na okres niedłuższy niż 7 lat.
 
 **Art. 180.**
 
@@ -5648,7 +5735,7 @@ source: pdf
 
 2. Zespół przeprowadzający konkurs działa na podstawie regulaminu określającego w szczególności jego skład, sposób wyboru przewodniczącego oraz sposób przeprowadzania głosowania. W przypadku gdy organizatorem konkursu jest zarządzający lotniskiem, regulamin zatwierdza Prezes Urzędu.
 
-3. Prezes Urzędu udziela zezwolenia przedsiębiorcy wybranemu w konkursie na wniosek tego przedsiębiorcy złożony w terminie nie dłuższym niż określony przez niego w zgłoszeniu o przystąpieniu do konkursu.
+3. Prezes Urzędu udziela zezwolenia przedsiębiorcy wybranemu w konkursie na wniosek tego przedsiębiorcy złożony w terminie niedłuższym niż określony przez niego w zgłoszeniu o przystąpieniu do konkursu.
 
 **Art. 182.** Minister właściwy do spraw transportu określi, w drodze rozporządzenia:
 
@@ -5673,7 +5760,7 @@ source: pdf
 
 **Art. 184.** W sprawach lotniczej działalności gospodarczej nieuregulowanych w ustawie stosuje się przepisy ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców.
 
-**Art. 185.** W sprawach lotniczej działalności gospodarczej nie mają zastosowania przepisy art. 494, art. 531 i art. 553 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96) ani przepisy ustawy z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw (Dz. U. z 2021 r. poz. 170).
+**Art. 185.** W sprawach lotniczej działalności gospodarczej nie mają zastosowania przepisy art. 494, art. 531 i art. 553 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2024 r. poz. 18 i 96 oraz z 2026 r. poz. 176, 187 i 644) ani przepisy ustawy z dnia 5 lipca 2018 r. o zarządzie sukcesyjnym przedsiębiorstwem osoby fizycznej i innych ułatwieniach związanych z sukcesją przedsiębiorstw (Dz. U. z 2021 r. poz. 170 oraz z 2026 r. poz. 507).
 
 ### DZIAŁ IX Ochrona lotnictwa cywilnego
 
@@ -5754,7 +5841,7 @@ source: pdf
 
 9. Straż Graniczna posiada prawo do sprawdzania poprawności przeprowadzania kontroli bezpieczeństwa przez podmiot, o którym mowa w ust. 1 pkt 1, na warunkach określonych w przepisach wydanych na podstawie art. 189 ust. 2.
 
-9a. Straż Graniczna, w celu realizacji swoich zadań, jest uprawniona do korzystania z systemów rejestrujących obraz umieszczonych na terenie portu lotniczego i zapisów z tych systemów. Kopie zapisu udostępnione Straży Granicznej przez zarządzającego lotniskiem, niezawierające dowodów pozwalających na wszczęcie postępowania karnego, postępowania w sprawach o wykroczenia, postępowania dyscyplinarnego lub mogących być wykorzystanymi w postępowaniu w ramach czynności wyjaśniających albo dowodów mających znaczenie dla toczących się takich postępowań Straż Graniczna przechowuje przez okres nie dłuższy jednak niż 30 dni, licząc od dnia udostępnienia, a następnie niszczy.
+9a. Straż Graniczna, w celu realizacji swoich zadań, jest uprawniona do korzystania z systemów rejestrujących obraz umieszczonych na terenie portu lotniczego i zapisów z tych systemów. Kopie zapisu udostępnione Straży Granicznej przez zarządzającego lotniskiem, niezawierające dowodów pozwalających na wszczęcie postępowania karnego, postępowania w sprawach o wykroczenia, postępowania dyscyplinarnego lub mogących być wykorzystanymi w postępowaniu w ramach czynności wyjaśniających albo dowodów mających znaczenie dla toczących się takich postępowań Straż Graniczna przechowuje przez okres niedłuższy jednak niż 30 dni, licząc od dnia udostępnienia, a następnie niszczy.
 
 10. Kontrolę bezpieczeństwa, o której mowa w ust. 1, wykonują osoby wpisane na prowadzoną przez Prezesa Urzędu listę operatorów kontroli bezpieczeństwa, posiadające certyfikat operatora kontroli bezpieczeństwa wydany lub uznany przez Prezesa Urzędu.
 
@@ -6200,11 +6287,11 @@ source: pdf
 1. Komendant oddziału Straży Granicznej stwierdza istnienie negatywnych przesłanek w przypadku wystąpienia zagrożenia dla obronności lub bezpieczeństwa państwa i porządku publicznego albo powzięcia wiadomości o aktualnie prowadzonym postępowaniu karnym przeciwko osobie lub o skazaniu jej prawomocnym wyrokiem w związku z:
 
 - **1)** przestępstwem o charakterze terrorystycznym, przestępstwem przeciwko pokojowi, ludzkości oraz przestępstwem wojennym, przestępstwem przeciwko Rzeczypospolitej Polskiej, przestępstwem przeciwko obronności, przestępstwem przeciwko życiu i zdrowiu, przestępstwem przeciwko bezpieczeństwu powszechnemu, przestępstwem przeciwko bezpieczeństwu w komunikacji, przestępstwem przeciwko środowisku, przestępstwem przeciwko wolności, przestępstwem przeciwko wolności seksualnej i obyczajności, przestępstwem przeciwko rodzinie i opiece, przestępstwem przeciwko działalności instytucji państwowych oraz samorządu terytorialnego, przestępstwem przeciwko wymiarowi sprawiedliwości, przestępstwem przeciwko porządkowi publicznemu, przestępstwem przeciwko ochronie informacji, przestępstwem przeciwko wiarygodności dokumentów, przestępstwem przeciwko mieniu, przestępstwem przeciwko obrotowi gospodarczemu i interesom majątkowym w obrocie cywilnoprawnym, przestępstwem przeciwko obrotowi pieniędzmi i papierami wartościowymi, przestępstwem przeciwko zasadom dyscypliny wojskowej, przestępstwem przeciwko mieniu wojskowemu, przestępstwem skarbowym przeciwko obowiązkom celnym oraz zasadom obrotu z zagranicą towarami i usługami lub przestępstwem skarbowym przeciwko obowiązkom podatkowym i rozliczeniom z tytułu dotacji lub subwencji lub
-- **2)** przestępstwem określonym w ustawie z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2024 r. poz. 1646, z późn. zm. ), ustawie z dnia 30 czerwca 2000 r. – Prawo własności przemysłowej (Dz. U. z 2023 r. poz. 1170), ustawie z dnia 29 listopada 2000 r. o obrocie z zagranicą towarami, technologiami i usługami o znaczeniu strategicznym dla bezpieczeństwa państwa, a także dla utrzymania międzynarodowego pokoju i bezpieczeństwa (Dz. U. z 2023 r. poz. 1582), ustawie z dnia 6 września 2001 r. – Prawo farmaceutyczne (Dz. U. z 2025 r. poz. 750, 905 i 924), ustawie z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami (Dz. U. z 2024 r. poz. 1292 i 1907 oraz z 2025 r. poz. 1168), ustawie z dnia 16 kwietnia 2004 r. o ochronie przyrody, ustawie z dnia 1 lipca 2005 r. o pobieraniu, przechowywaniu i przeszczepianiu komórek, tkanek i narządów (Dz. U. z 2023 r. poz. 1185), ustawie z dnia 29 lipca 2005 r. o przeciwdziałaniu narkomanii (Dz. U. z 2023 r. poz. 1939), ustawie z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi (Dz. U. z 2024 r. poz. 722, z późn. zm. ) lub ustawie z dnia 13 czerwca 2019 r. o wykonywaniu działalności gospodarczej w zakresie wytwarzania i obrotu materiałami wybuchowymi, bronią, amunicją oraz wyrobami i technologią o przeznaczeniu wojskowym lub policyjnym (Dz. U. z 2023 r. poz. 1743) – jeżeli przestępstwo to zostało popełnione umyślnie i górna granica ustawowego zagrożenia karą pozbawienia wolności za to przestępstwo wynosi co najmniej 3 lata.
+- **2)** przestępstwem określonym w ustawie z dnia 29 sierpnia 1997 r. – Prawo bankowe (Dz. U. z 2026 r. poz. 38, z późn. zm. ), ustawie z dnia 30 czerwca 2000 r. – Prawo własności przemysłowej (Dz. U. z 2023 r. poz. 1170), ustawie z dnia 29 listopada 2000 r. o obrocie z zagranicą towarami, technologiami i usługami o znaczeniu strategicznym dla bezpieczeństwa państwa, a także dla utrzymania międzynarodowego pokoju i bezpieczeństwa (Dz. U. z 2023 r. poz. 1582 oraz z 2026 r. poz. 471), ustawie z dnia 6 września 2001 r. – Prawo farmaceutyczne (Dz. U. z 2026 r. poz. 612, 791, 1004 i 1079), ustawie z dnia 23 lipca 2003 r. o ochronie zabytków i opiece nad zabytkami (Dz. U. z 2024 r. poz. 1292 i 1907, z 2025 r. poz. 1168 i 1673 oraz z 2026 r. poz. 483 i 875), ustawie z dnia 16 kwietnia 2004 r. o ochronie przyrody, ustawie z dnia 1 lipca 2005 r. o pobieraniu, przechowywaniu i przeszczepianiu komórek, tkanek i narządów (Dz. U. z 2023 r. poz. 1185), ustawie z dnia 29 lipca 2005 r. o przeciwdziałaniu narkomanii (Dz. U. z 2023 r. poz. 1939 oraz z 2026 r. poz. 1004), ustawie z dnia 29 lipca 2005 r. o obrocie instrumentami finansowymi (Dz. U. z 2024 r. poz. 722, z późn. zm. ) lub ustawie z dnia 13 czerwca 2019 r. o wykonywaniu działalności gospodarczej w zakresie wytwarzania i obrotu materiałami wybuchowymi, bronią, amunicją oraz wyrobami i technologią o przeznaczeniu wojskowym lub policyjnym (Dz. U. z 2023 r. poz. 1743 oraz z 2026 r. poz. 471 i 646) – jeżeli przestępstwo to zostało popełnione umyślnie i górna granica ustawowego zagrożenia karą pozbawienia wolności za to przestępstwo wynosi co najmniej 3 lata.
 
 2. Komendant oddziału Straży Granicznej dokonuje ustaleń i udziela, w formie pisemnej, podmiotowi sprawdzającemu informacji o istnieniu negatywnych przesłanek albo o ich braku w terminie 30 dni od dnia otrzymania wniosku o sprawdzenie.
 
-3. Termin, o którym mowa w ust. 2, może zostać przedłużony jednorazowo o nie więcej niż 60 dni, w szczególności w przypadku wystąpienia konieczności przeprowadzenia przez komendanta oddziału Straży Granicznej analizy dokonanych ustaleń i uszczegółowienia uzyskanych informacji, w tym uzyskania informacji od podmiotów, o których mowa w ust. 4, w ramach dokonywanych ustaleń. O przedłużeniu terminu na dokonanie ustaleń komendant oddziału Straży Granicznej informuje podmiot sprawdzający.
+3. Termin, o którym mowa w ust. 2, może zostać przedłużony jednorazowo o niewięcej niż 60 dni, w szczególności w przypadku wystąpienia konieczności przeprowadzenia przez komendanta oddziału Straży Granicznej analizy dokonanych ustaleń i uszczegółowienia uzyskanych informacji, w tym uzyskania informacji od podmiotów, o których mowa w ust. 4, w ramach dokonywanych ustaleń. O przedłużeniu terminu na dokonanie ustaleń komendant oddziału Straży Granicznej informuje podmiot sprawdzający.
 
 4. Komendant oddziału Straży Granicznej dokonuje ustaleń z uwzględnieniem informacji organów władzy publicznej, administracji publicznej i służb odpowiedzialnych za bezpieczeństwo państwa i porządek publiczny, mogących posiadać informacje niezbędne do dokonania ustaleń w zakresie istnienia negatywnych przesłanek. W przypadku gdy na podstawie otrzymanych informacji konieczne jest rozszerzenie zakresu ustaleń, komendant oddziału Straży Granicznej dokonuje ustaleń również z uwzględnieniem informacji pozostających w dyspozycji organów prokuratury lub sądów.
 
@@ -6222,11 +6309,11 @@ source: pdf
 
 11. Informacja o braku negatywnych przesłanek udzielona podmiotowi sprawdzającemu jest ważna:
 
-- **1)** na czas realizacji przez sprawdzaną osobę zadań, w związku z którymi było wymagane uzyskanie informacji o braku negatywnych przesłanek, jednak nie dłużej niż przez 5 lat od dnia udzielenia tej informacji przez komendanta oddziału Straży Granicznej;
+- **1)** na czas realizacji przez sprawdzaną osobę zadań, w związku z którymi było wymagane uzyskanie informacji o braku negatywnych przesłanek, jednak niedłużej niż przez 5 lat od dnia udzielenia tej informacji przez komendanta oddziału Straży Granicznej;
 - **2)** do czasu uzyskania od komendanta oddziału Straży Granicznej informacji o istnieniu negatywnych przesłanek;
 - **3)** do czasu zakończenia procesu certyfikacji – w przypadku informacji dotyczącej osób kierowanych na szkolenie w celu uzyskania certyfikatu operatora kontroli bezpieczeństwa.
 
-12. W przypadku gdy osoba podlegająca sprawdzeniu przeszłości nieprzerwanie realizuje zadania, w związku z którymi było wymagane uzyskanie informacji o braku negatywnych przesłanek, podmiot sprawdzający występuje z kolejnym wnioskiem o sprawdzenie nie wcześniej niż na 4 miesiące przed upływem ważności informacji, o którym mowa w ust. 11 pkt 1.
+12. W przypadku gdy osoba podlegająca sprawdzeniu przeszłości nieprzerwanie realizuje zadania, w związku z którymi było wymagane uzyskanie informacji o braku negatywnych przesłanek, podmiot sprawdzający występuje z kolejnym wnioskiem o sprawdzenie niewcześniej niż na 4 miesiące przed upływem ważności informacji, o którym mowa w ust. 11 pkt 1.
 
 13. W przypadku utraty ważności informacji o braku negatywnych przesłanek osoba, wobec której uzyskano taką informację, nie może kontynuować zadań, w związku z którymi wymagane było wystąpienie z wnioskiem o sprawdzenie.
 
@@ -6234,7 +6321,7 @@ source: pdf
 
 **Art. 189f.**
 
-1. Ustalenia w zakresie istnienia negatywnych przesłanek wobec osób, co do których podmiot sprawdzający uzyskał informację o braku negatywnych przesłanek, z wyjątkiem przypadków, o których mowa w art. 189e ust. 11 pkt 3, komendant oddziału Straży Granicznej powtarza z urzędu, nie rzadziej niż raz na 12 miesięcy od dnia wystąpienia przez podmiot sprawdzający z wnioskiem o sprawdzenie albo od dnia zakończenia ostatnich powtórnych ustaleń.
+1. Ustalenia w zakresie istnienia negatywnych przesłanek wobec osób, co do których podmiot sprawdzający uzyskał informację o braku negatywnych przesłanek, z wyjątkiem przypadków, o których mowa w art. 189e ust. 11 pkt 3, komendant oddziału Straży Granicznej powtarza z urzędu, nierzadziej niż raz na 12 miesięcy od dnia wystąpienia przez podmiot sprawdzający z wnioskiem o sprawdzenie albo od dnia zakończenia ostatnich powtórnych ustaleń.
 
 2. Powtórne ustalenia wobec osoby nieprzerwanie realizującej zadania, w związku z którymi wystąpiono z wnioskiem o sprawdzenie, są dokonywane do czasu upływu ważności informacji o braku negatywnych przesłanek, chyba że wcześniej komendant oddziału Straży Granicznej przekaże podmiotowi sprawdzającemu informację o istnieniu negatywnych przesłanek.
 
@@ -6256,7 +6343,7 @@ source: pdf
 
 1. Organy władzy publicznej, organy administracji publicznej oraz służby odpowiedzialne za bezpieczeństwo państwa i porządek publiczny, współpracujące ze Strażą Graniczną w zakresie ustalania istnienia negatywnych przesłanek i realizujące zadania, których skutkiem jest przetwarzanie informacji kryminalnych, w przypadku uzyskania od Straży Granicznej informacji, że osoba, wobec której podejmują czynności służbowe, podlega lub podlegała ustaleniom w zakresie istnienia negatywnych przesłanek, dokonują w danym przypadku analizy informacji mogących stanowić podstawę do stwierdzenia istnienia negatywnych przesłanek, a w razie stwierdzenia ich istnienia przekazują informację w tym zakresie komendantowi oddziału Straży Granicznej.
 
-2. W przypadku gdy poza terminem powtórnych ustaleń komendant oddziału Straży Granicznej uzyska informację o istnieniu negatywnych przesłanek wobec osoby podlegającej rozszerzonemu sprawdzeniu przeszłości, przekazuje on tę informację podmiotowi sprawdzającemu, który wystąpił z wnioskiem o sprawdzenie, nie później niż w terminie 14 dni od dnia jej uzyskania.
+2. W przypadku gdy poza terminem powtórnych ustaleń komendant oddziału Straży Granicznej uzyska informację o istnieniu negatywnych przesłanek wobec osoby podlegającej rozszerzonemu sprawdzeniu przeszłości, przekazuje on tę informację podmiotowi sprawdzającemu, który wystąpił z wnioskiem o sprawdzenie, niepóźniej niż w terminie 14 dni od dnia jej uzyskania.
 
 3. Straż Graniczna może przekazywać informacje uzyskane w związku z dokonywaniem ustaleń w zakresie istnienia negatywnych przesłanek albo ich braku służbom odpowiedzialnym za bezpieczeństwo państwa i porządek publiczny w celu realizacji ich ustawowych zadań związanych z przeciwdziałaniem zagrożeniom terrorystycznym oraz ze zwalczaniem takich zagrożeń i innej poważnej przestępczości.
 
@@ -6444,8 +6531,8 @@ source: pdf
 
 3. Zezwolenie, o którym mowa w ust. 1 i 2, nie jest wymagane w przypadku:
 
-- **1)** przewozów pasażerów wykonywanych statkami powietrznymi o pojemności nie większej niż 20 miejsc pasażerskich, wykorzystywanych wyłącznie przez zamawiającego lub zamawiających na trasie przez nich ustalonej;
-- **2)** przewozów towarów lub poczty wykonywanych statkami o maksymalnej masie startowej (MTOM) nie większej niż 10 ton, wykorzystywanych wyłącznie przez zamawiającego lub zamawiających na trasie przez nich ustalonej;
+- **1)** przewozów pasażerów wykonywanych statkami powietrznymi o pojemności niewiększej niż 20 miejsc pasażerskich, wykorzystywanych wyłącznie przez zamawiającego lub zamawiających na trasie przez nich ustalonej;
+- **2)** przewozów towarów lub poczty wykonywanych statkami o maksymalnej masie startowej (MTOM) niewiększej niż 10 ton, wykorzystywanych wyłącznie przez zamawiającego lub zamawiających na trasie przez nich ustalonej;
 - **3)** posiadania zezwolenia, o którym mowa w art. 149a ust. 1.
 
 4. Zezwolenie, o którym mowa w ust. 1 i 2, Prezes Urzędu wydaje na czas określony.
@@ -6456,9 +6543,9 @@ source: pdf
 
 **Art. 194.**
 
-1. Wniosek o udzielenie zezwolenia, o którym mowa w art. 193 ust. 1 i 2, składa się przed zamierzonym rozpoczęciem wykonywania przewozów lotniczych w terminie nie krótszym niż:
+1. Wniosek o udzielenie zezwolenia, o którym mowa w art. 193 ust. 1 i 2, składa się przed zamierzonym rozpoczęciem wykonywania przewozów lotniczych w terminie niekrótszym niż:
 
-- **1)** 3 dni robocze – w przypadku przewozów lotniczych obejmujących nie więcej niż 9 nieregularnych lotów handlowych z lądowaniem na terytorium Rzeczypospolitej Polskiej;
+- **1)** 3 dni robocze – w przypadku przewozów lotniczych obejmujących niewięcej niż 9 nieregularnych lotów handlowych z lądowaniem na terytorium Rzeczypospolitej Polskiej;
 - **2)** 14 dni roboczych – w przypadku przewozów lotniczych stanowiących serię nieregularnych lotów handlowych obejmującą co najmniej 10 lotów;
 - **3)** 30 dni – w przypadku regularnych przewozów lotniczych.
 
@@ -6558,7 +6645,7 @@ source: pdf
 
 1. Minister właściwy do spraw transportu może, w drodze decyzji administracyjnej, dokonać, na zasadach określonych w art. 19 ust. 2 rozporządzenia nr 1008/2008/WE, podziału ruchu lotniczego między porty lotnicze.
 
-2. Minister właściwy do spraw transportu przesyła do Komisji Europejskiej, nie później niż 3 miesiące przed dniem wydania decyzji, o której mowa w ust. 1, projekt decyzji o podziale ruchu lotniczego lub zmianach w obowiązującym podziale ruchu lotniczego.
+2. Minister właściwy do spraw transportu przesyła do Komisji Europejskiej, niepóźniej niż 3 miesiące przed dniem wydania decyzji, o której mowa w ust. 1, projekt decyzji o podziale ruchu lotniczego lub zmianach w obowiązującym podziale ruchu lotniczego.
 
 3. Minister właściwy do spraw transportu może ograniczyć, w drodze decyzji administracyjnej, na zasadach określonych w art. 20 rozporządzenia nr 1008/2008/WE, wykonywanie praw przewozowych.
 
@@ -6570,7 +6657,7 @@ source: pdf
 
 7. Minister właściwy do spraw transportu informuje pozostałe państwa członkowskie Unii Europejskiej i Komisję Europejską bez zbędnej zwłoki, o działaniach, o których mowa w ust. 5, przedstawiając odpowiednie uzasadnienie.
 
-8. Jeżeli przyczyny wydania decyzji, o której mowa w ust. 5, trwają ponad 14 dni, minister właściwy do spraw transportu informuje o tym fakcie pozostałe państwa członkowskie Unii Europejskiej i Komisję Europejską oraz może za jej zgodą przedłużyć termin obowiązywania decyzji o nie więcej niż 14 dni.
+8. Jeżeli przyczyny wydania decyzji, o której mowa w ust. 5, trwają ponad 14 dni, minister właściwy do spraw transportu informuje o tym fakcie pozostałe państwa członkowskie Unii Europejskiej i Komisję Europejską oraz może za jej zgodą przedłużyć termin obowiązywania decyzji o niewięcej niż 14 dni.
 
 9. Decyzje, o których mowa w ust. 1 i 3, minister właściwy do spraw transportu wydaje, ogranicza i cofa z uwzględnieniem stanowiska Komisji Europejskiej wydawanego w związku z wprowadzanymi ograniczeniami, a w przypadku decyzji, o której mowa w ust. 3, także z uwzględnieniem stanowiska zainteresowanego państwa członkowskiego Unii Europejskiej.
 
@@ -6744,25 +6831,25 @@ source: pdf
 
 4. Przewoźnik lotniczy przekazuje informację na wniosek komendanta placówki Straży Granicznej właściwego ze względu na miejsce przekroczenia granicy państwowej Rzeczypospolitej Polskiej przez pasażerów znajdujących się na pokładzie statku powietrznego. Komendant placówki Straży Granicznej występuje z wnioskiem, w przypadku gdy jest to konieczne do zwalczania nielegalnej migracji lub usprawnienia kontroli granicznej.
 
-5. Wniosek o przekazanie informacji komendant placówki Straży Granicznej sporządza w formie pisemnej lub elektronicznej i przesyła przewoźnikowi lotniczemu co najmniej na jeden dzień przed planowanym przylotem statku powietrznego na terytorium Rzeczypospolitej Polskiej. W uzasadnionych przypadkach wniosek może być przekazany później, jednak nie później niż do rozpoczęcia odprawy biletowo-bagażowej przed odlotem.
+5. Wniosek o przekazanie informacji komendant placówki Straży Granicznej sporządza w formie pisemnej lub elektronicznej i przesyła przewoźnikowi lotniczemu co najmniej na jeden dzień przed planowanym przylotem statku powietrznego na terytorium Rzeczypospolitej Polskiej. W uzasadnionych przypadkach wniosek może być przekazany później, jednak niepóźniej niż do rozpoczęcia odprawy biletowo-bagażowej przed odlotem.
 
 **Art. 202b.**
 
-1. Przewoźnik lotniczy, o którym mowa w art. 202a ust. 1, po zakończeniu odprawy biletowo-bagażowej pasażerów danego lotu, jednak nie później niż w chwili startu statku powietrznego, przekazuje informację, o której mowa w art. 202a ust. 1, komendantowi placówki Straży Granicznej w formie elektronicznej w postaci pliku tekstowego. Informacja powinna być przekazywana w sposób spełniający w zakresie transliteracji wymogi określone w Załączniku 9 do Konwencji, o której mowa w art. 3 ust. 2.
+1. Przewoźnik lotniczy, o którym mowa w art. 202a ust. 1, po zakończeniu odprawy biletowo-bagażowej pasażerów danego lotu, jednak niepóźniej niż w chwili startu statku powietrznego, przekazuje informację, o której mowa w art. 202a ust. 1, komendantowi placówki Straży Granicznej w formie elektronicznej w postaci pliku tekstowego. Informacja powinna być przekazywana w sposób spełniający w zakresie transliteracji wymogi określone w Załączniku 9 do Konwencji, o której mowa w art. 3 ust. 2.
 
 2. Minister właściwy do spraw wewnętrznych w porozumieniu z ministrem właściwym do spraw transportu określi, w drodze rozporządzenia, wymagania techniczne i organizacyjne dotyczące przekazywania informacji, w szczególności sposób przekazywania informacji w formie elektronicznej oraz stosowane formaty danych, uwzględniając rozwiązania techniczne i środki komunikacji elektronicznej wykorzystywane przez organy i podmioty, o których mowa w ust. 1, a także kierując się potrzebą zapewnienia sprawnej i bezpiecznej wymiany informacji.
 
 3. W przypadku braku możliwości przekazania lub odebrania informacji w formie elektronicznej przewoźnik lotniczy przekazuje ją telefaksem w terminie, o którym mowa w ust. 1.
 
-4. W przypadku braku możliwości przekazania informacji w sposób, o którym mowa w ust. 1–3, lub w przypadku błędu w przekazaniu informacji, przewoźnik lotniczy, po uzgodnieniu z komendantem placówki Straży Granicznej, może ją przekazać w inny sposób umożliwiający otrzymanie informacji, nie później niż przed rozpoczęciem kontroli granicznej.
+4. W przypadku braku możliwości przekazania informacji w sposób, o którym mowa w ust. 1–3, lub w przypadku błędu w przekazaniu informacji, przewoźnik lotniczy, po uzgodnieniu z komendantem placówki Straży Granicznej, może ją przekazać w inny sposób umożliwiający otrzymanie informacji, niepóźniej niż przed rozpoczęciem kontroli granicznej.
 
-5. Przewoźnik lotniczy, nie później niż w chwili wylądowania statku powietrznego, jest obowiązany powiadomić pasażerów o przekazaniu komendantowi placówki Straży Granicznej informacji oraz o prawie pasażera do wglądu do informacji znajdującej się w dyspozycji przewoźnika lotniczego i poprawienia zawartych w niej danych dotyczących jego osoby.
+5. Przewoźnik lotniczy, niepóźniej niż w chwili wylądowania statku powietrznego, jest obowiązany powiadomić pasażerów o przekazaniu komendantowi placówki Straży Granicznej informacji oraz o prawie pasażera do wglądu do informacji znajdującej się w dyspozycji przewoźnika lotniczego i poprawienia zawartych w niej danych dotyczących jego osoby.
 
 **Art. 202c.**
 
 1. Komendant placówki Straży Granicznej przechowuje informacje otrzymane w formie elektronicznej w systemie teleinformatycznym placówki Straży Granicznej.
 
-2. Komendant placówki Straży Granicznej usuwa informacje po zakończeniu na terytorium Rzeczypospolitej Polskiej kontroli granicznej pasażerów danego lotu, jednak nie później niż po upływie 24 godzin od chwili przekazania informacji przez przewoźnika lotniczego.
+2. Komendant placówki Straży Granicznej usuwa informacje po zakończeniu na terytorium Rzeczypospolitej Polskiej kontroli granicznej pasażerów danego lotu, jednak niepóźniej niż po upływie 24 godzin od chwili przekazania informacji przez przewoźnika lotniczego.
 
 3. Przepisu ust. 2 nie stosuje się, w przypadku gdy dane objęte informacją są niezbędne do wykonywania przez Straż Graniczną lub inne organy państwa zadań mających na celu ochronę bezpieczeństwa państwa albo ochronę bezpieczeństwa lub porządku publicznego oraz na potrzeby prowadzenia postępowania, o którym mowa w art. 209u.
 
@@ -6839,7 +6926,7 @@ source: pdf
 - **3)** stwierdzenia niespełnienia wymagań określonych w ust. 3;
 - **4)** złożenia rezygnacji.
 
-8. Datą wszczęcia postępowania, o którym mowa w ust. 1, jest dzień doręczenia Rzecznikowi Praw Pasażera skargi pasażera, obejmującej co najmniej elementy określone w art. 33 ust. 2 ustawy z dnia 23 września 2016 r. o pozasądowym rozwiązywaniu sporów konsumenckich, wniesionej nie wcześniej niż po upływie 30 dni od dnia złożenia reklamacji u:
+8. Datą wszczęcia postępowania, o którym mowa w ust. 1, jest dzień doręczenia Rzecznikowi Praw Pasażera skargi pasażera, obejmującej co najmniej elementy określone w art. 33 ust. 2 ustawy z dnia 23 września 2016 r. o pozasądowym rozwiązywaniu sporów konsumenckich, wniesionej niewcześniej niż po upływie 30 dni od dnia złożenia reklamacji u:
 
 - **1)** przewoźnika lotniczego – w przypadku rozporządzenia nr 261/2004/WE;
 - **2)** przewoźnika lotniczego, organizatora turystyki albo sprzedawcy biletów – w przypadku rozporządzenia nr 2111/2005/WE.
@@ -6864,7 +6951,7 @@ source: pdf
 
 13. W przypadku gdy skarga pasażera dotyczy lotów innych niż określone w ust. 1, Rzecznik Praw Pasażera pozostawia skargę bez rozpoznania i niezwłocznie informuje pasażera o organie lub podmiocie właściwym do rozpatrzenia skargi.
 
-14. Zadaniem Rzecznika Praw Pasażera jest umożliwienie zbliżenia stanowisk stron postępowania, o którym mowa w ust. 1, w celu rozwiązania przez nie sporu w terminie nie dłuższym niż 90 dni kalendarzowych od dnia otrzymania przez Rzecznika Praw Pasażera kompletnej skargi pasażera. Termin ten może zostać przedłużony na zgodny wniosek stron postępowania.
+14. Zadaniem Rzecznika Praw Pasażera jest umożliwienie zbliżenia stanowisk stron postępowania, o którym mowa w ust. 1, w celu rozwiązania przez nie sporu w terminie niedłuższym niż 90 dni kalendarzowych od dnia otrzymania przez Rzecznika Praw Pasażera kompletnej skargi pasażera. Termin ten może zostać przedłużony na zgodny wniosek stron postępowania.
 
 15. Skargę pasażera pozostawia się bez rozpoznania, w przypadku gdy upłynął rok od dnia, w którym lot będący przedmiotem skargi został wykonany albo miał być wykonany. O pozostawieniu skargi pasażera bez rozpoznania informuje się skarżącego.
 
@@ -7087,9 +7174,9 @@ source: pdf
 
 **Art. 209m.**
 
-1. Przedsiębiorca prowadzący działalność gospodarczą w zakresie zarządzania lotniskiem użytku publicznego, który wbrew art. 180 ust. 2 bezpodstawnie uniemożliwia lub utrudnia korzystanie z urządzeń i powierzchni lotniska przez przedsiębiorców świadczących usługi obsługi naziemnej na rzecz innych użytkowników oraz użytkowników świadczących usługi własnej obsługi naziemnej, podlega karze pieniężnej w wysokości nie większej niż 2 % obrotu przedsiębiorstwa osiągniętego w roku rozliczeniowym poprzedzającym rok nałożenia kary, nie mniej niż 25 000 zł.
+1. Przedsiębiorca prowadzący działalność gospodarczą w zakresie zarządzania lotniskiem użytku publicznego, który wbrew art. 180 ust. 2 bezpodstawnie uniemożliwia lub utrudnia korzystanie z urządzeń i powierzchni lotniska przez przedsiębiorców świadczących usługi obsługi naziemnej na rzecz innych użytkowników oraz użytkowników świadczących usługi własnej obsługi naziemnej, podlega karze pieniężnej w wysokości niewiększej niż 2 % obrotu przedsiębiorstwa osiągniętego w roku rozliczeniowym poprzedzającym rok nałożenia kary, niemniej niż 25 000 zł.
 
-2. Przedsiębiorca prowadzący działalność gospodarczą w zakresie zarządzania lotniskiem użytku publicznego lub inny podmiot dysponujący elementami scentralizowanej infrastruktury, który bezpodstawnie uniemożliwia lub utrudniania korzystanie ze scentralizowanej infrastruktury przez podmioty do tego uprawnione, o których mowa w art. 180 ust. 3, podlega karze pieniężnej w wysokości nie większej niż 2 % obrotu przedsiębiorstwa osiągniętego w roku rozliczeniowym poprzedzającym rok nałożenia kary, nie mniej niż 25 000 zł.
+2. Przedsiębiorca prowadzący działalność gospodarczą w zakresie zarządzania lotniskiem użytku publicznego lub inny podmiot dysponujący elementami scentralizowanej infrastruktury, który bezpodstawnie uniemożliwia lub utrudniania korzystanie ze scentralizowanej infrastruktury przez podmioty do tego uprawnione, o których mowa w art. 180 ust. 3, podlega karze pieniężnej w wysokości niewiększej niż 2 % obrotu przedsiębiorstwa osiągniętego w roku rozliczeniowym poprzedzającym rok nałożenia kary, niemniej niż 25 000 zł.
 
 **Art. 209n.** Przewoźnik lotniczy wykonujący przewóz lotniczy bez zezwolenia, o którym mowa w art. 193 ust. 1 lub 2, lub upoważnienia, o którym mowa w art. 191 ust. 2 lub 5, podlega karze pieniężnej w wysokości zależnej od podmiotu wykonującego przewóz:
 
@@ -7351,7 +7438,7 @@ source: pdf
 
 3. Jeżeli sprawca działa nieumyślnie, podlega grzywnie, karze ograniczenia wolności lub pozbawienia wolności do roku.
 
-**Art. 212a.** Nie podlega karze za przestępstwa nieumyślne określone w dziale XII ustawy oraz w art. 174 § 2 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383) oraz wykroczenia nieumyślne określone w dziale XII ustawy, z wyjątkiem art. 210 ust. 1 pkt 1–3a, zgłaszający zdarzenie lotnicze w ramach obowiązkowego lub dobrowolnego systemu zgłaszania zdarzeń, o których mowa w art. 135a i art. 135c, lub osoba wymieniona w zgłoszeniu, jeżeli o przestępstwie albo o wykroczeniu organy ścigania zostały zawiadomione w związku z tym zgłoszeniem, zanim organy te dowiedziały się o tym przestępstwie lub wykroczeniu.
+**Art. 212a.** Nie podlega karze za przestępstwa nieumyślne określone w dziale XII ustawy oraz w art. 174 § 2 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383, 1818 i 1872 oraz z 2026 r. poz. 902 i 988) oraz wykroczenia nieumyślne określone w dziale XII ustawy, z wyjątkiem art. 210 ust. 1 pkt 1–3a, zgłaszający zdarzenie lotnicze w ramach obowiązkowego lub dobrowolnego systemu zgłaszania zdarzeń, o których mowa w art. 135a i art. 135c, lub osoba wymieniona w zgłoszeniu, jeżeli o przestępstwie albo o wykroczeniu organy ścigania zostały zawiadomione w związku z tym zgłoszeniem, zanim organy te dowiedziały się o tym przestępstwie lub wykroczeniu.
 
 ### DZIAŁ XIII Zmiany w przepisach obowiązujących, przepisy przejściowe, dostosowujące i końcowe
 
@@ -7373,15 +7460,15 @@ source: pdf
 
 1. Koncesje i zezwolenia na prowadzenie lotniczej działalności gospodarczej wydane na podstawie dotychczasowych przepisów podlegają dostosowaniu do przepisów niniejszej ustawy na wniosek zainteresowanego przedsiębiorcy złożony przed upływem 3 miesięcy od dnia wejścia tej ustawy w życie.
 
-2. Przedsiębiorcy prowadzący przed dniem wejścia w życie ustawy lotniczą działalność gospodarczą, objętą przez ustawę obowiązkiem uzyskania koncesji lub zezwolenia, bez takiej koncesji lub zezwolenia, mogą tę działalność prowadzić nadal do czasu uzyskania odpowiednio koncesji lub zezwolenia, nie dłużej jednak niż przez 6 miesięcy od dnia wejścia w życie ustawy, pod warunkiem złożenia odpowiedniego wniosku w terminie 3 miesięcy od dnia wejścia w życie ustawy.
+2. Przedsiębiorcy prowadzący przed dniem wejścia w życie ustawy lotniczą działalność gospodarczą, objętą przez ustawę obowiązkiem uzyskania koncesji lub zezwolenia, bez takiej koncesji lub zezwolenia, mogą tę działalność prowadzić nadal do czasu uzyskania odpowiednio koncesji lub zezwolenia, niedłużej jednak niż przez 6 miesięcy od dnia wejścia w życie ustawy, pod warunkiem złożenia odpowiedniego wniosku w terminie 3 miesięcy od dnia wejścia w życie ustawy.
 
-3. Licencje i zaświadczenia wydane na podstawie przepisów dotychczasowych zachowują ważność przez okres, na jaki zostały wydane, jednakże nie dłużej niż 3 lata od dnia wejścia w życie ustawy.
+3. Licencje i zaświadczenia wydane na podstawie przepisów dotychczasowych zachowują ważność przez okres, na jaki zostały wydane, jednakże niedłużej niż 3 lata od dnia wejścia w życie ustawy.
 
 4. Przedsiębiorcom, o których mowa w ust. 1, spełniającym w dniu wejścia w życie ustawy wymagania określone ustawą udziela się odpowiednio koncesji i zezwoleń w terminie 6 miesięcy od dnia złożenia wniosku. Przedsiębiorcy ci są zwolnieni z opłat za uzyskanie koncesji lub zezwolenia.
 
 5. Niniejsza ustawa nie narusza wynikających z odrębnych przepisów uprawnień obecnych zarządzających lotniskami do zarządzania nimi.
 
-6. Instrukcje eksploatacji lotnisk wydane na podstawie przepisów dotychczasowych zachowują ważność przez okres, na jaki zostały wydane, jednakże nie dłużej niż 6 miesięcy od dnia wejścia w życie ustawy.
+6. Instrukcje eksploatacji lotnisk wydane na podstawie przepisów dotychczasowych zachowują ważność przez okres, na jaki zostały wydane, jednakże niedłużej niż 6 miesięcy od dnia wejścia w życie ustawy.
 
 **Art. 225.**
 

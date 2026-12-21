@@ -21,7 +21,7 @@ source: pdf
 | Status | obowiązujący |
 | W mocy | tak |
 | Data wydania | 2020-11-30 |
-| Ostatnia zmiana | 2024-03-14 |
+| Ostatnia zmiana | 2026-09-03 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20200002118) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2020/2118/text.pdf) |
 
 oraz uzupełnionej Protokołem przyjętym w Londynie dnia 26 września 1997 r., przyjęte w Londynie w dniach 13 kwietnia 2018 r., 26 października 2018 r. i 17 maja 2019 r.

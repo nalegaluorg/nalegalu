@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1996-06-21 |
 | Data wydania | 1996-08-30 |
-| Ostatnia zmiana | 2025-07-23 |
+| Ostatnia zmiana | 2026-12-08 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19961060491) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1996/491/text.pdf) |
 
 **Art. 1.** (uchylony)
@@ -96,7 +96,7 @@ source: pdf
 - **5)** funkcjonariuszom Biura Spraw Wewnętrznych Policji oraz Biura Spraw Wewnętrznych Straży Granicznej, w zakresie wynikającym z art. 11j ust. 1 pkt 1–3,
 - **6)** osobom udzielającym inspektorom Biura pomocy w wykonywaniu czynności operacyjno-rozpoznawczych – na udzielenie wiadomości stanowiącej informację niejawną uprawnionemu podmiotowi.
 
-2. Zezwolenie, o którym mowa w ust. 1, nie dotyczy sytuacji, o których mowa w art. 11n, art. 11o, art. 11v ust. 1 pkt 2 i ust. 2 pkt 2 oraz art. 11w, z wyjątkiem dokumentów i materiałów, które sąd okręgowy lub prokurator Biura Lustracyjnego lub oddziałowego biura lustracyjnego Instytutu Pamięci Narodowej – Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu uzna za niezbędne w związku z wykonywaniem ich zadań określonych w ustawie z dnia 18 października 2006 r. o ujawnianiu informacji o dokumentach organów bezpieczeństwa państwa z lat 1944– 1990 oraz treści tych dokumentów (Dz. U. z 2024 r. poz. 1632, 1897 i 1940) oraz ustawie z dnia 18 grudnia 1998 r. o Instytucie Pamięci Narodowej – Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu (Dz. U. z 2023 r. poz. 102).
+2. Zezwolenie, o którym mowa w ust. 1, nie dotyczy sytuacji, o których mowa w art. 11v ust. 1 pkt 2 i ust. 2 pkt 2 oraz art. 11w, z wyjątkiem dokumentów i materiałów, które sąd okręgowy lub prokurator Biura Lustracyjnego lub oddziałowego biura lustracyjnego Instytutu Pamięci Narodowej – Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu uzna za niezbędne w związku z wykonywaniem ich zadań określonych w ustawie z dnia 18 października 2006 r. o ujawnianiu informacji o dokumentach organów bezpieczeństwa państwa z lat 1944– 1990 oraz treści tych dokumentów (Dz. U. z 2024 r. poz. 1632, 1897 i 1940) oraz ustawie z dnia 18 grudnia 1998 r. o Instytucie Pamięci Narodowej – Komisji Ścigania Zbrodni przeciwko Narodowi Polskiemu (Dz. U. z 2023 r. poz. 102).
 
 3. W razie odmowy zezwolenia na udzielenie wiadomości stanowiącej informację niejawną o klauzuli „tajne” lub „ściśle tajne” pomimo żądania prokuratora lub sądu, zgłoszonego w związku z postępowaniem karnym o zbrodnie przeciwko pokojowi, ludzkości i o przestępstwa wojenne lub o zbrodnię godzącą w życie ludzkie albo o występek przeciwko życiu i zdrowiu, gdy jego następstwem była śmierć człowieka – minister właściwy do spraw wewnętrznych, na wniosek prokuratury lub sądu, przedstawia żądane dokumenty i materiały oraz wyjaśnienia Pierwszemu Prezesowi Sądu Najwyższego. Jeżeli Pierwszy Prezes Sądu Najwyższego stwierdzi, że uwzględnienie żądania prokuratora lub sądu jest konieczne do prawidłowości postępowania karnego, minister właściwy do spraw wewnętrznych jest obowiązany zezwolić na udostępnienie wnioskowanych informacji.
 
@@ -280,114 +280,13 @@ source: pdf
 
 **Art. 11m.** Zadania, o których mowa w art. 11a ust. 3 pkt 7, mogą być realizowane w formie czynności operacyjno-rozpoznawczych.
 
-**Art. 11n.**
+**Art. 11n.** (uchylony)
 
-1. Przy wykonywaniu czynności operacyjno-rozpoznawczych, podejmowanych przez Biuro w stosunku do funkcjonariuszy Policji, Straży Granicznej i Służby Ochrony Państwa oraz strażaków Państwowej Straży Pożarnej, a także pracowników zatrudnionych w tych służbach, w celu zapobieżenia, wykrycia, ustalenia sprawców, a także uzyskania i utrwalenia dowodów, ściganych z oskarżenia publicznego, umyślnych przestępstw określonych w art. 228 § 1 i 3–6, art. 229 § 1 i 3– 5, art. 230 § 1, art. 230a § 1, art. 231 § 2, art. 245, art. 246, art. 258, art. 269 oraz art. 299 § 1, 2, 5 i 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2024 r. poz. 17, 1228, 1907 i 1965), zwanej dalej „Kodeksem karnym”, gdy inne środki okazały się bezskuteczne albo będą nieprzydatne, Sąd Okręgowy w Warszawie może, w drodze postanowienia, zarządzić kontrolę operacyjną, na pisemny wniosek Inspektora Nadzoru Wewnętrznego, złożony po uzyskaniu pisemnej zgody Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego.
-
-2. Wniosek, o którym mowa w ust. 1, przedstawia się wraz z materiałami uzasadniającymi potrzebę zastosowania kontroli operacyjnej.
-
-3. W przypadkach niecierpiących zwłoki, jeżeli mogłoby to spowodować utratę informacji lub zatarcie albo zniszczenie dowodów przestępstwa, Inspektor Nadzoru Wewnętrznego może zarządzić, po uzyskaniu pisemnej zgody Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego, kontrolę operacyjną, zwracając się jednocześnie do Sądu Okręgowego w Warszawie z wnioskiem o wydanie postanowienia w tej sprawie. W razie nieudzielenia przez sąd zgody w terminie 5 dni od dnia zarządzenia kontroli operacyjnej, Inspektor Nadzoru Wewnętrznego wstrzymuje kontrolę operacyjną oraz dokonuje protokolarnego, komisyjnego zniszczenia materiałów zgromadzonych podczas jej stosowania.
-
-4. W przypadku potrzeby zarządzenia kontroli operacyjnej wobec osoby podejrzanej lub oskarżonego, we wniosku Inspektora Nadzoru Wewnętrznego o zarządzenie kontroli operacyjnej zamieszcza się informację o toczącym się wobec tej osoby postępowaniu.
-
-5. Kontrola operacyjna prowadzona jest niejawnie i polega na:
-
-- **1)** uzyskiwaniu i utrwalaniu treści rozmów prowadzonych przy użyciu środków technicznych, w tym za pomocą sieci telekomunikacyjnych;
-- **2)** uzyskiwaniu i utrwalaniu obrazu lub dźwięku osób z pomieszczeń, środków transportu lub miejsc innych niż miejsca publiczne;
-- **3)** uzyskiwaniu i utrwalaniu treści korespondencji, w tym korespondencji prowadzonej za pomocą środków komunikacji elektronicznej;
-- **4)** uzyskiwaniu i utrwalaniu danych zawartych w informatycznych nośnikach danych, telekomunikacyjnych urządzeniach końcowych, systemach informatycznych i teleinformatycznych;
-- **5)** uzyskiwaniu dostępu i kontroli zawartości przesyłek.
-
-6. Wniosek Inspektora Nadzoru Wewnętrznego o zarządzenie przez Sąd Okręgowy w Warszawie kontroli operacyjnej powinien zawierać w szczególności:
-
-- **1)** numer sprawy i jej kryptonim, jeżeli został jej nadany;
-- **2)** opis przestępstwa z podaniem, w miarę możliwości, jego kwalifikacji prawnej;
-- **3)** okoliczności uzasadniające potrzebę zastosowania kontroli operacyjnej, w tym stwierdzonej bezskuteczności lub nieprzydatności innych środków;
-- **4)** dane osoby lub inne dane, pozwalające na jednoznaczne określenie podmiotu lub przedmiotu, wobec którego stosowana będzie kontrola operacyjna, ze wskazaniem miejsca lub sposobu jej stosowania;
-- **5)** cel, czas i rodzaj prowadzonej kontroli operacyjnej, o której mowa w ust. 5.
-
-7. Kontrolę operacyjną zarządza się na okres nie dłuższy niż 3 miesiące. Sąd Okręgowy w Warszawie może, na pisemny wniosek Inspektora Nadzoru Wewnętrznego, złożony po uzyskaniu pisemnej zgody Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego, na okres nie dłuższy niż kolejne 3 miesiące, wydać postanowienie o jednorazowym przedłużeniu kontroli operacyjnej, jeżeli nie ustały przyczyny tej kontroli.
-
-8. W uzasadnionych przypadkach, gdy podczas stosowania kontroli operacyjnej pojawią się nowe okoliczności istotne dla zapobieżenia lub wykrycia przestępstwa albo ustalenia sprawców i uzyskania dowodów przestępstwa, Sąd Okręgowy w Warszawie, na pisemny wniosek Inspektora Nadzoru Wewnętrznego, złożony po uzyskaniu pisemnej zgody Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego, może, również po upływie okresów, o których mowa w ust. 7, wydawać kolejne postanowienia o przedłużeniu kontroli operacyjnej na następujące po sobie okresy, których łączna długość nie może przekraczać 12 miesięcy.
-
-9. Inspektor Nadzoru Wewnętrznego może upoważnić swojego zastępcę do składania wniosków, o których mowa w ust. 1, 3, 7 i 8, lub do zarządzania kontroli operacyjnej w trybie ust. 3.
-
-10. Do wniosków, o których mowa w ust. 3, 7 i 8, stosuje się odpowiednio ust. 2 i 6. Sąd Okręgowy w Warszawie przed wydaniem postanowienia, o którym mowa w ust. 1, 3, 7 i 8, zapoznaje się z materiałami uzasadniającymi wniosek, w szczególności zgromadzonymi podczas stosowania kontroli operacyjnej zarządzonej w tej sprawie.
-
-11. Wnioski, o których mowa w ust. 1, 3, 4, 7 i 8, sąd rozpoznaje jednoosobowo, przy czym czynności sądu związane z rozpoznawaniem tych wniosków powinny być realizowane w warunkach przewidzianych dla przekazywania, przechowywania i udostępniania informacji niejawnych oraz z odpowiednim zastosowaniem przepisów wydanych na podstawie art. 181 § 2 ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2025 r. poz. 46 i 304), zwanej dalej „Kodeksem postępowania karnego”. W posiedzeniu sądu może wziąć udział wyłącznie prokurator i przedstawiciel Inspektora Nadzoru Wewnętrznego wnioskującego o zarządzenie kontroli operacyjnej.
-
-12. Przedsiębiorca telekomunikacyjny, operator pocztowy oraz usługodawca świadczący usługi drogą elektroniczną są obowiązani do zapewnienia na własny koszt warunków technicznych i organizacyjnych umożliwiających prowadzenie przez Biuro kontroli operacyjnej.
-
-13. Usługodawca świadczący usługi drogą elektroniczną będący mikroprzedsiębiorcą lub małym przedsiębiorcą w rozumieniu przepisów ustawy z dnia 6 marca 2018 r. – Prawo przedsiębiorców (Dz. U. z 2024 r. poz. 236, 1222 i 1871 oraz z 2025 r. poz. 222) zapewnia warunki techniczne i organizacyjne umożliwiające prowadzenie przez Biuro kontroli operacyjnej stosownie do posiadanej infrastruktury.
-
-14. Kontrola operacyjna powinna być zakończona niezwłocznie po ustaniu przyczyn jej zarządzenia, najpóźniej jednak z upływem okresu, na który została wprowadzona.
-
-15. Inspektor Nadzoru Wewnętrznego informuje Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego o wynikach kontroli operacyjnej po jej zakończeniu, a na jego żądanie również o przebiegu tej kontroli.
-
-16. W przypadku uzyskania dowodów pozwalających na wszczęcie postępowania karnego lub mających znaczenie dla toczącego się postępowania karnego Inspektor Nadzoru Wewnętrznego przekazuje Pierwszemu Zastępcy Prokuratora Generalnego Prokuratorowi Krajowemu wszystkie materiały zgromadzone podczas stosowania kontroli operacyjnej. W postępowaniu przed sądem, w odniesieniu do tych materiałów, stosuje się odpowiednio art. 393 § 1 zdanie pierwsze Kodeksu postępowania karnego.
-
-17. W przypadku gdy materiały, o których mowa w ust. 16:
-
-- **1)** zawierają informacje, o których mowa w art. 178 Kodeksu postępowania karnego, Inspektor Nadzoru Wewnętrznego zarządza ich niezwłoczne, komisyjne i protokolarne zniszczenie;
-- **2)** mogą zawierać informacje, o których mowa w art. 178a i art. 180 § 3 Kodeksu postępowania karnego, z wyłączeniem informacji o przestępstwach, o których mowa w art. 240 § 1 Kodeksu karnego, albo informacje stanowiące tajemnice związane z wykonywaniem zawodu lub funkcji, o których mowa w art. 180 § 2 Kodeksu postępowania karnego, Inspektor Nadzoru Wewnętrznego przekazuje Pierwszemu Zastępcy Prokuratora Generalnego Prokuratorowi Krajowemu te materiały.
-
-18. W przypadku, o którym mowa w ust. 17 pkt 2, Pierwszy Zastępca Prokuratora Generalnego Prokurator Krajowy niezwłocznie po otrzymaniu materiałów kieruje je do Sądu Okręgowego w Warszawie wraz z wnioskiem o:
-
-- **1)** stwierdzenie, które z przekazanych materiałów zawierają informacje, o których mowa w ust. 17 pkt 2;
-- **2)** dopuszczenie do wykorzystania w postępowaniu karnym materiałów zawierających informacje stanowiące tajemnice związane z wykonywaniem zawodu lub funkcji, o których mowa w art. 180 § 2 Kodeksu postępowania karnego, nieobjęte zakazami, określonymi w art. 178a i art. 180 § 3 Kodeksu postępowania karnego z wyłączeniem informacji o przestępstwach, o których mowa w art. 240 § 1 Kodeksu karnego.
-
-19. Sąd Okręgowy w Warszawie, niezwłocznie po złożeniu wniosku przez Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego, wydaje postanowienie o dopuszczeniu do wykorzystania w postępowaniu karnym materiałów, o których mowa w ust. 18 pkt 2, gdy jest to niezbędne dla dobra wymiaru sprawiedliwości, a okoliczność nie może być ustalona na podstawie innego dowodu, a także zarządza niezwłoczne zniszczenie materiałów, których wykorzystanie w postępowaniu karnym jest niedopuszczalne.
-
-20. Na postanowienie Sądu Okręgowego w Warszawie w przedmiocie dopuszczenia do wykorzystania w postępowaniu karnym materiałów, o których mowa w ust. 18 pkt 2, Pierwszemu Zastępcy Prokuratora Generalnego Prokuratorowi Krajowemu przysługuje zażalenie. Do zażalenia stosuje się odpowiednio przepisy Kodeksu postępowania karnego.
-
-21. Inspektor Nadzoru Wewnętrznego jest obowiązany do wykonania zarządzenia Sądu Okręgowego w Warszawie o zniszczeniu materiałów, o którym mowa w ust. 19, oraz niezwłocznego, komisyjnego i protokolarnego zniszczenia materiałów, których wykorzystanie w postępowaniu karnym jest niedopuszczalne. Inspektor Nadzoru Wewnętrznego niezwłocznie informuje Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego o zniszczeniu tych materiałów.
-
-22. Osobie, wobec której kontrola operacyjna była stosowana, nie udostępnia się materiałów zgromadzonych podczas trwania tej kontroli. Przepis nie narusza uprawnień wynikających z art. 321 Kodeksu postępowania karnego.
-
-23. Sąd Okręgowy w Warszawie, Pierwszy Zastępca Prokuratora Generalnego Prokurator Krajowy i Inspektor Nadzoru Wewnętrznego prowadzą rejestry postanowień, pisemnych zgód, wniosków i zarządzeń dotyczących kontroli operacyjnej.
-
-24. Rejestry, o których mowa w ust. 23, prowadzi się w formie elektronicznej, z zachowaniem przepisów o ochronie informacji niejawnych.
-
-25. Zgromadzone podczas stosowania kontroli operacyjnej materiały niezawierające dowodów pozwalających na wszczęcie postępowania karnego lub dowodów mających znaczenie dla toczącego się postępowania karnego podlegają niezwłocznemu, protokolarnemu i komisyjnemu zniszczeniu. Zniszczenie materiałów zarządza Inspektor Nadzoru Wewnętrznego.
-
-26. O wydaniu i wykonaniu zarządzenia dotyczącego zniszczenia materiałów, o których mowa w ust. 25, Inspektor Nadzoru Wewnętrznego jest obowiązany do niezwłocznego poinformowania Pierwszego Zastępcę Prokuratora Generalnego Prokuratora Krajowego.
-
-27. Na postanowienia sądu, o których mowa w:
-
-- **1)** ust. 1, 3, 7 i 8 – przysługuje zażalenie Inspektorowi Nadzoru Wewnętrznego;
-- **2)** ust. 3 – przysługuje zażalenie Pierwszemu Zastępcy Prokuratora Generalnego Prokuratorowi Krajowemu. Do zażalenia stosuje się odpowiednio przepisy Kodeksu postępowania karnego.
-
-28. Minister właściwy do spraw wewnętrznych, w porozumieniu z Ministrem Sprawiedliwości, ministrem właściwym do spraw łączności oraz ministrem właściwym do spraw informatyzacji, określi, w drodze rozporządzenia, sposób dokumentowania kontroli operacyjnej oraz przechowywania i przekazywania wniosków i zarządzeń, a także przechowywania, przekazywania oraz przetwarzania i niszczenia materiałów uzyskanych podczas stosowania tej kontroli, a także wzory stosowanych druków i rejestrów, uwzględniając potrzebę zapewnienia niejawnego charakteru podejmowanych czynności i uzyskanych materiałów.
-
-29. Minister właściwy do spraw wewnętrznych przedstawia corocznie Sejmowi i Senatowi informację o działalności określonej w ust. 1–28, łącznie z informacjami o działalności określonej w art. 19 ust. 1–21 ustawy z dnia 6 kwietnia 1990 r. o Policji, w tym informacje i dane, o których mowa w art. 11p ust. 1 niniejszej ustawy oraz art. 20 ust. 3 ustawy z dnia 6 kwietnia 1990 r. o Policji. Informacja powinna być przedstawiona Sejmowi i Senatowi do dnia 30 czerwca roku następnego po roku nią objętym.
-
-**Art. 11o.**
-
-1. W sprawach o przestępstwa określone w art. 11n ust. 1 czynności operacyjno-rozpoznawcze zmierzające do sprawdzenia uzyskanych wcześniej wiarygodnych informacji o przestępstwie oraz ustalenia sprawców i uzyskania dowodów przestępstwa mogą polegać na dokonaniu w sposób niejawny nabycia, zbycia lub przejęcia przedmiotów pochodzących z przestępstwa, ulegających przepadkowi, albo których wytwarzanie, posiadanie, przewożenie lub którymi obrót są zabronione, a także przyjęciu lub wręczeniu korzyści majątkowej.
-
-2. Czynności operacyjno-rozpoznawcze, o których mowa w ust. 1, mogą polegać także na złożeniu propozycji nabycia, zbycia lub przejęcia przedmiotów pochodzących z przestępstwa, ulegających przepadkowi, albo których wytwarzanie, posiadanie, przewożenie lub którymi obrót są zabronione, a także przyjęcia lub wręczenia korzyści majątkowej.
-
-3. Inspektor Nadzoru Wewnętrznego lub upoważniony przez niego zastępca może zarządzić, na czas określony, czynności, o których mowa w ust. 1 i 2, po uzyskaniu pisemnej zgody Prokuratora Okręgowego w Warszawie, którego na bieżąco informuje o wynikach przeprowadzonych czynności. Prokurator może zarządzić zaniechanie czynności w każdym czasie.
-
-4. Przed wydaniem pisemnej zgody prokurator, o którym mowa w ust. 3, zapoznaje się z materiałami uzasadniającymi przeprowadzenie czynności, o których mowa w ust. 1 i 2.
-
-5. Czynności, o których mowa w ust. 1 i 2, zarządza się na czas nie dłuższy niż 3 miesiące. Inspektor Nadzoru Wewnętrznego może, po uzyskaniu pisemnej zgody prokuratora, o którym mowa w ust. 3, jednorazowo przedłużyć stosowanie czynności na czas nie dłuższy niż kolejne 3 miesiące, jeżeli nie ustały przyczyny ich zarządzenia. Przepis ust. 4 stosuje się odpowiednio.
-
-6. W uzasadnionych przypadkach, gdy podczas stosowania czynności, o których mowa w ust. 1 i 2, pojawią się nowe okoliczności istotne dla sprawdzenia uzyskanych wcześniej wiarygodnych informacji o przestępstwie oraz ustalenia sprawców i uzyskania dowodów przestępstwa, Inspektor Nadzoru Wewnętrznego może, po uzyskaniu pisemnej zgody prokuratora, o którym mowa w ust. 3, zarządzić kontynuowanie czynności przez czas oznaczony również po upływie okresów, o których mowa w ust. 5. Przepis ust. 4 stosuje się odpowiednio.
-
-7. Czynności, o których mowa w ust. 1 i 2, mogą być niejawnie rejestrowane za pomocą urządzeń służących do rejestracji obrazu lub dźwięku.
-
-8. W przypadku uzyskania dowodów pozwalających na wszczęcie postępowania karnego lub mających znaczenie dla toczącego się postępowania karnego Inspektor Nadzoru Wewnętrznego przekazuje prokuratorowi, o którym mowa w ust. 3, wszystkie materiały zgromadzone podczas stosowania czynności, o których mowa w ust. 1 i 2. W postępowaniu przed sądem, w odniesieniu do tych materiałów, stosuje się odpowiednio art. 393 § 1 zdanie pierwsze Kodeksu postępowania karnego.
-
-9. Zgromadzone podczas stosowania czynności, o których mowa w ust. 1 i 2, materiały niezawierające dowodów pozwalających na wszczęcie postępowania karnego lub dowodów mających znaczenie dla toczącego się postępowania karnego podlegają niezwłocznemu, protokolarnemu i komisyjnemu zniszczeniu. Zniszczenie materiałów zarządza Inspektor Nadzoru Wewnętrznego.
-
-10. O wydaniu i wykonaniu zarządzenia dotyczącego zniszczenia materiałów, o których mowa w ust. 9, Inspektor Nadzoru Wewnętrznego jest obowiązany do niezwłocznego poinformowania prokuratora, o którym mowa w ust. 3.
-
-11. Minister właściwy do spraw wewnętrznych, w porozumieniu z Ministrem Sprawiedliwości, określi, w drodze rozporządzenia, sposób przeprowadzania i dokumentowania czynności, o których mowa w ust. 1 i 2, a także przekazywania, przetwarzania i niszczenia materiałów uzyskanych podczas stosowania tych czynności oraz wzory stosowanych druków i rejestrów, uwzględniając potrzebę zapewnienia niejawnego charakteru podejmowanych czynności i uzyskanych materiałów.
+**Art. 11o.** (uchylony)
 
 **Art. 11p.**
 
-1. Jeżeli jest to konieczne dla skutecznego zapobieżenia przestępstwom określonym w art. 11n ust. 1 lub ich wykrycia, ustalenia ich sprawców, uzyskania i utrwalenia dowodów, a także wykrycia i identyfikacji przedmiotów i innych korzyści majątkowych pochodzących z tych przestępstw albo ich równowartości, Biuro może korzystać z informacji:
+1. Jeżeli jest to konieczne dla skutecznego zapobieżenia popełnianym przez funkcjonariuszy Policji, Straży Granicznej i Służby Ochrony Państwa oraz strażaków Państwowej Straży Pożarnej, a także pracowników zatrudnionych w tych służbach, ściganym z oskarżenia publicznego, umyślnym przestępstwom określonym w art. 228 § 1 i 3–6, art. 229 § 1 i 3–5, art. 230 § 1, art. 230a § 1, art. 231, art. 245, art. 246, art. 258, art. 269 oraz art. 299 § 1, 2, 5 i 6 ustawy z dnia 6 czerwca 1997 r. – Kodeks karny (Dz. U. z 2025 r. poz. 383, 1818 i 1872 oraz z 2026 r. poz. 902 i 988) lub ich wykrycia, ustalenia ich sprawców, uzyskania i utrwalenia dowodów, a także wykrycia i identyfikacji przedmiotów i innych korzyści majątkowych pochodzących z tych przestępstw albo ich równowartości, Biuro może korzystać z informacji:
 
 - **1)** stanowiących tajemnicę skarbową, przetwarzanych przez organy administracji rządowej i samorządu terytorialnego;
 - **2)** stanowiących tajemnicę zawodową, o której mowa w art. 9e ustawy z dnia 5 listopada 2009 r. o spółdzielczych kasach oszczędnościowo-kredytowych (Dz. U. z 2024 r. poz. 512 i 879 oraz z 2025 r. poz. 146);
@@ -428,7 +327,7 @@ source: pdf
 
 6. Wniosek, o którym mowa w ust. 4, powinien zawierać informacje określone w ust. 5 pkt 1, 2 i 4–6.
 
-7. Po rozpatrzeniu wniosku, o którym mowa w ust. 3, Sąd Okręgowy w Warszawie, w drodze postanowienia, wyraża zgodę na udostępnienie informacji i danych wskazanego podmiotu, określając ich rodzaj i zakres, podmiot zobowiązany do ich udostępnienia oraz Inspektora Nadzoru Wewnętrznego uprawnionego do zwrócenia się o przekazanie informacji i danych albo odmawia udzielenia zgody na udostępnienie informacji i danych. Przepis art. 11n ust. 11 stosuje się odpowiednio.
+7. Po rozpatrzeniu wniosku, o którym mowa w ust. 3, Sąd Okręgowy w Warszawie, w drodze postanowienia, wyraża zgodę na udostępnienie informacji i danych wskazanego podmiotu, określając ich rodzaj i zakres, podmiot zobowiązany do ich udostępnienia oraz Inspektora Nadzoru Wewnętrznego uprawnionego do zwrócenia się o przekazanie informacji i danych albo odmawia udzielenia zgody na udostępnienie informacji i danych. Sąd rozpoznaje wniosek jednoosobowo, przy czym czynności sądu związane z rozpoznawaniem tego wniosku realizowane są w warunkach przewidzianych dla przekazywania, przechowywania i udostępniania informacji niejawnych oraz z odpowiednim zastosowaniem przepisów wydanych na podstawie art. 181 § 2 ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego (Dz. U. z 2026 r. poz. 490, 421, 638, 760, 882 i 901). W posiedzeniu sądu może wziąć udział wyłącznie prokurator i przedstawiciel Inspektora Nadzoru Wewnętrznego.
 
 8. Na postanowienie sądu, o którym mowa w ust. 7, przysługuje zażalenie Inspektorowi Nadzoru Wewnętrznego.
 
@@ -436,7 +335,7 @@ source: pdf
 
 10. W terminie do 90 dni od dnia przekazania informacji i danych, o których mowa w ust. 1, Biuro informuje podmiot, o którym mowa w ust. 5 pkt 4, o postanowieniu sądu wyrażającym zgodę na udostępnienie informacji i danych.
 
-11. Sąd Okręgowy w Warszawie, na wniosek Inspektora Nadzoru Wewnętrznego, złożony po uzyskaniu pisemnej zgody Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego, może zawiesić, w drodze postanowienia, na czas oznaczony, z możliwością dalszego przedłużania, obowiązek, o którym mowa w ust. 10, jeżeli zostanie uprawdopodobnione, że poinformowanie podmiotu, o którym mowa w ust. 5 pkt 4, może zaszkodzić wynikom podjętych czynności operacyjno-rozpoznawczych. Przepis art. 11n ust. 11 stosuje się odpowiednio.
+11. Sąd Okręgowy w Warszawie, na wniosek Inspektora Nadzoru Wewnętrznego, złożony po uzyskaniu pisemnej zgody Pierwszego Zastępcy Prokuratora Generalnego Prokuratora Krajowego, może zawiesić, w drodze postanowienia, na czas oznaczony, z możliwością dalszego przedłużania, obowiązek, o którym mowa w ust. 10, jeżeli zostanie uprawdopodobnione, że poinformowanie podmiotu, o którym mowa w ust. 5 pkt 4, może zaszkodzić wynikom podjętych czynności operacyjno-rozpoznawczych. Sąd rozpoznaje wniosek jednoosobowo, przy czym czynności sądu związane z rozpoznawaniem tego wniosku realizowane są w warunkach przewidzianych dla przekazywania, przechowywania i udostępniania informacji niejawnych oraz z odpowiednim zastosowaniem przepisów wydanych na podstawie art. 181 § 2 ustawy z dnia 6 czerwca 1997 r. – Kodeks postępowania karnego. W posiedzeniu sądu może wziąć udział wyłącznie prokurator i przedstawiciel Inspektora Nadzoru Wewnętrznego.
 
 12. Jeżeli w okresie, o którym mowa w ust. 10 lub 11, zostało wszczęte postępowanie przygotowawcze, podmiot wskazany w ust. 5 pkt 4 jest powiadamiany o postanowieniu sądu o udostępnieniu informacji i danych przez prokuratora lub, na jego polecenie, przez Biuro przed zamknięciem postępowania przygotowawczego albo niezwłocznie po jego umorzeniu.
 

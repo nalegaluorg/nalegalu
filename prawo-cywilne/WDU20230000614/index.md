@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2023-03-09 |
 | Data wydania | 2023-03-31 |
-| Ostatnia zmiana | 2024-03-14 |
+| Ostatnia zmiana | 2026-07-28 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20230000614) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2023/614/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2021 r. poz. 1805, z późn. zm. ) wprowadza się następujące zmiany:
@@ -55,8 +55,8 @@ source: pdf
 - **15)** w art. 133 w § 3 zdanie pierwsze otrzymuje brzmienie: „Jeżeli ustanowiono pełnomocnika procesowego lub pełnomocnika do doręczeń, pisma sądowe doręcza się tym osobom.”;
 - **16)** w art. 135 w § 2 dodaje się zdanie trzecie w brzmieniu: „Przepis art. 139 § 1 stosuje się odpowiednio.”;
 - **17)** w art. 136 dodaje się § 5 w brzmieniu: „§ 5. Strona będąca przedsiębiorcą wpisanym do Centralnej Ewidencji i Informacji o Działalności Gospodarczej ma obowiązek zawiadamiać sąd o każdej zmianie adresu do doręczeń, o którym mowa w art. 133 § 2 . Przepisy § 2 i 3 stosuje się odpowiednio.”;
-- **18)** w art. 139: Zawiadomienie o złożeniu pisma umieszcza się w drzwiach mieszkania lub biura adresata lub oddawczej skrzynce pocztowej, ze wskazaniem, gdzie i kiedy pismo złożono, oraz z pouczeniem, że należy je odebrać w terminie siedmiu dni od dnia umieszczenia zawiadomienia. W przypadku bezskutecznego upływu tego terminu, czynność zawiadomienia należy powtórzyć.”,
-    - **a)** § 1 otrzymuje brzmienie: „§ 1. W razie niemożności doręczenia w sposób przewidziany w artykułach poprzedzających, pismo przesłane za pośrednictwem operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe należy złożyć w placówce pocztowej tego operatora, a doręczane w inny sposób – w urzędzie właściwej gminy.
+- **18)** w art. 139:
+    - **a)** § 1 otrzymuje brzmienie: „§ 1. W razie niemożności doręczenia w sposób przewidziany w artykułach poprzedzających, pismo przesłane za pośrednictwem operatora pocztowego w rozumieniu ustawy z dnia 23 listopada 2012 r. – Prawo pocztowe należy złożyć w placówce pocztowej tego operatora, a doręczane w inny sposób – w urzędzie właściwej gminy. Zawiadomienie o złożeniu pisma umieszcza się w drzwiach mieszkania lub biura adresata lub oddawczej skrzynce pocztowej, ze wskazaniem, gdzie i kiedy pismo złożono, oraz z pouczeniem, że należy je odebrać w terminie siedmiu dni od dnia umieszczenia zawiadomienia. W przypadku bezskutecznego upływu tego terminu, czynność zawiadomienia należy powtórzyć.”,
     - **b)** po § 2 dodaje się § 2 w brzmieniu: „§ 2 . Jeżeli stronie będącej przedsiębiorcą wpisanym do Centralnej Ewidencji i Informacji o Działalności Gospodarczej nie można doręczyć pierwszego pisma w sprawie w sposób przewidziany w artykułach poprzedzających lub w § 1 ze względu na nieujawnienie w tej ewidencji zmiany adresu do doręczeń, pismo to doręcza się na adres, pod którym strona zamieszkuje. W razie potrzeby doręczenia stronie pisma w sposób przewidziany w art. 139 koszty doręczenia obciążają tę stronę niezależnie od wyniku sprawy.”;
 
 - **19)** w art. 139 : Późniejsze doręczenie tej korespondencji przez komornika na ten sam adres nie powoduje ponownego rozpoczęcia biegu terminów, które ustawa wiąże z doręczeniem, o czym należy pouczyć pozwanego przy tej czynności.”;
@@ -97,9 +97,9 @@ source: pdf
 
 § 3. Pouczeń, o których mowa w § 1 i 2, nie udziela się, jeżeli stroną jest Skarb Państwa, jednostka samorządu terytorialnego, państwowa osoba prawna, organ emerytalny lub rentowy, bank, spółdzielcza kasa oszczędnościowo-kredytowa, zakład ubezpieczeń, zakład reasekuracji, fundusz inwestycyjny lub dom maklerski, chyba że przewodniczący uzna udzielenie pouczenia za konieczne.”;
 
-- **31)** w art. 205 : Przewodniczący może odstąpić od wzywania strony na posiedzenie przygotowawcze, jeżeli z okoliczności sprawy wynika, że udział pełnomocnika będzie wystarczający. Jeżeli stroną jest podmiot, o którym mowa w art. 205 § 3, wzywa się tylko jej pełnomocnika, chyba że nie został ustanowiony.”;
+- **31)** w art. 205 :
     - **a)** § 1 otrzymuje brzmienie: „§ 1. Po złożeniu odpowiedzi na pozew, a także gdy odpowiedź na pozew nie została złożona, ale wyrok zaoczny nie został wydany, przewodniczący wyznacza posiedzenie przygotowawcze.”,
-    - **b)** po § 1 dodaje się § 1 w brzmieniu: „§ 1 . Na posiedzenie przygotowawcze wzywa się do osobistego stawiennictwa strony i ich pełnomocników.
+    - **b)** po § 1 dodaje się § 1 w brzmieniu: „§ 1 . Na posiedzenie przygotowawcze wzywa się do osobistego stawiennictwa strony i ich pełnomocników. Przewodniczący może odstąpić od wzywania strony na posiedzenie przygotowawcze, jeżeli z okoliczności sprawy wynika, że udział pełnomocnika będzie wystarczający. Jeżeli stroną jest podmiot, o którym mowa w art. 205 § 3, wzywa się tylko jej pełnomocnika, chyba że nie został ustanowiony.”;
 
 - **32)** po art. 205 dodaje się art. 205 w brzmieniu: „Art. 205 . § 1. Równocześnie z wezwaniem stron na posiedzenie przygotowawcze strony poucza się o:
 - **1)** obowiązku udziału w posiedzeniu przygotowawczym;
@@ -110,12 +110,12 @@ source: pdf
 
 § 3. Do pouczeń, o których mowa w § 1, przepis art. 205 § 3 stosuje się odpowiednio.”;
 
-- **33)** w art. 205 :
+- **33)** w art. 205 : Postanowienie doręcza się nieobecnym stronom wraz z uzasadnieniem.”;
     - **a)** po § 1 dodaje się § 1 w brzmieniu: „§ 1 . Jeżeli w toku posiedzenia przygotowawczego nie udało się rozwiązać sporu, a zachodzą przesłanki rozpoznania sprawy w sposób przewidziany w art. 148 § 1, przewodniczący może wyznaczyć posiedzenie niejawne. W takim przypadku przepisu art. 148 § 3 nie stosuje się.”,
     - **b)** § 2 otrzymuje brzmienie: „§ 2. Posiedzenie przygotowawcze odbywa się według przepisów o posiedzeniu niejawnym. Z uwzględnieniem przepisów niniejszego rozdziału, przewodniczący może prowadzić posiedzenie przygotowawcze w taki sposób, jaki uzna za właściwy, a jeżeli przyczyni się to do osiągnięcia celów tego posiedzenia, przestrzeganie przepisów o posiedzeniach sądu nie jest konieczne. Przewodniczący może zarządzić przeprowadzenie posiedzenia jawnego przy użyciu urządzeń technicznych umożliwiających jego przeprowadzenie na odległość, z jednoczesną transmisją obrazu i dźwięku. W takim przypadku uczestnicy postępowania nie muszą przebywać w budynku sądu.”,
     - **c)** po § 2 dodaje się § 2 w brzmieniu: „§ 2 . Jeżeli przepis szczególny nie stanowi inaczej, postanowienia wydane w toku posiedzenia przygotowawczego ogłasza się w obecności stron i nie podlegają one doręczeniu. Protokół posiedzenia przygotowawczego zawiera wymienienie wydanych postanowień i stwierdzenie, czy zostały ogłoszone.”,
     - **d)** § 3 otrzymuje brzmienie: „§ 3. Do udziału w posiedzeniu przygotowawczym są obowiązane osoby wezwane. Sąd dopuści do udziału w postępowaniu przygotowawczym stronę, która mimo braku wezwania stawiła się na posiedzenie.”,
-    - **e)** § 5 otrzymuje brzmienie: „§ 5. Jeżeli wezwany na posiedzenie powód lub jego pełnomocnik bez usprawiedliwienia nie stawi się na posiedzenie przygotowawcze, sąd umarza postępowanie, rozstrzygając o kosztach jak przy cofnięciu pozwu, chyba że sprzeciwi się temu obecny na tym posiedzeniu pozwany. Postanowienie doręcza się nieobecnym stronom wraz z uzasadnieniem.”;
+    - **e)** § 5 otrzymuje brzmienie: „§ 5. Jeżeli wezwany na posiedzenie powód lub jego pełnomocnik bez usprawiedliwienia nie stawi się na posiedzenie przygotowawcze, sąd umarza postępowanie, rozstrzygając o kosztach jak przy cofnięciu pozwu, chyba że sprzeciwi się temu obecny na tym posiedzeniu pozwany.
 
 - **34)** w art. 205 :
     - **a)** § 1 otrzymuje brzmienie: „§ 1. Plan rozprawy zawiera rozstrzygnięcia co do wniosków dowodowych stron oraz porządek przeprowadzanych na rozprawie dowodów. Jeżeli na etapie sporządzania planu rozprawy rozstrzyganie co do niektórych wniosków dowodowych byłoby niecelowe lub przedwczesne, sąd w planie rozprawy określa warunki lub termin wydania postanowienia dowodowego.”,
@@ -134,9 +134,7 @@ source: pdf
 
 **Art. 205¹¹.**
 
-§ 1. Plan rozprawy wiąże sąd w zakresie zawartych w nim rozstrzygnięć, o których mowa w art. 205
-
-§ 1. Zmiany planu rozprawy w tym zakresie sąd może dokonać postanowieniem. Zmiana terminów rozprawy następuje w drodze zarządzenia przewodniczącego.
+§ 1. Plan rozprawy wiąże sąd w zakresie zawartych w nim rozstrzygnięć, o których mowa w art. 205 § 1. Zmiany planu rozprawy w tym zakresie sąd może dokonać postanowieniem. Zmiana terminów rozprawy następuje w drodze zarządzenia przewodniczącego.
 
 § 2. W razie potrzeby rozstrzygnięcia o dowodach nieobjętych planem rozprawy sąd wydaje odrębne postanowienie dowodowe.
 
@@ -180,14 +178,14 @@ source: pdf
     - **b)** po § 1 dodaje się § 1 w brzmieniu: „§ 1 . Sąd, który wydał zaskarżone postanowienie, odrzuca w składzie jednego sędziego zażalenie spóźnione, nieopłacone lub z innych przyczyn niedopuszczalne, jak również zażalenie, którego braków strona nie usunęła w wyznaczonym terminie.”,
     - **c)** w § 3 dodaje się zdanie drugie w brzmieniu: „Okoliczność, o której mowa w zdaniu pierwszym, nie podlega badaniu przez sąd drugiej instancji.”;
 
-- **51)** w art. 394 : Na postanowienie przysługuje zażalenie do innego składu sądu drugiej instancji.”,
+- **51)** w art. 394 :
     - **a)** § 1 otrzymuje brzmienie: „§ 1. Zażalenie do innego składu sądu drugiej instancji przysługuje na postanowienie tego sądu o odrzuceniu apelacji, postanowienie o odrzuceniu skargi o wznowienie postępowania i postanowienie o umorzeniu postępowania wywołanego wniesieniem apelacji.”,
     - **b)** w § 1 : – pkt 1 otrzymuje brzmienie: „1) odmowa zwolnienia od kosztów sądowych lub cofnięcie takiego zwolnienia oraz odmowa ustanowienia adwokata lub radcy prawnego lub ich odwołanie,”, – po pkt 4 dodaje się pkt 4 w brzmieniu: „4 ) wynagrodzenie biegłego,”,
-    - **c)** po § 1 dodaje się § 1 w brzmieniu: „§ 1 . Jeżeli zażalenie, o którym mowa w § 1 i 1 , jest spóźnione, nieopłacone lub z innych przyczyn niedopuszczalne albo jego braków strona nie usunęła w wyznaczonym terminie, sąd odrzuca je w składzie jednego sędziego.
+    - **c)** po § 1 dodaje się § 1 w brzmieniu: „§ 1 . Jeżeli zażalenie, o którym mowa w § 1 i 1 , jest spóźnione, nieopłacone lub z innych przyczyn niedopuszczalne albo jego braków strona nie usunęła w wyznaczonym terminie, sąd odrzuca je w składzie jednego sędziego. Na postanowienie przysługuje zażalenie do innego składu sądu drugiej instancji.”,
     - **d)** § 2 otrzymuje brzmienie: „§ 2. W postępowaniu toczącym się na skutek zażalenia, o którym mowa w § 1–1 , przepisy art. 394 § 2 i 3 oraz art. 395–397 stosuje się odpowiednio.”;
 
-- **52)** w art. 395: W takim przypadku sąd, który wydał zaskarżone postanowienie, odrzuca zażalenie w składzie jednego sędziego.”,
-    - **a)** § 1 otrzymuje brzmienie: „§ 1. W przypadku wniesienia zażalenia sąd pierwszej instancji niezwłocznie przedstawia je wraz z aktami sądowi właściwemu do jego rozpoznania, chyba że zażalenie jest spóźnione lub z mocy prawa niedopuszczalne.
+- **52)** w art. 395:
+    - **a)** § 1 otrzymuje brzmienie: „§ 1. W przypadku wniesienia zażalenia sąd pierwszej instancji niezwłocznie przedstawia je wraz z aktami sądowi właściwemu do jego rozpoznania, chyba że zażalenie jest spóźnione lub z mocy prawa niedopuszczalne. W takim przypadku sąd, który wydał zaskarżone postanowienie, odrzuca zażalenie w składzie jednego sędziego.”,
     - **b)** po § 1 dodaje się § 1 w brzmieniu: „§ 1 . Strona przeciwna może wnieść odpowiedź na zażalenie w terminie tygodnia od dnia doręczenia zażalenia, a w przypadkach gdy ustawa przewiduje doręczenie zaskarżonego postanowienia tylko jednej ze stron oraz w przypadkach wskazanych w art. 394 § 1 pkt 6 – od dnia wniesienia zażalenia.”,
     - **c)** § 2 otrzymuje brzmienie: „§ 2. Jeżeli zażalenie zarzuca nieważność postępowania lub jest oczywiście uzasadnione, sąd, który wydał zaskarżone postanowienie, może, nie przesyłając akt sądowi drugiej instancji, uchylić zaskarżone postanowienie i w miarę potrzeby sprawę rozpoznać na nowo. Od ponownie wydanego postanowienia przysługują środki odwoławcze na zasadach ogólnych.”;
 
@@ -206,8 +204,8 @@ source: pdf
 - **59)** w art. 424 § 2 otrzymuje brzmienie: „§ 2. Skarga podlega także odrzuceniu, jeżeli zmiana zaskarżonego wyroku w drodze innych środków prawnych przysługujących stronie na podstawie kodeksu była lub jest możliwa albo jeżeli nie zachodzi wyjątek, o którym mowa w art. 424 § 2.”;
 - **60)** w art. 431 zdanie pierwsze otrzymuje brzmienie: „W sprawach przewidzianych w niniejszym rozdziale rozstrzygnięcia nie można oprzeć wyłącznie na uznaniu powództwa lub przyznaniu faktów.”;
 - **61)** w art. 458 w § 1 dodaje się zdanie drugie w brzmieniu: „Nie dotyczy to spraw, o których mowa w art. 458 § 1 pkt 5 i 6, jeżeli jedną ze stron jest konsument, z tym że sprawy te podlegają rozpoznaniu przez sąd gospodarczy.”;
-- **62)** w art. 458 w § 1:
-    - **a)** pkt 3 otrzymuje brzmienie: „3) ze stosunku spółki oraz dotyczące roszczeń, o których mowa w art. 21 –21 , art. 291–300, art. 300 –300 i art. 479–490 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U. z 2022 r. poz. 1467, 1488, 2280 i 2436);”,
+- **62)** w art. 458 w § 1: z 2022 r. poz. 1467, 1488, 2280 i 2436);”,
+    - **a)** pkt 3 otrzymuje brzmienie: „3) ze stosunku spółki oraz dotyczące roszczeń, o których mowa w art. 21 –21 , art. 291–300, art. 300 –300 i art. 479–490 ustawy z dnia 15 września 2000 r. – Kodeks spółek handlowych (Dz. U.
     - **b)** pkt 5 otrzymuje brzmienie: „5) z umów o roboty budowlane oraz ze ściśle związanych z procesem budowlanym umów służących wykonaniu robót budowlanych;”;
 
 - **63)** uchyla się art. 458 ;
@@ -215,7 +213,7 @@ source: pdf
     - **a)** § 2 otrzymuje brzmienie: „§ 2. Pouczeń, o których mowa w § 1, udziela się powodowi niezwłocznie po wniesieniu pozwu, a pozwanemu – równocześnie z doręczeniem odpisu pozwu. Jeżeli zachodzą przesłanki wydania nakazu zapłaty, pouczeń udziela się równocześnie z doręczeniem nakazu zapłaty.”,
     - **b)** uchyla się § 3 i 4;
 
-- **65)** w części pierwszej w księdze pierwszej w tytule VII po dziale IIa dodaje się dział IIb w brzmieniu: „Dział IIb Postępowanie z udziałem konsumentów
+- **65)** w części pierwszej w księdze pierwszej w tytule VII po dziale IIa dodaje się dział IIb w brzmieniu: „DZIAŁ IIB Postępowanie z udziałem konsumentów
 
 **Art. 458¹⁴.**
 
@@ -240,9 +238,9 @@ source: pdf
 **Art. 458¹⁶.** Jeżeli strona będąca przedsiębiorcą przed wytoczeniem powództwa zaniechała próby dobrowolnego rozwiązania sporu, uchyliła się od udziału w niej lub uczestniczyła w niej w złej wierze i przez to przyczyniła się do zbędnego wytoczenia powództwa lub wadliwego określenia przedmiotu sprawy, niezależnie od wyniku sprawy sąd może obciążyć tę stronę kosztami procesu w całości lub części, a w uzasadnionych przypadkach nawet podwyższyć je, jednak nie więcej niż dwukrotnie.”;
 
 - **66)** w art. 461 dodaje się § 4 w brzmieniu: „§ 4. Przepis art. 44 stosuje się odpowiednio, jeżeli stroną jest sąd będący pracodawcą.”;
-- **67)** w art. 477 :
+- **67)** w art. 477 : – Kodeks postępowania administracyjnego (Dz. U. z 2022 r. poz. 2000 i 2185).”;
     - **a)** w § 2 zdanie pierwsze otrzymuje brzmienie: „Organ rentowy lub wojewódzki zespół do spraw orzekania o niepełnosprawności niezwłocznie, nie później niż w terminie trzydziestu dni od dnia, w którym otrzymał odwołanie, przekazuje je wraz z aktami sprawy do sądu.”,
-    - **b)** dodaje się § 7 w brzmieniu: „§ 7. Jeżeli organ rentowy lub wojewódzki zespół do spraw orzekania o niepełnosprawności, pomimo upływu terminu nie przekazał odwołania wraz z aktami sprawy do sądu, ubezpieczony albo osoba odwołująca się od orzeczenia zespołu może wnieść ponaglenie. Do postępowania wszczętego na skutek ponaglenia stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2022 r. poz. 2000 i 2185).”;
+    - **b)** dodaje się § 7 w brzmieniu: „§ 7. Jeżeli organ rentowy lub wojewódzki zespół do spraw orzekania o niepełnosprawności, pomimo upływu terminu nie przekazał odwołania wraz z aktami sprawy do sądu, ubezpieczony albo osoba odwołująca się od orzeczenia zespołu może wnieść ponaglenie. Do postępowania wszczętego na skutek ponaglenia stosuje się przepisy ustawy z dnia 14 czerwca 1960 r.
 
 - **68)** art. 479 otrzymuje brzmienie: „Art. 479 . Przepisy art. 479 § 1 i art. 479 –479 stosuje się odpowiednio do zażaleń na postanowienia Prezesa Urzędu.”;
 - **69)** art. 479 otrzymuje brzmienie: „Art. 479 . Przepisy art. 479 § 1 i art. 479 –479 stosuje się odpowiednio do zażaleń na postanowienia Prezesa Urzędu.”;
@@ -372,9 +370,9 @@ source: pdf
 
 § 5. Komornik potwierdza fakt złożenia rękojmi, podania danych lub złożenia dokumentów, o których mowa w § 2 i 3, niezwłocznie po ich otrzymaniu, poprzez dopuszczenie licytanta do udziału w przetargu. O odmowie dopuszczenia do przetargu zawiadamia się zainteresowanego za pośrednictwem systemu teleinformatycznego.”;
 
-- **118)** w art. 879 : Przybicie jest udzielane w systemie teleinformatycznym.”,
+- **118)** w art. 879 :
     - **a)** po § 2 dodaje się § 2 w brzmieniu: „§ 2 . Jeżeli w ciągu 5 minut przed planowanym terminem zakończenia przetargu zgłoszono postąpienie, termin ten ulega odroczeniu o 5 minut. Jeżeli w dodatkowym czasie zgłoszono dalsze postąpienie, termin zakończenia przetargu podlega każdorazowo odroczeniu o kolejne 5 minut, aż do momentu gdy ustaną postąpienia.”,
-    - **b)** § 3 otrzymuje brzmienie: „§ 3. Komornik natychmiast po zakończeniu licytacji elektronicznej udziela przybicia osobie ofiarującej najwyższą cenę w chwili zakończenia licytacji elektronicznej. Jeżeli jednak do udzielenia przybicia niezbędne jest przedłożenie oryginału pełnomocnictwa do udziału w przetargu, przybicie następuje niezwłocznie po jego złożeniu, o czym należy poinformować uczestników przetargu przez obwieszczenie w systemie teleinformatycznym.
+    - **b)** § 3 otrzymuje brzmienie: „§ 3. Komornik natychmiast po zakończeniu licytacji elektronicznej udziela przybicia osobie ofiarującej najwyższą cenę w chwili zakończenia licytacji elektronicznej. Jeżeli jednak do udzielenia przybicia niezbędne jest przedłożenie oryginału pełnomocnictwa do udziału w przetargu, przybicie następuje niezwłocznie po jego złożeniu, o czym należy poinformować uczestników przetargu przez obwieszczenie w systemie teleinformatycznym. Przybicie jest udzielane w systemie teleinformatycznym.”,
     - **c)** dodaje się § 4 w brzmieniu: „§ 4. Komornik wstrzyma się z udzieleniem przybicia do czasu przedłożenia oryginału pełnomocnictwa do udziału w przetargu. W takim przypadku komornik obwieszcza o tym fakcie w systemie teleinformatycznym niezwłocznie po zakończeniu licytacji, wzywając jednocześnie licytanta za pośrednictwem systemu teleinformatycznego do przedłożenia oryginału pełnomocnictwa w terminie 3 dni, pod rygorem odmowy udzielenia przybicia.”;
 
 - **119)** art. 879 i art. 879 otrzymują brzmienie: „Art. 879 . § 1. O fakcie udzielenia przybicia obwieszcza się w systemie teleinformatycznym niezwłocznie po jego udzieleniu, przy czym dane nabywcy nie podlegają ujawnieniu. Zawiadomienie o przybiciu doręcza się nabywcy za pośrednictwem systemu teleinformatycznego.
@@ -511,12 +509,12 @@ source: pdf
 - **1)** w art. 20 po pkt 9 dodaje się pkt 9a w brzmieniu: „9a) wyznacza jeden sąd rejonowy i jeden sąd okręgowy właściwe do rozpoznawania spraw w europejskim postępowaniu nakazowym oraz w europejskim postępowaniu w sprawie drobnych roszczeń wszczętych za pośrednictwem systemu teleinformatycznego obsługującego te postępowania,”;
 - **2)** w art. 47b § 6 otrzymuje brzmienie: „§ 6. Przepisy § 4 i 5 stosuje się odpowiednio w przypadku przeniesienia do innego wydziału tego samego sądu oraz w przypadku powołania na stanowisko sędziego w sądzie wyższej instancji.”;
 - **3)** w art. 55 w § 4 zdanie drugie otrzymuje brzmienie: „Przepisy o przydziale spraw, wyznaczaniu i zmianie składu sądu oraz delegowaniu sędziego na czas pełnienia funkcji lub zajmowania stanowiska nie ograniczają jurysdykcji sędziego i nie mogą być podstawą stwierdzenia sprzeczności składu sądu z przepisami prawa, nienależytego obsadzenia sądu lub udziału osoby nieuprawnionej lub niezdolnej do orzekania w wydaniu orzeczenia.”;
-- **4)** w art. 57b: poz. 181)”;
+- **4)** w art. 57b:
     - **a)** w § 1 dodaje się zdanie drugie w brzmieniu: „Przez badanie poziomu merytorycznego orzecznictwa rozumie się przede wszystkim badanie sposobu formułowania orzeczeń, a także ich uzasadnień, zwięzłość tych uzasadnień, prawidłowość formułowania sądów z uwzględnieniem zasad logiki i doświadczenia życiowego, a także adekwatność przytaczanego orzecznictwa i poglądów doktryny do problemu będącego przedmiotem rozpoznania w sprawie.”,
-    - **b)** w § 6 wyrazy „art. 65 ustawy z dnia 23 listopada 2002 r. o Sądzie Najwyższym (Dz. U. z 2016 r. poz. 1254, 2103 i 2261, z 2017 r. poz. 38 i 1452 oraz z 2018 r. poz. 3)” zastępuje się wyrazami „art. 97 § 1 ustawy z dnia 8 grudnia 2017 r. o Sądzie Najwyższym (Dz. U. z 2021 r. poz. 1904, z 2022 r. poz. 480, 1259, 2280 i 2600 oraz z 2023 r.
+    - **b)** w § 6 wyrazy „art. 65 ustawy z dnia 23 listopada 2002 r. o Sądzie Najwyższym (Dz. U. z 2016 r. poz. 1254, 2103 i 2261, z 2017 r. poz. 38 i 1452 oraz z 2018 r. poz. 3)” zastępuje się wyrazami „art. 97 § 1 ustawy z dnia 8 grudnia 2017 r. o Sądzie Najwyższym (Dz. U. z 2021 r. poz. 1904, z 2022 r. poz. 480, 1259, 2280 i 2600 oraz z 2023 r. poz. 181)”;
 
 - **5)** w art. 77 po § 1 dodaje się § 1a w brzmieniu: „§ 1a. Przez delegowanie sędziego na czas określony rozumie się również delegowanie na czas pełnienia funkcji lub zajmowania stanowiska, jeżeli ustawa określa okres, na jaki obejmuje się funkcję lub stanowisko.”;
-- **6)** w art. 106zg § 1 otrzymuje brzmienie: „§ 1. Do asesorów sądowych stosuje się odpowiednio przepisy art. 47b § 4–6, art. 67, art. 75b, art. 82, art. 83a, art. 85–90, art. 95 i art. 97.”.
+- **6)** w art. 106zg § 1 otrzymuje brzmienie: „§ 1. Do asesorów sądowych stosuje się odpowiednio przepisy art. 47b § 4– 6, art. 67, art. 75b, art. 82, art. 83a, art. 85–90, art. 95 i art. 97.”.
 
 **Art. 8.** W ustawie z dnia 17 czerwca 2004 r. o skardze na naruszenie prawa strony do rozpoznania sprawy w postępowaniu przygotowawczym prowadzonym lub nadzorowanym przez prokuratora i postępowaniu sądowym bez nieuzasadnionej zwłoki (Dz. U. z 2018 r. poz. 75 oraz z 2019 r. poz. 1349) wprowadza się następujące zmiany:
 
@@ -528,8 +526,8 @@ source: pdf
 **Art. 9.** W ustawie z dnia 28 lipca 2005 r. o kosztach sądowych w sprawach cywilnych (Dz. U. z 2022 r. poz. 1125 oraz z 2023 r. poz. 181, 289, 326, 403 i 535) wprowadza się następujące zmiany:
 
 - **1)** w art. 79 w ust. 1 w pkt 2 po lit. a dodaje się lit. aa w brzmieniu: „aa) pozwu w razie umorzenia postępowania na zgodny wniosek stron przed sądem pierwszej instancji, w następstwie zawarcia przez strony zapisu na sąd polubowny,”;
-- **2)** w art. 89a:
-    - **a)** ust. 2 otrzymuje brzmienie: „2. W terminie tygodnia od dnia otrzymania zlecenia sporządzenia opinii biegły może zażądać wynagrodzenia lub zwrotu wydatków w innej wysokości. Jeżeli strony zgodzą się na żądanie biegłego i zostanie uiszczona odpowiednia zaliczka, przewodniczący zleci biegłemu sporządzenie opinii za wynagrodzeniem lub ze zwrotem wydatków żądanymi przez biegłego. Zgoda obu stron nie jest wymagana, jeżeli jedna z nich uiści w zakreślonym przez sąd terminie wymaganą zaliczkę, a łączna wysokość wynagrodzenia i zwrotu wydatków żądanych przez biegłego nie przekracza 5000 złotych.”,
+- **2)** w art. 89a: Zgoda obu stron nie jest wymagana, jeżeli jedna z nich uiści w zakreślonym przez sąd terminie wymaganą zaliczkę, a łączna wysokość wynagrodzenia i zwrotu wydatków żądanych przez biegłego nie przekracza 5000 złotych.”,
+    - **a)** ust. 2 otrzymuje brzmienie: „2. W terminie tygodnia od dnia otrzymania zlecenia sporządzenia opinii biegły może zażądać wynagrodzenia lub zwrotu wydatków w innej wysokości. Jeżeli strony zgodzą się na żądanie biegłego i zostanie uiszczona odpowiednia zaliczka, przewodniczący zleci biegłemu sporządzenie opinii za wynagrodzeniem lub ze zwrotem wydatków żądanymi przez biegłego.
     - **b)** dodaje się ust. 4 w brzmieniu: „4. W razie braku przesłanek do zlecenia biegłemu sporządzenia opinii na zasadach przewidzianych w ust. 2, sporządzenie opinii zleca się za wynagrodzeniem lub zwrotem wydatków ustalonymi zgodnie z art. 89.”;
 
 - **3)** w art. 89b ust. 2 otrzymuje brzmienie: „2. Zlecając biegłemu sporządzenie opinii, przewodniczący może zakreślić biegłemu termin do zgłoszenia żądania ustalenia wynagrodzenia lub zwrotu wydatków w określonej kwocie. Jeżeli strony zgodzą się na żądanie biegłego i zostanie uiszczona odpowiednia zaliczka, przewodniczący zleci biegłemu sporządzenie opinii za wynagrodzeniem lub ze zwrotem wydatków żądanymi przez biegłego. Zgoda obu stron nie jest wymagana, jeżeli jedna z nich uiści w zakreślonym przez sąd terminie wymaganą zaliczkę, a łączna wysokość wynagrodzenia i zwrotu wydatków biegłego nie przekracza 5000 złotych. Przepis art. 89a ust. 4 stosuje się odpowiednio.”;
@@ -582,9 +580,9 @@ source: pdf
 - **2)** w art. 3a:
     - **a)** po ust. 1 dodaje się ust. 1a i 1b w brzmieniu: „1a. Wraz z wnioskiem, o którym mowa w art. 3 ust. 4 pkt 1, przedkłada się komornikowi zobowiązanie do dokonania doręczenia, o którym mowa w art. 139 § 1 ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego. Przedłożenie zobowiązania adresowanego do pełnomocnika procesowego jest równoznaczne z wykazaniem przez pełnomocnika procesowego umocowania do wystąpienia z wnioskiem o dokonanie doręczenia.
 
-1b. Jeżeli z informacji posiadanych przez komornika przed próbą doręczenia wynika, że podany adres jest nieaktualny, komornik doręcza pismo adresatowi pod znanym mu adresem, o ile komornik ten jest właściwy do dokonania doręczenia, albo zwraca pismo podmiotowi zlecającemu doręczenie, informując o dokonanych ustaleniach.”, Jeżeli pod podanym adresem zastano dorosłego domownika adresata, komornik może doręczyć pismo temu domownikowi, chyba że z posiadanych informacji wynika, że pismo powinno zostać doręczone do rąk własnych adresata. W przypadku bezskutecznego upływu terminu do odbioru pisma, pismo uważa się za doręczone w ostatnim dniu tego terminu, a komornik zwraca pismo podmiotowi zlecającemu doręczenie, informując go o dokonanych ustaleniach oraz o dacie doręczenia.”,
+1b. Jeżeli z informacji posiadanych przez komornika przed próbą doręczenia wynika, że podany adres jest nieaktualny, komornik doręcza pismo adresatowi pod znanym mu adresem, o ile komornik ten jest właściwy do dokonania doręczenia, albo zwraca pismo podmiotowi zlecającemu doręczenie, informując o dokonanych ustaleniach.”,
 
-- **b)** ust. 3 otrzymuje brzmienie: „3. Jeżeli próba doręczenia okaże się bezskuteczna, a zgodnie z ustaleniami komornika adresat zamieszkuje pod podanym adresem, w oddawczej skrzynce pocztowej adresata, w drzwiach lub w innym odpowiednim miejscu umieszcza się zawiadomienie o podjętej próbie doręczenia wraz z informacją o możliwości odbioru pisma w kancelarii komornika oraz pouczeniem, że należy je odebrać w terminie 14 dni od dnia umieszczenia zawiadomienia.
+- **b)** ust. 3 otrzymuje brzmienie: „3. Jeżeli próba doręczenia okaże się bezskuteczna, a zgodnie z ustaleniami komornika adresat zamieszkuje pod podanym adresem, w oddawczej skrzynce pocztowej adresata, w drzwiach lub w innym odpowiednim miejscu umieszcza się zawiadomienie o podjętej próbie doręczenia wraz z informacją o możliwości odbioru pisma w kancelarii komornika oraz pouczeniem, że należy je odebrać w terminie 14 dni od dnia umieszczenia zawiadomienia. Jeżeli pod podanym adresem zastano dorosłego domownika adresata, komornik może doręczyć pismo temu domownikowi, chyba że z posiadanych informacji wynika, że pismo powinno zostać doręczone do rąk własnych adresata. W przypadku bezskutecznego upływu terminu do odbioru pisma, pismo uważa się za doręczone w ostatnim dniu tego terminu, a komornik zwraca pismo podmiotowi zlecającemu doręczenie, informując go o dokonanych ustaleniach oraz o dacie doręczenia.”,
 - **c)** ust. 5 otrzymuje brzmienie: „5. W przypadkach, o których mowa w ust. 1b, 3 i 4, komornik udziela podmiotowi zlecającemu informacji o dokonanych ustaleniach przez nadesłanie kopii protokołu.”;
 - **3)** w art. 3b dodaje się zdanie trzecie w brzmieniu: „Komornik może także korzystać z informacji posiadanych z urzędu, jeżeli aktualny adres zamieszkania adresata jest mu znany.”;
 - **4)** w art. 9 ust. 2 otrzymuje brzmienie: „2. Komornik nie może odmówić wykonania czynności, o których mowa w art. 3 ust. 4 pkt 1–2, jeżeli jest właściwy do ich podjęcia i zostały one zlecone przez sąd, prokuratora albo osobę zobowiązaną przez sąd do złożenia wniosku.”;
@@ -599,9 +597,9 @@ source: pdf
 
 **Art. 17.** W ustawie z dnia 2 marca 2020 r. o szczególnych rozwiązaniach związanych z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19, innych chorób zakaźnych oraz wywołanych nimi sytuacji kryzysowych (Dz. U. z 2021 r. poz. 2095, z późn. zm. ) wprowadza się następujące zmiany:
 
-- **1)** w art. 15zzs w ust. 1:
+- **1)** w art. 15zzs w ust. 1: w przesyłanym zawiadomieniu należy pouczyć stronę niezastępowaną przez adwokata, radcę prawnego, rzecznika patentowego lub Prokuratorię Generalną Rzeczypospolitej Polskiej o prawie i terminie do złożenia sprzeciwu;
     - **a)** wprowadzenie do wyliczenia otrzymuje brzmienie: „W okresie obowiązywania stanu zagrożenia epidemicznego albo stanu epidemii ogłoszonego z powodu COVID-19 oraz w ciągu roku od odwołania tego z nich, który obowiązywał jako ostatni, w sprawach rozpoznawanych według przepisów ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego, zwanej dalej „Kodeksem postępowania cywilnego”:”,
-    - **b)** pkt 3 i 4 otrzymują brzmienie: „3) przewodniczący może zarządzić przeprowadzenie posiedzenia niejawnego, gdy nie można przeprowadzić posiedzenia zdalnego, a przeprowadzenie rozprawy lub posiedzenia jawnego nie jest konieczne, a żadna ze stron nie sprzeciwiła się rozpoznaniu sprawy na posiedzeniu niejawnym w terminie 7 dni od dnia doręczenia zawiadomienia o skierowaniu sprawy na posiedzenie niejawne; w przesyłanym zawiadomieniu należy pouczyć stronę niezastępowaną przez adwokata, radcę prawnego, rzecznika patentowego lub Prokuratorię Generalną Rzeczypospolitej Polskiej o prawie i terminie do złożenia sprzeciwu;
+    - **b)** pkt 3 i 4 otrzymują brzmienie: „3) przewodniczący może zarządzić przeprowadzenie posiedzenia niejawnego, gdy nie można przeprowadzić posiedzenia zdalnego, a przeprowadzenie rozprawy lub posiedzenia jawnego nie jest konieczne, a żadna ze stron nie sprzeciwiła się rozpoznaniu sprawy na posiedzeniu niejawnym w terminie 7 dni od dnia doręczenia zawiadomienia o skierowaniu sprawy na posiedzenie niejawne;
 
 - **4)** w pierwszej i drugiej instancji sąd rozpoznaje sprawy w składzie jednego sędziego, z wyjątkiem spraw rozpoznawanych w składzie jednego sędziego i dwóch ławników; prezes sądu może zarządzić rozpoznanie sprawy w składzie trzech sędziów, jeżeli uzna to za wskazane ze względu na szczególną zawiłość lub precedensowy charakter sprawy.”;
 - **2)** w art. 15zzs :
@@ -619,7 +617,7 @@ source: pdf
 
 **Art. 18.**
 
-1. W okresie 5 lat od dnia wejścia w życie niniejszego przepisu powództwo konsumenta o roszczenie związane z zawarciem umowy kredytu waloryzowanego, denominowanego lub indeksowanego do waluty innej niż waluta polska, w tym o ustalenie istnienia lub nieistnienia wynikającego z niej stosunku prawnego, o ustalenie bezskuteczności postanowień tej umowy lub o zwrot świadczeń związanych z jej zawarciem, wytacza się wyłącznie przed sąd, w którego okręgu powód ma miejsce zamieszkania.
+1. W okresie 5 lat od dnia wejścia w życie niniejszego przepisu powództwo konsumenta o roszczenie związane z zawarciem umowy kredytu waloryzowanego, denominowanego lub indeksowanego do waluty innej niż waluta polska, w tym o ustalenie istnienia lub nieistnienia wynikającego z niej stosunku prawnego, o ustalenie bezskuteczności postanowień tej umowy lub o zwrot świadczeń związanych z jej zawarciem, wytacza się wyłącznie przed sąd, w którego okręgu powód ma miejsce zamieszkania. Jeżeli powód nie ma miejsca zamieszkania w Polsce, powództwo wytacza się według ostatniego miejsca zamieszkania powoda w Polsce.
 
 2. Przelew wierzytelności związanej z zawarciem umowy, o której mowa w ust. 1, nie wpływa na właściwość sądu określoną w tym przepisie. Pozew zawiera oznaczenie miejsca zamieszkania konsumenta.
 

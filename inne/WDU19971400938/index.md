@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 1997-08-29 |
 | Data wydania | 1997-11-21 |
-| Ostatnia zmiana | 2026-06-16 |
+| Ostatnia zmiana | 2026-11-23 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19971400938) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/1997/938/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -411,7 +411,8 @@ source: pdf
 - **2)** przyjętych od banku zagranicznego na podstawie umów zawartych przed dniem wejścia w życie ustawy;
 - **3)** pozyskanych z zagranicy co najmniej na 2 lata;
 - **4)** pozyskanych na podstawie umów o prowadzenie indywidualnych kont emerytalnych oraz pozyskanych na podstawie umów o prowadzenie indywidualnych kont zabezpieczenia emerytalnego w rozumieniu przepisów o indywidualnych kontach emerytalnych oraz indywidualnych kontach zabezpieczenia emerytalnego;
-- **5)** uzyskanych ze sprzedaży papierów wartościowych zabezpieczonych hipotecznie o okresie wykupu powyżej pięciu lat oraz ze sprzedaży listów zastawnych o okresie wykupu powyżej pięciu lat.
+- **5)** uzyskanych ze sprzedaży papierów wartościowych zabezpieczonych hipotecznie o okresie wykupu powyżej pięciu lat oraz ze sprzedaży listów zastawnych o okresie wykupu powyżej pięciu lat;
+- **6)** pozyskanych na podstawie umów o prowadzenie osobistych kont inwestycyjnych w rozumieniu przepisów ustawy z dnia 3 lipca 2026 r. o osobistych kontach inwestycyjnych (Dz. U. poz. 1098).
 
 3. Rezerwę obowiązkową spółdzielczych kas oszczędnościowo-kredytowych oraz Krajowej Spółdzielczej Kasy Oszczędnościowo-Kredytowej stanowi wyrażona w złotych część środków pieniężnych w złotych i w walutach obcych zgromadzonych na rachunkach w spółdzielczych kasach oszczędnościowo-kredytowych oraz w Krajowej Spółdzielczej Kasie Oszczędnościowo-Kredytowej, środków uzyskanych z tytułu emisji dłużnych papierów wartościowych oraz innych środków podlegających zwrotowi, z wyjątkiem środków przyjętych od innej spółdzielczej kasy oszczędnościowo-kredytowej, Krajowej Spółdzielczej Kasy Oszczędnościowo-Kredytowej oraz od banku krajowego.
 

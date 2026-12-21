@@ -2,7 +2,7 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 25 lipca 2002 r. Prawo o ustroju sądów administracyjnych.*
 
-Łącznie: **99** orzeczeń
+Łącznie: **100** orzeczeń
 (pominięto 32 orzeczeń sądów rejonowych)
 
 ## art. 1 (20)
@@ -176,7 +176,7 @@ Orzeczenia powołujące: *Ustawa z dnia 25 lipca 2002 r. Prawo o ustroju sądów
 - 2009-06-08 | TK | [P 95/08](https://www.saos.org.pl/judgments/109063) | Postanowienie ★
 - 2009-03-11 | TK | [P 71/08](https://www.saos.org.pl/judgments/109055) | Postanowienie ★
 
-## art. 29 (31)
+## art. 29 (32)
 
 - 2013-11-07 | TK | [K 31/12](https://www.saos.org.pl/judgments/111595) | Wyrok ★
 - 2012-03-28 | SN | [I KZP 26/11](https://www.saos.org.pl/judgments/97648) | Uchwała ★
@@ -197,6 +197,7 @@ Orzeczenia powołujące: *Ustawa z dnia 25 lipca 2002 r. Prawo o ustroju sądów
 - 2009-01-16 | SN | [I PK 103/08](https://www.saos.org.pl/judgments/89433) | Wyrok ★
 - 2006-02-08 | SN | [III PO 11/04](https://www.saos.org.pl/judgments/84088) | Wyrok ★
 - 2006-01-12 | SN | [III PO 1/04](https://www.saos.org.pl/judgments/84015) | Wyrok ★
+- 2026-09-29 | SO | [III AUa 943/25](https://www.saos.org.pl/judgments/557004) | Wyrok
 - 2014-04-09 | SO | [III APa 3/14](https://www.saos.org.pl/judgments/65758) | Wyrok
 - 2019-02-05 | SO | [IV U 908/18](https://www.saos.org.pl/judgments/405264) | Wyrok
 - 2024-12-12 | SO | [VIII Pa 362/24](https://www.saos.org.pl/judgments/526244) | Uzasadnienie
@@ -210,8 +211,9 @@ Orzeczenia powołujące: *Ustawa z dnia 25 lipca 2002 r. Prawo o ustroju sądów
 - 2024-08-27 | SO | [VIII Pa 130/24](https://www.saos.org.pl/judgments/522115) | Uzasadnienie
 - 2024-08-21 | SO | [VIII Pa 257/24](https://www.saos.org.pl/judgments/517465) | Uzasadnienie
 
-## art. 29 § 1 (11)
+## art. 29 § 1 (12)
 
+- 2026-09-29 | SO | [III AUa 943/25](https://www.saos.org.pl/judgments/557004) | Wyrok
 - 2019-02-05 | SO | [IV U 908/18](https://www.saos.org.pl/judgments/405264) | Wyrok
 - 2024-12-12 | SO | [VIII Pa 362/24](https://www.saos.org.pl/judgments/526244) | Uzasadnienie
 - 2024-11-21 | SO | [VIII Pa 345/24](https://www.saos.org.pl/judgments/526344) | Uzasadnienie

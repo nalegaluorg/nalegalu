@@ -24,7 +24,7 @@ source: pdf
 | W mocy | tak |
 | Data ogłoszenia | 2003-11-28 |
 | Data wydania | 2003-12-30 |
-| Ostatnia zmiana | 2026-03-18 |
+| Ostatnia zmiana | 2026-12-15 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20032282255) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2003/2255/text.pdf) |
 
 #### Rozdział 1 Przepisy ogólne
@@ -36,13 +36,13 @@ source: pdf
 2. Świadczenia rodzinne przysługują:
 
 - **1)** obywatelom polskim;
-- **2)** cudzoziemcom: 137a lub art. 186 ust. 1 pkt 3 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2025 r. poz. 1079), lub w związku z uzyskaniem w Rzeczypospolitej Polskiej statusu uchodźcy lub ochrony uzupełniającej, jeżeli zamieszkują z członkami rodzin na terytorium Rzeczypospolitej Polskiej, ca) przebywającym na terytorium Rzeczypospolitej Polskiej na podstawie art. 106 ustawy z dnia 13 czerwca 2003 r. o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2025 r. poz. 223, 389, 619, 621 i 1794 oraz z 2026 r. poz. 203) lub przepisów wydanych na podstawie art. 107 ust. 1 tej ustawy, o ile posiadają numer PESEL ze statusem UKR, o którym mowa w art. 8 pkt 24a lit. d ustawy z dnia 24 września 2010 r. o ewidencji ludności (Dz. U. z 2025 r. poz. 274, z późn. zm. ), jeżeli zamieszkują z członkami rodzin na terytorium Rzeczypospolitej Polskiej, o cudzoziemcach, lub – w związku z korzystaniem z mobilności krótkoterminowej pracownika kadry kierowniczej, specjalisty lub pracownika odbywającego staż w ramach przeniesienia wewnątrz przedsiębiorstwa na warunkach określonych w art. 139n ust. 1 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach – jeżeli zamieszkują na terytorium Rzeczypospolitej Polskiej z członkami rodzin, z wyłączeniem cudzoziemców, którym zezwolono na pobyt i pracę na okres nieprzekraczający 9 miesięcy, chyba że przepisy o koordynacji systemów zabezpieczenia społecznego lub dwustronne umowy międzynarodowe o zabezpieczeniu społecznym stanowią inaczej,
+- **2)** cudzoziemcom: 137a lub art. 186 ust. 1 pkt 3 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach (Dz. U. z 2025 r. poz. 1079 i 1794 oraz z 2026 r. poz. 203), lub w związku z uzyskaniem w Rzeczypospolitej Polskiej statusu uchodźcy lub ochrony uzupełniającej, jeżeli zamieszkują z członkami rodzin na terytorium Rzeczypospolitej Polskiej, ca) przebywającym na terytorium Rzeczypospolitej Polskiej na podstawie art. 106 ustawy z dnia 13 czerwca 2003 r. o udzielaniu cudzoziemcom ochrony na terytorium Rzeczypospolitej Polskiej (Dz. U. z 2026 r. poz. 862) lub przepisów wydanych na podstawie art. 107 ust. 1 tej ustawy, o ile posiadają numer PESEL ze statusem UKR, o którym mowa w art. 8 pkt 24a lit. d ustawy z dnia 24 września 2010 r. o ewidencji ludności (Dz. U. z 2026 r. poz. 384), jeżeli zamieszkują z członkami rodzin na terytorium Rzeczypospolitej Polskiej, o cudzoziemcach, lub – w związku z korzystaniem z mobilności krótkoterminowej pracownika kadry kierowniczej, specjalisty lub pracownika odbywającego staż w ramach przeniesienia wewnątrz przedsiębiorstwa na warunkach określonych w art. 139n ust. 1 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach – jeżeli zamieszkują na terytorium Rzeczypospolitej Polskiej z członkami rodzin, z wyłączeniem cudzoziemców, którym zezwolono na pobyt i pracę na okres nieprzekraczający 9 miesięcy, chyba że przepisy o koordynacji systemów zabezpieczenia społecznego lub dwustronne umowy międzynarodowe o zabezpieczeniu społecznym stanowią inaczej,
     - **a)** do których stosuje się przepisy o koordynacji systemów zabezpieczenia społecznego,
     - **b)** jeżeli wynika to z wiążących Rzeczpospolitą Polską umów dwustronnych o zabezpieczeniu społecznym,
     - **c)** przebywającym na terytorium Rzeczypospolitej Polskiej na podstawie zezwolenia na pobyt stały, zezwolenia na pobyt rezydenta długoterminowego Unii Europejskiej, zezwolenia na pobyt czasowy udzielonego w związku z okolicznościami, o których mowa w art. 127, art.
     - **d)** posiadającym kartę pobytu z adnotacją „dostęp do rynku pracy”, z wyłączeniem obywateli państw trzecich, którzy uzyskali zezwolenie na pracę na terytorium państwa członkowskiego na okres nieprzekraczający 6 miesięcy, obywateli państw trzecich przyjętych w celu podjęcia studiów lub pracy sezonowej oraz obywateli państw trzecich, którzy mają prawo do wykonywania pracy na podstawie wizy,
     - **e)** przebywającym na terytorium Rzeczypospolitej Polskiej: – na podstawie zezwolenia na pobyt czasowy, o którym mowa w art. 139a ust. 1 lub art. 139o ust. 1 ustawy z dnia 12 grudnia 2013 r.
-    - **f)** przebywającym na terytorium Rzeczypospolitej Polskiej: – na podstawie zezwolenia na pobyt czasowy, o którym mowa w art. 151 lub art. 151b ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach, – na podstawie wizy krajowej w celu prowadzenia badań naukowych lub prac rozwojowych, − w związku z korzystaniem z mobilności krótkoterminowej naukowca na warunkach określonych w art. 156b ust. 1 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach − z wyłączeniem cudzoziemców, którym zezwolono na pobyt na terytorium Rzeczypospolitej Polskiej na okres nieprzekraczający 6 miesięcy, chyba że przepisy o koordynacji systemów zabezpieczenia społecznego lub dwustronne umowy międzynarodowe o zabezpieczeniu społecznym stanowią inaczej.
+    - **f)** przebywającym na terytorium Rzeczypospolitej Polskiej: – na podstawie zezwolenia na pobyt czasowy, o którym mowa w art. 151 lub art. 151b ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach, – na podstawie wizy krajowej w celu prowadzenia badań naukowych lub prac rozwojowych, – w związku z korzystaniem z mobilności krótkoterminowej naukowca na warunkach określonych w art. 156b ust. 1 ustawy z dnia 12 grudnia 2013 r. o cudzoziemcach – z wyłączeniem cudzoziemców, którym zezwolono na pobyt na terytorium Rzeczypospolitej Polskiej na okres nieprzekraczający 6 miesięcy, chyba że przepisy o koordynacji systemów zabezpieczenia społecznego lub dwustronne umowy międzynarodowe o zabezpieczeniu społecznym stanowią inaczej.
 
 3. Świadczenia rodzinne przysługują osobom, o których mowa w ust. 2, jeżeli zamieszkują na terytorium Rzeczypospolitej Polskiej przez okres zasiłkowy, w którym otrzymują świadczenia rodzinne, chyba że przepisy o koordynacji systemów zabezpieczenia społecznego lub dwustronne umowy międzynarodowe o zabezpieczeniu społecznym stanowią inaczej.
 
@@ -57,8 +57,8 @@ source: pdf
 
 **Art. 3.** Ilekroć w ustawie jest mowa o:
 
-- **1)** dochodzie – oznacza to, po odliczeniu kwot alimentów świadczonych na rzecz innych osób: z 2025 r. poz. 277 i 807), – należności pieniężne wypłacone policjantom, żołnierzom, celnikom i pracownikom jednostek wojskowych i jednostek policyjnych użytych poza granicami państwa w celu udziału w konflikcie zbrojnym lub wzmocnienia sił państwa albo państw sojuszniczych, misji pokojowej, akcji zapobieżenia aktom terroryzmu lub ich skutkom, a także należności pieniężne wypłacone żołnierzom, policjantom, celnikom i pracownikom pełniącym funkcje obserwatorów w misjach pokojowych organizacji międzynarodowych i sił wielonarodowych, – należności pieniężne ze stosunku służbowego otrzymywane w czasie służby kandydackiej przez funkcjonariuszy Policji, Państwowej Straży Pożarnej, Straży Granicznej, Biura Ochrony Rządu i Służby Więziennej, obliczone za okres, w którym osoby te uzyskały dochód, – dochody członków rolniczych spółdzielni produkcyjnych z tytułu członkostwa w rolniczej spółdzielni produkcyjnej, pomniejszone o składki na ubezpieczenia społeczne, – alimenty na rzecz dzieci, – stypendia doktoranckie przyznane na podstawie art. 209 ust. 1 i 7 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, z późn. zm. ), stypendia sportowe przyznane na podstawie ustawy z dnia 25 czerwca 2010 r. o sporcie (Dz. U. z 2024 r. poz. 1488 oraz z 2025 r. poz. 28, 620 i 769) oraz inne stypendia o charakterze socjalnym przyznane uczniom lub studentom, – kwoty diet nieopodatkowane podatkiem dochodowym od osób fizycznych, otrzymywane przez osoby wykonujące czynności związane z pełnieniem obowiązków społecznych i obywatelskich, – należności pieniężne otrzymywane z tytułu wynajmu pokoi gościnnych w budynkach mieszkalnych położonych na terenach wiejskich w gospodarstwie rolnym osobom przebywającym na wypoczynku oraz uzyskane z tytułu wyżywienia tych osób, – dodatki za tajne nauczanie określone w ustawie z dnia 26 stycznia 1982 r. – Karta Nauczyciela (Dz. U. z 2024 r. poz. 986 i 1871 oraz z 2025 r. poz. 620 i 1019), – dochody uzyskane z działalności gospodarczej prowadzonej na podstawie zezwolenia na terenie specjalnej strefy ekonomicznej określonej w przepisach o specjalnych strefach ekonomicznych, – ekwiwalenty pieniężne za deputaty węglowe określone w przepisach o komercjalizacji, restrukturyzacji i prywatyzacji przedsiębiorstwa państwowego „Polskie Koleje Państwowe”, – ekwiwalenty z tytułu prawa do bezpłatnego węgla określone w przepisach o restrukturyzacji górnictwa węgla kamiennego w latach 2003–2006, – świadczenia określone w przepisach o wykonywaniu mandatu posła i senatora, – dochody uzyskane z gospodarstwa rolnego, – dochody uzyskiwane za granicą Rzeczypospolitej Polskiej, pomniejszone odpowiednio o zapłacone za granicą Rzeczypospolitej Polskiej: podatek dochodowy oraz składki na obowiązkowe ubezpieczenie społeczne i obowiązkowe ubezpieczenie zdrowotne, – renty określone w przepisach o wspieraniu rozwoju obszarów wiejskich ze środków pochodzących z Sekcji Gwarancji Europejskiego Funduszu Orientacji i Gwarancji Rolnej oraz w przepisach o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich, – zaliczkę alimentacyjną określoną w przepisach o postępowaniu wobec dłużników alimentacyjnych oraz zaliczce alimentacyjnej, – świadczenia pieniężne wypłacane w przypadku bezskuteczności egzekucji alimentów, – pomoc materialną o charakterze socjalnym określoną w art. 90c ust. 2 ustawy z dnia 7 września 1991 r. o systemie oświaty (Dz. U. z 2025 r. poz. 881 i 1019) oraz świadczenia, o których mowa w art. 86 ust. 1 pkt 1–3 i 5 oraz art. 212 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce, – kwoty otrzymane na podstawie art. 27f ust. 8–10 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych, – świadczenie pieniężne określone w ustawie z dnia 20 marca 2015 r. o działaczach opozycji antykomunistycznej oraz osobach represjonowanych z powodów politycznych (Dz. U. z 2024 r. poz. 906), – świadczenie rodzicielskie, – zasiłek macierzyński, o którym mowa w przepisach o ubezpieczeniu społecznym rolników, – stypendia dla bezrobotnych finansowane ze środków Unii Europejskiej lub Funduszu Pracy, niezależnie od podmiotu, który je wypłaca, – przychody wolne od podatku dochodowego na podstawie art. 21 ust. 1 pkt 148 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych, pomniejszone o składki na ubezpieczenia społeczne oraz składki na ubezpieczenia zdrowotne, – przychody wolne od podatku dochodowego na podstawie art. 21 ust. 1 pkt 152 lit. a, b i d oraz pkt 153 lit. a, b i d ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych, oraz art. 21 ust. 1 pkt 154 tej ustawy w zakresie przychodów ze stosunku służbowego, stosunku pracy, pracy nakładczej, spółdzielczego stosunku pracy, z umów zlecenia, o których mowa w art. 13 pkt 8 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych, zasiłku macierzyńskiego, o którym mowa w ustawie z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa, pomniejszone o składki na ubezpieczenia społeczne oraz składki na ubezpieczenia zdrowotne, – przychody wolne od podatku dochodowego na podstawie art. 21 ust. 1 pkt 152 lit. c, pkt 153 lit. c oraz pkt 154 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych z pozarolniczej działalności gospodarczej opodatkowanych według zasad określonych w art. 27 i art. 30c tej ustawy, pomniejszone o składki na ubezpieczenia społeczne oraz składki na ubezpieczenia zdrowotne, – dochody z pozarolniczej działalności gospodarczej opodatkowanej w formie ryczałtu od przychodów ewidencjonowanych, o których mowa w art. 21 ust. 1 pkt 152 lit. c, pkt 153 lit. c i pkt 154 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych, ustalone na podstawie oświadczenia dotyczącego każdego członka rodziny;
-    - **a)** przychody podlegające opodatkowaniu na zasadach określonych w art. 27, art. 30b, art. 30c, art. 30e i art. 30f ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2025 r. poz. 163, 340, 368, 620, 680 i 1022), pomniejszone o koszty uzyskania przychodu, należny podatek dochodowy od osób fizycznych, składki na ubezpieczenia społeczne niezaliczone do kosztów uzyskania przychodu oraz składki na ubezpieczenie zdrowotne,
+- **1)** dochodzie – oznacza to, po odliczeniu kwot alimentów świadczonych na rzecz innych osób: z 2025 r. poz. 277, z późn. zm. ), – należności pieniężne wypłacone policjantom, żołnierzom, celnikom i pracownikom jednostek wojskowych i jednostek policyjnych użytych poza granicami państwa w celu udziału w konflikcie zbrojnym lub wzmocnienia sił państwa albo państw sojuszniczych, misji pokojowej, akcji zapobieżenia aktom terroryzmu lub ich skutkom, a także należności pieniężne wypłacone żołnierzom, policjantom, celnikom i pracownikom pełniącym funkcje obserwatorów w misjach pokojowych organizacji międzynarodowych i sił wielonarodowych, – należności pieniężne ze stosunku służbowego otrzymywane w czasie służby kandydackiej przez funkcjonariuszy Policji, Państwowej Straży Pożarnej, Straży Granicznej, Biura Ochrony Rządu i Służby Więziennej, obliczone za okres, w którym osoby te uzyskały dochód, – dochody członków rolniczych spółdzielni produkcyjnych z tytułu członkostwa w rolniczej spółdzielni produkcyjnej, pomniejszone o składki na ubezpieczenia społeczne, – alimenty na rzecz dzieci, – stypendia doktoranckie przyznane na podstawie art. 209 ust. 1 i 7 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce (Dz. U. z 2024 r. poz. 1571, z późn. zm. ), stypendia sportowe przyznane na podstawie ustawy z dnia 25 czerwca 2010 r. o sporcie (Dz. U. z 2026 r. poz. 95 i 615) oraz inne stypendia o charakterze socjalnym przyznane uczniom lub studentom, – kwoty diet nieopodatkowane podatkiem dochodowym od osób fizycznych, otrzymywane przez osoby wykonujące czynności związane z pełnieniem obowiązków społecznych i obywatelskich, – należności pieniężne otrzymywane z tytułu wynajmu pokoi gościnnych w budynkach mieszkalnych położonych na terenach wiejskich w gospodarstwie rolnym osobom przebywającym na wypoczynku oraz uzyskane z tytułu wyżywienia tych osób, – dodatki za tajne nauczanie określone w ustawie z dnia 26 stycznia 1982 r. – Karta Nauczyciela (Dz. U. z 2026 r. poz. 515), [– dochody uzyskane z działalności gospodarczej prowadzonej na podstawie zezwolenia na terenie specjalnej strefy ekonomicznej określonej w przepisach o specjalnych strefach ekonomicznych,] – ekwiwalenty pieniężne za deputaty węglowe określone w przepisach o komercjalizacji, restrukturyzacji i prywatyzacji przedsiębiorstwa państwowego „Polskie Koleje Państwowe”, – ekwiwalenty z tytułu prawa do bezpłatnego węgla określone w przepisach o restrukturyzacji górnictwa węgla kamiennego w latach 2003–2006, – świadczenia określone w przepisach o wykonywaniu mandatu posła i senatora, – dochody uzyskane z gospodarstwa rolnego, – dochody uzyskiwane za granicą Rzeczypospolitej Polskiej, pomniejszone odpowiednio o zapłacone za granicą Rzeczypospolitej Polskiej: podatek dochodowy oraz składki na obowiązkowe ubezpieczenie społeczne i obowiązkowe ubezpieczenie zdrowotne, – renty określone w przepisach o wspieraniu rozwoju obszarów wiejskich ze środków pochodzących z Sekcji Gwarancji Europejskiego Funduszu Orientacji i Gwarancji Rolnej oraz w przepisach o wspieraniu rozwoju obszarów wiejskich z udziałem środków Europejskiego Funduszu Rolnego na rzecz Rozwoju Obszarów Wiejskich, – zaliczkę alimentacyjną określoną w przepisach o postępowaniu wobec dłużników alimentacyjnych oraz zaliczce alimentacyjnej, – świadczenia pieniężne wypłacane w przypadku bezskuteczności egzekucji alimentów, – pomoc materialną o charakterze socjalnym określoną w art. 90c ust. 2 ustawy z dnia 7 września 1991 r. o systemie oświaty (Dz. U. z 2025 r. poz. 881 i 1019 oraz z 2026 r. poz. 203 i 319) oraz świadczenia, o których mowa w art. 86 ust. 1 pkt 1–3 i 5 oraz art. 212 ustawy z dnia 20 lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce, – kwoty otrzymane na podstawie art. 27f ust. 8–10 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych, – świadczenie pieniężne określone w ustawie z dnia 20 marca 2015 r. o działaczach opozycji antykomunistycznej oraz osobach represjonowanych z powodów politycznych (Dz. U. z 2024 r. poz. 906 oraz z 2026 r. poz. 566), – świadczenie rodzicielskie, – zasiłek macierzyński, o którym mowa w przepisach o ubezpieczeniu społecznym rolników, – stypendia dla bezrobotnych finansowane ze środków Unii Europejskiej lub Funduszu Pracy, niezależnie od podmiotu, który je wypłaca, – przychody wolne od podatku dochodowego na podstawie art. 21 ust. 1 pkt 148 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych, pomniejszone o składki na ubezpieczenia społeczne oraz składki na ubezpieczenia zdrowotne, – przychody wolne od podatku dochodowego na podstawie art. 21 ust. 1 pkt 152 lit. a, b i d oraz pkt 153 lit. a, b i d ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych, oraz art. 21 ust. 1 pkt 154 tej ustawy w zakresie przychodów ze stosunku służbowego, stosunku pracy, pracy nakładczej, spółdzielczego stosunku pracy, z umów zlecenia, o których mowa w art. 13 pkt 8 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych, zasiłku macierzyńskiego, o którym mowa w ustawie z dnia 25 czerwca 1999 r. o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa, pomniejszone o składki na ubezpieczenia społeczne oraz składki na ubezpieczenia zdrowotne, – przychody wolne od podatku dochodowego na podstawie art. 21 ust. 1 pkt 152 lit. c, pkt 153 lit. c oraz pkt 154 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych z pozarolniczej działalności gospodarczej opodatkowanych według zasad określonych w art. 27 i art. 30c tej ustawy, pomniejszone o składki na ubezpieczenia społeczne oraz składki na ubezpieczenia zdrowotne, – dochody z pozarolniczej działalności gospodarczej opodatkowanej w formie ryczałtu od przychodów ewidencjonowanych, o których mowa w art. 21 ust. 1 pkt 152 lit. c, pkt 153 lit. c i pkt 154 ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych, ustalone na podstawie oświadczenia dotyczącego każdego członka rodziny;
+    - **a)** przychody podlegające opodatkowaniu na zasadach określonych w art. 27, art. 30b, art. 30c, art. 30e i art. 30f ustawy z dnia 26 lipca 1991 r. o podatku dochodowym od osób fizycznych (Dz. U. z 2026 r. poz. 592, 779 i 846), pomniejszone o koszty uzyskania przychodu, należny podatek dochodowy od osób fizycznych, składki na ubezpieczenia społeczne niezaliczone do kosztów uzyskania przychodu oraz składki na ubezpieczenie zdrowotne,
     - **b)** dochód z działalności podlegającej opodatkowaniu na podstawie przepisów o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne,
     - **c)** inne dochody niepodlegające opodatkowaniu na podstawie przepisów o podatku dochodowym od osób fizycznych: – renty określone w przepisach o zaopatrzeniu inwalidów wojennych i wojskowych oraz ich rodzin, – renty wypłacone osobom represjonowanym i członkom ich rodzin, przyznane na zasadach określonych w przepisach o zaopatrzeniu inwalidów wojennych i wojskowych oraz ich rodzin, – świadczenie pieniężne, dodatek kompensacyjny oraz ryczałt energetyczny określone w przepisach o świadczeniu pieniężnym i uprawnieniach przysługujących żołnierzom zastępczej służby wojskowej przymusowo zatrudnianym w kopalniach węgla, kamieniołomach, zakładach rud uranu i batalionach budowlanych, – dodatek kombatancki, ryczałt energetyczny i dodatek kompensacyjny określone w przepisach o kombatantach oraz niektórych osobach będących ofiarami represji wojennych i okresu powojennego, – świadczenie pieniężne określone w przepisach o świadczeniu pieniężnym przysługującym osobom deportowanym do pracy przymusowej oraz osadzonym w obozach pracy przez III Rzeszę Niemiecką lub Związek Socjalistycznych Republik Radzieckich, – ryczałt energetyczny, emerytury i renty otrzymywane przez osoby, które utraciły wzrok w wyniku działań wojennych w latach 1939–1945 lub eksplozji pozostałych po tej wojnie niewypałów i niewybuchów, – renty inwalidzkie z tytułu inwalidztwa wojennego, kwoty zaopatrzenia otrzymywane przez ofiary wojny oraz członków ich rodzin, renty wypadkowe osób, których inwalidztwo powstało w związku z przymusowym pobytem na robotach w III Rzeszy Niemieckiej w latach 1939–1945, otrzymywane z zagranicy, – zasiłki chorobowe określone w przepisach o ubezpieczeniu społecznym rolników oraz w przepisach o systemie ubezpieczeń społecznych, – środki bezzwrotnej pomocy zagranicznej otrzymywane od rządów państw obcych, organizacji międzynarodowych lub międzynarodowych instytucji finansowych, pochodzące ze środków bezzwrotnej pomocy przyznanych na podstawie jednostronnej deklaracji lub umów zawartych z tymi państwami, organizacjami lub instytucjami przez Radę Ministrów, właściwego ministra lub agencje rządowe, w tym również w przypadkach, gdy przekazanie tych środków jest dokonywane za pośrednictwem podmiotu upoważnionego do rozdzielania środków bezzwrotnej pomocy zagranicznej na rzecz podmiotów, którym służyć ma ta pomoc, – należności ze stosunku pracy lub z tytułu stypendium osób fizycznych mających miejsce zamieszkania na terytorium Rzeczypospolitej Polskiej, przebywających czasowo za granicą – w wysokości odpowiadającej równowartości diet z tytułu podróży służbowej poza granicami kraju ustalonych dla pracowników zatrudnionych w państwowych lub samorządowych jednostkach sfery budżetowej na podstawie ustawy z dnia 26 czerwca 1974 r. – Kodeks pracy (Dz. U.
 
@@ -98,11 +98,11 @@ source: pdf
     - **e)** niezdolność do samodzielnej egzystencji orzeczoną na podstawie przepisów o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych lub przepisów o ubezpieczeniu społecznym rolników;
 
 - **22)** zatrudnieniu lub innej pracy zarobkowej – oznacza to wykonywanie pracy na podstawie stosunku pracy, stosunku służbowego, umowy o pracę nakładczą oraz wykonywanie pracy lub świadczenie usług na podstawie umowy agencyjnej, umowy zlecenia, umowy o dzieło albo w okresie członkostwa w rolniczej spółdzielni produkcyjnej, spółdzielni kółek rolniczych lub spółdzielni usług rolniczych, a także prowadzenie pozarolniczej działalności gospodarczej;
-- **23)** utracie dochodu – oznacza to utratę dochodu spowodowaną: poz. 197, 620 i 621) lub art. 36aa ust. 1 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2025 r. poz. 350, 620, 622, 769, 820 i 1083),
+- **23)** utracie dochodu – oznacza to utratę dochodu spowodowaną: poz. 1770) lub art. 36aa ust. 1 ustawy z dnia 13 października 1998 r. o systemie ubezpieczeń społecznych (Dz. U. z 2026 r. poz. 199, 252, 426, 473, 507 i 734),
     - **a)** uzyskaniem prawa do urlopu wychowawczego,
     - **b)** utratą zasiłku lub stypendium dla bezrobotnych,
     - **c)** utratą zatrudnienia lub innej pracy zarobkowej,
-    - **d)** utratą zasiłku przedemerytalnego lub świadczenia przedemerytalnego, nauczycielskiego świadczenia kompensacyjnego, a także emerytury lub renty, renty rodzinnej, renty socjalnej, dodatku dopełniającego, rodzicielskiego świadczenia uzupełniającego, o którym mowa w ustawie z dnia 31 stycznia 2019 r. o rodzicielskim świadczeniu uzupełniającym (Dz. U. z 2022 r. poz. 1051 oraz z 2025 r. poz. 620), lub świadczenia pieniężnego przyznanego na zasadach określonych w ustawie z dnia 8 lutego 2023 r. o świadczeniu pieniężnym przysługującym członkom rodziny funkcjonariuszy lub żołnierzy zawodowych, których śmierć nastąpiła w związku ze służbą albo podjęciem poza służbą czynności ratowania życia lub zdrowia ludzkiego albo mienia (Dz. U. poz. 658),
+    - **d)** utratą zasiłku przedemerytalnego lub świadczenia przedemerytalnego, nauczycielskiego świadczenia kompensacyjnego, a także emerytury lub renty, renty rodzinnej, renty socjalnej, dodatku dopełniającego, rodzicielskiego świadczenia uzupełniającego, o którym mowa w ustawie z dnia 31 stycznia 2019 r. o rodzicielskim świadczeniu uzupełniającym (Dz. U. z 2025 r. poz. 1577), lub świadczenia pieniężnego przyznanego na zasadach określonych w ustawie z dnia 8 lutego 2023 r. o świadczeniu pieniężnym przysługującym członkom rodziny funkcjonariuszy lub żołnierzy zawodowych, których śmierć nastąpiła w związku ze służbą albo podjęciem poza służbą czynności ratowania życia lub zdrowia ludzkiego albo mienia (Dz. U. poz. 658),
     - **e)** (uchylona)
     - **f)** wykreśleniem z rejestru pozarolniczej działalności gospodarczej lub zawieszeniem jej wykonywania w rozumieniu art. 16b ustawy z dnia 20 grudnia 1990 r. o ubezpieczeniu społecznym rolników (Dz. U. z 2025 r.
     - **g)** (uchylona)
@@ -153,7 +153,7 @@ source: pdf
 
 2. W przypadku gdy członkiem rodziny jest dziecko legitymujące się orzeczeniem o niepełnosprawności lub orzeczeniem o umiarkowanym albo o znacznym stopniu niepełnosprawności, zasiłek rodzinny przysługuje, jeżeli dochód rodziny w przeliczeniu na osobę albo dochód osoby uczącej się nie przekracza kwoty 583,00 zł .
 
-3. W przypadku gdy dochód rodziny przekracza kwotę, o której mowa w ust. 1 lub 2, pomnożoną przez liczbę członków danej rodziny o kwotę nie wyższą niż łączna kwota zasiłków rodzinnych wraz z dodatkami przysługujących danej rodzinie w okresie zasiłkowym, na który jest ustalane prawo do tych świadczeń, zasiłek rodzinny wraz z dodatkami przysługuje w kwocie ustalonej zgodnie z ust. 3a.
+3. W przypadku gdy dochód rodziny przekracza kwotę, o której mowa w ust. 1 lub 2, pomnożoną przez liczbę członków danej rodziny o kwotę niewyższą niż łączna kwota zasiłków rodzinnych wraz z dodatkami przysługujących danej rodzinie w okresie zasiłkowym, na który jest ustalane prawo do tych świadczeń, zasiłek rodzinny wraz z dodatkami przysługuje w kwocie ustalonej zgodnie z ust. 3a.
 
 3a. W przypadku przekroczenia kwoty uprawniającej daną rodzinę do zasiłku rodzinnego, o której mowa w ust. 3, zasiłek rodzinny i dodatki do zasiłku rodzinnego przysługują w wysokości różnicy między łączną kwotą zasiłków rodzinnych wraz z dodatkami, o której mowa w ust. 3, a kwotą, o którą został przekroczony dochód rodziny.
 
@@ -183,7 +183,7 @@ source: pdf
 
 7a. W przypadku ustalania dochodu z działalności podlegającej opodatkowaniu na podstawie przepisów o zryczałtowanym podatku dochodowym od niektórych przychodów osiąganych przez osoby fizyczne w roku kalendarzowym poprzedzającym okres zasiłkowy przyjmuje się dochód miesięczny w wysokości 1/12 dochodu ogłaszanego corocznie, w drodze obwieszczenia, przez ministra właściwego do spraw rodziny w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski” w terminie do dnia 1 sierpnia każdego roku.
 
-8. W przypadku ustalania dochodu z gospodarstwa rolnego, przyjmuje się, że z 1 ha przeliczeniowego uzyskuje się dochód miesięczny w wysokości 1/12 dochodu ogłaszanego corocznie w drodze obwieszczenia przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 18 ustawy z dnia 15 listopada 1984 r. o podatku rolnym (Dz. U. z 2024 r. poz. 1176, 1635 i 1757).
+8. W przypadku ustalania dochodu z gospodarstwa rolnego, przyjmuje się, że z 1 ha przeliczeniowego uzyskuje się dochód miesięczny w wysokości 1/12 dochodu ogłaszanego corocznie w drodze obwieszczenia przez Prezesa Głównego Urzędu Statystycznego na podstawie art. 18 ustawy z dnia 15 listopada 1984 r. o podatku rolnym (Dz. U. z 2025 r. poz. 1344 oraz z 2026 r. poz. 875).
 
 8a. Ustalając dochód rodziny uzyskany z gospodarstwa rolnego, do powierzchni gospodarstwa stanowiącego podstawę wymiaru podatku rolnego wlicza się obszary rolne oddane w dzierżawę z wyjątkiem:
 
@@ -206,12 +206,12 @@ source: pdf
 1. Zasiłek rodzinny przysługuje osobom, o których mowa w art. 4 ust. 2 pkt 1 i 2, do ukończenia przez dziecko:
 
 - **1)** 18. roku życia lub
-- **2)** nauki w szkole, jednak nie dłużej niż do ukończenia 21. roku życia, albo
+- **2)** nauki w szkole, jednak niedłużej niż do ukończenia 21. roku życia, albo
 - **3)** 24. roku życia, jeżeli kontynuuje naukę w szkole lub w szkole wyższej i legitymuje się orzeczeniem o umiarkowanym albo znacznym stopniu niepełnosprawności.
 
-1a. Zasiłek rodzinny przysługuje osobie uczącej się w szkole lub w szkole wyższej, jednak nie dłużej niż do ukończenia 24. roku życia.
+1a. Zasiłek rodzinny przysługuje osobie uczącej się w szkole lub w szkole wyższej, jednak niedłużej niż do ukończenia 24. roku życia.
 
-1b. W przypadku ukończenia przez dziecko, o którym mowa w ust. 1 pkt 3, lub osobę, o której mowa w ust. 1a, szkoły wyższej w trakcie ostatniego roku studiów prawo do zasiłku rodzinnego przysługuje do zakończenia tego roku studiów, nie dłużej jednak niż do ukończenia przez dziecko, o którym mowa w ust. 1 pkt 3, lub osobę, o której mowa w ust. 1a, 24. roku życia.
+1b. W przypadku ukończenia przez dziecko, o którym mowa w ust. 1 pkt 3, lub osobę, o której mowa w ust. 1a, szkoły wyższej w trakcie ostatniego roku studiów prawo do zasiłku rodzinnego przysługuje do zakończenia tego roku studiów, niedłużej jednak niż do ukończenia przez dziecko, o którym mowa w ust. 1 pkt 3, lub osobę, o której mowa w ust. 1a, 24. roku życia.
 
 2. Wysokość zasiłku rodzinnego wynosi miesięcznie:
 
@@ -256,7 +256,7 @@ source: pdf
 
 5. (uchylony)
 
-6. Dodatek, o którym mowa w ust. 1, przysługuje, jeżeli kobieta pozostawała pod opieką medyczną nie później niż od 10 tygodnia ciąży do porodu.
+6. Dodatek, o którym mowa w ust. 1, przysługuje, jeżeli kobieta pozostawała pod opieką medyczną niepóźniej niż od 10 tygodnia ciąży do porodu.
 
 7. Pozostawanie pod opieką medyczną potwierdza się zaświadczeniem lekarskim lub zaświadczeniem wystawionym przez położną.
 
@@ -266,7 +266,7 @@ source: pdf
 
 **Art. 10.**
 
-1. Dodatek z tytułu opieki nad dzieckiem w okresie korzystania z urlopu wychowawczego przysługuje matce lub ojcu, opiekunowi faktycznemu dziecka albo opiekunowi prawnemu dziecka, jeżeli dziecko pozostaje pod jego faktyczną opieką, uprawnionemu do urlopu wychowawczego, nie dłużej jednak niż przez okres:
+1. Dodatek z tytułu opieki nad dzieckiem w okresie korzystania z urlopu wychowawczego przysługuje matce lub ojcu, opiekunowi faktycznemu dziecka albo opiekunowi prawnemu dziecka, jeżeli dziecko pozostaje pod jego faktyczną opieką, uprawnionemu do urlopu wychowawczego, niedłużej jednak niż przez okres:
 
 - **1)** 24 miesięcy kalendarzowych;
 - **2)** 36 miesięcy kalendarzowych, jeżeli sprawuje opiekę nad więcej niż jednym dzieckiem urodzonym podczas jednego porodu;
@@ -301,11 +301,11 @@ source: pdf
 
 2. Dodatek przysługuje również osobie uczącej się, jeżeli oboje rodzice osoby uczącej się nie żyją. Przepisy ust. 1 stosuje się odpowiednio.
 
-3. Dodatek przysługuje w wysokości 170,00 zł miesięcznie na dziecko, nie więcej jednak niż 340,00 zł na wszystkie dzieci.
+3. Dodatek przysługuje w wysokości 170,00 zł miesięcznie na dziecko, niewięcej jednak niż 340,00 zł na wszystkie dzieci.
 
-4. W przypadku dziecka legitymującego się orzeczeniem o niepełnosprawności lub orzeczeniem o znacznym stopniu niepełnosprawności kwotę dodatku zwiększa się o 80,00 zł na dziecko, nie więcej jednak niż o 160,00 zł na wszystkie dzieci.
+4. W przypadku dziecka legitymującego się orzeczeniem o niepełnosprawności lub orzeczeniem o znacznym stopniu niepełnosprawności kwotę dodatku zwiększa się o 80,00 zł na dziecko, niewięcej jednak niż o 160,00 zł na wszystkie dzieci.
 
-5. W przypadku gdy dochód rodziny nie przekracza 50 % kwot, o których mowa w art. 5 ust. 1 i 2, kwotę dodatku zwiększa się o 50,00 zł na dziecko, nie więcej jednak niż o 100,00 zł na wszystkie dzieci.
+5. W przypadku gdy dochód rodziny nie przekracza 50 % kwot, o których mowa w art. 5 ust. 1 i 2, kwotę dodatku zwiększa się o 50,00 zł na dziecko, niewięcej jednak niż o 100,00 zł na wszystkie dzieci.
 
 6. W przypadku wyboru dodatku z tytułu samotnego wychowywania dziecka i utraty prawa do zasiłku dla bezrobotnych na skutek upływu ustawowego okresu jego pobierania, dodatek, o którym mowa w ust. 1, nie przysługuje na żadne dziecko w rodzinie.
 
@@ -362,7 +362,7 @@ source: pdf
 
 2. Jednorazowa zapomoga przysługuje matce lub ojcu dziecka, opiekunowi prawnemu albo opiekunowi faktycznemu dziecka, jeżeli dochód rodziny w przeliczeniu na osobę nie przekracza kwoty 1922,00 zł. Przepisy art. 5 ust. 4–4b, 7– 9 i 11 stosuje się odpowiednio.
 
-3. Wniosek o wypłatę jednorazowej zapomogi składa się w terminie 12 miesięcy od dnia narodzin dziecka, a w przypadku gdy wniosek dotyczy dziecka objętego opieką prawną, opieką faktyczną albo dziecka przysposobionego – w terminie 12 miesięcy od dnia objęcia dziecka opieką albo przysposobienia nie później niż do ukończenia przez dziecko 18. roku życia. Wniosek złożony po terminie organ właściwy pozostawia bez rozpoznania.
+3. Wniosek o wypłatę jednorazowej zapomogi składa się w terminie 12 miesięcy od dnia narodzin dziecka, a w przypadku gdy wniosek dotyczy dziecka objętego opieką prawną, opieką faktyczną albo dziecka przysposobionego – w terminie 12 miesięcy od dnia objęcia dziecka opieką albo przysposobienia niepóźniej niż do ukończenia przez dziecko 18. roku życia. Wniosek złożony po terminie organ właściwy pozostawia bez rozpoznania.
 
 4. Jednorazowa zapomoga nie przysługuje, jeżeli:
 
@@ -374,7 +374,7 @@ source: pdf
     - **d)** sąd zobowiązał jedno z rodziców do ponoszenia całkowitych kosztów utrzymania dziecka i nie zobowiązał drugiego z rodziców do świadczenia alimentacyjnego na rzecz tego dziecka,
     - **e)** dziecko, zgodnie z orzeczeniem sądu, jest pod opieką naprzemienną obojga rodziców sprawowaną w porównywalnych i powtarzających się okresach.
 
-5. Zapomoga, o której mowa w ust. 1, przysługuje, jeżeli kobieta pozostawała pod opieką medyczną nie później niż od 10 tygodnia ciąży do porodu.
+5. Zapomoga, o której mowa w ust. 1, przysługuje, jeżeli kobieta pozostawała pod opieką medyczną niepóźniej niż od 10 tygodnia ciąży do porodu.
 
 6. Pozostawanie pod opieką medyczną potwierdza się zaświadczeniem lekarskim lub zaświadczeniem wystawionym przez położną. Przepisy wydane na podstawie art. 9 ust. 8 stosuje się odpowiednio.
 
@@ -417,8 +417,7 @@ source: pdf
 1. Świadczenie pielęgnacyjne przysługuje:
 
 - **1)** matce albo ojcu,
-- **2)** innym osobom, na których zgodnie z przepisami ustawy z dnia 25 lutego 1964 r. – Kodeks rodzinny i opiekuńczy (Dz. U. z 2023 r. poz. 2809 oraz z 2025 r. poz.
-- **897)** ciąży obowiązek alimentacyjny, a także małżonkom,
+- **2)** innym osobom, na których zgodnie z przepisami ustawy z dnia 25 lutego 1964 r. – Kodeks rodzinny i opiekuńczy (Dz. U. z 2026 r. poz. 236) ciąży obowiązek alimentacyjny, a także małżonkom,
 - **3)** opiekunowi faktycznemu dziecka,
 - **4)** rodzinie zastępczej, osobie prowadzącej rodzinny dom dziecka, dyrektorowi placówki opiekuńczo-wychowawczej, dyrektorowi regionalnej placówki opiekuńczo-terapeutycznej albo dyrektorowi interwencyjnego ośrodka preadopcyjnego – jeżeli sprawują opiekę nad osobą w wieku do ukończenia 18. roku życia legitymującą się orzeczeniem o znacznym stopniu niepełnosprawności albo orzeczeniem o niepełnosprawności łącznie ze wskazaniami: konieczności stałej lub długotrwałej opieki lub pomocy innej osoby w związku ze znacznie ograniczoną możliwością samodzielnej egzystencji oraz konieczności stałego współudziału na co dzień opiekuna dziecka w procesie jego leczenia, rehabilitacji i edukacji.
 
@@ -452,7 +451,7 @@ source: pdf
 
 6. Zarejestrowanie w powiatowym urzędzie pracy jako osoba poszukująca pracy lub posiadanie statusu bezrobotnego nie ma wpływu na uprawnienie do świadczenia pielęgnacyjnego.
 
-**Art. 17a.** W przypadku gdy ośrodek pomocy społecznej, a w przypadku przekształcenia ośrodka pomocy społecznej w centrum usług społecznych na podstawie przepisów ustawy z dnia 19 lipca 2019 r. o realizowaniu usług społecznych przez centrum usług społecznych (Dz. U. poz. 1818 oraz z 2025 r. poz. 620) – centrum usług społecznych, przekazały organowi właściwemu informację, że osoba uprawniona lub jej przedstawiciel marnotrawią wypłacane jej świadczenia rodzinne lub wydatkują je niezgodnie z przeznaczeniem, organ właściwy przekazuje należne osobie świadczenia rodzinne w całości lub w części w formie rzeczowej lub w formie opłacania usług.
+**Art. 17a.** W przypadku gdy ośrodek pomocy społecznej, a w przypadku przekształcenia ośrodka pomocy społecznej w centrum usług społecznych na podstawie przepisów ustawy z dnia 19 lipca 2019 r. o realizowaniu usług społecznych przez centrum usług społecznych (Dz. U. z 2026 r. poz. 165 i 912) – centrum usług społecznych, przekazały organowi właściwemu informację, że osoba uprawniona lub jej przedstawiciel marnotrawią wypłacane jej świadczenia rodzinne lub wydatkują je niezgodnie z przeznaczeniem, organ właściwy przekazuje należne osobie świadczenia rodzinne w całości lub w części w formie rzeczowej lub w formie opłacania usług.
 
 **Art. 17b.** (uchylony)
 
@@ -483,13 +482,13 @@ source: pdf
 
 3a. W przypadku urodzenia dziecka:
 
-- **1)** przed ukończeniem 28. tygodnia ciąży lub z masą urodzeniową nie większą niż 1000 g okresy, o których mowa w ust. 3, ulegają wydłużeniu o tydzień za każdy tydzień pobytu dziecka w szpitalu do upływu 15. tygodnia po porodzie;
+- **1)** przed ukończeniem 28. tygodnia ciąży lub z masą urodzeniową niewiększą niż 1000 g okresy, o których mowa w ust. 3, ulegają wydłużeniu o tydzień za każdy tydzień pobytu dziecka w szpitalu do upływu 15. tygodnia po porodzie;
 - **2)** po ukończeniu 28. tygodnia ciąży i przed ukończeniem 37. tygodnia ciąży i z masą urodzeniową większą niż 1000 g okresy, o których mowa w ust. 3, ulegają wydłużeniu o tydzień za każdy tydzień pobytu dziecka w szpitalu do upływu 8. tygodnia po porodzie;
 - **3)** po ukończeniu 37. tygodnia ciąży i jego pobytu w szpitalu, pod warunkiem że pobyt dziecka w szpitalu po porodzie będzie wynosił co najmniej 2 kolejne dni, przy czym pierwszy z tych dni będzie przypadał w okresie od 5. do 28. dnia po porodzie, okresy, o których mowa w ust. 3, ulegają wydłużeniu o tydzień za każdy tydzień pobytu dziecka w szpitalu w okresie od 5. dnia do upływu 8. tygodnia po porodzie.
 
 3b. Okres wydłużenia, o którym mowa w ust. 3a, potwierdza się na podstawie zaświadczenia wydanego przez szpital, w którym przebywało dziecko. Zaświadczenie zawiera informacje o okresie pobytu dziecka w szpitalu oraz o urodzeniu dziecka:
 
-- **1)** przed ukończeniem 28. tygodnia ciąży lub z masą urodzeniową nie większą niż 1000 g;
+- **1)** przed ukończeniem 28. tygodnia ciąży lub z masą urodzeniową niewiększą niż 1000 g;
 - **2)** po ukończeniu 28. tygodnia ciąży i przed ukończeniem 37. tygodnia ciąży i z masą urodzeniową większą niż 1000 g;
 - **3)** po ukończeniu 37. tygodnia ciąży.
 
@@ -504,13 +503,13 @@ source: pdf
 4. Świadczenie rodzicielskie przysługuje od dnia:
 
 - **1)** porodu – w przypadku osób, o których mowa w ust. 1 pkt 1;
-- **2)** objęcia dziecka opieką, nie dłużej niż do ukończenia przez dziecko 14. roku życia – w przypadku osoby, o której mowa w ust. 1 pkt 2;
-- **2a)** objęcia dziecka opieką, nie dłużej niż do ukończenia przez dziecko 7. roku życia, a w przypadku dziecka, wobec którego podjęto decyzję o odroczeniu obowiązku szkolnego, nie dłużej niż do ukończenia przez nie 10. roku życia – w przypadku osoby, o której mowa w ust. 1 pkt 3;
-- **3)** przysposobienia dziecka, nie dłużej niż do ukończenia przez dziecko 14. roku życia – w przypadku osoby, o której mowa w ust. 1 pkt 4.
+- **2)** objęcia dziecka opieką, niedłużej niż do ukończenia przez dziecko 14. roku życia – w przypadku osoby, o której mowa w ust. 1 pkt 2;
+- **2a)** objęcia dziecka opieką, niedłużej niż do ukończenia przez dziecko 7. roku życia, a w przypadku dziecka, wobec którego podjęto decyzję o odroczeniu obowiązku szkolnego, niedłużej niż do ukończenia przez nie 10. roku życia – w przypadku osoby, o której mowa w ust. 1 pkt 3;
+- **3)** przysposobienia dziecka, niedłużej niż do ukończenia przez dziecko 14. roku życia – w przypadku osoby, o której mowa w ust. 1 pkt 4.
 
 5. Świadczenie rodzicielskie przysługuje w wysokości 1000,00 zł miesięcznie, z uwzględnieniem ust. 6.
 
-6. W razie urodzenia dziecka przez kobietę pobierającą zasiłek dla bezrobotnych w okresie, o którym mowa w art. 225 ust. 1 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia (Dz. U. poz. 620), lub w ciągu 30 dni po jego zakończeniu, lub w okresie przedłużenia zasiłku dla bezrobotnych na podstawie art. 225 ust. 2 tej ustawy, świadczenie rodzicielskie przysługuje jednemu z rodziców w wysokości różnicy między kwotą świadczenia rodzicielskiego a kwotą pobieranego przez kobietę zasiłku dla bezrobotnych pomniejszonego o zaliczkę na podatek dochodowy od osób fizycznych.
+6. W razie urodzenia dziecka przez kobietę pobierającą zasiłek dla bezrobotnych w okresie, o którym mowa w art. 225 ust. 1 ustawy z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia (Dz. U. poz. 620, 1746 i 1794 oraz z 2026 r. poz. 451, 507 i 734), lub w ciągu 30 dni po jego zakończeniu, lub w okresie przedłużenia zasiłku dla bezrobotnych na podstawie art. 225 ust. 2 tej ustawy, świadczenie rodzicielskie przysługuje jednemu z rodziców w wysokości różnicy między kwotą świadczenia rodzicielskiego a kwotą pobieranego przez kobietę zasiłku dla bezrobotnych pomniejszonego o zaliczkę na podatek dochodowy od osób fizycznych.
 
 7. Kwotę świadczenia rodzicielskiego przysługującą za niepełny miesiąc ustala się, dzieląc kwotę świadczenia przez liczbę wszystkich dni kalendarzowych w tym miesiącu, a otrzymaną kwotę mnoży się przez liczbę dni kalendarzowych, za które świadczenie przysługuje. Kwotę świadczenia przysługującą za niepełny miesiąc zaokrągla się do 10 groszy w górę.
 
@@ -551,7 +550,7 @@ source: pdf
 
 3. (uchylony)
 
-4. W przypadku gdy Rada Dialogu Społecznego nie uzgodni w terminie, o którym mowa w ust. 2, wysokości kwot, o których mowa w art. 5 ust. 1 i 2 oraz w art. 15b ust. 2, oraz wysokości świadczeń rodzinnych, z wyłączeniem wysokości świadczenia pielęgnacyjnego, Rada Ministrów określi, w drodze rozporządzenia, kwoty, o których mowa w art. 5 ust. 1 i 2 oraz w art. 15b ust. 2, oraz wysokość świadczeń rodzinnych, z wyłączeniem wysokości świadczenia pielęgnacyjnego, w terminie do dnia 15 sierpnia danego roku, na poziomie nie niższym niż wynika to z propozycji, o których mowa w ust. 1 pkt 1 i 2.
+4. W przypadku gdy Rada Dialogu Społecznego nie uzgodni w terminie, o którym mowa w ust. 2, wysokości kwot, o których mowa w art. 5 ust. 1 i 2 oraz w art. 15b ust. 2, oraz wysokości świadczeń rodzinnych, z wyłączeniem wysokości świadczenia pielęgnacyjnego, Rada Ministrów określi, w drodze rozporządzenia, kwoty, o których mowa w art. 5 ust. 1 i 2 oraz w art. 15b ust. 2, oraz wysokość świadczeń rodzinnych, z wyłączeniem wysokości świadczenia pielęgnacyjnego, w terminie do dnia 15 sierpnia danego roku, na poziomie nieniższym niż wynika to z propozycji, o których mowa w ust. 1 pkt 1 i 2.
 
 5. Wysokość kwot, o których mowa w art. 5 ust. 1 i 2 oraz w art. 15b ust. 2, oraz wysokość świadczeń rodzinnych, z wyłączeniem wysokości świadczenia pielęgnacyjnego, ogłasza się w Dzienniku Urzędowym Rzeczypospolitej Polskiej „Monitor Polski”, w drodze obwieszczenia Prezesa Rady Ministrów, w terminie do dnia 15 sierpnia roku, w którym przeprowadza się weryfikację.
 
@@ -622,7 +621,7 @@ source: pdf
 
 3. Minister właściwy do spraw rodziny monitoruje realizację świadczeń rodzinnych przez pozyskiwanie informacji niezbędnych do ustalenia prawa do świadczeń rodzinnych, o którym mowa w art. 23b ust. 6, oraz przekazywanie tych informacji organom właściwym oraz wojewodom.
 
-4. Wojewoda przekazuje ministrowi właściwemu do spraw rodziny w terminie do dnia 31 stycznia informację o realizacji w roku poprzednim kontroli realizacji świadczeń rodzinnych prowadzonej na podstawie ustawy z dnia 15 lipca 2011 r. o kontroli w administracji rządowej (Dz. U. z 2020 r. poz. 224) wraz z jej wynikami i oceną, zawierającą w szczególności ocenę poprawności merytorycznej i formalnej zadań objętych kontrolą.
+4. Wojewoda przekazuje ministrowi właściwemu do spraw rodziny w terminie do dnia 31 stycznia informację o realizacji w roku poprzednim kontroli realizacji świadczeń rodzinnych prowadzonej na podstawie ustawy z dnia 15 lipca 2011 r. o kontroli w administracji rządowej (Dz. U. z 2026 r. poz. 158) wraz z jej wynikami i oceną, zawierającą w szczególności ocenę poprawności merytorycznej i formalnej zadań objętych kontrolą.
 
 #### Rozdział 6 Postępowanie w sprawach przyznawania i wypłacania świadczeń rodzinnych
 
@@ -665,14 +664,14 @@ source: pdf
 - **3)** zaświadczenia lub oświadczenia oraz dowody niezbędne do ustalenia prawa do świadczeń rodzinnych:
     - **a)** prawomocne orzeczenie sądu rodzinnego stwierdzające przysposobienie lub zaświadczenie sądu rodzinnego lub ośrodka adopcyjnego o prowadzonym postępowaniu sądowym w sprawie o przysposobienie dziecka,
     - **b)** prawomocne orzeczenie sądu orzekające rozwód lub separację,
-    - **c)** orzeczenie sądu rodzinnego o ustaleniu opiekuna prawnego dziecka, ca) zaświadczenie odpowiednio organizatora rodzinnej pieczy zastępczej, powiatowego centrum pomocy rodzinie albo podmiotu, o którym mowa w art. 190 ustawy z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej (Dz. U. z 2025 r. poz. 49), o umieszczeniu dziecka w rodzinie zastępczej, rodzinnym domu dziecka, placówce opiekuńczo-wychowawczej, regionalnej placówce opiekuńczo-terapeutycznej albo interwencyjnym ośrodku preadopcyjnym, wraz z datą umieszczenia – w przypadku gdy wnioskodawcą jest rodzina zastępcza, osoba prowadząca rodzinny dom dziecka, dyrektor placówki opiekuńczo-wychowawczej, dyrektor regionalnej placówki opiekuńczo-terapeutycznej albo dyrektor interwencyjnego ośrodka preadopcyjnego,
+    - **c)** orzeczenie sądu rodzinnego o ustaleniu opiekuna prawnego dziecka, ca) zaświadczenie odpowiednio organizatora rodzinnej pieczy zastępczej, powiatowego centrum pomocy rodzinie albo podmiotu, o którym mowa w art. 190 ustawy z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej (Dz. U. z 2026 r. poz. 980), o umieszczeniu dziecka w rodzinie zastępczej, rodzinnym domu dziecka, placówce opiekuńczo-wychowawczej, regionalnej placówce opiekuńczo-terapeutycznej albo interwencyjnym ośrodku preadopcyjnym, wraz z datą umieszczenia – w przypadku gdy wnioskodawcą jest rodzina zastępcza, osoba prowadząca rodzinny dom dziecka, dyrektor placówki opiekuńczo-wychowawczej, dyrektor regionalnej placówki opiekuńczo-terapeutycznej albo dyrektor interwencyjnego ośrodka preadopcyjnego,
     - **d)** oświadczenie o uczęszczaniu dziecka lub osoby uczącej się do szkoły lub szkoły wyższej,
     - **e)** zaświadczenie pracodawcy albo oświadczenie o okresie, na który został udzielony urlop wychowawczy, oraz o okresach zatrudnienia, ea) zaświadczenie, o którym mowa w art. 17c ust. 3b,
     - **f)** inne dokumenty potwierdzające spełnianie warunków do przyznania lub ustalenia wysokości świadczenia rodzinnego będącego przedmiotem wniosku.
 
-4a. (uchylony) 4aa. Jeżeli w stosunku do osoby ubiegającej się lub pobierającej świadczenie pielęgnacyjne wystąpią wątpliwości dotyczące sprawowania opieki, o której mowa w art. 17 ust. 1, organ właściwy oraz wojewoda mogą zwrócić się do kierownika ośrodka pomocy społecznej, a w przypadku przekształcenia ośrodka pomocy społecznej w centrum usług społecznych na podstawie przepisów ustawy z dnia 19 lipca 2019 r. o realizowaniu usług społecznych przez centrum usług społecznych – do dyrektora centrum usług społecznych, o przeprowadzenie rodzinnego wywiadu środowiskowego, o którym mowa w ustawie z dnia 12 marca 2004 r. o pomocy społecznej (Dz. U. z 2024 r. poz. 1283 i 1572 oraz z 2025 r. poz. 620 i 718), w celu weryfikacji tych wątpliwości.
+4a. (uchylony) 4aa. Jeżeli w stosunku do osoby ubiegającej się lub pobierającej świadczenie pielęgnacyjne wystąpią wątpliwości dotyczące sprawowania opieki, o której mowa w art. 17 ust. 1, organ właściwy oraz wojewoda mogą zwrócić się do kierownika ośrodka pomocy społecznej, a w przypadku przekształcenia ośrodka pomocy społecznej w centrum usług społecznych na podstawie przepisów ustawy z dnia 19 lipca 2019 r. o realizowaniu usług społecznych przez centrum usług społecznych – do dyrektora centrum usług społecznych, o przeprowadzenie rodzinnego wywiadu środowiskowego, o którym mowa w ustawie z dnia 12 marca 2004 r. o pomocy społecznej (Dz. U. z 2026 r. poz. 639, 974 i 986), w celu weryfikacji tych wątpliwości.
 
-4b. W przypadku, o którym mowa w ust. 4aa, organ właściwy oraz wojewoda mogą wystąpić do ośrodka pomocy społecznej, a w przypadku przekształcenia ośrodka pomocy społecznej w centrum usług społecznych na podstawie przepisów ustawy z dnia 19 lipca 2019 r. o realizowaniu usług społecznych przez centrum usług społecznych – do centrum usług społecznych, o udzielenie informacji o okolicznościach dotyczących sprawowania opieki, o której mowa w art. 17 ust. 1, jeżeli okoliczności te zostały ustalone w rodzinnym wywiadzie środowiskowym przeprowadzonym nie wcześniej niż 3 miesiące przed dniem otrzymania przez ośrodek pomocy społecznej albo centrum usług społecznych wniosku o udzielenie informacji.
+4b. W przypadku, o którym mowa w ust. 4aa, organ właściwy oraz wojewoda mogą wystąpić do ośrodka pomocy społecznej, a w przypadku przekształcenia ośrodka pomocy społecznej w centrum usług społecznych na podstawie przepisów ustawy z dnia 19 lipca 2019 r. o realizowaniu usług społecznych przez centrum usług społecznych – do centrum usług społecznych, o udzielenie informacji o okolicznościach dotyczących sprawowania opieki, o której mowa w art. 17 ust. 1, jeżeli okoliczności te zostały ustalone w rodzinnym wywiadzie środowiskowym przeprowadzonym niewcześniej niż 3 miesiące przed dniem otrzymania przez ośrodek pomocy społecznej albo centrum usług społecznych wniosku o udzielenie informacji.
 
 4c. Przepis ust. 4b stosuje się odpowiednio w przypadku, gdy:
 
@@ -710,13 +709,13 @@ source: pdf
 - **2)** wymagania standaryzujące w zakresie bezpieczeństwa, wydajności i rozwoju systemu,
 - **3)** sposób postępowania w zakresie stwierdzania zgodności oprogramowania z opisem systemu – mając na uwadze zapewnienie spójności systemów teleinformatycznych stosowanych w urzędach administracji publicznej do realizacji zadań w zakresie świadczeń rodzinnych, w szczególności w zakresie jednorodności zakresu i rodzaju danych, która umożliwi ich scalanie w zbiór centralny, a także zachowanie zgodności z minimalnymi wymogami i sposobem stwierdzania zgodności oprogramowania, określonymi na podstawie ustawy z dnia 17 lutego 2005 r. o informatyzacji działalności podmiotów realizujących zadania publiczne.
 
-6a. Minister właściwy do spraw rodziny jest obowiązany do utworzenia i prowadzenia systemu teleinformatycznego umożliwiającego ubieganie się o świadczenia rodzinne drogą elektroniczną oraz zapewnienia funkcjonowania tego systemu. Uwierzytelnianie użytkowników w systemie teleinformatycznym wymaga użycia profilu zaufanego, profilu osobistego, innego środka identyfikacji elektronicznej wydanego w systemie identyfikacji elektronicznej przyłączonym do węzła krajowego identyfikacji elektronicznej, o którym mowa w art. 21a ust. 1 pkt 2 lit. a ustawy z dnia 5 września 2016 r. o usługach zaufania oraz identyfikacji elektronicznej (Dz. U. z 2024 r. poz. 1725), adekwatnie do poziomu bezpieczeństwa środka identyfikacji elektronicznej wymaganego dla usług świadczonych w tym systemie, danych weryfikowanych za pomocą kwalifikowanego certyfikatu podpisu elektronicznego, jeżeli te dane pozwalają na identyfikację i uwierzytelnienie wymagane w celu realizacji usługi online, albo innych technologii, jeżeli zostaną udostępnione w tym systemie.
+6a. Minister właściwy do spraw rodziny jest obowiązany do utworzenia i prowadzenia systemu teleinformatycznego umożliwiającego ubieganie się o świadczenia rodzinne drogą elektroniczną oraz zapewnienia funkcjonowania tego systemu. Uwierzytelnianie użytkowników w systemie teleinformatycznym wymaga użycia profilu zaufanego, profilu osobistego, innego środka identyfikacji elektronicznej wydanego w systemie identyfikacji elektronicznej przyłączonym do węzła krajowego identyfikacji elektronicznej, o którym mowa w art. 21a ust. 1 pkt 2 lit. a ustawy z dnia 5 września 2016 r. o usługach zaufania oraz identyfikacji elektronicznej (Dz. U. z 2024 r. poz. 1725 oraz z 2026 r. poz. 252), adekwatnie do poziomu bezpieczeństwa środka identyfikacji elektronicznej wymaganego dla usług świadczonych w tym systemie, danych weryfikowanych za pomocą kwalifikowanego certyfikatu podpisu elektronicznego, jeżeli te dane pozwalają na identyfikację i uwierzytelnienie wymagane w celu realizacji usługi online, albo innych technologii, jeżeli zostaną udostępnione w tym systemie.
 
 7. Organy właściwe do realizacji ustawy używają oprogramowania, które jest zgodne z wymaganiami określonymi w przepisach wydanych na podstawie ust. 6. Wojewoda oraz minister właściwy do spraw zabezpieczenia społecznego realizują ustawę za pomocą systemu teleinformatycznego udostępnionego nieodpłatnie przez ministra właściwego do spraw rodziny.
 
 8. Minister właściwy do spraw rodziny jest obowiązany utworzyć rejestr centralny obejmujący następujące informacje gromadzone na podstawie przepisów ustawy przez organy właściwe i wojewodów podczas realizacji zadań w zakresie świadczeń rodzinnych:
 
-- **1)** dane dotyczące osób pobierających świadczenia rodzinne, osób ubiegających się o świadczenia rodzinne oraz członków ich rodzin: poz. 152, 858, 1572 i 1933 oraz z 2025 r. poz. 1019), okresie uczęszczania, typie lub rodzaju instytucji oraz nazwie i adresie siedziby instytucji, do której dziecko lub osoba ucząca się uczęszcza, ja) orzeczenie o niepełnosprawności lub o stopniu niepełnosprawności, jb) informacje o prawie do świadczeń opieki zdrowotnej, jc) informacje o rozliczaniu się z podatku dochodowego od osób fizycznych, jd) informacje o uczęszczaniu dziecka lub osoby uczącej się do szkoły wyższej, okresie uczęszczania oraz nazwie i adresie siedziby szkoły wyższej, do której dziecko lub osoba ucząca się uczęszcza, je) informacje o pobieraniu dodatku pielęgnacyjnego,
+- **1)** dane dotyczące osób pobierających świadczenia rodzinne, osób ubiegających się o świadczenia rodzinne oraz członków ich rodzin: poz. 803), okresie uczęszczania, typie lub rodzaju instytucji oraz nazwie i adresie siedziby instytucji, do której dziecko lub osoba ucząca się uczęszcza, ja) orzeczenie o niepełnosprawności lub o stopniu niepełnosprawności, jb) informacje o prawie do świadczeń opieki zdrowotnej, jc) informacje o rozliczaniu się z podatku dochodowego od osób fizycznych, jd) informacje o uczęszczaniu dziecka lub osoby uczącej się do szkoły wyższej, okresie uczęszczania oraz nazwie i adresie siedziby szkoły wyższej, do której dziecko lub osoba ucząca się uczęszcza, je) informacje o pobieraniu dodatku pielęgnacyjnego,
     - **a)** imię i nazwisko,
     - **b)** datę urodzenia,
     - **c)** adres miejsca zamieszkania lub pobytu,
@@ -726,7 +725,7 @@ source: pdf
     - **g)** stan cywilny,
     - **h)** obywatelstwo,
     - **i)** stopień pokrewieństwa z członkami rodziny,
-    - **j)** informacje o uczęszczaniu dziecka lub osoby uczącej się do szkół i placówek oświatowych, o których mowa w art. 3 ust. 1 pkt 1 ustawy z dnia 15 kwietnia 2011 r. o systemie informacji oświatowej (Dz. U. z 2024 r.
+    - **j)** informacje o uczęszczaniu dziecka lub osoby uczącej się do szkół i placówek oświatowych, o których mowa w art. 3 ust. 1 pkt 1 ustawy z dnia 15 kwietnia 2011 r. o systemie informacji oświatowej (Dz. U. z 2026 r.
     - **k)** liczbę, rodzaj i wysokość wypłaconych świadczeń,
     - **l)** płeć,
     - **m)** dochody,
@@ -742,11 +741,11 @@ source: pdf
 10. Informacje zawarte w rejestrze centralnym, o którym mowa w ust. 8, udostępnia się, w zakresie niezbędnym do realizacji ich zadań ustawowych, następującym podmiotom:
 
 - **1)** organowi właściwemu i wojewodzie – w celu weryfikacji danych dotyczących osób ubiegających się o świadczenia rodzinne, osób pobierających świadczenia rodzinne oraz członków ich rodzin;
-- **2)** organowi właściwemu dłużnika, o którym mowa w art. 2 pkt 9 ustawy z dnia 7 września 2007 r. o pomocy osobom uprawnionym do alimentów (Dz. U. z 2025 r. poz. 438 i 620), i organowi właściwemu wierzyciela, o którym mowa w art. 2 pkt 10 tej ustawy – w celu weryfikacji danych dotyczących osób ubiegających się o świadczenia z funduszu alimentacyjnego, osób pobierających świadczenia z funduszu alimentacyjnego i członków ich rodzin oraz danych dotyczących dłużników alimentacyjnych;
+- **2)** organowi właściwemu dłużnika, o którym mowa w art. 2 pkt 9 ustawy z dnia 7 września 2007 r. o pomocy osobom uprawnionym do alimentów (Dz. U. z 2026 r. poz. 79), i organowi właściwemu wierzyciela, o którym mowa w art. 2 pkt 10 tej ustawy – w celu weryfikacji danych dotyczących osób ubiegających się o świadczenia z funduszu alimentacyjnego, osób pobierających świadczenia z funduszu alimentacyjnego i członków ich rodzin oraz danych dotyczących dłużników alimentacyjnych;
 - **3)** jednostkom organizacyjnym pomocy społecznej prowadzonym przez jednostki samorządu terytorialnego – w celu weryfikacji danych dotyczących osób ubiegających się o świadczenia z pomocy społecznej, osób pobierających świadczenia z pomocy społecznej oraz członków ich rodzin;
 - **4)** powiatowym i wojewódzkim zespołom do spraw orzekania o niepełnosprawności – w celu weryfikacji danych dotyczących osób ubiegających się o wydanie orzeczenia o niepełnosprawności lub o stopniu niepełnosprawności i osób posiadających orzeczenie o niepełnosprawności lub o stopniu niepełnosprawności;
 - **4a)** (uchylony)
-- **5)** Zakładowi Ubezpieczeń Społecznych – w celu weryfikacji danych dotyczących osób ubiegających się o świadczenie wychowawcze, o którym mowa w ustawie z dnia 11 lutego 2016 r. o pomocy państwa w wychowywaniu dzieci (Dz. U. z 2024 r. poz. 1576 oraz z 2025 r. poz. 619), osób pobierających to świadczenie oraz członków ich rodzin;
+- **5)** Zakładowi Ubezpieczeń Społecznych – w celu weryfikacji danych dotyczących osób ubiegających się o świadczenie wychowawcze, o którym mowa w ustawie z dnia 11 lutego 2016 r. o pomocy państwa w wychowywaniu dzieci (Dz. U. z 2026 r. poz. 508), osób pobierających to świadczenie oraz członków ich rodzin;
 - **6)** organowi realizującemu świadczenie dobry start – w celu weryfikacji danych dotyczących osób ubiegających się o to świadczenie, osób pobierających to świadczenie oraz członków ich rodzin;
 - **7)** ministrowi właściwemu do spraw pracy – w celu weryfikacji danych dotyczących osób ubiegających się o status bezrobotnego lub zasiłek dla bezrobotnych.
 
@@ -762,7 +761,7 @@ source: pdf
 
 14. Minister właściwy do spraw rodziny udostępnia ministrowi właściwemu do spraw finansów publicznych, na jego żądanie, dane, o których mowa w ust. 8, w celu niezbędnym do wykonywania zadań analitycznych. Minister właściwy do spraw finansów publicznych dokonuje pseudonimizacji udostępnionych danych.
 
-15. Minister właściwy do spraw informatyzacji po otrzymaniu od ministra właściwego do spraw rodziny informacji dotyczących osób uprawnionych do świadczeń rodzinnych i członków ich rodzin niezwłocznie przekazuje posiadane dane z rejestru PESEL w zakresie określonym w ust. 8 pkt 1 lit. q oraz informacje, o których mowa w art. 8 pkt 26 ustawy z dnia 24 września 2010 r. o ewidencji ludności (Dz. U. z 2025 r. poz. 274 i 1006).
+15. Minister właściwy do spraw informatyzacji po otrzymaniu od ministra właściwego do spraw rodziny informacji dotyczących osób uprawnionych do świadczeń rodzinnych i członków ich rodzin niezwłocznie przekazuje posiadane dane z rejestru PESEL w zakresie określonym w ust. 8 pkt 1 lit. q oraz informacje, o których mowa w art. 8 pkt 26 ustawy z dnia 24 września 2010 r. o ewidencji ludności.
 
 **Art. 23a.**
 
@@ -828,7 +827,7 @@ source: pdf
 - **2)** danych, o których mowa w art. 23 ust. 8 pkt 1 lit. a, b, e, ea, g, h, j, jb, jc, je, l oraz q;
 - **3)** informacji o wysokości składek na ubezpieczenie zdrowotne, w tym informacji o wysokości składek od poszczególnych płatników i okresach opłacania przez nich tych składek;
 - **4)** zaświadczenia lub informacji o zgłoszeniu do ubezpieczeń społecznych;
-- **5)** informacji o legitymowaniu się odpowiednim orzeczeniem wydanym na podstawie przepisów ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2025 r. poz. 913), obejmującej następujące dane:
+- **5)** informacji o legitymowaniu się odpowiednim orzeczeniem wydanym na podstawie przepisów ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych (Dz. U. z 2026 r. poz. 884), obejmującej następujące dane:
     - **a)** datę i rodzaj wydanego orzeczenia,
     - **b)** wskazania, o których mowa w art. 6b ust. 3 pkt 7 i 8 ustawy z dnia 27 sierpnia 1997 r. o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych,
     - **c)** datę powstania niepełnosprawności lub stopnia niepełnosprawności,
@@ -870,7 +869,7 @@ source: pdf
 
 2a. Jeżeli w okresie trzech miesięcy, licząc od dnia wydania orzeczenia o niepełnosprawności lub orzeczenia o stopniu niepełnosprawności, zostanie złożony wniosek o ustalenie prawa do świadczenia uzależnionego od niepełnosprawności, prawo to ustala się począwszy od miesiąca, w którym złożono wniosek o ustalenie niepełnosprawności lub stopnia niepełnosprawności.
 
-3. W przypadku ustalania prawa do świadczeń rodzinnych uzależnionych od niepełnosprawności osoby, prawo do świadczeń rodzinnych ustala się na okres zasiłkowy, chyba że orzeczenie o niepełnosprawności lub orzeczenie o stopniu niepełnosprawności zostało wydane na czas określony. W tym przypadku prawo do świadczeń rodzinnych ustala się do ostatniego dnia miesiąca, w którym upływa termin ważności orzeczenia, nie dłużej jednak niż do końca okresu zasiłkowego.
+3. W przypadku ustalania prawa do świadczeń rodzinnych uzależnionych od niepełnosprawności osoby, prawo do świadczeń rodzinnych ustala się na okres zasiłkowy, chyba że orzeczenie o niepełnosprawności lub orzeczenie o stopniu niepełnosprawności zostało wydane na czas określony. W tym przypadku prawo do świadczeń rodzinnych ustala się do ostatniego dnia miesiąca, w którym upływa termin ważności orzeczenia, niedłużej jednak niż do końca okresu zasiłkowego.
 
 3a. (uchylony) 3b. (uchylony)
 
@@ -878,7 +877,7 @@ source: pdf
 
 5. Zasiłek rodzinny przysługuje za wrzesień, jeżeli dziecko lub osoba ucząca się legitymujące się orzeczeniem o umiarkowanym lub znacznym stopniu niepełnosprawności po ukończeniu nauki w szkole zostały przyjęte, w tym samym roku kalendarzowym, do szkoły wyższej.
 
-6. W razie utraty dochodu prawo do świadczeń rodzinnych ustala się od pierwszego miesiąca następującego po miesiącu, w którym nastąpiła utrata dochodu, nie wcześniej jednak niż od miesiąca złożenia wniosku.
+6. W razie utraty dochodu prawo do świadczeń rodzinnych ustala się od pierwszego miesiąca następującego po miesiącu, w którym nastąpiła utrata dochodu, niewcześniej jednak niż od miesiąca złożenia wniosku.
 
 6a. W przypadku przyznania świadczeń rodzinnych po uwzględnieniu utraty dochodu z tytułu zatrudnienia lub innej pracy zarobkowej lub dochodu z pozarolniczej działalności gospodarczej, po upływie 3 miesięcy, licząc od dnia utraty dochodu, ustalone prawo do świadczeń rodzinnych weryfikuje się z uwzględnieniem art. 5 ust.
 
@@ -886,7 +885,7 @@ source: pdf
 
 7. W przypadku gdy uzyskanie dochodu powoduje utratę prawa do świadczeń rodzinnych lub obniżenie ich wysokości, świadczenia nie przysługują lub przysługują w niższej wysokości od miesiąca następującego po pierwszym miesiącu od miesiąca, w którym nastąpiło uzyskanie dochodu.
 
-9. Prawo do świadczenia rodzicielskiego ustala się, począwszy od miesiąca urodzenia lub przysposobienia dziecka, a w przypadku osób, o których mowa w art. 17c ust. 1 pkt 2 i 3, od miesiąca objęcia dziecka opieką, jeżeli wniosek o ustalenie prawa do świadczenia rodzicielskiego został złożony w terminie 3 miesięcy, licząc od dnia urodzenia lub przysposobienia dziecka, a w przypadku osób, o których mowa w art. 17c ust. 1 pkt 2 i 3, od dnia objęcia dziecka opieką. W przypadku złożenia wniosku po terminie, nie później jednak niż w okresach, o których mowa w art. 17c ust. 3, prawo do świadczenia rodzicielskiego ustala się, począwszy od miesiąca, w którym wpłynął wniosek.
+9. Prawo do świadczenia rodzicielskiego ustala się, począwszy od miesiąca urodzenia lub przysposobienia dziecka, a w przypadku osób, o których mowa w art. 17c ust. 1 pkt 2 i 3, od miesiąca objęcia dziecka opieką, jeżeli wniosek o ustalenie prawa do świadczenia rodzicielskiego został złożony w terminie 3 miesięcy, licząc od dnia urodzenia lub przysposobienia dziecka, a w przypadku osób, o których mowa w art. 17c ust. 1 pkt 2 i 3, od dnia objęcia dziecka opieką. W przypadku złożenia wniosku po terminie, niepóźniej jednak niż w okresach, o których mowa w art. 17c ust. 3, prawo do świadczenia rodzicielskiego ustala się, począwszy od miesiąca, w którym wpłynął wniosek.
 
 10. W przypadku, o którym mowa w art. 17c ust. 2, termin 3 miesięcy, o którym mowa w ust. 9, jest liczony od dnia skrócenia okresu pobierania świadczenia rodzicielskiego, śmierci matki dziecka lub porzucenia dziecka przez matkę.
 
@@ -896,7 +895,7 @@ source: pdf
 
 1. W przypadku złożenia nieprawidłowo wypełnionego wniosku podmiot realizujący świadczenia wzywa pisemnie osobę ubiegającą się o świadczenia do poprawienia lub uzupełnienia wniosku w terminie 14 dni od dnia otrzymania wezwania. Niezastosowanie się do wezwania skutkuje pozostawieniem wniosku bez rozpatrzenia.
 
-2. W przypadku gdy osoba złoży wniosek bez wymaganych dokumentów, podmiot realizujący świadczenia przyjmuje wniosek i wyznacza termin nie krótszy niż 14 dni i nie dłuższy niż 30 dni na uzupełnienie brakujących dokumentów. Niezastosowanie się do wezwania skutkuje pozostawieniem wniosku bez rozpatrzenia.
+2. W przypadku gdy osoba złoży wniosek bez wymaganych dokumentów, podmiot realizujący świadczenia przyjmuje wniosek i wyznacza termin niekrótszy niż 14 dni i niedłuższy niż 30 dni na uzupełnienie brakujących dokumentów. Niezastosowanie się do wezwania skutkuje pozostawieniem wniosku bez rozpatrzenia.
 
 3. W przypadku gdy przyczyną niedostarczenia wymaganego dokumentu przez osobę składającą wniosek jest niewydanie dokumentu przez właściwą instytucję w ustawowo określonym, w odrębnych przepisach, terminie oraz osoba może to udokumentować, świadczenia przysługują począwszy od miesiąca, w którym wniosek został złożony.
 
@@ -906,7 +905,7 @@ source: pdf
 
 6. W przypadku, o którym mowa w ust. 5, świadczenia rodzinne przysługują:
 
-- **1)** od miesiąca złożenia wniosku, nie wcześniej niż od miesiąca, od którego rodzic został zobowiązany do zapłaty alimentów, jeżeli spełnione są pozostałe warunki uprawniające do świadczeń – w przypadku dostarczenia tytułu wykonawczego;
+- **1)** od miesiąca złożenia wniosku, niewcześniej niż od miesiąca, od którego rodzic został zobowiązany do zapłaty alimentów, jeżeli spełnione są pozostałe warunki uprawniające do świadczeń – w przypadku dostarczenia tytułu wykonawczego;
 - **2)** od miesiąca złożenia wniosku, jeżeli spełnione są pozostałe warunki uprawniające do świadczeń – w przypadku dostarczenia dokumentów poświadczających okoliczności, o których mowa odpowiednio w art. 7 pkt 5 lit. a–e lub w art. 15b ust. 4 pkt 2 lit. a–e.
 
 **Art. 25.**
@@ -1057,7 +1056,7 @@ source: pdf
 
 1d. Decyzje przyznające świadczenia rodzinne oraz decyzje w sprawie zmiany wysokości świadczeń rodzinnych na korzyść strony są natychmiast wykonalne.
 
-2. W sprawach nieuregulowanych w niniejszej ustawie stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2024 r. poz. 572 oraz z 2025 r. poz. 769), z zastrzeżeniem ust. 3.
+2. W sprawach nieuregulowanych w niniejszej ustawie stosuje się przepisy ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego (Dz. U. z 2025 r. poz. 1691), z zastrzeżeniem ust. 3.
 
 3. W sprawach o świadczenia rodzinne realizowane w związku z koordynacją systemów zabezpieczenia społecznego przez wojewodę przepisów art. 37 ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego nie stosuje się.
 
@@ -1077,7 +1076,7 @@ source: pdf
 
 2a. Koszty obsługi, o których mowa w ust. 2, w przypadku organu właściwego wynoszą:
 
-- **1)** 3 % otrzymanej dotacji na świadczenia rodzinne, o których mowa w art. 2 pkt 1, 2 i 4, oraz składki na ubezpieczenia emerytalne i rentowe z ubezpieczenia społecznego, nie mniej jednak niż 6000,00 zł rocznie;
+- **1)** 3 % otrzymanej dotacji na świadczenia rodzinne, o których mowa w art. 2 pkt 1, 2 i 4, oraz składki na ubezpieczenia emerytalne i rentowe z ubezpieczenia społecznego, niemniej jednak niż 6000,00 zł rocznie;
 - **2)** 30,00 zł od wydanej decyzji administracyjnej w sprawie świadczenia rodzicielskiego. 2aa. Koszty obsługi przez powiat zadania, o którym mowa w art. 3a ust. 2, wynoszą 2 % wartości świadczeń przekazanych w formie rzeczowej lub w formie opłacania usług.
 
 2b. Zwroty nienależnie pobranych świadczeń rodzinnych w trakcie danego roku budżetowego nie mają wpływu na wysokość kosztów obsługi, o których mowa w ust. 2a.
@@ -1118,7 +1117,7 @@ source: pdf
     - **a)** osobom bezrobotnym oraz osobom pobierającym zasiłek przedemerytalny lub świadczenie przedemerytalne,
     - **b)** osobom, którym do dnia wejścia w życie ustawy zasiłki rodzinne i pielęgnacyjne przyznawały i wypłacały ośrodki pomocy społecznej,
     - **c)** osobom ubiegającym się o dodatki, o których mowa w art. 10–12, lub o świadczenie pielęgnacyjne, o którym mowa w art. 17,
-    - **d)** osobom zatrudnionym lub wykonującym pracę na podstawie umowy zlecenia lub umowy agencyjnej u pracodawcy zatrudniającego w dniu 31 marca 2004 r. nie więcej niż 4 pracowników,
+    - **d)** osobom zatrudnionym lub wykonującym pracę na podstawie umowy zlecenia lub umowy agencyjnej u pracodawcy zatrudniającego w dniu 31 marca 2004 r. niewięcej niż 4 pracowników,
     - **e)** osobom, którym są wypłacane za okres po ustaniu zatrudnienia zasiłki z ubezpieczenia społecznego w razie choroby i macierzyństwa,
     - **f)** posłom i senatorom,
     - **g)** osobom, którym po dniu wejścia w życie ustawy ustalone zostało prawo do emerytury, renty, renty rodzinnej, renty socjalnej lub uposażenia rodzinnego;
@@ -1140,7 +1139,7 @@ source: pdf
 
 **Art. 48a.** W okresie od dnia 1 maja 2004 r. do dnia 31 grudnia 2004 r. koszty obsługi, o których mowa w art. 33 ust. 2, stanowią 2 % wydatków na świadczenia rodzinne.
 
-**Art. 48b.** Świadczenia rodzinne przysługujące za maj 2004 r. wypłaca się nie później niż do dnia 15 czerwca 2004 r.
+**Art. 48b.** Świadczenia rodzinne przysługujące za maj 2004 r. wypłaca się niepóźniej niż do dnia 15 czerwca 2004 r.
 
 **Art. 49.**
 
@@ -1204,7 +1203,7 @@ source: pdf
 
 **Art. 56.**
 
-1. Do dnia przekazania organowi właściwemu zadań w zakresie realizacji świadczeń rodzinnych od decyzji oddziału Zakładu, Prezesa Kasy Rolniczego Ubezpieczenia Społecznego oraz innego właściwego organu emerytalnego lub rentowego przysługuje odwołanie w terminie i na zasadach przewidzianych dla świadczeń z ubezpieczenia społecznego, określonych w ustawie z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2024 r. poz. 1568 i 1841 oraz z 2025 r. poz. 620).
+1. Do dnia przekazania organowi właściwemu zadań w zakresie realizacji świadczeń rodzinnych od decyzji oddziału Zakładu, Prezesa Kasy Rolniczego Ubezpieczenia Społecznego oraz innego właściwego organu emerytalnego lub rentowego przysługuje odwołanie w terminie i na zasadach przewidzianych dla świadczeń z ubezpieczenia społecznego, określonych w ustawie z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (Dz. U. z 2026 r. poz. 468, 473, 830, 1003 i 1046).
 
 2. Do dnia przekazania organowi właściwemu zadań w zakresie realizacji świadczeń rodzinnych odwołanie od decyzji jednostek organizacyjnych podległych Ministrowi Obrony Narodowej, ministrowi właściwemu do spraw wewnętrznych, Szefowi Agencji Wywiadu, Szefowi Agencji Bezpieczeństwa Wewnętrznego, Ministrowi Sprawiedliwości następuje w trybie ustawy z dnia 14 czerwca 1960 r. – Kodeks postępowania administracyjnego.
 
@@ -1308,7 +1307,7 @@ source: pdf
 
 3. Od decyzji likwidatora, w sprawach określonych w ust. 1, przysługuje odwołanie do Sądu Okręgowego – Sądu Pracy i Ubezpieczeń Społecznych, w terminie i według zasad określonych w przepisach Kodeksu postępowania cywilnego dotyczących spraw z zakresu ubezpieczeń społecznych.
 
-4. Odwołanie, o którym mowa w ust. 3, wnosi się na piśmie do jednostki organizacyjnej Zakładu wskazanej w decyzji. Jeżeli odwołanie nie zostało uwzględnione podlega przekazaniu niezwłocznie, nie później niż w terminie 30 dni od dnia wniesienia, do sądu wraz z uzasadnieniem.
+4. Odwołanie, o którym mowa w ust. 3, wnosi się na piśmie do jednostki organizacyjnej Zakładu wskazanej w decyzji. Jeżeli odwołanie nie zostało uwzględnione podlega przekazaniu niezwłocznie, niepóźniej niż w terminie 30 dni od dnia wniesienia, do sądu wraz z uzasadnieniem.
 
 **Art. 69.**
 

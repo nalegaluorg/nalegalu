@@ -13,6 +13,7 @@ saos_id|date|court|case_number|type|score|saos_url
 516799|2021-03-17|SO|I ACa 1102/19|Wyrok|56|https://www.saos.org.pl/judgments/516799
 426724|2020-10-14|SO|I ACa 153/20|Wyrok|56|https://www.saos.org.pl/judgments/426724
 431352|2020-09-24|SO|I ACa 726/19|Wyrok|56|https://www.saos.org.pl/judgments/431352
+550955|2020-09-11|SO|I ACa 40/20|Wyrok|56|https://www.saos.org.pl/judgments/550955
 426907|2020-06-24|SO|I ACa 481/19|Wyrok|56|https://www.saos.org.pl/judgments/426907
 417668|2020-06-24|SO|I ACa 271/20|Wyrok|56|https://www.saos.org.pl/judgments/417668
 437425|2020-06-18|SO|V ACa 94/20|Wyrok|56|https://www.saos.org.pl/judgments/437425
@@ -71,6 +72,8 @@ saos_id|date|court|case_number|type|score|saos_url
 255980|2016-11-16|SO|I ACz 1472/16|Postanowienie|47|https://www.saos.org.pl/judgments/255980
 544664|2026-02-24|SO|I C 277/24|Wyrok|40|https://www.saos.org.pl/judgments/544664
 531610|2025-07-01|SO|XIV C 1176/22|Wyrok|40|https://www.saos.org.pl/judgments/531610
+550219|2024-06-06|SO|XV Ca 1658/23|Wyrok|40|https://www.saos.org.pl/judgments/550219
+550216|2024-04-09|SO|XV Ca 1462/23|Wyrok|40|https://www.saos.org.pl/judgments/550216
 522925|2023-11-24|SO|II Ca 38/23|Wyrok|40|https://www.saos.org.pl/judgments/522925
 517553|2023-11-21|SO|I C 141/22|Wyrok|40|https://www.saos.org.pl/judgments/517553
 501734|2023-03-31|SO|II Ca 1681/22|Wyrok|40|https://www.saos.org.pl/judgments/501734
@@ -166,6 +169,7 @@ saos_id|date|court|case_number|type|score|saos_url
 144822|2014-03-19|SO|I Ca 30/14|Wyrok|40|https://www.saos.org.pl/judgments/144822
 50278|2013-08-06|SO|VII C 280/13|Wyrok|40|https://www.saos.org.pl/judgments/50278
 10306|2013-04-18|SO|II Ca 88/13|Wyrok|40|https://www.saos.org.pl/judgments/10306
+552238|2026-09-04|SO|III Ca 240/26|Uzasadnienie|27|https://www.saos.org.pl/judgments/552238
 541128|2024-08-23|SO|III Ca 2202/22|Uzasadnienie|27|https://www.saos.org.pl/judgments/541128
 530710|2024-08-01|SO|VII C 2142/19|Uzasadnienie|27|https://www.saos.org.pl/judgments/530710
 519372|2024-08-01|SO|VII C 2142/19|Zarządzenie|27|https://www.saos.org.pl/judgments/519372

@@ -86,6 +86,7 @@ saos_id|date|court|case_number|type|score|saos_url
 7876|2013-03-13|SO|III AUa 1260/12|Wyrok|56|https://www.saos.org.pl/judgments/7876
 10262|2013-01-31|SO|III APa 38/12|Wyrok|56|https://www.saos.org.pl/judgments/10262
 2545|2012-10-24|SO|III APa 15/12|Wyrok|56|https://www.saos.org.pl/judgments/2545
+551528|2025-10-29|SO|III AUz 92/25|Postanowienie|47|https://www.saos.org.pl/judgments/551528
 537950|2025-08-13|SO|III AUz 154/25|Postanowienie|47|https://www.saos.org.pl/judgments/537950
 547168|2025-07-24|SO|I ACa 3838/24|Postanowienie|47|https://www.saos.org.pl/judgments/547168
 537951|2025-01-14|SO|III AUz 172/24|Postanowienie|47|https://www.saos.org.pl/judgments/537951
@@ -230,7 +231,10 @@ saos_id|date|court|case_number|type|score|saos_url
 13200|2013-05-29|SO|III AUz 156/13|Uzasadnienie|42|https://www.saos.org.pl/judgments/13200
 12419|2013-05-29|SO|III AUz 187/13|Uzasadnienie|42|https://www.saos.org.pl/judgments/12419
 12418|2013-05-29|SO|III AUz 181/13|Uzasadnienie|42|https://www.saos.org.pl/judgments/12418
+557152|2026-11-26|SO|VII Pa 49/26|Wyrok|40|https://www.saos.org.pl/judgments/557152
+555794|2026-10-16|SO|VII Pa 8/26|Wyrok|40|https://www.saos.org.pl/judgments/555794
 545651|2026-03-10|SO|VII U 1534/24|Wyrok|40|https://www.saos.org.pl/judgments/545651
+554503|2025-11-06|SO|VI P 549/24|Wyrok|40|https://www.saos.org.pl/judgments/554503
 533194|2025-08-13|SO|VII Pa 44/24|Wyrok|40|https://www.saos.org.pl/judgments/533194
 519713|2024-11-25|SO|VII Pa 109/24|Wyrok|40|https://www.saos.org.pl/judgments/519713
 511404|2024-09-10|SO|VI P 467/24|Wyrok|40|https://www.saos.org.pl/judgments/511404
@@ -277,6 +281,7 @@ saos_id|date|court|case_number|type|score|saos_url
 237027|2016-07-13|SO|VII U 1151/15|Wyrok|40|https://www.saos.org.pl/judgments/237027
 234886|2016-03-11|SO|IV Pa 91/15|Wyrok|40|https://www.saos.org.pl/judgments/234886
 232937|2015-05-13|SO|IV Pa 18/15|Wyrok|40|https://www.saos.org.pl/judgments/232937
+554920|2026-09-24|SO|II Ca 2061/26|Postanowienie|31|https://www.saos.org.pl/judgments/554920
 543988|2025-04-17|SO|VII Pz 7/25|Postanowienie|31|https://www.saos.org.pl/judgments/543988
 331484|2018-01-18|SO|VII Pz 80/17|Postanowienie|31|https://www.saos.org.pl/judgments/331484
 309107|2017-09-28|SO|IV Pz 27/17|Postanowienie|31|https://www.saos.org.pl/judgments/309107

@@ -8,7 +8,7 @@ pos: 1242
 act_type: Rozporządzenie
 status: obowiązujący
 domain: null
-source: "isap-pdf"
+source: pdf
 ---
 
 # DZIENNIK USTAW RZECZYPOSPOLITEJ  POLSKIEJ Warszawa, dnia 14 sierpnia 2024 r.
@@ -26,7 +26,8 @@ source: "isap-pdf"
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001242) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2024/1242/text.pdf) |
 
 Poz. 1242 1242 ROZPORZĄDZENIE MINISTRA ROZWOJU I TECHNOLOGII1) z dnia 12 sierpnia 2024 r.
-zmieniające rozporządzenie w sprawie udzielania pomocy publicznej na realizację projektów inwestycyjnych o znaczeniu strategicznym dla przejścia na gospodarkę o zerowej emisji netto Na podstawie art. 53 ust. 6 ustawy z dnia 7 lipca 2023 r. o przygotowaniu i realizacji inwestycji w zakresie Krajowego Centrum Przetwarzania Danych (Dz. U. poz. 1501) zarządza się, co następuje: § 1. W rozporządzeniu Ministra Rozwoju i Technologii z dnia 29 września 2023 r. w sprawie udzielania pomocy publicznej na realizację projektów inwestycyjnych o znaczeniu strategicznym dla przejścia na gospodarkę o zerowej emisji netto (Dz. U. poz. 2127) wprowadza się następujące zmiany:
+zmieniające rozporządzenie w sprawie udzielania pomocy publicznej na realizację projektów inwestycyjnych o znaczeniu strategicznym dla przejścia na gospodarkę o zerowej emisji netto Na podstawie art. 53 ust. 6 ustawy z dnia 7 lipca 2023 r. o przygotowaniu i realizacji inwestycji w zakresie Krajowego Centrum Przetwarzania Danych (Dz. U. poz. 1501) zarządza się, co następuje:
+§ 1. W rozporządzeniu Ministra Rozwoju i Technologii z dnia 29 września 2023 r. w sprawie udzielania pomocy publicznej na realizację projektów inwestycyjnych o znaczeniu strategicznym dla przejścia na gospodarkę o zerowej emisji netto (Dz. U. poz. 2127) wprowadza się następujące zmiany:
 1) § 2 otrzymuje brzmienie: „§ 2. Ilekroć w rozporządzeniu jest mowa o:
 1) MŚP – należy przez to rozumieć mikroprzedsiębiorcę, małego przedsiębiorcę lub średniego przedsiębiorcę spełniających warunki określone w załączniku I do rozporządzenia Komisji (UE) nr 651/2014 z dnia 17 czerwca 2014 r. uznającego niektóre rodzaje pomocy za zgodne z rynkiem wewnętrznym w zastosowaniu art. 107 i 108 Traktatu (Dz. Urz. UE L 187 z 26.06.2014, str. 1, z późn. zm.2)), zwanego dalej „rozporządzeniem nr 651/2014”;
 2) przedsiębiorcy – należy przez to rozumieć przedsiębiorcę, o którym mowa w art. 1 i art. 3 ust. 3 załącznika I do rozporządzenia nr 651/2014;

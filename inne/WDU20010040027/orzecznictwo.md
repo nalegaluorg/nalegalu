@@ -2,8 +2,8 @@
 
 Orzeczenia powołujące: *Ustawa z dnia 15 grudnia 2000 r. o spółdzielniach mieszkaniowych.*
 
-Łącznie: **1208** orzeczeń
-(pominięto 1185 orzeczeń sądów rejonowych)
+Łącznie: **1218** orzeczeń
+(pominięto 1195 orzeczeń sądów rejonowych)
 
 ## art. 1 (85)
 
@@ -153,7 +153,7 @@ Orzeczenia powołujące: *Ustawa z dnia 15 grudnia 2000 r. o spółdzielniach mi
 - 2015-11-12 | SO | [XVIII C 1122/15](https://www.saos.org.pl/judgments/189715) | Wyrok
 - 2025-02-21 | SO | [II C 470/24](https://www.saos.org.pl/judgments/522725) | Zarządzenie
 
-## art. 4 (250)
+## art. 4 (251)
 
 - 2001-05-29 | TK | [K 5/01](https://www.saos.org.pl/judgments/206104) | Wyrok ★
 - 2001-07-05 | TK | [T 18/01](https://www.saos.org.pl/judgments/105738) | Postanowienie ★
@@ -327,6 +327,7 @@ Orzeczenia powołujące: *Ustawa z dnia 15 grudnia 2000 r. o spółdzielniach mi
 - 2018-06-13 | SO | [I Ns 881/16](https://www.saos.org.pl/judgments/350526) | Postanowienie
 - 2017-11-07 | SO | [XV Ca 649/17](https://www.saos.org.pl/judgments/346451) | Postanowienie
 - 2013-11-05 | SO | [II Ca 500/12](https://www.saos.org.pl/judgments/33140) | Postanowienie
+- 2026-08-31 | SO | [III Ca 1602/25](https://www.saos.org.pl/judgments/552223) | Uzasadnienie
 - 2025-09-22 | SO | [XIII Ga 117/25](https://www.saos.org.pl/judgments/534868) | Uzasadnienie
 - 2024-09-10 | SO | [I C 214/24](https://www.saos.org.pl/judgments/496760) | Uzasadnienie
 - 2024-04-16 | SO | [III Ca 1533/22](https://www.saos.org.pl/judgments/532086) | Uzasadnienie
@@ -571,9 +572,10 @@ Orzeczenia powołujące: *Ustawa z dnia 15 grudnia 2000 r. o spółdzielniach mi
 
 - 2015-12-16 | SO | [I ACa 618/15](https://www.saos.org.pl/judgments/220462) | Wyrok
 
-## art. 8(3) (76)
+## art. 8(3) (77)
 
 - 2025-05-14 | SO | [I ACa 1462/24](https://www.saos.org.pl/judgments/527647) | Wyrok
+- 2024-06-17 | SO | [V ACa 1315/23](https://www.saos.org.pl/judgments/554758) | Wyrok
 - 2022-12-06 | SO | [I ACa 978/21](https://www.saos.org.pl/judgments/528167) | Wyrok
 - 2022-07-21 | SO | [I ACa 377/20](https://www.saos.org.pl/judgments/494120) | Wyrok
 - 2021-02-22 | SO | [I ACa 1113/19](https://www.saos.org.pl/judgments/437212) | Wyrok
@@ -704,9 +706,10 @@ Orzeczenia powołujące: *Ustawa z dnia 15 grudnia 2000 r. o spółdzielniach mi
 - 2018-06-13 | SO | [I Ns 881/16](https://www.saos.org.pl/judgments/350526) | Postanowienie
 - 2016-09-07 | SO | [III Ca 799/16](https://www.saos.org.pl/judgments/251382) | Uzasadnienie
 
-## art. 11 (83)
+## art. 11 (84)
 
 - 2005-04-20 | TK | [K 42/02](https://www.saos.org.pl/judgments/107195) | Wyrok ★
+- 2025-02-25 | SO | [I ACa 1718/23](https://www.saos.org.pl/judgments/552147) | Wyrok
 - 2022-03-23 | SO | [I ACa 223/21](https://www.saos.org.pl/judgments/465704) | Wyrok
 - 2021-09-28 | SO | [V ACa 464/19](https://www.saos.org.pl/judgments/539619) | Wyrok
 - 2020-10-22 | SO | [I ACa 647/18](https://www.saos.org.pl/judgments/430810) | Wyrok
@@ -860,7 +863,7 @@ Orzeczenia powołujące: *Ustawa z dnia 15 grudnia 2000 r. o spółdzielniach mi
 - 2014-09-05 | SO | [XV Ca 653/14](https://www.saos.org.pl/judgments/169729) | Postanowienie
 - 2016-09-29 | SO | [III Ca 434/16](https://www.saos.org.pl/judgments/254271) | Uzasadnienie
 
-## art. 15 (34)
+## art. 15 (35)
 
 - 2003-09-09 | TK | [SK 28/03](https://www.saos.org.pl/judgments/106384) | Wyrok ★
 - 2001-07-05 | TK | [T 18/01](https://www.saos.org.pl/judgments/105738) | Postanowienie ★
@@ -892,6 +895,7 @@ Orzeczenia powołujące: *Ustawa z dnia 15 grudnia 2000 r. o spółdzielniach mi
 - 2014-05-27 | SO | [II C 1352/13](https://www.saos.org.pl/judgments/147109) | Wyrok
 - 2017-02-27 | SO | [II Ns 290/16](https://www.saos.org.pl/judgments/274269) | Postanowienie
 - 2015-06-09 | SO | [XV Ca 192/15](https://www.saos.org.pl/judgments/213672) | Postanowienie
+- 2026-09-07 | SO | [III Ca 462/26](https://www.saos.org.pl/judgments/552254) | Uzasadnienie
 - 2019-10-14 | SO | [II C 678/19](https://www.saos.org.pl/judgments/393841) | Zarządzenie
 - 2019-05-10 | SO | [I C 1743/18](https://www.saos.org.pl/judgments/396896) | Uzasadnienie
 - 2016-07-07 | SO | [II C 1609/15](https://www.saos.org.pl/judgments/241140) | Uzasadnienie
@@ -1174,12 +1178,13 @@ Orzeczenia powołujące: *Ustawa z dnia 15 grudnia 2000 r. o spółdzielniach mi
 - 2014-06-10 | SO | [III Ca 1697/13](https://www.saos.org.pl/judgments/58147) | Uzasadnienie
 - 2014-04-10 | SO | [III Ca 1254/13](https://www.saos.org.pl/judgments/46051) | Uzasadnienie
 
-## art. 27 (44)
+## art. 27 (45)
 
 - 2010-10-28 | TK | [SK 19/09](https://www.saos.org.pl/judgments/109746) | Wyrok ★
 - 2005-04-20 | TK | [K 42/02](https://www.saos.org.pl/judgments/107195) | Wyrok ★
 - 2001-05-29 | TK | [K 5/01](https://www.saos.org.pl/judgments/206104) | Wyrok ★
 - 2001-07-05 | TK | [T 18/01](https://www.saos.org.pl/judgments/105738) | Postanowienie ★
+- 2026-07-09 | SO | [I ACa 1264/24](https://www.saos.org.pl/judgments/556802) | Wyrok
 - 2024-06-06 | SO | [I ACa 886/22](https://www.saos.org.pl/judgments/527982) | Wyrok
 - 2022-03-09 | SO | [V ACa 285/18](https://www.saos.org.pl/judgments/488253) | Wyrok
 - 2021-09-14 | SO | [V ACa 347/20](https://www.saos.org.pl/judgments/448068) | Wyrok
@@ -1758,8 +1763,11 @@ Orzeczenia powołujące: *Ustawa z dnia 15 grudnia 2000 r. o spółdzielniach mi
 
 - 2004-06-24 | SN | [III CZP 29/04](https://www.saos.org.pl/judgments/82740) | Uchwała ★
 
-## (ogólnie) (278)
+## (ogólnie) (283)
 
+- 2026-02-02 | SO | [I ACa 1194/25](https://www.saos.org.pl/judgments/547825) | Wyrok
+- 2025-11-05 | SO | [I ACa 455/23](https://www.saos.org.pl/judgments/557092) | Wyrok
+- 2024-06-25 | SO | [I ACa 619/23](https://www.saos.org.pl/judgments/555132) | Wyrok
 - 2024-04-10 | SO | [III AUa 753/22](https://www.saos.org.pl/judgments/505156) | Wyrok
 - 2024-02-14 | SO | [III AUa 1675/22](https://www.saos.org.pl/judgments/504807) | Wyrok
 - 2023-12-04 | SO | [III AUa 606/22](https://www.saos.org.pl/judgments/505089) | Wyrok
@@ -1921,6 +1929,7 @@ Orzeczenia powołujące: *Ustawa z dnia 15 grudnia 2000 r. o spółdzielniach mi
 - 2012-02-23 | SO | [I ACa 1296/11](https://www.saos.org.pl/judgments/2018) | Wyrok
 - 2015-04-09 | SO | [VI ACa 805/14](https://www.saos.org.pl/judgments/152538) | Postanowienie
 - 2013-03-20 | SO | [I ACz 527/13](https://www.saos.org.pl/judgments/18243) | Postanowienie
+- 2024-04-30 | SO | [XV Ca 921/23](https://www.saos.org.pl/judgments/550156) | Wyrok
 - 2024-03-27 | SO | [VII Pa 47/23](https://www.saos.org.pl/judgments/511846) | Wyrok
 - 2023-03-21 | SO | [VI P 224/18](https://www.saos.org.pl/judgments/511364) | Wyrok
 - 2022-08-03 | SO | [I C 1380/16](https://www.saos.org.pl/judgments/479384) | Wyrok
@@ -1990,6 +1999,7 @@ Orzeczenia powołujące: *Ustawa z dnia 15 grudnia 2000 r. o spółdzielniach mi
 - 2015-08-21 | SO | [XV Ca 1387/14](https://www.saos.org.pl/judgments/195126) | Postanowienie
 - 2015-03-10 | SO | [I Ns 232/12](https://www.saos.org.pl/judgments/149418) | Postanowienie
 - 2014-09-25 | SO | [II Ca 847/14](https://www.saos.org.pl/judgments/126515) | Postanowienie
+- 2026-06-16 | SO | [II C 1707/25](https://www.saos.org.pl/judgments/548088) | Uzasadnienie
 - 2023-10-05 | SO | [III Ca 2335/22](https://www.saos.org.pl/judgments/506216) | Uzasadnienie
 - 2023-06-26 | SO | [III Ca 224/23](https://www.saos.org.pl/judgments/506169) | Uzasadnienie
 - 2022-09-08 | SO | [III Ca 584/21](https://www.saos.org.pl/judgments/489308) | Uzasadnienie

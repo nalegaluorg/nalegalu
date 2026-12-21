@@ -22,9 +22,9 @@ source: pdf
 | Typ aktu | Ustawa |
 | Status | obowiązujący |
 | W mocy | tak |
-| Data ogłoszenia | 2007-09-18 |
+| Data ogłoszenia | 2007-09-19 |
 | Data wydania | 2007-10-18 |
-| Ostatnia zmiana | 2024-03-15 |
+| Ostatnia zmiana | 2026-10-07 |
 | Źródło | [ISAP](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20071911374) · [PDF](https://api.sejm.gov.pl/eli/acts/DU/2007/1374/text.pdf) |
 
 **Art. 1.** W ustawie z dnia 28 marca 2003 r. o transporcie kolejowym (Dz.U. z 2007 r. Nr 16, poz. 94 i Nr 176, poz. 1238) wprowadza się następujące zmiany:
@@ -246,9 +246,7 @@ source: pdf
 
 **Art. 2.** W ustawie z dnia 3 lutego 1995 r. o ochronie gruntów rolnych i leśnych (Dz.U. z 2004 r. Nr 121, poz. 1266, z późn. zm. ) w art. 5a dotychczasową treść oznacza się jako ust. 1 i dodaje się ust. 2 w brzmieniu: „2. Należności oraz jednorazowe odszkodowania, w wysokości ustalonej przez organy właściwe w sprawach ochrony gruntów leśnych, minister właściwy do spraw transportu przekazuje na rachunek bankowy Funduszu, o którym mowa w ust. 1, po nabyciu przez tego ministra gruntów w danym obrębie ewidencji gruntów, w terminie do dnia 30 czerwca każdego roku.”.
 
-**Art. 3.** W ustawie z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz.U. z 2006 r. Nr 129, poz. 902, z poźn. zm. ) w art. 46 w ust. 4 w pkt 9 kropkę zastępuje się średnikiem i dodaje się pkt 10 w brzmieniu: „10) decyzji o ustaleniu lokalizacji linii kolejowej – na podstawie ustawy z dnia 28 marca 2003 r. o transporcie kolejowym (Dz.U. z 2007 r. Nr 16, poz.
-
-- **94)** .”.
+**Art. 3.** W ustawie z dnia 27 kwietnia 2001 r. – Prawo ochrony środowiska (Dz.U. z 2006 r. Nr 129, poz. 902, z poźn. zm. ) w art. 46 w ust. 4 w pkt 9 kropkę zastępuje się średnikiem i dodaje się pkt 10 w brzmieniu: „10) decyzji o ustaleniu lokalizacji linii kolejowej – na podstawie ustawy z dnia 28 marca 2003 r. o transporcie kolejowym (Dz.U. z 2007 r. Nr 16, poz. 94).”.
 
 **Art. 4.** W ustawie z dnia 22 lipca 2006 r. o zmianie ustawy o transporcie kolejowym (Dz.U. Nr 144, poz. 1046) wprowadza się następujące zmiany:
 
